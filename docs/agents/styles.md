@@ -366,23 +366,23 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [study/](../../services/frontend/src/styles/study/)
 
-- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, os dados e as indicações em linha, a biblioteca, os ícones das disciplinas nas listas, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
+- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, os dados e as indicações em linha, a biblioteca com as fichas de catálogo, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
 
 ### [study/base/](../../services/frontend/src/styles/study/base/)
 
 - [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega o ritmo das páginas de estudo, os painéis, as linhas de lista e as marcas compartilhadas.
-- [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define o marcador das linhas, o LED de área, o título e o detalhe da linha e o rótulo em caixa normal.
-- [panel.css](../../services/frontend/src/styles/study/base/panel.css) — Desenha o painel com borda de 1 px, as barras de título dos painéis e das janelas do leitor, com título pixelado, ícone na cor da área e moldura dos ícones, e a faixa elevada das linhas de grupo com título e contagem.
-- [rows.css](../../services/frontend/src/styles/study/base/rows.css) — Dispõe as linhas de grupo, de item e de rodapé na grade de três colunas, separa-as com linhas de 1 px e inverte as cores da linha sob o ponteiro, com o estado concluído em verde.
-- [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Mantém 32 px entre os painéis depois da abertura, monta a coluna principal com a coluna lateral fixa a partir de 961 px, formata o estado vazio com arte e anima a chegada do treino surpresa.
+- [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define o marcador das linhas, o ponto de estado, o título e o detalhe da linha, o rótulo em caixa normal e a marca **Concluída** com o círculo verde que entra com escala.
+- [panel.css](../../services/frontend/src/styles/study/base/panel.css) — Desenha o painel com borda de 1 px e a sombra de repouso, as barras de título dos painéis e das janelas do leitor com título sem serifa e ícone na cor da área, a moldura dos ícones e a faixa rebaixada das linhas de grupo.
+- [rows.css](../../services/frontend/src/styles/study/base/rows.css) — Dispõe as linhas de grupo, de item e de rodapé na grade de três colunas, separa-as com linhas de 1 px, realça a linha sob o ponteiro com a sobreposição e a seta na cor da área, marca a página atual com a seleção suave e o estado concluído em verde.
+- [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Dá às páginas de estudo, ao leitor e ao treino surpresa uma só grade com 24 px entre os blocos (16 px no celular), aproxima o caminho da abertura, remove o traço da abertura, fixa a coluna lateral a partir de 961 px e formata o estado vazio e o convite ao visitante.
 
 ### [study/closing/](../../services/frontend/src/styles/study/closing/)
 
-- [index.ts](../../services/frontend/src/styles/study/closing/index.ts) — Carrega o estado do botão de conclusão, o encerramento da aula, os painéis expansíveis e a bibliografia.
-- [closing.css](../../services/frontend/src/styles/study/closing/closing.css) — Aproxima os painéis do fim da aula e distribui a faixa de ações com a conclusão e os atalhos para a aula anterior e a próxima.
-- [panel.css](../../services/frontend/src/styles/study/closing/panel.css) — Estiliza a barra dos painéis de fontes e anotações na grade das linhas de grupo, com ícone da área, seta giratória e corpo do conteúdo.
+- [index.ts](../../services/frontend/src/styles/study/closing/index.ts) — Carrega o estado do botão de conclusão, o bloco **Ao terminar**, os painéis expansíveis e a bibliografia.
+- [closing.css](../../services/frontend/src/styles/study/closing/closing.css) — Desenha o bloco **Ao terminar** com a mensagem, a conclusão à esquerda e o próximo passo à direita, que empilham em colunas estreitas, e o rótulo de duas linhas do próximo passo.
+- [panel.css](../../services/frontend/src/styles/study/closing/panel.css) — Estiliza a barra dos painéis de fontes e anotações na grade das linhas de grupo, com ícone em caixa da área, seta giratória e corpo do conteúdo.
 - [sources.css](../../services/frontend/src/styles/study/closing/sources.css) — Organiza a bibliografia com títulos, links, autoria em caixa normal e descrições das obras.
-- [state.css](../../services/frontend/src/styles/study/closing/state.css) — Define o estado concluído com as cores de sucesso e as transições do rótulo, da cor e do traço do ícone.
+- [state.css](../../services/frontend/src/styles/study/closing/state.css) — Define o estado concluído do botão com as cores de sucesso, inclusive no resultado da verificação, e as transições do rótulo, da cor e do traço do ícone.
 
 ### [study/content/](../../services/frontend/src/styles/study/content/)
 
@@ -390,27 +390,28 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [comparison.css](../../services/frontend/src/styles/study/content/comparison.css) — Estiliza as tabelas comparativas que ocupam toda a coluna de leitura, com legenda, cabeçalhos sobre um fio e células.
 - [material.css](../../services/frontend/src/styles/study/content/material.css) — Estiliza lembretes e retomadas da aula com título e ícone sem faixa própria e borda de destaque.
 - [paper.css](../../services/frontend/src/styles/study/content/paper.css) — Define os três tamanhos de texto, a medida de leitura, o ritmo entre parágrafos, os links do conteúdo e as fórmulas.
-- [prose.css](../../services/frontend/src/styles/study/content/prose.css) — Ritma as seções da teoria e formata os títulos de capítulo com a marca da área, o parágrafo de abertura e o prefácio.
+- [prose.css](../../services/frontend/src/styles/study/content/prose.css) — Ritma as seções da teoria, formata os títulos de capítulo na fonte de títulos, o parágrafo de abertura e o prefácio e posiciona as notas de margem ao lado do texto quando a coluna comporta e abaixo dele nas demais.
 
 ### [study/contents/](../../services/frontend/src/styles/study/contents/)
 
 - [index.ts](../../services/frontend/src/styles/study/contents/index.ts) — Carrega o menu do sumário, suas entradas e o sumário da coluna lateral.
-- [entries.css](../../services/frontend/src/styles/study/contents/entries.css) — Alinha as entradas do sumário à grade das linhas, numera-as com algarismos tabulares, recua os níveis de profundidade, inverte as cores sob o ponteiro e amplia os alvos no celular.
+- [entries.css](../../services/frontend/src/styles/study/contents/entries.css) — Alinha as entradas do sumário em duas colunas, numera-as em algarismos monoespaçados, destaca os títulos de primeiro nível, recua os demais, realça a entrada sob o ponteiro com a sobreposição e amplia os alvos no celular.
 - [menu.css](../../services/frontend/src/styles/study/contents/menu.css) — Abre o sumário em um popover ancorado ao botão, com entrada curta e posição alternativa quando falta espaço.
 - [outline.css](../../services/frontend/src/styles/study/contents/outline.css) — Mostra o painel do sumário na coluna lateral a partir de 961 px e esconde o botão do popover nessas larguras.
 
 ### [study/course/](../../services/frontend/src/styles/study/course/)
 
-- [index.ts](../../services/frontend/src/styles/study/course/index.ts) — Carrega as etapas expansíveis do curso e a ficha da coluna lateral.
-- [directory.css](../../services/frontend/src/styles/study/course/directory.css) — Estiliza as etapas e unidades expansíveis com número pixelado, contagem, seta giratória e resumo sem marcador nativo.
-- [sheet.css](../../services/frontend/src/styles/study/course/sheet.css) — Organiza a ficha da coluna lateral em linhas de termo e valor e o texto de apoio dos painéis laterais.
+- [index.ts](../../services/frontend/src/styles/study/course/index.ts) — Carrega a capa do curso, as etapas expansíveis e a coluna lateral com o progresso.
+- [cover.css](../../services/frontend/src/styles/study/course/cover.css) — Desenha a capa do curso em caixa, com o ícone, a área, o título, os dados e as ações à direita, que descem para baixo do texto em telas médias e ocupam a largura no celular, o placar das etapas e o link discreto da coluna lateral.
+- [directory.css](../../services/frontend/src/styles/study/course/directory.css) — Estiliza as etapas e unidades expansíveis com o número da etapa em caixa da área, a numeração de sumário das aulas, a contagem, a seta giratória e o resumo sem marcador nativo.
+- [sheet.css](../../services/frontend/src/styles/study/course/sheet.css) — Organiza o progresso da coluna lateral com a porcentagem, o medidor nativo na cor da área e a próxima aula com a ação, o texto de apoio e o rótulo truncado de **Continuar**.
 
 ### [study/examples/](../../services/frontend/src/styles/study/examples/)
 
 - [index.ts](../../services/frontend/src/styles/study/examples/index.ts) — Reúne o corpo dos exemplos, a citação da questão de origem, a revelação da solução e os exemplos autorais.
 - [card.css](../../services/frontend/src/styles/study/examples/card.css) — Separa as linhas do exemplo e formata o enunciado, o texto de apoio e o ponto de partida com fio lateral, sem caixas aninhadas.
-- [citation.css](../../services/frontend/src/styles/study/examples/citation.css) — Apresenta a citação da questão de origem como primeira linha do exemplo, com ícone da área, rótulo e destino, e dá à citação sem fonte a mesma grade, sem indicação nem inversão sob o ponteiro.
-- [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Desenha a faixa que revela a resolução, alterna seu rótulo e anima a abertura com os tokens de painel.
+- [citation.css](../../services/frontend/src/styles/study/examples/citation.css) — Apresenta a questão de origem como cabeçalho rebaixado do exemplo, com ícone da área, rótulo, dados de banca, ano e número e a ação de abrir, que desce para baixo dos dados no celular.
+- [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Desenha a faixa que revela a resolução, troca o rótulo sem mudar a largura e anima a abertura com os tokens de painel.
 - [worked.css](../../services/frontend/src/styles/study/examples/worked.css) — Formata os exemplos autorais, a definição em duas colunas entre fios, empilhada até 720 px, e as cenas dos exemplos guiados com fio lateral.
 
 ### [study/exercises/](../../services/frontend/src/styles/study/exercises/)
@@ -418,18 +419,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/study/exercises/index.ts) — Carrega a janela de exercício, as anotações, o retorno da resolução e a questão de aplicação.
 - [feedback.css](../../services/frontend/src/styles/study/exercises/feedback.css) — Numera os passos da resolução, destaca as respostas com as cores de sucesso e organiza o raciocínio dos exercícios.
 - [notes.css](../../services/frontend/src/styles/study/exercises/notes.css) — Organiza os campos de anotação e de resposta, o botão de salvar e a dica do caderno.
-- [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Ajusta a linha da questão de prova associada no painel de aplicação.
+- [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Dispõe os dados da questão de prova na barra de título e o enunciado com a ação **Resolver questão** numa linha própria.
 - [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Dispõe a categoria, o título, o enunciado com fio lateral e a faixa de resposta de cada exercício do leitor.
-
-### [study/disciplines/](../../services/frontend/src/styles/study/disciplines/)
-
-- [index.ts](../../services/frontend/src/styles/study/disciplines/index.ts) — Carrega as linhas com ícone de disciplina logo depois da biblioteca.
-- [rows.css](../../services/frontend/src/styles/study/disciplines/rows.css) — Alinha o ícone das linhas de cursos e trilhas na coluna do marcador, dá a ele um fundo escuro quando a linha se inverte e alarga essa coluna em todo o painel no celular.
 
 ### [study/facts/](../../services/frontend/src/styles/study/facts/)
 
 - [index.ts](../../services/frontend/src/styles/study/facts/index.ts) — Carrega os dados e as indicações em linha logo depois da base, antes das folhas das áreas.
-- [facts.css](../../services/frontend/src/styles/study/facts/facts.css) — Separa os dados por ponto, destaca os dados das barras de título com texto de apoio, números tabulares e espaço maior em volta do ponto e formata a indicação com seta, que avança ao passar o ponteiro e mostra só a seta até 720 px.
+- [facts.css](../../services/frontend/src/styles/study/facts/facts.css) — Separa os dados por ponto, destaca os dados das barras de título com números tabulares, define a lista de termos e valores das referências e formata a indicação com seta, que avança ao passar o ponteiro e mostra só a seta até 720 px.
 
 ### [study/labs/](../../services/frontend/src/styles/study/labs/)
 
@@ -441,24 +437,25 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/library/](../../services/frontend/src/styles/study/library/)
 
-- [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega a faixa de áreas, os ajustes da faixa de filtros e a paginação da biblioteca.
-- [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Divide a faixa de áreas em partes iguais como a faixa de seções, com o ícone ao lado do nome e das contagens de cursos e aulas separadas por um ponto na cor do texto, seleção em vídeo invertido com o ícone sobre fundo escuro, grade de duas colunas até 860 px e ícone acima do texto até 480 px.
-- [filter.css](../../services/frontend/src/styles/study/library/filter.css) — Aproxima a faixa de filtros da faixa de áreas e dá mais largura à pesquisa.
-- [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a faixa de paginação com a página atual em vídeo invertido e contorno no modo de alto contraste.
+- [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega a faixa de áreas, os ajustes da faixa de filtros, as fichas de catálogo e a paginação da biblioteca.
+- [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Coloca as áreas como chips dentro da faixa de filtros, com o ícone em caixa clara, a contagem e a área ativa preenchida, e faz a faixa rolar horizontalmente no celular.
+- [filter.css](../../services/frontend/src/styles/study/library/filter.css) — Agrupa a pesquisa com **Buscar aulas** e dá mais largura a ela; no celular, esconde os rótulos acoplados, deixa só o ícone no botão e põe disciplina e formato lado a lado.
+- [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Empilha as caixas por área e desenha as linhas de catálogo com o ícone da disciplina, o título que cobre a linha, a descrição de uma linha, os dados, o progresso e a ação, com foco na linha inteira e a ação abaixo do texto no celular.
+- [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a paginação em botões compactos com a página atual preenchida e contorno no modo de alto contraste.
 
 ### [study/reader/](../../services/frontend/src/styles/study/reader/)
 
-- [index.ts](../../services/frontend/src/styles/study/reader/index.ts) — Carrega a grade do leitor, as abas de modo, a barra de ferramentas e o tamanho do texto.
-- [frame.css](../../services/frontend/src/styles/study/reader/frame.css) — Distribui a abertura em toda a largura, a coluna de leitura e a coluna lateral fixa com 32 px entre os painéis, a linha de metadados e a coluna única em telas estreitas.
-- [rail.css](../../services/frontend/src/styles/study/reader/rail.css) — Desenha as abas de modo e a seleção em vídeo invertido que desliza entre elas, com contorno no modo de alto contraste.
-- [sizes.css](../../services/frontend/src/styles/study/reader/sizes.css) — Agrupa os botões de tamanho do texto com a escolha atual em vídeo invertido.
-- [toolbar.css](../../services/frontend/src/styles/study/reader/toolbar.css) — Fixa a faixa de abas ao rolar, posiciona o sumário e o tamanho do texto e reorganiza as abas em cada largura da coluna.
+- [index.ts](../../services/frontend/src/styles/study/reader/index.ts) — Carrega a grade do leitor, as abas de modo, a barra de modos e o menu de tamanho do texto.
+- [frame.css](../../services/frontend/src/styles/study/reader/frame.css) — Organiza a abertura do leitor, a coluna de leitura em contêiner e a coluna lateral fixa com espaço para as sombras, que passa para baixo do conteúdo em telas estreitas.
+- [rail.css](../../services/frontend/src/styles/study/reader/rail.css) — Desenha as abas de modo com o estado de cada etapa, a seleção que desliza entre elas e a dica da Aula rápida bloqueada, com contorno no modo de alto contraste.
+- [sizes.css](../../services/frontend/src/styles/study/reader/sizes.css) — Ancora o menu **Tamanho do texto** ao botão **Aa**, com a amostra de cada tamanho e a escolha atual preenchida.
+- [toolbar.css](../../services/frontend/src/styles/study/reader/toolbar.css) — Fixa a barra de modos ao rolar, separa os ajustes da aula e reorganiza a barra em cada largura da coluna, com rótulos compactos e rolagem no celular.
 
 ### [study/sequence/](../../services/frontend/src/styles/study/sequence/)
 
 - [index.ts](../../services/frontend/src/styles/study/sequence/index.ts) — Carrega as linhas do painel da sequência e a introdução da unidade.
 - [rows.css](../../services/frontend/src/styles/study/sequence/rows.css) — Separa as linhas do painel da sequência, reforça os títulos e mantém aberta em destaque a introdução da unidade.
-- [unit.css](../../services/frontend/src/styles/study/sequence/unit.css) — Apresenta a introdução da unidade com o texto, os links das aulas e a aula atual em vídeo invertido.
+- [unit.css](../../services/frontend/src/styles/study/sequence/unit.css) — Apresenta a introdução da unidade com o texto, os links das aulas e a aula atual com a seleção suave.
 
 ### [study/supplements/](../../services/frontend/src/styles/study/supplements/)
 
@@ -470,19 +467,19 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/training/](../../services/frontend/src/styles/study/training/)
 
-- [index.ts](../../services/frontend/src/styles/study/training/index.ts) — Carrega a faixa de progresso, as linhas de atividade, as ações da linha e o treino surpresa.
-- [actions.css](../../services/frontend/src/styles/study/training/actions.css) — Define o link do destino da atividade com seta e o botão de conclusão, com o ícone sempre visível, o estado concluído em verde e o carimbo só depois de um clique.
-- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Organiza as linhas de atividade agrupadas com ícone, número que fica verde ao concluir, título, duração e ações.
-- [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do painel do treino surpresa, dispõe as questões e a última linha com a correção e colore o retorno geral.
-- [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Empilha a faixa de progresso e o painel de etapas, organiza a porcentagem pixelada, a barra tracejada nativa em cores forçadas e a contagem, e inverte as cores da etapa aberta com anel escuro sob o foco.
+- [index.ts](../../services/frontend/src/styles/study/training/index.ts) — Carrega as abas das seções e as etapas, as linhas de atividade, as ações da linha e o treino surpresa.
+- [actions.css](../../services/frontend/src/styles/study/training/actions.css) — Define o link do destino da atividade com sublinhado pronto e seta e o botão de conclusão, com o ícone sempre visível, o estado concluído em verde e o carimbo só depois de um clique.
+- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Organiza as linhas de atividade com a conclusão à esquerda, número que fica verde ao concluir, título, duração e o link na outra ponta, sem a coluna de conclusão para o visitante.
+- [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do painel do treino surpresa e do bloco da pausa, dispõe as questões e a última linha com a correção e colore o retorno geral.
+- [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Ajusta a faixa de abas das seções e monta as etapas do treino com o progresso no cabeçalho e uma ficha por etapa, a aberta na cor da área e as concluídas com o número verde, rolando no celular.
 
 ### [study/verification/](../../services/frontend/src/styles/study/verification/)
 
 - [index.ts](../../services/frontend/src/styles/study/verification/index.ts) — Carrega a verificação da aula, as questões compartilhadas com o treino surpresa, o retorno de cada questão e os marcos da aula rápida.
 - [assessment.css](../../services/frontend/src/styles/study/verification/assessment.css) — Organiza a linha que inicia a verificação, expande o formulário com a entrada das questões e apresenta o placar.
-- [questions.css](../../services/frontend/src/styles/study/verification/questions.css) — Estiliza as questões da verificação e do treino surpresa, com legenda pixelada na cor da área, alternativas com letra, seleção, foco por teclado e estado desativado.
+- [questions.css](../../services/frontend/src/styles/study/verification/questions.css) — Estiliza as questões da verificação e do treino surpresa com a letra em bolha que se preenche ao escolher, legenda na cor da área, foco por teclado e transições de cor no texto e na bolha.
 - [quick.css](../../services/frontend/src/styles/study/verification/quick.css) — Alinha os marcos da aula rápida à grade das linhas, com estado concluído em verde e a ação abaixo do título no celular.
-- [results.css](../../services/frontend/src/styles/study/verification/results.css) — Apresenta o retorno de cada questão e pinta o retorno e as alternativas marcadas com `data-correct` nas cores de sucesso e de erro.
+- [results.css](../../services/frontend/src/styles/study/verification/results.css) — Apresenta o retorno de cada questão e pinta o retorno, as alternativas e as bolhas marcadas com `data-correct` nas cores de sucesso e de erro.
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 

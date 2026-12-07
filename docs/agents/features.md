@@ -60,23 +60,25 @@ A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend 
 - [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
 - [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
-O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada e apresenta cada modo segundo o material disponível.
+O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, apresenta cada modo segundo o material disponível e troca de modo pelo histórico do navegador, sem recarregar a página. Todos os modos terminam no bloco **Ao terminar**, que reúne a conclusão e o próximo passo calculado em `completion/next.ts`. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
 
 | Modo | Caminho e condições | Referências |
 | --- | --- | --- |
 | Teoria | Divide o conteúdo da aula em capítulos e monta explicações, conceitos, figuras e referências conforme os dados publicados. Algumas aulas podem ativar atividades próprias quando o endereço coincide com o material previsto. | [Teoria](../../services/frontend/src/features/reading/sections/theory.tsx) |
 | Exemplos | Seleciona exemplos vinculados ou escritos para a aula e monta os cartões e as resoluções disponíveis. | [Exemplos](../../services/frontend/src/features/reading/content/examples.tsx) |
 | Exercícios | Apresenta práticas e, quando presente, a aferição. A correção no servidor confere a versão, os IDs e as escolhas e devolve o resultado da atividade. | [Exercícios](../../services/frontend/src/features/reading/actions/exercises.tsx)<br>[Aferição no backend](../../services/backend/src/features/practice/assessments/) |
-| Aula rápida | Abre uma leitura resumida depois que a leitura foi marcada como concluída e a aferição foi aprovada neste aparelho. O progresso usado pelo controle fica no caderno, e o painel **Seu progresso** da coluna lateral mostra os três estados com um atalho para cada etapa. | [Aula rápida](../../services/frontend/src/features/reading/screen/quick.tsx)<br>[Estado de progresso](../../services/frontend/src/features/reading/actions/progress.ts)<br>[Painel de progresso](../../services/frontend/src/features/reading/completion/status.tsx) |
+| Aula rápida | Abre uma leitura resumida depois que a leitura foi concluída e a aferição foi aprovada; passar na aferição registra a leitura pendente. O progresso fica no caderno da conta e aparece nas próprias abas de modo; o visitante libera a aula rápida só durante a visita. | [Aula rápida](../../services/frontend/src/features/reading/screen/quick.tsx)<br>[Estado de progresso](../../services/frontend/src/features/reading/actions/progress.ts)<br>[Abas com o estado](../../services/frontend/src/features/reading/modes/index.tsx)<br>[Bloco Ao terminar](../../services/frontend/src/features/reading/completion/closing.tsx) |
 
 Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida.
 
 - [Navegação Rust](../../services/backend/tests/catalog/navigation.rs)
 - [Jornadas do leitor](../../tests/suites/features/study/reader/)
+- [Fim da aula, notas de margem e tamanho do texto](../../tests/suites/features/study/reading/)
+- [Visitante e estudante conectado](../../tests/suites/features/study/visitor/notebook.spec.ts)
 
 ## Estratégias, treinos e treino surpresa
 
-As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha, o painel **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
+As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha, **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. A ação principal da abertura vem de `stages/next.ts`, e a conclusão de cada atividade só aparece para quem entrou na conta. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
 
 - [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs)
 - [Diretório de treinos](../../services/frontend/src/features/training/directory/)
