@@ -1,127 +1,114 @@
 .st-examplebody {
   display: grid;
-  gap: 16.8px;
-  padding: 16.8px var(--example-inset) 20px;
-  color: #263b57;
-  font:
-    435 var(--reader-font) / 1.62 Inter,
-    sans-serif;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  color: var(--text-read);
+  font-size: var(--reader-font);
+  line-height: var(--leading-read);
 }
-.st-examplebody .rich,
-.st-examplebody .rich p {
+
+.st-examplebody[data-changed] {
+  animation: atlas-fade var(--duration-base) var(--ease-out);
+}
+
+.st-examplebody .rich {
   color: inherit;
   line-height: inherit;
 }
-.st-examplebody > .st-btn {
+
+.st-examplebody > .st-citation {
   display: inline-grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
   justify-self: start;
-  gap: 10.4px;
-  min-height: 0;
+  gap: var(--space-3);
   max-width: 100%;
-  padding: 7.2px 11.2px 7.2px 8px;
-  color: #294c80;
-  background: #f8fbff;
-  border: 1px solid #bed0e8;
-  border-radius: 9px;
-  box-shadow: 0 2px 0 #c5d4e9;
-  font-size: 14.56px;
-  line-height: 1.35;
-  text-align: left;
+  padding: var(--space-2) var(--space-4) var(--space-2) var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    border-color var(--duration-quick) var(--ease-out),
+    background-color var(--duration-quick) var(--ease-out);
 }
-.st-examplebody > .st-btn .st-book {
-  width: 31.2px;
-  height: 31.2px;
-  color: #365b8c;
-  background: #e5eefb;
-  border: 0;
-  border-radius: 6px;
+
+.st-examplebody > .st-citation:hover {
+  border-color: var(--blue-400);
+  background: var(--overlay);
 }
+
 .st-citation-text {
   display: grid;
-  gap: 1.28px;
+  gap: 2px;
 }
+
+.st-citation-text small {
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
 .st-citation-text strong {
-  font-weight: inherit;
+  font: var(--weight-strong) var(--text-ui) / 1.3 var(--font-text);
 }
-.st-study .st-citation-text small {
-  color: #47577a;
-  font-size: 12.16px;
-  font-weight: 550;
+
+.st-citation > svg {
+  color: var(--text-faint);
 }
-.st-examplebody :is(blockquote, aside) {
-  margin: 0;
-  border: 1px solid #bed0e8;
-  border-radius: 11px;
-  box-shadow: 0 2px 0 #c5d4e9;
-}
+
 .st-examplebody blockquote {
-  padding: 13.6px 20.8px;
-  border-color: #b8cbe4;
-  font-size: calc(var(--reader-font) * 26 / 27);
-  line-height: 1.7;
-}
-.st-examplebody .st-prompt {
-  color: #203d65;
-  font-weight: 640;
-}
-.st-examplebody aside {
-  overflow: hidden;
-  background: #f0f5fc;
-  color: #2d4059;
-}
-.st-examplebody aside h3 {
-  display: flex;
-  align-items: center;
-  gap: 8.32px;
-  padding: 8.64px 16px;
-  color: #365b8c;
-  border-bottom: 1px solid #bed0e8;
-  background: #fcfdff;
-  font:
-    710 calc(var(--reader-font) * 1.03) / 1.36 Inter,
-    sans-serif;
-}
-.st-examplebody aside h3 > svg {
-  flex: none;
-  padding: 5px;
-  border-radius: 7px;
-  background: #e5eefb;
-}
-.st-examplebody > .st-btn[target="_blank"] > svg {
-  transform: rotate(-45deg);
-}
-.st-examplebody aside > .rich {
-  padding: 0.74em 16px 0.83em;
-  line-height: 1.63;
-}
-@media (max-width: 720px) {
-  .st-examplebody blockquote {
-    padding-inline: 13.6px;
-  }
+  margin: 0;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  font-size: 0.96em;
 }
 
 .st-examplebody blockquote > ol {
   display: grid;
-  gap: 0.42em;
-  padding-inline-start: 2.25em;
+  gap: 0.5em;
+  margin: 0;
+  padding-inline-start: 2em;
   list-style-type: upper-roman;
 }
-.st-examplebody blockquote li {
-  padding-inline-start: 0.23em;
-}
-.st-examplebody blockquote li + li {
-  margin-block-start: 0.45em;
+
+.st-examplebody blockquote li::marker {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
 }
 
-.st-formula-example .st-examplebody {
-  gap: 16px;
-  padding-block: 16px var(--example-inset);
-  color: #293f5e;
-  font-weight: 430;
+.st-examplebody .st-prompt {
+  color: var(--text);
+  font-weight: var(--weight-strong);
 }
-.st-formula-example .st-prompt {
-  color: inherit;
-  font-weight: 550;
-  line-height: 1.6;
+
+.st-examplebody aside {
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-inline-start: 3px solid var(--area);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+
+.st-examplebody aside h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--line);
+  background: var(--raised);
+  color: var(--text);
+  font: var(--weight-strong) 0.94em / 1.4 var(--font-text);
+}
+
+.st-examplebody aside h3 > svg {
+  color: var(--area);
+}
+
+.st-examplebody aside > .rich {
+  padding: var(--space-3) var(--space-4);
 }

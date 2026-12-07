@@ -1,5 +1,6 @@
 import { QuestionGroup } from "~/features/study/questions";
 import type { useQuiz } from "./controller";
+
 export function QuizForm({ state }: { state: ReturnType<typeof useQuiz> }) {
   const { quiz, score, answers, select, busy, submit } = state;
 
@@ -9,8 +10,8 @@ export function QuizForm({ state }: { state: ReturnType<typeof useQuiz> }) {
 
   return (
     <form
-      onSubmit={(e) => {
-        e.preventDefault();
+      onSubmit={(event) => {
+        event.preventDefault();
         void submit();
       }}
     >
@@ -28,7 +29,7 @@ export function QuizForm({ state }: { state: ReturnType<typeof useQuiz> }) {
       {!score && (
         <button
           type="submit"
-          className="st-btn st-primary"
+          className="button primary"
           disabled={busy || quiz.items.some((i) => !answers[i.id])}
         >
           Corrigir respostas

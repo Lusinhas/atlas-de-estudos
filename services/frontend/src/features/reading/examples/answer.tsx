@@ -16,8 +16,8 @@ export function WorkedAnswer({ text, title }: { text?: string; title?: string })
 
   return (
     <aside className="st-worked-answer">
-      <strong>
-        <Icon name="correct" size={17} />
+      <strong className="eyebrow">
+        <Icon name="correct" size={16} />
         {title}
       </strong>
       {classes.length > 1 ? (

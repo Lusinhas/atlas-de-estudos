@@ -1,0 +1,83 @@
+.st-assessment fieldset [role="status"] {
+  display: grid;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--info-line);
+  border-inline-start-width: 3px;
+  border-radius: var(--radius-m);
+  background: var(--info-surface);
+  color: var(--text-read);
+  font-size: var(--text-ui);
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+.st-assessment fieldset [role="status"] > strong {
+  color: var(--text);
+}
+
+.st-assessment fieldset [role="status"] p {
+  margin: 0;
+}
+
+.st-assessment-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid var(--line);
+  background: var(--sunken);
+  color: var(--text-soft);
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
+
+.st-assessment-note > svg {
+  margin-top: 1px;
+  color: var(--info);
+}
+
+.st-assessment-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0 var(--space-5) var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--warning-line);
+  border-inline-start-width: 3px;
+  border-radius: var(--radius-m);
+  background: var(--warning-surface);
+  color: var(--text);
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+.st-assessment-result > svg {
+  color: var(--warning);
+}
+
+.st-assessment-result[data-passed] {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+}
+
+.st-assessment-result[data-passed] > svg {
+  color: var(--success);
+}
+
+.st-assessment-result > span {
+  flex: 1 1 14rem;
+}
+
+.st-paper.st-assessment {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.st-paper.st-assessment > .button {
+  justify-self: start;
+}

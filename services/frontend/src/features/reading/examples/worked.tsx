@@ -15,10 +15,10 @@ export function Opening({
   definition?: Chapter;
 }) {
   return (
-    <section id="exemplo-guiado" className="st-worked st-box">
-      <header>
+    <section id="exemplo-guiado" className="window st-worked">
+      <header className="st-head">
         <h2>
-          <Icon name="lesson" size={30} />
+          <Icon name="lesson" size={20} />
           Outro exemplo guiado
         </h2>
       </header>
@@ -26,7 +26,7 @@ export function Opening({
         {definition && (
           <dl className="st-worked-definition" id={definition.id}>
             <dt>
-              <Icon name="lesson" size={18} />
+              <Icon name="lesson" size={16} />
               <span>{definition.title}</span>
             </dt>
             <dd>
@@ -85,14 +85,14 @@ export function WorkedChapter({ chapter }: { chapter: Chapter }) {
   };
 
   return (
-    <section id={chapter.id} className="st-worked st-box st-worked-chapter">
-      <header>
+    <section id={chapter.id} className="window st-worked st-worked-chapter">
+      <header className="st-head">
         <Heading id={heading.id}>
-          <Icon name="lesson" size={30} />
+          <Icon name="lesson" size={20} />
           <span>
             {labeled ? (
               <>
-                <small className="st-worked-kind">Exemplo resolvido</small>
+                <span className="eyebrow st-worked-kind">Exemplo resolvido</span>
                 {labeled[1]}
               </>
             ) : (
