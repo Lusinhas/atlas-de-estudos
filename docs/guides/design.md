@@ -30,6 +30,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/` e as cores de área
 | Papel | `--paper`, `--paper-raised`, `--paper-sunken`, `--paper-line`, `--paper-ink` | Figuras e diagramas desenhados para fundo claro em qualquer tema. |
 | Profundidade | `--edge`, `--depth-rest`, `--depth-key`, `--depth-key-hover`, `--depth-key-pressed`, `--depth-raise`, `--depth-float`, `--depth-modal` | Repouso das superfícies, controles, passagem do ponteiro, pressão, cartões erguidos, menus e janelas. |
 | Moldura | `--bar-height`, `--side`, `--sticky-top`, `--page-width`, `--page-gutter`, `--measure`, `--clip-bleed` | Altura da barra, largura do menu lateral, topo das colunas fixas, medida da página e folga dos recortes. |
+| Ritmo | `--gap-page`, `--gap-box`, `--pad-box`, `--gap-stack` | Espaço entre os blocos da página (24 px no computador e 16 px no celular), entre caixas vizinhas (16 e 12 px), dentro das caixas (20 e 16 px) e entre o título e o texto de um bloco (8 px). |
 
 ### Tipografia
 
@@ -45,6 +46,7 @@ Números em tabelas, horários e contagens usam algarismos tabulares. Não use c
 ### Espaço, forma e profundidade
 
 - Use a escala `--space-1` a `--space-20`, baseada em 4 px.
+- O ritmo da página vem dos tokens `--gap-page`, `--gap-box`, `--pad-box` e `--gap-stack`, já aplicados pela moldura (`.page`, `.stack`, `.detail`), pelas caixas (`.sheet`, `.board`, `.panel`, `.window`, `.card`) e pelo `PageHeader`. As áreas não somam margens entre esses blocos: quando precisarem de um agrupamento novo, usem os mesmos tokens.
 - Os raios são `--radius-s` (4 px), `--radius-m` (6 px) e `--radius-l` (8 px). Não use raios maiores.
 - Os controles têm 40 px de altura, ou 44 px no toque; as linhas do menu lateral têm 36 px.
 - Toda superfície em repouso usa `--depth-rest`; controles usam `--depth-key`, com `--depth-key-hover` ao receber o ponteiro e `--depth-key-pressed` na pressão. Cartões navegáveis sobem para `--depth-raise`, menus e gavetas usam `--depth-float` e janelas modais `--depth-modal`.
