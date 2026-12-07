@@ -1215,6 +1215,54 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/practice/reading/index.ts) — Expõe a leitura de blocos, a legenda de fonte e o contrato dos blocos de conteúdo.
 - [structure.ts](../../services/frontend/src/ui/practice/reading/structure.ts) — Descreve a estrutura dos blocos de apoio, incluindo mídia, atribuição, fonte e subitens.
 
+**[ui/scene/](../../services/frontend/src/ui/scene/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/index.ts) — Expõe o componente `Scene`, a ativação `playScenes` para o HTML estático das listagens e o tipo `Model` com os dez objetos de estudo, sem incluir o renderizador no módulo da página.
+
+**[ui/scene/view/](../../services/frontend/src/ui/scene/view/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/view/index.ts) — Expõe o componente das cenas e a ativação em páginas sem hidratação.
+- [scene.tsx](../../services/frontend/src/ui/scene/view/scene.tsx) — Renderiza no servidor a moldura quadrada de `--scene-size`, oculta dos leitores de tela, com o canvas em um quarto do tamanho, e entrega a moldura ao carregador quando o componente monta.
+- [loader.ts](../../services/frontend/src/ui/scene/view/loader.ts) — Espera a cena entrar na tela e o navegador ficar ocioso para importar o renderizador uma única vez, impede ativações duplicadas do mesmo canvas e mantém a caixa vazia quando o módulo ou o `IntersectionObserver` faltam.
+
+**[ui/scene/render/](../../services/frontend/src/ui/scene/render/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/render/index.ts) — Entrada do módulo carregado sob demanda. Valida o modelo, cria o palco, registra-o no relógio compartilhado e devolve a liberação do contexto.
+- [stage.ts](../../services/frontend/src/ui/scene/render/stage.ts) — Abre o contexto WebGL 1 sem antisserrilhamento, lê a paleta dos tokens no próprio canvas, desenha a coreografia, revela o canvas depois do primeiro quadro e refaz os recursos quando o contexto perdido é restaurado.
+- [pipeline.ts](../../services/frontend/src/ui/scene/render/pipeline.ts) — Liga o programa sem consultar o estado logo depois da ligação, acompanha a compilação paralela quando o navegador a oferece e desenha o objeto e as cópias a partir de um único buffer.
+- [inputs.ts](../../services/frontend/src/ui/scene/render/inputs.ts) — Envia a malha intercalada, ativa profundidade e descarte de faces traseiras e conecta atributos, câmera, paleta e as cores de sombra e de brilho.
+- [shader.ts](../../services/frontend/src/ui/scene/render/shader.ts) — Define os shaders GLSL ES 1.0 com normal por face, luz principal, ambiente e de contorno e pontilhado de Bayer 4×4 que reduz o sombreamento a poucas faixas por cor.
+
+**[ui/scene/motion/](../../services/frontend/src/ui/scene/motion/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/motion/index.ts) — Expõe o relógio, a câmera, a coreografia e as regras de agenda dos quadros.
+- [clock.ts](../../services/frontend/src/ui/scene/motion/clock.ts) — Conduz um único laço de quadros para todas as cenas, pausa as que saem da tela e o documento oculto e desenha um só quadro estático enquanto a pessoa preferir movimento reduzido.
+- [policy.ts](../../services/frontend/src/ui/scene/motion/policy.ts) — Decide quando um quadro vence no limite de 30 por segundo, quanto o tempo de cada cena avança depois de uma pausa e quais cenas precisam de desenho.
+- [orbit.ts](../../services/frontend/src/ui/scene/motion/orbit.ts) — Calcula, sem alocar memória a cada quadro, o giro, a inclinação e a flutuação do objeto principal e as órbitas das quatro cópias menores e mais escuras.
+- [matrix.ts](../../services/frontend/src/ui/scene/motion/matrix.ts) — Compõe as matrizes de pose e a perspectiva da câmera que enquadra o objeto e as órbitas.
+
+**[ui/scene/geometry/](../../services/frontend/src/ui/scene/geometry/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/geometry/index.ts) — Expõe a malha, os sólidos, a esfera e o formato intercalado dos vértices.
+- [mesh.ts](../../services/frontend/src/ui/scene/geometry/mesh.ts) — Acumula triângulos com posição, normal por face e tom, aplicando a posição, a rotação e a escala de cada peça.
+- [bounds.ts](../../services/frontend/src/ui/scene/geometry/bounds.ts) — Centraliza a malha pela caixa envolvente e a inscreve na esfera unitária.
+- [solids.ts](../../services/frontend/src/ui/scene/geometry/solids.ts) — Gera caixas, sólidos de revolução com tom por trecho, anéis e tubos em arco, sempre com as faces voltadas para fora.
+- [sphere.ts](../../services/frontend/src/ui/scene/geometry/sphere.ts) — Subdivide o icosaedro e escolhe o tom de cada face pela direção do seu centro.
+
+**[ui/scene/models/](../../services/frontend/src/ui/scene/models/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/models/index.ts) — Lista os dez modelos, recusa nomes desconhecidos e constrói a malha normalizada de cada um.
+- [paper.ts](../../services/frontend/src/ui/scene/models/paper.ts) — Modela o livro de capa dura com miolo e fita, o caderno de espiral com elástico e a prancheta com prendedor, marcas de conferência e linhas.
+- [tools.ts](../../services/frontend/src/ui/scene/models/tools.ts) — Modela o lápis sextavado, a lupa, o cadeado e a engrenagem.
+- [round.ts](../../services/frontend/src/ui/scene/models/round.ts) — Modela o cronômetro com mostrador, ponteiros e coroa e o alvo de anéis concêntricos com um dardo cravado.
+- [globe.ts](../../services/frontend/src/ui/scene/models/globe.ts) — Modela o globo icosaédrico com continentes, meridiano inclinado e base.
+
+**[ui/scene/palette/](../../services/frontend/src/ui/scene/palette/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/palette/index.ts) — Expõe as posições de tom e a leitura das cores dos tokens.
+- [tone.ts](../../services/frontend/src/ui/scene/palette/tone.ts) — Define as posições de tom compartilhadas pelos modelos, pela paleta e pelo shader.
+- [color.ts](../../services/frontend/src/ui/scene/palette/color.ts) — Lê `--area`, `--paper`, `--text-soft`, `--surface` e `--select` em hexadecimal, `rgb()` ou `color(srgb)` e deriva da área os tons escuro e claro.
+
 **[ui/text/](../../services/frontend/src/ui/text/)**
 
 - [deferred.ts](../../services/frontend/src/ui/text/deferred.ts) — Carrega os renderizadores de Markdown e notação matemática sob demanda no cliente.

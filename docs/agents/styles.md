@@ -429,7 +429,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, o rodapé e as interações, antes das folhas de cada área.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, o rodapé, as interações e as cenas 3D, antes das folhas de cada área.
 
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
@@ -497,3 +497,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha.
 - [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos ativos ou rascunhos, anima sua entrada e respeita a preferência de movimento reduzido.
 - [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório em janela com faixa de tom, contagem visual do tempo e saída lateral.
+
+### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
+
+- [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D por último na folha compartilhada.
+- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Reserva a caixa quadrada de `--scene-size`, amplia o canvas com `image-rendering: pixelated`, envolve a silhueta com o brilho `--glow-title` da área e revela o canvas com `--duration-slow` depois do primeiro quadro.

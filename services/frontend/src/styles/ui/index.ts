@@ -7,3 +7,4 @@ import "./header";
 import "./transitions";
 import "./footer";
 import "./interaction";
+import "./scene";
