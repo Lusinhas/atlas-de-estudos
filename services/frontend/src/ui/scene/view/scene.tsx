@@ -16,7 +16,7 @@ export function Scene(props: SceneProps) {
   const frame = useRef<HTMLDivElement>(null);
   const width = props.width ?? props.size ?? 240;
   const height = props.height ?? props.size ?? width;
-  const settings = resolve(props.model, props, width);
+  const settings = resolve(props.model, props);
   const { model, preset, still, orbit, floor, grain } = settings;
 
   useEffect(() => {

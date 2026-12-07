@@ -1,7 +1,7 @@
 import { createElement, Fragment } from "react";
 import type { StudentSession } from "~/features/identity/session";
 import { Notebook, Questions } from "./about";
-import { Paths, Welcome } from "./landing";
+import { Dash, Paths, Welcome } from "./landing";
 
 type HomeAccess = Partial<
   Pick<StudentSession, "accessRequired" | "authenticated" | "registrationOpen">
@@ -14,8 +14,9 @@ export function Home({ data }: { data?: unknown } = {}) {
   return createElement(
     Fragment,
     null,
-    createElement(Welcome, { guest: !!access && !access.authenticated }),
+    createElement(Dash, { guest: !!access && !access.authenticated }),
     createElement(Paths),
+    createElement(Welcome, { guest: !!access && !access.authenticated }),
     createElement(Notebook),
     createElement(Questions, { access }),
   );

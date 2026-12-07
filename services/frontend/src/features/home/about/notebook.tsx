@@ -1,5 +1,5 @@
-import { Band } from "~/features/home/landing";
 import { ButtonLink, Icon } from "~/ui/elements";
+import { Scene } from "~/ui/scene";
 
 const items = [
   ["edit", "Anotações de aula", "Suas ideias junto da leitura."],
@@ -9,36 +9,38 @@ const items = [
 
 export function Notebook() {
   return (
-    <Band
-      id="caderno-titulo"
-      area="notebook"
-      model="notebook"
-      label="meu caderno"
-      title="Leve seu caderno."
-      heading="h2"
-      tone="paper"
-      labelled
+    <section
+      className="notebook-band"
+      data-area="notebook"
+      aria-labelledby="caderno-titulo"
     >
-      <p className="band-text">
-        Reúna respostas, anotações e rascunhos. Ao trocar de aparelho, leve seu
-        progresso com a frase de sincronização.
-      </p>
-      <ul className="band-list">
-        {items.map(([icon, name, text]) => (
-          <li key={icon}>
-            <span className="band-glyph">
-              <Icon name={icon} size={16} />
-            </span>
-            <span>
-              <strong>{name}</strong>
-              <small>{text}</small>
-            </span>
-          </li>
-        ))}
-      </ul>
-      <ButtonLink href="/caderno" primary press>
-        Conhecer o caderno <Icon name="arrow" size={16} />
-      </ButtonLink>
-    </Band>
+      <div className="wrap notebook-grid">
+        <div className="notebook-copy">
+          <p className="band-label">Meu caderno</p>
+          <h2 id="caderno-titulo">Leve seu caderno.</h2>
+          <p className="band-text">
+            Reúna respostas, anotações e rascunhos. Ao trocar de aparelho, leve seu
+            progresso com a frase de sincronização.
+          </p>
+          <ul className="notebook-list">
+            {items.map(([icon, name, text]) => (
+              <li key={icon}>
+                <Icon name={icon} size={20} />
+                <span>
+                  <strong>{name}</strong>
+                  <small>{text}</small>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <ButtonLink href="/caderno" primary press>
+            Conhecer o caderno <Icon name="arrow" size={16} />
+          </ButtonLink>
+        </div>
+        <div className="notebook-sheet" aria-hidden="true">
+          <Scene model="notebook" size={320} />
+        </div>
+      </div>
+    </section>
   );
 }

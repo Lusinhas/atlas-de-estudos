@@ -1,34 +1,43 @@
 @media (prefers-reduced-motion: no-preference) {
+  .welcome-copy > *,
   .welcome-stage {
-    animation: atlas-fade var(--duration-page) var(--ease-out) backwards;
+    animation: home-rise var(--duration-page) var(--ease-snap) both;
   }
 
-  .welcome-copy > h1 {
-    animation: welcome-lift var(--duration-page) var(--ease-out) backwards;
+  .welcome-copy > :nth-child(2) {
+    animation-duration: calc(var(--duration-page) - var(--stagger) * 2);
+    animation-delay: calc(var(--stagger) * 2);
   }
 
-  .welcome-copy > :not(h1) {
-    animation: atlas-rise calc(var(--duration-page) - var(--duration-instant))
-      var(--ease-out) var(--duration-instant) backwards;
+  .welcome-copy > :nth-child(3) {
+    animation-duration: calc(var(--duration-page) - var(--stagger) * 4);
+    animation-delay: calc(var(--stagger) * 4);
   }
 
-  .welcome h1 em::after {
-    animation: welcome-cursor var(--cadence-blink) steps(1, end) 4;
+  .welcome-stage {
+    animation-name: home-fade;
+  }
+
+  .welcome h2 em {
+    animation: home-mark var(--duration-slow) var(--ease-out) var(--duration-quick) both;
   }
 }
 
-:root[data-motion="paused"] .welcome h1 em::after {
-  animation-name: none;
-}
-
-@keyframes welcome-lift {
+@keyframes home-rise {
   from {
-    translate: 0 6px;
+    opacity: 0;
+    translate: 0 var(--space-2);
   }
 }
 
-@keyframes welcome-cursor {
-  50% {
+@keyframes home-fade {
+  from {
     opacity: 0;
+  }
+}
+
+@keyframes home-mark {
+  from {
+    background-size: 0 0.34em;
   }
 }

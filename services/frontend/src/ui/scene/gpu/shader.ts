@@ -65,7 +65,7 @@ void main() {
       discard;
     }
   }
-  float band = floor(light * shade * 4.0 + 0.5 + (bayer - 0.47) * 0.5) / 4.0;
+  float band = floor(light * shade * 12.0 + 0.5 + (bayer - 0.47) * 0.35) / 12.0;
   vec3 lit = mix(ink, base, min(band, 1.0));
   gl_FragColor = vec4(mix(lit, glow, clamp(band - 1.0, 0.0, 1.0) * 0.8), 1.0);
 }`;

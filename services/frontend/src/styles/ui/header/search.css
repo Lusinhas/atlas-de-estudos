@@ -1,10 +1,9 @@
 .global-search {
   position: relative;
   inset: auto;
-  flex: 1 1 auto;
   display: block;
-  width: auto;
-  max-width: 40rem;
+  width: min(38rem, calc(100vw - 2 * var(--bar-side) - 4 * var(--space-4)));
+  max-width: none;
   min-width: 0;
   height: auto;
   margin: 0;
@@ -121,6 +120,7 @@
   .global-search:popover-open {
     position: fixed;
     inset: 0 0 auto;
+    width: auto;
     max-width: none;
     padding: var(--space-2) var(--space-3);
     border-bottom: 1px solid var(--line-strong);

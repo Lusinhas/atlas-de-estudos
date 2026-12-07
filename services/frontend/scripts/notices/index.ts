@@ -10,7 +10,7 @@ export async function writeNotices(builds: Bun.BuildOutput[]) {
     "Atlas de Estudos",
     await Bun.file("../../LICENSE").text(),
     "IBM Plex Sans · /fonts/plex/OFL.txt",
-    "Source Serif 4 · /fonts/serif/OFL.txt",
+    "Instrument Sans · /fonts/instrument/OFL.txt",
     "Ícones IBM Carbon · Copyright IBM Corp. 2016, 2023 · /icons/LICENSE.txt",
     "Fontes matemáticas KaTeX · /math/fonts/OFL.txt",
     "Ilustrações · /art/credits.txt",

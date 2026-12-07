@@ -10,7 +10,7 @@ export type Choice = {
   grain?: number;
 };
 
-export function resolve(model: Model, choice: Choice, width: number): Settings {
+export function resolve(model: Model, choice: Choice): Settings {
   const preset = choice.preset ?? "band";
   const still = choice.still ?? false;
 
@@ -19,8 +19,8 @@ export function resolve(model: Model, choice: Choice, width: number): Settings {
     preset,
     still,
     orbit: !still && (choice.orbit ?? preset === "band"),
-    floor: choice.floor ?? (preset === "hero" && !still),
-    grain: choice.grain ?? texture(preset, still, width),
+    floor: choice.floor ?? false,
+    grain: choice.grain ?? 1,
   };
 }
 
@@ -33,14 +33,6 @@ export function marks(settings: Settings) {
     "data-floor": flag(settings.floor),
     "data-grain": settings.grain,
   };
-}
-
-function texture(preset: Preset, still: boolean, width: number) {
-  if (still) {
-    return width < 96 ? 2 : 3;
-  }
-
-  return preset === "hero" ? 3 : 4;
 }
 
 function flag(on: boolean) {

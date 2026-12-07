@@ -14,7 +14,7 @@
 [data-moving] .tab[data-arriving] {
   z-index: 1;
   background: transparent;
-  color: var(--select-ink);
+  color: var(--text);
   transition: color var(--duration-instant) var(--ease-out) var(--duration-base);
 }
 

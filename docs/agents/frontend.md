@@ -269,22 +269,23 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/home/](../../services/frontend/src/features/home/)**
 
-- [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe a capa, os caminhos de estudo, a apresentação do caderno e as perguntas frequentes.
+- [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe o painel de estudo, os caminhos, a apresentação do Atlas, a do caderno e as perguntas frequentes.
 
 **[features/home/about/](../../services/frontend/src/features/home/about/)**
 
 - [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e créditos, considerando o estado da conta.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
-- [notebook.tsx](../../services/frontend/src/features/home/about/notebook.tsx) — Apresenta o caderno numa faixa clara com o caderno 3D, os tipos de registro guardados e o acesso ao caderno.
+- [notebook.tsx](../../services/frontend/src/features/home/about/notebook.tsx) — Apresenta o caderno com o caderno 3D sobre papel pautado, os tipos de registro guardados e o acesso ao caderno.
 - [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Renderiza as perguntas frequentes e oferece os créditos das ilustrações na seção Sobre o Atlas.
+- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** com os três registros mais recentes do caderno que têm destino, lidos no navegador depois da hidratação; sem registros, não aparece.
 
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
 
-- [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe a abertura, as faixas dos caminhos e o componente de faixa usado também pelo caderno.
-- [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta uma faixa com o objeto 3D da área, título, linha de apoio e conteúdo, no tom escuro ou claro.
-- [marquee.tsx](../../services/frontend/src/features/home/landing/marquee.tsx) — Repete quatro vezes os nomes das seções em cada metade da faixa decorativa, para cobrir telas de até 2560 px, e a esconde das tecnologias assistivas.
-- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Alterna as faixas de Aulas, Questões, Provas, Redações e Treinos com o objeto, a descrição e a ação de cada área.
-- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta a caixa com a pilha de livros em 3D, o título, a descrição, as ações e a faixa corrida da capa, com o cadeado e o convite para entrar quando o visitante precisa de conta.
+- [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe o painel de estudo, os caminhos, o cartão de caminho e a apresentação do Atlas.
+- [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta o cartão de um caminho: o ícone 3D parado da área, o título, a linha de apoio e a seta, com o cartão inteiro como link.
+- [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início com **O que você quer estudar hoje?**, o convite para entrar quando o acervo exige conta, a busca do acervo em destaque com atalhos para as seções e **Continuar estudando**.
+- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Lista os cartões de Aulas, Questões, Simulados, Redações e Treinos em **Comece por um caminho**.
+- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas com o título “Seu mundo de estudos.”, o marca-texto sob “estudos.”, a descrição, **Explorar aulas** e **Conhecer o Atlas** e a pilha de livros 3D sobre papel pautado, com o cadeado quando o visitante precisa de conta.
 
 </details>
 

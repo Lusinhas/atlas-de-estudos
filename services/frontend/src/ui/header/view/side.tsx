@@ -57,25 +57,53 @@ function Sections({ current }: { current?: string }) {
 function Item({ section, current }: { section: Section; current?: string }) {
   const child = section.children?.find(([href]) => href === current);
   const active = !child && section.href === current;
+  const link = (
+    <Link
+      href={section.href}
+      label={section.label}
+      icon={section.icon}
+      current={active}
+      within={!!child}
+      tip={!section.children}
+    />
+  );
+
+  if (!section.children) {
+    return <li>{link}</li>;
+  }
+
+  const id = `secoes${section.href.replaceAll("/", "-")}`;
+  const inside = !!child || active;
 
   return (
-    <li>
-      <Link
-        href={section.href}
-        label={section.label}
-        icon={section.icon}
-        current={active}
-        within={!!child}
-      />
-      {section.children && (
-        <ul className="side-sub">
-          {section.children.map(([href, label]) => (
-            <li key={href}>
-              <Link href={href} label={label} current={child?.[0] === href} />
-            </li>
-          ))}
-        </ul>
-      )}
+    <li className="side-group" data-current={inside || undefined}>
+      <div className="side-row">
+        {link}
+        <button
+          type="button"
+          className="side-more"
+          aria-expanded={inside}
+          aria-controls={id}
+          aria-label={`Subseções de ${section.label}`}
+          data-side-more=""
+        >
+          <Icon name="down" size={16} />
+        </button>
+      </div>
+      <div className="side-sub-wrap" id={id}>
+        <div className="side-sub-inner">
+          <p className="side-sub-title" aria-hidden="true">
+            {section.label}
+          </p>
+          <ul className="side-sub">
+            {section.children.map(([href, label]) => (
+              <li key={href}>
+                <Link href={href} label={label} current={child?.[0] === href} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
     </li>
   );
 }
@@ -86,15 +114,16 @@ interface LinkProps {
   icon?: string;
   current: boolean;
   within?: boolean;
+  tip?: boolean;
 }
 
-function Link({ href, label, icon, current, within: open }: LinkProps) {
+function Link({ href, label, icon, current, within: open, tip }: LinkProps) {
   return (
     <a
       href={href}
       className={icon ? "tab side-link" : "tab side-sublink"}
       aria-current={current ? "page" : undefined}
-      data-tip={icon ? label : undefined}
+      data-tip={tip ? label : undefined}
       data-open={open || undefined}
     >
       {current && <i className="tab-mark" aria-hidden="true" />}

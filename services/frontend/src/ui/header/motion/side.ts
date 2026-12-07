@@ -9,8 +9,11 @@ export function watchSide() {
 
   document.addEventListener("click", (event) => {
     const target = event.target instanceof Element ? event.target : null;
+    const more = target?.closest<HTMLElement>("[data-side-more]");
 
-    if (target?.closest("[data-side-toggle]")) {
+    if (more) {
+      reveal(more);
+    } else if (target?.closest("[data-side-toggle]")) {
       const next = root.dataset.menu === "collapsed" ? "expanded" : "collapsed";
 
       apply(root, next);
@@ -23,6 +26,15 @@ export function watchSide() {
       apply(root, event.newValue === "collapsed" ? "collapsed" : "expanded");
     }
   });
+}
+
+function reveal(button: HTMLElement) {
+  const group = button.closest<HTMLElement>(".side-group");
+  const open = button.getAttribute("aria-expanded") !== "true";
+
+  button.setAttribute("aria-expanded", String(open));
+  group?.toggleAttribute("data-open", open);
+  group?.toggleAttribute("data-closed", !open);
 }
 
 function apply(root: HTMLElement, menu: Menu) {

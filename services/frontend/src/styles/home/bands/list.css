@@ -1,36 +1,33 @@
-.band-list {
+.notebook-list {
   display: grid;
-  gap: var(--space-3);
+  gap: var(--space-1);
+  width: 100%;
+  max-width: 34rem;
   margin: var(--space-1) 0 var(--space-2);
   padding: 0;
   list-style: none;
 }
 
-.band-list li {
+.notebook-list li {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
   gap: var(--space-3);
+  padding-block: var(--space-2);
+  border-bottom: 1px solid var(--line);
 }
 
-.band-list strong {
+.notebook-list .icon {
+  margin-top: 2px;
+  color: var(--area);
+}
+
+.notebook-list strong {
   display: block;
-  color: var(--text);
-  font-weight: var(--weight-strong);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
 }
 
-.band-list small {
+.notebook-list small {
   color: var(--text-soft);
   font-size: var(--size-small);
-}
-
-.band-glyph {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--raised);
-  color: var(--blue-500);
 }

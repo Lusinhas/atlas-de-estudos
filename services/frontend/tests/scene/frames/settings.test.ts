@@ -3,26 +3,25 @@ import { floored, lowest } from "~/ui/scene/gpu";
 import { fit } from "~/ui/scene/render/raster";
 import { marks, resolve } from "~/ui/scene/view/settings";
 
-test("as predefinições escolhem órbitas, chão e grão quando a página não informa", () => {
-  expect(resolve("book", {}, 384)).toEqual({
+test("as predefinições escolhem órbitas e chão e desenham na resolução da caixa", () => {
+  expect(resolve("book", {})).toEqual({
     model: "book",
     preset: "band",
     still: false,
     orbit: true,
     floor: false,
-    grain: 4,
+    grain: 1,
   });
-  expect(resolve("stack", { preset: "hero" }, 560)).toMatchObject({
+  expect(resolve("stack", { preset: "hero" })).toMatchObject({
     orbit: false,
-    floor: true,
-    grain: 3,
+    floor: false,
+    grain: 1,
   });
-  expect(resolve("flask", { still: true }, 64)).toMatchObject({
+  expect(resolve("flask", { still: true })).toMatchObject({
     orbit: false,
-    grain: 2,
+    grain: 1,
   });
-  expect(resolve("flask", { still: true }, 128)).toMatchObject({ grain: 3 });
-  expect(resolve("gear", { orbit: false, floor: true, grain: 5 }, 240)).toMatchObject({
+  expect(resolve("gear", { orbit: false, floor: true, grain: 5 })).toMatchObject({
     orbit: false,
     floor: true,
     grain: 5,
@@ -30,23 +29,23 @@ test("as predefinições escolhem órbitas, chão e grão quando a página não 
 });
 
 test("os atributos do HTML registram o modelo, a predefinição e o grão", () => {
-  expect(marks(resolve("book", {}, 384))).toEqual({
+  expect(marks(resolve("book", {}))).toEqual({
     "data-scene": "book",
     "data-preset": undefined,
     "data-still": undefined,
     "data-orbit": "",
     "data-floor": undefined,
-    "data-grain": 4,
+    "data-grain": 1,
   });
-  expect(marks(resolve("stack", { preset: "hero" }, 560))).toMatchObject({
+  expect(marks(resolve("stack", { preset: "hero", floor: true }))).toMatchObject({
     "data-preset": "hero",
     "data-orbit": undefined,
     "data-floor": "",
-    "data-grain": 3,
+    "data-grain": 1,
   });
-  expect(marks(resolve("flask", { still: true }, 64))).toMatchObject({
+  expect(marks(resolve("flask", { still: true }))).toMatchObject({
     "data-still": "",
-    "data-grain": 2,
+    "data-grain": 1,
   });
 });
 

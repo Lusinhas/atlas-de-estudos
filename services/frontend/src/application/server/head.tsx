@@ -15,11 +15,17 @@ interface HeadProps {
 const summary =
   "Aulas, questões comentadas e provas dos vestibulares brasileiros para entender, " +
   "praticar e revisar.";
-const fonts = ["/fonts/plex/normal.woff2", "/fonts/serif/semibold.woff2"];
+const fonts = ["/fonts/plex/normal.woff2", "/fonts/instrument/normal.woff2"];
 const transitions =
   "@media (prefers-reduced-motion: no-preference) {" +
   " @view-transition { navigation: auto; types: atlas-navigation; } }";
 const arrival = "(prefers-reduced-motion: no-preference)";
+const scriptless =
+  "@media (max-width: 1023px), (min-width: 1280px) {" +
+  " html:not([data-menu='collapsed']) .side .side-sub-wrap" +
+  " { grid-template-rows: 1fr; visibility: visible; }" +
+  " html .side .side-sub-inner { opacity: 1; }" +
+  " html .side .side-more { display: none; } }";
 const mathPattern = /\$|\\[[(]|\[math\]/i;
 
 export function Head({ page, view, listing, theme = "system" }: HeadProps) {
@@ -33,6 +39,9 @@ export function Head({ page, view, listing, theme = "system" }: HeadProps) {
       <meta name="description" content={summary} />
       <Scheme theme={theme} />
       <style>{transitions}</style>
+      <noscript>
+        <style>{scriptless}</style>
+      </noscript>
       <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
       <Fonts />
       <link rel="stylesheet" href="/math/katex.min.css" media={math} data-math="" />

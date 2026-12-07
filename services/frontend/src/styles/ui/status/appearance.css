@@ -1,6 +1,7 @@
 .appearance {
   display: grid;
   gap: var(--space-1);
+  min-width: 17rem;
   padding-bottom: var(--space-1);
 }
 

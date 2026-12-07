@@ -1,19 +1,19 @@
 .faq-items {
   overflow: clip;
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-l);
   background: var(--surface);
 }
 
 .faq-items > h3 {
   padding: var(--space-3) var(--space-5);
-  border-bottom: 1px solid var(--line-strong);
-  background: var(--sunken);
-  font: 400 var(--display-s) / 1 var(--font-display);
+  border-bottom: 1px solid var(--line);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
 }
 
 .faq-items details {
-  --panel-open-surface: var(--raised);
+  --panel-open-surface: var(--sunken);
 }
 
 .faq-items details + details {
@@ -27,9 +27,9 @@
   gap: var(--space-4);
   min-height: 56px;
   padding: var(--space-2) var(--space-5);
-  font-weight: var(--weight-strong);
+  font: var(--weight-medium) var(--size-body) / 1.35 var(--font-ui);
   list-style: none;
-  transition: background-color var(--duration-quick) var(--ease-out);
+  transition: background-color var(--tint-time) var(--ease-out);
 }
 
 .faq-items summary::-webkit-details-marker {
@@ -38,15 +38,15 @@
 
 .faq-items summary:hover,
 .faq-items details[open] > summary {
-  background: var(--raised);
+  background: var(--sunken);
 }
 
-.faq-items summary > svg:last-child {
+.faq-items summary > .icon:last-child {
   color: var(--text-faint);
-  transition: rotate var(--duration-slow) var(--ease-out);
+  transition: rotate var(--duration-slow) var(--ease-snap);
 }
 
-.faq-items details[open] > summary > svg:last-child {
+.faq-items details[open] > summary > .icon:last-child {
   rotate: 180deg;
 }
 
@@ -58,21 +58,20 @@
 
 .faq-icon {
   display: grid;
-  place-items: center;
   flex: none;
+  place-items: center;
   width: 32px;
   height: 32px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--sunken);
-  color: var(--blue-300);
+  border-radius: var(--radius-m);
+  background: var(--accent-surface);
+  color: var(--accent);
 }
 
 .faq-answer {
   display: grid;
   justify-items: start;
   gap: var(--space-3);
-  padding: var(--space-2) var(--space-5) var(--space-5) calc(var(--space-5) + 44px);
+  padding: var(--space-1) var(--space-5) var(--space-5) calc(var(--space-5) + 44px);
   color: var(--text-soft);
 }
 

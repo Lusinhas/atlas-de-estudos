@@ -1,9 +1,9 @@
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-3);
   min-height: 40px;
-  padding-inline: var(--space-1);
+  padding: var(--space-1);
   border-radius: var(--radius-m);
   color: var(--text);
   text-decoration: none;
@@ -11,22 +11,25 @@
 }
 
 .brand img {
-  width: 28px;
-  height: 28px;
+  flex: none;
+  width: 32px;
+  height: 32px;
 }
 
 .brand-name {
-  display: inline-flex;
-  align-items: baseline;
-  gap: var(--space-2);
-  font: var(--weight-display) 1.3125rem / 1 var(--font-display);
-  letter-spacing: var(--tracking-display);
+  display: grid;
+  align-content: center;
+  gap: 2px;
+  height: 32px;
+  font: var(--weight-display) 1.1875rem / 18px var(--font-display);
+  letter-spacing: -0.01em;
 }
 
 .brand-name small {
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-small) / 1 var(--font-ui);
-  letter-spacing: 0;
+  display: block;
+  color: var(--text-soft);
+  font: var(--weight-medium) 0.6875rem / 12px var(--font-ui);
+  letter-spacing: 0.04em;
 }
 
 .brand:hover {

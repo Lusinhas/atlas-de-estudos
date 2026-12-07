@@ -1,3 +1,15 @@
+:root {
+  --scene-ink: light-dark(#26324d, #11151c);
+  --scene-white: #f6f8fb;
+  --scene-metal: #8c97ab;
+  --scene-blue: #3d6af0;
+  --scene-sky: #9ab8ff;
+  --scene-navy: #1b2f73;
+  --scene-amber: #f2b84b;
+  --scene-leaf: #4fbf7f;
+  --scene-rose: #f07f93;
+}
+
 .scene {
   display: block;
   flex: 0 1 auto;
@@ -12,7 +24,6 @@
   display: block;
   inline-size: 100%;
   block-size: 100%;
-  image-rendering: pixelated;
   opacity: 0;
   transition: opacity var(--duration-slow) var(--ease-out);
 }

@@ -10,6 +10,7 @@ import "./board";
 import "./strip";
 import "./brand";
 import "./header";
+import "./sidebar";
 import "./marks";
 import "./status";
 import "./transitions";

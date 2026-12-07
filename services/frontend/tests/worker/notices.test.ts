@@ -12,7 +12,7 @@ test("os avisos podem ser lidos com o backend indisponível", async () => {
     "/licenses.txt",
     "/math/fonts/OFL.txt",
     "/fonts/plex/OFL.txt",
-    "/fonts/serif/OFL.txt",
+    "/fonts/instrument/OFL.txt",
     "/icons/LICENSE.txt",
     "/art/credits.txt",
   ];

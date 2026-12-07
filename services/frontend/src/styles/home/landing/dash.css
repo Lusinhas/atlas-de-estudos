@@ -1,0 +1,84 @@
+.dash {
+  padding-block: var(--space-16) var(--space-12);
+}
+
+.dash-column {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 48rem;
+}
+
+.dash h1 {
+  margin-bottom: var(--space-3);
+  font-size: var(--display-m);
+  text-align: center;
+}
+
+.dash-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+}
+
+.composer {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-key);
+  transition:
+    border-color var(--tint-time) var(--ease-out),
+    box-shadow var(--tint-time) var(--ease-out);
+}
+
+.composer:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-surface);
+}
+
+.composer input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 var(--space-2);
+  border: 0;
+  background: none;
+  font-size: var(--size-lead);
+  box-shadow: none;
+}
+
+.composer input:focus-visible {
+  outline: none;
+}
+
+.composer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+@media (max-width: 720px) {
+  .dash {
+    padding-block: var(--space-8);
+  }
+
+  .dash h1 {
+    font-size: var(--display-s);
+    text-align: left;
+  }
+
+  .composer-bar > .button {
+    width: 100%;
+  }
+}

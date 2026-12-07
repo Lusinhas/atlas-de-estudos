@@ -51,9 +51,16 @@
 
 .menu-label {
   display: block;
-  padding: var(--space-2) var(--space-2) var(--space-1);
+  padding: var(--space-1) var(--space-2) var(--space-2);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-small) / 1.3 var(--font-ui);
+  font: var(--weight-strong) var(--size-small) / 1.3 var(--font-ui);
+}
+
+.menu-label:not(:first-child),
+.appearance-themes + .menu-label {
+  margin-top: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
 }
 
 .menu-item {
