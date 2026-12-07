@@ -4,11 +4,6 @@ import { Icon } from "~/ui/elements";
 import { paintTabs } from "~/ui/marks";
 import { groups, sections } from "./sections";
 
-export interface Step {
-  label: string;
-  href?: string;
-}
-
 interface LinkProps {
   href: string;
   label: string;
@@ -69,23 +64,4 @@ function useRail() {
   }, []);
 
   return rail;
-}
-
-export function Trail({ steps }: { steps: Step[] }) {
-  const trail: Step[] = [{ label: "Início", href: "/" }, ...steps];
-
-  return (
-    <nav className="crumb" aria-label="Caminho da página">
-      {trail.map((step, index) => (
-        <Fragment key={step.label}>
-          {index > 0 && <span aria-hidden="true">/</span>}
-          {step.href && index < trail.length - 1 ? (
-            <a href={step.href}>{step.label}</a>
-          ) : (
-            <span aria-current="page">{step.label}</span>
-          )}
-        </Fragment>
-      ))}
-    </nav>
-  );
 }

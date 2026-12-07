@@ -166,13 +166,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
 - [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial com a faixa de título, o diretório do acervo em linhas agrupadas e a conta editorial.
 - [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe o caminho, a faixa de título com as ações, a faixa de áreas, o conteúdo e a conta de cada área editorial.
-- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define título, sobretítulo, descrição, ações e caminho de cada área e usa o título do registro na faixa da edição.
+- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define título, sobretítulo, descrição, ações e caminho de cada área. O caminho usa o título de cada página e termina na página atual, e o título do registro aparece na faixa e no caminho da edição.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
-- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as áreas, a navegação, o diretório, o caminho e a barra de busca editorial.
+- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as áreas, a navegação, o diretório e a barra de busca editorial.
 - [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara títulos, ícones, descrições e grupos das áreas e reserva a administração ao cargo autorizado.
-- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as áreas em uma faixa de abas horizontal com divisores de grupo, centraliza a área atual, pinta a seleção com a marca compartilhada das faixas e monta o caminho da página.
+- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as áreas em uma faixa de abas horizontal com divisores de grupo, centraliza a área atual e pinta a seleção com a marca compartilhada das faixas.
 - [directory.tsx](../../services/frontend/src/features/editor/navigation/directory.tsx) — Lista as coleções e as ferramentas em linhas navegáveis agrupadas no painel inicial.
 - [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a faixa de busca por termo e a paginação com a posição atual das listas editoriais.
 
@@ -1203,7 +1203,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, os links, a ordem das seções, o comportamento do menu e a observação da conexão.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, os links, a ordem e os nomes das seções, o comportamento do menu e a observação da conexão.
 
 **[ui/header/motion/](../../services/frontend/src/ui/header/motion/)**
 
@@ -1213,7 +1213,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
 - [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação.
-- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções, os atalhos pessoais, os atalhos compactos, a ordem usada na chegada das páginas e o rótulo de retorno das páginas de erro.
+- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções, os atalhos pessoais, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a ordem usada na chegada das páginas.
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
 

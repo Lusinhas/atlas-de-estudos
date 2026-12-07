@@ -2,14 +2,14 @@ import {
   areas,
   collections,
   type Section,
-  type Step,
   sections,
 } from "~/features/editor/navigation";
 import { recordDisplay } from "~/features/editor/records/display";
 import type { EditorState } from "~/features/editor/session";
 import { Icon } from "~/ui/elements";
+import type { CrumbStep } from "~/ui/page";
 
-const home: Step = { label: "Área editorial", href: "/admin" };
+const home: CrumbStep = { label: "Administração do Atlas", href: "/admin" };
 const creatable = new Set<string>(collections);
 const hints = "Prepare a ajuda que o estudante poderá abrir durante a resolução.";
 
@@ -51,7 +51,7 @@ export function intro(state: EditorState, key?: Section) {
 
   const record = state.item && recordDisplay(key, state.item).title;
   const description = record ? undefined : "Preencha os campos do novo registro.";
-  const heading = record || (state.item ? "Editar registro" : "Novo registro");
+  const heading = recordTitle(state, key);
 
   return { title: heading, eyebrow: title, description, area: areas[key] };
 }
@@ -66,25 +66,25 @@ function group(key: Section) {
   return restricted ? "Administração" : "Ferramenta do acervo";
 }
 
-export function steps(state: EditorState, key?: Section): Step[] {
+export function steps(state: EditorState, key?: Section): CrumbStep[] {
   if (!key) {
     return [home, { label: "Conta editorial" }];
   }
 
   const collection = { label: sections[key][0], href: `/admin/${key}` };
-  const record = `/admin/${key}/${encodeURIComponent(state.id)}`;
+  const record = { label: recordTitle(state, key) };
 
   if (state.mode === "pistas") {
-    const label = `Questão ${String(state.item?.number ?? "")}`.trim();
+    const href = `/admin/${key}/${encodeURIComponent(state.id)}`;
 
-    return [home, collection, { label, href: record }, { label: "Pistas" }];
+    return [home, collection, { ...record, href }, { label: "Editar pistas" }];
   }
 
-  if (state.id) {
-    const label = state.item ? "Editar registro" : "Novo registro";
+  return state.id ? [home, collection, record] : [home, { label: collection.label }];
+}
 
-    return [home, collection, { label }];
-  }
+function recordTitle(state: EditorState, key: Section) {
+  const record = state.item && recordDisplay(key, state.item).title;
 
-  return [home, { label: collection.label }];
+  return record || (state.item ? "Editar registro" : "Novo registro");
 }

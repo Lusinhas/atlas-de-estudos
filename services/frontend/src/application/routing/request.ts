@@ -1,5 +1,5 @@
 import { readerPath } from "~/features/notebook/worker/policy";
-import { problemTitle, sectionLink } from "~/ui";
+import { problemTitle, sectionLink, sectionNames } from "~/ui";
 
 export interface Snapshot {
   url: string;
@@ -11,15 +11,6 @@ export interface Snapshot {
 }
 
 const titles: Record<string, string> = {
-  aulas: "Biblioteca de aulas",
-  busca: "Busca no acervo",
-  questoes: "Banco de questões",
-  provas: "Arquivo de provas",
-  redacoes: "Oficina de redação",
-  caderno: "Meu caderno",
-  sincronizar: "Sincronizar aparelhos",
-  admin: "Administração do Atlas",
-  treinos: "Treinos guiados",
   simulados: "Simulados",
   offline: "Estudar sem internet",
 };
@@ -59,6 +50,7 @@ export function pageTitle(url: URL, status: number, data?: unknown) {
     questionTitle(url, item) ||
     entity?.title ||
     specific[url.pathname] ||
+    sectionNames[`/${segment}`] ||
     titles[segment] ||
     fallback;
 

@@ -1,13 +1,13 @@
 import { Field } from "~/features/editor/controls";
-import { Trail } from "~/features/editor/navigation";
 import { request } from "~/features/editor/session";
 import { Action, Secret } from "~/features/identity/controls";
 import { PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 
 export function Login() {
   return (
     <div className="wrap page">
-      <Trail steps={[{ label: "Área editorial" }]} />
+      <Crumb trail={[{ label: "Acesso da equipe" }]} />
       <PageHeader
         eyebrow="Área restrita"
         title="Acesso da equipe"

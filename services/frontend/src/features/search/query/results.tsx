@@ -16,7 +16,7 @@ export function SearchPage({ url, data }: PageProps) {
 
   return (
     <div className="wrap page search-page">
-      <Crumb trail={[{ label: "Busca" }]} />
+      <Crumb trail={[{ label: "Busca no acervo" }]} />
       <PageHeader
         eyebrow="Acervo completo"
         title="Busca no acervo"

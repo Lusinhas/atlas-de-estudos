@@ -12,6 +12,18 @@ export const personal = [
   ["/admin", "Área editorial", "edit"],
 ] as const;
 
+export const sectionNames: Record<string, string> = {
+  "/aulas": "Biblioteca de aulas",
+  "/busca": "Busca no acervo",
+  "/questoes": "Banco de questões",
+  "/provas": "Arquivo de provas",
+  "/redacoes": "Oficina de redação",
+  "/caderno": "Meu caderno",
+  "/sincronizar": "Sincronizar aparelhos",
+  "/admin": "Administração do Atlas",
+  "/treinos": "Treinos guiados",
+};
+
 const destinations = [...sections, ...personal];
 const aliases: Record<string, readonly string[]> = { "/provas": ["/simulados"] };
 
@@ -45,13 +57,9 @@ export function sectionOrder(path: string) {
 
 export function sectionLink(path: string) {
   const destination = destinations[sectionOrder(path)];
+  const href = path === "/busca" ? path : destination?.[0];
 
-  if (path === "/busca") {
-    return { href: "/busca", label: "Busca" };
-  }
-
-  if (destination && destination[0] !== "/") {
-    const [href, name] = destination;
-    return { href, label: href === "/aulas" ? "Biblioteca" : name };
+  if (href && href !== "/") {
+    return { href, label: sectionNames[href] };
   }
 }
