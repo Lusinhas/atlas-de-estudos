@@ -1,39 +1,59 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { saveNote } from "~/features/notebook/local";
-import { useTask } from "~/features/notebook/shared";
-import { Toast } from "~/ui/elements";
+import type { useTask } from "~/features/notebook/shared";
+import { AtlasIcon } from "~/ui/elements";
 
-export function Compose() {
+type Props = { task: ReturnType<typeof useTask>; close: () => void };
+
+export function Compose({ task, close }: Props) {
   const [title, setTitle] = useState("");
   const [text, setText] = useState("");
-  const task = useTask();
+  const first = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    first.current?.focus({ preventScroll: true });
+  }, []);
 
   return (
-    <section className="panel" aria-label="Escrever uma anotação">
-      <h3>Escrever uma anotação</h3>
-      <form
-        onSubmit={(event) => {
-          event.preventDefault();
-          void task.run(async () => {
-            await saveNote("notebook", crypto.randomUUID(), text, title);
-            setText("");
-            setTitle("");
-          }, "Anotação salva.");
-        }}
-      >
+    <form
+      className="window nb-compose"
+      aria-labelledby="nb-compose-title"
+      onSubmit={(event) => {
+        event.preventDefault();
+        void task.run(async () => {
+          await saveNote("notebook", crypto.randomUUID(), text, title);
+          close();
+        }, "Anotação salva.");
+      }}
+    >
+      <h3 id="nb-compose-title" className="window-title">
+        <AtlasIcon name="annotation" size={14} />
+        Escrever uma anotação
+      </h3>
+      <div className="window-body">
         <label>
-          Título
-          <input value={title} required onChange={(e) => setTitle(e.target.value)} />
+          <span className="label">Título</span>
+          <input
+            ref={first}
+            value={title}
+            required
+            onChange={(e) => setTitle(e.target.value)}
+          />
         </label>
         <label>
-          Anotação
+          <span className="label">Anotação</span>
           <textarea value={text} required onChange={(e) => setText(e.target.value)} />
         </label>
-        <button type="submit" className="button primary" disabled={task.busy}>
-          Salvar anotação
-        </button>
-        <Toast {...task.notice} />
-      </form>
-    </section>
+        <div className="actions">
+          <button type="submit" className="button primary" disabled={task.busy}>
+            <AtlasIcon name="save" size={16} />
+            Salvar anotação
+          </button>
+          <button type="button" className="button quiet" onClick={close}>
+            Cancelar
+          </button>
+        </div>
+      </div>
+    </form>
   );
 }

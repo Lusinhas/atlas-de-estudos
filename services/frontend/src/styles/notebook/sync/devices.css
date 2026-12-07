@@ -1,0 +1,79 @@
+.nb-manage {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.nb-devices {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-4);
+}
+
+.nb-device {
+  display: grid;
+  align-content: start;
+  gap: var(--space-5);
+  transition: border-color var(--duration-quick) var(--ease-out);
+}
+
+.nb-device[data-current] {
+  border-color: var(--blue-700);
+  box-shadow: inset 3px 0 0 var(--area);
+}
+
+.nb-device-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.nb-device-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--area);
+}
+
+.nb-device-head > div {
+  min-width: 0;
+}
+
+.nb-device h3 {
+  font-size: var(--text-title);
+  overflow-wrap: anywhere;
+}
+
+.nb-device-head p {
+  color: var(--text-faint);
+  font: var(--text-micro) / 1.4 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.nb-rename {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.nb-rename > label {
+  display: grid;
+}
+
+.nb-rename input {
+  width: 100%;
+}
+
+.nb-rename > .actions {
+  gap: var(--space-2);
+}
+
+.nb-device[data-current] .nb-device-head p {
+  color: var(--area);
+}

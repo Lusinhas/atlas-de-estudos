@@ -1,37 +1,14 @@
-import { Book } from "~/features/notebook/overview";
-import { Calendar, Errors } from "~/features/notebook/review";
+import { Calendar } from "~/features/notebook/calendar";
+import { Book, Tools } from "~/features/notebook/overview";
+import { Errors } from "~/features/notebook/review";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { type Choice, Offline, readCatalog } from "~/features/offline/library";
 import { Reader } from "~/features/offline/reader";
 import { Sync } from "~/features/vault/connection";
 import { PageHeader } from "~/ui/elements";
 import { Connection } from "./connection";
-
-const pages = {
-  "/caderno": [
-    "Meu caderno",
-    "Reúna suas anotações, respostas, rascunhos e leituras concluídas.",
-    "notebook.png",
-  ],
-  "/sincronizar": [
-    "Sincronizar aparelhos",
-    "Leve suas anotações e seu progresso para outro navegador.",
-    "sync.png",
-  ],
-  "/caderno/erros": [
-    "Caderno de erros",
-    "Retome as questões que você classificou e escolha o que praticar a seguir.",
-    "notebook.png",
-  ],
-  "/caderno/revisao": [
-    "Revisão espaçada",
-    "Retome frações e porcentagens dois, sete e quatorze dias depois, com outras questões da mesma habilidade.",
-  ],
-  "/caderno/sem-rede": [
-    "Estudar sem rede",
-    "Leve uma aula, cinco questões e as resoluções para estudar sem conexão.",
-  ],
-};
+import { pages } from "./pages";
+import { Trail } from "./trail";
 
 export function matches(pathname: string) {
   return Object.hasOwn(pages, pathname) || pathname === readerPath;
@@ -50,7 +27,6 @@ export async function loadPage(
 
 export function Page({ url: input, data }: { url: string | URL; data: unknown }) {
   const url = new URL(input, "https://atlas.local");
-
   const offlineDisabled = data && typeof data === "object" && "offlineDisabled" in data;
 
   if (url.pathname === readerPath && !offlineDisabled) {
@@ -58,35 +34,42 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
   }
 
   const path = offlineDisabled ? "/caderno/sem-rede" : url.pathname;
-  const [title, description, image] = pages[path as keyof typeof pages];
+  const { title, eyebrow, description, image } = pages[path];
 
   return (
-    <div className="wrap page notebook">
-      <nav className="nb-breadcrumb" aria-label="Caminho da página">
-        <a href="/">Início</a>
-        <span aria-hidden="true">/</span>
-        {url.pathname === "/caderno" ? (
-          "Meu caderno"
-        ) : (
-          <a href="/caderno">Meu caderno</a>
-        )}
-      </nav>
+    <div className="wrap page notebook" data-area="notebook">
+      <Trail path={path} title={title} />
       <PageHeader
+        area="notebook"
         title={title}
+        eyebrow={eyebrow}
         description={offlineDisabled ? undefined : description}
         image={image ? `/art/sections/${image}` : undefined}
-      />
-      {url.pathname === "/caderno" && (
-        <Book manual={url.searchParams.get("fila") === "revisao"} />
-      )}
-      {url.pathname === "/caderno/erros" && <Errors />}
-      {url.pathname === "/caderno/revisao" && <Calendar />}
-      {url.pathname === "/sincronizar" && <Sync />}
+      >
+        {path === "/caderno" && <Tools />}
+      </PageHeader>
       {offlineDisabled ? (
         <Connection />
-      ) : url.pathname === "/caderno/sem-rede" ? (
-        <Offline initial={(data as { items?: Choice[] | null })?.items ?? null} />
-      ) : null}
+      ) : (
+        <Screen url={url} data={data as { items?: Choice[] | null } | null} />
+      )}
     </div>
   );
+}
+
+function Screen({ url, data }: { url: URL; data: { items?: Choice[] | null } | null }) {
+  switch (url.pathname) {
+    case "/caderno":
+      return <Book manual={url.searchParams.get("fila") === "revisao"} />;
+    case "/caderno/erros":
+      return <Errors />;
+    case "/caderno/revisao":
+      return <Calendar />;
+    case "/sincronizar":
+      return <Sync />;
+    case "/caderno/sem-rede":
+      return <Offline initial={data?.items ?? null} />;
+    default:
+      return null;
+  }
 }

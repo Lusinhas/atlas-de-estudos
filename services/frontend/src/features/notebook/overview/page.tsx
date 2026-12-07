@@ -1,55 +1,62 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { Collection } from "~/features/notebook/collection";
 import { snapshot } from "~/features/notebook/local";
-import { Notice, useLoad } from "~/features/notebook/shared";
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { Fold, Notice, Pending, useLoad, useTask } from "~/features/notebook/shared";
+import { Icon, Toast } from "~/ui/elements";
 import { Compose } from "./compose";
 import { EmptyBook } from "./empty";
 
 export function Book({ manual }: { manual: boolean }) {
   const heading = useRef<HTMLHeadingElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const [composing, setComposing] = useState(false);
+  const task = useTask();
   const { value, error } = useLoad(snapshot, { owner: "", rows: [] });
-  const active = value.rows.filter((entry) => !entry.deletedAt);
-  const records = active.filter((entry) => entry.collection !== "setting");
-  const errors = active.some(
-    (entry) =>
-      (entry.collection === "setting" &&
-        entry.recordId.startsWith("question-error:")) ||
-      (entry.collection === "answer" && !!entry.value.reason),
+  const records = value.rows.filter(
+    (entry) => !entry.deletedAt && entry.collection !== "setting",
   );
+  const loading = !value.owner && !error;
+
+  function finish() {
+    setComposing(false);
+    toggle.current?.focus();
+  }
 
   return (
-    <>
-      <nav className="actions nb-tools" aria-label="Ferramentas do caderno">
-        <ButtonLink href="/caderno/revisao">
-          <AtlasIcon name="history" size={17} /> Revisão espaçada
-        </ButtonLink>
-        <ButtonLink href="/caderno/sem-rede">
-          <AtlasIcon name="download" size={17} /> Estudar sem rede
-        </ButtonLink>
-        {errors && <ButtonLink href="/caderno/erros">Caderno de erros</ButtonLink>}
-      </nav>
-      <section>
-        <div className="nb-section">
-          <h2 ref={heading} tabIndex={-1}>
-            Seus registros
-          </h2>
-          <ButtonLink href="/sincronizar">
-            <AtlasIcon name="devices" size={19} />
-            Sincronizar aparelhos
-          </ButtonLink>
-        </div>
-        <Notice text={error} />
+    <section className="nb-records" aria-labelledby="nb-records-title">
+      <div className="section-head">
+        <h2 id="nb-records-title" ref={heading} tabIndex={-1}>
+          Seus registros
+        </h2>
+        <button
+          ref={toggle}
+          type="button"
+          className="button small"
+          aria-expanded={composing}
+          aria-controls="nb-compose"
+          onClick={() => setComposing(!composing)}
+        >
+          <Icon name="plus" size={16} />
+          Nova anotação
+        </button>
+      </div>
+      <Fold open={composing} id="nb-compose">
+        <Compose task={task} close={finish} />
+      </Fold>
+      <Notice text={error} />
+      {loading ? (
+        <Pending label="Abrindo seus registros…" />
+      ) : (
         <Collection
           key={value.owner}
-          compose={<Compose />}
           empty={<EmptyBook />}
           heading={heading}
           rows={records}
           owner={value.owner}
           manual={manual}
         />
-      </section>
-    </>
+      )}
+      <Toast {...task.notice} />
+    </section>
   );
 }

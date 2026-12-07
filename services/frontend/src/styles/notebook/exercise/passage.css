@@ -1,0 +1,58 @@
+.nb-support > :is(.disclosure-content, .nb-supportbody, .nb-attribution) {
+  border-top: 1px solid var(--line);
+}
+
+.nb-supportbody {
+  padding: var(--space-4);
+}
+
+.nb-supportbody > * + * {
+  margin-top: var(--space-3);
+}
+
+.nb-supportbody .nb-support {
+  background: var(--sunken);
+}
+
+.nb-supportbody blockquote {
+  margin: 0;
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--line-strong);
+  color: var(--text-read);
+}
+
+.nb-attribution {
+  padding: var(--space-3) var(--space-4);
+  color: var(--text-faint);
+  font-size: var(--text-small);
+}
+
+.nb-attribution .rich p {
+  margin: 0;
+}
+
+.nb-direction {
+  color: var(--text-soft);
+}
+
+.nb-toggle {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.nb-toggle > span {
+  grid-area: 1 / 1;
+  justify-self: end;
+}
+
+.nb-support:not([open]) > summary .nb-collapse,
+.nb-support[open] > summary .nb-expand {
+  visibility: hidden;
+}

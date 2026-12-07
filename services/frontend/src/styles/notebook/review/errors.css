@@ -1,0 +1,52 @@
+.nb-mistakes > .section-head > p {
+  white-space: nowrap;
+}
+
+.nb-mistake {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+}
+
+.nb-mistake-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.nb-mistake-head .eyebrow {
+  margin-bottom: var(--space-1);
+}
+
+.nb-mistake h3 {
+  font-size: var(--text-lead);
+  overflow-wrap: anywhere;
+}
+
+.nb-mistake h3 > a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nb-mistake h3 > a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.nb-mistake > .actions {
+  gap: var(--space-2);
+}
+
+@media (max-width: 720px) {
+  .nb-mistake {
+    padding: var(--space-4);
+  }
+
+  .nb-mistake h3 > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

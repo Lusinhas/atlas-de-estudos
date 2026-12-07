@@ -1,0 +1,49 @@
+.nb-support {
+  --disclosure-duration: var(--duration-slow);
+  --disclosure-easing: var(--ease-out);
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.nb-support > :is(h3, summary) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 44px;
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  background: var(--raised);
+  color: var(--text);
+  font: var(--weight-strong) var(--text-ui) / 1.4 var(--font-text);
+  list-style: none;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.nb-support > summary::-webkit-details-marker {
+  display: none;
+}
+
+.nb-support > summary:hover {
+  background: var(--overlay);
+}
+
+.nb-support > summary:is(:active, [data-pressed]) {
+  background: var(--line-strong);
+}
+
+.nb-support > summary:focus-visible {
+  outline-offset: -3px;
+}
+
+.nb-support > summary svg {
+  color: var(--text-soft);
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.nb-support[open] > summary > svg:last-child,
+.nb-support[open] > summary > :last-child > svg {
+  transform: rotate(180deg);
+}

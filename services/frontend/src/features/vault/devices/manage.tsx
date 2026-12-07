@@ -1,12 +1,12 @@
 import { useState } from "react";
 import type { Profile } from "~/features/notebook/database";
-import type { HandleError } from "~/features/notebook/shared";
-import { Confirm } from "~/features/notebook/shared/confirm";
+import { Confirm, type HandleError } from "~/features/notebook/shared";
 import type { RemoteState } from "~/features/vault";
 import { remove } from "~/features/vault/account/manage";
-import { Icon } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 import { DeviceCard } from "./card";
 import { detach, disconnect, erase } from "./choices";
+import { Phrase } from "./phrase";
 
 type Props = {
   local: Profile;
@@ -20,9 +20,9 @@ type Props = {
 };
 
 export function Manage({ local, remote, execute, busy }: Props) {
-  const [open, setOpen] = useState(false);
   const [decision, setDecision] = useState<typeof erase>();
   const [error, setError] = useState("");
+  const devices = remote?.devices ?? [local.device];
 
   function choose(request?: typeof erase) {
     setError("");
@@ -49,9 +49,9 @@ export function Manage({ local, remote, execute, busy }: Props) {
   }
 
   return (
-    <div className="nb-spaced">
+    <div className="nb-manage">
       <div className="nb-devices">
-        {(remote?.devices ?? [local.device]).map((device) => (
+        {devices.map((device) => (
           <DeviceCard
             device={device}
             local={local}
@@ -62,31 +62,26 @@ export function Manage({ local, remote, execute, busy }: Props) {
           />
         ))}
       </div>
-      <button
-        type="button"
-        className="button primary"
-        aria-expanded={open}
-        onClick={() => setOpen(!open)}
-      >
-        {open ? "Ocultar frase de sincronização" : "Mostrar frase de sincronização"}
-      </button>
-      {open && <p className="nb-phrase">{local.vault?.phrase}</p>}
-      <details className="nb-fold disclosure" data-panel-colors>
-        <summary>
+      <Phrase phrase={local.vault?.phrase} />
+      <details className="disclosure nb-panel nb-danger">
+        <PanelSummary>
+          <Icon name="shield" size={16} />
           Gerenciar vínculo e cofre
           <Icon name="down" size={16} />
-        </summary>
+        </PanelSummary>
         <div className="disclosure-content">
-          <div className="actions">
+          <div className="nb-panel-body">
             {[disconnect, erase].map((request) => (
-              <button
-                type="button"
-                className="button"
-                onClick={() => choose(request)}
-                key={request.id}
-              >
-                {request.action}
-              </button>
+              <div className="nb-danger-row" key={request.id}>
+                <p>{request.hint}</p>
+                <button
+                  type="button"
+                  className={request === erase ? "button danger" : "button"}
+                  onClick={() => choose(request)}
+                >
+                  {request.action}
+                </button>
+              </div>
             ))}
           </div>
         </div>

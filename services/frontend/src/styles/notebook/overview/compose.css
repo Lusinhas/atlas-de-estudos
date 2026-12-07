@@ -1,0 +1,54 @@
+.nb-compose {
+  margin-bottom: var(--space-6);
+  border-color: var(--blue-700);
+}
+
+.nb-compose > .window-title {
+  color: var(--text);
+}
+
+.nb-compose > .window-title > svg {
+  color: var(--area);
+}
+
+.nb-compose > .window-body {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.nb-compose label {
+  display: grid;
+}
+
+.nb-compose :is(input, textarea) {
+  width: 100%;
+}
+
+.nb-compose textarea {
+  min-height: 8rem;
+}
+
+.nb-compose .actions {
+  gap: var(--space-2);
+}
+
+.nb-records > .section-head > .button {
+  flex: none;
+}
+
+.nb-records > .section-head > .button > svg {
+  transition: rotate var(--duration-base) var(--ease-out);
+}
+
+.nb-records > .section-head > .button[aria-expanded="true"] {
+  border-color: var(--blue-300);
+  background: var(--accent-surface);
+}
+
+.nb-records > .section-head > .button[aria-expanded="true"] > svg {
+  rotate: 45deg;
+}
+
+.nb-records > .notice {
+  margin-bottom: var(--space-4);
+}

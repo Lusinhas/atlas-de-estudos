@@ -1,0 +1,76 @@
+.nb-empty {
+  padding: var(--space-10) var(--space-6);
+  animation: atlas-fade var(--duration-base) var(--ease-out);
+}
+
+.nb-empty > :is(h2, h3) {
+  color: var(--text);
+  font: 400 var(--display-s) / var(--leading-display) var(--font-display);
+}
+
+.nb-empty > p {
+  max-width: 52ch;
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.nb-empty > .actions {
+  justify-content: center;
+  margin-top: var(--space-2);
+}
+
+.nb-empty > .button {
+  margin-top: var(--space-2);
+}
+
+.nb-art {
+  display: grid;
+  place-items: center;
+  width: 152px;
+  aspect-ratio: 1;
+  margin-bottom: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background:
+    radial-gradient(var(--line-strong) 1px, transparent 1px) 0 0 / 8px 8px,
+    var(--sunken);
+}
+
+.nb-art img {
+  width: 128px;
+  height: 128px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.nb-pending {
+  pointer-events: none;
+}
+
+.nb-pending > .list-row {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+
+.nb-pending .skeleton {
+  display: block;
+  width: min(100%, 22rem);
+  height: 12px;
+}
+
+.nb-pending .skeleton + .skeleton {
+  width: min(100%, 36rem);
+  height: 18px;
+}
+
+@media (max-width: 720px) {
+  .nb-empty {
+    padding: var(--space-8) var(--space-4);
+  }
+
+  .nb-empty > .actions {
+    display: grid;
+    width: 100%;
+  }
+}

@@ -1,16 +1,21 @@
 import { useId, useState } from "react";
 import type { HandleError } from "~/features/notebook/shared";
 import { InvalidPhrase } from "~/features/vault/identity";
+import { AtlasIcon, Icon } from "~/ui/elements";
 
-export function ConnectForm({
-  recover,
-  busy,
-  submit,
-}: {
+const steps = [
+  "A frase é criada neste navegador.",
+  "O caderno é cifrado antes de ir para o cofre.",
+  "Os outros aparelhos se conectam com a mesma frase.",
+];
+
+type Props = {
   recover?: boolean;
   busy: boolean;
   submit: (name: string, phrase: string | undefined, handleError: HandleError) => void;
-}) {
+};
+
+export function ConnectForm({ recover, busy, submit }: Props) {
   const [name, setName] = useState("Meu aparelho");
   const [phrase, setPhrase] = useState("");
   const [error, setError] = useState("");
@@ -27,7 +32,7 @@ export function ConnectForm({
 
   return (
     <form
-      className="panel"
+      className="panel nb-connect-form"
       method="post"
       onSubmit={(e) => {
         e.preventDefault();
@@ -36,8 +41,20 @@ export function ConnectForm({
       }}
     >
       <h3>{recover ? "Já tenho uma frase" : "Este é meu primeiro aparelho"}</h3>
+      <p>
+        {recover
+          ? "Use a frase criada no outro aparelho para receber o mesmo caderno."
+          : "Crie um cofre cifrado e receba a frase que conecta os outros aparelhos."}
+      </p>
+      {!recover && (
+        <ol className="nb-connect-steps">
+          {steps.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
+        </ol>
+      )}
       <label>
-        Nome deste aparelho
+        <span className="label">Nome deste aparelho</span>
         <input
           required
           maxLength={80}
@@ -48,8 +65,9 @@ export function ConnectForm({
       </label>
       {recover && (
         <label>
-          Frase de sincronização
+          <span className="label">Frase de sincronização</span>
           <textarea
+            className="nb-phrase-input"
             required
             value={phrase}
             spellCheck={false}
@@ -64,15 +82,17 @@ export function ConnectForm({
         </label>
       )}
       {error && (
-        <p id={errorId} role="alert">
+        <p id={errorId} role="alert" className="nb-field-error">
+          <Icon name="error" size={16} />
           {error}
         </p>
       )}
       <button
         type="submit"
-        className={`button${recover ? "" : " primary"}`}
+        className={recover ? "button" : "button primary"}
         disabled={busy}
       >
+        <AtlasIcon name={recover ? "key" : "lock"} size={16} />
         {recover ? "Conectar com a frase" : "Criar cofre de sincronização"}
       </button>
     </form>

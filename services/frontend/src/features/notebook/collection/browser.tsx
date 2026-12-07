@@ -1,40 +1,35 @@
-import { type ReactNode, type RefObject, useMemo, useState } from "react";
+import { type ReactNode, type RefObject, useMemo, useRef, useState } from "react";
 import type { Entry } from "~/features/notebook/database";
 import { update } from "~/features/notebook/local";
-import { useTask } from "~/features/notebook/shared";
-import { Confirm } from "~/features/notebook/shared/confirm";
+import { Confirm, useTask } from "~/features/notebook/shared";
 import { Card } from "./card";
-import { Filters } from "./filters";
-import { belongs, describe, fold, type RecordItem } from "./model";
+import { Count, Filters } from "./filters";
+import { arrange, belongs, fold, identity, type RecordItem } from "./model";
 
 type Props = {
   rows: Entry[];
   owner: string;
   manual: boolean;
-  compose: ReactNode;
   empty: ReactNode;
   heading: RefObject<HTMLHeadingElement | null>;
 };
 
-export function Collection({ rows, owner, manual, compose, empty, heading }: Props) {
+export function Collection({ rows, owner, manual, empty, heading }: Props) {
   const [group, setGroup] = useState(manual ? "review" : "all");
   const [query, setQuery] = useState("");
   const [request, setRequest] = useState<RecordItem>();
+  const [leaving, setLeaving] = useState<RecordItem>();
+  const field = useRef<HTMLSelectElement>(null);
   const task = useTask();
-  const records = useMemo(() => {
-    const visible = rows.map(describe);
-
-    if (request && !rows.some((entry) => sameRecord(entry, request.entry))) {
-      visible.push(request);
-    }
-
-    return visible.sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt));
-  }, [rows, request]);
+  const records = useMemo(
+    () => arrange(rows, [request, leaving]),
+    [rows, request, leaving],
+  );
   const term = fold(query);
-  const filtered = records.filter(
+  const shown = records.filter(
     (item) => belongs(item, group) && item.search.includes(term),
   );
-  const count = filtered.length;
+  const exiting = leaving && identity(leaving);
 
   async function remove({ entry: { collection, recordId } }: RecordItem) {
     let removed = false;
@@ -46,44 +41,53 @@ export function Collection({ rows, owner, manual, compose, empty, heading }: Pro
     return removed;
   }
 
+  function settle(confirmed: boolean) {
+    setLeaving(confirmed ? request : undefined);
+    setRequest(undefined);
+  }
+
+  function clear() {
+    setGroup("all");
+    setQuery("");
+    field.current?.focus();
+  }
+
   if (!records.length) {
     return empty;
   }
 
   return (
-    <div className="nb-records">
-      <Filters group={group} query={query} setGroup={setGroup} setQuery={setQuery} />
-      {group === "compose" ? (
-        compose
-      ) : (
-        <>
-          <p role="status">
-            {count
-              ? `${count} ${count === 1 ? "registro" : "registros"}`
-              : "Nenhum registro corresponde à seleção."}
-          </p>
-          {filtered.map((item) => (
+    <div className="nb-browser">
+      <Filters
+        group={group}
+        query={query}
+        setGroup={setGroup}
+        setQuery={setQuery}
+        field={field}
+      />
+      <Count count={shown.length} filtered={!!query || group !== "all"} clear={clear} />
+      {shown.length > 0 && (
+        <div className="list nb-list">
+          {shown.map((item) => (
             <Card
-              key={JSON.stringify([
-                item.group,
-                item.entry.recordId,
-                item.entry.collection,
-              ])}
+              key={identity(item)}
               item={item}
+              leaving={identity(item) === exiting}
+              left={() => setLeaving(undefined)}
               remove={() => {
                 task.notice.dismiss();
                 setRequest(item);
               }}
             />
           ))}
-        </>
+        </div>
       )}
       {request && (
         <Confirm
           title="Remover registro do caderno?"
           description={`“${request.title}” será removido de Meu caderno.`}
           action="Remover registro"
-          dismiss={() => setRequest(undefined)}
+          dismiss={settle}
           confirm={() => remove(request)}
           fallbackFocus={heading}
           busy={task.busy}
@@ -92,8 +96,4 @@ export function Collection({ rows, owner, manual, compose, empty, heading }: Pro
       )}
     </div>
   );
-}
-
-function sameRecord(a: Entry, b: Entry) {
-  return a.collection === b.collection && a.recordId === b.recordId;
 }

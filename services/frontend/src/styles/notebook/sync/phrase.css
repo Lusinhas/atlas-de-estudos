@@ -1,0 +1,76 @@
+.nb-phrase > .window-title > svg {
+  color: var(--area);
+}
+
+.nb-phrase > .window-body {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+
+.nb-phrase > .window-body > p {
+  max-width: 62ch;
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.nb-phrase .nb-fold {
+  justify-self: stretch;
+  margin-top: calc(-1 * var(--space-4));
+}
+
+.nb-phrase .nb-fold-body > * {
+  margin-top: var(--space-4);
+}
+
+.nb-phrase-value {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.nb-phrase-value > code {
+  color: var(--text);
+  font: var(--weight-medium) var(--text-lead) / 1.7 var(--font-mono);
+  letter-spacing: 0.06em;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.nb-danger-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  padding-block: var(--space-3);
+}
+
+.nb-danger-row + .nb-danger-row {
+  border-top: 1px solid var(--line);
+}
+
+.nb-danger .nb-danger-row > p {
+  max-width: 56ch;
+  color: var(--text-soft);
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
+
+.nb-danger > .disclosure-content .nb-panel-body {
+  padding-block: var(--space-2);
+}
+
+.nb-danger > summary > svg:first-child {
+  color: var(--warning);
+}
+
+@media (max-width: 720px) {
+  .nb-danger-row > .button {
+    width: 100%;
+  }
+}

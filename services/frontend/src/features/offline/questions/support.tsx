@@ -1,5 +1,5 @@
-import { type Gallery, Material } from "~/features/notebook/shared/figures";
 import type { Question } from "~/features/offline";
+import { type Gallery, Material } from "~/features/offline/reader/figures";
 import type { Block } from "~/features/reading/publication";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";

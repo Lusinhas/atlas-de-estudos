@@ -1,10 +1,8 @@
 import { useState } from "react";
 import { useLoad, useTask } from "~/features/notebook/shared";
-import type { Packet } from "~/features/offline";
+import type { Choice, Packet } from "~/features/offline";
 import { downloads, media, prepareReader, savePacket } from "~/features/offline";
 import { useCached } from "~/features/offline/download/cache";
-
-import type { Choice } from "./catalog";
 
 export function size(bytes: number) {
   const [quantity, unit]: [number, string] =
@@ -51,6 +49,10 @@ export function useDownloads(choices: Choice[]) {
   }
 
   const assets = preview ? media(preview) : [];
+  const bytes = preview
+    ? assets.reduce((total, item) => total + (item.bytes || 0), 0) +
+      new Blob([JSON.stringify(preview)]).size
+    : 0;
 
   return {
     cached,
@@ -63,5 +65,8 @@ export function useDownloads(choices: Choice[]) {
     download,
     pending,
     assets,
+    bytes,
   };
 }
+
+export type Downloads = ReturnType<typeof useDownloads>;

@@ -1,4 +1,5 @@
-import { useRef } from "react";
+import type { RefObject } from "react";
+import { AtlasIcon, Icon } from "~/ui/elements";
 import { collections } from "./model";
 
 type Props = {
@@ -6,23 +7,16 @@ type Props = {
   query: string;
   setGroup: (value: string) => void;
   setQuery: (value: string) => void;
+  field: RefObject<HTMLSelectElement | null>;
 };
 
-export function Filters({ group, query, setGroup, setQuery }: Props) {
-  const collection = useRef<HTMLSelectElement>(null);
-
-  function clear() {
-    setGroup("all");
-    setQuery("");
-    collection.current?.focus();
-  }
-
+export function Filters({ group, query, setGroup, setQuery, field }: Props) {
   return (
     <div className="nb-filters">
       <label>
-        Coleção
+        <span className="label">Coleção</span>
         <select
-          ref={collection}
+          ref={field}
           value={group}
           onChange={(event) => setGroup(event.target.value)}
         >
@@ -31,23 +25,42 @@ export function Filters({ group, query, setGroup, setQuery }: Props) {
               {label}
             </option>
           ))}
-          <optgroup label="Ações">
-            <option value="compose">Escrever uma anotação</option>
-          </optgroup>
         </select>
       </label>
       <label>
-        Procurar no caderno
-        <input
-          type="search"
-          disabled={group === "compose"}
-          placeholder="Título ou assunto"
-          value={query}
-          onChange={(event) => setQuery(event.target.value)}
-        />
+        <span className="label">Procurar no caderno</span>
+        <span className="nb-search">
+          <AtlasIcon name="search" size={16} />
+          <input
+            type="search"
+            placeholder="Título ou assunto"
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+          />
+        </span>
       </label>
-      {(query || group !== "all") && (
-        <button type="button" className="button" data-clear="active" onClick={clear}>
+    </div>
+  );
+}
+
+type Summary = { count: number; filtered: boolean; clear: () => void };
+
+export function Count({ count, filtered, clear }: Summary) {
+  return (
+    <div className="nb-count" data-empty={count ? undefined : true}>
+      <p role="status">
+        {count
+          ? `${count} ${count === 1 ? "registro" : "registros"}`
+          : "Nenhum registro corresponde à seleção."}
+      </p>
+      {filtered && (
+        <button
+          type="button"
+          className="button small quiet"
+          data-clear="active"
+          onClick={clear}
+        >
+          <Icon name="close" size={16} />
           Limpar filtros
         </button>
       )}

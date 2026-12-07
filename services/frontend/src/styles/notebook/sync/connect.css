@@ -1,0 +1,95 @@
+.nb-connect {
+  align-items: stretch;
+}
+
+.nb-connect-form {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+}
+
+.nb-connect-form > h3 {
+  font-size: var(--text-title);
+}
+
+.nb-connect-form > p {
+  margin-top: calc(-1 * var(--space-2));
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.nb-connect-steps {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  counter-reset: nb-connect;
+  list-style: none;
+}
+
+.nb-connect-steps > li {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-3);
+  color: var(--text-soft);
+  font-size: var(--text-small);
+  line-height: 1.5;
+  counter-increment: nb-connect;
+}
+
+.nb-connect-steps > li::before {
+  content: counter(nb-connect) / "";
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+}
+
+.nb-connect-form > label {
+  display: grid;
+}
+
+.nb-connect-form :is(input, textarea) {
+  width: 100%;
+}
+
+.nb-connect-form > .button {
+  justify-self: start;
+}
+
+.nb-phrase-input {
+  min-height: 6rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+
+.nb-field-error {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  color: var(--danger);
+  font-size: var(--text-small);
+  line-height: 1.45;
+  animation: atlas-rise var(--duration-quick) var(--ease-out);
+}
+
+.nb-previous {
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 720px) {
+  .nb-connect-form > .button {
+    justify-self: stretch;
+  }
+}

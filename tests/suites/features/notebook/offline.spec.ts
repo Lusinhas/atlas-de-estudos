@@ -4,7 +4,7 @@ import { lesson } from "~/platform/fixtures";
 test("o leitor carrega os módulos em uma nova aba sem conexão", async ({
   context,
   page,
-}) => {
+}, { project }) => {
   const url = `/caderno/sem-rede/leitor.html?aula=${lesson}`;
   await page.goto(url);
 
@@ -42,5 +42,7 @@ test("o leitor carrega os módulos em uma nova aba sem conexão", async ({
       ? { top: card.top - reader.top, bottom: reader.bottom - card.bottom }
       : null;
   });
-  expect(spacing).toEqual({ top: 20, bottom: 64 });
+  expect(spacing).toEqual(
+    project.name === "celular" ? { top: 24, bottom: 48 } : { top: 32, bottom: 64 },
+  );
 });
