@@ -2,7 +2,7 @@ import type { Label, Listing } from "~/features/practice/transport";
 import { activityPath, activityTitle } from "~/features/writing/activity";
 import { Masthead, WritingFrame } from "~/features/writing/layout";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { AtlasIcon, Illustration } from "~/ui/elements";
 import { Pages } from "~/ui/practice";
 import { Filters } from "./filters";
 import { Row, writingRow } from "./rows";
@@ -78,12 +78,18 @@ function Results({ url, tab, listing, published }: ResultsProps) {
         {listing.items.map(writingRow)}
       </ul>
       {!listing.items.length && !activity && (
-        <p className="panel empty" role="status">
-          <AtlasIcon name={published ? "search" : "lesson"} size={20} />
-          {published
-            ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."
-            : tab.empty}
-        </p>
+        <div className="panel empty" role="status">
+          {published ? (
+            <AtlasIcon name="search" size={20} />
+          ) : (
+            <Illustration src={`/art/sections/${tab.art}`} />
+          )}
+          <p>
+            {published
+              ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."
+              : tab.empty}
+          </p>
+        </div>
       )}
       <Pages url={url} {...listing} />
     </div>
