@@ -18,8 +18,8 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
     const unit = items.length === 1 ? "resultado" : "resultados";
 
     return (
-      <section key={category} className="search-group" data-area={areas[category]}>
-        <header className="search-head">
+      <section key={category} className="board" data-area={areas[category]}>
+        <header className="board-head">
           <h2>{category}</h2>
           <p>
             {items.length} {unit}
@@ -68,8 +68,8 @@ function Entry({ item }: { item: Result }) {
 
 export function Starters() {
   return (
-    <section className="search-group" aria-labelledby="search-starters">
-      <header className="search-head">
+    <section className="board" aria-labelledby="search-starters">
+      <header className="board-head">
         <h2 id="search-starters">Comece por uma seção</h2>
         <p>Atalhos do acervo</p>
       </header>

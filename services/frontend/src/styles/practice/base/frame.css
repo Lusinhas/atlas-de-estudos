@@ -5,8 +5,6 @@
 .practice .label,
 .writing .label {
   color: var(--text-faint);
-  letter-spacing: normal;
-  text-transform: none;
 }
 
 .practice [data-catalog-results],

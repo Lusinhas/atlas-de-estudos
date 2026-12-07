@@ -30,8 +30,6 @@
   background: var(--overlay);
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
 }
 
 .window-body {

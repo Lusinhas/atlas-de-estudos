@@ -1,11 +1,10 @@
-import { Icon, PageHeader } from "~/ui/elements";
+import { PageHeader } from "~/ui/elements";
+import { type Way, Ways } from "~/ui/page";
 
 interface CrumbTarget {
   label: string;
   href?: string;
 }
-
-type Way = [href: string, icon: string, title: string, text: string];
 
 const searching =
   "Procure aulas, questões, propostas de redação e estratégias de prova.";
@@ -69,32 +68,4 @@ function ways(retry: URL | undefined, unknown: boolean): Way[] {
   return unknown
     ? [home, ["/busca", "search", "Buscar no acervo", searching]]
     : [...again, search, home];
-}
-
-function Ways({ ways }: { ways: Way[] }) {
-  return (
-    <nav className="missing-ways" aria-labelledby="missing-heading">
-      <h2 id="missing-heading">Como continuar</h2>
-      <ul>
-        {ways.map((way, index) => (
-          <Link key={way[0]} way={way} id={`missing-way-${index}`} />
-        ))}
-      </ul>
-    </nav>
-  );
-}
-
-function Link({ way: [href, icon, title, text], id }: { way: Way; id: string }) {
-  return (
-    <li>
-      <a href={href} aria-labelledby={id} aria-describedby={`${id}-text`}>
-        <Icon name={icon} size={16} />
-        <span>
-          <strong id={id}>{title}</strong>
-          <small id={`${id}-text`}>{text}</small>
-        </span>
-        <Icon name="arrow" size={16} />
-      </a>
-    </li>
-  );
 }

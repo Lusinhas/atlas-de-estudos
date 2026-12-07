@@ -71,14 +71,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [identity/panel/](../../services/frontend/src/styles/identity/panel/)
 
-- [index.ts](../../services/frontend/src/styles/identity/panel/index.ts) — Reúne o painel e os avisos em linha.
-- [board.css](../../services/frontend/src/styles/identity/panel/board.css) — Define o painel com faixa de cabeçalho ou de título, linhas separadas por fios e pilha de painéis usado pelas telas de conta e pela área editorial.
+- [index.ts](../../services/frontend/src/styles/identity/panel/index.ts) — Carrega os avisos em linha das telas de conta.
 - [notes.css](../../services/frontend/src/styles/identity/panel/notes.css) — Define o ícone das linhas e os avisos em linha por tom, com recuo menor nos painéis estreitos.
 
 ### [identity/form/](../../services/frontend/src/styles/identity/form/)
 
 - [index.ts](../../services/frontend/src/styles/identity/form/index.ts) — Reúne as linhas de campo, a linha de ações e o campo de senha.
-- [rows.css](../../services/frontend/src/styles/identity/form/rows.css) — Organiza os formulários em linhas com coluna de rótulo, recua ações e notas e empilha o rótulo nos painéis estreitos.
+- [rows.css](../../services/frontend/src/styles/identity/form/rows.css) — Separa as linhas dos formulários com fios e as organiza com coluna de rótulo, recua ações e notas e empilha o rótulo nos painéis estreitos.
 - [actions.css](../../services/frontend/src/styles/identity/form/actions.css) — Alinha os botões da linha de ações e mantém o rótulo e as cores do botão enquanto a ação aguarda.
 - [secret.css](../../services/frontend/src/styles/identity/form/secret.css) — Apresenta o campo de senha com botão de visibilidade e a regra de comprimento das senhas novas.
 
@@ -356,7 +355,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o menu de sugestões, a faixa de busca da página, as linhas de resultado e os painéis de grupo.
 - [page.css](../../services/frontend/src/styles/search/page.css) — Monta a faixa de busca com rótulo, campo com ícone e botão, empilha o formulário no celular e sinaliza a situação da consulta com um led.
 - [results.css](../../services/frontend/src/styles/search/results.css) — Desenha as linhas de resultado com marca, título e seta na cor da área, passagem do ponteiro, pressão e foco interno.
-- [groups.css](../../services/frontend/src/styles/search/groups.css) — Organiza cada grupo de resultados em um painel com faixa de título e a linha final que leva a todos os resultados do grupo.
+- [groups.css](../../services/frontend/src/styles/search/groups.css) — Separa os resultados de cada grupo dentro do painel compartilhado `.board` e alinha a linha final que leva a todos os resultados do grupo.
 - [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões em uma janela com sombra rígida, destaca a opção ativa em vídeo invertido e dá acesso a todos os resultados.
 
 ## [study/](../../services/frontend/src/styles/study/)
@@ -508,7 +507,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/surfaces/index.ts) — Carrega painéis, sobreposições, tabelas e mensagens de estado.
 - [panel.css](../../services/frontend/src/styles/ui/surfaces/panel.css) — Define painéis, janelas com barra de título e cartões que se erguem com sombra rígida ao receber o ponteiro.
 - [overlay.css](../../services/frontend/src/styles/ui/surfaces/overlay.css) — Anima a entrada e a saída das janelas modais e do fundo pontilhado e estiliza as dicas flutuantes.
-- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas, listas com divisórias e linhas de metadados em fonte pixelada.
+- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas e linhas de metadados em fonte pixelada, em caixa normal.
 - [feedback.css](../../services/frontend/src/styles/ui/surfaces/feedback.css) — Desenha barras de progresso segmentadas, esqueletos de carregamento, avisos por tom e reticências animadas.
 
 ### [ui/page/](../../services/frontend/src/styles/ui/page/)
@@ -517,13 +516,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, divisão com coluna lateral, cabeçalhos de seção e colunas fixas.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Define o respiro da página e o caminho com links e separadores.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
-- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios, a faixa e a lista de caminhos das páginas de erro e a nitidez das ilustrações.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios, a faixa e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`, e a nitidez das ilustrações.
 
 ### [ui/band/](../../services/frontend/src/styles/ui/band/)
 
 - [index.ts](../../services/frontend/src/styles/ui/band/index.ts) — Carrega a faixa de título e a área da arte. Vem logo depois da página na cascata, para que a faixa prevaleça sobre o respiro e o caminho.
 - [title.css](../../services/frontend/src/styles/ui/band/title.css) — Une o caminho e a abertura numa faixa de borda a borda no tom da área, com texto centralizado na vertical, ritmo fixo e borda inferior `--dither-edge`.
 - [media.css](../../services/frontend/src/styles/ui/band/media.css) — Dimensiona a arte da faixa em 128 px e adapta título, descrição e capa ao celular.
+
+### [ui/board/](../../services/frontend/src/styles/ui/board/)
+
+- [index.ts](../../services/frontend/src/styles/ui/board/index.ts) — Carrega o painel de lista compartilhado. Vem depois da faixa de título e antes do cabeçalho na cascata.
+- [board.css](../../services/frontend/src/styles/ui/board/board.css) — Define o painel `.board` com barra de título rebaixada (`.board-head`), subtítulo (`.board-title`), linhas separadas por fios (`.board-row`), pilha de painéis e recuo menor quando o painel tem menos de 34rem.
 
 ### [ui/status/](../../services/frontend/src/styles/ui/status/)
 

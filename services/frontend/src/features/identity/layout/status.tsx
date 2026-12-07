@@ -30,7 +30,13 @@ export function IdentityPanel({ title, scene, back, step, children }: PanelProps
   return (
     <div ref={frame} className="wrap page identity">
       {back ? <IdentityBack href={back} /> : <Crumb label={flow} />}
-      <PageHeader eyebrow={flow} title={title} image={art} />
+      <PageHeader
+        eyebrow={flow}
+        title={title}
+        image={art}
+        titleId="identity-title"
+        focusable
+      />
       <div className="identity-content">
         <div className="identity-step" key={step ?? title}>
           {children}
@@ -45,18 +51,15 @@ function useTitle(title: string) {
   const previous = useRef(title);
 
   useEffect(() => {
-    const heading = frame.current?.querySelector<HTMLElement>(".masthead h1");
     document.title = `${title} · Atlas de Estudos`;
 
-    if (heading) {
-      heading.id = "identity-title";
-      heading.tabIndex = -1;
+    if (title === previous.current) {
+      return;
     }
 
-    if (heading && title !== previous.current) {
-      heading.focus({ preventScroll: true });
-      previous.current = title;
-    }
+    const heading = frame.current?.querySelector<HTMLElement>(".masthead h1");
+    heading?.focus({ preventScroll: true });
+    previous.current = title;
   }, [title]);
 
   return frame;

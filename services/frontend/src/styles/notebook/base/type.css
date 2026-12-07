@@ -1,9 +1,3 @@
-.notebook .label,
-.nb-reading .label {
-  letter-spacing: normal;
-  text-transform: none;
-}
-
 .nb-field {
   display: grid;
   min-width: 0;

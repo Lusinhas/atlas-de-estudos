@@ -43,6 +43,11 @@
   mask: var(--dither-edge) 0 0 / 16px 12px repeat-x;
 }
 
+.masthead .eyebrow {
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
 .masthead-copy {
   display: grid;
   justify-items: start;

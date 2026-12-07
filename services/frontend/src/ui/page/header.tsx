@@ -9,6 +9,8 @@ type Heading = {
   image?: string;
   area?: string;
   cover?: boolean;
+  titleId?: string;
+  focusable?: boolean;
 };
 
 export function PageHeader({
@@ -18,6 +20,8 @@ export function PageHeader({
   image,
   area,
   cover,
+  titleId,
+  focusable,
   children,
 }: Heading) {
   return (
@@ -29,7 +33,9 @@ export function PageHeader({
     >
       <div className="masthead-copy">
         {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}
-        <h1>{title}</h1>
+        <h1 id={titleId} tabIndex={focusable ? -1 : undefined}>
+          {title}
+        </h1>
         {description && <p>{description}</p>}
         {children}
       </div>

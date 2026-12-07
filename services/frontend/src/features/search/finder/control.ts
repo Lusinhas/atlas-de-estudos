@@ -27,7 +27,7 @@ export function useMatches(text: string, visible: boolean) {
             query,
             items,
             label: items.length
-              ? `${items.length} sugestões`
+              ? `${items.length} ${items.length === 1 ? "sugestão" : "sugestões"}`
               : "Nenhuma sugestão encontrada",
           });
         }

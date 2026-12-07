@@ -6,8 +6,7 @@
   background: var(--surface);
 }
 
-.board > * + *,
-.field-rows > * + * {
+.board > * + * {
   border-top: 1px solid var(--line);
 }
 

@@ -1,3 +1,7 @@
+.field-rows > * + * {
+  border-top: 1px solid var(--line);
+}
+
 .field-rows {
   --label-column: 11rem;
   --row-indent: calc(var(--label-column) + 2 * var(--space-5));

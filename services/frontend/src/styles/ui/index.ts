@@ -4,6 +4,7 @@ import "./controls";
 import "./surfaces";
 import "./page";
 import "./band";
+import "./board";
 import "./header";
 import "./status";
 import "./transitions";

@@ -301,7 +301,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
 - [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta das rotas de identidade e associa cada fluxo ao rótulo da janela e à ilustração.
 - [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
-- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe as telas de conta com o caminho ou o retorno, a faixa de título focável com a ilustração e a etapa animada.
+- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe as telas de conta com o caminho ou o retorno, a faixa de título focável com a ilustração e a etapa animada, e leva o foco ao título quando a etapa muda.
 - [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona a etapa exibida, determina a rota de entrada conforme a política de acesso e abre a entrada e a recuperação nas telas de conta.
 
 **[features/identity/account/](../../services/frontend/src/features/identity/account/)**
@@ -1162,7 +1162,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a marca, a trilha de navegação e a tela de conteúdo indisponível.
 - [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
 - [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo da marca usado pelo componente `Brand`.
-- [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta a trilha da página e os estados de endereço inexistente ou conteúdo indisponível com a faixa de erro e a lista de caminhos para continuar.
+- [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta a trilha da página e os estados de endereço inexistente ou conteúdo indisponível com a faixa de erro e os caminhos de `~/ui/page` para continuar.
 
 **[ui/content/](../../services/frontend/src/ui/content/)**
 
@@ -1243,8 +1243,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/page/](../../services/frontend/src/ui/page/)**
 
-- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a abertura compartilhada das páginas.
-- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a abertura com sinal de área, rótulo, título, descrição, ações e arte em janela, que permanece visível no celular quando é capa.
+- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a faixa de título compartilhada das páginas e a lista de caminhos das páginas de erro.
+- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
+- [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, com ícone, título, descrição e seta.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 
@@ -1264,9 +1265,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/practice/listing/](../../services/frontend/src/ui/practice/listing/)**
 
 - [fields.tsx](../../services/frontend/src/ui/practice/listing/fields.tsx) — Apresenta campos e seletores de filtro e conduz o envio da consulta de listagem.
-- [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe os controles de filtro, a paginação e as linhas das listas de prática.
+- [badge.tsx](../../services/frontend/src/ui/practice/listing/badge.tsx) — Mostra a etiqueta de dificuldade com barras pixeladas, tom do estado e nome acessível.
+- [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe os controles de filtro, a paginação e a etiqueta de dificuldade das listas de prática.
 - [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta.
-- [rows.tsx](../../services/frontend/src/ui/practice/listing/rows.tsx) — Apresenta linhas de resultado com título, metadados, etiqueta de dificuldade e a ação de abrir o destino.
 
 **[ui/practice/reading/](../../services/frontend/src/ui/practice/reading/)**
 

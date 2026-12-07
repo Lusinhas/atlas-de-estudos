@@ -72,7 +72,8 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 | `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado, sempre em caixa normal. |
 | `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos. Use a janela quando o grupo tiver um título funcional. |
 | `.card`, `a.card` | Itens navegáveis. O cartão se ergue com sombra rígida ao receber o ponteiro. |
-| `.list`, `.list-row`, `.table`, `.meta` | Coleções densas e metadados em linha. |
+| `.board`, `.board-head`, `.board-title`, `.board-row`, `.board-stack` | Painel de lista compartilhado: barra de título rebaixada, subtítulo, linhas separadas por fios e pilha de painéis. Use-o nas telas que não têm uma variante de área. |
+| `.table`, `.meta` | Tabelas densas e metadados em linha. |
 | `.progress`, `.skeleton`, `.notice`, `.loading-dots` | Progresso, carregamento e mensagens de estado. |
 | `<dialog>` | Confirmações. A abertura e o fechamento já são animados. |
 | `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte ou objeto 3D opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
@@ -88,6 +89,8 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 | Moldura | A linha de estado (`Status`) informa a conexão. Abaixo dela, a caixa do cabeçalho reúne marca, busca e atalhos, e a faixa de seções divide a largura igualmente entre as abas. As duas caixas têm borda de 1 px sobre o fundo pontilhado da moldura. |
 | Faixa de título | O caminho (`.crumb`) e o `PageHeader` formam uma faixa contínua, de borda a borda, no tom da área. O texto e a arte ficam centralizados na vertical. A faixa termina com `--dither-edge`. O ritmo é fixo: 24 px até o caminho, 24 px até o sobretítulo, 12 px entre sobretítulo, título e descrição e 40 px até a borda pontilhada. |
 | Listas | Uma coleção é um único painel com barra de título (`.section-head` dentro do painel), grupos em `--raised` e itens em `--surface`, separados por linhas de 1 px. O item inteiro é o link, e a passagem do ponteiro inverte as cores. A ação do grupo vira a última linha, alinhada aos títulos. Nunca envolva cada item num cartão. |
+| Formulários | O formulário é um painel com barra de título e linhas de campo. Cada linha tem uma coluna de rótulo de 11rem e o campo ao lado, e as ações ficam recuadas sob os campos. Abaixo de 34rem de largura do painel, o rótulo passa para cima do campo. |
+| Barras de filtro | Busca, seletores e ações ficam numa faixa rebaixada de uma linha acima do painel de resultados, com rótulo em Pixelify colado a cada campo e 44 px de altura. Filtros extras vão para **Mais filtros**, que lista os campos que guarda. |
 | Leitura e detalhe | A coluna principal tem a medida de leitura. A coluna lateral (`.split` com `.sticky`) reúne sumário, ajustes de leitura, progresso, leitura sem rede e o próximo passo. No celular, a coluna lateral vem depois do conteúdo. |
 | Início | A abertura traz o título, a linha de apoio em Pixelify, as ações e o estudante pixelado em três vezes o tamanho original, seguida da faixa corrida com os nomes das seções. Depois do título central, cada caminho é uma faixa com o objeto 3D da área, título curto de uma linha, linha de apoio, texto e ação. As faixas alternam entre o fundo escuro e o papel (`data-tone="paper"`), com o objeto de lados opostos e bordas pontilhadas entre os tons. O eco do título só aparece a partir de 1100 px, quando o título cabe numa linha. |
 | Conclusão | O botão mostra sempre o ícone de confirmação e o rótulo **Concluir**. Concluído, ele fica verde com **Concluída**. O carimbo do ícone só anima depois de um clique. |

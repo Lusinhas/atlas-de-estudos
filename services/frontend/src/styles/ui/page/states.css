@@ -25,16 +25,6 @@
 
 .missing-ways {
   max-width: 48rem;
-  overflow: clip;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--surface);
-}
-
-.missing-ways > h2 {
-  padding: var(--space-4) var(--space-5);
-  border-bottom: 1px solid var(--line-strong);
-  background: var(--sunken);
 }
 
 .missing-ways ul {
