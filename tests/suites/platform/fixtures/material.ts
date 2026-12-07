@@ -139,6 +139,12 @@ function strategy(db: Database, date: string) {
   return [
     db
       .prepare(`
+        INSERT INTO areas (id, slug, name, position, created_at)
+        VALUES ('linguagens', 'linguagens', 'Linguagens', 2, ?)
+      `)
+      .bind(date),
+    db
+      .prepare(`
         INSERT INTO courses (
             id, slug, title, area, description, created_at
         )

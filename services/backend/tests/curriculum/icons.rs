@@ -1,0 +1,93 @@
+use serde_json::{Value, json};
+
+use crate::features::editor::icon::{accepts, exclusive, preset, rules::PRESETS};
+
+const DOCUMENT: &str = include_str!(concat!(env!("OUT_DIR"), "/openapi.json"));
+
+#[test]
+fn preset_keys_stay_pinned_to_the_three_dimensional_catalog() {
+    assert_eq!(
+        PRESETS,
+        [
+            "book",
+            "clipboard",
+            "notebook",
+            "papers",
+            "stack",
+            "cap",
+            "calculator",
+            "pencil",
+            "stopwatch",
+            "target",
+            "padlock",
+            "magnifier",
+            "gear",
+            "laptop",
+            "phone",
+            "bubble",
+            "globe",
+            "flask",
+            "magnet",
+            "bulb",
+            "plant",
+            "ball",
+            "palette",
+            "temple",
+            "scales",
+            "signpost",
+        ]
+    );
+}
+
+#[test]
+fn public_contract_lists_the_same_preset_keys() {
+    let document: Value = serde_json::from_str(DOCUMENT).unwrap();
+    let variants = &document["components"]["schemas"]["Icon"]["oneOf"];
+    let names = &variants[0]["properties"]["name"]["enum"];
+
+    assert_eq!(names, &json!(PRESETS));
+    assert_eq!(variants[1]["properties"]["kind"]["enum"], json!(["image"]));
+}
+
+#[test]
+fn presets_accept_known_keys_and_the_absence_of_an_icon() {
+    for value in [json!("flask"), json!("signpost"), Value::Null] {
+        assert!(preset(&value).is_ok());
+    }
+
+    for value in [json!("Flask"), json!("dragao"), json!(""), json!(3)] {
+        let refusal = preset(&value).unwrap_err();
+
+        assert_eq!(refusal.0, 400);
+        assert_eq!(refusal.2, "Escolha um dos ícones predefinidos.");
+    }
+}
+
+#[test]
+fn a_record_keeps_at_most_one_icon() {
+    assert!(exclusive(&json!("flask"), &Value::Null).is_ok());
+    assert!(exclusive(&Value::Null, &json!("imagem")).is_ok());
+    assert!(exclusive(&Value::Null, &Value::Null).is_ok());
+
+    let refusal = exclusive(&json!("flask"), &json!("imagem")).unwrap_err();
+    assert_eq!(refusal.0, 400);
+    assert_eq!(refusal.1, "INVALID_INPUT");
+}
+
+#[test]
+fn custom_icons_accept_only_raster_images() {
+    for mime in ["image/png", "image/jpeg", "image/webp"] {
+        assert!(accepts(Some(mime)).is_ok());
+    }
+
+    let missing = accepts(None).unwrap_err();
+    assert_eq!(missing.2, "A imagem do ícone não foi encontrada.");
+
+    for mime in ["image/svg+xml", "image/gif", "application/pdf"] {
+        let refusal = accepts(Some(mime)).unwrap_err();
+        assert_eq!(
+            refusal.2,
+            "O ícone precisa ser uma imagem PNG, JPEG ou WebP."
+        );
+    }
+}

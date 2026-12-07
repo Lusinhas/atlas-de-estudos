@@ -8,16 +8,20 @@ use crate::transport::response::{Failure, Result};
 const UNREFERENCED: &str = "
     SELECT 1 WHERE NOT EXISTS (
         SELECT 1 FROM (
-            SELECT content AS doc FROM lessons
-            UNION ALL SELECT statement FROM questions
-            UNION ALL SELECT context FROM questions
-            UNION ALL SELECT content FROM question_choices
-            UNION ALL SELECT steps FROM question_solutions
-            UNION ALL SELECT parts FROM question_solutions
-            UNION ALL SELECT context FROM essay_prompts
-            UNION ALL SELECT content FROM essay_models
-            UNION ALL SELECT document FROM lesson_studies
-            UNION ALL SELECT metadata FROM questions
+            SELECT doc FROM (
+                SELECT content AS doc FROM lessons
+                UNION ALL SELECT statement FROM questions
+                UNION ALL SELECT context FROM questions
+                UNION ALL SELECT content FROM question_choices
+                UNION ALL SELECT steps FROM question_solutions
+            )
+            UNION ALL SELECT doc FROM (
+                SELECT parts AS doc FROM question_solutions
+                UNION ALL SELECT context FROM essay_prompts
+                UNION ALL SELECT content FROM essay_models
+                UNION ALL SELECT document FROM lesson_studies
+                UNION ALL SELECT metadata FROM questions
+            )
             UNION ALL SELECT metadata FROM essay_prompts
         )
         JOIN json_tree(CASE WHEN json_valid(doc) THEN doc ELSE json_array(doc) END) j

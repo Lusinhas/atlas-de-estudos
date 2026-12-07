@@ -1,6 +1,9 @@
 use serde_json::json;
 
-use crate::{contracts::Session, host::Site};
+use crate::{
+    contracts::Session,
+    host::{Site, json_body},
+};
 
 pub(super) fn verify(site: &Site, editor: &Session, path: &str) {
     let auth = super::headers(editor);
@@ -16,4 +19,18 @@ pub(super) fn verify(site: &Site, editor: &Session, path: &str) {
         json!({"registrationOpen":true}),
     );
     assert_eq!(settings.status(), 403);
+    categories(site, &auth);
+}
+
+fn categories(site: &Site, auth: &[(&str, &str)]) {
+    let body = json!({"slug": "editorial", "name": "Editorial"});
+    let created = site.write("POST", "/api/admin/areas", auth, body);
+
+    assert_eq!(created.status(), 201);
+    let path = format!(
+        "/api/admin/areas/{}",
+        json_body(created)["id"].as_str().unwrap()
+    );
+
+    assert_eq!(site.write("DELETE", &path, auth, json!({})).status(), 200);
 }

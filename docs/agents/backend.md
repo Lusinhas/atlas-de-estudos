@@ -9,8 +9,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 | Localizar uma rota ou alterar seu envelope | Comece em `src/application/routing.rs`, encontre o roteador da funcionalidade e confira parâmetros e respostas em `src/transport/`. |
 | Alterar a leitura pública | Siga a funcionalidade que forma o resultado e depois a visão D1 em `migrations/`. O banco de questões fica em `bank/`, cursos e treinos em `study/`, redação em `writing/` e descoberta em `library/`. |
 | Trabalhar no caderno ou nas atividades | Use `notebook/` para revisões e pacotes offline, `practice/` para versões e respostas de aferições e simulados, e `vault/` para credenciais, aparelhos e registros cifrados. |
-| Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. |
-| Alterar mídia ou transferência do acervo | Use `media/` para a entrega pública, `editor/media/` para o ciclo de vida dos objetos e `archive/` para o manifesto, o planejamento de volumes e a restauração. |
+| Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. As regras de categorias, disciplinas e etapas ficam em `editor/curriculum/`, os ícones em `editor/icon/` e as guardas de vínculo em `editor/relations/`. |
+| Alterar mídia ou transferência do acervo | Use `media/` para a entrega pública, `editor/media/` para o ciclo de vida dos objetos e `archive/` para o manifesto, o planejamento de volumes e a restauração. A execução de uma importação, com categorias provisórias e ícones, fica em `archive/intake/`. |
 | Conferir uma mudança | Use os testes de domínio para regras puras, os testes de banco para migrações e projeções SQL, e a suíte HTTP para percorrer Worker, transporte, armazenamento e autorização juntos. |
 
 ## Árvore de arquivos
@@ -54,6 +54,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0120_recovery_factors.sql](../../services/backend/migrations/0120_recovery_factors.sql) — Vincula desafios WebAuthn ao link de redefinição e invalida recuperações abertas quando os fatores da conta mudam.
   - [0121_catalog_reads.sql](../../services/backend/migrations/0121_catalog_reads.sql) — Indexa as leituras de provas, questões e redações e separa as ocorrências adicionais do vínculo principal de cada questão.
   - [0122_usernames.sql](../../services/backend/migrations/0122_usernames.sql) — Acrescenta a identificação opcional de estudante, sua validação e o índice único sem distinção de caixa.
+  - [0123_categories.sql](../../services/backend/migrations/0123_categories.sql) — Cria as categorias `areas` com identificador imutável, acrescenta os ícones exclusivos das disciplinas, deriva as categorias das áreas em uso e projeta ícone e categoria em `atlas_area`, `atlas_course`, `atlas_lesson` e `atlas_track`.
 
 </details>
 
@@ -61,7 +62,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 <summary>Aplicação, infraestrutura e transporte</summary>
 
 - `src/`
-  - [lib.rs](../../services/backend/src/lib.rs) — Expõe aplicação, domínios, infraestrutura e transporte, e registra os testes que usam funções internas da crate.
+  - [lib.rs](../../services/backend/src/lib.rs) — Expõe aplicação, domínios, infraestrutura e transporte, e registra os testes editoriais e de categorias que usam funções internas da crate.
   - `application/`
     - [events.rs](../../services/backend/src/application/events.rs) — Recebe eventos HTTP, despacha o roteador e executa as limpezas agendadas de mídia e contadores, com registro restrito de falhas.
     - [mod.rs](../../services/backend/src/application/mod.rs) — Conecta os eventos do Worker e disponibiliza o construtor do roteador da aplicação.
@@ -75,11 +76,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/src/contracts/bank/mod.rs) — Agrega operações e modelos do banco de questões e de provas.
       - [exams.rs](../../services/backend/src/contracts/bank/exams.rs) — Especifica a listagem de provas e a leitura de um caderno com suas questões.
       - [questions.rs](../../services/backend/src/contracts/bank/questions.rs) — Define o cartão e o detalhe público de uma questão.
-      - [components.rs](../../services/backend/src/contracts/bank/components.rs) — Descreve filtros, alternativas e partes da resolução.
+      - [components.rs](../../services/backend/src/contracts/bank/components.rs) — Descreve filtros, inclusive nome, ícone e categoria das áreas e dos assuntos, alternativas e partes da resolução.
       - [routes.rs](../../services/backend/src/contracts/bank/routes.rs) — Documenta os filtros, a paginação e a leitura de questões por ocorrência em caderno.
     - `catalog/`
       - [mod.rs](../../services/backend/src/contracts/catalog/mod.rs) — Registra os modelos e operações de descoberta do acervo.
-      - [models.rs](../../services/backend/src/contracts/catalog/models.rs) — Define saúde, instituições, assuntos, anos e áreas.
+      - [models.rs](../../services/backend/src/contracts/catalog/models.rs) — Define saúde, instituições, assuntos com a categoria, anos e totais por área com nome e ícone.
       - [overview.rs](../../services/backend/src/contracts/catalog/overview.rs) — Define o inventário, os totais, a busca e o painel público.
       - [routes.rs](../../services/backend/src/contracts/catalog/routes.rs) — Registra saúde, inventário, instituições, busca e painel com os parâmetros aceitos.
     - `common/`
@@ -107,16 +108,17 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `publication/`
         - [mod.rs](../../services/backend/src/contracts/reading/publication/mod.rs) — Agrega as rotas e os esquemas de leitura e treinamento.
         - [documents.rs](../../services/backend/src/contracts/reading/publication/documents.rs) — Define os blocos de conteúdo e as referências de mídia.
-        - [models.rs](../../services/backend/src/contracts/reading/publication/models.rs) — Define aula, curso, etapa e vizinhos da leitura.
+        - [models.rs](../../services/backend/src/contracts/reading/publication/models.rs) — Define aula, curso com ícone e categoria, etapa, facetas da biblioteca e vizinhos da leitura.
         - [routes.rs](../../services/backend/src/contracts/reading/publication/routes.rs) — Documenta catálogos de aulas e estratégias, endereços de leitura, cursos, trilhas e treino surpresa.
-        - [training.rs](../../services/backend/src/contracts/reading/publication/training.rs) — Descreve os totais de uma trilha, suas etapas e as referências a aulas, questões e redações.
+        - [training.rs](../../services/backend/src/contracts/reading/publication/training.rs) — Descreve os totais, o ícone e a categoria de uma trilha, suas etapas e as referências a aulas, questões e redações.
       - `supplement/`
         - [mod.rs](../../services/backend/src/contracts/reading/supplement/mod.rs) — Agrega os esquemas dos recursos complementares da aula.
         - [examples.rs](../../services/backend/src/contracts/reading/supplement/examples.rs) — Descreve os exemplos, o plano da unidade e os modelos de frações.
         - [guides.rs](../../services/backend/src/contracts/reading/supplement/guides.rs) — Define os guias, as fórmulas e as explicações de conceitos.
         - [summary.rs](../../services/backend/src/contracts/reading/supplement/summary.rs) — Compõe o documento que reúne os suplementos de uma aula.
     - `types/`
-      - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro e do próprio documento OpenAPI.
+      - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro, do próprio documento OpenAPI e das categorias.
+      - [category.rs](../../services/backend/src/contracts/types/category.rs) — Define `Icon` com as 26 chaves predefinidas ou a imagem própria, o resumo `Category` e a faceta `AreaFacet` da biblioteca.
       - [records.rs](../../services/backend/src/contracts/types/records.rs) — Reúne esquemas reutilizáveis de campos, paginação e referências opcionais.
     - `writing/`
       - [mod.rs](../../services/backend/src/contracts/writing/mod.rs) — Liga rotas e modelos públicos do catálogo de redação.
@@ -179,22 +181,27 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `catalog/`
         - [mod.rs](../../services/backend/src/features/archive/catalog/mod.rs) — Expõe seletores da lista de tabelas transferíveis e carrega a projeção usada em cada seção.
         - [projection.rs](../../services/backend/src/features/archive/catalog/projection.rs) — Especifica a ordenação e a serialização das linhas transferíveis, incluindo alternativas e resoluções de questões.
-        - [schema.rs](../../services/backend/src/features/archive/catalog/schema.rs) — Enumera nominalmente tabelas, chaves e colunas aceitas nos arquivos de transferência do acervo.
+        - [schema.rs](../../services/backend/src/features/archive/catalog/schema.rs) — Enumera nominalmente tabelas, chaves e colunas aceitas nos arquivos de transferência, com as categorias depois da mídia e antes dos assuntos e os ícones de disciplinas.
       - `format/`
         - [mod.rs](../../services/backend/src/features/archive/format/mod.rs) — Apresenta o contrato comum de tabelas, manifestos, volumes e rotinas TAR.GZ ao módulo de armazenamento.
         - [package.rs](../../services/backend/src/features/archive/format/package.rs) — Monta o TAR.GZ com manifesto, registros e mídia, contabilizando cabeçalhos e preenchimento de cada entrada.
         - [part.rs](../../services/backend/src/features/archive/format/part.rs) — Calcula as divisões por quantidade e tamanho e descreve cada volume para download.
         - [receipt.rs](../../services/backend/src/features/archive/format/receipt.rs) — Define o manifesto, a versão, os arquivos de conteúdo e a identificação do volume no pacote.
         - [unpack.rs](../../services/backend/src/features/archive/format/unpack.rs) — Descompacta arquivos sob limites de tamanho e entradas e valida caminhos e duplicatas antes de ler o manifesto.
+      - `intake/`
+        - [ledger.rs](../../services/backend/src/features/archive/intake/ledger.rs) — Anota as imagens e categorias do pacote, valida os ícones com as regras da edição e aponta as áreas que ainda não têm categoria.
+        - [lookup.rs](../../services/backend/src/features/archive/intake/lookup.rs) — Adota instituições e categorias já cadastradas pelo identificador, confere as imagens do acervo e monta as categorias provisórias.
+        - [media.rs](../../services/backend/src/features/archive/intake/media.rs) — Escreve mídia importada em local provisório e condiciona a publicação ao journal e à revisão do objeto anterior.
+        - [mod.rs](../../services/backend/src/features/archive/intake/mod.rs) — Expõe a execução de uma importação e o registro de referências do pacote.
+        - [run.rs](../../services/backend/src/features/archive/intake/run.rs) — Percorre as seções do volume, prepara as gravações de cada linha e confirma o lote com a auditoria e as categorias criadas.
       - `restore/`
         - [children.rs](../../services/backend/src/features/archive/restore/children.rs) — Restaura alternativas e resolução pertencentes a uma questão importada.
         - [mod.rs](../../services/backend/src/features/archive/restore/mod.rs) — Reúne a normalização de linhas, as mutações e a restauração de filhos para o importador.
-        - [mutation.rs](../../services/backend/src/features/archive/restore/mutation.rs) — Gera as inserções condicionais ou atualizações das tabelas permitidas no volume de importação.
+        - [mutation.rs](../../services/backend/src/features/archive/restore/mutation.rs) — Monta como SQL e valores as inserções condicionais ou atualizações das tabelas permitidas e as converte em instruções D1.
         - [normalize.rs](../../services/backend/src/features/archive/restore/normalize.rs) — Converte chaves importadas para o esquema persistido e aplica valores históricos compatíveis e IDs estáveis.
       - `store/`
         - [download.rs](../../services/backend/src/features/archive/store/download.rs) — Valida revisão e faixa do volume, lê linhas e objetos R2 correspondentes e entrega o TAR.GZ para download.
-        - [import.rs](../../services/backend/src/features/archive/store/import.rs) — Valida sessão e arquivo enviado, interpreta as seções do manifesto e registra a restauração em lote com auditoria.
-        - [media.rs](../../services/backend/src/features/archive/store/media.rs) — Escreve mídia importada em local provisório e condiciona a publicação ao journal e à revisão do objeto anterior.
+        - [import.rs](../../services/backend/src/features/archive/store/import.rs) — Valida sessão e arquivo enviado, restaura as seções do manifesto e devolve o recibo com `createdAreas`.
         - [mod.rs](../../services/backend/src/features/archive/store/mod.rs) — Conecta as operações de transferência e confere a revisão comum ao plano e ao download.
         - [plan.rs](../../services/backend/src/features/archive/store/plan.rs) — Percorre as seções escolhidas, ordena os volumes e soma os registros de cada seção.
     - `bank/`
@@ -202,7 +209,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `listing/`
         - [cards.rs](../../services/backend/src/features/bank/listing/cards.rs) — Filtra questões verificadas, conta os resultados e seleciona a página antes de montar os cartões.
         - [exams.rs](../../services/backend/src/features/bank/listing/exams.rs) — Lista provas e lê a edição e os membros do caderno no mesmo lote, aplicando os números e códigos da edição.
-        - [facets.rs](../../services/backend/src/features/bank/listing/facets.rs) — Agrupa as questões verificadas antes de consultar bancas, assuntos e fases para montar os filtros do banco.
+        - [facets.rs](../../services/backend/src/features/bank/listing/facets.rs) — Agrupa as questões verificadas antes de consultar bancas, assuntos e fases para montar os filtros do banco, com nome e ícone das categorias nas áreas e nos assuntos.
         - [mod.rs](../../services/backend/src/features/bank/listing/mod.rs) — Reúne cartões, provas, filtros agregados e busca sob a interface de listagem do banco.
         - [search.rs](../../services/backend/src/features/bank/listing/search.rs) — Reconhece bancas e anos na busca de provas e vincula os filtros ao inventário de edições.
       - `metadata/`
@@ -213,35 +220,47 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/features/bank/reading/mod.rs) — Separa o carregamento de conteúdo de questão dos pontos de entrada HTTP do leitor.
         - [questions.rs](../../services/backend/src/features/bank/reading/questions.rs) — Interpreta parâmetros de lista e detalhe, inclusive o caderno, e oferece o leitor de questões elegíveis à correção.
     - `editor/`
-      - [mod.rs](../../services/backend/src/features/editor/mod.rs) — Combina rotas de registros e envio editorial de mídia, mantendo campos e mutações no domínio.
+      - [mod.rs](../../services/backend/src/features/editor/mod.rs) — Combina rotas de registros e envio editorial de mídia, mantendo campos, regras curriculares, vínculos e mutações no domínio.
+      - `curriculum/`
+        - [change.rs](../../services/backend/src/features/editor/curriculum/change.rs) — Lê o valor final de cada coluna combinando a gravação com o registro anterior e indica o que muda.
+        - [mod.rs](../../services/backend/src/features/editor/curriculum/mod.rs) — Aplica às categorias, disciplinas e etapas as regras de ícone, identificador e vínculo antes do lote.
+        - [parent.rs](../../services/backend/src/features/editor/curriculum/parent.rs) — Exige categoria cadastrada para a disciplina e disciplina cadastrada para a etapa, com guarda no lote.
+        - [slug.rs](../../services/backend/src/features/editor/curriculum/slug.rs) — Recusa identificador repetido, mantém fixo o da categoria e leva a ordem de estudo ao novo identificador da disciplina.
       - `fields/`
-        - [catalog.rs](../../services/backend/src/features/editor/fields/catalog.rs) — Define recursos editoriais aceitos, campos de escrita obrigatórios e coluna pesquisável de cada seção.
+        - [catalog.rs](../../services/backend/src/features/editor/fields/catalog.rs) — Define recursos editoriais aceitos, inclusive categorias, disciplinas e etapas, campos de escrita obrigatórios e coluna pesquisável de cada seção.
+        - [columns.rs](../../services/backend/src/features/editor/fields/columns.rs) — Valida tipo, formato e preenchimento de cada coluna, com mensagens para identificador e ícone predefinido.
         - [encoding.rs](../../services/backend/src/features/editor/fields/encoding.rs) — Converte chaves persistidas para JSON do editor, restaura documentos e extrai texto para indexação.
-        - [mod.rs](../../services/backend/src/features/editor/fields/mod.rs) — Expõe seleção de seção, conversão de campos, validação e guardas de vínculo para leituras e gravações.
-        - [relation.rs](../../services/backend/src/features/editor/fields/relation.rs) — Verifica vínculos de dados em gravações e bloqueia exclusões que deixariam referências quebradas.
-        - [validate.rs](../../services/backend/src/features/editor/fields/validate.rs) — Valida o corpo editorial por seção, exigindo tipos e campos essenciais antes de montar a operação.
+        - [mod.rs](../../services/backend/src/features/editor/fields/mod.rs) — Expõe seleção de seção, conversão de campos e validação para leituras e gravações.
+        - [validate.rs](../../services/backend/src/features/editor/fields/validate.rs) — Monta as colunas da gravação, exige os campos essenciais na criação e aplica os padrões de descrição, posição e nível.
+      - `icon/`
+        - [mod.rs](../../services/backend/src/features/editor/icon/mod.rs) — Expõe as regras de ícone à edição e à importação.
+        - [rules.rs](../../services/backend/src/features/editor/icon/rules.rs) — Fixa as 26 chaves predefinidas, exige no máximo um ícone e aceita como imagem própria apenas PNG, JPEG ou WebP cadastrados.
       - `media/`
         - [cleanup.rs](../../services/backend/src/features/editor/media/cleanup.rs) — Identifica estágios vencidos, verifica referências ao objeto e remove do R2 apenas localizações abandonadas.
-        - [journal.rs](../../services/backend/src/features/editor/media/journal.rs) — Reserva chaves físicas provisórias e marca ativos retirados para a coleta posterior.
+        - [journal.rs](../../services/backend/src/features/editor/media/journal.rs) — Reserva chaves físicas provisórias e marca ativos retirados para a coleta posterior, com a busca de referências dividida dentro do limite de termos do D1.
         - [mod.rs](../../services/backend/src/features/editor/media/mod.rs) — Reúne envio, reserva, retirada e limpeza de mídia e compartilha a validação de chave com a importação.
         - [source.rs](../../services/backend/src/features/editor/media/source.rs) — Valida chaves públicas de mídia e identifica formatos de imagem pelos bytes enviados.
         - [upload.rs](../../services/backend/src/features/editor/media/upload.rs) — Recebe imagem com sessão e CSRF, escreve bytes no R2 e publica o registro no D1 com auditoria.
       - `mutation/`
         - [mod.rs](../../services/backend/src/features/editor/mutation/mod.rs) — Expõe as operações de criação, edição e remoção de registros.
-        - [remove.rs](../../services/backend/src/features/editor/mutation/remove.rs) — Confere revisão e integridade referencial antes de excluir a linha, seus filhos e a revisão editorial.
-        - [save.rs](../../services/backend/src/features/editor/mutation/save.rs) — Coordena criação e atualização protegidas, validação de campos e recibo de auditoria.
-        - [statements.rs](../../services/backend/src/features/editor/mutation/statements.rs) — Constrói instruções parametrizadas de inserção ou atualização com os campos permitidos.
+        - [remove.rs](../../services/backend/src/features/editor/mutation/remove.rs) — Recusa com mensagem a exclusão de registros com dependentes, confere revisão e vínculos e exclui a linha, seus filhos, a ordem de estudo da disciplina e a revisão editorial.
+        - [save.rs](../../services/backend/src/features/editor/mutation/save.rs) — Localiza o registro, coordena criação e atualização protegidas e grava o recibo de auditoria.
+        - [statements.rs](../../services/backend/src/features/editor/mutation/statements.rs) — Valida os campos, aplica as regras curriculares e constrói as instruções parametrizadas de inserção ou atualização.
       - `question/`
         - [mod.rs](../../services/backend/src/features/editor/question/mod.rs) — Valida as alterações da questão e acrescenta as gravações ao lote editorial.
         - [choices.rs](../../services/backend/src/features/editor/question/choices.rs) — Identifica edições nas alternativas e valida quantidade, letras distintas e conteúdo.
         - [solution.rs](../../services/backend/src/features/editor/question/solution.rs) — Compara os dois formatos da resolução com o registro anterior e rejeita edições incompatíveis.
         - [persist.rs](../../services/backend/src/features/editor/question/persist.rs) — Monta as substituições de alternativas e resolução com os vínculos de mídia e o indicador de resolução.
       - `records/`
-        - [mod.rs](../../services/backend/src/features/editor/records/mod.rs) — Registra os métodos permitidos por recurso editorial e a rota de revisão de dicas.
+        - [mod.rs](../../services/backend/src/features/editor/records/mod.rs) — Registra listagem, criação, leitura, edição e exclusão de cada recurso editorial e a rota de revisão de dicas.
         - [history.rs](../../services/backend/src/features/editor/records/history.rs) — Pagina o histórico de alterações para usuários com permissão administrativa.
-        - [listing.rs](../../services/backend/src/features/editor/records/listing.rs) — Pagina os registros editoriais e associa as informações de curso, unidade, instituição e prova aos itens da página.
-        - [read.rs](../../services/backend/src/features/editor/records/read.rs) — Consulta os detalhes de edição com vínculos, revisão e material de apoio.
+        - [listing.rs](../../services/backend/src/features/editor/records/listing.rs) — Pagina os registros editoriais e associa curso, unidade, instituição, prova, nome da categoria e contagens de dependentes aos itens da página.
+        - [read.rs](../../services/backend/src/features/editor/records/read.rs) — Consulta os detalhes de edição com vínculos, revisão, material de apoio e a prévia da imagem usada como ícone.
         - [review.rs](../../services/backend/src/features/editor/records/review.rs) — Calcula e confere revisão editorial, trata a transcrição e aplica alterações de dicas com controle de concorrência.
+      - `relations/`
+        - [dependents.rs](../../services/backend/src/features/editor/relations/dependents.rs) — Lista os dependentes de cada recurso, recusa com mensagem a exclusão de categorias, disciplinas e etapas em uso e protege as demais no lote com testes `EXISTS`.
+        - [mod.rs](../../services/backend/src/features/editor/relations/mod.rs) — Expõe as guardas de vínculo usadas pelas gravações e exclusões editoriais.
+        - [parents.rs](../../services/backend/src/features/editor/relations/parents.rs) — Exige no lote a existência dos registros citados pelas colunas de vínculo, inclusive disciplina e ícone.
     - `enrollment/`
       - [mod.rs](../../services/backend/src/features/enrollment/mod.rs) — Combina cadastro e confirmação de estudantes com os controles editoriais de acesso.
       - `admin/`
@@ -299,7 +318,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [login.rs](../../services/backend/src/features/factors/totp/login.rs) — Confirma o código de login e grava atomicamente o passo TOTP para impedir repetição.
         - [secret.rs](../../services/backend/src/features/factors/totp/secret.rs) — Cifra os segredos TOTP com AES-GCM e os vincula à conta antes de persistir.
     - `library/`
-      - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa as questões por banca, ano, área ou assunto, com contagens intermediárias por prova ou assunto.
+      - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa as questões por banca, ano, área ou assunto, com contagens intermediárias por prova ou assunto e áreas ordenadas pela posição e pelo nome da categoria.
       - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende busca multirrecurso e consulta de dados para o painel público.
       - [health.rs](../../services/backend/src/features/library/health.rs) — Verifica a configuração básica do D1 e consulta metadados do R2. Marca a dependência indisponível para os logs opcionais.
       - [mod.rs](../../services/backend/src/features/library/mod.rs) — Registra saúde, descoberta, busca, totais do catálogo e instituições.
@@ -327,9 +346,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/features/practice/simulations/mod.rs) — Expõe sorteio, leitura individual e correção de simulados aos roteadores e testes.
     - `study/`
       - [mod.rs](../../services/backend/src/features/study/mod.rs) — Registra biblioteca de aulas e estratégias, detalhes de curso, treinos e treino surpresa.
+      - `facets/`
+        - [mod.rs](../../services/backend/src/features/study/facets/mod.rs) — Expõe os filtros da biblioteca de aulas e estratégias.
+        - [totals.rs](../../services/backend/src/features/study/facets/totals.rs) — Conta aulas publicadas por categoria, formato e curso, com nome e ícone da categoria e ícone de cada curso.
       - `reading/`
-        - [cards.rs](../../services/backend/src/features/study/reading/cards.rs) — Filtra cartões e facetas de aulas publicadas e calcula a sequência própria das estratégias.
-        - [courses.rs](../../services/backend/src/features/study/reading/courses.rs) — Consulta aulas dos módulos e vínculos editoriais e calcula vizinhos da etapa ou dos complementos.
+        - [cards.rs](../../services/backend/src/features/study/reading/cards.rs) — Filtra cartões de aulas publicadas, delimita estratégias e calcula a sequência própria delas.
+        - [courses.rs](../../services/backend/src/features/study/reading/courses.rs) — Consulta o curso com ícone e categoria, as aulas dos módulos e vínculos editoriais e calcula vizinhos da etapa ou dos complementos.
         - [lessons.rs](../../services/backend/src/features/study/reading/lessons.rs) — Resolve aula por endereço ou ID e junta suplemento público, navegação de curso e mídias.
         - [mod.rs](../../services/backend/src/features/study/reading/mod.rs) — Expõe seleção de aulas, montagem de curso e agrupamento de etapas, com o contrato de vizinhos da leitura.
         - [stages.rs](../../services/backend/src/features/study/reading/stages.rs) — Distribui cartões pelas etapas conforme a ordem curricular, preservando a ordem e as aulas complementares.
@@ -374,8 +396,18 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [navigation.rs](../../services/backend/tests/catalog/navigation.rs) — Confere vizinhos de leitura entre etapas e a sequência separada de aulas complementares.
     - [scoring.rs](../../services/backend/tests/catalog/scoring.rs) — Testa respostas em ordem, revisões desatualizadas e decodificação das projeções públicas.
     - [stages.rs](../../services/backend/tests/catalog/stages.rs) — Verifica que o agrupamento curricular conserva ordem editorial e aulas sem etapa atribuída.
+  - `curriculum/`
+    - [archive.rs](../../services/backend/tests/curriculum/archive.rs) — Exporta e restaura categorias e disciplinas com ícones em SQLite e confere que pacotes anteriores sem as colunas de ícone preservam o que já estava gravado.
+    - [fields.rs](../../services/backend/tests/curriculum/fields.rs) — Confere as seções de categorias, disciplinas e etapas, os campos exigidos, os padrões, as mensagens de recusa e a leitura combinada das alterações.
+    - [icons.rs](../../services/backend/tests/curriculum/icons.rs) — Fixa as 26 chaves predefinidas, compara com o enum publicado no OpenAPI e cobre ícone duplo, chave desconhecida e formatos de imagem.
+    - [ledger.rs](../../services/backend/tests/curriculum/ledger.rs) — Confere que a importação recusa os ícones inválidos, exige imagens existentes e cria uma única vez as categorias provisórias.
+    - [mod.rs](../../services/backend/tests/curriculum/mod.rs) — Prepara o banco SQLite com as migrações e executa os comandos gerados pela restauração.
   - `database/`
-    - [mod.rs](../../services/backend/tests/database/mod.rs) — É o alvo de integração SQLite em memória para contratos do catálogo, revisões e atualizações.
+    - [mod.rs](../../services/backend/tests/database/mod.rs) — É o alvo de integração SQLite em memória para contratos do catálogo, revisões, atualizações e categorias.
+    - `curriculum/`
+      - [migration.rs](../../services/backend/tests/database/curriculum/migration.rs) — Atualiza um banco populado e confere as categorias derivadas, os ícones vazios, as restrições, o gatilho do identificador e a revisão de exportação.
+      - [mod.rs](../../services/backend/tests/database/curriculum/mod.rs) — Aplica as migrações anteriores, popula disciplinas, assuntos, aulas e trilhas e aplica a migração das categorias.
+      - [views.rs](../../services/backend/tests/database/curriculum/views.rs) — Confere ícone e categoria no resumo do curso da aula, o nome provisório sem categoria e o ícone herdado pela trilha.
     - `enrollment/`
       - [mod.rs](../../services/backend/tests/database/enrollment/mod.rs) — Registra os testes de persistência das contas.
       - [records.rs](../../services/backend/tests/database/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
@@ -391,7 +423,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `storage/`
       - [fixture.rs](../../services/backend/tests/database/storage/fixture.rs) — Aplica as migrações em memória e prepara registros sintéticos de catálogo, cadernos e alternativas.
       - [grading.rs](../../services/backend/tests/database/storage/grading.rs) — Testa mudança da revisão após editar alternativa e exclusão de gabaritos inválidos da correção.
-      - [mod.rs](../../services/backend/tests/database/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados.
+      - [mod.rs](../../services/backend/tests/database/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados e compartilha a aplicação das migrações.
       - [upgrade.rs](../../services/backend/tests/database/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
   - `editorial/`
     - [archives.rs](../../services/backend/tests/editorial/archives.rs) — Verifica a ida e volta dos volumes binários, as medidas do TAR e a lista de tabelas transferíveis.
@@ -400,7 +432,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [records.rs](../../services/backend/tests/editorial/records.rs) — Testa edição de documentos persistidos e rejeição de tipos ou vínculos inválidos.
     - [sync.rs](../../services/backend/tests/editorial/sync.rs) — Testa equivalência de reenvios cifrados, avanço de revisão e retomada de registros pelo cursor.
   - `http/`
-    - [mod.rs](../../services/backend/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão e edição concorrente.
+    - [mod.rs](../../services/backend/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão, edição concorrente e cadastro curricular.
     - `access/`
       - [mod.rs](../../services/backend/tests/http/access/mod.rs) — Coordena a integração entre conta administrativa, autenticação estudantil e leitura privada.
       - [account.rs](../../services/backend/tests/http/access/account.rs) — Verifica criação administrativa, consulta, desativação, reativação e encerramento de sessão.
@@ -412,11 +444,17 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [names.rs](../../services/backend/tests/http/profile/names.rs) — Exercita a atribuição concorrente, a consulta, a remoção e a liberação de nomes pelo Worker.
 
     - `contracts/`
-      - [catalog.rs](../../services/backend/tests/http/contracts/catalog.rs) — Confere busca e publicação de conteúdo e que notas editoriais e caminhos de mídia não aparecem na API pública.
+      - [catalog.rs](../../services/backend/tests/http/contracts/catalog.rs) — Confere busca, publicação de conteúdo e nomes de categoria nos filtros do banco e que notas editoriais e caminhos de mídia não aparecem na API pública.
       - [identity.rs](../../services/backend/tests/http/contracts/identity.rs) — Verifica a identidade atribuída pelo servidor às respostas HTTP mesmo com identificador recebido do cliente.
       - [mod.rs](../../services/backend/tests/http/contracts/mod.rs) — Apresenta ao cenário principal os contratos HTTP de catálogo, identidade, sessão e revisão.
       - [revision.rs](../../services/backend/tests/http/contracts/revision.rs) — Exercita gravação editorial com revisão e rejeição de duas alterações concorrentes da mesma versão.
       - [session.rs](../../services/backend/tests/http/contracts/session.rs) — Confere login, cookies e token CSRF, além da substituição da sessão após a troca de senha.
+    - `curriculum/`
+      - [areas.rs](../../services/backend/tests/http/curriculum/areas.rs) — Cria e edita categorias, recusa identificador repetido, inválido ou alterado e ícones inválidos e impede excluir uma categoria em uso.
+      - [courses.rs](../../services/backend/tests/http/curriculum/courses.rs) — Cria disciplinas com ícone predefinido, troca para imagem enviada, recusa cada caso inválido sem alterar o registro e lê o nome da categoria na listagem.
+      - [mod.rs](../../services/backend/tests/http/curriculum/mod.rs) — Encadeia os cenários curriculares, envia a imagem de teste e compara erros e mensagens.
+      - [public.rs](../../services/backend/tests/http/curriculum/public.rs) — Confere `icon` e `category` no curso, na biblioteca, na aula, na trilha e no catálogo contra o OpenAPI e a proteção da imagem em uso.
+      - [stages.rs](../../services/backend/tests/http/curriculum/stages.rs) — Cria etapas, recusa identificador repetido e disciplina inexistente, vincula uma aula e recusa excluir disciplina com etapas e etapa com aulas.
     - `openapi/`
       - [mod.rs](../../services/backend/tests/http/openapi/mod.rs) — Lê a referência anônima pelo mesmo transporte usado pelos visitantes.
       - `contract/`
@@ -429,7 +467,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [LICENSE](../../services/backend/tests/http/openapi/contract/LICENSE) — Preserva a licença Apache do metaesquema fornecido pela OpenAPI Initiative.
       - `samples/`
         - [assessment.rs](../../services/backend/tests/http/openapi/samples/assessment.rs) — Confere a submissão válida e inválida de respostas e a correção devolvida ao estudante.
-        - [listing.rs](../../services/backend/tests/http/openapi/samples/listing.rs) — Compara listas, páginas de conteúdo e erros HTTP reais com os esquemas publicados.
+        - [listing.rs](../../services/backend/tests/http/openapi/samples/listing.rs) — Compara listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
         - [media.rs](../../services/backend/tests/http/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
         - [mod.rs](../../services/backend/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
     - `recovery/`
@@ -440,9 +478,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `roles/`
       - [mod.rs](../../services/backend/tests/http/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
       - [demotion.rs](../../services/backend/tests/http/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.
-      - [editing.rs](../../services/backend/tests/http/roles/editing.rs) — Exercita a revisão de uma questão pelo editor e a exigência de cargo administrativo para a gestão de contas.
+      - [editing.rs](../../services/backend/tests/http/roles/editing.rs) — Exercita a revisão de uma questão e o cadastro de uma categoria pelo editor e a exigência de cargo administrativo para a gestão de contas.
       - [history.rs](../../services/backend/tests/http/roles/history.rs) — Confere o acesso administrativo ao histórico, os eventos de entrada e saída e a ocultação de identificadores de sessão na lista e na busca.
     - `host/`
+      - [form.rs](../../services/backend/tests/http/host/form.rs) — Monta o envio multipart de uma imagem com texto alternativo para o upload editorial.
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
       - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de leitura de JSON e escrita nas rotas HTTP.

@@ -3,7 +3,6 @@ use crate::transport::response::{Failure, Result};
 
 mod download;
 mod import;
-mod media;
 mod plan;
 
 pub(super) use download::download;

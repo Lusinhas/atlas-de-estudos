@@ -127,7 +127,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho e se o retorno das questões usa as cores de sucesso.
         - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre o sumário pelo teclado e pelo toque e guarda uma anotação local.
       - **support/**
-        - [lessons.ts](../../tests/suites/features/study/support/lessons.ts) — Guarda os endereços das jornadas do treino surpresa e publica a aula seguinte de matemática e uma aula de outro curso.
+        - [lessons.ts](../../tests/suites/features/study/support/lessons.ts) — Guarda os endereços das jornadas do treino surpresa e publica a aula seguinte de matemática e uma aula de outro curso com a categoria dele.
         - [surprise.ts](../../tests/suites/features/study/support/surprise.ts) — Conclui a leitura, avança entre aulas, responde às questões, registra os pedidos de sorteio e espera os bloqueios do treino surpresa.
         - [tokens.ts](../../tests/suites/features/study/support/tokens.ts) — Resolve tokens de CSS em valores calculados para comparar os estilos das jornadas de estudo.
       - **surprise/**
@@ -153,9 +153,9 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [worker.ts](../../tests/suites/platform/database/worker.ts) — Inicia o Worker mínimo de armazenamento para preparar D1 e R2 pelo runtime real.
     - **fixtures/**
 
-      - [catalog.ts](../../tests/suites/platform/fixtures/catalog.ts) — Define os registros de prova, questão e aula e prepara o catálogo e a conta editorial para os testes locais.
+      - [catalog.ts](../../tests/suites/platform/fixtures/catalog.ts) — Define os registros de prova, questão e aula e prepara o catálogo, a categoria de matemática e a conta editorial para os testes locais.
       - [index.ts](../../tests/suites/platform/fixtures/index.ts) — Expõe o conteúdo de teste e a operação de preparação usados pelos testes HTTP e de navegador.
-      - [material.ts](../../tests/suites/platform/fixtures/material.ts) — Prepara atividades de leitura, treino e redação no D1 local e grava no R2 a figura usada nos testes.
+      - [material.ts](../../tests/suites/platform/fixtures/material.ts) — Prepara atividades de leitura, treino, redação e estratégias, com a categoria de linguagens, no D1 local e grava no R2 a figura usada nos testes.
       - [recovery.ts](../../tests/suites/platform/fixtures/recovery.ts) — Prepara hashes de códigos descartáveis, com expirações distintas, e uma segunda credencial sintética para testar recuperação e MFA.
       - [students.ts](../../tests/suites/platform/fixtures/students.ts) — Prepara estudantes, sessões e confirmações descartáveis no D1 temporário dos contratos de acesso.
     - **health/**
@@ -206,8 +206,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **recovery/**
 
       - [archive.test.ts](../../tests/suites/platform/recovery/archive.test.ts) — Exporta o acervo sintético pelos endpoints autenticados, restaura os volumes em D1 e R2 novos e confere as leituras públicas. Exercita rejeições de acesso, arquivo inválido, restauração incompleta e mídia adulterada.
-      - [archive.ts](../../tests/suites/platform/recovery/archive.ts) — Baixa os volumes na ordem do plano e confere o manifesto, o tamanho, o conteúdo e as contagens declaradas de cada volume.
-      - [index.ts](../../tests/suites/platform/recovery/index.ts) — Calcula os hashes SHA-256 dos registros, vínculos e mídias e identifica divergências entre os inventários.
+      - [archive.ts](../../tests/suites/platform/recovery/archive.ts) — Baixa os volumes na ordem do plano e confere o manifesto, o tamanho, o conteúdo e as contagens declaradas de cada volume e o recibo sem categorias provisórias.
+      - [index.ts](../../tests/suites/platform/recovery/index.ts) — Calcula os hashes SHA-256 dos registros, vínculos, categorias e mídias e identifica divergências entre os inventários.
       - [session.ts](../../tests/suites/platform/recovery/session.ts) — Abre sessões editoriais locais, envia volumes por formulário e restringe o transporte à origem de loopback.
     - **release/**
 

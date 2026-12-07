@@ -38,6 +38,12 @@ export async function seed(host: Miniflare) {
       .bind("tema", "matematica", "Matemática", "matematica", timestamp),
     db
       .prepare(`
+        INSERT INTO areas (id, slug, name, position, created_at)
+        VALUES (?, ?, ?, ?, ?)
+      `)
+      .bind("matematica", "matematica", "Matemática", 3, timestamp),
+    db
+      .prepare(`
         INSERT INTO courses (
             id, slug, title, area, description, created_at
         )

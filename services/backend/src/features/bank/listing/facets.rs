@@ -25,12 +25,17 @@ pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
             JOIN atlas_exam_phase e ON e.id = q.exam_id
             JOIN institutions i ON i.id = e.institution_id
             LEFT JOIN subjects s ON s.id = q.subject_id
+        ), categories AS (
+            SELECT slug, name, icon
+            FROM atlas_area
+            WHERE slug IN (SELECT area FROM visible)
         ), areas AS (
-            SELECT area, sum(n) n
-            FROM visible
-            WHERE area <> ''
-            GROUP BY area
-            ORDER BY area
+            SELECT v.area, sum(v.n) n, c.name, c.icon
+            FROM visible v
+            LEFT JOIN categories c ON c.slug = v.area
+            WHERE v.area <> ''
+            GROUP BY v.area
+            ORDER BY v.area
         ), difficulties AS (
             SELECT difficulty, sum(n) n
             FROM visible
@@ -56,11 +61,13 @@ pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
             GROUP BY phase
             ORDER BY phase
         ), subject_counts AS (
-            SELECT subject, area, subjectId, subjectName, sum(n) n
-            FROM visible
-            WHERE subject <> ''
-            GROUP BY subject
-            ORDER BY subject
+            SELECT v.subject, v.area, v.subjectId, v.subjectName, sum(v.n) n,
+                c.name areaName, c.icon areaIcon
+            FROM visible v
+            LEFT JOIN categories c ON c.slug = v.area
+            WHERE v.subject <> ''
+            GROUP BY v.subject
+            ORDER BY v.subject
         ), years AS (
             SELECT year, sum(n) n
             FROM visible
@@ -73,6 +80,9 @@ pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
                 SELECT json_group_array(json_object(
                     'area', area,
                     'value', area,
+                    'slug', area,
+                    'name', coalesce(name, area),
+                    'icon', json(icon),
                     'count', n
                 ))
                 FROM areas
@@ -106,6 +116,11 @@ pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
                 SELECT json_group_array(json_object(
                     'slug', subject,
                     'area', area,
+                    'category', json(CASE WHEN area <> '' THEN json_object(
+                        'slug', area,
+                        'name', coalesce(areaName, area),
+                        'icon', json(areaIcon)
+                    ) END),
                     'id', subjectId,
                     'name', subjectName,
                     'count', n

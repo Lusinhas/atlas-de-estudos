@@ -1,4 +1,4 @@
-pub(super) use fixture::catalog;
+pub(super) use fixture::{apply, catalog, migrations};
 
 mod fixture;
 mod grading;

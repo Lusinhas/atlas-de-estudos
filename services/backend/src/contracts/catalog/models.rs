@@ -1,6 +1,6 @@
 use serde_json::json;
 
-use super::super::types::{fields, items, object};
+use super::super::types::{fields, items, object, optional};
 use crate::openapi::Contract;
 
 pub(super) fn register(doc: &mut Contract) {
@@ -63,6 +63,7 @@ pub(super) fn register(doc: &mut Contract) {
     );
     let mut subject = fields(&["id", "slug", "name", "area"], &["questionCount"], &[]);
     subject["parentId"] = json!({"type": ["string", "null"]});
+    subject["category"] = optional("Category");
 
     doc.schema("Subject", object(&["id", "slug", "name"], subject));
 
@@ -74,11 +75,25 @@ pub(super) fn register(doc: &mut Contract) {
         ),
     );
 
+    let mut area = fields(
+        &["area", "slug", "name"],
+        &["subjectCount", "questionCount"],
+        &[],
+    );
+    area["icon"] = optional("Icon");
+
     doc.schema(
         "Area",
         object(
-            &["area", "subjectCount", "questionCount"],
-            fields(&["area"], &["subjectCount", "questionCount"], &[]),
+            &[
+                "area",
+                "slug",
+                "name",
+                "icon",
+                "subjectCount",
+                "questionCount",
+            ],
+            area,
         ),
     );
 }

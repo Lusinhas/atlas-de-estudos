@@ -245,6 +245,28 @@ Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies
 - [Teste de importação de volumes](../../services/frontend/tests/editor/import.test.ts)
 - [Teste de preservação de arquivos binários](../../services/backend/tests/editorial/archives.rs)
 
+## Categorias, disciplinas, etapas e ícones
+
+A equipe editorial cadastra as categorias de disciplina, as disciplinas e suas etapas pelas mesmas rotas genéricas das outras coleções. A gravação valida as colunas, combina a alteração com o registro anterior e confere antes do lote o ícone, o identificador e o vínculo com a categoria ou a disciplina. O lote repete as guardas de existência e revisão. A exclusão de um registro com dependentes recebe uma mensagem que indica o que mover. O ícone é uma chave do catálogo 3D ou uma imagem enviada pelo upload editorial, e a mídia em uso como ícone não pode ser excluída.
+
+- [Seções editoriais](../../services/backend/src/features/editor/fields/catalog.rs)
+- [Regras curriculares](../../services/backend/src/features/editor/curriculum/)
+- [Regras de ícone](../../services/backend/src/features/editor/icon/rules.rs)
+- [Dependentes e guardas de vínculo](../../services/backend/src/features/editor/relations/)
+
+As leituras públicas recebem o ícone e o resumo da categoria pelas visões do D1, então o curso, as facetas da biblioteca, as aulas, as trilhas e os totais por área usam a mesma projeção. A migração cria as categorias a partir das áreas já usadas. A transferência exporta as categorias antes dos assuntos e das disciplinas, e a importação valida os ícones e cria categorias provisórias para áreas sem cadastro.
+
+- [Migração das categorias](../../services/backend/migrations/0123_categories.sql)
+- [Filtros da biblioteca](../../services/backend/src/features/study/facets/totals.rs)
+- [Contrato público de ícone e categoria](../../services/backend/src/contracts/types/category.rs)
+- [Execução da importação](../../services/backend/src/features/archive/intake/)
+
+Verificação direcionada. Os testes de unidade cobrem as regras de campo, a lista de chaves, a ida e volta do arquivo e os pacotes anteriores. Os testes de banco cobrem a migração em um banco populado e as visões públicas. A suíte HTTP percorre a gravação, as recusas, a imagem enviada e os campos públicos validados contra o OpenAPI.
+
+- [Regras e chaves](../../services/backend/tests/curriculum/)
+- [Migração e visões](../../services/backend/tests/database/curriculum/)
+- [Contratos HTTP](../../services/backend/tests/http/curriculum/)
+
 ## Saúde e observabilidade opcional
 
 A rota de saúde auxilia a inicialização do ambiente local e as verificações do serviço. O Worker do backend atribui um identificador à requisição para correlação. Com monitoramento ativado na instalação, a aplicação registra falhas internas por categoria e status. Para falhas HTTP, o evento inclui também o identificador da requisição. Erros da tarefa agendada de manutenção usam a categoria correspondente. O evento de aplicação omite corpos, cookies, URLs e detalhes brutos do provedor.

@@ -117,6 +117,8 @@ fn filters(site: &Site) {
     assert_eq!(facets["subjects"][0]["slug"], "matematica");
     assert_eq!(facets["institutions"][0]["shortName"], "BL");
     assert_eq!(facets["areas"][0]["count"], catalog["totals"]["questions"]);
+    assert_eq!(facets["areas"][0]["name"], "Matemática");
+    assert_eq!(facets["subjects"][0]["category"]["name"], "Matemática");
     assert_eq!(facets["phases"], json!([]));
 }
 

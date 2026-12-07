@@ -28,18 +28,23 @@ macro_rules! table {
 pub const TABLES: &[Table] = &[
     table!("institutions", "id slug name short_name created_at", "id"),
     table!(
-        "subjects",
-        "id slug name area parent_id position created_at",
-        "id"
-    ),
-    table!(
         "assets",
         "id key source_path bucket mime width height bytes alt caption credit blurhash created_at",
         "id"
     ),
     table!(
+        "areas",
+        "id slug name description position icon_preset icon_asset_id created_at",
+        "id"
+    ),
+    table!(
+        "subjects",
+        "id slug name area parent_id position created_at",
+        "id"
+    ),
+    table!(
         "courses",
-        "id slug title area description cover_asset_id level position created_at",
+        "id slug title area description cover_asset_id level position created_at icon_preset icon_asset_id",
         "id"
     ),
     table!("course_study_orders", "course_slug lessons", "course_slug"),

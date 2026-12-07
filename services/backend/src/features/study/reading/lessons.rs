@@ -19,7 +19,7 @@ pub async fn browse(
     let strategy = uri.path().starts_with("/api/strategies");
     let mut result = cards::list(&db, &p, p.page()?, strategy).await?;
 
-    result["facets"] = cards::facets(&db, strategy).await?;
+    result["facets"] = crate::features::study::facets::lessons(&db, strategy).await?;
 
     Ok(Json(result))
 }

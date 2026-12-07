@@ -1,10 +1,12 @@
 use axum::extract::{Path, Request, State};
 use axum::response::Response;
+use serde_json::Value;
 use worker::Env;
 
 use super::statements;
 use crate::features::account::authorize;
-use crate::features::editor::records::read;
+use crate::features::editor::{fields::Section, records::read};
+use crate::platform::crypto::random;
 use crate::platform::store::Db;
 use crate::transport::request::{identifier, json_body};
 use crate::transport::response::Result;
@@ -29,33 +31,39 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
     let section = read::resource(&req)?;
 
     let data = json_body(req, 96 * 1024).await?;
-
-    let (id, previous) = match target {
-        Some(id) => {
-            identifier(&id)?;
-
-            let previous = read::detail(&db, section, &id).await?;
-            (id, Some(previous))
-        }
-        None => {
-            let id = data["id"]
-                .as_str()
-                .map(str::to_owned)
-                .unwrap_or_else(|| crate::platform::crypto::random(16));
-            identifier(&id)?;
-            (id, None)
-        }
-    };
-
+    let (id, previous) = locate(&db, section, &data, target).await?;
     let (action, status) = if previous.is_some() {
         ("update", 200)
     } else {
         ("create", 201)
     };
-    let mut batch = statements::prepare(&db, section, &id, &data, previous.as_ref())?;
+    let mut batch =
+        statements::prepare(&db, section, &id, &data, previous.as_ref()).await?;
 
     batch.push(admin.audit(&db, action, section.name, &id)?);
     db.commit(batch).await?;
 
     read::respond(&db, section, &id, status).await
+}
+
+async fn locate(
+    db: &Db,
+    section: Section,
+    data: &Value,
+    target: Option<String>,
+) -> Result<(String, Option<Value>)> {
+    let Some(id) = target else {
+        let id = data["id"]
+            .as_str()
+            .map(str::to_owned)
+            .unwrap_or_else(|| random(16));
+        identifier(&id)?;
+
+        return Ok((id, None));
+    };
+
+    identifier(&id)?;
+
+    let previous = read::detail(db, section, &id).await?;
+    Ok((id, Some(previous)))
 }

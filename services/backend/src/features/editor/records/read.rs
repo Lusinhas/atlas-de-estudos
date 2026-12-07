@@ -49,18 +49,38 @@ pub async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
             json!(crate::platform::crypto::hash(row.to_string().as_bytes()));
     }
 
-    if s.name == "questions" {
-        row["choices"] =
-            children(db, id, "question_choices", "position,letter").await?;
-        row["solutions"] =
-            children(db, id, "question_solutions", "created_at,id").await?;
-        row["solution"] = row["solutions"][0].clone();
-        row["hints"] = row["metadata"]["hints"]
-            .as_array()
-            .map_or(json!([]), |a| json!(a));
+    match s.name {
+        "questions" => question(db, id, &mut row).await?,
+        "courses" | "areas" => {
+            row["iconAsset"] = preview(db, &row["iconAssetId"]).await?
+        }
+        _ => {}
     }
 
     Ok(row)
+}
+
+async fn question(db: &Db, id: &str, row: &mut Value) -> Result<()> {
+    row["choices"] = children(db, id, "question_choices", "position,letter").await?;
+    row["solutions"] = children(db, id, "question_solutions", "created_at,id").await?;
+    row["solution"] = row["solutions"][0].clone();
+    row["hints"] = row["metadata"]["hints"]
+        .as_array()
+        .map_or(json!([]), |a| json!(a));
+
+    Ok(())
+}
+
+async fn preview(db: &Db, id: &Value) -> Result<Value> {
+    if id.is_null() {
+        return Ok(Value::Null);
+    }
+
+    let sql =
+        "SELECT id,key,alt,mime,'/api/assets/'||key AS url FROM assets WHERE id=?";
+    let asset = db.one(sql, std::slice::from_ref(id)).await?;
+
+    Ok(asset.unwrap_or(Value::Null))
 }
 
 async fn children(db: &Db, id: &str, table: &str, order: &str) -> Result<Value> {

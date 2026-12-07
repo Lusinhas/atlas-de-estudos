@@ -25,7 +25,7 @@ const TOTALS: &str = "
         (SELECT count(*) FROM training_tracks) trainingTracks
 ";
 
-const AREAS: &str = "
+const AREAS: &str = r#"
     WITH counts AS MATERIALIZED (
         SELECT subject_id, count(*) n
         FROM atlas_verified_question
@@ -34,13 +34,17 @@ const AREAS: &str = "
     )
     SELECT
         s.area,
+        s.area AS slug,
+        coalesce(a.name, s.area) AS name,
+        a.icon AS "@icon",
         count(*) subjectCount,
         coalesce(sum(q.n), 0) questionCount
     FROM subjects s
     LEFT JOIN counts q ON q.subject_id = s.id
+    LEFT JOIN atlas_area a ON a.slug = s.area
     GROUP BY s.area
-    ORDER BY s.area
-";
+    ORDER BY a.position IS NULL, a.position, name, s.area
+"#;
 
 const INSTITUTIONS: &str = r#"
     WITH by_exam AS MATERIALIZED (
@@ -77,7 +81,7 @@ const INSTITUTIONS: &str = r#"
     ORDER BY i.short_name COLLATE NOCASE
 "#;
 
-const SUBJECTS: &str = "
+const SUBJECTS: &str = r#"
     WITH counts AS MATERIALIZED (
         SELECT subject_id, count(*) n
         FROM atlas_verified_question
@@ -87,11 +91,17 @@ const SUBJECTS: &str = "
     SELECT
         s.id, s.slug, s.name, s.area,
         s.parent_id parentId,
-        coalesce(q.n, 0) AS questionCount
+        coalesce(q.n, 0) AS questionCount,
+        CASE WHEN s.area <> '' THEN json_object(
+            'slug', s.area,
+            'name', coalesce(a.name, s.area),
+            'icon', json(a.icon)
+        ) END AS "@category"
     FROM subjects s
     LEFT JOIN counts q ON q.subject_id = s.id
+    LEFT JOIN atlas_area a ON a.slug = s.area
     ORDER BY s.position, s.name
-";
+"#;
 
 const YEARS: &str = "
     WITH counts AS MATERIALIZED (

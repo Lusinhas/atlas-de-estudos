@@ -3,14 +3,16 @@ use std::collections::BTreeMap;
 use worker::D1PreparedStatement;
 
 use crate::features::editor::{
+    curriculum::{self, Change},
     fields::{self, Section},
     question,
     records::review,
+    relations,
 };
 use crate::platform::store::Db;
 use crate::transport::response::Result;
 
-pub(super) fn prepare(
+pub(super) async fn prepare(
     db: &Db,
     section: Section,
     id: &str,
@@ -20,7 +22,15 @@ pub(super) fn prepare(
     let mut values = fields::values(section, data, previous)?;
     review::transcription(section.name, data, previous, &mut values)?;
 
-    let mut batch = fields::check_links(db, &values)?;
+    let mut batch = relations::check_links(db, &values)?;
+    let change = Change {
+        section,
+        id,
+        values: &values,
+        previous,
+    };
+
+    batch.extend(curriculum::rules(db, &change).await?);
 
     if let Some(record) = previous {
         batch.push(review::guard(db, section.name, id, record, data)?);

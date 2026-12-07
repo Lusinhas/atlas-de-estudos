@@ -9,8 +9,9 @@ type Digests = Record<string, string>;
 
 export const fixtureTotals = {
   institutions: 1,
-  subjects: 1,
   assets: 1,
+  areas: 2,
+  subjects: 1,
   courses: 2,
   modules: 2,
   exams: 1,
