@@ -201,10 +201,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/filters/](../../services/frontend/src/styles/notebook/filters/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/filters/index.ts) — Carrega a barra de filtros, a contagem e a folha de filtros do celular.
-- [bar.css](../../services/frontend/src/styles/notebook/filters/bar.css) — Alinha a busca com ícone e a coleção numa faixa e, em caixas estreitas, troca a coleção pelo botão Filtros.
-- [count.css](../../services/frontend/src/styles/notebook/filters/count.css) — Coloca a contagem e Limpar filtros numa faixa rebaixada e centraliza a mensagem sem resultados.
-- [sheet.css](../../services/frontend/src/styles/notebook/filters/sheet.css) — Faz a folha Filtros subir da base da tela, com opções de 44 px, e descer ao fechar.
+- [index.ts](../../services/frontend/src/styles/notebook/filters/index.ts) — Carrega a faixa de filtros dos registros.
+- [bar.css](../../services/frontend/src/styles/notebook/filters/bar.css) — Achata o `FilterBar` compartilhado numa faixa rebaixada dentro da caixa dos registros e centraliza a mensagem sem resultados.
 
 ### [notebook/layout/](../../services/frontend/src/styles/notebook/layout/)
 

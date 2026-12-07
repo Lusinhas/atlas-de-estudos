@@ -34,6 +34,7 @@ export function Book({ manual }: { manual: boolean }) {
         id="nb-records-title"
         title="Seus registros"
         heading={heading}
+        meta={records.length > 0 && <p>{amount(records.length)}</p>}
         className="nb-records"
       >
         <Fold open={composing} id="nb-compose">
@@ -56,6 +57,10 @@ export function Book({ manual }: { manual: boolean }) {
       <Toast {...task.notice} />
     </Frame>
   );
+}
+
+function amount(count: number) {
+  return count === 1 ? "1 registro" : `${count} registros`;
 }
 
 type WriteProps = {

@@ -415,7 +415,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
 
-- [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica coleção e busca, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada.
+- [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica a coleção e a busca do endereço, mostra a barra de filtros, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada.
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros.
 - [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, áreas, ícones, etiquetas e o resumo de cada linha e prepara o texto pesquisável.
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava a remoção no caderno da conta.
@@ -431,10 +431,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/filters/](../../services/frontend/src/features/notebook/filters/)**
 
-- [bar.tsx](../../services/frontend/src/features/notebook/filters/bar.tsx) — Monta a busca e a coleção dos registros e, em caixas estreitas, o botão Filtros que abre a folha.
-- [count.tsx](../../services/frontend/src/features/notebook/filters/count.tsx) — Mostra a contagem, Limpar filtros e a mensagem sem resultados.
-- [index.ts](../../services/frontend/src/features/notebook/filters/index.ts) — Expõe a barra de filtros e a contagem.
-- [sheet.tsx](../../services/frontend/src/features/notebook/filters/sheet.tsx) — Abre no celular a folha Filtros com as coleções em botões de opção e a ação Mostrar registros.
+- [bar.tsx](../../services/frontend/src/features/notebook/filters/bar.tsx) — Monta o `FilterBar` compartilhado com a coleção em menu, com as contagens de cada coleção, e anuncia o total filtrado.
+- [index.ts](../../services/frontend/src/features/notebook/filters/index.ts) — Expõe a barra e o estado dos filtros do caderno.
+- [state.ts](../../services/frontend/src/features/notebook/filters/state.ts) — Lê e grava `colecao` e `busca` no endereço sem recarregar, trata os links e o envio da barra no navegador, filtra enquanto se digita e devolve o foco ao controle de origem.
 
 **[features/notebook/highlight/](../../services/frontend/src/features/notebook/highlight/)**
 
@@ -471,7 +470,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno com caminhos para aulas, questões e redações e, antes da leitura, o mesmo desenho em esqueleto e na mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [offer.tsx](../../services/frontend/src/features/notebook/overview/offer.tsx) — Oferece adicionar à conta as anotações guardadas antes de entrar, com Adicionar e Agora não.
-- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a oferta de importação, a escrita e a coleção.
+- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a oferta de importação, a contagem dos registros, a escrita e a coleção.
 
 **[features/notebook/profile/](../../services/frontend/src/features/notebook/profile/)**
 

@@ -27,19 +27,22 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
       `/questoes/${question}`,
     );
 
-    const clear = page.getByRole("button", { name: "Limpar filtros" });
-    await expect(clear).toHaveCount(0);
+    const clear = page.locator('[data-filter-bar="caderno"] .filters-clear');
+    await expect(clear).toHaveAttribute("data-clear", "empty");
     await page.emulateMedia({ reducedMotion: "no-preference" });
     await review(page);
-    await expect(clear).toHaveCSS("animation-name", "filters-enter");
+    await expect(page).toHaveURL(/[?&]colecao=review/u);
     await expect(
       page.getByText("Nenhum registro corresponde à seleção."),
     ).toBeVisible();
 
-    const search = page.getByRole("searchbox", { name: "Buscar no caderno" });
-    await clear.click();
-    await expect(clear).toHaveCount(0);
-    await expect(search).toBeFocused();
+    const search = page.getByRole("searchbox", { name: "Pesquisar" });
+    await page.goto(`${site.origin}/caderno?colecao=review`);
+    await expect(clear).toHaveAttribute("data-clear", "active");
+    const origin = await reset(page);
+    await expect(clear).toHaveAttribute("data-clear", "empty");
+    await expect(page).toHaveURL(/\/caderno$/u);
+    await expect(origin === "bar" ? search : sheet(page)).toBeFocused();
 
     await search.fill("ESCALA");
     await expect(note.locator("mark")).toHaveText(["escala"]);
@@ -61,17 +64,32 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
 });
 
 async function review(page: Page) {
-  const select = page.getByRole("combobox", { name: "Coleção" });
+  const menu = page.getByRole("button", { name: "Coleção" });
 
-  if (await select.isVisible()) {
-    await select.selectOption("review");
+  if (await menu.isVisible()) {
+    await menu.click();
+    await page.getByRole("link", { name: /^Fila de revisão/u }).click();
     return;
   }
 
   await page.getByRole("button", { name: "Filtros" }).click();
+  await page.getByRole("radio", { name: /^Fila de revisão/u }).check();
+  await page.getByRole("button", { name: "Aplicar" }).click();
+}
 
-  const sheet = page.locator("#nb-filtros");
-  await sheet.getByRole("radio", { name: "Fila de revisão" }).check();
-  await sheet.getByRole("button", { name: "Mostrar 0 registros" }).click();
-  await expect(sheet).toBeHidden();
+async function reset(page: Page) {
+  const clear = page.locator('[data-filter-bar="caderno"] .filters-clear');
+
+  if (await clear.isVisible()) {
+    await expect(clear).toHaveCSS("animation-name", "filters-enter");
+    await clear.getByRole("link", { name: "Limpar filtros" }).click();
+    return "bar";
+  }
+
+  await page.getByRole("link", { name: /^Remover filtro Coleção/u }).click();
+  return "chip";
+}
+
+function sheet(page: Page) {
+  return page.getByRole("button", { name: /^Filtros/u });
 }
