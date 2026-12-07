@@ -111,6 +111,10 @@
   color: var(--text);
 }
 
+.wr-ref-body > * {
+  min-width: 0;
+}
+
 .wr-ref .wr-ref-body {
   padding: var(--space-5);
 }

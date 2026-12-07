@@ -84,9 +84,11 @@
   max-width: 46rem;
 }
 
-.wr-model.split {
-  max-width: 70rem;
-  grid-template-columns: minmax(0, 1fr) minmax(16rem, 21rem);
+@media (min-width: 961px) {
+  .wr-model.split {
+    max-width: 70rem;
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, 21rem);
+  }
 }
 
 .wr-text .window-title h2 {
