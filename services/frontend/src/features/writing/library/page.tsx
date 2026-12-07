@@ -7,9 +7,9 @@ import {
 import { WritingFrame } from "~/features/writing/layout";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { AtlasIcon, Illustration } from "~/ui/elements";
-import { Banner, Pages, SectionTitle } from "~/ui/practice";
+import { Banner, Pages, Row, SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
-import { Row, writingRow } from "./rows";
+import { writingRow } from "./rows";
 import { amount, type Section, sections, Tabs } from "./sections";
 
 type Item = Essay | Model | Reference;

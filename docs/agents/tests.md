@@ -80,15 +80,19 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **catalog/**
         - [bank.spec.ts](../../tests/suites/features/practice/catalog/bank.spec.ts) — Mantém no formulário do banco a fase recebida por link e mostra a faixa de carregamento até a chegada de uma busca demorada.
         - [clear.spec.ts](../../tests/suites/features/practice/catalog/clear.spec.ts) — Confere a animação ao preencher, o foco, o espaço liberado e a limpeza nativa dos seis catálogos em movimento reduzido.
+        - [filters.spec.ts](../../tests/suites/features/practice/catalog/filters.spec.ts) — Leva o foco ao campo de busca ao limpar os filtros pelo teclado em questões, provas e redações e confere no celular que o botão de busca acompanha a largura dos campos.
         - [search.spec.ts](../../tests/suites/features/practice/catalog/search.spec.ts) — Verifica a busca global, o envio dos filtros, as coleções sem resultados com o encaminhamento à oficina e a abertura das opções adicionais pelo teclado sem JavaScript.
       - **question/**
         - [answer.spec.ts](../../tests/suites/features/practice/question/answer.spec.ts) — Registra a resposta sem perder a marca de revisão feita em outra aba, confere as cores da correção e mantém o foco do motivo do erro dentro do painel.
         - [hints.spec.ts](../../tests/suites/features/practice/question/hints.spec.ts) — Revela as pistas em sequência, salva o motivo do erro e acompanha a classificação até o caderno de erros.
+        - [saving.spec.ts](../../tests/suites/features/practice/question/saving.spec.ts) — Segura a gravação no IndexedDB e confere que **Registrar resposta** e **Salvar motivo** mantêm o foco, ficam indisponíveis por `aria-disabled` e gravam uma única vez ao serem acionados de novo.
         - [support.spec.ts](../../tests/suites/features/practice/question/support.spec.ts) — Recolhe e reabre o material de apoio pelo teclado, com transição e com movimento reduzido.
       - **simulation/**
         - [resume.spec.ts](../../tests/suites/features/practice/simulation/resume.spec.ts) — Confere os limites de quantidade e duração, retoma a resposta após recarregar e corrige o simulado no servidor.
         - [timer.spec.ts](../../tests/suites/features/practice/simulation/timer.spec.ts) — Verifica a entrega manual após seis horas no modo sem prazo, a rejeição da duração zero e a correção automática ao vencer o prazo.
       - **writing/**
+        - [library.spec.ts](../../tests/suites/features/practice/writing/library.spec.ts) — Compara as linhas de propostas e modelos com a linha de Provas e mantém a tecla do repertório na linha do título.
+        - [tabs.spec.ts](../../tests/suites/features/practice/writing/tabs.spec.ts) — Confere que a aba aberta da oficina usa `--select` e `--select-ink`, pelas cores computadas e pela cor predominante da captura, com e sem movimento.
         - [workshop.spec.ts](../../tests/suites/features/practice/writing/workshop.spec.ts) — Indica a seção aberta da oficina, registra o rascunho da atividade e confere a moldura do repertório e da atividade inexistente.
     - **rendering/**
       - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.

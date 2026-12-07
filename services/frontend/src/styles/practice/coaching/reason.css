@@ -78,6 +78,6 @@
   margin-top: var(--space-4);
 }
 
-.pr-reason:disabled .pr-reason-choices label {
+.pr-reason[aria-busy="true"] .pr-reason-choices label {
   cursor: progress;
 }

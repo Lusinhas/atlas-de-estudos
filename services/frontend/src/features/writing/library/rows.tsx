@@ -1,8 +1,6 @@
-import type { ReactNode } from "react";
 import type { Essay, Model, Reference } from "~/features/writing/reader";
 import { ReferenceCard } from "~/features/writing/reference";
-import { AtlasIcon } from "~/ui/elements";
-import { Meta } from "~/ui/practice";
+import { Row } from "~/ui/practice";
 
 export function writingRow(item: Essay | Model | Reference) {
   if ("uses" in item) {
@@ -22,7 +20,7 @@ export function writingRow(item: Essay | Model | Reference) {
         title={item.title}
         action="Ler modelo"
       >
-        {item.theme}
+        {item.theme && <p>{item.theme}</p>}
       </Row>
     );
   }
@@ -35,33 +33,7 @@ export function writingRow(item: Essay | Model | Reference) {
       items={[item.institution.shortName, item.year]}
       action="Abrir proposta"
     >
-      {item.theme !== item.title && item.theme}
+      {item.theme && item.theme !== item.title && <p>{item.theme}</p>}
     </Row>
-  );
-}
-
-interface RowProps {
-  href: string;
-  title: string;
-  items: ReactNode[];
-  action: string;
-  children?: ReactNode;
-}
-
-export function Row({ href, title, items, action, children }: RowProps) {
-  return (
-    <li data-result-key={href}>
-      <a className="list-row wr-row" href={href}>
-        <div className="wr-row-body">
-          <Meta items={items} />
-          <h3>{title}</h3>
-          {children && <p>{children}</p>}
-        </div>
-        <span className="button small quiet wr-go">
-          {action}
-          <AtlasIcon name="arrow" size={16} />
-        </span>
-      </a>
-    </li>
   );
 }

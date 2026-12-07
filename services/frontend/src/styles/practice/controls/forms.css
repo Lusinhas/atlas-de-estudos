@@ -49,7 +49,7 @@
     flex: none;
   }
 
-  .pr-fields > .pr-actions > .button {
+  .pr-form .pr-actions > .button {
     flex: 1 1 auto;
   }
 }

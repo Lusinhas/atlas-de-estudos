@@ -34,7 +34,8 @@ export function Answer({ question: q }: { question: Question }) {
           className="button primary"
           ref={submit}
           onClick={attempt.submit}
-          disabled={attempt.saving || blocked}
+          disabled={blocked}
+          aria-disabled={attempt.saving}
         >
           {attempt.numeric
             ? "Conferir soma"

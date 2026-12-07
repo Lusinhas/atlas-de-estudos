@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { type Attempt, saveAttempt, setReview } from "~/features/notebook/local";
 import { grade, propositions, sum } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
@@ -14,6 +14,7 @@ export function useAttempt(q: Question) {
   const [result, report] = useState<Result | null>(null);
   const [error, warn] = useState("");
   const [saving, busy] = useState(false);
+  const writing = useRef(false);
   const numeric = propositions(q).length > 0;
   const value = numeric ? String(sum(codes)).padStart(2, "0") : choice.trim();
   const title = q.topic?.name ?? `Questão ${q.number}`;
@@ -34,25 +35,23 @@ export function useAttempt(q: Question) {
   const [unavailable, setUnavailable] = useRecorded(q, restore);
 
   async function submit() {
-    const correct = grade(q, value, self);
+    if (writing.current) {
+      return;
+    }
+
+    writing.current = true;
     busy(true);
+    const correct = grade(q, value, self);
 
     try {
-      await saveAttempt({
-        questionId: q.id,
-        choice: value,
-        correct,
-        title,
-        url: location.pathname + location.search,
-        subject: q.subject?.name,
-        subjectSlug: q.subject?.slug,
-      });
+      await saveAttempt(attempt(q, value, correct, title));
       setUnavailable(false);
       report({ correct, value });
       warn("");
     } catch {
       warn("Não foi possível registrar a resposta.");
     } finally {
+      writing.current = false;
       busy(false);
     }
   }
@@ -83,5 +82,17 @@ export function useAttempt(q: Question) {
     numeric,
     value,
     submit,
+  };
+}
+
+function attempt(q: Question, choice: string, correct: boolean | null, title: string) {
+  return {
+    questionId: q.id,
+    choice,
+    correct,
+    title,
+    url: location.pathname + location.search,
+    subject: q.subject?.name,
+    subjectSlug: q.subject?.slug,
   };
 }
