@@ -7,7 +7,6 @@ export type Choice = {
   still?: boolean;
   orbit?: boolean;
   floor?: boolean;
-  grain?: number;
 };
 
 export function resolve(model: Model, choice: Choice): Settings {
@@ -19,8 +18,7 @@ export function resolve(model: Model, choice: Choice): Settings {
     preset,
     still,
     orbit: !still && (choice.orbit ?? preset === "band"),
-    floor: choice.floor ?? false,
-    grain: choice.grain ?? 1,
+    floor: choice.floor ?? (still || preset === "hero"),
   };
 }
 
@@ -31,7 +29,6 @@ export function marks(settings: Settings) {
     "data-still": flag(settings.still),
     "data-orbit": flag(settings.orbit),
     "data-floor": flag(settings.floor),
-    "data-grain": settings.grain,
   };
 }
 

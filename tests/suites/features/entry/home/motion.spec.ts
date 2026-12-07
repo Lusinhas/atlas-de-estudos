@@ -55,12 +55,19 @@ test("sem WebGL, as caixas das cenas mantêm o tamanho e ficam vazias", async ({
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.addInitScript(() => {
-    const create = HTMLCanvasElement.prototype.getContext;
-    Object.defineProperty(HTMLCanvasElement.prototype, "getContext", {
-      value(this: HTMLCanvasElement, kind: string, options?: unknown) {
-        return kind.includes("webgl") ? null : create.call(this, kind, options);
-      },
-    });
+    for (const surface of [HTMLCanvasElement.prototype, OffscreenCanvas.prototype]) {
+      const create = surface.getContext;
+
+      Object.defineProperty(surface, "getContext", {
+        value(this: typeof surface, kind: string, options?: unknown) {
+          if (kind.includes("webgl")) {
+            return null;
+          }
+
+          return Reflect.apply(create, this, [kind, options]);
+        },
+      });
+    }
   });
   const renderer = page.waitForResponse(
     async (response) =>

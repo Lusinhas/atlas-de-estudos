@@ -1,15 +1,8 @@
-import { context, Pipeline } from "~/ui/scene/gpu";
-import { camera, Orbit } from "~/ui/scene/motion";
-import { palette } from "~/ui/scene/palette";
-import { copy, fit, type Shot } from "./raster";
+import { Orbit } from "~/ui/scene/motion";
+import { onScheme, sample } from "~/ui/scene/palette";
+import { aim, type Bench, bench, density, fit, present, type Shot } from "./raster";
 
 type Job = Shot & { target: HTMLCanvasElement };
-
-type Bench = {
-  canvas: HTMLCanvasElement;
-  gl: WebGLRenderingContext;
-  pipeline: Pipeline;
-};
 
 const budget = 8;
 const rest = 2000;
@@ -19,20 +12,32 @@ export class Studio {
   private bench: Bench | null = null;
   private frame = 0;
   private timer = 0;
+  private readonly mounted = new Set<Job>();
+
+  constructor() {
+    onScheme(() => this.retake());
+  }
 
   request(job: Job) {
+    this.mounted.add(job);
     this.queue.push(job);
     this.wake();
 
     return () => {
+      this.mounted.delete(job);
       this.queue = this.queue.filter((item) => item !== job);
     };
+  }
+
+  private retake() {
+    this.queue = [...this.mounted];
+    this.wake();
   }
 
   private wake() {
     clearTimeout(this.timer);
 
-    if (!this.frame) {
+    if (!this.frame && this.queue.length) {
       this.frame = requestAnimationFrame(this.pump);
     }
   }
@@ -65,29 +70,25 @@ export class Studio {
     }
   }
 
-  private shoot({ canvas, pipeline }: Bench, { target, mesh, setup, grain }: Job) {
-    const orbit = new Orbit(setup);
-    const colors = palette(getComputedStyle(target));
+  private shoot({ canvas, pipeline }: Bench, job: Job) {
+    const orbit = new Orbit(job.setup);
 
-    fit(target, grain);
-    canvas.width = target.width;
-    canvas.height = target.height;
+    fit(job.target, Math.max(2, density()));
+    canvas.width = job.target.width;
+    canvas.height = job.target.height;
     orbit.update(0);
-    pipeline.load(mesh, setup.floor);
-    pipeline.paint(colors, camera(setup, canvas.width / canvas.height));
+    const { lens, style } = aim(job, job.target);
+
+    pipeline.load(job.shape, job.shadow);
+    pipeline.paint(sample(job.target), lens, style);
     pipeline.render(orbit);
-    copy(target, canvas);
+    present(job.target, canvas);
   }
 
   private open() {
-    if (this.bench && !this.bench.gl.isContextLost()) {
-      return this.bench;
+    if (!this.bench || this.bench.gl.isContextLost()) {
+      this.bench = bench();
     }
-
-    const canvas = document.createElement("canvas");
-    const gl = context(canvas);
-
-    this.bench = gl ? { canvas, gl, pipeline: new Pipeline(gl) } : null;
 
     return this.bench;
   }
