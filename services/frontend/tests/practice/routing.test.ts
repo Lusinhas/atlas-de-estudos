@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { pageTitle } from "~/application/routing";
 import { loadPage, matches, parameters } from "~/features/practice/routing";
 
 const origin = "https://atlas.example";
@@ -52,5 +53,18 @@ describe("practice navigation", () => {
       "/api/exams?institutions=uem&years=2024&pageSize=1",
       "/api/exams/primeiro?pageSize=30",
     ]);
+  });
+
+  test("titles each question page with its number and booklet", () => {
+    const url = new URL("/questoes/q1", origin);
+    const question = { number: 7, exam: { title: "Caderno azul" } };
+
+    expect(pageTitle(url, 200, question)).toBe(
+      "Questão 7 · Caderno azul · Atlas de Estudos",
+    );
+    expect(pageTitle(url, 200, { number: 3 })).toBe("Questão 3 · Atlas de Estudos");
+    expect(pageTitle(new URL("/provas/x/2026", origin), 200, question)).toBe(
+      "Caderno azul · Atlas de Estudos",
+    );
   });
 });

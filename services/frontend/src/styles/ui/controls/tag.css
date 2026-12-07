@@ -43,7 +43,7 @@
   width: 8px;
   height: 8px;
   background: var(--area);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--area) 55%, transparent);
+  box-shadow: var(--glow-led);
 }
 
 kbd {
@@ -91,5 +91,5 @@ kbd {
   width: 8px;
   height: 8px;
   background: var(--area);
-  box-shadow: 0 0 10px color-mix(in srgb, var(--area) 60%, transparent);
+  box-shadow: var(--glow-led);
 }

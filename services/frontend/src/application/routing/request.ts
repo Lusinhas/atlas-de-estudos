@@ -55,7 +55,24 @@ export function pageTitle(url: URL, status: number, data?: unknown) {
   const entity = keys
     .map((key) => item[key] as { title?: string } | undefined)
     .find((row) => typeof row?.title === "string" && row.title);
-  const title = entity?.title || specific[url.pathname] || titles[segment] || fallback;
+  const title =
+    questionTitle(url, item) ||
+    entity?.title ||
+    specific[url.pathname] ||
+    titles[segment] ||
+    fallback;
 
   return `${title} · Atlas de Estudos`;
+}
+
+function questionTitle(url: URL, item: Record<string, unknown>) {
+  const exam = item.exam as { title?: unknown } | undefined;
+
+  if (!url.pathname.startsWith("/questoes/") || typeof item.number !== "number") {
+    return;
+  }
+
+  const source = typeof exam?.title === "string" ? exam.title : "";
+
+  return [`Questão ${item.number}`, source].filter(Boolean).join(" · ");
 }

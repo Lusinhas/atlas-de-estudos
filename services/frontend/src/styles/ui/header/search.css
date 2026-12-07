@@ -10,12 +10,12 @@
   border: 1px solid var(--control-line);
   border-radius: var(--radius-m);
   background: var(--sunken);
-  box-shadow: inset 0 2px 0 rgb(0 0 0 / 0.35);
+  box-shadow: inset 0 2px 0 var(--well-shadow);
   transition: border-color var(--duration-quick) var(--ease-out);
 }
 
 .finder::before {
-  content: ">";
+  content: ">" / "";
   padding-inline: var(--space-3) var(--space-1);
   color: var(--blue-300);
   font: var(--weight-medium) var(--size-ui) / 1 var(--font-mono);
@@ -79,7 +79,7 @@
 
 .finder > button:hover {
   background: var(--accent);
-  color: #fff;
+  color: var(--accent-ink);
 }
 
 .finder-login {
@@ -97,5 +97,15 @@
 @media (max-width: 940px) {
   .finder kbd {
     display: none;
+  }
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .finder {
+    height: calc(var(--control-height) + 2px);
+  }
+
+  .finder > button {
+    width: var(--control-height);
   }
 }

@@ -12,7 +12,7 @@
   background: var(--sunken);
   color: var(--text);
   font-size: var(--size-ui);
-  box-shadow: inset 0 2px 0 rgb(0 0 0 / 0.35);
+  box-shadow: inset 0 2px 0 var(--well-shadow);
   transition:
     border-color var(--duration-quick) var(--ease-out),
     background-color var(--duration-quick) var(--ease-out);

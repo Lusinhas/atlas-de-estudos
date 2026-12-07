@@ -31,7 +31,7 @@
 .button:is(:active, [data-pressed]) {
   translate: 0 2px;
   box-shadow: var(--depth-key-pressed);
-  transition-duration: 40ms;
+  transition-duration: calc(var(--duration-instant) / 2);
 }
 
 .button.primary {
@@ -70,7 +70,7 @@
 
 .button.danger:hover {
   border-color: var(--danger);
-  background: #3a1519;
+  background: var(--danger-hover);
 }
 
 .button.small {

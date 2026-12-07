@@ -17,7 +17,7 @@ test("a navegação pessoal transfere o foco e marca a seção atual em vídeo i
   await expect(page).toHaveURL(/\/caderno$/u);
   await expect(page.getByRole("main")).toBeFocused();
   await expect(notebook).toHaveAttribute("aria-current", "page");
-  expect(await mark(notebook)).toBe("difference");
+  expect(await mark(notebook)).toEqual(inverted);
 
   const sync = await shortcut(page, "Sincronizar aparelhos");
   if (!hasTouch) {
@@ -34,16 +34,16 @@ test("a navegação pessoal transfere o foco e marca a seção atual em vídeo i
   await expect(page.getByRole("main")).toBeFocused();
   const current = await shortcut(page, "Sincronizar aparelhos");
   await expect(current).toHaveAttribute("aria-current", "page");
-  expect(await mark(current)).toBe("difference");
+  expect(await mark(current)).toEqual(inverted);
 });
 
-test("o atalho de sincronização mostra o rótulo inteiro em todas as larguras", async ({
+test("o atalho de sincronização conserva o nome e só mostra o rótulo quando cabe", async ({
   page,
 }) => {
   const widths =
     page.viewportSize()?.width === 390
       ? [320, 360, 375, 390, 414, 720]
-      : [861, 1024, 1440, 1920];
+      : [861, 1024, 1279, 1280, 1440, 1920];
   const name = "Sincronizar aparelhos";
   await page.goto("/");
   await page.evaluate(() => document.fonts.ready);
@@ -59,7 +59,8 @@ test("o atalho de sincronização mostra o rótulo inteiro em todas as larguras"
     const label = link.locator(".tab-label");
 
     await expect(link).toBeVisible();
-    await expect(label).toHaveText(name);
+    await expect(link).toHaveAttribute("title", name);
+    await expect(label).toBeVisible({ visible: width <= 860 || width >= 1280 });
     expect(await label.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(
       true,
     );
@@ -139,8 +140,17 @@ async function shortcut(page: Page, name: string) {
     });
 }
 
+const inverted = ["rgb(242, 245, 252)", "rgb(12, 15, 22)"];
+
 function mark(link: Locator) {
-  return link.evaluate((node) => getComputedStyle(node, "::before").mixBlendMode);
+  return link.evaluate((node) => {
+    const surface = node.querySelector(".tab-mark");
+
+    return [
+      surface ? getComputedStyle(surface).backgroundColor : "",
+      getComputedStyle(node).color,
+    ];
+  });
 }
 
 function fill(link: Locator) {
@@ -198,4 +208,22 @@ test("os painéis de sincronização alinham as colunas e acomodam o conteúdo n
     expect(join.bottom).toBeCloseTo(create.bottom, 0);
     expect(create.trailing).toBeGreaterThan(join.trailing);
   }
+});
+
+test("no modo de cores forçadas a alternativa marcada continua distinguível", async ({
+  page,
+}) => {
+  await page.emulateMedia({ forcedColors: "active" });
+  await page.goto("/aulas/matematica/unidades?modo=exercicios");
+  await page.getByRole("button", { name: /Iniciar verificação/ }).click();
+  const option = page.locator('label:has(input[type="radio"])').first();
+  const choice = option.locator('input[type="radio"]');
+  await option.click();
+  await expect(choice).toBeChecked();
+
+  await expect(choice).toHaveCSS("appearance", "auto");
+  await expect(page.locator("label:has(input:checked)").first()).toHaveCSS(
+    "outline-style",
+    "solid",
+  );
 });

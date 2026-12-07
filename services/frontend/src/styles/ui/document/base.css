@@ -109,7 +109,7 @@ hr {
 
 ::selection {
   background: var(--blue-500);
-  color: #fff;
+  color: var(--accent-ink);
 }
 
 .wrap {

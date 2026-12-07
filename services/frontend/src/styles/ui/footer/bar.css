@@ -75,7 +75,10 @@
   }
 
   .footer-link {
-    padding-block: var(--space-2);
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--control-height);
+    padding-block: 0;
     text-align: left;
   }
 }
