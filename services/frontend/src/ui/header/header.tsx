@@ -55,7 +55,7 @@ export function Header({
               tools
               editorial={editorial}
               account={account}
-              skip="/caderno"
+              skip={["/caderno", "/?conta=entrar"]}
             />
           </div>
         </div>

@@ -117,6 +117,10 @@ test.describe("instalação de acesso protegido", () => {
       });
       expect(Math.min(...offsets)).toBeGreaterThanOrEqual(0);
       expect(Math.max(...offsets)).toBeLessThanOrEqual(32);
+      await expect(submit).not.toHaveAttribute("data-pressed");
+      await submit.evaluate((button) =>
+        Promise.allSettled(button.getAnimations().map((motion) => motion.finished)),
+      );
       expect(await position()).toBeCloseTo(before, 1);
       await card.getByRole("button", { name: "Fechar aviso" }).click();
       await expect(card).toHaveCount(0);
@@ -146,49 +150,49 @@ test.describe("instalação de acesso protegido", () => {
   });
 });
 
-test("o cartaz e a ficha do Início respondem ao mouse e preservam o ícone alinhado", async ({
+test("os caminhos do Início respondem ao mouse e a arte decorativa permanece estável", async ({
   page,
   hasTouch,
 }) => {
   await page.goto("/");
-  const icon = page.locator(".note-icon");
-  const pieces = [page.locator(".poster"), page.locator(".note-sheet")];
+  const card = page.locator(".path").first();
+  const screen = page.locator(".welcome-screen");
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
     await page.emulateMedia({ reducedMotion });
-    for (const piece of pieces) {
-      const rest = await settledTransform(piece);
-      if (hasTouch) {
-        await piece.tap();
-      } else {
-        await piece.hover();
-      }
-
-      const active = await settledTransform(piece);
-      if (hasTouch || reducedMotion === "reduce") {
-        expect(active).toBe(rest);
-      } else {
-        expect(active).not.toBe(rest);
-      }
-
-      await expect(icon).toHaveCSS("transform", "none");
-      await page.mouse.move(0, 0);
-      expect(await settledTransform(piece)).toBe(rest);
-    }
+    await page.mouse.move(0, 0);
+    const rest = await settled(card);
+    const still = await settled(screen);
 
     if (hasTouch) {
-      await icon.tap();
+      await screen.tap();
+      expect(await settled(card)).toEqual(rest);
     } else {
-      await icon.hover();
+      await card.hover();
+      const active = await settled(card);
+
+      expect(active.shadow).not.toBe(rest.shadow);
+      expect(active.translate !== rest.translate).toBe(
+        reducedMotion === "no-preference",
+      );
+      await screen.hover();
     }
-    expect(await settledTransform(icon)).toBe("none");
+
+    expect(await settled(screen)).toEqual(still);
+    await page.mouse.move(0, 0);
+    expect(await settled(card)).toEqual(rest);
   }
 });
 
-function settledTransform(piece: Locator) {
+function settled(piece: Locator) {
   return piece.evaluate(async (element) => {
     await Promise.all(element.getAnimations().map((animation) => animation.finished));
+    const style = getComputedStyle(element);
 
-    return getComputedStyle(element).transform;
+    return {
+      translate: style.translate,
+      transform: style.transform,
+      shadow: style.boxShadow,
+    };
   });
 }

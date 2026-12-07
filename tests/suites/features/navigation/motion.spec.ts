@@ -37,30 +37,41 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
     await route.continue();
   });
 
-  const rail = page.getByRole("navigation", { name: "Seções de estudo" });
-  const lessons = rail.getByRole("link", { name: "Aulas" });
-  const marker = Promise.withResolvers<string[]>();
+  const lessons = await section(page, "Aulas");
+  const home = await section(page, "Início");
+  const marker = Promise.withResolvers<number[]>();
   await page.exposeFunction("measureSectionMarker", marker.resolve);
-  await lessons.evaluate((link) => {
+  await home.evaluate((link) => {
     window.navigation.addEventListener(
       "navigate",
-      async () => {
-        const cut = link.querySelector(".section-cut");
-        if (!cut) {
-          return;
-        }
+      () => {
+        requestAnimationFrame(async () => {
+          const motions = document.getAnimations().filter((animation) => {
+            const effect = animation.effect;
 
-        getComputedStyle(cut).getPropertyValue("clip-path");
-        await Promise.allSettled(
-          cut.getAnimations().map((animation) => animation.finished),
-        );
-        Reflect.get(
-          window,
-          "measureSectionMarker",
-        )([
-          getComputedStyle(cut).clipPath,
-          getComputedStyle(link).getPropertyValue("--section-bleed"),
-        ]);
+            return (
+              effect instanceof KeyframeEffect &&
+              effect.target === link &&
+              effect.pseudoElement === "::before"
+            );
+          });
+          await Promise.allSettled(motions.map((motion) => motion.finished));
+
+          const mark = getComputedStyle(link, "::before");
+          const shift = mark.translate === "none" ? [] : mark.translate.split(" ");
+          const [x = 0, y = 0] = shift.map(Number.parseFloat);
+          const target = link.parentElement?.querySelector('a[href="/aulas"]');
+          const from = link.getBoundingClientRect();
+          const to = target?.getBoundingClientRect() ?? from;
+          Reflect.get(
+            window,
+            "measureSectionMarker",
+          )([
+            x - (to.left - from.left),
+            y - (to.top - from.top),
+            Number.parseFloat(mark.width) - to.width,
+          ]);
+        });
       },
       { once: true },
     );
@@ -73,11 +84,12 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
       "fixed",
       "3px",
       reduced ? "0s" : "1.2s",
-      reduced ? "" : "scaleX(0.93)",
+      reduced ? "" : "scaleX(0.94)",
     ];
     await expect(measured.promise).resolves.toEqual(bar);
-    const [clip, bleed] = await marker.promise;
-    expect(clip).toBe(`inset(0px ${bleed} round 10px)`);
+    for (const difference of await marker.promise) {
+      expect(Math.abs(difference)).toBeLessThan(0.5);
+    }
   } finally {
     send.resolve();
     await visit;
@@ -100,12 +112,12 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
       void viewTransition.ready.then(() => {
         const root = document.documentElement;
         const arrival = getComputedStyle(root, "::view-transition-new(atlas-page)");
-        const marker = document.querySelector(".sections .selected-face");
+        const marker = document.querySelector(".sections-rail .tab[aria-current]");
         if (!marker) {
           return;
         }
 
-        const tab = getComputedStyle(marker);
+        const tab = getComputedStyle(marker, "::before");
 
         root.dataset.turn = [arrival.animationDuration, tab.transitionDuration].join(
           "|",
@@ -116,12 +128,11 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/aulas?area=matematica");
 
-  const navigation = page.getByRole("navigation", { name: "Seções de estudo" });
+  await (await section(page, "Treinos")).click();
 
-  await navigation.getByRole("link", { name: "Treinos" }).click();
-
-  await expect.poll(() => movement(page)).toBe(`0.23s|0.245s|${distance}px`);
-  const curve = "cubic-bezier(0.22, 0.78, 0.28, 1)";
+  const turn = "0.28s|0.26s, 0.26s";
+  await expect.poll(() => movement(page)).toBe(`${turn}|${distance}px`);
+  const curve = "cubic-bezier(0.22, 1, 0.36, 1)";
   await expect
     .poll(() =>
       page.evaluate(
@@ -140,17 +151,33 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
       arrival: sessionStorage.getItem("atlas:arrival"),
     })),
   ).toEqual({ referrer: "", arrival: null });
-  await expect(navigation.getByRole("link", { name: "Treinos" })).toBeInViewport();
-  await navigation.getByRole("link", { name: "Aulas" }).click();
+  await expect(await section(page, "Treinos")).toBeInViewport();
+  await (await section(page, "Aulas")).click();
 
-  await expect.poll(() => movement(page)).toBe(`0.23s|0.245s|-${distance}px`);
+  await expect.poll(() => movement(page)).toBe(`${turn}|-${distance}px`);
   await expect.poll(() => previousSection(page)).toBe("none");
 
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await navigation.getByRole("link", { name: "Treinos" }).click();
+  await (await section(page, "Treinos")).click();
 
-  await expect.poll(() => movement(page)).toBe(`0s|0s|${distance}px`);
+  await expect.poll(() => movement(page)).toBe(`0s|0s, 0s|${distance}px`);
 });
+
+async function section(page: Page, name: string) {
+  const header = page.getByRole("banner");
+  const menu = header.locator(".mast-menu");
+
+  if (
+    (page.viewportSize()?.width ?? 1440) <= 860 &&
+    !(await menu.evaluate((node) => (node as HTMLDetailsElement).open))
+  ) {
+    await header.getByText("Menu", { exact: true }).click();
+  }
+
+  return header
+    .getByRole("navigation", { name: "Seções de estudo" })
+    .getByRole("link", { name, exact: true });
+}
 
 function previousSection(page: Page) {
   return page.evaluate(
@@ -164,7 +191,7 @@ function movement(page: Page) {
   return page.evaluate(() => {
     const root = document.documentElement;
     const screen = document.querySelector("main");
-    const marker = document.querySelector(".sections .selected-face");
+    const marker = document.querySelector(".sections-rail .tab[aria-current]");
 
     if (!screen || !marker) {
       return "";
@@ -174,7 +201,7 @@ function movement(page: Page) {
       root.dataset.turn ??
       [
         getComputedStyle(screen).animationDuration,
-        getComputedStyle(marker).transitionDuration,
+        getComputedStyle(marker, "::before").transitionDuration,
       ].join("|");
     const offset = getComputedStyle(root).getPropertyValue("--arrival-offset");
 

@@ -34,7 +34,7 @@
   position: absolute;
   inset: 0 auto 0 0;
   width: var(--mark-width, 100%);
-  translate: var(--mark-x, 0) 0;
+  translate: var(--mark-x, 0) var(--mark-y, 0);
   border-radius: var(--radius-m);
   background: #fff;
   mix-blend-mode: difference;

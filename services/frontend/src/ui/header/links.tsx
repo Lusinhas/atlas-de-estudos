@@ -15,6 +15,7 @@ const personal = [
 ] as const;
 
 const destinations = [...sections, ...personal];
+const compact = new Set(["notebook", "devices", "login"]);
 
 export function isSectionPage(path: string) {
   return path !== "/admin" && destinations.some(([href]) => href === path);
@@ -68,7 +69,7 @@ export function Links({
   tools?: boolean;
   editorial?: boolean;
   account?: "account" | "login";
-  skip?: string;
+  skip?: readonly string[];
 }) {
   const links: ReadonlyArray<readonly [string, string, string]> =
     tools && account
@@ -83,7 +84,7 @@ export function Links({
         : sections;
 
   return links.map(([href, label, icon]) => {
-    if ((href === "/admin" && !editorial) || href === skip) {
+    if ((href === "/admin" && !editorial) || skip?.includes(href)) {
       return null;
     }
 
@@ -95,6 +96,8 @@ export function Links({
         key={href}
         className={`tab ${icon}`}
         aria-current={active ? "page" : undefined}
+        aria-label={tools ? label : undefined}
+        title={tools && compact.has(icon) ? label : undefined}
         data-section={tools ? undefined : icon}
       >
         <AtlasIcon name={icon} size={16} />

@@ -16,23 +16,25 @@ test("a falha da ilustração conserva as dimensões do título do caderno", asy
   const heading = page.getByRole("heading", { name: "Meu caderno", level: 1 });
 
   await expect(heading).toBeVisible();
-  await expect(page.locator(".notebook .hero-image")).toHaveCount(0);
+  await expect(page.locator(".notebook .masthead-art")).toHaveCount(0);
   await expect(heading).toHaveCSS(
     "font-size",
-    project.name === "celular" ? "43.2px" : "72px",
+    project.name === "celular" ? "40.5px" : "54px",
   );
 
   await page.setViewportSize({ width: 740, height: 620 });
-  const hero = page.locator(".notebook .hero");
-  await expect(hero.locator(".hero-copy")).toHaveCSS("padding", "25px");
+  const hero = page.locator(".notebook .masthead");
   const heroHeight = await hero.evaluate(
     (element) => element.getBoundingClientRect().height,
   );
   expect(heroHeight).toBeLessThan(205);
   const copyWidth = await hero
-    .locator(".hero-copy")
-    .evaluate((copy) => copy.clientWidth);
-  expect(copyWidth).toBe(await hero.evaluate((element) => element.clientWidth));
+    .locator(".masthead-copy")
+    .evaluate((copy) => copy.getBoundingClientRect().width);
+  expect(copyWidth).toBeCloseTo(
+    await hero.evaluate((element) => element.getBoundingClientRect().width),
+    0,
+  );
 });
 
 test("o catálogo de redação descarta a ilustração ausente", async ({ page }) => {

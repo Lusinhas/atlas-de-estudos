@@ -69,16 +69,12 @@
     order: 4;
   }
 
-  .mast-tools > :not(.notebook) {
+  .mast-tools > :not(.notebook, .login) {
     display: none;
   }
 
   .mast-tools .tab-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
+    display: none;
   }
 
   .mast-menu {

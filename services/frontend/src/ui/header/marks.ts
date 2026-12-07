@@ -43,6 +43,7 @@ function move(rail: HTMLElement, path: string, signal: AbortSignal) {
   const to = target.getBoundingClientRect();
 
   current.style.setProperty("--mark-x", `${to.left - from.left}px`);
+  current.style.setProperty("--mark-y", `${to.top - from.top}px`);
   current.style.setProperty("--mark-width", `${to.width}px`);
   rail.toggleAttribute("data-moving", true);
   target.toggleAttribute("data-arriving", true);
@@ -53,8 +54,10 @@ function settle(rail: HTMLElement) {
   rail.removeAttribute("data-moving");
 
   for (const link of rail.querySelectorAll<HTMLElement>("a")) {
-    link.style.removeProperty("--mark-x");
-    link.style.removeProperty("--mark-width");
+    for (const property of ["--mark-x", "--mark-y", "--mark-width"]) {
+      link.style.removeProperty(property);
+    }
+
     link.removeAttribute("data-arriving");
   }
 }

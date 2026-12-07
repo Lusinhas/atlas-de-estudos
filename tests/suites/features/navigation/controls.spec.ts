@@ -1,6 +1,6 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 
-test("a navegação pessoal transfere o foco e mantém o realce apenas sob o mouse", async ({
+test("a navegação pessoal transfere o foco e marca a seção atual em vídeo invertido", async ({
   page,
   hasTouch,
 }) => {
@@ -8,7 +8,6 @@ test("a navegação pessoal transfere o foco e mantém o realce apenas sob o mou
   await page.goto("/");
   const header = page.getByRole("banner");
   const notebook = header.getByRole("link", { name: "Meu caderno" });
-  const sync = header.getByRole("link", { name: "Sincronizar aparelhos" });
   if (hasTouch) {
     await notebook.tap();
   } else {
@@ -17,32 +16,38 @@ test("a navegação pessoal transfere o foco e mantém o realce apenas sob o mou
 
   await expect(page).toHaveURL(/\/caderno$/u);
   await expect(page.getByRole("main")).toBeFocused();
-  await expect(notebook).toHaveCSS(
-    "box-shadow",
-    `rgb(19, 39, 104) 0px ${hasTouch ? 3 : 4}px 0px 0px`,
-  );
-  await page.mouse.move(0, 0);
-  await expect(notebook).toHaveCSS("box-shadow", "rgb(19, 39, 104) 0px 3px 0px 0px");
+  await expect(notebook).toHaveAttribute("aria-current", "page");
+  expect(await mark(notebook)).toBe("difference");
+
+  const sync = await shortcut(page, "Sincronizar aparelhos");
+  if (!hasTouch) {
+    const rest = await fill(sync);
+    await sync.hover();
+    await expect.poll(() => fill(sync)).not.toBe(rest);
+    await page.mouse.move(0, 0);
+    await expect.poll(() => fill(sync)).toBe(rest);
+  }
 
   await sync.focus();
   await sync.press("Enter");
   await expect(page).toHaveURL(/\/sincronizar$/u);
   await expect(page.getByRole("main")).toBeFocused();
-  await expect(sync).toHaveCSS("box-shadow", "rgb(19, 39, 104) 0px 3px 0px 0px");
+  const current = await shortcut(page, "Sincronizar aparelhos");
+  await expect(current).toHaveAttribute("aria-current", "page");
+  expect(await mark(current)).toBe("difference");
 });
 
-test("o atalho de sincronização conserva espaço para o rótulo no cabeçalho público", async ({
+test("o atalho de sincronização mostra o rótulo inteiro em todas as larguras", async ({
   page,
 }) => {
   const widths =
     page.viewportSize()?.width === 390
       ? [320, 360, 375, 390, 414, 720]
-      : [721, 850, 1024, 1440];
+      : [861, 1024, 1440, 1920];
   const name = "Sincronizar aparelhos";
-  const shortcut = page.getByRole("banner").getByRole("link", { name, exact: true });
   await page.goto("/");
   await page.evaluate(() => document.fonts.ready);
-  await expect(shortcut).toHaveScreenshot("sincronizar.png", {
+  await expect(await shortcut(page, name)).toHaveScreenshot("sincronizar.png", {
     animations: "disabled",
     maxDiffPixelRatio: 0.015,
     scale: "css",
@@ -50,31 +55,29 @@ test("o atalho de sincronização conserva espaço para o rótulo no cabeçalho 
 
   for (const width of widths) {
     await page.setViewportSize({ width, height: 844 });
+    const link = await shortcut(page, name);
+    const label = link.locator(".tab-label");
 
-    await expect(shortcut).toBeVisible();
-    await expect(shortcut).toHaveAttribute("title", name);
-    await expect(shortcut.locator("path:visible")).toHaveCount(1);
-    await expect(shortcut.locator(".control-label")).toBeVisible();
-    await expect(shortcut.locator(".compact-stroke")).toBeHidden();
-
-    if (width <= 720) {
-      const bounds = await shortcut.boundingBox();
-
-      expect(bounds?.height).toBe(39);
-      expect(bounds?.width).toBeGreaterThan(39);
-    }
+    await expect(link).toBeVisible();
+    await expect(label).toHaveText(name);
+    expect(await label.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(
+      true,
+    );
+    const bounds = await link.boundingBox();
+    expect(bounds?.height).toBeGreaterThanOrEqual(width <= 860 ? 44 : 32);
+    expect((bounds?.x ?? 0) + (bounds?.width ?? 0)).toBeLessThanOrEqual(width);
   }
 
-  await shortcut.focus();
-
-  await expect(shortcut).toBeFocused();
+  const link = await shortcut(page, name);
+  await link.focus();
+  await expect(link).toBeFocused();
   await page.keyboard.press("Enter");
 
   await expect(page).toHaveURL(/\/sincronizar$/);
-  await expect(shortcut).toHaveAttribute("aria-current", "page");
+  await expect(await shortcut(page, name)).toHaveAttribute("aria-current", "page");
 });
 
-test("o rodapé e o botão de busca conservam relevo sem deslocamento com movimento reduzido", async ({
+test("o botão de busca e o rodapé reagem sem deslocamento ao passar o ponteiro", async ({
   page,
   hasTouch,
 }) => {
@@ -88,17 +91,24 @@ test("o rodapé e o botão de busca conservam relevo sem deslocamento com movime
     await page.goto("/busca");
 
     if (!hasTouch) {
-      const reduced = reducedMotion === "reduce";
+      const rest = await face(search);
       await search.hover();
-      await expect(search).toHaveCSS(
-        "transform",
-        reduced ? "none" : "matrix(1, 0, 0, 1, 0, -2)",
-      );
-      await expect(search).toHaveCSS("box-shadow", "rgb(26, 54, 125) 0px 5px 0px 0px");
+      await expect.poll(() => face(search)).not.toEqual(rest);
+      expect((await face(search)).translate).toBe("none");
 
+      await page.mouse.down();
+      await expect
+        .poll(async () => (await face(search)).translate)
+        .toBe(reducedMotion === "reduce" ? "none" : "0px 2px");
+      await page.mouse.move(0, 0);
+      await page.mouse.up();
+
+      const color = await lessons.evaluate((node) => getComputedStyle(node).color);
       await lessons.hover();
-      await expect(lessons).toHaveCSS("translate", reduced ? "none" : "0px -1px");
-      await expect(lessons).toHaveCSS("box-shadow", "rgb(19, 43, 96) 0px 3px 0px 0px");
+      await expect
+        .poll(() => lessons.evaluate((node) => getComputedStyle(node).color))
+        .not.toBe(color);
+      await expect(lessons).toHaveCSS("translate", "none");
     }
 
     await lessons.press("Enter");
@@ -106,6 +116,44 @@ test("o rodapé e o botão de busca conservam relevo sem deslocamento com movime
     await expect(lessons).toHaveAttribute("aria-current", "page");
   }
 });
+
+async function shortcut(page: Page, name: string) {
+  const wide = (page.viewportSize()?.width ?? 1440) > 860;
+  const header = page.getByRole("banner");
+
+  if (wide) {
+    return header
+      .getByRole("navigation", { name: "Atalhos pessoais" })
+      .getByRole("link", { name });
+  }
+
+  const menu = header.locator(".mast-menu");
+  if (!(await menu.evaluate((node) => (node as HTMLDetailsElement).open))) {
+    await header.getByText("Menu", { exact: true }).click();
+  }
+
+  return header
+    .getByRole("navigation", { name: "Seções de estudo" })
+    .getByRole("link", {
+      name,
+    });
+}
+
+function mark(link: Locator) {
+  return link.evaluate((node) => getComputedStyle(node, "::before").mixBlendMode);
+}
+
+function fill(link: Locator) {
+  return link.evaluate((node) => getComputedStyle(node).backgroundColor);
+}
+
+function face(control: Locator) {
+  return control.evaluate((node) => {
+    const style = getComputedStyle(node);
+
+    return { translate: style.translate, shadow: style.boxShadow };
+  });
+}
 
 test("os painéis de sincronização alinham as colunas e acomodam o conteúdo no celular", async ({
   page,

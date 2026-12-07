@@ -36,7 +36,7 @@ test("o rodapé abre e fecha os créditos pelo teclado sem JavaScript", async ({
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await credits.press("Enter");
-  await expect(dialog).toHaveCSS("transition-duration", "0s");
+  await expect(dialog).toHaveCSS("transition-duration", /^0s(, 0s)*$/);
   await close.press("Enter");
   await expect(dialog).toBeHidden();
   await expect(credits).toBeFocused();
@@ -60,14 +60,16 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   );
 
   await expect(credits).toHaveAttribute("href", "/art/credits.txt");
-  await expect(about.getByRole("link", { name: "Inter", exact: true })).toHaveAttribute(
-    "href",
-    "/fonts/inter/OFL.txt",
-  );
-  await expect(about.getByRole("link", { name: "Atlas Incisa" })).toHaveAttribute(
-    "href",
-    "/fonts/incisa/OFL.txt",
-  );
+  for (const [name, family] of [
+    ["IBM Plex Sans", "plex"],
+    ["IBM Plex Mono", "mono"],
+    ["Jersey 15", "jersey"],
+  ]) {
+    await expect(about.getByRole("link", { name, exact: true })).toHaveAttribute(
+      "href",
+      `/fonts/${family}/OFL.txt`,
+    );
+  }
   await credits.focus();
   await page.keyboard.press("Enter");
 
@@ -79,7 +81,7 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   );
   await expect(page.locator("body")).toContainText("SIL Open Font License");
 
-  for (const font of ["inter", "incisa"]) {
+  for (const font of ["plex", "mono", "jersey"]) {
     const license = await page.request.get(`/fonts/${font}/OFL.txt`);
 
     expect(license.status()).toBe(200);

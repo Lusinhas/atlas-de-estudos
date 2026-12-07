@@ -2,9 +2,7 @@ import { expect, type Locator, test } from "@playwright/test";
 
 const links = [
   ["Conhecer o Atlas", "/#plataforma"],
-  ["Visitar a biblioteca", "/aulas"],
-  ["Explorar provas", "/provas"],
-  ["Conhecer a oficina", "/redacoes"],
+  ["Explorar aulas", "/aulas"],
   ["Conhecer o caderno", "/caderno"],
 ] as const;
 
@@ -53,9 +51,8 @@ for (const motion of ["no-preference", "reduce"] as const) {
 
       expect(press.shadow, name).not.toBe(rest.shadow);
       expect(press.translate !== rest.translate, name).toBe(motion === "no-preference");
-      expect(hover.translate !== rest.translate, name).toBe(
-        !hasTouch && motion === "no-preference",
-      );
+      expect(hover.translate, name).toBe(rest.translate);
+      expect(hover.shadow !== rest.shadow, name).toBe(!hasTouch);
       expect(hover.fill !== rest.fill, name).toBe(!hasTouch);
       effects.push({
         hover: { ...hover, fill: hover.fill !== rest.fill },

@@ -31,12 +31,16 @@
 
 .masthead {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
   align-items: end;
   gap: var(--space-6) var(--space-10);
   margin-bottom: var(--space-8);
   padding-bottom: var(--space-6);
   border-bottom: 1px solid var(--line);
+}
+
+.masthead:has(> .masthead-art) {
+  grid-template-columns: minmax(0, 1fr) auto;
 }
 
 .masthead-copy {
@@ -82,8 +86,9 @@
 }
 
 @media (max-width: 720px) {
-  .masthead {
-    grid-template-columns: 1fr;
+  .masthead,
+  .masthead:has(> .masthead-art) {
+    grid-template-columns: minmax(0, 1fr);
     margin-bottom: var(--space-6);
     padding-bottom: var(--space-5);
   }
