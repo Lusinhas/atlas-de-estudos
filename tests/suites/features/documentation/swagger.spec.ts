@@ -71,6 +71,43 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
   expect(rejected).toEqual([]);
 });
 
+test("no celular, o menu da documentação fecha com Escape, toque fora e histórico", async ({
+  page,
+  hasTouch,
+}) => {
+  test.skip(!hasTouch, "As seções ficam no menu apenas no celular.");
+  await page.goto("/api/docs");
+  const header = page.getByRole("banner");
+  const menu = header.locator(".mast-menu");
+  const toggle = menu.locator("summary");
+  const lessons = header
+    .getByRole("navigation", { name: "Seções de estudo" })
+    .getByRole("link", { name: "Aulas" });
+
+  await toggle.click();
+  await expect(toggle.getByText("Fechar", { exact: true })).toBeVisible();
+  await expect(lessons).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(toggle.getByText("Menu", { exact: true })).toBeVisible();
+  await expect(menu).not.toHaveAttribute("open");
+  await expect(lessons).toBeHidden();
+  await expect(toggle).toBeFocused();
+
+  await toggle.tap();
+  await expect(lessons).toBeVisible();
+  await page.getByText("Consulte as operações públicas de leitura e prática").tap();
+  await expect(menu).not.toHaveAttribute("open");
+  await expect(lessons).toBeHidden();
+
+  await toggle.tap();
+  await expect(menu).toHaveAttribute("open", "");
+  await page.evaluate(() => {
+    window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }));
+  });
+  await expect(menu).not.toHaveAttribute("open");
+  await expect(toggle.getByText("Menu", { exact: true })).toBeVisible();
+});
+
 test("as duas formas do endereço de documentação aceitam GET e HEAD", async ({
   request,
 }) => {
