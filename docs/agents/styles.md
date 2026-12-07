@@ -128,19 +128,23 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
-- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega a faixa de papel do caderno, sua folha de registros, a coluna das dúvidas e os itens do acordeão.
-- [notebook.css](../../services/frontend/src/styles/home/about/notebook.css) — Monta a faixa clara com bordas pontilhadas, o anel de foco azul sobre o papel e a chamada para o caderno.
-- [sheet.css](../../services/frontend/src/styles/home/about/sheet.css) — Desenha a folha "No seu caderno" como janela clara com sombra rígida e ícones em teclas azuis.
+- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega a coluna das dúvidas e o painel das perguntas frequentes.
 - [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Distribui o título "Sobre o Atlas" e a arte pixelada fixa ao lado das perguntas frequentes.
-- [items.css](../../services/frontend/src/styles/home/about/items.css) — Estiliza cada pergunta frequente com ícone, seta giratória, passagem do ponteiro e resposta recuada.
+- [items.css](../../services/frontend/src/styles/home/about/items.css) — Reúne as perguntas frequentes num único painel com barra de título, linhas separadas, ícone, seta giratória e resposta recuada.
+
+### [home/bands/](../../services/frontend/src/styles/home/bands/)
+
+- [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega o tom claro das faixas e a lista do caderno.
+- [tone.css](../../services/frontend/src/styles/home/bands/tone.css) — Redefine os tokens de texto, linha e superfície para o papel nas faixas claras e desenha as bordas pontilhadas de entrada e de saída.
+- [list.css](../../services/frontend/src/styles/home/bands/list.css) — Alinha os itens do caderno com ícones em teclas e texto de apoio.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
-- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a abertura, a tela pixelada, os caminhos de estudo e as animações de entrada.
-- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Compõe a abertura com fundo pontilhado, sinal de área, título com cursor, descrição, ações e dica de teclado.
-- [screen.css](../../services/frontend/src/styles/home/landing/screen.css) — Enquadra a ilustração do estudante em uma tela pontilhada com sombra rígida, em três ou duas vezes o tamanho original.
-- [paths.css](../../services/frontend/src/styles/home/landing/paths.css) — Distribui os cartões de caminho com arte, cor de área e ação, em três colunas ou em linhas nas telas estreitas.
-- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz o texto subir em sequência, revela a arte em faixas e pisca o cursor quatro vezes quando o movimento é permitido.
+- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a abertura, a faixa corrida, as faixas dos caminhos e as animações de entrada.
+- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Compõe a abertura com título de eco e cursor, linha de apoio, descrição, ações, dica de teclado e o estudante pixelado em três, duas ou uma vez o tamanho original.
+- [marquee.css](../../services/frontend/src/styles/home/landing/marquee.css) — Desliza os nomes das seções numa faixa contínua sob a abertura e a mantém parada com movimento reduzido.
+- [paths.css](../../services/frontend/src/styles/home/landing/paths.css) — Centraliza o título dos caminhos e alterna objeto e texto em cada faixa, empilhando os dois nas telas estreitas.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz o texto da abertura subir em sequência, desce o estudante em quatro passos só com `translate`, para não atrasar a primeira pintura, e pisca o cursor quatro vezes quando o movimento é permitido.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 

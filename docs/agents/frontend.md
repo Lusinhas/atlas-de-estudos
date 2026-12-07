@@ -249,14 +249,16 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e créditos, considerando o estado da conta.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
-- [notebook.tsx](../../services/frontend/src/features/home/about/notebook.tsx) — Apresenta na página inicial os tipos de estudo que podem ser guardados no caderno.
+- [notebook.tsx](../../services/frontend/src/features/home/about/notebook.tsx) — Apresenta o caderno numa faixa clara com o caderno 3D, os tipos de registro guardados e o acesso ao caderno.
 - [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Renderiza as perguntas frequentes e oferece os créditos das ilustrações na seção Sobre o Atlas.
 
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
 
-- [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe a abertura da página inicial e os atalhos para os caminhos de estudo.
-- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Monta os cartões que levam às principais áreas de estudo.
-- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o título, a ilustração e a ação principal da capa.
+- [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe a abertura, as faixas dos caminhos e o componente de faixa usado também pelo caderno.
+- [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta uma faixa com o objeto 3D da área, título, linha de apoio e conteúdo, no tom escuro ou claro.
+- [marquee.tsx](../../services/frontend/src/features/home/landing/marquee.tsx) — Repete os nomes das seções numa faixa decorativa escondida das tecnologias assistivas.
+- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Alterna as faixas de Aulas, Questões, Provas, Redações e Treinos com o objeto, a descrição e a ação de cada área.
+- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o título, a linha de apoio, a descrição, as ações, o estudante pixelado e a faixa corrida da capa.
 
 </details>
 

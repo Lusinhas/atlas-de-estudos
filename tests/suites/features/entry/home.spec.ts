@@ -150,13 +150,13 @@ test.describe("instalação de acesso protegido", () => {
   });
 });
 
-test("os caminhos do Início respondem ao mouse e a arte decorativa permanece estável", async ({
+test("as ações dos caminhos respondem ao mouse e a arte decorativa permanece estável", async ({
   page,
   hasTouch,
 }) => {
   await page.goto("/");
-  const card = page.locator(".path").first();
-  const screen = page.locator(".welcome-screen");
+  const card = page.locator(".path .button").first();
+  const screen = page.locator(".welcome-art");
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
     await page.emulateMedia({ reducedMotion });
@@ -172,9 +172,6 @@ test("os caminhos do Início respondem ao mouse e a arte decorativa permanece es
       const active = await settled(card);
 
       expect(active.shadow).not.toBe(rest.shadow);
-      expect(active.translate !== rest.translate).toBe(
-        reducedMotion === "no-preference",
-      );
       await screen.hover();
     }
 

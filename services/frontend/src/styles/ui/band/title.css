@@ -1,6 +1,6 @@
 .masthead,
 .page:has(.masthead) .crumb {
-  --band: color-mix(in srgb, var(--area) 6%, var(--surface));
+  --band: color-mix(in srgb, var(--area) 5%, var(--surface));
   background: var(--band);
   box-shadow: 0 0 0 100vmax var(--band);
   clip-path: inset(0 -100vmax);

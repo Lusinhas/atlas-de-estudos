@@ -1,39 +1,27 @@
 .welcome {
-  position: relative;
   border-bottom: 1px solid var(--line);
   background: var(--canvas);
 }
 
-.welcome::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(var(--line-strong) 1px, transparent 1px) 0 0 / 16px 16px;
-  mask-image: linear-gradient(90deg, transparent 0%, #000 55%, #000 100%);
-  opacity: 0.55;
-  pointer-events: none;
-}
-
 .welcome-grid {
-  position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
   gap: var(--space-10);
-  min-height: min(640px, calc(100svh - 106px));
-  padding-block: var(--space-16);
+  padding-block: var(--space-20) var(--space-12);
 }
 
 .welcome-copy {
   display: grid;
   justify-items: start;
-  gap: var(--space-5);
+  gap: var(--space-4);
+  max-width: 40rem;
 }
 
 .welcome h1 {
   color: var(--select);
   font-size: var(--display-xl);
-  line-height: 0.86;
+  line-height: var(--leading-display);
   text-shadow: var(--glow-title);
 }
 
@@ -51,31 +39,55 @@
   background: currentColor;
 }
 
-.welcome-copy > p {
-  max-width: 50ch;
-  color: var(--text-soft);
-  font-size: var(--size-lead);
-  line-height: 1.6;
+.welcome-tagline {
+  margin-top: calc(-1 * var(--space-1));
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--size-nav) / 1 var(--font-ui);
 }
 
-.welcome-copy > .welcome-hint {
+.welcome-lead {
+  max-width: 52ch;
+  color: var(--text-soft);
+  font-size: var(--size-lead);
+  line-height: 1.55;
+}
+
+.welcome-hint {
   color: var(--text-faint);
   font-size: var(--size-small);
 }
 
-@media (max-width: 860px) {
+.welcome-art img {
+  width: 384px;
+  height: 384px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 40px color-mix(in srgb, var(--area) 26%, transparent));
+}
+
+@media (max-width: 1100px) {
+  .welcome-art img {
+    width: 256px;
+    height: 256px;
+  }
+}
+
+@media (max-width: 720px) {
   .welcome-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-8);
-    min-height: 0;
-    padding-block: var(--space-10);
+    gap: var(--space-6);
+    padding-block: var(--space-8) var(--space-10);
+  }
+
+  .welcome-art {
+    order: -1;
+  }
+
+  .welcome-art img {
+    width: 128px;
+    height: 128px;
   }
 
   .welcome h1 {
     font-size: var(--display-l);
-  }
-
-  .welcome-copy > p {
-    font-size: var(--size-body);
   }
 }

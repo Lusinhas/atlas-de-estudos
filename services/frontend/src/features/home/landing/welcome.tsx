@@ -1,4 +1,5 @@
 import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { Marquee } from "./marquee";
 
 export function Welcome({ guest = false }: { guest?: boolean }) {
   const introduction =
@@ -11,13 +12,13 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
     <section className="welcome" data-area="study">
       <div className="wrap welcome-grid">
         <div className="welcome-copy">
-          <span className="eyebrow signal">Plataforma de estudos</span>
           <h1>
             Seu mundo
             <br />
             de <em>estudos.</em>
           </h1>
-          <p>{`${introduction} ${invitation}`}</p>
+          <p className="welcome-tagline">plataforma de estudos</p>
+          <p className="welcome-lead">{`${introduction} ${invitation}`}</p>
           <div className="actions">
             <ButtonLink href="#plataforma" primary press>
               Conhecer o Atlas <AtlasIcon name="arrow" size={16} />
@@ -30,7 +31,7 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
             Pressione <kbd>/</kbd> em qualquer página para buscar no acervo.
           </p>
         </div>
-        <div className="welcome-screen" aria-hidden="true">
+        <div className="welcome-art" aria-hidden="true">
           <img
             width={128}
             height={128}
@@ -41,6 +42,7 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
           />
         </div>
       </div>
+      <Marquee />
     </section>
   );
 }

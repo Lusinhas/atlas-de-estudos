@@ -1,3 +1,4 @@
+import { Band } from "~/features/home/landing";
 import { AtlasIcon, ButtonLink } from "~/ui/elements";
 
 const items = [
@@ -8,36 +9,36 @@ const items = [
 
 export function Notebook() {
   return (
-    <section className="paper-band" aria-labelledby="caderno-titulo">
-      <div className="wrap note-feature">
-        <div className="note-intro">
-          <span className="eyebrow signal">Meu caderno</span>
-          <h2 id="caderno-titulo">Um caderno que acompanha você.</h2>
-          <p>
-            Reúna respostas, anotações e rascunhos. Ao trocar de aparelho, leve seu
-            progresso com a frase de sincronização.
-          </p>
-          <ButtonLink href="/caderno" primary press>
-            Conhecer o caderno <AtlasIcon name="arrow" size={16} />
-          </ButtonLink>
-        </div>
-        <div className="note-sheet">
-          <h3>No seu caderno</h3>
-          <ul>
-            {items.map(([icon, name, text]) => (
-              <li key={icon}>
-                <span className="note-glyph">
-                  <AtlasIcon name={icon} size={16} />
-                </span>
-                <span>
-                  <strong>{name}</strong>
-                  <small>{text}</small>
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </section>
+    <Band
+      id="caderno-titulo"
+      area="notebook"
+      model="notebook"
+      label="meu caderno"
+      title="Leve seu caderno."
+      heading="h2"
+      tone="paper"
+      labelled
+    >
+      <p className="band-text">
+        Reúna respostas, anotações e rascunhos. Ao trocar de aparelho, leve seu
+        progresso com a frase de sincronização.
+      </p>
+      <ul className="band-list">
+        {items.map(([icon, name, text]) => (
+          <li key={icon}>
+            <span className="band-glyph">
+              <AtlasIcon name={icon} size={16} />
+            </span>
+            <span>
+              <strong>{name}</strong>
+              <small>{text}</small>
+            </span>
+          </li>
+        ))}
+      </ul>
+      <ButtonLink href="/caderno" primary press>
+        Conhecer o caderno <AtlasIcon name="arrow" size={16} />
+      </ButtonLink>
+    </Band>
   );
 }

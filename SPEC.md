@@ -11,7 +11,7 @@ Os avisos transitórios das ações aparecem no canto superior direito, com um f
 - Até 860 px de largura, as seções e os atalhos pessoais ficam no painel do botão **Menu**, que funciona sem JavaScript, troca o rótulo para **Fechar** quando aberto e fecha com Escape, com um toque fora do cabeçalho ou ao voltar pelo histórico. O atalho do caderno continua na barra, assim como **Entrar** para o visitante de uma instalação protegida.
 - Em telas estreitas e com ponteiro de toque, botões, campos e seletores têm pelo menos 44 px de altura.
 - As páginas de conteúdo ausente e de acervo indisponível mostram uma ilustração ao lado do título e as ações de tentar novamente, buscar e voltar ao início.
-- Na abertura do Início, o cursor depois do título pisca quatro vezes e a ilustração aparece em faixas. Com movimento reduzido, os dois ficam estáticos.
+- Na abertura do Início, o estudante desce em quatro passos, o cursor depois do título pisca quatro vezes e uma faixa corrida repete os nomes das seções. Os caminhos de estudo e o caderno aparecem em faixas alternadas, escuras e claras, cada uma com um objeto 3D pixelado da área que gira enquanto está visível. Com movimento reduzido, o estudante, o cursor, a faixa corrida e os objetos ficam parados.
 
 ## Estudo e prática
 

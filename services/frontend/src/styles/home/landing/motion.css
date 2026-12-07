@@ -7,21 +7,23 @@
     animation: welcome-lift var(--duration-page) var(--ease-out) backwards;
   }
 
-  .welcome-copy > :nth-child(2) {
-    animation-delay: calc(var(--duration-instant) / 2);
-  }
-
   .welcome-copy > :nth-child(n + 3) {
     animation-delay: var(--duration-instant);
   }
 
-  .welcome-screen img {
-    animation: welcome-boot calc(var(--duration-page) * 2) steps(8, end)
+  .welcome-art img {
+    animation: welcome-drop calc(var(--duration-page) * 2) steps(4, end)
       var(--duration-quick) backwards;
   }
 
   .welcome h1 em::after {
     animation: welcome-cursor var(--cadence-blink) steps(1, end) 4;
+  }
+}
+
+@keyframes welcome-drop {
+  from {
+    translate: 0 -16px;
   }
 }
 
@@ -34,11 +36,5 @@
 @keyframes welcome-cursor {
   50% {
     opacity: 0;
-  }
-}
-
-@keyframes welcome-boot {
-  from {
-    clip-path: inset(0 0 100% 0);
   }
 }
