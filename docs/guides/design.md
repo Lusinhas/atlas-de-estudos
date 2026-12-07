@@ -133,7 +133,7 @@ Marque a correção com atributos de dados e pinte com os tokens de estado: `--s
 
 ## Transições entre páginas
 
-A chegada da página e a marca de seleção usam View Transitions entre documentos. A permissão `@view-transition` fica num estilo do próprio cabeçalho do documento, para valer mesmo antes de as folhas chegarem. A marca do cabeçalho é um elemento nomeado nos dois documentos, de modo que o navegador a leva da posição em que estava até a aba de destino. O ícone e o rótulo do destino também ganham nome e surgem sobre ela. Sem View Transitions, a página desliza sem esmaecer e só quando a animação começa antes da primeira pintura, para nunca esconder um conteúdo já exibido.
+A chegada da página e a marca de seleção usam View Transitions entre documentos. A permissão `@view-transition` fica num estilo do próprio cabeçalho do documento, para valer mesmo antes de as folhas chegarem. A marca do cabeçalho é um elemento nomeado nos dois documentos, de modo que o navegador a leva da posição em que estava até a aba de destino. O ícone e o rótulo do destino também ganham nome e surgem sobre ela. As faixas de abas marcadas com `data-tab-strip`, como as áreas editoriais e as coleções da oficina de redação, desenham a mesma marca no `::before` de cada aba, recortada pela aba ativa, e a deslizam antes da troca de página. O estilo da marca e o contorno das cores forçadas ficam num único conjunto de regras em `styles/ui/marks/`. Sem View Transitions, a página desliza sem esmaecer e só quando a animação começa antes da primeira pintura, para nunca esconder um conteúdo já exibido.
 
 ## Restrições do build
 

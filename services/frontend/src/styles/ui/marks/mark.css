@@ -1,0 +1,28 @@
+.tab-mark,
+[data-tab-strip] > a[aria-current]::before,
+[data-tab-strip][data-painted] > a::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--select);
+  pointer-events: none;
+}
+
+.tab[aria-current],
+[data-tab-strip] > a[aria-current] {
+  color: var(--select-ink);
+}
+
+@media (forced-colors: active) {
+  .tab[aria-current],
+  [data-tab-strip] > a[aria-current] {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
+  }
+
+  .tab-mark,
+  [data-tab-strip] > a::before {
+    display: none;
+  }
+}

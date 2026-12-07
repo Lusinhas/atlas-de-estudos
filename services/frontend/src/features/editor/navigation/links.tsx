@@ -1,7 +1,7 @@
 import { Fragment, useLayoutEffect, useRef } from "react";
 import type { EditorState } from "~/features/editor/session/state";
 import { Icon } from "~/ui/elements";
-import { paintTabs } from "~/ui/tabs";
+import { paintTabs } from "~/ui/marks";
 import { groups, sections } from "./sections";
 
 export interface Step {
@@ -9,12 +9,19 @@ export interface Step {
   href?: string;
 }
 
+interface LinkProps {
+  href: string;
+  label: string;
+  icon: string;
+  current?: boolean;
+}
+
 export function EditorNav({ state }: { state: EditorState }) {
   const rail = useRail();
 
   return (
     <nav className="editor-nav" aria-label="Áreas administrativas">
-      <div ref={rail} className="editor-nav-links">
+      <div ref={rail} className="editor-nav-links" data-tab-strip>
         <Link href="/admin" label="Visão geral" icon="home" />
         {groups(state).map(([label, keys]) => (
           <Fragment key={label}>
@@ -37,25 +44,11 @@ export function EditorNav({ state }: { state: EditorState }) {
   );
 }
 
-function Link({
-  href,
-  label,
-  icon,
-  current,
-}: Step & { icon: string; current?: boolean }) {
-  const face = (
-    <>
-      <Icon name={icon} size={16} />
-      <span>{label}</span>
-    </>
-  );
-
+function Link({ href, label, icon, current }: LinkProps) {
   return (
     <a href={href} aria-current={current ? "page" : undefined}>
-      {face}
-      <span className="editor-nav-mark" aria-hidden="true">
-        {face}
-      </span>
+      <Icon name={icon} size={16} />
+      <span>{label}</span>
     </a>
   );
 }

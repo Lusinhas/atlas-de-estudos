@@ -27,7 +27,7 @@ test("a seleção das áreas desliza antes da troca de página e não se repete"
     moving: true,
     clip: expect.stringMatching(/^inset\(0px 0px 0px 0px /),
   });
-  expect(await inversion(target.locator(".editor-nav-mark"))).toEqual(inverted);
+  expect(await inversion(target)).toEqual(inverted);
 });
 
 test("com movimento reduzido, a seleção das áreas muda sem deslizar", async ({
@@ -46,10 +46,8 @@ test("com movimento reduzido, a seleção das áreas muda sem deslizar", async (
   await page.waitForLoadState("networkidle");
   await expect(areas.locator("[data-painted], [data-moving]")).toHaveCount(0);
   expect(await departure(page)).toEqual({ moving: false, clip: "" });
-  const mark = target.locator(".editor-nav-mark");
-  await expect(areas.locator(".editor-nav-mark:visible")).toHaveCount(1);
-  await expect(mark).toHaveCSS("clip-path", "none");
-  expect(await inversion(mark)).toEqual(inverted);
+  expect(await marks(areas)).toEqual([["Questões", "none"]]);
+  expect(await inversion(target)).toEqual(inverted);
 });
 
 function recordDeparture(link: HTMLElement) {
@@ -69,18 +67,29 @@ async function departure(page: Page) {
   return JSON.parse(stored ?? "null");
 }
 
-function inversion(mark: Locator) {
-  return mark.evaluate((node) => {
+function marks(areas: Locator) {
+  return areas.getByRole("link").evaluateAll((links) =>
+    links.flatMap((link) => {
+      const mark = getComputedStyle(link, "::before");
+      const drawn = !["none", "normal"].includes(mark.content);
+
+      return drawn ? [[link.textContent, mark.clipPath]] : [];
+    }),
+  );
+}
+
+function inversion(link: Locator) {
+  return link.evaluate((node) => {
     const probe = document.createElement("span");
     probe.style.background = "var(--select)";
     probe.style.color = "var(--select-ink)";
     node.append(probe);
     const expected = getComputedStyle(probe);
-    const actual = getComputedStyle(node);
+    const mark = getComputedStyle(node, "::before");
     const result = {
-      background: actual.backgroundColor === expected.backgroundColor,
-      ink: actual.color === expected.color,
-      blend: actual.mixBlendMode,
+      background: mark.backgroundColor === expected.backgroundColor,
+      ink: getComputedStyle(node).color === expected.color,
+      blend: mark.mixBlendMode,
     };
     probe.remove();
 

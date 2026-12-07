@@ -13,12 +13,6 @@ export function motionEasing(name: string, fallback: string) {
   return rootStyle(name) || fallback;
 }
 
-export function crossDocument(event: NavigateEvent) {
-  return (
-    event.canIntercept && !event.destination.sameDocument && !event.downloadRequest
-  );
-}
-
 function rootStyle(name: string) {
   return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 }

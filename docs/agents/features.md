@@ -25,14 +25,16 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 
 ## Navegação e busca
 
-O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
+O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. As faixas de abas da área editorial e da oficina de redação usam o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
 
 - [Cabeçalho](../../services/frontend/src/ui/header/view/header.tsx)
 - [Abas e atalhos](../../services/frontend/src/ui/header/view/links.tsx)
 - [Destinos das seções](../../services/frontend/src/ui/header/order/sections.ts)
-- [Deslizamento da seleção](../../services/frontend/src/ui/header/motion/marks.ts)
+- [Deslizamento da seleção](../../services/frontend/src/ui/marks/slide.ts)
+- [Recorte das faixas de abas](../../services/frontend/src/ui/marks/clip.ts)
 - [Menu das telas estreitas](../../services/frontend/src/ui/header/motion/menu.ts)
-- [Transições da marca](../../services/frontend/src/styles/ui/transitions/marks.css)
+- [Estilo da marca](../../services/frontend/src/styles/ui/marks/mark.css)
+- [Transições da marca](../../services/frontend/src/styles/ui/marks/slide.css)
 
 A busca recebe um termo, solicita os grupos de resultados públicos e prepara cartões por tipo de registro. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. Uma busca sem correspondências mostra um resultado vazio. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
 
