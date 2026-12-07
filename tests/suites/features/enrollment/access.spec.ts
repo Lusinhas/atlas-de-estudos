@@ -179,7 +179,7 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
     const back = page
       .getByRole("main")
       .getByRole("link", { name: "Voltar para o login" });
-    await expect(back).toHaveClass("identity-back");
+    await expect(back).toHaveClass(/\bidentity-back\b/);
     await back.click();
     await expect(page).toHaveURL(`${origin}/entrar`);
 

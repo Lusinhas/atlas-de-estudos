@@ -86,7 +86,7 @@ test("os formulários da conta expandem e recolhem pelo teclado", async ({ page 
       });
       const form = panel.locator("form");
       await expect(form).toHaveCSS("border-radius", "0px");
-      await expect(summary).toHaveCSS("border-radius", "10px");
+      await expect(summary).toHaveCSS("border-radius", "0px");
       const save = form.getByRole("button", { name: /^Salvar/ });
       await save.focus();
       const fit = await save.evaluate((button) => {

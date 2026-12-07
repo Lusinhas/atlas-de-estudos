@@ -28,7 +28,7 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     const back = page
       .getByRole("main")
       .getByRole("link", { name: "Voltar para o login" });
-    await expect(back).toHaveClass("identity-back");
+    await expect(back).toHaveClass(/\bidentity-back\b/);
     await back.click();
     await expect(page).toHaveURL(`${site.origin}/?conta=entrar`);
     await register(page, email, password);
@@ -36,8 +36,8 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await expect(
       page.getByRole("heading", { name: "Confira seu e-mail" }),
     ).toBeVisible();
-    const step = page.locator(".identity-panel-content");
-    await expect(step).toHaveCSS("animation-name", "identity-step-enter");
+    const step = page.locator(".identity-content > .identity-step");
+    await expect(step).toHaveCSS("animation-name", "atlas-rise");
     await expect(page).toHaveURL(`${site.origin}/?conta=confira-email`);
     await expect(back).toHaveAttribute("href", "/?conta=entrar");
     await expect(page.getByLabel("E-mail", { exact: true })).toHaveCount(0);
@@ -69,8 +69,9 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await page.evaluate(() => {
       document.addEventListener("animationstart", (event) => {
         if (
-          event.animationName === "identity-step-enter" &&
-          event.target instanceof HTMLElement
+          event.animationName === "atlas-rise" &&
+          event.target instanceof HTMLElement &&
+          event.target.matches(".identity-content > .identity-step")
         ) {
           event.target.dataset.entered = "";
         }
