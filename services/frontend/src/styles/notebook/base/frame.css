@@ -19,9 +19,4 @@
   .notebook.page > .masthead ~ * + * {
     margin-top: var(--space-8);
   }
-
-  .page.notebook
-    :is(.button, select, summary, input:not([type="radio"], [type="checkbox"])) {
-    min-height: 44px;
-  }
 }

@@ -39,12 +39,6 @@
   white-space: nowrap;
 }
 
-@media (max-width: 720px) {
-  .nb-readerbar-inner > .button {
-    min-height: 44px;
-  }
-}
-
 @media (max-width: 480px) {
   .nb-readerbar-inner {
     gap: var(--space-2);

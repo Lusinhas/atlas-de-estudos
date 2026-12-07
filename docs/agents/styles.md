@@ -151,7 +151,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [dialog.css](../../services/frontend/src/styles/notebook/base/dialog.css) — Desenha a janela de confirmação com faixa de aviso, ações e saída animada antes de atualizar a página.
 - [empty.css](../../services/frontend/src/styles/notebook/base/empty.css) — Compõe os estados vazios com arte pixelada em janela e o esqueleto exibido enquanto os registros abrem.
 - [fold.css](../../services/frontend/src/styles/notebook/base/fold.css) — Anima a abertura de painéis por linhas de grade e veste os detalhes expansíveis do caderno.
-- [frame.css](../../services/frontend/src/styles/notebook/base/frame.css) — Espaça as seções das páginas do caderno, monta as colunas e garante alvos de toque de 44 px no celular.
+- [frame.css](../../services/frontend/src/styles/notebook/base/frame.css) — Espaça as seções das páginas do caderno e monta as colunas.
 
 ### [notebook/calendar/](../../services/frontend/src/styles/notebook/calendar/)
 
@@ -184,11 +184,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a barra, a coluna de leitura, o conteúdo e as adaptações do leitor independente.
+- [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a barra, a coluna de leitura, o conteúdo e os exemplos resolvidos do leitor independente.
 - [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
 - [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Formata capítulos, passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
+- [examples.css](../../services/frontend/src/styles/notebook/reader/examples.css) — Aplica às janelas de exemplos do leitor sem rede o tamanho de leitura e a barra expansível da resolução que o leitor online reserva à sua página.
 - [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Define a coluna de leitura, a abertura da aula, o título das questões e o aviso de indisponibilidade.
-- [study.css](../../services/frontend/src/styles/notebook/reader/study.css) — Remove molduras dos exemplos do estudo quando eles aparecem dentro do leitor sem rede.
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 

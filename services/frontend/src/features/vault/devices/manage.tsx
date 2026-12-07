@@ -3,9 +3,8 @@ import type { Profile } from "~/features/notebook/database";
 import { Confirm, type HandleError } from "~/features/notebook/shared";
 import type { RemoteState } from "~/features/vault";
 import { remove } from "~/features/vault/account/manage";
-import { Icon, PanelSummary } from "~/ui/elements";
 import { DeviceCard } from "./card";
-import { detach, disconnect, erase } from "./choices";
+import { type Confirmation, Danger, detach } from "./danger";
 import { Phrase } from "./phrase";
 
 type Props = {
@@ -20,11 +19,11 @@ type Props = {
 };
 
 export function Manage({ local, remote, execute, busy }: Props) {
-  const [decision, setDecision] = useState<typeof erase>();
+  const [decision, setDecision] = useState<Confirmation>();
   const [error, setError] = useState("");
   const devices = remote?.devices ?? [local.device];
 
-  function choose(request?: typeof erase) {
+  function choose(request?: Confirmation) {
     setError("");
     setDecision(request);
   }
@@ -63,29 +62,7 @@ export function Manage({ local, remote, execute, busy }: Props) {
         ))}
       </div>
       <Phrase phrase={local.vault?.phrase} />
-      <details className="disclosure nb-panel nb-danger">
-        <PanelSummary>
-          <Icon name="shield" size={16} />
-          Gerenciar vínculo e cofre
-          <Icon name="down" size={16} />
-        </PanelSummary>
-        <div className="disclosure-content">
-          <div className="nb-panel-body">
-            {[disconnect, erase].map((request) => (
-              <div className="nb-danger-row" key={request.id}>
-                <p>{request.hint}</p>
-                <button
-                  type="button"
-                  className={request === erase ? "button danger" : "button"}
-                  onClick={() => choose(request)}
-                >
-                  {request.action}
-                </button>
-              </div>
-            ))}
-          </div>
-        </div>
-      </details>
+      <Danger choose={choose} />
       {decision && (
         <Confirm
           {...decision}

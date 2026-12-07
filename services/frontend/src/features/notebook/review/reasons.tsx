@@ -2,7 +2,7 @@ import { type CSSProperties, useState } from "react";
 import type { Attempt } from "~/features/notebook/local";
 import { saveReason } from "~/features/notebook/local";
 import { reasonKey, reasons, useTask } from "~/features/notebook/shared";
-import { Toast } from "~/ui/elements";
+import { AtlasIcon, Toast } from "~/ui/elements";
 
 export function Counts({ items }: { items: Attempt[] }) {
   const totals: Record<string, number> = {};
@@ -66,6 +66,7 @@ export function Classify({ attempt, page }: Props) {
             task.run(() => saveReason(attempt.questionId, value), "Motivo salvo.")
           }
         >
+          <AtlasIcon name="save" size={16} />
           Salvar motivo
         </button>
         <button

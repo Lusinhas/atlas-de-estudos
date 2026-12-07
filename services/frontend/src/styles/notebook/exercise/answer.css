@@ -21,7 +21,6 @@
 @media (max-width: 720px) {
   .nb-answer > .button {
     width: 100%;
-    min-height: 44px;
   }
 }
 

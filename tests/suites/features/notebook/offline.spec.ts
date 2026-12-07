@@ -46,3 +46,44 @@ test("o leitor carrega os módulos em uma nova aba sem conexão", async ({
     project.name === "celular" ? { top: 24, bottom: 48 } : { top: 32, bottom: 64 },
   );
 });
+
+test("o exemplo do leitor sem rede conserva a janela e abre a resolução", async ({
+  page,
+  request,
+}) => {
+  const reading = await request.get("/api/lessons/matematica/unidades");
+  const packet = { lesson: await reading.json(), questions: [] };
+  await page.goto("/caderno/sem-rede");
+  await expect(page.getByText("Você ainda não baixou um conjunto.")).toBeVisible();
+
+  await page.evaluate(
+    async ({ id, value }) => {
+      const store = await new Promise<IDBDatabase>((resolve, reject) => {
+        const open = indexedDB.open("atlas-leituras-offline");
+        open.onsuccess = () => resolve(open.result);
+        open.onerror = () => reject(open.error);
+      });
+      const tx = store.transaction("packets", "readwrite");
+      tx.objectStore("packets").put(value, id);
+      try {
+        await new Promise<void>((resolve, reject) => {
+          tx.oncomplete = () => resolve();
+          tx.onabort = () => reject(tx.error);
+        });
+      } finally {
+        store.close();
+      }
+    },
+    { id: lesson, value: packet },
+  );
+
+  await page.goto(`/caderno/sem-rede/leitor.html?aula=${lesson}`);
+  await page.getByText("Exemplos resolvidos", { exact: true }).click();
+
+  const example = page.locator("#exemplo");
+  await expect(example).toHaveCSS("border-top-width", "1px");
+  await expect(example.locator(".st-head svg")).toBeVisible();
+  await example.getByText("Ver resolução e resposta").click();
+  await expect(example.getByText("Recolher resolução")).toBeVisible();
+  await expect(example.getByText("Dez metros.")).toBeVisible();
+});

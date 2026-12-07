@@ -36,17 +36,9 @@
   flex: none;
 }
 
-.nb-records > .section-head > .button > svg {
-  transition: rotate var(--duration-base) var(--ease-out);
-}
-
 .nb-records > .section-head > .button[aria-expanded="true"] {
   border-color: var(--blue-300);
   background: var(--accent-surface);
-}
-
-.nb-records > .section-head > .button[aria-expanded="true"] > svg {
-  rotate: 45deg;
 }
 
 .nb-records > .notice {
