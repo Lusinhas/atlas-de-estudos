@@ -1,6 +1,6 @@
 [data-filters]:not(
     :has(
-      input[placeholder]:not(:placeholder-shown),
+      input[name][placeholder]:not(:placeholder-shown),
       input[type="checkbox"]:checked,
       select option:checked:not([value=""])
     )
