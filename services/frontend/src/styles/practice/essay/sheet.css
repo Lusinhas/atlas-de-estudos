@@ -1,12 +1,13 @@
 .wr-sheet {
   overflow: clip;
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-l);
   background: var(--surface);
+  box-shadow: var(--depth-rest);
 }
 
 .wr-sheet[data-kind="theme"] {
-  border-color: color-mix(in srgb, var(--area) 45%, var(--line-strong));
+  border-color: var(--area-line);
 }
 
 .wr-sheet-title {
@@ -15,9 +16,9 @@
   min-height: 44px;
   padding: var(--space-2) var(--space-5);
   border-bottom: 1px solid var(--line);
-  background: var(--overlay);
+  background: var(--sunken);
   color: var(--text-soft);
-  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
 }
 
 .wr-sheet[data-kind="theme"] > .wr-sheet-title {

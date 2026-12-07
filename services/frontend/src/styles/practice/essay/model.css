@@ -1,13 +1,18 @@
+.wr-text {
+  padding: var(--space-6) var(--space-8);
+}
+
 .wr-text .pr-reading {
   max-width: var(--measure);
   color: var(--text-read);
+  font-size: var(--size-read);
 }
 
 .wr-comments > summary {
   justify-content: flex-start;
   list-style: none;
   cursor: pointer;
-  transition: background-color var(--duration-quick) var(--ease-out);
+  transition: background-color var(--tint-time) var(--ease-out);
 }
 
 .wr-comments > summary::-webkit-details-marker {
@@ -15,11 +20,11 @@
 }
 
 .wr-comments > summary:hover {
-  background: var(--raised);
+  background: var(--overlay);
 }
 
 .wr-comments > summary:focus-visible {
-  outline-offset: -3px;
+  outline-offset: -2px;
 }
 
 .wr-comments > summary > span {
@@ -28,10 +33,11 @@
 
 .wr-comments > summary > svg {
   color: var(--text-faint);
+  transition: rotate var(--duration-base) var(--ease-snap);
 }
 
 .wr-comments[open] > summary > svg {
-  transform: rotate(180deg);
+  rotate: 180deg;
 }
 
 .wr-comments ol {
@@ -57,7 +63,7 @@
   content: counter(note);
   grid-row: span 2;
   color: var(--area);
-  font: 400 var(--size-title) / 1 var(--font-display);
+  font: var(--weight-strong) var(--size-label) / 1.4 var(--font-ui);
 }
 
 .wr-comments li strong {
@@ -73,4 +79,10 @@
 
 .wr-text .rich[data-paragraph-role="body"] > p {
   text-indent: 1.65em;
+}
+
+@media (max-width: 720px) {
+  .wr-text {
+    padding: var(--space-4);
+  }
 }

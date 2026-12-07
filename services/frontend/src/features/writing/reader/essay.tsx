@@ -1,9 +1,9 @@
 import { Line } from "~/features/practice/layout";
 import { Desk } from "~/features/writing/draft";
-import { External, sourceAddress, WritingFrame } from "~/features/writing/layout";
+import { External, sourceAddress } from "~/features/writing/layout";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
-import { Banner, type Block, Reading } from "~/ui/practice";
+import { type Block, Frame, Head, Reading } from "~/ui/practice";
 import { Sheet, SourceReading, Subject } from "./blocks";
 import type { Essay } from "./material";
 import { type Part, parts } from "./parts";
@@ -12,16 +12,26 @@ export function EssayPage({ essay }: { essay: Essay }) {
   const address = sourceAddress(essay.sourceUrl);
 
   return (
-    <WritingFrame label="Oficina de redação" back="/redacoes">
-      <Banner
-        eyebrow="Proposta de redação"
+    <Frame
+      kind="writing"
+      trail={[
+        { label: "Oficina de redação", href: "/redacoes" },
+        { label: essay.title },
+      ]}
+    >
+      <Head
         title={essay.title}
-        description={essay.theme || undefined}
-        art="proposal.png"
+        meta={[
+          essay.institution?.shortName,
+          essay.year,
+          essay.theme && `Tema: ${essay.theme}`,
+        ]}
+      />
+      <Desk
+        id={essay.slug ?? essay.id}
+        title={essay.title}
+        path={`/redacoes/${encodeURIComponent(essay.id)}`}
       >
-        <Line items={[essay.institution?.shortName, essay.year]} />
-      </Banner>
-      <Desk id={essay.slug ?? essay.id} title={essay.title}>
         {keyed(parts(essay.context ?? [])).map(({ key, value }) => (
           <Material key={key} part={value} theme={essay.theme} />
         ))}
@@ -38,7 +48,7 @@ export function EssayPage({ essay }: { essay: Essay }) {
           </footer>
         )}
       </Desk>
-    </WritingFrame>
+    </Frame>
   );
 }
 

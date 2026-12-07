@@ -1,0 +1,36 @@
+.wr-desk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-6);
+}
+
+.wr-switch {
+  display: none;
+}
+
+.wr-material {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .wr-desk {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+
+  .wr-switch {
+    display: grid;
+    position: sticky;
+    z-index: 3;
+    top: var(--sticky-top);
+  }
+
+  .wr-desk[data-view="proposta"] > .wr-draft,
+  .wr-desk[data-view="rascunho"] > .wr-material {
+    display: none;
+  }
+}

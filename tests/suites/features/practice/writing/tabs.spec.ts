@@ -1,7 +1,7 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
 
 for (const motion of ["no-preference", "reduce"] as const) {
-  test(`a aba aberta da oficina usa as cores de seleção (${motion})`, async ({
+  test(`a aba aberta da oficina usa a marca da navegação (${motion})`, async ({
     page,
   }) => {
     await page.emulateMedia({ reducedMotion: motion });
@@ -13,10 +13,10 @@ for (const motion of ["no-preference", "reduce"] as const) {
       await expect(strip).toHaveAttribute("data-painted");
     }
 
-    const select = await token(page, "--select");
-    await expect(tab).toHaveCSS("color", await token(page, "--select-ink"));
-    expect(await mark(tab)).toBe(`${select} normal -1`);
-    expect(await dominant(page, tab)).toBe(select);
+    const current = await token(page, "--nav-current");
+    await expect(tab).toHaveCSS("color", await token(page, "--text"));
+    expect(await mark(tab)).toBe(`${current} normal -1`);
+    expect(await dominant(page, tab)).toBe(current);
   });
 }
 

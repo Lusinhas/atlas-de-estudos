@@ -1,92 +1,75 @@
-import { useEffect, useState } from "react";
-import { getDraft, saveDraft } from "~/features/notebook/local";
-import { Toast } from "~/ui/elements";
-import { draftState, stateLabels, stateTones, wordCount } from "./status";
+import { useState } from "react";
+import { Icon, Toast } from "~/ui/elements";
+import { SignIn } from "~/ui/practice";
+import { useDraft } from "./saving";
+import { draftState, stateLabel, stateTones, wordCount } from "./status";
 
-export function Draft({ id, title }: { id: string; title: string }) {
-  const [text, set] = useState("");
-  const [saved, cache] = useState<string | null>(null);
-  const [notice, show] = useState<{ message: string; tone?: "error" }>();
-  const [unavailable, setUnavailable] = useState(false);
-  const [saving, setSaving] = useState(false);
-  const state = draftState({ text, saved, saving, unavailable });
+type Notice = { message: string; tone?: "error" };
 
-  useEffect(() => {
-    let active = true;
+interface DraftProps {
+  id: string;
+  title: string;
+  path: string;
+}
 
-    getDraft(id, location.pathname)
-      .then((value) => {
-        if (active) {
-          setUnavailable(false);
-          set(value);
-          cache(value);
-        }
-      })
-      .catch(() => {
-        if (active) {
-          setUnavailable(true);
-        }
-      });
-
-    return () => {
-      active = false;
-    };
-  }, [id]);
+export function Draft({ id, title, path }: DraftProps) {
+  const draft = useDraft(id, title);
+  const [notice, show] = useState<Notice>();
+  const state = draftState(draft);
 
   async function save() {
-    setSaving(true);
-    try {
-      await saveDraft(id, text, title, location.pathname);
-      cache(text);
-      show({ message: "Rascunho salvo." });
-    } catch {
-      show({ message: "Não foi possível salvar o rascunho.", tone: "error" });
-    } finally {
-      setSaving(false);
-    }
+    const done = await draft.save();
+    show(
+      done
+        ? { message: "Rascunho salvo." }
+        : { message: "Não foi possível salvar o rascunho.", tone: "error" },
+    );
   }
 
   return (
-    <section className="pr-rail wr-draft" aria-labelledby="rascunho-titulo">
-      <div className="pr-block">
-        <header className="pr-block-title">
-          <h2 id="rascunho-titulo">Seu rascunho</h2>
-        </header>
-        <div className="wr-draft-state">
-          <span className={`tag ${stateTones[state] ?? ""}`}>{stateLabels[state]}</span>
-          <span>{wordCount(text)}</span>
-        </div>
-        <div className="pr-block-body">
-          <label className="pr-field">
-            <span className="label">Texto da redação</span>
-            <textarea
-              id="rascunho"
-              rows={14}
-              value={text}
-              readOnly={saved === null}
-              onChange={(e) => set(e.target.value)}
-            />
-          </label>
-          <div className="actions wr-draft-actions">
-            <button
-              type="button"
-              className="button primary"
-              disabled={saving || saved === null || saved === text}
-              aria-busy={saving}
-              onClick={save}
-            >
-              <span aria-hidden={saving}>Salvar rascunho</span>
-              <span aria-hidden={!saving}>Salvando…</span>
-            </button>
-            <p className="hint">Guardado no caderno deste navegador.</p>
-          </div>
-          {unavailable && (
-            <p className="notice warning" role="status">
-              Recarregue a página para abrir o rascunho.
-            </p>
-          )}
-        </div>
-      </div>
+    <section
+      className="wr-draft"
+      id="rascunho-painel"
+      aria-labelledby="rascunho-titulo"
+    >
+      <header className="wr-draft-head">
+        <h2 id="rascunho-titulo">Seu rascunho</h2>
+        <p className="wr-draft-state" data-tone={stateTones[state]}>
+          <span key={state}>{stateLabel(state, draft.at)}</span>
+          <span>{wordCount(draft.text)}</span>
+        </p>
+      </header>
+      <label className="wr-draft-field">
+        <span className="visually-hidden">Texto da redação</span>
+        <textarea
+          id="rascunho"
+          value={draft.text}
+          readOnly={draft.saved === null && !draft.visitor}
+          onChange={(event) => draft.change(event.target.value)}
+        />
+      </label>
+      {draft.unavailable && (
+        <p className="notice warning" role="status">
+          Recarregue a página para abrir o rascunho.
+        </p>
+      )}
+      <footer className="wr-draft-foot pr-visitor">
+        <p className="hint">O texto fica só nesta página até você entrar.</p>
+        <SignIn path={path} label="Entre para salvar seu rascunho" />
+      </footer>
+      <footer className="wr-draft-foot pr-member">
+        <p className="hint">Salvo automaticamente no seu caderno.</p>
+        <button
+          type="button"
+          className="button primary"
+          disabled={draft.saved === null}
+          aria-busy={draft.saving || undefined}
+          onClick={save}
+        >
+          <Icon name="save" size={16} />
+          Salvar rascunho
+        </button>
+      </footer>
       <Toast
         message={notice?.message ?? ""}
         tone={notice?.tone}

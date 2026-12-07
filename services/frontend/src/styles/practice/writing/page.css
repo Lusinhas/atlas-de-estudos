@@ -1,5 +1,4 @@
 .writing {
-  overflow-wrap: break-word;
   color: var(--text);
 }
 
@@ -15,9 +14,9 @@
 
 .writing .pr-reading blockquote {
   padding-block: var(--space-1);
-  border-left: 3px solid var(--area);
+  border-left: 2px solid var(--area-line);
 }
 
-.disclosure[open] > summary .wr-fold svg {
-  transform: rotate(180deg);
+.wr-tabs + .pr-filter {
+  margin-top: var(--space-4);
 }
