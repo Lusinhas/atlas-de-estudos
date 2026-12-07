@@ -33,7 +33,7 @@ export function Header({
             />
           )}
         </search>
-        <nav className="mast-tools" aria-label="Atalhos pessoais" data-marks="">
+        <nav className="mast-tools" aria-label="Atalhos pessoais" data-marks="tools">
           <Links path={path} tools editorial={editorial} account={account} />
         </nav>
         <details className="mast-menu">
@@ -51,7 +51,7 @@ export function Header({
       </div>
       <nav aria-label="Seções de estudo" className="sections">
         <div className="wrap sections-sheet">
-          <div className="sections-rail" data-marks="">
+          <div className="sections-rail" data-marks="sections">
             <Links path={path} />
           </div>
           <div className="sections-personal">

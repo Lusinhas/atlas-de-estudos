@@ -1,5 +1,5 @@
 import { AtlasIcon } from "~/ui/elements";
-import { compact, personal, sections } from "~/ui/header/order";
+import { personal, sections, within } from "~/ui/header/order";
 
 export function Links({
   path,
@@ -31,7 +31,7 @@ export function Links({
       return null;
     }
 
-    const active = path === href || path.startsWith(`${href}/`);
+    const active = within(path, href);
 
     return (
       <a
@@ -40,9 +40,10 @@ export function Links({
         className={`tab ${icon}`}
         aria-current={active ? "page" : undefined}
         aria-label={tools ? label : undefined}
-        title={tools && compact.has(icon) ? label : undefined}
+        title={tools ? label : undefined}
         data-section={tools ? undefined : icon}
       >
+        {active && <i className="tab-mark" aria-hidden="true" />}
         <AtlasIcon name={icon} size={16} />
         <span className="tab-label">{label}</span>
       </a>

@@ -83,3 +83,35 @@ test("a ilustração entra uma vez e respeita a preferência de movimento", asyn
     .poll(() => artwork.evaluate((node) => getComputedStyle(node).animationName))
     .toBe("none");
 });
+
+test("a busca do cabeçalho continua livre dos atalhos em qualquer largura", async ({
+  page,
+}) => {
+  test.skip(
+    (page.viewportSize()?.width ?? 0) < 861,
+    "O cabeçalho largo começa em 861 px.",
+  );
+  await page.goto("/aulas");
+
+  for (let width = 861; width <= 1600; width += 37) {
+    await page.setViewportSize({ width, height: 800 });
+    const layout = await page.evaluate(() => {
+      const finder = document.querySelector(".finder")?.getBoundingClientRect();
+      const first = document.querySelector(".mast-tools a")?.getBoundingClientRect();
+      const button = document.querySelector(".finder > button");
+      const box = button?.getBoundingClientRect();
+      const hit =
+        box && document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
+
+      return {
+        gap: (first?.left ?? 0) - (finder?.right ?? 0),
+        hit: !!button && !!hit && button.contains(hit),
+        overflow: document.documentElement.scrollWidth - innerWidth,
+      };
+    });
+
+    expect(layout.gap, `${width}px`).toBeGreaterThanOrEqual(0);
+    expect(layout.hit, `${width}px`).toBe(true);
+    expect(layout.overflow, `${width}px`).toBe(0);
+  }
+});

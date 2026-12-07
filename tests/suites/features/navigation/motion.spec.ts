@@ -46,20 +46,18 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
       "navigate",
       () => {
         requestAnimationFrame(async () => {
-          const motions = document.getAnimations().filter((animation) => {
-            const effect = animation.effect;
+          const element = link.querySelector(".tab-mark");
+          if (!element) {
+            return;
+          }
 
-            return (
-              effect instanceof KeyframeEffect &&
-              effect.target === link &&
-              effect.pseudoElement === "::before"
-            );
-          });
-          await Promise.allSettled(motions.map((motion) => motion.finished));
-
-          const mark = getComputedStyle(link, "::before");
+          await Promise.allSettled(
+            element.getAnimations().map((motion) => motion.finished),
+          );
+          const mark = getComputedStyle(element);
           const shift = mark.translate === "none" ? [] : mark.translate.split(" ");
           const [x = 0, y = 0] = shift.map(Number.parseFloat);
+          const scale = mark.scale === "none" ? 1 : Number.parseFloat(mark.scale);
           const target = link.parentElement?.querySelector('a[href="/aulas"]');
           const from = link.getBoundingClientRect();
           const to = target?.getBoundingClientRect() ?? from;
@@ -69,7 +67,7 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
           )([
             x - (to.left - from.left),
             y - (to.top - from.top),
-            Number.parseFloat(mark.width) - to.width,
+            from.width * scale - to.width,
           ]);
         });
       },
@@ -112,12 +110,12 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
       void viewTransition.ready.then(() => {
         const root = document.documentElement;
         const arrival = getComputedStyle(root, "::view-transition-new(atlas-page)");
-        const marker = document.querySelector(".sections-rail .tab[aria-current]");
+        const marker = document.querySelector(".sections-rail .tab-mark");
         if (!marker) {
           return;
         }
 
-        const tab = getComputedStyle(marker, "::before");
+        const tab = getComputedStyle(marker);
 
         root.dataset.turn = [arrival.animationDuration, tab.transitionDuration].join(
           "|",
@@ -191,7 +189,7 @@ function movement(page: Page) {
   return page.evaluate(() => {
     const root = document.documentElement;
     const screen = document.querySelector("main");
-    const marker = document.querySelector(".sections-rail .tab[aria-current]");
+    const marker = document.querySelector(".sections-rail .tab-mark");
 
     if (!screen || !marker) {
       return "";
@@ -201,7 +199,7 @@ function movement(page: Page) {
       root.dataset.turn ??
       [
         getComputedStyle(screen).animationDuration,
-        getComputedStyle(marker, "::before").transitionDuration,
+        getComputedStyle(marker).transitionDuration,
       ].join("|");
     const offset = getComputedStyle(root).getPropertyValue("--arrival-offset");
 

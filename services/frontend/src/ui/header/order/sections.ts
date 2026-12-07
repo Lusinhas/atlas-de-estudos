@@ -13,7 +13,13 @@ export const personal = [
 ] as const;
 
 const destinations = [...sections, ...personal];
-export const compact = new Set(["notebook", "devices", "login"]);
+const aliases: Record<string, readonly string[]> = { "/provas": ["/simulados"] };
+
+export function within(path: string, href: string) {
+  return [href, ...(aliases[href] ?? [])].some(
+    (target) => path === target || path.startsWith(`${target}/`),
+  );
+}
 
 export function isSectionPage(path: string) {
   return path !== "/admin" && destinations.some(([href]) => href === path);
@@ -34,9 +40,7 @@ export function sectionSlide(from: number, to: number, distance: number) {
 }
 
 export function sectionOrder(path: string) {
-  return destinations.findIndex(
-    ([href]) => path === href || path.startsWith(`${href}/`),
-  );
+  return destinations.findIndex(([href]) => within(path, href));
 }
 
 export function sectionLink(path: string) {

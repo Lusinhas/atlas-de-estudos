@@ -1,5 +1,6 @@
 .tab {
   position: relative;
+  isolation: isolate;
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
@@ -26,22 +27,22 @@
 }
 
 .tab[aria-current] {
-  color: #fff;
+  color: var(--select-ink);
 }
 
-.tab[aria-current]::before {
-  content: "";
+.tab-mark {
   position: absolute;
-  inset: 0 auto 0 0;
-  width: var(--mark-width, 100%);
-  translate: var(--mark-x, 0) var(--mark-y, 0);
+  z-index: -1;
+  inset: 0;
   border-radius: var(--radius-m);
-  background: #fff;
-  mix-blend-mode: difference;
+  background: var(--select);
   pointer-events: none;
+  transform-origin: left center;
+  translate: var(--mark-x, 0) var(--mark-y, 0);
+  scale: var(--mark-scale, 1) 1;
   transition:
     translate var(--duration-slow) var(--ease-out),
-    width var(--duration-slow) var(--ease-out);
+    scale var(--duration-slow) var(--ease-out);
 }
 
 [data-moving] .tab[aria-current] {
@@ -49,8 +50,10 @@
 }
 
 [data-moving] .tab[data-arriving] {
-  color: #fff;
-  transition-delay: var(--duration-quick);
+  z-index: 1;
+  background: transparent;
+  color: var(--select-ink);
+  transition: color var(--duration-instant) var(--ease-out) var(--duration-base);
 }
 
 .sections {
@@ -74,7 +77,7 @@
     outline-offset: -2px;
   }
 
-  .tab[aria-current]::before {
+  .tab-mark {
     display: none;
   }
 }

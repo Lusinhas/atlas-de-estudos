@@ -4,5 +4,6 @@ import "./controls";
 import "./surfaces";
 import "./page";
 import "./header";
+import "./transitions";
 import "./footer";
 import "./interaction";
