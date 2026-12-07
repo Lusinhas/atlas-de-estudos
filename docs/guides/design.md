@@ -37,7 +37,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/` e as cores de área
 | --- | --- | --- |
 | Títulos `h1` e `h2`, marca e números de destaque | Instrument Sans (`--font-display`), peso `--weight-display` e espaçamento `--tracking-display` | `--display-s` (20 px), `--display-m` (28 px), `--display-l` (36 px) e `--display-xl` (52 px). Uma única medida grande por tela. |
 | Navegação, rótulos, botões, metadados e etiquetas | Instrument Sans (`--font-ui`) | `--size-nav` (15 px), `--size-label` (14 px) e `--size-small` (13 px), em caixa normal. |
-| Texto corrido, campos e `h3` | IBM Plex Sans (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
+| Texto corrido, campos e `h3` | Schibsted Grotesk (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
 | Código, frases de sincronização e segredos | Fonte monoespaçada do sistema (`--font-code`) | Herdam o tamanho do contexto. |
 
 Números em tabelas, horários e contagens usam algarismos tabulares. Não use caixa alta com espaçamento largo.

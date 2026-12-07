@@ -492,7 +492,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/tokens/index.ts) — Carrega os tokens de cor, tipografia, espaço e movimento antes de qualquer regra que os consome.
 - [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define cada token de cor com `light-dark()`, um valor para o tema claro e outro para o escuro: superfícies, linhas, textos, a escala de azul ordenada por contraste com o fundo, o azul de caneta das ações, o foco, a seleção preenchida, o marca-texto, os estados e o papel das figuras. A raiz segue o sistema, e `data-theme="light"` ou `"dark"` fixa o esquema de cores.
-- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans (texto e campos), Instrument Sans (títulos, navegação e rótulos) e a monoespaçada do sistema, a escala de texto e de títulos, as entrelinhas, o espaçamento negativo dos títulos e os pesos.
+- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias Schibsted Grotesk (texto e campos), Instrument Sans (títulos, navegação e rótulos) e a monoespaçada do sistema, a escala de texto e de títulos, as entrelinhas, o espaçamento negativo dos títulos e os pesos.
 - [space.css](../../services/frontend/src/styles/ui/tokens/space.css) — Fixa espaçamentos, raios, largura da página, alturas de controle, relevos de tecla e de janela e o padrão pontilhado das transições.
 - [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas, durações, o intervalo de escalonamento e as cadências e zera todas as durações quando a pessoa prefere movimento reduzido.
 
@@ -504,7 +504,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/document/](../../services/frontend/src/styles/ui/document/)
 
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
-- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica e Instrument Sans variável com troca imediata e intervalos Unicode latinos.
+- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Instrument Sans e Schibsted Grotesk, ambas variáveis, com troca imediata e intervalos Unicode latinos.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
 - [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco âmbar, oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Declara `--tint-time` e `--key-time`, que fazem os estados engajados entrarem rápido e voltarem devagar, desenha a faixa de carregamento e os quadros-chave compartilhados de entrada.
@@ -580,8 +580,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
-- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a barra superior, os menus da barra e a busca.
+- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a barra superior do painel, a barra pública, os menus da barra e a busca.
 - [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Fixa a barra superior de `--bar-height` no topo numa grade de três colunas que centraliza a busca entre o grupo da marca e o grupo dos atalhos. Os botões da barra têm 40 px, ou 44 px no toque. Abaixo de 1600 px os atalhos mostram só o ícone com o nome acessível e a dica; abaixo de 1024 px a barra deixa de ser fixa, mostra **Menu**, a lupa, o caderno e **Entrar**, e esconde os demais atalhos, que vão para a gaveta.
+- [public.css](../../services/frontend/src/styles/ui/header/public.css) — Desenha a barra pública das instalações protegidas: a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** e **Entrar**, com os atalhos numa linha rolável no celular.
 - [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Ancora os menus **Aparência** e **Minha conta** sob seus botões quando o navegador oferece posicionamento por âncora e os alinha à direita sob a barra nos demais.
 - [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um campo largo com lupa, atalho de teclado e botão de envio, o acesso de entrada do acervo restrito e, abaixo de 1024 px, a folha de busca que se desenrola do topo quando a lupa é tocada.
 

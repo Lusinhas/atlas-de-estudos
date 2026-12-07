@@ -1253,12 +1253,17 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
 - [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe a barra superior, os atalhos, o menu da conta, o menu lateral, a conexão e as preferências.
-- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa: **Recolher menu** no computador ou **Menu** no celular, a marca, o indicador de conexão, a busca interativa ou o atalho de entrada, a lupa que abre a busca no celular, os atalhos pessoais, **Aparência** e o menu da conta. Logo depois vem o menu lateral.
+- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão, **Aparência** e o menu da conta ou **Entrar**. Logo depois vem o menu lateral. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** quando o cadastro está aberto e **Entrar**.
 - [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno**, **Sincronizar aparelhos** e **Entrar** como atalhos com nome acessível, dica e estado atual, e o menu **Minha conta**, que reúne a conta e a área editorial para quem tem acesso.
 - [side.tsx](../../services/frontend/src/ui/header/view/side.tsx) — Desenha o menu lateral `#secoes` com as seções, as subpáginas de Provas e Treinos e a marca na página aberta. No celular, o mesmo elemento vira a gaveta da Popover API e acrescenta as ferramentas do caderno, a conta e a aparência.
-- [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Mostra a conexão como um ponto na barra, troca para a faixa **Sem conexão** quando a raiz recebe `data-offline` e abre o painel **Aparência** pelo botão da barra.
+- [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Mostra o aviso **Sem conexão** na barra, com ícone, rótulo e explicação para leitores de tela, apenas quando a raiz recebe `data-offline`, e abre o painel **Aparência** pelo botão da barra.
 
-**[ui/motion/](../../services/frontend/src/ui/motion/)**
+**[ui/session/](../../services/frontend/src/ui/session/)**
+
+- [index.ts](../../services/frontend/src/ui/session/index.ts) — Expõe o sinal de sessão compartilhado pelas áreas.
+- [session.ts](../../services/frontend/src/ui/session/session.ts) — Classifica a sessão em `student`, `staff` ou `none` para o atributo `data-session` da raiz, responde `signedIn()` no navegador e oferece `useSession`, que acompanha o evento `atlas-session`.
+
+**[ui/motion/](../../services/frontend/src/ui/motion/)
 
 - [index.ts](../../services/frontend/src/ui/motion/index.ts) — Expõe os auxiliares de movimento compartilhados pelas áreas.
 - [size.ts](../../services/frontend/src/ui/motion/size.ts) — `animateSize` e `useAnimatedSize` animam a altura de um contêiner cujo conteúdo muda, partindo da altura atual quando outra animação está em curso, e `reducedMotion` consulta a preferência.

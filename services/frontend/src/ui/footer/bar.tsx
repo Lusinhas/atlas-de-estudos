@@ -45,7 +45,7 @@ export function Footer({ path }: { path: string }) {
     <footer className="site-footer">
       <div className="wrap footer-grid">
         <div className="footer-brand">
-          <Brand />
+          <Brand full />
           <p className="footer-note">Aulas, questões e provas num só lugar.</p>
         </div>
         <nav className="footer-links" aria-label="Rodapé">

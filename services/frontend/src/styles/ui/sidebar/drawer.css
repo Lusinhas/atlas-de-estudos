@@ -53,6 +53,7 @@
 
   .side-inner {
     position: static;
+    min-height: 0;
     max-height: none;
     padding: var(--space-4) var(--space-3) var(--space-8);
     overflow: visible;
@@ -72,6 +73,10 @@
   .side .menu-item,
   .side .tab {
     min-height: 44px;
+  }
+
+  .side-fold {
+    display: none;
   }
 
   .side-more {

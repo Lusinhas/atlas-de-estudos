@@ -22,7 +22,7 @@ export function Home({ data }: { data?: unknown } = {}) {
     Fragment,
     null,
     ...opening,
-    createElement(Paths),
+    createElement(Paths, { locked: guest }),
     createElement(Questions, { access }),
   );
 }

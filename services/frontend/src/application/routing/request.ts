@@ -7,7 +7,12 @@ export interface Snapshot {
   status: number;
   data: unknown;
   landing?: boolean;
-  student?: { restricted: boolean; id?: string; editorial: boolean };
+  student?: {
+    restricted: boolean;
+    id?: string;
+    editorial: boolean;
+    registrationOpen?: boolean;
+  };
   menu?: "collapsed";
 }
 

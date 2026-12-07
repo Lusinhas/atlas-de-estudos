@@ -44,8 +44,8 @@ export function entries(access?: Access): Question[] {
       <>
         As ilustrações são de{" "}
         <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>. O Atlas
-        usa as fontes <a href="/fonts/plex/OFL.txt">IBM Plex Sans</a> e{" "}
-        <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e os{" "}
+        usa as fontes <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
+        <a href="/fonts/schibsted/OFL.txt">Schibsted Grotesk</a> e os{" "}
         <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>.
       </>,
       "Obras e licenças",

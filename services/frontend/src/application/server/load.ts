@@ -38,6 +38,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
         restricted: student.accessRequired,
         id: student.id,
         editorial: student.role === "admin" || student.role === "editor",
+        registrationOpen: student.registrationOpen,
       };
     }
 

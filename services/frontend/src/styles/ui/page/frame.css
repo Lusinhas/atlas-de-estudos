@@ -11,7 +11,7 @@
   --side: var(--rail-width);
 }
 
-#atlas:has(> .mast) {
+#atlas:has(> .mast:not(.mast-public)) {
   display: grid;
   grid-template:
     "bar bar" auto
@@ -54,7 +54,7 @@
     scroll-padding-top: var(--space-3);
   }
 
-  #atlas:has(> .mast) {
+  #atlas:has(> .mast:not(.mast-public)) {
     grid-template:
       "bar" auto
       "main" 1fr

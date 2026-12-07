@@ -14,6 +14,7 @@ interface SideProps {
   path: string;
   account: Access;
   editorial: boolean;
+  collapsed?: boolean;
 }
 
 const hrefs = sections.flatMap(({ href, children = [] }) => [
@@ -21,7 +22,7 @@ const hrefs = sections.flatMap(({ href, children = [] }) => [
   ...children.map(([child]) => child),
 ]);
 
-export function Side({ path, account, editorial }: SideProps) {
+export function Side({ path, account, editorial, collapsed }: SideProps) {
   const current = path === "/" ? "/" : closest(path, hrefs);
 
   return (
@@ -37,6 +38,19 @@ export function Side({ path, account, editorial }: SideProps) {
         <div className="side-extra side-appearance">
           <Appearance name="aparencia-menu" />
         </div>
+        <button
+          type="button"
+          className="side-fold"
+          aria-controls="secoes"
+          aria-expanded={!collapsed}
+          data-side-toggle=""
+        >
+          <Icon name="panel" size={18} />
+          <span className="side-label swap">
+            <span className="side-close">Recolher menu</span>
+            <span className="side-open">Expandir menu</span>
+          </span>
+        </button>
       </div>
     </div>
   );

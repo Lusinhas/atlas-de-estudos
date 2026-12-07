@@ -47,7 +47,14 @@ const paths: readonly Path[] = [
   ],
 ];
 
-export function Paths() {
+interface PathsProps {
+  locked?: boolean;
+}
+
+export function Paths({ locked = false }: PathsProps) {
+  const target = (href: string) =>
+    locked ? `/?conta=entrar&next=${encodeURIComponent(href)}` : href;
+
   return (
     <section className="paths" id="plataforma" aria-labelledby="caminhos">
       <div className="wrap">
@@ -60,7 +67,7 @@ export function Paths() {
               model={model}
               title={title}
               text={text}
-              href={href}
+              href={target(href)}
             />
           ))}
         </ul>

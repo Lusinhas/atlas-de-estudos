@@ -55,6 +55,19 @@
     display: none;
   }
 
+  .side-fold {
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .side-fold > .side-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
   .side-link[data-tip]:hover::after,
   .side-link[data-tip]:focus-visible::after {
     opacity: 1;
