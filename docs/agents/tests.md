@@ -72,7 +72,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [bank.spec.ts](../../tests/suites/features/practice/bank.spec.ts) — Testa o filtro de fase, o material de apoio expansível, a revelação de pistas e a classificação de erros no caderno.
       - [filters.spec.ts](../../tests/suites/features/practice/filters.spec.ts) — Confere a animação ao preencher, o foco, o espaço liberado e a limpeza nativa dos seis catálogos em movimento reduzido.
       - [simulation.spec.ts](../../tests/suites/features/practice/simulation.spec.ts) — Verifica limites e correção automática do modo cronometrado, retomada e entrega manual após seis horas no modo sem prazo.
-      - [catalog.spec.ts](../../tests/suites/features/practice/catalog.spec.ts) — Verifica a busca global, o envio dos filtros e a abertura das opções adicionais pelo teclado com JavaScript desativado.
+      - [catalog.spec.ts](../../tests/suites/features/practice/catalog.spec.ts) — Verifica a busca global, o envio dos filtros, a seção aberta e o rascunho da oficina, e a abertura das opções adicionais pelo teclado com JavaScript desativado.
     - **rendering/**
       - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.
       - [routes.ts](../../tests/suites/features/rendering/routes.ts) — Reúne os endereços exercitados com o acervo temporário.

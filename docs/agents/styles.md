@@ -228,10 +228,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/writing/](../../services/frontend/src/styles/practice/writing/)
 
 - [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne os estilos da navegação da oficina, da proposta, dos blocos de leitura e do modelo comentado.
-- [essay.css](../../services/frontend/src/styles/practice/writing/essay.css) — Diagrama os textos de apoio da proposta, as citações e os créditos das figuras junto ao cabeçalho de redação.
-- [model.css](../../services/frontend/src/styles/practice/writing/model.css) — Dispõe o texto do modelo de redação e a coluna de comentários numerados e fontes.
-- [reading.css](../../services/frontend/src/styles/practice/writing/reading.css) — Formata o conteúdo de leitura usado na prática, incluindo citações, figuras com legenda e subitens.
-- [sections.css](../../services/frontend/src/styles/practice/writing/sections.css) — Desenha a navegação entre propostas, modelos e repertórios com ícone, contagem e destaque da aba atual.
+- [essay.css](../../services/frontend/src/styles/practice/writing/essay.css) — Organiza os filtros da oficina e a mesa de escrita com a proposta e o rascunho lado a lado.
+- [model.css](../../services/frontend/src/styles/practice/writing/model.css) — Dispõe as linhas das coleções, a paginação, o modelo de redação e seus comentários numerados.
+- [reading.css](../../services/frontend/src/styles/practice/writing/reading.css) — Formata o conteúdo de leitura da prática e as folhas da proposta, do tema e do repertório.
+- [sections.css](../../services/frontend/src/styles/practice/writing/sections.css) — Desenha a navegação entre propostas, modelos e repertórios com vídeo invertido e os controles que expandem painéis.
 
 ## [search/](../../services/frontend/src/styles/search/)
 

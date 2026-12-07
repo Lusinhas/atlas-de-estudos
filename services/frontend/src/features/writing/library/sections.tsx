@@ -1,11 +1,13 @@
 import type { Counts } from "~/features/writing/reader";
 import { AtlasIcon } from "~/ui/elements";
+import { formatCount } from "~/ui/practice";
 
 export const sections = [
   {
     name: "Propostas",
     path: "/redacoes",
     title: "Oficina de redação",
+    eyebrow: "Escrita e argumentação",
     icon: "edit",
     description:
       "Escolha uma proposta, leia um texto comentado ou pesquise argumentos para a sua redação.",
@@ -21,6 +23,7 @@ export const sections = [
     name: "Modelos",
     path: "/redacoes/modelos",
     title: "Modelos de redação",
+    eyebrow: "Oficina de redação",
     icon: "lesson",
     description:
       "Leia redações de diferentes bancas e acompanhe os comentários sobre o texto.",
@@ -36,6 +39,7 @@ export const sections = [
     name: "Repertórios",
     path: "/redacoes/repertorios",
     title: "Repertórios de redação",
+    eyebrow: "Oficina de redação",
     icon: "compass",
     description: "Encontre obras e ideias e veja como relacioná-las ao seu argumento.",
     art: "references.png",
@@ -48,59 +52,35 @@ export const sections = [
   },
 ] as const;
 
-export function Tabs({
-  tab,
-  counts,
-}: {
-  tab: (typeof sections)[number];
-  counts: Counts;
-}) {
+export type Section = (typeof sections)[number];
+
+export function amount(count: number, unit: string) {
+  return `${formatCount(count)} ${unit}${count === 1 ? "" : "s"}`;
+}
+
+export function Tabs({ tab, counts }: { tab: Section; counts: Counts }) {
   return (
-    <nav className="pr-tabs" data-tab-strip aria-label="Áreas da oficina de redação">
+    <nav className="wr-tabs" data-tab-strip aria-label="Áreas da oficina de redação">
       {sections.map((section) => {
-        const active = section === tab;
-        const caption = tabCaption(counts[section.count], section.unit, active);
+        const count = counts[section.count];
+
         return (
           <a
             key={section.path}
+            className="wr-tab"
             href={section.path}
-            aria-current={active ? "page" : undefined}
+            aria-current={section === tab ? "page" : undefined}
           >
-            <TabContent section={section} caption={caption} />
-            <span className="pr-tab-face" data-tab-face aria-hidden="true">
-              <TabContent section={section} caption={caption} />
+            <AtlasIcon name={section.icon} size={20} />
+            <span>
+              <strong>{section.name}</strong>
+              <small>
+                {count ? amount(count, section.unit) : "Acervo em preparação"}
+              </small>
             </span>
           </a>
         );
       })}
     </nav>
   );
-}
-
-function TabContent({
-  section,
-  caption,
-}: {
-  section: (typeof sections)[number];
-  caption: string;
-}) {
-  return (
-    <>
-      <i>
-        <AtlasIcon name={section.icon} size={23} />
-      </i>
-      <span>
-        <strong>{section.name}</strong>
-        <small>{caption}</small>
-      </span>
-    </>
-  );
-}
-
-function tabCaption(count: number, unit: string, active: boolean) {
-  if (count === 0) {
-    return "Acervo em preparação";
-  }
-
-  return `${active ? "" : "Explorar "}${count} ${unit}${count === 1 ? "" : "s"}`;
 }

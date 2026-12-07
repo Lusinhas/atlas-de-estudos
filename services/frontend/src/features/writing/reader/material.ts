@@ -32,6 +32,7 @@ export interface Model {
 
 export interface Reference {
   id: string;
+  slug?: string;
   name: string;
   author: string;
   idea: string;

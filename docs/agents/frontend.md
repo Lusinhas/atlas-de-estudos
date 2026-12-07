@@ -937,29 +937,55 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/](../../services/frontend/src/features/writing/)**
 
-- [index.ts](../../services/frontend/src/features/writing/index.ts) — Expõe a atividade guiada, a oficina e os leitores de propostas e modelos de redação.
+- [index.ts](../../services/frontend/src/features/writing/index.ts) — Expõe a atividade guiada, a oficina, o modelo comentado, o repertório e os leitores de proposta.
 
 **[features/writing/activity/](../../services/frontend/src/features/writing/activity/)**
 
 - [content.json](../../services/frontend/src/features/writing/activity/content.json) — Armazena o texto, as orientações e as referências da atividade de convocação comunitária.
 - [index.ts](../../services/frontend/src/features/writing/activity/index.ts) — Expõe o endereço, o título e a página da atividade guiada de redação.
 - [page.tsx](../../services/frontend/src/features/writing/activity/page.tsx) — Apresenta o material da atividade de escrita e conecta seu rascunho ao caderno.
+- [search.ts](../../services/frontend/src/features/writing/activity/search.ts) — Reconhece quando a busca de propostas corresponde à atividade da oficina.
+
+**[features/writing/draft/](../../services/frontend/src/features/writing/draft/)**
+
+- [desk.tsx](../../services/frontend/src/features/writing/draft/desk.tsx) — Divide a proposta e o rascunho em duas colunas e oferece o atalho para a área de escrita.
+- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Disponibiliza o rascunho persistido da redação, seu estado e o aviso de gravação.
+- [index.ts](../../services/frontend/src/features/writing/draft/index.ts) — Expõe a mesa de escrita e o editor de rascunho da oficina.
+- [status.ts](../../services/frontend/src/features/writing/draft/status.ts) — Deriva o estado do rascunho, sua etiqueta e a contagem de palavras.
+
+**[features/writing/layout/](../../services/frontend/src/features/writing/layout/)**
+
+- [frame.tsx](../../services/frontend/src/features/writing/layout/frame.tsx) — Monta o quadro, a abertura e os metadados das telas de redação com a área da oficina.
+- [index.ts](../../services/frontend/src/features/writing/layout/index.ts) — Expõe o quadro, a abertura e os auxiliares de endereço externo da oficina.
+- [links.tsx](../../services/frontend/src/features/writing/layout/links.tsx) — Valida endereços externos e apresenta o link de fonte que abre em nova aba.
 
 **[features/writing/library/](../../services/frontend/src/features/writing/library/)**
 
-- [index.ts](../../services/frontend/src/features/writing/library/index.ts) — Expõe a página da oficina e o cartão de repertório de redação.
-- [page.tsx](../../services/frontend/src/features/writing/library/page.tsx) — Monta a oficina de redação com os filtros e a coleção selecionada.
-- [reference.tsx](../../services/frontend/src/features/writing/library/reference.tsx) — Apresenta uma referência de repertório, seus usos, limites e fonte.
+- [filters.tsx](../../services/frontend/src/features/writing/library/filters.tsx) — Monta a busca, a instituição, o ano e a limpeza de filtros de cada coleção.
+- [index.ts](../../services/frontend/src/features/writing/library/index.ts) — Expõe a página da oficina de redação.
+- [page.tsx](../../services/frontend/src/features/writing/library/page.tsx) — Monta a oficina de redação com as abas, os filtros e a coleção selecionada.
 - [rows.tsx](../../services/frontend/src/features/writing/library/rows.tsx) — Transforma propostas, modelos e referências em linhas navegáveis da oficina.
 - [sections.tsx](../../services/frontend/src/features/writing/library/sections.tsx) — Declara as seções da oficina e renderiza as abas que alternam entre elas.
 
+**[features/writing/model/](../../services/frontend/src/features/writing/model/)**
+
+- [index.ts](../../services/frontend/src/features/writing/model/index.ts) — Expõe a página do modelo comentado de redação.
+- [notes.tsx](../../services/frontend/src/features/writing/model/notes.tsx) — Apresenta os comentários numerados do modelo e os links para a banca.
+- [page.tsx](../../services/frontend/src/features/writing/model/page.tsx) — Apresenta a redação-modelo, sua nota e a coluna de comentários e fontes.
+
 **[features/writing/reader/](../../services/frontend/src/features/writing/reader/)**
 
-- [draft.tsx](../../services/frontend/src/features/writing/reader/draft.tsx) — Disponibiliza o rascunho persistido da redação e o atalho para a área de escrita.
+- [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada folha da proposta, o texto de apoio com crédito e o tema da redação.
 - [essay.tsx](../../services/frontend/src/features/writing/reader/essay.tsx) — Apresenta a proposta, seus textos de apoio, as orientações e o link para a fonte original.
-- [index.ts](../../services/frontend/src/features/writing/reader/index.ts) — Expõe os leitores de proposta e modelo, o rascunho e os contratos dos materiais de escrita.
+- [index.ts](../../services/frontend/src/features/writing/reader/index.ts) — Expõe o leitor de proposta, suas folhas e os contratos dos materiais de escrita.
 - [material.ts](../../services/frontend/src/features/writing/reader/material.ts) — Define os contratos de propostas, modelos comentados, repertórios e contagens da oficina.
-- [model.tsx](../../services/frontend/src/features/writing/reader/model.tsx) — Apresenta a redação-modelo com seus comentários, referências e critérios associados.
+- [parts.ts](../../services/frontend/src/features/writing/reader/parts.ts) — Separa a proposta em orientação, textos de apoio e tema a partir dos blocos do acervo.
+
+**[features/writing/reference/](../../services/frontend/src/features/writing/reference/)**
+
+- [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção e como página própria.
+- [content.tsx](../../services/frontend/src/features/writing/reference/content.tsx) — Apresenta a ideia, os usos na dissertação, o alcance e a fonte do repertório.
+- [index.ts](../../services/frontend/src/features/writing/reference/index.ts) — Expõe o repertório de redação em suas duas apresentações.
 
 </details>
 
