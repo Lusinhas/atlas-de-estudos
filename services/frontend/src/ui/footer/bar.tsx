@@ -23,7 +23,6 @@ const columns: readonly Column[] = [
       ["/caderno/revisao", "Revisão espaçada"],
       ["/caderno/erros", "Caderno de erros"],
       ["/caderno/sem-rede", "Estudar sem rede"],
-      ["/sincronizar", "Sincronizar aparelhos"],
     ],
   ],
 ];

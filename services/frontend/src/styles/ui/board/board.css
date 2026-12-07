@@ -58,6 +58,10 @@ h2.board-head {
   padding: var(--space-4) var(--space-5);
 }
 
+.board-row :where(h3, h4, strong) {
+  color: var(--text);
+}
+
 .board-stack {
   display: grid;
   align-content: start;

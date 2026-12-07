@@ -4,6 +4,7 @@ import "./document";
 import "./controls";
 import "./sets";
 import "./surfaces";
+import "./sheet";
 import "./page";
 import "./heading";
 import "./board";

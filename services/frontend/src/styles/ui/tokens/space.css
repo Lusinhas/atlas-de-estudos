@@ -40,7 +40,7 @@
     var(--edge), 0 4px 8px light-dark(rgb(24 25 27 / 0.1), rgb(0 0 0 / 0.45)),
     0 32px 64px -16px light-dark(rgb(24 25 27 / 0.34), rgb(0 0 0 / 0.78));
   --clip-bleed: 40px;
-  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' width='16' height='16'%3E%3Cpath fill='%237d889c' d='M8 11 3 6l.7-.7L8 9.6l4.3-4.3.7.7z'/%3E%3C/svg%3E");
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' width='16' height='16'%3E%3Cpath fill='%23767b86' d='M8 11.2 2.8 6l.9-.9L8 9.4l4.3-4.3.9.9z'/%3E%3C/svg%3E");
 }
 
 @media (max-width: 720px), (pointer: coarse) {

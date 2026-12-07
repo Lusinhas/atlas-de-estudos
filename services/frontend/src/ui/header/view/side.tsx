@@ -30,8 +30,12 @@ export function Side({ path, account, editorial, collapsed }: SideProps) {
       <div className="side-inner">
         <Sections current={current} />
         <nav className="side-extra" aria-label="Seu caderno e conta">
-          <p className="menu-label">Seu caderno</p>
-          <Links path={path} links={notebookTools} />
+          {account === "account" && (
+            <>
+              <p className="menu-label">Seu caderno</p>
+              <Links path={path} links={notebookTools} />
+            </>
+          )}
           <p className="menu-label">Conta</p>
           <Links path={path} links={accountLinks(account, editorial)} />
         </nav>

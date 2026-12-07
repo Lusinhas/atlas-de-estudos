@@ -12,19 +12,8 @@
   padding-block: var(--space-12);
 }
 
-.faq-art {
-  display: grid;
-  align-content: start;
+.faq-art .sheet-body {
   gap: var(--space-3);
-  padding: var(--space-5);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-  box-shadow: var(--depth-rest);
-}
-
-.faq-art h2 {
-  font-size: var(--display-s);
 }
 
 .faq-art p {

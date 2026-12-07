@@ -8,18 +8,26 @@ export function Questions({ access }: { access?: Access }) {
   return (
     <section className="about" aria-labelledby="sobre-o-atlas">
       <div className="wrap faqs">
-        <div className="faq-art">
-          <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
-          <p>
-            De onde vêm as questões, o que fica guardado no seu aparelho e quem fez cada
-            parte do acervo.
-          </p>
-          <a className="faq-credit" href={illustrationCredit.worksUrl}>
-            <Icon name="license" size={16} />
-            Ver créditos das artes
-          </a>
-        </div>
-        <div className="faq-items">
+        <section className="sheet faq-art" data-area="study">
+          <header className="sheet-head">
+            <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
+            <span className="sheet-label">Acervo e privacidade</span>
+          </header>
+          <div className="sheet-body">
+            <p>
+              De onde vêm as questões, o que fica guardado no seu aparelho e quem fez
+              cada parte do acervo.
+            </p>
+            <a className="faq-credit" href={illustrationCredit.worksUrl}>
+              <Icon name="license" size={16} />
+              Ver créditos das artes
+            </a>
+          </div>
+        </section>
+        <section className="sheet faq-items" data-area="study">
+          <header className="sheet-head">
+            <h3>Dúvidas frequentes</h3>
+          </header>
           {items.map(([icon, title, text, link, href]) => (
             <details key={icon} className="disclosure faq-item">
               <summary>
@@ -35,7 +43,7 @@ export function Questions({ access }: { access?: Access }) {
               </div>
             </details>
           ))}
-        </div>
+        </section>
       </div>
     </section>
   );

@@ -74,6 +74,23 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 - **Foco imediato.** O anel aparece inteiro no primeiro quadro e só afina de 4 para 2 px, por `snapFocus`.
 - Com `prefers-reduced-motion: reduce` todas as durações valem zero. O botão **Pausar animações** marca a raiz com `data-motion="paused"`: toda animação em laço nova precisa declarar a pausa em `styles/ui/status/pause.css`.
 
+## Caixas de conteúdo
+
+Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as caixas.
+
+- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. A originalidade está no cabeçalho: uma faixa rebaixada com um traço curto na cor da área no canto superior, no lugar de mais uma sombra genérica. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
+- `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
+- Agrupe caixas com `.sheet-stack`. Dentro de uma caixa, separe grupos com `.sheet-divider`, nunca com outra caixa: só um nível de aninhamento.
+- A hierarquia é: caixa principal do conteúdo, caixas secundárias da coluna lateral e do material relacionado, e grupos divididos por fios dentro de uma caixa.
+
+## Dados e metadados
+
+- Não encadeie fatos com pontos numa linha só. Agrupe por significado com `.facts` (ou `.fact` para um único dado): cada item traz um rótulo curto e um valor, em posições previsíveis.
+- `.meta` continua servindo às linhas simples de metadados, agora separadas por espaço, sem o ponto decorativo, e sempre com algarismos tabulares.
+- A linha de metadados do cabeçalho de página mostra cada fato numa etiqueta discreta.
+- Ações nunca entram na linha de dados: use `.action-row` logo depois do conteúdo.
+- A referência de uma prova ou de um caderno vira um bloco próprio com `.reference`, no espírito do cabeçalho do caderno de questões.
+
 ## Componentes compartilhados
 
 | Classe ou componente | Quando usar |
@@ -86,7 +103,9 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 | Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
 | `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
-| `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos. Use a janela quando o grupo tiver um título funcional. |
+| `.sheet`, `.sheet-head`, `.sheet-body`, `.sheet-foot`, `.sheet-label`, `.sheet-number`, `.sheet-divider`, `.sheet-stack` | Caixa de conteúdo com cabeçalho, corpo e rodapé. Variantes `.reading` e `.quiet`. |
+| `.facts`, `.fact`, `.reference`, `.action-row` | Dados rotulados, referência de prova e linha de ações. |
+| `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos simples. Use a janela quando o grupo tiver um título funcional. |
 | `.card`, `a.card` | Itens navegáveis soltos. |
 | `.board`, `.board-head`, `.board-title`, `.board-row`, `.board-stack`, `.row-link` | Painel de lista compartilhado e a linha navegável que o preenche. |
 | `.table`, `.meta` | Tabelas densas e metadados em linha. |

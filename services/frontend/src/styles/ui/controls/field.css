@@ -40,8 +40,9 @@ textarea {
 
 select {
   padding-right: var(--space-8);
+  background: var(--sunken) var(--chevron) no-repeat right var(--space-3) center;
   appearance: none;
-  background: var(--surface) var(--chevron) no-repeat right var(--space-3) center;
+  font-weight: 400;
 }
 
 select option {
