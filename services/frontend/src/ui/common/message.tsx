@@ -37,7 +37,7 @@ export function Missing({
         eyebrow={`Erro ${status}`}
         title={title}
         description={message}
-        image={status >= 500 ? "/art/sections/sync.png" : "/art/sections/search.png"}
+        icon={status >= 500 ? "signpost" : "magnifier"}
       />
       <Ways ways={ways(status >= 500 ? url : undefined, unknown)} />
     </div>

@@ -84,6 +84,10 @@
   box-shadow: var(--depth-key-pressed);
 }
 
+.mast-bar .side-collapse > .icon {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
 .mast-menu-trigger > .icon:last-child {
   transition: rotate var(--duration-base) var(--ease-snap);
 }
@@ -115,6 +119,12 @@
   .mast .tab,
   .mast-menu-trigger {
     padding-inline: var(--space-2);
+  }
+}
+
+@media (max-width: 1279px) {
+  .side-collapse {
+    display: none;
   }
 }
 

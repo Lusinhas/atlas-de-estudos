@@ -94,6 +94,16 @@
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-5);
   }
+
+  .footer-strip {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .footer-strip nav {
+    gap: var(--space-1) var(--space-4);
+  }
 }
 
 @media (max-width: 720px), (pointer: coarse) {

@@ -124,6 +124,20 @@ hr {
   color: var(--highlight-ink);
 }
 
+.truncate,
+:where(.tab-label, .side-label, .path-copy strong, .board-head > h2, .card-title) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.clamp {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
 .wrap {
   width: min(var(--page-width), 100% - 2 * var(--page-gutter));
   margin-inline: auto;

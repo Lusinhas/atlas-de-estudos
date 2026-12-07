@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { keyed } from "~/ui/common/keys";
-import { Illustration } from "~/ui/elements/art";
+import { type Model, Scene } from "~/ui/scene";
 
 type Heading = {
   children?: ReactNode;
@@ -9,6 +9,7 @@ type Heading = {
   eyebrow?: ReactNode;
   meta?: string[];
   actions?: ReactNode;
+  icon?: Model;
   image?: string;
   art?: ReactNode;
   badge?: ReactNode;
@@ -19,14 +20,13 @@ type Heading = {
 };
 
 export function PageHeader(props: Heading) {
-  const { title, description, eyebrow, meta, image, art, area, cover } = props;
+  const { title, description, eyebrow, meta, icon, art, area } = props;
 
   return (
     <header
       className="masthead"
       data-area={area}
-      data-illustrated={image || art ? true : undefined}
-      data-cover={(image && cover) || undefined}
+      data-illustrated={icon || art ? true : undefined}
     >
       <div className="masthead-copy">
         {props.badge}
@@ -39,7 +39,7 @@ export function PageHeader(props: Heading) {
         {props.children}
       </div>
       {props.actions && <div className="masthead-actions">{props.actions}</div>}
-      <Art art={art} image={image} />
+      <Art art={art} icon={icon} />
     </header>
   );
 }
@@ -54,16 +54,14 @@ function Meta({ items }: { items: string[] }) {
   );
 }
 
-function Art({ art, image }: { art?: ReactNode; image?: string }) {
-  if (art) {
-    return (
-      <div className="masthead-art" aria-hidden="true">
-        {art}
-      </div>
-    );
+function Art({ art, icon }: { art?: ReactNode; icon?: Model }) {
+  if (!art && !icon) {
+    return null;
   }
 
-  return image ? (
-    <Illustration key={image} src={image} as="div" className="masthead-art" />
-  ) : null;
+  return (
+    <div className="masthead-art" aria-hidden="true">
+      {art ?? (icon && <Scene model={icon} still size={64} />)}
+    </div>
+  );
 }
