@@ -1,7 +1,7 @@
 use axum::extract::{Path, State};
 use serde_json::{Value, json};
 
-use super::Navigation;
+use super::{Navigation, cards::STRATEGY_COURSE};
 use crate::platform::store::{Store, text};
 
 #[worker::send]
@@ -9,6 +9,10 @@ pub async fn read(
     State(env): State<worker::Env>,
     Path(slug): Path<String>,
 ) -> crate::transport::Reply {
+    if slug == STRATEGY_COURSE {
+        return Err(crate::transport::Error::missing());
+    }
+
     Ok(axum::Json(detail(&Store::open(&env)?, &slug).await?))
 }
 

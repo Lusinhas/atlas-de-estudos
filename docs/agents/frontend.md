@@ -1169,17 +1169,57 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/results/](../../services/frontend/src/ui/results/)**
 
-- [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo e cancela pedidos substituídos.
+- [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo, cancela pedidos substituídos e devolve o documento recebido para atualizar a barra de filtros.
 - [rows.ts](../../services/frontend/src/ui/results/rows.ts) — Mantém os itens comuns entre duas listas e substitui os resultados e a paginação.
 - [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem com as durações e curvas dos tokens de movimento e respeita a preferência por movimento reduzido.
 
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
-- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis e aplica os filtros dos catálogos de prática.
-- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reflete o endereço nos controles do filtro.
-- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, a paginação e o histórico às listas de cadernos, questões e redações e devolve o foco aos resultados.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros e aplica os filtros dos catálogos de prática.
+- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reconhece o clique principal num link.
+- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, os links da barra de filtros, a paginação e o histórico às listas de cadernos, questões e redações, aplica as seleções ao mudar fora da folha de filtros, fecha os painéis abertos ao enviar, atualiza a barra com a página recebida e devolve o foco aos resultados.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
+
+**[ui/filters/](../../services/frontend/src/ui/filters/)**
+
+- [index.ts](../../services/frontend/src/ui/filters/index.ts) — Expõe a barra de filtros compartilhada, seus menus, a folha do celular, as partes reutilizáveis, o modelo dos filtros e os controles do navegador.
+
+**[ui/filters/model/](../../services/frontend/src/ui/filters/model/)**
+
+- [index.ts](../../services/frontend/src/ui/filters/model/index.ts) — Reúne os tipos, as leituras da consulta, os endereços e os nomes dos painéis.
+- [facets.ts](../../services/frontend/src/ui/filters/model/facets.ts) — Define as opções e os filtros, lê valores repetidos ou separados por vírgulas, encontra o rótulo de um valor, acrescenta a opção que limpa o filtro e reconhece as listas longas.
+- [links.ts](../../services/frontend/src/ui/filters/model/links.ts) — Monta o endereço de cada opção com a consulta inteira e sem a página atual, alterna os filtros múltiplos, remove um valor ou um filtro, limpa a busca e os filtros conhecidos e descreve os filtros aplicados.
+- [names.ts](../../services/frontend/src/ui/filters/model/names.ts) — Gera os identificadores dos menus e da folha e o nome de âncora usado no posicionamento.
+
+**[ui/filters/bar/](../../services/frontend/src/ui/filters/bar/)**
+
+- [index.ts](../../services/frontend/src/ui/filters/bar/index.ts) — Expõe a barra de filtros e o menu de cada filtro.
+- [bar.tsx](../../services/frontend/src/ui/filters/bar/bar.tsx) — Monta o formulário numa caixa com a busca de lupa interna, os botões dos filtros, **Mais filtros**, o botão **Filtros** do celular, o total, **Limpar filtros**, as etiquetas aplicadas, a folha, os parâmetros preservados e a região que anuncia o novo total.
+- [menu.tsx](../../services/frontend/src/ui/filters/bar/menu.tsx) — Desenha o botão de um filtro com o valor escolhido, o botão de remover acoplado e o menu ancorado da Popover API.
+- [options.tsx](../../services/frontend/src/ui/filters/bar/options.tsx) — Lista as opções do menu como links com a consulta inteira, a marca na escolhida, as contagens e, nas listas longas, a busca e o aviso de nenhuma opção.
+
+**[ui/filters/sheet/](../../services/frontend/src/ui/filters/sheet/)**
+
+- [index.ts](../../services/frontend/src/ui/filters/sheet/index.ts) — Expõe a folha de filtros e o botão que a abre no celular.
+- [sheet.tsx](../../services/frontend/src/ui/filters/sheet/sheet.tsx) — Desenha a folha inferior **Filtros** do celular, que no computador vira o painel **Mais filtros**, com **Limpar**, **Aplicar** e o botão **Filtros (n)**.
+- [groups.tsx](../../services/frontend/src/ui/filters/sheet/groups.tsx) — Apresenta cada filtro da folha como grupo de opções marcáveis ou, nas listas longas, como seleção, e mantém escolhido um valor desconhecido do endereço.
+
+**[ui/filters/parts/](../../services/frontend/src/ui/filters/parts/)**
+
+- [index.ts](../../services/frontend/src/ui/filters/parts/index.ts) — Expõe as etiquetas, os campos, a busca e o resumo da barra.
+- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor.
+- [fields.tsx](../../services/frontend/src/ui/filters/parts/fields.tsx) — Oferece a seleção e o campo de texto com rótulo visível para **Mais filtros** e os campos ocultos que preservam parâmetros no envio sem JavaScript.
+- [search.tsx](../../services/frontend/src/ui/filters/parts/search.tsx) — Desenha a busca com a lupa dentro do campo, enviada pela tecla Enter.
+- [summary.tsx](../../services/frontend/src/ui/filters/parts/summary.tsx) — Mostra o total de resultados e **Limpar filtros** quando há algum filtro ou busca.
+
+**[ui/filters/client/](../../services/frontend/src/ui/filters/client/)**
+
+- [index.ts](../../services/frontend/src/ui/filters/client/index.ts) — Expõe os controles da barra e o estado do formulário de filtros no navegador.
+- [controls.ts](../../services/frontend/src/ui/filters/client/controls.ts) — Leva o foco para dentro do menu ao abrir, filtra as listas longas, navega pelas opções com as setas, fecha os painéis e troca a barra pela da página recebida, preservando o foco e anunciando o total.
+- [find.ts](../../services/frontend/src/ui/filters/client/find.ts) — Compara as opções sem acentos nem maiúsculas, mostra o aviso de nenhuma opção e move o foco entre as opções visíveis.
+- [focus.ts](../../services/frontend/src/ui/filters/client/focus.ts) — Guarda o controle focado pela chave e a posição do cursor e devolve o foco ao mesmo controle ou ao vizinho mais próximo depois da troca.
+- [form.ts](../../services/frontend/src/ui/filters/client/form.ts) — Reflete o endereço nos controles do formulário, marca opções e caixas pela consulta, encontra o destino das ações de limpar e aplica o texto digitado aos links da barra.
 
 **[ui/marks/](../../services/frontend/src/ui/marks/)**
 

@@ -103,6 +103,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas e que apagar a data de publicação gera um valor nulo explícito.
 - [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais usadas pelas operações de escrita do painel e a recusa de redirecionamento na requisição.
 
+### [tests/filters/](../../services/frontend/tests/filters/)
+
+- [links.test.ts](../../services/frontend/tests/filters/links.test.ts) — Confere os endereços das opções com a consulta inteira, a alternância dos filtros múltiplos, os filtros aplicados com o link de remoção e a limpeza que preserva os outros parâmetros.
+- [bar.test.ts](../../services/frontend/tests/filters/bar.test.ts) — Renderiza a barra de filtros e verifica os menus de links sem botão de busca, o valor escolhido com o botão de remover, a busca nas listas longas, **Mais filtros** e os parâmetros preservados no envio sem JavaScript.
+
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
 

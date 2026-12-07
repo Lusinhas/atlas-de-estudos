@@ -1,12 +1,40 @@
 use axum::{
     Json,
     extract::{OriginalUri, Path, RawQuery, State},
+    http::Uri,
 };
+use serde_json::{Value, json};
 use worker::{Env, send};
 
-use super::{cards, courses};
+use super::{Navigation, cards, courses};
 use crate::platform::store::{Store, text};
-use crate::transport::Reply;
+use crate::transport::{Error, Reply};
+
+const DETAIL: &str = r#"
+    SELECT l.*, r.content AS "@content", s.document AS "@study"
+    FROM atlas_lesson l
+    JOIN lessons r ON r.id = l.id
+    LEFT JOIN lesson_studies s ON s.source_key IN (r.source_key, r.slug)
+    WHERE (l.id = ?1 OR l.slug = ?1 OR l.urlSlug = ?1)
+        AND (?2 = '' OR l.courseSlug = ?2)
+        AND (?3 = '' OR (l.courseSlug = ?4) = (?3 = 'strategy'))
+    ORDER BY l.position
+    LIMIT 1
+"#;
+
+const STUDY: [&str; 11] = [
+    "coursePosition",
+    "courseTotal",
+    "examples",
+    "bankExamples",
+    "unit",
+    "fractionModel",
+    "guided",
+    "formulaGuide",
+    "formulaRelation",
+    "concept",
+    "application",
+];
 
 #[send]
 pub async fn browse(
@@ -16,7 +44,7 @@ pub async fn browse(
 ) -> Reply {
     let db = Store::open(&env)?;
     let p = crate::transport::params::Params::new(raw.as_deref());
-    let strategy = uri.path().starts_with("/api/strategies");
+    let strategy = strategies(&uri);
     let mut result = cards::list(&db, &p, p.page()?, strategy).await?;
 
     result["facets"] = crate::features::study::facets::lessons(&db, strategy).await?;
@@ -25,69 +53,47 @@ pub async fn browse(
 }
 
 #[send]
-pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
-    Ok(Json(detail(&Store::open(&env)?, &id, None).await?))
+pub async fn read(
+    State(env): State<Env>,
+    OriginalUri(uri): OriginalUri,
+    Path(id): Path<String>,
+) -> Reply {
+    let scope = Some(strategies(&uri));
+
+    Ok(Json(detail(&Store::open(&env)?, &id, None, scope).await?))
 }
 
 #[send]
 pub async fn permalink(
     State(env): State<Env>,
+    OriginalUri(uri): OriginalUri,
     Path((course, slug)): Path<(String, String)>,
 ) -> Reply {
+    let scope = Some(strategies(&uri));
+
     Ok(Json(
-        detail(&Store::open(&env)?, &slug, Some(&course)).await?,
+        detail(&Store::open(&env)?, &slug, Some(&course), scope).await?,
     ))
+}
+
+fn strategies(uri: &Uri) -> bool {
+    uri.path().starts_with("/api/strategies")
 }
 
 pub async fn detail(
     db: &Store,
     id: &str,
     course: Option<&str>,
-) -> Result<serde_json::Value, crate::transport::Error> {
-    let query = r#"
-        SELECT l.*, r.content AS "@content", s.document AS "@study"
-        FROM atlas_lesson l
-        JOIN lessons r ON r.id = l.id
-        LEFT JOIN lesson_studies s ON s.source_key IN (r.source_key, r.slug)
-        WHERE (l.id = ?1 OR l.slug = ?1 OR l.urlSlug = ?1)
-            AND (?2 = '' OR l.courseSlug = ?2)
-        ORDER BY l.position
-        LIMIT 1
-    "#;
-    let mut lesson = db.one(query, &[id, course.unwrap_or("")]).await?;
-    let mut study = crate::platform::store::field(&mut lesson, "study");
-
-    if let Some(map) = study.as_object_mut() {
-        map.retain(|key, _| {
-            matches!(
-                key.as_str(),
-                "coursePosition"
-                    | "courseTotal"
-                    | "examples"
-                    | "bankExamples"
-                    | "unit"
-                    | "fractionModel"
-                    | "guided"
-                    | "formulaGuide"
-                    | "formulaRelation"
-                    | "concept"
-                    | "application"
-            )
-        });
-    }
-
-    let slug = text(&lesson, "courseSlug");
-    let lesson_id = text(&lesson, "id");
-    let navigation = if slug == cards::STRATEGY_COURSE {
-        cards::strategy_navigation(db, lesson_id).await?
-    } else {
-        let course = courses::detail(db, slug).await?;
-        courses::navigation(&course, lesson_id)
-    };
-
+    strategy: Option<bool>,
+) -> Result<Value, Error> {
+    let kind = strategy.map_or("", |only| if only { "strategy" } else { "lesson" });
+    let bindings = [id, course.unwrap_or(""), kind, cards::STRATEGY_COURSE];
+    let mut lesson = db.one(DETAIL, &bindings).await?;
+    let study = supplement(&mut lesson);
+    let navigation = sequence(db, &lesson).await?;
     let assets = crate::features::media::collect(db, &lesson).await?;
 
-    Ok(serde_json::json!({
+    Ok(json!({
         "lesson": lesson,
         "study": study,
         "assets": assets,
@@ -95,4 +101,27 @@ pub async fn detail(
         "previous": navigation.previous,
         "stage": navigation.stage
     }))
+}
+
+fn supplement(lesson: &mut Value) -> Value {
+    let mut study = crate::platform::store::field(lesson, "study");
+
+    if let Some(map) = study.as_object_mut() {
+        map.retain(|key, _| STUDY.contains(&key.as_str()));
+    }
+
+    study
+}
+
+async fn sequence(db: &Store, lesson: &Value) -> Result<Navigation, Error> {
+    let slug = text(lesson, "courseSlug");
+    let id = text(lesson, "id");
+
+    if slug == cards::STRATEGY_COURSE {
+        return cards::strategy_navigation(db, id).await;
+    }
+
+    let course = courses::detail(db, slug).await?;
+
+    Ok(courses::navigation(&course, id))
 }

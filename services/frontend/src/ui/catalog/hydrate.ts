@@ -3,9 +3,10 @@ import { hydrateRoot } from "react-dom/client";
 import { Finder } from "~/features/search/finder";
 import { hideUnavailableIllustrations } from "~/ui/elements";
 import { emblemScenes } from "~/ui/emblem";
+import { closePopovers, FilterControls } from "~/ui/filters";
 import { paintTabs } from "~/ui/marks";
 import { formURL } from "./query";
-import { catalogResults } from "./selection";
+import { CatalogSelection } from "./selection";
 
 export function hydrateListing(root: HTMLElement) {
   hideUnavailableIllustrations(root);
@@ -27,13 +28,29 @@ export function hydrateListing(root: HTMLElement) {
 
   const form = root.querySelector<HTMLFormElement>("form[data-catalog-filter]");
   const results = root.querySelector<HTMLElement>("[data-catalog-results]");
+  const controls = form?.matches("[data-filter-bar]") ? new FilterControls(form) : null;
   if (results) {
-    catalogResults(form, results);
+    catalogResults(form, results, controls);
     return;
   }
 
   form?.addEventListener("submit", (event) => {
     event.preventDefault();
+    closePopovers(form);
     location.assign(formURL(form).href);
   });
+}
+
+export function catalogResults(
+  form: HTMLFormElement | null,
+  container: HTMLElement,
+  controls: FilterControls | null = null,
+) {
+  const selection = new CatalogSelection(container, form, controls);
+
+  form?.addEventListener("change", (event) => selection.change(event));
+  form?.addEventListener("submit", (event) => selection.submit(event));
+  form?.addEventListener("click", (event) => selection.follow(event));
+  container.addEventListener("click", (event) => void selection.page(event));
+  window.addEventListener("popstate", () => selection.revisit());
 }
