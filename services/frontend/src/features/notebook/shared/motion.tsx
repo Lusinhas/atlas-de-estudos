@@ -1,4 +1,11 @@
-import { type ReactNode, type RefObject, useEffect, useRef, useState } from "react";
+import {
+  type ReactNode,
+  type RefObject,
+  useEffect,
+  useEffectEvent,
+  useRef,
+  useState,
+} from "react";
 
 type Props = {
   open: boolean;
@@ -41,16 +48,27 @@ export function useDialog(
   fallbackFocus?: RefObject<HTMLElement | null>,
 ) {
   const ref = useRef<HTMLDialogElement>(null);
+  const settle = useEffectEvent((dialog: HTMLDialogElement) => {
+    dismiss(dialog.dataset.closing === "confirmed");
+  });
 
   useEffect(() => {
     const dialog = ref.current;
     const trigger = document.activeElement;
-    dialog?.showModal();
+
+    if (!dialog) {
+      return;
+    }
+
+    const closed = () => settle(dialog);
+    dialog.addEventListener("close", closed);
+    dialog.showModal();
 
     return () => {
-      dialog?.close();
+      dialog.removeEventListener("close", closed);
+      dialog.close();
 
-      const restore = dialog?.dataset.closing !== "confirmed";
+      const restore = dialog.dataset.closing !== "confirmed";
       const target =
         restore && trigger instanceof HTMLElement && trigger.isConnected
           ? trigger
@@ -62,16 +80,12 @@ export function useDialog(
   function close(confirmed = false) {
     const dialog = ref.current;
 
-    if (!dialog?.isConnected || dialog.dataset.closing) {
+    if (!dialog?.open || dialog.dataset.closing) {
       return;
     }
 
     dialog.dataset.closing = confirmed ? "confirmed" : "true";
-    afterTransitions(dialog, () => {
-      if (dialog.isConnected && dialog.open) {
-        dismiss(confirmed);
-      }
-    });
+    afterTransitions(dialog, () => dialog.close());
   }
 
   return { ref, close };

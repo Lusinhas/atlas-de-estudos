@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { Notice } from "~/features/notebook/shared";
 import { restoreLink, synchronize } from "~/features/vault";
 import { Manage } from "~/features/vault/devices";
@@ -8,12 +9,13 @@ import { Protection, Status } from "./status";
 
 export function Sync() {
   const { local, remote, previous, task, linked, act, submit } = useSync();
+  const heading = useLinkHeading(linked, local.value !== undefined);
 
   return (
     <>
       <section className="nb-sync" aria-labelledby="nb-sync-title">
         <div className="section-head">
-          <h2 id="nb-sync-title">
+          <h2 id="nb-sync-title" ref={heading} tabIndex={-1}>
             {linked ? "Aparelhos conectados" : "Conectar seu caderno"}
           </h2>
         </div>
@@ -54,4 +56,24 @@ export function Sync() {
       <Protection />
     </>
   );
+}
+
+function useLinkHeading(linked: boolean, loaded: boolean) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  const shown = useRef<boolean>(undefined);
+
+  useEffect(() => {
+    if (!loaded) {
+      return;
+    }
+
+    const changed = shown.current !== undefined && shown.current !== linked;
+    shown.current = linked;
+
+    if (changed && document.activeElement === document.body) {
+      heading.current?.focus();
+    }
+  }, [linked, loaded]);
+
+  return heading;
 }

@@ -8,6 +8,10 @@
   font: 400 var(--display-s) / var(--leading-display) var(--font-display);
 }
 
+.panel.nb-empty > h2 + * {
+  margin-top: 0;
+}
+
 .nb-empty > p {
   max-width: 52ch;
   color: var(--text-soft);

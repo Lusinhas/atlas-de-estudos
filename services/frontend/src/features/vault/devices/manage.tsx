@@ -65,6 +65,7 @@ export function Manage({ local, remote, execute, busy }: Props) {
       <Danger choose={choose} />
       {decision && (
         <Confirm
+          key={decision.id}
           {...decision}
           dismiss={() => choose()}
           confirm={confirm}
