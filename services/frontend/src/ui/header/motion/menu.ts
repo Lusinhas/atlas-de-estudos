@@ -9,17 +9,7 @@ export function enhanceMenu() {
     return;
   }
 
-  const close = (restore: boolean) => {
-    if (!menu.open) {
-      return;
-    }
-
-    menu.open = false;
-
-    if (restore) {
-      toggle.focus({ preventScroll: true });
-    }
-  };
+  const close = (restore: boolean) => closeMenu(menu, toggle, restore);
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && menu.open) {
@@ -37,4 +27,16 @@ export function enhanceMenu() {
       close(false);
     }
   });
+}
+
+function closeMenu(menu: HTMLDetailsElement, toggle: HTMLElement, restore: boolean) {
+  if (!menu.open) {
+    return;
+  }
+
+  menu.open = false;
+
+  if (restore) {
+    toggle.focus({ preventScroll: true });
+  }
 }

@@ -1,7 +1,7 @@
 import { StyleSheets } from "~/application/server/preload";
 import { Brand, Crumb } from "~/ui/common";
 import { AtlasIcon, PageHeader } from "~/ui/elements";
-import { Links } from "~/ui/header/links";
+import { Links } from "~/ui/header";
 
 const summary = "Consulte as operações públicas de leitura e prática do acervo.";
 

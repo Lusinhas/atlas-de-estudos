@@ -6,7 +6,7 @@ import { section } from "~/application/routing/section";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
-import { isSectionPage } from "~/ui/header/links";
+import { isSectionPage } from "~/ui/header";
 import { Preload, StyleSheets } from "./preload";
 
 const summary =

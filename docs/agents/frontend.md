@@ -1090,7 +1090,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
 - [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
-- [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece cabeçalhos, painéis, estados vazios e botões. O resumo de painel mantém o retorno visual de pressão após a ativação por teclado, mouse ou toque.
+- [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis, estados vazios e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho pixelado correspondente ao nome pedido pela tela, usa o livro aberto para nomes desconhecidos e fornece a seta dos painéis recolhíveis.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Apresenta os desenhos pixelados em SVG de 16 unidades com bordas nítidas e tamanho arredondado para múltiplos de 16 px, e mantém o traço vetorial dos desenhos próprios das áreas.
@@ -1111,11 +1111,24 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação, o botão **Menu** das telas estreitas e a busca interativa ou o atalho de entrada conforme a sessão.
-- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, a ordem das seções, o deslizamento da seleção e o comportamento do menu.
-- [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos como abas.
-- [marks.ts](../../services/frontend/src/ui/header/marks.ts) — Desliza a marca de seleção até a aba de destino assim que a navegação começa e a devolve se o pedido for cancelado.
-- [menu.ts](../../services/frontend/src/ui/header/menu.ts) — Fecha o menu móvel com Escape, com um toque fora do cabeçalho, ao voltar pelo histórico e ao alargar a tela.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, os links, a ordem das seções, o deslizamento da seleção e o comportamento do menu.
+
+**[ui/header/motion/](../../services/frontend/src/ui/header/motion/)**
+
+- [index.ts](../../services/frontend/src/ui/header/motion/index.ts) — Expõe os comportamentos do cabeçalho executados no navegador.
+- [marks.ts](../../services/frontend/src/ui/header/motion/marks.ts) — Desliza a marca de seleção até a aba de destino assim que a navegação começa, nos dois eixos, e a devolve se o pedido for cancelado.
+- [menu.ts](../../services/frontend/src/ui/header/motion/menu.ts) — Fecha o menu móvel com Escape, com um toque fora do cabeçalho, ao voltar pelo histórico e ao alargar a tela.
+
+**[ui/header/order/](../../services/frontend/src/ui/header/order/)**
+
+- [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação.
+- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções, os atalhos pessoais, os atalhos compactos, a ordem usada na chegada das páginas e o rótulo de retorno das páginas de erro.
+
+**[ui/header/view/](../../services/frontend/src/ui/header/view/)**
+
+- [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe o cabeçalho e os links de navegação.
+- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe as duas faixas, o botão **Menu** das telas estreitas e a busca interativa ou o atalho de entrada conforme a sessão.
+- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza as seções e os atalhos pessoais como abas com nome acessível, dica nos atalhos compactos e estado atual.
 
 **[ui/interaction/](../../services/frontend/src/ui/interaction/)**
 
@@ -1135,6 +1148,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [card.tsx](../../services/frontend/src/ui/notifications/card.tsx) — Mostra o tom do aviso, controla o fechamento automático e devolve o foco ao controle anterior no fechamento manual.
 - [notice.ts](../../services/frontend/src/ui/notifications/notice.ts) — Acompanha a mensagem até o fim da saída e descarta avisos ao restaurar uma página do histórico.
 - [stack.ts](../../services/frontend/src/ui/notifications/stack.ts) — Mantém os avisos na camada do diálogo ativo e os recoloca na página quando o diálogo sai.
+
+**[ui/page/](../../services/frontend/src/ui/page/)**
+
+- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a abertura compartilhada das páginas.
+- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a abertura com sinal de área, rótulo, título, descrição, ações e arte em janela, que permanece visível no celular quando é capa.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 

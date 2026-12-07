@@ -1,45 +1,6 @@
 import { type ReactNode, useEffect, useRef } from "react";
-import { Illustration } from "./art";
 
 type Content = { children?: ReactNode };
-type Heading = Content & {
-  title: string;
-  description?: ReactNode;
-  eyebrow?: ReactNode;
-  image?: string;
-  area?: string;
-  cover?: boolean;
-};
-
-export function PageHeader({
-  title,
-  description,
-  eyebrow,
-  image,
-  area,
-  cover,
-  children,
-}: Heading) {
-  return (
-    <header
-      className="masthead"
-      data-area={area}
-      data-illustrated={image ? true : undefined}
-      data-cover={(image && cover) || undefined}
-    >
-      <div className="masthead-copy">
-        {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}
-        <h1>{title}</h1>
-        {description && <p>{description}</p>}
-        {children}
-      </div>
-      {image && (
-        <Illustration key={image} src={image} as="div" className="masthead-art" />
-      )}
-    </header>
-  );
-}
-
 export function Panel({ children, title }: Content & { title?: string }) {
   return (
     <section className="panel">
