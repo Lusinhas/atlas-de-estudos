@@ -157,7 +157,7 @@ O calendário de revisões e o caderno de erros usam o histórico local. Os moti
 Verificação direcionada. Cubra a separação dos proprietários, a reabertura de notas e a remoção confirmada.
 
 - [Teste de separação por proprietário local](../../services/frontend/tests/notebook/local/ownership.test.ts)
-- [Coleções no navegador](../../tests/suites/features/notebook/collections.spec.ts)
+- [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
 
 ## Leitura sem rede
@@ -173,7 +173,7 @@ A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prep
 
 Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Abra também os exemplos de um conjunto salvo e confira a janela e a resolução. Os testes menores cobrem política de origem e pacotes anteriores.
 
-- [Jornada offline](../../tests/suites/features/notebook/offline.spec.ts)
+- [Jornada offline](../../tests/suites/features/notebook/offline/reader.spec.ts)
 - [Política do Service Worker](../../services/frontend/tests/notebook/offline/policy.test.ts)
 - [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
 
@@ -197,7 +197,7 @@ Verificação direcionada. Use casos sintéticos para derivação, associação 
 - [Identidade e cifra](../../services/frontend/tests/notebook/vault/identity.test.ts)
 - [Transporte do cofre](../../services/frontend/tests/notebook/vault/transport.test.ts)
 - [Cursor e versões](../../services/backend/tests/editorial/sync.rs)
-- [Confirmação no navegador](../../tests/suites/features/notebook/collections.spec.ts)
+- [Confirmação no navegador](../../tests/suites/features/notebook/vault/confirm.spec.ts)
 
 ## Área editorial, transferência e mídia
 

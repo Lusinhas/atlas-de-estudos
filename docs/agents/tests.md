@@ -64,10 +64,14 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
           - [sincronizar.png](../../tests/suites/features/navigation/snapshots/computador/sincronizar.png) — Registra o atalho de sincronização no computador.
     - **notebook/**
 
-      - [collections.spec.ts](../../tests/suites/features/notebook/collections.spec.ts) — Exercita a persistência, a busca e a remoção de anotações, além da confirmação antes de excluir um cofre.
-      - [compose.spec.ts](../../tests/suites/features/notebook/compose.spec.ts) — Escreve e cancela uma anotação livre no caderno e confere o foco e o painel recolhido.
-      - [offline.spec.ts](../../tests/suites/features/notebook/offline.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão, o espaço do aviso no leitor e a janela e a resolução dos exemplos de um conjunto salvo.
-      - [sync.spec.ts](../../tests/suites/features/notebook/sync.spec.ts) — Sincroniza a edição local de uma anotação ausente no backup restaurado do cofre e confere que a frase só fica na página enquanto visível.
+      - **offline/**
+        - [reader.spec.ts](../../tests/suites/features/notebook/offline/reader.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão, o espaço do aviso no leitor e a janela e a resolução dos exemplos de um conjunto salvo.
+      - **records/**
+        - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Exercita a persistência, a busca e a remoção confirmada de anotações.
+        - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre no caderno e confere o foco e o painel recolhido.
+      - **vault/**
+        - [confirm.spec.ts](../../tests/suites/features/notebook/vault/confirm.spec.ts) — Exige confirmação antes de excluir o cofre e conclui uma exclusão interrompida.
+        - [sync.spec.ts](../../tests/suites/features/notebook/vault/sync.spec.ts) — Sincroniza a edição local de uma anotação ausente no backup restaurado do cofre e confere que a frase só fica na página enquanto visível.
     - **practice/**
 
       - **catalog/**
