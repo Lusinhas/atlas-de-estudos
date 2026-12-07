@@ -905,6 +905,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [content.json](../../services/frontend/src/features/writing/activity/content.json) — Armazena o texto, as orientações e as referências da atividade de convocação comunitária.
 - [index.ts](../../services/frontend/src/features/writing/activity/index.ts) — Expõe o endereço, o título e a página da atividade guiada de redação.
 - [page.tsx](../../services/frontend/src/features/writing/activity/page.tsx) — Apresenta o material da atividade de escrita e conecta seu rascunho ao caderno.
+- [search.ts](../../services/frontend/src/features/writing/activity/search.ts) — Reconhece quando a busca de propostas corresponde à atividade da oficina.
 
 **[features/writing/draft/](../../services/frontend/src/features/writing/draft/)**
 
@@ -935,7 +936,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/reader/](../../services/frontend/src/features/writing/reader/)**
 
-- [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada folha da proposta e destaca o tema da redação.
+- [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada folha da proposta, o texto de apoio com crédito e o tema da redação.
 - [essay.tsx](../../services/frontend/src/features/writing/reader/essay.tsx) — Apresenta a proposta, seus textos de apoio, as orientações e o link para a fonte original.
 - [index.ts](../../services/frontend/src/features/writing/reader/index.ts) — Expõe o leitor de proposta, suas folhas e os contratos dos materiais de escrita.
 - [material.ts](../../services/frontend/src/features/writing/reader/material.ts) — Define os contratos de propostas, modelos comentados, repertórios e contagens da oficina.

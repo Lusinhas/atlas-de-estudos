@@ -9,8 +9,8 @@ import {
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import type { Block } from "~/ui/practice/layout";
-import { Reading, SourceCaption } from "~/ui/practice/layout/blocks";
-import { Sheet, Subject } from "./blocks";
+import { Reading } from "~/ui/practice/layout/blocks";
+import { Sheet, SourceReading, Subject } from "./blocks";
 import type { Essay } from "./material";
 import { type Part, parts } from "./parts";
 
@@ -80,24 +80,4 @@ function Material({ part, theme }: { part: Part; theme: string }) {
 
 function isTheme(block: Block, theme: string) {
   return !!theme && block.text?.trim() === theme.trim();
-}
-
-function SourceReading({ blocks }: { blocks: Block[] }) {
-  const last = blocks.at(-1);
-  const body = blocks.slice(0, -1);
-
-  if (last?.type !== "source" || !body.every((block) => block.type === "paragraph")) {
-    return <Reading blocks={blocks} />;
-  }
-
-  return (
-    <div className="pr-reading">
-      <figure>
-        <RichText value={body} />
-        <figcaption>
-          <SourceCaption source={last} />
-        </figcaption>
-      </figure>
-    </div>
-  );
 }

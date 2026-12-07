@@ -1,5 +1,9 @@
 import type { Label, Listing } from "~/features/practice/transport";
-import { activityPath, activityTitle } from "~/features/writing/activity";
+import {
+  activityPath,
+  activityTitle,
+  suggestsActivity,
+} from "~/features/writing/activity";
 import { Masthead, WritingFrame } from "~/features/writing/layout";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { AtlasIcon, Illustration } from "~/ui/elements";
@@ -94,19 +98,4 @@ function Results({ url, tab, listing, published }: ResultsProps) {
       <Pages url={url} {...listing} />
     </div>
   );
-}
-
-function suggestsActivity(url: URL) {
-  const term = url.searchParams.get("busca")?.trim() ?? "";
-  const filtered = url.searchParams.get("instituicoes") || url.searchParams.get("anos");
-
-  return (
-    !!term &&
-    !filtered &&
-    normalized(`${activityTitle} Unicamp 2023`).includes(normalized(term))
-  );
-}
-
-function normalized(text: string) {
-  return text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
