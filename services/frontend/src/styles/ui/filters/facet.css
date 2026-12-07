@@ -1,0 +1,62 @@
+.filters-open {
+  --button-surface: transparent;
+  --button-line: var(--line-strong);
+  --button-ink: var(--text-soft);
+  max-width: 20rem;
+  padding-inline: var(--space-3);
+  font-weight: var(--weight-medium);
+  anchor-name: var(--anchor);
+  box-shadow: none;
+}
+
+.filters-caption {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.filters-caption > strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.filters-open > .icon[data-glyph="down"] {
+  flex: none;
+  color: var(--text-faint);
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.filters-facet:has(> .filters-menu:popover-open) > .filters-open > .icon {
+  rotate: 180deg;
+}
+
+.filters-facet {
+  display: inline-flex;
+  min-width: 0;
+}
+
+.filters-facet[data-active] > .filters-open {
+  --button-surface: var(--choice);
+  --button-line: var(--choice-line);
+  --button-ink: var(--choice-ink);
+  border-start-end-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.filters-remove {
+  display: inline-grid;
+  place-items: center;
+  width: var(--control-compact);
+  margin-inline-start: -1px;
+  border: 1px solid var(--choice-line);
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+  background: var(--choice);
+  color: var(--choice-ink);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.filters-remove:hover {
+  background: var(--overlay);
+}
