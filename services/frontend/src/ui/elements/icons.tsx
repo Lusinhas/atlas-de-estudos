@@ -1,12 +1,10 @@
 import { glyphs } from "~/ui/glyphs";
 import { PixelIcon } from "./symbols";
 
-type IconProps = { name: string; size?: number; compact?: string };
+type IconProps = { name: string; size?: number };
 
-export function Icon({ name, size = 16, compact }: IconProps) {
-  return (
-    <PixelIcon path={glyph(name)} size={size} compact={compact && glyph(compact)} />
-  );
+export function Icon({ name, size = 16 }: IconProps) {
+  return <PixelIcon path={glyph(name)} size={size} />;
 }
 
 export function AtlasIcon(props: IconProps) {

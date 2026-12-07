@@ -20,7 +20,7 @@ export function Search({ action, term, label, placeholder, submit }: SearchProps
   const id = useId();
 
   return (
-    <search className="editor-search">
+    <search>
       <form method="get" action={action} className="search-bar">
         <label htmlFor={id}>{label}</label>
         <span className="search-command">

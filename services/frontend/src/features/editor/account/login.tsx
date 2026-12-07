@@ -6,7 +6,7 @@ import { PageHeader } from "~/ui/elements";
 
 export function Login() {
   return (
-    <div className="wrap page editor-login">
+    <div className="wrap page">
       <Trail steps={[{ label: "Área editorial" }]} />
       <PageHeader
         eyebrow="Área restrita"
