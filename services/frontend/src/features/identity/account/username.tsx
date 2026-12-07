@@ -1,65 +1,66 @@
-import { AtSign, ChevronDown } from "lucide-react";
 import { useState } from "react";
-import { Action } from "~/features/identity/controls";
+import { Action, Field } from "~/features/identity/controls";
 import { updateUsername } from "~/features/identity/session";
+import { Icon, PanelSummary } from "~/ui/elements";
 
-export function Username({
-  initial,
-  onChange,
-}: {
+interface UsernameProps {
   initial?: string | null;
   onChange: (username: string | null) => void;
-}) {
+}
+
+const rule =
+  "Use de 3 a 32 letras de A a Z, números, pontos, hífens ou sublinhados. Para " +
+  "remover o nome, deixe o campo vazio e salve.";
+
+export function Username({ initial, onChange }: UsernameProps) {
   const [value, edit] = useState(initial ?? "");
   const [busy, setBusy] = useState(false);
 
+  async function save(data: FormData, signal: AbortSignal) {
+    const name = String(data.get("username") ?? "").trim();
+    const { username } = await updateUsername(name || null, signal);
+    onChange(username);
+    edit(username ?? "");
+
+    return username ? "Nome de usuário salvo." : "Nome de usuário removido.";
+  }
+
   return (
-    <details className="panel account-panel account-disclosure disclosure">
-      <summary>
-        <span className="account-glyph">
-          <AtSign aria-hidden="true" size={21} />
+    <details className="disclosure account-card">
+      <PanelSummary>
+        <span className="identity-glyph">
+          <Icon name="at" size={18} />
         </span>
         <span className="account-summary">
-          Nome de usuário
+          <strong>Nome de usuário</strong>
           <small>Opcional. Você continua entrando com seu e-mail.</small>
         </span>
-        <span className="account-summary-action">
-          {initial ? "Editar" : "Adicionar"}{" "}
-          <ChevronDown aria-hidden="true" size={16} />
+        <span className="account-toggle">
+          {initial ? "Editar" : "Adicionar"}
+          <Icon name="down" size={16} />
         </span>
-      </summary>
+      </PanelSummary>
       <div className="disclosure-content">
         <Action
+          className="identity-form account-form"
           label="Salvar nome de usuário"
           onBusy={setBusy}
-          perform={async (data, signal) => {
-            const name = String(data.get("username") ?? "").trim();
-            const { username } = await updateUsername(name || null, signal);
-            onChange(username);
-            edit(username ?? "");
-            return username ? "Nome de usuário salvo." : "Nome de usuário removido.";
-          }}
+          perform={save}
         >
-          <label>
-            Nome de usuário
-            <input
-              name="username"
-              autoComplete="off"
-              autoCapitalize="none"
-              spellCheck={false}
-              disabled={busy}
-              minLength={3}
-              maxLength={32}
-              pattern={"[A-Za-z0-9._\\-]{3,32}"}
-              aria-describedby="perfil-nome-ajuda"
-              value={value}
-              onChange={(event) => edit(event.target.value)}
-            />
-          </label>
-          <p id="perfil-nome-ajuda">
-            Use de 3 a 32 letras de A a Z, números, pontos, hífens ou sublinhados. Para
-            remover o nome, deixe o campo vazio e salve.
-          </p>
+          <Field
+            label="Nome de usuário"
+            name="username"
+            autoComplete="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            disabled={busy}
+            minLength={3}
+            maxLength={32}
+            pattern={"[A-Za-z0-9._\\-]{3,32}"}
+            hint={rule}
+            value={value}
+            onChange={(event) => edit(event.target.value)}
+          />
         </Action>
       </div>
     </details>

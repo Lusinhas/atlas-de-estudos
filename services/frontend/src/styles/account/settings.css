@@ -1,135 +1,69 @@
-.account-settings.wrap {
-  max-width: 60rem;
-  margin-block: 0 1rem;
+.account-layout {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
+  align-items: start;
+  gap: var(--space-8);
 }
-.account-settings :is(h1, h2, h3, p) {
-  margin: 0;
-}
-.account-settings p,
-.account-summary small {
-  color: #435576;
-}
-.account-settings > .crumb {
-  margin-block-end: 0;
-}
-.account-settings .hero {
-  margin-block-end: 0.65rem;
-}
-.account-settings .hero-copy {
-  padding: clamp(18px, 3vw, 30px);
-}
-.account-settings .hero h1 {
-  font-size: clamp(2.1rem, 5vw, 3.35rem);
-}
-.account-settings .hero p {
-  margin-block-start: 0.55rem;
-}
-.account-panel {
+
+.account-main {
+  display: grid;
+  grid-area: 1 / 1;
+  gap: var(--space-10);
   min-width: 0;
-  padding: clamp(1rem, 3.3vw, 1.55rem);
-  border: 1px solid #b4c5df;
-  border-radius: 1rem;
 }
-.account-profile,
-.account-section,
-.account-disclosure > summary {
-  display: flex;
+
+.account-section > .section-head {
   align-items: center;
-  gap: 0.9rem;
 }
-.account-glyph {
-  display: inline-grid;
-  flex: none;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  background: #eaf0ff;
-  color: #233f9a;
+
+.account-section > .notice {
+  margin-bottom: var(--space-4);
 }
-.account-profile strong {
-  overflow-wrap: anywhere;
-}
-.account-profile > a,
-.account-summary-action,
-.account-section .account-status {
-  margin-inline-start: auto;
-}
-.account-profile > a,
-.account-summary-action {
-  font-size: 0.87rem;
-  color: #203d99;
-  font-weight: 700;
-}
-.account-summary {
+
+.account-heading {
   display: grid;
-  gap: 0.25rem;
-  font-weight: 700;
+  gap: var(--space-2);
+  min-width: 0;
 }
-.account-summary small {
-  font-size: 0.875rem;
-  font-weight: 400;
+
+.account-heading > h2:focus {
+  outline: none;
 }
-.account-summary-action {
-  display: inline-flex;
+
+.account-heading > p {
+  color: var(--text-soft);
+  font-size: var(--text-ui);
+}
+
+.account-led {
+  width: 6px;
+  height: 6px;
+  background: currentColor;
+}
+
+.account-error {
   align-items: center;
-  gap: 0.4rem;
-  white-space: nowrap;
+  justify-content: space-between;
+  flex-wrap: wrap;
 }
-.account-disclosure > summary {
-  border-radius: 10px;
-  cursor: pointer;
-  list-style: none;
-}
-.account-disclosure > summary:is(:hover, :focus-visible) .account-summary-action {
-  color: #162e81;
-}
-.account-disclosure > summary:focus-visible {
-  outline: 2px solid #4265a9;
-  outline-offset: 3px;
-}
-.account-disclosure summary::-webkit-details-marker {
-  display: none;
-}
-.account-disclosure[open] summary svg.lucide-chevron-down {
-  transform: rotate(180deg);
-}
-.account-dialog-step > .editor-form,
-.account-disclosure :where(.disclosure-content) > .editor-form,
-.account-logout > .editor-form {
-  border: 0;
-  padding: 0;
-  box-shadow: none;
-  background: transparent;
-}
-.account-disclosure :where(.disclosure-content) > .editor-form {
-  margin-block-start: 1.2rem;
-  border-top: 1px solid #dbe3ee;
-  border-radius: 0;
-  padding: 1.2rem 0.4rem 0.55rem;
-}
-.account-logout .button {
-  min-height: 44px;
-  padding-inline: 0.9rem;
-  font-size: 0.875rem;
-}
-@media (max-width: 480px) {
-  .account-profile {
-    flex-wrap: wrap;
+
+@media (max-width: 960px) {
+  .account-layout {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .account-disclosure > summary {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: start;
+
+  .account-main {
+    grid-area: auto;
   }
-  .account-summary-action {
-    grid-column: 2;
-    justify-self: start;
+}
+
+@media (max-width: 720px) {
+  .account-settings {
+    --control-height: 2.75rem;
+    --control-compact: 2.75rem;
   }
-  .account-profile > a,
-  .account-summary-action {
-    margin-inline-start: 0;
+
+  .account-main {
+    gap: var(--space-8);
   }
 }

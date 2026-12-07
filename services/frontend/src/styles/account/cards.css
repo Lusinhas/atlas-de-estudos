@@ -1,0 +1,105 @@
+.account-cards {
+  overflow: clip;
+}
+
+.account-card {
+  --disclosure-duration: var(--duration-slow);
+  --disclosure-easing: var(--ease-out);
+}
+
+.account-card > summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  list-style: none;
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    box-shadow var(--duration-quick) var(--ease-out);
+}
+
+.account-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+.account-card > summary:hover,
+.account-card[open] > summary {
+  background: var(--raised);
+}
+
+.account-card[open] > summary {
+  box-shadow: inset 0 -1px 0 var(--line);
+}
+
+.account-card > summary:is(:active, [data-pressed]) {
+  background: var(--overlay);
+  transition-duration: 0s;
+}
+
+.account-card > summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.account-summary {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.account-summary strong {
+  font-weight: var(--weight-strong);
+}
+
+.account-summary small {
+  color: var(--text-faint);
+  font-size: var(--text-small);
+  line-height: 1.4;
+}
+
+.account-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--link);
+  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color var(--duration-quick) var(--ease-out);
+}
+
+.account-card > summary:hover .account-toggle {
+  color: var(--link-hover);
+}
+
+.account-card[open] .account-toggle > svg {
+  transform: rotate(180deg);
+}
+
+.account-form {
+  padding: var(--space-5);
+}
+
+.account-form > * {
+  max-width: 34rem;
+}
+
+.account-form > .button {
+  justify-self: start;
+}
+
+@media (max-width: 480px) {
+  .account-card > summary {
+    grid-template-columns: auto minmax(0, 1fr);
+    padding-inline: var(--space-4);
+  }
+
+  .account-toggle {
+    grid-column: 2;
+  }
+
+  .account-form {
+    padding-inline: var(--space-4);
+  }
+}

@@ -1,68 +1,53 @@
-import { LogOut, UserRound } from "lucide-react";
 import { useState } from "react";
-import { navigate } from "~/features/identity/access";
-import { Action } from "~/features/identity/controls";
 import { AccountFactors } from "~/features/identity/factors";
-import { read, roles, type StudentSession, submit } from "~/features/identity/session";
+import { read, type StudentSession } from "~/features/identity/session";
+import { Crumb } from "~/ui/common";
 import { PageHeader } from "~/ui/elements";
 
 import { Password } from "./password";
+import { Address, Profile } from "./profile";
 import { Username } from "./username";
 
 export function Account({ initial }: { initial: StudentSession }) {
   const [state, update] = useState(initial);
 
+  function refresh() {
+    void read<StudentSession>("session")
+      .then(update)
+      .catch(() => location.reload());
+  }
+
   return (
     <div className="wrap page account-settings">
-      <nav className="crumb" aria-label="Caminho da página">
-        <a href="/">Início</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">Minha conta</span>
-      </nav>
+      <Crumb label="Minha conta" />
       <PageHeader
+        eyebrow="Conta de estudante"
         title="Minha conta"
         description="Gerencie seu acesso e os métodos de segurança da sua conta."
+        image="/art/sections/home-write.png"
       />
-      <section className="panel account-panel account-profile" aria-label="Perfil">
-        <span className="account-glyph">
-          <UserRound aria-hidden="true" size={21} />
-        </span>
-        <div>
-          <strong>{state.username || state.email}</strong>
-          {state.username && <p>{state.email}</p>}
-          {state.role && <p>{roles[state.role]}</p>}
+      <div className="account-layout">
+        <Profile state={state} />
+        <div className="account-main">
+          <section className="account-section" aria-labelledby="account-access">
+            <header className="section-head">
+              <h2 id="account-access">Acesso</h2>
+              {state.email && (
+                <p>
+                  Entrada com <Address value={state.email} />
+                </p>
+              )}
+            </header>
+            <div className="list account-cards">
+              <Username
+                initial={state.username}
+                onChange={(username) => update((account) => ({ ...account, username }))}
+              />
+              <Password />
+            </div>
+          </section>
+          <AccountFactors methods={state.methods} onChange={refresh} />
         </div>
-        {state.role && state.role !== "student" && (
-          <a href="/admin">Painel editorial</a>
-        )}
-      </section>
-      <Username
-        initial={state.username}
-        onChange={(username) => update((account) => ({ ...account, username }))}
-      />
-      <Password />
-      <AccountFactors
-        methods={state.methods}
-        onChange={() => {
-          void read<StudentSession>("session")
-            .then(update)
-            .catch(() => location.reload());
-        }}
-      />
-      <div className="account-logout">
-        <Action
-          variant="secondary"
-          label={
-            <>
-              <LogOut aria-hidden="true" size={17} />
-              Sair da conta
-            </>
-          }
-          perform={async () => {
-            await submit("logout");
-            navigate(state.accessRequired ? "/?conta=entrar" : "/entrar");
-          }}
-        />
       </div>
     </div>
   );

@@ -34,7 +34,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [account/](../../services/frontend/src/styles/account/)
 
 - [index.ts](../../services/frontend/src/styles/account/index.ts) — Reúne as folhas da página Minha conta.
-- [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza o cabeçalho, os dados da conta e a alteração de senha.
+- [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza a página em duas colunas, os cabeçalhos das seções e o tamanho dos controles em telas de toque.
+- [profile.css](../../services/frontend/src/styles/account/profile.css) — Apresenta o avatar pixelado, a identificação, o cargo e as ações da coluna de perfil em cada largura.
+- [cards.css](../../services/frontend/src/styles/account/cards.css) — Agrupa os cartões expansíveis de nome de usuário e senha com resumo, estados de pressão e transição de abertura.
 - [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta os métodos de verificação, as passkeys cadastradas e o carregamento do inventário.
 
 ## [enrollment/](../../services/frontend/src/styles/enrollment/)

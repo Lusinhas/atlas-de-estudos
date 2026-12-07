@@ -255,9 +255,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/account/](../../services/frontend/src/features/identity/account/)**
 
 - [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe a tela da conta autenticada.
-- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Apresenta o e-mail e o cargo, encerra a sessão e reúne os controles de senha e fatores.
-- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Permite definir, editar ou remover o identificador opcional da conta autenticada.
-- [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Envia a alteração de senha e volta ao login após a revogação das sessões.
+- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Organiza Minha conta em abertura, seção de acesso, verificação em duas etapas e coluna de perfil.
+- [profile.tsx](../../services/frontend/src/features/identity/account/profile.tsx) — Mostra o avatar, o nome ou e-mail com quebra antes da arroba e o cargo, e reúne o painel editorial e a saída da conta.
+- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Expande o cartão do nome de usuário para definir, editar ou remover o identificador opcional da conta.
+- [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Expande o cartão de senha, envia a alteração e volta ao login após a revogação das sessões.
 
 **[features/identity/password/](../../services/frontend/src/features/identity/password/)**
 
