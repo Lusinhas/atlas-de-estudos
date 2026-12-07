@@ -85,7 +85,8 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
       .getAnimations()
       .some(
         (item) =>
-          item instanceof CSSTransition && item.transitionProperty === "background-color",
+          item instanceof CSSTransition &&
+          item.transitionProperty === "background-color",
       );
   });
   expect(highlighted).toBe(true);
