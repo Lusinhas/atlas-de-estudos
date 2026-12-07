@@ -1,7 +1,7 @@
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
 import { Icon } from "~/ui/elements";
-import { caption, Frame, formatCount, Head } from "~/ui/practice";
+import { bookletName, examTitle, Frame, formatCount, Head } from "~/ui/practice";
 import type { Exam } from "./exam";
 import { Questions } from "./questions";
 import { Summary } from "./rail";
@@ -13,7 +13,7 @@ interface BookProps {
 }
 
 export function Book({ url, exam, questions }: BookProps) {
-  const title = caption(exam.booklet) || exam.title;
+  const title = examTitle(exam);
   const first = questions.items[0];
   const total = questions.total;
 
@@ -22,8 +22,7 @@ export function Book({ url, exam, questions }: BookProps) {
       <Head
         title={title}
         meta={[
-          exam.institution.shortName,
-          exam.year,
+          bookletName(exam),
           exam.phase,
           `${formatCount(total)} ${total === 1 ? "questão" : "questões"}`,
         ]}

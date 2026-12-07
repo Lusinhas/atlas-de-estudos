@@ -25,7 +25,7 @@ export function Select({ label, name, options, initial, empty }: SelectProps) {
     <label className="strip-field pr-field">
       <span>{label}</span>
       <select name={name} defaultValue={initial ?? ""}>
-        <option value="">{empty ?? "Todas as opções"}</option>
+        <option value="">{empty ?? "Todas"}</option>
         {!known && <option value={initial}>{initial}</option>}
         {options.map((option) => (
           <option value={option.value} key={option.value}>

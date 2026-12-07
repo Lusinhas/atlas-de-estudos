@@ -35,38 +35,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-.pr-cover {
-  display: grid;
-  place-items: center;
-  align-content: center;
-  width: 2.5rem;
-  height: 3rem;
-  border: 1px solid var(--line-strong);
-  border-top: 3px solid var(--area);
-  border-radius: var(--radius-s);
-  background: var(--area-surface);
-  line-height: 1.1;
-}
-
-.pr-row-mark:has(> .pr-cover) {
-  width: auto;
-  height: auto;
-  border: 0;
-  background: none;
-}
-
-.pr-cover > b {
-  color: var(--text);
-  font: var(--weight-strong) var(--size-micro) / 1.1 var(--font-ui);
-  letter-spacing: 0.02em;
-}
-
-.pr-cover > small {
-  color: var(--text-faint);
-  font: var(--weight-medium) 0.6875rem / 1.2 var(--font-ui);
-  font-variant-numeric: tabular-nums;
-}
-
 .pr-row:hover .pr-row-mark {
   border-color: var(--area-line);
   color: var(--text);

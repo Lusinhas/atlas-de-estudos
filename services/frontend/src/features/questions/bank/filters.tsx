@@ -10,13 +10,12 @@ interface Props {
 
 export function Filters({ url, facets }: Props) {
   const get = (name: string) => url.searchParams.get(name);
-  const selects = fields.map(([label, name, key], index) => (
+  const selects = fields.map(([label, name, key]) => (
     <Select
       key={key}
       label={label}
       name={name}
       initial={get(name)}
-      empty={index < 2 ? "Todas" : undefined}
       options={facetOptions(key, facets[key])}
     />
   ));
@@ -36,13 +35,14 @@ export function Filters({ url, facets }: Props) {
           <Select
             label="Resolução"
             name="comResolucao"
-            empty="Todas as questões"
+            empty="Todas"
             initial={get("comResolucao")}
             options={solved}
           />
           <Select
             label="Ordenação"
             name="ordem"
+            empty="Padrão"
             initial={get("ordem")}
             options={orders}
           />

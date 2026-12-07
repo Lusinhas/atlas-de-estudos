@@ -53,6 +53,10 @@
   margin-bottom: var(--space-5);
 }
 
+.pr-banner .masthead::after {
+  content: none;
+}
+
 @media (max-width: 720px) {
   .pr-panel > .section-head,
   .pr-foot {

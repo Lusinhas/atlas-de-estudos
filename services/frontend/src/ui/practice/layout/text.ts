@@ -37,6 +37,16 @@ export function examLink(exam: Exam) {
   );
 }
 
+export function examTitle(exam: Exam) {
+  const { shortName, name } = exam.institution;
+
+  return `${shortName || name || ""} ${exam.year}`.trim();
+}
+
+export function bookletName(exam: Exam) {
+  return caption(exam.booklet) || exam.title;
+}
+
 export function webAddress(href?: string) {
   return href && /^https?:\/\//i.test(href) ? href : undefined;
 }

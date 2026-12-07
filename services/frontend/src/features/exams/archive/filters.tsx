@@ -19,12 +19,7 @@ export function Filters({ url, boards }: { url: URL; boards: Institution[] }) {
       submit="Buscar provas"
       clear={clearState(url.searchParams, ["busca", "anos", "instituicoes"])}
       fields={
-        <Field
-          label="Ano"
-          name="anos"
-          placeholder="Todos os anos"
-          initial={get("anos")}
-        />
+        <Field label="Ano" name="anos" placeholder="Todos" initial={get("anos")} />
       }
       more={<Institutions url={url} items={boards} />}
       moreTitle="Instituições"

@@ -16,6 +16,7 @@ export interface BarProps {
 
 export function FilterBar(props: BarProps) {
   const { id, action, placeholder, query, submit, clear } = props;
+  const [verb, ...rest] = submit.split(" ");
   const sheet = props.fields || props.more;
 
   return (
@@ -33,7 +34,10 @@ export function FilterBar(props: BarProps) {
       {sheet && <Opener target={`${id}-filtros`} label="Filtros" />}
       <button type="submit" className="button primary pr-filter-submit">
         <Icon name="search" size={16} />
-        {submit}
+        <span>
+          {verb}
+          {rest.length > 0 && <span className="pr-filter-noun"> {rest.join(" ")}</span>}
+        </span>
       </button>
       <a className="button quiet pr-filter-clear" href={action} data-clear={clear}>
         <Icon name="close" size={16} />

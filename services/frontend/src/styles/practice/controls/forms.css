@@ -21,6 +21,11 @@
   min-height: var(--control-height);
 }
 
+.pr-filter .strip-field > input,
+.pr-filter .strip-field > select {
+  text-overflow: ellipsis;
+}
+
 .pr-filter .strip-field > select {
   background-color: var(--surface);
   box-shadow: inset 0 1px 2px var(--well-shadow);
@@ -106,5 +111,16 @@
 
   .pr-filter .pr-more-open {
     display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .pr-filter-noun {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }

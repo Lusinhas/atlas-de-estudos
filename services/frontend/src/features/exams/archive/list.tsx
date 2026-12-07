@@ -4,9 +4,10 @@ import type { Institution, Listing } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
 import {
   appliedFilters,
+  bookletName,
   Chips,
-  caption,
   examLink,
+  examTitle,
   Frame,
   formatCount,
   Head,
@@ -29,14 +30,13 @@ export function Exams({ url, listing, boards }: Props) {
       <Head
         title="Arquivo de provas"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
-        meta={[count && `${formatCount(count)} ${count === 1 ? "banca" : "bancas"}`]}
+        meta={[count && `Bancas: ${formatCount(count)}`]}
         actions={
-          <a className="button" href="/simulados">
+          <a className="button primary" href="/simulados">
             <Icon name="clock" size={16} />
             Montar simulado
           </a>
         }
-        art="exams.webp"
       />
       <Filters url={url} boards={boards.items} />
       <Results url={url} listing={listing} boards={boards.items} />
@@ -70,14 +70,9 @@ function Results({ url, listing, boards }: ResultsProps) {
           <Row
             key={exam.id}
             href={examLink(exam)}
-            marker={<Cover exam={exam} />}
-            title={caption(exam.booklet) || exam.title}
+            title={examTitle(exam)}
             action="Abrir caderno"
-            facts={[
-              exam.institution.name ?? exam.institution.shortName,
-              exam.phase,
-              size(exam),
-            ]}
+            facts={[bookletName(exam), exam.phase, size(exam)]}
           />
         ))}
       </ul>
@@ -89,15 +84,6 @@ function Results({ url, listing, boards }: ResultsProps) {
       )}
       <Pages url={url} {...listing} />
     </section>
-  );
-}
-
-function Cover({ exam }: { exam: Exam }) {
-  return (
-    <span className="pr-cover">
-      <b>{exam.institution.shortName}</b>
-      <small>{exam.year}</small>
-    </span>
   );
 }
 

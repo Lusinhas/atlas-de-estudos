@@ -29,12 +29,11 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
         description="Resolva questões de vestibular e acompanhe seu raciocínio."
         meta={summary(facets)}
         actions={
-          <a className="button" href="/simulados">
+          <a className="button primary" href="/simulados">
             <Icon name="clock" size={16} />
             Montar simulado
           </a>
         }
-        art="questions.webp"
       />
       <Filters url={filters} facets={facets} />
       <div className="pr-panel" data-catalog-results tabIndex={-1}>
@@ -55,12 +54,9 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
 function summary(facets: NonNullable<Listing<Question>["facets"]>) {
   const boards = facets.institutions?.length ?? 0;
   const years = (facets.years ?? []).map((item) => Number(item.year)).sort();
-  const span = years.length > 1 ? `${years[0]} a ${years.at(-1)}` : years[0];
+  const span = years.length > 1 ? `${years[0]}–${years.at(-1)}` : years[0];
 
-  return [
-    boards && `${formatCount(boards)} ${boards === 1 ? "banca" : "bancas"}`,
-    span && `Provas de ${span}`,
-  ];
+  return [boards && `Bancas: ${formatCount(boards)}`, span && `Anos: ${span}`];
 }
 
 function heading(total: number) {
