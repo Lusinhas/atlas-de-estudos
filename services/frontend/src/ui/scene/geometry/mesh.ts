@@ -46,6 +46,22 @@ export class Mesh {
   }
 }
 
+export function spot(
+  origin: Point,
+  yaw: number,
+  lean: number,
+  [x, y, z]: Point,
+): Point {
+  const lifted = Math.cos(lean) * y - Math.sin(lean) * z;
+  const deep = Math.sin(lean) * y + Math.cos(lean) * z;
+
+  return [
+    origin[0] + Math.cos(yaw) * x + Math.sin(yaw) * deep,
+    origin[1] + lifted,
+    origin[2] - Math.sin(yaw) * x + Math.cos(yaw) * deep,
+  ];
+}
+
 function affine(at: Point, turn: Point, size: Point): Affine {
   const [cx, cy, cz] = turn.map(Math.cos);
   const [sx, sy, sz] = turn.map(Math.sin);

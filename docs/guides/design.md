@@ -78,7 +78,7 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 | `<dialog>` | Confirmações. A abertura e o fechamento já são animados. |
 | `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte ou objeto 3D opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
 | `Crumb` em `~/ui/common` e `.crumb` | Caminho da página, sempre antes da abertura. |
-| `Scene` em `~/ui/scene` | Objeto 3D pixelado das faixas de abertura e do Início. Escolha `model` entre `book`, `clipboard`, `pencil`, `stopwatch`, `target`, `notebook`, `padlock`, `magnifier`, `globe` e `gear` e informe `size` em px. A cor vem de `--area`. Nas listagens sem hidratação, chame `playScenes(root)`. |
+| `Scene` em `~/ui/scene` | Objeto 3D pixelado. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e chão xadrez; `still` desenha um ícone parado; `orbit`, `floor` e `grain` ajustam cópias, chão e tamanho do pixel. Com `label`, a cena vira uma imagem nomeada. A cor vem de `--area`. Nas listagens sem hidratação, chame `playScenes(root)`. |
 | `.section-head`, `.stack`, `.grid`, `.split`, `.sticky` | Estrutura das seções e colunas laterais. |
 | `.empty`, `.rich` | Estados vazios e conteúdo do acervo. |
 
@@ -106,7 +106,7 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 
 O build converte cada obra do catálogo de stickers em arte pixelada de 128 px, ou 96 px nas trilhas, com pontilhado de Bayer e a paleta do Atlas. Exiba a arte em múltiplos inteiros do tamanho original, com `image-rendering: pixelated`. Reserve as ilustrações para a abertura de páginas, estados vazios e o Início. Os créditos do rodapé e das perguntas frequentes devem continuar visíveis.
 
-As cenas 3D seguem a mesma linguagem. O objeto é desenhado em um quarto do tamanho da caixa, com sombreamento em faixas pontilhadas, ampliado com `image-rendering: pixelated` e envolvido pelo brilho `--glow-title` da área. O renderizador só é baixado quando a cena entra na tela e o navegador fica ocioso. A caixa reserva o espaço desde o HTML e continua vazia quando o WebGL não está disponível. O objeto gira enquanto está visível, para fora da tela ou com a aba oculta e mostra um único quadro estático quando a pessoa prefere movimento reduzido.
+As cenas 3D seguem a mesma linguagem. O objeto é desenhado numa fração do tamanho da caixa, com sombreamento em faixas pontilhadas, ampliado com `image-rendering: pixelated` e envolvido pelo brilho `--glow-title` da área. A resolução acompanha a caixa desenhada, inclusive quando ela encolhe no celular. O renderizador só é baixado quando a cena entra na tela e o navegador fica ocioso. A caixa reserva o espaço desde o HTML e continua vazia quando o WebGL não está disponível. O objeto gira enquanto está visível, para fora da tela ou com a aba oculta e mostra um único quadro estático quando a pessoa prefere movimento reduzido ou quando a página está com `data-motion="paused"`. Os ícones parados são desenhados uma vez num único contexto compartilhado, que é liberado em seguida, e por isso podem aparecer às dezenas na mesma página.
 
 ## Responsividade e acessibilidade
 

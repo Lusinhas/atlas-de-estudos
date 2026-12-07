@@ -1,4 +1,12 @@
-export { Clock, type Drawable } from "./clock";
-export { camera } from "./matrix";
+export { compose, type Pose } from "./matrix";
 export { Orbit } from "./orbit";
-export { advance, due, interval, wanted } from "./policy";
+export {
+  advance,
+  type Drawable,
+  due,
+  interval,
+  type Presence,
+  paused,
+  wanted,
+} from "./policy";
+export { camera, type Framing, type Preset, type Rig, rig } from "./rig";

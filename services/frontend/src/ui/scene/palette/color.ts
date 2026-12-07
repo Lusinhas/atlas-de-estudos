@@ -1,25 +1,37 @@
-import { tone } from "./tone";
+import { type Tone, tone } from "./tone";
 
 export type Color = readonly [number, number, number];
 
 type Style = Pick<CSSStyleDeclaration, "getPropertyValue">;
 
-const tokens = ["--area", "--paper", "--text-soft", "--surface", "--select"];
+const tokens: Partial<Record<Tone, string>> = {
+  area: "--area",
+  paper: "--paper",
+  metal: "--text-soft",
+  ink: "--surface",
+  white: "--select",
+  blue: "--blue-400",
+  sky: "--blue-300",
+  navy: "--blue-600",
+  amber: "--warning",
+  leaf: "--success",
+  rose: "--danger",
+  line: "--paper-line",
+  tile: "--control-line",
+  ground: "--line-strong",
+};
+
 const neutral: Color = [0.6, 0.6, 0.6];
 
 export function palette(style: Style) {
-  const [area, paper, metal, ink, white] = tokens.map((name) =>
-    parse(style.getPropertyValue(name)),
-  );
   const colors: Color[] = [];
 
-  colors[tone.area] = area;
-  colors[tone.deep] = mix(area, ink, 0.45);
-  colors[tone.paper] = paper;
-  colors[tone.metal] = metal;
-  colors[tone.ink] = ink;
-  colors[tone.light] = mix(area, white, 0.55);
-  colors[tone.white] = white;
+  for (const [name, token] of Object.entries(tokens)) {
+    colors[tone[name as Tone]] = parse(style.getPropertyValue(token));
+  }
+
+  colors[tone.deep] = mix(colors[tone.area], colors[tone.ink], 0.45);
+  colors[tone.light] = mix(colors[tone.area], colors[tone.white], 0.55);
 
   return Float32Array.from(colors.flat());
 }

@@ -7,6 +7,15 @@ const tokens: Record<string, string> = {
   "--text-soft": "rgb(128, 128, 128)",
   "--surface": "#000",
   "--select": "color(srgb 1 1 1)",
+  "--blue-400": "#6386ff",
+  "--blue-300": "#86a3ff",
+  "--blue-600": "#2a4bcf",
+  "--warning": "#ffc04d",
+  "--success": "#4fd38a",
+  "--danger": "#ff7a7a",
+  "--paper-line": "#c9d0e0",
+  "--control-line": "#5f6e95",
+  "--line-strong": "#323d58",
 };
 
 function near(actual: ArrayLike<number>, expected: number[]) {
@@ -15,6 +24,12 @@ function near(actual: ArrayLike<number>, expected: number[]) {
   for (const [index, value] of expected.entries()) {
     expect(actual[index]).toBeCloseTo(value, 5);
   }
+}
+
+function hex(code: string) {
+  return [0, 2, 4].map(
+    (offset) => Number.parseInt(code.slice(offset, offset + 2), 16) / 255,
+  );
 }
 
 test("lê cores hexadecimais curtas, longas e com transparência", () => {
@@ -45,9 +60,12 @@ test("monta a paleta na ordem dos tons a partir dos tokens da página", () => {
   expect(colors).toHaveLength(Object.keys(tone).length * 3);
   near(slot(tone.area), [1, 0, 0]);
   near(slot(tone.deep), [0.55, 0, 0]);
-  near(slot(tone.paper), [1, 1, 1]);
+  near(slot(tone.light), [1, 0.55, 0.55]);
   near(slot(tone.metal), [128 / 255, 128 / 255, 128 / 255]);
   near(slot(tone.ink), [0, 0, 0]);
-  near(slot(tone.light), [1, 0.55, 0.55]);
-  near(slot(tone.white), [1, 1, 1]);
+  near(slot(tone.blue), hex("6386ff"));
+  near(slot(tone.navy), hex("2a4bcf"));
+  near(slot(tone.amber), hex("ffc04d"));
+  near(slot(tone.tile), hex("5f6e95"));
+  near(slot(tone.ground), hex("323d58"));
 });

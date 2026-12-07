@@ -1,9 +1,10 @@
 .scene {
   display: block;
-  flex: none;
+  flex: 0 1 auto;
   inline-size: var(--scene-size, calc(var(--space-20) * 3));
+  min-inline-size: 0;
   max-inline-size: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: var(--scene-ratio, 1);
   pointer-events: none;
 }
 
@@ -19,4 +20,8 @@
 
 .scene > canvas[data-ready] {
   opacity: 1;
+}
+
+.scene[data-floor] > canvas {
+  filter: none;
 }

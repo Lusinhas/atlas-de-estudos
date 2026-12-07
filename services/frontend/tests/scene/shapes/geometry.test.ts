@@ -4,8 +4,10 @@ import {
   lathe,
   Mesh,
   type Profile,
+  peaks,
   ring,
   sphere,
+  spot,
   stride,
   tube,
 } from "~/ui/scene/geometry";
@@ -125,4 +127,22 @@ test("o posicionamento gira as normais com a peça", () => {
   const unit = normals.every((normal) => Math.abs(Math.hypot(...normal) - 1) < 1e-6);
   expect(diagonal).toBe(true);
   expect(unit).toBe(true);
+});
+
+test("as peças inclinadas e giradas partem da mesma origem da obra", () => {
+  const ahead = spot([1, 2, 3], Math.PI / 2, 0, [1, 0, 0]);
+  const raised = spot([0, 0, 0], 0, -Math.PI / 2, [0, 0, 1]);
+
+  for (const [axis, value] of [1, 2, 2].entries()) {
+    expect(ahead[axis]).toBeCloseTo(value, 9);
+  }
+
+  for (const [axis, value] of [0, 1, 0].entries()) {
+    expect(raised[axis]).toBeCloseTo(value, 9);
+  }
+});
+
+test("os vértices do icosaedro são doze direções unitárias", () => {
+  expect(peaks).toHaveLength(12);
+  expect(peaks.every((peak) => Math.abs(Math.hypot(...peak) - 1) < 1e-9)).toBe(true);
 });

@@ -20,6 +20,8 @@ const corners: Point[] = [
 const faces =
   "0b5 051 017 07a 0ab 159 5b4 ba2 a76 718 394 342 326 368 389 495 24b 62a 867 981";
 
+export const peaks = corners.map((corner) => unit(corner));
+
 export function sphere(mesh: Mesh, detail: number, tone: (center: Point) => number) {
   for (const face of divide(seeds(), detail)) {
     mesh.paint(tone(unit(face[0], face[1], face[2])));

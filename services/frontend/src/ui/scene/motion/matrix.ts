@@ -8,22 +8,6 @@ export type Pose = {
   z: number;
 };
 
-const distance = 6.4;
-const pitch = 0.16;
-const field = 0.55;
-
-export function camera() {
-  const projection = perspective(new Float32Array(16), field, 1, 20);
-  const pose = { tilt: pitch, spin: 0, roll: 0, scale: 1, x: 0, y: 0, z: -distance };
-  const view = compose(new Float32Array(16), pose);
-  const eye = [0, distance * Math.sin(pitch), distance * Math.cos(pitch)];
-
-  return {
-    view: multiply(new Float32Array(16), projection, view),
-    eye: Float32Array.from(eye),
-  };
-}
-
 export function compose(out: Float32Array, pose: Pose) {
   const { tilt, spin, roll, scale } = pose;
   const ct = Math.cos(tilt);
@@ -50,17 +34,14 @@ export function compose(out: Float32Array, pose: Pose) {
   return out;
 }
 
-export function perspective(
-  out: Float32Array,
-  angle: number,
-  near: number,
-  far: number,
-) {
+export function perspective(out: Float32Array, angle: number, aspect: number) {
   const focal = 1 / Math.tan(angle / 2);
+  const near = 0.5;
+  const far = 40;
   const range = 1 / (near - far);
 
   out.fill(0);
-  out[0] = focal;
+  out[0] = focal / aspect;
   out[5] = focal;
   out[10] = (far + near) * range;
   out[11] = -1;

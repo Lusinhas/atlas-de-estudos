@@ -1,24 +1,30 @@
+import type { Settings } from "~/ui/scene/render";
+import { read } from "./settings";
+
 type Stop = () => void;
-type Play = (canvas: HTMLCanvasElement, model: string) => Stop | undefined;
+type Play = (
+  canvas: HTMLCanvasElement,
+  settings: Settings,
+) => Promise<Stop | undefined>;
 
 const claimed = new WeakSet<HTMLCanvasElement>();
 let renderer: Promise<Play | undefined> | undefined;
 
-export function watch(frame: HTMLElement, model: string): Stop {
+export function watch(frame: HTMLElement, settings: Settings): Stop {
   const canvas = frame.querySelector("canvas");
 
-  if (!canvas || claimed.has(canvas) || typeof IntersectionObserver !== "function") {
+  if (!canvas || claimed.has(canvas) || !supported()) {
     return () => {};
   }
 
-  const launch = new Launch(canvas, model);
+  const launch = new Launch(canvas, settings);
 
   return () => launch.cancel();
 }
 
 export function playScenes(root: ParentNode) {
   for (const frame of root.querySelectorAll<HTMLElement>("[data-scene]")) {
-    watch(frame, frame.dataset.scene ?? "");
+    watch(frame, read(frame));
   }
 }
 
@@ -29,7 +35,7 @@ class Launch {
 
   constructor(
     private readonly canvas: HTMLCanvasElement,
-    private readonly model: string,
+    private readonly settings: Settings,
   ) {
     claimed.add(canvas);
     this.observer = new IntersectionObserver((records) => this.enter(records));
@@ -52,11 +58,20 @@ class Launch {
 
   private async start() {
     const play = await load();
+    const stop = await play?.(this.canvas, this.settings).catch(() => undefined);
 
-    if (this.active && play) {
-      this.stop = play(this.canvas, this.model);
+    if (this.active) {
+      this.stop = stop;
+    } else {
+      stop?.();
     }
   }
+}
+
+function supported() {
+  return (
+    typeof IntersectionObserver === "function" && typeof ResizeObserver === "function"
+  );
 }
 
 function idle(task: () => void) {

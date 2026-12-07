@@ -1,22 +1,23 @@
-import { advance, due, type Presence, wanted } from "./policy";
+import { advance, type Drawable, due, paused, wanted } from "~/ui/scene/motion";
 
-export interface Drawable {
-  readonly canvas: HTMLCanvasElement;
-  readonly live: boolean;
-  time: number;
-  draw(time: number): boolean;
-}
-
-type Entry = Presence & { stage: Drawable };
+type Entry = {
+  stage: Drawable;
+  visible: boolean;
+  still: boolean;
+};
 
 export class Clock {
   private entries: Entry[] = [];
+  private readonly root = document.documentElement;
   private readonly motion = matchMedia("(prefers-reduced-motion: reduce)");
   private readonly observer = new IntersectionObserver((records) => this.see(records));
   private request = 0;
   private last = 0;
 
   constructor() {
+    const toggle = new MutationObserver(() => this.refresh());
+
+    toggle.observe(this.root, { attributeFilter: ["data-motion"] });
     this.motion.addEventListener("change", () => this.refresh());
     document.addEventListener("visibilitychange", () => this.wake());
   }
@@ -63,14 +64,14 @@ export class Clock {
   }
 
   private readonly tick = (now: number) => {
-    const reduced = this.motion.matches;
-    const step = !reduced && due(now, this.last);
+    const calm = paused(this.root, this.motion.matches);
+    const step = !calm && due(now, this.last);
     let pending = false;
 
     this.request = 0;
 
     for (let index = 0; index < this.entries.length; index++) {
-      pending = this.render(this.entries[index], reduced, step, now) || pending;
+      pending = this.render(this.entries[index], calm, step, now) || pending;
     }
 
     this.last = step ? now : this.last;
@@ -80,20 +81,20 @@ export class Clock {
     }
   };
 
-  private render(entry: Entry, reduced: boolean, step: boolean, now: number) {
+  private render(entry: Entry, calm: boolean, step: boolean, now: number) {
     const { stage } = entry;
 
-    if (!wanted(entry, reduced, stage.live)) {
+    if (!wanted(entry, calm, stage.live)) {
       return false;
     }
 
-    if (reduced) {
+    if (calm) {
       entry.still = stage.draw(0);
     } else if (step) {
       stage.time = advance(stage.time, now, this.last);
       stage.draw(stage.time);
     }
 
-    return !reduced || !entry.still;
+    return !calm || !entry.still;
   }
 }
