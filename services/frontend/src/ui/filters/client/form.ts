@@ -85,7 +85,7 @@ function fillControl(control: Control, url: URL) {
 export function linkTarget(link: HTMLAnchorElement, typed?: string) {
   const target = new URL(link.href);
 
-  if (typed === undefined || link.hasAttribute("data-clear")) {
+  if (typed === undefined || link.hasAttribute("data-filter-reset")) {
     return target;
   }
 

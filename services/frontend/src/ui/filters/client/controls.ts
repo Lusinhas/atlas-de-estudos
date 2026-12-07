@@ -34,7 +34,8 @@ export class FilterControls {
     this.replace(fresh, status);
     this.reveal();
     restoreFocus(this.form, focus);
-    status.textContent = this.form.querySelector(".filters-total")?.textContent ?? "";
+    status.textContent =
+      this.form.querySelector("[data-filter-total]")?.textContent ?? "";
   }
 
   private replace(fresh: HTMLFormElement, status: HTMLElement) {
