@@ -248,42 +248,43 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/content/](../../services/frontend/src/styles/study/content/)
 
-- [index.ts](../../services/frontend/src/styles/study/content/index.ts) — Carrega a folha de leitura, os materiais expansíveis, os diagramas e os suplementos das aulas.
-- [illustrations.css](../../services/frontend/src/styles/study/content/illustrations.css) — Desenha os diagramas de frações e de divisão polinomial e adapta as ilustrações à impressão e ao celular.
-- [material.css](../../services/frontend/src/styles/study/content/material.css) — Estiliza tabelas de leitura, com cabeçalhos em destaque e largura adaptada ao conteúdo, listas de definições e painéis expansíveis.
-- [paper.css](../../services/frontend/src/styles/study/content/paper.css) — Define a largura e a hierarquia tipográfica da página de leitura e os níveis de tamanho de texto do leitor.
-- [supplements.css](../../services/frontend/src/styles/study/content/supplements.css) — Organiza fichas de fórmulas e conceitos e separa as equações dentro do material complementar.
+- [index.ts](../../services/frontend/src/styles/study/content/index.ts) — Carrega a tipografia de leitura, os materiais da aula, os modelos e as janelas de fórmulas e conceitos.
+- [illustrations.css](../../services/frontend/src/styles/study/content/illustrations.css) — Desenha as barras de frações e o polinômio em molduras, o circuito sobre papel e as versões para impressão.
+- [material.css](../../services/frontend/src/styles/study/content/material.css) — Estiliza lembretes, retomadas e tabelas comparativas que ocupam toda a coluna de leitura.
+- [paper.css](../../services/frontend/src/styles/study/content/paper.css) — Define os três tamanhos de texto, a medida de leitura, o ritmo entre seções, os títulos de capítulo e o parágrafo de abertura.
+- [supplements.css](../../services/frontend/src/styles/study/content/supplements.css) — Organiza as janelas de fórmulas e conceitos, o poço das equações e as listas de termos.
 
 ### [study/examples/](../../services/frontend/src/styles/study/examples/)
 
-- [index.ts](../../services/frontend/src/styles/study/examples/index.ts) — Reúne o cabeçalho e o conteúdo dos cartões de exemplo e o painel com a solução.
-- [card.css](../../services/frontend/src/styles/study/examples/card.css) — Formata o enunciado, as citações, o acesso à questão e as notas de apoio de um exemplo resolvido.
-- [header.css](../../services/frontend/src/styles/study/examples/header.css) — Alinha título, ícone e ação no cabeçalho dos exemplos, com quebra de linha no celular.
-- [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Distingue os rótulos da solução aberta e fechada e alinha a numeração às fórmulas e à explicação.
-- [worked.css](../../services/frontend/src/styles/study/examples/worked.css) — Formata o exemplo guiado, os passos de resolução e as etapas selecionáveis do laboratório da aula.
+- [index.ts](../../services/frontend/src/styles/study/examples/index.ts) — Reúne o cabeçalho das janelas, o corpo dos exemplos, a revelação da solução, os exemplos autorais e o laboratório guiado.
+- [card.css](../../services/frontend/src/styles/study/examples/card.css) — Formata o enunciado, a citação da questão de origem, o texto de apoio e o ponto de partida de um exemplo.
+- [header.css](../../services/frontend/src/styles/study/examples/header.css) — Alinha título pixelado, ícone e ações no cabeçalho das janelas do leitor e desenha a moldura dos ícones.
+- [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Desenha a faixa que revela a resolução, alterna seu rótulo e anima a abertura com os tokens de painel.
+- [worked.css](../../services/frontend/src/styles/study/examples/worked.css) — Formata os exemplos autorais, a definição em duas colunas e as cenas destacadas dos exemplos guiados.
 
 ### [study/exercises/](../../services/frontend/src/styles/study/exercises/)
 
-- [index.ts](../../services/frontend/src/styles/study/exercises/index.ts) — Carrega o enunciado de exercício, as anotações e a apresentação do retorno após a atividade.
-- [feedback.css](../../services/frontend/src/styles/study/exercises/feedback.css) — Indica a abertura do retorno do exercício e alterna o rótulo e a direção da seta.
-- [notes.css](../../services/frontend/src/styles/study/exercises/notes.css) — Organiza o campo de anotação do exercício, o botão de salvar e o estado desativado.
-- [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Apresenta a questão de vestibular associada ao fim dos exercícios da aula.
-- [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Dispõe o título, a identificação e os blocos de enunciado de cada exercício do leitor.
+- [index.ts](../../services/frontend/src/styles/study/exercises/index.ts) — Carrega a janela de exercício, as anotações, o retorno da resolução e a questão de aplicação.
+- [feedback.css](../../services/frontend/src/styles/study/exercises/feedback.css) — Numera os passos da resolução, destaca as respostas com as cores de sucesso e organiza o raciocínio dos exercícios.
+- [notes.css](../../services/frontend/src/styles/study/exercises/notes.css) — Organiza os campos de anotação e de resposta, o botão de salvar e a dica do caderno.
+- [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Apresenta a questão de prova associada como um cartão com origem e ação de resolver.
+- [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Dispõe a categoria, o título, o enunciado e a faixa de resposta de cada exercício do leitor.
 
 ### [study/navigation/](../../services/frontend/src/styles/study/navigation/)
 
-- [index.ts](../../services/frontend/src/styles/study/navigation/index.ts) — Carrega o layout do leitor, a sequência de aulas, as abas de modo e o menu de opções.
-- [frame.css](../../services/frontend/src/styles/study/navigation/frame.css) — Distribui o cabeçalho e as colunas de navegação e leitura e os reorganiza em telas estreitas.
-- [menu.css](../../services/frontend/src/styles/study/navigation/menu.css) — Estiliza as opções de tamanho de texto e os links do sumário do leitor, inclusive no celular.
-- [sequence.css](../../services/frontend/src/styles/study/navigation/sequence.css) — Apresenta as etapas e as aulas na sequência de estudo e distingue o item atual e os grupos expansíveis.
-- [toolbar.css](../../services/frontend/src/styles/study/navigation/toolbar.css) — Posiciona as abas e os controles de tamanho de texto em cada largura da leitura.
+- [index.ts](../../services/frontend/src/styles/study/navigation/index.ts) — Carrega o isolamento do leitor, a grade, as abas, o sumário, a sequência e o encerramento da aula.
+- [frame.css](../../services/frontend/src/styles/study/navigation/frame.css) — Distribui a abertura em toda a largura e as colunas de leitura e sequência, a linha de metadados e a coluna única em telas estreitas.
+- [menu.css](../../services/frontend/src/styles/study/navigation/menu.css) — Abre o sumário ancorado ao botão com entrada curta, numeração tabular e níveis de profundidade.
+- [sequence.css](../../services/frontend/src/styles/study/navigation/sequence.css) — Apresenta a sequência de estudo em uma janela fixa ao rolar, com faixa de título, linhas navegáveis e a introdução da unidade.
+- [toolbar.css](../../services/frontend/src/styles/study/navigation/toolbar.css) — Fixa a barra de abas ao rolar, posiciona o sumário e o tamanho do texto e reorganiza as abas em cada largura da coluna.
 
 ### [study/practice/](../../services/frontend/src/styles/study/practice/)
 
-- [index.ts](../../services/frontend/src/styles/study/practice/index.ts) — Carrega os estilos de aferições, revisão rápida e atividades interativas da aula.
-- [assessment.css](../../services/frontend/src/styles/study/practice/assessment.css) — Estiliza o formulário de aferição da aula, suas alternativas, o botão de ação e o retorno da atividade.
-- [pilots.css](../../services/frontend/src/styles/study/practice/pilots.css) — Compõe campos de entrada, opções, tabelas e controles dos exercícios interativos, incluindo o circuito.
-- [quick.css](../../services/frontend/src/styles/study/practice/quick.css) — Formata o cartão de revisão rápida da aula, os marcos e as ações para continuar os estudos.
+- [index.ts](../../services/frontend/src/styles/study/practice/index.ts) — Carrega a verificação, seus resultados, o desbloqueio da aula rápida e os laboratórios interativos.
+- [assessment.css](../../services/frontend/src/styles/study/practice/assessment.css) — Expande a verificação da aula e estiliza as questões, as alternativas selecionáveis e o foco por teclado.
+- [pilots.css](../../services/frontend/src/styles/study/practice/pilots.css) — Compõe as janelas dos laboratórios de circuito e de juros, suas opções, campos, tabelas e mensagens.
+- [quick.css](../../services/frontend/src/styles/study/practice/quick.css) — Formata o desbloqueio da aula rápida com ícone, marcos de leitura e verificação, ações e ilustração.
+- [results.css](../../services/frontend/src/styles/study/practice/results.css) — Apresenta o retorno de cada questão, o placar da verificação, o aviso de desbloqueio e o painel do treino surpresa.
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
