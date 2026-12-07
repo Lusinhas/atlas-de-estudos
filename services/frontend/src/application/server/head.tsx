@@ -1,5 +1,6 @@
 import type { Snapshot } from "~/application/routing";
 import { section, sheetsFor } from "~/application/routing/section";
+import { type Theme, themeColors } from "~/ui/appearance";
 
 declare const ATLAS_PAGE_MODULES: Record<string, string[]>;
 declare const ATLAS_STYLE_SHEETS: Record<string, string>;
@@ -8,6 +9,7 @@ interface HeadProps {
   page: Snapshot;
   view: string | null | undefined;
   listing: boolean;
+  theme?: Theme;
 }
 
 const summary =
@@ -24,7 +26,7 @@ const transitions =
 const arrival = "(prefers-reduced-motion: no-preference)";
 const mathPattern = /\$|\\[[(]|\[math\]/i;
 
-export function Head({ page, view, listing }: HeadProps) {
+export function Head({ page, view, listing, theme = "system" }: HeadProps) {
   const math = blockingMath(page) ? undefined : "print";
 
   return (
@@ -33,8 +35,7 @@ export function Head({ page, view, listing }: HeadProps) {
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <title>{page.title}</title>
       <meta name="description" content={summary} />
-      <meta name="color-scheme" content="dark" />
-      <meta name="theme-color" content="#121722" />
+      <Scheme theme={theme} />
       <style>{transitions}</style>
       <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
       <Fonts />
@@ -43,6 +44,28 @@ export function Head({ page, view, listing }: HeadProps) {
       <link rel="expect" href="#conteudo" blocking="render" media={arrival} />
       <Preload page={page} listing={listing} />
     </head>
+  );
+}
+
+export function Scheme({ theme }: { theme: Theme }) {
+  const scheme = theme === "system" ? "light dark" : theme;
+  const color = (own: "light" | "dark") =>
+    themeColors[theme === "system" ? own : theme];
+
+  return (
+    <>
+      <meta name="color-scheme" content={scheme} />
+      <meta
+        name="theme-color"
+        media="(prefers-color-scheme: light)"
+        content={color("light")}
+      />
+      <meta
+        name="theme-color"
+        media="(prefers-color-scheme: dark)"
+        content={color("dark")}
+      />
+    </>
   );
 }
 

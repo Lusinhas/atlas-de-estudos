@@ -6,6 +6,7 @@ import { section } from "~/application/routing/section";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
+import type { Theme } from "~/ui/appearance";
 import { isSectionPage } from "~/ui/header";
 import { appScript, Head } from "./head";
 
@@ -15,8 +16,14 @@ interface BodyProps {
   listing: boolean;
 }
 
-export function documentResponse(page: Snapshot, method: string, requestId?: string) {
-  const markup = method === "HEAD" ? null : renderToString(<Document page={page} />);
+export function documentResponse(
+  page: Snapshot,
+  method: string,
+  requestId?: string,
+  theme: Theme = "system",
+) {
+  const markup =
+    method === "HEAD" ? null : renderToString(<Document page={page} theme={theme} />);
   const body = markup === null ? null : `<!doctype html>${markup}`;
 
   const headers = new Headers(documentHeaders);
@@ -39,7 +46,7 @@ export function documentResponse(page: Snapshot, method: string, requestId?: str
   return new Response(body, { status: page.status, headers });
 }
 
-function Document({ page }: { page: Snapshot }) {
+function Document({ page, theme }: { page: Snapshot; theme: Theme }) {
   const path = new URL(page.url).pathname;
   const listing = isListing(page);
   const sectionPage = !page.landing && page.status === 200 && isSectionPage(path);
@@ -49,8 +56,9 @@ function Document({ page }: { page: Snapshot }) {
       lang="pt-BR"
       data-student={page.student?.id}
       data-section-page={sectionPage || undefined}
+      data-theme={theme === "system" ? undefined : theme}
     >
-      <Head page={page} view={sheetView(page, path)} listing={listing} />
+      <Head page={page} view={sheetView(page, path)} listing={listing} theme={theme} />
       <Body page={page} path={path} listing={listing} />
     </html>
   );

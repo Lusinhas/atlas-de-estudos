@@ -1,3 +1,6 @@
+import { Appearance } from "~/ui/appearance";
+import { Icon } from "~/ui/elements/icons";
+
 export function Status() {
   return (
     <div className="status-line">
@@ -9,11 +12,17 @@ export function Status() {
             Sem conexão · o caderno continua salvo neste aparelho
           </span>
         </p>
-        <button type="button" className="motion-toggle" data-motion-toggle="">
-          <i className="motion-glyph" aria-hidden="true" />
-          <span className="motion-pause">Pausar animações</span>
-          <span className="motion-resume">Retomar animações</span>
+        <button
+          type="button"
+          className="appearance-trigger"
+          popoverTarget="aparencia-menu"
+        >
+          <Icon name="appearance" size={16} />
+          Aparência
         </button>
+        <div id="aparencia-menu" popover="auto" className="menu appearance-menu">
+          <Appearance />
+        </div>
       </div>
     </div>
   );

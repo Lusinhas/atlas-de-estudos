@@ -69,7 +69,9 @@ a {
   color: var(--link);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
-  transition: color var(--duration-quick) var(--ease-out);
+  transition:
+    color var(--tint-time) var(--ease-out),
+    text-decoration-color var(--tint-time) var(--ease-out);
 }
 
 a:hover {
@@ -112,8 +114,8 @@ hr {
 }
 
 ::selection {
-  background: var(--blue-500);
-  color: var(--accent-ink);
+  background: var(--highlight);
+  color: var(--highlight-ink);
 }
 
 .wrap {

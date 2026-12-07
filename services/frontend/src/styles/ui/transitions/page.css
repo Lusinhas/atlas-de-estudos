@@ -1,5 +1,10 @@
 @media (prefers-reduced-motion: no-preference) {
-  :where(:root:active-view-transition) main {
+  :where(
+      :root:active-view-transition:not(
+        :active-view-transition-type(atlas-swap, atlas-theme)
+      )
+    )
+    main {
     view-transition-name: atlas-page;
   }
 
@@ -7,13 +12,13 @@
     pointer-events: none;
   }
 
-  ::view-transition-group(root),
-  ::view-transition-new(root),
+  :root:not(:active-view-transition-type(atlas-theme))::view-transition-group(root),
+  :root:not(:active-view-transition-type(atlas-theme))::view-transition-new(root),
   ::view-transition-group(atlas-page) {
     animation: none;
   }
 
-  ::view-transition-old(root) {
+  :root:not(:active-view-transition-type(atlas-theme))::view-transition-old(root) {
     display: none;
   }
 

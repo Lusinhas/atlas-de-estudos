@@ -480,10 +480,15 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
 - [index.ts](../../services/frontend/src/styles/ui/tokens/index.ts) — Carrega os tokens de cor, tipografia, espaço e movimento antes de qualquer regra que os consome.
-- [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define as superfícies azul-carvão, as linhas, os textos, a escala de azul, os estados e a cor de cada área de estudo exposta por `data-area`.
+- [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define cada token de cor com `light-dark()`, um valor para o tema claro e outro para o escuro: superfícies, linhas, textos, a escala de azul ordenada por contraste com o fundo, o azul de caneta das ações, o foco, a seleção preenchida, o marca-texto, os estados e o papel das figuras. A raiz segue o sistema, e `data-theme="light"` ou `"dark"` fixa o esquema de cores.
 - [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans, Instrument Sans, Jersey 15 e a monoespaçada do sistema e a escala tipográfica, com títulos em múltiplos de 27 px e rótulos de 14 e 16 px.
 - [space.css](../../services/frontend/src/styles/ui/tokens/space.css) — Fixa espaçamentos, raios, largura da página, alturas de controle, relevos de tecla e de janela e o padrão pontilhado das transições.
-- [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas e durações e zera todas as durações quando a pessoa prefere movimento reduzido.
+- [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas, durações, o intervalo de escalonamento e as cadências e zera todas as durações quando a pessoa prefere movimento reduzido.
+
+### [ui/areas/](../../services/frontend/src/styles/ui/areas/)
+
+- [index.ts](../../services/frontend/src/styles/ui/areas/index.ts) — Carrega as cores das áreas logo depois dos tokens.
+- [areas.css](../../services/frontend/src/styles/ui/areas/areas.css) — Define a cor de cada área nos dois temas, legível como texto sobre as superfícies, e a expõe como `--area` em `data-area`, com o fundo `--area-surface`, a linha `--area-line` e o tom sólido `--area-solid` derivados.
 
 ### [ui/document/](../../services/frontend/src/styles/ui/document/)
 
@@ -491,7 +496,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica, Instrument Sans variável e Jersey 15 com troca imediata e intervalos Unicode latinos.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
 - [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco âmbar, oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
-- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Desenha a faixa segmentada de carregamento e os quadros-chave compartilhados de entrada.
+- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Declara `--tint-time` e `--key-time`, que fazem os estados engajados entrarem rápido e voltarem devagar, desenha a faixa de carregamento e os quadros-chave compartilhados de entrada.
 
 ### [ui/controls/](../../services/frontend/src/styles/ui/controls/)
 
@@ -500,6 +505,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, seletores e áreas de texto o aspecto de poço rebaixado, com rótulos, dicas e estados inválido e desativado.
 - [choice.css](../../services/frontend/src/styles/ui/controls/choice.css) — Redesenha caixas de seleção, opções e interruptores com marca pixelada e transições de estado.
 - [tag.css](../../services/frontend/src/styles/ui/controls/tag.css) — Define etiquetas, indicadores de área, teclas, grupos de ações e rótulos de apoio.
+
+### [ui/sets/](../../services/frontend/src/styles/ui/sets/)
+
+- [index.ts](../../services/frontend/src/styles/ui/sets/index.ts) — Carrega os grupos de controles depois dos controles isolados.
+- [segmented.css](../../services/frontend/src/styles/ui/sets/segmented.css) — Desenha o controle segmentado `.segmented`, um trilho rebaixado em que a opção marcada, o link atual ou o botão pressionado recebe o preenchimento de seleção.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 
@@ -536,9 +546,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/status/](../../services/frontend/src/styles/ui/status/)
 
-- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega a linha de estado, o botão de pausa e a pausa das animações em laço.
+- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega a linha de estado, o botão de pausa, o painel de aparência e a pausa das animações em laço.
 - [status.css](../../services/frontend/src/styles/ui/status/status.css) — Desenha a linha de estado com o LED verde de conexão e troca a mensagem e a cor para âmbar quando a raiz recebe `data-offline`.
-- [toggle.css](../../services/frontend/src/styles/ui/status/toggle.css) — Desenha o botão **Pausar animações** como uma tecla compacta com 44 px de área de toque nas telas estreitas, mostra-o só depois que o script marca a raiz com `data-motion` e troca o rótulo e o símbolo quando a raiz está pausada.
+- [toggle.css](../../services/frontend/src/styles/ui/status/toggle.css) — Desenha o botão **Pausar animações** como linha do painel de aparência, transforma o símbolo de pausa em reprodução e troca o rótulo sem mudar a largura quando a raiz está pausada. O acesso à aparência só aparece depois que o script marca a raiz com `data-motion`.
+- [appearance.css](../../services/frontend/src/styles/ui/status/appearance.css) — Organiza o painel **Aparência** com o seletor de tema e a pausa das animações e desenha o botão que o abre.
 - [pause.css](../../services/frontend/src/styles/ui/status/pause.css) — Reúne a pausa de toda animação em laço, como a faixa corrida, os esqueletos, as reticências, a faixa de carregamento e a sincronização do caderno, com `animation-play-state: paused` sob `data-motion="paused"`.
 
 ### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
@@ -570,15 +581,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/transitions/](../../services/frontend/src/styles/ui/transitions/)
 
-- [index.ts](../../services/frontend/src/styles/ui/transitions/index.ts) — Carrega a transição de chegada da página entre documentos.
-- [page.css](../../services/frontend/src/styles/ui/transitions/page.css) — Define a chegada da página na direção de leitura, com esmaecimento só na View Transition, e o deslizamento sem esmaecer que serve de alternativa antes da primeira pintura.
+- [index.ts](../../services/frontend/src/styles/ui/transitions/index.ts) — Carrega a chegada da página, a inversão em bloco das linhas e a troca de rótulos.
+- [page.css](../../services/frontend/src/styles/ui/transitions/page.css) — Define a chegada da página na direção de leitura, com esmaecimento só na View Transition, e o deslizamento sem esmaecer que serve de alternativa antes da primeira pintura. As trocas na mesma página dos tipos `atlas-swap` e `atlas-theme` não nomeiam o conteúdo, e a troca de tema usa o esmaecimento padrão do navegador.
+- [invert.css](../../services/frontend/src/styles/ui/transitions/invert.css) — Faz a linha marcada com `data-invert` e todos os descendentes trocarem cor, fundo e borda com a mesma duração, sem descompasso de contraste.
+- [swap.css](../../services/frontend/src/styles/ui/transitions/swap.css) — Sobrepõe os rótulos de `.swap` numa única célula, para que a troca de texto mantenha a largura, e anima a saída e a entrada de cada rótulo.
 
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 
-- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Carrega os painéis expansíveis, a ação de limpar filtros e os avisos transitórios.
+- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Carrega os painéis expansíveis, a ação de limpar filtros, os avisos transitórios e os menus flutuantes.
 - [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha.
 - [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos ativos ou rascunhos, anima sua entrada e respeita a preferência de movimento reduzido.
 - [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório em janela com faixa de tom, contagem visual do tempo e saída lateral.
+- [menu.css](../../services/frontend/src/styles/ui/interaction/menu.css) — Desenha o menu flutuante `.menu` aberto com a Popover API, que se desenrola da borda do acionador sem esmaecer na entrada e se recolhe com esmaecimento na saída, e seus rótulos e itens com o atual preenchido.
 
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 

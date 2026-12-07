@@ -1,6 +1,8 @@
 import "./tokens";
+import "./areas";
 import "./document";
 import "./controls";
+import "./sets";
 import "./surfaces";
 import "./page";
 import "./band";

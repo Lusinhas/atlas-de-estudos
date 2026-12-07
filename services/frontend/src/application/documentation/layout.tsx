@@ -9,7 +9,12 @@ const address = new URL("https://atlas.local/api/docs");
 
 export function Layout({ restricted }: { restricted: boolean }) {
   return (
-    <html lang="pt-BR" className="dark-mode" data-session={restricted ? "" : undefined}>
+    <html
+      lang="pt-BR"
+      className="dark-mode"
+      data-theme="dark"
+      data-session={restricted ? "" : undefined}
+    >
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />

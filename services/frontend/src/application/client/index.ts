@@ -3,6 +3,7 @@ import { hydrateRoot } from "react-dom/client";
 import type { Snapshot } from "~/application/routing";
 import { isListing } from "~/application/routing/catalog";
 import { watchAccess } from "~/features/identity/access";
+import { watchAppearance } from "~/ui/appearance";
 import { hydrateListing } from "~/ui/catalog";
 import { watchConnection } from "~/ui/header";
 import { Atlas } from "./app";
@@ -17,6 +18,7 @@ document.querySelector("link[data-math]")?.setAttribute("media", "all");
 if (payload?.textContent && root) {
   const page: Snapshot = JSON.parse(payload.textContent);
   watchAccess(!!page.student?.restricted, !!page.student?.id);
+  watchAppearance();
   entryMotion();
   watchConnection();
 

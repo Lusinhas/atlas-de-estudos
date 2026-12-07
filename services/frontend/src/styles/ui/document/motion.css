@@ -1,22 +1,62 @@
-main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
+:root {
+  --tint-time: var(--duration-release);
+  --key-time: var(--duration-instant);
+}
+
+:where(
+  a[href],
+  button,
+  summary,
+  label,
+  input,
+  select,
+  textarea,
+  [role="tab"],
+  [role="option"],
+  [data-invert]
+):hover,
+:where(
+  a[href],
+  button,
+  summary,
+  label,
+  input,
+  select,
+  textarea,
+  [role="tab"],
+  [role="option"],
+  [data-invert]
+):focus-visible,
+:where(button, summary, [role="tab"])[aria-expanded="true"],
+:where([role="option"])[aria-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+:where(a[href], button, summary, label, [role="tab"]):active,
+:where(a[href], button, label)[data-pressed] {
+  --tint-time: var(--duration-instant);
+  --key-time: var(--duration-press);
+}
+
+main:where([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
   content: "";
   position: fixed;
   z-index: 50;
   inset: 0 0 auto;
   height: 3px;
   pointer-events: none;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--blue-300) 0 10px,
-    transparent 10px 12px
-  );
+  background: linear-gradient(90deg, transparent, var(--accent) 30% 70%, transparent);
   transform-origin: left;
   transform: scaleX(0.4);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
-    animation: atlas-loading var(--cadence-loading) steps(12, end) infinite alternate;
+  main:where(
+    [aria-busy="true"],
+    :has([data-catalog-results][aria-busy="true"])
+  )::before {
+    animation: atlas-loading var(--cadence-loading) var(--ease-in-out) infinite
+      alternate;
   }
 }
 

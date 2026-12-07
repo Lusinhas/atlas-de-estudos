@@ -1164,6 +1164,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [events.ts](../../services/frontend/src/ui/navigation/events.ts) — Identifica as navegações entre documentos que a página pode acompanhar e o clique simples, sem botão secundário nem teclas modificadoras.
 - [departure.ts](../../services/frontend/src/ui/navigation/departure.ts) — Guarda no `sessionStorage` a origem e o destino de uma saída e devolve a origem uma única vez à página de destino, mesmo quando o armazenamento está indisponível.
 
+**[ui/appearance/](../../services/frontend/src/ui/appearance/)**
+
+- [index.ts](../../services/frontend/src/ui/appearance/index.ts) — Expõe o painel **Aparência**, a leitura da preferência de tema e `watchAppearance`, que liga o tema e a pausa das animações no navegador.
+- [preference.ts](../../services/frontend/src/ui/appearance/preference.ts) — Define os temas Claro, Escuro e Sistema, lê o cookie `atlas_theme` enviado ao Worker do frontend, monta o cookie gravado pelo navegador e guarda as cores da barra do navegador de cada tema.
+- [theme.ts](../../services/frontend/src/ui/appearance/theme.ts) — Aplica `data-theme` na raiz, marca a opção escolhida, grava o cookie e o espelho no `localStorage`, acompanha a escolha feita em outra aba e troca o tema com um esmaecimento da View Transition quando o movimento é permitido.
+- [motion.ts](../../services/frontend/src/ui/appearance/motion.ts) — Restaura a escolha guardada no `localStorage` como `data-motion` na raiz, alterna entre `paused` e `running` no botão **Pausar animações** e acompanha a mesma escolha feita em outra aba.
+- [panel.tsx](../../services/frontend/src/ui/appearance/panel.tsx) — Desenha o seletor segmentado Claro, Escuro e Sistema e o botão **Pausar animações**, com os dois rótulos sobrepostos para a troca não mudar a largura.
+
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
 - [brand.tsx](../../services/frontend/src/ui/common/brand.tsx) — Compõe a marca do Atlas utilizada na navegação.
@@ -1218,9 +1226,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
 
-- [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da linha de estado, que acompanha a conexão e a pausa das animações.
-- [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão, remove a marca ao reconectar e liga a pausa das animações.
-- [motion.ts](../../services/frontend/src/ui/header/status/motion.ts) — Restaura a escolha guardada no `localStorage` como `data-motion` na raiz, alterna entre `paused` e `running` no botão da linha de estado e acompanha a mesma escolha feita em outra aba.
+- [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da conexão do aparelho.
+- [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão e remove a marca ao reconectar.
 
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 

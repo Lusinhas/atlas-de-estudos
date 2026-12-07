@@ -1,91 +1,83 @@
 .motion-toggle {
-  position: relative;
-  isolation: isolate;
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: var(--space-2);
-  min-block-size: 24px;
-  margin-inline-start: auto;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--control-height);
   padding: 0 var(--space-3);
-  border: 0;
-  background: none;
-  color: var(--text-soft);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
-  visibility: hidden;
-  cursor: pointer;
-  transition:
-    color var(--duration-quick) var(--ease-out),
-    translate var(--duration-instant) var(--ease-out);
-}
-
-.motion-toggle::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 50% 0 auto;
-  block-size: 24px;
-  translate: 0 -50%;
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-m);
   background: var(--surface);
+  color: var(--text);
+  font: var(--weight-medium) var(--size-ui) / 1.2 var(--font-ui);
+  text-align: left;
   box-shadow: var(--depth-key);
   transition:
-    border-color var(--duration-quick) var(--ease-out),
-    background-color var(--duration-quick) var(--ease-out),
-    box-shadow var(--duration-instant) var(--ease-out);
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out),
+    translate var(--key-time) var(--ease-out);
 }
 
 .motion-toggle:hover {
-  color: var(--text);
-}
-
-.motion-toggle:hover::before {
-  border-color: var(--blue-300);
+  border-color: var(--control-line);
   background: var(--overlay);
-  box-shadow: var(--depth-key-hover);
 }
 
-.motion-toggle:active::before {
+.motion-toggle:active {
   box-shadow: var(--depth-key-pressed);
+  translate: 0 1px;
 }
 
 .motion-glyph {
-  inline-size: 8px;
-  block-size: 8px;
-  border-inline: 3px solid currentColor;
-}
-
-:root[data-motion] .motion-toggle {
-  visibility: visible;
-}
-
-.motion-resume,
-:root[data-motion="paused"] .motion-pause {
-  display: none;
-}
-
-:root[data-motion="paused"] .motion-resume {
-  display: inline;
+  flex: none;
+  inline-size: 10px;
+  block-size: 10px;
+  background: currentColor;
+  clip-path: polygon(
+    0 0,
+    37.5% 0,
+    37.5% 100%,
+    62.5% 100%,
+    62.5% 0,
+    100% 0,
+    100% 100%,
+    0 100%
+  );
+  transition: clip-path var(--duration-base) var(--ease-snap);
 }
 
 :root[data-motion="paused"] .motion-glyph {
-  border: 0;
-  background: currentColor;
-  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  clip-path: polygon(
+    0 0,
+    37.5% 18.75%,
+    37.5% 18.75%,
+    62.5% 31.25%,
+    62.5% 31.25%,
+    100% 50%,
+    100% 50%,
+    0 100%
+  );
 }
 
-@media (prefers-reduced-motion: no-preference) {
+:root:not([data-motion="paused"]) .motion-resume,
+:root[data-motion="paused"] .motion-pause {
+  opacity: 0;
+  translate: 0 var(--space-1);
+  visibility: hidden;
+  transition:
+    opacity var(--duration-quick) var(--ease-in),
+    translate var(--duration-quick) var(--ease-in),
+    visibility 0s var(--duration-quick);
+}
+
+:root:not([data-motion]) .appearance-trigger {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
   .motion-toggle:active {
-    translate: 0 1px;
-  }
-}
-
-@media (max-width: 720px), (pointer: coarse) {
-  .motion-toggle {
-    min-block-size: var(--control-compact);
-  }
-
-  .motion-toggle::before {
-    block-size: 32px;
+    translate: none;
   }
 }
