@@ -25,6 +25,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
+      - [motion.spec.ts](../../tests/suites/features/entry/motion.spec.ts) — Confere a entrada da abertura em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a abertura, a faixa corrida e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL, a faixa corrida mais larga que telas de até 2560 px e o botão **Pausar animações**, que para a faixa e as cenas e continua valendo depois de recarregar.
       - [links.spec.ts](../../tests/suites/features/entry/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
       - [team.spec.ts](../../tests/suites/features/entry/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la. Percorre busca, cadastro, área atual na navegação e histórico em tabela e confirma ou cancela a exclusão de um registro pela janela modal. Confere que a seleção das áreas desliza só na página de origem e muda sem deslizar com movimento reduzido.
 
@@ -55,7 +56,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
       - [controls.spec.ts](../../tests/suites/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco, a navegação pela tecla Enter e o alinhamento das linhas de conexão da sincronização no computador e no celular.
       - [credits.spec.ts](../../tests/suites/features/navigation/credits.spec.ts) — Confere o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
-      - [header.spec.ts](../../tests/suites/features/navigation/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e entrada animada da ilustração.
+      - [header.spec.ts](../../tests/suites/features/navigation/header.spec.ts) — Verifica navegação pelo teclado, capa do curso e enunciado disponível sem JavaScript.
       - [motion.spec.ts](../../tests/suites/features/navigation/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
       - **snapshots/**
         - **celular/**

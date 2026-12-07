@@ -1,18 +1,44 @@
-import { isModel } from "~/ui/scene/models";
-import { Clock } from "~/ui/scene/motion";
+import { build } from "~/ui/scene/models";
+import { type Framing, rig } from "~/ui/scene/motion";
+import { isModel } from "~/ui/scene/presets";
+import { Clock } from "./clock";
+import type { Shot } from "./raster";
 import { Stage } from "./stage";
+import { Studio } from "./studio";
 
-let shared: Clock | undefined;
+export type Settings = Framing & {
+  model: string;
+  grain: number;
+};
 
-export function play(canvas: HTMLCanvasElement, model: string) {
-  if (!isModel(model)) {
+let clock: Clock | undefined;
+let studio: Studio | undefined;
+
+export async function play(canvas: HTMLCanvasElement, settings: Settings) {
+  if (!isModel(settings.model)) {
     return undefined;
   }
 
-  shared ??= new Clock();
+  const shot = {
+    mesh: await build(settings.model),
+    setup: rig(settings),
+    grain: settings.grain,
+  };
 
-  const clock = shared;
-  const stage: Stage = new Stage(canvas, model, () => clock.refresh(stage));
+  return settings.still ? photograph(canvas, shot) : animate(canvas, shot);
+}
+
+function photograph(target: HTMLCanvasElement, shot: Shot) {
+  studio ??= new Studio();
+
+  return studio.request({ ...shot, target });
+}
+
+function animate(canvas: HTMLCanvasElement, shot: Shot) {
+  clock ??= new Clock();
+
+  const timer = clock;
+  const stage: Stage = new Stage(canvas, shot, () => timer.refresh(stage));
 
   if (!stage.live) {
     stage.dispose();
@@ -20,10 +46,10 @@ export function play(canvas: HTMLCanvasElement, model: string) {
     return undefined;
   }
 
-  clock.add(stage);
+  timer.add(stage);
 
   return () => {
-    clock.remove(stage);
+    timer.remove(stage);
     stage.dispose();
   };
 }

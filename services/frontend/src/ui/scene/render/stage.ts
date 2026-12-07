@@ -1,40 +1,34 @@
-import { build, type Model } from "~/ui/scene/models";
-import { type Drawable, Orbit } from "~/ui/scene/motion";
+import { context, type Lens, Pipeline } from "~/ui/scene/gpu";
+import { camera, type Drawable, Orbit } from "~/ui/scene/motion";
 import { palette } from "~/ui/scene/palette";
-import { Pipeline } from "./pipeline";
-
-const options: WebGLContextAttributes = {
-  alpha: true,
-  antialias: false,
-  depth: true,
-  stencil: false,
-  premultipliedAlpha: true,
-  preserveDrawingBuffer: false,
-  powerPreference: "low-power",
-};
+import { fit, reveal, type Shot } from "./raster";
 
 export class Stage implements Drawable, EventListenerObject {
   time = 0;
   private pipeline: Pipeline | null = null;
+  private painted = false;
   private lost = false;
   private shown = false;
+  private lens: Lens;
   private readonly gl: WebGLRenderingContext | null;
-  private readonly mesh: Float32Array;
   private readonly colors: Float32Array;
-  private readonly orbit = new Orbit();
+  private readonly orbit: Orbit;
+  private readonly sizer = new ResizeObserver(() => this.resize());
 
   constructor(
     readonly canvas: HTMLCanvasElement,
-    model: Model,
-    private readonly restored: () => void,
+    private readonly shot: Shot,
+    private readonly changed: () => void,
   ) {
-    this.gl = canvas.getContext("webgl", options);
-    this.mesh = build(model);
+    this.gl = context(canvas);
     this.colors = palette(getComputedStyle(canvas));
+    this.lens = camera(shot.setup, canvas.width / canvas.height);
+    this.orbit = new Orbit(shot.setup);
 
     canvas.addEventListener("webglcontextlost", this);
     canvas.addEventListener("webglcontextrestored", this);
-    this.setup();
+    this.sizer.observe(canvas);
+    this.start();
   }
 
   get live() {
@@ -42,18 +36,26 @@ export class Stage implements Drawable, EventListenerObject {
   }
 
   draw(time: number) {
-    if (!this.live || !this.pipeline?.ready()) {
+    const pipeline = this.pipeline;
+
+    if (!this.live || !pipeline?.ready()) {
       return false;
     }
 
+    if (!this.painted) {
+      pipeline.paint(this.colors, this.lens);
+      this.painted = true;
+    }
+
     this.orbit.update(time);
-    this.pipeline.render(this.orbit);
-    this.reveal();
+    pipeline.render(this.orbit);
+    this.show();
 
     return true;
   }
 
   dispose() {
+    this.sizer.disconnect();
     this.canvas.removeEventListener("webglcontextlost", this);
     this.canvas.removeEventListener("webglcontextrestored", this);
     this.lost = true;
@@ -69,21 +71,30 @@ export class Stage implements Drawable, EventListenerObject {
     }
 
     this.lost = false;
-    this.setup();
-    this.restored();
+    this.start();
+    this.changed();
   }
 
-  private setup() {
+  private start() {
     const gl = this.gl;
 
-    this.pipeline =
-      gl && !gl.isContextLost() ? new Pipeline(gl, this.mesh, this.colors) : null;
+    this.painted = false;
+    this.pipeline = gl && !gl.isContextLost() ? new Pipeline(gl) : null;
+    this.pipeline?.load(this.shot.mesh, this.shot.setup.floor);
   }
 
-  private reveal() {
+  private resize() {
+    if (fit(this.canvas, this.shot.grain)) {
+      this.lens = camera(this.shot.setup, this.canvas.width / this.canvas.height);
+      this.painted = false;
+      this.changed();
+    }
+  }
+
+  private show() {
     if (!this.shown) {
       this.shown = true;
-      this.canvas.setAttribute("data-ready", "");
+      reveal(this.canvas);
     }
   }
 }

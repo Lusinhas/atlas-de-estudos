@@ -42,7 +42,7 @@
       }
     },
     {
-      "includes": ["src/ui/scene/render/**"],
+      "includes": ["src/ui/scene/gpu/**"],
       "linter": {
         "rules": {
           "correctness": {

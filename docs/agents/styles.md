@@ -147,17 +147,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [home/bands/](../../services/frontend/src/styles/home/bands/)
 
-- [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega o tom claro das faixas e a lista do caderno.
+- [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega a composição das faixas, o tom claro e a lista do caderno.
+- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Centraliza o título dos caminhos, alterna objeto e texto em cada faixa e deixa a cena encolher dentro da própria coluna, empilhando os dois nas telas estreitas.
 - [tone.css](../../services/frontend/src/styles/home/bands/tone.css) — Redefine os tokens de texto, linha e superfície para o papel nas faixas claras e desenha as bordas pontilhadas de entrada e de saída.
 - [list.css](../../services/frontend/src/styles/home/bands/list.css) — Alinha os itens do caderno com ícones em teclas e texto de apoio.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
-- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a abertura, a faixa corrida, as faixas dos caminhos e as animações de entrada.
-- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Compõe a abertura com título de eco e cursor, linha de apoio, descrição, ações, dica de teclado e o estudante pixelado em três, duas ou uma vez o tamanho original.
-- [marquee.css](../../services/frontend/src/styles/home/landing/marquee.css) — Desliza os nomes das seções numa faixa contínua sob a abertura e a mantém parada com movimento reduzido.
-- [paths.css](../../services/frontend/src/styles/home/landing/paths.css) — Centraliza o título dos caminhos e alterna objeto e texto em cada faixa, empilhando os dois nas telas estreitas.
-- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz o texto da abertura subir em sequência, desce o estudante em quatro passos só com `translate`, para não atrasar a primeira pintura, e pisca o cursor quatro vezes quando o movimento é permitido.
+- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a abertura, a caixa da cena, a faixa corrida e as animações de entrada.
+- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Põe a caixa da cena ao lado do título com cursor, da descrição e das ações, centraliza o conjunto e empilha a caixa antes do título nas telas estreitas.
+- [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Desenha a caixa da pilha de livros com borda de 1 px, fundo azul-marinho em degradê e marcas em L nos cantos superior esquerdo e inferior direito, e estica a cena até a largura da caixa.
+- [marquee.css](../../services/frontend/src/styles/home/landing/marquee.css) — Desliza os nomes das seções numa faixa contínua sob a abertura, uma metade a cada `--cadence-marquee`, e a mantém parada com movimento reduzido.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a caixa da cena surgir e o texto da abertura subir em sequência dentro de `--duration-page` e pisca o cursor quatro vezes quando o movimento é permitido, deixando-o fixo com as animações pausadas.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 
@@ -531,8 +532,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/status/](../../services/frontend/src/styles/ui/status/)
 
-- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega a linha de estado.
+- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega a linha de estado, o botão de pausa e a pausa das animações em laço.
 - [status.css](../../services/frontend/src/styles/ui/status/status.css) — Desenha a linha de estado com o LED verde de conexão e troca a mensagem e a cor para âmbar quando a raiz recebe `data-offline`.
+- [toggle.css](../../services/frontend/src/styles/ui/status/toggle.css) — Desenha o botão **Pausar animações** como uma tecla compacta com 44 px de área de toque nas telas estreitas, mostra-o só depois que o script marca a raiz com `data-motion` e troca o rótulo e o símbolo quando a raiz está pausada.
+- [pause.css](../../services/frontend/src/styles/ui/status/pause.css) — Reúne a pausa de toda animação em laço, como a faixa corrida, os esqueletos, as reticências, a faixa de carregamento e a sincronização do caderno, com `animation-play-state: paused` sob `data-motion="paused"`.
 
 ### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
 
@@ -570,4 +573,4 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 
 - [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D por último na folha compartilhada.
-- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Reserva a caixa quadrada de `--scene-size`, amplia o canvas com `image-rendering: pixelated`, envolve a silhueta com o brilho `--glow-title` da área e revela o canvas com `--duration-slow` depois do primeiro quadro.
+- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, amplia o canvas com `image-rendering: pixelated`, envolve a silhueta com o brilho `--glow-title` da área, exceto nas cenas com chão, e revela o canvas com `--duration-slow` depois do primeiro quadro.

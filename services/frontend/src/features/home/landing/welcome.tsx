@@ -1,4 +1,5 @@
 import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { Scene } from "~/ui/scene";
 import { Marquee } from "./marquee";
 
 export function Welcome({ guest = false }: { guest?: boolean }) {
@@ -11,13 +12,15 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
   return (
     <section className="welcome" data-area="study">
       <div className="wrap welcome-grid">
+        <div className="welcome-stage">
+          <Scene model="stack" preset="hero" width={560} height={440} />
+        </div>
         <div className="welcome-copy">
           <h1>
             Seu mundo
             <br />
             de <em>estudos.</em>
           </h1>
-          <p className="welcome-tagline">plataforma de estudos</p>
           <p className="welcome-lead">{`${introduction} ${invitation}`}</p>
           <div className="actions">
             <ButtonLink href="#plataforma" primary press>
@@ -27,19 +30,6 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
               <AtlasIcon name={guest ? "lock" : "lesson"} size={16} /> Explorar aulas
             </ButtonLink>
           </div>
-          <p className="welcome-hint">
-            Pressione <kbd>/</kbd> em qualquer página para buscar no acervo.
-          </p>
-        </div>
-        <div className="welcome-art" aria-hidden="true">
-          <img
-            width={128}
-            height={128}
-            fetchPriority="high"
-            decoding="async"
-            src="/art/sections/student.png"
-            alt=""
-          />
         </div>
       </div>
       <Marquee />

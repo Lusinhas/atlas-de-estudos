@@ -3,6 +3,13 @@ export type Presence = {
   still: boolean;
 };
 
+export interface Drawable {
+  readonly canvas: HTMLCanvasElement;
+  readonly live: boolean;
+  time: number;
+  draw(time: number): boolean;
+}
+
 export const interval = 1000 / 30;
 
 const slack = 4;
@@ -18,6 +25,10 @@ export function advance(time: number, now: number, last: number) {
   return time + elapsed / 1000;
 }
 
-export function wanted(presence: Presence, reduced: boolean, live: boolean) {
-  return presence.visible && live && !(reduced && presence.still);
+export function wanted(presence: Presence, calm: boolean, live: boolean) {
+  return presence.visible && live && !(calm && presence.still);
+}
+
+export function paused(root: HTMLElement, reduced: boolean) {
+  return reduced || root.dataset.motion === "paused";
 }

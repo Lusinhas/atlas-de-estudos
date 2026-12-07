@@ -150,13 +150,13 @@ test.describe("instalação de acesso protegido", () => {
   });
 });
 
-test("as ações dos caminhos respondem ao mouse e a arte decorativa permanece estável", async ({
+test("as ações dos caminhos respondem ao mouse e a cena da abertura permanece estável", async ({
   page,
   hasTouch,
 }) => {
   await page.goto("/");
   const card = page.locator(".path .button").first();
-  const screen = page.locator(".welcome-art");
+  const screen = page.locator(".welcome-stage");
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
     await page.emulateMedia({ reducedMotion });

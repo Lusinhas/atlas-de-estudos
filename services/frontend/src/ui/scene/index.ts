@@ -1,2 +1,3 @@
-export type { Model } from "./models";
-export { playScenes, Scene } from "./view";
+export type { Preset } from "./motion";
+export { isModel, labels, type Model, models } from "./presets";
+export { Scene } from "./view";

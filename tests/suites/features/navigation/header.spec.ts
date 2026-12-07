@@ -55,35 +55,6 @@ test("a página de questão mostra o enunciado com JavaScript desativado", async
   }
 });
 
-test("a ilustração entra uma vez e respeita a preferência de movimento", async ({
-  page,
-}) => {
-  await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto("/");
-
-  const artwork = page.locator('main img[src$="/student.png"]');
-  const duration = () =>
-    artwork.evaluate((node) => {
-      const style = getComputedStyle(node);
-      return {
-        duration: style.animationDuration,
-        repeats: style.animationIterationCount,
-      };
-    });
-
-  expect(await duration()).toEqual({ duration: "0.56s", repeats: "1" });
-  const title = page.getByRole("heading", { level: 1 });
-
-  expect(await title.evaluate((node) => getComputedStyle(node).animationDuration)).toBe(
-    "0.28s",
-  );
-
-  await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect
-    .poll(() => artwork.evaluate((node) => getComputedStyle(node).animationName))
-    .toBe("none");
-});
-
 test("a busca do cabeçalho continua livre dos atalhos em qualquer largura", async ({
   page,
 }) => {

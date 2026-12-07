@@ -8,7 +8,7 @@ export const attributes = [
   { name: "tone", size: 1, offset: 6 },
 ];
 
-const vertex = `
+export const vertex = `
 attribute vec3 position;
 attribute vec3 normal;
 attribute float tone;
@@ -27,12 +27,15 @@ void main() {
   gl_Position = view * world;
 }`;
 
-const fragment = `
+export const fragment = `
 precision mediump float;
 uniform vec3 eye;
 uniform vec3 ink;
 uniform vec3 glow;
+uniform vec3 tile;
+uniform vec3 ground;
 uniform float shade;
+uniform float pattern;
 varying vec3 facing;
 varying vec3 color;
 varying vec3 place;
@@ -42,46 +45,27 @@ float cell(vec2 p) {
 }
 
 void main() {
+  vec2 f = floor(mod(gl_FragCoord.xy, 4.0));
+  float bayer = (4.0 * cell(mod(f, 2.0)) + cell(floor(f / 2.0))) / 16.0;
   vec3 n = normalize(facing);
   vec3 v = normalize(eye - place);
   vec3 key = normalize(vec3(-0.45, 0.6, 0.7));
   vec3 rim = normalize(vec3(0.8, 0.3, -0.6));
+  vec3 base = color;
   float light = 0.52 + 0.65 * max(dot(n, key), 0.0) + 0.06 * place.y;
   light += 0.35 * max(dot(n, rim), 0.0);
   light += 0.25 * pow(1.0 - max(dot(n, v), 0.0), 3.0);
   light += 0.35 * pow(max(dot(n, normalize(key + v)), 0.0), 20.0);
-  vec2 f = floor(mod(gl_FragCoord.xy, 4.0));
-  float bayer = (4.0 * cell(mod(f, 2.0)) + cell(floor(f / 2.0))) / 16.0;
-  float band = floor(light * shade * 4.0 + 0.5 + (bayer - 0.47) * 0.5) / 4.0;
-  vec3 base = mix(ink, color, min(band, 1.0));
-  gl_FragColor = vec4(mix(base, glow, clamp(band - 1.0, 0.0, 1.0) * 0.8), 1.0);
-}`;
-
-export function link(gl: WebGLRenderingContext) {
-  const program = gl.createProgram();
-
-  if (!program) {
-    return null;
-  }
-
-  for (const [kind, source] of [
-    [gl.VERTEX_SHADER, vertex],
-    [gl.FRAGMENT_SHADER, fragment],
-  ] as const) {
-    const shader = gl.createShader(kind);
-
-    if (shader) {
-      gl.shaderSource(shader, source);
-      gl.compileShader(shader);
-      gl.attachShader(program, shader);
+  if (pattern > 0.5) {
+    vec2 grid = floor(mat2(0.7071, -0.7071, 0.7071, 0.7071) * place.xz * 2.4);
+    float reach = length(place.xz);
+    base = mix(tile, ground, mod(grid.x + grid.y, 2.0));
+    light = 0.76 * mix(0.66, 1.0, smoothstep(0.55, 0.95, reach));
+    if (smoothstep(0.7, 1.9, 0.25 * place.x - place.z) > bayer) {
+      discard;
     }
   }
-
-  for (const [index, { name }] of attributes.entries()) {
-    gl.bindAttribLocation(program, index, name);
-  }
-
-  gl.linkProgram(program);
-
-  return program;
-}
+  float band = floor(light * shade * 4.0 + 0.5 + (bayer - 0.47) * 0.5) / 4.0;
+  vec3 lit = mix(ink, base, min(band, 1.0));
+  gl_FragColor = vec4(mix(lit, glow, clamp(band - 1.0, 0.0, 1.0) * 0.8), 1.0);
+}`;

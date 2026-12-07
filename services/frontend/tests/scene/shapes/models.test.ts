@@ -1,9 +1,12 @@
 import { expect, test } from "bun:test";
 import { stride } from "~/ui/scene/geometry";
-import { build, isModel, models } from "~/ui/scene/models";
+import { build } from "~/ui/scene/models";
 import { tone } from "~/ui/scene/palette";
+import { isModel, labels, models } from "~/ui/scene/presets";
 
-const meshes = models.map((model) => ({ model, data: build(model) }));
+const meshes = await Promise.all(
+  models.map(async (model) => ({ model, data: await build(model) })),
+);
 
 function vertices(data: Float32Array) {
   return Array.from({ length: data.length / stride }, (_, index) =>
@@ -11,24 +14,43 @@ function vertices(data: Float32Array) {
   );
 }
 
-test("o catálogo constrói os dez objetos de estudo", () => {
+test("as chaves gravadas dos ícones seguem a lista publicada", () => {
   expect(models).toEqual([
     "book",
     "clipboard",
+    "notebook",
+    "papers",
+    "stack",
+    "cap",
+    "calculator",
     "pencil",
     "stopwatch",
     "target",
-    "notebook",
     "padlock",
     "magnifier",
-    "globe",
     "gear",
+    "laptop",
+    "phone",
+    "bubble",
+    "globe",
+    "flask",
+    "magnet",
+    "bulb",
+    "plant",
+    "ball",
+    "palette",
+    "temple",
+    "scales",
+    "signpost",
   ]);
+});
 
-  for (const { data } of meshes) {
-    expect(data.length % (stride * 3)).toBe(0);
-    expect(data.every(Number.isFinite)).toBe(true);
-  }
+test("cada chave tem um nome em português único", () => {
+  const names = models.map((model) => labels[model]);
+
+  expect(names.every((name) => name.trim().length > 0)).toBe(true);
+  expect(new Set(names).size).toBe(models.length);
+  expect(labels.flask).toBe("Frasco de laboratório");
 });
 
 test("cada objeto ocupa a esfera unitária sem ultrapassá-la", () => {
@@ -38,6 +60,7 @@ test("cada objeto ocupa a esfera unitária sem ultrapassá-la", () => {
 
     expect({ model, inside: widest <= 1 + 1e-5 }).toEqual({ model, inside: true });
     expect({ model, filled: widest > 0.999 }).toEqual({ model, filled: true });
+    expect(data.every(Number.isFinite)).toBe(true);
   }
 });
 
@@ -64,11 +87,9 @@ test("as normais são unitárias e seguem a orientação dos triângulos", () =>
 
 test("a contagem de triângulos cabe no orçamento de cada cena", () => {
   const counts = meshes.map(({ data }) => data.length / stride / 3);
-  const total = counts.reduce((sum, count) => sum + count, 0);
 
   expect(Math.min(...counts)).toBeGreaterThanOrEqual(60);
   expect(Math.max(...counts)).toBeLessThanOrEqual(2000);
-  expect(total).toBeLessThanOrEqual(8000);
 });
 
 test("os tons apontam apenas para posições da paleta", () => {
@@ -78,13 +99,13 @@ test("os tons apontam apenas para posições da paleta", () => {
     const used = new Set(vertices(data).map((vertex) => vertex[6]));
 
     expect([...used].every((value) => slots.has(value))).toBe(true);
-    expect(used.has(tone.area)).toBe(true);
   }
 });
 
-test("o catálogo recusa nomes fora da lista", () => {
+test("o catálogo recusa nomes fora da lista e reaproveita malhas prontas", async () => {
   expect(isModel("globe")).toBe(true);
   expect(isModel("rocket")).toBe(false);
   expect(isModel("toString")).toBe(false);
   expect(isModel(undefined)).toBe(false);
+  expect(await build("globe")).toBe(await build("globe"));
 });

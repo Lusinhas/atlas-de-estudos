@@ -5,17 +5,17 @@
 
 .welcome-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
-  gap: var(--space-10);
-  padding-block: var(--space-20) var(--space-12);
+  grid-template-columns: minmax(0, 560px) minmax(0, 36rem);
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-16);
+  padding-block: var(--space-12);
 }
 
 .welcome-copy {
   display: grid;
   justify-items: start;
-  gap: var(--space-4);
-  max-width: 40rem;
+  gap: var(--space-6);
 }
 
 .welcome h1 {
@@ -39,35 +39,20 @@
   background: currentColor;
 }
 
-.welcome-tagline {
-  margin-top: calc(-1 * var(--space-1));
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-nav) / 1 var(--font-ui);
-}
-
 .welcome-lead {
-  max-width: 52ch;
+  max-width: 46ch;
   color: var(--text-soft);
   font-size: var(--size-lead);
   line-height: 1.55;
 }
 
-.welcome-hint {
-  color: var(--text-faint);
-  font-size: var(--size-small);
-}
-
-.welcome-art img {
-  width: 384px;
-  height: 384px;
-  image-rendering: pixelated;
-  filter: drop-shadow(0 0 40px color-mix(in srgb, var(--area) 26%, transparent));
-}
-
 @media (max-width: 1100px) {
-  .welcome-art img {
-    width: 256px;
-    height: 256px;
+  .welcome-grid {
+    gap: var(--space-10);
+  }
+
+  .welcome h1 {
+    font-size: var(--display-l);
   }
 }
 
@@ -75,19 +60,6 @@
   .welcome-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-6);
-    padding-block: var(--space-8) var(--space-10);
-  }
-
-  .welcome-art {
-    order: -1;
-  }
-
-  .welcome-art img {
-    width: 128px;
-    height: 128px;
-  }
-
-  .welcome h1 {
-    font-size: var(--display-l);
+    padding-block: var(--space-4) var(--space-10);
   }
 }
