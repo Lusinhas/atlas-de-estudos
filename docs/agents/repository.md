@@ -1,6 +1,6 @@
 # Comandos, automação e publicação
 
-O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute `make help` para ver os comandos. Na raiz, [.env.example](../../.env.example) lista as opções que podem ser copiadas para `.env`. O [.gitignore](../../.gitignore) mantém credenciais locais, bancos, uploads e saídas de compilação fora do repositório.
+O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute `make help` para ver os comandos. Na raiz, [.env.example](../../.env.example) lista as opções que podem ser copiadas para `.env`. O [.gitignore](../../.gitignore) mantém credenciais locais, bancos, uploads, saídas de compilação, relatórios de teste, worktrees de agentes e arquivos de editor fora do repositório.
 
 ## Automação no GitHub
 
