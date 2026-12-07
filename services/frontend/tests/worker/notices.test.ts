@@ -40,10 +40,6 @@ test("o empacotamento prefere o aviso instalado e completa apenas os textos ause
   expect(react.texts.join("\n")).toContain("MIT License");
   expect(read).not.toHaveBeenCalled();
 
-  const icons = await packageNotice("node_modules/lucide-react", { read });
-  expect(icons.texts.join("\n")).toContain("Lucide Contributors");
-  expect(icons.texts).toContain(marker);
-
   for (const name of ["remark-math", "rehype-katex"]) {
     const plugin = await packageNotice(`node_modules/${name}`, { read });
     expect(plugin.texts).toEqual([marker]);

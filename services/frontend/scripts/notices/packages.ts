@@ -2,7 +2,7 @@ import { readdir } from "node:fs/promises";
 import { join } from "node:path";
 
 import type { NoticeCache } from "./cache";
-import { feather, upstreamLicense } from "./sources";
+import { upstreamLicense } from "./sources";
 
 export function contributors(builds: Bun.BuildOutput[]) {
   const directories = new Set<string>();
@@ -51,17 +51,6 @@ export async function packageNotice(
     }
 
     texts.push(new TextDecoder().decode(await cache.read(source)));
-  }
-
-  if (
-    name === "lucide-react" &&
-    texts.some((text) => text.includes("Feather (MIT)")) &&
-    !texts.some(
-      (text) =>
-        text.includes("Cole Bemis") && text.includes("Permission is hereby granted"),
-    )
-  ) {
-    texts.push(new TextDecoder().decode(await cache.read(feather)));
   }
 
   return { label, texts };
