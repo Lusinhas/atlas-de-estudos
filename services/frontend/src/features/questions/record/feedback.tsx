@@ -1,6 +1,13 @@
 import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
+
+const tones = { true: "success", false: "danger", null: "" };
+const titles = {
+  true: "Resposta correta",
+  false: "Resposta incorreta",
+  null: "Resposta registrada",
+};
 
 export function Feedback({
   question: q,
@@ -15,26 +22,24 @@ export function Feedback({
 }) {
   const hasKey = numeric || !!q.choices?.length;
   const key = answerKey(q);
-  const grade = result?.correct;
+  const grade = String(result?.correct ?? null) as keyof typeof tones;
 
   return (
     <div role="status">
-      {unavailable && <p>Não foi possível consultar a resposta anterior.</p>}
+      {unavailable && (
+        <p className="notice warning">
+          Não foi possível consultar a resposta anterior.
+        </p>
+      )}
       {result && (
         <div className="pr-answer-reveal">
           <div>
-            <div className="pr-response" data-grade={String(grade)}>
+            <div className={`notice pr-response ${tones[grade]}`} data-grade={grade}>
               <i>
-                <Icon name={grade === false ? "close" : "check"} size={18} />
+                <AtlasIcon name={grade === "false" ? "close" : "check"} size={16} />
               </i>
               <div>
-                <strong>
-                  {result.correct === null
-                    ? "Resposta registrada"
-                    : result.correct
-                      ? "Resposta correta"
-                      : "Resposta incorreta"}
-                </strong>
+                <strong>{titles[grade]}</strong>
                 <p>
                   {hasKey
                     ? `Você marcou ${result.value}.`
@@ -42,7 +47,7 @@ export function Feedback({
                 </p>
               </div>
               {key && (
-                <span>
+                <span className="pr-response-key">
                   Gabarito{" "}
                   <span>
                     {key.terms && `${key.terms} = `}

@@ -10,11 +10,12 @@ const values = [
   ["correct", "Acertei"],
   ["incorrect", "Preciso revisar"],
 ];
+
 export function Written({ choice, choose, self, assess }: Props) {
   return (
     <>
-      <label>
-        Escreva sua resposta
+      <label className="pr-field">
+        <span className="label">Escreva sua resposta</span>
         <textarea
           rows={6}
           value={choice}
@@ -22,18 +23,20 @@ export function Written({ choice, choose, self, assess }: Props) {
         />
       </label>
       <fieldset className="pr-self">
-        <legend>Autoavaliação</legend>
-        {values.map(([key, label]) => (
-          <label key={key}>
-            <input
-              type="radio"
-              name="autoavaliacao"
-              checked={self === key}
-              onChange={() => assess(key)}
-            />
-            {label}
-          </label>
-        ))}
+        <legend className="label">Autoavaliação</legend>
+        <div>
+          {values.map(([key, label]) => (
+            <label key={key}>
+              <input
+                type="radio"
+                name="autoavaliacao"
+                checked={self === key}
+                onChange={() => assess(key)}
+              />
+              {label}
+            </label>
+          ))}
+        </div>
       </fieldset>
     </>
   );

@@ -1,0 +1,60 @@
+.pr-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  margin-top: var(--space-5);
+}
+
+.pr-pager > p {
+  color: var(--text-faint);
+  font: var(--text-small) / 1.4 var(--font-mono);
+}
+
+.pr-pager > p strong {
+  color: var(--text);
+  font-weight: var(--weight-medium);
+}
+
+.pr-pager > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.pr-pager > div > span {
+  padding-inline: var(--space-1);
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+}
+
+.pr-pager .button {
+  min-width: var(--control-compact);
+  padding-inline: var(--space-2);
+  font-family: var(--font-mono);
+}
+
+.pr-pager .button[aria-current] {
+  border-color: var(--select);
+  background: var(--select);
+  color: var(--select-ink);
+  box-shadow: var(--depth-key-pressed);
+}
+
+.pr-pager :is([rel="prev"], [data-previous="true"]) svg {
+  scale: -1 1;
+}
+
+@media (max-width: 720px) {
+  .pr-pager {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .pr-pager .button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

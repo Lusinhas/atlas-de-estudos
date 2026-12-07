@@ -1,6 +1,6 @@
 import type { Question } from "~/features/questions/reader";
 import { Feedback, useAttempt, Written } from "~/features/questions/record";
-import { AtlasIcon, Icon, Toast, usePress } from "~/ui/elements";
+import { AtlasIcon, Toast, usePress } from "~/ui/elements";
 import { Alternatives, SumChoices } from "./choices";
 import { acceptedLetters } from "./grading";
 import { Reason } from "./reason";
@@ -9,7 +9,7 @@ export function Answer({ question: q }: { question: Question }) {
   const attempt = useAttempt(q);
   const blocked = attempt.numeric ? !attempt.codes.length : !attempt.value;
   const submit = usePress<HTMLButtonElement>(!blocked && !attempt.saving);
-  const review = usePress<HTMLInputElement>(true);
+  const review = usePress<HTMLLabelElement>(true);
 
   return (
     <div className="pr-answer">
@@ -28,10 +28,10 @@ export function Answer({ question: q }: { question: Question }) {
       ) : (
         <Written {...attempt} />
       )}
-      <div className="pr-actions">
+      <div className="pr-actions pr-answer-actions">
         <button
           type="button"
-          className="pr-button primary"
+          className="button primary"
           ref={submit}
           onClick={attempt.submit}
           disabled={attempt.saving || blocked}
@@ -42,18 +42,13 @@ export function Answer({ question: q }: { question: Question }) {
               ? "Atualizar resposta"
               : "Registrar resposta"}
         </button>
-        <label>
+        <label className="button pr-review" ref={review}>
           <input
-            ref={review}
             type="checkbox"
             checked={attempt.review}
             onChange={(event) => attempt.toggle(event.target.checked)}
           />
-          {attempt.review ? (
-            <Icon name="check" size={17} />
-          ) : (
-            <AtlasIcon name="bookmark" size={17} />
-          )}
+          <AtlasIcon name={attempt.review ? "check" : "bookmark"} size={16} />
           Revisar depois
         </label>
       </div>

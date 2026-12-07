@@ -1,6 +1,6 @@
-import { ArrowLeft, ArrowRight, CheckCheck } from "lucide-react";
 import { ItemReader, Navigation, Progress } from "~/features/simulations/reading";
 import { move, type Session } from "~/features/simulations/session";
+import { AtlasIcon } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 
 interface Props {
@@ -13,6 +13,7 @@ interface Props {
 
 export function Active({ session: s, now, update, finish, grading }: Props) {
   const item = s.items[s.index];
+  const last = s.items.length - 1;
   const navigate = (i: number) => update(move(s, i, Date.now()));
   const choose = (v: string) =>
     update({ ...s, choices: { ...s.choices, [item.id]: v } });
@@ -22,65 +23,66 @@ export function Active({ session: s, now, update, finish, grading }: Props) {
       <SectionTitle>Caderno do simulado</SectionTitle>
       <Progress session={s} now={now} />
       {s.items.length < s.requested && (
-        <p>
+        <p className="notice warning">
           <b>Caderno incompleto</b> · {s.items.length} questões disponíveis.
         </p>
       )}
       <fieldset disabled={s.locked} className="sim-session">
         <Navigation session={s} navigate={navigate} />
-        <article className="pr-card sim-paper" aria-label="Questão atual">
-          <header>
+        <article className="window pr-paper sim-paper" aria-label="Questão atual">
+          <header className="window-title">
             <h3>
               Questão {s.index + 1} de {s.items.length}
             </h3>
-            <span>
-              {item.board} · {item.year} · {item.subject}
-            </span>
+            <span>{[item.board, item.year, item.subject].join(" · ")}</span>
           </header>
-          <ItemReader
-            key={item.id}
-            id={item.id}
-            selection={s.choices[item.id] ?? ""}
-            choose={choose}
-          />
-          <button
-            className="sim-clear"
-            type="button"
-            disabled={!s.choices[item.id]}
-            onClick={() => choose("")}
-          >
-            Limpar resposta
-          </button>
+          <div className="window-body">
+            <ItemReader
+              key={item.id}
+              id={item.id}
+              selection={s.choices[item.id] ?? ""}
+              choose={choose}
+            />
+            <button
+              className="button quiet small sim-clear"
+              type="button"
+              disabled={!s.choices[item.id]}
+              onClick={() => choose("")}
+            >
+              <AtlasIcon name="close" size={14} />
+              Limpar resposta
+            </button>
+          </div>
         </article>
         <div className="pr-actions sim-paging">
           <button
-            className="pr-button"
+            className="button"
             type="button"
             disabled={!s.index}
             onClick={() => navigate(s.index - 1)}
           >
-            <ArrowLeft size={16} aria-hidden="true" />
+            <AtlasIcon name="arrow" size={16} />
             Questão anterior
           </button>
           <button
-            className="pr-button"
+            className="button"
             type="button"
-            disabled={s.index === s.items.length - 1}
+            disabled={s.index === last}
             onClick={() => navigate(s.index + 1)}
           >
             Próxima questão
-            <ArrowRight size={16} aria-hidden="true" />
+            <AtlasIcon name="arrow" size={16} />
           </button>
         </div>
       </fieldset>
       <div className="sim-submit">
         <button
-          className="pr-button primary"
+          className="button primary"
           type="button"
           disabled={grading}
           onClick={finish}
         >
-          <CheckCheck size={18} aria-hidden="true" />
+          <AtlasIcon name="done" size={18} />
           {grading
             ? "Corrigindo…"
             : s.locked

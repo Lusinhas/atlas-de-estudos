@@ -10,12 +10,10 @@ export function animateRows(rows: Element[], entering: boolean, signal: AbortSig
     return Promise.resolve();
   }
 
-  const hidden = { opacity: 0, transform: `translateY(${entering ? 5 : -3}px)` };
+  const hidden = { opacity: 0, transform: `translateY(${entering ? 6 : -3}px)` };
+  const timing = motion(entering);
   const animations = rows.map((row) =>
-    row.animate(entering ? [hidden, visible] : [visible, hidden], {
-      duration: entering ? 180 : 125,
-      easing: entering ? "cubic-bezier(.2,.75,.2,1)" : "ease-in",
-    }),
+    row.animate(entering ? [hidden, visible] : [visible, hidden], timing),
   );
   const cancel = () => {
     for (const animation of animations) {
@@ -27,4 +25,19 @@ export function animateRows(rows: Element[], entering: boolean, signal: AbortSig
   return Promise.allSettled(animations.map((animation) => animation.finished)).finally(
     () => signal.removeEventListener("abort", cancel),
   );
+}
+
+function motion(entering: boolean) {
+  const tokens = getComputedStyle(document.documentElement);
+  const read = (name: string, fallback: string) =>
+    tokens.getPropertyValue(name).trim() || fallback;
+  const duration = read(
+    entering ? "--duration-base" : "--duration-quick",
+    entering ? "180ms" : "120ms",
+  );
+
+  return {
+    duration: Number.parseFloat(duration) * (duration.endsWith("ms") ? 1 : 1000),
+    easing: entering ? read("--ease-out", "ease-out") : read("--ease-in", "ease-in"),
+  };
 }

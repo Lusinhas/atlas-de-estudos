@@ -1,0 +1,56 @@
+.sim-correction {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sim-correction > li {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+}
+
+.sim-correction header,
+.sim-correction dl {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-8);
+}
+
+.sim-correction header {
+  justify-content: space-between;
+}
+
+.sim-correction h3 {
+  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+}
+
+.sim-correction header .tag {
+  border-color: var(--tone-line);
+  color: var(--tone);
+}
+
+.sim-correction dd {
+  margin-top: var(--space-1);
+  color: var(--text);
+  font: var(--weight-medium) var(--text-ui) / 1.3 var(--font-mono);
+}
+
+.sim-correction [data-key="answer"] dd {
+  color: var(--success);
+}
+
+.sim-correction [data-outcome="incorrect"] [data-key="choice"] dd {
+  color: var(--danger);
+}
+
+.sim-result > .section-head:not(:first-child) {
+  margin-top: var(--space-4);
+}
+
+@media (max-width: 720px) {
+  .sim-correction > li {
+    padding: var(--space-4);
+  }
+}

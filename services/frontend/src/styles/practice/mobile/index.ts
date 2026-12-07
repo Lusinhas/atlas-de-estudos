@@ -1,3 +1,1 @@
-import "./banner.css";
-import "./catalog.css";
-import "./reader.css";
+import "./writing.css";

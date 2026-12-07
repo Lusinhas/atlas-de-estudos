@@ -1,80 +1,71 @@
 .pr-form {
-  padding: clamp(15.2px, 1.8vw, 23.2px);
-  margin-block: 0 14.4px;
+  margin-bottom: var(--space-10);
 }
+
+.pr-form > .window-body {
+  display: grid;
+  gap: var(--space-5);
+}
+
 .pr-fields {
   display: flex;
-  align-items: flex-end;
-  gap: 16px 13.6px;
+  align-items: end;
   flex-wrap: wrap;
+  gap: var(--space-4);
 }
-.practice
-  label:where(:has(select, textarea, input:not([type="checkbox"], [type="radio"]))) {
-  display: flex;
-  flex-direction: column;
-  gap: 6.88px;
-  font-size: 13.76px;
-  color: #405772;
-  font-weight: 650;
+
+.pr-field {
+  display: grid;
+  flex: 1 1 160px;
+  gap: var(--space-2);
   min-width: 0;
 }
-.pr-fields > label {
-  flex: 1 1 140px;
+
+.pr-field > .label {
+  margin: 0;
 }
-.pr-form input::placeholder {
-  color: #757575;
+
+.pr-field:has(input[type="search"]) {
+  flex: 3 1 260px;
 }
-.pr-fields > label:has(input[type="search"]) {
-  flex: 2.15 1 200px;
-}
-.practice
-  :where(
-    select,
-    textarea,
-    input:not([type="checkbox"], [type="radio"], [type="hidden"])
-  ) {
-  padding: 6.4px 13.6px;
-  background: #fafcff;
-  border: 1px solid #a7b9cf;
-  border-radius: 9px;
-  font-family: inherit;
-  font-weight: 460;
-  font-size: 13.76px;
-  color: #405772;
+
+.pr-field > :is(input, select, textarea),
+.practice textarea {
   width: 100%;
-  min-height: 46px;
 }
+
+.pr-fields > .pr-actions {
+  flex: none;
+}
+
 .pr-select {
   position: relative;
 }
+
 .pr-select svg {
   position: absolute;
-  right: 13.6px;
   top: 50%;
-  transform: translateY(-50%);
+  right: var(--space-3);
+  translate: 0 -50%;
   pointer-events: none;
 }
-.practice .pr-field-select {
-  appearance: none;
-  padding-right: 43.2px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23384e79' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-position: right 14.4px center;
-  background-repeat: no-repeat;
-  background-size: 16px auto;
-}
-@media (forced-colors: active) {
-  .practice .pr-field-select {
-    appearance: auto;
-    background-image: none;
+
+@media (max-width: 720px) {
+  .pr-fields {
+    flex-direction: column;
+    align-items: stretch;
   }
-}
-.practice textarea {
-  background: white;
-  border-color: #778bad;
-  box-shadow: inset 0 2px 0 #e5eaf3;
-  color: #19275a;
-  resize: vertical;
-  font-size: 14.24px;
-  padding: 11.84px 13.6px;
-  line-height: 1.55;
+
+  .pr-field,
+  .pr-field:has(input[type="search"]) {
+    flex: none;
+  }
+
+  .pr-fields > .pr-actions > .button {
+    flex: 1 1 auto;
+  }
+
+  .pr-field > :is(input, select) {
+    min-height: 44px;
+  }
 }

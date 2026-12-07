@@ -1,4 +1,3 @@
 import "./frame.css";
-import "./banner.css";
-import "./lists.css";
-import "./badge.css";
+import "./kit.css";
+import "./reading.css";

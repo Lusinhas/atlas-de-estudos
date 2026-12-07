@@ -1,94 +1,87 @@
-.sim-tracker,
-.sim-time,
-.sim-nav {
+.sim-tracker {
+  position: sticky;
+  z-index: 4;
+  top: var(--space-3);
+}
+
+.sim-tracker > .window {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-.sim-tracker {
   justify-content: space-between;
-  padding: 16px clamp(16px, 2vw, 28px);
-  color: #304a72;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border-color: var(--control-line);
 }
-.sim-tracker label {
-  display: grid;
-  gap: 6px;
-  flex: 1 1 140px;
-  max-width: 340px;
-  font-weight: 650;
-}
-.sim-tracker progress {
-  appearance: none;
-  width: 100%;
-  height: 8px;
-  border: 0;
-  border-radius: 4px;
-  overflow: hidden;
-  background: #dfe9f8;
-}
-.sim-tracker progress::-webkit-progress-bar {
-  background: #dfe9f8;
-}
-.sim-tracker progress::-webkit-progress-value {
-  background: #3559b2;
-}
-.sim-tracker progress::-moz-progress-bar {
-  background: #3559b2;
-}
+
 .sim-time {
-  color: #344d73;
-  border-inline-start: 1px solid #d1def0;
-  padding-inline-start: 16px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
 }
+
+.sim-time > svg {
+  color: var(--area);
+}
+
 .sim-time span {
   display: grid;
-  font-size: 0.84rem;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
 }
+
 .sim-time b {
-  font:
-    700 1.35rem / 1.25 Inter,
-    sans-serif;
-  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  font: 400 var(--display-s) / 1 var(--font-display);
+  letter-spacing: 0.02em;
 }
-.sim-tracker label span {
-  display: flex;
-  gap: 9px;
-  flex-wrap: wrap;
-  align-items: baseline;
+
+.sim-tracker label {
+  display: grid;
+  flex: 1 1 220px;
+  gap: var(--space-2);
+  max-width: 420px;
 }
+
+.sim-tracker label > span {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
 .sim-tracker label b {
-  color: #334e80;
-  font-size: 0.88rem;
-  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  font-weight: var(--weight-medium);
 }
-.sim-nav {
-  margin: 16px 0;
-  gap: 8px;
+
+.sim-tracker progress {
+  width: 100%;
+  height: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+  appearance: none;
 }
-.sim-nav button {
-  display: inline-flex;
-  gap: 3px;
-  align-items: center;
-  justify-content: center;
-  min-width: 44px;
-  min-height: 44px;
-  border: 1px solid #9db6d9;
-  border-radius: 9px;
-  background: white;
-  box-shadow: 0 2px #b8c9e3;
-  color: #294b81;
-  font:
-    670 0.95rem Inter,
-    sans-serif;
-  cursor: pointer;
+
+.sim-tracker progress::-webkit-progress-bar {
+  background: var(--sunken);
 }
-.sim-nav button:has(svg) {
-  background: #e4f2ed;
-  color: #265d4c;
+
+.sim-tracker progress::-webkit-progress-value {
+  background: repeating-linear-gradient(90deg, var(--area) 0 6px, transparent 6px 8px);
+  transition: width var(--duration-slow) var(--ease-out);
 }
-.sim-nav button[aria-current] {
-  color: white;
-  background: #284cb4;
-  border-color: #203b85;
+
+.sim-tracker progress::-moz-progress-bar {
+  background: repeating-linear-gradient(90deg, var(--area) 0 6px, transparent 6px 8px);
+}
+
+@media (max-width: 720px) {
+  .sim-tracker {
+    position: static;
+  }
 }

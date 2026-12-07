@@ -1,116 +1,91 @@
 .pr-context {
-  --pr-document-inset: clamp(16px, 2.2vw, 20.8px);
-  --pr-document-block: 12.8px;
-  margin: clamp(13.12px, 1.6vw, 18.56px) 0 clamp(13.12px, 1.1vw, 15.84px);
-  border: 1px solid #c0d0e8;
-  border-radius: 11px;
+  --panel-open-surface: var(--overlay);
   overflow: clip;
-  background: #f6f9ff;
-  font-size: 16.64px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
 }
-.practice .pr-context > summary {
+
+.pr-context > summary {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 8px;
+  justify-content: space-between;
+  gap: var(--space-3);
   min-height: 44px;
-  padding: 10.24px 14.72px 10.24px 16px;
-  background: #eaf1fc;
-  color: #354e78;
-  font-size: 14.72px;
-  font-weight: 740;
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-4);
+  color: var(--text-soft);
+  list-style: none;
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out);
 }
-.practice .pr-context[open] > summary {
-  box-shadow: inset 0 -1px #9db1d1;
+
+.pr-context > summary::-webkit-details-marker {
+  display: none;
 }
-.practice .pr-context > summary::after {
-  content: none;
+
+.pr-context > summary:hover {
+  background: var(--panel-hover-surface, var(--raised));
+  color: var(--text);
 }
-@media (hover: hover) {
-  .practice .pr-context > summary:hover {
-    background: #e0ecfc;
-  }
-}
-.practice .pr-context > summary:focus-visible {
-  outline: 2px solid #294cae;
+
+.pr-context > summary:focus-visible {
   outline-offset: -3px;
 }
-.practice .pr-context > summary:is(:active, [data-pressed]) {
-  background: #d6e5fa;
-  box-shadow: inset 0 2px #a5b9de;
+
+.pr-context[open] > summary {
+  border-bottom: 1px solid var(--line);
+  background: var(--panel-open-surface);
+  color: var(--text);
 }
-.pr-context summary > svg {
-  flex: none;
-}
-.pr-context summary h3 {
-  margin: 0;
+
+.pr-context > summary h3 {
+  min-width: 0;
   color: inherit;
-  font: inherit;
+  font: var(--weight-medium) var(--text-small) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
   overflow-wrap: anywhere;
 }
-.pr-context .pr-document :is(h3, h4) {
-  margin: 0;
-  color: #213e61;
-  font:
-    675 1.08em / 1.4 Inter,
-    sans-serif;
-  letter-spacing: -0.014em;
-}
+
 .pr-context[open] > summary > svg {
   transform: rotate(180deg);
 }
-@media (prefers-reduced-motion: no-preference) {
-  .practice .pr-context > summary {
-    transition:
-      background-color 150ms ease,
-      box-shadow 150ms ease;
-  }
-  .practice .pr-context > summary:is(:active, [data-pressed]) {
-    transition-duration: 45ms;
-  }
-}
+
 .pr-document {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75em;
+  padding: var(--space-4) var(--space-5);
+  color: var(--text-read);
+  font-size: var(--text-read);
+  line-height: var(--leading-read);
   overflow-wrap: anywhere;
-  gap: 0.72em;
-  margin: 16px clamp(13.6px, 2.2vw, 16px);
-  padding: var(--pr-document-block) var(--pr-document-inset);
-  border: 1px solid var(--pr-line);
-  border-radius: 10px;
-  background: white;
-  box-shadow: 0 2px var(--pr-shadow);
 }
-.pr-document .rich,
-.pr-document blockquote,
-.pr-document p {
+
+.pr-document > :not(.pr-citations) {
+  max-width: 76ch;
+}
+
+.pr-document :is(.rich, blockquote, p) {
   margin: 0;
-  max-width: none;
-  font: inherit;
-  line-height: 1.6;
-  white-space: pre-wrap;
   color: inherit;
+  font: inherit;
+  white-space: pre-wrap;
 }
+
+.pr-document :is(h3, h4) {
+  color: var(--text);
+  font: var(--weight-strong) var(--text-body) / var(--leading-tight) var(--font-text);
+}
+
 .pr-document > blockquote {
-  padding: 0;
-  border: none;
+  padding-left: var(--space-4);
+  border-left: 3px solid var(--area);
 }
-.pr-citations {
-  margin-inline: calc(0px - var(--pr-document-inset));
-  margin-block-end: calc(0px - var(--pr-document-block));
-  padding: 8.8px var(--pr-document-inset);
-  border-top: 1px solid #d5e2f1;
-  color: #47577a;
-  font-size: 0.85em;
-  font-weight: 460;
-}
-.pr-citations p {
-  line-height: 1.5;
-}
-.pr-citations a {
-  color: #152d90;
-  text-underline-offset: auto;
-}
-.pr-document > blockquote > p + p {
-  margin-top: 0.7em;
+
+@media (max-width: 720px) {
+  .pr-document {
+    padding: var(--space-4);
+    font-size: var(--text-body);
+  }
 }

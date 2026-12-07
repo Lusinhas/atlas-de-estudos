@@ -10,19 +10,14 @@ export function Guidance({ q }: { q: Question }) {
     <>
       {hints.length > 0 && <Hints items={hints} />}
       {(q.solution || q.hasSolution) && (
-        <section className="pr-card pr-solution" aria-label="Resolução do Atlas">
-          <details className="disclosure">
+        <section className="window pr-solution" aria-label="Resolução do Atlas">
+          <details className="disclosure" data-panel-colors>
             <PanelSummary>
               <h2>
-                <i>
-                  <AtlasIcon name="lesson" size={21} />
-                </i>{" "}
+                <AtlasIcon name="lesson" size={16} />
                 Resolução do Atlas
               </h2>
-              <span className="pr-solution-toggle press-feedback">
-                <i className="pr-solution-arrow">
-                  <AtlasIcon name="down" size={16} />
-                </i>
+              <span className="button small pr-solution-toggle">
                 <span data-state="closed">
                   <span>Conferir resolução</span>
                   <span aria-hidden="true">Ver</span>
@@ -31,6 +26,7 @@ export function Guidance({ q }: { q: Question }) {
                   <span>Recolher resolução</span>
                   <span aria-hidden="true">Recolher</span>
                 </span>
+                <AtlasIcon name="down" size={16} />
               </span>
             </PanelSummary>
             <div className="disclosure-content">

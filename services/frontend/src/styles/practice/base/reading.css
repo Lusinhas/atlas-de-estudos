@@ -1,0 +1,38 @@
+.practice .pr-reading {
+  color: var(--text-read);
+  line-height: var(--leading-read);
+}
+
+.practice .pr-reading > figure {
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  box-shadow: none;
+}
+
+.practice .pr-reading blockquote {
+  border-left: 3px solid var(--area);
+  background: transparent;
+  color: var(--text-read);
+}
+
+.practice .pr-reading > figure > figcaption {
+  border-top: 1px solid var(--line);
+  background: var(--sunken);
+  color: var(--text-faint);
+  font-size: var(--text-small);
+}
+
+.practice .pr-reading dl > div {
+  border-top-color: var(--line);
+}
+
+.practice .pr-reading dt {
+  color: var(--text-soft);
+  font-family: var(--font-mono);
+}
+
+.practice .pr-reading .pr-attribution {
+  color: var(--text-faint);
+}

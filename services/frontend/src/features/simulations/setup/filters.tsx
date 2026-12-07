@@ -3,7 +3,7 @@ import { Select } from "~/ui/practice";
 
 export function Filters({ catalog }: { catalog: Catalog }) {
   return (
-    <div className="sim-filters">
+    <>
       <Select
         name="institution"
         label="Banca"
@@ -21,6 +21,6 @@ export function Filters({ catalog }: { catalog: Catalog }) {
           .filter((i) => !i.parentId)
           .map((i) => ({ label: i.name ?? "", value: i.slug ?? "" }))}
       />
-    </div>
+    </>
   );
 }

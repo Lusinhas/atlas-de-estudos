@@ -1,0 +1,43 @@
+@media (max-width: 800px) {
+  .pr-model-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .pr-tabs {
+    --tab-gap: var(--space-2);
+  }
+
+  .pr-tabs a {
+    min-height: 68px;
+    padding: var(--space-3) var(--space-2);
+    border-radius: var(--radius-m);
+  }
+
+  .pr-tabs a strong {
+    font: var(--weight-strong) var(--text-ui) / var(--leading-tight) var(--font-text);
+  }
+
+  .pr-tabs a small {
+    margin-top: 2px;
+    font-size: var(--text-micro);
+  }
+
+  .pr-tabs i {
+    display: none;
+  }
+
+  .pr-writing-title {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .practice .pr-tool-title {
+    font-size: var(--text-lead);
+  }
+
+  .pr-fields[action="/redacoes/repertorios"] .pr-actions > :is(.pr-button, .button) {
+    flex: 1 1 auto;
+  }
+}

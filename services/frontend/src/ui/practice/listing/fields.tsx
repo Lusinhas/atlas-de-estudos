@@ -17,9 +17,9 @@ export function Select({
   empty?: string;
 }) {
   return (
-    <label>
-      {label}
-      <select className="pr-field-select" name={name} defaultValue={initial ?? ""}>
+    <label className="pr-field">
+      <span className="label">{label}</span>
+      <select name={name} defaultValue={initial ?? ""}>
         <option value="">{empty ?? "Todas as opções"}</option>
         {initial && !options.some(({ value }) => value === initial) && (
           <option value={initial}>{initial}</option>
@@ -46,8 +46,8 @@ export function Field({
   placeholder: string;
 }) {
   return (
-    <label>
-      {label}
+    <label className="pr-field">
+      <span className="label">{label}</span>
       <input
         type={name === "busca" ? "search" : "text"}
         name={name}

@@ -1,143 +1,90 @@
-.pr-self label {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-right: 12px;
-}
-.pr-self {
-  padding-block: 12px;
-}
-.pr-answer .pr-actions {
+.pr-answer {
   display: grid;
-  align-items: stretch;
-  grid-template-columns: repeat(2, minmax(0, 192px));
-  border-top: 1px solid #d8e2f2;
-  padding-top: 16px;
-  gap: 10.4px;
+  gap: var(--space-5);
 }
-.pr-answer .pr-actions :is(.pr-button, label) {
-  --answer-shadow: #9aaed1;
-  --answer-depth: 3px;
-  --answer-press: cubic-bezier(0.2, 0.75, 0.2, 1);
-  min-height: 44px;
-  padding: 8px 11.2px;
-  font:
-    660 14.88px / 1.25 Inter,
-    sans-serif;
-  border-radius: 9px;
-  box-shadow: 0 var(--answer-depth) var(--answer-shadow);
+
+.pr-answer > [role="status"]:empty {
+  display: none;
 }
-.pr-answer .pr-actions label {
+
+.pr-answer-actions {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.pr-review {
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 7.2px;
-  color: #405b8b;
-  border: 1px solid #acbfdf;
-  background: #f5f8ff;
-  cursor: pointer;
 }
-.pr-answer .pr-actions label input {
+
+.pr-review > input {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  margin: 0;
   opacity: 0;
-  cursor: pointer;
 }
-.pr-answer label:has(input:focus-visible) {
-  outline: 3px solid #456ae4;
-  outline-offset: 1px;
+
+.pr-review:has(> input:checked) {
+  border-color: var(--blue-300);
+  background: var(--accent-surface);
+  color: var(--blue-100);
 }
-.pr-answer .pr-actions label:has(input:checked) {
-  --answer-shadow: #617fb5;
-  color: #21458d;
-  background: #dce8ff;
-  border-color: #5877b7;
+
+.pr-review:has(> input:checked) svg {
+  color: var(--success);
 }
-.pr-answer > [role="status"]:empty {
-  display: none;
+
+.pr-review:has(> input:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }
-.pr-answer .pr-actions .pr-button:disabled {
-  color: #54627a;
-  border-color: #94a4be;
-  box-shadow: 0 3px #a0aec7;
+
+.pr-self {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
-.pr-answer .pr-actions .pr-button:enabled {
-  --answer-shadow: #253c81;
-  border-color: #192d76;
+
+.pr-self > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
 }
-@media (hover: hover) {
-  .pr-answer .pr-actions :is(.pr-button:enabled, label):hover {
-    --answer-depth: 4px;
-  }
-  .pr-answer .pr-actions .pr-button:enabled:hover {
-    background: #203eaf;
-  }
-  .pr-answer .pr-actions label:not(:has(input:checked)):hover {
-    background: #e9f0ff;
-    border-color: #718cc1;
-  }
+
+.pr-self label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  color: var(--text-read);
 }
-.pr-answer
-  .pr-actions
-  :is(.pr-button:enabled, label):is(
-    :active,
-    [data-pressed],
-    :has(input[data-pressed])
-  ) {
-  --answer-depth: 1px;
-}
-@media (max-width: 360px) {
-  .pr-answer .pr-actions {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
+
 @media (prefers-reduced-motion: no-preference) {
-  .pr-answer .pr-actions :is(.pr-button:enabled, label) {
-    transition:
-      translate 145ms var(--answer-press),
-      box-shadow 145ms var(--answer-press),
-      background-color 145ms,
-      border-color 145ms,
-      color 145ms;
-  }
-  @media (hover: hover) and (pointer: fine) {
-    .pr-answer .pr-actions .pr-button:enabled:hover {
-      translate: 0 -2px;
-    }
-    .pr-answer .pr-actions label:hover {
-      translate: 0 -1px;
-    }
-  }
-  .pr-answer
-    .pr-actions
-    :is(.pr-button:enabled, label):is(
-      :active,
-      [data-pressed],
-      :has(input[data-pressed])
-    ) {
-    translate: 0 2px;
-    transition-duration: 30ms;
-  }
   .pr-answer-reveal {
     display: grid;
     grid-template-rows: 1fr;
     transition:
-      grid-template-rows 260ms cubic-bezier(0.2, 0.75, 0.2, 1),
-      opacity 190ms ease-out;
+      grid-template-rows var(--duration-slow) var(--ease-out),
+      opacity var(--duration-base) var(--ease-out);
   }
+
   .pr-answer-reveal > div {
     min-block-size: 0;
     overflow: clip;
-    overflow-clip-margin: 2px;
+    overflow-clip-margin: 4px;
   }
+
   @starting-style {
     .pr-answer-reveal {
       grid-template-rows: 0fr;
       opacity: 0;
     }
+  }
+}
+
+@media (max-width: 720px) {
+  .pr-answer-actions > .button {
+    flex: 1 1 auto;
   }
 }
