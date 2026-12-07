@@ -1,28 +1,46 @@
-.pr-paper > .window-body {
+.pr-paper {
   display: grid;
-  gap: var(--space-5);
-  padding: var(--space-6);
+  gap: var(--space-6);
+  min-width: 0;
 }
 
-:is(.pr-paper, .pr-explanation) .pr-reading {
+.pr-paper > .pr-reading {
+  color: var(--text);
   font-size: var(--size-read);
 }
 
-.pr-paper :is(.window-body, .sim-question-content) > .pr-reading {
-  max-width: 76ch;
-}
-
-.pr-paper .window-body > .pr-reading .rich p {
+.pr-paper > .pr-reading .rich p {
   white-space: pre-wrap;
 }
 
-@media (max-width: 720px) {
-  .pr-paper > .window-body {
-    gap: var(--space-4);
-    padding: var(--space-4);
-  }
+.pr-explanation .pr-reading {
+  font-size: var(--size-read);
+}
 
-  :is(.pr-paper, .pr-explanation) .pr-reading {
+.pr-self {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.pr-self > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+.pr-self label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  color: var(--text-read);
+}
+
+@media (max-width: 720px) {
+  .pr-paper > .pr-reading,
+  .pr-explanation .pr-reading {
     font-size: var(--size-body);
   }
 }

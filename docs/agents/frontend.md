@@ -226,11 +226,21 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/exams/](../../services/frontend/src/features/exams/)**
 
-- [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e do gabarito originais quando existem e a lista de questões disponíveis.
-- [booklet.ts](../../services/frontend/src/features/exams/booklet.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
-- [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, o leitor de caderno e o contrato de uma edição.
-- [filters.tsx](../../services/frontend/src/features/exams/filters.tsx) — Reúne a busca, o ano e as bancas do arquivo, que se combinam como teclas alternáveis e conservam a busca e o ano ao limpar a seleção.
-- [list.tsx](../../services/frontend/src/features/exams/list.tsx) — Exibe a abertura do arquivo de provas com o acesso aos simulados, os filtros e a lista paginada que encaminha à edição selecionada.
+- [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, a página do caderno e o contrato de uma edição.
+
+**[features/exams/archive/](../../services/frontend/src/features/exams/archive/)**
+
+- [index.ts](../../services/frontend/src/features/exams/archive/index.ts) — Expõe o arquivo de provas.
+- [filters.tsx](../../services/frontend/src/features/exams/archive/filters.tsx) — Monta a barra de filtros do arquivo, com a busca, o ano e uma linha de bancas que se combinam como teclas alternáveis, mostram a marca de confirmação sem caixa vazia e conservam a busca e o ano ao limpar a seleção.
+- [list.tsx](../../services/frontend/src/features/exams/archive/list.tsx) — Exibe a abertura do arquivo com o acesso aos simulados, a barra de filtros e o painel paginado de cadernos, com barra de título e uma linha clicável por edição.
+
+**[features/exams/booklet/](../../services/frontend/src/features/exams/booklet/)**
+
+- [index.ts](../../services/frontend/src/features/exams/booklet/index.ts) — Expõe a página do caderno e o contrato `Exam`.
+- [exam.ts](../../services/frontend/src/features/exams/booklet/exam.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
+- [page.tsx](../../services/frontend/src/features/exams/booklet/page.tsx) — Apresenta a edição de prova com os links do caderno e do gabarito originais na abertura e divide a página entre a lista de questões e a coluna lateral.
+- [questions.tsx](../../services/frontend/src/features/exams/booklet/questions.tsx) — Lista as questões do caderno em um painel paginado, com o número da questão na margem, o trecho do enunciado como título e o contexto do caderno no link.
+- [rail.tsx](../../services/frontend/src/features/exams/booklet/rail.tsx) — Compõe a coluna lateral do caderno com instituição, ano, fase e questões disponíveis e os próximos passos para resolver a primeira questão ou montar um simulado.
 
 </details>
 
@@ -526,6 +536,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/practice/index.ts) — Expõe a detecção de rotas, o carregamento e a tela de prática e inclui seus estilos.
 
+**[features/practice/layout/](../../services/frontend/src/features/practice/layout/)**
+
+- [index.ts](../../services/frontend/src/features/practice/layout/index.ts) — Expõe as peças de composição comuns às telas de questões, provas, simulados e redação.
+- [rail.tsx](../../services/frontend/src/features/practice/layout/rail.tsx) — Oferece a coluna lateral das páginas de detalhe, os blocos com título, que podem formar uma região nomeada, a lista de dados em pares e as linhas de atalho, internas ou externas.
+- [row.tsx](../../services/frontend/src/features/practice/layout/row.tsx) — Desenha a linha clicável das coleções, com título, linha de dados, marcador numérico opcional e ação, e calcula o intervalo exibido de uma página.
+
 **[features/practice/routing/](../../services/frontend/src/features/practice/routing/)**
 
 - [index.ts](../../services/frontend/src/features/practice/routing/index.ts) — Expõe a identificação das rotas de prática, os parâmetros públicos e o carregador de dados.
@@ -560,7 +576,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/questions/answer/](../../services/frontend/src/features/questions/answer/)**
 
 - [choices.tsx](../../services/frontend/src/features/questions/answer/choices.tsx) — Renderiza alternativas de escolha e proposições selecionáveis das questões de somatória.
-- [form.tsx](../../services/frontend/src/features/questions/answer/form.tsx) — Compõe os controles de resposta para o tipo da questão e aciona o registro da tentativa.
+- [form.tsx](../../services/frontend/src/features/questions/answer/form.tsx) — Compõe os controles de resposta para o tipo da questão, aciona o registro da tentativa e oferece **Revisar depois**, que mostra sempre o ícone, fica verde quando marcado e só carimba o ícone depois de um clique.
 - [grading.ts](../../services/frontend/src/features/questions/answer/grading.ts) — Calcula somatórias, interpreta o gabarito e classifica respostas objetivas, discursivas ou anuladas.
 - [index.ts](../../services/frontend/src/features/questions/answer/index.ts) — Expõe seletores de respostas, formulário, regras de correção e registro do motivo do erro.
 - [reason.tsx](../../services/frontend/src/features/questions/answer/reason.tsx) — Oferece os motivos de erro e grava a classificação da tentativa no caderno local.
@@ -568,9 +584,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/questions/bank/](../../services/frontend/src/features/questions/bank/)**
 
 - [facets.ts](../../services/frontend/src/features/questions/bank/facets.ts) — Declara os filtros do banco, as opções de ordenação e de resolução e converte as facetas da API em opções de seleção.
-- [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Constrói a janela de filtros do banco, com a busca, os seletores principais e o grupo expansível Mais filtros.
+- [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Constrói a barra de filtros do banco, com a busca, os seletores principais e as ações na primeira linha e o grupo expansível Mais filtros, que nomeia os filtros que reúne, na segunda.
 - [index.ts](../../services/frontend/src/features/questions/bank/index.ts) — Expõe o componente `Bank`, entrada da lista de questões.
-- [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe questões paginadas, seus metadados e os filtros da consulta atual.
+- [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe a barra de filtros e o painel paginado de questões, com barra de título, intervalo exibido, uma linha clicável por questão e o aviso de busca sem resultados dentro do painel.
         - [selection.ts](../../services/frontend/src/features/questions/bank/selection.ts) — Separa os tipos de questão da redação e conserva os filtros compatíveis no link para a oficina.
 
 **[features/questions/document/](../../services/frontend/src/features/questions/document/)**
@@ -583,10 +599,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/questions/reader/](../../services/frontend/src/features/questions/reader/)**
 
 - [index.ts](../../services/frontend/src/features/questions/reader/index.ts) — Expõe a tela de resolução e os contratos de questão e alternativa.
-- [page.tsx](../../services/frontend/src/features/questions/reader/page.tsx) — Apresenta o enunciado, o apoio, o formulário de resposta e a navegação para a próxima questão.
+- [page.tsx](../../services/frontend/src/features/questions/reader/page.tsx) — Mostra na abertura a disciplina, o tipo e a dificuldade e divide a questão entre a coluna principal, com apoio, enunciado, resposta, pistas e resolução na medida de leitura, e a coluna lateral.
 - [question.ts](../../services/frontend/src/features/questions/reader/question.ts) — Define o formato consumido pelo leitor para enunciado, alternativas, comentários e dados da prova.
-- [notes.tsx](../../services/frontend/src/features/questions/reader/notes.tsx) — Carrega e salva a anotação da questão no caderno e avisa quando ela não pode ser aberta ou gravada.
-- [resources.tsx](../../services/frontend/src/features/questions/reader/resources.tsx) — Compõe a coluna fixa com as anotações e o acesso ao caderno e ao PDF da prova.
+- [notes.tsx](../../services/frontend/src/features/questions/reader/notes.tsx) — Carrega e salva a anotação da questão no caderno, em um bloco da coluna lateral, e avisa quando ela não pode ser aberta ou gravada.
+- [resources.tsx](../../services/frontend/src/features/questions/reader/resources.tsx) — Compõe a coluna lateral fixa com a região **Caderno da prova**, que reúne prova, caderno, fase e os acessos ao caderno e ao PDF, as anotações e o próximo passo entre questões.
 
 **[features/questions/record/](../../services/frontend/src/features/questions/record/)**
 
@@ -599,8 +615,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/questions/solution/](../../services/frontend/src/features/questions/solution/)**
 
 - [explanation.tsx](../../services/frontend/src/features/questions/solution/explanation.tsx) — Apresenta a resolução comentada e sua atribuição dentro da área de correção.
-- [guidance.tsx](../../services/frontend/src/features/questions/solution/guidance.tsx) — Organiza pistas e resolução para o estudante consultar durante ou depois da tentativa.
-- [hints.tsx](../../services/frontend/src/features/questions/solution/hints.tsx) — Revela uma pista por vez, informa quantas já apareceram e leva o foco à última ao concluir.
+- [guidance.tsx](../../services/frontend/src/features/questions/solution/guidance.tsx) — Organiza pistas e resolução para o estudante consultar durante ou depois da tentativa, com a resolução em um painel cuja barra de título abre e recolhe o conteúdo.
+- [hints.tsx](../../services/frontend/src/features/questions/solution/hints.tsx) — Revela uma pista por vez em um painel numerado, informa quantas já apareceram na barra de título, mantém a ação como última linha e leva o foco à última pista ao concluir.
 - [index.ts](../../services/frontend/src/features/questions/solution/index.ts) — Expõe a seção de orientação que reúne pistas e resolução.
 
 </details>
@@ -798,16 +814,23 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/simulations/index.ts) — Expõe `Simulation`, a entrada da configuração e execução de simulados.
 
+**[features/simulations/outcome/](../../services/frontend/src/features/simulations/outcome/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/outcome/index.ts) — Expõe a apresentação do resultado do simulado.
+- [correction.tsx](../../services/frontend/src/features/simulations/outcome/correction.tsx) — Lista a correção por questão em linhas numeradas com a resposta, o gabarito, o tempo e o desfecho alinhados, abre o motivo do erro nas incorretas e termina com o recomeço.
+- [labels.ts](../../services/frontend/src/features/simulations/outcome/labels.ts) — Define os nomes no singular e no plural e o ícone de cada desfecho e traduz o estado de uma questão corrigida.
+- [result.tsx](../../services/frontend/src/features/simulations/outcome/result.tsx) — Apresenta acertos, erros, omissões e alterações em uma faixa dividida em quatro, seguida do painel de correção.
+
 **[features/simulations/reading/](../../services/frontend/src/features/simulations/reading/)**
 
-- [index.ts](../../services/frontend/src/features/simulations/reading/index.ts) — Expõe o leitor dos itens do simulado e a apresentação do resultado.
+- [index.ts](../../services/frontend/src/features/simulations/reading/index.ts) — Expõe o leitor dos itens do simulado, a folha da questão atual, a navegação numerada e a faixa de estado.
 - [item.tsx](../../services/frontend/src/features/simulations/reading/item.tsx) — Renderiza o enunciado e usa o painel de material de apoio da questão durante o simulado.
-- [navigation.tsx](../../services/frontend/src/features/simulations/reading/navigation.tsx) — Apresenta o progresso, o relógio e a navegação numerada com os estados atual, respondido e em branco.
-- [result.tsx](../../services/frontend/src/features/simulations/reading/result.tsx) — Apresenta acertos, erros, omissões e o resultado individual das questões ao finalizar.
+- [navigation.tsx](../../services/frontend/src/features/simulations/reading/navigation.tsx) — Apresenta a faixa de estado com o título do caderno, o progresso e o relógio e a navegação numerada com os estados atual, respondido e em branco.
+- [paper.tsx](../../services/frontend/src/features/simulations/reading/paper.tsx) — Apresenta a questão atual do simulado com título, origem, enunciado, alternativas e a ação de limpar a resposta.
 
 **[features/simulations/runner/](../../services/frontend/src/features/simulations/runner/)**
 
-- [active.tsx](../../services/frontend/src/features/simulations/runner/active.tsx) — Constrói a tela de prova em andamento com questão atual, escolhas, tempo e navegação.
+- [active.tsx](../../services/frontend/src/features/simulations/runner/active.tsx) — Constrói a tela de prova em andamento, com a faixa de estado e a questão atual na coluna principal e as teclas de questão e a correção na coluna lateral.
 - [attempt.ts](../../services/frontend/src/features/simulations/runner/attempt.ts) — Guarda a sessão na aba, avança o relógio do modo cronometrado, corrige a prova uma única vez e a encerra ao vencer o prazo.
 - [index.ts](../../services/frontend/src/features/simulations/runner/index.ts) — Expõe a página que alterna entre configuração, prova e resultado.
 - [page.tsx](../../services/frontend/src/features/simulations/runner/page.tsx) — Recupera a sessão existente ou abre a configuração de um novo simulado.
@@ -824,8 +847,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
 - [filters.tsx](../../services/frontend/src/features/simulations/setup/filters.tsx) — Preenche os filtros de banca e disciplina com os valores publicados do acervo.
-- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Valida o plano escolhido, solicita o sorteio com os filtros de acervo e inicia a sessão ou explica por que não foi possível.
-- [plan.tsx](../../services/frontend/src/features/simulations/setup/plan.tsx) — Apresenta os ajustes de quantidade e duração, o interruptor de tempo livre, o botão de início e o guia com as regras do simulado.
+- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Apresenta os ajustes como linhas de um painel, valida o plano escolhido, solicita o sorteio com os filtros de acervo e inicia a sessão ou explica por que não foi possível.
+- [plan.tsx](../../services/frontend/src/features/simulations/setup/plan.tsx) — Apresenta os ajustes de quantidade e duração, o interruptor de tempo livre e o botão de início e coloca as regras do simulado na coluna lateral.
 - [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico editável e permite aumentar e reduzir o valor com os limites da prova.
 
 </details>
@@ -1040,8 +1063,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/draft/](../../services/frontend/src/features/writing/draft/)**
 
-- [desk.tsx](../../services/frontend/src/features/writing/draft/desk.tsx) — Divide a proposta e o rascunho em duas colunas e oferece o atalho para a área de escrita.
-- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Disponibiliza o rascunho persistido da redação, seu estado e o aviso de gravação.
+- [desk.tsx](../../services/frontend/src/features/writing/draft/desk.tsx) — Divide a página entre as folhas da proposta e a coluna do rascunho e oferece o atalho para a área de escrita nas telas estreitas.
+- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Disponibiliza o rascunho persistido da redação em um bloco da coluna lateral fixa, com o estado, a contagem de palavras e o aviso de gravação.
 - [index.ts](../../services/frontend/src/features/writing/draft/index.ts) — Expõe a mesa de escrita e o editor de rascunho da oficina.
 - [status.ts](../../services/frontend/src/features/writing/draft/status.ts) — Deriva o estado do rascunho, sua etiqueta e a contagem de palavras.
 
@@ -1053,21 +1076,21 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/library/](../../services/frontend/src/features/writing/library/)**
 
-- [filters.tsx](../../services/frontend/src/features/writing/library/filters.tsx) — Monta a busca, a instituição, o ano e a limpeza de filtros de cada coleção.
+- [filters.tsx](../../services/frontend/src/features/writing/library/filters.tsx) — Monta, com os campos compartilhados, a linha de busca, instituição, ano e limpeza de filtros de cada coleção.
 - [index.ts](../../services/frontend/src/features/writing/library/index.ts) — Expõe a página da oficina de redação.
-- [page.tsx](../../services/frontend/src/features/writing/library/page.tsx) — Monta a oficina de redação com as abas, os filtros e a coleção selecionada.
+- [page.tsx](../../services/frontend/src/features/writing/library/page.tsx) — Monta a oficina de redação com a barra de abas e filtros e o painel da coleção selecionada, inclusive o estado vazio.
 - [rows.tsx](../../services/frontend/src/features/writing/library/rows.tsx) — Transforma propostas, modelos e referências em linhas navegáveis da oficina.
 - [sections.tsx](../../services/frontend/src/features/writing/library/sections.tsx) — Declara as seções da oficina e renderiza as abas que alternam entre elas.
 
 **[features/writing/model/](../../services/frontend/src/features/writing/model/)**
 
 - [index.ts](../../services/frontend/src/features/writing/model/index.ts) — Expõe a página do modelo comentado de redação.
-- [notes.tsx](../../services/frontend/src/features/writing/model/notes.tsx) — Apresenta os comentários numerados do modelo e os links para a banca.
-- [page.tsx](../../services/frontend/src/features/writing/model/page.tsx) — Apresenta a redação-modelo, sua nota e a coluna de comentários e fontes.
+- [notes.tsx](../../services/frontend/src/features/writing/model/notes.tsx) — Compõe a coluna lateral do modelo com banca, ano, gênero, autor e nota, os comentários numerados, as fontes e o próximo passo.
+- [page.tsx](../../services/frontend/src/features/writing/model/page.tsx) — Apresenta a redação-modelo na medida de leitura ao lado da coluna lateral.
 
 **[features/writing/reader/](../../services/frontend/src/features/writing/reader/)**
 
-- [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada folha da proposta, o texto de apoio com crédito e o tema da redação.
+- [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada folha da proposta como documento com título, o texto de apoio com crédito e o tema da redação.
 - [essay.tsx](../../services/frontend/src/features/writing/reader/essay.tsx) — Apresenta a proposta, seus textos de apoio, as orientações e o link para a fonte original.
 - [index.ts](../../services/frontend/src/features/writing/reader/index.ts) — Expõe o leitor de proposta, suas folhas e os contratos dos materiais de escrita.
 - [material.ts](../../services/frontend/src/features/writing/reader/material.ts) — Define os contratos de propostas, modelos comentados, repertórios e contagens da oficina.
@@ -1076,9 +1099,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/writing/reference/](../../services/frontend/src/features/writing/reference/)**
 
 - [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção da oficina.
-- [content.tsx](../../services/frontend/src/features/writing/reference/content.tsx) — Apresenta a ideia, os usos na dissertação, o alcance e a fonte do repertório.
+- [content.tsx](../../services/frontend/src/features/writing/reference/content.tsx) — Apresenta a ideia, os usos na dissertação, o alcance e, na coleção, a fonte do repertório; na página própria, os usos e o alcance viram painéis.
 - [index.ts](../../services/frontend/src/features/writing/reference/index.ts) — Expõe o repertório de redação na coleção e em página própria.
-- [page.tsx](../../services/frontend/src/features/writing/reference/page.tsx) — Apresenta o repertório em página própria, na moldura da oficina, com a abertura, o autor e a ficha completa.
+- [page.tsx](../../services/frontend/src/features/writing/reference/page.tsx) — Apresenta o repertório em página própria, na moldura da oficina, com a ficha na coluna principal e o autor, a fonte e o próximo passo na coluna lateral.
 
 </details>
 

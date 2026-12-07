@@ -18,24 +18,6 @@
   border-left: 3px solid var(--area);
 }
 
-.writing .pr-reading > figure > figcaption {
-  margin-top: var(--space-4);
-  padding-inline: 0;
-  border-top-style: dashed;
-  color: var(--text-faint);
-  font-family: var(--font-ui);
-}
-
-.wr-fold.button {
-  width: var(--control-compact);
-  margin-left: auto;
-  padding: 0;
-}
-
 .disclosure[open] > summary .wr-fold svg {
   transform: rotate(180deg);
-}
-
-:is(.wr-ref, .wr-comments) > summary::-webkit-details-marker {
-  display: none;
 }

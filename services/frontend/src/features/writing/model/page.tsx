@@ -1,12 +1,9 @@
 import { WritingFrame } from "~/features/writing/layout";
 import type { Model } from "~/features/writing/reader";
-import { Banner, Meta, Reading, webAddress } from "~/ui/practice";
+import { Banner, Reading } from "~/ui/practice";
 import { Notes } from "./notes";
 
 export function ModelPage({ model: m }: { model: Model }) {
-  const annotated =
-    !!m.comments?.length || !!webAddress(m.sourceUrl) || !!webAddress(m.criteriaUrl);
-
   return (
     <WritingFrame label="Modelos de redação" back="/redacoes/modelos">
       <Banner
@@ -14,32 +11,16 @@ export function ModelPage({ model: m }: { model: Model }) {
         title={m.title}
         description={m.theme}
         art="models.png"
-      >
-        <Meta items={[m.board, m.year, m.genre, m.author && `Por ${m.author}`]} />
-      </Banner>
-      <div className={annotated ? "split wr-model" : "wr-model"}>
-        <article className="window wr-text">
-          <header className="window-title">
-            <h2>Texto do modelo</h2>
-            {m.score != null && <Score score={m.score} max={m.maxScore} />}
-          </header>
-          <div className="window-body">
-            <Reading blocks={m.content} />
-          </div>
+      />
+      <div className="pr-detail">
+        <article className="pr-main wr-text" aria-labelledby="modelo-texto">
+          <h2 id="modelo-texto" className="visually-hidden">
+            Texto do modelo
+          </h2>
+          <Reading blocks={m.content} />
         </article>
-        {annotated && <Notes model={m} />}
+        <Notes model={m} />
       </div>
     </WritingFrame>
-  );
-}
-
-function Score({ score, max }: { score: number; max?: number | null }) {
-  const total = max != null ? ` / ${max.toLocaleString("pt-BR")}` : "";
-
-  return (
-    <span className="tag area">
-      Nota {score.toLocaleString("pt-BR")}
-      {total}
-    </span>
   );
 }

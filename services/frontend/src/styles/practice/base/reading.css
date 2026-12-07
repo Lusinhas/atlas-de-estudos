@@ -12,7 +12,8 @@
   font: inherit;
 }
 
-.pr-reading :is(blockquote, figcaption) {
+.pr-reading blockquote,
+.pr-reading figcaption {
   padding: var(--space-3) var(--space-4);
 }
 

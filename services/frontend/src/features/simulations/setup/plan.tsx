@@ -1,3 +1,4 @@
+import { Block, Rail } from "~/features/practice/layout";
 import { maximum } from "~/features/simulations/session";
 import { AtlasIcon } from "~/ui/elements";
 import { Quantity } from "./quantity";
@@ -13,17 +14,15 @@ const rules = [
   ["notebook", "A correção registra acertos e erros no seu caderno."],
 ];
 
-export function Plan({
-  pending,
-  unlimited,
-  choose,
-}: {
+interface PlanProps {
   pending: boolean;
   unlimited: boolean;
   choose: (value: boolean) => void;
-}) {
+}
+
+export function Plan({ pending, unlimited, choose }: PlanProps) {
   return (
-    <div className="window-body sim-plan">
+    <>
       <Quantity
         name="count"
         label="Número de questões"
@@ -40,6 +39,7 @@ export function Plan({
         subject="a duração"
       />
       <label className="sim-unlimited">
+        <span>Sem limite de tempo</span>
         <input
           type="checkbox"
           role="switch"
@@ -47,31 +47,30 @@ export function Plan({
           checked={unlimited}
           onChange={(event) => choose(event.target.checked)}
         />
-        Sem limite de tempo
       </label>
-      <button type="submit" className="button primary" disabled={pending}>
-        {pending ? "Preparando simulado…" : "Iniciar simulado"}
-        {!pending && <AtlasIcon name="arrow" size={16} />}
-      </button>
-    </div>
+      <div className="sim-start">
+        <button type="submit" className="button primary" disabled={pending}>
+          {pending ? "Preparando simulado…" : "Iniciar simulado"}
+          {!pending && <AtlasIcon name="arrow" size={16} />}
+        </button>
+      </div>
+    </>
   );
 }
 
 export function Guide() {
   return (
-    <aside className="window sim-guide" aria-labelledby="sim-guide">
-      <h3 className="window-title" id="sim-guide">
-        <AtlasIcon name="info" size={16} />
-        Como funciona
-      </h3>
-      <ul className="window-body">
-        {rules.map(([icon, text]) => (
-          <li key={icon}>
-            <AtlasIcon name={icon} size={16} />
-            {text}
-          </li>
-        ))}
-      </ul>
-    </aside>
+    <Rail label="Regras do simulado">
+      <Block title="Como funciona" label="Como funciona">
+        <ul className="sim-guide">
+          {rules.map(([icon, text]) => (
+            <li key={icon}>
+              <AtlasIcon name={icon} size={16} />
+              {text}
+            </li>
+          ))}
+        </ul>
+      </Block>
+    </Rail>
   );
 }

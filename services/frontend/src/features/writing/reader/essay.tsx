@@ -1,8 +1,9 @@
+import { Line } from "~/features/practice/layout";
 import { Desk } from "~/features/writing/draft";
 import { External, sourceAddress, WritingFrame } from "~/features/writing/layout";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
-import { Banner, type Block, Meta, Reading } from "~/ui/practice";
+import { Banner, type Block, Reading } from "~/ui/practice";
 import { Sheet, SourceReading, Subject } from "./blocks";
 import type { Essay } from "./material";
 import { type Part, parts } from "./parts";
@@ -18,15 +19,15 @@ export function EssayPage({ essay }: { essay: Essay }) {
         description={essay.theme || undefined}
         art="proposal.png"
       >
-        <Meta items={[essay.institution?.shortName, essay.year]} />
+        <Line items={[essay.institution?.shortName, essay.year]} />
       </Banner>
       <Desk id={essay.slug ?? essay.id} title={essay.title}>
         {keyed(parts(essay.context ?? [])).map(({ key, value }) => (
           <Material key={key} part={value} theme={essay.theme} />
         ))}
         {address && (
-          <footer className="actions wr-ref-foot">
-            <Meta items={["Proposta original", address]} />
+          <footer className="wr-origin">
+            <Line items={["Proposta original", address]} />
             <External
               href={essay.sourceUrl}
               label="Abrir proposta original (abre em nova aba)"

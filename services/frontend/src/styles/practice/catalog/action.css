@@ -2,56 +2,90 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  min-height: var(--control-compact);
-  padding: 0 var(--space-3);
-  border: 1px solid transparent;
-  border-radius: var(--radius-m);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
   white-space: nowrap;
+  transition: color var(--duration-quick) var(--ease-out);
+}
+
+.pr-row-mark {
+  display: grid;
+  justify-items: center;
+  color: var(--area);
+  font: 400 var(--display-s) / 1 var(--font-display);
+  text-shadow: 0 0 12px color-mix(in srgb, var(--area) 35%, transparent);
+  transition: color var(--duration-quick) var(--ease-out);
+}
+
+.pr-jump {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
+  color: var(--text);
+  font-size: var(--size-small);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
   transition:
     background-color var(--duration-quick) var(--ease-out),
-    border-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out),
-    box-shadow var(--duration-instant) var(--ease-out),
-    translate var(--duration-instant) var(--ease-out);
+    color var(--duration-quick) var(--ease-out);
 }
 
+.pr-jump svg,
 .pr-row-action svg {
-  transition: translate var(--duration-quick) var(--ease-out);
+  transition:
+    color var(--duration-quick) var(--ease-out),
+    translate var(--duration-quick) var(--ease-out);
 }
 
-.pr-row:is(:hover, :focus-visible) .pr-row-action {
-  border-color: var(--select);
+.pr-jump svg {
+  color: var(--text-faint);
+}
+
+.pr-jump:hover {
   background: var(--select);
   color: var(--select-ink);
-  box-shadow: var(--depth-key);
 }
 
-.pr-row:is(:hover, :focus-visible) .pr-row-action svg {
-  translate: 3px 0;
+.pr-jump:hover svg {
+  color: var(--select-ink-soft);
 }
 
-.pr-row:active .pr-row-action {
-  translate: 0 2px;
-  box-shadow: var(--depth-key-pressed);
+.pr-jump:active {
+  background: var(--blue-100);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .pr-row:is(:hover, :focus-visible, :active) :is(.pr-row-action, svg) {
-    translate: none;
+.pr-jump:focus-visible {
+  outline-offset: -3px;
+}
+
+.pr-row:hover .pr-row-action,
+.pr-row:hover .pr-line,
+.pr-row:hover .pr-line > *,
+.pr-row:hover .pr-level {
+  color: var(--select-ink-soft);
+}
+
+.pr-row:hover .pr-row-mark {
+  color: var(--select-ink);
+  text-shadow: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pr-jump:hover svg,
+  .pr-jump:focus-visible svg {
+    translate: 3px 0;
+  }
+
+  .pr-row:hover .pr-row-action svg,
+  .pr-row:focus-visible .pr-row-action svg {
+    translate: 3px 0;
   }
 }
 
 @media (max-width: 720px) {
-  .pr-row-action {
-    justify-content: center;
-    width: 40px;
-    min-height: 40px;
-    padding: 0;
-    border-color: var(--control-line);
-  }
-
   .pr-row-verb {
     position: absolute;
     width: 1px;

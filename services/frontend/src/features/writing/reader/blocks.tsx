@@ -14,9 +14,9 @@ export function Sheet({ kind, title, children }: SheetProps) {
   }
 
   return (
-    <article className="window wr-sheet" data-kind={kind}>
-      <h3 className="window-title">{title}</h3>
-      <div className="window-body">{children}</div>
+    <article className="wr-sheet" data-kind={kind}>
+      <h3 className="wr-sheet-title">{title}</h3>
+      <div className="wr-sheet-body">{children}</div>
     </article>
   );
 }

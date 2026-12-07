@@ -1,23 +1,20 @@
-:is(.pr-option, .pr-response)[data-grade="true"] {
+.pr-option[data-grade="true"],
+.pr-response[data-grade="true"] {
   --grade: var(--success);
   --grade-line: var(--success-line);
   --grade-surface: var(--success-surface);
 }
 
-:is(.pr-option, .pr-response)[data-grade="false"] {
+.pr-option[data-grade="false"],
+.pr-response[data-grade="false"] {
   --grade: var(--danger);
   --grade-line: var(--danger-line);
   --grade-surface: var(--danger-surface);
 }
 
 .pr-options .pr-option[data-grade] {
-  border-color: var(--grade-line);
   background: var(--grade-surface);
-  box-shadow: inset 0 0 0 1px var(--grade-line);
-}
-
-.pr-options .pr-option[data-grade]:hover {
-  border-color: var(--grade);
+  box-shadow: inset 3px 0 0 var(--grade);
 }
 
 .pr-options .pr-option[data-grade] > strong {
@@ -33,8 +30,6 @@
   gap: var(--space-1);
   color: var(--grade);
   font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
 }
 
 @media (prefers-reduced-motion: no-preference) {

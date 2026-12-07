@@ -1,0 +1,26 @@
+.pr-panel {
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+}
+
+.pr-panel > .section-head {
+  align-items: center;
+  min-height: 52px;
+  margin: 0;
+  padding: var(--space-3) var(--space-5);
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--sunken);
+}
+
+.pr-foot {
+  padding: var(--space-3) var(--space-5);
+}
+
+@media (max-width: 720px) {
+  .pr-panel > .section-head,
+  .pr-foot {
+    padding-inline: var(--space-4);
+  }
+}

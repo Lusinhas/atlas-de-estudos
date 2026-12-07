@@ -1,15 +1,10 @@
 .pr-answer {
   display: grid;
-  gap: var(--space-5);
+  gap: var(--space-4);
 }
 
 .pr-answer > [role="status"]:empty {
   display: none;
-}
-
-.pr-answer-actions {
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--line);
 }
 
 .pr-review {
@@ -24,43 +19,33 @@
   opacity: 0;
 }
 
-.pr-review:has(> input:checked) {
-  border-color: var(--blue-300);
-  background: var(--accent-surface);
-  color: var(--blue-100);
-}
-
-.pr-review:has(> input:checked) svg {
-  color: var(--success);
-}
-
 .pr-review:has(> input:focus-visible) {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
 
-.pr-self {
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-  border: 0;
+.pr-review svg {
+  color: var(--text-faint);
+  transition: color var(--duration-quick) var(--ease-out);
 }
 
-.pr-self > div {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2) var(--space-5);
+.pr-review:hover svg,
+.pr-review:has(> input:checked) svg {
+  color: var(--success);
 }
 
-.pr-self label {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: 44px;
-  color: var(--text-read);
+.pr-review:has(> input:checked),
+.pr-review:has(> input:checked):hover {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--success);
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .pr-review[data-motion]:has(> input:checked) svg {
+    animation: pr-stamp var(--duration-base) steps(3, end);
+  }
+
   .pr-answer-reveal {
     display: grid;
     grid-template-rows: 1fr;
@@ -80,6 +65,13 @@
       grid-template-rows: 0fr;
       opacity: 0;
     }
+  }
+}
+
+@keyframes pr-stamp {
+  from {
+    opacity: 0.4;
+    scale: 1.75;
   }
 }
 

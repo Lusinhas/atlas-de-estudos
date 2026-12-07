@@ -1,0 +1,57 @@
+.pr-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  color: var(--text-faint);
+  font: var(--size-label) / 1.45 var(--font-ui);
+}
+
+.pr-line > :not(:last-child)::after {
+  content: "·";
+  margin-inline: var(--space-2);
+  color: var(--line-strong);
+}
+
+.pr-line > :first-child {
+  color: var(--area);
+}
+
+.pr-line .pr-level {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+}
+
+.masthead .pr-line {
+  color: var(--text-faint);
+  font: var(--size-label) / 1.45 var(--font-ui);
+}
+
+.pr-facts > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 40px;
+  padding: var(--space-2) var(--space-4);
+}
+
+.pr-facts > div + div {
+  border-top: 1px solid var(--line);
+}
+
+.pr-facts dt {
+  flex: none;
+  color: var(--text-faint);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.pr-facts dd {
+  min-width: 0;
+  color: var(--text);
+  font-size: var(--size-small);
+  font-weight: var(--weight-medium);
+  text-align: right;
+}

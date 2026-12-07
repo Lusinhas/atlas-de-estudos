@@ -1,6 +1,6 @@
+import { Row } from "~/features/practice/layout";
 import type { Essay, Model, Reference } from "~/features/writing/reader";
 import { ReferenceCard } from "~/features/writing/reference";
-import { Row } from "~/ui/practice";
 
 export function writingRow(item: Essay | Model | Reference) {
   if ("uses" in item) {
@@ -16,12 +16,16 @@ export function writingRow(item: Essay | Model | Reference) {
       <Row
         key={item.id}
         href={`/redacoes/modelos/${item.urlSlug ?? item.slug}`}
-        items={[item.board, item.year, item.genre, item.author && `Por ${item.author}`]}
         title={item.title}
         action="Ler modelo"
-      >
-        {item.theme && <p>{item.theme}</p>}
-      </Row>
+        facts={[
+          item.board,
+          item.year,
+          item.genre,
+          item.author && `Por ${item.author}`,
+          item.theme,
+        ]}
+      />
     );
   }
 
@@ -30,10 +34,12 @@ export function writingRow(item: Essay | Model | Reference) {
       key={item.id}
       href={`/redacoes/${item.id}`}
       title={item.title}
-      items={[item.institution.shortName, item.year]}
       action="Abrir proposta"
-    >
-      {item.theme && item.theme !== item.title && <p>{item.theme}</p>}
-    </Row>
+      facts={[
+        item.institution.shortName,
+        item.year,
+        item.theme !== item.title && item.theme,
+      ]}
+    />
   );
 }

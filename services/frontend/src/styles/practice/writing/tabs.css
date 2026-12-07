@@ -1,8 +1,8 @@
 .wr-tabs {
   --tab-radius: var(--radius-m);
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-1);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
   padding: var(--space-1);
   background: var(--sunken);
 }
@@ -12,11 +12,13 @@
   isolation: isolate;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: var(--space-3);
-  min-height: 56px;
-  padding: var(--space-2) clamp(var(--space-3), 1.6vw, var(--space-5));
+  min-height: 48px;
+  padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-m);
   color: var(--text-soft);
+  text-align: center;
   text-decoration: none;
   transition:
     background-color var(--duration-quick) var(--ease-out),
@@ -33,28 +35,24 @@
 }
 
 .wr-tab > span {
-  display: grid;
-  gap: 2px;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
   min-width: 0;
 }
 
 .wr-tab strong {
-  font: var(--weight-strong) var(--size-ui) / 1.25 var(--font-text);
+  font: var(--weight-medium) var(--size-nav) / 1.25 var(--font-ui);
 }
 
 .wr-tab small {
-  color: color-mix(in srgb, currentColor 72%, transparent);
-  font: var(--size-label) / 1.3 var(--font-ui);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  color: color-mix(in srgb, currentColor 70%, transparent);
+  font: var(--size-label) / 1.25 var(--font-ui);
 }
 
 @media (max-width: 720px) {
-  .wr-tabs {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
   .wr-tab {
     padding-inline: var(--space-2);
   }
@@ -63,8 +61,9 @@
     display: none;
   }
 
-  .wr-tab strong {
-    font-size: var(--size-small);
+  .wr-tab > span {
+    flex-direction: column;
+    align-items: center;
   }
 }
 
