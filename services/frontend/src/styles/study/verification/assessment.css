@@ -1,0 +1,54 @@
+.st-assessment .st-head > div {
+  display: grid;
+  flex: 1 1 14rem;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.st-assessment-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--duration-slow) var(--ease-out);
+}
+
+.st-assessment-body[data-active] {
+  grid-template-rows: 1fr;
+}
+
+.st-assessment .st-assessment-body > div {
+  min-block-size: 0;
+  overflow: clip;
+}
+
+.st-assessment form {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5);
+}
+
+.st-assessment form > .button {
+  justify-self: start;
+}
+
+.st-assessment fieldset {
+  display: grid;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
+}
+
+.st-assessment:is(.window, .st-paper) legend {
+  margin-bottom: var(--space-2);
+  color: var(--area);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.st-assessment fieldset > .rich {
+  margin-bottom: var(--space-2);
+  color: var(--text);
+}

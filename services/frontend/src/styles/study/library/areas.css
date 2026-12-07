@@ -55,57 +55,9 @@
   background: var(--select-ink);
 }
 
-.st-filter {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) 12rem;
-  align-items: end;
-  gap: var(--space-4);
-}
-
-.st-filter > .st-search {
-  grid-column: 1 / 4;
-}
-
-.st-filter label > :is(input, select) {
-  display: block;
-  width: 100%;
-}
-
-.st-filter > .button {
-  grid-row: 1;
-  grid-column: 4;
-  width: 100%;
-}
-
-.st-filter > [data-clear] {
-  grid-row: 2;
-}
-
 @media (max-width: 960px) {
   .st-areas {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 720px) {
-  .st-filter {
-    grid-template-columns: minmax(0, 1fr) auto;
-  }
-
-  .st-filter > :is(label, .st-search) {
-    grid-column: 1 / -1;
-  }
-
-  .st-filter > .button {
-    grid-row: auto;
-    grid-column: auto;
-    white-space: nowrap;
-  }
-}
-
-@media (max-width: 360px) {
-  .st-filter > .button svg {
-    display: none;
   }
 }
 

@@ -616,10 +616,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/completion/](../../services/frontend/src/features/reading/completion/)**
 
 - [button.tsx](../../services/frontend/src/features/reading/completion/button.tsx) — Confere a gravação local e anima a mudança de largura, cor e rótulo do botão de conclusão da aula ou estratégia.
-- [closing.css](../../services/frontend/src/features/reading/completion/closing.css) — Separa o fim da aula com uma faixa pontilhada e estiliza os painéis de fontes e anotações, a bibliografia e a linha de ações.
 - [closing.tsx](../../services/frontend/src/features/reading/completion/closing.tsx) — Reúne no fim da aula as fontes, as anotações, a conclusão e os atalhos para a aula anterior e a próxima.
 - [index.ts](../../services/frontend/src/features/reading/completion/index.ts) — Expõe o botão de conclusão e o encerramento da aula.
-- [state.css](../../services/frontend/src/features/reading/completion/state.css) — Define o estado concluído com as cores de sucesso e as transições do rótulo, da cor e do traço do ícone.
 
 **[features/reading/circuit/](../../services/frontend/src/features/reading/circuit/)**
 
@@ -679,7 +677,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.tsx](../../services/frontend/src/features/reading/modes/index.tsx) — Renderiza os links de navegação dos modos e a camada visual que realça o texto sob o marcador.
 - [marker.ts](../../services/frontend/src/features/reading/modes/marker.ts) — Mede os quatro limites do modo selecionado após a navegação ou o redimensionamento da barra.
 - [options.ts](../../services/frontend/src/features/reading/modes/options.ts) — Define os modos da aula, seus nomes e os endereços de cada um.
-- [rail.css](../../services/frontend/src/features/reading/modes/rail.css) — Desenha as abas de modo e a seleção em vídeo invertido que desliza entre elas, com contorno no modo de alto contraste.
 
 **[features/reading/notes/](../../services/frontend/src/features/reading/notes/)**
 
@@ -692,7 +689,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [fractions.tsx](../../services/frontend/src/features/reading/pilots/fractions.tsx) — Desenha as barras do modelo de frações e explica a equivalência entre elas.
 - [guided.tsx](../../services/frontend/src/features/reading/pilots/guided.tsx) — Conduz o estudo guiado por etapas selecionáveis, com a leitura anunciada a cada troca.
 - [index.ts](../../services/frontend/src/features/reading/pilots/index.ts) — Reúne os laboratórios de circuitos, juros, frações, estudo guiado e polinômios incorporáveis ao leitor.
-- [lab.css](../../services/frontend/src/features/reading/pilots/lab.css) — Estiliza o laboratório do estudo guiado e as escolhas em vídeo invertido compartilhadas com o polinômio.
 - [polynomial.tsx](../../services/frontend/src/features/reading/pilots/polynomial.tsx) — Calcula a divisão sintética e apresenta a manipulação dos coeficientes de um polinômio.
 
 **[features/reading/publication/](../../services/frontend/src/features/reading/publication/)**
@@ -712,7 +708,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
 
 - [index.ts](../../services/frontend/src/features/reading/sections/index.ts) — Expõe a apresentação de uma metodologia dividida em etapas.
-- [method.css](../../services/frontend/src/features/reading/sections/method.css) — Define a apresentação visual da introdução e das etapas do método dentro da aula.
 - [method.tsx](../../services/frontend/src/features/reading/sections/method.tsx) — Renderiza a introdução e os passos do método com âncoras para a navegação entre capítulos.
 - [pages.ts](../../services/frontend/src/features/reading/sections/pages.ts) — Agrupa os capítulos em teoria, método e leitura complementar, na ordem usada pelo sumário.
 - [prose.tsx](../../services/frontend/src/features/reading/sections/prose.tsx) — Apresenta títulos, introduções, blocos editoriais e modelos dentro de cada página da aula.

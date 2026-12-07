@@ -86,22 +86,6 @@
   font: var(--size-micro) / 1.2 var(--font-mono);
 }
 
-.st-circuit {
-  display: block;
-  width: min(100%, 28rem);
-  height: auto;
-  margin: var(--space-4) 0;
-  padding: var(--space-3);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-m);
-  background: var(--paper);
-  color: var(--paper-ink);
-}
-
-.st-circuit-resistor {
-  fill: var(--blue-100);
-}
-
 .st-print {
   display: none;
 }

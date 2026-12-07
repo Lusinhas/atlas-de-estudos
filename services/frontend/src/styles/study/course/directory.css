@@ -88,49 +88,6 @@
   rotate: 180deg;
 }
 
-.st-directory ol {
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid var(--line);
-  list-style: none;
-}
-
-.st-directory li + li {
-  border-top: 1px solid var(--line);
-}
-
-.st-directory .st-row {
-  min-height: 52px;
-  padding-block: var(--space-2);
-}
-
-.st-row .st-line > strong {
-  font-size: var(--size-body);
-  font-weight: var(--weight-medium);
-}
-
-.st-row .st-index {
-  justify-content: start;
-  height: auto;
-  border: 0;
-  background: none;
-}
-
-.st-directory footer {
-  position: relative;
-  padding: var(--space-3) var(--space-5);
-  background: var(--sunken);
-}
-
-.st-directory footer::before {
-  content: "";
-  position: absolute;
-  inset: -6px 0 auto;
-  height: 6px;
-  background: var(--sunken);
-  mask: var(--dither) 0 0 / 4px 6px repeat;
-}
-
 @media (max-width: 720px) {
   :is(.st-directory > summary, .st-row) {
     grid-template-columns: 1.75rem minmax(0, 1fr) auto;

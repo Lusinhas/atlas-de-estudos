@@ -1,0 +1,44 @@
+.st-closing {
+  position: relative;
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+  padding-top: var(--space-10);
+}
+
+.st-closing::before {
+  content: "";
+  position: absolute;
+  inset: var(--space-3) 0 auto;
+  height: 6px;
+  background: var(--line-strong);
+  mask: var(--dither) 0 0 / 4px 6px repeat-x;
+}
+
+.st-lessonactions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.st-lessonactions .st-complete {
+  margin-inline-end: auto;
+}
+
+.st-lessonactions > [role="status"] {
+  flex-basis: 100%;
+  order: 2;
+}
+
+@container reader-column (max-width: 32rem) {
+  .st-lessonactions > .button {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .st-lessonactions .st-complete {
+    flex-basis: 100%;
+  }
+}

@@ -1,0 +1,59 @@
+.st-circuit {
+  display: block;
+  width: min(100%, 28rem);
+  height: auto;
+  margin: var(--space-4) 0;
+  padding: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+
+.st-circuit-resistor {
+  fill: var(--blue-100);
+}
+
+.st-pilot-body > :is(p, h3, fieldset, .st-pilot-reason, .st-pilot-range, table) {
+  justify-self: stretch;
+}
+
+.st-pilot :is(.st-pilot-reason, .st-pilot-range) {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.st-pilot label > :is(textarea, input[type="range"]) {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+.st-pilot label > textarea {
+  min-height: 6rem;
+}
+
+.st-pilot label > input[type="range"] {
+  min-height: var(--control-height);
+}
+
+.st-pilot .table caption {
+  padding-bottom: var(--space-2);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.st-pilot .table tbody th {
+  border-bottom-color: var(--line);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1.4 var(--font-text);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.st-pilot-body > [role="status"] {
+  margin: 0;
+}

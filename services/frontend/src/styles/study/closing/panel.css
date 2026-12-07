@@ -1,0 +1,44 @@
+.st-readingpanel.disclosure > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3.25rem;
+  padding: var(--space-2) var(--space-4) var(--space-2) var(--space-2);
+  list-style: none;
+  color: var(--text);
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.st-readingpanel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.st-readingpanel > summary > strong {
+  flex: 1;
+  font: var(--weight-strong) var(--size-body) / 1.3 var(--font-text);
+}
+
+.st-readingpanel > summary > svg:last-child {
+  color: var(--text-faint);
+}
+
+.st-readingpanel > summary:hover {
+  background: var(--raised);
+}
+
+.st-readingpanel > summary:is(:active, [data-pressed]) {
+  background: var(--overlay);
+}
+
+.st-readingpanel > summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.st-readingpanel[open] > summary > svg:last-child {
+  transform: rotate(180deg);
+}
+
+.st-reading-body {
+  padding: var(--space-4);
+  border-top: 1px solid var(--line);
+}
