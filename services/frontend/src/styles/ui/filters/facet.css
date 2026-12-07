@@ -32,25 +32,31 @@
 
 .filters-facet {
   display: inline-flex;
+  align-items: stretch;
   min-width: 0;
+  border-radius: var(--radius-m);
+}
+
+.filters-facet[data-active] {
+  border: 1px solid var(--choice-line);
+  background: var(--choice);
 }
 
 .filters-facet[data-active] > .filters-open {
-  --button-surface: var(--choice);
-  --button-line: var(--choice-line);
+  --button-surface: transparent;
+  --button-line: transparent;
   --button-ink: var(--choice-ink);
-  border-start-end-radius: 0;
-  border-end-end-radius: 0;
+  min-height: calc(var(--control-height) - 2px);
+  border-radius: calc(var(--radius-m) - 1px) 0 0 calc(var(--radius-m) - 1px);
 }
 
 .filters-remove {
   display: inline-grid;
   place-items: center;
-  width: var(--control-compact);
-  margin-inline-start: -1px;
-  border: 1px solid var(--choice-line);
-  border-radius: 0 var(--radius-m) var(--radius-m) 0;
-  background: var(--choice);
+  flex: none;
+  width: calc(var(--control-height) - 2px);
+  border-inline-start: 1px solid var(--line-strong);
+  border-radius: 0 calc(var(--radius-m) - 1px) calc(var(--radius-m) - 1px) 0;
   color: var(--choice-ink);
   transition:
     background-color var(--tint-time) var(--ease-out),
@@ -59,4 +65,12 @@
 
 .filters-remove:hover {
   background: var(--overlay);
+}
+
+.filters-remove:focus-visible {
+  outline-offset: -2px;
+}
+
+.filters-facet[data-active] > .filters-open:focus-visible {
+  outline-offset: -2px;
 }
