@@ -1,0 +1,116 @@
+.st-index {
+  display: inline-grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--text-small) / 1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  transition:
+    color var(--duration-quick) var(--ease-out),
+    border-color var(--duration-quick) var(--ease-out),
+    background-color var(--duration-quick) var(--ease-out);
+}
+
+[data-done] .st-index {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--success);
+}
+
+:is(.st-cue, .st-time) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color var(--duration-quick) var(--ease-out);
+}
+
+.st-time {
+  gap: var(--space-1);
+  letter-spacing: 0.03em;
+}
+
+a:is(:hover, :focus-visible) .st-cue {
+  color: var(--link-hover);
+}
+
+.st-led {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  background: var(--line-strong);
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.st-toggle {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.st-toggle[aria-pressed="true"],
+.st-toggle[aria-pressed="true"]:hover {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--success);
+}
+
+.st-toggle[aria-busy="true"] {
+  cursor: progress;
+}
+
+.st-check {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-s);
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+[aria-pressed="true"] > .st-check {
+  background: var(--success);
+  color: var(--success-surface);
+}
+
+.st-check svg {
+  opacity: 0;
+  scale: 0.4;
+  transition:
+    opacity var(--duration-quick) var(--ease-out),
+    scale var(--duration-base) var(--ease-out);
+}
+
+[aria-pressed="true"] > .st-check svg {
+  opacity: 1;
+  scale: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .st-cue svg {
+    transition: translate var(--duration-quick) var(--ease-out);
+  }
+
+  a:is(:hover, :focus-visible) .st-cue svg {
+    translate: 3px 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .st-cue > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}

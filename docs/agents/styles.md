@@ -233,18 +233,19 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/base/](../../services/frontend/src/styles/study/base/)
 
-- [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega a moldura das páginas de estudo e seus controles compartilhados.
-- [assets.ts](../../services/frontend/src/styles/study/base/assets.ts) — Declara as importações de arquivos CSS para o TypeScript no módulo de estilos de estudo.
-- [controls.css](../../services/frontend/src/styles/study/base/controls.css) — Define botões, cartões acionáveis, foco por teclado e transições dos controles de estudo.
-- [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Monta a página de estudo, o caminho de navegação e os banners de abertura dos cursos e treinos.
+- [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega a moldura das páginas de estudo, a compatibilidade do leitor, as marcas compartilhadas e o treino surpresa.
+- [challenge.css](../../services/frontend/src/styles/study/base/challenge.css) — Dispõe as questões do treino surpresa em opções com letra, seleção, foco e estado desativado, e encerra a abertura da pausa sem divisória.
+- [controls.css](../../services/frontend/src/styles/study/base/controls.css) — Mantém os botões, caixas, blocos de ícone e grupos de ações legados do leitor com os tokens e o relevo de tecla do sistema.
+- [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define a numeração das linhas, os indicadores de leitura e de duração, o LED de área e o botão de conclusão com marca de verificação animada.
+- [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Ajusta a página de estudo à moldura comum, aproxima a primeira seção da abertura, mostra a capa no celular, amplia os alvos de toque, trata cores forçadas e zera as transições com movimento reduzido.
 
 ### [study/catalog/](../../services/frontend/src/styles/study/catalog/)
 
-- [index.ts](../../services/frontend/src/styles/study/catalog/index.ts) — Carrega grades da biblioteca, etapas do curso, catálogo de treinos e listas de resultados.
-- [course.css](../../services/frontend/src/styles/study/catalog/course.css) — Estiliza o diretório de etapas do curso e indica quais grupos de aulas estão abertos.
-- [library.css](../../services/frontend/src/styles/study/catalog/library.css) — Distribui cartões de áreas e disciplinas e destaca a área da biblioteca selecionada.
-- [results.css](../../services/frontend/src/styles/study/catalog/results.css) — Formata as linhas de aula e estratégia, seus metadados, a ação de abrir e o agrupamento em módulos.
-- [training.css](../../services/frontend/src/styles/study/catalog/training.css) — Desenha os cartões de trilha, o acesso às estratégias e os indicadores de progresso de treino.
+- [index.ts](../../services/frontend/src/styles/study/catalog/index.ts) — Carrega a biblioteca, os cartões e listas, o diretório de etapas e a página da trilha.
+- [cards.css](../../services/frontend/src/styles/study/catalog/cards.css) — Formata os cartões de curso e de trilha, o destaque das estratégias, as linhas de resultado, a paginação em vídeo invertido e a arte do estado vazio.
+- [course.css](../../services/frontend/src/styles/study/catalog/course.css) — Estiliza as etapas e unidades expansíveis com número pixelado, contagem, seta giratória, linhas de aula e bandeja pontilhada do treino da etapa.
+- [library.css](../../services/frontend/src/styles/study/catalog/library.css) — Distribui o seletor de áreas com seleção invertida e o formulário de filtros com a ação de limpar em posição fixa.
+- [training.css](../../services/frontend/src/styles/study/catalog/training.css) — Organiza o painel de progresso com barra tracejada e escolha de etapa e as linhas de atividade agrupadas com suas ações.
 
 ### [study/content/](../../services/frontend/src/styles/study/content/)
 
