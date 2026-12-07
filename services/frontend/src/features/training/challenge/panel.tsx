@@ -1,10 +1,9 @@
-import { amount } from "~/features/study/course";
-import { Banner, Facts } from "~/features/study/layout";
+import { Data } from "~/features/study/layout";
 import { QuestionGroup } from "~/features/study/questions";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
 import { Icon, Toast } from "~/ui/elements";
-import { Crumb, type CrumbStep } from "~/ui/page";
+import { Crumb, type CrumbStep, PageHeader } from "~/ui/page";
 import { useAttempt } from "./attempt";
 
 interface Props {
@@ -17,17 +16,24 @@ interface Props {
 export function ChallengePanel({ challenge, session, update, trail }: Props) {
   const attempt = useAttempt({ challenge, session, update });
   const { answers, quiz } = challenge;
-  const missing = quiz.items.some((item) => !answers[item.id]);
+  const answered = quiz.items.filter((item) => answers[item.id]).length;
+  const missing = answered < quiz.items.length;
 
   return (
     <div className="st-swap">
       <Crumb trail={[...trail, { label: "Treino surpresa" }]} />
-      <Banner
+      <PageHeader
         area="training"
-        eyebrow="Revisão da disciplina"
         title="Treino surpresa"
         description="Responda às três questões. Dois acertos liberam a disciplina."
-      />
+      >
+        <Data
+          items={[
+            ["Revisão", challenge.title],
+            ["Respondidas", `${answered} de ${quiz.items.length}`],
+          ]}
+        />
+      </PageHeader>
       <section
         className="st-panel st-challenge"
         data-area="training"
@@ -38,7 +44,6 @@ export function ChallengePanel({ challenge, session, update, trail }: Props) {
             <Icon name="exam" size={16} />
             {challenge.title}
           </h2>
-          <Facts items={[amount(quiz.items.length, "questão", "questões")]} />
         </header>
         <div className="st-challenge-body">
           {quiz.items.map((item, index) => (
@@ -61,6 +66,7 @@ export function ChallengePanel({ challenge, session, update, trail }: Props) {
             className="button primary"
             disabled={missing}
             aria-disabled={attempt.busy || attempt.saving}
+            aria-busy={attempt.busy || undefined}
             onClick={attempt.correct}
           >
             Corrigir respostas

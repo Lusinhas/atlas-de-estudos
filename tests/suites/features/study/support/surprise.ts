@@ -10,7 +10,10 @@ export async function complete(page: Page) {
 
 export async function advance(page: Page) {
   await complete(page);
-  await page.getByRole("link", { name: "Próxima aula", exact: true }).click();
+  await page
+    .getByRole("link", { name: /^Próxima aula/ })
+    .first()
+    .click();
   await expect(page).toHaveURL(new RegExp(`${following}$`));
 }
 

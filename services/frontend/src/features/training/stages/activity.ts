@@ -12,11 +12,11 @@ function entries(items: Activity[]) {
   return items.map((item, index) => ({
     item,
     number: index + 1,
-    destination: target(item),
+    destination: destination(item),
   }));
 }
 
-function target(item: Activity) {
+export function destination(item: Activity) {
   if (item.lesson) {
     const exercise = item.note?.trim() === "Exercício do Atlas";
     return {

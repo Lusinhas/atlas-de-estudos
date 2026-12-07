@@ -1,6 +1,5 @@
 import { amount, type Collection } from "~/features/study/course";
 import { Blank, Panel } from "~/features/study/layout";
-import { Illustration } from "~/ui/elements";
 import { Listing } from "./listing";
 import { Pages } from "./pages";
 
@@ -21,7 +20,6 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
         </ol>
       ) : (
         <Blank
-          art={<Illustration src="/art/sections/search.png" as="div" />}
           action={
             <a className="button" href="/aulas">
               Ver todas as aulas

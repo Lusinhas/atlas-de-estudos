@@ -5,10 +5,11 @@ import { Icon } from "~/ui/elements";
 interface Props {
   entry: Entry;
   complete: boolean;
+  member?: boolean;
   toggle: (id: string, title: string) => Promise<boolean>;
 }
 
-export function Row({ entry, complete, toggle }: Props) {
+export function Row({ entry, complete, member, toggle }: Props) {
   const { item, number, destination } = entry;
   const minutes = destination.minutes;
   const duration = minutes === undefined ? undefined : `${minutes} min de leitura`;
@@ -16,7 +17,16 @@ export function Row({ entry, complete, toggle }: Props) {
 
   return (
     <li value={number} data-kind={item.kind} data-done={complete || undefined}>
-      <div className="st-activity">
+      <div className="st-activity" data-visitor={member === false || undefined}>
+        {member !== false && (
+          <div className="st-activity-state">
+            <ActivityCompletion
+              complete={complete}
+              description={activity.filter(Boolean).join(" · ")}
+              toggle={() => toggle(item.id, destination.title)}
+            />
+          </div>
+        )}
         <b className="st-index" aria-hidden="true">
           {number}
         </b>
@@ -37,17 +47,10 @@ export function Row({ entry, complete, toggle }: Props) {
           )}
           {destination.note && <p>{destination.note}</p>}
         </div>
-        <div className="st-activity-actions">
-          <a className="st-go" href={destination.href}>
-            {destination.label}
-            <Icon name="arrow" size={16} />
-          </a>
-          <ActivityCompletion
-            complete={complete}
-            description={activity.filter(Boolean).join(" · ")}
-            toggle={() => toggle(item.id, destination.title)}
-          />
-        </div>
+        <a className="st-go" href={destination.href}>
+          {destination.label}
+          <Icon name="arrow" size={16} />
+        </a>
       </div>
     </li>
   );

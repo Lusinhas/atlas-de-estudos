@@ -17,21 +17,17 @@ const icons: Record<string, string> = {
 
 interface Props {
   stage: Stage;
-  position: number;
-  total: number;
+  stages: Stage[];
   sections: ReturnType<typeof groupedActivities>;
   progress: ReturnType<typeof useCourseProgress>;
 }
 
-export function Activities({ stage, position, total, sections, progress }: Props) {
+export function Activities({ stage, stages, sections, progress }: Props) {
   const count = amount(stage.items?.length ?? 0, "atividade", "atividades");
+  const position = `Etapa ${stages.indexOf(stage) + 1} de ${stages.length}`;
 
   return (
-    <Panel
-      title={stage.title}
-      meta={[`Etapa ${position} de ${total}`, count]}
-      heading="training-stage"
-    >
+    <Panel title={stage.title} meta={[position, count]} heading="training-stage">
       {sections.map(([title, entries], index) => {
         const id = `training-activities-${index + 1}`;
 
@@ -49,6 +45,7 @@ export function Activities({ stage, position, total, sections, progress }: Props
                   key={entry.item.id}
                   entry={entry}
                   complete={progress.done.has(entry.item.id)}
+                  member={progress.member}
                   toggle={progress.toggle}
                 />
               ))}

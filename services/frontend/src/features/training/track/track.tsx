@@ -1,17 +1,28 @@
 import { useMemo } from "react";
-import { amount, type Course } from "~/features/study/course";
-import { Banner, Blank, Panel } from "~/features/study/layout";
+import type { Course } from "~/features/study/course";
+import { Blank, Data, Panel } from "~/features/study/layout";
 import { places } from "~/features/study/routing";
 import { introductions } from "~/features/training/directory/copy";
 import {
   groupedActivities,
+  nextStep,
+  type Stage,
   type TrackData,
   useCourseProgress,
 } from "~/features/training/stages";
-import { Toast } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
+import { Icon, Toast } from "~/ui/elements";
+import { Crumb, PageHeader } from "~/ui/page";
 import { Activities } from "./activities";
 import { Overview } from "./overview";
+
+interface HeadProps {
+  track: Course;
+  stages: Stage[];
+  stage?: Stage;
+  done: Set<string>;
+  path: string;
+  member?: boolean;
+}
 
 export function Track({ url, data }: { url: URL; data: TrackData }) {
   const { track, stages } = data;
@@ -19,28 +30,26 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
   const stage = stages.find((entry) => entry.slug === requested) ?? stages[0];
   const sections = useMemo(() => groupedActivities(stage?.items), [stage]);
   const progress = useCourseProgress(stages, url.pathname);
+  const path = url.pathname;
 
   return (
     <>
       <Crumb trail={[places.training, { label: track.title }]} />
-      <Banner
-        area="training"
-        eyebrow="Treino guiado"
-        title={track.title}
-        image={`/art/tracks/${track.slug}.webp`}
-        description={introduction(track)}
-        facts={[
-          amount(track.stageCount ?? stages.length, "etapa", "etapas"),
-          amount(track.itemCount, "atividade", "atividades"),
-        ]}
+      <Head
+        track={track}
+        stages={stages}
+        stage={stage}
+        done={progress.done}
+        path={path}
+        member={progress.member}
       />
       {stage && (
         <Overview
-          path={url.pathname}
-          track={track}
+          path={path}
           stage={stage}
           stages={stages}
-          done={progress.done.size}
+          done={progress.done}
+          member={progress.member}
         />
       )}
       {progress.unavailable && (
@@ -52,8 +61,7 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
       {stage ? (
         <Activities
           stage={stage}
-          position={stages.indexOf(stage) + 1}
-          total={stages.length}
+          stages={stages}
           sections={sections}
           progress={progress}
         />
@@ -61,6 +69,37 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
         <Vacant />
       )}
     </>
+  );
+}
+
+function Head({ track, stages, stage, done, path, member }: HeadProps) {
+  const total = track.itemCount ?? 0;
+  const share = total ? Math.min(100, Math.round((done.size / total) * 100)) : 0;
+  const step = stage && nextStep(stage, stages, done, path);
+  const facts: [string, string][] = [
+    ["Etapas", String(track.stageCount ?? stages.length)],
+    ["Atividades", String(total)],
+    ...(member ? [["Concluído", `${share}%`] as [string, string]] : []),
+  ];
+
+  return (
+    <PageHeader
+      area="training"
+      title={track.title}
+      description={introduction(track)}
+      actions={
+        step && (
+          <a className="button primary" href={step.href}>
+            <span key={step.label} className="arrive">
+              {step.label}
+            </span>
+            <Icon name="arrow" size={16} />
+          </a>
+        )
+      }
+    >
+      <Data items={facts} />
+    </PageHeader>
   );
 }
 

@@ -2,12 +2,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 2px;
+  gap: var(--space-1);
   justify-self: start;
-  padding: 3px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--sunken);
 }
 
 .st-paging > a {
@@ -16,29 +12,29 @@
   min-width: var(--control-compact);
   min-height: var(--control-compact);
   padding: 0 var(--space-2);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-m);
+  background: var(--surface);
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
   text-decoration: none;
   transition:
-    color var(--duration-quick) var(--ease-out),
-    background-color var(--duration-quick) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 .st-paging > a:hover {
-  background: var(--overlay);
+  border-color: var(--control-line);
   color: var(--text);
 }
 
 .st-paging > a[aria-current],
 .st-paging > a[aria-current]:hover {
+  border-color: var(--select);
   background: var(--select);
   color: var(--select-ink);
-}
-
-.st-paging > a:focus-visible {
-  outline-offset: -2px;
 }
 
 .st-paging > span {

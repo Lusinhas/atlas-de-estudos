@@ -1,4 +1,5 @@
 import { readRecord, saveRecord } from "~/features/notebook/local";
+import { signedIn } from "~/ui/session";
 import { enterCourse } from "./draw";
 import { finishChallenge } from "./grading";
 import { type CourseState, fromRecord } from "./model";
@@ -37,6 +38,10 @@ export class TrainingSession {
   }
 
   private change(apply: Change) {
+    if (!signedIn()) {
+      return Promise.resolve(fromRecord());
+    }
+
     const update = async () => {
       const previous = await this.read();
       const next = await apply(previous);

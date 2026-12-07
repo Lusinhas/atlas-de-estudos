@@ -7,19 +7,21 @@ interface LineProps {
   marker?: ReactNode;
   detail?: ReactNode;
   facts?: string[];
+  status?: ReactNode;
   cue?: string;
   action?: boolean;
   current?: boolean;
 }
 
 export function Line(props: LineProps) {
-  const { href, title, marker, detail, facts = [], cue, action, current } = props;
+  const { href, title, marker, detail, facts = [], status, cue, current } = props;
 
   return (
     <a
       className="st-row"
       href={href}
-      data-action={action || undefined}
+      data-invert=""
+      data-action={props.action || undefined}
       aria-current={current ? "page" : undefined}
     >
       <span className="st-index" aria-hidden="true">
@@ -33,6 +35,7 @@ export function Line(props: LineProps) {
         {facts.length > 0 && <Facts items={facts} />}
       </span>
       <span className="st-cue">
+        {status}
         {cue && <span>{cue}</span>}
         {!current && <Icon name="arrow" size={16} />}
       </span>
@@ -47,5 +50,18 @@ export function Facts({ items }: { items: string[] }) {
         <span key={item}>{item}</span>
       ))}
     </small>
+  );
+}
+
+export function Data({ items }: { items: [term: string, value: ReactNode][] }) {
+  return (
+    <dl className="st-data">
+      {items.map(([term, value]) => (
+        <div key={term}>
+          <dt>{term}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))}
+    </dl>
   );
 }

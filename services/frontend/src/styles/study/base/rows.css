@@ -38,38 +38,30 @@
   min-height: 52px;
   color: var(--text);
   text-decoration: none;
-  transition:
-    background-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out);
-}
-
-.st-row .st-led {
-  color: inherit;
-  box-shadow: none;
 }
 
 .st-row:hover {
-  background: var(--select);
-  color: var(--select-ink);
+  background: var(--overlay);
 }
 
-.st-row:hover .st-index,
-.st-row:hover .st-text > small,
-.st-row:hover .st-facts,
-.st-row:hover .st-cue {
-  color: var(--select-ink-soft);
+.st-row:hover .st-cue > .icon {
+  color: var(--area);
 }
 
 .st-row:active {
-  background: var(--blue-100);
+  background: var(--line);
+}
+
+.st-row[aria-current] {
+  background: var(--nav-current);
 }
 
 .st-row:focus-visible {
   outline-offset: -3px;
 }
 
-.st-row[data-done]:not(:hover) > .st-index,
-.st-row[data-done]:not(:hover) .st-facts {
+.st-row[data-done] > .st-index,
+.st-row[data-done] .st-facts {
   color: var(--success);
 }
 
@@ -78,7 +70,7 @@
 }
 
 .st-row[data-action]:hover strong {
-  color: inherit;
+  color: var(--link-hover);
 }
 
 @media (max-width: 720px) {

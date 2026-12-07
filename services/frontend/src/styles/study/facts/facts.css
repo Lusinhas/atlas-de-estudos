@@ -5,45 +5,79 @@
   align-items: center;
   gap: var(--space-1) var(--space-2);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
-  transition: color var(--duration-quick) var(--ease-out);
+  font: var(--size-small) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 .st-facts > span + span::before {
   content: "·";
   margin-right: var(--space-2);
-  color: var(--line-strong);
+  color: var(--text-disabled);
 }
 
 .st-bar > .st-facts {
   gap: var(--space-1) var(--space-3);
-  color: var(--text-soft);
-  font-variant-numeric: tabular-nums;
 }
 
 .st-bar > .st-facts > span + span::before {
   margin-right: var(--space-3);
+}
+
+.st-data {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-5);
+  margin: 0;
+}
+
+.st-data > div {
+  display: grid;
+  gap: 1px;
+}
+
+.st-data dt {
   color: var(--text-faint);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-ui);
+}
+
+.st-data dd {
+  margin: 0;
+  color: var(--text);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.masthead-copy > .st-data {
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.masthead-copy > .st-data > div {
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
 }
 
 .st-cue {
   flex-wrap: nowrap;
+  gap: var(--space-3);
   white-space: nowrap;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .st-cue svg {
-    transition: translate var(--duration-quick) var(--ease-out);
-  }
+.st-cue > .icon {
+  transition:
+    translate var(--duration-quick) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
 
-  a:hover .st-cue svg,
-  a:focus-visible .st-cue svg {
-    translate: 3px 0;
-  }
+a:hover .st-cue > .icon,
+a:focus-visible .st-cue > .icon {
+  translate: 3px 0;
 }
 
 @media (max-width: 720px) {
-  .st-cue > span {
+  .st-cue > span:not(.st-done) {
     position: absolute;
     width: 1px;
     height: 1px;

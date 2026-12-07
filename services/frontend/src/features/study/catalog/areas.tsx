@@ -1,5 +1,4 @@
-import { amount, type Collection } from "~/features/study/course";
-import { Facts } from "~/features/study/layout";
+import type { Collection } from "~/features/study/course";
 import { updated } from "~/features/study/routing";
 import { Emblem } from "~/ui/emblem";
 
@@ -15,6 +14,13 @@ interface Choice {
   slug: string;
   name: string;
   icon: unknown;
+}
+
+interface ChipProps {
+  choice: Choice;
+  href: string;
+  count: number;
+  selected: boolean;
 }
 
 const everything: Choice = {
@@ -34,36 +40,37 @@ export function Areas({ url, facets, active }: Props) {
 
   return (
     <nav aria-label="Filtrar aulas por área" className="st-areas">
-      {[everything, ...categories].map(({ slug, name, icon }) => {
-        const selected = slug === active;
-
-        return (
-          <a
-            key={slug || "todas"}
-            aria-current={selected ? "true" : undefined}
-            href={updated(url, "area", selected ? null : slug)}
-          >
-            <Emblem sources={[icon]} size={40} decorative />
-            <span className="st-area">
-              <strong>{name}</strong>
-              <Facts items={summary(facets, slug)} />
-            </span>
-          </a>
-        );
-      })}
+      <span className="st-areas-label" aria-hidden="true">
+        Área
+      </span>
+      <span className="st-areas-list">
+        {[everything, ...categories].map((choice) => (
+          <Chip
+            key={choice.slug || "todas"}
+            choice={choice}
+            href={updated(url, "area", choice.slug === active ? null : choice.slug)}
+            count={courses(facets, choice.slug)}
+            selected={choice.slug === active}
+          />
+        ))}
+      </span>
     </nav>
   );
 }
 
-function summary(facets: Facets, area: string) {
-  const courses = facets.courses.filter((course) => !area || course.area === area);
+function Chip({ choice, href, count, selected }: ChipProps) {
+  return (
+    <a className="chip" aria-current={selected ? "true" : undefined} href={href}>
+      <Emblem sources={[choice.icon]} size={24} decorative />
+      <span>{choice.name}</span>
+      <span className="count">
+        {count}
+        <span className="visually-hidden">{count === 1 ? " curso" : " cursos"}</span>
+      </span>
+    </a>
+  );
+}
 
-  if (!courses.length) {
-    return ["Nenhum curso publicado"];
-  }
-
-  const counts = facets.areas.filter((facet) => !area || facet.area === area);
-  const lessons = counts.reduce((sum, facet) => sum + (facet.count ?? 0), 0);
-
-  return [amount(courses.length, "curso", "cursos"), amount(lessons, "aula", "aulas")];
+function courses(facets: Facets, area: string) {
+  return facets.courses.filter((course) => !area || course.area === area).length;
 }

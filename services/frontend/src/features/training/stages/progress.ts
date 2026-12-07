@@ -1,13 +1,20 @@
 import { useEffect, useState } from "react";
 import { listRecords, setComplete } from "~/features/notebook/local";
+import { useMember } from "~/features/study/progress";
 import type { Stage } from "./outline";
 
 export function useCourseProgress(stages: Stage[], path: string) {
+  const member = useMember();
   const [done, setDone] = useState(() => new Set<string>());
   const [error, setError] = useState("");
   const [unavailable, setUnavailable] = useState(false);
 
   useEffect(() => {
+    if (!member) {
+      setDone(new Set());
+      return;
+    }
+
     let active = true;
     const ids = new Set(
       stages.flatMap((stage) => stage.items?.map((item) => item.id) ?? []),
@@ -38,10 +45,15 @@ export function useCourseProgress(stages: Stage[], path: string) {
       active = false;
       window.removeEventListener("atlas-notebook", check);
     };
-  }, [stages]);
+  }, [stages, member]);
 
   async function toggle(id: string, title: string) {
     setError("");
+
+    if (!member) {
+      return false;
+    }
+
     try {
       await setComplete("training", id, !done.has(id), title, path);
       return true;
@@ -51,5 +63,12 @@ export function useCourseProgress(stages: Stage[], path: string) {
     }
   }
 
-  return { done, error, unavailable, toggle, dismissError: () => setError("") };
+  return {
+    done,
+    member,
+    error,
+    unavailable,
+    toggle,
+    dismissError: () => setError(""),
+  };
 }

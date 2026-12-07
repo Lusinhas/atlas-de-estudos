@@ -41,24 +41,27 @@ test("a área escolhida troca o rótulo e a arte da abertura pela categoria", ()
   const html = render("?area=matematica");
   const band = html.slice(html.indexOf("<header"), html.indexOf("</header>"));
 
-  expect(band).toContain('<span class="eyebrow signal">Aulas · Matemática</span>');
+  expect(band).toContain('<span class="eyebrow signal">Matemática</span>');
   expect(band).toContain('<div class="masthead-art" aria-hidden="true">');
-  expect(band).toContain('data-emblem="calculator" data-size="128"');
-  expect(band).not.toContain("/art/sections/");
+  expect(band).toContain('data-emblem="calculator" data-size="64"');
+  expect(band).not.toContain("/art/");
+  expect(html).toContain('<a class="chip" aria-current="true" href="/aulas">');
 });
 
-test("sem área escolhida, a abertura mantém a arte da biblioteca", () => {
+test("sem área escolhida, a abertura fica sem arte e sem rótulo de área", () => {
   const html = render("");
 
-  expect(html).toContain('<span class="eyebrow signal">Aulas</span>');
-  expect(html).toContain('<img src="/art/sections/library.png" alt=""/>');
+  expect(html).not.toContain('class="eyebrow signal"');
+  expect(html).not.toContain('class="masthead-art"');
+  expect(html).not.toContain("/art/");
+  expect(html).toContain('<a class="chip" aria-current="true" href="/aulas">');
 });
 
 test("uma chave herdada no parâmetro de área equivale a uma área desconhecida", () => {
   const unknown = render("?area=desconhecida");
 
-  expect(unknown).toContain('<span class="eyebrow signal">Aulas</span>');
-  expect(unknown).toContain('<img src="/art/sections/library.png" alt=""/>');
+  expect(unknown).not.toContain('class="eyebrow signal"');
+  expect(unknown).not.toContain('class="masthead-art"');
   expect(unknown).toContain("Nenhum curso encontrado nesta seleção.");
 
   for (const key of ["constructor", "__proto__", "toString", "hasOwnProperty"]) {

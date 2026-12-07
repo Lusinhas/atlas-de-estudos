@@ -1,11 +1,13 @@
 import { expect } from "@playwright/test";
 import { publishFollowingLesson, reading } from "~/features/study/support/lessons";
+import { enrol } from "~/features/study/support/student";
 import { advance, answer } from "~/features/study/support/surprise";
 import { resolved } from "~/features/study/support/tokens";
 import { test } from "~/platform/hosting/site";
 
 test.beforeEach(async ({ page, site }) => {
   await publishFollowingLesson(site);
+  await enrol(page, site);
   await page.addInitScript(() => {
     Math.random = () => 0;
   });

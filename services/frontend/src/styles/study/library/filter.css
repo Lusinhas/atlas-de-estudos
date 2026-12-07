@@ -1,13 +1,58 @@
-.st-areas + .st-filter {
-  margin-top: var(--space-2);
+.st-filter {
+  align-items: center;
 }
 
-.st-filter > .st-search {
-  flex: 3 1 22rem;
+.st-search {
+  display: flex;
+  flex: 3 1 24rem;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.st-search > .strip-field {
+  flex: 1 1 auto;
+}
+
+.st-search > .button {
+  flex: none;
+  min-height: 44px;
+}
+
+.st-filter > .st-choice {
+  flex: 1 1 15rem;
 }
 
 @media (max-width: 720px) {
-  .st-filter > .st-search {
+  .st-filter {
+    gap: var(--space-2);
+  }
+
+  .st-search {
     flex-basis: 100%;
+  }
+
+  .st-search > .button {
+    width: 44px;
+    padding: 0;
+  }
+
+  .st-search > .button > span,
+  .st-search > .strip-field > span,
+  .st-filter .st-choice > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .st-filter > .st-choice {
+    flex: 1 1 calc(50% - var(--space-1));
+  }
+
+  .st-filter > .st-choice > select,
+  .st-search > .strip-field > input {
+    border-radius: var(--radius-m);
   }
 }

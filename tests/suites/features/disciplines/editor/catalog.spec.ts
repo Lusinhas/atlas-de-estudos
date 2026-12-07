@@ -57,7 +57,9 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   const areas = page.getByRole("navigation", { name: "Filtrar aulas por área" });
   const category = areas.getByRole("link", { name: /^Ciências da Natureza/ });
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });
-  const course = courses.getByRole("link", { name: /^Química/ });
+  const course = courses
+    .getByRole("listitem")
+    .filter({ has: page.getByRole("link", { name: /^Química/ }) });
   await expectStill(category, "flask");
   await expectStill(course, "magnet");
   await expect(
@@ -67,13 +69,16 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   await category.click();
   await expect(page).toHaveURL(/\/aulas\?area=natureza$/);
   const band = page.locator(".masthead");
-  await expect(band.getByText("Aulas · Ciências da Natureza")).toBeVisible();
+  await expect(band.locator(".eyebrow")).toHaveText("Ciências da Natureza");
   await expect(band.locator('.masthead-art [data-emblem="flask"]')).toHaveCount(1);
+  await expect(
+    areas.getByRole("link", { name: /^Ciências da Natureza/ }),
+  ).toHaveAttribute("aria-current", "true");
 
   await courses.getByRole("link", { name: /^Química/ }).click();
   await expect(page).toHaveURL(/\/aulas\/quimica$/);
-  const heading = page.locator(".masthead");
-  await expect(heading.getByText("Curso · Ciências da Natureza")).toBeVisible();
+  const heading = page.locator(".st-cover");
+  await expect(heading.locator(".st-cover-area")).toHaveText("Ciências da Natureza");
   await expectStill(heading, "magnet");
 });
 
@@ -99,7 +104,12 @@ test("o nome de uma categoria editada chega à biblioteca e ao banco de questõe
   const category = areas.getByRole("link", { name: new RegExp(`^${name}`) });
   await expectStill(category, "calculator");
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });
-  await expectStill(courses.getByRole("link", { name: /^Matemática/ }), "calculator");
+  await expectStill(
+    courses
+      .getByRole("listitem")
+      .filter({ has: page.getByRole("link", { name: /^Matemática/ }) }),
+    "calculator",
+  );
 
   await open(page, site, "/questoes");
   const option = page.locator('select[name="areas"] option[value="matematica"]');

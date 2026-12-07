@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { enrol } from "~/features/study/support/student";
 import { exam, question } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
@@ -22,6 +23,7 @@ test("a questão do treino mantém o título legível e a conclusão reversível
         `)
         .bind(question, title),
     ]);
+    await enrol(page, site);
     await page.goto(new URL("/treinos/matematica", site.origin).href);
 
     const name = page.getByText(title, { exact: true });
@@ -38,8 +40,10 @@ test("a questão do treino mantém o título legível e a conclusão reversível
       ),
     ).toBe(true);
 
-    await solve.focus();
+    await complete.focus();
     await page.keyboard.press("Tab");
+    await expect(solve).toBeFocused();
+    await page.keyboard.press("Shift+Tab");
     await expect(complete).toBeFocused();
     await complete.press("Space");
     const completed = row.getByRole("button", { name: /^Concluída:/ });

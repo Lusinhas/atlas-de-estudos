@@ -6,6 +6,7 @@ import {
   publishOtherCourse,
   reading,
 } from "~/features/study/support/lessons";
+import { enrol } from "~/features/study/support/student";
 import {
   advance,
   complete,
@@ -17,6 +18,7 @@ import { test } from "~/platform/hosting/site";
 
 test.beforeEach(async ({ page, site }) => {
   await publishFollowingLesson(site);
+  await enrol(page, site);
   await page.addInitScript(() => {
     Math.random = () => 0;
   });
