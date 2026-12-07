@@ -1,6 +1,6 @@
 import type { Exam } from "~/features/exams";
 import type { Label } from "~/features/practice/transport";
-import type { Block } from "~/ui/practice/layout";
+import type { Block } from "~/ui/practice";
 
 export interface Choice {
   letter: string;

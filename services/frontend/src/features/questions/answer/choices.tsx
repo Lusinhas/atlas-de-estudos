@@ -1,6 +1,6 @@
 import type { Choice, Question } from "~/features/questions/reader";
 import { AtlasIcon } from "~/ui/elements";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { Reading } from "~/ui/practice";
 import { propositions, sum } from "./grading";
 
 export function Alternatives({
@@ -17,7 +17,7 @@ export function Alternatives({
   incorrect?: string;
 }) {
   return (
-    <fieldset className="pr-options pr-alternatives">
+    <fieldset className="pr-options">
       <legend>Escolha uma alternativa</legend>
       {choices.map((choice) => {
         const letter = choice.letter;

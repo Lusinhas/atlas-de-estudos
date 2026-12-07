@@ -36,7 +36,6 @@ export function Simulation({ catalog }: { catalog: Catalog }) {
   return (
     <Frame label="Arquivo de provas" back="/provas">
       <Banner
-        compact
         eyebrow="Prática cronometrada"
         title="Simulados"
         description="Pratique com questões do acervo e confira seu desempenho."

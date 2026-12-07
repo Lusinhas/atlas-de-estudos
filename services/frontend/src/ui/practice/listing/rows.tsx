@@ -39,10 +39,16 @@ export function Badge({ value }: { value: string }) {
   );
 }
 
-export function Meta({ items }: { items: (ReactNode | undefined)[] }) {
+export function Meta({ items }: { items: ReactNode[] }) {
+  const present = items.filter(Boolean);
+
+  if (!present.length) {
+    return null;
+  }
+
   return (
     <div className="meta">
-      {Children.map(items.filter(Boolean), (item) => (
+      {Children.map(present, (item) => (
         <span>{item}</span>
       ))}
     </div>

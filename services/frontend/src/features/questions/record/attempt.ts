@@ -1,65 +1,37 @@
-import { useEffect, useState } from "react";
-import { listAttempts, saveAttempt, setReview } from "~/features/notebook/local";
+import { useCallback, useState } from "react";
+import { type Attempt, saveAttempt, setReview } from "~/features/notebook/local";
 import { grade, propositions, sum } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
+import { assessment, recordedCodes, useRecorded } from "./history";
+
+type Result = { correct: boolean | null; value: string };
 
 export function useAttempt(q: Question) {
   const [choice, choose] = useState("");
   const [codes, select] = useState<string[]>([]);
   const [self, assess] = useState("later");
   const [review, mark] = useState(false);
-  const [result, report] = useState<{ correct: boolean | null; value: string } | null>(
-    null,
-  );
+  const [result, report] = useState<Result | null>(null);
   const [error, warn] = useState("");
-  const [unavailable, setUnavailable] = useState(false);
   const [saving, busy] = useState(false);
   const numeric = propositions(q).length > 0;
   const value = numeric ? String(sum(codes)).padStart(2, "0") : choice.trim();
   const title = q.topic?.name ?? `Questão ${q.number}`;
 
-  useEffect(() => {
-    let active = true;
-    listAttempts()
-      .then((records) => {
-        const record = records.find((row) => row.questionId === q.id);
+  const restore = useCallback(
+    (record: Attempt) => {
+      mark(!!record.reviewLater);
 
-        if (!active) {
-          return;
-        }
-
-        setUnavailable(false);
-        if (!record) {
-          return;
-        }
-
-        mark(!!record.reviewLater);
-
-        if (!record.choice) {
-          return;
-        }
-
+      if (record.choice) {
         choose(record.choice);
-        select(
-          propositions(q)
-            .map((item) => item.label)
-            .filter((code) => (Number(code) & Number(record.choice)) !== 0),
-        );
-        assess(
-          record.correct === null ? "later" : record.correct ? "correct" : "incorrect",
-        );
+        select(recordedCodes(q, record.choice));
+        assess(assessment(record.correct));
         report({ value: record.choice, correct: record.correct });
-      })
-      .catch(() => {
-        if (active) {
-          setUnavailable(true);
-        }
-      });
-
-    return () => {
-      active = false;
-    };
-  }, [q]);
+      }
+    },
+    [q],
+  );
+  const [unavailable, setUnavailable] = useRecorded(q, restore);
 
   async function submit() {
     const correct = grade(q, value, self);

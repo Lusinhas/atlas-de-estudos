@@ -1,7 +1,7 @@
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
 import { AtlasIcon, PanelSummary } from "~/ui/elements";
-import type { Block } from "~/ui/practice/layout";
+import type { Block } from "~/ui/practice";
 import { DocumentBody } from "./body";
 
 export function Context({ blocks }: { blocks: Block[] }) {

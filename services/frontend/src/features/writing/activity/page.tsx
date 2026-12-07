@@ -1,6 +1,7 @@
 import { Desk } from "~/features/writing/draft";
-import { Masthead, WritingFrame } from "~/features/writing/layout";
+import { WritingFrame } from "~/features/writing/layout";
 import { Sheet } from "~/features/writing/reader";
+import { Banner } from "~/ui/practice";
 import content from "./content.json";
 
 export const activityPath = "/redacoes/atividades/convocacao-comunitaria";
@@ -9,7 +10,7 @@ export const activityTitle = content.title;
 export function Activity() {
   return (
     <WritingFrame label="Oficina de redação" back="/redacoes">
-      <Masthead
+      <Banner
         eyebrow="Atividade do Atlas"
         title={content.title}
         description={content.description}

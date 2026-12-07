@@ -1,6 +1,7 @@
 import { createContext, type ReactNode, useContext } from "react";
 import { Crumb } from "~/ui/common";
 import { PageHeader } from "~/ui/elements";
+import { webAddress } from "./text";
 
 export const PracticeArea = createContext<string | undefined>(undefined);
 
@@ -23,23 +24,15 @@ export function Frame({ label, back, children }: FrameProps) {
 
 interface BannerProps {
   title: string;
-  description: string;
+  description?: ReactNode;
   eyebrow?: ReactNode;
   art?: string;
-  compact?: boolean;
   children?: ReactNode;
 }
 
-export function Banner({
-  title,
-  description,
-  eyebrow,
-  art,
-  compact,
-  children,
-}: BannerProps) {
+export function Banner({ title, description, eyebrow, art, children }: BannerProps) {
   return (
-    <div className="pr-banner" data-compact={compact || undefined}>
+    <div className="pr-banner">
       <PageHeader
         title={title}
         description={description}
@@ -52,24 +45,23 @@ export function Banner({
   );
 }
 
-export function Outside({
-  href,
-  children,
-  primary,
-  label,
-}: {
+interface OutsideProps {
   href?: string;
   children: ReactNode;
   primary?: boolean;
   label?: string;
-}) {
-  if (!href || !/^https?:\/\//i.test(href)) {
+}
+
+export function Outside({ href, children, primary, label }: OutsideProps) {
+  const address = webAddress(href);
+
+  if (!address) {
     return null;
   }
 
   return (
     <a
-      href={href}
+      href={address}
       aria-label={label}
       target="_blank"
       rel="noreferrer"

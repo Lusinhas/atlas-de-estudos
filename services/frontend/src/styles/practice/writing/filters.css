@@ -1,0 +1,37 @@
+.wr-board {
+  margin-bottom: var(--space-10);
+}
+
+.wr-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
+.wr-field {
+  flex: 1 1 10rem;
+}
+
+.wr-filters > .wr-field:first-child {
+  flex: 3 1 16rem;
+}
+
+.wr-field > :is(input, select) {
+  width: 100%;
+}
+
+.wr-actions {
+  margin-left: auto;
+}
+
+@media (max-width: 720px) {
+  .wr-actions {
+    flex: 1 1 100%;
+  }
+
+  .wr-actions > .button.primary {
+    flex: 1;
+  }
+}

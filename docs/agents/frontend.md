@@ -225,7 +225,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/exams/](../../services/frontend/src/features/exams/)**
 
-- [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e gabarito originais e a lista de questões disponíveis.
+- [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e do gabarito originais quando existem e a lista de questões disponíveis.
 - [booklet.ts](../../services/frontend/src/features/exams/booklet.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
 - [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, o leitor de caderno e o contrato de uma edição.
 - [filters.tsx](../../services/frontend/src/features/exams/filters.tsx) — Reúne a busca, o ano e as bancas do arquivo, que se combinam como teclas alternáveis e conservam a busca e o ano ao limpar a seleção.
@@ -580,8 +580,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/questions/record/](../../services/frontend/src/features/questions/record/)**
 
-- [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, executa a correção e registra seu resultado no caderno.
+- [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, restaura o registro salvo, executa a correção e grava o resultado e a marcação de revisão no caderno.
 - [feedback.tsx](../../services/frontend/src/features/questions/record/feedback.tsx) — Apresenta o resultado da correção e as ações disponíveis após responder.
+- [history.ts](../../services/frontend/src/features/questions/record/history.ts) — Lê a tentativa já registrada no caderno, informa quando ele está indisponível e converte a resposta salva em proposições e autoavaliação.
 - [index.ts](../../services/frontend/src/features/questions/record/index.ts) — Expõe o estado da tentativa, o retorno da correção e o formulário de autoavaliação.
 - [written.tsx](../../services/frontend/src/features/questions/record/written.tsx) — Coleta a resposta discursiva e a avaliação do próprio estudante.
 
@@ -790,9 +791,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/simulations/runner/](../../services/frontend/src/features/simulations/runner/)**
 
 - [active.tsx](../../services/frontend/src/features/simulations/runner/active.tsx) — Constrói a tela de prova em andamento com questão atual, escolhas, tempo e navegação.
+- [attempt.ts](../../services/frontend/src/features/simulations/runner/attempt.ts) — Guarda a sessão na aba, avança o relógio do modo cronometrado, corrige a prova uma única vez e a encerra ao vencer o prazo.
 - [index.ts](../../services/frontend/src/features/simulations/runner/index.ts) — Expõe a página que alterna entre configuração, prova e resultado.
 - [page.tsx](../../services/frontend/src/features/simulations/runner/page.tsx) — Recupera a sessão existente ou abre a configuração de um novo simulado.
-- [session.tsx](../../services/frontend/src/features/simulations/runner/session.tsx) — Coordena a execução da sessão, o carregamento dos itens e sua conclusão.
+- [session.tsx](../../services/frontend/src/features/simulations/runner/session.tsx) — Alterna entre configuração, prova e resultado, leva o foco ao título de cada etapa e mostra os avisos da sessão.
 
 **[features/simulations/session/](../../services/frontend/src/features/simulations/session/)**
 
@@ -1012,7 +1014,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/writing/activity/](../../services/frontend/src/features/writing/activity/)**
 
 - [content.json](../../services/frontend/src/features/writing/activity/content.json) — Armazena o texto, as orientações e as referências da atividade de convocação comunitária.
-- [index.ts](../../services/frontend/src/features/writing/activity/index.ts) — Expõe o endereço, o título e a página da atividade guiada de redação.
+- [index.ts](../../services/frontend/src/features/writing/activity/index.ts) — Expõe o endereço, o título e a página da atividade guiada de redação e a tela de atividade inexistente.
+- [missing.tsx](../../services/frontend/src/features/writing/activity/missing.tsx) — Apresenta a atividade inexistente na moldura da oficina, com o retorno às propostas de redação.
 - [page.tsx](../../services/frontend/src/features/writing/activity/page.tsx) — Apresenta o material da atividade de escrita e conecta seu rascunho ao caderno.
 - [search.ts](../../services/frontend/src/features/writing/activity/search.ts) — Reconhece quando a busca de propostas corresponde à atividade da oficina.
 
@@ -1025,9 +1028,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/layout/](../../services/frontend/src/features/writing/layout/)**
 
-- [frame.tsx](../../services/frontend/src/features/writing/layout/frame.tsx) — Monta o quadro, a abertura e os metadados das telas de redação com a área da oficina.
-- [index.ts](../../services/frontend/src/features/writing/layout/index.ts) — Expõe o quadro, a abertura e os auxiliares de endereço externo da oficina.
-- [links.tsx](../../services/frontend/src/features/writing/layout/links.tsx) — Valida endereços externos e apresenta o link de fonte que abre em nova aba.
+- [frame.tsx](../../services/frontend/src/features/writing/layout/frame.tsx) — Monta o quadro das telas de redação com o caminho da página e a área da oficina.
+- [index.ts](../../services/frontend/src/features/writing/layout/index.ts) — Expõe o quadro das telas da oficina e os links para fontes externas.
+- [links.tsx](../../services/frontend/src/features/writing/layout/links.tsx) — Identifica o domínio das fontes externas e apresenta o link de fonte que abre em nova aba.
 
 **[features/writing/library/](../../services/frontend/src/features/writing/library/)**
 
@@ -1053,9 +1056,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/reference/](../../services/frontend/src/features/writing/reference/)**
 
-- [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção e como página própria.
+- [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção da oficina.
 - [content.tsx](../../services/frontend/src/features/writing/reference/content.tsx) — Apresenta a ideia, os usos na dissertação, o alcance e a fonte do repertório.
-- [index.ts](../../services/frontend/src/features/writing/reference/index.ts) — Expõe o repertório de redação em suas duas apresentações.
+- [index.ts](../../services/frontend/src/features/writing/reference/index.ts) — Expõe o repertório de redação na coleção e em página própria.
+- [page.tsx](../../services/frontend/src/features/writing/reference/page.tsx) — Apresenta o repertório em página própria, na moldura da oficina, com a abertura, o autor e a ficha completa.
 
 </details>
 
@@ -1080,8 +1084,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
 - [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca e as abas, trata as ilustrações indisponíveis e aplica os filtros dos catálogos de prática.
-- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados e lê instituições repetidas ou separadas por vírgulas.
-- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Mantém filtros, paginação e histórico em sincronia com as listas de cadernos, questões e redações.
+- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reflete o endereço nos controles do filtro.
+- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, a paginação e o histórico às listas de cadernos, questões e redações e devolve o foco aos resultados.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
 
 **[ui/tabs/](../../services/frontend/src/ui/tabs/)**
@@ -1175,20 +1179,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 
-- [index.ts](../../services/frontend/src/ui/practice/index.ts) — Expõe cabeçalhos, moldura de página, paginação e componentes de listagem compartilhados na prática.
+- [index.ts](../../services/frontend/src/ui/practice/index.ts) — Expõe cabeçalhos, moldura de página, leitura de blocos, paginação e componentes de listagem compartilhados na prática e na oficina.
 
 **[ui/practice/heading/](../../services/frontend/src/ui/practice/heading/)**
 
-- [index.ts](../../services/frontend/src/ui/practice/heading/index.ts) — Expõe os títulos de seção e das ferramentas de escrita.
-- [titles.tsx](../../services/frontend/src/ui/practice/heading/titles.tsx) — Apresenta os títulos das seções de prática e o cabeçalho com ícone das ferramentas de escrita.
+- [index.ts](../../services/frontend/src/ui/practice/heading/index.ts) — Expõe o título das seções de prática.
+- [titles.tsx](../../services/frontend/src/ui/practice/heading/titles.tsx) — Apresenta o título das seções de prática com o detalhe opcional.
 
 **[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
 
-- [blocks.tsx](../../services/frontend/src/ui/practice/layout/blocks.tsx) — Agrupa citações, fontes e subitens para apresentar materiais dentro de questões e redações.
-- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática com o caminho da página e a área da seção, a abertura pelo `PageHeader` compartilhado e os links para fontes externas.
-- [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura de prática, o contrato de blocos e os formatadores de títulos, links e resumos.
-- [structure.ts](../../services/frontend/src/ui/practice/layout/structure.ts) — Descreve a estrutura dos blocos de apoio, incluindo mídia, atribuição, fonte e subitens.
-- [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos e contagens e cria os endereços de cadernos e resumos de enunciados.
+- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática com o caminho da página e a área da seção, a abertura `pr-banner` com o `PageHeader` compartilhado e os links para fontes externas.
+- [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura de prática e os formatadores de títulos, contagens, endereços e resumos.
+- [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos e contagens, valida endereços externos e cria os endereços de cadernos e resumos de enunciados.
 
 **[ui/practice/listing/](../../services/frontend/src/ui/practice/listing/)**
 
@@ -1196,6 +1198,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe os controles de filtro, a paginação e as linhas das listas de prática.
 - [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta.
 - [rows.tsx](../../services/frontend/src/ui/practice/listing/rows.tsx) — Apresenta linhas de resultado com título, metadados, etiqueta de dificuldade e a ação de abrir o destino.
+
+**[ui/practice/reading/](../../services/frontend/src/ui/practice/reading/)**
+
+- [blocks.tsx](../../services/frontend/src/ui/practice/reading/blocks.tsx) — Agrupa parágrafos, citações e subitens para apresentar materiais dentro de questões, simulados e redações.
+- [figure.tsx](../../services/frontend/src/ui/practice/reading/figure.tsx) — Apresenta citações e textos de apoio como figuras com a fonte ou a atribuição na legenda.
+- [index.ts](../../services/frontend/src/ui/practice/reading/index.ts) — Expõe a leitura de blocos, a legenda de fonte e o contrato dos blocos de conteúdo.
+- [structure.ts](../../services/frontend/src/ui/practice/reading/structure.ts) — Descreve a estrutura dos blocos de apoio, incluindo mídia, atribuição, fonte e subitens.
 
 **[ui/text/](../../services/frontend/src/ui/text/)**
 

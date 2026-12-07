@@ -4,17 +4,8 @@
   list-style: none;
 }
 
-.pr-list.list {
-  overflow: clip;
-}
-
 .pr-list:empty {
   display: none;
-}
-
-.pr-list:not(.list) {
-  display: grid;
-  gap: var(--space-3);
 }
 
 .pr-row {
@@ -31,12 +22,6 @@
 
 .pr-row:active {
   background: var(--overlay);
-}
-
-.pr-list:not(.list) .pr-row {
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
 }
 
 .pr-row-body {

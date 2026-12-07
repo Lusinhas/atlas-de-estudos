@@ -1,7 +1,7 @@
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import type { Block } from "~/ui/practice/layout";
+import type { Block } from "~/ui/practice";
 import { Sources } from "./sources";
 
 export function DocumentBody({ blocks }: { blocks: Block[] }) {

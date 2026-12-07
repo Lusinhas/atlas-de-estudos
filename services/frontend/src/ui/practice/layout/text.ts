@@ -41,6 +41,10 @@ export function examLink(exam: Exam) {
   );
 }
 
+export function webAddress(href?: string) {
+  return href && /^https?:\/\//i.test(href) ? href : undefined;
+}
+
 export function snippet(text: string) {
   const preview = excerpt(text, { limit: 230 });
   const math = preview.match(/\\(?:[[(]|[A-Za-z]+)|\$/);

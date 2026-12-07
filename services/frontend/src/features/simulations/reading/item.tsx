@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Alternatives } from "~/features/questions";
 import { Context } from "~/features/questions/document";
 import { type Detail, detail } from "~/features/simulations/session";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { Reading } from "~/ui/practice";
 
 export function ItemReader({
   id,

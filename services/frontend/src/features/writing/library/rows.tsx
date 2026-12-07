@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
-import { Meta } from "~/features/writing/layout";
 import type { Essay, Model, Reference } from "~/features/writing/reader";
 import { ReferenceCard } from "~/features/writing/reference";
 import { AtlasIcon } from "~/ui/elements";
+import { Meta } from "~/ui/practice";
 
 export function writingRow(item: Essay | Model | Reference) {
   if ("uses" in item) {

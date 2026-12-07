@@ -1,4 +1,4 @@
-import "./reading.css";
-import "./sections.css";
-import "./essay.css";
-import "./model.css";
+import "./page.css";
+import "./tabs.css";
+import "./filters.css";
+import "./rows.css";

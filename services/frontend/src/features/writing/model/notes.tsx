@@ -1,14 +1,15 @@
-import { External, webAddress } from "~/features/writing/layout";
+import { External } from "~/features/writing/layout";
 import type { Model } from "~/features/writing/reader";
 import { keyed } from "~/ui/common/keys";
 import { AtlasIcon } from "~/ui/elements";
+import { webAddress } from "~/ui/practice";
 
 export function Notes({ model }: { model: Model }) {
   const comments = model.comments ?? [];
   const sourced = !!webAddress(model.sourceUrl) || !!webAddress(model.criteriaUrl);
 
   return (
-    <aside className="stack sticky wr-notes">
+    <aside className="stack sticky">
       {comments.length > 0 && <Comments comments={comments} />}
       {sourced && (
         <section className="window wr-links" aria-label="Fontes do modelo">

@@ -1,0 +1,52 @@
+.wr-ref {
+  --panel-open-surface: var(--raised);
+}
+
+.wr-ref[open] > summary {
+  border-bottom: 1px solid var(--line);
+  background: var(--panel-open-surface);
+}
+
+.wr-ref-body {
+  display: grid;
+  gap: var(--space-5);
+  color: var(--text);
+}
+
+.wr-ref-body > * {
+  min-width: 0;
+}
+
+.wr-ref .wr-ref-body {
+  padding: var(--space-5);
+}
+
+:is(.wr-idea, .wr-ref-body .notice) {
+  max-width: var(--measure);
+}
+
+.wr-idea {
+  font-size: var(--size-lead);
+  line-height: 1.55;
+}
+
+.wr-uses ul {
+  grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr));
+  max-width: 60rem;
+  padding: 0;
+}
+
+.wr-uses li {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+}
+
+.wr-uses p {
+  color: var(--text-soft);
+}
+
+.wr-ref-foot {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}

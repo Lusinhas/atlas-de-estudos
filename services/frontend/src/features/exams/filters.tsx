@@ -12,12 +12,7 @@ export function Filters({ url, boards }: { url: URL; boards: Institution[] }) {
   const applied = clearState(url.searchParams, ["busca", "anos", "instituicoes"]);
 
   return (
-    <form
-      action="/provas"
-      className="window pr-form pr-archive"
-      data-catalog-filter
-      data-filters
-    >
+    <form action="/provas" className="window pr-form" data-catalog-filter data-filters>
       <div className="window-body">
         <Institutions url={url} items={boards} />
         <div className="pr-fields">

@@ -52,9 +52,4 @@
     justify-content: center;
     text-align: center;
   }
-
-  .pr-pager .button {
-    min-width: 44px;
-    min-height: 44px;
-  }
 }

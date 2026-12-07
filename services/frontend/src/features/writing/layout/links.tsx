@@ -1,15 +1,12 @@
 import type { ReactNode } from "react";
 import { AtlasIcon } from "~/ui/elements";
+import { webAddress } from "~/ui/practice";
 
 interface ExternalProps {
   href?: string;
   label?: string;
   className?: string;
   children: ReactNode;
-}
-
-export function webAddress(href?: string) {
-  return href && /^https?:\/\//i.test(href) ? href : undefined;
 }
 
 export function sourceAddress(href?: string) {

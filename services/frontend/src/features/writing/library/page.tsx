@@ -4,10 +4,10 @@ import {
   activityTitle,
   suggestsActivity,
 } from "~/features/writing/activity";
-import { Masthead, WritingFrame } from "~/features/writing/layout";
+import { WritingFrame } from "~/features/writing/layout";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { AtlasIcon, Illustration } from "~/ui/elements";
-import { Pages } from "~/ui/practice";
+import { Banner, Pages, SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
 import { Row, writingRow } from "./rows";
 import { amount, type Section, sections, Tabs } from "./sections";
@@ -30,14 +30,12 @@ export function Workshop({ url, listing, boards, library }: Props) {
       back={first ? undefined : "/redacoes"}
       label={first ? "Redações" : "Oficina de redação"}
     >
-      <div className="pr-banner wr-banner">
-        <Masthead
-          eyebrow={tab.eyebrow}
-          title={tab.title}
-          description={tab.description}
-          art={tab.art}
-        />
-      </div>
+      <Banner
+        eyebrow={tab.eyebrow}
+        title={tab.title}
+        description={tab.description}
+        art={tab.art}
+      />
       <div className="window wr-board">
         <Tabs tab={tab} counts={library.counts} />
         {(published > 0 || first) && (
@@ -62,13 +60,10 @@ function Results({ url, tab, listing, published }: ResultsProps) {
   const total = listing.total + (activity ? 1 : 0);
 
   return (
-    <div className="wr-results" data-catalog-results tabIndex={-1}>
-      <header className="section-head">
-        <h2>{tab.heading}</h2>
-        <p>{amount(total, tab.unit)}</p>
-      </header>
+    <div data-catalog-results tabIndex={-1}>
+      <SectionTitle detail={amount(total, tab.unit)}>{tab.heading}</SectionTitle>
       <ul
-        className="list pr-list wr-list"
+        className="list pr-list"
         aria-label={first ? "Propostas de redação" : tab.title}
       >
         {activity && (

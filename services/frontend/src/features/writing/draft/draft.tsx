@@ -57,7 +57,7 @@ export function Draft({ id, title }: { id: string; title: string }) {
           <span>{wordCount(text)}</span>
         </div>
         <div className="window-body stack">
-          <label className="wr-field">
+          <label>
             <span className="label">Texto da redação</span>
             <textarea
               id="rascunho"
