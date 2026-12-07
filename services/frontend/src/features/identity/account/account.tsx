@@ -38,7 +38,7 @@ export function Account({ initial }: { initial: StudentSession }) {
                 </p>
               )}
             </header>
-            <div className="list account-cards">
+            <div className="list">
               <Username
                 initial={state.username}
                 onChange={(username) => update((account) => ({ ...account, username }))}

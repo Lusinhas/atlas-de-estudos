@@ -80,7 +80,6 @@
 }
 
 :is(.identity, .account-settings) .notice > svg {
-  flex: none;
   margin-top: 0.1em;
   color: var(--info);
 }

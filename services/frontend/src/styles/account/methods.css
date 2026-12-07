@@ -1,5 +1,4 @@
 .account-methods {
-  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -36,7 +35,6 @@
   display: grid;
   grid-column: 2 / -1;
   gap: var(--space-2);
-  margin: 0;
   padding: 0;
   list-style: none;
 }

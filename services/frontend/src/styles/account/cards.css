@@ -1,12 +1,3 @@
-.account-cards {
-  overflow: clip;
-}
-
-.account-card {
-  --disclosure-duration: var(--duration-slow);
-  --disclosure-easing: var(--ease-out);
-}
-
 .account-card > summary {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
