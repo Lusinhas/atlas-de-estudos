@@ -1,4 +1,4 @@
-import { Field } from "~/features/editor/controls";
+import { useId } from "react";
 import { Icon } from "~/ui/elements";
 
 interface SearchProps {
@@ -17,18 +17,23 @@ interface PagesProps {
 }
 
 export function Search({ action, term, label, placeholder, submit }: SearchProps) {
+  const id = useId();
+
   return (
     <search className="editor-search">
-      <form method="get" action={action}>
-        <Field
-          label={label}
-          name="busca"
-          type="search"
-          placeholder={placeholder}
-          defaultValue={term}
-        />
-        <button type="submit" className="button">
+      <form method="get" action={action} className="search-bar">
+        <label htmlFor={id}>{label}</label>
+        <span className="search-command">
           <Icon name="search" size={16} />
+          <input
+            id={id}
+            name="busca"
+            type="search"
+            placeholder={placeholder}
+            defaultValue={term}
+          />
+        </span>
+        <button type="submit" className="button">
           {submit}
         </button>
       </form>
@@ -42,7 +47,7 @@ export function Pages({ page, count, label, link }: PagesProps) {
   }
 
   return (
-    <nav className="editor-pages" aria-label={label}>
+    <nav className="board-row editor-pages" aria-label={label}>
       {page > 1 && (
         <a className="button small" href={link(page - 1)} rel="prev">
           <Icon name="back" size={16} />

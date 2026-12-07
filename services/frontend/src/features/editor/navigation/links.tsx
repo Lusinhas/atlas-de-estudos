@@ -14,12 +14,13 @@ export function EditorNav({ state }: { state: EditorState }) {
 
   return (
     <nav className="editor-nav" aria-label="Áreas administrativas">
-      <p className="window-title editor-nav-title">Área editorial</p>
       <div ref={rail} className="editor-nav-links">
         <Link href="/admin" label="Visão geral" icon="home" />
         {groups(state).map(([label, keys]) => (
           <Fragment key={label}>
-            <span className="editor-nav-group">{label}</span>
+            <span className="editor-nav-group">
+              <span className="visually-hidden">{label}</span>
+            </span>
             {keys.map((key) => (
               <Link
                 key={key}

@@ -1,8 +1,9 @@
 import type { PageProps } from "~/application/routing";
 import { Account, Login } from "~/features/editor/account";
+import { RecordForm } from "~/features/editor/detail";
 import { Hints } from "~/features/editor/hints";
 import { Audit } from "~/features/editor/history";
-import { Catalog, RecordForm } from "~/features/editor/records";
+import { Catalog } from "~/features/editor/records";
 import { type EditorState, resources } from "~/features/editor/session";
 import { Students } from "~/features/editor/students";
 import { Transfer } from "~/features/editor/transfer";

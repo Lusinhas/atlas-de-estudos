@@ -8,6 +8,8 @@ import { Password } from "./password";
 import { Address, Profile } from "./profile";
 import { Username } from "./username";
 
+type Update = (change: (account: StudentSession) => StudentSession) => void;
+
 export function Account({ initial }: { initial: StudentSession }) {
   const [state, update] = useState(initial);
 
@@ -27,28 +29,32 @@ export function Account({ initial }: { initial: StudentSession }) {
         image="/art/sections/home-write.png"
       />
       <div className="account-layout">
-        <Profile state={state} />
-        <div className="account-main">
-          <section className="account-section" aria-labelledby="account-access">
-            <header className="section-head">
-              <h2 id="account-access">Acesso</h2>
-              {state.email && (
-                <p>
-                  Entrada com <Address value={state.email} />
-                </p>
-              )}
-            </header>
-            <div className="list">
-              <Username
-                initial={state.username}
-                onChange={(username) => update((account) => ({ ...account, username }))}
-              />
-              <Password />
-            </div>
-          </section>
+        <div className="board-stack">
+          <Access state={state} update={update} />
           <AccountFactors methods={state.methods} onChange={refresh} />
         </div>
+        <Profile state={state} />
       </div>
     </div>
+  );
+}
+
+function Access({ state, update }: { state: StudentSession; update: Update }) {
+  return (
+    <section className="board" aria-labelledby="account-access">
+      <header className="board-head">
+        <h2 id="account-access">Acesso</h2>
+        {state.email && (
+          <p>
+            Entrada com <Address value={state.email} />
+          </p>
+        )}
+      </header>
+      <Username
+        initial={state.username}
+        onChange={(username) => update((account) => ({ ...account, username }))}
+      />
+      <Password />
+    </section>
   );
 }

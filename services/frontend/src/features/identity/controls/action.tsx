@@ -17,46 +17,27 @@ interface ActionProps {
   children?: ReactNode;
 }
 
+interface SubmitProps {
+  label: ReactNode;
+  variant: Variant;
+  busy: boolean;
+  disabled: boolean;
+}
+
 const buttons: Record<Variant, string> = {
   primary: "button primary",
   secondary: "button",
   danger: "button danger",
 };
 
-export function Action({
-  label,
-  perform,
-  onBusy,
-  cancel,
-  submitDisabled = false,
-  variant = "primary",
-  className = "editor-form",
-  children,
-}: ActionProps) {
-  const press = variant === "primary";
-  const control = usePress<HTMLButtonElement>(press);
+export function Action(props: ActionProps) {
+  const { label, perform, onBusy, cancel, children, variant = "primary" } = props;
+  const blocked = props.submitDisabled ?? false;
   const form = useRef<HTMLFormElement>(null);
   const problem = useId();
-  const { ready, busy, notice, error, commit, clear } = useSubmission(
-    perform,
-    submitDisabled,
-    onBusy,
-  );
+  const submission = useSubmission(perform, blocked, onBusy);
+  const { ready, busy, notice, error, commit, clear } = submission;
   useFieldError(form, problem, error);
-  const send = (
-    <button
-      ref={control}
-      type="submit"
-      data-press={press || undefined}
-      data-busy={busy || undefined}
-      className={buttons[variant]}
-      disabled={submitDisabled || !ready}
-      aria-disabled={busy || undefined}
-    >
-      <span className="action-label">{label}</span>
-      {busy && <span className="action-busy">Aguarde…</span>}
-    </button>
-  );
 
   return (
     <form
@@ -64,27 +45,54 @@ export function Action({
       method="post"
       onSubmit={commit}
       onChange={notice?.tone === "success" ? clear : undefined}
-      className={className}
+      className={props.className ?? "field-rows"}
       aria-busy={busy}
     >
       {children}
-      {cancel ? (
-        <div className="identity-actions">
+      <div className="row-actions">
+        {cancel && (
           <button className="button" type="button" disabled={busy} onClick={cancel}>
             Cancelar
           </button>
-          {send}
-        </div>
-      ) : (
-        send
-      )}
-      {error && (
-        <p className="notice danger action-error" id={problem} aria-hidden="true">
-          <Icon name="alert" size={16} />
-          {error.message}
-        </p>
-      )}
+        )}
+        <Submit
+          label={label}
+          variant={variant}
+          busy={busy}
+          disabled={blocked || !ready}
+        />
+      </div>
+      {error && <Problem id={problem} message={error.message} />}
       <Toast message={notice?.message ?? ""} tone={notice?.tone} dismiss={clear} />
     </form>
+  );
+}
+
+function Submit({ label, variant, busy, disabled }: SubmitProps) {
+  const press = variant === "primary";
+  const control = usePress<HTMLButtonElement>(press);
+
+  return (
+    <button
+      ref={control}
+      type="submit"
+      data-press={press || undefined}
+      data-busy={busy || undefined}
+      className={buttons[variant]}
+      disabled={disabled}
+      aria-disabled={busy || undefined}
+    >
+      <span className="action-label">{label}</span>
+      {busy && <span className="action-busy">Aguarde…</span>}
+    </button>
+  );
+}
+
+function Problem({ id, message }: { id: string; message: string }) {
+  return (
+    <p className="row-note danger action-error" id={id} aria-hidden="true">
+      <Icon name="alert" size={16} />
+      {message}
+    </p>
   );
 }

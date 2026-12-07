@@ -6,6 +6,8 @@ import {
   useLayoutEffect,
 } from "react";
 
+import { Secret } from "~/features/identity/password";
+
 import type { Failure } from "./submission";
 
 type FieldProps = InputHTMLAttributes<HTMLInputElement> & {
@@ -31,6 +33,21 @@ export function Field({ label, hint, ...input }: FieldProps) {
         </p>
       )}
     </div>
+  );
+}
+
+export function Email() {
+  return (
+    <Field label="E-mail" name="email" type="email" autoComplete="username" required />
+  );
+}
+
+export function Credentials({ creating = false }: { creating?: boolean }) {
+  return (
+    <>
+      <Email />
+      <Secret label="Senha" creating={creating} />
+    </>
   );
 }
 

@@ -37,7 +37,6 @@ export function Identity({ url: address, data }: PageProps) {
     <IdentityPanel
       title={titles[screen]}
       scene={entry ? "access" : "recovery"}
-      icon={entry ? "login" : "key"}
       back={entry ? "/" : login}
     >
       {screen === "recuperar" && (

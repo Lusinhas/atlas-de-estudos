@@ -10,7 +10,7 @@ Os avisos transitórios das ações aparecem no canto superior direito, com um f
 - O cabeçalho tem duas faixas. A seção atual e o atalho pessoal atual aparecem em vídeo invertido; os simulados destacam Provas. Ao escolher outra seção, a marca desliza até o destino assim que a navegação começa, continua o movimento na página nova e volta à posição anterior se o pedido for cancelado. Entre 861 e 1279 px, os atalhos pessoais aparecem só com o ícone e mantêm o nome acessível e a dica.
 - Até 860 px de largura, as seções e os atalhos pessoais ficam no painel do botão **Menu**, que funciona sem JavaScript, troca o rótulo para **Fechar** quando aberto e fecha com Escape, com um toque fora do cabeçalho ou ao voltar pelo histórico. O atalho do caderno continua na barra, assim como **Entrar** para o visitante de uma instalação protegida.
 - Em telas estreitas e com ponteiro de toque, botões, campos e seletores têm pelo menos 44 px de altura.
-- As páginas de conteúdo ausente e de acervo indisponível mostram uma ilustração ao lado do título e as ações de tentar novamente, buscar e voltar ao início.
+- As páginas de conteúdo ausente e de acervo indisponível mostram uma ilustração na faixa do título e reúnem em **Como continuar** os caminhos para tentar novamente, buscar e voltar ao início.
 - Na abertura do Início, o cursor depois do título pisca quatro vezes e a ilustração aparece em faixas. Com movimento reduzido, os dois ficam estáticos.
 
 ## Estudo e prática
@@ -54,7 +54,7 @@ Em **Minha conta**, a pessoa pode escolher, alterar ou remover um nome de usuár
 
 O estudante entra com e-mail e senha e pode habilitar pessoalmente a segunda etapa. Uma conta pode ter passkey e TOTP ativos ao mesmo tempo. Depois da senha, qualquer um dos métodos cadastrados conclui o login. Enquanto essa etapa estiver pendente, a sessão não concede acesso ao acervo protegido. A desativação da conta interrompe o acesso. O vínculo de aparelhos com um cofre de sincronização tem credenciais próprias.
 
-Os diálogos de configuração e remoção de passkey e do aplicativo autenticador têm animações breves de abertura e fechamento. A entrada das etapas de cadastro, confirmação de e-mail e verificação em duas etapas é animada. Em **Minha conta**, os cartões de nome de usuário e senha expandem e recolhem com uma transição. Com movimento reduzido, essas mudanças são imediatas.
+Os diálogos de configuração e remoção de passkey e do aplicativo autenticador têm animações breves de abertura e fechamento. A entrada das etapas de cadastro, confirmação de e-mail e verificação em duas etapas é animada. Em **Minha conta**, as linhas de nome de usuário e senha expandem e recolhem com uma transição. Com movimento reduzido, essas mudanças são imediatas.
 
 No cadastro, na criação pelo painel, na troca e na recuperação, a nova senha precisa ter pelo menos 15 pontos de código Unicode, desconsiderando espaços nas extremidades na contagem, e ocupar no máximo 512 bytes em UTF-8. O Atlas aceita frases longas, letras acentuadas e outros caracteres Unicode, preserva a senha digitada e permite colar e usar gerenciadores. O backend verifica localmente senhas comuns e variantes previsíveis, repetições, sequências simples e senhas iguais ao identificador da conta ou à parte do e-mail anterior a `@`. As rotas que recebem uma nova senha retornam `400 PASSWORD_POLICY` quando o valor viola essas regras. As senhas já cadastradas continuam válidas para entrar.
 

@@ -1,18 +1,27 @@
 .editor-rows {
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
+.editor-rows > li + li {
+  border-top: 1px solid var(--line);
+}
+
 .editor-row {
-  min-height: 4.5rem;
-  padding: var(--space-4) var(--space-5);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 64px;
+  padding: var(--space-3) var(--space-5);
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out);
 }
 
-a.editor-row:active {
-  background: var(--overlay);
-}
-
-a.editor-row:focus-visible {
+.editor-row:focus-visible {
   outline-offset: -3px;
 }
 
@@ -23,13 +32,20 @@ a.editor-row:focus-visible {
   min-width: 0;
 }
 
-.editor-row-copy > .meta > :first-child {
+.editor-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  color: var(--text-faint);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.editor-facts > :first-child {
   color: var(--area);
 }
 
 .editor-row-copy h3 {
-  color: var(--text);
-  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-text);
+  font: var(--weight-strong) var(--size-body) / 1.35 var(--font-text);
   overflow-wrap: anywhere;
 }
 
@@ -41,4 +57,20 @@ a.editor-row:focus-visible {
   line-height: 1.5;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
+}
+
+.editor-row:hover {
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.editor-row:hover .editor-facts,
+.editor-row:hover .editor-facts > :first-child,
+.editor-row:hover .editor-row-copy p,
+.editor-row:hover .editor-cue {
+  color: var(--select-ink-soft);
+}
+
+.editor-row:active {
+  background: var(--blue-100);
 }

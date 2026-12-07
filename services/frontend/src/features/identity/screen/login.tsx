@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { navigate } from "~/features/identity/access";
-import { Action, Toast } from "~/features/identity/controls";
+import { Action, Credentials, Toast } from "~/features/identity/controls";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
 import { MfaChallenge } from "~/features/identity/verification";
-
-import { Credentials } from "./register";
 
 export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
   const [state, update] = useState(initial);
@@ -30,28 +28,38 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
 
   return (
     <>
+      <section className="board" aria-labelledby="login-heading">
+        <header className="board-head">
+          <h2 id="login-heading">Dados de acesso</h2>
+          <p>E-mail e senha</p>
+        </header>
+        <Action label="Entrar" perform={enter}>
+          <Credentials />
+          <Options recovery={state.passwordRecoveryAvailable} />
+        </Action>
+        {state.registrationOpen && (
+          <p className="board-row identity-switch">
+            Não tem conta?{" "}
+            <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>
+              Criar conta
+            </a>
+          </p>
+        )}
+      </section>
       <PasswordChanged />
-      <Action className="identity-form" label="Entrar" perform={enter}>
-        <Credentials />
-        <div className="identity-options">
-          <label className="identity-check">
-            <input name="rememberMe" type="checkbox" />
-            Lembrar de mim
-          </label>
-          {state.passwordRecoveryAvailable && (
-            <a href="/?conta=recuperar">Esqueci minha senha</a>
-          )}
-        </div>
-      </Action>
-      {state.registrationOpen && (
-        <p className="identity-switch">
-          Não tem conta?{" "}
-          <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>
-            Criar conta
-          </a>
-        </p>
-      )}
     </>
+  );
+}
+
+function Options({ recovery }: { recovery: boolean }) {
+  return (
+    <div className="identity-options row-indent">
+      <label className="identity-check">
+        <input name="rememberMe" type="checkbox" />
+        Lembrar de mim
+      </label>
+      {recovery && <a href="/?conta=recuperar">Esqueci minha senha</a>}
+    </div>
   );
 }
 

@@ -13,30 +13,32 @@ export function Conflict({
   adopt: () => void;
 }) {
   return (
-    <aside className="notice warning editor-conflict" aria-labelledby="editor-conflict">
-      <Icon name="alert" size={16} />
-      <div>
-        <h3 id="editor-conflict">O registro mudou durante a edição.</h3>
-        <p>Confira a versão atual do acervo e concilie suas alterações.</p>
-        <details className="disclosure editor-remote">
-          <summary>
-            Ver versão atual
-            <Icon name="down" size={16} />
-          </summary>
-          <div className="disclosure-content">
-            <dl>
-              {fields.map((key) => (
-                <div key={key}>
-                  <dt>{labels[key]}</dt>
-                  <dd>{display(remote[key]) || "—"}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </details>
-        <button className="button small" type="button" onClick={adopt}>
-          Usar versão atual como base
-        </button>
+    <aside className="board editor-conflict" aria-labelledby="editor-conflict">
+      <div className="row-note warning">
+        <Icon name="alert" size={16} />
+        <div>
+          <h3 id="editor-conflict">O registro mudou durante a edição.</h3>
+          <p>Confira a versão atual do acervo e concilie suas alterações.</p>
+          <details className="disclosure editor-remote">
+            <summary>
+              Ver versão atual
+              <Icon name="down" size={16} />
+            </summary>
+            <div className="disclosure-content">
+              <dl>
+                {fields.map((key) => (
+                  <div key={key}>
+                    <dt>{labels[key]}</dt>
+                    <dd>{display(remote[key]) || "—"}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </details>
+          <button className="button small" type="button" onClick={adopt}>
+            Usar versão atual como base
+          </button>
+        </div>
       </div>
     </aside>
   );

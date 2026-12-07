@@ -40,18 +40,16 @@ export function Imports({ token }: { token: string }) {
   }
 
   return (
-    <section className="window editor-transfer-panel" aria-labelledby={`${id}-title`}>
-      <h2 className="window-title" id={`${id}-title`}>
-        <Icon name="externalFile" size={16} />
-        Importar pacote
-      </h2>
-      <div className="window-body">
-        <p>Selecione um pacote, um ZIP de volumes ou as partes numeradas.</p>
-        <form
-          className="editor-form editor-transfer-form"
-          method="post"
-          onSubmit={submit}
-        >
+    <section className="board" aria-labelledby={`${id}-title`}>
+      <header className="board-head">
+        <h2 id={`${id}-title`}>Importar pacote</h2>
+        <p>TAR.GZ, TGZ ou ZIP</p>
+      </header>
+      <form className="field-rows" method="post" onSubmit={submit}>
+        <p className="identity-lead">
+          Selecione um pacote, um ZIP de volumes ou as partes numeradas.
+        </p>
+        <div>
           <label
             className="editor-transfer-picker"
             data-filled={names ? "" : undefined}
@@ -72,6 +70,8 @@ export function Imports({ token }: { token: string }) {
               onChange={(event) => choose(event.target.files)}
             />
           </label>
+        </div>
+        <div className="row-actions">
           <button
             ref={control}
             className="button primary"
@@ -81,17 +81,17 @@ export function Imports({ token }: { token: string }) {
           >
             {began && completed < total ? "Continuar importação" : "Importar acervo"}
           </button>
-          {began && (
-            <Progress
-              value={completed}
-              total={total}
-              label="Volumes importados"
-              summary={`${completed} de ${total} volumes importados.`}
-            />
-          )}
-          <Toast {...action.notice} />
-        </form>
-      </div>
+        </div>
+        {began && (
+          <Progress
+            value={completed}
+            total={total}
+            label="Volumes importados"
+            summary={`${completed} de ${total} volumes importados.`}
+          />
+        )}
+        <Toast {...action.notice} />
+      </form>
     </section>
   );
 }

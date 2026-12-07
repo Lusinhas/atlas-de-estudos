@@ -25,14 +25,10 @@ export function Password() {
         </span>
       </PanelSummary>
       <div className="disclosure-content">
-        <Action
-          className="identity-form account-form"
-          label="Salvar nova senha"
-          perform={save}
-        >
+        <Action label="Salvar nova senha" perform={save}>
           <Secret name="currentPassword" label="Senha atual" />
           <Secret name="newPassword" label="Nova senha" creating />
-          <p className="notice">
+          <p className="row-note row-indent">
             <Icon name="info" size={16} />
             Após a alteração, entre novamente em cada aparelho.
           </p>

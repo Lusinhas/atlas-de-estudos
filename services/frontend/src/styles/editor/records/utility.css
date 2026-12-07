@@ -1,17 +1,11 @@
-.editor-utility {
-  margin-bottom: var(--space-6);
-  overflow: clip;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-}
-
 .editor-utility > summary {
-  display: flex;
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
   align-items: center;
-  gap: var(--space-3);
-  min-height: 3rem;
-  padding: 0 var(--space-4);
+  gap: var(--space-4);
+  min-height: 48px;
+  padding: var(--space-2) var(--space-5);
+  background: var(--raised);
   color: var(--text);
   font: var(--weight-strong) var(--size-ui) / 1.2 var(--font-text);
   list-style: none;
@@ -23,31 +17,43 @@
 }
 
 .editor-utility > summary:hover {
-  background: var(--raised);
+  background: var(--overlay);
+}
+
+.editor-utility > summary:active,
+.editor-utility > summary[data-pressed] {
+  background: var(--line-strong);
 }
 
 .editor-utility > summary:focus-visible {
   outline-offset: -3px;
 }
 
-.editor-utility > summary > svg:first-child {
+.editor-utility > summary > svg {
+  justify-self: center;
   color: var(--blue-300);
 }
 
 .editor-utility > summary > svg:last-child {
-  margin-left: auto;
   color: var(--text-faint);
+}
+
+.editor-utility[open] > summary {
+  box-shadow: inset 0 -1px 0 var(--line);
 }
 
 .editor-utility[open] > summary > svg:last-child {
   transform: rotate(180deg);
 }
 
-.editor-utility .editor-form {
-  padding: var(--space-5);
-  border-top: 1px solid var(--line);
-}
-
 .editor-saved {
   animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+@container board (width < 34rem) {
+  .editor-utility > summary {
+    grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+    gap: var(--space-3);
+    padding-inline: var(--space-4);
+  }
 }

@@ -14,43 +14,48 @@ export function Profile({ state }: { state: StudentSession }) {
   }
 
   return (
-    <section className="panel account-profile" aria-label="Perfil">
-      <div className="account-identity">
-        <span className="account-avatar" aria-hidden="true">
-          {initial}
-        </span>
-        <div>
-          <strong>
-            <Address value={name} />
-          </strong>
-          {state.username && state.email && (
-            <span>
-              <Address value={state.email} />
-            </span>
-          )}
-          {state.role && <span className="tag">{roles[state.role]}</span>}
+    <aside className="account-rail">
+      <section className="board account-profile" aria-label="Perfil">
+        <p className="board-title" aria-hidden="true">
+          Perfil
+        </p>
+        <div className="board-row account-identity">
+          <span className="account-avatar" aria-hidden="true">
+            {initial}
+          </span>
+          <div>
+            <strong>
+              <Address value={name} />
+            </strong>
+            {state.username && state.email && (
+              <span>
+                <Address value={state.email} />
+              </span>
+            )}
+            {state.role && <span className="tag">{roles[state.role]}</span>}
+          </div>
         </div>
-      </div>
-      <div className="account-actions">
-        {editorial && (
-          <ButtonLink href="/admin">
-            <Icon name="edit" size={16} />
-            Painel editorial
-          </ButtonLink>
-        )}
-        <Action
-          className="identity-form"
-          variant="secondary"
-          label={
-            <>
-              <Icon name="logout" size={16} />
-              Sair da conta
-            </>
-          }
-          perform={leave}
-        />
-      </div>
-    </section>
+        <div className="board-row account-actions">
+          {editorial && (
+            <ButtonLink href="/admin">
+              <Icon name="edit" size={16} />
+              Painel editorial
+            </ButtonLink>
+          )}
+          <Action
+            className="account-leave"
+            variant="secondary"
+            label={
+              <>
+                <Icon name="logout" size={16} />
+                Sair da conta
+              </>
+            }
+            perform={leave}
+          />
+        </div>
+      </section>
+    </aside>
   );
 }
 

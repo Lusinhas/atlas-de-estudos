@@ -19,8 +19,7 @@ export function Catalog({
     `${path}?${new URLSearchParams({ busca: term, pagina: String(page) })}`;
 
   return (
-    <>
-      {children}
+    <div className="editor-catalog">
       {!institution && (
         <Search
           action={path}
@@ -30,8 +29,11 @@ export function Catalog({
           submit="Pesquisar registros"
         />
       )}
-      <section className="editor-records" aria-labelledby="editor-records-heading">
-        <header className="section-head">
+      <section
+        className="board editor-records"
+        aria-labelledby="editor-records-heading"
+      >
+        <header className="board-head">
           <h2 id="editor-records-heading">
             {institution ? "Instituições cadastradas" : "Registros do acervo"}
           </h2>
@@ -39,6 +41,7 @@ export function Catalog({
             {total} {total === 1 ? "registro" : "registros"}
           </p>
         </header>
+        {children}
         {items.length ? (
           <Rows
             section={state.section}
@@ -55,7 +58,7 @@ export function Catalog({
           link={link}
         />
       </section>
-    </>
+    </div>
   );
 }
 

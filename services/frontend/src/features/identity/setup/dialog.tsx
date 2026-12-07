@@ -55,7 +55,6 @@ export function Enrollment({ selection, close, complete }: EnrollmentProps) {
       busy={busy}
     >
       <Action
-        className="identity-form"
         perform={confirm}
         onBusy={setBusy}
         cancel={cancel}

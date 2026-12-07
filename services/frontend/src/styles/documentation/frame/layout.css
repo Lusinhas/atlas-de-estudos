@@ -19,6 +19,16 @@ html.dark-mode {
   color: var(--text);
 }
 
+#swagger-ui .swagger-ui > div:last-child {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+#swagger-ui .swagger-ui > div:last-child > .information-container,
+#swagger-ui .swagger-ui > div:last-child > main {
+  grid-column: 1 / -1;
+}
+
 #swagger-ui .swagger-ui .wrapper {
   max-width: none;
   padding: 0;
@@ -51,7 +61,12 @@ html.dark-mode {
   color: var(--link);
 }
 
-#swagger-ui :is(a, button, input, select, textarea, summary):focus-visible {
+#swagger-ui a:focus-visible,
+#swagger-ui button:focus-visible,
+#swagger-ui input:focus-visible,
+#swagger-ui select:focus-visible,
+#swagger-ui textarea:focus-visible,
+#swagger-ui summary:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
@@ -63,4 +78,10 @@ html.dark-mode {
 #swagger-ui .loading-container .loading::after {
   color: var(--text-soft);
   font-family: var(--font-ui);
+}
+
+@media (max-width: 720px) {
+  #swagger-ui .swagger-ui > div:last-child {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

@@ -28,7 +28,7 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
   const contract = await response;
   expect(contract.ok()).toBe(true);
   await expect(
-    page.getByRole("link", { name: "Atlas de Estudos, início" }),
+    page.getByRole("banner").getByRole("link", { name: "Atlas de Estudos, início" }),
   ).toBeVisible();
   await expect(page.getByRole("link", { name: "OpenAPI em JSON" })).toHaveAttribute(
     "href",

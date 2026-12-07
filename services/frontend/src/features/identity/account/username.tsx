@@ -41,12 +41,7 @@ export function Username({ initial, onChange }: UsernameProps) {
         </span>
       </PanelSummary>
       <div className="disclosure-content">
-        <Action
-          className="identity-form account-form"
-          label="Salvar nome de usuário"
-          onBusy={setBusy}
-          perform={save}
-        >
+        <Action label="Salvar nome de usuário" onBusy={setBusy} perform={save}>
           <Field
             label="Nome de usuário"
             name="username"

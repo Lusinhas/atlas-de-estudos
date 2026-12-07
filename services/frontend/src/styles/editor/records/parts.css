@@ -6,25 +6,11 @@
   max-width: 15rem;
 }
 
-.editor-row-action {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
-  white-space: nowrap;
-  transition: color var(--duration-quick) var(--ease-out);
-}
-
-.editor-row-action > svg {
+.editor-row .editor-cue > svg {
   transition: translate var(--duration-quick) var(--ease-out);
 }
 
-a.editor-row:hover .editor-row-action {
-  color: var(--link);
-}
-
-a.editor-row:hover .editor-row-action > svg {
+.editor-row:hover .editor-cue > svg {
   translate: 3px 0;
 }
 
@@ -36,7 +22,7 @@ a.editor-row:hover .editor-row-action > svg {
   height: 3.5rem;
   padding: var(--space-1);
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-m);
+  border-radius: var(--radius-s);
   background: var(--paper);
 }
 
@@ -45,11 +31,11 @@ a.editor-row:hover .editor-row-action > svg {
   object-fit: contain;
 }
 
-@media (max-width: 720px) {
+@container board (width < 40rem) {
   .editor-row {
     flex-wrap: wrap;
-    gap: var(--space-3);
-    padding: var(--space-4);
+    gap: var(--space-2) var(--space-3);
+    padding-inline: var(--space-4);
   }
 
   .editor-row-copy {
@@ -61,13 +47,13 @@ a.editor-row:hover .editor-row-action > svg {
     max-width: none;
   }
 
-  .editor-row-action {
+  .editor-row .editor-cue {
     margin-left: auto;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  a.editor-row:hover .editor-row-action > svg {
+  .editor-row:hover .editor-cue > svg {
     translate: none;
   }
 }

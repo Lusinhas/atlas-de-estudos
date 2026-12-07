@@ -1,6 +1,7 @@
 import { StyleSheets } from "~/application/server/preload";
 import { Crumb } from "~/ui/common";
 import { Icon, PageHeader } from "~/ui/elements";
+import { Footer } from "~/ui/footer";
 import { Header } from "~/ui/header";
 
 const summary = "Consulte as operações públicas de leitura e prática do acervo.";
@@ -26,29 +27,36 @@ export function Layout({ restricted }: { restricted: boolean }) {
         </a>
         <div id="atlas">
           <Header url={address} editorial={!restricted} signedIn={restricted} />
-          <main id="conteudo" className="wrap page api-docs" tabIndex={-1}>
-            <Crumb label="Documentação da API" />
-            <PageHeader
-              eyebrow="Integração"
-              title="Documentação da API"
-              description={summary}
-            >
-              <div className="actions">
-                <a className="button" href="/api/openapi.json">
-                  <Icon name="externalFile" size={16} />
-                  OpenAPI em JSON
-                </a>
-              </div>
-            </PageHeader>
-            <div id="swagger-ui" />
-            <noscript>
-              <p className="panel">
-                Consulte a especificação pelo link OpenAPI em JSON.
-              </p>
-            </noscript>
+          <main id="conteudo" tabIndex={-1}>
+            <Reference />
           </main>
+          <Footer path={address.pathname} />
         </div>
       </body>
     </html>
+  );
+}
+
+function Reference() {
+  return (
+    <div className="wrap page api-docs">
+      <Crumb label="Documentação da API" />
+      <PageHeader
+        eyebrow="Integração"
+        title="Documentação da API"
+        description={summary}
+      >
+        <div className="actions">
+          <a className="button" href="/api/openapi.json">
+            <Icon name="externalFile" size={16} />
+            OpenAPI em JSON
+          </a>
+        </div>
+      </PageHeader>
+      <div id="swagger-ui" />
+      <noscript>
+        <p className="panel">Consulte a especificação pelo link OpenAPI em JSON.</p>
+      </noscript>
+    </div>
   );
 }

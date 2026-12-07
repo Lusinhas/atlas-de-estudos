@@ -4,6 +4,22 @@ import { Secret } from "~/features/identity/controls";
 import { Icon, Toast } from "~/ui/elements";
 
 export function Account({ token, inline }: { token: string; inline?: boolean }) {
+  if (inline) {
+    return <PasswordForm token={token} />;
+  }
+
+  return (
+    <section className="board" aria-labelledby="password-heading">
+      <header className="board-head">
+        <h2 id="password-heading">Alterar senha</h2>
+        <p>Senha atual e nova senha</p>
+      </header>
+      <PasswordForm token={token} />
+    </section>
+  );
+}
+
+function PasswordForm({ token }: { token: string }) {
   const action = useAction();
 
   function submit(event: FormEvent<HTMLFormElement>) {
@@ -22,23 +38,22 @@ export function Account({ token, inline }: { token: string; inline?: boolean }) 
     <form
       method="post"
       aria-label="Alterar senha"
-      className={
-        inline ? "editor-form editor-password" : "editor-form panel editor-password"
-      }
+      className="field-rows"
       aria-busy={action.pending}
       onSubmit={submit}
     >
-      {!inline && <h2>Alterar senha</h2>}
       <Secret name="currentPassword" label="Senha atual" />
       <Secret name="newPassword" label="Nova senha" creating />
-      <p className="notice">
+      <p className="row-note row-indent">
         <Icon name="info" size={16} />
         Ao concluir a troca, as outras sessões desta conta são encerradas.
       </p>
-      <button className="button primary" type="submit" disabled={action.pending}>
-        <Icon name="key" size={16} />
-        Alterar senha
-      </button>
+      <div className="row-actions">
+        <button className="button primary" type="submit" disabled={action.pending}>
+          <Icon name="key" size={16} />
+          Alterar senha
+        </button>
+      </div>
       <Toast {...action.notice} />
     </form>
   );

@@ -1,0 +1,68 @@
+.board {
+  container: board / inline-size;
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+}
+
+.board > * + *,
+.field-rows > * + * {
+  border-top: 1px solid var(--line);
+}
+
+.board > .board-head + *,
+.board > .board-title + * {
+  border-top-color: var(--line-strong);
+}
+
+.board-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-6);
+  min-height: 56px;
+  padding: var(--space-3) var(--space-5);
+  background: var(--sunken);
+}
+
+.board-head > h2,
+.board-head > h3 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.board-head > p {
+  color: var(--text-faint);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.board-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 36px;
+  padding: var(--space-2) var(--space-4);
+  background: var(--overlay);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+}
+
+.board-row {
+  padding: var(--space-4) var(--space-5);
+}
+
+.board-stack {
+  display: grid;
+  align-content: start;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+@container board (width < 34rem) {
+  .board-head,
+  .board-row {
+    padding-inline: var(--space-4);
+  }
+}

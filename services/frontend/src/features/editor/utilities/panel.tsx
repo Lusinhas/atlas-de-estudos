@@ -43,11 +43,9 @@ export function Utilities({ state }: { state: EditorState }) {
         <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
-        <form method="post" className="editor-form" onSubmit={submit}>
-          <div className="editor-utility-fields">
-            {upload ? <Asset /> : <Institution />}
-          </div>
-          <div className="actions">
+        <form method="post" className="field-rows" onSubmit={submit}>
+          {upload ? <Asset /> : <Institution />}
+          <div className="row-actions">
             <button className="button primary" disabled={action.pending} type="submit">
               {institution ? "Salvar instituição" : title}
             </button>

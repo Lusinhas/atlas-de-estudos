@@ -19,28 +19,28 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
 
     return (
       <section key={category} className="search-group" data-area={areas[category]}>
-        <header className="section-head">
+        <header className="search-head">
           <h2>{category}</h2>
           <p>
             {items.length} {unit}
           </p>
-          {more && (
-            <a
-              className="button small"
-              href={`/questoes?busca=${encodeURIComponent(term)}`}
-            >
-              Ver todas as questões
-              <Icon name="arrow" size={16} />
-            </a>
-          )}
         </header>
-        <ul className="list search-results">
+        <ul className="search-results">
           {items.map((item) => (
             <li key={item.href}>
               <Entry item={item} />
             </li>
           ))}
         </ul>
+        {more && (
+          <a
+            className="search-more"
+            href={`/questoes?busca=${encodeURIComponent(term)}`}
+          >
+            Ver todas as questões
+            <Icon name="arrow" size={16} />
+          </a>
+        )}
       </section>
     );
   });
@@ -50,31 +50,30 @@ function Entry({ item }: { item: Result }) {
   const question = item.category === "Questões";
 
   return (
-    <a
-      className="list-row search-result"
-      data-question={question || undefined}
-      href={item.href}
-    >
-      <span className={`cue ${item.icon}`}>
+    <a className="search-result" data-question={question || undefined} href={item.href}>
+      <span className="search-mark">
         <Icon name={item.icon} size={16} />
       </span>
       <span className="search-copy">
         <small>{item.caption ?? item.meta}</small>
         <h3>{question ? <Prose compact="result" text={item.title} /> : item.title}</h3>
       </span>
-      <Icon name="arrow" size={16} />
+      <span className="search-go" aria-hidden="true">
+        Abrir
+        <Icon name="arrow" size={16} />
+      </span>
     </a>
   );
 }
 
 export function Starters() {
   return (
-    <section className="search-group search-starters" aria-labelledby="search-starters">
-      <header className="section-head">
+    <section className="search-group" aria-labelledby="search-starters">
+      <header className="search-head">
         <h2 id="search-starters">Comece por uma seção</h2>
         <p>Atalhos do acervo</p>
       </header>
-      <ul className="list search-results">
+      <ul className="search-results">
         {starters.map((item) => (
           <li key={item.href} data-area={areas[item.category]}>
             <Entry item={{ ...item, caption: item.category }} />

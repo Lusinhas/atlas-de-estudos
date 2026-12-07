@@ -13,8 +13,6 @@ export function loadSearch(url: URL, api: Api) {
 export function SearchPage({ url, data }: PageProps) {
   const term = new URL(url).searchParams.get("busca") ?? "";
   const results = data as Result[];
-  const count = results.length;
-  const unit = count === 1 ? "resultado" : "resultados";
 
   return (
     <div className="wrap page search-page">
@@ -26,42 +24,44 @@ export function SearchPage({ url, data }: PageProps) {
         image="/art/sections/search.png"
       />
       <div className="search-body">
-        <search className="search-tools" aria-label="Pesquisar no acervo">
-          <form action="/busca">
-            <label className="label" htmlFor="search-term">
-              Tema ou palavra
-            </label>
-            <div className="search-command">
-              <Icon name="search" size={16} />
-              <input
-                id="search-term"
-                name="busca"
-                type="search"
-                defaultValue={term}
-                maxLength={160}
-                required
-                minLength={2}
-                placeholder="Frações, revolução industrial, crase…"
-              />
-            </div>
-            <button type="submit" className="button primary">
-              Buscar no Atlas
-            </button>
-          </form>
-        </search>
-        {term && (
-          <p
-            className="search-status"
-            role="status"
-            data-found={count > 0 || undefined}
-          >
-            {count
-              ? `Mostrando ${count} ${unit} para “${term}”.`
-              : `Nenhum resultado para “${term}”. Experimente outro termo.`}
-          </p>
-        )}
-        {count ? <Groups results={results} term={term} /> : <Starters />}
+        <Tools term={term} count={results.length} />
+        {results.length ? <Groups results={results} term={term} /> : <Starters />}
       </div>
     </div>
+  );
+}
+
+function Tools({ term, count }: { term: string; count: number }) {
+  const unit = count === 1 ? "resultado" : "resultados";
+
+  return (
+    <search className="search-tools" aria-label="Pesquisar no acervo">
+      <form action="/busca" className="search-bar">
+        <label htmlFor="search-term">Tema ou palavra</label>
+        <span className="search-command">
+          <Icon name="search" size={16} />
+          <input
+            id="search-term"
+            name="busca"
+            type="search"
+            defaultValue={term}
+            maxLength={160}
+            required
+            minLength={2}
+            placeholder="Frações, revolução industrial, crase…"
+          />
+        </span>
+        <button type="submit" className="button primary">
+          Buscar no Atlas
+        </button>
+      </form>
+      {term && (
+        <p className="search-status" role="status" data-found={count > 0 || undefined}>
+          {count
+            ? `Mostrando ${count} ${unit} para “${term}”.`
+            : `Nenhum resultado para “${term}”. Experimente outro termo.`}
+        </p>
+      )}
+    </search>
   );
 }

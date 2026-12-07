@@ -1,20 +1,8 @@
-.identity-form {
-  display: grid;
-  gap: var(--space-4);
-  min-width: 0;
-}
-
-.identity-form :where(input:not([type="checkbox"], [type="radio"])) {
-  width: 100%;
-}
-
-.identity-content :is(.identity-form, .identity-step, .recovery-problem) > .primary {
-  width: 100%;
-}
-
-.identity-lead {
-  color: var(--text-soft);
-  line-height: var(--leading-ui);
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
 }
 
 .action-label {
@@ -55,14 +43,8 @@
   color: var(--danger);
 }
 
-.action-error {
-  align-items: flex-start;
-  line-height: var(--leading-ui);
-  animation: atlas-rise var(--duration-base) var(--ease-out);
-}
-
-.action-error > svg {
-  flex: none;
-  margin-top: 0.1em;
-  color: var(--danger);
+@container board (width < 34rem) {
+  .row-actions > .button {
+    flex: 1 1 auto;
+  }
 }

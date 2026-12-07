@@ -4,35 +4,36 @@
 }
 
 .search-tools {
-  --control-height: 3rem;
+  display: grid;
+  gap: var(--space-3);
 }
 
-.search-tools > form {
+.search-bar {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "label label" "field submit";
-  align-items: end;
-  gap: 0 var(--space-3);
-  padding: var(--space-5);
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-5);
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-l);
+  border-radius: var(--radius-s);
   background: var(--surface);
 }
 
-.search-tools .label {
-  grid-area: label;
+.search-bar > label {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  white-space: nowrap;
 }
 
 .search-command {
   position: relative;
-  grid-area: field;
   min-width: 0;
 }
 
 .search-command > svg {
   position: absolute;
   top: 50%;
-  left: var(--space-4);
+  left: var(--space-3);
   color: var(--blue-300);
   translate: 0 -50%;
   pointer-events: none;
@@ -40,13 +41,11 @@
 
 .search-command > input {
   width: 100%;
-  padding-left: var(--space-12);
-  font-size: var(--size-lead);
+  padding-left: var(--space-10);
   caret-color: var(--focus);
 }
 
-.search-tools .button {
-  grid-area: submit;
+.search-bar > .button {
   padding-inline: var(--space-5);
 }
 
@@ -72,15 +71,19 @@
   color: var(--success);
 }
 
-@media (max-width: 560px) {
-  .search-tools > form {
+@media (max-width: 720px) {
+  .search-bar {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "label" "field" "submit";
-    padding: var(--space-4);
+    padding: var(--space-3);
   }
 
-  .search-tools .button {
+  .search-bar > .button {
     width: 100%;
-    margin-top: var(--space-3);
+  }
+}
+
+@media (forced-colors: active) {
+  .search-status::before {
+    background: CanvasText;
   }
 }

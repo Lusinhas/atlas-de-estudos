@@ -1,49 +1,9 @@
-.editor-form {
-  display: grid;
-  gap: var(--space-4);
-  min-width: 0;
-}
-
-.editor-form .field {
-  display: grid;
-  align-content: start;
-  min-width: 0;
-}
-
-.editor-form :where(input:not([type="checkbox"], [type="radio"]), select, textarea) {
-  width: 100%;
-}
-
-:is(.editor, .editor-login)
-  .editor-form
-  :is(
-    label:has(> input:not([type="checkbox"], [type="radio"], [type="file"])),
-    .secret-field > label
-  ) {
-  display: grid;
-  gap: var(--space-2);
-  color: var(--text-soft);
-  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-}
-
-:is(.editor, .editor-login) .editor-form label:has(> input) > input {
-  font: 400 var(--size-ui) / 1.4 var(--font-text);
-  letter-spacing: normal;
-  text-transform: none;
-}
-
-.editor-form .editor-code {
+.field-rows .editor-code {
   font-family: var(--font-code);
   font-size: var(--size-small);
 }
 
-.editor .editor-form > .button {
-  justify-self: start;
-}
-
-.editor-form input[type="file"] {
+.field-rows input[type="file"] {
   min-height: var(--control-height);
   padding: var(--space-1);
   border: 1px dashed var(--control-line);
@@ -53,7 +13,7 @@
   font-size: var(--size-small);
 }
 
-.editor-form input[type="file"]::file-selector-button {
+.field-rows input[type="file"]::file-selector-button {
   min-height: calc(var(--control-height) - 0.625rem);
   margin-right: var(--space-3);
   padding: 0 var(--space-3);
@@ -66,7 +26,7 @@
   transition: background-color var(--duration-quick) var(--ease-out);
 }
 
-.editor-form input[type="file"]::file-selector-button:hover {
+.field-rows input[type="file"]::file-selector-button:hover {
   background: var(--overlay);
 }
 

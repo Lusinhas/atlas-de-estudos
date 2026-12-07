@@ -48,7 +48,7 @@ export function Dialog({
         }
       }}
     >
-      <header className="account-dialog-heading">
+      <header className="board-head account-dialog-heading">
         <span className="identity-glyph">
           <Icon name={icon} size={16} />
         </span>

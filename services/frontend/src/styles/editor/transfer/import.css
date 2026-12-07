@@ -1,34 +1,9 @@
-.editor-transfer {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: var(--space-5);
-}
-
-.editor-transfer-panel .window-body {
-  display: grid;
-  justify-items: start;
-  gap: var(--space-4);
-}
-
-.editor-transfer-panel .window-body > p {
-  color: var(--text-soft);
-  font-size: var(--size-small);
-  line-height: 1.55;
-}
-
-.editor-transfer-form {
-  justify-items: start;
-  width: 100%;
-}
-
 .editor-transfer-picker {
   position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-1) var(--space-3);
-  width: 100%;
   padding: var(--space-4);
   border: 1px dashed var(--control-line);
   border-radius: var(--radius-m);
@@ -41,6 +16,8 @@
 .editor-transfer-picker > .label {
   flex-basis: 100%;
   margin-bottom: var(--space-1);
+  letter-spacing: normal;
+  text-transform: none;
 }
 
 .editor-transfer-picker strong {
@@ -68,7 +45,7 @@
 
 .editor-transfer-picker:hover {
   border-color: var(--blue-300);
-  background: var(--surface);
+  background: var(--raised);
 }
 
 .editor-transfer-picker:focus-within {
@@ -91,10 +68,4 @@
 
 .editor-transfer-picker:has(input:disabled) input {
   cursor: not-allowed;
-}
-
-@container editor-main (width < 44rem) {
-  .editor-transfer {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }

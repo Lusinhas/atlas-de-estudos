@@ -14,7 +14,6 @@
 .editor-transfer-results {
   display: grid;
   grid-template-rows: 0fr;
-  width: 100%;
   opacity: 0;
   transition:
     grid-template-rows var(--duration-slow) var(--ease-out),
@@ -31,34 +30,64 @@
   overflow: clip;
 }
 
+.board > .editor-transfer-results {
+  border-top: 0;
+}
+
 .editor-transfer-volumes {
-  overflow: clip;
-  margin: var(--space-1) 0 0;
+  margin: 0;
   padding: 0;
+  border-top: 1px solid var(--line);
   list-style: none;
 }
 
-.editor-transfer-volumes a {
-  gap: var(--space-3);
-  color: var(--text);
-  font: var(--size-label) / 1.4 var(--font-code);
-  overflow-wrap: anywhere;
+.editor-transfer-volumes > li + li {
+  border-top: 1px solid var(--line);
 }
 
-.editor-transfer-volumes a > svg {
+.editor-volume {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 48px;
+  padding: var(--space-2) var(--space-5);
+  color: var(--text);
+  font: var(--size-label) / 1.4 var(--font-code);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out);
+}
+
+.editor-volume > svg {
   color: var(--blue-300);
 }
 
-.editor-transfer-volumes small {
+.editor-volume small {
   margin-left: auto;
   color: var(--text-faint);
+  font-family: var(--font-ui);
   white-space: nowrap;
+}
+
+.editor-volume:hover {
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.editor-volume:hover > svg,
+.editor-volume:hover small {
+  color: var(--select-ink-soft);
+}
+
+.editor-volume:focus-visible {
+  outline-offset: -3px;
 }
 
 .editor-progress {
   display: grid;
   gap: var(--space-2);
-  width: 100%;
   color: var(--text-soft);
   font: var(--size-label) / 1.4 var(--font-ui);
 }

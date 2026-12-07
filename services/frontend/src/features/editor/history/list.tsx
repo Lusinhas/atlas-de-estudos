@@ -13,7 +13,7 @@ export function Audit({ state }: { state: EditorState }) {
     `${path}?${new URLSearchParams({ busca: term, pagina: String(page) })}`;
 
   return (
-    <>
+    <div className="editor-catalog">
       <Search
         action={path}
         term={term}
@@ -21,32 +21,15 @@ export function Audit({ state }: { state: EditorState }) {
         placeholder="Ação, recurso ou identificador"
         submit="Pesquisar registros"
       />
-      <section className="editor-records" aria-labelledby="audit-heading">
-        <header className="section-head">
+      <section className="board" aria-labelledby="audit-heading">
+        <header className="board-head">
           <h2 id="audit-heading">Histórico de alterações</h2>
           <p className="editor-count" role="status">
             {total} {total === 1 ? "registro" : "registros"}
           </p>
         </header>
         {items.length ? (
-          <div className="editor-audit">
-            <table className="table" aria-label="Alterações registradas">
-              <thead>
-                <tr>
-                  <th scope="col">Ação</th>
-                  <th scope="col">Recurso</th>
-                  <th scope="col" className="numeric">
-                    Data e hora
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {items.map((item) => (
-                  <Change key={String(item.id)} item={item} />
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <Changes items={items} />
         ) : (
           <div className="empty editor-empty">
             <p>
@@ -61,7 +44,30 @@ export function Audit({ state }: { state: EditorState }) {
           link={link}
         />
       </section>
-    </>
+    </div>
+  );
+}
+
+function Changes({ items }: { items: Row[] }) {
+  return (
+    <div className="editor-audit">
+      <table aria-label="Alterações registradas">
+        <thead>
+          <tr>
+            <th scope="col">Ação</th>
+            <th scope="col">Recurso</th>
+            <th scope="col" className="numeric">
+              Data e hora
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {items.map((item) => (
+            <Change key={String(item.id)} item={item} />
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
 }
 

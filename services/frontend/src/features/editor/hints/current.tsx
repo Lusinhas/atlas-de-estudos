@@ -3,7 +3,7 @@ import { Icon } from "~/ui/elements";
 
 export function Current({ remote, adopt }: { remote: Row; adopt: () => void }) {
   return (
-    <aside className="notice warning hint-current" aria-labelledby="hint-current">
+    <aside className="row-note warning hint-current" aria-labelledby="hint-current">
       <Icon name="alert" size={16} />
       <div>
         <h3 id="hint-current">Pistas da versão atual</h3>

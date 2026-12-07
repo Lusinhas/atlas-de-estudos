@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { Action } from "~/features/identity/controls";
 import { type Factor, submit } from "~/features/identity/session";
 import { Code } from "~/features/identity/totp";
+import { Icon } from "~/ui/elements";
 
 import { MethodOptions, methodLabels } from "./methods";
 
@@ -35,13 +36,13 @@ export function MfaChallenge({ methods, onComplete }: ChallengeProps) {
   }
 
   return (
-    <section
-      className="verification-panel identity-step"
-      aria-labelledby={`${id}-title`}
-    >
-      <h2 id={`${id}-title`} ref={heading} tabIndex={-1}>
-        Verificação em duas etapas
-      </h2>
+    <section className="board identity-step" aria-labelledby={`${id}-title`}>
+      <header className="board-head">
+        <h2 id={`${id}-title`} ref={heading} tabIndex={-1}>
+          Verificação em duas etapas
+        </h2>
+        <p>Segunda etapa do acesso</p>
+      </header>
       <MethodOptions
         methods={methods}
         selected={method}
@@ -51,17 +52,13 @@ export function MfaChallenge({ methods, onComplete }: ChallengeProps) {
       />
       {method ? (
         <div className="identity-step" key={method}>
-          <Action
-            className="identity-form"
-            label={methodLabels[method].action}
-            perform={verify}
-            onBusy={setBusy}
-          >
+          <Action label={methodLabels[method].action} perform={verify} onBusy={setBusy}>
             {method === "totp" && <Code />}
           </Action>
         </div>
       ) : (
-        <p className="notice danger" role="alert">
+        <p className="row-note danger" role="alert">
+          <Icon name="alert" size={16} />
           Reinicie o login para consultar os métodos da conta.
         </p>
       )}

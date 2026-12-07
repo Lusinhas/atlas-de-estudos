@@ -50,22 +50,20 @@ export function Policies({ settings, token }: { settings: Settings; token: strin
   }
 
   return (
-    <section className="window access-policies" aria-labelledby="access-policies">
-      <h2 className="window-title" id="access-policies">
+    <section className="board" aria-labelledby="access-policies">
+      <h2 className="board-title" id="access-policies">
         <Icon name="lock" size={16} />
         Acesso à plataforma
       </h2>
-      <div className="window-body">
-        <Action
-          label="Salvar configurações"
-          submitDisabled={editable.length === 0}
-          perform={save}
-        >
-          {fields.map((key) => (
-            <Policy key={key} name={key} settings={settings} />
-          ))}
-        </Action>
-      </div>
+      <Action
+        label="Salvar configurações"
+        submitDisabled={editable.length === 0}
+        perform={save}
+      >
+        {fields.map((key) => (
+          <Policy key={key} name={key} settings={settings} />
+        ))}
+      </Action>
     </section>
   );
 }

@@ -30,16 +30,16 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   );
   const geometry = await heading.evaluate((title) => {
     const banner = title.closest("header");
-    const form = banner?.nextElementSibling;
+    const panel = banner?.nextElementSibling;
     const crumb = banner?.previousElementSibling;
-    if (!banner || form?.tagName !== "FORM" || crumb?.tagName !== "NAV") {
+    if (!banner || !panel?.querySelector("form") || crumb?.tagName !== "NAV") {
       throw new Error("A tela deve reunir o caminho, a faixa e o formulário.");
     }
 
     const titleBox = title.getBoundingClientRect();
     const crumbBox = crumb.getBoundingClientRect();
     const bannerBox = banner.getBoundingClientRect();
-    const formBox = form.getBoundingClientRect();
+    const formBox = panel.getBoundingClientRect();
     return {
       lines: titleBox.height / Number.parseFloat(getComputedStyle(title).lineHeight),
       navigationGap: bannerBox.top - crumbBox.bottom,
@@ -56,7 +56,7 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   expect(geometry.formGap).toBeGreaterThanOrEqual(24);
   expect(geometry.formGap).toBeLessThan(34);
   expect(geometry.alignment).toBeLessThan(1);
-  const measure = Math.min(geometry.bannerWidth, 448);
+  const measure = Math.min(geometry.bannerWidth, 768);
   expect(Math.abs(geometry.formWidth - measure)).toBeLessThan(1);
   const user = page.getByLabel("Usuário", { exact: true });
   const password = page.getByLabel("Senha", { exact: true });
