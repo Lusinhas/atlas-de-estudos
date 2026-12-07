@@ -1,0 +1,28 @@
+.editor-login > .editor-form {
+  max-width: 28rem;
+  padding: var(--space-6);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-float);
+  animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
+}
+
+.editor-login > .editor-form > .button.primary {
+  width: 100%;
+  margin-top: var(--space-2);
+}
+
+.editor-login-hint {
+  max-width: 28rem;
+  margin-top: var(--space-5);
+  color: var(--text-faint);
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .editor-login > .editor-form {
+    padding: var(--space-5) var(--space-4);
+  }
+}

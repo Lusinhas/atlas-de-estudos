@@ -1,0 +1,90 @@
+.editor {
+  --disclosure-duration: var(--duration-slow);
+  --disclosure-easing: var(--ease-out);
+}
+
+.editor-console {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-8);
+}
+
+.editor-side {
+  position: sticky;
+  top: var(--space-4);
+  display: grid;
+  max-height: calc(100dvh - 2 * var(--space-4));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  scrollbar-width: thin;
+}
+
+.editor-main {
+  container: editor-main / inline-size;
+  min-width: 0;
+}
+
+.editor :is(.window-title, .section-head) > svg {
+  color: var(--blue-300);
+}
+
+.editor .window-title > .tag {
+  margin-left: auto;
+}
+
+.editor .section-head > h2 {
+  font-size: var(--display-s);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:active-view-transition .editor-side {
+    view-transition-name: editor-side;
+  }
+
+  ::view-transition-group(editor-side),
+  ::view-transition-new(editor-side) {
+    animation: none;
+  }
+
+  ::view-transition-old(editor-side) {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .editor-console {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+
+  .editor-side {
+    display: contents;
+  }
+
+  :root:active-view-transition .editor-side {
+    view-transition-name: none;
+  }
+
+  :root:active-view-transition .editor-nav {
+    view-transition-name: editor-side;
+  }
+
+  .editor-main {
+    order: 1;
+  }
+
+  .editor-side > .editor-account {
+    order: 2;
+  }
+}
+
+@media (max-width: 720px) {
+  :is(.editor, .editor-login) {
+    --control-height: 2.75rem;
+    --control-compact: 2.75rem;
+  }
+}

@@ -1,74 +1,13 @@
-import type { Row } from "~/features/editor/session";
+import type { Row } from "~/features/editor/session/state";
 
+import { alternatives, blocks, display } from "./blocks";
 import { type FieldName, inputType } from "./schema";
-
-export function display(value: unknown): string {
-  if (!Array.isArray(value)) {
-    return String(value ?? "");
-  }
-
-  return value.every((v) => v && typeof v.text === "string" && v.type === "paragraph")
-    ? value.map((v) => v.text).join("\n\n")
-    : JSON.stringify(value, null, 2);
-}
-
-export function blocks(value: string) {
-  if (value.trim().startsWith("[")) {
-    const result = JSON.parse(value);
-
-    if (!Array.isArray(result)) {
-      throw new Error("Confira a estrutura do conteúdo.");
-    }
-
-    return result;
-  }
-
-  return value.trim()
-    ? value.split(/\n\s*\n/).map((text) => ({ type: "paragraph", text }))
-    : [];
-}
-
-export function alternatives(value: unknown) {
-  const rows: Row[] = Array.isArray(value) ? value : [];
-  const options = new Map<string, Row | undefined>();
-
-  for (const row of rows) {
-    const letter = String(row.letter);
-    if (!options.has(letter)) {
-      options.set(letter, row);
-    }
-  }
-
-  for (const letter of ["A", "B", "C", "D", "E"]) {
-    if (!options.has(letter)) {
-      options.set(letter, undefined);
-    }
-  }
-
-  return options;
-}
 
 export function values(form: FormData, fields: readonly FieldName[], original?: Row) {
   const output: Row = {};
 
   for (const key of fields) {
-    const raw = String(form.get(key) ?? "");
-
-    if (key === "publication") {
-      if (raw === "publish" && !original?.publishedAt) {
-        output.publishedAt = new Date().toISOString();
-      } else if (raw === "draft" && original?.publishedAt) {
-        output.publishedAt = null;
-      }
-    } else if (key === "choices") {
-      const next = choices(form, original?.choices);
-
-      if (next) {
-        output.choices = next;
-      }
-    } else if (raw !== display(original?.[key])) {
-      output[key] = fieldValue(key, raw);
-    }
+    Object.assign(output, change(form, key, original));
   }
 
   const verified = form.get("review");
@@ -80,8 +19,33 @@ export function values(form: FormData, fields: readonly FieldName[], original?: 
   return output;
 }
 
+function change(form: FormData, key: FieldName, original?: Row): Row {
+  const raw = String(form.get(key) ?? "");
+
+  if (key === "publication") {
+    return publication(raw, original?.publishedAt);
+  }
+
+  if (key === "choices") {
+    const next = choices(form, original?.choices);
+
+    return next ? { choices: next } : {};
+  }
+
+  return raw === display(original?.[key]) ? {} : { [key]: fieldValue(key, raw) };
+}
+
+function publication(raw: string, publishedAt: unknown): Row {
+  if (raw === "publish" && !publishedAt) {
+    return { publishedAt: new Date().toISOString() };
+  }
+
+  return raw === "draft" && publishedAt ? { publishedAt: null } : {};
+}
+
 function fieldValue(name: FieldName, raw: string) {
   const type = inputType(name);
+
   if (type === "textarea") {
     return blocks(raw);
   }

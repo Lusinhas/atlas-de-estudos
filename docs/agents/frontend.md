@@ -116,60 +116,87 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/editor/index.ts) — Expõe a tela `Editor` e seu carregador de sessão e conteúdo `loadEditor`.
 
+**[features/editor/account/](../../services/frontend/src/features/editor/account/)**
+
+- [index.ts](../../services/frontend/src/features/editor/account/index.ts) — Expõe o acesso da equipe, o menu da conta editorial e a troca de senha.
+- [login.tsx](../../services/frontend/src/features/editor/account/login.tsx) — Apresenta o caminho, a abertura ilustrada e o painel de entrada da equipe, com o atalho para a conta de estudante.
+- [menu.tsx](../../services/frontend/src/features/editor/account/menu.tsx) — Mostra a conta editorial na coluna da área ou no painel inicial, com troca de senha e saída da administração.
+- [password.tsx](../../services/frontend/src/features/editor/account/password.tsx) — Troca a senha editorial e avisa que as outras sessões da conta serão encerradas.
+
+**[features/editor/controls/](../../services/frontend/src/features/editor/controls/)**
+
+- [index.ts](../../services/frontend/src/features/editor/controls/index.ts) — Reúne os controles de formulário compartilhados pelas telas editoriais.
+- [field.tsx](../../services/frontend/src/features/editor/controls/field.tsx) — Associa rótulo, controle e dica em um campo `.field` com identificadores estáveis.
+- [select.tsx](../../services/frontend/src/features/editor/controls/select.tsx) — Monta as listas de formato, gabarito, publicação e cargo, preservando valores importados fora das opções.
+- [choices.tsx](../../services/frontend/src/features/editor/controls/choices.tsx) — Edita as alternativas com uma tecla por letra e o nome acessível completo de cada campo.
+- [progress.tsx](../../services/frontend/src/features/editor/controls/progress.tsx) — Anuncia o andamento de um lote com texto e barra de progresso compartilhada.
+
 **[features/editor/fields/](../../services/frontend/src/features/editor/fields/)**
 
-- [index.ts](../../services/frontend/src/features/editor/fields/index.ts) — Reúne componentes de campo, esquemas editoriais e conversores de valores do formulário.
-- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de edição apropriado ao campo e preenche seu valor inicial.
-- [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara campos, rótulos e atributos estruturados dos tipos de material editáveis.
-- [display.ts](../../services/frontend/src/features/editor/fields/display.ts) — Prepara títulos, metadados e trechos dos registros exibidos nas listas editoriais.
-- [values.ts](../../services/frontend/src/features/editor/fields/values.ts) — Converte valores de formulário em blocos, alternativas e campos para a gravação do material.
+- [index.ts](../../services/frontend/src/features/editor/fields/index.ts) — Reúne o campo editorial, o esquema dos tipos de material e os conversores de valores do formulário.
+- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de cada campo, preenche o valor inicial e oferece sugestões aos vínculos.
+- [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara rótulos, campos por recurso, tipos de entrada e a largura de cada campo na grade.
+- [blocks.ts](../../services/frontend/src/features/editor/fields/blocks.ts) — Converte blocos de parágrafo em texto e reúne as alternativas de A a E.
+- [values.ts](../../services/frontend/src/features/editor/fields/values.ts) — Compara o formulário com a versão-base e envia apenas os campos, alternativas e publicações alterados.
+
+**[features/editor/hints/](../../services/frontend/src/features/editor/hints/)**
+
+- [index.ts](../../services/frontend/src/features/editor/hints/index.ts) — Expõe a edição das pistas de uma questão.
+- [page.tsx](../../services/frontend/src/features/editor/hints/page.tsx) — Mostra o enunciado ao lado das pistas, grava a revisão e busca a versão atual em caso de conflito.
+- [steps.tsx](../../services/frontend/src/features/editor/hints/steps.tsx) — Reúne os campos para orientar o estudante na primeira pista e sugerir o próximo passo na segunda.
+- [current.tsx](../../services/frontend/src/features/editor/hints/current.tsx) — Apresenta as pistas da versão atual e permite adotá-la como base.
 
 **[features/editor/history/](../../services/frontend/src/features/editor/history/)**
 
 - [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a consulta administrativa de alterações.
-- [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta o histórico paginado e a pesquisa de registros.
-- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz as ações e recursos encontrados para exibição e busca em português.
+- [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta o histórico paginado em tabela, com ação, recurso, identificador e data.
+- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos para exibição e busca em português e define o tom de cada ação.
 
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
 
-- [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial da administração com atalhos aos recursos editoriais.
-- [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre login, painel e edição de um recurso.
-- [utilities.tsx](../../services/frontend/src/features/editor/layout/utilities.tsx) — Oferece formulários de envio de arquivos e cadastro de instituições.
+- [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
+- [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial com a abertura ilustrada, o diretório do acervo e a conta editorial.
+- [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe o caminho, a coluna de navegação e conta e a abertura de cada área editorial.
+- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define título, sobretítulo, descrição, ação principal e caminho de cada área e registro.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
-- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe o diretório e as abas das áreas administrativas.
-- [indicator.ts](../../services/frontend/src/features/editor/navigation/indicator.ts) — Liga as abas editoriais ao indicador compartilhado da interface.
-- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as coleções e as ferramentas disponíveis ao cargo da equipe.
+- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as áreas, a navegação, o diretório, o caminho e a barra de busca editorial.
+- [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara títulos, ícones, descrições e grupos das áreas e reserva a administração ao cargo autorizado.
+- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta a navegação lateral ou em faixa, centraliza a área atual e monta o caminho da página.
+- [directory.tsx](../../services/frontend/src/features/editor/navigation/directory.tsx) — Mostra as coleções e as ferramentas em cartões no painel inicial.
+- [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a busca por termo e a paginação com a posição atual das listas editoriais.
 
 **[features/editor/records/](../../services/frontend/src/features/editor/records/)**
 
-- [catalog.tsx](../../services/frontend/src/features/editor/records/catalog.tsx) — Apresenta registros editoriais e encaminha o mantenedor à edição do item escolhido.
-- [form.tsx](../../services/frontend/src/features/editor/records/form.tsx) — Monta o formulário de cadastro ou alteração de um registro e envia os campos ao recurso correto.
-- [steps.tsx](../../services/frontend/src/features/editor/records/steps.tsx) — Reúne os campos para orientar o estudante na primeira pista e sugerir o próximo passo na segunda.
-- [hints.tsx](../../services/frontend/src/features/editor/records/hints.tsx) — Edita as pistas de uma questão e trata conflito com a revisão disponível no servidor.
-- [index.ts](../../services/frontend/src/features/editor/records/index.ts) — Expõe a listagem, o formulário de registros e a edição de pistas.
+- [index.ts](../../services/frontend/src/features/editor/records/index.ts) — Expõe a listagem, a apresentação das linhas e o formulário de registros.
+- [catalog.tsx](../../services/frontend/src/features/editor/records/catalog.tsx) — Reúne busca, contagem, linhas, estado vazio e paginação de uma coleção editorial.
+- [rows.tsx](../../services/frontend/src/features/editor/records/rows.tsx) — Desenha cada registro como linha navegável com metadados, situação, miniatura e nome acessível curto.
+- [display.ts](../../services/frontend/src/features/editor/records/display.ts) — Prepara título, metadados, trecho, situação e miniatura dos registros de cada coleção.
+- [form.tsx](../../services/frontend/src/features/editor/records/form.tsx) — Monta o formulário de cadastro ou alteração em grade e envia os campos ao recurso correto.
 
 **[features/editor/revision/](../../services/frontend/src/features/editor/revision/)**
 
+- [index.ts](../../services/frontend/src/features/editor/revision/index.ts) — Expõe o rascunho, a revisão de conflitos e a coluna de situação e ações do registro.
 - [draft.ts](../../services/frontend/src/features/editor/revision/draft.ts) — Mantém a versão-base e os campos locais durante a gravação e a reconciliação de uma edição.
-- [index.ts](../../services/frontend/src/features/editor/revision/index.ts) — Expõe o estado do rascunho e a interface de revisão de conflitos.
-- [review.tsx](../../services/frontend/src/features/editor/revision/review.tsx) — Apresenta as diferenças entre a revisão remota e a edição local para escolher como prosseguir.
+- [review.tsx](../../services/frontend/src/features/editor/revision/review.tsx) — Apresenta a versão remota após um conflito e o controle de conferência da transcrição.
+- [side.tsx](../../services/frontend/src/features/editor/revision/side.tsx) — Mostra a situação de publicação ou conferência e as ações de salvar, editar pistas, voltar e excluir.
+- [remove.tsx](../../services/frontend/src/features/editor/revision/remove.tsx) — Confirma a exclusão em uma janela modal que começa em **Cancelar** e devolve o foco ao fechar.
 
 **[features/editor/session/](../../services/frontend/src/features/editor/session/)**
 
-- [forms.tsx](../../services/frontend/src/features/editor/session/forms.tsx) — Apresenta os formulários de entrada e gestão de conta da administração.
-- [index.ts](../../services/frontend/src/features/editor/session/index.ts) — Reúne os formulários de conta, o carregador editorial e o cliente de ações autenticadas.
+- [index.ts](../../services/frontend/src/features/editor/session/index.ts) — Reúne o carregador editorial, o estado da tela e o cliente de ações autenticadas.
 - [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e consulta o registro, catálogo ou recurso indicado pela rota.
+- [state.ts](../../services/frontend/src/features/editor/session/state.ts) — Declara o estado editorial, o acesso à gestão de contas e a situação de publicação e conferência.
 - [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Executa requisições do editor e fornece ao formulário o estado de envio e erro.
 - [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, os identificadores históricos, as ferramentas e a edição de pistas de questões.
 
 **[features/editor/students/](../../services/frontend/src/features/editor/students/)**
 
 - [index.ts](../../services/frontend/src/features/editor/students/index.ts) — Expõe a lista administrativa de estudantes e o painel de acesso.
-- [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta configurações e página de contas em paralelo usando a sessão editorial do Worker.
-- [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Reúne políticas, cadastro, busca e paginação das contas no painel administrativo.
+- [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta configurações e página de contas em paralelo e descreve a situação de cada conta.
+- [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Reúne políticas, cadastro, busca e paginação das contas em janelas do painel administrativo.
 - [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta os controles de acesso obrigatório, cadastro público e confirmação de e-mail. Identifica os valores definidos pelo ambiente e preserva as preferências salvas.
 - [accounts.tsx](../../services/frontend/src/features/editor/students/accounts.tsx) — Cria contas com cargo e permite à administração mudar o cargo ou desativar um estudante.
 
@@ -178,8 +205,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [archive.ts](../../services/frontend/src/features/editor/transfer/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
 - [imports.tsx](../../services/frontend/src/features/editor/transfer/imports.tsx) — Seleciona os arquivos de importação e acompanha o envio dos volumes do lote atual.
 - [index.ts](../../services/frontend/src/features/editor/transfer/index.ts) — Expõe a tela de transferência usada pelo painel editorial.
-- [transfer.tsx](../../services/frontend/src/features/editor/transfer/transfer.tsx) — Solicita o plano de exportação, apresenta os volumes para download e incorpora o formulário de importação.
+- [transfer.tsx](../../services/frontend/src/features/editor/transfer/transfer.tsx) — Solicita o plano de exportação, expande os volumes em ordem para download e incorpora a importação.
 - [upload.ts](../../services/frontend/src/features/editor/transfer/upload.ts) — Prepara os volumes do lote e retoma o envio no primeiro volume ainda pendente.
+
+**[features/editor/utilities/](../../services/frontend/src/features/editor/utilities/)**
+
+- [index.ts](../../services/frontend/src/features/editor/utilities/index.ts) — Expõe o cadastro rápido de instituições e o envio de arquivos.
+- [panel.tsx](../../services/frontend/src/features/editor/utilities/panel.tsx) — Abre o formulário em um painel expansível, envia o cadastro e oferece a edição do registro criado.
+- [fields.tsx](../../services/frontend/src/features/editor/utilities/fields.tsx) — Declara os campos do envio de arquivos e do cadastro de instituições com suas dicas.
 
 </details>
 

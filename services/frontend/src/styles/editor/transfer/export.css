@@ -1,0 +1,68 @@
+.editor-transfer-label {
+  display: grid;
+}
+
+.editor-transfer-label > span {
+  grid-area: 1 / 1;
+  transition: opacity var(--duration-instant) var(--ease-out);
+}
+
+.editor-transfer-label > [aria-hidden="true"] {
+  opacity: 0;
+}
+
+.editor-transfer-results {
+  display: grid;
+  grid-template-rows: 0fr;
+  width: 100%;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--duration-slow) var(--ease-out),
+    opacity var(--duration-base) var(--ease-out);
+}
+
+.editor-transfer-results[data-expanded] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.editor-transfer-results > div {
+  min-height: 0;
+  overflow: clip;
+}
+
+.editor-transfer-volumes {
+  overflow: clip;
+  margin: var(--space-1) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.editor-transfer-volumes a {
+  gap: var(--space-3);
+  color: var(--text);
+  font: var(--text-small) / 1.4 var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+.editor-transfer-volumes a > svg {
+  color: var(--blue-300);
+}
+
+.editor-transfer-volumes small {
+  margin-left: auto;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.editor-progress {
+  display: grid;
+  gap: var(--space-2);
+  width: 100%;
+  color: var(--text-soft);
+  font: var(--text-small) / 1.4 var(--font-mono);
+}
+
+.editor-progress > span {
+  animation: atlas-fade var(--duration-base) var(--ease-out);
+}

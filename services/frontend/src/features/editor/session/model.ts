@@ -1,38 +1,21 @@
 import type { Api } from "~/application/routing";
 import { searchHistory } from "~/features/editor/history/terms";
-import { type Directory, directory } from "~/features/editor/students/model";
-import type { StudentRole } from "~/features/identity/session/model";
+import { directory } from "~/features/editor/students/model";
 
 import { editorRoute, newRecords, resources } from "./route";
+import type { EditorState } from "./state";
 
-export { resources } from "./route";
-export type Row = Record<string, unknown>;
-export interface EditorState {
-  token?: string;
-  students?: Directory;
-  role?: StudentRole;
-  studentSession?: boolean;
-  term?: string;
-  username?: string;
-  mode?: string;
-  total?: number;
-  section: string;
-  id: string;
-  item?: Row;
-  items?: Row[];
-  options?: Row[];
-  page?: number;
-  pageCount?: number;
-}
+const relations: Record<string, string> = {
+  questions: "exams",
+  exams: "institutions",
+  lessons: "modules",
+  essays: "institutions",
+};
 
 export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
   const { section, id, mode } = editorRoute(url);
-  const state: EditorState = {
-    section,
-    id,
-    mode,
-    term: url.searchParams.get("busca") ?? "",
-  };
+  const term = url.searchParams.get("busca") ?? "";
+  const state: EditorState = { section, id, mode, term };
   const auth = await api("/api/admin/me");
 
   if (!auth.ok) {
@@ -43,18 +26,33 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
     return state;
   }
 
-  const session = await auth.json();
-  state.token = session.csrfToken;
-  state.username = session.admin?.username;
+  Object.assign(state, identity(await auth.json()));
 
-  state.role = session.admin?.role;
-  state.studentSession = session.studentSession === true;
   if (section === "estudantes") {
     state.students = await directory(url, api);
+
     return state;
   }
 
-  const resource = section === "auditoria" ? "audit" : resources[section]?.[0];
+  return content(state, url, api);
+}
+
+function identity(session: {
+  csrfToken?: string;
+  admin?: { username?: string; role?: EditorState["role"] };
+  studentSession?: boolean;
+}) {
+  return {
+    token: session.csrfToken,
+    username: session.admin?.username,
+    role: session.admin?.role,
+    studentSession: session.studentSession === true,
+  };
+}
+
+async function content(state: EditorState, url: URL, api: Api) {
+  const audit = state.section === "auditoria";
+  const resource = audit ? "audit" : resources[state.section]?.[0];
 
   if (!resource) {
     return state;
@@ -62,32 +60,29 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
 
   const base = `/api/admin/${resource}`;
 
-  if (!id || section === "auditoria") {
+  if (!state.id || audit) {
     const term = state.term ?? "";
     const query = new URLSearchParams({
       page: url.searchParams.get("pagina") ?? "1",
-      search: section === "auditoria" ? searchHistory(term) : term,
+      search: audit ? searchHistory(term) : term,
     });
-    Object.assign(state, await json(api, `${base}?${query}`));
 
-    return state;
+    return Object.assign(state, await json(api, `${base}?${query}`));
   }
 
-  if (!newRecords.has(id)) {
-    state.item = (await json(api, `${base}/${encodeURIComponent(id)}`)).item;
+  return record(state, resource, api);
+}
+
+async function record(state: EditorState, resource: string, api: Api) {
+  const base = `/api/admin/${resource}`;
+
+  if (!newRecords.has(state.id)) {
+    state.item = (await json(api, `${base}/${encodeURIComponent(state.id)}`)).item;
   }
 
-  const links: Record<string, string> = {
-    questions: "exams",
-    exams: "institutions",
-    lessons: "modules",
-    essays: "institutions",
-  };
-
-  if (links[resource]) {
-    state.options = (
-      await json(api, `/api/admin/${links[resource]}?pageSize=100`)
-    ).items;
+  if (relations[resource]) {
+    const path = `/api/admin/${relations[resource]}?pageSize=100`;
+    state.options = (await json(api, path)).items;
   }
 
   return state;

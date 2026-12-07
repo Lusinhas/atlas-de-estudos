@@ -1,0 +1,75 @@
+.editor-record > h2 {
+  margin-bottom: var(--space-4);
+  font-size: var(--display-s);
+}
+
+.editor-record-form {
+  align-items: start;
+  gap: var(--space-6);
+}
+
+.editor-record-fields,
+.editor-utility-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-4);
+}
+
+.editor-record-fields {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  padding: var(--space-6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.editor-record-fields > * {
+  grid-column: span 3;
+}
+
+.editor-record-fields > .span-2 {
+  grid-column: span 2;
+}
+
+.editor-record-fields > .span-4 {
+  grid-column: span 4;
+}
+
+:is(.editor-record-fields, .editor-utility-fields) > :is(.wide, fieldset) {
+  grid-column: 1 / -1;
+}
+
+.editor-remove p {
+  margin-top: var(--space-3);
+  color: var(--text-soft);
+}
+
+.editor-remove .actions {
+  justify-content: flex-end;
+  margin-top: var(--space-6);
+}
+
+@container editor-main (min-width: 52rem) {
+  .editor-record-form {
+    grid-template-columns: minmax(0, 1fr) 19rem;
+  }
+
+  .editor-record-side {
+    position: sticky;
+    top: var(--space-4);
+  }
+}
+
+@container editor-main (width < 36rem) {
+  :is(.editor-record-fields, .editor-utility-fields) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .editor-record-fields > :is(*, .span-2, .span-4) {
+    grid-column: 1 / -1;
+  }
+
+  .editor-record-fields {
+    padding: var(--space-4);
+  }
+}

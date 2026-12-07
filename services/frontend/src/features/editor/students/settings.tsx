@@ -4,85 +4,93 @@ import { Icon } from "~/ui/elements";
 import type { EditableSettings, Settings } from "./model";
 
 type Setting = keyof EditableSettings;
+type Override = Exclude<keyof Settings, Setting>;
 
-const labels: Record<Setting, string> = {
-  accessRequired: "Exigir login para acessar o acervo",
-  registrationOpen: "Permitir que estudantes criem contas",
-  emailVerificationRequired: "Exigir verificação de e-mail",
+const policies: Record<
+  Setting,
+  { label: string; help: string; override: Override; on: string; off: string }
+> = {
+  accessRequired: {
+    label: "Exigir login para acessar o acervo",
+    help: "O início continua aberto aos visitantes.",
+    override: "accessRequiredOverride",
+    on: "O ambiente exige login para acessar o acervo.",
+    off: "O ambiente mantém o acervo aberto a visitantes.",
+  },
+  registrationOpen: {
+    label: "Permitir que estudantes criem contas",
+    help: "Com o cadastro fechado, somente a equipe pode criar contas.",
+    override: "registrationOverride",
+    on: "O ambiente mantém o cadastro público aberto.",
+    off: "O ambiente mantém o cadastro público fechado.",
+  },
+  emailVerificationRequired: {
+    label: "Exigir verificação de e-mail",
+    help: "A confirmação depende de um remetente configurado.",
+    override: "emailVerificationRequiredOverride",
+    on: "O ambiente exige a confirmação de e-mail.",
+    off: "O ambiente dispensa a confirmação de e-mail.",
+  },
 };
 
-const help: Record<Setting, string> = {
-  accessRequired: "O início continua aberto aos visitantes.",
-  registrationOpen: "Com o cadastro fechado, somente a equipe pode criar contas.",
-  emailVerificationRequired: "A confirmação depende de um remetente configurado.",
-};
+const fields = Object.keys(policies) as Setting[];
+const restored =
+  "A preferência salva volta a valer quando essa configuração for desativada.";
 
 export function Policies({ settings, token }: { settings: Settings; token: string }) {
-  const fields = Object.keys(labels) as Setting[];
-  const overrides = {
-    accessRequired: {
-      checked: settings.accessRequiredOverride,
-      details: settings.accessRequiredOverride
-        ? "O ambiente exige login para acessar o acervo."
-        : "O ambiente mantém o acervo aberto a visitantes.",
-    },
-    registrationOpen: {
-      checked: settings.registrationOverride,
-      details: settings.registrationOverride
-        ? "O ambiente mantém o cadastro público aberto."
-        : "O ambiente mantém o cadastro público fechado.",
-    },
-    emailVerificationRequired: {
-      checked: settings.emailVerificationRequiredOverride,
-      details: settings.emailVerificationRequiredOverride
-        ? "O ambiente exige a confirmação de e-mail."
-        : "O ambiente dispensa a confirmação de e-mail.",
-    },
-  };
-  const editable = fields.filter((key) => typeof overrides[key].checked !== "boolean");
+  const locked = (key: Setting) =>
+    typeof settings[policies[key].override] === "boolean";
+  const editable = fields.filter((key) => !locked(key));
+
+  async function save(form: FormData) {
+    const changes = Object.fromEntries(editable.map((key) => [key, form.has(key)]));
+
+    await request("student-settings", "PATCH", token, changes);
+    location.reload();
+  }
 
   return (
-    <section className="panel">
-      <h2>
-        <Icon name="lock" size={24} />
+    <section className="window access-policies" aria-labelledby="access-policies">
+      <h2 className="window-title" id="access-policies">
+        <Icon name="lock" size={16} />
         Acesso à plataforma
       </h2>
-      <Action
-        label="Salvar configurações"
-        submitDisabled={editable.length === 0}
-        perform={async (form) => {
-          const changes = Object.fromEntries(
-            editable.map((key) => [key, form.has(key)]),
-          );
-          await request("student-settings", "PATCH", token, changes);
-          location.reload();
-        }}
-      >
-        {fields.map((key) => {
-          const override = overrides[key];
-          const locked = typeof override.checked === "boolean";
-          const details = locked
-            ? `${override.details} A preferência salva volta a valer quando essa configuração for desativada.`
-            : help[key];
-
-          return (
-            <div className="policy-row" key={key}>
-              <label className="check" htmlFor={key}>
-                <input
-                  id={key}
-                  type="checkbox"
-                  name={key}
-                  defaultChecked={override.checked ?? settings[key]}
-                  disabled={locked}
-                  aria-describedby={`${key}-details`}
-                />
-                {labels[key]}
-              </label>
-              <p id={`${key}-details`}>{details}</p>
-            </div>
-          );
-        })}
-      </Action>
+      <div className="window-body">
+        <Action
+          label="Salvar configurações"
+          submitDisabled={editable.length === 0}
+          perform={save}
+        >
+          {fields.map((key) => (
+            <Policy key={key} name={key} settings={settings} />
+          ))}
+        </Action>
+      </div>
     </section>
+  );
+}
+
+function Policy({ name, settings }: { name: Setting; settings: Settings }) {
+  const policy = policies[name];
+  const forced = settings[policy.override];
+  const locked = typeof forced === "boolean";
+  const details = locked
+    ? `${forced ? policy.on : policy.off} ${restored}`
+    : policy.help;
+
+  return (
+    <div className="policy-row" data-locked={locked || undefined}>
+      <input
+        id={name}
+        type="checkbox"
+        name={name}
+        defaultChecked={forced ?? settings[name]}
+        disabled={locked}
+        aria-describedby={`${name}-details`}
+      />
+      <label htmlFor={name}>{policy.label}</label>
+      {locked && <span className="tag warning">Definido pelo ambiente</span>}
+      <p id={`${name}-details`}>{details}</p>
+    </div>
   );
 }

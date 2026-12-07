@@ -30,6 +30,7 @@ function Exports({ token }: { token: string }) {
       setExpanded(false);
       return;
     }
+
     action.run(async () => {
       const plan = await request("export/plan", "GET", token);
       setParts(plan.parts);
@@ -40,12 +41,16 @@ function Exports({ token }: { token: string }) {
   }
 
   return (
-    <section className="editor-transfer-panel">
-      <h2>
-        <AtlasIcon name="notebook" size={18} /> Exportar acervo
+    <section
+      className="window editor-transfer-panel"
+      aria-labelledby={`${panel}-title`}
+    >
+      <h2 className="window-title" id={`${panel}-title`}>
+        <AtlasIcon name="download" size={16} />
+        Exportar acervo
       </h2>
-      <p>Prepare volumes numerados e escolha quais partes baixar.</p>
-      <div className="editor-transfer-actions">
+      <div className="window-body">
+        <p>Prepare volumes numerados e baixe-os na ordem indicada para restaurar.</p>
         <button
           ref={control}
           type="button"
@@ -79,16 +84,16 @@ function Exports({ token }: { token: string }) {
 
 function Volumes({ parts }: { parts: Part[] }) {
   return (
-    <ul className="editor-transfer-volumes">
+    <ol className="list editor-transfer-volumes" aria-label="Volumes do acervo">
       {parts.map((part) => (
         <li key={part.url}>
-          <a href={part.url} download={part.filename}>
-            <AtlasIcon name="download" size={17} />
+          <a className="list-row" href={part.url} download={part.filename}>
+            <AtlasIcon name="download" size={16} />
             <span>{part.filename}</span>
             {part.count != null && <small>{part.count} registros</small>}
           </a>
         </li>
       ))}
-    </ul>
+    </ol>
   );
 }

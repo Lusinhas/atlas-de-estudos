@@ -5,9 +5,9 @@ const steps = [
 
 export function HintSteps({ hints }: { hints: unknown }) {
   return (
-    <div className="hint-steps">
+    <ol className="hint-steps">
       {steps.map(([label, title, placeholder], index) => (
-        <div className="hint-step" key={label}>
+        <li className="hint-step" key={label}>
           <label htmlFor={`hint-${index}`}>
             <span className="hint-order" id={`hint-label-${index}`}>
               {label}
@@ -20,12 +20,12 @@ export function HintSteps({ hints }: { hints: unknown }) {
             aria-labelledby={`hint-label-${index}`}
             aria-describedby={`hint-purpose-${index}`}
             placeholder={placeholder}
-            rows={2}
+            rows={3}
             maxLength={500}
             defaultValue={Array.isArray(hints) ? hints[index] : ""}
           />
-        </div>
+        </li>
       ))}
-    </div>
+    </ol>
   );
 }

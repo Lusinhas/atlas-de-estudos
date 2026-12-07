@@ -1,0 +1,59 @@
+.editor-nav-links a[aria-current="page"]::before,
+.editor-nav-links[data-painted] a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-m);
+  background: var(--select);
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+
+.editor-nav-links[data-painted] a::before {
+  clip-path: var(--tab-clip);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .editor-nav-links[data-moving] a::before {
+    transition: clip-path var(--duration-slow) var(--ease-out);
+  }
+}
+
+@media (max-width: 960px) {
+  .editor-nav {
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-l);
+    background: var(--surface);
+  }
+
+  .editor-nav-title,
+  .editor-nav-group {
+    display: none;
+  }
+
+  .editor-nav-links {
+    display: flex;
+    overflow-x: auto;
+    padding: 6px;
+    scroll-padding-inline: 6px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+
+  .editor-nav-links a {
+    flex: none;
+    min-height: var(--control-height);
+    scroll-snap-align: start;
+  }
+}
+
+@media (forced-colors: active) {
+  .editor-nav-links a::before {
+    display: none;
+  }
+
+  .editor-nav-links a[aria-current="page"] {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
+  }
+}

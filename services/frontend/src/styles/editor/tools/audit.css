@@ -1,0 +1,52 @@
+.editor-audit {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.editor-audit .table th {
+  padding: var(--space-3) var(--space-4);
+  background: var(--overlay);
+}
+
+.editor-audit .table th:first-child {
+  width: 12rem;
+}
+
+.editor-audit .table td {
+  padding: var(--space-3) var(--space-4);
+  vertical-align: middle;
+}
+
+.editor-audit tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.editor-audit-resource {
+  display: block;
+  color: var(--text);
+  font: var(--weight-medium) var(--text-small) / 1.4 var(--font-text);
+}
+
+.editor-audit code {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-faint);
+  font-size: var(--text-micro);
+  overflow-wrap: anywhere;
+}
+
+.editor-audit time {
+  color: var(--text-soft);
+}
+
+@media (max-width: 560px) {
+  .editor-audit .table :is(th, td) {
+    padding: var(--space-3);
+  }
+
+  .editor-audit .numeric {
+    white-space: normal;
+  }
+}

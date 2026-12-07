@@ -1,0 +1,46 @@
+.editor-account.panel {
+  margin-top: var(--space-8);
+  padding: 0;
+  overflow: clip;
+}
+
+.editor-account.panel > .editor-account-summary {
+  padding: var(--space-4) var(--space-5);
+}
+
+.editor-account.panel .editor-account-body {
+  padding: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.editor-account.panel .editor-account-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.editor-password {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.editor-password > :is(h2, .notice, .button, .toast-announcement) {
+  grid-column: 1 / -1;
+}
+
+.editor-password > .button {
+  justify-self: start;
+}
+
+.editor-password.panel {
+  max-width: 44rem;
+}
+
+.editor-password.panel > h2 + * {
+  margin-top: 0;
+}
+
+@media (max-width: 640px) {
+  .editor-password {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

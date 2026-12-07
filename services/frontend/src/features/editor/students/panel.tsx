@@ -1,3 +1,4 @@
+import { Pages, Search } from "~/features/editor/navigation";
 import { Icon } from "~/ui/elements";
 import { ManagedAccount, NewAccount } from "./accounts";
 import type { Directory } from "./model";
@@ -12,52 +13,55 @@ export function Students({
   token: string;
   term?: string;
 }) {
+  const pages = Math.ceil(catalog.total / Math.max(catalog.pageSize, 1));
   const listing = (page: number) =>
     `?${new URLSearchParams({ pagina: String(page), busca: term || "" })}`;
 
   return (
-    <div className="editor-access">
-      <div className="access-settings">
+    <>
+      <div className="editor-access">
         <Policies settings={catalog.settings} token={token} />
         <NewAccount token={token} />
       </div>
-      <section id="estudantes" className="panel editor-list access-directory">
-        <h2>
-          <Icon name="account" size={24} />
+      <section
+        id="estudantes"
+        className="window access-directory"
+        aria-labelledby="access-directory"
+      >
+        <h2 className="window-title" id="access-directory">
+          <Icon name="account" size={16} />
           Contas de estudantes
+          <span className="tag">{catalog.total}</span>
         </h2>
-        <form method="get" className="editor-form access-search">
-          <label>
-            Buscar por e-mail
-            <input
-              type="search"
-              name="busca"
-              defaultValue={term}
-              placeholder="nome@exemplo.com"
-            />
-          </label>
-          <button className="button" type="submit">
-            Buscar contas
-          </button>
-        </form>
-        {catalog.items.length ? (
-          <ul>
-            {catalog.items.map((student) => (
-              <ManagedAccount key={student.id} student={student} token={token} />
-            ))}
-          </ul>
-        ) : (
-          <p>Nenhuma conta encontrada.</p>
-        )}
-        {(catalog.page > 1 || catalog.page * catalog.pageSize < catalog.total) && (
-          <nav className="actions" aria-label="Páginas de estudantes">
-            {catalog.page > 1 && <a href={listing(catalog.page - 1)}>Anterior</a>}
-            {catalog.page * catalog.pageSize < catalog.total && (
-              <a href={listing(catalog.page + 1)}>Próxima</a>
-            )}
-          </nav>
-        )}
+        <div className="window-body">
+          <Search
+            action="/admin/estudantes"
+            term={term}
+            label="Buscar por e-mail"
+            placeholder="nome@exemplo.com"
+            submit="Buscar contas"
+          />
+          {catalog.items.length ? (
+            <ul className="list access-accounts" aria-label="Contas cadastradas">
+              {catalog.items.map((student) => (
+                <ManagedAccount key={student.id} student={student} token={token} />
+              ))}
+            </ul>
+          ) : (
+            <div className="empty editor-empty">
+              <p>
+                <strong>Nenhuma conta encontrada.</strong>
+              </p>
+            </div>
+          )}
+          <Pages
+            page={catalog.page}
+            count={pages}
+            label="Páginas de estudantes"
+            link={listing}
+          />
+        </div>
       </section>
-    </div>
+    </>
   );
 }

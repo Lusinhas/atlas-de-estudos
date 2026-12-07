@@ -1,0 +1,88 @@
+.editor-account[data-compact] {
+  border-top: 1px solid var(--line);
+}
+
+.editor-account-summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  color: var(--text);
+  list-style: none;
+  cursor: pointer;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.editor-account-summary::-webkit-details-marker {
+  display: none;
+}
+
+.editor-account-summary:hover {
+  background: var(--raised);
+}
+
+.editor-account-summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.editor-account-summary > svg:last-child {
+  color: var(--text-faint);
+}
+
+.editor-account[open] > .editor-account-summary > svg:last-child {
+  transform: rotate(180deg);
+}
+
+.editor-account-avatar {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--blue-300);
+}
+
+.editor-account-name {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.editor-account-name small {
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.editor-account-name strong {
+  overflow-wrap: anywhere;
+  font: var(--weight-strong) var(--text-ui) / 1.3 var(--font-text);
+}
+
+.editor-account-body {
+  display: grid;
+  gap: var(--space-4);
+  padding: 0 var(--space-3) var(--space-3);
+}
+
+.editor-account-actions {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.editor-account-actions .button {
+  justify-content: flex-start;
+}
+
+@media (max-width: 960px) {
+  .editor-account[data-compact] {
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-l);
+    background: var(--surface);
+    overflow: clip;
+  }
+}
