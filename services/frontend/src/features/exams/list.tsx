@@ -46,7 +46,7 @@ function Results({ url, listing }: { url: URL; listing: Listing<Exam> }) {
   const total = listing.total;
 
   return (
-    <section className="pr-results" data-catalog-results tabIndex={-1}>
+    <section data-catalog-results tabIndex={-1}>
       <SectionTitle>
         {formatCount(total)} {total === 1 ? "caderno" : "cadernos"}
       </SectionTitle>

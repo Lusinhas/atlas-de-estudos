@@ -7,7 +7,7 @@ export function Resources({ q, href }: { q: Question; href: string }) {
   return (
     <aside aria-label="Caderno e prova" className="pr-sidebar sticky">
       <Notes q={q} href={href} />
-      <section className="window pr-booklet" aria-label="Caderno da prova">
+      <section className="window" aria-label="Caderno da prova">
         <h2 className="window-title">
           <AtlasIcon name="exam" size={14} />
           Caderno da prova

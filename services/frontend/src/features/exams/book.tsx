@@ -65,7 +65,7 @@ function Questions({
   const context = new URLSearchParams({ caderno: exam.id });
 
   return (
-    <div className="pr-results" data-catalog-results tabIndex={-1}>
+    <div data-catalog-results tabIndex={-1}>
       <SectionTitle detail={partial && `${total} de ${original} questões disponíveis`}>
         {partial
           ? "Questões deste caderno"

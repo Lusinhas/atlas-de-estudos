@@ -27,7 +27,7 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
         art="questions.webp"
       />
       <Filters url={filters} facets={listing.facets ?? {}} />
-      <div className="pr-results" data-catalog-results tabIndex={-1}>
+      <div data-catalog-results tabIndex={-1}>
         <SectionTitle>
           {listing.total === 1
             ? "1 questão encontrada"
