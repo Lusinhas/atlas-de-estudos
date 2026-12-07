@@ -1,21 +1,19 @@
 .sim-unlimited {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-height: 44px;
-  width: fit-content;
-  color: var(--text-read);
-  font-size: var(--size-ui);
-  font-weight: var(--weight-medium);
   cursor: pointer;
+}
+
+.sim-unlimited > input {
+  justify-self: start;
 }
 
 .sim-unlimited:hover input:not(:checked) {
   border-color: var(--blue-300);
 }
 
-.sim-unlimited:has(:checked) {
-  color: var(--text);
+@media (max-width: 720px) {
+  .sim-settings > .sim-unlimited {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
 }
 
 @media (forced-colors: active) {

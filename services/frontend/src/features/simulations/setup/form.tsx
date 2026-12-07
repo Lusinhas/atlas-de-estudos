@@ -55,23 +55,21 @@ export function Setup({
   }
 
   return (
-    <section className="sim-configure">
-      <SectionTitle>Monte seu simulado</SectionTitle>
-      <div className="sim-layout">
-        <form className="window sim-setup" onSubmit={submit} aria-busy={pending}>
-          <div className="window-body sim-filters">
-            <Filters catalog={catalog} />
-          </div>
+    <section className="pr-detail sim-configure">
+      <form className="pr-panel sim-setup" onSubmit={submit} aria-busy={pending}>
+        <SectionTitle>Monte seu simulado</SectionTitle>
+        <div className="sim-settings">
+          <Filters catalog={catalog} />
           <Plan pending={pending} unlimited={unlimited} choose={choose} />
-          {empty && (
-            <p className="notice warning" role="status">
-              Nenhuma questão disponível para esses filtros.
-            </p>
-          )}
-          <Toast message={error} tone="error" dismiss={() => warn("")} />
-        </form>
-        <Guide />
-      </div>
+        </div>
+        {empty && (
+          <p className="notice warning" role="status">
+            Nenhuma questão disponível para esses filtros.
+          </p>
+        )}
+        <Toast message={error} tone="error" dismiss={() => warn("")} />
+      </form>
+      <Guide />
     </section>
   );
 }

@@ -4,7 +4,9 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: var(--space-3) var(--space-5);
-  margin-top: var(--space-5);
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid var(--line-strong);
+  background: var(--sunken);
 }
 
 .pr-pager > p {
@@ -43,13 +45,15 @@
   box-shadow: var(--depth-key-pressed);
 }
 
-.pr-pager :is([rel="prev"], [data-previous="true"]) svg {
+.pr-pager [rel="prev"] svg,
+.pr-pager [data-previous="true"] svg {
   scale: -1 1;
 }
 
 @media (max-width: 720px) {
   .pr-pager {
     justify-content: center;
+    padding-inline: var(--space-4);
     text-align: center;
   }
 }

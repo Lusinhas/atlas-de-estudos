@@ -26,8 +26,21 @@ export const filterNames = [
   ...fields.map(([, name]) => name),
 ];
 
+export const refinements = sentence([
+  ...fields.slice(2).map(([label]) => label),
+  "Ordenação",
+  "Resolução",
+]);
+
 export function facetOptions(key: string, items: Label[] = []) {
   return items.filter((item) => key !== "kinds" || item.kind !== "redacao").map(option);
+}
+
+function sentence(labels: string[]) {
+  const words = labels.map((label) => label.toLowerCase());
+  const text = `${words.slice(0, -1).join(", ")} e ${words.at(-1)}`;
+
+  return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
 function option(item: Label) {

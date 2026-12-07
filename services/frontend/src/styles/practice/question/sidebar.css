@@ -1,13 +1,3 @@
-.pr-sidebar.sticky {
-  top: var(--space-5);
-}
-
-.pr-sidebar .window-body {
-  display: grid;
-  gap: var(--space-3);
-  padding: var(--space-4);
-}
-
 .pr-notes textarea {
   min-height: 132px;
   font-size: var(--size-small);
@@ -17,32 +7,19 @@
   color: var(--text-faint);
 }
 
-.pr-sidebar .notice {
+.pr-block-body > .notice {
   margin: 0;
 }
 
-.pr-booklet-name {
-  display: grid;
-  gap: var(--space-1);
-  margin-bottom: var(--space-1);
-  color: var(--text-soft);
-  font-size: var(--size-small);
-  line-height: 1.45;
+.pr-block-body > .button {
+  width: 100%;
 }
 
-.pr-booklet-name strong {
-  color: var(--text);
-  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
-}
-
-.pr-sidebar .button {
-  justify-content: flex-start;
-}
-
-.pr-sidebar .button svg {
+.pr-block-body > .button svg {
   color: var(--area);
 }
 
-.pr-sidebar .button:disabled svg {
+.pr-block-body > .button.primary svg,
+.pr-block-body > .button:disabled svg {
   color: inherit;
 }

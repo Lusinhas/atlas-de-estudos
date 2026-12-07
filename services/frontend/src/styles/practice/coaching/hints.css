@@ -1,13 +1,4 @@
-.pr-hints .window-body {
-  display: grid;
-  justify-items: start;
-  gap: var(--space-4);
-  padding: var(--space-4) var(--space-5);
-}
-
 .pr-hints ol {
-  display: grid;
-  gap: var(--space-3);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -15,56 +6,46 @@
 
 .pr-hints li {
   display: grid;
-  grid-template-rows: 1fr;
-  border-radius: var(--radius-s);
-}
-
-.pr-hints li > div {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-3);
-  min-height: 0;
-  overflow: clip;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 52px;
+  padding: var(--space-3) var(--space-5);
   color: var(--text-read);
   line-height: 1.55;
 }
 
-.pr-hints .window-body > div:empty {
-  display: none;
-}
-
-.pr-hints li b {
-  display: grid;
-  flex: none;
-  place-items: center;
-  width: 24px;
-  height: 24px;
-  border: 1px solid var(--warning-line);
-  border-radius: var(--radius-s);
-  background: var(--warning-surface);
-  color: var(--warning);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+.pr-hints li + li {
+  border-top: 1px solid var(--line);
 }
 
 .pr-hints li:focus-visible {
-  outline-offset: 4px;
+  outline-offset: -3px;
+}
+
+.pr-hints > div:empty {
+  display: none;
+}
+
+.pr-hints > div:not(:empty) + .pr-foot {
+  padding-left: calc(var(--space-5) + 2.5rem + var(--space-4));
+  border-top: 1px solid var(--line);
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .pr-hints li {
     animation: atlas-rise var(--duration-base) var(--ease-out) both;
-    transition: grid-template-rows var(--duration-base) var(--ease-out);
-  }
-
-  @starting-style {
-    .pr-hints li {
-      grid-template-rows: 0fr;
-    }
   }
 }
 
 @media (max-width: 720px) {
-  .pr-hints .window-body {
-    padding: var(--space-4);
+  .pr-hints li {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: var(--space-3);
+    padding-inline: var(--space-4);
+  }
+
+  .pr-hints > div:not(:empty) + .pr-foot {
+    padding-left: calc(var(--space-4) + 1.75rem + var(--space-3));
   }
 }

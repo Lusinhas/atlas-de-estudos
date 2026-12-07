@@ -47,17 +47,17 @@ export function Draft({ id, title }: { id: string; title: string }) {
   }
 
   return (
-    <section className="stack sticky wr-draft" aria-labelledby="rascunho-titulo">
-      <header className="section-head">
-        <h2 id="rascunho-titulo">Seu rascunho</h2>
-      </header>
-      <div className="window">
-        <div className="window-title wr-draft-state">
+    <section className="pr-rail wr-draft" aria-labelledby="rascunho-titulo">
+      <div className="pr-block">
+        <header className="pr-block-title">
+          <h2 id="rascunho-titulo">Seu rascunho</h2>
+        </header>
+        <div className="wr-draft-state">
           <span className={`tag ${stateTones[state] ?? ""}`}>{stateLabels[state]}</span>
           <span>{wordCount(text)}</span>
         </div>
-        <div className="window-body stack">
-          <label>
+        <div className="pr-block-body">
+          <label className="pr-field">
             <span className="label">Texto da redação</span>
             <textarea
               id="rascunho"

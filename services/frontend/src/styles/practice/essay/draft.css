@@ -1,14 +1,17 @@
-:is(.wr-material, .wr-draft) > .section-head {
-  margin-bottom: 0;
-}
-
 .wr-draft-state {
+  display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--line);
+  color: var(--text-faint);
+  font: var(--size-label) / 1.3 var(--font-ui);
 }
 
 .wr-draft textarea {
-  width: 100%;
-  height: clamp(16rem, 100dvh - 24rem, 40rem);
+  height: max(16rem, 100dvh - 19rem);
   font-size: var(--size-read);
 }
 
@@ -30,11 +33,19 @@
 
 .wr-jump.button {
   display: none;
+  justify-self: start;
+}
+
+.wr-material > .wr-origin {
+  padding: var(--space-3) var(--space-5);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
 }
 
 @media (min-width: 961px) {
-  .wr-desk.split {
-    grid-template-columns: minmax(0, 1fr) minmax(340px, 0.62fr);
+  .wr-desk.pr-detail {
+    grid-template-columns: minmax(0, 46rem) minmax(20rem, 1fr);
   }
 }
 

@@ -1,11 +1,14 @@
 .pr-institution-group {
   min-inline-size: 0;
   margin: 0;
-  padding: 0;
+  padding: var(--space-4) var(--space-5);
   border: 0;
+  border-top: 1px solid var(--line);
 }
 
 .pr-institution-group > legend {
+  float: left;
+  width: 100%;
   padding: 0;
 }
 
@@ -13,9 +16,11 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
+  clear: both;
 }
 
-.pr-institution-options :is(a, label) {
+.pr-institution-options a,
+.pr-institution-options label {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -69,30 +74,21 @@
   outline-offset: 2px;
 }
 
-.pr-institution-mark {
-  display: grid;
-  flex: none;
-  place-items: center;
-  width: 18px;
-  height: 18px;
-  border: 1px solid currentColor;
-  border-radius: var(--radius-s);
-}
-
-.pr-institution-mark svg {
-  opacity: 0;
-  scale: 0.5;
+.pr-institution-options svg {
+  color: var(--text-faint);
+  opacity: 0.5;
   transition:
     opacity var(--duration-quick) var(--ease-out),
-    scale var(--duration-base) var(--ease-out);
+    color var(--duration-quick) var(--ease-out);
 }
 
-:checked + .pr-institution-mark {
-  background: var(--select-ink);
-  color: var(--select);
-}
-
-:checked + .pr-institution-mark svg {
+.pr-institution-options input:checked + svg {
+  color: inherit;
   opacity: 1;
-  scale: 1;
+}
+
+@media (max-width: 720px) {
+  .pr-institution-group {
+    padding-inline: var(--space-4);
+  }
 }

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import type { Catalog } from "~/features/practice/transport";
-import { Result } from "~/features/simulations/reading";
+import { Result } from "~/features/simulations/outcome";
 import { Setup } from "~/features/simulations/setup";
 import { Toast } from "~/ui/elements";
 import { Active } from "./active";

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type { Question } from "~/features/questions/reader";
 import { Feedback, useAttempt, Written } from "~/features/questions/record";
 import { AtlasIcon, Toast, usePress } from "~/ui/elements";
@@ -5,11 +6,15 @@ import { Alternatives, SumChoices } from "./choices";
 import { acceptedLetters } from "./grading";
 import { Reason } from "./reason";
 
+interface ReviewProps {
+  marked: boolean;
+  toggle: (marked: boolean) => void;
+}
+
 export function Answer({ question: q }: { question: Question }) {
   const attempt = useAttempt(q);
   const blocked = attempt.numeric ? !attempt.codes.length : !attempt.value;
   const submit = usePress<HTMLButtonElement>(!blocked && !attempt.saving);
-  const review = usePress<HTMLLabelElement>(true);
 
   return (
     <div className="pr-answer">
@@ -43,15 +48,7 @@ export function Answer({ question: q }: { question: Question }) {
               ? "Atualizar resposta"
               : "Registrar resposta"}
         </button>
-        <label className="button pr-review" ref={review}>
-          <input
-            type="checkbox"
-            checked={attempt.review}
-            onChange={(event) => attempt.toggle(event.target.checked)}
-          />
-          <AtlasIcon name={attempt.review ? "check" : "bookmark"} size={16} />
-          Revisar depois
-        </label>
+        <Review marked={attempt.review} toggle={attempt.toggle} />
       </div>
       <Feedback question={q} {...attempt} />
       <Toast message={attempt.error} tone="error" dismiss={attempt.dismissError} />
@@ -63,5 +60,29 @@ export function Answer({ question: q }: { question: Question }) {
         </div>
       )}
     </div>
+  );
+}
+
+function Review({ marked, toggle }: ReviewProps) {
+  const control = usePress<HTMLLabelElement>(true);
+  const [stamped, stamp] = useState(false);
+
+  return (
+    <label
+      className="button pr-review"
+      ref={control}
+      data-motion={stamped || undefined}
+    >
+      <input
+        type="checkbox"
+        checked={marked}
+        onChange={(event) => {
+          stamp(true);
+          toggle(event.target.checked);
+        }}
+      />
+      <AtlasIcon name={marked ? "check" : "bookmark"} size={16} />
+      Revisar depois
+    </label>
   );
 }

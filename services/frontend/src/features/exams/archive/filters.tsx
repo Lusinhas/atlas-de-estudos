@@ -12,32 +12,30 @@ export function Filters({ url, boards }: { url: URL; boards: Institution[] }) {
   const applied = clearState(url.searchParams, ["busca", "anos", "instituicoes"]);
 
   return (
-    <form action="/provas" className="window pr-form" data-catalog-filter data-filters>
-      <div className="window-body">
-        <Institutions url={url} items={boards} />
-        <div className="pr-fields">
-          <Field
-            name="busca"
-            label="Pesquisar"
-            initial={get("busca")}
-            placeholder="Título, edição ou caderno"
-          />
-          <Field
-            label="Ano"
-            name="anos"
-            placeholder="Todos os anos"
-            initial={get("anos")}
-          />
-          <div className="pr-actions">
-            <button type="submit" className="button primary">
-              Procurar provas
-            </button>
-            <a href="/provas" className="button quiet" data-clear={applied}>
-              Limpar filtros
-            </a>
-          </div>
+    <form action="/provas" className="pr-toolbar" data-catalog-filter data-filters>
+      <div className="pr-fields">
+        <Field
+          name="busca"
+          label="Pesquisar"
+          initial={get("busca")}
+          placeholder="Título, edição ou caderno"
+        />
+        <Field
+          label="Ano"
+          name="anos"
+          placeholder="Todos os anos"
+          initial={get("anos")}
+        />
+        <div className="pr-actions">
+          <button type="submit" className="button primary">
+            Procurar provas
+          </button>
+          <a href="/provas" className="button quiet" data-clear={applied}>
+            Limpar filtros
+          </a>
         </div>
       </div>
+      <Institutions url={url} items={boards} />
     </form>
   );
 }
@@ -66,9 +64,7 @@ function Institutions({ url, items }: { url: URL; items: Institution[] }) {
                 value={item.slug}
                 defaultChecked={selected.has(item.slug)}
               />
-              <span className="pr-institution-mark" aria-hidden="true">
-                <AtlasIcon name="check" size={16} />
-              </span>
+              <AtlasIcon name="check" size={16} />
               {item.shortName || item.slug}
             </label>
           ))}

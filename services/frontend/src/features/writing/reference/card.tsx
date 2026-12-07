@@ -5,16 +5,16 @@ import { Content } from "./content";
 export function ReferenceCard({ item }: { item: Reference }) {
   return (
     <details className="disclosure wr-ref" data-panel-colors>
-      <summary className="list-row">
+      <summary>
         <span className="wr-ref-title">
+          <strong>{item.name}</strong>
           {item.author && (
-            <span className="meta">
+            <span className="pr-line">
               <span>{item.author}</span>
             </span>
           )}
-          <strong>{item.name}</strong>
         </span>
-        <span className="button small wr-fold" aria-hidden="true">
+        <span className="wr-fold" aria-hidden="true">
           <AtlasIcon name="down" size={16} />
         </span>
       </summary>

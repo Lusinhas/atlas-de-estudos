@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
+import { Block } from "~/features/practice/layout";
 import { AtlasIcon, Toast } from "~/ui/elements";
 import type { Question } from "./question";
 
@@ -44,12 +45,8 @@ export function Notes({ q, href }: { q: Question; href: string }) {
   }
 
   return (
-    <section className="window pr-notes">
-      <h2 className="window-title">
-        <AtlasIcon name="annotation" size={16} />
-        Minhas anotações
-      </h2>
-      <div className="window-body">
+    <Block title="Minhas anotações">
+      <div className="pr-block-body pr-notes">
         <textarea
           aria-label="Anotação sobre a questão"
           value={text}
@@ -78,6 +75,6 @@ export function Notes({ q, href }: { q: Question; href: string }) {
           dismiss={() => show(undefined)}
         />
       </div>
-    </section>
+    </Block>
   );
 }

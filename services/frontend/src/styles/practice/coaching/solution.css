@@ -1,5 +1,5 @@
 .pr-solution .disclosure {
-  --panel-open-surface: var(--overlay);
+  --panel-open-surface: var(--sunken);
 }
 
 .pr-solution summary {
@@ -8,7 +8,8 @@
   justify-content: space-between;
   gap: var(--space-3);
   min-height: 52px;
-  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-5);
+  background: var(--sunken);
   list-style: none;
   transition: background-color var(--duration-quick) var(--ease-out);
 }
@@ -18,7 +19,7 @@
 }
 
 .pr-solution summary:hover {
-  background: var(--panel-hover-surface, var(--raised));
+  background: var(--panel-hover-surface, var(--overlay));
 }
 
 .pr-solution summary:focus-visible {
@@ -26,20 +27,11 @@
 }
 
 .pr-solution [open] > summary {
-  border-bottom: 1px solid var(--line);
-  background: var(--panel-open-surface);
+  border-bottom: 1px solid var(--line-strong);
 }
 
 .pr-solution summary h2 {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
   color: var(--text);
-  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
-}
-
-.pr-solution summary h2 svg {
-  color: var(--area);
 }
 
 .pr-solution-toggle {
@@ -53,7 +45,8 @@
   box-shadow: var(--depth-key-hover);
 }
 
-.pr-solution summary:is(:active, [data-pressed]) .pr-solution-toggle {
+.pr-solution summary:active .pr-solution-toggle,
+.pr-solution summary[data-pressed] .pr-solution-toggle {
   translate: 0 2px;
   box-shadow: var(--depth-key-pressed);
 }
@@ -82,6 +75,10 @@
 }
 
 @media (max-width: 720px) {
+  .pr-solution summary {
+    padding-left: var(--space-4);
+  }
+
   .pr-solution-toggle [data-state] > span:first-child {
     position: absolute;
     width: 1px;
@@ -92,7 +89,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pr-solution summary:is(:active, [data-pressed]) .pr-solution-toggle {
+  .pr-solution summary:active .pr-solution-toggle,
+  .pr-solution summary[data-pressed] .pr-solution-toggle {
     translate: none;
   }
 }

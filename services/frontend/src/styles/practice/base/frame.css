@@ -1,33 +1,20 @@
 .practice {
-  padding-bottom: var(--space-16);
   overflow-wrap: break-word;
 }
 
-.practice .window-title :is(h2, h3) {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-width: 0;
-  font: inherit;
-  text-wrap: pretty;
-}
-
-.practice .window-title > span {
-  margin-left: auto;
+.practice .label,
+.writing .label {
   color: var(--text-faint);
-  letter-spacing: 0.02em;
-  text-align: right;
+  letter-spacing: normal;
   text-transform: none;
 }
 
-.practice .window-title svg {
-  color: var(--area);
-}
-
-.practice [data-catalog-results] {
+.practice [data-catalog-results],
+.writing [data-catalog-results] {
   scroll-margin-top: var(--space-4);
 }
 
-.practice [data-catalog-results]:focus-visible {
-  outline-offset: var(--space-2);
+.practice [data-catalog-results]:focus-visible,
+.writing [data-catalog-results]:focus-visible {
+  outline-offset: var(--space-1);
 }
