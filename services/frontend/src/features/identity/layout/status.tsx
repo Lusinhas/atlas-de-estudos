@@ -1,6 +1,6 @@
 import { type ReactNode, useEffect, useRef } from "react";
-import { Crumb } from "~/ui/common";
 import { Icon, PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 
 import { type Scene, scenes } from "./route";
 
@@ -29,7 +29,7 @@ export function IdentityPanel({ title, scene, back, step, children }: PanelProps
 
   return (
     <div ref={frame} className="wrap page identity">
-      {back ? <IdentityBack href={back} /> : <Crumb label={flow} />}
+      {back ? <IdentityBack href={back} /> : <Crumb trail={[{ label: flow }]} />}
       <PageHeader
         eyebrow={flow}
         title={title}

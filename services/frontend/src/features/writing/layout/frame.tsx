@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Crumb } from "~/ui/common";
+import { Crumb } from "~/ui/page";
 
 interface FrameProps {
   label: string;
@@ -10,7 +10,7 @@ interface FrameProps {
 export function WritingFrame({ label, back, children }: FrameProps) {
   return (
     <div className="wrap page writing" data-area="writing">
-      <Crumb label={label} href={back} />
+      <Crumb trail={[{ label, href: back }]} />
       {children}
     </div>
   );

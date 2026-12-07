@@ -1162,7 +1162,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a marca, a trilha de navegação e a tela de conteúdo indisponível.
 - [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
 - [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo da marca usado pelo componente `Brand`.
-- [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta a trilha da página e os estados de endereço inexistente ou conteúdo indisponível com a faixa de erro e os caminhos de `~/ui/page` para continuar.
+- [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta os estados de endereço inexistente ou conteúdo indisponível com a trilha da seção, a faixa de erro e os caminhos de `~/ui/page` para continuar.
 
 **[ui/content/](../../services/frontend/src/ui/content/)**
 
@@ -1243,7 +1243,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/page/](../../services/frontend/src/ui/page/)**
 
-- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a faixa de título compartilhada das páginas e a lista de caminhos das páginas de erro.
+- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas e a lista de caminhos das páginas de erro.
+- [crumb.tsx](../../services/frontend/src/ui/page/crumb.tsx) — Monta a trilha "Caminho da página" a partir de Início com os passos recebidos. Cada passo com endereço vira link, e o último sem endereço recebe `aria-current="page"`.
 - [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
 - [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, com ícone, título, descrição e seta.
 

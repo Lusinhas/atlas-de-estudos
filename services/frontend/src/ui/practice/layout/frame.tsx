@@ -1,6 +1,6 @@
 import { createContext, type ReactNode, useContext } from "react";
-import { Crumb } from "~/ui/common";
 import { PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 import { webAddress } from "./text";
 
 export const PracticeArea = createContext<string | undefined>(undefined);
@@ -16,7 +16,7 @@ export function Frame({ label, back, children }: FrameProps) {
 
   return (
     <div className="wrap page practice" data-area={area}>
-      <Crumb label={label} href={back} />
+      <Crumb trail={[{ label, href: back }]} />
       {children}
     </div>
   );

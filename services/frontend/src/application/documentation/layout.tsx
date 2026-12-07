@@ -1,8 +1,8 @@
 import { StyleSheets } from "~/application/server/preload";
-import { Crumb } from "~/ui/common";
 import { Icon, PageHeader } from "~/ui/elements";
 import { Footer } from "~/ui/footer";
 import { Header } from "~/ui/header";
+import { Crumb } from "~/ui/page";
 
 const summary = "Consulte as operações públicas de leitura e prática do acervo.";
 const address = new URL("https://atlas.local/api/docs");
@@ -40,7 +40,7 @@ export function Layout({ restricted }: { restricted: boolean }) {
 function Reference() {
   return (
     <div className="wrap page api-docs">
-      <Crumb label="Documentação da API" />
+      <Crumb trail={[{ label: "Documentação da API" }]} />
       <PageHeader
         eyebrow="Integração"
         title="Documentação da API"
