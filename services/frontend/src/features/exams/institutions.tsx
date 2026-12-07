@@ -1,6 +1,6 @@
 import type { Institution } from "~/features/practice/transport";
 import { clearInstitutions, selectedInstitutions } from "~/ui/catalog/query";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 export function Institutions({ url, items }: { url: URL; items: Institution[] }) {
   const selected = selectedInstitutions(url);
@@ -8,7 +8,7 @@ export function Institutions({ url, items }: { url: URL; items: Institution[] })
 
   return (
     <fieldset className="pr-institution-group">
-      <legend>Filtrar por instituição</legend>
+      <legend className="label">Filtrar por instituição</legend>
       {items.length ? (
         <div className="pr-institution-options">
           <a
@@ -27,14 +27,14 @@ export function Institutions({ url, items }: { url: URL; items: Institution[] })
                 defaultChecked={selected.has(item.slug)}
               />
               <span className="pr-institution-mark" aria-hidden="true">
-                <Icon name="check" size={12} />
+                <AtlasIcon name="check" size={12} />
               </span>
               {item.shortName || item.slug}
             </label>
           ))}
         </div>
       ) : (
-        <span className="pr-institution-empty">Nenhuma instituição no acervo</span>
+        <span className="muted">Nenhuma instituição no acervo</span>
       )}
     </fieldset>
   );
