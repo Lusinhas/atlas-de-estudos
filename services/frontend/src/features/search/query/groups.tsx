@@ -1,5 +1,5 @@
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { pageLimit, type Result, starters } from "./model";
 
 const areas: Record<string, string> = {
@@ -30,7 +30,7 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
               href={`/questoes?busca=${encodeURIComponent(term)}`}
             >
               Ver todas as questões
-              <AtlasIcon name="arrow" size={16} />
+              <Icon name="arrow" size={16} />
             </a>
           )}
         </header>
@@ -56,13 +56,13 @@ function Entry({ item }: { item: Result }) {
       href={item.href}
     >
       <span className={`cue ${item.icon}`}>
-        <AtlasIcon name={item.icon} size={16} />
+        <Icon name={item.icon} size={16} />
       </span>
       <span className="search-copy">
         <small>{item.caption ?? item.meta}</small>
         <h3>{question ? <Prose compact="result" text={item.title} /> : item.title}</h3>
       </span>
-      <AtlasIcon name="arrow" size={16} />
+      <Icon name="arrow" size={16} />
     </a>
   );
 }

@@ -1,7 +1,7 @@
 import { useId } from "react";
 import { display, type FieldName, labels } from "~/features/editor/fields";
 import type { Row } from "~/features/editor/session/state";
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 export function Conflict({
   remote,
@@ -21,7 +21,7 @@ export function Conflict({
         <details className="disclosure editor-remote">
           <summary>
             Ver versão atual
-            <AtlasIcon name="down" size={16} />
+            <Icon name="down" size={16} />
           </summary>
           <div className="disclosure-content">
             <dl>

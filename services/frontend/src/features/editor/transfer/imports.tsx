@@ -1,7 +1,7 @@
 import { type FormEvent, useId, useRef, useState } from "react";
 import { Progress } from "~/features/editor/controls";
 import { useAction } from "~/features/editor/session";
-import { AtlasIcon, Toast, usePress } from "~/ui/elements";
+import { Icon, Toast, usePress } from "~/ui/elements";
 import { ImportBatch, sendVolume } from "./upload";
 
 export function Imports({ token }: { token: string }) {
@@ -42,7 +42,7 @@ export function Imports({ token }: { token: string }) {
   return (
     <section className="window editor-transfer-panel" aria-labelledby={`${id}-title`}>
       <h2 className="window-title" id={`${id}-title`}>
-        <AtlasIcon name="externalFile" size={16} />
+        <Icon name="externalFile" size={16} />
         Importar pacote
       </h2>
       <div className="window-body">
@@ -58,7 +58,7 @@ export function Imports({ token }: { token: string }) {
           >
             <span className="label">Arquivo do acervo</span>
             <strong>
-              <AtlasIcon name="externalFile" size={16} />
+              <Icon name="externalFile" size={16} />
               Escolher arquivos
             </strong>
             <small>{names || "Nenhum arquivo selecionado"}</small>

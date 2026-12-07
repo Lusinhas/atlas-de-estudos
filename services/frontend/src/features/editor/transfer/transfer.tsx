@@ -1,6 +1,6 @@
 import { useId, useState } from "react";
 import { request, useAction } from "~/features/editor/session";
-import { AtlasIcon, Toast, usePress } from "~/ui/elements";
+import { Icon, Toast, usePress } from "~/ui/elements";
 import { Imports } from "./imports";
 
 interface Part {
@@ -46,7 +46,7 @@ function Exports({ token }: { token: string }) {
       aria-labelledby={`${panel}-title`}
     >
       <h2 className="window-title" id={`${panel}-title`}>
-        <AtlasIcon name="download" size={16} />
+        <Icon name="download" size={16} />
         Exportar acervo
       </h2>
       <div className="window-body">
@@ -88,7 +88,7 @@ function Volumes({ parts }: { parts: Part[] }) {
       {parts.map((part) => (
         <li key={part.url}>
           <a className="list-row" href={part.url} download={part.filename}>
-            <AtlasIcon name="download" size={16} />
+            <Icon name="download" size={16} />
             <span>{part.filename}</span>
             {part.count != null && <small>{part.count} registros</small>}
           </a>

@@ -1,6 +1,6 @@
 import type { Api, PageProps } from "~/application/routing";
 import { Crumb } from "~/ui/common";
-import { AtlasIcon, PageHeader } from "~/ui/elements";
+import { Icon, PageHeader } from "~/ui/elements";
 import { Groups, Starters } from "./groups";
 import { pageLimit, type Result, search } from "./model";
 
@@ -32,7 +32,7 @@ export function SearchPage({ url, data }: PageProps) {
               Tema ou palavra
             </label>
             <div className="search-command">
-              <AtlasIcon name="search" size={16} />
+              <Icon name="search" size={16} />
               <input
                 id="search-term"
                 name="busca"

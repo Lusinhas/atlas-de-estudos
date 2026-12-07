@@ -3,7 +3,7 @@ import { request } from "~/features/editor/session/request";
 import { Action } from "~/features/identity/controls";
 import { Credentials } from "~/features/identity/screen/register";
 import { roles } from "~/features/identity/session";
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { type Student, situation } from "./model";
 
 export function NewAccount({ token }: { token: string }) {
@@ -58,7 +58,7 @@ export function ManagedAccount({
       <details className="disclosure access-edit">
         <summary>
           Editar acesso
-          <AtlasIcon name="down" size={16} />
+          <Icon name="down" size={16} />
         </summary>
         <div className="disclosure-content">
           <Action label="Atualizar conta" perform={update}>

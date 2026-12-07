@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { read } from "~/features/identity/session";
+import type { Selection } from "~/features/identity/setup";
 import { Icon } from "~/ui/elements";
 
-import type { Selection } from "./enrollment";
 import { Passkeys } from "./passkeys";
 
 export interface Methods {

@@ -1,22 +1,10 @@
-import type { ReactNode } from "react";
 import { Secret } from "~/features/identity/controls";
 import { Code } from "~/features/identity/totp";
 import { ButtonLink, Icon, usePress } from "~/ui/elements";
 
-type Tone = "success" | "warning" | "danger";
-
-interface StatusProps {
-  heading: string;
-  tone: Tone;
-  children: ReactNode;
-}
+import { RecoveryStatus } from "./status";
 
 const recoveryLink = "/?conta=recuperar";
-const marks: Record<Tone, string> = {
-  success: "mailed",
-  warning: "info",
-  danger: "error",
-};
 
 export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp" }) {
   return (
@@ -75,34 +63,10 @@ export function RecoveryProblem({ retry }: { retry?: () => void }) {
   );
 }
 
-export function RecoveryStatus({ heading, tone, children }: StatusProps) {
-  return (
-    <div
-      className={`notice ${tone} recovery-status identity-step`}
-      role={tone === "success" ? "status" : "alert"}
-    >
-      <Icon name={marks[tone]} size={16} />
-      <div>
-        <h2>{heading}</h2>
-        <p>{children}</p>
-      </div>
-    </div>
-  );
-}
-
 export function RecoveryPending() {
   return (
     <p className="recovery-progress" role="status">
       <span className="loading-dots">Verificando o link de recuperação</span>
     </p>
-  );
-}
-
-export function RecoveryUnavailable() {
-  return (
-    <RecoveryStatus heading="Recuperação indisponível" tone="warning">
-      A recuperação por e-mail não está disponível nesta instalação. Se precisar de
-      ajuda, fale com a equipe responsável.
-    </RecoveryStatus>
   );
 }

@@ -28,7 +28,6 @@
 .identity-visual img {
   width: 256px;
   height: 256px;
-  image-rendering: pixelated;
 }
 
 @media (max-width: 860px) {

@@ -58,11 +58,6 @@
 }
 
 @media (max-width: 720px) {
-  .account-settings {
-    --control-height: 2.75rem;
-    --control-compact: 2.75rem;
-  }
-
   .account-main {
     gap: var(--space-8);
   }

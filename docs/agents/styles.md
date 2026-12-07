@@ -53,9 +53,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [account/](../../services/frontend/src/styles/account/)
 
 - [index.ts](../../services/frontend/src/styles/account/index.ts) — Reúne as folhas da página Minha conta.
-- [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza a página em duas colunas, os cabeçalhos das seções e o tamanho dos controles em telas de toque.
+- [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza a página em duas colunas, os cabeçalhos das seções, o estado dos métodos e o espaçamento das telas estreitas.
 - [profile.css](../../services/frontend/src/styles/account/profile.css) — Apresenta o avatar pixelado, a identificação, o cargo e as ações da coluna de perfil em cada largura.
-- [cards.css](../../services/frontend/src/styles/account/cards.css) — Agrupa os cartões expansíveis de nome de usuário e senha com resumo, estados de pressão e transição de abertura.
+- [cards.css](../../services/frontend/src/styles/account/cards.css) — Desenha o resumo dos cartões expansíveis de nome de usuário e senha com estados de passagem e pressão, a seta giratória e o formulário aberto.
 - [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta os métodos de verificação, as passkeys cadastradas e o carregamento do inventário.
 
 ## [enrollment/](../../services/frontend/src/styles/enrollment/)
@@ -110,8 +110,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [editor/tools/](../../services/frontend/src/styles/editor/tools/)
 
-- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne contas, pistas e auditoria.
-- [access.css](../../services/frontend/src/styles/editor/tools/access.css) — Organiza políticas de acesso, criação de contas e a lista de estudantes com edição expansível.
+- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne as políticas de acesso, as contas, as pistas e a auditoria.
+- [access.css](../../services/frontend/src/styles/editor/tools/access.css) — Organiza as políticas de acesso e a criação de contas em duas colunas, com as opções travadas pelo ambiente, e as empilha quando o conteúdo fica estreito.
+- [accounts.css](../../services/frontend/src/styles/editor/tools/accounts.css) — Apresenta a lista de contas com identidade, cargos e a edição expansível de cada estudante.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Mostra o enunciado fixo ao lado das pistas numeradas e o aviso da versão atual.
 - [audit.css](../../services/frontend/src/styles/editor/tools/audit.css) — Apresenta o histórico em tabela de colunas fixas, com cabeçalho destacado e identificadores em mono numa só linha, inclusive no celular.
 

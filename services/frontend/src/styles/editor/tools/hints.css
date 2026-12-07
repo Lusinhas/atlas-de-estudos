@@ -10,10 +10,6 @@
   top: var(--space-4);
 }
 
-.hint-reference .window-title > .tag {
-  margin-left: auto;
-}
-
 .hint-reference .rich {
   color: var(--text);
   font-size: var(--size-body);
@@ -30,7 +26,6 @@
 .hint-steps {
   display: grid;
   gap: var(--space-5);
-  margin: 0;
   padding: 0;
   list-style: none;
 }

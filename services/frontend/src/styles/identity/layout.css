@@ -62,8 +62,6 @@
 
 @media (max-width: 720px) {
   .identity {
-    --control-height: 2.75rem;
-    --control-compact: 2.75rem;
     padding-block: var(--space-4) var(--space-8);
   }
 

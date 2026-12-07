@@ -10,7 +10,6 @@
   padding: var(--space-3);
   color: var(--text);
   list-style: none;
-  cursor: pointer;
   transition: background-color var(--duration-quick) var(--ease-out);
 }
 

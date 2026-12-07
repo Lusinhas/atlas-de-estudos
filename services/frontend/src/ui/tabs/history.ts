@@ -1,93 +1,30 @@
-const originKey = "atlas:tab-origin";
+const departureKey = "atlas:tab-origin";
 
 export function previousTab(links: HTMLAnchorElement[], selected: HTMLAnchorElement) {
-  return linkFor(
+  const departed = takeDeparture(selected.pathname);
+  const source = linkFor(
     links,
-    takeOrigin(selected.pathname) ||
-      window.navigation?.activation?.from?.url ||
-      document.referrer,
+    window.navigation?.activation?.from?.url || document.referrer,
   );
-}
 
-export function watchTabNavigation(
-  rail: HTMLElement,
-  links: HTMLAnchorElement[],
-  selected: HTMLAnchorElement,
-  paint: (active: HTMLAnchorElement, moving?: boolean) => void,
-) {
-  const navigation = window.navigation;
-  const restore = () => paint(selected);
-  const shown = (event: PageTransitionEvent) => {
-    if (event.persisted) {
-      restore();
-    }
-  };
-  const follow = (event: NavigateEvent) => {
-    if (
-      !event.canIntercept ||
-      event.destination.sameDocument ||
-      event.downloadRequest
-    ) {
-      return;
-    }
-
-    const next = linkFor(links, event.destination.url);
-    if (next && next !== selected) {
-      select(next);
-      event.signal.addEventListener(
-        "abort",
-        () => {
-          takeOrigin(next.pathname);
-          restore();
-        },
-        { once: true },
-      );
-    }
-  };
-  const click = (event: MouseEvent) => {
-    const link = event.target instanceof Element && event.target.closest("a[href]");
-    if (
-      link instanceof HTMLAnchorElement &&
-      link !== selected &&
-      !event.defaultPrevented &&
-      !event.button &&
-      !event.ctrlKey &&
-      !event.metaKey &&
-      !event.altKey &&
-      !event.shiftKey
-    ) {
-      select(link);
-    }
-  };
-
-  function select(next: HTMLAnchorElement) {
-    try {
-      sessionStorage.setItem(
-        originKey,
-        JSON.stringify([selected.pathname, next.pathname]),
-      );
-    } catch {}
-
-    paint(next, true);
+  if (departed && (!source || source.pathname === departed)) {
+    return undefined;
   }
 
-  navigation?.addEventListener("navigate", follow);
-  if (!navigation) {
-    rail.addEventListener("click", click);
-  }
-  window.addEventListener("pageshow", shown);
-  return () => {
-    navigation?.removeEventListener("navigate", follow);
-    rail.removeEventListener("click", click);
-    window.removeEventListener("pageshow", shown);
-  };
+  return source;
 }
 
-function takeOrigin(destination: string): string | undefined {
+export function rememberDeparture(from: string, to: string) {
   try {
-    const stored = sessionStorage.getItem(originKey);
+    sessionStorage.setItem(departureKey, JSON.stringify([from, to]));
+  } catch {}
+}
+
+export function takeDeparture(destination: string): string | undefined {
+  try {
+    const stored = sessionStorage.getItem(departureKey);
     if (stored) {
-      sessionStorage.removeItem(originKey);
+      sessionStorage.removeItem(departureKey);
       const [from, to] = JSON.parse(stored);
       if (to === destination && typeof from === "string") {
         return from;
@@ -96,7 +33,7 @@ function takeOrigin(destination: string): string | undefined {
   } catch {}
 }
 
-function linkFor(links: HTMLAnchorElement[], address?: string | null) {
+export function linkFor(links: HTMLAnchorElement[], address?: string | null) {
   const url = address && URL.parse(address, location.href);
   if (url) {
     return links.find(

@@ -1,5 +1,5 @@
 import { type EditorState, request, useAction } from "~/features/editor/session";
-import { AtlasIcon, Icon, PanelSummary, Toast } from "~/ui/elements";
+import { Icon, PanelSummary, Toast } from "~/ui/elements";
 import { Account } from "./password";
 
 export function EditorAccount({
@@ -34,7 +34,7 @@ export function EditorAccount({
             <small>{state.studentSession ? "Minha conta" : "Conta editorial"}</small>
             <strong>{state.username}</strong>
           </span>
-          <AtlasIcon name="down" size={16} />
+          <Icon name="down" size={16} />
         </PanelSummary>
         <div className="disclosure-content">
           <div className="editor-account-body">

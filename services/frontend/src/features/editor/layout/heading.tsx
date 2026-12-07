@@ -7,7 +7,7 @@ import {
 } from "~/features/editor/navigation";
 import { recordDisplay } from "~/features/editor/records/display";
 import type { EditorState } from "~/features/editor/session";
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 const home: Step = { label: "Área editorial", href: "/admin" };
 const creatable = new Set<string>(collections);
@@ -18,7 +18,7 @@ export function Actions({ state }: { state: EditorState }) {
     return (
       <div className="actions">
         <a className="button" href="#estudantes">
-          <AtlasIcon name="down" size={16} />
+          <Icon name="down" size={16} />
           Ver contas de estudantes
         </a>
       </div>

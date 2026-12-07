@@ -15,7 +15,6 @@
   color: var(--text);
   font: var(--weight-strong) var(--size-ui) / 1.2 var(--font-text);
   list-style: none;
-  cursor: pointer;
   transition: background-color var(--duration-quick) var(--ease-out);
 }
 

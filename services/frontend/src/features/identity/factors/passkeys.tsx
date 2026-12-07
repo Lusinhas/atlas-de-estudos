@@ -1,6 +1,6 @@
+import type { Selection } from "~/features/identity/setup";
 import { Icon } from "~/ui/elements";
 
-import type { Selection } from "./enrollment";
 import type { Methods } from "./registry";
 
 interface PasskeysProps {
