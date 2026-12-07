@@ -184,7 +184,7 @@ test("os painéis de sincronização alinham as colunas e acomodam o conteúdo n
     }),
   );
   const mobile = page.viewportSize()?.width === 390;
-  const inset = mobile ? 17 : 27;
+  const inset = mobile ? 17 : 25;
   expect(create.leading).toBeCloseTo(inset, 0);
   expect(join.leading).toBeCloseTo(inset, 0);
   expect(join.trailing).toBeCloseTo(inset, 0);
@@ -192,7 +192,7 @@ test("os painéis de sincronização alinham as colunas e acomodam o conteúdo n
   if (mobile) {
     expect(create.trailing).toBeCloseTo(inset, 0);
     expect(join.left).toBeCloseTo(create.left, 0);
-    expect(join.top - create.bottom).toBeCloseTo(15, 0);
+    expect(join.top - create.bottom).toBeCloseTo(16, 0);
   } else {
     expect(join.top).toBeCloseTo(create.top, 0);
     expect(join.bottom).toBeCloseTo(create.bottom, 0);

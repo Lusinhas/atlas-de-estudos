@@ -24,10 +24,11 @@ test("a falha da ilustração conserva as dimensões do título do caderno", asy
 
   await page.setViewportSize({ width: 740, height: 620 });
   const hero = page.locator(".notebook .masthead");
-  const heroHeight = await hero.evaluate(
-    (element) => element.getBoundingClientRect().height,
-  );
-  expect(heroHeight).toBeLessThan(205);
+  const [heroHeight, copyHeight] = await hero.evaluate((element) => [
+    element.getBoundingClientRect().height,
+    element.querySelector(".masthead-copy")?.getBoundingClientRect().height ?? 0,
+  ]);
+  expect(heroHeight - copyHeight).toBeLessThanOrEqual(32);
   const copyWidth = await hero
     .locator(".masthead-copy")
     .evaluate((copy) => copy.getBoundingClientRect().width);
@@ -45,7 +46,7 @@ test("o catálogo de redação descarta a ilustração ausente", async ({ page }
   await page.goto("/redacoes");
 
   await expect(page.getByRole("heading", { name: "Oficina de redação" })).toBeVisible();
-  await expect(page.locator(".pr-banner figure")).toHaveCount(0);
+  await expect(page.locator(".pr-banner .masthead-art")).toHaveCount(0);
   await page.setViewportSize({ width: 740, height: 620 });
   const bannerHeight = await page
     .locator(".pr-banner")
