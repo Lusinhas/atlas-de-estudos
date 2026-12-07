@@ -1195,7 +1195,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/filters/bar/](../../services/frontend/src/ui/filters/bar/)**
 
 - [index.ts](../../services/frontend/src/ui/filters/bar/index.ts) — Expõe a barra de filtros e o menu de cada filtro.
-- [bar.tsx](../../services/frontend/src/ui/filters/bar/bar.tsx) — Monta o formulário numa caixa com a busca de lupa interna, os botões dos filtros, **Mais filtros**, o botão **Filtros** do celular, o total, **Limpar filtros**, as etiquetas aplicadas, a folha, os parâmetros preservados e a região que anuncia o novo total.
+- [bar.tsx](../../services/frontend/src/ui/filters/bar/bar.tsx) — Monta o formulário numa caixa com a busca de lupa interna, os botões dos filtros, **Mais filtros**, o botão **Filtros** do celular, **Limpar filtros**, as etiquetas aplicadas, a folha, os parâmetros preservados e o total, guardado fora da vista para a região que o anuncia depois de cada atualização.
 - [menu.tsx](../../services/frontend/src/ui/filters/bar/menu.tsx) — Desenha o botão de um filtro com o valor escolhido, o botão de remover acoplado e o menu ancorado da Popover API.
 - [options.tsx](../../services/frontend/src/ui/filters/bar/options.tsx) — Lista as opções do menu como links com a consulta inteira, a marca na escolhida, as contagens e, nas listas longas, a busca e o aviso de nenhuma opção.
 
@@ -1207,11 +1207,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/filters/parts/](../../services/frontend/src/ui/filters/parts/)**
 
-- [index.ts](../../services/frontend/src/ui/filters/parts/index.ts) — Expõe as etiquetas, os campos, a busca e o resumo da barra.
+- [index.ts](../../services/frontend/src/ui/filters/parts/index.ts) — Expõe as etiquetas, a ação de limpar, os campos e a busca da barra.
 - [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor.
 - [fields.tsx](../../services/frontend/src/ui/filters/parts/fields.tsx) — Oferece a seleção e o campo de texto com rótulo visível para **Mais filtros** e os campos ocultos que preservam parâmetros no envio sem JavaScript.
 - [search.tsx](../../services/frontend/src/ui/filters/parts/search.tsx) — Desenha a busca com a lupa dentro do campo, enviada pela tecla Enter.
-- [summary.tsx](../../services/frontend/src/ui/filters/parts/summary.tsx) — Mostra o total de resultados e **Limpar filtros** quando há algum filtro ou busca.
+- [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles, mostrada quando há algum filtro ou busca.
 
 **[ui/filters/client/](../../services/frontend/src/ui/filters/client/)**
 
