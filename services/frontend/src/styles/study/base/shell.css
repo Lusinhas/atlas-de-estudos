@@ -6,6 +6,21 @@
   margin-top: 0;
 }
 
+.st-section:has(> .st-directory) {
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+}
+
+.st-section:has(> .st-directory) > .section-head {
+  align-items: center;
+  margin: 0;
+  padding: var(--space-3) var(--space-5);
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--sunken);
+}
+
 .st-notice {
   margin-top: var(--space-4);
 }

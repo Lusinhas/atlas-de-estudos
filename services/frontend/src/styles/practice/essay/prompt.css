@@ -41,5 +41,5 @@
 
 .wr-prompts li::marker {
   color: var(--area);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }

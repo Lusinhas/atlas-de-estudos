@@ -4,6 +4,7 @@ import type { Snapshot } from "~/application/routing";
 import { isListing } from "~/application/routing/catalog";
 import { watchAccess } from "~/features/identity/access";
 import { hydrateListing } from "~/ui/catalog";
+import { watchConnection } from "~/ui/header";
 import { Atlas } from "./app";
 import { entryMotion } from "./motion";
 import { view } from "./view";
@@ -17,6 +18,7 @@ if (payload?.textContent && root) {
   const page: Snapshot = JSON.parse(payload.textContent);
   watchAccess(!!page.student?.restricted, !!page.student?.id);
   entryMotion();
+  watchConnection();
 
   if (isListing(page)) {
     hydrateListing(root);

@@ -9,8 +9,8 @@
   gap: var(--space-1) var(--space-3);
   padding: var(--space-1);
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-l);
-  background: var(--surface);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
   box-shadow: 0 calc(-1 * var(--space-3) - 1px) 0 var(--canvas);
 }
 

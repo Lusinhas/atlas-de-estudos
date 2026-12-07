@@ -24,7 +24,7 @@
 
 .st-paging .button {
   min-width: 36px;
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }
 
 .st-paging .button[aria-current],
@@ -37,7 +37,7 @@
 
 .st-paging > span {
   color: var(--text-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }
 
 .st-art img {

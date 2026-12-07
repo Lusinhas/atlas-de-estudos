@@ -346,9 +346,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/contents/](../../services/frontend/src/styles/study/contents/)
 
-- [index.ts](../../services/frontend/src/styles/study/contents/index.ts) — Carrega o menu do sumário e suas entradas.
+- [index.ts](../../services/frontend/src/styles/study/contents/index.ts) — Carrega o menu do sumário, suas entradas e o sumário da coluna lateral.
 - [entries.css](../../services/frontend/src/styles/study/contents/entries.css) — Numera as entradas do sumário com algarismos tabulares, recua os níveis de profundidade e amplia os alvos no celular.
 - [menu.css](../../services/frontend/src/styles/study/contents/menu.css) — Abre o sumário em um popover ancorado ao botão, com entrada curta e posição alternativa quando falta espaço.
+- [outline.css](../../services/frontend/src/styles/study/contents/outline.css) — Mostra o sumário fixo na coluna lateral a partir de 961 px e esconde o botão do popover nessas larguras.
 
 ### [study/course/](../../services/frontend/src/styles/study/course/)
 
@@ -435,14 +436,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/tokens/index.ts) — Carrega os tokens de cor, tipografia, espaço e movimento antes de qualquer regra que os consome.
 - [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define as superfícies azul-carvão, as linhas, os textos, a escala de azul, os estados e a cor de cada área de estudo exposta por `data-area`.
-- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans, IBM Plex Mono e Jersey 15 e a escala tipográfica, com títulos em múltiplos de 27 px.
+- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans, Pixelify Sans, Jersey 15 e a monoespaçada do sistema e a escala tipográfica, com títulos em múltiplos de 27 px e rótulos de 14 e 16 px.
 - [space.css](../../services/frontend/src/styles/ui/tokens/space.css) — Fixa espaçamentos, raios, largura da página, alturas de controle, relevos de tecla e de janela e o padrão pontilhado das transições.
 - [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas e durações e zera todas as durações quando a pessoa prefere movimento reduzido.
 
 ### [ui/document/](../../services/frontend/src/styles/ui/document/)
 
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
-- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica, IBM Plex Mono e Jersey 15 com troca imediata e intervalos Unicode latinos.
+- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica, Pixelify Sans variável e Jersey 15 com troca imediata e intervalos Unicode latinos.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
 - [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco âmbar, oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Desenha a faixa segmentada de carregamento e os quadros-chave compartilhados de entrada.
@@ -460,16 +461,27 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/surfaces/index.ts) — Carrega painéis, sobreposições, tabelas e mensagens de estado.
 - [panel.css](../../services/frontend/src/styles/ui/surfaces/panel.css) — Define painéis, janelas com barra de título e cartões que se erguem com sombra rígida ao receber o ponteiro.
 - [overlay.css](../../services/frontend/src/styles/ui/surfaces/overlay.css) — Anima a entrada e a saída das janelas modais e do fundo pontilhado e estiliza as dicas flutuantes.
-- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas, listas com divisórias e linhas de metadados em fonte monoespaçada.
+- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas, listas com divisórias e linhas de metadados em fonte pixelada.
 - [feedback.css](../../services/frontend/src/styles/ui/surfaces/feedback.css) — Desenha barras de progresso segmentadas, esqueletos de carregamento, avisos por tom e reticências animadas.
 
 ### [ui/page/](../../services/frontend/src/styles/ui/page/)
 
 - [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, divisão com coluna lateral, cabeçalhos de seção e colunas fixas.
-- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Compõe o caminho da página e a abertura com indicador de área, título pixelado, descrição e arte em janela.
+- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Define o respiro da página e o caminho com links e separadores.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
 - [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios, as páginas de erro, a nitidez das ilustrações e a entrada escalonada de itens.
+
+### [ui/band/](../../services/frontend/src/styles/ui/band/)
+
+- [index.ts](../../services/frontend/src/styles/ui/band/index.ts) — Carrega a faixa de título e a área da arte. Vem logo depois da página na cascata, para que a faixa prevaleça sobre o respiro e o caminho.
+- [title.css](../../services/frontend/src/styles/ui/band/title.css) — Une o caminho e a abertura numa faixa de borda a borda no tom da área, com texto centralizado na vertical, ritmo fixo e borda inferior `--dither-edge`.
+- [media.css](../../services/frontend/src/styles/ui/band/media.css) — Dimensiona a arte da faixa em 128 px e adapta título, descrição e capa ao celular.
+
+### [ui/status/](../../services/frontend/src/styles/ui/status/)
+
+- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega a linha de estado.
+- [status.css](../../services/frontend/src/styles/ui/status/status.css) — Desenha a linha de estado com o LED verde de conexão e troca a mensagem e a cor para âmbar quando a raiz recebe `data-offline`.
 
 ### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
 
@@ -480,8 +492,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
 - [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a faixa da marca, as abas, o menu móvel e o campo de busca.
-- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Distribui marca, busca e atalhos pessoais na primeira faixa e reduz os atalhos ao caderno nas telas estreitas.
-- [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Desenha as abas e a marca de seleção em vídeo invertido com os tokens `--select` e `--select-ink`, deslizando com `translate` e `scale` até o destino durante a navegação.
+- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos pessoais numa caixa com borda, reduzindo os atalhos ao caderno nas telas estreitas.
+- [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Divide a faixa de seções igualmente numa caixa com borda e desenha as abas e a marca de seleção em vídeo invertido com os tokens `--select` e `--select-ink`, deslizando com `translate` e `scale` até o destino durante a navegação.
 - [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas.
 - [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito.
 

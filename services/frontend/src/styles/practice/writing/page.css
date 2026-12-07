@@ -23,7 +23,7 @@
   padding-inline: 0;
   border-top-style: dashed;
   color: var(--text-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }
 
 .wr-fold.button {

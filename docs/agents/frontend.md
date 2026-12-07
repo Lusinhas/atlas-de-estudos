@@ -721,8 +721,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/screen/](../../services/frontend/src/features/reading/screen/)**
 
 - [index.ts](../../services/frontend/src/features/reading/screen/index.ts) — Expõe o componente da página de leitura de uma aula.
+- [lesson.tsx](../../services/frontend/src/features/reading/screen/lesson.tsx) — Escolhe o conteúdo do modo aberto: teoria com pilotos, exemplos, exercícios ou aula rápida.
 - [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém a seleção do modo de leitura sincronizada com o endereço e anima a chegada do conteúdo com os tokens de movimento.
-- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina abertura, abas, conteúdo do modo, encerramento e sequência da aula em duas colunas.
+- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina abertura, abas, conteúdo do modo e encerramento na coluna principal e reúne o sumário fixo e a sequência na coluna lateral.
 - [quick.tsx](../../services/frontend/src/features/reading/screen/quick.tsx) — Apresenta o resumo da aula ou os marcos que o estudante precisa cumprir para liberá-lo.
 
 **[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
@@ -1142,7 +1143,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, os links, a ordem das seções, o deslizamento da seleção e o comportamento do menu.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, os links, a ordem das seções, o deslizamento da seleção, o comportamento do menu e a observação da conexão.
 
 **[ui/header/motion/](../../services/frontend/src/ui/header/motion/)**
 
@@ -1155,11 +1156,17 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação.
 - [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções, os atalhos pessoais, os atalhos compactos, a ordem usada na chegada das páginas e o rótulo de retorno das páginas de erro.
 
+**[ui/header/status/](../../services/frontend/src/ui/header/status/)**
+
+- [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da conexão do aparelho.
+- [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão e remove a marca ao reconectar.
+
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
-- [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe o cabeçalho e os links de navegação.
-- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe as duas faixas, o botão **Menu** das telas estreitas e a busca interativa ou o atalho de entrada conforme a sessão.
+- [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe o cabeçalho, os links de navegação e a linha de estado.
+- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a linha de estado, as duas faixas em caixas, o botão **Menu** das telas estreitas e a busca interativa ou o atalho de entrada conforme a sessão.
 - [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza as seções e os atalhos pessoais como abas com nome acessível, dica nos atalhos compactos e estado atual.
+- [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Abre o cabeçalho com a linha de estado e as duas mensagens de conexão, alternadas pelo atributo `data-offline` sem depender da hidratação.
 
 **[ui/interaction/](../../services/frontend/src/ui/interaction/)**
 

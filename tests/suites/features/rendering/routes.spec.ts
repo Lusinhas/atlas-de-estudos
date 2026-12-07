@@ -24,11 +24,15 @@ test("a falha da ilustração conserva as dimensões do título do caderno", asy
 
   await page.setViewportSize({ width: 740, height: 620 });
   const hero = page.locator(".notebook .masthead");
-  const [heroHeight, copyHeight] = await hero.evaluate((element) => [
-    element.getBoundingClientRect().height,
-    element.querySelector(".masthead-copy")?.getBoundingClientRect().height ?? 0,
-  ]);
-  expect(heroHeight - copyHeight).toBeLessThanOrEqual(32);
+  const [heroHeight, copyHeight, padding] = await hero.evaluate((element) => {
+    const style = getComputedStyle(element);
+    return [
+      element.getBoundingClientRect().height,
+      element.querySelector(".masthead-copy")?.getBoundingClientRect().height ?? 0,
+      Number.parseFloat(style.paddingTop) + Number.parseFloat(style.paddingBottom),
+    ];
+  });
+  expect(heroHeight - copyHeight - padding).toBeLessThanOrEqual(1);
   const copyWidth = await hero
     .locator(".masthead-copy")
     .evaluate((copy) => copy.getBoundingClientRect().width);

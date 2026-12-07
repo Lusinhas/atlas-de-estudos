@@ -50,7 +50,7 @@
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-micro) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
 }
 
 .nb-connect-form > label {
@@ -67,7 +67,7 @@
 
 .nb-phrase-input {
   min-height: 6rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-code);
   letter-spacing: 0.04em;
 }
 

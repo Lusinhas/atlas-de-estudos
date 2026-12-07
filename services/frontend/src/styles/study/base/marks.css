@@ -7,7 +7,7 @@
   border-radius: var(--radius-s);
   background: var(--sunken);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-small) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
   transition:
     color var(--duration-quick) var(--ease-out),
@@ -26,16 +26,13 @@
   align-items: center;
   gap: var(--space-2);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-mono);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
   white-space: nowrap;
   transition: color var(--duration-quick) var(--ease-out);
 }
 
 .st-time {
   gap: var(--space-1);
-  letter-spacing: 0.03em;
 }
 
 a:is(:hover, :focus-visible) .st-cue {

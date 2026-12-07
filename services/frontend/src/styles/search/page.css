@@ -55,7 +55,7 @@
   align-items: center;
   gap: var(--space-3);
   color: var(--text-soft);
-  font: var(--size-small) / 1.5 var(--font-mono);
+  font: var(--size-label) / 1.5 var(--font-ui);
 }
 
 .search-status::before {

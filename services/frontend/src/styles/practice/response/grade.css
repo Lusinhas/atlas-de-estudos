@@ -32,7 +32,7 @@
   align-items: center;
   gap: var(--space-1);
   color: var(--grade);
-  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }

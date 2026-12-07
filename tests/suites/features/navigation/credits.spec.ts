@@ -62,7 +62,7 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   await expect(credits).toHaveAttribute("href", "/art/credits.txt");
   for (const [name, family] of [
     ["IBM Plex Sans", "plex"],
-    ["IBM Plex Mono", "mono"],
+    ["Pixelify Sans", "pixel"],
     ["Jersey 15", "jersey"],
   ]) {
     await expect(about.getByRole("link", { name, exact: true })).toHaveAttribute(
@@ -81,7 +81,7 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   );
   await expect(page.locator("body")).toContainText("SIL Open Font License");
 
-  for (const font of ["plex", "mono", "jersey"]) {
+  for (const font of ["plex", "pixel", "jersey"]) {
     const license = await page.request.get(`/fonts/${font}/OFL.txt`);
 
     expect(license.status()).toBe(200);

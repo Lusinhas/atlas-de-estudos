@@ -37,7 +37,7 @@
   border-radius: var(--radius-m);
   background: var(--sunken);
   color: var(--text-soft);
-  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
 }
 
 .st-milestones li > svg {

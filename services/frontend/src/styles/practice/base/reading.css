@@ -62,7 +62,7 @@
 
 .practice .pr-reading dt {
   color: var(--text-soft);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }
 
 .practice .pr-reading .pr-attribution {

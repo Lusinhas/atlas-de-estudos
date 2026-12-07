@@ -20,9 +20,9 @@ export function credits(assets: Credit[]) {
     "",
     ...lines,
     "",
-    "IBM Plex Sans, IBM Plex Mono e Jersey 15 · SIL Open Font License 1.1",
+    "IBM Plex Sans, Pixelify Sans e Jersey 15 · SIL Open Font License 1.1",
     "/fonts/plex/OFL.txt",
-    "/fonts/mono/OFL.txt",
+    "/fonts/pixel/OFL.txt",
     "/fonts/jersey/OFL.txt",
     "",
   ].join("\n");

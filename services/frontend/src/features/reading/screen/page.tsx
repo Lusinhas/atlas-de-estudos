@@ -1,22 +1,19 @@
 import { useMemo } from "react";
-import { Exercises, type Progress, useProgress } from "~/features/reading/actions";
+import { useProgress } from "~/features/reading/actions";
 import { Closing } from "~/features/reading/completion";
-import { Examples } from "~/features/reading/content";
+import { Outline } from "~/features/reading/contents";
 import {
-  type Mode,
   modesFor,
   ReaderHeader,
   Sequence,
   Tabs,
   useTextSize,
 } from "~/features/reading/layout";
-import { Circuit, Interest } from "~/features/reading/pilots";
 import type { Reading } from "~/features/reading/publication";
-import { Theory } from "~/features/reading/sections";
 import { lessonLink } from "~/features/study/routing";
 import { GroupInlineMath } from "~/ui/content/prose";
+import { Lesson } from "./lesson";
 import { useReaderMode } from "./mode";
-import { Quick } from "./quick";
 
 export function Reader({ url, data }: { url: URL; data: Reading }) {
   const { lesson } = data;
@@ -59,43 +56,11 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
             )}
           </div>
         </div>
-        <Sequence data={data} strategy={strategy} quick={mode !== "teoria"} />
+        <aside className="st-rail" aria-label="Navegação da aula">
+          {mode !== "rapida" && <Outline data={data} mode={mode} />}
+          <Sequence data={data} strategy={strategy} quick={mode !== "teoria"} />
+        </aside>
       </div>
     </GroupInlineMath>
-  );
-}
-
-interface LessonProps {
-  mode: Mode;
-  data: Reading;
-  path: string;
-  progress: Progress;
-}
-
-function Lesson({ mode, data, path, progress }: LessonProps) {
-  const { lesson } = data;
-
-  if (mode === "exemplos") {
-    return <Examples data={data} />;
-  }
-
-  if (mode === "exercicios") {
-    return <Exercises data={data} path={path} progress={progress} />;
-  }
-
-  if (mode === "rapida") {
-    return <Quick data={data} path={path} progress={progress} />;
-  }
-
-  return (
-    <>
-      {lesson.urlSlug === "exponenciais-juros-e-meia-vida" && (
-        <Interest id={lesson.id} />
-      )}
-      {lesson.urlSlug === "corrente-circuitos-e-consumo-de-energia" && (
-        <Circuit id={lesson.id} />
-      )}
-      <Theory data={data} />
-    </>
   );
 }

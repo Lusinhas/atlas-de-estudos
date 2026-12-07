@@ -71,6 +71,7 @@
 :root,
 [data-area] {
   --glow-title: 0 0 18px color-mix(in srgb, var(--area) 28%, transparent);
+  --echo-title: 0 -0.62em 0 color-mix(in srgb, var(--select) 7%, transparent);
 }
 
 :root {

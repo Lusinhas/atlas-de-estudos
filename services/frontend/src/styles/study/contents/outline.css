@@ -1,0 +1,32 @@
+.st-outline {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+}
+
+.st-outline-title {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 var(--space-4);
+  border-bottom: 1px solid var(--line);
+  background: var(--overlay);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+}
+
+.st-outline ol {
+  padding: var(--space-1);
+}
+
+@media (min-width: 961px) {
+  .st-contents-trigger {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .st-outline {
+    display: none;
+  }
+}

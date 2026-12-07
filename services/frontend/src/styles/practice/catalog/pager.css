@@ -9,7 +9,7 @@
 
 .pr-pager > p {
   color: var(--text-faint);
-  font: var(--size-small) / 1.4 var(--font-mono);
+  font: var(--size-label) / 1.4 var(--font-ui);
 }
 
 .pr-pager > p strong {
@@ -27,13 +27,13 @@
 .pr-pager > div > span {
   padding-inline: var(--space-1);
   color: var(--text-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }
 
 .pr-pager .button {
   min-width: var(--control-compact);
   padding-inline: var(--space-2);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }
 
 .pr-pager .button[aria-current] {

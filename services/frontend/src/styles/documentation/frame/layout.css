@@ -44,7 +44,7 @@ html.dark-mode {
     .model *,
     .response-col_status
   ) {
-  font-family: var(--font-mono);
+  font-family: var(--font-code);
 }
 
 #swagger-ui a {
@@ -62,5 +62,5 @@ html.dark-mode {
 
 #swagger-ui .loading-container .loading::after {
   color: var(--text-soft);
-  font-family: var(--font-mono);
+  font-family: var(--font-ui);
 }

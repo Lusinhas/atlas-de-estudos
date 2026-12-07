@@ -12,6 +12,7 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
   const { control, prepare, reset } = useToggleWidth(complete);
   const writing = useRef(false);
   const [saving, setSaving] = useState(false);
+  const [interacted, setInteracted] = useState(false);
 
   async function activate() {
     if (writing.current) {
@@ -21,6 +22,7 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
     writing.current = true;
     prepare();
     setSaving(true);
+    setInteracted(true);
     try {
       if (!(await toggle())) {
         reset();
@@ -39,6 +41,7 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
       aria-pressed={complete}
       aria-busy={saving}
       aria-disabled={saving}
+      data-motion={interacted || undefined}
       aria-label={`${complete ? "Reabrir" : "Concluir"}: ${description}`}
       onClick={activate}
     >

@@ -1,51 +1,39 @@
 .st-directory {
-  overflow: clip;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
   scroll-margin-top: var(--space-4);
-  transition: border-color var(--duration-quick) var(--ease-out);
 }
 
 .st-directory + .st-directory {
-  margin-top: var(--space-3);
-}
-
-.st-directory[open] {
-  border-color: var(--line-strong);
+  border-top: 1px solid var(--line-strong);
 }
 
 :is(.st-directory > summary, .st-row) {
   display: grid;
-  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space-4);
-  min-height: 60px;
-  padding: var(--space-3) var(--space-5);
-  transition: background-color var(--duration-quick) var(--ease-out);
+  padding: var(--space-2) var(--space-5);
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out);
 }
 
 .st-directory > summary {
+  min-height: 56px;
+  background: var(--raised);
   list-style: none;
+  cursor: pointer;
 }
 
 .st-directory > summary::-webkit-details-marker {
   display: none;
 }
 
-.st-row {
-  text-decoration: none;
-}
-
-:is(.st-directory > summary:hover, .st-directory[open] > summary, .st-row:hover) {
-  background: var(--raised);
-}
-
-:is(
-  .st-directory[open] > summary:hover,
-  .st-directory > summary:is(:active, [data-pressed])
-) {
+.st-directory > summary:hover {
   background: var(--overlay);
+}
+
+.st-directory > summary:is(:active, [data-pressed]) {
+  background: var(--line-strong);
 }
 
 :is(.st-directory > summary, .st-row):focus-visible {
@@ -61,21 +49,30 @@
   min-width: 0;
 }
 
-.st-line > strong {
+.st-directory > summary .st-line > strong {
   color: var(--text);
-  font-size: var(--size-read);
-  font-weight: var(--weight-strong);
-  line-height: var(--leading-tight);
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
+}
+
+.st-directory > summary .tag {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-faint);
 }
 
 .st-marker {
   display: grid;
+  justify-items: center;
   color: var(--area);
   font: 400 var(--display-s) / 1 var(--font-display);
+  text-shadow: 0 0 12px color-mix(in srgb, var(--area) 35%, transparent);
 }
 
 [data-unit] .st-marker {
   color: var(--text-faint);
+  text-shadow: none;
 }
 
 .st-fold {

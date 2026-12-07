@@ -56,7 +56,7 @@ export function Completion({
         onClick={activate}
       >
         <span aria-hidden="true" data-current={!complete}>
-          <Icon name="dot" size={16} />
+          <Icon name="correct" size={16} />
           {mark}
         </span>
         <span aria-hidden="true" data-current={complete}>

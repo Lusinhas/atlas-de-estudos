@@ -6,7 +6,7 @@ Os avisos transitórios das ações aparecem no canto superior direito, com um f
 
 ## Interface e navegação
 
-- Todas as páginas usam o tema escuro azul-carvão do sistema visual, com IBM Plex Sans no texto, IBM Plex Mono nos dados e rótulos e Jersey 15 nos títulos. As ilustrações das obras licenciadas aparecem como arte pixelada, e os créditos continuam no rodapé e nas perguntas frequentes.
+- Todas as páginas usam o tema escuro azul-carvão do sistema visual, com IBM Plex Sans no texto, Pixelify Sans na navegação, nos rótulos e nos metadados e Jersey 15 nos títulos. O topo de cada página traz uma linha de estado com a conexão do aparelho. As ilustrações das obras licenciadas aparecem como arte pixelada, e os créditos continuam no rodapé e nas perguntas frequentes.
 - O cabeçalho tem duas faixas. A seção atual e o atalho pessoal atual aparecem em vídeo invertido; os simulados destacam Provas. Ao escolher outra seção, a marca desliza até o destino assim que a navegação começa, continua o movimento na página nova e volta à posição anterior se o pedido for cancelado. Entre 861 e 1279 px, os atalhos pessoais aparecem só com o ícone e mantêm o nome acessível e a dica.
 - Até 860 px de largura, as seções e os atalhos pessoais ficam no painel do botão **Menu**, que funciona sem JavaScript, troca o rótulo para **Fechar** quando aberto e fecha com Escape, com um toque fora do cabeçalho ou ao voltar pelo histórico. O atalho do caderno continua na barra, assim como **Entrar** para o visitante de uma instalação protegida.
 - Em telas estreitas e com ponteiro de toque, botões, campos e seletores têm pelo menos 44 px de altura.

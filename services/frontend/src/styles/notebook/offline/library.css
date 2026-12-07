@@ -68,7 +68,7 @@
 
 .nb-preparing {
   color: var(--text-soft);
-  font: var(--size-small) / 1.4 var(--font-mono);
+  font: var(--size-label) / 1.4 var(--font-ui);
 }
 
 .nb-offline + .notice {

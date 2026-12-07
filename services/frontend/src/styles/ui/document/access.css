@@ -7,7 +7,7 @@
   border: 1px solid var(--select-ink);
   background: var(--select);
   color: var(--select-ink);
-  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
   text-decoration: none;
   box-shadow: var(--depth-float);
   translate: 0 calc(-100% - var(--space-4));

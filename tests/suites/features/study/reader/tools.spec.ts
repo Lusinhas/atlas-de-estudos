@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 import { resolved } from "~/features/study/support/tokens";
 
@@ -38,35 +38,11 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
     "page",
   );
   const trigger = page.getByRole("button", { name: "Sumário" });
-  const contents = page.getByRole("navigation", { name: "Sumário da aula" });
-  await trigger.focus();
-  await page.keyboard.press("Enter");
-  await expect(contents).toBeVisible();
-  await expect(contents.getByText("01", { exact: true })).toHaveCSS(
-    "font-variant-numeric",
-    "tabular-nums",
-  );
-  await page.keyboard.press("Escape");
-  await expect(contents).not.toBeVisible();
-  await expect(trigger).toBeFocused();
   if (hasTouch) {
-    await trigger.tap();
+    await usePopover(page, trigger);
   } else {
-    await trigger.click();
+    await useOutline(page, trigger);
   }
-  await expect(contents).toBeVisible();
-  await contents.evaluate(async (menu) => {
-    await Promise.all(menu.getAnimations().map((animation) => animation.finished));
-  });
-  const first = contents.getByRole("link").first();
-  const anchor = await first.getAttribute("href");
-  if (hasTouch) {
-    await first.tap();
-  } else {
-    await first.click();
-  }
-  await expect(page).toHaveURL(new RegExp(`${anchor}$`));
-  await expect(contents).not.toBeVisible();
 
   await page.goto(routes.leitura);
   await expect(page.getByText("Um centímetro representa dez metros.")).toBeVisible();
@@ -83,3 +59,39 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await notes.click();
   await expect(draft).toHaveValue("Rever a razão entre centímetros e metros.");
 });
+
+async function useOutline(page: Page, trigger: Locator) {
+  const outline = page.getByRole("navigation", { name: "Nesta aula" });
+
+  await expect(trigger).toBeHidden();
+  await expect(outline.getByText("01", { exact: true })).toHaveCSS(
+    "font-variant-numeric",
+    "tabular-nums",
+  );
+  const first = outline.getByRole("link").first();
+  const anchor = await first.getAttribute("href");
+  await first.click();
+  await expect(page).toHaveURL(new RegExp(`${anchor}$`));
+  await expect(outline).toBeVisible();
+}
+
+async function usePopover(page: Page, trigger: Locator) {
+  const contents = page.getByRole("navigation", { name: "Sumário da aula" });
+
+  await trigger.focus();
+  await page.keyboard.press("Enter");
+  await expect(contents).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(contents).not.toBeVisible();
+  await expect(trigger).toBeFocused();
+  await trigger.tap();
+  await expect(contents).toBeVisible();
+  await contents.evaluate(async (menu) => {
+    await Promise.all(menu.getAnimations().map((animation) => animation.finished));
+  });
+  const first = contents.getByRole("link").first();
+  const anchor = await first.getAttribute("href");
+  await first.tap();
+  await expect(page).toHaveURL(new RegExp(`${anchor}$`));
+  await expect(contents).not.toBeVisible();
+}

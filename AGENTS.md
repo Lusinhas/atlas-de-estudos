@@ -44,7 +44,7 @@
 
 - Trate o Atlas como uma plataforma de estudos para muitos alunos. Use português claro e profissional nos títulos, instruções e ações.
 - Use azul e branco como cores principais sobre as superfícies azul-carvão do tema escuro. Distribua cores complementares coerentes pelas áreas e mantenha contraste suficiente nos textos e controles.
-- Siga a direção retrô e corporativa descrita no [sistema visual](docs/guides/design.md). Use IBM Plex Sans no texto, Jersey 15 nos títulos e IBM Plex Mono nos dados, com hierarquia forte e espaço de leitura. Use artes já publicadas na internet com licença de uso e crédito correspondente, convertidas pelo build em ilustrações pixeladas.
+- Siga a direção retrô e corporativa descrita no [sistema visual](docs/guides/design.md). Use IBM Plex Sans no texto, Jersey 15 nos títulos e Pixelify Sans na navegação e nos rótulos, com hierarquia forte e espaço de leitura. Use artes já publicadas na internet com licença de uso e crédito correspondente, convertidas pelo build em ilustrações pixeladas.
 - Aplique a direção visual a todas as páginas, incluindo leitura, busca, provas, redação, treino, caderno, sincronização e administração.
 - Use navegação superior em duas faixas. A primeira reúne marca, busca, caderno e sincronização. A segunda reúne as seções de estudo. A seleção deve ocupar o botão inteiro com um retângulo branco arredondado e pouco espaço entre itens. Evite barra lateral de navegação e sublinhados de seleção.
 - Prefira caixas e botões retangulares com cantos de 2 a 4 px, bordas de 1 px e sombras rígidas deslocadas. Mantenha essa profundidade nos estados de foco, passagem do ponteiro e pressão.

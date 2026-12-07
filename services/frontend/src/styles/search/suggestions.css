@@ -29,7 +29,7 @@
 .search-menu > p {
   padding: var(--space-3) var(--space-4) var(--space-2);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-micro) / 1.4 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1.4 var(--font-ui);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -97,7 +97,7 @@
   display: block;
   margin-top: 2px;
   color: var(--text-faint);
-  font: var(--size-micro) / 1.4 var(--font-mono);
+  font: var(--size-label) / 1.4 var(--font-ui);
 }
 
 [aria-selected="true"] .match small {
@@ -108,7 +108,7 @@
   padding: var(--space-3) var(--space-4);
   border-top: 1px solid var(--line);
   color: var(--link);
-  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
 }
 
 .all-results:hover {

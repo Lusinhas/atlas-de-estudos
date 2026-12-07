@@ -10,6 +10,21 @@ export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
   return links.length > 1 ? <ContentsMenu links={links} /> : null;
 }
 
+export function Outline({ data, mode }: { data: Reading; mode: Mode }) {
+  const links = useMemo(() => entries(data, mode), [data, mode]);
+
+  if (links.length < 2) {
+    return null;
+  }
+
+  return (
+    <nav className="st-outline" aria-label="Nesta aula">
+      <p className="st-outline-title">Nesta aula</p>
+      <Items links={links} />
+    </nav>
+  );
+}
+
 function ContentsMenu({ links }: { links: Entry[] }) {
   const id = useId();
   const { trigger, menu } = usePosition();
@@ -32,17 +47,23 @@ function ContentsMenu({ links }: { links: Entry[] }) {
         className="st-contents"
         aria-label="Sumário da aula"
       >
-        <ol>
-          {links.map(({ id: anchor, title, level }, i) => (
-            <li key={anchor} data-depth={level}>
-              <a href={`#${anchor}`} onClick={() => menu.current?.hidePopover()}>
-                <small aria-hidden="true">{String(i + 1).padStart(2, "0")}</small>
-                <span>{title}</span>
-              </a>
-            </li>
-          ))}
-        </ol>
+        <Items links={links} pick={() => menu.current?.hidePopover()} />
       </nav>
     </>
+  );
+}
+
+function Items({ links, pick }: { links: Entry[]; pick?: () => void }) {
+  return (
+    <ol>
+      {links.map(({ id: anchor, title, level }, i) => (
+        <li key={anchor} data-depth={level}>
+          <a href={`#${anchor}`} onClick={pick}>
+            <small aria-hidden="true">{String(i + 1).padStart(2, "0")}</small>
+            <span>{title}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
   );
 }

@@ -7,7 +7,7 @@
   border: 1px solid transparent;
   border-radius: var(--radius-m);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-small) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
   white-space: nowrap;
   transition:
     background-color var(--duration-quick) var(--ease-out),

@@ -1,6 +1,6 @@
 const cdn = "https://cdn.jsdelivr.net/npm";
 const plex = `${cdn}/@fontsource-variable/ibm-plex-sans@5.3.1`;
-const mono = `${cdn}/@fontsource/ibm-plex-mono@5.3.2`;
+const pixel = `${cdn}/@fontsource-variable/pixelify-sans@5.3.0`;
 const jersey = `${cdn}/@fontsource/jersey-15@5.3.1`;
 
 export const fonts = [
@@ -15,14 +15,9 @@ export const fonts = [
     hash: "4363757d2695c7633f98472855849f7c30528eba869d7968ee35b58c87cf14c1",
   },
   {
-    path: "fonts/mono/regular.woff2",
-    url: `${mono}/files/ibm-plex-mono-latin-400-normal.woff2`,
-    hash: "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f",
-  },
-  {
-    path: "fonts/mono/medium.woff2",
-    url: `${mono}/files/ibm-plex-mono-latin-500-normal.woff2`,
-    hash: "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+    path: "fonts/pixel/normal.woff2",
+    url: `${pixel}/files/pixelify-sans-latin-wght-normal.woff2`,
+    hash: "4a5633a0c9c1b73abd133a56d3716c2d8df2ed03cb987346f72194aeb224f382",
   },
   {
     path: "fonts/jersey/regular.woff2",
@@ -35,9 +30,9 @@ export const fonts = [
     hash: "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd",
   },
   {
-    path: "fonts/mono/OFL.txt",
-    url: `${mono}/LICENSE`,
-    hash: "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+    path: "fonts/pixel/OFL.txt",
+    url: `${pixel}/LICENSE`,
+    hash: "8ed5cd9e189e30dfdb0df2d5c2771556b50e9d502d899221328c3245caf8423c",
   },
   {
     path: "fonts/jersey/OFL.txt",

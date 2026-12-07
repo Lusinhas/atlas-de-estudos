@@ -10,9 +10,8 @@
   content: "";
   position: absolute;
   inset: var(--space-3) 0 auto;
-  height: 6px;
-  background: var(--line-strong);
-  mask: var(--dither) 0 0 / 4px 6px repeat-x;
+  height: 1px;
+  background: var(--line);
 }
 
 .st-lessonactions {

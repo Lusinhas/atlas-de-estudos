@@ -46,7 +46,7 @@
   content: counter(note) ".";
   grid-row: span 2;
   color: var(--text-faint);
-  font: var(--size-small) / 1.45 var(--font-mono);
+  font: var(--size-label) / 1.45 var(--font-ui);
 }
 
 .wr-comments li strong {

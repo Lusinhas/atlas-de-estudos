@@ -27,7 +27,7 @@
   border-radius: var(--radius-s);
   background: var(--sunken);
   color: var(--area);
-  font: var(--weight-medium) var(--size-micro) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
 }
 
 .st-steps li > .katex-display:only-child {
@@ -67,7 +67,7 @@
 
 .st-worked-answer dt {
   color: var(--success);
-  font: var(--weight-medium) 0.9em / inherit var(--font-mono);
+  font: var(--weight-medium) 0.9em / inherit var(--font-ui);
 }
 
 .st-worked-answer dd,
@@ -91,7 +91,7 @@
 
 .st-exercise .st-summary .rich > ol > li::marker {
   color: var(--area);
-  font: var(--weight-medium) 0.9em var(--font-mono);
+  font: var(--weight-medium) 0.9em var(--font-ui);
 }
 
 .st-exercise .st-summary .rich li > p {

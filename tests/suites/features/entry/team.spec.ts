@@ -52,8 +52,7 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
     };
   });
   expect(geometry.lines).toBeCloseTo(1);
-  expect(geometry.navigationGap).toBeGreaterThan(0);
-  expect(geometry.navigationGap).toBeLessThan(24);
+  expect(geometry.navigationGap).toBeCloseTo(0, 0);
   expect(geometry.formGap).toBeGreaterThanOrEqual(24);
   expect(geometry.formGap).toBeLessThan(34);
   expect(geometry.alignment).toBeLessThan(1);

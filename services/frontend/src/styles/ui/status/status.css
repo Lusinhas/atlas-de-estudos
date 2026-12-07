@@ -1,0 +1,46 @@
+.status-line {
+  border-bottom: 1px solid var(--line);
+  background: var(--sunken);
+}
+
+.status-bar {
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+}
+
+.status-led {
+  width: 8px;
+  height: 8px;
+  color: var(--success);
+  background: currentColor;
+  box-shadow: var(--glow-led);
+  transition: color var(--duration-base) var(--ease-out);
+}
+
+.status-offline,
+:root[data-offline] .status-online {
+  display: none;
+}
+
+:root[data-offline] .status-offline {
+  display: inline;
+}
+
+:root[data-offline] .status-led {
+  color: var(--warning);
+}
+
+@media (forced-colors: active) {
+  .status-led {
+    background: CanvasText;
+  }
+}

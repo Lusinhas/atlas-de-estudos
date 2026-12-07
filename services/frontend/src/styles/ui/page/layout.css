@@ -30,7 +30,7 @@
 
 .section-head > p {
   color: var(--text-faint);
-  font: var(--size-small) / 1.4 var(--font-mono);
+  font: var(--size-label) / 1.4 var(--font-ui);
 }
 
 .sticky {

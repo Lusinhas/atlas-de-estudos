@@ -2,6 +2,7 @@ import { Finder } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
 import { AtlasIcon } from "~/ui/elements";
 import { Links } from "./links";
+import { Status } from "./status";
 
 export function Header({
   url,
@@ -19,6 +20,7 @@ export function Header({
 
   return (
     <header className="mast">
+      <Status />
       <div className="wrap mast-bar">
         <Brand />
         <search className="global-search">

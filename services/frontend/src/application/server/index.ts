@@ -9,7 +9,7 @@ import { documentResponse } from "./render";
 const staticPath =
   /^\/(?:art|math|fonts|modules|styles)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
 const licenseFile =
-  /^\/(?:licenses|art\/credits|(?:fonts\/(?:plex|mono|jersey)|math\/fonts)\/OFL)\.txt$/;
+  /^\/(?:licenses|art\/credits|(?:fonts\/(?:plex|pixel|jersey)|math\/fonts)\/OFL)\.txt$/;
 const staticRoot = /^\/(?:sw\.js|favicon\.svg)$/;
 
 export default {

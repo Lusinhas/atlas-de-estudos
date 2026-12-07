@@ -35,7 +35,7 @@
 
 .nb-phrase-value > code {
   color: var(--text);
-  font: var(--weight-medium) var(--size-lead) / 1.7 var(--font-mono);
+  font: var(--weight-medium) var(--size-lead) / 1.7 var(--font-code);
   letter-spacing: 0.06em;
   overflow-wrap: anywhere;
   user-select: all;

@@ -34,7 +34,7 @@
 .sim-correction dd {
   margin-top: var(--space-1);
   color: var(--text);
-  font: var(--weight-medium) var(--size-ui) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-ui) / 1.3 var(--font-ui);
 }
 
 .sim-correction [data-key="answer"] dd {

@@ -1,13 +1,13 @@
 # Sistema visual do Atlas
 
-O Atlas usa uma linguagem retrô e corporativa: superfícies azul-carvão, títulos pixelados, dados em fonte monoespaçada e controles com relevo de tecla. Toda página deve parecer parte do mesmo terminal de estudos. Use este guia ao criar ou revisar qualquer tela.
+O Atlas usa uma linguagem retrô e corporativa: superfícies azul-carvão, títulos e rótulos pixelados, caixas com borda de 1 px, faixas com borda pontilhada e controles com relevo de tecla. Toda página deve parecer parte do mesmo terminal de estudos. Use este guia ao criar ou revisar qualquer tela.
 
 ## Princípios
 
 | Princípio | Como aplicar |
 | --- | --- |
 | Informação antes de decoração | Cada elemento tem função. Prefira densidade legível a cartões vazios e faixas ilustradas repetidas. |
-| Retrô com moderação | Pixels aparecem nos títulos, na marca, nos ícones e nas ilustrações. O texto corrido usa IBM Plex Sans. |
+| Retrô com moderação | Pixels aparecem nos títulos, na navegação, nos rótulos, nos ícones, nas ilustrações e nos objetos 3D. O texto corrido e os campos usam IBM Plex Sans. |
 | Profundidade rígida | Relevo vem de bordas de 1 px e sombras sólidas deslocadas, nunca de desfoque, gradiente ou vidro. A única luz difusa permitida é o brilho de fósforo dos tokens `--glow-title` e `--glow-led`. |
 | Seleção por inversão | O item ativo usa vídeo invertido: retângulo claro com texto escuro. |
 | Movimento curto | Microinterações levam de 80 a 180 ms. Painéis e páginas levam de 180 a 280 ms. Nada atrasa uma ação. |
@@ -37,9 +37,10 @@ As áreas seguem a navegação: Aulas em ciano, Questões em âmbar, Redações 
 | --- | --- | --- |
 | Títulos `h1` e `h2`, marca e números de destaque | Jersey 15 (`--font-display`) | 27, 54 e 81 px no computador. O desenho tem 27 pixels por eme, e esses múltiplos mantêm cada pixel inteiro. No celular, use 40,5 px no `h1`. |
 | Texto, botões e `h3` | IBM Plex Sans (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
-| Abas, rótulos, metadados, teclas e números | IBM Plex Mono (`--font-mono`) | `--size-micro` (11 px) e `--size-small` (13 px). Rótulos usam caixa alta e espaçamento `--tracking-label`. |
+| Navegação, rótulos, metadados, etiquetas e teclas | Pixelify Sans (`--font-ui`) | `--size-nav` (16 px) nas seções e `--size-label` (14 px) nos rótulos. Abaixo de 14 px o desenho perde nitidez. Use caixa alta só no sobretítulo da faixa de título. |
+| Código, frases de sincronização e segredos | Fonte monoespaçada do sistema (`--font-code`) | Herdam o tamanho do contexto. Use quando cada caractere precisa ser distinguível. |
 
-Os tamanhos de texto usam o prefixo `--size-`: `micro`, `small`, `ui`, `body`, `read`, `lead` e `title`. Os títulos usam `--display-s`, `--display-m`, `--display-l` e `--display-xl`.
+Os tamanhos de texto usam o prefixo `--size-`: `micro`, `small`, `label`, `nav`, `ui`, `body`, `read`, `lead` e `title`. Os títulos usam `--display-s`, `--display-m`, `--display-l` e `--display-xl`.
 
 ### Espaço, forma e profundidade
 
@@ -47,7 +48,7 @@ Os tamanhos de texto usam o prefixo `--size-`: `micro`, `small`, `ui`, `body`, `
 - Os raios são `--radius-s` (2 px), `--radius-m` (3 px) e `--radius-l` (4 px). Não use raios maiores.
 - `--depth-key` dá o relevo de tecla aos botões. Ao pressionar, o botão desce 2 px e usa `--depth-key-pressed`.
 - `--depth-float` serve a menus, sugestões, avisos e painéis ancorados. `--depth-modal` serve às janelas modais.
-- `--dither` é a máscara pontilhada das transições entre superfícies, como no topo do rodapé.
+- `--dither` é a máscara pontilhada das transições entre superfícies, como no topo do rodapé. `--dither-edge` é a borda de três degraus que encerra as faixas, em pixels de 4 px.
 
 ### Movimento
 
@@ -68,16 +69,26 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 | `.button`, `.primary`, `.quiet`, `.danger`, `.small` | Toda ação clicável. Não crie variantes de botão por área. |
 | Campos nativos, `.label`, `.hint` | Formulários. Os campos já recebem o aspecto de poço e o foco. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
-| `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
+| `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado, sempre em caixa normal. |
 | `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos. Use a janela quando o grupo tiver um título funcional. |
 | `.card`, `a.card` | Itens navegáveis. O cartão se ergue com sombra rígida ao receber o ponteiro. |
 | `.list`, `.list-row`, `.table`, `.meta` | Coleções densas e metadados em linha. |
 | `.progress`, `.skeleton`, `.notice`, `.loading-dots` | Progresso, carregamento e mensagens de estado. |
 | `<dialog>` | Confirmações. A abertura e o fechamento já são animados. |
-| `PageHeader` em `~/ui/elements` | Abertura de toda página, com `area`, `eyebrow`, descrição e arte opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
+| `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte ou objeto 3D opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
 | `Crumb` em `~/ui/common` e `.crumb` | Caminho da página, sempre antes da abertura. |
 | `.section-head`, `.stack`, `.grid`, `.split`, `.sticky` | Estrutura das seções e colunas laterais. |
 | `.empty`, `.rich` | Estados vazios e conteúdo do acervo. |
+
+## Estrutura das páginas
+
+| Peça | Como montar |
+| --- | --- |
+| Moldura | A linha de estado (`Status`) informa a conexão. Abaixo dela, a caixa do cabeçalho reúne marca, busca e atalhos, e a faixa de seções divide a largura igualmente entre as abas. As duas caixas têm borda de 1 px sobre o fundo pontilhado da moldura. |
+| Faixa de título | O caminho (`.crumb`) e o `PageHeader` formam uma faixa contínua, de borda a borda, no tom da área. O texto e a arte ficam centralizados na vertical. A faixa termina com `--dither-edge`. O ritmo é fixo: 24 px até o caminho, 24 px até o sobretítulo, 12 px entre sobretítulo, título e descrição e 40 px até a borda pontilhada. |
+| Listas | Uma coleção é um único painel com barra de título (`.section-head` dentro do painel), grupos em `--raised` e itens em `--surface`, separados por linhas de 1 px. O item inteiro é o link, e a passagem do ponteiro inverte as cores. A ação do grupo vira a última linha, alinhada aos títulos. Nunca envolva cada item num cartão. |
+| Leitura e detalhe | A coluna principal tem a medida de leitura. A coluna lateral (`.split` com `.sticky`) reúne sumário, ajustes de leitura, progresso, leitura sem rede e o próximo passo. No celular, a coluna lateral vem depois do conteúdo. |
+| Conclusão | O botão mostra sempre o ícone de confirmação e o rótulo **Concluir**. Concluído, ele fica verde com **Concluída**. O carimbo do ícone só anima depois de um clique. |
 
 ## Ícones
 
@@ -116,6 +127,7 @@ A chegada da página e a marca de seleção usam View Transitions entre document
 ## Evite
 
 - Gradientes decorativos, desfoque, transparência de vidro e sombras difusas fora dos tokens de brilho.
-- Raios acima de 4 px, cartões dentro de cartões e faixas ilustradas repetidas em todas as páginas.
+- Raios acima de 4 px, cartões dentro de cartões, um cartão por item de lista e mais de dois tons de fundo no mesmo grupo.
+- Caixas vazias que imitam caixas de seleção dentro de botões e rótulos em caixa alta com espaçamento largo fora do sobretítulo.
 - Cores literais nas folhas das áreas e durações fora dos tokens.
 - Animações que deslocam conteúdo já lido, repetem sem fim fora do carregamento ou ignoram o movimento reduzido.
