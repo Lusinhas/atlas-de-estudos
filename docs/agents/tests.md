@@ -69,6 +69,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **records/**
         - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Exercita a persistência, a busca e a remoção confirmada de anotações.
         - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre no caderno e confere o foco e o painel recolhido.
+        - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção com o foco no título dos registros.
       - **vault/**
         - [confirm.spec.ts](../../tests/suites/features/notebook/vault/confirm.spec.ts) — Exige confirmação antes de excluir o cofre e conclui uma exclusão interrompida.
         - [sync.spec.ts](../../tests/suites/features/notebook/vault/sync.spec.ts) — Sincroniza a edição local de uma anotação ausente no backup restaurado do cofre e confere que a frase só fica na página enquanto visível.

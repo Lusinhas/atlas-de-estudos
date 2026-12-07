@@ -84,6 +84,7 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
       )}
       {request && (
         <Confirm
+          key={identity(request)}
           title="Remover registro do caderno?"
           description={`“${request.title}” será removido de Meu caderno.`}
           action="Remover registro"

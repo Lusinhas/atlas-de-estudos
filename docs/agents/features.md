@@ -158,6 +158,7 @@ Verificação direcionada. Cubra a separação dos proprietários, a reabertura 
 
 - [Teste de separação por proprietário local](../../services/frontend/tests/notebook/local/ownership.test.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
+- [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
 
 ## Leitura sem rede
