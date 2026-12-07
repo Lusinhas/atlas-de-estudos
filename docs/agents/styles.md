@@ -403,7 +403,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/examples/index.ts) — Reúne o corpo dos exemplos, a citação da questão de origem, a revelação da solução e os exemplos autorais.
 - [card.css](../../services/frontend/src/styles/study/examples/card.css) — Separa as linhas do exemplo e formata o enunciado, o texto de apoio e o ponto de partida com fio lateral, sem caixas aninhadas.
-- [citation.css](../../services/frontend/src/styles/study/examples/citation.css) — Apresenta a citação da questão de origem como primeira linha do exemplo, com ícone da área, rótulo e destino.
+- [citation.css](../../services/frontend/src/styles/study/examples/citation.css) — Apresenta a citação da questão de origem como primeira linha do exemplo, com ícone da área, rótulo e destino, e dá à citação sem fonte a mesma grade, sem indicação nem inversão sob o ponteiro.
 - [solution.css](../../services/frontend/src/styles/study/examples/solution.css) — Desenha a faixa que revela a resolução, alterna seu rótulo e anima a abertura com os tokens de painel.
 - [worked.css](../../services/frontend/src/styles/study/examples/worked.css) — Formata os exemplos autorais, a definição em duas colunas entre fios e as cenas dos exemplos guiados com fio lateral.
 

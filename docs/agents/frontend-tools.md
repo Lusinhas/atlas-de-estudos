@@ -144,6 +144,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)
 
+- [citation.test.ts](../../services/frontend/tests/study/reader/citation.test.ts) — Confere que a citação da questão de origem abre a questão do banco na mesma aba, abre o PDF da prova em nova aba com aviso no nome e fica como texto quando não há fonte.
 - [content.test.ts](../../services/frontend/tests/study/reader/content.test.ts) — Verifica a separação entre teoria, exemplos e prática, a preservação de fórmulas e resumos e as etapas de divisão sintética.
 - [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, os níveis, a ordem e a abertura do sumário nos modos da aula.
 - [sequence.test.ts](../../services/frontend/tests/study/reader/sequence.test.ts) — Confere o retorno à coleção, os destinos vizinhos, a posição no curso e a introdução à unidade.

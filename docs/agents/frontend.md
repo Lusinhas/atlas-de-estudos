@@ -695,7 +695,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/examples/](../../services/frontend/src/features/reading/examples/)**
 
-- [card.tsx](../../services/frontend/src/features/reading/examples/card.tsx) — Exibe a citação da questão de origem como primeira linha, o texto de apoio e o ponto de partida com fio lateral, o enunciado e a resolução na última linha.
+- [card.tsx](../../services/frontend/src/features/reading/examples/card.tsx) — Exibe a citação da questão de origem como primeira linha, que só vira link quando há questão no banco ou PDF da prova, o texto de apoio e o ponto de partida com fio lateral, o enunciado e a resolução na última linha.
 - [choices.ts](../../services/frontend/src/features/reading/examples/choices.ts) — Seleciona exemplos com enunciado e solução e organiza o estudo guiado e a aplicação da fórmula na posição editorial da aula.
 - [index.ts](../../services/frontend/src/features/reading/examples/index.ts) — Expõe o cartão de exemplo, a abertura do exemplo guiado, os exemplos autorais e a seleção dos exemplos válidos da aula.
 - [opening.tsx](../../services/frontend/src/features/reading/examples/opening.tsx) — Abre o exemplo guiado com a cena, a definição em duas colunas e os passos da situação.

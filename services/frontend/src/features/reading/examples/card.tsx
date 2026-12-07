@@ -62,18 +62,32 @@ function Support({ text }: { text: string }) {
 function Citation({ example }: { example: Example }) {
   const internal = Boolean(example.questionId);
   const source = internal ? `/questoes/${example.questionId}` : example.sourceUrl;
-  const caption = internal ? "Questão de origem" : "Questão de origem · PDF da prova";
+  const caption = `Questão de origem${source && !internal ? " · PDF da prova" : ""}`;
   const citation = [example.board, example.year, "· Questão", example.number].join(" ");
-  const newTab = internal ? "" : " (abre em nova aba)";
 
-  return (
+  return source ? (
     <a
       className="st-row st-step st-citation"
       href={source}
-      aria-label={`${caption}: ${citation}${newTab}`}
+      aria-label={`${caption}: ${citation}${internal ? "" : " (abre em nova aba)"}`}
       target={internal ? undefined : "_blank"}
       rel="noreferrer"
     >
+      <Origin caption={caption} citation={citation} />
+      <span className="st-cue">
+        <AtlasIcon name={internal ? "arrow" : "externalFile"} size={16} />
+      </span>
+    </a>
+  ) : (
+    <p className="st-step st-citation" data-static>
+      <Origin caption={caption} citation={citation} />
+    </p>
+  );
+}
+
+function Origin({ caption, citation }: { caption: string; citation: string }) {
+  return (
+    <>
       <span className="st-index" aria-hidden="true">
         <AtlasIcon name="question" size={16} />
       </span>
@@ -81,9 +95,6 @@ function Citation({ example }: { example: Example }) {
         <small>{caption}</small>
         <strong>{citation}</strong>
       </span>
-      <span className="st-cue">
-        <AtlasIcon name={internal ? "arrow" : "externalFile"} size={16} />
-      </span>
-    </a>
+    </>
   );
 }
