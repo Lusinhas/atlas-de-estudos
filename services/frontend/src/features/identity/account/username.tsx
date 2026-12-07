@@ -29,7 +29,7 @@ export function Username({ initial, onChange }: UsernameProps) {
     <details className="disclosure account-card">
       <PanelSummary>
         <span className="identity-glyph">
-          <Icon name="at" size={18} />
+          <Icon name="at" size={16} />
         </span>
         <span className="account-summary">
           <strong>Nome de usuário</strong>

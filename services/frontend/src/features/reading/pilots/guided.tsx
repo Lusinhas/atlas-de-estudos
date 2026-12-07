@@ -13,7 +13,7 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
     <section id="estudo-guiado" className="window st-worked st-guided">
       <header className="st-head">
         <h2>
-          <Icon name="lesson" size={20} />
+          <Icon name="lesson" size={16} />
           {model.title}
         </h2>
       </header>

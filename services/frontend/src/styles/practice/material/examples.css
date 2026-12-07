@@ -1,14 +1,14 @@
 .pr-reference-body p {
   margin: 0;
   color: var(--text-read);
-  font-size: var(--text-read);
+  font-size: var(--size-read);
   line-height: var(--leading-read);
 }
 
 .pr-reference-body h3 {
   margin: 0 0 var(--space-3);
   color: var(--text);
-  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
 }
 
 .pr-reference-body ul {
@@ -29,7 +29,7 @@
 .pr-reference li small {
   margin-bottom: var(--space-1);
   color: var(--area);
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -37,7 +37,7 @@
 .pr-reference-body h4 {
   margin: 0 0 var(--space-1);
   color: var(--text);
-  font: var(--weight-strong) var(--text-body) / 1.4 var(--font-text);
+  font: var(--weight-strong) var(--size-body) / 1.4 var(--font-text);
 }
 
 .pr-reference-body .pr-actions {

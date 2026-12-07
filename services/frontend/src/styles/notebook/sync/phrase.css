@@ -35,7 +35,7 @@
 
 .nb-phrase-value > code {
   color: var(--text);
-  font: var(--weight-medium) var(--text-lead) / 1.7 var(--font-mono);
+  font: var(--weight-medium) var(--size-lead) / 1.7 var(--font-mono);
   letter-spacing: 0.06em;
   overflow-wrap: anywhere;
   user-select: all;
@@ -57,7 +57,7 @@
 .nb-danger .nb-danger-row > p {
   max-width: 56ch;
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
 }
 

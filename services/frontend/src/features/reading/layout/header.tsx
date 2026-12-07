@@ -57,7 +57,7 @@ function Facts({
           className="tag area"
           href={`${base}?etapa=${stage.slug}#etapa-${stage.slug}`}
         >
-          <AtlasIcon name="track" size={14} />
+          <AtlasIcon name="track" size={16} />
           Etapa {stage.position + 1} · {stage.title}
         </a>
       )}

@@ -13,7 +13,7 @@ export function Password() {
     <details className="disclosure account-card">
       <PanelSummary>
         <span className="identity-glyph">
-          <Icon name="lock" size={18} />
+          <Icon name="lock" size={16} />
         </span>
         <span className="account-summary">
           <strong>Senha</strong>
@@ -33,7 +33,7 @@ export function Password() {
           <Secret name="currentPassword" label="Senha atual" />
           <Secret name="newPassword" label="Nova senha" creating />
           <p className="notice">
-            <Icon name="info" size={18} />
+            <Icon name="info" size={16} />
             Após a alteração, entre novamente em cada aparelho.
           </p>
         </Action>

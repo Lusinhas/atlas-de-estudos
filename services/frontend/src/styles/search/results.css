@@ -48,14 +48,14 @@
 
 .search-copy small {
   color: var(--area);
-  font: var(--weight-medium) var(--text-micro) / 1.4 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.4 var(--font-mono);
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
 
 .search-copy h3 {
   color: var(--text);
-  font: var(--weight-strong) var(--text-ui) / 1.4 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-text);
   overflow-wrap: anywhere;
 }
 

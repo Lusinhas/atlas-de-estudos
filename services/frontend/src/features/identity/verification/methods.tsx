@@ -60,7 +60,7 @@ function MethodCopy({ method, id }: { method: Factor; id: string }) {
   return (
     <>
       <span className="identity-glyph">
-        <Icon name={icon} size={18} />
+        <Icon name={icon} size={16} />
       </span>
       <span className="verification-description">
         <strong id={`${id}-name`}>{name}</strong>

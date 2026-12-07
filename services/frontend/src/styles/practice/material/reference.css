@@ -40,7 +40,7 @@
   display: block;
   margin-bottom: var(--space-1);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -48,7 +48,7 @@
 .pr-reference summary strong {
   display: block;
   color: var(--text);
-  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
 }
 
 .pr-reference .pr-pad {
@@ -59,7 +59,7 @@
   padding: var(--space-5) var(--space-6);
   border-inline-start: 3px solid var(--area);
   color: var(--text-read);
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   line-height: var(--leading-read);
 }
 
@@ -76,7 +76,7 @@
 }
 
 .pr-reference-sheet .pr-reference-body li h3 {
-  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
 }
 
 .pr-reference-sheet footer {

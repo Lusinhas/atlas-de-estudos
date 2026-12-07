@@ -14,14 +14,14 @@ export function Conflict({
 }) {
   return (
     <aside className="notice warning editor-conflict" aria-labelledby="editor-conflict">
-      <Icon name="alert" size={18} />
+      <Icon name="alert" size={16} />
       <div>
         <h3 id="editor-conflict">O registro mudou durante a edição.</h3>
         <p>Confira a versão atual do acervo e concilie suas alterações.</p>
         <details className="disclosure editor-remote">
           <summary>
             Ver versão atual
-            <AtlasIcon name="down" size={14} />
+            <AtlasIcon name="down" size={16} />
           </summary>
           <div className="disclosure-content">
             <dl>

@@ -9,7 +9,7 @@
   gap: var(--space-2);
   margin-bottom: var(--space-4);
   color: var(--text-faint);
-  font: var(--text-small) / 1.4 var(--font-mono);
+  font: var(--size-small) / 1.4 var(--font-mono);
 }
 
 .crumb a {
@@ -58,11 +58,13 @@
 .masthead p {
   max-width: 62ch;
   color: var(--text-soft);
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   line-height: 1.55;
 }
 
-.masthead-copy > :is(.actions, .button, div) {
+.masthead-copy > .actions,
+.masthead-copy > .button,
+.masthead-copy > div {
   margin-top: var(--space-2);
 }
 
@@ -79,9 +81,8 @@
 }
 
 .masthead-art img {
-  width: 128px;
-  height: 128px;
-  object-fit: contain;
+  width: auto;
+  height: auto;
   image-rendering: pixelated;
 }
 
@@ -98,10 +99,22 @@
   }
 
   .masthead p {
-    font-size: var(--text-body);
+    font-size: var(--size-body);
   }
 
   .masthead-art {
     display: none;
+  }
+
+  .masthead[data-cover] {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+  }
+
+  .masthead[data-cover] .masthead-art {
+    display: grid;
+    grid-row: 1;
+    grid-column: 2;
+    width: 112px;
   }
 }

@@ -13,7 +13,7 @@
   gap: var(--space-2);
   min-height: var(--control-compact);
   color: var(--text-soft);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
   cursor: pointer;
 }
 
@@ -22,7 +22,7 @@
   display: inline-flex;
   align-items: center;
   min-height: var(--control-compact);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
   font-weight: var(--weight-medium);
 }
 
@@ -30,5 +30,5 @@
   padding-top: var(--space-4);
   border-top: 1px solid var(--line);
   color: var(--text-faint);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
 }

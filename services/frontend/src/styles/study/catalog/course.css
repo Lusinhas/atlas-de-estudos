@@ -51,7 +51,7 @@
 
 .st-line > strong {
   color: var(--text);
-  font-size: var(--text-read);
+  font-size: var(--size-read);
   font-weight: var(--weight-strong);
   line-height: var(--leading-tight);
 }
@@ -93,7 +93,7 @@
 }
 
 .st-row .st-line > strong {
-  font-size: var(--text-body);
+  font-size: var(--size-body);
   font-weight: var(--weight-medium);
 }
 

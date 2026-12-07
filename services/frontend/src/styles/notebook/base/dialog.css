@@ -15,7 +15,7 @@
   background-position: var(--space-4) 50%;
   background-size: 8px 8px;
   color: var(--text-soft);
-  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }

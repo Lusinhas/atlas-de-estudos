@@ -61,7 +61,7 @@ export function Guide() {
   return (
     <aside className="window sim-guide" aria-labelledby="sim-guide">
       <h3 className="window-title" id="sim-guide">
-        <AtlasIcon name="info" size={14} />
+        <AtlasIcon name="info" size={16} />
         Como funciona
       </h3>
       <ul className="window-body">

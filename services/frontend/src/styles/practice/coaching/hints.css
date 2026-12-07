@@ -43,7 +43,7 @@
   border-radius: var(--radius-s);
   background: var(--warning-surface);
   color: var(--warning);
-  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-mono);
 }
 
 .pr-hints li:focus-visible {

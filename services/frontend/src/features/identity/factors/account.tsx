@@ -40,7 +40,7 @@ export function AccountFactors({ methods, onChange }: FactorsProps) {
       </header>
       {records && !enabled && (
         <p className="notice">
-          <Icon name="shield" size={18} />
+          <Icon name="shield" size={16} />
           Você ainda não cadastrou um segundo método de acesso.
         </p>
       )}

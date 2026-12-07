@@ -50,7 +50,7 @@ export function Dialog({
     >
       <header className="account-dialog-heading">
         <span className="identity-glyph">
-          <Icon name={icon} size={20} />
+          <Icon name={icon} size={16} />
         </span>
         <h2 id={label} ref={heading} tabIndex={-1}>
           {title}

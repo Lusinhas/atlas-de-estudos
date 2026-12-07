@@ -20,7 +20,7 @@ export function WritingTitle({ children }: { children: ReactNode }) {
   return (
     <h2 className="pr-tool-title">
       <i>
-        <AtlasIcon name="edit" size={18} />
+        <AtlasIcon name="edit" size={16} />
       </i>
       {children}
     </h2>

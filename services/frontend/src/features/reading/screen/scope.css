@@ -52,7 +52,7 @@
   border-radius: var(--radius-m);
   background: var(--sunken);
   color: var(--text);
-  font: var(--text-body) / var(--leading-read) var(--font-text);
+  font: var(--size-body) / var(--leading-read) var(--font-text);
 }
 
 .st-reader :is(.st-entry, .st-pilot) label > textarea:hover {

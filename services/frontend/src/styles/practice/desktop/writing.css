@@ -11,10 +11,10 @@
   }
 
   .practice .pr-tabs strong {
-    font: var(--weight-strong) var(--text-body) / var(--leading-tight) var(--font-text);
+    font: var(--weight-strong) var(--size-body) / var(--leading-tight) var(--font-text);
   }
 
   .practice .pr-tabs small {
-    font: var(--text-small) / 1.3 var(--font-mono);
+    font: var(--size-small) / 1.3 var(--font-mono);
   }
 }

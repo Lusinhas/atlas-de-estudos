@@ -35,7 +35,7 @@
   align-items: center;
   gap: var(--space-2);
   color: var(--text);
-  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
 }
 
 .pr-solution summary h2 svg {

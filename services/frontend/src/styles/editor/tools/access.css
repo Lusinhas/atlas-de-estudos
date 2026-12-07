@@ -17,14 +17,14 @@
 
 .policy-row > label {
   color: var(--text);
-  font: var(--weight-medium) var(--text-ui) / 1.4 var(--font-text);
+  font: var(--weight-medium) var(--size-ui) / 1.4 var(--font-text);
   cursor: pointer;
 }
 
 .policy-row > p {
   grid-column: 2 / -1;
   color: var(--text-faint);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
 }
 
@@ -62,7 +62,7 @@
 }
 
 .access-identity h3 {
-  font: var(--weight-strong) var(--text-ui) / 1.35 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-text);
   overflow-wrap: anywhere;
 }
 
@@ -79,7 +79,7 @@
   padding: 0 var(--space-2);
   border-radius: var(--radius-m);
   color: var(--link);
-  font: var(--weight-medium) var(--text-small) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-small) / 1 var(--font-mono);
   list-style: none;
   cursor: pointer;
   transition: background-color var(--duration-quick) var(--ease-out);

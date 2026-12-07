@@ -42,7 +42,7 @@ export function ExampleCard({ example, changed = false, formula = false }: Props
       {example.method && (
         <aside>
           <h3>
-            <AtlasIcon name="compass" size={18} />
+            <AtlasIcon name="compass" size={16} />
             {example.board ? "Ponto de partida" : "Por onde começar"}
           </h3>
           <RichText value={example.method} />
@@ -108,7 +108,7 @@ function Citation({ example }: { example: Example }) {
       rel="noreferrer"
     >
       <span className="st-glyph">
-        <AtlasIcon name="question" size={18} />
+        <AtlasIcon name="question" size={16} />
       </span>
       <span className="st-citation-text">
         <span className="eyebrow">{caption}</span>

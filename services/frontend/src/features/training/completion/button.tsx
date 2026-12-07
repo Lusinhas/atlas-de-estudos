@@ -43,7 +43,7 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
       onClick={activate}
     >
       <span className="st-check" aria-hidden="true">
-        <AtlasIcon name="correct" size={12} />
+        <AtlasIcon name="correct" size={16} />
       </span>
       {complete ? "Concluída" : "Concluir"}
     </button>

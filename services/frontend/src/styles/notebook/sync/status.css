@@ -23,19 +23,19 @@
 }
 
 .nb-status > h3 {
-  font: var(--weight-strong) var(--text-ui) / 1.3 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-text);
 }
 
 .nb-status > [role="status"] {
   padding-left: var(--space-4);
   border-left: 1px solid var(--line-strong);
   color: var(--text-soft);
-  font: var(--text-small) / 1.4 var(--font-mono);
+  font: var(--size-small) / 1.4 var(--font-mono);
 }
 
 .nb-status > small {
   color: var(--text-faint);
-  font: var(--text-micro) / 1.4 var(--font-mono);
+  font: var(--size-micro) / 1.4 var(--font-mono);
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }

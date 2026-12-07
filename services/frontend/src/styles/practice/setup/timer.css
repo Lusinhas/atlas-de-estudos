@@ -5,7 +5,7 @@
   min-height: 44px;
   width: fit-content;
   color: var(--text-read);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
   font-weight: var(--weight-medium);
   cursor: pointer;
 }

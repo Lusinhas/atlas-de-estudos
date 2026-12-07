@@ -38,9 +38,14 @@ export function Header({
         </nav>
         <details className="mast-menu">
           <summary>
-            <AtlasIcon name="menu" size={16} />
-            <span className="menu-open">Menu</span>
-            <span className="menu-close">Fechar</span>
+            <span className="menu-open">
+              <AtlasIcon name="menu" size={16} />
+              Menu
+            </span>
+            <span className="menu-close">
+              <AtlasIcon name="close" size={16} />
+              Fechar
+            </span>
           </summary>
         </details>
       </div>

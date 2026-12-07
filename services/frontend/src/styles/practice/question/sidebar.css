@@ -10,7 +10,7 @@
 
 .pr-notes textarea {
   min-height: 132px;
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 .pr-notes textarea[readonly] {
@@ -26,13 +26,13 @@
   gap: var(--space-1);
   margin-bottom: var(--space-1);
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.45;
 }
 
 .pr-booklet-name strong {
   color: var(--text);
-  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
 }
 
 .pr-sidebar .button {

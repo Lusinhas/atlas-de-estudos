@@ -48,7 +48,7 @@
 .note-intro p {
   max-width: 48ch;
   color: #3c4763;
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
 }
 
 @media (max-width: 860px) {

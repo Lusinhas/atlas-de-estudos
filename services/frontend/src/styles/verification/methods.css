@@ -92,7 +92,7 @@
 
 .verification-description small {
   color: var(--text-faint);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.4;
   transition: color var(--duration-quick) var(--ease-out);
 }

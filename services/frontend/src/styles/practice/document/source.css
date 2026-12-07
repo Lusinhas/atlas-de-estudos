@@ -4,7 +4,7 @@
   padding: var(--space-2) var(--space-5);
   border-top: 1px solid var(--line);
   color: var(--text-faint);
-  font: var(--text-small) / 1.5 var(--font-mono);
+  font: var(--size-small) / 1.5 var(--font-mono);
 }
 
 .pr-citations p {
@@ -51,7 +51,7 @@
 
 .pr-explanation footer small {
   color: var(--text-faint);
-  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }

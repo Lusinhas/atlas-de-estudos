@@ -41,7 +41,7 @@
   align-items: center;
   gap: var(--space-3);
   color: var(--text);
-  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
 }
 
 .pr-tool-title i {

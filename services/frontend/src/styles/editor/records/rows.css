@@ -31,7 +31,7 @@ a.editor-row:focus-visible {
 
 .editor-row-copy h3 {
   color: var(--text);
-  font: var(--weight-strong) var(--text-ui) / 1.35 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-text);
   overflow-wrap: anywhere;
 }
 
@@ -39,7 +39,7 @@ a.editor-row:focus-visible {
   display: -webkit-box;
   overflow: hidden;
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;

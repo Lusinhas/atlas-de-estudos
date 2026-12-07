@@ -48,7 +48,7 @@ function Sheet({
     <section id={id} className="window st-paper st-formulas">
       <header className="st-head">
         <h2>
-          <AtlasIcon name="exam" size={20} />
+          <AtlasIcon name="exam" size={16} />
           {title}
         </h2>
       </header>

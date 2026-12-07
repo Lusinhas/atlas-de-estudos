@@ -26,14 +26,14 @@
 
 :is(.st-courses .card, .st-listing) :is(strong, h3) {
   color: var(--text);
-  font-size: var(--text-read);
+  font-size: var(--size-read);
   font-weight: var(--weight-strong);
   line-height: var(--leading-tight);
 }
 
 :is(.st-courses .card, .st-listing) p {
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
 }
 

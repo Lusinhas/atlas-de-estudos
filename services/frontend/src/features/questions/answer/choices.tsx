@@ -43,7 +43,7 @@ export function Alternatives({
             </div>
             {grade && (
               <span className="pr-option-key">
-                <AtlasIcon name={key ? "check" : "close"} size={14} />
+                <AtlasIcon name={key ? "check" : "close"} size={16} />
                 {key && <span>Gabarito</span>}
               </span>
             )}

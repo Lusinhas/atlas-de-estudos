@@ -13,14 +13,6 @@ export function AtlasIcon(props: IconProps) {
   return <Icon {...props} />;
 }
 
-export function FoldArrow() {
-  return (
-    <span className="st-fold-arrow" aria-hidden="true">
-      <Icon name="down" />
-    </span>
-  );
-}
-
 function glyph(name: string) {
   return Object.hasOwn(glyphs, name) ? glyphs[name] : glyphs.lesson;
 }

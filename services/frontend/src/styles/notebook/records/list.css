@@ -46,14 +46,14 @@
 
 .nb-record-date {
   color: var(--text-faint);
-  font: var(--text-micro) / 1.4 var(--font-mono);
+  font: var(--size-micro) / 1.4 var(--font-mono);
   letter-spacing: 0.03em;
 }
 
 .nb-record h3 {
   grid-area: title;
   color: var(--text);
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   overflow-wrap: anywhere;
 }
 

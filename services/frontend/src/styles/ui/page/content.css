@@ -12,7 +12,9 @@
   margin-top: 0.85em;
 }
 
-.rich :is(h2, h3, h4) {
+.rich h2,
+.rich h3,
+.rich h4 {
   margin-top: 1.6em;
   color: var(--text);
 }
@@ -21,7 +23,8 @@
   font-size: var(--display-s);
 }
 
-.rich :is(ul, ol) {
+.rich ul,
+.rich ol {
   padding-left: 1.4em;
 }
 
@@ -52,7 +55,8 @@
   color: var(--paper-ink);
 }
 
-.rich :is(figcaption, caption) {
+.rich figcaption,
+.rich caption {
   padding: var(--space-2);
   color: var(--text-faint);
   font-size: 0.9em;
@@ -62,13 +66,16 @@
   color: #4b5670;
 }
 
-.rich :is(aside, blockquote) {
+.rich aside,
+.rich blockquote {
   padding: var(--space-3) var(--space-5);
   border-left: 3px solid var(--blue-400);
   background: var(--raised);
 }
 
-.rich :is(.katex-display, .rich-table, pre) {
+.rich .katex-display,
+.rich .rich-table,
+.rich pre {
   overflow: auto;
 }
 
@@ -91,7 +98,8 @@
   font-size: 0.95em;
 }
 
-.rich :is(th, td) {
+.rich th,
+.rich td {
   padding: 0.55em 0.8em;
   border: 1px solid var(--line-strong);
   text-align: left;
@@ -102,6 +110,8 @@
   color: var(--text);
 }
 
-.rich :is(th p, td p, li p:only-child) {
+.rich th p,
+.rich td p,
+.rich li p:only-child {
   margin: 0;
 }

@@ -45,7 +45,7 @@ function Exercise({ task, data, path }: { task: Task; data: Reading; path: strin
       <header className="st-head" id={task.id === task.anchor ? undefined : task.id}>
         <h2 data-contents-title={task.title}>
           <span className="eyebrow">
-            <AtlasIcon name="edit" size={14} />
+            <AtlasIcon name="edit" size={16} />
             {task.category}
           </span>
           <span>{task.title}</span>

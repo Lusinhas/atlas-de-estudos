@@ -9,7 +9,7 @@
 }
 
 .nb-connect-form > h3 {
-  font-size: var(--text-title);
+  font-size: var(--size-title);
 }
 
 .nb-connect-form > p {
@@ -36,7 +36,7 @@
   align-items: start;
   gap: var(--space-3);
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
   counter-increment: nb-connect;
 }
@@ -50,7 +50,7 @@
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-mono);
 }
 
 .nb-connect-form > label {
@@ -76,7 +76,7 @@
   align-items: flex-start;
   gap: var(--space-2);
   color: var(--danger);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.45;
   animation: atlas-rise var(--duration-quick) var(--ease-out);
 }

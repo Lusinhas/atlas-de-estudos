@@ -41,7 +41,7 @@
 .search-command > input {
   width: 100%;
   padding-left: var(--space-12);
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   caret-color: var(--focus);
 }
 
@@ -55,7 +55,7 @@
   align-items: center;
   gap: var(--space-3);
   color: var(--text-soft);
-  font: var(--text-small) / 1.5 var(--font-mono);
+  font: var(--size-small) / 1.5 var(--font-mono);
 }
 
 .search-status::before {

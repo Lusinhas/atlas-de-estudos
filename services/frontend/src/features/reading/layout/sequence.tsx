@@ -67,7 +67,7 @@ export function Sequence({
       )}
       <a className="button small st-sequence-home" href={base}>
         {strategy ? "Ver estratégias de prova" : "Ver aulas do curso"}
-        <Icon name="arrow" size={15} />
+        <Icon name="arrow" size={16} />
       </a>
     </nav>
   );

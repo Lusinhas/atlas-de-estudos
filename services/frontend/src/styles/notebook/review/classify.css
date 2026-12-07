@@ -11,7 +11,7 @@
   padding: 0 var(--space-2);
   border-radius: var(--radius-m);
   color: var(--link);
-  font: var(--weight-strong) var(--text-small) / 1.2 var(--font-text);
+  font: var(--weight-strong) var(--size-small) / 1.2 var(--font-text);
   list-style: none;
   transition:
     background-color var(--duration-quick) var(--ease-out),

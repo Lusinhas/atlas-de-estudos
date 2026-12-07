@@ -16,7 +16,7 @@
   padding: 0 var(--space-3);
   border: 1px solid transparent;
   border-radius: var(--radius-m);
-  font: var(--weight-medium) var(--text-small) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-mono);
   letter-spacing: 0.01em;
   text-align: center;
   white-space: nowrap;

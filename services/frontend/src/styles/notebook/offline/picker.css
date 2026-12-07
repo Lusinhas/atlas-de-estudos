@@ -46,7 +46,7 @@
 
 .nb-receipt dt {
   color: var(--text-faint);
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -54,7 +54,7 @@
 .nb-receipt dd {
   margin-top: var(--space-1);
   color: var(--text);
-  font: var(--weight-medium) var(--text-ui) / 1.4 var(--font-mono);
+  font: var(--weight-medium) var(--size-ui) / 1.4 var(--font-mono);
   overflow-wrap: anywhere;
 }
 

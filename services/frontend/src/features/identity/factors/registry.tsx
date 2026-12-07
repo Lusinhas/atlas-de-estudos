@@ -54,7 +54,7 @@ export function Registered({
     <ul className="list account-methods">
       <li className="account-method">
         <span className="identity-glyph">
-          <Icon name="phone" size={18} />
+          <Icon name="phone" size={16} />
         </span>
         <div className="account-method-copy">
           <h3>

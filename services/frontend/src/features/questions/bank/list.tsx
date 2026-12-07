@@ -59,7 +59,7 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
         </ul>
         {!listing.items.length && (
           <p className="pr-catalog-notice" role="status">
-            <AtlasIcon name="search" size={20} />
+            <AtlasIcon name="search" size={16} />
             {workshop ? (
               <span>
                 Consulte as <a href={workshop}>propostas de redação na oficina</a>.

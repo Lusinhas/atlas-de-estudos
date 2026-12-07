@@ -43,7 +43,7 @@
 .st-assessment:is(.window, .st-paper) legend {
   margin-bottom: var(--space-2);
   color: var(--area);
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -55,7 +55,7 @@
 
 .st-assessment label[data-letter] {
   display: grid;
-  font: var(--text-ui) / var(--leading-ui) var(--font-text);
+  font: var(--size-ui) / var(--leading-ui) var(--font-text);
   grid-template-columns: auto auto minmax(0, 1fr);
   align-items: center;
   gap: var(--space-3);
@@ -76,7 +76,7 @@
   content: attr(data-letter) / "";
   grid-area: 1 / 2;
   color: var(--text-faint);
-  font: var(--weight-medium) var(--text-small) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-small) / 1 var(--font-mono);
 }
 
 .st-assessment label[data-letter] > input {

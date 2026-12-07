@@ -16,7 +16,7 @@ export function Panel({
     <details id={id} className="window st-readingpanel disclosure">
       <PanelSummary className="press-feedback">
         <span className="st-glyph">
-          <Icon name={icon} size={18} />
+          <Icon name={icon} size={16} />
         </span>
         <strong>{title}</strong>
         <Icon name="down" size={16} />

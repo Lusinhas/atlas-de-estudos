@@ -71,7 +71,7 @@
 
 .toast-card p {
   margin: 0;
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   font-weight: var(--weight-medium);
   line-height: 1.45;
   overflow-wrap: anywhere;

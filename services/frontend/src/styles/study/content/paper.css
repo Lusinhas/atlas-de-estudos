@@ -1,13 +1,13 @@
 .st-reader {
-  --reader-font: var(--text-read);
+  --reader-font: var(--size-read);
 }
 
 .st-reader[data-size="0"] {
-  --reader-font: var(--text-ui);
+  --reader-font: var(--size-ui);
 }
 
 .st-reader[data-size="2"] {
-  --reader-font: calc(var(--text-read) * 1.15);
+  --reader-font: calc(var(--size-read) * 1.15);
 }
 
 .st-paper {

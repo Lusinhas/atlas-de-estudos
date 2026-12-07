@@ -63,7 +63,7 @@ dialog h2 {
   border-radius: var(--radius-s);
   background: var(--select);
   color: var(--select-ink);
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   box-shadow: 2px 2px 0 var(--shade);
   pointer-events: none;
   animation: atlas-rise var(--duration-quick) var(--ease-out);

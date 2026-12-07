@@ -37,11 +37,11 @@
   border-top: 1px solid var(--line);
   background: var(--sunken);
   color: var(--text-soft);
-  font: var(--text-small) / 1.4 var(--font-mono);
+  font: var(--size-small) / 1.4 var(--font-mono);
 }
 
 .pr-selection b {
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }

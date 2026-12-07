@@ -84,7 +84,7 @@ function Results({ url, tab, listing, published }: ResultsProps) {
       {!listing.items.length && !activity && (
         <div className="panel empty" role="status">
           {published ? (
-            <AtlasIcon name="search" size={20} />
+            <AtlasIcon name="search" size={16} />
           ) : (
             <Illustration src={`/art/sections/${tab.art}`} />
           )}

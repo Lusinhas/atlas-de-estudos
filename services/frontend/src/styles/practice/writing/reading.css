@@ -1,5 +1,5 @@
 .pr-reading {
-  font-size: var(--text-body);
+  font-size: var(--size-body);
   line-height: 1.6;
 }
 
@@ -26,7 +26,7 @@
 
 .pr-reading figcaption {
   border-top: 1px solid var(--line);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 .pr-reading dl > div {
@@ -38,7 +38,7 @@
 
 .writing .pr-reading {
   color: var(--text);
-  font-size: var(--text-read);
+  font-size: var(--size-read);
   line-height: var(--leading-read);
 }
 
@@ -65,7 +65,7 @@
 
 .wr-lead {
   color: var(--text-read);
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   line-height: var(--leading-read);
 }
 
@@ -87,7 +87,7 @@
   border-left: 3px solid var(--area);
   background: var(--raised);
   color: var(--text);
-  font: var(--weight-strong) var(--text-lead) / 1.45 var(--font-text);
+  font: var(--weight-strong) var(--size-lead) / 1.45 var(--font-text);
 }
 
 .wr-prompts {
@@ -120,7 +120,7 @@
 }
 
 .wr-idea {
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   line-height: 1.55;
 }
 

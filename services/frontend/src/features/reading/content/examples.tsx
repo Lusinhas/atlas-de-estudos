@@ -46,7 +46,7 @@ export function Examples({ data }: Props) {
         <section id="exemplo" className="window st-example">
           <header className="st-head">
             <h2>
-              <Icon name="lesson" size={20} />
+              <Icon name="lesson" size={16} />
               Exemplo adaptado de vestibular
             </h2>
             {choices.length > 1 && (
@@ -73,7 +73,7 @@ export function Examples({ data }: Props) {
           >
             <header id="exemplo-formula" className="st-head">
               <h2 id={entry.sourceAnchor}>
-                <Icon name="lesson" size={20} />
+                <Icon name="lesson" size={16} />
                 {entry.title}
               </h2>
             </header>

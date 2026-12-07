@@ -4,7 +4,7 @@
 
 #swagger-ui .responses-inner :is(h4, h5) {
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 #swagger-ui .response-col_status {
@@ -14,7 +14,7 @@
 
 #swagger-ui .response-col_links {
   color: var(--text-faint);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 #swagger-ui :is(.opblock-summary-path, .responses-table td) {

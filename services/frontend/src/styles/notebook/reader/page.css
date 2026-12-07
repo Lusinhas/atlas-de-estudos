@@ -32,7 +32,7 @@
 
 .nb-lesson-lede {
   color: var(--text-soft);
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   line-height: 1.55;
 }
 

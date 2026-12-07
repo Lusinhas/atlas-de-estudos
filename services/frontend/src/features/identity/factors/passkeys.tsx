@@ -15,7 +15,7 @@ export function Passkeys({ records, last, select }: PasskeysProps) {
   return (
     <li className="account-method">
       <span className="identity-glyph">
-        <Icon name="key" size={18} />
+        <Icon name="key" size={16} />
       </span>
       <div className="account-method-copy">
         <h3>Passkeys</h3>

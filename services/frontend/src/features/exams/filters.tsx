@@ -72,7 +72,7 @@ function Institutions({ url, items }: { url: URL; items: Institution[] }) {
                 defaultChecked={selected.has(item.slug)}
               />
               <span className="pr-institution-mark" aria-hidden="true">
-                <AtlasIcon name="check" size={12} />
+                <AtlasIcon name="check" size={16} />
               </span>
               {item.shortName || item.slug}
             </label>

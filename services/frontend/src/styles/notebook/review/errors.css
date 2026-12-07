@@ -21,7 +21,7 @@
 }
 
 .nb-mistake h3 {
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   overflow-wrap: anywhere;
 }
 

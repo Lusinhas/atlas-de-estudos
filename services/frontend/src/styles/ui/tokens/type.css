@@ -4,13 +4,13 @@
   --font-mono:
     "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --font-display: "Jersey 15", "IBM Plex Mono", ui-monospace, monospace;
-  --text-micro: 0.6875rem;
-  --text-small: 0.8125rem;
-  --text-ui: 0.9375rem;
-  --text-body: 1rem;
-  --text-read: 1.0625rem;
-  --text-lead: 1.125rem;
-  --text-title: 1.25rem;
+  --size-micro: 0.6875rem;
+  --size-small: 0.8125rem;
+  --size-ui: 0.9375rem;
+  --size-body: 1rem;
+  --size-read: 1.0625rem;
+  --size-lead: 1.125rem;
+  --size-title: 1.25rem;
   --display-s: 1.6875rem;
   --display-m: 2.53125rem;
   --display-l: 3.375rem;

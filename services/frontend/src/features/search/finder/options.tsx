@@ -27,7 +27,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
             onMouseEnter={() => setActive(i)}
           >
             <span className={`cue ${item.icon}`}>
-              <AtlasIcon name={item.icon} size={19} />
+              <AtlasIcon name={item.icon} size={16} />
             </span>
             <span className="match">
               <strong>
@@ -39,7 +39,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
               </strong>
               <Metadata text={item.meta} />
             </span>
-            <AtlasIcon name="arrow" size={15} />
+            <AtlasIcon name="arrow" size={16} />
           </a>
         ))}
       </div>

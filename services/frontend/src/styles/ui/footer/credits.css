@@ -27,7 +27,7 @@
 }
 
 .footer-credit-panel h2 {
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -52,7 +52,7 @@
 .footer-credit-panel p {
   padding: var(--space-3) var(--space-3) 0;
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 .footer-credit-panel p:last-child {

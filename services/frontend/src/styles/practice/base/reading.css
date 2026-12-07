@@ -21,7 +21,7 @@
   border-top: 1px solid var(--line);
   background: var(--sunken);
   color: var(--text-faint);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 .practice .pr-reading dl > div {

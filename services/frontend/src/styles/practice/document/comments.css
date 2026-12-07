@@ -7,7 +7,7 @@
   padding: var(--space-3) var(--space-4);
   background: var(--panel-open-surface);
   color: var(--text);
-  font: var(--weight-strong) var(--text-body) / 1.35 var(--font-text);
+  font: var(--weight-strong) var(--size-body) / 1.35 var(--font-text);
 }
 
 .pr-model-grid aside h2 {
@@ -56,7 +56,7 @@
   position: relative;
   padding-left: var(--space-8);
   color: var(--text-read);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
   line-height: 1.55;
   counter-increment: comment;
 }
@@ -78,7 +78,7 @@
   position: absolute;
   left: 0;
   color: var(--area);
-  font: var(--weight-medium) var(--text-small) / 1.7 var(--font-mono);
+  font: var(--weight-medium) var(--size-small) / 1.7 var(--font-mono);
 }
 
 .pr-model-grid aside .pr-pad {

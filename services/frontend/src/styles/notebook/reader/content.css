@@ -1,7 +1,7 @@
 .nb-chapter-body {
   padding: var(--space-5) var(--space-6) var(--space-6);
   color: var(--text-read);
-  font-size: var(--text-read);
+  font-size: var(--size-read);
   line-height: var(--leading-read);
 }
 
@@ -21,7 +21,7 @@
 .nb-passage > h3 {
   margin-bottom: var(--space-3);
   color: var(--text);
-  font-size: var(--text-title);
+  font-size: var(--size-title);
 }
 
 .nb-passage .rich p {

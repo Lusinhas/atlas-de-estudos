@@ -46,13 +46,13 @@ function Entry({ section, kind }: { section: Section; kind: string }) {
         aria-describedby={`${id}-description`}
       >
         <span className="editor-glyph">
-          <AtlasIcon name={icon} size={22} />
+          <AtlasIcon name={icon} size={16} />
         </span>
         <span className="editor-entry">
           <strong id={id}>{title}</strong>
           <small id={`${id}-description`}>{description}</small>
         </span>
-        <AtlasIcon name="arrow" size={18} />
+        <AtlasIcon name="arrow" size={16} />
       </a>
     </li>
   );

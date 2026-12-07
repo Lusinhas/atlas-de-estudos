@@ -45,13 +45,13 @@
 }
 
 .nb-device h3 {
-  font-size: var(--text-title);
+  font-size: var(--size-title);
   overflow-wrap: anywhere;
 }
 
 .nb-device-head p {
   color: var(--text-faint);
-  font: var(--text-micro) / 1.4 var(--font-mono);
+  font: var(--size-micro) / 1.4 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   overflow-wrap: anywhere;

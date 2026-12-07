@@ -32,7 +32,7 @@ export function SearchPage({ url, data }: PageProps) {
               Tema ou palavra
             </label>
             <div className="search-command">
-              <AtlasIcon name="search" size={18} />
+              <AtlasIcon name="search" size={16} />
               <input
                 id="search-term"
                 name="busca"

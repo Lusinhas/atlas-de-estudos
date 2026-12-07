@@ -34,7 +34,7 @@
 .editor-audit-resource {
   display: block;
   color: var(--text);
-  font: var(--weight-medium) var(--text-small) / 1.4 var(--font-text);
+  font: var(--weight-medium) var(--size-small) / 1.4 var(--font-text);
 }
 
 .editor-audit code {
@@ -43,7 +43,7 @@
   margin-top: 2px;
   overflow: hidden;
   color: var(--text-faint);
-  font-size: var(--text-micro);
+  font-size: var(--size-micro);
   text-overflow: ellipsis;
   white-space: nowrap;
 }

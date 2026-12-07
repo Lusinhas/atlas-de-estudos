@@ -35,7 +35,7 @@ export function Row({ entry, complete, toggle }: Props) {
           )}
           {duration && (
             <time className="eyebrow" dateTime={`PT${minutes}M`}>
-              <AtlasIcon name="clock" size={14} />
+              <AtlasIcon name="clock" size={16} />
               {duration}
             </time>
           )}
@@ -45,7 +45,7 @@ export function Row({ entry, complete, toggle }: Props) {
       <div className="st-activity-actions">
         <a className="button small" href={destination.href}>
           {destination.label}
-          <AtlasIcon name="arrow" size={15} />
+          <AtlasIcon name="arrow" size={16} />
         </a>
         <ActivityCompletion
           complete={complete}

@@ -13,7 +13,7 @@
   min-height: 3rem;
   padding: 0 var(--space-4);
   color: var(--text);
-  font: var(--weight-strong) var(--text-ui) / 1.2 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.2 var(--font-text);
   list-style: none;
   cursor: pointer;
   transition: background-color var(--duration-quick) var(--ease-out);

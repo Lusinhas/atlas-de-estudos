@@ -58,18 +58,18 @@
   border-radius: var(--radius-m);
   background: none;
   color: var(--text-soft);
-  font: var(--weight-strong) var(--text-small) / 1 var(--font-text);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-text);
   transition:
     color var(--duration-instant) var(--ease-out),
     background-color var(--duration-instant) var(--ease-out);
 }
 
 .st-sizes button:nth-child(2) {
-  font-size: var(--text-body);
+  font-size: var(--size-body);
 }
 
 .st-sizes button:nth-child(3) {
-  font-size: var(--text-title);
+  font-size: var(--size-title);
 }
 
 .st-sizes button:hover {

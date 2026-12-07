@@ -1,7 +1,7 @@
 :root {
   background: var(--canvas);
   color: var(--text);
-  font: 400 var(--text-body) / var(--leading-ui) var(--font-text);
+  font: 400 var(--size-body) / var(--leading-ui) var(--font-text);
   text-size-adjust: 100%;
   accent-color: var(--accent);
   scrollbar-color: var(--line-strong) var(--canvas);

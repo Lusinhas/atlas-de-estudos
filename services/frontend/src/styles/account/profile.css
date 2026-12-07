@@ -22,7 +22,7 @@
 
 .account-identity strong {
   min-width: 0;
-  font-size: var(--text-title);
+  font-size: var(--size-title);
   font-weight: var(--weight-strong);
   line-height: var(--leading-tight);
   overflow-wrap: break-word;
@@ -31,7 +31,7 @@
 .account-identity > div > span:not(.tag) {
   min-width: 0;
   color: var(--text-faint);
-  font: var(--text-small) / 1.4 var(--font-mono);
+  font: var(--size-small) / 1.4 var(--font-mono);
   overflow-wrap: break-word;
 }
 

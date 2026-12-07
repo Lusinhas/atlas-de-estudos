@@ -57,7 +57,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
 
 function Direction({ previous, href }: { previous?: boolean; href?: string }) {
   const label = previous ? "Página anterior" : "Próxima página";
-  const icon = <AtlasIcon name="arrow" size={15} />;
+  const icon = <AtlasIcon name="arrow" size={16} />;
 
   return href ? (
     <a

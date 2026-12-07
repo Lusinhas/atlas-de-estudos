@@ -60,7 +60,7 @@
 .sim-stepper input {
   border-inline: 1px solid var(--line);
   color: var(--text);
-  font: var(--weight-medium) var(--text-read) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-read) / 1 var(--font-mono);
   text-align: center;
   appearance: textfield;
 }

@@ -30,7 +30,7 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
               href={`/questoes?busca=${encodeURIComponent(term)}`}
             >
               Ver todas as questões
-              <AtlasIcon name="arrow" size={14} />
+              <AtlasIcon name="arrow" size={16} />
             </a>
           )}
         </header>
@@ -56,7 +56,7 @@ function Entry({ item }: { item: Result }) {
       href={item.href}
     >
       <span className={`cue ${item.icon}`}>
-        <AtlasIcon name={item.icon} size={18} />
+        <AtlasIcon name={item.icon} size={16} />
       </span>
       <span className="search-copy">
         <small>{item.caption ?? item.meta}</small>

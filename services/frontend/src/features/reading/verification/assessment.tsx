@@ -25,7 +25,7 @@ export function Assessment({
     >
       <header className="st-head">
         <span className="st-glyph" aria-hidden="true">
-          <AtlasIcon name="exam" size={18} />
+          <AtlasIcon name="exam" size={16} />
         </span>
         <div>
           <h2 id="titulo-verificacao">Verificação da aula</h2>
@@ -77,7 +77,7 @@ function Result({ score, exit }: { score: Score; exit?: () => void }) {
       tabIndex={-1}
       data-passed={score.passed || undefined}
     >
-      <Icon name={score.passed ? "success" : "alert"} size={18} />
+      <Icon name={score.passed ? "success" : "alert"} size={16} />
       <span>
         <strong>
           {score.correct} de {score.total} acertos.

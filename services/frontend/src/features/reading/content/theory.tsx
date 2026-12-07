@@ -39,7 +39,7 @@ export function Theory({ data }: { data: Reading }) {
           <span id="conceito-da-aula" />
           <header className="st-head">
             <h2>
-              <AtlasIcon name="lesson" size={20} />O assunto em detalhes
+              <AtlasIcon name="lesson" size={16} />O assunto em detalhes
             </h2>
           </header>
           <div className="st-concept-body">
@@ -58,7 +58,7 @@ export function Theory({ data }: { data: Reading }) {
         <section id="conceitos-da-unidade" className="window st-paper st-concept">
           <header className="st-head">
             <h2>
-              <AtlasIcon name="notebook" size={20} />
+              <AtlasIcon name="notebook" size={16} />
               Conceitos da unidade
             </h2>
           </header>

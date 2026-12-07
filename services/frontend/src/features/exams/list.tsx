@@ -68,7 +68,7 @@ function Results({ url, listing }: { url: URL; listing: Listing<Exam> }) {
       </ul>
       {!listing.items.length && (
         <p className="pr-catalog-notice" role="status">
-          <AtlasIcon name="search" size={20} />
+          <AtlasIcon name="search" size={16} />
           Nenhum caderno encontrado para essa seleção.
         </p>
       )}

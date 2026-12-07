@@ -27,7 +27,7 @@
   border-radius: var(--radius-s);
   background: var(--sunken);
   color: var(--area);
-  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-mono);
 }
 
 .st-steps li > .katex-display:only-child {

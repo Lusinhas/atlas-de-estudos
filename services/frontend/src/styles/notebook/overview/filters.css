@@ -54,7 +54,7 @@
 
 .nb-count > p {
   color: var(--text-faint);
-  font: var(--text-micro) / 1.4 var(--font-mono);
+  font: var(--size-micro) / 1.4 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -70,7 +70,7 @@
 
 .nb-count[data-empty] > p {
   color: var(--text-soft);
-  font: var(--text-body) / var(--leading-ui) var(--font-text);
+  font: var(--size-body) / var(--leading-ui) var(--font-text);
   letter-spacing: normal;
   text-transform: none;
 }

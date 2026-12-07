@@ -49,7 +49,7 @@ export function Active({ session: s, now, update, finish, grading }: Props) {
               disabled={!s.choices[item.id]}
               onClick={() => choose("")}
             >
-              <AtlasIcon name="close" size={14} />
+              <AtlasIcon name="close" size={16} />
               Limpar resposta
             </button>
           </div>
@@ -82,7 +82,7 @@ export function Active({ session: s, now, update, finish, grading }: Props) {
           disabled={grading}
           onClick={finish}
         >
-          <AtlasIcon name="done" size={18} />
+          <AtlasIcon name="done" size={16} />
           {grading
             ? "Corrigindo…"
             : s.locked

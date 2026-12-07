@@ -22,7 +22,7 @@ export function Sources({ data }: { data: Reading }) {
                 <a href={work.href} target="_blank" rel="noreferrer">
                   {work.title}
                   <span className="visually-hidden"> (abre em nova aba)</span>
-                  <AtlasIcon name="externalFile" size={14} />
+                  <AtlasIcon name="externalFile" size={16} />
                 </a>
               ) : (
                 <strong>{work.title}</strong>

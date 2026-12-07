@@ -20,7 +20,7 @@
   margin-bottom: var(--space-3);
   padding: 0;
   color: var(--text-faint);
-  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.3 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -46,7 +46,7 @@
   grid-row: 1;
   grid-column: 2;
   color: var(--blue-300);
-  font: var(--weight-medium) var(--text-small) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-small) / 1 var(--font-mono);
 }
 
 .st-challenge label[data-letter] > input {
@@ -84,7 +84,7 @@
 
 .st-challenge footer [role="status"] {
   color: var(--warning);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 .st-swap > .masthead:last-child {

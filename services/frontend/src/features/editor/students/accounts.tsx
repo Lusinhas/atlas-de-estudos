@@ -58,7 +58,7 @@ export function ManagedAccount({
       <details className="disclosure access-edit">
         <summary>
           Editar acesso
-          <AtlasIcon name="down" size={14} />
+          <AtlasIcon name="down" size={16} />
         </summary>
         <div className="disclosure-content">
           <Action label="Atualizar conta" perform={update}>

@@ -22,7 +22,7 @@ export function Training({ items }: { items: Course[] }) {
       />
       <aside className="panel st-feature" aria-labelledby="training-strategies">
         <span className="st-tile" aria-hidden="true">
-          <AtlasIcon name="compass" size={24} />
+          <AtlasIcon name="compass" size={32} />
         </span>
         <div>
           <h2 id="training-strategies">Estratégias de prova</h2>

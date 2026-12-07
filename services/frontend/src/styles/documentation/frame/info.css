@@ -44,7 +44,7 @@
 
 #swagger-ui .info .title small pre {
   color: var(--text-soft);
-  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-mono);
 }
 
 #swagger-ui .info .title small.version-stamp pre {
@@ -53,6 +53,6 @@
 
 #swagger-ui .info :is(p, li, .description) {
   color: var(--text-soft);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
   line-height: var(--leading-ui);
 }

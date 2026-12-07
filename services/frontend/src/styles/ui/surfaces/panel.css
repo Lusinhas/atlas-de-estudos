@@ -1,13 +1,11 @@
-.panel,
-.result {
+.panel {
   padding: var(--space-6);
   border: 1px solid var(--line);
   border-radius: var(--radius-l);
   background: var(--surface);
 }
 
-.panel > h2,
-.result-group > h2 {
+.panel > h2 {
   font-size: var(--display-s);
 }
 
@@ -31,7 +29,7 @@
   border-bottom: 1px solid var(--line);
   background: var(--overlay);
   color: var(--text-soft);
-  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -85,8 +83,7 @@ a.card:active,
 }
 
 @media (max-width: 680px) {
-  .panel,
-  .result {
+  .panel {
     padding: var(--space-4);
   }
 }

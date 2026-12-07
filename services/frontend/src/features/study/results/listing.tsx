@@ -20,7 +20,7 @@ export function Listing({ lesson }: { lesson: Lesson }) {
       </div>
       <span className="st-cue">
         <span>Ler aula</span>
-        <AtlasIcon name="arrow" size={15} />
+        <AtlasIcon name="arrow" size={16} />
       </span>
     </a>
   );

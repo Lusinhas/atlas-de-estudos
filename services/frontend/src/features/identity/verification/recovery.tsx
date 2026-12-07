@@ -33,7 +33,7 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
       )}
       {method === "passkey" && (
         <p className="notice">
-          <Icon name="key" size={18} />
+          <Icon name="key" size={16} />
           Use a passkey cadastrada para confirmar a troca.
         </p>
       )}
@@ -81,7 +81,7 @@ export function RecoveryStatus({ heading, tone, children }: StatusProps) {
       className={`notice ${tone} recovery-status identity-step`}
       role={tone === "success" ? "status" : "alert"}
     >
-      <Icon name={marks[tone]} size={20} />
+      <Icon name={marks[tone]} size={16} />
       <div>
         <h2>{heading}</h2>
         <p>{children}</p>

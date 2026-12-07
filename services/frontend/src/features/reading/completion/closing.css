@@ -37,7 +37,7 @@
 
 .st-readingpanel > summary > strong {
   flex: 1;
-  font: var(--weight-strong) var(--text-body) / 1.3 var(--font-text);
+  font: var(--weight-strong) var(--size-body) / 1.3 var(--font-text);
 }
 
 .st-readingpanel > summary > svg:last-child {
@@ -89,7 +89,7 @@
 .st-bibliography li > a,
 .st-bibliography li > strong {
   color: var(--text);
-  font: var(--weight-strong) var(--text-ui) / 1.4 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-text);
 }
 
 .st-bibliography li > a {
@@ -106,14 +106,14 @@
 
 .st-bibliography small {
   color: var(--text-faint);
-  font: var(--text-micro) / 1.4 var(--font-mono);
+  font: var(--size-micro) / 1.4 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 
 .st-bibliography p {
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
 }
 

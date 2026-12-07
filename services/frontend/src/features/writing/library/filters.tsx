@@ -47,7 +47,7 @@ export function Filters({ url, tab, boards, wide }: Props) {
           className="button quiet"
           data-clear={clearState(query, names)}
         >
-          <AtlasIcon name="close" size={14} />
+          <AtlasIcon name="close" size={16} />
           Limpar filtros
         </a>
       </div>

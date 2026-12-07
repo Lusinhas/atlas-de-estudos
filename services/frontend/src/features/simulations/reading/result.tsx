@@ -34,7 +34,7 @@ export function Result({
         {Object.entries(outcomes).map(([key, { many, icon }]) => (
           <div key={key} data-outcome={key}>
             <dt>
-              <AtlasIcon name={icon} size={14} />
+              <AtlasIcon name={icon} size={16} />
               {many}
             </dt>
             <dd>{score[key as keyof typeof outcomes]}</dd>
@@ -66,7 +66,7 @@ export function Result({
               )}
               <div>
                 <dt>
-                  <AtlasIcon name="clock" size={13} />
+                  <AtlasIcon name="clock" size={16} />
                   Tempo por questão
                 </dt>
                 <dd>{clock(session.elapsed[item.id] ?? 0)}</dd>

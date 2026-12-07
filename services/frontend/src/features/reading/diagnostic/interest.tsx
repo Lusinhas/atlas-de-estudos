@@ -54,7 +54,7 @@ export function Interest({ id }: { id: string }) {
     <section className="window st-pilot">
       <header className="st-head">
         <h2>
-          <AtlasIcon name="adjust" size={20} />
+          <AtlasIcon name="adjust" size={16} />
           Antes de estudar juros compostos
         </h2>
       </header>

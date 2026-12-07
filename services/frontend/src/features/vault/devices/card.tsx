@@ -19,7 +19,7 @@ export function DeviceCard({ device, local, busy, onRemove, execute }: Props) {
     <article className="panel nb-device" data-current={current || undefined}>
       <header className="nb-device-head">
         <span className="nb-device-icon" aria-hidden="true">
-          <AtlasIcon name="devices" size={20} />
+          <AtlasIcon name="devices" size={16} />
         </span>
         <div>
           <h3>{device.name}</h3>

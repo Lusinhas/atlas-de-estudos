@@ -65,7 +65,7 @@
   border-radius: var(--radius-s);
   background: var(--method);
   color: var(--canvas);
-  font: var(--weight-strong) var(--text-micro) / 1 var(--font-mono);
+  font: var(--weight-strong) var(--size-micro) / 1 var(--font-mono);
   letter-spacing: 0.06em;
   text-align: center;
   text-shadow: none;
@@ -74,13 +74,13 @@
 #swagger-ui .opblock .opblock-summary-path,
 #swagger-ui .opblock .opblock-summary-path a {
   color: var(--text);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   font-weight: var(--weight-strong);
 }
 
 #swagger-ui .opblock .opblock-summary-description {
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 @media (max-width: 680px) {

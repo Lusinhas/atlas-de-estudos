@@ -27,7 +27,7 @@ export function Compose({ task, close }: Props) {
       }}
     >
       <h3 id="nb-compose-title" className="window-title">
-        <AtlasIcon name="annotation" size={14} />
+        <AtlasIcon name="annotation" size={16} />
         Escrever uma anotação
       </h3>
       <div className="window-body">

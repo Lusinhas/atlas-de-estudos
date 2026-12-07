@@ -26,11 +26,11 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
         <div className="chips pr-facts">
           {q.subject?.name && (
             <span className="tag">
-              <AtlasIcon name="lesson" size={13} /> {q.subject.name}
+              <AtlasIcon name="lesson" size={16} /> {q.subject.name}
             </span>
           )}
           <span className="tag">
-            <AtlasIcon name="question" size={13} />{" "}
+            <AtlasIcon name="question" size={16} />{" "}
             {numeric ? "Somatória" : caption(q.kind)}
           </span>
           {q.difficulty && <Badge value={q.difficulty} />}
@@ -40,7 +40,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
         <div className="pr-main">
           <article className="window pr-paper">
             <h2 className="window-title">
-              <AtlasIcon name="edit" size={14} />
+              <AtlasIcon name="edit" size={16} />
               Resolva a questão
             </h2>
             <div className="window-body">

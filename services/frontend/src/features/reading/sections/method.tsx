@@ -10,7 +10,7 @@ export function Method({ chapters }: { chapters: Chapter[] }) {
       <header id={introduction.id} className="st-head">
         <h3>
           <span className="st-glyph">
-            <AtlasIcon name="compass" size={18} />
+            <AtlasIcon name="compass" size={16} />
           </span>
           {introduction.title}
         </h3>

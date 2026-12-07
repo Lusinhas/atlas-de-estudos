@@ -19,7 +19,7 @@ export function Navigation({ session, navigate }: Props) {
           onClick={() => navigate(i)}
         >
           {i + 1}
-          <AtlasIcon name="check" size={10} />
+          <AtlasIcon name="check" size={16} />
         </button>
       ))}
     </nav>
@@ -48,12 +48,12 @@ export function Progress({ session, now }: { session: Session; now: number }) {
         <div className="sim-time">
           {remaining === null ? (
             <>
-              <AtlasIcon name="untimed" size={18} />
+              <AtlasIcon name="untimed" size={16} />
               <span>Sem limite de tempo</span>
             </>
           ) : (
             <>
-              <AtlasIcon name="clock" size={18} />
+              <AtlasIcon name="clock" size={16} />
               <span>
                 Tempo restante <b>{remaining}</b>
               </span>

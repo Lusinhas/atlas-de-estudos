@@ -47,7 +47,7 @@
 
 .pr-row h3 {
   color: var(--text);
-  font: var(--weight-strong) var(--text-read) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
 }
 
 .pr-row .meta > :first-child {
@@ -59,7 +59,7 @@
   max-width: 78ch;
   overflow: hidden;
   color: var(--text-soft);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
   line-height: 1.5;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;

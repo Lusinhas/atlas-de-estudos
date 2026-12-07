@@ -12,7 +12,7 @@ export function Tools() {
     <nav className="list nb-tools" aria-label="Ferramentas do caderno">
       {tools.map(([href, label, icon]) => (
         <a className="list-row" href={href} key={href}>
-          <AtlasIcon name={icon} size={18} />
+          <AtlasIcon name={icon} size={16} />
           {label}
           <Icon name="next" size={16} />
         </a>

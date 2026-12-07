@@ -53,7 +53,7 @@
 
 .account-summary small {
   color: var(--text-faint);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.4;
 }
 
@@ -62,7 +62,7 @@
   align-items: center;
   gap: var(--space-2);
   color: var(--link);
-  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-mono);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   white-space: nowrap;

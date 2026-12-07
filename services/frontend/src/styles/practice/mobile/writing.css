@@ -16,12 +16,12 @@
   }
 
   .pr-tabs a strong {
-    font: var(--weight-strong) var(--text-ui) / var(--leading-tight) var(--font-text);
+    font: var(--weight-strong) var(--size-ui) / var(--leading-tight) var(--font-text);
   }
 
   .pr-tabs a small {
     margin-top: 2px;
-    font-size: var(--text-micro);
+    font-size: var(--size-micro);
   }
 
   .pr-tabs i {
@@ -34,7 +34,7 @@
   }
 
   .practice .pr-tool-title {
-    font-size: var(--text-lead);
+    font-size: var(--size-lead);
   }
 
   .pr-fields[action="/redacoes/repertorios"] .pr-actions > :is(.pr-button, .button) {

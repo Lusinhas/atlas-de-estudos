@@ -9,7 +9,7 @@ export function Resources({ q, href }: { q: Question; href: string }) {
       <Notes q={q} href={href} />
       <section className="window" aria-label="Caderno da prova">
         <h2 className="window-title">
-          <AtlasIcon name="exam" size={14} />
+          <AtlasIcon name="exam" size={16} />
           Caderno da prova
         </h2>
         <div className="window-body">

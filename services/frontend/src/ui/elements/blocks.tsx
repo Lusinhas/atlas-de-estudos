@@ -8,6 +8,7 @@ type Heading = Content & {
   eyebrow?: ReactNode;
   image?: string;
   area?: string;
+  cover?: boolean;
 };
 
 export function PageHeader({
@@ -16,6 +17,7 @@ export function PageHeader({
   eyebrow,
   image,
   area,
+  cover,
   children,
 }: Heading) {
   return (
@@ -23,6 +25,7 @@ export function PageHeader({
       className="masthead"
       data-area={area}
       data-illustrated={image ? true : undefined}
+      data-cover={(image && cover) || undefined}
     >
       <div className="masthead-copy">
         {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}

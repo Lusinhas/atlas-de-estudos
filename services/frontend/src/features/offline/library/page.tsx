@@ -27,7 +27,7 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
         <Saved downloads={downloads} />
         <section className="window nb-picker" aria-labelledby="nb-picker-title">
           <h2 id="nb-picker-title" className="window-title">
-            <AtlasIcon name="download" size={14} />
+            <AtlasIcon name="download" size={16} />
             Baixar um conjunto
           </h2>
           <div className="window-body">

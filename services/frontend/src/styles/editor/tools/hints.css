@@ -16,7 +16,7 @@
 
 .hint-reference .rich {
   color: var(--text);
-  font-size: var(--text-body);
+  font-size: var(--size-body);
 }
 
 .hint-writing {
@@ -51,14 +51,14 @@
   border: 1px solid color-mix(in srgb, var(--area-questions) 45%, transparent);
   border-radius: var(--radius-s);
   color: var(--area-questions);
-  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-mono);
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
 .hint-step strong {
   color: var(--text);
-  font: var(--weight-strong) var(--text-ui) / 1.3 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-text);
 }
 
 .hint-actions {
@@ -82,7 +82,7 @@
 }
 
 .hint-current h3 {
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
 }
 
 @container editor-main (width < 48rem) {

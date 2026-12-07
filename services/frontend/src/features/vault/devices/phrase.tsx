@@ -21,7 +21,7 @@ export function Phrase({ phrase = "" }: { phrase?: string }) {
   return (
     <section className="window nb-phrase" aria-labelledby={`${panel}-title`}>
       <h3 id={`${panel}-title`} className="window-title">
-        <Icon name="key" size={14} />
+        <Icon name="key" size={16} />
         Frase de sincronização
       </h3>
       <div className="window-body">

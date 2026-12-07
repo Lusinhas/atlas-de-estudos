@@ -22,7 +22,7 @@
 
 .st-reader .st-exercise .st-entry label > textarea {
   min-height: 5.5rem;
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
 }
 
 .st-entry-actions {

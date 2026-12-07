@@ -56,7 +56,7 @@ export function Directory(props: Props) {
             <a className="button small" href={`/treinos/${train}?etapa=${slug}`}>
               <AtlasIcon name="track" size={16} />
               Abrir treino da etapa
-              <AtlasIcon name="arrow" size={15} />
+              <AtlasIcon name="arrow" size={16} />
             </a>
           </footer>
         )}
@@ -82,14 +82,14 @@ function Row({ lesson, course, index, strategy }: RowProps) {
         <strong>{lesson.title}</strong>
         {lesson.readingMinutes > 0 && (
           <small className="st-time">
-            <AtlasIcon name="clock" size={14} />
+            <AtlasIcon name="clock" size={16} />
             {lesson.readingMinutes} min
           </small>
         )}
       </span>
       <span className="st-cue">
         <span>{strategy ? "Ler estratégia" : "Ler aula"}</span>
-        <AtlasIcon name="arrow" size={15} />
+        <AtlasIcon name="arrow" size={16} />
       </span>
     </a>
   );

@@ -28,7 +28,7 @@ export function EditorAccount({
       <details className={panel} data-compact={compact || undefined}>
         <PanelSummary className="editor-account-summary">
           <span className="editor-account-avatar">
-            <Icon name="user" size={18} />
+            <Icon name="user" size={16} />
           </span>
           <span className="editor-account-name">
             <small>{state.studentSession ? "Minha conta" : "Conta editorial"}</small>

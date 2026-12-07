@@ -45,7 +45,7 @@ export function Pages({ page, count, label, link }: PagesProps) {
     <nav className="editor-pages" aria-label={label}>
       {page > 1 && (
         <a className="button small" href={link(page - 1)} rel="prev">
-          <Icon name="back" size={14} />
+          <Icon name="back" size={16} />
           Anterior
         </a>
       )}
@@ -55,7 +55,7 @@ export function Pages({ page, count, label, link }: PagesProps) {
       {count > page && (
         <a className="button small" href={link(page + 1)} rel="next">
           Próxima
-          <Icon name="next" size={14} />
+          <Icon name="next" size={16} />
         </a>
       )}
     </nav>

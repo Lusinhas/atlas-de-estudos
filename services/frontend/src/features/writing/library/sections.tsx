@@ -71,7 +71,7 @@ export function Tabs({ tab, counts }: { tab: Section; counts: Counts }) {
             href={section.path}
             aria-current={section === tab ? "page" : undefined}
           >
-            <AtlasIcon name={section.icon} size={20} />
+            <AtlasIcon name={section.icon} size={16} />
             <span>
               <strong>{section.name}</strong>
               <small>

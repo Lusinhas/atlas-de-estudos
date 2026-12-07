@@ -18,7 +18,7 @@ export function Session({ due, refresh }: Props) {
   return (
     <section className="window nb-session" aria-labelledby="nb-session-title">
       <div className="window-title" aria-hidden="true">
-        <AtlasIcon name="clock" size={14} />
+        <AtlasIcon name="clock" size={16} />
         Sessão de hoje
       </div>
       <div className="window-body nb-session-body">

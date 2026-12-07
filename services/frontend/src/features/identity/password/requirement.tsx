@@ -44,7 +44,7 @@ export function Requirement({ id, state }: { id: string; state: Length }) {
       aria-live="polite"
       aria-atomic="true"
     >
-      <Icon name={marks[state]} size={14} />
+      <Icon name={marks[state]} size={16} />
       <span>
         <strong>{messages[state]}</strong> Evite senhas comuns, sequências, repetições e
         dados da conta.

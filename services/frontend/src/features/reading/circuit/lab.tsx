@@ -67,7 +67,7 @@ function Experiment({
     <section className="window st-pilot">
       <header className="st-head">
         <h2>
-          <AtlasIcon name="adjust" size={20} />
+          <AtlasIcon name="adjust" size={16} />
           Experimente a lei de Ohm
         </h2>
       </header>

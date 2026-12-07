@@ -21,7 +21,7 @@
 
 :is(.st-share, .st-count) {
   color: var(--text-soft);
-  font: var(--text-small) / 1.1 var(--font-mono);
+  font: var(--size-small) / 1.1 var(--font-mono);
 }
 
 .st-count b {
@@ -118,7 +118,7 @@
 
 .st-text p {
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
 }
 

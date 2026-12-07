@@ -22,16 +22,16 @@
 
 .editor-entry strong {
   color: var(--text);
-  font: var(--weight-strong) var(--text-title) / 1.25 var(--font-text);
+  font: var(--weight-strong) var(--size-title) / 1.25 var(--font-text);
 }
 
 .editor-tool .editor-entry strong {
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
 }
 
 .editor-entry small {
   color: var(--text-soft);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.5;
 }
 

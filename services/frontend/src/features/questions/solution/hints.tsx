@@ -16,7 +16,7 @@ export function Hints({ items }: { items: string[] }) {
     <section className="window pr-hints" aria-label="Pistas da questão">
       <header className="window-title">
         <h2>
-          <AtlasIcon name="note" size={14} />
+          <AtlasIcon name="note" size={16} />
           Pistas
         </h2>
         <span>

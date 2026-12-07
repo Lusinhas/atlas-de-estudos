@@ -23,12 +23,12 @@
   align-items: center;
   flex-wrap: wrap;
   gap: var(--space-2);
-  font-size: var(--text-body);
+  font-size: var(--size-body);
 }
 
 .account-method-copy p {
   color: var(--text-faint);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.4;
 }
 
@@ -65,7 +65,7 @@
 
 .account-passkey small {
   color: var(--text-faint);
-  font: var(--text-micro) / 1.4 var(--font-mono);
+  font: var(--size-micro) / 1.4 var(--font-mono);
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }

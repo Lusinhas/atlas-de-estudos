@@ -53,7 +53,7 @@
 }
 
 .nb-download h3 {
-  font-size: var(--text-body);
+  font-size: var(--size-body);
   overflow-wrap: anywhere;
 }
 
@@ -62,13 +62,13 @@
 }
 
 .nb-download .actions > a:not(.button) {
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   font-weight: var(--weight-strong);
 }
 
 .nb-preparing {
   color: var(--text-soft);
-  font: var(--text-small) / 1.4 var(--font-mono);
+  font: var(--size-small) / 1.4 var(--font-mono);
 }
 
 .nb-offline + .notice {

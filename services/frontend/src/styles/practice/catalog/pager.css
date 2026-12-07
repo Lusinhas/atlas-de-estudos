@@ -9,7 +9,7 @@
 
 .pr-pager > p {
   color: var(--text-faint);
-  font: var(--text-small) / 1.4 var(--font-mono);
+  font: var(--size-small) / 1.4 var(--font-mono);
 }
 
 .pr-pager > p strong {

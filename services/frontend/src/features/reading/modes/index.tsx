@@ -20,7 +20,7 @@ export function ModeRail({ mode, modes, change, path, locked }: Props) {
     key,
     label: (
       <>
-        {key === "rapida" && locked && <Icon name="padlock" size={13} />}
+        {key === "rapida" && locked && <Icon name="padlock" size={16} />}
         {labels[key]}
       </>
     ),

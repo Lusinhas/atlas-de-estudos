@@ -5,7 +5,7 @@
 }
 
 :is(.pr-paper, .pr-explanation) .pr-reading {
-  font-size: var(--text-read);
+  font-size: var(--size-read);
 }
 
 .pr-paper :is(.window-body, .sim-question-content) > .pr-reading {
@@ -23,6 +23,6 @@
   }
 
   :is(.pr-paper, .pr-explanation) .pr-reading {
-    font-size: var(--text-body);
+    font-size: var(--size-body);
   }
 }

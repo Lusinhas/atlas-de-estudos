@@ -32,7 +32,7 @@
 
 .account-heading > p {
   color: var(--text-soft);
-  font-size: var(--text-ui);
+  font-size: var(--size-ui);
 }
 
 .account-led {

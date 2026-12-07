@@ -9,7 +9,7 @@ export function Saved({ downloads }: { downloads: Downloads }) {
   return (
     <section className="window nb-saved" aria-labelledby="nb-saved-title">
       <h2 id="nb-saved-title" className="window-title">
-        <AtlasIcon name="devices" size={14} />
+        <AtlasIcon name="devices" size={16} />
         Neste aparelho
         {items.length > 0 && <span className="nb-saved-count">{items.length}</span>}
       </h2>

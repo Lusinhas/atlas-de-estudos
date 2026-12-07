@@ -27,7 +27,7 @@ export function UnitIntroduction({
           <span className="eyebrow">Introdução à unidade</span>
           <strong>{unit.title}</strong>
         </span>
-        <Icon name="down" size={17} />
+        <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
         <div className="st-sequence-unit">

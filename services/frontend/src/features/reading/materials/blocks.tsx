@@ -51,7 +51,7 @@ export function ReadingText({
               <aside className="st-material-recap" key={key}>
                 <header>
                   <span className="st-glyph">
-                    <AtlasIcon name="compass" size={18} />
+                    <AtlasIcon name="compass" size={16} />
                   </span>
                   <div>
                     <span className="eyebrow">Retomada</span>
@@ -74,7 +74,7 @@ export function ReadingText({
               <strong>
                 <AtlasIcon
                   name={value.title === "Exemplo" ? "lesson" : "notebook"}
-                  size={18}
+                  size={16}
                 />
                 <Prose compact text={value.title} />
               </strong>

@@ -6,7 +6,7 @@
 
 #swagger-ui .model-example .tab li {
   color: var(--text-faint);
-  font: var(--weight-medium) var(--text-small) / 1.3 var(--font-mono);
+  font: var(--weight-medium) var(--size-small) / 1.3 var(--font-mono);
 }
 
 #swagger-ui .model-example .tab li.active {
@@ -29,7 +29,7 @@
   border-radius: var(--radius-m);
   box-shadow: inset 0 0 0 100vmax var(--canvas);
   color: var(--text);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
   line-height: 1.6;
 }
 

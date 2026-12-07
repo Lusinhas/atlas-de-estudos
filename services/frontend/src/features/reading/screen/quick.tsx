@@ -33,7 +33,7 @@ export function Quick({ path, progress, data }: Props) {
   return (
     <section className="window st-quick" aria-labelledby="titulo-aula-rapida">
       <span className="st-glyph">
-        <AtlasIcon name="lock" size={20} />
+        <AtlasIcon name="lock" size={16} />
       </span>
       <div className="st-quick-copy">
         <h2 id="titulo-aula-rapida">Liberar a Aula rápida</h2>

@@ -84,7 +84,7 @@
 
 .totp-code {
   max-width: 12rem;
-  font: var(--weight-medium) var(--text-title) / 1 var(--font-mono);
+  font: var(--weight-medium) var(--size-title) / 1 var(--font-mono);
   letter-spacing: 0.3em;
 }
 

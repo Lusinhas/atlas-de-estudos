@@ -18,7 +18,7 @@ export function Opening({
     <section id="exemplo-guiado" className="window st-worked">
       <header className="st-head">
         <h2>
-          <Icon name="lesson" size={20} />
+          <Icon name="lesson" size={16} />
           Outro exemplo guiado
         </h2>
       </header>
@@ -88,7 +88,7 @@ export function WorkedChapter({ chapter }: { chapter: Chapter }) {
     <section id={chapter.id} className="window st-worked st-worked-chapter">
       <header className="st-head">
         <Heading id={heading.id}>
-          <Icon name="lesson" size={20} />
+          <Icon name="lesson" size={16} />
           <span>
             {labeled ? (
               <>

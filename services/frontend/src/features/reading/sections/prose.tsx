@@ -45,7 +45,7 @@ export function ProsePage({
             {chapter.level !== undefined && <Heading>{chapter.title}</Heading>}
             {lead && (
               <p className="st-preface">
-                <AtlasIcon name="lesson" size={20} />
+                <AtlasIcon name="lesson" size={16} />
                 <span>
                   <Prose compact text={lead.text} />
                 </span>

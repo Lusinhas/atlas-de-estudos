@@ -54,13 +54,13 @@
 .welcome-copy > p {
   max-width: 50ch;
   color: var(--text-soft);
-  font-size: var(--text-lead);
+  font-size: var(--size-lead);
   line-height: 1.6;
 }
 
 .welcome-copy > .welcome-hint {
   color: var(--text-faint);
-  font-size: var(--text-small);
+  font-size: var(--size-small);
 }
 
 @media (max-width: 860px) {
@@ -76,6 +76,6 @@
   }
 
   .welcome-copy > p {
-    font-size: var(--text-body);
+    font-size: var(--size-body);
   }
 }

@@ -46,7 +46,7 @@ export function Notes({ q, href }: { q: Question; href: string }) {
   return (
     <section className="window pr-notes">
       <h2 className="window-title">
-        <AtlasIcon name="annotation" size={14} />
+        <AtlasIcon name="annotation" size={16} />
         Minhas anotações
       </h2>
       <div className="window-body">

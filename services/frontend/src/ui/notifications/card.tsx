@@ -71,7 +71,7 @@ export function Card({ notice, leaving, close, finish }: Props) {
       onPointerLeave={() => setHovered(false)}
     >
       <span className="toast-mark">
-        <Icon name={icons[notice.tone]} size={20} />
+        <Icon name={icons[notice.tone]} size={16} />
       </span>
       <p aria-hidden="true">{notice.message}</p>
       <button
@@ -93,7 +93,7 @@ export function Card({ notice, leaving, close, finish }: Props) {
           }
         }}
       >
-        <Icon name="close" size={18} />
+        <Icon name="close" size={16} />
       </button>
     </div>
   );

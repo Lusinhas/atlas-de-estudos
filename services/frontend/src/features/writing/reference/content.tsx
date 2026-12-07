@@ -28,7 +28,7 @@ export function Content({
       ) : (
         standalone && (
           <p className="notice" role="status">
-            <AtlasIcon name="info" size={18} />
+            <AtlasIcon name="info" size={16} />
             Este repertório ainda não registra usos na dissertação.
           </p>
         )
