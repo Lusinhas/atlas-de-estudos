@@ -40,9 +40,15 @@ export function ItemReader({
   return (
     <>
       {question ? (
-        <div className="sim-question-content">
-          {question.context && <Context blocks={question.context} />}
-          <Reading blocks={question.statement} />
+        <div className="sim-question-content arrive">
+          {question.context && (
+            <div className="pr-sheet-context">
+              <Context blocks={question.context} />
+            </div>
+          )}
+          <div className="pr-sheet-body">
+            <Reading blocks={question.statement} />
+          </div>
           <Alternatives
             choices={question.choices}
             selected={selection}
@@ -50,17 +56,21 @@ export function ItemReader({
           />
         </div>
       ) : (
-        !error && (
-          <div className="sim-loading" aria-hidden="true">
-            <span className="skeleton" />
-            <span className="skeleton" />
-            <span className="skeleton" />
-          </div>
-        )
+        !error && <Loading />
       )}
       <p className={error ? "notice danger" : "sim-status"} role="status">
         {error}
       </p>
     </>
+  );
+}
+
+function Loading() {
+  return (
+    <div className="sim-loading" aria-hidden="true">
+      <span className="skeleton" />
+      <span className="skeleton" />
+      <span className="skeleton" />
+    </div>
   );
 }

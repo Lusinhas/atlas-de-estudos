@@ -1,45 +1,39 @@
 import { type FormEvent, useState } from "react";
 import type { Catalog } from "~/features/practice/transport";
 import { begin, draw, invalidPlan, type Session } from "~/features/simulations/session";
-import { Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
-import { Guide, Plan } from "./plan";
+import { Guide, type Plan, Settings, usePlan } from "./plan";
 
-export function Setup({
-  catalog,
-  start,
-}: {
+interface SetupProps {
   catalog: Catalog;
   start: (s: Session) => void;
-}) {
+}
+
+export function Setup({ catalog, start }: SetupProps) {
+  const plan = usePlan(catalog);
   const [pending, busy] = useState(false);
-  const [unlimited, toggle] = useState(false);
   const [error, warn] = useState("");
   const [empty, setEmpty] = useState(false);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-
-    const fields = new FormData(event.currentTarget);
-    const count = Number(fields.get("count"));
-    const duration = unlimited ? null : Number(fields.get("duration"));
+    const count = Number(plan.count);
+    const duration = plan.unlimited ? null : Number(plan.duration);
     const problem = invalidPlan(count, duration);
+
     setEmpty(false);
+    warn(problem);
     if (problem) {
-      warn(problem);
       return;
     }
 
-    warn("");
     busy(true);
-
     try {
-      const { items } = await draw(query(fields, count));
-
-      if (!items.length) {
-        setEmpty(true);
-      } else {
+      const { items } = await draw(query(plan, count));
+      setEmpty(!items.length);
+      if (items.length) {
         start(begin(items, count, duration, Date.now()));
       }
     } catch {
@@ -49,24 +43,25 @@ export function Setup({
     }
   }
 
-  function choose(value: boolean) {
-    toggle(value);
-    warn("");
-  }
-
   return (
     <section className="pr-detail sim-configure">
       <form className="pr-panel sim-setup" onSubmit={submit} aria-busy={pending}>
         <SectionTitle>Monte seu simulado</SectionTitle>
         <div className="sim-settings">
-          <Filters catalog={catalog} />
-          <Plan pending={pending} unlimited={unlimited} choose={choose} />
+          <Filters catalog={catalog} {...plan} />
+          <Settings plan={plan} />
         </div>
         {empty && (
           <p className="notice warning" role="status">
             Nenhuma questão disponível para esses filtros.
           </p>
         )}
+        <footer className="pr-foot sim-start">
+          <button type="submit" className="button primary" disabled={pending}>
+            {pending ? "Preparando simulado…" : "Iniciar simulado"}
+            {!pending && <Icon name="arrow" size={16} />}
+          </button>
+        </footer>
         <Toast message={error} tone="error" dismiss={() => warn("")} />
       </form>
       <Guide />
@@ -74,14 +69,12 @@ export function Setup({
   );
 }
 
-function query(fields: FormData, count: number) {
+function query(plan: Plan, count: number) {
   const search = new URLSearchParams({ count: String(count) });
 
-  for (const key of ["institution", "subject"]) {
-    const value = String(fields.get(key) ?? "");
-
-    if (value) {
-      search.set(key, value);
+  for (const key of ["institution", "subject"] as const) {
+    if (plan[key]) {
+      search.set(key, plan[key]);
     }
   }
 

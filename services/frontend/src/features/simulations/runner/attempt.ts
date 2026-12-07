@@ -7,6 +7,7 @@ import {
   restore,
   type Session,
 } from "~/features/simulations/session";
+import { signedIn } from "~/ui/session";
 
 type Notify = (message: string) => void;
 type Store = (session: Session) => void;
@@ -86,9 +87,11 @@ async function grade(s: Session, owner: string, set: Store, show: Notify) {
   try {
     const score = await gradeSession(settled);
     set({ ...settled, score });
-    await recordScore(settled, score, owner).catch(() =>
-      show("O resultado está disponível. Falha ao salvar no caderno."),
-    );
+    if (signedIn()) {
+      await recordScore(settled, score, owner).catch(() =>
+        show("O resultado está disponível. Falha ao salvar no caderno."),
+      );
+    }
   } catch {
     show("Não foi possível corrigir o simulado.");
   }

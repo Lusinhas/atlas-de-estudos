@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { deliver } from "./exam";
 
 test("a prova sem limite retoma a aba e aguarda a correção manual", async ({
   page,
@@ -25,7 +26,7 @@ test("a prova sem limite retoma a aba e aguarda a correção manual", async ({
   await expect(answer).toBeChecked();
   await expect(page.getByText("Sem limite de tempo", { exact: true })).toBeVisible();
   await expect(page.getByText("Tempo restante")).toHaveCount(0);
-  await page.getByRole("button", { name: "Corrigir simulado" }).click();
+  await deliver(page, "Você respondeu a questão.");
   await expect(
     page.getByRole("heading", { name: "Resultado do simulado" }),
   ).toBeVisible();
