@@ -19,12 +19,14 @@ export function Hints({ items }: { items: string[] }) {
       <div aria-live="polite" aria-relevant="additions">
         {shown > 0 && (
           <ol ref={list}>
-            {keyed(items.slice(0, shown)).map(({ key, value: hint }, i) => (
+            {keyed(items.slice(0, shown)).map(({ key, value }, index) => (
               <li tabIndex={-1} key={key}>
-                <span className="pr-row-mark" aria-hidden="true">
-                  {i + 1}
-                </span>
-                <span>{hint}</span>
+                <div>
+                  <span className="pr-hint-mark" aria-hidden="true">
+                    {index + 1}
+                  </span>
+                  <span>{value}</span>
+                </div>
               </li>
             ))}
           </ol>
@@ -35,7 +37,7 @@ export function Hints({ items }: { items: string[] }) {
           <button
             type="button"
             className="button small"
-            onClick={() => reveal((n) => Math.min(n + 1, items.length))}
+            onClick={() => reveal((count) => Math.min(count + 1, items.length))}
           >
             <Icon name="plus" size={16} />
             {shown ? "Revelar próxima pista" : "Revelar primeira pista"}

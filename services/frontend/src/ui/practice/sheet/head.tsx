@@ -1,15 +1,14 @@
-type Value = string | number | null | undefined;
-
-export type SheetFact = [label: string, value: Value];
+type Value = string | number | null | undefined | false;
 
 interface HeadProps {
   number: string | number;
   total?: number;
-  facts: SheetFact[];
+  identity: string;
+  facts: Value[];
 }
 
-export function SheetHead({ number, total, facts }: HeadProps) {
-  const present = facts.filter(([, value]) => value || value === 0);
+export function SheetHead({ number, total, identity, facts }: HeadProps) {
+  const present = facts.filter((fact) => fact || fact === 0);
 
   return (
     <header className="pr-sheet-head">
@@ -17,16 +16,12 @@ export function SheetHead({ number, total, facts }: HeadProps) {
         <span>Questão</span> <b>{padded(number)}</b>
         {total !== undefined && <span> de {padded(total)}</span>}
       </p>
-      {present.length > 0 && (
-        <dl className="pr-sheet-facts">
-          {present.map(([label, value]) => (
-            <div key={label}>
-              <dt>{label}</dt>
-              <dd>{value}</dd>
-            </div>
-          ))}
-        </dl>
-      )}
+      <p className="pr-sheet-source">
+        <strong>{identity}</strong>
+        {present.map((fact) => (
+          <span key={String(fact)}>{fact}</span>
+        ))}
+      </p>
     </header>
   );
 }

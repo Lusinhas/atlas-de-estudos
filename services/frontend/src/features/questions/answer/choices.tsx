@@ -1,99 +1,129 @@
 import type { Choice, Question } from "~/features/questions/reader";
-import { Icon } from "~/ui/elements";
-import { Reading } from "~/ui/practice";
+import { PenMark, Reading } from "~/ui/practice";
 import { propositions, sum } from "./grading";
 
-export function Alternatives({
-  choices,
-  selected,
-  onChange,
-  keys,
-  incorrect,
-}: {
+interface AlternativesProps {
   choices: Choice[];
   selected: string;
-  onChange: (v: string) => void;
+  onChange: (value: string) => void;
   keys?: string[];
   incorrect?: string;
-}) {
+}
+
+interface SumProps {
+  question: Question;
+  selected: string[];
+  change: (value: string[]) => void;
+}
+
+export function Alternatives(props: AlternativesProps) {
+  const { choices, selected, onChange, keys, incorrect } = props;
+
   return (
     <fieldset className="pr-options">
-      <legend>Escolha uma alternativa</legend>
-      {choices.map((choice) => {
-        const letter = choice.letter;
-        const key = keys?.includes(letter.toUpperCase());
-        const grade = key ? "true" : letter === incorrect ? "false" : undefined;
-
-        return (
-          <label key={letter} className="pr-option" data-grade={grade}>
-            <input
-              type="radio"
-              name="alternativa"
-              value={letter}
-              checked={letter === selected}
-              onChange={() => onChange(letter)}
-            />
-            <strong>{letter}</strong>
-            <div>
-              <Reading blocks={choice.content} />
-              {choice.asset?.url &&
-                !choice.content.some((b) => b.type === "figure") && (
-                  <img src={choice.asset.url} alt={choice.asset.alt ?? ""} />
-                )}
-            </div>
-            {grade && (
-              <span className="pr-option-key">
-                <Icon name={key ? "check" : "close"} size={16} />
-                {key && <span>Gabarito</span>}
-              </span>
-            )}
-          </label>
-        );
-      })}
+      <legend className="visually-hidden">Escolha uma alternativa</legend>
+      {choices.map((choice) => (
+        <Alternative
+          key={choice.letter}
+          choice={choice}
+          checked={choice.letter === selected}
+          choose={() => onChange(choice.letter)}
+          grade={grade(choice.letter, keys, incorrect)}
+        />
+      ))}
     </fieldset>
   );
 }
 
-export function SumChoices({
-  question,
-  selected,
-  change,
+function Alternative({
+  choice,
+  checked,
+  choose,
+  grade,
 }: {
-  question: Question;
-  selected: string[];
-  change: (v: string[]) => void;
+  choice: Choice;
+  checked: boolean;
+  choose: () => void;
+  grade?: "true" | "false";
 }) {
+  const figure = choice.content.some((block) => block.type === "figure");
+
+  return (
+    <label className="pr-option" data-grade={grade}>
+      <input
+        type="radio"
+        name="alternativa"
+        value={choice.letter}
+        checked={checked}
+        onChange={choose}
+      />
+      <strong className="pr-bubble">
+        {choice.letter}
+        {grade === "false" && <PenMark kind="wrong" />}
+      </strong>
+      <div className="pr-option-text">
+        <Reading blocks={choice.content} />
+        {choice.asset?.url && !figure && (
+          <img src={choice.asset.url} alt={choice.asset.alt ?? ""} />
+        )}
+      </div>
+      {grade === "true" && (
+        <span className="pr-option-key">
+          <PenMark kind="right" />
+          <span>Gabarito</span>
+        </span>
+      )}
+    </label>
+  );
+}
+
+function grade(letter: string, keys?: string[], incorrect?: string) {
+  if (keys?.includes(letter.toUpperCase())) {
+    return "true";
+  }
+
+  return letter === incorrect ? "false" : undefined;
+}
+
+export function SumChoices({ question, selected, change }: SumProps) {
+  const toggle = (label: string, checked: boolean) =>
+    change(
+      checked
+        ? [...selected, label].sort()
+        : selected.filter((value) => value !== label),
+    );
+
   return (
     <div className="pr-sum">
       <fieldset className="pr-options">
-        <legend>Selecione as proposições corretas</legend>
+        <legend className="visually-hidden">Selecione as proposições corretas</legend>
         {propositions(question).map((item) => (
           <label key={item.label} className="pr-option">
             <input
               type="checkbox"
               checked={selected.includes(item.label)}
-              onChange={(e) =>
-                change(
-                  e.target.checked
-                    ? [...selected, item.label].sort()
-                    : selected.filter((v) => v !== item.label),
-                )
-              }
+              onChange={(event) => toggle(item.label, event.target.checked)}
             />
-            <strong>{item.label}</strong>
+            <strong className="pr-bubble">{item.label}</strong>
             <Reading blocks={item.blocks} />
           </label>
         ))}
       </fieldset>
-      <div className="pr-selection">
-        <b>Sua seleção</b>
-        <output aria-label="Sua seleção">
-          {selected.length > 1 && `${selected.join(" + ")} = `}
-          <strong>
-            {selected.length ? String(sum(selected)).padStart(2, "0") : "0"}
-          </strong>
-        </output>
-      </div>
+      <Selection selected={selected} />
+    </div>
+  );
+}
+
+function Selection({ selected }: { selected: string[] }) {
+  return (
+    <div className="pr-selection">
+      <b>Sua seleção</b>
+      <output aria-label="Sua seleção">
+        {selected.length > 1 && `${selected.join(" + ")} = `}
+        <strong>
+          {selected.length ? String(sum(selected)).padStart(2, "0") : "0"}
+        </strong>
+      </output>
     </div>
   );
 }

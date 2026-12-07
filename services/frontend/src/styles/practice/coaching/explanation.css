@@ -6,7 +6,11 @@
 
 .pr-explanation h3 {
   color: var(--text);
-  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-lead) / var(--leading-tight) var(--font-ui);
+}
+
+.pr-explanation .pr-reading {
+  font-size: var(--size-read);
 }
 
 .pr-explanation .pr-reading > * + * {
@@ -25,7 +29,7 @@
 
 .pr-why {
   padding-left: var(--space-4);
-  border-left: 3px solid var(--line-strong);
+  border-left: 2px solid var(--line-strong);
   color: var(--text-soft);
 }
 
@@ -38,7 +42,7 @@
   min-height: 48px;
   padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
   border: 1px solid var(--success-line);
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-m);
   background: var(--success-surface);
 }
 
@@ -53,16 +57,20 @@
 .pr-key b {
   display: inline-grid;
   place-items: center;
-  min-height: 32px;
+  min-height: 30px;
   padding: 0 var(--space-3);
-  border-radius: var(--radius-m);
+  border-radius: 15px;
   background: var(--success);
   color: var(--canvas);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
 }
 
 @media (max-width: 720px) {
   .pr-explanation {
     padding: var(--space-4);
+  }
+
+  .pr-explanation .pr-reading {
+    font-size: var(--size-body);
   }
 }

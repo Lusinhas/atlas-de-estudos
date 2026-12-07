@@ -2,6 +2,7 @@ import { useCallback, useRef, useState } from "react";
 import { type Attempt, saveAttempt, setReview } from "~/features/notebook/local";
 import { grade, propositions, sum } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
+import { signedIn } from "~/ui/session";
 import { assessment, recordedCodes, useRecorded } from "./history";
 
 type Result = { correct: boolean | null; value: string };
@@ -44,7 +45,10 @@ export function useAttempt(q: Question) {
     const correct = grade(q, value, self);
 
     try {
-      await saveAttempt(attempt(q, value, correct, title));
+      if (signedIn()) {
+        await saveAttempt(attempt(q, value, correct, title));
+      }
+
       setUnavailable(false);
       report({ correct, value });
       warn("");
@@ -58,7 +62,7 @@ export function useAttempt(q: Question) {
 
   async function toggle(marked: boolean) {
     try {
-      await setReview(q.id, marked, title, location.pathname + location.search);
+      await setReview(q.id, marked, title, address());
       mark(marked);
     } catch {
       warn("Não foi possível salvar a marcação.");
@@ -91,8 +95,15 @@ function attempt(q: Question, choice: string, correct: boolean | null, title: st
     choice,
     correct,
     title,
-    url: location.pathname + location.search,
+    url: address(),
     subject: q.subject?.name,
     subjectSlug: q.subject?.slug,
   };
+}
+
+function address() {
+  const url = new URL(location.href);
+  url.searchParams.delete("lista");
+
+  return url.pathname + url.search;
 }
