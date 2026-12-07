@@ -151,7 +151,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [dialog.css](../../services/frontend/src/styles/notebook/base/dialog.css) — Desenha a janela de confirmação com faixa de aviso, ações e saída animada antes de atualizar a página.
 - [empty.css](../../services/frontend/src/styles/notebook/base/empty.css) — Compõe os estados vazios com arte pixelada em janela e o esqueleto exibido enquanto os registros abrem.
 - [fold.css](../../services/frontend/src/styles/notebook/base/fold.css) — Anima a abertura de painéis por linhas de grade e veste os detalhes expansíveis do caderno.
-- [frame.css](../../services/frontend/src/styles/notebook/base/frame.css) — Espaça as seções das páginas do caderno, monta as colunas e garante alvos de toque de 44 px no celular.
+- [frame.css](../../services/frontend/src/styles/notebook/base/frame.css) — Espaça as seções das páginas do caderno e monta as colunas.
 
 ### [notebook/calendar/](../../services/frontend/src/styles/notebook/calendar/)
 
