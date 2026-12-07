@@ -1,5 +1,5 @@
 import { Brand, Crumb } from "~/ui/common";
-import { AtlasIcon, PageHeader } from "~/ui/elements";
+import { Icon, PageHeader } from "~/ui/elements";
 import { Links } from "~/ui/header/links";
 
 const summary = "Consulte as operações públicas de leitura e prática do acervo.";
@@ -33,7 +33,7 @@ export function Layout({ restricted }: { restricted: boolean }) {
             >
               <div className="actions">
                 <a className="button" href="/api/openapi.json">
-                  <AtlasIcon name="externalFile" size={16} />
+                  <Icon name="externalFile" size={16} />
                   OpenAPI em JSON
                 </a>
               </div>
@@ -58,15 +58,20 @@ function Masthead() {
         <Brand />
         <search className="global-search">
           <a className="finder finder-login" href="/busca">
-            <AtlasIcon name="search" size={16} />
+            <Icon name="search" size={16} />
             Buscar no acervo
           </a>
         </search>
         <details className="mast-menu">
           <summary>
-            <AtlasIcon name="menu" size={16} />
-            <span className="menu-open">Menu</span>
-            <span className="menu-close">Fechar</span>
+            <span className="menu-open">
+              <Icon name="menu" size={16} />
+              Menu
+            </span>
+            <span className="menu-close">
+              <Icon name="close" size={16} />
+              Fechar
+            </span>
           </summary>
         </details>
       </div>
