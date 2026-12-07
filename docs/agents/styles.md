@@ -263,7 +263,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [draft.css](../../services/frontend/src/styles/practice/essay/draft.css) — Divide a mesa de escrita entre proposta e rascunho, dimensiona o texto, alinha o estado e o salvamento e mostra o atalho ao rascunho em telas estreitas.
 - [model.css](../../services/frontend/src/styles/practice/essay/model.css) — Dispõe o texto do modelo de redação ao lado dos comentários numerados e das fontes da banca.
 - [prompt.css](../../services/frontend/src/styles/practice/essay/prompt.css) — Formata a abertura, as folhas de orientação, apoio e tema, o destaque do tema e a lista de orientações da proposta.
-- [reference.css](../../services/frontend/src/styles/practice/essay/reference.css) — Organiza a ficha de repertório expandida na coleção e na página própria, com a ideia, os usos na dissertação e a fonte.
+- [reference.css](../../services/frontend/src/styles/practice/essay/reference.css) — Alinha o título do repertório à tecla de abrir na mesma linha da coleção e organiza a ficha expandida e a página própria, com a ideia, os usos na dissertação e a fonte.
 
 ### [practice/outcome/](../../services/frontend/src/styles/practice/outcome/)
 
@@ -304,10 +304,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [practice/writing/](../../services/frontend/src/styles/practice/writing/)
 
-- [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne a página da oficina, as abas das coleções, os filtros e as linhas de resultados, carregados depois da entrada de prática.
+- [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne a página da oficina, as abas das coleções e os filtros, carregados depois da entrada de prática.
 - [filters.css](../../services/frontend/src/styles/practice/writing/filters.css) — Distribui a busca, a instituição, o ano e as ações dos filtros na janela da oficina e alarga as ações no celular.
 - [page.css](../../services/frontend/src/styles/practice/writing/page.css) — Define a cor e a quebra de palavras longas das páginas da oficina, a leitura dos textos em corpo maior e o controle que expande repertórios e comentários.
-- [rows.css](../../services/frontend/src/styles/practice/writing/rows.css) — Desenha as linhas de propostas, modelos e repertórios, com metadados na cor da área e a ação que inverte as cores sob o ponteiro.
 - [tabs.css](../../services/frontend/src/styles/practice/writing/tabs.css) — Desenha a navegação entre propostas, modelos e repertórios com contagens e o vídeo invertido que desliza até a coleção escolhida.
 
 ## [search/](../../services/frontend/src/styles/search/)

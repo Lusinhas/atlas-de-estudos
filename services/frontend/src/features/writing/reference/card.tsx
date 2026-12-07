@@ -5,8 +5,8 @@ import { Content } from "./content";
 export function ReferenceCard({ item }: { item: Reference }) {
   return (
     <details className="disclosure wr-ref" data-panel-colors>
-      <summary className="list-row wr-row">
-        <span className="wr-row-body">
+      <summary className="list-row">
+        <span className="wr-ref-title">
           {item.author && (
             <span className="meta">
               <span>{item.author}</span>

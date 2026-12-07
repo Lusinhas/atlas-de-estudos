@@ -141,6 +141,7 @@ Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura 
 
 - [Filtros de redação](../../services/backend/tests/catalog/boundaries.rs)
 - [Oficina no navegador](../../tests/suites/features/practice/writing/workshop.spec.ts)
+- [Linhas da oficina](../../tests/suites/features/practice/writing/library.spec.ts)
 
 ## Caderno, revisões e caderno de erros
 
