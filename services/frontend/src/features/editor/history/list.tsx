@@ -82,7 +82,9 @@ function Change({ item }: { item: Row }) {
       </td>
       <td>
         <span className="editor-audit-resource">{resources[resource] ?? resource}</span>
-        {item.resourceId ? <code>{String(item.resourceId)}</code> : null}
+        {item.resourceId ? (
+          <code title={String(item.resourceId)}>{String(item.resourceId)}</code>
+        ) : null}
       </td>
       <td className="numeric">
         {Number.isFinite(time.getTime()) && (

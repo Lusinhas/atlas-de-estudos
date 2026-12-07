@@ -10,8 +10,16 @@
   background: var(--overlay);
 }
 
+.editor-audit .table {
+  table-layout: fixed;
+}
+
 .editor-audit .table th:first-child {
   width: 12rem;
+}
+
+.editor-audit .table th:last-child {
+  width: 11rem;
 }
 
 .editor-audit .table td {
@@ -31,10 +39,13 @@
 
 .editor-audit code {
   display: block;
+  max-width: 100%;
   margin-top: 2px;
+  overflow: hidden;
   color: var(--text-faint);
   font-size: var(--text-micro);
-  overflow-wrap: anywhere;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .editor-audit time {
@@ -44,6 +55,14 @@
 @media (max-width: 560px) {
   .editor-audit .table :is(th, td) {
     padding: var(--space-3);
+  }
+
+  .editor-audit .table th:first-child {
+    width: 7.5rem;
+  }
+
+  .editor-audit .table th:last-child {
+    width: 6.5rem;
   }
 
   .editor-audit .numeric {

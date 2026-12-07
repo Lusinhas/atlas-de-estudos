@@ -47,7 +47,10 @@ export function recordDisplay(section: string, item: Row): Display {
         tags: count(item.questionCount),
       };
     case "instituicoes":
-      return { title, meta: [text(item.shortName), text(item.slug)] };
+      return {
+        title,
+        meta: [text(item.shortName), text(item.slug)],
+      };
     default:
       return asset(item, title);
   }
