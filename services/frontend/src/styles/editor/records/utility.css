@@ -1,0 +1,54 @@
+.editor-utility {
+  margin-bottom: var(--space-6);
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.editor-utility > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3rem;
+  padding: 0 var(--space-4);
+  color: var(--text);
+  font: var(--weight-strong) var(--text-ui) / 1.2 var(--font-text);
+  list-style: none;
+  cursor: pointer;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.editor-utility > summary::-webkit-details-marker {
+  display: none;
+}
+
+.editor-utility > summary:hover {
+  background: var(--raised);
+}
+
+.editor-utility > summary:focus-visible {
+  outline-offset: -3px;
+}
+
+.editor-utility > summary > svg:first-child {
+  color: var(--blue-300);
+}
+
+.editor-utility > summary > svg:last-child {
+  margin-left: auto;
+  color: var(--text-faint);
+}
+
+.editor-utility[open] > summary > svg:last-child {
+  transform: rotate(180deg);
+}
+
+.editor-utility .editor-form {
+  padding: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.editor-saved {
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}

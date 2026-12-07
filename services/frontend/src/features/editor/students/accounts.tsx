@@ -1,45 +1,30 @@
-import { useId } from "react";
+import { Role } from "~/features/editor/controls";
 import { request } from "~/features/editor/session/request";
 import { Action } from "~/features/identity/controls";
 import { Credentials } from "~/features/identity/screen/register";
-import { roles, type StudentRole } from "~/features/identity/session";
-import { Icon } from "~/ui/elements";
-import type { Student } from "./model";
-
-function Role({ value = "student" }: { value?: StudentRole }) {
-  const id = useId();
-
-  return (
-    <label>
-      <span id={id}>Cargo</span>
-      <select name="role" aria-labelledby={id} defaultValue={value}>
-        {Object.entries(roles).map(([role, label]) => (
-          <option key={role} value={role}>
-            {label}
-          </option>
-        ))}
-      </select>
-    </label>
-  );
-}
+import { roles } from "~/features/identity/session";
+import { AtlasIcon, Icon } from "~/ui/elements";
+import { type Student, situation } from "./model";
 
 export function NewAccount({ token }: { token: string }) {
   return (
-    <section className="panel">
-      <h2>
-        <Icon name="account" size={24} />
+    <section className="window access-create" aria-labelledby="access-create">
+      <h2 className="window-title" id="access-create">
+        <Icon name="enroll" size={16} />
         Criar conta de estudante
       </h2>
-      <Action
-        label="Criar conta"
-        perform={async (form) => {
-          await request("students", "POST", token, Object.fromEntries(form));
-          location.reload();
-        }}
-      >
-        <Credentials creating />
-        <Role />
-      </Action>
+      <div className="window-body">
+        <Action
+          label="Criar conta"
+          perform={async (form) => {
+            await request("students", "POST", token, Object.fromEntries(form));
+            location.reload();
+          }}
+        >
+          <Credentials creating />
+          <Role />
+        </Action>
+      </div>
     </section>
   );
 }
@@ -51,38 +36,34 @@ export function ManagedAccount({
   student: Student;
   token: string;
 }) {
+  const [status, tone] = situation(student);
+
+  async function update(form: FormData) {
+    const path = `students/${encodeURIComponent(student.id)}`;
+    const body = { role: form.get("role"), disabled: form.has("disabled") };
+
+    await request(path, "PATCH", token, body);
+    location.reload();
+  }
+
   return (
-    <li className="managed-account">
-      <h3>{student.email}</h3>
-      <p>
-        <strong>{roles[student.role]}</strong>
-        {" · "}
-        {student.disabled
-          ? "Acesso desativado"
-          : student.emailVerified
-            ? "E-mail verificado"
-            : "Verificação pendente"}
-      </p>
-      <details className="disclosure">
-        <summary>Editar acesso</summary>
+    <li className="access-account">
+      <div className="access-identity">
+        <h3>{student.email}</h3>
+        <span className="chips">
+          <span className="tag">{roles[student.role]}</span>
+          <span className={`tag ${tone}`}>{status}</span>
+        </span>
+      </div>
+      <details className="disclosure access-edit">
+        <summary>
+          Editar acesso
+          <AtlasIcon name="down" size={14} />
+        </summary>
         <div className="disclosure-content">
-          <Action
-            label="Atualizar conta"
-            perform={async (form) => {
-              await request(
-                `students/${encodeURIComponent(student.id)}`,
-                "PATCH",
-                token,
-                {
-                  role: form.get("role"),
-                  disabled: form.has("disabled"),
-                },
-              );
-              location.reload();
-            }}
-          >
+          <Action label="Atualizar conta" perform={update}>
             <Role value={student.role} />
-            <label className="check">
+            <label className="editor-check">
               <input
                 type="checkbox"
                 name="disabled"

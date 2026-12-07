@@ -1,0 +1,82 @@
+.editor-directory nav {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.editor-directory ul {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.editor-collections {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.editor-tools ul {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr));
+  gap: var(--space-3);
+}
+
+.editor-tools h3 {
+  margin-bottom: var(--space-3);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.editor-directory li,
+.editor-directory .card {
+  height: 100%;
+}
+
+.editor-collection {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "glyph arrow" "copy copy";
+  align-content: start;
+  gap: var(--space-6) var(--space-3);
+}
+
+.editor-collection > svg:last-child {
+  grid-area: arrow;
+}
+
+.editor-collection .editor-glyph {
+  grid-area: glyph;
+}
+
+.editor-collection .editor-entry {
+  grid-area: copy;
+}
+
+.editor-tool {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+}
+
+@media (max-width: 1100px) {
+  .editor-collections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .editor-collections {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .editor-collection {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "glyph copy arrow";
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-4);
+  }
+}

@@ -1,8 +1,9 @@
-import type { EditorState } from "~/features/editor/session/model";
-import { ButtonLink } from "~/ui/elements";
+import { Pages, Search } from "~/features/editor/navigation";
+import type { EditorState, Row } from "~/features/editor/session/state";
 
-import { resources, verbs } from "./terms";
+import { resources, tones, verbs } from "./terms";
 
+const path = "/admin/auditoria";
 const date = new Intl.DateTimeFormat("pt-BR", {
   dateStyle: "short",
   timeStyle: "short",
@@ -10,66 +11,92 @@ const date = new Intl.DateTimeFormat("pt-BR", {
 });
 
 export function Audit({ state }: { state: EditorState }) {
-  const page = state.page ?? 1;
   const term = state.term ?? "";
-  const path = "/admin/auditoria";
+  const total = state.total ?? 0;
+  const items = state.items ?? [];
   const link = (page: number) =>
     `${path}?${new URLSearchParams({ busca: term, pagina: String(page) })}`;
 
   return (
-    <section className="editor-records editor-list" aria-labelledby="audit-heading">
-      <h2 id="audit-heading">Histórico de alterações</h2>
-      <form method="get" className="editor-search editor-history-search" action={path}>
-        <label>
-          Procurar registro
-          <input
-            type="search"
-            name="busca"
-            placeholder="Ação, recurso ou identificador"
-            defaultValue={term}
-          />
-        </label>
-        <button type="submit" className="button primary">
-          Pesquisar registros
-        </button>
-      </form>
-      {state.items?.length ? (
-        <ul className="editor-ledger editor-audit" aria-label="Alterações registradas">
-          {state.items.map((item) => {
-            const action = String(item.action);
-            const resource = String(item.resourceType);
-            const stamp = String(item.createdAt);
-            const time = new Date(
-              /^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:\.\d+)?$/u.test(stamp)
-                ? `${stamp.replace(" ", "T")}Z`
-                : stamp,
-            );
-
-            return (
-              <li key={String(item.id)}>
-                <strong>{verbs[action] ?? action}</strong>
-                <span title={item.resourceId ? String(item.resourceId) : undefined}>
-                  {resources[resource] ?? resource}
-                </span>
-                {Number.isFinite(time.getTime()) && (
-                  <time dateTime={time.toISOString()}>{date.format(time)}</time>
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      ) : (
-        <p>Nenhuma alteração encontrada.</p>
-      )}
-      <p className="editor-count" role="status">
-        {state.total ?? 0} {state.total === 1 ? "registro" : "registros"}
-      </p>
-      <div className="actions">
-        {page > 1 && <ButtonLink href={link(page - 1)}>Anterior</ButtonLink>}
-        {page < (state.pageCount ?? 0) && (
-          <ButtonLink href={link(page + 1)}>Próxima</ButtonLink>
+    <>
+      <Search
+        action={path}
+        term={term}
+        label="Procurar registro"
+        placeholder="Ação, recurso ou identificador"
+        submit="Pesquisar registros"
+      />
+      <section className="editor-records" aria-labelledby="audit-heading">
+        <header className="section-head">
+          <h2 id="audit-heading">Histórico de alterações</h2>
+          <p className="editor-count" role="status">
+            {total} {total === 1 ? "registro" : "registros"}
+          </p>
+        </header>
+        {items.length ? (
+          <div className="editor-audit">
+            <table className="table" aria-label="Alterações registradas">
+              <thead>
+                <tr>
+                  <th scope="col">Ação</th>
+                  <th scope="col">Recurso</th>
+                  <th scope="col" className="numeric">
+                    Data e hora
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {items.map((item) => (
+                  <Change key={String(item.id)} item={item} />
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <div className="empty editor-empty">
+            <p>
+              <strong>Nenhuma alteração encontrada.</strong>
+            </p>
+          </div>
         )}
-      </div>
-    </section>
+        <Pages
+          page={state.page ?? 1}
+          count={state.pageCount ?? 0}
+          label="Páginas do histórico"
+          link={link}
+        />
+      </section>
+    </>
   );
+}
+
+function Change({ item }: { item: Row }) {
+  const action = String(item.action);
+  const resource = String(item.resourceType);
+  const time = moment(String(item.createdAt));
+
+  return (
+    <tr>
+      <td>
+        <span className={`tag ${tones[action] ?? ""}`}>{verbs[action] ?? action}</span>
+      </td>
+      <td>
+        <span className="editor-audit-resource">{resources[resource] ?? resource}</span>
+        {item.resourceId ? (
+          <code title={String(item.resourceId)}>{String(item.resourceId)}</code>
+        ) : null}
+      </td>
+      <td className="numeric">
+        {Number.isFinite(time.getTime()) && (
+          <time dateTime={time.toISOString()}>{date.format(time)}</time>
+        )}
+      </td>
+    </tr>
+  );
+}
+
+function moment(stamp: string) {
+  const plain = /^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:\.\d+)?$/u.test(stamp);
+
+  return new Date(plain ? `${stamp.replace(" ", "T")}Z` : stamp);
 }

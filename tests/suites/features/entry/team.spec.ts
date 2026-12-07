@@ -37,7 +37,8 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
       alignment:
         Math.abs(crumbBox.left - bannerBox.left) +
         Math.abs(formBox.left - bannerBox.left),
-      widthDifference: Math.abs(formBox.width - bannerBox.width),
+      formWidth: formBox.width,
+      bannerWidth: bannerBox.width,
     };
   });
   expect(geometry.lines).toBeCloseTo(1);
@@ -46,7 +47,8 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   expect(geometry.formGap).toBeGreaterThanOrEqual(24);
   expect(geometry.formGap).toBeLessThan(34);
   expect(geometry.alignment).toBeLessThan(1);
-  expect(geometry.widthDifference).toBeLessThan(1);
+  const measure = Math.min(geometry.bannerWidth, 448);
+  expect(Math.abs(geometry.formWidth - measure)).toBeLessThan(1);
   const password = page.getByLabel("Senha", { exact: true });
   await page.getByLabel("Usuário", { exact: true }).fill(editor);
   await password.fill(crypto.randomUUID());
@@ -101,6 +103,9 @@ test("a equipe busca uma aula, registra uma instituição e confere a auditoria"
     name: "Áreas administrativas",
   });
   await navigationTabs.getByRole("link", { name: "Instituições" }).click();
+  await expect(
+    navigationTabs.getByRole("link", { name: "Instituições" }),
+  ).toHaveAttribute("aria-current", "page");
   const disclosure = page
     .locator("summary")
     .filter({ hasText: "Cadastrar instituição" });
@@ -120,17 +125,60 @@ test("a equipe busca uma aula, registra uma instituição e confere a auditoria"
   await expect(notice).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Editar registro" })).toBeVisible();
   await navigationTabs.getByRole("link", { name: "Auditoria" }).click();
-  const history = page.getByRole("list", { name: "Alterações registradas" });
-  const creation = history
-    .getByRole("listitem")
-    .filter({ has: page.getByText("Criação", { exact: true }) });
+  const history = page.getByRole("table", { name: "Alterações registradas" });
+  const changes = history.getByRole("row").filter({ has: page.getByRole("cell") });
+  const creation = changes.filter({ has: page.getByText("Criação", { exact: true }) });
   await expect(creation.getByText("Instituição", { exact: true })).toBeVisible();
-  const login = history
-    .getByRole("listitem")
-    .filter({ has: page.getByText("Entrada", { exact: true }) });
+  const login = changes.filter({ has: page.getByText("Entrada", { exact: true }) });
   await expect(login.getByText("Sessão", { exact: true })).toBeVisible();
   await page.getByLabel("Procurar registro").fill("Criação");
   await page.getByRole("button", { name: "Pesquisar registros" }).click();
-  await expect(history.getByRole("listitem")).toHaveCount(1);
+  await expect(changes).toHaveCount(1);
   await expect(creation.getByText("Instituição", { exact: true })).toBeVisible();
+});
+
+test("a exclusão de um registro pede confirmação e pode ser cancelada", async ({
+  page,
+  site,
+}) => {
+  const headers = { Origin: site.origin };
+  const session = await page.request.post(`${site.origin}/api/admin/login`, {
+    headers,
+    data: { username: editor, password: site.password },
+  });
+  expect(session.ok()).toBe(true);
+  const { csrfToken } = await (
+    await page.request.get(`${site.origin}/api/admin/me`)
+  ).json();
+  const created = await page.request.post(`${site.origin}/api/admin/institutions`, {
+    headers: { ...headers, "X-CSRF-Token": csrfToken },
+    data: {
+      name: "Instituto descartável",
+      shortName: "ID",
+      slug: "instituto-descartavel",
+    },
+  });
+  expect(created.ok()).toBe(true);
+  const { id } = await created.json();
+  await page.goto(`${site.origin}/admin/instituicoes/${encodeURIComponent(id)}`);
+
+  const remove = page.getByRole("button", { name: "Excluir registro" });
+  const dialog = page.getByRole("dialog", { name: "Excluir este registro?" });
+  await remove.click();
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole("button", { name: "Cancelar" })).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+  await expect(remove).toBeFocused();
+
+  await remove.click();
+  const deleted = page.waitForResponse(
+    (response) => response.request().method() === "DELETE",
+  );
+  await dialog.getByRole("button", { name: "Excluir registro" }).click();
+  expect((await deleted).ok()).toBe(true);
+  await expect(page).toHaveURL(`${site.origin}/admin/instituicoes`);
+  const records = page.getByRole("list", { name: "Instituições" });
+  await expect(records.getByRole("link")).toHaveCount(1);
+  await expect(records).not.toContainText("Instituto descartável");
 });

@@ -26,7 +26,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
       - [links.spec.ts](../../tests/suites/features/entry/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
-      - [team.spec.ts](../../tests/suites/features/entry/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la.
+      - [team.spec.ts](../../tests/suites/features/entry/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la. Percorre busca, cadastro, área atual na navegação e histórico em tabela e confirma ou cancela a exclusão de um registro pela janela modal.
 
     - **exams/**
       - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Alterna zero, uma e oito bancas no D1, confere a navegação por instituição e por simulados e exercita filtros de ano e busca.
@@ -95,6 +95,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **search/**
       - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita teclado, respostas concorrentes e o texto digitado antes de carregar o cabeçalho.
+      - [results.spec.ts](../../tests/suites/features/search/results.spec.ts) — Confere os grupos de resultados e a ordem de foco até a navegação, os atalhos sem resultados e a abertura com ilustração ausente ou disponível nos dois lados de 720 px.
 
     - **study/**
 

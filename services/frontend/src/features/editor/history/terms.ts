@@ -9,6 +9,15 @@ export const verbs: Record<string, string> = {
   import: "Importação",
   change_password: "Troca de senha",
 };
+
+export const tones: Record<string, string> = {
+  create: "success",
+  upload: "success",
+  import: "success",
+  delete: "danger",
+  change_password: "warning",
+};
+
 export const resources: Record<string, string> = {
   session: "Sessão",
   lessons: "Aula",
@@ -30,5 +39,6 @@ export function searchHistory(text: string) {
   const match = Object.entries({ ...verbs, ...resources }).find(
     ([, label]) => normalized(label) === term,
   );
+
   return match?.[0] ?? text;
 }

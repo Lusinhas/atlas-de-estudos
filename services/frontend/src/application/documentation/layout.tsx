@@ -1,13 +1,16 @@
-import { Brand } from "~/ui/common";
-import { ButtonLink, PageHeader } from "~/ui/elements";
+import { Brand, Crumb } from "~/ui/common";
+import { AtlasIcon, PageHeader } from "~/ui/elements";
 import { Links } from "~/ui/header/links";
+
+const summary = "Consulte as operações públicas de leitura e prática do acervo.";
 
 export function Layout({ restricted }: { restricted: boolean }) {
   return (
-    <html lang="pt-BR" data-session={restricted ? "" : undefined}>
+    <html lang="pt-BR" className="dark-mode" data-session={restricted ? "" : undefined}>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="dark" />
         <title>Documentação da API · Atlas de Estudos</title>
         <link rel="icon" href="/favicon.svg" />
         <link rel="stylesheet" href="/api/docs/swagger-ui.css" />
@@ -19,25 +22,61 @@ export function Layout({ restricted }: { restricted: boolean }) {
         <a className="skip" href="#conteudo">
           Ir para o conteúdo
         </a>
-        <header className="mast">
-          <div className="wrap api-docs-mast">
-            <Brand />
-            <ButtonLink href="/api/openapi.json">OpenAPI em JSON</ButtonLink>
-          </div>
-          <nav aria-label="Seções de estudo" className="sections">
-            <div className="wrap">
-              <Links path="/api/docs" />
-            </div>
-          </nav>
-        </header>
-        <main id="conteudo" className="wrap page api-docs" tabIndex={-1}>
-          <PageHeader title="Documentação da API" />
-          <div id="swagger-ui" />
-          <noscript>
-            <p className="panel">Consulte a especificação pelo link OpenAPI em JSON.</p>
-          </noscript>
-        </main>
+        <div id="atlas">
+          <Masthead />
+          <main id="conteudo" className="wrap page api-docs" tabIndex={-1}>
+            <Crumb label="Documentação da API" />
+            <PageHeader
+              eyebrow="Integração"
+              title="Documentação da API"
+              description={summary}
+            >
+              <div className="actions">
+                <a className="button" href="/api/openapi.json">
+                  <AtlasIcon name="externalFile" size={16} />
+                  OpenAPI em JSON
+                </a>
+              </div>
+            </PageHeader>
+            <div id="swagger-ui" />
+            <noscript>
+              <p className="panel">
+                Consulte a especificação pelo link OpenAPI em JSON.
+              </p>
+            </noscript>
+          </main>
+        </div>
       </body>
     </html>
+  );
+}
+
+function Masthead() {
+  return (
+    <header className="mast">
+      <div className="wrap mast-bar api-docs-mast">
+        <Brand />
+        <search className="global-search">
+          <a className="finder finder-login" href="/busca">
+            <AtlasIcon name="search" size={16} />
+            Buscar no acervo
+          </a>
+        </search>
+        <details className="mast-menu">
+          <summary>
+            <AtlasIcon name="menu" size={16} />
+            <span className="menu-open">Menu</span>
+            <span className="menu-close">Fechar</span>
+          </summary>
+        </details>
+      </div>
+      <nav aria-label="Seções de estudo" className="sections">
+        <div className="wrap sections-sheet">
+          <div className="sections-rail">
+            <Links path="/api/docs" />
+          </div>
+        </div>
+      </nav>
+    </header>
   );
 }

@@ -46,6 +46,18 @@ export const fieldSets: Record<string, readonly FieldName[]> = {
   assets: ["alt", "caption", "credit"],
 };
 
+const spans: Record<string, readonly FieldName[]> = {
+  "span-2": ["number", "year", "slug", "institutionId"],
+  "span-4": ["examId", "moduleId"],
+  wide: ["title", "subtitle", "name", "theme", "alt", "caption", "credit", "sourceUrl"],
+};
+
+const rows: Partial<Record<FieldName, number>> = {
+  statement: 6,
+  context: 5,
+  content: 14,
+};
+
 export function inputType(name: FieldName) {
   switch (name) {
     case "number":
@@ -60,4 +72,16 @@ export function inputType(name: FieldName) {
     default:
       return "text";
   }
+}
+
+export function fieldSpan(name: FieldName) {
+  if (inputType(name) === "textarea") {
+    return "wide";
+  }
+
+  return Object.keys(spans).find((span) => spans[span].includes(name));
+}
+
+export function fieldRows(name: FieldName) {
+  return rows[name] ?? 6;
 }

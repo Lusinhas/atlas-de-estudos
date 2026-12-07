@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
-import { recordDisplay } from "~/features/editor/fields/display";
-import { type EditorState, resources } from "~/features/editor/session";
-import { ButtonLink } from "~/ui/elements";
-import { DrawIcon } from "~/ui/elements/symbols";
+import { Pages, Search } from "~/features/editor/navigation";
+import type { EditorState } from "~/features/editor/session";
+import { Rows } from "./rows";
 
 export function Catalog({
   state,
@@ -12,102 +11,82 @@ export function Catalog({
   children?: ReactNode;
 }) {
   const path = `/admin/${state.section}`;
-  const page = state.page ?? 1;
   const term = state.term ?? "";
-  function next(value: number) {
-    return `${path}?${new URLSearchParams({ busca: term, pagina: String(value) })}`;
-  }
-
   const institution = state.section === "instituicoes";
-  const assets = state.section === "arquivos";
   const total = state.total ?? 0;
-  const count = `${total} ${total === 1 ? "registro" : "registros"}`;
-  return (
-    <section className="editor-list editor-records">
-      <h2>{institution ? "Instituições cadastradas" : "Registros do acervo"}</h2>
-      {!assets && children}
-      {!institution && (
-        <form method="get" action={path} className="editor-search">
-          <label>
-            Procurar registro
-            <input
-              name="busca"
-              type="search"
-              placeholder="Pesquisar por título ou identificador"
-              defaultValue={term}
-            />
-          </label>
-          <button type="submit" className="button primary">
-            Pesquisar registros
-          </button>
-          {!assets && <ButtonLink href={`${path}/novo`}>Criar registro</ButtonLink>}
-        </form>
-      )}
-      {state.items?.length ? (
-        <ul
-          className={institution ? "editor-ledger" : "editor-rows"}
-          aria-label={
-            institution ? resources[state.section][1] : "Registros editoriais"
-          }
-        >
-          {state.items.map((item) => {
-            const href = `${path}/${encodeURIComponent(String(item.id))}`;
-            const display = recordDisplay(state.section, item);
-            const details = [...new Set(display.meta)].filter(
-              (value) => value && value !== display.title,
-            );
+  const items = state.items ?? [];
+  const link = (page: number) =>
+    `${path}?${new URLSearchParams({ busca: term, pagina: String(page) })}`;
 
-            return institution ? (
-              <li key={href}>
-                <strong>
-                  <a href={href}>{String(item.shortName || item.name)}</a>
-                </strong>
-                {item.shortName && item.shortName !== item.name ? (
-                  <span>{String(item.name)}</span>
-                ) : null}
-              </li>
-            ) : (
-              <li key={href}>
-                <a className="editor-row" href={href}>
-                  <div className="editor-row-copy">
-                    {!!details.length && (
-                      <small className="editor-row-facts">
-                        {details.map((detail) => (
-                          <span key={detail}>{detail}</span>
-                        ))}
-                      </small>
-                    )}
-                    <h3>{display.title}</h3>
-                    {display.summary && <p>{display.summary}</p>}
-                  </div>
-                  <span className="editor-row-action">
-                    Editar registro
-                    <DrawIcon stroke="M4 12h15 m-6-6 6 6-6 6" size={16} weight={1.65} />
-                  </span>
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      ) : (
-        <p>
+  return (
+    <>
+      {children}
+      {!institution && (
+        <Search
+          action={path}
+          term={term}
+          label="Procurar registro"
+          placeholder="Pesquisar por título ou identificador"
+          submit="Pesquisar registros"
+        />
+      )}
+      <section className="editor-records" aria-labelledby="editor-records-heading">
+        <header className="section-head">
+          <h2 id="editor-records-heading">
+            {institution ? "Instituições cadastradas" : "Registros do acervo"}
+          </h2>
+          <p className="editor-count" role="status">
+            {total} {total === 1 ? "registro" : "registros"}
+          </p>
+        </header>
+        {items.length ? (
+          <Rows
+            section={state.section}
+            items={items}
+            label={institution ? "Instituições" : "Registros editoriais"}
+          />
+        ) : (
+          <Nothing institution={institution} term={term} path={path} />
+        )}
+        <Pages
+          page={state.page ?? 1}
+          count={state.pageCount ?? 0}
+          label="Páginas de registros"
+          link={link}
+        />
+      </section>
+    </>
+  );
+}
+
+function Nothing({
+  institution,
+  term,
+  path,
+}: {
+  institution: boolean;
+  term: string;
+  path: string;
+}) {
+  return (
+    <div className="empty editor-empty">
+      <p>
+        <strong>
           {institution
             ? "Nenhuma instituição cadastrada."
             : "Nenhum registro encontrado."}
-        </p>
+        </strong>
+      </p>
+      <p>
+        {term
+          ? `Nada corresponde a “${term}”. Revise o termo ou limpe a busca.`
+          : "Cadastre o primeiro registro para começar esta coleção."}
+      </p>
+      {term && (
+        <a className="button small" href={path}>
+          Limpar busca
+        </a>
       )}
-      {!institution && (
-        <p className="editor-count" role="status">
-          {count}
-        </p>
-      )}
-      <div className="actions">
-        {page > 1 && <ButtonLink href={next(page - 1)}>Anterior</ButtonLink>}
-        {(state.pageCount ?? 0) > page && (
-          <ButtonLink href={next(page + 1)}>Próxima</ButtonLink>
-        )}
-      </div>
-      {assets && children}
-    </section>
+    </div>
   );
 }

@@ -1,0 +1,46 @@
+.editor-rows {
+  overflow: clip;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.editor-row {
+  min-height: 4.5rem;
+  padding: var(--space-4) var(--space-5);
+}
+
+a.editor-row:active {
+  background: var(--overlay);
+}
+
+a.editor-row:focus-visible {
+  outline-offset: -3px;
+}
+
+.editor-row-copy {
+  display: grid;
+  flex: 1;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.editor-row-copy > .meta > :first-child {
+  color: var(--area);
+}
+
+.editor-row-copy h3 {
+  color: var(--text);
+  font: var(--weight-strong) var(--text-ui) / 1.35 var(--font-text);
+  overflow-wrap: anywhere;
+}
+
+.editor-row-copy p {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--text-soft);
+  font-size: var(--text-small);
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}

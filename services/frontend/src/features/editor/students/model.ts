@@ -28,6 +28,16 @@ export interface Directory {
   pageSize: number;
 }
 
+export function situation(student: Student) {
+  if (student.disabled) {
+    return ["Acesso desativado", "danger"];
+  }
+
+  return student.emailVerified
+    ? ["E-mail verificado", "success"]
+    : ["Verificação pendente", "warning"];
+}
+
 export async function directory(url: URL, api: Api): Promise<Directory> {
   const query = new URLSearchParams({
     page: url.searchParams.get("pagina") ?? "1",

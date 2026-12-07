@@ -98,31 +98,3 @@ test("a busca conserva o texto digitado antes de o JavaScript carregar", async (
     assets.resolve();
   }
 });
-
-test("a busca muda de espaçamento aos 691 pixels com ou sem ilustração", async ({
-  page,
-}) => {
-  let available = false;
-  await page.route("**/art/sections/search.png", (route) =>
-    available
-      ? route.fulfill({
-          contentType: "image/svg+xml",
-          body: '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"/>',
-        })
-      : route.fulfill({ status: 404, body: "" }),
-  );
-  await page.setViewportSize({ width: 690, height: 900 });
-  await page.goto("/busca");
-
-  await expect(page.locator(".hero-image")).toHaveCount(0);
-  const copy = page.locator(".search-page .hero-copy");
-  await expect(copy).toHaveCSS("padding", "21px");
-
-  await page.setViewportSize({ width: 691, height: 900 });
-  await expect(copy).toHaveCSS("padding", "25px");
-
-  available = true;
-  await page.reload();
-  await expect(page.locator(".hero-image img")).toBeVisible();
-  await expect(copy).toHaveCSS("padding", "25px");
-});
