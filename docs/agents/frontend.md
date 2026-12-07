@@ -831,7 +831,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/questions/](../../services/frontend/src/features/study/questions/)**
 
-- [group.tsx](../../services/frontend/src/features/study/questions/group.tsx) — Apresenta um grupo de questões e seus controles de escolha.
+- [group.tsx](../../services/frontend/src/features/study/questions/group.tsx) — Apresenta uma questão com suas alternativas e, depois da correção, marca com `data-correct` o retorno e as alternativas escolhida e do gabarito.
 - [index.ts](../../services/frontend/src/features/study/questions/index.ts) — Expõe o grupo de questões e os contratos de avaliação de aprendizagem.
 - [model.ts](../../services/frontend/src/features/study/questions/model.ts) — Define itens, alternativas, respostas e resultados aceitos nas verificações.
 
@@ -870,16 +870,17 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/training/attempt/](../../services/frontend/src/features/training/attempt/)**
 
 - [draw.ts](../../services/frontend/src/features/training/attempt/draw.ts) — Decide quando entrar em um desafio e sorteia a atividade entre os candidatos disponíveis.
-- [grading.ts](../../services/frontend/src/features/training/attempt/grading.ts) — Corrige a tentativa do desafio e calcula o estado resultante do treino.
+- [grading.ts](../../services/frontend/src/features/training/attempt/grading.ts) — Corrige a tentativa do desafio, calcula o estado resultante do treino e devolve o resultado de cada questão quando é preciso tentar de novo.
 - [index.ts](../../services/frontend/src/features/training/attempt/index.ts) — Expõe o estado acumulado do curso e o controlador das sessões de treino.
 - [model.ts](../../services/frontend/src/features/training/attempt/model.ts) — Normaliza o progresso salvo e acumula os resultados do curso.
 - [session.ts](../../services/frontend/src/features/training/attempt/session.ts) — Controla a entrada, a resposta e a atualização persistida do desafio de treino.
 
 **[features/training/challenge/](../../services/frontend/src/features/training/challenge/)**
 
+- [attempt.ts](../../services/frontend/src/features/training/challenge/attempt.ts) — Grava cada escolha sem desativar as questões, corrige a tentativa sem tirar o foco do botão e guarda o retorno de cada questão até a resposta mudar.
 - [guard.tsx](../../services/frontend/src/features/training/challenge/guard.tsx) — Decide entre a leitura, o desafio surpresa e a pausa a partir do estado do curso e repassa o caminho da seção.
 - [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
-- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento com abertura, questões e correção, e informa o retorno e as falhas de gravação.
+- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento com abertura, questões na cor dos treinos e correção, e informa o acerto de cada questão, o retorno geral e as falhas de gravação.
 - [pause.tsx](../../services/frontend/src/features/training/challenge/pause.tsx) — Mostra o horário de retomada da disciplina após o desafio e os caminhos para continuar estudando.
 
 **[features/training/completion/](../../services/frontend/src/features/training/completion/)**

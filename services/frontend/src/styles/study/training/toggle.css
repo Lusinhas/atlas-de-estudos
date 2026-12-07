@@ -18,8 +18,8 @@
   display: inline-grid;
   flex: none;
   place-items: center;
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
   border: 1px solid currentColor;
   border-radius: var(--radius-s);
   transition: background-color var(--duration-quick) var(--ease-out);
@@ -31,14 +31,10 @@
 }
 
 .st-check svg {
-  opacity: 0;
-  scale: 0.4;
-  transition:
-    opacity var(--duration-quick) var(--ease-out),
-    scale var(--duration-base) var(--ease-out);
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path var(--duration-base) var(--ease-out);
 }
 
 [aria-pressed="true"] > .st-check svg {
-  opacity: 1;
-  scale: 1;
+  clip-path: inset(0);
 }

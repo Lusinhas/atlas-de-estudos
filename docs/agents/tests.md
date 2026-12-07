@@ -101,15 +101,16 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **reader/**
         - [modes.spec.ts](../../tests/suites/features/study/reader/modes.spec.ts) — Realinha a seleção das abas de modo a cada largura e confere a largura da página durante a troca animada.
         - [opening.spec.ts](../../tests/suites/features/study/reader/opening.spec.ts) — Segue a abertura da unidade pela sequência de estudo até a primeira aula e confere o texto sem rolagem interna.
-        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho.
+        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho e se o retorno das questões usa as cores de sucesso.
         - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre o sumário pelo teclado e pelo toque e guarda uma anotação local.
       - **support/**
+        - [surprise.ts](../../tests/suites/features/study/support/surprise.ts) — Publica a aula seguinte, conclui a leitura, avança entre aulas, responde às questões e consulta os bloqueios do treino surpresa.
         - [tokens.ts](../../tests/suites/features/study/support/tokens.ts) — Resolve tokens de CSS em valores calculados para comparar os estilos das jornadas de estudo.
       - **training/**
         - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica o número, o título completo e a duração abaixo do título de cada aula no treino, com abertura por toque ou teclado e preservação do progresso.
         - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a leitura da referência da prova e do título da questão, a abertura por teclado e a conclusão reversível no treino.
         - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa a troca de etapa de treino com o teclado, a preservação do progresso e o seletor em cores forçadas.
-        - [surprise.spec.ts](../../tests/suites/features/study/training/surprise.spec.ts) — Abre o treino surpresa ao passar de uma aula concluída para a seguinte com `Referrer-Policy: no-referrer`, com e sem a Navigation API, e confirma que outra página no caminho não sorteia o desafio.
+        - [surprise.spec.ts](../../tests/suites/features/study/training/surprise.spec.ts) — Abre o treino surpresa ao passar de uma aula concluída para a seguinte com `Referrer-Policy: no-referrer`, com e sem a Navigation API, confirma que outra página no caminho não sorteia o desafio e confere o foco pelo teclado, as cores do retorno de cada questão e a pausa.
   - **platform/**
 
     - **alerts/**

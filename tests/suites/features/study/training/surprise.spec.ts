@@ -1,11 +1,16 @@
-import { expect, type Page } from "@playwright/test";
-import type { fixture } from "~/platform/hosting";
+import { expect } from "@playwright/test";
+import {
+  advance,
+  answer,
+  complete,
+  following,
+  publishFollowingLesson,
+  reading,
+  surprise,
+  surpriseLocks,
+} from "~/features/study/support/surprise";
+import { resolved } from "~/features/study/support/tokens";
 import { test } from "~/platform/hosting/site";
-
-type Site = Awaited<ReturnType<typeof fixture>>;
-
-const reading = "/aulas/matematica/unidades";
-const following = "/aulas/matematica/medir";
 
 test.beforeEach(async ({ page, site }) => {
   await publishFollowingLesson(site);
@@ -62,49 +67,35 @@ test("outra página entre as aulas não sorteia o treino surpresa", async ({
   await expect(surprise(page)).toHaveCount(0);
 });
 
-async function publishFollowingLesson(site: Site) {
-  const db = await site.host.getD1Database("DB", "atlas-backend");
-  await db.batch([
-    db.prepare(`
-      INSERT INTO lessons (id, module_id, slug, title, content, published_at, created_at)
-      VALUES ('medir', 'unidade', 'medir', 'Medir um trajeto',
-              '[{"type":"paragraph","text":"Meça o trajeto no mapa."}]',
-              CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
-    `),
-    db.prepare(`
-      INSERT INTO course_lessons (course_id, lesson_id, position)
-      VALUES ('curso', 'medir', 2)
-    `),
-    db.prepare(`
-      INSERT INTO training_items (id, stage_id, kind, lesson_id, position, created_at)
-      VALUES ('seguinte', 'medicao', 'lesson', 'medir', 2, CURRENT_TIMESTAMP)
-    `),
-  ]);
-}
+test("o treino surpresa mantém o foco e colore o retorno de cada questão", async ({
+  page,
+  site,
+}) => {
+  await page.goto(`${site.origin}${reading}`);
+  await advance(page);
+  const first = page.getByRole("group", { name: "Questão 1" });
+  await first.getByRole("radio", { name: /\b10\b/ }).focus();
+  await page.keyboard.press("Space");
+  await page.keyboard.press("ArrowDown");
+  await expect(first.getByRole("radio", { name: /\b100\b/ })).toBeFocused();
 
-async function complete(page: Page) {
-  await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
+  await answer(page, [100, 20, 300]);
+  await page.getByRole("button", { name: "Corrigir respostas" }).click();
+  await expect(page.getByText(/^1 de 3 acertos\./)).toBeVisible();
+  const danger = await resolved(page, "background-color", "var(--danger-surface)");
+  const success = await resolved(page, "background-color", "var(--success-surface)");
+  const chosen = first.locator("label").filter({ has: page.locator(":checked") });
+  await expect(chosen).toHaveAttribute("data-correct", "false");
+  await expect(chosen).toHaveCSS("background-color", danger);
+  await expect(first.getByRole("status")).toHaveCSS("background-color", danger);
   await expect(
-    page.getByRole("button", { name: "Aula concluída", exact: true }),
-  ).toHaveAttribute("aria-pressed", "true");
-}
+    page.getByRole("group", { name: "Questão 2" }).getByRole("status"),
+  ).toHaveCSS("background-color", success);
 
-async function advance(page: Page) {
-  await complete(page);
-  await page.getByRole("link", { name: "Próxima aula", exact: true }).click();
-  await expect(page).toHaveURL(new RegExp(`${following}$`));
-}
-
-function surprise(page: Page) {
-  return page.getByRole("heading", { level: 1, name: "Treino surpresa" });
-}
-
-function surpriseLocks(page: Page) {
-  return page.evaluate(async () => {
-    const { held = [], pending = [] } = await navigator.locks.query();
-
-    return [...held, ...pending].filter((lock) =>
-      lock.name?.startsWith("atlas.surprise."),
-    ).length;
-  });
-}
+  await answer(page, [10, 20, 30]);
+  await expect(first.getByRole("status")).toHaveCount(0);
+  await page.getByRole("button", { name: "Corrigir respostas" }).click();
+  await expect(
+    page.getByRole("heading", { level: 1, name: "Pausa após o treino surpresa" }),
+  ).toBeVisible();
+});

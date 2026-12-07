@@ -53,6 +53,12 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
 
   await submit.click();
   await expect(page.getByText("Correta", { exact: true })).toHaveCount(3);
+  const first = page.getByRole("group", { name: "Questão 1" });
+  await expect(first.getByRole("status")).toHaveCSS(
+    "background-color",
+    await resolved(page, "background-color", "var(--success-surface)"),
+  );
+  await expect(first.locator('label[data-correct="true"]')).toHaveCount(1);
   await quick.click();
   await page.reload();
 

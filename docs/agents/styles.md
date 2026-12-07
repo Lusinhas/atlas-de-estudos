@@ -427,17 +427,17 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/training/index.ts) — Carrega o painel de progresso, as atividades da etapa, o botão de conclusão e o treino surpresa.
 - [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Organiza as linhas de atividade agrupadas com ícone, número, título, duração e ações.
-- [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Dispõe as questões do treino surpresa em opções com letra, seleção, foco e estado desativado e encerra a abertura da pausa sem divisória.
+- [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do painel do treino surpresa, indica a correção em andamento nas alternativas, colore o retorno geral e encerra a abertura da pausa sem divisória.
 - [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Organiza o painel de progresso com barra tracejada, nativa em cores forçadas, e a escolha de etapa.
-- [toggle.css](../../services/frontend/src/styles/study/training/toggle.css) — Define o botão de conclusão da atividade com a marca de verificação animada e o estado de salvamento.
+- [toggle.css](../../services/frontend/src/styles/study/training/toggle.css) — Define o botão de conclusão da atividade, o quadro da marca com espaço para o ícone de 16 px revelado por uma cortina e o estado de salvamento.
 
 ### [study/verification/](../../services/frontend/src/styles/study/verification/)
 
-- [index.ts](../../services/frontend/src/styles/study/verification/index.ts) — Carrega a verificação da aula, as alternativas, os resultados e o desbloqueio da aula rápida.
-- [assessment.css](../../services/frontend/src/styles/study/verification/assessment.css) — Expande a verificação da aula e organiza o formulário, as questões e seus enunciados.
-- [questions.css](../../services/frontend/src/styles/study/verification/questions.css) — Estiliza as alternativas selecionáveis com letra, seleção, foco por teclado e estado desativado.
+- [index.ts](../../services/frontend/src/styles/study/verification/index.ts) — Carrega a verificação da aula, as questões compartilhadas com o treino surpresa, o retorno de cada questão e o desbloqueio da aula rápida.
+- [assessment.css](../../services/frontend/src/styles/study/verification/assessment.css) — Expande a verificação da aula, organiza o formulário e a entrada das questões e apresenta o placar e o aviso de desbloqueio.
+- [questions.css](../../services/frontend/src/styles/study/verification/questions.css) — Estiliza as questões da verificação e do treino surpresa, com legenda na cor da área, alternativas com letra, seleção, foco por teclado e estado desativado.
 - [quick.css](../../services/frontend/src/styles/study/verification/quick.css) — Formata o desbloqueio da aula rápida com ícone, marcos de leitura e verificação, ações e ilustração.
-- [results.css](../../services/frontend/src/styles/study/verification/results.css) — Apresenta o retorno de cada questão, o placar da verificação e o aviso de desbloqueio.
+- [results.css](../../services/frontend/src/styles/study/verification/results.css) — Apresenta o retorno de cada questão e pinta o retorno e as alternativas marcadas com `data-correct` nas cores de sucesso e de erro.
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
