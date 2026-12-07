@@ -4,7 +4,7 @@ import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
-const inverted = { background: true, ink: true, blend: "normal" };
+const painted = { background: true, ink: true, blend: "normal" };
 
 test("a seleção das áreas desliza antes da troca de página e não se repete", async ({
   page,
@@ -27,7 +27,7 @@ test("a seleção das áreas desliza antes da troca de página e não se repete"
     moving: true,
     clip: expect.stringMatching(/^inset\(0px 0px 0px 0px /),
   });
-  expect(await inversion(target)).toEqual(inverted);
+  expect(await inversion(target)).toEqual(painted);
 });
 
 test("com movimento reduzido, a seleção das áreas muda sem deslizar", async ({
@@ -47,7 +47,7 @@ test("com movimento reduzido, a seleção das áreas muda sem deslizar", async (
   await expect(areas.locator("[data-painted], [data-moving]")).toHaveCount(0);
   expect(await departure(page)).toEqual({ moving: false, clip: "" });
   expect(await marks(areas)).toEqual([["Questões", "none"]]);
-  expect(await inversion(target)).toEqual(inverted);
+  expect(await inversion(target)).toEqual(painted);
 });
 
 function recordDeparture(link: HTMLElement) {
@@ -81,8 +81,8 @@ function marks(areas: Locator) {
 function inversion(link: Locator) {
   return link.evaluate((node) => {
     const probe = document.createElement("span");
-    probe.style.background = "var(--select)";
-    probe.style.color = "var(--select-ink)";
+    probe.style.background = "var(--nav-current)";
+    probe.style.color = "var(--text)";
     node.append(probe);
     const expected = getComputedStyle(probe);
     const mark = getComputedStyle(node, "::before");

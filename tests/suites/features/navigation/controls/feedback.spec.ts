@@ -22,7 +22,7 @@ test("o botão de busca e o rodapé reagem sem deslocamento ao passar o ponteiro
       await page.mouse.down();
       await expect
         .poll(async () => (await face(search)).translate)
-        .toBe(reducedMotion === "reduce" ? "none" : "0px 2px");
+        .toBe(reducedMotion === "reduce" ? "none" : "0px 1px");
       await page.mouse.move(0, 0);
       await page.mouse.up();
 

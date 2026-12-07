@@ -59,25 +59,22 @@ test("no celular, o menu da documentação fecha com Escape, toque fora e histó
   test.skip(!hasTouch, "As seções ficam no menu apenas no celular.");
   await page.goto("/api/docs");
   const header = page.getByRole("banner");
-  const menu = header.locator(".mast-menu");
-  const toggle = menu.locator("summary");
-  const lessons = header
+  const drawer = page.locator("#secoes");
+  const toggle = header.getByRole("button", { name: "Menu", exact: true });
+  const lessons = page
     .getByRole("navigation", { name: "Seções de estudo" })
     .getByRole("link", { name: "Aulas" });
 
   await toggle.click();
-  await expect(toggle.getByText("Fechar", { exact: true })).toBeVisible();
   await expect(lessons).toBeVisible();
   await page.keyboard.press("Escape");
-  await expect(toggle.getByText("Menu", { exact: true })).toBeVisible();
-  await expect(menu).not.toHaveAttribute("open");
-  await expect(lessons).toBeHidden();
+  await expect(drawer).toBeHidden();
   await expect(toggle).toBeFocused();
 
   await toggle.tap();
   await expect(lessons).toBeVisible();
   await page.getByText("Consulte as operações públicas de leitura e prática").tap();
-  await expect(menu).not.toHaveAttribute("open");
+  await expect(drawer).toBeHidden();
   await expect(lessons).toBeHidden();
 
   await toggle.tap();

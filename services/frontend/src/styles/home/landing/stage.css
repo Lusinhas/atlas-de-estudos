@@ -1,34 +1,32 @@
-.welcome-stage,
-.notebook-sheet {
-  --rule: color-mix(in srgb, var(--accent) 16%, transparent);
-  --margin: color-mix(in srgb, var(--danger) 55%, transparent);
+.welcome-stage {
+  --studio: light-dark(#fbfaf8, #202125);
+  --studio-edge: light-dark(#ecebe7, #171819);
+  --studio-light: light-dark(rgb(255 255 255 / 0.95), rgb(150 172 255 / 0.1));
+  --studio-floor: light-dark(rgb(24 25 27 / 0.06), rgb(0 0 0 / 0.3));
   position: relative;
   display: grid;
-  place-items: center;
+  align-items: end;
+  justify-items: center;
+  aspect-ratio: 560 / 440;
   overflow: hidden;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line);
   border-radius: var(--radius-l);
   background:
-    linear-gradient(90deg, transparent 47px, var(--margin) 47px 48px, transparent 48px),
-    repeating-linear-gradient(transparent 0 31px, var(--rule) 31px 32px),
-    var(--paper-tone, var(--canvas));
+    radial-gradient(120% 90% at 18% 4%, var(--studio-light), transparent 62%),
+    linear-gradient(var(--studio) 60%, var(--studio-edge));
+  box-shadow: var(--depth-rest);
 }
 
-.welcome-stage {
-  aspect-ratio: 560 / 440;
+.welcome-stage::before {
+  content: "";
+  position: absolute;
+  inset: 58% 0 0;
+  background: linear-gradient(transparent, var(--studio-floor));
+  pointer-events: none;
 }
 
-@media (max-width: 720px) {
-  .welcome-stage,
-  .notebook-sheet {
-    background:
-      linear-gradient(
-        90deg,
-        transparent 31px,
-        var(--margin) 31px 32px,
-        transparent 32px
-      ),
-      repeating-linear-gradient(transparent 0 27px, var(--rule) 27px 28px),
-      var(--paper-tone, var(--canvas));
-  }
+.welcome-stage > .scene {
+  position: relative;
+  inline-size: 88%;
+  margin-bottom: 5%;
 }

@@ -3,12 +3,10 @@ import { Icon } from "~/ui/elements";
 
 export function Connection() {
   return (
-    <p className="status" aria-live="polite">
-      <i className="status-led" aria-hidden="true" />
-      <span className="status-online">Conectado</span>
-      <span className="status-offline">
-        Sem conexão · o caderno continua salvo neste aparelho
-      </span>
+    <p className="status" aria-live="polite" data-tip="Sem conexão">
+      <Icon name="offline" size={20} />
+      <span className="status-label">Sem conexão</span>
+      <span className="visually-hidden">· o caderno continua salvo neste aparelho</span>
     </p>
   );
 }

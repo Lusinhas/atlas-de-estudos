@@ -1,9 +1,8 @@
 import { expect, type Locator, test } from "@playwright/test";
 
 const links = [
-  ["Conhecer o Atlas", "/#plataforma"],
   ["Explorar aulas", "/aulas"],
-  ["Conhecer o caderno", "/caderno"],
+  ["Conhecer o Atlas", "/#plataforma"],
 ] as const;
 
 for (const motion of ["no-preference", "reduce"] as const) {
@@ -65,7 +64,7 @@ for (const motion of ["no-preference", "reduce"] as const) {
     }
   });
 
-  test(`Entrar acompanha o botão Conhecer o Atlas com movimento ${motion}`, async ({
+  test(`Entrar acompanha o botão Explorar aulas com movimento ${motion}`, async ({
     page,
     hasTouch,
   }) => {

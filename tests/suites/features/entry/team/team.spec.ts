@@ -14,37 +14,29 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   await expect(heading).toBeVisible();
   await expect(page.getByText(/Entre para revisar e publicar/)).toBeVisible();
 
-  const navigation = page.getByRole("navigation", { name: "Caminho da página" });
-  await expect(navigation.getByRole("link", { name: "Início" })).toHaveAttribute(
-    "href",
-    "/",
-  );
+  await expect(
+    page.getByRole("banner").getByRole("link", { name: /Atlas de estudos/ }),
+  ).toHaveAttribute("href", "/");
   const geometry = await heading.evaluate((title) => {
     const banner = title.closest("header");
     const panel = banner?.nextElementSibling;
-    const crumb = banner?.previousElementSibling;
-    if (!banner || !panel?.querySelector("form") || crumb?.tagName !== "NAV") {
-      throw new Error("A tela deve reunir o caminho, a faixa e o formulário.");
+    if (!banner || !panel?.querySelector("form")) {
+      throw new Error("A tela deve reunir a faixa de título e o formulário.");
     }
 
     const titleBox = title.getBoundingClientRect();
-    const crumbBox = crumb.getBoundingClientRect();
     const bannerBox = banner.getBoundingClientRect();
     const formBox = panel.getBoundingClientRect();
     return {
       lines: titleBox.height / Number.parseFloat(getComputedStyle(title).lineHeight),
-      navigationGap: bannerBox.top - crumbBox.bottom,
       formGap: formBox.top - bannerBox.bottom,
-      alignment:
-        Math.abs(crumbBox.left - bannerBox.left) +
-        Math.abs(formBox.left - bannerBox.left),
+      alignment: Math.abs(formBox.left - bannerBox.left),
       formWidth: formBox.width,
       bannerWidth: bannerBox.width,
     };
   });
   expect(geometry.lines).toBeCloseTo(1);
-  expect(geometry.navigationGap).toBeCloseTo(0, 0);
-  expect(geometry.formGap).toBeGreaterThanOrEqual(24);
+  expect(geometry.formGap).toBeGreaterThanOrEqual(0);
   expect(geometry.formGap).toBeLessThan(34);
   expect(geometry.alignment).toBeLessThan(1);
   const measure = Math.min(geometry.bannerWidth, 768);

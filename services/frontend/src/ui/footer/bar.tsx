@@ -26,16 +26,17 @@ const columns: readonly Column[] = [
       ["/sincronizar", "Sincronizar aparelhos"],
     ],
   ],
-  [
-    "Atlas",
-    [
-      ["/api/docs", "Documentação da API"],
-      ["/admin", "Área editorial"],
-    ],
-  ],
 ];
 
-const hrefs = columns.flatMap(([, links]) => links.map(([href]) => href));
+const strip: ReadonlyArray<readonly [string, string]> = [
+  ["/api/docs", "Documentação da API"],
+  ["/admin", "Acesso da equipe"],
+];
+
+const hrefs = [
+  ...columns.flatMap(([, links]) => links.map(([href]) => href)),
+  ...strip.map(([href]) => href),
+];
 
 export function Footer({ path }: { path: string }) {
   const current = closest(path, hrefs);
@@ -48,31 +49,45 @@ export function Footer({ path }: { path: string }) {
           <p className="footer-note">Aulas, questões e provas num só lugar.</p>
         </div>
         <nav className="footer-links" aria-label="Rodapé">
-          {columns.map(([title, links], index) => (
+          {columns.map(([title, links]) => (
             <section className="footer-column" key={title}>
               <h2>{title}</h2>
               <ul>
                 {links.map(([href, label]) => (
                   <li key={href}>
-                    <a
-                      className="footer-link"
-                      href={href}
-                      aria-current={href === current ? "page" : undefined}
-                    >
-                      {label}
-                    </a>
+                    <Link href={href} label={label} current={href === current} />
                   </li>
                 ))}
-                {index === columns.length - 1 && (
-                  <li>
-                    <Credits />
-                  </li>
-                )}
               </ul>
             </section>
           ))}
         </nav>
       </div>
+      <div className="wrap footer-strip">
+        <p>Atlas de Estudos</p>
+        <nav aria-label="Sobre o Atlas">
+          {strip.map(([href, label]) => (
+            <Link key={href} href={href} label={label} current={href === current} />
+          ))}
+          <Credits />
+        </nav>
+      </div>
     </footer>
+  );
+}
+
+function Link({
+  href,
+  label,
+  current,
+}: {
+  href: string;
+  label: string;
+  current: boolean;
+}) {
+  return (
+    <a className="footer-link" href={href} aria-current={current ? "page" : undefined}>
+      {label}
+    </a>
   );
 }

@@ -162,17 +162,14 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
 });
 
 async function section(page: Page, name: string) {
-  const header = page.getByRole("banner");
-  const menu = header.locator(".mast-menu");
+  const drawer = page.locator("#secoes");
+  const open = await drawer.evaluate((node) => node.matches(":popover-open"));
 
-  if (
-    (page.viewportSize()?.width ?? 1440) <= 860 &&
-    !(await menu.evaluate((node) => (node as HTMLDetailsElement).open))
-  ) {
-    await header.getByText("Menu", { exact: true }).click();
+  if ((page.viewportSize()?.width ?? 1440) < 1024 && !open) {
+    await page.getByRole("button", { name: "Menu", exact: true }).click();
   }
 
-  return header
+  return page
     .getByRole("navigation", { name: "Seções de estudo" })
     .getByRole("link", { name, exact: true });
 }

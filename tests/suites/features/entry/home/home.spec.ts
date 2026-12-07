@@ -1,6 +1,7 @@
 import { expect, type Locator, test } from "@playwright/test";
 
 import { fixture } from "~/platform/hosting";
+import { entry } from "./entry";
 
 test.describe("instalação de acesso protegido", () => {
   let site: Awaited<ReturnType<typeof fixture>>;
@@ -36,7 +37,7 @@ test.describe("instalação de acesso protegido", () => {
       /Seu mundo\s*de estudos/i,
     );
     await expect(
-      page.getByRole("heading", { name: "Como você quer estudar hoje?" }),
+      page.getByRole("heading", { name: "Comece por um caminho" }),
     ).toBeVisible();
     await expect(page.getByLabel("Senha", { exact: true })).toHaveCount(0);
 
@@ -48,16 +49,16 @@ test.describe("instalação de acesso protegido", () => {
     }
     expect(requests.filter((path) => path !== "/api/student/session")).toEqual([]);
 
-    const login = page.getByRole("banner").getByRole("link", { name: "Entrar" });
-    await expect(login).toHaveAttribute("title", "Entrar");
+    const login = await entry(page);
     await expect(login.locator("svg")).toBeVisible();
-    await expect(login.getByText("Entrar", { exact: true })).toBeVisible({
-      visible: (page.viewportSize()?.width ?? 0) > 720,
-    });
     await login.click();
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     await page.getByRole("link", { name: "Voltar ao início" }).click();
     await expect(page).toHaveURL(`${site.origin}/`);
+    if ((page.viewportSize()?.width ?? 0) < 1024) {
+      await page.getByRole("button", { name: "Buscar no Atlas" }).click();
+    }
+
     const search = page.getByRole("link", { name: "Entre para pesquisar no acervo" });
     await search.focus();
     await page.keyboard.press("Enter");
@@ -155,7 +156,7 @@ test("as ações dos caminhos respondem ao mouse e a cena da abertura permanece 
   hasTouch,
 }) => {
   await page.goto("/");
-  const card = page.locator(".path .button").first();
+  const card = page.locator(".path-card").first();
   const screen = page.locator(".welcome-stage");
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {

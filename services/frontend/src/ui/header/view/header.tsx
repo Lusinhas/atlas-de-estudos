@@ -25,12 +25,12 @@ export function Header(props: HeaderProps) {
           <div className="mast-start">
             <Toggles collapsed={!!props.collapsed} />
             <Brand />
-            <Connection />
           </div>
           <search id="busca-global" className="global-search" popover="auto">
             {locked ? <Locked /> : <Finder initial={initial(url)} />}
           </search>
           <div className="mast-end">
+            <Connection />
             <button
               type="button"
               className="mast-icon search-open"

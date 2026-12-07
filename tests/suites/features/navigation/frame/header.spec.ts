@@ -55,34 +55,34 @@ test("a página de questão mostra o enunciado com JavaScript desativado", async
   }
 });
 
-test("a busca do cabeçalho continua livre dos atalhos em qualquer largura", async ({
+test("a busca fica centralizada e livre dos atalhos em qualquer largura", async ({
   page,
 }) => {
   test.skip(
-    (page.viewportSize()?.width ?? 0) < 861,
-    "O cabeçalho largo começa em 861 px.",
+    (page.viewportSize()?.width ?? 0) < 1024,
+    "A barra mostra a busca a partir de 1024 px.",
   );
   await page.goto("/aulas");
 
-  for (let width = 861; width <= 1600; width += 37) {
+  for (let width = 1024; width <= 1700; width += 37) {
     await page.setViewportSize({ width, height: 800 });
     const layout = await page.evaluate(() => {
-      const finder = document.querySelector(".finder")?.getBoundingClientRect();
-      const first = document.querySelector(".mast-tools a")?.getBoundingClientRect();
-      const button = document.querySelector(".finder > button");
-      const box = button?.getBoundingClientRect();
-      const hit =
-        box && document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
+      const search = document.querySelector(".global-search")?.getBoundingClientRect();
+      const brand = document.querySelector(".mast-start")?.getBoundingClientRect();
+      const tools = document.querySelector(".mast-end")?.getBoundingClientRect();
 
       return {
-        gap: (first?.left ?? 0) - (finder?.right ?? 0),
-        hit: !!button && !!hit && button.contains(hit),
+        before: (search?.left ?? 0) - (brand?.right ?? 0),
+        after: (tools?.left ?? 0) - (search?.right ?? 0),
+        offset:
+          (search?.left ?? 0) + (search?.width ?? 0) / 2 - innerWidth / 2,
         overflow: document.documentElement.scrollWidth - innerWidth,
       };
     });
 
-    expect(layout.gap, `${width}px`).toBeGreaterThanOrEqual(0);
-    expect(layout.hit, `${width}px`).toBe(true);
+    expect(layout.before, `${width}px`).toBeGreaterThan(0);
+    expect(layout.after, `${width}px`).toBeGreaterThan(0);
+    expect(Math.abs(layout.offset), `${width}px`).toBeLessThan(1);
     expect(layout.overflow, `${width}px`).toBe(0);
   }
 });
