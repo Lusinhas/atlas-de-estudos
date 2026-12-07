@@ -1,7 +1,9 @@
+import type { ReactNode } from "react";
 import type { Packet } from "~/features/offline/storage";
 import { type Chapter, Examples, partition } from "~/features/reading/content";
 import type { Block } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
+import { AtlasIcon, PanelSummary } from "~/ui/elements";
 import { Figures, type Gallery, Material, unplaced } from "./figures";
 
 export function Chapters({ packet, images }: { packet: Packet; images: Gallery }) {
@@ -12,11 +14,15 @@ export function Chapters({ packet, images }: { packet: Packet; images: Gallery }
   const { theory, examples, exercises } = partition(blocks);
   const sources = blocks.filter((block) => block.type === "source" && block.text);
   const terms = study.unit?.terms ?? [];
+  const worked =
+    examples.length > 0 ||
+    !!study.guided ||
+    !!study.examples?.length ||
+    !!study.bankExamples?.length;
 
   return (
     <>
-      <details open>
-        <summary>Teoria</summary>
+      <Part title="Teoria" open>
         {theory.length ? (
           <Passages chapters={theory} images={images} />
         ) : (
@@ -25,7 +31,7 @@ export function Chapters({ packet, images }: { packet: Packet; images: Gallery }
         {terms.length > 0 && (
           <>
             <h2>Conceitos da unidade</h2>
-            <dl>
+            <dl className="nb-terms">
               {terms.map(([term, definition]) => (
                 <div key={term}>
                   <dt>{term}</dt>
@@ -36,33 +42,49 @@ export function Chapters({ packet, images }: { packet: Packet; images: Gallery }
           </>
         )}
         <Figures assets={unplaced(assets, blocks)} images={images} />
-      </details>
-      {examples.length > 0 ||
-      study.guided ||
-      study.examples?.length ||
-      study.bankExamples?.length ? (
-        <details>
-          <summary>Exemplos resolvidos</summary>
+      </Part>
+      {worked && (
+        <Part title="Exemplos resolvidos">
           <Examples data={{ lesson: { content: blocks }, study }} />
-        </details>
-      ) : null}
+        </Part>
+      )}
       {exercises.length > 0 && (
-        <details>
-          <summary>Exercícios da aula</summary>
+        <Part title="Exercícios da aula">
           <Passages chapters={exercises} images={images} />
-        </details>
+        </Part>
       )}
       {sources.length > 0 && (
-        <details>
-          <summary>Fontes da aula</summary>
+        <Part title="Fontes da aula">
           <ul>
             {sources.map((block, index) => (
               <li key={block.id ?? `${index}-${block.text}`}>{block.text}</li>
             ))}
           </ul>
-        </details>
+        </Part>
       )}
     </>
+  );
+}
+
+function Part({
+  title,
+  open,
+  children,
+}: {
+  title: string;
+  open?: boolean;
+  children: ReactNode;
+}) {
+  return (
+    <details className="disclosure nb-panel nb-chapter" open={open}>
+      <PanelSummary>
+        {title}
+        <AtlasIcon name="down" size={16} />
+      </PanelSummary>
+      <div className="disclosure-content">
+        <div className="nb-chapter-body">{children}</div>
+      </div>
+    </details>
   );
 }
 

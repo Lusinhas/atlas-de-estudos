@@ -107,6 +107,21 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [steps.css](../../services/frontend/src/styles/notebook/calendar/steps.css) — Distingue as etapas concluídas, disponíveis e futuras com marcadores, datas e ações.
 - [timeline.css](../../services/frontend/src/styles/notebook/calendar/timeline.css) — Liga as etapas de cada plano numa linha vertical no celular e horizontal nas telas largas.
 
+### [notebook/exercise/](../../services/frontend/src/styles/notebook/exercise/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/exercise/index.ts) — Carrega o material de apoio, as alternativas e a correção das questões do leitor sem rede.
+- [answer.css](../../services/frontend/src/styles/notebook/exercise/answer.css) — Organiza o formulário de resposta, o aviso de resultado e as cores de acerto e erro das alternativas.
+- [choices.css](../../services/frontend/src/styles/notebook/exercise/choices.css) — Desenha as alternativas com letra em vídeo invertido, passagem do ponteiro e foco pelo teclado.
+- [passage.css](../../services/frontend/src/styles/notebook/exercise/passage.css) — Formata o corpo, as citações, a atribuição e o rótulo de expansão do material de apoio.
+- [support.css](../../services/frontend/src/styles/notebook/exercise/support.css) — Emoldura o material de apoio e a resolução expansíveis, com cabeçalho destacado e rotação do indicador.
+
+### [notebook/offline/](../../services/frontend/src/styles/notebook/offline/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/offline/index.ts) — Carrega a biblioteca do aparelho, o formulário de download e as etapas do conjunto.
+- [library.css](../../services/frontend/src/styles/notebook/offline/library.css) — Lista os conjuntos salvos no aparelho com tamanho, data e ações de leitura e remoção.
+- [picker.css](../../services/frontend/src/styles/notebook/offline/picker.css) — Compõe a escolha da aula, o resumo do conjunto antes do download e os estados do catálogo.
+- [stepper.css](../../services/frontend/src/styles/notebook/offline/stepper.css) — Mostra as três etapas do download e destaca a atual em vídeo invertido.
+
 ### [notebook/overview/](../../services/frontend/src/styles/notebook/overview/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega as ferramentas da abertura, os filtros e o painel de nova anotação do caderno.
@@ -116,11 +131,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a página de leitura offline e os estilos do texto, dos exercícios e do material de apoio.
-- [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Define o fluxo de parágrafos, tabelas, figuras e definições do material aberto no leitor sem rede.
-- [exercise.css](../../services/frontend/src/styles/notebook/reader/exercise.css) — Organiza alternativas, campos de resposta e o botão desativado dos exercícios no leitor offline.
-- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Desenha a barra superior, a página de papel, os títulos e a coluna de leitura do material baixado.
-- [support.css](../../services/frontend/src/styles/notebook/reader/support.css) — Distingue o material de apoio expansível, os blocos citados e a atribuição de fontes no leitor offline.
+- [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a barra, a coluna de leitura, o conteúdo e as adaptações do leitor independente.
+- [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
+- [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Formata capítulos, passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
+- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Define a coluna de leitura, a abertura da aula, o título das questões e o aviso de indisponibilidade.
+- [study.css](../../services/frontend/src/styles/notebook/reader/study.css) — Remove molduras dos exemplos do estudo quando eles aparecem dentro do leitor sem rede.
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 

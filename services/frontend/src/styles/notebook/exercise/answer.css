@@ -1,0 +1,48 @@
+.nb-exercise > .window-title {
+  color: var(--text);
+}
+
+.nb-exercise-body {
+  display: grid;
+  gap: var(--space-5);
+  color: var(--text-read);
+}
+
+.nb-answer {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+
+.nb-exercise-body > .nb-notice {
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+@media (max-width: 720px) {
+  .nb-answer > .button {
+    width: 100%;
+    min-height: 44px;
+  }
+}
+
+label.nb-option[data-mark="right"] {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+}
+
+.nb-option[data-mark="right"] > span.nb-letter {
+  border-color: var(--success);
+  background: var(--success);
+  color: var(--select-ink);
+}
+
+label.nb-option[data-mark="wrong"] {
+  border-color: var(--danger-line);
+  background: var(--danger-surface);
+}
+
+.nb-option[data-mark="wrong"] > span.nb-letter {
+  border-color: var(--danger);
+  background: var(--danger);
+  color: var(--select-ink);
+}

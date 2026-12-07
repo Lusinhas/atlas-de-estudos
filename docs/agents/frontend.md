@@ -412,7 +412,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker e atende recursos de leitura sem rede conforme a política de cache.
-- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache e as regras para aceitar arquivos versionados.
+- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache, inclusive a marca exibida sem rede, e as regras para arquivos versionados.
 
 </details>
 
@@ -430,32 +430,34 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/offline/download/](../../services/frontend/src/features/offline/download/)**
 
 - [cache.ts](../../services/frontend/src/features/offline/download/cache.ts) — Consulta a disponibilidade dos recursos do leitor e atualiza o estado exibido na biblioteca.
-- [index.ts](../../services/frontend/src/features/offline/download/index.ts) — Expõe a preparação do leitor offline e o endereço a abrir após o download.
+- [catalog.ts](../../services/frontend/src/features/offline/download/catalog.ts) — Consulta os materiais disponíveis para download e valida as opções resultantes.
+- [index.ts](../../services/frontend/src/features/offline/download/index.ts) — Expõe o catálogo de conjuntos, a preparação do leitor offline e o endereço a abrir após o download.
 - [prepare.ts](../../services/frontend/src/features/offline/download/prepare.ts) — Prepara o service worker e os recursos necessários antes de abrir o leitor sem rede.
 - [restriction.ts](../../services/frontend/src/features/offline/download/restriction.ts) — Consulta o desafio surpresa e o período de pausa da disciplina antes de autorizar o estudo sem rede.
 
 **[features/offline/library/](../../services/frontend/src/features/offline/library/)**
 
-- [catalog.ts](../../services/frontend/src/features/offline/library/catalog.ts) — Consulta os materiais disponíveis para download e valida as opções resultantes.
-- [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a lista de opções de download e a página da biblioteca sem rede.
-- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe a seleção de materiais e a lista de pacotes já presentes no aparelho.
-- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os pacotes salvos e suas ações de leitura e remoção.
-- [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém os downloads e acompanha a preparação ou exclusão de um pacote.
+- [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a página da biblioteca sem rede e reexporta a consulta ao catálogo.
+- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe a biblioteca do aparelho e a janela de download com os estados do catálogo.
+- [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, a conferência do tamanho e a confirmação do download em três etapas.
+- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com tamanho e data e as ações de leitura e remoção.
+- [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém os downloads, calcula o tamanho do conjunto e acompanha a preparação ou exclusão de um pacote.
 
 **[features/offline/questions/](../../services/frontend/src/features/offline/questions/)**
 
+- [choices.tsx](../../services/frontend/src/features/offline/questions/choices.tsx) — Registra a resposta de uma questão salva e marca a alternativa escolhida e o gabarito.
 - [index.ts](../../services/frontend/src/features/offline/questions/index.ts) — Expõe o exercício interativo disponível dentro de um pacote offline.
-- [page.tsx](../../services/frontend/src/features/offline/questions/page.tsx) — Apresenta a questão salva e conduz a resposta sem consultar o servidor.
+- [page.tsx](../../services/frontend/src/features/offline/questions/page.tsx) — Apresenta a questão salva com material de apoio, enunciado, resposta e resolução.
 - [pieces.ts](../../services/frontend/src/features/offline/questions/pieces.ts) — Extrai passagens e destaques do material da questão para a leitura offline.
 - [support.tsx](../../services/frontend/src/features/offline/questions/support.tsx) — Apresenta os materiais de apoio associados à questão armazenada.
 
 **[features/offline/reader/](../../services/frontend/src/features/offline/reader/)**
 
-- [chapters.tsx](../../services/frontend/src/features/offline/reader/chapters.tsx) — Renderiza capítulos e passagens de um material obtido do pacote local.
+- [chapters.tsx](../../services/frontend/src/features/offline/reader/chapters.tsx) — Renderiza teoria, exemplos, exercícios e fontes do pacote local em painéis expansíveis.
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
 - [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Carrega o pacote pelo identificador e prepara endereços locais para as imagens.
-- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a leitura, os exercícios ou o estado de indisponibilidade.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, a aula, as questões ou o estado de indisponibilidade.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 

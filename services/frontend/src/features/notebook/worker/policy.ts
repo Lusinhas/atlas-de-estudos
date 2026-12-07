@@ -29,6 +29,7 @@ export const resources = [
   ...mathFonts.map((font) => `/math/fonts/KaTeX_${font}.woff2`),
   ...(typeof ATLAS_READER_MODULES === "undefined" ? ["/app.js"] : ATLAS_READER_MODULES),
   "/app.css",
+  "/favicon.svg",
   "/math/katex.min.css",
   "/fonts/plex/normal.woff2",
   "/fonts/mono/regular.woff2",
