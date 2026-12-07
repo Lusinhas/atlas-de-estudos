@@ -1,16 +1,17 @@
-import { amount, areas, type Course, groups } from "~/features/study/course";
-import { Blank, Group, Line, Panel } from "~/features/study/layout";
-
-const order = Object.keys(areas);
+import { type AreaFacet, amount, type Course, groups } from "~/features/study/course";
+import { Blank, CourseIcon, Group, Line, Panel } from "~/features/study/layout";
+import { courseLink } from "~/features/study/routing";
 
 interface Props {
   courses: Course[];
+  areas: AreaFacet[];
   scoped: boolean;
 }
 
-export function Courses({ courses, scoped }: Props) {
-  const sorted = [...courses].sort((a, b) => rank(a.area) - rank(b.area));
-  const sets = groups(sorted, (course) => areas[course.area] ?? "Outras áreas");
+export function Courses({ courses, areas, scoped }: Props) {
+  const order = areas.map((facet) => facet.area);
+  const sorted = [...courses].sort((a, b) => rank(order, a.area) - rank(order, b.area));
+  const sets = groups(sorted, (course) => course.category?.name || "Outras áreas");
   const action = scoped && (
     <a className="button" href="/aulas">
       Ver todas as áreas
@@ -25,11 +26,12 @@ export function Courses({ courses, scoped }: Props) {
       {sets.map(([label, list]) => (
         <div className="st-set" key={label}>
           <Group title={label} meta={amount(list.length, "curso", "cursos")} />
-          <ul className="st-rows">
+          <ul className="st-rows" data-emblems>
             {list.map((course) => (
               <li key={course.id}>
                 <Line
-                  href={`/aulas/${course.slug}`}
+                  href={courseLink(course.slug)}
+                  marker={<CourseIcon course={course} />}
                   title={course.title}
                   detail={course.description?.trim()}
                   facts={facts(course)}
@@ -47,7 +49,7 @@ export function Courses({ courses, scoped }: Props) {
   );
 }
 
-function rank(area: string) {
+function rank(order: string[], area: string) {
   const index = order.indexOf(area);
 
   return index < 0 ? order.length : index;

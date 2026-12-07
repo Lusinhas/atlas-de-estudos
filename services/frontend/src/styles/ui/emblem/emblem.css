@@ -1,0 +1,28 @@
+.emblem {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  inline-size: var(--emblem-size, 40px);
+  max-inline-size: 100%;
+  aspect-ratio: 1;
+  vertical-align: middle;
+}
+
+.emblem > .scene {
+  inline-size: 100%;
+}
+
+.emblem > img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.masthead-copy > .emblem {
+  box-sizing: content-box;
+  padding: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  box-shadow: 3px 3px 0 var(--line);
+}

@@ -10,6 +10,8 @@ const relations: Record<string, string> = {
   exams: "institutions",
   lessons: "modules",
   essays: "institutions",
+  courses: "areas",
+  modules: "courses",
 };
 
 export async function loadEditor(url: URL, api: Api): Promise<EditorState> {

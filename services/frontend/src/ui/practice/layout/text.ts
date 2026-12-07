@@ -3,10 +3,6 @@ import type { Exam } from "~/features/exams";
 import { excerpt } from "~/ui/text";
 
 const words: Record<string, string> = {
-  linguagens: "Linguagens",
-  humanas: "Ciências Humanas",
-  natureza: "Ciências da Natureza",
-  matematica: "Matemática",
   medio: "Média",
   facil: "Fácil",
   dificil: "Difícil",

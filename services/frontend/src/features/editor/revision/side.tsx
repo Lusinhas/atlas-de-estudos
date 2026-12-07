@@ -1,4 +1,5 @@
 import { useId } from "react";
+import { Problem } from "~/features/editor/controls";
 import { Input } from "~/features/editor/fields";
 import {
   publication,
@@ -22,6 +23,7 @@ interface CommandsProps {
   blocked: boolean;
   back: string;
   hints?: string;
+  problem?: string;
   remove: () => void;
 }
 
@@ -61,7 +63,8 @@ export function Status({ resource, baseline, fields }: StatusProps) {
 }
 
 export function Commands(props: CommandsProps) {
-  const { editing, pending, blocked, back, hints, remove } = props;
+  const { editing, pending, blocked, back, hints, problem, remove } = props;
+  const refusal = problem ? "editor-remove-problem" : undefined;
 
   return (
     <section className="board" aria-labelledby="editor-commands">
@@ -83,7 +86,8 @@ export function Commands(props: CommandsProps) {
           <Icon name="back" size={16} />
           Voltar à coleção
         </a>
-        {editing && <Remove pending={pending} confirm={remove} />}
+        {editing && <Remove pending={pending} described={refusal} confirm={remove} />}
+        {refusal && problem && <Problem id={refusal} message={problem} />}
       </div>
     </section>
   );

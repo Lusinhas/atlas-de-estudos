@@ -2,9 +2,11 @@ import { useId, useRef } from "react";
 
 export function Remove({
   pending,
+  described,
   confirm,
 }: {
   pending: boolean;
+  described?: string;
   confirm: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -28,6 +30,7 @@ export function Remove({
         type="button"
         disabled={pending}
         aria-haspopup="dialog"
+        aria-describedby={described}
         onClick={open}
       >
         Excluir registro

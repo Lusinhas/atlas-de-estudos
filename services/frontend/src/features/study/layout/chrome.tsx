@@ -6,6 +6,8 @@ interface OpeningProps {
   title: string;
   description: string;
   image?: string;
+  art?: ReactNode;
+  badge?: ReactNode;
   area: "study" | "training";
   eyebrow: string;
   facts?: string[];

@@ -1,5 +1,5 @@
 import { amount, type Course } from "~/features/study/course";
-import { Banner, Blank, Group, Line, Panel } from "~/features/study/layout";
+import { Banner, Blank, CourseIcon, Group, Line, Panel } from "~/features/study/layout";
 import { places } from "~/features/study/routing";
 import { Crumb } from "~/ui/page";
 import { descriptions } from "./copy";
@@ -43,11 +43,12 @@ export function Training({ items }: { items: Course[] }) {
 
 function Tracks({ items }: { items: Course[] }) {
   return (
-    <ul className="st-rows">
+    <ul className="st-rows" data-emblems>
       {items.map((track) => (
         <li key={track.id}>
           <Line
             href={`/treinos/${track.slug}`}
+            marker={<CourseIcon course={track} />}
             title={track.title}
             detail={descriptions[track.slug] ?? track.description?.trim()}
             facts={[

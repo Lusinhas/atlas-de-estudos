@@ -1,14 +1,17 @@
 import { useId } from "react";
-import { display, type FieldName, labels } from "~/features/editor/fields";
+import { display, type FieldName, fieldLabel } from "~/features/editor/fields";
+import { iconSummary } from "~/features/editor/icons";
 import type { Row } from "~/features/editor/session/state";
 import { Icon } from "~/ui/elements";
 
 export function Conflict({
   remote,
+  resource,
   fields,
   adopt,
 }: {
   remote: Row;
+  resource: string;
   fields: readonly FieldName[];
   adopt: () => void;
 }) {
@@ -28,8 +31,8 @@ export function Conflict({
               <dl>
                 {fields.map((key) => (
                   <div key={key}>
-                    <dt>{labels[key]}</dt>
-                    <dd>{display(remote[key]) || "—"}</dd>
+                    <dt>{fieldLabel(key, resource)}</dt>
+                    <dd>{remoteValue(remote, key) || "—"}</dd>
                   </div>
                 ))}
               </dl>
@@ -42,6 +45,10 @@ export function Conflict({
       </div>
     </aside>
   );
+}
+
+function remoteValue(remote: Row, key: FieldName) {
+  return key === "icon" ? iconSummary(remote) : display(remote[key]);
 }
 
 export function Review({ verified }: { verified: unknown }) {

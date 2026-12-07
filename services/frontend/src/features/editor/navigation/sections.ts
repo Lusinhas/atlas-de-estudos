@@ -1,6 +1,21 @@
 import { type EditorState, managesStudents } from "~/features/editor/session/state";
 
 export const sections = {
+  categorias: [
+    "Categorias",
+    "compass",
+    "Crie as categorias que agrupam as disciplinas e escolha o ícone de cada uma.",
+  ],
+  disciplinas: [
+    "Disciplinas",
+    "book",
+    "Cadastre as disciplinas de cada categoria com descrição, ordem e ícone.",
+  ],
+  etapas: [
+    "Etapas",
+    "track",
+    "Divida cada disciplina em etapas para organizar as aulas.",
+  ],
   aulas: ["Aulas", "lesson", "Revise leituras e organize aulas por curso e unidade."],
   questoes: [
     "Questões",
@@ -39,13 +54,24 @@ export const sections = {
 export type Section = keyof typeof sections;
 
 export const areas: Partial<Record<Section, string>> = {
+  categorias: "study",
+  disciplinas: "study",
+  etapas: "study",
   aulas: "study",
   questoes: "questions",
   redacoes: "writing",
   provas: "exams",
 };
 
-export const collections: Section[] = ["aulas", "questoes", "redacoes", "provas"];
+export const collections: Section[] = [
+  "categorias",
+  "disciplinas",
+  "etapas",
+  "aulas",
+  "questoes",
+  "redacoes",
+  "provas",
+];
 const utilities: Section[] = ["instituicoes", "arquivos", "transferir"];
 const administration: Section[] = ["auditoria", "estudantes"];
 

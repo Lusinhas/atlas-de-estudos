@@ -14,3 +14,4 @@ import "./transitions";
 import "./footer";
 import "./interaction";
 import "./scene";
+import "./emblem";
