@@ -56,10 +56,6 @@
   text-transform: uppercase;
 }
 
-.pr-explanation footer .button > svg {
-  rotate: -45deg;
-}
-
 @media (max-width: 720px) {
   .pr-citations {
     margin-inline: calc(-1 * var(--space-4));

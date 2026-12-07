@@ -46,7 +46,7 @@ export function Solution({ q }: { q: Question }) {
             <small>Fonte da resolução</small>
             <strong>{label}</strong>
           </span>
-          <AtlasIcon name="arrow" size={16} />
+          <AtlasIcon name="externalFile" size={16} />
         </Outside>
       </footer>
     </article>
