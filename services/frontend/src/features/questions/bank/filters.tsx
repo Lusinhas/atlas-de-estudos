@@ -1,36 +1,8 @@
 import type { Label } from "~/features/practice/transport";
 import { clearState } from "~/ui/catalog/query";
 import { AtlasIcon } from "~/ui/elements";
-import { caption, Field, Select } from "~/ui/practice";
-
-const fields = [
-  ["Instituição", "instituicoes", "institutions"],
-  ["Ano", "anos", "years"],
-  ["Área", "areas", "areas"],
-  ["Assunto", "assuntos", "subjects"],
-  ["Tipo", "tipos", "kinds"],
-  ["Fase", "fases", "phases"],
-  ["Dificuldade", "dificuldades", "difficulties"],
-];
-const extras = [
-  { value: "recentes", label: "Mais recentes" },
-  { value: "antigas", label: "Mais antigas" },
-  { value: "dificuldade", label: "Dificuldade" },
-];
-
-function option(item: Label) {
-  const value = String(
-    item.slug ??
-      item.value ??
-      item.year ??
-      item.area ??
-      item.difficulty ??
-      item.kind ??
-      "",
-  );
-
-  return { value, label: item.shortName ?? item.name ?? caption(value) };
-}
+import { Field, Select } from "~/ui/practice";
+import { facetOptions, fields, filterNames, orders, solved } from "./facets";
 
 export function Filters({
   url,
@@ -46,9 +18,7 @@ export function Filters({
       label={label}
       name={name}
       initial={get(name)}
-      options={(facets[key] ?? [])
-        .filter((item) => key !== "kinds" || item.kind !== "redacao")
-        .map(option)}
+      options={facetOptions(key, facets[key])}
     />
   ));
   const refined = fields.slice(2).some((f) => get(f[1]));
@@ -87,14 +57,14 @@ export function Filters({
                 label="Ordenação"
                 name="ordem"
                 initial={get("ordem")}
-                options={extras}
+                options={orders}
               />
               <Select
                 label="Resolução"
                 name="comResolucao"
                 empty="Todas as questões"
                 initial={get("comResolucao")}
-                options={[{ value: "true", label: "Com resolução" }]}
+                options={solved}
               />
             </div>
           </div>
@@ -106,12 +76,7 @@ export function Filters({
           <a
             className="button quiet"
             href="/questoes"
-            data-clear={clearState(url.searchParams, [
-              "busca",
-              "ordem",
-              "comResolucao",
-              ...fields.map(([, name]) => name),
-            ])}
+            data-clear={clearState(url.searchParams, filterNames)}
           >
             Limpar filtros
           </a>

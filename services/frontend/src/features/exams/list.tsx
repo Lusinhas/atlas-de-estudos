@@ -1,11 +1,9 @@
 import type { Institution, Listing } from "~/features/practice/transport";
-import { clearState } from "~/ui/catalog/query";
 import { AtlasIcon } from "~/ui/elements";
 import {
   Banner,
   caption,
   examLink,
-  Field,
   Frame,
   formatCount,
   Pages,
@@ -13,7 +11,7 @@ import {
   SectionTitle,
 } from "~/ui/practice";
 import type { Exam } from "./booklet";
-import { Institutions } from "./institutions";
+import { Filters } from "./filters";
 
 export function Exams({
   url,
@@ -38,46 +36,7 @@ export function Exams({
           </a>
         </div>
       </Banner>
-      <form
-        action="/provas"
-        className="window pr-form pr-archive"
-        data-catalog-filter
-        data-filters
-      >
-        <div className="window-body">
-          <Institutions url={url} items={boards.items} />
-          <div className="pr-fields">
-            <Field
-              name="busca"
-              label="Pesquisar"
-              initial={url.searchParams.get("busca")}
-              placeholder="Título, edição ou caderno"
-            />
-            <Field
-              label="Ano"
-              name="anos"
-              placeholder="Todos os anos"
-              initial={url.searchParams.get("anos")}
-            />
-            <div className="pr-actions">
-              <button type="submit" className="button primary">
-                Procurar provas
-              </button>
-              <a
-                href="/provas"
-                className="button quiet"
-                data-clear={clearState(url.searchParams, [
-                  "busca",
-                  "anos",
-                  "instituicoes",
-                ])}
-              >
-                Limpar filtros
-              </a>
-            </div>
-          </div>
-        </div>
-      </form>
+      <Filters url={url} boards={boards.items} />
       <Results url={url} listing={listing} />
     </Frame>
   );

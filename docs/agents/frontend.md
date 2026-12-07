@@ -195,8 +195,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e gabarito originais e a lista de questões disponíveis.
 - [booklet.ts](../../services/frontend/src/features/exams/booklet.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
 - [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, o leitor de caderno e o contrato de uma edição.
-- [institutions.tsx](../../services/frontend/src/features/exams/institutions.tsx) — Apresenta as bancas disponíveis e permite combinar instituições por caixas de seleção, mantendo a busca e o ano do arquivo.
-- [list.tsx](../../services/frontend/src/features/exams/list.tsx) — Exibe o arquivo de provas, aplica filtros de banca e ano e encaminha à edição selecionada.
+- [filters.tsx](../../services/frontend/src/features/exams/filters.tsx) — Reúne a busca, o ano e as bancas do arquivo, que se combinam como teclas alternáveis e conservam a busca e o ano ao limpar a seleção.
+- [list.tsx](../../services/frontend/src/features/exams/list.tsx) — Exibe a abertura do arquivo de provas com o acesso aos simulados, os filtros e a lista paginada que encaminha à edição selecionada.
 
 </details>
 
@@ -508,7 +508,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/questions/bank/](../../services/frontend/src/features/questions/bank/)**
 
-- [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Constrói os campos de busca do banco de questões a partir das opções de filtro disponíveis.
+- [facets.ts](../../services/frontend/src/features/questions/bank/facets.ts) — Declara os filtros do banco, as opções de ordenação e de resolução e converte as facetas da API em opções de seleção.
+- [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Constrói a janela de filtros do banco, com a busca, os seletores principais e o grupo expansível Mais filtros.
 - [index.ts](../../services/frontend/src/features/questions/bank/index.ts) — Expõe o componente `Bank`, entrada da lista de questões.
 - [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe questões paginadas, seus metadados e os filtros da consulta atual.
         - [selection.ts](../../services/frontend/src/features/questions/bank/selection.ts) — Separa os tipos de questão da redação e conserva os filtros compatíveis no link para a oficina.
@@ -525,7 +526,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/questions/reader/index.ts) — Expõe a tela de resolução e os contratos de questão e alternativa.
 - [page.tsx](../../services/frontend/src/features/questions/reader/page.tsx) — Apresenta o enunciado, o apoio, o formulário de resposta e a navegação para a próxima questão.
 - [question.ts](../../services/frontend/src/features/questions/reader/question.ts) — Define o formato consumido pelo leitor para enunciado, alternativas, comentários e dados da prova.
-- [resources.tsx](../../services/frontend/src/features/questions/reader/resources.tsx) — Permite salvar anotações da questão e consultar o caderno e as referências originais.
+- [notes.tsx](../../services/frontend/src/features/questions/reader/notes.tsx) — Carrega e salva a anotação da questão no caderno e avisa quando ela não pode ser aberta ou gravada.
+- [resources.tsx](../../services/frontend/src/features/questions/reader/resources.tsx) — Compõe a coluna fixa com as anotações e o acesso ao caderno e ao PDF da prova.
 
 **[features/questions/record/](../../services/frontend/src/features/questions/record/)**
 
