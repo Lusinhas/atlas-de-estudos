@@ -85,6 +85,7 @@ export function ResetForm({
   return (
     <>
       <Action
+        className="identity-form"
         label={
           challenge.method === "passkey" ? "Redefinir com passkey" : "Redefinir senha"
         }
@@ -92,9 +93,9 @@ export function ResetForm({
       >
         <RecoveryFields method={challenge.method} />
       </Action>
-      <a className="recovery-other" href={recoveryLink}>
-        Solicitar outro link
-      </a>
+      <p className="identity-switch">
+        <a href={recoveryLink}>Solicitar outro link</a>
+      </p>
     </>
   );
 }

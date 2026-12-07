@@ -3,11 +3,10 @@ import { Account } from "~/features/identity/account";
 import { Recover, Reset } from "~/features/identity/recovery";
 import { Inbox, Login, Register, Verify } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
-import { Illustration } from "~/ui/elements";
 
 import { useSignupNavigation } from "./navigation";
 import { titles } from "./route";
-import { IdentityBack } from "./status";
+import { IdentityPanel } from "./status";
 
 export function Identity({ url: address, data }: PageProps) {
   const state = data as StudentSession;
@@ -16,6 +15,7 @@ export function Identity({ url: address, data }: PageProps) {
     state.authenticated,
   );
   const login = state.accessRequired ? "/?conta=entrar" : "/entrar";
+  const entry = screen === "entrar";
 
   if (screen === "conta") {
     return <Account initial={state} />;
@@ -34,28 +34,17 @@ export function Identity({ url: address, data }: PageProps) {
   }
 
   return (
-    <div className="wrap identity">
-      <IdentityBack login={screen === "entrar" ? undefined : login} />
-      <div className="identity-card" data-screen={screen}>
-        <Illustration
-          as="div"
-          className="identity-visual"
-          src="/art/sections/home-write.png"
-          priority
-        />
-        <section className="identity-content" aria-labelledby="identity-title">
-          <h1 id="identity-title" tabIndex={-1}>
-            {titles[screen]}
-          </h1>
-          {screen === "recuperar" && (
-            <Recover available={state.passwordRecoveryAvailable} />
-          )}
-          {screen === "redefinir" && (
-            <Reset available={state.passwordRecoveryAvailable} />
-          )}
-          {screen === "entrar" && <Login initial={state} url={url} />}
-        </section>
-      </div>
-    </div>
+    <IdentityPanel
+      title={titles[screen]}
+      scene={entry ? "access" : "recovery"}
+      icon={entry ? "login" : "key"}
+      back={entry ? "/" : login}
+    >
+      {screen === "recuperar" && (
+        <Recover available={state.passwordRecoveryAvailable} />
+      )}
+      {screen === "redefinir" && <Reset available={state.passwordRecoveryAvailable} />}
+      {entry && <Login initial={state} url={url} />}
+    </IdentityPanel>
   );
 }

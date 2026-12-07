@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { navigate } from "~/features/identity/access";
-import { Action, PasswordChanged } from "~/features/identity/controls";
-import { MfaChallenge } from "~/features/identity/factors";
+import { Action, Toast } from "~/features/identity/controls";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
+import { MfaChallenge } from "~/features/identity/verification";
+
 import { Credentials } from "./register";
 
 export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
@@ -13,27 +14,27 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
     return <MfaChallenge methods={state.methods} onComplete={complete} />;
   }
 
+  async function enter(form: FormData) {
+    const next = await submit<StudentSession>("login", {
+      email: form.get("email"),
+      password: form.get("password"),
+      rememberMe: form.has("rememberMe"),
+    });
+
+    if (next.authenticated) {
+      complete();
+    } else {
+      update(next);
+    }
+  }
+
   return (
-    <section className="panel">
+    <>
       <PasswordChanged />
-      <Action
-        label="Entrar"
-        perform={async (form) => {
-          const next = await submit<StudentSession>("login", {
-            email: form.get("email"),
-            password: form.get("password"),
-            rememberMe: form.has("rememberMe"),
-          });
-          if (next.authenticated) {
-            complete();
-          } else {
-            update(next);
-          }
-        }}
-      >
+      <Action className="identity-form" label="Entrar" perform={enter}>
         <Credentials />
-        <div className="login-options">
-          <label>
+        <div className="identity-options">
+          <label className="identity-check">
             <input name="rememberMe" type="checkbox" />
             Lembrar de mim
           </label>
@@ -50,6 +51,22 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
           </a>
         </p>
       )}
-    </section>
+    </>
   );
+}
+
+function PasswordChanged() {
+  const [message, notify] = useState("");
+
+  useEffect(() => {
+    const url = new URL(location.href);
+
+    if (url.searchParams.get("senha") === "alterada") {
+      url.searchParams.delete("senha");
+      history.replaceState(history.state, "", url);
+      notify("Senha alterada. Entre novamente com a nova senha.");
+    }
+  }, []);
+
+  return <Toast message={message} dismiss={() => notify("")} />;
 }

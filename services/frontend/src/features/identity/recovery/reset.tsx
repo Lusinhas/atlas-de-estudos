@@ -5,6 +5,7 @@ import {
   RecoveryProblem,
   RecoveryUnavailable,
 } from "~/features/identity/verification";
+
 import { ResetForm } from "./form";
 
 export function Reset({ available }: { available: boolean }) {
@@ -13,17 +14,17 @@ export function Reset({ available }: { available: boolean }) {
   const [token, clear] = useFragment(enabled);
   const disable = useCallback(() => setBlocked(true), []);
 
-  return (
-    <section className="panel verification-panel recovery-reset">
-      {!enabled ? (
-        <RecoveryUnavailable />
-      ) : token === undefined ? (
-        <RecoveryPending />
-      ) : token ? (
-        <ResetForm key={token} token={token} clear={clear} disable={disable} />
-      ) : (
-        <RecoveryProblem />
-      )}
-    </section>
+  if (!enabled) {
+    return <RecoveryUnavailable />;
+  }
+
+  if (token === undefined) {
+    return <RecoveryPending />;
+  }
+
+  return token ? (
+    <ResetForm key={token} token={token} clear={clear} disable={disable} />
+  ) : (
+    <RecoveryProblem />
   );
 }

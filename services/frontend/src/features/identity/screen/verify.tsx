@@ -1,4 +1,3 @@
-import { Mail, MailCheck } from "lucide-react";
 import { useState } from "react";
 import { useFragment } from "~/features/identity/access";
 import { Action } from "~/features/identity/controls";
@@ -12,39 +11,47 @@ export function Verify({ login }: { login: string }) {
   const done = !token && confirmed;
   const step = done ? "confirmed" : token ? "verify" : "instructions";
 
+  async function verify(_: FormData, signal: AbortSignal) {
+    await submit("verify", { token }, signal);
+
+    if (!signal.aborted) {
+      confirm(true);
+      clear();
+    }
+  }
+
   return (
     <IdentityPanel
       title={done ? "E-mail confirmado" : "Verificar e-mail"}
-      icon={done ? MailCheck : Mail}
-      backToLogin={done ? undefined : login}
+      scene="confirmation"
+      icon={done ? "mailed" : "mail"}
+      back={done ? undefined : login}
       step={step}
     >
       {done ? (
         <>
-          <p role="status">Você já pode entrar no Atlas com seu e-mail e senha.</p>
-          <div className="actions">
-            <ButtonLink href={login} primary press>
-              Entrar
-            </ButtonLink>
-          </div>
+          <p className="identity-lead" role="status">
+            Você já pode entrar no Atlas com seu e-mail e senha.
+          </p>
+          <ButtonLink href={login} primary press>
+            Entrar
+          </ButtonLink>
         </>
       ) : token ? (
-        <>
-          <p>Confirme que este endereço de e-mail é seu para concluir o cadastro.</p>
-          <Action
-            key={token}
-            label="Verificar e-mail"
-            perform={async (_, signal) => {
-              await submit("verify", { token }, signal);
-              if (!signal.aborted) {
-                confirm(true);
-                clear();
-              }
-            }}
-          />
-        </>
+        <Action
+          key={token}
+          className="identity-form"
+          label="Verificar e-mail"
+          perform={verify}
+        >
+          <p className="identity-lead">
+            Confirme que este endereço de e-mail é seu para concluir o cadastro.
+          </p>
+        </Action>
       ) : (
-        <p>Abra o link de verificação enviado ao seu e-mail.</p>
+        <p className="identity-lead">
+          Abra o link de verificação enviado ao seu e-mail.
+        </p>
       )}
     </IdentityPanel>
   );

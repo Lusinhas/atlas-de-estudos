@@ -25,30 +25,31 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [verification/](../../services/frontend/src/styles/verification/)
 
-- [index.ts](../../services/frontend/src/styles/verification/index.ts) — Reúne a apresentação do segundo fator, da recuperação de senha e do vínculo com autenticador.
-- [methods.css](../../services/frontend/src/styles/verification/methods.css) — Organiza as opções de segundo fator e sinaliza a seleção e o foco do rádio nativo.
-- [recovery.css](../../services/frontend/src/styles/verification/recovery.css) — Agrupa campos, estados da recuperação e ações principais ou secundárias de cada estado.
-- [provision.css](../../services/frontend/src/styles/verification/provision.css) — Estiliza o QR do autenticador, o guia de vínculo e a chave exibida apenas na seção manual.
+- [index.ts](../../services/frontend/src/styles/verification/index.ts) — Reúne a segunda etapa, a recuperação de senha, o vínculo com autenticador e os diálogos de segurança.
+- [methods.css](../../services/frontend/src/styles/verification/methods.css) — Organiza as opções de segundo fator, destaca a escolhida em vídeo invertido e sinaliza o foco do rádio nativo.
+- [recovery.css](../../services/frontend/src/styles/verification/recovery.css) — Agrupa a prova da redefinição, o andamento e os avisos de confirmação ou falha da recuperação.
+- [provision.css](../../services/frontend/src/styles/verification/provision.css) — Apresenta o QR sobre papel claro, o guia de vínculo, a chave manual selecionável e o campo do código de seis dígitos.
+- [dialog.css](../../services/frontend/src/styles/verification/dialog.css) — Ancora os diálogos de segurança no topo, aplica o tom de remoção e anima a saída com transições enquanto a janela continua modal.
 
 ## [account/](../../services/frontend/src/styles/account/)
 
 - [index.ts](../../services/frontend/src/styles/account/index.ts) — Reúne as folhas da página Minha conta.
 - [settings.css](../../services/frontend/src/styles/account/settings.css) — Organiza o cabeçalho, os dados da conta e a alteração de senha.
-- [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta os métodos de segurança disponíveis e cadastrados.
-- [dialog.css](../../services/frontend/src/styles/account/dialog.css) — Posiciona o conteúdo e as ações dos diálogos de segurança e anima a abertura e o fechamento da configuração de fatores.
+- [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta os métodos de verificação, as passkeys cadastradas e o carregamento do inventário.
 
 ## [enrollment/](../../services/frontend/src/styles/enrollment/)
 
-- [index.ts](../../services/frontend/src/styles/enrollment/index.ts) — Carrega os estilos do cadastro e da confirmação do e-mail.
-- [forms.css](../../services/frontend/src/styles/enrollment/forms.css) — Alinha as ações de entrada e cadastro e seus estados de foco.
-- [status.css](../../services/frontend/src/styles/enrollment/status.css) — Apresenta os painéis de cadastro e define a animação de entrada das etapas de conta.
+- [index.ts](../../services/frontend/src/styles/enrollment/index.ts) — Carrega os estilos específicos das telas de entrada, cadastro e confirmação do e-mail.
+- [forms.css](../../services/frontend/src/styles/enrollment/forms.css) — Alinha as opções do login e a troca entre entrar e criar conta com alvos de toque adequados.
+- [status.css](../../services/frontend/src/styles/enrollment/status.css) — Destaca o endereço informado na confirmação do e-mail.
 
 ## [identity/](../../services/frontend/src/styles/identity/)
 
-- [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega o cartão de acesso e os controles de conta.
-- [layout.css](../../services/frontend/src/styles/identity/layout.css) — Organiza o cartaz ilustrado e a área de entrada em duas colunas ou em pilha no celular.
-- [controls.css](../../services/frontend/src/styles/identity/controls.css) — Posiciona o controle de visibilidade de senha e adapta o atalho de conta ao cabeçalho móvel.
-- [form.css](../../services/frontend/src/styles/identity/form.css) — Define campos, avisos, foco e animação de entrada dos formulários respeitando a preferência de movimento.
+- [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega a janela de conta, os formulários, os controles compartilhados e os estilos de cadastro.
+- [layout.css](../../services/frontend/src/styles/identity/layout.css) — Organiza a janela de conta, o link de retorno, a etapa animada e a pilha das telas estreitas.
+- [art.css](../../services/frontend/src/styles/identity/art.css) — Apresenta a ilustração pixelada com fundo pontilhado e a transição pontilhada entre o formulário e a arte.
+- [form.css](../../services/frontend/src/styles/identity/form.css) — Empilha os campos dos formulários de conta e mantém o rótulo e as cores do botão enquanto a ação aguarda.
+- [controls.css](../../services/frontend/src/styles/identity/controls.css) — Define o ícone em moldura, o campo de senha com botão de visibilidade, a regra de comprimento e o tom dos avisos.
 
 ## [editor/](../../services/frontend/src/styles/editor/)
 

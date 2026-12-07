@@ -1,0 +1,38 @@
+.identity-card > .window-title svg {
+  color: var(--blue-300);
+}
+
+.identity-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-left: 1px solid var(--line);
+  background:
+    radial-gradient(var(--line-strong) 1px, transparent 1px) 0 0 / 8px 8px,
+    var(--sunken);
+}
+
+.identity-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto var(--space-3);
+  width: 200rem;
+  height: var(--space-3);
+  background: var(--surface);
+  mask: var(--dither) 0 0 / 8px 12px;
+  rotate: 90deg;
+  transform-origin: 0 0;
+}
+
+.identity-visual img {
+  width: 256px;
+  height: 256px;
+  image-rendering: pixelated;
+}
+
+@media (max-width: 860px) {
+  .identity-visual {
+    display: none;
+  }
+}

@@ -1,20 +1,19 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Action } from "~/features/identity/controls";
-import { submit } from "~/features/identity/session";
+import { type Factor, submit } from "~/features/identity/session";
 import { Code } from "~/features/identity/totp";
-import { MethodOptions, methodLabels } from "~/features/identity/verification";
-import type { Method } from "./enrollment";
 
-export function MfaChallenge({
-  methods,
-  onComplete,
-}: {
-  methods: readonly Method[];
+import { MethodOptions, methodLabels } from "./methods";
+
+interface ChallengeProps {
+  methods: readonly Factor[];
   onComplete: () => void;
-}) {
+}
+
+export function MfaChallenge({ methods, onComplete }: ChallengeProps) {
   const id = useId();
   const [busy, setBusy] = useState(false);
-  const [choice, setChoice] = useState<Method>();
+  const [choice, setChoice] = useState<Factor>();
   const method = choice && methods.includes(choice) ? choice : methods[0];
   const heading = useRef<HTMLHeadingElement>(null);
 
@@ -36,7 +35,10 @@ export function MfaChallenge({
   }
 
   return (
-    <section className="panel verification-panel" aria-labelledby={`${id}-title`}>
+    <section
+      className="verification-panel identity-step"
+      aria-labelledby={`${id}-title`}
+    >
       <h2 id={`${id}-title`} ref={heading} tabIndex={-1}>
         Verificação em duas etapas
       </h2>
@@ -49,12 +51,19 @@ export function MfaChallenge({
       />
       {method ? (
         <div className="identity-step" key={method}>
-          <Action label={methodLabels[method].action} perform={verify} onBusy={setBusy}>
+          <Action
+            className="identity-form"
+            label={methodLabels[method].action}
+            perform={verify}
+            onBusy={setBusy}
+          >
             {method === "totp" && <Code />}
           </Action>
         </div>
       ) : (
-        <p role="alert">Reinicie o login para consultar os métodos da conta.</p>
+        <p className="notice danger" role="alert">
+          Reinicie o login para consultar os métodos da conta.
+        </p>
       )}
     </section>
   );
