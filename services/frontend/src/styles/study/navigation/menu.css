@@ -98,3 +98,10 @@
 .st-contents li a:focus-visible {
   outline-offset: -2px;
 }
+
+@media (max-width: 720px) {
+  .st-contents li a[href] {
+    align-items: center;
+    min-height: 44px;
+  }
+}

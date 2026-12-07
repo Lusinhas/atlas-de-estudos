@@ -162,6 +162,14 @@
   }
 }
 
+@media (max-width: 720px) {
+  .st-sequence-unit a[href] {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .st-sequence a.st-sequence-row:hover > svg {
     translate: none;
