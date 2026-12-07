@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
 import { AtlasIcon, Toast } from "~/ui/elements";
@@ -7,8 +7,14 @@ export function Reason({ id }: { id: string }) {
   const [reason, set] = useState("");
   const [notice, show] = useState<{ message: string; tone?: "error" }>();
   const [pending, busy] = useState(false);
+  const writing = useRef(false);
 
   async function save() {
+    if (writing.current) {
+      return;
+    }
+
+    writing.current = true;
     busy(true);
     show(undefined);
 
@@ -18,13 +24,14 @@ export function Reason({ id }: { id: string }) {
     } catch {
       show({ message: "Não foi possível salvar o motivo.", tone: "error" });
     } finally {
+      writing.current = false;
       busy(false);
     }
   }
 
   return (
     <div className="pr-classification">
-      <fieldset className="pr-reason" disabled={pending}>
+      <fieldset className="pr-reason" aria-busy={pending}>
         <legend>Por que você errou?</legend>
         <div className="pr-reason-choices">
           {Object.entries(reasons).map(([value, label]) => (
@@ -34,6 +41,7 @@ export function Reason({ id }: { id: string }) {
                 name={`reason-${id}`}
                 value={value}
                 checked={reason === value}
+                disabled={pending}
                 onChange={() => {
                   set(value);
                   show(undefined);
@@ -47,7 +55,8 @@ export function Reason({ id }: { id: string }) {
           <button
             className="button small"
             type="button"
-            disabled={!reason || pending}
+            disabled={!reason}
+            aria-disabled={pending}
             onClick={save}
           >
             <AtlasIcon name="later" size={16} />

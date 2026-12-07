@@ -38,12 +38,13 @@ class CatalogSelection {
     const link = primaryLink(event);
     const url = link && this.filters.resetTarget(link);
 
-    if (!url) {
+    if (!link || !url) {
       return;
     }
 
     event.preventDefault();
     this.filters.fill(url);
+    this.filters.keepFocus(link);
     void this.refresh(url);
   }
 

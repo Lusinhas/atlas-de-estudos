@@ -101,7 +101,7 @@ Verificação direcionada. Confira o gabarito e a numeração por caderno, a esc
 - [Teste de ocorrências em cadernos de prova](../../services/backend/tests/database/catalog/members.rs)
 - [Navegação por caderno](../../services/frontend/tests/practice/booklet.test.ts)
 - [Filtro no navegador](../../tests/suites/features/practice/catalog/bank.spec.ts)
-- [Largura dos filtros no celular](../../tests/suites/features/practice/catalog/filters.spec.ts)
+- [Limpeza e largura dos filtros](../../tests/suites/features/practice/catalog/filters.spec.ts)
 
 ## Respostas, pistas e simulados
 
@@ -121,6 +121,7 @@ O simulado sorteia questões elegíveis e associa cada item à revisão do gabar
 Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do erro salvo e a retomada de um simulado. Os testes Rust cobrem revisão e gabaritos inelegíveis.
 
 - [Pistas e motivo do erro](../../tests/suites/features/practice/question/hints.spec.ts)
+- [Foco durante a gravação](../../tests/suites/features/practice/question/saving.spec.ts)
 - [Retomada do simulado](../../tests/suites/features/practice/simulation/resume.spec.ts)
 - [Teste de pontuação](../../services/backend/tests/catalog/scoring.rs)
 - [Revisão de gabarito](../../services/backend/tests/database/storage/grading.rs)

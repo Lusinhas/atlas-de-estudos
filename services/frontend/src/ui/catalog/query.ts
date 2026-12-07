@@ -47,12 +47,14 @@ export function clearState(params: URLSearchParams, names: string[]) {
 export class FilterForm {
   private readonly all: HTMLAnchorElement | null;
   private readonly clear: HTMLElement | null;
+  private readonly search: HTMLInputElement | null;
   private readonly controls: Control[];
 
   constructor(private readonly form: HTMLFormElement | null) {
     this.all =
       form?.querySelector<HTMLAnchorElement>("[data-all-institutions]") ?? null;
     this.clear = form?.querySelector<HTMLElement>("[data-clear]") ?? null;
+    this.search = form?.querySelector<HTMLInputElement>("input[type=search]") ?? null;
     this.controls = Array.from(form?.querySelectorAll<Control>("input, select") ?? []);
   }
 
@@ -86,6 +88,12 @@ export class FilterForm {
       } else {
         control.value = url.searchParams.get(control.name) ?? "";
       }
+    }
+  }
+
+  keepFocus(link: HTMLAnchorElement) {
+    if (link === this.clear) {
+      this.search?.focus();
     }
   }
 }
