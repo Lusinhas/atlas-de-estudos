@@ -625,7 +625,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [diagram.tsx](../../services/frontend/src/features/reading/circuit/diagram.tsx) — Desenha o circuito correspondente às escolhas feitas no laboratório da aula.
 - [index.ts](../../services/frontend/src/features/reading/circuit/index.ts) — Expõe o laboratório de circuitos que o leitor pode incorporar à aula.
 - [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Apresenta o laboratório de circuitos com a situação inicial, o diagrama, a previsão e o teste e troca o circuito na rodada seguinte.
-- [meter.tsx](../../services/frontend/src/features/reading/circuit/meter.tsx) — Oferece os controles de tensão e resistência e a tabela com as medidas inicial e proposta.
+- [meter.tsx](../../services/frontend/src/features/reading/circuit/meter.tsx) — Oferece os controles de tensão e resistência e a tabela com as medidas inicial e proposta, que rola dentro da janela quando falta largura.
 - [review.tsx](../../services/frontend/src/features/reading/circuit/review.tsx) — Conduz a comparação depois do teste com os controles, o raciocínio do estudante, a conclusão e o aviso de falha ao gravar.
 
 **[features/reading/content/](../../services/frontend/src/features/reading/content/)**

@@ -35,30 +35,32 @@ export function Meter({
           onChange={(e) => setOhms(Number(e.target.value))}
         />
       </label>
-      <table className="table">
-        <caption>Medidas do circuito</caption>
-        <thead>
-          <tr>
-            {["Situação", "Tensão", "Resistência", "Corrente"].map((label) => (
-              <th key={label}>{label}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th>Inicial</th>
-            <td>{base.volts} V</td>
-            <td>{base.ohms} Ω</td>
-            <td>{current(base.volts, base.ohms)} A</td>
-          </tr>
-          <tr>
-            <th>Situação proposta</th>
-            <td>{volts} V</td>
-            <td>{ohms} Ω</td>
-            <td>{current(volts, ohms)} A</td>
-          </tr>
-        </tbody>
-      </table>
+      <div className="st-pilot-table">
+        <table className="table">
+          <caption>Medidas do circuito</caption>
+          <thead>
+            <tr>
+              {["Situação", "Tensão", "Resistência", "Corrente"].map((label) => (
+                <th key={label}>{label}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Inicial</th>
+              <td>{base.volts} V</td>
+              <td>{base.ohms} Ω</td>
+              <td>{current(base.volts, base.ohms)} A</td>
+            </tr>
+            <tr>
+              <th>Situação proposta</th>
+              <td>{volts} V</td>
+              <td>{ohms} Ω</td>
+              <td>{current(volts, ohms)} A</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </>
   );
 }

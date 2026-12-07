@@ -4,9 +4,15 @@
 
 .st-pilot-body {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: start;
   gap: var(--space-4);
   padding: var(--space-5);
+}
+
+.st-pilot-body > :is(p, h3, fieldset, .st-pilot-reason, .st-pilot-range),
+.st-pilot-body > .st-pilot-table {
+  justify-self: stretch;
 }
 
 .st-pilot-body > p:not([class]) {
