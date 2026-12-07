@@ -225,7 +225,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/exams/](../../services/frontend/src/features/exams/)**
 
-- [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e gabarito originais e a lista de questões disponíveis.
+- [book.tsx](../../services/frontend/src/features/exams/book.tsx) — Apresenta uma edição de prova, os links do caderno e do gabarito originais quando existem e a lista de questões disponíveis.
 - [booklet.ts](../../services/frontend/src/features/exams/booklet.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
 - [index.ts](../../services/frontend/src/features/exams/index.ts) — Expõe o arquivo de provas, o leitor de caderno e o contrato de uma edição.
 - [filters.tsx](../../services/frontend/src/features/exams/filters.tsx) — Reúne a busca, o ano e as bancas do arquivo, que se combinam como teclas alternáveis e conservam a busca e o ano ao limpar a seleção.
@@ -995,7 +995,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/writing/activity/](../../services/frontend/src/features/writing/activity/)**
 
 - [content.json](../../services/frontend/src/features/writing/activity/content.json) — Armazena o texto, as orientações e as referências da atividade de convocação comunitária.
-- [index.ts](../../services/frontend/src/features/writing/activity/index.ts) — Expõe o endereço, o título e a página da atividade guiada de redação.
+- [index.ts](../../services/frontend/src/features/writing/activity/index.ts) — Expõe o endereço, o título e a página da atividade guiada de redação e a tela de atividade inexistente.
+- [missing.tsx](../../services/frontend/src/features/writing/activity/missing.tsx) — Apresenta a atividade inexistente na moldura da oficina, com o retorno às propostas de redação.
 - [page.tsx](../../services/frontend/src/features/writing/activity/page.tsx) — Apresenta o material da atividade de escrita e conecta seu rascunho ao caderno.
 - [search.ts](../../services/frontend/src/features/writing/activity/search.ts) — Reconhece quando a busca de propostas corresponde à atividade da oficina.
 
@@ -1008,9 +1009,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/layout/](../../services/frontend/src/features/writing/layout/)**
 
-- [frame.tsx](../../services/frontend/src/features/writing/layout/frame.tsx) — Monta o quadro, a abertura e os metadados das telas de redação com a área da oficina.
-- [index.ts](../../services/frontend/src/features/writing/layout/index.ts) — Expõe o quadro, a abertura e os auxiliares de endereço externo da oficina.
-- [links.tsx](../../services/frontend/src/features/writing/layout/links.tsx) — Valida endereços externos e apresenta o link de fonte que abre em nova aba.
+- [frame.tsx](../../services/frontend/src/features/writing/layout/frame.tsx) — Monta o quadro das telas de redação com o caminho da página e a área da oficina.
+- [index.ts](../../services/frontend/src/features/writing/layout/index.ts) — Expõe o quadro das telas da oficina e os links para fontes externas.
+- [links.tsx](../../services/frontend/src/features/writing/layout/links.tsx) — Identifica o domínio das fontes externas e apresenta o link de fonte que abre em nova aba.
 
 **[features/writing/library/](../../services/frontend/src/features/writing/library/)**
 
@@ -1036,9 +1037,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/reference/](../../services/frontend/src/features/writing/reference/)**
 
-- [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção e como página própria.
+- [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção da oficina.
 - [content.tsx](../../services/frontend/src/features/writing/reference/content.tsx) — Apresenta a ideia, os usos na dissertação, o alcance e a fonte do repertório.
-- [index.ts](../../services/frontend/src/features/writing/reference/index.ts) — Expõe o repertório de redação em suas duas apresentações.
+- [index.ts](../../services/frontend/src/features/writing/reference/index.ts) — Expõe o repertório de redação na coleção e em página própria.
+- [page.tsx](../../services/frontend/src/features/writing/reference/page.tsx) — Apresenta o repertório em página própria, na moldura da oficina, com a abertura, o autor e a ficha completa.
 
 </details>
 
@@ -1149,7 +1151,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
 
-- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática com o caminho da página e a área da seção, a abertura pelo `PageHeader` compartilhado e os links para fontes externas.
+- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática com o caminho da página e a área da seção, a abertura `pr-banner` com o `PageHeader` compartilhado e os links para fontes externas.
 - [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura de prática e os formatadores de títulos, contagens, endereços e resumos.
 - [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos e contagens, valida endereços externos e cria os endereços de cadernos e resumos de enunciados.
 

@@ -1,3 +1,41 @@
+.pr-reading {
+  font-size: var(--size-body);
+  line-height: 1.6;
+}
+
+.pr-reading > * + * {
+  margin-top: var(--space-4);
+}
+
+.pr-reading .rich p {
+  margin: 0;
+  font: inherit;
+}
+
+.pr-reading :is(blockquote, figcaption) {
+  padding: var(--space-3) var(--space-4);
+}
+
+.pr-reading blockquote .rich p {
+  white-space: pre-line;
+}
+
+.pr-reading blockquote + blockquote {
+  padding-top: 0;
+}
+
+.pr-reading figcaption {
+  border-top: 1px solid var(--line);
+  font-size: var(--size-small);
+}
+
+.pr-reading dl > div {
+  display: flex;
+  gap: var(--space-3);
+  padding-block: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
 .practice .pr-reading {
   color: var(--text-read);
   line-height: var(--leading-read);
@@ -18,14 +56,8 @@
 }
 
 .practice .pr-reading > figure > figcaption {
-  border-top: 1px solid var(--line);
   background: var(--sunken);
   color: var(--text-faint);
-  font-size: var(--size-small);
-}
-
-.practice .pr-reading dl > div {
-  border-top-color: var(--line);
 }
 
 .practice .pr-reading dt {

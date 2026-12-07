@@ -126,13 +126,16 @@ Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do
 A biblioteca de redações reúne propostas, modelos e repertórios. Propostas verificadas podem trazer textos de apoio e mídia. Modelos exibem o texto e os comentários do acervo e podem estar vinculados à proposta. Os recursos listáveis ficam vazios sem registros, enquanto a atividade própria da oficina usa seu conteúdo empacotado. A tela de atividade e a biblioteca têm papéis distintos na navegação.
 
 - [Biblioteca de redações](../../services/frontend/src/features/writing/library/)
-- [Leitores de propostas, modelos e repertórios](../../services/frontend/src/features/writing/reader/)
+- [Leitor de propostas](../../services/frontend/src/features/writing/reader/)
+- [Modelos comentados](../../services/frontend/src/features/writing/model/)
+- [Repertórios](../../services/frontend/src/features/writing/reference/)
 - [Atividade da oficina de redação](../../services/frontend/src/features/writing/activity/)
 - [Coleções no backend](../../services/backend/src/features/writing/works.rs)
 
-Verificação direcionada. Confira os filtros de eixos, temas e anos e a leitura de propostas e redações com o acervo local.
+Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura de propostas e redações com o acervo local e o rascunho salvo na atividade da oficina.
 
 - [Filtros de redação](../../services/backend/tests/catalog/boundaries.rs)
+- [Oficina no navegador](../../tests/suites/features/practice/catalog.spec.ts)
 
 ## Caderno, revisões e caderno de erros
 

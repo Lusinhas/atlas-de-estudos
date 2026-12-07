@@ -10,13 +10,13 @@ import {
   Activity,
   activityPath,
   EssayPage,
+  MissingActivity,
   ModelPage,
-  ReferenceCard,
+  ReferencePage,
   Workshop,
 } from "~/features/writing";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { ImageDimensions, type ImageMetadata, imageDimensions } from "~/ui/media";
-import { Frame } from "~/ui/practice";
 
 interface Results<T> {
   listing: Listing<T>;
@@ -62,19 +62,11 @@ function writing(url: URL, data: unknown, sub?: string, id?: string) {
   }
 
   if (sub === "repertorios" && id) {
-    return (
-      <Frame label="Repertórios de redação" back="/redacoes/repertorios">
-        <ReferenceCard open item={data as Reference} />
-      </Frame>
-    );
+    return <ReferencePage item={data as Reference} />;
   }
 
   if (sub === "atividades") {
-    return (
-      <Frame label="Oficina de redação" back="/redacoes">
-        <h1>Atividade não encontrada</h1>
-      </Frame>
-    );
+    return <MissingActivity />;
   }
 
   if (sub && sub !== "modelos" && sub !== "repertorios") {

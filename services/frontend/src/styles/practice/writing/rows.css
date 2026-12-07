@@ -1,0 +1,34 @@
+.wr-row {
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  padding: var(--space-4) var(--space-5);
+}
+
+.wr-ref > summary.wr-row:hover {
+  background: var(--raised);
+}
+
+.wr-row-body {
+  display: grid;
+  flex: 1 1 16rem;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.wr-row :is(h3, strong) {
+  color: var(--text);
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
+}
+
+.wr-row p {
+  color: var(--text-soft);
+}
+
+.wr-row .meta > :first-child {
+  color: var(--area);
+}
+
+.wr-row:is(:hover, :focus-visible) .wr-go {
+  background: var(--select);
+  color: var(--select-ink);
+}

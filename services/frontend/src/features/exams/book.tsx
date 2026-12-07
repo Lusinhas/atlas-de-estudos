@@ -12,53 +12,53 @@ import {
   Row,
   SectionTitle,
   snippet,
+  webAddress,
 } from "~/ui/practice";
 import type { Exam } from "./booklet";
 
-export function Book({
-  url,
-  exam,
-  questions,
-}: {
+interface BookProps {
   url: URL;
   exam: Exam;
   questions: Listing<Question>;
-}) {
+}
+
+export function Book({ url, exam, questions }: BookProps) {
   return (
     <Frame label="Arquivo de provas" back="/provas">
       <Banner
-        compact
         eyebrow="Caderno de prova"
         title={caption(exam.booklet) || exam.title}
         description={[exam.institution.shortName, exam.year, exam.phase]
           .filter(Boolean)
           .join(" · ")}
       >
-        <div className="actions">
-          <Outside primary href={exam.sourceUrl}>
-            <AtlasIcon name="externalFile" size={16} />
-            Abrir prova original
-          </Outside>
-          <Outside href={exam.answerUrl}>
-            <AtlasIcon name="exam" size={16} />
-            Consultar gabarito
-          </Outside>
-        </div>
+        <Originals exam={exam} />
       </Banner>
       <Questions url={url} exam={exam} questions={questions} />
     </Frame>
   );
 }
 
-function Questions({
-  url,
-  exam,
-  questions,
-}: {
-  url: URL;
-  exam: Exam;
-  questions: Listing<Question>;
-}) {
+function Originals({ exam }: { exam: Exam }) {
+  if (!webAddress(exam.sourceUrl) && !webAddress(exam.answerUrl)) {
+    return null;
+  }
+
+  return (
+    <div className="actions">
+      <Outside primary href={exam.sourceUrl}>
+        <AtlasIcon name="externalFile" size={16} />
+        Abrir prova original
+      </Outside>
+      <Outside href={exam.answerUrl}>
+        <AtlasIcon name="exam" size={16} />
+        Consultar gabarito
+      </Outside>
+    </div>
+  );
+}
+
+function Questions({ url, exam, questions }: BookProps) {
   const total = questions.total;
   const original = Number(exam.metadata?.totalOriginal ?? total);
   const partial = original > total;

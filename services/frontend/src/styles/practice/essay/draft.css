@@ -1,51 +1,13 @@
-.writing {
-  color: var(--text);
-}
-
-.wr-banner.pr-banner {
-  all: unset;
-  display: block;
-}
-
-.wr-banner .masthead-copy > p {
-  max-width: 62ch;
-  margin: 0;
-  color: var(--text-soft);
-}
-
-.wr-filters {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  gap: var(--space-4);
-  border-top: 1px solid var(--line);
-}
-
-.wr-field {
-  flex: 1 1 10rem;
-}
-
-.wr-filters > .wr-field:first-child {
-  flex: 3 1 16rem;
-}
-
-.wr-field > :is(input, select, textarea) {
-  width: 100%;
-}
-
-.wr-actions {
-  margin-left: auto;
-}
-
 :is(.wr-material, .wr-draft) > .section-head {
   margin-bottom: 0;
 }
 
-:is(.wr-draft-state, .wr-text > .window-title) {
+.wr-draft-state {
   justify-content: space-between;
 }
 
 .wr-draft textarea {
+  width: 100%;
   height: clamp(16rem, 100dvh - 24rem, 40rem);
   font-size: var(--size-read);
 }
@@ -83,15 +45,5 @@
 
   .wr-jump.button {
     display: inline-flex;
-  }
-}
-
-@media (max-width: 720px) {
-  .wr-actions {
-    flex: 1 1 100%;
-  }
-
-  .wr-actions > .button.primary {
-    flex: 1;
   }
 }

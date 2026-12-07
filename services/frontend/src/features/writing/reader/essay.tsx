@@ -1,14 +1,8 @@
 import { Desk } from "~/features/writing/draft";
-import {
-  External,
-  Masthead,
-  Meta,
-  sourceAddress,
-  WritingFrame,
-} from "~/features/writing/layout";
+import { External, sourceAddress, WritingFrame } from "~/features/writing/layout";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
-import { type Block, Reading } from "~/ui/practice";
+import { Banner, type Block, Meta, Reading } from "~/ui/practice";
 import { Sheet, SourceReading, Subject } from "./blocks";
 import type { Essay } from "./material";
 import { type Part, parts } from "./parts";
@@ -18,14 +12,14 @@ export function EssayPage({ essay }: { essay: Essay }) {
 
   return (
     <WritingFrame label="Oficina de redação" back="/redacoes">
-      <Masthead
+      <Banner
         eyebrow="Proposta de redação"
         title={essay.title}
         description={essay.theme || undefined}
         art="proposal.png"
       >
         <Meta items={[essay.institution?.shortName, essay.year]} />
-      </Masthead>
+      </Banner>
       <Desk id={essay.slug ?? essay.id} title={essay.title}>
         {keyed(parts(essay.context ?? [])).map(({ key, value }) => (
           <Material key={key} part={value} theme={essay.theme} />

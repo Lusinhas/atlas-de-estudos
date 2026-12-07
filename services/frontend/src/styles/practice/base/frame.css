@@ -1,17 +1,6 @@
 .practice {
   padding-bottom: var(--space-16);
-}
-
-.pr-banner h1 {
   overflow-wrap: break-word;
-}
-
-.pr-banner[data-compact] .masthead {
-  margin-bottom: var(--space-6);
-}
-
-.practice .masthead .actions:empty {
-  display: none;
 }
 
 .practice .window-title :is(h2, h3) {

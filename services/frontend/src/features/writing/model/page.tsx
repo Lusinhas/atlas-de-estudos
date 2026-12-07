@@ -1,6 +1,6 @@
-import { Masthead, Meta, WritingFrame, webAddress } from "~/features/writing/layout";
+import { WritingFrame } from "~/features/writing/layout";
 import type { Model } from "~/features/writing/reader";
-import { Reading } from "~/ui/practice";
+import { Banner, Meta, Reading, webAddress } from "~/ui/practice";
 import { Notes } from "./notes";
 
 export function ModelPage({ model: m }: { model: Model }) {
@@ -9,14 +9,14 @@ export function ModelPage({ model: m }: { model: Model }) {
 
   return (
     <WritingFrame label="Modelos de redação" back="/redacoes/modelos">
-      <Masthead
+      <Banner
         eyebrow="Modelo comentado"
         title={m.title}
         description={m.theme}
         art="models.png"
       >
         <Meta items={[m.board, m.year, m.genre, m.author && `Por ${m.author}`]} />
-      </Masthead>
+      </Banner>
       <div className={annotated ? "split wr-model" : "wr-model"}>
         <article className="window wr-text">
           <header className="window-title">
@@ -37,7 +37,7 @@ function Score({ score, max }: { score: number; max?: number | null }) {
   const total = max != null ? ` / ${max.toLocaleString("pt-BR")}` : "";
 
   return (
-    <span className="tag area wr-score">
+    <span className="tag area">
       Nota {score.toLocaleString("pt-BR")}
       {total}
     </span>

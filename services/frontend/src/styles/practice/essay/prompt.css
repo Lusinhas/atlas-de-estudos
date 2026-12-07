@@ -1,0 +1,45 @@
+:is(.wr-lead, .wr-subject, .wr-prompts) {
+  max-width: var(--measure);
+}
+
+.wr-lead {
+  color: var(--text-read);
+  font-size: var(--size-lead);
+  line-height: var(--leading-read);
+}
+
+.wr-sheet .window-body {
+  padding: var(--space-5) clamp(var(--space-4), 2.4vw, var(--space-8));
+}
+
+.wr-sheet[data-kind="theme"] {
+  border-color: color-mix(in srgb, var(--area) 40%, var(--line-strong));
+}
+
+.wr-sheet[data-kind="theme"] > .window-title {
+  color: var(--area);
+}
+
+.wr-subject {
+  margin-top: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border-left: 3px solid var(--area);
+  background: var(--raised);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-lead) / 1.45 var(--font-text);
+}
+
+.wr-prompts {
+  margin: var(--space-4) 0 0;
+  padding-left: 2.25em;
+}
+
+.wr-prompts li {
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+
+.wr-prompts li::marker {
+  color: var(--area);
+  font-family: var(--font-mono);
+}

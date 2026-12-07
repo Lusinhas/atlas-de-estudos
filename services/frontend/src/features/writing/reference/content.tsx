@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
-import { External, Meta, sourceAddress } from "~/features/writing/layout";
+import { External, sourceAddress } from "~/features/writing/layout";
 import type { Reference } from "~/features/writing/reader";
 import { AtlasIcon } from "~/ui/elements";
+import { Meta } from "~/ui/practice";
 
 type Variant = { standalone: boolean };
 
@@ -34,7 +35,7 @@ export function Content({
         )
       )}
       {item.limits && (
-        <section className="wr-limits">
+        <section>
           <Heading standalone={standalone}>Alcance da referência</Heading>
           <p className="notice">{item.limits}</p>
         </section>
