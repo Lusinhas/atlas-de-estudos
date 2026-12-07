@@ -1,72 +1,62 @@
+use std::future::Future;
+
 use axum::{
-    Json,
+    Extension, Json,
     extract::{RawQuery, State},
 };
-use serde_json::json;
+use serde_json::{Value, json};
 use worker::{Env, send};
 
-use super::catalog;
 use crate::{
     features::{
-        bank::{cards, exams},
-        study::{cards as lessons, tracks},
+        bank::cards,
+        sections::{
+            Section::{self, Lessons, Questions, Training, Writing},
+            Visibility,
+        },
+        study::cards as lessons,
         writing::works::Collection,
     },
     platform::store::Store,
-    transport::{Reply, params::Params},
+    transport::{Error, Reply, params::Params},
 };
 
-fn now() -> String {
-    worker::js_sys::Date::new_0().to_iso_string().into()
-}
-
 #[send]
-pub async fn search(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
+pub async fn search(
+    State(env): State<Env>,
+    Extension(view): Extension<Visibility>,
+    RawQuery(raw): RawQuery,
+) -> Reply {
     let db = Store::open(&env)?;
     let p = Params::new(raw.as_deref());
     let search = p.one("search").unwrap_or("").trim();
 
     if !(2..=160).contains(&search.chars().count()) {
-        return Err(crate::transport::Error::input());
+        return Err(Error::input());
     }
 
     let page = (1, p.number("limit", 12, 20).unwrap_or(12));
+    let essays = Collection::Essays.list(&db, &p, page);
 
     Ok(Json(json!({
         "query": search,
-        "questions": cards::list(&db, &p, page).await?["items"],
-        "lessons": lessons::list(&db, &p, page, false).await?["items"],
-        "strategies": lessons::list(&db, &p, page, true).await?["items"],
-        "essays": Collection::Essays.list(&db, &p, page).await?["items"]
+        "questions": items(view, Questions, cards::list(&db, &p, page)).await?,
+        "lessons": items(view, Lessons, lessons::list(&db, &p, page, false)).await?,
+        "strategies": items(view, Training, lessons::list(&db, &p, page, true)).await?,
+        "essays": items(view, Writing, essays).await?
     })))
 }
 
-#[send]
-pub async fn dashboard(State(env): State<Env>) -> Reply {
-    let db = Store::open(&env)?;
-    let p = Params::default();
-    let exams = exams::list(&db, &p, (1, 6)).await?;
-    let questions = cards::list(&db, &p, (1, 6)).await?;
-    let essays = Collection::Essays.list(&db, &p, (1, 6)).await?;
-    let lessons = lessons::list(&db, &p, (1, 6), false).await?;
-    let tracks = tracks::all(&db).await?;
-    let (counts, areas) = catalog::summary(&db).await?;
-    let first = |v: &serde_json::Value| v["items"].get(0).cloned();
+pub(super) async fn items(
+    view: Visibility,
+    section: Section,
+    list: impl Future<Output = Result<Value, Error>>,
+) -> Result<Value, Error> {
+    if !view.shows(section) {
+        return Ok(json!([]));
+    }
 
-    Ok(Json(json!({
-        "counts": counts,
-        "generatedAt": now(),
-        "areas": areas,
-        "recentEssays": essays["items"],
-        "recentLessons": lessons["items"],
-        "recentQuestions": questions["items"],
-        "upcomingExams": exams["items"],
-        "trainingTracks": tracks,
-        "dailyPlan": {
-            "essay": first(&essays),
-            "lesson": first(&lessons),
-            "questions": questions["items"],
-            "training": tracks.first()
-        }
-    })))
+    let mut page = list.await?;
+
+    Ok(page["items"].take())
 }
