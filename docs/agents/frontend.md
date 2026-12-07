@@ -476,7 +476,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/practice/screen/](../../services/frontend/src/features/practice/screen/)**
 
 - [index.ts](../../services/frontend/src/features/practice/screen/index.ts) — Expõe o componente que apresenta a rota de prática já carregada.
-- [page.tsx](../../services/frontend/src/features/practice/screen/page.tsx) — Escolhe banco, questão, caderno, simulado ou tela de redação usando o caminho e os dados recebidos.
+- [page.tsx](../../services/frontend/src/features/practice/screen/page.tsx) — Identifica a área da seção pelo caminho e a oferece às molduras de prática antes de apresentar a tela.
+- [view.tsx](../../services/frontend/src/features/practice/screen/view.tsx) — Escolhe banco, questão, caderno, simulado ou tela de redação usando o caminho e os dados recebidos.
 
 **[features/practice/transport/](../../services/frontend/src/features/practice/transport/)**
 
@@ -728,7 +729,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
 - [filters.tsx](../../services/frontend/src/features/simulations/setup/filters.tsx) — Preenche os filtros de banca e disciplina com os valores publicados do acervo.
-- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Reúne os filtros de acervo e os limites de tempo e quantidade e solicita o sorteio para iniciar a sessão.
+- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Valida o plano escolhido, solicita o sorteio com os filtros de acervo e inicia a sessão ou explica por que não foi possível.
+- [plan.tsx](../../services/frontend/src/features/simulations/setup/plan.tsx) — Apresenta os ajustes de quantidade e duração, o interruptor de tempo livre, o botão de início e o guia com as regras do simulado.
 - [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico editável e permite aumentar e reduzir o valor com os limites da prova.
 
 </details>
@@ -939,7 +941,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo e cancela pedidos substituídos.
 - [rows.ts](../../services/frontend/src/ui/results/rows.ts) — Mantém os itens comuns entre duas listas e substitui os resultados e a paginação.
-- [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem e respeita a preferência por movimento reduzido.
+- [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem com as durações e curvas dos tokens de movimento e respeita a preferência por movimento reduzido.
 
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
@@ -1024,7 +1026,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
 
 - [blocks.tsx](../../services/frontend/src/ui/practice/layout/blocks.tsx) — Agrupa citações, fontes e subitens para apresentar materiais dentro de questões e redações.
-- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática, a faixa de abertura e os links para fontes externas.
+- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática com o caminho da página e a área da seção, a abertura pelo `PageHeader` compartilhado e os links para fontes externas.
 - [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura de prática, o contrato de blocos e os formatadores de títulos, links e resumos.
 - [structure.ts](../../services/frontend/src/ui/practice/layout/structure.ts) — Descreve a estrutura dos blocos de apoio, incluindo mídia, atribuição, fonte e subitens.
 - [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos e contagens e cria os endereços de cadernos e resumos de enunciados.
@@ -1034,7 +1036,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [fields.tsx](../../services/frontend/src/ui/practice/listing/fields.tsx) — Apresenta campos e seletores de filtro e conduz o envio da consulta de listagem.
 - [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe os controles de filtro, a paginação e as linhas das listas de prática.
 - [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta.
-- [rows.tsx](../../services/frontend/src/ui/practice/listing/rows.tsx) — Apresenta linhas de resultado com título, metadados, nível de dificuldade e destino.
+- [rows.tsx](../../services/frontend/src/ui/practice/listing/rows.tsx) — Apresenta linhas de resultado com título, metadados, etiqueta de dificuldade e a ação de abrir o destino.
 
 **[ui/text/](../../services/frontend/src/ui/text/)**
 

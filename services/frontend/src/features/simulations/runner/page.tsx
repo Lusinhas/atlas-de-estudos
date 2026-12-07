@@ -35,20 +35,29 @@ export function Simulation({ catalog }: { catalog: Catalog }) {
 
   return (
     <Frame label="Arquivo de provas" back="/provas">
-      <div className="sim-header">
-        <Banner
-          compact
-          title="Simulados"
-          description="Pratique com questões do acervo e confira seu desempenho."
-          art="exams.webp"
-        />
-      </div>
+      <Banner
+        compact
+        eyebrow="Prática cronometrada"
+        title="Simulados"
+        description="Pratique com questões do acervo e confira seu desempenho."
+        art="exams.webp"
+      />
       {owner && <Runner key={owner} owner={owner} catalog={catalog} />}
+      {!owner && !message && <Waiting />}
       {message && (
-        <p role="status">
+        <p className="notice warning" role="status">
           {message} <a href="/simulados">Reabrir simulado</a>
         </p>
       )}
     </Frame>
+  );
+}
+
+function Waiting() {
+  return (
+    <div className="pr-waiting" aria-hidden="true">
+      <span className="skeleton" />
+      <span className="skeleton" />
+    </div>
   );
 }

@@ -39,7 +39,7 @@ export function ItemReader({
 
   return (
     <>
-      {question && (
+      {question ? (
         <div className="sim-question-content">
           {question.context && <Context blocks={question.context} />}
           <Reading blocks={question.statement} />
@@ -49,8 +49,18 @@ export function ItemReader({
             onChange={choose}
           />
         </div>
+      ) : (
+        !error && (
+          <div className="sim-loading" aria-hidden="true">
+            <span className="skeleton" />
+            <span className="skeleton" />
+            <span className="skeleton" />
+          </div>
+        )
       )}
-      <p role="status">{error}</p>
+      <p className={error ? "notice danger" : "sim-status"} role="status">
+        {error}
+      </p>
     </>
   );
 }

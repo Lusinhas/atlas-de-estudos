@@ -1,16 +1,10 @@
 import { type FormEvent, useState } from "react";
 import type { Catalog } from "~/features/practice/transport";
-import {
-  begin,
-  draw,
-  invalidPlan,
-  maximum,
-  type Session,
-} from "~/features/simulations/session";
+import { begin, draw, invalidPlan, type Session } from "~/features/simulations/session";
 import { Toast } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
-import { Quantity } from "./quantity";
+import { Guide, Plan } from "./plan";
 
 export function Setup({
   catalog,
@@ -38,20 +32,10 @@ export function Setup({
     }
 
     warn("");
-    const query = new URLSearchParams({ count: String(count) });
-
-    for (const key of ["institution", "subject"]) {
-      const value = String(fields.get(key) ?? "");
-
-      if (value) {
-        query.set(key, value);
-      }
-    }
-
     busy(true);
 
     try {
-      const { items } = await draw(query);
+      const { items } = await draw(query(fields, count));
 
       if (!items.length) {
         setEmpty(true);
@@ -65,49 +49,43 @@ export function Setup({
     }
   }
 
+  function choose(value: boolean) {
+    toggle(value);
+    warn("");
+  }
+
   return (
     <section className="sim-configure">
       <SectionTitle>Monte seu simulado</SectionTitle>
-      <form className="pr-form sim-setup" onSubmit={submit}>
-        <Filters catalog={catalog} />
-        <div className="sim-plan">
-          <div className="sim-quantities">
-            <Quantity
-              name="count"
-              label="Número de questões"
-              maximum={maximum.questions}
-              initial={10}
-              subject="o número de questões"
-            />
-            <Quantity
-              name="duration"
-              label="Duração (minutos)"
-              maximum={maximum.minutes}
-              disabled={unlimited}
-              initial={30}
-              subject="a duração"
-            />
-            <label className="sim-unlimited">
-              <input
-                type="checkbox"
-                role="switch"
-                aria-checked={unlimited}
-                checked={unlimited}
-                onChange={(event) => {
-                  toggle(event.target.checked);
-                  warn("");
-                }}
-              />
-              Sem limite de tempo
-            </label>
+      <div className="sim-layout">
+        <form className="window sim-setup" onSubmit={submit} aria-busy={pending}>
+          <div className="window-body sim-filters">
+            <Filters catalog={catalog} />
           </div>
-          <button type="submit" className="pr-button primary" disabled={pending}>
-            {pending ? "Preparando simulado…" : "Iniciar simulado"}
-          </button>
-        </div>
-        {empty && <p role="status">Nenhuma questão disponível para esses filtros.</p>}
-        <Toast message={error} tone="error" dismiss={() => warn("")} />
-      </form>
+          <Plan pending={pending} unlimited={unlimited} choose={choose} />
+          {empty && (
+            <p className="notice warning" role="status">
+              Nenhuma questão disponível para esses filtros.
+            </p>
+          )}
+          <Toast message={error} tone="error" dismiss={() => warn("")} />
+        </form>
+        <Guide />
+      </div>
     </section>
   );
+}
+
+function query(fields: FormData, count: number) {
+  const search = new URLSearchParams({ count: String(count) });
+
+  for (const key of ["institution", "subject"]) {
+    const value = String(fields.get(key) ?? "");
+
+    if (value) {
+      search.set(key, value);
+    }
+  }
+
+  return search;
 }

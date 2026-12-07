@@ -1,5 +1,5 @@
-import { Minus, Plus } from "lucide-react";
 import { useId, useState } from "react";
+import { AtlasIcon } from "~/ui/elements";
 
 interface Props {
   name: string;
@@ -22,7 +22,9 @@ export function Quantity({ name, label, subject, initial, maximum, disabled }: P
 
   return (
     <div className="sim-quantity">
-      <label htmlFor={input}>{label}</label>
+      <label className="label" htmlFor={input}>
+        {label}
+      </label>
       <div className="sim-stepper">
         <button
           type="button"
@@ -30,7 +32,7 @@ export function Quantity({ name, label, subject, initial, maximum, disabled }: P
           disabled={disabled || value <= 1}
           onClick={() => adjust(-1)}
         >
-          <Minus size={16} aria-hidden="true" />
+          <AtlasIcon name="minus" size={16} />
         </button>
         <input
           id={input}
@@ -50,7 +52,7 @@ export function Quantity({ name, label, subject, initial, maximum, disabled }: P
           disabled={disabled || value >= maximum}
           onClick={() => adjust(1)}
         >
-          <Plus size={16} aria-hidden="true" />
+          <AtlasIcon name="plus" size={16} />
         </button>
       </div>
     </div>

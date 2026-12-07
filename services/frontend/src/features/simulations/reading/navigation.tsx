@@ -1,5 +1,5 @@
-import { AlarmClockOff, Check, Clock3 } from "lucide-react";
 import { clock, type Session } from "~/features/simulations/session";
+import { AtlasIcon } from "~/ui/elements";
 
 interface Props {
   session: Session;
@@ -15,12 +15,11 @@ export function Navigation({ session, navigate }: Props) {
           key={id}
           aria-current={i === session.index ? "step" : undefined}
           aria-label={`Questão ${i + 1}, ${session.choices[id] ? "respondida" : "em branco"}`}
+          data-answered={session.choices[id] ? true : undefined}
           onClick={() => navigate(i)}
         >
           {i + 1}
-          {session.choices[id] && (
-            <Check size={12} strokeWidth={3} aria-hidden="true" />
-          )}
+          <AtlasIcon name="check" size={10} />
         </button>
       ))}
     </nav>
@@ -35,30 +34,32 @@ export function Progress({ session, now }: { session: Session; now: number }) {
       : clock(session.deadline - Math.max(now, session.entered));
 
   return (
-    <div className="pr-card sim-tracker">
-      <label>
-        <span>
-          Questões respondidas{" "}
-          <b>
-            {answered} de {session.items.length}
-          </b>
-        </span>
-        <progress max={session.items.length} value={answered} />
-      </label>
-      <div className="sim-time">
-        {remaining === null ? (
-          <>
-            <AlarmClockOff aria-hidden="true" size={20} />
-            <span>Sem limite de tempo</span>
-          </>
-        ) : (
-          <>
-            <Clock3 aria-hidden="true" size={20} />
-            <span>
-              Tempo restante <b>{remaining}</b>
-            </span>
-          </>
-        )}
+    <div className="sim-tracker">
+      <div className="window">
+        <label>
+          <span>
+            Questões respondidas{" "}
+            <b>
+              {answered} de {session.items.length}
+            </b>
+          </span>
+          <progress max={session.items.length} value={answered} />
+        </label>
+        <div className="sim-time">
+          {remaining === null ? (
+            <>
+              <AtlasIcon name="untimed" size={18} />
+              <span>Sem limite de tempo</span>
+            </>
+          ) : (
+            <>
+              <AtlasIcon name="clock" size={18} />
+              <span>
+                Tempo restante <b>{remaining}</b>
+              </span>
+            </>
+          )}
+        </div>
       </div>
     </div>
   );

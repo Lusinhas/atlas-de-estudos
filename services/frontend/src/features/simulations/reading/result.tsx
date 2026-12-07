@@ -1,13 +1,13 @@
-import { Check, Clock3, Minus, RefreshCw, X } from "lucide-react";
 import { Reason } from "~/features/questions";
 import { clock, type Session } from "~/features/simulations/session";
+import { AtlasIcon } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 
 const outcomes = {
-  correct: { one: "Correta", many: "Corretas", Icon: Check },
-  incorrect: { one: "Incorreta", many: "Incorretas", Icon: X },
-  omitted: { one: "Omitida", many: "Omitidas", Icon: Minus },
-  changed: { one: "Alterada", many: "Alteradas", Icon: RefreshCw },
+  correct: { one: "Correta", many: "Corretas", icon: "check" },
+  incorrect: { one: "Incorreta", many: "Incorretas", icon: "close" },
+  omitted: { one: "Omitida", many: "Omitidas", icon: "minus" },
+  changed: { one: "Alterada", many: "Alteradas", icon: "refresh" },
 } as const;
 
 export function Result({
@@ -23,14 +23,18 @@ export function Result({
     return null;
   }
 
+  const total = score.items.length;
+
   return (
     <section className="sim-result">
-      <SectionTitle>Resultado do simulado</SectionTitle>
+      <SectionTitle detail={`${score.correct} de ${total} corretas`}>
+        Resultado do simulado
+      </SectionTitle>
       <dl className="sim-metrics" aria-label="Desempenho no simulado">
-        {Object.entries(outcomes).map(([key, { many, Icon }]) => (
-          <div key={key} className="pr-card" data-outcome={key}>
+        {Object.entries(outcomes).map(([key, { many, icon }]) => (
+          <div key={key} data-outcome={key}>
             <dt>
-              <Icon aria-hidden="true" size={17} />
+              <AtlasIcon name={icon} size={14} />
               {many}
             </dt>
             <dd>{score[key as keyof typeof outcomes]}</dd>
@@ -38,31 +42,31 @@ export function Result({
         ))}
       </dl>
       <SectionTitle>Correção por questão</SectionTitle>
-      <ol className="sim-correction">
+      <ol className="list sim-correction">
         {score.items.map((item, i) => (
-          <li className="pr-card" key={item.id}>
+          <li key={item.id} data-outcome={item.status}>
             <header>
               <h3>
                 <a href={`/questoes/${item.id}`}>Questão {i + 1}</a>
               </h3>
-              <strong data-outcome={item.status}>
+              <strong className="tag">
                 {outcomes[item.status as keyof typeof outcomes]?.one ?? item.status}
               </strong>
             </header>
             <dl>
-              <div>
+              <div data-key="choice">
                 <dt>Sua resposta</dt>
                 <dd>{item.choice || "Em branco"}</dd>
               </div>
               {item.answer && (
-                <div>
+                <div data-key="answer">
                   <dt>Gabarito</dt>
                   <dd>{item.answer}</dd>
                 </div>
               )}
               <div>
                 <dt>
-                  <Clock3 size={14} aria-hidden="true" />
+                  <AtlasIcon name="clock" size={13} />
                   Tempo por questão
                 </dt>
                 <dd>{clock(session.elapsed[item.id] ?? 0)}</dd>
@@ -72,7 +76,8 @@ export function Result({
           </li>
         ))}
       </ol>
-      <button type="button" className="pr-button primary" onClick={restart}>
+      <button type="button" className="button primary" onClick={restart}>
+        <AtlasIcon name="refresh" size={16} />
         Iniciar outro simulado
       </button>
     </section>
