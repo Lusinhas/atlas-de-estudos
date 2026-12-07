@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { Box, Layout } from "~/features/notebook/layout";
 import { type Attempt, listAttempts } from "~/features/notebook/local";
 import { Notice, Pending, useLoad, useTask } from "~/features/notebook/shared";
-import { AtlasIcon, ButtonLink, Illustration, Toast } from "~/ui/elements";
+import { ButtonLink, Icon, Illustration, Toast } from "~/ui/elements";
 import { Mistake } from "./mistake";
 import { Counts } from "./reasons";
 
@@ -65,7 +65,7 @@ function Clean() {
       <h3 id="nb-errors-empty">Nenhuma questão classificada</h3>
       <p>Após errar uma questão, registre o motivo da resposta para retomá-la aqui.</p>
       <ButtonLink primary href="/questoes">
-        <AtlasIcon name="question" size={16} />
+        <Icon name="question" size={16} />
         Praticar questões
       </ButtonLink>
     </section>

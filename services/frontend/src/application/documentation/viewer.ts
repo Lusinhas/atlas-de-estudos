@@ -1,7 +1,7 @@
 import type SwaggerUI from "swagger-ui";
 import { enhanceMenu } from "~/ui/header/motion";
 
-import { pixelArrows } from "./arrows";
+import { glyphArrows } from "./arrows";
 
 declare const SwaggerUIBundle: typeof SwaggerUI;
 
@@ -22,7 +22,7 @@ SwaggerUIBundle({
   supportedSubmitMethods: [],
   plugins: [
     () => ({ components: { authorizeBtn: hidden, authorizeOperationBtn: hidden } }),
-    pixelArrows,
+    glyphArrows,
   ],
   requestInterceptor(request) {
     if (

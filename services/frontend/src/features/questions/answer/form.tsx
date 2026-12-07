@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Question } from "~/features/questions/reader";
 import { Feedback, useAttempt, Written } from "~/features/questions/record";
-import { AtlasIcon, Toast, usePress } from "~/ui/elements";
+import { Icon, Toast, usePress } from "~/ui/elements";
 import { Alternatives, SumChoices } from "./choices";
 import { acceptedLetters } from "./grading";
 import { Reason } from "./reason";
@@ -81,7 +81,7 @@ function Review({ marked, toggle }: ReviewProps) {
           toggle(event.target.checked);
         }}
       />
-      <AtlasIcon name={marked ? "check" : "bookmark"} size={16} />
+      <Icon name={marked ? "check" : "bookmark"} size={16} />
       Revisar depois
     </label>
   );

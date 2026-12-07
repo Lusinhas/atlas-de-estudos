@@ -1,5 +1,5 @@
 import { Band } from "~/features/home/landing";
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
 
 const items = [
   ["edit", "Anotações de aula", "Suas ideias junto da leitura."],
@@ -27,7 +27,7 @@ export function Notebook() {
         {items.map(([icon, name, text]) => (
           <li key={icon}>
             <span className="band-glyph">
-              <AtlasIcon name={icon} size={16} />
+              <Icon name={icon} size={16} />
             </span>
             <span>
               <strong>{name}</strong>
@@ -37,7 +37,7 @@ export function Notebook() {
         ))}
       </ul>
       <ButtonLink href="/caderno" primary press>
-        Conhecer o caderno <AtlasIcon name="arrow" size={16} />
+        Conhecer o caderno <Icon name="arrow" size={16} />
       </ButtonLink>
     </Band>
   );

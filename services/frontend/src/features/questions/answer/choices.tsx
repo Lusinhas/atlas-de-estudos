@@ -1,5 +1,5 @@
 import type { Choice, Question } from "~/features/questions/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Reading } from "~/ui/practice";
 import { propositions, sum } from "./grading";
 
@@ -43,7 +43,7 @@ export function Alternatives({
             </div>
             {grade && (
               <span className="pr-option-key">
-                <AtlasIcon name={key ? "check" : "close"} size={16} />
+                <Icon name={key ? "check" : "close"} size={16} />
                 {key && <span>Gabarito</span>}
               </span>
             )}

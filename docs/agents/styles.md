@@ -481,7 +481,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/tokens/index.ts) — Carrega os tokens de cor, tipografia, espaço e movimento antes de qualquer regra que os consome.
 - [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define cada token de cor com `light-dark()`, um valor para o tema claro e outro para o escuro: superfícies, linhas, textos, a escala de azul ordenada por contraste com o fundo, o azul de caneta das ações, o foco, a seleção preenchida, o marca-texto, os estados e o papel das figuras. A raiz segue o sistema, e `data-theme="light"` ou `"dark"` fixa o esquema de cores.
-- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans, Instrument Sans, Jersey 15 e a monoespaçada do sistema e a escala tipográfica, com títulos em múltiplos de 27 px e rótulos de 14 e 16 px.
+- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans (texto e interface), Source Serif 4 (títulos) e a monoespaçada do sistema, a escala de texto e de títulos, as entrelinhas e os pesos.
 - [space.css](../../services/frontend/src/styles/ui/tokens/space.css) — Fixa espaçamentos, raios, largura da página, alturas de controle, relevos de tecla e de janela e o padrão pontilhado das transições.
 - [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas, durações, o intervalo de escalonamento e as cadências e zera todas as durações quando a pessoa prefere movimento reduzido.
 
@@ -493,7 +493,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/document/](../../services/frontend/src/styles/ui/document/)
 
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
-- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica, Instrument Sans variável e Jersey 15 com troca imediata e intervalos Unicode latinos.
+- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica e Source Serif 4 seminegrito com troca imediata e intervalos Unicode latinos.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
 - [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco âmbar, oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Declara `--tint-time` e `--key-time`, que fazem os estados engajados entrarem rápido e voltarem devagar, desenha a faixa de carregamento e os quadros-chave compartilhados de entrada.

@@ -46,7 +46,7 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   await page.goto("/");
   const about = page.getByRole("region", { name: "Sobre o Atlas" });
   const question = about.locator("summary").filter({
-    hasText: "Quem criou as ilustrações e as fontes do Atlas?",
+    hasText: "Quem criou as ilustrações, as fontes e os ícones do Atlas?",
   });
   const author = about.getByRole("link", { name: "Stickers no Flaticon" });
   const credits = about.getByRole("link", { name: "Obras e licenças" });
@@ -62,8 +62,7 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   await expect(credits).toHaveAttribute("href", "/art/credits.txt");
   for (const [name, family] of [
     ["IBM Plex Sans", "plex"],
-    ["Instrument Sans", "instrument"],
-    ["Jersey 15", "jersey"],
+    ["Source Serif 4", "serif"],
   ]) {
     await expect(about.getByRole("link", { name, exact: true })).toHaveAttribute(
       "href",
@@ -81,10 +80,16 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   );
   await expect(page.locator("body")).toContainText("SIL Open Font License");
 
-  for (const font of ["plex", "instrument", "jersey"]) {
+  for (const font of ["plex", "serif"]) {
     const license = await page.request.get(`/fonts/${font}/OFL.txt`);
 
     expect(license.status()).toBe(200);
     expect(await license.text()).toContain("SIL OPEN FONT LICENSE");
   }
+
+  await expect(page.locator("body")).toContainText("Apache License 2.0");
+  const icons = await page.request.get("/icons/LICENSE.txt");
+
+  expect(icons.status()).toBe(200);
+  expect(await icons.text()).toContain("Apache License");
 });

@@ -1,5 +1,5 @@
 import { clock, type Session } from "~/features/simulations/session";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   session: Session;
@@ -41,7 +41,7 @@ function Key({ index, current, answered, select }: KeyProps) {
       onClick={select}
     >
       {index + 1}
-      <AtlasIcon name="check" size={16} />
+      <Icon name="check" size={16} />
     </button>
   );
 }
@@ -66,7 +66,7 @@ export function Progress({ session, now }: { session: Session; now: number }) {
         <progress max={session.items.length} value={answered} />
       </label>
       <div className="sim-time">
-        <AtlasIcon name={remaining === null ? "untimed" : "clock"} size={16} />
+        <Icon name={remaining === null ? "untimed" : "clock"} size={16} />
         {remaining === null ? (
           <span>Sem limite de tempo</span>
         ) : (

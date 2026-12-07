@@ -1,5 +1,5 @@
 import type { Question } from "~/features/questions/reader";
-import { AtlasIcon, PanelSummary } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 import { Solution } from "./explanation";
 import { Hints } from "./hints";
 
@@ -37,7 +37,7 @@ function Toggle() {
         <span>Recolher resolução</span>
         <span aria-hidden="true">Recolher</span>
       </span>
-      <AtlasIcon name="down" size={16} />
+      <Icon name="down" size={16} />
     </span>
   );
 }

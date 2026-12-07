@@ -41,8 +41,10 @@ main:focus {
 
 :where(h1, h2) {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: var(--weight-display);
+  font-synthesis: none;
   line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
   text-wrap: balance;
 }
 
@@ -106,6 +108,10 @@ svg {
 
 :where(kbd) {
   font-family: var(--font-ui);
+}
+
+:where(table, .numeric, time) {
+  font-variant-numeric: tabular-nums;
 }
 
 hr {

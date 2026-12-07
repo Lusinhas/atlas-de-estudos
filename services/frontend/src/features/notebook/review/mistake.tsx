@@ -7,7 +7,7 @@ import {
   reasons,
   type useTask,
 } from "~/features/notebook/shared";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Practice } from "./practice";
 import { Classify } from "./reasons";
 
@@ -38,7 +38,7 @@ export function Mistake({ attempt, page }: Props) {
           onClick={() => setEditing(!editing)}
         >
           Editar classificação
-          <AtlasIcon name="down" size={16} />
+          <Icon name="down" size={16} />
         </button>
       </div>
       <Fold open={editing} id={panel} className="nb-classify">

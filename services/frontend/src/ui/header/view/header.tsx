@@ -1,6 +1,6 @@
 import { Finder } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Links } from "./links";
 import { Status } from "./status";
 
@@ -26,7 +26,7 @@ export function Header({
         <search className="global-search">
           {locked ? (
             <a className="finder finder-login" href="/busca">
-              <AtlasIcon name="search" size={16} />
+              <Icon name="search" size={16} />
               Entre para pesquisar no acervo
             </a>
           ) : (
@@ -41,11 +41,11 @@ export function Header({
         <details className="mast-menu">
           <summary>
             <span className="menu-open">
-              <AtlasIcon name="menu" size={16} />
+              <Icon name="menu" size={16} />
               Menu
             </span>
             <span className="menu-close">
-              <AtlasIcon name="close" size={16} />
+              <Icon name="close" size={16} />
               Fechar
             </span>
           </summary>

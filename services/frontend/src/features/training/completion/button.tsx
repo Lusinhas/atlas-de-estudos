@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { useToggleWidth } from "~/ui/interaction";
 
 interface Props {
@@ -47,7 +47,7 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
       onClick={activate}
     >
       <span className="st-check" aria-hidden="true">
-        <AtlasIcon name="correct" size={16} />
+        <Icon name="correct" size={16} />
       </span>
       {label}
     </button>

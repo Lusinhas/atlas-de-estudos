@@ -30,9 +30,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [scripts/assets/catalog/](../../services/frontend/scripts/assets/catalog/)
 
-- [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes.
-- [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais.
-- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de IBM Plex Sans, Instrument Sans e Jersey 15 e das respectivas licenças OFL.
+- [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes e de ícones.
+- [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais e dos ícones do IBM Carbon.
+- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de IBM Plex Sans, normal e itálica, e de Source Serif 4 seminegrito e das respectivas licenças OFL.
+- [icons.ts](../../services/frontend/scripts/assets/catalog/icons.ts) — Fixa a versão do pacote de ícones do IBM Carbon de onde vieram os desenhos de `ui/glyphs` e baixa sua licença Apache 2.0 para `/icons/LICENSE.txt`.
 - [stickers.tsv](../../services/frontend/scripts/assets/catalog/stickers.tsv) — Registra o caminho, a página da obra, a descrição e o SHA-256 de origem. As ilustrações convertidas incluem também o SHA-256 da variante WebP.
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
@@ -86,7 +87,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/content/](../../services/frontend/tests/content/)
 
 - [content.test.ts](../../services/frontend/tests/content/content.test.ts) — Verifica tabelas, fórmulas, valores monetários e escape de marcação, além da hierarquia dos títulos e dos parágrafos, listas e links do texto simples.
-- [icons.test.ts](../../services/frontend/tests/content/icons.test.ts) — Garante que cada nome do vocabulário de ícones é desenhado com retângulos inteiros sem sobreposição na grade de 16 px, que o tamanho se ajusta a 16 ou 32 px e que nomes desconhecidos usam o desenho padrão.
+- [icons.test.ts](../../services/frontend/tests/content/icons.test.ts) — Garante que cada nome do vocabulário de ícones tem um desenho vetorial válido em grade de 16 ou 32 unidades, que o tamanho pedido é respeitado, que nomes desconhecidos usam o desenho padrão e que o ícone com rótulo é anunciado como imagem.
 - [media.test.ts](../../services/frontend/tests/content/media.test.ts) — Verifica as dimensões das figuras renderizadas, a leitura de mídia do acervo e a preservação das imagens editoriais HTTPS.
 
 ### [tests/editor/](../../services/frontend/tests/editor/)
@@ -170,7 +171,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/worker/](../../services/frontend/tests/worker/)
 
-- [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de fórmulas.
+- [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos, inclusive as licenças das fontes e dos ícones, chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de fórmulas.
 - [privacy.test.ts](../../services/frontend/tests/worker/privacy.test.ts) — Inspeciona os cookies encaminhados durante a renderização no servidor e limita o envio da sessão editorial ao painel.
 - [requests.ts](../../services/frontend/tests/worker/requests.ts) — Fornece requisições com marcadores aleatórios e serviços simulados com falha para os testes de privacidade e de monitoramento do Worker.
 - [runtime.test.ts](../../services/frontend/tests/worker/runtime.test.ts) — Testa a ativação explícita do monitoramento, a omissão de dados da requisição nos logs e o tratamento de erros de proxy, arquivos e renderização.

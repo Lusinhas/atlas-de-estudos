@@ -40,13 +40,13 @@ export function entries(access?: Access): Question[] {
     ],
     [
       "essay",
-      "Quem criou as ilustrações e as fontes do Atlas?",
+      "Quem criou as ilustrações, as fontes e os ícones do Atlas?",
       <>
         As ilustrações são de{" "}
         <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>. O Atlas
-        usa as fontes <a href="/fonts/plex/OFL.txt">IBM Plex Sans</a>,{" "}
-        <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
-        <a href="/fonts/jersey/OFL.txt">Jersey 15</a>.
+        usa as fontes <a href="/fonts/plex/OFL.txt">IBM Plex Sans</a> e{" "}
+        <a href="/fonts/serif/OFL.txt">Source Serif 4</a> e os{" "}
+        <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>.
       </>,
       "Obras e licenças",
       illustrationCredit.worksUrl,

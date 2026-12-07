@@ -1,7 +1,7 @@
 import type { Progress } from "~/features/reading/actions/progress";
 import { modeLink } from "~/features/reading/modes";
 import { Facts } from "~/features/study/layout";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   id: string;
@@ -34,13 +34,13 @@ export function Status({ id, path, progress }: Props) {
       </ul>
       <a className="st-row" data-action href={`/caderno/sem-rede?aula=${id}`}>
         <span className="st-index" aria-hidden="true">
-          <AtlasIcon name="download" size={16} />
+          <Icon name="download" size={16} />
         </span>
         <span className="st-text">
           <strong>Consultar estudo sem rede</strong>
         </span>
         <span className="st-cue">
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
         </span>
       </a>
     </section>
@@ -75,7 +75,7 @@ function milestones(path: string, { complete, approved }: Progress): Step[] {
 
 function Stage({ step: { title, href, done, states, locked } }: { step: Step }) {
   const pending = locked ? (
-    <AtlasIcon name="padlock" size={16} />
+    <Icon name="padlock" size={16} />
   ) : (
     <span className="st-led" />
   );
@@ -83,7 +83,7 @@ function Stage({ step: { title, href, done, states, locked } }: { step: Step }) 
   return (
     <a className="st-row" href={href} data-done={done || undefined}>
       <span className="st-index" aria-hidden="true">
-        {done ? <AtlasIcon name="correct" size={16} /> : pending}
+        {done ? <Icon name="correct" size={16} /> : pending}
       </span>
       <span className="st-line">
         <span className="st-text">
@@ -92,7 +92,7 @@ function Stage({ step: { title, href, done, states, locked } }: { step: Step }) 
         <Facts items={[done ? states[0] : states[1]]} />
       </span>
       <span className="st-cue">
-        <AtlasIcon name="arrow" size={16} />
+        <Icon name="arrow" size={16} />
       </span>
     </a>
   );

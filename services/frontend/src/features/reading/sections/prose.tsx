@@ -2,7 +2,7 @@ import { ReadingText, readingBlocks } from "~/features/reading/materials";
 import { Fractions, Polynomial } from "~/features/reading/pilots";
 import type { Study } from "~/features/reading/publication";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Method } from "./method";
 import type { ReadingPage } from "./pages";
 
@@ -45,7 +45,7 @@ export function ProsePage({
             {chapter.level !== undefined && <Heading>{chapter.title}</Heading>}
             {lead && (
               <p className="st-preface">
-                <AtlasIcon name="lesson" size={16} />
+                <Icon name="lesson" size={16} />
                 <span>
                   <Prose compact text={lead.text} />
                 </span>

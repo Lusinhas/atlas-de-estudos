@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
 import { Block } from "~/features/practice/layout";
-import { AtlasIcon, Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import type { Question } from "./question";
 
 export function Notes({ q, href }: { q: Question; href: string }) {
@@ -61,7 +61,7 @@ export function Notes({ q, href }: { q: Question; href: string }) {
           onClick={save}
           disabled={saved === null || text === saved}
         >
-          <AtlasIcon name="save" size={16} />
+          <Icon name="save" size={16} />
           Salvar anotação
         </button>
         {unavailable && (

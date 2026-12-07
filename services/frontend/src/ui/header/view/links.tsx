@@ -1,4 +1,4 @@
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { personal, sections, within } from "~/ui/header/order";
 
 export function Links({
@@ -44,7 +44,7 @@ export function Links({
         data-section={tools ? undefined : icon}
       >
         {active && <i className="tab-mark" aria-hidden="true" />}
-        <AtlasIcon name={icon} size={16} />
+        <Icon name={icon} size={16} />
         <span className="tab-label">{label}</span>
       </a>
     );

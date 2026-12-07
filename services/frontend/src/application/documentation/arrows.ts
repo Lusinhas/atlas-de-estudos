@@ -1,4 +1,4 @@
-import { glyphs } from "~/ui/glyphs";
+import { glyph } from "~/ui/glyphs";
 
 type Create = (type: string, props: object, ...children: unknown[]) => unknown;
 
@@ -6,10 +6,10 @@ interface System {
   React: { createElement: Create };
 }
 
-const grid = 16;
-const turn = `rotate(180 ${grid / 2} ${grid / 2})`;
+const [box, ...paths] = glyph("down");
+const turn = `rotate(180 ${box / 2} ${box / 2})`;
 
-export function pixelArrows({ React }: System) {
+export function glyphArrows({ React }: System) {
   return {
     components: {
       ArrowDownIcon: arrow(React.createElement, false),
@@ -24,14 +24,15 @@ function arrow(create: Create, up: boolean) {
       "svg",
       {
         className,
-        width: grid,
-        height: grid,
-        viewBox: `0 0 ${grid} ${grid}`,
+        width: 16,
+        height: 16,
+        viewBox: `0 0 ${box} ${box}`,
         fill: "currentColor",
-        shapeRendering: "crispEdges",
         "aria-hidden": "true",
         focusable: "false",
       },
-      create("path", { d: glyphs.down, transform: up ? turn : undefined }),
+      ...paths.map((d) =>
+        create("path", { d, key: d, transform: up ? turn : undefined }),
+      ),
     );
 }

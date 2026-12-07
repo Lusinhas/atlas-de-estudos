@@ -1,5 +1,5 @@
 import type { Study } from "~/features/reading/publication";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   question: NonNullable<Study["application"]>;
@@ -23,13 +23,13 @@ export function Application({ question }: Props) {
     >
       <header className="st-head">
         <h2 id="titulo-aplicacao">
-          <AtlasIcon name="question" size={16} />
+          <Icon name="question" size={16} />
           Aplique na prova
         </h2>
       </header>
       <a className="st-row st-step" href={`/questoes/${question.questionId}`}>
         <span className="st-index" aria-hidden="true">
-          <AtlasIcon name="exam" size={16} />
+          <Icon name="exam" size={16} />
         </span>
         <span className="st-text">
           {source && <small>{source}</small>}
@@ -37,7 +37,7 @@ export function Application({ question }: Props) {
         </span>
         <span className="st-cue">
           <span>Resolver questão</span>
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
         </span>
       </a>
     </section>

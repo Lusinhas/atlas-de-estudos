@@ -1177,7 +1177,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [brand.tsx](../../services/frontend/src/ui/common/brand.tsx) — Compõe a marca do Atlas utilizada na navegação.
 - [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a marca, a trilha de navegação e a tela de conteúdo indisponível.
 - [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
-- [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo da marca usado pelo componente `Brand`.
+- [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo vetorial da marca, um A branco sobre o quadrado azul de caneta cortado por um traço de marca-texto, usado pelo componente `Brand` e pelo favicon.
 - [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta os estados de endereço inexistente ou conteúdo indisponível com a trilha da seção, a faixa de erro e os caminhos de `~/ui/page` para continuar.
 
 **[ui/content/](../../services/frontend/src/ui/content/)**
@@ -1192,9 +1192,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis, estados vazios e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
-- [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho pixelado correspondente ao nome pedido pela tela e usa o livro aberto para nomes desconhecidos.
+- [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Oferece o componente único `Icon`, que desenha em SVG o ícone do vocabulário compartilhado no tamanho pedido, com `currentColor`, oculto dos leitores de tela ou anunciado como imagem quando recebe `label`. Nomes desconhecidos usam o livro aberto.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
-- [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Apresenta os desenhos pixelados em SVG de 16 unidades com bordas nítidas e tamanho arredondado para múltiplos de 16 px.
 
 **[ui/footer/](../../services/frontend/src/ui/footer/)**
 
@@ -1204,11 +1203,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/glyphs/](../../services/frontend/src/ui/glyphs/)**
 
-- [index.ts](../../services/frontend/src/ui/glyphs/index.ts) — Reúne por nome os desenhos pixelados de todos os ícones da interface.
-- [access.ts](../../services/frontend/src/ui/glyphs/access.ts) — Desenha os ícones de acesso: cadeado, chave, escudo, conta, pessoa, inscrição, entrada, saída, e-mail, arroba, telefone e visibilidade.
-- [actions.ts](../../services/frontend/src/ui/glyphs/actions.ts) — Desenha as setas, divisas, sinais, marcas de conclusão, busca, menu, ajuste, download, atualização, sincronização e sorteio.
-- [sections.ts](../../services/frontend/src/ui/glyphs/sections.ts) — Desenha os ícones das seções e dos materiais: início, aulas, questões, redações, provas, treinos, caderno, aparelhos, livro, notas, arquivos e marcadores.
-- [status.ts](../../services/frontend/src/ui/glyphs/status.ts) — Desenha os ícones de informação, alerta, erro, ajuda, sucesso, estado vazio, estrela, relógio, tempo livre, histórico e bússola.
+- [index.ts](../../services/frontend/src/ui/glyphs/index.ts) — Reúne por nome os desenhos vetoriais de todos os ícones da interface, define o tipo `Glyph` (grade e caminhos) e devolve o livro aberto para nomes desconhecidos.
+- [access.ts](../../services/frontend/src/ui/glyphs/access.ts) — Guarda os ícones de acesso do IBM Carbon: cadeado, chave, escudo, conta, pessoa, inscrição, entrada, saída, e-mail, arroba, telefone, visibilidade e ajustes.
+- [actions.ts](../../services/frontend/src/ui/glyphs/actions.ts) — Guarda as setas, divisas, sinais, marcas de conclusão, busca, menu, ajuste, envio, download, atualização, sincronização, sorteio, lixeira, cópia, filtro, link e reticências.
+- [sections.ts](../../services/frontend/src/ui/glyphs/sections.ts) — Guarda os ícones das seções e dos materiais: início, aulas, questões, redações, provas, treinos, caderno, aparelhos, livro, notas, arquivos, marcadores, calendário e lista.
+- [status.ts](../../services/frontend/src/ui/glyphs/status.ts) — Guarda os ícones de informação, alerta, erro, ajuda, sucesso, estado vazio, estrela, relógio, tempo livre, histórico, bússola, bandeira, sem conexão, os temas claro, escuro e do sistema, a aparência e a pausa.
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 

@@ -1,5 +1,5 @@
 import { type KeyboardEvent, useEffect, useRef, useState } from "react";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { useMatches } from "./control";
 import { nextIndex, useSearchShortcut } from "./keys";
 import { Options } from "./options";
@@ -82,7 +82,7 @@ export function Finder({ initial }: { initial: string }) {
       />
       <kbd>/</kbd>
       <button aria-label="Buscar no acervo" type="submit">
-        <AtlasIcon name="search" size={16} />
+        <Icon name="search" size={16} />
       </button>
       <Options
         open={open === true}

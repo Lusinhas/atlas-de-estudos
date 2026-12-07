@@ -1,5 +1,5 @@
 import type { RefObject } from "react";
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { collections } from "./model";
 
 type Props = {
@@ -32,7 +32,7 @@ export function Filters({ group, query, setGroup, setQuery, field }: Props) {
           Procurar<span className="visually-hidden"> no caderno</span>
         </span>
         <span className="nb-search-box">
-          <AtlasIcon name="search" size={16} />
+          <Icon name="search" size={16} />
           <input
             type="search"
             placeholder="Título ou assunto"

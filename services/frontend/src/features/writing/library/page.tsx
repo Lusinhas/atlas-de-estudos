@@ -7,7 +7,7 @@ import {
 } from "~/features/writing/activity";
 import { WritingFrame } from "~/features/writing/layout";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
-import { AtlasIcon, Illustration } from "~/ui/elements";
+import { Icon, Illustration } from "~/ui/elements";
 import { Banner, Pages, SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
 import { writingRow } from "./rows";
@@ -84,7 +84,7 @@ function Empty({ tab, published }: { tab: Section; published: number }) {
   return (
     <div className="pr-catalog-notice" role="status">
       {published ? (
-        <AtlasIcon name="search" size={32} />
+        <Icon name="search" size={32} />
       ) : (
         <Illustration src={`/art/sections/${tab.art}`} />
       )}

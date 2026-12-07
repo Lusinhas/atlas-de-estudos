@@ -20,10 +20,13 @@ export function credits(assets: Credit[]) {
     "",
     ...lines,
     "",
-    "IBM Plex Sans, Instrument Sans e Jersey 15 · SIL Open Font License 1.1",
+    "IBM Plex Sans e Source Serif 4 · SIL Open Font License 1.1",
     "/fonts/plex/OFL.txt",
-    "/fonts/instrument/OFL.txt",
-    "/fonts/jersey/OFL.txt",
+    "/fonts/serif/OFL.txt",
+    "",
+    "Ícones do IBM Carbon Design System · Apache License 2.0",
+    "https://github.com/carbon-design-system/carbon/tree/main/packages/icons",
+    "/icons/LICENSE.txt",
     "",
   ].join("\n");
 }

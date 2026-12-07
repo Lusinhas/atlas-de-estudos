@@ -1,7 +1,7 @@
 import { Block, Rail } from "~/features/practice/layout";
 import { Navigation, Paper, Progress } from "~/features/simulations/reading";
 import { move, type Session } from "~/features/simulations/session";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   session: Session;
@@ -49,7 +49,7 @@ export function Active({ session: s, now, update, finish, grading }: Props) {
           disabled={grading}
           onClick={finish}
         >
-          <AtlasIcon name="done" size={16} />
+          <Icon name="done" size={16} />
           {grading
             ? "Corrigindo…"
             : s.locked
@@ -76,7 +76,7 @@ function Paging({
         disabled={!s.index}
         onClick={() => navigate(s.index - 1)}
       >
-        <AtlasIcon name="arrow" size={16} />
+        <Icon name="arrow" size={16} />
         Questão anterior
       </button>
       <button
@@ -86,7 +86,7 @@ function Paging({
         onClick={() => navigate(s.index + 1)}
       >
         Próxima questão
-        <AtlasIcon name="arrow" size={16} />
+        <Icon name="arrow" size={16} />
       </button>
     </div>
   );

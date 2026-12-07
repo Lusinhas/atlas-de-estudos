@@ -1,7 +1,7 @@
 import type { Exam } from "~/features/exams/booklet";
 import { Row, range } from "~/features/practice/layout";
 import type { Institution, Listing } from "~/features/practice/transport";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import {
   Banner,
   caption,
@@ -30,7 +30,7 @@ export function Exams({ url, listing, boards }: Props) {
       >
         <div className="actions">
           <a className="button" href="/simulados">
-            Explorar simulados <AtlasIcon name="arrow" size={16} />
+            Explorar simulados <Icon name="arrow" size={16} />
           </a>
         </div>
       </Banner>
@@ -61,7 +61,7 @@ function Results({ url, listing }: { url: URL; listing: Listing<Exam> }) {
       </ul>
       {!listing.items.length && (
         <p className="pr-catalog-notice" role="status">
-          <AtlasIcon name="search" size={32} />
+          <Icon name="search" size={32} />
           Nenhum caderno encontrado para essa seleção.
         </p>
       )}

@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { pageWindow } from "~/ui/catalog/pagination";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { formatCount } from "~/ui/practice/layout";
 
 interface Props {
@@ -57,7 +57,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
 
 function Direction({ previous, href }: { previous?: boolean; href?: string }) {
   const label = previous ? "Página anterior" : "Próxima página";
-  const icon = <AtlasIcon name="arrow" size={16} />;
+  const icon = <Icon name="arrow" size={16} />;
 
   return href ? (
     <a

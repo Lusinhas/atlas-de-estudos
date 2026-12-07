@@ -1,6 +1,6 @@
 import type { Result } from "~/features/search/query/model";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Options {
   open: boolean;
@@ -27,7 +27,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
             onMouseEnter={() => setActive(i)}
           >
             <span className={`cue ${item.icon}`}>
-              <AtlasIcon name={item.icon} size={16} />
+              <Icon name={item.icon} size={16} />
             </span>
             <span className="match">
               <strong>
@@ -39,15 +39,15 @@ export function Options({ open, items, active, setActive, label, term }: Options
               </strong>
               <Metadata text={item.meta} />
             </span>
-            <AtlasIcon name="arrow" size={16} />
+            <Icon name="arrow" size={16} />
           </a>
         ))}
       </div>
       {term.trim().length >= 2 && (
         <a className="all-results" href={`/busca?busca=${encodeURIComponent(term)}`}>
-          <AtlasIcon name="search" size={16} />
+          <Icon name="search" size={16} />
           Ver todos os resultados
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
         </a>
       )}
     </div>

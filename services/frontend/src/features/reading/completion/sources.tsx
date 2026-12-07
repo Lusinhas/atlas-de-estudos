@@ -1,6 +1,6 @@
 import { Panel } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Citation {
   title: string;
@@ -22,7 +22,7 @@ export function Sources({ data }: { data: Reading }) {
                 <a href={work.href} target="_blank" rel="noreferrer">
                   {work.title}
                   <span className="visually-hidden"> (abre em nova aba)</span>
-                  <AtlasIcon name="externalFile" size={16} />
+                  <Icon name="externalFile" size={16} />
                 </a>
               ) : (
                 <strong>{work.title}</strong>

@@ -1,6 +1,6 @@
 import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Outside, Reading } from "~/ui/practice";
 
 export function Solution({ q }: { q: Question }) {
@@ -16,7 +16,7 @@ export function Solution({ q }: { q: Question }) {
       {key && (
         <div className="pr-key">
           <span>
-            <AtlasIcon name="check" size={16} />
+            <Icon name="check" size={16} />
             Gabarito
           </span>
           <span>
@@ -40,13 +40,13 @@ export function Solution({ q }: { q: Question }) {
           label={`Fonte da resolução: ${label} (abre em nova aba)`}
         >
           <i>
-            <AtlasIcon name="exam" size={16} />
+            <Icon name="exam" size={16} />
           </i>
           <span>
             <small>Fonte da resolução</small>
             <strong>{label}</strong>
           </span>
-          <AtlasIcon name="externalFile" size={16} />
+          <Icon name="externalFile" size={16} />
         </Outside>
       </footer>
     </article>

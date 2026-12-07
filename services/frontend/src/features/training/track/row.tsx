@@ -1,6 +1,6 @@
 import { ActivityCompletion } from "~/features/training/completion";
 import type { Entry } from "~/features/training/stages";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   entry: Entry;
@@ -31,7 +31,7 @@ export function Row({ entry, complete, toggle }: Props) {
           {destination.detail && <small>{destination.detail}</small>}
           {duration && (
             <time dateTime={`PT${minutes}M`}>
-              <AtlasIcon name="clock" size={16} />
+              <Icon name="clock" size={16} />
               {duration}
             </time>
           )}
@@ -40,7 +40,7 @@ export function Row({ entry, complete, toggle }: Props) {
         <div className="st-activity-actions">
           <a className="st-go" href={destination.href}>
             {destination.label}
-            <AtlasIcon name="arrow" size={16} />
+            <Icon name="arrow" size={16} />
           </a>
           <ActivityCompletion
             complete={complete}

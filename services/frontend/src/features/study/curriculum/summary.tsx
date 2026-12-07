@@ -1,7 +1,7 @@
 import type { Lesson } from "~/features/reading/publication";
 import { amount, areas, type Course } from "~/features/study/course";
 import { Line, Panel } from "~/features/study/layout";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   course: Course;
@@ -28,7 +28,7 @@ export function Summary({ course, stages, lessons, track }: Props) {
           <Line
             action
             href={`/aulas?area=${course.area}`}
-            marker={<AtlasIcon name="lesson" size={16} />}
+            marker={<Icon name="lesson" size={16} />}
             title={`Mais cursos de ${area}`}
           />
         )}
@@ -41,7 +41,7 @@ export function Summary({ course, stages, lessons, track }: Props) {
           <Line
             action
             href={`/treinos/${track}`}
-            marker={<AtlasIcon name="track" size={16} />}
+            marker={<Icon name="track" size={16} />}
             title="Abrir treino guiado"
           />
         </Panel>

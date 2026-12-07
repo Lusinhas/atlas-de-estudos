@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { saveNote } from "~/features/notebook/local";
 import type { useTask } from "~/features/notebook/shared";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 type Props = { task: ReturnType<typeof useTask>; close: () => void };
 
@@ -27,7 +27,7 @@ export function Compose({ task, close }: Props) {
       }}
     >
       <h3 id="nb-compose-title">
-        <AtlasIcon name="annotation" size={16} />
+        <Icon name="annotation" size={16} />
         Escrever uma anotação
       </h3>
       <label className="nb-field">
@@ -45,7 +45,7 @@ export function Compose({ task, close }: Props) {
       </label>
       <div className="actions">
         <button type="submit" className="button primary" disabled={task.busy}>
-          <AtlasIcon name="save" size={16} />
+          <Icon name="save" size={16} />
           Salvar anotação
         </button>
         <button type="button" className="button quiet" onClick={close}>

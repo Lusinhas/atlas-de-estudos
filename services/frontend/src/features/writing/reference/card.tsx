@@ -1,5 +1,5 @@
 import type { Reference } from "~/features/writing/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Content } from "./content";
 
 export function ReferenceCard({ item }: { item: Reference }) {
@@ -15,7 +15,7 @@ export function ReferenceCard({ item }: { item: Reference }) {
           )}
         </span>
         <span className="wr-fold" aria-hidden="true">
-          <AtlasIcon name="down" size={16} />
+          <Icon name="down" size={16} />
         </span>
       </summary>
       <div className="disclosure-content">

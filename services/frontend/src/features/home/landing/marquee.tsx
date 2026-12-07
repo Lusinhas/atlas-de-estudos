@@ -1,4 +1,4 @@
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 const words = ["Aulas", "Questões", "Provas", "Redações", "Treinos", "Caderno"];
 const laps = 4;
@@ -23,7 +23,7 @@ function Run() {
       {run.map(({ id, word }) => (
         <span key={id}>
           {word}
-          <AtlasIcon name="down" size={16} />
+          <Icon name="down" size={16} />
         </span>
       ))}
     </span>

@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import type { Progress } from "~/features/reading/actions/progress";
 import { Facts } from "~/features/study/layout";
 import type { Score } from "~/features/study/questions";
-import { AtlasIcon, Icon, Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import { useQuiz } from "./controller";
 import { QuizForm } from "./form";
 
@@ -25,7 +25,7 @@ export function Assessment({ id, progress, exit }: Props) {
     >
       <header className="st-head">
         <h2 id="titulo-verificacao">
-          <AtlasIcon name="exam" size={16} />
+          <Icon name="exam" size={16} />
           Verificação da aula
         </h2>
         <Facts items={["3 questões", "Mínimo de 2 acertos"]} />

@@ -1,4 +1,5 @@
 import { fonts } from "./fonts";
+import { icons } from "./icons";
 
 export interface Asset {
   path: string;
@@ -13,7 +14,7 @@ export async function catalog(): Promise<Asset[]> {
   const file = Bun.file(new URL("./stickers.tsv", import.meta.url));
   const rows = (await file.text()).trimEnd().split("\n");
 
-  return [...rows.map(sticker), ...fonts];
+  return [...rows.map(sticker), ...fonts, ...icons];
 }
 
 function sticker(row: string): Asset {

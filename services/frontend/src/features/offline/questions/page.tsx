@@ -5,7 +5,7 @@ import {
   Material,
   unplaced,
 } from "~/features/offline/reader/figures";
-import { AtlasIcon, PanelSummary } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 import { Answer } from "./choices";
 import { Resolution, Support } from "./support";
 
@@ -27,7 +27,7 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
         {Array.isArray(item.context) && item.context.length > 0 && (
           <details className="nb-support disclosure" open>
             <PanelSummary className="press-feedback">
-              Material de apoio <AtlasIcon name="down" size={16} />
+              Material de apoio <Icon name="down" size={16} />
             </PanelSummary>
             <div className="disclosure-content">
               <div className="nb-supportbody">

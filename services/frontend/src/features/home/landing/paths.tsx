@@ -1,4 +1,4 @@
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
 import type { Model } from "~/ui/scene";
 import { Band } from "./band";
 
@@ -72,7 +72,7 @@ export function Paths() {
         >
           <p className="band-text">{text}</p>
           <ButtonLink href={href} press>
-            {action} <AtlasIcon name="arrow" size={16} />
+            {action} <Icon name="arrow" size={16} />
           </ButtonLink>
         </Band>
       ))}

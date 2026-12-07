@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { HandleError } from "~/features/notebook/shared";
 import { InvalidPhrase } from "~/features/vault/identity";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { PhraseField } from "./phrase";
 
 const steps = [
@@ -70,7 +70,7 @@ export function ConnectForm({ recover, busy, submit }: Props) {
           className={recover ? "button" : "button primary"}
           aria-disabled={busy}
         >
-          <AtlasIcon name={recover ? "key" : "lock"} size={16} />
+          <Icon name={recover ? "key" : "lock"} size={16} />
           {recover ? "Conectar com a frase" : "Criar cofre de sincronização"}
         </button>
       </div>

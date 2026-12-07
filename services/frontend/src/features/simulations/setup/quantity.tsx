@@ -1,5 +1,5 @@
 import { useId, useState } from "react";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   name: string;
@@ -32,7 +32,7 @@ export function Quantity({ name, label, subject, initial, maximum, disabled }: P
           disabled={disabled || value <= 1}
           onClick={() => adjust(-1)}
         >
-          <AtlasIcon name="minus" size={16} />
+          <Icon name="minus" size={16} />
         </button>
         <input
           id={input}
@@ -52,7 +52,7 @@ export function Quantity({ name, label, subject, initial, maximum, disabled }: P
           disabled={disabled || value >= maximum}
           onClick={() => adjust(1)}
         >
-          <AtlasIcon name="plus" size={16} />
+          <Icon name="plus" size={16} />
         </button>
       </div>
     </div>

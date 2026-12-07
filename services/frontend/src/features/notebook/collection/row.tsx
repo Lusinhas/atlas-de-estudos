@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { afterTransitions } from "~/features/notebook/shared";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import type { RecordItem } from "./model";
 
 type Props = {
@@ -23,7 +23,7 @@ export function Row({ item, leaving, left, remove }: Props) {
     <article ref={row} className="nb-record" data-leaving={leaving || undefined}>
       <div className="nb-record-body">
         <span className="nb-mark" data-area={item.area} aria-hidden="true">
-          <AtlasIcon name={item.icon} size={16} />
+          <Icon name={item.icon} size={16} />
         </span>
         <div className="nb-record-copy">
           <Meta item={item} />
@@ -34,7 +34,7 @@ export function Row({ item, leaving, left, remove }: Props) {
           {item.url && (
             <a className="nb-open" href={item.url}>
               Abrir conteúdo
-              <AtlasIcon name="arrow" size={16} />
+              <Icon name="arrow" size={16} />
             </a>
           )}
           <button type="button" className="button small quiet" onClick={remove}>

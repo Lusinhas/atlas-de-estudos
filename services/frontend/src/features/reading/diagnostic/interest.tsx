@@ -1,4 +1,4 @@
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { useProbe } from "./probe";
 import { Question } from "./question";
 
@@ -10,7 +10,7 @@ export function Interest({ id }: { id: string }) {
     <section className="st-panel st-pilot">
       <header className="st-head">
         <h2>
-          <AtlasIcon name="adjust" size={16} />
+          <Icon name="adjust" size={16} />
           Antes de estudar juros compostos
         </h2>
       </header>

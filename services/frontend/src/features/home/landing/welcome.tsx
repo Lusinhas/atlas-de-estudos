@@ -1,4 +1,4 @@
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
 import { Scene } from "~/ui/scene";
 import { Marquee } from "./marquee";
 
@@ -24,10 +24,10 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
           <p className="welcome-lead">{`${introduction} ${invitation}`}</p>
           <div className="actions">
             <ButtonLink href="#plataforma" primary press>
-              Conhecer o Atlas <AtlasIcon name="arrow" size={16} />
+              Conhecer o Atlas <Icon name="arrow" size={16} />
             </ButtonLink>
             <ButtonLink href="/aulas" press>
-              <AtlasIcon name={guest ? "lock" : "lesson"} size={16} /> Explorar aulas
+              <Icon name={guest ? "lock" : "lesson"} size={16} /> Explorar aulas
             </ButtonLink>
           </div>
         </div>

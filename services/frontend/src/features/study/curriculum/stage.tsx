@@ -2,7 +2,7 @@ import type { Lesson } from "~/features/reading/publication";
 import { lessonLabel } from "~/features/study/course";
 import { Facts, Line } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
-import { AtlasIcon, usePress } from "~/ui/elements";
+import { Icon, usePress } from "~/ui/elements";
 
 interface Props {
   title: string;
@@ -32,14 +32,14 @@ export function Directory(props: Props) {
     >
       <summary ref={summary} aria-label={name}>
         <span className="st-marker" aria-hidden="true">
-          {number ? String(number) : <AtlasIcon name="lesson" />}
+          {number ? String(number) : <Icon name="lesson" />}
         </span>
         <span className="st-line">
           <strong>{title}</strong>
           <Facts items={[quantity]} />
         </span>
         <span className="st-fold" aria-hidden="true">
-          <AtlasIcon name="down" size={16} />
+          <Icon name="down" size={16} />
         </span>
       </summary>
       <div className="disclosure-content">
@@ -62,7 +62,7 @@ export function Directory(props: Props) {
           <Line
             action
             href={`/treinos/${train}?etapa=${slug}`}
-            marker={<AtlasIcon name="track" size={16} />}
+            marker={<Icon name="track" size={16} />}
             title="Abrir treino da etapa"
           />
         )}

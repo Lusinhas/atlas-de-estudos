@@ -1,7 +1,7 @@
 import { Block, Facts, Jump, Rail } from "~/features/practice/layout";
 import type { Model } from "~/features/writing/reader";
 import { keyed } from "~/ui/common/keys";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { webAddress } from "~/ui/practice";
 
 export function Notes({ model: m }: { model: Model }) {
@@ -46,7 +46,7 @@ function Comments({ comments }: { comments: NonNullable<Model["comments"]> }) {
       <summary className="pr-block-title">
         <h2>Comentários</h2>
         <span>{comments.length}</span>
-        <AtlasIcon name="down" size={16} />
+        <Icon name="down" size={16} />
       </summary>
       <div className="disclosure-content">
         <ol>

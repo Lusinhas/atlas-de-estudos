@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Box } from "~/features/notebook/layout";
 import type { Step } from "~/features/notebook/local";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { day } from "./stage";
 
 type Props = { due: Step[]; refresh: () => Promise<void> };
@@ -32,7 +32,7 @@ export function Session({ due, refresh }: Props) {
           aria-busy={pending}
           onClick={consult}
         >
-          <AtlasIcon name="history" size={16} />
+          <Icon name="history" size={16} />
           {pending ? "Consultando revisões…" : "Consultar revisões de hoje"}
         </button>
       </div>
@@ -57,7 +57,7 @@ function Due({ due }: { due: Step[] }) {
           </span>
           <a className="nb-open" href={`/questoes/${encodeURIComponent(step.id)}`}>
             Abrir questão de revisão
-            <AtlasIcon name="arrow" size={16} />
+            <Icon name="arrow" size={16} />
           </a>
         </li>
       ))}

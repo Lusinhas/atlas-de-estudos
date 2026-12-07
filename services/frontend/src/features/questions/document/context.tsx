@@ -1,6 +1,6 @@
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon, PanelSummary } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 import type { Block } from "~/ui/practice";
 import { DocumentBody } from "./body";
 
@@ -25,7 +25,7 @@ export function Context({ blocks }: { blocks: Block[] }) {
         <h3>
           <Prose compact text={value.title} />
         </h3>
-        <AtlasIcon name="down" size={16} />
+        <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
         <div className="pr-document">

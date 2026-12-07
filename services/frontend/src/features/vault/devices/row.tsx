@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Device, Profile } from "~/features/notebook/database";
 import { rename } from "~/features/vault/account/manage";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 type Props = {
   device: Device;
@@ -18,7 +18,7 @@ export function DeviceRow({ device, local, busy, onRemove, execute }: Props) {
   return (
     <li className="nb-device" data-current={current || undefined}>
       <span className="nb-mark" aria-hidden="true">
-        <AtlasIcon name="devices" size={16} />
+        <Icon name="devices" size={16} />
       </span>
       <div className="nb-device-copy">
         <h3>{device.name}</h3>
@@ -41,7 +41,7 @@ export function DeviceRow({ device, local, busy, onRemove, execute }: Props) {
           />
         </label>
         <button type="submit" className="button small" disabled={busy}>
-          <AtlasIcon name="save" size={16} />
+          <Icon name="save" size={16} />
           Salvar nome
         </button>
         {!current && (

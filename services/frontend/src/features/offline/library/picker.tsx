@@ -1,5 +1,5 @@
 import type { Choice } from "~/features/offline";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { type Downloads, size } from "./state";
 
 const steps = ["Escolher a aula", "Conferir o tamanho", "Baixar no aparelho"];
@@ -54,7 +54,7 @@ export function Picker({
           aria-busy={!!pending}
           onClick={download}
         >
-          <AtlasIcon name={preview ? "download" : "search"} size={16} />
+          <Icon name={preview ? "download" : "search"} size={16} />
           {pending || (preview ? "Confirmar download" : "Consultar tamanho")}
         </button>
         {preview && !task.busy && (

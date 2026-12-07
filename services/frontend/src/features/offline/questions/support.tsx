@@ -4,7 +4,7 @@ import type { Block } from "~/features/reading/publication";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon, PanelSummary } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 import { emphasis, passages } from "./pieces";
 
 export function Support({ blocks, images }: { blocks: Block[]; images: Gallery }) {
@@ -53,7 +53,7 @@ export function Support({ blocks, images }: { blocks: Block[]; images: Gallery }
             <span className="nb-toggle">
               <span className="nb-expand">Ler texto</span>
               <span className="nb-collapse">Recolher texto</span>
-              <AtlasIcon name="down" size={16} />
+              <Icon name="down" size={16} />
             </span>
           </PanelSummary>
           <div className="disclosure-content">{contents}</div>
@@ -74,7 +74,7 @@ export function Resolution({ item, images }: { item: Question; images: Gallery }
   return (
     <details className="nb-support disclosure">
       <PanelSummary className="press-feedback">
-        Conferir resolução <AtlasIcon name="down" size={16} />
+        Conferir resolução <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
         <div className="nb-supportbody">

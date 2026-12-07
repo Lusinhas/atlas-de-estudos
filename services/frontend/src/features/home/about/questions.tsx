@@ -1,4 +1,4 @@
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
 import { type Access, entries } from "./entries";
 
 export function Questions({ access }: { access?: Access }) {
@@ -24,11 +24,11 @@ export function Questions({ access }: { access?: Access }) {
             <summary>
               <span className="faq-label">
                 <span className="faq-icon">
-                  <AtlasIcon name={icon} size={16} />
+                  <Icon name={icon} size={16} />
                 </span>
                 {title}
               </span>
-              <AtlasIcon name="down" size={16} />
+              <Icon name="down" size={16} />
             </summary>
             <div className="disclosure-content">
               <div className="faq-answer">
