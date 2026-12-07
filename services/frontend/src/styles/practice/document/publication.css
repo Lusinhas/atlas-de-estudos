@@ -1,53 +1,48 @@
-.practice .pr-reference .pr-reference-body footer {
+.pr-reference .pr-reference-body footer {
   padding: 0;
 }
+
 .pr-reference .pr-reference-limits {
-  padding: 16px clamp(14.4px, 1.65vw, 23.2px);
+  padding: var(--space-4) var(--space-5);
 }
+
 .pr-reference .pr-reference-limits p {
-  color: #344a6a;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.6;
+  color: var(--text-read);
+  font-size: var(--text-body);
+  line-height: var(--leading-read);
 }
+
 .pr-reference .pr-reference-source {
-  gap: 10.4px 16px;
+  gap: var(--space-3) var(--space-4);
   margin: 0;
-  padding: 11.52px clamp(14.4px, 1.65vw, 23.2px) 13.6px;
-  background: #fbfdff;
-  border-radius: 0 0 11px 11px;
+  padding: var(--space-3) var(--space-5);
+  background: var(--sunken);
 }
+
 .pr-reference-limits + .pr-reference-source {
-  border-top: 1px solid #c9d6e8;
+  border-top: 1px solid var(--line);
 }
+
 .pr-reference .pr-reference-source small {
   display: inline-flex;
   align-items: center;
-  gap: 7.36px;
+  gap: var(--space-2);
   margin: 0;
-  color: #47617d;
+  color: var(--text-faint);
   overflow-wrap: anywhere;
-  font:
-    590 13.76px / 1.4 Inter,
-    sans-serif;
+  font: var(--weight-medium) var(--text-small) / 1.4 var(--font-mono);
+  letter-spacing: normal;
+  text-transform: none;
 }
+
 .pr-reference .pr-reference-source svg {
   flex: none;
 }
-.practice .pr-reference .pr-reference-source .pr-button {
+
+.pr-reference .pr-reference-source :is(.pr-button, .button) {
   margin-inline-start: auto;
-  gap: 8px;
-  min-height: 40px;
-  padding: 6.72px 12.8px;
-  border: 1px solid #9cb2ce;
-  border-radius: 8px;
-  background: #eef4fd;
-  box-shadow: 0 3px #92aacc;
-  color: #274d84;
-  font:
-    660 14.08px / 1.4 Inter,
-    sans-serif;
 }
-.pr-reference-source .pr-button svg {
-  transform: rotate(-45deg);
+
+.pr-reference-source :is(.pr-button, .button) svg {
+  rotate: -45deg;
 }

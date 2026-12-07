@@ -1,0 +1,64 @@
+.pr-card {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.pr-card + .pr-card {
+  margin-top: var(--space-5);
+}
+
+.pr-pad {
+  padding: var(--space-4) var(--space-5);
+}
+
+.pr-actions,
+.pr-between {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.pr-between {
+  justify-content: space-between;
+  margin-top: var(--space-6);
+}
+
+.pr-between > .button:first-child svg {
+  scale: -1 1;
+}
+
+.pr-sidebar {
+  display: grid;
+  align-content: start;
+  gap: var(--space-5);
+}
+
+.pr-tool-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text);
+  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+}
+
+.pr-tool-title i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--area);
+}
+
+@media (max-width: 720px) {
+  .pr-between > .button {
+    flex: 1 1 auto;
+    min-height: 44px;
+  }
+}

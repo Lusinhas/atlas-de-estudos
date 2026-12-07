@@ -1,0 +1,102 @@
+.pr-solution .disclosure {
+  --panel-open-surface: var(--overlay);
+}
+
+.pr-solution summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  list-style: none;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.pr-solution summary::-webkit-details-marker {
+  display: none;
+}
+
+.pr-solution summary:hover {
+  background: var(--panel-hover-surface, var(--raised));
+}
+
+.pr-solution summary:focus-visible {
+  outline-offset: -3px;
+}
+
+.pr-solution [open] > summary {
+  border-bottom: 1px solid var(--line);
+  background: var(--panel-open-surface);
+}
+
+.pr-solution summary h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
+}
+
+.pr-solution summary h2 svg {
+  color: var(--area);
+}
+
+.pr-solution-toggle {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+}
+
+.pr-solution summary:hover .pr-solution-toggle {
+  border-color: var(--blue-300);
+  background: var(--overlay);
+  box-shadow: var(--depth-key-hover);
+}
+
+.pr-solution summary:is(:active, [data-pressed]) .pr-solution-toggle {
+  translate: 0 2px;
+  box-shadow: var(--depth-key-pressed);
+}
+
+.pr-solution-toggle [data-state] {
+  grid-area: 1 / 1;
+}
+
+.pr-solution-toggle [data-state="open"],
+.pr-solution [open] .pr-solution-toggle [data-state="closed"] {
+  visibility: hidden;
+}
+
+.pr-solution [open] .pr-solution-toggle [data-state="open"] {
+  visibility: visible;
+}
+
+.pr-solution [open] .pr-solution-toggle > svg {
+  transform: rotate(180deg);
+}
+
+@media (min-width: 721px) {
+  .pr-solution-toggle span[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .pr-solution-toggle [data-state] > span:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .pr-solution-toggle {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pr-solution summary:is(:active, [data-pressed]) .pr-solution-toggle {
+    translate: none;
+  }
+}

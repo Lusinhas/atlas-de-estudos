@@ -1,73 +1,74 @@
-.pr-hints {
-  overflow: hidden;
+.pr-hints .window-body {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
 }
-.pr-hints header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 14px clamp(14px, 2vw, 22px);
-  background: #fbf6e9;
-  border-bottom: 1px solid #e1d8bf;
-}
-.pr-hints .pr-tool-title {
-  margin: 0;
-  color: #59451f;
-}
-.pr-hints .pr-tool-title i {
-  background: #fbebba;
-  border-color: #cfbb81;
-  color: #694c15;
-}
-.pr-hints header > span {
-  color: #685635;
-  font-size: 0.85rem;
-  font-variant-numeric: tabular-nums;
-}
+
 .pr-hints ol {
   display: grid;
-  gap: 12px;
+  gap: var(--space-3);
   margin: 0;
-  padding: 16px clamp(14px, 2vw, 22px);
+  padding: 0;
   list-style: none;
 }
+
 .pr-hints li {
+  display: grid;
+  grid-template-rows: 1fr;
+  border-radius: var(--radius-s);
+}
+
+.pr-hints li > div {
   display: flex;
   align-items: baseline;
-  gap: 12px;
-  color: #283c5e;
+  gap: var(--space-3);
+  min-height: 0;
+  overflow: clip;
+  color: var(--text-read);
+  line-height: 1.55;
 }
+
+.pr-hints .window-body > div:empty {
+  display: none;
+}
+
 .pr-hints li b {
-  flex: none;
   display: grid;
+  flex: none;
   place-items: center;
-  width: 25px;
-  height: 25px;
-  background: #fff7e0;
-  border: 1px solid #dac894;
-  border-radius: 7px;
-  color: #64501f;
-  font-size: 0.85rem;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--warning-line);
+  border-radius: var(--radius-s);
+  background: var(--warning-surface);
+  color: var(--warning);
+  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
 }
-.pr-hints > button {
-  margin: 14px clamp(14px, 2vw, 22px) 17px;
-}
-.pr-hints div:has(ol) + button {
-  margin-top: 0;
+
+.pr-hints li:focus-visible {
+  outline-offset: 4px;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .pr-hints li {
-    animation: reveal-hint 200ms ease-out both;
+    animation: atlas-rise var(--duration-base) var(--ease-out) both;
+    transition: grid-template-rows var(--duration-base) var(--ease-out);
+  }
+
+  @starting-style {
+    .pr-hints li {
+      grid-template-rows: 0fr;
+    }
   }
 }
-@keyframes reveal-hint {
-  from {
-    opacity: 0;
-    transform: translateY(-4px);
+
+@media (max-width: 720px) {
+  .pr-hints .window-body {
+    padding: var(--space-4);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+
+  .pr-hints .button {
+    min-height: 44px;
   }
 }

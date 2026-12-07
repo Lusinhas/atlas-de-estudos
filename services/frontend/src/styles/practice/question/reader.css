@@ -1,88 +1,24 @@
-:is(.pr-question-grid, .pr-model-grid) {
+.pr-paper > .window-body {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 336px;
-  align-items: start;
-  gap: clamp(16px, 2.4vw, 32px);
+  gap: var(--space-5);
+  padding: var(--space-6);
 }
-.pr-question-grid {
-  grid-template-columns: minmax(0, 1fr) minmax(240px, 336px);
+
+:is(.pr-paper, .pr-explanation) .pr-reading {
+  font-size: var(--text-read);
 }
-.pr-question-grid :where(.pr-card) {
-  border-color: #bbcbe4;
-  border-radius: 15px;
-}
-.practice:has(.pr-question-grid) {
-  padding-bottom: 22.4px;
-}
-.pr-solving {
-  --paper-gap: clamp(13.12px, 1.1vw, 16px);
-  display: grid;
-  gap: var(--paper-gap);
-  padding: clamp(17.6px, 2.5vw, 32px);
-}
-.pr-solving > :is(.pr-context, .pr-answer) {
-  margin: 0;
-}
-.pr-problem-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 9.6px;
-  padding-bottom: var(--paper-gap);
-  color: #365883;
-  border-bottom: 1px solid #d5e1ef;
-}
-.pr-problem-heading > svg {
-  flex: none;
-  width: 34.75px;
-  height: 34.75px;
-  padding: 6.88px;
-  background: #e5eefb;
-  border: 1px solid #bed0e8;
-  border-radius: 8px;
-  color: #365b8c;
-}
-.practice .pr-problem-heading h2 {
-  font:
-    675 clamp(18.4px, 1.8vw, 24px) / 1.32 Inter,
-    sans-serif;
-  letter-spacing: -0.025em;
-  margin: 0;
-  color: #2a446b;
-}
-.pr-solving > .pr-reading {
-  font-size: 16.64px;
-  line-height: 1.65;
-}
-.pr-solving > .pr-reading .rich p {
+
+.pr-paper .window-body > .pr-reading .rich p {
   white-space: pre-wrap;
 }
-.pr-solving > .pr-reading > * + * {
-  margin-top: 16.64px;
-}
-.pr-solving .pr-reading figure {
-  border-color: #c4d3e9;
-  border-radius: 11px;
-  background: #f2f6fc;
-  box-shadow: 0 2px 0 var(--pr-shadow);
-}
-.pr-solving .pr-reading blockquote {
-  padding: 13.6px 16px;
-  color: #293f60;
-  background: transparent;
-}
-.pr-solving .pr-reading figcaption {
-  padding: 8.64px 16px;
-  color: #475b77;
-  font-size: 13.6px;
-  line-height: 1.68;
-}
-.pr-solving .pr-reading figcaption {
-  border-top-color: #d6e1ef;
-}
-.pr-solving .pr-reading figcaption .rich {
-  line-height: 1.6;
-}
-.pr-solving .pr-reading .pr-attribution .rich {
-  line-height: 1.68;
+
+@media (max-width: 720px) {
+  .pr-paper > .window-body {
+    gap: var(--space-4);
+    padding: var(--space-4);
+  }
+
+  :is(.pr-paper, .pr-explanation) .pr-reading {
+    font-size: var(--text-body);
+  }
 }

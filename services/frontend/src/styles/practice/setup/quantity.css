@@ -1,103 +1,84 @@
-.sim-quantities {
-  display: flex;
-  align-items: end;
-  flex-wrap: wrap;
-  gap: 12px clamp(16px, 2.4vw, 30px);
-}
 .sim-quantity {
   display: grid;
-  gap: 7px;
+  gap: var(--space-2);
 }
-.sim-quantity > label {
-  color: #405772;
-  font:
-    650 0.86rem / 1.4 Inter,
-    sans-serif;
-}
-.sim-stepper {
-  display: inline-grid;
-  grid-template-columns: 44px 51px 44px;
-  align-items: stretch;
-  border: 1px solid #a7b9cf;
-  background: white;
-  border-radius: 9px;
-}
-.sim-stepper button,
-.practice .sim-stepper input {
-  display: grid;
-  place-items: center;
-  color: #264781;
-  height: 44px;
-  width: 100%;
-  min-height: 0;
-  border: 0;
-  border-radius: 8px;
-  box-shadow: none;
-  background: transparent;
-  padding: 0;
-}
-.sim-stepper button {
-  cursor: pointer;
-}
-.sim-stepper button:disabled {
-  color: #7e8da0;
-  cursor: default;
-}
-.sim-stepper button:hover:not(:disabled) {
-  background: #e5edfa;
-}
-.practice .sim-stepper input {
-  text-align: center;
-  appearance: textfield;
-  border-radius: 0;
-  color: #243a5d;
-  font:
-    700 1.1rem / 1.3 Inter,
-    sans-serif;
-  font-variant-numeric: tabular-nums;
-}
-.sim-stepper input::-webkit-inner-spin-button,
-.sim-stepper input::-webkit-outer-spin-button {
-  appearance: none;
+
+.sim-quantity > .label {
   margin: 0;
 }
+
+.sim-stepper {
+  display: inline-grid;
+  grid-template-columns: 44px 64px 44px;
+  width: max-content;
+  overflow: clip;
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  transition: border-color var(--duration-quick) var(--ease-out);
+}
+
+.sim-stepper:has(:focus-visible) {
+  border-color: var(--blue-300);
+}
+
+.sim-stepper button,
+.sim-stepper input {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 44px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.sim-stepper button {
+  color: var(--text-soft);
+  transition:
+    background-color var(--duration-instant) var(--ease-out),
+    color var(--duration-instant) var(--ease-out);
+}
+
+.sim-stepper button:disabled {
+  color: var(--text-disabled);
+  cursor: not-allowed;
+}
+
+.sim-stepper button:hover:enabled {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.sim-stepper button:active:enabled {
+  background: var(--line-strong);
+}
+
+.sim-stepper input {
+  border-inline: 1px solid var(--line);
+  color: var(--text);
+  font: var(--weight-medium) var(--text-read) / 1 var(--font-mono);
+  text-align: center;
+  appearance: textfield;
+}
+
+.sim-stepper input::-webkit-inner-spin-button,
+.sim-stepper input::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
 .sim-stepper :is(input, button):focus-visible {
-  outline: 3px solid #456ae4;
   outline-offset: -2px;
 }
-@media (max-width: 420px) {
-  .sim-quantities {
-    width: 100%;
-    gap: 12px;
-    justify-content: space-between;
-  }
-  .sim-stepper {
-    grid-template-columns: 44px minmax(32px, 42px) 44px;
-  }
-}
-@media (max-width: 345px) {
-  .sim-quantities {
-    flex-direction: column;
-  }
-  .sim-quantity {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-}
+
 .sim-stepper:has(input:disabled) {
-  background: #e8edf4;
-  border-color: #bdcadc;
+  border-color: var(--line-strong);
 }
-.practice .sim-stepper input:disabled {
-  color: #67778c;
-  cursor: default;
-}
-@media (max-width: 680px) {
-  .sim-quantities {
-    width: 100%;
-  }
-  .sim-unlimited {
-    min-height: 44px;
-  }
+
+.sim-stepper input:disabled {
+  color: var(--text-disabled);
 }

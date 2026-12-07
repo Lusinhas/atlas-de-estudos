@@ -1,0 +1,81 @@
+.sim-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.sim-nav button {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--text-small) / 1 var(--font-mono);
+  box-shadow: var(--depth-key);
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    border-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out),
+    box-shadow var(--duration-instant) var(--ease-out),
+    translate var(--duration-instant) var(--ease-out);
+}
+
+.sim-nav button:disabled {
+  cursor: not-allowed;
+}
+
+.sim-nav button:hover:enabled {
+  border-color: var(--blue-300);
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.sim-nav button:active:enabled {
+  translate: 0 2px;
+  box-shadow: var(--depth-key-pressed);
+}
+
+.sim-nav button[data-answered] {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--text);
+}
+
+.sim-nav button[aria-current],
+.sim-nav button[aria-current]:hover {
+  border-color: var(--select);
+  background: var(--select);
+  color: var(--select-ink);
+  box-shadow: var(--depth-key-pressed);
+}
+
+.sim-nav button svg {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  color: var(--success);
+  opacity: 0;
+  scale: 0.4;
+  transition:
+    opacity var(--duration-quick) var(--ease-out),
+    scale var(--duration-base) var(--ease-out);
+}
+
+.sim-nav button[data-answered] svg {
+  opacity: 1;
+  scale: 1;
+}
+
+.sim-nav button[aria-current] svg {
+  color: var(--select-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sim-nav button:active:enabled {
+    translate: none;
+  }
+}
