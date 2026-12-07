@@ -3,21 +3,22 @@
   isolation: isolate;
   display: flex;
   gap: 2px;
-  min-width: 0;
+  width: max-content;
+  min-width: 100%;
 }
 
 .st-modes a,
 .st-mode-paint > span {
+  position: relative;
   display: inline-flex;
+  flex: 1 0 auto;
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
   min-height: var(--control-compact);
   padding: 0 var(--space-3);
-  border: 1px solid transparent;
   border-radius: var(--radius-m);
   font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
-  letter-spacing: 0.01em;
   text-align: center;
   white-space: nowrap;
 }
@@ -26,8 +27,8 @@
   color: var(--text-soft);
   text-decoration: none;
   transition:
-    color var(--duration-quick) var(--ease-out),
-    background-color var(--duration-quick) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 .st-modes a:hover {
@@ -36,7 +37,7 @@
 }
 
 .st-modes a:active {
-  background: var(--line-strong);
+  background: var(--line);
 }
 
 .st-modes a[aria-current] {
@@ -47,6 +48,14 @@
 .st-modes[style] a[aria-current] {
   background: transparent;
   color: var(--text-soft);
+}
+
+.st-modes .icon[data-glyph="correct"] {
+  color: var(--success);
+}
+
+.st-mode-paint .icon[data-glyph="correct"] {
+  color: inherit;
 }
 
 .st-mode-ink {
@@ -67,13 +76,51 @@
 }
 
 .st-mode-paint {
+  z-index: 1;
   background: var(--select);
   clip-path: var(--mode-clip);
-  transition: clip-path var(--duration-slow) var(--ease-out);
+  transition: clip-path var(--duration-slow) var(--ease-snap);
 }
 
 .st-mode-paint > span {
   color: var(--select-ink);
+}
+
+.st-tip {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  width: max-content;
+  max-width: 16rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  box-shadow: var(--depth-float);
+  color: var(--text-soft);
+  font: var(--size-small) / 1.45 var(--font-text);
+  text-align: left;
+  white-space: normal;
+  opacity: 0;
+  translate: 0 calc(-1 * var(--space-1));
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--duration-quick) var(--ease-in),
+    translate var(--duration-quick) var(--ease-in),
+    visibility 0s var(--duration-quick);
+}
+
+.st-modes a[data-locked]:hover > .st-tip,
+.st-modes a[data-locked]:focus-visible > .st-tip {
+  opacity: 1;
+  translate: 0;
+  visibility: visible;
+  transition:
+    opacity var(--duration-base) var(--ease-snap),
+    translate var(--duration-base) var(--ease-snap),
+    visibility 0s;
 }
 
 @media (forced-colors: active) {

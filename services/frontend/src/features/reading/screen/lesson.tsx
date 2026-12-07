@@ -4,16 +4,17 @@ import type { Mode } from "~/features/reading/layout";
 import { Circuit, Interest } from "~/features/reading/pilots";
 import type { Reading } from "~/features/reading/publication";
 import { Theory } from "~/features/reading/sections";
+import type { Reader } from "~/features/reading/verification";
 import { Quick } from "./quick";
 
 interface LessonProps {
   mode: Mode;
   data: Reading;
-  path: string;
   progress: Progress;
+  reader: Reader;
 }
 
-export function Lesson({ mode, data, path, progress }: LessonProps) {
+export function Lesson({ mode, data, progress, reader }: LessonProps) {
   const { lesson } = data;
 
   if (mode === "exemplos") {
@@ -21,11 +22,11 @@ export function Lesson({ mode, data, path, progress }: LessonProps) {
   }
 
   if (mode === "exercicios") {
-    return <Exercises data={data} path={path} progress={progress} />;
+    return <Exercises data={data} progress={progress} reader={reader} />;
   }
 
   if (mode === "rapida") {
-    return <Quick data={data} path={path} progress={progress} />;
+    return <Quick data={data} progress={progress} reader={reader} />;
   }
 
   return (

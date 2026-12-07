@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { readRecord, saveRecord } from "~/features/notebook/local";
+import { signedIn } from "~/ui/session";
 
 export type Probe = ReturnType<typeof useProbe>;
 
@@ -13,6 +14,10 @@ export function useProbe(id: string) {
   const body = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    if (!signedIn()) {
+      return;
+    }
+
     readRecord("setting", `diagnostic:${id}`)
       .then((v) => {
         const time = Number(v?.due);
@@ -45,7 +50,11 @@ export function useProbe(id: string) {
     }
 
     const due = step === 4 ? Number.MAX_SAFE_INTEGER : Date.now() + week;
-    await saveRecord("setting", `diagnostic:${id}`, { due });
+
+    if (signedIn()) {
+      await saveRecord("setting", `diagnostic:${id}`, { due });
+    }
+
     setDate(due);
     move(5);
   }

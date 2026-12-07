@@ -13,37 +13,39 @@ const example: Example = {
   steps: ["Multiplique pela escala."],
 };
 
-test("a questão do banco abre o destino na mesma aba", () => {
+const data =
+  '<dl class="st-data"><div><dt>Banca</dt><dd>BL</dd></div>' +
+  "<div><dt>Ano</dt><dd>2026</dd></div><div><dt>Questão</dt><dd>1</dd></div></dl>";
+
+test("a questão do banco abre o destino na mesma aba por uma ação própria", () => {
   const html = citation({ questionId: "razao" });
 
-  expect(html).toContain('href="/questoes/razao"');
-  expect(html).toContain('aria-label="Questão de origem: BL 2026 · Questão 1"');
+  expect(html).toContain(data);
+  expect(html).toContain('<a class="button small" href="/questoes/razao">');
+  expect(html).toContain("Abrir questão");
   expect(html).not.toContain("target=");
 });
 
 test("o PDF da prova abre em nova aba e avisa no nome", () => {
   const html = citation({ sourceUrl: "https://atlas.test/prova.pdf" });
-  const name =
-    "Questão de origem · PDF da prova: BL 2026 · Questão 1 (abre em nova aba)";
 
   expect(html).toContain('href="https://atlas.test/prova.pdf"');
   expect(html).toContain('target="_blank"');
-  expect(html).toContain(`aria-label="${name}"`);
+  expect(html).toContain(
+    'PDF da prova<span class="visually-hidden"> (abre em nova aba)</span>',
+  );
 });
 
-test("a citação sem fonte fica como texto, sem destino nem indicação", () => {
+test("a citação sem fonte mostra os dados sem destino nem indicação", () => {
   const html = citation({});
 
-  expect(html).toStartWith(
-    '<div class="st-examplecard"><p class="st-step st-citation"',
-  );
+  expect(html).toStartWith('<div class="st-examplecard"><div class="st-citation">');
+  expect(html).toContain("<small>Questão de origem</small>");
+  expect(html).toContain(data);
   expect(html).not.toContain("<a");
-  expect(html).not.toContain("st-row");
   expect(html).not.toContain("st-cue");
   expect(html).not.toContain("aria-label");
   expect(html).not.toContain("PDF da prova");
-  expect(html).toContain("<small>Questão de origem</small>");
-  expect(html).toContain("<strong>BL 2026 · Questão 1</strong>");
 });
 
 function citation(source: Partial<Example>) {

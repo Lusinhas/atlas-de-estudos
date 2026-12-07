@@ -1,5 +1,6 @@
 import type { Example } from "~/features/reading/publication";
 import { Resolution } from "~/features/reading/solution";
+import { Data } from "~/features/study/layout";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
@@ -62,39 +63,37 @@ function Support({ text }: { text: string }) {
 function Citation({ example }: { example: Example }) {
   const internal = Boolean(example.questionId);
   const source = internal ? `/questoes/${example.questionId}` : example.sourceUrl;
-  const caption = `Questão de origem${source && !internal ? " · PDF da prova" : ""}`;
-  const citation = [example.board, example.year, "· Questão", example.number].join(" ");
+  const items: [string, string][] = [
+    ["Banca", String(example.board ?? "")],
+    ["Ano", String(example.year ?? "")],
+    ["Questão", String(example.number ?? "")],
+  ];
 
-  return source ? (
-    <a
-      className="st-row st-step st-citation"
-      href={source}
-      aria-label={`${caption}: ${citation}${internal ? "" : " (abre em nova aba)"}`}
-      target={internal ? undefined : "_blank"}
-      rel="noreferrer"
-    >
-      <Origin caption={caption} citation={citation} />
-      <span className="st-cue">
-        <Icon name={internal ? "arrow" : "externalFile"} size={16} />
-      </span>
-    </a>
-  ) : (
-    <p className="st-step st-citation" data-static>
-      <Origin caption={caption} citation={citation} />
-    </p>
-  );
-}
-
-function Origin({ caption, citation }: { caption: string; citation: string }) {
   return (
-    <>
+    <div className="st-citation">
       <span className="st-index" aria-hidden="true">
         <Icon name="question" size={16} />
       </span>
-      <span className="st-text">
-        <small>{caption}</small>
-        <strong>{citation}</strong>
-      </span>
-    </>
+      <div className="st-citation-copy">
+        <small>Questão de origem</small>
+        <Data items={items.filter(([, value]) => value)} />
+      </div>
+      {source && <Source href={source} internal={internal} />}
+    </div>
+  );
+}
+
+function Source({ href, internal }: { href: string; internal: boolean }) {
+  return internal ? (
+    <a className="button small" href={href}>
+      Abrir questão
+      <Icon name="arrow" size={16} />
+    </a>
+  ) : (
+    <a className="button small" href={href} target="_blank" rel="noreferrer">
+      PDF da prova
+      <span className="visually-hidden"> (abre em nova aba)</span>
+      <Icon name="externalFile" size={16} />
+    </a>
   );
 }

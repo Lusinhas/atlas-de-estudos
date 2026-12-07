@@ -36,8 +36,8 @@
   font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
   overflow-wrap: anywhere;
   transition:
-    color var(--duration-quick) var(--ease-out),
-    background-color var(--duration-quick) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 .st-polynomial-terms button[aria-pressed] {

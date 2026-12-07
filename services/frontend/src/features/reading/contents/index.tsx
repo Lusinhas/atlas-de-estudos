@@ -44,11 +44,11 @@ function ContentsMenu({ links, label }: { links: Entry[]; label: string }) {
     <>
       <button
         type="button"
-        className="button small st-contents-trigger"
+        className="button quiet small st-contents-trigger"
         ref={trigger}
         popoverTarget={id}
       >
-        <Icon name="exam" size={16} />
+        <Icon name="list" size={16} />
         Sumário
       </button>
       <nav id={id} popover="auto" ref={menu} className="st-contents" aria-label={label}>
@@ -63,7 +63,7 @@ function Items({ links, pick }: { links: Entry[]; pick?: () => void }) {
     <ol>
       {links.map(({ id: anchor, title, level }, i) => (
         <li key={anchor} data-depth={level}>
-          <a href={`#${anchor}`} onClick={pick}>
+          <a href={`#${anchor}`} onClick={pick} data-invert="">
             <small aria-hidden="true">{String(i + 1).padStart(2, "0")}</small>
             <span>{title}</span>
           </a>

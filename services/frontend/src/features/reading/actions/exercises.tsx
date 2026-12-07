@@ -1,7 +1,7 @@
 import { Notes } from "~/features/reading/notes";
 import type { Reading } from "~/features/reading/publication";
 import { Reveal } from "~/features/reading/solution";
-import { Assessment } from "~/features/reading/verification";
+import { Assessment, type Reader } from "~/features/reading/verification";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
@@ -12,22 +12,20 @@ import { prompts } from "./prompts";
 
 type Task = ReturnType<typeof prompts>[number];
 
-export function Exercises({
-  data,
-  path,
-  progress,
-}: {
+interface Props {
   data: Reading;
-  path: string;
   progress: Progress;
-}) {
+  reader: Reader;
+}
+
+export function Exercises({ data, progress, reader }: Props) {
   const { lesson, study } = data;
 
   return (
     <>
-      <Assessment id={lesson.id} progress={progress} />
+      <Assessment id={lesson.id} progress={progress} reader={reader} />
       {prompts(lesson).map((task) => (
-        <Exercise key={task.id} task={task} data={data} path={path} />
+        <Exercise key={task.id} task={task} data={data} path={reader.path} />
       ))}
       {study.application && <Application question={study.application} />}
     </>

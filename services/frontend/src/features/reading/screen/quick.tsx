@@ -1,19 +1,34 @@
 import type { ReactNode } from "react";
 import type { Progress } from "~/features/reading/actions";
-import { modeLink } from "~/features/reading/layout";
 import { Formulas } from "~/features/reading/materials";
+import { follow, type Mode, modeLink } from "~/features/reading/modes";
 import type { Reading } from "~/features/reading/publication";
-import { Facts } from "~/features/study/layout";
+import type { Reader } from "~/features/reading/verification";
+import { Done } from "~/features/study/layout";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 
 interface Props {
-  path: string;
   progress: Progress;
   data: Reading;
+  reader: Reader;
 }
 
-export function Quick({ path, progress, data }: Props) {
+interface MilestoneProps {
+  number: number;
+  title: string;
+  done: boolean;
+  children: ReactNode;
+}
+
+interface GoProps {
+  reader: Reader;
+  mode: Mode;
+  anchor?: string;
+  children: ReactNode;
+}
+
+export function Quick({ progress, data, reader }: Props) {
   if (progress.complete && progress.approved) {
     return (
       <>
@@ -32,14 +47,12 @@ export function Quick({ path, progress, data }: Props) {
     );
   }
 
-  return <Gate path={path} progress={progress} />;
+  return <Gate progress={progress} reader={reader} />;
 }
 
-function Gate({ path, progress }: Omit<Props, "data">) {
-  const { complete, approved } = progress;
-
+function Gate({ progress, reader }: Omit<Props, "data">) {
   return (
-    <section className="st-panel" aria-labelledby="titulo-aula-rapida">
+    <section className="st-panel st-gate" aria-labelledby="titulo-aula-rapida">
       <header className="st-head">
         <h2 id="titulo-aula-rapida">
           <Icon name="padlock" size={16} />
@@ -48,31 +61,22 @@ function Gate({ path, progress }: Omit<Props, "data">) {
       </header>
       <p className="st-note">
         Conclua a leitura e acerte pelo menos duas das três questões da verificação
-        desta aula.
+        desta aula. Ao passar na verificação, a leitura também fica registrada.
       </p>
       <ol className="st-rows" aria-live="polite">
-        <Milestone number={1} title="Leitura da aula" done={complete}>
-          <a className="st-go" href={path}>
+        <Milestone number={1} title="Leitura da aula" done={progress.complete}>
+          <Go reader={reader} mode="teoria">
             Ler a aula
-            <Icon name="arrow" size={16} />
-          </a>
+          </Go>
         </Milestone>
-        <Milestone number={2} title="Verificação da aula" done={approved}>
-          <a className="st-go" href={`${modeLink(path, "exercicios")}#verificacao`}>
+        <Milestone number={2} title="Verificação da aula" done={progress.approved}>
+          <Go reader={reader} mode="exercicios" anchor="verificacao">
             Fazer a verificação
-            <Icon name="arrow" size={16} />
-          </a>
+          </Go>
         </Milestone>
       </ol>
     </section>
   );
-}
-
-interface MilestoneProps {
-  number: number;
-  title: string;
-  done: boolean;
-  children: ReactNode;
 }
 
 function Milestone({ number, title, done, children }: MilestoneProps) {
@@ -83,9 +87,24 @@ function Milestone({ number, title, done, children }: MilestoneProps) {
       </span>
       <span className="st-line">
         <strong>{title}</strong>
-        <Facts items={[done ? "Concluída" : "A concluir"]} />
+        {done ? <Done /> : <small className="st-facts">A concluir</small>}
       </span>
       {children}
     </li>
+  );
+}
+
+function Go({ reader, mode, anchor, children }: GoProps) {
+  const href = modeLink(reader.path, mode) + (anchor ? `#${anchor}` : "");
+
+  return (
+    <a
+      className="st-go"
+      href={href}
+      onClick={(event) => follow(event, () => reader.change(mode, anchor))}
+    >
+      {children}
+      <Icon name="arrow" size={16} />
+    </a>
   );
 }

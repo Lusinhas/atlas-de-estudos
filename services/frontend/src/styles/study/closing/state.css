@@ -1,12 +1,16 @@
-.st-lessonactions .st-complete {
+.st-complete {
   position: relative;
   overflow: hidden;
   white-space: nowrap;
 }
 
 .st-complete[aria-pressed="true"] {
+  --button-surface: var(--success-surface);
+  --button-line: var(--success-line);
+  --button-ink: var(--success);
   border-color: var(--success-line);
   background: var(--success-surface);
+  box-shadow: var(--depth-key);
   color: var(--success);
 }
 
@@ -16,7 +20,8 @@
   color: var(--success);
 }
 
-.st-complete[aria-pressed="true"]:is(:active, [data-pressed]) {
+.st-complete[aria-pressed="true"]:active,
+.st-complete[aria-pressed="true"][data-pressed] {
   background: var(--success-surface);
 }
 

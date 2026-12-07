@@ -1,3 +1,4 @@
+import { cite } from "~/features/reading/margin";
 import { Panel } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { Icon } from "~/ui/elements";
@@ -55,11 +56,7 @@ function bibliography({ lesson, study }: Reading) {
   let section = lesson.title;
 
   function register(label: string, url: string | undefined, context: string) {
-    const parts = label.split(/\s+·\s+/);
-    const author = parts.length > 1 ? parts.shift() : undefined;
-    const note = parts.length > 1 ? parts.pop() : undefined;
-    const title = parts.join(" · ");
-    const href = url && /^https?:\/\//i.test(url) ? url : undefined;
+    const { title, author, note, href } = cite(label, url);
     const key = href ?? label;
     const work = works.get(key) ?? { title, author, href, notes: new Set<string>() };
 
@@ -77,10 +74,8 @@ function bibliography({ lesson, study }: Reading) {
     }
   }
 
-  if (study.guided) {
-    for (const ref of study.guided.refs ?? []) {
-      register(ref.label, ref.url, `Estudo guiado: ${study.guided.title}`);
-    }
+  for (const ref of study.guided?.refs ?? []) {
+    register(ref.label, ref.url, `Estudo guiado: ${study.guided?.title}`);
   }
 
   return works;

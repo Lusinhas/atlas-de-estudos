@@ -1,3 +1,4 @@
+import { type Margin, MarginNotes } from "~/features/reading/margin";
 import { ReadingText, readingBlocks } from "~/features/reading/materials";
 import { Fractions, Polynomial } from "~/features/reading/pilots";
 import type { Study } from "~/features/reading/publication";
@@ -6,15 +7,14 @@ import { Icon } from "~/ui/elements";
 import { Method } from "./method";
 import type { ReadingPage } from "./pages";
 
-export function ProsePage({
-  page,
-  study,
-  polynomial,
-}: {
+interface Props {
   page: ReadingPage;
   study: Study;
   polynomial?: string;
-}) {
+  margin?: Margin;
+}
+
+export function ProsePage({ page, study, polynomial, margin }: Props) {
   if (page.kind === "method") {
     return <Method chapters={page.chapters} />;
   }
@@ -56,6 +56,7 @@ export function ProsePage({
             {introduction && index === 0 && study.fractionModel && (
               <Fractions model={study.fractionModel} />
             )}
+            <MarginNotes notes={margin?.get(chapter.id)} />
           </section>
         );
       })}

@@ -3,13 +3,13 @@ import type { Progress } from "~/features/reading/actions/progress";
 import { Icon, Toast } from "~/ui/elements";
 import { useToggleWidth } from "~/ui/interaction";
 
-export function Completion({
-  progress,
-  strategy,
-}: {
+interface Props {
   progress: Progress;
   strategy: boolean;
-}) {
+  quiet?: boolean;
+}
+
+export function Completion({ progress, strategy, quiet }: Props) {
   const { complete } = progress;
   const { control, prepare, reset } = useToggleWidth(complete);
   const writing = useRef(false);
@@ -46,7 +46,7 @@ export function Completion({
       <button
         ref={control}
         type="button"
-        className="button primary st-complete"
+        className={quiet ? "button st-complete" : "button primary st-complete"}
         aria-pressed={complete}
         aria-label={complete ? done : mark}
         aria-busy={saving}

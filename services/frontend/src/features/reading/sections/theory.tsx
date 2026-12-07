@@ -1,4 +1,5 @@
 import { partition } from "~/features/reading/content/chapters";
+import { marginNotes } from "~/features/reading/margin";
 import { Formulas, Terms } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
@@ -16,12 +17,14 @@ export function Theory({ data }: { data: Reading }) {
   );
 
   const polynomialId = polynomial ? (division ?? chapters[0])?.id : undefined;
+  const margin = marginNotes(lesson);
   const render = (page: (typeof main)[number]) => (
     <ProsePage
       key={page.chapters[0].id}
       page={page}
       study={study}
       polynomial={polynomialId}
+      margin={margin}
     />
   );
 

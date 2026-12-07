@@ -1,4 +1,5 @@
 import { Panel } from "~/features/reading/materials";
+import { SignIn, useMember } from "~/features/study/progress";
 import { Icon, Toast } from "~/ui/elements";
 import { useDraft } from "./draft";
 
@@ -10,6 +11,32 @@ interface Props {
 }
 
 export function Notes(props: Props) {
+  const member = useMember();
+  const form = member === false ? <Visitor {...props} /> : <Entry {...props} />;
+
+  return props.exercise ? (
+    form
+  ) : (
+    <Panel title="Minhas anotações" icon="annotation">
+      {form}
+    </Panel>
+  );
+}
+
+function Visitor({ exercise }: Props) {
+  return (
+    <div className="st-notes st-visitor">
+      <p>
+        {exercise
+          ? "Entre para guardar seu raciocínio no caderno."
+          : "Entre para anotar ideias e dúvidas desta aula no seu caderno."}
+      </p>
+      <SignIn label="Entre para anotar" quiet />
+    </div>
+  );
+}
+
+function Entry(props: Props) {
   const { exercise, url } = props;
   const { draft, notice, unavailable, busy, save, write, dismiss } = useDraft(props);
   const label = exercise
@@ -17,9 +44,8 @@ export function Notes(props: Props) {
     : url.startsWith("/treinos/estrategias")
       ? "Anotação sobre a estratégia"
       : "Anotação sobre a aula";
-  const action = exercise ? "Salvar resposta" : "Salvar anotação";
 
-  const form = (
+  return (
     <div className="st-notes" aria-busy={busy}>
       <fieldset className="st-entry">
         <label>
@@ -44,7 +70,9 @@ export function Notes(props: Props) {
             onClick={save}
           >
             <Icon name="save" size={16} />
-            <span>{busy ? "Salvando…" : action}</span>
+            <span>
+              {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
+            </span>
           </button>
           {!exercise && (
             <p className="hint">A anotação fica guardada em Meu caderno.</p>
@@ -58,13 +86,5 @@ export function Notes(props: Props) {
         <Toast message={notice?.message ?? ""} tone={notice?.tone} dismiss={dismiss} />
       </fieldset>
     </div>
-  );
-
-  return exercise ? (
-    form
-  ) : (
-    <Panel title="Minhas anotações" icon="annotation">
-      {form}
-    </Panel>
   );
 }

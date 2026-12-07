@@ -20,24 +20,36 @@
   margin: 0;
 }
 
-.st-question :is([role="status"], label[data-letter])[data-correct="true"] {
+.st-question [role="status"][data-correct="true"],
+.st-question label[data-letter][data-correct="true"] {
   border-color: var(--success-line);
   background: var(--success-surface);
   color: var(--text);
 }
 
-.st-question :is([role="status"], label[data-letter])[data-correct="false"] {
+.st-question [role="status"][data-correct="false"],
+.st-question label[data-letter][data-correct="false"] {
   border-color: var(--danger-line);
   background: var(--danger-surface);
   color: var(--text);
 }
 
-.st-question [role="status"][data-correct="true"] > strong,
-.st-question label[data-letter][data-correct="true"]::before {
+.st-question [role="status"][data-correct="true"] > strong {
   color: var(--success);
 }
 
-.st-question [role="status"][data-correct="false"] > strong,
-.st-question label[data-letter][data-correct="false"]::before {
+.st-question [role="status"][data-correct="false"] > strong {
   color: var(--danger);
+}
+
+.st-question label[data-letter][data-correct="true"]::before {
+  border-color: var(--success);
+  background: var(--success);
+  color: var(--success-surface);
+}
+
+.st-question label[data-letter][data-correct="false"]::before {
+  border-color: var(--danger);
+  background: var(--danger);
+  color: var(--danger-surface);
 }

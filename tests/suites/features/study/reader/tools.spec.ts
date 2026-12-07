@@ -1,12 +1,16 @@
-import { expect, type Locator, type Page, test } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
+import { enrol } from "~/features/study/support/student";
 import { resolved } from "~/features/study/support/tokens";
+import { test } from "~/platform/hosting/site";
 
 test("o leitor mantém a resolução, os atalhos do sumário e as anotações locais", async ({
   page,
   hasTouch,
+  site,
 }) => {
-  await page.goto(routes.exemplos);
+  await enrol(page, site);
+  await page.goto(`${site.origin}${routes.exemplos}`);
   const summary = page.getByText("Ver resolução e resposta", { exact: true });
   await page.emulateMedia({ reducedMotion: "no-preference" });
   const transition = await summary.evaluate((node) => {
@@ -30,7 +34,7 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await page.getByText("Recolher resolução", { exact: true }).click();
   await expect(answer).not.toBeVisible();
 
-  await page.goto(`${routes.estrategia}?modo=exemplos`);
+  await page.goto(`${site.origin}${routes.estrategia}?modo=exemplos`);
   const tabs = page.getByRole("navigation", { name: "Abas da aula" });
   await expect(tabs.getByRole("link", { name: "Exemplos resolvidos" })).toHaveCount(0);
   await expect(tabs.getByRole("link", { name: "Teoria" })).toHaveAttribute(
@@ -44,7 +48,7 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
     await useOutline(page, trigger);
   }
 
-  await page.goto(routes.leitura);
+  await page.goto(`${site.origin}${routes.leitura}`);
   await expect(page.getByText("Um centímetro representa dez metros.")).toBeVisible();
   await expect(trigger).toHaveCount(0);
   const notes = page.locator("summary").filter({ hasText: "Minhas anotações" });

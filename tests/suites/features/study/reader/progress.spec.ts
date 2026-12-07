@@ -1,11 +1,18 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
+import { enrol } from "~/features/study/support/student";
 import { resolved } from "~/features/study/support/tokens";
+import { test } from "~/platform/hosting/site";
+
+test.beforeEach(async ({ page, site }) => {
+  await enrol(page, site);
+});
 
 test("a conclusão da leitura e da verificação libera a aula rápida neste aparelho", async ({
   page,
+  site,
 }) => {
-  await page.goto(routes.rapida);
+  await page.goto(`${site.origin}${routes.rapida}`);
   const unlock = page.getByRole("region", { name: "Liberar a Aula rápida" });
   await expect(unlock).toBeVisible();
   await expect(
@@ -17,7 +24,10 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
     "Disponível após concluir a leitura e passar na verificação.",
   );
   await tabs.getByRole("link", { name: "Teoria" }).click();
+  await tabs.getByRole("button", { name: "Tamanho do texto" }).click();
   await expect(tabs.getByRole("group", { name: "Tamanho do texto" })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(tabs.getByRole("group", { name: "Tamanho do texto" })).toBeHidden();
   await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
   const completed = page.getByRole("button", { name: "Aula concluída", exact: true });
   await expect(completed).toHaveAttribute("aria-pressed", "true");
@@ -43,7 +53,7 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await expect(submit).toBeDisabled();
   await expect(submit).toHaveCSS(
     "background-color",
-    await resolved(page, "background-color", "var(--surface)"),
+    await resolved(page, "background-color", "var(--sunken)"),
   );
 
   for (const [index, value] of [10, 20, 30].entries()) {
@@ -70,10 +80,11 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
 
 test("a verificação leva o foco à primeira questão e o mantém após uma falha", async ({
   page,
+  site,
 }) => {
   const assessment = "**/api/assessments/**";
   await page.route(assessment, (route) => route.fulfill({ status: 503 }));
-  await page.goto(routes.exercicios);
+  await page.goto(`${site.origin}${routes.exercicios}`);
   await expect(
     page.getByRole("button", { name: "Marcar aula como concluída" }),
   ).toBeEnabled();

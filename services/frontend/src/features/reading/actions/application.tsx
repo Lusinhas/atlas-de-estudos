@@ -1,4 +1,5 @@
 import type { Study } from "~/features/reading/publication";
+import { Data } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
 
 interface Props {
@@ -6,14 +7,12 @@ interface Props {
 }
 
 export function Application({ question }: Props) {
-  const source = [
-    question.board,
-    question.year,
-    question.phase,
-    question.number != null && `Questão ${question.number}`,
-  ]
-    .filter(Boolean)
-    .join(" · ");
+  const items: [string, string][] = [
+    ["Banca", question.board ?? ""],
+    ["Ano", question.year ? String(question.year) : ""],
+    ["Fase", question.phase ?? ""],
+    ["Questão", question.number != null ? String(question.number) : ""],
+  ];
 
   return (
     <section
@@ -26,20 +25,15 @@ export function Application({ question }: Props) {
           <Icon name="question" size={16} />
           Aplique na prova
         </h2>
+        <Data items={items.filter(([, value]) => value)} />
       </header>
-      <a className="st-row st-step" href={`/questoes/${question.questionId}`}>
-        <span className="st-index" aria-hidden="true">
-          <Icon name="exam" size={16} />
-        </span>
-        <span className="st-text">
-          {source && <small>{source}</small>}
-          <strong>{question.title}</strong>
-        </span>
-        <span className="st-cue">
-          <span>Resolver questão</span>
+      <div className="st-reference">
+        <p>{question.title}</p>
+        <a className="button" href={`/questoes/${question.questionId}`}>
+          Resolver questão
           <Icon name="arrow" size={16} />
-        </span>
-      </a>
+        </a>
+      </div>
     </section>
   );
 }

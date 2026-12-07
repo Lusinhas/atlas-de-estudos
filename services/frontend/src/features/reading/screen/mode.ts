@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { type Mode, modeLink } from "~/features/reading/layout";
 import { motionDuration, motionEasing } from "~/ui/interaction";
 
+export type Change = (next: Mode, anchor?: string) => void;
+
 function selected(url: URL, modes: readonly Mode[]): Mode {
   const value = url.searchParams.get("modo") ?? "teoria";
   return modes.find((mode) => mode === value) ?? "teoria";
@@ -12,22 +14,24 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
   const mode = modes.includes(requested) ? requested : "teoria";
   const panel = useRef<HTMLDivElement>(null);
   const previous = useRef(mode);
+  const anchor = useRef<string>(undefined);
 
   useLayoutEffect(() => {
     const from = previous.current;
     previous.current = mode;
     const surface = panel.current;
+    const target = anchor.current;
+    anchor.current = undefined;
 
-    if (
-      !surface ||
-      from === mode ||
-      !matchMedia("(prefers-reduced-motion: no-preference)").matches
-    ) {
+    if (target) {
+      reveal(target);
+    }
+
+    if (!surface || from === mode || !moving()) {
       return;
     }
 
-    const forward = modes.indexOf(mode) > modes.indexOf(from);
-    const arrival = slide(surface, forward);
+    const arrival = slide(surface, modes.indexOf(mode) > modes.indexOf(from));
 
     return () => arrival?.cancel();
   }, [mode, modes]);
@@ -39,16 +43,35 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
     return () => window.removeEventListener("popstate", restore);
   }, [modes]);
 
-  function change(next: Mode) {
-    if (next === mode) {
+  const change: Change = (next, target) => {
+    if (next === mode && !target) {
       return;
     }
 
-    history.pushState(null, "", modeLink(path, next));
+    history.pushState(null, "", modeLink(path, next) + (target ? `#${target}` : ""));
+
+    if (next === mode && target) {
+      reveal(target);
+      return;
+    }
+
+    anchor.current = target;
     update(next);
-  }
+  };
 
   return { mode, change, panel };
+}
+
+function reveal(id: string) {
+  const target = document.getElementById(id);
+  const action = target?.querySelector<HTMLElement>("button:not([disabled]), a[href]");
+
+  target?.scrollIntoView({ block: "start", behavior: moving() ? "smooth" : "instant" });
+  action?.focus({ preventScroll: true });
+}
+
+function moving() {
+  return matchMedia("(prefers-reduced-motion: no-preference)").matches;
 }
 
 function slide(surface: HTMLElement, forward: boolean) {

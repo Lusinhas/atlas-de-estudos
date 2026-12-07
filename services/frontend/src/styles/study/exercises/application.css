@@ -1,7 +1,29 @@
-.st-application .st-row {
-  min-height: 64px;
+.st-application > .st-head > .st-data {
+  flex: 0 1 auto;
 }
 
-.st-application .st-text > strong {
-  font-weight: var(--weight-strong);
+.st-reference {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+  padding: var(--space-4) var(--space-5);
+}
+
+.st-reference > p {
+  flex: 1 1 18rem;
+  max-width: var(--measure);
+  color: var(--text);
+  font: var(--weight-medium) var(--size-ui) / 1.5 var(--font-text);
+}
+
+@media (max-width: 720px) {
+  .st-reference {
+    padding-inline: var(--space-4);
+  }
+
+  .st-reference > .button {
+    flex: 1 1 100%;
+  }
 }

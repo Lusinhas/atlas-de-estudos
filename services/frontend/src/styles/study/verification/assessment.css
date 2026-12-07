@@ -6,8 +6,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3) var(--space-5);
+  gap: var(--space-3) var(--space-4);
   padding: var(--space-4) var(--space-5);
 }
 
@@ -67,6 +66,10 @@
   animation: atlas-rise var(--duration-base) var(--ease-out);
 }
 
+.st-assessment-result:focus-visible {
+  outline-offset: 2px;
+}
+
 .st-assessment-result > svg {
   color: var(--warning);
 }
@@ -81,7 +84,8 @@
 }
 
 .st-assessment-result > span {
-  flex: 1 1 14rem;
+  flex: 1 1 16rem;
+  line-height: 1.5;
 }
 
 @media (max-width: 720px) {
