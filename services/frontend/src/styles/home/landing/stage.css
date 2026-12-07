@@ -1,32 +1,21 @@
 .welcome-stage {
-  --studio: light-dark(#fbfaf8, #202125);
-  --studio-edge: light-dark(#ecebe7, #171819);
-  --studio-light: light-dark(rgb(255 255 255 / 0.95), rgb(150 172 255 / 0.1));
-  --studio-floor: light-dark(rgb(24 25 27 / 0.06), rgb(0 0 0 / 0.3));
+  --paper-sheet: light-dark(#fbfaf7, #1c1d1f);
+  --paper-grid: light-dark(rgb(24 25 27 / 0.05), rgb(236 236 238 / 0.05));
   position: relative;
   display: grid;
-  align-items: end;
-  justify-items: center;
+  place-items: center;
   aspect-ratio: 560 / 440;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius-l);
   background:
-    radial-gradient(120% 90% at 18% 4%, var(--studio-light), transparent 62%),
-    linear-gradient(var(--studio) 60%, var(--studio-edge));
+    repeating-linear-gradient(90deg, var(--paper-grid) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(var(--paper-grid) 0 1px, transparent 1px 32px),
+    var(--paper-sheet);
   box-shadow: var(--depth-rest);
-}
-
-.welcome-stage::before {
-  content: "";
-  position: absolute;
-  inset: 58% 0 0;
-  background: linear-gradient(transparent, var(--studio-floor));
-  pointer-events: none;
 }
 
 .welcome-stage > .scene {
   position: relative;
-  inline-size: 88%;
-  margin-bottom: 5%;
+  inline-size: 86%;
 }

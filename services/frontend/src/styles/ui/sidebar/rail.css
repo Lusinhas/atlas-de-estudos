@@ -60,6 +60,27 @@
     padding-inline: 0;
   }
 
+  .side-tools > .menu-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .side-tools .menu-item {
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .side-tools .menu-item > :not(.icon) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
   .side-fold > .side-label {
     position: absolute;
     width: 1px;

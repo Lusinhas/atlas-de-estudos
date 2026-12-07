@@ -29,13 +29,13 @@ export function Side({ path, account, editorial, collapsed }: SideProps) {
     <div id="secoes" className="side" popover="auto">
       <div className="side-inner">
         <Sections current={current} />
-        <nav className="side-extra" aria-label="Seu caderno e conta">
-          {account === "account" && (
-            <>
-              <p className="menu-label">Seu caderno</p>
-              <Links path={path} links={notebookTools} />
-            </>
-          )}
+        {account === "account" && (
+          <nav className="side-tools" aria-label="Seu caderno">
+            <p className="menu-label">Seu caderno</p>
+            <Links path={path} links={notebookTools} />
+          </nav>
+        )}
+        <nav className="side-extra" aria-label="Conta">
           <p className="menu-label">Conta</p>
           <Links path={path} links={accountLinks(account, editorial)} />
         </nav>

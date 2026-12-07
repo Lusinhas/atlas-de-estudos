@@ -154,6 +154,12 @@
   display: none;
 }
 
+.side-tools {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
 @media (min-width: 1024px) {
   .side:not(:popover-open) {
     display: block;
