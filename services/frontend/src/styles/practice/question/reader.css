@@ -8,6 +8,10 @@
   font-size: var(--text-read);
 }
 
+.pr-paper :is(.window-body, .sim-question-content) > .pr-reading {
+  max-width: 76ch;
+}
+
 .pr-paper .window-body > .pr-reading .rich p {
   white-space: pre-wrap;
 }

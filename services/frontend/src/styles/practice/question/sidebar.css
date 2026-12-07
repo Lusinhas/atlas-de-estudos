@@ -32,7 +32,7 @@
 
 .pr-booklet-name strong {
   color: var(--text);
-  font: 400 var(--display-s) / 1 var(--font-display);
+  font: var(--weight-strong) var(--text-title) / var(--leading-tight) var(--font-text);
 }
 
 .pr-sidebar .button {
