@@ -454,7 +454,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker e atende recursos de leitura sem rede conforme a política de cache.
-- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache, inclusive as folhas de estilo do leitor e a marca exibida sem rede, e as regras para arquivos versionados.
+- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada.
+- [refresh.ts](../../services/frontend/src/features/notebook/worker/refresh.ts) — Serve os recursos com hash a partir do cache e, ao ativar uma nova versão, atualiza os leitores guardados e remove os arquivos antigos quando todos foram renovados.
 
 </details>
 
@@ -1163,6 +1164,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão.
 - [resize.ts](../../services/frontend/src/ui/interaction/resize.ts) — Mede a largura antes e depois da mudança de estado e respeita a preferência por movimento reduzido.
+- [tokens.ts](../../services/frontend/src/ui/interaction/tokens.ts) — Lê as durações e curvas de movimento dos tokens com uma única regra de valor ausente e identifica as navegações entre documentos.
 
 **[ui/media/](../../services/frontend/src/ui/media/)**
 
