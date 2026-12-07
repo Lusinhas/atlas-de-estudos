@@ -975,9 +975,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece cabeçalhos, painéis, estados vazios e botões. O resumo de painel mantém o retorno visual de pressão após a ativação por teclado, mouse ou toque.
-- [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho ou ícone Lucide correspondente ao nome pedido pela tela.
+- [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho pixelado correspondente ao nome pedido pela tela, usa o livro aberto para nomes desconhecidos e fornece a seta dos painéis recolhíveis.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
-- [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Define os traços dos pictogramas próprios do Atlas e os apresenta como SVG.
+- [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Apresenta os desenhos pixelados em SVG de 16 unidades com bordas nítidas e tamanho arredondado para múltiplos de 16 px, e mantém o traço vetorial dos desenhos próprios das áreas.
 
 **[ui/footer/](../../services/frontend/src/ui/footer/)**
 
