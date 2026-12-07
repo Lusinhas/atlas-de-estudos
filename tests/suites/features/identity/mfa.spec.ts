@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 import { closeBrowser } from "~/platform/hosting";
 import { code, passkeys } from "./authenticator";
 import { sessionCookie, signIn, signOut, studentSite } from "./fixture";
@@ -122,6 +122,7 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     await enrollPasskey(page, site.first.password);
 
     await signOut(page, site.origin);
+    await refusePassword(page, site.first.email);
     await signIn(page, site.origin, site.first, true);
     const factors = page.getByRole("region", { name: "Verificação em duas etapas" });
     await expect(factors).toBeVisible();
@@ -140,6 +141,10 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     await entry.fill(enrollment.used);
     await factors.getByRole("button", { name: "Confirmar código" }).click();
     await expect(factors.getByRole("alert")).toBeVisible();
+    await expect(entry).toBeFocused();
+    await expect(entry).toHaveAccessibleDescription(
+      (await factors.locator(".action-error").textContent()) ?? "",
+    );
     await entry.fill(await code(enrollment.uri));
     await factors.getByRole("button", { name: "Confirmar código" }).click();
 
@@ -184,3 +189,20 @@ test("o estudante confirma a remoção do último fator com a senha", async ({ p
     await closeBrowser(page, site);
   }
 });
+
+async function refusePassword(page: Page, email: string) {
+  const address = page.getByRole("textbox", { name: "E-mail", exact: true });
+  const password = page.getByLabel("Senha", { exact: true });
+  await address.fill(email);
+  await password.fill(crypto.randomUUID());
+  await page.getByRole("button", { name: "Entrar", exact: true }).press("Enter");
+
+  const problem = page.locator("form .action-error");
+  await expect(problem).toBeVisible();
+  const message = (await problem.textContent()) ?? "";
+  await expect(address).toBeFocused();
+  await expect(address).toHaveAccessibleDescription(message);
+  await expect(password).toHaveAccessibleDescription(message);
+  await page.keyboard.press("Tab");
+  await expect(password).toBeFocused();
+}

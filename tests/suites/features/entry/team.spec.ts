@@ -57,16 +57,33 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   expect(geometry.alignment).toBeLessThan(1);
   const measure = Math.min(geometry.bannerWidth, 448);
   expect(Math.abs(geometry.formWidth - measure)).toBeLessThan(1);
+  const user = page.getByLabel("Usuário", { exact: true });
   const password = page.getByLabel("Senha", { exact: true });
-  await page.getByLabel("Usuário", { exact: true }).fill(editor);
+  await user.fill(editor);
   await password.fill(crypto.randomUUID());
   const submit = page.getByRole("button", { name: "Entrar na administração" });
-  const refused = page.waitForResponse(
-    (res) => new URL(res.url()).pathname === "/api/admin/login",
-  );
-  await submit.click();
+  const attempts = await holdLogin(page);
+  await submit.press("Enter");
+  const pending = page.getByRole("button", { name: "Aguarde…" });
+  await expect(pending).toBeFocused();
+  await expect(pending).toHaveAttribute("aria-disabled", "true");
+  await page.keyboard.press("Enter");
+  const refused = attempts.release();
   expect((await refused).status()).toBe(401);
   await expect(page.getByRole("alert")).toBeVisible();
+  const problem = page.locator("form .action-error");
+  const message = (await problem.textContent()) ?? "";
+  await expect(problem).toBeVisible();
+  await expect(user).toBeFocused();
+  await expect(user).toHaveAccessibleDescription(message);
+  await expect(password).toHaveAccessibleDescription(message);
+  await page.getByRole("button", { name: "Fechar aviso" }).click();
+  await expect(page.getByRole("alert")).toHaveCount(0);
+  await expect(problem).toBeVisible();
+  await user.focus();
+  await page.keyboard.press("Tab");
+  await expect(password).toBeFocused();
+  expect(attempts.count()).toBe(1);
 
   await password.fill(site.password);
   await submit.click();
@@ -225,6 +242,38 @@ test("com movimento reduzido, a seleção das áreas muda sem deslizar", async (
   const indicator = (link: Element) => getComputedStyle(link, "::before").clipPath;
   expect(await target.evaluate(indicator)).toBe("none");
 });
+
+async function holdLogin(page: Page) {
+  const path = "/api/admin/login";
+  let count = 0;
+  let open = () => {};
+  const held = new Promise<void>((resolve) => {
+    open = resolve;
+  });
+  page.on("request", (request) => {
+    count += Number(new URL(request.url()).pathname === path);
+  });
+  await page.route(
+    `**${path}`,
+    async (route) => {
+      await held;
+      await route.continue();
+    },
+    { times: 1 },
+  );
+
+  return {
+    count: () => count,
+    release() {
+      const response = page.waitForResponse(
+        (res) => new URL(res.url()).pathname === path,
+      );
+      open();
+
+      return response;
+    },
+  };
+}
 
 function recordDeparture(link: HTMLElement) {
   window.navigation.addEventListener(

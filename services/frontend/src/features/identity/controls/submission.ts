@@ -2,6 +2,8 @@ import { type FormEvent, useCallback, useEffect, useRef, useState } from "react"
 
 type Notice = { message: string; tone: "error" | "success" };
 
+export type Failure = { message: string };
+
 export type Perform = (
   data: FormData,
   signal: AbortSignal,
@@ -16,6 +18,7 @@ export function useSubmission(
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<Notice>();
+  const [error, setError] = useState<Failure>();
   const clear = useCallback(() => setNotice(undefined), []);
 
   useEffect(() => {
@@ -35,6 +38,7 @@ export function useSubmission(
     setBusy(true);
     onBusy?.(true);
     setNotice(undefined);
+    setError(undefined);
 
     try {
       const message = await perform(data, controller.signal);
@@ -43,7 +47,9 @@ export function useSubmission(
       }
     } catch (cause) {
       if (!controller.signal.aborted) {
-        setNotice({ message: failure(cause), tone: "error" });
+        const message = failure(cause);
+        setNotice({ message, tone: "error" });
+        setError({ message });
       }
     } finally {
       active.current = null;
@@ -54,7 +60,7 @@ export function useSubmission(
     }
   }
 
-  return { ready, busy, notice, commit, clear };
+  return { ready, busy, notice, error, commit, clear };
 }
 
 function failure(cause: unknown) {
