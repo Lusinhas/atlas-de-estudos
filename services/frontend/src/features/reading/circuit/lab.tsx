@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AtlasIcon, Toast } from "~/ui/elements";
 import { CircuitDiagram } from "./diagram";
 import { circuits, current, record } from "./experiment";
@@ -8,19 +8,26 @@ const choices = ["Dobra", "Cai pela metade", "Permanece igual"];
 
 export function Circuit({ id }: { id: string }) {
   const [round, switchRound] = useState(0);
-  return (
-    <Experiment key={round} id={id} round={round} next={() => switchRound(1 - round)} />
-  );
+  const [moved, setMoved] = useState(false);
+
+  function next() {
+    setMoved(true);
+    switchRound(1 - round);
+  }
+
+  return <Experiment key={round} id={id} round={round} next={next} arrived={moved} />;
 }
 
 function Experiment({
   id,
   round,
   next,
+  arrived,
 }: {
   id: string;
   round: number;
   next: () => void;
+  arrived: boolean;
 }) {
   const base = circuits[round];
   const [prediction, predict] = useState("");
@@ -30,18 +37,27 @@ function Experiment({
   const [reason, write] = useState("");
   const [compared, compare] = useState(false);
   const [error, setError] = useState("");
+  const body = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (arrived) {
+      body.current?.focus();
+    }
+  }, [arrived]);
 
   async function save() {
     try {
       await record(id, round, { prediction, volts, ohms, reason });
       setError("");
       compare(true);
+      body.current?.focus();
     } catch {
       setError("Não foi possível guardar a experiência. Tente novamente.");
     }
   }
 
   function run() {
+    body.current?.focus();
     test(true);
     setVolts(base.final[0]);
     setOhms(base.final[1]);
@@ -55,7 +71,7 @@ function Experiment({
           Experimente a lei de Ohm
         </h2>
       </header>
-      <div className="st-pilot-body">
+      <div ref={body} className="st-pilot-body" tabIndex={-1}>
         <p>
           Uma fonte ideal de {base.volts} V está ligada a um resistor de {base.ohms} Ω.
           A corrente inicial é {current(base.volts, base.ohms)} A. Considere a

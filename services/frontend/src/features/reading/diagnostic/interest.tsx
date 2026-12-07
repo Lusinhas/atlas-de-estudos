@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { readRecord, saveRecord } from "~/features/notebook/local";
 import { AtlasIcon } from "~/ui/elements";
 import { hints, questions } from "./items";
@@ -8,6 +8,8 @@ export function Interest({ id }: { id: string }) {
   const [choice, choose] = useState(-1);
   const [hint, explain] = useState(false);
   const [date, setDate] = useState(0);
+  const body = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     readRecord("setting", `diagnostic:${id}`)
       .then((v) => {
@@ -20,7 +22,9 @@ export function Interest({ id }: { id: string }) {
       })
       .catch(() => {});
   }, [id]);
+
   function move(n: number) {
+    body.current?.focus();
     choose(-1);
     explain(false);
     advance(n);
@@ -28,6 +32,7 @@ export function Interest({ id }: { id: string }) {
 
   async function check() {
     if (choice !== 1) {
+      body.current?.focus();
       explain(true);
       return;
     }
@@ -53,7 +58,7 @@ export function Interest({ id }: { id: string }) {
           Antes de estudar juros compostos
         </h2>
       </header>
-      <div className="st-pilot-body">
+      <div ref={body} className="st-pilot-body" tabIndex={-1}>
         {step === -1 && (
           <>
             <p>
