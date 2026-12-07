@@ -14,7 +14,7 @@ type Pixels = {
 };
 
 const grid = 16;
-const pixels = new Set(Object.values(glyphs));
+const glyphPaths = new Set(Object.values(glyphs));
 
 export const artwork: Record<string, string> = glyphs;
 export const strokes = artwork;
@@ -26,7 +26,7 @@ export function PixelIcon({ path, size, compact }: Pixels) {
     <svg
       width={side}
       height={side}
-      viewBox="0 0 16 16"
+      viewBox={`0 0 ${grid} ${grid}`}
       fill="currentColor"
       shapeRendering="crispEdges"
       aria-hidden="true"
@@ -38,7 +38,7 @@ export function PixelIcon({ path, size, compact }: Pixels) {
 }
 
 export function DrawIcon({ stroke, size, compact, weight = 1.7 }: Drawing) {
-  if (pixels.has(stroke)) {
+  if (glyphPaths.has(stroke)) {
     return <PixelIcon path={stroke} size={size} compact={compact} />;
   }
 
