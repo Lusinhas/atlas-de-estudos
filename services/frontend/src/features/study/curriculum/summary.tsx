@@ -64,11 +64,7 @@ function Tally({
       {next.lesson && next.done < total && (
         <div className="st-tally-next">
           <small>{next.done ? "Próxima aula" : "Primeira aula"}</small>
-          <strong>{next.lesson.title}</strong>
-          <a className="button small" href={lessonLink(next.lesson, course)}>
-            {next.done ? "Continuar" : "Começar"}
-            <Icon name="arrow" size={16} />
-          </a>
+          <a href={lessonLink(next.lesson, course)}>{next.lesson.title}</a>
         </div>
       )}
     </div>

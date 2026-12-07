@@ -25,7 +25,7 @@ export function Done({ label = "Concluída" }: { label?: string }) {
       <span className="st-done-mark" aria-hidden="true">
         <Icon name="correct" size={16} />
       </span>
-      {label}
+      <span className="st-done-label">{label}</span>
     </span>
   );
 }

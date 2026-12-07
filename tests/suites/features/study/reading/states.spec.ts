@@ -41,13 +41,13 @@ test("a resolução troca o rótulo sem mudar a largura do resumo", async ({ pag
 test("os links de estudo deixam o sublinhado pronto antes da passagem", async ({
   page,
 }) => {
-  await page.goto(routes.matematica);
-  const read = page.getByRole("link", { name: "Ler aula" }).first();
+  await page.goto(routes.curso);
+  const other = page.getByRole("link", { name: /^Outros cursos de/ });
 
-  await expect(read).toHaveCSS("text-decoration-line", "underline");
-  await expect(read).toHaveCSS("text-decoration-color", "rgba(0, 0, 0, 0)");
-  await read.hover();
-  await expect(read).not.toHaveCSS("text-decoration-color", "rgba(0, 0, 0, 0)");
+  await expect(other).toHaveCSS("text-decoration-line", "underline");
+  await expect(other).toHaveCSS("text-decoration-color", "rgba(0, 0, 0, 0)");
+  await other.hover();
+  await expect(other).not.toHaveCSS("text-decoration-color", "rgba(0, 0, 0, 0)");
 
   await page.goto(routes.estrategia);
   const outline = page.getByRole("navigation", { name: "Nesta estratégia" });

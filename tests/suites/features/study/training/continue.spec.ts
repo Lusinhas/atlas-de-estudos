@@ -45,10 +45,17 @@ test("as seções dos treinos trocam pela faixa de abas", async ({ page, site })
   const tracks = sections.getByRole("link", { name: "Treinos por disciplina" });
   const strategies = sections.getByRole("link", { name: "Estratégias de prova" });
 
+  const catalog = page.getByRole("region", { name: "Treinos por disciplina" });
+
   await expect(tracks).toHaveAttribute("aria-current", "page");
-  await expect(
-    page.getByRole("region", { name: "Treinos por disciplina" }).getByRole("link"),
-  ).toHaveAttribute("href", "/treinos/matematica");
+  await expect(catalog.getByRole("link", { name: "Matemática" })).toHaveAttribute(
+    "href",
+    "/treinos/matematica",
+  );
+  await expect(catalog.getByRole("link", { name: "Abrir treino" })).toHaveAttribute(
+    "href",
+    "/treinos/matematica",
+  );
   await strategies.click();
   await expect(page).toHaveURL(/\/treinos\/estrategias$/);
   await expect(

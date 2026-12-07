@@ -43,7 +43,7 @@ test("o visitante estuda sem gravar e encontra como entrar em cada página", asy
   await expect(page.getByRole("region", { name: "Medição" })).toContainText(
     "Entre para marcar o que você já fez neste treino.",
   );
-  await expect(page.locator(".st-cover .st-data dt")).toHaveText([
+  await expect(page.locator(".st-cover .facts dt")).toHaveText([
     "Etapas",
     "Atividades",
   ]);

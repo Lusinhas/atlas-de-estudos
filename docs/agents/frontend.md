@@ -721,7 +721,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o caminho da página e a abertura com a unidade como cabeçalho corrido, o título, a etapa e o tempo de leitura como dados e o carimbo de conclusão.
+- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o caminho da página e a abertura com a unidade como cabeçalho corrido, o título e a etapa e o tempo de leitura como dados.
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, a barra de modos e a preferência de tamanho do texto.
 - [tabs.tsx](../../services/frontend/src/features/reading/layout/tabs.tsx) — Constrói a barra de modos da aula com o sumário em telas estreitas, o menu **Tamanho do texto** e o atalho **Sem rede** para a lição.
 - [sizes.tsx](../../services/frontend/src/features/reading/layout/sizes.tsx) — Oferece o menu suspenso **Tamanho do texto** com as opções compacto, padrão e amplo, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
@@ -774,7 +774,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [lesson.tsx](../../services/frontend/src/features/reading/screen/lesson.tsx) — Escolhe o conteúdo do modo aberto: teoria com pilotos, exemplos, exercícios ou aula rápida.
 - [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém o modo de leitura sincronizado com o endereço, troca de modo sem recarregar, leva o foco ao primeiro controle do destino pedido e anima a chegada do conteúdo.
 - [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina abertura, barra de modos, conteúdo do modo e o bloco **Ao terminar** na coluna principal e reúne o sumário e a sequência na coluna lateral fixa.
-- [quick.tsx](../../services/frontend/src/features/reading/screen/quick.tsx) — Apresenta o resumo da aula ou o painel de marcos da leitura e da verificação, com o carimbo **Concluída** em cada marco cumprido e os links **Ler a aula** e **Fazer a verificação**, que trocam o modo sem recarregar.
+- [quick.tsx](../../services/frontend/src/features/reading/screen/quick.tsx) — Apresenta o resumo da aula ou o painel de marcos da leitura e da verificação, com a marca discreta **Concluída** em cada marco cumprido e os links **Ler a aula** e **Fazer a verificação**, que trocam o modo sem recarregar.
 
 **[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
 

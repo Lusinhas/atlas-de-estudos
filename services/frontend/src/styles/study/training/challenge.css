@@ -52,12 +52,6 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr));
   align-items: start;
-  gap: var(--space-6);
+  gap: var(--gap-box);
   max-width: 64rem;
-}
-
-@media (max-width: 720px) {
-  .st-modules {
-    gap: var(--space-4);
-  }
 }

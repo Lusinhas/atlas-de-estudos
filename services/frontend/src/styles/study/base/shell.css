@@ -4,7 +4,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-content: start;
-  gap: var(--space-6);
+  gap: var(--gap-page);
 }
 
 .st-study > *,
@@ -15,7 +15,7 @@
 
 .st-study > .crumb,
 .st-swap > .crumb {
-  margin-bottom: calc(-1 * var(--space-3));
+  margin-bottom: calc(var(--gap-stack) - var(--gap-page));
 }
 
 .st-study .masthead {
@@ -87,12 +87,6 @@
 }
 
 @media (max-width: 720px) {
-  .st-study,
-  .st-swap,
-  .st-reader {
-    gap: var(--space-4);
-  }
-
   .st-blank {
     padding-inline: var(--space-4);
   }

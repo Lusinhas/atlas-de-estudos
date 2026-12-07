@@ -8,8 +8,8 @@ test("a questão de origem sem fonte mostra banca, ano e número sem destino nem
   await page.goto(routes.exemplos);
   const example = page.locator("#exemplo");
   const citation = example.locator(".st-citation");
-  const terms = citation.locator(".st-data dt");
-  const values = citation.locator(".st-data dd");
+  const terms = citation.locator(".facts dt");
+  const values = citation.locator(".facts dd");
 
   await expect(citation.locator("small")).toHaveText("Questão de origem");
   await expect(terms).toHaveText(["Banca", "Ano", "Questão"]);

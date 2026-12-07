@@ -17,16 +17,21 @@
 }
 
 .st-stages a {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: var(--control-compact);
-  padding: 0 var(--space-3) 0 var(--space-1);
+  display: grid;
+  grid-template-columns: auto auto;
+  align-content: center;
+  column-gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-1) var(--space-4) var(--space-1) var(--space-2);
   border-radius: var(--radius-m);
   color: var(--text-soft);
-  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  font: var(--weight-medium) var(--size-label) / 1.25 var(--font-ui);
   text-decoration: none;
   white-space: nowrap;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    box-shadow var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
 }
 
 .st-stages a:hover {
@@ -46,9 +51,11 @@
 
 .st-stages-number {
   display: grid;
+  grid-row: span 2;
   place-items: center;
-  min-width: 24px;
-  height: 24px;
+  align-self: center;
+  min-width: 28px;
+  height: 28px;
   border-radius: var(--radius-s);
   background: var(--overlay);
   color: var(--text-soft);
@@ -66,13 +73,29 @@
   color: var(--success);
 }
 
+.st-stages-title,
+.st-stages-count {
+  grid-column: 2;
+}
+
 .st-stages-count {
   color: var(--text-faint);
-  font: var(--size-small) / 1 var(--font-ui);
+  font: var(--size-small) / 1.25 var(--font-ui);
   font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 720px) {
+  .tabs.st-sections {
+    width: auto;
+    max-width: none;
+  }
+
+  .tabs.st-sections > a {
+    flex: 1 0 auto;
+    justify-content: center;
+    padding-inline: var(--space-3);
+  }
+
   .st-stages > ol {
     flex-wrap: nowrap;
     width: auto;

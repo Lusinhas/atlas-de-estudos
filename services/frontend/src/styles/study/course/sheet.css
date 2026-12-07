@@ -1,7 +1,7 @@
 .st-tally {
   display: grid;
   gap: var(--space-2);
-  padding: var(--space-4) var(--space-5);
+  padding: var(--pad-box);
 }
 
 .st-tally > p {
@@ -36,8 +36,16 @@
   font: var(--size-small) / 1.3 var(--font-ui);
 }
 
-.st-tally-next > .button {
-  margin-top: var(--space-2);
+.st-tally-next > a {
+  color: var(--text);
+  font: var(--weight-strong) var(--size-body) / var(--leading-tight) var(--font-ui);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.24em;
+}
+
+.st-tally-next > a:hover {
+  text-decoration-color: currentColor;
 }
 
 .st-tally + * {
@@ -79,18 +87,13 @@
 }
 
 .st-note {
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-4) var(--pad-box);
   color: var(--text-soft);
   font-size: var(--size-ui);
   line-height: 1.55;
 }
 
 @media (max-width: 720px) {
-  .st-tally,
-  .st-note {
-    padding-inline: var(--space-4);
-  }
-
   .st-resume > span {
     max-inline-size: none;
   }

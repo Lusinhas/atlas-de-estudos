@@ -59,9 +59,7 @@ function Step({ href, stage, number, current, done, member }: StepProps) {
         <span className="st-stages-title">{stage.title}</span>
         {member ? (
           <span className="st-stages-count">
-            <span aria-hidden="true">
-              {count}/{total}
-            </span>
+            <span aria-hidden="true">{`${count}/${total} concluídas`}</span>
             <span className="visually-hidden">
               , {count} de {label}
             </span>
