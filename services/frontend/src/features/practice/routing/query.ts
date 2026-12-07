@@ -47,7 +47,9 @@ export function matches(pathname: string) {
     /^\/questoes(?:\/[^/]+)?$/.test(pathname) ||
     /^\/provas(?:\/[^/]+\/\d{4})?$/.test(pathname) ||
     pathname === "/simulados" ||
-    /^\/redacoes(?:\/[^/]+|\/(?:modelos|repertorios)\/[^/]+)?$/.test(pathname) ||
+    /^\/redacoes(?:\/(?!atividades$)[^/]+|\/(?:modelos|repertorios)\/[^/]+)?$/.test(
+      pathname,
+    ) ||
     pathname === "/redacoes/atividades/convocacao-comunitaria"
   );
 }

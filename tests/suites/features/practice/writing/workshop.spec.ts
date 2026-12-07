@@ -61,11 +61,15 @@ test("o repertório e a atividade ausente usam a moldura da oficina", async ({
   ).toHaveAttribute("href", "/redacoes/repertorios");
   expect(await gutter()).toBe(expected);
 
-  await page.goto("/redacoes/atividades");
+  const missing = await page.goto("/redacoes/atividades");
+  expect(missing?.status()).toBe(404);
   await expect(
-    page.getByRole("heading", { name: "Atividade não encontrada" }),
+    page.getByRole("heading", { name: "Conteúdo não encontrado" }),
   ).toBeVisible();
   expect(await gutter()).toBe(expected);
-  await page.getByRole("link", { name: "Voltar à oficina de redação" }).click();
+  await page
+    .getByRole("navigation", { name: "Caminho da página" })
+    .getByRole("link", { name: "Redações" })
+    .click();
   await expect(page).toHaveURL(/\/redacoes$/);
 });

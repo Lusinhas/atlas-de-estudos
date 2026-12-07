@@ -10,7 +10,6 @@ import {
   Activity,
   activityPath,
   EssayPage,
-  MissingActivity,
   ModelPage,
   ReferencePage,
   Workshop,
@@ -63,10 +62,6 @@ function writing(url: URL, data: unknown, sub?: string, id?: string) {
 
   if (sub === "repertorios" && id) {
     return <ReferencePage item={data as Reference} />;
-  }
-
-  if (sub === "atividades") {
-    return <MissingActivity />;
   }
 
   if (sub && sub !== "modelos" && sub !== "repertorios") {
