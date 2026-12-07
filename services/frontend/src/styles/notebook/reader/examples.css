@@ -1,0 +1,42 @@
+.nb-reading {
+  --reader-font: var(--size-read);
+}
+
+.nb-reading .st-summary {
+  --disclosure-duration: var(--duration-slow);
+  --disclosure-easing: var(--ease-out);
+}
+
+.nb-reading .st-summary > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 3rem;
+  padding: var(--space-2) var(--space-5);
+  background: var(--raised);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-text);
+  list-style: none;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.nb-reading .st-summary > summary::-webkit-details-marker {
+  display: none;
+}
+
+.nb-reading .st-summary > summary:hover {
+  background: var(--overlay);
+}
+
+.nb-reading .st-summary > summary:is(:active, [data-pressed]) {
+  background: var(--line-strong);
+}
+
+.nb-reading .st-summary > summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.nb-reading .st-summary > summary > svg:last-child {
+  margin-inline-start: auto;
+  color: var(--text-faint);
+}

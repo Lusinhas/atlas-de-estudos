@@ -184,11 +184,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a barra, a coluna de leitura, o conteúdo e as adaptações do leitor independente.
+- [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a barra, a coluna de leitura, o conteúdo e os exemplos resolvidos do leitor independente.
 - [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
 - [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Formata capítulos, passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
+- [examples.css](../../services/frontend/src/styles/notebook/reader/examples.css) — Aplica às janelas de exemplos do leitor sem rede o tamanho de leitura e a barra expansível da resolução que o leitor online reserva à sua página.
 - [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Define a coluna de leitura, a abertura da aula, o título das questões e o aviso de indisponibilidade.
-- [study.css](../../services/frontend/src/styles/notebook/reader/study.css) — Remove molduras dos exemplos do estudo quando eles aparecem dentro do leitor sem rede.
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 

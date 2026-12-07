@@ -156,15 +156,16 @@ Verificação direcionada. Cubra a separação dos proprietários, a reabertura 
 
 ## Leitura sem rede
 
-A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prepara o pacote antes de ficar sem conexão, e o navegador grava a versão disponível no aparelho. A preparação reúne a aula, as atividades elegíveis e os recursos que o leitor precisa abrir. O Service Worker atende o caminho de leitura sem rede, e o leitor consulta o conjunto local. Sem conjunto preparado, a leitura depende do catálogo e da conexão.
+A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prepara o pacote antes de ficar sem conexão, e o navegador grava a versão disponível no aparelho. A preparação reúne a aula, as atividades elegíveis e os recursos que o leitor precisa abrir. O Service Worker atende o caminho de leitura sem rede, e o leitor consulta o conjunto local. Sem conjunto preparado, a leitura depende do catálogo e da conexão. Os exemplos resolvidos usam as janelas do leitor de aulas, e a folha do leitor sem rede acrescenta o tamanho de leitura e a resolução expansível que o leitor online aplica à própria página.
 
 - [Biblioteca de downloads](../../services/frontend/src/features/offline/library/)
 - [Preparação de conjuntos para download](../../services/frontend/src/features/offline/download/)
 - [Armazenamento local dos conjuntos offline](../../services/frontend/src/features/offline/storage/)
 - [Leitor offline](../../services/frontend/src/features/offline/reader/)
+- [Exemplos no leitor sem rede](../../services/frontend/src/styles/notebook/reader/examples.css)
 - [Pacotes na API](../../services/backend/src/features/notebook/packages.rs)
 
-Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Os testes menores cobrem política de origem e pacotes anteriores.
+Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Abra também os exemplos de um conjunto salvo e confira a janela e a resolução. Os testes menores cobrem política de origem e pacotes anteriores.
 
 - [Jornada offline](../../tests/suites/features/notebook/offline.spec.ts)
 - [Política do Service Worker](../../services/frontend/tests/notebook/offline/policy.test.ts)
