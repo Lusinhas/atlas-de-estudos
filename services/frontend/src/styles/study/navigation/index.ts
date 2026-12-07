@@ -1,4 +1,3 @@
-import "~/features/reading/screen/scope.css";
 import "./frame.css";
 import "~/features/reading/modes/rail.css";
 import "./toolbar.css";

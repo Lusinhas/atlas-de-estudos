@@ -708,7 +708,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém a seleção do modo de leitura sincronizada com o endereço e anima a chegada do conteúdo com os tokens de movimento.
 - [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina abertura, abas, conteúdo do modo, encerramento e sequência da aula em duas colunas.
 - [quick.tsx](../../services/frontend/src/features/reading/screen/quick.tsx) — Apresenta o resumo da aula ou os marcos que o estudante precisa cumprir para liberá-lo.
-- [scope.css](../../services/frontend/src/features/reading/screen/scope.css) — Neutraliza no leitor as regras de elemento de `.st-study` para que foco, rótulos, campos e botões sigam os controles compartilhados.
 
 **[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
 

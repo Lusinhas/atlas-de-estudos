@@ -15,11 +15,6 @@
   mask: var(--dither) 0 0 / 4px 6px repeat-x;
 }
 
-.st-readingpanel {
-  --disclosure-duration: var(--duration-slow);
-  --disclosure-easing: var(--ease-out);
-}
-
 .st-readingpanel.disclosure > summary {
   display: flex;
   align-items: center;

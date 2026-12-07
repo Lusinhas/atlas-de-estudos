@@ -66,6 +66,11 @@
   grid-column: 1 / 4;
 }
 
+.st-filter label > :is(input, select) {
+  display: block;
+  width: 100%;
+}
+
 .st-filter > .button {
   grid-row: 1;
   grid-column: 4;

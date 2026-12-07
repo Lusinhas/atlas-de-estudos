@@ -53,6 +53,8 @@
 }
 
 .st-choice select {
+  display: block;
+  width: 100%;
   min-height: 44px;
 }
 
@@ -111,6 +113,10 @@
   overflow-wrap: anywhere;
 }
 
+.st-text .st-title {
+  text-decoration: none;
+}
+
 .st-text .st-title:hover {
   color: var(--link-hover);
   text-decoration: underline;
@@ -142,5 +148,11 @@
   .st-activity-actions {
     justify-content: flex-start;
     padding-left: calc(28px + var(--space-4));
+  }
+}
+
+@media (forced-colors: active) {
+  .st-progress progress {
+    appearance: auto;
   }
 }

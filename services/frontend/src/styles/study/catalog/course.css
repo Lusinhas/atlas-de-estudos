@@ -25,6 +25,18 @@
   transition: background-color var(--duration-quick) var(--ease-out);
 }
 
+.st-directory > summary {
+  list-style: none;
+}
+
+.st-directory > summary::-webkit-details-marker {
+  display: none;
+}
+
+.st-row {
+  text-decoration: none;
+}
+
 :is(.st-directory > summary:hover, .st-directory[open] > summary, .st-row:hover) {
   background: var(--raised);
 }

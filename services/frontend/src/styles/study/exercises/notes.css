@@ -16,13 +16,18 @@
   margin: 0;
 }
 
+.st-entry label > textarea {
+  display: block;
+  width: 100%;
+  min-height: 6rem;
+}
+
 .st-reader .st-notes[aria-busy="true"] textarea {
   color: var(--text-soft);
 }
 
 .st-reader .st-exercise .st-entry label > textarea {
   min-height: 5.5rem;
-  font-size: var(--size-ui);
 }
 
 .st-entry-actions {

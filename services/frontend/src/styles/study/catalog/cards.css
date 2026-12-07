@@ -10,6 +10,18 @@
   color: var(--text-soft);
 }
 
+.st-tile {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--area);
+}
+
 :is(.st-courses, .st-results) {
   margin: 0;
   padding: 0;

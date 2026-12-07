@@ -123,10 +123,3 @@
     white-space: normal;
   }
 }
-
-@media (max-width: 720px) {
-  .st-sizes button {
-    width: 44px;
-    height: 44px;
-  }
-}

@@ -335,19 +335,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/base/](../../services/frontend/src/styles/study/base/)
 
-- [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega a moldura das páginas de estudo, a compatibilidade do leitor, as marcas compartilhadas e o treino surpresa.
+- [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega a moldura das páginas de estudo, as marcas compartilhadas e o treino surpresa.
 - [challenge.css](../../services/frontend/src/styles/study/base/challenge.css) — Dispõe as questões do treino surpresa em opções com letra, seleção, foco e estado desativado, e encerra a abertura da pausa sem divisória.
-- [controls.css](../../services/frontend/src/styles/study/base/controls.css) — Mantém os botões, caixas, blocos de ícone e grupos de ações legados do leitor com os tokens e o relevo de tecla do sistema.
 - [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define a numeração das linhas, os indicadores de leitura e de duração, o LED de área e o botão de conclusão com marca de verificação animada.
-- [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Ajusta a página de estudo à moldura comum, aproxima a primeira seção da abertura, mostra a capa no celular, amplia os alvos de toque, trata cores forçadas e zera as transições com movimento reduzido.
+- [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Espaça as seções das páginas de estudo, aproxima a primeira da abertura, mostra a capa no celular e anima a chegada do treino surpresa.
 
 ### [study/catalog/](../../services/frontend/src/styles/study/catalog/)
 
 - [index.ts](../../services/frontend/src/styles/study/catalog/index.ts) — Carrega a biblioteca, os cartões e listas, o diretório de etapas e a página da trilha.
-- [cards.css](../../services/frontend/src/styles/study/catalog/cards.css) — Formata os cartões de curso e de trilha, o destaque das estratégias, as linhas de resultado, a paginação em vídeo invertido e a arte do estado vazio.
+- [cards.css](../../services/frontend/src/styles/study/catalog/cards.css) — Formata os cartões de curso e de trilha, o destaque das estratégias com o bloco do ícone, as linhas de resultado, a paginação em vídeo invertido e a arte do estado vazio.
 - [course.css](../../services/frontend/src/styles/study/catalog/course.css) — Estiliza as etapas e unidades expansíveis com número pixelado, contagem, seta giratória, linhas de aula e bandeja pontilhada do treino da etapa.
 - [library.css](../../services/frontend/src/styles/study/catalog/library.css) — Distribui o seletor de áreas com seleção invertida e o formulário de filtros com a ação de limpar em posição fixa.
-- [training.css](../../services/frontend/src/styles/study/catalog/training.css) — Organiza o painel de progresso com barra tracejada e escolha de etapa e as linhas de atividade agrupadas com suas ações.
+- [training.css](../../services/frontend/src/styles/study/catalog/training.css) — Organiza o painel de progresso com barra tracejada, nativa em cores forçadas, a escolha de etapa e as linhas de atividade agrupadas com suas ações.
 
 ### [study/content/](../../services/frontend/src/styles/study/content/)
 
@@ -375,7 +374,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/navigation/](../../services/frontend/src/styles/study/navigation/)
 
-- [index.ts](../../services/frontend/src/styles/study/navigation/index.ts) — Carrega o isolamento do leitor, a grade, as abas, o sumário, a sequência e o encerramento da aula.
+- [index.ts](../../services/frontend/src/styles/study/navigation/index.ts) — Carrega a grade do leitor, as abas, o sumário, a sequência e o encerramento da aula.
 - [frame.css](../../services/frontend/src/styles/study/navigation/frame.css) — Distribui a abertura em toda a largura e as colunas de leitura e sequência, a linha de metadados e a coluna única em telas estreitas.
 - [menu.css](../../services/frontend/src/styles/study/navigation/menu.css) — Abre o sumário ancorado ao botão com entrada curta, numeração tabular e níveis de profundidade.
 - [sequence.css](../../services/frontend/src/styles/study/navigation/sequence.css) — Apresenta a sequência de estudo em uma janela fixa ao rolar, com faixa de título, linhas navegáveis e a introdução da unidade.

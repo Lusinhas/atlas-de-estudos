@@ -62,7 +62,6 @@
 }
 
 @media (max-width: 720px) {
-  .st-reader .button,
   .st-meta > .tag.area {
     min-height: 44px;
   }

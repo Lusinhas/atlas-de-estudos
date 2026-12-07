@@ -76,13 +76,6 @@
   color: var(--select-ink);
 }
 
-@media (max-width: 720px) {
-  .st-modes a,
-  .st-mode-paint > span {
-    min-height: 44px;
-  }
-}
-
 @media (forced-colors: active) {
   .st-modes[style] .st-mode-ink {
     display: none;
