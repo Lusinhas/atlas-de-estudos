@@ -184,7 +184,7 @@ O serviço armazena metadados operacionais em claro, como coleção, identificad
 
 - [Esquema D1 dos cofres e aparelhos](../../services/backend/migrations/0101_operations.sql)
 - [Exclusão remota](../../services/backend/src/features/vault/device/account.rs)
-- [Confirmações da gestão de aparelhos](../../services/frontend/src/features/vault/devices/choices.ts)
+- [Confirmações da gestão de aparelhos](../../services/frontend/src/features/vault/devices/danger.tsx)
 
 Verificação direcionada. Use casos sintéticos para derivação, associação de dados cifrados, atualização por versão e confirmação da exclusão.
 

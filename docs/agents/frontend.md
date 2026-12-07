@@ -947,9 +947,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/vault/devices/](../../services/frontend/src/features/vault/devices/)**
 
 - [card.tsx](../../services/frontend/src/features/vault/devices/card.tsx) — Apresenta um aparelho com nome, plataforma e as ações de renomear ou remover.
-- [choices.ts](../../services/frontend/src/features/vault/devices/choices.ts) — Define as confirmações e as descrições da desconexão local, da remoção de aparelho e da exclusão do cofre.
+- [danger.tsx](../../services/frontend/src/features/vault/devices/danger.tsx) — Define as confirmações da desconexão local, da remoção de aparelho e da exclusão do cofre e apresenta o painel que oferece a desconexão e a exclusão.
 - [index.ts](../../services/frontend/src/features/vault/devices/index.ts) — Expõe o painel de gerenciamento de aparelhos `Manage`.
-- [manage.tsx](../../services/frontend/src/features/vault/devices/manage.tsx) — Coordena os aparelhos, a frase, as ações de vínculo e as confirmações do caderno conectado.
+- [manage.tsx](../../services/frontend/src/features/vault/devices/manage.tsx) — Coordena os aparelhos, a frase, o painel de vínculo e as confirmações do caderno conectado.
 - [phrase.tsx](../../services/frontend/src/features/vault/devices/phrase.tsx) — Revela a frase de sincronização sob demanda, permite copiá-la e a retira da página ao ocultar.
 
 **[features/vault/identity/](../../services/frontend/src/features/vault/identity/)**

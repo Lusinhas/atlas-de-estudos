@@ -44,6 +44,7 @@ export function DeviceCard({ device, local, busy, onRemove, execute }: Props) {
         </label>
         <div className="actions">
           <button type="submit" className="button small" disabled={busy}>
+            <AtlasIcon name="save" size={16} />
             Salvar nome
           </button>
           {!current && (

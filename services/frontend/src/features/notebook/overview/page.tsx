@@ -36,7 +36,7 @@ export function Book({ manual }: { manual: boolean }) {
           aria-controls="nb-compose"
           onClick={() => setComposing(!composing)}
         >
-          <Icon name="plus" size={16} />
+          <Icon name={composing ? "close" : "plus"} size={16} />
           Nova anotação
         </button>
       </div>
