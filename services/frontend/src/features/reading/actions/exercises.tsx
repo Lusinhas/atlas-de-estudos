@@ -51,7 +51,7 @@ function Exercise({ task, data, path }: { task: Task; data: Reading; path: strin
           <span>{task.title}</span>
         </h2>
         {task.review && (
-          <a className="button quiet small st-review" href={path + task.review[1]}>
+          <a className="button quiet small" href={path + task.review[1]}>
             <AtlasIcon name="lesson" size={16} />
             {task.review[0]}
           </a>
@@ -80,7 +80,7 @@ function Exercise({ task, data, path }: { task: Task; data: Reading; path: strin
         />
         {task.solution.length > 0 && (
           <details className="st-summary disclosure">
-            <PanelSummary className="press-feedback">
+            <PanelSummary>
               <AtlasIcon name="lesson" size={16} />
               <span>{task.answer ?? "Conferir o raciocínio"}</span>
               <span>Recolher resposta</span>

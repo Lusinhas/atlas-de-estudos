@@ -85,7 +85,7 @@ export function WorkedChapter({ chapter }: { chapter: Chapter }) {
   };
 
   return (
-    <section id={chapter.id} className="window st-worked st-worked-chapter">
+    <section id={chapter.id} className="window st-worked">
       <header className="st-head">
         <Heading id={heading.id}>
           <Icon name="lesson" size={16} />

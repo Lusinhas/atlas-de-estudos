@@ -1,15 +1,13 @@
 import { Fragment, type ReactNode } from "react";
 import { PageHeader } from "~/ui/elements";
 
-export { ButtonLink as Link } from "~/ui/elements";
-
 type Step = [string, string?];
 
 export function Trail({ items }: { items: Step[] }) {
   const last = items.length - 1;
 
   return (
-    <nav aria-label="Caminho da página" className="crumb st-trail">
+    <nav aria-label="Caminho da página" className="crumb">
       {items.map(([text, href], index) => (
         <Fragment key={href ?? text}>
           {index > 0 && <span aria-hidden="true">/</span>}
@@ -38,7 +36,7 @@ export function Banner({ facts = [], children, ...heading }: OpeningProps) {
   return (
     <PageHeader {...heading}>
       {!!facts.length && (
-        <div className="meta st-facts">
+        <div className="meta">
           {facts.map((fact) => (
             <span key={fact}>{fact}</span>
           ))}

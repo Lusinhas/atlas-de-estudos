@@ -826,7 +826,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/layout/](../../services/frontend/src/features/study/layout/)**
 
-- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece o caminho da página com a marcação compartilhada, a abertura sobre o PageHeader com dados em linha, as seções com cabeçalho e o link em forma de botão.
+- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece o caminho da página com a marcação compartilhada, a abertura sobre o PageHeader com dados em linha e as seções com cabeçalho.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe os componentes de apresentação comuns ao catálogo e às telas de estudo.
 
 **[features/study/questions/](../../services/frontend/src/features/study/questions/)**

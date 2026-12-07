@@ -35,7 +35,7 @@ export function Theory({ data }: { data: Reading }) {
       {main.map(render)}
       <Formulas study={study} />
       {study.concept && (
-        <section id="materia-em-detalhe" className="window st-paper st-concept">
+        <section id="materia-em-detalhe" className="window st-paper">
           <span id="conceito-da-aula" />
           <header className="st-head">
             <h2>
@@ -55,7 +55,7 @@ export function Theory({ data }: { data: Reading }) {
       )}
       {additional.map(render)}
       {!!study.unit?.terms?.length && (
-        <section id="conceitos-da-unidade" className="window st-paper st-concept">
+        <section id="conceitos-da-unidade" className="window st-paper">
           <header className="st-head">
             <h2>
               <AtlasIcon name="notebook" size={16} />

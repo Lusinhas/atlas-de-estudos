@@ -20,7 +20,7 @@ export function Notes(props: Props) {
   const action = exercise ? "Salvar resposta" : "Salvar anotação";
 
   const form = (
-    <div className={exercise ? "st-notes" : "st-notes st-lesson-note"} aria-busy={busy}>
+    <div className="st-notes" aria-busy={busy}>
       <fieldset className="st-entry">
         <label>
           <span className={exercise ? "label" : "visually-hidden"}>{label}</span>

@@ -56,7 +56,7 @@ export function ExampleCard({ example, changed = false, formula = false }: Props
 function Resolution({ example, formula }: { example: Example; formula: boolean }) {
   return (
     <details className="st-summary disclosure">
-      <PanelSummary className="press-feedback">
+      <PanelSummary>
         <span>Ver resolução e resposta</span>
         <span>Recolher resolução</span>
         <Icon name="down" size={16} />

@@ -45,7 +45,7 @@ function Sheet({
   children: ReactNode;
 }) {
   return (
-    <section id={id} className="window st-paper st-formulas">
+    <section id={id} className="window st-paper">
       <header className="st-head">
         <h2>
           <AtlasIcon name="exam" size={16} />
