@@ -254,8 +254,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [search/](../../services/frontend/src/styles/search/)
 
 - [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o menu de sugestões, os filtros da página e os cartões de resultado.
-- [page.css](../../services/frontend/src/styles/search/page.css) — Distribui o formulário da página de busca e seus campos e muda o alinhamento dos filtros no celular.
-- [results.css](../../services/frontend/src/styles/search/results.css) — Organiza resultados por grupo e diferencia os cartões de questão, inclusive nos estados de foco e pressão.
+- [page.css](../../services/frontend/src/styles/search/page.css) — Destaca o campo principal da busca com ícone e cursor âmbar, empilha o formulário no celular e sinaliza a situação da consulta com um led.
+- [results.css](../../services/frontend/src/styles/search/results.css) — Organiza os resultados e os atalhos em listas por grupo com a cor da área, foco interno e seta que avança ao passar o ponteiro.
 - [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões em uma janela com sombra rígida, destaca a opção ativa em vídeo invertido e dá acesso a todos os resultados.
 
 ## [study/](../../services/frontend/src/styles/study/)

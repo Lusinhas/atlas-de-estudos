@@ -717,11 +717,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/search/query/](../../services/frontend/src/features/search/query/)**
 
-- [groups.tsx](../../services/frontend/src/features/search/query/groups.tsx) — Agrupa os resultados por tipo de material e apresenta cada destino em um cartão.
+- [groups.tsx](../../services/frontend/src/features/search/query/groups.tsx) — Agrupa os resultados por tipo de material em listas com a cor da área e oferece atalhos às seções quando não há resultados.
 - [index.ts](../../services/frontend/src/features/search/query/index.ts) — Expõe a consulta ao acervo, as sugestões iniciais e a página de resultados.
 - [model.ts](../../services/frontend/src/features/search/query/model.ts) — Define o tamanho da página e consulta o acervo para o termo pesquisado.
 - [result.ts](../../services/frontend/src/features/search/query/result.ts) — Converte um item encontrado em título, metadados e destino apropriados ao seu tipo.
-- [results.tsx](../../services/frontend/src/features/search/query/results.tsx) — Carrega a consulta da URL e apresenta a tela de busca, com resultados agrupados ou estado vazio.
+- [results.tsx](../../services/frontend/src/features/search/query/results.tsx) — Carrega a consulta da URL e apresenta a tela de busca com o campo principal, a situação da consulta e os resultados ou atalhos.
 
 </details>
 
