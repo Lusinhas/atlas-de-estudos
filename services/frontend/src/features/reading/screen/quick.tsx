@@ -39,7 +39,7 @@ function Gate({ path, progress }: Omit<Props, "data">) {
   const { complete, approved } = progress;
 
   return (
-    <section className="st-panel st-quick" aria-labelledby="titulo-aula-rapida">
+    <section className="st-panel" aria-labelledby="titulo-aula-rapida">
       <header className="st-head">
         <h2 id="titulo-aula-rapida">
           <AtlasIcon name="padlock" size={16} />

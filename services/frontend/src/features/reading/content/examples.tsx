@@ -43,7 +43,7 @@ export function Examples({ data }: Props) {
   return (
     <>
       {choices[index] && (
-        <section id="exemplo" className="st-panel st-example">
+        <section id="exemplo" className="st-panel">
           <header className="st-head">
             <h2>
               <Icon name="lesson" size={16} />
@@ -66,7 +66,7 @@ export function Examples({ data }: Props) {
       {study.guided && <Guided model={study.guided} />}
       {workedPages(chapters, study.formulaGuide).map((entry) =>
         entry.formula ? (
-          <section key={entry.id} id={entry.id} className="st-panel st-example">
+          <section key={entry.id} id={entry.id} className="st-panel">
             <header id="exemplo-formula" className="st-head">
               <h2 id={entry.sourceAnchor}>
                 <Icon name="lesson" size={16} />
