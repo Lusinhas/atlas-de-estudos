@@ -20,7 +20,7 @@ Na primeira compilação, o frontend baixa os arquivos identificados pelo catál
 
 As ilustrações de Stickers no Flaticon têm licença própria. Preserve o crédito visível ao publicar o site. Para redistribuir as imagens do cache ou do build como arquivos independentes, obtenha autorização do Flaticon.
 
-As fontes IBM Plex Sans, Pixelify Sans e Jersey 15 são distribuídas sob a SIL Open Font License e vêm de endereços públicos fixados por versão, inclusive em uma instalação nova. O build as copia sem modificação.
+As fontes IBM Plex Sans, Instrument Sans e Jersey 15 são distribuídas sob a SIL Open Font License e vêm de endereços públicos fixados por versão, inclusive em uma instalação nova. O build as copia sem modificação.
 
 Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. O cache das fontes e ilustrações e o dos avisos de licença são independentes. O cache de recursos também guarda as variantes pixeladas em WebP que correspondem ao hash do catálogo. Compilações seguintes verificam esses arquivos antes de usá-los. Para reaproveitar os caches entre cópias do projeto, configure `ATLAS_ASSET_CACHE` e `ATLAS_NOTICE_CACHE`, respectivamente. Para exigir o uso local apenas dos avisos, execute `ATLAS_NOTICE_OFFLINE=1 make build-frontend`. Se um arquivo faltar, faça uma compilação com acesso à internet para completar o cache.
 

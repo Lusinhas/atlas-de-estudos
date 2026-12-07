@@ -32,7 +32,7 @@ export function Directory(props: Props) {
     >
       <summary ref={summary} aria-label={name}>
         <span className="st-marker" aria-hidden="true">
-          {number ? String(number).padStart(2, "0") : <AtlasIcon name="lesson" />}
+          {number ? String(number) : <AtlasIcon name="lesson" />}
         </span>
         <span className="st-line">
           <strong>{title}</strong>

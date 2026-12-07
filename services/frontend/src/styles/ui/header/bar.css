@@ -10,7 +10,7 @@
 
 .mast-bar {
   display: grid;
-  grid-template-columns: auto minmax(220px, 520px) minmax(max-content, 1fr);
+  grid-template-columns: auto minmax(240px, 1fr) auto;
   align-items: center;
   gap: var(--space-3) var(--space-5);
   min-height: 60px;
@@ -21,43 +21,25 @@
   background: var(--surface);
 }
 
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-3);
-  color: var(--text);
-  text-decoration: none;
-  border-radius: var(--radius-m);
-}
-
-.brand img {
-  width: 32px;
-  height: 32px;
-  image-rendering: pixelated;
-}
-
-.brand-name {
-  display: inline-flex;
-  align-items: baseline;
-  gap: var(--space-2);
-  font: 400 var(--display-s) / 1 var(--font-display);
-  text-shadow: var(--glow-title);
-}
-
-.brand-name small {
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
-  text-shadow: none;
-}
-
-.brand:hover {
-  color: var(--select);
-}
-
 .mast-tools {
   display: flex;
   justify-content: flex-end;
-  gap: var(--space-1);
+  gap: var(--space-2);
+}
+
+.mast-tools .tab {
+  min-height: var(--control-compact);
+  border: 1px solid var(--line-strong);
+  background: var(--raised);
+  box-shadow: var(--depth-key);
+}
+
+.mast-tools .tab:hover {
+  border-color: var(--control-line);
+}
+
+.mast-tools .tab[aria-current] {
+  border-color: var(--select);
 }
 
 .mast-menu {

@@ -46,15 +46,24 @@
 
 .st-marker {
   display: grid;
-  justify-items: center;
+  place-items: center;
+  justify-self: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid color-mix(in srgb, var(--area) 45%, var(--line-strong));
+  border-radius: var(--radius-s);
+  background: color-mix(in srgb, var(--area) 12%, var(--sunken));
+  box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--area) 22%, transparent);
   color: var(--area);
-  font: 400 var(--display-s) / 1 var(--font-display);
-  text-shadow: var(--glow-title);
+  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 [data-unit] .st-marker {
+  border-color: var(--line-strong);
+  background: var(--sunken);
+  box-shadow: none;
   color: var(--text-faint);
-  text-shadow: none;
 }
 
 .st-fold {

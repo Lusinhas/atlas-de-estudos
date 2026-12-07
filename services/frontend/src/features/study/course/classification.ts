@@ -40,9 +40,6 @@ export function dictionary(entries: Record<string, string>): Record<string, stri
 
 export function lessonLabel(lessons: Lesson[], strategy?: boolean) {
   const [single, plural] = strategy ? ["estratégia", "estratégias"] : ["aula", "aulas"];
-  const label = lessons.length === 1 ? single : plural;
-  const base =
-    !strategy && lessons.length > 0 && lessons.every((l) => l.kind === "base");
 
-  return base ? `${label} base` : label;
+  return lessons.length === 1 ? single : plural;
 }

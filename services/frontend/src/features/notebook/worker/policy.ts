@@ -34,7 +34,7 @@ export const resources = [
   "/favicon.svg",
   "/math/katex.min.css",
   "/fonts/plex/normal.woff2",
-  "/fonts/pixel/normal.woff2",
+  "/fonts/instrument/normal.woff2",
   "/fonts/jersey/regular.woff2",
 ];
 
