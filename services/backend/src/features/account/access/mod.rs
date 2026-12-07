@@ -22,6 +22,10 @@ pub(crate) async fn authorize_admin(
     delegated::authorize(db, req, env, true).await
 }
 
+pub(crate) async fn staff(db: &Db, req: &Request, env: &worker::Env) -> Result<bool> {
+    delegated::staff(db, req, env).await
+}
+
 async fn legacy(
     db: &Db,
     req: &Request,

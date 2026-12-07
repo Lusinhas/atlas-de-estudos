@@ -30,6 +30,7 @@ pub(super) fn operations(spec: &Value) {
                         | "repertoires"
                         | "reviews"
                         | "search"
+                        | "sections"
                         | "simulations"
                         | "strategies"
                         | "surprise-training"

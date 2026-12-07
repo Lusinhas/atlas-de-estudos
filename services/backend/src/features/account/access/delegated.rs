@@ -42,7 +42,7 @@ pub(super) async fn authorize(
     }
 
     let student = session::identify(db, req, "full", env).await?;
-    if student.role != "admin" && (management || student.role != "editor") {
+    if !permits(&student.role, management) {
         return Err(Failure(
             403,
             "FORBIDDEN",
@@ -75,3 +75,17 @@ pub(super) async fn authorize(
         csrf,
     })
 }
+
+pub(super) async fn staff(db: &Db, req: &Request, env: &Env) -> Result<bool> {
+    let student = session::lookup(db, req, env).await?;
+
+    Ok(student.is_some_and(|user| user.level == "full" && permits(&user.role, false)))
+}
+
+fn permits(role: &str, management: bool) -> bool {
+    role == "admin" || (!management && role == "editor")
+}
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+#[path = "../../../../tests/account/staff.rs"]
+mod tests;

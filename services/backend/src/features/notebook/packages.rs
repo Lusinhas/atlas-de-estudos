@@ -25,7 +25,8 @@ pub(super) async fn read(State(env): State<Env>, Path(id): Path<String>) -> Repl
     let query = "SELECT json_extract(_study,'$.bankExamples') AS \"@items\"
         FROM atlas_offline WHERE id=?";
     let row = db.one(query, &[&id]).await?;
-    let mut lesson = crate::features::study::lessons::detail(&db, &id, None).await?;
+    let mut lesson =
+        crate::features::study::lessons::detail(&db, &id, None, None).await?;
 
     if let Some(study) = lesson["study"].as_object_mut() {
         study.insert("bankExamples".into(), json!([]));
