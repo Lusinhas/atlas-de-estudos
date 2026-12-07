@@ -1,6 +1,10 @@
 import type { Lesson } from "~/features/reading/publication";
 import type { Course } from "./outline";
 
+interface Facet {
+  count?: number;
+}
+
 export interface Collection {
   items: Lesson[];
   total: number;
@@ -8,8 +12,8 @@ export interface Collection {
   pageSize: number;
   facets: {
     courses: Course[];
-    kinds: { kind: string }[];
-    areas: { area: string }[];
+    kinds: (Facet & { kind: string })[];
+    areas: (Facet & { area: string })[];
   };
 }
 
@@ -29,3 +33,12 @@ export const kinds: Record<string, string> = {
   unit: "Guia de unidade",
   strategy: "Estratégia de prova",
 };
+
+export function lessonLabel(lessons: Lesson[], strategy?: boolean) {
+  const [single, plural] = strategy ? ["estratégia", "estratégias"] : ["aula", "aulas"];
+  const label = lessons.length === 1 ? single : plural;
+  const base =
+    !strategy && lessons.length > 0 && lessons.every((l) => l.kind === "base");
+
+  return base ? `${label} base` : label;
+}

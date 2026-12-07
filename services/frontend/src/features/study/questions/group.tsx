@@ -19,6 +19,7 @@ export function QuestionGroup({
   result,
 }: Props) {
   const explanation = result?.explanation;
+
   return (
     <fieldset disabled={disabled}>
       <legend>Questão {number}</legend>

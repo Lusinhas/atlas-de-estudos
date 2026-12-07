@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 import { lesson } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
@@ -28,6 +28,7 @@ test("a linha de aula preserva duração, título completo e progresso", async (
       await expect(time).toHaveAttribute("datetime", "PT18M");
 
       const marker = row.locator("b").first();
+      await settle(page);
       const number = await marker.boundingBox();
       const duration = await time.boundingBox();
       const box = await name.boundingBox();
@@ -48,14 +49,14 @@ test("a linha de aula preserva duração, título completo e progresso", async (
         .toBe(page.viewportSize()?.width);
 
       if (title === example) {
-        await expect(marker).toHaveCSS("color", "rgb(57, 88, 121)");
+        await expect(marker).toHaveCSS("color", "rgb(138, 148, 171)");
         await row.getByRole("button", { name: /^Concluir:/ }).click();
       }
 
-      await expect(marker).toHaveCSS("color", "rgb(35, 93, 81)");
+      await expect(marker).toHaveCSS("color", "rgb(79, 211, 138)");
       const completed = row.getByRole("button", { name: /^Reabrir:/ });
       await expect(completed).toHaveAttribute("aria-pressed", "true");
-      await expect(completed).toHaveCSS("background-color", "rgb(53, 118, 95)");
+      await expect(completed).toHaveCSS("background-color", "rgb(15, 38, 25)");
       if (title === long && (page.viewportSize()?.width ?? 0) <= 720) {
         await name.tap();
       } else {
@@ -68,3 +69,13 @@ test("a linha de aula preserva duração, título completo e progresso", async (
     await closeBrowser(page, site);
   }
 });
+
+async function settle(page: Page) {
+  await page.evaluate(async () => {
+    const moving = document
+      .getAnimations()
+      .filter((animation) => animation.effect?.getComputedTiming().endTime !== Infinity);
+
+    await Promise.allSettled(moving.map((animation) => animation.finished));
+  });
+}

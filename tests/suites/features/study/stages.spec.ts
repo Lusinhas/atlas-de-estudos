@@ -16,7 +16,6 @@ test("a escolha de etapa acompanha o progresso e responde ao teclado", async ({
 
   const choice = page.getByRole("combobox", { name: "Escolher etapa" });
   const progress = page.getByRole("progressbar", { name: "Seu progresso" });
-  const arrow = page.locator(".st-progress .pr-select svg");
   await expect(choice.getByRole("option")).toHaveCount(2);
   await page
     .getByRole("button", { name: /^Concluir:/ })
@@ -25,12 +24,7 @@ test("a escolha de etapa acompanha o progresso e responde ao teclado", async ({
   await expect(progress).toHaveAttribute("value", "1");
 
   const field = await bounds(choice);
-  const icon = await bounds(arrow);
   const bar = await bounds(progress);
-  expect(Math.abs(icon.y + icon.height / 2 - field.y - field.height / 2)).toBeLessThan(
-    1,
-  );
-  expect(icon.x + icon.width).toBeLessThan(field.x + field.width);
   expect(field.height).toBeGreaterThanOrEqual(44);
 
   if ((page.viewportSize()?.width ?? 0) <= 720) {
@@ -46,8 +40,8 @@ test("a escolha de etapa acompanha o progresso e responde ao teclado", async ({
   await expect(progress).toHaveAttribute("value", "1");
 
   await page.emulateMedia({ forcedColors: "active" });
-  await expect(arrow).toBeHidden();
   await expect(choice).toHaveCSS("appearance", "auto");
+  await expect(choice).toHaveCSS("background-image", "none");
   await choice.focus();
   await choice.press("ArrowUp");
   await expect(page).toHaveURL(/\?etapa=medicao$/);

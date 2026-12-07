@@ -1,62 +1,68 @@
 import { Fragment, type ReactNode } from "react";
-import { Illustration } from "~/ui/elements";
+import { PageHeader } from "~/ui/elements";
 
-export function Trail({ items }: { items: [string, string?][] }) {
+export { ButtonLink as Link } from "~/ui/elements";
+
+type Step = [string, string?];
+
+export function Trail({ items }: { items: Step[] }) {
+  const last = items.length - 1;
+
   return (
-    <nav aria-label="Caminho da página" className="st-trail">
+    <nav aria-label="Caminho da página" className="crumb st-trail">
       {items.map(([text, href], index) => (
         <Fragment key={href ?? text}>
           {index > 0 && <span aria-hidden="true">/</span>}
-          {href ? <a href={href}>{text}</a> : <span>{text}</span>}
+          {href ? (
+            <a href={href}>{text}</a>
+          ) : (
+            <span aria-current={index === last ? "page" : undefined}>{text}</span>
+          )}
         </Fragment>
       ))}
     </nav>
   );
 }
-interface HeroProps {
+
+interface OpeningProps {
   title: string;
   description: string;
-  image: string;
-  large?: boolean;
+  image?: string;
+  area: "study" | "training";
+  eyebrow: string;
+  facts?: string[];
   children?: ReactNode;
 }
 
-export function Banner({ title, description, image, large, children }: HeroProps) {
+export function Banner({ facts = [], children, ...heading }: OpeningProps) {
   return (
-    <header className={`st-banner${large ? " st-large" : ""}`}>
-      <div>
-        <h1>{title}</h1>
-        <p>{description}</p>
-        {children}
-      </div>
-      <Illustration key={image} src={image} />
-    </header>
+    <PageHeader {...heading}>
+      {!!facts.length && (
+        <div className="meta st-facts">
+          {facts.map((fact) => (
+            <span key={fact}>{fact}</span>
+          ))}
+        </div>
+      )}
+      {children && <div className="actions">{children}</div>}
+    </PageHeader>
   );
 }
 
-export function Section({ title, children }: { title: string; children: ReactNode }) {
+interface SectionProps {
+  title: string;
+  meta?: ReactNode;
+  children: ReactNode;
+}
+
+export function Section({ title, meta, children }: SectionProps) {
   return (
     <section className="st-section">
-      <header>
+      <header className="section-head">
         <h2>{title}</h2>
+        {meta && <p>{meta}</p>}
       </header>
       {children}
     </section>
-  );
-}
-
-export function Link({
-  href,
-  children,
-  primary,
-}: {
-  href: string;
-  children: ReactNode;
-  primary?: boolean;
-}) {
-  return (
-    <a className={`st-btn${primary ? " st-primary" : ""}`} href={href}>
-      {children}
-    </a>
   );
 }
