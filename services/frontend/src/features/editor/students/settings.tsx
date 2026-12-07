@@ -80,15 +80,16 @@ function Policy({ name, settings }: { name: Setting; settings: Settings }) {
 
   return (
     <div className="policy-row" data-locked={locked || undefined}>
-      <input
-        id={name}
-        type="checkbox"
-        name={name}
-        defaultChecked={forced ?? settings[name]}
-        disabled={locked}
-        aria-describedby={`${name}-details`}
-      />
-      <label htmlFor={name}>{policy.label}</label>
+      <label>
+        <input
+          type="checkbox"
+          name={name}
+          defaultChecked={forced ?? settings[name]}
+          disabled={locked}
+          aria-describedby={`${name}-details`}
+        />
+        <span>{policy.label}</span>
+      </label>
       {locked && <span className="tag warning">Definido pelo ambiente</span>}
       <p id={`${name}-details`}>{details}</p>
     </div>
