@@ -11,17 +11,17 @@ export function nextStep(
   stages: Stage[],
   done: Set<string>,
   path: string,
-) {
+): Step {
   const pending = (entry: Stage) => entry.items?.find((item) => !done.has(item.id));
   const current = pending(stage);
 
   if (current) {
+    const { title, href } = destination(current);
     const started = stages.some((entry) =>
       entry.items?.some((item) => done.has(item.id)),
     );
-    const label = started ? "Continuar treino" : "Começar treino";
 
-    return { label, href: destination(current).href };
+    return { label: `${started ? "Continuar treino" : "Começar"}: ${title}`, href };
   }
 
   const later = stages.slice(stages.indexOf(stage) + 1).find(pending);

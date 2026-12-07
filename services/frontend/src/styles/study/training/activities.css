@@ -1,82 +1,81 @@
-.st-group svg {
-  color: var(--area);
+.st-checklist > .st-bar > h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.st-checklist-note {
+  padding: var(--space-3) var(--space-5);
+  border-bottom: 1px solid var(--line);
+  background: var(--sunken);
+}
+
+.st-checklist-group {
+  padding: var(--space-3) var(--space-5) var(--space-1);
+  color: var(--text-faint);
+  font: var(--weight-strong) var(--size-small) / 1.3 var(--font-ui);
+}
+
+.st-checklist-group + .st-rows {
+  border-top: 0;
 }
 
 .st-activity {
   display: grid;
-  grid-template: "state index text go" auto / 7.5rem 2rem minmax(0, 1fr) auto;
+  grid-template-columns: 44px minmax(0, 1fr);
   align-items: center;
-  gap: var(--space-2) var(--space-4);
+  gap: var(--space-3);
   min-height: 64px;
-  padding: var(--space-3) var(--space-5);
-  transition: background-color var(--tint-time) var(--ease-out);
-}
-
-.st-activity[data-visitor] {
-  grid-template: "index text go" auto / 2rem minmax(0, 1fr) auto;
-}
-
-.st-activity:hover {
-  background: var(--sunken);
-}
-
-.st-activity-state {
-  display: flex;
-  grid-area: state;
+  padding: var(--space-1) var(--space-5) var(--space-1) var(--space-3);
 }
 
 .st-activity > .st-index {
-  grid-area: index;
-  min-width: 28px;
-  height: 28px;
+  justify-self: center;
+}
+
+.st-activity-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 56px;
+  margin-inline-end: calc(-1 * var(--space-5));
+  padding: var(--space-2) var(--space-5) var(--space-2) var(--space-1);
   border-radius: var(--radius-m);
-  background: var(--sunken);
-  transition:
-    color var(--tint-time) var(--ease-out),
-    background-color var(--tint-time) var(--ease-out);
-}
-
-[data-done] .st-activity > .st-index {
-  background: var(--success-surface);
-  color: var(--success);
-}
-
-.st-activity > .st-text {
-  grid-area: text;
-}
-
-.st-activity > .st-go {
-  grid-area: go;
-}
-
-.st-text > .st-title {
   color: var(--text);
+  text-decoration: none;
+}
+
+.st-activity-link:hover {
+  background: var(--overlay);
+}
+
+.st-activity-link > .icon {
+  color: var(--text-faint);
+  transition:
+    translate var(--duration-quick) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.st-activity-link:hover > .icon {
+  color: var(--text);
+  translate: 3px 0;
+}
+
+.st-activity-link:focus-visible {
+  outline-offset: -2px;
+}
+
+.st-activity .st-text > strong {
   font: var(--weight-strong) var(--size-body) / var(--leading-tight) var(--font-text);
   overflow-wrap: anywhere;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 0.2em;
 }
 
-.st-text > .st-title:hover {
-  color: var(--link-hover);
-  text-decoration-color: currentColor;
-}
-
-[data-done] .st-text > .st-title,
-[data-done] .st-text > strong {
+[data-done] .st-activity .st-text > strong {
   color: var(--text-soft);
 }
 
-.st-text > time {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
-}
-
-.st-text > p {
+.st-activity .st-text > p {
   color: var(--text-soft);
   font-size: var(--size-small);
   line-height: 1.5;
@@ -84,20 +83,11 @@
 
 @media (max-width: 720px) {
   .st-activity {
-    grid-template:
-      "state index text" auto
-      "go go go" auto / auto 1.75rem minmax(0, 1fr);
-    gap: var(--space-2) var(--space-3);
-    padding-inline: var(--space-4);
+    padding-inline: var(--space-2) var(--space-4);
   }
 
-  .st-activity > .st-go {
-    justify-self: end;
-  }
-
-  .st-activity[data-visitor] {
-    grid-template:
-      "index text" auto
-      "go go" auto / 1.75rem minmax(0, 1fr);
+  .st-activity-link {
+    margin-inline-end: calc(-1 * var(--space-4));
+    padding-inline-end: var(--space-4);
   }
 }

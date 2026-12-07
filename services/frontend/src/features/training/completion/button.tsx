@@ -1,6 +1,5 @@
 import { useRef, useState } from "react";
 import { Icon } from "~/ui/elements";
-import { useToggleWidth } from "~/ui/interaction";
 
 interface Props {
   complete: boolean;
@@ -9,11 +8,9 @@ interface Props {
 }
 
 export function ActivityCompletion({ complete, description, toggle }: Props) {
-  const { control, prepare, reset } = useToggleWidth(complete);
   const writing = useRef(false);
   const [saving, setSaving] = useState(false);
   const [interacted, setInteracted] = useState(false);
-  const label = complete ? "Concluída" : "Concluir";
 
   async function activate() {
     if (writing.current) {
@@ -21,13 +18,11 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
     }
 
     writing.current = true;
-    prepare();
     setSaving(true);
     setInteracted(true);
+
     try {
-      if (!(await toggle())) {
-        reset();
-      }
+      await toggle();
     } finally {
       writing.current = false;
       setSaving(false);
@@ -35,21 +30,17 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
   }
 
   return (
-    <button
-      ref={control}
-      type="button"
-      className="button small st-toggle"
-      aria-pressed={complete}
-      aria-busy={saving}
-      aria-disabled={saving}
-      data-motion={interacted || undefined}
-      aria-label={`${label}: ${description}`}
-      onClick={activate}
-    >
-      <span className="st-check" aria-hidden="true">
+    <label className="st-check" data-motion={interacted || undefined}>
+      <input
+        type="checkbox"
+        checked={complete}
+        aria-label={`Concluir: ${description}`}
+        aria-busy={saving || undefined}
+        onChange={() => void activate()}
+      />
+      <span className="st-check-mark" aria-hidden="true">
         <Icon name="correct" size={16} />
       </span>
-      {label}
-    </button>
+    </label>
   );
 }

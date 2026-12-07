@@ -54,6 +54,22 @@
   margin-top: var(--space-2);
 }
 
+.st-cover-progress {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: min(100%, 26rem);
+  margin-top: var(--space-1);
+  color: var(--text-soft);
+  font: var(--size-small) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.st-cover-progress b {
+  color: var(--text);
+}
+
 .st-cover-actions {
   display: grid;
   justify-items: stretch;

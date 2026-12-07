@@ -14,25 +14,25 @@ test("o treino indica como continuar e conta o progresso de cada etapa", async (
   await publishFollowingLesson(site);
   await enrol(page, site);
   await page.goto(`${site.origin}/treinos/matematica`);
-  const head = page.locator(".masthead");
+  const head = page.locator(".st-cover");
   const stages = page.getByRole("navigation", { name: "Etapas do treino" });
   const current = stages.getByRole("link", { name: /^Medição/ });
 
-  await expect(head.getByRole("link", { name: "Começar treino" })).toHaveAttribute(
-    "href",
-    reading,
-  );
+  await expect(
+    head.getByRole("link", { name: "Começar: Unidades do desenho" }),
+  ).toHaveAttribute("href", reading);
   await expect(current).toHaveAccessibleName(/0 de 2 atividades concluídas$/);
 
-  await page.getByRole("button", { name: /^Concluir: .*Unidades do desenho$/ }).click();
-  await expect(head.getByRole("link", { name: "Continuar treino" })).toHaveAttribute(
-    "href",
-    following,
-  );
-  await expect(head.locator(".st-data")).toContainText("Concluído50%");
+  await page
+    .getByRole("checkbox", { name: /^Concluir: .*Unidades do desenho$/ })
+    .check();
+  await expect(
+    head.getByRole("link", { name: "Continuar treino: Medir um trajeto" }),
+  ).toHaveAttribute("href", following);
+  await expect(head.locator(".st-cover-progress")).toContainText("1 de 2 atividades");
   await expect(current).toHaveAccessibleName(/1 de 2 atividades concluídas$/);
 
-  await page.getByRole("button", { name: /^Concluir: .*Medir um trajeto$/ }).click();
+  await page.getByRole("checkbox", { name: /^Concluir: .*Medir um trajeto$/ }).check();
   await expect(
     head.getByRole("link", { name: "Escolher outro treino" }),
   ).toHaveAttribute("href", "/treinos");

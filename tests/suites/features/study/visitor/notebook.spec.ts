@@ -35,15 +35,15 @@ test("o visitante estuda sem gravar e encontra como entrar em cada página", asy
 
   await page.goto(routes.curso);
   const rail = page.getByRole("complementary", { name: "Sobre o curso" });
-  await expect(rail).toContainText(note);
+  await expect(rail).toContainText("Entre para acompanhar seu progresso.");
   await expect(rail.getByRole("progressbar")).toHaveCount(0);
 
   await page.goto(routes.matematica);
-  await expect(page.getByRole("button", { name: /^Concluir:/ })).toHaveCount(0);
-  await expect(page.getByRole("region", { name: "Progresso e etapas" })).toContainText(
-    note,
+  await expect(page.getByRole("checkbox", { name: /^Concluir:/ })).toHaveCount(0);
+  await expect(page.getByRole("region", { name: "Medição" })).toContainText(
+    "Entre para marcar o que você já fez neste treino.",
   );
-  await expect(page.locator(".masthead .st-data dt")).toHaveText([
+  await expect(page.locator(".st-cover .st-data dt")).toHaveText([
     "Etapas",
     "Atividades",
   ]);
@@ -71,7 +71,7 @@ signed(
       page.getByRole("progressbar", { name: "Aulas concluídas" }),
     ).toBeVisible();
     await page.goto(`${site.origin}${routes.matematica}`);
-    await expect(page.getByRole("button", { name: /^Concluir:/ })).toHaveCount(1);
+    await expect(page.getByRole("checkbox", { name: /^Concluir:/ })).toHaveCount(1);
     await expect(
       page.getByRole("progressbar", { name: "Seu progresso" }),
     ).toBeVisible();

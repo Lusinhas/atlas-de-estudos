@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import type { Course } from "~/features/study/course";
-import { Blank, Data, Panel } from "~/features/study/layout";
+import { Blank, CourseIcon, Data, Meter, Panel } from "~/features/study/layout";
 import { places } from "~/features/study/routing";
 import { introductions } from "~/features/training/directory/copy";
 import {
@@ -11,7 +11,7 @@ import {
   useCourseProgress,
 } from "~/features/training/stages";
 import { Icon, Toast } from "~/ui/elements";
-import { Crumb, PageHeader } from "~/ui/page";
+import { Crumb } from "~/ui/page";
 import { Activities } from "./activities";
 import { Overview } from "./overview";
 
@@ -31,27 +31,13 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
   const sections = useMemo(() => groupedActivities(stage?.items), [stage]);
   const progress = useCourseProgress(stages, url.pathname);
   const path = url.pathname;
+  const { done, member } = progress;
 
   return (
     <>
       <Crumb trail={[places.training, { label: track.title }]} />
-      <Head
-        track={track}
-        stages={stages}
-        stage={stage}
-        done={progress.done}
-        path={path}
-        member={progress.member}
-      />
-      {stage && (
-        <Overview
-          path={path}
-          stage={stage}
-          stages={stages}
-          done={progress.done}
-          member={progress.member}
-        />
-      )}
+      <Head {...{ track, stages, stage, done, path, member }} />
+      {stage && <Overview {...{ path, stage, stages, done, member }} />}
       {progress.unavailable && (
         <p role="status" className="notice warning">
           O progresso não pôde ser carregado.
@@ -73,33 +59,42 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
 }
 
 function Head({ track, stages, stage, done, path, member }: HeadProps) {
-  const total = track.itemCount ?? 0;
-  const share = total ? Math.min(100, Math.round((done.size / total) * 100)) : 0;
+  const total = stages.reduce((sum, entry) => sum + (entry.items?.length ?? 0), 0);
   const step = stage && nextStep(stage, stages, done, path);
   const facts: [string, string][] = [
     ["Etapas", String(track.stageCount ?? stages.length)],
     ["Atividades", String(total)],
-    ...(member ? [["Concluído", `${share}%`] as [string, string]] : []),
   ];
 
   return (
-    <PageHeader
-      area="training"
-      title={track.title}
-      description={introduction(track)}
-      actions={
-        step && (
-          <a className="button primary" href={step.href}>
+    <header className="st-cover">
+      <span className="st-cover-icon" aria-hidden="true">
+        <CourseIcon course={track} size={64} />
+      </span>
+      <div className="st-cover-copy">
+        <h1>{track.title}</h1>
+        <p>{introduction(track)}</p>
+        <Data items={facts} />
+        {member && (
+          <div className="st-cover-progress">
+            <Meter label="Seu progresso" value={done.size} max={total} />
+            <span>
+              <b>{done.size}</b> de {total} {total === 1 ? "atividade" : "atividades"}
+            </span>
+          </div>
+        )}
+      </div>
+      {step && (
+        <div className="st-cover-actions">
+          <a className="button primary st-resume" href={step.href} title={step.label}>
             <span key={step.label} className="arrive">
               {step.label}
             </span>
             <Icon name="arrow" size={16} />
           </a>
-        )
-      }
-    >
-      <Data items={facts} />
-    </PageHeader>
+        </div>
+      )}
+    </header>
   );
 }
 

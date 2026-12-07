@@ -62,13 +62,13 @@
 
 .st-meter::-webkit-progress-value {
   border-radius: var(--radius-s);
-  background: var(--area);
+  background: var(--accent);
   transition: inline-size var(--duration-slow) var(--ease-snap);
 }
 
 .st-meter::-moz-progress-bar {
   border-radius: var(--radius-s);
-  background: var(--area);
+  background: var(--accent);
 }
 
 .st-resume > span {

@@ -28,9 +28,10 @@ test("a questão do treino mantém o título legível e a conclusão reversível
 
     const name = page.getByText(title, { exact: true });
     const row = page.getByRole("listitem").filter({ has: name });
-    const solve = row.getByRole("link", { name: "Resolver" });
-    const complete = row.getByRole("button", { name: /^Concluir:/ });
+    const solve = row.getByRole("link", { name: title });
+    const complete = row.getByRole("checkbox", { name: /^Concluir: Resolver/ });
     await expect(row.getByText("Unesp 2025 · Questão 83")).toBeVisible();
+    await expect(row.getByText("Questão", { exact: true })).toBeVisible();
     await expect(name).toBeVisible();
     expect(
       await name.evaluate(
@@ -46,11 +47,10 @@ test("a questão do treino mantém o título legível e a conclusão reversível
     await page.keyboard.press("Shift+Tab");
     await expect(complete).toBeFocused();
     await complete.press("Space");
-    const completed = row.getByRole("button", { name: /^Concluída:/ });
-    await expect(completed).toHaveAttribute("aria-pressed", "true");
+    await expect(complete).toBeChecked();
     await page.reload();
-    await completed.click();
-    await expect(complete).toHaveAttribute("aria-pressed", "false");
+    await complete.click();
+    await expect(complete).not.toBeChecked();
     await solve.focus();
     await solve.press("Enter");
     await expect(page).toHaveURL(new URL(`/questoes/${question}`, site.origin).href);

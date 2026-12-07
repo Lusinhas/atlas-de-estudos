@@ -4,10 +4,7 @@ import { resolved } from "~/features/study/support/tokens";
 import { lesson } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
-const faint = "var(--text-faint)";
-const success = "var(--success)";
-
-test("a linha de aula preserva duração, título completo e progresso", async ({
+test("a atividade do treino é uma linha de lista com a conclusão em caixa circular", async ({
   page,
 }) => {
   const site = await fixture();
@@ -29,45 +26,30 @@ test("a linha de aula preserva duração, título completo e progresso", async (
       const name = page.getByRole("link", { name: title, exact: true });
       const row = page.getByRole("listitem").filter({ has: name });
       const time = row.locator("time");
-      await expect(name).toHaveAttribute("title", title);
+      const check = row.getByRole("checkbox", { name: /^Concluir: Ler aula/ });
+      await expect(row.getByText(title, { exact: true })).toHaveAttribute(
+        "title",
+        title,
+      );
       await expect(time).toHaveText("18 min de leitura");
       await expect(time).toHaveAttribute("datetime", "PT18M");
-
-      const marker = row.locator("b").first();
+      await expect(row.getByText("Ler aula", { exact: true })).toHaveCount(0);
       await settle(page);
-      const number = await marker.boundingBox();
-      const duration = await time.boundingBox();
-      const box = await name.boundingBox();
-      if (!number || !duration || !box) {
-        throw new Error("A linha precisa mostrar número, título e duração.");
-      }
-
-      const center = (box.y + duration.y + duration.height) / 2;
-      expect(Math.abs(center - number.y - number.height / 2)).toBeLessThan(1);
-      expect(box.y + box.height).toBeLessThanOrEqual(duration.y);
-      expect(Math.abs(box.x - duration.x)).toBeLessThan(1);
-      const titleFits = await name.evaluate(
-        (link) => link.scrollWidth <= link.clientWidth,
-      );
-      expect(titleFits).toBe(true);
-      await expect
-        .poll(() => page.evaluate(() => document.documentElement.scrollWidth))
-        .toBe(page.viewportSize()?.width);
+      await expectAligned(page, row, name);
 
       if (title === example) {
-        await expect(marker).toHaveCSS("color", await resolved(page, "color", faint));
-        await row.getByRole("button", { name: /^Concluir:/ }).click();
+        await expect(check).not.toBeChecked();
+        await check.check();
       }
 
-      await expect(marker).toHaveCSS("color", await resolved(page, "color", success));
-      const completed = row.getByRole("button", { name: /^Concluída:/ });
-      await expect(completed).toHaveText("Concluída");
-      await expect(completed).toHaveAttribute("aria-pressed", "true");
-      await expect(completed).toHaveCSS(
-        "background-color",
-        await resolved(page, "background-color", "var(--success-surface)"),
+      await expect(check).toBeChecked();
+      await expect(row.getByText("Concluída", { exact: true })).toBeVisible();
+      await expect(row.getByText(title, { exact: true })).toHaveCSS(
+        "color",
+        await resolved(page, "color", "var(--text-soft)"),
       );
-      await expectApart(completed, name, row.getByRole("link", { name: "Ler aula" }));
+      await expectApart(row.locator(".st-check"), name);
+
       if (title === long && (page.viewportSize()?.width ?? 0) <= 720) {
         await name.tap();
       } else {
@@ -81,17 +63,32 @@ test("a linha de aula preserva duração, título completo e progresso", async (
   }
 });
 
-async function expectApart(toggle: Locator, title: Locator, read: Locator) {
-  const [state, name, link] = await Promise.all(
-    [toggle, title, read].map((item) => item.boundingBox()),
-  );
+async function expectAligned(page: Page, row: Locator, name: Locator) {
+  const check = await row.locator(".st-check").boundingBox();
+  const title = await name.boundingBox();
 
-  if (!state || !name || !link) {
-    throw new Error("A linha precisa mostrar a conclusão, o título e o link.");
+  if (!check || !title) {
+    throw new Error("A linha precisa mostrar a conclusão e o título.");
   }
 
-  expect(state.x + state.width).toBeLessThanOrEqual(name.x);
-  expect(link.x).toBeGreaterThan(state.x + state.width + 96);
+  expect(check.width).toBeGreaterThanOrEqual(44);
+  expect(check.height).toBeGreaterThanOrEqual(44);
+  expect(
+    Math.abs(check.y + check.height / 2 - (title.y + title.height / 2)),
+  ).toBeLessThan(12);
+  await expect
+    .poll(() => page.evaluate(() => document.documentElement.scrollWidth))
+    .toBe(page.viewportSize()?.width);
+}
+
+async function expectApart(check: Locator, link: Locator) {
+  const [box, row] = await Promise.all([check.boundingBox(), link.boundingBox()]);
+
+  if (!box || !row) {
+    throw new Error("A linha precisa mostrar a conclusão e o link.");
+  }
+
+  expect(box.x + box.width).toBeLessThanOrEqual(row.x + 1);
 }
 
 async function settle(page: Page) {

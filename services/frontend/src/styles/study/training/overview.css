@@ -2,137 +2,94 @@
   width: fit-content;
 }
 
-.st-stepper {
-  display: grid;
-  gap: var(--space-3);
-}
-
-.st-stepper-head {
+.st-stages > ol {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2) var(--space-6);
-}
-
-.st-stepper-head > h2 {
-  font-size: var(--size-title);
-}
-
-.st-stepper-tally {
-  display: flex;
-  flex: 0 1 22rem;
-  align-items: center;
-  gap: var(--space-3);
-  color: var(--text-soft);
-  font: var(--size-label) / 1.3 var(--font-ui);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
-.st-stepper-tally b {
-  color: var(--text);
-  font-weight: var(--weight-strong);
-}
-
-.st-stepper-list {
-  display: grid;
-  grid-auto-columns: minmax(11rem, 1fr);
-  grid-auto-flow: column;
-  gap: var(--space-2);
+  gap: var(--space-1);
+  width: fit-content;
+  max-width: 100%;
   margin: 0;
-  padding: 0;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--sunken);
   list-style: none;
 }
 
-.st-stepper-list a {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+.st-stages a {
+  display: flex;
   align-items: center;
-  gap: var(--space-3);
-  min-height: 52px;
-  padding: var(--space-2) var(--space-4) var(--space-2) var(--space-2);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
+  gap: var(--space-2);
+  min-height: var(--control-compact);
+  padding: 0 var(--space-3) 0 var(--space-1);
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.st-stages a:hover {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.st-stages a[aria-current] {
   background: var(--surface);
   box-shadow: var(--depth-key);
-  color: var(--text-soft);
-  text-decoration: none;
-}
-
-.st-stepper-list a:hover {
-  border-color: var(--line-strong);
   color: var(--text);
 }
 
-.st-stepper-list a[aria-current] {
-  border-color: var(--area-line);
-  background: var(--area-surface);
-  color: var(--text);
+.st-stages a:focus-visible {
+  outline-offset: -2px;
 }
 
-.st-stepper-list a:focus-visible {
-  outline-offset: 2px;
-}
-
-.st-stepper-number {
+.st-stages-number {
   display: grid;
   place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: var(--radius-m);
-  background: var(--sunken);
-  color: var(--text-faint);
-  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
+  min-width: 24px;
+  height: 24px;
+  border-radius: var(--radius-s);
+  background: var(--overlay);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
 }
 
-[aria-current] > .st-stepper-number {
-  background: var(--area);
+[aria-current] > .st-stages-number {
+  background: var(--accent);
   color: var(--accent-ink);
 }
 
-[data-done] > .st-stepper-number {
+[data-done] > .st-stages-number {
   background: var(--success-surface);
   color: var(--success);
 }
 
-.st-stepper-title {
-  overflow: hidden;
-  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.st-stepper-count {
+.st-stages-count {
   color: var(--text-faint);
   font: var(--size-small) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 720px) {
-  .st-stepper-tally {
-    flex-basis: 100%;
-  }
-
-  .st-stepper-list {
-    grid-auto-columns: minmax(10rem, 80%);
-    margin-inline: calc(-1 * var(--page-gutter));
-    padding: 2px var(--page-gutter) var(--space-1);
+  .st-stages > ol {
+    flex-wrap: nowrap;
+    width: auto;
     overflow-x: auto;
     overscroll-behavior-inline: contain;
-    scroll-padding-inline: var(--page-gutter);
     scroll-snap-type: inline proximity;
     scrollbar-width: none;
   }
 
-  .st-stepper-list > li {
+  .st-stages li {
+    flex: none;
     scroll-snap-align: start;
   }
 }
 
 @media (forced-colors: active) {
-  .st-stepper-list a[aria-current] {
+  .st-stages a[aria-current] {
     outline: 2px solid CanvasText;
     outline-offset: -2px;
   }
