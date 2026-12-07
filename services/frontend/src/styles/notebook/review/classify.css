@@ -1,0 +1,56 @@
+.nb-classify {
+  --disclosure-duration: var(--duration-slow);
+  --disclosure-easing: var(--ease-out);
+}
+
+.nb-classify > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-compact);
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-m);
+  color: var(--link);
+  font: var(--weight-strong) var(--text-small) / 1.2 var(--font-text);
+  list-style: none;
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out);
+}
+
+.nb-classify > summary::-webkit-details-marker {
+  display: none;
+}
+
+.nb-classify > summary:hover {
+  background: var(--overlay);
+  color: var(--link-hover);
+}
+
+.nb-classify > summary > svg {
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.nb-classify[open] > summary > svg {
+  transform: rotate(180deg);
+}
+
+.nb-classify-body {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.nb-classify-body > label {
+  display: grid;
+  width: min(100%, 22rem);
+}
+
+.nb-classify-body .actions {
+  gap: var(--space-2);
+}

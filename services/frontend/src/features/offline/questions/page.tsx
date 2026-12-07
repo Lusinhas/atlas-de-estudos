@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { saveAttempt } from "~/features/notebook/local";
 import { Notice, useTask } from "~/features/notebook/shared";
+import type { Question } from "~/features/offline";
 import {
   Figures,
   type Gallery,
   Material,
   unplaced,
-} from "~/features/notebook/shared/figures";
-import type { Question } from "~/features/offline";
+} from "~/features/offline/reader/figures";
 import { AtlasIcon, PanelSummary, Toast } from "~/ui/elements";
 
 import { Resolution, Support } from "./support";

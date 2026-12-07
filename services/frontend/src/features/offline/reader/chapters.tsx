@@ -1,13 +1,8 @@
-import {
-  Figures,
-  type Gallery,
-  Material,
-  unplaced,
-} from "~/features/notebook/shared/figures";
 import type { Packet } from "~/features/offline/storage";
 import { type Chapter, Examples, partition } from "~/features/reading/content";
 import type { Block } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
+import { Figures, type Gallery, Material, unplaced } from "./figures";
 
 export function Chapters({ packet, images }: { packet: Packet; images: Gallery }) {
   const { lesson, study = {}, assets } = packet.lesson;

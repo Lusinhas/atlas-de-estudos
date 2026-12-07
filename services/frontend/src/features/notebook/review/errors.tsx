@@ -1,45 +1,71 @@
-import { listAttempts } from "~/features/notebook/local";
-import { Notice, useLoad } from "~/features/notebook/shared";
-import { ButtonLink, Illustration } from "~/ui/elements";
+import { useEffect, useRef } from "react";
+import { type Attempt, listAttempts } from "~/features/notebook/local";
+import { Notice, Pending, useLoad, useTask } from "~/features/notebook/shared";
+import { AtlasIcon, ButtonLink, Illustration, Toast } from "~/ui/elements";
 import { Mistake } from "./mistake";
 import { Counts } from "./reasons";
 
 export function Errors() {
-  const { value, error } = useLoad(listAttempts, []);
-  const marked = value.filter((row) => row.reason);
+  const { value, error } = useLoad<Attempt[] | null>(listAttempts, null);
+  const marked = value?.filter((row) => row.reason) ?? [];
+  const heading = useRef<HTMLHeadingElement>(null);
+  const count = useRef(marked.length);
+  const task = useTask();
+
+  useEffect(() => {
+    const lost =
+      marked.length < count.current && document.activeElement === document.body;
+    count.current = marked.length;
+
+    if (lost) {
+      heading.current?.focus({ preventScroll: true });
+    }
+  }, [marked.length]);
 
   return (
-    <section>
+    <>
       <Notice text={error} />
-      {marked.length ? (
+      {value === null ? (
+        !error && <Pending label="Abrindo o caderno de erros…" />
+      ) : marked.length ? (
         <>
           <Counts items={marked} />
-          <div className="nb-section">
-            <h2>Questões classificadas</h2>
-            <span>
-              {marked.length} {marked.length === 1 ? "questão" : "questões"}
-            </span>
-          </div>
-          <div className="nb-records">
-            {marked.map((item) => (
-              <Mistake key={item.questionId} attempt={item} />
-            ))}
-          </div>
+          <section className="nb-mistakes" aria-labelledby="nb-mistakes-title">
+            <div className="section-head">
+              <h2 id="nb-mistakes-title" ref={heading} tabIndex={-1}>
+                Questões classificadas
+              </h2>
+              <p>
+                {marked.length} {marked.length === 1 ? "questão" : "questões"}
+              </p>
+            </div>
+            <div className="list nb-list">
+              {marked.map((item) => (
+                <Mistake key={item.questionId} attempt={item} page={task} />
+              ))}
+            </div>
+          </section>
         </>
       ) : (
-        <div className="nb-empty">
-          <div className="nb-illustration">
-            <Illustration src="/art/sections/notebook-empty.png" />
-          </div>
-          <div>
-            <h2>Nenhuma questão classificada</h2>
-            <p>
-              Após errar uma questão, registre o motivo da resposta para retomá-la aqui.
-            </p>
-            <ButtonLink href="/questoes">Praticar questões</ButtonLink>
-          </div>
-        </div>
+        <section className="panel empty nb-empty" aria-labelledby="nb-errors-empty">
+          <Illustration
+            src="/art/sections/notebook-empty.png"
+            as="div"
+            className="nb-art"
+          />
+          <h2 id="nb-errors-empty" ref={heading} tabIndex={-1}>
+            Nenhuma questão classificada
+          </h2>
+          <p>
+            Após errar uma questão, registre o motivo da resposta para retomá-la aqui.
+          </p>
+          <ButtonLink primary href="/questoes">
+            <AtlasIcon name="question" size={16} />
+            Praticar questões
+          </ButtonLink>
+        </section>
       )}
-    </section>
+      <Toast {...task.notice} />
+    </>
   );
 }

@@ -1,0 +1,81 @@
+.nb-confirm {
+  width: min(32rem, 100vw - 2 * var(--space-4));
+  padding: 0 var(--space-6) var(--space-6);
+}
+
+.nb-confirm::before {
+  content: "Confirmação" / "";
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  margin: 0 calc(-1 * var(--space-6)) var(--space-5);
+  padding: 0 var(--space-4) 0 calc(var(--space-4) + var(--space-4));
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(var(--danger), var(--danger)) no-repeat var(--overlay);
+  background-position: var(--space-4) 50%;
+  background-size: 8px 8px;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.nb-confirm > h2 {
+  overflow-wrap: anywhere;
+}
+
+.nb-confirm > p {
+  margin-top: var(--space-3);
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+  overflow-wrap: anywhere;
+}
+
+.nb-confirm > .notice {
+  margin-top: var(--space-4);
+}
+
+.nb-confirm > .actions {
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.nb-confirm[data-closing] {
+  opacity: 0;
+  translate: 0 6px;
+  pointer-events: none;
+  transition-duration: var(--duration-quick);
+  transition-timing-function: var(--ease-in);
+}
+
+.nb-confirm[data-closing]::backdrop {
+  opacity: 0;
+  transition-duration: var(--duration-quick);
+  transition-timing-function: var(--ease-in);
+}
+
+@media (max-width: 480px) {
+  .nb-confirm {
+    padding-inline: var(--space-4);
+  }
+
+  .nb-confirm::before {
+    margin-inline: calc(-1 * var(--space-4));
+  }
+
+  .nb-confirm > .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nb-confirm > .actions > .button {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nb-confirm[data-closing] {
+    translate: none;
+  }
+}

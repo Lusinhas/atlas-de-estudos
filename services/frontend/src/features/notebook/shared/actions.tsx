@@ -57,12 +57,30 @@ export function useLoad<T>(reader: () => Promise<T>, initial: T) {
   return { value, refresh, error };
 }
 
-export function Notice({ text }: { text: string }) {
+type Tone = "danger" | "success" | "info";
+
+export function Notice({ text, tone = "danger" }: { text: string; tone?: Tone }) {
   return text ? (
-    <p role="status" className="nb-notice">
+    <p role="status" className={`notice nb-notice ${tone}`}>
       {text}
     </p>
   ) : null;
+}
+
+export function Pending({ label }: { label: string }) {
+  return (
+    <div className="list nb-pending" aria-busy="true">
+      <p className="visually-hidden" role="status">
+        {label}
+      </p>
+      {[0, 1, 2].map((row) => (
+        <div className="list-row" key={row}>
+          <span className="skeleton" />
+          <span className="skeleton" />
+        </div>
+      ))}
+    </div>
+  );
 }
 
 export function href(value: unknown) {

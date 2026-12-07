@@ -1,0 +1,51 @@
+.nb-session > .window-title > svg {
+  color: var(--area);
+}
+
+.nb-session-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+}
+
+.nb-session-copy > p {
+  margin-top: var(--space-2);
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.nb-due {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+.nb-due > .list-row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.nb-due-copy {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.nb-due-copy > time {
+  color: var(--text-faint);
+  font: var(--text-micro) / 1.4 var(--font-mono);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 720px) {
+  .nb-session-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nb-session-body > .button {
+    justify-self: stretch;
+  }
+}

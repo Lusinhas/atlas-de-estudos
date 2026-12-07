@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import type { CachedFigure } from "~/features/notebook/shared/figures";
 import type { Packet } from "~/features/offline";
 import { loadPacket, media } from "~/features/offline";
 import { restriction } from "~/features/offline/download/restriction";
+import type { CachedFigure } from "./figures";
 
 const bitmap = new Set([
   "image/avif",

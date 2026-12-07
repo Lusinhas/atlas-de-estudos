@@ -1,0 +1,83 @@
+.nb-fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--duration-slow) var(--ease-out),
+    opacity var(--duration-base) var(--ease-out);
+}
+
+.nb-fold[data-open] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.nb-fold-body {
+  min-height: 0;
+  overflow: clip;
+  overflow-clip-margin: 4px;
+}
+
+.nb-panel {
+  --disclosure-duration: var(--duration-slow);
+  --disclosure-easing: var(--ease-out);
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.nb-panel > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3rem;
+  padding: var(--space-2) var(--space-4);
+  background: var(--raised);
+  color: var(--text);
+  font: var(--weight-strong) var(--text-ui) / 1.35 var(--font-text);
+  list-style: none;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.nb-panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.nb-panel > summary:hover {
+  background: var(--overlay);
+}
+
+.nb-panel > summary:is(:active, [data-pressed]) {
+  background: var(--line-strong);
+}
+
+.nb-panel > summary:focus-visible {
+  outline-offset: -3px;
+}
+
+.nb-panel > summary > svg:last-child {
+  margin-left: auto;
+  color: var(--text-soft);
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.nb-panel > summary > svg:first-child:not(:last-child) {
+  color: var(--area);
+}
+
+.nb-panel > .disclosure-content {
+  border-top: 1px solid var(--line);
+}
+
+.nb-panel[open] > summary > svg:last-child {
+  transform: rotate(180deg);
+}
+
+.nb-panel-body {
+  padding: var(--space-4) var(--space-5) var(--space-5);
+}
+
+.nb-panel-body > * + * {
+  margin-top: var(--space-3);
+}

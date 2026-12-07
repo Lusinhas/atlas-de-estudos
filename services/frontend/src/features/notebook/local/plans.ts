@@ -71,3 +71,18 @@ export async function scheduleReview(questionId: string) {
 
   return steps.length;
 }
+
+export async function relatedQuestion(questionId: string, subject = "") {
+  const query = new URLSearchParams({ subjects: subject, pageSize: "24" });
+  const response = await fetch(`/api/questions?${query}`);
+
+  if (!response.ok) {
+    throw new Error("Não foi possível consultar o banco de questões.");
+  }
+
+  const item = (await response.json()).items?.find(
+    (item: { id: string }) => item.id !== questionId,
+  );
+
+  return item ? `/questoes/${encodeURIComponent(item.id)}` : "";
+}
