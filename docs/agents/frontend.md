@@ -955,7 +955,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/challenge/](../../services/frontend/src/features/training/challenge/)**
 
-- [attempt.ts](../../services/frontend/src/features/training/challenge/attempt.ts) — Grava cada escolha sem desativar as questões, corrige a tentativa sem tirar o foco do botão e guarda o retorno de cada questão até a resposta mudar.
+- [attempt.ts](../../services/frontend/src/features/training/challenge/attempt.ts) — Grava cada escolha sem desativar as questões, corrige a tentativa sem tirar o foco do botão e guarda o retorno de cada questão até a resposta mudar, com a escolha, a correção e as mensagens em funções separadas.
 - [guard.tsx](../../services/frontend/src/features/training/challenge/guard.tsx) — Decide entre a leitura, o desafio surpresa e a pausa a partir do estado do curso e repassa os passos que antecedem a página no caminho.
 - [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
 - [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento, com **Treino surpresa** no fim do caminho, num painel com barra de título, questões na cor dos treinos e a correção na última linha, e informa o acerto de cada questão, o retorno geral e as falhas de gravação.

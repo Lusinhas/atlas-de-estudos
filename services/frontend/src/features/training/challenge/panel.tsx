@@ -15,7 +15,7 @@ interface Props {
 }
 
 export function ChallengePanel({ challenge, session, update, trail }: Props) {
-  const attempt = useAttempt(challenge, session, update);
+  const attempt = useAttempt({ challenge, session, update });
   const { answers, quiz } = challenge;
   const missing = quiz.items.some((item) => !answers[item.id]);
 
