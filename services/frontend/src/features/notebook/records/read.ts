@@ -1,9 +1,10 @@
 import type { Entry } from "~/features/notebook/database";
 import { read, transaction } from "~/features/notebook/database";
-import { active, database } from "~/features/notebook/profile";
+import { startSync } from "~/features/notebook/live";
+import { account, active, database } from "~/features/notebook/profile";
 
 export function snapshot() {
-  return query(async (table, owner) => ({
+  return query({ owner: "", rows: [] }, async (table, owner) => ({
     owner,
     rows: await read<Entry[]>(table.getAll()),
   }));
@@ -14,8 +15,9 @@ export async function entries() {
 }
 
 export function listCollections(...names: string[]) {
-  return query((table) =>
-    Promise.all(names.map((name) => visibleEntries(table, name))),
+  return query(
+    names.map((): Entry[] => []),
+    (table) => Promise.all(names.map((name) => visibleEntries(table, name))),
   );
 }
 
@@ -30,7 +32,7 @@ export async function findEntry(
   field?: string,
   match?: string,
 ) {
-  return query(async (table) => {
+  return query(undefined, async (table) => {
     for (const id of ids) {
       const row: Entry | undefined = await read(table.get([collection, id]));
 
@@ -55,7 +57,16 @@ async function visibleEntries(table: IDBObjectStore, collection: string) {
   return rows.filter((row) => !row.deletedAt);
 }
 
-async function query<T>(load: (table: IDBObjectStore, owner: string) => Promise<T>) {
+async function query<T>(
+  empty: T,
+  load: (table: IDBObjectStore, owner: string) => Promise<T>,
+) {
+  if (!account()) {
+    return empty;
+  }
+
+  startSync();
+
   const db = await database();
 
   return transaction(db, ["meta", "records"], false, async (tx) => {

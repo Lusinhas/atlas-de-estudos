@@ -6,6 +6,7 @@ import {
   useRef,
   useState,
 } from "react";
+import { afterMotion } from "~/ui/motion";
 
 type Props = {
   open: boolean;
@@ -27,7 +28,7 @@ export function Fold({ open, id, className, children }: Props) {
       return;
     }
 
-    return afterTransitions(panel.current, () => setRendered(false));
+    return afterMotion(panel.current, () => setRendered(false));
   }, [open]);
 
   return (
@@ -67,13 +68,7 @@ export function useDialog(
     return () => {
       dialog.removeEventListener("close", closed);
       dialog.close();
-
-      const restore = dialog.dataset.closing !== "confirmed";
-      const target =
-        restore && trigger instanceof HTMLElement && trigger.isConnected
-          ? trigger
-          : fallbackFocus?.current;
-      target?.focus({ preventScroll: true });
+      restore(dialog, trigger, fallbackFocus);
     };
   }, [fallbackFocus]);
 
@@ -85,25 +80,22 @@ export function useDialog(
     }
 
     dialog.dataset.closing = confirmed ? "confirmed" : "true";
-    afterTransitions(dialog, () => dialog.close());
+    afterMotion(dialog, () => dialog.close());
   }
 
   return { ref, close };
 }
 
-export function afterTransitions(element: Element, done: () => void) {
-  let active = true;
-  const running = element
-    .getAnimations()
-    .filter((item) => item.effect?.getComputedTiming().endTime !== Infinity);
+function restore(
+  dialog: HTMLDialogElement,
+  trigger: Element | null,
+  fallbackFocus?: RefObject<HTMLElement | null>,
+) {
+  const back = dialog.dataset.closing !== "confirmed";
+  const target =
+    back && trigger instanceof HTMLElement && trigger.isConnected
+      ? trigger
+      : fallbackFocus?.current;
 
-  void Promise.allSettled(running.map((item) => item.finished)).then(() => {
-    if (active) {
-      done();
-    }
-  });
-
-  return () => {
-    active = false;
-  };
+  target?.focus({ preventScroll: true });
 }

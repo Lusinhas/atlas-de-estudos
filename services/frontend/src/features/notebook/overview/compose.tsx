@@ -26,22 +26,25 @@ export function Compose({ task, close }: Props) {
         }, "Anotação salva.");
       }}
     >
-      <h3 id="nb-compose-title">
-        <Icon name="annotation" size={16} />
-        Escrever uma anotação
-      </h3>
+      <h3 id="nb-compose-title">Nova anotação</h3>
       <label className="nb-field">
         <span className="label">Título</span>
         <input
           ref={first}
           value={title}
           required
+          maxLength={160}
           onChange={(e) => setTitle(e.target.value)}
         />
       </label>
       <label className="nb-field">
         <span className="label">Anotação</span>
-        <textarea value={text} required onChange={(e) => setText(e.target.value)} />
+        <textarea
+          className="nb-ruled"
+          value={text}
+          required
+          onChange={(e) => setText(e.target.value)}
+        />
       </label>
       <div className="actions">
         <button type="submit" className="button primary" disabled={task.busy}>

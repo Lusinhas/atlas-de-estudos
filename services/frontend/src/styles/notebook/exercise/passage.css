@@ -36,8 +36,7 @@
 }
 
 .nb-toggle {
-  display: inline-grid;
-  grid-template-columns: auto auto;
+  display: inline-flex;
   align-items: center;
   gap: var(--space-2);
   color: var(--text-soft);
@@ -45,12 +44,17 @@
   white-space: nowrap;
 }
 
-.nb-toggle > span {
-  grid-area: 1 / 1;
-  justify-self: end;
+.nb-toggle > .swap {
+  justify-items: end;
 }
 
-.nb-support:not([open]) > summary .nb-collapse,
-.nb-support[open] > summary .nb-expand {
+.nb-support:not([open]) > summary .swap > .nb-collapse,
+.nb-support[open] > summary .swap > .nb-expand {
+  opacity: 0;
+  translate: 0 var(--space-1);
   visibility: hidden;
+  transition:
+    opacity var(--duration-quick) var(--ease-in),
+    translate var(--duration-quick) var(--ease-in),
+    visibility 0s var(--duration-quick);
 }

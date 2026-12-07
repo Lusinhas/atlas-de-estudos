@@ -39,7 +39,6 @@ export function Saved({ downloads }: { downloads: Downloads }) {
 function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
   const { cached, saved, task } = downloads;
   const date = new Date(item.savedAt);
-  const ready = cached.get(item.id);
 
   return (
     <li className="nb-download">
@@ -48,7 +47,7 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
       </span>
       <div className="nb-download-copy">
         <h3>{item.title}</h3>
-        <p className="nb-meta">
+        <p className="meta">
           <span>{size(item.bytes)}</span>
           {Number.isFinite(date.getTime()) && (
             <span>
@@ -59,10 +58,10 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
         </p>
       </div>
       <div className="nb-download-actions">
-        <Open id={item.id} ready={ready} />
+        <Open id={item.id} ready={cached.get(item.id)} />
         <button
           type="button"
-          className="button small quiet"
+          className="button small quiet nb-remove"
           disabled={task.busy}
           onClick={() =>
             task.run(async () => {
@@ -71,7 +70,8 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
             }, "Download removido.")
           }
         >
-          Remover download
+          <Icon name="trash" size={16} />
+          Remover<span className="visually-hidden"> download</span>
         </button>
       </div>
     </li>
@@ -81,14 +81,14 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
 function Open({ id, ready }: { id: string; ready?: boolean }) {
   if (ready === undefined) {
     return (
-      <span role="status" className="nb-meta">
+      <span role="status" className="meta">
         Preparando leitor…
       </span>
     );
   }
 
   return (
-    <a className="nb-open" href={readerUrl(id)}>
+    <a className="button small primary" href={readerUrl(id)}>
       {ready ? "Abrir sem rede" : "Abrir aula neste navegador"}
       <Icon name="arrow" size={16} />
     </a>

@@ -2,7 +2,7 @@ import type { Entry } from "~/features/notebook/database";
 import { Box } from "~/features/notebook/layout";
 import type { Step } from "~/features/notebook/local";
 import { Notice } from "~/features/notebook/shared";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Stage } from "./stage";
 
 type Lookup = (id: string) => Entry | undefined;
@@ -28,18 +28,18 @@ export function Plans({ plans, answered, error }: Props) {
           <h3>Nenhuma revisão agendada</h3>
           <p>
             Ao errar uma questão de frações ou porcentagem, ou marcá-la para revisar,
-            você poderá agendar uma retomada.
+            agende a retomada no caderno de erros.
           </p>
-          <ButtonLink primary href="/caderno/erros">
-            <Icon name="error" size={16} />
-            Abrir caderno de erros
-          </ButtonLink>
         </div>
       )}
-      <footer className="nb-foot">
+      <footer className="sheet-foot">
         <a className="button small" href="/caderno?fila=revisao">
           <Icon name="bookmark" size={16} />
           Abrir fila manual de revisão
+        </a>
+        <a className="button small quiet" href="/caderno/erros">
+          <Icon name="flag" size={16} />
+          Abrir caderno de erros
         </a>
       </footer>
     </Box>
@@ -59,7 +59,7 @@ function Plan({ plan, index, answered }: PlanProps) {
           {String(index + 1)}
         </span>
         <h3>{String(plan.value.title ?? "Revisão da habilidade")}</h3>
-        <p className="nb-meta">
+        <p className="meta">
           {done} de {list.length} concluídas
         </p>
       </header>

@@ -12,15 +12,20 @@ export function Stage({ step, index, done }: Props) {
       ? ["Disponível", "warning"]
       : [distance(step.due), ""];
   const first = String(done?.value.firstAttemptAt ?? done?.updatedAt ?? "");
+  const state = done ? "done" : open ? "open" : "later";
 
   return (
-    <li className="nb-step" data-state={done ? "done" : open ? "open" : "later"}>
+    <li
+      className="nb-step"
+      data-state={state}
+      data-invert={!done && open ? "" : undefined}
+    >
       <span className="nb-index" aria-hidden="true">
-        {index + 1}
+        {done ? <Icon name="check" size={16} /> : index + 1}
       </span>
       <div className="nb-step-copy">
         <p className="nb-step-title">{step.title}</p>
-        <p className="nb-meta">
+        <p className="meta">
           <time dateTime={step.due}>{day(step.due)}</time>
           <span className={`tag ${tone}`}>{label}</span>
           {done && <span>Primeira tentativa em {day(first)}</span>}
@@ -28,8 +33,10 @@ export function Stage({ step, index, done }: Props) {
       </div>
       {!done && open && (
         <a className="nb-open" href={`/questoes/${encodeURIComponent(step.id)}`}>
-          Abrir questão de revisão
-          <Icon name="arrow" size={16} />
+          <span className="visually-hidden">
+            Abrir questão de revisão: {step.title}
+          </span>
+          <Icon name="next" size={20} />
         </a>
       )}
     </li>

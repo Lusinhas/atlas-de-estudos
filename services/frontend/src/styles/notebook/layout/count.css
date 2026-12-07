@@ -1,0 +1,70 @@
+.nb-tab-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.5rem;
+  height: 1.25rem;
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+  color: var(--text-faint);
+  font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.nb-tab-count[data-ready] {
+  opacity: 1;
+}
+
+.nb-tab-count[data-alert] {
+  background: color-mix(in srgb, var(--tone) 14%, var(--surface));
+  color: var(--tone);
+}
+
+.nb-tabs-strip > a[aria-current] > .nb-tab-count:not([data-alert]) {
+  background: var(--overlay);
+  color: var(--text-soft);
+}
+
+@media (max-width: 720px) {
+  .nb-tabs {
+    border-bottom: 0;
+  }
+
+  .nb-tabs-strip {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+    margin-bottom: 0;
+  }
+
+  .nb-tabs-strip > a {
+    min-height: 3rem;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-m);
+    background: var(--surface);
+    box-shadow:
+      inset 0 0 0 1px var(--line),
+      var(--depth-key);
+    white-space: normal;
+  }
+
+  .nb-tabs-strip > a > span:not(.nb-tab-count) {
+    flex: 1 1 auto;
+    min-width: 0;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+
+  .nb-tabs-strip > a[aria-current]::before,
+  .nb-tabs-strip[data-painted] > a::before {
+    background: var(--surface);
+    box-shadow:
+      inset 0 2px 0 var(--tone),
+      inset 0 0 0 1px var(--line-strong);
+  }
+}

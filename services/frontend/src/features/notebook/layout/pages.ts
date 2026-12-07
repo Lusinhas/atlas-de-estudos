@@ -1,44 +1,54 @@
+import type { Summary } from "~/features/notebook/local";
+
 export interface Opening {
   title: string;
-  eyebrow: string;
-  description: string;
-  image?: string;
+  label: string;
+  icon: string;
+  tone: string;
+  meta: string[];
+  count?: keyof Summary;
 }
 
 export const pages: Record<string, Opening> = {
   "/caderno": {
     title: "Meu caderno",
-    eyebrow: "Guardado neste navegador",
-    description: "Reúna suas anotações, respostas, rascunhos e leituras concluídas.",
-    image: "notebook.png",
-  },
-
-  "/sincronizar": {
-    title: "Sincronizar aparelhos",
-    eyebrow: "Cifrado no navegador",
-    description: "Leve suas anotações e seu progresso para outro navegador.",
-    image: "sync.png",
-  },
-
-  "/caderno/erros": {
-    title: "Caderno de erros",
-    eyebrow: "Causas e próxima prática",
-    description:
-      "Retome as questões que você classificou e escolha o que praticar a seguir.",
-    image: "student.png",
+    label: "Registros",
+    icon: "notebook",
+    tone: "notebook",
+    meta: [],
+    count: "records",
   },
 
   "/caderno/revisao": {
     title: "Revisão espaçada",
-    eyebrow: "Retomadas em 2, 7 e 14 dias",
-    description:
-      "Retome frações e porcentagens dois, sete e quatorze dias depois, com outras questões da mesma habilidade.",
+    label: "Revisão espaçada",
+    icon: "calendar",
+    tone: "study",
+    meta: ["Retomadas em 2, 7 e 14 dias"],
+    count: "due",
+  },
+
+  "/caderno/erros": {
+    title: "Caderno de erros",
+    label: "Caderno de erros",
+    icon: "flag",
+    tone: "mistakes",
+    meta: ["Causas e próxima prática"],
+    count: "mistakes",
   },
 
   "/caderno/sem-rede": {
     title: "Estudar sem rede",
-    eyebrow: "Leitura sem conexão",
-    description:
-      "Leve uma aula, cinco questões e as resoluções para estudar sem conexão.",
+    label: "Estudar sem rede",
+    icon: "download",
+    tone: "exams",
+    meta: ["Uma aula, cinco questões e as resoluções no aparelho"],
   },
 };
+
+export const order = [
+  "/caderno",
+  "/caderno/revisao",
+  "/caderno/erros",
+  "/caderno/sem-rede",
+];

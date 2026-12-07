@@ -1,0 +1,20 @@
+.nb-mistake {
+  box-shadow: inset 2px 0 0 var(--nb-margin);
+}
+
+.nb-pen {
+  color: var(--nb-pen);
+  font-style: normal;
+  font-weight: var(--weight-strong);
+}
+
+s.nb-pen {
+  margin-left: var(--space-1);
+  text-decoration: line-through 2px var(--nb-pen);
+}
+
+em.nb-pen {
+  margin-left: var(--space-1);
+  text-decoration: underline wavy 1px var(--nb-pen);
+  text-underline-offset: 0.28em;
+}

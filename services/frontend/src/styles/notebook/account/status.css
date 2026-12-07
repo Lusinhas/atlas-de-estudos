@@ -1,0 +1,34 @@
+.nb-sync {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.nb-sync > .led {
+  color: var(--text-faint);
+  transition: color var(--duration-base) var(--ease-out);
+}
+
+.nb-sync[data-tone="live"] > .led,
+.nb-sync[data-tone="done"] > .led {
+  color: var(--success);
+}
+
+.nb-sync[data-tone="busy"] > .led {
+  color: var(--accent);
+}
+
+.nb-sync[data-tone="offline"] > .led {
+  color: var(--warning);
+}
+
+.nb-sync[data-tone="live"] {
+  color: var(--text-soft);
+}
+
+@media (forced-colors: active) {
+  .nb-sync > .led {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+}

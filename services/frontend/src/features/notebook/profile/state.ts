@@ -1,18 +1,36 @@
 import { studentId } from "~/features/identity/session/scope";
 import type { Device, Profile } from "~/features/notebook/database";
 import { notebook, read, transaction } from "~/features/notebook/database";
-import { legacyRows, migrate } from "./legacy";
 
-let expectedOwner = "offline";
-let opening: Promise<IDBDatabase> | undefined;
+export class SessionRequired extends Error {
+  constructor() {
+    super("Entre para usar seu caderno.");
+  }
+}
+
+let opening: { owner: string; db: Promise<IDBDatabase> } | undefined;
+
+export function account() {
+  return studentId();
+}
 
 export function database() {
-  opening ??= initialize().catch((error) => {
-    opening = undefined;
-    throw error;
-  });
+  const owner = account();
 
-  return opening;
+  if (!owner) {
+    return Promise.reject(new SessionRequired());
+  }
+
+  if (opening?.owner !== owner) {
+    const db = initialize().catch((error) => {
+      opening = undefined;
+      throw error;
+    });
+
+    opening = { owner, db };
+  }
+
+  return opening.db;
 }
 
 async function initialize() {
@@ -22,54 +40,36 @@ async function initialize() {
     opening = undefined;
   };
 
-  const marker = await read(
-    db.transaction("meta").objectStore("meta").get("independent-import"),
-  );
-  const previous = marker || studentId() ? [] : await legacyRows();
-  await transaction(db, ["meta", "records", "archives"], true, async (tx) => {
+  await transaction(db, ["meta"], true, async (tx) => {
     const meta = tx.objectStore("meta");
 
     if (!(await read(meta.get("device")))) {
-      const device: Device = {
-        id: crypto.randomUUID(),
-        name: "Meu aparelho",
-        platform: navigator.platform,
-      };
-
-      meta.put({ key: "device", value: device });
+      meta.put({ key: "device", value: device() });
     }
 
-    if (!marker && !(await read(meta.get("independent-import")))) {
-      await migrate(tx, previous, (await state(tx)).owner);
-      meta.put({ key: "independent-import", value: true });
-    }
+    meta.delete("vault");
   });
-  expectedOwner = (await transaction(db, ["meta"], false, state)).owner;
 
   return db;
+}
+
+function device(): Device {
+  return { id: crypto.randomUUID(), name: "Este navegador", platform: "" };
 }
 
 export async function state(tx: IDBTransaction): Promise<Profile> {
   const rows = await read(tx.objectStore("meta").getAll());
   const values = Object.fromEntries(rows.map(({ key, value }) => [key, value]));
 
-  return {
-    ...values,
-    owner: values.owner ?? values.vault?.vaultId ?? "offline",
-    device: values.device,
-  };
+  return { ...values, owner: account() ?? "", device: values.device };
 }
 
 export async function profile() {
-  return transaction(await database(), ["meta"], false, active);
+  return transaction(await database(), ["meta"], false, state);
 }
 
 export function active(tx: IDBTransaction) {
-  return ensureOwner(tx, expectedOwner);
-}
-
-export function adoptOwner(owner: string) {
-  expectedOwner = owner;
+  return state(tx);
 }
 
 export async function ensureOwner(tx: IDBTransaction, owner: string) {

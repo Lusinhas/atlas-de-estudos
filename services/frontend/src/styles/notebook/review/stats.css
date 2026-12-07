@@ -1,10 +1,16 @@
-.nb-stats {
+.nb-causes {
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(9rem, 100%), 1fr));
+  gap: var(--space-2);
   margin: 0;
+  padding: var(--space-3) var(--space-5);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--sunken);
 }
 
-.nb-stats > div {
-  --area: var(--area-questions);
+.nb-cause {
+  --area: var(--danger);
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
@@ -12,32 +18,63 @@
     "bar bar";
   align-items: center;
   gap: var(--space-2) var(--space-3);
-  padding: var(--space-3) var(--space-4);
-}
-
-.nb-stats > div + div {
-  border-top: 1px solid var(--line);
-}
-
-.nb-stats dt {
-  grid-area: label;
-  color: var(--text-soft);
+  min-height: 3.5rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text);
   font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: var(--depth-key);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out);
 }
 
-.nb-stats dd {
+.nb-cause:hover {
+  border-color: var(--control-line);
+  box-shadow: var(--depth-key-hover);
+}
+
+.nb-cause:active {
+  box-shadow: var(--depth-key-pressed);
+}
+
+.nb-cause[aria-pressed="true"] {
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+}
+
+.nb-cause-label {
+  grid-area: label;
+}
+
+.nb-cause-count {
   grid-area: count;
-  color: var(--text-faint);
-  font: 400 var(--display-s) / 1 var(--font-display);
+  font-weight: var(--weight-strong);
   font-variant-numeric: tabular-nums;
 }
 
-.nb-stats [data-active] dt,
-.nb-stats [data-active] dd {
-  color: var(--text);
+.nb-cause > .progress {
+  grid-area: bar;
+  height: 4px;
 }
 
-.nb-stats .progress {
-  grid-area: bar;
-  height: 6px;
+@media (max-width: 720px) {
+  .nb-causes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-inline: var(--space-4);
+  }
+}
+
+@media (forced-colors: active) {
+  .nb-cause[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
 }

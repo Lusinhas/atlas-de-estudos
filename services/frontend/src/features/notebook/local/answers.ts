@@ -1,4 +1,4 @@
-import type { Fields } from "~/features/notebook/database";
+import type { Entry, Fields } from "~/features/notebook/database";
 import { listCollections, update } from "~/features/notebook/records";
 
 export interface Attempt extends Fields {
@@ -38,27 +38,35 @@ export async function saveAttempt(attempt: Attempt, expectedOwner?: string) {
 
 export async function listAttempts(): Promise<Attempt[]> {
   const [answers, settings] = await listCollections("answer", "setting");
+
+  return readAttempts([...answers, ...settings]);
+}
+
+export function readAttempts(rows: Entry[]): Attempt[] {
   const reasons = new Map(
-    settings
+    rows
+      .filter((row) => row.collection === "setting")
       .filter(({ recordId }) => recordId.startsWith("question-error:"))
       .map(({ value }) => [value.id, value]),
   );
 
-  return answers.map(({ recordId: id, value }) => {
-    const reason = reasons.get(id);
+  return rows
+    .filter((row) => row.collection === "answer")
+    .map((row) => attempt(row, reasons.get(row.recordId)));
+}
 
-    return {
-      ...value,
-      questionId: id,
-      choice: String(value.choice ?? ""),
-      correct: typeof value.correct === "boolean" ? value.correct : null,
-      title: String(value.questionTitle ?? value.title ?? "Questão"),
-      url: String(value.href ?? `/questoes/${encodeURIComponent(id)}`),
-      reason: String(reason?.reason ?? value.reason ?? ""),
-      subjectSlug: String(reason?.subjectId ?? value.subjectSlug ?? ""),
-      reviewLater: !!value.review,
-    };
-  });
+function attempt({ recordId: id, value }: Entry, reason?: Fields): Attempt {
+  return {
+    ...value,
+    questionId: id,
+    choice: String(value.choice ?? ""),
+    correct: typeof value.correct === "boolean" ? value.correct : null,
+    title: String(value.questionTitle ?? value.title ?? "Questão"),
+    url: String(value.href ?? `/questoes/${encodeURIComponent(id)}`),
+    reason: String(reason?.reason ?? value.reason ?? ""),
+    subjectSlug: String(reason?.subjectId ?? value.subjectSlug ?? ""),
+    reviewLater: !!value.review,
+  };
 }
 
 export async function saveReason(id: string, reason: string, expectedOwner?: string) {

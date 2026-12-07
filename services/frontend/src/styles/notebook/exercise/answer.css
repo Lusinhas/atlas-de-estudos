@@ -6,7 +6,7 @@
   border-bottom: 1px solid var(--line-strong);
   background: var(--sunken);
   color: var(--text);
-  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
 }
 
 .nb-exercise-body {
@@ -45,7 +45,7 @@ label.nb-option[data-mark="right"] {
 .nb-option[data-mark="right"] > span.nb-letter {
   border-color: var(--success);
   background: var(--success);
-  color: var(--select-ink);
+  color: var(--surface);
 }
 
 label.nb-option[data-mark="wrong"] {
@@ -56,5 +56,10 @@ label.nb-option[data-mark="wrong"] {
 .nb-option[data-mark="wrong"] > span.nb-letter {
   border-color: var(--danger);
   background: var(--danger);
-  color: var(--select-ink);
+  color: var(--surface);
+}
+
+.nb-guest-note {
+  color: var(--text-faint);
+  font-size: var(--size-small);
 }

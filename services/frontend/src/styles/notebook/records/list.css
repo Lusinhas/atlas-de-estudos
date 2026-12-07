@@ -1,89 +1,57 @@
 .nb-record {
   display: grid;
   grid-template-rows: 1fr;
-  padding: var(--space-4) var(--space-5);
   color: var(--text);
-  transition:
-    background-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out),
-    opacity var(--duration-base) var(--ease-out),
-    translate var(--duration-base) var(--ease-out);
-}
-
-@starting-style {
-  .nb-record {
-    opacity: 0;
-    translate: 0 6px;
-  }
 }
 
 .nb-record-body {
   display: grid;
-  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
-  align-items: start;
-  gap: var(--space-4);
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto auto;
+  grid-template-areas: "mark copy open tools";
+  align-items: center;
+  column-gap: var(--space-4);
   min-height: 0;
+  padding: var(--space-4) var(--space-5);
+  overflow: clip;
+}
+
+.nb-record-body > .nb-mark {
+  grid-area: mark;
+  align-self: start;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--area-line);
+  border-radius: var(--radius-m);
+  background: var(--area-surface);
 }
 
 .nb-record-copy {
   display: grid;
+  grid-area: copy;
   gap: var(--space-1);
   min-width: 0;
 }
 
-.nb-kind {
-  color: var(--area);
-}
-
 .nb-record h3 {
-  color: inherit;
-  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-ui);
+  letter-spacing: 0;
   overflow-wrap: anywhere;
 }
 
 .nb-record .nb-multiline {
+  display: -webkit-box;
   max-width: var(--measure);
-  margin-top: var(--space-1);
+  overflow: hidden;
   color: var(--text-soft);
-  line-height: 1.6;
+  line-height: 1.55;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
 }
 
-.nb-record-actions {
-  display: flex;
-  align-items: center;
-  align-self: center;
-  gap: var(--space-4);
-}
-
-.nb-record-actions > .button {
-  color: var(--text-faint);
+.nb-kind {
+  color: var(--area);
   font-weight: var(--weight-medium);
-}
-
-.nb-record-actions > .button:hover {
-  color: var(--danger);
-}
-
-@container (max-width: 44rem) {
-  .nb-record-body {
-    grid-template-columns: 1.75rem minmax(0, 1fr);
-    gap: var(--space-2) var(--space-3);
-  }
-
-  .nb-record-actions {
-    grid-column: 2;
-    justify-content: space-between;
-  }
-
-  .nb-record-actions > .button {
-    margin: 0 calc(-1 * var(--space-3)) 0 auto;
-  }
-}
-
-@media (max-width: 720px) {
-  .nb-record {
-    padding: var(--space-4);
-  }
 }

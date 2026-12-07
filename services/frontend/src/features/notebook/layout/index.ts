@@ -1,3 +1,4 @@
 export { Box } from "./box";
-export { Layout } from "./frame";
-export { type Opening, pages } from "./pages";
+export { Frame } from "./frame";
+export { type Opening, order, pages } from "./pages";
+export { Tabs } from "./tabs";

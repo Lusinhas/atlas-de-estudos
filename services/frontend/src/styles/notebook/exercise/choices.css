@@ -24,13 +24,13 @@
   background: var(--surface);
   cursor: pointer;
   transition:
-    border-color var(--duration-quick) var(--ease-out),
-    background-color var(--duration-quick) var(--ease-out);
+    border-color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 .nb-option:hover {
-  border-color: var(--blue-400);
-  background: var(--raised);
+  border-color: var(--control-line);
+  background: var(--overlay);
 }
 
 .nb-option > input {
@@ -46,8 +46,8 @@
 }
 
 .nb-option:has(> input:checked) {
-  border-color: var(--blue-300);
-  background: var(--accent-surface);
+  border-color: var(--choice-line);
+  background: var(--choice);
 }
 
 .nb-letter {
@@ -60,15 +60,15 @@
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
   transition:
-    background-color var(--duration-quick) var(--ease-out),
-    border-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out);
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
 }
 
 .nb-option:has(> input:checked) > .nb-letter {
-  border-color: var(--select);
-  background: var(--select);
-  color: var(--select-ink);
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--surface);
 }
 
 .nb-option-text {

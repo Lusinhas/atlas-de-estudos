@@ -1,55 +1,61 @@
 .nb-picker-form {
   display: grid;
-  gap: var(--space-4);
-  padding: 0 var(--space-4) var(--space-4);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    "steps steps"
+    "field receipt"
+    "actions receipt";
+  align-items: start;
+  gap: var(--space-4) var(--space-6);
+  padding: var(--space-5);
+}
+
+.nb-receipt {
+  align-self: start;
+}
+
+
+.nb-picker-form > .nb-stepper {
+  grid-area: steps;
+}
+
+.nb-picker-form > .nb-field {
+  grid-area: field;
+}
+
+.nb-picker-form > .nb-receipt,
+.nb-picker-form > .notice {
+  grid-area: receipt;
 }
 
 .nb-picker-form > .actions {
-  display: grid;
-  gap: var(--space-2);
+  grid-area: actions;
 }
 
 .nb-picker-state {
   display: grid;
   justify-items: start;
   gap: var(--space-3);
-  padding: var(--space-4);
+  padding: var(--space-5);
   color: var(--text-soft);
   line-height: var(--leading-ui);
 }
 
-.nb-receipt {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: 0;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-m);
-  animation: atlas-rise var(--duration-base) var(--ease-out);
+.nb-receipt dd > .skeleton {
+  display: block;
+  width: 4rem;
+  height: 0.9em;
+  margin-top: 0.2em;
 }
 
-.nb-receipt > div {
-  min-width: 0;
-  padding: var(--space-2) var(--space-3);
-}
+@container (max-width: 40rem) {
+  .nb-picker-form {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "steps" "field" "receipt" "actions";
+    padding: var(--space-4);
+  }
 
-.nb-receipt > div:first-child {
-  grid-column: 1 / -1;
-  border-bottom: 1px solid var(--line);
-}
-
-.nb-receipt > div:nth-child(n + 3) {
-  border-left: 1px solid var(--line);
-}
-
-.nb-receipt dt {
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
-}
-
-.nb-receipt dd {
-  margin-top: 2px;
-  color: var(--text);
-  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-text);
-  font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere;
+  .nb-picker-form > .actions > .button {
+    width: 100%;
+  }
 }

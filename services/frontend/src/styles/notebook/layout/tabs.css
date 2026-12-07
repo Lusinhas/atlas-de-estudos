@@ -1,0 +1,67 @@
+.nb-tabs {
+  margin-bottom: var(--space-6);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.nb-tabs-strip {
+  display: flex;
+  gap: var(--space-1);
+  margin-bottom: -1px;
+}
+
+.nb-tabs-strip > a {
+  --tone: var(--area-notebook);
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-m) var(--radius-m) 0 0;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.nb-tabs-strip > a:focus-visible {
+  outline-offset: -2px;
+}
+
+.nb-tabs-strip > [data-tone="study"] {
+  --tone: var(--area-study);
+}
+
+.nb-tabs-strip > [data-tone="mistakes"] {
+  --tone: var(--danger);
+}
+
+.nb-tabs-strip > [data-tone="exams"] {
+  --tone: var(--area-exams);
+}
+
+.nb-tabs-strip > a > .icon {
+  flex: none;
+  color: var(--tone);
+}
+
+.nb-tabs-strip:not([data-moving]) > a:not([aria-current]):hover {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.nb-tabs-strip > a[aria-current] {
+  color: var(--text);
+}
+
+.nb-tabs-strip > a[aria-current]::before,
+.nb-tabs-strip[data-painted] > a::before {
+  background: var(--canvas);
+  box-shadow:
+    inset 0 2px 0 var(--tone),
+    inset 1px 0 0 var(--line-strong),
+    inset -1px 0 0 var(--line-strong);
+}

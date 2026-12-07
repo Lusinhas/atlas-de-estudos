@@ -4,15 +4,11 @@ import { type Downloads, size } from "./state";
 
 const steps = ["Escolher a aula", "Conferir o tamanho", "Baixar no aparelho"];
 
-export function Picker({
-  choices,
-  downloads,
-}: {
-  choices: Choice[];
-  downloads: Downloads;
-}) {
-  const { id, setId, preview, setPreview, task, download, pending } = downloads;
-  const current = pending === "Baixando…" ? 2 : preview ? 1 : 0;
+type Props = { choices: Choice[]; downloads: Downloads };
+
+export function Picker({ choices, downloads }: Props) {
+  const { id, setId, preview, task, download, saving } = downloads;
+  const current = saving ? 2 : preview.packet ? 1 : 0;
 
   return (
     <div className="nb-picker-form">
@@ -23,21 +19,16 @@ export function Picker({
             aria-current={index === current ? "step" : undefined}
             data-done={index < current || undefined}
           >
-            <span aria-hidden="true">{index + 1}</span>
+            <span aria-hidden="true">
+              {index < current ? <Icon name="check" size={16} /> : index + 1}
+            </span>
             {label}
           </li>
         ))}
       </ol>
       <label className="nb-field">
         <span className="label">Aula disponível</span>
-        <select
-          value={id}
-          disabled={task.busy}
-          onChange={(e) => {
-            setId(e.target.value);
-            setPreview(undefined);
-          }}
-        >
+        <select value={id} disabled={task.busy} onChange={(e) => setId(e.target.value)}>
           {choices.map((item) => (
             <option key={item.id} value={item.id}>
               {item.title} · {item.readingMinutes} min
@@ -45,46 +36,46 @@ export function Picker({
           ))}
         </select>
       </label>
-      {preview && <Receipt downloads={downloads} />}
+      <Receipt downloads={downloads} />
       <div className="actions">
         <button
           type="button"
           className="button primary"
-          disabled={!id || task.busy}
-          aria-busy={!!pending}
-          onClick={download}
+          disabled={!preview.packet || task.busy}
+          aria-busy={saving || undefined}
+          onClick={() => void download()}
         >
-          <Icon name={preview ? "download" : "search"} size={16} />
-          {pending || (preview ? "Confirmar download" : "Consultar tamanho")}
+          <Icon name="download" size={16} />
+          {saving ? "Baixando…" : "Baixar no aparelho"}
         </button>
-        {preview && !task.busy && (
-          <button
-            type="button"
-            className="button quiet"
-            onClick={() => setPreview(undefined)}
-          >
-            Cancelar
-          </button>
-        )}
       </div>
     </div>
   );
 }
 
-function Receipt({ downloads: { preview, assets, bytes } }: { downloads: Downloads }) {
+function Receipt({ downloads: { preview } }: { downloads: Downloads }) {
+  const ready = !!preview.packet;
   const rows = [
-    ["Aula", preview?.lesson.lesson.title],
-    ["Questões", 5],
-    ["Figuras", assets.length],
-    ["Tamanho", size(bytes)],
+    ["Aula", preview.packet?.lesson.lesson.title],
+    ["Questões", ready ? 5 : undefined],
+    ["Figuras", ready ? preview.assets.length : undefined],
+    ["Tamanho", ready ? size(preview.bytes) : undefined],
   ] as const;
 
+  if (preview.error) {
+    return (
+      <p role="status" className="notice warning">
+        {preview.error}
+      </p>
+    );
+  }
+
   return (
-    <dl className="nb-receipt">
+    <dl className="facts nb-receipt" aria-busy={!ready || undefined}>
       {rows.map(([term, value]) => (
         <div key={term}>
           <dt>{term}</dt>
-          <dd>{value}</dd>
+          <dd>{value ?? <span className="skeleton" aria-hidden="true" />}</dd>
         </div>
       ))}
     </dl>

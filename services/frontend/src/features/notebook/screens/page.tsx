@@ -5,69 +5,87 @@ import { Errors } from "~/features/notebook/review";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { type Choice, Offline, readCatalog } from "~/features/offline/library";
 import { Reader } from "~/features/offline/reader";
-import { Sync } from "~/features/vault/connection";
-import { PageHeader } from "~/ui/elements";
-import { Connection } from "./connection";
-import { Trail } from "./trail";
+import { accessOf, readAccess } from "./access";
+import { Guest } from "./guest";
+import { Arrival, Connection, Moved } from "./notices";
+
+type Api = (path: string, init?: RequestInit) => Promise<Response>;
+type Data = { items?: Choice[] | null; offlineDisabled?: boolean } | null;
+
+export const movedPath = "/sincronizar";
 
 export function matches(pathname: string) {
-  return Object.hasOwn(pages, pathname) || pathname === readerPath;
+  return (
+    Object.hasOwn(pages, pathname) || pathname === readerPath || pathname === movedPath
+  );
 }
 
-export async function loadPage(
-  url: URL,
-  api: (path: string, init?: RequestInit) => Promise<Response>,
-): Promise<unknown> {
-  if (url.pathname === "/caderno/sem-rede") {
-    return readCatalog(() => api("/api/offline"));
+export async function loadPage(url: URL, api: Api): Promise<unknown> {
+  if (url.pathname === readerPath) {
+    return null;
   }
 
-  return null;
+  const access = await readAccess(api);
+
+  if (url.pathname === "/caderno/sem-rede") {
+    return { access, ...(await readCatalog(() => api("/api/offline"))) };
+  }
+
+  return { access };
 }
 
 export function Page({ url: input, data }: { url: string | URL; data: unknown }) {
   const url = new URL(input, "https://atlas.local");
-  const offlineDisabled = data && typeof data === "object" && "offlineDisabled" in data;
+  const state = data as Data;
 
-  if (url.pathname === readerPath && !offlineDisabled) {
+  if (url.pathname === readerPath && !state?.offlineDisabled) {
     return <Reader key={url.search} id={url.searchParams.get("aula") ?? ""} />;
   }
 
-  const path = offlineDisabled ? "/caderno/sem-rede" : url.pathname;
-  const { title, eyebrow, description, image } = pages[path];
-
   return (
     <div className="wrap page notebook" data-area="notebook">
-      <Trail path={path} title={title} />
-      <PageHeader
-        area="notebook"
-        title={title}
-        eyebrow={eyebrow}
-        description={offlineDisabled ? undefined : description}
-        image={image ? `/art/sections/${image}` : undefined}
-      />
-      {offlineDisabled ? (
-        <Connection />
-      ) : (
-        <Screen url={url} data={data as { items?: Choice[] | null } | null} />
-      )}
+      <Screen url={url} data={state} />
     </div>
   );
 }
 
-function Screen({ url, data }: { url: URL; data: { items?: Choice[] | null } | null }) {
+function Screen({ url, data }: { url: URL; data: Data }) {
+  const access = accessOf(data);
+  const path = url.pathname;
+
+  if (data?.offlineDisabled) {
+    return <Connection />;
+  }
+
+  if (path === "/caderno/sem-rede") {
+    return (
+      <Offline initial={data?.items ?? null} lesson={url.searchParams.get("aula")} />
+    );
+  }
+
+  if (path === movedPath) {
+    return <Moved />;
+  }
+
+  return (
+    <>
+      {access.session === "none" ? (
+        <Guest path={path} registration={access.registrationOpen} />
+      ) : (
+        <Notebook url={url} />
+      )}
+      {path === "/caderno" && <Arrival />}
+    </>
+  );
+}
+
+function Notebook({ url }: { url: URL }) {
   switch (url.pathname) {
-    case "/caderno":
-      return <Book manual={url.searchParams.get("fila") === "revisao"} />;
     case "/caderno/erros":
       return <Errors />;
     case "/caderno/revisao":
       return <Calendar />;
-    case "/sincronizar":
-      return <Sync />;
-    case "/caderno/sem-rede":
-      return <Offline initial={data?.items ?? null} />;
     default:
-      return null;
+      return <Book manual={url.searchParams.get("fila") === "revisao"} />;
   }
 }
