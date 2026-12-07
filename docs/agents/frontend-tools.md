@@ -8,7 +8,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## Raiz
 
-- [biome.json](../../services/frontend/biome.json) — Configura a formatação, o lint e a organização de imports. Em `src/`, exige o alias `~/` para alcançar outro ramo da árvore.
+- [biome.json](../../services/frontend/biome.json) — Configura a formatação, o lint e a organização de imports. Em `src/`, exige o alias `~/` para alcançar outro ramo da árvore. Em `src/ui/scene/render/`, desliga a regra de hooks do React, que confunde `gl.useProgram` do WebGL com um hook.
 - [bun.lock](../../services/frontend/bun.lock) — Fixa as versões e as resoluções das dependências que o Bun instala para o serviço.
 - [package.json](../../services/frontend/package.json) — Declara as dependências de execução e desenvolvimento, a versão do Bun e os comandos de build, tipagem e testes do frontend.
 - [styles.d.ts](../../services/frontend/styles.d.ts) — Declara os módulos `*.css` que o TypeScript encontra nos imports de folhas de estilo do serviço.
@@ -122,6 +122,13 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [booklet.test.ts](../../services/frontend/tests/practice/booklet.test.ts) — Renderiza uma questão da lista de um caderno e verifica se o link de resolução conserva a variante escolhida.
 - [routing.test.ts](../../services/frontend/tests/practice/routing.test.ts) — Confere a tradução dos filtros, a paginação das questões e a seleção da variante de um caderno ao entrar pela instituição e pelo ano.
 - [simulation.test.ts](../../services/frontend/tests/practice/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
+
+### [tests/scene/](../../services/frontend/tests/scene/)
+
+- [geometry.test.ts](../../services/frontend/tests/scene/geometry.test.ts) — Verifica caixas, sólidos de revolução, tubos em arco e a esfera subdividida com faces voltadas para fora, a rotação das peças e a inscrição da malha na esfera unitária.
+- [models.test.ts](../../services/frontend/tests/scene/models.test.ts) — Constrói os dez modelos e confere que cabem na esfera unitária, que as normais são unitárias e seguem os triângulos, o orçamento de triângulos, os tons da paleta e a recusa de nomes desconhecidos.
+- [palette.test.ts](../../services/frontend/tests/scene/palette.test.ts) — Lê cores em hexadecimal, `rgb()` e `color(srgb)`, usa um cinza neutro para valores desconhecidos e monta a paleta dos tokens na ordem dos tons.
+- [motion.test.ts](../../services/frontend/tests/scene/motion.test.ts) — Confere o limite de 30 quadros por segundo em várias frequências de tela, o avanço do tempo sem saltos, as cenas que precisam de desenho, o giro de cerca de 20 graus por segundo, as cópias menores e mais escuras e o enquadramento da câmera.
 
 ### [tests/search/](../../services/frontend/tests/search/)
 

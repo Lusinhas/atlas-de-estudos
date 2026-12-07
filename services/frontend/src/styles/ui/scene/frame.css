@@ -1,0 +1,22 @@
+.scene {
+  display: block;
+  flex: none;
+  inline-size: var(--scene-size, calc(var(--space-20) * 3));
+  max-inline-size: 100%;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.scene > canvas {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  image-rendering: pixelated;
+  opacity: 0;
+  filter: drop-shadow(var(--glow-title));
+  transition: opacity var(--duration-slow) var(--ease-out);
+}
+
+.scene > canvas[data-ready] {
+  opacity: 1;
+}

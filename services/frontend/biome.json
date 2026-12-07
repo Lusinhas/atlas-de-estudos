@@ -42,6 +42,16 @@
       }
     },
     {
+      "includes": ["src/ui/scene/render/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "useHookAtTopLevel": "off"
+          }
+        }
+      }
+    },
+    {
       "includes": ["{src,suites}/**/*.ts", "{src,suites}/**/*.tsx"],
       "linter": {
         "rules": {

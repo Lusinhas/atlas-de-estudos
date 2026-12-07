@@ -9,3 +9,4 @@ import "./status";
 import "./transitions";
 import "./footer";
 import "./interaction";
+import "./scene";
