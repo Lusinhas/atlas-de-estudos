@@ -1,4 +1,5 @@
 import { enhanceMenu, sectionOrder, sectionSlide, slideMarks } from "~/ui/header";
+import { crossDocument } from "~/ui/interaction";
 
 import { rememberDeparture, takeDeparture } from "./arrival";
 
@@ -13,11 +14,7 @@ export function entryMotion() {
   const ready = () => main?.removeAttribute("aria-busy");
 
   window.navigation?.addEventListener("navigate", (event) => {
-    if (
-      !event.canIntercept ||
-      event.destination.sameDocument ||
-      event.downloadRequest
-    ) {
+    if (!crossDocument(event)) {
       return;
     }
 
@@ -47,17 +44,25 @@ export function entryMotion() {
       main?.focus({ preventScroll: true });
     }
 
-    root.classList.add("arriving");
+    if (!painted()) {
+      root.classList.add("arriving");
+    }
   }
 
   function reveal(viewTransition: ViewTransition | null) {
     arrive(takeDeparture() ?? before);
     if (viewTransition) {
       root.classList.remove("arriving");
-      void viewTransition.ready.catch(() => root.classList.add("arriving"));
+      void viewTransition.ready.catch(() => {
+        root.classList.toggle("arriving", !painted());
+      });
     }
   }
 
   reveal(document.activeViewTransition);
   window.addEventListener("pagereveal", ({ viewTransition }) => reveal(viewTransition));
+}
+
+function painted() {
+  return performance.getEntriesByType("paint").length > 0;
 }

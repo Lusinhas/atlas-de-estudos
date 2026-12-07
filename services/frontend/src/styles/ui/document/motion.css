@@ -15,63 +15,8 @@ main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::bef
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  @view-transition {
-    navigation: auto;
-    types: atlas-navigation;
-  }
-
-  :where(:root:active-view-transition) main {
-    view-transition-name: atlas-page;
-  }
-
   main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
-    animation: atlas-loading 1.2s steps(12, end) infinite alternate;
-  }
-
-  ::view-transition {
-    pointer-events: none;
-  }
-
-  ::view-transition-group(root),
-  ::view-transition-new(root),
-  ::view-transition-group(atlas-page) {
-    animation: none;
-  }
-
-  ::view-transition-old(root) {
-    display: none;
-  }
-
-  ::view-transition-old(atlas-page) {
-    animation: atlas-leave 90ms var(--ease-in) both;
-  }
-
-  :root:where([data-section-page]):active-view-transition-type(
-    atlas-navigation
-  )::view-transition-old(atlas-page),
-  .section-arrival::view-transition-old(atlas-page) {
-    display: none;
-    animation: none;
-  }
-
-  ::view-transition-new(atlas-page),
-  .arriving main {
-    animation: atlas-arrive var(--duration-page) var(--ease-out) both;
-  }
-
-  .arriving main {
-    animation-fill-mode: backwards;
-  }
-
-  .arriving #atlas {
-    animation: atlas-viewport var(--duration-page);
-  }
-}
-
-@keyframes atlas-viewport {
-  from,
-  to {
-    overflow-x: clip;
+    animation: atlas-loading var(--cadence-loading) steps(12, end) infinite alternate;
   }
 }
 
@@ -82,19 +27,6 @@ main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::bef
 
   to {
     transform: scaleX(0.94);
-  }
-}
-
-@keyframes atlas-leave {
-  to {
-    opacity: 0;
-  }
-}
-
-@keyframes atlas-arrive {
-  from {
-    opacity: 0;
-    transform: translateX(var(--arrival-offset, 24px));
   }
 }
 

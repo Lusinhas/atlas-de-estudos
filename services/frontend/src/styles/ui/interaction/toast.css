@@ -117,15 +117,21 @@
   }
 
   .toast-card::after {
-    animation: toast-time 6s linear both;
+    animation: toast-time var(--cadence-toast) linear both;
   }
 
-  .toast-card:is(:hover, :focus-within)::after {
+  .toast-card:focus-within::after {
     animation: none;
   }
 
   .toast-card[data-closing] {
-    animation: toast-leave 140ms var(--ease-in) both;
+    animation: toast-leave var(--duration-quick) var(--ease-in) both;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .toast-card:hover::after {
+    animation: none;
   }
 }
 

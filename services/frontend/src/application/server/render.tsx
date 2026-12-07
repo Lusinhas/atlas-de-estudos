@@ -7,16 +7,21 @@ import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { isSectionPage } from "~/ui/header";
-import { Preload, StyleSheets } from "./preload";
+import { appScript, Preload, StyleSheets } from "./preload";
 
 const summary =
   "Aulas, questões comentadas e provas dos vestibulares brasileiros para entender, " +
   "praticar e revisar.";
 const fonts = [
   "/fonts/plex/normal.woff2",
+  "/fonts/mono/regular.woff2",
   "/fonts/mono/medium.woff2",
   "/fonts/jersey/regular.woff2",
 ];
+const transitions =
+  "@media (prefers-reduced-motion: no-preference) {" +
+  " @view-transition { navigation: auto; types: atlas-navigation; } }";
+const mathPattern = /\$|\\[[(]|\[math\]/i;
 
 export function documentResponse(page: Snapshot, method: string, requestId?: string) {
   const markup = method === "HEAD" ? null : renderToString(<Document page={page} />);
@@ -64,6 +69,7 @@ function Document({ page }: { page: Snapshot }) {
         <meta name="description" content={summary} />
         <meta name="color-scheme" content="dark" />
         <meta name="theme-color" content="#121722" />
+        <style>{transitions}</style>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         {fonts.map((font) => (
           <link
@@ -78,10 +84,10 @@ function Document({ page }: { page: Snapshot }) {
         <link
           rel="stylesheet"
           href="/math/katex.min.css"
-          media={deferredMath(path, page.landing) ? "print" : undefined}
+          media={blockingMath(page) ? undefined : "print"}
           data-math=""
         />
-        <StyleSheets view={page.landing ? "identity" : section(path)} />
+        <StyleSheets view={sheetView(page, path)} />
         <link
           rel="expect"
           href="#conteudo"
@@ -97,12 +103,24 @@ function Document({ page }: { page: Snapshot }) {
         <script id="atlas-state" type="application/json">
           {payload}
         </script>
-        <script type="module" src="/app.js" />
+        <script type="module" src={appScript()} />
       </body>
     </html>
   );
 }
 
-function deferredMath(path: string, landing?: boolean) {
-  return !!landing || ["home", "identity"].includes(section(path) ?? "");
+function blockingMath(page: Snapshot) {
+  return (
+    !page.landing &&
+    page.status < 400 &&
+    mathPattern.test(JSON.stringify(page.data ?? null))
+  );
+}
+
+function sheetView(page: Snapshot, path: string) {
+  if (page.landing) {
+    return "identity";
+  }
+
+  return path === readerPath ? "reader" : section(path);
 }

@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { type Mode, modeLink } from "~/features/reading/layout";
+import { motionDuration, motionEasing } from "~/ui/interaction";
 
 function selected(url: URL, modes: readonly Mode[]): Mode {
   const value = url.searchParams.get("modo") ?? "teoria";
@@ -62,7 +63,6 @@ function slide(surface: HTMLElement, forward: boolean) {
   }
 
   const offset = forward ? distance : -distance;
-  const tokens = getComputedStyle(document.documentElement);
 
   return surface.animate(
     [
@@ -70,15 +70,8 @@ function slide(surface: HTMLElement, forward: boolean) {
       { transform: "translateX(0)", opacity: 1 },
     ],
     {
-      duration: milliseconds(tokens.getPropertyValue("--duration-page")),
-      easing: tokens.getPropertyValue("--ease-out").trim() || "ease-out",
+      duration: motionDuration("--duration-page", 280),
+      easing: motionEasing("--ease-out", "ease-out"),
     },
   );
-}
-
-function milliseconds(token: string) {
-  const value = Number.parseFloat(token);
-  const scale = token.trim().endsWith("ms") ? 1 : 1000;
-
-  return Number.isFinite(value) ? value * scale : 0;
 }

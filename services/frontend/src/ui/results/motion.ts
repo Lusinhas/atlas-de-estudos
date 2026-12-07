@@ -1,3 +1,5 @@
+import { motionDuration, motionEasing } from "~/ui/interaction";
+
 const visible = { opacity: 1, transform: "translateY(0)" };
 
 export function animateRows(rows: Element[], entering: boolean, signal: AbortSignal) {
@@ -28,16 +30,13 @@ export function animateRows(rows: Element[], entering: boolean, signal: AbortSig
 }
 
 function motion(entering: boolean) {
-  const tokens = getComputedStyle(document.documentElement);
-  const read = (name: string, fallback: string) =>
-    tokens.getPropertyValue(name).trim() || fallback;
-  const duration = read(
-    entering ? "--duration-base" : "--duration-quick",
-    entering ? "180ms" : "120ms",
-  );
-
-  return {
-    duration: Number.parseFloat(duration) * (duration.endsWith("ms") ? 1 : 1000),
-    easing: entering ? read("--ease-out", "ease-out") : read("--ease-in", "ease-in"),
-  };
+  return entering
+    ? {
+        duration: motionDuration("--duration-base", 180),
+        easing: motionEasing("--ease-out", "ease-out"),
+      }
+    : {
+        duration: motionDuration("--duration-quick", 120),
+        easing: motionEasing("--ease-in", "ease-in"),
+      };
 }

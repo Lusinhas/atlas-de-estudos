@@ -8,6 +8,9 @@
   --duration-base: 180ms;
   --duration-slow: 260ms;
   --duration-page: 280ms;
+  --cadence-blink: 1s;
+  --cadence-loading: 1.2s;
+  --cadence-toast: 6s;
 }
 
 @media (prefers-reduced-motion: reduce) {

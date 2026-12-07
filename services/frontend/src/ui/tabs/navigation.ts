@@ -1,3 +1,4 @@
+import { crossDocument } from "~/ui/interaction";
 import { linkFor, rememberDeparture, takeDeparture } from "./history";
 
 type Paint = (active: HTMLAnchorElement, moving?: boolean) => void;
@@ -26,11 +27,7 @@ export class TabNavigation {
   }
 
   private readonly follow = (event: NavigateEvent) => {
-    if (
-      !event.canIntercept ||
-      event.destination.sameDocument ||
-      event.downloadRequest
-    ) {
+    if (!crossDocument(event)) {
       return;
     }
 

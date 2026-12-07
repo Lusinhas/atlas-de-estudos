@@ -15,6 +15,12 @@ export function Preload({ page, listing }: { page: Snapshot; listing: boolean })
   return modules.map((url) => <link rel="modulepreload" key={url} href={url} />);
 }
 
+export function appScript() {
+  const assets = typeof ATLAS_PAGE_MODULES === "undefined" ? {} : ATLAS_PAGE_MODULES;
+
+  return assets.shell?.[0] ?? "/app.js";
+}
+
 export function StyleSheets({ view }: { view: string | null | undefined }) {
   const files = typeof ATLAS_STYLE_SHEETS === "undefined" ? {} : ATLAS_STYLE_SHEETS;
 

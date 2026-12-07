@@ -45,10 +45,8 @@
       --panel-colors: closed;
       transition:
         --panel-opacity var(--expand),
-        --panel-colors 0s var(--disclosure-duration, var(--duration-slow))
-        allow-discrete,
-        border-color var(--duration-base) var(--ease-out)
-        var(--disclosure-duration, var(--duration-slow));
+        --panel-colors 0s var(--duration-base) allow-discrete,
+        border-color var(--duration-instant) var(--ease-out) var(--duration-base);
     }
     .disclosure[data-panel-colors][open] {
       --panel-colors: open;

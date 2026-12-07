@@ -8,19 +8,20 @@
   }
 
   .welcome-copy > :nth-child(2) {
-    animation-delay: 40ms;
+    animation-delay: calc(var(--duration-instant) / 2);
   }
 
   .welcome-copy > :nth-child(n + 3) {
-    animation-delay: 80ms;
+    animation-delay: var(--duration-instant);
   }
 
   .welcome-screen img {
-    animation: welcome-boot 560ms steps(8, end) 120ms backwards;
+    animation: welcome-boot calc(var(--duration-page) * 2) steps(8, end)
+      var(--duration-quick) backwards;
   }
 
   .welcome h1 em::after {
-    animation: welcome-cursor 1s steps(1, end) 4;
+    animation: welcome-cursor var(--cadence-blink) steps(1, end) 4;
   }
 }
 

@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
+import { motionDuration, motionEasing } from "./tokens";
 
 const animationId = "toggle-width";
 
@@ -24,8 +25,8 @@ export function useToggleWidth(active: boolean) {
     if (from !== to) {
       button.animate([{ width: `${from}px` }, { width: `${to}px` }], {
         id: animationId,
-        duration: token("--duration-slow", 260),
-        easing: style("--ease-in-out") || "ease-in-out",
+        duration: motionDuration("--duration-slow", 260),
+        easing: motionEasing("--ease-in-out", "ease-in-out"),
         fill: "backwards",
       });
     }
@@ -52,19 +53,4 @@ export function useToggleWidth(active: boolean) {
       pending.current = undefined;
     },
   };
-}
-
-function style(name: string) {
-  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-}
-
-function token(name: string, fallback: number) {
-  const value = style(name);
-  const amount = Number.parseFloat(value);
-
-  if (Number.isNaN(amount)) {
-    return fallback;
-  }
-
-  return value.endsWith("ms") ? amount : amount * 1000;
 }
