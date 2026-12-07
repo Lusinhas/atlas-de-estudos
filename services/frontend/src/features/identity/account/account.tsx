@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { AccountFactors } from "~/features/identity/factors";
 import { read, type StudentSession } from "~/features/identity/session";
-import { Crumb } from "~/ui/common";
 import { PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 
 import { Password } from "./password";
 import { Address, Profile } from "./profile";
@@ -21,7 +21,7 @@ export function Account({ initial }: { initial: StudentSession }) {
 
   return (
     <div className="wrap page account-settings">
-      <Crumb label="Minha conta" />
+      <Crumb trail={[{ label: "Minha conta" }]} />
       <PageHeader
         eyebrow="Conta de estudante"
         title="Minha conta"

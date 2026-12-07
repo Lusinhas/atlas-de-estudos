@@ -19,7 +19,7 @@ Ao usar o mesmo catálogo em outro site, mantenha a atribuição visível. Para 
 
 ## Fontes, ícones e bibliotecas
 
-O Atlas usa IBM Plex Sans nos textos, Pixelify Sans na navegação e nos rótulos e Jersey 15 nos títulos, sem modificar os arquivos. A SIL Open Font License 1.1 permite incorporar e distribuir essas fontes com o aviso de autoria e a licença. Os arquivos correspondentes ficam em `/fonts/plex/OFL.txt`, `/fonts/pixel/OFL.txt` e `/fonts/jersey/OFL.txt`. Preserve também os avisos das bibliotecas e das fontes matemáticas ao distribuir os pacotes compilados.
+O Atlas usa IBM Plex Sans nos textos, Instrument Sans na navegação e nos rótulos e Jersey 15 nos títulos, sem modificar os arquivos. A SIL Open Font License 1.1 permite incorporar e distribuir essas fontes com o aviso de autoria e a licença. Os arquivos correspondentes ficam em `/fonts/plex/OFL.txt`, `/fonts/instrument/OFL.txt` e `/fonts/jersey/OFL.txt`. Preserve também os avisos das bibliotecas e das fontes matemáticas ao distribuir os pacotes compilados.
 
 O build do frontend reúne os avisos das bibliotecas incorporadas em `/licenses.txt`. O navegador pode abrir esse arquivo diretamente. Os termos das fontes matemáticas do KaTeX acompanham os TTF em `/math/fonts/OFL.txt`. O Swagger UI leva seus avisos e a relação das bibliotecas da distribuição em `/api/docs/components.txt` junto com `license.txt`, `notice.txt` e `swagger-ui-bundle.js.LICENSE.txt`. A documentação da API segue a política de acesso da instalação.
 
@@ -30,7 +30,7 @@ O build lê os avisos dos pacotes instalados. Para os textos que faltam, baixa u
 | [Origem das fontes](../../services/frontend/scripts/assets/catalog/fonts.ts) | Endereços e versões usados na compilação do Atlas. |
 | [Texto oficial da OFL](https://openfontlicense.org/open-font-license-official-text/) | Condições para incorporar, modificar e distribuir fontes. |
 | [IBM Plex](https://github.com/IBM/plex) | Projeto da família IBM Plex Sans. |
-| [Pixelify Sans](https://github.com/eifetx/Pixelify-Sans) | Fonte pixelada da navegação e dos rótulos. |
+| [Instrument Sans](https://github.com/Instrument/instrument-sans) | Fonte sem serifa da navegação, dos rótulos e dos metadados. |
 | [Jersey](https://github.com/scfried/soft-type-jersey) | Projeto da fonte pixelada Jersey 15 usada nos títulos. |
 | [Distribuição do Swagger UI](https://github.com/swagger-api/swagger-ui/tree/v5.36.0) | Arquivos da versão do Swagger UI distribuída com o Atlas. |
 

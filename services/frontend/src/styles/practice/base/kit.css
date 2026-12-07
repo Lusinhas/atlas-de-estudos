@@ -7,10 +7,13 @@
 
 .pr-detail {
   display: grid;
-  grid-template-columns: minmax(0, 48rem) minmax(15rem, 18rem);
-  justify-content: space-between;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
   align-items: start;
   column-gap: var(--space-10);
+}
+
+.pr-detail .rich {
+  max-width: var(--measure);
 }
 
 .pr-main {

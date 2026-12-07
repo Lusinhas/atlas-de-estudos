@@ -10,7 +10,7 @@ export async function writeNotices(builds: Bun.BuildOutput[]) {
     "Atlas de Estudos",
     await Bun.file("../../LICENSE").text(),
     "IBM Plex Sans · /fonts/plex/OFL.txt",
-    "Pixelify Sans · /fonts/pixel/OFL.txt",
+    "Instrument Sans · /fonts/instrument/OFL.txt",
     "Jersey 15 · /fonts/jersey/OFL.txt",
     "Fontes matemáticas KaTeX · /math/fonts/OFL.txt",
     "Ilustrações · /art/credits.txt",

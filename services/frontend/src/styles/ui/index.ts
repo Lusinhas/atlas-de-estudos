@@ -5,6 +5,8 @@ import "./surfaces";
 import "./page";
 import "./band";
 import "./board";
+import "./strip";
+import "./brand";
 import "./header";
 import "./status";
 import "./transitions";

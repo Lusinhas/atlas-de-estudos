@@ -1,11 +1,14 @@
 .st-reader {
   display: grid;
-  grid-template-columns: minmax(0, 52rem) minmax(17rem, 20rem);
-  justify-content: space-between;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
   align-items: start;
-  column-gap: var(--space-12);
+  column-gap: var(--space-10);
   color: var(--text);
   font-family: var(--font-text);
+}
+
+.st-reader .rich {
+  max-width: var(--measure);
 }
 
 .st-readerhead {

@@ -17,7 +17,13 @@
 .faq-art h2 {
   color: var(--select);
   font-size: var(--display-l);
-  text-shadow: var(--echo-title), var(--glow-title);
+  text-shadow: var(--glow-title);
+}
+
+@media (min-width: 1100px) {
+  .faq-art h2 {
+    text-shadow: var(--echo-title), var(--glow-title);
+  }
 }
 
 .faq-art img {

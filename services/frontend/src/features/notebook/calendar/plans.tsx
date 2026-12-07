@@ -56,7 +56,7 @@ function Plan({ plan, index, answered }: PlanProps) {
     <article className="nb-plan">
       <header className="nb-group">
         <span className="nb-marker" aria-hidden="true">
-          {String(index + 1).padStart(2, "0")}
+          {String(index + 1)}
         </span>
         <h3>{String(plan.value.title ?? "Revisão da habilidade")}</h3>
         <p className="nb-meta">

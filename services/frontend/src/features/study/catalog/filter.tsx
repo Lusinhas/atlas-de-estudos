@@ -18,8 +18,8 @@ export function Filter({ params, facets }: Props) {
   const names = ["busca", "area", ...fields.map(([, name]) => name)];
 
   return (
-    <form action="/aulas" className="st-strip st-filter" data-filters>
-      <label className="st-field st-search">
+    <form action="/aulas" className="strip st-filter" data-filters>
+      <label className="strip-field st-search">
         <span>Pesquisar</span>
         <input
           type="search"
@@ -52,7 +52,7 @@ function Choice({
   value: string;
 }) {
   return (
-    <label className="st-field">
+    <label className="strip-field">
       <span>{title}</span>
       <select name={name} defaultValue={value}>
         <option value="">Todas as opções</option>

@@ -1,24 +1,9 @@
 import { PageHeader } from "~/ui/elements";
-import { type Way, Ways } from "~/ui/page";
-
-interface CrumbTarget {
-  label: string;
-  href?: string;
-}
+import { Crumb, type CrumbStep, type Way, Ways } from "~/ui/page";
 
 const searching =
   "Procure aulas, questões, propostas de redação e estratégias de prova.";
 const home: Way = ["/", "home", "Voltar ao início", "Abra a página inicial do Atlas."];
-
-export function Crumb({ label, href }: CrumbTarget) {
-  return (
-    <nav className="crumb" aria-label="Caminho da página">
-      <a href="/">Início</a>
-      <span aria-hidden="true">/</span>
-      {href ? <a href={href}>{label}</a> : <span>{label}</span>}
-    </nav>
-  );
-}
 
 export function problemTitle(status: number, contextual: boolean) {
   if (status === 404) {
@@ -35,7 +20,7 @@ export function Missing({
 }: {
   status?: number;
   url?: URL;
-  section?: CrumbTarget;
+  section?: CrumbStep;
 }) {
   const unknown = status === 404 && !section;
   const title = problemTitle(status, !!section);
@@ -47,7 +32,7 @@ export function Missing({
 
   return (
     <div className="wrap page missing" data-status={status}>
-      <Crumb {...(section ?? { label: title })} />
+      <Crumb trail={section ? [section, { label: title }] : [{ label: title }]} />
       <PageHeader
         eyebrow={`Erro ${status}`}
         title={title}

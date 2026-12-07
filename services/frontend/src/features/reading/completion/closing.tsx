@@ -20,7 +20,7 @@ export function Closing({ data, path, progress, strategy }: Props) {
     <div className="st-closing">
       <Sources data={data} />
       <Notes key={lesson.slug} id={lesson.slug} title={lesson.title} url={path} />
-      <div className="st-strip st-lessonactions" id="concluir">
+      <div className="strip st-lessonactions" id="concluir">
         <Completion key={lesson.id} progress={progress} strategy={strategy} />
         {previous && (
           <ButtonLink href={lessonLink(previous)} press>

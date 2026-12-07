@@ -1,6 +1,6 @@
 import type { Api, PageProps } from "~/application/routing";
-import { Crumb } from "~/ui/common";
 import { Icon, PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 import { Groups, Starters } from "./groups";
 import { pageLimit, type Result, search } from "./model";
 
@@ -16,7 +16,7 @@ export function SearchPage({ url, data }: PageProps) {
 
   return (
     <div className="wrap page search-page">
-      <Crumb label="Busca" />
+      <Crumb trail={[{ label: "Busca" }]} />
       <PageHeader
         eyebrow="Acervo completo"
         title="Busca no acervo"

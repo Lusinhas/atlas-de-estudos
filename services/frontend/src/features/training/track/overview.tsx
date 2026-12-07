@@ -14,7 +14,7 @@ export function Overview({ path, track, stage, stages, done }: Props) {
   const share = total ? Math.min(100, Math.round((done / total) * 100)) : 0;
 
   return (
-    <section className="st-strip st-overview" aria-label="Progresso e etapas">
+    <section className="strip st-overview" aria-label="Progresso e etapas">
       <div className="st-progress">
         <strong className="st-share" aria-hidden="true">
           {share}%
@@ -27,7 +27,7 @@ export function Overview({ path, track, stage, stages, done }: Props) {
           <b>{done}</b> de {amount(total, "atividade", "atividades")}
         </span>
       </div>
-      <label className="st-field st-choice">
+      <label className="strip-field st-choice">
         <span>Escolher etapa</span>
         <select
           value={`${path}?etapa=${stage?.slug}`}
