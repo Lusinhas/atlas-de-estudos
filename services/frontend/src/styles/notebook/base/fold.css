@@ -19,8 +19,6 @@
 }
 
 .nb-panel {
-  --disclosure-duration: var(--duration-slow);
-  --disclosure-easing: var(--ease-out);
   overflow: clip;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-l);

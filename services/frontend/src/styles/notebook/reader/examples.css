@@ -2,11 +2,6 @@
   --reader-font: var(--size-read);
 }
 
-.nb-reading .st-summary {
-  --disclosure-duration: var(--duration-slow);
-  --disclosure-easing: var(--ease-out);
-}
-
 .nb-reading .st-summary > summary {
   display: flex;
   align-items: center;
