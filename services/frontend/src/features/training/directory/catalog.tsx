@@ -13,8 +13,8 @@ export function Training({ items }: { items: Course[] }) {
     <>
       <PageHeader area="training" title={places.training.label} description={summary} />
       <Sections current="/treinos" />
-      <section className="st-panel st-shelf" aria-labelledby="treinos-por-disciplina">
-        <header className="st-bar">
+      <section className="sheet st-shelf" aria-labelledby="treinos-por-disciplina">
+        <header className="sheet-head">
           <h2 id="treinos-por-disciplina">Treinos por disciplina</h2>
           <p className="st-facts">{amount(items.length, "trilha", "trilhas")}</p>
         </header>

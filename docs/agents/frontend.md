@@ -992,7 +992,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/completion/](../../services/frontend/src/features/training/completion/)**
 
-- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Alterna a conclusão da atividade com marca de verificação e nome acessível iniciado pelo rótulo visível, **Concluir** ou **Concluída**, reflete o salvamento em andamento e anima a mudança de tamanho do botão.
+- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Oferece a caixa de seleção circular com alvo de 44 px que conclui ou reabre a atividade, chamada “Concluir: <atividade>”, ignora novos toques enquanto grava e anima a entrada da marca depois de um clique.
 - [index.ts](../../services/frontend/src/features/training/completion/index.ts) — Expõe o botão de conclusão de atividade.
 
 **[features/training/directory/](../../services/frontend/src/features/training/directory/)**
@@ -1000,14 +1000,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta os treinos com a faixa de abas das seções e uma caixa **Treinos por disciplina** com uma linha por trilha, ícone, descrição, etapas, atividades e **Abrir treino**.
 - [copy.ts](../../services/frontend/src/features/training/directory/copy.ts) — Fornece as descrições das disciplinas apresentadas no catálogo de treinos.
 - [index.ts](../../services/frontend/src/features/training/directory/index.ts) — Expõe as páginas de entrada de treinos e de estratégias de prova.
-- [strategies.tsx](../../services/frontend/src/features/training/directory/strategies.tsx) — Agrupa as estratégias de prova por módulo em diretórios expansíveis, abaixo da faixa de abas, com o carimbo nas estratégias concluídas, ou informa que não há estratégia publicada.
+- [strategies.tsx](../../services/frontend/src/features/training/directory/strategies.tsx) — Agrupa as estratégias de prova em caixas por módulo, abertas e numa grade de largura confortável, com a marca de concluída para quem entrou, ou informa que não há estratégia publicada.
 - [tabs.tsx](../../services/frontend/src/features/training/directory/tabs.tsx) — Mostra a faixa de abas **Treinos por disciplina** e **Estratégias de prova** com a marca compartilhada que desliza antes da troca de página.
 
 **[features/training/stages/](../../services/frontend/src/features/training/stages/)**
 
 - [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa, reúne seus destinos por grupo e expõe o destino de cada atividade, com título, origem, duração da aula e ação de estudo.
 - [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe os contratos da trilha, o agrupamento das atividades e o progresso registrado.
-- [next.ts](../../services/frontend/src/features/training/stages/next.ts) — Escolhe a ação principal da trilha: começar ou continuar pela primeira atividade pendente da etapa, ir à próxima etapa ou escolher outro treino.
+- [next.ts](../../services/frontend/src/features/training/stages/next.ts) — Escolhe a ação principal da trilha: **Começar: <primeira atividade>**, **Continuar treino: <próxima atividade>**, ir à próxima etapa ou escolher outro treino.
 - [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa, os tipos de atividade e a resposta da trilha.
 - [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Consulta e alterna o avanço registrado no caderno da conta para as etapas do curso e não grava nada para o visitante.
 
@@ -1019,11 +1019,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/track/](../../services/frontend/src/features/training/track/)**
 
-- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa escolhida num painel com a posição, como **Etapa 1 de 3**, e a contagem de atividades como dados na barra de título e grupos de atividades identificados por ícone.
+- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa aberta numa caixa com o número, a posição, as atividades e as concluídas, o convite para entrar do visitante e as linhas da lista, agrupadas por tipo só quando a etapa mistura tipos.
 - [index.ts](../../services/frontend/src/features/training/track/index.ts) — Expõe a página da trilha.
-- [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra **Etapas do treino** com a barra e a contagem do progresso, ou o convite para entrar, e uma etapa por link, com número, título e atividades feitas, a etapa aberta marcada como página atual.
-- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha de uma atividade com a conclusão à esquerda (só para quem entrou), número, título, origem, duração e nota e o link do destino na outra ponta.
-- [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, abertura com **Começar treino** ou **Continuar treino**, etapas, avisos e o painel da etapa ou o aviso de etapas não publicadas.
+- [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra **Etapas do treino** como links compactos com número, nome e as atividades feitas, a etapa aberta marcada como página atual e as concluídas com o número verde.
+- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha da lista de verificação com a caixa de seleção circular (ou o número para o visitante) e o link que ocupa o resto da linha, com título, tipo, minutos, a marca **Concluída** e a seta.
+- [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, a capa em caixa (ícone, título, introdução, dados, progresso da conta e a ação principal), as etapas, avisos e a etapa aberta ou o aviso de etapas não publicadas.
 
 </details>
 

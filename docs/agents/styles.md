@@ -468,10 +468,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/training/](../../services/frontend/src/styles/study/training/)
 
 - [index.ts](../../services/frontend/src/styles/study/training/index.ts) — Carrega as abas das seções e as etapas, as linhas de atividade, as ações da linha e o treino surpresa.
-- [actions.css](../../services/frontend/src/styles/study/training/actions.css) — Define o link do destino da atividade com sublinhado pronto e seta e o botão de conclusão, com o ícone sempre visível, o estado concluído em verde e o carimbo só depois de um clique.
-- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Organiza as linhas de atividade com a conclusão à esquerda, número que fica verde ao concluir, título, duração e o link na outra ponta, sem a coluna de conclusão para o visitante.
-- [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do painel do treino surpresa e do bloco da pausa, dispõe as questões e a última linha com a correção e colore o retorno geral.
-- [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Ajusta a faixa de abas das seções e monta as etapas do treino com o progresso no cabeçalho e uma ficha por etapa, a aberta na cor da área e as concluídas com o número verde, rolando no celular.
+- [actions.css](../../services/frontend/src/styles/study/training/actions.css) — Define o link sublinhado só ao passar o ponteiro e a caixa de seleção circular da atividade, com alvo de 44 px, a marca verde ao concluir, o foco na caixa inteira e a entrada animada da marca.
+- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Organiza a caixa da etapa e as linhas da lista de verificação, com a caixa de seleção à esquerda, o link que ocupa o resto da linha, o título em tom secundário quando concluído e o rótulo discreto dos grupos.
+- [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do treino surpresa e do bloco da pausa, dispõe as questões e a correção e monta a grade das caixas de módulos das estratégias.
+- [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Ajusta a faixa de abas das seções e desenha os links compactos das etapas sobre um trilho rebaixado, com a etapa aberta em superfície elevada e rolagem no celular.
 
 ### [study/verification/](../../services/frontend/src/styles/study/verification/)
 

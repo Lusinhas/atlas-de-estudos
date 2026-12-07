@@ -144,7 +144,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **study/**
       - **course/**
-        - [resume.spec.ts](../../tests/suites/features/study/course/resume.spec.ts) — Com um estudante conectado, troca **Começar a leitura** por **Continuar: <aula>** e por **Rever o curso**, confere o medidor da coluna lateral, a numeração 1.1 e o carimbo **Concluída** só nas aulas feitas.
+        - [resume.spec.ts](../../tests/suites/features/study/course/resume.spec.ts) — Com um estudante conectado, troca **Começar: <aula>** por **Continuar: <aula>** e por **Rever o curso** na capa, confere o medidor da coluna lateral, a numeração 1.1 e a marca **Concluída** só nas aulas feitas.
       - **examples/**
         - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a questão de origem sem fonte mostra banca, ano e número como dados, sem link, aviso de nova aba, indicação de destino nem inversão sob o ponteiro.
       - **reader/**
@@ -168,10 +168,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **trail/**
         - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Confere que a biblioteca e os treinos não repetem o caminho e que o curso, a aula, a trilha e as estratégias seguem os níveis do endereço, terminam no título da página e nomeiam cada link pelo título do destino.
       - **training/**
-        - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica o número, o título completo e a duração abaixo do título de cada aula no treino, com abertura por toque ou teclado, o progresso preservado, o rótulo **Concluída** no início do nome do botão e a conclusão afastada de **Ler aula**.
-        - [continue.spec.ts](../../tests/suites/features/study/training/continue.spec.ts) — Troca **Começar treino** por **Continuar treino** e **Escolher outro treino** conforme as atividades são concluídas, confere a contagem acessível da etapa e a faixa de abas entre os treinos e as estratégias.
-        - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a leitura da referência da prova e do título da questão, a ordem de foco da conclusão para o destino e a conclusão reversível no treino.
-        - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa as etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso, a posição e a contagem da etapa como dados na barra de título e o destaque em cores forçadas.
+        - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica a linha da atividade como lista de verificação: caixa de seleção circular de 44 px chamada “Concluir: …”, título completo e legível depois de concluído, duração, ausência de **Ler aula**, a conclusão à esquerda do link e a abertura por toque ou teclado.
+        - [continue.spec.ts](../../tests/suites/features/study/training/continue.spec.ts) — Troca **Começar: <atividade>** por **Continuar treino: <atividade>** e **Escolher outro treino** conforme as caixas de seleção são marcadas, confere o progresso da capa, a contagem acessível da etapa e a faixa de abas entre os treinos e as estratégias.
+        - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a referência da prova, o tipo Questão e o título legível, a ordem de foco da caixa de seleção para o link e a conclusão reversível no treino.
+        - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa as etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso, os dados do cabeçalho da etapa e o destaque em cores forçadas.
       - **visitor/**
         - [notebook.spec.ts](../../tests/suites/features/study/visitor/notebook.spec.ts) — Confere que o visitante lê, faz a verificação e abre a Aula rápida só durante a visita, vê **Entrar para salvar**, **Entre para anotar** e a nota do caderno no leitor, no curso e na trilha, e que o estudante conectado vê as ações do caderno nas mesmas páginas.
   - **platform/**

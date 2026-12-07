@@ -20,8 +20,8 @@ export function Activities({ stage, stages, sections, progress }: Props) {
   const mixed = sections.length > 1;
 
   return (
-    <section className="st-panel st-checklist" aria-labelledby="training-stage">
-      <header className="st-bar">
+    <section className="sheet st-checklist" aria-labelledby="training-stage">
+      <header className="sheet-head">
         <h2 id="training-stage">
           <span className="st-marker" aria-hidden="true">
             {stages.indexOf(stage) + 1}

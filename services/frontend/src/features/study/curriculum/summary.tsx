@@ -17,8 +17,8 @@ export function Summary({ course, lessons, next, member }: Props) {
 
   return (
     <aside className="detail-rail" aria-label="Sobre o curso">
-      <section className="st-panel" aria-labelledby="progresso-do-curso">
-        <header className="st-bar">
+      <section className="sheet" aria-labelledby="progresso-do-curso">
+        <header className="sheet-head">
           <h2 id="progresso-do-curso">Seu progresso</h2>
         </header>
         {member ? (

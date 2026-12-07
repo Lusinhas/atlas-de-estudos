@@ -86,7 +86,7 @@
   white-space: nowrap;
 }
 
-.st-item-copy > .st-data {
+.st-item-copy > .facts {
   margin-top: var(--space-1);
 }
 

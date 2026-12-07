@@ -50,7 +50,7 @@
   text-decoration-color: currentColor;
 }
 
-.st-cover-copy > .st-data {
+.st-cover-copy > .facts {
   margin-top: var(--space-2);
 }
 

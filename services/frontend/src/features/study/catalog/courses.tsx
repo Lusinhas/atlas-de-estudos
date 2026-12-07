@@ -41,8 +41,8 @@ function Shelf({ label, area, courses }: ShelfProps) {
   const id = useId();
 
   return (
-    <section className="st-panel st-shelf" aria-labelledby={id}>
-      <header className="st-bar">
+    <section className="sheet st-shelf" aria-labelledby={id}>
+      <header className="sheet-head">
         <h2 id={id}>
           <Emblem
             sources={[area?.icon, courses[0].category?.icon]}
@@ -85,7 +85,7 @@ function Empty({ scoped }: { scoped: boolean }) {
   );
 
   return (
-    <div className="st-panel">
+    <div className="sheet">
       <Blank action={action}>Nenhum curso encontrado nesta seleção.</Blank>
     </div>
   );

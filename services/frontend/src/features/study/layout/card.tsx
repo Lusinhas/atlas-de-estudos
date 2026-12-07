@@ -23,7 +23,7 @@ export function CatalogItem(props: ItemProps) {
           <a href={href}>{title}</a>
         </h3>
         {description && <p>{description}</p>}
-        <Data items={facts} />
+        <Data items={facts} plain />
       </div>
       <div className="st-item-action">{action}</div>
     </article>

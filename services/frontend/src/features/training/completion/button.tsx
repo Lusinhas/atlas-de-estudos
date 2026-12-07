@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "~/ui/elements";
 
 interface Props {
@@ -9,8 +9,14 @@ interface Props {
 
 export function ActivityCompletion({ complete, description, toggle }: Props) {
   const writing = useRef(false);
-  const [saving, setSaving] = useState(false);
+  const [wanted, setWanted] = useState<boolean>();
   const [interacted, setInteracted] = useState(false);
+
+  useEffect(() => {
+    if (wanted === complete) {
+      setWanted(undefined);
+    }
+  }, [wanted, complete]);
 
   async function activate() {
     if (writing.current) {
@@ -18,14 +24,15 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
     }
 
     writing.current = true;
-    setSaving(true);
+    setWanted(!complete);
     setInteracted(true);
 
     try {
-      await toggle();
+      if (!(await toggle())) {
+        setWanted(undefined);
+      }
     } finally {
       writing.current = false;
-      setSaving(false);
     }
   }
 
@@ -33,9 +40,9 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
     <label className="st-check" data-motion={interacted || undefined}>
       <input
         type="checkbox"
-        checked={complete}
+        checked={wanted ?? complete}
         aria-label={`Concluir: ${description}`}
-        aria-busy={saving || undefined}
+        aria-busy={wanted !== undefined || undefined}
         onChange={() => void activate()}
       />
       <span className="st-check-mark" aria-hidden="true">

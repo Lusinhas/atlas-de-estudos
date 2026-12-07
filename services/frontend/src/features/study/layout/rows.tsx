@@ -53,9 +53,14 @@ export function Facts({ items }: { items: string[] }) {
   );
 }
 
-export function Data({ items }: { items: [term: string, value: ReactNode][] }) {
+interface DataProps {
+  items: [term: string, value: ReactNode][];
+  plain?: boolean;
+}
+
+export function Data({ items, plain }: DataProps) {
   return (
-    <dl className="st-data">
+    <dl className={plain ? "facts plain" : "facts"}>
       {items.map(([term, value]) => (
         <div key={term}>
           <dt>{term}</dt>

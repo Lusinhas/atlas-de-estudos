@@ -25,7 +25,7 @@ export function Strategies({ data }: { data: Collection }) {
       <Sections current={places.strategies.href} />
       <div className="st-modules">
         {modules.map(([title, lessons], index) => (
-          <section key={title} className="st-panel" aria-label={title}>
+          <section key={title} className="sheet" aria-label={title}>
             <Directory
               course="estrategias-de-prova"
               title={title}
@@ -39,7 +39,7 @@ export function Strategies({ data }: { data: Collection }) {
           </section>
         ))}
         {!modules.length && (
-          <div className="st-panel">
+          <div className="sheet">
             <Blank>Nenhuma estratégia publicada ainda.</Blank>
           </div>
         )}
