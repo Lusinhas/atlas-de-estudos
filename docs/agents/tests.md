@@ -85,6 +85,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [timer.spec.ts](../../tests/suites/features/practice/simulation/timer.spec.ts) — Verifica a entrega manual após seis horas no modo sem prazo, a rejeição da duração zero e a correção automática ao vencer o prazo.
       - **writing/**
         - [library.spec.ts](../../tests/suites/features/practice/writing/library.spec.ts) — Compara as linhas de propostas e modelos com a linha de Provas e mantém a tecla do repertório na linha do título.
+        - [tabs.spec.ts](../../tests/suites/features/practice/writing/tabs.spec.ts) — Confere que a aba aberta da oficina usa `--select` e `--select-ink`, pelas cores computadas e pela cor predominante da captura, com e sem movimento.
         - [workshop.spec.ts](../../tests/suites/features/practice/writing/workshop.spec.ts) — Indica a seção aberta da oficina, registra o rascunho da atividade e confere a moldura do repertório e da atividade inexistente.
     - **rendering/**
       - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.

@@ -304,10 +304,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [practice/writing/](../../services/frontend/src/styles/practice/writing/)
 
-- [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne a página da oficina, as abas das coleções e os filtros, carregados depois da entrada de prática.
+- [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne a página da oficina, as abas das coleções, a marca da coleção aberta e os filtros, carregados depois da entrada de prática.
 - [filters.css](../../services/frontend/src/styles/practice/writing/filters.css) — Distribui a busca, a instituição, o ano e as ações dos filtros na janela da oficina e alarga as ações no celular.
+- [mark.css](../../services/frontend/src/styles/practice/writing/mark.css) — Pinta a coleção aberta em vídeo invertido com `--select` sob o texto em `--select-ink` e inverte por diferença os rótulos que a marca atravessa enquanto desliza.
 - [page.css](../../services/frontend/src/styles/practice/writing/page.css) — Define a cor e a quebra de palavras longas das páginas da oficina, a leitura dos textos em corpo maior e o controle que expande repertórios e comentários.
-- [tabs.css](../../services/frontend/src/styles/practice/writing/tabs.css) — Desenha a navegação entre propostas, modelos e repertórios com contagens e o vídeo invertido que desliza até a coleção escolhida.
+- [tabs.css](../../services/frontend/src/styles/practice/writing/tabs.css) — Desenha a navegação entre propostas, modelos e repertórios com ícones, contagens, passagem do ponteiro e a grade de três colunas do celular.
 
 ## [search/](../../services/frontend/src/styles/search/)
 

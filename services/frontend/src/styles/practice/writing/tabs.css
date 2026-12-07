@@ -9,6 +9,7 @@
 
 .wr-tab {
   position: relative;
+  isolation: isolate;
   display: flex;
   align-items: center;
   gap: var(--space-3);
@@ -22,31 +23,13 @@
     color var(--duration-quick) var(--ease-out);
 }
 
-.wr-tab:is(:hover, [aria-current]) {
-  color: var(--text);
-}
-
 .wr-tab:hover {
   background: var(--overlay);
+  color: var(--text);
 }
 
 .wr-tab:active {
   background: var(--line-strong);
-}
-
-:is(.wr-tab[aria-current], [data-painted] > .wr-tab)::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: var(--select);
-  mix-blend-mode: difference;
-  clip-path: var(--tab-clip, none);
-  pointer-events: none;
-}
-
-[data-painted] > .wr-tab::before {
-  transition: clip-path var(--duration-slow) var(--ease-in-out);
 }
 
 .wr-tab > span {
@@ -88,12 +71,5 @@
 @media (max-width: 420px) {
   .wr-tab small {
     display: none;
-  }
-}
-
-@media (forced-colors: active) {
-  .wr-tab[aria-current] {
-    outline: 2px solid CanvasText;
-    outline-offset: -2px;
   }
 }
