@@ -98,7 +98,7 @@ Verificação direcionada. Confira o gabarito e a numeração por caderno, a esc
 
 - [Teste de ocorrências em cadernos de prova](../../services/backend/tests/database/catalog/members.rs)
 - [Navegação por caderno](../../services/frontend/tests/practice/booklet.test.ts)
-- [Filtro no navegador](../../tests/suites/features/practice/bank.spec.ts)
+- [Filtro no navegador](../../tests/suites/features/practice/catalog/bank.spec.ts)
 
 ## Respostas, pistas e simulados
 
@@ -117,7 +117,8 @@ O simulado sorteia questões elegíveis e associa cada item à revisão do gabar
 
 Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do erro salvo e a retomada de um simulado. Os testes Rust cobrem revisão e gabaritos inelegíveis.
 
-- [Jornada de prática](../../tests/suites/features/practice/bank.spec.ts)
+- [Pistas e motivo do erro](../../tests/suites/features/practice/question/hints.spec.ts)
+- [Retomada do simulado](../../tests/suites/features/practice/simulation/resume.spec.ts)
 - [Teste de pontuação](../../services/backend/tests/catalog/scoring.rs)
 - [Revisão de gabarito](../../services/backend/tests/database/storage/grading.rs)
 
@@ -135,7 +136,7 @@ A biblioteca de redações reúne propostas, modelos e repertórios. Propostas v
 Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura de propostas e redações com o acervo local e o rascunho salvo na atividade da oficina.
 
 - [Filtros de redação](../../services/backend/tests/catalog/boundaries.rs)
-- [Oficina no navegador](../../tests/suites/features/practice/catalog.spec.ts)
+- [Oficina no navegador](../../tests/suites/features/practice/writing/workshop.spec.ts)
 
 ## Caderno, revisões e caderno de erros
 
@@ -155,7 +156,7 @@ Verificação direcionada. Cubra a separação dos proprietários, a reabertura 
 
 - [Teste de separação por proprietário local](../../services/frontend/tests/notebook/local/ownership.test.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/collections.spec.ts)
-- [Tentativa e motivo](../../tests/suites/features/practice/bank.spec.ts)
+- [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
 
 ## Leitura sem rede
 

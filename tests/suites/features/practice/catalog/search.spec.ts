@@ -47,40 +47,6 @@ test("as coleções explicam uma busca sem resultados e a questão de redação 
   }
 });
 
-test("a oficina indica a seção aberta e registra o rascunho da atividade", async ({
-  page,
-}) => {
-  await page.goto("/redacoes");
-  const areas = page.getByRole("navigation", { name: "Áreas da oficina de redação" });
-  await expect(areas.getByRole("link", { name: /Propostas/ })).toHaveAttribute(
-    "aria-current",
-    "page",
-  );
-
-  await areas.getByRole("link", { name: /Modelos/ }).click();
-  await expect(page).toHaveURL(/\/redacoes\/modelos$/);
-  await expect(areas.getByRole("link", { name: /Modelos/ })).toHaveAttribute(
-    "aria-current",
-    "page",
-  );
-
-  await page.goto("/redacoes/atividades/convocacao-comunitaria");
-  const draft = page.getByRole("textbox", { name: "Texto da redação" });
-  const state = page.locator(".wr-draft-state");
-  await expect(state).toContainText("0 palavras");
-
-  await draft.fill("Convocamos os moradores");
-  await expect(state).toContainText("Alterações não salvas");
-  await expect(state).toContainText("3 palavras");
-
-  await page.getByRole("button", { name: "Salvar rascunho" }).click();
-  await expect(state).toContainText("Salvo neste navegador");
-  await page.reload();
-  await expect(page.getByRole("textbox", { name: "Texto da redação" })).toHaveValue(
-    "Convocamos os moradores",
-  );
-});
-
 test.describe("catálogo sem JavaScript", () => {
   test.use({ javaScriptEnabled: false });
 
