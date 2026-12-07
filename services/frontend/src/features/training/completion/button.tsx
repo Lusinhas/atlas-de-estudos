@@ -13,6 +13,7 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
   const writing = useRef(false);
   const [saving, setSaving] = useState(false);
   const [interacted, setInteracted] = useState(false);
+  const label = complete ? "Concluída" : "Concluir";
 
   async function activate() {
     if (writing.current) {
@@ -42,13 +43,13 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
       aria-busy={saving}
       aria-disabled={saving}
       data-motion={interacted || undefined}
-      aria-label={`${complete ? "Reabrir" : "Concluir"}: ${description}`}
+      aria-label={`${label}: ${description}`}
       onClick={activate}
     >
       <span className="st-check" aria-hidden="true">
         <AtlasIcon name="correct" size={16} />
       </span>
-      {complete ? "Concluída" : "Concluir"}
+      {label}
     </button>
   );
 }

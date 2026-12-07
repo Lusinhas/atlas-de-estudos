@@ -42,10 +42,10 @@ test("a questão do treino mantém o título legível e a conclusão reversível
     await page.keyboard.press("Tab");
     await expect(complete).toBeFocused();
     await complete.press("Space");
-    const reopen = row.getByRole("button", { name: /^Reabrir:/ });
-    await expect(reopen).toHaveAttribute("aria-pressed", "true");
+    const completed = row.getByRole("button", { name: /^Concluída:/ });
+    await expect(completed).toHaveAttribute("aria-pressed", "true");
     await page.reload();
-    await reopen.click();
+    await completed.click();
     await expect(complete).toHaveAttribute("aria-pressed", "false");
     await solve.focus();
     await solve.press("Enter");

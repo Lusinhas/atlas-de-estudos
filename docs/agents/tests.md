@@ -135,7 +135,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **trail/**
         - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Percorre a biblioteca, o curso, a aula, os treinos, a trilha e as estratégias e confere que o caminho segue os níveis do endereço, termina no título da página e nomeia cada link pelo título do destino.
       - **training/**
-        - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica o número, o título completo e a duração abaixo do título de cada aula no treino, com abertura por toque ou teclado e preservação do progresso.
+        - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica o número, o título completo e a duração abaixo do título de cada aula no treino, com abertura por toque ou teclado, preservação do progresso e o rótulo **Concluída** no início do nome do botão concluído.
         - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a leitura da referência da prova e do título da questão, a abertura por teclado e a conclusão reversível no treino.
         - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa a lista de etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso e o destaque em cores forçadas.
   - **platform/**

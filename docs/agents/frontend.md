@@ -963,7 +963,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/completion/](../../services/frontend/src/features/training/completion/)**
 
-- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Alterna a conclusão da atividade com marca de verificação, reflete o salvamento em andamento e anima a mudança de tamanho do botão.
+- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Alterna a conclusão da atividade com marca de verificação e nome acessível iniciado pelo rótulo visível, **Concluir** ou **Concluída**, reflete o salvamento em andamento e anima a mudança de tamanho do botão.
 - [index.ts](../../services/frontend/src/features/training/completion/index.ts) — Expõe o botão de conclusão de atividade.
 
 **[features/training/directory/](../../services/frontend/src/features/training/directory/)**
