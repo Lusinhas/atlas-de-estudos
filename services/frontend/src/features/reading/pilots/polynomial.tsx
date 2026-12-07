@@ -18,20 +18,16 @@ export function syntheticDivision(values: number[], root: number) {
 export function Polynomial() {
   const [selection, choose] = useState<number | null>(null);
   const step = selection ?? 0;
-  const sums = syntheticDivision(coefficients, 2);
-  const previous = sums[step - 1];
-  const value = coefficients[step];
 
   return (
-    <figure className="st-fractions st-polynomial">
-      <h3>Briot–Ruffini</h3>
+    <figure className="st-polynomial">
+      <h3 className="eyebrow">Briot–Ruffini</h3>
       <p>Escolha um termo do dividendo.</p>
       <p>2x³ − 3x² − 8x + 12 dividido por x − 2 · Raiz 2</p>
-      <div className="st-actions">
+      <div className="st-polynomial-terms">
         {terms.map((term, i) => (
           <button
             type="button"
-            className="st-btn"
             aria-pressed={step === i}
             onClick={() => i !== step && choose(i)}
             key={term}
@@ -40,35 +36,22 @@ export function Polynomial() {
           </button>
         ))}
       </div>
-      <div
-        aria-live="polite"
-        className={selection === null ? undefined : "st-change"}
-        key={step}
-      >
-        <p>
-          {step === 0
-            ? "Copie o primeiro coeficiente, 2."
-            : `Multiplique a soma anterior por 2 e adicione o coeficiente ${value}.`}
-        </p>
-        <strong>
-          {step ? `${previous} × 2 + (${value}) = ${sums[step]}` : "2 → 2"}
-        </strong>
-        <p>Somas obtidas · {sums.slice(0, step + 1).join(" → ")}</p>
-        {step === 3 && <p>Quociente: 2x² + x − 6. Resto: 0.</p>}
+      <div className="st-polynomial-result" aria-live="polite">
+        <Step key={step} step={step} changed={selection !== null} />
       </div>
-      <div className="st-actions">
+      <div className="actions">
         <button
           type="button"
-          className="st-btn"
+          className="button small"
           disabled={step === 0}
           onClick={() => choose(step - 1)}
         >
           Passo anterior
         </button>
-        <small>Passo {step + 1} de 4</small>
+        <span className="eyebrow">Passo {step + 1} de 4</span>
         <button
           type="button"
-          className="st-btn"
+          className="button small"
           disabled={step === 3}
           onClick={() => choose(step + 1)}
         >
@@ -79,5 +62,24 @@ export function Polynomial() {
         Somas obtidas · 2 → 1 → −6 → 0. Quociente 2x² + x − 6 e resto zero.
       </p>
     </figure>
+  );
+}
+
+function Step({ step, changed }: { step: number; changed: boolean }) {
+  const sums = syntheticDivision(coefficients, 2);
+  const previous = sums[step - 1];
+  const value = coefficients[step];
+
+  return (
+    <div className="st-polynomial-step" data-changed={changed || undefined}>
+      <p>
+        {step === 0
+          ? "Copie o primeiro coeficiente, 2."
+          : `Multiplique a soma anterior por 2 e adicione o coeficiente ${value}.`}
+      </p>
+      <strong>{step ? `${previous} × 2 + (${value}) = ${sums[step]}` : "2 → 2"}</strong>
+      <p>Somas obtidas · {sums.slice(0, step + 1).join(" → ")}</p>
+      {step === 3 && <p>Quociente: 2x² + x − 6. Resto: 0.</p>}
+    </div>
   );
 }

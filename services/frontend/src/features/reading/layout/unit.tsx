@@ -24,7 +24,7 @@ export function UnitIntroduction({
     <details className="disclosure">
       <PanelSummary className="st-sequence-row press-feedback">
         <span className="st-sequence-copy">
-          <small>Introdução à unidade</small>
+          <span className="eyebrow">Introdução à unidade</span>
           <strong>{unit.title}</strong>
         </span>
         <Icon name="down" size={17} />

@@ -1,161 +1,132 @@
 .st-reader {
-  --reader-font: 17.28px;
+  --reader-font: var(--text-read);
 }
+
 .st-reader[data-size="0"] {
-  --reader-font: 15.8px;
+  --reader-font: var(--text-ui);
 }
+
 .st-reader[data-size="2"] {
-  --reader-font: 19.6px;
+  --reader-font: calc(var(--text-read) * 1.15);
 }
+
 .st-paper {
-  border-radius: 15px;
-  background: white;
-  border: 1px solid #c0cde0;
-  box-shadow: 0 2px 0 #c5d4e9;
-  padding: clamp(16.8px, 2.35vw, 28px);
-  color: #1c2f52;
   min-width: 0;
+  color: var(--text-read);
+  font-size: var(--reader-font);
+  line-height: var(--leading-read);
 }
-.st-paper h2 {
-  font:
-    710 25.23px / 1.3 Inter,
-    sans-serif;
-  letter-spacing: -0.027em;
-}
-.st-paper h3 {
-  font:
-    700 21px / 1.3 Inter,
-    sans-serif;
-  margin: 20px 0 8px;
-}
-.st-paper p,
+
 .st-paper .rich {
-  color: #1c2f52;
-  font:
-    420 var(--reader-font) / 1.72 Inter,
-    sans-serif;
-}
-.st-paper p {
-  margin: 14px 0 0;
-}
-.st-paper .rich :where(p) + p {
-  margin-top: 0.82em;
-}
-.st-reader .rich {
   min-width: 0;
+  color: inherit;
+  line-height: inherit;
   overflow-wrap: break-word;
 }
-.st-reader .rich-table,
+
 .st-reader .katex-display {
-  overflow-x: auto;
-  max-width: 100%;
+  margin-block: 1.1em;
+  padding-block: 0.3em;
+  overflow: auto hidden;
 }
-.st-reader dd {
-  min-width: 0;
+
+.st-reader .rich > p,
+.st-reader .rich > ul,
+.st-reader .rich > ol,
+.st-reader .rich > .katex-display {
+  max-width: var(--measure);
 }
-.st-prose > section + section {
-  padding: 0;
-  margin: 1.45em 0 0;
-  border: 0;
-}
-.st-prose > section + section + section {
-  padding-top: 17.28px;
-  margin-top: 17.28px;
-  border-top: 1px solid #d9e3ef;
-}
-.st-prose > section > h3,
-.st-prose > section > h4 {
-  color: #213f68;
-  margin: 0;
-  font:
-    710 1.22em / 1.28 Inter,
-    sans-serif;
-  letter-spacing: -0.027em;
-}
-.st-prose > section > h4 {
-  font-size: 1.06em;
-}
-.st-prose {
-  font-size: var(--reader-font);
-}
-.st-prose > section:first-child > .rich > p:first-child {
-  margin-top: 0;
-}
-.st-prose[data-introduction] > section > h2 {
-  margin-bottom: 0.55em;
-  color: #183357;
-  font-size: 1.46em;
-}
-.st-prose[data-introduction] > section:not(:first-child) .rich p {
-  line-height: 1.68;
-  margin: 0;
-}
-.st-prose[data-introduction] > section:not(:first-child) h3 {
-  letter-spacing: -0.025em;
-  margin-bottom: 0.48em;
-}
-.st-prose[data-introduction] > section:not(:first-child) .rich p + p {
-  margin-top: 0.74em;
-}
-.st-prose:not([data-introduction]) > section > :is(h2, h3, h4) {
-  margin: 0 0 0.55em;
-  color: #1d375c;
-  font:
-    710 1.22em / 1.3 Inter,
-    sans-serif;
-}
-.st-prose:not([data-introduction]) > section[data-lead] > :is(h2, h3, h4) {
-  color: #183357;
-  font-size: 1.46em;
-}
-.st-prose:not([data-introduction]) > section + section {
-  margin-top: 1.35em;
-}
-.st-prose:not([data-introduction]) > section + section + section,
-.st-prose:not([data-introduction]) > section + section:has(> h3) {
+
+.st-paper .rich > * + * {
   margin-top: 1em;
-  padding-top: 1em;
-  border-top: 1px solid #d9e3ef;
 }
-.st-prose:not([data-introduction])
-  > section:first-child:not(:has(.rich > *))
-  + section {
+
+.st-paper .rich > p + p {
   margin-top: 0.85em;
 }
-.st-prose:not([data-introduction]) > section > :is(h2, h3, h4) + .rich > p:first-child,
-.st-prose[data-introduction] > section > h2 + .rich > p:first-child {
-  margin-top: 0;
+
+.st-paper .rich a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
 }
-.st-prose .st-preface {
-  display: grid;
-  margin: 0;
-  padding: 0.78em 1em;
-  grid-template-columns: 1.2em minmax(0, 1fr);
-  gap: 0.75em;
-  color: #2b4768;
-  background: #edf4fb;
-  border-radius: 10px;
-  font:
-    460 1em / 1.6 Inter,
-    sans-serif;
+
+.st-paper .rich a:hover {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
 }
-.st-prose .st-preface svg {
-  inline-size: 1.2em;
-  block-size: 1.2em;
-  margin-top: 0.18em;
-  color: #426690;
-}
-.st-prose .st-preface + .rich {
-  margin-block-start: 0.85em;
-}
-@media (max-width: 720px) {
-  .st-prose .st-preface {
-    padding-inline: 0.7em;
-    gap: 0.5em;
-  }
-}
+
 .st-reader .formula-suffix {
   display: inline-block;
   max-width: 100%;
   white-space: nowrap;
+}
+
+.st-prose > * + section {
+  margin-top: 2.25em;
+}
+
+.st-prose > section + section:has(> h4) {
+  margin-top: 1.6em;
+}
+
+.st-prose h2,
+.st-prose h3,
+.st-prose h4 {
+  max-width: var(--measure);
+  color: var(--text);
+}
+
+:is(.st-prose h2, .st-application > h2) {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4em;
+}
+
+.st-prose h2 {
+  margin-bottom: 0.6em;
+}
+
+:is(.st-prose h2, .st-application > h2)::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  background: var(--area);
+}
+
+.st-prose h3 {
+  margin-bottom: 0.5em;
+  font: var(--weight-strong) 1.3em / var(--leading-tight) var(--font-text);
+}
+
+.st-prose h4 {
+  margin-bottom: 0.4em;
+  font: var(--weight-strong) 1.06em / var(--leading-tight) var(--font-text);
+}
+
+.st-prose[data-introduction] > section:first-child > .rich > p:first-child {
+  color: var(--text);
+  font-size: 1.12em;
+  line-height: 1.6;
+}
+
+.st-prose .st-preface {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3);
+  max-width: var(--measure);
+  margin: 0 0 1em;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line-strong);
+  border-inline-start: 3px solid var(--area);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.st-prose .st-preface svg {
+  margin-top: 0.2em;
+  color: var(--area);
 }

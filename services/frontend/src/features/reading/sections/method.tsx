@@ -1,17 +1,16 @@
-import { Compass } from "lucide-react";
 import type { Chapter } from "~/features/reading/content/chapters";
 import { ReadingText } from "~/features/reading/materials";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon, Icon } from "~/ui/elements";
 
 export function Method({ chapters }: { chapters: Chapter[] }) {
   const [introduction, ...steps] = chapters;
 
   return (
-    <article className="st-paper st-method">
-      <header id={introduction.id}>
+    <article className="window st-paper st-method">
+      <header id={introduction.id} className="st-head">
         <h3>
-          <span className="st-book">
-            <Compass size={19} strokeWidth={1.65} aria-hidden="true" />
+          <span className="st-glyph">
+            <AtlasIcon name="compass" size={18} />
           </span>
           {introduction.title}
         </h3>

@@ -46,7 +46,7 @@ export function Completion({
       <button
         ref={control}
         type="button"
-        className="st-btn st-primary st-complete"
+        className="button primary st-complete"
         aria-pressed={complete}
         aria-label={complete ? done : mark}
         aria-busy={saving}
@@ -56,15 +56,18 @@ export function Completion({
         onClick={activate}
       >
         <span aria-hidden="true" data-current={!complete}>
+          <Icon name="dot" size={16} />
           {mark}
         </span>
         <span aria-hidden="true" data-current={complete}>
-          <Icon name="check" size={16} />
+          <Icon name="success" size={16} />
           {done}
         </span>
       </button>
       {progress.unavailable && (
-        <p role="status">Não foi possível consultar o progresso da leitura.</p>
+        <p className="hint" role="status">
+          Não foi possível consultar o progresso da leitura.
+        </p>
       )}
       <Toast
         message={failed ? "Não foi possível salvar a leitura." : ""}

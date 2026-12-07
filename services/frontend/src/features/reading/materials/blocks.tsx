@@ -1,4 +1,3 @@
-import { Compass } from "lucide-react";
 import { useId } from "react";
 import type { Block, Study } from "~/features/reading/publication";
 import { keyed } from "~/ui/common/keys";
@@ -51,11 +50,11 @@ export function ReadingText({
             return (
               <aside className="st-material-recap" key={key}>
                 <header>
-                  <span>
-                    <Compass size={21} strokeWidth={1.65} aria-hidden="true" />
+                  <span className="st-glyph">
+                    <AtlasIcon name="compass" size={18} />
                   </span>
                   <div>
-                    <small>Retomada</small>
+                    <span className="eyebrow">Retomada</span>
                     <strong>
                       <Prose compact text={recap[1]} />
                     </strong>
@@ -75,7 +74,7 @@ export function ReadingText({
               <strong>
                 <AtlasIcon
                   name={value.title === "Exemplo" ? "lesson" : "notebook"}
-                  size={20}
+                  size={18}
                 />
                 <Prose compact text={value.title} />
               </strong>

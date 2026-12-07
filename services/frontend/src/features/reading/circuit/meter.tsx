@@ -15,8 +15,8 @@ export function Meter({
 }) {
   return (
     <>
-      <label>
-        Tensão · {volts} V
+      <label className="st-pilot-range">
+        <span className="label">Tensão · {volts} V</span>
         <input
           type="range"
           min={1}
@@ -25,8 +25,8 @@ export function Meter({
           onChange={(e) => setVolts(Number(e.target.value))}
         />
       </label>
-      <label>
-        Resistência · {ohms} Ω
+      <label className="st-pilot-range">
+        <span className="label">Resistência · {ohms} Ω</span>
         <input
           type="range"
           min={1}
@@ -35,7 +35,7 @@ export function Meter({
           onChange={(e) => setOhms(Number(e.target.value))}
         />
       </label>
-      <table>
+      <table className="table">
         <caption>Medidas do circuito</caption>
         <thead>
           <tr>
@@ -59,6 +59,30 @@ export function Meter({
           </tr>
         </tbody>
       </table>
+    </>
+  );
+}
+
+export function Outcome({
+  matched,
+  reading,
+  next,
+}: {
+  matched: boolean;
+  reading: string;
+  next: () => void;
+}) {
+  return (
+    <>
+      <p className="notice" role="status">
+        {matched
+          ? "Sua previsão corresponde à situação proposta."
+          : "Compare sua previsão com as medidas da situação proposta."}{" "}
+        {reading}
+      </p>
+      <button type="button" className="button" onClick={next}>
+        Experimentar outro circuito
+      </button>
     </>
   );
 }

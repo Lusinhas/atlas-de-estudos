@@ -17,7 +17,7 @@ export function usePosition() {
       const width = Math.min(384, innerWidth - 48);
       const height = Math.min(432, innerHeight * 0.56);
       const column = button.closest(".st-reading");
-      const narrow = (column?.clientWidth ?? innerWidth) <= 768;
+      const narrow = (column?.clientWidth ?? innerWidth) <= 752;
       const left = narrow ? bounds.left : bounds.right - width;
       const top = bounds.bottom + 6.4;
       const alternate = bounds.top - height - 6.4;

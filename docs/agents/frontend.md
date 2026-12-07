@@ -555,16 +555,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/actions/](../../services/frontend/src/features/reading/actions/)**
 
-- [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta as atividades de prática inseridas na aula e suas respostas.
-- [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe exercícios do leitor, edição de notas e acompanhamento do progresso.
-- [notes.tsx](../../services/frontend/src/features/reading/actions/notes.tsx) — Liga os controles de anotação do leitor ao caderno local.
+- [application.tsx](../../services/frontend/src/features/reading/actions/application.tsx) — Apresenta a questão de prova vinculada ao fim dos exercícios, com a origem e o acesso à resolução.
+- [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta a verificação e as atividades de prática da aula em janelas com enunciado, resposta e raciocínio.
+- [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe os exercícios do leitor e o acompanhamento do progresso.
 - [progress.ts](../../services/frontend/src/features/reading/actions/progress.ts) — Carrega o progresso da aula no aparelho e coordena as atualizações de conclusão.
 - [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.
 
 **[features/reading/completion/](../../services/frontend/src/features/reading/completion/)**
 
-- [index.tsx](../../services/frontend/src/features/reading/completion/index.tsx) — Confere a gravação local e anima a mudança do botão de conclusão da aula ou estratégia.
-- [state.css](../../services/frontend/src/features/reading/completion/state.css) — Define a confirmação visual e as transições do texto, da cor e do ícone de conclusão.
+- [button.tsx](../../services/frontend/src/features/reading/completion/button.tsx) — Confere a gravação local e anima a mudança de largura, cor e rótulo do botão de conclusão da aula ou estratégia.
+- [closing.css](../../services/frontend/src/features/reading/completion/closing.css) — Separa o fim da aula com uma faixa pontilhada e estiliza os painéis de fontes e anotações, a bibliografia e a linha de ações.
+- [closing.tsx](../../services/frontend/src/features/reading/completion/closing.tsx) — Reúne no fim da aula as fontes, as anotações, a conclusão e os atalhos para a aula anterior e a próxima.
+- [index.ts](../../services/frontend/src/features/reading/completion/index.ts) — Expõe o botão de conclusão e o encerramento da aula.
+- [state.css](../../services/frontend/src/features/reading/completion/state.css) — Define o estado concluído com as cores de sucesso e as transições do rótulo, da cor e do traço do ícone.
 
 **[features/reading/circuit/](../../services/frontend/src/features/reading/circuit/)**
 
@@ -578,9 +581,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [chapters.ts](../../services/frontend/src/features/reading/content/chapters.ts) — Particiona os blocos de aula em capítulos identificáveis para o sumário e a leitura.
 - [examples.tsx](../../services/frontend/src/features/reading/content/examples.tsx) — Organiza a seção de exemplos resolvidos a partir do material publicado.
-- [index.ts](../../services/frontend/src/features/reading/content/index.ts) — Expõe a divisão em capítulos e os componentes de teoria, modelos guiados e exemplos.
-- [models.tsx](../../services/frontend/src/features/reading/content/models.tsx) — Desenha modelos de frações e conduz a interação com os exemplos guiados.
-- [theory.tsx](../../services/frontend/src/features/reading/content/theory.tsx) — Apresenta a explicação teórica e os capítulos selecionados do material da aula.
+- [index.ts](../../services/frontend/src/features/reading/content/index.ts) — Expõe a divisão em capítulos e os componentes de teoria e de exemplos.
+- [theory.tsx](../../services/frontend/src/features/reading/content/theory.tsx) — Apresenta a explicação teórica, os capítulos selecionados e as janelas de conceitos da aula.
 
 **[features/reading/contents/](../../services/frontend/src/features/reading/contents/)**
 
@@ -606,11 +608,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o cabeçalho da aula com sua identificação e navegação contextual.
+- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o caminho da página e a abertura da aula com módulo, título, etapa, metadados e acesso ao estudo sem rede.
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, as abas de modo e a navegação sequencial.
-- [sequence.tsx](../../services/frontend/src/features/reading/layout/sequence.tsx) — Identifica a sequência de aula e oferece a navegação entre leituras e o retorno ao curso.
+- [sequence.tsx](../../services/frontend/src/features/reading/layout/sequence.tsx) — Identifica a sequência de aula na coluna lateral e oferece a navegação entre leituras e o retorno ao curso.
+- [tabs.tsx](../../services/frontend/src/features/reading/layout/tabs.tsx) — Constrói a barra de abas da aula com o sumário e o tamanho do texto e guarda essa preferência no aparelho.
 - [unit.tsx](../../services/frontend/src/features/reading/layout/unit.tsx) — Resolve os endereços da unidade e mostra sua introdução e os links disponíveis.
-- [tabs.tsx](../../services/frontend/src/features/reading/layout/tabs.tsx) — Constrói os destinos dos modos de leitura e destaca a aba selecionada.
 
 **[features/reading/materials/](../../services/frontend/src/features/reading/materials/)**
 
@@ -623,13 +625,22 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/modes/](../../services/frontend/src/features/reading/modes/)**
 
 - [index.tsx](../../services/frontend/src/features/reading/modes/index.tsx) — Renderiza os links de navegação dos modos e a camada visual que realça o texto sob o marcador.
-- [marker.css](../../services/frontend/src/features/reading/modes/marker.css) — Recorta a cor da aba e dos rótulos à medida que a seleção muda, respeitando a preferência de movimento.
 - [marker.ts](../../services/frontend/src/features/reading/modes/marker.ts) — Mede os quatro limites do modo selecionado após a navegação ou o redimensionamento da barra.
 - [options.ts](../../services/frontend/src/features/reading/modes/options.ts) — Define os modos da aula, seus nomes e os endereços de cada um.
+- [rail.css](../../services/frontend/src/features/reading/modes/rail.css) — Desenha as abas de modo e a seleção em vídeo invertido que desliza entre elas, com contorno no modo de alto contraste.
+
+**[features/reading/notes/](../../services/frontend/src/features/reading/notes/)**
+
+- [draft.ts](../../services/frontend/src/features/reading/notes/draft.ts) — Carrega e grava o rascunho da anotação ou da resposta no caderno local e informa o resultado.
+- [form.tsx](../../services/frontend/src/features/reading/notes/form.tsx) — Apresenta o campo de anotação da aula no painel expansível ou o campo de resposta do exercício.
+- [index.ts](../../services/frontend/src/features/reading/notes/index.ts) — Expõe o formulário de anotações do leitor.
 
 **[features/reading/pilots/](../../services/frontend/src/features/reading/pilots/)**
 
-- [index.ts](../../services/frontend/src/features/reading/pilots/index.ts) — Reúne os laboratórios de circuitos, juros e polinômios incorporáveis ao leitor.
+- [fractions.tsx](../../services/frontend/src/features/reading/pilots/fractions.tsx) — Desenha as barras do modelo de frações e explica a equivalência entre elas.
+- [guided.tsx](../../services/frontend/src/features/reading/pilots/guided.tsx) — Conduz o estudo guiado por etapas selecionáveis, com a leitura anunciada a cada troca.
+- [index.ts](../../services/frontend/src/features/reading/pilots/index.ts) — Reúne os laboratórios de circuitos, juros, frações, estudo guiado e polinômios incorporáveis ao leitor.
+- [lab.css](../../services/frontend/src/features/reading/pilots/lab.css) — Estiliza o laboratório do estudo guiado e as escolhas em vídeo invertido compartilhadas com o polinômio.
 - [polynomial.tsx](../../services/frontend/src/features/reading/pilots/polynomial.tsx) — Calcula a divisão sintética e apresenta a manipulação dos coeficientes de um polinômio.
 
 **[features/reading/publication/](../../services/frontend/src/features/reading/publication/)**
@@ -642,9 +653,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/screen/](../../services/frontend/src/features/reading/screen/)**
 
 - [index.ts](../../services/frontend/src/features/reading/screen/index.ts) — Expõe o componente da página de leitura de uma aula.
-- [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém a seleção do modo de leitura sincronizada com o endereço da aula.
-- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina cabeçalho, navegação, modo de leitura e ações de acompanhamento da aula.
+- [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém a seleção do modo de leitura sincronizada com o endereço e anima a chegada do conteúdo com os tokens de movimento.
+- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina abertura, abas, conteúdo do modo, encerramento e sequência da aula em duas colunas.
 - [quick.tsx](../../services/frontend/src/features/reading/screen/quick.tsx) — Apresenta o resumo da aula ou os marcos que o estudante precisa cumprir para liberá-lo.
+- [scope.css](../../services/frontend/src/features/reading/screen/scope.css) — Neutraliza no leitor as regras de elemento de `.st-study` para que foco, rótulos, campos e botões sigam os controles compartilhados.
 
 **[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
 
