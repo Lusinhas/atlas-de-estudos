@@ -6,6 +6,7 @@ import {
 } from "~/features/editor/session/state";
 import { kinds } from "~/features/study/course";
 import { excerpt } from "~/ui/text/excerpt";
+import { structureDisplay } from "./structure";
 
 export interface Display {
   title: string;
@@ -51,6 +52,10 @@ export function recordDisplay(section: string, item: Row): Display {
         title,
         meta: [text(item.shortName), text(item.slug)],
       };
+    case "categorias":
+    case "disciplinas":
+    case "etapas":
+      return structureDisplay(section, item, title);
     default:
       return asset(item, title);
   }

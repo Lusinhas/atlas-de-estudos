@@ -1,4 +1,7 @@
 export const resources: Record<string, [string, string]> = {
+  categorias: ["areas", "Categorias"],
+  disciplinas: ["courses", "Disciplinas"],
+  etapas: ["modules", "Etapas"],
   aulas: ["lessons", "Aulas"],
   questoes: ["questions", "Questões"],
   redacoes: ["essays", "Redações"],

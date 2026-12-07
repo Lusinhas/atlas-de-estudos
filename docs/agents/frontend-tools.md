@@ -89,6 +89,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [icons.test.ts](../../services/frontend/tests/content/icons.test.ts) — Garante que cada nome do vocabulário de ícones é desenhado com retângulos inteiros sem sobreposição na grade de 16 px, que o tamanho se ajusta a 16 ou 32 px e que nomes desconhecidos usam o desenho padrão.
 - [media.test.ts](../../services/frontend/tests/content/media.test.ts) — Verifica as dimensões das figuras renderizadas, a leitura de mídia do acervo e a preservação das imagens editoriais HTTPS.
 
+### [tests/disciplines/](../../services/frontend/tests/disciplines/)
+
+- [form.test.ts](../../services/frontend/tests/disciplines/form.test.ts) — Confere as coleções de estrutura, as listas obrigatórias de categoria e disciplina, as etapas da aula com o nome da disciplina, o identificador da categoria somente para leitura, o erro junto ao campo, a descrição em texto simples, a localização das mensagens da API e as contagens das listagens.
+- [picker.test.ts](../../services/frontend/tests/disciplines/picker.test.ts) — Confere o estado inicial do seletor de ícone, a gravação sem alterações, a troca que envia o novo campo e anula o outro, a imagem própria que exige envio, a prévia conservada, as regras do arquivo e as opções renderizadas.
+
 ### [tests/editor/](../../services/frontend/tests/editor/)
 
 - [archive.test.ts](../../services/frontend/tests/editor/archive.test.ts) — Verifica a importação de acervos legados com os nomes publicados e a rejeição de seções incompatíveis antes de iniciar o envio.

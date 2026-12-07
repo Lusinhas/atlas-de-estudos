@@ -20,6 +20,9 @@ export const tones: Record<string, string> = {
 
 export const resources: Record<string, string> = {
   session: "Sessão",
+  areas: "Categoria",
+  courses: "Disciplina",
+  modules: "Etapa",
   lessons: "Aula",
   questions: "Questão",
   exams: "Prova",

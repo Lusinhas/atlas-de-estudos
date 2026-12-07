@@ -14,10 +14,6 @@
   user-select: none;
 }
 
-.editor-nav-mark > svg {
-  color: var(--select-ink);
-}
-
 .editor-nav-links:not([data-painted]) a:not([aria-current="page"]) > .editor-nav-mark {
   display: none;
 }
