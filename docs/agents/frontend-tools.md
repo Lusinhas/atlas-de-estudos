@@ -91,6 +91,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/disciplines/](../../services/frontend/tests/disciplines/)
 
+- [emblem.test.ts](../../services/frontend/tests/disciplines/emblem.test.ts) — Confere a ordem do ícone da disciplina, do ícone da categoria e do ícone neutro, o descarte de formatos inesperados, o objeto 3D nomeado ou decorativo, a imagem própria com a chave codificada e as ilhas das listagens sem hidratação.
 - [form.test.ts](../../services/frontend/tests/disciplines/form.test.ts) — Confere as coleções de estrutura, as listas obrigatórias de categoria e disciplina, as etapas da aula com o nome da disciplina, o identificador da categoria somente para leitura, o erro junto ao campo, a descrição em texto simples, a localização das mensagens da API e as contagens das listagens.
 - [picker.test.ts](../../services/frontend/tests/disciplines/picker.test.ts) — Confere o estado inicial do seletor de ícone, a gravação sem alterações, a troca que envia o novo campo e anula o outro, a imagem própria que exige envio, a prévia conservada, as regras do arquivo e as opções renderizadas.
 
@@ -152,7 +153,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/study/catalog/](../../services/frontend/tests/study/catalog/)
 
-- [library.test.ts](../../services/frontend/tests/study/catalog/library.test.ts) — Confere o rótulo e a arte da abertura da biblioteca para a área escolhida e trata chaves herdadas do parâmetro de área como uma área desconhecida.
+- [library.test.ts](../../services/frontend/tests/study/catalog/library.test.ts) — Confere que o rótulo e a arte da abertura da biblioteca vêm do nome e do ícone da categoria escolhida, que sem área a arte da biblioteca continua e que chaves herdadas do parâmetro de área valem como uma área desconhecida.
 - [request.test.ts](../../services/frontend/tests/study/catalog/request.test.ts) — Confere os parâmetros enviados à API, os caminhos antigos e atuais de estratégia e o tratamento de falhas e segmentos excedentes.
 
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)

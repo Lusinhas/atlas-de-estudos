@@ -2,12 +2,17 @@ import { createElement } from "react";
 import { hydrateRoot } from "react-dom/client";
 import { Finder } from "~/features/search/finder";
 import { hideUnavailableIllustrations } from "~/ui/elements";
+import { emblemScenes } from "~/ui/emblem";
 import { paintTabs } from "~/ui/tabs";
 import { formURL } from "./query";
 import { catalogResults } from "./selection";
 
 export function hydrateListing(root: HTMLElement) {
   hideUnavailableIllustrations(root);
+  for (const [box, scene] of emblemScenes(root)) {
+    hydrateRoot(box, scene);
+  }
+
   const tabs = root.querySelector<HTMLElement>("[data-tab-strip]");
   if (tabs) {
     paintTabs(tabs);

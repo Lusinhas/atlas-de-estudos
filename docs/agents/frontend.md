@@ -889,29 +889,30 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/catalog/](../../services/frontend/src/features/study/catalog/)**
 
-- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Oferece todas as áreas e cada área de conhecimento numa faixa dividida em partes iguais, com as contagens de cursos e de aulas como dados separados, a área ativa em vídeo invertido e a opção de removê-la preservando os demais filtros.
-- [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Lista os cursos da seleção num painel agrupado por área, com descrição, etapas e aulas em cada linha, ou informa que não há curso.
-- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Apresenta numa faixa compacta a pesquisa e as seleções de disciplina e formato com rótulos acoplados, conserva a área escolhida num campo oculto e oferece buscar e limpar.
+- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Oferece todas as áreas e cada categoria com aulas publicadas, na ordem e com o nome e o ícone recebidos da API, numa faixa dividida em partes iguais, com as contagens de cursos e de aulas como dados separados, a área ativa em vídeo invertido e a opção de removê-la preservando os demais filtros.
+- [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Lista os cursos da seleção num painel agrupado pela categoria, na ordem das categorias, com o ícone, a descrição, as etapas e as aulas em cada linha, ou informa que não há curso.
+- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Apresenta numa faixa compacta a pesquisa e as seleções de disciplina e formato com rótulos acoplados, conserva num campo oculto a área escolhida quando ela é uma categoria publicada e oferece buscar e limpar.
 - [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas.
-- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a página da biblioteca com a abertura da área escolhida, a faixa de áreas, a faixa de filtros e o painel de cursos ou de resultados.
+- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a página da biblioteca com a abertura da área escolhida, cujo rótulo e arte vêm do nome e do ícone da categoria, a faixa de áreas, a faixa de filtros e o painel de cursos ou de resultados.
 
 **[features/study/course/](../../services/frontend/src/features/study/course/)**
 
-- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas, os nomes das áreas e tipos de conteúdo e o rótulo da contagem de aulas.
+- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes dos tipos de conteúdo e o rótulo da contagem de aulas.
 - [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe os rótulos de classificação, os contratos de cursos e tópicos e os auxiliares de agrupamento e contagem.
-- [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos e tópicos, agrupa os itens da estrutura curricular e formata quantidades no singular ou no plural.
+- [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos, com o ícone e o resumo da categoria, e tópicos, agrupa os itens da estrutura curricular e formata quantidades no singular ou no plural.
 
 **[features/study/curriculum/](../../services/frontend/src/features/study/curriculum/)**
 
 - [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
-- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com caminho, abertura com capa e acesso à primeira aula, os painéis de etapas e unidades na coluna principal e o resumo na coluna lateral.
+- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com caminho, abertura com o ícone da disciplina, o nome da categoria, a capa e o acesso à primeira aula, os painéis de etapas e unidades na coluna principal e o resumo na coluna lateral.
 - [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o aviso de curso sem aulas publicadas.
 - [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo de estratégias expansível com as linhas das aulas e, por último, a linha que abre o treino da etapa.
-- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com etapas, aulas e minutos de leitura, o atalho para os cursos da mesma área e o acesso ao treino guiado.
+- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com etapas, aulas e minutos de leitura, o atalho para os cursos da mesma categoria e o acesso ao treino guiado.
 
 **[features/study/layout/](../../services/frontend/src/features/study/layout/)**
 
-- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece a abertura sobre o PageHeader com os dados em linha, a capa opcional e as ações.
+- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece a abertura sobre o PageHeader com os dados em linha, a capa ou a arte opcional, o ícone acima do rótulo e as ações.
+- [icon.tsx](../../services/frontend/src/features/study/layout/icon.tsx) — Mostra o ícone decorativo de um curso ou trilha, com o ícone da disciplina, depois o da categoria e por fim o ícone neutro.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe os componentes de apresentação comuns ao catálogo e às telas de estudo.
 - [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece o painel rotulado com barra de título e dados separados em itens, a linha de grupo com marcador e contagem e a linha de estado vazio com arte e ação opcionais.
 - [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe, dados e indicação, marca a página atual com `aria-current` sem a seta e monta a sequência de dados separados por ponto.
@@ -978,7 +979,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/directory/](../../services/frontend/src/features/training/directory/)**
 
-- [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta a entrada de treinos num painel com as trilhas por disciplina e, no grupo de método, a linha das estratégias de prova.
+- [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta a entrada de treinos num painel com as trilhas por disciplina, cada uma com o ícone da disciplina, e, no grupo de método, a linha das estratégias de prova.
 - [copy.ts](../../services/frontend/src/features/training/directory/copy.ts) — Fornece as descrições das disciplinas apresentadas no catálogo de treinos.
 - [index.ts](../../services/frontend/src/features/training/directory/index.ts) — Expõe as páginas de entrada de treinos e de estratégias de prova.
 - [strategies.tsx](../../services/frontend/src/features/training/directory/strategies.tsx) — Agrupa as estratégias de prova por módulo em diretórios expansíveis dentro de um painel, com o primeiro aberto, ou informa que não há estratégia publicada.
@@ -1155,7 +1156,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
-- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca e as abas, trata as ilustrações indisponíveis e aplica os filtros dos catálogos de prática.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis e aplica os filtros dos catálogos de prática.
 - [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reflete o endereço nos controles do filtro.
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, a paginação e o histórico às listas de cadernos, questões e redações e devolve o foco aos resultados.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
@@ -1190,6 +1191,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho pixelado correspondente ao nome pedido pela tela, usa o livro aberto para nomes desconhecidos e fornece a seta dos painéis recolhíveis.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Apresenta os desenhos pixelados em SVG de 16 unidades com bordas nítidas e tamanho arredondado para múltiplos de 16 px.
+
+**[ui/emblem/](../../services/frontend/src/ui/emblem/)**
+
+- [index.ts](../../services/frontend/src/ui/emblem/index.ts) — Expõe o ícone de categorias e disciplinas, a escolha entre as opções recebidas, a leitura do formato da API e as ilhas das listagens estáticas.
+- [model.ts](../../services/frontend/src/ui/emblem/model.ts) — Valida o ícone recebido da API, escolhe a primeira opção válida com o livro como ícone neutro e monta o endereço codificado da imagem própria.
+- [view.tsx](../../services/frontend/src/ui/emblem/view.tsx) — Desenha o ícone numa caixa quadrada: um objeto 3D parado com o nome em português ou uma imagem própria com o texto alternativo, ambos decorativos quando o texto ao lado já nomeia o item.
+- [listing.ts](../../services/frontend/src/ui/emblem/listing.ts) — Encontra os ícones 3D do HTML de uma listagem sem hidratação e prepara a cena de cada um para ser hidratada no próprio lugar.
 
 **[ui/footer/](../../services/frontend/src/ui/footer/)**
 
@@ -1257,7 +1265,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas e a lista de caminhos das páginas de erro.
 - [crumb.tsx](../../services/frontend/src/ui/page/crumb.tsx) — Monta a trilha "Caminho da página" a partir de Início com os passos recebidos. Cada passo com endereço vira link, e o último sem endereço recebe `aria-current="page"`.
-- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
+- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
 - [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, com ícone, título, descrição e seta.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
@@ -1273,7 +1281,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática com o caminho da página e a área da seção, a abertura `pr-banner` com o `PageHeader` compartilhado e os links para fontes externas.
 - [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura de prática e os formatadores de títulos, contagens, endereços e resumos.
-- [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos e contagens, valida endereços externos e cria os endereços de cadernos e resumos de enunciados.
+- [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos de dificuldade e formato e contagens, valida endereços externos e cria os endereços de cadernos e resumos de enunciados. Os nomes das áreas vêm das categorias da API.
 
 **[ui/practice/listing/](../../services/frontend/src/ui/practice/listing/)**
 

@@ -76,9 +76,11 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 | `.table`, `.meta` | Tabelas densas e metadados em linha. |
 | `.progress`, `.skeleton`, `.notice`, `.loading-dots` | Progresso, carregamento e mensagens de estado. |
 | `<dialog>` | Confirmações. A abertura e o fechamento já são animados. |
-| `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
+| `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. `art` troca a ilustração por um componente, como o ícone da categoria escolhida na biblioteca, e `badge` põe um ícone emoldurado acima do rótulo, como o da disciplina na página do curso. |
+| `Emblem` em `~/ui/emblem` | Ícone de categoria ou disciplina recebido da API. Passe as opções em ordem em `sources`, como o ícone da disciplina e depois o da categoria: vale a primeira válida e, sem nenhuma, aparece o livro neutro. O ícone predefinido vira um objeto 3D parado com o nome em português, e a imagem própria ocupa a mesma caixa quadrada com o texto alternativo. Use `decorative` quando o texto ao lado já nomeia o item. Nas listas de estudo, `CourseIcon` aplica essa ordem a um curso ou trilha. |
+| Seletor de ícone em `features/editor/icons` | Escolha do ícone de categorias e disciplinas: um `fieldset` com a legenda na coluna de rótulos e botões de opção nativos numa grade rebaixada que quebra as linhas no celular. Cada opção tem pelo menos 44 px, recebe o foco âmbar inteira e fica em vídeo invertido quando escolhida, com o objeto sobre um fundo escuro. **Imagem própria** abre um painel com prévia, texto alternativo obrigatório e arquivo PNG, JPEG ou WebP. |
 | `Crumb` em `~/ui/common` e `.crumb` | Caminho da página, sempre antes da abertura. |
-| `Scene` em `~/ui/scene` | Objeto 3D pixelado. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e chão xadrez; `still` desenha um ícone parado; `orbit`, `floor` e `grain` ajustam cópias, chão e tamanho do pixel. Com `label`, a cena vira uma imagem nomeada. A cor vem de `--area`. O próprio componente ativa a cena depois da hidratação; em HTML sem hidratação, a caixa fica vazia. |
+| `Scene` em `~/ui/scene` | Objeto 3D pixelado. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e chão xadrez; `still` desenha um ícone parado; `orbit`, `floor` e `grain` ajustam cópias, chão e tamanho do pixel. Com `label`, a cena vira uma imagem nomeada. A cor vem de `--area`. O próprio componente ativa a cena depois da hidratação; em HTML sem hidratação, a caixa fica vazia. Nas listagens sem raiz React, como a biblioteca, os ícones de `Emblem` são hidratados como ilhas. |
 | `.section-head`, `.stack`, `.grid`, `.split`, `.sticky` | Estrutura das seções e colunas laterais. |
 | `.empty`, `.rich` | Estados vazios e conteúdo do acervo. |
 
@@ -101,6 +103,7 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 - Peça os tamanhos 16 ou 32. Outros valores são ajustados para o múltiplo de 16 mais próximo, e o desenho nunca é reduzido.
 - A cor vem de `currentColor`. Não aplique largura, altura nem preenchimento ao `svg`: para criar uma tecla, envolva o ícone em outro elemento ou use `box-sizing: content-box`.
 - Gire ícones apenas em múltiplos de 90 graus, como na seta das perguntas frequentes.
+- Para identificar categorias e disciplinas, use `Emblem` em vez do vocabulário de 16 px. Nas linhas, o ícone ocupa a coluna do marcador com 40 px. Na faixa de áreas, ele fica ao lado do nome e passa para cima do texto até 480 px. Quando o item se inverte, o ícone ganha um fundo escuro para manter o contraste. Na abertura, a moldura do `badge` tem 64 px, e a arte da área escolhida tem 128 px.
 
 ## Ilustrações
 

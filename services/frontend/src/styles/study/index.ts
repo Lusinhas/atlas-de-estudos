@@ -1,6 +1,7 @@
 import "./base";
 import "./facts";
 import "./library";
+import "./disciplines";
 import "./course";
 import "./training";
 import "./reader";

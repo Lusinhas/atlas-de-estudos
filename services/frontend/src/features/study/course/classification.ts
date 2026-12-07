@@ -1,8 +1,15 @@
 import type { Lesson } from "~/features/reading/publication";
+import type { EmblemIcon } from "~/ui/emblem";
 import type { Course } from "./outline";
 
 interface Facet {
   count?: number;
+}
+
+export interface AreaFacet extends Facet {
+  area: string;
+  name?: string;
+  icon?: EmblemIcon | null;
 }
 
 export interface Collection {
@@ -13,16 +20,9 @@ export interface Collection {
   facets: {
     courses: Course[];
     kinds: (Facet & { kind: string })[];
-    areas: (Facet & { area: string })[];
+    areas: AreaFacet[];
   };
 }
-
-export const areas = dictionary({
-  humanas: "Ciências Humanas",
-  linguagens: "Linguagens",
-  matematica: "Matemática",
-  natureza: "Ciências da Natureza",
-});
 
 export const kinds = dictionary({
   advanced: "Aprofundamento",

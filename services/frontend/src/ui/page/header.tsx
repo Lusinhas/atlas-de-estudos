@@ -7,6 +7,8 @@ type Heading = {
   description?: ReactNode;
   eyebrow?: ReactNode;
   image?: string;
+  art?: ReactNode;
+  badge?: ReactNode;
   area?: string;
   cover?: boolean;
   titleId?: string;
@@ -18,6 +20,8 @@ export function PageHeader({
   description,
   eyebrow,
   image,
+  art,
+  badge,
   area,
   cover,
   titleId,
@@ -28,10 +32,11 @@ export function PageHeader({
     <header
       className="masthead"
       data-area={area}
-      data-illustrated={image ? true : undefined}
+      data-illustrated={image || art ? true : undefined}
       data-cover={(image && cover) || undefined}
     >
       <div className="masthead-copy">
+        {badge}
         {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}
         <h1 id={titleId} tabIndex={focusable ? -1 : undefined}>
           {title}
@@ -39,7 +44,12 @@ export function PageHeader({
         {description && <p>{description}</p>}
         {children}
       </div>
-      {image && (
+      {art && (
+        <div className="masthead-art" aria-hidden="true">
+          {art}
+        </div>
+      )}
+      {image && !art && (
         <Illustration key={image} src={image} as="div" className="masthead-art" />
       )}
     </header>

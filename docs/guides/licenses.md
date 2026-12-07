@@ -7,7 +7,7 @@
 
 ## Ilustrações e capa
 
-Os 53 itens do catálogo de ilustrações são de **Stickers**, no Flaticon. A licença gratuita para uso na web pede um link visível com o nome do autor e do Flaticon. O Início apresenta essa atribuição em **Sobre o Atlas** e oferece a lista das obras. O README também identifica a ilustração usada na capa. Em uma instalação própria, a ficha completa fica em `/art/credits.txt`.
+Os 49 itens do catálogo de ilustrações são de **Stickers**, no Flaticon. A licença gratuita para uso na web pede um link visível com o nome do autor e do Flaticon. O Início apresenta essa atribuição em **Sobre o Atlas** e oferece a lista das obras. O README também identifica a ilustração usada na capa. Em uma instalação própria, a ficha completa fica em `/art/credits.txt`.
 
 Ao usar o mesmo catálogo em outro site, mantenha a atribuição visível. Para oferecer as imagens isoladas para download, como em um pacote de ícones, é preciso obter autorização que cubra essa distribuição.
 
