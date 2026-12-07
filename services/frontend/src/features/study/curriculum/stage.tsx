@@ -1,5 +1,6 @@
 import type { Lesson } from "~/features/reading/publication";
 import { lessonLabel } from "~/features/study/course";
+import { Facts, Line } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
 import { AtlasIcon, usePress } from "~/ui/elements";
 
@@ -17,9 +18,9 @@ interface Props {
 export function Directory(props: Props) {
   const { title, lessons, slug, course, number, train, strategy } = props;
   const summary = usePress<HTMLElement>(true);
-  const quantity = lessons.length.toLocaleString("pt-BR");
-  const variant = lessonLabel(lessons, strategy);
-  const name = number ? `Etapa ${number}. ${title}. ${quantity} ${variant}` : undefined;
+  const count = lessons.length.toLocaleString("pt-BR");
+  const quantity = `${count} ${lessonLabel(lessons, strategy)}`;
+  const name = number ? `Etapa ${number}. ${title}. ${quantity}` : undefined;
   const list = strategy ? "Estratégias disponíveis" : "Aulas da unidade";
 
   return (
@@ -35,62 +36,37 @@ export function Directory(props: Props) {
         </span>
         <span className="st-line">
           <strong>{title}</strong>
-          <small className="tag">
-            <b>{quantity}</b> {variant}
-          </small>
+          <Facts items={[quantity]} />
         </span>
         <span className="st-fold" aria-hidden="true">
           <AtlasIcon name="down" size={16} />
         </span>
       </summary>
       <div className="disclosure-content">
-        <ol aria-label={train ? "Aulas da sequência" : list}>
+        <ol className="st-rows" aria-label={train ? "Aulas da sequência" : list}>
           {lessons.map((lesson, index) => (
             <li key={lesson.id}>
-              <Row lesson={lesson} course={course} index={index} strategy={strategy} />
+              <Line
+                href={lessonLink(lesson, course)}
+                marker={index + 1}
+                title={lesson.title}
+                facts={
+                  lesson.readingMinutes > 0 ? [`${lesson.readingMinutes} min`] : []
+                }
+                cue={strategy ? "Ler estratégia" : "Ler aula"}
+              />
             </li>
           ))}
         </ol>
         {train && (
-          <footer>
-            <a className="button small" href={`/treinos/${train}?etapa=${slug}`}>
-              <AtlasIcon name="track" size={16} />
-              Abrir treino da etapa
-              <AtlasIcon name="arrow" size={16} />
-            </a>
-          </footer>
+          <Line
+            action
+            href={`/treinos/${train}?etapa=${slug}`}
+            marker={<AtlasIcon name="track" size={16} />}
+            title="Abrir treino da etapa"
+          />
         )}
       </div>
     </details>
-  );
-}
-
-interface RowProps {
-  lesson: Lesson;
-  course: string;
-  index: number;
-  strategy?: boolean;
-}
-
-function Row({ lesson, course, index, strategy }: RowProps) {
-  return (
-    <a className="st-row" href={lessonLink(lesson, course)}>
-      <span className="st-index" aria-hidden="true">
-        {index + 1}
-      </span>
-      <span className="st-line">
-        <strong>{lesson.title}</strong>
-        {lesson.readingMinutes > 0 && (
-          <small className="st-time">
-            <AtlasIcon name="clock" size={16} />
-            {lesson.readingMinutes} min
-          </small>
-        )}
-      </span>
-      <span className="st-cue">
-        <span>{strategy ? "Ler estratégia" : "Ler aula"}</span>
-        <AtlasIcon name="arrow" size={16} />
-      </span>
-    </a>
   );
 }

@@ -1,8 +1,9 @@
-import { Banner, Trail } from "~/features/study/layout";
+import { amount } from "~/features/study/course";
+import { Banner, Facts, Trail } from "~/features/study/layout";
 import { QuestionGroup } from "~/features/study/questions";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
-import { Toast } from "~/ui/elements";
+import { AtlasIcon, Toast } from "~/ui/elements";
 import { useAttempt } from "./attempt";
 import type { Origin } from "./guard";
 
@@ -28,25 +29,33 @@ export function ChallengePanel({ challenge, session, update, section }: Props) {
         description="Responda às três questões. Dois acertos liberam a disciplina."
       />
       <section
-        className="panel st-challenge"
+        className="st-panel st-challenge"
         data-area="training"
         aria-labelledby="challenge-title"
       >
-        <h2 id="challenge-title">{challenge.title}</h2>
-        {quiz.items.map((item, index) => (
-          <QuestionGroup
-            key={item.id}
-            item={item}
-            number={index + 1}
-            disabled={attempt.busy}
-            answer={attempt.pending[item.id] ?? answers[item.id]}
-            result={attempt.results.find((result) => result.id === item.id)}
-            select={(letter) => {
-              void attempt.choose(item.id, letter);
-            }}
-          />
-        ))}
-        <footer className="actions">
+        <header className="st-head">
+          <h2 id="challenge-title">
+            <AtlasIcon name="exam" size={16} />
+            {challenge.title}
+          </h2>
+          <Facts items={[amount(quiz.items.length, "questão", "questões")]} />
+        </header>
+        <div className="st-challenge-body">
+          {quiz.items.map((item, index) => (
+            <QuestionGroup
+              key={item.id}
+              item={item}
+              number={index + 1}
+              disabled={attempt.busy}
+              answer={attempt.pending[item.id] ?? answers[item.id]}
+              result={attempt.results.find((result) => result.id === item.id)}
+              select={(letter) => {
+                void attempt.choose(item.id, letter);
+              }}
+            />
+          ))}
+        </div>
+        <footer className="st-challenge-foot">
           <button
             type="button"
             className="button primary"

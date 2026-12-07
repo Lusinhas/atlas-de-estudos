@@ -6,10 +6,10 @@
 
 .st-exercise .st-head h2 {
   flex-wrap: wrap;
-  row-gap: var(--space-2);
+  row-gap: var(--space-1);
 }
 
-.st-exercise .st-head h2 > .eyebrow {
+.st-exercise .st-head h2 > .st-label {
   display: inline-flex;
   align-items: center;
   flex: 1 0 100%;
@@ -17,7 +17,7 @@
   color: var(--area);
 }
 
-.st-exercise[data-advanced] .st-head h2 > .eyebrow {
+.st-exercise[data-advanced] .st-head h2 > .st-label {
   color: var(--warning);
 }
 
@@ -41,11 +41,8 @@
 }
 
 .st-task-lead {
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--line-strong);
+  padding-inline-start: var(--space-4);
   border-inline-start: 3px solid var(--area);
-  border-radius: var(--radius-m);
-  background: var(--surface);
 }
 
 .st-task-question {

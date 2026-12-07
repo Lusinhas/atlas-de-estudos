@@ -1,5 +1,5 @@
 import { amount, areas, type Collection, dictionary } from "~/features/study/course";
-import { Banner, Section, Trail } from "~/features/study/layout";
+import { Banner, Trail } from "~/features/study/layout";
 import { Results } from "~/features/study/results";
 import { libraryFilters } from "~/features/study/routing";
 import { Areas } from "./areas";
@@ -34,13 +34,13 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
           amount(lessons, "aula", "aulas"),
         ]}
       />
-      <Section title="Explore por área">
-        <Areas url={url} facets={data.facets} active={area} />
-      </Section>
-      <Section title="Encontre uma aula">
-        <Filter params={filters} facets={data.facets} />
-      </Section>
-      {filtered ? <Results url={url} data={data} /> : <Courses courses={courses} />}
+      <Areas url={url} facets={data.facets} active={area} />
+      <Filter params={filters} facets={data.facets} />
+      {filtered ? (
+        <Results url={url} data={data} />
+      ) : (
+        <Courses courses={courses} scoped={!!area} />
+      )}
     </>
   );
 }

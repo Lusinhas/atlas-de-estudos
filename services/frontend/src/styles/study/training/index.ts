@@ -1,4 +1,4 @@
 import "./overview.css";
 import "./activities.css";
-import "./toggle.css";
+import "./actions.css";
 import "./challenge.css";

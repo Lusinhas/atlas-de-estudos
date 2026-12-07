@@ -22,7 +22,6 @@ export function Pages({ url, page, last }: Props) {
             <span aria-hidden="true">…</span>
           )}
           <a
-            className="button small"
             aria-current={number === page ? "page" : undefined}
             aria-label={`Página ${number} de ${last}`}
             href={updated(url, "pagina", String(number))}

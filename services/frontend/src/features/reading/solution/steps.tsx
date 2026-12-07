@@ -31,7 +31,7 @@ export function Resolution({
           <Prose key={note} text={note} />
         ))}
         <div className="st-answer">
-          <h3 className="eyebrow">
+          <h3 className="st-label">
             <Icon name="correct" size={16} /> Resposta
           </h3>
           <RichText value={example.answer} />

@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 import { PageHeader } from "~/ui/elements";
+import { Facts } from "./rows";
 
 type Step = [string, string?];
 
@@ -29,38 +30,15 @@ interface OpeningProps {
   area: "study" | "training";
   eyebrow: string;
   facts?: string[];
+  cover?: boolean;
   children?: ReactNode;
 }
 
 export function Banner({ facts = [], children, ...heading }: OpeningProps) {
   return (
     <PageHeader {...heading}>
-      {!!facts.length && (
-        <div className="meta">
-          {facts.map((fact) => (
-            <span key={fact}>{fact}</span>
-          ))}
-        </div>
-      )}
+      {!!facts.length && <Facts items={facts} />}
       {children && <div className="actions">{children}</div>}
     </PageHeader>
-  );
-}
-
-interface SectionProps {
-  title: string;
-  meta?: ReactNode;
-  children: ReactNode;
-}
-
-export function Section({ title, meta, children }: SectionProps) {
-  return (
-    <section className="st-section">
-      <header className="section-head">
-        <h2>{title}</h2>
-        {meta && <p>{meta}</p>}
-      </header>
-      {children}
-    </section>
   );
 }

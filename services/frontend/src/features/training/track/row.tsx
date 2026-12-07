@@ -26,32 +26,28 @@ export function Row({ entry, complete, toggle }: Props) {
               {destination.title}
             </a>
           ) : (
-            <>
-              {destination.detail && (
-                <small className="eyebrow">{destination.detail}</small>
-              )}
-              <strong>{destination.title}</strong>
-            </>
+            <strong>{destination.title}</strong>
           )}
+          {destination.detail && <small>{destination.detail}</small>}
           {duration && (
-            <time className="eyebrow" dateTime={`PT${minutes}M`}>
+            <time dateTime={`PT${minutes}M`}>
               <AtlasIcon name="clock" size={16} />
               {duration}
             </time>
           )}
           {destination.note && <p>{destination.note}</p>}
         </div>
-      </div>
-      <div className="st-activity-actions">
-        <a className="button small" href={destination.href}>
-          {destination.label}
-          <AtlasIcon name="arrow" size={16} />
-        </a>
-        <ActivityCompletion
-          complete={complete}
-          description={activity.filter(Boolean).join(" · ")}
-          toggle={() => toggle(item.id, destination.title)}
-        />
+        <div className="st-activity-actions">
+          <a className="st-go" href={destination.href}>
+            {destination.label}
+            <AtlasIcon name="arrow" size={16} />
+          </a>
+          <ActivityCompletion
+            complete={complete}
+            description={activity.filter(Boolean).join(" · ")}
+            toggle={() => toggle(item.id, destination.title)}
+          />
+        </div>
       </div>
     </li>
   );

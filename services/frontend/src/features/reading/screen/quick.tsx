@@ -1,9 +1,11 @@
+import type { ReactNode } from "react";
 import type { Progress } from "~/features/reading/actions";
 import { modeLink } from "~/features/reading/layout";
 import { Formulas } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
+import { Facts } from "~/features/study/layout";
 import { RichText } from "~/ui/content";
-import { AtlasIcon, ButtonLink, Icon, Illustration } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 interface Props {
   path: string;
@@ -30,43 +32,59 @@ export function Quick({ path, progress, data }: Props) {
     );
   }
 
+  return <Gate path={path} progress={progress} />;
+}
+
+function Gate({ path, progress }: Omit<Props, "data">) {
+  const { complete, approved } = progress;
+
   return (
-    <section className="window st-quick" aria-labelledby="titulo-aula-rapida">
-      <span className="st-glyph">
-        <AtlasIcon name="lock" size={16} />
-      </span>
-      <div className="st-quick-copy">
-        <h2 id="titulo-aula-rapida">Liberar a Aula rápida</h2>
-        <p>
-          Conclua a leitura e acerte pelo menos duas das três questões da verificação
-          desta aula.
-        </p>
-        <ul className="st-milestones" aria-live="polite">
-          <Milestone done={progress.complete}>
-            {progress.complete ? "Leitura concluída" : "Leitura a concluir"}
-          </Milestone>
-          <Milestone done={progress.approved}>
-            {progress.approved ? "Verificação concluída" : "Verificação a concluir"}
-          </Milestone>
-        </ul>
-        <div className="actions">
-          <ButtonLink href={path} primary press>
+    <section className="st-panel st-quick" aria-labelledby="titulo-aula-rapida">
+      <header className="st-head">
+        <h2 id="titulo-aula-rapida">
+          <AtlasIcon name="padlock" size={16} />
+          Liberar a Aula rápida
+        </h2>
+      </header>
+      <p className="st-note">
+        Conclua a leitura e acerte pelo menos duas das três questões da verificação
+        desta aula.
+      </p>
+      <ol className="st-rows" aria-live="polite">
+        <Milestone number={1} title="Leitura da aula" done={complete}>
+          <a className="st-go" href={path}>
             Ler a aula
-          </ButtonLink>
-          <ButtonLink href={`${modeLink(path, "exercicios")}#verificacao`} press>
+            <AtlasIcon name="arrow" size={16} />
+          </a>
+        </Milestone>
+        <Milestone number={2} title="Verificação da aula" done={approved}>
+          <a className="st-go" href={`${modeLink(path, "exercicios")}#verificacao`}>
             Fazer a verificação
-          </ButtonLink>
-        </div>
-      </div>
-      <Illustration src="/art/sections/library.png" as="div" className="masthead-art" />
+            <AtlasIcon name="arrow" size={16} />
+          </a>
+        </Milestone>
+      </ol>
     </section>
   );
 }
 
-function Milestone({ done, children }: { done: boolean; children: string }) {
+interface MilestoneProps {
+  number: number;
+  title: string;
+  done: boolean;
+  children: ReactNode;
+}
+
+function Milestone({ number, title, done, children }: MilestoneProps) {
   return (
-    <li data-done={done || undefined}>
-      <Icon name={done ? "success" : "dot"} size={16} />
+    <li className="st-milestone" data-done={done || undefined}>
+      <span className="st-index" aria-hidden="true">
+        {done ? <AtlasIcon name="correct" size={16} /> : number}
+      </span>
+      <span className="st-line">
+        <strong>{title}</strong>
+        <Facts items={[done ? "Concluída" : "A concluir"]} />
+      </span>
       {children}
     </li>
   );

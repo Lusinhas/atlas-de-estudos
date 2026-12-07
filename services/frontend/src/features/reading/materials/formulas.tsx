@@ -27,7 +27,7 @@ export function Formulas({ study }: { study: Study }) {
               value={guide.equations.map((tex) => ({ type: "formula", tex }))}
             />
           </div>
-          <h3 className="eyebrow">Símbolos da fórmula</h3>
+          <h3 className="st-label">Símbolos da fórmula</h3>
           <Terms pairs={guide.symbols} symbols />
         </Sheet>
       )}
@@ -45,7 +45,7 @@ function Sheet({
   children: ReactNode;
 }) {
   return (
-    <section id={id} className="window st-paper">
+    <section id={id} className="st-panel st-paper">
       <header className="st-head">
         <h2>
           <AtlasIcon name="exam" size={16} />

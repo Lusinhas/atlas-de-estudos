@@ -6,7 +6,7 @@
   width: var(--contents-width);
   max-height: min(27rem, 56dvh);
   margin: 0;
-  padding: var(--space-1);
+  padding: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
   border: 1px solid var(--line-strong);

@@ -43,14 +43,14 @@ export function WorkedChapter({ chapter }: { chapter: Chapter }) {
   };
 
   return (
-    <section id={chapter.id} className="window st-worked">
+    <section id={chapter.id} className="st-panel st-worked">
       <header className="st-head">
         <Heading id={heading.id}>
           <Icon name="lesson" size={16} />
           <span>
             {labeled ? (
               <>
-                <span className="eyebrow st-worked-kind">Exemplo resolvido</span>
+                <span className="st-label st-worked-kind">Exemplo resolvido</span>
                 {labeled[1]}
               </>
             ) : (

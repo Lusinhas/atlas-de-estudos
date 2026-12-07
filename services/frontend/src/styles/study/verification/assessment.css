@@ -1,8 +1,22 @@
-.st-assessment .st-head > div {
-  display: grid;
+.st-assessment .st-head h2 {
   flex: 1 1 14rem;
-  gap: var(--space-2);
-  min-width: 0;
+}
+
+.st-assessment-start {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+  padding: var(--space-4) var(--space-5);
+}
+
+.st-assessment-start > p {
+  flex: 1 1 18rem;
+  max-width: 52ch;
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  line-height: 1.55;
 }
 
 .st-assessment-body {
@@ -20,6 +34,10 @@
   overflow: clip;
 }
 
+.st-assessment-start + .st-assessment-body[data-active] {
+  border-top: 1px solid var(--line);
+}
+
 .st-assessment form {
   display: grid;
   gap: var(--space-6);
@@ -32,23 +50,6 @@
 
 .st-assessment .st-question {
   animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
-}
-
-.st-assessment-note {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-2);
-  padding: var(--space-3) var(--space-5);
-  border-top: 1px solid var(--line);
-  background: var(--sunken);
-  color: var(--text-soft);
-  font-size: var(--size-small);
-  line-height: 1.5;
-}
-
-.st-assessment-note > svg {
-  margin-top: 1px;
-  color: var(--info);
 }
 
 .st-assessment-result {
@@ -81,4 +82,15 @@
 
 .st-assessment-result > span {
   flex: 1 1 14rem;
+}
+
+@media (max-width: 720px) {
+  .st-assessment-start,
+  .st-assessment form {
+    padding-inline: var(--space-4);
+  }
+
+  .st-assessment-start > .button {
+    flex: 1 1 100%;
+  }
 }

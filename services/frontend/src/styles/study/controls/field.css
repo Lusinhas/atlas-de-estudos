@@ -1,0 +1,41 @@
+.st-field {
+  display: flex;
+  flex: 1 1 15rem;
+  min-width: 0;
+}
+
+.st-field > span {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--control-line);
+  border-right: 0;
+  border-radius: var(--radius-m) 0 0 var(--radius-m);
+  background: var(--raised);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  white-space: nowrap;
+}
+
+.st-field > input,
+.st-field > select {
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 44px;
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+}
+
+.st-field:hover > span {
+  color: var(--text);
+}
+
+@media (max-width: 720px) {
+  .st-field {
+    flex: 1 1 100%;
+  }
+
+  .st-field > span {
+    min-width: 6.5rem;
+  }
+}

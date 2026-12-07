@@ -21,7 +21,7 @@ export function Callout({ value }: { value: Block }) {
             <AtlasIcon name="compass" size={16} />
           </span>
           <div>
-            <span className="eyebrow">Retomada</span>
+            <span className="st-label">Retomada</span>
             <strong>
               <Prose compact text={recap[1]} />
             </strong>

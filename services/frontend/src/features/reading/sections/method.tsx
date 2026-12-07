@@ -6,7 +6,7 @@ export function Method({ chapters }: { chapters: Chapter[] }) {
   const [introduction, ...steps] = chapters;
 
   return (
-    <article className="window st-paper st-method">
+    <article className="st-panel st-paper st-method">
       <header id={introduction.id} className="st-head">
         <h3>
           <span className="st-glyph">

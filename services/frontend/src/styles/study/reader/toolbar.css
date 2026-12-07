@@ -7,22 +7,11 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-1) var(--space-3);
-  padding: var(--space-1);
+  padding: 3px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
   background: var(--sunken);
   box-shadow: 0 calc(-1 * var(--space-3) - 1px) 0 var(--canvas);
-}
-
-.st-tabs::after {
-  content: "";
-  position: absolute;
-  inset: calc(100% + 1px) -1px auto;
-  height: 6px;
-  background: var(--canvas);
-  mask: var(--dither) 0 0 / 4px 6px repeat-x;
-  transform: scaleY(-1);
-  pointer-events: none;
 }
 
 .st-options {
@@ -51,10 +40,6 @@
     position: relative;
     top: auto;
     box-shadow: none;
-  }
-
-  .st-tabs::after {
-    display: none;
   }
 
   .st-modes {

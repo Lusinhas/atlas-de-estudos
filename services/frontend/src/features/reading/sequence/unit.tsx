@@ -1,51 +1,53 @@
 import type { Lesson, Study } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
 import { Icon, PanelSummary } from "~/ui/elements";
+import { Content } from "./steps";
 
 type Unit = NonNullable<Study["unit"]>;
 type Entry = NonNullable<Unit["lessons"]>[number];
+type Target = NonNullable<ReturnType<typeof unitLink>>;
 
-export function UnitIntroduction({
-  unit,
-  lesson,
-  base,
-}: {
+interface Props {
   unit: Unit;
   lesson: Lesson;
   base: string;
-}) {
+}
+
+export function UnitIntroduction({ unit, lesson, base }: Props) {
   const entries = Array.isArray(unit.lessons) ? unit.lessons : [];
-  const links = entries.map((entry) => unitLink(entry, lesson));
-  if (!unit.opening?.length && !links.some(Boolean)) {
+  const links = entries
+    .map((entry) => unitLink(entry, lesson))
+    .filter((item): item is Target => item !== null);
+  const fold = <Icon name="down" size={16} />;
+
+  if (!unit.opening?.length && !links.length) {
     return null;
   }
 
   return (
-    <details className="disclosure">
-      <PanelSummary className="st-sequence-row">
-        <span className="st-sequence-copy">
-          <span className="eyebrow">Introdução à unidade</span>
-          <strong>{unit.title}</strong>
-        </span>
-        <Icon name="down" size={16} />
+    <details className="st-unit disclosure">
+      <PanelSummary className="st-row st-step">
+        <Content
+          label="Introdução à unidade"
+          title={unit.title}
+          icon="lesson"
+          end={<span className="st-fold">{fold}</span>}
+        />
       </PanelSummary>
       <div className="disclosure-content">
-        <div className="st-sequence-unit">
+        <div className="st-unit-body">
           {unit.opening?.map((text) => (
             <RichText key={text} value={text} />
           ))}
-          {links.map(
-            (item) =>
-              item && (
-                <a
-                  key={item.slug}
-                  href={`${base}/${encodeURIComponent(item.slug)}`}
-                  aria-current={item.current ? "page" : undefined}
-                >
-                  {item.title}
-                </a>
-              ),
-          )}
+          {links.map((item) => (
+            <a
+              key={item.slug}
+              href={`${base}/${encodeURIComponent(item.slug)}`}
+              aria-current={item.current ? "page" : undefined}
+            >
+              {item.title}
+            </a>
+          ))}
         </div>
       </div>
     </details>
@@ -61,6 +63,7 @@ export function unitLink(entry: Entry | undefined, lesson: Lesson) {
       target.trim() &&
       !["null", "undefined"].includes(target.trim()),
   );
+
   if (!slug) {
     return null;
   }

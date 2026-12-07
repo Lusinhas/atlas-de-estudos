@@ -14,19 +14,21 @@ export function Overview({ path, track, stage, stages, done }: Props) {
   const share = total ? Math.min(100, Math.round((done / total) * 100)) : 0;
 
   return (
-    <section className="panel st-overview" aria-label="Progresso e etapas">
+    <section className="st-strip st-overview" aria-label="Progresso e etapas">
       <div className="st-progress">
-        <span className="label">Seu progresso</span>
-        <span className="st-share" aria-hidden="true">
+        <strong className="st-share" aria-hidden="true">
           {share}%
+        </strong>
+        <span className="st-caption" aria-hidden="true">
+          Seu progresso
         </span>
         <progress aria-label="Seu progresso" max={total || 1} value={done} />
         <span className="st-count">
           <b>{done}</b> de {amount(total, "atividade", "atividades")}
         </span>
       </div>
-      <label className="st-choice">
-        <span className="label">Escolher etapa</span>
+      <label className="st-field st-choice">
+        <span>Escolher etapa</span>
         <select
           value={`${path}?etapa=${stage?.slug}`}
           onChange={(event) => {

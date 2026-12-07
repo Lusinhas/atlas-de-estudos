@@ -1,37 +1,13 @@
-.st-filter {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) 12rem;
-  align-items: end;
-  gap: var(--space-4);
+.st-areas + .st-filter {
+  margin-top: var(--space-2);
 }
 
 .st-filter > .st-search {
-  grid-column: 1 / 4;
-}
-
-.st-filter label > :is(input, select) {
-  display: block;
-  width: 100%;
-}
-
-.st-filter > .button {
-  grid-row: 1;
-  grid-column: 4;
-  width: 100%;
-}
-
-.st-filter > [data-clear] {
-  grid-row: 2;
+  flex: 3 1 22rem;
 }
 
 @media (max-width: 720px) {
-  .st-filter {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .st-filter > .st-search,
-  .st-filter > .button {
-    grid-row: auto;
-    grid-column: auto;
+  .st-filter > .st-search {
+    flex-basis: 100%;
   }
 }

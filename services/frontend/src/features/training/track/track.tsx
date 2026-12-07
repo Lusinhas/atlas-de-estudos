@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { amount, type Course } from "~/features/study/course";
-import { Banner, Trail } from "~/features/study/layout";
+import { Banner, Blank, Panel, Trail } from "~/features/study/layout";
 import { introductions } from "~/features/training/directory/copy";
 import {
   groupedActivities,
@@ -34,15 +34,17 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
           amount(track.itemCount, "atividade", "atividades"),
         ]}
       />
-      <Overview
-        path={url.pathname}
-        track={track}
-        stage={stage}
-        stages={stages}
-        done={progress.done.size}
-      />
+      {stage && (
+        <Overview
+          path={url.pathname}
+          track={track}
+          stage={stage}
+          stages={stages}
+          done={progress.done.size}
+        />
+      )}
       {progress.unavailable && (
-        <p role="status" className="notice warning st-notice">
+        <p role="status" className="notice warning">
           O progresso não pôde ser carregado.
         </p>
       )}
@@ -56,11 +58,25 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
           progress={progress}
         />
       ) : (
-        <p className="panel empty">
-          As atividades deste treino ainda não foram publicadas.
-        </p>
+        <Vacant />
       )}
     </>
+  );
+}
+
+function Vacant() {
+  const action = (
+    <a className="button" href="/treinos">
+      Ver todos os treinos
+    </a>
+  );
+
+  return (
+    <Panel title="Etapas do treino">
+      <Blank action={action}>
+        As atividades deste treino ainda não foram publicadas.
+      </Blank>
+    </Panel>
   );
 }
 

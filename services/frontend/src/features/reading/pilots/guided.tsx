@@ -10,7 +10,7 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
   const step = model.steps[index];
 
   return (
-    <section id="estudo-guiado" className="window st-worked">
+    <section id="estudo-guiado" className="st-panel st-worked">
       <header className="st-head">
         <h2>
           <Icon name="lesson" size={16} />
@@ -63,7 +63,7 @@ function LabStep({ step, changed }: { step: Step; changed: boolean }) {
         ))}
       </dl>
       <div className="st-lab-interpretation">
-        <h4 className="eyebrow">Interpretação</h4>
+        <h4 className="st-label">Interpretação</h4>
         <p>
           <Prose compact text={step.explanation} />
         </p>

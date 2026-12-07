@@ -27,7 +27,7 @@ export function Sources({ data }: { data: Reading }) {
               ) : (
                 <strong>{work.title}</strong>
               )}
-              {work.author && <span className="eyebrow">{work.author}</span>}
+              {work.author && <small>{work.author}</small>}
               {[...work.notes].map((note) => (
                 <p key={note}>{note}</p>
               ))}

@@ -1,27 +1,25 @@
-.st-overview {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(240px, 2fr);
-  align-items: start;
-  gap: var(--space-5) var(--space-10);
-}
-
 .st-progress {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--space-3) var(--space-4);
+  grid-template-columns: auto auto minmax(8rem, 1fr) auto;
+  align-items: center;
+  flex: 3 1 30rem;
+  gap: var(--space-2) var(--space-4);
+  min-height: 44px;
+  padding: 0 var(--space-3);
 }
 
-.st-progress > :is(progress, .st-count) {
-  grid-column: 1 / -1;
+.st-share {
+  color: var(--area);
+  font: 400 var(--display-s) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  text-shadow: var(--glow-title);
 }
 
-.st-progress .label {
-  margin: 0;
-}
-
-:is(.st-share, .st-count) {
+.st-caption,
+.st-count {
   color: var(--text-soft);
-  font: var(--size-label) / 1.1 var(--font-ui);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  white-space: nowrap;
 }
 
 .st-count b {
@@ -52,15 +50,20 @@
   background: repeating-linear-gradient(90deg, var(--area) 0 6px, transparent 6px 8px);
 }
 
-.st-choice select {
-  display: block;
-  width: 100%;
-  min-height: 44px;
+.st-overview > .st-choice {
+  flex: 1 1 20rem;
 }
 
 @media (max-width: 720px) {
-  .st-overview {
-    grid-template-columns: minmax(0, 1fr);
+  .st-progress {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    flex-basis: 100%;
+    padding: var(--space-2) var(--space-1);
+  }
+
+  .st-progress progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
 }
 

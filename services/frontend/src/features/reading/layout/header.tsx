@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import type { Reading } from "~/features/reading/publication";
 import { kinds } from "~/features/study/course";
+import { Facts } from "~/features/study/layout";
 import { AtlasIcon, PageHeader } from "~/ui/elements";
 
 export function ReaderHeader({ data, strategy }: { data: Reading; strategy: boolean }) {
@@ -33,22 +34,25 @@ export function ReaderHeader({ data, strategy }: { data: Reading; strategy: bool
         title={lesson.title}
         description={lesson.subtitle}
       >
-        <Facts data={data} strategy={strategy} base={base} />
+        <Details data={data} strategy={strategy} base={base} />
       </PageHeader>
     </div>
   );
 }
 
-function Facts({
-  data: { lesson, stage },
-  strategy,
-  base,
-}: {
+interface DetailsProps {
   data: Reading;
   strategy: boolean;
   base: string;
-}) {
+}
+
+function Details({ data: { lesson, stage }, strategy, base }: DetailsProps) {
   const kind = kinds[lesson.kind ?? "base"] ?? kinds.base;
+  const facts = [strategy ? "Estratégia de prova" : kind];
+
+  if (lesson.readingMinutes > 0) {
+    facts.push(`${lesson.readingMinutes} min de leitura`);
+  }
 
   return (
     <div className="st-meta">
@@ -61,16 +65,7 @@ function Facts({
           Etapa {stage.position + 1} · {stage.title}
         </a>
       )}
-      <div className="meta">
-        <span>{strategy ? "Estratégia de prova" : kind}</span>
-        {lesson.readingMinutes > 0 && (
-          <span>{lesson.readingMinutes} min de leitura</span>
-        )}
-      </div>
-      <a className="button quiet small" href={`/caderno/sem-rede?aula=${lesson.id}`}>
-        <AtlasIcon name="download" size={16} />
-        Consultar estudo sem rede
-      </a>
+      <Facts items={facts} />
     </div>
   );
 }

@@ -1,32 +1,30 @@
 import { amount, areas, type Collection } from "~/features/study/course";
 import { updated } from "~/features/study/routing";
-import { AtlasIcon } from "~/ui/elements";
+
+type Facets = Collection["facets"];
 
 interface Props {
   url: URL;
-  facets: Collection["facets"];
+  facets: Facets;
   active: string;
 }
 
 export function Areas({ url, facets, active }: Props) {
+  const options = [["", "Todas as áreas"], ...Object.entries(areas)];
+
   return (
     <nav aria-label="Filtrar aulas por área" className="st-areas">
-      {Object.entries(areas).map(([key, label]) => {
+      {options.map(([key, label]) => {
         const selected = key === active;
 
         return (
           <a
-            key={key}
-            className="card"
+            key={key || "todas"}
             aria-current={selected ? "true" : undefined}
             href={updated(url, "area", selected ? null : key)}
           >
-            <span className="st-led" aria-hidden="true" />
             <strong>{label}</strong>
-            <small className="eyebrow">{summary(facets, key)}</small>
-            <span className="st-cue" aria-hidden="true">
-              <AtlasIcon name={selected ? "close" : "arrow"} size={16} />
-            </span>
+            <small>{summary(facets, key)}</small>
           </a>
         );
       })}
@@ -34,14 +32,19 @@ export function Areas({ url, facets, active }: Props) {
   );
 }
 
-function summary(facets: Collection["facets"], area: string) {
-  const courses = facets.courses.filter((course) => course.area === area).length;
+function summary(facets: Facets, area: string) {
+  const courses = facets.courses.filter((course) => !area || course.area === area);
 
-  if (!courses) {
+  if (!courses.length) {
     return "Nenhum curso publicado";
   }
 
-  const lessons = facets.areas.find((facet) => facet.area === area)?.count ?? 0;
+  const counts = facets.areas.filter((facet) => !area || facet.area === area);
+  const lessons = counts.reduce((sum, facet) => sum + (facet.count ?? 0), 0);
+  const parts = [
+    amount(courses.length, "curso", "cursos"),
+    amount(lessons, "aula", "aulas"),
+  ];
 
-  return `${amount(courses, "curso", "cursos")} · ${amount(lessons, "aula", "aulas")}`;
+  return parts.join(" · ");
 }
