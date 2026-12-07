@@ -71,7 +71,10 @@
 :root,
 [data-area] {
   --glow-title: 0 0 18px color-mix(in srgb, var(--area) 28%, transparent);
-  --glow-led: 0 0 8px color-mix(in srgb, var(--area) 55%, transparent);
+}
+
+:root {
+  --glow-led: 0 0 8px color-mix(in srgb, currentColor 55%, transparent);
 }
 
 [data-area="study"] {

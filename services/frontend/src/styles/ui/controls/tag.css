@@ -42,7 +42,8 @@
   flex: none;
   width: 8px;
   height: 8px;
-  background: var(--area);
+  color: var(--area);
+  background: currentColor;
   box-shadow: var(--glow-led);
 }
 
@@ -90,6 +91,7 @@ kbd {
   flex: none;
   width: 8px;
   height: 8px;
-  background: var(--area);
+  color: var(--area);
+  background: currentColor;
   box-shadow: var(--glow-led);
 }

@@ -64,9 +64,3 @@ html.dark-mode {
   color: var(--text-soft);
   font-family: var(--font-mono);
 }
-
-@media (min-width: 861px) {
-  .api-docs-mast > .global-search {
-    max-width: 22rem;
-  }
-}

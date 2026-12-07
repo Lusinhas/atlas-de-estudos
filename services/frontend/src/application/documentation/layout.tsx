@@ -1,9 +1,10 @@
 import { StyleSheets } from "~/application/server/preload";
-import { Brand, Crumb } from "~/ui/common";
+import { Crumb } from "~/ui/common";
 import { Icon, PageHeader } from "~/ui/elements";
-import { Links } from "~/ui/header";
+import { Header } from "~/ui/header";
 
 const summary = "Consulte as operações públicas de leitura e prática do acervo.";
+const address = new URL("https://atlas.local/api/docs");
 
 export function Layout({ restricted }: { restricted: boolean }) {
   return (
@@ -24,7 +25,7 @@ export function Layout({ restricted }: { restricted: boolean }) {
           Ir para o conteúdo
         </a>
         <div id="atlas">
-          <Masthead />
+          <Header url={address} editorial={!restricted} signedIn={restricted} />
           <main id="conteudo" className="wrap page api-docs" tabIndex={-1}>
             <Crumb label="Documentação da API" />
             <PageHeader
@@ -49,40 +50,5 @@ export function Layout({ restricted }: { restricted: boolean }) {
         </div>
       </body>
     </html>
-  );
-}
-
-function Masthead() {
-  return (
-    <header className="mast">
-      <div className="wrap mast-bar api-docs-mast">
-        <Brand />
-        <search className="global-search">
-          <a className="finder finder-login" href="/busca">
-            <Icon name="search" size={16} />
-            Buscar no acervo
-          </a>
-        </search>
-        <details className="mast-menu">
-          <summary>
-            <span className="menu-open">
-              <Icon name="menu" size={16} />
-              Menu
-            </span>
-            <span className="menu-close">
-              <Icon name="close" size={16} />
-              Fechar
-            </span>
-          </summary>
-        </details>
-      </div>
-      <nav aria-label="Seções de estudo" className="sections">
-        <div className="wrap sections-sheet">
-          <div className="sections-rail">
-            <Links path="/api/docs" />
-          </div>
-        </div>
-      </nav>
-    </header>
   );
 }

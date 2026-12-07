@@ -26,7 +26,7 @@
 }
 
 .nb-lesson-head > h1 {
-  text-shadow: 0 0 18px color-mix(in srgb, var(--area) 28%, transparent);
+  text-shadow: var(--glow-title);
   overflow-wrap: anywhere;
 }
 

@@ -40,9 +40,7 @@ textarea {
 select {
   padding-right: var(--space-8);
   appearance: none;
-  background: var(--sunken)
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' shape-rendering='crispEdges'%3E%3Cpath fill='%23b3bccf' d='M0 0h2v2H0zM8 0h2v2H8zM2 2h2v2H2zM6 2h2v2H6zM4 4h2v2H4z'/%3E%3C/svg%3E")
-    no-repeat right var(--space-3) center;
+  background: var(--sunken) var(--chevron) no-repeat right var(--space-3) center;
 }
 
 select option {

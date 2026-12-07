@@ -7,7 +7,7 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
   baseURL,
 }) => {
   const hydration = Promise.withResolvers<void>();
-  await page.route("**/app.js", async (route) => {
+  await page.route("**/modules/app-*.js", async (route) => {
     await hydration.promise;
     await route.continue();
   });

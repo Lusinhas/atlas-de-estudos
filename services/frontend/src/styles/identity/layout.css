@@ -26,7 +26,7 @@
 }
 
 .identity-content > h1 {
-  text-shadow: 0 0 18px color-mix(in srgb, var(--blue-300) 24%, transparent);
+  text-shadow: var(--glow-title);
 }
 
 .identity-content > h1:focus {

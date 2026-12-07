@@ -63,13 +63,13 @@
   flex: none;
   width: 8px;
   height: 8px;
-  background: var(--warning);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--warning) 55%, transparent);
+  color: var(--warning);
+  background: currentColor;
+  box-shadow: var(--glow-led);
 }
 
 .search-status[data-found]::before {
-  background: var(--success);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--success) 55%, transparent);
+  color: var(--success);
 }
 
 @media (max-width: 560px) {

@@ -74,7 +74,7 @@ test("a busca conserva o texto digitado antes de o JavaScript carregar", async (
   page,
 }) => {
   const assets = Promise.withResolvers<void>();
-  await page.route("**/app.js", async (route) => {
+  await page.route("**/modules/app-*.js", async (route) => {
     await assets.promise;
     await route.continue();
   });

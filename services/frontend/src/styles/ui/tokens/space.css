@@ -23,6 +23,7 @@
   --depth-key-pressed: inset 0 1px 0 rgb(255 255 255 / 0.03), 0 0 0 var(--shade);
   --depth-float: 4px 4px 0 rgb(4 6 10 / 0.72);
   --depth-modal: 8px 8px 0 rgb(4 6 10 / 0.75);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' shape-rendering='crispEdges'%3E%3Cpath fill='%23b3bccf' d='M0 0h2v2H0zM8 0h2v2H8zM2 2h2v2H2zM6 2h2v2H6zM4 4h2v2H4z'/%3E%3C/svg%3E");
   --dither: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='6' shape-rendering='crispEdges'%3E%3Cpath d='M0 0h1v1H0zM2 1h1v1H2zM0 2h1v1H0zM2 2h1v1H2zM1 3h1v1H1zM3 3h1v1H3zM0 4h3v1H0zM0 5h1v1H0zM2 5h2v1H2z'/%3E%3C/svg%3E");
 }
 

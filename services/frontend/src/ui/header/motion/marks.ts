@@ -1,5 +1,5 @@
 import { within } from "~/ui/header/order";
-import { crossDocument } from "~/ui/interaction";
+import { crossDocument } from "~/ui/interaction/tokens";
 
 const offsets = ["--mark-x", "--mark-y", "--mark-scale"];
 

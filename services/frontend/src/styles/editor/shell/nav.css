@@ -3,8 +3,9 @@
   flex: none;
   width: 8px;
   height: 8px;
-  background: var(--blue-300);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--blue-300) 55%, transparent);
+  color: var(--blue-300);
+  background: currentColor;
+  box-shadow: var(--glow-led);
 }
 
 .editor-nav-links {
