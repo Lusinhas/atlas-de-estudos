@@ -5,8 +5,9 @@ import {
   readerPath,
   readerUrl,
   resources,
-  versionedModule,
+  versionedAsset,
 } from "./policy";
+import { cachedAsset, refreshReaders } from "./refresh";
 
 type Lifetime = { waitUntil(promise: Promise<unknown>): void };
 interface WorkerScope {
@@ -27,7 +28,12 @@ interface WorkerScope {
 const worker = globalThis as unknown as WorkerScope;
 worker.addEventListener("install", (event) => event.waitUntil(worker.skipWaiting()));
 worker.addEventListener("activate", (event) =>
-  event.waitUntil(caches.delete(legacyCache).then(() => worker.clients.claim())),
+  event.waitUntil(
+    caches
+      .delete(legacyCache)
+      .then(refreshReaders)
+      .then(() => worker.clients.claim()),
+  ),
 );
 worker.addEventListener("message", (event) => {
   if (event.data?.type !== "prepare-reader" || typeof event.data.id !== "string") {
@@ -63,12 +69,8 @@ worker.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (versionedModule(url)) {
-    event.respondWith(
-      caches.open(cacheName).then(async (cache) => {
-        return (await cache.match(request)) ?? fetch(request);
-      }),
-    );
+  if (versionedAsset(url)) {
+    event.respondWith(cachedAsset(request));
 
     return;
   }

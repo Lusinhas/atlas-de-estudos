@@ -4,6 +4,7 @@ declare const ATLAS_READER_STYLES: string[];
 export const readerPath = "/caderno/sem-rede/leitor.html";
 export const legacyCache = "atlas-reader-independent-v1";
 export const cacheName = "atlas-reader-public-v2";
+const legacyAssets = ["/app.js", "/app.css"];
 const mathFonts = [
   "AMS-Regular",
   "Caligraphic-Bold",
@@ -47,11 +48,15 @@ export function cacheable(url: URL, origin: string) {
     url.origin === origin &&
     (url.pathname === readerPath ||
       resources.includes(url.pathname) ||
-      versionedModule(url) ||
+      versionedAsset(url) ||
       url.pathname.startsWith("/math/fonts/"))
   );
 }
 
-export function versionedModule(url: URL) {
-  return /^\/modules\/[a-z0-9]+\.js$/.test(url.pathname);
+export function versionedAsset(url: URL) {
+  return (
+    /^\/modules\/(?:app-)?[a-z0-9]+\.js$/.test(url.pathname) ||
+    /^\/styles\/[a-z]+-[a-z0-9]+\.css$/.test(url.pathname) ||
+    legacyAssets.includes(url.pathname)
+  );
 }

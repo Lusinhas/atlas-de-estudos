@@ -1,17 +1,24 @@
+import { rm } from "node:fs/promises";
 import { writeNotices } from "../notices";
 import { compile, stylesheets } from "./compile";
 import { browserModules } from "./graph";
 import { trackModules } from "./outputs";
 import { deferredFormatting } from "./rendering";
 
+const client = "src/application/client/index.ts";
+const lasting = "  Cache-Control: public, max-age=86400, stale-while-revalidate=604800";
+
 export async function bundles() {
+  await Promise.all(
+    ["dist/app.js", "dist/app.css"].map((file) => rm(file, { force: true })),
+  );
   const styles = await stylesheets();
-  const client = await compile("src/application/client/index.ts", "dist", "app.[ext]", {
+  const app = await compile(client, "dist", "modules/app-[hash].[ext]", {
     plugins: [deferredFormatting],
     splitting: true,
   });
-  const { pages, reader } = browserModules(client.metafile);
-  const clean = await trackModules(client.outputs);
+  const { pages, reader } = browserModules(app.metafile, client);
+  const clean = await trackModules(app.outputs);
 
   const viewer = await compile(
     "src/application/documentation/viewer.ts",
@@ -44,11 +51,15 @@ export async function bundles() {
       "  Cache-Control: public, max-age=31536000, immutable",
       "/styles/*",
       "  Cache-Control: public, max-age=31536000, immutable",
+      ...["/fonts/*", "/art/*", "/math/*", "/favicon.svg"].flatMap((path) => [
+        path,
+        lasting,
+      ]),
       "/*.txt",
       "  Content-Type: text/plain; charset=utf-8",
       "",
     ].join("\n"),
   );
-  await writeNotices([client, viewer, offline, server]);
+  await writeNotices([app, viewer, offline, server]);
   await clean();
 }

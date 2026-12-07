@@ -10,7 +10,7 @@ const staticPath =
   /^\/(?:art|math|fonts|modules|styles)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
 const licenseFile =
   /^\/(?:licenses|art\/credits|(?:fonts\/(?:plex|mono|jersey)|math\/fonts)\/OFL)\.txt$/;
-const staticRoot = /^\/(?:app\.js|sw\.js|favicon\.svg)$/;
+const staticRoot = /^\/(?:sw\.js|favicon\.svg)$/;
 
 export default {
   async fetch(request: Request, env: Environment) {

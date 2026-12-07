@@ -6,7 +6,7 @@ const ledger = "build/browser.json";
 export async function trackModules(outputs: Bun.BuildArtifact[]) {
   const current = new Set(
     outputs
-      .filter((output) => output.kind === "chunk")
+      .filter((output) => output.kind === "chunk" || output.kind === "entry-point")
       .map(({ path }) => basename(path)),
   );
   const file = Bun.file(ledger);
@@ -18,7 +18,9 @@ export async function trackModules(outputs: Bun.BuildArtifact[]) {
 
   const stale = previous.filter(
     (name): name is string =>
-      typeof name === "string" && /^[a-z0-9]+\.js$/.test(name) && !current.has(name),
+      typeof name === "string" &&
+      /^(?:app-)?[a-z0-9]+\.js$/.test(name) &&
+      !current.has(name),
   );
   const latest = JSON.stringify([...current]);
   await record(stale.length ? JSON.stringify([...current, ...stale]) : latest);

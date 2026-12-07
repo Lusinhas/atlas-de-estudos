@@ -57,5 +57,5 @@ export async function stylesheets() {
     }
   }
 
-  return { files, reader: sheetsFor("notebook").map((sheet) => files[sheet]) };
+  return { files, reader: sheetsFor("reader").map((sheet) => files[sheet]) };
 }

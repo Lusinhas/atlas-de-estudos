@@ -1,5 +1,9 @@
 import { expect, spyOn, test } from "bun:test";
-import { cacheable, readerUrl } from "~/features/notebook/worker/policy";
+import {
+  cacheable,
+  readerUrl,
+  versionedAsset,
+} from "~/features/notebook/worker/policy";
 import type { Packet } from "~/features/offline/storage";
 import { media, savePacket } from "~/features/offline/storage";
 
@@ -13,8 +17,28 @@ test("endereça o leitor por aula e só guarda recursos públicos da aplicação
     "/api/sync/pull",
     "/sincronizar",
     "https://outro.example/app.js",
+    "/styles/estudo.css",
+    "/styles/../api/sync/pull",
+    "/modules/chunk.css",
   ]) {
     expect(cacheable(new URL(path, origin), origin)).toBe(false);
+  }
+});
+
+test("guarda as folhas e a entrada com hash de qualquer versão publicada", () => {
+  const origin = "https://teste.example";
+
+  for (const path of [
+    "/styles/ui-abcdef12.css",
+    "/styles/notebook-0a1b2c3d.css",
+    "/modules/app-9x8y7z6w.js",
+    "/modules/k2v8x9qa.js",
+    "/app.css",
+  ]) {
+    const url = new URL(path, origin);
+
+    expect(cacheable(url, origin)).toBe(true);
+    expect(versionedAsset(url)).toBe(true);
   }
 });
 
