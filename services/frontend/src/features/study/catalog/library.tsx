@@ -23,7 +23,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         area="study"
         eyebrow={category ? `Aulas · ${category.name || category.area}` : "Aulas"}
         title={places.library.label}
-        image="/art/sections/library.png"
+        icon="stack"
         art={category && <Emblem sources={[category.icon]} size={128} decorative />}
         description="Explore as áreas de conhecimento e escolha sua próxima leitura."
         facts={[

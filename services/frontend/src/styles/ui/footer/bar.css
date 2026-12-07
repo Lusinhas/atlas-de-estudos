@@ -1,5 +1,5 @@
 .site-footer {
-  margin-top: var(--space-12);
+  margin-top: var(--space-8);
   border-top: 1px solid var(--line);
   background: var(--surface);
 }
@@ -8,8 +8,8 @@
   display: grid;
   grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr);
   align-items: start;
-  gap: var(--space-6);
-  padding-block: var(--space-6);
+  gap: var(--space-5);
+  padding-block: var(--space-5);
 }
 
 .footer-brand {

@@ -51,14 +51,14 @@ test("sem área escolhida, a abertura mantém a arte da biblioteca", () => {
   const html = render("");
 
   expect(html).toContain('<span class="eyebrow signal">Aulas</span>');
-  expect(html).toContain('<img src="/art/sections/library.png" alt=""/>');
+  expect(html).toContain('data-scene="stack"');
 });
 
 test("uma chave herdada no parâmetro de área equivale a uma área desconhecida", () => {
   const unknown = render("?area=desconhecida");
 
   expect(unknown).toContain('<span class="eyebrow signal">Aulas</span>');
-  expect(unknown).toContain('<img src="/art/sections/library.png" alt=""/>');
+  expect(unknown).toContain('data-scene="stack"');
   expect(unknown).toContain("Nenhum curso encontrado nesta seleção.");
 
   for (const key of ["constructor", "__proto__", "toString", "hasOwnProperty"]) {

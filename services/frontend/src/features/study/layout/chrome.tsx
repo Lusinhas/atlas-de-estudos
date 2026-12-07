@@ -1,10 +1,12 @@
 import type { ReactNode } from "react";
 import { PageHeader } from "~/ui/elements";
+import type { Model } from "~/ui/scene";
 import { Facts } from "./rows";
 
 interface OpeningProps {
   title: string;
   description: string;
+  icon?: Model;
   image?: string;
   art?: ReactNode;
   badge?: ReactNode;
