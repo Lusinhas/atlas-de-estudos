@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { keyed } from "~/ui/common/keys";
 import { Illustration } from "~/ui/elements/art";
 
 type Heading = {
@@ -6,6 +7,8 @@ type Heading = {
   title: string;
   description?: ReactNode;
   eyebrow?: ReactNode;
+  meta?: string[];
+  actions?: ReactNode;
   image?: string;
   art?: ReactNode;
   badge?: ReactNode;
@@ -15,19 +18,9 @@ type Heading = {
   focusable?: boolean;
 };
 
-export function PageHeader({
-  title,
-  description,
-  eyebrow,
-  image,
-  art,
-  badge,
-  area,
-  cover,
-  titleId,
-  focusable,
-  children,
-}: Heading) {
+export function PageHeader(props: Heading) {
+  const { title, description, eyebrow, meta, image, art, area, cover } = props;
+
   return (
     <header
       className="masthead"
@@ -36,22 +29,41 @@ export function PageHeader({
       data-cover={(image && cover) || undefined}
     >
       <div className="masthead-copy">
-        {badge}
+        {props.badge}
         {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}
-        <h1 id={titleId} tabIndex={focusable ? -1 : undefined}>
+        <h1 id={props.titleId} tabIndex={props.focusable ? -1 : undefined}>
           {title}
         </h1>
         {description && <p>{description}</p>}
-        {children}
+        {meta && meta.length > 0 && <Meta items={meta} />}
+        {props.children}
       </div>
-      {art && (
-        <div className="masthead-art" aria-hidden="true">
-          {art}
-        </div>
-      )}
-      {image && !art && (
-        <Illustration key={image} src={image} as="div" className="masthead-art" />
-      )}
+      {props.actions && <div className="masthead-actions">{props.actions}</div>}
+      <Art art={art} image={image} />
     </header>
   );
+}
+
+function Meta({ items }: { items: string[] }) {
+  return (
+    <p className="masthead-meta">
+      {keyed(items).map(({ key, value }) => (
+        <span key={key}>{value}</span>
+      ))}
+    </p>
+  );
+}
+
+function Art({ art, image }: { art?: ReactNode; image?: string }) {
+  if (art) {
+    return (
+      <div className="masthead-art" aria-hidden="true">
+        {art}
+      </div>
+    );
+  }
+
+  return image ? (
+    <Illustration key={image} src={image} as="div" className="masthead-art" />
+  ) : null;
 }

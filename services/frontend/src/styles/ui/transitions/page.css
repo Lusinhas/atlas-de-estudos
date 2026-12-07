@@ -47,6 +47,27 @@
   }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-group(atlas-swap) {
+    animation: none;
+  }
+
+  ::view-transition-old(atlas-swap) {
+    animation: atlas-leave var(--duration-quick) var(--ease-in) both;
+  }
+
+  ::view-transition-new(atlas-swap) {
+    animation: atlas-fade var(--duration-base) var(--ease-out) both;
+  }
+
+  ::view-transition-old(atlas-swap),
+  ::view-transition-new(atlas-swap) {
+    height: auto;
+    object-fit: none;
+    object-position: 50% 0;
+  }
+}
+
 @keyframes atlas-viewport {
   from,
   to {

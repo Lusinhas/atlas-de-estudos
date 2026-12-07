@@ -12,10 +12,11 @@
   border: 1px solid var(--control-line);
   border-right: 0;
   border-radius: var(--radius-m) 0 0 var(--radius-m);
-  background: var(--raised);
+  background: var(--sunken);
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
   white-space: nowrap;
+  transition: color var(--tint-time) var(--ease-out);
 }
 
 .strip-field > input,

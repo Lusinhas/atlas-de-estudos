@@ -6,21 +6,27 @@
   text-align: center;
 }
 
+.empty > h2 {
+  font-size: var(--display-s);
+}
+
 .empty > p {
   max-width: 48ch;
   color: var(--text-soft);
 }
 
-[data-illustration] img {
-  image-rendering: pixelated;
+.empty > .icon:first-child {
+  width: 32px;
+  height: 32px;
+  color: var(--text-faint);
 }
 
 .missing .eyebrow.signal::before {
-  color: var(--danger);
+  background: var(--danger);
 }
 
 .missing[data-status="404"] .eyebrow.signal::before {
-  color: var(--warning);
+  background: var(--warning);
 }
 
 .missing-ways {
@@ -46,12 +52,14 @@
   padding: var(--space-3) var(--space-5);
   color: var(--text);
   text-decoration: none;
-  transition: background-color var(--duration-quick) var(--ease-out);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
 }
 
-.missing-ways a > svg {
+.missing-ways a > .icon:first-child {
   justify-self: center;
-  color: var(--blue-300);
+  color: var(--accent);
 }
 
 .missing-ways strong {
@@ -60,20 +68,29 @@
 }
 
 .missing-ways small,
-.missing-ways a > svg:last-child {
+.missing-ways a > .icon:last-child {
   display: block;
   color: var(--text-faint);
   font-size: var(--size-small);
 }
 
-.missing-ways a:hover {
-  background: var(--select);
-  color: var(--select-ink);
+.missing-ways a > .icon:last-child {
+  transition:
+    translate var(--duration-quick) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
 }
 
-.missing-ways a:hover > svg,
-.missing-ways a:hover small {
-  color: var(--select-ink-soft);
+.missing-ways a:hover {
+  background: var(--overlay);
+}
+
+.missing-ways a:hover strong,
+.missing-ways a:hover > .icon:last-child {
+  color: var(--link);
+}
+
+.missing-ways a:hover > .icon:last-child {
+  translate: 3px 0;
 }
 
 .missing-ways a:focus-visible {

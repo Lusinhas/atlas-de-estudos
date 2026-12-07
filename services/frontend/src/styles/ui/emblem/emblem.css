@@ -20,9 +20,9 @@
 
 .masthead-copy > .emblem {
   box-sizing: content-box;
+  margin-bottom: var(--space-1);
   padding: var(--space-2);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-m);
-  background: var(--sunken);
-  box-shadow: 3px 3px 0 var(--line);
+  border: 1px solid var(--area-line);
+  border-radius: var(--radius-l);
+  background: var(--area-surface);
 }

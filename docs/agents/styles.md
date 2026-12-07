@@ -521,6 +521,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/sets/index.ts) — Carrega os grupos de controles depois dos controles isolados.
 - [segmented.css](../../services/frontend/src/styles/ui/sets/segmented.css) — Desenha o controle segmentado `.segmented`, um trilho rebaixado em que a opção marcada, o link atual ou o botão pressionado recebe o preenchimento de seleção.
+- [group.css](../../services/frontend/src/styles/ui/sets/group.css) — Junta botões vizinhos em `.group`, com bordas compartilhadas e cantos só nas pontas, e organiza a barra de ferramentas `.toolbar` com divisores `.toolbar-divider` e o empurrão `.push`.
+- [chips.css](../../services/frontend/src/styles/ui/sets/chips.css) — Desenha os filtros `.chip`, com caixa nativa escondida, contagem `.count`, foco no próprio filtro e preenchimento de seleção quando marcado ou pressionado.
+- [tabs.css](../../services/frontend/src/styles/ui/sets/tabs.css) — Desenha a faixa de abas locais `.tabs` sob o cabeçalho da página, com rolagem horizontal no celular, e preenche a aba atual quando a faixa não usa a marca deslizante.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 
@@ -538,11 +541,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
 - [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios, a faixa e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`, e a nitidez das ilustrações.
 
-### [ui/band/](../../services/frontend/src/styles/ui/band/)
+### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
-- [index.ts](../../services/frontend/src/styles/ui/band/index.ts) — Carrega a faixa de título e a área da arte. Vem logo depois da página na cascata, para que a faixa prevaleça sobre o respiro e o caminho.
-- [title.css](../../services/frontend/src/styles/ui/band/title.css) — Une o caminho e a abertura numa faixa de borda a borda no tom da área, com texto centralizado na vertical, ritmo fixo e borda inferior `--dither-edge`.
-- [media.css](../../services/frontend/src/styles/ui/band/media.css) — Dimensiona a arte da faixa em 128 px e adapta título, descrição e capa ao celular.
+- [index.ts](../../services/frontend/src/styles/ui/heading/index.ts) — Carrega o cabeçalho da página e a área da arte, logo depois da página na cascata.
+- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sinal de seção, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha com um traço curto na cor da área. No celular, tudo empilha e as ações ocupam a largura.
+- [art.css](../../services/frontend/src/styles/ui/heading/art.css) — Dimensiona a ilustração do cabeçalho em 96 px, esconde-a no celular e mantém a capa (`data-cover`) numa moldura no tom da área, também no celular.
 
 ### [ui/board/](../../services/frontend/src/styles/ui/board/)
 

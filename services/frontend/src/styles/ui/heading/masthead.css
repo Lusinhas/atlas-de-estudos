@@ -1,0 +1,105 @@
+.masthead {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-4) var(--space-8);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.masthead::after {
+  content: "";
+  position: absolute;
+  inset: auto auto -2px 0;
+  width: var(--space-12);
+  height: 3px;
+  border-radius: 1px;
+  background: var(--area);
+}
+
+.masthead-copy {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.masthead h1 {
+  max-width: 28ch;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+
+.masthead-copy > p:not(.masthead-meta) {
+  max-width: 64ch;
+  color: var(--text-soft);
+  font-size: var(--size-lead);
+  line-height: 1.55;
+}
+
+.masthead-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  color: var(--text-faint);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.masthead-meta > * + *::before {
+  content: "·";
+  margin-right: var(--space-3);
+  color: var(--text-disabled);
+}
+
+.masthead-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.masthead-copy > .actions,
+.masthead-copy > .button,
+.masthead-copy > div {
+  margin-top: var(--space-2);
+}
+
+.masthead:has(> .masthead-art, > .masthead-actions) {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.masthead:has(> .masthead-art):has(> .masthead-actions) {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+@media (max-width: 720px) {
+  .masthead,
+  .masthead:has(> .masthead-art, > .masthead-actions),
+  .masthead:has(> .masthead-art):has(> .masthead-actions) {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: var(--space-5);
+    padding-bottom: var(--space-4);
+  }
+
+  .masthead h1 {
+    font-size: var(--display-m);
+  }
+
+  .masthead-copy > p:not(.masthead-meta) {
+    font-size: var(--size-body);
+  }
+
+  .masthead-actions {
+    justify-content: stretch;
+    padding-top: 0;
+  }
+
+  .masthead-actions > * {
+    flex: 1 1 100%;
+  }
+}

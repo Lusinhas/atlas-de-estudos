@@ -14,14 +14,9 @@
   block-size: 100%;
   image-rendering: pixelated;
   opacity: 0;
-  filter: drop-shadow(var(--glow-title));
   transition: opacity var(--duration-slow) var(--ease-out);
 }
 
 .scene > canvas[data-ready] {
   opacity: 1;
-}
-
-.scene[data-floor] > canvas {
-  filter: none;
 }

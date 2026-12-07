@@ -5,7 +5,7 @@ import "./controls";
 import "./sets";
 import "./surfaces";
 import "./page";
-import "./band";
+import "./heading";
 import "./board";
 import "./strip";
 import "./brand";

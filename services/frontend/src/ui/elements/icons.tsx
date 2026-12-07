@@ -16,6 +16,7 @@ export function Icon({ name, size = 16, label }: IconProps) {
       role={label ? "img" : undefined}
       aria-label={label}
       className="icon"
+      data-glyph={name}
     >
       {paths.map((path) => (
         <path key={path} d={path} />

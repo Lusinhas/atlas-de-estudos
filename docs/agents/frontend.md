@@ -1253,9 +1253,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza as seções e os atalhos pessoais como abas com nome acessível, dica nos atalhos compactos e estado atual.
 - [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Abre o cabeçalho com a linha de estado e as duas mensagens de conexão, alternadas pelo atributo `data-offline` sem depender da hidratação.
 
+**[ui/motion/](../../services/frontend/src/ui/motion/)**
+
+- [index.ts](../../services/frontend/src/ui/motion/index.ts) — Expõe os auxiliares de movimento compartilhados pelas áreas.
+- [size.ts](../../services/frontend/src/ui/motion/size.ts) — `animateSize` e `useAnimatedSize` animam a altura de um contêiner cujo conteúdo muda, partindo da altura atual quando outra animação está em curso, e `reducedMotion` consulta a preferência.
+- [flip.ts](../../services/frontend/src/ui/motion/flip.ts) — `flip` mede os elementos antes e depois de uma mudança e os desliza da posição anterior até a nova, cancelando o deslizamento anterior.
+- [exit.ts](../../services/frontend/src/ui/motion/exit.ts) — `afterMotion` espera as animações finitas de um elemento e seus descendentes, e `useExit` mantém o elemento montado com `closing` até a saída terminar.
+- [swap.ts](../../services/frontend/src/ui/motion/swap.ts) — `swapView` troca um conteúdo dentro de uma View Transition do tipo `atlas-swap`, com esmaecimento sem esticar a imagem, e aplica a mudança de imediato sem suporte ou com movimento reduzido.
+
 **[ui/interaction/](../../services/frontend/src/ui/interaction/)**
 
-- [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão.
+- [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão, o anel de foco animado e a leitura dos tokens de movimento.
+- [focus.ts](../../services/frontend/src/ui/interaction/focus.ts) — Liga, a partir de `entryMotion`, o anel de foco que aparece inteiro no primeiro quadro e afina de 4 para 2 px em `--duration-quick`. Com movimento reduzido ou sem contorno, nada anima.
 - [resize.ts](../../services/frontend/src/ui/interaction/resize.ts) — Mede a largura antes e depois da mudança de estado e respeita a preferência por movimento reduzido.
 - [tokens.ts](../../services/frontend/src/ui/interaction/tokens.ts) — Lê as durações e curvas de movimento dos tokens com uma única regra de valor ausente.
 

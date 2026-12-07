@@ -1,17 +1,18 @@
 .progress {
-  height: 10px;
+  height: 6px;
   overflow: hidden;
-  border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
   background: var(--sunken);
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .progress > span {
   display: block;
   width: var(--value, 0%);
   height: 100%;
-  background: repeating-linear-gradient(90deg, var(--area) 0 6px, transparent 6px 8px);
-  transition: width var(--duration-slow) var(--ease-out);
+  border-radius: inherit;
+  background: var(--area);
+  transition: width var(--duration-slow) var(--ease-snap);
 }
 
 .skeleton {
@@ -19,34 +20,66 @@
   background:
     linear-gradient(90deg, transparent, var(--shimmer), transparent) no-repeat -60% 0 /
     60% 100%,
-    var(--raised);
+    var(--overlay);
+}
+
+.arrive {
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+@starting-style {
+  .arrive {
+    opacity: 0;
+  }
 }
 
 .notice {
   display: flex;
+  align-items: flex-start;
   gap: var(--space-3);
   padding: var(--space-3) var(--space-4);
   border: 1px solid var(--info-line);
-  border-left-width: 3px;
   border-radius: var(--radius-m);
   background: var(--info-surface);
+  box-shadow: inset 3px 0 0 var(--info);
   color: var(--text);
   font-size: var(--size-small);
+  line-height: 1.5;
+}
+
+.notice > .icon {
+  margin-top: 1px;
+  color: var(--info);
 }
 
 .notice.success {
   border-color: var(--success-line);
   background: var(--success-surface);
+  box-shadow: inset 3px 0 0 var(--success);
+}
+
+.notice.success > .icon {
+  color: var(--success);
 }
 
 .notice.warning {
   border-color: var(--warning-line);
   background: var(--warning-surface);
+  box-shadow: inset 3px 0 0 var(--warning);
+}
+
+.notice.warning > .icon {
+  color: var(--warning);
 }
 
 .notice.danger {
   border-color: var(--danger-line);
   background: var(--danger-surface);
+  box-shadow: inset 3px 0 0 var(--danger);
+}
+
+.notice.danger > .icon {
+  color: var(--danger);
 }
 
 .loading-dots::after {
@@ -55,16 +88,34 @@
   width: 3ch;
   overflow: hidden;
   vertical-align: bottom;
-  font-family: var(--font-ui);
+}
+
+.button[data-busy]::after,
+.button[aria-busy="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto var(--space-2) 3px;
+  height: 2px;
+  border-radius: 1px;
+  background:
+    linear-gradient(90deg, transparent, currentColor, transparent) no-repeat 50% 0 / 40%
+    100%;
+  opacity: 0.75;
+  pointer-events: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .skeleton {
-    animation: atlas-shimmer 1.4s var(--ease-in-out) infinite;
+    animation: atlas-shimmer var(--cadence-shimmer) var(--ease-in-out) infinite;
   }
 
   .loading-dots::after {
     animation: atlas-dots var(--cadence-loading) steps(4, end) infinite;
+  }
+
+  .button[data-busy]::after,
+  .button[aria-busy="true"]::after {
+    animation: atlas-busy var(--cadence-loading) var(--ease-in-out) infinite;
   }
 }
 
@@ -81,5 +132,15 @@
 
   to {
     width: 4ch;
+  }
+}
+
+@keyframes atlas-busy {
+  from {
+    background-position: -60% 0;
+  }
+
+  to {
+    background-position: 160% 0;
   }
 }
