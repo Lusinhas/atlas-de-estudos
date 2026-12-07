@@ -41,7 +41,7 @@
   margin: 0;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .st-lab-step dl > div {
     grid-template-columns: minmax(0, 1fr);
   }
