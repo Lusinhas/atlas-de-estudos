@@ -1,3 +1,4 @@
+import { StyleSheets } from "~/application/server/preload";
 import { Brand, Crumb } from "~/ui/common";
 import { AtlasIcon, PageHeader } from "~/ui/elements";
 import { Links } from "~/ui/header/links";
@@ -14,7 +15,7 @@ export function Layout({ restricted }: { restricted: boolean }) {
         <title>Documentação da API · Atlas de Estudos</title>
         <link rel="icon" href="/favicon.svg" />
         <link rel="stylesheet" href="/api/docs/swagger-ui.css" />
-        <link rel="stylesheet" href="/app.css" />
+        <StyleSheets view="documentation" />
         <script defer src="/api/docs/swagger-ui-bundle.js" />
         <script defer src="/api/docs/viewer.js" />
       </head>

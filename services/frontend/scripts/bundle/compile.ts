@@ -1,3 +1,7 @@
+import { rm } from "node:fs/promises";
+import { basename } from "node:path";
+import { sheetsFor, styleSheets } from "~/application/routing/section";
+
 type Options = Pick<Bun.BuildConfig, "conditions" | "define" | "plugins" | "splitting">;
 
 export async function compile(
@@ -31,4 +35,27 @@ export async function compile(
   }
 
   return result;
+}
+
+export async function stylesheets() {
+  await rm("dist/styles", { recursive: true, force: true });
+  const files: Record<string, string> = {};
+
+  for (const sheet of styleSheets) {
+    const { outputs } = await compile(
+      `src/styles/${sheet}/index.ts`,
+      "dist/styles",
+      `${sheet}-[hash].[ext]`,
+    );
+
+    for (const output of outputs) {
+      if (output.path.endsWith(".css")) {
+        files[sheet] = `/styles/${basename(output.path)}`;
+      } else {
+        await rm(output.path, { force: true });
+      }
+    }
+  }
+
+  return { files, reader: sheetsFor("notebook").map((sheet) => files[sheet]) };
 }

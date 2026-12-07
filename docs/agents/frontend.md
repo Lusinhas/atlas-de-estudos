@@ -87,13 +87,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [catalog.ts](../../services/frontend/src/application/routing/catalog.ts) — Identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
 - [pages.ts](../../services/frontend/src/application/routing/pages.ts) — Associa cada domínio ao carregador e componente que atendem o caminho solicitado.
 - [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página e calcula o título do documento para uma rota.
-- [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção usado pelo cliente e pelo pré-carregamento.
+- [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção e define a ordem das folhas de estilo e quais delas cada seção carrega.
 
 **[application/server/](../../services/frontend/src/application/server/)**
 
-- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo ou renderizar um documento.
+- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/`, ou renderizar um documento.
 - [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados e trata o endereço antigo de estratégias de prova.
-- [preload.tsx](../../services/frontend/src/application/server/preload.tsx) — Emite links de pré-carregamento para os módulos necessários à tela solicitada.
+- [preload.tsx](../../services/frontend/src/application/server/preload.tsx) — Emite os links de pré-carregamento dos módulos e as folhas de estilo da seção solicitada, com os nomes versionados pelo build.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o HTML e inclui o estado inicial que o cliente usará na hidratação.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
 
@@ -448,7 +448,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker e atende recursos de leitura sem rede conforme a política de cache.
-- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache, inclusive a marca exibida sem rede, e as regras para arquivos versionados.
+- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache, inclusive as folhas de estilo do leitor e a marca exibida sem rede, e as regras para arquivos versionados.
 
 </details>
 

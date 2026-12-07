@@ -7,7 +7,7 @@ import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { isSectionPage } from "~/ui/header/links";
-import { Preload } from "./preload";
+import { Preload, StyleSheets } from "./preload";
 
 const summary =
   "Aulas, questões comentadas e provas dos vestibulares brasileiros para entender, " +
@@ -81,7 +81,7 @@ function Document({ page }: { page: Snapshot }) {
           media={deferredMath(path, page.landing) ? "print" : undefined}
           data-math=""
         />
-        <link rel="stylesheet" href="/app.css" />
+        <StyleSheets view={page.landing ? "identity" : section(path)} />
         <link
           rel="expect"
           href="#conteudo"

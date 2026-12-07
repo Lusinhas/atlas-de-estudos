@@ -7,7 +7,6 @@ import { hydrateListing } from "~/ui/catalog";
 import { Atlas } from "./app";
 import { entryMotion } from "./motion";
 import { view } from "./view";
-import "~/styles";
 
 const payload = document.getElementById("atlas-state");
 const root = document.getElementById("atlas");

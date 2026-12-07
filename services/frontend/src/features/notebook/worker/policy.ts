@@ -1,4 +1,5 @@
 declare const ATLAS_READER_MODULES: string[];
+declare const ATLAS_READER_STYLES: string[];
 
 export const readerPath = "/caderno/sem-rede/leitor.html";
 export const legacyCache = "atlas-reader-independent-v1";
@@ -28,7 +29,7 @@ const mathFonts = [
 export const resources = [
   ...mathFonts.map((font) => `/math/fonts/KaTeX_${font}.woff2`),
   ...(typeof ATLAS_READER_MODULES === "undefined" ? ["/app.js"] : ATLAS_READER_MODULES),
-  "/app.css",
+  ...(typeof ATLAS_READER_STYLES === "undefined" ? [] : ATLAS_READER_STYLES),
   "/favicon.svg",
   "/math/katex.min.css",
   "/fonts/plex/normal.woff2",

@@ -15,7 +15,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## Raiz
 
-- [index.ts](../../services/frontend/src/styles/index.ts) — Reúne as folhas do caderno, prática, estudo, interface compartilhada, início, busca e painel editorial para o build do site.
+- [index.ts](../../services/frontend/src/styles/index.ts) — Lista as pastas de estilo na ordem da cascata. O build compila cada pasta em uma folha própria, e o documento liga as folhas da seção aberta.
 
 ## [documentation/](../../services/frontend/src/styles/documentation/)
 
