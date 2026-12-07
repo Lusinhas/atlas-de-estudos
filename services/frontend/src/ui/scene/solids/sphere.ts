@@ -1,4 +1,4 @@
-import type { Mesh, Point } from "./mesh";
+import type { Mesh, Point } from "~/ui/scene/geometry";
 
 type Face = readonly [Point, Point, Point];
 
@@ -25,7 +25,7 @@ export const peaks = corners.map((corner) => unit(corner));
 export function sphere(mesh: Mesh, detail: number, tone: (center: Point) => number) {
   for (const face of divide(seeds(), detail)) {
     mesh.paint(tone(unit(face[0], face[1], face[2])));
-    mesh.triangle(...face);
+    mesh.smooth(face, face);
   }
 }
 
