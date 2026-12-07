@@ -4,6 +4,8 @@ import { AtlasIcon, PageHeader } from "~/ui/elements";
 import { Groups, Starters } from "./groups";
 import { pageLimit, type Result, search } from "./model";
 
+const summary = "Procure aulas, questões, propostas de redação e estratégias de prova.";
+
 export function loadSearch(url: URL, api: Api) {
   return search(url.searchParams.get("busca") ?? "", api, pageLimit);
 }
@@ -20,7 +22,7 @@ export function SearchPage({ url, data }: PageProps) {
       <PageHeader
         eyebrow="Acervo completo"
         title="Busca no acervo"
-        description="Procure aulas, questões, propostas de redação e estratégias de prova."
+        description={summary}
         image="/art/sections/search.png"
       />
       <div className="search-body">

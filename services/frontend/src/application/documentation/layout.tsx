@@ -2,6 +2,8 @@ import { Brand, Crumb } from "~/ui/common";
 import { AtlasIcon, PageHeader } from "~/ui/elements";
 import { Links } from "~/ui/header/links";
 
+const summary = "Consulte as operações públicas de leitura e prática do acervo.";
+
 export function Layout({ restricted }: { restricted: boolean }) {
   return (
     <html lang="pt-BR" className="dark-mode" data-session={restricted ? "" : undefined}>
@@ -27,7 +29,7 @@ export function Layout({ restricted }: { restricted: boolean }) {
             <PageHeader
               eyebrow="Integração"
               title="Documentação da API"
-              description="Consulte as operações públicas de leitura e prática do acervo."
+              description={summary}
             >
               <div className="actions">
                 <a className="button" href="/api/openapi.json">
