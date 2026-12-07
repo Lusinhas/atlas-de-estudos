@@ -263,11 +263,22 @@ As leituras públicas recebem o ícone e o resumo da categoria pelas visões do 
 - [Contrato público de ícone e categoria](../../services/backend/src/contracts/types/category.rs)
 - [Execução da importação](../../services/backend/src/features/archive/intake/)
 
-Verificação direcionada. Os testes de unidade cobrem as regras de campo, a lista de chaves, a ida e volta do arquivo e os pacotes anteriores. Os testes de banco cobrem a migração em um banco populado e as visões públicas. A suíte HTTP percorre a gravação, as recusas, a imagem enviada e os campos públicos validados contra o OpenAPI.
+No painel, as coleções **Categorias**, **Disciplinas** e **Etapas** usam o formulário genérico do editor. A categoria da disciplina e a disciplina da etapa são listas carregadas com o registro, e a aula mostra o nome da disciplina de cada etapa sugerida. O seletor de ícone grava `iconPreset` ou `iconAssetId` e anula o outro campo na troca. A imagem própria passa pelo upload editorial antes de salvar o registro. As mensagens de recusa da API voltam para o campo correspondente ou para a ação de exclusão. No site, o mesmo componente desenha o ícone da disciplina, o da categoria ou o ícone neutro na faixa de áreas, nas linhas de cursos e trilhas e nas aberturas. Como a biblioteca é uma listagem sem raiz React, o navegador hidrata uma ilha para cada ícone 3D.
+
+- [Seletor de ícone](../../services/frontend/src/features/editor/icons/)
+- [Campos, erros e exclusão no formulário](../../services/frontend/src/features/editor/detail/)
+- [Esquema dos campos editoriais](../../services/frontend/src/features/editor/fields/schema.ts)
+- [Ícone de categorias e disciplinas](../../services/frontend/src/ui/emblem/)
+- [Faixa de áreas e linhas de cursos](../../services/frontend/src/features/study/catalog/)
+- [Ilhas das listagens estáticas](../../services/frontend/src/ui/catalog/hydrate.ts)
+
+Verificação direcionada. Os testes de unidade cobrem as regras de campo, a lista de chaves, a ida e volta do arquivo e os pacotes anteriores. Os testes de banco cobrem a migração em um banco populado e as visões públicas. A suíte HTTP percorre a gravação, as recusas, a imagem enviada e os campos públicos validados contra o OpenAPI. No frontend, os testes de unidade cobrem o estado e a conversão do seletor e a ordem dos ícones, e as jornadas de navegador criam categoria, disciplina e etapa, enviam uma imagem própria, escolhem ícones pelo teclado e conferem os erros junto ao campo no computador e no celular.
 
 - [Regras e chaves](../../services/backend/tests/curriculum/)
 - [Migração e visões](../../services/backend/tests/database/curriculum/)
 - [Contratos HTTP](../../services/backend/tests/http/curriculum/)
+- [Seletor, ícone e formulário no frontend](../../services/frontend/tests/disciplines/)
+- [Jornadas editoriais no navegador](../../tests/suites/features/disciplines/editor/)
 
 ## Saúde e observabilidade opcional
 
