@@ -15,10 +15,6 @@
   image-rendering: pixelated;
 }
 
-.missing {
-  padding-block: var(--space-8) var(--space-12);
-}
-
 .missing .masthead {
   border-bottom: 0;
 }

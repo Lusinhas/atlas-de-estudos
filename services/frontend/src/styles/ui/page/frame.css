@@ -52,6 +52,7 @@
 
 .masthead h1 {
   color: #fff;
+  overflow-wrap: break-word;
   text-shadow: 0 0 18px color-mix(in srgb, var(--area) 28%, transparent);
 }
 
