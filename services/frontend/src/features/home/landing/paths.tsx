@@ -39,13 +39,7 @@ export function Paths() {
       </header>
       <div className="paths-grid">
         {cards.map(([area, label, title, text, action, href, image]) => (
-          <a
-            className="card path"
-            href={href}
-            data-area={area}
-            aria-label={`${title}: ${action}`}
-            key={href}
-          >
+          <a className="card path" href={href} data-area={area} key={href}>
             <span className="path-art">
               <img
                 loading="lazy"
