@@ -36,6 +36,9 @@
   --select-ink: light-dark(#fff, #18191b);
   --select-ink-soft: light-dark(#c9c9c6, #4c4e54);
   --nav-current: light-dark(#e7e7e3, #2f3035);
+  --choice: light-dark(#e6edfd, #1b2744);
+  --choice-ink: light-dark(#163ba8, #b9ccff);
+  --choice-line: light-dark(#9db6f2, #3a5493);
   --highlight: light-dark(#fff0a0, #6b5a12);
   --highlight-ink: light-dark(#18191b, #fff6d0);
   --success: light-dark(#12733d, #4fd08a);

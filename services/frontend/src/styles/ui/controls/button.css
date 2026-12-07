@@ -119,9 +119,9 @@
 }
 
 :where(.button)[aria-pressed="true"] {
-  --button-surface: var(--select);
-  --button-line: var(--select);
-  --button-ink: var(--select-ink);
+  --button-surface: var(--choice);
+  --button-line: var(--choice-line);
+  --button-ink: var(--choice-ink);
 }
 
 .button:disabled,
