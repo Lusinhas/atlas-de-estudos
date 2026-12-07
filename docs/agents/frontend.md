@@ -863,17 +863,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/vault/connection/](../../services/frontend/src/features/vault/connection/)**
 
-- [forms.tsx](../../services/frontend/src/features/vault/connection/forms.tsx) — Coleta o nome do aparelho e os dados para criar ou recuperar uma conexão.
+- [forms.tsx](../../services/frontend/src/features/vault/connection/forms.tsx) — Coleta o nome do aparelho e a frase para criar ou recuperar uma conexão e explica as etapas do cofre.
 - [index.ts](../../services/frontend/src/features/vault/connection/index.ts) — Expõe a tela de sincronização `Sync`.
-- [page.tsx](../../services/frontend/src/features/vault/connection/page.tsx) — Apresenta o fluxo de conexão ou a lista de aparelhos de um caderno vinculado.
+- [page.tsx](../../services/frontend/src/features/vault/connection/page.tsx) — Apresenta o estado do vínculo e o fluxo de conexão ou os aparelhos de um caderno vinculado.
 - [state.ts](../../services/frontend/src/features/vault/connection/state.ts) — Mantém o estado da conexão e coordena as ações e mensagens da tela de sincronização.
+- [status.tsx](../../services/frontend/src/features/vault/connection/status.tsx) — Mostra o estado da sincronização com a última atualização e explica como o cofre protege o caderno.
 
 **[features/vault/devices/](../../services/frontend/src/features/vault/devices/)**
 
-- [card.tsx](../../services/frontend/src/features/vault/devices/card.tsx) — Apresenta a identificação de um aparelho e as ações disponíveis para ele.
-- [choices.ts](../../services/frontend/src/features/vault/devices/choices.ts) — Define as confirmações de desconexão local, remoção de aparelho e exclusão do cofre remoto.
+- [card.tsx](../../services/frontend/src/features/vault/devices/card.tsx) — Apresenta um aparelho com nome, plataforma e as ações de renomear ou remover.
+- [choices.ts](../../services/frontend/src/features/vault/devices/choices.ts) — Define as confirmações e as descrições da desconexão local, da remoção de aparelho e da exclusão do cofre.
 - [index.ts](../../services/frontend/src/features/vault/devices/index.ts) — Expõe o painel de gerenciamento de aparelhos `Manage`.
-- [manage.tsx](../../services/frontend/src/features/vault/devices/manage.tsx) — Coordena os cartões e confirmações para administrar os aparelhos vinculados.
+- [manage.tsx](../../services/frontend/src/features/vault/devices/manage.tsx) — Coordena os aparelhos, a frase, as ações de vínculo e as confirmações do caderno conectado.
+- [phrase.tsx](../../services/frontend/src/features/vault/devices/phrase.tsx) — Revela a frase de sincronização sob demanda, permite copiá-la e a retira da página ao ocultar.
 
 **[features/vault/identity/](../../services/frontend/src/features/vault/identity/)**
 

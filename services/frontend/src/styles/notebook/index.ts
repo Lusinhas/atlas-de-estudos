@@ -4,5 +4,6 @@ import "./records";
 import "./review";
 import "./calendar";
 import "./offline";
+import "./sync";
 import "./reader";
 import "./exercise";

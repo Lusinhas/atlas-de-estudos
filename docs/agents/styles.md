@@ -90,7 +90,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/index.ts) — Reúne os estilos da página do caderno, dos registros, do leitor offline e da adaptação móvel.
+- [index.ts](../../services/frontend/src/styles/notebook/index.ts) — Reúne as folhas do caderno, das revisões, da biblioteca offline, da sincronização e do leitor independente.
 
 ### [notebook/base/](../../services/frontend/src/styles/notebook/base/)
 
@@ -149,6 +149,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [classify.css](../../services/frontend/src/styles/notebook/review/classify.css) — Estiliza o controle de edição da classificação e o poço com o motivo e as ações.
 - [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com assunto, causa, título e ações de prática.
 - [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Mostra os totais por causa com números pixelados e barras de proporção.
+
+### [notebook/sync/](../../services/frontend/src/styles/notebook/sync/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/sync/index.ts) — Carrega o estado do vínculo, os formulários de conexão, os aparelhos e a frase.
+- [connect.css](../../services/frontend/src/styles/notebook/sync/connect.css) — Compõe os formulários de primeiro aparelho e de frase, com etapas, erro e vínculo anterior.
+- [devices.css](../../services/frontend/src/styles/notebook/sync/devices.css) — Distribui os cartões de aparelhos, destaca o aparelho atual e organiza a troca de nome.
+- [phrase.css](../../services/frontend/src/styles/notebook/sync/phrase.css) — Exibe a frase de sincronização sob demanda e as ações de desconexão e exclusão do cofre.
+- [status.css](../../services/frontend/src/styles/notebook/sync/status.css) — Desenha a faixa de estado da sincronização com indicador, horário e ação de sincronizar.
 
 ## [practice/](../../services/frontend/src/styles/practice/)
 

@@ -54,3 +54,21 @@ test("o cofre recupera uma anotação editada após restaurar um backup anterior
   await page.goto("/caderno");
   await expect(page.getByRole("article").filter({ hasText: note })).toHaveCount(1);
 });
+
+test("a frase de sincronização só fica na página enquanto está visível", async ({
+  page,
+}) => {
+  await page.goto("/sincronizar");
+  await page.getByRole("button", { name: "Criar cofre de sincronização" }).click();
+
+  const show = page.getByRole("button", { name: "Mostrar frase de sincronização" });
+  const phrase = page.locator(".nb-phrase-value code");
+  await expect(show).toHaveAttribute("aria-expanded", "false");
+  await expect(phrase).toHaveCount(0);
+
+  await show.click();
+  await expect(phrase).toHaveText(/^ATLAS1(?:-[0-9A-Z]{1,5})+$/);
+
+  await page.getByRole("button", { name: "Ocultar frase de sincronização" }).click();
+  await expect(phrase).toHaveCount(0);
+});
