@@ -28,7 +28,6 @@
 }
 
 .editor-conflict > svg {
-  flex: none;
   color: var(--warning);
 }
 
@@ -51,7 +50,6 @@
   color: var(--link);
   font: var(--weight-medium) var(--size-small) / 1 var(--font-mono);
   list-style: none;
-  cursor: pointer;
 }
 
 .editor-remote > summary::-webkit-details-marker {

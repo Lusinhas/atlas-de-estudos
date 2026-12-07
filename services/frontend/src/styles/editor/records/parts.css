@@ -41,7 +41,6 @@ a.editor-row:hover .editor-row-action > svg {
 }
 
 .editor-thumb img {
-  max-width: 100%;
   max-height: 100%;
   object-fit: contain;
 }

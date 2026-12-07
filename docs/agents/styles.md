@@ -110,8 +110,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [editor/tools/](../../services/frontend/src/styles/editor/tools/)
 
-- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne contas, pistas e auditoria.
-- [access.css](../../services/frontend/src/styles/editor/tools/access.css) — Organiza políticas de acesso, criação de contas e a lista de estudantes com edição expansível.
+- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne as políticas de acesso, as contas, as pistas e a auditoria.
+- [access.css](../../services/frontend/src/styles/editor/tools/access.css) — Organiza as políticas de acesso e a criação de contas em duas colunas, com as opções travadas pelo ambiente, e as empilha quando o conteúdo fica estreito.
+- [accounts.css](../../services/frontend/src/styles/editor/tools/accounts.css) — Apresenta a lista de contas com identidade, cargos e a edição expansível de cada estudante.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Mostra o enunciado fixo ao lado das pistas numeradas e o aviso da versão atual.
 - [audit.css](../../services/frontend/src/styles/editor/tools/audit.css) — Apresenta o histórico em tabela de colunas fixas, com cabeçalho destacado e identificadores em mono numa só linha, inclusive no celular.
 

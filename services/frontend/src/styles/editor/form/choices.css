@@ -42,7 +42,3 @@
   border-color: var(--blue-300);
   color: var(--text);
 }
-
-.editor-choice > textarea {
-  min-height: var(--control-height);
-}

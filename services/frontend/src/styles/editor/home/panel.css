@@ -27,10 +27,6 @@
   grid-column: 1 / -1;
 }
 
-.editor-password > .button {
-  justify-self: start;
-}
-
 .editor-password.panel {
   max-width: 44rem;
 }

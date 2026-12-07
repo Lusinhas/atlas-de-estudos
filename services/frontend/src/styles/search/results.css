@@ -8,17 +8,11 @@
   margin-bottom: 0;
 }
 
-.search-group > .section-head > h2 {
-  font-size: var(--display-s);
-}
-
 .search-group > .section-head > p {
   margin-left: auto;
 }
 
 .search-results {
-  overflow: clip;
-  margin: 0;
   padding: 0;
   list-style: none;
 }

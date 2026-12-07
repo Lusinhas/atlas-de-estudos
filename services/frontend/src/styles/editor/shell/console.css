@@ -1,8 +1,3 @@
-.editor {
-  --disclosure-duration: var(--duration-slow);
-  --disclosure-easing: var(--ease-out);
-}
-
 .editor-console {
   display: grid;
   grid-template-columns: 16rem minmax(0, 1fr);
@@ -34,10 +29,6 @@
 
 .editor .window-title > .tag {
   margin-left: auto;
-}
-
-.editor .section-head > h2 {
-  font-size: var(--display-s);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -79,12 +70,5 @@
 
   .editor-side > .editor-account {
     order: 2;
-  }
-}
-
-@media (max-width: 720px) {
-  :is(.editor, .editor-login) {
-    --control-height: 2.75rem;
-    --control-compact: 2.75rem;
   }
 }
