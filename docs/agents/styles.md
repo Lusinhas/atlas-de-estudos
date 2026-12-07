@@ -548,10 +548,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
 - [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a faixa da marca, as abas, o menu móvel e o campo de busca.
-- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos numa caixa com borda. A busca ocupa o espaço livre, os atalhos são teclas com borda e relevo, e nas telas estreitas os atalhos se reduzem ao caderno.
+- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos numa caixa com borda. A busca ocupa o espaço livre, os atalhos são teclas com borda e relevo, e nas telas estreitas os atalhos se reduzem ao caderno e a marca vira um alvo de toque completo. Até 480 px, a marca mostra só “Atlas” ao lado do símbolo.
 - [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Divide a faixa de seções igualmente numa caixa com borda e desenha as abas com passagem do ponteiro e pressão.
 - [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas, aberto numa caixa rebaixada como a faixa do computador.
-- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito.
+- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito, e encerra com reticências o texto de exemplo que não cabe no campo.
 
 ### [ui/marks/](../../services/frontend/src/styles/ui/marks/)
 
