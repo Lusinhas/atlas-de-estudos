@@ -1,7 +1,15 @@
+import type { EmblemIcon } from "~/ui/emblem";
+
 export interface Topic {
   id: string;
   slug: string;
   title: string;
+}
+
+export interface Category {
+  slug: string;
+  name: string;
+  icon?: EmblemIcon | null;
 }
 
 export interface Course extends Topic {
@@ -10,6 +18,8 @@ export interface Course extends Topic {
   count?: number;
   stageCount?: number;
   itemCount?: number;
+  icon?: EmblemIcon | null;
+  category?: Category | null;
 }
 
 export function groups<T>(items: T[], group: (item: T) => string) {

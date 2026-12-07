@@ -1,6 +1,6 @@
 import type { Lesson } from "~/features/reading/publication";
-import { areas, type Course } from "~/features/study/course";
-import { Banner } from "~/features/study/layout";
+import type { Course } from "~/features/study/course";
+import { Banner, CourseIcon } from "~/features/study/layout";
 import { lessonLink, places } from "~/features/study/routing";
 import type { Stage } from "~/features/training/stages";
 import { ButtonLink, Icon } from "~/ui/elements";
@@ -25,7 +25,8 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
       <Crumb trail={[places.library, { label: course.title }]} />
       <Banner
         area="study"
-        eyebrow={`Curso · ${areas[course.area] ?? "Aulas"}`}
+        eyebrow={`Curso · ${course.category?.name || "Aulas"}`}
+        badge={<CourseIcon course={course} size={64} />}
         title={course.title}
         description={course.description ?? ""}
         image={`/art/courses/${course.slug}.webp`}

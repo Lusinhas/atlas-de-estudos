@@ -88,13 +88,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [editor/](../../services/frontend/src/styles/editor/)
 
-- [index.ts](../../services/frontend/src/styles/editor/index.ts) — Carrega a moldura da área editorial, o painel inicial, as coleções, os formulários, as ferramentas e a transferência.
+- [index.ts](../../services/frontend/src/styles/editor/index.ts) — Carrega a moldura da área editorial, o painel inicial, as coleções, os formulários, o seletor de ícone, as ferramentas e a transferência.
 
 ### [editor/shell/](../../services/frontend/src/styles/editor/shell/)
 
 - [index.ts](../../services/frontend/src/styles/editor/shell/index.ts) — Reúne a composição da área editorial, a faixa de áreas e a conta.
 - [console.css](../../services/frontend/src/styles/editor/shell/console.css) — Dispõe o conteúdo, as listas e a coluna lateral fixa das telas de detalhe e empilha a coluna abaixo de 960 px.
-- [nav.css](../../services/frontend/src/styles/editor/shell/nav.css) — Apresenta as áreas em uma faixa horizontal com divisores de grupo, passagem do ponteiro e pressão nas áreas não selecionadas, ícone da área atual na cor da seleção e rolagem no celular.
+- [nav.css](../../services/frontend/src/styles/editor/shell/nav.css) — Apresenta as áreas em uma faixa horizontal só com os rótulos, para que todas as coleções e ferramentas caibam no computador, com divisores de grupo, passagem do ponteiro e pressão nas áreas não selecionadas e rolagem no celular.
 - [account.css](../../services/frontend/src/styles/editor/shell/account.css) — Mostra o resumo da conta com avatar e seta giratória e as ações de senha e saída.
 
 ### [editor/home/](../../services/frontend/src/styles/editor/home/)
@@ -115,10 +115,16 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [editor/form/](../../services/frontend/src/styles/editor/form/)
 
 - [index.ts](../../services/frontend/src/styles/editor/form/index.ts) — Reúne os controles, as alternativas, a grade e a coluna de ações do formulário.
-- [controls.css](../../services/frontend/src/styles/editor/form/controls.css) — Define os identificadores em fonte de código, os campos de arquivo e as caixas de marcação dos formulários editoriais.
+- [controls.css](../../services/frontend/src/styles/editor/form/controls.css) — Define os identificadores em fonte de código, os campos de arquivo, as caixas de marcação, os campos somente para leitura com borda tracejada e o erro de campo em caixa de perigo com ícone de alerta dos formulários editoriais.
 - [choices.css](../../services/frontend/src/styles/editor/form/choices.css) — Apresenta as alternativas com a letra em tecla destacada quando o campo recebe foco.
 - [layout.css](../../services/frontend/src/styles/editor/form/layout.css) — Ajusta as áreas de texto do formulário e a janela de exclusão.
 - [side.css](../../services/frontend/src/styles/editor/form/side.css) — Organiza situação, ações e aviso de conflito com a versão remota do registro.
+
+### [editor/icons/](../../services/frontend/src/styles/editor/icons/)
+
+- [index.ts](../../services/frontend/src/styles/editor/icons/index.ts) — Carrega a grade de opções do seletor de ícone e o painel da imagem própria depois dos formulários.
+- [picker.css](../../services/frontend/src/styles/editor/icons/picker.css) — Põe a legenda na coluna de rótulos, organiza as opções numa grade rebaixada que quebra as linhas no celular, com alvos de 44 px, passagem do ponteiro, pressão, foco âmbar na opção inteira e escolha em vídeo invertido com o ícone sobre um fundo escuro.
+- [upload.css](../../services/frontend/src/styles/editor/icons/upload.css) — Apresenta o envio da imagem própria num painel elevado com sombra rígida, a prévia emoldurada ao lado dos campos e a entrada animada, empilhado nos painéis estreitos.
 
 ### [editor/tools/](../../services/frontend/src/styles/editor/tools/)
 
@@ -360,7 +366,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [study/](../../services/frontend/src/styles/study/)
 
-- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, os dados e as indicações em linha, a biblioteca, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
+- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, os dados e as indicações em linha, a biblioteca, os ícones das disciplinas nas listas, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
 
 ### [study/base/](../../services/frontend/src/styles/study/base/)
 
@@ -415,6 +421,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Ajusta a linha da questão de prova associada no painel de aplicação.
 - [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Dispõe a categoria, o título, o enunciado com fio lateral e a faixa de resposta de cada exercício do leitor.
 
+### [study/disciplines/](../../services/frontend/src/styles/study/disciplines/)
+
+- [index.ts](../../services/frontend/src/styles/study/disciplines/index.ts) — Carrega as linhas com ícone de disciplina logo depois da biblioteca.
+- [rows.css](../../services/frontend/src/styles/study/disciplines/rows.css) — Alinha o ícone das linhas de cursos e trilhas na coluna do marcador, dá a ele um fundo escuro quando a linha se inverte e alarga essa coluna em todo o painel no celular.
+
 ### [study/facts/](../../services/frontend/src/styles/study/facts/)
 
 - [index.ts](../../services/frontend/src/styles/study/facts/index.ts) — Carrega os dados e as indicações em linha logo depois da base, antes das folhas das áreas.
@@ -431,7 +442,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/library/](../../services/frontend/src/styles/study/library/)
 
 - [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega a faixa de áreas, os ajustes da faixa de filtros e a paginação da biblioteca.
-- [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Divide a faixa de áreas em partes iguais como a faixa de seções, com as contagens de cursos e aulas centralizadas e separadas por um ponto na cor do texto, seleção em vídeo invertido e grade de duas colunas até 860 px.
+- [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Divide a faixa de áreas em partes iguais como a faixa de seções, com o ícone ao lado do nome e das contagens de cursos e aulas separadas por um ponto na cor do texto, seleção em vídeo invertido com o ícone sobre fundo escuro, grade de duas colunas até 860 px e ícone acima do texto até 480 px.
 - [filter.css](../../services/frontend/src/styles/study/library/filter.css) — Aproxima a faixa de filtros da faixa de áreas e dá mais largura à pesquisa.
 - [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a faixa de paginação com a página atual em vídeo invertido e contorno no modo de alto contraste.
 
@@ -475,7 +486,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações e as cenas 3D, antes das folhas de cada área.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D e os ícones de categorias e disciplinas, antes das folhas de cada área.
 
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
@@ -596,5 +607,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 
-- [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D por último na folha compartilhada.
+- [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D na folha compartilhada, antes dos ícones de categorias e disciplinas.
 - [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, amplia o canvas com `image-rendering: pixelated`, envolve a silhueta com o brilho `--glow-title` da área, exceto nas cenas com chão, e revela o canvas com `--duration-slow` depois do primeiro quadro.
+
+### [ui/emblem/](../../services/frontend/src/styles/ui/emblem/)
+
+- [index.ts](../../services/frontend/src/styles/ui/emblem/index.ts) — Carrega a caixa dos ícones de categorias e disciplinas por último na folha compartilhada.
+- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.

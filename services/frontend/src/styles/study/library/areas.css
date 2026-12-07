@@ -10,19 +10,32 @@
 }
 
 .st-areas > a {
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: var(--space-1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-width: 0;
   min-height: 56px;
   padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-m);
   color: var(--text-soft);
-  text-align: center;
+  text-align: left;
   text-decoration: none;
   transition:
     color var(--duration-quick) var(--ease-out),
     background-color var(--duration-quick) var(--ease-out);
+}
+
+.st-area {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.st-areas .emblem {
+  border-radius: var(--radius-s);
+  transition: background-color var(--duration-quick) var(--ease-out);
 }
 
 .st-areas strong {
@@ -36,7 +49,7 @@
 }
 
 .st-areas .st-facts {
-  justify-content: center;
+  justify-content: flex-start;
   font-variant-numeric: tabular-nums;
 }
 
@@ -63,6 +76,10 @@
   color: var(--select-ink-soft);
 }
 
+.st-areas > a[aria-current] .emblem {
+  background: var(--sunken);
+}
+
 .st-areas > a:focus-visible {
   outline-offset: -2px;
 }
@@ -79,6 +96,22 @@
 
   .st-areas > a:first-child {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .st-areas > a:not(:first-child) {
+    flex-direction: column;
+    gap: var(--space-2);
+    text-align: center;
+  }
+
+  .st-areas > a:not(:first-child) .st-area {
+    justify-items: center;
+  }
+
+  .st-areas > a:not(:first-child) .st-facts {
+    justify-content: center;
   }
 }
 

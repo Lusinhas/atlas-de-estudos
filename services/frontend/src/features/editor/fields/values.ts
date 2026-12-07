@@ -1,3 +1,4 @@
+import { iconValues } from "~/features/editor/icons";
 import type { Row } from "~/features/editor/session/state";
 
 import { alternatives, blocks, display } from "./blocks";
@@ -30,6 +31,10 @@ function change(form: FormData, key: FieldName, original?: Row): Row {
     const next = choices(form, original?.choices);
 
     return next ? { choices: next } : {};
+  }
+
+  if (key === "icon") {
+    return iconValues(form, original);
   }
 
   return raw === display(original?.[key]) ? {} : { [key]: fieldValue(key, raw) };

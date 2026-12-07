@@ -13,6 +13,15 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
   - **features/**
 
+    - **disciplines/**
+
+      - **editor/**
+        - [catalog.spec.ts](../../tests/suites/features/disciplines/editor/catalog.spec.ts) — Cria pela área editorial uma categoria e uma disciplina com ícones 3D diferentes e uma etapa, confere a etapa com o nome da disciplina na aula, os ícones desenhados na faixa de áreas, na linha do curso, na abertura da área e na página do curso, e leva o nome de uma categoria editada à biblioteca e ao banco de questões.
+        - [errors.spec.ts](../../tests/suites/features/disciplines/editor/errors.spec.ts) — Mostra o identificador inválido junto ao campo, com foco e descrição acessível, sem perder o ícone escolhido, e a exclusão recusada de uma categoria com disciplinas junto da ação.
+        - [keyboard.spec.ts](../../tests/suites/features/disciplines/editor/keyboard.spec.ts) — Percorre o seletor de ícone com as setas, confere o foco âmbar e a seleção invertida, grava a escolha pelo teclado e mede alvos de 44 px e a grade de duas colunas sem rolagem lateral a 320 px.
+        - [upload.spec.ts](../../tests/suites/features/disciplines/editor/upload.spec.ts) — Exige a descrição e recusa o SVG antes do envio, envia um PNG como ícone próprio, grava a disciplina e confere a imagem na linha da biblioteca e na abertura do curso.
+      - **support/**
+        - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão e espera o desenho dos ícones 3D.
     - **documentation/**
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
       - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas, inclusive em cores forçadas, e que o menu da documentação fecha com Escape, toque fora e retorno pelo histórico no celular.

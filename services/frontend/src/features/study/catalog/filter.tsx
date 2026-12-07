@@ -1,4 +1,4 @@
-import { areas, type Collection, kinds } from "~/features/study/course";
+import { type Collection, kinds } from "~/features/study/course";
 import { clearState } from "~/ui/catalog/query";
 import { Icon } from "~/ui/elements";
 
@@ -11,6 +11,7 @@ interface Props {
 
 export function Filter({ params, facets }: Props) {
   const area = params.get("area") ?? "";
+  const known = !!area && facets.areas.some((facet) => facet.area === area);
   const fields: Field[] = [
     ["Disciplina", "curso", facets.courses.map((c) => [c.slug, c.title])],
     ["Formato", "formato", facets.kinds.map((k) => [k.kind, kinds[k.kind] ?? k.kind])],
@@ -31,7 +32,7 @@ export function Filter({ params, facets }: Props) {
       {fields.map((field) => (
         <Choice key={field[1]} field={field} value={params.get(field[1]) ?? ""} />
       ))}
-      {areas[area] && <input type="hidden" name="area" value={area} />}
+      {known && <input type="hidden" name="area" value={area} />}
       <button type="submit" className="button primary">
         <Icon name="search" size={16} />
         Buscar aulas

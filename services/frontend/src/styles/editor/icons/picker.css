@@ -1,0 +1,152 @@
+.icon-picker {
+  display: grid;
+  grid-template-columns: var(--label-column, 11rem) minmax(0, 1fr);
+  column-gap: var(--space-5);
+  min-width: 0;
+  margin: 0;
+  border: 0;
+}
+
+.field-rows > .icon-picker {
+  border-top: 1px solid var(--line);
+}
+
+.icon-picker > legend {
+  float: left;
+  grid-column: 1;
+  padding: 0;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.icon-body {
+  display: grid;
+  grid-column: 2;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.icon-body > .hint {
+  margin: 0;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+}
+
+.icon-option {
+  position: relative;
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+  min-height: 44px;
+  padding: var(--space-3) var(--space-1) var(--space-2);
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  text-align: center;
+  cursor: pointer;
+  transition:
+    color var(--duration-instant) var(--ease-out),
+    background-color var(--duration-instant) var(--ease-out);
+}
+
+.icon-option > input {
+  position: absolute;
+  top: var(--space-1);
+  left: var(--space-1);
+}
+
+.icon-option > input:focus-visible {
+  outline: none;
+}
+
+.icon-option:hover {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.icon-option:active {
+  background: var(--line-strong);
+}
+
+.icon-option:has(> input:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.icon-option:has(> input:checked),
+.icon-option:has(> input:checked):hover {
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.icon-face {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  color: var(--text-faint);
+}
+
+.icon-face > img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.icon-option:has(> input:checked) .icon-face {
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-soft);
+}
+
+.icon-name {
+  max-width: 100%;
+  font: var(--weight-medium) var(--size-label) / 1.25 var(--font-ui);
+  overflow-wrap: break-word;
+}
+
+.icon-empty {
+  width: 36px;
+  aspect-ratio: 1;
+  border: 1px dashed currentColor;
+  border-radius: var(--radius-s);
+}
+
+@container board (width < 34rem) {
+  .icon-picker {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .icon-picker > legend {
+    margin-bottom: var(--space-2);
+  }
+
+  .icon-body {
+    grid-column: 1;
+  }
+
+  .icon-grid {
+    grid-template-columns: repeat(auto-fill, minmax(5.75rem, 1fr));
+  }
+}
+
+@media (forced-colors: active) {
+  .icon-option:has(> input:checked) {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
+  }
+
+  .icon-option:has(> input:focus-visible) {
+    outline-color: Highlight;
+  }
+}

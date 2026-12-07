@@ -1,5 +1,5 @@
 import type { Lesson } from "~/features/reading/publication";
-import { amount, areas, type Course } from "~/features/study/course";
+import { amount, type Course } from "~/features/study/course";
 import { Line, Panel } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
 
@@ -11,7 +11,7 @@ interface Props {
 }
 
 export function Summary({ course, stages, lessons, track }: Props) {
-  const area = areas[course.area];
+  const area = course.category?.name;
 
   return (
     <aside className="st-aside" aria-label="Sobre o curso">
@@ -27,7 +27,7 @@ export function Summary({ course, stages, lessons, track }: Props) {
         {area && (
           <Line
             action
-            href={`/aulas?area=${course.area}`}
+            href={`/aulas?area=${encodeURIComponent(course.area)}`}
             marker={<Icon name="lesson" size={16} />}
             title={`Mais cursos de ${area}`}
           />
