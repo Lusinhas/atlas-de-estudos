@@ -1,6 +1,8 @@
 import { amount, type Collection, groups } from "~/features/study/course";
 import { Directory } from "~/features/study/curriculum";
-import { Banner, Blank, Panel, Trail } from "~/features/study/layout";
+import { Banner, Blank, Panel } from "~/features/study/layout";
+import { places } from "~/features/study/routing";
+import { Crumb } from "~/ui/page";
 
 export function Strategies({ data }: { data: Collection }) {
   const modules = groups(data.items, (lesson) => lesson.module?.title ?? "Estratégias");
@@ -11,17 +13,11 @@ export function Strategies({ data }: { data: Collection }) {
 
   return (
     <>
-      <Trail
-        items={[
-          ["Início", "/"],
-          ["Treinos guiados", "/treinos"],
-          ["Estratégias de prova"],
-        ]}
-      />
+      <Crumb trail={[places.training, { label: places.strategies.label }]} />
       <Banner
         area="training"
         eyebrow="Treinos · Método"
-        title="Estratégias de prova"
+        title={places.strategies.label}
         image="/art/sections/strategy.png"
         description="Aprenda a interpretar comandos, comparar alternativas e revisar suas respostas antes de entregar a prova."
       />

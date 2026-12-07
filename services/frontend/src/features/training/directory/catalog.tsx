@@ -1,5 +1,7 @@
 import { amount, type Course } from "~/features/study/course";
-import { Banner, Blank, Group, Line, Panel, Trail } from "~/features/study/layout";
+import { Banner, Blank, Group, Line, Panel } from "~/features/study/layout";
+import { places } from "~/features/study/routing";
+import { Crumb } from "~/ui/page";
 import { descriptions } from "./copy";
 
 const summary = "Pratique por disciplina com aulas, questões e redações em sequência.";
@@ -11,11 +13,11 @@ export function Training({ items }: { items: Course[] }) {
 
   return (
     <>
-      <Trail items={[["Início", "/"], ["Treinos guiados"]]} />
+      <Crumb trail={[{ label: places.training.label }]} />
       <Banner
         area="training"
         eyebrow="Treinos"
-        title="Treinos guiados"
+        title={places.training.label}
         image="/art/sections/tracks.png"
         description={summary}
         facts={[tracks, amount(activities, "atividade", "atividades")]}
@@ -28,8 +30,8 @@ export function Training({ items }: { items: Course[] }) {
         <div className="st-set">
           <Group title="Método de prova" />
           <Line
-            href="/treinos/estrategias"
-            title="Estratégias de prova"
+            href={places.strategies.href}
+            title={places.strategies.label}
             detail={method}
             cue="Explorar estratégias"
           />

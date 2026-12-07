@@ -1,9 +1,10 @@
 import type { Lesson } from "~/features/reading/publication";
 import { areas, type Course } from "~/features/study/course";
-import { Banner, Trail } from "~/features/study/layout";
-import { lessonLink } from "~/features/study/routing";
+import { Banner } from "~/features/study/layout";
+import { lessonLink, places } from "~/features/study/routing";
 import type { Stage } from "~/features/training/stages";
 import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 import { Complements, Stages } from "./sections";
 import { Summary } from "./summary";
 
@@ -21,9 +22,7 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
 
   return (
     <>
-      <Trail
-        items={[["Início", "/"], ["Biblioteca de aulas", "/aulas"], [course.title]]}
-      />
+      <Crumb trail={[places.library, { label: course.title }]} />
       <Banner
         area="study"
         eyebrow={`Curso · ${areas[course.area] ?? "Aulas"}`}

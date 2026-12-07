@@ -1,8 +1,10 @@
-import { Banner, Trail } from "~/features/study/layout";
+import { Banner } from "~/features/study/layout";
 import { ButtonLink } from "~/ui/elements";
-import type { Origin } from "./guard";
+import { Crumb, type CrumbStep } from "~/ui/page";
 
-export function Pause({ until, section }: { until: number; section: Origin }) {
+const title = "Pausa após o treino surpresa";
+
+export function Pause({ until, trail }: { until: number; trail: CrumbStep[] }) {
   const time = new Date(until).toLocaleTimeString("pt-BR", {
     hour: "2-digit",
     minute: "2-digit",
@@ -10,11 +12,11 @@ export function Pause({ until, section }: { until: number; section: Origin }) {
 
   return (
     <div className="st-swap">
-      <Trail items={[["Início", "/"], section, ["Pausa no treino surpresa"]]} />
+      <Crumb trail={[...trail, { label: title }]} />
       <Banner
         area="training"
         eyebrow="Treino surpresa"
-        title="Pausa após o treino surpresa"
+        title={title}
         description={`Retome esta disciplina às ${time}.`}
         image="/art/sections/tracks.png"
       >

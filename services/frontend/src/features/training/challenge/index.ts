@@ -1,1 +1,1 @@
-export { Guard, type Origin } from "./guard";
+export { Guard } from "./guard";

@@ -1,27 +1,27 @@
 import { amount } from "~/features/study/course";
-import { Banner, Facts, Trail } from "~/features/study/layout";
+import { Banner, Facts } from "~/features/study/layout";
 import { QuestionGroup } from "~/features/study/questions";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
 import { AtlasIcon, Toast } from "~/ui/elements";
+import { Crumb, type CrumbStep } from "~/ui/page";
 import { useAttempt } from "./attempt";
-import type { Origin } from "./guard";
 
 interface Props {
   challenge: Challenge;
   session: TrainingSession;
   update: (next: CourseState) => void;
-  section: Origin;
+  trail: CrumbStep[];
 }
 
-export function ChallengePanel({ challenge, session, update, section }: Props) {
+export function ChallengePanel({ challenge, session, update, trail }: Props) {
   const attempt = useAttempt(challenge, session, update);
   const { answers, quiz } = challenge;
   const missing = quiz.items.some((item) => !answers[item.id]);
 
   return (
     <div className="st-swap">
-      <Trail items={[["Início", "/"], section, ["Treino surpresa"]]} />
+      <Crumb trail={[...trail, { label: "Treino surpresa" }]} />
       <Banner
         area="training"
         eyebrow="Revisão da disciplina"

@@ -15,6 +15,7 @@ interface Props {
   setSize: (size: number) => void;
   data: Reading;
   locked: boolean;
+  strategy: boolean;
 }
 
 const sizes = ["compacto", "padrão", "amplo"];
@@ -32,7 +33,7 @@ export function Tabs(p: Props) {
       />
       {p.mode !== "rapida" && (
         <div className="st-options">
-          <Contents data={p.data} mode={p.mode} />
+          <Contents data={p.data} mode={p.mode} strategy={p.strategy} />
           <fieldset className="st-sizes" aria-label="Tamanho do texto">
             {sizes.map((name, index) => (
               <button

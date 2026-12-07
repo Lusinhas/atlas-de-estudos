@@ -1,40 +1,23 @@
-import { Fragment } from "react";
 import type { Reading } from "~/features/reading/publication";
 import { kinds } from "~/features/study/course";
 import { Facts } from "~/features/study/layout";
+import { courseLink, lessonTrail } from "~/features/study/routing";
 import { AtlasIcon, PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 
 export function ReaderHeader({ data, strategy }: { data: Reading; strategy: boolean }) {
   const { lesson } = data;
-  const base = `/aulas/${lesson.course?.slug}`;
-  const trail = strategy
-    ? [
-        ["Treinos guiados", "/treinos"],
-        ["Estratégias de prova", "/treinos/estrategias"],
-      ]
-    : [
-        ["Biblioteca de aulas", "/aulas"],
-        [lesson.course?.title ?? "Curso", base],
-      ];
 
   return (
     <div className="st-readerhead">
-      <nav className="crumb" aria-label="Caminho da página">
-        <a href="/">Início</a>
-        {trail.map(([label, href]) => (
-          <Fragment key={href}>
-            <span aria-hidden="true">/</span>
-            <a href={href}>{label}</a>
-          </Fragment>
-        ))}
-      </nav>
+      <Crumb trail={[...lessonTrail(lesson), { label: lesson.title }]} />
       <PageHeader
         area={strategy ? "training" : "study"}
         eyebrow={lesson.module?.title}
         title={lesson.title}
         description={lesson.subtitle}
       >
-        <Details data={data} strategy={strategy} base={base} />
+        <Details data={data} strategy={strategy} />
       </PageHeader>
     </div>
   );
@@ -43,12 +26,12 @@ export function ReaderHeader({ data, strategy }: { data: Reading; strategy: bool
 interface DetailsProps {
   data: Reading;
   strategy: boolean;
-  base: string;
 }
 
-function Details({ data: { lesson, stage }, strategy, base }: DetailsProps) {
+function Details({ data: { lesson, stage }, strategy }: DetailsProps) {
   const kind = kinds[lesson.kind ?? "base"] ?? kinds.base;
   const facts = [strategy ? "Estratégia de prova" : kind];
+  const base = courseLink(lesson.course?.slug ?? "");
 
   if (lesson.readingMinutes > 0) {
     facts.push(`${lesson.readingMinutes} min de leitura`);

@@ -1,18 +1,17 @@
 import type { ReactNode } from "react";
 import { useCourseState } from "~/features/training/surprise";
+import type { CrumbStep } from "~/ui/page";
 import { ChallengePanel } from "./panel";
 import { Pause } from "./pause";
-
-export type Origin = [label: string, href: string];
 
 interface Props {
   course: string;
   lesson?: string;
-  section: Origin;
+  trail: CrumbStep[];
   children: ReactNode;
 }
 
-export function Guard({ course, lesson, section, children }: Props) {
+export function Guard({ course, lesson, trail, children }: Props) {
   const { session, state, update } = useCourseState(course, lesson);
 
   if (state.challenge) {
@@ -21,13 +20,13 @@ export function Guard({ course, lesson, section, children }: Props) {
         update={update}
         session={session}
         challenge={state.challenge}
-        section={section}
+        trail={trail}
       />
     );
   }
 
   if (state.pauseUntil > Date.now()) {
-    return <Pause until={state.pauseUntil} section={section} />;
+    return <Pause until={state.pauseUntil} trail={trail} />;
   }
 
   return <>{children}</>;
