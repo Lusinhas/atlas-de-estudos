@@ -1,5 +1,5 @@
 import type { Entry } from "~/features/notebook/database";
-import { existing, read, transaction } from "~/features/notebook/database";
+import { existing, read, sameValue, transaction } from "~/features/notebook/database";
 import { account, database } from "./state";
 
 type Stored = Entry & { owner?: string };
@@ -136,7 +136,7 @@ async function adopt(table: IDBObjectStore, source: Stored) {
     table.get([source.collection, source.recordId]),
   );
 
-  if (prior && !prior.deletedAt && same(prior, source)) {
+  if (prior && !prior.deletedAt && sameValue(prior.value, source.value)) {
     return;
   }
 
@@ -172,8 +172,4 @@ function unique(rows: Stored[]) {
 
     return !known;
   });
-}
-
-function same(left: Entry, right: Entry) {
-  return JSON.stringify(left.value) === JSON.stringify(right.value);
 }

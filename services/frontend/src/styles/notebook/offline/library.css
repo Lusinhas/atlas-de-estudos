@@ -4,7 +4,7 @@
   align-items: center;
   gap: var(--space-4);
   min-height: 3.75rem;
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   color: var(--text);
   transition:
     opacity var(--duration-base) var(--ease-out),
@@ -55,7 +55,6 @@
   .nb-download {
     grid-template-columns: 2.25rem minmax(0, 1fr);
     gap: var(--space-3);
-    padding-inline: var(--space-4);
   }
 
   .nb-download-actions {

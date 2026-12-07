@@ -9,7 +9,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-content: start;
-  gap: var(--space-6);
+  gap: var(--gap-box);
   min-width: 0;
 }
 
@@ -32,10 +32,6 @@
 }
 
 @media (max-width: 720px) {
-  .nb-main {
-    gap: var(--space-5);
-  }
-
   .notebook > .masthead:has(+ .nb-tabs) {
     padding-bottom: var(--space-3);
   }

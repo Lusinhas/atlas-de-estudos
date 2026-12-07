@@ -29,7 +29,10 @@ export function Tabs({ path }: { path: string }) {
               aria-current={href === path ? "page" : undefined}
             >
               <Icon name={icon} size={16} />
-              <span>{label}</span>
+              <span>
+                {label}
+                {count && <Spoken kind={count} value={value?.[count]} />}
+              </span>
               {count && <Count kind={count} value={value?.[count]} />}
             </a>
           );
@@ -39,22 +42,29 @@ export function Tabs({ path }: { path: string }) {
   );
 }
 
-function Count({ kind, value }: { kind: keyof Summary; value?: number }) {
-  const [one, many] = units[kind];
+type CountProps = { kind: keyof Summary; value?: number };
+
+function Count({ kind, value }: CountProps) {
   const alert = kind !== "records" && !!value;
 
   return (
     <span
       className="nb-tab-count"
+      aria-hidden="true"
       data-ready={value === undefined ? undefined : true}
       data-alert={alert || undefined}
     >
-      <span aria-hidden="true">{value ?? ""}</span>
-      {value !== undefined && (
-        <span className="visually-hidden">
-          , {value} {value === 1 ? one : many}
-        </span>
-      )}
+      {value ?? ""}
+    </span>
+  );
+}
+
+function Spoken({ kind, value }: CountProps) {
+  const [one, many] = units[kind];
+
+  return value === undefined ? null : (
+    <span className="visually-hidden">
+      , {value} {value === 1 ? one : many}
     </span>
   );
 }

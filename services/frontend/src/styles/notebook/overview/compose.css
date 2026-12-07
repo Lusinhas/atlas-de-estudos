@@ -1,7 +1,7 @@
 .nb-compose {
   display: grid;
-  gap: var(--space-4);
-  padding: var(--space-5);
+  gap: var(--gap-box);
+  padding: var(--pad-box);
   border-bottom: 1px solid var(--line);
   background: var(--sunken);
 }
@@ -21,10 +21,4 @@
 
 .nb-write[aria-expanded="true"] > .icon {
   rotate: 90deg;
-}
-
-@media (max-width: 720px) {
-  .nb-compose {
-    padding: var(--space-4);
-  }
 }

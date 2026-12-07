@@ -9,7 +9,7 @@
 .nb-guest-copy {
   display: grid;
   justify-items: start;
-  gap: var(--space-4);
+  gap: var(--gap-box);
   padding-top: var(--space-6);
 }
 

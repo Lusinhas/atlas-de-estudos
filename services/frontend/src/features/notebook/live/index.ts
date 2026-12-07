@@ -32,7 +32,7 @@ export function startSync() {
   wake();
 }
 
-export function scheduleSync(delay = 1200) {
+export function scheduleSync(delay = 400) {
   startSync();
 
   if (live) {

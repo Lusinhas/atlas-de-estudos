@@ -33,7 +33,7 @@
   align-items: center;
   gap: var(--space-4);
   min-height: 3.25rem;
-  padding: var(--space-2) var(--space-5);
+  padding: var(--space-2) var(--pad-box);
   border-bottom: 1px solid var(--line);
   background: var(--sunken);
 }
@@ -62,7 +62,6 @@
   .nb-group {
     grid-template-columns: 1.75rem minmax(0, 1fr);
     gap: var(--space-1) var(--space-3);
-    padding-inline: var(--space-4);
   }
 
   .nb-group > .meta {

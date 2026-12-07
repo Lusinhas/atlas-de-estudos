@@ -6,14 +6,13 @@
     "field receipt"
     "actions receipt";
   align-items: start;
-  gap: var(--space-4) var(--space-6);
-  padding: var(--space-5);
+  gap: var(--gap-box) var(--space-6);
+  padding: var(--pad-box);
 }
 
 .nb-receipt {
   align-self: start;
 }
-
 
 .nb-picker-form > .nb-stepper {
   grid-area: steps;
@@ -36,7 +35,7 @@
   display: grid;
   justify-items: start;
   gap: var(--space-3);
-  padding: var(--space-5);
+  padding: var(--pad-box);
   color: var(--text-soft);
   line-height: var(--leading-ui);
 }
@@ -52,7 +51,6 @@
   .nb-picker-form {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "steps" "field" "receipt" "actions";
-    padding: var(--space-4);
   }
 
   .nb-picker-form > .actions > .button {

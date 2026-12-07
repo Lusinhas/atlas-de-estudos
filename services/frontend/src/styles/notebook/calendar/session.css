@@ -4,7 +4,7 @@
   align-items: center;
   gap: var(--space-4);
   min-height: 3.75rem;
-  padding: var(--space-2) var(--space-5);
+  padding: var(--space-2) var(--pad-box);
   color: var(--text);
   animation: atlas-rise var(--duration-base) var(--ease-out) backwards;
 }
@@ -40,7 +40,7 @@
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  padding: var(--space-5);
+  padding: var(--pad-box);
   color: var(--text-soft);
   line-height: var(--leading-ui);
 }
@@ -53,7 +53,7 @@
 @media (max-width: 720px) {
   .nb-due-row {
     gap: var(--space-3);
-    padding: var(--space-3) var(--space-4);
+    padding-block: var(--space-3);
   }
 
   .nb-calm {

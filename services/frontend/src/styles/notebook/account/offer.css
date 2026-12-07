@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3) var(--space-6);
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-4) var(--pad-box);
   border: 1px solid var(--info-line);
   border-radius: var(--radius-l);
   background: var(--info-surface);
@@ -65,10 +65,6 @@
 }
 
 @media (max-width: 720px) {
-  .nb-offer {
-    padding: var(--space-4);
-  }
-
   .nb-offer-actions,
   .nb-offer-actions > .button {
     flex: 1 1 100%;

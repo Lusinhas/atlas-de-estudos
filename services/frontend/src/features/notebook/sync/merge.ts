@@ -1,5 +1,5 @@
 import type { Entry } from "~/features/notebook/database";
-import { read } from "~/features/notebook/database";
+import { read, sameValue } from "~/features/notebook/database";
 import { incoming, type Receipt, type Remote, remoteId } from "./client";
 
 export async function receive(tx: IDBTransaction, next: Entry, deviceId: string) {
@@ -95,7 +95,7 @@ async function mark(table: IDBObjectStore, sent: Entry, version: number) {
   const unchanged =
     active.updatedAt === sent.updatedAt &&
     active.deletedAt === sent.deletedAt &&
-    JSON.stringify(active.value) === JSON.stringify(sent.value);
+    sameValue(active.value, sent.value);
   const settled = { ...sent, version, baseVersion: version, dirty: false };
   const pending = { ...active, baseVersion: version, version: version + 1 };
 
@@ -118,6 +118,6 @@ function same(left: Entry, right: Entry) {
     left.deviceId === right.deviceId &&
     left.updatedAt === right.updatedAt &&
     left.deletedAt === right.deletedAt &&
-    JSON.stringify(left.value) === JSON.stringify(right.value)
+    sameValue(left.value, right.value)
   );
 }

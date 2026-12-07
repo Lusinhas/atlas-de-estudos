@@ -50,6 +50,19 @@ test("uma edição remota guarda a versão local pendente como cópia", async ()
   expect(copy).toMatchObject({ value: note.value, dirty: true, baseVersion: 0 });
 });
 
+test("a mesma versão com os campos em outra ordem não cria cópia", async () => {
+  const db = await store();
+  const pending = { ...note, value: { body: "Texto", title: "Escala" } };
+  const remote = { ...pending, value: { title: "Escala", body: "Texto" }, version: 3 };
+
+  await transaction(db, ["records"], true, async (tx) => {
+    await read(tx.objectStore("records").put(pending));
+    await receive(tx, { ...remote, dirty: false }, "este");
+  });
+
+  expect(await rows(db)).toHaveLength(1);
+});
+
 test("a confirmação limpa o registro enviado e reabre o que mudou depois", async () => {
   const db = await store();
   const later = { ...note, recordId: "question:78", value: { body: "Editada" } };

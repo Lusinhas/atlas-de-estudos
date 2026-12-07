@@ -26,7 +26,7 @@
 .nb-pending-row {
   display: grid;
   gap: var(--space-3);
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-4) var(--pad-box);
 }
 
 .nb-pending .skeleton {
@@ -41,22 +41,11 @@
 }
 
 .nb-note {
-  padding: var(--space-5);
+  padding: var(--pad-box);
   color: var(--text-soft);
   line-height: var(--leading-ui);
 }
 
 .nb-box > .nb-notice {
-  margin: var(--space-4) var(--space-5);
-}
-
-@media (max-width: 720px) {
-  .nb-pending-row,
-  .nb-note {
-    padding-inline: var(--space-4);
-  }
-
-  .nb-box > .nb-notice {
-    margin-inline: var(--space-4);
-  }
+  margin: var(--space-4) var(--pad-box);
 }

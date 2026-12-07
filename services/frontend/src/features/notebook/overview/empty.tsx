@@ -1,24 +1,9 @@
 import { Icon } from "~/ui/elements";
 
 const starts = [
-  [
-    "/aulas",
-    "lesson",
-    "Anotar uma aula",
-    "Salve uma nota no trecho que você está lendo.",
-  ],
-  [
-    "/questoes",
-    "question",
-    "Responder questões",
-    "Respostas e erros ficam guardados aqui.",
-  ],
-  [
-    "/redacoes",
-    "essay",
-    "Escrever uma redação",
-    "Os rascunhos esperam por você neste caderno.",
-  ],
+  ["/aulas", "lesson", "Anotar uma aula", "Salve notas no trecho que você lê."],
+  ["/questoes", "question", "Responder questões", "Respostas e erros ficam aqui."],
+  ["/redacoes", "essay", "Escrever uma redação", "Rascunhos guardados para depois."],
 ] as const;
 
 export function EmptyBook({ pending = false }: { pending?: boolean }) {

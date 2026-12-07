@@ -1,5 +1,5 @@
 .nb-tabs {
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--gap-page);
   border-bottom: 1px solid var(--line-strong);
 }
 

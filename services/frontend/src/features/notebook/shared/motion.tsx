@@ -80,10 +80,18 @@ export function useDialog(
     }
 
     dialog.dataset.closing = confirmed ? "confirmed" : "true";
-    afterMotion(dialog, () => dialog.close());
+    afterOwnMotion(dialog, () => dialog.close());
   }
 
   return { ref, close };
+}
+
+function afterOwnMotion(element: Element, done: () => void) {
+  const running = element
+    .getAnimations()
+    .filter((item) => item.effect?.getComputedTiming().endTime !== Infinity);
+
+  void Promise.allSettled(running.map((item) => item.finished)).then(done);
 }
 
 function restore(

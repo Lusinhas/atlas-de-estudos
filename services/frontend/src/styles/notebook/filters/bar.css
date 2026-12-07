@@ -7,7 +7,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-2) var(--space-4);
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   border-bottom: 1px solid var(--line);
 }
 
@@ -66,7 +66,6 @@
 @container (max-width: 40rem) {
   .nb-filters {
     flex-wrap: nowrap;
-    padding: var(--space-3) var(--space-4);
   }
 
   .nb-filter {

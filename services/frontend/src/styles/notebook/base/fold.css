@@ -26,7 +26,7 @@
   align-items: center;
   gap: var(--space-3);
   min-height: 3.25rem;
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   color: var(--text);
   font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
   list-style: none;
