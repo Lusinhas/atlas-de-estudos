@@ -6,6 +6,9 @@ import { enrollPasskey, enrollTotp } from "./index";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
 
+const still = /^0s(, 0s)*$/;
+const moving = /[1-9]/;
+
 test("as janelas de configuração animam a entrada e a saída e devolvem o foco", async ({
   page,
 }) => {
@@ -15,20 +18,23 @@ test("as janelas de configuração animam a entrada e a saída e devolvem o foco
     await signIn(page, site.origin, site.first);
     await expect(page.getByRole("heading", { name: "Minha conta" })).toBeVisible();
     await page.evaluate(() => {
-      document.addEventListener("animationstart", (event) => {
+      document.addEventListener("transitionrun", (event) => {
         const dialog = event.target;
-        if (dialog instanceof HTMLDialogElement && !event.pseudoElement) {
-          if (event.animationName === "account-dialog-enter") {
-            dialog.dataset.entered = event.animationName;
-          } else if (event.animationName === "account-dialog-leave") {
-            document.documentElement.dataset.dialogExit = String(
-              dialog.matches(":modal"),
-            );
-            document.documentElement.dataset.backdropExit = getComputedStyle(
-              dialog,
-              "::backdrop",
-            ).animationName;
-          }
+        if (
+          !(dialog instanceof HTMLDialogElement) ||
+          event.propertyName !== "opacity"
+        ) {
+          return;
+        }
+
+        const closing = dialog.hasAttribute("data-closing");
+        const root = document.documentElement.dataset;
+        if (event.pseudoElement === "::backdrop") {
+          root.backdropExit = String(closing && dialog.matches(":modal"));
+        } else if (closing) {
+          root.dialogExit = String(dialog.matches(":modal"));
+        } else {
+          dialog.dataset.entered = event.propertyName;
         }
       });
     });
@@ -60,17 +66,21 @@ test("as janelas de configuração animam a entrada e a saída e devolvem o foco
         );
         const reduced = reducedMotion === "reduce";
         if (reduced) {
-          await expect(dialog).toHaveCSS("animation-name", "none");
+          await expect(dialog).toHaveCSS("transition-duration", still);
+          await expect(dialog).not.toHaveAttribute("data-entered");
         } else {
-          await expect(dialog).toHaveAttribute("data-entered", "account-dialog-enter");
-          await expect(dialog).toHaveCSS("animation-duration", "0.16s");
+          await expect(dialog).toHaveAttribute("data-entered", "opacity");
+          await expect(dialog).toHaveCSS("transition-duration", moving);
+          await dialog.evaluate((node) =>
+            Promise.allSettled(node.getAnimations().map((motion) => motion.finished)),
+          );
         }
 
         expect(
           await dialog.evaluate(
-            (node) => getComputedStyle(node, "::backdrop").animationName,
+            (node) => getComputedStyle(node, "::backdrop").transitionDuration,
           ),
-        ).toBe(reduced ? "none" : "account-backdrop-enter");
+        ).toMatch(reduced ? still : moving);
         const pageRoot = page.locator("html");
         await pageRoot.evaluate((root) => {
           root.removeAttribute("data-dialog-exit");
@@ -84,10 +94,7 @@ test("as janelas de configuração animam a entrada e a saída e devolvem o foco
 
         if (!reduced) {
           await expect(pageRoot).toHaveAttribute("data-dialog-exit", "true");
-          await expect(pageRoot).toHaveAttribute(
-            "data-backdrop-exit",
-            "account-backdrop-leave",
-          );
+          await expect(pageRoot).toHaveAttribute("data-backdrop-exit", "true");
         }
 
         await expect(dialog).toHaveCount(0);
@@ -160,7 +167,8 @@ test("o estudante confirma a remoção do último fator com a senha", async ({ p
     const remove = page.getByRole("button", { name: "Remover Chave local" });
     await remove.click();
     const dialog = page.getByRole("dialog", { name: "Remover Chave local?" });
-    await expect(dialog).toHaveCSS("animation-name", "account-dialog-enter");
+    await expect(dialog).toHaveCSS("transition-property", /opacity/);
+    await expect(dialog).toHaveCSS("transition-duration", moving);
     await expect(dialog.getByText(/remover o último método/)).toBeVisible();
     await dialog.getByRole("button", { name: "Cancelar" }).click();
     await expect(remove).toBeFocused();

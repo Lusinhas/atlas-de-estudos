@@ -1,10 +1,22 @@
-import { CircleAlert, KeyRound, MailCheck, Smartphone } from "lucide-react";
 import type { ReactNode } from "react";
 import { Secret } from "~/features/identity/controls";
 import { Code } from "~/features/identity/totp";
-import { ButtonLink, usePress } from "~/ui/elements";
+import { ButtonLink, Icon, usePress } from "~/ui/elements";
+
+type Tone = "success" | "warning" | "danger";
+
+interface StatusProps {
+  heading: string;
+  tone: Tone;
+  children: ReactNode;
+}
 
 const recoveryLink = "/?conta=recuperar";
+const marks: Record<Tone, string> = {
+  success: "mailed",
+  warning: "info",
+  danger: "error",
+};
 
 export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp" }) {
   return (
@@ -13,15 +25,16 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
       {method === "totp" && (
         <fieldset className="recovery-factor">
           <legend>
-            <Smartphone size={17} aria-hidden="true" /> Confirme com o autenticador
+            <Icon name="phone" size={16} />
+            Confirme com o autenticador
           </legend>
           <Code />
         </fieldset>
       )}
       {method === "passkey" && (
-        <p className="recovery-hint">
-          <KeyRound size={17} aria-hidden="true" /> Use a passkey cadastrada para
-          confirmar a troca.
+        <p className="notice">
+          <Icon name="key" size={18} />
+          Use a passkey cadastrada para confirmar a troca.
         </p>
       )}
     </>
@@ -32,16 +45,16 @@ export function RecoveryProblem({ retry }: { retry?: () => void }) {
   const control = usePress<HTMLButtonElement>(Boolean(retry));
 
   return (
-    <>
-      <RecoveryStatus
-        heading={
-          retry ? "Não foi possível verificar o link" : "Link inválido ou expirado"
-        }
-      >
-        {retry
-          ? "Tente novamente em alguns instantes."
-          : "O link expirou, já foi usado ou está incompleto."}
-      </RecoveryStatus>
+    <div className="recovery-problem">
+      {retry ? (
+        <RecoveryStatus heading="Não foi possível verificar o link" tone="danger">
+          Tente novamente em alguns instantes.
+        </RecoveryStatus>
+      ) : (
+        <RecoveryStatus heading="Link inválido ou expirado" tone="danger">
+          O link expirou, já foi usado ou está incompleto.
+        </RecoveryStatus>
+      )}
       {retry ? (
         <button
           ref={control}
@@ -50,6 +63,7 @@ export function RecoveryProblem({ retry }: { retry?: () => void }) {
           data-press
           onClick={retry}
         >
+          <Icon name="refresh" size={16} />
           Tentar novamente
         </button>
       ) : (
@@ -57,24 +71,17 @@ export function RecoveryProblem({ retry }: { retry?: () => void }) {
           Solicitar novo link
         </ButtonLink>
       )}
-    </>
+    </div>
   );
 }
 
-export function RecoveryStatus({
-  heading,
-  sent,
-  children,
-}: {
-  heading: string;
-  sent?: boolean;
-  children: ReactNode;
-}) {
-  const Glyph = sent ? MailCheck : CircleAlert;
-
+export function RecoveryStatus({ heading, tone, children }: StatusProps) {
   return (
-    <div className="recovery-status identity-step" role={sent ? "status" : "alert"}>
-      <Glyph size={22} aria-hidden="true" />
+    <div
+      className={`notice ${tone} recovery-status identity-step`}
+      role={tone === "success" ? "status" : "alert"}
+    >
+      <Icon name={marks[tone]} size={20} />
       <div>
         <h2>{heading}</h2>
         <p>{children}</p>
@@ -86,14 +93,14 @@ export function RecoveryStatus({
 export function RecoveryPending() {
   return (
     <p className="recovery-progress" role="status">
-      Verificando o link de recuperação…
+      <span className="loading-dots">Verificando o link de recuperação</span>
     </p>
   );
 }
 
 export function RecoveryUnavailable() {
   return (
-    <RecoveryStatus heading="Recuperação indisponível">
+    <RecoveryStatus heading="Recuperação indisponível" tone="warning">
       A recuperação por e-mail não está disponível nesta instalação. Se precisar de
       ajuda, fale com a equipe responsável.
     </RecoveryStatus>

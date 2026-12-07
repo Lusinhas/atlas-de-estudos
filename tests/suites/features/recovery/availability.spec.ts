@@ -28,13 +28,13 @@ test("uma instalação sem remetente não oferece nem inicia recuperação", asy
   const back = page
     .getByRole("main")
     .getByRole("link", { name: "Voltar para o login" });
-  await expect(back).toHaveClass("identity-back");
+  await expect(back).toHaveClass(/\bidentity-back\b/);
 
   await page.goto(`${site.origin}/?conta=redefinir#${crypto.randomUUID()}`);
   await expect(page).toHaveURL(`${site.origin}/?conta=redefinir`);
   await expect(page.getByRole("alert")).toContainText("Recuperação indisponível");
   await expect(page.getByLabel("Nova senha", { exact: true })).toHaveCount(0);
-  await expect(back).toHaveClass("identity-back");
+  await expect(back).toHaveClass(/\bidentity-back\b/);
   await back.click();
   await expect(page).toHaveURL(`${site.origin}/?conta=entrar`);
 

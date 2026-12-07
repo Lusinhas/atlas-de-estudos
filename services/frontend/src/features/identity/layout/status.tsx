@@ -1,29 +1,35 @@
-import type { LucideIcon } from "lucide-react";
 import { type ReactNode, useEffect, useRef } from "react";
-import { Icon } from "~/ui/elements";
+import { Icon, Illustration } from "~/ui/elements";
 
-export function IdentityBack({ login }: { login?: string }) {
+import { type Scene, scenes } from "./route";
+
+interface PanelProps {
+  title: string;
+  scene: Scene;
+  icon: string;
+  back?: string;
+  step?: string;
+  children: ReactNode;
+}
+
+export function IdentityBack({ href }: { href: string }) {
   return (
-    <a className="identity-back" href={login ?? "/"}>
+    <a className="button quiet small identity-back" href={href}>
       <Icon name="back" size={16} />
-      {login ? "Voltar para o login" : "Voltar ao início"}
+      {href === "/" ? "Voltar ao início" : "Voltar para o login"}
     </a>
   );
 }
 
 export function IdentityPanel({
   title,
-  icon: Emblem,
-  backToLogin,
+  scene,
+  icon,
+  back,
   step,
   children,
-}: {
-  title: string;
-  icon: LucideIcon;
-  backToLogin?: string;
-  step?: string;
-  children: ReactNode;
-}) {
+}: PanelProps) {
+  const { flow, art } = scenes[scene];
   const heading = useRef<HTMLHeadingElement>(null);
   const previous = useRef(title);
 
@@ -36,19 +42,29 @@ export function IdentityPanel({
   }, [title]);
 
   return (
-    <div className="wrap identity identity-flow">
-      {backToLogin && <IdentityBack login={backToLogin} />}
-      <section className="panel identity-panel" aria-labelledby="identity-title">
-        <header className="identity-heading">
-          <span aria-hidden="true">
-            <Emblem size={26} strokeWidth={1.8} />
-          </span>
-          <h1 id="identity-title" ref={heading} tabIndex={-1}>
-            {title}
-          </h1>
-        </header>
-        <div className="identity-panel-content identity-step" key={step ?? title}>
-          {children}
+    <div className="wrap identity">
+      {back && <IdentityBack href={back} />}
+      <section className="window identity-card" aria-labelledby="identity-title">
+        <p className="window-title">
+          <Icon name={icon} size={16} />
+          {flow}
+        </p>
+        <div className="identity-frame">
+          <div className="identity-content">
+            <h1 id="identity-title" ref={heading} tabIndex={-1}>
+              {title}
+            </h1>
+            <div className="identity-step" key={step ?? title}>
+              {children}
+            </div>
+          </div>
+          <Illustration
+            key={art}
+            src={art}
+            as="div"
+            className="identity-visual"
+            priority
+          />
         </div>
       </section>
     </div>

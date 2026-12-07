@@ -1,11 +1,13 @@
-import { KeyRound, Smartphone } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { read } from "~/features/identity/session";
-import type { Selection } from "./enrollment";
+import { Icon } from "~/ui/elements";
 
-interface Methods {
+import type { Selection } from "./enrollment";
+import { Passkeys } from "./passkeys";
+
+export interface Methods {
   totp: boolean;
-  passkeys: { id: string; label: string; createdAt: string }[];
+  passkeys: { id: string; label: string; createdAt: number }[];
 }
 
 export function useRegistry() {
@@ -46,69 +48,44 @@ export function Registered({
   select: (value: Selection) => void;
 }) {
   const last = records.passkeys.length + Number(records.totp) === 1;
+  const totp = records.totp ? { label: "aplicativo autenticador", last } : undefined;
 
   return (
-    <div className="account-methods">
-      <div className="account-method">
-        <Smartphone aria-hidden="true" size={19} />
-        <div>
-          <h3>Aplicativo autenticador</h3>
-          <p>
-            {records.totp ? "Configurado" : "Gere códigos de acesso no seu aplicativo."}
-          </p>
+    <ul className="list account-methods">
+      <li className="account-method">
+        <span className="identity-glyph">
+          <Icon name="phone" size={18} />
+        </span>
+        <div className="account-method-copy">
+          <h3>
+            Aplicativo autenticador
+            {records.totp && <span className="tag success">Ativo</span>}
+          </h3>
+          <p>Gere códigos de acesso no seu aplicativo.</p>
         </div>
         <button
           type="button"
-          className={records.totp ? "button account-remove" : "button"}
-          onClick={() =>
-            select({
-              method: "totp",
-              remove: records.totp
-                ? { label: "aplicativo autenticador", last }
-                : undefined,
-            })
-          }
+          className={records.totp ? "button danger small" : "button small"}
+          onClick={() => select({ method: "totp", remove: totp })}
         >
           {records.totp
             ? "Remover aplicativo autenticador"
             : "Configurar aplicativo autenticador"}
         </button>
-      </div>
-      <div className="account-method">
-        <KeyRound aria-hidden="true" size={19} />
-        <div>
-          <h3>Passkeys</h3>
-          <p>Use biometria, PIN do dispositivo ou uma chave de segurança.</p>
-        </div>
-        <button
-          type="button"
-          className="button"
-          onClick={() => select({ method: "passkey" })}
-        >
-          Cadastrar passkey
-        </button>
-      </div>
-      {records.passkeys.length > 0 && (
-        <ul className="account-passkeys" aria-label="Passkeys cadastradas">
-          {records.passkeys.map((key) => (
-            <li key={key.id}>
-              <strong>{key.label}</strong>
-              <button
-                type="button"
-                className="button account-remove"
-                onClick={() =>
-                  select({
-                    method: "passkey",
-                    remove: { label: key.label, id: key.id, last },
-                  })
-                }
-              >
-                Remover {key.label}
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
+      </li>
+      <Passkeys records={records.passkeys} last={last} select={select} />
+    </ul>
+  );
+}
+
+export function Pending() {
+  return (
+    <div className="list account-methods account-pending">
+      <span className="skeleton" />
+      <span className="skeleton" />
+      <p className="visually-hidden" role="status">
+        Carregando métodos de segurança…
+      </p>
     </div>
   );
 }

@@ -1,37 +1,41 @@
-import { KeyRound, Smartphone } from "lucide-react";
-import type { Method } from "~/features/identity/factors/enrollment";
+import type { Factor } from "~/features/identity/session";
+import { Icon } from "~/ui/elements";
+
+interface OptionsProps {
+  methods: readonly Factor[];
+  selected?: Factor;
+  id: string;
+  busy: boolean;
+  select: (method: Factor) => void;
+}
 
 export const methodLabels = {
   passkey: {
     name: "Passkey",
     text: "Confirme com a chave de acesso do seu dispositivo.",
     action: "Usar passkey",
-    icon: KeyRound,
+    icon: "key",
   },
   totp: {
     name: "Aplicativo autenticador",
     text: "Use o código atual do aplicativo autenticador.",
     action: "Confirmar código",
-    icon: Smartphone,
+    icon: "phone",
   },
 };
 
-export function MethodOptions({
-  methods,
-  selected,
-  id,
-  busy,
-  select,
-}: {
-  methods: readonly Method[];
-  selected?: Method;
-  id: string;
-  busy: boolean;
-  select: (method: Method) => void;
-}) {
-  return methods.length > 1 ? (
+export function MethodOptions({ methods, selected, id, busy, select }: OptionsProps) {
+  if (methods.length < 2) {
+    return selected ? (
+      <div className="verification-option single">
+        <MethodCopy method={selected} id={`${id}-${selected}`} />
+      </div>
+    ) : null;
+  }
+
+  return (
     <fieldset className="verification-choices" disabled={busy}>
-      <legend>Escolha como confirmar o acesso</legend>
+      <legend className="label">Escolha como confirmar o acesso</legend>
       {methods.map((value) => (
         <label className="verification-option" key={value}>
           <MethodCopy method={value} id={`${id}-${value}`} />
@@ -47,22 +51,16 @@ export function MethodOptions({
         </label>
       ))}
     </fieldset>
-  ) : (
-    selected && (
-      <div className="verification-option single">
-        <MethodCopy method={selected} id={`${id}-${selected}`} />
-      </div>
-    )
   );
 }
 
-function MethodCopy({ method, id }: { method: Method; id: string }) {
-  const { icon: Icon, name, text } = methodLabels[method];
+function MethodCopy({ method, id }: { method: Factor; id: string }) {
+  const { icon, name, text } = methodLabels[method];
 
   return (
     <>
-      <span className="verification-icon">
-        <Icon size={21} aria-hidden="true" />
+      <span className="identity-glyph">
+        <Icon name={icon} size={18} />
       </span>
       <span className="verification-description">
         <strong id={`${id}-name`}>{name}</strong>

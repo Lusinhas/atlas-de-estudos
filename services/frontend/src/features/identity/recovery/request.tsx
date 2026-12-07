@@ -10,11 +10,7 @@ export function Recover({ available }: { available: boolean }) {
   const [result, setResult] = useState<"sent" | "unavailable">();
 
   if (!available || result === "unavailable") {
-    return (
-      <section className="panel verification-panel recovery-reset">
-        <RecoveryUnavailable />
-      </section>
-    );
+    return <RecoveryUnavailable />;
   }
 
   async function send(form: FormData, signal: AbortSignal) {
@@ -34,20 +30,16 @@ export function Recover({ available }: { available: boolean }) {
     }
   }
 
-  return (
-    <section className="panel verification-panel recovery-reset">
-      {result === "sent" ? (
-        <RecoveryStatus heading="Confira sua caixa de entrada" sent>
-          Se houver uma conta com esse e-mail, você receberá um link para criar uma nova
-          senha.
-        </RecoveryStatus>
-      ) : (
-        <Action label="Enviar link de recuperação" perform={send}>
-          <p>Informe o e-mail usado para entrar no Atlas.</p>
-          <Email />
-        </Action>
-      )}
-    </section>
+  return result === "sent" ? (
+    <RecoveryStatus heading="Confira sua caixa de entrada" tone="success">
+      Se houver uma conta com esse e-mail, você receberá um link para criar uma nova
+      senha.
+    </RecoveryStatus>
+  ) : (
+    <Action className="identity-form" label="Enviar link de recuperação" perform={send}>
+      <p className="identity-lead">Informe o e-mail usado para entrar no Atlas.</p>
+      <Email />
+    </Action>
   );
 }
 

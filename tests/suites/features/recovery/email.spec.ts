@@ -22,7 +22,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     const back = page
       .getByRole("main")
       .getByRole("link", { name: "Voltar para o login" });
-    await expect(back).toHaveClass("identity-back");
+    await expect(back).toHaveClass(/\bidentity-back\b/);
     await expect(back).toHaveAttribute("href", "/?conta=entrar");
     const link = await requestLink(page, site, email);
     await back.click();

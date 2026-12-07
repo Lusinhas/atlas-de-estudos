@@ -247,29 +247,30 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
 
 - [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
-- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta exibidos na página inicial e nas rotas de identidade.
+- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta das rotas de identidade e associa cada fluxo ao rótulo da janela e à ilustração.
 - [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
-- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o painel de cadastro e confirmação e compartilha o link de retorno no topo das telas de conta.
-- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona a etapa exibida, determina a rota de entrada conforme a política de acesso e monta a área ilustrada da conta.
+- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe a janela das telas de conta com título focável, etapa animada e ilustração, e oferece o link de retorno no topo.
+- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona a etapa exibida, determina a rota de entrada conforme a política de acesso e abre a entrada e a recuperação na janela de conta.
 
 **[features/identity/account/](../../services/frontend/src/features/identity/account/)**
 
 - [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe a tela da conta autenticada.
-- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Apresenta o e-mail e o cargo, encerra a sessão e reúne os controles de senha e fatores.
-- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Permite definir, editar ou remover o identificador opcional da conta autenticada.
-- [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Envia a alteração de senha e volta ao login após a revogação das sessões.
+- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Organiza Minha conta em abertura, seção de acesso, verificação em duas etapas e coluna de perfil.
+- [profile.tsx](../../services/frontend/src/features/identity/account/profile.tsx) — Mostra o avatar, o nome ou e-mail com quebra antes da arroba e o cargo, e reúne o painel editorial e a saída da conta.
+- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Expande o cartão do nome de usuário para definir, editar ou remover o identificador opcional da conta.
+- [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Expande o cartão de senha, envia a alteração e volta ao login após a revogação das sessões.
 
 **[features/identity/password/](../../services/frontend/src/features/identity/password/)**
 
 - [index.ts](../../services/frontend/src/features/identity/password/index.ts) — Expõe o campo de senha compartilhado pelas telas de conta.
-- [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Permite revelar e ocultar a senha informada com um botão associado ao campo.
-- [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mostra os requisitos de uma senha nova conforme a digitação avança e considera o tamanho máximo aceito.
+- [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Rotula o campo de senha e permite revelar e ocultar o valor com um botão associado ao campo.
+- [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mostra desde o início os requisitos de uma senha nova, sinaliza o estado durante a digitação e considera o tamanho máximo aceito.
 
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 
 - [index.ts](../../services/frontend/src/features/identity/screen/index.ts) — Expõe os formulários de login, cadastro e verificação ao componente de página.
-- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta instruções para confirmar o e-mail e permite reenvio depois do cadastro na mesma aba.
-- [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha e abre o desafio de segundo fator quando a API exige.
+- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta instruções para confirmar o e-mail, mostra o endereço informado e permite reenvio depois do cadastro na mesma aba.
+- [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha, anuncia a troca de senha concluída e abre o desafio de segundo fator quando a API exige.
 - [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Renderiza os campos de credenciais e o cadastro de estudante conforme a política da instalação.
 - [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e anima o conteúdo ao passar das instruções à verificação e à confirmação do e-mail.
 
@@ -291,19 +292,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
 
-- [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de confirmação e a janela modal usados pela conta de estudante.
-- [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Controla o envio do formulário, evita submissões simultâneas e anuncia erros de confirmação.
+- [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de confirmação, o campo rotulado e a janela modal usados pela conta de estudante.
+- [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Monta o formulário de confirmação com a classe do contexto, mantém a largura do botão enquanto aguarda e anuncia o resultado.
+- [submission.ts](../../services/frontend/src/features/identity/controls/submission.ts) — Controla o envio do formulário, evita submissões simultâneas e converte falhas em avisos de confirmação.
 - [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Mantém a janela modal aberta até concluir a transição de saída e devolve o foco ao controle de origem.
-
-- [notice.tsx](../../services/frontend/src/features/identity/controls/notice.tsx) — Consome a confirmação de troca de senha da URL e a anuncia uma vez.
+- [field.tsx](../../services/frontend/src/features/identity/controls/field.tsx) — Associa rótulo, campo e dica pelo identificador nos formulários de conta.
 
 **[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
 
-- [index.ts](../../services/frontend/src/features/identity/factors/index.ts) — Expõe a gestão dos métodos da conta e a segunda etapa de login.
+- [index.ts](../../services/frontend/src/features/identity/factors/index.ts) — Expõe a gestão dos métodos de verificação da conta.
 - [account.tsx](../../services/frontend/src/features/identity/factors/account.tsx) — Apresenta os métodos ativos e abre os diálogos para configurar ou remover um método.
-- [challenge.tsx](../../services/frontend/src/features/identity/factors/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
-- [enrollment.tsx](../../services/frontend/src/features/identity/factors/enrollment.tsx) — Solicita a senha e coordena a confirmação de posse ou a remoção do método escolhido.
-- [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos e apresenta o aplicativo e cada passkey pelo nome.
+- [enrollment.tsx](../../services/frontend/src/features/identity/factors/enrollment.tsx) — Coordena na janela modal a confirmação de posse ou a remoção do método escolhido.
+- [passkeys.tsx](../../services/frontend/src/features/identity/factors/passkeys.tsx) — Apresenta a linha de passkeys com o cadastro e cada passkey pelo nome, data e ação de remoção.
+- [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos e apresenta a linha do aplicativo autenticador e o estado de carregamento.
 
 **[features/identity/totp/](../../services/frontend/src/features/identity/totp/)**
 
@@ -312,9 +313,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/identity/verification/](../../services/frontend/src/features/identity/verification/)**
 
-- [index.ts](../../services/frontend/src/features/identity/verification/index.ts) — Expõe a apresentação dos métodos e estados de verificação da conta.
+- [index.ts](../../services/frontend/src/features/identity/verification/index.ts) — Expõe a segunda etapa de login, as etapas de configuração e os estados de verificação da conta.
+- [challenge.tsx](../../services/frontend/src/features/identity/verification/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
 - [methods.tsx](../../services/frontend/src/features/identity/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
 - [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a prova exigida na redefinição e os estados de andamento, confirmação e falha da recuperação.
+- [setup.tsx](../../services/frontend/src/features/identity/verification/setup.tsx) — Apresenta a senha, a confirmação de passkey, o vínculo do autenticador ou o alerta de remoção conforme a etapa.
 
 **[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
 

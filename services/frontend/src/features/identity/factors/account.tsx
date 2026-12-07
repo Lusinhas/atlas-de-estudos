@@ -1,16 +1,16 @@
-import { ShieldCheck } from "lucide-react";
 import { useRef, useState } from "react";
-import type { Method } from "./enrollment";
-import { Enrollment, type Selection } from "./enrollment";
-import { Registered, useRegistry } from "./registry";
+import type { Factor } from "~/features/identity/session";
+import { Icon } from "~/ui/elements";
 
-export function AccountFactors({
-  methods,
-  onChange,
-}: {
-  methods: readonly Method[];
+import { Enrollment, type Selection } from "./enrollment";
+import { Pending, Registered, useRegistry } from "./registry";
+
+interface FactorsProps {
+  methods: readonly Factor[];
   onChange: () => void;
-}) {
+}
+
+export function AccountFactors({ methods, onChange }: FactorsProps) {
   const { records, error, refresh } = useRegistry();
   const [selection, select] = useState<Selection | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -25,38 +25,34 @@ export function AccountFactors({
   }
 
   return (
-    <section
-      className="panel account-panel account-factors"
-      aria-labelledby="account-factors"
-    >
-      <header className="account-section">
-        <span className="account-glyph">
-          <ShieldCheck aria-hidden="true" size={22} />
-        </span>
-        <div>
+    <section className="account-section" aria-labelledby="account-factors">
+      <header className="section-head">
+        <div className="account-heading">
           <h2 id="account-factors" ref={heading} tabIndex={-1}>
             Verificação em duas etapas
           </h2>
           <p>Proteja a conta com um método adicional depois da senha.</p>
         </div>
-        <span className="account-status" data-active={enabled}>
+        <span className={enabled ? "tag success" : "tag"}>
+          <span className="account-led" aria-hidden="true" />
           {enabled ? "Ativada" : "Desativada"}
         </span>
       </header>
       {records && !enabled && (
-        <p className="account-empty">
+        <p className="notice">
+          <Icon name="shield" size={18} />
           Você ainda não cadastrou um segundo método de acesso.
         </p>
       )}
       {records && <Registered records={records} select={select} />}
-      {!records && !error && <p role="status">Carregando métodos de segurança…</p>}
+      {!records && !error && <Pending />}
       {error && (
-        <p role="alert">
-          Não foi possível carregar os métodos cadastrados.{" "}
-          <button type="button" className="button" onClick={() => refresh()}>
+        <div className="notice danger account-error" role="alert">
+          <p>Não foi possível carregar os métodos cadastrados.</p>
+          <button type="button" className="button small" onClick={() => refresh()}>
             Tentar novamente
           </button>
-        </p>
+        </div>
       )}
       {selection && (
         <Enrollment

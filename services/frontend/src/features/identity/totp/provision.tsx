@@ -1,7 +1,12 @@
+import { Field } from "~/features/identity/controls";
+import { Icon, PanelSummary } from "~/ui/elements";
+
 export interface Setup {
   secret: string;
   uri: string;
 }
+
+export type Prepared = Awaited<ReturnType<typeof prepare>>;
 
 export async function prepare(setup: Setup) {
   const url = URL.parse(setup.uri);
@@ -24,7 +29,7 @@ export async function prepare(setup: Setup) {
   };
 }
 
-export function Provision({ setup }: { setup: Awaited<ReturnType<typeof prepare>> }) {
+export function Provision({ setup }: { setup: Prepared }) {
   return (
     <section className="totp-provision" aria-label="Vincular o autenticador">
       <div className="totp-key">
@@ -38,14 +43,17 @@ export function Provision({ setup }: { setup: Awaited<ReturnType<typeof prepare>
       <div className="totp-instructions">
         <p>Escaneie o código QR com seu aplicativo autenticador.</p>
         <a href={setup.uri}>Abrir no aplicativo autenticador</a>
-        <details className="disclosure">
-          <summary>Ver chave para digitação manual</summary>
+        <details className="disclosure totp-manual">
+          <PanelSummary>
+            Ver chave para digitação manual
+            <Icon name="down" size={16} />
+          </PanelSummary>
           <div className="disclosure-content">
             <code>{setup.secret}</code>
           </div>
         </details>
       </div>
-      <fieldset className="recovery-factor">
+      <fieldset className="recovery-factor totp-confirm">
         <legend>Confirme o vínculo</legend>
         <Code />
       </fieldset>
@@ -55,18 +63,17 @@ export function Provision({ setup }: { setup: Awaited<ReturnType<typeof prepare>
 
 export function Code() {
   return (
-    <label>
-      Código de seis dígitos
-      <input
-        type="text"
-        name="code"
-        inputMode="numeric"
-        autoComplete="one-time-code"
-        pattern="[0-9]{6}"
-        minLength={6}
-        maxLength={6}
-        required
-      />
-    </label>
+    <Field
+      label="Código de seis dígitos"
+      className="totp-code"
+      type="text"
+      name="code"
+      inputMode="numeric"
+      autoComplete="one-time-code"
+      pattern="[0-9]{6}"
+      minLength={6}
+      maxLength={6}
+      required
+    />
   );
 }

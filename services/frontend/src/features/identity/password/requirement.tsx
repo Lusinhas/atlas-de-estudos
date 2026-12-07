@@ -1,4 +1,4 @@
-import { Circle, CircleAlert, CircleCheck } from "lucide-react";
+import { Icon } from "~/ui/elements";
 
 export const minimum = 15;
 const maximumBytes = 512;
@@ -9,6 +9,7 @@ const messages = {
   long: "O limite é de 512 bytes.",
   met: "Comprimento adequado.",
 };
+const marks = { empty: "dot", short: "dot", long: "error", met: "success" };
 
 export type Length = keyof typeof messages;
 
@@ -35,19 +36,19 @@ export function measure(value: string): Length {
 }
 
 export function Requirement({ id, state }: { id: string; state: Length }) {
-  const Mark = state === "met" ? CircleCheck : state === "long" ? CircleAlert : Circle;
-
   return (
-    <div className="secret-rule" data-state={state}>
-      <div>
-        <small id={id} aria-live="polite" aria-atomic="true">
-          <Mark size={15} aria-hidden="true" />
-          <span>
-            <strong>{messages[state]}</strong> Evite senhas comuns, sequências,
-            repetições e dados da conta.
-          </span>
-        </small>
-      </div>
-    </div>
+    <p
+      className="hint secret-rule"
+      data-state={state}
+      id={id}
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <Icon name={marks[state]} size={14} />
+      <span>
+        <strong>{messages[state]}</strong> Evite senhas comuns, sequências, repetições e
+        dados da conta.
+      </span>
+    </p>
   );
 }

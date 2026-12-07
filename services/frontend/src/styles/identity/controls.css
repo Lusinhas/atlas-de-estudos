@@ -1,75 +1,98 @@
-.secret-field {
-  display: grid;
-  gap: 0.45rem;
+.identity-glyph {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--blue-300);
 }
+
+.secret-rule {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.secret-rule svg {
+  margin-top: 0.2em;
+}
+
+.secret-rule :is(svg, strong) {
+  color: var(--rule, var(--text-soft));
+  transition: color var(--duration-quick) var(--ease-out);
+}
+
+.secret-rule strong {
+  font-weight: var(--weight-medium);
+}
+
+.secret-rule[data-state="met"] {
+  --rule: var(--success);
+}
+
+.secret-rule[data-state="long"] {
+  --rule: var(--danger);
+}
+
 .secret-input {
   position: relative;
 }
-.secret-rule {
-  display: grid;
-  grid-template-rows: 1fr;
-  opacity: 1;
+
+.secret-input > input {
+  padding-right: var(--control-height);
 }
-.secret-rule[data-state="empty"] {
-  grid-template-rows: 0fr;
-  opacity: 0;
-}
-.secret-rule > div {
-  min-height: 0;
-  overflow: hidden;
-}
-.secret-rule small {
-  display: flex;
-  align-items: baseline;
-  gap: 0.35rem;
-  padding-block-start: 0.4rem;
-  color: #405577;
-  font-size: 0.77rem;
-  line-height: 1.45;
-}
-.secret-rule svg {
-  flex: none;
-  align-self: flex-start;
-  margin-block-start: 1px;
-}
-.secret-rule[data-state="met"] :is(svg, strong) {
-  color: #175941;
-}
-.secret-rule[data-state="long"] :is(svg, strong) {
-  color: #912d38;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .secret-rule {
-    transition:
-      grid-template-rows 160ms ease,
-      opacity 160ms ease;
-  }
-}
-.editor-form .secret-field input:not([type="checkbox"], [type="radio"]) {
-  padding-inline-end: 3rem;
-}
-.secret-field button {
+
+.secret-input > button {
   position: absolute;
-  inset: 2px 2px 2px auto;
+  inset: 0 0 0 auto;
   display: grid;
   place-items: center;
-  width: 42px;
+  width: var(--control-height);
+  padding: var(--space-1);
   border: 0;
-  border-radius: 6px;
-  color: #375183;
-  background: transparent;
-  cursor: pointer;
+  border-radius: calc(var(--radius-s) + var(--space-1));
+  background: transparent content-box;
+  color: var(--text-faint);
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out);
 }
-.secret-field button:hover,
-.secret-field button:focus-visible {
-  background: #e1ecff;
+
+.secret-input > button:is(:hover, :focus-visible) {
+  background-color: var(--overlay);
+  color: var(--text);
 }
-@media (max-width: 720px) {
-  .mast-tools a.account {
-    width: 39px;
-    padding: 0;
-  }
-  .mast-tools .account .control-label {
-    display: none;
-  }
+
+.secret-input > button:active {
+  background-color: var(--line-strong);
+}
+
+.secret-input > button:focus-visible {
+  outline-offset: -4px;
+}
+
+:is(.identity, .account-settings) .notice {
+  align-items: flex-start;
+  line-height: var(--leading-ui);
+}
+
+:is(.identity, .account-settings) .notice > svg {
+  flex: none;
+  margin-top: 0.1em;
+  color: var(--info);
+}
+
+:is(.identity, .account-settings) .notice.success > svg {
+  color: var(--success);
+}
+
+:is(.identity, .account-settings) .notice.warning > svg {
+  color: var(--warning);
+}
+
+:is(.identity, .account-settings) .notice.danger > svg {
+  color: var(--danger);
 }

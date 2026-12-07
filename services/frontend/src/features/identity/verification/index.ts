@@ -1,3 +1,4 @@
+export { MfaChallenge } from "./challenge";
 export { MethodOptions, methodLabels } from "./methods";
 export {
   RecoveryFields,
@@ -6,3 +7,4 @@ export {
   RecoveryStatus,
   RecoveryUnavailable,
 } from "./recovery";
+export { SetupSteps } from "./setup";

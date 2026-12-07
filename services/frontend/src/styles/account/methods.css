@@ -1,104 +1,92 @@
-.account-section {
-  align-items: flex-start;
-}
-.account-section h2 {
-  font-size: clamp(1.15rem, 4.8vw, 1.45rem);
-}
-.account-section h2:focus {
-  outline: none;
-}
-.account-section p {
-  margin-block-start: 0.25rem;
-}
-.account-status {
-  padding: 0.3rem 0.6rem;
-  border-radius: 2em;
-  background: #ebeff7;
-  color: #465777;
-  font-size: 0.8rem;
-  font-weight: 700;
-  white-space: nowrap;
-}
-.account-status[data-active="true"] {
-  background: #e0f3ea;
-  color: #175941;
-}
 .account-methods {
-  margin-block-start: 1.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
+
 .account-method {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: 0.75rem;
-  border-top: 1px solid #dbe3ee;
-  padding-block: 0.85rem;
+  gap: var(--space-3) var(--space-4);
+  padding: var(--space-4) var(--space-5);
 }
-.account-method > svg {
-  color: #3356a2;
+
+.account-method-copy {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
 }
-.account-method h3 {
-  font-size: 1rem;
+
+.account-method-copy h3 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  font-size: var(--text-body);
 }
-.account-method p {
-  font-size: 0.875rem;
+
+.account-method-copy p {
+  color: var(--text-faint);
+  font-size: var(--text-small);
+  line-height: 1.4;
 }
-.account-method .button,
-.account-passkeys .button {
-  justify-self: start;
-  min-height: 42px;
-  font-size: 0.83rem;
-  white-space: normal;
-}
+
 .account-passkeys {
   display: grid;
-  gap: 0.4rem;
-  list-style: none;
+  grid-column: 2 / -1;
+  gap: var(--space-2);
   margin: 0;
   padding: 0;
+  list-style: none;
 }
+
 .account-passkeys li {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.45rem;
-  background: #f2f6fd;
-  border-radius: 0.6rem;
-  padding: 0.55rem 0.75rem;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  animation: atlas-fade var(--duration-base) var(--ease-out);
 }
-.account-passkeys strong {
+
+.account-passkey {
+  display: grid;
+  min-width: 0;
+}
+
+.account-passkey strong {
   overflow-wrap: anywhere;
 }
-.account-remove.button {
-  border-color: #d3a5a8;
-  color: #8c2430;
-  background: #fff;
+
+.account-passkey small {
+  color: var(--text-faint);
+  font: var(--text-micro) / 1.4 var(--font-mono);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
 }
-.account-remove.button:hover {
-  background: #fff0f1;
+
+.account-pending > .skeleton {
+  height: 4.5rem;
+  border-radius: 0;
 }
+
 @media (max-width: 560px) {
-  .account-section {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-  }
-  .account-section .account-status {
-    grid-column: 2;
-    justify-self: start;
-    margin-inline-start: 0;
-  }
   .account-method {
     grid-template-columns: auto minmax(0, 1fr);
+    padding-inline: var(--space-4);
   }
-  .account-method .button {
+
+  .account-method > .button {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .account-passkeys {
     grid-column: 2;
   }
-}
-.account-factors .account-empty {
-  margin-block-start: 0.85rem;
-  padding: 0.7rem 0.85rem;
-  border-radius: 0.55rem;
-  background: #f2f6fd;
-  font-size: 0.9rem;
 }
