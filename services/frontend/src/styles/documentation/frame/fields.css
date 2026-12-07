@@ -57,3 +57,11 @@
   background: var(--danger-surface);
   color: var(--text);
 }
+
+@media (forced-colors: active) {
+  #swagger-ui select {
+    padding-right: var(--space-3);
+    background-image: none;
+    appearance: auto;
+  }
+}

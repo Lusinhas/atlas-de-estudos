@@ -110,6 +110,17 @@ test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
   for (const select of selects) {
     expect(select).toEqual(["10px 6px", "32px", "no-repeat"]);
   }
+
+  await page.emulateMedia({ forcedColors: "active" });
+  const native = await page.locator("#swagger-ui select").evaluateAll((fields) =>
+    fields.map((field) => {
+      const style = getComputedStyle(field);
+      return [style.backgroundImage, style.appearance];
+    }),
+  );
+  for (const select of native) {
+    expect(select).toEqual(["none", "auto"]);
+  }
 });
 
 test("no celular, o menu da documentação fecha com Escape, toque fora e histórico", async ({
