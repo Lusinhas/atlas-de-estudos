@@ -985,6 +985,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [bar.tsx](../../services/frontend/src/ui/footer/bar.tsx) — Reúne a marca e os atalhos para aulas, caderno, sincronização e créditos.
 - [credits.tsx](../../services/frontend/src/ui/footer/credits.tsx) — Abre os créditos das ilustrações no painel nativo do rodapé.
 
+**[ui/glyphs/](../../services/frontend/src/ui/glyphs/)**
+
+- [index.ts](../../services/frontend/src/ui/glyphs/index.ts) — Reúne por nome os desenhos pixelados de todos os ícones da interface.
+- [access.ts](../../services/frontend/src/ui/glyphs/access.ts) — Desenha os ícones de acesso: cadeado, chave, escudo, conta, pessoa, inscrição, entrada, saída, e-mail, arroba, telefone e visibilidade.
+- [actions.ts](../../services/frontend/src/ui/glyphs/actions.ts) — Desenha as setas, divisas, sinais, marcas de conclusão, busca, menu, ajuste, download, atualização, sincronização e sorteio.
+- [sections.ts](../../services/frontend/src/ui/glyphs/sections.ts) — Desenha os ícones das seções e dos materiais: início, aulas, questões, redações, provas, treinos, caderno, aparelhos, livro, notas, arquivos e marcadores.
+- [status.ts](../../services/frontend/src/ui/glyphs/status.ts) — Desenha os ícones de informação, alerta, erro, ajuda, sucesso, estado vazio, estrela, relógio, tempo livre, histórico e bússola.
+
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
 - [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação, o botão **Menu** das telas estreitas e a busca interativa ou o atalho de entrada conforme a sessão.
