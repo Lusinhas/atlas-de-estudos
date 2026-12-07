@@ -486,13 +486,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D e os ícones de categorias e disciplinas, antes das folhas de cada área.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D, os ícones de categorias e disciplinas e a barra de filtros com sua folha, antes das folhas de cada área.
 
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
 - [index.ts](../../services/frontend/src/styles/ui/tokens/index.ts) — Carrega os tokens de cor, tipografia, espaço e movimento antes de qualquer regra que os consome.
 - [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define cada token de cor com `light-dark()`, um valor para o tema claro e outro para o escuro: superfícies, linhas, textos, a escala de azul ordenada por contraste com o fundo, o azul de caneta das ações, o foco, a seleção preenchida, o marca-texto, os estados e o papel das figuras. A raiz segue o sistema, e `data-theme="light"` ou `"dark"` fixa o esquema de cores.
-- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias Schibsted Grotesk (texto e campos), Instrument Sans (títulos, navegação e rótulos) e a monoespaçada do sistema, a escala de texto e de títulos, as entrelinhas, o espaçamento negativo dos títulos e os pesos.
+- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias Schibsted Grotesk (texto e campos), Instrument Sans (títulos, navegação e rótulos) e a monoespaçada do sistema, a escala de texto e de títulos, as entrelinhas, o espaçamento negativo dos títulos, que aperta mais os tamanhos grandes do que os pequenos, e os pesos.
 - [space.css](../../services/frontend/src/styles/ui/tokens/space.css) — Fixa espaçamentos, raios, largura da página, alturas de controle, relevos de tecla e de janela e o padrão pontilhado das transições.
 - [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas, durações, o intervalo de escalonamento e as cadências e zera todas as durações quando a pessoa prefere movimento reduzido.
 
@@ -550,7 +550,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
 - [index.ts](../../services/frontend/src/styles/ui/heading/index.ts) — Carrega o cabeçalho da página e a área da arte, logo depois da página na cascata.
-- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sinal de seção, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha com um traço curto na cor da área. No celular, tudo empilha e as ações ocupam a largura.
+- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sinal de seção, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha fina. O espaço entre a descrição e o que vem depois é igual ao espaço até a linha, pelo token `--gap-head`. No celular, tudo empilha e as ações ocupam a largura.
 - [art.css](../../services/frontend/src/styles/ui/heading/art.css) — Dimensiona a ilustração do cabeçalho em 96 px, esconde-a no celular e mantém a capa (`data-cover`) numa moldura no tom da área, também no celular.
 
 ### [ui/board/](../../services/frontend/src/styles/ui/board/)
@@ -618,9 +618,24 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Carrega os painéis expansíveis, a ação de limpar filtros, os avisos transitórios e os menus flutuantes.
 - [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha.
-- [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos ativos ou rascunhos, anima sua entrada e respeita a preferência de movimento reduzido.
+- [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos nomeados ativos ou rascunhos, ignorando a busca interna dos menus, anima sua entrada e respeita a preferência de movimento reduzido.
 - [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório em janela com faixa de tom, contagem visual do tempo e saída lateral.
 - [menu.css](../../services/frontend/src/styles/ui/interaction/menu.css) — Desenha o menu flutuante `.menu` aberto com a Popover API, que se desenrola da borda do acionador sem esmaecer na entrada e se recolhe com esmaecimento na saída, e seus rótulos e itens com o atual preenchido.
+
+### [ui/filters/](../../services/frontend/src/styles/ui/filters/)
+
+- [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
+- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com a busca de lupa interna, os botões dos filtros, o total e **Limpar filtros** à direita, e no celular deixa só a busca e o botão **Filtros**.
+- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões discretos dos filtros com a seta que gira ao abrir, o valor escolhido no tom suave de seleção, as reticências e o botão de remover acoplado.
+- [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável, a marca da opção escolhida, as contagens e o aviso de nenhuma opção.
+
+### [ui/refine/](../../services/frontend/src/styles/ui/refine/)
+
+- [index.ts](../../services/frontend/src/styles/ui/refine/index.ts) — Carrega a folha de filtros, seus grupos, as etiquetas aplicadas e o posicionamento por tela.
+- [sheet.css](../../services/frontend/src/styles/ui/refine/sheet.css) — Desenha a folha `.filters-sheet` com cabeçalho, corpo rolável e rodapé de ações, que se desenrola ao abrir e se recolhe com esmaecimento ao fechar.
+- [groups.css](../../services/frontend/src/styles/ui/refine/groups.css) — Organiza os grupos de cada filtro, as opções marcáveis em `.filters-choice` com a escolhida no tom suave de seleção e os campos de **Mais filtros** com rótulo visível.
+- [chips.css](../../services/frontend/src/styles/ui/refine/chips.css) — Alinha as etiquetas dos filtros aplicados e corta o valor com reticências.
+- [place.css](../../services/frontend/src/styles/ui/refine/place.css) — Esconde no computador o botão **Filtros**, as etiquetas e os grupos que já têm menu, ancora o painel **Mais filtros** ao botão e, no celular, transforma a folha numa gaveta inferior que sobe sobre um fundo esmaecido.
 
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 

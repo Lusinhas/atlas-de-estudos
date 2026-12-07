@@ -30,7 +30,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/` e as cores de área
 | Papel | `--paper`, `--paper-raised`, `--paper-sunken`, `--paper-line`, `--paper-ink` | Figuras e diagramas desenhados para fundo claro em qualquer tema. |
 | Profundidade | `--edge`, `--depth-rest`, `--depth-key`, `--depth-key-hover`, `--depth-key-pressed`, `--depth-raise`, `--depth-float`, `--depth-modal` | Repouso das superfícies, controles, passagem do ponteiro, pressão, cartões erguidos, menus e janelas. |
 | Moldura | `--bar-height`, `--side`, `--sticky-top`, `--page-width`, `--page-gutter`, `--measure`, `--clip-bleed` | Altura da barra, largura do menu lateral, topo das colunas fixas, medida da página e folga dos recortes. |
-| Ritmo | `--gap-page`, `--gap-box`, `--pad-box`, `--gap-stack` | Espaço entre os blocos da página (24 px no computador e 16 px no celular), entre caixas vizinhas (16 e 12 px), dentro das caixas (20 e 16 px) e entre o título e o texto de um bloco (8 px). |
+| Ritmo | `--gap-page`, `--gap-box`, `--pad-box`, `--gap-stack`, `--gap-head` | Espaço entre os blocos da página (24 px no computador e 16 px no celular), entre caixas vizinhas (16 e 12 px), dentro das caixas (20 e 16 px), entre o título e o texto de um bloco (8 px) e, no cabeçalho de página, acima e abaixo da linha de metadados (16 e 12 px). |
 
 ### Tipografia
 
@@ -41,7 +41,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/` e as cores de área
 | Texto corrido, campos e `h3` | Schibsted Grotesk (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
 | Código, frases de sincronização e segredos | Fonte monoespaçada do sistema (`--font-code`) | Herdam o tamanho do contexto. |
 
-Números em tabelas, horários e contagens usam algarismos tabulares. Não use caixa alta com espaçamento largo.
+Números em tabelas, horários e contagens usam algarismos tabulares. Não use caixa alta com espaçamento largo. O espaçamento `--tracking-display` acompanha o tamanho do título: cerca de -0,02 em a 56 px, -0,012 em entre 30 e 38 px e -0,005 em a 22 px, sem nunca ficar positivo.
 
 ### Espaço, forma e profundidade
 
@@ -101,6 +101,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `.group`, `.toolbar`, `.toolbar-divider`, `.push` | Botões vizinhos com bordas compartilhadas e barras de ferramentas. Use-os sempre que duas ações ficarem lado a lado. |
 | `.segmented` | Escolha entre poucas opções equivalentes, com rádios nativos, links ou botões. |
 | `.chip` com `.count` | Filtro aplicado e removível, numa linha acima dos resultados. |
+| `FilterBar`, `FacetMenu`, `FilterSheet`, `Chips`, `Select`, `Field` em `~/ui/filters` | Barra de filtros de um catálogo. `FilterBar` recebe `id`, `action`, `url`, `placeholder`, `facets` (cada um com `name`, `label`, `options` com `value`, `label` e `count`, e opcionalmente `all`, `multiple` e `more`), `extras` para os campos próprios de `more`, `total`, `more`, `moreTitle`, `label` e `keep` (parâmetros preservados no envio). Cada opção é um link com a consulta inteira, então tudo funciona sem JavaScript; nas listagens, `hydrateListing` liga `FilterControls`, que atualiza os resultados no lugar, troca a barra pela da página recebida, devolve o foco ao controle de origem e anuncia o novo total. |
 | `.tabs` | Abas locais de uma seção, logo abaixo do cabeçalho da página. |
 | Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
@@ -131,10 +132,10 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Peça | Como montar |
 | --- | --- |
 | Moldura | Uma barra superior fixa de `--bar-height` com a marca, a busca centralizada, **Meu caderno**, **Sincronizar aparelhos**, **Aparência**, a conta e o aviso de falta de conexão. À esquerda, o menu lateral com as seções e suas subpáginas; **Recolher menu** o reduz a um trilho de ícones a partir de 1280 px, e abaixo de 1024 px ele vira a gaveta do botão **Menu**. O conteúdo e o rodapé ficam à direita, na mesma grade. |
-| Cabeçalho de página | O caminho só a partir do segundo nível, o título, a descrição, a linha de metadados e a ação principal à direita, fechados por uma linha com um traço curto na cor da área. Reserve as ilustrações para as páginas de seção e os estados de erro. |
+| Cabeçalho de página | O caminho só a partir do segundo nível, o título, a descrição, a linha de metadados e a ação principal à direita, fechados por uma linha fina, sem barra colorida. O espaço acima e abaixo da linha de metadados é o mesmo (`--gap-head`), e as áreas não acrescentam margens ao cabeçalho. Reserve as ilustrações para as páginas de seção e os estados de erro. |
 | Listas | Uma coleção é um único `.board` com barra de título, linhas separadas por fios e o item inteiro como link. Nunca envolva cada item num cartão. |
 | Formulários | O formulário é um painel com barra de título e linhas de campo, com a coluna de rótulo à esquerda e as ações recuadas sob os campos. |
-| Barras de filtro | Use `.strip` com `.strip-field`: busca, dois filtros principais, **Mais filtros** e **Limpar filtros**, numa faixa acima dos resultados, com os filtros aplicados em `.chip`. |
+| Barras de filtro | Use `FilterBar` de `~/ui/filters`: uma caixa com a busca de lupa interna, enviada pelo Enter, e um botão discreto por filtro (**Área**, **Disciplina**, **Formato**) que mostra o valor escolhido (**Área: Matemática**, com o botão de remover acoplado) e abre um menu ancorado com as opções, as contagens, a marca na escolhida e uma busca nas listas longas. O total e **Limpar filtros** ficam à direita e só aparecem com algum filtro ativo. Filtros secundários vão para **Mais filtros**. No celular ficam a busca, o botão **Filtros (n)**, que abre uma folha inferior com **Limpar** e **Aplicar**, e as etiquetas removíveis dos filtros aplicados. Não use faixas de fichas de área: a área é um filtro. |
 | Leitura e detalhe | `.detail` com a medida de leitura na coluna principal e o contexto na lateral. Toda ação principal da lateral precisa existir também no fim da coluna principal, para chegar ao celular. |
 | Próximo passo | Toda página de detalhe termina a coluna principal com `.next-step`. |
 | Início | Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos." com a pilha de livros no estúdio. Os dois veem os cartões dos caminhos e a faixa **Sobre o Atlas**. |
@@ -200,6 +201,8 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 | `AtlasIcon` | `Icon` |
 | `.split` novo | `.detail` com `.detail-main` e `.detail-rail` |
 | Uma busca própria na página | A busca da barra superior |
+| `.strip`, `.strip-field`, faixa de fichas de área e botão **Buscar** ao lado da busca | `FilterBar` de `~/ui/filters`, com a área como filtro |
+| `Select` e `Field` de `~/ui/practice` | Os de `~/ui/filters`, com rótulo visível, dentro de `more` |
 
 ## Restrições do build
 

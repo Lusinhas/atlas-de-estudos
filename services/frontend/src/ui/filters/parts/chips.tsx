@@ -1,0 +1,28 @@
+import { Icon } from "~/ui/elements";
+import type { Applied } from "~/ui/filters/model";
+
+export function Chips({ items }: { items: Applied[] }) {
+  if (!items.length) {
+    return null;
+  }
+
+  return (
+    <ul className="filters-chips" aria-label="Filtros aplicados">
+      {items.map((item) => (
+        <li key={`${item.name}:${item.raw}`}>
+          <a
+            className="chip"
+            href={item.href}
+            aria-label={`Remover filtro ${item.label}: ${item.value}`}
+            data-filter-link
+            data-filter-key={`chip:${item.name}:${item.raw}`}
+          >
+            <span>{item.label}</span>
+            <strong>{item.value}</strong>
+            <Icon name="close" size={16} />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
