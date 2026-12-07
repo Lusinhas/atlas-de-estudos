@@ -746,23 +746,28 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/catalog/](../../services/frontend/src/features/study/catalog/)**
 
-- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Apresenta os controles de pesquisa e seleção de aulas do catálogo.
-- [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas e a seção de estratégias de prova.
-- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Combina filtros, resultados e paginação na página da biblioteca de aulas.
-- [results.tsx](../../services/frontend/src/features/study/catalog/results.tsx) — Renderiza a lista de aulas encontradas com seus dados de apresentação.
-- [strategies.tsx](../../services/frontend/src/features/study/catalog/strategies.tsx) — Apresenta as estratégias de prova disponíveis e os destinos para estudá-las.
+- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Oferece as áreas de conhecimento como filtros com contagem de cursos e aulas, marcando a área ativa e permitindo removê-la.
+- [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Lista os cursos da seleção em cartões com área, etapas e aulas, ou informa que não há curso.
+- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Apresenta a pesquisa, as seleções de disciplina, formato e área e as ações de buscar e limpar do catálogo.
+- [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas.
+- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a página da biblioteca com a abertura da área escolhida, os filtros e os cursos ou resultados.
 
 **[features/study/course/](../../services/frontend/src/features/study/course/)**
 
-- [catalog.tsx](../../services/frontend/src/features/study/course/catalog.tsx) — Compõe a página de currículo da disciplina com as etapas e aulas recebidas.
-- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas e os nomes das áreas e tipos de conteúdo.
-- [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe o currículo, os rótulos de classificação e os contratos de cursos e tópicos.
-- [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos e tópicos e agrupa os itens da estrutura curricular.
-- [stage.tsx](../../services/frontend/src/features/study/course/stage.tsx) — Renderiza uma etapa do curso com suas aulas e destinos de leitura.
+- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas, os nomes das áreas e tipos de conteúdo e o rótulo da contagem de aulas.
+- [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe os rótulos de classificação, os contratos de cursos e tópicos e os auxiliares de agrupamento e contagem.
+- [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos e tópicos, agrupa os itens da estrutura curricular e formata quantidades no singular ou no plural.
+
+**[features/study/curriculum/](../../services/frontend/src/features/study/curriculum/)**
+
+- [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
+- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com caminho, abertura com capa, dados do curso e acessos à primeira aula e ao treino guiado.
+- [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, e as aulas complementares agrupadas por unidade.
+- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo de estratégias expansível com suas aulas, durações e o acesso ao treino da etapa.
 
 **[features/study/layout/](../../services/frontend/src/features/study/layout/)**
 
-- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece trilha de navegação, faixa de título, seção e links das páginas de estudo.
+- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece o caminho da página com a marcação compartilhada, a abertura sobre o PageHeader com dados em linha, as seções com cabeçalho e o link em forma de botão.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe os componentes de apresentação comuns ao catálogo e às telas de estudo.
 
 **[features/study/questions/](../../services/frontend/src/features/study/questions/)**
@@ -777,10 +782,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [links.ts](../../services/frontend/src/features/study/routing/links.ts) — Constrói o endereço de uma aula e formata sua informação de atualização.
 - [request.ts](../../services/frontend/src/features/study/routing/request.ts) — Identifica rotas de estudo, traduz seus parâmetros e carrega o recurso correspondente.
 
+**[features/study/results/](../../services/frontend/src/features/study/results/)**
+
+- [index.ts](../../services/frontend/src/features/study/results/index.ts) — Expõe a lista de resultados da biblioteca e a linha de aula.
+- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada com curso, formato, duração, subtítulo e o indicador de leitura.
+- [pages.tsx](../../services/frontend/src/features/study/results/pages.tsx) — Monta a paginação com todas as páginas até sete ou com a primeira, a última e as vizinhas, preservando os filtros.
+- [results.tsx](../../services/frontend/src/features/study/results/results.tsx) — Apresenta o total e a posição da página, as aulas encontradas ou o estado vazio com retorno à biblioteca completa.
+
 **[features/study/screen/](../../services/frontend/src/features/study/screen/)**
 
 - [index.ts](../../services/frontend/src/features/study/screen/index.ts) — Expõe a página que resolve o tipo de tela de estudo.
-- [page.tsx](../../services/frontend/src/features/study/screen/page.tsx) — Encaminha os dados carregados à biblioteca, ao curso, ao treino ou ao leitor indicado pela rota.
+- [page.tsx](../../services/frontend/src/features/study/screen/page.tsx) — Envolve a tela escolhida na moldura de estudo, marca a tela e a área da página e mostra a falha comum quando os dados faltam.
+- [views.tsx](../../services/frontend/src/features/study/screen/views.tsx) — Escolhe entre biblioteca, curso, trilha, estratégias, treinos e leitor pelos dados e pelo endereço e define o caminho da seção.
 
 </details>
 
@@ -793,7 +806,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/](../../services/frontend/src/features/training/)**
 
-- [index.ts](../../services/frontend/src/features/training/index.ts) — Expõe o catálogo e as etapas de treino e o controle de acesso ao desafio surpresa.
+- [index.ts](../../services/frontend/src/features/training/index.ts) — Expõe as páginas de treinos, estratégias e trilha, as etapas e o controle de acesso ao desafio surpresa.
 
 **[features/training/attempt/](../../services/frontend/src/features/training/attempt/)**
 
@@ -805,28 +818,38 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/challenge/](../../services/frontend/src/features/training/challenge/)**
 
-- [guard.tsx](../../services/frontend/src/features/training/challenge/guard.tsx) — Verifica o estado do curso antes de apresentar a leitura ou o desafio surpresa.
+- [guard.tsx](../../services/frontend/src/features/training/challenge/guard.tsx) — Decide entre a leitura, o desafio surpresa e a pausa a partir do estado do curso e repassa o caminho da seção.
 - [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
-- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento e as ações que o estudante pode realizar.
+- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento com abertura, questões e correção, e informa o retorno e as falhas de gravação.
+- [pause.tsx](../../services/frontend/src/features/training/challenge/pause.tsx) — Mostra o horário de retomada da disciplina após o desafio e os caminhos para continuar estudando.
+- [state.ts](../../services/frontend/src/features/training/challenge/state.ts) — Carrega e sincroniza o estado do desafio entre abas, decide o sorteio na troca de aulas e encerra a pausa no horário previsto.
 
 **[features/training/completion/](../../services/frontend/src/features/training/completion/)**
 
-- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Alterna a conclusão da atividade, reflete o salvamento em andamento e anima a mudança de tamanho do botão.
+- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Alterna a conclusão da atividade com marca de verificação, reflete o salvamento em andamento e anima a mudança de tamanho do botão.
 - [index.ts](../../services/frontend/src/features/training/completion/index.ts) — Expõe o botão de conclusão de atividade.
 
 **[features/training/directory/](../../services/frontend/src/features/training/directory/)**
 
-- [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta as modalidades de treino e as disciplinas disponíveis na entrada de treinos.
+- [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta a entrada de treinos com o destaque das estratégias e os cartões das trilhas publicadas.
 - [copy.ts](../../services/frontend/src/features/training/directory/copy.ts) — Fornece as descrições das disciplinas apresentadas no catálogo de treinos.
-- [index.ts](../../services/frontend/src/features/training/directory/index.ts) — Expõe a página de entrada do catálogo de treinos.
+- [index.ts](../../services/frontend/src/features/training/directory/index.ts) — Expõe as páginas de entrada de treinos e de estratégias de prova.
+- [strategies.tsx](../../services/frontend/src/features/training/directory/strategies.tsx) — Agrupa as estratégias de prova por módulo em diretórios expansíveis, com o primeiro aberto.
 
 **[features/training/stages/](../../services/frontend/src/features/training/stages/)**
 
-- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa e reúne seus destinos por grupo, com título, duração da aula e ação de estudo.
-- [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe a tela da trilha e os contratos que descrevem suas etapas e atividades.
-- [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa e os tipos de atividade que podem compor uma trilha.
+- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa e reúne seus destinos por grupo, com título, origem, duração da aula e ação de estudo.
+- [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe os contratos da trilha, o agrupamento das atividades e o progresso registrado.
+- [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa, os tipos de atividade e a resposta da trilha.
 - [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Consulta o avanço registrado no aparelho para as etapas do curso.
-- [track.tsx](../../services/frontend/src/features/training/stages/track.tsx) — Apresenta as etapas da trilha escolhida, a seleção atual e os links para começar as atividades.
+
+**[features/training/track/](../../services/frontend/src/features/training/track/)**
+
+- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa escolhida com sua posição, contagem e grupos de atividades identificados por ícone.
+- [index.ts](../../services/frontend/src/features/training/track/index.ts) — Expõe a página da trilha.
+- [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra o progresso com porcentagem e barra e a escolha de etapa que navega pelo seletor.
+- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza uma atividade com número, título, origem, duração e nota, o destino e o botão de conclusão.
+- [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, abertura, progresso, avisos e atividades da etapa.
 
 </details>
 

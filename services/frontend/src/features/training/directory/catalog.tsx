@@ -1,61 +1,75 @@
-import type { Course } from "~/features/study/course";
-import { Banner, Link, Section, Trail } from "~/features/study/layout";
-import { DrawIcon } from "~/ui/elements/symbols";
+import { amount, type Course } from "~/features/study/course";
+import { Banner, Section, Trail } from "~/features/study/layout";
+import { AtlasIcon } from "~/ui/elements";
 import { descriptions } from "./copy";
 
-const arrow = "M4 12h15 m-6-6 6 6-6 6";
-
 export function Training({ items }: { items: Course[] }) {
+  const activities = items.reduce((sum, track) => sum + (track.itemCount ?? 0), 0);
+
   return (
     <>
-      <Trail items={[["Início", "/"], ["Treinos"]]} />
+      <Trail items={[["Início", "/"], ["Treinos guiados"]]} />
       <Banner
-        large
+        area="training"
+        eyebrow="Treinos"
         title="Treinos guiados"
         image="/art/sections/tracks.png"
         description="Pratique por disciplina com aulas, questões e redações em sequência."
+        facts={[
+          amount(items.length, "trilha", "trilhas"),
+          amount(activities, "atividade", "atividades"),
+        ]}
       />
-      <aside className="st-strategylink st-box">
-        <DrawIcon
-          stroke="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z M15.5 8.5 13 14l-4.5 2 2-5Z"
-          size={26}
-          weight={1.65}
-        />
+      <aside className="panel st-feature" aria-labelledby="training-strategies">
+        <span className="st-tile" aria-hidden="true">
+          <AtlasIcon name="compass" size={24} />
+        </span>
         <div>
-          <h2>Estratégias de prova</h2>
+          <h2 id="training-strategies">Estratégias de prova</h2>
           <p>Pratique a leitura dos enunciados e a escolha de métodos de resolução.</p>
         </div>
-        <Link href="/treinos/estrategias">
+        <a className="button" href="/treinos/estrategias">
           Explorar estratégias
-          <DrawIcon stroke={arrow} size={15} weight={1.65} />
-        </Link>
+          <AtlasIcon name="arrow" size={16} />
+        </a>
       </aside>
       <Section title="Escolha seu treino">
-        <ul className="st-tracks">
-          {items.map((track) => (
-            <li key={track.id}>
-              <a className="st-box" href={`/treinos/${track.slug}`} data-relief="">
-                <span className="st-track-head">
-                  <img src={`/art/tracks/${track.slug}.webp`} alt="" />
-                  <strong>{track.title}</strong>
-                  <DrawIcon stroke={arrow} size={17} weight={1.65} />
-                </span>
-                <p>{descriptions[track.slug] ?? track.description}</p>
-                <small>
-                  {countLabel(track.stageCount, "etapa", "etapas")} ·{" "}
-                  {countLabel(track.itemCount, "atividade", "atividades")}
-                </small>
-              </a>
-            </li>
-          ))}
-        </ul>
-        {!items.length && <p>Nenhum treino publicado ainda.</p>}
+        {items.length ? <Tracks items={items} /> : <Pending />}
       </Section>
     </>
   );
 }
 
-function countLabel(value: number | undefined, singular: string, plural: string) {
-  const count = value ?? 0;
-  return `${count.toLocaleString("pt-BR")} ${count === 1 ? singular : plural}`;
+function Tracks({ items }: { items: Course[] }) {
+  return (
+    <ul className="grid st-courses">
+      {items.map((track) => (
+        <li key={track.id}>
+          <TrackCard track={track} />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function TrackCard({ track }: { track: Course }) {
+  const summary = descriptions[track.slug] ?? track.description?.trim();
+
+  return (
+    <a className="card" href={`/treinos/${track.slug}`}>
+      <strong>{track.title}</strong>
+      {summary && <p>{summary}</p>}
+      <span className="meta">
+        <span>{amount(track.stageCount, "etapa", "etapas")}</span>
+        <span>{amount(track.itemCount, "atividade", "atividades")}</span>
+      </span>
+      <span className="st-cue" aria-hidden="true">
+        <AtlasIcon name="arrow" size={16} />
+      </span>
+    </a>
+  );
+}
+
+function Pending() {
+  return <p className="panel empty">Nenhum treino publicado ainda.</p>;
 }

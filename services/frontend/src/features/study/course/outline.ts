@@ -25,3 +25,9 @@ export function groups<T>(items: T[], group: (item: T) => string) {
 
   return Array.from(result);
 }
+
+export function amount(value: number | undefined, singular: string, plural: string) {
+  const count = value ?? 0;
+
+  return `${count.toLocaleString("pt-BR")} ${count === 1 ? singular : plural}`;
+}

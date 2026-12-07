@@ -1,23 +1,26 @@
 import { areas, type Collection, kinds } from "~/features/study/course";
 import { clearState } from "~/ui/catalog/query";
+import { AtlasIcon } from "~/ui/elements";
 
-export function Filter({
-  params,
-  facets,
-}: {
+type Field = [title: string, name: string, options: [string, string][]];
+
+interface Props {
   params: URLSearchParams;
   facets: Collection["facets"];
-}) {
-  const fields = [
+}
+
+export function Filter({ params, facets }: Props) {
+  const fields: Field[] = [
     ["Disciplina", "curso", facets.courses.map((c) => [c.slug, c.title])],
-    ["Formato", "formato", facets.kinds.map((k) => [k.kind, kinds[k.kind]])],
+    ["Formato", "formato", facets.kinds.map((k) => [k.kind, kinds[k.kind] ?? k.kind])],
     ["Área", "area", Object.entries(areas)],
-  ] as [string, string, [string, string][]][];
+  ];
+  const names = ["busca", ...fields.map(([, name]) => name)];
 
   return (
-    <form action="/aulas" className="st-form st-box" data-filters>
-      <label>
-        Pesquisar
+    <form action="/aulas" className="panel st-filter" data-filters>
+      <label className="st-search">
+        <span className="label">Pesquisar</span>
         <input
           type="search"
           name="busca"
@@ -27,44 +30,25 @@ export function Filter({
       </label>
       {fields.map(([title, name, options]) => (
         <label key={name}>
-          {title}
-          <span className="pr-select">
-            <select name={name} defaultValue={params.get(name) ?? ""}>
-              <option value="">Todas as opções</option>
-              {options.map(([value, text]) => (
-                <option key={value} value={value}>
-                  {text}
-                </option>
-              ))}
-            </select>
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 16 16"
-              aria-hidden="true"
-              fill="none"
-              stroke="#384e79"
-              strokeWidth={1.65}
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="m4 6 4 4 4-4" />
-            </svg>
-          </span>
+          <span className="label">{title}</span>
+          <select name={name} defaultValue={params.get(name) ?? ""}>
+            <option value="">Todas as opções</option>
+            {options.map(([value, text]) => (
+              <option key={value} value={value}>
+                {text}
+              </option>
+            ))}
+          </select>
         </label>
       ))}
-      <div className="st-filter-actions">
-        <button type="submit" className="st-btn st-primary">
-          Buscar aulas
-        </button>
-        <a
-          className="st-btn"
-          href="/aulas"
-          data-clear={clearState(params, ["busca", ...fields.map(([, name]) => name)])}
-        >
-          Limpar filtros
-        </a>
-      </div>
+      <button type="submit" className="button primary">
+        <AtlasIcon name="search" size={16} />
+        Buscar aulas
+      </button>
+      <a className="button quiet" href="/aulas" data-clear={clearState(params, names)}>
+        <AtlasIcon name="close" size={16} />
+        Limpar filtros
+      </a>
     </form>
   );
 }

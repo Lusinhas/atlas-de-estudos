@@ -1,5 +1,5 @@
 import type { Lesson } from "~/features/reading/publication";
-import type { Topic } from "~/features/study/course";
+import type { Course, Topic } from "~/features/study/course";
 
 export interface Stage extends Topic {
   trackSlug?: string;
@@ -16,7 +16,15 @@ export interface Activity {
   question?: {
     id: string;
     number: number;
-    exam: { year: number; institution: { shortName: string } };
+    exam: {
+      year: number;
+      institution: { shortName: string };
+    };
   };
   essay?: Topic & { year?: number };
+}
+
+export interface TrackData {
+  track: Course;
+  stages: Stage[];
 }

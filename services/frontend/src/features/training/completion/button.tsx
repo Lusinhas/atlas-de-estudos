@@ -1,15 +1,14 @@
 import { useRef, useState } from "react";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { useToggleWidth } from "~/ui/interaction";
 
 interface Props {
   complete: boolean;
-  primary: boolean;
   description: string;
   toggle: () => Promise<boolean>;
 }
 
-export function ActivityCompletion({ complete, primary, description, toggle }: Props) {
+export function ActivityCompletion({ complete, description, toggle }: Props) {
   const { control, prepare, reset } = useToggleWidth(complete);
   const writing = useRef(false);
   const [saving, setSaving] = useState(false);
@@ -36,16 +35,16 @@ export function ActivityCompletion({ complete, primary, description, toggle }: P
     <button
       ref={control}
       type="button"
-      className={
-        primary ? "st-btn st-primary st-training-toggle" : "st-btn st-training-toggle"
-      }
+      className="button small st-toggle"
       aria-pressed={complete}
       aria-busy={saving}
       aria-disabled={saving}
       aria-label={`${complete ? "Reabrir" : "Concluir"}: ${description}`}
       onClick={activate}
     >
-      <Icon name="check" size={15} />
+      <span className="st-check" aria-hidden="true">
+        <AtlasIcon name="correct" size={12} />
+      </span>
       {complete ? "Concluída" : "Concluir"}
     </button>
   );

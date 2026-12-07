@@ -1,2 +1,1 @@
-export * from "./library";
-export * from "./strategies";
+export { Library } from "./library";
