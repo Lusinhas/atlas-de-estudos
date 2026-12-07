@@ -1,9 +1,18 @@
-use axum::{Json, extract::State};
+use axum::{Extension, Json, extract::State};
 use serde_json::{Value, json};
 use worker::{Env, send};
 
+use crate::features::sections::{Section, Visibility};
 use crate::platform::store::Store;
 use crate::transport::{Error, Reply};
+
+const COUNTERS: [(&str, Section); 5] = [
+    ("questions", Section::Questions),
+    ("exams", Section::Exams),
+    ("lessons", Section::Lessons),
+    ("essays", Section::Writing),
+    ("trainingTracks", Section::Training),
+];
 
 const TOTALS: &str = "
     SELECT
@@ -126,7 +135,10 @@ pub async fn summary(db: &Store) -> Result<(Value, Vec<Value>), Error> {
 }
 
 #[send]
-pub async fn read(State(env): State<Env>) -> Reply {
+pub async fn read(
+    State(env): State<Env>,
+    Extension(view): Extension<Visibility>,
+) -> Reply {
     let db = Store::open(&env)?;
     let [institutions, subjects, years, areas, totals] = db
         .batch([
@@ -137,14 +149,24 @@ pub async fn read(State(env): State<Env>) -> Reply {
             (TOTALS, &[]),
         ])
         .await?;
+    let mut totals = totals.into_iter().next().ok_or_else(Error::missing)?;
+    redact(&mut totals, view);
 
     Ok(Json(json!({
         "institutions": institutions,
         "subjects": subjects,
         "years": years,
         "areas": areas,
-        "totals": totals.into_iter().next().ok_or_else(Error::missing)?
+        "totals": totals
     })))
+}
+
+pub(super) fn redact(totals: &mut Value, view: Visibility) {
+    for (key, section) in COUNTERS {
+        if !view.shows(section) {
+            totals[key] = json!(0);
+        }
+    }
 }
 
 #[send]

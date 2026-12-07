@@ -8,6 +8,7 @@ pub(super) fn verify(site: &Site, doc: &Value) {
     let mut mismatches = Vec::new();
     for (path, template, status) in [
         ("/api/health", "/api/health", 200),
+        ("/api/sections", "/api/sections", 200),
         ("/api/catalog", "/api/catalog", 200),
         ("/api/dashboard", "/api/dashboard", 200),
         ("/api/institutions", "/api/institutions", 200),
