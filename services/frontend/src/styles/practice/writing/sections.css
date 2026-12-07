@@ -112,6 +112,12 @@
   }
 }
 
+@media (max-width: 420px) {
+  .wr-tab small {
+    display: none;
+  }
+}
+
 @media (forced-colors: active) {
   .wr-tab[aria-current] {
     outline: 2px solid CanvasText;
