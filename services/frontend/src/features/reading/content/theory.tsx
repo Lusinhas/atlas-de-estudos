@@ -2,7 +2,7 @@ import { Formulas, Terms } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { ProsePage, readingPages } from "~/features/reading/sections";
 import { RichText } from "~/ui/content";
-import { AtlasIcon } from "~/ui/elements";
+import { AtlasIcon, Empty } from "~/ui/elements";
 import { partition } from "./chapters";
 
 export function Theory({ data }: { data: Reading }) {
@@ -27,11 +27,10 @@ export function Theory({ data }: { data: Reading }) {
   return (
     <>
       {!chapters.length && (
-        <article className="st-paper st-prose">
-          <h2>Leitura da aula</h2>
+        <Empty title="Leitura da aula">
           <RichText value={lesson.excerpt} />
           <p>A leitura completa desta aula ainda não está disponível.</p>
-        </article>
+        </Empty>
       )}
       {main.map(render)}
       <Formulas study={study} />

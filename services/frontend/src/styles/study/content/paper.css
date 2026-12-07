@@ -62,7 +62,7 @@
   white-space: nowrap;
 }
 
-.st-prose > section + section {
+.st-prose > * + section {
   margin-top: 2.25em;
 }
 

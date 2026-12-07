@@ -76,7 +76,6 @@
 }
 
 .st-exercise .st-summary .disclosure-content > .rich {
-  max-width: calc(var(--measure) + 2 * var(--space-5));
   padding: var(--space-4) var(--space-5) var(--space-5);
   border-top: 1px solid var(--line);
 }
