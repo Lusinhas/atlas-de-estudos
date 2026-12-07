@@ -125,10 +125,18 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/practice/](../../services/frontend/tests/practice/)
 
-- [answers.test.ts](../../services/frontend/tests/practice/answers.test.ts) — Testa alternativas simples e compostas, somatória, autoavaliação discursiva e o registro de questões anuladas ou contestadas.
-- [booklet.test.ts](../../services/frontend/tests/practice/booklet.test.ts) — Renderiza uma questão da lista de um caderno e verifica se o link de resolução conserva a variante escolhida.
-- [routing.test.ts](../../services/frontend/tests/practice/routing.test.ts) — Confere a tradução dos filtros, a paginação das questões e a seleção da variante de um caderno ao entrar pela instituição e pelo ano.
-- [simulation.test.ts](../../services/frontend/tests/practice/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
+#### [tests/practice/bank/](../../services/frontend/tests/practice/bank/)
+
+- [booklet.test.ts](../../services/frontend/tests/practice/bank/booklet.test.ts) — Renderiza uma questão do caderno e uma da lista do banco e verifica a variante preservada, os links de questão anterior e seguinte, a volta à lista com a âncora da linha e a posição.
+- [filters.test.ts](../../services/frontend/tests/practice/bank/filters.test.ts) — Confere as etiquetas dos filtros aplicados, o endereço sem o valor removido e o nome de remoção de cada etiqueta.
+- [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada entre páginas e a questão que saiu da lista.
+
+#### [tests/practice/tasks/](../../services/frontend/tests/practice/tasks/)
+
+- [answers.test.ts](../../services/frontend/tests/practice/tasks/answers.test.ts) — Testa alternativas simples e compostas, somatória, autoavaliação discursiva e o registro de questões anuladas ou contestadas.
+- [delivery.test.ts](../../services/frontend/tests/practice/tasks/delivery.test.ts) — Verifica a frase de confirmação da entrega com as questões em branco e o número de questões disponíveis por banca e disciplina.
+- [draft.test.ts](../../services/frontend/tests/practice/tasks/draft.test.ts) — Verifica os estados do rascunho, inclusive o de visitante e a falha, a hora do último salvamento e a contagem de palavras.
+- [simulation.test.ts](../../services/frontend/tests/practice/tasks/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
 
 ### [tests/scene/](../../services/frontend/tests/scene/)
 
