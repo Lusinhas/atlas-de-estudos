@@ -2,8 +2,8 @@ import { randomBytes, randomUUID } from "node:crypto";
 import { link, mkdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export async function localKey(state: string) {
-  const target = join(state, "student-mfa.key");
+export async function localKey(state: string, file = "student-mfa.key") {
+  const target = join(state, file);
   await mkdir(state, { recursive: true, mode: 0o700 });
 
   try {
@@ -32,7 +32,7 @@ export async function localKey(state: string) {
 async function readKey(path: string) {
   const key = await readFile(path, "utf8");
   if (!/^[0-9a-f]{64}$/.test(key)) {
-    throw new Error("A chave local de autenticação está danificada.");
+    throw new Error(`A chave local ${path} está danificada.`);
   }
 
   return key;

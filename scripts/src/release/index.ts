@@ -22,6 +22,7 @@ export async function release(action: Operation, execute = wrangler) {
       {
         name: setup.backend,
         keep_vars: true,
+        secrets: { required: ["ATLAS_NOTEBOOK_KEY"] },
         ...(email.binding && { send_email: [email.binding] }),
         vars: {
           ATLAS_MONITORING: flag,

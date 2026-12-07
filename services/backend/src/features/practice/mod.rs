@@ -18,5 +18,5 @@ pub fn router() -> Router<worker::Env> {
                 .layer(DefaultBodyLimit::max(20_000)),
         )
         .route("/api/simulations/{id}", get(simulations::read))
-        .merge(crate::features::notebook::routes())
+        .merge(crate::features::notebook::public_routes())
 }

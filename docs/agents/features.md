@@ -168,7 +168,7 @@ O caderno local reúne anotações, tentativas, progresso e planejamento. As col
 O calendário de revisões e o caderno de erros usam o histórico local. Os motivos de erro são salvos junto à tentativa e ajudam a localizar registros. Quando uma revisão precisa de outra questão, o serviço público oferece candidatos publicados e elegíveis nos assuntos com suporte. A ausência de candidatos ou de histórico limita as sugestões exibidas.
 
 - [Calendário de revisões e motivos de erro](../../services/frontend/src/features/notebook/review/)
-- [Questões elegíveis](../../services/backend/src/features/notebook/reviews.rs)
+- [Questões elegíveis](../../services/backend/src/features/notebook/public/reviews.rs)
 
 Verificação direcionada. Cubra a separação dos proprietários, a reabertura de notas e a remoção confirmada.
 
@@ -187,7 +187,7 @@ A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prep
 - [Armazenamento local dos conjuntos offline](../../services/frontend/src/features/offline/storage/)
 - [Leitor offline](../../services/frontend/src/features/offline/reader/)
 - [Exemplos no leitor sem rede](../../services/frontend/src/styles/notebook/reader/examples.css)
-- [Pacotes na API](../../services/backend/src/features/notebook/packages.rs)
+- [Pacotes na API](../../services/backend/src/features/notebook/public/packages.rs)
 
 Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Abra também os exemplos de um conjunto salvo e confira a janela e a resolução. Os testes menores cobrem política de origem e pacotes anteriores.
 
@@ -195,29 +195,25 @@ Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confi
 - [Política do Service Worker](../../services/frontend/tests/notebook/offline/policy.test.ts)
 - [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
 
-## Cofre e sincronização de aparelhos
+## Caderno na conta e tempo real
 
-O caderno local funciona antes de criar ou conectar um cofre. Ao sincronizar, o navegador deriva da frase uma credencial compartilhada e uma chave AES-GCM. Ele cifra o conteúdo dos registros antes de enviar e só incorpora registros remotos que consegue abrir e validar. O servidor confere o Bearer do cofre, exige vínculo do aparelho no envio e usa versões e cursores para resolver o intercâmbio.
+O caderno pertence à conta de estudante e só funciona com uma sessão completa, nos dois modos de instalação. O navegador guarda a cópia local e troca as mudanças com `/api/notebook/changes` usando versões e o cursor da conta. O backend valida cada registro, cifra o conteúdo com a chave do servidor e grava o lote com controle otimista de versão, conferindo a cota no mesmo lote D1. Um conflito devolve a cópia do servidor para a regra de mesclagem do aparelho.
 
-- [Conexão de aparelhos](../../services/frontend/src/features/vault/connection/)
-- [Criação e recuperação do vínculo](../../services/frontend/src/features/vault/pairing/)
-- [Derivação de credencial e chave do cofre](../../services/frontend/src/features/vault/identity/derive.ts)
-- [Envelope cifrado](../../services/frontend/src/features/vault/records/envelope.ts)
-- [Autorização e sincronização](../../services/backend/src/features/vault/)
+- [Rotas do caderno da conta](../../services/backend/src/features/notebook/sync/)
+- [Validação, cifra e SQL dos registros](../../services/backend/src/features/notebook/records/)
+- [Esquema D1 do caderno](../../services/backend/migrations/0125_notebook.sql)
+- [Remoção dos cofres](../../services/backend/migrations/0126_vault_removal.sql)
 
-O serviço armazena metadados operacionais em claro, como coleção, identificador do registro, versão, datas, identificador do aparelho, nome e plataforma. Parte desses valores também compõe o contexto autenticado da cifra. Desvincular um aparelho remove seu cadastro. Quem conserva a frase ou a credencial compartilhada ainda pode acessar o mesmo cofre e cadastrar um aparelho. Quem conserva a frase também pode derivar a chave de conteúdo. A exclusão do cofre remove os registros e aparelhos do serviço e conserva uma marca de exclusão para rejeitar o acesso futuro ao mesmo cofre.
+Depois de gravar, o Worker avisa a sala da conta, um Durable Object que mantém os WebSockets de `/api/notebook/live` pela API de hibernação. A sala envia às outras abas somente o novo cursor e a aba de origem, e cada aparelho lê as mudanças no D1. A saída da conta fecha as conexões daquela sessão, e um alarme fecha as conexões de sessões vencidas.
 
-- [Esquema D1 dos cofres e aparelhos](../../services/backend/migrations/0101_operations.sql)
-- [Exclusão remota](../../services/backend/src/features/vault/device/account.rs)
-- [Confirmações da gestão de aparelhos](../../services/frontend/src/features/vault/devices/danger.tsx)
+- [Sala em tempo real](../../services/backend/src/features/notebook/live/)
 
-Verificação direcionada. Use casos sintéticos para derivação, associação de dados cifrados, atualização por versão e confirmação da exclusão.
+Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamento entre contas, os conflitos, os limites, a exclusão do caderno e o aviso entre duas abas da mesma conta.
 
-- [Identidade e cifra](../../services/frontend/tests/notebook/vault/identity.test.ts)
-- [Transporte do cofre](../../services/frontend/tests/notebook/vault/transport.test.ts)
-- [Cursor e versões](../../services/backend/tests/editorial/sync.rs)
-- [Confirmação no navegador](../../tests/suites/features/notebook/vault/confirm.spec.ts)
-- [Foco na conexão de aparelhos](../../tests/suites/features/notebook/vault/focus.spec.ts)
+- [Contratos HTTP do caderno](../../services/backend/tests/http/notebook/)
+- [Regras internas, cifra e SQL](../../services/backend/tests/notebook/)
+- [Migração dos cofres](../../services/backend/tests/database/notebook/migration.rs)
+- [Avisos em tempo real](../../tests/suites/features/notebook/live/rooms.test.ts)
 
 ## Área editorial, transferência e mídia
 

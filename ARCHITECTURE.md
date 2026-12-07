@@ -6,9 +6,11 @@ Nas listagens de aulas, busca, questões, provas e redações, o Worker entrega 
 
 ```text
 Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / Axum
-    │                   │                              ├── DB   · Cloudflare D1
-    │                   └── assets, fontes e arte      └── MEDIA · Cloudflare R2
-    ├── IndexedDB · caderno e leituras
+    │                   │                              ├── DB    · Cloudflare D1
+    │                   │                              ├── MEDIA · Cloudflare R2
+    │                   └── assets, fontes e arte      └── NOTEBOOK_ROOMS · Durable Objects
+    ├── IndexedDB · cópia local do caderno da conta e leituras
+    ├── WebSocket · avisos do caderno em tempo real
     └── Service Worker · leitor sem rede
 ```
 
@@ -20,11 +22,11 @@ Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / 
 | Markdown, matemática ou componentes compartilhados | [Conteúdo rico](services/frontend/src/ui/content) e [componentes](services/frontend/src/ui/elements) |
 | Curso, leitura, exercícios e treino | [Cursos](services/frontend/src/features/study), [leitura](services/frontend/src/features/reading) e [treino](services/frontend/src/features/training) |
 | Provas, questões, correção e redação | [Provas](services/frontend/src/features/exams), [questões](services/frontend/src/features/questions), [simulados](services/frontend/src/features/simulations) e [redação](services/frontend/src/features/writing) |
-| Anotações, revisão, leituras sem rede e aparelhos | [Caderno](services/frontend/src/features/notebook), [leituras offline](services/frontend/src/features/offline) e [aparelhos](services/frontend/src/features/vault) |
+| Anotações, revisão e leituras sem rede | [Caderno](services/frontend/src/features/notebook) e [leituras offline](services/frontend/src/features/offline) |
 | Consultas públicas e validação das respostas de simulado | [Funcionalidades do backend](services/backend/src/features) |
 | Eventos do Worker e composição das rotas Axum | [Aplicação do backend](services/backend/src/application) |
 | HTTP, persistência e respostas de erro | [Transporte HTTP](services/backend/src/transport) e [infraestrutura do backend](services/backend/src/platform) |
-| Sessões editoriais, importação e sincronização | [Contas](services/backend/src/features/account), [editor](services/backend/src/features/editor), [arquivo](services/backend/src/features/archive) e [cofres](services/backend/src/features/vault) |
+| Sessões editoriais, importação e caderno da conta | [Contas](services/backend/src/features/account), [editor](services/backend/src/features/editor), [arquivo](services/backend/src/features/archive) e [caderno](services/backend/src/features/notebook) |
 | Desenvolvimento local e publicação dos Workers | [Comandos do Bun](scripts/src) |
 
 Cada serviço tem seu manifesto e lockfile. No frontend, `application/` compõe a aplicação no Worker e no navegador, `features/` reúne os fluxos de estudo `ui/` reúne os componentes compartilhados e `styles/` organiza as folhas de estilo por responsabilidade. No backend, `application/` combina as rotas de cada domínio e conecta o Worker aos eventos de requisição e manutenção agendada. `features/` concentra as regras do produto, `transport/` trata requisições e respostas HTTP, `platform/` concentra persistência e criptografia e `migrations/` evolui o esquema persistido.
@@ -46,7 +48,7 @@ Os testes próprios de cada serviço continuam junto ao respectivo código. A su
 
 ## Persistência e consultas
 
-O D1 guarda o acervo, as relações entre cursos, provas e questões, as contas editoriais e os registros cifrados de sincronização. O R2 guarda os arquivos de mídia. As migrações preservam as tabelas e os identificadores do acervo existente. Os testes de integração semeiam um banco temporário.
+O D1 guarda o acervo, as relações entre cursos, provas e questões, as contas editoriais e o caderno cifrado de cada conta de estudante. O R2 guarda os arquivos de mídia. As migrações preservam as tabelas e os identificadores do acervo existente. Os testes de integração semeiam um banco temporário.
 
 A consulta de um curso combina os módulos, os vínculos editoriais e a ordem de estudo. Projeta os campos dos cartões e carrega o texto integral no detalhe da aula. Os sete grupos de filtros do banco consultam uma única seleção de questões verificadas. Os gatilhos atualizam os índices de busca quando mudam os campos pesquisáveis.
 
@@ -57,6 +59,10 @@ As categorias de disciplina ficam na tabela `areas`, e `courses.area` e `subject
 O navegador usa IndexedDB para o caderno e a leitura offline. Um Service Worker com escopo restrito ao caminho do leitor offline prepara os recursos que a leitura precisa acessar sem conexão. O build com Bun distribui o JavaScript por seção, e a própria entrada da aplicação tem hash no nome em `/modules/`. Bibliotecas usadas por uma única ação, como o fflate na importação de pacotes da área editorial, são carregadas sob demanda em módulos próprios, fora da lista de `modulepreload`. O HTML antecipa módulos via `modulepreload`, e arquivos com hash no nome usam cache imutável. Fontes, ilustrações, o KaTeX e o favicon ficam em cache por um dia, com revalidação em segundo plano. A folha do KaTeX só bloqueia a primeira pintura quando os dados da página têm fórmulas. As folhas de estilo seguem a mesma divisão: cada pasta de `styles/` gera um arquivo com hash em `/styles/`, e o documento liga apenas a base compartilhada, a busca e as folhas da seção aberta, na ordem definida em `application/routing/section.ts`. O leitor sem rede e a documentação da API usam a mesma lista para preparar e carregar seus estilos.
 
 O Service Worker serve do cache os módulos e as folhas com hash de qualquer versão. Ao ativar uma versão nova, atualiza cada leitor guardado e só remove os arquivos antigos quando todos foram renovados.
+
+O caderno de cada conta fica na tabela `student_notebook`, com chave primária formada pela conta e pelo identificador do registro. O conteúdo é cifrado no Worker com AES-256-GCM e com a chave do segredo `ATLAS_NOTEBOOK_KEY`, e o contexto autenticado da cifra liga o texto à conta e ao registro. Cada gravação recebe uma posição crescente na conta, guardada em `student_notebook_usage`, que serve de cursor para as leituras pelo índice `(student_id, seq)`. A mesma tabela soma bytes, registros ativos e linhas por gatilhos, e o lote D1 de cada envio confere a cota depois de gravar, então um envio acima do limite é desfeito por inteiro. A gravação usa a versão como controle otimista. Uma exclusão vira um registro sem conteúdo, a limpeza agendada remove as exclusões com mais de 90 dias e as chaves estrangeiras com `ON DELETE CASCADE` removem o caderno junto com a conta. A migração `0126_vault_removal.sql` apaga as tabelas da antiga sincronização por frase.
+
+Depois de cada gravação, o Worker avisa a sala da conta, um Durable Object `NotebookRoom` endereçado pelo identificador do estudante. A sala não guarda o caderno: ela aceita até 10 WebSockets pela API de hibernação, responde ao batimento sem acordar e repassa a cada outra conexão da conta só o novo cursor e a aba de origem. O aparelho então lê as mudanças no D1. O Worker do frontend repassa a abertura do WebSocket em `/api/notebook/live` pelo binding de serviço, como as demais rotas da API. A saída da conta pede à sala que feche as conexões daquela sessão, e um alarme fecha as conexões quando a sessão vence.
 
 O identificador do estudante separa os cadernos no IndexedDB. O login e a saída avisam as abas por BroadcastChannel e gravam uma revisão aleatória no localStorage da origem. Ao restaurar uma página pública pelo histórico, o navegador compara essa revisão para decidir se precisa carregar o perfil atual. As páginas privadas sempre consultam a sessão de novo. O treino surpresa sabe que o estudante veio de outra aula do mesmo curso por uma marca de saída gravada no sessionStorage e conferida com o identificador da entrada anterior da Navigation API, porque a política `Referrer-Policy: no-referrer` deixa vazios o `document.referrer` e o endereço da entrada anterior.
 
@@ -84,7 +90,7 @@ A API editorial verifica as sessões e a expiração no backend. A entrada e a s
 
 Categorias, disciplinas e etapas seguem a autorização das demais coleções do acervo: editores e administradores gravam com a sessão editorial, a origem e o token CSRF, e a gestão de contas, políticas e histórico continua restrita aos administradores. Antes do lote, a gravação confere as regras que respondem com HTTP 400, como identificador repetido, categoria ou disciplina inexistente e ícone inválido. O lote repete as guardas de existência, de revisão e de vínculos, então uma alteração concorrente recebe HTTP 409 sem gravar parte do registro. A importação aplica as mesmas regras de ícone e cria, no mesmo lote, as categorias provisórias que o pacote exige.
 
-A chave AES-GCM e a credencial de acesso ao cofre são derivadas no navegador a partir da frase de sincronização. O serviço persiste os registros cifrados e controla o acesso por cofre e aparelho. A interface oferece ao titular uma ação explícita para revelar a frase.
+O caderno exige uma sessão completa de estudante em qualquer modo de instalação, inclusive quando a leitura do acervo está aberta. A camada de acesso ao acervo deixa as rotas `/api/notebook` para o próprio domínio, que responde `401 SESSION_REQUIRED` sem sessão. Cada consulta usa o identificador da conta obtido da sessão, nunca um identificador enviado pelo cliente. As gravações e a conexão em tempo real conferem a origem, e o envio exige JSON. As respostas são privadas e não entram em caches compartilhados.
 
 A configuração de publicação fica em `scripts/src/release/`. O Worker do frontend recebe o tráfego público e usa o binding `API` para chegar ao backend. Use o runtime local de Workers para desenvolver ou testar os dois serviços.
 

@@ -79,6 +79,8 @@ async fn expire_accounts(env: &Env) -> crate::transport::response::Result<()> {
 
     let counters = crate::features::account::signin::limits::cleanup(&db).await;
     let enrollment = crate::features::enrollment::cleanup(&db).await;
+    let now = worker::Date::now().as_millis();
+    let notebook = crate::features::notebook::records::purge(&db, now).await;
 
-    counters.and(enrollment)
+    counters.and(enrollment).and(notebook)
 }
