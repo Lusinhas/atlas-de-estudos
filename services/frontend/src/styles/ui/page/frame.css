@@ -48,12 +48,6 @@
   }
 }
 
-@media (max-width: 720px) {
-  .page {
-    padding-block: var(--space-5) var(--space-6);
-  }
-}
-
 @media (max-width: 1023px) {
   :root {
     --sticky-top: var(--space-3);
@@ -69,7 +63,13 @@
 }
 
 .page {
-  padding-block: var(--space-6) var(--space-8);
+  padding-block: var(--gap-page) var(--space-8);
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding-bottom: var(--space-6);
+  }
 }
 
 #atlas > main > :last-child {

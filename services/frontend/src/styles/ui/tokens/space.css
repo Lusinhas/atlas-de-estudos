@@ -16,6 +16,10 @@
   --page-width: 1320px;
   --page-gutter: clamp(16px, 4vw, 40px);
   --measure: 68ch;
+  --gap-page: var(--space-6);
+  --gap-box: var(--space-4);
+  --pad-box: var(--space-5);
+  --gap-stack: var(--space-2);
   --header-height: 4rem;
   --control-height: 2.5rem;
   --control-compact: 2rem;
@@ -41,6 +45,14 @@
     0 32px 64px -16px light-dark(rgb(24 25 27 / 0.34), rgb(0 0 0 / 0.78));
   --clip-bleed: 40px;
   --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' width='16' height='16'%3E%3Cpath fill='%23767b86' d='M8 11.2 2.8 6l.9-.9L8 9.4l4.3-4.3.9.9z'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gap-page: var(--space-4);
+    --gap-box: var(--space-3);
+    --pad-box: var(--space-4);
+  }
 }
 
 @media (max-width: 720px), (pointer: coarse) {
