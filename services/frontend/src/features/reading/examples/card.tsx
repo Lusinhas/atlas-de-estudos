@@ -1,8 +1,9 @@
 import type { Example } from "~/features/reading/publication";
+import { Resolution } from "~/features/reading/solution";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon, Icon, PanelSummary } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 
 interface Props {
   example: Example;
@@ -50,45 +51,6 @@ export function ExampleCard({ example, changed = false, formula = false }: Props
       )}
       <Resolution example={example} formula={formula} />
     </div>
-  );
-}
-
-function Resolution({ example, formula }: { example: Example; formula: boolean }) {
-  return (
-    <details className="st-summary disclosure">
-      <PanelSummary>
-        <span>Ver resolução e resposta</span>
-        <span>Recolher resolução</span>
-        <Icon name="down" size={16} />
-      </PanelSummary>
-      <div className="disclosure-content">
-        <div className="st-reasoning">
-          <ol className="st-steps">
-            {keyed(example.steps).map(({ key, value }) => (
-              <li key={key}>
-                <Prose
-                  compact
-                  text={
-                    formula && /^\\[A-Za-z]+|^[\w +*/().^-]+=/u.test(value)
-                      ? `\\[${value}\\]`
-                      : value
-                  }
-                />
-              </li>
-            ))}
-          </ol>
-          {example.notes?.map((note) => (
-            <Prose key={note} text={note} />
-          ))}
-          <div className="st-answer">
-            <h3 className="eyebrow">
-              <Icon name="correct" size={16} /> Resposta
-            </h3>
-            <RichText value={example.answer} />
-          </div>
-        </div>
-      </div>
-    </details>
   );
 }
 

@@ -1,10 +1,11 @@
 import { Notes } from "~/features/reading/notes";
 import type { Reading } from "~/features/reading/publication";
+import { Reveal } from "~/features/reading/solution";
 import { Assessment } from "~/features/reading/verification";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon, Icon, PanelSummary } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { Application } from "./application";
 import type { Progress } from "./progress";
 import { prompts } from "./prompts";
@@ -79,17 +80,13 @@ function Exercise({ task, data, path }: { task: Task; data: Reading; path: strin
           exercise
         />
         {task.solution.length > 0 && (
-          <details className="st-summary disclosure">
-            <PanelSummary>
-              <AtlasIcon name="lesson" size={16} />
-              <span>{task.answer ?? "Conferir o raciocínio"}</span>
-              <span>Recolher resposta</span>
-              <Icon name="down" size={16} />
-            </PanelSummary>
-            <div className="disclosure-content">
-              <RichText value={task.solution} inlineListItems />
-            </div>
-          </details>
+          <Reveal
+            open={task.answer ?? "Conferir o raciocínio"}
+            close="Recolher resposta"
+            icon="lesson"
+          >
+            <RichText value={task.solution} inlineListItems />
+          </Reveal>
         )}
       </div>
     </section>

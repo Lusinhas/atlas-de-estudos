@@ -1,3 +1,4 @@
 export { ExampleCard } from "./card";
 export { availableExamples, examplePages, workedPages } from "./choices";
-export { Opening, WorkedChapter } from "./worked";
+export { Opening } from "./opening";
+export { WorkedChapter } from "./worked";

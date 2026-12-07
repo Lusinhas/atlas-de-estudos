@@ -1,6 +1,6 @@
+import { Panel } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { AtlasIcon } from "~/ui/elements";
-import { Panel } from "./panel";
 
 interface Citation {
   title: string;

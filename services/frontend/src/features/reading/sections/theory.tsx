@@ -1,9 +1,10 @@
+import { partition } from "~/features/reading/content/chapters";
 import { Formulas, Terms } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
-import { ProsePage, readingPages } from "~/features/reading/sections";
 import { RichText } from "~/ui/content";
 import { AtlasIcon, Empty } from "~/ui/elements";
-import { partition } from "./chapters";
+import { readingPages } from "./pages";
+import { ProsePage } from "./prose";
 
 export function Theory({ data }: { data: Reading }) {
   const { lesson, study } = data;

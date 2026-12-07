@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { Exercises, type Progress, useProgress } from "~/features/reading/actions";
 import { Closing } from "~/features/reading/completion";
-import { Examples, Theory } from "~/features/reading/content";
+import { Examples } from "~/features/reading/content";
 import {
   type Mode,
   modesFor,
@@ -12,6 +12,7 @@ import {
 } from "~/features/reading/layout";
 import { Circuit, Interest } from "~/features/reading/pilots";
 import type { Reading } from "~/features/reading/publication";
+import { Theory } from "~/features/reading/sections";
 import { lessonLink } from "~/features/study/routing";
 import { GroupInlineMath } from "~/ui/content/prose";
 import { useReaderMode } from "./mode";

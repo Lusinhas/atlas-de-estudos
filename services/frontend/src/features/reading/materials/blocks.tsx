@@ -1,15 +1,7 @@
-import { useId } from "react";
 import type { Block, Study } from "~/features/reading/publication";
 import { keyed } from "~/ui/common/keys";
 import { Block as RichBlock } from "~/ui/content";
-import { Table } from "~/ui/content/objects";
-import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
-
-interface Heading {
-  title: string;
-  id: string;
-}
+import { Callout, Comparison, type Heading } from "./asides";
 
 export function ReadingText({
   blocks,
@@ -20,101 +12,8 @@ export function ReadingText({
 }) {
   return (
     <div className="rich">
-      {keyed(blocks).map(({ key, value }, i) => {
-        const next = blocks[i + 1];
-        const comparison =
-          value.type === "paragraph" &&
-          next?.type === "table" &&
-          typeof next.caption === "string";
-        if (comparison) {
-          return (
-            <Comparison key={key} description={value} table={next} heading={heading} />
-          );
-        }
-
-        if (
-          value.type === "table" &&
-          typeof value.caption === "string" &&
-          blocks[i - 1]?.type === "paragraph"
-        ) {
-          return null;
-        }
-
-        if (value.type === "table" && heading && value.caption === heading.title) {
-          return <Comparison key={key} table={value} heading={heading} />;
-        }
-
-        if (value.type === "callout") {
-          const recap = value.title?.match(/^Retomada:\s*(.+)$/i);
-          if (recap) {
-            return (
-              <aside className="st-material-recap" key={key}>
-                <header>
-                  <span className="st-glyph">
-                    <AtlasIcon name="compass" size={16} />
-                  </span>
-                  <div>
-                    <span className="eyebrow">Retomada</span>
-                    <strong>
-                      <Prose compact text={recap[1]} />
-                    </strong>
-                  </div>
-                </header>
-                <Prose text={value.text} />
-              </aside>
-            );
-          }
-
-          return (
-            <aside
-              className="st-material-note"
-              data-example={value.title === "Exemplo" || undefined}
-              key={key}
-            >
-              <strong>
-                <AtlasIcon
-                  name={value.title === "Exemplo" ? "lesson" : "notebook"}
-                  size={16}
-                />
-                <Prose compact text={value.title} />
-              </strong>
-              <Prose text={value.text} />
-            </aside>
-          );
-        }
-
-        return <RichBlock key={key} value={value} />;
-      })}
+      {keyed(blocks).map(({ key }, index) => part(key, blocks, index, heading))}
     </div>
-  );
-}
-
-function Comparison({
-  description,
-  table,
-  heading,
-}: {
-  description?: Block;
-  table: Block;
-  heading?: Heading;
-}) {
-  const id = useId();
-  const shared = heading?.title === table.caption ? heading : undefined;
-
-  return (
-    <section className="st-comparison">
-      {!shared && (
-        <h4 id={id}>
-          <Prose compact text={table.caption} />
-        </h4>
-      )}
-      {description && <RichBlock value={description} />}
-      <Table
-        item={{ ...table, caption: undefined }}
-        labelledBy={shared?.id ?? id}
-        rowHeaders
-      />
-    </section>
   );
 }
 
@@ -144,4 +43,31 @@ export function readingBlocks(blocks: Block[], guide: Study["formulaGuide"]) {
     JSON.stringify(table.rows) === JSON.stringify(guide.symbols);
 
   return [...blocks.slice(0, start), ...blocks.slice(end + Number(repeatsSymbols))];
+}
+
+function part(key: string, blocks: Block[], index: number, heading?: Heading) {
+  const value = blocks[index];
+  const next = blocks[index + 1];
+
+  if (value.type === "paragraph" && captioned(next)) {
+    return <Comparison key={key} description={value} table={next} heading={heading} />;
+  }
+
+  if (captioned(value) && blocks[index - 1]?.type === "paragraph") {
+    return null;
+  }
+
+  if (value.type === "table" && heading && value.caption === heading.title) {
+    return <Comparison key={key} table={value} heading={heading} />;
+  }
+
+  if (value.type === "callout") {
+    return <Callout key={key} value={value} />;
+  }
+
+  return <RichBlock key={key} value={value} />;
+}
+
+function captioned(block?: Block): block is Block {
+  return block?.type === "table" && typeof block.caption === "string";
 }

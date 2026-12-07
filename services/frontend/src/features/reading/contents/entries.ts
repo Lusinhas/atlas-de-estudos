@@ -1,6 +1,6 @@
 import { prompts } from "~/features/reading/actions/prompts";
+import { sourceAnchor } from "~/features/reading/completion";
 import { type Chapter, partition } from "~/features/reading/content/chapters";
-import { sourceAnchor } from "~/features/reading/materials";
 import type { Mode } from "~/features/reading/modes";
 import type { Reading } from "~/features/reading/publication";
 import { exampleEntries } from "./examples";

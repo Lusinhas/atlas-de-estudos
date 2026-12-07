@@ -1,5 +1,12 @@
 import { saveRecord } from "~/features/notebook/local";
 
+export interface Trial {
+  prediction: string;
+  volts: number;
+  ohms: number;
+  reason: string;
+}
+
 export const circuits = [
   {
     volts: 12,
@@ -21,13 +28,6 @@ export const circuits = [
 ];
 export const current = (volts: number, ohms: number) =>
   (volts / ohms).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
-
-export interface Trial {
-  prediction: string;
-  volts: number;
-  ohms: number;
-  reason: string;
-}
 
 export function record(id: string, round: number, trial: Trial) {
   return saveRecord("setting", `circuit:${id}:${round}`, {

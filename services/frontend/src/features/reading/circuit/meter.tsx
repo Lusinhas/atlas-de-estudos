@@ -1,4 +1,4 @@
-import { current } from "./experiment";
+import { current } from "~/features/reading/experiment";
 
 export function Meter({
   base,
@@ -59,30 +59,6 @@ export function Meter({
           </tr>
         </tbody>
       </table>
-    </>
-  );
-}
-
-export function Outcome({
-  matched,
-  reading,
-  next,
-}: {
-  matched: boolean;
-  reading: string;
-  next: () => void;
-}) {
-  return (
-    <>
-      <p className="notice" role="status">
-        {matched
-          ? "Sua previsão corresponde à situação proposta."
-          : "Compare sua previsão com as medidas da situação proposta."}{" "}
-        {reading}
-      </p>
-      <button type="button" className="button" onClick={next}>
-        Experimentar outro circuito
-      </button>
     </>
   );
 }
