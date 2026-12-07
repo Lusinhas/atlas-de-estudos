@@ -1,76 +1,118 @@
 :root {
-  --ink: #19275a;
-  --text: #203652;
-  --muted: #47577a;
-  --blue: #2648cc;
-  --border: #b5c9eb;
-  --shadow: #9db5de;
-  --display: "Atlas Incisa", Inter, sans-serif;
-  color: var(--ink);
-  font:
-    16px Inter,
-    system-ui,
-    sans-serif;
-  background: #edf3ff;
+  background: var(--canvas);
+  color: var(--text);
+  font: 400 var(--text-body) / var(--leading-ui) var(--font-text);
+  text-size-adjust: 100%;
+  accent-color: var(--accent);
+  scrollbar-color: var(--line-strong) var(--canvas);
+  -webkit-tap-highlight-color: transparent;
 }
-* {
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
+
 #atlas {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
 }
+
 main {
   flex: 1;
   min-width: 0;
 }
+
 main:focus {
   outline: none;
 }
-h1,
-h2,
-h3,
-h4,
-p,
-figure {
+
+:where(h1, h2, h3, h4, h5, p, figure, blockquote, dl, dd, ol, ul) {
   margin: 0;
 }
-h1,
-h2,
-h3 {
-  font-family: var(--display);
-  line-height: 1.08;
+
+:where(h1, h2) {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: var(--leading-display);
+  text-wrap: balance;
 }
-p {
-  line-height: 1.6;
+
+:where(h1) {
+  font-size: var(--display-l);
 }
+
+:where(h2) {
+  font-size: var(--display-s);
+}
+
+:where(h3, h4, h5) {
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+:where(p) {
+  line-height: var(--leading-read);
+  text-wrap: pretty;
+}
+
 a {
-  color: #284e91;
-  text-underline-offset: 3px;
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  transition: color var(--duration-quick) var(--ease-out);
 }
-button,
-input,
-textarea,
-select {
+
+a:hover {
+  color: var(--link-hover);
+}
+
+:where(button, input, textarea, select) {
   color: inherit;
   font: inherit;
 }
-button,
-summary {
+
+:where(button, summary, label[for], select) {
   cursor: pointer;
 }
-img {
+
+:where(img, svg, video, canvas) {
   vertical-align: middle;
+}
+
+img {
   max-width: 100%;
 }
+
 svg {
   flex-shrink: 0;
 }
+
+:where(code, kbd, samp, pre) {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+::selection {
+  background: var(--blue-500);
+  color: #fff;
+}
+
 .wrap {
-  width: min(1224px, calc(100% - 80px));
+  width: min(var(--page-width), 100% - 2 * var(--page-gutter));
   margin-inline: auto;
 }

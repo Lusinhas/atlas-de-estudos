@@ -1,44 +1,67 @@
 .skip {
-  position: absolute;
-  top: -6rem;
-  left: 1rem;
-  z-index: 100;
-  padding: 0.9rem 1.4rem;
-  border: 2px solid #29417d;
-  border-radius: 0.7rem;
-  background: white;
-  color: #152d90;
+  position: fixed;
+  z-index: 60;
+  top: var(--space-2);
+  left: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--select-ink);
+  background: var(--select);
+  color: var(--select-ink);
+  font: var(--weight-medium) var(--text-small) / 1.2 var(--font-mono);
+  text-decoration: none;
+  box-shadow: var(--depth-float);
+  translate: 0 calc(-100% - var(--space-4));
+  transition: translate var(--duration-base) var(--ease-out);
 }
-.skip:focus {
-  top: 0.7rem;
-}
+
 .skip:focus-visible {
-  outline: 3px solid #8c37c4;
-  outline-offset: 4px;
+  translate: 0;
 }
+
 :focus-visible {
-  outline: 3px solid #4366df;
-  outline-offset: 3px;
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }
-.mast :focus-visible {
-  outline-color: #bedcff;
+
+:focus:not(:focus-visible) {
+  outline: none;
 }
-@media (max-width: 720px) {
-  .wrap {
-    width: calc(100% - 36px);
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline-color: Highlight;
+  }
+
+  .button,
+  .tag,
+  .panel {
+    border-color: CanvasText;
   }
 }
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
-}
+
 @media (prefers-reduced-motion: reduce) {
-  #atlas *,
-  #atlas *::before,
-  #atlas *::after {
-    animation-duration: 0s;
-    transition-duration: 0s;
+  html {
     scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-iteration-count: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:focus-within {
+    scroll-behavior: smooth;
   }
 }

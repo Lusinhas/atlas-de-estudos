@@ -33,7 +33,6 @@ export function sectionSlide(from: number, to: number, distance: number) {
     return;
   }
 
-  // O caderno e a sincronização ocupam a mesma posição após as seções de estudo.
   return Math.min(to, sections.length) < Math.min(from, sections.length)
     ? -distance
     : distance;
@@ -63,11 +62,13 @@ export function Links({
   tools = false,
   editorial = true,
   account,
+  skip,
 }: {
   path: string;
   tools?: boolean;
   editorial?: boolean;
   account?: "account" | "login";
+  skip?: string;
 }) {
   const links: ReadonlyArray<readonly [string, string, string]> =
     tools && account
@@ -82,55 +83,22 @@ export function Links({
         : sections;
 
   return links.map(([href, label, icon]) => {
-    if (href === "/admin" && !editorial) {
+    if ((href === "/admin" && !editorial) || href === skip) {
       return null;
     }
 
     const active = path === href || path.startsWith(`${href}/`);
-    const sync = icon === "devices";
-    const login = icon === "login";
-
-    const content = (
-      <>
-        <AtlasIcon
-          name={icon}
-          size={tools ? 19 : 16}
-          compact={sync ? "sync" : undefined}
-        />
-        <span className="control-label">{label}</span>
-      </>
-    );
 
     return (
       <a
         href={href}
         key={href}
-        aria-label={label}
-        title={sync || login ? label : undefined}
-        className={icon}
+        className={`tab ${icon}`}
         aria-current={active ? "page" : undefined}
         data-section={tools ? undefined : icon}
       >
-        <span className="control-face">{content}</span>
-        {tools ? (
-          active && (
-            <>
-              <i className="selected-face" aria-hidden="true" />
-              <span className="control-face utility-ink" aria-hidden="true" inert>
-                {content}
-              </span>
-            </>
-          )
-        ) : (
-          <span className="section-window" inert aria-hidden="true">
-            <span
-              className={active ? "section-cut selected-face" : "section-cut"}
-              style={{ clipPath: `var(--section-${icon}-clip)` }}
-            >
-              <span className="control-face">{content}</span>
-            </span>
-          </span>
-        )}
+        <AtlasIcon name={icon} size={16} />
+        <span className="tab-label">{label}</span>
       </a>
     );
   });

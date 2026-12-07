@@ -1,18 +1,16 @@
 import { useId } from "react";
-import { Icon, usePress } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { illustrationCredit } from "~/ui/media";
 
 export function Credits() {
   const id = useId();
-  const trigger = usePress<HTMLButtonElement>(true);
   const title = `${id}-heading`;
 
   return (
     <div className="footer-credits">
       <button
         type="button"
-        className="footer-control footer-credit-trigger"
-        ref={trigger}
+        className="footer-link footer-credit-trigger"
         popoverTarget={id}
         aria-haspopup="dialog"
       >

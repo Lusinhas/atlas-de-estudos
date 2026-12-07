@@ -1,0 +1,90 @@
+.mast-menu > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-height);
+  padding: 0 var(--space-3);
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  color: var(--text);
+  font: var(--weight-medium) var(--text-small) / 1 var(--font-mono);
+  list-style: none;
+  box-shadow: var(--depth-key);
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    translate var(--duration-instant) var(--ease-out),
+    box-shadow var(--duration-instant) var(--ease-out);
+}
+
+.mast-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mast-menu > summary:active {
+  translate: 0 2px;
+  box-shadow: var(--depth-key-pressed);
+}
+
+.mast-menu[open] > summary {
+  background: var(--select);
+  color: var(--select-ink);
+  border-color: var(--select);
+}
+
+.mast-menu:not([open]) .menu-close,
+.mast-menu[open] .menu-open {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .mast-tools .tab {
+    min-width: var(--control-height);
+    min-height: var(--control-height);
+    justify-content: center;
+    border: 1px solid var(--line-strong);
+  }
+
+  .sections {
+    display: grid;
+    grid-template-rows: 0fr;
+    border-bottom-color: transparent;
+    transition:
+      grid-template-rows var(--duration-slow) var(--ease-out),
+      border-color var(--duration-slow) var(--ease-out);
+  }
+
+  .sections-sheet {
+    min-height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: visibility 0s var(--duration-slow);
+  }
+
+  .mast:has(.mast-menu[open]) .sections {
+    grid-template-rows: 1fr;
+    border-bottom-color: var(--line);
+  }
+
+  .mast:has(.mast-menu[open]) .sections-sheet {
+    visibility: visible;
+    transition-delay: 0s;
+  }
+
+  .sections-rail,
+  .sections-personal {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-1);
+    padding-block: var(--space-3);
+  }
+
+  .sections-personal {
+    border-top: 1px dashed var(--line-strong);
+  }
+
+  .sections .tab {
+    min-height: 44px;
+    font-size: var(--text-ui);
+  }
+}

@@ -1,0 +1,26 @@
+:root {
+  --font-text:
+    "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono:
+    "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --font-display: "Jersey 15", "IBM Plex Mono", ui-monospace, monospace;
+  --text-micro: 0.6875rem;
+  --text-small: 0.8125rem;
+  --text-ui: 0.9375rem;
+  --text-body: 1rem;
+  --text-read: 1.0625rem;
+  --text-lead: 1.125rem;
+  --text-title: 1.25rem;
+  --display-s: 1.6875rem;
+  --display-m: 2.53125rem;
+  --display-l: 3.375rem;
+  --display-xl: 5.0625rem;
+  --leading-display: 0.94;
+  --leading-tight: 1.25;
+  --leading-ui: 1.45;
+  --leading-read: 1.7;
+  --tracking-label: 0.07em;
+  --weight-medium: 500;
+  --weight-strong: 600;
+  --weight-bold: 700;
+}

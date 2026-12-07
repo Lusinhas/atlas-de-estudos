@@ -987,11 +987,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação e mostra a busca interativa ou o atalho de entrada conforme a sessão.
-- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho e os mecanismos de ordem e posicionamento da faixa de seções.
-- [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos na navegação.
-- [pointer.ts](../../services/frontend/src/ui/header/pointer.ts) — Conserva o realce do atalho pessoal sob o mouse ao trocar de página e o libera ao mover o ponteiro.
-- [rail.ts](../../services/frontend/src/ui/header/rail.ts) — Preserva a rolagem horizontal da faixa e alinha o item selecionado.
+- [header.tsx](../../services/frontend/src/ui/header/header.tsx) — Compõe as duas faixas de navegação, o botão **Menu** das telas estreitas e a busca interativa ou o atalho de entrada conforme a sessão.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, a ordem das seções, o deslizamento da seleção e o comportamento do menu.
+- [links.tsx](../../services/frontend/src/ui/header/links.tsx) — Define os destinos, a ordem das seções e os links pessoais exibidos como abas.
+- [marks.ts](../../services/frontend/src/ui/header/marks.ts) — Desliza a marca de seleção até a aba de destino assim que a navegação começa e a devolve se o pedido for cancelado.
+- [menu.ts](../../services/frontend/src/ui/header/menu.ts) — Fecha o menu móvel com Escape, com um toque fora do cabeçalho, ao voltar pelo histórico e ao alargar a tela.
 
 **[ui/interaction/](../../services/frontend/src/ui/interaction/)**
 

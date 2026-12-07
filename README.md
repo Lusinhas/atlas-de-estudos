@@ -43,6 +43,7 @@ Se esta é sua primeira instalação, comece pelo guia local. Quando já consegu
 | [API e Swagger](docs/guides/api.md) | Para testar uma consulta ao acervo e conferir os filtros, as respostas e a exigência de autenticação. |
 | [Especificação do produto](SPEC.md) | Para entender o comportamento das aulas, dos simulados, do caderno e da sincronização. |
 | [Arquitetura](ARCHITECTURE.md) | Para acompanhar uma requisição do navegador até os Workers e localizar os dados no D1, no R2 ou no próprio aparelho. |
+| [Sistema visual](docs/guides/design.md) | Para criar uma tela com os tokens de cor, tipografia, espaço e movimento e com os componentes compartilhados. |
 | [Testes e comparação visual](docs/guides/verification.md) | Para rodar um teste isolado, conferir as regiões que devem coincidir com a produção e entender o que o CI verifica antes da publicação. |
 | [Mapa do código para agentes](docs/agents/README.md) | Para localizar a implementação e os testes de um recurso a partir das árvores comentadas de arquivos. |
 | [Índice da documentação](docs/README.md) | Para navegar pelos guias, pelas instruções para agentes e pelas imagens usadas na documentação. |

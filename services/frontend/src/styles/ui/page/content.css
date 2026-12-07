@@ -1,0 +1,107 @@
+.rich {
+  color: var(--text-read);
+  line-height: var(--leading-read);
+  overflow-wrap: anywhere;
+}
+
+.rich > * + * {
+  margin-top: 1em;
+}
+
+.rich p + p {
+  margin-top: 0.85em;
+}
+
+.rich :is(h2, h3, h4) {
+  margin-top: 1.6em;
+  color: var(--text);
+}
+
+.rich h2 {
+  font-size: var(--display-s);
+}
+
+.rich :is(ul, ol) {
+  padding-left: 1.4em;
+}
+
+.rich li + li {
+  margin-top: 0.35em;
+}
+
+.rich li::marker {
+  color: var(--blue-300);
+}
+
+.rich strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.rich img {
+  display: block;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+.rich figure {
+  padding: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+
+.rich :is(figcaption, caption) {
+  padding: var(--space-2);
+  color: var(--text-faint);
+  font-size: 0.9em;
+}
+
+.rich figure figcaption {
+  color: #4b5670;
+}
+
+.rich :is(aside, blockquote) {
+  padding: var(--space-3) var(--space-5);
+  border-left: 3px solid var(--blue-400);
+  background: var(--raised);
+}
+
+.rich :is(.katex-display, .rich-table, pre) {
+  overflow: auto;
+}
+
+.rich pre {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.rich :not(pre) > code {
+  padding: 1px 5px;
+  border-radius: var(--radius-s);
+  background: var(--overlay);
+}
+
+.rich table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+
+.rich :is(th, td) {
+  padding: 0.55em 0.8em;
+  border: 1px solid var(--line-strong);
+  text-align: left;
+}
+
+.rich th {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.rich :is(th p, td p, li p:only-child) {
+  margin: 0;
+}

@@ -47,10 +47,10 @@ export function Missing({
   );
 
   return (
-    <div className="wrap page">
+    <div className="wrap page missing" data-status={status}>
       <Crumb {...(section ?? { label: title })} />
-      <header className="hero missing">
-        <div className="hero-copy">
+      <header className="masthead">
+        <div className="masthead-copy">
           <h1>{title}</h1>
           <p>{message}</p>
           <div className="actions">

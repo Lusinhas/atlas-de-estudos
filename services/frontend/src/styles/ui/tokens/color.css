@@ -1,0 +1,81 @@
+:root {
+  color-scheme: dark;
+  --canvas: #0c0f16;
+  --sunken: #080a10;
+  --surface: #121722;
+  --raised: #182030;
+  --overlay: #1f283b;
+  --line: #242d42;
+  --line-strong: #323d58;
+  --control-line: #5f6e95;
+  --shade: #04060a;
+  --paper: #f3f5fa;
+  --paper-ink: #182238;
+  --text: #e9edf5;
+  --text-soft: #b3bccf;
+  --text-read: #d3d9e6;
+  --text-faint: #8a94ab;
+  --text-disabled: #5d6780;
+  --blue-100: #dbe4ff;
+  --blue-200: #b4c6ff;
+  --blue-300: #86a3ff;
+  --blue-400: #6386ff;
+  --blue-500: #3459e8;
+  --blue-600: #2a4bcf;
+  --blue-700: #213ca8;
+  --blue-800: #182b73;
+  --blue-900: #111c45;
+  --accent: var(--blue-500);
+  --accent-hover: #4067f0;
+  --accent-press: var(--blue-600);
+  --accent-ink: #fff;
+  --accent-surface: var(--blue-900);
+  --link: var(--blue-300);
+  --link-hover: var(--blue-200);
+  --focus: #ffd24a;
+  --select: #f2f5fc;
+  --select-ink: #0c0f16;
+  --success: #4fd38a;
+  --success-surface: #0f2619;
+  --success-line: #22663f;
+  --warning: #ffc04d;
+  --warning-surface: #2a210d;
+  --warning-line: #7a5b17;
+  --danger: #ff7a7a;
+  --danger-surface: #2c1215;
+  --danger-line: #7d2c31;
+  --info: #5fcbf0;
+  --info-surface: #0c2230;
+  --info-line: #1f5a78;
+  --area-study: #5fcbf0;
+  --area-questions: #ffc04d;
+  --area-writing: #ff85cc;
+  --area-exams: #4fd38a;
+  --area-training: #b096ff;
+  --area-notebook: #86a3ff;
+  --area: var(--blue-300);
+}
+
+[data-area="study"] {
+  --area: var(--area-study);
+}
+
+[data-area="questions"] {
+  --area: var(--area-questions);
+}
+
+[data-area="writing"] {
+  --area: var(--area-writing);
+}
+
+[data-area="exams"] {
+  --area: var(--area-exams);
+}
+
+[data-area="training"] {
+  --area: var(--area-training);
+}
+
+[data-area="notebook"] {
+  --area: var(--area-notebook);
+}

@@ -1,0 +1,58 @@
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-10);
+  text-align: center;
+}
+
+.empty > p {
+  max-width: 48ch;
+  color: var(--text-soft);
+}
+
+[data-illustration] img {
+  image-rendering: pixelated;
+}
+
+.missing {
+  padding-block: var(--space-8) var(--space-12);
+}
+
+.missing .masthead {
+  border-bottom: 0;
+}
+
+.missing h1::before {
+  content: "ERRO ";
+  color: var(--danger);
+}
+
+.missing[data-status="404"] h1::before {
+  content: "404 ";
+  color: var(--warning);
+}
+
+.missing .actions {
+  margin-top: var(--space-4);
+}
+
+.reveal {
+  animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
+}
+
+.reveal:nth-child(2) {
+  animation-delay: 30ms;
+}
+
+.reveal:nth-child(3) {
+  animation-delay: 60ms;
+}
+
+.reveal:nth-child(4) {
+  animation-delay: 90ms;
+}
+
+.reveal:nth-child(n + 5) {
+  animation-delay: 120ms;
+}

@@ -222,11 +222,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [search/](../../services/frontend/src/styles/search/)
 
-- [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o campo de busca, o menu de sugestões, os filtros da página e os cartões de resultado.
-- [finder.css](../../services/frontend/src/styles/search/finder.css) — Estiliza o campo de busca, o atalho de teclado e a lupa, inclusive o controle que conduz ao login no acervo restrito.
+- [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o menu de sugestões, os filtros da página e os cartões de resultado.
 - [page.css](../../services/frontend/src/styles/search/page.css) — Distribui o formulário da página de busca e seus campos e muda o alinhamento dos filtros no celular.
 - [results.css](../../services/frontend/src/styles/search/results.css) — Organiza resultados por grupo e diferencia os cartões de questão, inclusive nos estados de foco e pressão.
-- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Posiciona o menu de sugestões e destaca a opção ativa do teclado e o acesso a todos os resultados.
+- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões em uma janela com sombra rígida, destaca a opção ativa em vídeo invertido e dá acesso a todos os resultados.
 
 ## [study/](../../services/frontend/src/styles/study/)
 
@@ -288,43 +287,65 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Reúne os estilos do documento, dos componentes, da navegação e de suas interações.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, o rodapé e as interações, antes das folhas de cada área.
 
-### [ui/components/](../../services/frontend/src/styles/ui/components/)
+### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
-- [index.ts](../../services/frontend/src/styles/ui/components/index.ts) — Carrega botões e campos, layout de página, adaptações móveis e formatação de conteúdo rico.
-- [content.css](../../services/frontend/src/styles/ui/components/content.css) — Apresenta conteúdo rico com tabelas, fórmulas KaTeX, imagens, citações e rolagem dos blocos largos.
-- [controls.css](../../services/frontend/src/styles/ui/components/controls.css) — Define estados de botões, grupos de ações e o aspecto compartilhado dos campos de formulário.
-- [mobile.css](../../services/frontend/src/styles/ui/components/mobile.css) — Adapta a abertura ilustrada, os painéis e as ações da página indisponível a telas estreitas.
-- [page.css](../../services/frontend/src/styles/ui/components/page.css) — Compõe a navegação por caminho, o banner, os painéis e os estados vazio e de página indisponível.
+- [index.ts](../../services/frontend/src/styles/ui/tokens/index.ts) — Carrega os tokens de cor, tipografia, espaço e movimento antes de qualquer regra que os consome.
+- [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define as superfícies azul-carvão, as linhas, os textos, a escala de azul, os estados e a cor de cada área de estudo exposta por `data-area`.
+- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans, IBM Plex Mono e Jersey 15 e a escala tipográfica, com títulos em múltiplos de 27 px.
+- [space.css](../../services/frontend/src/styles/ui/tokens/space.css) — Fixa espaçamentos, raios, largura da página, alturas de controle, relevos de tecla e de janela e o padrão pontilhado das transições.
+- [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas e durações e zera todas as durações quando a pessoa prefere movimento reduzido.
 
 ### [ui/document/](../../services/frontend/src/styles/ui/document/)
 
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
-- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo ao receber foco e respeita as preferências de movimento e os limites da página.
-- [base.css](../../services/frontend/src/styles/ui/document/base.css) — Define as cores do tema, a tipografia geral, o dimensionamento dos elementos e a largura do conteúdo.
-- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Inter normal e itálica e Atlas Incisa com pesos variáveis.
-- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Define as transições entre páginas e a faixa de carregamento da navegação e dos catálogos.
+- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica, IBM Plex Mono e Jersey 15 com troca imediata e intervalos Unicode latinos.
+- [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
+- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco âmbar, oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
+- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Define as transições entre documentos, a chegada direcional das seções, a faixa segmentada de carregamento e os quadros-chave compartilhados.
+
+### [ui/controls/](../../services/frontend/src/styles/ui/controls/)
+
+- [index.ts](../../services/frontend/src/styles/ui/controls/index.ts) — Carrega botões, campos, escolhas e etiquetas compartilhados.
+- [button.css](../../services/frontend/src/styles/ui/controls/button.css) — Desenha o botão em relevo de tecla e suas variantes principal, discreta, de perigo e compacta, com pressão que dispensa o deslocamento no movimento reduzido.
+- [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, seletores e áreas de texto o aspecto de poço rebaixado, com rótulos, dicas e estados inválido e desativado.
+- [choice.css](../../services/frontend/src/styles/ui/controls/choice.css) — Redesenha caixas de seleção, opções e interruptores com marca pixelada e transições de estado.
+- [tag.css](../../services/frontend/src/styles/ui/controls/tag.css) — Define etiquetas, indicadores de área, teclas, grupos de ações e rótulos de apoio.
+
+### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
+
+- [index.ts](../../services/frontend/src/styles/ui/surfaces/index.ts) — Carrega painéis, sobreposições, tabelas e mensagens de estado.
+- [panel.css](../../services/frontend/src/styles/ui/surfaces/panel.css) — Define painéis, janelas com barra de título e cartões que se erguem com sombra rígida ao receber o ponteiro.
+- [overlay.css](../../services/frontend/src/styles/ui/surfaces/overlay.css) — Anima a entrada e a saída das janelas modais e do fundo pontilhado e estiliza as dicas flutuantes.
+- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas, listas com divisórias e linhas de metadados em fonte monoespaçada.
+- [feedback.css](../../services/frontend/src/styles/ui/surfaces/feedback.css) — Desenha barras de progresso segmentadas, esqueletos de carregamento, avisos por tom e reticências animadas.
+
+### [ui/page/](../../services/frontend/src/styles/ui/page/)
+
+- [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
+- [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, divisão com coluna lateral, cabeçalhos de seção e colunas fixas.
+- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Compõe o caminho da página e a abertura com indicador de área, título pixelado, descrição e arte em janela.
+- [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios, as páginas de erro, a nitidez das ilustrações e a entrada escalonada de itens.
 
 ### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
 
 - [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega os estilos do rodapé.
-- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Organiza a marca e os atalhos nas larguras de computador e celular.
-- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Posiciona o painel de créditos e anima sua abertura e seu fechamento.
-- [motion.css](../../services/frontend/src/styles/ui/footer/motion.css) — Define o relevo dos controles e a transição do atalho ativo entre páginas.
+- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Abre o rodapé com uma transição pontilhada e organiza a marca e os links em uma linha ou em duas colunas.
+- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Ancora o painel de créditos ao botão e anima sua abertura e seu fechamento.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
-- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega as duas faixas do cabeçalho, os estados dos links e suas versões móveis e compactas.
-- [brand.css](../../services/frontend/src/styles/ui/header/brand.css) — Alinha a marca, seu subtítulo e a busca global na faixa superior do cabeçalho.
-- [compact.css](../../services/frontend/src/styles/ui/header/compact.css) — Abrevia os controles editoriais e do caderno e reduz o espaço da marca nos menores tamanhos de tela.
-- [links.css](../../services/frontend/src/styles/ui/header/links.css) — Alinha os atalhos de caderno e sincronização e destaca a seção ativa na segunda faixa de navegação.
-- [mobile.css](../../services/frontend/src/styles/ui/header/mobile.css) — Reposiciona busca, marca e atalhos do cabeçalho em tablets e celulares, antes dos ajustes mais compactos.
+- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a faixa da marca, as abas, o menu móvel e o campo de busca.
+- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Distribui marca, busca e atalhos pessoais na primeira faixa e reduz os atalhos ao caderno nas telas estreitas.
+- [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Desenha as abas e a marca de seleção em vídeo invertido que desliza até o destino durante a navegação.
+- [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas.
+- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito.
 
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 
-- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Aplica os estados interativos após a composição das faixas de navegação em `ui/index.ts`.
-- [controls.css](../../services/frontend/src/styles/ui/interaction/controls.css) — Desenha as faces dos controles do cabeçalho nos estados de seleção, passagem do ponteiro e pressão.
+- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Carrega os painéis expansíveis, a ação de limpar filtros e os avisos transitórios.
 - [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha.
 - [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos ativos ou rascunhos, anima sua entrada e respeita a preferência de movimento reduzido.
-- [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório, indica o foco e respeita áreas seguras e movimento reduzido.
+- [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório em janela com faixa de tom, contagem visual do tempo e saída lateral.

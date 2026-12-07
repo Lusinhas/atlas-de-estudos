@@ -1,0 +1,85 @@
+.progress {
+  height: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+}
+
+.progress > span {
+  display: block;
+  width: var(--value, 0%);
+  height: 100%;
+  background: repeating-linear-gradient(90deg, var(--area) 0 6px, transparent 6px 8px);
+  transition: width var(--duration-slow) var(--ease-out);
+}
+
+.skeleton {
+  border-radius: var(--radius-s);
+  background:
+    linear-gradient(90deg, transparent, rgb(255 255 255 / 0.06), transparent) no-repeat
+    -60% 0 / 60% 100%,
+    var(--raised);
+}
+
+.notice {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--info-line);
+  border-left-width: 3px;
+  border-radius: var(--radius-m);
+  background: var(--info-surface);
+  color: var(--text);
+  font-size: var(--text-small);
+}
+
+.notice.success {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+}
+
+.notice.warning {
+  border-color: var(--warning-line);
+  background: var(--warning-surface);
+}
+
+.notice.danger {
+  border-color: var(--danger-line);
+  background: var(--danger-surface);
+}
+
+.loading-dots::after {
+  content: "...";
+  display: inline-block;
+  width: 3ch;
+  overflow: hidden;
+  vertical-align: bottom;
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton {
+    animation: atlas-shimmer 1.4s var(--ease-in-out) infinite;
+  }
+
+  .loading-dots::after {
+    animation: atlas-dots 1.2s steps(4, end) infinite;
+  }
+}
+
+@keyframes atlas-shimmer {
+  to {
+    background-position: 160% 0;
+  }
+}
+
+@keyframes atlas-dots {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 4ch;
+  }
+}

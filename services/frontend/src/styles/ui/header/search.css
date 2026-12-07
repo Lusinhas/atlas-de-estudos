@@ -1,0 +1,101 @@
+.global-search {
+  min-width: 0;
+}
+
+.finder {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--control-height);
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  box-shadow: inset 0 2px 0 rgb(0 0 0 / 0.35);
+  transition: border-color var(--duration-quick) var(--ease-out);
+}
+
+.finder::before {
+  content: ">";
+  padding-inline: var(--space-3) var(--space-1);
+  color: var(--blue-300);
+  font: var(--weight-medium) var(--text-ui) / 1 var(--font-mono);
+}
+
+.finder:hover {
+  border-color: var(--blue-400);
+}
+
+.finder:focus-within {
+  border-color: var(--blue-300);
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.finder input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 var(--space-2) 0 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: var(--text-ui);
+  caret-color: var(--focus);
+  outline: none;
+}
+
+.finder input::placeholder {
+  color: var(--text-faint);
+  opacity: 1;
+}
+
+.finder input::-webkit-search-cancel-button {
+  filter: invert(0.75);
+}
+
+.finder kbd {
+  margin-right: var(--space-1);
+  padding: 1px 6px;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: var(--radius-s);
+  color: var(--text-faint);
+  font-size: var(--text-micro);
+}
+
+.finder > button {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  width: 38px;
+  border: 0;
+  border-left: 1px solid var(--line-strong);
+  background: none;
+  color: var(--text-soft);
+  transition:
+    color var(--duration-quick) var(--ease-out),
+    background-color var(--duration-quick) var(--ease-out);
+}
+
+.finder > button:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.finder-login {
+  gap: var(--space-2);
+  padding-inline: var(--space-3);
+  color: var(--text-soft);
+  font-size: var(--text-ui);
+  text-decoration: none;
+}
+
+.finder-login::before {
+  display: none;
+}
+
+@media (max-width: 940px) {
+  .finder kbd {
+    display: none;
+  }
+}

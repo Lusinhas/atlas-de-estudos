@@ -1,17 +1,10 @@
-import {
-  alignSelection,
-  carryHeaderPointer,
-  carryRailPosition,
-  paintSections,
-  sectionOrder,
-  sectionSlide,
-} from "~/ui/header";
+import { enhanceMenu, sectionOrder, sectionSlide, slideMarks } from "~/ui/header";
 
 import { rememberDeparture, takeDeparture } from "./arrival";
 
 export function entryMotion() {
-  carryHeaderPointer();
-  carryRailPosition();
+  slideMarks();
+  enhanceMenu();
 
   rememberDeparture();
   const root = document.documentElement;
@@ -34,7 +27,6 @@ export function entryMotion() {
   window.addEventListener("pageshow", ready);
 
   const before = takeDeparture();
-  paintSections(before);
 
   function arrive(source = before) {
     const distance = window.matchMedia("(max-width: 720px)").matches ? 16 : 36;
@@ -55,7 +47,6 @@ export function entryMotion() {
       main?.focus({ preventScroll: true });
     }
 
-    alignSelection(source);
     root.classList.add("arriving");
   }
 

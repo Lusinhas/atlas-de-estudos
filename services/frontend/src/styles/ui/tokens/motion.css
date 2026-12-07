@@ -1,0 +1,21 @@
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-step: steps(6, end);
+  --duration-instant: 80ms;
+  --duration-quick: 120ms;
+  --duration-base: 180ms;
+  --duration-slow: 260ms;
+  --duration-page: 280ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-instant: 0s;
+    --duration-quick: 0s;
+    --duration-base: 0s;
+    --duration-slow: 0s;
+    --duration-page: 0s;
+  }
+}
