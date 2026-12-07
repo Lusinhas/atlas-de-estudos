@@ -50,26 +50,17 @@ test.describe("instalação de acesso protegido", () => {
     expect(requests.filter((path) => path !== "/api/student/session")).toEqual([]);
 
     const login = await entry(page);
-    await expect(login.locator("svg")).toBeVisible();
     await login.click();
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     await page.getByRole("link", { name: "Voltar ao início" }).click();
     await expect(page).toHaveURL(`${site.origin}/`);
-    if ((page.viewportSize()?.width ?? 0) < 1024) {
-      await page.getByRole("button", { name: "Buscar no Atlas" }).click();
-    }
-
-    const search = page.getByRole("link", { name: "Entre para pesquisar no acervo" });
-    await search.focus();
-    await page.keyboard.press("Enter");
+    const preview = page
+      .getByRole("link", { name: /^Aulas/ })
+      .filter({ has: page.locator(".band-object") });
+    await preview.click();
     await expect(
       page.getByRole("button", { name: "Entrar", exact: true }),
     ).toBeVisible();
-    expect(new URL(page.url()).searchParams.get("next")).toBe("/busca");
-    await page.getByRole("link", { name: "Voltar ao início" }).click();
-
-    await page.getByRole("link", { name: "Explorar aulas" }).click();
-    await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
     expect(new URL(page.url()).searchParams.get("next")).toBe("/aulas");
   });
 

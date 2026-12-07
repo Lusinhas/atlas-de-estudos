@@ -9,7 +9,7 @@ O Atlas é uma plataforma de estudos para o vestibular, e sua interface tem a po
 | Conteúdo antes da moldura | O cabeçalho da página ocupa uma faixa curta e o conteúdo começa alto: até 230 px no computador e 200 px no celular. Prefira densidade legível a cartões vazios e ilustrações repetidas. |
 | Dois temas, um sistema | Cada token de cor tem um valor claro e um escuro em `light-dark()`. Nunca escreva uma cor literal numa folha de área, nem uma regra só para um tema. |
 | Profundidade discreta | O relevo vem das sombras em duas camadas dos tokens `--depth-*` e de bordas de 1 px, nunca de vidro, brilho ou degradê decorativo. |
-| Seleção legível | A navegação marca a página aberta com um fundo sutil (`--nav-current`) e peso maior. Os controles de escolha — segmentos, filtros, botões pressionados — usam o preenchimento `--select`. |
+| Seleção legível | A navegação marca a página aberta com um fundo sutil (`--nav-current`) e peso maior. Os controles de escolha — segmentos, filtros, abas locais e botões pressionados — usam o tom suave de destaque `--choice`, com texto `--choice-ink`, borda `--choice-line` e peso maior, nos dois temas. O preenchimento forte `--select` fica reservado ao que é marca por significado, como a bolha do cartão-resposta nas alternativas, e à dica do trilho. |
 | Entrar rápido, voltar devagar | Estados engajados chegam em 80 ms e voltam ao repouso em 280 ms. Superfícies se desenrolam na entrada e se recolhem na saída. |
 | Disciplina tipográfica | Dois pesos por tela: 400 na leitura e na navegação, 500 ou 600 nos controles e títulos. Um único título grande por tela. |
 | Identidade com restrição | Um recurso de estudo por tela: a letra do cartão-resposta na alternativa, o número da questão, o marca-texto no título do Início, a correção em vermelho, o carimbo de **Concluída**. Nunca empilhe esses recursos. |
@@ -26,7 +26,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/` e as cores de área
 | Azul | `--blue-100` a `--blue-900`, `--accent`, `--accent-surface`, `--accent-line`, `--link` | Ações, links e realces. A escala está ordenada por contraste com o fundo: 100 a 300 servem a texto, 400 a 700 a preenchimentos e 800 e 900 a fundos tingidos. |
 | Estados | `--success`, `--warning`, `--danger`, `--info` com as variantes `-surface` e `-line` | Correção, avisos e erros. |
 | Áreas | `--area`, `--area-surface`, `--area-line`, `--area-solid` com `data-area="study"`, `questions`, `writing`, `exams`, `training` ou `notebook` | Indicador da seção em cabeçalhos, etiquetas e progresso. A cor de cada área é legível como texto nos dois temas. |
-| Seleção | `--select`, `--select-ink`, `--nav-current`, `--highlight`, `--focus` | Preenchimento dos controles de escolha, fundo da navegação atual, marca-texto da seleção de texto e anel de foco. |
+| Seleção | `--choice`, `--choice-ink`, `--choice-line`, `--nav-current`, `--select`, `--select-ink`, `--highlight`, `--focus` | Escolha marcada em tom suave de destaque, fundo da navegação atual, preenchimento forte reservado às marcas de cartão-resposta e à dica do trilho, marca-texto da seleção de texto e anel de foco. |
 | Papel | `--paper`, `--paper-raised`, `--paper-sunken`, `--paper-line`, `--paper-ink` | Figuras e diagramas desenhados para fundo claro em qualquer tema. |
 | Profundidade | `--edge`, `--depth-rest`, `--depth-key`, `--depth-key-hover`, `--depth-key-pressed`, `--depth-raise`, `--depth-float`, `--depth-modal` | Repouso das superfícies, controles, passagem do ponteiro, pressão, cartões erguidos, menus e janelas. |
 | Moldura | `--bar-height`, `--side`, `--sticky-top`, `--page-width`, `--page-gutter`, `--measure`, `--clip-bleed` | Altura da barra, largura do menu lateral, topo das colunas fixas, medida da página e folga dos recortes. |
@@ -74,6 +74,23 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 - **Foco imediato.** O anel aparece inteiro no primeiro quadro e só afina de 4 para 2 px, por `snapFocus`.
 - Com `prefers-reduced-motion: reduce` todas as durações valem zero. O botão **Pausar animações** marca a raiz com `data-motion="paused"`: toda animação em laço nova precisa declarar a pausa em `styles/ui/status/pause.css`.
 
+## Caixas de conteúdo
+
+Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as caixas.
+
+- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. A originalidade está no cabeçalho: uma faixa rebaixada com um traço curto na cor da área no canto superior, no lugar de mais uma sombra genérica. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
+- `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
+- Agrupe caixas com `.sheet-stack`. Dentro de uma caixa, separe grupos com `.sheet-divider`, nunca com outra caixa: só um nível de aninhamento.
+- A hierarquia é: caixa principal do conteúdo, caixas secundárias da coluna lateral e do material relacionado, e grupos divididos por fios dentro de uma caixa.
+
+## Dados e metadados
+
+- Não encadeie fatos com pontos numa linha só. Agrupe por significado com `.facts` (ou `.fact` para um único dado): cada item traz um rótulo curto e um valor, em posições previsíveis.
+- `.meta` continua servindo às linhas simples de metadados, agora separadas por espaço, sem o ponto decorativo, e sempre com algarismos tabulares.
+- A linha de metadados do cabeçalho de página mostra cada fato numa etiqueta discreta.
+- Ações nunca entram na linha de dados: use `.action-row` logo depois do conteúdo.
+- A referência de uma prova ou de um caderno vira um bloco próprio com `.reference`, no espírito do cabeçalho do caderno de questões.
+
 ## Componentes compartilhados
 
 | Classe ou componente | Quando usar |
@@ -86,7 +103,9 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 | Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
 | `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
-| `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos. Use a janela quando o grupo tiver um título funcional. |
+| `.sheet`, `.sheet-head`, `.sheet-body`, `.sheet-foot`, `.sheet-label`, `.sheet-number`, `.sheet-divider`, `.sheet-stack` | Caixa de conteúdo com cabeçalho, corpo e rodapé. Variantes `.reading` e `.quiet`. |
+| `.facts`, `.fact`, `.reference`, `.action-row` | Dados rotulados, referência de prova e linha de ações. |
+| `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos simples. Use a janela quando o grupo tiver um título funcional. |
 | `.card`, `a.card` | Itens navegáveis soltos. |
 | `.board`, `.board-head`, `.board-title`, `.board-row`, `.board-stack`, `.row-link` | Painel de lista compartilhado e a linha navegável que o preenche. |
 | `.table`, `.meta` | Tabelas densas e metadados em linha. |

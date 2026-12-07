@@ -34,9 +34,9 @@ export function entries(access?: Access): Question[] {
     [
       "devices",
       "Como uso o caderno em outro aparelho?",
-      "Abra “Sincronizar aparelhos” e crie seu cofre. Guarde a frase gerada e use-a no outro aparelho para recuperar o seu caderno.",
-      "Sincronizar aparelhos",
-      "/sincronizar",
+      "Entre com a sua conta no outro aparelho. O caderno acompanha a conta, com as anotações, as respostas e o progresso.",
+      "Abrir meu caderno",
+      "/caderno",
     ],
     [
       "essay",

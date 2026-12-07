@@ -23,8 +23,11 @@
 .strip-field > select {
   flex: 1 1 auto;
   width: 100%;
+  min-width: 8rem;
   min-height: 44px;
   border-radius: 0 var(--radius-m) var(--radius-m) 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .strip-field:hover > span {

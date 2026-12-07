@@ -22,6 +22,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         title={places.library.label}
         description={description}
         eyebrow={category && (category.name || category.area)}
+        icon="stack"
         art={category && <Emblem sources={[category.icon]} size={64} decorative />}
       />
       <Filter url={url} params={filters} facets={data.facets} area={area} />

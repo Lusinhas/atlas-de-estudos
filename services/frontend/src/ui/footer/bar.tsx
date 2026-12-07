@@ -23,7 +23,6 @@ const columns: readonly Column[] = [
       ["/caderno/revisao", "Revisão espaçada"],
       ["/caderno/erros", "Caderno de erros"],
       ["/caderno/sem-rede", "Estudar sem rede"],
-      ["/sincronizar", "Sincronizar aparelhos"],
     ],
   ],
 ];
@@ -64,7 +63,7 @@ export function Footer({ path }: { path: string }) {
         </nav>
       </div>
       <div className="wrap footer-strip">
-        <p>Atlas de Estudos</p>
+        <p>Atlas de estudos</p>
         <nav aria-label="Sobre o Atlas">
           {strip.map(([href, label]) => (
             <Link key={href} href={href} label={label} current={href === current} />

@@ -48,11 +48,11 @@ test("a área escolhida troca o rótulo e a arte da abertura pela categoria", ()
   expect(html).toContain('<a class="chip" aria-current="true" href="/aulas">');
 });
 
-test("sem área escolhida, a abertura fica sem arte e sem rótulo de área", () => {
+test("sem área escolhida, a abertura mostra o ícone da biblioteca sem rótulo de área", () => {
   const html = render("");
 
   expect(html).not.toContain('class="eyebrow signal"');
-  expect(html).not.toContain('class="masthead-art"');
+  expect(html).toContain('data-scene="stack"');
   expect(html).not.toContain("/art/");
   expect(html).toContain('<a class="chip" aria-current="true" href="/aulas">');
 });
@@ -61,7 +61,7 @@ test("uma chave herdada no parâmetro de área equivale a uma área desconhecida
   const unknown = render("?area=desconhecida");
 
   expect(unknown).not.toContain('class="eyebrow signal"');
-  expect(unknown).not.toContain('class="masthead-art"');
+  expect(unknown).toContain('data-scene="stack"');
   expect(unknown).toContain("Nenhum curso encontrado nesta seleção.");
 
   for (const key of ["constructor", "__proto__", "toString", "hasOwnProperty"]) {

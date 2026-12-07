@@ -59,6 +59,10 @@
     overflow: visible;
   }
 
+  .side-tools {
+    margin-top: var(--space-4);
+  }
+
   .side-extra {
     display: block;
     margin-top: var(--space-4);
@@ -73,10 +77,6 @@
   .side .menu-item,
   .side .tab {
     min-height: 44px;
-  }
-
-  .side-fold {
-    display: none;
   }
 
   .side-more {
