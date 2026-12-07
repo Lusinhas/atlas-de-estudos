@@ -20,7 +20,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/`. Não escreva cores
 | --- | --- | --- |
 | Superfícies | `--canvas`, `--sunken`, `--surface`, `--raised`, `--overlay` | Fundo da página, poços de campo, painéis, menus e realce de passagem. |
 | Linhas | `--line`, `--line-strong`, `--control-line` | Divisórias, bordas de painel e bordas de controle com contraste de 3:1. |
-| Texto | `--text`, `--text-read`, `--text-soft`, `--text-faint`, `--text-disabled` | Títulos, leitura longa, apoio, metadados e estados inativos. |
+| Texto | `--text`, `--text-read`, `--text-soft`, `--text-faint`, `--text-disabled` | Cores de títulos, leitura longa, apoio, metadados e estados inativos. O prefixo `--text-` é reservado às cores. |
 | Azul | `--blue-100` a `--blue-900`, `--accent`, `--link` | Ações principais, links e realces. |
 | Estados | `--success`, `--warning`, `--danger`, `--info` e as variantes `-surface` e `-line` | Correção, avisos e erros. |
 | Áreas | `--area` com `data-area="study"`, `questions`, `writing`, `exams`, `training` ou `notebook` | Indicador da seção em aberturas, etiquetas e progresso. |
@@ -34,8 +34,10 @@ As áreas seguem a navegação: Aulas em ciano, Questões em âmbar, Redações 
 | Papel | Família | Tamanhos |
 | --- | --- | --- |
 | Títulos `h1` e `h2`, marca e números de destaque | Jersey 15 (`--font-display`) | 27, 54 e 81 px no computador. O desenho tem 27 pixels por eme, e esses múltiplos mantêm cada pixel inteiro. No celular, use 40,5 px no `h1`. |
-| Texto, botões e `h3` | IBM Plex Sans (`--font-text`) | 15 px nos controles, 16 px na interface e 17 px na leitura. |
-| Abas, rótulos, metadados, teclas e números | IBM Plex Mono (`--font-mono`) | 11 a 13 px. Rótulos usam caixa alta e espaçamento `--tracking-label`. |
+| Texto, botões e `h3` | IBM Plex Sans (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
+| Abas, rótulos, metadados, teclas e números | IBM Plex Mono (`--font-mono`) | `--size-micro` (11 px) e `--size-small` (13 px). Rótulos usam caixa alta e espaçamento `--tracking-label`. |
+
+Os tamanhos de texto usam o prefixo `--size-`: `micro`, `small`, `ui`, `body`, `read`, `lead` e `title`. Os títulos usam `--display-s`, `--display-m`, `--display-l` e `--display-xl`.
 
 ### Espaço, forma e profundidade
 
@@ -70,10 +72,17 @@ Use `--ease-out` para entradas e respostas, `--ease-in` para saídas curtas e `-
 | `.list`, `.list-row`, `.table`, `.meta` | Coleções densas e metadados em linha. |
 | `.progress`, `.skeleton`, `.notice`, `.loading-dots` | Progresso, carregamento e mensagens de estado. |
 | `<dialog>` | Confirmações. A abertura e o fechamento já são animados. |
-| `PageHeader` em `~/ui/elements` | Abertura de toda página, com `area`, `eyebrow`, descrição e arte opcional. |
+| `PageHeader` em `~/ui/elements` | Abertura de toda página, com `area`, `eyebrow`, descrição e arte opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
 | `Crumb` em `~/ui/common` e `.crumb` | Caminho da página, sempre antes da abertura. |
 | `.section-head`, `.stack`, `.grid`, `.split`, `.sticky` | Estrutura das seções e colunas laterais. |
 | `.empty`, `.reveal`, `.rich` | Estados vazios, entrada escalonada de listas e conteúdo do acervo. |
+
+## Ícones
+
+- Use `Icon` ou `AtlasIcon` de `~/ui/elements` com os nomes do vocabulário compartilhado. Os desenhos ocupam uma grade de 16 px feita de retângulos inteiros.
+- Peça os tamanhos 16 ou 32. Outros valores são ajustados para o múltiplo de 16 mais próximo, e o desenho nunca é reduzido.
+- A cor vem de `currentColor`. Não aplique largura, altura nem preenchimento ao `svg`: para criar uma tecla, envolva o ícone em outro elemento ou use `box-sizing: content-box`.
+- Gire ícones apenas em múltiplos de 90 graus, como na seta das perguntas frequentes.
 
 ## Ilustrações
 
@@ -82,10 +91,16 @@ O build converte cada obra do catálogo de stickers em arte pixelada de 128 px, 
 ## Responsividade e acessibilidade
 
 - A página tem até 1320 px de largura com margens de 16 a 40 px. Os pontos de quebra usados são 480, 720, 860, 960 e 1320 px.
-- A partir de 860 px o cabeçalho mostra as duas faixas. Abaixo disso, as seções ficam no botão **Menu**.
-- Alvos de toque têm pelo menos 44 px nas telas estreitas.
+- A partir de 861 px o cabeçalho mostra as duas faixas. Abaixo disso, as seções ficam no botão **Menu**.
+- Alvos de toque têm pelo menos 44 px nas telas estreitas e com ponteiro de toque. Os controles compartilhados já usam `--control-height` e `--control-compact` com esse valor nesses casos.
 - Textos atendem a WCAG 2.2 AA em todas as superfícies. Bordas de controle usam `--control-line`.
 - Todo controle mostra o foco âmbar de 2 px. Não remova o contorno sem oferecer outro indicador.
+
+## Restrições do build
+
+- O empacotador converte `:is()` em `:-webkit-any()`, que o Chromium conta como uma classe. Não use `:is()` com seletores de elemento em regras que competem por estado, como passagem do ponteiro e seleção. Escreva a lista de seletores por extenso.
+- O analisador de CSS do empacotador rejeita `@container scroll-state(...)`. Não há estilo para elementos fixos em estado de rolagem.
+- Cada pasta de `styles/` vira uma folha própria. Uma seção só recebe as folhas listadas em `application/routing/section.ts`; ao criar estilos usados por outra seção, inclua a pasta no grupo dela.
 
 ## Evite
 
