@@ -137,7 +137,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **training/**
         - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica o número, o título completo e a duração abaixo do título de cada aula no treino, com abertura por toque ou teclado e preservação do progresso.
         - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a leitura da referência da prova e do título da questão, a abertura por teclado e a conclusão reversível no treino.
-        - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa a troca de etapa de treino com o teclado, a preservação do progresso e o seletor em cores forçadas.
+        - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa a lista de etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso e o destaque em cores forçadas.
   - **platform/**
 
     - **alerts/**

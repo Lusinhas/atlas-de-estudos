@@ -1,20 +1,29 @@
 import { amount, type Course } from "~/features/study/course";
+import { Line } from "~/features/study/layout";
 import type { Stage } from "~/features/training/stages";
 
 interface Props {
   path: string;
   track: Course;
-  stage?: Stage;
+  stage: Stage;
   stages: Stage[];
   done: number;
 }
 
 export function Overview({ path, track, stage, stages, done }: Props) {
-  const total = track.itemCount ?? 0;
+  return (
+    <section className="st-overview" aria-label="Progresso e etapas">
+      <Progress total={track.itemCount ?? 0} done={done} />
+      <Stages path={path} stage={stage} stages={stages} />
+    </section>
+  );
+}
+
+function Progress({ total, done }: { total: number; done: number }) {
   const share = total ? Math.min(100, Math.round((done / total) * 100)) : 0;
 
   return (
-    <section className="strip st-overview" aria-label="Progresso e etapas">
+    <div className="strip">
       <div className="st-progress">
         <strong className="st-share" aria-hidden="true">
           {share}%
@@ -27,21 +36,31 @@ export function Overview({ path, track, stage, stages, done }: Props) {
           <b>{done}</b> de {amount(total, "atividade", "atividades")}
         </span>
       </div>
-      <label className="strip-field st-choice">
-        <span>Escolher etapa</span>
-        <select
-          value={`${path}?etapa=${stage?.slug}`}
-          onChange={(event) => {
-            location.href = event.currentTarget.value;
-          }}
-        >
-          {stages.map((entry, index) => (
-            <option key={entry.id} value={`${path}?etapa=${entry.slug}`}>
-              {index + 1}. {entry.title}
-            </option>
-          ))}
-        </select>
-      </label>
-    </section>
+    </div>
+  );
+}
+
+function Stages({ path, stage, stages }: Omit<Props, "track" | "done">) {
+  return (
+    <nav className="st-panel" aria-labelledby="training-stages">
+      <header className="st-bar">
+        <h2 id="training-stages">Etapas do treino</h2>
+        <p>{amount(stages.length, "etapa", "etapas")}</p>
+      </header>
+      <ol className="st-rows">
+        {stages.map((entry, index) => (
+          <li key={entry.id}>
+            <Line
+              href={`${path}?etapa=${entry.slug}`}
+              marker={index + 1}
+              title={entry.title}
+              facts={[amount(entry.items?.length, "atividade", "atividades")]}
+              cue={entry === stage ? "Etapa atual" : "Abrir etapa"}
+              current={entry === stage}
+            />
+          </li>
+        ))}
+      </ol>
+    </nav>
   );
 }

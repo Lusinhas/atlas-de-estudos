@@ -1,49 +1,55 @@
 import { expect, type Locator } from "@playwright/test";
 import { test } from "~/platform/hosting/site";
 
-test("a escolha de etapa acompanha o progresso e responde ao teclado", async ({
+test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", async ({
   page,
   site,
 }) => {
   const db = await site.host.getD1Database("DB", "atlas-backend");
   await db
     .prepare(`
-        INSERT INTO training_stages (id, track_id, slug, title, position, created_at)
-        VALUES ('escala', 'trilha', 'escala', 'Escala e proporção', 2, CURRENT_TIMESTAMP)
-      `)
+      INSERT INTO training_stages (id, track_id, slug, title, position, created_at)
+      VALUES (
+          'escala', 'trilha', 'escala', 'Escala e proporção', 2, CURRENT_TIMESTAMP
+      )
+    `)
     .run();
   await page.goto(new URL("/treinos/matematica", site.origin).href);
 
-  const choice = page.getByRole("combobox", { name: "Escolher etapa" });
+  const stages = page.getByRole("navigation", { name: "Etapas do treino" });
+  const first = stages.getByRole("link", { name: /^Medição/ });
+  const second = stages.getByRole("link", { name: /^Escala e proporção/ });
   const progress = page.getByRole("progressbar", { name: "Seu progresso" });
-  await expect(choice.getByRole("option")).toHaveCount(2);
+  await expect(stages.getByRole("link")).toHaveCount(2);
+  await expect(first).toHaveAttribute("aria-current", "page");
+  await expect(second).not.toHaveAttribute("aria-current");
   await page
     .getByRole("button", { name: /^Concluir:/ })
     .first()
     .click();
   await expect(progress).toHaveAttribute("value", "1");
 
-  const field = await bounds(choice);
+  const row = await bounds(second);
   const bar = await bounds(progress);
-  expect(field.height).toBeGreaterThanOrEqual(44);
+  expect(row.height).toBeGreaterThanOrEqual(44);
+  expect(bar.y + bar.height).toBeLessThan(row.y);
 
-  if ((page.viewportSize()?.width ?? 0) <= 720) {
-    expect(bar.y + bar.height).toBeLessThan(field.y);
-  } else {
-    expect(bar.x + bar.width).toBeLessThan(field.x);
-  }
-
-  await choice.focus();
-  await choice.press("ArrowDown");
+  await first.focus();
+  await page.keyboard.press("Tab");
+  await page.keyboard.press("ArrowDown");
+  await expect(second).toBeFocused();
+  await expect(page).toHaveURL(/\/treinos\/matematica$/);
+  await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/\?etapa=escala$/);
-  await expect(page.getByRole("heading", { name: "Escala e proporção" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { level: 2, name: "Escala e proporção" }),
+  ).toBeVisible();
+  await expect(second).toHaveAttribute("aria-current", "page");
   await expect(progress).toHaveAttribute("value", "1");
 
   await page.emulateMedia({ forcedColors: "active" });
-  await expect(choice).toHaveCSS("appearance", "auto");
-  await expect(choice).toHaveCSS("background-image", "none");
-  await choice.focus();
-  await choice.press("ArrowUp");
+  await expect(second).toHaveCSS("outline-style", "solid");
+  await first.click();
   await expect(page).toHaveURL(/\?etapa=medicao$/);
 });
 

@@ -70,11 +70,12 @@ Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da le
 
 ## Estratégias, treinos e treino surpresa
 
-As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
+As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha, o painel **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
 
 - [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs)
 - [Diretório de treinos](../../services/frontend/src/features/training/directory/)
 - [Etapas no frontend](../../services/frontend/src/features/training/stages/)
+- [Página da trilha e lista de etapas](../../services/frontend/src/features/training/track/)
 - [Passos do caminho](../../services/frontend/src/features/study/routing/trail.ts)
 - [Composição no backend](../../services/backend/src/features/study/training/)
 

@@ -458,7 +458,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [actions.css](../../services/frontend/src/styles/study/training/actions.css) — Define o link do destino da atividade com seta e o botão de conclusão, com o ícone sempre visível, o estado concluído em verde e o carimbo só depois de um clique.
 - [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Organiza as linhas de atividade agrupadas com ícone, número que fica verde ao concluir, título, duração e ações.
 - [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do painel do treino surpresa, dispõe as questões e a última linha com a correção e colore o retorno geral.
-- [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Organiza a faixa de progresso com porcentagem pixelada, barra tracejada nativa em cores forçadas e contagem e a escolha de etapa, empilhadas no celular.
+- [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Empilha a faixa de progresso e o painel de etapas, organiza a porcentagem pixelada, a barra tracejada nativa em cores forçadas e a contagem, e inverte as cores da etapa aberta com anel escuro sob o foco.
 
 ### [study/verification/](../../services/frontend/src/styles/study/verification/)
 
