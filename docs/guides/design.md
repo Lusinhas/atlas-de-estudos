@@ -25,7 +25,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/`. Não escreva cores
 | Estados | `--success`, `--warning`, `--danger`, `--info` e as variantes `-surface` e `-line` | Correção, avisos e erros. |
 | Áreas | `--area` com `data-area="study"`, `questions`, `writing`, `exams`, `training` ou `notebook` | Indicador da seção em aberturas, etiquetas e progresso. |
 | Papel | `--paper`, `--paper-raised`, `--paper-sunken`, `--paper-line`, `--paper-line-soft`, `--paper-shade`, `--paper-ink`, `--paper-ink-soft` | Faixas claras, figuras e diagramas desenhados para fundo claro. |
-| Brilho | `--glow-title`, `--glow-led` | Brilho de fósforo nos títulos de exibição e nos indicadores LED, sempre na cor da área. |
+| Brilho | `--glow-title`, `--glow-led` | Brilho de fósforo nos títulos de exibição, na cor da área, e nos indicadores LED, na cor do próprio indicador: defina `color` no indicador e use `background: currentColor`. |
 | Apoio | `--well-shadow`, `--backdrop`, `--backdrop-dots`, `--shimmer`, `--select-ink-soft`, `--danger-hover` | Poços dos campos, fundo das janelas modais, esqueletos, texto de apoio sobre a seleção e passagem do ponteiro em ações de perigo. |
 | Seleção | `--select`, `--select-ink`, `--focus` | Vídeo invertido e anel de foco âmbar. |
 

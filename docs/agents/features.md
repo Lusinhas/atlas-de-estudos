@@ -77,7 +77,7 @@ As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de c
 - [Etapas no frontend](../../services/frontend/src/features/training/stages/)
 - [Composição no backend](../../services/backend/src/features/study/training/)
 
-O treino surpresa usa itens publicados da disciplina. O sorteio só acontece quando o estudante chega a uma aula diretamente de outra aula da mesma aba. Como o site envia `Referrer-Policy: no-referrer`, o navegador compara a entrada de origem da Navigation API com a saída registrada pela página anterior e, sem essa API, aceita a saída gravada desde o início da navegação atual. O navegador registra a atividade em curso e controla a continuidade ou a pausa com o estado local. A preparação offline consulta esse estado quando precisa preservar a sequência de um treino surpresa.
+O treino surpresa usa itens publicados da disciplina. O sorteio só acontece quando o estudante chega a uma aula diretamente de outra aula do mesmo curso, na mesma aba; a trilha compara o curso do endereço de saída com o da aula de chegada. Como o site envia `Referrer-Policy: no-referrer`, o navegador compara a entrada de origem da Navigation API com a saída registrada pela página anterior e, sem essa API, aceita a saída gravada desde o início da navegação atual. O navegador registra a atividade em curso e controla a continuidade ou a pausa com o estado local. A preparação offline consulta esse estado quando precisa preservar a sequência de um treino surpresa.
 
 - [Sorteio e sessão do treino](../../services/frontend/src/features/training/attempt/)
 - [Apresentação do desafio](../../services/frontend/src/features/training/challenge/)
