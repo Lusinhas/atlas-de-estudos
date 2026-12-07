@@ -47,7 +47,7 @@ Verificação direcionada. Confira seleção, foco e atalhos no navegador e trec
 A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend monta o curso com aulas dos módulos, vínculos editoriais e ordem de estudo. A grade distingue etapas e complementos. O leitor usa essa organização para os vizinhos da sequência. Evite derivar uma segunda sequência no navegador ao alterar os cartões ou os vínculos. O catálogo sem aulas publicadas pode mostrar os filtros e os estados vazios, e um endereço sem material retorna conteúdo ausente.
 
 - [Catálogo de aulas](../../services/frontend/src/features/study/catalog/)
-- [Grade e etapas](../../services/frontend/src/features/study/course/)
+- [Grade e etapas](../../services/frontend/src/features/study/curriculum/)
 - [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
 - [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
@@ -63,7 +63,7 @@ O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A 
 Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida.
 
 - [Navegação Rust](../../services/backend/tests/catalog/navigation.rs)
-- [Jornada do leitor](../../tests/suites/features/study/reader.spec.ts)
+- [Jornadas do leitor](../../tests/suites/features/study/reader/)
 
 ## Estratégias, treinos e treino surpresa
 
@@ -74,15 +74,17 @@ As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de c
 - [Etapas no frontend](../../services/frontend/src/features/training/stages/)
 - [Composição no backend](../../services/backend/src/features/study/training/)
 
-O treino surpresa usa itens publicados da disciplina. O navegador registra a atividade em curso e controla a continuidade ou a pausa com o estado local. A preparação offline consulta esse estado quando precisa preservar a sequência de um treino surpresa.
+O treino surpresa usa itens publicados da disciplina. O sorteio só acontece quando o estudante chega a uma aula diretamente de outra aula da mesma aba. Como o site envia `Referrer-Policy: no-referrer`, o navegador compara a entrada de origem da Navigation API com a saída registrada pela página anterior e, sem essa API, aceita a saída gravada desde o início da navegação atual. O navegador registra a atividade em curso e controla a continuidade ou a pausa com o estado local. A preparação offline consulta esse estado quando precisa preservar a sequência de um treino surpresa.
 
 - [Sorteio e sessão do treino](../../services/frontend/src/features/training/attempt/)
 - [Apresentação do desafio](../../services/frontend/src/features/training/challenge/)
+- [Estado e chegada entre aulas](../../services/frontend/src/features/training/surprise/)
 - [Restrição de download](../../services/frontend/src/features/offline/download/restriction.ts)
 
 Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa com o acervo local de teste.
 
 - [Estado de treino](../../services/frontend/tests/study/training/state.test.ts)
+- [Sorteio na troca de aulas](../../tests/suites/features/study/training/surprise.spec.ts)
 - [Agrupamento curricular](../../services/backend/tests/catalog/stages.rs)
 
 ## Provas, cadernos e banco de questões

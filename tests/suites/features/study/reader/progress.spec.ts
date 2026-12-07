@@ -1,0 +1,63 @@
+import { expect, test } from "@playwright/test";
+import { routes } from "~/features/rendering/routes";
+import { resolved } from "~/features/study/support/tokens";
+
+test("a conclusão da leitura e da verificação libera a aula rápida neste aparelho", async ({
+  page,
+}) => {
+  await page.goto(routes.rapida);
+  const unlock = page.getByRole("region", { name: "Liberar a Aula rápida" });
+  await expect(unlock).toBeVisible();
+  await expect(
+    unlock.getByRole("link", { name: "Fazer a verificação" }),
+  ).toHaveAttribute("href", `${routes.exercicios}#verificacao`);
+  const tabs = page.getByRole("navigation", { name: "Abas da aula" });
+  const quick = tabs.getByRole("link", { name: "Aula rápida" });
+  await expect(quick).toHaveAccessibleDescription(
+    "Disponível após concluir a leitura e passar na verificação.",
+  );
+  await tabs.getByRole("link", { name: "Teoria" }).click();
+  await expect(tabs.getByRole("group", { name: "Tamanho do texto" })).toBeVisible();
+  await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
+  const completed = page.getByRole("button", { name: "Aula concluída", exact: true });
+  await expect(completed).toHaveAttribute("aria-pressed", "true");
+  await expect(completed.locator('[data-current="true"] svg')).toBeVisible();
+  await completed.blur();
+  await page.mouse.move(0, 0);
+  await expect(completed).toHaveCSS(
+    "background-color",
+    await resolved(page, "background-color", "var(--success-surface)"),
+  );
+  const current = completed.locator('[data-current="true"]');
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await expect(current).toHaveCSS(
+    "transition-duration",
+    await resolved(page, "transition-duration", "var(--duration-base)"),
+  );
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(current).toHaveCSS("transition-duration", "0s");
+  await tabs.getByRole("link", { name: "Exercícios" }).click();
+  const verification = page.getByRole("region", { name: "Verificação da aula" });
+  await verification.getByRole("button", { name: "Iniciar verificação" }).click();
+  const submit = page.getByRole("button", { name: "Corrigir respostas" });
+  await expect(submit).toBeDisabled();
+  await expect(submit).toHaveCSS(
+    "background-color",
+    await resolved(page, "background-color", "var(--surface)"),
+  );
+
+  for (const [index, value] of [10, 20, 30].entries()) {
+    const group = page.getByRole("group", { name: `Questão ${index + 1}` });
+    await group.getByRole("radio", { name: new RegExp(`\\b${value}\\b`) }).check();
+  }
+
+  await submit.click();
+  await expect(page.getByText("Correta", { exact: true })).toHaveCount(3);
+  await quick.click();
+  await page.reload();
+
+  await expect(
+    page.getByRole("heading", { name: "Aula rápida", exact: true }),
+  ).toBeVisible();
+  await expect(quick).not.toHaveAttribute("aria-describedby");
+});

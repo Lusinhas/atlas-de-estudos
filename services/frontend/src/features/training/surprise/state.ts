@@ -9,8 +9,10 @@ import { openChannel } from "~/features/identity/access";
 import { scoped } from "~/features/identity/session/scope";
 import { type CourseState, fromRecord } from "~/features/training/attempt/model";
 import { TrainingSession } from "~/features/training/attempt/session";
+import { LessonTrail } from "./trail";
 
 type Update = Dispatch<SetStateAction<CourseState>>;
+type Listener = [event: string, handler: () => void];
 
 export function useCourseState(course: string, lesson?: string) {
   const session = useMemo(() => new TrainingSession(course), [course]);
@@ -24,6 +26,7 @@ export function useCourseState(course: string, lesson?: string) {
 
 function watch(session: TrainingSession, update: Update, lesson?: string) {
   let active = true;
+  const trail = new LessonTrail();
   const refresh = (draw: boolean) => {
     session
       .enter(draw)
@@ -34,43 +37,44 @@ function watch(session: TrainingSession, update: Update, lesson?: string) {
       })
       .catch(() => {});
   };
-  refresh(drawn(lesson));
+  refresh(trail.arrive(lesson));
 
-  const check = () => refresh(false);
+  const stop = listen(
+    () => refresh(false),
+    () => trail.leave(),
+  );
+
+  return () => {
+    active = false;
+    stop();
+  };
+}
+
+function listen(check: () => void, leave: () => void) {
   const channel = openChannel(scoped("atlas-study"));
   const notify = () => channel?.postMessage("changed");
-  window.addEventListener("atlas-notebook", check);
-  window.addEventListener("focus", check);
-  window.addEventListener("atlas-notebook", notify);
+  const listeners: Listener[] = [
+    ["atlas-notebook", check],
+    ["focus", check],
+    ["atlas-notebook", notify],
+    ["pagehide", leave],
+  ];
+
+  for (const [event, handler] of listeners) {
+    window.addEventListener(event, handler);
+  }
+
   if (channel) {
     channel.onmessage = check;
   }
 
   return () => {
-    active = false;
-    window.removeEventListener("atlas-notebook", check);
-    window.removeEventListener("atlas-notebook", notify);
-    window.removeEventListener("focus", check);
+    for (const [event, handler] of listeners) {
+      window.removeEventListener(event, handler);
+    }
+
     channel?.close();
   };
-}
-
-function drawn(lesson?: string) {
-  const key = scoped("atlas.study.previous");
-  const last = sessionStorage.getItem(key);
-  const source = document.referrer && new URL(document.referrer);
-  const reading =
-    !!source &&
-    source.origin === location.origin &&
-    /^\/aulas\/[^/]+\/[^/]+\/?$/.test(source.pathname);
-
-  if (lesson) {
-    sessionStorage.setItem(key, lesson);
-  } else {
-    sessionStorage.removeItem(key);
-  }
-
-  return !!(lesson && last && last !== lesson && reading);
 }
 
 function resume(until: number, update: Update) {

@@ -886,7 +886,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
 - [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento com abertura, questões e correção, e informa o retorno e as falhas de gravação.
 - [pause.tsx](../../services/frontend/src/features/training/challenge/pause.tsx) — Mostra o horário de retomada da disciplina após o desafio e os caminhos para continuar estudando.
-- [state.ts](../../services/frontend/src/features/training/challenge/state.ts) — Carrega e sincroniza o estado do desafio entre abas, decide o sorteio na troca de aulas e encerra a pausa no horário previsto.
 
 **[features/training/completion/](../../services/frontend/src/features/training/completion/)**
 
@@ -906,6 +905,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe os contratos da trilha, o agrupamento das atividades e o progresso registrado.
 - [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa, os tipos de atividade e a resposta da trilha.
 - [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Consulta o avanço registrado no aparelho para as etapas do curso.
+
+**[features/training/surprise/](../../services/frontend/src/features/training/surprise/)**
+
+- [index.ts](../../services/frontend/src/features/training/surprise/index.ts) — Expõe o estado do treino surpresa usado pelo controle das telas de estudo.
+- [state.ts](../../services/frontend/src/features/training/surprise/state.ts) — Carrega e sincroniza o estado do desafio entre abas, pede o sorteio quando a aula chega direto de outra e encerra a pausa no horário previsto.
+- [trail.ts](../../services/frontend/src/features/training/surprise/trail.ts) — Guarda a última aula da aba e a saída de cada página de estudo e reconhece a chegada direta de outra aula pelo registro de navegação, sem depender do Referer.
 
 **[features/training/track/](../../services/frontend/src/features/training/track/)**
 

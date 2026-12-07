@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
+import { useCourseState } from "~/features/training/surprise";
 import { ChallengePanel } from "./panel";
 import { Pause } from "./pause";
-import { useCourseState } from "./state";
 
 export type Origin = [label: string, href: string];
 
