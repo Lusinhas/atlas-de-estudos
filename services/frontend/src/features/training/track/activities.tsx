@@ -29,7 +29,7 @@ export function Activities({ stage, position, total, sections, progress }: Props
   return (
     <Panel
       title={stage.title}
-      meta={`Etapa ${position} de ${total} · ${count}`}
+      meta={[`Etapa ${position} de ${total}`, count]}
       heading="training-stage"
     >
       {sections.map(([title, entries], index) => {

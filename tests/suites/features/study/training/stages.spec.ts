@@ -1,4 +1,5 @@
 import { expect, type Locator } from "@playwright/test";
+import { resolved } from "~/features/study/support/tokens";
 import { test } from "~/platform/hosting/site";
 
 test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", async ({
@@ -46,6 +47,14 @@ test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", a
   ).toBeVisible();
   await expect(second).toHaveAttribute("aria-current", "page");
   await expect(progress).toHaveAttribute("value", "1");
+  const facts = page
+    .getByRole("region", { name: "Escala e proporção" })
+    .locator("header .st-facts");
+  await expect(facts.locator("span")).toHaveText(["Etapa 2 de 2", "0 atividades"]);
+  await expect(facts).toHaveCSS(
+    "color",
+    await resolved(page, "color", "var(--text-soft)"),
+  );
 
   await page.emulateMedia({ forcedColors: "active" });
   await expect(second).toHaveCSS("outline-style", "solid");

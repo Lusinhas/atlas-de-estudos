@@ -6,7 +6,7 @@ import { Pages } from "./pages";
 
 export function Results({ url, data }: { url: URL; data: Collection }) {
   const pages = Math.ceil(data.total / data.pageSize);
-  const position = pages > 1 ? `Página ${data.page} de ${pages}` : undefined;
+  const position = pages > 1 ? [`Página ${data.page} de ${pages}`] : [];
   const offset = (data.page - 1) * data.pageSize;
 
   return (

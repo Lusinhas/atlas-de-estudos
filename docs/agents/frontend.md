@@ -767,7 +767,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/sequence/](../../services/frontend/src/features/reading/sequence/)**
 
 - [index.ts](../../services/frontend/src/features/reading/sequence/index.ts) — Expõe o painel da sequência de estudo usado na coluna lateral do leitor.
-- [panel.tsx](../../services/frontend/src/features/reading/sequence/panel.tsx) — Monta o painel da sequência com o nome da coleção e a posição no curso na barra de título, a abertura ou a introdução da unidade, as leituras vizinhas e a linha de retorno ao curso.
+- [panel.tsx](../../services/frontend/src/features/reading/sequence/panel.tsx) — Monta o painel da sequência com o nome da coleção e a posição no curso como dados separados na barra de título, a abertura ou a introdução da unidade, as leituras vizinhas e a linha de retorno ao curso.
 - [steps.tsx](../../services/frontend/src/features/reading/sequence/steps.tsx) — Renderiza a linha da sequência com ícone, rótulo e título e a seta só quando o destino avança.
 - [unit.tsx](../../services/frontend/src/features/reading/sequence/unit.tsx) — Mostra a introdução expansível da unidade com o texto de abertura e os links das aulas e resolve os endereços das aulas da unidade.
 
@@ -879,7 +879,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/catalog/](../../services/frontend/src/features/study/catalog/)**
 
-- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Oferece todas as áreas e cada área de conhecimento numa faixa dividida em partes iguais, com a contagem de cursos e aulas, a área ativa em vídeo invertido e a opção de removê-la preservando os demais filtros.
+- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Oferece todas as áreas e cada área de conhecimento numa faixa dividida em partes iguais, com as contagens de cursos e de aulas como dados separados, a área ativa em vídeo invertido e a opção de removê-la preservando os demais filtros.
 - [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Lista os cursos da seleção num painel agrupado por área, com descrição, etapas e aulas em cada linha, ou informa que não há curso.
 - [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Apresenta numa faixa compacta a pesquisa e as seleções de disciplina e formato com rótulos acoplados, conserva a área escolhida num campo oculto e oferece buscar e limpar.
 - [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas.
@@ -903,7 +903,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece a abertura sobre o PageHeader com os dados em linha, a capa opcional e as ações.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe os componentes de apresentação comuns ao catálogo e às telas de estudo.
-- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece o painel rotulado com barra de título, a linha de grupo com marcador e contagem e a linha de estado vazio com arte e ação opcionais.
+- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece o painel rotulado com barra de título e dados separados em itens, a linha de grupo com marcador e contagem e a linha de estado vazio com arte e ação opcionais.
 - [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe, dados e indicação, marca a página atual com `aria-current` sem a seta e monta a sequência de dados separados por ponto.
 
 **[features/study/questions/](../../services/frontend/src/features/study/questions/)**
@@ -988,7 +988,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/track/](../../services/frontend/src/features/training/track/)**
 
-- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa escolhida num painel com posição e contagem na barra de título e grupos de atividades identificados por ícone.
+- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa escolhida num painel com a posição, como **Etapa 1 de 3**, e a contagem de atividades como dados separados na barra de título e grupos de atividades identificados por ícone.
 - [index.ts](../../services/frontend/src/features/training/track/index.ts) — Expõe a página da trilha.
 - [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra numa faixa compacta a porcentagem, a barra e a contagem do progresso e, abaixo dela, o painel **Etapas do treino** com um link por etapa e a etapa aberta marcada como página atual.
 - [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha de uma atividade com número, título, origem, duração e nota, o link do destino e o botão de conclusão.

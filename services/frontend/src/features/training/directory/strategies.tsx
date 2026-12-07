@@ -21,7 +21,7 @@ export function Strategies({ data }: { data: Collection }) {
         image="/art/sections/strategy.png"
         description="Aprenda a interpretar comandos, comparar alternativas e revisar suas respostas antes de entregar a prova."
       />
-      <Panel title="Estratégias por módulo" meta={meta.join(" · ")}>
+      <Panel title="Estratégias por módulo" meta={meta}>
         {modules.map(([title, lessons], index) => (
           <Directory
             key={title}

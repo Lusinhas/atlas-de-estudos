@@ -1,5 +1,5 @@
 import { amount, type Course } from "~/features/study/course";
-import { Line } from "~/features/study/layout";
+import { Facts, Line } from "~/features/study/layout";
 import type { Stage } from "~/features/training/stages";
 
 interface Props {
@@ -45,7 +45,7 @@ function Stages({ path, stage, stages }: Omit<Props, "track" | "done">) {
     <nav className="st-panel" aria-labelledby="training-stages">
       <header className="st-bar">
         <h2 id="training-stages">Etapas do treino</h2>
-        <p>{amount(stages.length, "etapa", "etapas")}</p>
+        <Facts items={[amount(stages.length, "etapa", "etapas")]} />
       </header>
       <ol className="st-rows">
         {stages.map((entry, index) => (

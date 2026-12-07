@@ -360,12 +360,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [study/](../../services/frontend/src/styles/study/)
 
-- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, as faixas de controle, a biblioteca, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
+- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, os dados e as indicações em linha, a biblioteca, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
 
 ### [study/base/](../../services/frontend/src/styles/study/base/)
 
 - [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega o ritmo das páginas de estudo, os painéis, as linhas de lista e as marcas compartilhadas.
-- [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define o marcador das linhas, o LED de área, o título e o detalhe da linha, os dados separados por ponto, o rótulo em caixa normal e a indicação com seta que avança ao passar o ponteiro.
+- [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define o marcador das linhas, o LED de área, o título e o detalhe da linha e o rótulo em caixa normal.
 - [panel.css](../../services/frontend/src/styles/study/base/panel.css) — Desenha o painel com borda de 1 px, as barras de título dos painéis e das janelas do leitor, com título pixelado, ícone na cor da área e moldura dos ícones, e a faixa elevada das linhas de grupo com título e contagem.
 - [rows.css](../../services/frontend/src/styles/study/base/rows.css) — Dispõe as linhas de grupo, de item e de rodapé na grade de três colunas, separa-as com linhas de 1 px e inverte as cores da linha sob o ponteiro, com o estado concluído em verde.
 - [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Mantém 32 px entre os painéis depois da abertura, monta a coluna principal com a coluna lateral fixa a partir de 961 px, formata o estado vazio com arte e anima a chegada do treino surpresa.
@@ -415,6 +415,11 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Ajusta a linha da questão de prova associada no painel de aplicação.
 - [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Dispõe a categoria, o título, o enunciado com fio lateral e a faixa de resposta de cada exercício do leitor.
 
+### [study/facts/](../../services/frontend/src/styles/study/facts/)
+
+- [index.ts](../../services/frontend/src/styles/study/facts/index.ts) — Carrega os dados e as indicações em linha logo depois da base, antes das folhas das áreas.
+- [facts.css](../../services/frontend/src/styles/study/facts/facts.css) — Separa os dados por ponto, destaca os dados das barras de título com texto de apoio, números tabulares e espaço maior em volta do ponto e formata a indicação com seta, que avança ao passar o ponteiro e mostra só a seta até 720 px.
+
 ### [study/labs/](../../services/frontend/src/styles/study/labs/)
 
 - [index.ts](../../services/frontend/src/styles/study/labs/index.ts) — Carrega as janelas dos laboratórios, suas medidas, o laboratório guiado e as etapas de cada escolha.
@@ -426,7 +431,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/library/](../../services/frontend/src/styles/study/library/)
 
 - [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega a faixa de áreas, os ajustes da faixa de filtros e a paginação da biblioteca.
-- [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Divide a faixa de áreas em partes iguais como a faixa de seções, com contagem, seleção em vídeo invertido e grade de duas colunas até 860 px.
+- [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Divide a faixa de áreas em partes iguais como a faixa de seções, com as contagens de cursos e aulas centralizadas e separadas por um ponto na cor do texto, seleção em vídeo invertido e grade de duas colunas até 860 px.
 - [filter.css](../../services/frontend/src/styles/study/library/filter.css) — Aproxima a faixa de filtros da faixa de áreas e dá mais largura à pesquisa.
 - [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a faixa de paginação com a página atual em vídeo invertido e contorno no modo de alto contraste.
 

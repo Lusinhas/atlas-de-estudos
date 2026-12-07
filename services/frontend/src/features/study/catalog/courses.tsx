@@ -20,7 +20,7 @@ export function Courses({ courses, scoped }: Props) {
   return (
     <Panel
       title="Cursos por disciplina"
-      meta={amount(courses.length, "curso", "cursos")}
+      meta={[amount(courses.length, "curso", "cursos")]}
     >
       {sets.map(([label, list]) => (
         <div className="st-set" key={label}>
