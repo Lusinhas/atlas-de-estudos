@@ -26,22 +26,12 @@
 
 @media (max-width: 720px) {
   .st-filter {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .st-filter > :is(label, .st-search) {
-    grid-column: 1 / -1;
-  }
-
+  .st-filter > .st-search,
   .st-filter > .button {
     grid-row: auto;
     grid-column: auto;
-    white-space: nowrap;
-  }
-}
-
-@media (max-width: 360px) {
-  .st-filter > .button svg {
-    display: none;
   }
 }
