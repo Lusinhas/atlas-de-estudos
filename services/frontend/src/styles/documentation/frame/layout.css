@@ -1,0 +1,72 @@
+html.dark-mode {
+  background: var(--canvas);
+}
+
+.api-docs .masthead h1 {
+  overflow-wrap: anywhere;
+}
+
+.api-docs noscript .panel {
+  color: var(--text-soft);
+}
+
+.api-docs #swagger-ui {
+  min-height: 24rem;
+}
+
+#swagger-ui .swagger-ui {
+  background: transparent;
+  color: var(--text);
+}
+
+#swagger-ui .swagger-ui .wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+#swagger-ui .swagger-ui :where(*) {
+  font-family: var(--font-text);
+}
+
+#swagger-ui
+  :is(
+    code,
+    pre,
+    pre *,
+    .microlight,
+    .microlight *,
+    .opblock-summary-path,
+    .opblock-summary-path *,
+    .parameter__type,
+    .parameter__in,
+    .prop-type,
+    .model,
+    .model *,
+    .response-col_status
+  ) {
+  font-family: var(--font-mono);
+}
+
+#swagger-ui a {
+  color: var(--link);
+}
+
+#swagger-ui :is(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+#swagger-ui .loading-container .loading::before {
+  border-color: var(--blue-300) var(--line-strong) var(--line-strong);
+}
+
+#swagger-ui .loading-container .loading::after {
+  color: var(--text-soft);
+  font-family: var(--font-mono);
+}
+
+@media (min-width: 861px) {
+  .api-docs-mast > .global-search {
+    max-width: 22rem;
+  }
+}

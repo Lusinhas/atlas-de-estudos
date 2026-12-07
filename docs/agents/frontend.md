@@ -77,7 +77,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/documentation/](../../services/frontend/src/application/documentation/)**
 
 - [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
-- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica a marca, a navegação e o cabeçalho de página do Atlas ao Swagger local.
+- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra do Atlas com marca, atalho de busca e menu, o caminho e a abertura com o link do contrato OpenAPI, e ativa a base escura do leitor.
 - [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria.
 - [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais.
 

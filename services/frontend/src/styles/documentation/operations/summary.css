@@ -1,0 +1,95 @@
+#swagger-ui .opblock {
+  --method: var(--blue-300);
+  margin: 0 0 var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--method);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  box-shadow: none;
+}
+
+#swagger-ui .operation-tag-content > span:last-child > .opblock {
+  margin-bottom: 0;
+}
+
+#swagger-ui .opblock.opblock-get {
+  --method: var(--info);
+}
+
+#swagger-ui .opblock.opblock-post {
+  --method: var(--success);
+}
+
+#swagger-ui .opblock.opblock-put {
+  --method: var(--warning);
+}
+
+#swagger-ui .opblock.opblock-delete {
+  --method: var(--danger);
+}
+
+#swagger-ui .opblock.opblock-patch {
+  --method: var(--area-training);
+}
+
+#swagger-ui .opblock.opblock-deprecated {
+  --method: var(--text-disabled);
+}
+
+#swagger-ui .opblock .opblock-summary {
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-1);
+  border: 0;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+#swagger-ui .opblock .opblock-summary:hover {
+  background: var(--surface);
+}
+
+#swagger-ui .opblock.is-open .opblock-summary {
+  border-bottom: 1px solid var(--line);
+}
+
+#swagger-ui .opblock .opblock-summary-control {
+  gap: var(--space-3);
+  min-height: 2.75rem;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-s);
+}
+
+#swagger-ui .opblock .opblock-summary-method {
+  min-width: 4.25rem;
+  padding: 6px var(--space-2);
+  border-radius: var(--radius-s);
+  background: var(--method);
+  color: var(--canvas);
+  font: var(--weight-strong) var(--text-micro) / 1 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-shadow: none;
+}
+
+#swagger-ui .opblock .opblock-summary-path,
+#swagger-ui .opblock .opblock-summary-path a {
+  color: var(--text);
+  font-size: var(--text-small);
+  font-weight: var(--weight-strong);
+}
+
+#swagger-ui .opblock .opblock-summary-description {
+  color: var(--text-soft);
+  font-size: var(--text-small);
+}
+
+@media (max-width: 680px) {
+  #swagger-ui .opblock-summary-control {
+    flex-wrap: wrap;
+  }
+
+  #swagger-ui .opblock-summary-description {
+    flex-basis: 100%;
+    padding-inline: var(--space-1);
+  }
+}

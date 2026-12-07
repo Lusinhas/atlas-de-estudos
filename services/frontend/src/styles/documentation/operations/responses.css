@@ -1,0 +1,85 @@
+#swagger-ui .responses-inner {
+  padding: var(--space-4);
+}
+
+#swagger-ui .responses-inner :is(h4, h5) {
+  color: var(--text-soft);
+  font-size: var(--text-small);
+}
+
+#swagger-ui .response-col_status {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+#swagger-ui .response-col_links {
+  color: var(--text-faint);
+  font-size: var(--text-small);
+}
+
+#swagger-ui :is(.opblock-summary-path, .responses-table td) {
+  overflow-wrap: anywhere;
+}
+
+#swagger-ui .responses-table {
+  width: 100%;
+  table-layout: fixed;
+}
+
+#swagger-ui .responses-table .response-col_description {
+  width: auto;
+}
+
+#swagger-ui .responses-table .response-col_status {
+  width: 4.25rem;
+}
+
+#swagger-ui .responses-table .response-col_links {
+  width: 6rem;
+  min-width: 0;
+  padding-inline-start: var(--space-2);
+}
+
+#swagger-ui .response-col_description .model-example {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#swagger-ui .response-control-media-type__accept-message {
+  color: var(--success);
+}
+
+#swagger-ui .response-control-media-type--accept-controller select {
+  border-color: var(--success-line);
+}
+
+@media (max-width: 680px) {
+  #swagger-ui :is(.responses-inner, .table-container) {
+    padding-inline: var(--space-3);
+  }
+
+  #swagger-ui :is(.responses-table, .headers) :is(thead, tbody, tr, td, th) {
+    display: block;
+    width: auto;
+  }
+
+  #swagger-ui :is(.responses-table, .headers) {
+    display: block;
+  }
+
+  #swagger-ui :is(.responses-header, .headers thead tr) {
+    display: flex;
+    gap: var(--space-4);
+  }
+
+  #swagger-ui :is(.responses-table, .headers) tr > :is(td, th) {
+    width: auto;
+    padding: var(--space-1) 0;
+    border: 0;
+  }
+
+  #swagger-ui .responses-table tr.response {
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--line);
+  }
+}

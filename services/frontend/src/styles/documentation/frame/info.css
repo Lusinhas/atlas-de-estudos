@@ -1,0 +1,58 @@
+#swagger-ui .information-container {
+  padding: 0;
+}
+
+#swagger-ui .info {
+  margin: 0 0 var(--space-4);
+  padding: var(--space-5) var(--space-6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+#swagger-ui .info hgroup.main {
+  margin: 0 0 var(--space-3);
+}
+
+#swagger-ui .info hgroup.main > a {
+  display: none;
+}
+
+#swagger-ui .info .title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  color: var(--text);
+  font: 400 var(--display-s) / var(--leading-display) var(--font-display);
+  overflow-wrap: anywhere;
+}
+
+#swagger-ui .info .title small {
+  position: static;
+  margin: 0;
+  padding: 3px var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--raised);
+}
+
+#swagger-ui .info .title small.version-stamp {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+}
+
+#swagger-ui .info .title small pre {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--text-micro) / 1 var(--font-mono);
+}
+
+#swagger-ui .info .title small.version-stamp pre {
+  color: var(--success);
+}
+
+#swagger-ui .info :is(p, li, .description) {
+  color: var(--text-soft);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+}

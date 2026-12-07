@@ -1,0 +1,70 @@
+#swagger-ui section.models {
+  margin: var(--space-8) 0 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+#swagger-ui section.models h4 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+#swagger-ui section.models.is-open h4 {
+  border-bottom: 1px solid var(--line);
+}
+
+#swagger-ui section.models .models-control {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0 var(--space-3) 0 var(--space-5);
+  color: var(--text);
+  font: var(--weight-strong) var(--text-lead) / 1.3 var(--font-text);
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+#swagger-ui section.models .models-control:hover {
+  background: var(--raised);
+}
+
+#swagger-ui section.models > .no-margin {
+  padding: var(--space-3);
+}
+
+#swagger-ui :is(.json-schema-2020-12, .json-schema-2020-12 button, .model-box) {
+  background: transparent;
+}
+
+#swagger-ui section.models > .no-margin > .json-schema-2020-12 {
+  margin: 0 0 var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+#swagger-ui :is(.json-schema-2020-12__title, .model-title, .model) {
+  color: var(--text);
+}
+
+#swagger-ui :is(.json-schema-2020-12__attribute--primary, .prop-type) {
+  color: var(--blue-300);
+}
+
+#swagger-ui .json-schema-2020-12-expand-deep-button {
+  color: var(--link);
+  font: var(--weight-medium) var(--text-micro) / 1.3 var(--font-mono);
+}
+
+#swagger-ui .json-schema-2020-12-body {
+  border-color: var(--line-strong);
+}
+
+#swagger-ui .json-schema-2020-12__constraint {
+  border-radius: var(--radius-s);
+  background: var(--overlay);
+  color: var(--text-soft);
+}

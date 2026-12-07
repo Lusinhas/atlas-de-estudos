@@ -19,9 +19,28 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [documentation/](../../services/frontend/src/styles/documentation/)
 
-- [index.ts](../../services/frontend/src/styles/documentation/index.ts) — Reúne os estilos do documento técnico e da interface Swagger.
-- [layout.css](../../services/frontend/src/styles/documentation/layout.css) — Adapta as faixas de navegação do Atlas e o espaço da página ao modo de consulta da API.
-- [viewer.css](../../services/frontend/src/styles/documentation/viewer.css) — Ajusta controles, foco e colunas do Swagger às dimensões do conteúdo e da tela.
+- [index.ts](../../services/frontend/src/styles/documentation/index.ts) — Carrega a moldura da página de documentação, as operações e os esquemas do Swagger, depois da folha própria do leitor.
+
+### [documentation/frame/](../../services/frontend/src/styles/documentation/frame/)
+
+- [index.ts](../../services/frontend/src/styles/documentation/frame/index.ts) — Reúne a página, o bloco de informações e os campos do Swagger.
+- [layout.css](../../services/frontend/src/styles/documentation/frame/layout.css) — Troca o fundo da base escura do Swagger pelo do Atlas, aplica as fontes de texto e de dados e o foco âmbar.
+- [info.css](../../services/frontend/src/styles/documentation/frame/info.css) — Desenha o título pixelado, as etiquetas de versão e a descrição do contrato em um painel.
+- [fields.css](../../services/frontend/src/styles/documentation/frame/fields.css) — Ajusta servidores, seletores, campos e filtro por tag aos poços do Atlas, inclusive no celular.
+
+### [documentation/operations/](../../services/frontend/src/styles/documentation/operations/)
+
+- [index.ts](../../services/frontend/src/styles/documentation/operations/index.ts) — Reúne grupos, operações, parâmetros e respostas.
+- [tags.css](../../services/frontend/src/styles/documentation/operations/tags.css) — Apresenta cada tag em uma janela com passagem do ponteiro e botões de abertura com área de toque ampla.
+- [summary.css](../../services/frontend/src/styles/documentation/operations/summary.css) — Marca cada operação com a cor do método e organiza método, caminho e descrição do resumo.
+- [params.css](../../services/frontend/src/styles/documentation/operations/params.css) — Converte os cabeçalhos de seção em faixas de rótulo e estiliza descrições e tabelas de parâmetros.
+- [responses.css](../../services/frontend/src/styles/documentation/operations/responses.css) — Fixa as colunas das respostas e as empilha no celular para manter os links dentro da tela.
+
+### [documentation/schemas/](../../services/frontend/src/styles/documentation/schemas/)
+
+- [index.ts](../../services/frontend/src/styles/documentation/schemas/index.ts) — Reúne exemplos e esquemas do contrato.
+- [examples.css](../../services/frontend/src/styles/documentation/schemas/examples.css) — Ajusta abas de exemplo, blocos de código sobre o fundo do Atlas e botões de cópia.
+- [models.css](../../services/frontend/src/styles/documentation/schemas/models.css) — Apresenta a seção de esquemas em janela e cada modelo JSON Schema em um poço com tipos e restrições.
 
 ## [verification/](../../services/frontend/src/styles/verification/)
 
