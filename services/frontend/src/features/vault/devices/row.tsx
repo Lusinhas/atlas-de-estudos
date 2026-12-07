@@ -11,21 +11,19 @@ type Props = {
   execute: (op: () => Promise<void>, message: string) => void;
 };
 
-export function DeviceCard({ device, local, busy, onRemove, execute }: Props) {
+export function DeviceRow({ device, local, busy, onRemove, execute }: Props) {
   const [name, setName] = useState(device.name);
   const current = local.device.id === device.id;
 
   return (
-    <article className="panel nb-device" data-current={current || undefined}>
-      <header className="nb-device-head">
-        <span className="nb-device-icon" aria-hidden="true">
-          <AtlasIcon name="devices" size={16} />
-        </span>
-        <div>
-          <h3>{device.name}</h3>
-          <p>{current ? "Este aparelho" : device.platform}</p>
-        </div>
-      </header>
+    <li className="nb-device" data-current={current || undefined}>
+      <span className="nb-mark" aria-hidden="true">
+        <AtlasIcon name="devices" size={16} />
+      </span>
+      <div className="nb-device-copy">
+        <h3>{device.name}</h3>
+        <p className="nb-meta">{current ? "Este aparelho" : device.platform}</p>
+      </div>
       <form
         className="nb-rename"
         onSubmit={(e) => {
@@ -33,7 +31,7 @@ export function DeviceCard({ device, local, busy, onRemove, execute }: Props) {
           execute(() => rename(local, device, name), "Nome atualizado.");
         }}
       >
-        <label>
+        <label className="nb-field">
           <span className="label">Nome do aparelho</span>
           <input
             required
@@ -42,18 +40,16 @@ export function DeviceCard({ device, local, busy, onRemove, execute }: Props) {
             onChange={(e) => setName(e.target.value)}
           />
         </label>
-        <div className="actions">
-          <button type="submit" className="button small" disabled={busy}>
-            <AtlasIcon name="save" size={16} />
-            Salvar nome
+        <button type="submit" className="button small" disabled={busy}>
+          <AtlasIcon name="save" size={16} />
+          Salvar nome
+        </button>
+        {!current && (
+          <button type="button" className="button small quiet" onClick={onRemove}>
+            Remover aparelho
           </button>
-          {!current && (
-            <button type="button" className="button small quiet" onClick={onRemove}>
-              Remover aparelho
-            </button>
-          )}
-        </div>
+        )}
       </form>
-    </article>
+    </li>
   );
 }

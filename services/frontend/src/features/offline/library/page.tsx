@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { Notice } from "~/features/notebook/shared";
+import { Layout } from "~/features/notebook/layout";
 import { type Choice, readCatalog } from "~/features/offline";
-import { AtlasIcon, Icon, Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import { Picker } from "./picker";
 import { Saved } from "./saved";
 import { type Downloads, useDownloads } from "./state";
@@ -21,28 +21,25 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
     setRetrying(false);
   }
 
+  const catalog = (
+    <section className="nb-side nb-picker" aria-labelledby="nb-picker-title">
+      <h2 id="nb-picker-title" className="nb-side-title">
+        Baixar um conjunto
+      </h2>
+      <Catalog
+        choices={choices}
+        retrying={retrying}
+        retry={retry}
+        downloads={downloads}
+      />
+    </section>
+  );
+
   return (
-    <>
-      <div className="nb-columns nb-offline">
-        <Saved downloads={downloads} />
-        <section className="window nb-picker" aria-labelledby="nb-picker-title">
-          <h2 id="nb-picker-title" className="window-title">
-            <AtlasIcon name="download" size={16} />
-            Baixar um conjunto
-          </h2>
-          <div className="window-body">
-            <Catalog
-              choices={choices}
-              retrying={retrying}
-              retry={retry}
-              downloads={downloads}
-            />
-          </div>
-        </section>
-      </div>
-      <Notice text={downloads.saved.error} />
+    <Layout path="/caderno/sem-rede" rail={catalog}>
+      <Saved downloads={downloads} />
       <Toast {...downloads.task.notice} />
-    </>
+    </Layout>
   );
 }
 

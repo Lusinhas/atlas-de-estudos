@@ -24,11 +24,11 @@ export function Picker({
             data-done={index < current || undefined}
           >
             <span aria-hidden="true">{index + 1}</span>
-            <span className="nb-stepper-label">{label}</span>
+            {label}
           </li>
         ))}
       </ol>
-      <label>
+      <label className="nb-field">
         <span className="label">Aula disponível</span>
         <select
           value={id}

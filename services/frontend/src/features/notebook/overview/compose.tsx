@@ -16,7 +16,7 @@ export function Compose({ task, close }: Props) {
 
   return (
     <form
-      className="window nb-compose"
+      className="nb-compose"
       aria-labelledby="nb-compose-title"
       onSubmit={(event) => {
         event.preventDefault();
@@ -26,33 +26,31 @@ export function Compose({ task, close }: Props) {
         }, "Anotação salva.");
       }}
     >
-      <h3 id="nb-compose-title" className="window-title">
+      <h3 id="nb-compose-title">
         <AtlasIcon name="annotation" size={16} />
         Escrever uma anotação
       </h3>
-      <div className="window-body">
-        <label>
-          <span className="label">Título</span>
-          <input
-            ref={first}
-            value={title}
-            required
-            onChange={(e) => setTitle(e.target.value)}
-          />
-        </label>
-        <label>
-          <span className="label">Anotação</span>
-          <textarea value={text} required onChange={(e) => setText(e.target.value)} />
-        </label>
-        <div className="actions">
-          <button type="submit" className="button primary" disabled={task.busy}>
-            <AtlasIcon name="save" size={16} />
-            Salvar anotação
-          </button>
-          <button type="button" className="button quiet" onClick={close}>
-            Cancelar
-          </button>
-        </div>
+      <label className="nb-field">
+        <span className="label">Título</span>
+        <input
+          ref={first}
+          value={title}
+          required
+          onChange={(e) => setTitle(e.target.value)}
+        />
+      </label>
+      <label className="nb-field">
+        <span className="label">Anotação</span>
+        <textarea value={text} required onChange={(e) => setText(e.target.value)} />
+      </label>
+      <div className="actions">
+        <button type="submit" className="button primary" disabled={task.busy}>
+          <AtlasIcon name="save" size={16} />
+          Salvar anotação
+        </button>
+        <button type="button" className="button quiet" onClick={close}>
+          Cancelar
+        </button>
       </div>
     </form>
   );

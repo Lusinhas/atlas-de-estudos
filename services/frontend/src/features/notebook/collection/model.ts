@@ -12,20 +12,20 @@ export const collections: Record<string, string> = {
   bookmark: "Favoritos",
 };
 
-const kinds: Record<string, [string, string]> = {
-  note: ["Anotação", "notebook"],
-  answer: ["Resposta", "questions"],
-  progress: ["Aula concluída", "study"],
-  essay: ["Rascunho", "writing"],
-  training: ["Treino", "training"],
-  bookmark: ["Favorito", "study"],
+const kinds: Record<string, [string, string, string]> = {
+  note: ["Anotação", "notebook", "annotation"],
+  answer: ["Resposta", "questions", "question"],
+  progress: ["Aula concluída", "study", "done"],
+  essay: ["Rascunho", "writing", "essay"],
+  training: ["Treino", "training", "track"],
+  bookmark: ["Favorito", "study", "bookmark"],
 };
 
 export function describe(entry: Entry) {
   const value = entry.value;
   const group = entry.collection === "draft" ? "essay" : entry.collection;
   const label = collections[group] ?? group;
-  const [kind, area] = kinds[group] ?? [label, "notebook"];
+  const [kind, area, icon] = kinds[group] ?? [label, "notebook", "note"];
   const title = String(
     value.anchorLabel ||
       value.title ||
@@ -42,6 +42,7 @@ export function describe(entry: Entry) {
     label,
     kind,
     area,
+    icon,
     title,
     group,
     body,

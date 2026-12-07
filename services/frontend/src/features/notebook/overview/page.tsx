@@ -1,5 +1,6 @@
-import { useRef, useState } from "react";
+import { type RefObject, useRef, useState } from "react";
 import { Collection } from "~/features/notebook/collection";
+import { Box, Layout } from "~/features/notebook/layout";
 import { snapshot } from "~/features/notebook/local";
 import { Fold, Notice, Pending, useLoad, useTask } from "~/features/notebook/shared";
 import { Icon, Toast } from "~/ui/elements";
@@ -22,41 +23,57 @@ export function Book({ manual }: { manual: boolean }) {
     toggle.current?.focus();
   }
 
+  const write = <Write control={toggle} open={composing} change={setComposing} />;
+
   return (
-    <section className="nb-records" aria-labelledby="nb-records-title">
-      <div className="section-head">
-        <h2 id="nb-records-title" ref={heading} tabIndex={-1}>
-          Seus registros
-        </h2>
-        <button
-          ref={toggle}
-          type="button"
-          className="button small"
-          aria-expanded={composing}
-          aria-controls="nb-compose"
-          onClick={() => setComposing(!composing)}
-        >
-          <Icon name={composing ? "close" : "plus"} size={16} />
-          Nova anotação
-        </button>
-      </div>
-      <Fold open={composing} id="nb-compose">
-        <Compose task={task} close={finish} />
-      </Fold>
-      <Notice text={error} />
-      {loading ? (
-        <Pending label="Abrindo seus registros…" />
-      ) : (
-        <Collection
-          key={value.owner}
-          empty={<EmptyBook />}
-          heading={heading}
-          rows={records}
-          owner={value.owner}
-          manual={manual}
-        />
-      )}
+    <Layout path="/caderno">
+      <Box
+        id="nb-records-title"
+        title="Seus registros"
+        heading={heading}
+        meta={write}
+        className="nb-records"
+      >
+        <Fold open={composing} id="nb-compose">
+          <Compose task={task} close={finish} />
+        </Fold>
+        <Notice text={error} />
+        {loading ? (
+          <Pending label="Abrindo seus registros…" />
+        ) : (
+          <Collection
+            key={value.owner}
+            empty={<EmptyBook />}
+            heading={heading}
+            rows={records}
+            owner={value.owner}
+            manual={manual}
+          />
+        )}
+      </Box>
       <Toast {...task.notice} />
-    </section>
+    </Layout>
+  );
+}
+
+type WriteProps = {
+  control: RefObject<HTMLButtonElement | null>;
+  open: boolean;
+  change: (open: boolean) => void;
+};
+
+function Write({ control, open, change }: WriteProps) {
+  return (
+    <button
+      ref={control}
+      type="button"
+      className="button small"
+      aria-expanded={open}
+      aria-controls="nb-compose"
+      onClick={() => change(!open)}
+    >
+      <Icon name={open ? "close" : "plus"} size={16} />
+      Nova anotação
+    </button>
   );
 }

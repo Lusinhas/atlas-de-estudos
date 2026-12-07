@@ -2,9 +2,9 @@ import { type ReactNode, type RefObject, useMemo, useRef, useState } from "react
 import type { Entry } from "~/features/notebook/database";
 import { update } from "~/features/notebook/local";
 import { Confirm, useTask } from "~/features/notebook/shared";
-import { Card } from "./card";
 import { Count, Filters } from "./filters";
 import { arrange, belongs, fold, identity, type RecordItem } from "./model";
+import { Row } from "./row";
 
 type Props = {
   rows: Entry[];
@@ -67,9 +67,9 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
       />
       <Count count={shown.length} filtered={!!query || group !== "all"} clear={clear} />
       {shown.length > 0 && (
-        <div className="list nb-list">
+        <div className="nb-rows nb-list">
           {shown.map((item) => (
-            <Card
+            <Row
               key={identity(item)}
               item={item}
               leaving={identity(item) === exiting}

@@ -6,8 +6,18 @@
 
 .nb-reader {
   display: grid;
-  gap: var(--space-12);
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
   padding-block: var(--space-8) var(--space-16);
+  padding-inline: max(var(--page-gutter), (100% - 52rem) / 2);
+}
+
+.nb-reader:has(> .masthead) {
+  padding-top: 0;
+}
+
+.nb-reader > .masthead {
+  margin-bottom: 0;
 }
 
 .nb-lesson,
@@ -17,27 +27,7 @@
   min-width: 0;
 }
 
-.nb-lesson-head {
-  display: grid;
-  gap: var(--space-3);
-  margin-bottom: var(--space-4);
-  padding-bottom: var(--space-6);
-  border-bottom: 1px solid var(--line);
-}
-
-.nb-lesson-head > h1 {
-  text-shadow: var(--glow-title);
-  overflow-wrap: anywhere;
-}
-
-.nb-lesson-lede {
-  color: var(--text-soft);
-  font-size: var(--size-lead);
-  line-height: 1.55;
-}
-
 .nb-practice > h2 {
-  margin-bottom: var(--space-2);
   font-size: var(--display-m);
 }
 
@@ -45,6 +35,7 @@
   display: grid;
   justify-items: start;
   gap: var(--space-3);
+  padding: var(--space-6) var(--space-5);
 }
 
 .nb-reader-status > h1 {
@@ -56,16 +47,16 @@
 }
 
 @media (max-width: 720px) {
-  .nb-lesson-head > h1 {
-    font-size: var(--display-m);
-  }
-
   .nb-practice > h2 {
     font-size: var(--display-s);
   }
 
   .nb-reader {
-    gap: var(--space-10);
+    gap: var(--space-6);
     padding-block: var(--space-6) var(--space-12);
+  }
+
+  .nb-reader-status {
+    padding-inline: var(--space-4);
   }
 }

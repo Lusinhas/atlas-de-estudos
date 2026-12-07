@@ -1,42 +1,41 @@
-.nb-mistakes > .section-head > p {
-  white-space: nowrap;
-}
-
 .nb-mistake {
   display: grid;
-  gap: var(--space-3);
+  gap: var(--space-2);
   padding: var(--space-4) var(--space-5);
 }
 
-.nb-mistake-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--space-2) var(--space-4);
-}
-
-.nb-mistake-head .eyebrow {
-  margin-bottom: var(--space-1);
-}
-
-.nb-mistake h3 {
-  font-size: var(--size-lead);
+.nb-mistake > h3 {
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
   overflow-wrap: anywhere;
 }
 
-.nb-mistake h3 > a {
+.nb-mistake > h3 > a {
   color: var(--text);
   text-decoration: none;
 }
 
-.nb-mistake h3 > a:hover {
+.nb-mistake > h3 > a:hover {
   color: var(--link-hover);
   text-decoration: underline;
 }
 
 .nb-mistake > .actions {
   gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.nb-edit > svg {
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.nb-edit[aria-expanded="true"] {
+  border-color: var(--line-strong);
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.nb-edit[aria-expanded="true"] > svg {
+  transform: rotate(180deg);
 }
 
 @media (max-width: 720px) {
@@ -44,7 +43,7 @@
     padding: var(--space-4);
   }
 
-  .nb-mistake h3 > a {
+  .nb-mistake > h3 > a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;

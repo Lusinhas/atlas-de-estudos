@@ -2,7 +2,7 @@ import { AtlasIcon, ButtonLink, Illustration } from "~/ui/elements";
 
 export function EmptyBook() {
   return (
-    <section className="panel empty nb-empty" aria-labelledby="nb-empty-title">
+    <section className="nb-empty" aria-labelledby="nb-empty-title">
       <Illustration
         src="/art/sections/notebook-empty.png"
         as="div"

@@ -18,14 +18,18 @@ export function Status({ linked, checking, last, busy, synchronize }: Props) {
   return (
     <div className="nb-status" data-linked={linked || undefined} aria-busy={busy}>
       <span className="led" aria-hidden="true" />
-      <h3>{linked ? "Caderno conectado" : "Caderno neste aparelho"}</h3>
-      <span role="status">{state}</span>
-      {last && (
-        <small>
-          Última sincronização ·{" "}
-          <time dateTime={last}>{new Date(last).toLocaleString("pt-BR")}</time>
-        </small>
-      )}
+      <div className="nb-status-copy">
+        <h3>{linked ? "Caderno conectado" : "Caderno neste aparelho"}</h3>
+        <p className="nb-meta">
+          <span role="status">{state}</span>
+          {last && (
+            <span>
+              Última sincronização{" "}
+              <time dateTime={last}>{new Date(last).toLocaleString("pt-BR")}</time>
+            </span>
+          )}
+        </p>
+      </div>
       {linked && (
         <button
           type="button"
@@ -43,14 +47,14 @@ export function Status({ linked, checking, last, busy, synchronize }: Props) {
 
 export function Protection() {
   return (
-    <details className="disclosure nb-panel nb-faq">
+    <details className="disclosure nb-side nb-faq">
       <PanelSummary>
         <Icon name="help" size={16} />
         Como a sincronização protege meu caderno?
         <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
-        <div className="nb-panel-body">
+        <div className="nb-side-body">
           <p>
             Seu navegador cifra o conteúdo antes do envio. A frase permite conectar
             outro aparelho ao mesmo cofre. Guarde-a em um lugar privado.

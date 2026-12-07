@@ -69,12 +69,12 @@ export function Notice({ text, tone = "danger" }: { text: string; tone?: Tone })
 
 export function Pending({ label }: { label: string }) {
   return (
-    <div className="list nb-pending" aria-busy="true">
+    <div className="nb-rows nb-pending" aria-busy="true">
       <p className="visually-hidden" role="status">
         {label}
       </p>
       {[0, 1, 2].map((row) => (
-        <div className="list-row" key={row}>
+        <div className="nb-pending-row" key={row}>
           <span className="skeleton" />
           <span className="skeleton" />
         </div>

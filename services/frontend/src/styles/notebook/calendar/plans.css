@@ -1,0 +1,21 @@
+.nb-plan + .nb-plan {
+  border-top: 1px solid var(--line-strong);
+}
+
+.nb-plans > .nb-notice + .nb-plan {
+  border-top: 1px solid var(--line);
+}
+
+.nb-plans:has(.nb-plan) > .nb-foot {
+  padding-left: calc(var(--space-5) + 2.5rem + var(--space-4));
+}
+
+@media (max-width: 720px) {
+  .nb-plans:has(.nb-plan) > .nb-foot {
+    padding-left: var(--space-4);
+  }
+
+  .nb-plans > .nb-foot > .button {
+    width: 100%;
+  }
+}

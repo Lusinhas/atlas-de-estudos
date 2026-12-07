@@ -6,8 +6,7 @@
   background: var(--surface);
 }
 
-.nb-readerbar-inner,
-.nb-reader {
+.nb-readerbar-inner {
   width: min(52rem, 100% - 2 * var(--page-gutter));
   margin-inline: auto;
 }
@@ -29,8 +28,6 @@
   border-radius: var(--radius-s);
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Box } from "~/features/notebook/layout";
 import type { Step } from "~/features/notebook/local";
 import { AtlasIcon } from "~/ui/elements";
 import { day } from "./stage";
@@ -16,16 +17,14 @@ export function Session({ due, refresh }: Props) {
   }
 
   return (
-    <section className="window nb-session" aria-labelledby="nb-session-title">
-      <div className="window-title" aria-hidden="true">
-        <AtlasIcon name="clock" size={16} />
-        Sessão de hoje
-      </div>
-      <div className="window-body nb-session-body">
-        <div className="nb-session-copy">
-          <h2 id="nb-session-title">Praticar o que está na hora</h2>
-          <p role="status">{message(status === "done", due.length)}</p>
-        </div>
+    <Box
+      id="nb-session-title"
+      title="Praticar o que está na hora"
+      className="nb-session"
+      meta={<p aria-hidden="true">Sessão de hoje</p>}
+    >
+      <div className="nb-session-body">
+        <p role="status">{message(status === "done", due.length)}</p>
         <button
           type="button"
           className="button primary"
@@ -36,27 +35,33 @@ export function Session({ due, refresh }: Props) {
           <AtlasIcon name="history" size={16} />
           {pending ? "Consultando revisões…" : "Consultar revisões de hoje"}
         </button>
-        {status === "done" && due.length > 0 && (
-          <ul className="list nb-due">
-            {due.map((step) => (
-              <li className="list-row" key={step.id}>
-                <span className="nb-due-copy">
-                  <strong>{step.title}</strong>
-                  <time dateTime={step.due}>Prevista para {day(step.due)}</time>
-                </span>
-                <a
-                  className="button small"
-                  href={`/questoes/${encodeURIComponent(step.id)}`}
-                >
-                  Abrir questão de revisão
-                  <AtlasIcon name="arrow" size={16} />
-                </a>
-              </li>
-            ))}
-          </ul>
-        )}
       </div>
-    </section>
+      {status === "done" && due.length > 0 && <Due due={due} />}
+    </Box>
+  );
+}
+
+function Due({ due }: { due: Step[] }) {
+  return (
+    <ol className="nb-rows nb-due">
+      {due.map((step, index) => (
+        <li className="nb-due-row" key={step.id}>
+          <span className="nb-index" aria-hidden="true">
+            {index + 1}
+          </span>
+          <span className="nb-due-copy">
+            <strong>{step.title}</strong>
+            <time className="nb-meta" dateTime={step.due}>
+              Prevista para {day(step.due)}
+            </time>
+          </span>
+          <a className="nb-open" href={`/questoes/${encodeURIComponent(step.id)}`}>
+            Abrir questão de revisão
+            <AtlasIcon name="arrow" size={16} />
+          </a>
+        </li>
+      ))}
+    </ol>
   );
 }
 

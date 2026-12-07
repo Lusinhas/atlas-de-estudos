@@ -1,79 +1,58 @@
-.nb-manage {
-  display: grid;
-  gap: var(--space-6);
-}
-
-.nb-devices {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
-  gap: var(--space-4);
-}
-
 .nb-device {
   display: grid;
-  align-content: start;
-  gap: var(--space-5);
-  transition: border-color var(--duration-quick) var(--ease-out);
-}
-
-.nb-device[data-current] {
-  border-color: var(--blue-700);
-  box-shadow: inset 3px 0 0 var(--area);
-}
-
-.nb-device-head {
-  display: flex;
+  grid-template-columns: 2.5rem minmax(0, 1fr) minmax(0, 1.5fr);
   align-items: center;
-  gap: var(--space-3);
-  min-width: 0;
+  gap: var(--space-3) var(--space-4);
+  padding: var(--space-4) var(--space-5);
 }
 
-.nb-device-icon {
-  display: grid;
-  flex: none;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-m);
-  background: var(--sunken);
+.nb-device > .nb-mark {
+  color: var(--text-faint);
+}
+
+.nb-device[data-current] > .nb-mark,
+.nb-device[data-current] .nb-meta {
   color: var(--area);
 }
 
-.nb-device-head > div {
+.nb-device-copy {
+  display: grid;
+  gap: 2px;
   min-width: 0;
 }
 
-.nb-device h3 {
-  font-size: var(--size-title);
-  overflow-wrap: anywhere;
-}
-
-.nb-device-head p {
-  color: var(--text-faint);
-  font: var(--size-label) / 1.4 var(--font-ui);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
+.nb-device-copy > h3 {
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
   overflow-wrap: anywhere;
 }
 
 .nb-rename {
-  display: grid;
-  gap: var(--space-3);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-2) var(--space-3);
 }
 
-.nb-rename > label {
-  display: grid;
+.nb-rename > .nb-field {
+  flex: 1 1 12rem;
 }
 
 .nb-rename input {
-  width: 100%;
+  min-height: var(--control-compact);
 }
 
-.nb-rename > .actions {
-  gap: var(--space-2);
+@container (max-width: 44rem) {
+  .nb-device {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+  }
+
+  .nb-rename {
+    grid-column: 1 / -1;
+  }
 }
 
-.nb-device[data-current] .nb-device-head p {
-  color: var(--area);
+@media (max-width: 720px) {
+  .nb-device {
+    padding-inline: var(--space-4);
+  }
 }

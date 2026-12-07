@@ -392,18 +392,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/calendar/](../../services/frontend/src/features/notebook/calendar/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/calendar/index.ts) — Expõe a tela de revisão espaçada pelo componente `Calendar`.
-- [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão do caderno e separa as etapas que vencem hoje das demais.
-- [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Lista os planos de revisão com suas etapas ou explica como agendar a primeira retomada.
-- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Consulta as revisões de hoje e oferece até três questões que já venceram.
-- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa do plano com data, situação e acesso à questão disponível.
+- [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão do caderno, separa as etapas que vencem hoje e monta a sessão e o calendário na coluna principal.
+- [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o painel do calendário com um grupo numerado por habilidade, as etapas em linhas e a fila manual como última linha, ou explica como agendar a primeira retomada.
+- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Consulta as revisões de hoje no painel da sessão e lista em linhas até três questões que já venceram.
+- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa em linha com marcador de situação, data e etiqueta, e torna a linha inteira o acesso à questão disponível.
 
 **[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
 
 - [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica coleção e pesquisa e conduz a remoção com confirmação e saída animada da linha.
-- [card.tsx](../../services/frontend/src/features/notebook/collection/card.tsx) — Apresenta um registro com etiquetas de coleção e estado, data, texto e ações de abrir ou remover.
-- [filters.tsx](../../services/frontend/src/features/notebook/collection/filters.tsx) — Renderiza a seleção de coleção, a pesquisa e a linha de contagem com a ação de limpar filtros.
+- [filters.tsx](../../services/frontend/src/features/notebook/collection/filters.tsx) — Renderiza a faixa de ferramentas com coleção e pesquisa, a contagem com a ação de limpar filtros e a mensagem sem resultados.
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros locais.
-- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos e áreas e prepara o texto pesquisável de cada linha.
+- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, áreas e ícones e prepara o texto pesquisável de cada linha.
+- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com ícone do tipo, coleção, data, estados e texto. A linha inteira abre o conteúdo e a remoção fica acima do link.
 
 **[features/notebook/database/](../../services/frontend/src/features/notebook/database/)**
 
@@ -411,6 +411,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [io.ts](../../services/frontend/src/features/notebook/database/io.ts) — Encapsula a abertura de bancos, os pedidos de leitura e a conclusão de transações.
 - [schema.ts](../../services/frontend/src/features/notebook/database/schema.ts) — Define a estrutura de armazenamento do caderno e abre a base IndexedDB do aparelho.
 - [types.ts](../../services/frontend/src/features/notebook/database/types.ts) — Descreve registros, perfis, aparelhos e o estado de sincronização armazenados localmente.
+
+**[features/notebook/layout/](../../services/frontend/src/features/notebook/layout/)**
+
+- [box.tsx](../../services/frontend/src/features/notebook/layout/box.tsx) — Monta o painel do caderno com a barra de título, o título focável e a área de ações ou metadados.
+- [frame.tsx](../../services/frontend/src/features/notebook/layout/frame.tsx) — Divide a página do caderno entre a coluna principal e a coluna lateral, que termina com as ferramentas.
+- [index.ts](../../services/frontend/src/features/notebook/layout/index.ts) — Expõe o painel, a moldura com coluna lateral e as aberturas das rotas do caderno.
+- [pages.ts](../../services/frontend/src/features/notebook/layout/pages.ts) — Define o título, o rótulo, a descrição e a ilustração da abertura de cada rota do caderno.
+- [tools.tsx](../../services/frontend/src/features/notebook/layout/tools.tsx) — Lista na coluna lateral as páginas do caderno e marca a página aberta em vídeo invertido.
 
 **[features/notebook/local/](../../services/frontend/src/features/notebook/local/)**
 
@@ -421,11 +429,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
-- [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Permite escrever e salvar uma anotação com título no painel que se abre na lista de registros.
+- [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Permite escrever e salvar uma anotação com título na faixa que se abre abaixo da barra de título dos registros.
 - [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Apresenta o caderno vazio com ilustração e acesso às aulas e às questões.
-- [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` e as ferramentas `Tools` da abertura do caderno.
-- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Carrega o resumo local e reúne a nova anotação, o esqueleto de carregamento e a coleção de registros.
-- [tools.tsx](../../services/frontend/src/features/notebook/overview/tools.tsx) — Oferece na abertura do caderno os atalhos para revisão, erros, leitura sem rede e sincronização.
+- [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
+- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Carrega o resumo local e monta o painel dos registros com a nova anotação na barra de título, o esqueleto de carregamento e a coleção.
 
 **[features/notebook/profile/](../../services/frontend/src/features/notebook/profile/)**
 
@@ -443,22 +450,22 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
 
-- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Lista as questões classificadas com os totais por causa e devolve o foco quando uma classificação sai da lista.
+- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta o painel das questões classificadas com os totais por causa na coluna lateral e devolve o foco ao título do painel quando uma classificação sai da lista.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe a tela do caderno de erros.
-- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada e oferece outra questão do assunto e o agendamento da revisão.
-- [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Conta as causas registradas e oferece a edição ou a remoção da classificação.
+- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada em linha e abre a edição da classificação logo abaixo das ações.
+- [practice.tsx](../../services/frontend/src/features/notebook/review/practice.tsx) — Procura outra questão do assunto, leva o foco à questão encontrada e agenda a revisão espaçada.
+- [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Conta as causas registradas no painel lateral e oferece a edição ou a remoção da classificação.
 
 **[features/notebook/screens/](../../services/frontend/src/features/notebook/screens/)**
 
 - [connection.tsx](../../services/frontend/src/features/notebook/screens/connection.tsx) — Explica o acesso offline em uma instalação protegida e oferece as rotas do caderno e da biblioteca.
 - [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
-- [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela solicitada e monta o caminho, a abertura e o conteúdo de cada página do caderno.
-- [pages.ts](../../services/frontend/src/features/notebook/screens/pages.ts) — Define o título, o rótulo, a descrição e a ilustração da abertura de cada rota do caderno.
+- [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela solicitada e monta o caminho, a faixa de título e o conteúdo de cada página do caderno.
 - [trail.tsx](../../services/frontend/src/features/notebook/screens/trail.tsx) — Mostra o caminho da página até o caderno e a seção atual.
 
 **[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
 
-- [actions.tsx](../../services/frontend/src/features/notebook/shared/actions.tsx) — Fornece o carregamento e a execução de tarefas, os avisos, o esqueleto de espera e os destinos de registros.
+- [actions.tsx](../../services/frontend/src/features/notebook/shared/actions.tsx) — Fornece o carregamento e a execução de tarefas, os avisos, as linhas de espera dos painéis e os destinos de registros.
 - [confirm.tsx](../../services/frontend/src/features/notebook/shared/confirm.tsx) — Exibe a confirmação de uma ação destrutiva e informa ao componente se ela foi confirmada ou cancelada.
 - [index.ts](../../services/frontend/src/features/notebook/shared/index.ts) — Expõe os auxiliares assíncronos, avisos, confirmações, transições e causas usados nas telas do caderno.
 - [motion.tsx](../../services/frontend/src/features/notebook/shared/motion.tsx) — Abre e recolhe painéis com transição, conduz o ciclo do diálogo modal e aguarda o fim das animações.
@@ -494,26 +501,26 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/offline/library/](../../services/frontend/src/features/offline/library/)**
 
 - [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a página da biblioteca sem rede e reexporta a consulta ao catálogo.
-- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe a biblioteca do aparelho e a janela de download com os estados do catálogo.
-- [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, a conferência do tamanho e a confirmação do download em três etapas.
-- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com tamanho e data e as ações de leitura e remoção.
+- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe a biblioteca do aparelho na coluna principal e o painel de download com os estados do catálogo na coluna lateral.
+- [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, a conferência do tamanho e a confirmação do download em três etapas listadas no topo do painel.
+- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos em linhas com tamanho e data. A linha inteira abre a leitura e a remoção fica acima do link.
 - [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém os downloads, calcula o tamanho do conjunto e acompanha a preparação ou exclusão de um pacote.
 
 **[features/offline/questions/](../../services/frontend/src/features/offline/questions/)**
 
 - [choices.tsx](../../services/frontend/src/features/offline/questions/choices.tsx) — Registra a resposta de uma questão salva e marca a alternativa escolhida e o gabarito.
 - [index.ts](../../services/frontend/src/features/offline/questions/index.ts) — Expõe o exercício interativo disponível dentro de um pacote offline.
-- [page.tsx](../../services/frontend/src/features/offline/questions/page.tsx) — Apresenta a questão salva com material de apoio, enunciado, resposta e resolução.
+- [page.tsx](../../services/frontend/src/features/offline/questions/page.tsx) — Apresenta a questão salva num painel com barra de título, material de apoio, enunciado, resposta e resolução.
 - [pieces.ts](../../services/frontend/src/features/offline/questions/pieces.ts) — Extrai passagens e destaques do material da questão para a leitura offline.
 - [support.tsx](../../services/frontend/src/features/offline/questions/support.tsx) — Apresenta os materiais de apoio associados à questão armazenada.
 
 **[features/offline/reader/](../../services/frontend/src/features/offline/reader/)**
 
-- [chapters.tsx](../../services/frontend/src/features/offline/reader/chapters.tsx) — Renderiza teoria, exemplos, exercícios e fontes do pacote local em painéis expansíveis.
+- [chapters.tsx](../../services/frontend/src/features/offline/reader/chapters.tsx) — Renderiza teoria, exemplos, exercícios e fontes do pacote local em painéis expansíveis cujo cabeçalho funciona como barra de título.
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
 - [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Carrega o pacote pelo identificador e prepara endereços locais para as imagens.
-- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, a aula, as questões ou o estado de indisponibilidade.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, a faixa de título da aula, os capítulos, as questões ou o estado de indisponibilidade.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 
@@ -1002,19 +1009,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/vault/connection/](../../services/frontend/src/features/vault/connection/)**
 
-- [forms.tsx](../../services/frontend/src/features/vault/connection/forms.tsx) — Coleta o nome do aparelho e a frase para criar ou recuperar uma conexão e explica as etapas do cofre.
 - [index.ts](../../services/frontend/src/features/vault/connection/index.ts) — Expõe a tela de sincronização `Sync`.
-- [page.tsx](../../services/frontend/src/features/vault/connection/page.tsx) — Apresenta o estado do vínculo e o fluxo de conexão ou os aparelhos de um caderno vinculado.
+- [page.tsx](../../services/frontend/src/features/vault/connection/page.tsx) — Monta a página com o painel de conexão ou de aparelhos na coluna principal e a explicação do cofre na coluna lateral, e leva o foco ao título do painel quando o vínculo muda.
 - [state.ts](../../services/frontend/src/features/vault/connection/state.ts) — Mantém o estado da conexão e coordena as ações e mensagens da tela de sincronização.
-- [status.tsx](../../services/frontend/src/features/vault/connection/status.tsx) — Mostra o estado da sincronização com a última atualização e explica como o cofre protege o caderno.
+- [status.tsx](../../services/frontend/src/features/vault/connection/status.tsx) — Mostra o estado da sincronização na primeira linha do painel, com a última atualização, e explica como o cofre protege o caderno.
 
 **[features/vault/devices/](../../services/frontend/src/features/vault/devices/)**
 
-- [card.tsx](../../services/frontend/src/features/vault/devices/card.tsx) — Apresenta um aparelho com nome, plataforma e as ações de renomear ou remover.
-- [danger.tsx](../../services/frontend/src/features/vault/devices/danger.tsx) — Define as confirmações da desconexão local, da remoção de aparelho e da exclusão do cofre e apresenta o painel que oferece a desconexão e a exclusão.
+- [danger.tsx](../../services/frontend/src/features/vault/devices/danger.tsx) — Define as confirmações da desconexão local, da remoção de aparelho e da exclusão do cofre e apresenta o painel expansível que oferece a desconexão e a exclusão.
 - [index.ts](../../services/frontend/src/features/vault/devices/index.ts) — Expõe o painel de gerenciamento de aparelhos `Manage`.
-- [manage.tsx](../../services/frontend/src/features/vault/devices/manage.tsx) — Coordena os aparelhos, a frase, o painel de vínculo e as confirmações do caderno conectado.
-- [phrase.tsx](../../services/frontend/src/features/vault/devices/phrase.tsx) — Revela a frase de sincronização sob demanda, permite copiá-la e a retira da página ao ocultar.
+- [manage.tsx](../../services/frontend/src/features/vault/devices/manage.tsx) — Monta o painel dos aparelhos conectados, a frase, o painel de vínculo e as confirmações do caderno conectado.
+- [phrase.tsx](../../services/frontend/src/features/vault/devices/phrase.tsx) — Revela a frase de sincronização sob demanda em seu painel, permite copiá-la e a retira da página ao ocultar.
+- [row.tsx](../../services/frontend/src/features/vault/devices/row.tsx) — Apresenta um aparelho em linha com nome, plataforma, troca de nome e remoção.
 
 **[features/vault/identity/](../../services/frontend/src/features/vault/identity/)**
 
@@ -1035,6 +1041,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/vault/outgoing/index.ts) — Expõe o preparo dos lotes cifrados e o controlador de envio.
 - [queue.ts](../../services/frontend/src/features/vault/outgoing/queue.ts) — Cifra registros pendentes e divide o envio por quantidade de itens e tamanho em bytes.
 - [send.ts](../../services/frontend/src/features/vault/outgoing/send.ts) — Transmite os lotes preparados e encaminha suas confirmações para a persistência local.
+
+**[features/vault/pairing/](../../services/frontend/src/features/vault/pairing/)**
+
+- [form.tsx](../../services/frontend/src/features/vault/pairing/form.tsx) — Coleta o nome do aparelho e a frase para criar ou recuperar uma conexão, com o título e as etapas do cofre ao lado dos campos.
+- [index.ts](../../services/frontend/src/features/vault/pairing/index.ts) — Expõe o painel de conexão `Connect`.
+- [panel.tsx](../../services/frontend/src/features/vault/pairing/panel.tsx) — Monta o painel de conexão com o estado do vínculo, a restauração do vínculo anterior e as linhas de primeiro aparelho e de frase.
+- [phrase.tsx](../../services/frontend/src/features/vault/pairing/phrase.tsx) — Apresenta o campo da frase de sincronização, liga o erro ao campo e leva o foco a ele quando a frase é recusada.
 
 **[features/vault/records/](../../services/frontend/src/features/vault/records/)**
 

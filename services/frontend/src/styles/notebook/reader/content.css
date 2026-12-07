@@ -1,5 +1,17 @@
+.nb-panel {
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+}
+
+.nb-chapter > summary {
+  background: var(--sunken);
+  font: 400 var(--display-s) / var(--leading-display) var(--font-display);
+}
+
 .nb-chapter-body {
-  padding: var(--space-5) var(--space-6) var(--space-6);
+  padding: var(--space-5) var(--space-5) var(--space-6);
   color: var(--text-read);
   font-size: var(--size-read);
   line-height: var(--leading-read);

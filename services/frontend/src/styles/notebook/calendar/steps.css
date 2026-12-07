@@ -1,48 +1,73 @@
-.nb-step-mark {
+.nb-step {
   display: grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 3.5rem;
+  padding: var(--space-2) var(--space-5);
+  color: var(--text);
+}
+
+.nb-step > .nb-index {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
   background: var(--sunken);
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    border-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out);
 }
 
-.nb-step[data-state="done"] .nb-step-mark {
+.nb-step[data-state="done"] > .nb-index {
   border-color: var(--success-line);
   background: var(--success-surface);
   color: var(--success);
 }
 
-.nb-step[data-state="open"] .nb-step-mark {
+.nb-step[data-state="open"] > .nb-index {
   border-color: var(--select);
   background: var(--select);
   color: var(--select-ink);
 }
 
-.nb-step-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: 28px;
-  color: var(--text-soft);
-  font: var(--size-label) / 1.4 var(--font-ui);
+.nb-step:has(.nb-open:hover) > .nb-index {
+  border-color: currentColor;
+  background: transparent;
+}
+
+.nb-step-copy {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
 }
 
 .nb-step-title {
-  margin-top: var(--space-1);
-  color: var(--text);
-  line-height: var(--leading-ui);
+  color: inherit;
+  font: var(--weight-medium) var(--size-body) / var(--leading-tight) var(--font-text);
+  overflow-wrap: anywhere;
 }
 
-.nb-step-note {
-  color: var(--text-faint);
-  font-size: var(--size-small);
+.nb-step[data-state="later"] .nb-step-title {
+  color: var(--text-soft);
 }
 
-.nb-step-copy > .button {
-  margin-top: var(--space-3);
+@media (max-width: 720px) {
+  .nb-step {
+    padding: var(--space-3) var(--space-4);
+  }
+}
+
+@container (max-width: 44rem) {
+  .nb-step {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: var(--space-1) var(--space-3);
+  }
+
+  .nb-step > .nb-index {
+    align-self: start;
+  }
+
+  .nb-step > .nb-open {
+    grid-column: 2;
+  }
 }
