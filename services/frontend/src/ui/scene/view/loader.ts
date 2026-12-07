@@ -1,5 +1,4 @@
 import type { Settings } from "~/ui/scene/render";
-import { read } from "./settings";
 
 type Stop = () => void;
 type Play = (
@@ -20,12 +19,6 @@ export function watch(frame: HTMLElement, settings: Settings): Stop {
   const launch = new Launch(canvas, settings);
 
   return () => launch.cancel();
-}
-
-export function playScenes(root: ParentNode) {
-  for (const frame of root.querySelectorAll<HTMLElement>("[data-scene]")) {
-    watch(frame, read(frame));
-  }
 }
 
 class Launch {

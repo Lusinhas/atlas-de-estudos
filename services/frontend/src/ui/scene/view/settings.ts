@@ -35,19 +35,6 @@ export function marks(settings: Settings) {
   };
 }
 
-export function read({ dataset }: Pick<HTMLElement, "dataset">): Settings {
-  const grain = Number(dataset.grain);
-
-  return {
-    model: dataset.scene ?? "",
-    preset: dataset.preset === "hero" ? "hero" : "band",
-    still: dataset.still !== undefined,
-    orbit: dataset.orbit !== undefined,
-    floor: dataset.floor !== undefined,
-    grain: grain > 0 ? grain : 4,
-  };
-}
-
 function texture(preset: Preset, still: boolean, width: number) {
   if (still) {
     return width < 96 ? 2 : 3;

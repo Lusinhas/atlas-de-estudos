@@ -1,6 +1,10 @@
 import { AtlasIcon } from "~/ui/elements";
 
 const words = ["Aulas", "Questões", "Provas", "Redações", "Treinos", "Caderno"];
+const laps = 4;
+const run = Array.from({ length: laps }, (_, lap) =>
+  words.map((word) => ({ id: `${lap}-${word}`, word })),
+).flat();
 
 export function Marquee() {
   return (
@@ -16,8 +20,8 @@ export function Marquee() {
 function Run() {
   return (
     <span className="marquee-run">
-      {words.map((word) => (
-        <span key={word}>
+      {run.map(({ id, word }) => (
+        <span key={id}>
           {word}
           <AtlasIcon name="down" size={16} />
         </span>

@@ -1,0 +1,9 @@
+:root[data-motion="paused"] :is(.marquee-track, .skeleton, .nb-status > .button > svg) {
+  animation-play-state: paused;
+}
+
+:root[data-motion="paused"] .loading-dots::after,
+:root[data-motion="paused"]
+  main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
+  animation-play-state: paused;
+}

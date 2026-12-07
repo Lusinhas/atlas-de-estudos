@@ -4,22 +4,25 @@ Este guia acompanha as ações do usuário desde a página ou o controle até a 
 
 ## Entrada, renderização e movimento
 
-A página inicial apresenta os caminhos de estudo, exemplos de uso do caderno e atalhos para as áreas do Atlas. Essas seções podem aparecer em uma instalação com catálogo vazio. O frontend resolve o endereço e, para páginas dependentes do acervo, consulta a API interna antes de renderizar o HTML. A passagem pelo binding deve conservar o contexto da solicitação sem expor ao navegador o ambiente do backend.
+A página inicial apresenta a abertura com a pilha de livros em 3D, os caminhos de estudo, exemplos de uso do caderno e atalhos para as áreas do Atlas. Essas seções podem aparecer em uma instalação com catálogo vazio. O frontend resolve o endereço e, para páginas dependentes do acervo, consulta a API interna antes de renderizar o HTML. A passagem pelo binding deve conservar o contexto da solicitação sem expor ao navegador o ambiente do backend.
 
 - [Módulo da página inicial](../../services/frontend/src/features/home/)
 - [Worker do frontend](../../services/frontend/src/application/worker/)
 - [Resolução da página](../../services/frontend/src/application/routing/request.ts)
 - [Carregamento no servidor](../../services/frontend/src/application/server/load.ts)
 
-A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. A tela do leitor offline tem composição própria.
+A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. O botão **Pausar animações** da linha de estado marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. A faixa corrida e as demais animações em laço param onde estão, e as cenas 3D mostram um quadro parado, como no movimento reduzido. A tela do leitor offline tem composição própria.
 
 - [Renderização de HTML no servidor](../../services/frontend/src/application/server/render.tsx)
 - [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
 - [Transições entre seções](../../services/frontend/src/application/client/motion.ts)
+- [Pausa das animações](../../services/frontend/src/ui/header/status/motion.ts)
+- [Cenas 3D](../../services/frontend/src/ui/scene/)
 
-Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado, entrada única da ilustração e movimento reduzido. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
+Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as caixas vazias sem WebGL, a largura da faixa corrida e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
 
 - [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header.spec.ts)
+- [Teste de movimento do Início](../../tests/suites/features/entry/motion.spec.ts)
 - [Teste de movimento no navegador](../../tests/suites/features/navigation/motion.spec.ts)
 - [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
 

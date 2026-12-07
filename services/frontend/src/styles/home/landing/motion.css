@@ -1,19 +1,15 @@
 @media (prefers-reduced-motion: no-preference) {
-  .welcome-copy > :not(h1) {
-    animation: atlas-rise var(--duration-page) var(--ease-out) backwards;
+  .welcome-stage {
+    animation: atlas-fade var(--duration-page) var(--ease-out) backwards;
   }
 
   .welcome-copy > h1 {
     animation: welcome-lift var(--duration-page) var(--ease-out) backwards;
   }
 
-  .welcome-copy > :nth-child(n + 3) {
-    animation-delay: var(--duration-instant);
-  }
-
-  .welcome-art img {
-    animation: welcome-drop calc(var(--duration-page) * 2) steps(4, end)
-      var(--duration-quick) backwards;
+  .welcome-copy > :not(h1) {
+    animation: atlas-rise calc(var(--duration-page) - var(--duration-instant))
+      var(--ease-out) var(--duration-instant) backwards;
   }
 
   .welcome h1 em::after {
@@ -21,10 +17,8 @@
   }
 }
 
-@keyframes welcome-drop {
-  from {
-    translate: 0 -16px;
-  }
+:root[data-motion="paused"] .welcome h1 em::after {
+  animation-name: none;
 }
 
 @keyframes welcome-lift {

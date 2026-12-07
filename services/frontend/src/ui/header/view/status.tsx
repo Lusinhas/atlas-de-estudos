@@ -9,6 +9,11 @@ export function Status() {
             Sem conexão · o caderno continua salvo neste aparelho
           </span>
         </p>
+        <button type="button" className="motion-toggle" data-motion-toggle="">
+          <i className="motion-glyph" aria-hidden="true" />
+          <span className="motion-pause">Pausar animações</span>
+          <span className="motion-resume">Retomar animações</span>
+        </button>
       </div>
     </div>
   );

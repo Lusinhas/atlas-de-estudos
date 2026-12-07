@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { floored, lowest } from "~/ui/scene/gpu";
 import { fit } from "~/ui/scene/render/raster";
-import { marks, read, resolve } from "~/ui/scene/view/settings";
+import { marks, resolve } from "~/ui/scene/view/settings";
 
 test("as predefinições escolhem órbitas, chão e grão quando a página não informa", () => {
   expect(resolve("book", {}, 384)).toEqual({
@@ -29,22 +29,25 @@ test("as predefinições escolhem órbitas, chão e grão quando a página não 
   });
 });
 
-test("os atributos do HTML recriam as mesmas escolhas nas listagens sem hidratação", () => {
-  for (const settings of [
-    resolve("book", {}, 384),
-    resolve("stack", { preset: "hero" }, 560),
-    resolve("flask", { still: true }, 64),
-  ]) {
-    const dataset: Record<string, string> = {};
-
-    for (const [name, value] of Object.entries(marks(settings))) {
-      if (value !== undefined) {
-        dataset[name.slice(5)] = String(value);
-      }
-    }
-
-    expect(read({ dataset })).toEqual(settings);
-  }
+test("os atributos do HTML registram o modelo, a predefinição e o grão", () => {
+  expect(marks(resolve("book", {}, 384))).toEqual({
+    "data-scene": "book",
+    "data-preset": undefined,
+    "data-still": undefined,
+    "data-orbit": "",
+    "data-floor": undefined,
+    "data-grain": 4,
+  });
+  expect(marks(resolve("stack", { preset: "hero" }, 560))).toMatchObject({
+    "data-preset": "hero",
+    "data-orbit": undefined,
+    "data-floor": "",
+    "data-grain": 3,
+  });
+  expect(marks(resolve("flask", { still: true }, 64))).toMatchObject({
+    "data-still": "",
+    "data-grain": 2,
+  });
 });
 
 test("a resolução acompanha a caixa desenhada e o grão escolhido", () => {

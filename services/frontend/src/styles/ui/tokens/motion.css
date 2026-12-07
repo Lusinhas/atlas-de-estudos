@@ -11,7 +11,7 @@
   --cadence-blink: 1s;
   --cadence-loading: 1.2s;
   --cadence-toast: 6s;
-  --cadence-marquee: 48s;
+  --cadence-marquee: 192s;
 }
 
 @media (prefers-reduced-motion: reduce) {

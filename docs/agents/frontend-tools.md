@@ -136,7 +136,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [motion.test.ts](../../services/frontend/tests/scene/frames/motion.test.ts) — Confere o limite de 30 quadros por segundo, o avanço do tempo sem saltos e o quadro parado da pausa global e do movimento reduzido.
 - [camera.test.ts](../../services/frontend/tests/scene/frames/camera.test.ts) — Verifica as predefinições de órbita, chão, balanço e distância, os giros de 20 e de 10 graus por segundo, as cópias menores e mais escuras e o enquadramento da faixa, da abertura e dos ícones.
-- [settings.test.ts](../../services/frontend/tests/scene/frames/settings.test.ts) — Verifica os padrões de cada predefinição e o grão dos ícones pequenos, a ida e a volta das escolhas pelos atributos do HTML, a resolução calculada pela caixa desenhada e o plano do chão encostado no ponto mais baixo.
+- [settings.test.ts](../../services/frontend/tests/scene/frames/settings.test.ts) — Verifica os padrões de cada predefinição e o grão dos ícones pequenos, os atributos do HTML que registram as escolhas, a resolução calculada pela caixa desenhada e o plano do chão encostado no ponto mais baixo.
 
 ### [tests/search/](../../services/frontend/tests/search/)
 

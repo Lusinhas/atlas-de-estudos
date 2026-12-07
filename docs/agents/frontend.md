@@ -272,9 +272,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe a abertura, as faixas dos caminhos e o componente de faixa usado também pelo caderno.
 - [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta uma faixa com o objeto 3D da área, título, linha de apoio e conteúdo, no tom escuro ou claro.
-- [marquee.tsx](../../services/frontend/src/features/home/landing/marquee.tsx) — Repete os nomes das seções numa faixa decorativa escondida das tecnologias assistivas.
+- [marquee.tsx](../../services/frontend/src/features/home/landing/marquee.tsx) — Repete quatro vezes os nomes das seções em cada metade da faixa decorativa, para cobrir telas de até 2560 px, e a esconde das tecnologias assistivas.
 - [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Alterna as faixas de Aulas, Questões, Provas, Redações e Treinos com o objeto, a descrição e a ação de cada área.
-- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o título, a linha de apoio, a descrição, as ações, o estudante pixelado e a faixa corrida da capa.
+- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta a caixa com a pilha de livros em 3D, o título, a descrição, as ações e a faixa corrida da capa, com o cadeado e o convite para entrar quando o visitante precisa de conta.
 
 </details>
 
@@ -1211,8 +1211,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
 
-- [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da conexão do aparelho.
-- [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão e remove a marca ao reconectar.
+- [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da linha de estado, que acompanha a conexão e a pausa das animações.
+- [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão, remove a marca ao reconectar e liga a pausa das animações.
+- [motion.ts](../../services/frontend/src/ui/header/status/motion.ts) — Restaura a escolha guardada no `localStorage` como `data-motion` na raiz, alterna entre `paused` e `running` no botão da linha de estado e acompanha a mesma escolha feita em outra aba.
 
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
@@ -1279,13 +1280,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/scene/](../../services/frontend/src/ui/scene/)**
 
-- [index.ts](../../services/frontend/src/ui/scene/index.ts) — Expõe o componente `Scene`, a ativação `playScenes` para o HTML estático das listagens, as chaves `models` com os nomes `labels` em português, a validação `isModel` e os tipos `Model` e `Preset`, sem incluir o renderizador no módulo da página.
+- [index.ts](../../services/frontend/src/ui/scene/index.ts) — Expõe o componente `Scene`, as chaves `models` com os nomes `labels` em português, a validação `isModel` e os tipos `Model` e `Preset`, sem incluir o renderizador no módulo da página.
 
 **[ui/scene/view/](../../services/frontend/src/ui/scene/view/)**
 
-- [index.ts](../../services/frontend/src/ui/scene/view/index.ts) — Expõe o componente das cenas e a ativação em páginas sem hidratação.
+- [index.ts](../../services/frontend/src/ui/scene/view/index.ts) — Expõe o componente das cenas.
 - [scene.tsx](../../services/frontend/src/ui/scene/view/scene.tsx) — Renderiza no servidor a caixa de `--scene-size` com a proporção de `width` e `height`, o canvas na resolução do grão e os atributos das escolhas. Sem `label`, a caixa fica oculta dos leitores de tela; com `label`, vira uma imagem nomeada.
-- [settings.ts](../../services/frontend/src/ui/scene/view/settings.ts) — Resolve os padrões de cada predefinição, inclusive o grão menor dos ícones parados abaixo de 96 px, grava as escolhas em atributos `data-` e as relê nas listagens entregues sem hidratação.
+- [settings.ts](../../services/frontend/src/ui/scene/view/settings.ts) — Resolve os padrões de cada predefinição, inclusive o grão menor dos ícones parados abaixo de 96 px, e grava as escolhas em atributos `data-` usados pelas folhas de estilo e pelos testes.
 - [loader.ts](../../services/frontend/src/ui/scene/view/loader.ts) — Espera a cena entrar na tela e o navegador ficar ocioso para importar o renderizador uma única vez, impede ativações duplicadas do mesmo canvas e mantém a caixa vazia quando o módulo, o `IntersectionObserver` ou o `ResizeObserver` faltam.
 
 **[ui/scene/presets/](../../services/frontend/src/ui/scene/presets/)**

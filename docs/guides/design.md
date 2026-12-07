@@ -60,7 +60,7 @@ Os tamanhos de texto usam o prefixo `--size-`: `micro`, `small`, `label`, `nav`,
 | `--duration-slow` | 260 ms | Expansão de painéis, deslizamento da seleção, janelas modais. |
 | `--duration-page` | 280 ms | Chegada de página. |
 
-Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa de carregamento e reticências) e `--cadence-toast` (tempo do aviso, igual ao do script). Use `--ease-out` para entradas e respostas, `--ease-in` para saídas curtas e `--ease-in-out` para trajetos contínuos. Com movimento reduzido, os tokens valem zero e as mudanças ficam imediatas. Anime `transform`, `translate`, `opacity` e cores. Para expandir conteúdo, use `.disclosure` com `<details>` ou a técnica de `grid-template-rows`. Para entrada de elementos, use `@starting-style` ou os quadros-chave `atlas-rise` e `atlas-fade`.
+Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa de carregamento e reticências), `--cadence-toast` (tempo do aviso, igual ao do script) e `--cadence-marquee` (192 s para cada metade da faixa corrida, com os nomes repetidos quatro vezes, perto de 16 px/s). O botão **Pausar animações** da linha de estado marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. Toda animação em laço declara a pausa em `styles/ui/status/pause.css` com `animation-play-state: paused`, e as cenas 3D mostram um quadro parado. Use `--ease-out` para entradas e respostas, `--ease-in` para saídas curtas e `--ease-in-out` para trajetos contínuos. Com movimento reduzido, os tokens valem zero e as mudanças ficam imediatas. Anime `transform`, `translate`, `opacity` e cores. Para expandir conteúdo, use `.disclosure` com `<details>` ou a técnica de `grid-template-rows`. Para entrada de elementos, use `@starting-style` ou os quadros-chave `atlas-rise` e `atlas-fade`.
 
 ## Componentes compartilhados
 
@@ -76,9 +76,9 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 | `.table`, `.meta` | Tabelas densas e metadados em linha. |
 | `.progress`, `.skeleton`, `.notice`, `.loading-dots` | Progresso, carregamento e mensagens de estado. |
 | `<dialog>` | Confirmações. A abertura e o fechamento já são animados. |
-| `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte ou objeto 3D opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
+| `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. |
 | `Crumb` em `~/ui/common` e `.crumb` | Caminho da página, sempre antes da abertura. |
-| `Scene` em `~/ui/scene` | Objeto 3D pixelado. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e chão xadrez; `still` desenha um ícone parado; `orbit`, `floor` e `grain` ajustam cópias, chão e tamanho do pixel. Com `label`, a cena vira uma imagem nomeada. A cor vem de `--area`. Nas listagens sem hidratação, chame `playScenes(root)`. |
+| `Scene` em `~/ui/scene` | Objeto 3D pixelado. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e chão xadrez; `still` desenha um ícone parado; `orbit`, `floor` e `grain` ajustam cópias, chão e tamanho do pixel. Com `label`, a cena vira uma imagem nomeada. A cor vem de `--area`. O próprio componente ativa a cena depois da hidratação; em HTML sem hidratação, a caixa fica vazia. |
 | `.section-head`, `.stack`, `.grid`, `.split`, `.sticky` | Estrutura das seções e colunas laterais. |
 | `.empty`, `.rich` | Estados vazios e conteúdo do acervo. |
 
@@ -92,7 +92,7 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 | Formulários | O formulário é um painel com barra de título e linhas de campo. Cada linha tem uma coluna de rótulo de 11rem e o campo ao lado, e as ações ficam recuadas sob os campos. Abaixo de 34rem de largura do painel, o rótulo passa para cima do campo. |
 | Barras de filtro | Use `.strip` com campos `.strip-field`. Busca, seletores e ações ficam numa faixa de uma linha acima do painel de resultados, com rótulo em Instrument Sans colado a cada campo e 44 px de altura. Filtros extras vão para **Mais filtros**, que lista os campos que guarda. |
 | Leitura e detalhe | A coluna principal tem a medida de leitura. A coluna lateral (`.split` com `.sticky`) reúne sumário, ajustes de leitura, progresso, leitura sem rede e o próximo passo. No celular, a coluna lateral vem depois do conteúdo. |
-| Início | A abertura traz o título, a linha de apoio em Instrument Sans, as ações e o estudante pixelado em três vezes o tamanho original, seguida da faixa corrida com os nomes das seções. Depois do título central, cada caminho é uma faixa com o objeto 3D da área, título curto de uma linha, linha de apoio, texto e ação. As faixas alternam entre o fundo escuro e o papel (`data-tone="paper"`), com o objeto de lados opostos e bordas pontilhadas entre os tons. O eco do título só aparece a partir de 1100 px, quando o título cabe numa linha. |
+| Início | A abertura põe, à esquerda, a caixa de 560 × 440 px com borda de 1 px, cantos de 3 px, fundo azul-marinho em degradê e marcas em L nos cantos superior esquerdo e inferior direito, onde a pilha de livros gira sobre o piso quadriculado. À direita ficam o título “Seu mundo de estudos.” com “estudos.” em azul-claro, a descrição e as ações **Conhecer o Atlas** e **Explorar aulas**. No celular, a caixa vem antes do título, na largura da coluna. A entrada termina dentro de `--duration-page`, e a faixa corrida com os nomes das seções fecha a abertura. Depois do título central, cada caminho é uma faixa com o objeto 3D da área, título curto de uma linha, linha de apoio, texto e ação. As faixas alternam entre o fundo escuro e o papel (`data-tone="paper"`), com o objeto de lados opostos e bordas pontilhadas entre os tons. O eco do título só aparece a partir de 1100 px, quando o título cabe numa linha. |
 | Conclusão | O botão mostra sempre o ícone de confirmação e o rótulo **Concluir**. Concluído, ele fica verde com **Concluída**. O carimbo do ícone só anima depois de um clique. |
 
 ## Ícones
@@ -106,7 +106,7 @@ Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa 
 
 O build converte cada obra do catálogo de stickers em arte pixelada de 128 px, ou 96 px nas trilhas, com pontilhado de Bayer e a paleta do Atlas. Exiba a arte em múltiplos inteiros do tamanho original, com `image-rendering: pixelated`. Reserve as ilustrações para a abertura de páginas, estados vazios e o Início. Os créditos do rodapé e das perguntas frequentes devem continuar visíveis.
 
-As cenas 3D seguem a mesma linguagem. O objeto é desenhado numa fração do tamanho da caixa, com sombreamento em faixas pontilhadas, ampliado com `image-rendering: pixelated` e envolvido pelo brilho `--glow-title` da área. A resolução acompanha a caixa desenhada, inclusive quando ela encolhe no celular. O renderizador só é baixado quando a cena entra na tela e o navegador fica ocioso. A caixa reserva o espaço desde o HTML e continua vazia quando o WebGL não está disponível. O objeto gira enquanto está visível, para fora da tela ou com a aba oculta e mostra um único quadro estático quando a pessoa prefere movimento reduzido ou quando a página está com `data-motion="paused"`. Os ícones parados são desenhados uma vez num único contexto compartilhado, que é liberado em seguida, e por isso podem aparecer às dezenas na mesma página.
+As cenas 3D seguem a mesma linguagem. O objeto é desenhado numa fração do tamanho da caixa, com sombreamento em faixas pontilhadas, ampliado com `image-rendering: pixelated` e envolvido pelo brilho `--glow-title` da área. A resolução acompanha a caixa desenhada, inclusive quando ela encolhe no celular. O renderizador só é baixado quando a cena entra na tela e o navegador fica ocioso. A caixa reserva o espaço desde o HTML e continua vazia quando o WebGL não está disponível. O objeto gira enquanto está visível, para fora da tela ou com a aba oculta e mostra um único quadro estático quando a pessoa prefere movimento reduzido ou quando a página está com `data-motion="paused"`, que o botão **Pausar animações** aplica. Os ícones parados são desenhados uma vez num único contexto compartilhado, que é liberado em seguida, e por isso podem aparecer às dezenas na mesma página.
 
 ## Responsividade e acessibilidade
 
@@ -133,8 +133,8 @@ A chegada da página e a marca de seleção usam View Transitions entre document
 
 ## Evite
 
-- Gradientes decorativos, desfoque, transparência de vidro e sombras difusas fora dos tokens de brilho.
+- Gradientes decorativos, desfoque, transparência de vidro e sombras difusas fora dos tokens de brilho. O fundo da caixa da cena na abertura do Início é a única exceção ao degradê.
 - Raios acima de 4 px, cartões dentro de cartões, um cartão por item de lista e mais de dois tons de fundo no mesmo grupo.
 - Caixas vazias que imitam caixas de seleção dentro de botões e rótulos em caixa alta com espaçamento largo fora do sobretítulo.
 - Cores literais nas folhas das áreas e durações fora dos tokens.
-- Animações que deslocam conteúdo já lido, repetem sem fim fora do carregamento ou ignoram o movimento reduzido. As cenas 3D são a única exceção ao giro contínuo, nas condições descritas em Ilustrações.
+- Animações que deslocam conteúdo já lido, repetem sem fim fora do carregamento ou ignoram o movimento reduzido. As cenas 3D e a faixa corrida do Início são as únicas exceções, desde que parem com o movimento reduzido e com **Pausar animações**.
