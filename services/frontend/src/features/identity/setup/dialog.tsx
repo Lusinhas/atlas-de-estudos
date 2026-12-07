@@ -1,18 +1,8 @@
 import { useState } from "react";
 import { Action, Dialog } from "~/features/identity/controls";
-import { type Factor, submit } from "~/features/identity/session";
-import { type Prepared, prepare, type Setup } from "~/features/identity/totp";
-import { SetupSteps } from "~/features/identity/verification";
-import type { Assertion } from "~/features/identity/webauthn";
 
-type Pending =
-  | { method: "totp"; setup: Prepared }
-  | { method: "passkey"; challenge: Assertion };
-
-export interface Selection {
-  method: Factor;
-  remove?: { label: string; id?: string; last: boolean };
-}
+import { conclude, type Pending, type Selection, start } from "./flow";
+import { SetupSteps } from "./steps";
 
 interface EnrollmentProps {
   selection: Selection;
@@ -35,16 +25,8 @@ export function Enrollment({ selection, close, complete }: EnrollmentProps) {
       : pending.setup;
 
   async function confirm(data: FormData, signal: AbortSignal) {
-    const password = String(data.get("password") ?? "");
-    if (remove) {
-      await submit("mfa/remove", { method, id: remove.id, password });
-    } else if (pending?.method === "passkey") {
-      const { confirmPasskey } = await import("~/features/identity/webauthn");
-      await confirmPasskey(pending.challenge, signal);
-    } else if (pending?.method === "totp") {
-      await submit("mfa/totp/finish", { code: data.get("code") });
-    } else {
-      const next = await start(method, data, password, signal);
+    if (!remove && !pending) {
+      const next = await start(method, data, signal);
       if (!signal.aborted) {
         setPending(next);
       }
@@ -52,6 +34,7 @@ export function Enrollment({ selection, close, complete }: EnrollmentProps) {
       return;
     }
 
+    await conclude(selection, pending, data, signal);
     if (!signal.aborted) {
       setClosing("complete");
     }
@@ -84,20 +67,4 @@ export function Enrollment({ selection, close, complete }: EnrollmentProps) {
       </Action>
     </Dialog>
   );
-}
-
-async function start(
-  method: Factor,
-  data: FormData,
-  password: string,
-  signal: AbortSignal,
-): Promise<Pending> {
-  if (method === "passkey") {
-    const { enrollPasskey } = await import("~/features/identity/webauthn");
-    const label = String(data.get("label") ?? "").trim();
-    return { method, challenge: await enrollPasskey(password, label, signal) };
-  }
-
-  const setup = await submit<Setup>("mfa/totp/start", { password });
-  return { method, setup: await prepare(setup) };
 }

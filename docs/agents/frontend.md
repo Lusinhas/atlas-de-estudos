@@ -335,9 +335,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/identity/factors/index.ts) — Expõe a gestão dos métodos de verificação da conta.
 - [account.tsx](../../services/frontend/src/features/identity/factors/account.tsx) — Apresenta os métodos ativos e abre os diálogos para configurar ou remover um método.
-- [enrollment.tsx](../../services/frontend/src/features/identity/factors/enrollment.tsx) — Coordena na janela modal a confirmação de posse ou a remoção do método escolhido.
 - [passkeys.tsx](../../services/frontend/src/features/identity/factors/passkeys.tsx) — Apresenta a linha de passkeys com o cadastro e cada passkey pelo nome, data e ação de remoção.
 - [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos e apresenta a linha do aplicativo autenticador e o estado de carregamento.
+
+**[features/identity/setup/](../../services/frontend/src/features/identity/setup/)**
+
+- [index.ts](../../services/frontend/src/features/identity/setup/index.ts) — Expõe a janela de configuração e remoção de um método de verificação e o tipo da escolha feita em Minha conta.
+- [dialog.tsx](../../services/frontend/src/features/identity/setup/dialog.tsx) — Coordena na janela modal a confirmação de posse ou a remoção do método escolhido e fecha a janela após a transição de saída.
+- [flow.ts](../../services/frontend/src/features/identity/setup/flow.ts) — Inicia o cadastro da passkey ou do autenticador com a senha atual e conclui a ativação ou a remoção na API da conta.
+- [steps.tsx](../../services/frontend/src/features/identity/setup/steps.tsx) — Apresenta a senha, a confirmação de passkey, o vínculo do autenticador ou o alerta de remoção conforme a etapa.
 
 **[features/identity/totp/](../../services/frontend/src/features/identity/totp/)**
 
@@ -346,11 +352,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/identity/verification/](../../services/frontend/src/features/identity/verification/)**
 
-- [index.ts](../../services/frontend/src/features/identity/verification/index.ts) — Expõe a segunda etapa de login, as etapas de configuração e os estados de verificação da conta.
+- [index.ts](../../services/frontend/src/features/identity/verification/index.ts) — Expõe a segunda etapa de login, as opções de método e a prova e os estados da recuperação de senha.
 - [challenge.tsx](../../services/frontend/src/features/identity/verification/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
 - [methods.tsx](../../services/frontend/src/features/identity/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
-- [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a prova exigida na redefinição e os estados de andamento, confirmação e falha da recuperação.
-- [setup.tsx](../../services/frontend/src/features/identity/verification/setup.tsx) — Apresenta a senha, a confirmação de passkey, o vínculo do autenticador ou o alerta de remoção conforme a etapa.
+- [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a nova senha e a prova exigida na redefinição, a verificação do link em andamento e a falha que pede outra tentativa ou outro link.
+- [status.tsx](../../services/frontend/src/features/identity/verification/status.tsx) — Apresenta os avisos de confirmação, alerta e falha da recuperação com título e tom e o aviso de recuperação indisponível.
 
 **[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
 

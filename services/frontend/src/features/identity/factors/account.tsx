@@ -1,8 +1,8 @@
 import { useRef, useState } from "react";
 import type { Factor } from "~/features/identity/session";
+import { Enrollment, type Selection } from "~/features/identity/setup";
 import { Icon } from "~/ui/elements";
 
-import { Enrollment, type Selection } from "./enrollment";
 import { Pending, Registered, useRegistry } from "./registry";
 
 interface FactorsProps {
