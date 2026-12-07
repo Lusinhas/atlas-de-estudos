@@ -48,8 +48,9 @@
   place-items: center;
   width: 48px;
   aspect-ratio: 1;
+  border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
+  background: light-dark(#fbfaf7, #1c1d1f);
 }
 
 .path-card > .icon {

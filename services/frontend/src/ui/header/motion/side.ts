@@ -44,8 +44,12 @@ function apply(root: HTMLElement, menu: Menu) {
     delete root.dataset.menu;
   }
 
+  const name = menu === "expanded" ? "Recolher menu" : "Expandir menu";
+
   for (const toggle of document.querySelectorAll("[data-side-toggle]")) {
     toggle.setAttribute("aria-expanded", String(menu === "expanded"));
+    toggle.setAttribute("aria-label", name);
+    toggle.setAttribute("data-tip", name);
   }
 }
 

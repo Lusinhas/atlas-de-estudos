@@ -22,7 +22,7 @@
   box-sizing: content-box;
   margin-bottom: var(--space-1);
   padding: var(--space-2);
-  border: 1px solid var(--area-line);
+  border: 1px solid var(--line);
   border-radius: var(--radius-l);
-  background: var(--area-surface);
+  background: light-dark(#fbfaf7, #1c1d1f);
 }

@@ -76,9 +76,9 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada política de acesso do painel reúne a caixa e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
         - **snapshots/**
           - **celular/**
-            - [sincronizar.png](../../tests/suites/features/navigation/controls/snapshots/celular/sincronizar.png) — Registra o atalho de sincronização no celular.
+            - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/celular/caderno.png) — Registra o atalho do caderno no celular.
           - **computador/**
-            - [sincronizar.png](../../tests/suites/features/navigation/controls/snapshots/computador/sincronizar.png) — Registra o atalho de sincronização no computador.
+            - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/computador/caderno.png) — Registra o atalho do caderno no computador.
       - **frame/**
         - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
         - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.

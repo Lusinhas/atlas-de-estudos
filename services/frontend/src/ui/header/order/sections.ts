@@ -37,12 +37,10 @@ export const notebookTools: readonly Destination[] = [
   ["/caderno/revisao", "Revisão espaçada", "calendar"],
   ["/caderno/erros", "Caderno de erros", "flag"],
   ["/caderno/sem-rede", "Estudar sem rede", "download"],
-  ["/sincronizar", "Sincronizar aparelhos", "devices"],
 ];
 
 export const personal: readonly Destination[] = [
   ["/caderno", "Meu caderno", "notebook"],
-  ["/sincronizar", "Sincronizar aparelhos", "devices"],
   ["/admin", "Área editorial", "edit"],
 ];
 

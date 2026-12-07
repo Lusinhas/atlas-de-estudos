@@ -38,6 +38,10 @@
   padding: var(--space-5);
 }
 
+.card :where(h2, h3, h4, strong, .card-title) {
+  color: var(--text);
+}
+
 .card {
   position: relative;
   display: block;

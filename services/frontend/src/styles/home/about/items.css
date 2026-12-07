@@ -1,13 +1,13 @@
 .faq-items {
   overflow: clip;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-  box-shadow: var(--depth-rest);
 }
 
-.faq-item + .faq-item {
+.faq-item {
   border-top: 1px solid var(--line);
+}
+
+.faq-item:first-of-type {
+  border-top: 0;
 }
 
 .faq-item > summary {

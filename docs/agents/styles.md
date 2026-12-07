@@ -522,6 +522,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [chips.css](../../services/frontend/src/styles/ui/sets/chips.css) — Desenha os filtros `.chip`, com caixa nativa escondida, contagem `.count`, foco no próprio filtro e preenchimento de seleção quando marcado ou pressionado.
 - [tabs.css](../../services/frontend/src/styles/ui/sets/tabs.css) — Desenha a faixa de abas locais `.tabs` sob o cabeçalho da página, com rolagem horizontal no celular, e preenche a aba atual quando a faixa não usa a marca deslizante.
 
+### [ui/sheet/](../../services/frontend/src/styles/ui/sheet/)
+
+- [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo e os dados rotulados depois das superfícies.
+- [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` com cabeçalho rebaixado marcado por um traço curto na cor da área, rótulo `.sheet-label`, número `.sheet-number`, corpo, rodapé, divisor interno e as variantes de leitura e discreta, além da pilha `.sheet-stack`.
+- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com rótulo acima e valor em algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
+
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 
 - [index.ts](../../services/frontend/src/styles/ui/surfaces/index.ts) — Carrega painéis, sobreposições, tabelas e mensagens de estado.

@@ -14,7 +14,6 @@ interface SideProps {
   path: string;
   account: Access;
   editorial: boolean;
-  collapsed?: boolean;
 }
 
 const hrefs = sections.flatMap(({ href, children = [] }) => [
@@ -22,35 +21,26 @@ const hrefs = sections.flatMap(({ href, children = [] }) => [
   ...children.map(([child]) => child),
 ]);
 
-export function Side({ path, account, editorial, collapsed }: SideProps) {
+export function Side({ path, account, editorial }: SideProps) {
   const current = path === "/" ? "/" : closest(path, hrefs);
 
   return (
     <div id="secoes" className="side" popover="auto">
       <div className="side-inner">
         <Sections current={current} />
-        <nav className="side-extra" aria-label="Seu caderno e conta">
-          <p className="menu-label">Seu caderno</p>
-          <Links path={path} links={notebookTools} />
+        {account === "account" && (
+          <nav className="side-tools" aria-label="Seu caderno">
+            <p className="menu-label">Seu caderno</p>
+            <Links path={path} links={notebookTools} />
+          </nav>
+        )}
+        <nav className="side-extra" aria-label="Conta">
           <p className="menu-label">Conta</p>
           <Links path={path} links={accountLinks(account, editorial)} />
         </nav>
         <div className="side-extra side-appearance">
           <Appearance name="aparencia-menu" />
         </div>
-        <button
-          type="button"
-          className="side-fold"
-          aria-controls="secoes"
-          aria-expanded={!collapsed}
-          data-side-toggle=""
-        >
-          <Icon name="panel" size={18} />
-          <span className="side-label swap">
-            <span className="side-close">Recolher menu</span>
-            <span className="side-open">Expandir menu</span>
-          </span>
-        </button>
       </div>
     </div>
   );

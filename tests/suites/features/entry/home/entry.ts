@@ -1,10 +1,10 @@
 import type { Page } from "@playwright/test";
 
 export async function entry(page: Page) {
-  const wide = (page.viewportSize()?.width ?? 1440) >= 1024;
+  const bar = page.getByRole("banner").getByRole("link", { name: "Entrar" });
 
-  if (wide) {
-    return page.getByRole("banner").getByRole("link", { name: "Entrar" });
+  if (await bar.count()) {
+    return bar;
   }
 
   const drawer = page.locator("#secoes");

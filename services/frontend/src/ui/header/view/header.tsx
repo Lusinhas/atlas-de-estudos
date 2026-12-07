@@ -24,11 +24,23 @@ export function Header(props: HeaderProps) {
           <div className="mast-start">
             <button
               type="button"
-              className="mast-icon side-drawer"
-              popoverTarget="secoes"
+              className="mast-icon side-collapse"
+              aria-controls="secoes"
+              aria-expanded={!props.collapsed}
+              aria-label="Recolher menu"
+              data-tip="Recolher menu"
+              data-side-toggle=""
             >
               <Icon name="menu" size={20} />
-              <span className="mast-icon-label">Menu</span>
+            </button>
+            <button
+              type="button"
+              className="mast-icon side-drawer"
+              popoverTarget="secoes"
+              aria-label="Abrir menu"
+              data-tip="Abrir menu"
+            >
+              <Icon name="menu" size={20} />
             </button>
             <Brand />
           </div>
@@ -57,12 +69,7 @@ export function Header(props: HeaderProps) {
           </div>
         </div>
       </header>
-      <Side
-        path={path}
-        account={account}
-        editorial={editorial}
-        collapsed={!!props.collapsed}
-      />
+      <Side path={path} account={account} editorial={editorial} />
     </>
   );
 }

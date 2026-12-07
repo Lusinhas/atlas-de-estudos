@@ -303,7 +303,7 @@ test("a transição compõe o conteúdo só durante a troca de documento e o his
   await expect(content).toHaveCSS("view-transition-name", "none");
 
   const transitions = [
-    () => page.getByRole("link", { name: "Sincronizar aparelhos" }).first().click(),
+    () => page.getByRole("link", { name: "Meu caderno" }).first().click(),
     () => page.goBack({ waitUntil: "commit" }),
     () => page.goForward({ waitUntil: "commit" }),
   ];
