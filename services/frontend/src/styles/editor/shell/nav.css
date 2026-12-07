@@ -63,7 +63,7 @@
   background: var(--line-strong);
 }
 
-@media (max-width: 1399px) {
+@media (max-width: 1320px) {
   .editor-nav-links svg {
     display: none;
   }

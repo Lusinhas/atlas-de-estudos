@@ -110,7 +110,18 @@ As cenas 3D seguem a mesma linguagem. O objeto é desenhado em um quarto do tama
 
 ## Responsividade e acessibilidade
 
-- A página tem até 1320 px de largura com margens de 16 a 40 px. Os pontos de quebra usados são 480, 720, 860, 960 e 1320 px.
+A página tem até 1320 px de largura com margens de 16 a 40 px. Use somente os pontos de quebra desta tabela, com a consulta indicada.
+
+| Nome | Consulta | Uso |
+| --- | --- | --- |
+| Celular estreito | `(max-width: 480px)` | Ajustes de espaço e de rótulos nos celulares menores. |
+| Celular | `(max-width: 720px)` | Uma coluna, alvos de 44 px e tabelas empilhadas. |
+| Menu | `(max-width: 860px)` e `(min-width: 861px)` | Seções no botão **Menu** ou nas duas faixas do cabeçalho. |
+| Colunas | `(max-width: 960px)` e `(min-width: 961px)` | Coluna lateral depois do conteúdo e grades de duas colunas recolhidas. |
+| Início largo | `(max-width: 1100px)` e `(min-width: 1100px)` | Eco do título e faixas do Início. |
+| Atalhos compactos | `(max-width: 1279px)` | Atalhos pessoais só com o ícone a partir de 861 px, porque abaixo de 1280 px os rótulos deixariam a busca estreita demais. |
+| Página larga | `(max-width: 1320px)` | Elementos que só cabem completos numa tela mais larga que a página, como os ícones da navegação editorial. |
+
 - A partir de 861 px o cabeçalho mostra as duas faixas. Abaixo disso, as seções ficam no botão **Menu**.
 - Alvos de toque têm pelo menos 44 px nas telas estreitas e com ponteiro de toque. Os controles compartilhados já usam `--control-height` e `--control-compact` com esse valor nesses casos.
 - Textos atendem a WCAG 2.2 AA em todas as superfícies. Bordas de controle usam `--control-line`.
@@ -128,6 +139,7 @@ A chegada da página e a marca de seleção usam View Transitions entre document
 
 - O empacotador converte `:is()` em `:-webkit-any()`, que o Chromium conta como uma classe. Não use `:is()` com seletores de elemento em regras que competem por estado, como passagem do ponteiro e seleção. Escreva a lista de seletores por extenso.
 - O analisador de CSS do empacotador rejeita `@container scroll-state(...)`. Não há estilo para elementos fixos em estado de rolagem.
+- O empacotador mantém `@custom-media` sem resolver, e o Chromium não reconhece essa regra. Escreva nas folhas a consulta da tabela de pontos de quebra, e o nome da tabela identifica o ponto na documentação.
 - Fontes, ilustrações, o KaTeX e o favicon ficam em cache por um dia, com revalidação em segundo plano. Ao trocar um desses arquivos, mude o caminho ou aceite que parte das pessoas veja a versão anterior por até um dia. Módulos, a entrada da aplicação e as folhas por seção têm hash no nome e cache imutável.
 - Cada pasta de `styles/` vira uma folha própria. Uma seção só recebe as folhas listadas em `application/routing/section.ts`; ao criar estilos usados por outra seção, inclua a pasta no grupo dela.
 
