@@ -1,3 +1,21 @@
+.st-go {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-compact);
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-m);
+  color: var(--link);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.st-go:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
 .st-toggle {
   overflow: hidden;
   white-space: nowrap;
@@ -28,6 +46,14 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .st-go svg {
+    transition: translate var(--duration-quick) var(--ease-out);
+  }
+
+  .st-go:hover svg {
+    translate: 3px 0;
+  }
+
   .st-toggle[data-motion][aria-pressed="true"] > .st-check svg {
     animation: check-stamp var(--duration-base) steps(3, end);
   }

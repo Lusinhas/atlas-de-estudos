@@ -39,13 +39,13 @@ function Exercise({ task, data, path }: { task: Task; data: Reading; path: strin
 
   return (
     <section
-      className="window st-exercise"
+      className="st-panel st-exercise"
       data-advanced={task.category === "Aprofundamento" || undefined}
       id={task.anchor}
     >
       <header className="st-head" id={task.id === task.anchor ? undefined : task.id}>
         <h2 data-contents-title={task.title}>
-          <span className="eyebrow">
+          <span className="st-label">
             <AtlasIcon name="edit" size={16} />
             {task.category}
           </span>

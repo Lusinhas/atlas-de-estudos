@@ -1,51 +1,53 @@
 import { useEffect, useRef } from "react";
 import type { Progress } from "~/features/reading/actions/progress";
+import { Facts } from "~/features/study/layout";
 import type { Score } from "~/features/study/questions";
 import { AtlasIcon, Icon, Toast } from "~/ui/elements";
 import { useQuiz } from "./controller";
 import { QuizForm } from "./form";
 
-export function Assessment({
-  id,
-  progress,
-  exit,
-}: {
+interface Props {
   id: string;
   progress: Progress;
   exit?: () => void;
-}) {
+}
+
+export function Assessment({ id, progress, exit }: Props) {
   const state = useQuiz(id, progress);
   const { quiz, score, error, busy, start } = state;
+  const again = !!score || progress.approved;
 
   return (
     <section
       id="verificacao"
-      className="window st-assessment"
+      className="st-panel st-assessment"
       aria-labelledby="titulo-verificacao"
     >
       <header className="st-head">
-        <span className="st-glyph" aria-hidden="true">
+        <h2 id="titulo-verificacao">
           <AtlasIcon name="exam" size={16} />
-        </span>
-        <div>
-          <h2 id="titulo-verificacao">Verificação da aula</h2>
-          <p className="meta">
-            <span>3 questões</span>
-            <span>Mínimo de 2 acertos</span>
+          Verificação da aula
+        </h2>
+        <Facts items={["3 questões", "Mínimo de 2 acertos"]} />
+      </header>
+      {(!quiz || score) && (
+        <div className="st-assessment-start">
+          <p>
+            {quiz
+              ? "Refaça a verificação para conferir de novo a leitura."
+              : "Conclua a leitura e a verificação para liberar a Aula rápida."}
           </p>
-        </div>
-        {(!quiz || score) && (
           <button
             type="button"
             className="button primary"
             onClick={start}
             aria-disabled={busy}
           >
-            {score || progress.approved ? "Refazer verificação" : "Iniciar verificação"}
-            <Icon name={score || progress.approved ? "refresh" : "arrow"} size={16} />
+            {again ? "Refazer verificação" : "Iniciar verificação"}
+            <Icon name={again ? "refresh" : "arrow"} size={16} />
           </button>
-        )}
-      </header>
+        </div>
+      )}
       <div className="st-assessment-body" data-active={!!quiz || undefined}>
         <div>
           <QuizForm state={state} />
@@ -53,12 +55,6 @@ export function Assessment({
         </div>
       </div>
       <Toast message={error} tone="error" dismiss={state.dismissError} />
-      {!quiz && (
-        <footer className="st-assessment-note">
-          <Icon name="info" size={16} />
-          <span>Conclua a leitura e a verificação para liberar a Aula rápida.</span>
-        </footer>
-      )}
     </section>
   );
 }

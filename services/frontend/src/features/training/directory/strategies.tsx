@@ -1,9 +1,13 @@
 import { amount, type Collection, groups } from "~/features/study/course";
 import { Directory } from "~/features/study/curriculum";
-import { Banner, Section, Trail } from "~/features/study/layout";
+import { Banner, Blank, Panel, Trail } from "~/features/study/layout";
 
 export function Strategies({ data }: { data: Collection }) {
   const modules = groups(data.items, (lesson) => lesson.module?.title ?? "Estratégias");
+  const meta = [
+    amount(data.total, "estratégia", "estratégias"),
+    amount(modules.length, "módulo", "módulos"),
+  ];
 
   return (
     <>
@@ -21,10 +25,7 @@ export function Strategies({ data }: { data: Collection }) {
         image="/art/sections/strategy.png"
         description="Aprenda a interpretar comandos, comparar alternativas e revisar suas respostas antes de entregar a prova."
       />
-      <Section
-        title={amount(data.total, "estratégia", "estratégias")}
-        meta={amount(modules.length, "módulo", "módulos")}
-      >
+      <Panel title="Estratégias por módulo" meta={meta.join(" · ")}>
         {modules.map(([title, lessons], index) => (
           <Directory
             key={title}
@@ -36,7 +37,8 @@ export function Strategies({ data }: { data: Collection }) {
             strategy
           />
         ))}
-      </Section>
+        {!modules.length && <Blank>Nenhuma estratégia publicada ainda.</Blank>}
+      </Panel>
     </>
   );
 }

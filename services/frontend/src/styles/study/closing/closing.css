@@ -1,25 +1,12 @@
 .st-closing {
-  position: relative;
   display: grid;
-  gap: var(--space-3);
-  margin-top: var(--space-4);
-  padding-top: var(--space-10);
-}
-
-.st-closing::before {
-  content: "";
-  position: absolute;
-  inset: var(--space-3) 0 auto;
-  height: 1px;
-  background: var(--line);
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
 }
 
 .st-lessonactions {
-  display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-3);
-  margin-top: var(--space-3);
+  scroll-margin-top: var(--space-20);
 }
 
 .st-lessonactions .st-complete {
@@ -29,6 +16,8 @@
 .st-lessonactions > [role="status"] {
   flex-basis: 100%;
   order: 2;
+  margin: 0;
+  padding: 0 var(--space-2) var(--space-1);
 }
 
 @container reader-column (max-width: 32rem) {

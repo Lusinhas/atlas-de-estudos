@@ -13,7 +13,7 @@ export function Opening({
   definition?: Chapter;
 }) {
   return (
-    <section id="exemplo-guiado" className="window st-worked">
+    <section id="exemplo-guiado" className="st-panel st-worked">
       <header className="st-head">
         <h2>
           <Icon name="lesson" size={16} />

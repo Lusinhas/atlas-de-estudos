@@ -7,7 +7,7 @@ export function Interest({ id }: { id: string }) {
   const { step, date, move } = probe;
 
   return (
-    <section className="window st-pilot">
+    <section className="st-panel st-pilot">
       <header className="st-head">
         <h2>
           <AtlasIcon name="adjust" size={16} />

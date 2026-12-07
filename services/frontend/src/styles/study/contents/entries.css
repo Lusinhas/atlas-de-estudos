@@ -1,22 +1,24 @@
 .st-contents ol,
 .st-outline ol {
   margin: 0;
-  padding: 0;
+  padding: var(--space-2) 0;
   list-style: none;
 }
 
 .st-contents a[href],
 .st-outline a[href] {
   display: grid;
-  grid-template-columns: 2.5ch minmax(0, 1fr);
+  grid-template-columns: 2.5rem minmax(0, 1fr);
   align-items: baseline;
-  gap: var(--space-2);
-  padding: var(--space-2) var(--space-3);
-  border-radius: var(--radius-m);
+  gap: var(--space-4);
+  min-height: 36px;
+  padding: var(--space-2) var(--space-5);
   color: var(--text);
   font: var(--weight-medium) var(--size-small) / 1.4 var(--font-text);
   text-decoration: none;
-  transition: background-color var(--duration-instant) var(--ease-out);
+  transition:
+    background-color var(--duration-instant) var(--ease-out),
+    color var(--duration-instant) var(--ease-out);
 }
 
 .st-contents li[data-depth="3"] a,
@@ -27,13 +29,14 @@
   font-weight: 400;
 }
 
-.st-contents li[data-depth="4"] a,
-.st-outline li[data-depth="4"] a {
-  padding-inline-start: var(--space-6);
+.st-contents li[data-depth="4"] span,
+.st-outline li[data-depth="4"] span {
+  padding-inline-start: var(--space-4);
 }
 
 .st-contents small,
 .st-outline small {
+  justify-self: center;
   color: var(--text-faint);
   font: var(--size-label) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
@@ -41,8 +44,13 @@
 
 .st-contents li a:hover,
 .st-outline li a:hover {
-  background: var(--overlay);
-  color: var(--text);
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.st-contents li a:hover small,
+.st-outline li a:hover small {
+  color: var(--select-ink-soft);
 }
 
 .st-contents li a:focus-visible,
@@ -55,5 +63,6 @@
   .st-outline li a[href] {
     align-items: center;
     min-height: 44px;
+    padding-inline: var(--space-4);
   }
 }

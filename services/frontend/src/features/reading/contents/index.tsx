@@ -18,8 +18,10 @@ export function Outline({ data, mode }: { data: Reading; mode: Mode }) {
   }
 
   return (
-    <nav className="st-outline" aria-label="Nesta aula">
-      <p className="st-outline-title">Nesta aula</p>
+    <nav className="st-panel st-outline" aria-label="Nesta aula">
+      <header className="st-bar">
+        <h2>Nesta aula</h2>
+      </header>
       <Items links={links} />
     </nav>
   );

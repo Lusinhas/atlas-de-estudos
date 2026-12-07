@@ -1,22 +1,34 @@
 .st-challenge {
-  display: grid;
-  gap: var(--space-6);
   max-width: 52rem;
 }
 
-.st-challenge > h2 + * {
-  margin-top: 0;
+.st-challenge-body {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5);
 }
 
 .st-challenge .st-question:disabled label[data-letter] {
   cursor: progress;
 }
 
-.st-challenge footer [role="status"] {
+.st-challenge-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.st-challenge-foot [role="status"] {
   color: var(--warning);
   font-size: var(--size-small);
 }
 
-.st-swap > .masthead:last-child {
-  border-bottom: 0;
+@media (max-width: 720px) {
+  .st-challenge-body,
+  .st-challenge-foot {
+    padding-inline: var(--space-4);
+  }
 }

@@ -10,17 +10,17 @@ interface Props {
 }
 
 export function Filter({ params, facets }: Props) {
+  const area = params.get("area") ?? "";
   const fields: Field[] = [
     ["Disciplina", "curso", facets.courses.map((c) => [c.slug, c.title])],
     ["Formato", "formato", facets.kinds.map((k) => [k.kind, kinds[k.kind] ?? k.kind])],
-    ["Área", "area", Object.entries(areas)],
   ];
-  const names = ["busca", ...fields.map(([, name]) => name)];
+  const names = ["busca", "area", ...fields.map(([, name]) => name)];
 
   return (
-    <form action="/aulas" className="panel st-filter" data-filters>
-      <label className="st-search">
-        <span className="label">Pesquisar</span>
+    <form action="/aulas" className="st-strip st-filter" data-filters>
+      <label className="st-field st-search">
+        <span>Pesquisar</span>
         <input
           type="search"
           name="busca"
@@ -28,19 +28,10 @@ export function Filter({ params, facets }: Props) {
           defaultValue={params.get("busca") ?? ""}
         />
       </label>
-      {fields.map(([title, name, options]) => (
-        <label key={name}>
-          <span className="label">{title}</span>
-          <select name={name} defaultValue={params.get(name) ?? ""}>
-            <option value="">Todas as opções</option>
-            {options.map(([value, text]) => (
-              <option key={value} value={value}>
-                {text}
-              </option>
-            ))}
-          </select>
-        </label>
+      {fields.map((field) => (
+        <Choice key={field[1]} field={field} value={params.get(field[1]) ?? ""} />
       ))}
+      {areas[area] && <input type="hidden" name="area" value={area} />}
       <button type="submit" className="button primary">
         <AtlasIcon name="search" size={16} />
         Buscar aulas
@@ -50,5 +41,27 @@ export function Filter({ params, facets }: Props) {
         Limpar filtros
       </a>
     </form>
+  );
+}
+
+function Choice({
+  field: [title, name, options],
+  value,
+}: {
+  field: Field;
+  value: string;
+}) {
+  return (
+    <label className="st-field">
+      <span>{title}</span>
+      <select name={name} defaultValue={value}>
+        <option value="">Todas as opções</option>
+        {options.map(([option, text]) => (
+          <option key={option} value={option}>
+            {text}
+          </option>
+        ))}
+      </select>
+    </label>
   );
 }

@@ -1,15 +1,10 @@
 import { useMemo } from "react";
 import { useProgress } from "~/features/reading/actions";
-import { Closing } from "~/features/reading/completion";
+import { Closing, Status } from "~/features/reading/completion";
 import { Outline } from "~/features/reading/contents";
-import {
-  modesFor,
-  ReaderHeader,
-  Sequence,
-  Tabs,
-  useTextSize,
-} from "~/features/reading/layout";
+import { modesFor, ReaderHeader, Tabs, useTextSize } from "~/features/reading/layout";
 import type { Reading } from "~/features/reading/publication";
+import { Sequence } from "~/features/reading/sequence";
 import { lessonLink } from "~/features/study/routing";
 import { GroupInlineMath } from "~/ui/content/prose";
 import { Lesson } from "./lesson";
@@ -23,6 +18,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
   const strategy = lesson.course?.slug === "estrategias-de-prova";
   const progress = useProgress(lesson, path);
   const [size, resize] = useTextSize();
+  const reading = mode !== "rapida";
 
   return (
     <GroupInlineMath value>
@@ -46,7 +42,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
           />
           <div ref={panel} className="st-pages" key={mode}>
             <Lesson mode={mode} data={data} path={path} progress={progress} />
-            {mode !== "rapida" && (
+            {reading && (
               <Closing
                 data={data}
                 path={path}
@@ -57,7 +53,8 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
           </div>
         </div>
         <aside className="st-rail" aria-label="Navegação da aula">
-          {mode !== "rapida" && <Outline data={data} mode={mode} />}
+          {reading && <Outline data={data} mode={mode} />}
+          {reading && <Status id={lesson.id} path={path} progress={progress} />}
           <Sequence data={data} strategy={strategy} quick={mode !== "teoria"} />
         </aside>
       </div>

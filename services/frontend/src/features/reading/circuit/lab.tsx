@@ -30,7 +30,7 @@ function Experiment({ id, round, next, arrived }: Props) {
   const { base, trial, change } = lab;
 
   return (
-    <section className="window st-pilot">
+    <section className="st-panel st-pilot">
       <header className="st-head">
         <h2>
           <AtlasIcon name="adjust" size={16} />

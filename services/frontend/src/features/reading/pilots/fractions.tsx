@@ -9,7 +9,7 @@ export function Fractions({ model }: { model: NonNullable<Study["fractionModel"]
 
   return (
     <figure id="representacao-fracoes" className="st-fractions">
-      <figcaption className="eyebrow">
+      <figcaption className="st-label">
         {equivalent ? "Frações equivalentes" : "Representação da fração"}
       </figcaption>
       <dl className="st-strips">

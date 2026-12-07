@@ -21,7 +21,7 @@ export function Polynomial() {
 
   return (
     <figure className="st-polynomial">
-      <h3 className="eyebrow">Briot–Ruffini</h3>
+      <h3 className="st-label">Briot–Ruffini</h3>
       <p>Escolha um termo do dividendo.</p>
       <p>2x³ − 3x² − 8x + 12 dividido por x − 2 · Raiz 2</p>
       <div className="st-polynomial-terms">
@@ -48,7 +48,7 @@ export function Polynomial() {
         >
           Passo anterior
         </button>
-        <span className="eyebrow">Passo {step + 1} de 4</span>
+        <span className="st-label">Passo {step + 1} de 4</span>
         <button
           type="button"
           className="button small"

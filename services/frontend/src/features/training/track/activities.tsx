@@ -1,3 +1,5 @@
+import { amount } from "~/features/study/course";
+import { Group, Panel } from "~/features/study/layout";
 import type {
   groupedActivities,
   Stage,
@@ -22,43 +24,39 @@ interface Props {
 }
 
 export function Activities({ stage, position, total, sections, progress }: Props) {
-  const count = stage.items?.length ?? 0;
+  const count = amount(stage.items?.length ?? 0, "atividade", "atividades");
 
   return (
-    <section className="st-section st-activities" aria-labelledby="training-stage">
-      <header className="section-head">
-        <div>
-          <span className="eyebrow">
-            Etapa {position} de {total}
-          </span>
-          <h2 id="training-stage">{stage.title}</h2>
-        </div>
-        <p>
-          <b>{count}</b> {count === 1 ? "atividade" : "atividades"}
-        </p>
-      </header>
-      {sections.map(([title, entries], index) => (
-        <section
-          key={title}
-          className="st-group"
-          aria-labelledby={`training-activities-${index + 1}`}
-        >
-          <h3 className="eyebrow" id={`training-activities-${index + 1}`}>
-            <AtlasIcon name={icons[title] ?? "lesson"} size={16} />
-            {title}
-          </h3>
-          <ol className="list" start={entries[0]?.number}>
-            {entries.map((entry) => (
-              <Row
-                key={entry.item.id}
-                entry={entry}
-                complete={progress.done.has(entry.item.id)}
-                toggle={progress.toggle}
-              />
-            ))}
-          </ol>
-        </section>
-      ))}
-    </section>
+    <Panel
+      title={stage.title}
+      meta={`Etapa ${position} de ${total} · ${count}`}
+      heading="training-stage"
+      className="st-activities"
+    >
+      {sections.map(([title, entries], index) => {
+        const id = `training-activities-${index + 1}`;
+
+        return (
+          <div className="st-set" key={title}>
+            <Group
+              id={id}
+              title={title}
+              marker={<AtlasIcon name={icons[title] ?? "lesson"} size={16} />}
+              meta={amount(entries.length, "atividade", "atividades")}
+            />
+            <ol className="st-rows" start={entries[0]?.number} aria-labelledby={id}>
+              {entries.map((entry) => (
+                <Row
+                  key={entry.item.id}
+                  entry={entry}
+                  complete={progress.done.has(entry.item.id)}
+                  toggle={progress.toggle}
+                />
+              ))}
+            </ol>
+          </div>
+        );
+      })}
+    </Panel>
   );
 }

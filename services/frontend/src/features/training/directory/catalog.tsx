@@ -1,10 +1,13 @@
 import { amount, type Course } from "~/features/study/course";
-import { Banner, Section, Trail } from "~/features/study/layout";
-import { AtlasIcon } from "~/ui/elements";
+import { Banner, Blank, Group, Line, Panel, Trail } from "~/features/study/layout";
 import { descriptions } from "./copy";
+
+const summary = "Pratique por disciplina com aulas, questões e redações em sequência.";
+const method = "Pratique a leitura dos enunciados e a escolha de métodos de resolução.";
 
 export function Training({ items }: { items: Course[] }) {
   const activities = items.reduce((sum, track) => sum + (track.itemCount ?? 0), 0);
+  const tracks = amount(items.length, "trilha", "trilhas");
 
   return (
     <>
@@ -14,62 +17,49 @@ export function Training({ items }: { items: Course[] }) {
         eyebrow="Treinos"
         title="Treinos guiados"
         image="/art/sections/tracks.png"
-        description="Pratique por disciplina com aulas, questões e redações em sequência."
-        facts={[
-          amount(items.length, "trilha", "trilhas"),
-          amount(activities, "atividade", "atividades"),
-        ]}
+        description={summary}
+        facts={[tracks, amount(activities, "atividade", "atividades")]}
       />
-      <aside className="panel st-feature" aria-labelledby="training-strategies">
-        <span className="st-tile" aria-hidden="true">
-          <AtlasIcon name="compass" size={32} />
-        </span>
-        <div>
-          <h2 id="training-strategies">Estratégias de prova</h2>
-          <p>Pratique a leitura dos enunciados e a escolha de métodos de resolução.</p>
+      <Panel title="Escolha seu treino">
+        <div className="st-set">
+          <Group title="Por disciplina" meta={tracks} />
+          {items.length ? <Tracks items={items} /> : <Pending />}
         </div>
-        <a className="button" href="/treinos/estrategias">
-          Explorar estratégias
-          <AtlasIcon name="arrow" size={16} />
-        </a>
-      </aside>
-      <Section title="Escolha seu treino">
-        {items.length ? <Tracks items={items} /> : <Pending />}
-      </Section>
+        <div className="st-set">
+          <Group title="Método de prova" />
+          <Line
+            href="/treinos/estrategias"
+            title="Estratégias de prova"
+            detail={method}
+            cue="Explorar estratégias"
+          />
+        </div>
+      </Panel>
     </>
   );
 }
 
 function Tracks({ items }: { items: Course[] }) {
   return (
-    <ul className="grid st-courses">
+    <ul className="st-rows">
       {items.map((track) => (
         <li key={track.id}>
-          <TrackCard track={track} />
+          <Line
+            href={`/treinos/${track.slug}`}
+            title={track.title}
+            detail={descriptions[track.slug] ?? track.description?.trim()}
+            facts={[
+              amount(track.stageCount, "etapa", "etapas"),
+              amount(track.itemCount, "atividade", "atividades"),
+            ]}
+            cue="Abrir treino"
+          />
         </li>
       ))}
     </ul>
   );
 }
 
-function TrackCard({ track }: { track: Course }) {
-  const summary = descriptions[track.slug] ?? track.description?.trim();
-
-  return (
-    <a className="card" href={`/treinos/${track.slug}`}>
-      <strong>{track.title}</strong>
-      {summary && <p>{summary}</p>}
-      <span className="meta">
-        <span>{amount(track.stageCount, "etapa", "etapas")}</span>
-        <span>{amount(track.itemCount, "atividade", "atividades")}</span>
-      </span>
-      <span className="st-cue" aria-hidden="true">
-        <AtlasIcon name="arrow" size={16} />
-      </span>
-    </a>
-  );
-}
-
 function Pending() {
-  return <p className="panel empty">Nenhum treino publicado ainda.</p>;
+  return <Blank>Nenhum treino publicado ainda.</Blank>;
 }

@@ -1,5 +1,5 @@
 import { amount, type Collection } from "~/features/study/course";
-import { Section } from "~/features/study/layout";
+import { Blank, Panel } from "~/features/study/layout";
 import { Illustration } from "~/ui/elements";
 import { Listing } from "./listing";
 import { Pages } from "./pages";
@@ -7,27 +7,35 @@ import { Pages } from "./pages";
 export function Results({ url, data }: { url: URL; data: Collection }) {
   const pages = Math.ceil(data.total / data.pageSize);
   const position = pages > 1 ? `Página ${data.page} de ${pages}` : undefined;
+  const offset = (data.page - 1) * data.pageSize;
 
   return (
-    <Section title={amount(data.total, "aula", "aulas")} meta={position}>
+    <Panel title={amount(data.total, "aula", "aulas")} meta={position}>
       {data.items.length ? (
-        <ul className="list st-results" aria-label="Aulas disponíveis">
-          {data.items.map((lesson) => (
+        <ol className="st-rows" aria-label="Aulas disponíveis">
+          {data.items.map((lesson, index) => (
             <li key={lesson.id}>
-              <Listing lesson={lesson} />
+              <Listing lesson={lesson} number={offset + index + 1} />
             </li>
           ))}
-        </ul>
+        </ol>
       ) : (
-        <div className="panel empty">
-          <Illustration src="/art/sections/search.png" as="div" className="st-art" />
-          <p role="status">Nenhuma aula encontrada. Experimente outro tema.</p>
-          <a className="button" href="/aulas">
-            Ver todas as aulas
-          </a>
-        </div>
+        <Blank
+          art={<Illustration src="/art/sections/search.png" as="div" />}
+          action={
+            <a className="button" href="/aulas">
+              Ver todas as aulas
+            </a>
+          }
+        >
+          Nenhuma aula encontrada. Experimente outro tema.
+        </Blank>
       )}
-      {pages > 1 && <Pages url={url} page={data.page} last={pages} />}
-    </Section>
+      {pages > 1 && (
+        <footer className="st-foot">
+          <Pages url={url} page={data.page} last={pages} />
+        </footer>
+      )}
+    </Panel>
   );
 }

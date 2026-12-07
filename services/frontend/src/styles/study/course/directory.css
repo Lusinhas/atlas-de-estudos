@@ -6,22 +6,16 @@
   border-top: 1px solid var(--line-strong);
 }
 
-:is(.st-directory > summary, .st-row) {
+.st-directory > summary {
   display: grid;
   grid-template-columns: 2.5rem minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space-4);
-  padding: var(--space-2) var(--space-5);
-  transition:
-    background-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out);
-}
-
-.st-directory > summary {
   min-height: 56px;
+  padding: var(--space-2) var(--space-5);
   background: var(--raised);
   list-style: none;
-  cursor: pointer;
+  transition: background-color var(--duration-quick) var(--ease-out);
 }
 
 .st-directory > summary::-webkit-details-marker {
@@ -32,34 +26,22 @@
   background: var(--overlay);
 }
 
-.st-directory > summary:is(:active, [data-pressed]) {
+.st-directory > summary:active,
+.st-directory > summary[data-pressed] {
   background: var(--line-strong);
 }
 
-:is(.st-directory > summary, .st-row):focus-visible {
+.st-directory > summary:focus-visible {
   outline-offset: -3px;
 }
 
-.st-line {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-1) var(--space-4);
-  min-width: 0;
-}
-
-.st-directory > summary .st-line > strong {
+.st-directory > summary strong {
   color: var(--text);
   font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
 }
 
-.st-directory > summary .tag {
-  min-height: 0;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--text-faint);
+.st-directory .disclosure-content > .st-rows {
+  border-top: 1px solid var(--line);
 }
 
 .st-marker {
@@ -67,7 +49,7 @@
   justify-items: center;
   color: var(--area);
   font: 400 var(--display-s) / 1 var(--font-display);
-  text-shadow: 0 0 12px color-mix(in srgb, var(--area) 35%, transparent);
+  text-shadow: var(--glow-title);
 }
 
 [data-unit] .st-marker {
@@ -83,4 +65,12 @@
 
 [open] > summary .st-fold {
   rotate: 180deg;
+}
+
+@media (max-width: 720px) {
+  .st-directory > summary {
+    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+    gap: var(--space-3);
+    padding-inline: var(--space-4);
+  }
 }

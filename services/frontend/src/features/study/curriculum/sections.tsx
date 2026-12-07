@@ -1,6 +1,6 @@
 import type { Lesson } from "~/features/reading/publication";
 import { amount, groups } from "~/features/study/course";
-import { Section } from "~/features/study/layout";
+import { Blank, Panel } from "~/features/study/layout";
 import type { Stage } from "~/features/training/stages";
 import { Directory } from "./stage";
 
@@ -19,7 +19,7 @@ export function Stages({ course, stages, active }: StagesProps) {
   const open = stages.find(({ slug }) => slug === active) ?? stages[0];
 
   return (
-    <Section title="Etapas do curso" meta={amount(lessons, "aula", "aulas")}>
+    <Panel title="Etapas do curso" meta={amount(lessons, "aula", "aulas")}>
       {stages.map((stage) => (
         <Directory
           key={stage.id}
@@ -32,7 +32,7 @@ export function Stages({ course, stages, active }: StagesProps) {
           train={stage.trackSlug}
         />
       ))}
-    </Section>
+    </Panel>
   );
 }
 
@@ -44,14 +44,14 @@ interface ComplementsProps {
 
 export function Complements({ course, lessons, staged }: ComplementsProps) {
   if (!lessons.length) {
-    return null;
+    return staged ? null : <Vacant />;
   }
 
   const title = staged ? "Aulas complementares por unidade" : "Unidades do curso";
   const units = groups(lessons, (lesson) => lesson.module?.title ?? "Outras aulas");
 
   return (
-    <Section title={title} meta={amount(lessons.length, "aula", "aulas")}>
+    <Panel title={title} meta={amount(lessons.length, "aula", "aulas")}>
       {units.map(([name, list], index) => (
         <Directory
           key={name}
@@ -62,6 +62,20 @@ export function Complements({ course, lessons, staged }: ComplementsProps) {
           open={!staged && index === 0}
         />
       ))}
-    </Section>
+    </Panel>
+  );
+}
+
+function Vacant() {
+  const action = (
+    <a className="button" href="/aulas">
+      Voltar à biblioteca
+    </a>
+  );
+
+  return (
+    <Panel title="Unidades do curso">
+      <Blank action={action}>Este curso ainda não tem aulas publicadas.</Blank>
+    </Panel>
   );
 }
