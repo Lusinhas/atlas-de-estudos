@@ -1,7 +1,7 @@
 import { useId } from "react";
 import { areas, type Section } from "~/features/editor/navigation/sections";
 import type { Row } from "~/features/editor/session/state";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { type Display, recordDisplay } from "./display";
 
 export function Rows({
@@ -76,7 +76,7 @@ function Entry({ href, display }: { href: string; display: Display }) {
         )}
         <span className="editor-row-action" aria-hidden="true">
           Editar
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
         </span>
       </a>
     </li>

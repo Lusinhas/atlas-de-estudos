@@ -1,6 +1,6 @@
 import { type FormEvent, useState } from "react";
 import { type EditorState, request, useAction } from "~/features/editor/session";
-import { AtlasIcon, Icon, PanelSummary, Toast } from "~/ui/elements";
+import { Icon, PanelSummary, Toast } from "~/ui/elements";
 import { Asset, Institution } from "./fields";
 
 export function Utilities({ state }: { state: EditorState }) {
@@ -40,7 +40,7 @@ export function Utilities({ state }: { state: EditorState }) {
       <PanelSummary>
         <Icon name="plus" size={16} />
         <span>{title}</span>
-        <AtlasIcon name="down" size={16} />
+        <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
         <form method="post" className="editor-form" onSubmit={submit}>

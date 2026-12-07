@@ -1,5 +1,5 @@
 import type { EditorState } from "~/features/editor/session/state";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { areas, collections, type Section, sections, tools } from "./sections";
 
 export function EditorDirectory({ state }: { state: EditorState }) {
@@ -46,13 +46,13 @@ function Entry({ section, kind }: { section: Section; kind: string }) {
         aria-describedby={`${id}-description`}
       >
         <span className="editor-glyph">
-          <AtlasIcon name={icon} size={16} />
+          <Icon name={icon} size={16} />
         </span>
         <span className="editor-entry">
           <strong id={id}>{title}</strong>
           <small id={`${id}-description`}>{description}</small>
         </span>
-        <AtlasIcon name="arrow" size={16} />
+        <Icon name="arrow" size={16} />
       </a>
     </li>
   );

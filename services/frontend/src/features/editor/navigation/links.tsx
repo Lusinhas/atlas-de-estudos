@@ -1,6 +1,6 @@
 import { Fragment, useLayoutEffect, useRef } from "react";
 import type { EditorState } from "~/features/editor/session/state";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { paintTabs } from "~/ui/tabs";
 import { groups, sections } from "./sections";
 
@@ -44,7 +44,7 @@ function Link({
 }: Step & { icon: string; current?: boolean }) {
   return (
     <a href={href} aria-current={current ? "page" : undefined}>
-      <AtlasIcon name={icon} size={16} />
+      <Icon name={icon} size={16} />
       <span>{label}</span>
     </a>
   );
