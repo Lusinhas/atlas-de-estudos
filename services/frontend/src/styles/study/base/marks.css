@@ -50,51 +50,6 @@ a:is(:hover, :focus-visible) .st-cue {
   transition: background-color var(--duration-quick) var(--ease-out);
 }
 
-.st-toggle {
-  overflow: hidden;
-  white-space: nowrap;
-}
-
-.st-toggle[aria-pressed="true"],
-.st-toggle[aria-pressed="true"]:hover {
-  border-color: var(--success-line);
-  background: var(--success-surface);
-  color: var(--success);
-}
-
-.st-toggle[aria-busy="true"] {
-  cursor: progress;
-}
-
-.st-check {
-  display: inline-grid;
-  flex: none;
-  place-items: center;
-  width: 14px;
-  height: 14px;
-  border: 1px solid currentColor;
-  border-radius: var(--radius-s);
-  transition: background-color var(--duration-quick) var(--ease-out);
-}
-
-[aria-pressed="true"] > .st-check {
-  background: var(--success);
-  color: var(--success-surface);
-}
-
-.st-check svg {
-  opacity: 0;
-  scale: 0.4;
-  transition:
-    opacity var(--duration-quick) var(--ease-out),
-    scale var(--duration-base) var(--ease-out);
-}
-
-[aria-pressed="true"] > .st-check svg {
-  opacity: 1;
-  scale: 1;
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .st-cue svg {
     transition: translate var(--duration-quick) var(--ease-out);

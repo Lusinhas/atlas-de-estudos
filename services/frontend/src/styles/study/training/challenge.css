@@ -1,0 +1,22 @@
+.st-challenge {
+  display: grid;
+  gap: var(--space-6);
+  max-width: 52rem;
+}
+
+.st-challenge > h2 + * {
+  margin-top: 0;
+}
+
+.st-challenge .st-question:disabled label[data-letter] {
+  cursor: progress;
+}
+
+.st-challenge footer [role="status"] {
+  color: var(--warning);
+  font-size: var(--size-small);
+}
+
+.st-swap > .masthead:last-child {
+  border-bottom: 0;
+}

@@ -1,4 +1,4 @@
 import "./paper.css";
+import "./prose.css";
 import "./material.css";
-import "./illustrations.css";
-import "./supplements.css";
+import "./comparison.css";

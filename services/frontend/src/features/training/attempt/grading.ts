@@ -1,6 +1,14 @@
+import type { Score } from "~/features/study/questions";
 import type { Challenge, CourseState, Quiz } from "./model";
 
-export class RetryChallenge extends Error {}
+export class RetryChallenge extends Error {
+  constructor(
+    message: string,
+    readonly results: Score["items"],
+  ) {
+    super(message);
+  }
+}
 
 export async function finishChallenge(state: CourseState, challenge: Challenge) {
   const path = `/api/assessments/${encodeURIComponent(challenge.lessonId)}`;
@@ -29,11 +37,12 @@ export async function finishChallenge(state: CourseState, challenge: Challenge) 
     throw new Error("Não foi possível corrigir. Tente novamente.");
   }
 
-  const score = await response.json();
+  const score: Score = await response.json();
 
   if (!score.passed) {
     throw new RetryChallenge(
       `${score.correct} de 3 acertos. Revise as alternativas e tente novamente.`,
+      score.items ?? [],
     );
   }
 

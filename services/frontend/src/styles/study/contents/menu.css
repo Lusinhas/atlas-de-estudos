@@ -1,0 +1,57 @@
+.st-contents {
+  --contents-width: min(24rem, calc(100vw - 2 * var(--space-6)));
+  --contents-limit: calc(100vw - var(--contents-width) - var(--space-3));
+  position: fixed;
+  inset: auto;
+  width: var(--contents-width);
+  max-height: min(27rem, 56dvh);
+  margin: 0;
+  padding: var(--space-1);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--raised);
+  color: var(--text);
+  box-shadow: var(--depth-float);
+  scrollbar-width: thin;
+  opacity: 0;
+  translate: 0 -4px;
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-out),
+    overlay var(--duration-base) allow-discrete,
+    display var(--duration-base) allow-discrete;
+}
+
+.st-contents:popover-open {
+  opacity: 1;
+  translate: 0;
+}
+
+@starting-style {
+  .st-contents:popover-open {
+    opacity: 0;
+    translate: 0 -4px;
+  }
+}
+
+@supports (top: anchor(bottom)) {
+  .st-contents-trigger {
+    anchor-name: --st-summary-trigger;
+  }
+
+  .st-contents {
+    position-anchor: --st-summary-trigger;
+    top: calc(anchor(bottom) + var(--space-2));
+    right: clamp(var(--space-3), anchor(right), var(--contents-limit));
+    position-try-fallbacks: flip-block;
+  }
+
+  @container reader-column (max-width: 47rem) {
+    .st-contents {
+      right: auto;
+      left: clamp(var(--space-3), anchor(left), var(--contents-limit));
+    }
+  }
+}

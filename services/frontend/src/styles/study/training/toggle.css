@@ -1,0 +1,40 @@
+.st-toggle {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.st-toggle[aria-pressed="true"],
+.st-toggle[aria-pressed="true"]:hover {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--success);
+}
+
+.st-toggle[aria-busy="true"] {
+  cursor: progress;
+}
+
+.st-check {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-s);
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+[aria-pressed="true"] > .st-check {
+  background: var(--success);
+  color: var(--success-surface);
+}
+
+.st-check svg {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path var(--duration-base) var(--ease-out);
+}
+
+[aria-pressed="true"] > .st-check svg {
+  clip-path: inset(0);
+}

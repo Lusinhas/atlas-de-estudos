@@ -1,0 +1,43 @@
+.st-question [role="status"] {
+  display: grid;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--info-line);
+  border-inline-start-width: 3px;
+  border-radius: var(--radius-m);
+  background: var(--info-surface);
+  color: var(--text-read);
+  font-size: var(--size-ui);
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+.st-question [role="status"] > strong {
+  color: var(--text);
+}
+
+.st-question [role="status"] p {
+  margin: 0;
+}
+
+.st-question :is([role="status"], label[data-letter])[data-correct="true"] {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--text);
+}
+
+.st-question :is([role="status"], label[data-letter])[data-correct="false"] {
+  border-color: var(--danger-line);
+  background: var(--danger-surface);
+  color: var(--text);
+}
+
+.st-question [role="status"][data-correct="true"] > strong,
+.st-question label[data-letter][data-correct="true"]::before {
+  color: var(--success);
+}
+
+.st-question [role="status"][data-correct="false"] > strong,
+.st-question label[data-letter][data-correct="false"]::before {
+  color: var(--danger);
+}

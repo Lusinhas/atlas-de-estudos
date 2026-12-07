@@ -1,4 +1,4 @@
-import { current } from "./experiment";
+import { current } from "~/features/reading/experiment";
 
 export function Meter({
   base,
@@ -35,54 +35,32 @@ export function Meter({
           onChange={(e) => setOhms(Number(e.target.value))}
         />
       </label>
-      <table className="table">
-        <caption>Medidas do circuito</caption>
-        <thead>
-          <tr>
-            {["Situação", "Tensão", "Resistência", "Corrente"].map((label) => (
-              <th key={label}>{label}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th>Inicial</th>
-            <td>{base.volts} V</td>
-            <td>{base.ohms} Ω</td>
-            <td>{current(base.volts, base.ohms)} A</td>
-          </tr>
-          <tr>
-            <th>Situação proposta</th>
-            <td>{volts} V</td>
-            <td>{ohms} Ω</td>
-            <td>{current(volts, ohms)} A</td>
-          </tr>
-        </tbody>
-      </table>
-    </>
-  );
-}
-
-export function Outcome({
-  matched,
-  reading,
-  next,
-}: {
-  matched: boolean;
-  reading: string;
-  next: () => void;
-}) {
-  return (
-    <>
-      <p className="notice" role="status">
-        {matched
-          ? "Sua previsão corresponde à situação proposta."
-          : "Compare sua previsão com as medidas da situação proposta."}{" "}
-        {reading}
-      </p>
-      <button type="button" className="button" onClick={next}>
-        Experimentar outro circuito
-      </button>
+      <div className="st-pilot-table">
+        <table className="table">
+          <caption>Medidas do circuito</caption>
+          <thead>
+            <tr>
+              {["Situação", "Tensão", "Resistência", "Corrente"].map((label) => (
+                <th key={label}>{label}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Inicial</th>
+              <td>{base.volts} V</td>
+              <td>{base.ohms} Ω</td>
+              <td>{current(base.volts, base.ohms)} A</td>
+            </tr>
+            <tr>
+              <th>Situação proposta</th>
+              <td>{volts} V</td>
+              <td>{ohms} Ω</td>
+              <td>{current(volts, ohms)} A</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </>
   );
 }

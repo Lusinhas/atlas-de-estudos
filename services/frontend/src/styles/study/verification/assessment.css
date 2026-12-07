@@ -1,0 +1,84 @@
+.st-assessment .st-head > div {
+  display: grid;
+  flex: 1 1 14rem;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.st-assessment-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--duration-slow) var(--ease-out);
+}
+
+.st-assessment-body[data-active] {
+  grid-template-rows: 1fr;
+}
+
+.st-assessment .st-assessment-body > div {
+  min-block-size: 0;
+  overflow: clip;
+}
+
+.st-assessment form {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5);
+}
+
+.st-assessment form > .button {
+  justify-self: start;
+}
+
+.st-assessment .st-question {
+  animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
+}
+
+.st-assessment-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid var(--line);
+  background: var(--sunken);
+  color: var(--text-soft);
+  font-size: var(--size-small);
+  line-height: 1.5;
+}
+
+.st-assessment-note > svg {
+  margin-top: 1px;
+  color: var(--info);
+}
+
+.st-assessment-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0 var(--space-5) var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--warning-line);
+  border-inline-start-width: 3px;
+  border-radius: var(--radius-m);
+  background: var(--warning-surface);
+  color: var(--text);
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+.st-assessment-result > svg {
+  color: var(--warning);
+}
+
+.st-assessment-result[data-passed] {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+}
+
+.st-assessment-result[data-passed] > svg {
+  color: var(--success);
+}
+
+.st-assessment-result > span {
+  flex: 1 1 14rem;
+}

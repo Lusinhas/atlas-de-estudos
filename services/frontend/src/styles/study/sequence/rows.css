@@ -1,0 +1,66 @@
+.st-sequence .st-sequence-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3.5rem;
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  text-decoration: none;
+  list-style: none;
+  transition: background-color var(--duration-instant) var(--ease-out);
+}
+
+.st-sequence-row::-webkit-details-marker {
+  display: none;
+}
+
+.st-sequence-copy {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.st-sequence-copy strong {
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-text);
+}
+
+.st-sequence-row > svg {
+  color: var(--text-faint);
+  transition:
+    color var(--duration-quick) var(--ease-out),
+    translate var(--duration-quick) var(--ease-out);
+}
+
+.st-sequence .st-sequence-row:hover {
+  background: var(--raised);
+}
+
+.st-sequence .st-sequence-row:is(:active, [data-pressed]) {
+  background: var(--overlay);
+}
+
+.st-sequence .st-sequence-row:focus-visible {
+  outline-offset: -2px;
+}
+
+.st-sequence a.st-sequence-row:hover > svg {
+  color: var(--area);
+  translate: 2px 0;
+}
+
+.st-sequence details[open] > summary > svg:last-child {
+  transform: rotate(180deg);
+}
+
+.st-sequence a.st-sequence-row[data-previous]:hover > svg {
+  translate: -2px 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .st-sequence a.st-sequence-row:hover > svg {
+    translate: none;
+  }
+}

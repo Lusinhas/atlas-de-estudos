@@ -14,7 +14,7 @@ export function Panel({
 }) {
   return (
     <details id={id} className="window st-readingpanel disclosure">
-      <PanelSummary className="press-feedback">
+      <PanelSummary>
         <span className="st-glyph">
           <Icon name={icon} size={16} />
         </span>

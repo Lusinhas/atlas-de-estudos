@@ -66,11 +66,7 @@ export function Examples({ data }: Props) {
       {study.guided && <Guided model={study.guided} />}
       {workedPages(chapters, study.formulaGuide).map((entry) =>
         entry.formula ? (
-          <section
-            key={entry.id}
-            id={entry.id}
-            className="window st-example st-formula-example"
-          >
+          <section key={entry.id} id={entry.id} className="window st-example">
             <header id="exemplo-formula" className="st-head">
               <h2 id={entry.sourceAnchor}>
                 <Icon name="lesson" size={16} />

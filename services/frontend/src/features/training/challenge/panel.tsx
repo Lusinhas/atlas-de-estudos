@@ -1,10 +1,9 @@
-import { useState } from "react";
 import { Banner, Trail } from "~/features/study/layout";
 import { QuestionGroup } from "~/features/study/questions";
-import { RetryChallenge } from "~/features/training/attempt/grading";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
 import { Toast } from "~/ui/elements";
+import { useAttempt } from "./attempt";
 import type { Origin } from "./guard";
 
 interface Props {
@@ -15,43 +14,9 @@ interface Props {
 }
 
 export function ChallengePanel({ challenge, session, update, section }: Props) {
-  const [message, setMessage] = useState("");
-  const [feedback, setFeedback] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [pending, setPending] = useState<{ id: string; letter: string } | null>(null);
-  const missing = challenge.quiz.items.some((item) => !challenge.answers[item.id]);
-
-  async function choose(id: string, letter: string) {
-    setPending({ id, letter });
-    setMessage("");
-    setFeedback("");
-
-    try {
-      update(await session.answer(challenge.id, id, letter));
-    } catch {
-      setMessage("Não foi possível salvar a escolha.");
-    } finally {
-      setPending(null);
-    }
-  }
-
-  async function correct() {
-    setBusy(true);
-    setMessage("");
-    setFeedback("");
-
-    try {
-      update(await session.finish(challenge.id));
-    } catch (error) {
-      if (error instanceof RetryChallenge) {
-        setFeedback(error.message);
-      } else {
-        setMessage("Não foi possível corrigir. Tente novamente.");
-      }
-    } finally {
-      setBusy(false);
-    }
-  }
+  const attempt = useAttempt(challenge, session, update);
+  const { answers, quiz } = challenge;
+  const missing = quiz.items.some((item) => !answers[item.id]);
 
   return (
     <div className="st-swap">
@@ -62,19 +27,22 @@ export function ChallengePanel({ challenge, session, update, section }: Props) {
         title="Treino surpresa"
         description="Responda às três questões. Dois acertos liberam a disciplina."
       />
-      <section className="panel st-challenge" aria-labelledby="challenge-title">
+      <section
+        className="panel st-challenge"
+        data-area="training"
+        aria-labelledby="challenge-title"
+      >
         <h2 id="challenge-title">{challenge.title}</h2>
-        {challenge.quiz.items.map((item, index) => (
+        {quiz.items.map((item, index) => (
           <QuestionGroup
             key={item.id}
             item={item}
             number={index + 1}
-            disabled={busy || !!pending}
-            answer={
-              pending?.id === item.id ? pending.letter : challenge.answers[item.id]
-            }
+            disabled={attempt.busy}
+            answer={attempt.pending[item.id] ?? answers[item.id]}
+            result={attempt.results.find((result) => result.id === item.id)}
             select={(letter) => {
-              void choose(item.id, letter);
+              void attempt.choose(item.id, letter);
             }}
           />
         ))}
@@ -82,15 +50,16 @@ export function ChallengePanel({ challenge, session, update, section }: Props) {
           <button
             type="button"
             className="button primary"
-            disabled={busy || !!pending || missing}
-            onClick={correct}
+            disabled={missing}
+            aria-disabled={attempt.busy || attempt.saving}
+            onClick={attempt.correct}
           >
             Corrigir respostas
           </button>
-          <p role="status">{feedback}</p>
+          <p role="status">{attempt.feedback}</p>
         </footer>
       </section>
-      <Toast message={message} dismiss={() => setMessage("")} tone="error" />
+      <Toast message={attempt.message} dismiss={attempt.dismiss} tone="error" />
     </div>
   );
 }

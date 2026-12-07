@@ -10,7 +10,7 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
   const step = model.steps[index];
 
   return (
-    <section id="estudo-guiado" className="window st-worked st-guided">
+    <section id="estudo-guiado" className="window st-worked">
       <header className="st-head">
         <h2>
           <Icon name="lesson" size={16} />
@@ -35,7 +35,7 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
               </button>
             ))}
           </fieldset>
-          <div className="st-lab-panel" aria-live="polite">
+          <div aria-live="polite">
             {step && <LabStep key={index} step={step} changed={selection !== null} />}
           </div>
         </div>

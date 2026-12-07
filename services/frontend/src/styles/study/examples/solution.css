@@ -1,8 +1,3 @@
-.st-reader .st-summary {
-  --disclosure-duration: var(--duration-slow);
-  --disclosure-easing: var(--ease-out);
-}
-
 .st-examplebody > .st-summary {
   margin: var(--space-1) calc(-1 * var(--space-5)) calc(-1 * var(--space-5));
   border-top: 1px solid var(--line);

@@ -1,10 +1,10 @@
 import type { Progress } from "~/features/reading/actions";
-import { Sources } from "~/features/reading/materials";
 import { Notes } from "~/features/reading/notes";
 import type { Reading } from "~/features/reading/publication";
 import { lessonLink } from "~/features/study/routing";
 import { ButtonLink, Icon } from "~/ui/elements";
 import { Completion } from "./button";
+import { Sources } from "./sources";
 
 interface Props {
   data: Reading;

@@ -1,0 +1,88 @@
+.st-modes {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  gap: 2px;
+  min-width: 0;
+}
+
+.st-modes a,
+.st-mode-paint > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-compact);
+  padding: 0 var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-mono);
+  letter-spacing: 0.01em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.st-modes a[href] {
+  color: var(--text-soft);
+  text-decoration: none;
+  transition:
+    color var(--duration-quick) var(--ease-out),
+    background-color var(--duration-quick) var(--ease-out);
+}
+
+.st-modes a:hover {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.st-modes a:active {
+  background: var(--line-strong);
+}
+
+.st-modes a[aria-current] {
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.st-modes[style] a[aria-current] {
+  background: transparent;
+  color: var(--text-soft);
+}
+
+.st-mode-ink {
+  display: none;
+  pointer-events: none;
+}
+
+.st-modes[style] .st-mode-ink,
+.st-mode-paint {
+  position: absolute;
+  inset: 0;
+  display: inherit;
+  grid-template-columns: inherit;
+  flex-wrap: inherit;
+  align-items: inherit;
+  justify-content: inherit;
+  gap: inherit;
+}
+
+.st-mode-paint {
+  background: var(--select);
+  clip-path: var(--mode-clip);
+  transition: clip-path var(--duration-slow) var(--ease-out);
+}
+
+.st-mode-paint > span {
+  color: var(--select-ink);
+}
+
+@media (forced-colors: active) {
+  .st-modes[style] .st-mode-ink {
+    display: none;
+  }
+
+  .st-modes a[aria-current] {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
+  }
+}
