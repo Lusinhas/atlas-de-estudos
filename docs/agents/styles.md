@@ -365,8 +365,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/course/](../../services/frontend/src/styles/study/course/)
 
 - [index.ts](../../services/frontend/src/styles/study/course/index.ts) — Carrega as etapas expansíveis do curso e suas linhas de aula.
-- [directory.css](../../services/frontend/src/styles/study/course/directory.css) — Estiliza as etapas e unidades expansíveis com número pixelado, contagem, seta giratória e resumo sem marcador nativo e empilha o título no celular.
-- [rows.css](../../services/frontend/src/styles/study/course/rows.css) — Lista as aulas da etapa com separadores, numeração e duração e abre a bandeja pontilhada do treino da etapa.
+- [directory.css](../../services/frontend/src/styles/study/course/directory.css) — Estiliza as etapas e unidades expansíveis com número pixelado, contagem, seta giratória e resumo sem marcador nativo.
+- [rows.css](../../services/frontend/src/styles/study/course/rows.css) — Lista as aulas da etapa com separadores, numeração e duração, abre a bandeja pontilhada do treino da etapa e empilha título e contagem no celular.
 
 ### [study/examples/](../../services/frontend/src/styles/study/examples/)
 

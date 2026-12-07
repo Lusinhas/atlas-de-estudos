@@ -10,10 +10,14 @@ export async function publishFollowingLesson(site: Site) {
   const db = await site.host.getD1Database("DB", "atlas-backend");
   await db.batch([
     db.prepare(`
-      INSERT INTO lessons (id, module_id, slug, title, content, published_at, created_at)
-      VALUES ('medir', 'unidade', 'medir', 'Medir um trajeto',
-              '[{"type":"paragraph","text":"Meça o trajeto no mapa."}]',
-              CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+      INSERT INTO lessons (
+          id, module_id, slug, title, content, published_at, created_at
+      )
+      VALUES (
+          'medir', 'unidade', 'medir', 'Medir um trajeto',
+          '[{"type":"paragraph","text":"Meça o trajeto no mapa."}]',
+          CURRENT_TIMESTAMP, CURRENT_TIMESTAMP
+      )
     `),
     db.prepare(`
       INSERT INTO course_lessons (course_id, lesson_id, position)
