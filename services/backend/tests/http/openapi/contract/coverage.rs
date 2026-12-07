@@ -70,7 +70,7 @@ fn concrete(path: &str) -> String {
 
 pub(super) fn security(doc: &Value, op: &Value, path: &str) {
     let policy = op.get("security").unwrap_or(&doc["security"]);
-    if path == "/api/health" {
+    if matches!(path, "/api/health" | "/api/sections") {
         assert!(
             policy.is_null() || policy == &serde_json::json!([]),
             "{path}"

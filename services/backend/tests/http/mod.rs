@@ -8,6 +8,7 @@ mod openapi;
 mod profile;
 mod recovery;
 mod roles;
+mod sections;
 
 #[test]
 fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {

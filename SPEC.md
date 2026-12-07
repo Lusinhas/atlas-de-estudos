@@ -69,6 +69,33 @@ No login por e-mail, a opção **Lembrar de mim** permite preservar a sessão ap
 
 Ao entrar ou sair da conta, as demais abas da mesma instalação recarregam a sessão. Ao voltar pelo histórico, o caderno usa o perfil atual do navegador.
 
+## Seções do site
+
+O administrador pode ocultar dos estudantes seções inteiras do site. Todas começam visíveis. As chaves são estáveis e seguem esta ordem:
+
+| Chave | Seção | Leituras públicas da seção |
+| --- | --- | --- |
+| `lessons` | Aulas | `/api/lessons`, `/api/lessons/*`, `/api/courses/*` e os conjuntos offline `/api/offline` e `/api/offline/*` |
+| `questions` | Questões | `/api/questions` e `/api/questions/*` |
+| `exams` | Provas | `/api/exams` e `/api/exams/*` |
+| `simulations` | Simulados | `/api/simulations`, inclusive a correção, e `/api/simulations/*` |
+| `writing` | Redações | `/api/essays`, `/api/models`, `/api/repertoires`, seus detalhes e `/api/essay-library` |
+| `training` | Treinos | `/api/training`, `/api/strategies`, seus detalhes e `/api/surprise-training/*` |
+
+O Início, a busca, o caderno, a sincronização, a conta, a entrada, a área editorial, a documentação e as páginas de erro não podem ser ocultados.
+
+`GET /api/admin/sections` devolve `{"sections":[{"key":"lessons","visible":true}, …]}` na ordem da tabela. `PATCH /api/admin/sections` recebe uma alteração parcial, como `{"sections":{"questions":false,"writing":true}}`, e devolve a lista completa. As duas rotas usam a mesma autorização das políticas de acesso: somente administradores, com verificação de origem e CSRF na gravação. Uma chave desconhecida, um valor que não seja booleano, um objeto vazio ou outro campo além de `sections` recebem `400 INVALID_INPUT`, e nada é gravado. Cada seção que muda de estado registra no histórico de alterações uma entrada `hide` ou `show`, com o tipo `site_sections` e a chave da seção como identificador. Um pedido que repete o estado atual não grava entrada. Se outra pessoa alterar a mesma seção durante a gravação, a API responde `409 CONFLICT` sem gravar parte do pedido.
+
+`GET /api/sections` responde sem sessão, inclusive quando a instalação exige login, para que a navegação conheça as seções disponíveis a visitantes. A resposta é `{"visible":{"lessons":true,"questions":false, …}}`, com as seis chaves, e usa `Cache-Control: public, max-age=5`.
+
+Para estudantes e visitantes, as leituras públicas de uma seção oculta respondem `404 SECTION_HIDDEN`, com a mensagem “Esta seção não está disponível no momento.”. Quando a instalação exige login, o pedido sem sessão continua recebendo `401` antes dessa verificação. Uma aferição, em `/api/assessments/{id}`, pertence às aulas e aos treinos e só fica indisponível quando as duas seções estão ocultas. O conteúdo de uma seção oculta continua funcionando dentro de uma seção visível: o simulado mostra e corrige suas questões, a trilha de treino lista suas atividades e o conjunto offline traz suas questões. As revisões do caderno, as instituições e a mídia continuam disponíveis.
+
+A busca devolve listas vazias nos tipos das seções ocultas: `questions` para Questões, `lessons` para Aulas, `strategies` para Treinos e `essays` para Redações. Os totais de `/api/catalog` e `/api/dashboard` valem zero para as seções ocultas, e os destaques correspondentes do painel ficam vazios. As listas de instituições, assuntos, anos e áreas do inventário continuam, porque alimentam o filtro do simulado. As chaves das respostas não mudam.
+
+Uma sessão completa de estudante com cargo de editor ou administrador não é afetada, nos dois modos de acesso: abre as seções ocultas e recebe a busca, os totais e os destaques completos. A sessão editorial própria do modo aberto não acompanha as leituras públicas feitas pelo site e, por isso, não abre as seções ocultas.
+
+As estratégias de prova pertencem aos treinos. Os endereços de leitura de aulas, `/api/lessons/{id}` e `/api/lessons/{course}/{slug}`, não abrem estratégias, e os endereços equivalentes de `/api/strategies` não abrem aulas. `/api/courses/estrategias-de-prova` também não responde, porque a lista das estratégias fica em `/api/strategies`. Esses pedidos recebem `404 NOT_FOUND`.
+
 ## Interface HTTP
 
 O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado pelo Swagger em `/api/docs`. A especificação distribuída contém somente operações de integração aprovadas e os esquemas a que elas se referem.
