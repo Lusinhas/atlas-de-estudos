@@ -6,7 +6,7 @@ import { type CourseState, fromRecord } from "./model";
 type Change = (state: CourseState) => CourseState | Promise<CourseState>;
 
 export class TrainingSession {
-  constructor(private readonly course: string) {}
+  constructor(readonly course: string) {}
 
   async read() {
     return fromRecord(await readRecord("setting", `surprise:${this.course}`));

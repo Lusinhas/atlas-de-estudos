@@ -67,3 +67,31 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   ).toBeVisible();
   await expect(quick).not.toHaveAttribute("aria-describedby");
 });
+
+test("a verificação leva o foco à primeira questão e o mantém após uma falha", async ({
+  page,
+}) => {
+  const assessment = "**/api/assessments/**";
+  await page.route(assessment, (route) => route.fulfill({ status: 503 }));
+  await page.goto(routes.exercicios);
+  await expect(
+    page.getByRole("button", { name: "Marcar aula como concluída" }),
+  ).toBeEnabled();
+  const verification = page.getByRole("region", { name: "Verificação da aula" });
+  const start = verification.getByRole("button", { name: "Iniciar verificação" });
+
+  await start.focus();
+  await page.keyboard.press("Enter");
+  await expect(
+    verification.getByText("Não foi possível abrir a verificação. Tente novamente."),
+  ).toBeVisible();
+  await expect(start).toBeFocused();
+
+  await page.unroute(assessment);
+  await page.keyboard.press("Enter");
+  await expect(verification.getByText("Questão 1", { exact: true })).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(
+    page.getByRole("group", { name: "Questão 1" }).getByRole("radio").first(),
+  ).toBeFocused();
+});

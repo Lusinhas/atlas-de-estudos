@@ -37,7 +37,7 @@ function watch(session: TrainingSession, update: Update, lesson?: string) {
       })
       .catch(() => {});
   };
-  refresh(trail.arrive(lesson));
+  refresh(trail.arrive(session.course, lesson));
 
   const stop = listen(
     () => refresh(false),

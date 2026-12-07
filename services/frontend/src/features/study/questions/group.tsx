@@ -1,3 +1,4 @@
+import type { Ref } from "react";
 import { RichText } from "~/ui/content";
 import { type Item, options, type Score } from "./model";
 
@@ -10,6 +11,7 @@ interface Props {
   select: (letter: string) => void;
   disabled: boolean;
   result?: Result;
+  legend?: Ref<HTMLLegendElement>;
 }
 
 export function QuestionGroup({
@@ -19,12 +21,15 @@ export function QuestionGroup({
   select,
   disabled,
   result,
+  legend,
 }: Props) {
   const explanation = result?.explanation;
 
   return (
     <fieldset className="st-question" disabled={disabled}>
-      <legend>Questão {number}</legend>
+      <legend ref={legend} tabIndex={legend ? -1 : undefined}>
+        Questão {number}
+      </legend>
       <RichText value={item.context} />
       <RichText value={item.prompt ?? item.statement} />
       {options(item).map((choice) => (

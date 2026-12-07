@@ -11,6 +11,10 @@ export function useQuiz(id: string, progress: Progress) {
   const url = `/api/assessments/${encodeURIComponent(id)}`;
 
   async function start() {
+    if (busy) {
+      return;
+    }
+
     working(true);
     setError("");
 

@@ -132,6 +132,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/study/catalog/](../../services/frontend/tests/study/catalog/)
 
+- [library.test.ts](../../services/frontend/tests/study/catalog/library.test.ts) — Confere o rótulo e a arte da abertura da biblioteca para a área escolhida e trata chaves herdadas do parâmetro de área como uma área desconhecida.
 - [request.test.ts](../../services/frontend/tests/study/catalog/request.test.ts) — Confere os parâmetros enviados à API, os caminhos antigos e atuais de estratégia e o tratamento de falhas e segmentos excedentes.
 
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)

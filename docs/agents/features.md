@@ -87,7 +87,8 @@ O treino surpresa usa itens publicados da disciplina. O sorteio só acontece qua
 Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa com o acervo local de teste.
 
 - [Estado de treino](../../services/frontend/tests/study/training/state.test.ts)
-- [Sorteio na troca de aulas](../../tests/suites/features/study/training/surprise.spec.ts)
+- [Sorteio na troca de aulas](../../tests/suites/features/study/surprise/draws.spec.ts)
+- [Desafio e pausa do treino surpresa](../../tests/suites/features/study/surprise/challenge.spec.ts)
 - [Agrupamento curricular](../../services/backend/tests/catalog/stages.rs)
 
 ## Provas, cadernos e banco de questões

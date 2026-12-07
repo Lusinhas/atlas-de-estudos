@@ -1,14 +1,6 @@
 import { expect } from "@playwright/test";
-import {
-  advance,
-  answer,
-  complete,
-  following,
-  publishFollowingLesson,
-  reading,
-  surprise,
-  surpriseLocks,
-} from "~/features/study/support/surprise";
+import { publishFollowingLesson, reading } from "~/features/study/support/lessons";
+import { advance, answer } from "~/features/study/support/surprise";
 import { resolved } from "~/features/study/support/tokens";
 import { test } from "~/platform/hosting/site";
 
@@ -17,54 +9,6 @@ test.beforeEach(async ({ page, site }) => {
   await page.addInitScript(() => {
     Math.random = () => 0;
   });
-});
-
-test("o treino surpresa aparece ao passar de uma aula a outra sem o Referer", async ({
-  page,
-  site,
-}) => {
-  const response = await page.goto(`${site.origin}${reading}`);
-  expect(response?.headers()["referrer-policy"]).toBe("no-referrer");
-
-  await advance(page);
-  await expect(surprise(page)).toBeVisible();
-  expect(await page.evaluate(() => document.referrer)).toBe("");
-});
-
-test("sem a Navigation API, a saída da aula anterior também abre o treino", async ({
-  page,
-  site,
-}) => {
-  await page.addInitScript(() => {
-    Object.defineProperty(window, "navigation", { value: undefined });
-  });
-  await page.goto(`${site.origin}${reading}`);
-
-  await advance(page);
-  await expect(surprise(page)).toBeVisible();
-});
-
-test("outra página entre as aulas não sorteia o treino surpresa", async ({
-  page,
-  site,
-}) => {
-  const draws: string[] = [];
-  page.on("request", (request) => {
-    if (request.url().includes("/api/surprise-training/")) {
-      draws.push(request.url());
-    }
-  });
-  await page.goto(`${site.origin}${reading}`);
-  await complete(page);
-  await page.goto(`${site.origin}/aulas`);
-  await page.goto(`${site.origin}${following}`);
-
-  await expect(
-    page.getByRole("button", { name: "Marcar aula como concluída" }),
-  ).toBeEnabled();
-  await expect.poll(() => surpriseLocks(page)).toBe(0);
-  expect(draws).toEqual([]);
-  await expect(surprise(page)).toHaveCount(0);
 });
 
 test("o treino surpresa mantém o foco e colore o retorno de cada questão", async ({

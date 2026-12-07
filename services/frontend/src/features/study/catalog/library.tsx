@@ -1,4 +1,4 @@
-import { amount, areas, type Collection } from "~/features/study/course";
+import { amount, areas, type Collection, dictionary } from "~/features/study/course";
 import { Banner, Section, Trail } from "~/features/study/layout";
 import { Results } from "~/features/study/results";
 import { libraryFilters } from "~/features/study/routing";
@@ -6,12 +6,12 @@ import { Areas } from "./areas";
 import { Courses } from "./courses";
 import { Filter } from "./filter";
 
-const art: Record<string, string> = {
+const art = dictionary({
   humanas: "area-humanas.png",
   linguagens: "area-linguagens.png",
   matematica: "area-matematica.webp",
   natureza: "area-natureza.webp",
-};
+});
 
 export function Library({ url, data }: { url: URL; data: Collection }) {
   const filters = libraryFilters(url);

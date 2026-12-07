@@ -6,20 +6,21 @@ interface Departure {
   entry?: string;
 }
 
-const reading = /^\/aulas\/[^/]+\/[^/]+\/?$/;
+const reading = /^\/aulas\/([^/]+)\/[^/]+\/?$/;
 const tolerance = 1000;
 
 export class LessonTrail {
-  private readonly lessonKey = scoped("atlas.study.previous");
+  private readonly lessonKey = scoped("atlas.study.lesson");
   private readonly departureKey = scoped("atlas.study.departure");
 
-  arrive(lesson?: string) {
+  arrive(course: string, lesson?: string) {
+    const place = lesson ? `${course}/${lesson}` : undefined;
     const last = this.read(this.lessonKey);
-    const previous = this.previousPage();
+    const previous = this.previousCourse();
 
-    this.write(this.lessonKey, lesson);
+    this.write(this.lessonKey, place);
 
-    return !!(lesson && last && last !== lesson && reading.test(previous ?? ""));
+    return !!(place && last && last !== place && previous === course);
   }
 
   leave() {
@@ -30,6 +31,12 @@ export class LessonTrail {
     };
 
     this.write(this.departureKey, JSON.stringify(departure));
+  }
+
+  private previousCourse() {
+    const [, course] = reading.exec(this.previousPage() ?? "") ?? [];
+
+    return course ? guarded(() => decodeURIComponent(course)) : undefined;
   }
 
   private previousPage() {

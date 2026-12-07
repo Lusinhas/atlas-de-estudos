@@ -1,4 +1,6 @@
-export const descriptions: Record<string, string> = {
+import { dictionary } from "~/features/study/course";
+
+export const descriptions = dictionary({
   matematica: "Represente frações, compare proporções e calcule probabilidades.",
   fisica: "Interprete gráficos de movimento, calor e campos magnéticos.",
   biologia: "Relacione células, reprodução das plantas e equilíbrio das populações.",
@@ -15,9 +17,9 @@ export const descriptions: Record<string, string> = {
   "educacao-fisica":
     "Relacione regras, esforço físico e participação nas práticas corporais.",
   espanhol: "Interprete avisos e relatos e reconheça mudanças de ponto de vista.",
-};
+});
 
-export const introductions: Record<string, string> = {
+export const introductions = dictionary({
   matematica:
     "Comece por frações e proporções. Use essas relações para modelar o crescimento de uma quantidade e calcular probabilidades.",
   fisica:
@@ -47,4 +49,4 @@ export const introductions: Record<string, string> = {
   arte: "Observe como a cor dirige o olhar, o ritmo organiza uma dança e a montagem aproxima duas cenas de cinema.",
   espanhol:
     "Leia avisos e pequenos relatos em espanhol. Use as pistas do texto para identificar quem fala, o que mudou e qual ponto de vista está em jogo.",
-};
+});
