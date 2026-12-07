@@ -22,17 +22,13 @@ test("o renderizador só é baixado quando uma cena entra na tela", async ({ pag
       modules.push(response.text().then((code) => code.includes("gl_FragColor")));
     }
   });
-  await page.setViewportSize({
-    width: page.viewportSize()?.width ?? 1440,
-    height: 160,
-  });
-  await page.goto("/");
+  await page.goto("/caderno");
   await page.evaluate(() => new Promise((resolve) => setTimeout(resolve, 2000)));
   expect(await Promise.all(modules)).not.toContain(true);
 
-  const card = page.locator(".path-card canvas").first();
-  await card.scrollIntoViewIfNeeded();
-  await expect(card).toHaveAttribute("data-ready", "");
+  await page.goto("/");
+  const stage = page.locator(".welcome-stage canvas");
+  await expect(stage).toHaveAttribute("data-ready", "");
   expect(await Promise.all(modules)).toContain(true);
 });
 

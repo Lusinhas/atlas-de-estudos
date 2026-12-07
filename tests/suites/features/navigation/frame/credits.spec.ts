@@ -8,6 +8,7 @@ test("o rodapé abre e fecha os créditos pelo teclado sem JavaScript", async ({
   await page.goto("/");
   const footer = page.getByRole("contentinfo");
   const links = footer.getByRole("navigation", { name: "Rodapé" });
+  const about = footer.getByRole("navigation", { name: "Sobre o Atlas" });
   await expect(links.getByRole("link", { name: "Aulas" })).toHaveAttribute(
     "href",
     "/aulas",
@@ -16,7 +17,7 @@ test("o rodapé abre e fecha os créditos pelo teclado sem JavaScript", async ({
     "href",
     "/caderno",
   );
-  const credits = links.getByRole("button", { name: "Créditos das artes" });
+  const credits = about.getByRole("button", { name: "Créditos das artes" });
   const dialog = footer.getByRole("dialog", { name: "Créditos das ilustrações" });
   await credits.press("Enter");
   await expect(dialog).toBeVisible();

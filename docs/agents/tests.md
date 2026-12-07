@@ -36,7 +36,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **entry/**
       - **home/**
         - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
-        - [motion.spec.ts](../../tests/suites/features/entry/home/motion.spec.ts) — Confere a entrada da abertura em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a abertura, a faixa corrida e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL, a faixa corrida mais larga que telas de até 2560 px e o botão **Pausar animações**, que para a faixa e as cenas e continua valendo depois de recarregar.
+        - [motion.spec.ts](../../tests/suites/features/entry/home/motion.spec.ts) — Confere a entrada da apresentação em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a apresentação e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL e o botão **Pausar animações** do painel de aparência, que para as cenas e continua valendo depois de recarregar.
+        - [entry.ts](../../tests/suites/features/entry/home/entry.ts) — Encontra o atalho **Entrar** na barra superior ou, nas telas estreitas, na gaveta do menu.
       - **links/**
         - [links.spec.ts](../../tests/suites/features/entry/links/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
       - **team/**

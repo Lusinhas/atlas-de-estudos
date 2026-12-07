@@ -46,7 +46,10 @@ test("no modo de cores forçadas a alternativa marcada continua distinguível", 
   await page.emulateMedia({ forcedColors: "active" });
   await page.goto("/aulas/matematica/unidades?modo=exercicios");
   await page.getByRole("button", { name: /Iniciar verificação/ }).click();
-  const option = page.locator('label:has(input[type="radio"])').first();
+  const option = page
+    .getByRole("main")
+    .locator('label:has(input[type="radio"])')
+    .first();
   const choice = option.locator('input[type="radio"]');
   await option.click();
   await expect(choice).toBeChecked();

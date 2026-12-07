@@ -64,13 +64,10 @@ function Toggles({ collapsed }: { collapsed: boolean }) {
         className="mast-icon side-collapse"
         aria-controls="secoes"
         aria-expanded={!collapsed}
+        aria-label="Menu lateral"
         data-side-toggle=""
       >
         <Icon name="menu" size={20} />
-        <span className="swap visually-hidden">
-          <span className="side-close">Recolher menu</span>
-          <span className="side-open">Expandir menu</span>
-        </span>
       </button>
       <button type="button" className="mast-icon side-drawer" popoverTarget="secoes">
         <Icon name="menu" size={20} />

@@ -13,7 +13,7 @@
   align-items: center;
   gap: var(--space-4);
   height: var(--bar-height);
-  padding: 0 var(--space-4) 0 var(--space-3);
+  padding-inline: var(--space-3);
 }
 
 .mast-start {
@@ -109,12 +109,7 @@
 
 @media (max-width: 1599px) {
   .mast .tab-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+    display: none;
   }
 
   .mast .tab,

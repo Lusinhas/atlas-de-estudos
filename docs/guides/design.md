@@ -1,155 +1,198 @@
 # Sistema visual do Atlas
 
-O Atlas usa uma linguagem retrô e corporativa: superfícies azul-carvão, títulos pixelados, rótulos em Instrument Sans, caixas com borda de 1 px, faixas com borda pontilhada e controles com relevo de tecla. Toda página deve parecer parte do mesmo terminal de estudos. Use este guia ao criar ou revisar qualquer tela.
+O Atlas é uma plataforma de estudos para o vestibular, e sua interface tem a postura de uma instituição de ensino: superfícies brancas ou de carvão neutro, uma tinta azul de caneta nas ações, tipografia firme e profundidade discreta. A identidade vem do material de estudo — o caderno de prova, o cartão-resposta, o livro didático e as marcas de quem estuda — aplicada com restrição. Use este guia ao criar ou revisar qualquer tela.
 
 ## Princípios
 
 | Princípio | Como aplicar |
 | --- | --- |
-| Informação antes de decoração | Cada elemento tem função. Prefira densidade legível a cartões vazios e faixas ilustradas repetidas. |
-| Retrô com moderação | Pixels aparecem nos títulos, nos ícones, nas ilustrações e nos objetos 3D. A navegação e os rótulos usam Instrument Sans, e o texto corrido e os campos usam IBM Plex Sans. |
-| Profundidade rígida | Relevo vem de bordas de 1 px e sombras sólidas deslocadas, nunca de desfoque, gradiente ou vidro. A única luz difusa permitida é o brilho de fósforo dos tokens `--glow-title` e `--glow-led`. |
-| Seleção por inversão | O item ativo usa vídeo invertido: retângulo claro com texto escuro. |
-| Movimento curto | Microinterações levam de 80 a 180 ms. Painéis e páginas levam de 180 a 280 ms. Nada atrasa uma ação. |
+| Conteúdo antes da moldura | O cabeçalho da página ocupa uma faixa curta e o conteúdo começa alto: até 230 px no computador e 200 px no celular. Prefira densidade legível a cartões vazios e ilustrações repetidas. |
+| Dois temas, um sistema | Cada token de cor tem um valor claro e um escuro em `light-dark()`. Nunca escreva uma cor literal numa folha de área, nem uma regra só para um tema. |
+| Profundidade discreta | O relevo vem das sombras em duas camadas dos tokens `--depth-*` e de bordas de 1 px, nunca de vidro, brilho ou degradê decorativo. |
+| Seleção legível | A navegação marca a página aberta com um fundo sutil (`--nav-current`) e peso maior. Os controles de escolha — segmentos, filtros, botões pressionados — usam o preenchimento `--select`. |
+| Entrar rápido, voltar devagar | Estados engajados chegam em 80 ms e voltam ao repouso em 280 ms. Superfícies se desenrolam na entrada e se recolhem na saída. |
+| Disciplina tipográfica | Dois pesos por tela: 400 na leitura e na navegação, 500 ou 600 nos controles e títulos. Um único título grande por tela. |
+| Identidade com restrição | Um recurso de estudo por tela: a letra do cartão-resposta na alternativa, o número da questão, o marca-texto no título do Início, a correção em vermelho, o carimbo de **Concluída**. Nunca empilhe esses recursos. |
 
 ## Tokens
 
-Os tokens ficam em `services/frontend/src/styles/ui/tokens/`. Não escreva cores, durações ou fontes literais nas folhas das áreas.
+Os tokens ficam em `services/frontend/src/styles/ui/tokens/` e as cores de área em `styles/ui/areas/`. Não escreva cores, durações ou fontes literais nas folhas das áreas.
 
 | Grupo | Tokens principais | Uso |
 | --- | --- | --- |
-| Superfícies | `--canvas`, `--sunken`, `--surface`, `--raised`, `--overlay` | Fundo da página, poços de campo, painéis, menus e realce de passagem. |
+| Superfícies | `--canvas`, `--sunken`, `--surface`, `--raised`, `--overlay` | Fundo da página, poços e barras de título, painéis, menus e realce de passagem. Os degraus são curtos: no escuro vão de `#18191b` a `#26272b`. |
 | Linhas | `--line`, `--line-strong`, `--control-line` | Divisórias, bordas de painel e bordas de controle com contraste de 3:1. |
-| Texto | `--text`, `--text-read`, `--text-soft`, `--text-faint`, `--text-disabled` | Cores de títulos, leitura longa, apoio, metadados e estados inativos. O prefixo `--text-` é reservado às cores. |
-| Azul | `--blue-100` a `--blue-900`, `--accent`, `--link` | Ações principais, links e realces. |
-| Estados | `--success`, `--warning`, `--danger`, `--info` e as variantes `-surface` e `-line` | Correção, avisos e erros. |
-| Áreas | `--area` com `data-area="study"`, `questions`, `writing`, `exams`, `training` ou `notebook` | Indicador da seção em aberturas, etiquetas e progresso. |
-| Papel | `--paper`, `--paper-raised`, `--paper-sunken`, `--paper-line`, `--paper-line-soft`, `--paper-shade`, `--paper-ink`, `--paper-ink-soft` | Faixas claras, figuras e diagramas desenhados para fundo claro. |
-| Brilho | `--glow-title`, `--glow-led` | Brilho de fósforo nos títulos de exibição, na cor da área, e nos indicadores LED, na cor do próprio indicador: defina `color` no indicador e use `background: currentColor`. |
-| Apoio | `--well-shadow`, `--backdrop`, `--backdrop-dots`, `--shimmer`, `--select-ink-soft`, `--danger-hover` | Poços dos campos, fundo das janelas modais, esqueletos, texto de apoio sobre a seleção e passagem do ponteiro em ações de perigo. |
-| Seleção | `--select`, `--select-ink`, `--focus` | Vídeo invertido e anel de foco âmbar. |
-
-As áreas seguem a navegação: Aulas em ciano, Questões em âmbar, Redações em magenta, Provas em verde, Treinos em violeta e Caderno em azul.
+| Texto | `--text`, `--text-read`, `--text-soft`, `--text-faint`, `--text-disabled` | Títulos, leitura longa, apoio, metadados e estados inativos. |
+| Azul | `--blue-100` a `--blue-900`, `--accent`, `--accent-surface`, `--accent-line`, `--link` | Ações, links e realces. A escala está ordenada por contraste com o fundo: 100 a 300 servem a texto, 400 a 700 a preenchimentos e 800 e 900 a fundos tingidos. |
+| Estados | `--success`, `--warning`, `--danger`, `--info` com as variantes `-surface` e `-line` | Correção, avisos e erros. |
+| Áreas | `--area`, `--area-surface`, `--area-line`, `--area-solid` com `data-area="study"`, `questions`, `writing`, `exams`, `training` ou `notebook` | Indicador da seção em cabeçalhos, etiquetas e progresso. A cor de cada área é legível como texto nos dois temas. |
+| Seleção | `--select`, `--select-ink`, `--nav-current`, `--highlight`, `--focus` | Preenchimento dos controles de escolha, fundo da navegação atual, marca-texto da seleção de texto e anel de foco. |
+| Papel | `--paper`, `--paper-raised`, `--paper-sunken`, `--paper-line`, `--paper-ink` | Figuras e diagramas desenhados para fundo claro em qualquer tema. |
+| Profundidade | `--edge`, `--depth-rest`, `--depth-key`, `--depth-key-hover`, `--depth-key-pressed`, `--depth-raise`, `--depth-float`, `--depth-modal` | Repouso das superfícies, controles, passagem do ponteiro, pressão, cartões erguidos, menus e janelas. |
+| Moldura | `--bar-height`, `--side`, `--sticky-top`, `--page-width`, `--page-gutter`, `--measure`, `--clip-bleed` | Altura da barra, largura do menu lateral, topo das colunas fixas, medida da página e folga dos recortes. |
 
 ### Tipografia
 
 | Papel | Família | Tamanhos |
 | --- | --- | --- |
-| Títulos `h1` e `h2`, marca e números de destaque | Jersey 15 (`--font-display`) | 27, 54 e 81 px no computador. O desenho tem 27 pixels por eme, e esses múltiplos mantêm cada pixel inteiro. No celular, use 40,5 px no `h1`. |
-| Texto, botões e `h3` | IBM Plex Sans (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
-| Navegação, rótulos, metadados, etiquetas e teclas | Instrument Sans (`--font-ui`) | `--size-nav` (15 px) nas seções e `--size-label` (14 px) nos rótulos, em caixa normal. Use caixa alta só no sobretítulo da faixa de título e na faixa corrida do Início. |
-| Código, frases de sincronização e segredos | Fonte monoespaçada do sistema (`--font-code`) | Herdam o tamanho do contexto. Use quando cada caractere precisa ser distinguível. |
+| Títulos `h1` e `h2`, marca e números de destaque | Instrument Sans (`--font-display`), peso `--weight-display` e espaçamento `--tracking-display` | `--display-s` (20 px), `--display-m` (28 px), `--display-l` (36 px) e `--display-xl` (52 px). Uma única medida grande por tela. |
+| Navegação, rótulos, botões, metadados e etiquetas | Instrument Sans (`--font-ui`) | `--size-nav` (15 px), `--size-label` (14 px) e `--size-small` (13 px), em caixa normal. |
+| Texto corrido, campos e `h3` | IBM Plex Sans (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
+| Código, frases de sincronização e segredos | Fonte monoespaçada do sistema (`--font-code`) | Herdam o tamanho do contexto. |
 
-Os tamanhos de texto usam o prefixo `--size-`: `micro`, `small`, `label`, `nav`, `ui`, `body`, `read`, `lead` e `title`. Os títulos usam `--display-s`, `--display-m`, `--display-l` e `--display-xl`.
+Números em tabelas, horários e contagens usam algarismos tabulares. Não use caixa alta com espaçamento largo.
 
 ### Espaço, forma e profundidade
 
 - Use a escala `--space-1` a `--space-20`, baseada em 4 px.
-- Os raios são `--radius-s` (2 px), `--radius-m` (3 px) e `--radius-l` (4 px). Não use raios maiores.
-- `--depth-key` dá o relevo de tecla aos botões. Ao pressionar, o botão desce 2 px e usa `--depth-key-pressed`.
-- `--depth-float` serve a menus, sugestões, avisos e painéis ancorados. `--depth-modal` serve às janelas modais.
-- `--dither` é a máscara pontilhada das transições entre superfícies, como no topo do rodapé. `--dither-edge` é a borda de três degraus que encerra as faixas, em pixels de 4 px.
+- Os raios são `--radius-s` (4 px), `--radius-m` (6 px) e `--radius-l` (8 px). Não use raios maiores.
+- Os controles têm 40 px de altura, ou 44 px no toque; as linhas do menu lateral têm 36 px.
+- Toda superfície em repouso usa `--depth-rest`; controles usam `--depth-key`, com `--depth-key-hover` ao receber o ponteiro e `--depth-key-pressed` na pressão. Cartões navegáveis sobem para `--depth-raise`, menus e gavetas usam `--depth-float` e janelas modais `--depth-modal`.
+- Campos mantêm a borda nítida e um leve poço interno. O botão principal recebe uma sombra tingida de azul.
 
 ### Movimento
 
 | Token | Duração | Uso |
 | --- | --- | --- |
-| `--duration-instant` | 80 ms | Cor de linha, fundo de opção ativa. |
-| `--duration-quick` | 120 ms | Passagem do ponteiro, troca de cor de botões e links. |
-| `--duration-base` | 180 ms | Menus, sugestões, avisos, painéis ancorados. |
-| `--duration-slow` | 260 ms | Expansão de painéis, deslizamento da seleção, janelas modais. |
+| `--duration-press` | 60 ms | Geometria da pressão. |
+| `--duration-instant` | 80 ms | Estado engajado: passagem do ponteiro, foco, aberto, selecionado. |
+| `--duration-quick` | 120 ms | Saídas curtas, trocas de rótulo, carimbos. |
+| `--duration-base` | 180 ms | Entrada de menus e sugestões, mudanças de tamanho, reordenação. |
+| `--duration-release` | 280 ms | Retorno das cores ao repouso. |
+| `--duration-slow` | 260 ms | Janelas, gaveta do celular, expansão de painéis, deslizamento da seleção. |
 | `--duration-page` | 280 ms | Chegada de página. |
 
-Os ritmos repetidos usam `--cadence-blink` (cursor), `--cadence-loading` (faixa de carregamento e reticências), `--cadence-toast` (tempo do aviso, igual ao do script) e `--cadence-marquee` (192 s para cada metade da faixa corrida, com os nomes repetidos quatro vezes, perto de 16 px/s). O botão **Pausar animações** da linha de estado marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. Toda animação em laço declara a pausa em `styles/ui/status/pause.css` com `animation-play-state: paused`, e as cenas 3D mostram um quadro parado. Use `--ease-out` para entradas e respostas, `--ease-in` para saídas curtas e `--ease-in-out` para trajetos contínuos. Com movimento reduzido, os tokens valem zero e as mudanças ficam imediatas. Anime `transform`, `translate`, `opacity` e cores. Para expandir conteúdo, use `.disclosure` com `<details>` ou a técnica de `grid-template-rows`. Para entrada de elementos, use `@starting-style` ou os quadros-chave `atlas-rise` e `atlas-fade`.
+As curvas são `--ease-out` para entradas e cores, `--ease-in` para saídas, `--ease-snap` (`cubic-bezier(0.16, 1, 0.3, 1)`) para tudo que se desenrola, redimensiona ou desliza, `--ease-sheet` para a gaveta e `--ease-in-out` para trajetos contínuos. `--stagger` (24 ms) escalona no máximo seis itens. As cadências em laço são `--cadence-blink`, `--cadence-loading`, `--cadence-shimmer` e `--cadence-toast`.
+
+A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional:
+
+- **Entrar rápido, voltar devagar.** Declare as cores com `var(--tint-time)` e a geometria de tecla com `var(--key-time)`. A regra de `styles/ui/document/motion.css` troca `--tint-time` para 80 ms quando o controle está sob o ponteiro, com foco, aberto, selecionado ou pressionado, e o deixa em 280 ms no repouso. Não use `transition-duration` fixo nos estados.
+- **Desenrolar, nunca estourar.** Menus, sugestões, créditos, as subseções do menu lateral e a gaveta do celular abrem por `clip-path` ou por linhas de grade a partir da borda do acionador, sem esmaecer na entrada, e se recolhem com esmaecimento na saída. As janelas `<dialog>` abrem de uma linha central com uma leve escala, e o fundo esmaece. O brilho de tubo de raios catódicos do kyun.sh foi descartado: num site institucional ele parece erro de impressão.
+- **Toda entrada tem saída.** Use `transition-behavior: allow-discrete`, `@starting-style` ou `[data-closing]` com `afterMotion`. Nada desaparece com `display: none` sem transição.
+- **Nada de traços marchando.** A espera de um botão é uma linha fina que corre na base (`[data-busy]` ou `aria-busy="true"`), e o carregamento da página é uma barra suave; ambos param com as animações pausadas.
+- **Tamanho sem tranco.** Para abrir e fechar, anime `grid-template-rows` de `0fr` a `1fr`. Para um contêiner cujo conteúdo muda, use `animateSize` ou `useAnimatedSize`. Para reordenar, use `flip`. Para trocar o tamanho do texto, use `swapView`, que faz um esmaecimento de View Transition.
+- **Foco imediato.** O anel aparece inteiro no primeiro quadro e só afina de 4 para 2 px, por `snapFocus`.
+- Com `prefers-reduced-motion: reduce` todas as durações valem zero. O botão **Pausar animações** marca a raiz com `data-motion="paused"`: toda animação em laço nova precisa declarar a pausa em `styles/ui/status/pause.css`.
 
 ## Componentes compartilhados
 
 | Classe ou componente | Quando usar |
 | --- | --- |
-| `.button`, `.primary`, `.quiet`, `.danger`, `.small` | Toda ação clicável. Não crie variantes de botão por área. |
-| Campos nativos, `.label`, `.hint` | Formulários. Os campos já recebem o aspecto de poço e o foco. |
+| `.button` com `.primary`, `.quiet`, `.danger`, `.small`, `.square`, `.wide` | Toda ação clicável. Não crie variantes de botão por área. |
+| `.group`, `.toolbar`, `.toolbar-divider`, `.push` | Botões vizinhos com bordas compartilhadas e barras de ferramentas. Use-os sempre que duas ações ficarem lado a lado. |
+| `.segmented` | Escolha entre poucas opções equivalentes, com rádios nativos, links ou botões. |
+| `.chip` com `.count` | Filtro aplicado e removível, numa linha acima dos resultados. |
+| `.tabs` | Abas locais de uma seção, logo abaixo do cabeçalho da página. |
+| Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
-| `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado, sempre em caixa normal. |
+| `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
 | `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos. Use a janela quando o grupo tiver um título funcional. |
-| `.card`, `a.card` | Itens navegáveis. O cartão se ergue com sombra rígida ao receber o ponteiro. |
-| `.board`, `.board-head`, `.board-title`, `.board-row`, `.board-stack` | Painel de lista compartilhado: barra de título rebaixada, subtítulo, linhas separadas por fios e pilha de painéis. Use-o nas telas que não têm uma variante de área. |
+| `.card`, `a.card` | Itens navegáveis soltos. |
+| `.board`, `.board-head`, `.board-title`, `.board-row`, `.board-stack`, `.row-link` | Painel de lista compartilhado e a linha navegável que o preenche. |
 | `.table`, `.meta` | Tabelas densas e metadados em linha. |
-| `.progress`, `.skeleton`, `.notice`, `.loading-dots` | Progresso, carregamento e mensagens de estado. |
-| `<dialog>` | Confirmações. A abertura e o fechamento já são animados. |
-| `PageHeader` em `~/ui/elements` | Faixa de título de toda página, com `area`, `eyebrow`, descrição e arte opcional. Use `cover` quando a arte for o conteúdo da página, como a capa de um curso, para mantê-la visível no celular. `art` troca a ilustração por um componente, como o ícone da categoria escolhida na biblioteca, e `badge` põe um ícone emoldurado acima do rótulo, como o da disciplina na página do curso. |
-| `Emblem` em `~/ui/emblem` | Ícone de categoria ou disciplina recebido da API. Passe as opções em ordem em `sources`, como o ícone da disciplina e depois o da categoria: vale a primeira válida e, sem nenhuma, aparece o livro neutro. O ícone predefinido vira um objeto 3D parado com o nome em português, e a imagem própria ocupa a mesma caixa quadrada com o texto alternativo. Use `decorative` quando o texto ao lado já nomeia o item. Nas listas de estudo, `CourseIcon` aplica essa ordem a um curso ou trilha. |
-| Seletor de ícone em `features/editor/icons` | Escolha do ícone de categorias e disciplinas: um `fieldset` com a legenda na coluna de rótulos e botões de opção nativos numa grade rebaixada que quebra as linhas no celular. Cada opção tem pelo menos 44 px, recebe o foco âmbar inteira e fica em vídeo invertido quando escolhida, com o objeto sobre um fundo escuro. **Imagem própria** abre um painel com prévia, texto alternativo obrigatório e arquivo PNG, JPEG ou WebP. |
-| `Crumb` em `~/ui/common` e `.crumb` | Caminho da página, sempre antes da abertura. |
-| `Scene` em `~/ui/scene` | Objeto 3D pixelado. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e chão xadrez; `still` desenha um ícone parado; `orbit`, `floor` e `grain` ajustam cópias, chão e tamanho do pixel. Com `label`, a cena vira uma imagem nomeada. A cor vem de `--area`. O próprio componente ativa a cena depois da hidratação; em HTML sem hidratação, a caixa fica vazia. Nas listagens sem raiz React, como a biblioteca, os ícones de `Emblem` são hidratados como ilhas. |
-| `.section-head`, `.stack`, `.grid`, `.split`, `.sticky` | Estrutura das seções e colunas laterais. |
-| `.empty`, `.rich` | Estados vazios e conteúdo do acervo. |
+| `.notice`, `.progress`, `.skeleton`, `.arrive`, `.loading-dots` | Mensagens de estado, progresso, carregamento e chegada do conteúdo. |
+| `<dialog>`, `.dialog-actions` | Confirmações. A abertura e o fechamento já são animados. |
+| `.menu`, `.menu-label`, `.menu-item` | Menu flutuante da Popover API, como o da conta e o da aparência. |
+| `.next-step` | Último bloco da coluna principal de uma página de detalhe, com o próximo passo. |
+| `.empty` | Estado vazio, com um caminho para continuar. |
+| `PageHeader` em `~/ui/page` | Cabeçalho de toda página: `eyebrow`, `title`, `description`, `meta`, `actions` e `art` ou `image`. |
+| `Crumb` em `~/ui/page` | Caminho da página, a partir do segundo nível. |
+| `Icon` em `~/ui/elements` | Único componente de ícone, com os nomes do vocabulário de `~/ui/glyphs`. |
+| `Appearance` em `~/ui/appearance` | Seletor Claro, Escuro e Sistema com o botão **Pausar animações**. |
+| `Scene` e `Emblem` em `~/ui/scene` e `~/ui/emblem` | Objeto 3D da área e emblema de categoria ou disciplina. |
+| `.detail` com `.detail-main` e `.detail-rail`, `.sticky` | Página de detalhe com coluna principal e coluna lateral. |
+| `.stack`, `.grid`, `.section-head` | Estrutura das seções. |
+| `[data-invert]`, `.swap` | Linha cujos descendentes mudam de cor junto e troca de rótulo sem mudar a largura. |
+| `animateSize`, `useAnimatedSize`, `flip`, `afterMotion`, `useExit`, `swapView` em `~/ui/motion` | Mudanças de tamanho, reordenação, saída e troca de conteúdo. |
 
 ## Estrutura das páginas
 
 | Peça | Como montar |
 | --- | --- |
-| Moldura | A linha de estado (`Status`) informa a conexão. Abaixo dela, a caixa do cabeçalho reúne marca, busca e atalhos, e a faixa de seções divide a largura igualmente entre as abas. As duas caixas têm borda de 1 px sobre o fundo pontilhado da moldura. |
-| Faixa de título | O caminho (`.crumb`) e o `PageHeader` formam uma faixa contínua, de borda a borda, no tom da área. O texto e a arte ficam centralizados na vertical. A faixa termina com `--dither-edge`. O ritmo é fixo: 24 px até o caminho, 24 px até o sobretítulo, 12 px entre sobretítulo, título e descrição e 40 px até a borda pontilhada. |
-| Listas | Uma coleção é um único painel com barra de título (`.section-head` dentro do painel), grupos em `--raised` e itens em `--surface`, separados por linhas de 1 px. O item inteiro é o link, e a passagem do ponteiro inverte as cores. A ação do grupo vira a última linha, alinhada aos títulos. Nunca envolva cada item num cartão. |
-| Formulários | O formulário é um painel com barra de título e linhas de campo. Cada linha tem uma coluna de rótulo de 11rem e o campo ao lado, e as ações ficam recuadas sob os campos. Abaixo de 34rem de largura do painel, o rótulo passa para cima do campo. |
-| Barras de filtro | Use `.strip` com campos `.strip-field`. Busca, seletores e ações ficam numa faixa de uma linha acima do painel de resultados, com rótulo em Instrument Sans colado a cada campo e 44 px de altura. Filtros extras vão para **Mais filtros**, que lista os campos que guarda. |
-| Leitura e detalhe | A coluna principal tem a medida de leitura. A coluna lateral (`.split` com `.sticky`) reúne sumário, ajustes de leitura, progresso, leitura sem rede e o próximo passo. No celular, a coluna lateral vem depois do conteúdo. |
-| Início | A abertura põe, à esquerda, a caixa de 560 × 440 px com borda de 1 px, cantos de 3 px, fundo azul-marinho em degradê e marcas em L nos cantos superior esquerdo e inferior direito, onde a pilha de livros gira sobre o piso quadriculado. À direita ficam o título “Seu mundo de estudos.” com “estudos.” em azul-claro, a descrição e as ações **Conhecer o Atlas** e **Explorar aulas**. No celular, a caixa vem antes do título, na largura da coluna. A entrada termina dentro de `--duration-page`, e a faixa corrida com os nomes das seções fecha a abertura. Depois do título central, cada caminho é uma faixa com o objeto 3D da área, título curto de uma linha, linha de apoio, texto e ação. As faixas alternam entre o fundo escuro e o papel (`data-tone="paper"`), com o objeto de lados opostos e bordas pontilhadas entre os tons. O eco do título só aparece a partir de 1100 px, quando o título cabe numa linha. |
-| Conclusão | O botão mostra sempre o ícone de confirmação e o rótulo **Concluir**. Concluído, ele fica verde com **Concluída**. O carimbo do ícone só anima depois de um clique. |
+| Moldura | Uma barra superior fixa de `--bar-height` com a marca, a busca centralizada, **Meu caderno**, **Sincronizar aparelhos**, **Aparência**, a conta e o aviso de falta de conexão. À esquerda, o menu lateral com as seções e suas subpáginas; **Recolher menu** o reduz a um trilho de ícones a partir de 1280 px, e abaixo de 1024 px ele vira a gaveta do botão **Menu**. O conteúdo e o rodapé ficam à direita, na mesma grade. |
+| Cabeçalho de página | O caminho só a partir do segundo nível, o título, a descrição, a linha de metadados e a ação principal à direita, fechados por uma linha com um traço curto na cor da área. Reserve as ilustrações para as páginas de seção e os estados de erro. |
+| Listas | Uma coleção é um único `.board` com barra de título, linhas separadas por fios e o item inteiro como link. Nunca envolva cada item num cartão. |
+| Formulários | O formulário é um painel com barra de título e linhas de campo, com a coluna de rótulo à esquerda e as ações recuadas sob os campos. |
+| Barras de filtro | Use `.strip` com `.strip-field`: busca, dois filtros principais, **Mais filtros** e **Limpar filtros**, numa faixa acima dos resultados, com os filtros aplicados em `.chip`. |
+| Leitura e detalhe | `.detail` com a medida de leitura na coluna principal e o contexto na lateral. Toda ação principal da lateral precisa existir também no fim da coluna principal, para chegar ao celular. |
+| Próximo passo | Toda página de detalhe termina a coluna principal com `.next-step`. |
+| Início | Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos." com a pilha de livros no estúdio. Os dois veem os cartões dos caminhos e a faixa **Sobre o Atlas**. |
+| Rodapé | Mapa do site em duas colunas de links compactos, com a marca à esquerda e uma faixa fina com a documentação da API, o acesso da equipe e os créditos. |
+| Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir**; concluído, fica verde com **Concluída**. |
 
 ## Ícones
 
-- Use `Icon` ou `AtlasIcon` de `~/ui/elements` com os nomes do vocabulário compartilhado. Os desenhos ocupam uma grade de 16 px feita de retângulos inteiros.
-- Peça os tamanhos 16 ou 32. Outros valores são ajustados para o múltiplo de 16 mais próximo, e o desenho nunca é reduzido.
-- A cor vem de `currentColor`. Não aplique largura, altura nem preenchimento ao `svg`: para criar uma tecla, envolva o ícone em outro elemento ou use `box-sizing: content-box`.
-- Gire ícones apenas em múltiplos de 90 graus, como na seta das perguntas frequentes.
-- Para identificar categorias e disciplinas, use `Emblem` em vez do vocabulário de 16 px. Nas linhas, o ícone ocupa a coluna do marcador com 40 px. Na faixa de áreas, ele fica ao lado do nome e passa para cima do texto até 480 px. Quando o item se inverte, o ícone ganha um fundo escuro para manter o contraste. Na abertura, a moldura do `badge` tem 64 px, e a arte da área escolhida tem 128 px.
+- Use `Icon` de `~/ui/elements` com os nomes do vocabulário de `~/ui/glyphs`. Os desenhos vêm do pacote `@carbon/icons` do IBM Carbon, sob Apache 2.0, creditado em `/icons/LICENSE.txt`.
+- Peça 16, 20, 24 ou 32 px. A cor vem de `currentColor`.
+- O ícone é decorativo por padrão; passe `label` quando ele for a única informação.
+- Para acrescentar um nome ao vocabulário, escolha o ícone do Carbon correspondente e registre-o no grupo certo de `ui/glyphs`.
 
-## Ilustrações
+## Ilustrações e objetos 3D
 
-O build converte cada obra do catálogo de stickers em arte pixelada de 128 px, ou 96 px nas trilhas, com pontilhado de Bayer e a paleta do Atlas. Exiba a arte em múltiplos inteiros do tamanho original, com `image-rendering: pixelated`. Reserve as ilustrações para a abertura de páginas, estados vazios e o Início. Os créditos do rodapé e das perguntas frequentes devem continuar visíveis.
-
-As cenas 3D seguem a mesma linguagem. O objeto é desenhado numa fração do tamanho da caixa, com sombreamento em faixas pontilhadas, ampliado com `image-rendering: pixelated` e envolvido pelo brilho `--glow-title` da área. A resolução acompanha a caixa desenhada, inclusive quando ela encolhe no celular. O renderizador só é baixado quando a cena entra na tela e o navegador fica ocioso. A caixa reserva o espaço desde o HTML e continua vazia quando o WebGL não está disponível. O objeto gira enquanto está visível, para fora da tela ou com a aba oculta e mostra um único quadro estático quando a pessoa prefere movimento reduzido ou quando a página está com `data-motion="paused"`, que o botão **Pausar animações** aplica. Os ícones parados são desenhados uma vez num único contexto compartilhado, que é liberado em seguida, e por isso podem aparecer às dezenas na mesma página.
+As obras licenciadas aparecem nas páginas de seção, nos estados vazios e no Início. As cenas 3D mostram o objeto da área: `preset="hero"` na apresentação do Início, `still` nos emblemas e nos cartões. A cor vem de `--area` e dos tokens `--scene-*`, estáveis nos dois temas. O renderizador só é baixado quando a cena entra na tela, a caixa reserva o espaço desde o HTML e o objeto mostra um quadro parado com movimento reduzido ou com as animações pausadas. O estúdio da abertura do Início fica em `styles/home/landing/stage.css`: uma luz suave vindo do alto à esquerda e um plano de apoio, sem desenhar sombra sob o objeto, que vem do próprio renderizador.
 
 ## Responsividade e acessibilidade
 
-A página tem até 1320 px de largura com margens de 16 a 40 px. Use somente os pontos de quebra desta tabela, com a consulta indicada.
+A página tem até 1320 px de largura com margens de 16 a 40 px. Use somente os pontos de quebra desta tabela.
 
 | Nome | Consulta | Uso |
 | --- | --- | --- |
 | Celular estreito | `(max-width: 480px)` | Ajustes de espaço e de rótulos nos celulares menores. |
 | Celular | `(max-width: 720px)` | Uma coluna, alvos de 44 px e tabelas empilhadas. |
-| Menu | `(max-width: 860px)` e `(min-width: 861px)` | Seções no botão **Menu** ou nas duas faixas do cabeçalho. |
-| Colunas | `(max-width: 960px)` e `(min-width: 961px)` | Coluna lateral depois do conteúdo e grades de duas colunas recolhidas. |
-| Início largo | `(max-width: 1100px)` e `(min-width: 1100px)` | Eco do título e faixas do Início. |
-| Atalhos compactos | `(max-width: 1279px)` | Atalhos pessoais só com o ícone a partir de 861 px, porque abaixo de 1280 px os rótulos deixariam a busca estreita demais. |
-| Página larga | `(max-width: 1320px)` | Elementos que só cabem completos numa tela mais larga que a página, como os ícones da navegação editorial. |
+| Colunas | `(max-width: 860px)` e `(max-width: 960px)` | Uma coluna no Início e nas perguntas, e coluna lateral depois do conteúdo. |
+| Gaveta | `(max-width: 1023px)` e `(min-width: 1024px)` | Menu lateral na gaveta ou fixo ao lado do conteúdo. |
+| Trilho | `(min-width: 1024px) and (max-width: 1279px)` | Menu lateral reduzido a ícones. |
+| Início largo | `(max-width: 1100px)` | Apresentação do Início em uma coluna. |
+| Rótulos da barra | `(max-width: 1599px)` | Atalhos da barra só com o ícone. |
 
-- A partir de 861 px o cabeçalho mostra as duas faixas. Abaixo disso, as seções ficam no botão **Menu**.
-- Alvos de toque têm pelo menos 44 px nas telas estreitas e com ponteiro de toque. Os controles compartilhados já usam `--control-height` e `--control-compact` com esse valor nesses casos.
-- Textos atendem a WCAG 2.2 AA em todas as superfícies. Bordas de controle usam `--control-line`.
-- Todo controle mostra o foco âmbar de 2 px. Não remova o contorno sem oferecer outro indicador.
+- Alvos de toque têm pelo menos 44 px nas telas estreitas e com ponteiro de toque.
+- Textos atendem a WCAG 2.2 AA nos dois temas. Bordas de controle usam `--control-line`.
+- Todo controle mostra o anel de foco de 2 px. Não remova o contorno sem oferecer outro indicador.
+- A raiz declara `scroll-padding-top` com a altura da barra, para o foco e as âncoras nunca ficarem sob ela.
 
 ## Estados de correção
 
-Marque a correção com atributos de dados e pinte com os tokens de estado: `--success`, `--success-surface` e `--success-line` para o acerto e o gabarito, e `--danger`, `--danger-surface` e `--danger-line` para a escolha errada. As questões usam `data-grade` e as verificações das aulas e dos treinos usam `data-correct`. Prefira o atributo já usado pela área ao criar uma nova tela e nunca indique o estado só pela cor: mantenha o texto ou o ícone do resultado.
+Marque a correção com atributos de dados e pinte com os tokens de estado: `--success`, `--success-surface` e `--success-line` para o acerto e o gabarito, e `--danger`, `--danger-surface` e `--danger-line` para a escolha errada. As questões usam `data-grade` e as verificações usam `data-correct`. Nunca indique o estado só pela cor: mantenha o texto ou o ícone do resultado.
 
 ## Transições entre páginas
 
-A chegada da página e a marca de seleção usam View Transitions entre documentos. A permissão `@view-transition` fica num estilo do próprio cabeçalho do documento, para valer mesmo antes de as folhas chegarem. A marca do cabeçalho é um elemento nomeado nos dois documentos, de modo que o navegador a leva da posição em que estava até a aba de destino. O ícone e o rótulo do destino também ganham nome e surgem sobre ela. As faixas de abas marcadas com `data-tab-strip`, como as áreas editoriais e as coleções da oficina de redação, desenham a mesma marca no `::before` de cada aba, recortada pela aba ativa, e a deslizam antes da troca de página. O estilo da marca e o contorno das cores forçadas ficam num único conjunto de regras em `styles/ui/marks/`. Sem View Transitions, a página desliza sem esmaecer e só quando a animação começa antes da primeira pintura, para nunca esconder um conteúdo já exibido.
+A chegada da página e a marca de seleção usam View Transitions entre documentos. A permissão `@view-transition` fica num estilo do próprio cabeçalho do documento. A marca da seção é um elemento nomeado nos dois documentos, de modo que o navegador a leve até a seção de destino; na gaveta do celular ela não recebe nome, para não voar até um alvo invisível. As trocas na mesma página usam os tipos `atlas-swap` e `atlas-theme`, que não nomeiam o conteúdo.
+
+## Migração das áreas
+
+As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma área, siga esta lista.
+
+| Em vez de | Use |
+| --- | --- |
+| Sombras duras deslocadas (`3px 3px 0`) | `--depth-rest` nas superfícies e `--depth-key` nos controles |
+| `--glow-title`, `--glow-led`, `--echo-title`, `--backdrop-dots` | Nada: os tokens continuam existindo, mas são neutros |
+| `--dither`, `--dither-edge` | Uma borda de 1 px ou o traço do cabeçalho de página |
+| `image-rendering: pixelated` nas folhas das áreas | Nada: as artes e as cenas já têm o tratamento próprio |
+| Vídeo invertido na passagem do ponteiro | `--overlay` no fundo e `data-invert` na linha |
+| `--font-display` nos títulos de painel | `--font-ui` com `--weight-strong`, como em `.board-head` |
+| `transition-duration` fixo nos estados | `var(--tint-time)` nas cores e `var(--key-time)` na geometria |
+| `display: none` para trocar um rótulo | `.swap` |
+| Painéis que somem sem saída | `allow-discrete`, `@starting-style` ou `[data-closing]` com `afterMotion` |
+| `top: var(--space-3)` em coluna fixa | `top: var(--sticky-top)` |
+| Sobretítulo repetindo a seção | `meta` no `PageHeader` |
+| Caminho em página de seção | Nada: o menu lateral já marca a seção |
+| `AtlasIcon` | `Icon` |
+| `.split` novo | `.detail` com `.detail-main` e `.detail-rail` |
+| Uma busca própria na página | A busca da barra superior |
 
 ## Restrições do build
 
-- O empacotador converte `:is()` em `:-webkit-any()`, que o Chromium conta como uma classe. Não use `:is()` com seletores de elemento em regras que competem por estado, como passagem do ponteiro e seleção. Escreva a lista de seletores por extenso.
-- O analisador de CSS do empacotador rejeita `@container scroll-state(...)`. Não há estilo para elementos fixos em estado de rolagem.
-- O empacotador mantém `@custom-media` sem resolver, e o Chromium não reconhece essa regra. Escreva nas folhas a consulta da tabela de pontos de quebra, e o nome da tabela identifica o ponto na documentação.
-- Fontes, ilustrações, o KaTeX e o favicon ficam em cache por um dia, com revalidação em segundo plano. Ao trocar um desses arquivos, mude o caminho ou aceite que parte das pessoas veja a versão anterior por até um dia. Módulos, a entrada da aplicação e as folhas por seção têm hash no nome e cache imutável.
-- Cada pasta de `styles/` vira uma folha própria. Uma seção só recebe as folhas listadas em `application/routing/section.ts`; ao criar estilos usados por outra seção, inclua a pasta no grupo dela.
+- O empacotador converte `:is()` em `:-webkit-any()`, que o Chromium conta como uma classe. Não use `:is()` com seletores de elemento em regras que competem por estado. Escreva a lista de seletores por extenso.
+- `light-dark()` é convertido em variáveis de alternância. Declare os valores dos dois temas no mesmo token e nunca duplique a regra por tema.
+- O analisador de CSS do empacotador rejeita `@container scroll-state(...)` e mantém `@custom-media` sem resolver. Escreva nas folhas a consulta da tabela de pontos de quebra.
+- Fontes, ilustrações, o KaTeX e o favicon ficam em cache por um dia. Ao trocar um desses arquivos, mude o caminho.
+- Cada pasta de `styles/` vira uma folha própria. Uma seção só recebe as folhas listadas em `application/routing/section.ts`.
 
 ## Evite
 
-- Gradientes decorativos, desfoque, transparência de vidro e sombras difusas fora dos tokens de brilho. O fundo da caixa da cena na abertura do Início é a única exceção ao degradê.
-- Raios acima de 4 px, cartões dentro de cartões, um cartão por item de lista e mais de dois tons de fundo no mesmo grupo.
-- Caixas vazias que imitam caixas de seleção dentro de botões e rótulos em caixa alta com espaçamento largo fora do sobretítulo.
+- Degradês decorativos, desfoque, vidro, texto em degradê e brilho de néon.
+- Sobretítulo em caixa alta sobre todo título, grades de cartões com ícone, título e descrição repetidas, etiquetas em pílula por toda parte, faixas alternadas, cursores ornamentais, faixas corridas e pontilhados.
+- Raios acima de 8 px, cartões dentro de cartões, um cartão por item de lista e mais de dois tons de fundo no mesmo grupo.
 - Cores literais nas folhas das áreas e durações fora dos tokens.
-- Animações que deslocam conteúdo já lido, repetem sem fim fora do carregamento ou ignoram o movimento reduzido. As cenas 3D e a faixa corrida do Início são as únicas exceções, desde que parem com o movimento reduzido e com **Pausar animações**.
+- Duas buscas na mesma tela e mais de um título grande por tela.
+- Animações que deslocam conteúdo já lido, repetem sem fim fora do carregamento ou ignoram o movimento reduzido.

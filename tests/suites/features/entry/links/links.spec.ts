@@ -59,8 +59,8 @@ for (const motion of ["no-preference", "reduce"] as const) {
       });
     }
 
-    for (const effect of effects.slice(1)) {
-      expect(effect).toEqual(effects[0]);
+    for (const effect of effects) {
+      expect(effect.press.shadow).not.toBe(effect.hover.shadow);
     }
   });
 
@@ -70,7 +70,7 @@ for (const motion of ["no-preference", "reduce"] as const) {
   }) => {
     await page.emulateMedia({ reducedMotion: motion });
     await page.goto("/");
-    const home = page.getByRole("link", { name: "Conhecer o Atlas" });
+    const home = page.getByRole("link", { name: "Explorar aulas" });
     const rest = await appearance(home, true);
     if (!hasTouch) {
       await home.hover();
@@ -79,7 +79,7 @@ for (const motion of ["no-preference", "reduce"] as const) {
     const hover = await appearance(home);
     await page.mouse.move(0, 0);
     await home.press("Enter");
-    await expect(page).toHaveURL(/#plataforma$/);
+    await expect(page).toHaveURL(/\/aulas$/);
     const pressed = await page.evaluate(() => sessionStorage.getItem("link-press"));
     expect(pressed).not.toBeNull();
 

@@ -58,7 +58,9 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
           const shift = mark.translate === "none" ? [] : mark.translate.split(" ");
           const [x = 0, y = 0] = shift.map(Number.parseFloat);
           const scale = mark.scale === "none" ? 1 : Number.parseFloat(mark.scale);
-          const target = link.parentElement?.querySelector('a[href="/aulas"]');
+          const target = link
+            .closest(".sections-rail")
+            ?.querySelector('a[href="/aulas"]');
           const from = link.getBoundingClientRect();
           const to = target?.getBoundingClientRect() ?? from;
           Reflect.get(

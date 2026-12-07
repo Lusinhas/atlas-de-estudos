@@ -72,12 +72,11 @@ test("o atalho de sincronização conserva o nome e só mostra o rótulo quando 
       expect(await label.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(
         true,
       );
-    } else {
-      await close(page);
     }
   }
 
   const link = await shortcut(page, name);
+  await expect(link).toBeVisible();
   await link.focus();
   await expect(link).toBeFocused();
   await page.keyboard.press("Enter");
@@ -104,14 +103,6 @@ async function shortcut(page: Page, name: string) {
   return page
     .getByRole("navigation", { name: "Seu caderno e conta" })
     .getByRole("link", { name });
-}
-
-async function close(page: Page) {
-  await page.locator("#secoes").evaluate((node) => {
-    if (node.matches(":popover-open")) {
-      (node as HTMLElement).hidePopover();
-    }
-  });
 }
 
 function mark(link: Locator) {

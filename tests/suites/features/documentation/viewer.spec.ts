@@ -16,8 +16,7 @@ test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
       const path = icon.querySelector("path");
       return {
         size: `${bounds.width}x${bounds.height}`,
-        rendering: icon.getAttribute("shape-rendering"),
-        pixels: /^(?:M\d+ \d+h\d+v\d+H\d+z)+$/.test(path?.getAttribute("d") ?? ""),
+        drawn: !!path?.getAttribute("d"),
         turned: path?.hasAttribute("transform"),
         expanded: icon.closest("button")?.getAttribute("aria-expanded") === "true",
       };
@@ -25,7 +24,7 @@ test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
   );
   expect(arrows.length).toBeGreaterThan(2);
   for (const { expanded, turned, ...arrow } of arrows) {
-    expect(arrow).toEqual({ size: "16x16", rendering: "crispEdges", pixels: true });
+    expect(arrow).toEqual({ size: "16x16", drawn: true });
     expect(turned).toBe(expanded);
   }
 
@@ -78,10 +77,10 @@ test("no celular, o menu da documentação fecha com Escape, toque fora e histó
   await expect(lessons).toBeHidden();
 
   await toggle.tap();
-  await expect(menu).toHaveAttribute("open", "");
+  await expect(drawer).toBeVisible();
   await page.evaluate(() => {
     window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }));
   });
-  await expect(menu).not.toHaveAttribute("open");
-  await expect(toggle.getByText("Menu", { exact: true })).toBeVisible();
+  await expect(drawer).toBeHidden();
+  await expect(toggle).toBeVisible();
 });

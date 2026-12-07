@@ -74,8 +74,7 @@ test("a busca fica centralizada e livre dos atalhos em qualquer largura", async 
       return {
         before: (search?.left ?? 0) - (brand?.right ?? 0),
         after: (tools?.left ?? 0) - (search?.right ?? 0),
-        offset:
-          (search?.left ?? 0) + (search?.width ?? 0) / 2 - innerWidth / 2,
+        offset: (search?.left ?? 0) + (search?.width ?? 0) / 2 - innerWidth / 2,
         overflow: document.documentElement.scrollWidth - innerWidth,
       };
     });
