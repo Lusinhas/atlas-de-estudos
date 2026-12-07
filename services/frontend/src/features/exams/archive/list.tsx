@@ -3,11 +3,13 @@ import { Row, range } from "~/features/practice/layout";
 import type { Institution, Listing } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
 import {
-  Banner,
+  appliedFilters,
+  Chips,
   caption,
   examLink,
   Frame,
   formatCount,
+  Head,
   Pages,
   SectionTitle,
 } from "~/ui/practice";
@@ -20,42 +22,62 @@ interface Props {
 }
 
 export function Exams({ url, listing, boards }: Props) {
+  const count = boards.items.length;
+
   return (
-    <Frame label="Provas">
-      <Banner
+    <Frame>
+      <Head
         title="Arquivo de provas"
-        art="exams.webp"
-        eyebrow="Vestibulares"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
-      >
-        <div className="actions">
+        meta={[count && `${formatCount(count)} ${count === 1 ? "banca" : "bancas"}`]}
+        actions={
           <a className="button" href="/simulados">
-            Explorar simulados <Icon name="arrow" size={16} />
+            <Icon name="clock" size={16} />
+            Montar simulado
           </a>
-        </div>
-      </Banner>
+        }
+        art="exams.webp"
+      />
       <Filters url={url} boards={boards.items} />
-      <Results url={url} listing={listing} />
+      <Results url={url} listing={listing} boards={boards.items} />
     </Frame>
   );
 }
 
-function Results({ url, listing }: { url: URL; listing: Listing<Exam> }) {
+interface ResultsProps {
+  url: URL;
+  listing: Listing<Exam>;
+  boards: Institution[];
+}
+
+function Results({ url, listing, boards }: ResultsProps) {
   const total = listing.total;
+  const options = boards.map((item) => ({ value: item.slug, label: item.shortName }));
+  const applied = appliedFilters(url, [
+    { name: "busca", label: "Busca" },
+    { name: "anos", label: "Ano" },
+    { name: "instituicoes", label: "Instituição", options },
+  ]);
 
   return (
     <section className="pr-panel" data-catalog-results tabIndex={-1}>
       <SectionTitle detail={range(listing)}>
         {formatCount(total)} {total === 1 ? "caderno" : "cadernos"}
       </SectionTitle>
+      <Chips items={applied} />
       <ul aria-label="Cadernos de prova" className="pr-list">
         {listing.items.map((exam) => (
           <Row
             key={exam.id}
             href={examLink(exam)}
+            marker={<Cover exam={exam} />}
             title={caption(exam.booklet) || exam.title}
             action="Abrir caderno"
-            facts={[exam.institution.shortName, exam.year, exam.phase, size(exam)]}
+            facts={[
+              exam.institution.name ?? exam.institution.shortName,
+              exam.phase,
+              size(exam),
+            ]}
           />
         ))}
       </ul>
@@ -67,6 +89,15 @@ function Results({ url, listing }: { url: URL; listing: Listing<Exam> }) {
       )}
       <Pages url={url} {...listing} />
     </section>
+  );
+}
+
+function Cover({ exam }: { exam: Exam }) {
+  return (
+    <span className="pr-cover">
+      <b>{exam.institution.shortName}</b>
+      <small>{exam.year}</small>
+    </span>
   );
 }
 

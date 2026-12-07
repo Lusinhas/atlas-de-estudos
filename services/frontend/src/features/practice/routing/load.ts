@@ -1,6 +1,8 @@
 import type { Exam } from "~/features/exams";
 import type { Listing } from "~/features/practice/transport";
 import { type Api, PracticeApi } from "~/features/practice/transport";
+import type { Question } from "~/features/questions/reader";
+import { sequence } from "./context";
 import { parameters } from "./query";
 
 const collections: Record<string, string> = {
@@ -24,10 +26,7 @@ export async function loadPage(url: URL, send: Api): Promise<unknown> {
   }
 
   if (section === "questoes" && sub) {
-    const exam = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
-    const query = exam ? `?${new URLSearchParams({ examId: exam })}` : "";
-
-    return api.read(`questions/${encodeURIComponent(sub)}${query}`);
+    return questionPage(api, url, sub);
   }
 
   if (section === "redacoes" && sub === "atividades") {
@@ -48,6 +47,17 @@ export async function loadPage(url: URL, send: Api): Promise<unknown> {
   ]);
 
   return { listing, boards, library };
+}
+
+async function questionPage(api: PracticeApi, url: URL, id: string) {
+  const exam = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
+  const query = exam ? `?${new URLSearchParams({ examId: exam })}` : "";
+  const [question, order] = await Promise.all([
+    api.read<Question>(`questions/${encodeURIComponent(id)}${query}`),
+    sequence(api, url, id),
+  ]);
+
+  return order ? { ...question, sequence: order } : question;
 }
 
 async function examPage(api: PracticeApi, url: URL, institution: string, year: string) {

@@ -5,8 +5,7 @@
   flex-wrap: wrap;
   gap: var(--space-3) var(--space-5);
   padding: var(--space-3) var(--space-5);
-  border-top: 1px solid var(--line-strong);
-  background: var(--sunken);
+  border-top: 1px solid var(--line);
 }
 
 .pr-pager > p {
@@ -35,14 +34,13 @@
 .pr-pager .button {
   min-width: var(--control-compact);
   padding-inline: var(--space-2);
-  font-family: var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 .pr-pager .button[aria-current] {
-  border-color: var(--select);
-  background: var(--select);
-  color: var(--select-ink);
-  box-shadow: var(--depth-key-pressed);
+  --button-surface: var(--select);
+  --button-line: var(--select);
+  --button-ink: var(--select-ink);
 }
 
 .pr-pager [rel="prev"] svg,

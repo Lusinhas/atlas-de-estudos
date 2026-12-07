@@ -9,6 +9,11 @@ test("o catálogo preserva a busca global e normaliza os filtros nativos", async
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/questoes");
 
+  const sheet = page.getByRole("button", { name: "Buscar no Atlas" });
+  if (await sheet.isVisible()) {
+    await sheet.click();
+  }
+
   const search = page.getByRole("combobox", { name: "Buscar em todo o Atlas" });
   await search.focus();
   await expect(page.getByRole("option", { name: /Biblioteca de aulas/ })).toBeVisible();
@@ -53,14 +58,17 @@ test.describe("catálogo sem JavaScript", () => {
   test("abre e recolhe os filtros adicionais pelo teclado", async ({ page }) => {
     await page.goto("/questoes");
 
-    const summary = page.locator("summary").filter({ hasText: "Mais filtros" });
+    const opener = page
+      .getByRole("button", { name: /^(Mais filtros|Filtros)/ })
+      .filter({ visible: true });
     const sort = page.getByRole("combobox", { name: "Ordenação" });
-    await summary.focus();
-    await summary.press("Enter");
+    await expect(sort).toBeHidden();
+    await opener.focus();
+    await opener.press("Enter");
     await expect(sort).toBeVisible();
 
-    await summary.press("Space");
+    await page.keyboard.press("Escape");
     await expect(sort).toBeHidden();
-    await expect(summary).toBeFocused();
+    await expect(opener).toBeFocused();
   });
 });

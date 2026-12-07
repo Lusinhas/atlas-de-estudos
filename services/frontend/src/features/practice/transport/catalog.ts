@@ -13,6 +13,7 @@ export interface Label {
   kind?: string;
   value?: string;
   parentId?: string;
+  questionCount?: number;
 }
 
 export interface Listing<T> {
@@ -26,4 +27,5 @@ export interface Listing<T> {
 export interface Catalog {
   institutions: Label[];
   subjects: Label[];
+  totals?: { questions?: number };
 }

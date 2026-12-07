@@ -1,4 +1,4 @@
-import { expect, type Locator } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
 import { viewport } from "~/features/rendering/viewport";
 
 export async function panelLayout(panel: Locator) {
@@ -6,7 +6,10 @@ export async function panelLayout(panel: Locator) {
   const measurements = await panel.evaluate((region) => {
     const bounds = region.getBoundingClientRect();
     const links = [...region.querySelectorAll("a, label")];
-    const title = region.querySelector("legend")?.getBoundingClientRect();
+    const title = region
+      .closest(".pr-more")
+      ?.querySelector("h3")
+      ?.getBoundingClientRect();
     const first = links[0]?.getBoundingClientRect();
 
     return {
@@ -15,7 +18,7 @@ export async function panelLayout(panel: Locator) {
         !!first &&
         Math.abs(title.left - first.left) < 1 &&
         first.top >= title.bottom &&
-        first.top - title.bottom <= 10,
+        first.top - title.bottom <= 20,
       width: bounds.width,
       viewport: window.innerWidth,
       usedWidth: links.reduce(
@@ -66,4 +69,24 @@ export async function compareBoardSnapshot(panel: Locator, name: string) {
   } finally {
     await page.emulateMedia({ reducedMotion: reduced ? "reduce" : "no-preference" });
   }
+}
+
+export async function openBoards(page: Page) {
+  const panel = page.getByRole("group", {
+    name: "Filtrar por instituição",
+    exact: true,
+  });
+
+  if (await panel.isVisible()) {
+    return panel;
+  }
+
+  await page
+    .locator("form")
+    .getByRole("button", { name: /^(Instituições|Filtros)/ })
+    .filter({ visible: true })
+    .click();
+  await expect(panel).toBeVisible();
+
+  return panel;
 }

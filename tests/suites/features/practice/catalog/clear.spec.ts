@@ -82,6 +82,10 @@ test.describe("filtros com formulário nativo", () => {
         }
 
         if (path === "/provas") {
+          await form
+            .getByRole("button", { name: /^(Instituições|Filtros)/ })
+            .filter({ visible: true })
+            .click();
           const institution = form.getByRole("checkbox").first();
           await institution.check();
           await expect(clear).toBeVisible();

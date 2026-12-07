@@ -7,6 +7,7 @@
 @import "~/styles/practice/controls/forms.css";
 @import "~/styles/practice/controls/filters.css";
 @import "~/styles/practice/controls/boards.css";
+@import "~/styles/practice/controls/sheet.css";
 @import "~/styles/practice/catalog/lists.css";
 @import "~/styles/practice/catalog/action.css";
 @import "~/styles/practice/catalog/states.css";
@@ -30,7 +31,7 @@
 @import "~/styles/practice/setup/timer.css";
 @import "~/styles/practice/simulation/session.css";
 @import "~/styles/practice/simulation/navigation.css";
-@import "~/styles/practice/simulation/keys.css";
+@import "~/styles/practice/simulation/bar.css";
 @import "~/styles/practice/simulation/loading.css";
 @import "~/styles/practice/outcome/metrics.css";
 @import "~/styles/practice/outcome/correction.css";

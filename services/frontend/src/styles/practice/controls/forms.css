@@ -1,67 +1,110 @@
-.pr-toolbar {
-  overflow: clip;
-  margin-bottom: var(--space-4);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--surface);
+.pr-filter {
+  counter-reset: pr-active pr-more;
+  align-items: center;
 }
 
-.pr-toolbar > * + * {
-  border-top: 1px solid var(--line);
+.pr-filter > .pr-search {
+  flex: 1 1 15rem;
 }
 
-.pr-fields {
-  display: flex;
-  align-items: end;
-  flex-wrap: wrap;
-  gap: var(--space-3) var(--space-4);
-  padding: var(--space-4) var(--space-5);
+.pr-filter .pr-field {
+  flex: 0 1 9.5rem;
 }
 
-.pr-field {
-  display: grid;
-  flex: 1 1 10rem;
-  gap: var(--space-2);
-  min-width: 0;
+.pr-filter .pr-field > select,
+.pr-filter .pr-field > input {
+  min-width: 5.5rem;
 }
 
-.pr-field > .label {
-  margin: 0;
+.pr-filter .strip-field > input,
+.pr-filter .strip-field > select {
+  min-height: var(--control-height);
 }
 
-.pr-field:has(input[type="search"]) {
-  flex: 3 1 16rem;
+.pr-filter .strip-field > select {
+  background-color: var(--surface);
+  box-shadow: inset 0 1px 2px var(--well-shadow);
+  font-weight: 400;
 }
 
-.pr-field > input,
-.pr-field > select,
-.pr-field > textarea,
-.practice textarea {
-  width: 100%;
+.pr-filter-open,
+.pr-sheet-top,
+.pr-sheet-end {
+  display: none;
 }
 
-.pr-fields > .pr-actions {
-  flex: none;
-  margin-left: auto;
+@media (min-width: 721px) {
+  .pr-filter-sheet:not(:popover-open) {
+    display: contents;
+  }
+}
+
+.pr-filter-sheet select:has(option:checked:not([value=""])),
+.pr-filter-sheet input[type="text"]:not(:placeholder-shown),
+.pr-filter-sheet input[type="checkbox"]:checked {
+  counter-increment: pr-active;
+}
+
+.pr-more select:has(option:checked:not([value=""])),
+.pr-more input[type="text"]:not(:placeholder-shown),
+.pr-more input[type="checkbox"]:checked {
+  counter-increment: pr-active pr-more;
+}
+
+.pr-filter .count {
+  display: none;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background: var(--select);
+  color: var(--select-ink);
+  font: var(--weight-strong) var(--size-micro) / 20px var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.pr-filter-open > .count::after {
+  content: counter(pr-active);
+}
+
+.pr-more-open > .count::after {
+  content: counter(pr-more);
+}
+
+.pr-filter:has(.pr-filter-sheet input[type="text"]:not(:placeholder-shown))
+  .pr-filter-open
+  > .count,
+.pr-filter:has(.pr-filter-sheet input[type="checkbox"]:checked)
+  .pr-filter-open
+  > .count,
+.pr-filter:has(.pr-more input[type="checkbox"]:checked) .pr-more-open > .count {
+  display: inline-block;
+}
+
+.pr-filter:has(.pr-filter-sheet select option:checked:not([value=""]))
+  .pr-filter-open
+  > .count,
+.pr-filter:has(.pr-more select option:checked:not([value=""])) .pr-more-open > .count {
+  display: inline-block;
 }
 
 @media (max-width: 720px) {
-  .pr-fields {
-    flex-direction: column;
-    align-items: stretch;
-    padding-inline: var(--space-4);
+  .pr-filter > .pr-search {
+    flex-basis: 100%;
   }
 
-  .pr-field,
-  .pr-field:has(input[type="search"]) {
-    flex: none;
+  .pr-filter > .pr-filter-open {
+    display: inline-flex;
   }
 
-  .pr-fields > .pr-actions {
-    margin-left: 0;
+  .pr-filter > .pr-filter-open,
+  .pr-filter > .pr-filter-submit {
+    flex: 1 1 0;
+    min-width: 0;
   }
 
-  .pr-fields > .pr-actions > .button {
-    flex: 1 1 auto;
+  .pr-filter .pr-more-open {
+    display: none;
   }
 }

@@ -1,8 +1,10 @@
 import type { Label } from "~/features/practice/transport";
-import { caption } from "~/ui/practice";
+import { caption, type Facet } from "~/ui/practice";
 
-export const fields = [
-  ["Instituição", "instituicoes", "institutions"],
+export type Field = [label: string, name: string, key: string];
+
+export const fields: Field[] = [
+  ["Banca", "instituicoes", "institutions"],
   ["Ano", "anos", "years"],
   ["Área", "areas", "areas"],
   ["Assunto", "assuntos", "subjects"],
@@ -26,21 +28,21 @@ export const filterNames = [
   ...fields.map(([, name]) => name),
 ];
 
-export const refinements = sentence([
-  ...fields.slice(2).map(([label]) => label),
-  "Ordenação",
-  "Resolução",
-]);
-
 export function facetOptions(key: string, items: Label[] = []) {
   return items.filter((item) => key !== "kinds" || item.kind !== "redacao").map(option);
 }
 
-function sentence(labels: string[]) {
-  const words = labels.map((label) => label.toLowerCase());
-  const text = `${words.slice(0, -1).join(", ")} e ${words.at(-1)}`;
-
-  return text.charAt(0).toUpperCase() + text.slice(1);
+export function appliedFacets(facets: Record<string, Label[]>): Facet[] {
+  return [
+    { name: "busca", label: "Busca" },
+    ...fields.map(([label, name, key]) => ({
+      name,
+      label,
+      options: facetOptions(key, facets[key]),
+    })),
+    { name: "comResolucao", label: "Resolução", options: solved },
+    { name: "ordem", label: "Ordenação", options: orders },
+  ];
 }
 
 function option(item: Label) {

@@ -4,10 +4,15 @@ test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async
   page,
 }) => {
   await page.goto("/questoes?fases=Etapa+%C3%BAnica");
+  await page
+    .getByRole("button", { name: /^(Mais filtros|Filtros)/ })
+    .filter({ visible: true })
+    .click();
 
   const phase = page.getByRole("combobox", { name: "Fase", exact: true });
 
   await expect(phase).toHaveValue("Etapa única");
+  await page.keyboard.press("Escape");
   await page.getByRole("searchbox", { name: "Pesquisar" }).fill("razão");
   await page.getByRole("button", { name: "Buscar questões" }).click();
 
@@ -16,7 +21,7 @@ test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async
       url.searchParams.get("busca") === "razão" &&
       url.searchParams.get("fases") === "Etapa única",
   );
-  await expect(phase).toHaveValue("Etapa única");
+  await expect(page.locator('select[name="fases"]')).toHaveValue("Etapa única");
 });
 
 test("a busca demorada mostra a faixa até a chegada dos resultados", async ({

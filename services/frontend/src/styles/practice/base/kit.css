@@ -7,9 +7,9 @@
 
 .pr-detail {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
+  grid-template-columns: minmax(0, 1fr) minmax(17rem, 20rem);
   align-items: start;
-  column-gap: var(--space-10);
+  gap: var(--space-6) var(--space-8);
 }
 
 .pr-detail .rich {
@@ -20,13 +20,18 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-content: start;
-  gap: var(--space-8);
+  gap: var(--space-5);
   min-width: 0;
 }
 
 .pr-detail > :not(.pr-rail) {
   grid-column: 1;
   min-width: 0;
+}
+
+.pr-filter + [data-catalog-results],
+.wr-tabs + [data-catalog-results] {
+  margin-top: var(--space-4);
 }
 
 @media (max-width: 960px) {

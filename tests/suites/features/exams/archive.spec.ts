@@ -1,6 +1,6 @@
 import { expect } from "@playwright/test";
 import { test } from "~/platform/hosting/site";
-import { compareBoardSnapshot, panelLayout } from "./layout";
+import { compareBoardSnapshot, openBoards, panelLayout } from "./layout";
 
 test.use({ catalog: false });
 
@@ -16,9 +16,7 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     `);
   await page.goto(archive.href);
 
-  const panel = page
-    .locator("form")
-    .getByRole("group", { name: "Filtrar por instituição", exact: true });
+  let panel = await openBoards(page);
   await expect(panel).toContainText("Nenhuma instituição no acervo");
   await expect(page.locator("main").getByRole("status")).toHaveText(
     "Nenhum caderno encontrado para essa seleção.",
@@ -26,6 +24,7 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
   await expect(panel.getByRole("link")).toHaveCount(0);
   const none = await panelLayout(panel);
   await compareBoardSnapshot(panel, "instituicoes-nenhuma.png");
+  await page.keyboard.press("Escape");
   const clear = page.getByRole("link", { name: "Limpar filtros" });
   await expect(clear).toBeHidden();
   await page.getByRole("searchbox", { name: "Pesquisar" }).fill("Fuvest");
@@ -37,6 +36,7 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
   archive.search = "anos=2025&busca=vestibular&pagina=2";
   await page.goto(archive.href);
 
+  panel = await openBoards(page);
   const choices = panel.getByRole("checkbox");
   await expect(choices).toHaveCount(1);
   const all = panel.getByRole("link", { name: "Todas", exact: true });
@@ -78,7 +78,8 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
   ];
   await db.batch(names.map((name, index) => insert.bind(`banca-${index}`, name)));
   await page.reload();
-  await expect(choices).toHaveCount(8);
+  panel = await openBoards(page);
+  await expect(panel.getByRole("checkbox")).toHaveCount(8);
   await expect(panel.getByRole("checkbox", { name: longName })).toBeVisible();
   const many = await panelLayout(panel);
   await compareBoardSnapshot(panel, "instituicoes-muitas.png");
@@ -93,7 +94,8 @@ test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros
     false,
   ]);
 
-  const simulations = page.getByRole("link", { name: "Explorar simulados" });
+  await page.keyboard.press("Escape");
+  const simulations = page.getByRole("link", { name: "Montar simulado" });
   await simulations.click();
   await expect(page).toHaveURL(new URL("/simulados", site.origin).href);
   await expect(page.getByRole("button", { name: "Iniciar simulado" })).toBeVisible();

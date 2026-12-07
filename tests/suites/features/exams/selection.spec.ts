@@ -1,6 +1,6 @@
 import { expect } from "@playwright/test";
 import { test } from "~/platform/hosting/site";
-import { compareBoardSnapshot } from "./layout";
+import { compareBoardSnapshot, openBoards } from "./layout";
 
 test("combina as bancas, anima cada marca e mantém os resultados no histórico", async ({
   page,
@@ -27,6 +27,7 @@ test("combina as bancas, anima cada marca e mantém os resultados no histórico"
   const first = board("BL");
   const second = board("Litoral");
   await page.emulateMedia({ reducedMotion: "no-preference" });
+  await openBoards(page);
   await first.focus();
   await first.press("Space");
   await expect(list.getByRole("listitem")).toHaveCount(1);
@@ -67,12 +68,10 @@ test("combina as bancas, anima cada marca e mantém os resultados no histórico"
   expect(new Set(selected())).toEqual(new Set(["banca-local", "Litoral"]));
 
   await page.reload();
+  const boards = await openBoards(page);
   await expect(first).toBeChecked();
   await expect(second).toBeChecked();
-  await compareBoardSnapshot(
-    page.getByRole("group", { name: "Filtrar por instituição" }),
-    "instituicoes-marcadas.png",
-  );
+  await compareBoardSnapshot(boards, "instituicoes-marcadas.png");
   await page.emulateMedia({ reducedMotion: "reduce" });
   await first.uncheck();
   await expect(list.getByRole("listitem")).toHaveCount(1);
@@ -107,9 +106,14 @@ test.describe("sem JavaScript", () => {
         VALUES ('serra', 'serra', 'Serra', 'Serra', CURRENT_TIMESTAMP)`)
       .run();
     await page.goto(new URL("/provas?anos=2026", site.origin).href);
+    await openBoards(page);
     await page.getByRole("checkbox", { name: "BL", exact: true }).check();
     await page.getByRole("checkbox", { name: "Serra", exact: true }).check();
-    await page.getByRole("button", { name: "Procurar provas" }).click();
+    await page
+      .getByRole("button", { name: "Aplicar filtros" })
+      .filter({ visible: true })
+      .click();
+    await openBoards(page);
 
     expect(new Set(new URL(page.url()).searchParams.getAll("instituicoes"))).toEqual(
       new Set(["banca-local", "serra"]),

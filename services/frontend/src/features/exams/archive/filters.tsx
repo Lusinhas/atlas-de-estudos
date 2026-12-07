@@ -5,38 +5,30 @@ import {
   selectedInstitutions,
 } from "~/ui/catalog/query";
 import { Icon } from "~/ui/elements";
-import { Field } from "~/ui/practice";
+import { Field, FilterBar } from "~/ui/practice";
 
 export function Filters({ url, boards }: { url: URL; boards: Institution[] }) {
   const get = (name: string) => url.searchParams.get(name);
-  const applied = clearState(url.searchParams, ["busca", "anos", "instituicoes"]);
 
   return (
-    <form action="/provas" className="pr-toolbar" data-catalog-filter data-filters>
-      <div className="pr-fields">
-        <Field
-          name="busca"
-          label="Pesquisar"
-          initial={get("busca")}
-          placeholder="Título, edição ou caderno"
-        />
+    <FilterBar
+      id="provas"
+      action="/provas"
+      placeholder="Título, edição ou caderno"
+      query={get("busca")}
+      submit="Buscar provas"
+      clear={clearState(url.searchParams, ["busca", "anos", "instituicoes"])}
+      fields={
         <Field
           label="Ano"
           name="anos"
           placeholder="Todos os anos"
           initial={get("anos")}
         />
-        <div className="pr-actions">
-          <button type="submit" className="button primary">
-            Procurar provas
-          </button>
-          <a href="/provas" className="button quiet" data-clear={applied}>
-            Limpar filtros
-          </a>
-        </div>
-      </div>
-      <Institutions url={url} items={boards} />
-    </form>
+      }
+      more={<Institutions url={url} items={boards} />}
+      moreTitle="Instituições"
+    />
   );
 }
 
@@ -45,10 +37,10 @@ function Institutions({ url, items }: { url: URL; items: Institution[] }) {
   const cleared = clearInstitutions(url);
 
   return (
-    <fieldset className="pr-institution-group">
-      <legend className="label">Filtrar por instituição</legend>
+    <fieldset className="pr-boards">
+      <legend className="visually-hidden">Filtrar por instituição</legend>
       {items.length ? (
-        <div className="pr-institution-options">
+        <div className="pr-board-options">
           <a
             href={cleared.pathname + cleared.search}
             data-all-institutions
