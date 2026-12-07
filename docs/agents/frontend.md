@@ -1144,8 +1144,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/practice/heading/](../../services/frontend/src/ui/practice/heading/)**
 
-- [index.ts](../../services/frontend/src/ui/practice/heading/index.ts) — Expõe os títulos de seção e das ferramentas de escrita.
-- [titles.tsx](../../services/frontend/src/ui/practice/heading/titles.tsx) — Apresenta os títulos das seções de prática e o cabeçalho com ícone das ferramentas de escrita.
+- [index.ts](../../services/frontend/src/ui/practice/heading/index.ts) — Expõe o título das seções de prática.
+- [titles.tsx](../../services/frontend/src/ui/practice/heading/titles.tsx) — Apresenta o título das seções de prática com o detalhe opcional.
 
 **[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
 

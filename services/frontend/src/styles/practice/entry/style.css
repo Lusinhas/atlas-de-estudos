@@ -1,7 +1,6 @@
 @import "~/styles/practice/base/frame.css";
 @import "~/styles/practice/base/kit.css";
 @import "~/styles/practice/base/reading.css";
-@import "~/styles/practice/controls/buttons.css";
 @import "~/styles/practice/controls/forms.css";
 @import "~/styles/practice/controls/filters.css";
 @import "~/styles/practice/controls/boards.css";
@@ -32,11 +31,3 @@
 @import "~/styles/practice/simulation/loading.css";
 @import "~/styles/practice/outcome/metrics.css";
 @import "~/styles/practice/outcome/correction.css";
-@import "~/styles/practice/material/activity.css";
-@import "~/styles/practice/material/draft.css";
-@import "~/styles/practice/material/examples.css";
-@import "~/styles/practice/material/reference.css";
-@import "~/styles/practice/document/comments.css";
-@import "~/styles/practice/document/publication.css";
-@import "~/styles/practice/desktop/writing.css";
-@import "~/styles/practice/mobile/writing.css";

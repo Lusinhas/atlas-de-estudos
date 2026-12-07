@@ -38,18 +38,6 @@
   flex: none;
 }
 
-.pr-select {
-  position: relative;
-}
-
-.pr-select svg {
-  position: absolute;
-  top: 50%;
-  right: var(--space-3);
-  translate: 0 -50%;
-  pointer-events: none;
-}
-
 @media (max-width: 720px) {
   .pr-fields {
     flex-direction: column;
@@ -63,9 +51,5 @@
 
   .pr-fields > .pr-actions > .button {
     flex: 1 1 auto;
-  }
-
-  .pr-field > :is(input, select) {
-    min-height: 44px;
   }
 }

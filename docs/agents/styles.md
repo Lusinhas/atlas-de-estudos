@@ -217,9 +217,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [practice/base/](../../services/frontend/src/styles/practice/base/)
 
-- [index.ts](../../services/frontend/src/styles/practice/base/index.ts) — Agrupa a moldura das páginas de prática, o kit de classes compartilhado com a oficina e a leitura dos blocos de conteúdo.
+- [index.ts](../../services/frontend/src/styles/practice/base/index.ts) — Agrupa a moldura das páginas de prática, as ações e a coluna auxiliar das questões e a leitura dos blocos de conteúdo.
 - [frame.css](../../services/frontend/src/styles/practice/base/frame.css) — Ajusta o respiro da página, a abertura compacta, os títulos das janelas e o foco da região de resultados nas telas de prática.
-- [kit.css](../../services/frontend/src/styles/practice/base/kit.css) — Mantém as classes de cartão, espaçamento, ações, coluna auxiliar e título de ferramenta usadas pelas questões e pela oficina de redação.
+- [kit.css](../../services/frontend/src/styles/practice/base/kit.css) — Mantém as classes de ações, da navegação entre questões e da coluna auxiliar usadas pelas páginas de prática.
 - [reading.css](../../services/frontend/src/styles/practice/base/reading.css) — Define com os tokens do tema as cores, citações, legendas e subitens do componente de leitura em todas as páginas de prática.
 
 ### [practice/catalog/](../../services/frontend/src/styles/practice/catalog/)
@@ -227,7 +227,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/practice/catalog/index.ts) — Agrupa as listas de resultados, a ação de cada linha, os estados vazio e de carregamento e a paginação dos catálogos.
 - [action.css](../../services/frontend/src/styles/practice/catalog/action.css) — Desenha a ação de abrir cada linha, que inverte as cores sob o ponteiro e no foco e vira uma tecla de ícone no celular.
 - [lists.css](../../services/frontend/src/styles/practice/catalog/lists.css) — Enquadra as listas de cadernos, questões e propostas e alinha metadados, título e trecho de cada linha.
-- [pager.css](../../services/frontend/src/styles/practice/catalog/pager.css) — Apresenta o total de resultados e as teclas de página, com a página atual em vídeo invertido e alvos de toque maiores no celular.
+- [pager.css](../../services/frontend/src/styles/practice/catalog/pager.css) — Apresenta o total de resultados e as teclas de página, com a página atual em vídeo invertido e a centralização no celular.
 - [states.css](../../services/frontend/src/styles/practice/catalog/states.css) — Mostra o aviso de busca sem resultados, esmaece a lista durante o carregamento e escalona a entrada inicial das linhas.
 
 ### [practice/coaching/](../../services/frontend/src/styles/practice/coaching/)
@@ -240,42 +240,21 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [practice/controls/](../../services/frontend/src/styles/practice/controls/)
 
-- [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Agrupa o botão legado da oficina, os campos de formulário, os filtros de questões e a seleção de bancas.
+- [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Agrupa os campos de formulário, os filtros de questões e a seleção de bancas.
 - [boards.css](../../services/frontend/src/styles/practice/controls/boards.css) — Desenha as bancas como teclas alternáveis com marca animada, vídeo invertido na seleção e nomes extensos legíveis.
-- [buttons.css](../../services/frontend/src/styles/practice/controls/buttons.css) — Reproduz o aspecto do botão compartilhado na classe `pr-button`, que a oficina de redação ainda usa.
 - [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Monta a grade dos filtros adicionais de questões e os estados aberto e fechado do grupo expansível.
-- [forms.css](../../services/frontend/src/styles/practice/controls/forms.css) — Distribui os campos de busca e seleção dos catálogos, empilha os campos no celular e posiciona a seta dos seletores legados.
-
-### [practice/desktop/](../../services/frontend/src/styles/practice/desktop/)
-
-- [index.ts](../../services/frontend/src/styles/practice/desktop/index.ts) — Reúne os ajustes de computador das abas da oficina.
-- [writing.css](../../services/frontend/src/styles/practice/desktop/writing.css) — Dimensiona as abas da oficina no computador com o espaçamento e a tipografia do tema.
+- [forms.css](../../services/frontend/src/styles/practice/controls/forms.css) — Distribui os campos de busca e seleção dos catálogos e empilha os campos no celular.
 
 ### [practice/document/](../../services/frontend/src/styles/practice/document/)
 
-- [index.ts](../../services/frontend/src/styles/practice/document/index.ts) — Carrega o material de apoio, a fonte da resolução e os painéis de comentários e fontes da oficina.
-- [comments.css](../../services/frontend/src/styles/practice/document/comments.css) — Define com tokens o painel lateral dos modelos de redação, os comentários numerados e o controle que expande a leitura.
+- [index.ts](../../services/frontend/src/styles/practice/document/index.ts) — Carrega o material de apoio da questão e a fonte da resolução.
 - [context.css](../../services/frontend/src/styles/practice/document/context.css) — Desenha o material de apoio da questão como documento expansível, com cabeçalho monoespaçado e citações destacadas.
-- [publication.css](../../services/frontend/src/styles/practice/document/publication.css) — Organiza o alcance da referência e o link da fonte nas fichas de repertório expandidas.
 - [source.css](../../services/frontend/src/styles/practice/document/source.css) — Formata as citações dos documentos de apoio e o link para a fonte da resolução.
 
 ### [practice/entry/](../../services/frontend/src/styles/practice/entry/)
 
 - [index.ts](../../services/frontend/src/styles/practice/entry/index.ts) — Importa a folha que ordena a aplicação dos estilos de prática.
-- [style.css](../../services/frontend/src/styles/practice/entry/style.css) — Define a ordem dos estilos de moldura, controles, catálogos, questão, resposta, orientação e simulado e das folhas compartilhadas com a oficina.
-
-### [practice/material/](../../services/frontend/src/styles/practice/material/)
-
-- [index.ts](../../services/frontend/src/styles/practice/material/index.ts) — Agrupa os estilos da atividade de redação, do rascunho e dos cartões e exemplos de repertório.
-- [activity.css](../../services/frontend/src/styles/practice/material/activity.css) — Formata com tokens os títulos, os parágrafos e os passos numerados da atividade da oficina de redação.
-- [draft.css](../../services/frontend/src/styles/practice/material/draft.css) — Organiza o rascunho de redação, posiciona o botão de salvar e oculta a área de estado quando não há mensagem.
-- [examples.css](../../services/frontend/src/styles/practice/material/examples.css) — Apresenta os exemplos de uso de um repertório, os limites da referência e a ação de consultar a fonte.
-- [reference.css](../../services/frontend/src/styles/practice/material/reference.css) — Desenha os cartões expansíveis do catálogo e organiza a ideia central, os exemplos e o alcance na ficha individual.
-
-### [practice/mobile/](../../services/frontend/src/styles/practice/mobile/)
-
-- [index.ts](../../services/frontend/src/styles/practice/mobile/index.ts) — Carrega os ajustes de celular das abas, do modelo e dos formulários da oficina.
-- [writing.css](../../services/frontend/src/styles/practice/mobile/writing.css) — Empilha a grade do modelo, compacta as abas da oficina e ajusta títulos e ações de repertório em telas estreitas.
+- [style.css](../../services/frontend/src/styles/practice/entry/style.css) — Define a ordem dos estilos de moldura, controles, catálogos, questão, resposta, orientação, simulado e resultado.
 
 ### [practice/outcome/](../../services/frontend/src/styles/practice/outcome/)
 

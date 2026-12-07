@@ -17,7 +17,7 @@ export function Alternatives({
   incorrect?: string;
 }) {
   return (
-    <fieldset className="pr-options pr-alternatives">
+    <fieldset className="pr-options">
       <legend>Escolha uma alternativa</legend>
       {choices.map((choice) => {
         const letter = choice.letter;

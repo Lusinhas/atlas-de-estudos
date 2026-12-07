@@ -87,10 +87,6 @@
 }
 
 @media (max-width: 720px) {
-  .writing :is(.button, input, select) {
-    min-height: 44px;
-  }
-
   .wr-actions {
     flex: 1 1 100%;
   }
