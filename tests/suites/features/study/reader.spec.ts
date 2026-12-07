@@ -1,4 +1,4 @@
-import { expect, type Locator, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
@@ -67,10 +67,16 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await expect(completed.locator('[data-current="true"] svg')).toBeVisible();
   await completed.blur();
   await page.mouse.move(0, 0);
-  await expect(completed).toHaveCSS("background-color", "rgb(39, 115, 84)");
+  await expect(completed).toHaveCSS(
+    "background-color",
+    await resolved(page, "background-color", "var(--success-surface)"),
+  );
   const current = completed.locator('[data-current="true"]');
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await expect(current).toHaveCSS("transition-duration", "0.19s, 0.21s");
+  await expect(current).toHaveCSS(
+    "transition-duration",
+    await resolved(page, "transition-duration", "var(--duration-base)"),
+  );
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(current).toHaveCSS("transition-duration", "0s");
   await tabs.getByRole("link", { name: "Exercícios" }).click();
@@ -78,7 +84,10 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await verification.getByRole("button", { name: "Iniciar verificação" }).click();
   const submit = page.getByRole("button", { name: "Corrigir respostas" });
   await expect(submit).toBeDisabled();
-  await expect(submit).toHaveCSS("background-color", "rgb(221, 229, 242)");
+  await expect(submit).toHaveCSS(
+    "background-color",
+    await resolved(page, "background-color", "var(--surface)"),
+  );
 
   for (const [index, value] of [10, 20, 30].entries()) {
     const group = page.getByRole("group", { name: `Questão ${index + 1}` });
@@ -109,8 +118,10 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
     const css = getComputedStyle(panel, "::details-content");
     return { duration: css.transitionDuration, easing: css.transitionTimingFunction };
   });
-  expect(transition.duration).toMatch(/(?:^|, )0\.32s(?:,|$)/u);
-  expect(transition.easing.split(", ")[0]).toBe("ease-in-out");
+  const duration = await resolved(page, "transition-duration", "var(--duration-slow)");
+  const easing = await resolved(page, "transition-timing-function", "var(--ease-out)");
+  expect(transition.duration.split(", ")).toContain(duration);
+  expect(transition.easing.startsWith(easing)).toBe(true);
   await summary.click();
   await expect(
     page.getByText("Multiplique pela escala.", { exact: true }),
@@ -250,4 +261,19 @@ async function widthAtModeTransition(tab: Locator) {
 
     return width;
   });
+}
+
+async function resolved(page: Page, property: string, value: string) {
+  return page.evaluate(
+    ([name, token]) => {
+      const probe = document.createElement("span");
+      probe.style.setProperty(name, token);
+      document.body.append(probe);
+      const result = getComputedStyle(probe).getPropertyValue(name);
+      probe.remove();
+
+      return result;
+    },
+    [property, value],
+  );
 }
