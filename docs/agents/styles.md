@@ -70,23 +70,23 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [home/](../../services/frontend/src/styles/home/)
 
-- [index.ts](../../services/frontend/src/styles/home/index.ts) — Une os estilos da abertura ilustrada aos das seções de apresentação da página inicial.
+- [index.ts](../../services/frontend/src/styles/home/index.ts) — Une os estilos da abertura do início aos das seções de apresentação.
 
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
-- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega cartões de estudo, apresentação do caderno, ilustração das dúvidas e itens do acordeão do início.
-- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Posiciona a ilustração das perguntas frequentes.
-- [notebook.css](../../services/frontend/src/styles/home/about/notebook.css) — Formata a chamada para o caderno, o botão de acesso e a folha ilustrada que demonstra os registros.
-- [paths.css](../../services/frontend/src/styles/home/about/paths.css) — Distribui os cartões de caminhos de estudo e ajusta as cores, ilustrações e ações de cada cartão.
-- [questions.css](../../services/frontend/src/styles/home/about/questions.css) — Desenha os itens de perguntas frequentes, seus ícones e os controles de abrir e fechar cada resposta.
+- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega a faixa de papel do caderno, sua folha de registros, a coluna das dúvidas e os itens do acordeão.
+- [notebook.css](../../services/frontend/src/styles/home/about/notebook.css) — Monta a faixa clara com bordas pontilhadas, o anel de foco azul sobre o papel e a chamada para o caderno.
+- [sheet.css](../../services/frontend/src/styles/home/about/sheet.css) — Desenha a folha "No seu caderno" como janela clara com sombra rígida e ícones em teclas azuis.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Distribui o título "Sobre o Atlas" e a arte pixelada fixa ao lado das perguntas frequentes.
+- [items.css](../../services/frontend/src/styles/home/about/items.css) — Estiliza cada pergunta frequente com ícone, seta giratória, passagem do ponteiro e resposta recuada.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
-- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a grade de boas-vindas, o cartaz, suas animações e os ajustes para telas estreitas.
-- [mobile.css](../../services/frontend/src/styles/home/landing/mobile.css) — Reposiciona o cartaz e redimensiona o título e os botões da abertura conforme a largura disponível.
-- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Anima a entrada do texto de boas-vindas e o assentamento da ilustração quando o visitante permite movimento.
-- [poster.css](../../services/frontend/src/styles/home/landing/poster.css) — Monta o cartaz do início com moldura, a imagem interna e as duas decorações sobrepostas.
-- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Compõe a abertura do início com título, trecho em destaque, descrição e linha de ações.
+- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a abertura, a tela pixelada, os caminhos de estudo e as animações de entrada.
+- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Compõe a abertura com fundo pontilhado, sinal de área, título com cursor, descrição, ações e dica de teclado.
+- [screen.css](../../services/frontend/src/styles/home/landing/screen.css) — Enquadra a ilustração do estudante em uma tela pontilhada com sombra rígida, em três ou duas vezes o tamanho original.
+- [paths.css](../../services/frontend/src/styles/home/landing/paths.css) — Distribui os cartões de caminho com arte, cor de área e ação, em três colunas ou em linhas nas telas estreitas.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz o texto subir em sequência, revela a arte em faixas e pisca o cursor quatro vezes quando o movimento é permitido.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 

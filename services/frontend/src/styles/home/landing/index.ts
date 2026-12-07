@@ -1,4 +1,4 @@
 import "./welcome.css";
-import "./poster.css";
+import "./screen.css";
+import "./paths.css";
 import "./motion.css";
-import "./mobile.css";

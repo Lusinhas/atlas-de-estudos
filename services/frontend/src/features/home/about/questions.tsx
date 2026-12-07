@@ -8,7 +8,14 @@ export function Questions({ access }: { access?: Access }) {
     <section className="wrap faqs" aria-labelledby="sobre-o-atlas">
       <div className="faq-art">
         <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
-        <img loading="lazy" decoding="async" src="/art/sections/home-faq.png" alt="" />
+        <img
+          loading="lazy"
+          decoding="async"
+          width={128}
+          height={128}
+          src="/art/sections/home-faq.png"
+          alt=""
+        />
       </div>
       <div className="faq-items">
         <h3>Dúvidas frequentes</h3>
@@ -17,7 +24,7 @@ export function Questions({ access }: { access?: Access }) {
             <summary>
               <span className="faq-label">
                 <span className="faq-icon">
-                  <AtlasIcon name={icon} size={19} />
+                  <AtlasIcon name={icon} size={16} />
                 </span>
                 {title}
               </span>

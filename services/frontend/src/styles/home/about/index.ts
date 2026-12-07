@@ -1,4 +1,4 @@
-import "./paths.css";
 import "./notebook.css";
+import "./sheet.css";
 import "./faq.css";
-import "./questions.css";
+import "./items.css";

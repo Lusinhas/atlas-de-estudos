@@ -1,37 +1,33 @@
 @media (prefers-reduced-motion: no-preference) {
-  .welcome-copy {
-    animation: welcome 360ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+  .welcome-copy > * {
+    animation: atlas-rise var(--duration-page) var(--ease-out) backwards;
   }
-  .poster img {
-    animation: settle 450ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+
+  .welcome-copy > :nth-child(2) {
+    animation-delay: 40ms;
   }
-  @keyframes welcome {
-    from {
-      opacity: 0;
-      transform: translateY(9px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+
+  .welcome-copy > :nth-child(n + 3) {
+    animation-delay: 80ms;
   }
-  @keyframes settle {
-    from {
-      opacity: 0;
-      transform: translateY(9px) rotate(-2deg);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0) rotate(0);
-    }
+
+  .welcome-screen img {
+    animation: welcome-boot 560ms steps(8, end) 120ms backwards;
+  }
+
+  .welcome h1 em::after {
+    animation: welcome-cursor 1s steps(1, end) 4;
   }
 }
 
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .poster {
-    transition: transform 180ms cubic-bezier(0.2, 0.75, 0.2, 1);
+@keyframes welcome-cursor {
+  50% {
+    opacity: 0;
   }
-  .poster-mount:hover .poster {
-    transform: rotate(0.7deg) translateY(-3px);
+}
+
+@keyframes welcome-boot {
+  from {
+    clip-path: inset(0 0 100% 0);
   }
 }

@@ -1,0 +1,32 @@
+.welcome-screen {
+  justify-self: end;
+  display: grid;
+  place-items: center;
+  width: min(100%, 432px);
+  aspect-ratio: 1;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background:
+    radial-gradient(var(--line-strong) 1px, transparent 1px) 0 0 / 12px 12px,
+    var(--sunken);
+  box-shadow: 8px 8px 0 var(--shade);
+}
+
+.welcome-screen img {
+  width: 384px;
+  height: 384px;
+  image-rendering: pixelated;
+}
+
+@media (max-width: 860px) {
+  .welcome-screen {
+    justify-self: stretch;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .welcome-screen img {
+    width: 256px;
+    height: 256px;
+  }
+}

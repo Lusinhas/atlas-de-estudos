@@ -1,96 +1,63 @@
+.paper-band {
+  --focus: var(--blue-600);
+  --area: var(--blue-500);
+  position: relative;
+  margin-block: var(--space-12);
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+
+.paper-band::before,
+.paper-band::after {
+  content: "";
+  position: absolute;
+  inset: -12px 0 auto;
+  height: 12px;
+  background: var(--paper);
+  mask: var(--dither) 0 0 / 8px 12px repeat;
+}
+
+.paper-band::after {
+  inset: auto 0 -12px;
+  transform: scaleY(-1);
+}
+
 .note-feature {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
   align-items: center;
-  gap: 6vw;
-  padding: clamp(26px, 5vw, 64px);
-  background: linear-gradient(115deg, #243b80, #304e9d);
-  color: white;
-  border: 1px solid #304789;
-  border-radius: 21px;
-  box-shadow: 0 3px #9aaed3;
+  gap: var(--space-10);
+  padding-block: var(--space-16);
 }
-.note-icon {
-  width: 52px;
-  height: 48px;
-  margin-bottom: 18px;
+
+.note-intro {
   display: grid;
-  place-items: center;
-  border: 2px solid #101f69;
-  border-radius: 11px;
-  color: #203797;
-  background: #ccdfff;
-  rotate: -6deg;
+  justify-items: start;
+  gap: var(--space-4);
 }
+
+.note-intro .eyebrow {
+  color: #4b5670;
+}
+
+.note-intro h2 {
+  color: var(--paper-ink);
+  font-size: var(--display-l);
+}
+
 .note-intro p {
-  color: #e1eaff;
-  margin: 16px 0 24px;
+  max-width: 48ch;
+  color: #3c4763;
+  font-size: var(--text-lead);
 }
-.note-intro .button {
-  --button-shadow: #acc8f4;
-  border: 2px solid #c2d7fc;
-}
-.note-intro .button,
-.faq-items details .button {
-  min-height: 43px;
-  padding: 0.62rem 1.1rem;
-  gap: 0.55rem;
-  color: #233d91;
-  font-weight: 760;
-}
-.note-sheet {
-  padding: clamp(18px, 3.5vw, 41px);
-  color: var(--ink);
-  background: #fbfdff;
-  border: 2px solid #192b78;
-  border-radius: 12px;
-  box-shadow:
-    5px 6px #95b6f0,
-    7px 8px #192b78;
-}
-.note-sheet h3 {
-  font-size: clamp(1.2rem, 2vw, 1.7rem);
-  font-weight: 720;
-  line-height: 1.16;
-  margin-bottom: 12px;
-}
-.note-sheet ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.note-sheet li {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 0.8rem 0;
-}
-.note-sheet li:not(:last-child) {
-  border-bottom: 1px dashed #abb9db;
-}
-.note-sheet svg {
-  flex: none;
-  color: var(--blue);
-}
-.note-sheet small {
-  display: block;
-}
-.note-sheet small {
-  color: var(--muted);
-}
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .note-sheet {
-    transition: transform 250ms cubic-bezier(0.2, 0.75, 0.2, 1);
-  }
-  .note-mount:hover .note-sheet {
-    will-change: transform;
-    transform: rotate(-1deg);
-  }
-}
-@media (max-width: 690px) {
+
+@media (max-width: 860px) {
   .note-feature {
-    grid-template-columns: 1fr;
-    gap: 27px;
-    padding: 24px 18px 29px;
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: var(--space-12);
+  }
+
+  .note-intro h2 {
+    font-size: var(--display-m);
   }
 }

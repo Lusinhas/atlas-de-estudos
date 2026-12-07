@@ -25,7 +25,7 @@ export function PageHeader({
       data-illustrated={image ? true : undefined}
     >
       <div className="masthead-copy">
-        {eyebrow && <span className="eyebrow">{eyebrow}</span>}
+        {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}
         <h1>{title}</h1>
         {description && <p>{description}</p>}
         {children}

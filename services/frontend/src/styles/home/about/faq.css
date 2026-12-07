@@ -1,46 +1,43 @@
 .faqs {
   display: grid;
-  grid-template-columns: minmax(0, 0.59fr) minmax(0, 1.41fr);
-  margin-block-start: clamp(48px, 6vw, 80px);
-  border-radius: 20px;
-  border: 1px solid #b5c7de;
-  box-shadow: 0 2px #c5d4e9;
-  background: #fbfdff;
-  overflow: hidden;
+  grid-template-columns: minmax(220px, 0.6fr) minmax(0, 1.4fr);
+  align-items: start;
+  gap: var(--space-10);
+  padding-block: var(--space-12) var(--space-4);
 }
+
 .faq-art {
+  position: sticky;
+  top: var(--space-6);
   display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: 16px;
-  border-right: 1px solid #b5c7de;
-  padding: clamp(20px, 3vw, 2.6rem);
-  background:
-    linear-gradient(#bcccf282 1px, transparent 1px) 0 0 / 20px 20px,
-    linear-gradient(90deg, #bcccf282 1px, transparent 1px) 0 0 / 20px 20px,
-    #d7e2ff;
+  justify-items: start;
+  gap: var(--space-5);
 }
+
 .faq-art h2 {
-  font: 720 clamp(2rem, 3.5vw, 3.15rem) / 1.04 var(--display);
-  letter-spacing: -0.035em;
+  font-size: var(--display-l);
 }
+
 .faq-art img {
-  width: clamp(112px, 14vw, 208px);
-  aspect-ratio: 1.5;
-  object-fit: contain;
+  width: 256px;
+  height: 256px;
+  image-rendering: pixelated;
 }
-@media (max-width: 690px) {
+
+@media (max-width: 860px) {
   .faqs {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
   }
+
   .faq-art {
-    grid-template-columns: 1fr auto;
-    justify-items: start;
+    position: static;
+    grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
-    border-right: 0;
-    border-bottom: 1px solid #b5c7de;
   }
+
   .faq-art img {
-    width: 104px;
+    width: 128px;
+    height: 128px;
   }
 }
