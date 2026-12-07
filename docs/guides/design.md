@@ -96,6 +96,10 @@ O build converte cada obra do catálogo de stickers em arte pixelada de 128 px, 
 - Textos atendem a WCAG 2.2 AA em todas as superfícies. Bordas de controle usam `--control-line`.
 - Todo controle mostra o foco âmbar de 2 px. Não remova o contorno sem oferecer outro indicador.
 
+## Estados de correção
+
+Marque a correção com atributos de dados e pinte com os tokens de estado: `--success`, `--success-surface` e `--success-line` para o acerto e o gabarito, e `--danger`, `--danger-surface` e `--danger-line` para a escolha errada. As questões usam `data-grade` e as verificações das aulas e dos treinos usam `data-correct`. Prefira o atributo já usado pela área ao criar uma nova tela e nunca indique o estado só pela cor: mantenha o texto ou o ícone do resultado.
+
 ## Restrições do build
 
 - O empacotador converte `:is()` em `:-webkit-any()`, que o Chromium conta como uma classe. Não use `:is()` com seletores de elemento em regras que competem por estado, como passagem do ponteiro e seleção. Escreva a lista de seletores por extenso.
