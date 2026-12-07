@@ -1,4 +1,4 @@
-import { ButtonLink } from "~/ui/elements";
+import { ButtonLink, PageHeader } from "~/ui/elements";
 
 interface CrumbTarget {
   label: string;
@@ -49,24 +49,24 @@ export function Missing({
   return (
     <div className="wrap page missing" data-status={status}>
       <Crumb {...(section ?? { label: title })} />
-      <header className="masthead">
-        <div className="masthead-copy">
-          <h1>{title}</h1>
-          <p>{message}</p>
-          <div className="actions">
-            {retry && (
-              <ButtonLink href={retry.href} primary>
-                Tentar novamente
-              </ButtonLink>
-            )}
-            {!unknown && search}
-            <ButtonLink href="/" primary={unknown}>
-              Voltar ao início
+      <PageHeader
+        title={title}
+        description={message}
+        image={status >= 500 ? "/art/sections/sync.png" : "/art/sections/search.png"}
+      >
+        <div className="actions">
+          {retry && (
+            <ButtonLink href={retry.href} primary>
+              Tentar novamente
             </ButtonLink>
-            {unknown && search}
-          </div>
+          )}
+          {!unknown && search}
+          <ButtonLink href="/" primary={unknown}>
+            Voltar ao início
+          </ButtonLink>
+          {unknown && search}
         </div>
-      </header>
+      </PageHeader>
     </div>
   );
 }
