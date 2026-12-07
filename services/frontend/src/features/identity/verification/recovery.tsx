@@ -11,7 +11,7 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
     <>
       <Secret label="Nova senha" creating />
       {method === "totp" && (
-        <fieldset className="recovery-factor">
+        <fieldset className="row-group recovery-factor">
           <legend>
             <Icon name="phone" size={16} />
             Confirme com o autenticador
@@ -20,7 +20,7 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
         </fieldset>
       )}
       {method === "passkey" && (
-        <p className="notice">
+        <p className="row-note">
           <Icon name="key" size={16} />
           Use a passkey cadastrada para confirmar a troca.
         </p>
@@ -30,43 +30,52 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
 }
 
 export function RecoveryProblem({ retry }: { retry?: () => void }) {
-  const control = usePress<HTMLButtonElement>(Boolean(retry));
-
-  return (
-    <div className="recovery-problem">
-      {retry ? (
-        <RecoveryStatus heading="Não foi possível verificar o link" tone="danger">
-          Tente novamente em alguns instantes.
-        </RecoveryStatus>
-      ) : (
-        <RecoveryStatus heading="Link inválido ou expirado" tone="danger">
-          O link expirou, já foi usado ou está incompleto.
-        </RecoveryStatus>
-      )}
-      {retry ? (
-        <button
-          ref={control}
-          type="button"
-          className="button primary"
-          data-press
-          onClick={retry}
-        >
-          <Icon name="refresh" size={16} />
-          Tentar novamente
-        </button>
-      ) : (
+  return retry ? (
+    <RecoveryStatus
+      heading="Não foi possível verificar o link"
+      tone="danger"
+      actions={<Retry retry={retry} />}
+    >
+      Tente novamente em alguns instantes.
+    </RecoveryStatus>
+  ) : (
+    <RecoveryStatus
+      heading="Link inválido ou expirado"
+      tone="danger"
+      actions={
         <ButtonLink href={recoveryLink} primary press>
           Solicitar novo link
         </ButtonLink>
-      )}
-    </div>
+      }
+    >
+      O link expirou, já foi usado ou está incompleto.
+    </RecoveryStatus>
+  );
+}
+
+function Retry({ retry }: { retry: () => void }) {
+  const control = usePress<HTMLButtonElement>(true);
+
+  return (
+    <button
+      ref={control}
+      type="button"
+      className="button primary"
+      data-press
+      onClick={retry}
+    >
+      <Icon name="refresh" size={16} />
+      Tentar novamente
+    </button>
   );
 }
 
 export function RecoveryPending() {
   return (
-    <p className="recovery-progress" role="status">
-      <span className="loading-dots">Verificando o link de recuperação</span>
-    </p>
+    <div className="board">
+      <p className="board-row recovery-progress" role="status">
+        <span className="loading-dots">Verificando o link de recuperação</span>
+      </p>
+    </div>
   );
 }

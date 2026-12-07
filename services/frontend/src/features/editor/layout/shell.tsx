@@ -13,22 +13,17 @@ export function Shell({
   children: ReactNode;
 }) {
   const key = section(state);
+  const { area, ...heading } = intro(state, key);
 
   return (
-    <div className="wrap page editor editor-shell">
+    <div className="wrap page editor editor-shell" data-area={area}>
       <Trail steps={steps(state, key)} />
-      <div className="editor-console">
-        <div className="editor-side">
-          <EditorNav state={state} />
-          <EditorAccount state={state} compact />
-        </div>
-        <div className="editor-main">
-          <PageHeader {...intro(state, key)}>
-            <Actions state={state} />
-          </PageHeader>
-          {children}
-        </div>
-      </div>
+      <PageHeader {...heading}>
+        <Actions state={state} />
+      </PageHeader>
+      <EditorNav state={state} />
+      <div className="editor-main">{children}</div>
+      <EditorAccount state={state} compact />
     </div>
   );
 }

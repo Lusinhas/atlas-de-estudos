@@ -222,6 +222,7 @@ O painel exige autenticação editorial. O backend valida cookies de sessão e e
 
 O formulário mantém a revisão do registro durante a edição. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
 
+- [Formulário de registro no frontend](../../services/frontend/src/features/editor/detail/)
 - [Revisão no frontend](../../services/frontend/src/features/editor/revision/)
 - [Gravações editoriais no backend](../../services/backend/src/features/editor/mutation/)
 - [Controle de revisões editoriais](../../services/backend/src/features/editor/records/review.rs)

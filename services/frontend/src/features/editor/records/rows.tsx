@@ -17,7 +17,7 @@ export function Rows({
 
   return (
     <ul
-      className="list editor-rows"
+      className="editor-rows"
       aria-label={label}
       data-area={areas[section as Section]}
     >
@@ -44,7 +44,7 @@ function Entry({ href, display }: { href: string; display: Display }) {
   return (
     <li>
       <a
-        className="list-row editor-row"
+        className="editor-row"
         href={href}
         aria-labelledby={`${id}-title`}
         aria-describedby={described.filter(Boolean).join(" ") || undefined}
@@ -55,13 +55,7 @@ function Entry({ href, display }: { href: string; display: Display }) {
           </span>
         )}
         <span className="editor-row-copy">
-          {facts.length > 0 && (
-            <span className="meta" id={`${id}-facts`}>
-              {facts.map((fact) => (
-                <span key={fact}>{fact}</span>
-              ))}
-            </span>
-          )}
+          {facts.length > 0 && <Facts id={`${id}-facts`} facts={facts} />}
           <h3 id={`${id}-title`}>{display.title}</h3>
           {display.summary && <p id={`${id}-summary`}>{display.summary}</p>}
         </span>
@@ -74,11 +68,21 @@ function Entry({ href, display }: { href: string; display: Display }) {
             ))}
           </span>
         )}
-        <span className="editor-row-action" aria-hidden="true">
+        <span className="editor-cue" aria-hidden="true">
           Editar
           <Icon name="arrow" size={16} />
         </span>
       </a>
     </li>
+  );
+}
+
+function Facts({ id, facts }: { id: string; facts: string[] }) {
+  return (
+    <span className="editor-facts" id={id}>
+      {facts.map((fact) => (
+        <span key={fact}>{fact}</span>
+      ))}
+    </span>
   );
 }

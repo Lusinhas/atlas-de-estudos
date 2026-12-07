@@ -1,41 +1,34 @@
-.hint-sheet {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: var(--space-5);
-}
-
-.hint-reference {
-  position: sticky;
-  top: var(--space-4);
-}
-
 .hint-reference .rich {
   color: var(--text);
   font-size: var(--size-body);
 }
 
-.hint-writing {
-  gap: var(--space-5);
-  padding: var(--space-5);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-}
-
 .hint-steps {
   display: grid;
-  gap: var(--space-5);
   padding: 0;
   list-style: none;
 }
 
+.field-rows > .hint-steps {
+  padding: 0;
+}
+
+.hint-step {
+  display: grid;
+  grid-template-columns: var(--label-column, 11rem) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-2) var(--space-5);
+  padding: var(--space-4) var(--space-5);
+}
+
+.hint-step + .hint-step {
+  border-top: 1px solid var(--line);
+}
+
 .hint-step > label {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2) var(--space-3);
-  margin-bottom: var(--space-2);
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
 }
 
 .hint-order {
@@ -47,8 +40,6 @@
   border-radius: var(--radius-s);
   color: var(--area-questions);
   font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
 .hint-step strong {
@@ -56,37 +47,23 @@
   font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-text);
 }
 
-.hint-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3);
-  padding-top: var(--space-4);
-  border-top: 1px solid var(--line);
-}
-
 .hint-current {
-  align-items: flex-start;
   animation: atlas-rise var(--duration-base) var(--ease-out);
 }
 
 .hint-current > div {
-  display: grid;
   justify-items: start;
-  gap: var(--space-2);
 }
 
 .hint-current h3 {
+  color: var(--text);
   font-size: var(--size-ui);
 }
 
-@container editor-main (width < 48rem) {
-  .hint-sheet {
+@container board (width < 34rem) {
+  .hint-step {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hint-reference {
-    position: static;
+    padding-inline: var(--space-4);
   }
 }
 

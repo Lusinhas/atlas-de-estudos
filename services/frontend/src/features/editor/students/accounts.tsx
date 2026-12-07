@@ -1,30 +1,27 @@
 import { Role } from "~/features/editor/controls";
 import { request } from "~/features/editor/session/request";
-import { Action } from "~/features/identity/controls";
-import { Credentials } from "~/features/identity/screen/register";
+import { Action, Credentials } from "~/features/identity/controls";
 import { roles } from "~/features/identity/session";
 import { Icon } from "~/ui/elements";
 import { type Student, situation } from "./model";
 
 export function NewAccount({ token }: { token: string }) {
   return (
-    <section className="window access-create" aria-labelledby="access-create">
-      <h2 className="window-title" id="access-create">
+    <section className="board" aria-labelledby="access-create">
+      <h2 className="board-title" id="access-create">
         <Icon name="enroll" size={16} />
         Criar conta de estudante
       </h2>
-      <div className="window-body">
-        <Action
-          label="Criar conta"
-          perform={async (form) => {
-            await request("students", "POST", token, Object.fromEntries(form));
-            location.reload();
-          }}
-        >
-          <Credentials creating />
-          <Role />
-        </Action>
-      </div>
+      <Action
+        label="Criar conta"
+        perform={async (form) => {
+          await request("students", "POST", token, Object.fromEntries(form));
+          location.reload();
+        }}
+      >
+        <Credentials creating />
+        <Role />
+      </Action>
     </section>
   );
 }
@@ -63,7 +60,7 @@ export function ManagedAccount({
         <div className="disclosure-content">
           <Action label="Atualizar conta" perform={update}>
             <Role value={student.role} />
-            <label className="editor-check">
+            <label className="editor-check row-indent">
               <input
                 type="checkbox"
                 name="disabled"

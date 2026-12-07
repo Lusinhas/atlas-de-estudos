@@ -1,64 +1,42 @@
 .account-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
+  grid-template-columns: minmax(0, 48rem) minmax(15rem, 18rem);
+  justify-content: space-between;
   align-items: start;
-  gap: var(--space-8);
+  gap: var(--space-8) var(--space-10);
 }
 
-.account-main {
-  display: grid;
-  grid-area: 1 / 1;
-  gap: var(--space-10);
-  min-width: 0;
-}
-
-.account-section > .section-head {
-  align-items: center;
-}
-
-.account-section > .notice {
-  margin-bottom: var(--space-4);
-}
-
-.account-heading {
-  display: grid;
-  gap: var(--space-2);
-  min-width: 0;
-}
-
-.account-heading > h2:focus {
-  outline: none;
-}
-
-.account-heading > p {
-  color: var(--text-soft);
-  font-size: var(--size-ui);
-}
-
-.account-led {
+.account-state .led {
   width: 6px;
   height: 6px;
-  background: currentColor;
+  color: inherit;
+}
+
+.account-pending > .skeleton {
+  display: block;
+  height: 64px;
+  border-radius: 0;
+}
+
+.account-pending > .skeleton + .skeleton {
+  border-top: 1px solid var(--line);
+}
+
+.board-head > h2[tabindex="-1"]:focus {
+  outline: none;
 }
 
 .account-error {
   align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
+}
+
+.account-error > p {
+  flex: 1 1 12rem;
 }
 
 @media (max-width: 960px) {
   .account-layout {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .account-main {
-    grid-area: auto;
-  }
-}
-
-@media (max-width: 720px) {
-  .account-main {
-    gap: var(--space-8);
   }
 }

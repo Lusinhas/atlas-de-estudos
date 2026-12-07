@@ -9,9 +9,11 @@ interface Part {
   count?: number;
 }
 
+const records = (count: number) => `${count} ${count === 1 ? "registro" : "registros"}`;
+
 export function Transfer({ token }: { token: string }) {
   return (
-    <div className="editor-transfer">
+    <div className="board-stack">
       <Imports token={token} />
       <Exports token={token} />
     </div>
@@ -41,16 +43,15 @@ function Exports({ token }: { token: string }) {
   }
 
   return (
-    <section
-      className="window editor-transfer-panel"
-      aria-labelledby={`${panel}-title`}
-    >
-      <h2 className="window-title" id={`${panel}-title`}>
-        <Icon name="download" size={16} />
-        Exportar acervo
-      </h2>
-      <div className="window-body">
-        <p>Prepare volumes numerados e baixe-os na ordem indicada para restaurar.</p>
+    <section className="board" aria-labelledby={`${panel}-title`}>
+      <header className="board-head">
+        <h2 id={`${panel}-title`}>Exportar acervo</h2>
+        <p>Volumes TAR.GZ numerados</p>
+      </header>
+      <p className="board-row identity-lead">
+        Prepare volumes numerados e baixe-os na ordem indicada para restaurar.
+      </p>
+      <div className="board-row row-actions">
         <button
           ref={control}
           type="button"
@@ -68,14 +69,14 @@ function Exports({ token }: { token: string }) {
             <span aria-hidden={!action.pending}>Consultando volumes…</span>
           </span>
         </button>
-        <div
-          className="editor-transfer-results"
-          id={panel}
-          inert={!expanded}
-          data-expanded={expanded || undefined}
-        >
-          <div>{parts.length > 0 && <Volumes parts={parts} />}</div>
-        </div>
+      </div>
+      <div
+        className="editor-transfer-results"
+        id={panel}
+        inert={!expanded}
+        data-expanded={expanded || undefined}
+      >
+        <div>{parts.length > 0 && <Volumes parts={parts} />}</div>
       </div>
       <Toast {...action.notice} />
     </section>
@@ -84,13 +85,13 @@ function Exports({ token }: { token: string }) {
 
 function Volumes({ parts }: { parts: Part[] }) {
   return (
-    <ol className="list editor-transfer-volumes" aria-label="Volumes do acervo">
+    <ol className="editor-transfer-volumes" aria-label="Volumes do acervo">
       {parts.map((part) => (
         <li key={part.url}>
-          <a className="list-row" href={part.url} download={part.filename}>
+          <a className="editor-volume" href={part.url} download={part.filename}>
             <Icon name="download" size={16} />
             <span>{part.filename}</span>
-            {part.count != null && <small>{part.count} registros</small>}
+            {part.count != null && <small>{records(part.count)}</small>}
           </a>
         </li>
       ))}

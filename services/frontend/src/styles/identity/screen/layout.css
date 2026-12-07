@@ -1,0 +1,47 @@
+.identity-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.identity .masthead h1:focus {
+  outline: none;
+}
+
+.identity-content {
+  max-width: 48rem;
+}
+
+.identity-content > .identity-step {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.identity-switch {
+  color: var(--text-faint);
+}
+
+.identity-switch a {
+  font-weight: var(--weight-medium);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .identity-step {
+    animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
+  }
+
+  .identity-back svg {
+    transition: translate var(--duration-quick) var(--ease-out);
+  }
+
+  .identity-back:hover svg {
+    translate: calc(-1 * var(--space-1)) 0;
+  }
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .identity-back {
+    min-height: 44px;
+    margin-block: -12px;
+  }
+}

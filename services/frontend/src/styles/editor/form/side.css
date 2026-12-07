@@ -1,14 +1,3 @@
-.editor-record-side {
-  display: grid;
-  gap: var(--space-4);
-}
-
-.editor-status .window-body {
-  display: grid;
-  gap: var(--space-4);
-  padding: var(--space-4);
-}
-
 .editor-record-actions {
   display: grid;
   gap: var(--space-2);
@@ -16,29 +5,19 @@
 
 .editor-record-actions > .button {
   justify-content: flex-start;
+  width: 100%;
 }
 
 .editor-record-actions > .danger {
   margin-top: var(--space-3);
 }
 
-.editor-conflict {
-  align-items: flex-start;
-  animation: atlas-rise var(--duration-base) var(--ease-out);
-}
-
-.editor-conflict > svg {
-  color: var(--warning);
-}
-
-.editor-conflict > div {
-  display: grid;
+.editor-conflict > .row-note > div {
   justify-items: start;
-  gap: var(--space-2);
-  min-width: 0;
 }
 
 .editor-conflict h3 {
+  color: var(--text);
   font-size: var(--size-ui);
 }
 
@@ -71,8 +50,6 @@
 .editor-remote dt {
   color: var(--text-faint);
   font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
 }
 
 .editor-remote dd {
@@ -81,10 +58,14 @@
   white-space: pre-wrap;
 }
 
-@container editor-main (width < 52rem) {
+@media (max-width: 960px) {
   .editor-record-actions {
     display: flex;
     flex-wrap: wrap;
+  }
+
+  .editor-record-actions > .button {
+    width: auto;
   }
 
   .editor-record-actions > .danger {

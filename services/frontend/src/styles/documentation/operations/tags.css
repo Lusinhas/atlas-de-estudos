@@ -1,38 +1,46 @@
-#swagger-ui .opblock-tag-section {
-  margin-bottom: var(--space-2);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-  transition: border-color var(--duration-quick) var(--ease-out);
+#swagger-ui .opblock-tag a,
+#swagger-ui .opblock-tag span {
+  color: inherit;
 }
 
-#swagger-ui .opblock-tag-section.is-open {
-  border-color: var(--control-line);
+#swagger-ui main > .wrapper:first-child > section > div {
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+}
+
+#swagger-ui main > .wrapper:first-child > section > div > span {
+  display: block;
+}
+
+#swagger-ui main > .wrapper:first-child > section > div > span + span {
+  border-top: 1px solid var(--line);
+}
+
+#swagger-ui .opblock-tag-section {
+  margin: 0;
 }
 
 #swagger-ui .opblock-tag {
   gap: var(--space-3);
-  min-height: 3.25rem;
+  min-height: 52px;
   margin: 0;
   padding: 0 var(--space-2) 0 var(--space-5);
   border: 0;
-  border-radius: var(--radius-l);
+  border-radius: 0;
   color: var(--text);
-  font: var(--weight-strong) var(--size-lead) / 1.3 var(--font-text);
+  font: var(--weight-strong) var(--size-read) / 1.3 var(--font-text);
   transition: background-color var(--duration-quick) var(--ease-out);
 }
 
 #swagger-ui .opblock-tag:hover {
-  background: var(--raised);
+  background: var(--overlay);
 }
 
 #swagger-ui .opblock-tag-section.is-open > .opblock-tag {
   border-bottom: 1px solid var(--line);
-  border-radius: var(--radius-l) var(--radius-l) 0 0;
-}
-
-#swagger-ui .opblock-tag :is(a, span) {
-  color: inherit;
+  background: var(--raised);
 }
 
 #swagger-ui .opblock-tag small {
@@ -42,7 +50,9 @@
   font: 400 var(--size-small) / 1.45 var(--font-text);
 }
 
-#swagger-ui :is(.expand-operation, .opblock-control-arrow, .models-control) {
+#swagger-ui .expand-operation,
+#swagger-ui .opblock-control-arrow,
+#swagger-ui .models-control {
   display: grid;
   place-items: center;
   min-width: 2.5rem;
@@ -53,7 +63,9 @@
   background: none;
 }
 
-#swagger-ui :is(.expand-operation, .opblock-control-arrow, .models-control) svg {
+#swagger-ui .expand-operation svg,
+#swagger-ui .opblock-control-arrow svg,
+#swagger-ui .models-control svg {
   width: 16px;
   height: 16px;
   color: var(--text-faint);
@@ -61,5 +73,5 @@
 }
 
 #swagger-ui .opblock-tag-section > .no-margin {
-  padding: var(--space-3);
+  padding: 0;
 }

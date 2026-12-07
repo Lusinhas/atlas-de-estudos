@@ -1,0 +1,49 @@
+.identity-glyph {
+  display: grid;
+  flex: none;
+  place-items: center;
+  color: var(--blue-300);
+}
+
+.row-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.row-note > svg {
+  margin-top: 0.2em;
+  color: var(--info);
+}
+
+.row-note.success > svg {
+  color: var(--success);
+}
+
+.row-note.warning > svg {
+  color: var(--warning);
+}
+
+.row-note.danger {
+  background: var(--danger-surface);
+  color: var(--text);
+}
+
+.row-note.danger > svg {
+  color: var(--danger);
+}
+
+.row-note > div {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+@container board (width < 34rem) {
+  .row-note {
+    padding-inline: var(--space-4);
+  }
+}

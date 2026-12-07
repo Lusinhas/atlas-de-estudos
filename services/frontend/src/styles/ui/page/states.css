@@ -15,20 +15,85 @@
   image-rendering: pixelated;
 }
 
-.missing .masthead {
-  border-bottom: 0;
-}
-
-.missing h1::before {
-  content: "ERRO ";
+.missing .eyebrow.signal::before {
   color: var(--danger);
 }
 
-.missing[data-status="404"] h1::before {
-  content: "404 ";
+.missing[data-status="404"] .eyebrow.signal::before {
   color: var(--warning);
 }
 
-.missing .actions {
-  margin-top: var(--space-4);
+.missing-ways {
+  max-width: 48rem;
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+}
+
+.missing-ways > h2 {
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--sunken);
+}
+
+.missing-ways ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.missing-ways li + li {
+  border-top: 1px solid var(--line);
+}
+
+.missing-ways a {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 64px;
+  padding: var(--space-3) var(--space-5);
+  color: var(--text);
+  text-decoration: none;
+  transition: background-color var(--duration-quick) var(--ease-out);
+}
+
+.missing-ways a > svg {
+  justify-self: center;
+  color: var(--blue-300);
+}
+
+.missing-ways strong {
+  display: block;
+  font: var(--weight-strong) var(--size-body) / 1.4 var(--font-text);
+}
+
+.missing-ways small,
+.missing-ways a > svg:last-child {
+  display: block;
+  color: var(--text-faint);
+  font-size: var(--size-small);
+}
+
+.missing-ways a:hover {
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.missing-ways a:hover > svg,
+.missing-ways a:hover small {
+  color: var(--select-ink-soft);
+}
+
+.missing-ways a:focus-visible {
+  outline-offset: -3px;
+}
+
+@media (max-width: 720px) {
+  .missing-ways a {
+    grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+    gap: var(--space-3);
+    padding-inline: var(--space-4);
+  }
 }

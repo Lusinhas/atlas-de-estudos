@@ -14,20 +14,26 @@ export function Login() {
         description="Entre para revisar e publicar o material da plataforma."
         image="/art/sections/home-faq.png"
       />
-      <Action label="Entrar na administração" perform={signIn}>
-        <Field
-          label="Usuário"
-          name="usuario"
-          autoComplete="username"
-          autoCapitalize="none"
-          spellCheck={false}
-          required
-        />
-        <Secret name="senha" label="Senha" />
-      </Action>
-      <p className="editor-login-hint">
-        Estuda no Atlas? <a href="/entrar">Entre com a sua conta de estudante</a>.
-      </p>
+      <section className="board editor-login-board" aria-labelledby="team-heading">
+        <header className="board-head">
+          <h2 id="team-heading">Credenciais da equipe</h2>
+          <p>Usuário e senha</p>
+        </header>
+        <Action label="Entrar na administração" perform={signIn}>
+          <Field
+            label="Usuário"
+            name="usuario"
+            autoComplete="username"
+            autoCapitalize="none"
+            spellCheck={false}
+            required
+          />
+          <Secret name="senha" label="Senha" />
+        </Action>
+        <p className="board-row identity-switch">
+          Estuda no Atlas? <a href="/entrar">Entre com a sua conta de estudante</a>.
+        </p>
+      </section>
     </div>
   );
 }

@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { Action } from "~/features/identity/controls";
-import { Email } from "~/features/identity/screen/register";
+import { Action, Email } from "~/features/identity/controls";
 import { IdentityError, submit } from "~/features/identity/session";
 import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verification";
 
@@ -36,10 +35,16 @@ export function Recover({ available }: { available: boolean }) {
       senha.
     </RecoveryStatus>
   ) : (
-    <Action className="identity-form" label="Enviar link de recuperação" perform={send}>
-      <p className="identity-lead">Informe o e-mail usado para entrar no Atlas.</p>
-      <Email />
-    </Action>
+    <section className="board" aria-labelledby="recover-heading">
+      <header className="board-head">
+        <h2 id="recover-heading">Link de recuperação</h2>
+        <p>Válido por 15 minutos</p>
+      </header>
+      <Action label="Enviar link de recuperação" perform={send}>
+        <p className="identity-lead">Informe o e-mail usado para entrar no Atlas.</p>
+        <Email />
+      </Action>
+    </section>
   );
 }
 

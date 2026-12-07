@@ -12,7 +12,7 @@ interface SetupProps {
 export function SetupSteps({ method, removing, stage }: SetupProps) {
   if (stage === "passkey") {
     return (
-      <p className="notice" role="status">
+      <p className="row-note" role="status">
         <Icon name="key" size={16} />
         Confirme o acesso com a mesma passkey para ativá-la na sua conta.
       </p>
@@ -48,9 +48,9 @@ export function SetupSteps({ method, removing, stage }: SetupProps) {
 
 function Removal({ last }: { last: boolean }) {
   return (
-    <div className="notice danger">
+    <div className="row-note danger">
       <Icon name="alert" size={16} />
-      <div className="setup-warning">
+      <div>
         <p>
           Confirme a senha. A remoção exige uma verificação em duas etapas nos últimos
           cinco minutos.

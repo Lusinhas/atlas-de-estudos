@@ -5,10 +5,10 @@ import {
   request,
   useAction,
 } from "~/features/editor/session";
-import { RichText } from "~/ui/content";
-import { Icon, Toast } from "~/ui/elements";
+import { Toast } from "~/ui/elements";
 import { Current } from "./current";
-import { HintSteps } from "./steps";
+import { Statement } from "./statement";
+import { Commands, HintSteps } from "./steps";
 
 export function Hints({ state }: { state: EditorState }) {
   const action = useAction();
@@ -45,48 +45,32 @@ export function Hints({ state }: { state: EditorState }) {
 
   return (
     <div className="hint-sheet">
-      <section className="window hint-reference" aria-labelledby="hint-statement">
-        <h2 className="window-title" id="hint-statement">
-          Enunciado
-          {number != null && <span className="tag">Questão {String(number)}</span>}
-        </h2>
-        <div className="window-body">
-          <RichText value={state.item?.statement} />
-        </div>
-      </section>
-      <form className="editor-form hint-writing" method="post" onSubmit={save}>
-        <HintSteps hints={state.item?.hints} />
-        {remote && (
-          <Current
-            remote={remote}
-            adopt={() => {
-              setRevision(remote.revision);
-              setRemote(undefined);
-            }}
-          />
-        )}
-        <div className="hint-actions">
-          <button
-            className="button primary"
-            type="submit"
-            disabled={action.pending || !!remote}
-          >
-            <Icon name="save" size={16} />
-            Salvar pistas
-          </button>
-          <a
-            className="button quiet"
-            href="/admin/questoes"
-            aria-label="Voltar às questões"
-          >
-            <Icon name="back" size={16} />
-            <span>
-              Voltar<span className="hint-destination"> às questões</span>
-            </span>
-          </a>
+      <form
+        className="board"
+        method="post"
+        aria-labelledby="hint-heading"
+        onSubmit={save}
+      >
+        <header className="board-head">
+          <h2 id="hint-heading">Pistas da questão</h2>
+          <p>Até 500 caracteres por pista</p>
+        </header>
+        <div className="field-rows">
+          <HintSteps hints={state.item?.hints} />
+          {remote && (
+            <Current
+              remote={remote}
+              adopt={() => {
+                setRevision(remote.revision);
+                setRemote(undefined);
+              }}
+            />
+          )}
+          <Commands blocked={action.pending || !!remote} />
         </div>
         <Toast {...action.notice} />
       </form>
+      <Statement statement={state.item?.statement} number={number} />
     </div>
   );
 }

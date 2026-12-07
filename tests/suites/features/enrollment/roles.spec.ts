@@ -15,18 +15,14 @@ test("o editor criado pela administração entra no painel com a sessão de estu
   try {
     await signInManager(page, site);
     await page.goto(`${site.origin}/admin/estudantes`);
-    const form = page
-      .locator("section")
-      .filter({
-        has: page.getByRole("heading", {
-          name: "Criar conta de estudante",
-          exact: true,
-        }),
-      })
-      .getByRole("button", { name: "Criar conta", exact: true });
-    await page.getByLabel("E-mail", { exact: true }).fill(email);
-    await page.getByLabel("Senha", { exact: true }).fill(password);
-    await page.getByLabel("Cargo", { exact: true }).first().selectOption("editor");
+    const creation = page.getByRole("region", {
+      name: "Criar conta de estudante",
+      exact: true,
+    });
+    const form = creation.getByRole("button", { name: "Criar conta", exact: true });
+    await creation.getByLabel("E-mail", { exact: true }).fill(email);
+    await creation.getByLabel("Senha", { exact: true }).fill(password);
+    await creation.getByLabel("Cargo", { exact: true }).selectOption("editor");
     await Promise.all([page.waitForNavigation(), form.click()]);
     await expect(page.getByRole("heading", { name: email })).toBeVisible();
     await page.goto(`${site.origin}/conta`);

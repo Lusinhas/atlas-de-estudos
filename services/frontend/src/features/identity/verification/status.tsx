@@ -6,6 +6,7 @@ type Tone = "success" | "warning" | "danger";
 interface StatusProps {
   heading: string;
   tone: Tone;
+  actions?: ReactNode;
   children: ReactNode;
 }
 
@@ -15,17 +16,20 @@ const marks: Record<Tone, string> = {
   danger: "error",
 };
 
-export function RecoveryStatus({ heading, tone, children }: StatusProps) {
+export function RecoveryStatus({ heading, tone, actions, children }: StatusProps) {
   return (
-    <div
-      className={`notice ${tone} recovery-status identity-step`}
-      role={tone === "success" ? "status" : "alert"}
-    >
-      <Icon name={marks[tone]} size={16} />
-      <div>
-        <h2>{heading}</h2>
-        <p>{children}</p>
+    <div className="board identity-step">
+      <div
+        className={`row-note ${tone} recovery-status`}
+        role={tone === "success" ? "status" : "alert"}
+      >
+        <Icon name={marks[tone]} size={16} />
+        <div>
+          <h2>{heading}</h2>
+          <p>{children}</p>
+        </div>
       </div>
+      {actions && <div className="board-row row-actions">{actions}</div>}
     </div>
   );
 }

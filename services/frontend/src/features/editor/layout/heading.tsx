@@ -14,17 +14,6 @@ const creatable = new Set<string>(collections);
 const hints = "Prepare a ajuda que o estudante poderá abrir durante a resolução.";
 
 export function Actions({ state }: { state: EditorState }) {
-  if (state.section === "estudantes") {
-    return (
-      <div className="actions">
-        <a className="button" href="#estudantes">
-          <Icon name="down" size={16} />
-          Ver contas de estudantes
-        </a>
-      </div>
-    );
-  }
-
   return creatable.has(state.section) && !state.id ? (
     <div className="actions">
       <a className="button primary" href={`/admin/${state.section}/novo`}>
@@ -46,15 +35,25 @@ export function intro(state: EditorState, key?: Section) {
   if (!key) {
     const description = "Altere a senha usada para entrar na administração.";
 
-    return { title: "Conta editorial", eyebrow: "Área editorial", description };
+    return {
+      title: "Conta editorial",
+      eyebrow: "Área editorial",
+      description,
+      area: undefined,
+    };
   }
 
   const [title, , summary] = sections[key];
-  const record = state.item && recordDisplay(key, state.item).title;
-  const fresh = "Preencha os campos do novo registro.";
-  const description = state.id ? record || fresh : summary;
 
-  return { title, eyebrow: group(key), description, area: areas[key] };
+  if (!state.id) {
+    return { title, eyebrow: group(key), description: summary, area: areas[key] };
+  }
+
+  const record = state.item && recordDisplay(key, state.item).title;
+  const description = record ? undefined : "Preencha os campos do novo registro.";
+  const heading = record || (state.item ? "Editar registro" : "Novo registro");
+
+  return { title: heading, eyebrow: title, description, area: areas[key] };
 }
 
 function group(key: Section) {

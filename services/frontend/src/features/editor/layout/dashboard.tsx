@@ -13,8 +13,10 @@ export function Dashboard({ state }: { state: EditorState }) {
         description="Administre os conteúdos e as publicações do Atlas."
         image="/art/sections/home-faq.png"
       />
-      <EditorDirectory state={state} />
-      <EditorAccount state={state} />
+      <div className="board-stack">
+        <EditorDirectory state={state} />
+        <EditorAccount state={state} />
+      </div>
     </div>
   );
 }

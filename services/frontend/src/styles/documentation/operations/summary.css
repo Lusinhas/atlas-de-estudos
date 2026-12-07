@@ -1,15 +1,15 @@
 #swagger-ui .opblock {
   --method: var(--blue-300);
-  margin: 0 0 var(--space-2);
-  border: 1px solid var(--line-strong);
+  margin: 0;
+  border: 0;
   border-left: 3px solid var(--method);
-  border-radius: var(--radius-m);
-  background: var(--sunken);
+  border-radius: 0;
+  background: var(--surface);
   box-shadow: none;
 }
 
-#swagger-ui .operation-tag-content > span:last-child > .opblock {
-  margin-bottom: 0;
+#swagger-ui .operation-tag-content > span + span > .opblock {
+  border-top: 1px solid var(--line);
 }
 
 #swagger-ui .opblock.opblock-get {
@@ -39,17 +39,22 @@
 #swagger-ui .opblock .opblock-summary {
   align-items: center;
   gap: var(--space-2);
-  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-1);
+  min-height: 52px;
+  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-3);
   border: 0;
   transition: background-color var(--duration-quick) var(--ease-out);
 }
 
 #swagger-ui .opblock .opblock-summary:hover {
-  background: var(--surface);
+  background: var(--raised);
 }
 
 #swagger-ui .opblock.is-open .opblock-summary {
   border-bottom: 1px solid var(--line);
+}
+
+#swagger-ui .opblock .opblock-body {
+  background: var(--sunken);
 }
 
 #swagger-ui .opblock .opblock-summary-control {
@@ -66,7 +71,6 @@
   background: var(--method);
   color: var(--canvas);
   font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
-  letter-spacing: 0.06em;
   text-align: center;
   text-shadow: none;
 }

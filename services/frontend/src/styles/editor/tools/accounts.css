@@ -1,21 +1,17 @@
-.access-directory {
-  scroll-margin-top: var(--space-4);
-}
-
-.access-directory > .window-body {
-  display: grid;
-  gap: var(--space-5);
-}
-
 .access-accounts {
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
+.access-accounts > li + li {
+  border-top: 1px solid var(--line);
+}
+
 .access-account {
   display: grid;
-  gap: var(--space-2);
-  padding: var(--space-4) var(--space-5);
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-5);
 }
 
 .access-identity {
@@ -26,7 +22,7 @@
 }
 
 .access-identity h3 {
-  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-text);
+  font: var(--weight-strong) var(--size-body) / 1.35 var(--font-text);
   overflow-wrap: anywhere;
 }
 
@@ -60,11 +56,17 @@
   transform: rotate(180deg);
 }
 
-.access-edit .editor-form {
-  max-width: 28rem;
-  margin-top: var(--space-2);
-  padding: var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-m);
-  background: var(--sunken);
+.access-edit .field-rows {
+  margin: var(--space-2) calc(-1 * var(--space-5)) calc(-1 * var(--space-3));
+  border-top: 1px solid var(--line);
+}
+
+@container board (width < 34rem) {
+  .access-account {
+    padding-inline: var(--space-4);
+  }
+
+  .access-edit .field-rows {
+    margin-inline: calc(-1 * var(--space-4));
+  }
 }

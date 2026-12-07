@@ -151,8 +151,8 @@ test("o proxy preserva a resposta do backend e o SSR conserva o identificador da
   expect(document.headers.get("x-request-id")).toBe(documentId);
   expect(document.headers.get("content-type")).toContain("text/html");
   const body = await document.text();
-  expect(body).toContain('href="https://atlas.example/busca?busca=texto"');
-  expect(body).toContain(">Tentar novamente</a>");
+  const link = /<a href="https:\/\/atlas\.example\/busca\?busca=texto"[^>]*>.*?<\/a>/su;
+  expect(body.match(link)?.[0]).toContain(">Tentar novamente</strong>");
 
   expect(log).not.toHaveBeenCalled();
 });

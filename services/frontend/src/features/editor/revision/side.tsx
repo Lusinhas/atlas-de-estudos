@@ -39,11 +39,11 @@ export function Status({ resource, baseline, fields }: StatusProps) {
   }
 
   return (
-    <section className="window editor-status" aria-labelledby={id}>
-      <h3 className="window-title" id={id}>
+    <section className="board" aria-labelledby={id}>
+      <h3 className="board-title" id={id}>
         Situação do registro
       </h3>
-      <div className="window-body">
+      <div className="field-rows">
         {tags.length > 0 && (
           <p className="chips">
             {tags.map((tag) => (
@@ -64,22 +64,27 @@ export function Commands(props: CommandsProps) {
   const { editing, pending, blocked, back, hints, remove } = props;
 
   return (
-    <div className="editor-record-actions">
-      <button className="button primary" type="submit" disabled={pending || blocked}>
-        <Icon name="save" size={16} />
-        {editing ? "Salvar registro" : "Criar registro"}
-      </button>
-      {hints && (
-        <a className="button" href={hints}>
-          <Icon name="note" size={16} />
-          Editar pistas
+    <section className="board" aria-labelledby="editor-commands">
+      <h3 className="board-title" id="editor-commands">
+        Ações do registro
+      </h3>
+      <div className="board-row editor-record-actions">
+        <button className="button primary" type="submit" disabled={pending || blocked}>
+          <Icon name="save" size={16} />
+          {editing ? "Salvar registro" : "Criar registro"}
+        </button>
+        {hints && (
+          <a className="button" href={hints}>
+            <Icon name="note" size={16} />
+            Editar pistas
+          </a>
+        )}
+        <a className="button quiet" href={back}>
+          <Icon name="back" size={16} />
+          Voltar à coleção
         </a>
-      )}
-      <a className="button quiet" href={back}>
-        <Icon name="back" size={16} />
-        Voltar à coleção
-      </a>
-      {editing && <Remove pending={pending} confirm={remove} />}
-    </div>
+        {editing && <Remove pending={pending} confirm={remove} />}
+      </div>
+    </section>
   );
 }

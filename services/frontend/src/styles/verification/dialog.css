@@ -3,12 +3,18 @@
     env(safe-area-inset-top),
     clamp(var(--space-4), 8dvh, var(--space-16))
   );
+  container: board / inline-size;
   inset: 0 0 auto;
-  width: min(34rem, 100vw - 2 * var(--space-4));
+  width: min(36rem, 100vw - 2 * var(--space-4));
   max-width: none;
   max-height: calc(100dvh - var(--dialog-top) - var(--space-4));
   margin: var(--dialog-top) auto 0;
+  padding: 0;
   overflow: auto;
+}
+
+.account-dialog > * + * {
+  border-top: 1px solid var(--line-strong);
 }
 
 .account-dialog[data-closing] {
@@ -26,10 +32,9 @@
 }
 
 .account-dialog-heading {
-  display: flex;
-  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
   gap: var(--space-3);
-  margin-bottom: var(--space-5);
 }
 
 .account-dialog-heading > h2 {
@@ -42,32 +47,16 @@
 }
 
 .account-dialog[data-tone="danger"] .account-dialog-heading .identity-glyph {
-  border-color: var(--danger-line);
-  background: var(--danger-surface);
   color: var(--danger);
 }
 
-.setup-warning {
-  display: grid;
-  gap: var(--space-2);
-}
-
-.identity-actions {
-  display: flex;
-  flex-wrap: wrap;
+.account-dialog .field-rows > .row-actions {
   justify-content: flex-end;
-  gap: var(--space-3);
-  margin-top: var(--space-1);
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--line);
+  padding-left: var(--space-5);
 }
 
-@media (max-width: 480px) {
-  .account-dialog {
-    padding: var(--space-5);
-  }
-
-  .identity-actions > .button {
-    flex: 1 1 auto;
+@container board (width < 34rem) {
+  .account-dialog .field-rows > .row-actions {
+    padding-left: var(--space-4);
   }
 }

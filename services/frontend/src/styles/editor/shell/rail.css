@@ -3,6 +3,7 @@
   inset: 0;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: inherit;
   padding: inherit;
   border-radius: inherit;
@@ -13,6 +14,10 @@
   user-select: none;
 }
 
+.editor-nav-mark > svg {
+  color: var(--select-ink);
+}
+
 .editor-nav-links:not([data-painted]) a:not([aria-current="page"]) > .editor-nav-mark {
   display: none;
 }
@@ -20,34 +25,6 @@
 @media (prefers-reduced-motion: no-preference) {
   .editor-nav-links[data-moving] .editor-nav-mark {
     transition: clip-path var(--duration-slow) var(--ease-out);
-  }
-}
-
-@media (max-width: 960px) {
-  .editor-nav {
-    border: 1px solid var(--line-strong);
-    border-radius: var(--radius-l);
-    background: var(--surface);
-  }
-
-  .editor-nav-title,
-  .editor-nav-group {
-    display: none;
-  }
-
-  .editor-nav-links {
-    display: flex;
-    overflow-x: auto;
-    padding: 6px;
-    scroll-padding-inline: 6px;
-    scroll-snap-type: x proximity;
-    scrollbar-width: thin;
-  }
-
-  .editor-nav-links a {
-    flex: none;
-    min-height: var(--control-height);
-    scroll-snap-align: start;
   }
 }
 

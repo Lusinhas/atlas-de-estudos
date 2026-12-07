@@ -1,0 +1,77 @@
+.field-rows {
+  --label-column: 11rem;
+  --row-indent: calc(var(--label-column) + 2 * var(--space-5));
+  display: grid;
+  min-width: 0;
+}
+
+.field-rows > * {
+  padding: var(--space-4) var(--space-5);
+}
+
+.field-rows > .field,
+.row-group > .field {
+  display: grid;
+  grid-template-columns: var(--label-column, 11rem) minmax(0, 1fr);
+  align-items: start;
+  column-gap: var(--space-5);
+}
+
+.field-rows > .field > label,
+.row-group > .field > label {
+  grid-row: span 3;
+  margin: 0;
+  padding-top: calc((var(--control-height) - 1.3em) / 2);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.field-rows > .field > :not(label),
+.row-group > .field > :not(label) {
+  grid-column: 2;
+}
+
+.field-rows
+  :where(
+    input:not([type="checkbox"], [type="radio"], [type="file"]),
+    select,
+    textarea
+  ) {
+  width: 100%;
+}
+
+.field-rows:has(> .field) > :is(.row-actions, .row-indent) {
+  padding-left: var(--row-indent);
+}
+
+.identity-lead {
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+@container board (width < 34rem) {
+  .field-rows > * {
+    padding-inline: var(--space-4);
+  }
+
+  .field-rows > .field,
+  .row-group > .field {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .field-rows > .field > label,
+  .row-group > .field > label {
+    grid-row: auto;
+    margin-bottom: var(--space-2);
+    padding-top: 0;
+  }
+
+  .field-rows > .field > :not(label),
+  .row-group > .field > :not(label) {
+    grid-column: 1;
+  }
+
+  .field-rows:has(> .field) > :is(.row-actions, .row-indent) {
+    padding-left: var(--space-4);
+  }
+}

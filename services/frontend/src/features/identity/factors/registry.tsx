@@ -51,7 +51,7 @@ export function Registered({
   const totp = records.totp ? { label: "aplicativo autenticador", last } : undefined;
 
   return (
-    <ul className="list account-methods">
+    <ul className="account-methods">
       <li className="account-method">
         <span className="identity-glyph">
           <Icon name="phone" size={16} />
@@ -80,7 +80,7 @@ export function Registered({
 
 export function Pending() {
   return (
-    <div className="list account-methods account-pending">
+    <div className="account-pending">
       <span className="skeleton" />
       <span className="skeleton" />
       <p className="visually-hidden" role="status">

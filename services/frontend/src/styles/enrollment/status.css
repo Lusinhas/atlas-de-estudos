@@ -1,21 +1,30 @@
 .identity-recipient {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-m);
-  background: var(--sunken);
+  gap: var(--space-3);
   color: var(--text-soft);
-  font: var(--size-label) / 1.4 var(--font-ui);
   overflow-wrap: anywhere;
 }
 
 .identity-recipient svg {
+  flex: none;
   color: var(--blue-300);
 }
 
 .identity-recipient strong {
   color: var(--text);
   font-weight: var(--weight-medium);
+}
+
+.recovery-status h2 {
+  color: var(--text);
+}
+
+.recovery-status p {
+  color: var(--text-soft);
+}
+
+.recovery-progress {
+  color: var(--text-soft);
+  font: var(--size-label) / 1.4 var(--font-ui);
 }
