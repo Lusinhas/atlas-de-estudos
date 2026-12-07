@@ -25,11 +25,14 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 
 ## Navegação e busca
 
-O cabeçalho reúne marca, busca, caderno e sincronização na faixa superior, acima das seções de estudo. As seções têm destinos públicos em português e a faixa móvel conserva sua posição quando a seleção muda. Os atalhos continuam acessíveis pelo teclado, inclusive quando usam apenas ícones por falta de espaço.
+O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
 
-- [Cabeçalho](../../services/frontend/src/ui/header/header.tsx)
-- [Destinos das seções](../../services/frontend/src/ui/header/links.tsx)
-- [Posição da faixa móvel](../../services/frontend/src/ui/header/rail.ts)
+- [Cabeçalho](../../services/frontend/src/ui/header/view/header.tsx)
+- [Abas e atalhos](../../services/frontend/src/ui/header/view/links.tsx)
+- [Destinos das seções](../../services/frontend/src/ui/header/order/sections.ts)
+- [Deslizamento da seleção](../../services/frontend/src/ui/header/motion/marks.ts)
+- [Menu das telas estreitas](../../services/frontend/src/ui/header/motion/menu.ts)
+- [Transições da marca](../../services/frontend/src/styles/ui/transitions/marks.css)
 
 A busca recebe um termo, solicita os grupos de resultados públicos e prepara cartões por tipo de registro. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. Uma busca sem correspondências mostra um resultado vazio. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
 

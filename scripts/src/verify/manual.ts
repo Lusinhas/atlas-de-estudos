@@ -1,9 +1,10 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { basename, resolve } from "node:path";
 import { projectFiles } from "../origin/repository";
 
 const guide = "docs/agents";
 const leaf = /^\s*[-*] \[([^\]]+)\]\(([^)]+)\)\s+—\s+\S/gmu;
+const link = /\]\((\.\.?\/[^)#\s]+)(?:#[^)\s]*)?\)/gu;
 
 export function inventory() {
   const files = projectFiles(".github", "scripts", "services", "tests");
@@ -19,6 +20,8 @@ export function inventory() {
         issues.push(`${guide}/${name} precisa conferir a entrada ${target}.`);
       }
     }
+
+    issues.push(...brokenLinks(name, page));
   }
 
   for (const file of pending) {
@@ -26,4 +29,11 @@ export function inventory() {
   }
 
   return issues;
+}
+
+function brokenLinks(name: string, page: string) {
+  return [...page.matchAll(link)]
+    .map(([, target]) => target)
+    .filter((target) => !existsSync(resolve(guide, target)))
+    .map((target) => `${guide}/${name} aponta para ${target}, que não existe.`);
 }

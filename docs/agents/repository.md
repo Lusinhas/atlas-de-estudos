@@ -60,7 +60,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - **verify/**
       - [index.ts](../../scripts/src/verify/index.ts) — Aplica os verificadores às árvores dos serviços, scripts, testes e documentação.
       - [layout.ts](../../scripts/src/verify/layout.ts) — Confere profundidade, índices, nomes e diretórios de agrupamento. Detecta pastas versionáveis ao lado de suites/ na raiz dos testes.
-      - [manual.ts](../../scripts/src/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes.
+      - [manual.ts](../../scripts/src/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes e confere que todo link relativo desses mapas aponta para um arquivo existente.
       - [spacing.ts](../../scripts/src/verify/spacing.ts) — Encontra blocos de código e declarações que precisam do espaço previsto nas regras de legibilidade.
     - **workers/**
       - [index.ts](../../scripts/src/workers/index.ts) — Expõe a configuração, o monitoramento e a execução do Wrangler compartilhados pelos comandos.

@@ -32,7 +32,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes.
 - [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais.
-- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de Inter e Bricolage Grotesque e das respectivas licenças OFL.
+- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de IBM Plex Sans, IBM Plex Mono e Jersey 15 e das respectivas licenças OFL.
 - [stickers.tsv](../../services/frontend/scripts/assets/catalog/stickers.tsv) — Registra o caminho, a página da obra, a descrição e o SHA-256 de origem. As ilustrações convertidas incluem também o SHA-256 da variante WebP.
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
@@ -68,8 +68,8 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [index.ts](../../services/frontend/scripts/notices/index.ts) — Publica a licença do Atlas e agrupa os textos das dependências compartilhadas nos artefatos do navegador e do Worker.
 - [cache.ts](../../services/frontend/scripts/notices/cache.ts) — Obtém avisos de origens públicas permitidas e confere a integridade dos bytes antes de gravar ou reutilizar o cache local.
-- [sources.ts](../../services/frontend/scripts/notices/sources.ts) — Associa os avisos ausentes do Feather e dos pacotes Remark às revisões e aos hashes dos textos originais.
-- [packages.ts](../../services/frontend/scripts/notices/packages.ts) — Seleciona os pacotes que contribuíram bytes para os bundles do Bun, lê suas licenças e completa os avisos de Feather e remark.
+- [sources.ts](../../services/frontend/scripts/notices/sources.ts) — Associa os avisos ausentes dos pacotes Remark às revisões e aos hashes dos textos originais.
+- [packages.ts](../../services/frontend/scripts/notices/packages.ts) — Seleciona os pacotes que contribuíram bytes para os bundles do Bun, lê suas licenças e completa os avisos ausentes do remark.
 
 ## [tests/](../../services/frontend/tests/)
 
@@ -153,7 +153,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/worker/](../../services/frontend/tests/worker/)
 
-- [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de ícones e fórmulas.
+- [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de fórmulas.
 - [privacy.test.ts](../../services/frontend/tests/worker/privacy.test.ts) — Inspeciona os cookies encaminhados durante a renderização no servidor e limita o envio da sessão editorial ao painel.
 - [requests.ts](../../services/frontend/tests/worker/requests.ts) — Fornece requisições com marcadores aleatórios e serviços simulados com falha para os testes de privacidade e de monitoramento do Worker.
 - [runtime.test.ts](../../services/frontend/tests/worker/runtime.test.ts) — Testa a ativação explícita do monitoramento, a omissão de dados da requisição nos logs e o tratamento de erros de proxy, arquivos e renderização.
