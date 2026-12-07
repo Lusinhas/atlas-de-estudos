@@ -37,15 +37,16 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
 
-- [index.ts](../../services/frontend/scripts/assets/output/index.ts) — Grava cada recurso em `dist/` e encaminha os destinos WebP para a conversão de imagem adequada.
+- [index.ts](../../services/frontend/scripts/assets/output/index.ts) — Grava cada recurso em `dist/` e converte toda ilustração em arte pixelada, reaproveitando as variantes WebP registradas no cache.
 - [brand.ts](../../services/frontend/scripts/assets/output/brand.ts) — Renderiza o componente da marca em SVG para gerar o favicon utilizado pelo site.
-- [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Converte as ilustrações para WebP, redimensionando as artes de trilha e centralizando as demais sobre fundo transparente.
+- [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Reduz cada ilustração a uma grade de 128 px, ou 96 px nas trilhas, aplica o pontilhado da paleta do Atlas e grava WebP ou PNG sem perdas.
 - [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia o CSS e as fontes KaTeX e combina os avisos de nome reservado incorporados nos TTF com o texto completo da OFL.
 - [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Confere a versão e o hash do JavaScript, depois copia o Swagger UI, seus avisos oficiais e as licenças dos componentes para a documentação da API.
 
 #### [scripts/assets/raster/](../../services/frontend/scripts/assets/raster/)
 
-- [index.ts](../../services/frontend/scripts/assets/raster/index.ts) — Redimensiona a arte com alfa pré-multiplicado para preservar as bordas semitransparentes.
+- [index.ts](../../services/frontend/scripts/assets/raster/index.ts) — Redimensiona a arte com alfa pré-multiplicado para preservar as bordas semitransparentes e expõe o pontilhado.
+- [dither.ts](../../services/frontend/scripts/assets/raster/dither.ts) — Aproxima cada pixel da paleta do Atlas com a matriz de Bayer 4×4 e contorna a silhueta com um pixel escuro.
 - [lanczos.ts](../../services/frontend/scripts/assets/raster/lanczos.ts) — Aplica o filtro Lanczos de três lóbulos a um eixo e transpõe os pixels para a segunda passagem.
 
 #### [scripts/assets/swagger/](../../services/frontend/scripts/assets/swagger/)
@@ -54,13 +55,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [graph.ts](../../services/frontend/scripts/assets/swagger/graph.ts) — Relaciona os nomes do inventário às versões e dependências efetivamente usadas pelo bundle.
 - [sources.ts](../../services/frontend/scripts/assets/swagger/sources.ts) — Resolve fontes e integridade dos pacotes no lockfile oficial e limita as leituras simultâneas.
 - [archive.ts](../../services/frontend/scripts/assets/swagger/archive.ts) — Extrai os avisos e completa declarações abreviadas com as condições integrais da licença.
-
-#### [scripts/assets/typeface/](../../services/frontend/scripts/assets/typeface/)
-
-- [index.ts](../../services/frontend/scripts/assets/typeface/index.ts) — Produz Atlas Incisa a partir da matriz Bricolage Grotesque, aplicando os ajustes de contorno, métrica e nome e codificando o WOFF2.
-- [names.ts](../../services/frontend/scripts/assets/typeface/names.ts) — Reescreve os registros de identificação da tabela de nomes OpenType para a família Atlas Incisa.
-- [outlines.ts](../../services/frontend/scripts/assets/typeface/outlines.ts) — Ajusta pontos específicos dos contornos de letras como A, E, F e T usados na tipografia dos títulos.
-- [weights.ts](../../services/frontend/scripts/assets/typeface/weights.ts) — Define os pontos de apoio que interpolam a barra do T entre os pesos leve e pesado de Atlas Incisa.
 
 ### [scripts/bundle/](../../services/frontend/scripts/bundle/)
 

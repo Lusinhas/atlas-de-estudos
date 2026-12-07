@@ -1,3 +1,5 @@
+export { ditherArt } from "./dither";
+
 import { resizeColumns } from "./lanczos";
 
 export function resizeArt(

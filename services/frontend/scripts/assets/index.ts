@@ -2,7 +2,6 @@ import { AssetCache } from "./cache";
 import { type Asset, catalog } from "./catalog";
 import { credits } from "./catalog/credits";
 import { copyMath, copySwagger, emit, favicon } from "./output";
-import { incisa } from "./typeface";
 
 export async function assets(scope: "all" | "art" | "without-art" = "all") {
   const catalogFiles = await catalog();
@@ -40,10 +39,7 @@ export async function assets(scope: "all" | "art" | "without-art" = "all") {
 }
 
 async function materialize(file: Asset, cache: AssetCache) {
-  const bytes = await cache.read(file);
-  const content =
-    file.path === "fonts/incisa/latin.woff2" ? await incisa(bytes) : bytes;
-  await emit(file, content, cache);
+  await emit(file, await cache.read(file), cache);
 }
 
 function art(file: Asset) {

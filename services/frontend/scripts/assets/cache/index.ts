@@ -42,7 +42,7 @@ export class AssetCache {
   }
 
   async variant(source: string, hash: string, encode: () => Promise<Uint8Array>) {
-    const path = join(this.root, `webp-v1-${source}-${hash}`);
+    const path = join(this.root, `pixel-v1-${source}-${hash}`);
     const available = await verified(path, hash);
 
     if (available) {

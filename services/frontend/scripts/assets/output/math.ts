@@ -23,7 +23,7 @@ export async function copyMath() {
     }
   }
 
-  const ofl = await Bun.file("dist/fonts/incisa/OFL.txt").text();
+  const ofl = await Bun.file("dist/fonts/plex/OFL.txt").text();
   const start = ofl.indexOf("SIL OPEN FONT LICENSE Version 1.1");
 
   if (!names.size || start < 0) {

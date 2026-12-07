@@ -11,8 +11,9 @@ test("os avisos podem ser lidos com o backend indisponível", async () => {
   const files = [
     "/licenses.txt",
     "/math/fonts/OFL.txt",
-    "/fonts/inter/OFL.txt",
-    "/fonts/incisa/OFL.txt",
+    "/fonts/plex/OFL.txt",
+    "/fonts/mono/OFL.txt",
+    "/fonts/jersey/OFL.txt",
     "/art/credits.txt",
   ];
   const env = {

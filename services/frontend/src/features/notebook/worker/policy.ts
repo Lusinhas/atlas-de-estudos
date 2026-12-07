@@ -30,8 +30,10 @@ export const resources = [
   ...(typeof ATLAS_READER_MODULES === "undefined" ? ["/app.js"] : ATLAS_READER_MODULES),
   "/app.css",
   "/math/katex.min.css",
-  "/fonts/incisa/latin.woff2",
-  "/fonts/inter/normal.woff2",
+  "/fonts/plex/normal.woff2",
+  "/fonts/mono/regular.woff2",
+  "/fonts/mono/medium.woff2",
+  "/fonts/jersey/regular.woff2",
 ];
 
 export function readerUrl(id: string) {
