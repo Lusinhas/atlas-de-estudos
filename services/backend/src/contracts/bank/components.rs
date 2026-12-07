@@ -16,7 +16,9 @@ pub(super) fn register(doc: &mut Contract) {
                 "shortName": {"type": "string"},
                 "year": {"type": "integer"},
                 "questionCount": {"type": "integer"},
-                "area": {"type": "string"}
+                "area": {"type": "string"},
+                "icon": optional("Icon"),
+                "category": optional("Category")
             }
         }
     });

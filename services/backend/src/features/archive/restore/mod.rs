@@ -1,7 +1,7 @@
 mod children;
-mod mutation;
+pub(crate) mod mutation;
 mod normalize;
 
 pub(super) use children::children;
-pub(super) use mutation::upsert;
-pub(super) use normalize::normalize;
+pub(crate) use mutation::{Command, upsert};
+pub(crate) use normalize::normalize;

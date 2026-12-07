@@ -34,6 +34,10 @@ export async function publishOtherCourse(site: Site) {
   const db = await site.host.getD1Database("DB", "atlas-backend");
   await db.batch([
     db.prepare(`
+      INSERT INTO areas (id, slug, name, position, created_at)
+      VALUES ('natureza', 'natureza', 'Ciências da Natureza', 4, CURRENT_TIMESTAMP)
+    `),
+    db.prepare(`
       INSERT INTO courses (id, slug, title, area, description, created_at)
       VALUES (
           'fisica', 'fisica', 'Física', 'natureza', 'Movimento e energia.',

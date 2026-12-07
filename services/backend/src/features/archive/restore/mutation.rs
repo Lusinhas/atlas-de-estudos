@@ -1,8 +1,11 @@
+use serde_json::{Value, json};
+use worker::D1PreparedStatement;
+
 use crate::features::archive::format::Table;
 use crate::platform::store::Db;
 use crate::transport::response::Result;
-use serde_json::{Value, json};
-use worker::D1PreparedStatement;
+
+pub type Command = (String, Vec<Value>);
 
 pub fn upsert(
     db: &Db,
@@ -10,70 +13,67 @@ pub fn upsert(
     row: &Value,
     location: Option<&str>,
 ) -> Result<Vec<D1PreparedStatement>> {
+    commands(t, row, location)
+        .iter()
+        .map(|(sql, args)| db.sql(sql, args))
+        .collect()
+}
+
+pub fn commands(t: Table, row: &Value, location: Option<&str>) -> Vec<Command> {
+    let cols = columns(t, row, location.is_some());
+    let keys = t.keys.split(',').collect::<Vec<_>>();
+    let value = |c: &&str| match *c {
+        "object_key" => json!(location),
+        name => row[name].clone(),
+    };
+    let bind = |names: &[&str]| names.iter().chain(&keys).map(value).collect();
+    let condition = assign(&keys, " AND ");
+    let updates = cols
+        .iter()
+        .filter(|c| !keys.contains(c))
+        .copied()
+        .collect::<Vec<_>>();
+    let mut writes = vec![];
+
+    if !updates.is_empty() {
+        let fields = assign(&updates, ",");
+        let sql = format!("UPDATE {} SET {fields} WHERE {condition}", t.name);
+        writes.push((sql, bind(&updates)));
+    }
+
+    writes.push((insert(t, &cols, &condition), bind(&cols)));
+    writes
+}
+
+fn columns(t: Table, row: &Value, located: bool) -> Vec<&'static str> {
     let mut cols = t
         .columns
         .split_whitespace()
         .filter(|c| row.get(c).is_some())
         .collect::<Vec<_>>();
 
-    if location.is_some() {
+    if located {
         cols.push("object_key");
     }
 
-    let value = |c: &str| {
-        if c == "object_key" {
-            json!(location)
-        } else {
-            row[c].clone()
-        }
-    };
-    let keys = t.keys.split(',').collect::<Vec<_>>();
-    let condition = keys
+    cols
+}
+
+fn assign(columns: &[&str], separator: &str) -> String {
+    columns
         .iter()
         .map(|c| format!("{c}=?"))
         .collect::<Vec<_>>()
-        .join(" AND ");
-    let mut writes = vec![];
-    let updates = cols
-        .iter()
-        .filter(|c| !keys.contains(c))
-        .copied()
-        .collect::<Vec<_>>();
+        .join(separator)
+}
 
-    if !updates.is_empty() {
-        let fields = updates
-            .iter()
-            .map(|c| format!("{c}=?"))
-            .collect::<Vec<_>>()
-            .join(",");
-        let args = updates
-            .iter()
-            .chain(keys.iter())
-            .map(|c| value(c))
-            .collect::<Vec<_>>();
-
-        writes.push(db.sql(
-            &format!("UPDATE {} SET {fields} WHERE {condition}", t.name),
-            &args,
-        )?);
-    }
-
-    let args = cols
-        .iter()
-        .chain(keys.iter())
-        .map(|c| value(c))
-        .collect::<Vec<_>>();
-    let params = vec!["?"; cols.len()].join(",");
-    let names = cols.join(",");
-
-    writes.push(db.sql(
-        &format!(
-            "INSERT INTO {} ({names}) SELECT {params} WHERE NOT
+fn insert(t: Table, cols: &[&str], condition: &str) -> String {
+    format!(
+        "INSERT INTO {} ({}) SELECT {} WHERE NOT
         EXISTS (SELECT 1 FROM {} WHERE {condition})",
-            t.name, t.name
-        ),
-        &args,
-    )?);
-
-    Ok(writes)
+        t.name,
+        cols.join(","),
+        vec!["?"; cols.len()].join(","),
+        t.name
+    )
 }

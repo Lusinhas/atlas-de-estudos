@@ -81,5 +81,6 @@ export async function importVolume(
     ok: true,
     revision,
     imported: { [volume.section]: volume.count },
+    createdAreas: [],
   });
 }

@@ -99,7 +99,7 @@ impl Site {
         self.send(request, headers, body)
     }
 
-    fn send(
+    pub(super) fn send(
         &self,
         mut request: ureq::http::request::Builder,
         headers: &[(&str, &str)],

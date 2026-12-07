@@ -1,7 +1,8 @@
-use super::{Section, camel, flatten};
-use crate::transport::response::{Failure, Result};
 use serde_json::{Value, json};
 use std::collections::BTreeMap;
+
+use super::{Section, camel, columns, flatten};
+use crate::transport::response::{Failure, Result};
 
 pub fn values(
     s: Section,
@@ -12,70 +13,58 @@ pub fn values(
     let mut map = BTreeMap::new();
 
     for column in s.columns.split_whitespace() {
-        let Some(value) = obj.get(&camel(column)) else {
-            continue;
-        };
-        validate(column, value, s)?;
-        map.insert(column.to_string(), value.clone());
+        if let Some(value) = obj.get(&camel(column)) {
+            columns::validate(column, value, s)?;
+            map.insert(column.to_string(), stored(column, value));
+        }
     }
 
     if old.is_none() {
-        for column in s.required.split_whitespace() {
-            if !map.contains_key(column) {
-                return Err(Failure::input());
-            }
-        }
-
-        for (col, default) in [("metadata", json!({})), ("context", json!([]))] {
-            if s.columns.split_whitespace().any(|c| c == col) {
-                map.entry(col.to_string()).or_insert(default);
-            }
-        }
+        complete(s, &mut map)?;
     }
 
-    if let Some(v) = map.get("statement") {
-        map.insert("statement_text".into(), json!(flatten(v)));
-    }
-
-    if let Some(v) = map.get("content") {
-        map.insert("search_text".into(), json!(flatten(v)));
-    }
-
+    derive(&mut map);
     Ok(map)
 }
 
-fn validate(col: &str, value: &Value, s: Section) -> Result<()> {
-    if value.is_null() && !s.required.split_whitespace().any(|c| c == col) {
-        return Ok(());
+fn complete(s: Section, map: &mut BTreeMap<String, Value>) -> Result<()> {
+    if s.required
+        .split_whitespace()
+        .any(|column| !map.contains_key(column))
+    {
+        return Err(Failure::input());
     }
 
-    let valid = match col {
-        "year" => value.as_u64().is_some_and(|n| (1800..=2500).contains(&n)),
-        "number" => value.as_u64().is_some_and(|n| n > 0 && n <= 100000),
-        "page" | "reading_minutes" | "position" => {
-            value.as_u64().is_some_and(|n| n <= 100000)
+    for (column, default) in [("metadata", json!({})), ("context", json!([]))] {
+        if s.columns.split_whitespace().any(|c| c == column) {
+            map.entry(column.to_string()).or_insert(default);
         }
-        "context" | "content" | "statement" => value.is_array(),
-        "metadata" => value.is_object(),
-        "slug" => value.as_str().is_some_and(|v| {
-            !v.is_empty()
-                && v.len() <= 256
-                && v.bytes()
-                    .all(|b| b.is_ascii_alphanumeric() || b == b'-' || b == b'_')
-        }),
-        "published_at" => value.as_str().is_some_and(|v| {
-            time::OffsetDateTime::parse(
-                v,
-                &time::format_description::well_known::Rfc3339,
-            )
-            .is_ok()
-        }),
-        _ => value.as_str().is_some_and(|v| {
-            v.len() <= 16000
-                && (!s.required.split_whitespace().any(|c| c == col)
-                    || !v.trim().is_empty())
-        }),
+    }
+
+    Ok(())
+}
+
+fn derive(map: &mut BTreeMap<String, Value>) {
+    for (source, target) in
+        [("statement", "statement_text"), ("content", "search_text")]
+    {
+        if let Some(text) = map.get(source).map(flatten) {
+            map.insert(target.into(), json!(text));
+        }
+    }
+}
+
+fn stored(column: &str, value: &Value) -> Value {
+    let fallback = match column {
+        "description" => json!(""),
+        "level" => json!("livre"),
+        "position" => json!(0),
+        _ => Value::Null,
     };
 
-    if valid { Ok(()) } else { Err(Failure::input()) }
+    if value.is_null() {
+        fallback
+    } else {
+        value.clone()
+    }
 }

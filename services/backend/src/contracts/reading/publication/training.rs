@@ -13,11 +13,21 @@ pub(super) fn register(doc: &mut Contract) {
     training["description"] = json!({"type": ["string", "null"]});
     training["area"] = json!({"type": ["string", "null"]});
     training["cover"] = optional("Asset");
+    training["icon"] = optional("Icon");
+    training["category"] = optional("Category");
 
     doc.schema(
         "Training",
         object(
-            &["id", "slug", "title", "stageCount", "itemCount"],
+            &[
+                "id",
+                "slug",
+                "title",
+                "stageCount",
+                "itemCount",
+                "icon",
+                "category",
+            ],
             training,
         ),
     );

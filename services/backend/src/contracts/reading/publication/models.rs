@@ -7,8 +7,13 @@ pub(super) fn register(doc: &mut Contract) {
     let mut course = fields(&["id", "slug", "title", "area"], &["position"], &[]);
     course["description"] = json!({"type": ["string", "null"]});
     course["cover"] = optional("Asset");
+    course["icon"] = optional("Icon");
+    course["category"] = optional("Category");
 
-    doc.schema("Course", object(&["id", "slug", "title"], course));
+    doc.schema(
+        "Course",
+        object(&["id", "slug", "title", "icon", "category"], course),
+    );
     let mut lesson = fields(
         &[
             "id",
@@ -49,7 +54,7 @@ pub(super) fn register(doc: &mut Contract) {
                 "facets": object(
                     &[],
                     json!({
-                        "areas": array("UnknownObject"),
+                        "areas": array("AreaFacet"),
                         "courses": array("Course"),
                         "kinds": array("UnknownObject")
                     })

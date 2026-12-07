@@ -1,10 +1,13 @@
 use axum::extract::{Path, Request, State};
-use serde_json::json;
+use serde_json::{Value, json};
+use worker::D1PreparedStatement;
 
 use crate::features::account::authorize;
 use crate::features::editor::{
-    fields, media,
+    fields::Section,
+    media,
     records::{read, review},
+    relations,
 };
 use crate::platform::store::Db;
 use crate::transport::response::{Result, reply};
@@ -19,24 +22,16 @@ pub async fn remove(
     let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
     let record = read::detail(&db, section, &id).await?;
+
+    relations::release(&db, section.name, &id).await?;
+
     let args = [json!(id)];
     let mut writes = vec![
         review::guard(&db, section.name, &id, &record, &record)?,
-        fields::removable(&db, section.name, &id)?,
+        relations::removable(&db, section.name, &id)?,
     ];
 
-    if section.name == "assets" {
-        writes.extend(media::retire(&db, &id, &record).await?);
-    }
-
-    if section.name == "questions" {
-        for table in ["question_choices", "question_solutions"] {
-            writes.push(
-                db.sql(&format!("DELETE FROM {table} WHERE question_id=?"), &args)?,
-            );
-        }
-    }
-
+    writes.extend(dependents(&db, section, &id, &record).await?);
     writes.push(db.sql(&format!("DELETE FROM {} WHERE id=?", section.table), &args)?);
     writes.push(db.sql(
         "DELETE FROM editorial_revisions WHERE resource=? AND id=?",
@@ -46,4 +41,29 @@ pub async fn remove(
     db.commit(writes).await?;
 
     Ok(reply(200, json!({ "ok": true, "id": id })))
+}
+
+async fn dependents(
+    db: &Db,
+    section: Section,
+    id: &str,
+    record: &Value,
+) -> Result<Vec<D1PreparedStatement>> {
+    match section.name {
+        "assets" => media::retire(db, id, record).await,
+        "questions" => ["question_choices", "question_solutions"]
+            .iter()
+            .map(|table| {
+                db.sql(
+                    &format!("DELETE FROM {table} WHERE question_id=?"),
+                    &[json!(id)],
+                )
+            })
+            .collect(),
+        "courses" => Ok(vec![db.sql(
+            "DELETE FROM course_study_orders WHERE course_slug=?",
+            std::slice::from_ref(&record["slug"]),
+        )?]),
+        _ => Ok(vec![]),
+    }
 }

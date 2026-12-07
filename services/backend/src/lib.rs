@@ -6,3 +6,7 @@ pub mod transport;
 #[cfg(test)]
 #[path = "../tests/editorial/mod.rs"]
 mod editorial_tests;
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+#[path = "../tests/curriculum/mod.rs"]
+mod curriculum_tests;

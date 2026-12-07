@@ -1,6 +1,7 @@
 mod catalog;
 pub(crate) mod format;
-mod restore;
+pub(crate) mod intake;
+pub(crate) mod restore;
 mod store;
 
 use axum::routing::{get, post};

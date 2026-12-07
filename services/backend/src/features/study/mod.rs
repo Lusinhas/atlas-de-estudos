@@ -1,5 +1,6 @@
 use axum::{Router, routing::get};
 
+pub mod facets;
 pub mod reading;
 pub mod training;
 

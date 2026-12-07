@@ -17,6 +17,7 @@ pub(super) fn verify(site: &Site, doc: &Value) {
         ("/api/repertoires", "/api/repertoires", 200),
         ("/api/offline", "/api/offline", 200),
         ("/api/training", "/api/training", 200),
+        ("/api/courses/matematica", "/api/courses/{slug}", 200),
         ("/api/reviews", "/api/reviews", 200),
         ("/api/simulations", "/api/simulations", 200),
         ("/api/questions?page=1&pageSize=1", "/api/questions", 200),

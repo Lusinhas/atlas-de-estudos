@@ -21,9 +21,11 @@ pub async fn detail(db: &Store, slug: &str) -> Result<Value, crate::transport::E
                     (
                         SELECT json_object('id', id, 'key', key, 'url', url, 'alt', alt)
                         FROM atlas_asset
-                        WHERE id = c.cover_asset_id
-                    ) AS "@cover"
-                FROM courses c
+                        WHERE id = c._cover
+                    ) AS "@cover",
+                    icon AS "@icon",
+                    category AS "@category"
+                FROM atlas_course c
                 WHERE slug = ?
             "#,
             &[slug],

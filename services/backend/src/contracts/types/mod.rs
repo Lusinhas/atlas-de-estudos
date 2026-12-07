@@ -5,9 +5,11 @@ use super::Contract;
 pub(super) use super::common::{array, object, reference};
 pub(super) use records::{fields, items, nullable, optional, page};
 
+mod category;
 mod records;
 
 pub(super) fn register(doc: &mut Contract) {
+    category::register(doc);
     doc.schema("UnknownObject", json!({"type": "object"}));
     doc.schema(
         "OpenApiDocument",

@@ -4,10 +4,10 @@ use super::Navigation;
 use crate::platform::store::Store;
 use crate::transport::Error;
 
-pub(super) const STRATEGY_COURSE: &str = "estrategias-de-prova";
+pub(crate) const STRATEGY_COURSE: &str = "estrategias-de-prova";
 const ORDER: &str = "_coursePosition, _modulePosition, position, id";
 
-fn scope(strategy: bool) -> &'static str {
+pub(crate) fn scope(strategy: bool) -> &'static str {
     if strategy {
         "courseSlug = ?"
     } else {
@@ -64,41 +64,4 @@ pub async fn list(
 
     f.full_text(p, "lessons");
     db.list("atlas_lesson", &f, ORDER, page).await
-}
-
-pub async fn facets(db: &Store, strategy: bool) -> Result<Value, Error> {
-    let scope = scope(strategy);
-    let counts = |column: &str, label: &str| {
-        format!(
-            "SELECT {column} AS {label}, {column} AS value, count(*) AS count
-             FROM atlas_lesson
-             WHERE {scope}
-             GROUP BY {column}
-             ORDER BY {column}"
-        )
-    };
-    let courses = format!(
-        "SELECT c.id, c.slug, c.title, c.description, c.position, c.area,
-                count(*) AS count, coalesce(t.stageCount, 0) AS stageCount
-         FROM courses c
-         JOIN atlas_lesson l ON l.courseSlug = c.slug
-         LEFT JOIN atlas_track t ON t.slug = c.slug
-         WHERE {scope}
-         GROUP BY c.id
-         ORDER BY c.position, c.title"
-    );
-    let bindings = [STRATEGY_COURSE];
-    let [areas, kinds, courses] = db
-        .batch([
-            (&counts("_area", "area"), &bindings),
-            (&counts("kind", "kind"), &bindings),
-            (&courses, &bindings),
-        ])
-        .await?;
-
-    Ok(serde_json::json!({
-        "areas": areas,
-        "kinds": kinds,
-        "courses": courses
-    }))
 }
