@@ -5,18 +5,8 @@
   align-items: start;
   gap: var(--gap-stack) var(--space-8);
   margin-bottom: var(--gap-page);
-  padding-bottom: var(--pad-box);
+  padding-bottom: var(--gap-head);
   border-bottom: 1px solid var(--line-strong);
-}
-
-.masthead::after {
-  content: "";
-  position: absolute;
-  inset: auto auto -2px 0;
-  width: var(--space-12);
-  height: 3px;
-  border-radius: 1px;
-  background: var(--area);
 }
 
 .masthead-copy {
@@ -44,7 +34,6 @@
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-1) var(--space-2);
-  margin-top: var(--space-1);
 }
 
 .masthead-meta > * {
@@ -70,10 +59,16 @@
   padding-top: var(--space-2);
 }
 
-.masthead-copy > .actions,
-.masthead-copy > .button,
-.masthead-copy > div {
-  margin-top: var(--space-2);
+.masthead-copy > h1 ~ * {
+  margin-top: calc(var(--gap-head) - var(--gap-stack));
+}
+
+.masthead-copy > h1 + p:not(.masthead-meta) {
+  margin-top: 0;
+}
+
+.masthead-copy > h1 + p:not(.masthead-meta) ~ * {
+  margin-top: calc(var(--gap-head) - var(--gap-stack) - var(--space-1));
 }
 
 .masthead:has(> .masthead-art, > .masthead-actions) {

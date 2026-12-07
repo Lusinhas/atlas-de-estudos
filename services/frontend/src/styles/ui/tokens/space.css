@@ -20,6 +20,7 @@
   --gap-box: var(--space-4);
   --pad-box: var(--space-5);
   --gap-stack: var(--space-2);
+  --gap-head: var(--space-4);
   --header-height: 4rem;
   --control-height: 2.5rem;
   --control-compact: 2rem;
@@ -52,6 +53,7 @@
     --gap-page: var(--space-4);
     --gap-box: var(--space-3);
     --pad-box: var(--space-4);
+    --gap-head: var(--space-3);
   }
 }
 

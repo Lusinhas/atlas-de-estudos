@@ -19,3 +19,5 @@ import "./footer";
 import "./interaction";
 import "./scene";
 import "./emblem";
+import "./filters";
+import "./refine";
