@@ -55,7 +55,7 @@
   min-width: 0;
   height: 100%;
   min-height: 0;
-  padding: 0 var(--space-2) 0 0;
+  padding: 0 var(--space-3) 0 0;
   border: 0;
   background: none;
   color: var(--text);
@@ -71,27 +71,24 @@
 }
 
 .finder kbd {
-  margin-right: var(--space-1);
+  margin-right: var(--space-2);
+  transition: opacity var(--duration-quick) var(--ease-out);
+}
+
+.finder:focus-within kbd,
+.finder:has(input:not(:placeholder-shown)) kbd {
+  opacity: 0;
 }
 
 .finder > button {
-  display: grid;
-  place-items: center;
-  align-self: stretch;
-  width: 40px;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
   border: 0;
-  border-left: 1px solid var(--line-strong);
-  border-radius: 0 var(--radius-m) var(--radius-m) 0;
-  background: none;
-  color: var(--text-soft);
-  transition:
-    color var(--tint-time) var(--ease-out),
-    background-color var(--tint-time) var(--ease-out);
-}
-
-.finder > button:hover {
-  background: var(--accent);
-  color: var(--accent-ink);
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .finder-login {
@@ -145,9 +142,5 @@
 
   .finder {
     height: calc(var(--control-height) + 2px);
-  }
-
-  .finder > button {
-    width: var(--control-height);
   }
 }

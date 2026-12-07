@@ -18,7 +18,7 @@
     animation-name: home-fade;
   }
 
-  .welcome h2 em {
+  .welcome h1 em {
     animation: home-mark var(--duration-slow) var(--ease-out) var(--duration-quick) both;
   }
 }

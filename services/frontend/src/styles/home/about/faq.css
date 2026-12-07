@@ -1,6 +1,6 @@
 .faqs {
   display: grid;
-  grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.3fr);
+  grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr);
   align-items: start;
   gap: var(--space-10);
   padding-block: var(--space-16);
@@ -10,38 +10,26 @@
   position: sticky;
   top: var(--sticky-top);
   display: grid;
-  justify-items: start;
-  gap: var(--space-5);
+  gap: var(--space-3);
 }
 
 .faq-art h2 {
-  font-size: var(--display-m);
+  font-size: var(--display-s);
 }
 
-.faq-art img {
-  width: 128px;
-  height: 128px;
+.faq-art p {
+  max-width: 34ch;
+  color: var(--text-soft);
 }
 
 @media (max-width: 860px) {
   .faqs {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-6);
+    gap: var(--space-5);
     padding-block: var(--space-10);
   }
 
   .faq-art {
     position: static;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-  }
-
-  .faq-art h2 {
-    font-size: var(--display-s);
-  }
-
-  .faq-art img {
-    width: 72px;
-    height: 72px;
   }
 }

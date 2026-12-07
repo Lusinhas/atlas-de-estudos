@@ -146,24 +146,23 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
-- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, a coluna das dúvidas e o painel das perguntas frequentes.
-- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Desenha **Continuar estudando** como painel de linhas navegáveis com ícone do tipo, título cortado em uma linha e tipo do registro.
-- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Distribui o título "Sobre o Atlas" e a arte, fixos sob a barra, ao lado das perguntas frequentes.
-- [items.css](../../services/frontend/src/styles/home/about/items.css) — Reúne as perguntas frequentes num único painel com rótulo, linhas separadas, ícone, seta giratória e resposta recuada.
+- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, **Para hoje**, a coluna das dúvidas e o painel das perguntas frequentes.
+- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Desenha **Continuar estudando** como painel de linhas navegáveis com ícone do tipo, título cortado em uma linha e tipo do registro, além do esqueleto da leitura e do convite do caderno vazio.
+- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** em cartões com ícone, título, contagem destacada e uma linha de apoio, que se erguem ao passar o ponteiro.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Distribui o título "Sobre o Atlas" e sua linha de apresentação, fixos sob a barra, ao lado das perguntas frequentes, com o mesmo alinhamento superior.
+- [items.css](../../services/frontend/src/styles/home/about/items.css) — Reúne as perguntas frequentes num único painel com linhas de 60 px, ícone discreto que assume a cor de destaque, seta giratória e resposta recuada sobre o fundo rebaixado da pergunta aberta.
 
 ### [home/bands/](../../services/frontend/src/styles/home/bands/)
 
-- [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos, a faixa do caderno e sua lista.
+- [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos.
 - [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com ícone 3D sobre o tom da área, título, apoio e seta que avança, com borda e sombra suave ao passar o ponteiro.
-- [notebook.css](../../services/frontend/src/styles/home/bands/notebook.css) — Põe o texto do caderno ao lado do caderno 3D sobre papel pautado e empilha os dois nas telas estreitas.
-- [list.css](../../services/frontend/src/styles/home/bands/list.css) — Alinha os tipos de registro do caderno com ícone na cor da área, título e apoio separados por fios.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
 - [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega o painel de estudo, a apresentação, o papel pautado e as animações de entrada.
-- [dash.css](../../services/frontend/src/styles/home/landing/dash.css) — Centraliza o título do painel, o convite para entrar e a busca em destaque, com atalhos em filtros e o botão **Buscar**, que recebe o anel de destaque no foco.
+- [dash.css](../../services/frontend/src/styles/home/landing/dash.css) — Alinha o título do painel, o aviso de entrada e os blocos do painel na mesma coluna da página, com o aviso empilhado no celular.
 - [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Põe o título “Seu mundo de estudos.” com o marca-texto, a descrição e as ações ao lado da pilha de livros e empilha a cena depois das ações nas telas estreitas.
-- [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Desenha o papel pautado, com pautas azuis e a margem vermelha, sob a pilha de livros e o caderno 3D.
+- [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Desenha o papel pautado, com pautas azuis e a margem vermelha, sob a pilha de livros da apresentação.
 - [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a apresentação subir em sequência dentro de `--duration-page` e passa o marca-texto sob “estudos.” quando o movimento é permitido.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)

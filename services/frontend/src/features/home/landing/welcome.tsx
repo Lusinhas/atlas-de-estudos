@@ -12,11 +12,11 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
     <section className="welcome" data-area="study" aria-labelledby="atlas-titulo">
       <div className="wrap welcome-grid">
         <div className="welcome-copy">
-          <h2 id="atlas-titulo">
+          <h1 id="atlas-titulo">
             Seu mundo
             <br />
             de <em>estudos.</em>
-          </h2>
+          </h1>
           <p className="welcome-lead">{`${introduction} ${invitation}`}</p>
           <div className="actions">
             <ButtonLink href="/aulas" primary press>

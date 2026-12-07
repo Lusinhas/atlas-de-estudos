@@ -93,12 +93,13 @@
 }
 
 .menu-item[aria-current] {
-  background: var(--select);
-  color: var(--select-ink);
+  background: var(--nav-current);
+  color: var(--text);
+  font-weight: var(--weight-strong);
 }
 
 .menu-item[aria-current] > svg {
-  color: var(--select-ink);
+  color: var(--text);
 }
 
 .menu-item:focus-visible {
