@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import type { Progress } from "~/features/reading/actions/progress";
 import type { Score } from "~/features/study/questions";
 import { AtlasIcon, Icon, Toast } from "~/ui/elements";
@@ -63,10 +64,17 @@ export function Assessment({
 }
 
 function Result({ score, exit }: { score: Score; exit?: () => void }) {
+  const summary = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    summary.current?.focus();
+  }, []);
+
   return (
     <footer
+      ref={summary}
       className="st-assessment-result"
-      role="status"
+      tabIndex={-1}
       data-passed={score.passed || undefined}
     >
       <Icon name={score.passed ? "success" : "alert"} size={18} />
