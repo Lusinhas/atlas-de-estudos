@@ -1,14 +1,11 @@
-.nb-browser > .nb-list {
-  border-top: 0;
-  border-radius: 0 0 var(--radius-l) var(--radius-l);
-}
-
 .nb-record {
   display: grid;
   grid-template-rows: 1fr;
   padding: var(--space-4) var(--space-5);
+  color: var(--text);
   transition:
-    background-color var(--duration-instant) var(--ease-out),
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out),
     opacity var(--duration-base) var(--ease-out),
     translate var(--duration-base) var(--ease-out);
 }
@@ -20,46 +17,33 @@
   }
 }
 
-.nb-record:hover {
-  background: var(--raised);
-}
-
 .nb-record-body {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas:
-    "meta actions"
-    "title actions"
-    "text actions";
-  align-content: start;
-  gap: var(--space-2) var(--space-6);
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-4);
   min-height: 0;
 }
 
-.nb-record-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2);
-  grid-area: meta;
+.nb-record-copy {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
 }
 
-.nb-record-date {
-  color: var(--text-faint);
-  font: var(--size-label) / 1.4 var(--font-ui);
-  letter-spacing: 0.03em;
+.nb-kind {
+  color: var(--area);
 }
 
 .nb-record h3 {
-  grid-area: title;
-  color: var(--text);
-  font-size: var(--size-lead);
+  color: inherit;
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-text);
   overflow-wrap: anywhere;
 }
 
 .nb-record .nb-multiline {
-  grid-area: text;
   max-width: var(--measure);
+  margin-top: var(--space-1);
   color: var(--text-soft);
   line-height: 1.6;
   white-space: pre-wrap;
@@ -67,30 +51,39 @@
 }
 
 .nb-record-actions {
-  grid-area: actions;
-  align-self: start;
-  justify-content: flex-end;
-  flex-wrap: nowrap;
-  gap: var(--space-2);
+  display: flex;
+  align-items: center;
+  align-self: center;
+  gap: var(--space-4);
+}
+
+.nb-record-actions > .button {
+  color: var(--text-faint);
+  font-weight: var(--weight-medium);
+}
+
+.nb-record-actions > .button:hover {
+  color: var(--danger);
+}
+
+@container (max-width: 44rem) {
+  .nb-record-body {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .nb-record-actions {
+    grid-column: 2;
+    justify-content: space-between;
+  }
+
+  .nb-record-actions > .button {
+    margin: 0 calc(-1 * var(--space-3)) 0 auto;
+  }
 }
 
 @media (max-width: 720px) {
   .nb-record {
     padding: var(--space-4);
-  }
-
-  .nb-record-body {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-      "meta"
-      "title"
-      "text"
-      "actions";
-  }
-
-  .nb-record-actions {
-    justify-content: flex-start;
-    flex-wrap: wrap;
-    margin-top: var(--space-2);
   }
 }

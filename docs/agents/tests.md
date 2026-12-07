@@ -53,7 +53,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes, verifica a separação das anotações e acompanha a atualização do caderno em outra aba sem BroadcastChannel.
     - **navigation/**
 
-      - [controls.spec.ts](../../tests/suites/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco e a navegação pela tecla Enter.
+      - [controls.spec.ts](../../tests/suites/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco, a navegação pela tecla Enter e o alinhamento das linhas de conexão da sincronização no computador e no celular.
       - [credits.spec.ts](../../tests/suites/features/navigation/credits.spec.ts) — Confere o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
       - [header.spec.ts](../../tests/suites/features/navigation/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e entrada animada da ilustração.
       - [motion.spec.ts](../../tests/suites/features/navigation/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
@@ -64,6 +64,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
           - [sincronizar.png](../../tests/suites/features/navigation/snapshots/computador/sincronizar.png) — Registra o atalho de sincronização no computador.
     - **notebook/**
 
+      - **layout/**
+        - [rail.spec.ts](../../tests/suites/features/notebook/layout/rail.spec.ts) — Confere a ferramenta aberta marcada na coluna lateral de cada página do caderno e a abertura do conteúdo por toda a linha do registro, com a remoção acima do link.
       - **offline/**
         - [reader.spec.ts](../../tests/suites/features/notebook/offline/reader.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão, o espaço do aviso no leitor e a janela e a resolução dos exemplos de um conjunto salvo.
       - **records/**

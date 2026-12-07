@@ -1,34 +1,38 @@
+import { Box } from "~/features/notebook/layout";
+import { Notice } from "~/features/notebook/shared";
 import { type Item, readerUrl, removePacket } from "~/features/offline";
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { type Downloads, size } from "./state";
 
 export function Saved({ downloads }: { downloads: Downloads }) {
   const { saved } = downloads;
   const items = saved.value ?? [];
+  const count = items.length === 1 ? "1 conjunto" : `${items.length} conjuntos`;
 
   return (
-    <section className="window nb-saved" aria-labelledby="nb-saved-title">
-      <h2 id="nb-saved-title" className="window-title">
-        <AtlasIcon name="devices" size={16} />
-        Neste aparelho
-        {items.length > 0 && <span className="nb-saved-count">{items.length}</span>}
-      </h2>
+    <Box
+      id="nb-saved-title"
+      title="Neste aparelho"
+      meta={items.length > 0 && <p>{count}</p>}
+      className="nb-saved"
+    >
+      <Notice text={saved.error} />
       {saved.value === null && !saved.error && (
-        <p role="status" className="window-body nb-saved-state">
+        <p role="status" className="nb-note">
           Consultando os arquivos deste aparelho…
         </p>
       )}
       {saved.value?.length === 0 && (
-        <p className="window-body nb-saved-state">Você ainda não baixou um conjunto.</p>
+        <p className="nb-note">Você ainda não baixou um conjunto.</p>
       )}
       {items.length > 0 && (
-        <ul className="nb-saved-list">
+        <ul className="nb-rows">
           {items.map((item) => (
             <Download key={item.id} item={item} downloads={downloads} />
           ))}
         </ul>
       )}
-    </section>
+    </Box>
   );
 }
 
@@ -38,10 +42,13 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
   const ready = cached.get(item.id);
 
   return (
-    <li className="list-row nb-download">
+    <li className="nb-download">
+      <span className="nb-mark" aria-hidden="true">
+        <AtlasIcon name="lesson" size={16} />
+      </span>
       <div className="nb-download-copy">
         <h3>{item.title}</h3>
-        <p className="meta">
+        <p className="nb-meta">
           <span>{size(item.bytes)}</span>
           {Number.isFinite(date.getTime()) && (
             <span>
@@ -51,22 +58,11 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
           )}
         </p>
       </div>
-      <div className="actions">
-        {ready ? (
-          <ButtonLink primary href={readerUrl(item.id)}>
-            <AtlasIcon name="lesson" size={16} />
-            Abrir sem rede
-          </ButtonLink>
-        ) : ready === false ? (
-          <a href={readerUrl(item.id)}>Abrir aula neste navegador</a>
-        ) : (
-          <span role="status" className="nb-preparing">
-            Preparando leitor…
-          </span>
-        )}
+      <div className="nb-download-actions">
+        <Open id={item.id} ready={ready} />
         <button
           type="button"
-          className="button quiet"
+          className="button small quiet"
           disabled={task.busy}
           onClick={() =>
             task.run(async () => {
@@ -79,5 +75,22 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
         </button>
       </div>
     </li>
+  );
+}
+
+function Open({ id, ready }: { id: string; ready?: boolean }) {
+  if (ready === undefined) {
+    return (
+      <span role="status" className="nb-meta">
+        Preparando leitor…
+      </span>
+    );
+  }
+
+  return (
+    <a className="nb-open" href={readerUrl(id)}>
+      {ready ? "Abrir sem rede" : "Abrir aula neste navegador"}
+      <AtlasIcon name="arrow" size={16} />
+    </a>
   );
 }

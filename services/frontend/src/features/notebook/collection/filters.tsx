@@ -13,7 +13,7 @@ type Props = {
 export function Filters({ group, query, setGroup, setQuery, field }: Props) {
   return (
     <div className="nb-filters">
-      <label>
+      <label className="nb-filter">
         <span className="label">Coleção</span>
         <select
           ref={field}
@@ -27,9 +27,11 @@ export function Filters({ group, query, setGroup, setQuery, field }: Props) {
           ))}
         </select>
       </label>
-      <label>
-        <span className="label">Procurar no caderno</span>
-        <span className="nb-search">
+      <label className="nb-filter nb-search">
+        <span className="label">
+          Procurar<span className="visually-hidden"> no caderno</span>
+        </span>
+        <span className="nb-search-box">
           <AtlasIcon name="search" size={16} />
           <input
             type="search"

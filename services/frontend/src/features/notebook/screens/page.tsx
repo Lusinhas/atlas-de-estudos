@@ -1,5 +1,6 @@
 import { Calendar } from "~/features/notebook/calendar";
-import { Book, Tools } from "~/features/notebook/overview";
+import { pages } from "~/features/notebook/layout";
+import { Book } from "~/features/notebook/overview";
 import { Errors } from "~/features/notebook/review";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { type Choice, Offline, readCatalog } from "~/features/offline/library";
@@ -7,7 +8,6 @@ import { Reader } from "~/features/offline/reader";
 import { Sync } from "~/features/vault/connection";
 import { PageHeader } from "~/ui/elements";
 import { Connection } from "./connection";
-import { pages } from "./pages";
 import { Trail } from "./trail";
 
 export function matches(pathname: string) {
@@ -45,9 +45,7 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
         eyebrow={eyebrow}
         description={offlineDisabled ? undefined : description}
         image={image ? `/art/sections/${image}` : undefined}
-      >
-        {path === "/caderno" && <Tools />}
-      </PageHeader>
+      />
       {offlineDisabled ? (
         <Connection />
       ) : (

@@ -15,29 +15,23 @@ export function Stage({ step, index, done }: Props) {
 
   return (
     <li className="nb-step" data-state={done ? "done" : open ? "open" : "later"}>
-      <span className="nb-step-mark" aria-hidden="true">
+      <span className="nb-index" aria-hidden="true">
         {index + 1}
       </span>
       <div className="nb-step-copy">
-        <p className="nb-step-head">
+        <p className="nb-step-title">{step.title}</p>
+        <p className="nb-meta">
           <time dateTime={step.due}>{day(step.due)}</time>
           <span className={`tag ${tone}`}>{label}</span>
+          {done && <span>Primeira tentativa em {day(first)}</span>}
         </p>
-        <p className="nb-step-title">{step.title}</p>
-        {done ? (
-          <p className="nb-step-note">Primeira tentativa em {day(first)}</p>
-        ) : (
-          open && (
-            <a
-              className="button small"
-              href={`/questoes/${encodeURIComponent(step.id)}`}
-            >
-              Abrir questão de revisão
-              <AtlasIcon name="arrow" size={16} />
-            </a>
-          )
-        )}
       </div>
+      {!done && open && (
+        <a className="nb-open" href={`/questoes/${encodeURIComponent(step.id)}`}>
+          Abrir questão de revisão
+          <AtlasIcon name="arrow" size={16} />
+        </a>
+      )}
     </li>
   );
 }

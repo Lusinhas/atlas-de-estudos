@@ -150,8 +150,9 @@ Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura 
 
 ## Caderno, revisões e caderno de erros
 
-O caderno local reúne anotações, tentativas, progresso e planejamento. As coleções permitem localizar registros e confirmar sua remoção. A gravação usa o proprietário ativo no IndexedDB para manter separadas as anotações pessoais dos registros associados a um cofre. O caderno continua disponível sem conta editorial e começa vazio em um perfil novo.
+O caderno local reúne anotações, tentativas, progresso e planejamento. As coleções permitem localizar registros e confirmar sua remoção. A gravação usa o proprietário ativo no IndexedDB para manter separadas as anotações pessoais dos registros associados a um cofre. O caderno continua disponível sem conta editorial e começa vazio em um perfil novo. Cada página do caderno monta seus painéis na coluna principal e termina a coluna lateral com as ferramentas do caderno.
 
+- [Moldura e painéis do caderno](../../services/frontend/src/features/notebook/layout/)
 - [Coleções do caderno](../../services/frontend/src/features/notebook/collection/)
 - [Registros locais](../../services/frontend/src/features/notebook/local/)
 - [Perfis locais do caderno](../../services/frontend/src/features/notebook/profile/)
@@ -167,6 +168,7 @@ Verificação direcionada. Cubra a separação dos proprietários, a reabertura 
 - [Teste de separação por proprietário local](../../services/frontend/tests/notebook/local/ownership.test.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)
+- [Coluna lateral e linhas com link](../../tests/suites/features/notebook/layout/rail.spec.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
 
 ## Leitura sem rede
@@ -191,6 +193,7 @@ Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confi
 O caderno local funciona antes de criar ou conectar um cofre. Ao sincronizar, o navegador deriva da frase uma credencial compartilhada e uma chave AES-GCM. Ele cifra o conteúdo dos registros antes de enviar e só incorpora registros remotos que consegue abrir e validar. O servidor confere o Bearer do cofre, exige vínculo do aparelho no envio e usa versões e cursores para resolver o intercâmbio.
 
 - [Conexão de aparelhos](../../services/frontend/src/features/vault/connection/)
+- [Criação e recuperação do vínculo](../../services/frontend/src/features/vault/pairing/)
 - [Derivação de credencial e chave do cofre](../../services/frontend/src/features/vault/identity/derive.ts)
 - [Envelope cifrado](../../services/frontend/src/features/vault/records/envelope.ts)
 - [Autorização e sincronização](../../services/backend/src/features/vault/)

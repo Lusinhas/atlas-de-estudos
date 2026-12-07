@@ -1,3 +1,3 @@
 import "./session.css";
-import "./timeline.css";
+import "./plans.css";
 import "./steps.css";

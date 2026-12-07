@@ -1,4 +1,5 @@
 import type { Entry } from "~/features/notebook/database";
+import { Layout } from "~/features/notebook/layout";
 import type { Step } from "~/features/notebook/local";
 import { entries } from "~/features/notebook/local";
 import { useLoad } from "~/features/notebook/shared";
@@ -22,9 +23,9 @@ export function Calendar() {
     .slice(0, 3);
 
   return (
-    <>
+    <Layout path="/caderno/revisao">
       <Session due={due} refresh={refresh} />
       <Plans plans={plans} answered={answered} error={error} />
-    </>
+    </Layout>
   );
 }

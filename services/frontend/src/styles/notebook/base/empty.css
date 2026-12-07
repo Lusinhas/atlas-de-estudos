@@ -1,43 +1,8 @@
-.nb-empty {
-  padding: var(--space-10) var(--space-6);
-  animation: atlas-fade var(--duration-base) var(--ease-out);
-}
-
-.nb-empty > :is(h2, h3) {
-  color: var(--text);
-  font: 400 var(--display-s) / var(--leading-display) var(--font-display);
-}
-
-.panel.nb-empty > h2 + * {
-  margin-top: 0;
-}
-
-.nb-empty > p {
-  max-width: 52ch;
-  color: var(--text-soft);
-  line-height: var(--leading-ui);
-}
-
-.nb-empty > .actions {
-  justify-content: center;
-  margin-top: var(--space-2);
-}
-
-.nb-empty > .button {
-  margin-top: var(--space-2);
-}
-
 .nb-art {
   display: grid;
   place-items: center;
-  width: 152px;
+  width: 128px;
   aspect-ratio: 1;
-  margin-bottom: var(--space-2);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-l);
-  background:
-    radial-gradient(var(--line-strong) 1px, transparent 1px) 0 0 / 8px 8px,
-    var(--sunken);
 }
 
 .nb-art img {
@@ -47,34 +12,68 @@
   image-rendering: pixelated;
 }
 
-.nb-pending {
-  pointer-events: none;
-}
-
-.nb-pending > .list-row {
+.nb-empty {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  align-content: start;
   gap: var(--space-3);
-  padding: var(--space-5);
+  padding: var(--space-8) var(--space-5);
+  animation: atlas-fade var(--duration-base) var(--ease-out);
 }
 
-.nb-pending .skeleton {
-  display: block;
-  width: min(100%, 22rem);
-  height: 12px;
+.nb-empty:has(> .nb-art) {
+  grid-template-columns: 128px minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  column-gap: var(--space-8);
 }
 
-.nb-pending .skeleton + .skeleton {
-  width: min(100%, 36rem);
-  height: 18px;
+.nb-empty > .nb-art {
+  grid-row: 1 / -1;
+  align-self: center;
+}
+
+.nb-empty:has(> .nb-art) > :not(.nb-art) {
+  grid-column: 2;
+}
+
+.nb-empty > h2,
+.nb-empty > h3 {
+  color: var(--text);
+  font: 400 var(--display-s) / var(--leading-display) var(--font-display);
+}
+
+.nb-empty > p {
+  max-width: 52ch;
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.nb-empty > .actions,
+.nb-empty > .button {
+  margin-top: var(--space-2);
 }
 
 @media (max-width: 720px) {
-  .nb-empty {
-    padding: var(--space-8) var(--space-4);
+  .nb-empty,
+  .nb-empty:has(> .nb-art) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .nb-empty > .nb-art,
+  .nb-empty:has(> .nb-art) > :not(.nb-art) {
+    grid-row: auto;
+    grid-column: 1;
   }
 
   .nb-empty > .actions {
     display: grid;
     width: 100%;
+  }
+
+  .nb-empty > .button {
+    justify-self: stretch;
   }
 }

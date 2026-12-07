@@ -1,40 +1,14 @@
-.nb-offline > .window > .window-title > svg {
-  color: var(--area);
-}
-
-.nb-saved-count {
-  min-width: 22px;
-  margin-left: auto;
-  padding: 2px 6px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--surface);
-  color: var(--text);
-  text-align: center;
-}
-
-.nb-saved-state {
-  color: var(--text-soft);
-  line-height: var(--leading-ui);
-}
-
-.nb-saved-list {
-  display: grid;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.nb-saved-list > * + * {
-  border-top: 1px solid var(--line);
-}
-
 .nb-download {
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--space-3) var(--space-4);
-  padding: var(--space-4) var(--space-5);
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 3.5rem;
+  padding: var(--space-3) var(--space-5);
+  color: var(--text);
   transition:
+    background-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out),
     opacity var(--duration-base) var(--ease-out),
     translate var(--duration-base) var(--ease-out);
 }
@@ -48,37 +22,49 @@
 
 .nb-download-copy {
   display: grid;
-  gap: var(--space-1);
+  gap: 2px;
   min-width: 0;
 }
 
 .nb-download h3 {
-  font-size: var(--size-body);
+  color: inherit;
+  font: var(--weight-strong) var(--size-body) / var(--leading-tight) var(--font-text);
   overflow-wrap: anywhere;
 }
 
-.nb-download .actions {
-  gap: var(--space-2);
+.nb-download-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
 }
 
-.nb-download .actions > a:not(.button) {
-  font-size: var(--size-small);
-  font-weight: var(--weight-strong);
+.nb-download-actions > .button:not(:disabled) {
+  color: var(--text-faint);
+  font-weight: var(--weight-medium);
 }
 
-.nb-preparing {
-  color: var(--text-soft);
-  font: var(--size-label) / 1.4 var(--font-ui);
+.nb-download-actions > .button:not(:disabled):hover {
+  color: var(--danger);
 }
 
-.nb-offline + .notice {
-  margin-top: var(--space-4);
+@container (max-width: 44rem) {
+  .nb-download {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .nb-download-actions {
+    grid-column: 2;
+    justify-content: space-between;
+  }
+
+  .nb-download-actions > .button {
+    margin: 0 calc(-1 * var(--space-3)) 0 auto;
+  }
 }
 
 @media (max-width: 720px) {
   .nb-download {
-    flex-direction: column;
-    align-items: stretch;
-    padding: var(--space-4);
+    padding: var(--space-3) var(--space-4);
   }
 }

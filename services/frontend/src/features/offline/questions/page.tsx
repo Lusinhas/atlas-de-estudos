@@ -21,9 +21,9 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
   const extraFigures = unplaced(item.assets ?? [], content);
 
   return (
-    <article className="window nb-exercise" id={`questao-${item.id}`}>
-      <h3 className="window-title">{title}</h3>
-      <div className="window-body nb-exercise-body">
+    <article className="nb-box nb-exercise" id={`questao-${item.id}`}>
+      <h3 className="nb-exercise-title">{title}</h3>
+      <div className="nb-exercise-body">
         {Array.isArray(item.context) && item.context.length > 0 && (
           <details className="nb-support disclosure" open>
             <PanelSummary className="press-feedback">

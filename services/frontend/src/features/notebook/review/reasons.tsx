@@ -13,10 +13,10 @@ export function Counts({ items }: { items: Attempt[] }) {
   }
 
   return (
-    <section className="nb-causes" aria-labelledby="nb-causes-title">
-      <div className="section-head">
-        <h2 id="nb-causes-title">Causas dos erros</h2>
-      </div>
+    <section className="nb-side nb-causes" aria-labelledby="nb-causes-title">
+      <h2 id="nb-causes-title" className="nb-side-title">
+        Causas dos erros
+      </h2>
       <dl className="nb-stats">
         {Object.entries(reasons).map(([key, label]) => {
           const count = totals[key] ?? 0;
@@ -46,7 +46,7 @@ export function Classify({ attempt, page }: Props) {
 
   return (
     <div className="nb-classify-body">
-      <label>
+      <label className="nb-field">
         <span className="label">Por que você errou?</span>
         <select value={value} onChange={(e) => setValue(e.target.value)}>
           <option value="">Escolha um motivo</option>
@@ -57,32 +57,27 @@ export function Classify({ attempt, page }: Props) {
           ))}
         </select>
       </label>
-      <div className="actions">
-        <button
-          type="button"
-          className="button small primary"
-          disabled={!value || busy}
-          onClick={() =>
-            task.run(() => saveReason(attempt.questionId, value), "Motivo salvo.")
-          }
-        >
-          <AtlasIcon name="save" size={16} />
-          Salvar motivo
-        </button>
-        <button
-          type="button"
-          className="button small quiet"
-          disabled={busy}
-          onClick={() =>
-            page.run(
-              () => saveReason(attempt.questionId, ""),
-              "Classificação removida.",
-            )
-          }
-        >
-          Remover classificação
-        </button>
-      </div>
+      <button
+        type="button"
+        className="button small primary"
+        disabled={!value || busy}
+        onClick={() =>
+          task.run(() => saveReason(attempt.questionId, value), "Motivo salvo.")
+        }
+      >
+        <AtlasIcon name="save" size={16} />
+        Salvar motivo
+      </button>
+      <button
+        type="button"
+        className="button small quiet"
+        disabled={busy}
+        onClick={() =>
+          page.run(() => saveReason(attempt.questionId, ""), "Classificação removida.")
+        }
+      >
+        Remover classificação
+      </button>
       <Toast {...task.notice} />
     </div>
   );

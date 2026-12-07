@@ -32,16 +32,16 @@ export function detach(device: Device): Confirmation {
 
 export function Danger({ choose }: { choose: (request: Confirmation) => void }) {
   return (
-    <details className="disclosure nb-panel nb-danger">
+    <details className="disclosure nb-box nb-danger">
       <PanelSummary>
         <Icon name="shield" size={16} />
         Gerenciar vínculo e cofre
         <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
-        <div className="nb-panel-body">
+        <ul className="nb-rows">
           {[disconnect, erase].map((request) => (
-            <div className="nb-danger-row" key={request.id}>
+            <li className="nb-danger-row" key={request.id}>
               <p>{request.hint}</p>
               <button
                 type="button"
@@ -51,9 +51,9 @@ export function Danger({ choose }: { choose: (request: Confirmation) => void }) 
                 {request === disconnect && <Icon name="logout" size={16} />}
                 {request.action}
               </button>
-            </div>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </details>
   );

@@ -1,27 +1,75 @@
-import { useState } from "react";
+import { type ReactNode, type RefObject, useState } from "react";
 import type { Profile } from "~/features/notebook/database";
+import { Box } from "~/features/notebook/layout";
 import { Confirm, type HandleError } from "~/features/notebook/shared";
 import type { RemoteState } from "~/features/vault";
 import { remove } from "~/features/vault/account/manage";
-import { DeviceCard } from "./card";
 import { type Confirmation, Danger, detach } from "./danger";
 import { Phrase } from "./phrase";
+import { DeviceRow } from "./row";
+
+type Execute = (
+  operation: () => Promise<void>,
+  message: string,
+  handleError?: HandleError,
+) => void;
 
 type Props = {
+  heading: RefObject<HTMLHeadingElement | null>;
+  status: ReactNode;
   local: Profile;
   remote?: RemoteState;
-  execute: (
-    operation: () => Promise<void>,
-    message: string,
-    handleError?: HandleError,
-  ) => void;
+  execute: Execute;
   busy: boolean;
 };
 
-export function Manage({ local, remote, execute, busy }: Props) {
+export function Manage({ heading, status, local, remote, execute, busy }: Props) {
+  const { decision, error, choose, confirm } = useDecision(local, execute);
+  const devices = remote?.devices ?? [local.device];
+  const count = devices.length === 1 ? "1 aparelho" : `${devices.length} aparelhos`;
+
+  return (
+    <>
+      <Box
+        id="nb-sync-title"
+        title="Aparelhos conectados"
+        heading={heading}
+        meta={<p>{count}</p>}
+        className="nb-sync"
+      >
+        {status}
+        <ul className="nb-rows nb-devices">
+          {devices.map((device) => (
+            <DeviceRow
+              device={device}
+              local={local}
+              busy={busy}
+              execute={execute}
+              onRemove={() => choose(detach(device))}
+              key={device.id}
+            />
+          ))}
+        </ul>
+      </Box>
+      <Phrase phrase={local.vault?.phrase} />
+      <Danger choose={choose} />
+      {decision && (
+        <Confirm
+          key={decision.id}
+          {...decision}
+          dismiss={() => choose()}
+          confirm={confirm}
+          busy={busy}
+          error={error}
+        />
+      )}
+    </>
+  );
+}
+
+function useDecision(local: Profile, execute: Execute) {
   const [decision, setDecision] = useState<Confirmation>();
   const [error, setError] = useState("");
-  const devices = remote?.devices ?? [local.device];
 
   function choose(request?: Confirmation) {
     setError("");
@@ -47,32 +95,5 @@ export function Manage({ local, remote, execute, busy }: Props) {
     );
   }
 
-  return (
-    <div className="nb-manage">
-      <div className="nb-devices">
-        {devices.map((device) => (
-          <DeviceCard
-            device={device}
-            local={local}
-            busy={busy}
-            execute={execute}
-            onRemove={() => choose(detach(device))}
-            key={device.id}
-          />
-        ))}
-      </div>
-      <Phrase phrase={local.vault?.phrase} />
-      <Danger choose={choose} />
-      {decision && (
-        <Confirm
-          key={decision.id}
-          {...decision}
-          dismiss={() => choose()}
-          confirm={confirm}
-          busy={busy}
-          error={error}
-        />
-      )}
-    </div>
-  );
+  return { decision, error, choose, confirm };
 }
