@@ -1,4 +1,4 @@
-import type { Block } from "~/ui/practice/layout";
+import type { Block } from "~/ui/practice";
 
 export interface Part {
   title?: string;

@@ -8,8 +8,7 @@ import {
 } from "~/features/writing/layout";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
-import type { Block } from "~/ui/practice/layout";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { type Block, Reading } from "~/ui/practice";
 import { Sheet, SourceReading, Subject } from "./blocks";
 import type { Essay } from "./material";
 import { type Part, parts } from "./parts";

@@ -1,6 +1,6 @@
 import type { Choice, Question } from "~/features/questions/reader";
 import { AtlasIcon } from "~/ui/elements";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { Reading } from "~/ui/practice";
 import { propositions, sum } from "./grading";
 
 export function Alternatives({

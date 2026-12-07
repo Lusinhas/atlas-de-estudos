@@ -1,7 +1,7 @@
 import { saveAttempt } from "~/features/notebook/local";
 import { PracticeApi } from "~/features/practice/transport";
 import type { Choice } from "~/features/questions/reader";
-import type { Block } from "~/ui/practice/layout";
+import type { Block } from "~/ui/practice";
 import type { Item, Score, Session } from "./state";
 
 export interface Detail {

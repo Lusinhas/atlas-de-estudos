@@ -1,8 +1,7 @@
 import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
 import { AtlasIcon } from "~/ui/elements";
-import { Outside } from "~/ui/practice";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { Outside, Reading } from "~/ui/practice";
 
 export function Solution({ q }: { q: Question }) {
   const key = answerKey(q);

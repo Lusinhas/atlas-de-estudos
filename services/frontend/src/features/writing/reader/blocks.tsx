@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { RichText } from "~/ui/content";
-import type { Block } from "~/ui/practice/layout";
-import { Reading, SourceCaption } from "~/ui/practice/layout/blocks";
+import { type Block, Reading, SourceCaption } from "~/ui/practice";
 
 interface SheetProps {
   kind: "instruction" | "source" | "theme";

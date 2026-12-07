@@ -1,106 +1,87 @@
 import { Results } from "~/ui/results";
-import { clearInstitutions, clearState, formURL, selectedInstitutions } from "./query";
+import { FilterForm, formURL } from "./query";
 
 export function catalogResults(form: HTMLFormElement | null, container: HTMLElement) {
-  const results = new Results(container);
-  const all = form?.querySelector<HTMLAnchorElement>("[data-all-institutions]");
-  const clear = form?.querySelector<HTMLElement>("[data-clear]");
-  const controls = Array.from(form?.querySelectorAll("input, select") ?? []) as (
-    | HTMLInputElement
-    | HTMLSelectElement
-  )[];
+  const selection = new CatalogSelection(container, form);
 
-  function refresh(url: URL, push = true) {
-    if (clear) {
-      clear.dataset.clear = clearState(
-        url.searchParams,
-        controls.map(({ name }) => name),
-      );
-    }
+  form?.addEventListener("change", (event) => selection.change(event));
+  form?.addEventListener("submit", (event) => selection.submit(event));
+  form?.addEventListener("click", (event) => selection.reset(event));
+  container.addEventListener("click", (event) => void selection.page(event));
+  window.addEventListener("popstate", () => selection.revisit());
+}
 
-    if (all) {
-      all.href = clearInstitutions(url).href;
-      if (selectedInstitutions(url).size) {
-        all.removeAttribute("aria-current");
-      } else {
-        all.setAttribute("aria-current", "true");
-      }
-    }
+class CatalogSelection {
+  private readonly results: Results;
+  private readonly filters: FilterForm;
 
-    return results.load(url, push);
+  constructor(
+    private readonly container: HTMLElement,
+    form: HTMLFormElement | null,
+  ) {
+    this.results = new Results(container);
+    this.filters = new FilterForm(form);
   }
 
-  function restore(url: URL) {
-    const selected = selectedInstitutions(url);
-    for (const control of controls) {
-      if (control instanceof HTMLInputElement && control.type === "checkbox") {
-        control.checked = selected.has(control.value);
-      } else {
-        control.value = url.searchParams.get(control.name) ?? "";
-      }
+  change({ target, currentTarget }: Event) {
+    if (target instanceof HTMLInputElement && target.name === "instituicoes") {
+      void this.refresh(formURL(currentTarget as HTMLFormElement, location.href));
     }
   }
 
-  form?.addEventListener("change", (event) => {
-    if (
-      event.target instanceof HTMLInputElement &&
-      event.target.name === "instituicoes"
-    ) {
-      void refresh(formURL(form, location.href));
-    }
-  });
-
-  form?.addEventListener("submit", (event) => {
+  submit(event: SubmitEvent) {
     event.preventDefault();
-    void refresh(formURL(form));
-  });
+    void this.refresh(formURL(event.currentTarget as HTMLFormElement));
+  }
 
-  form?.addEventListener("click", (event) => {
+  reset(event: MouseEvent) {
     const link = primaryLink(event);
-    if (!link || (link !== all && link !== clear)) {
+    const url = link && this.filters.resetTarget(link);
+
+    if (!url) {
       return;
     }
 
     event.preventDefault();
-    const url =
-      link === all
-        ? clearInstitutions(formURL(form, location.href))
-        : new URL(link.href);
-    restore(url);
-    void refresh(url);
-  });
+    this.filters.fill(url);
+    void this.refresh(url);
+  }
 
-  container.addEventListener("click", async (event) => {
+  async page(event: MouseEvent) {
     const link = primaryLink(event);
+
     if (!link?.closest(".pr-pager")) {
       return;
     }
 
     event.preventDefault();
-    await refresh(new URL(link.href));
-    if (!container.hasAttribute("aria-busy") && !link.isConnected) {
-      container.focus({ preventScroll: true });
-      container.scrollIntoView({ block: "start", behavior: "instant" });
-    }
-  });
+    await this.refresh(new URL(link.href));
 
-  window.addEventListener("popstate", () => {
+    if (!this.container.hasAttribute("aria-busy") && !link.isConnected) {
+      this.container.focus({ preventScroll: true });
+      this.container.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+  }
+
+  revisit() {
     const url = new URL(location.href);
-    restore(url);
-    void refresh(url, false);
-  });
+    this.filters.fill(url);
+    void this.refresh(url, false);
+  }
+
+  private refresh(url: URL, push = true) {
+    this.filters.reflect(url);
+
+    return this.results.load(url, push);
+  }
 }
 
 function primaryLink(event: MouseEvent) {
-  if (
-    event.button ||
-    event.metaKey ||
-    event.ctrlKey ||
-    event.shiftKey ||
-    event.altKey
-  ) {
+  const modified = event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
+
+  if (event.button || modified || !(event.target instanceof Element)) {
     return null;
   }
 
-  return event.target instanceof Element ? event.target.closest("a") : null;
+  return event.target.closest("a");
 }

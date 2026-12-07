@@ -2,8 +2,7 @@ import { Answer, propositions } from "~/features/questions/answer";
 import { Context } from "~/features/questions/document";
 import { Guidance } from "~/features/questions/solution";
 import { AtlasIcon, PageHeader } from "~/ui/elements";
-import { Badge, caption, Frame } from "~/ui/practice";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { Badge, caption, Frame, Reading } from "~/ui/practice";
 import type { Question } from "./question";
 import { Resources } from "./resources";
 

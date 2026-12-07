@@ -1,6 +1,6 @@
 import { Masthead, Meta, WritingFrame, webAddress } from "~/features/writing/layout";
 import type { Model } from "~/features/writing/reader";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { Reading } from "~/ui/practice";
 import { Notes } from "./notes";
 
 export function ModelPage({ model: m }: { model: Model }) {
