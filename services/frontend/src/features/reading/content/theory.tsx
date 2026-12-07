@@ -36,28 +36,36 @@ export function Theory({ data }: { data: Reading }) {
       {main.map(render)}
       <Formulas study={study} />
       {study.concept && (
-        <section id="materia-em-detalhe" className="st-paper st-concept">
+        <section id="materia-em-detalhe" className="window st-paper st-concept">
           <span id="conceito-da-aula" />
-          <h2>
-            <AtlasIcon name="lesson" size={31} />O assunto em detalhes
-          </h2>
-          <RichText value={study.concept.definition} />
-          {rows?.map((s) => (
-            <section key={s.title}>
-              <h3>{s.title}</h3>
-              <RichText value={s.text} />
-            </section>
-          ))}
+          <header className="st-head">
+            <h2>
+              <AtlasIcon name="lesson" size={20} />O assunto em detalhes
+            </h2>
+          </header>
+          <div className="st-concept-body">
+            <RichText value={study.concept.definition} />
+            {rows?.map((s) => (
+              <section key={s.title}>
+                <h3>{s.title}</h3>
+                <RichText value={s.text} />
+              </section>
+            ))}
+          </div>
         </section>
       )}
       {additional.map(render)}
       {!!study.unit?.terms?.length && (
-        <section id="conceitos-da-unidade" className="st-paper st-concept">
-          <h2>
-            <AtlasIcon name="notebook" size={31} />
-            Conceitos da unidade
-          </h2>
-          <Terms pairs={study.unit.terms} />
+        <section id="conceitos-da-unidade" className="window st-paper st-concept">
+          <header className="st-head">
+            <h2>
+              <AtlasIcon name="notebook" size={20} />
+              Conceitos da unidade
+            </h2>
+          </header>
+          <div className="st-concept-body">
+            <Terms pairs={study.unit.terms} />
+          </div>
         </section>
       )}
     </>

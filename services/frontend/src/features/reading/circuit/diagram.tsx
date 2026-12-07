@@ -16,7 +16,7 @@ export function CircuitDiagram({
     >
       <g fill="none" stroke="currentColor" strokeWidth="3">
         <path d="M74 76V46H178M274 46H376V132H74V97M55 77H92M64 96H84" />
-        <rect x="178" y="32" width="96" height="28" rx="4" fill="#deebfa" />
+        <rect className="st-circuit-resistor" x="178" y="32" width="96" height="28" />
         <path d="m197 124-12 8 12 8" />
       </g>
       <g textAnchor="middle" fill="currentColor" fontSize="16" fontWeight="650">

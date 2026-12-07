@@ -13,10 +13,10 @@ export function Panel({
   id?: string;
 }) {
   return (
-    <details id={id} className="st-readingpanel st-box disclosure">
+    <details id={id} className="window st-readingpanel disclosure">
       <PanelSummary className="press-feedback">
-        <span className="st-book">
-          <Icon name={icon} size={19} />
+        <span className="st-glyph">
+          <Icon name={icon} size={18} />
         </span>
         <strong>{title}</strong>
         <Icon name="down" size={16} />

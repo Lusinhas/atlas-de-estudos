@@ -1,6 +1,5 @@
-import { Fractions } from "~/features/reading/content/models";
 import { ReadingText, readingBlocks } from "~/features/reading/materials";
-import { Polynomial } from "~/features/reading/pilots/polynomial";
+import { Fractions, Polynomial } from "~/features/reading/pilots";
 import type { Study } from "~/features/reading/publication";
 import { Prose } from "~/ui/content/prose";
 import { AtlasIcon } from "~/ui/elements";

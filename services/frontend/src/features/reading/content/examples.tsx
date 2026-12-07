@@ -1,4 +1,3 @@
-import { Shuffle } from "lucide-react";
 import { useState } from "react";
 import {
   availableExamples,
@@ -8,10 +7,10 @@ import {
   WorkedChapter,
   workedPages,
 } from "~/features/reading/examples";
+import { Guided } from "~/features/reading/pilots/guided";
 import type { Reading } from "~/features/reading/publication";
 import { Icon } from "~/ui/elements";
 import { partition } from "./chapters";
-import { Guided } from "./models";
 
 interface Props {
   data: {
@@ -44,15 +43,15 @@ export function Examples({ data }: Props) {
   return (
     <>
       {choices[index] && (
-        <section id="exemplo" className="st-example st-box">
-          <header>
+        <section id="exemplo" className="window st-example">
+          <header className="st-head">
             <h2>
-              <Icon name="lesson" size={30} />
+              <Icon name="lesson" size={20} />
               Exemplo adaptado de vestibular
             </h2>
             {choices.length > 1 && (
-              <button type="button" className="st-btn" onClick={draw}>
-                <Shuffle size={16} aria-hidden="true" /> Sortear outro exemplo
+              <button type="button" className="button small" onClick={draw}>
+                <Icon name="shuffle" size={16} /> Sortear outro exemplo
               </button>
             )}
           </header>
@@ -70,11 +69,11 @@ export function Examples({ data }: Props) {
           <section
             key={entry.id}
             id={entry.id}
-            className="st-example st-box st-formula-example"
+            className="window st-example st-formula-example"
           >
-            <header id="exemplo-formula">
+            <header id="exemplo-formula" className="st-head">
               <h2 id={entry.sourceAnchor}>
-                <Icon name="lesson" size={19} />
+                <Icon name="lesson" size={20} />
                 {entry.title}
               </h2>
             </header>
