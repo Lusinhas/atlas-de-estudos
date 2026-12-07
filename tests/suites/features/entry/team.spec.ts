@@ -1,8 +1,10 @@
-import { expect, type Page } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
+
+const inverted = { background: true, ink: true, blend: "normal" };
 
 async function enter(page: Page, site: { origin: string; password: string }) {
   const session = await page.request.post(`${site.origin}/api/admin/login`, {
@@ -221,6 +223,7 @@ test("a seleção das áreas desliza antes da troca de página e não se repete"
     moving: true,
     clip: expect.stringMatching(/^inset\(0px 0px 0px 0px /),
   });
+  expect(await inversion(target.locator(".editor-nav-mark"))).toEqual(inverted);
 });
 
 test("com movimento reduzido, a seleção das áreas muda sem deslizar", async ({
@@ -239,8 +242,10 @@ test("com movimento reduzido, a seleção das áreas muda sem deslizar", async (
   await page.waitForLoadState("networkidle");
   await expect(areas.locator("[data-painted], [data-moving]")).toHaveCount(0);
   expect(await departure(page)).toEqual({ moving: false, clip: "" });
-  const indicator = (link: Element) => getComputedStyle(link, "::before").clipPath;
-  expect(await target.evaluate(indicator)).toBe("none");
+  const mark = target.locator(".editor-nav-mark");
+  await expect(areas.locator(".editor-nav-mark:visible")).toHaveCount(1);
+  await expect(mark).toHaveCSS("clip-path", "none");
+  expect(await inversion(mark)).toEqual(inverted);
 });
 
 test("as políticas de acesso reúnem a caixa e o texto em um alvo completo", async ({
@@ -320,4 +325,23 @@ function recordDeparture(link: HTMLElement) {
 async function departure(page: Page) {
   const stored = await page.evaluate(() => sessionStorage.getItem("test:departure"));
   return JSON.parse(stored ?? "null");
+}
+
+function inversion(mark: Locator) {
+  return mark.evaluate((node) => {
+    const probe = document.createElement("span");
+    probe.style.background = "var(--select)";
+    probe.style.color = "var(--select-ink)";
+    node.append(probe);
+    const expected = getComputedStyle(probe);
+    const actual = getComputedStyle(node);
+    const result = {
+      background: actual.backgroundColor === expected.backgroundColor,
+      ink: actual.color === expected.color,
+      blend: actual.mixBlendMode,
+    };
+    probe.remove();
+
+    return result;
+  });
 }
