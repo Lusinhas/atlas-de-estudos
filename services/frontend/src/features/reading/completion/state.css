@@ -1,57 +1,73 @@
-.st-study .st-lessonactions .st-complete {
+.st-lessonactions .st-complete {
   position: relative;
   overflow: hidden;
   white-space: nowrap;
-  transition: none;
 }
-.st-study .st-lessonactions .st-complete[aria-pressed="true"] {
-  --action-edge: #17503e;
-  --action-hover: #206446;
-  border-color: #246547;
-  background-color: #277354;
+
+.st-complete[aria-pressed="true"] {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--success);
 }
+
+.st-complete[aria-pressed="true"]:hover {
+  border-color: var(--success);
+  background: var(--success-surface);
+  color: var(--success);
+}
+
+.st-complete[aria-pressed="true"]:is(:active, [data-pressed]) {
+  background: var(--success-surface);
+}
+
 .st-complete > span {
   display: inline-flex;
   flex: none;
   align-items: center;
   justify-content: center;
-  gap: 0.45rem;
+  gap: var(--space-2);
   pointer-events: none;
 }
+
 .st-complete > [data-current="false"] {
   position: absolute;
   opacity: 0;
-  transform: translateY(-3px);
+  translate: 0 -4px;
 }
-.st-complete svg {
-  flex: none;
-  stroke-dasharray: 24;
+
+.st-complete [data-current] path {
+  stroke-dasharray: 16;
   stroke-dashoffset: 0;
 }
-.st-complete [data-current="false"] svg {
-  stroke-dashoffset: 24;
+
+.st-complete [data-current="false"] path {
+  stroke-dashoffset: 16;
 }
+
 @media (prefers-reduced-motion: no-preference) {
-  .st-study .st-lessonactions .st-complete[data-motion] {
+  .st-reader .st-complete[data-motion] {
     transition:
-      background-color 300ms ease,
-      border-color 300ms ease,
-      box-shadow 300ms ease,
-      translate 140ms ease;
+      background-color var(--duration-base) var(--ease-out),
+      border-color var(--duration-base) var(--ease-out),
+      color var(--duration-base) var(--ease-out),
+      box-shadow var(--duration-instant) var(--ease-out),
+      translate var(--duration-instant) var(--ease-out);
   }
+
   .st-complete[data-motion] > span {
     transition:
-      opacity 115ms ease-out,
-      transform 150ms ease-out;
+      opacity var(--duration-instant) var(--ease-in),
+      translate var(--duration-instant) var(--ease-in);
   }
+
   .st-complete[data-motion] > [data-current="true"] {
-    transition-duration: 190ms, 210ms;
-    transition-delay: 100ms;
+    transition-timing-function: var(--ease-out);
+    transition-duration: var(--duration-base);
+    transition-delay: var(--duration-instant);
   }
-  .st-complete[data-motion] svg {
-    transition: stroke-dashoffset 235ms ease;
-  }
-  .st-complete[data-motion] [data-current="true"] svg {
-    transition-delay: 80ms;
+
+  .st-complete[data-motion] path {
+    transition: stroke-dashoffset var(--duration-slow) var(--ease-out)
+      var(--duration-instant);
   }
 }

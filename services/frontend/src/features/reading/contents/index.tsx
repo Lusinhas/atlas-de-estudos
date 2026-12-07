@@ -18,7 +18,7 @@ function ContentsMenu({ links }: { links: Entry[] }) {
     <>
       <button
         type="button"
-        className="st-contents-trigger"
+        className="button small st-contents-trigger"
         ref={trigger}
         popoverTarget={id}
       >

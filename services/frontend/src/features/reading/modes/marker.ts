@@ -22,7 +22,10 @@ export function useMarker(mode: Mode) {
         item.left - bounds.left,
       ].map((offset) => `${offset}px`);
 
-      container.style.setProperty("--mode-clip", `inset(${edges.join(" ")} round 7px)`);
+      container.style.setProperty(
+        "--mode-clip",
+        `inset(${edges.join(" ")} round var(--radius-m))`,
+      );
     };
 
     measure();

@@ -25,23 +25,10 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
       return;
     }
 
-    const bounds = surface.getBoundingClientRect();
     const forward = modes.indexOf(mode) > modes.indexOf(from);
-    const space = forward
-      ? document.documentElement.clientWidth - bounds.right
-      : bounds.left;
-    const distance = Math.min(Math.max(16, Math.round(bounds.width * 0.035)), space);
-    if (distance <= 0) {
-      return;
-    }
+    const arrival = slide(surface, forward);
 
-    const offset = forward ? distance : -distance;
-    const arrival = surface.animate(
-      [{ transform: `translateX(${offset}px)` }, { transform: "translateX(0)" }],
-      { duration: 230, easing: "cubic-bezier(0.22, 0.78, 0.28, 1)" },
-    );
-
-    return () => arrival.cancel();
+    return () => arrival?.cancel();
   }, [mode, modes]);
 
   useEffect(() => {
@@ -50,6 +37,7 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
 
     return () => window.removeEventListener("popstate", restore);
   }, [modes]);
+
   function change(next: Mode) {
     if (next === mode) {
       return;
@@ -60,4 +48,37 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
   }
 
   return { mode, change, panel };
+}
+
+function slide(surface: HTMLElement, forward: boolean) {
+  const bounds = surface.getBoundingClientRect();
+  const space = forward
+    ? document.documentElement.clientWidth - bounds.right
+    : bounds.left;
+  const distance = Math.min(Math.max(16, Math.round(bounds.width * 0.035)), space);
+
+  if (distance <= 0) {
+    return;
+  }
+
+  const offset = forward ? distance : -distance;
+  const tokens = getComputedStyle(document.documentElement);
+
+  return surface.animate(
+    [
+      { transform: `translateX(${offset}px)`, opacity: 0 },
+      { transform: "translateX(0)", opacity: 1 },
+    ],
+    {
+      duration: milliseconds(tokens.getPropertyValue("--duration-page")),
+      easing: tokens.getPropertyValue("--ease-out").trim() || "ease-out",
+    },
+  );
+}
+
+function milliseconds(token: string) {
+  const value = Number.parseFloat(token);
+  const scale = token.trim().endsWith("ms") ? 1 : 1000;
+
+  return Number.isFinite(value) ? value * scale : 0;
 }

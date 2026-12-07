@@ -1,134 +1,169 @@
 .st-sequence {
+  --disclosure-duration: var(--duration-slow);
+  --disclosure-easing: var(--ease-out);
+  position: sticky;
+  top: var(--space-3);
   grid-column: 2;
-  grid-row: 1 / span 2;
-  align-self: start;
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid #a7bddc;
-  border-radius: 14px;
-  box-shadow: 0 3px #c1d1e8;
+  grid-row: 2;
+  max-height: calc(100dvh - 2 * var(--space-3));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  scrollbar-width: thin;
 }
+
 .st-sequence-heading {
-  padding: 14px 16px 16px;
-  border-bottom: 1px solid #c1d3eb;
-  background: #e6effd;
-}
-.st-sequence-heading :is(small, p) {
-  color: #3e5c83;
-  font:
-    620 0.83rem / 1.45 Inter,
-    sans-serif;
-}
-.st-sequence-heading h2 {
-  margin-block: 2px;
-  color: #224270;
-  font:
-    710 1.2rem / 1.25 Inter,
-    sans-serif;
-  overflow-wrap: anywhere;
-}
-.st-sequence-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 11px 14px;
-  min-height: 44px;
-}
-.st-study .st-sequence-home {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 37px;
-  margin: 5px 14px 16px;
-  padding: 6px 10px;
-  border: 1px solid #a9bfdf;
-  border-radius: 8px;
-  background: #eef4ff;
-  box-shadow: 0 2px #c0d0e7;
-  color: #294981;
-  font:
-    650 0.89rem / 1.35 Inter,
-    sans-serif;
-}
-@media (max-width: 850px) {
-  .st-study .st-sequence-home {
-    width: fit-content;
-  }
-}
-.st-sequence-copy {
-  flex: 1;
   display: grid;
-  min-width: 0;
-  gap: 2px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.st-sequence-heading > .eyebrow,
+.st-sequence-heading > p {
+  grid-row: 1;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 var(--space-4);
+  font: var(--weight-medium) var(--text-micro) / 1.2 var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.st-sequence-heading > .eyebrow {
+  grid-column: 1 / -1;
+  border-bottom: 1px solid var(--line);
+  background: var(--overlay);
+  color: var(--text-soft);
+}
+
+.st-sequence-heading > p {
+  grid-column: 2;
+  color: var(--text-faint);
+}
+
+.st-sequence-heading > h2 {
+  grid-column: 1 / -1;
+  padding: var(--space-4) var(--space-4) var(--space-3);
+  color: var(--text);
   overflow-wrap: anywhere;
 }
-.st-sequence-copy strong {
-  font-size: 15px;
-  font-weight: 650;
-  line-height: 1.35;
-}
-.st-sequence-copy small {
-  color: #4c6482;
-  font-size: 12px;
-  font-weight: 550;
-  line-height: 1.35;
-}
-.st-sequence-row {
-  border-top: 1px solid #d8e3f2;
+
+.st-sequence .st-sequence-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3.5rem;
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  text-decoration: none;
   list-style: none;
+  transition: background-color var(--duration-instant) var(--ease-out);
 }
-.st-sequence summary::-webkit-details-marker {
+
+.st-sequence-row::-webkit-details-marker {
   display: none;
 }
-.st-sequence :is(a, summary) > svg {
-  flex: none;
-  color: #3c6095;
-  transition: transform 150ms ease;
+
+.st-sequence-copy {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
-.st-sequence details[open] summary > svg {
+
+.st-sequence-copy strong {
+  font: var(--weight-strong) var(--text-ui) / 1.35 var(--font-text);
+}
+
+.st-sequence-row > svg {
+  color: var(--text-faint);
+  transition:
+    color var(--duration-quick) var(--ease-out),
+    translate var(--duration-quick) var(--ease-out);
+}
+
+.st-sequence .st-sequence-row:hover {
+  background: var(--raised);
+}
+
+.st-sequence .st-sequence-row:is(:active, [data-pressed]) {
+  background: var(--overlay);
+}
+
+.st-sequence .st-sequence-row:focus-visible {
+  outline-offset: -2px;
+}
+
+.st-sequence a.st-sequence-row:hover > svg {
+  color: var(--area);
+  translate: 2px 0;
+}
+
+.st-sequence details[open] > summary > svg:last-child {
   transform: rotate(180deg);
 }
-.st-sequence summary:is(:active, [data-pressed]) {
-  background: #dce9fc;
-  color: #183a76;
+
+.st-sequence a.st-sequence-row[data-previous]:hover > svg {
+  translate: -2px 0;
 }
+
 .st-sequence-unit {
-  padding: 0 14px 10px;
+  display: grid;
+  gap: 2px;
+  padding: 0 var(--space-3) var(--space-3);
 }
+
 .st-sequence-unit .rich {
-  margin-bottom: 6px;
-  font-size: 14px;
-  line-height: 1.5;
+  padding: 0 var(--space-1) var(--space-2);
+  color: var(--text-soft);
+  font-size: var(--text-small);
+  line-height: 1.55;
 }
-.st-sequence-unit a {
-  display: block;
-  padding: 7px 10px;
-  border-radius: 5px;
-  font-size: 14px;
+
+.st-sequence-unit a[href] {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  font-size: var(--text-small);
   line-height: 1.4;
+  text-decoration: none;
+  transition: background-color var(--duration-instant) var(--ease-out);
 }
-.st-sequence-unit [aria-current] {
-  background: #ecf3fd;
-  font-weight: 650;
+
+.st-sequence-unit a:hover {
+  background: var(--overlay);
+  color: var(--text);
 }
-.st-sequence :is(a, summary):focus-visible {
-  outline-offset: -3px;
+
+.st-sequence-unit a[aria-current] {
+  background: var(--select);
+  color: var(--select-ink);
+  font-weight: var(--weight-strong);
 }
-@media (hover: hover) {
-  .st-sequence :is(a, summary):hover {
-    background-color: #e9f1fd;
+
+.st-sequence .st-sequence-home {
+  width: calc(100% - 2 * var(--space-4));
+  margin: var(--space-2) var(--space-4) var(--space-4);
+}
+
+@media (max-width: 960px) {
+  .st-sequence {
+    position: static;
+    grid-column: 1;
+    grid-row: auto;
+    max-height: none;
+    margin-top: var(--space-10);
   }
-  .st-sequence-home:hover > svg {
-    transform: translateX(2px);
-  }
 }
+
 @media (prefers-reduced-motion: reduce) {
-  .st-sequence :is(a, summary),
-  .st-sequence :is(a, summary) > svg {
-    transition: none;
-  }
-  .st-sequence-home:hover > svg {
-    transform: none;
+  .st-sequence a.st-sequence-row:hover > svg {
+    translate: none;
   }
 }

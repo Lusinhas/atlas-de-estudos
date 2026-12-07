@@ -1,0 +1,75 @@
+.st-reader :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.st-reader :is(label, legend) {
+  color: inherit;
+  font: inherit;
+}
+
+.st-reader :where(.crumb) a {
+  color: var(--text-soft);
+}
+
+.st-reader a:where(.button) {
+  color: var(--text);
+}
+
+.st-reader .card {
+  transition:
+    border-color var(--duration-quick) var(--ease-out),
+    background-color var(--duration-quick) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-out);
+}
+
+.st-reader .button {
+  transition:
+    background-color var(--duration-quick) var(--ease-out),
+    border-color var(--duration-quick) var(--ease-out),
+    color var(--duration-quick) var(--ease-out),
+    box-shadow var(--duration-instant) var(--ease-out),
+    translate var(--duration-instant) var(--ease-out);
+}
+
+.st-reader :is(button, .button):is(:hover, :focus-visible):not(:disabled) {
+  transform: none;
+}
+
+.st-reader .button:disabled {
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.st-reader :is(.st-entry, .st-pilot) label > textarea {
+  display: block;
+  width: 100%;
+  min-height: 6rem;
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text);
+  font: var(--text-body) / var(--leading-read) var(--font-text);
+}
+
+.st-reader :is(.st-entry, .st-pilot) label > textarea:hover {
+  border-color: var(--blue-400);
+}
+
+.st-reader :is(.st-entry, .st-pilot) label > textarea:focus {
+  border-color: var(--blue-300);
+}
+
+.st-reader .st-pilot label > input[type="range"] {
+  display: block;
+  width: 100%;
+  min-height: var(--control-height);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  accent-color: var(--accent);
+}

@@ -34,9 +34,9 @@ export function Sequence({
   }
 
   return (
-    <nav className="st-sequence st-box" aria-label="Sequência de estudo">
+    <nav className="st-sequence" aria-label="Sequência de estudo">
       <header className="st-sequence-heading">
-        <small>Na sequência</small>
+        <span className="eyebrow">Na sequência</span>
         <h2>{title}</h2>
         {context && <p>{context}</p>}
       </header>
@@ -65,7 +65,7 @@ export function Sequence({
           title={next.title}
         />
       )}
-      <a className="st-sequence-home" href={base}>
+      <a className="button small st-sequence-home" href={base}>
         {strategy ? "Ver estratégias de prova" : "Ver aulas do curso"}
         <Icon name="arrow" size={15} />
       </a>
@@ -85,9 +85,9 @@ function SequenceLink({
   previous?: boolean;
 }) {
   return (
-    <a className="st-sequence-row" href={href}>
+    <a className="st-sequence-row" href={href} data-previous={previous || undefined}>
       <span className="st-sequence-copy">
-        <small>{label}</small>
+        <span className="eyebrow">{label}</span>
         <strong>{title}</strong>
       </span>
       <Icon name={previous ? "back" : "arrow"} size={16} />
