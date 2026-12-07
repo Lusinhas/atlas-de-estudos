@@ -30,7 +30,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
   return (
     <nav className="pr-pager" aria-label="Paginação">
       <p>
-        <strong>{formatCount(total)}</strong> resultados
+        <strong>{formatCount(total)}</strong> resultados · página {page} de {last}
       </p>
       <div>
         <Direction previous href={page > 1 ? href(page - 1) : undefined} />
@@ -40,6 +40,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
               <span aria-hidden="true">…</span>
             )}
             <a
+              className="button small"
               href={href(number)}
               aria-current={page === number ? "page" : undefined}
               aria-label={`Página ${number} de ${last}`}
@@ -59,11 +60,22 @@ function Direction({ previous, href }: { previous?: boolean; href?: string }) {
   const icon = <AtlasIcon name="arrow" size={15} />;
 
   return href ? (
-    <a aria-label={label} href={href} rel={previous ? "prev" : "next"}>
+    <a
+      className="button small"
+      aria-label={label}
+      href={href}
+      rel={previous ? "prev" : "next"}
+    >
       {icon}
     </a>
   ) : (
-    <button type="button" disabled aria-label={label} data-previous={previous}>
+    <button
+      className="button small"
+      type="button"
+      disabled
+      aria-label={label}
+      data-previous={previous}
+    >
       {icon}
     </button>
   );

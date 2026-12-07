@@ -1,5 +1,8 @@
-import type { ReactNode } from "react";
-import { Illustration } from "~/ui/elements";
+import { createContext, type ReactNode, useContext } from "react";
+import { Crumb } from "~/ui/common";
+import { PageHeader } from "~/ui/elements";
+
+export const PracticeArea = createContext<string | undefined>(undefined);
 
 interface FrameProps {
   label: string;
@@ -8,13 +11,11 @@ interface FrameProps {
 }
 
 export function Frame({ label, back, children }: FrameProps) {
+  const area = useContext(PracticeArea);
+
   return (
-    <div className="wrap page practice">
-      <nav className="crumb" aria-label="Caminho da página">
-        <a href="/">Início</a>
-        <span>/</span>
-        {back ? <a href={back}>{label}</a> : label}
-      </nav>
+    <div className="wrap page practice" data-area={area}>
+      <Crumb label={label} href={back} />
       {children}
     </div>
   );
@@ -23,21 +24,31 @@ export function Frame({ label, back, children }: FrameProps) {
 interface BannerProps {
   title: string;
   description: string;
+  eyebrow?: ReactNode;
   art?: string;
   compact?: boolean;
   children?: ReactNode;
 }
 
-export function Banner({ title, description, art, compact, children }: BannerProps) {
+export function Banner({
+  title,
+  description,
+  eyebrow,
+  art,
+  compact,
+  children,
+}: BannerProps) {
   return (
-    <header className={`pr-banner${compact ? " compact" : ""}`}>
-      <div>
-        <h1>{title}</h1>
-        <p>{description}</p>
+    <div className="pr-banner" data-compact={compact || undefined}>
+      <PageHeader
+        title={title}
+        description={description}
+        eyebrow={eyebrow}
+        image={art ? `/art/sections/${art}` : undefined}
+      >
         {children}
-      </div>
-      {art && <Illustration key={art} src={`/art/sections/${art}`} />}
-    </header>
+      </PageHeader>
+    </div>
   );
 }
 
@@ -62,7 +73,7 @@ export function Outside({
       aria-label={label}
       target="_blank"
       rel="noreferrer"
-      className={`pr-button${primary ? " primary" : ""}`}
+      className={primary ? "button primary" : "button"}
     >
       {children}
     </a>
