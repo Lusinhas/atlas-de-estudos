@@ -19,8 +19,8 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 
 Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado, entrada única da ilustração e movimento reduzido. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
 
-- [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header.spec.ts)
-- [Teste de movimento no navegador](../../tests/suites/features/navigation/motion.spec.ts)
+- [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/frame/header.spec.ts)
+- [Teste de movimento no navegador](../../tests/suites/features/navigation/motion/motion.spec.ts)
 - [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
 
 ## Navegação e busca
@@ -42,7 +42,7 @@ A busca recebe um termo, solicita os grupos de resultados públicos e prepara ca
 
 Verificação direcionada. Confira seleção, foco e atalhos no navegador e trechos, fórmulas e links no teste da busca.
 
-- [Controles do cabeçalho](../../tests/suites/features/navigation/controls.spec.ts)
+- [Atalhos do cabeçalho](../../tests/suites/features/navigation/controls/shortcuts.spec.ts)
 - [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
 
 ## Biblioteca, cursos e leitor de aula

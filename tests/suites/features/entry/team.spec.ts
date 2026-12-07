@@ -1,18 +1,9 @@
-import { expect, type Locator, type Page } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
+import { enterTeam } from "./session";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
-
-const inverted = { background: true, ink: true, blend: "normal" };
-
-async function enter(page: Page, site: { origin: string; password: string }) {
-  const session = await page.request.post(`${site.origin}/api/admin/login`, {
-    headers: { Origin: site.origin },
-    data: { username: editor, password: site.password },
-  });
-  expect(session.ok()).toBe(true);
-}
 
 test("a equipe entra na instalação aberta após corrigir suas credenciais", async ({
   page,
@@ -105,7 +96,7 @@ test("a equipe busca uma aula, registra uma instituição e confere a auditoria"
   page,
   site,
 }) => {
-  await enter(page, site);
+  await enterTeam(page, site);
   await page.goto(`${site.origin}/admin`);
 
   const collections = page.getByRole("list", { name: "Coleções editoriais" });
@@ -164,7 +155,7 @@ test("a exclusão de um registro pede confirmação e pode ser cancelada", async
   site,
 }) => {
   const headers = { Origin: site.origin };
-  await enter(page, site);
+  await enterTeam(page, site);
   const { csrfToken } = await (
     await page.request.get(`${site.origin}/api/admin/me`)
   ).json();
@@ -201,82 +192,6 @@ test("a exclusão de um registro pede confirmação e pode ser cancelada", async
   await expect(records).not.toContainText("Instituto descartável");
 });
 
-test("a seleção das áreas desliza antes da troca de página e não se repete", async ({
-  page,
-  site,
-}) => {
-  await enter(page, site);
-  await page.goto(`${site.origin}/admin/aulas`);
-  const areas = page.getByRole("navigation", { name: "Áreas administrativas" });
-  const rail = areas.locator("[data-painted]");
-  const target = areas.getByRole("link", { name: "Questões" });
-  await expect(rail).toHaveCount(1);
-  await target.evaluate(recordDeparture);
-
-  await target.click();
-  await expect(target).toHaveAttribute("aria-current", "page");
-  await expect(rail).toHaveCount(1);
-  await expect(rail).not.toHaveAttribute("data-moving");
-  await expect(target).toHaveCSS("--tab-clip", /^inset\(0px 0px 0px 0px /);
-  expect(await departure(page)).toEqual({
-    moving: true,
-    clip: expect.stringMatching(/^inset\(0px 0px 0px 0px /),
-  });
-  expect(await inversion(target.locator(".editor-nav-mark"))).toEqual(inverted);
-});
-
-test("com movimento reduzido, a seleção das áreas muda sem deslizar", async ({
-  page,
-  site,
-}) => {
-  await page.emulateMedia({ reducedMotion: "reduce" });
-  await enter(page, site);
-  await page.goto(`${site.origin}/admin/aulas`, { waitUntil: "networkidle" });
-  const areas = page.getByRole("navigation", { name: "Áreas administrativas" });
-  const target = areas.getByRole("link", { name: "Questões" });
-  await target.evaluate(recordDeparture);
-
-  await target.click();
-  await expect(target).toHaveAttribute("aria-current", "page");
-  await page.waitForLoadState("networkidle");
-  await expect(areas.locator("[data-painted], [data-moving]")).toHaveCount(0);
-  expect(await departure(page)).toEqual({ moving: false, clip: "" });
-  const mark = target.locator(".editor-nav-mark");
-  await expect(areas.locator(".editor-nav-mark:visible")).toHaveCount(1);
-  await expect(mark).toHaveCSS("clip-path", "none");
-  expect(await inversion(mark)).toEqual(inverted);
-});
-
-test("as políticas de acesso reúnem a caixa e o texto em um alvo completo", async ({
-  page,
-  site,
-  hasTouch,
-}) => {
-  await enter(page, site);
-  await page.goto(`${site.origin}/admin/estudantes`);
-  const policies = page.getByRole("region", { name: "Acesso à plataforma" });
-  const boxes = policies.getByRole("checkbox");
-  await expect(boxes).toHaveCount(3);
-  const minimum = (page.viewportSize()?.width ?? 1440) <= 720 ? 44 : 40;
-
-  for (const box of await boxes.all()) {
-    const target = await box.evaluate((input: HTMLInputElement) => {
-      const label = input.labels?.[0];
-      return {
-        wraps: Boolean(label?.contains(input)),
-        height: label?.getBoundingClientRect().height ?? 0,
-      };
-    });
-    expect(target.wraps).toBe(true);
-    expect(target.height).toBeGreaterThanOrEqual(minimum);
-  }
-
-  const name = "Permitir que estudantes criem contas";
-  const text = policies.getByText(name, { exact: true });
-  await (hasTouch ? text.tap() : text.click());
-  await expect(policies.getByRole("checkbox", { name })).toBeChecked();
-});
-
 async function holdLogin(page: Page) {
   const path = "/api/admin/login";
   let count = 0;
@@ -307,40 +222,4 @@ async function holdLogin(page: Page) {
       return response;
     },
   };
-}
-
-function recordDeparture(link: HTMLElement) {
-  window.navigation.addEventListener(
-    "navigate",
-    () => {
-      const moving = Boolean(link.parentElement?.hasAttribute("data-moving"));
-      const clip = link.style.getPropertyValue("--tab-clip");
-      sessionStorage.setItem("test:departure", JSON.stringify({ moving, clip }));
-    },
-    { once: true },
-  );
-}
-
-async function departure(page: Page) {
-  const stored = await page.evaluate(() => sessionStorage.getItem("test:departure"));
-  return JSON.parse(stored ?? "null");
-}
-
-function inversion(mark: Locator) {
-  return mark.evaluate((node) => {
-    const probe = document.createElement("span");
-    probe.style.background = "var(--select)";
-    probe.style.color = "var(--select-ink)";
-    node.append(probe);
-    const expected = getComputedStyle(probe);
-    const actual = getComputedStyle(node);
-    const result = {
-      background: actual.backgroundColor === expected.backgroundColor,
-      ink: actual.color === expected.color,
-      blend: actual.mixBlendMode,
-    };
-    probe.remove();
-
-    return result;
-  });
 }

@@ -1,4 +1,4 @@
-import { StyleSheets } from "~/application/server/preload";
+import { StyleSheets } from "~/application/server/head";
 import { Icon, PageHeader } from "~/ui/elements";
 import { Footer } from "~/ui/footer";
 import { Header } from "~/ui/header";

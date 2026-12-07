@@ -15,6 +15,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **documentation/**
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
+      - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas, inclusive em cores forçadas, e que o menu da documentação fecha com Escape, toque fora e retorno pelo histórico no celular.
     - **enrollment/**
 
       - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e as políticas de acervo, cadastro e confirmação definidas pelo ambiente sem alterar as preferências salvas.
@@ -26,7 +27,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **entry/**
       - [home.spec.ts](../../tests/suites/features/entry/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
       - [links.spec.ts](../../tests/suites/features/entry/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
-      - [team.spec.ts](../../tests/suites/features/entry/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la. Percorre busca, cadastro, área atual na navegação e histórico em tabela e confirma ou cancela a exclusão de um registro pela janela modal. Confere que a seleção das áreas desliza só na página de origem e muda sem deslizar com movimento reduzido.
+      - [session.ts](../../tests/suites/features/entry/session.ts) — Abre a sessão editorial pela API para os cenários da equipe e da navegação editorial.
+      - [team.spec.ts](../../tests/suites/features/entry/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la. Percorre busca, cadastro, área atual na navegação e histórico em tabela e confirma ou cancela a exclusão de um registro pela janela modal.
 
     - **exams/**
       - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Alterna zero, uma e oito bancas no D1, confere a navegação por instituição e por simulados e exercita filtros de ano e busca.
@@ -53,15 +55,22 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes, verifica a separação das anotações e acompanha a atualização do caderno em outra aba sem BroadcastChannel.
     - **navigation/**
 
-      - [controls.spec.ts](../../tests/suites/features/navigation/controls.spec.ts) — Verifica a imagem do atalho de sincronização, sua adaptação à largura, o foco, a navegação pela tecla Enter e o alinhamento das linhas de conexão da sincronização no computador e no celular.
-      - [credits.spec.ts](../../tests/suites/features/navigation/credits.spec.ts) — Confere o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
-      - [header.spec.ts](../../tests/suites/features/navigation/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e entrada animada da ilustração.
-      - [motion.spec.ts](../../tests/suites/features/navigation/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
-      - **snapshots/**
-        - **celular/**
-          - [sincronizar.png](../../tests/suites/features/navigation/snapshots/celular/sincronizar.png) — Registra o atalho de sincronização no celular.
-        - **computador/**
-          - [sincronizar.png](../../tests/suites/features/navigation/snapshots/computador/sincronizar.png) — Registra o atalho de sincronização no computador.
+      - **controls/**
+        - [feedback.spec.ts](../../tests/suites/features/navigation/controls/feedback.spec.ts) — Confere que o botão de busca e os links do rodapé reagem ao ponteiro e à pressão sem deslocamento, com e sem movimento reduzido, e que a alternativa marcada continua distinguível em cores forçadas.
+        - [rows.spec.ts](../../tests/suites/features/navigation/controls/rows.spec.ts) — Confere o alinhamento das linhas de conexão da sincronização no computador e o empilhamento do conteúdo no celular.
+        - [shortcuts.spec.ts](../../tests/suites/features/navigation/controls/shortcuts.spec.ts) — Verifica o foco e a seção atual em vídeo invertido na navegação pessoal, a imagem do atalho de sincronização, sua adaptação à largura e a navegação pela tecla Enter.
+        - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada política de acesso do painel reúne a caixa e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
+        - **snapshots/**
+          - **celular/**
+            - [sincronizar.png](../../tests/suites/features/navigation/controls/snapshots/celular/sincronizar.png) — Registra o atalho de sincronização no celular.
+          - **computador/**
+            - [sincronizar.png](../../tests/suites/features/navigation/controls/snapshots/computador/sincronizar.png) — Registra o atalho de sincronização no computador.
+      - **frame/**
+        - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
+        - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript, entrada animada da ilustração e a busca do cabeçalho livre dos atalhos em qualquer largura.
+      - **motion/**
+        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere que a seleção das áreas editoriais desliza só na página de origem e muda sem deslizar com movimento reduzido.
+        - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
     - **notebook/**
 
       - **layout/**
