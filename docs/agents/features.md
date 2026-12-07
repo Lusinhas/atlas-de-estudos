@@ -101,6 +101,7 @@ Verificação direcionada. Confira o gabarito e a numeração por caderno, a esc
 - [Teste de ocorrências em cadernos de prova](../../services/backend/tests/database/catalog/members.rs)
 - [Navegação por caderno](../../services/frontend/tests/practice/booklet.test.ts)
 - [Filtro no navegador](../../tests/suites/features/practice/catalog/bank.spec.ts)
+- [Largura dos filtros no celular](../../tests/suites/features/practice/catalog/filters.spec.ts)
 
 ## Respostas, pistas e simulados
 
