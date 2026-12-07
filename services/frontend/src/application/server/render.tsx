@@ -2,11 +2,21 @@ import { renderToString } from "react-dom/server.edge";
 import { Atlas } from "~/application/client/app";
 import { route, type Snapshot } from "~/application/routing";
 import { isListing } from "~/application/routing/catalog";
+import { section } from "~/application/routing/section";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { isSectionPage } from "~/ui/header/links";
 import { Preload } from "./preload";
+
+const summary =
+  "Aulas, questões comentadas e provas dos vestibulares brasileiros para entender, " +
+  "praticar e revisar.";
+const fonts = [
+  "/fonts/plex/normal.woff2",
+  "/fonts/mono/medium.woff2",
+  "/fonts/jersey/regular.woff2",
+];
 
 export function documentResponse(page: Snapshot, method: string, requestId?: string) {
   const markup = method === "HEAD" ? null : renderToString(<Document page={page} />);
@@ -51,8 +61,26 @@ function Document({ page }: { page: Snapshot }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{page.title}</title>
+        <meta name="description" content={summary} />
+        <meta name="color-scheme" content="dark" />
+        <meta name="theme-color" content="#121722" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <link rel="stylesheet" href="/math/katex.min.css" />
+        {fonts.map((font) => (
+          <link
+            rel="preload"
+            href={font}
+            as="font"
+            type="font/woff2"
+            crossOrigin=""
+            key={font}
+          />
+        ))}
+        <link
+          rel="stylesheet"
+          href="/math/katex.min.css"
+          media={deferredMath(path, page.landing) ? "print" : undefined}
+          data-math=""
+        />
         <link rel="stylesheet" href="/app.css" />
         <link
           rel="expect"
@@ -73,4 +101,8 @@ function Document({ page }: { page: Snapshot }) {
       </body>
     </html>
   );
+}
+
+function deferredMath(path: string, landing?: boolean) {
+  return !!landing || ["home", "identity"].includes(section(path) ?? "");
 }
