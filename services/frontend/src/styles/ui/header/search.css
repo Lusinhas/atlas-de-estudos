@@ -1,5 +1,18 @@
 .global-search {
+  position: relative;
+  inset: auto;
+  flex: 1 1 auto;
+  display: block;
+  width: auto;
+  max-width: 40rem;
   min-width: 0;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: none;
+  color: inherit;
 }
 
 .finder {
@@ -10,23 +23,30 @@
   border: 1px solid var(--control-line);
   border-radius: var(--radius-m);
   background: var(--sunken);
-  box-shadow: inset 0 2px 0 var(--well-shadow);
-  transition: border-color var(--duration-quick) var(--ease-out);
+  transition:
+    border-color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 .finder::before {
-  content: ">" / "";
-  padding-inline: var(--space-3) var(--space-1);
-  color: var(--blue-300);
-  font: var(--weight-medium) var(--size-ui) / 1 var(--font-ui);
+  content: "";
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-inline: var(--space-3) var(--space-2);
+  background: var(--text-faint);
+  mask:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M15 14.3 10.8 10a5.5 5.5 0 1 0-.7.7l4.2 4.3zM2 6.5A4.5 4.5 0 1 1 6.5 11 4.5 4.5 0 0 1 2 6.5'/%3E%3C/svg%3E")
+    center / contain no-repeat;
 }
 
 .finder:hover {
-  border-color: var(--blue-400);
+  border-color: var(--text-faint);
 }
 
 .finder:focus-within {
-  border-color: var(--blue-300);
+  border-color: var(--accent);
+  background: var(--surface);
   outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
@@ -35,13 +55,14 @@
   flex: 1;
   min-width: 0;
   height: 100%;
+  min-height: 0;
   padding: 0 var(--space-2) 0 0;
   border: 0;
   background: none;
   color: var(--text);
   font-size: var(--size-ui);
   text-overflow: ellipsis;
-  caret-color: var(--focus);
+  box-shadow: none;
   outline: none;
 }
 
@@ -50,32 +71,23 @@
   opacity: 1;
 }
 
-.finder input::-webkit-search-cancel-button {
-  filter: invert(0.75);
-}
-
 .finder kbd {
   margin-right: var(--space-1);
-  padding: 1px 6px;
-  border: 1px solid var(--line-strong);
-  border-bottom-width: 2px;
-  border-radius: var(--radius-s);
-  color: var(--text-faint);
-  font-size: var(--size-micro);
 }
 
 .finder > button {
   display: grid;
   place-items: center;
   align-self: stretch;
-  width: 38px;
+  width: 40px;
   border: 0;
   border-left: 1px solid var(--line-strong);
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
   background: none;
   color: var(--text-soft);
   transition:
-    color var(--duration-quick) var(--ease-out),
-    background-color var(--duration-quick) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 .finder > button:hover {
@@ -95,13 +107,42 @@
   display: none;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1279px) {
   .finder kbd {
     display: none;
   }
 }
 
-@media (max-width: 720px), (pointer: coarse) {
+@media (max-width: 1023px) {
+  .global-search:not(:popover-open) {
+    display: none;
+  }
+
+  .global-search:popover-open {
+    position: fixed;
+    inset: 0 0 auto;
+    max-width: none;
+    padding: var(--space-2) var(--space-3);
+    border-bottom: 1px solid var(--line-strong);
+    background: var(--surface);
+    box-shadow: var(--depth-float);
+    clip-path: inset(0 0 calc(-1 * var(--clip-bleed)));
+    transition:
+      clip-path var(--duration-base) var(--ease-snap),
+      overlay var(--duration-base) allow-discrete,
+      display var(--duration-base) allow-discrete;
+  }
+
+  @starting-style {
+    .global-search:popover-open {
+      clip-path: inset(0 0 100%);
+    }
+  }
+
+  .global-search::backdrop {
+    background: var(--backdrop);
+  }
+
   .finder {
     height: calc(var(--control-height) + 2px);
   }

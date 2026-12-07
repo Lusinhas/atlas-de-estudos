@@ -16,6 +16,7 @@ export function useSearchShortcut(input: RefObject<HTMLInputElement | null>) {
         ((event.ctrlKey || event.metaKey) && event.key === "k")
       ) {
         event.preventDefault();
+        reveal(input.current);
         input.current?.focus();
       }
     }
@@ -24,6 +25,14 @@ export function useSearchShortcut(input: RefObject<HTMLInputElement | null>) {
 
     return () => window.removeEventListener("keydown", focus);
   }, [input]);
+}
+
+function reveal(input: HTMLInputElement | null) {
+  const sheet = input?.closest<HTMLElement>("[popover]");
+
+  if (sheet && !sheet.checkVisibility()) {
+    sheet.showPopover();
+  }
 }
 
 export function nextIndex(current: number, size: number, forward: boolean) {

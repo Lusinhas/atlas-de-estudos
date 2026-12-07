@@ -3,7 +3,7 @@ import { protectedAsset } from "~/application/access/assets";
 import { documentation } from "~/application/documentation";
 import { pageTitle } from "~/application/routing";
 import { type Environment, unavailable, WorkerRuntime } from "~/application/worker";
-import { cookieTheme } from "~/ui/appearance";
+import { cookieMenu, cookieTheme } from "~/ui/appearance";
 import { load } from "./load";
 import { documentResponse } from "./render";
 
@@ -50,14 +50,15 @@ export default {
 };
 
 async function documentRequest(request: Request, url: URL, runtime: WorkerRuntime) {
-  const theme = cookieTheme(request.headers.get("cookie"));
+  const cookie = request.headers.get("cookie");
+  const preferences = { theme: cookieTheme(cookie), menu: cookieMenu(cookie) };
 
   try {
     const result = await load(request, runtime);
 
     return result instanceof Response
       ? result
-      : documentResponse(result, request.method, runtime.requestId, theme);
+      : documentResponse(result, request.method, runtime.requestId, preferences);
   } catch {
     const requestId = runtime.failure("ssr_render", 503);
 
@@ -65,7 +66,7 @@ async function documentRequest(request: Request, url: URL, runtime: WorkerRuntim
       const title = pageTitle(url, 503);
       const page = { url: url.href, status: 503, title, data: null };
 
-      return documentResponse(page, request.method, requestId, theme);
+      return documentResponse(page, request.method, requestId, preferences);
     } catch {
       return unavailable(request.method, "html", requestId);
     }

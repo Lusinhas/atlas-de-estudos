@@ -8,6 +8,7 @@ export interface Snapshot {
   data: unknown;
   landing?: boolean;
   student?: { restricted: boolean; id?: string; editorial: boolean };
+  menu?: "collapsed";
 }
 
 const titles: Record<string, string> = {

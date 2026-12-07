@@ -54,7 +54,7 @@
       }
     },
     {
-      "includes": ["src/ui/appearance/theme.ts"],
+      "includes": ["src/ui/appearance/theme.ts", "src/ui/header/motion/side.ts"],
       "linter": {
         "rules": {
           "suspicious": {

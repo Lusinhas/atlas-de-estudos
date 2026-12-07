@@ -1,35 +1,76 @@
-import { Fragment } from "react";
 import { Brand } from "~/ui/common";
+import { closest } from "~/ui/header/order";
 import { Credits } from "./credits";
 
-const links = [
-  ["/aulas", "Aulas"],
-  ["/caderno", "Meu caderno"],
-  ["/sincronizar", "Sincronizar aparelhos"],
-] as const;
+type Column = readonly [title: string, links: ReadonlyArray<readonly [string, string]>];
+
+const columns: readonly Column[] = [
+  [
+    "Estudar",
+    [
+      ["/aulas", "Aulas"],
+      ["/questoes", "Questões"],
+      ["/redacoes", "Redações"],
+      ["/provas", "Provas"],
+      ["/simulados", "Simulados"],
+      ["/treinos", "Treinos"],
+    ],
+  ],
+  [
+    "Seu caderno",
+    [
+      ["/caderno", "Meu caderno"],
+      ["/caderno/revisao", "Revisão espaçada"],
+      ["/caderno/erros", "Caderno de erros"],
+      ["/caderno/sem-rede", "Estudar sem rede"],
+      ["/sincronizar", "Sincronizar aparelhos"],
+    ],
+  ],
+  [
+    "Atlas",
+    [
+      ["/api/docs", "Documentação da API"],
+      ["/admin", "Área editorial"],
+    ],
+  ],
+];
+
+const hrefs = columns.flatMap(([, links]) => links.map(([href]) => href));
 
 export function Footer({ path }: { path: string }) {
+  const current = closest(path, hrefs);
+
   return (
     <footer className="site-footer">
-      <div className="wrap footer-stack">
-        <Brand />
-        <p className="footer-note">Aulas, questões e provas num só lugar.</p>
+      <div className="wrap footer-grid">
+        <div className="footer-brand">
+          <Brand />
+          <p className="footer-note">Aulas, questões e provas num só lugar.</p>
+        </div>
         <nav className="footer-links" aria-label="Rodapé">
-          {links.map(([href, label]) => (
-            <Fragment key={href}>
-              <a
-                className="footer-link"
-                href={href}
-                aria-current={
-                  path === href || path.startsWith(`${href}/`) ? "page" : undefined
-                }
-              >
-                {label}
-              </a>
-              <span className="footer-dot" aria-hidden="true" />
-            </Fragment>
+          {columns.map(([title, links], index) => (
+            <section className="footer-column" key={title}>
+              <h2>{title}</h2>
+              <ul>
+                {links.map(([href, label]) => (
+                  <li key={href}>
+                    <a
+                      className="footer-link"
+                      href={href}
+                      aria-current={href === current ? "page" : undefined}
+                    >
+                      {label}
+                    </a>
+                  </li>
+                ))}
+                {index === columns.length - 1 && (
+                  <li>
+                    <Credits />
+                  </li>
+                )}
+              </ul>
+            </section>
           ))}
-          <Credits />
         </nav>
       </div>
     </footer>

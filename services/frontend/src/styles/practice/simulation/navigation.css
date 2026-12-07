@@ -5,7 +5,7 @@
 .sim-tracker {
   position: sticky;
   z-index: 4;
-  top: var(--space-3);
+  top: var(--sticky-top);
   display: flex;
   align-items: center;
   flex-wrap: wrap;

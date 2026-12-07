@@ -536,10 +536,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/page/](../../services/frontend/src/styles/ui/page/)
 
 - [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
-- [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, divisão com coluna lateral, cabeçalhos de seção e colunas fixas.
-- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Define o respiro da página e o caminho com links e separadores.
+- [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo), cabeçalhos de seção e colunas fixas sob `--sticky-top`.
+- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo e o rodapé à direita, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha cortada pelo início.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
-- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios, a faixa e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`, e a nitidez das ilustrações.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`, com o sinal de seção no tom do erro.
 
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
@@ -560,31 +560,31 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/status/](../../services/frontend/src/styles/ui/status/)
 
-- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega a linha de estado, o botão de pausa, o painel de aparência e a pausa das animações em laço.
-- [status.css](../../services/frontend/src/styles/ui/status/status.css) — Desenha a linha de estado com o LED verde de conexão e troca a mensagem e a cor para âmbar quando a raiz recebe `data-offline`.
+- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega o indicador de conexão, o botão de pausa, o painel de aparência e a pausa das animações em laço.
+- [status.css](../../services/frontend/src/styles/ui/status/status.css) — Desenha a conexão como um ponto verde na barra, com o nome só para leitores de tela, e, quando a raiz recebe `data-offline`, troca para âmbar e mostra a faixa **Sem conexão** sob a barra.
 - [toggle.css](../../services/frontend/src/styles/ui/status/toggle.css) — Desenha o botão **Pausar animações** como linha do painel de aparência, transforma o símbolo de pausa em reprodução e troca o rótulo sem mudar a largura quando a raiz está pausada. O acesso à aparência só aparece depois que o script marca a raiz com `data-motion`.
-- [appearance.css](../../services/frontend/src/styles/ui/status/appearance.css) — Organiza o painel **Aparência** com o seletor de tema e a pausa das animações e desenha o botão que o abre.
+- [appearance.css](../../services/frontend/src/styles/ui/status/appearance.css) — Organiza o painel **Aparência** com o seletor de tema e a pausa das animações.
 - [pause.css](../../services/frontend/src/styles/ui/status/pause.css) — Reúne a pausa de toda animação em laço, como a faixa corrida, os esqueletos, as reticências, a faixa de carregamento e a sincronização do caderno, com `animation-play-state: paused` sob `data-motion="paused"`.
 
 ### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
 
 - [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega o rodapé, o painel de créditos e sua abertura.
-- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Abre o rodapé com uma transição pontilhada e centraliza a marca, a frase e os links compactos separados por pontos.
+- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Organiza o rodapé como mapa do site, com a marca e a frase ao lado de três colunas de links que viram duas no celular, com alvos de 44 px no toque.
 - [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Apresenta o painel de créditos com cabeçalho, botão de fechar e texto, com alvos de toque ampliados.
-- [popover.css](../../services/frontend/src/styles/ui/footer/popover.css) — Ancora o painel de créditos sobre o botão quando o navegador permite e anima sua abertura e seu fechamento.
+- [popover.css](../../services/frontend/src/styles/ui/footer/popover.css) — Ancora o painel de créditos sobre o botão quando o navegador permite e o desenrola para cima na abertura, recolhendo-o com esmaecimento no fechamento.
 
 ### [ui/brand/](../../services/frontend/src/styles/ui/brand/)
 
 - [index.ts](../../services/frontend/src/styles/ui/brand/index.ts) — Carrega a marca do Atlas, usada no cabeçalho e no rodapé. Vem antes do cabeçalho na cascata.
-- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Alinha o símbolo pixelado e o nome em Jersey 15 com o complemento em Instrument Sans e clareia a marca sob o ponteiro.
+- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Alinha o símbolo vetorial e o nome em Source Serif 4 com o complemento em IBM Plex Sans e leva a marca à cor de link sob o ponteiro.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
-- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a faixa da marca, as abas, o menu móvel e o campo de busca.
-- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos numa caixa com borda. A busca ocupa o espaço livre, os atalhos são teclas com borda e relevo, e nas telas estreitas os atalhos se reduzem ao caderno e a marca vira um alvo de toque completo. Até 480 px, a marca mostra só “Atlas” ao lado do símbolo.
-- [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Divide a faixa de seções igualmente numa caixa com borda e desenha as abas com passagem do ponteiro e pressão.
-- [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas, aberto numa caixa rebaixada como a faixa do computador.
-- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito, e encerra com reticências o texto de exemplo que não cabe no campo.
+- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a barra superior, o menu lateral, a gaveta e os menus da barra e a busca.
+- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Fixa a barra superior de `--bar-height` no topo e distribui o botão do menu, a marca, a conexão, a busca e os atalhos. Os botões da barra têm 40 px, ou 44 px no toque. Abaixo de 1280 px os atalhos mostram só o ícone com o nome acessível e a dica; abaixo de 1024 px a barra deixa de ser fixa, mostra **Menu**, a lupa, o caderno e **Entrar**, e esconde os demais atalhos, que vão para a gaveta.
+- [side.css](../../services/frontend/src/styles/ui/header/side.css) — Desenha o menu lateral com coluna interna fixa sob a barra, as seções com ícone e rótulo, as subpáginas recuadas por um fio e a marca na página aberta. Entre 1024 e 1279 px, e a partir de 1280 px quando a raiz tem `data-menu="collapsed"`, o menu vira um trilho de ícones com dicas que entram rápido e saem devagar.
+- [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Ancora os menus **Aparência** e **Minha conta** sob seus botões e, abaixo de 1024 px, transforma o menu lateral numa gaveta que desliza da esquerda sobre um fundo escurecido, com entrada e saída animadas, e acrescenta as ferramentas do caderno, a conta e a aparência.
+- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um campo largo com lupa, atalho de teclado e botão de envio, o acesso de entrada do acervo restrito e, abaixo de 1024 px, a folha de busca que se desenrola do topo quando a lupa é tocada.
 
 ### [ui/marks/](../../services/frontend/src/styles/ui/marks/)
 

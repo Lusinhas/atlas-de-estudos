@@ -1,6 +1,6 @@
 .footer-credits:has(.footer-credit-panel:popover-open) > .footer-credit-trigger {
   color: var(--text);
-  text-decoration-color: var(--focus);
+  text-decoration-color: currentColor;
 }
 
 .footer-credit-panel {
@@ -11,7 +11,7 @@
   margin: 0 auto;
   padding: 0;
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-l);
   background: var(--raised);
   color: var(--text);
   text-align: left;
@@ -39,18 +39,19 @@
   height: 32px;
   padding: 0;
   border: 1px solid transparent;
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-m);
   background: none;
   color: var(--text-soft);
   transition:
-    background-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out);
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
 }
 
 .footer-credit-panel button:hover {
-  border-color: var(--danger-line);
-  background: var(--danger-surface);
-  color: var(--danger);
+  border-color: var(--line-strong);
+  background: var(--overlay);
+  color: var(--text);
 }
 
 .footer-credit-panel p {

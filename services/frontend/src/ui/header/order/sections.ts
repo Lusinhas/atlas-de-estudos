@@ -1,16 +1,50 @@
-export const sections = [
-  ["/", "Início", "home"],
-  ["/aulas", "Aulas", "lesson"],
-  ["/questoes", "Questões", "question"],
-  ["/redacoes", "Redações", "edit"],
-  ["/provas", "Provas", "exam"],
-  ["/treinos", "Treinos", "track"],
-] as const;
-export const personal = [
+export type Destination = readonly [href: string, label: string, icon: string];
+
+export interface Section {
+  href: string;
+  label: string;
+  icon: string;
+  children?: readonly Destination[];
+}
+
+export const sections: readonly Section[] = [
+  { href: "/", label: "Início", icon: "home" },
+  { href: "/aulas", label: "Aulas", icon: "lesson" },
+  { href: "/questoes", label: "Questões", icon: "question" },
+  { href: "/redacoes", label: "Redações", icon: "edit" },
+  {
+    href: "/provas",
+    label: "Provas",
+    icon: "exam",
+    children: [
+      ["/provas", "Arquivo de provas", "list"],
+      ["/simulados", "Simulados", "clock"],
+    ],
+  },
+  {
+    href: "/treinos",
+    label: "Treinos",
+    icon: "track",
+    children: [
+      ["/treinos", "Treinos por disciplina", "list"],
+      ["/treinos/estrategias", "Estratégias de prova", "flag"],
+    ],
+  },
+];
+
+export const notebookTools: readonly Destination[] = [
+  ["/caderno", "Meu caderno", "notebook"],
+  ["/caderno/revisao", "Revisão espaçada", "calendar"],
+  ["/caderno/erros", "Caderno de erros", "flag"],
+  ["/caderno/sem-rede", "Estudar sem rede", "download"],
+  ["/sincronizar", "Sincronizar aparelhos", "devices"],
+];
+
+export const personal: readonly Destination[] = [
   ["/caderno", "Meu caderno", "notebook"],
   ["/sincronizar", "Sincronizar aparelhos", "devices"],
   ["/admin", "Área editorial", "edit"],
-] as const;
+];
 
 export const sectionNames: Record<string, string> = {
   "/aulas": "Biblioteca de aulas",
@@ -24,42 +58,17 @@ export const sectionNames: Record<string, string> = {
   "/treinos": "Treinos guiados",
 };
 
-const destinations = [...sections, ...personal];
 const aliases: Record<string, readonly string[]> = { "/provas": ["/simulados"] };
 
 export function within(path: string, href: string) {
   return [href, ...(aliases[href] ?? [])].some(
-    (target) => path === target || path.startsWith(`${target}/`),
+    (target) => path === target || (target !== "/" && path.startsWith(`${target}/`)),
   );
 }
 
-export function isSectionPage(path: string) {
-  return path !== "/admin" && destinations.some(([href]) => href === path);
-}
+export function closest(path: string, hrefs: readonly string[]) {
+  const exact = (href: string) => path === href || path.startsWith(`${href}/`);
+  const matches = hrefs.filter((href) => href !== "/" && exact(href));
 
-export function sectionSlide(from: number, to: number, distance: number) {
-  const source = destinations[from]?.[0];
-  const target = destinations[to]?.[0];
-  const editorial = source === "/admin" || target === "/admin";
-
-  if (!source || !target || source === target || editorial) {
-    return;
-  }
-
-  return Math.min(to, sections.length) < Math.min(from, sections.length)
-    ? -distance
-    : distance;
-}
-
-export function sectionOrder(path: string) {
-  return destinations.findIndex(([href]) => within(path, href));
-}
-
-export function sectionLink(path: string) {
-  const destination = destinations[sectionOrder(path)];
-  const href = path === "/busca" ? path : destination?.[0];
-
-  if (href && href !== "/") {
-    return { href, label: sectionNames[href] };
-  }
+  return matches.sort((left, right) => right.length - left.length)[0];
 }

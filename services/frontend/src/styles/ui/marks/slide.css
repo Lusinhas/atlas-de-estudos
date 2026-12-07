@@ -3,8 +3,8 @@
   translate: var(--mark-x, 0) var(--mark-y, 0);
   scale: var(--mark-scale, 1) 1;
   transition:
-    translate var(--duration-slow) var(--ease-out),
-    scale var(--duration-slow) var(--ease-out);
+    translate var(--duration-slow) var(--ease-snap),
+    scale var(--duration-slow) var(--ease-snap);
 }
 
 [data-moving] .tab[aria-current] {
@@ -18,11 +18,15 @@
   transition: color var(--duration-instant) var(--ease-out) var(--duration-base);
 }
 
-:root:active-view-transition .sections-rail .tab-mark {
+:root:active-view-transition:not(:active-view-transition-type(atlas-swap, atlas-theme))
+  .sections-rail
+  .tab-mark {
   view-transition-name: atlas-mark-sections;
 }
 
-:root:active-view-transition .mast-tools .tab-mark {
+:root:active-view-transition:not(:active-view-transition-type(atlas-swap, atlas-theme))
+  .mast-tools
+  .tab-mark {
   view-transition-name: atlas-mark-tools;
 }
 
@@ -67,4 +71,12 @@
 ::view-transition-new(atlas-glyph-tools):only-child,
 ::view-transition-new(atlas-label-tools):only-child {
   animation: atlas-fade var(--duration-quick) var(--ease-out) var(--duration-quick) both;
+}
+
+@media (max-width: 1023px) {
+  :root:active-view-transition .sections-rail .tab-mark,
+  :root:active-view-transition .sections-rail .tab > svg,
+  :root:active-view-transition .sections-rail .tab > span {
+    view-transition-name: none;
+  }
 }

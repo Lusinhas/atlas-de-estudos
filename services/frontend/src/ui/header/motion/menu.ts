@@ -1,42 +1,39 @@
-const wide = "(min-width: 861px)";
+const wide = "(min-width: 1024px)";
 
 export function enhanceMenu() {
-  const menu = document.querySelector<HTMLDetailsElement>(".mast-menu");
-  const header = menu?.closest<HTMLElement>(".mast");
-  const toggle = menu?.querySelector<HTMLElement>("summary");
+  const sheets = ["secoes", "busca-global"]
+    .map((id) => document.getElementById(id))
+    .filter((sheet): sheet is HTMLElement => !!sheet);
 
-  if (!menu || !header || !toggle) {
-    return;
+  for (const sheet of sheets) {
+    sheet.addEventListener("toggle", (event) => {
+      if (event instanceof ToggleEvent && event.newState === "open") {
+        focusInside(sheet);
+      }
+    });
   }
 
-  const close = (restore: boolean) => closeMenu(menu, toggle, restore);
+  const close = () => {
+    for (const sheet of sheets) {
+      if (sheet.matches(":popover-open")) {
+        sheet.hidePopover();
+      }
+    }
+  };
 
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && menu.open) {
-      close(header.contains(document.activeElement));
-    }
-  });
-  document.addEventListener("pointerdown", (event) => {
-    if (event.target instanceof Node && !header.contains(event.target)) {
-      close(false);
-    }
-  });
-  window.addEventListener("pageshow", () => close(false));
+  window.addEventListener("pageshow", close);
   matchMedia(wide).addEventListener("change", ({ matches }) => {
     if (matches) {
-      close(false);
+      close();
     }
   });
 }
 
-function closeMenu(menu: HTMLDetailsElement, toggle: HTMLElement, restore: boolean) {
-  if (!menu.open) {
-    return;
-  }
+function focusInside(sheet: HTMLElement) {
+  const target =
+    sheet.querySelector<HTMLElement>("input:not([type='hidden'])") ??
+    sheet.querySelector<HTMLElement>("a[aria-current]") ??
+    sheet.querySelector<HTMLElement>("a[href], button");
 
-  menu.open = false;
-
-  if (restore) {
-    toggle.focus({ preventScroll: true });
-  }
+  target?.focus({ preventScroll: true });
 }

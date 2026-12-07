@@ -1,3 +1,4 @@
 export { Header } from "./header";
-export { Links } from "./links";
-export { Status } from "./status";
+export { Account, Links } from "./links";
+export { Side } from "./side";
+export { Connection, Preferences } from "./status";

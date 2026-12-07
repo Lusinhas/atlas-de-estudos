@@ -34,6 +34,7 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
         editorial={!page.student?.restricted || page.student.editorial}
         locked={!!page.student?.restricted && !page.student.id}
         signedIn={!!page.student?.id}
+        collapsed={page.menu === "collapsed"}
       />
       <main id="conteudo" tabIndex={-1}>
         {page.status >= 400 ? (

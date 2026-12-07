@@ -7,13 +7,13 @@ import {
 } from "./preference";
 
 const key = "atlas-theme";
-const field = "aparencia";
+const choice = "input[data-theme-choice]";
 
 export function watchTheme(root: HTMLElement) {
   apply(root, cookieTheme(document.cookie));
 
   document.addEventListener("change", ({ target }) => {
-    if (target instanceof HTMLInputElement && target.name === field) {
+    if (target instanceof HTMLInputElement && target.matches(choice)) {
       choose(root, parseTheme(target.value));
     }
   });
@@ -46,9 +46,7 @@ function apply(root: HTMLElement, theme: Theme) {
     root.dataset.theme = theme;
   }
 
-  for (const input of document.querySelectorAll<HTMLInputElement>(
-    `input[name="${field}"]`,
-  )) {
+  for (const input of document.querySelectorAll<HTMLInputElement>(choice)) {
     input.checked = input.value === theme;
   }
 

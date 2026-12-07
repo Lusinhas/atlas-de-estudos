@@ -1,5 +1,65 @@
-main {
+:root {
+  --bar-height: 3.5rem;
+  --side-width: 15rem;
+  --rail-width: 4rem;
+  --side: var(--side-width);
+  --sticky-top: calc(var(--bar-height) + var(--space-4));
+  scroll-padding-top: calc(var(--bar-height) + var(--space-4));
+}
+
+:root[data-menu="collapsed"] {
+  --side: var(--rail-width);
+}
+
+#atlas:has(> .mast) {
+  display: grid;
+  grid-template:
+    "bar bar" auto
+    "side main" 1fr
+    "side foot" auto / var(--side) minmax(0, 1fr);
+  transition: grid-template-columns var(--duration-slow) var(--ease-snap);
+}
+
+#atlas > .mast {
+  grid-area: bar;
+}
+
+#atlas > .side {
+  grid-area: side;
+}
+
+#atlas > main {
+  grid-area: main;
   overflow-x: clip;
+}
+
+#atlas > .site-footer {
+  grid-area: foot;
+}
+
+:root[data-motion="paused"] #atlas,
+:root[data-motion="paused"] .mast-start {
+  transition: none;
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  :root {
+    --side: var(--rail-width);
+  }
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --sticky-top: var(--space-3);
+    scroll-padding-top: var(--space-3);
+  }
+
+  #atlas:has(> .mast) {
+    grid-template:
+      "bar" auto
+      "main" 1fr
+      "foot" auto / minmax(0, 1fr);
+  }
 }
 
 .page {

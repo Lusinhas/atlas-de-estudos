@@ -6,7 +6,7 @@ import { section } from "~/application/routing/section";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
-import type { Theme } from "~/ui/appearance";
+import type { Menu, Theme } from "~/ui/appearance";
 import { isSectionPage } from "~/ui/header";
 import { appScript, Head } from "./head";
 
@@ -16,14 +16,25 @@ interface BodyProps {
   listing: boolean;
 }
 
+interface Preferences {
+  theme: Theme;
+  menu: Menu;
+}
+
+const defaults: Preferences = { theme: "system", menu: "expanded" };
+
 export function documentResponse(
   page: Snapshot,
   method: string,
   requestId?: string,
-  theme: Theme = "system",
+  preferences: Preferences = defaults,
 ) {
+  const shown =
+    preferences.menu === "collapsed" ? { ...page, menu: "collapsed" as const } : page;
   const markup =
-    method === "HEAD" ? null : renderToString(<Document page={page} theme={theme} />);
+    method === "HEAD"
+      ? null
+      : renderToString(<Document page={shown} preferences={preferences} />);
   const body = markup === null ? null : `<!doctype html>${markup}`;
 
   const headers = new Headers(documentHeaders);
@@ -46,7 +57,8 @@ export function documentResponse(
   return new Response(body, { status: page.status, headers });
 }
 
-function Document({ page, theme }: { page: Snapshot; theme: Theme }) {
+function Document({ page, preferences }: { page: Snapshot; preferences: Preferences }) {
+  const { theme, menu } = preferences;
   const path = new URL(page.url).pathname;
   const listing = isListing(page);
   const sectionPage = !page.landing && page.status === 200 && isSectionPage(path);
@@ -57,6 +69,7 @@ function Document({ page, theme }: { page: Snapshot; theme: Theme }) {
       data-student={page.student?.id}
       data-section-page={sectionPage || undefined}
       data-theme={theme === "system" ? undefined : theme}
+      data-menu={menu === "collapsed" ? menu : undefined}
     >
       <Head page={page} view={sheetView(page, path)} listing={listing} theme={theme} />
       <Body page={page} path={path} listing={listing} />

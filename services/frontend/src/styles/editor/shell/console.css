@@ -35,7 +35,7 @@
 .editor-record-side,
 .hint-rail {
   position: sticky;
-  top: var(--space-4);
+  top: var(--sticky-top);
 }
 
 .hint-rail {

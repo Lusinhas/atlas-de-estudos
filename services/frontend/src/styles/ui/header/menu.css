@@ -1,98 +1,118 @@
-.mast-menu > summary {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: var(--control-height);
-  padding: 0 var(--space-3);
-  border: 1px solid var(--control-line);
-  border-radius: var(--radius-m);
-  background: var(--raised);
-  color: var(--text);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
-  list-style: none;
-  box-shadow: var(--depth-key);
-  transition:
-    background-color var(--duration-quick) var(--ease-out),
-    translate var(--duration-instant) var(--ease-out),
-    box-shadow var(--duration-instant) var(--ease-out);
+.mast-account,
+.mast-preferences {
+  position: relative;
 }
 
-.mast-menu > summary::-webkit-details-marker {
-  display: none;
+.account-menu,
+.appearance-menu {
+  --menu-top: calc(var(--bar-height) - var(--space-1));
+  --menu-right: var(--space-3);
 }
 
-.mast-menu > summary:active {
-  translate: 0 2px;
-  box-shadow: var(--depth-key-pressed);
+.account-menu {
+  --menu-width: 16rem;
 }
 
-.mast-menu[open] > summary {
-  background: var(--select);
-  color: var(--select-ink);
-  border-color: var(--select);
+@supports (position-anchor: --menu) {
+  .mast-menu-trigger {
+    anchor-name: --account;
+  }
+
+  .appearance-trigger {
+    anchor-name: --appearance;
+  }
+
+  .account-menu,
+  .appearance-menu {
+    inset: auto;
+    top: calc(anchor(bottom) + var(--space-2));
+    right: anchor(right);
+  }
+
+  .account-menu {
+    position-anchor: --account;
+  }
+
+  .appearance-menu {
+    position-anchor: --appearance;
+  }
 }
 
-.menu-open,
-.menu-close {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-.mast-menu:not([open]) .menu-close,
-.mast-menu[open] .menu-open {
-  display: none;
-}
-
-@media (max-width: 860px) {
-  .mast-tools .tab {
-    min-width: var(--control-height);
-    min-height: var(--control-height);
-    justify-content: center;
-    border: 1px solid var(--line-strong);
+@media (max-width: 1023px) {
+  .side {
+    --drawer-closed: translate(-100%, 0);
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: min(20rem, 88vw);
+    height: 100dvh;
+    overflow: auto;
+    overscroll-behavior: contain;
+    border-inline-end: 1px solid var(--line-strong);
+    box-shadow: var(--depth-modal);
+    transform: var(--drawer-closed);
+    transition:
+      transform var(--duration-base) var(--ease-in),
+      overlay var(--duration-base) allow-discrete,
+      display var(--duration-base) allow-discrete;
   }
 
-  .sections {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: grid-template-rows var(--duration-slow) var(--ease-out);
+  .side:popover-open {
+    transform: none;
+    transition:
+      transform var(--duration-slow) var(--ease-sheet),
+      overlay var(--duration-slow) allow-discrete,
+      display var(--duration-slow) allow-discrete;
   }
 
-  .sections-sheet {
-    min-height: 0;
-    overflow: hidden;
-    visibility: hidden;
-    transition: visibility 0s var(--duration-slow);
+  @starting-style {
+    .side:popover-open {
+      transform: var(--drawer-closed);
+    }
   }
 
-  .mast:has(.mast-menu[open]) .sections {
-    grid-template-rows: 1fr;
+  .side::backdrop {
+    background: var(--backdrop);
+    opacity: 0;
+    transition:
+      opacity var(--duration-base) var(--ease-in),
+      overlay var(--duration-base) allow-discrete,
+      display var(--duration-base) allow-discrete;
   }
 
-  .mast:has(.mast-menu[open]) .sections-sheet {
-    padding-inline: var(--space-2);
-    border: 1px solid var(--line-strong);
-    border-radius: var(--radius-s);
-    background: var(--sunken);
-    visibility: visible;
-    transition-delay: 0s;
+  .side:popover-open::backdrop {
+    opacity: 1;
+    transition-duration: var(--duration-slow);
+    transition-timing-function: var(--ease-out);
   }
 
-  .sections-rail,
-  .sections-personal {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-1);
-    padding-block: var(--space-3);
+  @starting-style {
+    .side:popover-open::backdrop {
+      opacity: 0;
+    }
   }
 
-  .sections-personal {
-    grid-template-columns: minmax(0, 1fr);
-    border-top: 1px dashed var(--line-strong);
+  .side-inner {
+    position: static;
+    max-height: none;
+    padding: var(--space-4) var(--space-3) var(--space-8);
+    overflow: visible;
   }
 
-  .sections .tab {
+  .side-extra {
+    display: block;
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--line);
+  }
+
+  .side .menu-item {
     min-height: 44px;
-    font-size: var(--size-nav);
+  }
+
+  .side .tab {
+    min-height: 44px;
+  }
+
+  .sections-rail > li > ul {
+    display: grid;
   }
 }

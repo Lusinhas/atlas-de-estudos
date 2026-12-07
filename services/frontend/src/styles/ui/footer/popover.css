@@ -17,23 +17,37 @@
 }
 
 .footer-credit-panel {
+  --credits-closed: inset(
+    100% calc(-1 * var(--clip-bleed)) calc(-1 * var(--clip-bleed))
+      calc(-1 * var(--clip-bleed))
+  );
+  clip-path: var(--credits-closed);
   opacity: 0;
-  translate: 0 6px;
+  translate: 0 var(--space-2);
   transition:
-    opacity var(--duration-base) var(--ease-out),
-    translate var(--duration-base) var(--ease-out),
+    clip-path var(--duration-quick) var(--ease-in),
+    opacity var(--duration-quick) var(--ease-in),
+    translate var(--duration-quick) var(--ease-in),
+    overlay var(--duration-quick) allow-discrete,
+    display var(--duration-quick) allow-discrete;
+}
+
+.footer-credit-panel:popover-open {
+  clip-path: inset(calc(-1 * var(--clip-bleed)));
+  opacity: 1;
+  translate: 0;
+  transition:
+    clip-path var(--duration-base) var(--ease-snap),
+    opacity 0s,
+    translate var(--duration-base) var(--ease-snap),
     overlay var(--duration-base) allow-discrete,
     display var(--duration-base) allow-discrete;
 }
 
-.footer-credit-panel:popover-open {
-  opacity: 1;
-  translate: 0;
-}
-
 @starting-style {
   .footer-credit-panel:popover-open {
+    clip-path: var(--credits-closed);
     opacity: 0;
-    translate: 0 6px;
+    translate: 0 var(--space-2);
   }
 }
