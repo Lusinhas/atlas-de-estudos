@@ -1068,8 +1068,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/tabs/](../../services/frontend/src/ui/tabs/)**
 
 - [index.ts](../../services/frontend/src/ui/tabs/index.ts) — Expõe a inicialização do indicador de seleção das abas.
-- [indicator.ts](../../services/frontend/src/ui/tabs/indicator.ts) — Mede os recortes do indicador e considera as quebras de linha e a preferência de movimento.
-- [history.ts](../../services/frontend/src/ui/tabs/history.ts) — Guarda os caminhos da aba de origem e da escolhida até a chegada da página ou o cancelamento da navegação.
+- [indicator.ts](../../services/frontend/src/ui/tabs/indicator.ts) — Mede os recortes do indicador, considera as quebras de linha e só desliza na chegada quando a página anterior não fez o trajeto. Com movimento reduzido, a seleção muda de imediato.
+- [history.ts](../../services/frontend/src/ui/tabs/history.ts) — Guarda a aba de origem e a escolhida até a chegada ou o cancelamento e reconhece a chegada cujo deslizamento já começou na página anterior.
+- [navigation.ts](../../services/frontend/src/ui/tabs/navigation.ts) — Desliza o indicador até a aba de destino ao iniciar a navegação, devolve a seleção quando ela é cancelada e restaura a aba atual ao voltar do cache do navegador.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 

@@ -1,4 +1,5 @@
-import { previousTab, watchTabNavigation } from "./history";
+import { previousTab } from "./history";
+import { TabNavigation } from "./navigation";
 
 export function paintTabs(rail: HTMLElement) {
   const links = [...rail.querySelectorAll<HTMLAnchorElement>("a[href]")];
@@ -30,12 +31,11 @@ export function paintTabs(rail: HTMLElement) {
   paint(previous ?? selected);
   rail.setAttribute("data-painted", "");
   if (previous && previous !== selected) {
-    const face = selected.querySelector("[data-tab-face]");
-    getComputedStyle(face ?? selected, face ? undefined : "::before").clipPath;
+    getComputedStyle(selected, "::before").clipPath;
     paint(selected, true);
   }
 
-  const stopNavigation = watchTabNavigation(rail, links, selected, paint);
+  const stopNavigation = new TabNavigation(rail, links, selected, paint).watch();
   const observer = new ResizeObserver(() => paint(target));
   for (const element of [rail, ...links]) {
     observer.observe(element);

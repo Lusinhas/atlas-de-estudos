@@ -1,8 +1,16 @@
-import { expect } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
+
+async function enter(page: Page, site: { origin: string; password: string }) {
+  const session = await page.request.post(`${site.origin}/api/admin/login`, {
+    headers: { Origin: site.origin },
+    data: { username: editor, password: site.password },
+  });
+  expect(session.ok()).toBe(true);
+}
 
 test("a equipe entra na instalação aberta após corrigir suas credenciais", async ({
   page,
@@ -79,11 +87,7 @@ test("a equipe busca uma aula, registra uma instituição e confere a auditoria"
   page,
   site,
 }) => {
-  const session = await page.request.post(`${site.origin}/api/admin/login`, {
-    headers: { Origin: site.origin },
-    data: { username: editor, password: site.password },
-  });
-  expect(session.ok()).toBe(true);
+  await enter(page, site);
   await page.goto(`${site.origin}/admin`);
 
   const collections = page.getByRole("list", { name: "Coleções editoriais" });
@@ -142,11 +146,7 @@ test("a exclusão de um registro pede confirmação e pode ser cancelada", async
   site,
 }) => {
   const headers = { Origin: site.origin };
-  const session = await page.request.post(`${site.origin}/api/admin/login`, {
-    headers,
-    data: { username: editor, password: site.password },
-  });
-  expect(session.ok()).toBe(true);
+  await enter(page, site);
   const { csrfToken } = await (
     await page.request.get(`${site.origin}/api/admin/me`)
   ).json();
@@ -182,3 +182,63 @@ test("a exclusão de um registro pede confirmação e pode ser cancelada", async
   await expect(records.getByRole("link")).toHaveCount(1);
   await expect(records).not.toContainText("Instituto descartável");
 });
+
+test("a seleção das áreas desliza antes da troca de página e não se repete", async ({
+  page,
+  site,
+}) => {
+  await enter(page, site);
+  await page.goto(`${site.origin}/admin/aulas`);
+  const areas = page.getByRole("navigation", { name: "Áreas administrativas" });
+  const rail = areas.locator("[data-painted]");
+  const target = areas.getByRole("link", { name: "Questões" });
+  await expect(rail).toHaveCount(1);
+  await target.evaluate(recordDeparture);
+
+  await target.click();
+  await expect(target).toHaveAttribute("aria-current", "page");
+  await expect(rail).toHaveCount(1);
+  await expect(rail).not.toHaveAttribute("data-moving");
+  await expect(target).toHaveCSS("--tab-clip", /^inset\(0px 0px 0px 0px /);
+  expect(await departure(page)).toEqual({
+    moving: true,
+    clip: expect.stringMatching(/^inset\(0px 0px 0px 0px /),
+  });
+});
+
+test("com movimento reduzido, a seleção das áreas muda sem deslizar", async ({
+  page,
+  site,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await enter(page, site);
+  await page.goto(`${site.origin}/admin/aulas`, { waitUntil: "networkidle" });
+  const areas = page.getByRole("navigation", { name: "Áreas administrativas" });
+  const target = areas.getByRole("link", { name: "Questões" });
+  await target.evaluate(recordDeparture);
+
+  await target.click();
+  await expect(target).toHaveAttribute("aria-current", "page");
+  await page.waitForLoadState("networkidle");
+  await expect(areas.locator("[data-painted], [data-moving]")).toHaveCount(0);
+  expect(await departure(page)).toEqual({ moving: false, clip: "" });
+  const indicator = (link: Element) => getComputedStyle(link, "::before").clipPath;
+  expect(await target.evaluate(indicator)).toBe("none");
+});
+
+function recordDeparture(link: HTMLElement) {
+  window.navigation.addEventListener(
+    "navigate",
+    () => {
+      const moving = Boolean(link.parentElement?.hasAttribute("data-moving"));
+      const clip = link.style.getPropertyValue("--tab-clip");
+      sessionStorage.setItem("test:departure", JSON.stringify({ moving, clip }));
+    },
+    { once: true },
+  );
+}
+
+async function departure(page: Page) {
+  const stored = await page.evaluate(() => sessionStorage.getItem("test:departure"));
+  return JSON.parse(stored ?? "null");
+}
