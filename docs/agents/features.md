@@ -73,11 +73,13 @@ Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da le
 
 ## Estratégias, treinos e treino surpresa
 
-As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui.
+As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha, o painel **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
 
 - [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs)
 - [Diretório de treinos](../../services/frontend/src/features/training/directory/)
 - [Etapas no frontend](../../services/frontend/src/features/training/stages/)
+- [Página da trilha e lista de etapas](../../services/frontend/src/features/training/track/)
+- [Passos do caminho](../../services/frontend/src/features/study/routing/trail.ts)
 - [Composição no backend](../../services/backend/src/features/study/training/)
 
 O treino surpresa usa itens publicados da disciplina. O sorteio só acontece quando o estudante chega a uma aula diretamente de outra aula do mesmo curso, na mesma aba; a trilha compara o curso do endereço de saída com o da aula de chegada. Como o site envia `Referrer-Policy: no-referrer`, o navegador compara a entrada de origem da Navigation API com a saída registrada pela página anterior e, sem essa API, aceita a saída gravada desde o início da navegação atual. O navegador registra a atividade em curso e controla a continuidade ou a pausa com o estado local. A preparação offline consulta esse estado quando precisa preservar a sequência de um treino surpresa.

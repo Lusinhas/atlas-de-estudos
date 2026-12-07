@@ -1,23 +1,22 @@
 import { type ReactNode, useId } from "react";
+import { Facts } from "./rows";
 
 interface PanelProps {
   title: ReactNode;
-  meta?: ReactNode;
+  meta?: string[];
   heading?: string;
-  className?: string;
   children: ReactNode;
 }
 
-export function Panel({ title, meta, heading, className, children }: PanelProps) {
+export function Panel({ title, meta = [], heading, children }: PanelProps) {
   const generated = useId();
   const id = heading ?? generated;
-  const classes = className ? `st-panel ${className}` : "st-panel";
 
   return (
-    <section className={classes} aria-labelledby={id}>
+    <section className="st-panel" aria-labelledby={id}>
       <header className="st-bar">
         <h2 id={id}>{title}</h2>
-        {meta && <p>{meta}</p>}
+        {meta.length > 0 && <Facts items={meta} />}
       </header>
       {children}
     </section>

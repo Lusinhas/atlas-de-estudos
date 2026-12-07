@@ -19,7 +19,7 @@ export function Stages({ course, stages, active }: StagesProps) {
   const open = stages.find(({ slug }) => slug === active) ?? stages[0];
 
   return (
-    <Panel title="Etapas do curso" meta={amount(lessons, "aula", "aulas")}>
+    <Panel title="Etapas do curso" meta={[amount(lessons, "aula", "aulas")]}>
       {stages.map((stage) => (
         <Directory
           key={stage.id}
@@ -51,7 +51,7 @@ export function Complements({ course, lessons, staged }: ComplementsProps) {
   const units = groups(lessons, (lesson) => lesson.module?.title ?? "Outras aulas");
 
   return (
-    <Panel title={title} meta={amount(lessons.length, "aula", "aulas")}>
+    <Panel title={title} meta={[amount(lessons.length, "aula", "aulas")]}>
       {units.map(([name, list], index) => (
         <Directory
           key={name}

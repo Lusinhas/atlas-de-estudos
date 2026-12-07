@@ -1,4 +1,5 @@
 import { amount, areas, type Collection } from "~/features/study/course";
+import { Facts } from "~/features/study/layout";
 import { updated } from "~/features/study/routing";
 
 type Facets = Collection["facets"];
@@ -24,7 +25,7 @@ export function Areas({ url, facets, active }: Props) {
             href={updated(url, "area", selected ? null : key)}
           >
             <strong>{label}</strong>
-            <small>{summary(facets, key)}</small>
+            <Facts items={summary(facets, key)} />
           </a>
         );
       })}
@@ -36,15 +37,11 @@ function summary(facets: Facets, area: string) {
   const courses = facets.courses.filter((course) => !area || course.area === area);
 
   if (!courses.length) {
-    return "Nenhum curso publicado";
+    return ["Nenhum curso publicado"];
   }
 
   const counts = facets.areas.filter((facet) => !area || facet.area === area);
   const lessons = counts.reduce((sum, facet) => sum + (facet.count ?? 0), 0);
-  const parts = [
-    amount(courses.length, "curso", "cursos"),
-    amount(lessons, "aula", "aulas"),
-  ];
 
-  return parts.join(" · ");
+  return [amount(courses.length, "curso", "cursos"), amount(lessons, "aula", "aulas")];
 }

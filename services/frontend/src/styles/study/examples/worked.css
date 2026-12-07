@@ -60,9 +60,7 @@
   .st-worked-body {
     padding: var(--space-4);
   }
-}
 
-@media (max-width: 640px) {
   .st-worked-definition {
     grid-template-columns: minmax(0, 1fr);
   }

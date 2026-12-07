@@ -39,6 +39,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
             data={data}
             locked={!(progress.complete && progress.approved)}
             setSize={resize}
+            strategy={strategy}
           />
           <div ref={panel} className="st-pages" key={mode}>
             <Lesson mode={mode} data={data} path={path} progress={progress} />
@@ -53,7 +54,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
           </div>
         </div>
         <aside className="st-rail" aria-label="Navegação da aula">
-          {reading && <Outline data={data} mode={mode} />}
+          {reading && <Outline data={data} mode={mode} strategy={strategy} />}
           {reading && <Status id={lesson.id} path={path} progress={progress} />}
           <Sequence data={data} strategy={strategy} quick={mode !== "teoria"} />
         </aside>

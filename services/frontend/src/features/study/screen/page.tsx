@@ -6,9 +6,7 @@ export function Page({ url, data }: { url: string; data: unknown }) {
   const status = failure(data);
 
   if (status || !data || typeof data !== "object") {
-    const [label, href] = origin(current);
-
-    return <Missing status={status} url={current} section={{ label, href }} />;
+    return <Missing status={status} url={current} section={origin(current)} />;
   }
 
   const { name, content } = view(current, data);

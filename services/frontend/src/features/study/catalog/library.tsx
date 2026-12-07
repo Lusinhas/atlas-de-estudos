@@ -1,7 +1,8 @@
 import { amount, areas, type Collection, dictionary } from "~/features/study/course";
-import { Banner, Trail } from "~/features/study/layout";
+import { Banner } from "~/features/study/layout";
 import { Results } from "~/features/study/results";
-import { libraryFilters } from "~/features/study/routing";
+import { libraryFilters, places } from "~/features/study/routing";
+import { Crumb } from "~/ui/page";
 import { Areas } from "./areas";
 import { Courses } from "./courses";
 import { Filter } from "./filter";
@@ -22,11 +23,11 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
 
   return (
     <>
-      <Trail items={[["Início", "/"], ["Biblioteca de aulas"]]} />
+      <Crumb trail={[{ label: places.library.label }]} />
       <Banner
         area="study"
         eyebrow={areas[area] ? `Aulas · ${areas[area]}` : "Aulas"}
-        title="Biblioteca de aulas"
+        title={places.library.label}
         image={`/art/sections/${art[area] ?? "library.png"}`}
         description="Explore as áreas de conhecimento e escolha sua próxima leitura."
         facts={[

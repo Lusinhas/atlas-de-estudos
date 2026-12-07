@@ -1,4 +1,5 @@
 import type { Reading } from "~/features/reading/publication";
+import { Facts } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
 import { Icon } from "~/ui/elements";
 import { Step } from "./steps";
@@ -16,13 +17,14 @@ export function Sequence({ data, strategy, quick }: Props) {
   const title = strategy ? "Estratégias de prova" : lesson.course?.title || "Aulas";
   const unit = quick ? undefined : study.unit;
   const start = unitLink(unit?.lessons?.[0], lesson);
-  const context = [title, position(data, strategy)].filter(Boolean).join(" · ");
+  const place = position(data, strategy);
+  const context = place ? [title, place] : [title];
 
   return (
     <nav className="st-panel st-sequence" aria-label="Sequência de estudo">
       <header className="st-bar">
         <h2>Na sequência</h2>
-        <p>{context}</p>
+        <Facts items={context} />
       </header>
       {unit &&
         (start && !start.current ? (

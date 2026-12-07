@@ -17,6 +17,14 @@ test("o treino surpresa mantém o foco e colore o retorno de cada questão", asy
 }) => {
   await page.goto(`${site.origin}${reading}`);
   await advance(page);
+  const trail = page.getByRole("navigation", { name: "Caminho da página" });
+  const current = trail.locator('[aria-current="page"]');
+  await expect(trail.getByRole("link")).toHaveText([
+    "Início",
+    "Biblioteca de aulas",
+    "Matemática",
+  ]);
+  await expect(current).toHaveText("Treino surpresa");
   const first = page.getByRole("group", { name: "Questão 1" });
   await first.getByRole("radio", { name: /\b10\b/ }).focus();
   await page.keyboard.press("Space");
@@ -42,4 +50,5 @@ test("o treino surpresa mantém o foco e colore o retorno de cada questão", asy
   await expect(
     page.getByRole("heading", { level: 1, name: "Pausa após o treino surpresa" }),
   ).toBeVisible();
+  await expect(current).toHaveText("Pausa após o treino surpresa");
 });

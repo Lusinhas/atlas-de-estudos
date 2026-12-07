@@ -5,29 +5,38 @@ import { Icon } from "~/ui/elements";
 import { type Entry, entries } from "./entries";
 import { usePosition } from "./position";
 
-export function Contents({ data, mode }: { data: Reading; mode: Mode }) {
-  const links = useMemo(() => entries(data, mode), [data, mode]);
-  return links.length > 1 ? <ContentsMenu links={links} /> : null;
+interface Props {
+  data: Reading;
+  mode: Mode;
+  strategy?: boolean;
 }
 
-export function Outline({ data, mode }: { data: Reading; mode: Mode }) {
+export function Contents({ data, mode, strategy }: Props) {
   const links = useMemo(() => entries(data, mode), [data, mode]);
+  const label = `Sumário da ${strategy ? "estratégia" : "aula"}`;
+
+  return links.length > 1 ? <ContentsMenu links={links} label={label} /> : null;
+}
+
+export function Outline({ data, mode, strategy }: Props) {
+  const links = useMemo(() => entries(data, mode), [data, mode]);
+  const title = `Nesta ${strategy ? "estratégia" : "aula"}`;
 
   if (links.length < 2) {
     return null;
   }
 
   return (
-    <nav className="st-panel st-outline" aria-label="Nesta aula">
+    <nav className="st-panel st-outline" aria-label={title}>
       <header className="st-bar">
-        <h2>Nesta aula</h2>
+        <h2>{title}</h2>
       </header>
       <Items links={links} />
     </nav>
   );
 }
 
-function ContentsMenu({ links }: { links: Entry[] }) {
+function ContentsMenu({ links, label }: { links: Entry[]; label: string }) {
   const id = useId();
   const { trigger, menu } = usePosition();
 
@@ -42,13 +51,7 @@ function ContentsMenu({ links }: { links: Entry[] }) {
         <Icon name="exam" size={16} />
         Sumário
       </button>
-      <nav
-        id={id}
-        popover="auto"
-        ref={menu}
-        className="st-contents"
-        aria-label="Sumário da aula"
-      >
+      <nav id={id} popover="auto" ref={menu} className="st-contents" aria-label={label}>
         <Items links={links} pick={() => menu.current?.hidePopover()} />
       </nav>
     </>

@@ -61,7 +61,7 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
 });
 
 async function useOutline(page: Page, trigger: Locator) {
-  const outline = page.getByRole("navigation", { name: "Nesta aula" });
+  const outline = page.getByRole("navigation", { name: "Nesta estratégia" });
 
   await expect(trigger).toBeHidden();
   await expect(outline.getByText("01", { exact: true })).toHaveCSS(
@@ -76,7 +76,7 @@ async function useOutline(page: Page, trigger: Locator) {
 }
 
 async function usePopover(page: Page, trigger: Locator) {
-  const contents = page.getByRole("navigation", { name: "Sumário da aula" });
+  const contents = page.getByRole("navigation", { name: "Sumário da estratégia" });
 
   await trigger.focus();
   await page.keyboard.press("Enter");

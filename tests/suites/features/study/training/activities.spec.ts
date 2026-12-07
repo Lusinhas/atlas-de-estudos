@@ -54,7 +54,8 @@ test("a linha de aula preserva duração, título completo e progresso", async (
       }
 
       await expect(marker).toHaveCSS("color", "rgb(79, 211, 138)");
-      const completed = row.getByRole("button", { name: /^Reabrir:/ });
+      const completed = row.getByRole("button", { name: /^Concluída:/ });
+      await expect(completed).toHaveText("Concluída");
       await expect(completed).toHaveAttribute("aria-pressed", "true");
       await expect(completed).toHaveCSS("background-color", "rgb(15, 38, 25)");
       if (title === long && (page.viewportSize()?.width ?? 0) <= 720) {

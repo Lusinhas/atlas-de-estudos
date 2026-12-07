@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { amount, type Course } from "~/features/study/course";
-import { Banner, Blank, Panel, Trail } from "~/features/study/layout";
+import { Banner, Blank, Panel } from "~/features/study/layout";
+import { places } from "~/features/study/routing";
 import { introductions } from "~/features/training/directory/copy";
 import {
   groupedActivities,
@@ -8,6 +9,7 @@ import {
   useCourseProgress,
 } from "~/features/training/stages";
 import { Toast } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 import { Activities } from "./activities";
 import { Overview } from "./overview";
 
@@ -20,9 +22,7 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
 
   return (
     <>
-      <Trail
-        items={[["Início", "/"], ["Treinos guiados", "/treinos"], [track.title]]}
-      />
+      <Crumb trail={[places.training, { label: track.title }]} />
       <Banner
         area="training"
         eyebrow="Treino guiado"

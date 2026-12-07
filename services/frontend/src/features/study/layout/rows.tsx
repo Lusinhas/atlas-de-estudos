@@ -9,13 +9,19 @@ interface LineProps {
   facts?: string[];
   cue?: string;
   action?: boolean;
+  current?: boolean;
 }
 
 export function Line(props: LineProps) {
-  const { href, title, marker, detail, facts = [], cue, action } = props;
+  const { href, title, marker, detail, facts = [], cue, action, current } = props;
 
   return (
-    <a className="st-row" href={href} data-action={action || undefined}>
+    <a
+      className="st-row"
+      href={href}
+      data-action={action || undefined}
+      aria-current={current ? "page" : undefined}
+    >
       <span className="st-index" aria-hidden="true">
         {marker}
       </span>
@@ -28,7 +34,7 @@ export function Line(props: LineProps) {
       </span>
       <span className="st-cue">
         {cue && <span>{cue}</span>}
-        <AtlasIcon name="arrow" size={16} />
+        {!current && <AtlasIcon name="arrow" size={16} />}
       </span>
     </a>
   );
