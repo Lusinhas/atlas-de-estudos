@@ -32,6 +32,24 @@ export const resources: Record<string, string> = {
   archive: "Acervo",
 };
 
+let date: Intl.DateTimeFormat | undefined;
+
+export function moment(stamp: string) {
+  const plain = /^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:\.\d+)?$/u.test(stamp);
+
+  return new Date(plain ? `${stamp.replace(" ", "T")}Z` : stamp);
+}
+
+export function formatDate(time: Date) {
+  date ??= new Intl.DateTimeFormat("pt-BR", {
+    dateStyle: "short",
+    timeStyle: "short",
+    timeZone: "America/Sao_Paulo",
+  });
+
+  return date.format(time);
+}
+
 export function searchHistory(text: string) {
   const normalized = (value: string) =>
     value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("pt-BR");
