@@ -498,7 +498,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a faixa da marca, as abas, o menu móvel e o campo de busca.
 - [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos pessoais numa caixa com borda, reduzindo os atalhos ao caderno nas telas estreitas.
 - [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Divide a faixa de seções igualmente numa caixa com borda e desenha as abas e a marca de seleção em vídeo invertido com os tokens `--select` e `--select-ink`, deslizando com `translate` e `scale` até o destino durante a navegação.
-- [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas.
+- [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas, aberto numa caixa rebaixada como a faixa do computador.
 - [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito.
 
 ### [ui/transitions/](../../services/frontend/src/styles/ui/transitions/)

@@ -55,10 +55,7 @@
   .sections {
     display: grid;
     grid-template-rows: 0fr;
-    border-bottom-color: transparent;
-    transition:
-      grid-template-rows var(--duration-slow) var(--ease-out),
-      border-color var(--duration-slow) var(--ease-out);
+    transition: grid-template-rows var(--duration-slow) var(--ease-out);
   }
 
   .sections-sheet {
@@ -70,10 +67,13 @@
 
   .mast:has(.mast-menu[open]) .sections {
     grid-template-rows: 1fr;
-    border-bottom-color: var(--line);
   }
 
   .mast:has(.mast-menu[open]) .sections-sheet {
+    padding-inline: var(--space-2);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-s);
+    background: var(--sunken);
     visibility: visible;
     transition-delay: 0s;
   }
@@ -93,6 +93,6 @@
 
   .sections .tab {
     min-height: 44px;
-    font-size: var(--size-ui);
+    font-size: var(--size-nav);
   }
 }
