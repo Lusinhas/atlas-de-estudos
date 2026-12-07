@@ -17,14 +17,14 @@ export interface Collection {
   };
 }
 
-export const areas: Record<string, string> = {
+export const areas = dictionary({
   humanas: "Ciências Humanas",
   linguagens: "Linguagens",
   matematica: "Matemática",
   natureza: "Ciências da Natureza",
-};
+});
 
-export const kinds: Record<string, string> = {
+export const kinds = dictionary({
   advanced: "Aprofundamento",
   base: "Aula base",
   exam: "Problemas de prova",
@@ -32,7 +32,11 @@ export const kinds: Record<string, string> = {
   sub: "Aprofundamento da unidade",
   unit: "Guia de unidade",
   strategy: "Estratégia de prova",
-};
+});
+
+export function dictionary(entries: Record<string, string>): Record<string, string> {
+  return Object.assign(Object.create(null), entries);
+}
 
 export function lessonLabel(lessons: Lesson[], strategy?: boolean) {
   const [single, plural] = strategy ? ["estratégia", "estratégias"] : ["aula", "aulas"];
