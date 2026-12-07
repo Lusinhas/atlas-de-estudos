@@ -23,7 +23,7 @@
   justify-content: space-between;
   gap: var(--space-1) var(--space-6);
   min-height: 52px;
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   background: var(--surface);
 }
 
@@ -48,14 +48,14 @@ h2.board-head {
   align-items: center;
   gap: var(--space-2);
   min-height: 36px;
-  padding: var(--space-2) var(--space-5);
+  padding: var(--space-2) var(--pad-box);
   background: var(--sunken);
   color: var(--text-soft);
   font: var(--weight-strong) var(--size-small) / 1.2 var(--font-ui);
 }
 
 .board-row {
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-4) var(--pad-box);
 }
 
 .board-row :where(h3, h4, strong) {
@@ -65,7 +65,7 @@ h2.board-head {
 .board-stack {
   display: grid;
   align-content: start;
-  gap: var(--space-6);
+  gap: var(--gap-page);
   min-width: 0;
 }
 
