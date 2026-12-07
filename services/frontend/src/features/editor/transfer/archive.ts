@@ -1,22 +1,11 @@
-import { gzipSync, unzipSync } from "fflate";
+import type { UnzipFileInfo } from "fflate";
 
 const maximum = 32 * 1024 * 1024;
 const encoder = new TextEncoder();
 
-export function unpack(bytes: Uint8Array) {
-  let total = 1024;
-  let count = 0;
-  const members = unzipSync(bytes, {
-    filter(entry) {
-      total += 512 + 512 * Math.ceil(entry.originalSize / 512);
-
-      if (++count > 1002 || total > maximum) {
-        throw new Error("O pacote excede o limite de importação.");
-      }
-
-      return !entry.name.endsWith("/");
-    },
-  });
+export async function unpack(bytes: Uint8Array) {
+  const { unzipSync } = await import("fflate");
+  const members = unzipSync(bytes, { filter: limit() });
   const files = new Map<string, Uint8Array>();
 
   for (const [path, body] of Object.entries(members)) {
@@ -39,7 +28,7 @@ export function unpack(bytes: Uint8Array) {
   return files;
 }
 
-export function convert(files: Map<string, Uint8Array>) {
+export async function convert(files: Map<string, Uint8Array>) {
   const manifest = files.get("manifest.json");
 
   if (!manifest) {
@@ -59,7 +48,24 @@ export function convert(files: Map<string, Uint8Array>) {
     throw new Error("O pacote inclui lessonEdits, uma seção editorial incompatível.");
   }
 
+  const { gzipSync } = await import("fflate");
+
   return gzipSync(tar(files));
+}
+
+function limit() {
+  let total = 1024;
+  let count = 0;
+
+  return (entry: UnzipFileInfo) => {
+    total += 512 + 512 * Math.ceil(entry.originalSize / 512);
+
+    if (++count > 1002 || total > maximum) {
+      throw new Error("O pacote excede o limite de importação.");
+    }
+
+    return !entry.name.endsWith("/");
+  };
 }
 
 function tar(files: Map<string, Uint8Array>) {

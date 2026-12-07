@@ -42,10 +42,19 @@ function Link({
   icon,
   current,
 }: Step & { icon: string; current?: boolean }) {
-  return (
-    <a href={href} aria-current={current ? "page" : undefined}>
+  const face = (
+    <>
       <Icon name={icon} size={16} />
       <span>{label}</span>
+    </>
+  );
+
+  return (
+    <a href={href} aria-current={current ? "page" : undefined}>
+      {face}
+      <span className="editor-nav-mark" aria-hidden="true">
+        {face}
+      </span>
     </a>
   );
 }

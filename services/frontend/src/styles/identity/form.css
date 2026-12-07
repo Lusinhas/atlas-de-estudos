@@ -54,3 +54,15 @@
   background: var(--danger-surface);
   color: var(--danger);
 }
+
+.action-error {
+  align-items: flex-start;
+  line-height: var(--leading-ui);
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+.action-error > svg {
+  flex: none;
+  margin-top: 0.1em;
+  color: var(--danger);
+}

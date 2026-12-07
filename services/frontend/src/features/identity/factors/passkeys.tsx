@@ -9,7 +9,7 @@ interface PasskeysProps {
   select: (value: Selection) => void;
 }
 
-const date = new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium" });
+let date: Intl.DateTimeFormat | undefined;
 
 export function Passkeys({ records, last, select }: PasskeysProps) {
   return (
@@ -60,6 +60,12 @@ function Created({ seconds }: { seconds: number }) {
   const moment = new Date(Number(seconds) * 1000);
 
   return Number.isFinite(moment.getTime()) ? (
-    <small>Cadastrada em {date.format(moment)}</small>
+    <small>Cadastrada em {formatDate(moment)}</small>
   ) : null;
+}
+
+function formatDate(moment: Date) {
+  date ??= new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium" });
+
+  return date.format(moment);
 }

@@ -1,10 +1,14 @@
 import type SwaggerUI from "swagger-ui";
+import { enhanceMenu } from "~/ui/header/motion";
+
+import { pixelArrows } from "./arrows";
 
 declare const SwaggerUIBundle: typeof SwaggerUI;
 
 const contract = new URL("/api/openapi.json", location.origin);
 const hidden = () => null;
 
+enhanceMenu();
 SwaggerUIBundle({
   dom_id: "#swagger-ui",
   url: contract.href,
@@ -18,6 +22,7 @@ SwaggerUIBundle({
   supportedSubmitMethods: [],
   plugins: [
     () => ({ components: { authorizeBtn: hidden, authorizeOperationBtn: hidden } }),
+    pixelArrows,
   ],
   requestInterceptor(request) {
     if (

@@ -26,10 +26,10 @@ export class ImportBatch {
         continue;
       }
 
-      const members = unpack(new Uint8Array(await file.arrayBuffer()));
+      const members = await unpack(new Uint8Array(await file.arrayBuffer()));
 
       if (members.has("manifest.json")) {
-        const bytes = convert(members);
+        const bytes = await convert(members);
 
         volumes.push(
           new File([new Uint8Array(bytes)], file.name.replace(/\.zip$/i, ".tar.gz")),

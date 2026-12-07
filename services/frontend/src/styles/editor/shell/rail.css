@@ -1,20 +1,24 @@
-.editor-nav-links a[aria-current="page"]::before,
-.editor-nav-links[data-painted] a::before {
-  content: "";
+.editor-nav-mark {
   position: absolute;
   inset: 0;
-  border-radius: var(--radius-m);
+  display: flex;
+  align-items: center;
+  gap: inherit;
+  padding: inherit;
+  border-radius: inherit;
   background: var(--select);
-  mix-blend-mode: difference;
+  color: var(--select-ink);
+  clip-path: var(--tab-clip, none);
   pointer-events: none;
+  user-select: none;
 }
 
-.editor-nav-links[data-painted] a::before {
-  clip-path: var(--tab-clip);
+.editor-nav-links:not([data-painted]) a:not([aria-current="page"]) > .editor-nav-mark {
+  display: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .editor-nav-links[data-moving] a::before {
+  .editor-nav-links[data-moving] .editor-nav-mark {
     transition: clip-path var(--duration-slow) var(--ease-out);
   }
 }
@@ -48,7 +52,7 @@
 }
 
 @media (forced-colors: active) {
-  .editor-nav-links a::before {
+  .editor-nav-mark {
     display: none;
   }
 

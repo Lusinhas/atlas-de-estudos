@@ -1,14 +1,9 @@
 import { Pages, Search } from "~/features/editor/navigation";
 import type { EditorState, Row } from "~/features/editor/session/state";
 
-import { resources, tones, verbs } from "./terms";
+import { formatDate, moment, resources, tones, verbs } from "./terms";
 
 const path = "/admin/auditoria";
-const date = new Intl.DateTimeFormat("pt-BR", {
-  dateStyle: "short",
-  timeStyle: "short",
-  timeZone: "America/Sao_Paulo",
-});
 
 export function Audit({ state }: { state: EditorState }) {
   const term = state.term ?? "";
@@ -88,15 +83,9 @@ function Change({ item }: { item: Row }) {
       </td>
       <td className="numeric">
         {Number.isFinite(time.getTime()) && (
-          <time dateTime={time.toISOString()}>{date.format(time)}</time>
+          <time dateTime={time.toISOString()}>{formatDate(time)}</time>
         )}
       </td>
     </tr>
   );
-}
-
-function moment(stamp: string) {
-  const plain = /^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:\.\d+)?$/u.test(stamp);
-
-  return new Date(plain ? `${stamp.replace(" ", "T")}Z` : stamp);
 }

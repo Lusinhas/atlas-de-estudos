@@ -57,8 +57,3 @@
 .editor-nav-links a:active {
   background: var(--line-strong);
 }
-
-.editor-nav-links a[aria-current="page"],
-.editor-nav-links a[aria-current="page"] > svg {
-  color: var(--text);
-}

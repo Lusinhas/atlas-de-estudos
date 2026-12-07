@@ -1,8 +1,10 @@
-import { expect, type Page } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
+
+const inverted = { background: true, ink: true, blend: "normal" };
 
 async function enter(page: Page, site: { origin: string; password: string }) {
   const session = await page.request.post(`${site.origin}/api/admin/login`, {
@@ -57,16 +59,33 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   expect(geometry.alignment).toBeLessThan(1);
   const measure = Math.min(geometry.bannerWidth, 448);
   expect(Math.abs(geometry.formWidth - measure)).toBeLessThan(1);
+  const user = page.getByLabel("Usuário", { exact: true });
   const password = page.getByLabel("Senha", { exact: true });
-  await page.getByLabel("Usuário", { exact: true }).fill(editor);
+  await user.fill(editor);
   await password.fill(crypto.randomUUID());
   const submit = page.getByRole("button", { name: "Entrar na administração" });
-  const refused = page.waitForResponse(
-    (res) => new URL(res.url()).pathname === "/api/admin/login",
-  );
-  await submit.click();
+  const attempts = await holdLogin(page);
+  await submit.press("Enter");
+  const pending = page.getByRole("button", { name: "Aguarde…" });
+  await expect(pending).toBeFocused();
+  await expect(pending).toHaveAttribute("aria-disabled", "true");
+  await page.keyboard.press("Enter");
+  const refused = attempts.release();
   expect((await refused).status()).toBe(401);
   await expect(page.getByRole("alert")).toBeVisible();
+  const problem = page.locator("form .action-error");
+  const message = (await problem.textContent()) ?? "";
+  await expect(problem).toBeVisible();
+  await expect(user).toBeFocused();
+  await expect(user).toHaveAccessibleDescription(message);
+  await expect(password).toHaveAccessibleDescription(message);
+  await page.getByRole("button", { name: "Fechar aviso" }).click();
+  await expect(page.getByRole("alert")).toHaveCount(0);
+  await expect(problem).toBeVisible();
+  await user.focus();
+  await page.keyboard.press("Tab");
+  await expect(password).toBeFocused();
+  expect(attempts.count()).toBe(1);
 
   await password.fill(site.password);
   await submit.click();
@@ -204,6 +223,7 @@ test("a seleção das áreas desliza antes da troca de página e não se repete"
     moving: true,
     clip: expect.stringMatching(/^inset\(0px 0px 0px 0px /),
   });
+  expect(await inversion(target.locator(".editor-nav-mark"))).toEqual(inverted);
 });
 
 test("com movimento reduzido, a seleção das áreas muda sem deslizar", async ({
@@ -222,9 +242,73 @@ test("com movimento reduzido, a seleção das áreas muda sem deslizar", async (
   await page.waitForLoadState("networkidle");
   await expect(areas.locator("[data-painted], [data-moving]")).toHaveCount(0);
   expect(await departure(page)).toEqual({ moving: false, clip: "" });
-  const indicator = (link: Element) => getComputedStyle(link, "::before").clipPath;
-  expect(await target.evaluate(indicator)).toBe("none");
+  const mark = target.locator(".editor-nav-mark");
+  await expect(areas.locator(".editor-nav-mark:visible")).toHaveCount(1);
+  await expect(mark).toHaveCSS("clip-path", "none");
+  expect(await inversion(mark)).toEqual(inverted);
 });
+
+test("as políticas de acesso reúnem a caixa e o texto em um alvo completo", async ({
+  page,
+  site,
+  hasTouch,
+}) => {
+  await enter(page, site);
+  await page.goto(`${site.origin}/admin/estudantes`);
+  const policies = page.getByRole("region", { name: "Acesso à plataforma" });
+  const boxes = policies.getByRole("checkbox");
+  await expect(boxes).toHaveCount(3);
+  const minimum = (page.viewportSize()?.width ?? 1440) <= 720 ? 44 : 40;
+
+  for (const box of await boxes.all()) {
+    const target = await box.evaluate((input: HTMLInputElement) => {
+      const label = input.labels?.[0];
+      return {
+        wraps: Boolean(label?.contains(input)),
+        height: label?.getBoundingClientRect().height ?? 0,
+      };
+    });
+    expect(target.wraps).toBe(true);
+    expect(target.height).toBeGreaterThanOrEqual(minimum);
+  }
+
+  const name = "Permitir que estudantes criem contas";
+  const text = policies.getByText(name, { exact: true });
+  await (hasTouch ? text.tap() : text.click());
+  await expect(policies.getByRole("checkbox", { name })).toBeChecked();
+});
+
+async function holdLogin(page: Page) {
+  const path = "/api/admin/login";
+  let count = 0;
+  let open = () => {};
+  const held = new Promise<void>((resolve) => {
+    open = resolve;
+  });
+  page.on("request", (request) => {
+    count += Number(new URL(request.url()).pathname === path);
+  });
+  await page.route(
+    `**${path}`,
+    async (route) => {
+      await held;
+      await route.continue();
+    },
+    { times: 1 },
+  );
+
+  return {
+    count: () => count,
+    release() {
+      const response = page.waitForResponse(
+        (res) => new URL(res.url()).pathname === path,
+      );
+      open();
+
+      return response;
+    },
+  };
+}
 
 function recordDeparture(link: HTMLElement) {
   window.navigation.addEventListener(
@@ -241,4 +325,23 @@ function recordDeparture(link: HTMLElement) {
 async function departure(page: Page) {
   const stored = await page.evaluate(() => sessionStorage.getItem("test:departure"));
   return JSON.parse(stored ?? "null");
+}
+
+function inversion(mark: Locator) {
+  return mark.evaluate((node) => {
+    const probe = document.createElement("span");
+    probe.style.background = "var(--select)";
+    probe.style.color = "var(--select-ink)";
+    node.append(probe);
+    const expected = getComputedStyle(probe);
+    const actual = getComputedStyle(node);
+    const result = {
+      background: actual.backgroundColor === expected.backgroundColor,
+      ink: actual.color === expected.color,
+      blend: actual.mixBlendMode,
+    };
+    probe.remove();
+
+    return result;
+  });
 }

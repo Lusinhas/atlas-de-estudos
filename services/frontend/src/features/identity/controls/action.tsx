@@ -1,6 +1,7 @@
-import type { ReactNode } from "react";
-import { Toast, usePress } from "~/ui/elements";
+import { type ReactNode, useId, useRef } from "react";
+import { Icon, Toast, usePress } from "~/ui/elements";
 
+import { useFieldError } from "./field";
 import { type Perform, useSubmission } from "./submission";
 
 type Variant = "primary" | "secondary" | "danger";
@@ -34,11 +35,14 @@ export function Action({
 }: ActionProps) {
   const press = variant === "primary";
   const control = usePress<HTMLButtonElement>(press);
-  const { ready, busy, notice, commit, clear } = useSubmission(
+  const form = useRef<HTMLFormElement>(null);
+  const problem = useId();
+  const { ready, busy, notice, error, commit, clear } = useSubmission(
     perform,
     submitDisabled,
     onBusy,
   );
+  useFieldError(form, problem, error);
   const send = (
     <button
       ref={control}
@@ -46,7 +50,8 @@ export function Action({
       data-press={press || undefined}
       data-busy={busy || undefined}
       className={buttons[variant]}
-      disabled={submitDisabled || !ready || busy}
+      disabled={submitDisabled || !ready}
+      aria-disabled={busy || undefined}
     >
       <span className="action-label">{label}</span>
       {busy && <span className="action-busy">Aguarde…</span>}
@@ -55,6 +60,7 @@ export function Action({
 
   return (
     <form
+      ref={form}
       method="post"
       onSubmit={commit}
       onChange={notice?.tone === "success" ? clear : undefined}
@@ -71,6 +77,12 @@ export function Action({
         </div>
       ) : (
         send
+      )}
+      {error && (
+        <p className="notice danger action-error" id={problem} aria-hidden="true">
+          <Icon name="alert" size={16} />
+          {error.message}
+        </p>
       )}
       <Toast message={notice?.message ?? ""} tone={notice?.tone} dismiss={clear} />
     </form>
