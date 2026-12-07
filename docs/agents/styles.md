@@ -638,8 +638,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/filters/](../../services/frontend/src/styles/ui/filters/)
 
 - [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
-- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com a busca de lupa interna, os botões dos filtros, o total e **Limpar filtros** à direita, e no celular deixa só a busca e o botão **Filtros**.
-- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões discretos dos filtros com a seta que gira ao abrir, o valor escolhido no tom suave de seleção, as reticências e o botão de remover acoplado.
+- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio, **Limpar filtros**. No celular deixa só a busca e o botão **Filtros**.
+- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões discretos dos filtros com a seta que gira ao abrir e as reticências, e une o valor escolhido e o botão de remover num só controle no tom suave de seleção, com a mesma altura dos outros e um fio entre as partes.
 - [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável, a marca da opção escolhida, as contagens e o aviso de nenhuma opção.
 
 ### [ui/refine/](../../services/frontend/src/styles/ui/refine/)

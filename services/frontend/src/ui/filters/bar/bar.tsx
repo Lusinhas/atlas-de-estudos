@@ -7,7 +7,7 @@ import {
   type Facet,
   sheetId,
 } from "~/ui/filters/model";
-import { Chips, Kept, Search, Summary } from "~/ui/filters/parts";
+import { Chips, Clear, Kept, Search } from "~/ui/filters/parts";
 import { FilterSheet, SheetOpener } from "~/ui/filters/sheet";
 import { FacetMenu } from "./menu";
 
@@ -49,15 +49,14 @@ export function FilterBar(props: FilterBarProps) {
         <Search placeholder={props.placeholder} query={query} />
         <Toolbar {...props} base={base} />
         <SheetOpener id={props.id} count={applied.length} />
-        <Summary
-          total={props.total}
-          reset={reset}
-          active={!!applied.length || !!query}
-        />
+        <Clear reset={reset} active={!!applied.length || !!query} />
       </div>
       <Chips items={applied} />
       <FilterSheet {...props} base={base} reset={reset} />
       <Kept url={base} names={props.keep ?? []} />
+      <span hidden data-filter-total>
+        {props.total}
+      </span>
       <p className="visually-hidden" aria-live="polite" data-filter-status />
     </form>
   );

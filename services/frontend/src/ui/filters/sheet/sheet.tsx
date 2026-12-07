@@ -50,8 +50,8 @@ export function FilterSheet(props: SheetProps) {
         <a
           className="button quiet"
           href={props.reset}
-          data-clear="active"
           data-filter-link
+          data-filter-reset
           data-filter-key="sheet-reset"
         >
           Limpar
