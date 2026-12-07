@@ -93,6 +93,8 @@ O comando compila os Workers e prepara dois ambientes locais temporários com ba
 
 Um resultado positivo demonstra que essa versão consegue recuperar o acervo de teste pelo formato de transferência editorial. Para recuperar uma instalação real, guarde cópias correspondentes do D1 e do R2, inclusive para os dados que ficam fora da exportação editorial.
 
+Pacotes exportados antes das categorias de disciplina continuam aceitos. Quando uma disciplina ou um assunto do pacote cita uma área sem categoria, a importação cria a categoria com o identificador como nome provisório e lista esses identificadores em `createdAreas` no recibo. Depois da importação, revise o nome, a posição e o ícone dessas categorias na área editorial.
+
 ## Manter arquivos estáticos entre publicações
 
 O Wrangler publica o conteúdo de `services/frontend/dist/`. O build prepara as artes e fontes do catálogo e também gera JavaScript, CSS e o leitor offline. Para conservar arquivos adicionais de uma antiga pasta `public/` sem versionar os bytes no Git, mantenha uma cópia integral fora do repositório, por exemplo em um bucket R2 privado. Mantenha com a cópia um manifesto de caminhos e hashes.
