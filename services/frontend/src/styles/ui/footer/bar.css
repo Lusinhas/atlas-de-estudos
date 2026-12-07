@@ -61,10 +61,15 @@
     text-decoration-color var(--tint-time) var(--ease-out);
 }
 
-.footer-link:hover,
-.footer-link[aria-current] {
+.footer-link:hover {
   color: var(--text);
   text-decoration-color: currentColor;
+}
+
+.footer-link[aria-current] {
+  color: var(--text);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
 }
 
 .footer-strip {
