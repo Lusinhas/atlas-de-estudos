@@ -101,7 +101,7 @@
 }
 
 [aria-selected="true"] .match small {
-  color: #4a4f5c;
+  color: var(--select-ink-soft);
 }
 
 .all-results {

@@ -37,7 +37,7 @@
 }
 
 .note-intro .eyebrow {
-  color: #4b5670;
+  color: var(--paper-ink-soft);
 }
 
 .note-intro h2 {
@@ -47,7 +47,7 @@
 
 .note-intro p {
   max-width: 48ch;
-  color: #3c4763;
+  color: var(--paper-ink-soft);
   font-size: var(--size-lead);
 }
 

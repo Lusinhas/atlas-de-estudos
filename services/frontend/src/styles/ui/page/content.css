@@ -63,7 +63,7 @@
 }
 
 .rich figure figcaption {
-  color: #4b5670;
+  color: var(--paper-ink-soft);
 }
 
 .rich aside,

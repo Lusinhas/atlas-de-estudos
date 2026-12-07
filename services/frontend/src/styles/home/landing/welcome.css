@@ -31,10 +31,10 @@
 }
 
 .welcome h1 {
-  color: #fff;
+  color: var(--select);
   font-size: var(--display-xl);
   line-height: 0.86;
-  text-shadow: 0 0 32px rgb(99 134 255 / 0.32);
+  text-shadow: var(--glow-title);
 }
 
 .welcome h1 em {

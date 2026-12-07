@@ -32,7 +32,7 @@
 .masthead {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  align-items: end;
+  align-items: start;
   gap: var(--space-6) var(--space-10);
   margin-bottom: var(--space-8);
   padding-bottom: var(--space-6);
@@ -51,9 +51,9 @@
 }
 
 .masthead h1 {
-  color: #fff;
+  color: var(--select);
   overflow-wrap: break-word;
-  text-shadow: 0 0 18px color-mix(in srgb, var(--area) 28%, transparent);
+  text-shadow: var(--glow-title);
 }
 
 .masthead p {

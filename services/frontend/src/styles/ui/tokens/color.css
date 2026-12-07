@@ -10,7 +10,17 @@
   --control-line: #5f6e95;
   --shade: #04060a;
   --paper: #f3f5fa;
+  --paper-raised: #fff;
+  --paper-sunken: #eef1f7;
+  --paper-line: #c9d0e0;
+  --paper-line-soft: #dde2ee;
+  --paper-shade: #c3cadb;
   --paper-ink: #182238;
+  --paper-ink-soft: #4b5670;
+  --well-shadow: rgb(0 0 0 / 0.35);
+  --backdrop: rgb(4 6 10 / 0.6);
+  --backdrop-dots: rgb(0 0 0 / 0.45);
+  --shimmer: rgb(255 255 255 / 0.06);
   --text: #e9edf5;
   --text-soft: #b3bccf;
   --text-read: #d3d9e6;
@@ -35,6 +45,7 @@
   --focus: #ffd24a;
   --select: #f2f5fc;
   --select-ink: #0c0f16;
+  --select-ink-soft: #4a4f5c;
   --success: #4fd38a;
   --success-surface: #0f2619;
   --success-line: #22663f;
@@ -44,6 +55,7 @@
   --danger: #ff7a7a;
   --danger-surface: #2c1215;
   --danger-line: #7d2c31;
+  --danger-hover: #3a1519;
   --info: #5fcbf0;
   --info-surface: #0c2230;
   --info-line: #1f5a78;
@@ -54,6 +66,12 @@
   --area-training: #b096ff;
   --area-notebook: #86a3ff;
   --area: var(--blue-300);
+}
+
+:root,
+[data-area] {
+  --glow-title: 0 0 18px color-mix(in srgb, var(--area) 28%, transparent);
+  --glow-led: 0 0 8px color-mix(in srgb, var(--area) 55%, transparent);
 }
 
 [data-area="study"] {

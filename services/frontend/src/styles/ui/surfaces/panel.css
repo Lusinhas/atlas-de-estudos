@@ -54,30 +54,21 @@
     translate var(--duration-base) var(--ease-out);
 }
 
-a.card:hover,
-.card.interactive:hover {
+a.card:hover {
   border-color: var(--blue-400);
   background: var(--raised);
   box-shadow: 4px 4px 0 var(--shade);
   translate: -2px -2px;
 }
 
-a.card:active,
-.card.interactive:active {
+a.card:active {
   box-shadow: 1px 1px 0 var(--shade);
   translate: 0;
-  transition-duration: 40ms;
-}
-
-.divider {
-  height: 1px;
-  border: 0;
-  background: var(--line);
+  transition-duration: calc(var(--duration-instant) / 2);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  a.card:hover,
-  .card.interactive:hover {
+  a.card:hover {
     translate: none;
   }
 }

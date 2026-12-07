@@ -17,8 +17,8 @@
 .skeleton {
   border-radius: var(--radius-s);
   background:
-    linear-gradient(90deg, transparent, rgb(255 255 255 / 0.06), transparent) no-repeat
-    -60% 0 / 60% 100%,
+    linear-gradient(90deg, transparent, var(--shimmer), transparent) no-repeat -60% 0 /
+    60% 100%,
     var(--raised);
 }
 
@@ -64,7 +64,7 @@
   }
 
   .loading-dots::after {
-    animation: atlas-dots 1.2s steps(4, end) infinite;
+    animation: atlas-dots var(--cadence-loading) steps(4, end) infinite;
   }
 }
 
