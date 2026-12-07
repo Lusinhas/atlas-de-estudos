@@ -57,8 +57,11 @@
 }
 
 @media (max-width: 720px) {
+  .practice .button {
+    min-height: 44px;
+  }
+
   .pr-between > .button {
     flex: 1 1 auto;
-    min-height: 44px;
   }
 }

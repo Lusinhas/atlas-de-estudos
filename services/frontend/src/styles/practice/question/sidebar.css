@@ -46,9 +46,3 @@
 .pr-sidebar .button:disabled svg {
   color: inherit;
 }
-
-@media (max-width: 720px) {
-  .pr-sidebar .button {
-    min-height: 44px;
-  }
-}

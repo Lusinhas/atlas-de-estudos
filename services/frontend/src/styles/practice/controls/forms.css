@@ -63,7 +63,6 @@
 
   .pr-fields > .pr-actions > .button {
     flex: 1 1 auto;
-    min-height: 44px;
   }
 
   .pr-field > :is(input, select) {

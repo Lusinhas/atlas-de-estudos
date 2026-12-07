@@ -65,6 +65,5 @@
 
   .sim-result > .button {
     justify-self: stretch;
-    min-height: 44px;
   }
 }

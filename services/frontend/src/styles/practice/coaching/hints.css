@@ -67,8 +67,4 @@
   .pr-hints .window-body {
     padding: var(--space-4);
   }
-
-  .pr-hints .button {
-    min-height: 44px;
-  }
 }

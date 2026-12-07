@@ -89,10 +89,6 @@
     overflow: hidden;
     clip-path: inset(50%);
   }
-
-  .pr-solution-toggle {
-    min-height: 44px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

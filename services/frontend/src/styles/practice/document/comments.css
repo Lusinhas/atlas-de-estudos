@@ -3,10 +3,6 @@
   gap: var(--space-4);
 }
 
-.pr-model-grid aside > section {
-  border-color: var(--line);
-}
-
 .pr-model-grid aside :is(h2, summary) {
   padding: var(--space-3) var(--space-4);
   background: var(--panel-open-surface);
@@ -43,8 +39,6 @@
   display: grid;
   flex: none;
   place-items: center;
-  width: 1em;
-  height: 1em;
 }
 
 .pr-model-grid details[open] .pr-comment-arrow svg {
@@ -60,7 +54,7 @@
 
 .pr-model-grid aside li {
   position: relative;
-  padding: 0 0 var(--space-3) var(--space-8);
+  padding-left: var(--space-8);
   color: var(--text-read);
   font-size: var(--text-ui);
   line-height: 1.55;
@@ -68,21 +62,15 @@
 }
 
 .pr-model-grid aside li + li {
+  margin-top: var(--space-3);
   padding-top: var(--space-3);
   border-top: 1px solid var(--line);
 }
 
-.pr-model-grid aside li:last-child {
-  padding-bottom: 0;
-}
-
 .pr-model-grid aside li strong {
   display: block;
+  margin-bottom: var(--space-1);
   color: var(--text);
-}
-
-.pr-model-grid aside li p {
-  margin-top: var(--space-1);
 }
 
 .pr-model-grid aside li::before {
@@ -99,13 +87,12 @@
   padding: var(--space-3) var(--space-4) var(--space-4);
 }
 
-.pr-model-grid aside .pr-button {
+.pr-model-grid aside :is(.pr-button, .button) {
   display: grid;
   grid-template-columns: auto 1fr auto;
-  min-height: 40px;
   text-align: start;
 }
 
-.pr-model-grid aside .pr-button svg:last-child {
+.pr-model-grid aside :is(.pr-button, .button) svg:last-child {
   rotate: -45deg;
 }
