@@ -1,0 +1,52 @@
+use axum::{
+    extract::{Request, State},
+    response::Response,
+};
+use worker::Env;
+
+use super::message::Peer;
+use crate::{
+    features::{account::access::origin, notebook::sync::owner},
+    platform::store::Db,
+    transport::{
+        request::header,
+        response::{Failure, Result},
+    },
+};
+
+#[worker::send]
+pub(super) async fn connect(State(env): State<Env>, req: Request) -> Result<Response> {
+    let db = Db::open(&env)?;
+    let student = owner(&db, &req, &env).await?;
+
+    if !header(req.headers(), "upgrade").eq_ignore_ascii_case("websocket") {
+        return Err(Failure(
+            426,
+            "UPGRADE_REQUIRED",
+            "Abra esta conexão como WebSocket.",
+        ));
+    }
+
+    origin::require(&req, &env)?;
+    let peer = Peer {
+        client: super::client(req.uri())?.unwrap_or_default(),
+        session: super::tag(&student.token_hash),
+        expires: expiry(&student.expires_at)?,
+    };
+
+    let request = super::internal("connect", None, Some(&peer))?;
+    let response = super::room(&env, &student.id)?
+        .fetch_with_request(request)
+        .await?;
+
+    Ok(response.into())
+}
+
+fn expiry(expires_at: &str) -> Result<u64> {
+    let format = time::format_description::well_known::Rfc3339;
+    let moment = time::OffsetDateTime::parse(expires_at, &format)
+        .map_err(|_| Failure::input())?;
+
+    u64::try_from(moment.unix_timestamp_nanos() / 1_000_000)
+        .map_err(|_| Failure::input())
+}

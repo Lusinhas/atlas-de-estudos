@@ -39,6 +39,7 @@ export async function localOptions({ state, port } = location()) {
   back.options.bindings = {
     ...back.options.bindings,
     ATLAS_STUDENT_MFA_KEY: await localKey(state),
+    ATLAS_NOTEBOOK_KEY: await localKey(state, "notebook.key"),
     ATLAS_STUDENT_LOCAL: "1",
     ...studentPolicyBindings(),
   };

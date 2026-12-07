@@ -1,4 +1,4 @@
-use axum::Router;
+use axum::{Router, middleware::from_fn_with_state};
 use worker::Env;
 
 use crate::{features, transport};
@@ -6,7 +6,8 @@ use crate::{features, transport};
 pub(super) fn service(env: Env) -> Router {
     router()
         .fallback(transport::missing)
-        .layer(axum::middleware::from_fn_with_state(
+        .layer(from_fn_with_state(env.clone(), features::sections::guard))
+        .layer(from_fn_with_state(
             env.clone(),
             features::student::policy::gate,
         ))
@@ -21,12 +22,13 @@ pub fn router() -> Router<Env> {
         .merge(features::practice::router())
         .merge(features::study::router())
         .merge(features::writing::router())
+        .merge(features::sections::routes())
         .merge(features::account::routes())
         .merge(features::student::routes())
         .merge(features::enrollment::routes())
         .merge(features::factors::routes())
         .merge(features::editor::routes())
         .merge(features::archive::routes())
-        .merge(features::vault::routes())
+        .merge(features::notebook::routes())
         .merge(transport::documentation::routes())
 }

@@ -69,7 +69,7 @@ fn runtime_access_opening_makes_only_the_catalog_public() {
         assert_eq!(site.get(path, &[]).status(), 200, "{path}");
     }
 
-    for path in ["/api/admin/me", "/api/vaults/me?vaultId=absent"] {
+    for path in ["/api/admin/me", "/api/notebook/changes"] {
         assert_eq!(site.get(path, &[]).status(), 401, "{path}");
     }
 

@@ -4,7 +4,7 @@ pub(crate) mod signin;
 
 use signin::{login, session};
 
-pub(crate) use access::{authorize, authorize_admin};
+pub(crate) use access::{authorize, authorize_admin, staff};
 use axum::extract::{Request, State};
 use axum::response::Response;
 use axum::routing::{get, post};

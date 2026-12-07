@@ -50,6 +50,10 @@ Preencha `.env` com os destinos da sua instalação. O Bun lê esse arquivo ao e
 3. Execute `make plan`. O Wrangler empacota os Workers em modo de simulação. Confira os bindings e os nomes dos recursos.
 4. Com o destino confirmado, `make migrate-remote` aplica o esquema e `make deploy` publica os serviços na ordem backend, frontend. O domínio personalizado aponta para o frontend.
 
+A migração `0126_vault_removal.sql` apaga de forma definitiva as tabelas `vaults`, `vault_devices` e `vault_records` e o índice `atlas_sync_sequence`, que guardavam a antiga sincronização por frase. A sincronização do caderno passou para as contas, e essas tabelas não voltam. Antes de `make migrate-remote`, registre o marcador do D1 como no passo 1 e confirme a janela de recuperação. Esse marcador é a única forma de recuperar os registros apagados.
+
+O backend publica a classe `NotebookRoom` como Durable Object com SQLite, ligada pelo binding `NOTEBOOK_ROOMS`. A migração `notebook-rooms` do `wrangler.jsonc` cria a classe no primeiro deploy. Cada conta usa uma sala que só repassa avisos de mudança em tempo real e não guarda dados do caderno.
+
 | Para publicar manualmente | Referência |
 | --- | --- |
 | Conferir as variáveis esperadas no arquivo `.env` | [Modelo de configuração](../../.env.example) |
@@ -61,12 +65,15 @@ Para confirmar endereços de e-mail, configure o Cloudflare Email Service para a
 
 Para permitir TOTP, gere 32 bytes aleatórios em hexadecimal, totalizando 64 caracteres, e salve o valor como segredo `ATLAS_STUDENT_MFA_KEY` no Worker do backend. Use **Settings → Variables and Secrets** no painel da Cloudflare ou a entrada padrão de `wrangler secret put`. Guarde uma cópia privada da chave junto das instruções de recuperação do ambiente. O deploy preserva o segredo configurado no Worker. Ao recuperar um D1 que contém autenticadores TOTP, restaure a chave original.
 
-O ambiente local gera uma chave própria no diretório de estado. Se quiser preservar os autenticadores de uma instalação local ao restaurar esse estado, guarde `student-mfa.key` com as cópias privadas. A primeira conta administrativa é provisionada separadamente da publicação.
+O caderno de cada conta fica cifrado no D1 com AES-256-GCM. Gere outros 32 bytes aleatórios em hexadecimal e salve o valor como segredo `ATLAS_NOTEBOOK_KEY` no Worker do backend, pelo mesmo painel ou por `wrangler secret put`. A configuração de publicação declara esse segredo como obrigatório, então `make deploy` para antes de publicar se ele faltar no Worker. O valor nunca entra no `.env`, nas configurações geradas nem nos bundles. Guarde uma cópia privada junto das instruções de recuperação. Sem a chave original, os cadernos de um D1 restaurado não podem ser lidos e a API responde `503 NOTEBOOK_UNAVAILABLE`.
+
+O ambiente local gera chaves próprias no diretório de estado. Se quiser preservar os autenticadores e os cadernos de uma instalação local ao restaurar esse estado, guarde `student-mfa.key` e `notebook.key` com as cópias privadas. A primeira conta administrativa é provisionada separadamente da publicação.
 
 | Procedimento | Quando consultar |
 | --- | --- |
 | [Cloudflare Email Service](https://developers.cloudflare.com/email-service/) | Autorizar o remetente do Atlas. |
-| [Segredos do Worker](https://developers.cloudflare.com/workers/configuration/secrets/) | Armazenar a chave de segunda etapa no backend. |
+| [Segredos do Worker](https://developers.cloudflare.com/workers/configuration/secrets/) | Armazenar as chaves de segunda etapa e do caderno no backend. |
+| [Durable Objects com WebSocket](https://developers.cloudflare.com/durable-objects/best-practices/websockets/) | Entender a hibernação das conexões em tempo real do caderno. |
 | [Configuração de contas](accounts.md) | Gerenciar políticas de e-mail, autenticadores e cargos. |
 | [Criar o primeiro administrador](deployment.md#8-criar-o-primeiro-administrador) | Provisionar a conta que abre o painel em produção. |
 

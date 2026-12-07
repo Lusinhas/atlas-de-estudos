@@ -31,7 +31,7 @@ Os avisos transitórios das ações aparecem no canto superior direito, com um f
 - O simulado permite escolher de 1 a 60 questões e, por padrão, dura 30 minutos. Uma duração de 1 a 300 minutos encerra a tentativa ao vencer. Com **Sem limite de tempo**, a entrega é manual. Recarregar a aba conserva o modo, as respostas e o tempo por questão. A correção e o registro no caderno seguem o mesmo fluxo nos dois modos.
 - Os treinos apresentam etapas e atividades de acordo com o catálogo publicado. As etapas da página do curso expandem e recolhem com uma transição. Na trilha, o painel **Etapas do treino** lista as etapas como links e marca a etapa aberta; a troca de etapa só acontece ao seguir um link. Ao marcar ou reabrir uma atividade, o botão de conclusão ajusta sua largura ao texto, e seu nome acessível começa pelo rótulo visível, **Concluir** ou **Concluída**, seguido da atividade. As mudanças são imediatas quando o movimento está reduzido. O treino surpresa só é sorteado quando o estudante passa diretamente de uma aula a outra do mesmo curso, na mesma aba. Uma tentativa sem sucesso mostra o acerto de cada questão com as cores de estado, sem revelar o gabarito. Na verificação da aula, cada resultado e as opções escolhida e correta recebem as cores de acerto e de erro. A oficina de redação reúne propostas, modelos, repertórios e materiais para praticar.
 - O caderno guarda anotações e registros de estudo no navegador. As páginas do caderno, da revisão espaçada, do caderno de erros, da biblioteca offline e da sincronização terminam a coluna lateral com a navegação entre essas ferramentas, que marca a página aberta; no celular, essa coluna vem depois do conteúdo. Um registro com destino abre o conteúdo por toda a linha, e **Remover registro** continua um botão próprio. **Nova anotação** abre o formulário de anotação livre, inclusive com o caderno vazio, e o foco volta ao botão ao salvar ou cancelar. A tela de revisões oferece atividades a partir dos registros do estudante. No caderno de erros, **Editar classificação** abre o motivo logo abaixo das ações da questão, e o foco vai para **Questões classificadas** quando a última classificação sai da lista. Ao remover um registro, a confirmação anima a saída, a linha removida recolhe antes de sair da lista e o foco vai para **Seus registros**. Quando o navegador fecha a confirmação por conta própria, como ao pressionar Escape duas vezes seguidas, a janela sai da página, o foco volta ao botão que a abriu e a remoção pode ser pedida de novo. A biblioteca offline permite preparar conjuntos antes de perder a conexão e abrir o material baixado no leitor independente. Depois de uma nova publicação, o leitor atualiza os conjuntos guardados na próxima vez que o aparelho abrir o leitor conectado, e os conjuntos antigos continuam abrindo sem rede enquanto isso.
-- A sincronização usa um cofre vinculado à frase do estudante. A interface permite conectar ou remover aparelhos e excluir o cofre. Quando a frase é recusada, o foco vai para o campo da frase. Enquanto o cofre é criado ou conectado, o botão acionado continua focável, fica indicado como indisponível e ignora novos acionamentos. Quando o vínculo muda e o foco fica sem destino, o título da seção recebe o foco: **Aparelhos conectados** depois de criar ou conectar o cofre e **Conectar seu caderno** depois de excluí-lo ou desconectar o aparelho. Os painéis de sincronização abrem e fecham com uma transição. As janelas de confirmação do caderno animam a entrada e o cancelamento. Com movimento reduzido, essas mudanças são imediatas. A sincronização envia registros cifrados e recebe os registros alterados por páginas. A frase de sincronização só fica na página depois de **Mostrar frase de sincronização**, pode ser copiada e sai da página ao ocultar. No leitor sem rede, a alternativa errada registrada e o gabarito recebem cores próprias depois do registro.
+- O caderno e a sincronização pertencem à conta, como descreve a seção **Caderno na conta**. As janelas de confirmação do caderno animam a entrada e o cancelamento. Com movimento reduzido, essas mudanças são imediatas. No leitor sem rede, a alternativa errada registrada e o gabarito recebem cores próprias depois do registro.
 - Na página inicial, a seção “Sobre o Atlas” reúne os créditos em uma pergunta das dúvidas frequentes. A resposta identifica as ilustrações e as fontes e dá acesso às obras e às licenças.
 - O rodapé abre os créditos das ilustrações em um painel junto ao botão. Escape e o botão de fechar recolhem o painel e devolvem o foco ao controle quando ele estava nos créditos. Com movimento reduzido, a mudança é imediata.
 
@@ -55,7 +55,7 @@ Quando o cadastro exige confirmação, o site abre **Confira seu e-mail**. Quem 
 
 Em **Minha conta**, a pessoa pode escolher, alterar ou remover um nome de usuário para identificar sua conta. O nome aceita de 3 a 32 letras ASCII, números, pontos, hífens ou sublinhados. A grafia escolhida aparece na conta e a unicidade ignora diferenças entre maiúsculas e minúsculas. Contas novas e contas existentes começam com o campo vazio. O acesso continua por e-mail e senha.
 
-O estudante entra com e-mail e senha e pode habilitar pessoalmente a segunda etapa. Uma conta pode ter passkey e TOTP ativos ao mesmo tempo. Depois da senha, qualquer um dos métodos cadastrados conclui o login. Enquanto essa etapa estiver pendente, a sessão não concede acesso ao acervo protegido. A desativação da conta interrompe o acesso. O vínculo de aparelhos com um cofre de sincronização tem credenciais próprias.
+O estudante entra com e-mail e senha e pode habilitar pessoalmente a segunda etapa. Uma conta pode ter passkey e TOTP ativos ao mesmo tempo. Depois da senha, qualquer um dos métodos cadastrados conclui o login. Enquanto essa etapa estiver pendente, a sessão não concede acesso ao acervo protegido. A desativação da conta interrompe o acesso, inclusive ao caderno.
 
 Os diálogos de configuração e remoção de passkey e do aplicativo autenticador têm animações breves de abertura e fechamento. A entrada das etapas de cadastro, confirmação de e-mail e verificação em duas etapas é animada. Em **Minha conta**, as linhas de nome de usuário e senha expandem e recolhem com uma transição. Com movimento reduzido, essas mudanças são imediatas.
 
@@ -70,6 +70,33 @@ Em modo restrito, a mesma sessão dá acesso segundo o cargo. O estudante usa o 
 No login por e-mail, a opção **Lembrar de mim** permite preservar a sessão após fechar o navegador, dentro do limite de oito horas. Na ausência dessa opção, o navegador recebe um cookie de sessão, que pode ser mantido pela restauração de abas. O cookie da segunda etapa é sempre de sessão e sua credencial pendente continua a vencer após cinco minutos.
 
 Ao entrar ou sair da conta, as demais abas da mesma instalação recarregam a sessão. Ao voltar pelo histórico, o caderno usa o perfil atual do navegador.
+
+## Seções do site
+
+O administrador pode ocultar dos estudantes seções inteiras do site. Todas começam visíveis. As chaves são estáveis e seguem esta ordem:
+
+| Chave | Seção | Leituras públicas da seção |
+| --- | --- | --- |
+| `lessons` | Aulas | `/api/lessons`, `/api/lessons/*`, `/api/courses/*` e os conjuntos offline `/api/offline` e `/api/offline/*` |
+| `questions` | Questões | `/api/questions` e `/api/questions/*` |
+| `exams` | Provas | `/api/exams` e `/api/exams/*` |
+| `simulations` | Simulados | `/api/simulations`, inclusive a correção, e `/api/simulations/*` |
+| `writing` | Redações | `/api/essays`, `/api/models`, `/api/repertoires`, seus detalhes e `/api/essay-library` |
+| `training` | Treinos | `/api/training`, `/api/strategies`, seus detalhes e `/api/surprise-training/*` |
+
+O Início, a busca, o caderno, a sincronização, a conta, a entrada, a área editorial, a documentação e as páginas de erro não podem ser ocultados.
+
+`GET /api/admin/sections` devolve `{"sections":[{"key":"lessons","visible":true}, …]}` na ordem da tabela. `PATCH /api/admin/sections` recebe uma alteração parcial, como `{"sections":{"questions":false,"writing":true}}`, e devolve a lista completa. As duas rotas usam a mesma autorização das políticas de acesso: somente administradores, com verificação de origem e CSRF na gravação. Uma chave desconhecida, um valor que não seja booleano, um objeto vazio ou outro campo além de `sections` recebem `400 INVALID_INPUT`, e nada é gravado. Cada seção que muda de estado registra no histórico de alterações uma entrada `hide` ou `show`, com o tipo `site_sections` e a chave da seção como identificador. Um pedido que repete o estado atual não grava entrada. Se outra pessoa alterar a mesma seção durante a gravação, a API responde `409 CONFLICT` sem gravar parte do pedido.
+
+`GET /api/sections` responde sem sessão, inclusive quando a instalação exige login, para que a navegação conheça as seções disponíveis a visitantes. A resposta é `{"visible":{"lessons":true,"questions":false, …}}`, com as seis chaves, e usa `Cache-Control: public, max-age=5`.
+
+Para estudantes e visitantes, as leituras públicas de uma seção oculta respondem `404 SECTION_HIDDEN`, com a mensagem “Esta seção não está disponível no momento.”. Quando a instalação exige login, o pedido sem sessão continua recebendo `401` antes dessa verificação. Uma aferição, em `/api/assessments/{id}`, pertence às aulas e aos treinos e só fica indisponível quando as duas seções estão ocultas. O conteúdo de uma seção oculta continua funcionando dentro de uma seção visível: o simulado mostra e corrige suas questões, a trilha de treino lista suas atividades e o conjunto offline traz suas questões. As revisões do caderno, as instituições e a mídia continuam disponíveis.
+
+A busca devolve listas vazias nos tipos das seções ocultas: `questions` para Questões, `lessons` para Aulas, `strategies` para Treinos e `essays` para Redações. Os totais de `/api/catalog` e `/api/dashboard` valem zero para as seções ocultas, e os destaques correspondentes do painel ficam vazios. As listas de instituições, assuntos, anos e áreas do inventário continuam, porque alimentam o filtro do simulado. As chaves das respostas não mudam.
+
+Uma sessão completa de estudante com cargo de editor ou administrador não é afetada, nos dois modos de acesso: abre as seções ocultas e recebe a busca, os totais e os destaques completos. A sessão editorial própria do modo aberto não acompanha as leituras públicas feitas pelo site e, por isso, não abre as seções ocultas.
+
+As estratégias de prova pertencem aos treinos. Os endereços de leitura de aulas, `/api/lessons/{id}` e `/api/lessons/{course}/{slug}`, não abrem estratégias, e os endereços equivalentes de `/api/strategies` não abrem aulas. `/api/courses/estrategias-de-prova` também não responde, porque a lista das estratégias fica em `/api/strategies`. Esses pedidos recebem `404 NOT_FOUND`.
 
 ## Interface HTTP
 
@@ -96,17 +123,36 @@ Todo resumo público de curso traz `icon` e `category`: o detalhe de `/api/cours
 | Listar ou abrir conjuntos offline | `GET /api/offline`, `GET /api/offline/{id}` |
 | Entrar no painel ou consultar a sessão | `POST /api/admin/login`, `GET /api/admin/me` |
 | Transferir o acervo | `GET /api/admin/export/plan`, `GET /api/admin/export/{name}`, `POST /api/admin/import` |
-| Sincronizar registros cifrados | `POST /api/sync/push`, `GET /api/sync/pull` |
+| Sincronizar o caderno da conta | `GET /api/notebook/changes`, `POST /api/notebook/changes` |
 
 O sorteio de simulado aceita até 60 questões. A resposta traz o identificador e a revisão de cada questão. Na correção, cada item de `answers` traz `id`, `revision` e `choice`. Uma questão alterada depois do sorteio recebe um resultado próprio. A aferição usa a versão da atividade para conferir se o formulário ainda é válido. O corpo da correção está limitado a 20.000 bytes no simulado e 4.096 bytes na aferição.
 
-## Sincronização
+## Caderno na conta
 
-A leitura de atualizações exige `vaultId` e aceita um `cursor`. A resposta tem `records`, `nextCursor` e `hasMore`. O serviço devolve até 100 registros por página e pode encurtá-la em função do tamanho dos dados. Ao enviar atualizações, o cliente usa versões para detectar conflitos com registros já alterados no cofre.
+O caderno pessoal pertence à conta de estudante. Em qualquer modo de instalação, inclusive quando a leitura do acervo dispensa login, somente uma sessão completa usa o caderno e a sincronização. As contas da equipe usam o próprio caderno. A mesma conta vê o mesmo caderno em todos os aparelhos. A sincronização por frase e por código, com seus cofres e aparelhos vinculados, foi removida.
 
-Remover um aparelho desfaz seu vínculo no cadastro. Quem conserva a frase de sincronização ainda pode acessar o mesmo cofre e cadastrar um aparelho. A exclusão do cofre remoto encerra o acesso a esse cofre.
+O servidor guarda o conteúdo de cada registro cifrado com AES-256-GCM e uma chave mantida como segredo do Worker do backend. A cifra fica vinculada à conta e ao identificador do registro. Identificador, coleção, versão, horário e indicação de exclusão ficam em claro para ordenar as mudanças e resolver conflitos. O conteúdo não aparece em registros de falha. A exclusão de uma conta remove seu caderno do servidor.
 
-Se a conexão cair depois da exclusão, repetir a confirmação conclui a desconexão local. Se uma restauração do servidor deixar de fora uma anotação que ainda tem uma edição pendente no aparelho, a sincronização reenvia a versão local como novo registro.
+| Operação | Contrato |
+| --- | --- |
+| Ler as mudanças | `GET /api/notebook/changes?cursor=&limit=` |
+| Enviar mudanças | `POST /api/notebook/changes?client=` |
+| Apagar o caderno da conta | `DELETE /api/notebook?client=` |
+| Receber avisos em tempo real | `GET /api/notebook/live?client=` por WebSocket |
+
+`GET /api/notebook/changes` devolve `{"records":[{"id","collection","payload","version","updatedAt","deleted"}],"nextCursor","hasMore"}` na ordem das gravações. `limit` vai de 1 a 100, com padrão 100, e a página também termina perto de 2 MB. `cursor` é a posição opaca recebida em `nextCursor`. Sem cursor, a leitura começa do início. Sem novidades, `nextCursor` repete o cursor enviado e vale `null` numa conta vazia lida desde o início. `updatedAt` é o horário da gravação no servidor, em ISO 8601 UTC. Um registro excluído chega com `deleted: true` e `payload: null`.
+
+`POST /api/notebook/changes` recebe `{"records":[{"id","collection","payload","baseVersion","deleted"}]}` com até 100 registros e 1 MiB. `id` tem de 1 a 512 caracteres sem caracteres de controle e é único na conta, considerando todas as coleções. `collection` tem até 64 letras ASCII, números, `-`, `_`, `.` ou `:` e não muda depois da criação. `payload` aceita qualquer valor JSON de até 64 KiB e é obrigatório quando `deleted` é falso. `baseVersion` é a versão que o aparelho conhece, ou `0` e `null` para um registro novo. Quando a versão guardada confere, o servidor grava a versão `baseVersion + 1`. A resposta é `{"applied":[{"id","version"}],"conflicts":[{"id","collection","payload","version","updatedAt","deleted"}]}`. Cada conflito traz a cópia do servidor para a regra de mesclagem do aparelho. Repetir um envio já gravado confirma o registro em `applied`, e um registro que o servidor não conhece é criado com a versão pedida.
+
+`DELETE /api/notebook` troca todos os registros da conta por exclusões sem conteúdo, com versão e cursor novos, para que os outros aparelhos apaguem as cópias locais na próxima leitura. A resposta é `{"ok":true}`. As exclusões com mais de 90 dias saem do servidor.
+
+Cada conta guarda até 10.000 registros ativos, 20.000 linhas contando as exclusões e 8 MiB de conteúdo cifrado. Um envio que passaria desses limites responde `413 NOTEBOOK_FULL` e não grava nenhum registro do lote.
+
+Sem sessão completa, como visitante, com a sessão vencida ou com a segunda etapa pendente, as quatro rotas respondem `401 SESSION_REQUIRED` em qualquer modo de instalação. As gravações e a conexão em tempo real exigem a origem do site, ou recebem `403 ORIGIN_INVALID`. O envio exige `Content-Type: application/json`, ou recebe `415 UNSUPPORTED_MEDIA_TYPE`. Com o cookie `SameSite=Lax`, essa conferência protege as gravações contra CSRF. Corpo, registro ou lote acima do limite recebem `413 PAYLOAD_TOO_LARGE`. Campos inválidos, identificadores repetidos, mais de 100 registros e `limit`, `cursor` ou `client` inválidos recebem `400 INVALID_INPUT`. Sem a chave do servidor, a resposta é `503 NOTEBOOK_UNAVAILABLE`. As respostas usam `Cache-Control: private, no-store` e `Vary: Cookie`. Essas rotas ficam fora do documento OpenAPI distribuído, como os demais dados privados.
+
+`GET /api/notebook/live` abre um WebSocket depois de conferir a sessão completa e a origem. O parâmetro opcional `client` identifica a aba com 1 a 64 letras, números, `-` ou `_`. Sem `Upgrade: websocket`, a rota responde `426 UPGRADE_REQUIRED`. Cada conta mantém até 10 conexões, e a seguinte recebe `429 LIVE_LIMIT`.
+
+Depois de cada envio que grava algum registro e de cada exclusão do caderno, as outras conexões da conta recebem `{"type":"changed","cursor":"…","origin":"…"}`. `origin` repete o `client` informado no envio, ou vale `null`, e a conexão com esse mesmo `client` não recebe o aviso. A mensagem não traz conteúdo: o aparelho busca as mudanças a partir do próprio cursor. A conexão envia `{"type":"ping"}` a cada 30 segundos e recebe `{"type":"pong"}`. A sala fecha com o código 4001 as conexões da sessão encerrada por **Sair** e as conexões de sessões vencidas. Outras mensagens do aparelho são ignoradas.
 
 ## Área editorial e transferência
 

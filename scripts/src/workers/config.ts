@@ -20,6 +20,7 @@ type Descriptor = {
   assets?: StaticFiles;
   d1_databases?: { database_name: string; database_id?: string }[];
   r2_buckets?: { bucket_name: string }[];
+  durable_objects?: { bindings: { name: string; class_name: string }[] };
 };
 
 export async function configFor(name: "frontend" | "backend") {
