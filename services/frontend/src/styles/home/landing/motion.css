@@ -1,6 +1,10 @@
 @media (prefers-reduced-motion: no-preference) {
-  .welcome-copy > * {
+  .welcome-copy > :not(h1) {
     animation: atlas-rise var(--duration-page) var(--ease-out) backwards;
+  }
+
+  .welcome-copy > h1 {
+    animation: welcome-lift var(--duration-page) var(--ease-out) backwards;
   }
 
   .welcome-copy > :nth-child(2) {
@@ -17,6 +21,12 @@
 
   .welcome h1 em::after {
     animation: welcome-cursor 1s steps(1, end) 4;
+  }
+}
+
+@keyframes welcome-lift {
+  from {
+    translate: 0 6px;
   }
 }
 
