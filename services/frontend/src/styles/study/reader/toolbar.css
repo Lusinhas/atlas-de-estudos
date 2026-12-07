@@ -1,3 +1,7 @@
+:root:has(.st-tabs) {
+  scroll-padding-top: calc(var(--space-3) + 4rem);
+}
+
 .st-tabs {
   position: sticky;
   top: var(--space-3);

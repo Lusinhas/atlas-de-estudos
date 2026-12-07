@@ -1,3 +1,7 @@
+:root:has(.sim-tracker) {
+  scroll-padding-top: calc(var(--space-3) + 5rem);
+}
+
 .sim-tracker {
   position: sticky;
   z-index: 4;

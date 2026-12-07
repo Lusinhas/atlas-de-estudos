@@ -393,12 +393,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [menu.css](../../services/frontend/src/styles/study/contents/menu.css) — Abre o sumário em um popover ancorado ao botão, com entrada curta e posição alternativa quando falta espaço.
 - [outline.css](../../services/frontend/src/styles/study/contents/outline.css) — Mostra o painel do sumário na coluna lateral a partir de 961 px e esconde o botão do popover nessas larguras.
 
-### [study/controls/](../../services/frontend/src/styles/study/controls/)
-
-- [index.ts](../../services/frontend/src/styles/study/controls/index.ts) — Carrega a faixa de controles e o campo com rótulo acoplado.
-- [field.css](../../services/frontend/src/styles/study/controls/field.css) — Acopla o rótulo pixelado ao campo ou seletor na mesma altura e ocupa a largura toda no celular.
-- [strip.css](../../services/frontend/src/styles/study/controls/strip.css) — Desenha a faixa compacta com borda de 1 px que reúne filtros, progresso ou ações em uma linha e empilha os botões no celular.
-
 ### [study/course/](../../services/frontend/src/styles/study/course/)
 
 - [index.ts](../../services/frontend/src/styles/study/course/index.ts) — Carrega as etapas expansíveis do curso e a ficha da coluna lateral.
@@ -528,6 +522,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/board/index.ts) — Carrega o painel de lista compartilhado. Vem depois da faixa de título e antes do cabeçalho na cascata.
 - [board.css](../../services/frontend/src/styles/ui/board/board.css) — Define o painel `.board` com barra de título rebaixada (`.board-head`), subtítulo (`.board-title`), linhas separadas por fios (`.board-row`), pilha de painéis e recuo menor quando o painel tem menos de 34rem.
+
+### [ui/strip/](../../services/frontend/src/styles/ui/strip/)
+
+- [index.ts](../../services/frontend/src/styles/ui/strip/index.ts) — Carrega a barra de filtros compartilhada e seus campos com rótulo colado.
+- [strip.css](../../services/frontend/src/styles/ui/strip/strip.css) — Define a barra `.strip`, uma faixa de uma linha com borda que quebra quando falta espaço e leva os botões a 44 px, ocupando a largura toda no celular.
+- [field.css](../../services/frontend/src/styles/ui/strip/field.css) — Cola o rótulo em Instrument Sans à esquerda de cada campo `.strip-field`, com controles de 44 px e rótulo de largura mínima no celular.
 
 ### [ui/status/](../../services/frontend/src/styles/ui/status/)
 

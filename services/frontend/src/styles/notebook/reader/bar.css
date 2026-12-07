@@ -1,3 +1,7 @@
+:root:has(.nb-readerbar) {
+  scroll-padding-top: calc(var(--space-3) + 5rem);
+}
+
 .nb-readerbar {
   position: sticky;
   z-index: 10;

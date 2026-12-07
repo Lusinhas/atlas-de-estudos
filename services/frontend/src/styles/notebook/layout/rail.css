@@ -73,6 +73,10 @@
   color: var(--select-ink-soft);
 }
 
+.nb-tools a[aria-current]:focus-visible {
+  box-shadow: inset 0 0 0 4px var(--select-ink);
+}
+
 @media (forced-colors: active) {
   .nb-tools a[aria-current] {
     outline: 2px solid CanvasText;

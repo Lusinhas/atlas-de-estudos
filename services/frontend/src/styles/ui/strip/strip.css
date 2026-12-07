@@ -1,4 +1,4 @@
-.st-strip {
+.strip {
   display: flex;
   flex-wrap: wrap;
   align-items: stretch;
@@ -9,13 +9,13 @@
   background: var(--surface);
 }
 
-.st-strip > .button {
+.strip > .button {
   flex: none;
   min-height: 44px;
 }
 
 @media (max-width: 720px) {
-  .st-strip > .button {
+  .strip > .button {
     flex: 1 1 100%;
   }
 }

@@ -5,7 +5,8 @@
   --text-faint: var(--paper-ink-soft);
   --line: var(--paper-line-soft);
   --line-strong: var(--paper-line);
-  --control-line: var(--paper-shade);
+  --control-line: var(--paper-ink-soft);
+  --focus: var(--blue-700);
   --raised: var(--paper-raised);
   --overlay: var(--paper-sunken);
   --echo-title: 0 -0.62em 0 color-mix(in srgb, var(--paper-ink) 7%, transparent);
