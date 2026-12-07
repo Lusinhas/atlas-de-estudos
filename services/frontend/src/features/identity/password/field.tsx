@@ -16,7 +16,7 @@ export function Secret({ label, name = "password", creating = false }: SecretPro
   const hint = `${id}-length`;
 
   return (
-    <div className="field secret-field">
+    <div className="field">
       <label htmlFor={id}>{label}</label>
       <div className="secret-input">
         <input

@@ -1,13 +1,14 @@
-import { enhanceMenu, sectionOrder, sectionSlide, slideMarks } from "~/ui/header";
-import { crossDocument } from "~/ui/interaction";
+import { enhanceMenu, sectionOrder, sectionSlide } from "~/ui/header";
+import { slideMarks } from "~/ui/marks";
+import { crossDocument } from "~/ui/navigation";
 
-import { rememberDeparture, takeDeparture } from "./arrival";
+import { departedSection, watchDeparture } from "./arrival";
 
 export function entryMotion() {
   slideMarks();
   enhanceMenu();
 
-  rememberDeparture();
+  watchDeparture();
   const root = document.documentElement;
   const after = sectionOrder(location.pathname);
   const main = document.getElementById("conteudo");
@@ -23,7 +24,7 @@ export function entryMotion() {
   });
   window.addEventListener("pageshow", ready);
 
-  const before = takeDeparture();
+  const before = departedSection();
 
   function arrive(source = before) {
     const distance = window.matchMedia("(max-width: 720px)").matches ? 16 : 36;
@@ -50,7 +51,7 @@ export function entryMotion() {
   }
 
   function reveal(viewTransition: ViewTransition | null) {
-    arrive(takeDeparture() ?? before);
+    arrive(departedSection() ?? before);
     if (viewTransition) {
       root.classList.remove("arriving");
       void viewTransition.ready.catch(() => {

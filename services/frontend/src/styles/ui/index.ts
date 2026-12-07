@@ -8,6 +8,7 @@ import "./board";
 import "./strip";
 import "./brand";
 import "./header";
+import "./marks";
 import "./status";
 import "./transitions";
 import "./footer";

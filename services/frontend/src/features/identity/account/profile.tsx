@@ -15,7 +15,7 @@ export function Profile({ state }: { state: StudentSession }) {
 
   return (
     <aside className="account-rail">
-      <section className="board account-profile" aria-label="Perfil">
+      <section className="board" aria-label="Perfil">
         <p className="board-title" aria-hidden="true">
           Perfil
         </p>

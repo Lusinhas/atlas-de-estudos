@@ -21,21 +21,23 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 
 Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as caixas vazias sem WebGL, a largura da faixa corrida e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
 
-- [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header.spec.ts)
-- [Teste de movimento do Início](../../tests/suites/features/entry/motion.spec.ts)
-- [Teste de movimento no navegador](../../tests/suites/features/navigation/motion.spec.ts)
+- [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/frame/header.spec.ts)
+- [Teste de movimento do Início](../../tests/suites/features/entry/home/motion.spec.ts)
+- [Teste de movimento no navegador](../../tests/suites/features/navigation/motion/motion.spec.ts)
 - [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
 
 ## Navegação e busca
 
-O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
+O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. As faixas de abas da área editorial e da oficina de redação usam o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
 
 - [Cabeçalho](../../services/frontend/src/ui/header/view/header.tsx)
 - [Abas e atalhos](../../services/frontend/src/ui/header/view/links.tsx)
 - [Destinos das seções](../../services/frontend/src/ui/header/order/sections.ts)
-- [Deslizamento da seleção](../../services/frontend/src/ui/header/motion/marks.ts)
+- [Deslizamento da seleção](../../services/frontend/src/ui/marks/slide.ts)
+- [Recorte das faixas de abas](../../services/frontend/src/ui/marks/clip.ts)
 - [Menu das telas estreitas](../../services/frontend/src/ui/header/motion/menu.ts)
-- [Transições da marca](../../services/frontend/src/styles/ui/transitions/marks.css)
+- [Estilo da marca](../../services/frontend/src/styles/ui/marks/mark.css)
+- [Transições da marca](../../services/frontend/src/styles/ui/marks/slide.css)
 
 A busca recebe um termo, solicita os grupos de resultados públicos e prepara cartões por tipo de registro. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. Uma busca sem correspondências mostra um resultado vazio. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
 
@@ -45,7 +47,7 @@ A busca recebe um termo, solicita os grupos de resultados públicos e prepara ca
 
 Verificação direcionada. Confira seleção, foco e atalhos no navegador e trechos, fórmulas e links no teste da busca.
 
-- [Controles do cabeçalho](../../tests/suites/features/navigation/controls.spec.ts)
+- [Atalhos do cabeçalho](../../tests/suites/features/navigation/controls/shortcuts.spec.ts)
 - [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
 
 ## Biblioteca, cursos e leitor de aula

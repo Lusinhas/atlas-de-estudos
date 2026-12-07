@@ -67,6 +67,10 @@
     padding: var(--space-2);
   }
 
+  .mast-bar .brand {
+    min-height: var(--control-height);
+  }
+
   .global-search {
     grid-column: 1 / -1;
     order: 4;
@@ -78,5 +82,11 @@
 
   .mast-menu {
     display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .mast-bar .brand-name small {
+    display: none;
   }
 }

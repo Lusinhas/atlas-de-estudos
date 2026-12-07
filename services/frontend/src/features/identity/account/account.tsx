@@ -20,7 +20,7 @@ export function Account({ initial }: { initial: StudentSession }) {
   }
 
   return (
-    <div className="wrap page account-settings">
+    <div className="wrap page">
       <Crumb trail={[{ label: "Minha conta" }]} />
       <PageHeader
         eyebrow="Conta de estudante"

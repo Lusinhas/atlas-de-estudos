@@ -69,7 +69,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/client/](../../services/frontend/src/application/client/)**
 
 - [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal ou abre o leitor independente com seu próprio conteúdo principal.
-- [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Transfere entre documentos da mesma aba os índices das seções de saída e chegada e os remove após a leitura.
+- [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação.
@@ -93,9 +93,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/server/](../../services/frontend/src/application/server/)**
 
 - [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/`, ou renderizar um documento.
+- [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
 - [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados e trata o endereço antigo de estratégias de prova.
-- [preload.tsx](../../services/frontend/src/application/server/preload.tsx) — Emite os links de pré-carregamento dos módulos e as folhas de estilo da seção solicitada, com os nomes versionados pelo build.
-- [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o HTML e inclui o estado inicial que o cliente usará na hidratação.
+- [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
 
 **[application/worker/](../../services/frontend/src/application/worker/)**
@@ -166,13 +166,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
 - [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial com a faixa de título, o diretório do acervo em linhas agrupadas e a conta editorial.
 - [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe o caminho, a faixa de título com as ações, a faixa de áreas, o conteúdo e a conta de cada área editorial.
-- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define título, sobretítulo, descrição, ações e caminho de cada área e usa o título do registro na faixa da edição.
+- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define título, sobretítulo, descrição, ações e caminho de cada área. O caminho usa o título de cada página e termina na página atual, e o título do registro aparece na faixa e no caminho da edição.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
-- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as áreas, a navegação, o diretório, o caminho e a barra de busca editorial.
+- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as áreas, a navegação, o diretório e a barra de busca editorial.
 - [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara títulos, ícones, descrições e grupos das áreas e reserva a administração ao cargo autorizado.
-- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as áreas em uma faixa horizontal com divisores de grupo, centraliza a área atual e monta o caminho da página.
+- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as áreas em uma faixa de abas horizontal com divisores de grupo, centraliza a área atual e pinta a seleção com a marca compartilhada das faixas.
 - [directory.tsx](../../services/frontend/src/features/editor/navigation/directory.tsx) — Lista as coleções e as ferramentas em linhas navegáveis agrupadas no painel inicial.
 - [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a faixa de busca por termo e a paginação com a posição atual das listas editoriais.
 
@@ -1150,12 +1150,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, a paginação e o histórico às listas de cadernos, questões e redações e devolve o foco aos resultados.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
 
-**[ui/tabs/](../../services/frontend/src/ui/tabs/)**
+**[ui/marks/](../../services/frontend/src/ui/marks/)**
 
-- [index.ts](../../services/frontend/src/ui/tabs/index.ts) — Expõe a inicialização do indicador de seleção das abas.
-- [indicator.ts](../../services/frontend/src/ui/tabs/indicator.ts) — Mede os recortes do indicador, considera as quebras de linha e só desliza na chegada quando a página anterior não fez o trajeto. Com movimento reduzido, a seleção muda de imediato.
-- [history.ts](../../services/frontend/src/ui/tabs/history.ts) — Guarda a aba de origem e a escolhida até a chegada ou o cancelamento e reconhece a chegada cujo deslizamento já começou na página anterior.
-- [navigation.ts](../../services/frontend/src/ui/tabs/navigation.ts) — Desliza o indicador até a aba de destino ao iniciar a navegação, devolve a seleção quando ela é cancelada e restaura a aba atual ao voltar do cache do navegador.
+- [index.ts](../../services/frontend/src/ui/marks/index.ts) — Expõe o deslizamento da marca de seleção do cabeçalho e o recorte da marca nas faixas de abas.
+- [follow.ts](../../services/frontend/src/ui/marks/follow.ts) — Acompanha a navegação entre documentos de uma faixa: leva a marca à aba de destino quando a navegação começa, devolve a seleção se o pedido for cancelado e a restaura ao voltar do cache do navegador. Sem a Navigation API, as faixas de abas seguem o clique simples.
+- [slide.ts](../../services/frontend/src/ui/marks/slide.ts) — Desliza a marca do cabeçalho até o destino nos dois eixos com `translate` e `scale` e marca a saída do documento para a View Transition continuar o movimento na página nova.
+- [clip.ts](../../services/frontend/src/ui/marks/clip.ts) — Recorta a marca de cada aba das faixas pela aba ativa, considera as quebras de linha e só desliza na chegada quando a página anterior não fez o trajeto. Com movimento reduzido, a seleção muda de imediato.
+- [history.ts](../../services/frontend/src/ui/marks/history.ts) — Guarda a aba de origem e a escolhida até a chegada ou o cancelamento, reconhece a chegada cujo deslizamento já começou na página anterior e encontra a aba de um endereço.
+
+**[ui/navigation/](../../services/frontend/src/ui/navigation/)**
+
+- [index.ts](../../services/frontend/src/ui/navigation/index.ts) — Expõe a identificação das navegações entre documentos, o clique simples e a marca de saída guardada na aba.
+- [events.ts](../../services/frontend/src/ui/navigation/events.ts) — Identifica as navegações entre documentos que a página pode acompanhar e o clique simples, sem botão secundário nem teclas modificadoras.
+- [departure.ts](../../services/frontend/src/ui/navigation/departure.ts) — Guarda no `sessionStorage` a origem e o destino de uma saída e devolve a origem uma única vez à página de destino, mesmo quando o armazenamento está indisponível.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
@@ -1177,7 +1184,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis, estados vazios e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
-- [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho pixelado correspondente ao nome pedido pela tela, usa o livro aberto para nomes desconhecidos e fornece a seta dos painéis recolhíveis.
+- [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Seleciona o desenho pixelado correspondente ao nome pedido pela tela e usa o livro aberto para nomes desconhecidos.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
 - [symbols.tsx](../../services/frontend/src/ui/elements/symbols.tsx) — Apresenta os desenhos pixelados em SVG de 16 unidades com bordas nítidas e tamanho arredondado para múltiplos de 16 px.
 
@@ -1197,18 +1204,17 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, os links, a ordem das seções, o deslizamento da seleção, o comportamento do menu e a observação da conexão.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe o cabeçalho, os links, a ordem e os nomes das seções, o comportamento do menu e a observação da conexão.
 
 **[ui/header/motion/](../../services/frontend/src/ui/header/motion/)**
 
-- [index.ts](../../services/frontend/src/ui/header/motion/index.ts) — Expõe os comportamentos do cabeçalho executados no navegador.
-- [marks.ts](../../services/frontend/src/ui/header/motion/marks.ts) — Desliza a marca de seleção até a aba de destino assim que a navegação começa, nos dois eixos, e a devolve se o pedido for cancelado.
+- [index.ts](../../services/frontend/src/ui/header/motion/index.ts) — Expõe o comportamento do menu do cabeçalho executado no navegador.
 - [menu.ts](../../services/frontend/src/ui/header/motion/menu.ts) — Fecha o menu móvel com Escape, com um toque fora do cabeçalho, ao voltar pelo histórico e ao alargar a tela.
 
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
 - [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação.
-- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções, os atalhos pessoais, os atalhos compactos, a ordem usada na chegada das páginas e o rótulo de retorno das páginas de erro.
+- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções, os atalhos pessoais, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a ordem usada na chegada das páginas.
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
 
@@ -1227,7 +1233,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão.
 - [resize.ts](../../services/frontend/src/ui/interaction/resize.ts) — Mede a largura antes e depois da mudança de estado e respeita a preferência por movimento reduzido.
-- [tokens.ts](../../services/frontend/src/ui/interaction/tokens.ts) — Lê as durações e curvas de movimento dos tokens com uma única regra de valor ausente e identifica as navegações entre documentos.
+- [tokens.ts](../../services/frontend/src/ui/interaction/tokens.ts) — Lê as durações e curvas de movimento dos tokens com uma única regra de valor ausente.
 
 **[ui/media/](../../services/frontend/src/ui/media/)**
 

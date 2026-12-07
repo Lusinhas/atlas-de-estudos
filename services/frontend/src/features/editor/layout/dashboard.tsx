@@ -1,12 +1,13 @@
 import { EditorAccount } from "~/features/editor/account";
-import { EditorDirectory, Trail } from "~/features/editor/navigation";
+import { EditorDirectory } from "~/features/editor/navigation";
 import type { EditorState } from "~/features/editor/session";
 import { PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
 
 export function Dashboard({ state }: { state: EditorState }) {
   return (
     <div className="wrap page editor editor-home">
-      <Trail steps={[{ label: "Área editorial" }]} />
+      <Crumb trail={[{ label: "Administração do Atlas" }]} />
       <PageHeader
         eyebrow="Área editorial"
         title="Administração do Atlas"

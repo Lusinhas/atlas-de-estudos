@@ -2,7 +2,7 @@ import { createElement } from "react";
 import { hydrateRoot } from "react-dom/client";
 import { Finder } from "~/features/search/finder";
 import { hideUnavailableIllustrations } from "~/ui/elements";
-import { paintTabs } from "~/ui/tabs";
+import { paintTabs } from "~/ui/marks";
 import { formURL } from "./query";
 import { catalogResults } from "./selection";
 

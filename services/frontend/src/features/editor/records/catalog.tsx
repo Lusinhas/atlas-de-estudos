@@ -29,10 +29,7 @@ export function Catalog({
           submit="Pesquisar registros"
         />
       )}
-      <section
-        className="board editor-records"
-        aria-labelledby="editor-records-heading"
-      >
+      <section className="board" aria-labelledby="editor-records-heading">
         <header className="board-head">
           <h2 id="editor-records-heading">
             {institution ? "Instituições cadastradas" : "Registros do acervo"}

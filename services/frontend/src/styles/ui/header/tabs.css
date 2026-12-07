@@ -26,36 +26,6 @@
   background: var(--line-strong);
 }
 
-.tab[aria-current] {
-  color: var(--select-ink);
-}
-
-.tab-mark {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  border-radius: var(--radius-m);
-  background: var(--select);
-  pointer-events: none;
-  transform-origin: left center;
-  translate: var(--mark-x, 0) var(--mark-y, 0);
-  scale: var(--mark-scale, 1) 1;
-  transition:
-    translate var(--duration-slow) var(--ease-out),
-    scale var(--duration-slow) var(--ease-out);
-}
-
-[data-moving] .tab[aria-current] {
-  color: var(--text-soft);
-}
-
-[data-moving] .tab[data-arriving] {
-  z-index: 1;
-  background: transparent;
-  color: var(--select-ink);
-  transition: color var(--duration-instant) var(--ease-out) var(--duration-base);
-}
-
 .sections-sheet {
   margin-top: var(--space-2);
 }
@@ -84,15 +54,4 @@
 
 .sections-personal {
   display: none;
-}
-
-@media (forced-colors: active) {
-  .tab[aria-current] {
-    outline: 2px solid CanvasText;
-    outline-offset: -2px;
-  }
-
-  .tab-mark {
-    display: none;
-  }
 }

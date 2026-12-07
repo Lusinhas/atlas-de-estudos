@@ -92,10 +92,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [editor/shell/](../../services/frontend/src/styles/editor/shell/)
 
-- [index.ts](../../services/frontend/src/styles/editor/shell/index.ts) — Reúne a composição da área editorial, a faixa de áreas, o indicador da área atual e a conta.
+- [index.ts](../../services/frontend/src/styles/editor/shell/index.ts) — Reúne a composição da área editorial, a faixa de áreas e a conta.
 - [console.css](../../services/frontend/src/styles/editor/shell/console.css) — Dispõe o conteúdo, as listas e a coluna lateral fixa das telas de detalhe e empilha a coluna abaixo de 960 px.
-- [nav.css](../../services/frontend/src/styles/editor/shell/nav.css) — Apresenta as áreas em uma faixa horizontal com divisores de grupo, passagem do ponteiro, pressão e rolagem no celular.
-- [rail.css](../../services/frontend/src/styles/editor/shell/rail.css) — Desenha a área atual em vídeo invertido e desliza o indicador entre áreas, sem deslizar quando o movimento é reduzido.
+- [nav.css](../../services/frontend/src/styles/editor/shell/nav.css) — Apresenta as áreas em uma faixa horizontal com divisores de grupo, passagem do ponteiro e pressão nas áreas não selecionadas, ícone da área atual na cor da seleção e rolagem no celular.
 - [account.css](../../services/frontend/src/styles/editor/shell/account.css) — Mostra o resumo da conta com avatar e seta giratória e as ações de senha e saída.
 
 ### [editor/home/](../../services/frontend/src/styles/editor/home/)
@@ -347,7 +346,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/writing/](../../services/frontend/src/styles/practice/writing/)
 
 - [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne a página da oficina, as abas das coleções e a marca da coleção aberta, carregadas depois da entrada de prática.
-- [mark.css](../../services/frontend/src/styles/practice/writing/mark.css) — Pinta a coleção aberta em vídeo invertido com `--select` sob o texto em `--select-ink` e inverte por diferença os rótulos que a marca atravessa enquanto desliza.
+- [mark.css](../../services/frontend/src/styles/practice/writing/mark.css) — Fica vazio desde que a marca da coleção aberta passou a vir das regras compartilhadas de `ui/marks/`. O arquivo pode sair junto com sua importação.
 - [page.css](../../services/frontend/src/styles/practice/writing/page.css) — Define a cor e a quebra de palavras longas das páginas da oficina, a leitura dos textos em corpo maior e a seta que gira ao abrir um repertório.
 - [tabs.css](../../services/frontend/src/styles/practice/writing/tabs.css) — Desenha a faixa de abas entre propostas, modelos e repertórios em três colunas, com ícones, contagens e passagem do ponteiro, e empilha rótulo e contagem no celular.
 
@@ -476,7 +475,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, o rodapé, as interações e as cenas 3D, antes das folhas de cada área.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações e as cenas 3D, antes das folhas de cada área.
 
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
@@ -557,16 +556,22 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
 - [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a faixa da marca, as abas, o menu móvel e o campo de busca.
-- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos numa caixa com borda. A busca ocupa o espaço livre, os atalhos são teclas com borda e relevo, e nas telas estreitas os atalhos se reduzem ao caderno.
-- [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Divide a faixa de seções igualmente numa caixa com borda e desenha as abas e a marca de seleção em vídeo invertido com os tokens `--select` e `--select-ink`, deslizando com `translate` e `scale` até o destino durante a navegação.
+- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos numa caixa com borda. A busca ocupa o espaço livre, os atalhos são teclas com borda e relevo, e nas telas estreitas os atalhos se reduzem ao caderno e a marca vira um alvo de toque completo. Até 480 px, a marca mostra só “Atlas” ao lado do símbolo.
+- [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Divide a faixa de seções igualmente numa caixa com borda e desenha as abas com passagem do ponteiro e pressão.
 - [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas, aberto numa caixa rebaixada como a faixa do computador.
-- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito.
+- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito, e encerra com reticências o texto de exemplo que não cabe no campo.
+
+### [ui/marks/](../../services/frontend/src/styles/ui/marks/)
+
+- [index.ts](../../services/frontend/src/styles/ui/marks/index.ts) — Carrega, depois do cabeçalho, o estilo único da marca de seleção e os dois modos de deslizá-la.
+- [mark.css](../../services/frontend/src/styles/ui/marks/mark.css) — Define o único estilo da marca de seleção em vídeo invertido, com `--select` sob o texto em `--select-ink`, para o cabeçalho e para as faixas de abas, e o contorno que a substitui nas cores forçadas.
+- [slide.css](../../services/frontend/src/styles/ui/marks/slide.css) — Desliza a marca do cabeçalho com `translate` e `scale` até o destino durante a navegação e a nomeia nos dois documentos para que a View Transition a leve até a aba de destino, com o ícone e o rótulo surgindo sobre ela.
+- [clip.css](../../services/frontend/src/styles/ui/marks/clip.css) — Cria a marca de cada aba das faixas marcadas com `data-tab-strip`, recorta-a por `--tab-clip`, anima o recorte com `--ease-out` e inverte por diferença os rótulos que ela atravessa.
 
 ### [ui/transitions/](../../services/frontend/src/styles/ui/transitions/)
 
-- [index.ts](../../services/frontend/src/styles/ui/transitions/index.ts) — Carrega as transições entre documentos da página e dos elementos compartilhados do cabeçalho.
+- [index.ts](../../services/frontend/src/styles/ui/transitions/index.ts) — Carrega a transição de chegada da página entre documentos.
 - [page.css](../../services/frontend/src/styles/ui/transitions/page.css) — Define a chegada da página na direção de leitura, com esmaecimento só na View Transition, e o deslizamento sem esmaecer que serve de alternativa antes da primeira pintura.
-- [marks.css](../../services/frontend/src/styles/ui/transitions/marks.css) — Nomeia a marca de seleção nos dois documentos para que a View Transition a mova até a aba de destino e faz o ícone e o rótulo do destino surgirem sobre ela.
 
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 

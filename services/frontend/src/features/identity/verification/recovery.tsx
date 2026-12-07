@@ -11,7 +11,7 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
     <>
       <Secret label="Nova senha" creating />
       {method === "totp" && (
-        <fieldset className="row-group recovery-factor">
+        <fieldset className="row-group">
           <legend>
             <Icon name="phone" size={16} />
             Confirme com o autenticador

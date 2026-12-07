@@ -40,6 +40,7 @@
   background: none;
   color: var(--text);
   font-size: var(--size-ui);
+  text-overflow: ellipsis;
   caret-color: var(--focus);
   outline: none;
 }
@@ -94,7 +95,7 @@
   display: none;
 }
 
-@media (max-width: 940px) {
+@media (max-width: 960px) {
   .finder kbd {
     display: none;
   }

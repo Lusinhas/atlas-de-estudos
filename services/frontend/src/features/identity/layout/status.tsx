@@ -29,7 +29,7 @@ export function IdentityPanel({ title, scene, back, step, children }: PanelProps
 
   return (
     <div ref={frame} className="wrap page identity">
-      {back ? <IdentityBack href={back} /> : <Crumb trail={[{ label: flow }]} />}
+      {back ? <IdentityBack href={back} /> : <Crumb trail={[{ label: title }]} />}
       <PageHeader
         eyebrow={flow}
         title={title}

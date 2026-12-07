@@ -1,12 +1,11 @@
 type Pixels = {
   path: string;
   size: number;
-  compact?: string;
 };
 
 const grid = 16;
 
-export function PixelIcon({ path, size, compact }: Pixels) {
+export function PixelIcon({ path, size }: Pixels) {
   const side = Math.max(1, Math.round(size / grid)) * grid;
 
   return (
@@ -18,8 +17,7 @@ export function PixelIcon({ path, size, compact }: Pixels) {
       shapeRendering="crispEdges"
       aria-hidden="true"
     >
-      <path className={compact && "wide-stroke"} d={path} />
-      {compact && <path className="compact-stroke" d={compact} />}
+      <path d={path} />
     </svg>
   );
 }
