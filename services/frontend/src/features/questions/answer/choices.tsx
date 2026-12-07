@@ -1,5 +1,5 @@
 import type { Choice, Question } from "~/features/questions/reader";
-import { Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { Reading } from "~/ui/practice/layout/blocks";
 import { propositions, sum } from "./grading";
 
@@ -25,7 +25,7 @@ export function Alternatives({
         const grade = key ? "true" : letter === incorrect ? "false" : undefined;
 
         return (
-          <label key={letter} className="pr-choice" data-grade={grade}>
+          <label key={letter} className="pr-option" data-grade={grade}>
             <input
               type="radio"
               name="alternativa"
@@ -42,8 +42,8 @@ export function Alternatives({
                 )}
             </div>
             {grade && (
-              <span className="pr-choice-key">
-                <Icon name={key ? "check" : "close"} size={16} />
+              <span className="pr-option-key">
+                <AtlasIcon name={key ? "check" : "close"} size={14} />
                 {key && <span>Gabarito</span>}
               </span>
             )}
@@ -68,7 +68,7 @@ export function SumChoices({
       <fieldset className="pr-options">
         <legend>Selecione as proposições corretas</legend>
         {propositions(question).map((item) => (
-          <label key={item.label} className="pr-choice">
+          <label key={item.label} className="pr-option">
             <input
               type="checkbox"
               checked={selected.includes(item.label)}

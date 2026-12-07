@@ -73,9 +73,23 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   const path = `/questoes/${question}`;
   await page.goto(path);
   const answer = page.getByRole("radio", { name: /A Um/ });
-  await answer.check();
-  const badge = answer.locator("..").locator("strong");
-  await expect(badge).toHaveCSS("animation-name", "mark-alternative");
+  const highlighted = await answer.evaluate((input) => {
+    const badge = input.parentElement?.querySelector("strong");
+    if (!badge) {
+      throw new Error("A alternativa precisa de uma letra.");
+    }
+
+    getComputedStyle(badge).backgroundColor;
+    (input as HTMLInputElement).click();
+    return badge
+      .getAnimations()
+      .some(
+        (item) =>
+          item instanceof CSSTransition && item.transitionProperty === "background-color",
+      );
+  });
+  expect(highlighted).toBe(true);
+  await expect(answer).toBeChecked();
 
   const second = await context.newPage();
   await second.goto(path);
@@ -103,17 +117,14 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(answer).toBeChecked();
   const key = form.getByRole("radio", { name: /B Dois Gabarito/ });
   await expect(key).toBeVisible();
-  await expect(answer.locator("..")).toHaveCSS(
-    "background-color",
-    "rgb(252, 243, 238)",
-  );
-  await expect(key.locator("..")).toHaveCSS("background-color", "rgb(237, 248, 243)");
+  await expect(answer.locator("..")).toHaveCSS("background-color", "rgb(44, 18, 21)");
+  await expect(key.locator("..")).toHaveCSS("background-color", "rgb(15, 38, 25)");
 
   const reason = form.getByRole("radio", { name: "Cálculo" });
   await reason.press("Space");
   await expect(reason).toBeFocused();
   const reasonLabel = reason.locator("..");
-  await expect(reasonLabel).toHaveCSS("outline-width", "3px");
+  await expect(reasonLabel).toHaveCSS("outline-width", "2px");
   await expect
     .poll(() =>
       reasonLabel.evaluate((label) => {
@@ -209,7 +220,7 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
     .getByRole("listitem")
     .filter({ hasText: "Identifique os dois valores." });
   await expect(firstHint).toBeVisible();
-  await expect(firstHint).toHaveCSS("animation-name", "reveal-hint");
+  await expect(firstHint).toHaveCSS("animation-name", "atlas-rise");
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.getByRole("button", { name: /próxima pista/i }).click();

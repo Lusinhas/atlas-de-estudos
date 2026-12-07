@@ -1,6 +1,6 @@
 import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { AtlasIcon } from "~/ui/elements";
 import { Outside } from "~/ui/practice";
 import { Reading } from "~/ui/practice/layout/blocks";
 
@@ -17,7 +17,7 @@ export function Solution({ q }: { q: Question }) {
       {key && (
         <div className="pr-key">
           <span>
-            <Icon name="check" size={19} />
+            <AtlasIcon name="check" size={16} />
             Gabarito
           </span>
           <span>
@@ -29,19 +29,19 @@ export function Solution({ q }: { q: Question }) {
       <h3>{q.solution?.title ?? "Como resolver"}</h3>
       <Reading blocks={q.solution?.steps} />
       {q.solution?.parts?.map((part) => (
-        <div key={part.label ?? JSON.stringify(part)}>
+        <div className="pr-part" key={part.label ?? JSON.stringify(part)}>
           <strong>{part.label}</strong>
           <Reading blocks={part.blocks ?? part.steps} />
         </div>
       ))}
-      {q.solution?.why && <p>{q.solution.why}</p>}
+      {q.solution?.why && <p className="pr-why">{q.solution.why}</p>}
       <footer>
         <Outside
           href={q.solution?.sourceUrl ?? source?.url}
           label={`Fonte da resolução: ${label} (abre em nova aba)`}
         >
           <i>
-            <AtlasIcon name="exam" size={18} />
+            <AtlasIcon name="exam" size={16} />
           </i>
           <span>
             <small>Fonte da resolução</small>

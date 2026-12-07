@@ -12,6 +12,12 @@ const fields = [
   ["Fase", "fases", "phases"],
   ["Dificuldade", "dificuldades", "difficulties"],
 ];
+const extras = [
+  { value: "recentes", label: "Mais recentes" },
+  { value: "antigas", label: "Mais antigas" },
+  { value: "dificuldade", label: "Dificuldade" },
+];
+
 function option(item: Label) {
   const value = String(
     item.slug ??
@@ -45,78 +51,71 @@ export function Filters({
         .map(option)}
     />
   ));
+  const refined = fields.slice(2).some((f) => get(f[1]));
 
   return (
     <form
       action="/questoes"
-      className="pr-form pr-filter"
+      className="window pr-form pr-filter"
       data-catalog-filter
       data-filters
     >
-      <div className="pr-fields">
-        <Field
-          name="busca"
-          label="Pesquisar"
-          initial={get("busca")}
-          placeholder="Assunto, palavra do enunciado ou banca"
-        />
-        {selects.slice(0, 2)}
-      </div>
-      <details
-        className="disclosure"
-        data-panel-colors
-        open={
-          fields.slice(2).some((f) => get(f[1])) ||
-          !!get("ordem") ||
-          !!get("comResolucao")
-        }
-      >
-        <summary>
-          <span className="pr-filter-title">
-            <AtlasIcon name="adjust" size={18} />
-            Mais filtros
-          </span>
-          <AtlasIcon name="down" size={16} />
-        </summary>
-        <div className="disclosure-content">
-          <div className="pr-filter-grid">
-            {selects.slice(2)}
-            <Select
-              label="Ordenação"
-              name="ordem"
-              initial={get("ordem")}
-              options={[
-                { value: "recentes", label: "Mais recentes" },
-                { value: "antigas", label: "Mais antigas" },
-                { value: "dificuldade", label: "Dificuldade" },
-              ]}
-            />
-            <Select
-              label="Resolução"
-              name="comResolucao"
-              empty="Todas as questões"
-              initial={get("comResolucao")}
-              options={[{ value: "true", label: "Com resolução" }]}
-            />
-          </div>
+      <div className="window-body">
+        <div className="pr-fields">
+          <Field
+            name="busca"
+            label="Pesquisar"
+            initial={get("busca")}
+            placeholder="Assunto, palavra do enunciado ou banca"
+          />
+          {selects.slice(0, 2)}
         </div>
-      </details>
-      <div className="pr-actions">
-        <button type="submit" className="pr-button primary">
-          Buscar questões
-        </button>
-        <a
-          className="pr-button"
-          href="/questoes"
-          data-clear={clearState(url.searchParams, [
-            "busca",
-            "ordem",
-            "comResolucao",
-            ...fields.map(([, name]) => name),
-          ])}
+        <details
+          className="disclosure"
+          data-panel-colors
+          open={refined || !!get("ordem") || !!get("comResolucao")}
         >
-          Limpar filtros
-        </a>
+          <summary>
+            <AtlasIcon name="adjust" size={16} />
+            Mais filtros
+            <AtlasIcon name="down" size={16} />
+          </summary>
+          <div className="disclosure-content">
+            <div className="pr-filter-grid">
+              {selects.slice(2)}
+              <Select
+                label="Ordenação"
+                name="ordem"
+                initial={get("ordem")}
+                options={extras}
+              />
+              <Select
+                label="Resolução"
+                name="comResolucao"
+                empty="Todas as questões"
+                initial={get("comResolucao")}
+                options={[{ value: "true", label: "Com resolução" }]}
+              />
+            </div>
+          </div>
+        </details>
+        <div className="pr-actions">
+          <button type="submit" className="button primary">
+            Buscar questões
+          </button>
+          <a
+            className="button quiet"
+            href="/questoes"
+            data-clear={clearState(url.searchParams, [
+              "busca",
+              "ordem",
+              "comResolucao",
+              ...fields.map(([, name]) => name),
+            ])}
+          >
+            Limpar filtros
+          </a>
+        </div>
       </div>
     </form>
   );

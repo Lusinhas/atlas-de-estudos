@@ -20,7 +20,7 @@ export function Context({ blocks }: { blocks: Block[] }) {
   }
 
   return keyed(documents).map(({ key, value }) => (
-    <details className="pr-context disclosure" key={key} open>
+    <details className="pr-context disclosure" data-panel-colors key={key} open>
       <PanelSummary>
         <h3>
           <Prose compact text={value.title} />

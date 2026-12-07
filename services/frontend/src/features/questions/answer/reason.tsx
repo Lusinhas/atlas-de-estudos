@@ -1,8 +1,7 @@
-import { BookmarkPlus } from "lucide-react";
 import { useState } from "react";
 import { saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
-import { Toast } from "~/ui/elements";
+import { AtlasIcon, Toast } from "~/ui/elements";
 
 export function Reason({ id }: { id: string }) {
   const [reason, set] = useState("");
@@ -46,12 +45,12 @@ export function Reason({ id }: { id: string }) {
         </div>
         <div className="pr-reason-save">
           <button
-            className="pr-button"
+            className="button small"
             type="button"
             disabled={!reason || pending}
             onClick={save}
           >
-            <BookmarkPlus size={16} aria-hidden="true" />
+            <AtlasIcon name="later" size={16} />
             {pending ? "Salvando…" : "Salvar motivo"}
           </button>
           <Toast
