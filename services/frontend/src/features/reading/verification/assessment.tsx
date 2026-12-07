@@ -39,7 +39,7 @@ export function Assessment({
             type="button"
             className="button primary"
             onClick={start}
-            disabled={busy}
+            aria-disabled={busy}
           >
             {score || progress.approved ? "Refazer verificação" : "Iniciar verificação"}
             <Icon name={score || progress.approved ? "refresh" : "arrow"} size={16} />

@@ -1,8 +1,16 @@
+import { useEffect, useRef } from "react";
 import { QuestionGroup } from "~/features/study/questions";
 import type { useQuiz } from "./controller";
 
 export function QuizForm({ state }: { state: ReturnType<typeof useQuiz> }) {
   const { quiz, score, answers, select, busy, submit } = state;
+  const first = useRef<HTMLLegendElement>(null);
+
+  useEffect(() => {
+    if (quiz) {
+      first.current?.focus();
+    }
+  }, [quiz]);
 
   if (!quiz) {
     return null;
@@ -24,6 +32,7 @@ export function QuizForm({ state }: { state: ReturnType<typeof useQuiz> }) {
           answer={answers[item.id]}
           select={(choice) => select({ ...answers, [item.id]: choice })}
           result={score?.items.find((r) => r.id === item.id)}
+          legend={i === 0 ? first : undefined}
         />
       ))}
       {!score && (
