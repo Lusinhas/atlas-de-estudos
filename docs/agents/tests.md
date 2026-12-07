@@ -72,7 +72,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção com o foco no título dos registros.
         - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que os estados vazios do caderno, do caderno de erros e da revisão separam título e texto apenas pelo espaço da grade.
       - **vault/**
-        - [confirm.spec.ts](../../tests/suites/features/notebook/vault/confirm.spec.ts) — Exige confirmação antes de excluir o cofre e conclui uma exclusão interrompida.
+        - [confirm.spec.ts](../../tests/suites/features/notebook/vault/confirm.spec.ts) — Exige confirmação antes de excluir o cofre, conclui uma exclusão interrompida e leva o foco ao título da conexão.
+        - [focus.spec.ts](../../tests/suites/features/notebook/vault/focus.spec.ts) — Leva o foco ao campo da frase recusada, mantém o botão de criação focável e sem repetir o pedido enquanto o cofre é criado e depois foca o título dos aparelhos conectados.
         - [sync.spec.ts](../../tests/suites/features/notebook/vault/sync.spec.ts) — Sincroniza a edição local de uma anotação ausente no backup restaurado do cofre e confere que a frase só fica na página enquanto visível.
     - **practice/**
 

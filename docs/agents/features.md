@@ -199,6 +199,7 @@ Verificação direcionada. Use casos sintéticos para derivação, associação 
 - [Transporte do cofre](../../services/frontend/tests/notebook/vault/transport.test.ts)
 - [Cursor e versões](../../services/backend/tests/editorial/sync.rs)
 - [Confirmação no navegador](../../tests/suites/features/notebook/vault/confirm.spec.ts)
+- [Foco na conexão de aparelhos](../../tests/suites/features/notebook/vault/focus.spec.ts)
 
 ## Área editorial, transferência e mídia
 

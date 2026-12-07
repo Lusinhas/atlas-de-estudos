@@ -1,4 +1,4 @@
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import type { HandleError } from "~/features/notebook/shared";
 import { InvalidPhrase } from "~/features/vault/identity";
 import { AtlasIcon, Icon } from "~/ui/elements";
@@ -19,7 +19,14 @@ export function ConnectForm({ recover, busy, submit }: Props) {
   const [name, setName] = useState("Meu aparelho");
   const [phrase, setPhrase] = useState("");
   const [error, setError] = useState("");
+  const field = useRef<HTMLTextAreaElement>(null);
   const errorId = useId();
+
+  useEffect(() => {
+    if (error) {
+      field.current?.focus();
+    }
+  }, [error]);
 
   const phraseError: HandleError = (cause) => {
     if (!recover || !(cause instanceof InvalidPhrase)) {
@@ -36,6 +43,11 @@ export function ConnectForm({ recover, busy, submit }: Props) {
       method="post"
       onSubmit={(e) => {
         e.preventDefault();
+
+        if (busy) {
+          return;
+        }
+
         setError("");
         submit(name, recover ? phrase : undefined, phraseError);
       }}
@@ -67,6 +79,7 @@ export function ConnectForm({ recover, busy, submit }: Props) {
         <label>
           <span className="label">Frase de sincronização</span>
           <textarea
+            ref={field}
             className="nb-phrase-input"
             required
             value={phrase}
@@ -90,7 +103,7 @@ export function ConnectForm({ recover, busy, submit }: Props) {
       <button
         type="submit"
         className={recover ? "button" : "button primary"}
-        disabled={busy}
+        aria-disabled={busy}
       >
         <AtlasIcon name={recover ? "key" : "lock"} size={16} />
         {recover ? "Conectar com a frase" : "Criar cofre de sincronização"}

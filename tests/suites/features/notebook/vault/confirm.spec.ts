@@ -84,7 +84,7 @@ test("o cofre exige confirmação e permite concluir uma exclusão interrompida"
   ]);
   expect(retry.status()).toBe(410);
 
-  await expect(
-    page.getByRole("heading", { name: "Conectar seu caderno" }),
-  ).toBeVisible();
+  const unlinked = page.getByRole("heading", { name: "Conectar seu caderno" });
+  await expect(unlinked).toBeVisible();
+  await expect(unlinked).toBeFocused();
 });
