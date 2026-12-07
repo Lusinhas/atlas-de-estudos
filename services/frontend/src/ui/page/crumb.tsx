@@ -17,7 +17,7 @@ export function Crumb({ trail }: { trail: CrumbStep[] }) {
   return (
     <nav className="crumb" aria-label="Caminho da página">
       {steps.map((step, index) => (
-        <Fragment key={`${index}-${step.label}`}>
+        <Fragment key={step.href ?? step.label}>
           {index > 0 && <span aria-hidden="true">/</span>}
           <Step step={step} current={index === last} />
         </Fragment>
