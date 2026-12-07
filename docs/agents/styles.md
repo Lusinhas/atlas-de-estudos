@@ -167,53 +167,72 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/index.ts) — Reúne as folhas do caderno, das revisões, da biblioteca offline, da sincronização e do leitor independente, com a base e a moldura antes das telas.
+- [index.ts](../../services/frontend/src/styles/notebook/index.ts) — Reúne as folhas do caderno, da conta, dos filtros, dos registros, das marcas, das revisões, da biblioteca offline e do leitor independente, com a base e a moldura antes das telas.
+
+### [notebook/account/](../../services/frontend/src/styles/notebook/account/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a entrada do visitante, a oferta de importação e o estado da sincronização.
+- [guest.css](../../services/frontend/src/styles/notebook/account/guest.css) — Põe o convite Entre para usar seu caderno ao lado da folha pautada e a empilha no celular, além da página antiga de sincronização.
+- [offer.css](../../services/frontend/src/styles/notebook/account/offer.css) — Desenha a oferta de adicionar as anotações do aparelho, a versão discreta depois de Agora não e a entrada e a saída animadas.
+- [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Dá ao estado da sincronização o indicador colorido de cada fase dentro da etiqueta do cabeçalho.
 
 ### [notebook/base/](../../services/frontend/src/styles/notebook/base/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/base/index.ts) — Carrega a tipografia comum, os painéis expansíveis, a confirmação e os estados vazios do caderno.
-- [dialog.css](../../services/frontend/src/styles/notebook/base/dialog.css) — Desenha a janela de confirmação com barra de aviso, rodapé de ações e saída animada antes de atualizar a página.
-- [empty.css](../../services/frontend/src/styles/notebook/base/empty.css) — Compõe os estados vazios com a arte ao lado do texto e a empilha no celular, com as ações em largura total.
-- [fold.css](../../services/frontend/src/styles/notebook/base/fold.css) — Anima a abertura de painéis por linhas de grade e veste como barra de título os cabeçalhos expansíveis do caderno, do cofre e das perguntas.
-- [type.css](../../services/frontend/src/styles/notebook/base/type.css) — Tira a caixa alta dos rótulos do caderno e define campos, linhas de metadados, ícones de tipo, índices e grupos numerados das listas.
+- [dialog.css](../../services/frontend/src/styles/notebook/base/dialog.css) — Ajusta a largura, o título com a faixa de alerta e o texto da confirmação, que entra e sai pela animação compartilhada do diálogo.
+- [empty.css](../../services/frontend/src/styles/notebook/base/empty.css) — Compõe os estados vazios com o ícone da área, o título, o texto e a ação em largura total no celular.
+- [fold.css](../../services/frontend/src/styles/notebook/base/fold.css) — Anima a abertura e o fechamento de painéis por linhas de grade e veste os capítulos expansíveis do leitor sem rede.
+- [type.css](../../services/frontend/src/styles/notebook/base/type.css) — Define campos, ícones de tipo, índices e os grupos numerados das listas do caderno.
 
 ### [notebook/calendar/](../../services/frontend/src/styles/notebook/calendar/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/calendar/index.ts) — Carrega a sessão de hoje, os grupos de habilidade e as etapas da revisão espaçada.
-- [plans.css](../../services/frontend/src/styles/notebook/calendar/plans.css) — Separa os grupos de habilidade do calendário e alinha a fila manual aos títulos na última linha.
-- [session.css](../../services/frontend/src/styles/notebook/calendar/session.css) — Organiza a sessão de revisões de hoje e as linhas das questões que vencem.
-- [steps.css](../../services/frontend/src/styles/notebook/calendar/steps.css) — Distingue as etapas concluídas, disponíveis e futuras com marcadores, datas e acesso à questão, e as empilha quando o painel estreita.
+- [index.ts](../../services/frontend/src/styles/notebook/calendar/index.ts) — Carrega Para hoje, os grupos de habilidade e as etapas da revisão espaçada.
+- [plans.css](../../services/frontend/src/styles/notebook/calendar/plans.css) — Separa os grupos de habilidade do calendário e estica as ações do rodapé no celular.
+- [session.css](../../services/frontend/src/styles/notebook/calendar/session.css) — Organiza as questões que vencem hoje com entrada escalonada e a mensagem calma quando nada vence.
+- [steps.css](../../services/frontend/src/styles/notebook/calendar/steps.css) — Liga as etapas por um fio de linha do tempo e distingue as concluídas, disponíveis e futuras com transições de cor.
 
 ### [notebook/exercise/](../../services/frontend/src/styles/notebook/exercise/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/exercise/index.ts) — Carrega o material de apoio, as alternativas e a correção das questões do leitor sem rede.
-- [answer.css](../../services/frontend/src/styles/notebook/exercise/answer.css) — Dá ao painel da questão a barra de título e organiza o formulário de resposta, o aviso de resultado e as cores de acerto e erro das alternativas.
-- [choices.css](../../services/frontend/src/styles/notebook/exercise/choices.css) — Desenha as alternativas com letra em vídeo invertido, passagem do ponteiro e foco pelo teclado.
-- [passage.css](../../services/frontend/src/styles/notebook/exercise/passage.css) — Formata o corpo, as citações, a atribuição e o rótulo de expansão do material de apoio.
+- [answer.css](../../services/frontend/src/styles/notebook/exercise/answer.css) — Dá ao painel da questão a barra de título, organiza a resposta, o aviso de resultado, as cores de acerto e erro e a nota para o visitante.
+- [choices.css](../../services/frontend/src/styles/notebook/exercise/choices.css) — Desenha as alternativas com a escolha em cinza suave, passagem do ponteiro e foco pelo teclado.
+- [passage.css](../../services/frontend/src/styles/notebook/exercise/passage.css) — Formata o corpo, as citações, a atribuição e a troca animada entre Ler texto e Recolher texto.
 - [support.css](../../services/frontend/src/styles/notebook/exercise/support.css) — Emoldura o material de apoio e a resolução expansíveis, com cabeçalho destacado e rotação do indicador.
+
+### [notebook/filters/](../../services/frontend/src/styles/notebook/filters/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/filters/index.ts) — Carrega a barra de filtros, a contagem e a folha de filtros do celular.
+- [bar.css](../../services/frontend/src/styles/notebook/filters/bar.css) — Alinha a busca com ícone e a coleção numa faixa e, em caixas estreitas, troca a coleção pelo botão Filtros.
+- [count.css](../../services/frontend/src/styles/notebook/filters/count.css) — Coloca a contagem e Limpar filtros numa faixa rebaixada e centraliza a mensagem sem resultados.
+- [sheet.css](../../services/frontend/src/styles/notebook/filters/sheet.css) — Faz a folha Filtros subir da base da tela, com opções de 44 px, e descer ao fechar.
 
 ### [notebook/layout/](../../services/frontend/src/styles/notebook/layout/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura com coluna lateral, os painéis, a coluna lateral e as linhas que funcionam como link.
-- [box.css](../../services/frontend/src/styles/notebook/layout/box.css) — Desenha o painel com barra de título, consulta de largura para as linhas, linhas separadas por 1 px, linhas de espera, avisos e última linha de ação.
-- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Divide as páginas do caderno entre a coluna principal e a coluna lateral fixa a partir de 961 px, com 32 px entre os painéis.
-- [link.css](../../services/frontend/src/styles/notebook/layout/link.css) — Estende o link de cada linha à linha inteira, inverte as cores ao passar o ponteiro e mostra o foco na linha, mantendo os botões acima do link.
-- [rail.css](../../services/frontend/src/styles/notebook/layout/rail.css) — Desenha os painéis da coluna lateral com barra de rótulo e a navegação do caderno com a página aberta em vídeo invertido.
+- [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura, as caixas, as abas e os contadores.
+- [box.css](../../services/frontend/src/styles/notebook/layout/box.css) — Recorta as caixas do caderno, separa as linhas por 1 px e define as linhas de espera, notas e avisos.
+- [count.css](../../services/frontend/src/styles/notebook/layout/count.css) — Reserva o espaço dos contadores das abas, revela os números ao chegarem e transforma as abas numa grade 2 x 2 no celular.
+- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara as cores do papel e da caneta, liga o cabeçalho às abas e põe Nova anotação ao lado do título no celular.
+- [tabs.css](../../services/frontend/src/styles/notebook/layout/tabs.css) — Desenha as abas de índice com cantos superiores, ícone no tom de cada ferramenta e a aba aberta sobre o fio do cabeçalho.
+
+### [notebook/marks/](../../services/frontend/src/styles/notebook/marks/)
+
+- [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o papel pautado, o marca-texto e a caneta vermelha.
+- [highlight.css](../../services/frontend/src/styles/notebook/marks/highlight.css) — Pinta em marca-texto os trechos encontrados e o trecho de uma anotação e faz piscar a linha alterada em outro aparelho.
+- [paper.css](../../services/frontend/src/styles/notebook/marks/paper.css) — Desenha as linhas e a margem vermelha da folha pautada na escrita da anotação e na folha do visitante, com o texto sobre as linhas.
+- [pen.css](../../services/frontend/src/styles/notebook/marks/pen.css) — Marca em caneta vermelha a margem de cada erro, a resposta riscada e o motivo sublinhado.
 
 ### [notebook/offline/](../../services/frontend/src/styles/notebook/offline/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/offline/index.ts) — Carrega a biblioteca do aparelho, o formulário de download e as etapas do conjunto.
-- [library.css](../../services/frontend/src/styles/notebook/offline/library.css) — Lista os conjuntos salvos em linhas com tamanho, data e ações de leitura e remoção, empilhadas quando o painel estreita.
-- [picker.css](../../services/frontend/src/styles/notebook/offline/picker.css) — Compõe na coluna lateral a escolha da aula, o resumo do conjunto antes do download, as ações empilhadas e os estados do catálogo.
-- [stepper.css](../../services/frontend/src/styles/notebook/offline/stepper.css) — Lista as três etapas do download no topo do painel e destaca a atual em vídeo invertido.
+- [library.css](../../services/frontend/src/styles/notebook/offline/library.css) — Lista os conjuntos salvos com Abrir sem rede e Remover separados e empilha as ações quando a caixa estreita.
+- [picker.css](../../services/frontend/src/styles/notebook/offline/picker.css) — Põe as etapas no topo, a aula e a ação ao lado dos dados do conjunto e empilha tudo em caixas estreitas.
+- [stepper.css](../../services/frontend/src/styles/notebook/offline/stepper.css) — Mostra as três etapas do download lado a lado, destaca a atual e carimba as concluídas.
 
 ### [notebook/overview/](../../services/frontend/src/styles/notebook/overview/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega a faixa de filtros, a pesquisa, a contagem e a nova anotação do caderno.
-- [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Estiliza o botão de nova anotação aberto e a faixa de escrita que se abre abaixo da barra de título.
-- [count.css](../../services/frontend/src/styles/notebook/overview/count.css) — Coloca a contagem e a ação de limpar ao lado dos filtros, numa linha própria quando o painel estreita, e centraliza o estado sem resultados na área da lista.
-- [filters.css](../../services/frontend/src/styles/notebook/overview/filters.css) — Organiza a faixa de ferramentas e a lista dos registros, alinha o rótulo à coleção e empilha os filtros quando o painel estreita.
-- [search.css](../../services/frontend/src/styles/notebook/overview/search.css) — Desenha o campo de pesquisa com o ícone dentro do poço e a cor de foco do ícone.
+- [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega a escrita da anotação e o estado inicial do caderno.
+- [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Estiliza a faixa de escrita no topo dos registros e o giro do ícone de Nova anotação.
+- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Desenha Comece seu caderno com caminhos em linhas e o esqueleto de mesma altura enquanto os registros abrem.
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 
@@ -225,24 +244,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/records/index.ts) — Carrega a lista de registros e suas transições de entrada e saída.
-- [list.css](../../services/frontend/src/styles/notebook/records/list.css) — Distribui ícone, coleção, data, título, texto e ações de cada registro e leva as ações para baixo do texto quando o painel estreita.
-- [motion.css](../../services/frontend/src/styles/notebook/records/motion.css) — Anima a chegada dos registros e recolhe a linha removida antes de atualizar a lista.
+- [index.ts](../../services/frontend/src/styles/notebook/records/index.ts) — Carrega o link das linhas, a lista de registros, as ferramentas de cada linha e as transições de entrada e saída.
+- [link.css](../../services/frontend/src/styles/notebook/records/link.css) — Estende o link de cada linha à linha inteira, usa o fundo de passagem do ponteiro, empurra a seta e mostra o foco na linha, mantendo os botões acima do link.
+- [list.css](../../services/frontend/src/styles/notebook/records/list.css) — Distribui ícone, tipo, data, título e texto de cada registro em três linhas no máximo.
+- [motion.css](../../services/frontend/src/styles/notebook/records/motion.css) — Faz o registro novo desdobrar por linhas de grade e o removido recolher antes de sair da lista.
+- [tools.css](../../services/frontend/src/styles/notebook/records/tools.css) — Separa Remover por um fio e, em caixas estreitas, põe Abrir e Remover em lados opostos da linha.
 
 ### [notebook/review/](../../services/frontend/src/styles/notebook/review/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/review/index.ts) — Carrega os totais por causa, as questões classificadas e a edição da classificação.
-- [classify.css](../../services/frontend/src/styles/notebook/review/classify.css) — Alinha o motivo e as ações da classificação numa faixa abaixo das ações da questão.
-- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada em linha com assunto, causa, título, ações de prática e o botão de edição aberto.
-- [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Mostra na coluna lateral os totais por causa em linhas com números pixelados e barras de proporção.
-
-### [notebook/sync/](../../services/frontend/src/styles/notebook/sync/)
-
-- [index.ts](../../services/frontend/src/styles/notebook/sync/index.ts) — Carrega o estado do vínculo, as linhas de conexão, os aparelhos e a frase.
-- [connect.css](../../services/frontend/src/styles/notebook/sync/connect.css) — Compõe as linhas de primeiro aparelho e de frase com título ao lado dos campos, empilhadas quando o painel estreita, e o aviso do vínculo anterior.
-- [devices.css](../../services/frontend/src/styles/notebook/sync/devices.css) — Distribui os aparelhos em linhas, destaca o aparelho atual e organiza a troca de nome.
-- [phrase.css](../../services/frontend/src/styles/notebook/sync/phrase.css) — Formata o campo e o erro da frase, exibe a frase de sincronização sob demanda e as linhas de desconexão e exclusão do cofre.
-- [status.css](../../services/frontend/src/styles/notebook/sync/status.css) — Desenha a linha de estado da sincronização com indicador, horário e ação de sincronizar e a pergunta da coluna lateral.
+- [index.ts](../../services/frontend/src/styles/notebook/review/index.ts) — Carrega o filtro por causa, as questões classificadas e a edição da classificação.
+- [classify.css](../../services/frontend/src/styles/notebook/review/classify.css) — Alinha o motivo e as ações da classificação numa faixa rebaixada abaixo das ações da questão.
+- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com dados, título, correção, Praticar de novo e o botão de edição aberto.
+- [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Mostra as causas como filtros com contagem e barra de proporção e a escolhida em cinza suave.
 
 ## [practice/](../../services/frontend/src/styles/practice/)
 

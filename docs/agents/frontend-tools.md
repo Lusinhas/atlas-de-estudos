@@ -74,7 +74,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## [tests/](../../services/frontend/tests/)
 
-
 ### [tests/assets/](../../services/frontend/tests/assets/)
 
 - [cache.test.ts](../../services/frontend/tests/assets/cache.test.ts) — Garante a separação por origem e a recuperação de variantes corrompidas mesmo sem rede.
@@ -105,11 +104,9 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
-
 #### [tests/notebook/local/](../../services/frontend/tests/notebook/local/)
 
-- [link.test.ts](../../services/frontend/tests/notebook/local/link.test.ts) — Verifica que a desconexão impede restaurar a frase de sincronização legada e conserva os demais dados no IndexedDB.
-- [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica a recuperação do caderno de cada proprietário e bloqueia a gravação por uma aba com o proprietário desatualizado.
+- [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica que cada conta abre o próprio caderno, que sem conta nada é gravado e que o progresso e as respostas são lidos pelo índice.
 
 #### [tests/notebook/offline/](../../services/frontend/tests/notebook/offline/)
 
@@ -117,11 +114,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [legacy.test.ts](../../services/frontend/tests/notebook/offline/legacy.test.ts) — Verifica a migração de pacotes legados completos e a remoção da mídia armazenada nas duas bases locais.
 - [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
 
-#### [tests/notebook/vault/](../../services/frontend/tests/notebook/vault/)
+#### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
 
-- [batches.test.ts](../../services/frontend/tests/notebook/vault/batches.test.ts) — Verifica o limite de quantidade e de bytes de cada lote de registros depois da cifragem.
-- [identity.test.ts](../../services/frontend/tests/notebook/vault/identity.test.ts) — Confere a compatibilidade entre formatos da frase do cofre, a decifragem e a rejeição de frases ou identificadores alterados.
-- [transport.test.ts](../../services/frontend/tests/notebook/vault/transport.test.ts) — Inspeciona a requisição de vínculo para confirmar o uso do token derivado, a omissão de cookies e a recusa de redirecionamento.
+- [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a remoção sem conteúdo, a leitura por cursor, a recusa sem sessão e as frases do estado da sincronização.
+- [imports.test.ts](../../services/frontend/tests/notebook/sync/imports.test.ts) — Oferece as anotações de antes da entrada, adia, adiciona sem apagar a origem, esquece o cofre local e não repete a oferta para outra conta.
+- [merge.test.ts](../../services/frontend/tests/notebook/sync/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
 
 ### [tests/practice/](../../services/frontend/tests/practice/)
 
@@ -131,7 +128,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [simulation.test.ts](../../services/frontend/tests/practice/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
 
 ### [tests/scene/](../../services/frontend/tests/scene/)
-
 
 #### [tests/scene/shapes/](../../services/frontend/tests/scene/shapes/)
 
@@ -150,7 +146,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título e a apresentação de créditos e fórmulas dentro do link de uma questão.
 
 ### [tests/study/](../../services/frontend/tests/study/)
-
 
 #### [tests/study/catalog/](../../services/frontend/tests/study/catalog/)
 

@@ -158,25 +158,28 @@ Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura 
 
 ## Caderno, revisões e caderno de erros
 
-O caderno local reúne anotações, tentativas, progresso e planejamento. As coleções permitem localizar registros e confirmar sua remoção. A gravação usa o proprietário ativo no IndexedDB para manter separadas as anotações pessoais dos registros associados a um cofre. O caderno continua disponível sem conta editorial e começa vazio em um perfil novo. Cada página do caderno monta seus painéis na coluna principal e termina a coluna lateral com as ferramentas do caderno.
+O caderno reúne anotações, tentativas, progresso e planejamento de quem entrou na conta. Sem sessão, as páginas do caderno mostram a entrada renderizada no servidor e nada é lido nem gravado. Cada conta tem o próprio banco IndexedDB, as coleções permitem localizar registros e confirmar sua remoção, e as abas sob o cabeçalho levam às ferramentas com contadores. Na primeira entrada, o caderno oferece adicionar as anotações guardadas antes no aparelho.
 
 - [Moldura e painéis do caderno](../../services/frontend/src/features/notebook/layout/)
 - [Coleções do caderno](../../services/frontend/src/features/notebook/collection/)
 - [Registros locais](../../services/frontend/src/features/notebook/local/)
-- [Perfis locais do caderno](../../services/frontend/src/features/notebook/profile/)
+- [Conta ativa e importação](../../services/frontend/src/features/notebook/profile/)
+- [Páginas e entrada do visitante](../../services/frontend/src/features/notebook/screens/)
 - [Banco do navegador](../../services/frontend/src/features/notebook/database/)
 
-O calendário de revisões e o caderno de erros usam o histórico local. Os motivos de erro são salvos junto à tentativa e ajudam a localizar registros. Quando uma revisão precisa de outra questão, o serviço público oferece candidatos publicados e elegíveis nos assuntos com suporte. A ausência de candidatos ou de histórico limita as sugestões exibidas.
+O calendário de revisões e o caderno de erros usam o histórico da conta. Os motivos de erro são salvos junto à tentativa e ajudam a localizar registros. Quando uma revisão precisa de outra questão, o serviço público oferece candidatos publicados e elegíveis nos assuntos com suporte. A ausência de candidatos ou de histórico limita as sugestões exibidas.
 
 - [Calendário de revisões e motivos de erro](../../services/frontend/src/features/notebook/review/)
 - [Questões elegíveis](../../services/backend/src/features/notebook/public/reviews.rs)
 
-Verificação direcionada. Cubra a separação dos proprietários, a reabertura de notas e a remoção confirmada.
+Verificação direcionada. Cubra a separação entre contas, a entrada do visitante, a importação, a reabertura de notas e a remoção confirmada.
 
-- [Teste de separação por proprietário local](../../services/frontend/tests/notebook/local/ownership.test.ts)
+- [Teste de separação entre contas](../../services/frontend/tests/notebook/local/ownership.test.ts)
+- [Entrada do visitante](../../tests/suites/features/notebook/account/guest.spec.ts)
+- [Oferta de importação](../../tests/suites/features/notebook/account/imports.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)
-- [Coluna lateral e linhas com link](../../tests/suites/features/notebook/layout/rail.spec.ts)
+- [Abas e linhas com link](../../tests/suites/features/notebook/layout/tabs.spec.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
 
 ## Leitura sem rede
@@ -208,6 +211,8 @@ O caderno pertence à conta de estudante e só funciona com uma sessão completa
 Depois de gravar, o Worker avisa a sala da conta, um Durable Object que mantém os WebSockets de `/api/notebook/live` pela API de hibernação. A sala envia às outras abas somente o novo cursor e a aba de origem, e cada aparelho lê as mudanças no D1. A saída da conta fecha as conexões daquela sessão, e um alarme fecha as conexões de sessões vencidas.
 
 - [Sala em tempo real](../../services/backend/src/features/notebook/live/)
+- [Troca com a API no navegador](../../services/frontend/src/features/notebook/sync/)
+- [Socket, consulta e fila no navegador](../../services/frontend/src/features/notebook/live/)
 
 Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamento entre contas, os conflitos, os limites, a exclusão do caderno e o aviso entre duas abas da mesma conta.
 
@@ -215,6 +220,8 @@ Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamen
 - [Regras internas, cifra e SQL](../../services/backend/tests/notebook/)
 - [Migração dos cofres](../../services/backend/tests/database/notebook/migration.rs)
 - [Avisos em tempo real](../../tests/suites/features/notebook/live/rooms.test.ts)
+- [Dois aparelhos no navegador](../../tests/suites/features/notebook/live/devices.spec.ts)
+- [Mesclagem e envio](../../services/frontend/tests/notebook/sync/merge.test.ts)
 
 ## Área editorial, transferência e mídia
 
