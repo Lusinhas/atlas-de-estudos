@@ -1,26 +1,26 @@
-import { Draft, WritingTitle } from "~/features/writing/reader/draft";
-import { Banner, Frame } from "~/ui/practice";
+import { Desk } from "~/features/writing/draft";
+import { Masthead, WritingFrame } from "~/features/writing/layout";
+import { Sheet } from "~/features/writing/reader";
 import content from "./content.json";
 
 export const activityPath = "/redacoes/atividades/convocacao-comunitaria";
 export const activityTitle = content.title;
+
 export function Activity() {
   return (
-    <Frame label="Oficina de redação" back="/redacoes">
-      <Banner
-        compact
+    <WritingFrame label="Oficina de redação" back="/redacoes">
+      <Masthead
+        eyebrow="Atividade do Atlas"
         title={content.title}
         description={content.description}
         art="proposal.png"
       />
-      <section aria-label="Proposta de escrita">
-        <WritingTitle />
+      <Desk id="convocacao-comunitaria" title={content.title}>
         {content.sections.map((section) => (
           <Material key={section.heading} section={section} />
         ))}
-      </section>
-      <Draft id="convocacao-comunitaria" title={content.title} />
-    </Frame>
+      </Desk>
+    </WritingFrame>
   );
 }
 
@@ -29,11 +29,10 @@ function Material({ section }: { section: (typeof content.sections)[number] }) {
 
   if (section.source) {
     return (
-      <article className="pr-card pr-source">
-        <h3>{section.heading}</h3>
+      <Sheet kind="source" title={section.heading}>
         <div className="pr-reading">
           <figure>
-            <div className="pr-support">{paragraphs}</div>
+            <div className="rich">{paragraphs}</div>
             <figcaption>
               <a href={section.source.url} target="_blank" rel="noreferrer">
                 {section.source.text}
@@ -41,21 +40,18 @@ function Material({ section }: { section: (typeof content.sections)[number] }) {
             </figcaption>
           </figure>
         </div>
-      </article>
+      </Sheet>
     );
   }
 
   return (
-    <article className="pr-card pr-activity">
-      <h3>{section.heading}</h3>
-      {paragraphs}
-      <ol type="a">
+    <Sheet kind="instruction" title={section.heading}>
+      <div className="rich">{paragraphs}</div>
+      <ol className="wr-prompts" type="a">
         {section.prompts.map((text) => (
-          <li key={text}>
-            <p>{text}</p>
-          </li>
+          <li key={text}>{text}</li>
         ))}
       </ol>
-    </article>
+    </Sheet>
   );
 }
