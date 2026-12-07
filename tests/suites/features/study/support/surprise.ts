@@ -1,34 +1,5 @@
 import { expect, type Page } from "@playwright/test";
-import type { fixture } from "~/platform/hosting";
-
-type Site = Awaited<ReturnType<typeof fixture>>;
-
-export const reading = "/aulas/matematica/unidades";
-export const following = "/aulas/matematica/medir";
-
-export async function publishFollowingLesson(site: Site) {
-  const db = await site.host.getD1Database("DB", "atlas-backend");
-  await db.batch([
-    db.prepare(`
-      INSERT INTO lessons (
-          id, module_id, slug, title, content, published_at, created_at
-      )
-      VALUES (
-          'medir', 'unidade', 'medir', 'Medir um trajeto',
-          '[{"type":"paragraph","text":"Meça o trajeto no mapa."}]',
-          CURRENT_TIMESTAMP, CURRENT_TIMESTAMP
-      )
-    `),
-    db.prepare(`
-      INSERT INTO course_lessons (course_id, lesson_id, position)
-      VALUES ('curso', 'medir', 2)
-    `),
-    db.prepare(`
-      INSERT INTO training_items (id, stage_id, kind, lesson_id, position, created_at)
-      VALUES ('seguinte', 'medicao', 'lesson', 'medir', 2, CURRENT_TIMESTAMP)
-    `),
-  ]);
-}
+import { following } from "./lessons";
 
 export async function complete(page: Page) {
   await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
@@ -52,6 +23,24 @@ export async function answer(page: Page, values: number[]) {
     const group = page.getByRole("group", { name: `Questão ${index + 1}` });
     await group.getByRole("radio", { name: new RegExp(`\\b${value}\\b`) }).check();
   }
+}
+
+export function surpriseDraws(page: Page) {
+  const draws: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().includes("/api/surprise-training/")) {
+      draws.push(request.url());
+    }
+  });
+
+  return draws;
+}
+
+export async function settle(page: Page, completion: string) {
+  const button = page.getByRole("button", { name: completion, exact: true });
+
+  await expect(button).toBeEnabled();
+  await expect.poll(() => surpriseLocks(page)).toBe(0);
 }
 
 export function surpriseLocks(page: Page) {
