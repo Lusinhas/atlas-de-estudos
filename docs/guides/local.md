@@ -16,13 +16,13 @@ Para mudar a porta, use `make dev PORT=8800`. O caderno pertence à origem do si
 
 ## Fontes e ilustrações
 
-Na primeira compilação, o frontend baixa os arquivos identificados pelo catálogo de arte e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`. O build prepara as imagens e as fontes para uso no site em `services/frontend/dist` e gera a ficha `/art/credits.txt`.
+Na primeira compilação, o frontend baixa os arquivos identificados pelo catálogo de arte e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`. O build converte cada ilustração em arte pixelada de 128 px, ou 96 px nas trilhas, com pontilhado de Bayer e a paleta do Atlas, copia as fontes para `services/frontend/dist` e gera a ficha `/art/credits.txt`.
 
 As ilustrações de Stickers no Flaticon têm licença própria. Preserve o crédito visível ao publicar o site. Para redistribuir as imagens do cache ou do build como arquivos independentes, obtenha autorização do Flaticon.
 
-A fonte de títulos Atlas Incisa é gerada a partir da Bricolage Grotesque, distribuída sob a SIL Open Font License. O build fixa o tamanho óptico e a largura, preserva o peso variável e aplica o desenho do Atlas a seis letras. As fontes necessárias vêm de endereços públicos, inclusive em uma instalação nova.
+As fontes IBM Plex Sans, IBM Plex Mono e Jersey 15 são distribuídas sob a SIL Open Font License e vêm de endereços públicos fixados por versão, inclusive em uma instalação nova. O build as copia sem modificação.
 
-Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. O cache das fontes e ilustrações e o dos avisos de licença são independentes. O cache de recursos também guarda as variantes WebP que correspondem ao hash do catálogo. Compilações seguintes verificam esses arquivos antes de usá-los. Para reaproveitar os caches entre cópias do projeto, configure `ATLAS_ASSET_CACHE` e `ATLAS_NOTICE_CACHE`, respectivamente. Para exigir o uso local apenas dos avisos, execute `ATLAS_NOTICE_OFFLINE=1 make build-frontend`. Se um arquivo faltar, faça uma compilação com acesso à internet para completar o cache.
+Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. O cache das fontes e ilustrações e o dos avisos de licença são independentes. O cache de recursos também guarda as variantes pixeladas em WebP que correspondem ao hash do catálogo. Compilações seguintes verificam esses arquivos antes de usá-los. Para reaproveitar os caches entre cópias do projeto, configure `ATLAS_ASSET_CACHE` e `ATLAS_NOTICE_CACHE`, respectivamente. Para exigir o uso local apenas dos avisos, execute `ATLAS_NOTICE_OFFLINE=1 make build-frontend`. Se um arquivo faltar, faça uma compilação com acesso à internet para completar o cache.
 
 | Referência | O que conferir |
 | --- | --- |
