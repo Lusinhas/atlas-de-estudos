@@ -68,14 +68,14 @@ fn custom(site: &Site, auth: &[(&str, &str)], doc: &Value, image: &str) {
     assert_eq!(icon["alt"], "Frasco");
     assert_eq!(site.get(&format!("/api/assets/{key}"), &[]).status(), 200);
 
-    let refused = site.write("DELETE", &asset, auth, json!({}));
+    let refused = site.remove(&asset, auth);
     assert_eq!(json_body(refused)["error"]["code"], "CONFLICT");
 
     save(site, auth, json!({"iconAssetId": null}));
     let cleared = read(site, doc, "/api/courses/matematica", DETAIL);
 
     assert_eq!(cleared["course"]["icon"], Value::Null);
-    assert_eq!(site.write("DELETE", &asset, auth, json!({})).status(), 200);
+    assert_eq!(site.remove(&asset, auth).status(), 200);
     assert_eq!(site.get(&format!("/api/assets/{key}"), &[]).status(), 404);
 }
 

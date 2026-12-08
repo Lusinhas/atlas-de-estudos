@@ -93,11 +93,17 @@ fn removal(site: &Site, auth: &[(&str, &str)]) {
     let seeded = format!("{PATH}/matematica");
     let body = json!({"slug": "temporaria", "name": "Temporária"});
 
-    refused(site.write("DELETE", &seeded, auth, json!({})), 409, message);
+    refused(site.remove(&seeded, auth), 409, message);
 
     let created = json_body(site.write("POST", PATH, auth, body));
     let path = format!("{PATH}/{}", created["id"].as_str().unwrap());
+    let stale = format!("{path}?revision=revisao-antiga");
+    let unversioned = site.write("DELETE", &path, auth, json!({}));
+    let outdated = site.write("DELETE", &stale, auth, json!({}));
 
-    assert_eq!(site.write("DELETE", &path, auth, json!({})).status(), 200);
+    assert_eq!(unversioned.status(), 400);
+    assert_eq!(json_body(outdated)["error"]["code"], "CONFLICT");
+    assert_eq!(site.get(&path, auth).status(), 200);
+    assert_eq!(site.remove(&path, auth).status(), 200);
     assert_eq!(site.get(&path, auth).status(), 404);
 }

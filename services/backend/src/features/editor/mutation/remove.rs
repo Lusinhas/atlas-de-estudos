@@ -10,7 +10,8 @@ use crate::features::editor::{
     relations,
 };
 use crate::platform::store::Db;
-use crate::transport::response::{Result, reply};
+use crate::transport::request::query;
+use crate::transport::response::{Failure, Result, reply};
 
 #[worker::send]
 pub async fn remove(
@@ -21,13 +22,17 @@ pub async fn remove(
     let db = Db::open(&env)?;
     let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
+    let revision = query(req.uri(), "revision")
+        .filter(|value| !value.is_empty())
+        .ok_or_else(Failure::input)?;
     let record = read::detail(&db, section, &id).await?;
+    let request = json!({ "revision": revision });
 
     relations::release(&db, section.name, &id).await?;
 
     let args = [json!(id)];
     let mut writes = vec![
-        review::guard(&db, section.name, &id, &record, &record)?,
+        review::guard(&db, section.name, &id, &record, &request)?,
         relations::removable(&db, section.name, &id)?,
     ];
 

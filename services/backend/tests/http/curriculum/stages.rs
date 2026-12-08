@@ -26,7 +26,7 @@ pub(super) fn verify(site: &Site, auth: &[(&str, &str)], course: &str) {
         format!("{PATH}/{}", stage["id"].as_str().unwrap()),
         format!("/api/admin/courses/{course}"),
     ] {
-        assert_eq!(site.write("DELETE", &path, auth, json!({})).status(), 200);
+        assert_eq!(site.remove(&path, auth).status(), 200);
     }
 }
 
@@ -65,8 +65,8 @@ fn refusals(site: &Site, auth: &[(&str, &str)], course: &str) {
     let stages = "Exclua as etapas e os vínculos de aulas antes da disciplina.";
     let lessons = "Mova ou exclua as aulas antes de excluir a etapa.";
 
-    refused(site.write("DELETE", &course, auth, json!({})), 409, stages);
-    refused(site.write("DELETE", &unit, auth, json!({})), 409, lessons);
+    refused(site.remove(&course, auth), 409, stages);
+    refused(site.remove(&unit, auth), 409, lessons);
 }
 
 fn listing(site: &Site, auth: &[(&str, &str)]) {
