@@ -251,6 +251,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/relation/index.ts) — Expõe o campo de vínculo e as sugestões nomeadas.
 - [field.tsx](../../services/frontend/src/features/editor/relation/field.tsx) — Mostra no campo de vínculo o nome do registro, sugere os registros pelo nome com o identificador como texto secundário, grava o identificador num campo oculto e põe o identificador do registro escolhido na dica.
 - [options.ts](../../services/frontend/src/features/editor/relation/options.ts) — Nomeia cada sugestão, com a disciplina nas etapas e a instituição e o ano nas provas, acrescenta o identificador aos nomes repetidos e traduz o texto digitado no identificador, aceitando também um identificador colado ou fora das sugestões.
+- [search.ts](../../services/frontend/src/features/editor/relation/search.ts) — Busca no servidor, depois de uma pausa curta, as provas, unidades ou bancas que combinam com o texto digitado, guarda as opções já vistas e lê pelo identificador o registro vinculado que não veio na primeira página.
 
 **[features/editor/revision/](../../services/frontend/src/features/editor/revision/)**
 
