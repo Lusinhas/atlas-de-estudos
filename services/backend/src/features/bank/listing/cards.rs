@@ -14,6 +14,23 @@ const QUESTION_COUNT: &str = "
     JOIN institutions i ON i.id = e.institution_id
 ";
 
+const AREAS: &str = "
+    _subjectId IN (
+        SELECT id FROM subjects WHERE area IN (SELECT value FROM json_each(?))
+    )
+";
+
+const SUBJECTS: &str = "
+    (
+        _subjectId IN (
+            SELECT id FROM subjects WHERE slug IN (SELECT value FROM json_each(?))
+        )
+        OR _topicId IN (
+            SELECT id FROM subjects WHERE slug IN (SELECT value FROM json_each(?))
+        )
+    )
+";
+
 pub fn selection(p: &Params) -> Filter {
     let mut f = Filter::default();
     f.require("_visible");
@@ -21,11 +38,16 @@ pub fn selection(p: &Params) -> Filter {
     for (key, column) in [
         ("institutions", "_board"),
         ("years", "CAST(_year AS TEXT)"),
-        ("areas", "_area"),
         ("kinds", "kind"),
         ("difficulties", "difficulty"),
     ] {
         f.options(p, key, column);
+    }
+
+    let areas = p.values("areas");
+
+    if !areas.is_empty() {
+        f.bind(AREAS, &serde_json::to_string(&areas).unwrap());
     }
 
     let phases = p.values("phases");
@@ -49,17 +71,16 @@ pub fn selection(p: &Params) -> Filter {
     subjects.extend(p.values("subject"));
 
     if !subjects.is_empty() {
-        f.bind(
-            "EXISTS (SELECT 1 FROM json_each(?) WHERE value IN (_topic, _subject))",
-            &serde_json::to_string(&subjects).unwrap(),
-        );
+        let list = serde_json::to_string(&subjects).unwrap();
+
+        f.bind_all(SUBJECTS, &[&list, &list]);
     }
 
     if p.one("hasSolution") == Some("true") {
         f.require("\"#hasSolution\"");
     }
 
-    f.full_text(p, "questions");
+    f.indexed_text(p, "questions");
 
     f
 }
