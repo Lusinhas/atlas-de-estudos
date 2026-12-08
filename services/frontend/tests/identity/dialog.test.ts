@@ -1,4 +1,5 @@
 import { expect, test } from "bun:test";
+import { retrying } from "~/features/identity/dialog/watch";
 import {
   arrival,
   legacyAddress,
@@ -6,8 +7,7 @@ import {
   linkStep,
   safeNext,
   withStep,
-} from "~/features/identity/dialog/links";
-import { retrying } from "~/features/identity/dialog/watch";
+} from "~/features/identity/links";
 
 const origin = "https://atlas.test";
 const at = (path: string) => new URL(path, origin);

@@ -1,11 +1,11 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { entryLead, screenTitle } from "~/features/identity/layout/route";
 import { IdentityPanel } from "~/features/identity/layout/status";
+import { arrival, type Step, safeNext, withStep } from "~/features/identity/links";
 import { Recover } from "~/features/identity/recovery";
 import { Inbox, Login, Register } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
 import { useSite } from "~/ui/brand";
-import { arrival, type Step, safeNext, withStep } from "./links";
 
 interface StepsProps {
   step: Step;

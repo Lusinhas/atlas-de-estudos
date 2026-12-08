@@ -1,11 +1,12 @@
 import {
+  clickedStep,
   legacyAddress,
   legacyStep,
   linkStep,
   type Step,
   safeNext,
   withStep,
-} from "./links";
+} from "~/features/identity/links";
 
 type Show = (step: Step | undefined, opener?: Element | null) => void;
 
@@ -64,43 +65,17 @@ export function retrying<T>(load: () => Promise<T>) {
 }
 
 function intercept(event: MouseEvent) {
-  const link = target(event);
-  const url = link ? new URL(link.href) : undefined;
-  const step = url && link ? stepOf(url, link) : undefined;
+  const clicked = clickedStep(event);
 
-  if (!url || !step) {
+  if (!clicked) {
     return;
   }
 
+  const { link, url, step } = clicked;
+
   event.preventDefault();
-  link?.focus({ preventScroll: true });
-  openAccess(step, safeNext(url.searchParams.get("next"), url.origin), link?.href);
-}
-
-function target(event: MouseEvent) {
-  if (event.defaultPrevented || event.button !== 0) {
-    return undefined;
-  }
-
-  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
-    return undefined;
-  }
-
-  const link = (event.target as Element | null)?.closest?.("a[href]");
-
-  return link instanceof HTMLAnchorElement && !link.target ? link : undefined;
-}
-
-function stepOf(url: URL, link: HTMLAnchorElement) {
-  if (url.origin !== location.origin) {
-    return undefined;
-  }
-
-  if (url.pathname === "/admin" && link.closest("#menu-mais")) {
-    return "equipe";
-  }
-
-  return linkStep(url);
+  link.focus({ preventScroll: true });
+  openAccess(step, safeNext(url.searchParams.get("next"), url.origin), link.href);
 }
 
 async function sync() {

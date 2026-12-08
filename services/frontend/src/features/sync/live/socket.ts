@@ -1,14 +1,12 @@
 import { clientId } from "~/features/sync/client";
 import { liveAddress, parse } from "./address";
-import { Beat } from "./beat";
+import { Backoff, Beat } from "./timing";
 
-const ceiling = 30_000;
 const ended = 4001;
 
 export class Live {
   private socket?: WebSocket;
-  private attempts = 0;
-  private retry?: ReturnType<typeof setTimeout>;
+  private readonly backoff = new Backoff();
   private readonly beat = new Beat();
   private stopped = false;
 
@@ -24,7 +22,7 @@ export class Live {
       return;
     }
 
-    clearTimeout(this.retry);
+    this.backoff.cancel();
 
     const socket = new WebSocket(liveAddress(location.href, this.owner));
 
@@ -38,7 +36,7 @@ export class Live {
   pause() {
     const socket = this.socket;
 
-    clearTimeout(this.retry);
+    this.backoff.cancel();
     this.beat.stop();
     this.socket = undefined;
     socket?.close();
@@ -55,7 +53,7 @@ export class Live {
   }
 
   private opened() {
-    this.attempts = 0;
+    this.backoff.reset();
     this.report(true);
 
     if (this.socket) {
@@ -87,18 +85,8 @@ export class Live {
     if (code === ended) {
       this.stopped = true;
     } else if (document.visibilityState === "visible") {
-      this.reconnect();
+      this.backoff.schedule(() => void this.resume());
     }
-  }
-
-  private reconnect() {
-    const span = Math.min(ceiling, 1000 * 2 ** this.attempts);
-
-    this.attempts += 1;
-    this.retry = setTimeout(
-      () => void this.resume(),
-      span / 2 + (Math.random() * span) / 2,
-    );
   }
 
   private async resume() {

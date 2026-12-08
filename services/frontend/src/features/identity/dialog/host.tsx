@@ -2,10 +2,10 @@ import { type SyntheticEvent, useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { closeModal } from "~/features/identity/controls";
 import { IdentityFrame } from "~/features/identity/layout/status";
+import { type Step, withStep } from "~/features/identity/links";
 import { read, type StudentSession, session } from "~/features/identity/session";
 import { Icon } from "~/ui/elements";
 import { useAnimatedSize } from "~/ui/motion";
-import { type Step, withStep } from "./links";
 import { Steps, Waiting } from "./steps";
 
 interface AccessProps {

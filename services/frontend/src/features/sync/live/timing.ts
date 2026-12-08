@@ -1,5 +1,6 @@
 const heartbeat = 30_000;
 const silence = 75_000;
+const ceiling = 30_000;
 
 export class Beat {
   private timer?: ReturnType<typeof setInterval>;
@@ -26,5 +27,25 @@ export class Beat {
     }
 
     socket.send(JSON.stringify({ type: "ping" }));
+  }
+}
+
+export class Backoff {
+  private attempts = 0;
+  private timer?: ReturnType<typeof setTimeout>;
+
+  schedule(run: () => void) {
+    const span = Math.min(ceiling, 1000 * 2 ** this.attempts);
+
+    this.attempts += 1;
+    this.timer = setTimeout(run, span / 2 + (Math.random() * span) / 2);
+  }
+
+  reset() {
+    this.attempts = 0;
+  }
+
+  cancel() {
+    clearTimeout(this.timer);
   }
 }

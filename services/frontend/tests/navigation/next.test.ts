@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { safeNext } from "~/features/identity/dialog/links";
+import { safeNext } from "~/features/identity/links";
 import { destination, returnPath } from "~/features/identity/session";
 
 const origin = "https://atlas.test";
