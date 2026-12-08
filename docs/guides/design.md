@@ -106,6 +106,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
 | `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
+| `.eyebrow.signal` | Sobretítulo do cabeçalho de página (`eyebrow` do `PageHeader`): uma etiqueta pequena no tom da área, com cantos de 4 px e texto de 13 px, sem barra. Pode trazer um ícone pequeno da área e, quando leva a outra página, um link dentro dela. Não repita nele o nome da seção. |
 | `.sheet`, `.sheet-head`, `.sheet-body`, `.sheet-foot`, `.sheet-label`, `.sheet-number`, `.sheet-divider`, `.sheet-stack` | Caixa de conteúdo com cabeçalho, corpo e rodapé. Variantes `.reading` e `.quiet`. |
 | `.facts`, `.fact`, `.reference`, `.action-row` | Dados rotulados, referência de prova e linha de ações. |
 | `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos simples. Use a janela quando o grupo tiver um título funcional. |
