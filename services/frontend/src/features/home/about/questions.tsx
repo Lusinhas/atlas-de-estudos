@@ -15,8 +15,8 @@ export function Questions({ access }: { access?: Access }) {
           </header>
           <div className="sheet-body">
             <p>
-              De onde vêm as questões, o que fica guardado no seu aparelho e quem fez
-              cada parte do acervo.
+              De onde vêm as questões, o que fica guardado na sua conta e quem fez cada
+              parte do acervo.
             </p>
             <a className="faq-credit" href={illustrationCredit.worksUrl}>
               <Icon name="license" size={16} />

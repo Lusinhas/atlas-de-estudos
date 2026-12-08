@@ -94,7 +94,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/`, ou renderizar um documento.
 - [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
-- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
+- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados, entrega ao Início o estado da sessão em qualquer instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
 

@@ -11,7 +11,7 @@ export function Home({ data }: { data?: unknown } = {}) {
   const state = data as HomeAccess | null;
   const access = state?.accessRequired ? state : undefined;
   const guest = !!access && !access.authenticated;
-  const opening = access?.authenticated
+  const opening = state?.authenticated
     ? [createElement(Dash, { guest, key: "painel" })]
     : [createElement(Welcome, { guest, key: "atlas" })];
 
