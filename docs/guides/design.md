@@ -128,6 +128,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `.detail` com `.detail-main` e `.detail-rail`, `.sticky` | Página de detalhe com coluna principal e coluna lateral. |
 | `.stack`, `.grid`, `.section-head` | Estrutura das seções. |
 | `[data-invert]`, `.swap` | Linha cujos descendentes mudam de cor junto e troca de rótulo sem mudar a largura. |
+| `Island` e `mountIslands` em `~/ui/islands` | Componente interativo numa listagem servida só em HTML, como a biblioteca. Desenhe `<Island name="course-progress" component={CourseProgress} props={{ slug, total }} />` no servidor e registre o mesmo nome em `islands`, em `application/client/view.ts`, com o carregamento sob demanda do componente. As ilhas também são montadas nos resultados atualizados no lugar. |
 | `animateSize`, `useAnimatedSize`, `flip`, `afterMotion`, `useExit`, `swapView` em `~/ui/motion` | Mudanças de tamanho, reordenação, saída e troca de conteúdo. |
 
 ## Estrutura das páginas

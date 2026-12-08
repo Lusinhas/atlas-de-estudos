@@ -8,7 +8,7 @@ import { hydrateListing } from "~/ui/catalog";
 import { watchConnection } from "~/ui/header";
 import { Atlas } from "./app";
 import { entryMotion } from "./motion";
-import { view } from "./view";
+import { islands, view } from "./view";
 
 const payload = document.getElementById("atlas-state");
 const root = document.getElementById("atlas");
@@ -23,7 +23,7 @@ if (payload?.textContent && root) {
   watchConnection();
 
   if (isListing(page)) {
-    hydrateListing(root);
+    hydrateListing(root, islands);
   } else {
     const Page = await view(page.url, page.status, page.landing);
     const screen = Page

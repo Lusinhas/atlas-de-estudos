@@ -72,7 +72,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
-- [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação.
+- [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação, e registra as ilhas das listagens servidas só em HTML, cada uma com o nome usado em `data-island` e o carregamento sob demanda do componente.
 
 **[application/documentation/](../../services/frontend/src/application/documentation/)**
 
@@ -1177,7 +1177,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
-- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros e aplica os filtros dos catálogos de prática.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros, monta as ilhas registradas na página e nos resultados atualizados e aplica os filtros dos catálogos de prática.
 - [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reconhece o clique principal num link.
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, os links da barra de filtros, a paginação e o histórico às listas de cadernos, questões e redações, aplica as seleções ao mudar fora da folha de filtros, fecha os painéis abertos ao enviar, atualiza a barra com a página recebida e devolve o foco aos resultados.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
@@ -1209,10 +1209,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/filters/parts/](../../services/frontend/src/ui/filters/parts/)**
 
 - [index.ts](../../services/frontend/src/ui/filters/parts/index.ts) — Expõe as etiquetas, a ação de limpar, os campos e a busca da barra.
-- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor.
+- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor e termina com **Limpar filtros**, a ação de limpar visível no celular, também sem JavaScript.
 - [fields.tsx](../../services/frontend/src/ui/filters/parts/fields.tsx) — Oferece a seleção e o campo de texto com rótulo visível para **Mais filtros** e os campos ocultos que preservam parâmetros no envio sem JavaScript.
 - [search.tsx](../../services/frontend/src/ui/filters/parts/search.tsx) — Desenha a busca com a lupa dentro do campo, enviada pela tecla Enter.
-- [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles, mostrada quando há algum filtro ou busca.
+- [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio, desenhado pelo próprio link, a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles que leva `data-clear` e a animação de entrada e aparece quando há algum filtro ou busca.
 
 **[ui/filters/client/](../../services/frontend/src/ui/filters/client/)**
 
@@ -1237,6 +1237,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/settings/page/index.ts) — Reúne a página, as seções e as linhas de configuração.
 - [page.tsx](../../services/frontend/src/ui/settings/page/page.tsx) — Monta a coluna centralizada da página de configurações com título, descrição e ações, e as seções separadas por fios, com título opcional.
 - [row.tsx](../../services/frontend/src/ui/settings/page/row.tsx) — Oferece a linha de configuração com título e descrição à esquerda e o controle à direita, nas variantes de perigo e de formulário empilhado, e a linha com chave liga e desliga rotulada pelo título.
+
+**[ui/islands/](../../services/frontend/src/ui/islands/)**
+
+- [index.ts](../../services/frontend/src/ui/islands/index.ts) — Expõe o envoltório das ilhas e a montagem nas listagens.
+- [island.tsx](../../services/frontend/src/ui/islands/island.tsx) — Envolve um componente interativo de uma página servida só em HTML com `data-island`, o nome registrado, e `data-island-props`, as propriedades em JSON, sem alterar o layout.
+- [mount.ts](../../services/frontend/src/ui/islands/mount.ts) — Hidrata cada `[data-island]` ainda não montado com o componente do registro recebido, carregado sob demanda, e ignora nomes desconhecidos e propriedades inválidas.
 
 **[ui/marks/](../../services/frontend/src/ui/marks/)**
 
