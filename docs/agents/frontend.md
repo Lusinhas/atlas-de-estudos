@@ -66,9 +66,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[application/client/](../../services/frontend/src/application/client/)**
 
-- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal.
+- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal dentro da identidade do site, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
-- [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial e hidrata a busca das listagens ou a tela interativa da rota.
+- [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial, adota a identidade do site para as raízes separadas e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Liga os movimentos compartilhados da página (marcas, menu lateral, foco e a saída dos popovers), marca o conteúdo como ocupado durante a troca de documento, leva o foco ao conteúdo ao trocar de seção e aplica a subida de entrada quando não há View Transition.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação, e registra as ilhas das listagens servidas só em HTML, cada uma com o nome usado em `data-island` e o carregamento sob demanda do componente.
 
@@ -76,25 +76,31 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
 - [arrows.ts](../../services/frontend/src/application/documentation/arrows.ts) — Substitui as setas do Swagger pelo desenho pixelado de 16 px do Atlas, girado meia volta quando o grupo está aberto.
-- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra do Atlas, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, no tema que a pessoa escolheu no aparelho.
-- [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria e o tema lido do cookie de aparência.
+- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra com a marca configurada, o título com o nome do site, o favicon e o manifesto, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, no tema que a pessoa escolheu no aparelho.
+- [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria, que libera o manifesto da mesma origem, o tema lido do cookie de aparência e a identidade lida pelo cache do Worker.
 - [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, e liga o painel **Aparência** da barra.
 
 **[application/routing/](../../services/frontend/src/application/routing/)**
 
 - [index.ts](../../services/frontend/src/application/routing/index.ts) — Reúne a seleção de rotas, o contrato de dados da página e a geração do título.
 - [pages.ts](../../services/frontend/src/application/routing/pages.ts) — Associa cada domínio ao carregador e componente que atendem o caminho solicitado.
-- [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página, com o nome de quem entrou para a linha da conta, e calcula o título do documento para uma rota.
+- [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página, com o nome de quem entrou para a linha da conta e a identidade do site, e calcula o título do documento para uma rota, terminado pelo nome completo configurado.
 - [settings.ts](../../services/frontend/src/application/routing/settings.ts) — Registra, por prefixo de endereço, os menus de configurações que trocam as seções do menu lateral e lhes repassa os dados da página: em `/conta`, o menu da conta com os grupos da equipe ajustados ao cargo, em `/admin`, o menu da área editorial, e em `/caderno`, o menu do caderno.
 - [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção e define a ordem das folhas de estilo e quais delas cada seção carrega, com a base, a busca e as folhas de identidade e verificação em todas as páginas, para que a janela de acesso abra estilizada em qualquer rota. Também identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
 
 **[application/server/](../../services/frontend/src/application/server/)**
 
-- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/`, ou renderizar um documento.
-- [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
-- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados, entrega ao Início o estado da sessão em qualquer instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
+- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/` e os ícones de `/brand/`, servir o manifesto `/manifest.webmanifest` ou renderizar um documento. Depois de um `PATCH /api/admin/site` aceito, esquece a identidade guardada.
+- [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, a identidade do site (nome da aplicação, favicon, ícone de toque e manifesto), as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
+- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, lê a identidade do site pelo cache do Worker, consulta os dados da rota, entrega ao Início o estado da sessão em qualquer instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
+
+**[application/site/](../../services/frontend/src/application/site/)**
+
+- [index.ts](../../services/frontend/src/application/site/index.ts) — Expõe o cache da identidade do site e o manifesto.
+- [cache.ts](../../services/frontend/src/application/site/cache.ts) — Lê a identidade para o SSR sem uma consulta ao D1 por página: guarda a cópia na memória do isolado por 10 segundos e no cache da borda por 60, une as leituras simultâneas num só pedido a `GET /api/site`, sem cookies, conserva a última identidade, ou o padrão, quando a API falha e descarta a cópia depois de um `PATCH /api/admin/site` aceito, sem deixar que uma leitura iniciada antes da gravação volte a guardar o nome antigo.
+- [manifest.ts](../../services/frontend/src/application/site/manifest.ts) — Monta o manifesto web com o nome, o nome curto e os ícones da identidade, ou os ícones PNG e o símbolo vetorial do pacote, e o serve com cache público de cinco minutos.
 
 **[application/worker/](../../services/frontend/src/application/worker/)**
 
@@ -120,6 +126,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/account/index.ts) — Expõe o acesso da equipe e a página **Conta editorial**.
 - [login.tsx](../../services/frontend/src/features/editor/account/login.tsx) — Apresenta o acesso da equipe no cartão das telas de conta, com usuário, senha e o link **Entrar como estudante**. `StaffPanel` recebe a ação de chegada, que a janela de acesso usa para seguir à área editorial, e `Login`, usado na página `/admin`, recarrega a página depois da entrada.
 - [password.tsx](../../services/frontend/src/features/editor/account/password.tsx) — Monta a **Conta editorial**: com a conta de estudante da equipe, leva à página **Segurança**; com a sessão editorial própria, troca a senha, avisando que as outras sessões serão encerradas, e oferece **Sair da administração**.
+
+**[features/editor/brand/](../../services/frontend/src/features/editor/brand/)**
+
+- [index.ts](../../services/frontend/src/features/editor/brand/index.ts) — Expõe a leitura administrativa da identidade e a página **Identidade do site**.
+- [model.ts](../../services/frontend/src/features/editor/brand/model.ts) — Lê a identidade em `/api/admin/site`, monta o rascunho, recusa nomes vazios ou acima de 60 e de 20 caracteres, separa só os campos alterados, com o ícone novo em Base64 (`{"icon":{"upload":…}}`) ou `icon: null` para voltar ao símbolo padrão, e grava com `PATCH`.
+- [panel.tsx](../../services/frontend/src/features/editor/brand/panel.tsx) — Apresenta **Nome e ícone do site** numa caixa de configurações e fecha a caixa com o rodapé: a nota da situação, **Restaurar padrão**, que põe o nome, o nome curto e o símbolo padrão no rascunho, **Desfazer alterações** e **Salvar identidade**. Leva o foco ao primeiro campo recusado e, depois de salvar, atualiza a marca, o título e o favicon da própria página.
+- [fields.tsx](../../services/frontend/src/features/editor/brand/fields.tsx) — Desenha as linhas **Nome completo** e **Nome curto** com o limite e a recusa ligados ao campo, e a linha **Ícone**, com o ícone atual, a escolha do arquivo, que recorta e reduz a imagem no navegador, e **Usar o ícone padrão**.
+- [preview.tsx](../../services/frontend/src/features/editor/brand/preview.tsx) — Mostra a prévia do rascunho na marca da barra superior, no favicon da aba do navegador e no ícone da tela inicial do celular, com o ícone novo entrando num esmaecimento.
 
 **[features/editor/check/](../../services/frontend/src/features/editor/check/)**
 
@@ -177,20 +191,20 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a **Auditoria**, a contagem usada no título das caixas e a tabela de alterações.
 - [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta a **Auditoria** com a busca da barra de filtros, a contagem no título da caixa, a tabela de alterações, o estado vazio e a paginação, e oferece a contagem de registros ou de contas usada pelas outras caixas.
 - [table.tsx](../../services/frontend/src/features/editor/history/table.tsx) — Desenha a tabela de alterações com a ação numa etiqueta no tom correspondente, o recurso, o identificador, que nomeia a seção do site nas mudanças de visibilidade, e a data e a hora no fuso de São Paulo.
-- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas, etapas e seções do site, para exibição e busca em português, define o tom de cada ação, nomeia a seção alterada e formata a data das entradas.
+- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas, etapas, seções e identidade do site, para exibição e busca em português, define o tom de cada ação, nomeia a seção alterada e formata a data das entradas.
 
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
 
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre o acesso da equipe e as páginas da área editorial.
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Escolhe, a partir da sessão, da seção e da operação, entre o acesso da equipe, a **Visão geral**, as ferramentas, a edição das pistas, o formulário de um registro e a listagem da coleção, sempre dentro da moldura editorial.
-- [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe cada página editorial na moldura de configurações, com o título também na aba do navegador, o caminho dos registros, **Criar registro** no cabeçalho e as abas **Registro** e **Pistas** da questão. As abas Registro e Pistas pintam a seleção com `paintTabs`, que desliza entre as páginas.
+- [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe cada página editorial na moldura de configurações, com o título também na aba do navegador, terminado pelo nome do site, o caminho dos registros, **Criar registro** no cabeçalho e as abas **Registro** e **Pistas** da questão. As abas Registro e Pistas pintam a seleção com `paintTabs`, que desliza entre as páginas.
 - [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define o título, a descrição, a área e a largura de cada página editorial, a começar pela **Visão geral**, e o caminho dos registros, que termina no título do registro ou em **Pistas**. Também indica quando o cabeçalho oferece **Criar registro** e quando a questão mostra suas abas.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
 - [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as seções editoriais, os grupos da equipe, o menu da área editorial e a busca e a paginação das listas.
 - [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara o título, o ícone e a descrição de cada coleção, ferramenta e página de acesso, a cor de área das coleções e a ordem das coleções que aceitam cadastro, com categorias, disciplinas e etapas antes das aulas.
-- [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso** aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, com o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria.
+- [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso**, que termina em **Seções do site** e **Identidade do site**, aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, com o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria.
 - [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a busca das listas editoriais pela barra de filtros compartilhada, sem facetas, e a paginação com **Anterior**, **Próxima** e a página atual.
 
 **[features/editor/overview/](../../services/frontend/src/features/editor/overview/)**
@@ -219,10 +233,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/session/](../../services/frontend/src/features/editor/session/)**
 
 - [index.ts](../../services/frontend/src/features/editor/session/index.ts) — Reúne o carregador editorial, o estado da tela e o cliente de ações autenticadas.
-- [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e, conforme a rota, as contagens da **Visão geral**, as contas, as políticas, as seções do site, o histórico, a coleção ou o registro, com as opções de vínculo, a família da categoria ou da disciplina e, num registro novo, o vínculo recebido por `?categoria=` ou `?disciplina=`.
-- [state.ts](../../services/frontend/src/features/editor/session/state.ts) — Declara o estado editorial, com contagens, alterações recentes, família e vínculo pré-preenchido, o acesso à gestão de contas e as etiquetas de publicação e conferência.
+- [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e, conforme a rota, as contagens da **Visão geral**, as contas, as políticas, as seções e a identidade do site, o histórico, a coleção ou o registro, com as opções de vínculo, a família da categoria ou da disciplina e, num registro novo, o vínculo recebido por `?categoria=` ou `?disciplina=`.
+- [state.ts](../../services/frontend/src/features/editor/session/state.ts) — Declara o estado editorial, com contagens, alterações recentes, família, vínculo pré-preenchido e identidade do site, o acesso à gestão de contas e as etiquetas de publicação e conferência.
 - [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Lê os dados da API durante a renderização, executa as gravações do editor com o token CSRF e sem redirecionamentos e fornece às telas o estado de envio e o aviso de resultado.
-- [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, inclusive `categorias`, `disciplinas` e `etapas`, o identificador no caminho ou no parâmetro histórico `id`, as ferramentas, como `politicas` e `secoes`, os endereços antigos da transferência e da senha e a edição de pistas de questões.
+- [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, inclusive `categorias`, `disciplinas` e `etapas`, o identificador no caminho ou no parâmetro histórico `id`, as ferramentas, como `politicas`, `secoes` e `identidade`, os endereços antigos da transferência e da senha e a edição de pistas de questões.
 
 **[features/editor/students/](../../services/frontend/src/features/editor/students/)**
 
@@ -333,7 +347,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
 
 - [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
-- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Declara os títulos das telas de conta e das quatro páginas de **Minha conta** e a frase de abertura da entrada, `entryLead`, que a página e a janela de acesso compartilham, e resolve a tela pelo caminho ou pelo parâmetro `conta`, levando à entrada quem abre uma página de configurações sem sessão.
+- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Declara os títulos das telas de conta e das quatro páginas de **Minha conta**, monta com o nome curto do site o título **Entrar no …** (`screenTitle`) e a frase de abertura da entrada (`entryLead`), que a página e a janela de acesso compartilham, e resolve a tela pelo caminho ou pelo parâmetro `conta`, levando à entrada quem abre uma página de configurações sem sessão.
 - [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
 - [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o cartão das telas públicas de conta, sem ícone, com o retorno ao início ou ao login, o título focável, a descrição e a etapa animada. O contexto `IdentityFrame` troca a moldura: na página, o cartão usa `h1`, atualiza o título da aba e leva o foco ao título quando ele muda; na janela de acesso, usa `h2` como nome da janela e dispensa o retorno ao início.
 - [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Escolhe a tela pela rota: as páginas de **Minha conta** com a sessão e, no cartão de conta, o cadastro, a confirmação do e-mail, a entrada e a recuperação, com o endereço de entrada conforme a política de acesso.
@@ -588,10 +602,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
 
-- [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker, guarda só o leitor sem dados de conta e atende recursos de leitura sem rede conforme a política de cache.
-- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota e o escopo do leitor, os nomes dos caches e da biblioteca, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada.
-- [refresh.ts](../../services/frontend/src/features/notebook/worker/refresh.ts) — Serve os recursos com hash a partir do cache e, ao ativar uma nova versão, atualiza os leitores guardados e remove os arquivos antigos quando todos foram renovados.
-- [shell.ts](../../services/frontend/src/features/notebook/worker/shell.ts) — Busca o leitor sem cookies e só o aceita público, com a sessão vazia e sem o identificador de uma conta.
+- [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker, guarda só o leitor sem dados de conta, junto com o ícone personalizado que ele usa, e atende recursos de leitura sem rede conforme a política de cache.
+- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota e o escopo do leitor, os nomes dos caches e da biblioteca, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada e os ícones do site em `/api/site/icon/`, que encontra nos links do cabeçalho do leitor.
+- [refresh.ts](../../services/frontend/src/features/notebook/worker/refresh.ts) — Serve os recursos com hash e os ícones do site a partir do cache e, ao ativar uma nova versão, atualiza os leitores guardados com os ícones que eles citam e remove os arquivos e os ícones antigos quando todos foram renovados.
+- [shell.ts](../../services/frontend/src/features/notebook/worker/shell.ts) — Busca o leitor sem cookies e só o aceita público, com a sessão vazia e sem o identificador de uma conta, e lista os ícones do site citados no leitor.
 
 </details>
 
@@ -636,7 +650,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
 - [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Resolve a sessão do leitor, carrega o pacote pelo identificador e prepara endereços locais para as imagens.
-- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, com a marca configurada sem link, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 
@@ -1266,7 +1280,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/](../../services/frontend/src/ui/)**
 
-- [index.ts](../../services/frontend/src/ui/index.ts) — Reúne os elementos compartilhados de marca, mensagens e cabeçalho.
+- [index.ts](../../services/frontend/src/ui/index.ts) — Reúne os elementos compartilhados de mensagens, cabeçalho e sessão.
 
 **[ui/results/](../../services/frontend/src/ui/results/)**
 
@@ -1331,7 +1345,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/settings/nav/](../../services/frontend/src/ui/settings/nav/)**
 
 - [index.ts](../../services/frontend/src/ui/settings/nav/index.ts) — Reúne o modelo e o desenho do menu de configurações.
-- [menu.ts](../../services/frontend/src/ui/settings/nav/menu.ts) — Define o menu de configurações (rótulo, contexto, volta e grupos de links com ícone e palavras-chave), encontra o item da página aberta e filtra os itens sem acentos. O menu pode trocar o texto de apoio da busca em `placeholder`.
+- [menu.ts](../../services/frontend/src/ui/settings/nav/menu.ts) — Define o menu de configurações (rótulo, contexto, volta e grupos de links com ícone e palavras-chave), monta a volta padrão **Voltar ao …** com o nome curto do site, encontra o item da página aberta e filtra os itens sem acentos. O menu pode trocar o texto de apoio da busca em `placeholder`.
 - [nav.tsx](../../services/frontend/src/ui/settings/nav/nav.tsx) — Desenha no menu lateral **Voltar ao Atlas**, a linha de contexto, **Buscar configurações** (revelada depois da hidratação; sem JavaScript, a lista inteira) e os grupos com a página aberta no fundo suave. O texto de apoio vem de `placeholder`, com **Buscar configurações** por padrão. Os grupos e os itens que a busca tira saem com `useLeaving`.
 
 **[ui/settings/page/](../../services/frontend/src/ui/settings/page/)**
@@ -1368,13 +1382,20 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [motion.ts](../../services/frontend/src/ui/appearance/motion.ts) — Restaura a escolha guardada no `localStorage` como `data-motion` na raiz, alterna entre `paused` e `running` no botão **Pausar animações** e acompanha a mesma escolha feita em outra aba.
 - [panel.tsx](../../services/frontend/src/ui/appearance/panel.tsx) — Oferece o painel **Aparência** completo (Claro, Escuro e Sistema com rótulos e **Pausar animações**), a linha compacta `ThemeChoice` com as três opções só em ícone para o menu da conta e o botão `MotionToggle`, que vira uma linha de menu.
 
+**[ui/brand/](../../services/frontend/src/ui/brand/)**
+
+- [index.ts](../../services/frontend/src/ui/brand/index.ts) — Expõe a identidade do site, a marca, o contexto que a distribui e as etiquetas do cabeçalho do documento.
+- [site.ts](../../services/frontend/src/ui/brand/site.ts) — Define a identidade do site (nome completo de 1 a 60 caracteres, nome curto de 1 a 20, ícone e versão), o padrão “Atlas de Estudos” e “Atlas” com o símbolo do pacote, valida a resposta de `GET /api/site`, que só aceita ícones servidos pela própria API, e calcula os endereços do favicon, do ícone de toque e do manifesto versionado.
+- [context.tsx](../../services/frontend/src/ui/brand/context.tsx) — Distribui a identidade pela árvore React com `SiteProvider` e `useSite`. No navegador, guarda a identidade da página para as raízes separadas, como a busca das listagens e a janela de acesso, e atualiza as marcas na hora em que a área editorial salva uma identidade nova.
+- [head.tsx](../../services/frontend/src/ui/brand/head.tsx) — Escreve no cabeçalho do documento o nome da aplicação, `og:site_name`, o título curto do celular, o favicon, o ícone de toque e o manifesto, e repinta essas etiquetas no navegador depois de uma gravação.
+- [brand.tsx](../../services/frontend/src/ui/brand/brand.tsx) — Compõe a marca das barras com o ícone e o nome curto configurados, anunciada como “<nome completo>, início”; a variante `still` desenha a mesma marca sem link, como no leitor sem rede.
+
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
-- [brand.tsx](../../services/frontend/src/ui/common/brand.tsx) — Compõe a marca do Atlas utilizada nas barras: o símbolo e o nome “Atlas”, anunciados como “Atlas de estudos, início”.
-- [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a marca, a trilha de navegação e a tela de conteúdo indisponível.
+- [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a tela de conteúdo indisponível e o título das páginas de erro.
 - [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
-- [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo vetorial da marca, um A branco sobre o quadrado azul de caneta cortado por um traço de marca-texto, usado pelo componente `Brand` e pelo favicon.
-- [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta os estados de endereço inexistente ou conteúdo indisponível com a trilha da seção, a faixa de erro e os caminhos de `~/ui/page` para continuar.
+- [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo vetorial padrão da marca, um A branco sobre o quadrado azul de caneta cortado por um traço de marca-texto, que o build grava como favicon e converte nos ícones de toque e de instalação.
+- [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta os estados de endereço inexistente ou conteúdo indisponível com a trilha da seção, a faixa de erro e os caminhos de `~/ui/page` para continuar, com o nome curto do site nos textos.
 
 **[ui/content/](../../services/frontend/src/ui/content/)**
 
@@ -1406,7 +1427,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/glyphs/](../../services/frontend/src/ui/glyphs/)**
 
 - [index.ts](../../services/frontend/src/ui/glyphs/index.ts) — Reúne por nome os desenhos vetoriais de todos os ícones da interface, define o tipo `Glyph` (grade e caminhos) e devolve o livro aberto para nomes desconhecidos.
-- [access.ts](../../services/frontend/src/ui/glyphs/access.ts) — Guarda os ícones de acesso do IBM Carbon: cadeado, chave, escudo, conta, pessoa, inscrição, entrada, saída, e-mail, arroba, telefone, visibilidade e ajustes.
+- [access.ts](../../services/frontend/src/ui/glyphs/access.ts) — Guarda os ícones de acesso do IBM Carbon: cadeado, chave, identificação, escudo, conta, pessoa, inscrição, entrada, saída, e-mail, arroba, telefone, visibilidade e ajustes.
 - [actions.ts](../../services/frontend/src/ui/glyphs/actions.ts) — Guarda as setas, divisas, sinais, marcas de conclusão, busca, menu, ajuste, envio, download, atualização, sincronização, sorteio, lixeira, cópia, filtro, link e reticências.
 - [sections.ts](../../services/frontend/src/ui/glyphs/sections.ts) — Guarda os ícones das seções e dos materiais: início, aulas, questões, redações, provas, treinos, caderno, aparelhos, livro, notas, arquivos, marcadores, calendário e lista.
 - [status.ts](../../services/frontend/src/ui/glyphs/status.ts) — Guarda os ícones de informação, alerta, erro, ajuda, sucesso, estado vazio, estrela, relógio, tempo livre, histórico, bússola, bandeira, sem conexão, os temas claro, escuro e do sistema, a aparência e a pausa.
@@ -1475,7 +1496,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
 - [credits.ts](../../services/frontend/src/ui/media/credits.ts) — Centraliza a autoria das ilustrações e o endereço das obras e licenças.
 - [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
-- [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo e a seleção de endereços de imagem aceitos pela interface.
+- [square.ts](../../services/frontend/src/ui/media/square.ts) — Prepara no navegador um ícone quadrado: aceita PNG, JPEG ou WebP de até 16 MB com pelo menos 192 px de lado, recorta o centro, reduz para até 512 px sem ampliar e grava PNG abaixo de 512 KB, descendo de tamanho quando preciso. Também converte o arquivo em Base64 para o envio em JSON.
+- [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo, a seleção de endereços de imagem aceitos pela interface e o preparo de ícones quadrados.
 
 **[ui/notifications/](../../services/frontend/src/ui/notifications/)**
 

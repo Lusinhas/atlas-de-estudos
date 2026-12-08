@@ -427,6 +427,33 @@ Verificação direcionada. Os testes internos cobrem a validação da alteraçã
 - [Gravação parcial das seções no frontend](../../services/frontend/tests/admin/sections.test.ts)
 - [Seções do site no navegador](../../tests/suites/features/entry/team/sections.spec.ts)
 
+## Identidade do site
+
+O administrador troca o nome completo, o nome curto e o ícone do site em **Identidade do site** (`/admin/identidade`), no grupo **Acesso**. O painel lê a identidade em `GET /api/admin/site`, prepara o ícone no navegador, recortando o centro e reduzindo para um PNG de até 512 px e 512 KB, mostra a prévia na marca da barra, no favicon da aba e no ícone do celular e envia só os campos alterados em `PATCH /api/admin/site`, com `icon: null` para voltar ao símbolo padrão. Depois de salvar, a própria página adota a identidade nova na marca, no título e no favicon.
+
+- [Página da identidade do site](../../services/frontend/src/features/editor/brand/panel.tsx)
+- [Campos do nome e do ícone](../../services/frontend/src/features/editor/brand/fields.tsx)
+- [Prévia da marca, da aba e do celular](../../services/frontend/src/features/editor/brand/preview.tsx)
+- [Rascunho, validação e gravação](../../services/frontend/src/features/editor/brand/model.ts)
+- [Preparo do ícone quadrado](../../services/frontend/src/ui/media/square.ts)
+
+O SSR lê a identidade pública em `GET /api/site` pelo cache do Worker do frontend, com 10 segundos na memória do isolado e 60 segundos no cache da borda, e a coloca no estado da página. `SiteProvider` a distribui à marca, aos títulos e aos textos que nomeiam o site, e o navegador a adota para as raízes React separadas. O cabeçalho do documento leva o nome da aplicação, o favicon, o ícone de toque e o manifesto versionado, que o Worker serve em `/manifest.webmanifest`. Um `PATCH /api/admin/site` aceito descarta a cópia guardada. O service worker do leitor sem rede guarda o ícone personalizado citado no leitor.
+
+- [Identidade, padrão e validação](../../services/frontend/src/ui/brand/site.ts)
+- [Contexto da identidade](../../services/frontend/src/ui/brand/context.tsx)
+- [Marca das barras](../../services/frontend/src/ui/brand/brand.tsx)
+- [Etiquetas do cabeçalho do documento](../../services/frontend/src/ui/brand/head.tsx)
+- [Cache da identidade no Worker](../../services/frontend/src/application/site/cache.ts)
+- [Manifesto web](../../services/frontend/src/application/site/manifest.ts)
+- [Ícones padrão gerados no build](../../services/frontend/scripts/assets/output/brand.ts)
+- [Ícone guardado com o leitor sem rede](../../services/frontend/src/features/notebook/worker/policy.ts)
+
+Verificação direcionada. Os testes de unidade validam a identidade recebida, o cache da memória e da borda, a troca depois de uma gravação, o manifesto, o HTML sem JavaScript de várias páginas com uma identidade personalizada e o painel. As jornadas de navegador trocam o nome e o ícone, conferem cada lugar onde a marca aparece, restauram o padrão e recusam o painel a quem não é administrador.
+
+- [Identidade e marca no frontend](../../services/frontend/tests/brand/)
+- [Painel da identidade no frontend](../../services/frontend/tests/admin/identity.test.ts)
+- [Ícone do leitor sem rede](../../services/frontend/tests/notebook/offline/policy.test.ts)
+
 ## Saúde e observabilidade opcional
 
 A rota de saúde auxilia a inicialização do ambiente local e as verificações do serviço. O Worker do backend atribui um identificador à requisição para correlação. Com monitoramento ativado na instalação, a aplicação registra falhas internas por categoria e status. Para falhas HTTP, o evento inclui também o identificador da requisição. Erros da tarefa agendada de manutenção usam a categoria correspondente. O evento de aplicação omite corpos, cookies, URLs e detalhes brutos do provedor.

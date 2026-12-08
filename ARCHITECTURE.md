@@ -4,6 +4,8 @@ O estudante entra em um único domínio. O Worker do frontend entrega HTML com o
 
 Nas listagens de aulas, busca, questões, provas e redações, o Worker entrega os resultados em HTML. O navegador hidrata a busca do cabeçalho e usa os formulários e links da página. Na biblioteca, cada ícone 3D de categoria ou disciplina é hidratado no próprio lugar como uma pequena raiz React, porque os objetos parados só são desenhados depois da hidratação. As telas de leitura, resolução, edição e registro recebem o estado necessário para suas interações. A página de uma questão aberta pela lista do banco (`lista`) ou por um caderno (`caderno`) recebe do Worker a posição e as questões vizinhas, que ele consulta na listagem filtrada ou no caderno antes de renderizar.
 
+Toda página leva o nome e o ícone configurados pelo administrador. O Worker do frontend lê a identidade pública em `GET /api/site` pelo binding, sem cookies, e a guarda por 10 segundos na memória do isolado e por 60 segundos no cache da borda, para que as páginas não façam uma consulta ao D1 cada uma. O mesmo Worker descarta essas cópias quando encaminha um `PATCH /api/admin/site` aceito, serve o manifesto `/manifest.webmanifest` a partir delas e coloca a identidade no estado da página, que o navegador adota ao hidratar.
+
 ```text
 Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / Axum
     │                   │                              ├── DB    · Cloudflare D1
