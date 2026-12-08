@@ -65,6 +65,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## [tests/](../../services/frontend/tests/)
 
+### [tests/access/](../../services/frontend/tests/access/)
+
+- [headers.test.ts](../../services/frontend/tests/access/headers.test.ts) — Confere quais cookies o proxy de `/api/*` repassa, com a sessão, o CSRF da equipe só no `/api/admin/*` e o marcador do D1 em todo caminho.
+
 ### [tests/admin/](../../services/frontend/tests/admin/)
 
 - [menu.test.ts](../../services/frontend/tests/admin/menu.test.ts) — Confere os grupos do menu da área editorial com o cargo desconhecido, a busca **Buscar na área editorial**, para editores e para a conta de estudante da equipe, a ausência do menu sem sessão editorial, a conta da sessão editorial própria entregue ao pé do menu, sem a conta delegada, e o menu da conta, que só recebe os grupos da equipe para editores e administradores; nenhum desses menus desenha o nome de quem entrou.
@@ -169,6 +173,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [draft.test.ts](../../services/frontend/tests/practice/tasks/draft.test.ts) — Verifica os estados do rascunho, inclusive o de visitante e a falha, a hora do último salvamento e a contagem de palavras.
 - [simulation.test.ts](../../services/frontend/tests/practice/tasks/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
 
+### [tests/question/](../../services/frontend/tests/question/)
+
+- [group.test.ts](../../services/frontend/tests/question/group.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
+- [option.test.ts](../../services/frontend/tests/question/option.test.ts) — Confere a regra única de correção das alternativas e a mesma marcação para botão de opção, somatória e gabarito.
+
 ### [tests/scene/](../../services/frontend/tests/scene/)
 
 #### [tests/scene/shapes/](../../services/frontend/tests/scene/shapes/)
@@ -209,7 +218,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/study/flow/](../../services/frontend/tests/study/flow/)
 
-- [card.test.ts](../../services/frontend/tests/study/flow/card.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
 - [check.test.ts](../../services/frontend/tests/study/flow/check.test.ts) — Confere a leitura da pergunta rápida com alternativas em letra ou texto, a recusa das perguntas incompletas, a correção no aparelho com a explicação e o cartão com o título legível e a nota discreta.
 - [finish.test.ts](../../services/frontend/tests/study/flow/finish.test.ts) — Confere o destino do rodapé em cada etapa, o atalho da verificação, o rótulo da conclusão, a frase do bloco **Ao terminar a leitura**, sem a lista de dados, e o convite para entrar do visitante.
 - [steps.test.ts](../../services/frontend/tests/study/flow/steps.test.ts) — Confere a trilha de etapas com números, linhas de situação, a Aula rápida bloqueada com o motivo, as seções da etapa aberta com o tempo e a marca de lida e o resumo do avanço.

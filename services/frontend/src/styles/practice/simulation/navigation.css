@@ -61,14 +61,14 @@
   color: var(--text);
 }
 
-.sim-card li > button > .pr-bubble {
+.sim-card li > button > .question-bubble {
   width: 26px;
   height: 26px;
   border-style: dashed;
   font-size: var(--size-small);
 }
 
-.sim-card li > button[data-answered] > .pr-bubble {
+.sim-card li > button[data-answered] > .question-bubble {
   border-style: solid;
   border-color: var(--select);
   background: var(--select);
@@ -83,7 +83,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .sim-card li > button[data-answered] > .pr-bubble {
+  .sim-card li > button[data-answered] > .question-bubble {
     animation: pr-mark var(--duration-base) var(--ease-snap);
   }
 }

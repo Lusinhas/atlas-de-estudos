@@ -4,7 +4,8 @@ import type { Question } from "~/features/questions/reader";
 import { rowAnchor } from "~/features/questions/sheet";
 import { Prose } from "~/ui/content/prose";
 import { EmptyState } from "~/ui/page";
-import { caption, Pages, padded, snippet } from "~/ui/practice";
+import { caption, Pages, snippet } from "~/ui/practice";
+import { padded } from "~/ui/question";
 import type { Exam } from "./exam";
 
 interface Props {

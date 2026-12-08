@@ -1,4 +1,4 @@
-.option-set {
+.question-options {
   --bubble: 30px;
   display: grid;
   gap: var(--space-2);
@@ -8,7 +8,13 @@
   border: 0;
 }
 
-.option-box {
+.question-legend {
+  padding: 0;
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.question-option {
   position: relative;
   display: grid;
   grid-template-columns: var(--bubble) minmax(0, 1fr);
@@ -27,11 +33,11 @@
     color var(--tint-time) var(--ease-out);
 }
 
-.option-box:has(> :where(.pr-option-key, .st-option-key)) {
+.question-option:has(> .question-key) {
   grid-template-columns: var(--bubble) minmax(0, 1fr) auto;
 }
 
-.option-box > input[type] {
+.question-option > input[type] {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -42,37 +48,56 @@
   cursor: pointer;
 }
 
-.option-box > input[type]:disabled {
+.question-option > input[type]:disabled {
   opacity: 0;
   cursor: default;
 }
 
-.option-box > :nth-child(3) {
+.question-text {
   align-self: start;
   min-width: 0;
   padding-top: max(0px, calc((var(--bubble) - 1lh) / 2));
+  font-size: var(--size-body);
+  line-height: 1.6;
 }
 
-:where(.option-box:not(:disabled *)):hover {
+.question-text p {
+  margin: 0;
+}
+
+.question-text .pr-reading {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+:where(.question-option:not(:disabled *)):hover {
   border-color: var(--control-line);
 }
 
-.option-box[data-grade] {
-  border-color: var(--grade);
-  background: var(--grade-surface);
-}
-
-.option-box:has(> input:focus-visible) {
+.question-option:has(> input:focus-visible) {
   border-color: var(--control-line);
   outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
 
-.option-box:has(> input:checked):not([data-grade]) {
+.question-option:has(> input:checked):not([data-grade]) {
   border-color: var(--choice-line);
   background: var(--choice);
 }
 
-:disabled .option-box:not([data-grade], :has(> input:checked)) {
+:disabled .question-option:not([data-grade], :has(> input:checked)) {
   color: var(--text-soft);
+}
+
+@media (forced-colors: active) {
+  .question-option:has(> input:checked) {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+
+  .question-option:has(> input:focus-visible) {
+    outline: 3px solid CanvasText;
+    outline-offset: -3px;
+  }
 }

@@ -1,5 +1,5 @@
 import { type CSSProperties, type ReactNode, useEffect, useRef } from "react";
-import type { Score } from "~/features/study/questions";
+import type { Score } from "~/ui/question";
 
 interface MeterProps {
   answered: number;

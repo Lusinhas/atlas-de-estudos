@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { QuestionGroup } from "~/features/study/questions";
 import { Icon } from "~/ui/elements";
+import { QuestionGroup } from "~/ui/question";
 import { type Check, gradeCheck } from "./model";
 
 export function QuickCheck({ check }: { check: Check }) {
@@ -51,7 +51,7 @@ function useFocusShift(answer?: string) {
   const answered = useRef(false);
 
   useEffect(() => {
-    const target = answer ? ".st-response" : "input[type='radio']";
+    const target = answer ? ".question-response" : "input[type='radio']";
 
     if (answer || answered.current) {
       card.current?.querySelector<HTMLElement>(target)?.focus();

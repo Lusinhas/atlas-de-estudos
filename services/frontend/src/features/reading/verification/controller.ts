@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Progress } from "~/features/reading/progress";
-import type { Quiz as Form, Score } from "~/features/study/questions";
+import type { Quiz as Form, Score } from "~/ui/question";
 
 export function useQuiz(id: string, progress: Progress) {
   const [quiz, setQuiz] = useState<Form>();

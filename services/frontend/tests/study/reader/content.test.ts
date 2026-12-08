@@ -37,7 +37,7 @@ test("reúne partes editoriais da mesma prática sob uma única atividade", () =
 });
 
 test("identifica alternativas do banco e alternativas editoriais em uma verificação", async () => {
-  const { options } = await import("~/features/study/questions/model");
+  const { options } = await import("~/ui/question");
   const block = { type: "paragraph", text: "Uma parte." };
   const item = { id: "1", choices: ["Editorial", { letter: "C", content: [block] }] };
 

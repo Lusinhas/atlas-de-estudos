@@ -1,10 +1,10 @@
 import { Data } from "~/features/study/layout";
-import { QuestionGroup } from "~/features/study/questions";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
 import { Meter, Outcome } from "~/features/training/tray";
 import { Icon, Toast } from "~/ui/elements";
 import { Crumb, type CrumbStep, PageHeader } from "~/ui/page";
+import { QuestionGroup } from "~/ui/question";
 import { useAttempt } from "./attempt";
 
 interface Props {

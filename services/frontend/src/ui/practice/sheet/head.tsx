@@ -1,3 +1,5 @@
+import { padded } from "~/ui/question";
+
 type Value = string | number | null | undefined | false;
 
 interface HeadProps {
@@ -24,8 +26,4 @@ export function SheetHead({ number, total, identity, facts }: HeadProps) {
       </p>
     </header>
   );
-}
-
-export function padded(value: string | number) {
-  return String(value).padStart(2, "0");
 }
