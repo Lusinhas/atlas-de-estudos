@@ -148,6 +148,7 @@ name = "atlas-infrastructure"
 version = "1.0.0"
 dependencies = [
  "aes-gcm",
+ "atlas-functionality",
  "atlas-interface",
  "axum",
  "base64 0.22.1",

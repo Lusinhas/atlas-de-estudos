@@ -5,5 +5,4 @@ mod fixture;
 mod grading;
 mod upgrade;
 
-#[path = "../../support/schema.rs"]
 mod schema;

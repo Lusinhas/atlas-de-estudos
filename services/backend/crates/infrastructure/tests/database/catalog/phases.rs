@@ -1,4 +1,5 @@
-use atlas_api::{features::bank::cards, platform::http::params::Params};
+use atlas_functionality::catalog::bank::cards;
+use atlas_interface::params::Params;
 use rusqlite::{Connection, Result};
 
 use super::super::storage::catalog;

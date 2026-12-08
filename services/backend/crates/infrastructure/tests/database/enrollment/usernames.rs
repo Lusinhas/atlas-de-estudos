@@ -3,7 +3,7 @@ use rusqlite::params;
 #[test]
 fn migration_preserves_existing_accounts_and_uniqueness_during_renames() {
     let db = super::records::storage();
-    db.execute_batch(include_str!("../../../migrations/0122_usernames.sql"))
+    db.execute_batch(include_str!("../../../../../migrations/0122_usernames.sql"))
         .unwrap();
     let unchanged = db
         .query_row(

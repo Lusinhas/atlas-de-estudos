@@ -4,6 +4,10 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 
+[[test]]
+name = "database"
+path = "tests/database/mod.rs"
+
 [dependencies]
 aes-gcm.workspace = true
 atlas-interface.workspace = true
@@ -19,6 +23,7 @@ subtle.workspace = true
 worker.workspace = true
 
 [target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
+atlas-functionality.workspace = true
 rusqlite.workspace = true
 
 [lints]
