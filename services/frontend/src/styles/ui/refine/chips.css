@@ -17,3 +17,9 @@
   color: var(--text);
   text-overflow: ellipsis;
 }
+
+.filters-chips .filters-reset {
+  border-color: transparent;
+  background: none;
+  color: var(--text-soft);
+}

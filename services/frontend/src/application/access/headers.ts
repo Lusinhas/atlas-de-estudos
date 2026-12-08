@@ -1,17 +1,14 @@
 export function credentials(path: string, raw: string | null) {
   const admin = path.startsWith("/api/admin/");
-  const vault = /^\/api\/(?:sync|vaults)(?:\/|$)/.test(path);
   const allowed = admin
     ? /^atlas_(?:admin_(?:session|csrf)|student_session)=/
     : /^atlas_student_session=/;
 
-  return vault
-    ? ""
-    : (raw ?? "")
-        .split(";")
-        .map((part) => part.trim())
-        .filter((part) => allowed.test(part))
-        .join("; ");
+  return (raw ?? "")
+    .split(";")
+    .map((part) => part.trim())
+    .filter((part) => allowed.test(part))
+    .join("; ");
 }
 
 export function publicRequest(request: Request, path: string) {

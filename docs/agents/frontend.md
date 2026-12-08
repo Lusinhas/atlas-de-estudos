@@ -61,7 +61,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/access/index.ts) — Reúne a autorização da página e a seleção de cookies para o binding da API.
 - [assets.ts](../../services/frontend/src/application/access/assets.ts) — Consulta a política antes de servir a interface Swagger ou disponibilizar o Service Worker de leitura pública.
-- [headers.ts](../../services/frontend/src/application/access/headers.ts) — Filtra os cookies encaminhados conforme o domínio estudantil, editorial ou de cofre.
+- [headers.ts](../../services/frontend/src/application/access/headers.ts) — Filtra os cookies encaminhados conforme o domínio estudantil ou editorial.
 - [session.ts](../../services/frontend/src/application/access/session.ts) — Exige sessão e cargo antes do SSR e responde aos redirecionamentos de acesso com cache privado.
 
 **[application/client/](../../services/frontend/src/application/client/)**
@@ -70,7 +70,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
-- [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação.
+- [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação, e registra as ilhas das listagens servidas só em HTML, cada uma com o nome usado em `data-island` e o carregamento sob demanda do componente.
 
 **[application/documentation/](../../services/frontend/src/application/documentation/)**
 
@@ -92,7 +92,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/`, ou renderizar um documento.
 - [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
-- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados e trata o endereço antigo de estratégias de prova.
+- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
 
@@ -302,7 +302,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/access/](../../services/frontend/src/features/identity/access/)**
 
 - [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
-- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão e retira caches de leitura pública no modo privado.
+- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão e, no modo privado, esconde a página ao sair e retira o leitor sem rede e seus caches apenas de quem não entrou, para que o estudante com conta continue estudando sem rede.
 - [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
 - [tabs.ts](../../services/frontend/src/features/identity/access/tabs.ts) — Comunica a troca de sessão entre abas, invalida páginas restauradas após a troca e abre canais de atualização quando o navegador os permite.
 
@@ -1120,7 +1120,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
-- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros e aplica os filtros dos catálogos de prática.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros, monta as ilhas registradas na página e nos resultados atualizados e aplica os filtros dos catálogos de prática.
 - [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reconhece o clique principal num link.
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, os links da barra de filtros, a paginação e o histórico às listas de cadernos, questões e redações, aplica as seleções ao mudar fora da folha de filtros, fecha os painéis abertos ao enviar, atualiza a barra com a página recebida e devolve o foco aos resultados.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
@@ -1152,14 +1152,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/filters/parts/](../../services/frontend/src/ui/filters/parts/)**
 
 - [index.ts](../../services/frontend/src/ui/filters/parts/index.ts) — Expõe as etiquetas, a ação de limpar, os campos e a busca da barra.
-- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor.
+- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor e termina com **Limpar filtros**, a ação de limpar visível no celular, também sem JavaScript.
 - [fields.tsx](../../services/frontend/src/ui/filters/parts/fields.tsx) — Oferece a seleção e o campo de texto com rótulo visível para **Mais filtros** e os campos ocultos que preservam parâmetros no envio sem JavaScript.
 - [search.tsx](../../services/frontend/src/ui/filters/parts/search.tsx) — Desenha a busca com a lupa dentro do campo, enviada pela tecla Enter.
-- [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles, mostrada quando há algum filtro ou busca.
+- [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio, desenhado pelo próprio link, a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles que leva `data-clear` e a animação de entrada e aparece quando há algum filtro ou busca.
 
 **[ui/filters/client/](../../services/frontend/src/ui/filters/client/)**
 
-- [index.ts](../../services/frontend/src/ui/filters/client/index.ts) — Expõe os controles da barra e o estado do formulário de filtros no navegador.
+- [index.ts](../../services/frontend/src/ui/filters/client/index.ts) — Expõe os controles da barra, o estado do formulário de filtros e os auxiliares de foco `captureFocus` e `restoreFocus`, reaproveitados pelo caderno.
 - [controls.ts](../../services/frontend/src/ui/filters/client/controls.ts) — Leva o foco para dentro do menu ao abrir, filtra as listas longas, navega pelas opções com as setas, fecha os painéis e troca a barra pela da página recebida, preservando o foco e anunciando o total.
 - [find.ts](../../services/frontend/src/ui/filters/client/find.ts) — Compara as opções sem acentos nem maiúsculas, mostra o aviso de nenhuma opção e move o foco entre as opções visíveis.
 - [focus.ts](../../services/frontend/src/ui/filters/client/focus.ts) — Guarda o controle focado pela chave e a posição do cursor e devolve o foco ao mesmo controle ou ao vizinho mais próximo depois da troca.
@@ -1181,6 +1181,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [page.tsx](../../services/frontend/src/ui/settings/page/page.tsx) — Monta a coluna centralizada da página de configurações com título, descrição e ações, e as seções separadas por fios, com título opcional.
 - [row.tsx](../../services/frontend/src/ui/settings/page/row.tsx) — Oferece a linha de configuração com título e descrição à esquerda e o controle à direita, nas variantes de perigo e de formulário empilhado, e a linha com chave liga e desliga rotulada pelo título.
 
+**[ui/islands/](../../services/frontend/src/ui/islands/)**
+
+- [index.ts](../../services/frontend/src/ui/islands/index.ts) — Expõe o envoltório das ilhas e a montagem nas listagens.
+- [island.tsx](../../services/frontend/src/ui/islands/island.tsx) — Envolve um componente interativo de uma página servida só em HTML com `data-island`, o nome registrado, e `data-island-props`, as propriedades em JSON, sem alterar o layout.
+- [mount.ts](../../services/frontend/src/ui/islands/mount.ts) — Hidrata cada `[data-island]` ainda não montado com o componente do registro recebido, carregado sob demanda, e ignora nomes desconhecidos e propriedades inválidas.
+
 **[ui/marks/](../../services/frontend/src/ui/marks/)**
 
 - [index.ts](../../services/frontend/src/ui/marks/index.ts) — Expõe o deslizamento da marca de seleção do cabeçalho e o recorte da marca nas faixas de abas.
@@ -1201,7 +1207,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [preference.ts](../../services/frontend/src/ui/appearance/preference.ts) — Define os temas Claro, Escuro e Sistema, lê o cookie `atlas_theme` enviado ao Worker do frontend, monta o cookie gravado pelo navegador e guarda as cores da barra do navegador de cada tema.
 - [theme.ts](../../services/frontend/src/ui/appearance/theme.ts) — Aplica `data-theme` na raiz, marca a opção escolhida, grava o cookie e o espelho no `localStorage`, acompanha a escolha feita em outra aba e troca o tema com um esmaecimento da View Transition quando o movimento é permitido.
 - [motion.ts](../../services/frontend/src/ui/appearance/motion.ts) — Restaura a escolha guardada no `localStorage` como `data-motion` na raiz, alterna entre `paused` e `running` no botão **Pausar animações** e acompanha a mesma escolha feita em outra aba.
-- [panel.tsx](../../services/frontend/src/ui/appearance/panel.tsx) — Desenha o seletor segmentado Claro, Escuro e Sistema e o botão **Pausar animações**, com os dois rótulos sobrepostos para a troca não mudar a largura.
+- [panel.tsx](../../services/frontend/src/ui/appearance/panel.tsx) — Oferece o painel **Aparência** completo (Claro, Escuro e Sistema com rótulos e **Pausar animações**), a linha compacta `ThemeChoice` com as três opções só em ícone para o menu da conta e o botão `MotionToggle`, que vira uma linha de menu.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
@@ -1265,7 +1271,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
 
-- [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da conexão do aparelho.
+- [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da conexão do aparelho e o aviso do estado da sincronização.
+- [sync.ts](../../services/frontend/src/ui/header/status/sync.ts) — Define o evento `atlas-sync`, que o caderno dispara com o tom e o texto do estado da sincronização por `announceSync`, e mostra esse texto na nota do menu da conta.
 - [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão e remove a marca ao reconectar.
 
 **[ui/header/side/](../../services/frontend/src/ui/header/side/)**
@@ -1274,13 +1281,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções e o grupo **Seu caderno**, ou o menu de configurações da página) e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
 - [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e oferece o link de seção reutilizado pelo grupo **Seu caderno**.
 - [account.tsx](../../services/frontend/src/ui/header/side/account.tsx) — Mostra a conta no pé do menu, como no Replit: avatar com a inicial, nome com reticências e a engrenagem das configurações. A linha abre para cima o menu da conta com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, resta o avatar.
-- [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece **Entrar** e, com o cadastro aberto, **Criar conta** no pé do menu para quem visita uma instalação aberta.
+- [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece no pé do menu, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto; reúne ainda o avatar e o link de menu usados pela conta.
 
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
 - [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe a barra superior, os atalhos, a conexão e as preferências.
 - [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão e, só para quem não entrou, **Aparência**. A conta fica no pé do menu lateral, que vem logo depois e recebe o menu de configurações da página quando há um. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** quando o cadastro está aberto e **Entrar**.
-- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** e **Entrar** como atalhos com nome acessível, dica e estado atual. No computador, **Entrar** sai da barra porque o pé do menu lateral já o oferece.
+- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** e **Entrar** como atalhos com nome acessível, dica e estado atual.
 - [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Mostra o aviso **Sem conexão** na barra, com ícone, rótulo e explicação para leitores de tela, apenas quando a raiz recebe `data-offline`, e abre o painel **Aparência** pelo botão da barra.
 
 **[ui/session/](../../services/frontend/src/ui/session/)**
@@ -1293,7 +1300,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/motion/index.ts) — Expõe os auxiliares de movimento compartilhados pelas áreas.
 - [size.ts](../../services/frontend/src/ui/motion/size.ts) — `animateSize` e `useAnimatedSize` animam a altura de um contêiner cujo conteúdo muda, partindo da altura atual quando outra animação está em curso, e `reducedMotion` consulta a preferência.
 - [flip.ts](../../services/frontend/src/ui/motion/flip.ts) — `flip` mede os elementos antes e depois de uma mudança e os desliza da posição anterior até a nova, cancelando o deslizamento anterior.
-- [exit.ts](../../services/frontend/src/ui/motion/exit.ts) — `afterMotion` espera as animações finitas de um elemento e seus descendentes, e `useExit` mantém o elemento montado com `closing` até a saída terminar.
+- [exit.ts](../../services/frontend/src/ui/motion/exit.ts) — `afterMotion` espera as animações finitas do próprio elemento e de seus pseudoelementos, sem esperar as dos descendentes, como um aviso dentro de uma janela, e `useExit` mantém o elemento montado com `closing` até a saída terminar.
 - [swap.ts](../../services/frontend/src/ui/motion/swap.ts) — `swapView` troca um conteúdo dentro de uma View Transition do tipo `atlas-swap`, com esmaecimento sem esticar a imagem, e aplica a mudança de imediato sem suporte ou com movimento reduzido.
 
 **[ui/interaction/](../../services/frontend/src/ui/interaction/)**

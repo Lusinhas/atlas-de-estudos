@@ -517,7 +517,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
 - [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Instrument Sans e Schibsted Grotesk, ambas variáveis, com troca imediata e intervalos Unicode latinos.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
-- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco âmbar, oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
+- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco azul (azul de caneta no claro, azul-claro no escuro), oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Declara `--tint-time` e `--key-time`, que fazem os estados engajados entrarem rápido e voltarem devagar, desenha a faixa de carregamento e os quadros-chave compartilhados de entrada.
 
 ### [ui/controls/](../../services/frontend/src/styles/ui/controls/)
@@ -531,7 +531,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/sets/](../../services/frontend/src/styles/ui/sets/)
 
 - [index.ts](../../services/frontend/src/styles/ui/sets/index.ts) — Carrega os grupos de controles depois dos controles isolados.
-- [segmented.css](../../services/frontend/src/styles/ui/sets/segmented.css) — Desenha o controle segmentado `.segmented`, um trilho rebaixado em que a opção marcada, o link atual ou o botão pressionado recebe o preenchimento de seleção.
+- [segmented.css](../../services/frontend/src/styles/ui/sets/segmented.css) — Divide o controle segmentado em partes iguais numa trilha de 36 px com 2 px de folga e desliza o marcador da escolha, no tom suave de seleção com sombra discreta, entre as partes, de imediato com movimento reduzido. A variante `compact` mostra só os ícones, com o nome no título.
 - [group.css](../../services/frontend/src/styles/ui/sets/group.css) — Junta botões vizinhos em `.group`, com bordas compartilhadas e cantos só nas pontas, e organiza a barra de ferramentas `.toolbar` com divisores `.toolbar-divider` e o empurrão `.push`.
 - [chips.css](../../services/frontend/src/styles/ui/sets/chips.css) — Desenha os filtros `.chip`, com caixa nativa escondida, contagem `.count`, foco no próprio filtro e preenchimento de seleção quando marcado ou pressionado.
 - [tabs.css](../../services/frontend/src/styles/ui/sets/tabs.css) — Desenha a faixa de abas locais `.tabs` sob o cabeçalho da página, com rolagem horizontal no celular, e preenche a aba atual quando a faixa não usa a marca deslizante.
@@ -649,8 +649,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/account/](../../services/frontend/src/styles/ui/account/)
 
 - [index.ts](../../services/frontend/src/styles/ui/account/index.ts) — Carrega a linha da conta e seu menu.
-- [row.css](../../services/frontend/src/styles/ui/account/row.css) — Desenha a linha da conta no pé do menu lateral com avatar redondo, nome com reticências e engrenagem, a entrada de quem visita, o trilho só com o avatar e, no computador, esconde o **Entrar** da barra.
-- [menu.css](../../services/frontend/src/styles/ui/account/menu.css) — Ancora o menu da conta acima da linha, desenrolando de baixo para cima, com o cabeçalho de nome e papel, o estado da sincronização e a aparência ajustada à largura do menu.
+- [row.css](../../services/frontend/src/styles/ui/account/row.css) — Desenha a linha da conta no pé do menu lateral com avatar redondo, nome com reticências e engrenagem, a entrada discreta de quem visita, com **Criar conta** à direita, e o trilho só com o avatar e sua dica.
+- [menu.css](../../services/frontend/src/styles/ui/account/menu.css) — Ancora o menu da conta acima da linha, desenrolando de baixo para cima, com o cabeçalho de nome e papel numa faixa rebaixada e os grupos de conta, preferências, equipe e sessão separados por fios de ponta a ponta, além da nota discreta do estado da sincronização.
 
 ### [ui/settings/](../../services/frontend/src/styles/ui/settings/)
 

@@ -81,3 +81,20 @@
     translate: none;
   }
 }
+
+.motion-toggle.motion-row {
+  min-height: var(--control-height);
+  padding: 0 var(--space-3);
+  border: 0;
+  background: none;
+  box-shadow: none;
+  translate: none;
+}
+
+.motion-toggle.motion-row:hover {
+  background: var(--overlay);
+}
+
+.motion-toggle.motion-row > .motion-glyph {
+  margin-inline: 3px;
+}

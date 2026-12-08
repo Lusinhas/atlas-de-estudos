@@ -65,8 +65,9 @@ test("guarda o total só para o anúncio e separa a ação de limpar", () => {
   const html = render("?area=matematica", { total: "12 aulas" });
 
   expect(html).toContain('<span hidden="" data-filter-total="true">12 aulas</span>');
-  expect(html).toContain('class="filters-clear" data-clear="active"');
+  expect(html).toMatch(/class="button quiet filters-clear"[^>]*data-clear="active"/);
   expect(html).toMatch(/data-filter-reset="true" data-filter-key="clear"/);
+  expect(html).toMatch(/class="chip filters-reset"[^>]*data-clear="active"/);
 });
 
 test("preserva os parâmetros pedidos no envio sem script", () => {

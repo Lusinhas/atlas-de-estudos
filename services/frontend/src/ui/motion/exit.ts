@@ -4,7 +4,7 @@ export function afterMotion(element: Element, done: () => void) {
   let active = true;
   const running = element
     .getAnimations({ subtree: true })
-    .filter((item) => item.effect?.getComputedTiming().endTime !== Infinity);
+    .filter((item) => own(item, element));
 
   void Promise.allSettled(running.map((item) => item.finished)).then(() => {
     if (active) {
@@ -36,4 +36,11 @@ export function useExit<T extends HTMLElement>(open: boolean) {
   }, [open]);
 
   return { ref, mounted, closing: mounted && !open };
+}
+
+function own(animation: Animation, element: Element) {
+  const effect = animation.effect;
+  const target = effect instanceof KeyframeEffect ? effect.target : null;
+
+  return target === element && effect?.getComputedTiming().endTime !== Infinity;
 }

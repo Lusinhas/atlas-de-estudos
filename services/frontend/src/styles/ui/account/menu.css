@@ -32,8 +32,12 @@
 .account-head {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-2) var(--space-2) var(--space-3);
+  gap: 10px;
+  margin: calc(-1 * var(--space-2)) calc(-1 * var(--space-2)) 0;
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--line);
+  border-radius: var(--radius-l) var(--radius-l) 0 0;
+  background: var(--sunken);
 }
 
 .account-head > p {
@@ -55,26 +59,28 @@
   font: var(--size-small) / 1.3 var(--font-ui);
 }
 
-.account-sync {
+.account-menu > .menu-group {
+  display: grid;
+  gap: 2px;
+  padding-block: var(--space-1);
+}
+
+.account-menu > .menu-group + .menu-group {
+  margin-inline: calc(-1 * var(--space-2));
+  padding-inline: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
+.account-menu > .account-head + .menu-group {
+  padding-top: var(--space-2);
+}
+
+.menu-note:not([hidden]) {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  margin: 0 var(--space-2) var(--space-2);
-  color: var(--text-soft);
+  min-height: 32px;
+  padding: 0 var(--space-3);
+  color: var(--text-faint);
   font: var(--size-small) / 1.4 var(--font-ui);
-}
-
-.account-menu > nav {
-  display: grid;
-  gap: 1px;
-}
-
-.account-menu > .appearance {
-  min-width: 0;
-  padding-bottom: var(--space-2);
-}
-
-.account-menu .segmented {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
