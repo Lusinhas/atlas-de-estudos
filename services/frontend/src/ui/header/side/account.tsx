@@ -1,6 +1,6 @@
-import { Appearance } from "~/ui/appearance";
+import { MotionToggle, ThemeChoice } from "~/ui/appearance";
 import { Icon } from "~/ui/elements";
-import { Visitor } from "./foot";
+import { Avatar, MenuLink, Visitor } from "./foot";
 
 export interface Viewer {
   signedIn: boolean;
@@ -62,47 +62,29 @@ function AccountMenu({
           <span>{viewer.staff ? "Equipe editorial" : "Estudante"}</span>
         </p>
       </div>
-      <p className="account-sync" data-sync-status hidden />
-      <nav aria-label="Conta">
+      <nav className="menu-group" aria-label="Conta">
         <MenuLink href="/conta" label="Minha conta" icon="account" path={path} />
-        {viewer.staff && (
-          <MenuLink href="/admin" label="Área editorial" icon="edit" path={path} />
-        )}
+        <ThemeChoice name="aparencia-conta" />
       </nav>
-      <hr />
-      <Appearance name="aparencia-conta" />
-      <hr />
-      <a
-        className="menu-item"
-        href="/conta"
-        data-signout={viewer.restricted ? "/?conta=entrar" : "/entrar"}
-      >
-        <Icon name="logout" size={16} />
-        Sair
-      </a>
+      <div className="menu-group">
+        <MotionToggle row />
+        <p className="menu-note" data-sync-status hidden />
+      </div>
+      {viewer.staff && (
+        <div className="menu-group">
+          <MenuLink href="/admin" label="Área editorial" icon="edit" path={path} />
+        </div>
+      )}
+      <div className="menu-group">
+        <a
+          className="menu-item"
+          href="/conta"
+          data-signout={viewer.restricted ? "/?conta=entrar" : "/entrar"}
+        >
+          <Icon name="logout" size={16} />
+          Sair
+        </a>
+      </div>
     </div>
-  );
-}
-
-function MenuLink(props: { href: string; label: string; icon: string; path: string }) {
-  const current = props.path === props.href || props.path.startsWith(`${props.href}/`);
-
-  return (
-    <a
-      className="menu-item"
-      href={props.href}
-      aria-current={current ? "page" : undefined}
-    >
-      <Icon name={props.icon} size={16} />
-      {props.label}
-    </a>
-  );
-}
-
-function Avatar({ name }: { name?: string }) {
-  return (
-    <span className="side-avatar" aria-hidden="true">
-      {name ? [...name][0]?.toUpperCase() : <Icon name="account" size={16} />}
-    </span>
   );
 }

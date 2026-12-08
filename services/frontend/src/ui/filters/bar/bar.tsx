@@ -35,6 +35,8 @@ export function FilterBar(props: FilterBarProps) {
     base,
     described.map(({ name }) => name),
   );
+  const active = !!applied.length || !!query;
+  const sheet = !!props.facets.length || !!props.more;
 
   return (
     <form
@@ -48,11 +50,11 @@ export function FilterBar(props: FilterBarProps) {
       <div className="filters-bar">
         <Search placeholder={props.placeholder} query={query} />
         <Toolbar {...props} base={base} />
-        <SheetOpener id={props.id} count={applied.length} />
-        <Clear reset={reset} active={!!applied.length || !!query} />
+        {sheet && <SheetOpener id={props.id} count={applied.length} />}
+        <Clear reset={reset} active={active} />
       </div>
-      <Chips items={applied} />
-      <FilterSheet {...props} base={base} reset={reset} />
+      <Chips items={applied} reset={active ? reset : undefined} />
+      {sheet && <FilterSheet {...props} base={base} reset={reset} />}
       <Kept url={base} names={props.keep ?? []} />
       <span hidden data-filter-total>
         {props.total}

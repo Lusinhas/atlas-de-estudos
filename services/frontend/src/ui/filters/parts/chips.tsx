@@ -1,8 +1,8 @@
 import { Icon } from "~/ui/elements";
 import type { Applied } from "~/ui/filters/model";
 
-export function Chips({ items }: { items: Applied[] }) {
-  if (!items.length) {
+export function Chips({ items, reset }: { items: Applied[]; reset?: string }) {
+  if (!items.length && !reset) {
     return null;
   }
 
@@ -23,6 +23,20 @@ export function Chips({ items }: { items: Applied[] }) {
           </a>
         </li>
       ))}
+      {reset && (
+        <li>
+          <a
+            className="chip filters-reset"
+            href={reset}
+            data-clear="active"
+            data-filter-link
+            data-filter-reset
+            data-filter-key="chip-reset"
+          >
+            Limpar filtros
+          </a>
+        </li>
+      )}
     </ul>
   );
 }
