@@ -63,7 +63,8 @@
   --paper-ink: #1d1e21;
   --paper-ink-soft: #505157;
   --well-shadow: light-dark(rgb(24 25 27 / 0.04), rgb(0 0 0 / 0.25));
-  --backdrop: light-dark(rgb(24 25 27 / 0.4), rgb(0 0 0 / 0.6));
+  --backdrop: light-dark(rgb(24 25 27 / 0.32), rgb(0 0 0 / 0.5));
+  --scrim-blur: blur(8px);
   --backdrop-dots: transparent;
   --shimmer: light-dark(rgb(24 25 27 / 0.06), rgb(255 255 255 / 0.06));
   --glow-title: 0 0 0 transparent;
@@ -77,4 +78,10 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  :root {
+    --scrim-blur: none;
+  }
 }

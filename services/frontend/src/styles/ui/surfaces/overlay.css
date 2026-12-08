@@ -50,8 +50,14 @@ dialog[open][data-closing] {
   }
 }
 
+:root:has(dialog:modal) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
 dialog::backdrop {
   background: var(--backdrop);
+  backdrop-filter: var(--scrim-blur);
   opacity: 0;
   transition:
     opacity var(--duration-base) var(--ease-in),
