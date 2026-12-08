@@ -83,6 +83,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/catalog/](../../services/frontend/tests/catalog/)
 
 - [render.test.ts](../../services/frontend/tests/catalog/render.test.ts) — Verifica a entrega única dos resultados, o cache privado e os links de uma biblioteca com milhares de páginas.
+- [islands.test.ts](../../services/frontend/tests/catalog/islands.test.ts) — Confere a marcação de uma ilha com o nome, as propriedades em JSON e o componente desenhado no servidor.
 
 ### [tests/content/](../../services/frontend/tests/content/)
 
