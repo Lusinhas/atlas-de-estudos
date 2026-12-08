@@ -24,8 +24,8 @@
 .st-shelf-title {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 var(--space-3);
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
   min-width: 0;
 }
 
@@ -35,10 +35,15 @@
   letter-spacing: 0;
 }
 
-.st-shelf-title > span {
-  color: var(--text-faint);
+.st-shelf-count {
+  padding: 1px var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-soft);
   font: var(--weight-medium) var(--size-small) / 1.4 var(--font-ui);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .st-more {

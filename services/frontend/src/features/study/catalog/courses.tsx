@@ -58,7 +58,9 @@ function Shelf({ label, area, courses, limit }: ShelfProps) {
         />
         <span className="st-shelf-title">
           <h2 id={id}>{label}</h2>
-          <span>{amount(courses.length, "curso", "cursos")}</span>
+          <span className="st-shelf-count">
+            {amount(courses.length, "curso", "cursos")}
+          </span>
         </span>
         {area && hidden && <More area={area} label={label} />}
       </header>

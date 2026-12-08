@@ -81,7 +81,9 @@ test("a abertura mostra o ícone da seção e os totais da biblioteca", () => {
 
   expect(band).not.toContain('class="eyebrow');
   expect(band).toContain('data-scene="stack"');
-  expect(band).toContain("<span>2 cursos</span><span>3 aulas</span>");
+  expect(band).toContain(
+    "<span><strong>2</strong> cursos</span><span><strong>3</strong> aulas</span>",
+  );
   expect(band).toBe(head(render("")));
 });
 
@@ -90,7 +92,7 @@ test("cada área vira uma prateleira de cartões de curso com o progresso em ilh
 
   expect(html).not.toContain("Explorar por área");
   expect(html).toContain('<section class="st-shelf"');
-  expect(html).toContain("Matemática</h2><span>1 curso</span>");
+  expect(html).toContain('Matemática</h2><span class="st-shelf-count">1 curso</span>');
   expect(html).toContain('<article class="sheet st-card">');
   expect(html).toContain('<a href="/aulas/matematica">Matemática</a></h3>');
   expect(html).toContain("Frações, proporções e probabilidade.");

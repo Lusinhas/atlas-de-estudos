@@ -49,7 +49,7 @@ export function Directory(props: Props) {
             done={completed && done}
           />
         </span>
-        <span className="st-fold" aria-hidden="true">
+        <span className="st-caret" aria-hidden="true">
           <Icon name="down" size={16} />
         </span>
       </summary>

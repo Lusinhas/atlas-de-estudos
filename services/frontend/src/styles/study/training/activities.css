@@ -81,6 +81,22 @@
   line-height: 1.5;
 }
 
+@media (min-width: 721px) {
+  .st-activity .st-text {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--space-5);
+  }
+
+  .st-activity .st-text > .meta {
+    justify-content: flex-end;
+  }
+
+  .st-activity .st-text > p {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 720px) {
   .st-activity {
     padding-inline: var(--space-2) var(--space-4);

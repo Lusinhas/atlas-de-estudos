@@ -7,9 +7,9 @@
 .st-row,
 .st-foot {
   display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  grid-template-columns: var(--index, 1.25rem) minmax(0, 1fr) auto;
   align-items: center;
-  gap: var(--space-4);
+  column-gap: var(--space-3);
   padding: var(--space-2) var(--pad-box);
 }
 
@@ -59,8 +59,33 @@
   outline-offset: -3px;
 }
 
+.st-row > .st-index {
+  justify-self: end;
+}
+
 .st-row[data-done] > .st-index {
   color: var(--success);
+}
+
+.st-row > .st-line {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+}
+
+.st-row .st-text {
+  flex: 1 1 auto;
+}
+
+.st-row .st-text > strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-row > .st-line > .meta {
+  flex: none;
 }
 
 .st-row[data-action] strong {
@@ -112,10 +137,13 @@
 }
 
 @media (max-width: 720px) {
-  .st-row,
-  .st-foot {
-    grid-template-columns: 2rem minmax(0, 1fr) auto;
-    gap: var(--space-3);
+  .st-row .st-done-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 

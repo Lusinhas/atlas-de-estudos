@@ -373,7 +373,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega o ritmo das páginas de estudo, os painéis, as linhas de lista e as marcas compartilhadas.
 - [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define o marcador das linhas, o ponto de estado, o título e o detalhe da linha, o rótulo em caixa normal e a marca **Concluída** com o círculo verde que entra com escala.
 - [panel.css](../../services/frontend/src/styles/study/base/panel.css) — Desenha o painel com borda de 1 px e a sombra de repouso, recorta o fim das caixas de lista, alinha à borda as quantidades dos cabeçalhos de caixa, as barras de título dos painéis e das janelas do leitor com título sem serifa e ícone na cor da área e a moldura dos ícones.
-- [rows.css](../../services/frontend/src/styles/study/base/rows.css) — Dispõe as linhas de item e de rodapé com o marcador no recuo da caixa, separa-as com linhas de 1 px, realça a linha sob o ponteiro com a sobreposição e a seta que avança, colore o tempo com relógio e a etiqueta de curso e marca a página atual com a seleção suave.
+- [rows.css](../../services/frontend/src/styles/study/base/rows.css) — Dispõe as linhas de item e de rodapé com a coluna de número estreita e o número alinhado ao título, deixa a aula numa só linha com o título cortado por reticências e o tempo e a marca no fim, separa as linhas com fios de 1 px, realça a linha sob o ponteiro com a sobreposição e a seta que avança, colore o tempo com relógio e a etiqueta de curso e, no celular, deixa só o círculo da marca Concluída.
 - [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Dá às páginas de estudo, ao leitor e ao treino surpresa uma só grade com 24 px entre os blocos (16 px no celular), aproxima o caminho da abertura, remove o traço da abertura, fixa a coluna lateral a partir de 961 px e formata o estado vazio e o convite ao visitante.
 
 ### [study/closing/](../../services/frontend/src/styles/study/closing/)
@@ -468,7 +468,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/shelves/](../../services/frontend/src/styles/study/shelves/)
 
 - [index.ts](../../services/frontend/src/styles/study/shelves/index.ts) — Carrega as prateleiras da biblioteca e os cartões de curso.
-- [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Separa as prateleiras pelo ritmo da página, alinha o ícone da área, o nome, a quantidade e **Ver todos** na linha do título e distribui os cartões em três colunas a partir de 1280 px, duas no tablet e uma no celular.
+- [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Separa as prateleiras pelo ritmo da página, alinha o ícone da área, o nome, a quantidade de cursos em etiqueta discreta e **Ver todos** na linha do título e distribui os cartões em três colunas a partir de 1280 px, duas no tablet e uma no celular.
 - [card.css](../../services/frontend/src/styles/study/shelves/card.css) — Desenha o cartão de curso com o ícone grande, o título que cobre o cartão, a descrição em duas linhas, os dados com ícones e a faixa de rodapé com o placar e a indicação, com elevação na passagem e foco no cartão inteiro.
 
 ### [study/sequence/](../../services/frontend/src/styles/study/sequence/)
@@ -489,7 +489,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/training/index.ts) — Carrega as abas das seções e as etapas, as linhas de atividade, as ações da linha e o treino surpresa.
 - [actions.css](../../services/frontend/src/styles/study/training/actions.css) — Define o link sublinhado só ao passar o ponteiro e a caixa de seleção circular da atividade, com alvo de 44 px, a marca verde ao concluir, o foco na caixa inteira e a entrada animada da marca.
-- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Organiza a caixa da etapa e as linhas da lista de verificação, com a caixa de seleção à esquerda, o link que ocupa o resto da linha, o título em tom secundário quando concluído e o rótulo discreto dos grupos.
+- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Desenha a caixa da etapa e as linhas da lista de verificação, com a caixa de seleção à esquerda, o link que ocupa o resto da linha, o título inteiro e, no computador, o tipo, os minutos e a marca no fim da linha; no celular, esses dados descem sob o título.
 - [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do treino surpresa e do bloco da pausa, estica o botão de corrigir no celular e distribui as caixas das estratégias por módulo.
 - [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Ajusta a faixa de abas das seções e desenha os links compactos das etapas sobre um trilho rebaixado, com a etapa aberta em superfície elevada e rolagem no celular.
 
