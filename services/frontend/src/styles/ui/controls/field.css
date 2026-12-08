@@ -39,10 +39,13 @@ textarea {
 }
 
 select {
-  padding-right: var(--space-8);
-  background: var(--sunken) var(--chevron) no-repeat right var(--space-3) center;
+  padding-right: var(--space-10);
+  background:
+    var(--surface) var(--chevron) no-repeat right var(--space-3) center / 16px;
   appearance: none;
   font-weight: 400;
+  text-overflow: ellipsis;
+  cursor: pointer;
 }
 
 select option {

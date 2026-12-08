@@ -71,7 +71,6 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
       - **controls/**
         - [feedback.spec.ts](../../tests/suites/features/navigation/controls/feedback.spec.ts) — Confere que o botão de busca e os links do menu lateral reagem ao ponteiro e à pressão sem deslocamento, com e sem movimento reduzido, e que a alternativa marcada continua distinguível em cores forçadas.
-        - [rows.spec.ts](../../tests/suites/features/navigation/controls/rows.spec.ts) — Confere o alinhamento das linhas de conexão da sincronização no computador e o empilhamento do conteúdo no celular.
         - [shortcuts.spec.ts](../../tests/suites/features/navigation/controls/shortcuts.spec.ts) — Verifica a entrada na barra ou no pé do menu para quem visita, o foco e a seção atual na navegação pessoal, a imagem do atalho de sincronização, sua adaptação à largura e a navegação pela tecla Enter.
         - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada política de acesso do painel reúne a caixa e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
         - **snapshots/**

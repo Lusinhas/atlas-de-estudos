@@ -138,6 +138,10 @@ hr {
   -webkit-line-clamp: 2;
 }
 
+[data-island] {
+  display: contents;
+}
+
 .wrap {
   width: min(var(--page-width), 100% - 2 * var(--page-gutter));
   margin-inline: auto;

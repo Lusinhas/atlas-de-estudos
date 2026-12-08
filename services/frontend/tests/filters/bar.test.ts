@@ -65,8 +65,9 @@ test("guarda o total só para o anúncio e separa a ação de limpar", () => {
   const html = render("?area=matematica", { total: "12 aulas" });
 
   expect(html).toContain('<span hidden="" data-filter-total="true">12 aulas</span>');
-  expect(html).toContain('class="filters-clear" data-clear="active"');
+  expect(html).toMatch(/class="button quiet filters-clear"[^>]*data-clear="active"/);
   expect(html).toMatch(/data-filter-reset="true" data-filter-key="clear"/);
+  expect(html).toMatch(/class="chip filters-reset"[^>]*data-clear="active"/);
 });
 
 test("preserva os parâmetros pedidos no envio sem script", () => {
@@ -74,4 +75,23 @@ test("preserva os parâmetros pedidos no envio sem script", () => {
 
   expect(html).toContain('type="hidden" name="visao" value="lista"');
   expect(html).toContain('href="/aulas?visao=lista"');
+});
+
+test("dispensa a folha numa barra só de busca e mantém a limpeza da busca", () => {
+  const html = render("?busca=modelo", { facets: [] });
+
+  expect(html).not.toContain("filters-sheet");
+  expect(html).not.toContain("Filtros (");
+  expect(html).toMatch(/class="chip filters-reset"[^>]*href="\/aulas"/);
+});
+
+test("escreve as contagens com o separador de milhar brasileiro", () => {
+  const facet = {
+    name: "area",
+    label: "Área",
+    options: [{ value: "matematica", label: "Matemática", count: 12345 }],
+  };
+  const html = render("", { facets: [facet] });
+
+  expect(html).toContain('<span class="filters-count">12.345</span>');
 });
