@@ -79,7 +79,7 @@ void main() {
   } else if (mode > 0.5) {
     gl_FragColor = ground();
   } else if (glyph > 0.5) {
-    gl_FragColor = vec4(vColor, 1.0) * vAccent;
+    gl_FragColor = vec4(ink, 1.0) * vAccent * 0.2;
   } else {
     gl_FragColor = vec4(mix(ink, fill(), shade), 1.0);
   }
