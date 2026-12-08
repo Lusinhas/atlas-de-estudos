@@ -10,6 +10,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 | Alterar a leitura pública | Siga a funcionalidade que forma o resultado e depois a visão D1 em `migrations/`. O banco de questões fica em `bank/`, cursos e treinos em `study/`, redação em `writing/` e descoberta em `library/`. |
 | Trabalhar no caderno ou nas atividades | Use `notebook/` para revisões e pacotes offline, `practice/` para versões e respostas de aferições e simulados, e `vault/` para credenciais, aparelhos e registros cifrados. |
 | Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. As regras de categorias, disciplinas e etapas ficam em `editor/curriculum/`, os ícones em `editor/icon/` e as guardas de vínculo em `editor/relations/`. |
+| Ocultar ou reabrir uma seção do site | A chave e o caminho de cada leitura pública ficam em `sections/section.rs`, a camada que responde `SECTION_HIDDEN` em `sections/guard.rs`, a tabela `site_sections` em `migrations/0124_sections.sql` e as rotas `/api/sections` e `/api/admin/sections` em `sections/http.rs`. A busca, o inventário e o painel leem a visibilidade em `library/`. |
 | Alterar mídia ou transferência do acervo | Use `media/` para a entrega pública, `editor/media/` para o ciclo de vida dos objetos e `archive/` para o manifesto, o planejamento de volumes e a restauração. A execução de uma importação, com categorias provisórias e ícones, fica em `archive/intake/`. |
 | Conferir uma mudança | Use os testes de domínio para regras puras, os testes de banco para migrações e projeções SQL, e a suíte HTTP para percorrer Worker, transporte, armazenamento e autorização juntos. |
 
@@ -55,6 +56,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0121_catalog_reads.sql](../../services/backend/migrations/0121_catalog_reads.sql) — Indexa as leituras de provas, questões e redações e separa as ocorrências adicionais do vínculo principal de cada questão.
   - [0122_usernames.sql](../../services/backend/migrations/0122_usernames.sql) — Acrescenta a identificação opcional de estudante, sua validação e o índice único sem distinção de caixa.
   - [0123_categories.sql](../../services/backend/migrations/0123_categories.sql) — Cria as categorias `areas` com identificador imutável, acrescenta os ícones exclusivos das disciplinas, deriva as categorias das áreas em uso e projeta ícone e categoria em `atlas_area`, `atlas_course`, `atlas_lesson` e `atlas_track`.
+  - [0124_sections.sql](../../services/backend/migrations/0124_sections.sql) — Cria `site_sections` com as seis chaves de seção aceitas por CHECK, a visibilidade e o horário da mudança, e semeia todas as seções como visíveis.
 
 </details>
 
@@ -66,7 +68,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - `application/`
     - [events.rs](../../services/backend/src/application/events.rs) — Recebe eventos HTTP, despacha o roteador e executa as limpezas agendadas de mídia e contadores, com registro restrito de falhas.
     - [mod.rs](../../services/backend/src/application/mod.rs) — Conecta os eventos do Worker e disponibiliza o construtor do roteador da aplicação.
-    - [routing.rs](../../services/backend/src/application/routing.rs) — Combina roteadores de domínio, estado do Worker, resposta de rota ausente e middleware HTTP.
+    - [routing.rs](../../services/backend/src/application/routing.rs) — Combina roteadores de domínio, estado do Worker, resposta de rota ausente e middleware HTTP, com a camada das seções ocultas depois da política de acesso.
   - `contracts/`
     - [mod.rs](../../services/backend/src/contracts/mod.rs) — Reúne os contratos públicos permitidos e registra seus esquemas antes de construir a especificação.
     - `generator/` — Criação e conferência do documento na compilação da API.
@@ -83,13 +85,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [models.rs](../../services/backend/src/contracts/catalog/models.rs) — Define saúde, instituições, assuntos com a categoria, anos e totais por área com nome e ícone.
       - [overview.rs](../../services/backend/src/contracts/catalog/overview.rs) — Define o inventário, os totais, a busca e o painel público.
       - [routes.rs](../../services/backend/src/contracts/catalog/routes.rs) — Registra saúde, inventário, instituições, busca e painel com os parâmetros aceitos.
+      - [sections.rs](../../services/backend/src/contracts/catalog/sections.rs) — Publica `GET /api/sections` sem sessão e o esquema `Sections` com as seis chaves booleanas.
     - `common/`
       - [mod.rs](../../services/backend/src/contracts/common/mod.rs) — Expõe a montagem Utoipa e os auxiliares de campos e operações às famílias de contratos.
       - `document/`
         - [mod.rs](../../services/backend/src/contracts/common/document/mod.rs) — Expõe a montagem do documento e os esquemas de campos reutilizáveis.
         - [contract.rs](../../services/backend/src/contracts/common/document/contract.rs) — Constrói info, componentes, segurança por cookie e itens da especificação usando os modelos do Utoipa.
         - [fields.rs](../../services/backend/src/contracts/common/document/fields.rs) — Cria referências locais, arrays tipados e objetos com campos obrigatórios.
-        - [operation.rs](../../services/backend/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada.
+        - [operation.rs](../../services/backend/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada, dispensa a sessão em saúde e seções e documenta `SECTION_HIDDEN` no 404 das leituras de seções ocultáveis.
       - `operations/`
         - [mod.rs](../../services/backend/src/contracts/common/operations/mod.rs) — Expõe os formatos compartilhados de requisição e parâmetros.
         - [parameters.rs](../../services/backend/src/contracts/common/operations/parameters.rs) — Define consulta, filtros e paginação da coleção.
@@ -165,7 +168,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/src/features/account/mod.rs) — Registra login, sessão atual, saída e troca de senha, e revoga a sessão na saída protegida.
       - `access/`
         - [identity.rs](../../services/backend/src/features/account/access/identity.rs) — Representa a identidade editorial, monta o resumo de sessão e prepara auditoria condicionada a sessão ainda ativa.
-        - [mod.rs](../../services/backend/src/features/account/access/mod.rs) — Valida os cookies de sessão e, em mutações, exige origem válida e o token CSRF vinculado à sessão.
+        - [mod.rs](../../services/backend/src/features/account/access/mod.rs) — Valida os cookies de sessão e, em mutações, exige origem válida e o token CSRF vinculado à sessão. Expõe também o reconhecimento da equipe usado pelas seções ocultas.
         - [origin.rs](../../services/backend/src/features/account/access/origin.rs) — Compara a origem HTTP com `WEB_ORIGIN` ou com a origem do endereço recebido na operação.
       - `password/`
         - [hash.rs](../../services/backend/src/features/account/password/hash.rs) — Confere credenciais existentes com Argon2 e cria hashes com salt aleatório para novas senhas aprovadas.
@@ -318,8 +321,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [login.rs](../../services/backend/src/features/factors/totp/login.rs) — Confirma o código de login e grava atomicamente o passo TOTP para impedir repetição.
         - [secret.rs](../../services/backend/src/features/factors/totp/secret.rs) — Cifra os segredos TOTP com AES-GCM e os vincula à conta antes de persistir.
     - `library/`
-      - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa as questões por banca, ano, área ou assunto, com contagens intermediárias por prova ou assunto e áreas ordenadas pela posição e pelo nome da categoria.
-      - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende busca multirrecurso e consulta de dados para o painel público.
+      - [catalog.rs](../../services/backend/src/features/library/catalog.rs) — Agrupa as questões por banca, ano, área ou assunto, com contagens intermediárias por prova ou assunto e áreas ordenadas pela posição e pelo nome da categoria. Zera os totais das seções ocultas para quem pede.
+      - [dashboard.rs](../../services/backend/src/features/library/dashboard.rs) — Monta o painel público com os destaques e o plano do dia das seções visíveis para quem pede e os totais sem as seções ocultas.
+      - [discovery.rs](../../services/backend/src/features/library/discovery.rs) — Atende a busca multirrecurso e devolve listas vazias nos tipos das seções ocultas, sem consultá-los.
       - [health.rs](../../services/backend/src/features/library/health.rs) — Verifica a configuração básica do D1 e consulta metadados do R2. Marca a dependência indisponível para os logs opcionais.
       - [mod.rs](../../services/backend/src/features/library/mod.rs) — Registra saúde, descoberta, busca, totais do catálogo e instituições.
     - `media/`
@@ -344,6 +348,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [scoring.rs](../../services/backend/src/features/practice/simulations/scoring.rs) — Indexa os gabaritos por questão e revisão e contabiliza os resultados na ordem das respostas.
         - [items.rs](../../services/backend/src/features/practice/simulations/items.rs) — Sorteia questões elegíveis conforme quantidade e filtros e entrega o item com a revisão de correção.
         - [mod.rs](../../services/backend/src/features/practice/simulations/mod.rs) — Expõe sorteio, leitura individual e correção de simulados aos roteadores e testes.
+    - `sections/`
+      - [mod.rs](../../services/backend/src/features/sections/mod.rs) — Registra a consulta pública e a gestão administrativa das seções e expõe a camada de verificação, as chaves e a visibilidade aos outros domínios.
+      - [guard.rs](../../services/backend/src/features/sections/guard.rs) — Aplica a visibilidade às leituras públicas de cada seção e entrega à busca, ao inventário e ao painel a visibilidade de quem pede. Só consulta a sessão quando a seção envolvida está oculta e responde `404 SECTION_HIDDEN` a estudantes e visitantes.
+      - [http.rs](../../services/backend/src/features/sections/http.rs) — Responde `GET /api/sections` sem sessão e com cache curto, lista as seções ao administrador e grava cada mudança efetiva com a guarda de estado e a auditoria `hide` ou `show` no mesmo lote.
+      - [section.rs](../../services/backend/src/features/sections/section.rs) — Fixa as seis chaves e sua ordem, associa cada recurso público às seções donas, reconhece busca, inventário e painel e valida a alteração parcial enviada pelo administrador.
+      - [visibility.rs](../../services/backend/src/features/sections/visibility.rs) — Lê `site_sections`, decide quais leituras ficam abertas, abre todas as seções para a equipe, monta as respostas pública e administrativa e prepara a gravação de uma seção.
     - `study/`
       - [mod.rs](../../services/backend/src/features/study/mod.rs) — Registra biblioteca de aulas e estratégias, detalhes de curso, treinos e treino surpresa.
       - `facets/`
@@ -351,8 +361,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [totals.rs](../../services/backend/src/features/study/facets/totals.rs) — Conta aulas publicadas por categoria, formato e curso, com nome e ícone da categoria e ícone de cada curso.
       - `reading/`
         - [cards.rs](../../services/backend/src/features/study/reading/cards.rs) — Filtra cartões de aulas publicadas, delimita estratégias e calcula a sequência própria delas.
-        - [courses.rs](../../services/backend/src/features/study/reading/courses.rs) — Consulta o curso com ícone e categoria, as aulas dos módulos e vínculos editoriais e calcula vizinhos da etapa ou dos complementos.
-        - [lessons.rs](../../services/backend/src/features/study/reading/lessons.rs) — Resolve aula por endereço ou ID e junta suplemento público, navegação de curso e mídias.
+        - [courses.rs](../../services/backend/src/features/study/reading/courses.rs) — Consulta o curso com ícone e categoria, as aulas dos módulos e vínculos editoriais e calcula vizinhos da etapa ou dos complementos. A rota pública não entrega o curso das estratégias, que pertencem aos treinos.
+        - [lessons.rs](../../services/backend/src/features/study/reading/lessons.rs) — Resolve aula por endereço ou ID e junta suplemento público, navegação de curso e mídias. As rotas de aulas não abrem estratégias e as de estratégias não abrem aulas.
         - [mod.rs](../../services/backend/src/features/study/reading/mod.rs) — Expõe seleção de aulas, montagem de curso e agrupamento de etapas, com o contrato de vizinhos da leitura.
         - [stages.rs](../../services/backend/src/features/study/reading/stages.rs) — Distribui cartões pelas etapas conforme a ordem curricular, preservando a ordem e as aulas complementares.
       - `training/`
@@ -385,6 +395,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 - `tests/`
   - `account/`
     - [rotation.rs](../../services/backend/tests/account/rotation.rs) — Confere que apenas a sessão ativa da conta habilitada autoriza a troca de senha no momento da gravação.
+    - [staff.rs](../../services/backend/tests/account/staff.rs) — Confere que editores e administradores contam como equipe, que estudantes e cargos desconhecidos nunca contam e que a gestão de contas fica com os administradores.
   - `passkey/`
     - [legacy.rs](../../services/backend/tests/passkey/legacy.rs) — Verifica o formato histórico da credencial, a assinatura, o contador e o vínculo com a conta.
     - [credential.rs](../../services/backend/tests/passkey/credential.rs) — Gera uma chave de teste efêmera e assina um desafio novo para cada execução.
@@ -432,7 +443,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [records.rs](../../services/backend/tests/editorial/records.rs) — Testa edição de documentos persistidos e rejeição de tipos ou vínculos inválidos.
     - [sync.rs](../../services/backend/tests/editorial/sync.rs) — Testa equivalência de reenvios cifrados, avanço de revisão e retomada de registros pelo cursor.
   - `http/`
-    - [mod.rs](../../services/backend/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão, edição concorrente e cadastro curricular.
+    - [mod.rs](../../services/backend/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão, edição concorrente, cadastro curricular e seções ocultas.
     - `access/`
       - [mod.rs](../../services/backend/tests/http/access/mod.rs) — Coordena a integração entre conta administrativa, autenticação estudantil e leitura privada.
       - [account.rs](../../services/backend/tests/http/access/account.rs) — Verifica criação administrativa, consulta, desativação, reativação e encerramento de sessão.
@@ -458,16 +469,16 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `openapi/`
       - [mod.rs](../../services/backend/tests/http/openapi/mod.rs) — Lê a referência anônima pelo mesmo transporte usado pelos visitantes.
       - `contract/`
-        - [coverage.rs](../../services/backend/tests/http/openapi/contract/coverage.rs) — Compara a lista permitida de caminhos e métodos públicos com o cabeçalho Allow das rotas Axum.
+        - [coverage.rs](../../services/backend/tests/http/openapi/contract/coverage.rs) — Compara a lista permitida de caminhos e métodos públicos com o cabeçalho Allow das rotas Axum e dispensa a sessão somente em saúde e seções.
         - [mod.rs](../../services/backend/tests/http/openapi/contract/mod.rs) — Reúne a validação estrutural e a conferência das operações publicadas.
-        - [paths.rs](../../services/backend/tests/http/openapi/contract/paths.rs) — Enumera as rotas de leitura e prática autorizadas para publicação.
+        - [paths.rs](../../services/backend/tests/http/openapi/contract/paths.rs) — Enumera as rotas de leitura, prática e visibilidade das seções autorizadas para publicação.
         - [privacy.rs](../../services/backend/tests/http/openapi/contract/privacy.rs) — Percorre dependências do documento e rejeita componentes órfãos, credenciais e referências privadas.
         - [structure.rs](../../services/backend/tests/http/openapi/contract/structure.rs) — Valida o documento OpenAPI 3.1, os parâmetros de caminho e a política de autenticação.
         - [schema.json](../../services/backend/tests/http/openapi/contract/schema.json) — Fornece o metaesquema oficial OpenAPI 3.1 de 23 de novembro de 2025 para verificação local.
         - [LICENSE](../../services/backend/tests/http/openapi/contract/LICENSE) — Preserva a licença Apache do metaesquema fornecido pela OpenAPI Initiative.
       - `samples/`
         - [assessment.rs](../../services/backend/tests/http/openapi/samples/assessment.rs) — Confere a submissão válida e inválida de respostas e a correção devolvida ao estudante.
-        - [listing.rs](../../services/backend/tests/http/openapi/samples/listing.rs) — Compara listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
+        - [listing.rs](../../services/backend/tests/http/openapi/samples/listing.rs) — Compara a visibilidade das seções, listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
         - [media.rs](../../services/backend/tests/http/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
         - [mod.rs](../../services/backend/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
     - `recovery/`
@@ -475,6 +486,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [budget.rs](../../services/backend/tests/http/recovery/budget.rs) — Confere o limite das provas de recuperação e a recusa uniforme de pedidos, consultas e trocas quando falta remetente.
       - [race.rs](../../services/backend/tests/http/recovery/race.rs) — Exercita a concorrência entre dois links e o mesmo passo TOTP e verifica que só uma senha pode vencer.
       - [session.rs](../../services/backend/tests/http/recovery/session.rs) — Confere as sessões antigas e os métodos MFA que a conta preserva após redefinir a senha.
+    - `sections/`
+      - [mod.rs](../../services/backend/tests/http/sections/mod.rs) — Executa os cenários das seções ocultas no modo restrito e no modo aberto e reúne a gravação, a aula de referência e a conferência dos erros.
+      - [admin.rs](../../services/backend/tests/http/sections/admin.rs) — Recusa visitante, estudante e editor, exige CSRF, recusa alterações inválidas, confere a lista inicial e a consulta pública e conta as entradas `hide` e `show` do histórico, sem entrada para um pedido sem mudança.
+      - [boundaries.rs](../../services/backend/tests/http/sections/boundaries.rs) — Mantém a aferição com aulas ou treinos visíveis e o simulado com questões ocultas, recusa com `404 NOT_FOUND` os endereços cruzados entre aulas e estratégias e o curso das estratégias e, no modo aberto, grava com a sessão editorial própria e mantém a seção aberta à conta de estudante com cargo de administrador.
+      - [reads.rs](../../services/backend/tests/http/sections/reads.rs) — Oculta questões e depois todas as seções e recebe `404 SECTION_HIDDEN` como estudante e 200 como editor e administrador nas listagens, nos detalhes, nos conjuntos offline, na aferição e na correção, mantendo abertas as rotas compartilhadas.
+      - [summary.rs](../../services/backend/tests/http/sections/summary.rs) — Confere que a busca, os totais do inventário e o painel omitem as seções ocultas para o estudante e continuam completos para a equipe.
     - `roles/`
       - [mod.rs](../../services/backend/tests/http/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
       - [demotion.rs](../../services/backend/tests/http/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.
@@ -487,5 +504,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de leitura de JSON e escrita nas rotas HTTP.
   - `monitoring/`
     - [incidents.rs](../../services/backend/tests/monitoring/incidents.rs) — Confere que a emissão é opcional e que falhas HTTP e de manutenção contêm apenas os campos esperados.
+  - `sections/`
+    - [mod.rs](../../services/backend/tests/sections/mod.rs) — Reúne os testes internos das seções ocultas e monta a visibilidade a partir das seções escondidas em cada cenário.
+    - [contract.rs](../../services/backend/tests/sections/contract.rs) — Compara o 404 `SECTION_HIDDEN` do OpenAPI com as seções donas de cada caminho e confere a consulta sem sessão, a ordem e a forma das respostas.
+    - [guard.rs](../../services/backend/tests/sections/guard.rs) — Confere a recusa a estudantes, a abertura de todas as seções para a equipe, a aferição compartilhada entre aulas e treinos e a visibilidade entregue à busca.
+    - [section.rs](../../services/backend/tests/sections/section.rs) — Confere as seções donas dos caminhos públicos e as rotas fora da verificação, aceita alterações parciais com as chaves estáveis e recusa chaves desconhecidas, valores não booleanos, objetos vazios e outros campos.
+    - [storage.rs](../../services/backend/tests/sections/storage.rs) — Aplica a migração em SQLite e confere as seções semeadas, a reaplicação sem perder escolhas, as restrições e a leitura de linhas ausentes ou desconhecidas.
 
 </details>

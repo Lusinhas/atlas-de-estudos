@@ -25,7 +25,7 @@ pub(crate) struct Identity {
     pub expires_at: String,
 }
 
-pub(in crate::features::student) async fn lookup(
+pub(crate) async fn lookup(
     db: &Db,
     req: &Request,
     env: &Env,

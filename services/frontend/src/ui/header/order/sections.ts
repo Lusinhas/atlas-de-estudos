@@ -37,12 +37,10 @@ export const notebookTools: readonly Destination[] = [
   ["/caderno/revisao", "Revisão espaçada", "calendar"],
   ["/caderno/erros", "Caderno de erros", "flag"],
   ["/caderno/sem-rede", "Estudar sem rede", "download"],
-  ["/sincronizar", "Sincronizar aparelhos", "devices"],
 ];
 
 export const personal: readonly Destination[] = [
   ["/caderno", "Meu caderno", "notebook"],
-  ["/sincronizar", "Sincronizar aparelhos", "devices"],
   ["/admin", "Área editorial", "edit"],
 ];
 
@@ -71,4 +69,13 @@ export function closest(path: string, hrefs: readonly string[]) {
   const matches = hrefs.filter((href) => href !== "/" && exact(href));
 
   return matches.sort((left, right) => right.length - left.length)[0];
+}
+
+const sectionHrefs = sections.flatMap(({ href, children = [] }) => [
+  href,
+  ...children.map(([child]) => child),
+]);
+
+export function currentSection(path: string) {
+  return path === "/" ? "/" : closest(path, sectionHrefs);
 }

@@ -7,7 +7,7 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
 - [mod.rs](../../services/backend/src/features/student/mod.rs) — Registra as operações de login, consulta de sessão e saída do estudante.
 - **policy/**
   - [mod.rs](../../services/backend/src/features/student/policy/mod.rs) — Lê as políticas do D1 e de ambiente. Aplica limites por ação e endereço de rede, com contador adicional por conta quando a operação recebe um e-mail.
-  - [access.rs](../../services/backend/src/features/student/policy/access.rs) — Aplica a política efetiva do acervo e impede que caches compartilhem respostas privadas.
+  - [access.rs](../../services/backend/src/features/student/policy/access.rs) — Aplica a política efetiva do acervo e impede que caches compartilhem respostas privadas. Deixa `/api/sections` aberta a visitantes para a navegação.
   - [fields.rs](../../services/backend/src/features/student/policy/fields.rs) — Valida a forma do endereço de e-mail e a normaliza para cadastro e autenticação.
 - **profile/**
   - [mod.rs](../../services/backend/src/features/student/profile/mod.rs) — Grava o nome da própria conta e revalida a sessão no momento da alteração.
@@ -15,7 +15,7 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
 - **session/**
   - [mod.rs](../../services/backend/src/features/student/session/mod.rs) — Expõe as operações de identificação, emissão e promoção de sessões aos módulos que delas precisam.
   - [cookies.rs](../../services/backend/src/features/student/session/cookies.rs) — Lê o identificador opaco da sessão e escreve o cookie com proteção de transporte e de acesso pelo navegador.
-  - [identity.rs](../../services/backend/src/features/student/session/identity.rs) — Consulta a sessão, verifica sua fase e confere de novo a senha para operações sensíveis.
+  - [identity.rs](../../services/backend/src/features/student/session/identity.rs) — Consulta a sessão, verifica sua fase e confere de novo a senha para operações sensíveis. A consulta também serve ao reconhecimento da equipe nas seções ocultas.
   - [issue.rs](../../services/backend/src/features/student/session/issue.rs) — Vincula a sessão ao estado atual de senha e fatores e troca sua credencial ao concluir a segunda etapa.
 - **signin/**
   - [mod.rs](../../services/backend/src/features/student/signin/mod.rs) — Agrupa a autenticação por senha e a leitura do estado da sessão.
@@ -32,4 +32,4 @@ Trate mudanças de identidade como alterações de segurança. Confira o acesso 
 
 ## Identidade editorial compartilhada
 
-- [delegated.rs](../../services/backend/src/features/account/access/delegated.rs) — Valida a sessão de estudante com cargo editorial, exige CSRF nas gravações e revalida a autorização no mesmo lote da auditoria. No modo público, preserva a sessão editorial independente.
+- [delegated.rs](../../services/backend/src/features/account/access/delegated.rs) — Valida a sessão de estudante com cargo editorial, exige CSRF nas gravações e revalida a autorização no mesmo lote da auditoria. No modo público, preserva a sessão editorial independente. Reconhece como equipe, nos dois modos, a sessão completa de estudante com cargo de editor ou administrador, que abre as seções ocultas.

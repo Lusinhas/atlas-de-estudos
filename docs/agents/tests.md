@@ -70,17 +70,17 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **navigation/**
 
       - **controls/**
-        - [feedback.spec.ts](../../tests/suites/features/navigation/controls/feedback.spec.ts) — Confere que o botão de busca e os links do rodapé reagem ao ponteiro e à pressão sem deslocamento, com e sem movimento reduzido, e que a alternativa marcada continua distinguível em cores forçadas.
+        - [feedback.spec.ts](../../tests/suites/features/navigation/controls/feedback.spec.ts) — Confere que o botão de busca e os links do menu lateral reagem ao ponteiro e à pressão sem deslocamento, com e sem movimento reduzido, e que a alternativa marcada continua distinguível em cores forçadas.
         - [rows.spec.ts](../../tests/suites/features/navigation/controls/rows.spec.ts) — Confere o alinhamento das linhas de conexão da sincronização no computador e o empilhamento do conteúdo no celular.
-        - [shortcuts.spec.ts](../../tests/suites/features/navigation/controls/shortcuts.spec.ts) — Verifica o foco e a seção atual em vídeo invertido na navegação pessoal, a imagem do atalho de sincronização, sua adaptação à largura e a navegação pela tecla Enter.
+        - [shortcuts.spec.ts](../../tests/suites/features/navigation/controls/shortcuts.spec.ts) — Verifica a entrada na barra ou no pé do menu para quem visita, o foco e a seção atual na navegação pessoal, a imagem do atalho de sincronização, sua adaptação à largura e a navegação pela tecla Enter.
         - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada política de acesso do painel reúne a caixa e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
         - **snapshots/**
           - **celular/**
-            - [sincronizar.png](../../tests/suites/features/navigation/controls/snapshots/celular/sincronizar.png) — Registra o atalho de sincronização no celular.
+            - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/celular/caderno.png) — Registra o atalho do caderno no celular.
           - **computador/**
-            - [sincronizar.png](../../tests/suites/features/navigation/controls/snapshots/computador/sincronizar.png) — Registra o atalho de sincronização no computador.
+            - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/computador/caderno.png) — Registra o atalho do caderno no computador.
       - **frame/**
-        - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
+        - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
         - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.
       - **motion/**
         - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere que a seleção das áreas editoriais desliza só na página de origem e muda sem deslizar com movimento reduzido.

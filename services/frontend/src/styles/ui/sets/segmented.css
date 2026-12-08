@@ -61,9 +61,10 @@
 .segmented > :where(a, button)[aria-current],
 .segmented > :where(a, button)[aria-pressed="true"],
 .segmented > :where(a, button)[aria-selected="true"] {
-  border-color: var(--select);
-  background: var(--select);
-  color: var(--select-ink);
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
   box-shadow: var(--depth-key);
 }
 

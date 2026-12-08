@@ -33,8 +33,3 @@
 .brand:hover {
   color: var(--link);
 }
-
-.site-footer .brand-name {
-  font-size: var(--size-lead);
-  font-weight: var(--weight-display);
-}

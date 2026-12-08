@@ -1,6 +1,5 @@
 import { StyleSheets } from "~/application/server/head";
 import { Icon, PageHeader } from "~/ui/elements";
-import { Footer } from "~/ui/footer";
 import { Header } from "~/ui/header";
 import { Crumb } from "~/ui/page";
 
@@ -31,11 +30,19 @@ export function Layout({ restricted }: { restricted: boolean }) {
           Ir para o conteúdo
         </a>
         <div id="atlas">
-          <Header url={address} editorial={!restricted} signedIn={restricted} />
+          <Header
+            url={address}
+            viewer={{
+              signedIn: restricted,
+              staff: false,
+              editorial: !restricted,
+              restricted,
+              registration: false,
+            }}
+          />
           <main id="conteudo" tabIndex={-1}>
             <Reference />
           </main>
-          <Footer path={address.pathname} />
         </div>
       </body>
     </html>

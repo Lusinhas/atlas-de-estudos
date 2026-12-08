@@ -283,6 +283,26 @@ Verificação direcionada. Os testes de unidade cobrem as regras de campo, a lis
 - [Seletor, ícone e formulário no frontend](../../services/frontend/tests/disciplines/)
 - [Jornadas editoriais no navegador](../../tests/suites/features/disciplines/editor/)
 
+## Seções ocultas
+
+O administrador escolhe quais seções do site ficam visíveis aos estudantes: aulas, questões, provas, simulados, redações e treinos. A gravação usa a mesma autorização das políticas de acesso, confere no lote que a seção ainda está no estado lido e registra `hide` ou `show` no histórico. Depois da política de acesso, uma única camada associa cada leitura pública à sua seção pelo caminho e responde `404 SECTION_HIDDEN` a estudantes e visitantes. A busca, o inventário e o painel recebem a visibilidade de quem pede, devolvem listas vazias e zeram os totais das seções ocultas. Uma sessão completa de estudante com cargo de editor ou administrador vê todas as seções. O conteúdo de uma seção oculta continua funcionando dentro de uma seção visível, como as questões do simulado e as aferições usadas pelos treinos.
+
+- [Chaves e caminhos das seções](../../services/backend/src/features/sections/section.rs)
+- [Camada de verificação](../../services/backend/src/features/sections/guard.rs)
+- [Consulta pública e gestão administrativa](../../services/backend/src/features/sections/http.rs)
+- [Visibilidade persistida e regras de acesso](../../services/backend/src/features/sections/visibility.rs)
+- [Reconhecimento da equipe](../../services/backend/src/features/account/access/delegated.rs)
+- [Tabela das seções](../../services/backend/migrations/0124_sections.sql)
+- [Busca sem os tipos ocultos](../../services/backend/src/features/library/discovery.rs)
+
+`GET /api/sections` responde sem sessão para que a navegação conheça as seções disponíveis antes do login. A gestão fica em `GET` e `PATCH /api/admin/sections`, fora do documento OpenAPI distribuído.
+
+Verificação direcionada. Os testes internos cobrem a validação da alteração, as seções donas de cada caminho, a abertura para a equipe, a aferição compartilhada, a migração e o 404 documentado no OpenAPI. A suíte HTTP oculta e reabre seções como estudante, editor e administrador, nos modos restrito e aberto, e confere a busca, os totais, o painel e o histórico.
+
+- [Testes internos das seções](../../services/backend/tests/sections/)
+- [Regra de cargo da equipe](../../services/backend/tests/account/staff.rs)
+- [Contratos HTTP das seções](../../services/backend/tests/http/sections/)
+
 ## Saúde e observabilidade opcional
 
 A rota de saúde auxilia a inicialização do ambiente local e as verificações do serviço. O Worker do backend atribui um identificador à requisição para correlação. Com monitoramento ativado na instalação, a aplicação registra falhas internas por categoria e status. Para falhas HTTP, o evento inclui também o identificador da requisição. Erros da tarefa agendada de manutenção usam a categoria correspondente. O evento de aplicação omite corpos, cookies, URLs e detalhes brutos do provedor.

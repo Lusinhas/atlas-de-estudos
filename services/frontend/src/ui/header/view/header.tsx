@@ -1,21 +1,22 @@
 import { Finder } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
 import { Icon } from "~/ui/elements";
-import { Account, Links } from "./links";
-import { Side } from "./side";
+import { Side, type Viewer } from "~/ui/header/side";
+import type { SettingsMenu } from "~/ui/settings";
+import { Links } from "./links";
 import { Connection, Preferences } from "./status";
 
 interface HeaderProps {
   url: URL;
-  editorial?: boolean;
-  signedIn?: boolean;
+  viewer: Viewer;
   collapsed?: boolean;
+  settings?: SettingsMenu;
 }
 
 export function Header(props: HeaderProps) {
-  const { url, editorial = true, signedIn = false } = props;
+  const { url, viewer } = props;
   const path = url.pathname;
-  const account = signedIn ? "account" : "login";
+  const account = viewer.signedIn ? "account" : "login";
 
   return (
     <>
@@ -24,11 +25,23 @@ export function Header(props: HeaderProps) {
           <div className="mast-start">
             <button
               type="button"
-              className="mast-icon side-drawer"
-              popoverTarget="secoes"
+              className="mast-icon side-collapse"
+              aria-controls="secoes"
+              aria-expanded={!props.collapsed}
+              aria-label="Recolher menu"
+              data-tip="Recolher menu"
+              data-side-toggle=""
             >
               <Icon name="menu" size={20} />
-              <span className="mast-icon-label">Menu</span>
+            </button>
+            <button
+              type="button"
+              className="mast-icon side-drawer"
+              popoverTarget="secoes"
+              aria-label="Abrir menu"
+              data-tip="Abrir menu"
+            >
+              <Icon name="menu" size={20} />
             </button>
             <Brand />
           </div>
@@ -52,17 +65,11 @@ export function Header(props: HeaderProps) {
             >
               <Links path={path} account={account} />
             </nav>
-            <Preferences />
-            <Account path={path} account={account} editorial={editorial} />
+            {!viewer.signedIn && <Preferences />}
           </div>
         </div>
       </header>
-      <Side
-        path={path}
-        account={account}
-        editorial={editorial}
-        collapsed={!!props.collapsed}
-      />
+      <Side path={path} viewer={viewer} settings={props.settings} />
     </>
   );
 }

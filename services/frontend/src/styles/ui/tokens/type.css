@@ -23,7 +23,7 @@
   --leading-ui: 1.45;
   --leading-read: 1.7;
   --tracking-label: 0.02em;
-  --tracking-display: -0.025em;
+  --tracking-display: min(0px, calc(0.6px - 0.031em));
   --weight-medium: 500;
   --weight-strong: 600;
   --weight-display: 560;

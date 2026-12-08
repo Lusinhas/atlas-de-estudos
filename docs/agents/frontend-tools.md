@@ -103,6 +103,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas e que apagar a data de publicação gera um valor nulo explícito.
 - [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais usadas pelas operações de escrita do painel e a recusa de redirecionamento na requisição.
 
+### [tests/filters/](../../services/frontend/tests/filters/)
+
+- [links.test.ts](../../services/frontend/tests/filters/links.test.ts) — Confere os endereços das opções com a consulta inteira, a alternância dos filtros múltiplos, os filtros aplicados com o link de remoção e a limpeza que preserva os outros parâmetros.
+- [bar.test.ts](../../services/frontend/tests/filters/bar.test.ts) — Renderiza a barra de filtros e verifica os menus de links sem botão de busca, o valor escolhido com o botão de remover, a busca nas listas longas, **Mais filtros** e os parâmetros preservados no envio sem JavaScript.
+
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
 
@@ -143,19 +148,25 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/scene/shapes/](../../services/frontend/tests/scene/shapes/)
 
-- [geometry.test.ts](../../services/frontend/tests/scene/shapes/geometry.test.ts) — Verifica caixas, sólidos de revolução, tubos em arco e a esfera subdividida com faces voltadas para fora, a rotação das peças, o posicionamento em referencial girado e inclinado, as direções do icosaedro e a inscrição da malha na esfera unitária.
-- [models.test.ts](../../services/frontend/tests/scene/shapes/models.test.ts) — Fixa a lista das 26 chaves gravadas e seus nomes em português, constrói cada modelo e confere a esfera unitária, as normais, o orçamento de triângulos, os tons da paleta, a recusa de nomes desconhecidos e o reaproveitamento das malhas.
-- [palette.test.ts](../../services/frontend/tests/scene/shapes/palette.test.ts) — Lê cores em hexadecimal, `rgb()` e `color(srgb)`, usa um cinza neutro para valores desconhecidos e monta as dezesseis posições da paleta a partir dos tokens.
+- [geometry.test.ts](../../services/frontend/tests/scene/shapes/geometry.test.ts) — Verifica a inscrição da malha e dos traços na esfera unitária, as normais de contorno ponderadas pelo ângulo de cada vértice, o peso guardado pelas linhas de detalhe e o posicionamento em referencial girado e inclinado.
+- [solids.test.ts](../../services/frontend/tests/scene/shapes/solids.test.ts) — Verifica caixas com doze arestas de tinta, o bloco de folhas com linhas finas, sólidos de revolução lisos com quinas vivas, tubos em arco, o giro do torno em outro eixo e a esfera lisa com contornos só entre cores.
+- [models.test.ts](../../services/frontend/tests/scene/shapes/models.test.ts) — Fixa a lista das 26 chaves gravadas e seus nomes em português, constrói cada modelo e confere a esfera unitária, as normais e os contornos, o orçamento de triângulos, os traços de tinta, os materiais da paleta, a recusa de nomes desconhecidos e o reaproveitamento das malhas.
+- [palette.test.ts](../../services/frontend/tests/scene/shapes/palette.test.ts) — Lê cores em hexadecimal, `rgb()` e `color(srgb)`, usa um cinza neutro para valores desconhecidos e monta papel, aguada, tinta, destaque e tom claro a partir dos tokens.
 
 #### [tests/scene/frames/](../../services/frontend/tests/scene/frames/)
 
-- [motion.test.ts](../../services/frontend/tests/scene/frames/motion.test.ts) — Confere o limite de 30 quadros por segundo, o avanço do tempo sem saltos e o quadro parado da pausa global e do movimento reduzido.
-- [camera.test.ts](../../services/frontend/tests/scene/frames/camera.test.ts) — Verifica as predefinições de órbita, chão, balanço e distância, os giros de 20 e de 10 graus por segundo, as cópias menores e mais escuras e o enquadramento da faixa, da abertura e dos ícones.
-- [settings.test.ts](../../services/frontend/tests/scene/frames/settings.test.ts) — Verifica os padrões de cada predefinição e o grão dos ícones pequenos, os atributos do HTML que registram as escolhas, a resolução calculada pela caixa desenhada e o plano do chão encostado no ponto mais baixo.
+- [motion.test.ts](../../services/frontend/tests/scene/frames/motion.test.ts) — Confere as predefinições de órbita, chão, balanço e enquadramento, os giros de 20 e de 10 graus por segundo, o limite de 30 quadros por segundo, o avanço do tempo sem saltos e o quadro parado da pausa global e do movimento reduzido.
+- [camera.test.ts](../../services/frontend/tests/scene/frames/camera.test.ts) — Projeta os 26 ícones parados e confere a margem de 11% em cada lado, o preenchimento e a centralização, a pilha da abertura sem cortes em toda a volta e a faixa com as órbitas dentro do quadro.
+- [settings.test.ts](../../services/frontend/tests/scene/frames/settings.test.ts) — Verifica os padrões de cada predefinição, os atributos do HTML que registram as escolhas, a resolução pela caixa, pela densidade e pelo limite de pixels, a sombra hachurada encostada no ponto mais baixo e o traço mais grosso, sem detalhes e com menos hachura dos ícones pequenos.
 
 ### [tests/search/](../../services/frontend/tests/search/)
 
 - [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título e a apresentação de créditos e fórmulas dentro do link de uma questão.
+
+### [tests/settings/](../../services/frontend/tests/settings/)
+
+- [nav.test.ts](../../services/frontend/tests/settings/nav.test.ts) — Confere a escolha do item aberto, o filtro sem acentos e por palavras-chave e o desenho do menu de configurações com a busca escondida até a hidratação.
+- [shell.test.ts](../../services/frontend/tests/settings/shell.test.ts) — Renderiza o menu lateral e verifica a conta fixa no pé com o menu, a área editorial da equipe, a saída para a tela certa, a entrada de quem visita e a troca das seções pelo menu de configurações.
 
 ### [tests/study/](../../services/frontend/tests/study/)
 

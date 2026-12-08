@@ -30,8 +30,10 @@ export function enhanceMenu() {
 }
 
 function focusInside(sheet: HTMLElement) {
+  const field =
+    sheet.id === "secoes" ? null : sheet.querySelector<HTMLElement>("input");
   const target =
-    sheet.querySelector<HTMLElement>("input:not([type='hidden'])") ??
+    field ??
     sheet.querySelector<HTMLElement>("a[aria-current]") ??
     sheet.querySelector<HTMLElement>("a[href], button");
 

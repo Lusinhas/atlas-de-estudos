@@ -15,8 +15,7 @@
   display: grid;
   grid-template:
     "bar bar" auto
-    "side main" 1fr
-    "side foot" auto / var(--side) minmax(0, 1fr);
+    "side main" 1fr / var(--side) minmax(0, 1fr);
   transition: grid-template-columns var(--duration-slow) var(--ease-snap);
 }
 
@@ -31,10 +30,6 @@
 #atlas > main {
   grid-area: main;
   overflow-x: clip;
-}
-
-#atlas > .site-footer {
-  grid-area: foot;
 }
 
 :root[data-motion="paused"] #atlas,
@@ -57,13 +52,22 @@
   #atlas:has(> .mast:not(.mast-public)) {
     grid-template:
       "bar" auto
-      "main" 1fr
-      "foot" auto / minmax(0, 1fr);
+      "main" 1fr / minmax(0, 1fr);
   }
 }
 
 .page {
-  padding-block: var(--space-6) var(--space-4);
+  padding-block: var(--gap-page) var(--space-8);
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding-bottom: var(--space-6);
+  }
+}
+
+#atlas > main > :last-child {
+  margin-bottom: 0;
 }
 
 .crumb {

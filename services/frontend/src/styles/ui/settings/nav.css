@@ -1,0 +1,65 @@
+.settings-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.settings-back {
+  margin-bottom: var(--space-1);
+}
+
+.settings-context {
+  overflow: hidden;
+  padding: 0 var(--space-3);
+  color: var(--text-faint);
+  font: var(--size-small) / 1.4 var(--font-ui);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.settings-find {
+  position: relative;
+  display: flex;
+  margin: var(--space-1) 0;
+}
+
+.settings-find > .icon {
+  position: absolute;
+  inset: 0 auto 0 var(--space-3);
+  margin-block: auto;
+  color: var(--text-faint);
+  pointer-events: none;
+}
+
+.settings-find > input {
+  flex: 1;
+  width: 100%;
+  min-height: 36px;
+  padding-inline-start: calc(var(--space-4) + var(--space-5));
+  font-size: var(--size-label);
+}
+
+.settings-group {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.settings-group > .menu-label {
+  padding: var(--space-2) var(--space-3) var(--space-1);
+}
+
+.settings-none {
+  padding: var(--space-3);
+  color: var(--text-faint);
+  font-size: var(--size-label);
+}
+
+@container side (width < 120px) {
+  .settings-context,
+  .settings-find,
+  .settings-none {
+    display: none;
+  }
+}

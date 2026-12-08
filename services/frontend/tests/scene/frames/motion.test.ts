@@ -1,5 +1,18 @@
 import { expect, test } from "bun:test";
-import { advance, due, interval, paused, wanted } from "~/ui/scene/motion";
+import {
+  advance,
+  due,
+  type Framing,
+  interval,
+  Orbit,
+  paused,
+  rig,
+  wanted,
+} from "~/ui/scene/motion";
+
+const band: Framing = { preset: "band", still: false, orbit: true, floor: false };
+const hero: Framing = { preset: "hero", still: false, orbit: false, floor: true };
+const icon: Framing = { preset: "band", still: true, orbit: false, floor: true };
 
 function drawnPerSecond(hertz: number) {
   const period = 1000 / hertz;
@@ -18,7 +31,39 @@ function drawnPerSecond(hertz: number) {
   return drawn;
 }
 
-test("limita o desenho a 30 quadros por segundo em telas de qualquer frequência", () => {
+test("cada predefinição escolhe órbitas, chão, balanço e enquadramento", () => {
+  expect(rig(band)).toMatchObject({ satellites: true, sway: 1, fit: false });
+  expect(rig(hero)).toMatchObject({ floor: true, rate: 0.175, fit: true });
+  expect(rig(icon)).toMatchObject({
+    satellites: false,
+    rate: 0,
+    still: true,
+    fit: true,
+  });
+  expect(rig({ ...band, orbit: false }).distance).toBeLessThan(rig(band).distance);
+  expect(rig({ ...band, floor: true }).sway).toBe(0);
+});
+
+test("o objeto gira cerca de 20 graus por segundo na faixa e 10 na abertura", () => {
+  for (const [framing, rate] of [
+    [band, 0.35],
+    [hero, 0.175],
+  ] as const) {
+    const orbit = new Orbit(rig(framing));
+
+    orbit.update(0);
+
+    const start = Math.atan2(orbit.matrices[0][8], orbit.matrices[0][10]);
+
+    orbit.update(1);
+    expect(Math.atan2(orbit.matrices[0][8], orbit.matrices[0][10]) - start).toBeCloseTo(
+      rate,
+      1,
+    );
+  }
+});
+
+test("limita o desenho a 30 quadros por segundo em qualquer frequência de tela", () => {
   expect(interval).toBeCloseTo(1000 / 30, 6);
   expect(drawnPerSecond(60)).toBe(30);
   expect(drawnPerSecond(90)).toBe(30);
