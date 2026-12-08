@@ -57,10 +57,10 @@ describe("pesquisa no catálogo", () => {
     const legacy = render(address("/aulas?tipos=exam"));
 
     expect(legacy).toBe(render(address("/aulas?formato=exam")));
-    expect(legacy).toContain(
-      '<option value="exam" selected="">Problemas de prova</option>',
-    );
-    expect(legacy).toContain("Nenhuma aula encontrada. Experimente outro tema.");
+    expect(legacy).toContain("Formato: <strong>Problemas de prova</strong>");
+    expect(legacy).toContain('name="formato" checked="" value="exam"');
+    expect(legacy).not.toContain("tipos=");
+    expect(legacy).toContain("Nenhuma aula encontrada com esses filtros.");
     expect(render(address("/aulas?formato=&tipos=exam"))).toContain(
       "Cursos por disciplina",
     );

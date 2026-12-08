@@ -8,14 +8,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-.st-led {
-  flex: none;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--line-strong);
-}
-
 .st-line {
   display: flex;
   flex-wrap: wrap;

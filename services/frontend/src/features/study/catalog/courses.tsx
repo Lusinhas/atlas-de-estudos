@@ -1,6 +1,6 @@
 import { useId } from "react";
 import { type AreaFacet, amount, type Course, groups } from "~/features/study/course";
-import { Blank, CatalogItem, CourseIcon } from "~/features/study/layout";
+import { Blank, CatalogItem, CourseIcon, type Datum } from "~/features/study/layout";
 import { CourseProgress } from "~/features/study/progress";
 import { courseLink } from "~/features/study/routing";
 import { Emblem } from "~/ui/emblem";
@@ -39,19 +39,22 @@ export function Courses({ courses, areas, scoped }: Props) {
 
 function Shelf({ label, area, courses }: ShelfProps) {
   const id = useId();
+  const [first] = courses;
+  const single = courses.length === 1 && first.title === label;
+  const sources = [area?.icon, first.category?.icon];
 
   return (
     <section className="sheet st-shelf" aria-labelledby={id}>
       <header className="sheet-head">
         <h2 id={id}>
           <Emblem
-            sources={[area?.icon, courses[0].category?.icon]}
-            size={24}
+            sources={single ? [first.icon, ...sources] : sources}
+            size={28}
             decorative
           />
           {label}
         </h2>
-        <p className="st-facts">{amount(courses.length, "curso", "cursos")}</p>
+        <p>{amount(courses.length, "curso", "cursos")}</p>
       </header>
       <ul className="st-items">
         {courses.map((course) => (
@@ -62,13 +65,8 @@ function Shelf({ label, area, courses }: ShelfProps) {
               description={course.description?.trim()}
               icon={<CourseIcon course={course} size={48} />}
               facts={facts(course)}
-              action={
-                <CourseProgress
-                  slug={course.slug}
-                  total={course.count ?? 0}
-                  href={courseLink(course.slug)}
-                />
-              }
+              status={<CourseProgress slug={course.slug} total={course.count ?? 0} />}
+              named={!single}
             />
           </li>
         ))}
@@ -97,11 +95,11 @@ function rank(order: string[], area: string) {
   return index < 0 ? order.length : index;
 }
 
-function facts(course: Course): [string, string][] {
-  const items: [string, string][] = [["Aulas", String(course.count ?? 0)]];
+function facts(course: Course): Datum[] {
+  const items: Datum[] = [["Aulas", course.count ?? 0, "lesson"]];
 
   if (course.stageCount) {
-    items.unshift(["Etapas", String(course.stageCount)]);
+    items.unshift(["Etapas", course.stageCount, "list"]);
   }
 
   return items;

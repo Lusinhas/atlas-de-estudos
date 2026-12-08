@@ -1,7 +1,7 @@
 import { amount, type Course } from "~/features/study/course";
 import { Blank, CatalogItem, CourseIcon } from "~/features/study/layout";
+import { TrackProgress } from "~/features/study/progress";
 import { places } from "~/features/study/routing";
-import { Icon } from "~/ui/elements";
 import { PageHeader } from "~/ui/page";
 import { descriptions } from "./copy";
 import { Sections } from "./tabs";
@@ -16,7 +16,7 @@ export function Training({ items }: { items: Course[] }) {
       <section className="sheet st-shelf" aria-labelledby="treinos-por-disciplina">
         <header className="sheet-head">
           <h2 id="treinos-por-disciplina">Treinos por disciplina</h2>
-          <p className="st-facts">{amount(items.length, "trilha", "trilhas")}</p>
+          <p>{amount(items.length, "trilha", "trilhas")}</p>
         </header>
         {items.length ? (
           <Tracks items={items} />
@@ -39,15 +39,10 @@ function Tracks({ items }: { items: Course[] }) {
             description={descriptions[track.slug] ?? track.description?.trim()}
             icon={<CourseIcon course={track} size={48} />}
             facts={[
-              ["Etapas", String(track.stageCount ?? 0)],
-              ["Atividades", String(track.itemCount ?? 0)],
+              ["Etapas", track.stageCount ?? 0, "list"],
+              ["Atividades", track.itemCount ?? 0, "track"],
             ]}
-            action={
-              <a className="button small" href={`/treinos/${track.slug}`}>
-                Abrir treino
-                <Icon name="arrow" size={16} />
-              </a>
-            }
+            status={<TrackProgress slug={track.slug} total={track.itemCount ?? 0} />}
           />
         </li>
       ))}

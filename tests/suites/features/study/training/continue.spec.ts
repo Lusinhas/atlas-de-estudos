@@ -37,6 +37,15 @@ test("o treino indica como continuar e conta o progresso de cada etapa", async (
     head.getByRole("link", { name: "Escolher outro treino" }),
   ).toHaveAttribute("href", "/treinos");
   await expect(current).toHaveAttribute("data-done", "true");
+
+  await page.goto(`${site.origin}/treinos`);
+  const row = page
+    .getByRole("region", { name: "Treinos por disciplina" })
+    .locator(".st-item");
+  await expect(
+    row.getByRole("progressbar", { name: "Atividades concluídas" }),
+  ).toHaveAttribute("value", "2");
+  await expect(row.locator(".st-item-cue")).toHaveText("Rever");
 });
 
 test("as seções dos treinos trocam pela faixa de abas", async ({ page, site }) => {
@@ -48,14 +57,12 @@ test("as seções dos treinos trocam pela faixa de abas", async ({ page, site })
   const catalog = page.getByRole("region", { name: "Treinos por disciplina" });
 
   await expect(tracks).toHaveAttribute("aria-current", "page");
+  await expect(catalog.getByRole("link")).toHaveCount(1);
   await expect(catalog.getByRole("link", { name: "Matemática" })).toHaveAttribute(
     "href",
     "/treinos/matematica",
   );
-  await expect(catalog.getByRole("link", { name: "Abrir treino" })).toHaveAttribute(
-    "href",
-    "/treinos/matematica",
-  );
+  await expect(catalog.locator(".st-item-cue")).toHaveText("Começar");
   await strategies.click();
   await expect(page).toHaveURL(/\/treinos\/estrategias$/);
   await expect(

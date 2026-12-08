@@ -1,92 +1,84 @@
-import { type Collection, kinds } from "~/features/study/course";
-import { clearState } from "~/ui/catalog/query";
-import { Icon } from "~/ui/elements";
-import { Areas } from "./areas";
+import { type Collection, formats } from "~/features/study/course";
+import { libraryFilters } from "~/features/study/routing";
+import { type Facet, FilterBar, values } from "~/ui/filters";
 
 type Facets = Collection["facets"];
-type Field = [title: string, name: string, empty: string, options: [string, string][]];
 
 interface Props {
   url: URL;
-  params: URLSearchParams;
   facets: Facets;
-  area: string;
+  total: string;
 }
 
-interface ChoiceProps {
-  field: Field;
-  value: string;
-}
-
-const names = ["busca", "area", "curso", "formato"];
-
-export function Filter({ url, params, facets, area }: Props) {
-  const known = facets.areas.some((facet) => !!area && facet.area === area);
+export function Filter({ url, facets, total }: Props) {
+  const address = known(url, facets);
 
   return (
-    <form action="/aulas" className="strip st-filter" data-filters data-catalog-filter>
-      <Search value={params.get("busca") ?? ""} />
-      {fields(facets).map((field) => (
-        <Choice key={field[1]} field={field} value={params.get(field[1]) ?? ""} />
-      ))}
-      {known && <input type="hidden" name="area" value={area} />}
-      <a className="button quiet" href="/aulas" data-clear={clearState(params, names)}>
-        <Icon name="close" size={16} />
-        Limpar filtros
-      </a>
-      <Areas url={url} facets={facets} active={area} />
-    </form>
+    <FilterBar
+      id="aulas"
+      action="/aulas"
+      url={address}
+      label="Filtrar aulas"
+      placeholder="Tema ou título da aula"
+      facets={[areas(facets), courses(facets, address), kinds(facets)]}
+      total={total}
+    />
   );
 }
 
-function Search({ value }: { value: string }) {
-  return (
-    <div className="st-search">
-      <label className="strip-field">
-        <span>Pesquisar</span>
-        <input
-          type="search"
-          name="busca"
-          placeholder="Tema ou título da aula"
-          defaultValue={value}
-        />
-      </label>
-      <button type="submit" className="button primary">
-        <Icon name="search" size={16} />
-        <span>Buscar aulas</span>
-      </button>
-    </div>
-  );
+function known(url: URL, facets: Facets) {
+  const address = new URL(url);
+  address.search = libraryFilters(url).toString();
+  const choices: Record<string, string[]> = {
+    area: facets.areas.map((facet) => facet.area),
+    curso: facets.courses.map((course) => course.slug),
+    formato: facets.kinds.map((facet) => facet.kind),
+  };
+
+  for (const [name, list] of Object.entries(choices)) {
+    const kept = values(address, name).filter((value) => list.includes(value));
+    address.searchParams.delete(name);
+
+    if (kept.length) {
+      address.searchParams.set(name, kept.join(","));
+    }
+  }
+
+  return address;
 }
 
-function fields(facets: Facets): Field[] {
-  const courses = facets.courses.map(({ slug, title }): [string, string] => [
-    slug,
-    title,
-  ]);
-  const formats = facets.kinds.map(({ kind }): [string, string] => [
-    kind,
-    kinds[kind] ?? kind,
-  ]);
+function areas(facets: Facets): Facet {
+  const options = facets.areas
+    .filter((facet) => facet.area)
+    .map((facet) => ({
+      value: facet.area,
+      label: facet.name || facet.area,
+      count: facet.count,
+    }));
 
-  return [
-    ["Disciplina", "curso", "Todas as disciplinas", courses],
-    ["Formato", "formato", "Todos os formatos", formats],
-  ];
+  return { name: "area", label: "Área", all: "Todas as áreas", options };
 }
 
-function Choice({ field: [title, name, empty, options], value }: ChoiceProps) {
-  return (
-    <label className="strip-field st-choice">
-      <span>{title}</span>
-      <select name={name} defaultValue={value}>
-        <option value="">{empty}</option>
-        {options.map(([option, text]) => (
-          <option key={option} value={option}>
-            {text}
-          </option>
-        ))}
-      </select>
-    </label>
-  );
+function courses(facets: Facets, url: URL): Facet {
+  const area = url.searchParams.get("area");
+  const chosen = url.searchParams.get("curso");
+  const options = facets.courses
+    .filter((course) => !area || course.area === area || course.slug === chosen)
+    .map((course) => ({
+      value: course.slug,
+      label: course.title,
+      count: course.count,
+    }));
+
+  return { name: "curso", label: "Disciplina", all: "Todas as disciplinas", options };
+}
+
+function kinds(facets: Facets): Facet {
+  const options = facets.kinds.map(({ kind, count }) => ({
+    value: kind,
+    label: formats[kind] ?? kind,
+    count,
+  }));
+
+  return { name: "formato", label: "Formato", all: "Todos os formatos", options };
 }

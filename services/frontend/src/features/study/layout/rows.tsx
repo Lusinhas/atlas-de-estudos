@@ -6,15 +6,16 @@ interface LineProps {
   title: ReactNode;
   marker?: ReactNode;
   detail?: ReactNode;
-  facts?: string[];
+  meta?: ReactNode;
   status?: ReactNode;
-  cue?: string;
   action?: boolean;
   current?: boolean;
 }
 
+export type Datum = [term: string, value: ReactNode, icon?: string];
+
 export function Line(props: LineProps) {
-  const { href, title, marker, detail, facts = [], status, cue, current } = props;
+  const { href, title, marker, detail, meta, status, current } = props;
 
   return (
     <a
@@ -32,14 +33,26 @@ export function Line(props: LineProps) {
           <strong>{title}</strong>
           {detail && <small>{detail}</small>}
         </span>
-        {facts.length > 0 && <Facts items={facts} />}
+        {(meta || status) && (
+          <span className="meta st-row-meta">
+            {meta}
+            {status}
+          </span>
+        )}
       </span>
-      <span className="st-cue">
-        {status}
-        {cue && <span>{cue}</span>}
-        {!current && <Icon name="arrow" size={16} />}
+      <span className="st-chevron" aria-hidden="true">
+        {!current && <Icon name="next" size={16} />}
       </span>
     </a>
+  );
+}
+
+export function Minutes({ value }: { value: number }) {
+  return (
+    <span className="st-time">
+      <Icon name="clock" size={16} />
+      <time dateTime={`PT${value}M`}>{value} min</time>
+    </span>
   );
 }
 
@@ -54,16 +67,22 @@ export function Facts({ items }: { items: string[] }) {
 }
 
 interface DataProps {
-  items: [term: string, value: ReactNode][];
+  items: Datum[];
   plain?: boolean;
+  className?: string;
 }
 
-export function Data({ items, plain }: DataProps) {
+export function Data({ items, plain, className }: DataProps) {
+  const classes = ["facts", plain && "plain", className].filter(Boolean);
+
   return (
-    <dl className={plain ? "facts plain" : "facts"}>
-      {items.map(([term, value]) => (
+    <dl className={classes.join(" ")}>
+      {items.map(([term, value, icon]) => (
         <div key={term}>
-          <dt>{term}</dt>
+          <dt>
+            {icon && <Icon name={icon} size={16} />}
+            {term}
+          </dt>
           <dd>{value}</dd>
         </div>
       ))}

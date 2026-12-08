@@ -7,33 +7,54 @@ import { useMember } from "./access";
 interface Props {
   slug: string;
   total: number;
-  href: string;
 }
 
-export function CourseProgress({ slug, total, href }: Props) {
+interface StatusProps {
+  member?: boolean;
+  done?: number;
+  total: number;
+  label: string;
+}
+
+export function CourseProgress({ slug, total }: Props) {
   const member = useMember();
-  const done = useCourseCount(slug, member);
-  const started = !!done && done < total;
+  const done = useCount(`/aulas/${encodeURIComponent(slug)}/`, false, member);
+
+  return <Status member={member} done={done} total={total} label="Aulas concluídas" />;
+}
+
+export function TrackProgress({ slug, total }: Props) {
+  const member = useMember();
+  const done = useCount(`/treinos/${encodeURIComponent(slug)}`, true, member);
+
+  return (
+    <Status member={member} done={done} total={total} label="Atividades concluídas" />
+  );
+}
+
+function Status({ member, done, total, label }: StatusProps) {
+  const count = member ? (done ?? 0) : 0;
+  const cue = !count ? "Começar" : count < total ? "Continuar" : "Rever";
 
   return (
     <>
       {member && done !== undefined && total > 0 && (
-        <div className="st-item-progress">
+        <span className="st-item-progress">
           <span>
-            <b>{done}</b> de {total} {total === 1 ? "aula" : "aulas"}
+            <b>{done}</b>/{total}
           </span>
-          <Meter label="Aulas concluídas" value={done} max={total} />
-        </div>
+          <Meter label={label} value={done} max={total} />
+        </span>
       )}
-      <a className={started ? "button primary small" : "button small"} href={href}>
-        {started ? "Continuar" : done === total && done ? "Rever" : "Começar"}
+      <span className="button small st-item-cue" aria-hidden="true">
+        {cue}
         <Icon name="arrow" size={16} />
-      </a>
+      </span>
     </>
   );
 }
 
-function useCourseCount(slug: string, member?: boolean) {
+function useCount(path: string, training: boolean, member?: boolean) {
   const [done, setDone] = useState<number>();
 
   useEffect(() => {
@@ -42,17 +63,20 @@ function useCourseCount(slug: string, member?: boolean) {
     }
 
     let active = true;
-    const prefix = `/aulas/${encodeURIComponent(slug)}/`;
+    const matches = (href: string) =>
+      training ? href === path : href.startsWith(path);
 
     listRecords("progress")
       .then((rows) => {
-        const lessons = rows.filter(
+        const records = rows.filter(
           ({ value }) =>
-            value.completed !== false && String(value.href).startsWith(prefix),
+            value.completed !== false &&
+            !!value.trainingId === training &&
+            matches(String(value.href)),
         );
 
         if (active) {
-          setDone(lessons.length);
+          setDone(records.length);
         }
       })
       .catch(() => active && setDone(0));
@@ -60,7 +84,7 @@ function useCourseCount(slug: string, member?: boolean) {
     return () => {
       active = false;
     };
-  }, [slug, member]);
+  }, [path, training, member]);
 
   return done;
 }

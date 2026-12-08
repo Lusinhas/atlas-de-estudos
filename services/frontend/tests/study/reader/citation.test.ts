@@ -14,7 +14,7 @@ const example: Example = {
 };
 
 const data =
-  '<dl class="st-data"><div><dt>Banca</dt><dd>BL</dd></div>' +
+  '<dl class="facts"><div><dt>Banca</dt><dd>BL</dd></div>' +
   "<div><dt>Ano</dt><dd>2026</dd></div><div><dt>Questão</dt><dd>1</dd></div></dl>";
 
 test("a questão do banco abre o destino na mesma aba por uma ação própria", () => {

@@ -1,10 +1,27 @@
 import type { Lesson } from "~/features/reading/publication";
-import { Line } from "~/features/study/layout";
+import type { Course } from "~/features/study/course";
+import { CourseIcon, Line, Minutes } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
 
-export function Listing({ lesson, number }: { lesson: Lesson; number: number }) {
-  const minutes = lesson.readingMinutes > 0 ? `${lesson.readingMinutes} min` : "";
-  const details = [lesson.course?.title, minutes];
+interface Props {
+  lesson: Lesson;
+  number: number;
+  course?: Course;
+}
+
+export function Listing({ lesson, number, course }: Props) {
+  const minutes = lesson.readingMinutes;
+  const meta = (
+    <>
+      {course && (
+        <span className="tag st-course-tag">
+          <CourseIcon course={course} size={16} />
+          {course.title}
+        </span>
+      )}
+      {minutes > 0 && <Minutes value={minutes} />}
+    </>
+  );
 
   return (
     <Line
@@ -12,8 +29,7 @@ export function Listing({ lesson, number }: { lesson: Lesson; number: number }) 
       marker={number}
       title={lesson.title}
       detail={lesson.subtitle}
-      facts={details.filter((detail): detail is string => Boolean(detail))}
-      cue="Ler aula"
+      meta={(course || minutes > 0) && meta}
     />
   );
 }

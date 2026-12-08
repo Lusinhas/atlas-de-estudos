@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { Done } from "~/features/study/layout";
+import { Done, Minutes } from "~/features/study/layout";
 import { ActivityCompletion } from "~/features/training/completion";
 import type { Entry } from "~/features/training/stages";
 import { Icon } from "~/ui/elements";
@@ -45,13 +45,9 @@ export function Row({ entry, complete, member, toggle }: Props) {
               {destination.title}
             </strong>
             {destination.detail && <small>{destination.detail}</small>}
-            <span className="st-facts">
+            <span className="meta st-row-meta">
               <span>{kinds[destination.group] ?? "Atividade"}</span>
-              {duration && (
-                <span>
-                  <time dateTime={`PT${minutes}M`}>{duration}</time>
-                </span>
-              )}
+              {!!minutes && <Minutes value={minutes} />}
               {complete && <Done />}
             </span>
             {destination.note && <p>{destination.note}</p>}

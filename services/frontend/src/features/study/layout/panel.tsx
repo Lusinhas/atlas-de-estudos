@@ -1,44 +1,36 @@
 import { type ReactNode, useId } from "react";
-import { Facts } from "./rows";
 
 interface PanelProps {
   title: ReactNode;
   meta?: string[];
   heading?: string;
+  results?: boolean;
   children: ReactNode;
 }
 
-export function Panel({ title, meta = [], heading, children }: PanelProps) {
+export function Panel({ title, meta = [], heading, results, children }: PanelProps) {
   const generated = useId();
   const id = heading ?? generated;
 
   return (
-    <section className="st-panel" aria-labelledby={id}>
-      <header className="st-bar">
+    <section
+      className="sheet st-box"
+      aria-labelledby={id}
+      data-catalog-results={results || undefined}
+      tabIndex={results ? -1 : undefined}
+    >
+      <header className="sheet-head">
         <h2 id={id}>{title}</h2>
-        {meta.length > 0 && <Facts items={meta} />}
+        {meta.length > 0 && (
+          <p className="st-box-meta">
+            {meta.map((item) => (
+              <span key={item}>{item}</span>
+            ))}
+          </p>
+        )}
       </header>
       {children}
     </section>
-  );
-}
-
-interface GroupProps {
-  title: ReactNode;
-  marker?: ReactNode;
-  meta?: ReactNode;
-  id?: string;
-}
-
-export function Group({ title, marker, meta, id }: GroupProps) {
-  return (
-    <div className="st-group">
-      <span className="st-index" aria-hidden="true">
-        {marker ?? <span className="st-led" />}
-      </span>
-      <h3 id={id}>{title}</h3>
-      {meta && <small>{meta}</small>}
-    </div>
   );
 }
 

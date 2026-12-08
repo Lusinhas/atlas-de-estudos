@@ -74,10 +74,13 @@ test.describe("filtros com formulário nativo", () => {
         await expect(clear).toHaveCSS("animation-name", "none");
         await input.fill("");
         if (path === "/aulas") {
-          const format = form.getByRole("combobox", { name: "Formato" });
-          await format.selectOption({ index: 1 });
+          await page.goto("/aulas?formato=base");
           await expect(clear).toBeVisible();
-          await format.selectOption("");
+          await form
+            .locator('a[aria-label^="Remover filtro Formato"]:visible')
+            .first()
+            .click();
+          await expect(page).toHaveURL(/\/aulas$/);
           await expect(clear).toHaveCount(0);
         }
 

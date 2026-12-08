@@ -9,15 +9,34 @@ const category = {
   icon: { kind: "preset", name: "calculator" },
 } as const;
 
-const course = {
-  id: "curso",
-  slug: "matematica",
-  title: "Matemática",
-  area: "matematica",
-  count: 2,
-  icon: null,
-  category,
-};
+const nature = {
+  slug: "natureza",
+  name: "Ciências da Natureza",
+  icon: { kind: "preset", name: "flask" },
+} as const;
+
+const courses = [
+  {
+    id: "curso",
+    slug: "matematica",
+    title: "Matemática",
+    description: "Frações, proporções e probabilidade.",
+    area: "matematica",
+    count: 2,
+    stageCount: 2,
+    icon: null,
+    category,
+  },
+  {
+    id: "fisica",
+    slug: "fisica",
+    title: "Física",
+    area: "natureza",
+    count: 1,
+    icon: null,
+    category: nature,
+  },
+];
 
 const data = {
   items: [],
@@ -25,9 +44,12 @@ const data = {
   page: 1,
   pageSize: 24,
   facets: {
-    areas: [{ area: "matematica", name: "Matemática", icon: category.icon, count: 2 }],
-    courses: [course],
-    kinds: [],
+    areas: [
+      { area: "matematica", name: "Matemática", icon: category.icon, count: 2 },
+      { area: "natureza", name: "Ciências da Natureza", icon: nature.icon, count: 1 },
+    ],
+    courses,
+    kinds: [{ kind: "base", count: 3 }],
   },
 };
 
@@ -37,30 +59,56 @@ function render(query: string) {
   return renderToStaticMarkup(createElement(Library, { url, data }));
 }
 
-test("a área escolhida troca o rótulo e a arte da abertura pela categoria", () => {
-  const html = render("?area=matematica");
-  const band = html.slice(html.indexOf("<header"), html.indexOf("</header>"));
+function head(html: string) {
+  return html.slice(html.indexOf("<header"), html.indexOf("</header>"));
+}
 
-  expect(band).toContain('<span class="eyebrow signal">Matemática</span>');
-  expect(band).toContain('<div class="masthead-art" aria-hidden="true">');
-  expect(band).toContain('data-emblem="calculator" data-size="64"');
-  expect(band).not.toContain("/art/");
-  expect(html).toContain('<a class="chip" aria-current="true" href="/aulas">');
+test("a abertura mostra o ícone da seção e os totais da biblioteca", () => {
+  const html = render("?area=matematica");
+  const band = head(html);
+
+  expect(band).not.toContain('class="eyebrow');
+  expect(band).toContain('data-scene="stack"');
+  expect(band).toContain("<span>2 cursos</span><span>3 aulas</span>");
+  expect(band).toBe(head(render("")));
 });
 
-test("sem área escolhida, a abertura mostra o ícone da seção e nenhum rótulo", () => {
+test("sem área escolhida, as áreas aparecem como atalhos com os totais", () => {
   const html = render("");
 
-  expect(html).not.toContain('class="eyebrow signal"');
-  expect(html).toContain('data-scene="stack"');
-  expect(html).not.toContain("/art/");
-  expect(html).toContain('<a class="chip" aria-current="true" href="/aulas">');
+  expect(html).toContain("Explorar por área");
+  expect(html).toContain('href="/aulas?area=natureza"');
+  expect(html).toContain('data-emblem="flask" data-size="44"');
+  expect(html).toContain("<span>1 curso</span><span>1 aula</span>");
+  expect(render("?area=matematica")).not.toContain("Explorar por área");
+});
+
+test("a área vira o primeiro filtro da barra e os formatos usam nomes claros", () => {
+  const html = render("?area=matematica");
+
+  expect(html).toContain('data-filter-bar="aulas"');
+  expect(html.indexOf('popoverTarget="aulas-area"')).toBeLessThan(
+    html.indexOf('popoverTarget="aulas-curso"'),
+  );
+  expect(html).toContain("Área: <strong>Matemática</strong>");
+  expect(html).toContain('aria-label="Remover filtro Área"');
+  expect(html).toContain(">Aulas<");
+  expect(html).not.toContain("Aula base");
+  expect(html).not.toContain('class="strip');
+});
+
+test("o curso com o nome da área não repete o nome e mantém o link acessível", () => {
+  const html = render("?area=matematica");
+
+  expect(html).toContain('data-unnamed="true"');
+  expect(html).toContain('<span class="visually-hidden">Matemática</span>');
+  expect(html).toContain("Frações, proporções e probabilidade.");
+  expect(render("?area=natureza")).not.toContain("data-unnamed");
 });
 
 test("uma chave herdada no parâmetro de área equivale a uma área desconhecida", () => {
   const unknown = render("?area=desconhecida");
 
-  expect(unknown).not.toContain('class="eyebrow signal"');
   expect(unknown).toContain('data-scene="stack"');
   expect(unknown).toContain("Nenhum curso encontrado nesta seleção.");
 

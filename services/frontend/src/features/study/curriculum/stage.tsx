@@ -1,6 +1,6 @@
 import type { Lesson } from "~/features/reading/publication";
 import { lessonLabel } from "~/features/study/course";
-import { Done, Facts, Line } from "~/features/study/layout";
+import { Done, Line, Minutes } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
 import { Icon, usePress } from "~/ui/elements";
 
@@ -37,7 +37,7 @@ export function Directory(props: Props) {
         </span>
         <span className="st-line">
           <strong>{title}</strong>
-          <Facts items={facts(lessons, quantity)} />
+          <Overview lessons={lessons} quantity={quantity} />
         </span>
         {completed && lessons.length > 0 && (
           <span className="st-tally-mini" aria-hidden="true">
@@ -70,8 +70,8 @@ function Entries(props: Props) {
                 marker={number ? `${number}.${index + 1}` : String(index + 1)}
                 title={lesson.title}
                 detail={lesson.subtitle}
-                facts={
-                  lesson.readingMinutes > 0 ? [`${lesson.readingMinutes} min`] : []
+                meta={
+                  lesson.readingMinutes > 0 && <Minutes value={lesson.readingMinutes} />
                 }
                 status={completed?.has(lesson.slug) && <Done />}
               />
@@ -94,15 +94,16 @@ function Entries(props: Props) {
   );
 }
 
-function facts(lessons: Lesson[], quantity: string) {
-  if (!lessons.length) {
-    return ["Só treino"];
-  }
-
+function Overview({ lessons, quantity }: { lessons: Lesson[]; quantity: string }) {
   const minutes = lessons.reduce(
     (sum, lesson) => sum + (lesson.readingMinutes || 0),
     0,
   );
 
-  return minutes ? [quantity, `${minutes} min`] : [quantity];
+  return (
+    <span className="meta st-summary-meta">
+      <span>{lessons.length ? quantity : "Só treino"}</span>
+      {minutes > 0 && <Minutes value={minutes} />}
+    </span>
+  );
 }

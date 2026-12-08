@@ -12,7 +12,7 @@
   align-items: center;
   gap: var(--space-4);
   min-height: 56px;
-  padding: var(--space-2) var(--space-5);
+  padding: var(--space-2) var(--pad-box);
   list-style: none;
   transition: background-color var(--tint-time) var(--ease-out);
 }
@@ -50,8 +50,14 @@
 }
 
 .st-directory .st-note {
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   color: var(--text-soft);
+  font-size: var(--size-small);
+}
+
+.st-summary-meta {
+  gap: 0 var(--space-4);
+  color: var(--text-faint);
   font-size: var(--size-small);
 }
 
@@ -87,10 +93,5 @@
   .st-directory > summary {
     grid-template-columns: 1.75rem minmax(0, 1fr) auto auto;
     gap: var(--space-3);
-    padding-inline: var(--space-4);
-  }
-
-  .st-directory .st-note {
-    padding-inline: var(--space-4);
   }
 }

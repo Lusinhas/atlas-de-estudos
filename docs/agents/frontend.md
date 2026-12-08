@@ -899,15 +899,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/catalog/](../../services/frontend/src/features/study/catalog/)**
 
-- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Oferece todas as áreas e cada categoria com aulas publicadas como chips com o ícone da categoria e a contagem de cursos, na ordem recebida da API, com a área ativa preenchida, removível sem perder os demais filtros e em uma faixa que rola no celular.
-- [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Agrupa os cursos da seleção em caixas por área, com o ícone e o nome da área no cabeçalho, uma linha por curso com ícone, descrição, etapas, aulas e a ação **Começar**, e o estado vazio.
-- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Monta a faixa de filtros com a pesquisa e **Buscar aulas**, as seleções de disciplina e formato, **Limpar filtros** e a faixa de áreas, conserva a área escolhida e envia pelo formulário do catálogo.
+- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Mostra **Explorar por área** quando há pelo menos duas áreas e nenhuma escolhida: uma grade sem item solitário na última linha, com o ícone da categoria, o nome e as quantidades de cursos e aulas, cada área como atalho para a seleção.
+- [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Agrupa os cursos em caixas por área, com o ícone, o nome e a quantidade de cursos no cabeçalho e uma linha por curso com dados de etapas e aulas e o progresso; quando a área tem um só curso com o mesmo nome, a linha omite o nome visível e o cabeçalho usa o ícone do curso.
+- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Monta a barra compartilhada de filtros com a busca e os filtros **Área**, **Disciplina** (limitada à área escolhida) e **Formato** com nomes claros e contagens, depois de converter `tipos` em `formato` e descartar valores desconhecidos.
 - [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas.
-- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a biblioteca com a abertura (a categoria escolhida como cabeçalho corrido e ícone, cursos e aulas como dados), a faixa de filtros e as fichas de cursos ou os resultados.
+- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a biblioteca com a abertura (ícone da seção e totais de cursos e aulas), a barra de filtros e, na região de resultados atualizada no lugar, os atalhos de área e as caixas de cursos ou os resultados.
 
 **[features/study/course/](../../services/frontend/src/features/study/course/)**
 
-- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes dos tipos de conteúdo e o rótulo da contagem de aulas.
+- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes internos dos tipos de conteúdo, os nomes claros dos formatos para o estudante e o rótulo da contagem de aulas.
 - [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe os rótulos de classificação, os contratos de cursos e tópicos e os auxiliares de agrupamento e contagem.
 - [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos, com o ícone e o resumo da categoria, e tópicos, agrupa os itens da estrutura curricular e formata quantidades no singular ou no plural.
 
@@ -916,21 +916,21 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
 - [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com o caminho, a capa em caixa (ícone da disciplina, área quando difere do título, título, descrição, dados e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral.
 - [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o aviso de curso sem aulas publicadas, repassando as aulas concluídas.
-- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título, aulas, minutos e, para quem entrou, o placar 0/2, linhas de aula com numeração 1.1, minutos e a marca **Concluída**, e a linha neutra **Praticar esta etapa**.
-- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com o progresso da conta (porcentagem, barra, aulas e a próxima aula com a ação), o convite **Entrar** para o visitante e o link discreto para outros cursos da área.
+- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título, aulas, minutos com relógio e, para quem entrou, o placar 0/2, linhas de aula com numeração 1.1, minutos e a marca **Concluída**, e a linha neutra **Praticar esta etapa**.
+- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com o progresso da conta (porcentagem, barra, aulas e a próxima aula como link), o convite **Entrar** para o visitante e o link discreto para outros cursos da área.
 
 **[features/study/layout/](../../services/frontend/src/features/study/layout/)**
 
-- [card.tsx](../../services/frontend/src/features/study/layout/card.tsx) — Renderiza a linha de catálogo de um curso ou trilha dentro de uma caixa, com o ícone da disciplina, o título como link que cobre a linha, a descrição de uma linha, os dados rotulados e a ação própria.
+- [card.tsx](../../services/frontend/src/features/study/layout/card.tsx) — Renderiza a linha de catálogo de um curso ou trilha, com o ícone da disciplina, o título como link que cobre a linha, a descrição em até duas linhas, os dados com ícones e o estado da conta; sem nome visível, mantém o nome só para leitores de tela.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe a ficha de catálogo, as marcas, o painel e as linhas comuns ao catálogo e às telas de estudo.
 - [marks.tsx](../../services/frontend/src/features/study/layout/marks.tsx) — Mostra o ícone decorativo de um curso ou trilha, a marca discreta **Concluída** com o círculo verde que entra com escala e o medidor de progresso.
-- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece o painel rotulado com barra de título e dados separados em itens, a linha de grupo com marcador e contagem e a linha de estado vazio com arte e ação opcionais.
-- [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe, dados, estado e indicação, a sequência de dados separados por ponto e a lista de termos e valores das referências.
+- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece a caixa rotulada com cabeçalho e quantidades à direita, que pode servir de região de resultados atualizada no lugar, e a linha de estado vazio com arte e ação opcionais.
+- [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe, dados e estado alinhados ao centro e a seta, o tempo de leitura com relógio, a sequência de dados e a lista de termos, valores e ícones.
 
 **[features/study/progress/](../../services/frontend/src/features/study/progress/)**
 
 - [access.tsx](../../services/frontend/src/features/study/progress/access.tsx) — Lê o sinal de sessão depois da montagem e oferece a ação de entrar com retorno à página e a nota que convida o visitante a guardar o progresso.
-- [course.tsx](../../services/frontend/src/features/study/progress/course.tsx) — Conta, no caderno da conta, as aulas concluídas de um curso pelo endereço registrado e mostra o progresso e a ação **Começar**, **Continuar** ou **Rever** da linha do catálogo.
+- [course.tsx](../../services/frontend/src/features/study/progress/course.tsx) — Conta, no caderno da conta, as aulas concluídas de um curso e as atividades feitas de uma trilha e mostra o placar com a barra e a indicação **Começar**, **Continuar** ou **Rever** da linha do catálogo.
 - [index.ts](../../services/frontend/src/features/study/progress/index.ts) — Expõe o acesso do estudante, o progresso por curso, as aulas concluídas e a próxima aula do curso.
 - [records.ts](../../services/frontend/src/features/study/progress/records.ts) — Reúne as aulas concluídas registradas no caderno da conta e acompanha as mudanças do caderno e da sessão.
 - [resume.ts](../../services/frontend/src/features/study/progress/resume.ts) — Escolhe a ação principal do curso: **Começar: <primeira aula>**, **Continuar: <próxima aula>** ou **Rever o curso**.
@@ -950,10 +950,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/results/](../../services/frontend/src/features/study/results/)**
 
+- [heading.ts](../../services/frontend/src/features/study/results/heading.ts) — Escolhe o título da caixa de resultados: **Resultados para “termo”**, o formato com o curso ou a área escolhidos ou **Aulas**.
 - [index.ts](../../services/frontend/src/features/study/results/index.ts) — Expõe a lista de resultados da biblioteca e a linha de aula.
-- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada como linha numerada com subtítulo, curso, duração e o indicador de leitura.
+- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada como linha numerada com subtítulo, o curso em etiqueta com ícone quando a lista mistura cursos, o tempo com relógio e a seta.
 - [pages.tsx](../../services/frontend/src/features/study/results/pages.tsx) — Monta a faixa de paginação com todas as páginas até sete ou com a primeira, a última e as vizinhas, preservando os filtros.
-- [results.tsx](../../services/frontend/src/features/study/results/results.tsx) — Apresenta num painel o total e a posição da página, as aulas encontradas com a paginação na última linha ou o estado vazio com retorno à biblioteca completa.
+- [results.tsx](../../services/frontend/src/features/study/results/results.tsx) — Apresenta numa caixa atualizada no lugar o título da seleção, a quantidade e a posição da página, as aulas encontradas com a paginação na última linha ou o estado vazio com **Limpar filtros**.
 
 **[features/study/screen/](../../services/frontend/src/features/study/screen/)**
 

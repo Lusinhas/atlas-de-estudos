@@ -54,26 +54,25 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   await expect(options).toHaveText("Misturas · Química");
 
   await open(page, site, "/aulas");
-  const areas = page.getByRole("navigation", { name: "Filtrar aulas por área" });
+  const areas = page.getByRole("region", { name: "Explorar por área" });
   const category = areas.getByRole("link", { name: /^Ciências da Natureza/ });
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });
   const course = courses
     .getByRole("listitem")
     .filter({ has: page.getByRole("link", { name: /^Química/ }) });
+  const shelf = courses.getByRole("heading", { name: "Ciências da Natureza" });
   await expectStill(category, "flask");
   await expectStill(course, "magnet");
-  await expect(
-    courses.getByRole("heading", { name: "Ciências da Natureza" }),
-  ).toBeVisible();
+  await expectStill(shelf, "flask");
 
   await category.click();
   await expect(page).toHaveURL(/\/aulas\?area=natureza$/);
-  const band = page.locator(".masthead");
-  await expect(band.locator(".eyebrow")).toHaveText("Ciências da Natureza");
-  await expect(band.locator('.masthead-art [data-emblem="flask"]')).toHaveCount(1);
+  const filters = page.getByRole("form", { name: "Filtrar aulas" });
   await expect(
-    areas.getByRole("link", { name: /^Ciências da Natureza/ }),
-  ).toHaveAttribute("aria-current", "true");
+    filters.locator('input[name="area"][value="natureza"]').first(),
+  ).toBeChecked();
+  await expect(areas).toHaveCount(0);
+  await expectStill(shelf, "flask");
 
   await courses.getByRole("link", { name: /^Química/ }).click();
   await expect(page).toHaveURL(/\/aulas\/quimica$/);
@@ -100,10 +99,12 @@ test("o nome de uma categoria editada chega à biblioteca e ao banco de questõe
   await expect(radio(page, "Calculadora")).toBeChecked();
 
   await open(page, site, "/aulas");
-  const areas = page.getByRole("navigation", { name: "Filtrar aulas por área" });
-  const category = areas.getByRole("link", { name: new RegExp(`^${name}`) });
-  await expectStill(category, "calculator");
+  const filters = page.getByRole("form", { name: "Filtrar aulas" });
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });
+  await expect(
+    filters.locator('a[href="/aulas?area=matematica"]').first(),
+  ).toContainText(name);
+  await expectStill(courses.getByRole("heading", { name }), "calculator");
   await expectStill(
     courses
       .getByRole("listitem")

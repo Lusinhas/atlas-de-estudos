@@ -22,10 +22,6 @@
   margin-bottom: 0;
 }
 
-.st-study .masthead::after {
-  content: none;
-}
-
 .st-detail > .detail-rail {
   position: sticky;
   top: var(--sticky-top);
@@ -35,7 +31,7 @@
   display: grid;
   justify-items: start;
   gap: var(--space-4) var(--space-6);
-  padding: var(--space-6) var(--space-5);
+  padding: var(--space-5) var(--pad-box);
 }
 
 .st-blank[data-art] {
@@ -87,10 +83,6 @@
 }
 
 @media (max-width: 720px) {
-  .st-blank {
-    padding-inline: var(--space-4);
-  }
-
   .st-blank[data-art] {
     grid-template-columns: minmax(0, 1fr);
   }

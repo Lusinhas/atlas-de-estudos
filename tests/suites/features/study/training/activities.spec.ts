@@ -31,7 +31,7 @@ test("a atividade do treino é uma linha de lista com a conclusão em caixa circ
         "title",
         title,
       );
-      await expect(time).toHaveText("18 min de leitura");
+      await expect(time).toHaveText("18 min");
       await expect(time).toHaveAttribute("datetime", "PT18M");
       await expect(row.getByText("Ler aula", { exact: true })).toHaveCount(0);
       await settle(page);
