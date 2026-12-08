@@ -50,15 +50,14 @@
 }
 
 .filters-clear {
-  display: flex;
-  align-items: center;
-  gap: var(--gap-bar);
+  margin-inline-start: calc(var(--gap-bar) + 1px);
 }
 
 .filters-clear::before {
   content: "";
+  position: absolute;
+  inset: var(--space-2) auto var(--space-2) calc(-1 * var(--gap-bar) - 1px);
   width: 1px;
-  height: var(--space-6);
   background: var(--line-strong);
 }
 

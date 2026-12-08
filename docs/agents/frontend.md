@@ -1190,10 +1190,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/filters/parts/](../../services/frontend/src/ui/filters/parts/)**
 
 - [index.ts](../../services/frontend/src/ui/filters/parts/index.ts) — Expõe as etiquetas, a ação de limpar, os campos e a busca da barra.
-- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor.
+- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor e termina com **Limpar filtros**, a ação de limpar visível no celular, também sem JavaScript.
 - [fields.tsx](../../services/frontend/src/ui/filters/parts/fields.tsx) — Oferece a seleção e o campo de texto com rótulo visível para **Mais filtros** e os campos ocultos que preservam parâmetros no envio sem JavaScript.
 - [search.tsx](../../services/frontend/src/ui/filters/parts/search.tsx) — Desenha a busca com a lupa dentro do campo, enviada pela tecla Enter.
-- [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles, mostrada quando há algum filtro ou busca.
+- [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio, desenhado pelo próprio link, a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles que leva `data-clear` e a animação de entrada e aparece quando há algum filtro ou busca.
 
 **[ui/filters/client/](../../services/frontend/src/ui/filters/client/)**
 
