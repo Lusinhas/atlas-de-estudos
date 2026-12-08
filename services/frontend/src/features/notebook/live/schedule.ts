@@ -4,6 +4,7 @@ import { read } from "~/features/notebook/database";
 import { account, database } from "~/features/notebook/profile";
 import {
   Exchange,
+  Interrupted,
   isOwnerMismatch,
   type Phase,
   RemoteError,
@@ -81,6 +82,11 @@ async function exchange() {
       return;
     }
 
+    if (error instanceof Interrupted) {
+      again = true;
+      return;
+    }
+
     setStatus({ phase: phase(error) });
   }
 }
@@ -88,7 +94,7 @@ async function exchange() {
 function synchronize() {
   const owner = account() ?? "";
 
-  return locked(owner, async () => new Exchange(await database(), owner).run());
+  return syncLock(owner, async () => new Exchange(await database(), owner).run());
 }
 
 function phase(error: unknown) {
@@ -99,7 +105,7 @@ function phase(error: unknown) {
   return error instanceof TypeError || !navigator.onLine ? "offline" : "failed";
 }
 
-function locked<T>(owner: string, operation: () => Promise<T>) {
+export function syncLock<T>(owner: string, operation: () => Promise<T>) {
   const name = `atlas-notebook-sync-${owner}`;
 
   return navigator.locks ? navigator.locks.request(name, operation) : operation();

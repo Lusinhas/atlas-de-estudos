@@ -1,5 +1,5 @@
 export { clientId, erase, isOwnerMismatch, RemoteError } from "./client";
-export { Exchange } from "./engine";
+export { Exchange, Interrupted } from "./engine";
 export {
   type Phase,
   readStatus,

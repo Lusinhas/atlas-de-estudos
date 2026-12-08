@@ -22,6 +22,7 @@ export interface SyncState {
   cursor: string | null;
   lastSyncAt?: string;
   account?: boolean;
+  epoch?: string;
 }
 
 export interface Profile {

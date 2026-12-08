@@ -4,7 +4,7 @@ import { readStatus, setStatus, watchStatus } from "~/features/notebook/sync";
 import { accountChanged, plan, restore } from "./schedule";
 import { Live } from "./socket";
 
-export { accountChanged } from "./schedule";
+export { accountChanged, syncLock } from "./schedule";
 
 const polling = 10_000;
 const safety = 6;

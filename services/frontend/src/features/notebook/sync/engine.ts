@@ -7,8 +7,15 @@ import { acknowledge, receive } from "./merge";
 const batchSize = 100;
 const batchBytes = 900_000;
 
+export class Interrupted extends Error {
+  constructor() {
+    super("O caderno foi apagado durante a sincronização.");
+  }
+}
+
 export class Exchange {
   private changed = false;
+  private epoch?: string;
 
   constructor(
     private readonly db: IDBDatabase,
@@ -16,7 +23,7 @@ export class Exchange {
   ) {}
 
   async run() {
-    await this.prepare();
+    this.epoch = await this.prepare();
 
     for (let round = 0; round < 20; round += 1) {
       await this.download();
@@ -36,13 +43,13 @@ export class Exchange {
     throw new Error("A sincronização não terminou. Tente novamente.");
   }
 
-  private async prepare() {
-    await transaction(this.db, ["meta", "records"], true, async (tx) => {
+  private prepare() {
+    return transaction(this.db, ["meta", "records"], true, async (tx) => {
       const meta = tx.objectStore("meta");
       const sync: SyncState | undefined = (await read(meta.get("sync")))?.value;
 
       if (sync?.account) {
-        return;
+        return sync.epoch;
       }
 
       const table = tx.objectStore("records");
@@ -54,6 +61,8 @@ export class Exchange {
       }
 
       meta.put({ key: "sync", value: { cursor: null, account: true } });
+
+      return undefined;
     });
   }
 
@@ -79,6 +88,8 @@ export class Exchange {
 
   private async store(page: Page, cursor: string) {
     await transaction(this.db, ["meta", "records"], true, async (tx) => {
+      await this.confirm(tx);
+
       const { device } = await state(tx);
 
       for (const row of page.records) {
@@ -99,6 +110,8 @@ export class Exchange {
   private async send(batch: Entry[]): Promise<void> {
     let receipt: Receipt;
 
+    await transaction(this.db, ["meta"], false, (tx) => this.confirm(tx));
+
     try {
       receipt = await push(batch, this.owner);
     } catch (error) {
@@ -115,9 +128,19 @@ export class Exchange {
     }
 
     await transaction(this.db, ["meta", "records"], true, async (tx) => {
+      await this.confirm(tx);
       await acknowledge(tx, batch, receipt, (await state(tx)).device.id);
     });
     this.changed = receipt.conflicts.length > 0 || this.changed;
+  }
+
+  private async confirm(tx: IDBTransaction) {
+    const sync: SyncState | undefined = (await read(tx.objectStore("meta").get("sync")))
+      ?.value;
+
+    if (sync?.epoch !== this.epoch || !sync?.account) {
+      throw new Interrupted();
+    }
   }
 
   private async sync(): Promise<SyncState> {

@@ -1,10 +1,12 @@
 import { afterAll, beforeAll, expect, spyOn, test } from "bun:test";
 import { IDBFactory } from "fake-indexeddb";
 import { read, transaction } from "~/features/notebook/database";
-import { entries, saveNote } from "~/features/notebook/local";
+import { entries, listRecords, saveNote } from "~/features/notebook/local";
 import { writeOwner } from "~/features/notebook/owner";
 import { database } from "~/features/notebook/profile";
 import { eraseNotebook } from "~/features/notebook/settings/erase";
+import { Exchange } from "~/features/notebook/sync";
+import { NotebookServer, notes } from "../../support/server";
 
 const globals = ["window", "document", "indexedDB"] as const;
 const saved = globals.map((name) => Object.getOwnPropertyDescriptor(globalThis, name));
@@ -60,7 +62,42 @@ test("apagar o caderno limpa a cópia do aparelho e pede a exclusão da conta", 
       await transaction(await database(), ["meta"], false, (tx) =>
         read(tx.objectStore("meta").get("sync")),
       ),
-    ).toBeUndefined();
+    ).toMatchObject({ value: { cursor: null, account: true } });
+  } finally {
+    remote.mockRestore();
+  }
+});
+
+test("se o servidor recusa, o caderno do aparelho continua inteiro", async () => {
+  await saveNote("question", "78", "Anotação que fica");
+  const remote = spyOn(globalThis, "fetch").mockResolvedValue(
+    Response.json({ error: { message: "Indisponível" } }, { status: 503 }),
+  );
+
+  try {
+    await expect(eraseNotebook()).rejects.toThrow("Indisponível");
+    expect(await listRecords("note")).toHaveLength(1);
+  } finally {
+    remote.mockRestore();
+  }
+});
+
+test("apagar durante uma troca não traz os registros de volta", async () => {
+  const server = new NotebookServer();
+  const remote = server.listen();
+
+  try {
+    const first = new Exchange(await database(), "ana").run().catch(() => false);
+
+    await server.pulling;
+    await eraseNotebook();
+    server.release(notes(1, false));
+    await first;
+    server.reply(notes(2, true));
+    await new Exchange(await database(), "ana").run();
+
+    expect(server.pushed).toEqual([]);
+    expect(await listRecords("note")).toEqual([]);
   } finally {
     remote.mockRestore();
   }
