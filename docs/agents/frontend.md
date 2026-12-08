@@ -196,13 +196,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/editor/index.ts) — Expõe a tela `Editor` e seu carregador de sessão e conteúdo `loadEditor`.
 
-**[features/editor/account/](../../services/frontend/src/features/editor/account/)**
-
-- [index.ts](../../services/frontend/src/features/editor/account/index.ts) — Expõe o acesso da equipe, a página **Conta editorial** e a saída da sessão editorial pelo menu da conta.
-- [login.tsx](../../services/frontend/src/features/editor/account/login.tsx) — Apresenta o acesso da equipe no cartão das telas de conta, com usuário, senha, **Entrar na área editorial** e o link **Entrar como estudante**. `StaffPanel` recebe a ação de chegada, que a janela de acesso usa para seguir à área editorial, e `Login`, usado na página `/admin`, recarrega a página depois da entrada.
-- [signout.ts](../../services/frontend/src/features/editor/account/signout.ts) — Encerra a sessão editorial própria quando a pessoa escolhe **Sair da área editorial** no menu da conta (`data-team-signout`), marca o link como ocupado e volta a `/admin`; se a saída falhar, ou sem JavaScript, o link leva à **Conta editorial**, que oferece a mesma saída.
-- [password.tsx](../../services/frontend/src/features/editor/account/password.tsx) — Monta a **Conta editorial**: com a conta de estudante da equipe, leva à página **Segurança**; com a sessão editorial própria, troca a senha numa caixa com **Alterar senha** no rodapé, avisando que as outras sessões serão encerradas, e oferece **Sair da área editorial** na linha **Sessão neste aparelho**.
-
 **[features/editor/check/](../../services/frontend/src/features/editor/check/)**
 
 - [field.tsx](../../services/frontend/src/features/editor/check/field.tsx) — Apresenta a seção **Pergunta rápida** da aula, com a legenda só para leitores de tela, porque o título da seção já a nomeia, o enunciado, as alternativas em linhas com a letra e **Correta**, a explicação e o problema da gravação.
@@ -235,7 +228,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/grid/](../../services/frontend/src/features/editor/grid/)**
 
-- [index.ts](../../services/frontend/src/features/editor/grid/index.ts) — Expõe a disposição dos campos de cada recurso e a largura de cada campo na grade.
+- [index.ts](../../services/frontend/src/features/editor/grid/index.ts) — Expõe a disposição dos campos de cada recurso e a largura de cada campo na grade. Fica num diretório próprio porque `detail`, `fields` e `records`, que usam a grade, já têm quatro arquivos, e a disposição dos campos é uma responsabilidade separada da composição da página em `layout`.
 - [rows.ts](../../services/frontend/src/features/editor/grid/rows.ts) — Declara as seções e as linhas de campos de cada recurso, como **Etapa vinculada** ao lado de **Identificador na URL** nas aulas, e calcula a largura de cada campo pela composição da linha: um campo ocupa a linha toda, dois dividem as seis colunas ao meio ou em quatro e duas quando um deles é número, ano ou posição, e três ficam com duas colunas cada, para que todas as linhas terminem na mesma borda.
 
 **[features/editor/hints/](../../services/frontend/src/features/editor/hints/)**
@@ -425,6 +418,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [rows.tsx](../../services/frontend/src/features/identity/settings/rows.tsx) — Oferece a seção de configurações com título, descrição e conteúdo lateral, em linhas ou em blocos, com o `footer` opcional que fecha a caixa, como o rodapé de ações, e a linha expansível que abre um formulário curto pelo botão com a seta. `Availability` desenha a marca neutra de um valor ligado, a confirmação cinza sobre o tom de seleção, ou desligado, um círculo vazio.
 - [links.ts](../../services/frontend/src/features/identity/settings/links.ts) — Declara o grupo **Conta** do menu de configurações com **Perfil**, **Segurança**, **Aparência** e **Caderno**, cada um com ícone e palavras-chave para a busca.
 - [menu.ts](../../services/frontend/src/features/identity/settings/menu.ts) — Monta o menu **Configurações da conta** com o grupo **Conta**, seguido dos grupos da equipe só para editores e administradores; o nome de quem entrou fica só na linha da conta do pé.
+
+**[features/identity/staff/](../../services/frontend/src/features/identity/staff/)**
+
+- [index.ts](../../services/frontend/src/features/identity/staff/index.ts) — Expõe o acesso da equipe, a página **Conta editorial** e a saída da sessão editorial pelo menu da conta.
+- [login.tsx](../../services/frontend/src/features/identity/staff/login.tsx) — Apresenta o acesso da equipe no cartão das telas de conta, com usuário, senha, **Entrar na área editorial** e o link **Entrar como estudante**. `StaffPanel` recebe a ação de chegada, que a janela de acesso usa para seguir à área editorial, e `Login`, usado na página `/admin`, recarrega a página depois da entrada.
+- [password.tsx](../../services/frontend/src/features/identity/staff/password.tsx) — Monta a **Conta editorial**: com a conta de estudante da equipe, leva à página **Segurança**; com a sessão editorial própria, troca a senha numa caixa com **Alterar senha** no rodapé, avisando que as outras sessões serão encerradas, e oferece **Sair da área editorial** na linha **Sessão neste aparelho**.
+- [signout.ts](../../services/frontend/src/features/identity/staff/signout.ts) — Encerra a sessão editorial própria quando a pessoa escolhe **Sair da área editorial** no menu da conta (`data-team-signout`), marca o link como ocupado e volta a `/admin`; se a saída falhar, ou sem JavaScript, o link leva à **Conta editorial**, que oferece a mesma saída.
 
 **[features/identity/password/](../../services/frontend/src/features/identity/password/)**
 

@@ -9,7 +9,7 @@ import {
   SiteSections,
   Students,
 } from "~/features/admin";
-import { Account, Login } from "~/features/editor/account";
+import { Account, Login } from "~/features/identity/staff";
 import { RecordForm } from "~/features/editor/detail";
 import { Hints } from "~/features/editor/hints";
 import { Overview } from "~/features/editor/overview";

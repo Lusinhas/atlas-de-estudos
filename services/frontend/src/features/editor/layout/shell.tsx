@@ -1,5 +1,5 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef } from "react";
-import { watchTeamSignOut } from "~/features/editor/account";
+import { watchTeamSignOut } from "~/features/identity/staff";
 import { CreateMenu } from "~/features/editor/overview/create";
 import type { EditorState } from "~/features/editor/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";

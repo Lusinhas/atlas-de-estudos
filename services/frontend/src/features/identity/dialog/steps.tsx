@@ -15,7 +15,7 @@ interface StepsProps {
 const login = "/?acesso=entrar";
 
 const StaffPanel = lazy(async () => {
-  const { StaffPanel } = await import("~/features/editor/account");
+  const { StaffPanel } = await import("~/features/identity/staff");
 
   return { default: StaffPanel };
 });
