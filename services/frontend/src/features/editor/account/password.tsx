@@ -2,7 +2,7 @@ import { type EditorState, request, useAction } from "~/features/editor/session"
 import { Action, Secret } from "~/features/identity/controls";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon, Toast } from "~/ui/elements";
-import { SettingRow } from "~/ui/settings";
+import { SettingRow, SettingsFooter } from "~/ui/settings";
 
 export function Account({ state }: { state: EditorState }) {
   if (state.studentSession) {
@@ -38,13 +38,15 @@ function Password({ token }: { token: string }) {
 
   return (
     <ContentSection
+      rows
       title="Senha"
       description="Ao concluir a troca, as outras sessões desta conta são encerradas."
     >
       <Action
         label="Alterar senha"
         perform={save}
-        className="field-grid editor-password"
+        className="setting-form field-grid"
+        footer={(buttons) => <SettingsFooter>{buttons}</SettingsFooter>}
       >
         <Secret name="currentPassword" label="Senha atual" />
         <Secret name="newPassword" label="Nova senha" creating />

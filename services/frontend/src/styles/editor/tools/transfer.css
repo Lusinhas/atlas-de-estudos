@@ -66,6 +66,10 @@
   cursor: pointer;
 }
 
+.setting-form.editor-import > * {
+  max-width: none;
+}
+
 .editor-import .editor-progress {
   display: grid;
   gap: var(--space-2);
@@ -78,9 +82,9 @@
   display: grid;
   gap: var(--space-3);
   padding: var(--pad-box);
-  border: 1px solid var(--success-line);
+  border: 1px solid var(--line);
   border-radius: var(--radius-l);
-  background: var(--success-surface);
+  background: var(--sunken);
 }
 
 .editor-receipt > h3 {
@@ -92,7 +96,7 @@
 }
 
 .editor-receipt > h3 > .icon {
-  color: var(--success);
+  color: var(--text-soft);
 }
 
 .editor-areas ul {
@@ -119,16 +123,14 @@
 .editor-transfer-results > div {
   min-height: 0;
   overflow: clip;
+  border-radius: 0 0 calc(var(--radius-l) - 1px) calc(var(--radius-l) - 1px);
 }
 
 .editor-volumes {
   display: grid;
   margin: 0;
   padding: 0;
-  overflow: clip;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
+  border-top: 1px solid var(--line);
   list-style: none;
 }
 

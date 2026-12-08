@@ -3,8 +3,11 @@ import { Progress } from "~/features/editor/controls";
 import { useAction } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon, Toast, usePress } from "~/ui/elements";
+import { SettingsFooter } from "~/ui/settings";
 import { emptyReceipt, merge, type Receipt, Summary } from "./receipt";
 import { ImportBatch, sendVolume } from "./upload";
+
+const order = "Os volumes são enviados um de cada vez, na ordem escolhida.";
 
 export function Imports({ token }: { token: string }) {
   const [files, setFiles] = useState<File[]>([]);
@@ -52,12 +55,22 @@ export function Imports({ token }: { token: string }) {
 
   return (
     <ContentSection
+      rows
       title="Importar pacote"
       description="Selecione um pacote, um ZIP de volumes ou as partes numeradas, na ordem do plano de exportação."
     >
       <form className="setting-form editor-import" method="post" onSubmit={submit}>
         <Picker files={files} pending={action.pending} choose={choose} />
-        <div className="row-actions">
+        {began && (
+          <Progress
+            value={completed}
+            total={total}
+            label="Volumes importados"
+            summary={`${completed} de ${total} volumes importados.`}
+          />
+        )}
+        {done && <Summary receipt={receipt} />}
+        <SettingsFooter note={order}>
           <button
             ref={control}
             className="button primary"
@@ -72,16 +85,7 @@ export function Imports({ token }: { token: string }) {
               {began && !done ? "Continuar importação" : "Importar acervo"}
             </span>
           </button>
-        </div>
-        {began && (
-          <Progress
-            value={completed}
-            total={total}
-            label="Volumes importados"
-            summary={`${completed} de ${total} volumes importados.`}
-          />
-        )}
-        {done && <Summary receipt={receipt} />}
+        </SettingsFooter>
         <Toast {...action.notice} />
       </form>
     </ContentSection>

@@ -1,4 +1,5 @@
 import { Count } from "~/features/editor/history/list";
+import { Blank } from "~/features/editor/marks";
 import { Pages, Search } from "~/features/editor/navigation";
 import { ContentSection } from "~/features/identity/settings";
 import { AccountRow, NewAccount } from "./accounts";
@@ -30,9 +31,11 @@ export function Students({ catalog, token, term }: StudentsProps) {
         {catalog.items.length ? (
           <Accounts catalog={catalog} token={token} />
         ) : (
-          <p className="editor-empty">
-            <strong>Nenhuma conta encontrada.</strong>
-          </p>
+          <Blank icon="account" title="Nenhuma conta encontrada">
+            {term
+              ? `Nada corresponde a “${term}”. Revise o e-mail ou limpe a busca.`
+              : "Use Criar conta, logo abaixo, para cadastrar a primeira."}
+          </Blank>
         )}
         <Pages
           page={catalog.page}

@@ -1,4 +1,5 @@
 import { Changes } from "~/features/editor/history/table";
+import { Blank } from "~/features/editor/marks";
 import { collections, type Section, sections } from "~/features/editor/navigation";
 import { type EditorState, type Row, resources } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
@@ -129,7 +130,9 @@ function Recent({ items }: { items: Row[] }) {
       {items.length ? (
         <Changes items={items} label="Alterações recentes" />
       ) : (
-        <p className="editor-empty">Nenhuma alteração registrada ainda.</p>
+        <Blank icon="history" title="Nenhuma alteração ainda">
+          As criações, edições e entradas da equipe aparecem aqui assim que acontecem.
+        </Blank>
       )}
     </ContentSection>
   );

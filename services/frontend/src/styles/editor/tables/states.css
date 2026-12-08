@@ -1,8 +1,12 @@
 .editor-main {
   display: grid;
   align-content: start;
-  gap: var(--space-8);
+  gap: var(--gap-box);
   min-width: 0;
+}
+
+.editor-main > .settings-section + .settings-section {
+  margin-top: 0;
 }
 
 .editor-count {
@@ -10,23 +14,6 @@
   font: var(--size-label) / 1.4 var(--font-ui);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-}
-
-.editor-empty {
-  display: grid;
-  gap: var(--space-1);
-  padding: var(--space-6) var(--space-5);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--sunken);
-  color: var(--text-soft);
-  font-size: var(--size-label);
-  text-align: center;
-}
-
-.editor-empty strong {
-  color: var(--text);
-  font-weight: var(--weight-strong);
 }
 
 .editor-pages {
@@ -54,10 +41,6 @@
 }
 
 @media (max-width: 720px) {
-  .editor-main {
-    gap: var(--space-6);
-  }
-
   .editor-pages > .button {
     flex: 1 1 auto;
   }

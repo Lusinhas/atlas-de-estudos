@@ -52,8 +52,8 @@ export function Fields({ state, fields, draft, problem }: FieldsProps) {
   const sections = groups[resource] ?? [[identity, visible] as const];
 
   return sections.map(([title, keys]) => (
-    <ContentSection key={title} title={title}>
-      <div className="field-grid">
+    <ContentSection key={title} rows title={title}>
+      <div className="field-grid editor-fields">
         {keys
           .filter((key) => visible.includes(key))
           .map((key) => (

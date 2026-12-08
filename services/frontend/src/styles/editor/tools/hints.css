@@ -2,7 +2,7 @@
   display: grid;
   gap: var(--space-5);
   margin: 0;
-  padding: 0;
+  padding: var(--pad-box);
   list-style: none;
 }
 
@@ -48,6 +48,10 @@
 .hint-reference .rich {
   font-size: var(--size-label);
   line-height: var(--leading-ui);
+}
+
+.settings-rows > .hint-current {
+  margin: 0 var(--pad-box) var(--pad-box);
 }
 
 .hint-current > div {
