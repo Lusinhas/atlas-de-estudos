@@ -50,6 +50,15 @@ export async function signIn(
   await page.getByRole("button", { name: "Entrar", exact: true }).click();
 }
 
+export async function enter(
+  page: Page,
+  origin: string,
+  user: Awaited<ReturnType<typeof learner>>,
+) {
+  await signIn(page, origin, user);
+  await page.waitForURL((url) => url.searchParams.get("conta") !== "entrar");
+}
+
 export async function signOut(page: Page, origin: string) {
   await page.goto(`${origin}/conta`);
   await page.getByRole("button", { name: "Sair da conta" }).click();

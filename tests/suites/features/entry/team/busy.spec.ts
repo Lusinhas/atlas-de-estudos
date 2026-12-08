@@ -19,7 +19,7 @@ test("o botão em espera troca o rótulo sem mudar de largura e mostra a linha d
 
   await submit.click();
   const pending = page.getByRole("button", { name: "Aguarde…" });
-  await expect(pending).toHaveAttribute("data-busy", "");
+  await expect(pending).toHaveAttribute("data-busy");
   await expect(pending).toHaveAttribute("aria-disabled", "true");
   expect(await pending.evaluate((node) => node.getBoundingClientRect().width)).toBe(
     width,

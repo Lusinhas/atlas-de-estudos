@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { signIn, studentSite } from "~/features/identity/fixture";
+import { enter, studentSite } from "~/features/identity/fixture";
 import { closeBrowser } from "~/platform/hosting";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
@@ -11,9 +11,9 @@ test("a aparência da conta troca o tema e pausa as animações neste aparelho",
   const root = page.locator("html");
 
   try {
-    await signIn(page, site.origin, site.first);
+    await enter(page, site.origin, site.first);
     await page.goto(`${site.origin}/conta/aparencia`);
-    const themes = page.getByRole("group", { name: "Tema da interface" });
+    const themes = page.getByRole("radiogroup", { name: "Tema da interface" });
     await themes.getByRole("radio", { name: "Escuro" }).check();
     await expect(root).toHaveAttribute("data-theme", "dark");
     const cookies = await page.context().cookies(site.origin);

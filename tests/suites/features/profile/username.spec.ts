@@ -1,5 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
-import { signIn, studentSite } from "~/features/identity/fixture";
+import { enter, signIn, studentSite } from "~/features/identity/fixture";
 import { closeBrowser } from "~/platform/hosting";
 
 test("a conta identifica pelo nome, conserva o e-mail de acesso e permite remover o nome", async ({
@@ -7,7 +7,7 @@ test("a conta identifica pelo nome, conserva o e-mail de acesso e permite remove
 }) => {
   const site = await studentSite();
   try {
-    await signIn(page, site.origin, site.first);
+    await enter(page, site.origin, site.first);
     await expect(page.getByRole("heading", { name: "Entrar" })).toHaveCount(0);
     await page.goto(`${site.origin}/conta`);
     const profile = page.getByRole("region", { name: "Dados da conta" });
@@ -44,7 +44,7 @@ test("um aviso da página continua visível sobre a janela de configuração", a
 }) => {
   const site = await studentSite();
   try {
-    await signIn(page, site.origin, site.first);
+    await enter(page, site.origin, site.first);
     await page.goto(`${site.origin}/conta/seguranca`);
     const panel = page
       .locator("details")

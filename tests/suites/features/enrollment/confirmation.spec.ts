@@ -24,7 +24,10 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
       .run();
     await page.goto(`${site.origin}/?conta=entrar`);
     await expect(page.getByRole("link", { name: /reenviar/i })).toHaveCount(0);
-    await page.getByRole("link", { name: "Criar conta", exact: true }).click();
+    await page
+      .getByRole("main")
+      .getByRole("link", { name: "Criar conta", exact: true })
+      .click();
     const back = page
       .getByRole("main")
       .getByRole("link", { name: "Voltar para o login" });

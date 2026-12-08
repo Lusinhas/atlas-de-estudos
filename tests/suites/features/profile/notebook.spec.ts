@@ -1,5 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
-import { signIn, studentSite } from "~/features/identity/fixture";
+import { enter, studentSite } from "~/features/identity/fixture";
 import { closeBrowser } from "~/platform/hosting";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
@@ -15,7 +15,7 @@ test("apagar o caderno pede confirmação, começa em Cancelar e chama a API da 
       calls.push(route.request().method());
       await route.fulfill({ json: { ok: true } });
     });
-    await signIn(page, site.origin, site.first);
+    await enter(page, site.origin, site.first);
     await page.goto(`${site.origin}/conta/caderno`);
     const open = page.getByRole("button", { name: "Apagar meu caderno" });
     const dialog = page.getByRole("dialog", { name: "Apagar todo o seu caderno?" });
@@ -53,7 +53,7 @@ test("uma recusa ao apagar o caderno fica na janela e permite tentar de novo", a
         }),
       { times: 1 },
     );
-    await signIn(page, site.origin, site.first);
+    await enter(page, site.origin, site.first);
     await page.goto(`${site.origin}/conta/caderno`);
     await page.getByRole("button", { name: "Apagar meu caderno" }).click();
     const dialog = page.getByRole("dialog", { name: "Apagar todo o seu caderno?" });

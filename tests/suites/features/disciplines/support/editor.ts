@@ -52,9 +52,13 @@ export function removal(page: Page) {
 }
 
 export async function recordId(page: Page, collection: string) {
-  await expect(page).not.toHaveURL(new RegExp(`/admin/${collection}/novo$`));
+  const draft = `/admin/${collection}/novo`;
+  await page.waitForURL(
+    ({ pathname }) =>
+      pathname.startsWith(`/admin/${collection}/`) && pathname !== draft,
+  );
 
-  return decodeURIComponent(page.url().split("/").at(-1) ?? "");
+  return decodeURIComponent(new URL(page.url()).pathname.split("/").at(-1) ?? "");
 }
 
 export async function expectStill(scope: Locator, model: string) {
