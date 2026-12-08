@@ -62,7 +62,7 @@ test("o cadastro aberto pela administração permite entrar sem confirmar o e-ma
 
   try {
     await signInManager(page, site, true);
-    await page.goto(`${site.origin}/admin/estudantes`);
+    await page.goto(`${site.origin}/admin/politicas`);
     const refused = await page.evaluate(async () => {
       const result = await fetch("/api/admin/student-settings", {
         method: "PATCH",
@@ -118,8 +118,8 @@ test("o ambiente abre o cadastro e preserva a preferência salva pelo administra
     await register(page, `${crypto.randomUUID()}@example.test`, crypto.randomUUID());
 
     await signInManager(page, site);
-    await page.goto(`${site.origin}/admin/estudantes`);
-    const policy = page.getByRole("checkbox", {
+    await page.goto(`${site.origin}/admin/politicas`);
+    const policy = page.getByRole("switch", {
       name: "Permitir que estudantes criem contas",
     });
     await expect(policy).toBeChecked();
@@ -127,7 +127,7 @@ test("o ambiente abre o cadastro e preserva a preferência salva pelo administra
     await expect(policy).toHaveAccessibleDescription(
       /O ambiente mantém o cadastro público aberto/,
     );
-    const verification = page.getByRole("checkbox", {
+    const verification = page.getByRole("switch", {
       name: "Exigir verificação de e-mail",
     });
     await expect(verification).not.toBeChecked();
@@ -188,8 +188,8 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
       data: { username: editor, password: site.password },
     });
     expect(session.ok()).toBe(true);
-    await page.goto(`${origin}/admin/estudantes`);
-    const policy = page.getByRole("checkbox", {
+    await page.goto(`${origin}/admin/politicas`);
+    const policy = page.getByRole("switch", {
       name: "Exigir login para acessar o acervo",
     });
     await expect(policy).not.toBeChecked();
@@ -197,7 +197,7 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
     await expect(policy).toHaveAccessibleDescription(
       /O ambiente mantém o acervo aberto a visitantes/,
     );
-    const verification = page.getByRole("checkbox", {
+    const verification = page.getByRole("switch", {
       name: "Exigir verificação de e-mail",
     });
     await expect(verification).toBeChecked();
@@ -205,7 +205,7 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
     await expect(verification).toHaveAccessibleDescription(/exige a confirmação/);
 
     await page
-      .getByRole("checkbox", { name: "Permitir que estudantes criem contas" })
+      .getByRole("switch", { name: "Permitir que estudantes criem contas" })
       .check();
     const [saved] = await Promise.all([
       page.waitForResponse((response) => response.request().method() === "PATCH"),
@@ -260,11 +260,11 @@ test("o ambiente pode exigir login e fechar o cadastro mesmo com preferências a
     await expect(page.getByRole("heading", { name: "Cadastro fechado" })).toBeVisible();
 
     await signInManager(page, site);
-    await page.goto(`${site.origin}/admin/estudantes`);
-    const access = page.getByRole("checkbox", {
+    await page.goto(`${site.origin}/admin/politicas`);
+    const access = page.getByRole("switch", {
       name: "Exigir login para acessar o acervo",
     });
-    const registration = page.getByRole("checkbox", {
+    const registration = page.getByRole("switch", {
       name: "Permitir que estudantes criem contas",
     });
     await expect(access).toBeChecked();

@@ -34,22 +34,20 @@ export function Register({ state, login, onRegistered }: RegisterProps) {
     }
   }
 
+  const description = state.emailVerificationRequired
+    ? "Depois do cadastro, enviaremos um link para confirmar o seu e-mail."
+    : "Use o seu e-mail e uma senha longa para entrar no Atlas.";
+
   return (
-    <IdentityPanel title="Criar conta de estudante" scene="enrollment" back={login}>
-      <section className="board" aria-labelledby="register-heading">
-        <header className="board-head">
-          <h2 id="register-heading">Dados da conta</h2>
-          <p>E-mail e senha</p>
-        </header>
-        <Action label="Criar conta" perform={create}>
-          {state.emailVerificationRequired && (
-            <p className="identity-lead">
-              Depois do cadastro, enviaremos um link para confirmar o seu e-mail.
-            </p>
-          )}
-          <Credentials creating />
-        </Action>
-      </section>
+    <IdentityPanel
+      title="Criar conta de estudante"
+      scene="enrollment"
+      back={login}
+      description={description}
+    >
+      <Action label="Criar conta" perform={create} className="identity-form">
+        <Credentials creating />
+      </Action>
     </IdentityPanel>
   );
 }
@@ -57,13 +55,11 @@ export function Register({ state, login, onRegistered }: RegisterProps) {
 function Closed({ login }: { login: string }) {
   return (
     <IdentityPanel title="Cadastro fechado" scene="enrollment" back={login}>
-      <div className="board">
-        <p className="row-note">
-          <Icon name="lock" size={16} />
-          Novas contas não estão sendo aceitas no momento. Quem já tem conta pode entrar
-          normalmente.
-        </p>
-      </div>
+      <p className="notice">
+        <Icon name="lock" size={16} />
+        Novas contas não estão sendo aceitas no momento. Quem já tem conta pode entrar
+        normalmente.
+      </p>
     </IdentityPanel>
   );
 }
@@ -71,16 +67,14 @@ function Closed({ login }: { login: string }) {
 function Received({ login }: { login: string }) {
   return (
     <IdentityPanel title="Cadastro recebido" scene="enrollment">
-      <div className="board">
-        <p className="row-note success" role="status">
-          <Icon name="success" size={16} />
-          Solicitação recebida. Entre com seu e-mail e senha.
-        </p>
-        <div className="board-row row-actions">
-          <ButtonLink href={login} primary press>
-            Entrar
-          </ButtonLink>
-        </div>
+      <p className="notice success" role="status">
+        <Icon name="success" size={16} />
+        Solicitação recebida. Entre com seu e-mail e senha.
+      </p>
+      <div className="identity-actions">
+        <ButtonLink href={login} primary press>
+          Entrar
+        </ButtonLink>
       </div>
     </IdentityPanel>
   );

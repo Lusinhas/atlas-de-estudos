@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { read } from "~/features/identity/session";
 import type { Selection } from "~/features/identity/setup";
-import { Icon } from "~/ui/elements";
+import { SettingRow } from "~/ui/settings";
 
 import { Passkeys } from "./passkeys";
 
@@ -51,30 +51,28 @@ export function Registered({
   const totp = records.totp ? { label: "aplicativo autenticador", last } : undefined;
 
   return (
-    <ul className="account-methods">
-      <li className="account-method">
-        <span className="identity-glyph">
-          <Icon name="phone" size={16} />
-        </span>
-        <div className="account-method-copy">
-          <h3>
-            Aplicativo autenticador
-            {records.totp && <span className="tag success">Ativo</span>}
-          </h3>
-          <p>Gere códigos de acesso no seu aplicativo.</p>
-        </div>
+    <div className="setting-group arrive">
+      <SettingRow
+        id="factors-aplicativo-autenticador"
+        title="Aplicativo autenticador"
+        description={
+          records.totp
+            ? "Ativo. Use o código atual do aplicativo depois da senha."
+            : "Gere códigos de acesso de seis dígitos no seu aplicativo."
+        }
+      >
         <button
           type="button"
-          className={records.totp ? "button danger small" : "button small"}
+          className={records.totp ? "button danger" : "button"}
           onClick={() => select({ method: "totp", remove: totp })}
         >
           {records.totp
             ? "Remover aplicativo autenticador"
             : "Configurar aplicativo autenticador"}
         </button>
-      </li>
+      </SettingRow>
       <Passkeys records={records.passkeys} last={last} select={select} />
-    </ul>
+    </div>
   );
 }
 

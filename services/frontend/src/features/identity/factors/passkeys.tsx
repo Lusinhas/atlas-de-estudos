@@ -1,5 +1,6 @@
 import type { Selection } from "~/features/identity/setup";
 import { Icon } from "~/ui/elements";
+import { SettingRow } from "~/ui/settings";
 
 import type { Methods } from "./registry";
 
@@ -13,25 +14,26 @@ let date: Intl.DateTimeFormat | undefined;
 
 export function Passkeys({ records, last, select }: PasskeysProps) {
   return (
-    <li className="account-method">
-      <span className="identity-glyph">
-        <Icon name="key" size={16} />
-      </span>
-      <div className="account-method-copy">
-        <h3>Passkeys</h3>
-        <p>Use biometria, PIN do dispositivo ou uma chave de segurança.</p>
-      </div>
-      <button
-        type="button"
-        className="button small"
-        onClick={() => select({ method: "passkey" })}
+    <>
+      <SettingRow
+        id="factors-passkeys"
+        title="Passkeys"
+        description="Use biometria, o PIN do aparelho ou uma chave de segurança."
       >
-        Cadastrar passkey
-      </button>
+        <button
+          type="button"
+          className="button"
+          onClick={() => select({ method: "passkey" })}
+        >
+          <Icon name="plus" size={16} />
+          Cadastrar passkey
+        </button>
+      </SettingRow>
       {records.length > 0 && (
         <ul className="account-passkeys" aria-label="Passkeys cadastradas">
           {records.map((key) => (
             <li key={key.id}>
+              <Icon name="key" size={16} />
               <span className="account-passkey">
                 <strong>{key.label}</strong>
                 <Created seconds={key.createdAt} />
@@ -52,7 +54,7 @@ export function Passkeys({ records, last, select }: PasskeysProps) {
           ))}
         </ul>
       )}
-    </li>
+    </>
   );
 }
 

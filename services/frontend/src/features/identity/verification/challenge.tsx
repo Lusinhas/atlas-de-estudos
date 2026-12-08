@@ -36,13 +36,16 @@ export function MfaChallenge({ methods, onComplete }: ChallengeProps) {
   }
 
   return (
-    <section className="board identity-step" aria-labelledby={`${id}-title`}>
-      <header className="board-head">
+    <section
+      className="identity-challenge identity-step"
+      aria-labelledby={`${id}-title`}
+    >
+      <div className="identity-challenge-head">
         <h2 id={`${id}-title`} ref={heading} tabIndex={-1}>
           Verificação em duas etapas
         </h2>
-        <p>Segunda etapa do acesso</p>
-      </header>
+        <p>Sua senha foi aceita. Confirme o acesso com um dos métodos da conta.</p>
+      </div>
       <MethodOptions
         methods={methods}
         selected={method}
@@ -52,12 +55,17 @@ export function MfaChallenge({ methods, onComplete }: ChallengeProps) {
       />
       {method ? (
         <div className="identity-step" key={method}>
-          <Action label={methodLabels[method].action} perform={verify} onBusy={setBusy}>
+          <Action
+            label={methodLabels[method].action}
+            perform={verify}
+            onBusy={setBusy}
+            className="identity-form"
+          >
             {method === "totp" && <Code />}
           </Action>
         </div>
       ) : (
-        <p className="row-note danger" role="alert">
+        <p className="notice danger" role="alert">
           <Icon name="alert" size={16} />
           Reinicie o login para consultar os métodos da conta.
         </p>

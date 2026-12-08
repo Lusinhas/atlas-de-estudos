@@ -86,16 +86,13 @@ export function ResetForm({
     challenge.method === "passkey" ? "Redefinir com passkey" : "Redefinir senha";
 
   return (
-    <section className="board" aria-labelledby="reset-heading">
-      <header className="board-head">
-        <h2 id="reset-heading">Troca de senha</h2>
-      </header>
-      <Action label={label} perform={complete}>
+    <>
+      <Action label={label} perform={complete} className="identity-form">
         <RecoveryFields method={challenge.method} />
       </Action>
-      <p className="board-row identity-switch">
+      <p className="identity-switch">
         <a href={recoveryLink}>Solicitar outro link</a>
       </p>
-    </section>
+    </>
   );
 }

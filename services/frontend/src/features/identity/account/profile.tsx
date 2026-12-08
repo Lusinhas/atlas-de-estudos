@@ -1,61 +1,73 @@
 import { navigate } from "~/features/identity/access";
 import { Action } from "~/features/identity/controls";
 import { roles, type StudentSession, submit } from "~/features/identity/session";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { ContentSection } from "~/features/identity/settings";
+import { Icon } from "~/ui/elements";
+import { SettingRow } from "~/ui/settings";
+import { Username } from "./username";
 
-export function Profile({ state }: { state: StudentSession }) {
-  const name = state.username || state.email || "";
-  const initial = [...name][0]?.toUpperCase();
-  const editorial = state.role && state.role !== "student";
+type Update = (change: (account: StudentSession) => StudentSession) => void;
 
+const duties = {
+  student: "Lê o acervo, resolve questões e guarda o próprio caderno.",
+  editor: "Também edita os materiais na área editorial.",
+  admin: "Também gerencia contas, políticas de acesso e seções do site.",
+};
+
+export function Profile({ state, update }: { state: StudentSession; update: Update }) {
+  const role = state.role ?? "student";
+
+  return (
+    <>
+      <ContentSection rows title="Dados da conta">
+        <SettingRow
+          id="account-e-mail"
+          title="E-mail"
+          description="Você entra no Atlas com este endereço."
+        >
+          <span className="setting-value">
+            <Address value={state.email ?? ""} />
+          </span>
+        </SettingRow>
+        <Username
+          initial={state.username}
+          onChange={(username) => update((account) => ({ ...account, username }))}
+        />
+        <SettingRow id="account-cargo" title="Cargo" description={duties[role]}>
+          <span className="setting-value">{roles[role]}</span>
+        </SettingRow>
+      </ContentSection>
+      <Session state={state} />
+    </>
+  );
+}
+
+function Session({ state }: { state: StudentSession }) {
   async function leave() {
     await submit("logout");
     navigate(state.accessRequired ? "/?conta=entrar" : "/entrar");
   }
 
   return (
-    <aside className="account-rail">
-      <section className="board" aria-label="Perfil">
-        <p className="board-title" aria-hidden="true">
-          Perfil
-        </p>
-        <div className="board-row account-identity">
-          <span className="account-avatar" aria-hidden="true">
-            {initial}
-          </span>
-          <div>
-            <strong>
-              <Address value={name} />
-            </strong>
-            {state.username && state.email && (
-              <span>
-                <Address value={state.email} />
-              </span>
-            )}
-            {state.role && <span className="tag">{roles[state.role]}</span>}
-          </div>
-        </div>
-        <div className="board-row account-actions">
-          {editorial && (
-            <ButtonLink href="/admin">
-              <Icon name="edit" size={16} />
-              Painel editorial
-            </ButtonLink>
-          )}
-          <Action
-            className="account-leave"
-            variant="secondary"
-            label={
-              <>
-                <Icon name="logout" size={16} />
-                Sair da conta
-              </>
-            }
-            perform={leave}
-          />
-        </div>
-      </section>
-    </aside>
+    <ContentSection rows title="Sessão">
+      <SettingRow
+        id="account-sair-da-conta"
+        title="Sair da conta"
+        description="Encerra a sessão neste aparelho. As outras abas abertas também saem."
+      >
+        <Action
+          className="setting-action"
+          variant="secondary"
+          label={
+            <>
+              <Icon name="logout" size={16} />
+              Sair da conta
+            </>
+          }
+          perform={leave}
+        />
+      </SettingRow>
+    </ContentSection>
   );
 }
 

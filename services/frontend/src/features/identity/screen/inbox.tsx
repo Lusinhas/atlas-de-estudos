@@ -8,26 +8,19 @@ const resent =
 
 export function Inbox({ login, recipient }: { login: string; recipient?: string }) {
   return (
-    <IdentityPanel title="Confira seu e-mail" scene="confirmation" back={login}>
-      <section className="board" aria-labelledby="inbox-heading">
-        <header className="board-head">
-          <h2 id="inbox-heading">Link de confirmação</h2>
-        </header>
-        {recipient && (
-          <p className="board-row identity-recipient">
-            <Icon name="at" size={16} />
-            <span>
-              E-mail informado: <strong>{recipient}</strong>
-            </span>
-          </p>
-        )}
-        <p className="row-note">
-          <Icon name="mail" size={16} />
-          Abra a mensagem do Atlas e siga o link para confirmar seu endereço. O link é
-          válido por 30 minutos.
-        </p>
-        {recipient && <Resend recipient={recipient} />}
-      </section>
+    <IdentityPanel
+      title="Confira seu e-mail"
+      scene="confirmation"
+      back={login}
+      description="Abra a mensagem do Atlas e siga o link para confirmar seu endereço. O link é válido por 30 minutos."
+    >
+      {recipient && (
+        <dl className="fact identity-recipient">
+          <dt>E-mail informado</dt>
+          <dd>{recipient}</dd>
+        </dl>
+      )}
+      {recipient && <Resend recipient={recipient} />}
     </IdentityPanel>
   );
 }
@@ -36,6 +29,7 @@ function Resend({ recipient }: { recipient: string }) {
   return (
     <Action
       variant="secondary"
+      className="identity-form"
       label={
         <>
           <Icon name="refresh" size={16} />

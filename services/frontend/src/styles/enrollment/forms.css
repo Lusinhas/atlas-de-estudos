@@ -14,10 +14,14 @@
   color: var(--text-soft);
   font-size: var(--size-ui);
   cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
 }
 
-.identity-options a,
-.identity-switch a {
+.identity-check:hover {
+  color: var(--text);
+}
+
+.identity-options a {
   display: inline-flex;
   align-items: center;
   min-height: var(--control-compact);
@@ -25,13 +29,9 @@
   font-weight: var(--weight-medium);
 }
 
-.identity-switch {
-  color: var(--text-faint);
-  font-size: var(--size-ui);
-}
-
 @media (max-width: 720px), (pointer: coarse) {
-  .identity-check {
+  .identity-check,
+  .identity-options a {
     min-height: 44px;
   }
 }

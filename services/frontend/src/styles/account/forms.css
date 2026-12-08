@@ -1,0 +1,92 @@
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.field-grid > * {
+  grid-column: span 3;
+  min-width: 0;
+}
+
+.field-grid > .span-2 {
+  grid-column: span 2;
+}
+
+.field-grid > .span-4 {
+  grid-column: span 4;
+}
+
+.field-grid > :where(.wide, .row-actions, fieldset, .notice, .field-error) {
+  grid-column: 1 / -1;
+}
+
+.field-grid
+  :where(input:not([type="checkbox"], [type="radio"], [type="file"]), select, textarea),
+.setting-form
+  :where(
+    input:not([type="checkbox"], [type="radio"], [type="file"]),
+    select,
+    textarea
+  ) {
+  width: 100%;
+}
+
+.setting-form {
+  display: grid;
+  gap: var(--space-4);
+  max-width: calc(34rem + 2 * var(--pad-box));
+  padding: var(--space-1) var(--pad-box) var(--space-5);
+}
+
+.setting-form.field-grid {
+  max-width: none;
+}
+
+.settings-form {
+  display: grid;
+  align-content: start;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+.settings-submit,
+.settings-form > .row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.settings-state {
+  margin-inline-start: auto;
+  color: var(--text-faint);
+  font: var(--size-small) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.settings-form > .action-error,
+.setting-form > .action-error {
+  margin-top: calc(-1 * var(--space-2));
+}
+
+@media (max-width: 720px) {
+  .field-grid > *,
+  .field-grid > .span-2,
+  .field-grid > .span-4 {
+    grid-column: 1 / -1;
+  }
+
+  .settings-submit > .button,
+  .settings-form > .row-actions > .button {
+    flex: 1 1 100%;
+  }
+
+  .settings-state {
+    margin-inline-start: 0;
+  }
+}

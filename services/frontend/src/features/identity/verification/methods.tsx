@@ -37,7 +37,7 @@ export function MethodOptions({ methods, selected, id, busy, select }: OptionsPr
     <fieldset className="verification-choices" disabled={busy}>
       <legend>Escolha como confirmar o acesso</legend>
       {methods.map((value) => (
-        <label className="verification-option" key={value}>
+        <label className="verification-option" key={value} data-invert="">
           <MethodCopy method={value} id={`${id}-${value}`} />
           <input
             type="radio"

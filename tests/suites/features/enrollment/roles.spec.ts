@@ -24,22 +24,26 @@ test("o editor criado pela administração entra no painel com a sessão de estu
     await creation.getByLabel("Senha", { exact: true }).fill(password);
     await creation.getByLabel("Cargo", { exact: true }).selectOption("editor");
     await Promise.all([page.waitForNavigation(), form.click()]);
-    await expect(page.getByRole("heading", { name: email })).toBeVisible();
+    await expect(page.getByRole("rowheader", { name: email })).toBeVisible();
     await page.goto(`${site.origin}/conta`);
     await page.getByRole("button", { name: "Sair da conta" }).click();
     await page.getByLabel("E-mail", { exact: true }).fill(email);
     await page.getByLabel("Senha", { exact: true }).fill(password);
     await page.getByRole("button", { name: "Entrar", exact: true }).click();
     await expect(page.getByText("Editor", { exact: true })).toBeVisible();
-    await page
-      .getByRole("link", { name: "Painel editorial", exact: true })
-      .first()
-      .click();
-    await expect(page.getByRole("list", { name: "Coleções editoriais" })).toBeVisible();
-    await expect(page.getByRole("link", { name: "Contas e acesso" })).toHaveCount(0);
+    await expect(
+      page.locator('a[href="/admin"]', { hasText: "Visão geral" }),
+    ).not.toHaveCount(0);
+    await page.goto(`${site.origin}/admin`);
+    await expect(
+      page.getByRole("table", { name: "Coleções editoriais" }),
+    ).toBeVisible();
+    await expect(page.locator('a[href="/admin/estudantes"]')).toHaveCount(0);
+    await expect(page.locator('a[href="/admin/secoes"]')).toHaveCount(0);
     expect((await page.goto(`${site.origin}/admin/estudantes`))?.status()).toBe(403);
 
     expect((await page.goto(`${site.origin}/admin/auditoria`))?.status()).toBe(403);
+    expect((await page.goto(`${site.origin}/admin/secoes`))?.status()).toBe(403);
     const audit = await page.request.get(`${site.origin}/api/admin/audit`);
     expect(audit.status()).toBe(403);
 

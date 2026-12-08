@@ -18,9 +18,9 @@ const marks: Record<Tone, string> = {
 
 export function RecoveryStatus({ heading, tone, actions, children }: StatusProps) {
   return (
-    <div className="board identity-step">
+    <div className="identity-status identity-step">
       <div
-        className={`row-note ${tone} recovery-status`}
+        className={`notice ${tone} recovery-status`}
         role={tone === "success" ? "status" : "alert"}
       >
         <Icon name={marks[tone]} size={16} />
@@ -29,7 +29,7 @@ export function RecoveryStatus({ heading, tone, actions, children }: StatusProps
           <p>{children}</p>
         </div>
       </div>
-      {actions && <div className="board-row row-actions">{actions}</div>}
+      {actions && <div className="identity-actions">{actions}</div>}
     </div>
   );
 }

@@ -1,16 +1,24 @@
 import { useState } from "react";
-import { AccountFactors } from "~/features/identity/factors";
+import { titles } from "~/features/identity/layout/route";
+import { Appearance, Notebook } from "~/features/identity/preferences";
+import { Security } from "~/features/identity/security";
 import { read, type StudentSession } from "~/features/identity/session";
-import { PageHeader } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
+import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
+import { Profile } from "./profile";
 
-import { Password } from "./password";
-import { Address, Profile } from "./profile";
-import { Username } from "./username";
+interface AccountProps {
+  initial: StudentSession;
+  screen: string;
+}
 
-type Update = (change: (account: StudentSession) => StudentSession) => void;
+const descriptions: Record<string, string> = {
+  conta: "Os dados que identificam a sua conta no Atlas.",
+  "conta/seguranca": "A senha, a verificação em duas etapas e a recuperação do acesso.",
+  "conta/aparencia": "Como o Atlas aparece neste aparelho.",
+  "conta/caderno": "As anotações e os registros de estudo guardados na sua conta.",
+};
 
-export function Account({ initial }: { initial: StudentSession }) {
+export function Account({ initial, screen }: AccountProps) {
   const [state, update] = useState(initial);
 
   function refresh() {
@@ -20,41 +28,16 @@ export function Account({ initial }: { initial: StudentSession }) {
   }
 
   return (
-    <div className="wrap page">
-      <Crumb trail={[{ label: "Minha conta" }]} />
-      <PageHeader
-        eyebrow="Conta de estudante"
-        title="Minha conta"
-        description="Gerencie seu acesso e os métodos de segurança da sua conta."
-        image="/art/sections/home-write.png"
+    <SettingsFrame>
+      <SettingsHead
+        title={titles[screen]}
+        description={descriptions[screen]}
+        titleId="identity-title"
       />
-      <div className="account-layout">
-        <div className="board-stack">
-          <Access state={state} update={update} />
-          <AccountFactors methods={state.methods} onChange={refresh} />
-        </div>
-        <Profile state={state} />
-      </div>
-    </div>
-  );
-}
-
-function Access({ state, update }: { state: StudentSession; update: Update }) {
-  return (
-    <section className="board" aria-labelledby="account-access">
-      <header className="board-head">
-        <h2 id="account-access">Acesso</h2>
-        {state.email && (
-          <p>
-            Entrada com <Address value={state.email} />
-          </p>
-        )}
-      </header>
-      <Username
-        initial={state.username}
-        onChange={(username) => update((account) => ({ ...account, username }))}
-      />
-      <Password />
-    </section>
+      {screen === "conta" && <Profile state={state} update={update} />}
+      {screen === "conta/seguranca" && <Security state={state} refresh={refresh} />}
+      {screen === "conta/aparencia" && <Appearance />}
+      {screen === "conta/caderno" && <Notebook />}
+    </SettingsFrame>
   );
 }

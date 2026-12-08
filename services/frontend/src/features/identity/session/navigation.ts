@@ -3,6 +3,9 @@ const screens: Record<string, string> = {
   "/cadastro": "cadastro",
   "/verificar-email": "verificar",
   "/conta": "conta",
+  "/conta/seguranca": "conta",
+  "/conta/aparencia": "conta",
+  "/conta/caderno": "conta",
 };
 const study =
   /^\/(?:aulas|treinos|questoes|provas|redacoes|simulados|busca|caderno|sincronizar)(?:\/|$)/;

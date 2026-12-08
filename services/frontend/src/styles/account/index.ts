@@ -1,4 +1,4 @@
 import "./settings.css";
-import "./profile.css";
-import "./cards.css";
+import "./rows.css";
+import "./forms.css";
 import "./methods.css";

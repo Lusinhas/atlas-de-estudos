@@ -69,10 +69,12 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await expect(remember).not.toBeChecked();
     await remember.check();
 
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "Perfil", level: 1 })).toBeVisible();
     const factors = page.waitForResponse(
       (res) => new URL(res.url()).pathname === "/api/student/mfa",
     );
-    await page.getByRole("button", { name: "Entrar", exact: true }).click();
+    await page.goto(`${origin}/conta/seguranca`);
     const response = await factors;
     expect(response.status()).toBe(200);
     expect(await response.json()).toEqual({ totp: false, passkeys: [] });
@@ -86,6 +88,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
       sameSite: "Lax",
     });
     expect(cookie?.expires).toBeGreaterThan(Date.now() / 1000);
+    await page.goto(`${origin}/conta`);
     await page.getByRole("button", { name: "Sair da conta" }).click();
     await expect(
       page.getByRole("button", { name: "Entrar", exact: true }),

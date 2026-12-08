@@ -53,7 +53,7 @@ export function Provision({ setup }: { setup: Prepared }) {
           </div>
         </details>
       </div>
-      <fieldset className="row-group totp-confirm">
+      <fieldset className="identity-group totp-confirm">
         <legend>Confirme o vínculo</legend>
         <Code />
       </fieldset>

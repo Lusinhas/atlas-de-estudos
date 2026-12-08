@@ -82,15 +82,21 @@ function Submit({ label, variant, busy, disabled }: SubmitProps) {
       disabled={disabled}
       aria-disabled={busy || undefined}
     >
-      <span className="action-label">{label}</span>
-      {busy && <span className="action-busy">Aguarde…</span>}
+      <span className="swap action-swap">
+        <span className="action-label" data-hidden={busy || undefined}>
+          {label}
+        </span>
+        <span className="action-busy" data-hidden={busy ? undefined : ""}>
+          Aguarde…
+        </span>
+      </span>
     </button>
   );
 }
 
 function Problem({ id, message }: { id: string; message: string }) {
   return (
-    <p className="row-note danger action-error" id={id} aria-hidden="true">
+    <p className="field-error action-error" id={id} aria-hidden="true">
       <Icon name="alert" size={16} />
       {message}
     </p>
