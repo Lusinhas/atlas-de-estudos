@@ -163,11 +163,6 @@
   box-shadow: var(--depth-key);
 }
 
-.brand-form .button.quiet[aria-disabled="true"] {
-  --button-surface: transparent;
-  --button-line: transparent;
-}
-
 @media (max-width: 720px) {
   .brand-preview {
     grid-template-columns: minmax(0, 1fr);

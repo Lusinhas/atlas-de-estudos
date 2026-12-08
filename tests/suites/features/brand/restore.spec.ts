@@ -35,6 +35,8 @@ test("Restaurar padrão volta ao nome e ao ícone do Atlas em todo o site", asyn
   ).toHaveAttribute("src", "/favicon.svg");
   await expect(panel.getByText("Alterações ainda não salvas")).toBeVisible();
   await expect(restore).toHaveAttribute("aria-disabled", "true");
+  await expect(restore).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+  await expect(restore).toHaveCSS("border-top-color", "rgba(0, 0, 0, 0)");
 
   const save = panel.getByRole("button", { name: "Salvar identidade" });
   const { sent, saved } = await savedIdentity(page, () => save.click());
