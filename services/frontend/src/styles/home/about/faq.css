@@ -8,13 +8,6 @@
   padding-block: var(--space-12);
 }
 
-.faq-intro {
-  padding: var(--space-4) var(--pad-box);
-  border-bottom: 1px solid var(--line);
-  color: var(--text-soft);
-  text-wrap: pretty;
-}
-
 @media (max-width: 860px) {
   .about {
     margin-top: var(--space-10);

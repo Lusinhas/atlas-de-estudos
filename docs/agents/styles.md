@@ -580,7 +580,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/brand/](../../services/frontend/src/styles/ui/brand/)
 
 - [index.ts](../../services/frontend/src/styles/ui/brand/index.ts) — Carrega a marca do Atlas, usada no cabeçalho. Vem antes do cabeçalho na cascata.
-- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Compõe a assinatura com o símbolo de 32 px e o nome em duas linhas, “Atlas” e “de estudos”, na altura do símbolo, e leva a marca à cor de link sob o ponteiro.
+- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Compõe a assinatura com o símbolo de 28 px e o nome “Atlas” ao lado, e leva a marca à cor de link sob o ponteiro.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 

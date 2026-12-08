@@ -100,7 +100,7 @@ export function PublicBar(props: PublicBarProps) {
     <header className="mast mast-public">
       <div className="wrap mast-bar">
         <div className="mast-start">
-          <Brand full />
+          <Brand />
         </div>
         <nav className="mast-public-links" aria-label="Seções do Atlas">
           {(sections ? links : anchors).map(([href, label]) => (

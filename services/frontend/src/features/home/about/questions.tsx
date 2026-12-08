@@ -12,10 +12,6 @@ export function Questions({ access }: { access?: Access }) {
             <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
             <span className="sheet-label">Dúvidas frequentes</span>
           </header>
-          <p className="faq-intro">
-            De onde vêm as questões, o que fica guardado na sua conta e quem fez cada
-            parte do acervo.
-          </p>
           {items.map(([icon, title, text, link, href]) => (
             <details key={icon} className="disclosure faq-item">
               <summary>

@@ -1250,7 +1250,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
-- [brand.tsx](../../services/frontend/src/ui/common/brand.tsx) — Compõe a marca do Atlas utilizada na navegação.
+- [brand.tsx](../../services/frontend/src/ui/common/brand.tsx) — Compõe a marca do Atlas utilizada nas barras: o símbolo e o nome “Atlas”, anunciados como “Atlas de estudos, início”.
 - [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a marca, a trilha de navegação e a tela de conteúdo indisponível.
 - [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
 - [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo vetorial da marca, um A branco sobre o quadrado azul de caneta cortado por um traço de marca-texto, usado pelo componente `Brand` e pelo favicon.
