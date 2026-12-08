@@ -1,5 +1,6 @@
 use std::future::Future;
 use std::sync::Mutex;
+use std::sync::atomic::{AtomicU64, Ordering};
 
 use serde_json::Value;
 
@@ -9,7 +10,10 @@ use crate::transport::response::Failure;
 
 const REVISION: &str = "SELECT version FROM export_revision WHERE id = 1";
 
+static GENERATION: AtomicU64 = AtomicU64::new(0);
+
 struct Entry {
+    generation: u64,
     checked: u64,
     revision: Value,
     value: Value,
@@ -53,6 +57,11 @@ impl Catalog {
     fn fresh(&self, moment: u64, revision: Option<&Value>) -> Option<Value> {
         let mut slot = self.0.lock().ok()?;
         let entry = slot.as_mut()?;
+
+        if entry.generation != GENERATION.load(Ordering::Relaxed) {
+            return None;
+        }
+
         let recent = moment >= entry.checked && moment - entry.checked < LIFETIME;
         let current = revision.is_some_and(|revision| *revision == entry.revision);
 
@@ -66,10 +75,15 @@ impl Catalog {
     fn store(&self, checked: u64, revision: Value, value: Value) {
         if let Ok(mut slot) = self.0.lock() {
             *slot = Some(Entry {
+                generation: GENERATION.load(Ordering::Relaxed),
                 checked,
                 revision,
                 value,
             });
         }
     }
+}
+
+pub(crate) fn changed() {
+    GENERATION.fetch_add(1, Ordering::Relaxed);
 }

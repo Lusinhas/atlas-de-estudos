@@ -67,6 +67,7 @@ impl<'a> Restoration<'a> {
 
         self.writes.push(audit);
         self.db.commit(self.writes).await?;
+        crate::platform::cache::changed();
 
         Ok((self.counts, created))
     }

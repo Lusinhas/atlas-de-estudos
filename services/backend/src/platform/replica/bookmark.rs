@@ -11,6 +11,7 @@ use crate::transport::request::{Cookie, attach, cookie};
 
 const COOKIE: &str = "atlas_bookmark";
 const LIFETIME: u32 = 120;
+const SESSIONS: [&str; 2] = ["atlas_student_session", "atlas_admin_session"];
 
 pub(crate) fn constraint<'a>(method: &Method, headers: &'a HeaderMap) -> &'a str {
     if let Some(bookmark) = cookie(headers, COOKIE).filter(|value| valid(value)) {
@@ -59,7 +60,11 @@ pub(crate) fn remember(
     headers: &HeaderMap,
     response: &mut Response,
 ) {
-    if !writes(method) || response.status().is_server_error() {
+    let signed = SESSIONS
+        .iter()
+        .any(|name| cookie(headers, name).is_some_and(|value| !value.is_empty()));
+
+    if !signed || !writes(method) || response.status().is_server_error() {
         return;
     }
 

@@ -44,6 +44,7 @@ pub async fn remove(
     )?);
     writes.push(admin.audit(&db, "delete", section.name, &id)?);
     db.commit(writes).await?;
+    crate::platform::cache::changed();
 
     Ok(reply(200, json!({ "ok": true, "id": id })))
 }
