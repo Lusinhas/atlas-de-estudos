@@ -1,8 +1,15 @@
-import { legacyStep, linkStep, type Step, safeNext, withStep } from "./links";
+import {
+  legacyAddress,
+  legacyStep,
+  linkStep,
+  type Step,
+  safeNext,
+  withStep,
+} from "./links";
 
 type Show = (step: Step | undefined, opener?: Element | null) => void;
 
-let host: Promise<Show> | undefined;
+const show = retrying(() => import("./host").then(({ mount }): Show => mount()));
 
 export function watchDialog() {
   const current = new URL(location.href);
@@ -21,7 +28,7 @@ export function watchDialog() {
   void sync();
 }
 
-export function openAccess(step: Step, next?: string) {
+export function openAccess(step: Step, next?: string, fallback?: string) {
   const current = new URL(location.href);
   const open = current.searchParams.has("acesso");
   const kept = next ?? (open ? current.searchParams.get("next") : null);
@@ -34,7 +41,26 @@ export function openAccess(step: Step, next?: string) {
     history.pushState({ access: true }, "", target);
   }
 
-  void show().then((render) => render(step, opener));
+  show().then(
+    (render) => render(step, opener),
+    () =>
+      location.assign(fallback ?? legacyAddress(step, safeNext(kept, current.origin))),
+  );
+}
+
+export function retrying<T>(load: () => Promise<T>) {
+  let pending: Promise<T> | undefined;
+
+  const get = () => {
+    pending ??= load().catch((error: unknown) => {
+      pending = undefined;
+      throw error;
+    });
+
+    return pending;
+  };
+
+  return Object.assign(get, { loaded: () => pending !== undefined });
 }
 
 function intercept(event: MouseEvent) {
@@ -48,7 +74,7 @@ function intercept(event: MouseEvent) {
 
   event.preventDefault();
   link?.focus({ preventScroll: true });
-  openAccess(step, safeNext(url.searchParams.get("next"), url.origin));
+  openAccess(step, safeNext(url.searchParams.get("next"), url.origin), link?.href);
 }
 
 function target(event: MouseEvent) {
@@ -80,13 +106,7 @@ function stepOf(url: URL, link: HTMLAnchorElement) {
 async function sync() {
   const step = linkStep(new URL(location.href));
 
-  if (step || host) {
-    (await show())(step);
+  if (step || show.loaded()) {
+    (await show().catch(() => () => undefined))(step);
   }
-}
-
-function show() {
-  host ??= import("./host").then(({ mount }) => mount());
-
-  return host;
 }
