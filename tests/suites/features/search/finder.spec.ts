@@ -106,6 +106,11 @@ async function finder(page: Page) {
   const opener = header.getByRole("button", { name: "Buscar no Atlas" });
 
   await opener.or(search).first().waitFor();
+  await page
+    .locator("#busca-global")
+    .evaluate((sheet) =>
+      Promise.allSettled(sheet.getAnimations().map((motion) => motion.finished)),
+    );
 
   if (!(await search.isVisible())) {
     await opener.click();

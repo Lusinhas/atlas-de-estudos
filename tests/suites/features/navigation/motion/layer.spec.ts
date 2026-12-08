@@ -121,13 +121,13 @@ test("a navegação troca de página numa View Transition e a lista troca no lug
   await page.waitForLoadState("networkidle");
   await page.evaluate(() => document.activeViewTransition?.finished);
 
-  const select = page.locator("form[data-catalog-filter] select[name=instituicoes]");
-  await select.evaluate((node: HTMLSelectElement) => {
-    node.value = node.options[1]?.value ?? "";
-    node.dispatchEvent(new Event("change", { bubbles: true }));
-  });
+  const search = page
+    .locator("form[data-catalog-filter]")
+    .getByRole("searchbox", { name: "Pesquisar" });
+  await search.fill("zzzzinexistente");
+  await search.press("Enter");
 
-  await expect(page).toHaveURL(/instituicoes=/);
+  await expect(page).toHaveURL(/busca=zzzzinexistente/);
   await expect
     .poll(() => page.locator("html").getAttribute("data-swaps"))
     .toBe("atlas-swap:atlas-swap-0,atlas-swap-1");
