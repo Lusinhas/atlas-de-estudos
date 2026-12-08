@@ -18,6 +18,7 @@ export interface Course extends Topic {
   count?: number;
   stageCount?: number;
   itemCount?: number;
+  readingMinutes?: number;
   icon?: EmblemIcon | null;
   category?: Category | null;
 }
@@ -40,4 +41,15 @@ export function amount(value: number | undefined, singular: string, plural: stri
   const count = value ?? 0;
 
   return `${count.toLocaleString("pt-BR")} ${count === 1 ? singular : plural}`;
+}
+
+export function duration(minutes: number) {
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+
+  if (!hours) {
+    return `${minutes} min`;
+  }
+
+  return rest ? `${hours}h${String(rest).padStart(2, "0")}` : `${hours}h`;
 }

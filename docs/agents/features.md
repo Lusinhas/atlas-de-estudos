@@ -67,10 +67,12 @@ A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend 
 - [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
 - [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
-Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. Use esse total nas linhas, nos cartões e na abertura do curso, em vez de somar de novo no navegador.
+Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. O cartão da biblioteca e a capa do curso mostram esse total sem somar de novo no navegador e o escondem quando vale zero. A função `duration`, em `course/outline.ts`, escreve “45 min” ou “1h20” sem quebra de linha.
 
 - [Filtros e minutos da biblioteca](../../services/backend/src/features/study/facets/totals.rs)
 - [Minutos no SQL da biblioteca](../../services/backend/tests/listing/courses.rs)
+- [Tempo no cartão e na capa](../../services/frontend/tests/study/catalog/time.test.ts)
+- [Tempo do curso no navegador](../../tests/suites/features/study/course/time.spec.ts)
 
 O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, abre com a caixa da aula, que traz as ferramentas de leitura e a sequência de modos, apresenta cada modo em caixas numeradas pela mesma lista do sumário (`contents/entries.ts` e `boxes/numbers.ts`) e troca de modo pelo histórico do navegador, sem recarregar a página. Todos os modos terminam nas caixas de fontes e de anotações e no bloco **Ao terminar**, que reúne o resumo da leitura e da verificação, a conclusão e um único próximo passo calculado em `completion/next.ts`. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
 

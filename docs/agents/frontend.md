@@ -1035,7 +1035,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/catalog/](../../services/frontend/src/features/study/catalog/)**
 
-- [card.tsx](../../services/frontend/src/features/study/catalog/card.tsx) — Renderiza o cartão de curso da prateleira: ícone grande, título como link que cobre o cartão, descrição em duas linhas, etapas e aulas na linha de metadados e, no rodapé, o progresso montado como ilha `course-progress` com a indicação **Começar**, **Continuar** ou **Rever**.
+- [card.tsx](../../services/frontend/src/features/study/catalog/card.tsx) — Renderiza o cartão de curso da prateleira: ícone grande, título como link que cobre o cartão, descrição em duas linhas, etapas, aulas e o tempo de leitura do curso (`readingMinutes`) com relógio na linha de metadados, sem o tempo zero, e, no rodapé, o progresso montado como ilha `course-progress` com a indicação **Começar**, **Continuar** ou **Rever**.
 - [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Ordena as áreas pela posição da equipe e mostra cada uma como prateleira, com o ícone, o nome e a etiqueta da quantidade de cursos no título, até três cartões, o tamanho da prateleira em `data-size` para as prateleiras pequenas ficarem lado a lado e **Ver todos** a partir de três cursos, que o CSS mostra quando a linha esconde cursos; na área escolhida, mostra todos os cartões, e sem cursos, o estado vazio.
 - [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Monta a barra compartilhada de filtros com a busca e os filtros **Área**, **Disciplina** (limitada à área escolhida) e **Formato** com nomes claros e contagens, depois de converter `tipos` em `formato` e descartar valores desconhecidos.
 - [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas.
@@ -1044,13 +1044,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/study/course/](../../services/frontend/src/features/study/course/)**
 
 - [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes internos dos tipos de conteúdo, os nomes claros dos formatos para o estudante e o rótulo da contagem de aulas.
-- [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe os rótulos de classificação, os contratos de cursos e tópicos e os auxiliares de agrupamento e contagem.
-- [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos, com o ícone e o resumo da categoria, e tópicos, agrupa os itens da estrutura curricular e formata quantidades no singular ou no plural.
+- [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe os rótulos de classificação, os contratos de cursos e tópicos e os auxiliares de agrupamento, contagem e duração.
+- [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos, com o ícone, o resumo da categoria e o tempo de leitura somado pela API, e tópicos, agrupa os itens da estrutura curricular, formata quantidades no singular ou no plural e escreve os tempos como “45 min” ou “1h20”, com espaço inseparável antes de “min”.
 
 **[features/study/curriculum/](../../services/frontend/src/features/study/curriculum/)**
 
 - [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
-- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com o caminho, a capa em caixa (ícone da disciplina, área quando difere do título, título, descrição, dados e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral.
+- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com o caminho, a capa em caixa (ícone da disciplina, área quando difere do título, título, descrição, dados de etapas, aulas e leitura, esta vinda de `readingMinutes` e omitida quando vale zero, e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral.
 - [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o aviso de curso sem aulas publicadas, repassando as aulas concluídas.
 - [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título e, abaixo dele, a linha de metadados com aulas, minutos e, para quem entrou, as concluídas; as linhas de aula têm numeração 1.1, minutos e a marca **Concluída**, e a etapa termina com a linha neutra **Praticar esta etapa**.
 - [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com o progresso da conta (porcentagem, barra, aulas e a próxima aula como link), o convite **Entrar** para o visitante e o link discreto para outros cursos da área.
@@ -1059,9 +1059,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [card.tsx](../../services/frontend/src/features/study/layout/card.tsx) — Renderiza a linha de catálogo de uma trilha: o ladrilho compacto do ícone, o título como link que cobre a linha, a descrição em até duas linhas e os contadores em linha de metadados logo abaixo, com o estado da conta à direita, depois de um fio.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe a ficha de catálogo, as marcas, o painel e as linhas comuns ao catálogo e às telas de estudo.
-- [marks.tsx](../../services/frontend/src/features/study/layout/marks.tsx) — Mostra o ícone decorativo de um curso ou trilha, a marca discreta **Concluída** com o círculo verde que entra com escala e o medidor de progresso.
+- [marks.tsx](../../services/frontend/src/features/study/layout/marks.tsx) — Mostra o ícone decorativo de um curso ou trilha, a marca discreta **Concluída** com o círculo verde que entra com escala, o tempo de leitura com relógio num `<time>` com a duração ISO e o medidor de progresso.
 - [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece a caixa rotulada com cabeçalho e a linha de metadados das quantidades à direita, que pode servir de região de resultados atualizada no lugar, e a linha de estado vazio com arte e ação opcionais.
-- [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe e, logo abaixo, a linha de metadados com o estado e a seta, o tempo de leitura com relógio, os contadores com número em negrito, a sequência de dados e a lista de termos, valores e ícones.
+- [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe e, logo abaixo, a linha de metadados com o estado e a seta, os contadores com número em negrito, que aceitam itens extras como o tempo de leitura, e a lista de termos, valores e ícones.
 
 **[features/study/progress/](../../services/frontend/src/features/study/progress/)**
 

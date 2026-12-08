@@ -171,7 +171,7 @@ test("a busca mostra aulas em linhas com o curso em etiqueta quando a lista mist
   expect(html).toContain('<ul class="pr-list st-rows" aria-label="Aulas encontradas">');
   expect(html).toContain('<span class="tag st-course-tag">');
   expect(html).toContain('data-variant="glyph"');
-  expect(html).toContain('<time dateTime="PT4M">4 min</time>');
+  expect(html).toContain('<time dateTime="PT4M">4\u00a0min</time>');
   expect(html).not.toContain("Ler aula");
   expect(html).not.toContain('class="sheet st-card"');
 });

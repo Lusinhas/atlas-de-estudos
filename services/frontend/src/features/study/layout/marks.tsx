@@ -1,4 +1,4 @@
-import type { Course } from "~/features/study/course";
+import { type Course, duration } from "~/features/study/course";
 import { Icon } from "~/ui/elements";
 import { Emblem } from "~/ui/emblem";
 import type { Variant } from "~/ui/scene";
@@ -33,6 +33,15 @@ export function Done({ label = "Concluída" }: { label?: string }) {
         <Icon name="correct" size={16} />
       </span>
       <span className="st-done-label">{label}</span>
+    </span>
+  );
+}
+
+export function Minutes({ value }: { value: number }) {
+  return (
+    <span className="st-time">
+      <Icon name="clock" size={16} />
+      <time dateTime={`PT${value}M`}>{duration(value)}</time>
     </span>
   );
 }

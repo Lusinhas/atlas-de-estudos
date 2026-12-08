@@ -49,26 +49,13 @@ export function Line(props: LineProps) {
   );
 }
 
-export function Minutes({ value }: { value: number }) {
-  return (
-    <span className="st-time">
-      <Icon name="clock" size={16} />
-      <time dateTime={`PT${value}M`}>{value} min</time>
-    </span>
-  );
+interface CountsProps {
+  items: Count[];
+  className?: string;
+  children?: ReactNode;
 }
 
-export function Facts({ items }: { items: string[] }) {
-  return (
-    <small className="meta st-facts">
-      {items.map((item) => (
-        <span key={item}>{item}</span>
-      ))}
-    </small>
-  );
-}
-
-export function Counts({ items, className }: { items: Count[]; className?: string }) {
+export function Counts({ items, className, children }: CountsProps) {
   return (
     <span className={className ? `meta ${className}` : "meta"}>
       {items.map(([value, singular, plural]) => (
@@ -78,6 +65,7 @@ export function Counts({ items, className }: { items: Count[]; className?: strin
           </span>
         </span>
       ))}
+      {children}
     </span>
   );
 }

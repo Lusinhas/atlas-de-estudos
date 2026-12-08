@@ -1,5 +1,5 @@
 import type { Course } from "~/features/study/course";
-import { type Count, Counts, CourseIcon } from "~/features/study/layout";
+import { type Count, Counts, CourseIcon, Minutes } from "~/features/study/layout";
 import { CourseProgress } from "~/features/study/progress";
 import { courseLink } from "~/features/study/routing";
 import { Island } from "~/ui/islands";
@@ -7,6 +7,7 @@ import { Island } from "~/ui/islands";
 export function CourseCard({ course }: { course: Course }) {
   const description = course.description?.trim();
   const total = course.count ?? 0;
+  const minutes = course.readingMinutes ?? 0;
 
   return (
     <article className="sheet st-card">
@@ -18,7 +19,9 @@ export function CourseCard({ course }: { course: Course }) {
           <a href={courseLink(course.slug)}>{course.title}</a>
         </h3>
         {description && <p>{description}</p>}
-        <Counts items={counts(course, total)} className="st-card-counts" />
+        <Counts items={counts(course, total)} className="st-card-counts">
+          {minutes > 0 && <Minutes value={minutes} />}
+        </Counts>
       </div>
       <footer className="sheet-foot st-card-foot">
         <Island

@@ -1,5 +1,5 @@
 import type { Lesson } from "~/features/reading/publication";
-import type { Course } from "~/features/study/course";
+import { type Course, duration } from "~/features/study/course";
 import { CourseIcon, Data } from "~/features/study/layout";
 import {
   type Resume,
@@ -67,7 +67,7 @@ function Cover({ data: { course, stages }, lessons, next }: CoverProps) {
         )}
         <h1>{course.title}</h1>
         {course.description && <p>{course.description}</p>}
-        <Data items={facts(stages, lessons)} />
+        <Data items={facts(course, stages, lessons)} />
       </div>
       <div className="st-cover-actions">
         {next.lesson && <Continue next={next} course={course.slug} />}
@@ -95,15 +95,12 @@ function Continue({ next, course }: { next: Resume; course: string }) {
   );
 }
 
-function facts(stages: Stage[], lessons: Lesson[]) {
-  const minutes = lessons.reduce(
-    (sum, lesson) => sum + (lesson.readingMinutes || 0),
-    0,
-  );
+function facts(course: Course, stages: Stage[], lessons: Lesson[]) {
+  const minutes = course.readingMinutes ?? 0;
   const items: [string, string][] = [
     ["Etapas", stages.length ? stages.length.toLocaleString("pt-BR") : ""],
     ["Aulas", lessons.length.toLocaleString("pt-BR")],
-    ["Leitura", minutes ? `${minutes.toLocaleString("pt-BR")} min` : ""],
+    ["Leitura", minutes > 0 ? duration(minutes) : ""],
   ];
 
   return items.filter(([, value]) => value);
