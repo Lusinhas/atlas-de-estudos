@@ -1,6 +1,6 @@
 import { expect } from "@playwright/test";
 import { test } from "~/platform/hosting/site";
-import { apply, board, boardsLayout, onPhone, openBoards } from "./layout";
+import { addBoard, apply, board, boardsLayout, onPhone, openBoards } from "./layout";
 
 test.use({ catalog: false });
 
@@ -16,21 +16,19 @@ const names = [
   "SuperintendênciaIntermunicipalDeAvaliaçãoEducacional",
 ];
 
-test("o arquivo sem instituições oferece só a busca e o ano", async ({
-  page,
-  site,
-}) => {
+test("o arquivo sem provas oferece só a busca", async ({ page, site }) => {
   await page.goto(new URL("/provas", site.origin).href);
   const bar = page.locator("form[data-filter-bar]");
 
-  await expect(bar.getByRole("button", { name: /^Instituição/ })).toHaveCount(0);
+  await expect(
+    bar.getByRole("button", { name: /^(Instituição|Ano|Fase)/ }),
+  ).toHaveCount(0);
   await expect(page.locator("main").getByRole("status")).toHaveText(
     "Nenhuma prova encontrada para essa seleção.",
   );
   await expect(page.locator("[data-catalog-results] h2")).toHaveText("0 provas");
   if (onPhone(page)) {
-    await bar.getByRole("button", { name: /^Filtros/ }).click();
-    await expect(page.getByRole("textbox", { name: "Ano" })).toBeVisible();
+    await expect(bar.getByRole("button", { name: /^Filtros/ })).toHaveCount(0);
     return;
   }
 
@@ -47,10 +45,7 @@ test("a instituição escolhida conserva a busca digitada e o ano", async ({
   site,
 }) => {
   const db = await site.host.getD1Database("DB", "atlas-backend");
-  await db
-    .prepare(`INSERT INTO institutions (id, slug, name, short_name, created_at)
-      VALUES ('local', 'local', 'BL', 'BL', CURRENT_TIMESTAMP)`)
-    .run();
+  await addBoard(db, "local", "BL", 2025);
   const archive = new URL("/provas?anos=2025&busca=vestibular&pagina=2", site.origin);
   await page.goto(archive.href);
   await page.getByRole("searchbox", { name: "Pesquisar" }).fill("  prova nova  ");
@@ -86,10 +81,11 @@ test("muitas instituições cabem no menu, com busca e nomes longos", async ({
   site,
 }) => {
   const db = await site.host.getD1Database("DB", "atlas-backend");
-  const insert =
-    db.prepare(`INSERT INTO institutions (id, slug, name, short_name, created_at)
-    VALUES (?1, ?1, ?2, ?2, CURRENT_TIMESTAMP)`);
-  await db.batch(names.map((name, index) => insert.bind(`banca-${index}`, name)));
+  for (const [index, name] of names.entries()) {
+    const phase = index % 2 ? "2ª fase" : "1ª fase";
+    await addBoard(db, `banca-${index}`, name, 2018 + index, phase);
+  }
+
   await page.goto(new URL("/provas", site.origin).href);
 
   const boards = await openBoards(page);
@@ -107,12 +103,28 @@ test("muitas instituições cabem no menu, com busca e nomes longos", async ({
   const find = page.getByRole("searchbox", { name: "Buscar opção de instituição" });
   await expect(find).toBeFocused();
   await find.fill("serra");
-  await expect(boards.getByRole("link")).toHaveText(["Instituto da Serra"]);
+  await expect(boards.getByRole("link")).toHaveText([/^Instituto da Serra/]);
   await find.fill("zzz");
-  await expect(page.getByText("Nenhuma opção encontrada.")).toBeVisible();
+  await expect(
+    boards.locator("..").getByText("Nenhuma opção encontrada."),
+  ).toBeVisible();
   await page.keyboard.press("Escape");
   await page.keyboard.press("Escape");
   await expect(boards).toBeHidden();
+
+  const bar = page.locator("form[data-filter-bar]");
+  await bar.getByRole("button", { name: /^Ano/ }).click();
+  const years = bar.getByRole("list", { name: "Ano" }).getByRole("link");
+  await expect(years.nth(1)).toHaveText(/^2026/);
+  await expect(years.last()).toHaveText(/^2018/);
+  await page.keyboard.press("Escape");
+  await bar.getByRole("button", { name: /^Fase/ }).click();
+  await expect(bar.getByRole("list", { name: "Fase" }).getByRole("link")).toHaveText([
+    /^Todas/,
+    /^1ª fase/,
+    /^2ª fase/,
+  ]);
+  await page.keyboard.press("Escape");
 
   await page.getByRole("link", { name: "Montar simulado" }).click();
   await expect(page).toHaveURL(new URL("/simulados", site.origin).href);

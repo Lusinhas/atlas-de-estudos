@@ -247,13 +247,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/exams/archive/](../../services/frontend/src/features/exams/archive/)**
 
 - [index.ts](../../services/frontend/src/features/exams/archive/index.ts) — Expõe o arquivo de provas.
-- [filters.tsx](../../services/frontend/src/features/exams/archive/filters.tsx) — Monta a barra de filtros compartilhada do arquivo com a busca, **Instituição** como filtro múltiplo, que só aparece com instituições no acervo, e o ano em **Mais filtros**, contado no botão e nas etiquetas.
-- [list.tsx](../../services/frontend/src/features/exams/archive/list.tsx) — Exibe a abertura com **Montar simulado** como ação principal, a barra de filtros e o painel paginado de provas, com a contagem no singular ou no plural no título, o aviso de lista vazia e a linha de cada caderno.
+- [facets.ts](../../services/frontend/src/features/exams/archive/facets.ts) — Descreve os filtros do arquivo: **Instituição** múltipla com o número de provas do catálogo, **Ano** múltiplo com os anos do arquivo do mais recente ao mais antigo, **Fase** e, com mais de um tipo, **Tipo**, contados pela amostra quando ela cobre todo o arquivo e escondidos quando não têm opções.
+- [filters.tsx](../../services/frontend/src/features/exams/archive/filters.tsx) — Monta a barra de filtros compartilhada do arquivo com a busca e os filtros descritos a partir do catálogo e da amostra de provas.
+- [list.tsx](../../services/frontend/src/features/exams/archive/list.tsx) — Exibe a abertura com **Montar simulado** como ação principal e o número de bancas com provas, a barra de filtros e o painel paginado de provas, com a contagem no singular ou no plural no título, o aviso de lista vazia e a linha de cada caderno.
 
 **[features/exams/booklet/](../../services/frontend/src/features/exams/booklet/)**
 
 - [index.ts](../../services/frontend/src/features/exams/booklet/index.ts) — Expõe a página do caderno e o contrato `Exam`.
-- [exam.ts](../../services/frontend/src/features/exams/booklet/exam.ts) — Define `Exam`, o contrato de edição com instituição, fase, ano, links e metadados do caderno.
+- [exam.ts](../../services/frontend/src/features/exams/booklet/exam.ts) — Define `Exam`, o contrato de edição com instituição, fase, tipo, ano, links e metadados do caderno.
 - [page.tsx](../../services/frontend/src/features/exams/booklet/page.tsx) — Apresenta a edição de prova com o título de banca e ano, o caminho pelo arquivo, a linha com caderno, fase e questões e a ação principal **Resolver em sequência**, que abre a primeira questão no contexto do caderno.
 - [questions.tsx](../../services/frontend/src/features/exams/booklet/questions.tsx) — Lista as questões do caderno em um painel paginado, com o número na margem, o trecho do enunciado como título, a âncora `q-<id>` e o contexto do caderno no link.
 - [rail.tsx](../../services/frontend/src/features/exams/booklet/rail.tsx) — Compõe a coluna lateral do caderno com instituição, ano, fase, caderno e questões e os acessos à prova original, ao gabarito e a **Montar um simulado**.
@@ -572,8 +573,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/practice/routing/index.ts) — Expõe a identificação das rotas de prática, os parâmetros públicos, o carregador de dados e o contexto de sequência da questão.
 - [context.ts](../../services/frontend/src/features/practice/routing/context.ts) — Calcula no servidor a sequência de uma questão aberta pela lista do banco (`lista`) ou por um caderno (`caderno`): posição, total e as questões anterior e seguinte, consultando a página vizinha quando a questão está na borda.
-- [load.ts](../../services/frontend/src/features/practice/routing/load.ts) — Consulta os recursos do backend para provas, questões, redações e simulados conforme a URL e anexa à questão o contexto de sequência da lista ou do caderno.
-- [query.ts](../../services/frontend/src/features/practice/routing/query.ts) — Traduz os parâmetros públicos da URL para o contrato da API e identifica caminhos de prática.
+- [load.ts](../../services/frontend/src/features/practice/routing/load.ts) — Consulta os recursos do backend para provas, questões, redações e simulados conforme a URL, junta às listagens o catálogo das provas e uma amostra de até 100 itens que descreve os filtros, e anexa à questão o contexto de sequência da lista ou do caderno.
+- [query.ts](../../services/frontend/src/features/practice/routing/query.ts) — Traduz os parâmetros públicos da URL para o contrato da API, inclusive `bancas` dos modelos, e identifica caminhos de prática.
 
 **[features/practice/screen/](../../services/frontend/src/features/practice/screen/)**
 
@@ -610,7 +611,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/questions/bank/](../../services/frontend/src/features/questions/bank/)**
 
-- [facets.ts](../../services/frontend/src/features/questions/bank/facets.ts) — Descreve os filtros do banco para a barra compartilhada: banca múltipla e ano na barra, área, assunto, tipo, fase, dificuldade, resolução e ordenação em **Mais filtros**, com as contagens da API e sem os filtros vazios que o endereço não usa.
+- [facets.ts](../../services/frontend/src/features/questions/bank/facets.ts) — Descreve os filtros do banco para a barra compartilhada: banca e ano múltiplos e área na barra, assunto, tipo, fase, dificuldade e resolução em **Mais filtros** e **Ordenar** no fim da barra, com as contagens da API e sem os filtros vazios que o endereço não usa.
 - [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Monta a barra de filtros compartilhada do banco, com a busca, os filtros descritos e o rótulo **Mais filtros** com a contagem dos filtros aplicados lá.
 - [index.ts](../../services/frontend/src/features/questions/bank/index.ts) — Expõe o componente `Bank`, entrada da lista de questões.
 - [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe a abertura com **Montar simulado**, a barra de filtros e o painel paginado de questões, com a contagem no título, cujas linhas levam a questão com o contexto `lista` da página, o aviso de lista vazia e o encaminhamento à oficina.
@@ -1124,9 +1125,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/writing/library/](../../services/frontend/src/features/writing/library/)**
 
-- [filters.tsx](../../services/frontend/src/features/writing/library/filters.tsx) — Monta a barra de filtros compartilhada de cada coleção da oficina, com **Instituição** múltipla e o ano em **Mais filtros** nas propostas e só a busca nos modelos e repertórios, e converte as bancas em opções.
+- [filters.tsx](../../services/frontend/src/features/writing/library/filters.tsx) — Monta a barra de filtros compartilhada de cada coleção da oficina: **Instituição** e **Ano** nas propostas e **Banca** e **Ano** nos modelos, com as opções e as contagens da amostra de textos publicados, e só a busca nos repertórios.
 - [index.ts](../../services/frontend/src/features/writing/library/index.ts) — Expõe a página da oficina de redação.
-- [page.tsx](../../services/frontend/src/features/writing/library/page.tsx) — Monta a oficina com abertura, abas, barra de filtros e o painel da coleção, com a contagem no título e no anúncio da barra, que lista primeiro a atividade guiada quando a busca combina com ela ou não há filtros.
+- [page.tsx](../../services/frontend/src/features/writing/library/page.tsx) — Monta a oficina com abertura, abas, barra de filtros alimentada pela amostra da coleção e o painel da coleção, com a contagem no título e no anúncio da barra, que lista primeiro a atividade guiada quando a busca combina com ela ou não há filtros.
 - [rows.tsx](../../services/frontend/src/features/writing/library/rows.tsx) — Transforma propostas, modelos e referências em linhas navegáveis da oficina.
 - [sections.tsx](../../services/frontend/src/features/writing/library/sections.tsx) — Declara as seções da oficina e renderiza as abas `.tabs` com `data-tab-strip`, ícone e contagem, que cabem em 320 px.
 
@@ -1406,7 +1407,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [badge.tsx](../../services/frontend/src/ui/practice/listing/badge.tsx) — Mostra a etiqueta de dificuldade com barras pixeladas, tom do estado e nome acessível.
 - [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe a paginação, a etiqueta de dificuldade e os filtros comuns das listas de prática.
-- [filters.tsx](../../services/frontend/src/ui/practice/listing/filters.tsx) — Declara a instituição múltipla e o ano das provas e das propostas, o campo **Ano** de **Mais filtros** e o rótulo **Mais filtros (n)** com a contagem dos filtros guardados ali.
+- [filters.ts](../../services/frontend/src/ui/practice/listing/filters.ts) — Conta as opções de uma amostra, com contagens só quando ela cobre o acervo, ordena por nome, declara os filtros comuns de instituição e de ano, do mais recente ao mais antigo, esconde os filtros sem opções e escreve o rótulo **Mais filtros (n)**.
 - [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta, com o total e a página atual numa linha `.meta`.
 
 **[ui/practice/reading/](../../services/frontend/src/ui/practice/reading/)**

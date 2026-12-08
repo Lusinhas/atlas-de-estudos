@@ -117,6 +117,31 @@ describe("practice navigation", () => {
     ]);
   });
 
+  test("loads the catalog and one sample page to describe the listing filters", async () => {
+    const calls: string[] = [];
+    const read = async (url: string) => {
+      await loadPage(new URL(url, origin), async (path) => {
+        calls.push(path);
+        return Response.json({ items: [], total: 0, page: 1, pageSize: 18 });
+      });
+    };
+
+    await read("/provas?anos=2026&bancas=x");
+    await read("/redacoes/modelos?bancas=Fuvest");
+    await read("/redacoes/repertorios");
+
+    expect(calls).toEqual([
+      "/api/exams?pageSize=18&years=2026&boards=x",
+      "/api/catalog",
+      "/api/exams?pageSize=100",
+      "/api/models?pageSize=18&boards=Fuvest",
+      "/api/essay-library",
+      "/api/models?pageSize=100",
+      "/api/repertoires?pageSize=18",
+      "/api/essay-library",
+    ]);
+  });
+
   test("titles each question page with its number and booklet", () => {
     const url = new URL("/questoes/q1", origin);
     const question = { number: 7, exam: { title: "Caderno azul" } };

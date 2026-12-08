@@ -4,12 +4,6 @@
   margin-top: var(--gap-box);
 }
 
-:where(.practice, .writing)
-  .filters:not(:has(.filters-group, .filters-extra))
-  .filters-sheet-open {
-  display: none;
-}
-
-:where(.practice, .writing) :is(.filters-options, .filters-group) {
-  grid-template-columns: minmax(0, 1fr);
+:where(.practice, .writing) .filters-bar:not(:has(.filters-end)) > .filters-search {
+  max-width: none;
 }

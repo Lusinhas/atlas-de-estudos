@@ -275,7 +275,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/controls/](../../services/frontend/src/styles/practice/controls/)
 
 - [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Inclui os ajustes da prática à barra de filtros compartilhada.
-- [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Separa por `--gap-box` as abas, a barra de filtros e os resultados, esconde o botão **Filtros** quando a folha não tem filtros, como nos modelos e repertórios, e faz as opções longas dos menus e da folha caberem com reticências.
+- [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Separa por `--gap-box` as abas, a barra de filtros e os resultados e deixa a busca ocupar a barra inteira quando ela não tem filtros, como nos repertórios.
 
 ### [practice/document/](../../services/frontend/src/styles/practice/document/)
 

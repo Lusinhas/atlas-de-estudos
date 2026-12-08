@@ -1,6 +1,6 @@
 import { expect, type Page } from "@playwright/test";
 import { test } from "~/platform/hosting/site";
-import { apply, board, onPhone, openBoards } from "./layout";
+import { addBoard, apply, board, onPhone, openBoards } from "./layout";
 
 async function choose(page: Page, name: string) {
   const boards = await openBoards(page);
@@ -77,10 +77,7 @@ test.describe("sem JavaScript", () => {
     site,
   }) => {
     const db = await site.host.getD1Database("DB", "atlas-backend");
-    await db
-      .prepare(`INSERT INTO institutions (id, slug, name, short_name, created_at)
-        VALUES ('serra', 'serra', 'Serra', 'Serra', CURRENT_TIMESTAMP)`)
-      .run();
+    await addBoard(db, "serra", "Serra");
     await page.goto(new URL("/provas?anos=2026", site.origin).href);
     await choose(page, "BL");
     await choose(page, "Serra");

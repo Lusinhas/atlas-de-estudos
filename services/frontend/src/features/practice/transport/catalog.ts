@@ -14,6 +14,8 @@ export interface Label {
   value?: string;
   parentId?: string;
   questionCount?: number;
+  examCount?: number;
+  years?: number[];
   count?: number;
 }
 

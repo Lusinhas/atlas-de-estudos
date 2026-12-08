@@ -1,31 +1,24 @@
-import type { Institution } from "~/features/practice/transport";
+import type { Exam } from "~/features/exams/booklet";
+import type { Catalog, Listing } from "~/features/practice/transport";
 import { FilterBar } from "~/ui/filters";
-import { institutionFilter, moreTitle, YearField, yearFilter } from "~/ui/practice";
+import { archiveFacets } from "./facets";
 
 interface Props {
   url: URL;
-  boards: Institution[];
+  catalog?: Catalog | null;
+  sample?: Listing<Exam> | null;
   total: string;
 }
 
-export function Filters({ url, boards, total }: Props) {
-  const options = boards.map(({ slug, shortName }) => ({
-    value: slug,
-    label: shortName || slug,
-  }));
-  const facets = institutionFilter(options);
-
+export function Filters({ url, catalog, sample, total }: Props) {
   return (
     <FilterBar
       id="provas"
       action="/provas"
       url={url}
       placeholder="Título, edição ou caderno"
-      facets={facets}
-      extras={yearFilter}
+      facets={archiveFacets(catalog, sample, url)}
       total={total}
-      more={<YearField url={url} />}
-      moreTitle={moreTitle(url, facets, yearFilter)}
     />
   );
 }

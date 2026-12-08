@@ -1,5 +1,28 @@
 import { expect, type Locator, type Page } from "@playwright/test";
+import type { Miniflare } from "miniflare";
 import { viewport } from "~/features/rendering/viewport";
+
+type Database = Awaited<ReturnType<Miniflare["getD1Database"]>>;
+
+export function addBoard(
+  db: Database,
+  id: string,
+  name: string,
+  year = 2026,
+  phase = "",
+) {
+  return db.batch([
+    db
+      .prepare(`INSERT INTO institutions (id, slug, name, short_name, created_at)
+        VALUES (?1, ?1, ?2, ?2, CURRENT_TIMESTAMP)`)
+      .bind(id, name),
+    db
+      .prepare(`INSERT INTO exams (id, institution_id, title, year, phase, question_count,
+        metadata, created_at)
+        VALUES (?1, ?1, ?2, ?3, ?4, 0, '{}', CURRENT_TIMESTAMP)`)
+      .bind(id, name, year, phase),
+  ]);
+}
 
 export function onPhone(page: Page) {
   return (page.viewportSize()?.width ?? 0) <= 720;
@@ -25,8 +48,9 @@ export async function openBoards(page: Page) {
 
 export function board(page: Page, container: Locator, name: string) {
   const role = onPhone(page) ? "checkbox" : "link";
+  const label = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-  return container.getByRole(role, { name, exact: true });
+  return container.getByRole(role, { name: new RegExp(`^${label}( [\\d.]+)?$`) });
 }
 
 export async function apply(page: Page) {

@@ -8,7 +8,7 @@ import {
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { Icon } from "~/ui/elements";
 import { Frame, Head, Pages, SectionTitle } from "~/ui/practice";
-import { boardOptions, Filters } from "./filters";
+import { Filters } from "./filters";
 import { writingRow } from "./rows";
 import { amount, type Section, sections, Tabs } from "./sections";
 
@@ -18,6 +18,7 @@ interface Props {
   listing: Listing<Item>;
   boards?: { items: Label[] };
   library: { counts: Counts };
+  sample?: Listing<Item> | null;
 }
 
 interface ResultsProps {
@@ -29,11 +30,10 @@ interface ResultsProps {
   found: string;
 }
 
-export function Workshop({ url, listing, boards, library }: Props) {
+export function Workshop({ url, listing, boards, library, sample }: Props) {
   const tab = sections.find((s) => s.path === url.pathname) ?? sections[0];
   const first = tab === sections[0];
   const published = library.counts[tab.count];
-  const options = boardOptions(boards?.items ?? []);
   const activity = first && listing.page === 1 && guided(url);
   const found = amount(listing.total + (activity ? 1 : 0), tab.unit);
 
@@ -46,7 +46,13 @@ export function Workshop({ url, listing, boards, library }: Props) {
       />
       <Tabs tab={tab} counts={library.counts} />
       {(published > 0 || first) && (
-        <Filters url={url} tab={tab} boards={options} wide={first} total={found} />
+        <Filters
+          url={url}
+          tab={tab}
+          boards={boards?.items ?? []}
+          sample={sample}
+          total={found}
+        />
       )}
       <Results
         url={url}

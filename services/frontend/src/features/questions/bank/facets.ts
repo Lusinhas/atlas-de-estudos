@@ -1,6 +1,6 @@
 import type { Label } from "~/features/practice/transport";
-import { type Facet, type Option, values } from "~/ui/filters";
-import { caption } from "~/ui/practice";
+import type { Facet, Option } from "~/ui/filters";
+import { caption, offered } from "~/ui/practice";
 
 interface Source {
   name: string;
@@ -13,7 +13,7 @@ interface Source {
 const sources: Source[] = [
   { name: "instituicoes", label: "Banca", key: "institutions" },
   { name: "anos", label: "Ano", key: "years", all: "Todos" },
-  { name: "areas", label: "Área", key: "areas", more: true },
+  { name: "areas", label: "Área", key: "areas" },
   { name: "assuntos", label: "Assunto", key: "subjects", all: "Todos", more: true },
   { name: "tipos", label: "Tipo", key: "kinds", all: "Todos", more: true },
   { name: "fases", label: "Fase", key: "phases", more: true },
@@ -29,9 +29,9 @@ const solved: Facet = {
 
 const order: Facet = {
   name: "ordem",
-  label: "Ordenação",
+  label: "Ordenar",
   all: "Mais recentes",
-  more: true,
+  align: "end",
   options: [
     { value: "antigas", label: "Mais antigas" },
     { value: "dificuldade", label: "Mais fáceis primeiro" },
@@ -42,15 +42,12 @@ export function bankFacets(facets: Record<string, Label[]>, url: URL): Facet[] {
   const described = sources.map(
     ({ key, ...source }): Facet => ({
       ...source,
-      multiple: source.name === "instituicoes",
+      multiple: ["instituicoes", "anos"].includes(source.name),
       options: facetOptions(key, facets[key]),
     }),
   );
-  const offered = described.filter(
-    ({ name, options }) => options?.length || values(url, name).length,
-  );
 
-  return [...offered, solved, order];
+  return [...offered(described, url), solved, order];
 }
 
 function facetOptions(key: string, items: Label[] = []): Option[] {

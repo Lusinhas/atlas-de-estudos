@@ -1,6 +1,6 @@
 import type { Exam } from "~/features/exams/booklet";
 import { Row, range } from "~/features/practice/layout";
-import type { Institution, Listing } from "~/features/practice/transport";
+import type { Catalog, Listing } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
 import {
   bookletName,
@@ -12,16 +12,18 @@ import {
   Pages,
   SectionTitle,
 } from "~/ui/practice";
+import { boards } from "./facets";
 import { Filters } from "./filters";
 
 interface Props {
   url: URL;
   listing: Listing<Exam>;
-  boards: { items: Institution[] };
+  catalog?: Catalog | null;
+  sample?: Listing<Exam> | null;
 }
 
-export function Exams({ url, listing, boards }: Props) {
-  const count = boards.items.length;
+export function Exams({ url, listing, catalog, sample }: Props) {
+  const count = boards(catalog).length;
   const found = amount(listing.total);
 
   return (
@@ -37,7 +39,7 @@ export function Exams({ url, listing, boards }: Props) {
           </a>
         }
       />
-      <Filters url={url} boards={boards.items} total={found} />
+      <Filters url={url} catalog={catalog} sample={sample} total={found} />
       <Results url={url} listing={listing} found={found} />
     </Frame>
   );

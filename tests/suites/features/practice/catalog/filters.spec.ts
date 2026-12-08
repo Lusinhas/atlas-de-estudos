@@ -10,24 +10,12 @@ const catalogs = [
 
 test.use({ reducedMotion: "reduce" });
 
-const applied: Record<string, string> = {
-  "/questoes": "?anos=2026",
-  "/provas": "?anos=2026",
-  "/redacoes": "?anos=2026",
-};
-
 test("limpar filtros pelo teclado leva o foco ao campo de busca de cada catálogo", async ({
   page,
-}, { project }) => {
+}) => {
   for (const path of catalogs) {
     await test.step(path, async () => {
-      const phone = project.name === "celular";
-      const query = phone ? applied[path] : "?busca=consulta-sem-correspondencia";
-      if (!query) {
-        return;
-      }
-
-      await page.goto(`${path}${query}`);
+      await page.goto(`${path}?busca=consulta-sem-correspondencia`);
       const form = page.locator("form[data-catalog-filter]");
       const search = form.getByRole("searchbox", { name: "Pesquisar" });
       const results = page.locator("[data-catalog-results] [data-result-key]");
@@ -90,23 +78,23 @@ test("os filtros extras abrem num painel sobre a lista e contam no botão", asyn
   const results = page.locator("[data-catalog-results]");
   const before = await results.boundingBox();
   const more = page.getByRole("button", { name: /^Mais filtros/ });
-  const area = (panel: Locator, name: RegExp) =>
-    panel.getByRole("group", { name: "Área" }).getByRole("radio", { name });
+  const kind = (panel: Locator, name: RegExp) =>
+    panel.getByRole("group", { name: "Tipo" }).getByRole("radio", { name });
 
   await more.click();
   let panel = page.getByRole("dialog", { name: "Mais filtros" });
   await expect(panel).toBeVisible();
   expect((await results.boundingBox())?.y).toBe(before?.y);
-  await area(panel, /^Matemática/).check();
+  await kind(panel, /^Objetiva/).check();
   await panel.getByRole("button", { name: "Aplicar" }).click();
 
-  await expect(page).toHaveURL(/areas=matematica/);
+  await expect(page).toHaveURL(/tipos=objetiva/);
   await expect(panel).toBeHidden();
   await expect(more).toHaveText("Mais filtros (1)");
   await more.click();
   panel = page.getByRole("dialog", { name: "Mais filtros (1)" });
-  await area(panel, /^Todas/).check();
+  await kind(panel, /^Todos/).check();
   await panel.getByRole("button", { name: "Aplicar" }).click();
-  await expect(page).toHaveURL((url) => !url.searchParams.has("areas"));
+  await expect(page).toHaveURL((url) => !url.searchParams.has("tipos"));
   await expect(more).toHaveText("Mais filtros");
 });

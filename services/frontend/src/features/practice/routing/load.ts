@@ -13,6 +13,8 @@ const collections: Record<string, string> = {
   repertorios: "repertoires",
 };
 
+const sampled = new Set(["exams", "essays", "models"]);
+
 export async function loadPage(url: URL, send: Api): Promise<unknown> {
   const api = new PracticeApi(send);
   const [section, sub, id] = url.pathname.split("/").filter(Boolean);
@@ -40,13 +42,19 @@ export async function loadPage(url: URL, send: Api): Promise<unknown> {
     return api.read(`${collection}/${encodeURIComponent(id ?? sub)}`);
   }
 
-  const [listing, boards, library] = await Promise.all([
+  return listingPage(api, url, collection);
+}
+
+async function listingPage(api: PracticeApi, url: URL, collection: string) {
+  const [listing, boards, catalog, library, sample] = await Promise.all([
     api.read(`${collection}?${parameters(url)}`),
-    ["exams", "essays"].includes(collection) ? api.read("institutions") : null,
-    section === "redacoes" ? api.read("essay-library") : null,
+    collection === "essays" ? api.read("institutions") : null,
+    collection === "exams" ? api.read("catalog") : null,
+    url.pathname.startsWith("/redacoes") ? api.read("essay-library") : null,
+    sampled.has(collection) ? api.read(`${collection}?pageSize=100`) : null,
   ]);
 
-  return { listing, boards, library };
+  return { listing, boards, catalog, library, sample };
 }
 
 async function questionPage(api: PracticeApi, url: URL, id: string) {

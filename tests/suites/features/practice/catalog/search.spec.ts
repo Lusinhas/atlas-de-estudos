@@ -62,14 +62,14 @@ test.describe("catálogo sem JavaScript", () => {
     const opener = page
       .getByRole("button", { name: /^(Mais filtros|Filtros)/ })
       .filter({ visible: true });
-    const sort = page.getByRole("group", { name: "Ordenação" });
-    await expect(sort).toBeHidden();
+    const solved = page.getByRole("group", { name: "Resolução" });
+    await expect(solved).toBeHidden();
     await opener.focus();
     await opener.press("Enter");
-    await expect(sort).toBeVisible();
+    await expect(solved).toBeVisible();
 
     await page.keyboard.press("Escape");
-    await expect(sort).toBeHidden();
+    await expect(solved).toBeHidden();
     await expect(opener).toBeFocused();
   });
 });

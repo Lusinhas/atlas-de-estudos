@@ -13,6 +13,8 @@ const applied: Record<string, string> = {
   "/questoes": "?anos=2026",
   "/provas": "?anos=2026",
   "/redacoes": "?anos=2026",
+  "/redacoes/modelos": "?busca=Atlas",
+  "/redacoes/repertorios": "?busca=Atlas",
 };
 
 function holder(clear: Locator) {
@@ -133,33 +135,20 @@ test.describe("filtros com formulário nativo", () => {
 });
 
 async function draftFilter(form: Locator, clear: Locator, path: string) {
-  if (path === "/aulas") {
-    const format = form.getByRole("combobox", { name: "Formato" });
-    await format.selectOption({ index: 1 });
-    await expect(clear).toBeVisible();
-    await format.selectOption("");
-    await expect(clear).toHaveCount(0);
-  }
-
-  if (path === "/provas") {
-    await form.getByRole("button", { name: /^Mais filtros/ }).click();
-    const year = form.getByRole("textbox", { name: "Ano" });
-    await year.fill("2026");
-    await expect(clear).toBeVisible();
-    await year.fill("");
-    await expect(clear).toHaveCount(0);
-  }
-}
-
-async function chipReset(page: Page, path: string) {
-  await expect(visibleClear(page)).toHaveCount(0);
-
-  if (!applied[path]) {
+  if (path !== "/aulas") {
     return;
   }
 
-  await page.goto(`${path}${applied[path]}&busca=Atlas`);
+  const format = form.getByRole("combobox", { name: "Formato" });
+  await format.selectOption({ index: 1 });
+  await expect(clear).toBeVisible();
+  await format.selectOption("");
+  await expect(clear).toHaveCount(0);
+}
+
+async function chipReset(page: Page, path: string) {
   const clear = visibleClear(page);
+
   await expect(clear).toHaveClass(/filters-reset/);
   await expect(clear).toHaveCSS("animation-name", "none");
   await clear.click();
