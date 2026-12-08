@@ -11,6 +11,12 @@ interface SectionProps {
   id?: string;
   title?: string;
   description?: ReactNode;
+  footer?: ReactNode;
+  children: ReactNode;
+}
+
+interface FooterProps {
+  note?: ReactNode;
   children: ReactNode;
 }
 
@@ -29,7 +35,8 @@ export function SettingsPage({ title, description, actions, children }: PageProp
   );
 }
 
-export function SettingsSection({ id, title, description, children }: SectionProps) {
+export function SettingsSection(props: SectionProps) {
+  const { id, title, description, footer, children } = props;
   const heading = id && title ? `${id}-titulo` : undefined;
 
   return (
@@ -40,7 +47,19 @@ export function SettingsSection({ id, title, description, children }: SectionPro
           {description && <p>{description}</p>}
         </header>
       )}
-      <div className="settings-rows">{children}</div>
+      <div className="settings-rows">
+        {children}
+        {footer}
+      </div>
     </section>
+  );
+}
+
+export function SettingsFooter({ note, children }: FooterProps) {
+  return (
+    <div className="settings-foot">
+      {note && <p className="settings-note">{note}</p>}
+      <div className="settings-actions">{children}</div>
+    </div>
   );
 }

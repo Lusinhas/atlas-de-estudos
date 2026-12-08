@@ -623,7 +623,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/filters/](../../services/frontend/src/styles/ui/filters/)
 
 - [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
-- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio, **Limpar filtros**. No celular deixa só a busca e o botão **Filtros**.
+- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio com o mesmo espaço dos dois lados, **Limpar filtros**. No celular, a busca ocupa a primeira linha inteira, e a segunda reúne **Filtros (n)** e as etiquetas aplicadas, que rolam de lado, com **Limpar filtros** discreto no fim, todos na mesma altura. A busca cresce até o recuo final da caixa, e a barra sem busca perde a moldura e encolhe até o conteúdo.
 - [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões dos filtros com o aspecto dos campos (superfície, borda de 1 px que se reforça ao passar o ponteiro, rótulo de 14 px e seta de 16 px em `--text-soft` que gira ao abrir), no tom suave de seleção quando abertos ou escolhidos, e une o valor escolhido, com o rótulo discreto e o valor em negrito, e o botão de remover num só controle com um fio entre as partes.
 - [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável numa coluna que corta os rótulos longos com reticências, a marca da opção escolhida, que entra com uma escala curta, as contagens e o aviso de nenhuma opção.
 
@@ -643,9 +643,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/settings/](../../services/frontend/src/styles/ui/settings/)
 
-- [index.ts](../../services/frontend/src/styles/ui/settings/index.ts) — Carrega o menu de configurações, a página e as linhas.
+- [index.ts](../../services/frontend/src/styles/ui/settings/index.ts) — Carrega o menu de configurações, a página e as linhas e o rodapé de ações.
 - [nav.css](../../services/frontend/src/styles/ui/settings/nav.css) — Organiza no menu lateral a volta, o contexto, a busca com lupa interna e os grupos, e no trilho deixa só os ícones.
-- [page.css](../../services/frontend/src/styles/ui/settings/page.css) — Centraliza a coluna de até 52 rem e separa as seções por fios, com as linhas de cada seção numa caixa.
+- [page.css](../../services/frontend/src/styles/ui/settings/page.css) — Centraliza a coluna de até 52 rem e separa as seções por fios, com as linhas de cada seção numa caixa. O fio entre seções tem o mesmo espaço acima e abaixo, sem recuo extra no fim da seção.
+- [foot.css](../../services/frontend/src/styles/ui/settings/foot.css) — Fecha a caixa de configurações com o rodapé de ações: fio superior, `--pad-box`, fundo rebaixado, a nota à esquerda e os botões à direita, empilhados no celular.
 - [row.css](../../services/frontend/src/styles/ui/settings/row.css) — Alinha o texto à esquerda e o controle à direita em cada linha, com fios entre elas, título vermelho nas ações perigosas, o formulário empilhado e, no celular, o controle abaixo do texto, exceto nas chaves.
 
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
