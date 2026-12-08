@@ -2,6 +2,7 @@ import type { Item } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
 import { SheetHead } from "~/ui/practice";
 import { ItemReader } from "./item";
+import { Label } from "./label";
 
 interface Props {
   item: Item;
@@ -26,11 +27,12 @@ export function Paper({ item, index, total, selection, choose, navigate }: Props
         <button
           className="button"
           type="button"
+          aria-label="Questão anterior"
           disabled={!index}
           onClick={() => navigate(index - 1)}
         >
           <Icon name="previous" size={16} />
-          Questão anterior
+          <Label full="Questão anterior" short="Anterior" />
         </button>
         <button
           className="button quiet sim-clear"
@@ -44,10 +46,11 @@ export function Paper({ item, index, total, selection, choose, navigate }: Props
         <button
           className="button"
           type="button"
+          aria-label="Próxima questão"
           disabled={index === total - 1}
           onClick={() => navigate(index + 1)}
         >
-          Próxima questão
+          <Label full="Próxima questão" short="Próxima" />
           <Icon name="next" size={16} />
         </button>
       </footer>

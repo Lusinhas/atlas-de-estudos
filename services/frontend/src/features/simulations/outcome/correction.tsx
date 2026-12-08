@@ -1,4 +1,5 @@
 import { type CSSProperties, useState } from "react";
+import { Empty } from "~/features/practice/layout";
 import { Reason } from "~/features/questions";
 import { clock, type Score } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
@@ -21,10 +22,15 @@ export function Corrections({ items, elapsed }: ListProps) {
 
   return (
     <div className="pr-panel sim-corrections">
-      <header className="section-head">
+      <header className="sheet-head">
         <h2>Correção por questão</h2>
         <Filter wrong={wrong} filter={filter} counts={[items, missed]} />
       </header>
+      {!shown.length && (
+        <Empty icon="check" title="Nenhuma questão errada">
+          Nenhuma das respostas marcadas neste simulado está errada.
+        </Empty>
+      )}
       <ol className="sim-correction" ref={list}>
         {shown.map((item) => (
           <Correction
@@ -35,11 +41,6 @@ export function Corrections({ items, elapsed }: ListProps) {
           />
         ))}
       </ol>
-      {!shown.length && (
-        <p className="pr-catalog-notice" role="status">
-          Nenhuma questão errada neste simulado.
-        </p>
-      )}
     </div>
   );
 }

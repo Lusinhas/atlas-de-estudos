@@ -7,22 +7,6 @@
   margin-bottom: 0;
 }
 
-.sim-result [data-outcome] {
-  --tone: var(--text-faint);
-}
-
-.sim-result [data-outcome="correct"] {
-  --tone: var(--success);
-}
-
-.sim-result [data-outcome="incorrect"] {
-  --tone: var(--danger);
-}
-
-.sim-result [data-outcome="changed"] {
-  --tone: var(--warning);
-}
-
 .sim-score {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -75,7 +59,7 @@
 }
 
 .sim-metrics dt svg {
-  color: var(--tone);
+  color: var(--text-faint);
 }
 
 .sim-metrics dd {

@@ -22,7 +22,7 @@ export function AnswerCard({ session, navigate }: Props) {
       className="sim-card"
       aria-labelledby="sim-cartao-titulo"
     >
-      <header>
+      <header className="sheet-head">
         <h2 id="sim-cartao-titulo">Cartão-resposta</h2>
         <button
           type="button"

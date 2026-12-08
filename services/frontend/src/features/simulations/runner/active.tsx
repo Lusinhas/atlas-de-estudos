@@ -61,7 +61,7 @@ function Shortfall({ available }: { available: number }) {
 
   return (
     <p className="notice warning">
-      <b>Caderno incompleto</b> · {count} para esses filtros.
+      <b>Caderno incompleto:</b> {count} para esses filtros.
     </p>
   );
 }

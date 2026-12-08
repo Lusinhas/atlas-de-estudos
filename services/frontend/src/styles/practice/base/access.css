@@ -1,7 +1,7 @@
 @media (forced-colors: active) {
   .pr-option:has(> input:checked),
   .pr-review:has(> input:checked),
-  .sim-card button[aria-current] {
+  .sim-card li > button[aria-current] {
     outline: 2px solid Highlight;
     outline-offset: -2px;
   }
