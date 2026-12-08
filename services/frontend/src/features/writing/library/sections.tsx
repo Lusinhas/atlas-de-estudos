@@ -1,6 +1,6 @@
 import type { Counts } from "~/features/writing/reader";
+import { count, formatCount } from "~/ui/count";
 import { Icon } from "~/ui/elements";
-import { formatCount } from "~/ui/practice";
 
 export const sections = [
   {
@@ -50,8 +50,8 @@ export const sections = [
 
 export type Section = (typeof sections)[number];
 
-export function amount(count: number, unit: string) {
-  return `${formatCount(count)} ${unit}${count === 1 ? "" : "s"}`;
+export function amount(total: number, unit: string) {
+  return count(total, unit, `${unit}s`);
 }
 
 export function Tabs({ tab, counts }: { tab: Section; counts: Counts }) {

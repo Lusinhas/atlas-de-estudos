@@ -1733,6 +1733,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [probe.ts](../../services/frontend/src/ui/scene/palette/probe.ts) — Resolve os tokens num elemento temporário dentro da cena, para que `light-dark()` e `color-mix()` cheguem ao shader já calculados no tema e na área da página.
 - [scheme.ts](../../services/frontend/src/ui/scene/palette/scheme.ts) — Avisa as cenas quando `data-theme` ou a preferência de cor do sistema mudam, com um único `MutationObserver`.
 
+**[ui/count/](../../services/frontend/src/ui/count/)**
+
+- [format.ts](../../services/frontend/src/ui/count/format.ts) — Formata quantidades em pt-BR, com separador de milhar, e monta o par número e palavra no singular ou no plural; é a única regra de contagem, reexportada por `ui/practice` e `ui/filters`.
+- [index.ts](../../services/frontend/src/ui/count/index.ts) — Expõe `formatCount` e `count`.
+
 **[ui/math/](../../services/frontend/src/ui/math/)**
 
 - [detect.ts](../../services/frontend/src/ui/math/detect.ts) — Reconhece fórmulas reais num texto, sem confundir preços como “R$ 12,00”, procura fórmulas nos dados da página sem serializá-los e liga a folha do KaTeX no navegador quando uma fórmula aparece.

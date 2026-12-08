@@ -1,6 +1,7 @@
 import type { Exam } from "~/features/exams/booklet";
 import { BoxHead, Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
+import { count as quantity } from "~/ui/count";
 import { Icon } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
 import {
@@ -83,11 +84,9 @@ function Missing({ archived }: { archived: boolean }) {
 }
 
 function amount(total: number) {
-  return `${formatCount(total)} ${total === 1 ? "prova" : "provas"}`;
+  return quantity(total, "prova", "provas");
 }
 
 function size({ questionCount = 0 }: Exam) {
-  const noun = questionCount === 1 ? "questão" : "questões";
-
-  return `${formatCount(questionCount)} ${noun}`;
+  return quantity(questionCount, "questão", "questões");
 }

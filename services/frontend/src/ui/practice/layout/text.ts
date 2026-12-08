@@ -22,9 +22,7 @@ export function caption(value?: string) {
     .join(" · ");
 }
 
-export function formatCount(value: number) {
-  return value.toLocaleString("pt-BR");
-}
+export { formatCount } from "~/ui/count";
 
 export function examLink(exam: Exam) {
   return (
