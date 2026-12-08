@@ -7,7 +7,7 @@ test("a questão de origem sem fonte aparece no cabeçalho do exemplo sem destin
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto(routes.exemplos);
   const example = page.getByRole("region", { name: "Exemplo adaptado de vestibular" });
-  const origin = example.locator(".sheet-head .st-origin");
+  const origin = example.locator(".st-part-head .st-origin");
 
   await expect(origin).toHaveText("Baseado em BL 2026 Questão 1");
   await expect(origin.locator(".meta > span").last()).toHaveText("Questão 1");

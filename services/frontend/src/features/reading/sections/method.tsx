@@ -15,7 +15,7 @@ export function Method({ chapters }: { chapters: Chapter[] }) {
       className="st-section st-method"
       bare
     >
-      <div className="sheet-body st-paper st-prose">
+      <div className="st-paper st-prose">
         {!!introduction.blocks.length && <ReadingText blocks={introduction.blocks} />}
         {steps.map((step) => (
           <section key={step.id} id={step.id}>

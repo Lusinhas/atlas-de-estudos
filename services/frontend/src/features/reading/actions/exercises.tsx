@@ -1,9 +1,9 @@
 import { Box } from "~/features/reading/boxes";
-import { Notes } from "~/features/reading/notes";
+import { Answer } from "~/features/reading/notes";
 import type { Progress } from "~/features/reading/progress";
 import type { Reading } from "~/features/reading/publication";
 import { Reveal } from "~/features/reading/solution";
-import { Assessment, type Reader } from "~/features/reading/verification";
+import { Assessment, type Quiz, type Reader } from "~/features/reading/verification";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
@@ -17,6 +17,7 @@ interface Props {
   data: Reading;
   progress: Progress;
   reader: Reader;
+  quiz: Quiz;
 }
 
 interface ExerciseProps {
@@ -25,12 +26,12 @@ interface ExerciseProps {
   path: string;
 }
 
-export function Exercises({ data, progress, reader }: Props) {
+export function Exercises({ data, progress, reader, quiz }: Props) {
   const { lesson, study } = data;
 
   return (
     <>
-      <Assessment id={lesson.id} progress={progress} reader={reader} />
+      <Assessment state={quiz} progress={progress} reader={reader} />
       {prompts(lesson).map((task) => (
         <Exercise key={task.id} task={task} data={data} path={reader.path} />
       ))}
@@ -55,7 +56,7 @@ function Exercise({ task, data, path }: ExerciseProps) {
       bare
     >
       {task.id !== task.anchor && <span id={task.id} className="st-anchor" />}
-      <div className="sheet-body">
+      <div className="st-exercise-body">
         <Intro task={task} />
         {task.review && (
           <a className="button quiet small st-review" href={path + task.review[1]}>
@@ -63,11 +64,10 @@ function Exercise({ task, data, path }: ExerciseProps) {
             {task.review[0]}
           </a>
         )}
-        <Notes
+        <Answer
           id={`${lesson.id}/${task.id}`}
           title={`${lesson.title} · ${task.title}`}
           url={`${path}?modo=exercicios#${task.anchor}`}
-          exercise
         />
       </div>
       {task.solution.length > 0 && (

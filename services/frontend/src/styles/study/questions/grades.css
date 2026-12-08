@@ -39,13 +39,13 @@
   font: var(--weight-strong) var(--size-label) / 1.2 var(--font-ui);
 }
 
-.st-pen {
+.st-qsheet .pr-pen {
   position: absolute;
   overflow: visible;
   pointer-events: none;
 }
 
-.st-pen path {
+.st-qsheet .pr-pen path {
   fill: none;
   stroke: currentColor;
   stroke-width: 2.25;
@@ -53,22 +53,22 @@
   stroke-linejoin: round;
 }
 
-.st-bubble > .st-pen[data-kind="wrong"] {
-  inset: -8px -9px;
-  width: calc(100% + 18px);
-  height: calc(100% + 16px);
-  color: var(--danger);
-}
-
-.st-pen[data-kind="right"] {
+.st-qsheet .pr-pen[data-kind="right"] {
   position: static;
   width: 22px;
   height: 19px;
   color: var(--success);
 }
 
+.st-bubble > .pr-pen[data-kind="wrong"] {
+  inset: -8px -9px;
+  width: calc(100% + 18px);
+  height: calc(100% + 16px);
+  color: var(--danger);
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  .st-pen path {
+  .st-qsheet .pr-pen path {
     stroke-dasharray: 1;
     animation: st-ink var(--duration-release) var(--ease-out) var(--duration-quick)
       backwards;

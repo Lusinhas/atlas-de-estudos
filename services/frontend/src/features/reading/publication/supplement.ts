@@ -28,6 +28,12 @@ export interface Example {
 }
 
 export interface Study {
+  check?: {
+    prompt?: unknown;
+    choices?: unknown;
+    answer?: unknown;
+    explanation?: unknown;
+  } | null;
   coursePosition?: number;
   courseTotal?: number;
   examples?: Example[];

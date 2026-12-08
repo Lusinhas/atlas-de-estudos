@@ -1,4 +1,5 @@
 import { useId } from "react";
+import { checkSummary } from "~/features/editor/check";
 import { display, type FieldName, fieldLabel } from "~/features/editor/fields";
 import { iconSummary } from "~/features/editor/icons";
 import type { Row } from "~/features/editor/session/state";
@@ -49,6 +50,10 @@ export function Conflict({
 }
 
 function remoteValue(remote: Row, key: FieldName) {
+  if (key === "check") {
+    return checkSummary(remote.check);
+  }
+
   return key === "icon" ? iconSummary(remote) : display(remote[key]);
 }
 

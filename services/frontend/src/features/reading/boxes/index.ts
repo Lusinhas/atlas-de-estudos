@@ -1,2 +1,2 @@
-export * from "./box";
-export * from "./numbers";
+export { Box, type BoxProps } from "./box";
+export { FlatContext, useFlat } from "./flat";

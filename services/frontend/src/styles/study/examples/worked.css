@@ -48,7 +48,7 @@
   font-weight: var(--weight-strong);
 }
 
-@container reader-column (max-width: 34rem) {
+@container stage (width < 34rem) {
   .st-worked-definition {
     grid-template-columns: minmax(0, 1fr);
   }

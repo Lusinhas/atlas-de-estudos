@@ -1,3 +1,4 @@
+import { useFlat } from "~/features/reading/boxes";
 import type { Example } from "~/features/reading/publication";
 import { Resolution } from "~/features/reading/solution";
 import { keyed } from "~/ui/common/keys";
@@ -14,9 +15,11 @@ interface Props {
 const numeral = /^[IVXLCDM]+[.)]\s+/u;
 
 export function ExampleCard({ example, changed = false, formula = false }: Props) {
+  const body = useFlat() ? "st-examplebody" : "sheet-body st-examplebody";
+
   return (
     <div className="st-examplecard" data-changed={changed || undefined}>
-      <div className="sheet-body st-examplebody">
+      <div className={body}>
         {example.support && <Support text={example.support} />}
         {example.situation && <RichText value={example.situation} />}
         <div className="st-prompt">

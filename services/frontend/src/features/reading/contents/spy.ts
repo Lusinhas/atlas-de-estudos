@@ -53,6 +53,10 @@ function advance(previous: Spot, next: Spot): Spot {
 function locate(ids: readonly string[]): Spot {
   const targets = ids.flatMap((id) => document.getElementById(id) ?? []);
 
+  if (!targets.length) {
+    return { furthest: -1 };
+  }
+
   if (ended()) {
     return { current: targets.at(-1)?.id, furthest: ids.length - 1 };
   }

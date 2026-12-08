@@ -11,29 +11,34 @@ test("o visitante estuda sem gravar e encontra como entrar em cada página", asy
   page,
 }) => {
   await page.goto(routes.leitura);
-  const finish = page.getByRole("region", { name: "Ao terminar" });
+  const finish = page.getByRole("region", { name: "Ao terminar a leitura" });
   await expect(finish).toContainText(note);
   await expect(
     finish.getByRole("link", { name: "Entrar", exact: true }),
   ).toHaveAttribute("href", back(routes.leitura));
   await expect(finish.getByRole("button", { name: /^Conclu/ })).toHaveCount(0);
-  const notes = page.getByRole("region", { name: "Minhas anotações" });
-  await expect(notes.getByRole("link", { name: "Entre para anotar" })).toBeVisible();
+  await page.getByRole("button", { name: /^Anotações/ }).click();
+  const notes = page.getByRole("dialog", { name: "Minhas anotações" });
+  await expect(notes.getByRole("link", { name: "Entre para anotar" })).toHaveAttribute(
+    "href",
+    back(routes.leitura),
+  );
   await expect(
     page.getByRole("textbox", { name: "Anotação sobre a aula" }),
   ).toHaveCount(0);
+  await page.keyboard.press("Escape");
 
   await pass(page);
   await expect(
     page.getByRole("region", { name: "Resultado da verificação" }),
   ).toContainText(note);
   await expect(
-    tabs(page).getByRole("link", { name: "Aula rápida" }),
+    trail(page).getByRole("link", { name: /^Aula rápida\b/ }),
   ).not.toHaveAttribute("aria-describedby");
   await page.reload();
-  await expect(tabs(page).getByRole("link", { name: "Aula rápida" })).toHaveAttribute(
-    "aria-describedby",
-  );
+  await expect(
+    trail(page).getByRole("link", { name: /^Aula rápida\b/ }),
+  ).toHaveAttribute("aria-describedby");
 
   await page.goto(routes.biblioteca);
   const library = page.getByRole("region", { name: "Cursos por disciplina" });
@@ -61,16 +66,17 @@ signed(
   async ({ page, site }) => {
     await enrol(page, site);
     await page.goto(`${site.origin}${routes.leitura}`);
-    const finish = page.getByRole("region", { name: "Ao terminar" });
+    const finish = page.getByRole("region", { name: "Ao terminar a leitura" });
     await expect(
       finish.getByRole("button", { name: "Concluir sem verificar" }),
     ).toBeEnabled();
     await expect(finish.getByRole("link", { name: "Entrar", exact: true })).toHaveCount(
       0,
     );
+    await page.getByRole("button", { name: /^Anotações/ }).click();
     await expect(
       page
-        .getByRole("region", { name: "Minhas anotações" })
+        .getByRole("dialog", { name: "Minhas anotações" })
         .getByRole("textbox", { name: "Anotação sobre a aula" }),
     ).toBeVisible();
 
@@ -86,12 +92,14 @@ signed(
   },
 );
 
-function tabs(page: Page) {
-  return page.getByRole("navigation", { name: "Modos da aula" });
+function trail(page: Page) {
+  return page.getByRole("navigation", { name: "Etapas da aula" });
 }
 
 async function pass(page: Page) {
-  await tabs(page).getByRole("link", { name: "Exercícios" }).click();
+  await trail(page)
+    .getByRole("link", { name: /^Exercícios\b/ })
+    .click();
   await page.getByRole("button", { name: "Iniciar verificação" }).click();
 
   for (const [index, value] of [10, 20, 30].entries()) {

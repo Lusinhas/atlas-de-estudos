@@ -1,9 +1,7 @@
 import { type ReactNode, useEffect, useRef } from "react";
 import { QuestionGroup } from "~/features/study/questions";
 import { Icon } from "~/ui/elements";
-import type { useQuiz } from "./controller";
-
-type Quiz = ReturnType<typeof useQuiz>;
+import type { Quiz } from "./controller";
 
 export function QuizForm({ state, result }: { state: Quiz; result: ReactNode }) {
   const { quiz, score, answers, select, busy, submit } = state;
@@ -30,7 +28,7 @@ export function QuizForm({ state, result }: { state: Quiz; result: ReactNode }) 
         void submit();
       }}
     >
-      <div className="sheet-body st-quiz-cards">
+      <div className="st-quiz-cards">
         {quiz.items.map((item, index) => (
           <QuestionGroup
             key={item.id}
@@ -58,7 +56,7 @@ function Actions({ state }: { state: Quiz }) {
   const missing = total - answered;
 
   return (
-    <footer className="sheet-foot st-quiz-actions">
+    <footer className="st-quiz-actions">
       <p className="st-quiz-hint">{hint(missing, !!score)}</p>
       {score ? (
         <button

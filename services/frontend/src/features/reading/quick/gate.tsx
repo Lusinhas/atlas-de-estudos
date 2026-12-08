@@ -34,12 +34,10 @@ export function Gate({ progress, reader }: Props) {
       className="st-gate"
       bare
     >
-      <div className="sheet-body">
-        <p className="st-remark">
-          Conclua a leitura e acerte pelo menos duas das três questões da verificação.
-          Ao passar na verificação, a leitura também fica registrada.
-        </p>
-      </div>
+      <p className="st-remark">
+        Conclua a leitura e acerte pelo menos duas das três questões da verificação. Ao
+        passar na verificação, a leitura também fica registrada.
+      </p>
       <ol className="st-rows" aria-live="polite">
         <Milestone number={1} title="Leitura da aula" done={progress.complete}>
           <Go reader={reader} mode="teoria">
@@ -77,9 +75,9 @@ function Milestone({ number, title, done, children }: MilestoneProps) {
       <span className="st-index" aria-hidden="true">
         {done ? <Icon name="correct" size={16} /> : number}
       </span>
-      <span className="st-line">
+      <span className="meta st-milestone-text">
         <strong>{title}</strong>
-        {done ? <Done /> : <small className="st-facts">A concluir</small>}
+        {done ? <Done /> : <span>A concluir</span>}
       </span>
       {children}
     </li>

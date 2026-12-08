@@ -1,9 +1,9 @@
 import { useState } from "react";
 import type { Progress } from "~/features/reading/progress";
-import type { Quiz, Score } from "~/features/study/questions";
+import type { Quiz as Form, Score } from "~/features/study/questions";
 
 export function useQuiz(id: string, progress: Progress) {
-  const [quiz, setQuiz] = useState<Quiz>();
+  const [quiz, setQuiz] = useState<Form>();
   const [score, setScore] = useState<Score>();
   const [answers, select] = useState<Record<string, string>>({});
   const [error, setError] = useState("");
@@ -91,3 +91,5 @@ export function useQuiz(id: string, progress: Progress) {
     dismissError: () => setError(""),
   };
 }
+
+export type Quiz = ReturnType<typeof useQuiz>;

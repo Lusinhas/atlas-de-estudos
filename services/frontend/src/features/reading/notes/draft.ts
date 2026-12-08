@@ -14,6 +14,7 @@ type Notice = { message: string; tone?: "error" };
 export function useDraft({ id, title, url, exercise }: Target) {
   const kind = exercise ? "exercise" : "lesson";
   const [draft, setDraft] = useState<string | null>(null);
+  const [saved, setSaved] = useState("");
   const [notice, setNotice] = useState<Notice>();
   const [unavailable, setUnavailable] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -30,6 +31,7 @@ export function useDraft({ id, title, url, exercise }: Target) {
         if (active) {
           setUnavailable(false);
           setDraft(value);
+          setSaved(value);
         }
       })
       .catch(() => {
@@ -52,6 +54,7 @@ export function useDraft({ id, title, url, exercise }: Target) {
 
     try {
       await saveNote(kind, id, draft, title, url);
+      setSaved(draft);
       setNotice({ message: exercise ? "Resposta salva." : "Anotação salva." });
     } catch {
       setNotice({
@@ -70,6 +73,7 @@ export function useDraft({ id, title, url, exercise }: Target) {
 
   return {
     draft,
+    saved,
     notice,
     unavailable,
     busy,

@@ -1,0 +1,99 @@
+.st-trail-parts {
+  display: grid;
+  grid-template-rows: 0fr;
+  margin-inline-start: calc(28px + var(--space-1));
+  visibility: hidden;
+  transition:
+    grid-template-rows var(--duration-slow) var(--ease-snap),
+    visibility 0s linear var(--duration-slow);
+}
+
+.st-trail-parts[data-open] {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows var(--duration-slow) var(--ease-snap),
+    visibility 0s;
+}
+
+.st-trail-parts > ol {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  list-style: none;
+}
+
+.st-trail-parts li:first-child {
+  margin-top: var(--space-3);
+}
+
+.st-trail-parts a {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--space-2);
+  min-height: 34px;
+  margin: 2px;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.35 var(--font-ui);
+  text-decoration: none;
+}
+
+.st-trail-parts a:hover {
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+  color: var(--text);
+}
+
+.st-trail-parts [data-status="current"] > a {
+  background: var(--surface);
+  box-shadow: var(--depth-key);
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.st-trail-dot {
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 50%;
+  color: var(--canvas);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out);
+}
+
+.st-trail-parts [data-status="read"] .st-trail-dot {
+  border-color: var(--area);
+  background: var(--area);
+}
+
+.st-trail-parts [data-status="current"] .st-trail-dot {
+  border-color: var(--area);
+  background: radial-gradient(circle, var(--area) 0 3px, transparent 3.5px);
+}
+
+.st-trail-part {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-trail-time {
+  color: var(--text-faint);
+  font: var(--size-small) / 1.2 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+:root[data-motion="paused"] .st-trail-parts {
+  transition: none;
+}

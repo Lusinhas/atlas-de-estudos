@@ -1,0 +1,65 @@
+.st-stage {
+  overflow: clip;
+  overflow-clip-margin: var(--space-1);
+}
+
+.st-stage-head {
+  flex-wrap: nowrap;
+  gap: var(--space-3);
+}
+
+.st-stage-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  border-radius: var(--radius-s);
+  color: var(--text-soft);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.st-stage-label > span {
+  white-space: nowrap;
+}
+
+.st-stage-label > strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.st-stage-label:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.st-stage-tools {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.st-stage > .st-stage-body {
+  container: stage / inline-size;
+  gap: var(--space-8);
+}
+
+.st-stage-body [id] {
+  scroll-margin-top: var(--space-4);
+}
+
+@container reader (width < 34rem) {
+  .st-stage-head {
+    padding-block: var(--space-2);
+  }
+
+  .st-stage-label > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .st-stage > .st-stage-body {
+    gap: var(--space-6);
+  }
+}

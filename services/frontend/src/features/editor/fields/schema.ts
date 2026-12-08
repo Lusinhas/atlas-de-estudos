@@ -29,6 +29,7 @@ export const labels = {
   credit: "Crédito",
   sourceUrl: "Endereço da fonte",
   icon: "Ícone",
+  check: "Pergunta rápida",
 };
 
 export type FieldName = keyof typeof labels;
@@ -44,7 +45,7 @@ export const fieldSets: Record<string, readonly FieldName[]> = {
     "answer",
     "choices",
   ],
-  lessons: ["moduleId", "slug", "title", "subtitle", "content", "publication"],
+  lessons: ["moduleId", "slug", "title", "subtitle", "content", "check", "publication"],
   essays: ["title", "slug", "year", "institutionId", "theme", "context", "sourceUrl"],
   exams: ["institutionId", "year", "title", "phase", "booklet"],
   institutions: ["name", "shortName", "slug"],

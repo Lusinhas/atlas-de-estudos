@@ -4,7 +4,7 @@ import { enrol } from "~/features/study/support/student";
 import { resolved } from "~/features/study/support/tokens";
 import { test } from "~/platform/hosting/site";
 
-test("o leitor mantém a resolução, os atalhos do sumário e as anotações locais", async ({
+test("o leitor mantém a resolução, as seções da trilha e as anotações da conta", async ({
   page,
   hasTouch,
   site,
@@ -35,39 +35,22 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await expect(answer).not.toBeVisible();
 
   await page.goto(`${site.origin}${routes.estrategia}?modo=exemplos`);
-  const flow = page.getByRole("navigation", { name: "Modos da estratégia" });
-  await expect(flow.getByRole("link", { name: "Exemplos resolvidos" })).toHaveCount(0);
-  await expect(flow.getByRole("link", { name: "Teoria" })).toHaveAttribute(
+  const trail = page.getByRole("navigation", { name: "Etapas da estratégia" });
+  await expect(trail.getByRole("link", { name: /^Exemplos\b/ })).toHaveCount(0);
+  await expect(trail.getByRole("link", { name: /^Teoria\b/ })).toHaveAttribute(
     "aria-current",
-    "page",
+    "step",
   );
-  const trigger = page.locator(".st-fold > summary");
-  if (hasTouch) {
-    await useFold(page, trigger);
-  } else {
-    await useOutline(page, trigger);
-  }
-
-  await page.goto(`${site.origin}${routes.leitura}`);
-  await expect(page.getByText("Um centímetro representa dez metros.")).toBeVisible();
-  await expect(page.locator(".st-fold")).toHaveCount(0);
-  const notes = page.getByRole("region", { name: "Minhas anotações" });
-  const draft = notes.getByRole("textbox", { name: "Anotação sobre a aula" });
-  await draft.fill("Rever a razão entre centímetros e metros.");
-  await notes.getByRole("button", { name: "Salvar anotação" }).click();
-  await expect(
-    page.locator(".toast-card", { hasText: "Anotação salva." }),
-  ).toBeVisible();
-  await page.reload();
-  await expect(draft).toHaveValue("Rever a razão entre centímetros e metros.");
+  await (hasTouch ? useCompact(trail) : useSections(page, trail));
+  await useNotes(page);
 });
 
-test("as ferramentas de leitura ficam no cabeçalho, separadas e com dica", async ({
+test("as ferramentas de leitura ficam no cabeçalho da etapa, separadas e com dica", async ({
   page,
   hasTouch,
 }) => {
   await page.goto(routes.leitura);
-  const head = page.locator(".st-headbox");
+  const head = page.locator(".st-stage-head");
   const size = head.getByRole("button", { name: "Tamanho do texto" });
   const offline = head.getByRole("link", { name: "Baixar para ler sem rede" });
 
@@ -77,6 +60,10 @@ test("as ferramentas de leitura ficam no cabeçalho, separadas e com dica", asyn
     offline.boundingBox(),
   ]);
   expect((second?.x ?? 0) - ((first?.x ?? 0) + (first?.width ?? 0))).toBeGreaterThan(4);
+  await expect(head.locator(".st-stage-label")).toHaveCSS("padding-left", "0px");
+  expect(await head.evaluate((node) => getComputedStyle(node).paddingLeft)).toBe(
+    await resolved(page, "padding-left", "var(--pad-box)"),
+  );
 
   if (!hasTouch) {
     await offline.hover();
@@ -85,31 +72,47 @@ test("as ferramentas de leitura ficam no cabeçalho, separadas e com dica", asyn
   }
 });
 
-async function useOutline(page: Page, trigger: Locator) {
-  const outline = page.getByRole("navigation", { name: "Nesta estratégia" });
+async function useSections(page: Page, trail: Locator) {
+  const sections = trail.locator(".st-trail-parts[data-open] a");
 
-  await expect(trigger).toBeHidden();
-  await expect(outline.locator(".st-outline-number").first()).toHaveText("1");
-  await expect(outline.locator(".st-outline-number").first()).toHaveCSS(
-    "font-variant-numeric",
-    "tabular-nums",
-  );
-  const first = outline.getByRole("link").first();
-  const anchor = await first.getAttribute("href");
-  await first.click();
+  await expect(sections).toHaveCount(2);
+  await expect(sections.first()).toHaveText(/Ler a legenda/);
+  const anchor = await sections.first().getAttribute("href");
+  await sections.first().click();
   await expect(page).toHaveURL(new RegExp(`${anchor}$`));
-  await expect(outline).toBeVisible();
+  await expect(trail).toBeVisible();
 }
 
-async function useFold(page: Page, trigger: Locator) {
-  const contents = page.getByRole("navigation", { name: "Nesta estratégia" });
+async function useCompact(trail: Locator) {
+  await expect(trail.getByRole("link")).toHaveCount(3);
+  await expect(trail.locator(".st-trail-parts")).toBeHidden();
+  await expect(trail.locator(".st-trail-short")).toHaveText([
+    "Teoria",
+    "Exercícios",
+    "Rápida",
+  ]);
+}
 
-  await expect(trigger).toBeVisible();
-  await expect(trigger).toContainText("0 de 2 seções");
-  await trigger.tap();
-  await expect(contents).toBeVisible();
-  const first = contents.getByRole("link").first();
-  const anchor = await first.getAttribute("href");
-  await first.tap();
-  await expect(page).toHaveURL(new RegExp(`${anchor}$`));
+async function useNotes(page: Page) {
+  const note = "Rever a razão entre centímetros e metros.";
+  const trigger = page.getByRole("button", { name: /^Anotações/ });
+  const panel = page.getByRole("dialog", { name: "Minhas anotações" });
+  const draft = panel.getByRole("textbox", { name: "Anotação sobre a estratégia" });
+
+  await trigger.click();
+  await expect(draft).toBeFocused();
+  await draft.fill(note);
+  await panel.getByRole("button", { name: "Salvar anotação" }).click();
+  await expect(
+    page.locator(".toast-card", { hasText: "Anotação salva." }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Anotações, 1 anotação salva" }),
+  ).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(panel).toBeHidden();
+  await expect(trigger).toBeFocused();
+  await page.reload();
+  await page.getByRole("button", { name: /^Anotações/ }).click();
+  await expect(draft).toHaveValue(note);
 }

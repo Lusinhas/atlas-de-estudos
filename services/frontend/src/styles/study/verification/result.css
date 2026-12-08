@@ -56,7 +56,7 @@
   }
 }
 
-@container reader-column (max-width: 34rem) {
+@container stage (width < 34rem) {
   .st-quiz-next > * {
     flex: 1 1 100%;
   }
