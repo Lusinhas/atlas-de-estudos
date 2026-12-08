@@ -9,6 +9,7 @@ pub(super) fn register(doc: &mut Contract) {
         object(
             &[],
             json!({
+                "check": optional("StudyCheck"),
                 "coursePosition": {"type": "integer"},
                 "courseTotal": {"type": "integer"},
                 "examples": array("StudyExample"),
@@ -19,7 +20,10 @@ pub(super) fn register(doc: &mut Contract) {
                 "formulaGuide": reference("StudyFormula"),
                 "formulaRelation": reference("StudyRelation"),
                 "concept": optional("StudyConcept"),
-                "application": object(&[], fields(&["questionId", "title", "board"], &[], &[]))
+                "application": object(
+                    &[],
+                    fields(&["questionId", "title", "board"], &[], &[])
+                )
             }),
         ),
     );

@@ -5,7 +5,7 @@ use worker::D1PreparedStatement;
 use crate::features::editor::{
     curriculum::{self, Change},
     fields::{self, Section},
-    question,
+    lesson, question,
     records::review,
     relations,
 };
@@ -36,14 +36,16 @@ pub(super) async fn prepare(
         batch.push(review::guard(db, section.name, id, record, data)?);
 
         if !values.is_empty() {
-            batch.push(update(db, section, id, values)?);
+            batch.push(update(db, section, id, &values)?);
         }
     } else {
-        batch.push(insert(db, section, id, values)?);
+        batch.push(insert(db, section, id, &values)?);
     }
 
-    if section.name == "questions" {
-        question::append(db, &mut batch, id, data, previous)?;
+    match section.name {
+        "questions" => question::append(db, &mut batch, id, data, previous)?,
+        "lessons" => lesson::append(db, &mut batch, &values, data, previous)?,
+        _ => {}
     }
 
     batch.push(review::bump(db, section.name, id)?);
@@ -55,7 +57,7 @@ fn update(
     db: &Db,
     section: Section,
     id: &str,
-    values: BTreeMap<String, Value>,
+    values: &BTreeMap<String, Value>,
 ) -> Result<D1PreparedStatement> {
     let assignments = values
         .keys()
@@ -64,7 +66,7 @@ fn update(
         .join(", ");
     let sql = format!("UPDATE {} SET {assignments} WHERE id=?", section.table);
 
-    let mut bindings: Vec<_> = values.into_values().collect();
+    let mut bindings: Vec<_> = values.values().cloned().collect();
 
     bindings.push(json!(id));
 
@@ -75,8 +77,10 @@ fn insert(
     db: &Db,
     section: Section,
     id: &str,
-    mut values: BTreeMap<String, Value>,
+    values: &BTreeMap<String, Value>,
 ) -> Result<D1PreparedStatement> {
+    let mut values = values.clone();
+
     values.insert("id".to_owned(), json!(id));
 
     let columns = values.keys().cloned().collect::<Vec<_>>().join(", ");

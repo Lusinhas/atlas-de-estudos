@@ -4,7 +4,10 @@ use serde_json::{Value, json};
 use worker::Env;
 
 use crate::features::account::authorize;
-use crate::features::editor::fields::{Section, decode, section};
+use crate::features::editor::{
+    fields::{Section, decode, section},
+    lesson,
+};
 use crate::platform::store::Db;
 use crate::transport::response::{Failure, Result, reply};
 
@@ -51,6 +54,7 @@ pub async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
 
     match s.name {
         "questions" => question(db, id, &mut row).await?,
+        "lessons" => row["check"] = lesson::read(db, &row).await?,
         "courses" | "areas" => {
             row["iconAsset"] = preview(db, &row["iconAssetId"]).await?
         }

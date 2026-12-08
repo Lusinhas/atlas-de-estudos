@@ -1,6 +1,7 @@
 mod demotion;
 mod editing;
 mod history;
+mod lessons;
 
 use serde_json::json;
 
@@ -20,6 +21,7 @@ pub(super) fn verify(site: &Site) -> Session {
     history::verify_access(site, &admin, &editor);
     let editor_path = account_path(site, &student.publisher, &admin);
     editing::verify(site, &editor, &editor_path);
+    lessons::verify(site, &admin, &editor);
     demotion::verify(site, &admin, &editor, &editor_path);
 
     admin
