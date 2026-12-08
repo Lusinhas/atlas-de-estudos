@@ -1132,14 +1132,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/filters/model/](../../services/frontend/src/ui/filters/model/)**
 
 - [index.ts](../../services/frontend/src/ui/filters/model/index.ts) — Reúne os tipos, as leituras da consulta, os endereços e os nomes dos painéis.
-- [facets.ts](../../services/frontend/src/ui/filters/model/facets.ts) — Define as opções e os filtros, lê valores repetidos ou separados por vírgulas, encontra o rótulo de um valor, acrescenta a opção que limpa o filtro e reconhece as listas longas.
+- [facets.ts](../../services/frontend/src/ui/filters/model/facets.ts) — Define as opções e os filtros, lê valores repetidos ou separados por vírgulas, encontra o rótulo de um valor, acrescenta a opção que limpa o filtro, reconhece as listas longas e escreve as contagens com o separador de milhar brasileiro.
 - [links.ts](../../services/frontend/src/ui/filters/model/links.ts) — Monta o endereço de cada opção com a consulta inteira e sem a página atual, alterna os filtros múltiplos, remove um valor ou um filtro, limpa a busca e os filtros conhecidos e descreve os filtros aplicados.
 - [names.ts](../../services/frontend/src/ui/filters/model/names.ts) — Gera os identificadores dos menus e da folha e o nome de âncora usado no posicionamento.
 
 **[ui/filters/bar/](../../services/frontend/src/ui/filters/bar/)**
 
 - [index.ts](../../services/frontend/src/ui/filters/bar/index.ts) — Expõe a barra de filtros e o menu de cada filtro.
-- [bar.tsx](../../services/frontend/src/ui/filters/bar/bar.tsx) — Monta o formulário numa caixa com a busca de lupa interna, os botões dos filtros, **Mais filtros**, o botão **Filtros** do celular, **Limpar filtros**, as etiquetas aplicadas, a folha, os parâmetros preservados e o total, guardado fora da vista para a região que o anuncia depois de cada atualização.
+- [bar.tsx](../../services/frontend/src/ui/filters/bar/bar.tsx) — Monta o formulário numa caixa com a busca de lupa interna, os botões dos filtros, **Mais filtros**, o botão **Filtros** do celular e a folha (só quando há filtros ou campos extras), **Limpar filtros**, as etiquetas aplicadas, a folha, os parâmetros preservados e o total, guardado fora da vista para a região que o anuncia depois de cada atualização.
 - [menu.tsx](../../services/frontend/src/ui/filters/bar/menu.tsx) — Desenha o botão de um filtro com o valor escolhido, o botão de remover acoplado e o menu ancorado da Popover API.
 - [options.tsx](../../services/frontend/src/ui/filters/bar/options.tsx) — Lista as opções do menu como links com a consulta inteira, a marca na escolhida, as contagens e, nas listas longas, a busca e o aviso de nenhuma opção.
 
@@ -1152,7 +1152,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/filters/parts/](../../services/frontend/src/ui/filters/parts/)**
 
 - [index.ts](../../services/frontend/src/ui/filters/parts/index.ts) — Expõe as etiquetas, a ação de limpar, os campos e a busca da barra.
-- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor e termina com **Limpar filtros**, a ação de limpar visível no celular, também sem JavaScript.
+- [chips.tsx](../../services/frontend/src/ui/filters/parts/chips.tsx) — Lista os filtros aplicados como etiquetas que removem cada valor e termina com **Limpar filtros**, a ação de limpar visível no celular sempre que há busca ou filtro, também sem JavaScript.
 - [fields.tsx](../../services/frontend/src/ui/filters/parts/fields.tsx) — Oferece a seleção e o campo de texto com rótulo visível para **Mais filtros** e os campos ocultos que preservam parâmetros no envio sem JavaScript.
 - [search.tsx](../../services/frontend/src/ui/filters/parts/search.tsx) — Desenha a busca com a lupa dentro do campo, enviada pela tecla Enter.
 - [clear.tsx](../../services/frontend/src/ui/filters/parts/clear.tsx) — Separa por um fio, desenhado pelo próprio link, a ação **Limpar filtros**, um botão discreto da mesma altura dos outros controles que leva `data-clear` e a animação de entrada e aparece quando há algum filtro ou busca.

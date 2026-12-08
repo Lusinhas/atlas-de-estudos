@@ -524,9 +524,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/controls/index.ts) — Carrega botões, campos, escolhas e etiquetas compartilhados.
 - [button.css](../../services/frontend/src/styles/ui/controls/button.css) — Desenha o botão em relevo de tecla e suas variantes principal, discreta, de perigo e compacta, com pressão que dispensa o deslocamento no movimento reduzido.
-- [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, seletores e áreas de texto o aspecto de poço rebaixado, com rótulos, dicas e estados inválido e desativado.
+- [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, às seleções e às áreas de texto a mesma superfície, a borda de 1 px que se reforça ao passar o ponteiro, a altura dos botões e um leve poço interno, com a seta de 16 px nas seleções, rótulos, dicas e estados inválido e desativado.
 - [choice.css](../../services/frontend/src/styles/ui/controls/choice.css) — Redesenha caixas de seleção, opções e interruptores com marca pixelada e transições de estado.
-- [tag.css](../../services/frontend/src/styles/ui/controls/tag.css) — Define etiquetas, indicadores de área, teclas, grupos de ações e rótulos de apoio.
+- [tag.css](../../services/frontend/src/styles/ui/controls/tag.css) — Define etiquetas, indicadores de área, teclas, grupos de ações, rótulos de apoio e o sobretítulo `.eyebrow.signal`, uma etiqueta pequena no tom da área, com cantos de 4 px, ícone opcional e fundo mais forte quando é link.
 
 ### [ui/sets/](../../services/frontend/src/styles/ui/sets/)
 
@@ -547,7 +547,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/surfaces/index.ts) — Carrega painéis, sobreposições, tabelas e mensagens de estado.
 - [panel.css](../../services/frontend/src/styles/ui/surfaces/panel.css) — Define painéis, janelas com barra de título e cartões que se erguem com sombra rígida ao receber o ponteiro.
 - [overlay.css](../../services/frontend/src/styles/ui/surfaces/overlay.css) — Anima a entrada e a saída das janelas modais e do fundo pontilhado e estiliza as dicas flutuantes.
-- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas e linhas de metadados em fonte pixelada, em caixa normal.
+- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas e linhas de metadados em fonte pixelada, em caixa normal. A linha `.meta` separa seus itens por um ponto médio desenhado no CSS, sem ponto no começo das linhas quebradas.
 - [feedback.css](../../services/frontend/src/styles/ui/surfaces/feedback.css) — Desenha barras de progresso segmentadas, esqueletos de carregamento, avisos com fundo e borda do tom, sem faixa lateral, e reticências animadas.
 
 ### [ui/page/](../../services/frontend/src/styles/ui/page/)
@@ -636,13 +636,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
 - [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio, **Limpar filtros**. No celular deixa só a busca e o botão **Filtros**.
 - [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões discretos dos filtros com a seta que gira ao abrir e as reticências, e une o valor escolhido e o botão de remover num só controle no tom suave de seleção, com a mesma altura dos outros e um fio entre as partes.
-- [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável, a marca da opção escolhida, as contagens e o aviso de nenhuma opção.
+- [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável numa coluna que corta os rótulos longos com reticências, a marca da opção escolhida, que entra com uma escala curta, as contagens e o aviso de nenhuma opção.
 
 ### [ui/refine/](../../services/frontend/src/styles/ui/refine/)
 
 - [index.ts](../../services/frontend/src/styles/ui/refine/index.ts) — Carrega a folha de filtros, seus grupos, as etiquetas aplicadas e o posicionamento por tela.
 - [sheet.css](../../services/frontend/src/styles/ui/refine/sheet.css) — Desenha a folha `.filters-sheet` com cabeçalho, corpo rolável e rodapé de ações, que se desenrola ao abrir e se recolhe com esmaecimento ao fechar.
-- [groups.css](../../services/frontend/src/styles/ui/refine/groups.css) — Organiza os grupos de cada filtro, as opções marcáveis em `.filters-choice` com a escolhida no tom suave de seleção e os campos de **Mais filtros** com rótulo visível.
+- [groups.css](../../services/frontend/src/styles/ui/refine/groups.css) — Organiza os grupos de cada filtro numa coluna que não se alarga com rótulos longos, as opções marcáveis em `.filters-choice` com a escolhida no tom suave de seleção e os campos de **Mais filtros** com rótulo visível.
 - [chips.css](../../services/frontend/src/styles/ui/refine/chips.css) — Alinha as etiquetas dos filtros aplicados e corta o valor com reticências.
 - [place.css](../../services/frontend/src/styles/ui/refine/place.css) — Esconde no computador o botão **Filtros**, as etiquetas e os grupos que já têm menu, ancora o painel **Mais filtros** ao botão e, no celular, transforma a folha numa gaveta inferior que sobe sobre um fundo esmaecido.
 
