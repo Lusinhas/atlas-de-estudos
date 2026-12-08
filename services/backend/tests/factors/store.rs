@@ -4,9 +4,6 @@ use super::super::totp::CLAIM_TICK;
 use super::attempts::COUNT_ATTEMPT;
 use super::challenge::CLAIM_CHALLENGE;
 
-#[path = "../support/schema.rs"]
-mod schema;
-
 #[test]
 fn expires_and_consumes_challenges_for_the_exact_session_user_and_origin() {
     let db = storage();
@@ -83,7 +80,7 @@ fn claim(db: &Connection, token: &str, student: &str, origin: &str) -> Option<St
 }
 
 fn storage() -> Connection {
-    let db = schema::database();
+    let db = crate::schema::database();
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash) VALUES
              ('student','student@example.test','test-only'),

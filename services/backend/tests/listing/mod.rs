@@ -9,22 +9,7 @@ use serde_json::{Map, Value, json};
 use crate::platform::store::decode;
 
 fn database() -> Connection {
-    let db = Connection::open_in_memory().unwrap();
-    let mut files: Vec<_> = std::fs::read_dir("migrations")
-        .unwrap()
-        .map(|entry| entry.unwrap().path())
-        .filter(|path| path.extension().is_some_and(|ext| ext == "sql"))
-        .collect();
-
-    files.sort();
-    db.execute_batch("PRAGMA foreign_keys = ON").unwrap();
-
-    for file in files {
-        db.execute_batch(&std::fs::read_to_string(file).unwrap())
-            .unwrap();
-    }
-
-    db
+    crate::schema::database()
 }
 
 fn rows(db: &Connection, sql: &str, args: impl Params) -> Vec<Value> {

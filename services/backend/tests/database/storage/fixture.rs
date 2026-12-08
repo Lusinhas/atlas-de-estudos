@@ -2,29 +2,13 @@ use std::fs;
 
 use rusqlite::{Connection, Result};
 
-pub fn migrations() -> Vec<std::path::PathBuf> {
-    let mut files: Vec<_> = fs::read_dir("migrations")
-        .unwrap()
-        .map(|entry| entry.unwrap().path())
-        .filter(|file| file.extension().is_some_and(|ext| ext == "sql"))
-        .collect();
-    files.sort();
-
-    files
-}
-
 pub fn apply(db: &Connection, file: &std::path::Path) {
     db.execute_batch(&fs::read_to_string(file).unwrap())
         .unwrap_or_else(|error| panic!("{}: {error}", file.display()));
 }
 
 pub fn catalog() -> Result<Connection> {
-    let db = Connection::open_in_memory()?;
-    db.execute_batch("PRAGMA foreign_keys = ON")?;
-
-    for file in migrations() {
-        apply(&db, &file);
-    }
+    let db = super::schema::database();
 
     db.execute_batch(
         "INSERT INTO institutions VALUES ('board','atlas','Atlas','Atlas','2026');
