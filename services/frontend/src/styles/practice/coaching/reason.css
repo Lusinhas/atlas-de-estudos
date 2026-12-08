@@ -62,9 +62,10 @@
 }
 
 .pr-reason-choices label:has(:checked) {
-  border-color: var(--select);
-  background: var(--select);
-  color: var(--select-ink);
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
 }
 
 .pr-reason-choices label:has(:focus-visible) {

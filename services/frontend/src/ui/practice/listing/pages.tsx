@@ -30,7 +30,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
   return (
     <nav className="pr-pager" aria-label="Paginação">
       <p>
-        <strong>{formatCount(total)}</strong> resultados · página {page} de {last}
+        <strong>{formatCount(total)}</strong> resultados, página {page} de {last}
       </p>
       <div>
         <Direction previous href={page > 1 ? href(page - 1) : undefined} />

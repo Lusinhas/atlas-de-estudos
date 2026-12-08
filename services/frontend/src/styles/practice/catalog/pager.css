@@ -4,7 +4,7 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: var(--space-3) var(--space-5);
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   border-top: 1px solid var(--line);
 }
 
@@ -38,9 +38,10 @@
 }
 
 .pr-pager .button[aria-current] {
-  --button-surface: var(--select);
-  --button-line: var(--select);
-  --button-ink: var(--select-ink);
+  --button-surface: var(--choice);
+  --button-line: var(--choice-line);
+  --button-ink: var(--choice-ink);
+  font-weight: var(--weight-strong);
 }
 
 .pr-pager [rel="prev"] svg,
@@ -51,7 +52,6 @@
 @media (max-width: 720px) {
   .pr-pager {
     justify-content: center;
-    padding-inline: var(--space-4);
     text-align: center;
   }
 }

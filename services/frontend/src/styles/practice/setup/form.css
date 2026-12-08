@@ -4,7 +4,7 @@
 
 .sim-settings > * {
   margin: 0;
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-4) var(--pad-box);
 }
 
 .sim-settings > * + * {
@@ -31,7 +31,7 @@
 }
 
 .sim-setup > .notice {
-  margin: 0 var(--space-5) var(--space-4);
+  margin: 0 var(--pad-box) var(--space-4);
 }
 
 .sim-start {
@@ -51,7 +51,7 @@
   display: grid;
   grid-template-columns: 16px minmax(0, 1fr);
   gap: var(--space-3);
-  padding: var(--space-3) var(--space-4);
+  padding: var(--space-3) var(--pad-box);
   color: var(--text-soft);
   font-size: var(--size-small);
   line-height: 1.5;
@@ -69,10 +69,6 @@
 @media (max-width: 720px) {
   .sim-filters {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .sim-settings > * {
-    padding-inline: var(--space-4);
   }
 
   .sim-start > .button {

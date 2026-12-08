@@ -9,7 +9,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(17rem, 20rem);
   align-items: start;
-  gap: var(--space-6) var(--space-8);
+  gap: var(--gap-page) var(--space-8);
 }
 
 .pr-detail .rich {
@@ -20,7 +20,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-content: start;
-  gap: var(--space-5);
+  gap: var(--gap-page);
   min-width: 0;
 }
 

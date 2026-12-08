@@ -564,8 +564,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/practice/layout/](../../services/frontend/src/features/practice/layout/)**
 
 - [index.ts](../../services/frontend/src/features/practice/layout/index.ts) — Expõe a coluna lateral, a linha de coleção e o bloco **Próximo passo** das telas de questões, provas, simulados e redação.
-- [rail.tsx](../../services/frontend/src/features/practice/layout/rail.tsx) — Oferece a coluna lateral das páginas de detalhe, os blocos com título, que podem formar uma região nomeada, a lista de dados em pares e as linhas de atalho, internas ou externas.
-- [row.tsx](../../services/frontend/src/features/practice/layout/row.tsx) — Desenha a linha clicável das coleções com `data-invert`, marcador opcional, âncora `q-<id>` para a volta à lista, título, linha de dados e ação, e calcula o intervalo exibido de uma página.
+- [rail.tsx](../../services/frontend/src/features/practice/layout/rail.tsx) — Oferece a coluna lateral das páginas de detalhe, os blocos com título, que podem formar uma região nomeada, os dados rotulados em `.facts`, o dado único em `.fact` e as linhas de atalho, internas ou externas.
+- [row.tsx](../../services/frontend/src/features/practice/layout/row.tsx) — Desenha a linha clicável das coleções com `data-invert`, marcador opcional, âncora `q-<id>` para a volta à lista, título, linha de dados em `.meta` e ação, e calcula o intervalo exibido de uma página.
 - [step.tsx](../../services/frontend/src/features/practice/layout/step.tsx) — Compõe o bloco **Próximo passo** que encerra as páginas de detalhe, com o resumo à esquerda e até três ações, a principal por último.
 
 **[features/practice/routing/](../../services/frontend/src/features/practice/routing/)**
@@ -1139,14 +1139,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/writing/reader/](../../services/frontend/src/features/writing/reader/)**
 
 - [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada folha da proposta como documento com título, o texto de apoio com crédito e o tema da redação.
-- [essay.tsx](../../services/frontend/src/features/writing/reader/essay.tsx) — Apresenta a proposta com o caminho pela oficina, a linha de dados, as folhas de apoio, as orientações e o link para a fonte original na mesa de escrita.
+- [essay.tsx](../../services/frontend/src/features/writing/reader/essay.tsx) — Apresenta a proposta com o caminho pela oficina, a linha de dados, as folhas de apoio, as orientações e, no rodapé, a fonte original como dado rotulado `.fact` com o link para ela.
 - [index.ts](../../services/frontend/src/features/writing/reader/index.ts) — Expõe o leitor de proposta, suas folhas e os contratos dos materiais de escrita.
 - [material.ts](../../services/frontend/src/features/writing/reader/material.ts) — Define os contratos de propostas, modelos comentados, repertórios e contagens da oficina.
 - [parts.ts](../../services/frontend/src/features/writing/reader/parts.ts) — Separa a proposta em orientação, textos de apoio e tema a partir dos blocos do acervo.
 
 **[features/writing/reference/](../../services/frontend/src/features/writing/reference/)**
 
-- [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção da oficina.
+- [card.tsx](../../services/frontend/src/features/writing/reference/card.tsx) — Apresenta o repertório como linha que expande na coleção da oficina, com o autor em `.meta`.
 - [content.tsx](../../services/frontend/src/features/writing/reference/content.tsx) — Apresenta a ideia, os usos na dissertação, o alcance e, na coleção, a fonte do repertório; na página própria, os usos e o alcance viram painéis.
 - [index.ts](../../services/frontend/src/features/writing/reference/index.ts) — Expõe o repertório de redação na coleção e em página própria.
 - [page.tsx](../../services/frontend/src/features/writing/reference/page.tsx) — Apresenta o repertório com o caminho pela oficina, a ficha na coluna principal, **Próximo passo** e o autor e a fonte na coluna lateral.

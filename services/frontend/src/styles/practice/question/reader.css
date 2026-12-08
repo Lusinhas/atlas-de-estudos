@@ -1,5 +1,5 @@
 .pr-sheet {
-  --sheet-pad: var(--space-5);
+  --sheet-pad: var(--pad-box);
   --gutter: 2.75rem;
   display: grid;
   min-width: 0;
@@ -78,7 +78,6 @@
 
 @media (max-width: 720px) {
   .pr-sheet {
-    --sheet-pad: var(--space-4);
     --gutter: 30px;
   }
 

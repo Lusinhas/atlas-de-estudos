@@ -19,8 +19,9 @@
 }
 
 .pr-reading blockquote {
-  border-left: 2px solid var(--area-line);
-  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
   color: var(--text-read);
 }
 

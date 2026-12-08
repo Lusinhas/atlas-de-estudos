@@ -252,24 +252,24 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/base/index.ts) — Agrupa a moldura das páginas de prática, a grade das páginas de detalhe, a leitura dos blocos de conteúdo e os contornos de cores forçadas.
 - [access.css](../../services/frontend/src/styles/practice/base/access.css) — Mantém perceptíveis em cores forçadas a seleção, o foco das alternativas e dos controles, a passagem do ponteiro nas linhas, a correção, as bolhas e marcas de caneta e as bordas dos painéis abertos.
-- [frame.css](../../services/frontend/src/styles/practice/base/frame.css) — Ajusta a quebra de palavras das telas de prática, os rótulos, a rolagem e o foco dos resultados e da linha de destino ao voltar à lista, mostra só a visitantes ou só a estudantes conectados os convites e as ações do caderno pelo atributo `data-session` e desenha o aviso de guardar o progresso.
-- [kit.css](../../services/frontend/src/styles/practice/base/kit.css) — Define as ações em linha e a grade das páginas de detalhe, com a coluna principal ao lado da coluna lateral e as duas empilhadas em telas estreitas, e o respiro entre filtros e resultados.
-- [reading.css](../../services/frontend/src/styles/practice/base/reading.css) — Define o componente de leitura compartilhado com a oficina, com espaçamento, citações, legendas e subitens, e as figuras com borda nas páginas de prática.
+- [frame.css](../../services/frontend/src/styles/practice/base/frame.css) — Ajusta a quebra de palavras das telas de prática, os rótulos, a rolagem e o foco dos resultados, marca a linha de destino ao voltar à lista com fundo e borda de 1 px no tom de destaque, mostra só a visitantes ou só a estudantes os convites e as ações do caderno e desenha o aviso discreto para entrar.
+- [kit.css](../../services/frontend/src/styles/practice/base/kit.css) — Define as ações em linha e a grade das páginas de detalhe, com a coluna principal ao lado da coluna lateral e as duas empilhadas em telas estreitas, separadas por `--gap-page`.
+- [reading.css](../../services/frontend/src/styles/practice/base/reading.css) — Define o componente de leitura compartilhado com a oficina, com espaçamento, citações em caixa com borda de 1 px, legendas e subitens, e as figuras com borda nas páginas de prática.
 
 ### [practice/catalog/](../../services/frontend/src/styles/practice/catalog/)
 
 - [index.ts](../../services/frontend/src/styles/practice/catalog/index.ts) — Agrupa as linhas dos catálogos, a ação de cada linha, os estados vazio e de carregamento e a paginação.
 - [action.css](../../services/frontend/src/styles/practice/catalog/action.css) — Desenha o verbo e a seta de cada linha e o número em caixa de margem, com passagem do ponteiro em `--overlay` e verbo oculto no celular.
-- [lists.css](../../services/frontend/src/styles/practice/catalog/lists.css) — Separa por filetes as linhas dos painéis de cadernos, questões e propostas, com altura mínima de 64 px, número opcional, título limitado a duas linhas e título em cor de link sob o ponteiro.
-- [pager.css](../../services/frontend/src/styles/practice/catalog/pager.css) — Fecha o painel com o intervalo exibido e as teclas de página, a página atual preenchida com `--select` e a centralização no celular.
+- [lists.css](../../services/frontend/src/styles/practice/catalog/lists.css) — Separa por filetes as linhas dos painéis de cadernos, questões e propostas, com altura mínima de 64 px, recuo `--pad-box`, número opcional, título limitado a duas linhas e título em cor de link sob o ponteiro.
+- [pager.css](../../services/frontend/src/styles/practice/catalog/pager.css) — Fecha o painel com o intervalo exibido e as teclas de página, a página atual no tom suave `--choice`, o recuo `--pad-box` e a centralização no celular.
 - [states.css](../../services/frontend/src/styles/practice/catalog/states.css) — Centraliza o aviso de busca sem resultados, esmaece as linhas durante o carregamento e escalona a entrada inicial com múltiplos de `--stagger`.
 
 ### [practice/coaching/](../../services/frontend/src/styles/practice/coaching/)
 
 - [index.ts](../../services/frontend/src/styles/practice/coaching/index.ts) — Agrupa as pistas progressivas, a classificação de erros e a resolução comentada da questão.
-- [explanation.css](../../services/frontend/src/styles/practice/coaching/explanation.css) — Apresenta dentro do painel o gabarito em faixa de acerto, as partes, a justificativa e os passos da resolução comentada.
+- [explanation.css](../../services/frontend/src/styles/practice/coaching/explanation.css) — Apresenta dentro do painel o gabarito em faixa de acerto, as partes, a justificativa numa caixa discreta com borda de 1 px e os passos da resolução comentada.
 - [hints.css](../../services/frontend/src/styles/practice/coaching/hints.css) — Numera as pistas reveladas com marcas de marca-texto e desdobra cada nova pista com `grid-template-rows` e `@starting-style`.
-- [reason.css](../../services/frontend/src/styles/practice/coaching/reason.css) — Apresenta **Por que você errou?** dentro da folha, com as opções em fichas de seleção preenchida, foco visível e **Salvar motivo** na mesma linha.
+- [reason.css](../../services/frontend/src/styles/practice/coaching/reason.css) — Apresenta **Por que você errou?** dentro da folha, com as opções em fichas no tom suave de escolha, foco visível e **Salvar motivo** na mesma linha.
 - [solution.css](../../services/frontend/src/styles/practice/coaching/solution.css) — Transforma a barra de título da resolução em controle expansível, com o rótulo trocado por `.swap` e a seta que gira.
 
 ### [practice/controls/](../../services/frontend/src/styles/practice/controls/)
@@ -280,7 +280,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/document/](../../services/frontend/src/styles/practice/document/)
 
 - [index.ts](../../services/frontend/src/styles/practice/document/index.ts) — Carrega o material de apoio da questão e a fonte da resolução.
-- [context.css](../../services/frontend/src/styles/practice/document/context.css) — Desenha o material de apoio da questão como documento expansível dentro da folha, com barra de título e citações destacadas.
+- [context.css](../../services/frontend/src/styles/practice/document/context.css) — Desenha o material de apoio da questão como documento expansível dentro da folha, com barra de título e citações em caixa com borda de 1 px.
 - [source.css](../../services/frontend/src/styles/practice/document/source.css) — Formata os créditos no rodapé dos documentos de apoio e o atalho para a fonte da resolução, com ícone e legenda.
 
 ### [practice/entry/](../../services/frontend/src/styles/practice/entry/)
@@ -291,17 +291,17 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/essay/](../../services/frontend/src/styles/practice/essay/)
 
 - [index.ts](../../services/frontend/src/styles/practice/essay/index.ts) — Reúne as folhas de documento, as páginas de proposta e rascunho e o modelo comentado da oficina, carregados depois das folhas da oficina.
-- [draft.css](../../services/frontend/src/styles/practice/essay/draft.css) — Desenha o painel de rascunho fixo à altura da tela, com estado, contagem, folha pautada e rodapé de gravação, que fica preso à base no celular.
+- [draft.css](../../services/frontend/src/styles/practice/essay/draft.css) — Desenha o painel de rascunho fixo à altura da tela, com estado e contagem separados por espaço, folha pautada e rodapé de gravação, que fica preso à base no celular.
 - [model.css](../../services/frontend/src/styles/practice/essay/model.css) — Coloca o texto do modelo em painel de leitura e numera os comentários expansíveis da coluna lateral.
-- [prompt.css](../../services/frontend/src/styles/practice/essay/prompt.css) — Formata a abertura, o destaque do tema e a lista de orientações da proposta com letras na cor da área.
+- [prompt.css](../../services/frontend/src/styles/practice/essay/prompt.css) — Formata a abertura, o tema numa caixa com borda de 1 px e fundo na cor da área, a fonte original como dado rotulado e a lista de orientações da proposta com letras na cor da área.
 - [sheet.css](../../services/frontend/src/styles/practice/essay/sheet.css) — Desenha as folhas da proposta como documentos com barra de título, corpo de leitura e crédito no rodapé, com a folha do tema na cor da área.
 
 ### [practice/layout/](../../services/frontend/src/styles/practice/layout/)
 
 - [index.ts](../../services/frontend/src/styles/practice/layout/index.ts) — Agrupa os painéis com barra de título, a coluna lateral e as linhas de dados das páginas de prática.
-- [facts.css](../../services/frontend/src/styles/practice/layout/facts.css) — Define a linha de metadados separada por pontos e a ficha de rótulos e valores da coluna lateral.
-- [panel.css](../../services/frontend/src/styles/practice/layout/panel.css) — Desenha o painel de lista com borda, sombra de repouso, barra de título e rodapé, o bloco **Próximo passo** e o respiro da abertura.
-- [rail.css](../../services/frontend/src/styles/practice/layout/rail.css) — Fixa a coluna lateral durante a rolagem, desenha seus blocos e atalhos com passagem em `--overlay` e a coloca abaixo da coluna principal em telas estreitas.
+- [facts.css](../../services/frontend/src/styles/practice/layout/facts.css) — Dá o recuo `--pad-box` aos dados rotulados `.facts` dos blocos da coluna lateral e o espaço da etiqueta de dificuldade.
+- [panel.css](../../services/frontend/src/styles/practice/layout/panel.css) — Desenha o painel de lista com borda, sombra de repouso, barra de título e rodapé com recuo `--pad-box` e o bloco **Próximo passo**.
+- [rail.css](../../services/frontend/src/styles/practice/layout/rail.css) — Fixa a coluna lateral durante a rolagem, separa seus blocos por `--gap-box`, desenha blocos e atalhos com recuo `--pad-box` e passagem em `--overlay` e a coloca abaixo da coluna principal em telas estreitas.
 
 ### [practice/outcome/](../../services/frontend/src/styles/practice/outcome/)
 
@@ -314,8 +314,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/question/index.ts) — Agrupa a dificuldade, a folha da questão, os blocos da coluna lateral e as alternativas.
 - [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha as alternativas como linhas da folha com bolhas de cartão-resposta, preenchidas ao marcar, com o texto alinhado ao enunciado.
-- [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque, a prova por banca e ano e os demais dados em linha.
-- [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Desenha a folha da questão como uma única caixa com filetes entre cabeçalho, apoio, enunciado, alternativas e rodapé, e alinha a resposta discursiva.
+- [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque, a prova por banca e ano e os demais dados separados por espaço.
+- [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Desenha a folha da questão como uma única caixa com recuo `--pad-box` e filetes entre cabeçalho, apoio, enunciado, alternativas e rodapé, e alinha a resposta discursiva.
 - [sidebar.css](../../services/frontend/src/styles/practice/question/sidebar.css) — Dimensiona as anotações e os avisos da coluna lateral e desenha as anotações dobradas no lugar no celular.
 
 ### [practice/repertoire/](../../services/frontend/src/styles/practice/repertoire/)
@@ -335,7 +335,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/setup/](../../services/frontend/src/styles/practice/setup/)
 
 - [index.ts](../../services/frontend/src/styles/practice/setup/index.ts) — Reúne os estilos do formulário de simulado, dos ajustes numéricos e do interruptor de tempo.
-- [form.css](../../services/frontend/src/styles/practice/setup/form.css) — Apresenta banca e disciplina lado a lado e os demais ajustes em linhas de um painel, com o início numa faixa rebaixada e as regras na coluna lateral.
+- [form.css](../../services/frontend/src/styles/practice/setup/form.css) — Apresenta banca e disciplina lado a lado e os demais ajustes em linhas de um painel com recuo `--pad-box`, com o início numa faixa rebaixada e as regras na coluna lateral.
 - [timer.css](../../services/frontend/src/styles/practice/setup/timer.css) — Alinha o interruptor de tempo livre na linha do painel e mantém o controle nativo em cores forçadas.
 - [quantity.css](../../services/frontend/src/styles/practice/setup/quantity.css) — Desenha os ajustes de questões e minutos como campo com redução e aumento e os atalhos de duração como fichas.
 

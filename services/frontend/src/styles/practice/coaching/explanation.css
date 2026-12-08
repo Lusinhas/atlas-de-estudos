@@ -28,8 +28,10 @@
 }
 
 .pr-why {
-  padding-left: var(--space-4);
-  border-left: 2px solid var(--line-strong);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
   color: var(--text-soft);
 }
 

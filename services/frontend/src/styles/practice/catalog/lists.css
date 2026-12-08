@@ -18,7 +18,7 @@
   align-items: center;
   gap: var(--space-2) var(--space-6);
   min-height: 64px;
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   color: var(--text);
   text-decoration: none;
 }
@@ -60,10 +60,6 @@
 }
 
 @media (max-width: 720px) {
-  .pr-row {
-    padding-inline: var(--space-4);
-  }
-
   .pr-row,
   .pr-row:has(> .pr-row-mark) {
     column-gap: var(--space-3);

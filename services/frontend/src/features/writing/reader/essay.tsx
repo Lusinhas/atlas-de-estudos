@@ -1,4 +1,4 @@
-import { Line } from "~/features/practice/layout";
+import { Fact } from "~/features/practice/layout";
 import { Desk } from "~/features/writing/draft";
 import { External, sourceAddress } from "~/features/writing/layout";
 import { keyed } from "~/ui/common/keys";
@@ -37,7 +37,7 @@ export function EssayPage({ essay }: { essay: Essay }) {
         ))}
         {address && (
           <footer className="wr-origin">
-            <Line items={["Proposta original", address]} />
+            <Fact label="Proposta original">{address}</Fact>
             <External
               href={essay.sourceUrl}
               label="Abrir proposta original (abre em nova aba)"

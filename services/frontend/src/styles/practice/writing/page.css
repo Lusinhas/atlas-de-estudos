@@ -11,8 +11,3 @@
 .writing .pr-reading .rich p + p {
   margin-top: 0.85em;
 }
-
-.writing .pr-reading blockquote {
-  padding-block: var(--space-1);
-  border-left: 2px solid var(--area-line);
-}
