@@ -8,7 +8,7 @@ import {
 } from "~/features/notebook/account/site";
 import { question } from "~/platform/fixtures";
 
-test.describe.configure({ mode: "serial", timeout: 90_000 });
+test.describe.configure({ timeout: 90_000 });
 
 let site: Site;
 
