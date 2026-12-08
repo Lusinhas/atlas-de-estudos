@@ -56,7 +56,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/account/index.ts) — Reúne as folhas que completam a moldura de configurações em **Minha conta** e na área editorial: o cabeçalho, as seções e as linhas, os formulários e os métodos de verificação.
 - [settings.css](../../services/frontend/src/styles/account/settings.css) — Acrescenta à moldura compartilhada de configurações a largura ampla de 76 rem, o caminho e as abas em linha própria no cabeçalho, o título focável sem contorno e, no celular, o título menor e as ações de largura total.
 - [rows.css](../../services/frontend/src/styles/account/rows.css) — Completa as seções e as linhas compartilhadas com o cabeçalho de seção que tem conteúdo lateral, os blocos, os valores à direita com o tom de sucesso, os fios entre grupos e linhas expansíveis, o botão de abertura com sombra, pressão e seta que gira, a nota de opção travada e os avisos dentro das linhas, com o controle de largura total no celular.
-- [forms.css](../../services/frontend/src/styles/account/forms.css) — Define a grade de seis colunas dos campos, com larguras de duas, três ou quatro colunas, os formulários abertos nas linhas, com medida de leitura fora da grade e sem recuo dentro de um bloco, e o formulário de configurações com a linha de envio depois de um fio e a situação à direita, tudo em coluna única no celular.
+- [forms.css](../../services/frontend/src/styles/account/forms.css) — Define a grade de seis colunas dos campos, com larguras de duas, três ou quatro colunas, em que o rodapé de ações, a recusa e a **Senha** de **Criar conta** ocupam a linha inteira. Organiza os formulários abertos nas linhas, com medida de leitura fora da grade, sem recuo dentro de um bloco e com o rodapé estendido até as bordas da caixa, e o formulário de configurações em grade, tudo em coluna única no celular.
 - [methods.css](../../services/frontend/src/styles/account/methods.css) — Apresenta a lista das passkeys cadastradas, o carregamento do inventário, as larguras do controle de tema e do botão de animações e a janela **Apagar meu caderno** com o aviso de recusa, ajustados à largura do celular.
 
 ## [enrollment/](../../services/frontend/src/styles/enrollment/)
@@ -67,12 +67,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [identity/](../../services/frontend/src/styles/identity/)
 
-- [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega os ícones e estados, os formulários e o cartão das telas de conta e, por fim, os estilos de entrada e cadastro.
+- [index.ts](../../services/frontend/src/styles/identity/index.ts) — Carrega os ícones e estados, os formulários, o cartão das telas de conta e a janela de acesso e, por fim, os estilos de entrada e cadastro.
 
 ### [identity/panel/](../../services/frontend/src/styles/identity/panel/)
 
 - [index.ts](../../services/frontend/src/styles/identity/panel/index.ts) — Carrega os ícones, os estados e o desafio de segundo fator das telas de conta.
-- [notes.css](../../services/frontend/src/styles/identity/panel/notes.css) — Define a caixa de ícone das opções e janelas de conta, o estado da recuperação com título e texto, o andamento da verificação do link e o cabeçalho focável do desafio de segundo fator.
+- [notes.css](../../services/frontend/src/styles/identity/panel/notes.css) — Define a caixa de ícone das opções e janelas de conta, o estado da recuperação com título e texto, a lista numerada de próximos passos da recuperação indisponível, o andamento da verificação do link e o cabeçalho focável do desafio de segundo fator.
 
 ### [identity/form/](../../services/frontend/src/styles/identity/form/)
 
@@ -84,7 +84,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [identity/screen/](../../services/frontend/src/styles/identity/screen/)
 
 - [index.ts](../../services/frontend/src/styles/identity/screen/index.ts) — Carrega a composição das telas de conta.
-- [layout.css](../../services/frontend/src/styles/identity/screen/layout.css) — Centraliza o cartão das telas de conta, com até 27,5 rem, o retorno com a seta que recua sob o ponteiro, o ícone do fluxo, o título focável, a etapa animada, a troca entre entrar e criar conta depois de um fio e as ações de largura total, com espaçamentos e alvos de toque próprios do celular.
+- [layout.css](../../services/frontend/src/styles/identity/screen/layout.css) — Centraliza o cartão das telas de conta, com até 27,5 rem, o retorno com a seta que recua sob o ponteiro, o título focável, sem caixa de ícone, a etapa animada, a troca entre entrar e criar conta depois de um fio, com as linhas equilibradas e o link sem quebra, e as ações de largura total, com espaçamentos e alvos de toque próprios do celular.
+
+### [identity/dialog/](../../services/frontend/src/styles/identity/dialog/)
+
+- [index.ts](../../services/frontend/src/styles/identity/dialog/index.ts) — Carrega a janela de acesso depois do cartão das telas de conta, que ela reaproveita.
+- [access.css](../../services/frontend/src/styles/identity/dialog/access.css) — Trava a rolagem da página enquanto a janela de acesso está aberta e a ancora perto do topo, com até 27,5 rem, altura limitada à tela e rolagem interna, com **Fechar** no canto superior direito, o cartão sem borda nem sombra próprias, o título menor e a altura reservada ao carregamento. Esmaece o fundo ao fechar e, no celular, transforma a janela numa folha presa ao pé da tela, com os cantos de cima arredondados, que se revela de baixo para cima.
 
 ## [editor/](../../services/frontend/src/styles/editor/)
 
@@ -94,14 +99,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/editor/tables/index.ts) — Reúne a caixa das tabelas, as células e os estados das listas editoriais.
 - [table.css](../../services/frontend/src/styles/editor/tables/table.css) — Envolve as tabelas editoriais numa caixa com borda, rolagem lateral e sombra de repouso, com o cabeçalho numa linha, fios entre as linhas e o foco do link na linha inteira. No celular, cada linha vira um cartão em grade com o rótulo de cada célula.
-- [cells.css](../../services/frontend/src/styles/editor/tables/cells.css) — Desenha a célula do registro com miniatura ou ícone, título em até duas linhas e link que cobre a linha, os atalhos e as ações acima desse link, o travessão dos valores ausentes, o sinal **Editar** com a seta que avança sob o ponteiro e os identificadores com reticências, e reorganiza as ações no celular.
+- [cells.css](../../services/frontend/src/styles/editor/tables/cells.css) — Desenha a célula do registro com miniatura ou ícone, título em até duas linhas e link que cobre a linha, os atalhos e as ações acima desse link, o travessão dos valores ausentes, o sinal **Editar**, um botão discreto que ignora o ponteiro e ganha o fundo de passagem quando o ponteiro está sobre a linha, e os identificadores com reticências, e reorganiza as ações no celular.
 - [states.css](../../services/frontend/src/styles/editor/tables/states.css) — Dispõe o conteúdo das páginas editoriais em grade e define a contagem no título das caixas, o estado vazio rebaixado, a paginação centralizada, as abas da questão, o cadastro rápido entre fios e a barra de filtros sem margem.
 
 ### [editor/form/](../../services/frontend/src/styles/editor/form/)
 
 - [index.ts](../../services/frontend/src/styles/editor/form/index.ts) — Reúne a grade do formulário, a coluna lateral, os controles e as alternativas.
 - [controls.css](../../services/frontend/src/styles/editor/form/controls.css) — Estiliza o campo de arquivo e seu botão nos formulários editoriais e de configurações, os campos somente para leitura sobre fundo rebaixado, a linha de marcação e o erro de campo em vermelho com ícone de alerta e entrada animada.
-- [choices.css](../../services/frontend/src/styles/editor/form/choices.css) — Apresenta as alternativas em linhas com a letra numa tecla rebaixada, que recebe as cores de seleção quando o campo tem foco.
+- [choices.css](../../services/frontend/src/styles/editor/form/choices.css) — Apresenta as alternativas em lista, cada uma com a letra numa tecla rebaixada, que recebe as cores de seleção com o foco no campo ou com a alternativa marcada, o campo que cresce com o texto e fica tracejado enquanto vazio e o botão **Correta**, com contorno de foco e as cores de seleção quando marcado. Alinha **Sem gabarito** e o gabarito importado abaixo da lista e, no celular, põe **Correta** sob o campo.
 - [layout.css](../../services/frontend/src/styles/editor/form/layout.css) — Dispõe o formulário com a coluna principal e a coluna lateral fixa durante a rolagem, ajusta as áreas de texto e a janela de exclusão, cujo fundo esmaece ao fechar, e abaixo de 960 px empilha as colunas e fixa o botão principal ao pé da tela.
 - [side.css](../../services/frontend/src/styles/editor/form/side.css) — Desenha os blocos da coluna lateral com título, as etiquetas de situação, os botões de largura total, a zona de exclusão depois de um fio e o aviso de conflito com a versão remota, que abre com a seta girada.
 
@@ -115,7 +120,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne a **Visão geral**, a importação e exportação e as pistas.
 - [overview.css](../../services/frontend/src/styles/editor/tools/overview.css) — Ancora o menu **Criar registro** ao botão do cabeçalho, destaca a contagem de registros por coleção e desenha a lista da família do registro com a contagem de cada item. No celular, compacta as linhas da **Visão geral** com a ação alinhada à direita e abre o menu a partir da esquerda.
-- [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Desenha a área de escolha do pacote, que realça a borda sob o ponteiro e no foco, o progresso da importação, o recibo em tom de sucesso com as categorias provisórias e a lista numerada dos volumes de exportação, que abre com transição.
+- [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Desenha a área de escolha do pacote, com o ícone neutro alinhado à primeira linha do texto e o botão centralizado na altura, que realça a borda sob o ponteiro e no foco, o progresso da importação, o recibo em tom de sucesso com as categorias provisórias e a lista numerada dos volumes de exportação, que abre com transição.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Apresenta as pistas numeradas com a etiqueta na cor da área, o enunciado de referência com rolagem própria no computador e o aviso animado da versão atual.
 
 ## [home/](../../services/frontend/src/styles/home/)
@@ -337,8 +342,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [search/](../../services/frontend/src/styles/search/)
 
 - [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o menu de sugestões do cabeçalho, a página de busca, as linhas de resultado e as caixas de grupo.
-- [page.css](../../services/frontend/src/styles/search/page.css) — Separa a barra de filtros dos resultados, marca a situação da consulta com um ponto que fica verde quando há resultados e organiza o convite da página sem termo, com o ícone, o texto e **Buscar no Atlas**, que desce para a linha seguinte no celular.
-- [results.css](../../services/frontend/src/styles/search/results.css) — Desenha as linhas de resultado com o ícone na cor da área, o título em até duas linhas, o tipo destacado na cor da área antes das partes do contexto e a seta que avança sob o ponteiro, além do link para todas as questões, e esconde a seta no celular.
+- [page.css](../../services/frontend/src/styles/search/page.css) — Separa a barra de filtros dos resultados, apresenta a situação da consulta como texto simples, sem marcador de cor, e organiza o convite da página sem termo, com o ícone, o texto e **Buscar no Atlas**, que desce para a linha seguinte no celular.
+- [results.css](../../services/frontend/src/styles/search/results.css) — Desenha as linhas de resultado com o ícone na cor da área, o título em até duas linhas, o contexto em letra pequena sobre a linha `.meta` compartilhada, que separa as partes por pontos, com o tipo destacado na cor da área, e a seta que avança sob o ponteiro, além do link para todas as questões, e esconde a seta no celular.
 - [groups.css](../../services/frontend/src/styles/search/groups.css) — Espaça as caixas de resultados e atalhos, mantém numa linha a contagem do título de cada caixa e organiza a lista de dicas da busca sem resultados.
 - [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões numa janela flutuante revelada de cima para baixo, destaca a opção ativa com as cores de seleção, colore o ícone pela área, separa o tipo e o contexto e dá acesso a todos os resultados.
 

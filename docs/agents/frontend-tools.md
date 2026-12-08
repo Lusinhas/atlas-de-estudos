@@ -194,6 +194,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/identity/](../../services/frontend/tests/identity/)
 
+- [dialog.test.ts](../../services/frontend/tests/identity/dialog.test.ts) — Confere o passo da janela de acesso lido de `?acesso=` e dos endereços antigos, o `next` aceito só como caminho da mesma origem, o endereço que guarda o passo e o destino e volta ao original ao fechar e a chegada depois da entrada, no destino, no painel ou na mesma página.
 - [gate.test.ts](../../services/frontend/tests/identity/gate.test.ts) — Confere as políticas de SSR, as rotas e os recursos restritos, a leitura sem rede aberta ao estudante que entrou, o retorno seguro à prova e o isolamento dos cookies.
 
 - [password.test.ts](../../services/frontend/tests/identity/password.test.ts) — Confere o tamanho de senha em caracteres Unicode e bytes e as orientações do campo de nova senha.

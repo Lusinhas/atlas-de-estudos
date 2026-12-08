@@ -13,6 +13,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
   - **features/**
 
+    - **access/**
+      - [dialog.spec.ts](../../tests/suites/features/access/dialog.spec.ts) — Na instalação aberta, no computador e no celular, abre a janela pelo **Entrar** do menu lateral e confere `?acesso=entrar` no endereço, o foco no e-mail, a ausência do ícone e a animação, troca para **Criar conta** e volta ao login sem fechar a janela e a fecha com Escape, devolvendo o foco a quem abriu, com **Fechar**, com um clique no fundo e com **Voltar** do navegador. Confere também a chegada com a sessão na mesma página, o acesso da equipe pelo menu **Mais** até a área editorial e os endereços antigos, que abrem a janela sem animação com movimento reduzido e mostram a página completa sem JavaScript.
+      - [landing.spec.ts](../../tests/suites/features/access/landing.spec.ts) — Com login obrigatório, confere que **Entrar** abre a janela sobre a apresentação do início público e devolve o foco ao fechar, que um caminho protegido e o cartão de um caminho levam o destino em `next` e voltam a ele depois da entrada e que um destino de outra origem termina no início.
+      - [support.ts](../../tests/suites/features/access/support.ts) — Localiza a janela de acesso pelo nome, abre **Entrar** no pé do menu lateral, passando pela gaveta no celular, preenche e envia as credenciais e confere a janela fechada sem `acesso` no endereço e a duração da animação de abertura conforme o movimento reduzido.
     - **disciplines/**
 
       - **curriculum/**
@@ -31,11 +35,13 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
       - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e as políticas de acervo, cadastro e confirmação definidas pelo ambiente, nas chaves de **Políticas de acesso**, sem alterar as preferências salvas.
       - [confirmation.spec.ts](../../tests/suites/features/enrollment/confirmation.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o retorno ao login e o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
-      - [index.ts](../../tests/suites/features/enrollment/index.ts) — Preenche o cadastro público pelo link do conteúdo principal, entra e confere o **Perfil** e os métodos vazios em **Segurança**, o bloqueio de contas pendentes e a privacidade do endereço no navegador.
+      - [index.ts](../../tests/suites/features/enrollment/index.ts) — Abre o cadastro pelo link **Criar conta** da janela de acesso, entra e confere a marca de sessão `data-session="student"` e os métodos vazios em **Segurança**, o bloqueio de contas pendentes e a privacidade do endereço no navegador.
       - [manager.ts](../../tests/suites/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
       - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela tabela de contas, entra com a mesma sessão de estudante na área editorial e confere a **Visão geral**, o bloqueio das contas, da auditoria e das seções do site, a documentação da API sem as rotas administrativas e o menu **Área editorial** sem os links de contas, seções do site e auditoria.
 
     - **entry/**
+      - **editor/**
+        - [choices.spec.ts](../../tests/suites/features/entry/editor/choices.spec.ts) — Abre uma questão na área editorial e confere as alternativas com o campo **Opcional**, sem a lista **Gabarito** e com B marcada como correta, marca C pelo **Correta** da própria linha e verifica que **Salvar registro** grava `C` no gabarito lido pela API.
       - **home/**
         - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
         - [motion.spec.ts](../../tests/suites/features/entry/home/motion.spec.ts) — Confere a entrada da apresentação em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a apresentação e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL e o botão **Pausar animações** do painel de aparência, que para as cenas e continua valendo depois de recarregar.

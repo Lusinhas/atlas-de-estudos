@@ -40,7 +40,7 @@ O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das
 - [Estilo da marca](../../services/frontend/src/styles/ui/marks/mark.css)
 - [Transições da marca](../../services/frontend/src/styles/ui/marks/slide.css)
 
-A página **Busca no acervo** (`/busca`) recebe o termo pela busca do cabeçalho e não repete o campo no conteúdo. O carregador consulta os grupos de resultados públicos, converte cada item em título, tipo, contexto em partes separadas e área e troca o identificador da área pelo nome da categoria, consultando o catálogo só quando falta esse nome. A página agrupa os resultados por tipo, com a contagem no título de cada caixa, e a barra de filtros compartilhada refina por tipo (`tipo`) e área (`area`), com a contagem de cada opção e sem o filtro que teria uma só opção. Sem termo, a página convida a usar a busca do topo, e **Buscar no Atlas** leva o foco ao campo do cabeçalho, abrindo antes a folha da busca no celular. Sem resultados, ela mostra dicas para ajustar o termo, e os dois estados oferecem atalhos para as seções do acervo. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
+A página **Busca no acervo** (`/busca`) recebe o termo pela busca do cabeçalho e não repete o campo no conteúdo. O carregador consulta os grupos de resultados públicos, converte cada item em título, tipo, contexto em partes separadas e área e troca o identificador da área pelo nome da categoria, consultando o catálogo só quando falta esse nome. O cabeçalho informa em texto quantos resultados a consulta encontrou. A página agrupa os resultados por tipo, com a contagem no título de cada caixa, e mostra o tipo e as partes do contexto na linha de metadados, separados por pontos. A `FilterBar` compartilhada aparece sem o campo de busca (`search={false}`), conserva o termo por `keep` e refina por tipo (`tipo`) e área (`area`), com a contagem de cada opção e sem o filtro que teria uma só opção. Sem termo, a página convida a usar a busca do topo, e **Buscar no Atlas** leva o foco ao campo do cabeçalho, abrindo antes a folha da busca no celular. Sem resultados, ela mostra dicas para ajustar o termo, e os dois estados oferecem atalhos para as seções do acervo. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
 
 - [Consulta, tipos e áreas da busca](../../services/frontend/src/features/search/data/)
 - [Página de resultados](../../services/frontend/src/features/search/query/results.tsx)
@@ -50,12 +50,13 @@ A página **Busca no acervo** (`/busca`) recebe o termo pela busca do cabeçalho
 - [Descoberta no backend](../../services/backend/src/features/library/discovery.rs)
 - [Índices de busca](../../services/backend/migrations/0106_search.sql)
 
-Verificação direcionada. Confira seleção, foco e atalhos no navegador, os grupos, os filtros e os estados da página de busca e trechos, fórmulas e links no teste da busca.
+Verificação direcionada. Confira seleção, foco e atalhos no navegador, os grupos, os filtros e os estados da página de busca, a barra de filtros sem campo de busca, que preserva o termo, e trechos, fórmulas e links no teste da busca.
 
 - [Atalhos do cabeçalho](../../tests/suites/features/navigation/controls/shortcuts.spec.ts)
 - [Busca do cabeçalho no navegador](../../tests/suites/features/search/finder.spec.ts)
 - [Página de resultados no navegador](../../tests/suites/features/search/results.spec.ts)
 - [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
+- [Barra de filtros sem campo de busca](../../services/frontend/tests/filters/bar.test.ts)
 
 ## Biblioteca, cursos e leitor de aula
 
@@ -228,7 +229,18 @@ Verificação direcionada. Use casos sintéticos para derivação, associação 
 
 ## Conta do estudante
 
-**Minha conta** usa o modo de configurações da moldura. O menu lateral troca as seções pelo menu **Configurações da conta**, registrado para `/conta`, e o conteúdo fica numa coluna com seções separadas por fios e linhas de configuração. As páginas são **Perfil** (`/conta`), com o e-mail, o nome de usuário, o cargo e **Sair da conta**; **Segurança** (`/conta/seguranca`), com a troca de senha, a verificação em duas etapas e a recuperação por e-mail; **Aparência** (`/conta/aparencia`), com o tema e a pausa das animações; e **Caderno** (`/conta/caderno`), com o acesso ao caderno e **Apagar meu caderno**. Sem sessão, essas rotas mostram a tela de entrada. Para editores e administradores, o menu acrescenta os grupos da área editorial. Essa composição fica no registro dos menus da aplicação, para que a identidade não dependa do editor.
+A entrada, o cadastro, a confirmação do cadastro, a recuperação de senha e o acesso da equipe abrem numa janela sobre a página atual. Para quem não entrou, `features/identity/access/browser.ts` liga o observador da janela, que intercepta os links de entrada da moldura e do Início, inclusive os endereços antigos `/entrar`, `/cadastro` e `/?conta=`, e o **Acesso da equipe** do menu **Mais**, grava o passo em `?acesso=entrar|cadastro|confirmacao|recuperar|equipe` e carrega a janela sob demanda. Os links entre os passos trocam o conteúdo sem fechar a janela, que fecha com **Voltar** do navegador e, exceto durante um envio, com Escape, **Fechar** ou um clique no fundo, devolvendo o foco a quem a abriu. Com login obrigatório, o Worker leva um caminho protegido sem sessão para `/?acesso=entrar`, com `next` nos caminhos de estudo. Depois de entrar, a pessoa segue para `next`, que só aceita caminhos relativos da mesma origem; sem ele, continua na mesma página, já com a sessão, numa instalação aberta, ou vai ao painel quando o login é obrigatório. Sem JavaScript, os endereços antigos mostram a página completa, e a confirmação do e-mail e a redefinição de senha, que chegam por link, continuam em página própria. Sem envio de e-mail configurado, a recuperação explica que a instalação não envia e-mails de recuperação, lista os próximos passos e oferece **Voltar para o login**.
+
+- [Janela de acesso](../../services/frontend/src/features/identity/dialog/)
+- [Passos, endereço e destino seguro](../../services/frontend/src/features/identity/dialog/links.ts)
+- [Ligação da janela para quem não entrou](../../services/frontend/src/features/identity/access/browser.ts)
+- [Cartão de conta na página e na janela](../../services/frontend/src/features/identity/layout/status.tsx)
+- [Redirecionamento das rotas protegidas](../../services/frontend/src/features/identity/session/navigation.ts)
+- [Recuperação indisponível](../../services/frontend/src/features/identity/verification/status.tsx)
+- [Acesso da equipe](../../services/frontend/src/features/editor/account/login.tsx)
+- [Estilos da janela de acesso](../../services/frontend/src/styles/identity/dialog/access.css)
+
+**Minha conta** usa o modo de configurações da moldura. O menu lateral troca as seções pelo menu **Configurações da conta**, registrado para `/conta`, e o conteúdo fica numa coluna com seções separadas por fios e linhas de configuração. As páginas são **Perfil** (`/conta`), com o e-mail, o nome de usuário, o cargo e **Sair da conta**; **Segurança** (`/conta/seguranca`), com a troca de senha, a verificação em duas etapas e a recuperação por e-mail; **Aparência** (`/conta/aparencia`), com o tema e a pausa das animações; e **Caderno** (`/conta/caderno`), com o acesso ao caderno e **Apagar meu caderno**. Sem sessão, essas rotas levam à entrada. Para editores e administradores, o menu acrescenta os grupos da área editorial. Essa composição fica no registro dos menus da aplicação, para que a identidade não dependa do editor.
 
 - [Páginas da conta](../../services/frontend/src/features/identity/account/)
 - [Segurança](../../services/frontend/src/features/identity/security/)
@@ -240,8 +252,11 @@ Verificação direcionada. Use casos sintéticos para derivação, associação 
 
 A troca de senha encerra as sessões e leva à entrada com o aviso de senha alterada. **Apagar meu caderno** pede confirmação numa janela que começa em **Cancelar** e envia `DELETE /api/notebook`. Enquanto o pedido aguarda, Escape não fecha a janela, e uma recusa aparece na própria janela; ao concluir, a janela fecha com a animação de saída e a página anuncia a exclusão.
 
-Verificação direcionada. Confira a persistência do nome de usuário, a expansão das linhas pelo teclado, os métodos de verificação em **Segurança**, o tema e a pausa das animações, a confirmação e a recusa de **Apagar meu caderno** e os menus de cada cargo.
+Verificação direcionada. Na janela de acesso, confira a troca de passo, o fechamento com a devolução do foco, a chegada na mesma página ou em `next`, a recusa de um destino de outra origem e os endereços antigos, no computador e no celular. Confira também a persistência do nome de usuário, a expansão das linhas pelo teclado, os métodos de verificação em **Segurança**, o tema e a pausa das animações, a confirmação e a recusa de **Apagar meu caderno** e os menus de cada cargo.
 
+- [Janela de acesso na instalação aberta](../../tests/suites/features/access/dialog.spec.ts)
+- [Janela de acesso com login obrigatório](../../tests/suites/features/access/landing.spec.ts)
+- [Passos e destino da janela](../../services/frontend/tests/identity/dialog.test.ts)
 - [Perfil e formulários da conta](../../tests/suites/features/profile/username.spec.ts)
 - [Métodos de verificação em Segurança](../../tests/suites/features/identity/mfa.spec.ts)
 - [Aparência da conta](../../tests/suites/features/profile/appearance.spec.ts)
@@ -250,7 +265,7 @@ Verificação direcionada. Confira a persistência do nome de usuário, a expans
 
 ## Área editorial, transferência e mídia
 
-A área editorial (`/admin`) exige autenticação editorial e usa o modo de configurações da moldura. Sem sessão editorial, a página mostra o acesso da equipe. Com a sessão, o menu **Área editorial** reúne **Conta**, **Administração**, **Coleções**, **Ferramentas** e **Acesso**; a **Auditoria** e o grupo **Acesso** pertencem aos administradores, e o servidor recusa essas páginas aos editores. A **Visão geral** mostra o total de cada coleção, o menu **Criar registro** e os atalhos de transferência e, para administradores, as alterações recentes. As coleções aparecem em tabelas densas, com a busca da barra de filtros, a contagem no título da caixa, ações em cada linha e paginação. O backend valida cookies de sessão e expiração nas consultas privadas, além de origem e CSRF em operações de escrita. Na troca de senha, o lote do D1 confere se a sessão continua ativa antes de registrar a ação, revogar as sessões anteriores e emitir a nova. O editor trabalha com um inventário separado do catálogo público e pode cadastrar conteúdo mesmo em uma instalação vazia.
+A área editorial (`/admin`) exige autenticação editorial e usa o modo de configurações da moldura. Sem sessão editorial, a página mostra o acesso da equipe, que o link **Acesso da equipe** do menu **Mais** também abre na janela de acesso. Com a sessão, o menu **Área editorial** reúne **Conta**, **Administração**, **Coleções**, **Ferramentas** e **Acesso**; a **Auditoria** e o grupo **Acesso** pertencem aos administradores, e o servidor recusa essas páginas aos editores. A **Visão geral** mostra o total de cada coleção, o menu **Criar registro** e os atalhos de transferência e, para administradores, as alterações recentes. As coleções aparecem em tabelas densas, com a busca da barra de filtros, a contagem no título da caixa, ações em cada linha e paginação. Os formulários de **Contas**, **Políticas de acesso** e **Seções do site** trazem o envio no rodapé da caixa. O backend valida cookies de sessão e expiração nas consultas privadas, além de origem e CSRF em operações de escrita. Na troca de senha, o lote do D1 confere se a sessão continua ativa antes de registrar a ação, revogar as sessões anteriores e emitir a nova. O editor trabalha com um inventário separado do catálogo público e pode cadastrar conteúdo mesmo em uma instalação vazia.
 
 - [Escolha e moldura das páginas editoriais](../../services/frontend/src/features/editor/layout/)
 - [Menu e grupos da área editorial](../../services/frontend/src/features/editor/navigation/groups.ts)
@@ -258,11 +273,13 @@ A área editorial (`/admin`) exige autenticação editorial e usa o modo de conf
 - [Visão geral](../../services/frontend/src/features/editor/overview/)
 - [Sessão editorial no frontend](../../services/frontend/src/features/editor/session/)
 - [Tabelas das coleções](../../services/frontend/src/features/editor/records/)
+- [Contas e políticas de acesso](../../services/frontend/src/features/editor/students/)
 - [Conta editorial no backend](../../services/backend/src/features/account/)
 
-O formulário organiza os campos rotulados em seções e reúne a situação e as ações numa coluna lateral; no celular, **Salvar registro** fica fixo ao pé da tela. Ele mantém a revisão do registro durante a edição. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou, e a página mostra a versão atual para que a pessoa a adote como base. A exclusão pede confirmação numa janela que começa em **Cancelar**. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
+O formulário organiza os campos rotulados em seções e reúne a situação e as ações numa coluna lateral; no celular, **Salvar registro** fica fixo ao pé da tela. Ele mantém a revisão do registro durante a edição. Nas questões, cada alternativa traz o rádio **Correta**, que marca o gabarito na própria linha, com **Sem gabarito** abaixo da lista e, para um gabarito importado fora das letras, **Manter o gabarito importado**; o campo `answer` gravado não muda. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou, e a página mostra a versão atual para que a pessoa a adote como base. A exclusão pede confirmação numa janela que começa em **Cancelar**. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
 
 - [Formulário de registro no frontend](../../services/frontend/src/features/editor/detail/)
+- [Alternativas e gabarito na mesma linha](../../services/frontend/src/features/editor/controls/choices.tsx)
 - [Revisão no frontend](../../services/frontend/src/features/editor/revision/)
 - [Gravações editoriais no backend](../../services/backend/src/features/editor/mutation/)
 - [Controle de revisões editoriais](../../services/backend/src/features/editor/records/review.rs)
@@ -275,7 +292,7 @@ O formulário organiza os campos rotulados em seções e reúne a situação e a
 - [Estágio e publicação](../../services/backend/src/features/editor/media/)
 - [Entrega de mídia](../../services/backend/src/features/media/serve.rs)
 
-Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies, edição concorrente e separação entre resposta editorial e pública. Os testes de arquivos cobrem preparação da importação, o recibo e a preservação dos bytes. No navegador, as jornadas da equipe percorrem o acesso, a **Visão geral**, as tabelas, a auditoria, a exclusão confirmada e o botão em espera.
+Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies, edição concorrente e separação entre resposta editorial e pública. Os testes de arquivos cobrem preparação da importação, o recibo e a preservação dos bytes. No navegador, as jornadas da equipe percorrem o acesso, a **Visão geral**, as tabelas, a auditoria, a exclusão confirmada e o botão em espera, e outra jornada marca e grava o gabarito pela linha da alternativa no editor de questões.
 
 - [Sessão na gravação](../../services/backend/tests/account/rotation.rs)
 - [Contratos HTTP](../../services/backend/tests/http/contracts/)
@@ -286,6 +303,7 @@ Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies
 - [Recibo da importação](../../services/frontend/tests/admin/receipt.test.ts)
 - [Teste de preservação de arquivos binários](../../services/backend/tests/editorial/archives.rs)
 - [Jornadas da equipe no navegador](../../tests/suites/features/entry/team/)
+- [Gabarito na linha da alternativa](../../tests/suites/features/entry/editor/choices.spec.ts)
 
 ## Categorias, disciplinas, etapas e ícones
 
@@ -338,7 +356,7 @@ O administrador escolhe quais seções do site ficam visíveis aos estudantes: a
 
 `GET /api/sections` responde sem sessão para que a navegação conheça as seções disponíveis antes do login. A gestão fica em `GET` e `PATCH /api/admin/sections`, fora do documento OpenAPI distribuído.
 
-Na área editorial, **Seções do site** (`/admin/secoes`) mostra uma chave por seção, na ordem das chaves, com o nome e o que a seção reúne. **Salvar seções** envia só as seções alteradas, **Desfazer alterações** volta ao estado salvo e a linha de situação conta as seções visíveis. Quando a gravação recebe `409 CONFLICT`, a página recarrega o estado atual e avisa que outra pessoa mudou as seções. No histórico, as entradas aparecem como **Ocultação** e **Exibição** do tipo **Seção do site**, com o nome da seção.
+Na área editorial, **Seções do site** (`/admin/secoes`) mostra uma chave por seção, na ordem das chaves, com o nome e o que a seção reúne. No rodapé da caixa, **Salvar seções** envia só as seções alteradas, **Desfazer alterações** volta ao estado salvo e a nota conta as seções visíveis. Quando a gravação recebe `409 CONFLICT`, a página recarrega o estado atual e avisa que outra pessoa mudou as seções. No histórico, as entradas aparecem como **Ocultação** e **Exibição** do tipo **Seção do site**, com o nome da seção.
 
 - [Página das seções do site](../../services/frontend/src/features/editor/visibility/panel.tsx)
 - [Leitura e gravação das seções no frontend](../../services/frontend/src/features/editor/visibility/model.ts)
