@@ -143,6 +143,13 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [routes.rs](../../services/backend/src/contracts/writing/routes.rs) — Documenta filtros de redação, a ordem `sort` de propostas e modelos, a leitura de cada coleção e a consulta da biblioteca.
   - `platform/`
     - [mod.rs](../../services/backend/src/platform/mod.rs) — Expõe persistência e liga os módulos de criptografia, monitoramento e compatibilidade HTTP.
+    - `batch/`
+      - [mod.rs](../../services/backend/src/platform/batch/mod.rs) — Expõe as páginas curtas lidas em lote.
+      - [shelf.rs](../../services/backend/src/platform/batch/shelf.rs) — Monta a página curta de cada seção, sem contagem, e envia todas num só lote D1, com uma consulta extra opcional; a busca e o painel usam esse lote.
+    - `cache/`
+      - [catalog.rs](../../services/backend/src/platform/cache/catalog.rs) — Guarda um valor do acervo, como as facetas, pela versão de `export_revision`, conferida no máximo a cada 10 segundos.
+      - [memo.rs](../../services/backend/src/platform/cache/memo.rs) — Guarda um valor na memória do isolado por um prazo, com leitura, gravação e limpeza.
+      - [mod.rs](../../services/backend/src/platform/cache/mod.rs) — Expõe as memórias do isolado e o prazo de 10 segundos e liga os testes de `tests/cache`.
     - `crypto/`
       - [cipher.rs](../../services/backend/src/platform/crypto/cipher.rs) — Cifra e abre conteúdo com AES-256-GCM, vetor aleatório e contexto autenticado, guardando o resultado em base64url.
       - [entropy.rs](../../services/backend/src/platform/crypto/entropy.rs) — Obtém aleatoriedade do runtime apropriado e gera identificadores e tokens opacos.
@@ -150,6 +157,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `monitoring/`
       - [incident.rs](../../services/backend/src/platform/monitoring/incident.rs) — Formata eventos de falha e manutenção com campos permitidos e exige ativação explícita da emissão.
       - [mod.rs](../../services/backend/src/platform/monitoring/mod.rs) — Define o identificador de requisição controlado pelo servidor e apresenta os eventos permitidos.
+    - `replica/`
+      - [bookmark.rs](../../services/backend/src/platform/replica/bookmark.rs) — Abre a sessão D1 do pedido pela marca do cookie `atlas_bookmark`, pelo primário nas gravações ou por qualquer réplica nas leituras, e devolve a nova marca depois de uma gravação.
+      - [link.rs](../../services/backend/src/platform/replica/link.rs) — Esconde o banco ou a sessão D1 do pedido atrás de `prepare` e `batch`, usados por `Db` e `Store`.
+      - [mod.rs](../../services/backend/src/platform/replica/mod.rs) — Expõe a sessão do pedido e a conexão e liga os testes de `tests/replica`.
     - `store/`
       - [commands.rs](../../services/backend/src/platform/store/commands.rs) — Executa comandos e lotes parametrizados com guardas transacionais, usados em gravações e autenticação.
       - [database.rs](../../services/backend/src/platform/store/database.rs) — Executa leituras, lotes de leitura e paginação por meio do binding D1.
@@ -244,6 +255,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [content.rs](../../services/backend/src/features/bank/reading/content.rs) — Monta o detalhe publicado no caderno selecionado com enunciado, variantes, alternativas, resolução, mídias e sucessor.
         - [mod.rs](../../services/backend/src/features/bank/reading/mod.rs) — Separa o carregamento de conteúdo de questão dos pontos de entrada HTTP do leitor.
         - [questions.rs](../../services/backend/src/features/bank/reading/questions.rs) — Interpreta parâmetros de lista e detalhe, inclusive o caderno, e oferece o leitor de questões elegíveis à correção.
+        - [sequence.rs](../../services/backend/src/features/bank/reading/sequence.rs) — Localiza a questão na lista filtrada ou no caderno com `row_number()` e devolve a posição, o total e os vizinhos com a página de cada um.
     - `editor/`
       - [mod.rs](../../services/backend/src/features/editor/mod.rs) — Combina rotas de registros e envio editorial de mídia, mantendo campos, regras curriculares, vínculos e mutações no domínio.
       - `curriculum/`
@@ -580,6 +592,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
       - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de HEAD, leitura de JSON e escrita nas rotas HTTP, em JSON ou com corpo e tipo livres.
+  - `cache/`
+    - [memo.rs](../../services/backend/tests/cache/memo.rs) — Confere o prazo da memória do isolado e a limpeza.
+    - [mod.rs](../../services/backend/tests/cache/mod.rs) — Reúne os testes da memória do isolado.
   - `lesson/`
     - [import.rs](../../services/backend/tests/lesson/import.rs) — Confere que a importação recusa a pergunta rápida inválida e continua a aceitar documentos sem pergunta ou que não sejam objetos JSON.
     - [mod.rs](../../services/backend/tests/lesson/mod.rs) — Monta a pergunta rápida de exemplo e as variações usadas pelos cenários.
@@ -599,12 +614,18 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [mod.rs](../../services/backend/tests/notebook/mod.rs) — Reúne os testes internos do caderno da conta com uma chave de teste fixa.
     - [receipt.rs](../../services/backend/tests/notebook/receipt.rs) — Separa gravados e conflitos, confirma repetições, pagina por cursor e por bytes e valida o cursor.
     - [store.rs](../../services/backend/tests/notebook/store.rs) — Executa em SQLite o SQL do caderno: versões, posição, isolamento das contas, cota desfeita, exclusão do caderno, limpeza e cascata da conta.
+  - `replica/`
+    - [bookmark.rs](../../services/backend/tests/replica/bookmark.rs) — Confere a escolha da sessão D1 pela marca válida, pelo primário nas gravações e por qualquer réplica nas leituras, e recusa marcas forjadas.
+    - [mod.rs](../../services/backend/tests/replica/mod.rs) — Reúne os testes da sessão D1 do pedido.
   - `sections/`
     - [mod.rs](../../services/backend/tests/sections/mod.rs) — Reúne os testes internos das seções ocultas e monta a visibilidade a partir das seções escondidas em cada cenário.
     - [contract.rs](../../services/backend/tests/sections/contract.rs) — Compara o 404 `SECTION_HIDDEN` do OpenAPI com as seções donas de cada caminho e confere a consulta sem sessão, a ordem e a forma das respostas.
     - [guard.rs](../../services/backend/tests/sections/guard.rs) — Confere a recusa a estudantes, a abertura de todas as seções para a equipe, a aferição compartilhada entre aulas e treinos e a visibilidade entregue à busca.
     - [section.rs](../../services/backend/tests/sections/section.rs) — Confere as seções donas dos caminhos públicos e as rotas fora da verificação, aceita alterações parciais com as chaves estáveis e recusa chaves desconhecidas, valores não booleanos, objetos vazios e outros campos.
     - [storage.rs](../../services/backend/tests/sections/storage.rs) — Aplica a migração em SQLite e confere as seções semeadas, a reaplicação sem perder escolhas, as restrições e a leitura de linhas ausentes ou desconhecidas.
+  - `sequence/`
+    - [located.rs](../../services/backend/tests/sequence/located.rs) — Confere a posição, o total, as páginas dos vizinhos, as pontas e a questão fora da seleção.
+    - [mod.rs](../../services/backend/tests/sequence/mod.rs) — Reúne os testes da localização de questões.
   - `site/`
     - [mod.rs](../../services/backend/tests/site/mod.rs) — Reúne os testes internos da identidade do site e monta cabeçalhos PNG, JPEG e WebP com as dimensões de cada cenário.
     - [change.rs](../../services/backend/tests/site/change.rs) — Confere nomes aparados e medidos em caracteres, a recusa de vazios, quebras de linha, outros tipos e campos desconhecidos e o plano que só registra o que muda.
