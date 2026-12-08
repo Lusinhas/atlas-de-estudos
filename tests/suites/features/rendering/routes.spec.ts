@@ -30,14 +30,19 @@ test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largur
   expect(art).toEqual([]);
 
   await page.setViewportSize({ width: 740, height: 620 });
-  const [guest, copy] = await Promise.all(
-    [".nb-guest", ".nb-guest-copy"].map((selector) =>
-      page
-        .locator(selector)
-        .evaluate((element) => element.getBoundingClientRect().width),
-    ),
-  );
-  expect(copy).toBeCloseTo(guest, 0);
+  const head = page.locator(".notebook > .masthead");
+  const bounds = await head.evaluate((element) => {
+    const box = element.getBoundingClientRect();
+    const part = (selector: string) =>
+      element.querySelector(selector)?.getBoundingClientRect();
+
+    return {
+      copy: (part(".masthead-copy")?.left ?? 0) - box.left,
+      actions: box.right - (part(".masthead-actions")?.right ?? 0),
+    };
+  });
+
+  expect(bounds).toEqual({ copy: 0, actions: 0 });
 });
 
 test("o catálogo de redação descarta a ilustração ausente", async ({ page }) => {

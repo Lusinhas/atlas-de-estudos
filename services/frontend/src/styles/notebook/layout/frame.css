@@ -1,6 +1,4 @@
 .notebook {
-  --nb-rule: 1.75rem;
-  --nb-line: var(--line);
   --nb-pen: var(--danger);
 }
 

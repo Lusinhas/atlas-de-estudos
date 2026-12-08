@@ -171,8 +171,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/account/](../../services/frontend/src/styles/notebook/account/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a entrada do visitante, a oferta de importação e o estado da sincronização.
-- [guest.css](../../services/frontend/src/styles/notebook/account/guest.css) — Põe o convite Entre para usar seu caderno ao lado da folha pautada e a empilha no celular.
+- [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a oferta de importação e o estado da sincronização.
 - [offer.css](../../services/frontend/src/styles/notebook/account/offer.css) — Desenha a oferta de adicionar as anotações do aparelho, a versão discreta depois de Agora não e a entrada e a saída animadas.
 - [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Desenha o aviso da sincronização que pede atenção e o estado com ícone na página Sincronização.
 
@@ -208,13 +207,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura e as caixas.
 - [box.css](../../services/frontend/src/styles/notebook/layout/box.css) — Recorta as caixas do caderno, separa as linhas por 1 px e define as linhas de espera, notas e avisos.
-- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara as pautas neutras e a cor da caneta, afasta o aviso da sincronização das caixas e estende a ação principal no celular.
+- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara a cor da caneta, afasta o aviso da sincronização das caixas e estende a ação principal no celular.
 
 ### [notebook/marks/](../../services/frontend/src/styles/notebook/marks/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o papel pautado, o marca-texto e a caneta vermelha.
+- [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o marca-texto e a caneta vermelha.
 - [highlight.css](../../services/frontend/src/styles/notebook/marks/highlight.css) — Pinta em marca-texto os trechos encontrados e faz piscar a linha alterada em outro aparelho.
-- [paper.css](../../services/frontend/src/styles/notebook/marks/paper.css) — Desenha as pautas neutras da folha na escrita da anotação e na folha do visitante, com o texto sobre as linhas.
 - [pen.css](../../services/frontend/src/styles/notebook/marks/pen.css) — Marca em caneta vermelha a resposta riscada e o motivo sublinhado.
 
 ### [notebook/offline/](../../services/frontend/src/styles/notebook/offline/)
@@ -244,7 +242,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [link.css](../../services/frontend/src/styles/notebook/records/link.css) — Estende o link de cada linha à linha inteira, usa o fundo de passagem do ponteiro, empurra a seta e mostra o foco na linha, mantendo os botões acima do link.
 - [list.css](../../services/frontend/src/styles/notebook/records/list.css) — Distribui ícone, tipo, data, título e texto de cada registro em três linhas no máximo.
 - [motion.css](../../services/frontend/src/styles/notebook/records/motion.css) — Faz o registro novo desdobrar por linhas de grade e o removido recolher antes de sair da lista.
-- [tools.css](../../services/frontend/src/styles/notebook/records/tools.css) — Separa Remover por um fio e, em caixas estreitas, põe Abrir e Remover em lados opostos da linha.
+- [tools.css](../../services/frontend/src/styles/notebook/records/tools.css) — Separa Remover por um fio, alinha a ação ao pé da linha para o espaço ficar igual dos dois lados do fio e, em caixas estreitas, põe Abrir e Remover em lados opostos.
 
 ### [notebook/review/](../../services/frontend/src/styles/notebook/review/)
 

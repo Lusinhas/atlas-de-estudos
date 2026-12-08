@@ -20,7 +20,7 @@ test("o visitante recebe a entrada já renderizada em cada página do caderno", 
     await expect(
       page.getByRole("navigation", { name: "Ferramentas do caderno" }),
     ).toHaveCount(0);
-    await expect(main.getByRole("region", { name: "No seu caderno" })).toBeVisible();
+    await expect(main.locator(".masthead-art, .nb-guest-sheet")).toHaveCount(0);
   }
 });
 

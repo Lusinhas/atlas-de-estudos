@@ -40,7 +40,7 @@ export function Compose({ task, close }: Props) {
       <label className="nb-field">
         <span className="label">Anotação</span>
         <textarea
-          className="nb-ruled"
+          rows={5}
           value={text}
           required
           onChange={(e) => setText(e.target.value)}

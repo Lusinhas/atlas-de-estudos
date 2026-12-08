@@ -467,7 +467,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
-- [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título na folha pautada que se abre no topo dos registros.
+- [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título no campo simples que se abre no topo dos registros.
 - [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno com caminhos para aulas, questões e redações e, antes da leitura, o mesmo desenho em esqueleto e na mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [offer.tsx](../../services/frontend/src/features/notebook/overview/offer.tsx) — Oferece adicionar à conta as anotações guardadas antes de entrar, com Adicionar e Agora não.
@@ -506,7 +506,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/screens/](../../services/frontend/src/features/notebook/screens/)**
 
 - [access.ts](../../services/frontend/src/features/notebook/screens/access.ts) — Lê a sessão do estudante no carregamento do servidor e entrega à página se há conta e se o cadastro está aberto.
-- [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante Entre para usar seu caderno, com Entrar e Criar conta voltando à mesma página e a folha pautada do que o caderno guarda.
+- [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante Entre para usar seu caderno no cabeçalho da página, com a explicação e Entrar e Criar conta voltando à mesma página.
 - [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
 - [notices.tsx](../../services/frontend/src/features/notebook/screens/notices.tsx) — Mostra no caderno o aviso de que a sincronização acontece pela conta quando a pessoa chega do endereço antigo /sincronizar.
 - [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela de cada rota entre visitante, conta, leitura sem rede e sincronização, com a coluna de configurações para quem entrou.

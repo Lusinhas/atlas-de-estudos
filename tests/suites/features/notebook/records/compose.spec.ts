@@ -49,9 +49,7 @@ test("a anotação livre abre no caderno, salva e devolve o foco ao botão", asy
   ).toContainText("Plano da semana");
 });
 
-test("a nova anotação desdobra na lista e a folha pautada acompanha o texto", async ({
-  page,
-}) => {
+test("a nova anotação desdobra na lista e o campo não tem pautas", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto(`${site.origin}/caderno`);
   await page.getByRole("button", { name: "Nova anotação" }).click();
@@ -62,12 +60,7 @@ test("a nova anotação desdobra na lista e a folha pautada acompanha o texto", 
 
   await page.getByRole("button", { name: "Nova anotação" }).click();
   const sheet = page.getByRole("textbox", { name: "Anotação", exact: true });
-  const ruled = await sheet.evaluate((field) => {
-    const style = getComputedStyle(field);
-    return { line: style.lineHeight, image: style.backgroundImage };
-  });
-  expect(ruled.line).toBe("28px");
-  expect(ruled.image).toContain("linear-gradient");
+  await expect(sheet).toHaveCSS("background-image", "none");
 
   await page.getByRole("textbox", { name: "Título", exact: true }).fill("Segunda");
   await sheet.fill("Dois.");

@@ -5,7 +5,7 @@
 .nb-record-tools {
   display: flex;
   grid-area: tools;
-  align-items: center;
+  align-items: flex-end;
   align-self: stretch;
   margin-left: var(--space-1);
   padding-left: var(--space-3);
