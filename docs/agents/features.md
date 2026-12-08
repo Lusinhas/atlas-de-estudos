@@ -186,6 +186,7 @@ Verificação direcionada. Cubra a separação entre contas, a entrada do visita
 - [Menu de configurações, sincronização e linhas com link](../../tests/suites/features/notebook/layout/menu.spec.ts)
 - [Exclusão do caderno](../../services/frontend/tests/notebook/local/erase.test.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
+- [Trecho, prova e número no caderno de erros](../../services/frontend/tests/notebook/local/answers.test.ts)
 
 ## Leitura sem rede
 

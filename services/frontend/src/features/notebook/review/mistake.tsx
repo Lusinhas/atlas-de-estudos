@@ -22,7 +22,7 @@ export function Mistake({ attempt, page }: Props) {
     <article className="nb-mistake">
       <Facts attempt={attempt} />
       <h3>
-        <a href={url}>{attempt.title || "Abrir questão"}</a>
+        <a href={url}>{attempt.excerpt || attempt.title || "Abrir questão"}</a>
       </h3>
       <Correction attempt={attempt} />
       <div className="actions">
@@ -56,6 +56,8 @@ function Facts({ attempt }: { attempt: Attempt }) {
 
   return (
     <p className="meta">
+      {attempt.exam && <span>{attempt.exam}</span>}
+      {attempt.number && <span>Questão {attempt.number}</span>}
       {attempt.subject && <span>{attempt.subject}</span>}
       {Number.isFinite(answered.getTime()) && (
         <span>

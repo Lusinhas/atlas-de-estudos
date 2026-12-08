@@ -56,11 +56,14 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
 
   await page.goto(address(site, "/caderno/erros"));
 
+  const mistake = page.getByRole("article").filter({ hasText: "Questão 1" });
   await expect(
-    page
-      .getByRole("link", { name: /questão/i, exact: false })
+    mistake
+      .getByRole("link", { name: "Qual é a razão entre vinte e dez?", exact: true })
       .and(page.locator(`a[href="/questoes/${question}"]`)),
   ).toBeVisible();
+  await expect(mistake.getByText("BL 2026", { exact: true })).toBeVisible();
+  await expect(mistake.getByText("Questão 1", { exact: true })).toBeVisible();
 
   await page.getByText("Editar classificação", { exact: true }).click();
   await page

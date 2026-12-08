@@ -11,6 +11,9 @@ export interface Attempt extends Fields {
   subjectSlug?: string;
   reason?: string;
   reviewLater?: boolean;
+  excerpt?: string;
+  exam?: string;
+  number?: number | string;
 }
 
 export async function saveAttempt(attempt: Attempt, expectedOwner?: string) {
@@ -66,7 +69,16 @@ function attempt({ recordId: id, value }: Entry, reason?: Fields): Attempt {
     reason: String(reason?.reason ?? value.reason ?? ""),
     subjectSlug: String(reason?.subjectId ?? value.subjectSlug ?? ""),
     reviewLater: !!value.review,
+    excerpt: optionalText(value.excerpt),
+    exam: optionalText(value.exam),
+    number: optionalText(value.number),
   };
+}
+
+function optionalText(value: unknown) {
+  const kept = typeof value === "string" || typeof value === "number";
+
+  return kept && String(value).trim() ? String(value) : undefined;
 }
 
 export async function saveReason(id: string, reason: string, expectedOwner?: string) {
