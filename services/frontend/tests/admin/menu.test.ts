@@ -24,7 +24,18 @@ test("o menu editorial mostra todos os grupos enquanto não conhece o cargo", ()
   ]);
   expect(hrefs(menu)).toContain("/admin/conta");
   expect(hrefs(menu)).toContain("/admin/secoes");
-  expect(menu?.context).toBe("Equipe editorial");
+  expect(menu?.context).toBe("Área editorial");
+  expect(menu?.placeholder).toBe("Buscar na área editorial");
+});
+
+test("a sessão editorial própria mostra o usuário na linha de contexto", () => {
+  const menu = editorMenu(
+    { restricted: false },
+    { token: "t", username: "conferencia" },
+  );
+
+  expect(menu?.context).toBe("conferencia");
+  expect(hrefs(menu)).toContain("/admin/conta");
 });
 
 test("o editor não recebe a auditoria nem o grupo de acesso", () => {

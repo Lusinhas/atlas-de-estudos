@@ -101,8 +101,13 @@ function Cell({ value }: { value: Value }) {
 
   if ("href" in value) {
     return (
-      <a className="editor-jump" href={value.href} aria-label={value.label}>
+      <a
+        className="button small quiet editor-jump"
+        href={value.href}
+        aria-label={value.label}
+      >
         {value.text}
+        <Icon name="arrow" size={16} />
       </a>
     );
   }

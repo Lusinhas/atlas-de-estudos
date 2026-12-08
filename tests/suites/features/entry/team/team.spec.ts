@@ -19,7 +19,7 @@ test("a equipe entra na instalação aberta após corrigir suas credenciais", as
   const password = page.getByLabel("Senha", { exact: true });
   await user.fill(editor);
   await password.fill(crypto.randomUUID());
-  const submit = page.getByRole("button", { name: "Entrar na administração" });
+  const submit = page.getByRole("button", { name: "Entrar na área editorial" });
   const attempts = await holdLogin(page);
   await submit.press("Enter");
   const pending = page.getByRole("button", { name: "Aguarde…" });

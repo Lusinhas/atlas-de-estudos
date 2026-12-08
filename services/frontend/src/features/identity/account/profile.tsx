@@ -53,9 +53,9 @@ function Session() {
   return (
     <ContentSection rows title="Sessão">
       <SettingRow
-        id="account-sair-da-conta"
-        title="Sair da conta"
-        description="Encerra a sessão neste aparelho. As outras abas abertas também saem."
+        id="account-sessao"
+        title="Sessão neste aparelho"
+        description="As outras abas abertas também saem da conta."
       >
         <Action
           className="setting-action"

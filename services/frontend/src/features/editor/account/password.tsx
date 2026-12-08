@@ -70,9 +70,9 @@ function Leave({ state }: { state: EditorState }) {
   return (
     <ContentSection rows title="Sessão">
       <SettingRow
-        id="account-sair-da-administracao"
-        title="Sair da administração"
-        description={`Você entrou como ${state.username ?? "equipe"}. A sessão termina neste aparelho.`}
+        id="account-sessao"
+        title="Sessão neste aparelho"
+        description={`Você entrou como ${state.username ?? "equipe"}.`}
       >
         <button
           type="button"
@@ -82,7 +82,7 @@ function Leave({ state }: { state: EditorState }) {
           onClick={leave}
         >
           <Icon name="logout" size={16} />
-          Sair da administração
+          Sair da área editorial
         </button>
       </SettingRow>
       <Toast {...action.notice} />

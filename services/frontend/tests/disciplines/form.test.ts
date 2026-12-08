@@ -200,7 +200,11 @@ test("as listagens mostram contagens, categoria e disciplina", () => {
     ["Ícone", "Frasco de laboratório"],
     [
       "Disciplinas",
-      { text: "2", href: "/admin/x#disciplinas", label: "Ver disciplinas de Natureza" },
+      {
+        text: "2 disciplinas",
+        href: "/admin/x#disciplinas",
+        label: "Ver 2 disciplinas de Natureza",
+      },
     ],
     ["Assuntos", ""],
   ]);
@@ -209,7 +213,10 @@ test("as listagens mostram contagens, categoria e disciplina", () => {
   ).toEqual([
     ["Categoria", "Natureza"],
     ["Ícone", "Sem ícone"],
-    ["Etapas", { text: "1", href: "/admin/x#etapas", label: "Ver etapas de Química" }],
+    [
+      "Etapas",
+      { text: "1 etapa", href: "/admin/x#etapas", label: "Ver 1 etapa de Química" },
+    ],
   ]);
   expect(cells("etapas", { courseTitle: "Química", lessonCount: 0 })).toEqual([
     ["Disciplina", "Química"],

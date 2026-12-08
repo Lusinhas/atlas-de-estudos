@@ -72,7 +72,7 @@ td.editor-record-actions > :where(a, button) {
 }
 
 .editor-jump {
-  font-weight: var(--weight-strong);
+  margin-inline-start: calc(-1 * var(--space-3));
   font-variant-numeric: tabular-nums;
 }
 

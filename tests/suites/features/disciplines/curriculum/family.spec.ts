@@ -14,7 +14,7 @@ test("a categoria leva às suas disciplinas e cria uma disciplina já vinculada"
     "href",
     "/admin/disciplinas/novo?categoria=matematica",
   );
-  const jump = records.getByRole("link", { name: "Ver disciplinas de Matemática" });
+  const jump = records.getByRole("link", { name: "Ver 1 disciplina de Matemática" });
   await expect(jump).toHaveAttribute(
     "href",
     /^\/admin\/categorias\/[^#]+#disciplinas$/,
