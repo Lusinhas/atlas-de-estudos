@@ -28,7 +28,7 @@ test("o recibo nomeia as coleções e leva às categorias criadas", () => {
   );
 
   expect(html).toContain("Pacote importado");
-  expect(html).toContain("<dt>Questões</dt><dd>5</dd>");
+  expect(html).toContain("<dt>Questões:</dt><dd>5</dd>");
   expect(html).not.toContain("Propostas de redação");
   expect(html).toContain('href="/admin/categorias/natureza"');
   expect(html).toContain("Dar nome à categoria natureza");

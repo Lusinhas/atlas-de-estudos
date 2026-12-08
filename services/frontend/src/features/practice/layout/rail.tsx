@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
 
 export type Fact = [string, ReactNode];
@@ -51,7 +52,7 @@ export function Facts({ items }: { items: Fact[] }) {
     <dl className="facts pr-facts">
       {present.map(([label, value]) => (
         <div key={label}>
-          <dt>{label}</dt>
+          <dt>{labelled(label)}</dt>
           <dd>{value}</dd>
         </div>
       ))}
@@ -62,7 +63,7 @@ export function Facts({ items }: { items: Fact[] }) {
 export function Fact({ label, children }: FactProps) {
   return (
     <p className="fact plain">
-      <span>{label}</span>
+      <span>{labelled(label)}</span>
       <span>{children}</span>
     </p>
   );

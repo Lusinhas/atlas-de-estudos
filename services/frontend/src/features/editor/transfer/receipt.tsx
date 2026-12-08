@@ -1,3 +1,4 @@
+import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
 import type { Volume } from "./upload";
 
@@ -54,7 +55,7 @@ export function Summary({ receipt }: { receipt: Receipt }) {
         <dl className="facts">
           {counts.map(([key, count]) => (
             <div key={key}>
-              <dt>{names[key] ?? key}</dt>
+              <dt>{labelled(names[key] ?? key)}</dt>
               <dd>{count}</dd>
             </div>
           ))}

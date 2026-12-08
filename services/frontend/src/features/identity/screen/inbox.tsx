@@ -2,6 +2,7 @@ import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
 import { useSite } from "~/ui/brand";
+import { labelled } from "~/ui/common";
 import { ButtonLink, Icon } from "~/ui/elements";
 
 interface InstructionsProps {
@@ -27,7 +28,7 @@ export function Inbox({ login, recipient }: { login: string; recipient?: string 
     >
       {recipient && (
         <dl className="fact identity-recipient">
-          <dt>E-mail informado</dt>
+          <dt>{labelled("E-mail informado")}</dt>
           <dd>{recipient}</dd>
         </dl>
       )}
