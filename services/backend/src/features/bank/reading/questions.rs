@@ -4,11 +4,14 @@ use axum::{
 };
 use worker::{Env, send};
 
-use crate::platform::store::Store;
+use crate::features::bank::facets;
+use crate::platform::{cache::Catalog, store::Store};
 use crate::transport::{Reply, params::Params};
 
 pub(crate) use super::content::graded;
 pub use super::content::read as detail;
+
+static FACETS: Catalog = Catalog::new();
 
 #[send]
 pub async fn browse(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
@@ -16,7 +19,9 @@ pub async fn browse(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let p = Params::new(raw.as_deref());
     let mut answer = crate::features::bank::cards::list(&db, &p, p.page()?).await?;
 
-    answer["facets"] = crate::features::bank::facets::questions(&db).await?;
+    if p.one("facets") != Some("0") {
+        answer["facets"] = FACETS.read(&db, || facets::questions(&db)).await?;
+    }
 
     Ok(Json(answer))
 }

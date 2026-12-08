@@ -7,7 +7,10 @@ use serde_json::{Value, json};
 use worker::{Env, send};
 
 use super::{Navigation, cards, courses};
-use crate::platform::store::{Store, text};
+use crate::platform::{
+    cache::Catalog,
+    store::{Store, text},
+};
 use crate::transport::{Reply, response::Failure};
 
 const DETAIL: &str = r#"
@@ -37,6 +40,10 @@ const STUDY: [&str; 12] = [
     "application",
 ];
 
+static LESSONS: Catalog = Catalog::new();
+
+static STRATEGIES: Catalog = Catalog::new();
+
 #[send]
 pub async fn browse(
     State(env): State<Env>,
@@ -48,7 +55,13 @@ pub async fn browse(
     let strategy = strategies(&uri);
     let mut result = cards::list(&db, &p, p.page()?, strategy).await?;
 
-    result["facets"] = crate::features::study::facets::lessons(&db, strategy).await?;
+    let memo = if strategy { &STRATEGIES } else { &LESSONS };
+
+    result["facets"] = memo
+        .read(&db, || {
+            crate::features::study::facets::lessons(&db, strategy)
+        })
+        .await?;
 
     Ok(Json(result))
 }

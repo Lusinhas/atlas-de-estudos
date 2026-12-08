@@ -6,25 +6,28 @@ use crate::transport::response::Failure;
 const ITEM: &str = "
     WITH booklet AS (
         SELECT memberId FROM atlas_booklet_source WHERE examId=?2 AND ?2<>''
-    ), focus AS (
+    ), focus AS MATERIALIZED (
         SELECT m.*,m.examId IN booklet AS selected
         FROM atlas_membership m JOIN questions q ON q.id=m.questionId
         WHERE m.questionId=?1 AND (m.examId=q.exam_id OR m.examId IN booklet)
         ORDER BY m.examId=?2 DESC,selected DESC,m.examId=q.exam_id DESC,m.examId
         LIMIT 1
+    ), scope AS MATERIALIZED (
+        SELECT examId FROM focus
+        UNION SELECT memberId FROM booklet WHERE (SELECT selected FROM focus)
+    ), following AS (
+        SELECT n.questionId FROM atlas_membership n
+        JOIN atlas_question card ON card.id=n.questionId
+        WHERE n.examId IN scope
+            AND card._visible
+            AND (n.number,n.questionId)>(SELECT number,questionId FROM focus)
+        ORDER BY n.number,n.questionId LIMIT 1
     )
     SELECT c.*, q.statement AS \"@statement\",q.context AS \"@context\",
         q.metadata AS \"@metadata\",c._visible visible,f.answer,
         f.number variantNumber,f.code variantCode,f.page variantPage,
-        e._card AS \"@variantExam\",(
-            SELECT n.questionId FROM atlas_membership n
-            JOIN atlas_question card ON card.id=n.questionId
-            WHERE n.examId IN (SELECT f.examId UNION ALL
-                SELECT memberId FROM booklet WHERE f.selected)
-                AND card._visible
-                AND (n.number,n.questionId)>(f.number,f.questionId)
-            ORDER BY n.number,n.questionId LIMIT 1
-        ) nextQuestionId
+        e._card AS \"@variantExam\",
+        (SELECT questionId FROM following) nextQuestionId
     FROM focus f JOIN questions q ON q.id=f.questionId
     JOIN atlas_question c ON c.id=q.id JOIN atlas_exam e ON e.id=f.examId";
 

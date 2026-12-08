@@ -1,0 +1,75 @@
+use std::future::Future;
+use std::sync::Mutex;
+
+use serde_json::Value;
+
+use super::{LIFETIME, now};
+use crate::platform::store::Store;
+use crate::transport::response::Failure;
+
+const REVISION: &str = "SELECT version FROM export_revision WHERE id = 1";
+
+struct Entry {
+    checked: u64,
+    revision: Value,
+    value: Value,
+}
+
+pub(crate) struct Catalog(Mutex<Option<Entry>>);
+
+impl Catalog {
+    pub(crate) const fn new() -> Self {
+        Self(Mutex::new(None))
+    }
+
+    pub(crate) async fn read<F, Next>(
+        &self,
+        db: &Store,
+        compute: F,
+    ) -> Result<Value, Failure>
+    where
+        F: FnOnce() -> Next,
+        Next: Future<Output = Result<Value, Failure>>,
+    {
+        let moment = now();
+
+        if let Some(value) = self.fresh(moment, None) {
+            return Ok(value);
+        }
+
+        let revision = db.one(REVISION, &[]).await?["version"].clone();
+
+        if let Some(value) = self.fresh(moment, Some(&revision)) {
+            return Ok(value);
+        }
+
+        let value = compute().await?;
+
+        self.store(moment, revision, value.clone());
+
+        Ok(value)
+    }
+
+    fn fresh(&self, moment: u64, revision: Option<&Value>) -> Option<Value> {
+        let mut slot = self.0.lock().ok()?;
+        let entry = slot.as_mut()?;
+        let recent = moment >= entry.checked && moment - entry.checked < LIFETIME;
+        let current = revision.is_some_and(|revision| *revision == entry.revision);
+
+        if current {
+            entry.checked = moment;
+        }
+
+        (recent || current).then(|| entry.value.clone())
+    }
+
+    fn store(&self, checked: u64, revision: Value, value: Value) {
+        if let Ok(mut slot) = self.0.lock() {
+            *slot = Some(Entry {
+                checked,
+                revision,
+                value,
+            });
+        }
+    }
+}

@@ -6,7 +6,7 @@ use serde_json::Value;
 use worker::{Env, send};
 
 use super::search;
-use crate::platform::store::Store;
+use crate::platform::{cache::Catalog, store::Store};
 use crate::transport::{Reply, params::Params};
 
 pub async fn list(
@@ -39,13 +39,17 @@ pub(crate) fn order(p: &Params) -> &'static str {
     }
 }
 
+static FACETS: Catalog = Catalog::new();
+
 #[send]
 pub async fn browse(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
     let p = Params::new(raw.as_deref());
     let mut answer = list(&db, &p, p.page()?).await?;
 
-    answer["facets"] = crate::features::bank::facets::exams(&db).await?;
+    answer["facets"] = FACETS
+        .read(&db, || crate::features::bank::facets::exams(&db))
+        .await?;
 
     Ok(Json(answer))
 }
