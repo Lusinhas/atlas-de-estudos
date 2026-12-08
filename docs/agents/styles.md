@@ -155,8 +155,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/account/](../../services/frontend/src/styles/notebook/account/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a oferta de importação e o estado da sincronização.
-- [offer.css](../../services/frontend/src/styles/notebook/account/offer.css) — Desenha a oferta de adicionar as anotações do aparelho, a versão discreta depois de Agora não e a entrada e a saída animadas.
+- [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega o estado da sincronização.
 - [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Desenha o aviso da sincronização que pede atenção e o estado com ícone na página Sincronização.
 
 ### [notebook/base/](../../services/frontend/src/styles/notebook/base/)

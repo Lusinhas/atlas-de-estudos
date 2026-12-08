@@ -84,13 +84,3 @@ export async function profile() {
 export function active(tx: IDBTransaction) {
   return state(tx);
 }
-
-export async function ensureOwner(tx: IDBTransaction, owner: string) {
-  const current = await state(tx);
-
-  if (current.owner !== owner) {
-    throw new Error("O caderno ativo mudou. Reabra esta página.");
-  }
-
-  return current;
-}

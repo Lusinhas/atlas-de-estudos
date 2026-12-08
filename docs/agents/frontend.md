@@ -575,8 +575,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título no campo simples que se abre no topo dos registros.
 - [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob um esqueleto, para ocupar a mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
-- [offer.tsx](../../services/frontend/src/features/notebook/overview/offer.tsx) — Oferece adicionar à conta as anotações guardadas antes de entrar, com Adicionar e Agora não.
-- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a oferta de importação, a contagem dos registros, a escrita e a coleção, lida com `useRecords` depois da primeira troca; até lá, mostra o estado pendente na altura do estado vazio.
+- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a contagem dos registros, a escrita e a coleção, lida com `useRecords` depois da primeira troca; até lá, mostra o estado pendente na altura do estado vazio.
 
 **[features/notebook/owner/](../../services/frontend/src/features/notebook/owner/)**
 
@@ -590,8 +589,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [errors.ts](../../services/frontend/src/features/notebook/profile/errors.ts) — Define os erros de caderno sem sessão e de conta trocada no aparelho.
 - [events.ts](../../services/frontend/src/features/notebook/profile/events.ts) — Informa o dono ativo do caderno e avisa quando a sessão muda.
-- [imports.ts](../../services/frontend/src/features/notebook/profile/imports.ts) — Reúne as anotações dos bancos sem conta e dos arquivos do cofre, adia ou adiciona sem apagar a origem e esquece os segredos do cofre.
-- [index.ts](../../services/frontend/src/features/notebook/profile/index.ts) — Expõe a conta ativa, o banco, a importação e o dono do caderno.
+- [index.ts](../../services/frontend/src/features/notebook/profile/index.ts) — Expõe a conta ativa, o banco e o dono do caderno.
 - [state.ts](../../services/frontend/src/features/notebook/profile/state.ts) — Abre o banco da conta que entrou, recusa sem sessão ou quando a página ficou com outra conta, fecha a conexão anterior e registra o aparelho.
 
 **[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**

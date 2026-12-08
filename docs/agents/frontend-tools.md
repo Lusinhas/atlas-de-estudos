@@ -154,7 +154,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
 
 - [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a conta esperada em `X-Atlas-Student` na leitura, no envio e na exclusão, a remoção sem conteúdo, a leitura por cursor, a recusa sem sessão e o reconhecimento de `OWNER_MISMATCH`.
-- [imports.test.ts](../../services/frontend/tests/notebook/sync/imports.test.ts) — Oferece as anotações de antes da entrada, adia, adiciona sem apagar a origem, esquece o cofre local e não repete a oferta para outra conta.
 - [merge.test.ts](../../services/frontend/tests/notebook/sync/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
 - [status.test.ts](../../services/frontend/tests/notebook/sync/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
 

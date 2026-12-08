@@ -215,7 +215,7 @@ O caderno reúne anotações, tentativas, progresso e planejamento de quem entro
 - [Moldura e painéis do caderno](../../services/frontend/src/features/notebook/layout/)
 - [Coleções do caderno](../../services/frontend/src/features/notebook/collection/)
 - [Registros locais](../../services/frontend/src/features/notebook/local/)
-- [Conta ativa e importação](../../services/frontend/src/features/notebook/profile/)
+- [Conta ativa](../../services/frontend/src/features/notebook/profile/)
 - [Páginas e entrada do visitante](../../services/frontend/src/features/notebook/screens/)
 - [Banco do navegador](../../services/frontend/src/features/notebook/database/)
 
@@ -224,11 +224,10 @@ O calendário de revisões e o caderno de erros usam o histórico da conta. Os m
 - [Calendário de revisões e motivos de erro](../../services/frontend/src/features/notebook/review/)
 - [Questões elegíveis](../../services/backend/src/features/notebook/public/reviews.rs)
 
-Verificação direcionada. Cubra a separação entre contas, a entrada do visitante, a importação, a reabertura de notas e a remoção confirmada.
+Verificação direcionada. Cubra a separação entre contas, a entrada do visitante, a reabertura de notas e a remoção confirmada.
 
 - [Teste de separação entre contas](../../services/frontend/tests/notebook/local/ownership.test.ts)
 - [Entrada do visitante](../../tests/suites/features/notebook/account/guest.spec.ts)
-- [Oferta de importação](../../tests/suites/features/notebook/account/imports.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Início à espera do caderno e aula juntada ao treino](../../tests/suites/features/notebook/resume/home.spec.ts)
 - [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)

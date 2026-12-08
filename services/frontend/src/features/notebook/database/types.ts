@@ -29,5 +29,4 @@ export interface Profile {
   device: Device;
   owner: string;
   sync?: SyncState;
-  import?: "done" | "later";
 }
