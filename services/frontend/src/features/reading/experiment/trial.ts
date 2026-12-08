@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { swapView } from "~/ui/motion";
 import { circuits, record, type Trial } from "./circuits";
 
 export type Lab = ReturnType<typeof useExperiment>;
@@ -36,8 +37,10 @@ export function useExperiment(id: string, round: number, arrived: boolean) {
 
   function run() {
     body.current?.focus();
-    test(true);
-    change({ volts: base.final[0], ohms: base.final[1] });
+    void swapView(body.current ?? [], () => {
+      test(true);
+      change({ volts: base.final[0], ohms: base.final[1] });
+    });
   }
 
   return {

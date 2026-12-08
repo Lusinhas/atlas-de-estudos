@@ -412,7 +412,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/study/labs/index.ts) — Carrega as janelas dos laboratórios, suas medidas, o laboratório guiado e as etapas de cada escolha.
 - [lab.css](../../services/frontend/src/styles/study/labs/lab.css) — Estiliza o laboratório do estudo guiado e as escolhas com a seleção em cinza suave compartilhadas com o polinômio.
 - [measures.css](../../services/frontend/src/styles/study/labs/measures.css) — Desenha o circuito sobre papel e organiza o campo de raciocínio, os controles deslizantes, a tabela de medidas com rolagem horizontal e as mensagens dos laboratórios.
-- [pilots.css](../../services/frontend/src/styles/study/labs/pilots.css) — Compõe as caixas dos laboratórios de circuito e de juros com corpo focável em uma coluna, títulos e opções de escolha com a seleção em cinza suave.
+- [pilots.css](../../services/frontend/src/styles/study/labs/pilots.css) — Compõe as caixas dos laboratórios de circuito e de juros com corpo focável em uma coluna, títulos e opções de escolha com a seleção em cinza suave e a troca de fundo, borda e cor com transição.
 - [steps.css](../../services/frontend/src/styles/study/labs/steps.css) — Anima a troca de etapa do laboratório guiado e do polinômio e organiza os termos e a interpretação de cada etapa, empilhados até 720 px.
 
 ### [study/library/](../../services/frontend/src/styles/study/library/)

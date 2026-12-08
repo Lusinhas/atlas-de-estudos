@@ -797,7 +797,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [diagram.tsx](../../services/frontend/src/features/reading/circuit/diagram.tsx) — Desenha o circuito correspondente às escolhas feitas no laboratório da aula.
 - [index.ts](../../services/frontend/src/features/reading/circuit/index.ts) — Expõe o laboratório de circuitos que o leitor pode incorporar à aula.
-- [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Apresenta o laboratório de circuitos numa caixa com a situação inicial, o diagrama, a previsão e o teste e troca o circuito na rodada seguinte.
+- [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Apresenta o laboratório de circuitos numa caixa com a situação inicial, o diagrama, a previsão e o teste e troca o circuito na rodada seguinte com uma transição cruzada do painel da etapa.
 - [meter.tsx](../../services/frontend/src/features/reading/circuit/meter.tsx) — Oferece os controles de tensão e resistência e a tabela com as medidas inicial e proposta, que rola dentro da janela quando falta largura.
 - [review.tsx](../../services/frontend/src/features/reading/circuit/review.tsx) — Conduz a comparação depois do teste com os controles, o raciocínio do estudante, a conclusão e o aviso de falha ao gravar.
 
@@ -821,7 +821,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/diagnostic/index.ts) — Expõe o diagnóstico que antecede o estudo de juros compostos.
 - [interest.tsx](../../services/frontend/src/features/reading/diagnostic/interest.tsx) — Apresenta o diagnóstico de juros compostos numa caixa com a abertura, a questão da vez e a data de retorno.
 - [items.ts](../../services/frontend/src/features/reading/diagnostic/items.ts) — Mantém o conjunto de perguntas e pistas usadas nesse diagnóstico.
-- [probe.ts](../../services/frontend/src/features/reading/diagnostic/probe.ts) — Conduz as etapas do diagnóstico, confere a resposta, mostra a pista e, quando há sessão, guarda no caderno o momento de revisão.
+- [probe.ts](../../services/frontend/src/features/reading/diagnostic/probe.ts) — Conduz as etapas do diagnóstico, confere a resposta, mostra a pista com uma transição cruzada a cada troca de estado e, quando há sessão, guarda no caderno o momento de revisão.
 - [question.tsx](../../services/frontend/src/features/reading/diagnostic/question.tsx) — Mostra a questão do diagnóstico com as alternativas, a pista e as ações de conferir e de tentar outra questão.
 
 **[features/reading/examples/](../../services/frontend/src/features/reading/examples/)**
@@ -836,7 +836,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [circuits.ts](../../services/frontend/src/features/reading/experiment/circuits.ts) — Define os circuitos do laboratório, calcula a corrente e, quando há sessão, grava cada experiência no caderno.
 - [index.ts](../../services/frontend/src/features/reading/experiment/index.ts) — Expõe os circuitos, o cálculo da corrente e o estado do laboratório de circuitos.
-- [trial.ts](../../services/frontend/src/features/reading/experiment/trial.ts) — Mantém a previsão, o teste, as medidas, o raciocínio e a comparação de cada rodada do laboratório e devolve o foco ao corpo da janela.
+- [trial.ts](../../services/frontend/src/features/reading/experiment/trial.ts) — Mantém a previsão, o teste, as medidas, o raciocínio e a comparação de cada rodada do laboratório, troca a previsão pelo teste numa transição cruzada e devolve o foco ao corpo da janela.
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
 

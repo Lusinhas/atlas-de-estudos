@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Box } from "~/features/reading/boxes";
 import { current, useExperiment } from "~/features/reading/experiment";
+import { swapView } from "~/ui/motion";
 import { CircuitDiagram } from "./diagram";
 import { Review } from "./review";
 
@@ -28,6 +29,8 @@ export function Circuit({ id }: { id: string }) {
 function Experiment({ id, round, next, arrived }: Props) {
   const lab = useExperiment(id, round, arrived);
   const { base, trial, change } = lab;
+  const stage = () => lab.body.current?.closest<HTMLElement>(".st-stage-body");
+  const advance = () => void swapView(stage() ?? lab.body.current ?? [], next);
 
   return (
     <Box title="Experimente a lei de Ohm" icon="adjust" className="st-pilot" bare>
@@ -66,7 +69,7 @@ function Experiment({ id, round, next, arrived }: Props) {
             Registrar previsão e testar
           </button>
         ) : (
-          <Review lab={lab} next={next} />
+          <Review lab={lab} next={advance} />
         )}
       </div>
     </Box>

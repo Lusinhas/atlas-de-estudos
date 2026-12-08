@@ -169,6 +169,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [time.spec.ts](../../tests/suites/features/study/course/time.spec.ts) — Mostra “1h20” numa só linha no cartão da biblioteca e na capa do curso, com a duração ISO no `<time>`, e esconde a leitura do curso sem tempo.
       - **examples/**
         - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a origem do exemplo aparece no cabeçalho como **Baseado em BL 2026 · Questão 1**, sem link quando não há fonte e alinhada ao título, e que o **Ponto de partida** e a resposta ficam em caixas próprias da resolução.
+      - **labs/**
+        - [pilots.spec.ts](../../tests/suites/features/study/labs/pilots.spec.ts) — Publica as aulas piloto de circuitos e de juros no acervo do teste e confere que o laboratório de Ohm troca a previsão, o teste e o circuito e que a sondagem troca cada passo numa transição `atlas-swap`, com a cor das opções na lista de transições.
       - **outline/**
         - [spy.spec.ts](../../tests/suites/features/study/outline/spy.spec.ts) — Confere que a trilha marca a seção em leitura e as já lidas ao rolar, conta as seções da teoria, numera os passos da estratégia dentro do painel e troca de etapa sem recarregar, com o motivo do bloqueio da Aula rápida.
       - **quiz/**
@@ -192,10 +194,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **surprise/**
         - [challenge.spec.ts](../../tests/suites/features/study/surprise/challenge.spec.ts) — Responde ao treino surpresa como estudante conectado e confere o caminho até a aula, o foco pelo teclado, as cores do retorno de cada questão e a pausa depois da aprovação.
         - [draws.spec.ts](../../tests/suites/features/study/surprise/draws.spec.ts) — Sorteia o treino surpresa ao passar de uma aula concluída para a seguinte com `Referrer-Policy: no-referrer`, com e sem a Navigation API, e confirma que outra página no caminho ou a ida e a volta a uma aula de outro curso não fazem o sorteio.
-      - **trail/**
-        - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Confere que a biblioteca e os treinos não repetem o caminho e que o curso, a aula, a trilha e as estratégias seguem os níveis do endereço, terminam no título da página e nomeiam cada link pelo título do destino.
       - **sync/**
         - [progress.spec.ts](../../tests/suites/features/study/sync/progress.spec.ts) — Conclui a leitura num navegador e confere que um navegador novo da mesma conta mostra “Carregando o progresso…” e “Consultando o seu caderno…” enquanto a primeira troca do caderno espera, e depois “1 de 4 etapas”, “25%” e **Concluída**; confere também que o leitor aberto recebe a conclusão feita em outro aparelho.
+      - **trail/**
+        - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Confere que a biblioteca e os treinos não repetem o caminho e que o curso, a aula, a trilha e as estratégias seguem os níveis do endereço, terminam no título da página e nomeiam cada link pelo título do destino.
       - **training/**
         - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica a linha da atividade como lista de verificação: caixa de seleção circular de 44 px chamada “Concluir: …”, título completo e legível depois de concluído, duração, ausência de **Ler aula**, a conclusão à esquerda do link e a abertura por toque ou teclado.
         - [continue.spec.ts](../../tests/suites/features/study/training/continue.spec.ts) — Troca **Começar: <atividade>** por **Continuar treino: <atividade>** e **Escolher outro treino** conforme as caixas de seleção são marcadas, confere o progresso da capa, a contagem acessível da etapa e a faixa de abas entre os treinos e as estratégias.
