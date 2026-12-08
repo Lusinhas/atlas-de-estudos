@@ -1125,7 +1125,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Ordena as áreas pela posição da equipe e mostra cada uma como prateleira, com o ícone, o nome e a etiqueta da quantidade de cursos no título, até três cartões, o tamanho da prateleira em `data-size` para as prateleiras pequenas ficarem lado a lado e **Ver todos** a partir de três cursos, que o CSS mostra quando a linha esconde cursos; na área escolhida, mostra todos os cartões, e sem cursos, o estado vazio.
 - [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Monta a barra compartilhada de filtros com a busca e os filtros **Área**, **Disciplina** (limitada à área escolhida) e **Formato** com nomes claros e contagens, depois de converter `tipos` em `formato` e descartar valores desconhecidos.
 - [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas.
-- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a biblioteca com a abertura (ícone da seção e totais de cursos e aulas), a barra de filtros e, na região de resultados atualizada no lugar, as prateleiras de cursos ou a caixa de aulas encontradas.
+- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a biblioteca com a abertura (ícone da seção e totais de cursos e aulas), a barra de filtros e as prateleiras de cursos ou a caixa de aulas encontradas, que é a única região de resultados atualizada no lugar.
 
 **[features/study/course/](../../services/frontend/src/features/study/course/)**
 
@@ -1326,7 +1326,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo, cancela pedidos substituídos e aplica na mesma troca os resultados e a atualização pedida pela barra de filtros, que também entra na View Transition.
 - [rows.ts](../../services/frontend/src/ui/results/rows.ts) — Troca os resultados dentro de uma View Transition `atlas-swap` quando há suporte e movimento; sem isso, anima a saída dos itens removidos, posiciona a lista e anima os novos.
-- [place.ts](../../services/frontend/src/ui/results/place.ts) — Posiciona a nova lista mantendo os itens comuns e o estado aberto dos detalhes, e substitui o cabeçalho, o estado vazio e a paginação ao redor.
+- [place.ts](../../services/frontend/src/ui/results/place.ts) — Posiciona a nova lista mantendo os itens comuns e o estado aberto dos detalhes, e substitui o cabeçalho, o estado vazio e a paginação ao redor, dentro do elemento que contém a lista, mesmo quando a região de resultados a envolve em outra caixa.
 - [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem com as durações e curvas dos tokens de movimento e fica imediato com movimento reduzido ou com as animações pausadas.
 
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**

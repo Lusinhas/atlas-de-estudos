@@ -10,13 +10,16 @@ export function placeResults(current: HTMLElement, list: Element, next: Element)
   const incoming = next.querySelector("ul.pr-list") as Element;
   const added = arrange(list, resultItems(list), resultItems(incoming));
 
-  for (const node of [...current.children]) {
+  const region = list.parentElement ?? current;
+  const source = incoming.parentElement ?? next;
+
+  for (const node of [...region.children]) {
     if (node !== list) {
       node.remove();
     }
   }
 
-  const siblings = [...next.children];
+  const siblings = [...source.children];
   const boundary = siblings.indexOf(incoming);
   list.before(...siblings.slice(0, boundary));
   list.after(...siblings.slice(boundary + 1));

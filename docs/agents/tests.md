@@ -160,7 +160,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação e espera sumirem os textos de carregamento, inclusive o do progresso do leitor.
       - [viewport.ts](../../tests/suites/features/rendering/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
-      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens, com a busca enviada pelo Enter.
+      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens, com a busca enviada pelo Enter. Em `/aulas`, confere que uma nova busca mantém a lista de aulas preenchida, sem recarregar a página.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
     - **profile/**
 

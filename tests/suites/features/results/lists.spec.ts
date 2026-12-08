@@ -66,3 +66,25 @@ for (const path of listings) {
     expect(await motion.jsonValue()).toEqual({ rows: [], swaps: [] });
   });
 }
+
+test("troca os resultados de /aulas sem esvaziar a lista", async ({ page }) => {
+  await page.goto("/aulas?busca=Unidades");
+  const region = page.locator("[data-catalog-results]");
+  const rows = region.locator("[data-result-key]");
+  await expect(rows).toHaveCount(1);
+  await page.evaluate(() => {
+    document.documentElement.dataset.sameDocument = "true";
+  });
+
+  const search = page.locator("[data-catalog-filter]").getByRole("searchbox", {
+    name: "Pesquisar",
+  });
+  await search.fill("desenho");
+  await search.press("Enter");
+
+  await expect(page).toHaveURL(/busca=desenho/);
+  await expect(rows).toHaveCount(1);
+  await expect(rows.first()).toContainText("Unidades do desenho");
+  await expect(region.getByRole("heading", { level: 2 })).toHaveCount(1);
+  await expect(page.locator("html[data-same-document]")).toHaveCount(1);
+});

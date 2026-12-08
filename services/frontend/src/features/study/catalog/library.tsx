@@ -26,7 +26,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         meta={totals(data.facets)}
       />
       <Filter url={url} facets={data.facets} total={total} />
-      <div className="st-results" data-catalog-results tabIndex={-1}>
+      <div className="st-results">
         {filtered ? (
           <Results url={url} data={data} />
         ) : (
