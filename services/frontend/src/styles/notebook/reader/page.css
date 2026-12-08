@@ -62,6 +62,10 @@
   font-variant-numeric: tabular-nums;
 }
 
+.nb-reader .empty-actions > .button {
+  white-space: normal;
+}
+
 @media (max-width: 720px) {
   .nb-practice > h2 {
     font-size: var(--display-s);

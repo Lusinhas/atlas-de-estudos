@@ -216,7 +216,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
 - [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Emoldura os capítulos com a barra de título e formata passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
 - [examples.css](../../services/frontend/src/styles/notebook/reader/examples.css) — Aplica às janelas de exemplos do leitor sem rede o tamanho de leitura e a barra expansível da resolução que o leitor online reserva à sua página.
-- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura na mesma medida da barra, com o conteúdo alinhado à marca, espaça capítulos e questões, define o aviso de indisponibilidade sem recuo próprio e, nas aulas baixadas, as linhas navegáveis com o título e o tamanho dentro da caixa **Neste aparelho**.
+- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura na mesma medida da barra, com o conteúdo alinhado à marca, espaça capítulos e questões, define o aviso de indisponibilidade sem recuo próprio e, nas aulas baixadas, as linhas navegáveis com o título e o tamanho dentro da caixa **Neste aparelho**, e deixa a ação do estado vazio quebrar a linha em vez de passar da caixa no celular.
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 
