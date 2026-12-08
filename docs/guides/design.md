@@ -80,7 +80,7 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 
 Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as caixas.
 
-- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. A originalidade está no cabeçalho: uma faixa rebaixada com um traço curto na cor da área no canto superior, no lugar de mais uma sombra genérica. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
+- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. O cabeçalho é uma faixa rebaixada com o título, sem barra colorida. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
 - `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
 - Agrupe caixas com `.sheet-stack`. Dentro de uma caixa, separe grupos com `.sheet-divider`, nunca com outra caixa: só um nível de aninhamento.
 - A hierarquia é: caixa principal do conteúdo, caixas secundárias da coluna lateral e do material relacionado, e grupos divididos por fios dentro de uma caixa.
@@ -121,6 +121,8 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `Crumb` em `~/ui/page` | Caminho da página, a partir do segundo nível. |
 | `Icon` em `~/ui/elements` | Único componente de ícone, com os nomes do vocabulário de `~/ui/glyphs`. |
 | `Appearance` em `~/ui/appearance` | Seletor Claro, Escuro e Sistema com o botão **Pausar animações**. |
+| `SettingsPage`, `SettingsSection`, `SettingRow`, `SettingSwitch` em `~/ui/settings` | Páginas de configurações: coluna centralizada de até 52 rem com título, seções separadas por fios com título opcional e linhas com título e descrição à esquerda e o controle à direita. `SettingRow` recebe `id`, `title`, `description`, o controle como filho, `tone="danger"` e `layout="stack"` para formulários; `SettingSwitch` desenha a chave nativa rotulada pelo título. |
+| `SettingsMenu` em `~/ui/settings` e `application/routing/settings.ts` | Menu de configurações que troca as seções do menu lateral: `label`, `context`, `back` (padrão **Voltar ao Atlas**) e `groups` com `links` (`href`, `label`, `icon` e `keywords` para a busca). Registre o construtor do menu pelo prefixo do endereço em `application/routing/settings.ts`. |
 | `Scene` em `~/ui/scene` | Objeto 3D desenhado a traço técnico. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e sombra hachurada; `still` desenha um ícone parado; `orbit` e `floor` ligam as cópias em órbita e a sombra no chão. Com `label`, a cena vira uma imagem nomeada. As cores vêm dos tokens `--scene-*` e o destaque, de `--scene-area`. O próprio componente ativa a cena depois da hidratação; em HTML sem hidratação, a caixa fica vazia. Nas listagens sem raiz React, como a biblioteca, os ícones de `Emblem` são hidratados como ilhas. |
 | `Emblem` em `~/ui/emblem` | Ícone de categoria ou disciplina recebido da API. Passe as opções em ordem em `sources`, como o ícone da disciplina e depois o da categoria: vale a primeira válida e, sem nenhuma, aparece o livro neutro. O ícone predefinido vira um desenho 3D parado, a traço, com o nome em português, e a imagem própria ocupa a mesma caixa quadrada com o texto alternativo. Use `decorative` quando o texto ao lado já nomeia o item. Nas listas de estudo, `CourseIcon` aplica essa ordem a um curso ou trilha. |
 | `.detail` com `.detail-main` e `.detail-rail`, `.sticky` | Página de detalhe com coluna principal e coluna lateral. |
@@ -132,7 +134,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 
 | Peça | Como montar |
 | --- | --- |
-| Moldura | Uma barra superior fixa de `--bar-height` com a marca, a busca centralizada, **Meu caderno**, **Sincronizar aparelhos**, **Aparência**, a conta e o aviso de falta de conexão. À esquerda, o menu lateral com as seções e suas subpáginas; **Recolher menu** o reduz a um trilho de ícones a partir de 1280 px, e abaixo de 1024 px ele vira a gaveta do botão **Menu**. O conteúdo e o rodapé ficam à direita, na mesma grade. |
+| Moldura | Uma barra superior fixa de `--bar-height` com a marca, a busca centralizada, **Meu caderno** para quem entrou, **Aparência** e **Entrar** para quem visita, e o aviso de falta de conexão. À esquerda, o menu lateral é uma coluna da altura da tela sob a barra, com a navegação rolável no alto e a conta fixa no pé, e se estica até o fim da página com o fundo e o fio colados à borda. **Recolher menu** o reduz a um trilho de ícones a partir de 1280 px, e abaixo de 1024 px ele vira a gaveta do botão **Menu**. O conteúdo fica à direita, na mesma grade. |
 | Cabeçalho de página | O caminho só a partir do segundo nível, o título, a descrição, a linha de metadados e a ação principal à direita, fechados por uma linha fina, sem barra colorida. O espaço acima e abaixo da linha de metadados é o mesmo (`--gap-head`), e as áreas não acrescentam margens ao cabeçalho. Reserve as ilustrações para as páginas de seção e os estados de erro. |
 | Listas | Uma coleção é um único `.board` com barra de título, linhas separadas por fios e o item inteiro como link. Nunca envolva cada item num cartão. |
 | Formulários | O formulário é um painel com barra de título e linhas de campo, com a coluna de rótulo à esquerda e as ações recuadas sob os campos. |
@@ -143,6 +145,12 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Rodapé | Mapa do site em duas colunas de links compactos, com a marca à esquerda e uma faixa fina com a documentação da API, o acesso da equipe e os créditos. |
 | Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir**; concluído, fica verde com **Concluída**. |
 
+## Conta e configurações
+
+- A conta mora no pé do menu lateral: avatar com a inicial, nome com reticências e a engrenagem das configurações. O menu da conta abre para cima e reúne **Minha conta**, **Área editorial** para a equipe, a aparência, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, só o avatar; na gaveta, a mesma linha no pé.
+- Uma área com configurações (como **Minha conta** ou a área editorial) registra um `SettingsMenu` em `application/routing/settings.ts`. Nessas páginas, o menu lateral mostra **Voltar ao Atlas**, a linha de contexto, **Buscar configurações** e os grupos com ícone, com a página aberta no fundo suave `--nav-current`, e o trilho e a gaveta acompanham.
+- Monte o conteúdo com `SettingsPage`, `SettingsSection` e `SettingRow`. Uma ação perigosa usa `tone="danger"` e o botão `.button.danger`; um formulário curto usa `layout="stack"`; uma chave usa `SettingSwitch`. Não envolva cada linha numa caixa própria: as linhas de uma seção dividem uma só caixa, com fios entre elas.
+
 ## Ícones
 
 - Use `Icon` de `~/ui/elements` com os nomes do vocabulário de `~/ui/glyphs`. Os desenhos vêm do pacote `@carbon/icons` do IBM Carbon, sob Apache 2.0, creditado em `/icons/LICENSE.txt`.
@@ -152,9 +160,9 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 
 ## Ilustrações e objetos 3D
 
-As obras licenciadas aparecem nas páginas de seção, nos estados vazios e no Início. As cenas 3D mostram o objeto da área: `preset="hero"` na apresentação do Início, `still` nos emblemas e nos cartões. A cor vem de `--area` e dos tokens `--scene-*`, estáveis nos dois temas. O estúdio da abertura do Início fica em `styles/home/landing/stage.css`: uma luz suave vindo do alto à esquerda e um plano de apoio, sem desenhar sombra sob o objeto, que vem do próprio renderizador.
-
 As cenas 3D são figuras de livro didático em traço técnico. O contorno e as dobras saem em tinta com largura constante na tela, perto de 1,35 px, e linhas finas explicam a forma, como as bordas das folhas, as faixas da lombada, os meridianos e as teclas. A luz vem de cima e da esquerda: os planos de cima ficam no papel, os planos da frente recebem hachura simples e os de sombra, hachura cruzada, sem brilho, degradê nem desfoque. Além da tinta e do papel, cada objeto usa um único destaque, o tom de `--scene-area`, cheio num elemento pequeno ou claro (`--scene-tint`) numa superfície maior. Uma sombra hachurada curta, deslocada para a direita, apoia o objeto. No tema escuro, o traço vira giz claro sobre carvão. Até 64 px, o traço engrossa, as linhas finas somem e só a sombra mais escura recebe hachura. Cada ícone ocupa 78% da caixa, com 11% de margem em cada lado, fica centralizado e é afastado quando a silhueta é cheia, para que todos pareçam do mesmo tamanho; a abertura mede a pilha em toda a volta e fica um pouco abaixo do centro. A resolução acompanha a caixa e a densidade da tela, até duas vezes, com antisserrilhamento. O renderizador só é baixado quando a cena entra na tela e o navegador fica ocioso. A caixa reserva o espaço desde o HTML e continua vazia quando o WebGL não está disponível. O objeto gira enquanto está visível, para fora da tela ou com a aba oculta e mostra um único quadro estático quando a pessoa prefere movimento reduzido ou quando a página está com `data-motion="paused"`, que o botão **Pausar animações** aplica. Os ícones parados são desenhados uma vez num único contexto compartilhado, que é liberado em seguida, e por isso podem aparecer às dezenas na mesma página.
+
+O estúdio da abertura do Início fica em `styles/home/landing/stage.css`: uma luz suave vindo do alto à esquerda e um plano de apoio. As cenas mostram o objeto da área: `preset="hero"` na apresentação do Início e `still` nos emblemas e nos cartões.
 
 ## Responsividade e acessibilidade
 
@@ -218,6 +226,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 ## Evite
 
 - Degradês decorativos, desfoque, vidro, texto em degradê e brilho de néon.
+- Barras e traços coloridos decorativos: o traço curto em cabeçalhos de caixa, a barra antes do sobretítulo, sublinhados de aba e faixas laterais coloridas em avisos, citações e cartões. O estado aparece no fundo, na borda de 1 px, no ícone ou no texto.
 - Sobretítulo em caixa alta sobre todo título, grades de cartões com ícone, título e descrição repetidas, etiquetas em pílula por toda parte, faixas alternadas, cursores ornamentais, faixas corridas e pontilhados.
 - Raios acima de 8 px, cartões dentro de cartões, um cartão por item de lista e mais de dois tons de fundo no mesmo grupo.
 - Cores literais nas folhas das áreas e durações fora dos tokens.

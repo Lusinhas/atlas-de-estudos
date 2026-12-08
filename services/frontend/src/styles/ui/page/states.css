@@ -21,14 +21,6 @@
   color: var(--text-faint);
 }
 
-.missing .eyebrow.signal::before {
-  background: var(--danger);
-}
-
-.missing[data-status="404"] .eyebrow.signal::before {
-  background: var(--warning);
-}
-
 .missing-ways {
   max-width: 48rem;
 }

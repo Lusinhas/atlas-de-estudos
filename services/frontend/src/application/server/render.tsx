@@ -1,8 +1,7 @@
 import { renderToString } from "react-dom/server.edge";
 import { Atlas } from "~/application/client/app";
 import { route, type Snapshot } from "~/application/routing";
-import { isListing } from "~/application/routing/catalog";
-import { section } from "~/application/routing/section";
+import { isListing, section } from "~/application/routing/section";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";

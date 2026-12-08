@@ -68,7 +68,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[application/client/](../../services/frontend/src/application/client/)**
 
-- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal ou abre o leitor independente com seu próprio conteúdo principal.
+- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Aplica a animação de entrada da página conforme as preferências de movimento do visitante.
@@ -85,10 +85,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/routing/](../../services/frontend/src/application/routing/)**
 
 - [index.ts](../../services/frontend/src/application/routing/index.ts) — Reúne a seleção de rotas, o contrato de dados da página e a geração do título.
-- [catalog.ts](../../services/frontend/src/application/routing/catalog.ts) — Identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
 - [pages.ts](../../services/frontend/src/application/routing/pages.ts) — Associa cada domínio ao carregador e componente que atendem o caminho solicitado.
-- [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página e calcula o título do documento para uma rota.
-- [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção e define a ordem das folhas de estilo e quais delas cada seção carrega.
+- [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página, com o nome de quem entrou para a linha da conta, e calcula o título do documento para uma rota.
+- [settings.ts](../../services/frontend/src/application/routing/settings.ts) — Registra, por prefixo de endereço, os menus de configurações que trocam as seções do menu lateral, como os de **Minha conta** e da área editorial.
+- [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção e define a ordem das folhas de estilo e quais delas cada seção carrega. Também identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
 
 **[application/server/](../../services/frontend/src/application/server/)**
 
@@ -1222,6 +1222,22 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [focus.ts](../../services/frontend/src/ui/filters/client/focus.ts) — Guarda o controle focado pela chave e a posição do cursor e devolve o foco ao mesmo controle ou ao vizinho mais próximo depois da troca.
 - [form.ts](../../services/frontend/src/ui/filters/client/form.ts) — Reflete o endereço nos controles do formulário, marca opções e caixas pela consulta, encontra o destino das ações de limpar e aplica o texto digitado aos links da barra.
 
+**[ui/settings/](../../services/frontend/src/ui/settings/)**
+
+- [index.ts](../../services/frontend/src/ui/settings/index.ts) — Expõe o menu de configurações do menu lateral e as peças das páginas de configurações.
+
+**[ui/settings/nav/](../../services/frontend/src/ui/settings/nav/)**
+
+- [index.ts](../../services/frontend/src/ui/settings/nav/index.ts) — Reúne o modelo e o desenho do menu de configurações.
+- [menu.ts](../../services/frontend/src/ui/settings/nav/menu.ts) — Define o menu de configurações (rótulo, contexto, volta e grupos de links com ícone e palavras-chave), encontra o item da página aberta e filtra os itens sem acentos.
+- [nav.tsx](../../services/frontend/src/ui/settings/nav/nav.tsx) — Desenha no menu lateral **Voltar ao Atlas**, a linha de contexto, **Buscar configurações** (revelada depois da hidratação; sem JavaScript, a lista inteira) e os grupos com a página aberta no fundo suave.
+
+**[ui/settings/page/](../../services/frontend/src/ui/settings/page/)**
+
+- [index.ts](../../services/frontend/src/ui/settings/page/index.ts) — Reúne a página, as seções e as linhas de configuração.
+- [page.tsx](../../services/frontend/src/ui/settings/page/page.tsx) — Monta a coluna centralizada da página de configurações com título, descrição e ações, e as seções separadas por fios, com título opcional.
+- [row.tsx](../../services/frontend/src/ui/settings/page/row.tsx) — Oferece a linha de configuração com título e descrição à esquerda e o controle à direita, nas variantes de perigo e de formulário empilhado, e a linha com chave liga e desliga rotulada pelo título.
+
 **[ui/marks/](../../services/frontend/src/ui/marks/)**
 
 - [index.ts](../../services/frontend/src/ui/marks/index.ts) — Expõe o deslizamento da marca de seleção do cabeçalho e o recorte da marca nas faixas de abas.
@@ -1294,14 +1310,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/motion/](../../services/frontend/src/ui/header/motion/)**
 
-- [index.ts](../../services/frontend/src/ui/header/motion/index.ts) — Expõe o comportamento da gaveta, da busca do celular e do menu lateral executado no navegador.
-- [menu.ts](../../services/frontend/src/ui/header/motion/menu.ts) — Leva o foco para dentro da gaveta de seções e da busca do celular quando abrem e as fecha ao voltar pelo histórico e ao alargar a tela. Escape, o toque fora e a devolução do foco vêm da Popover API.
+- [index.ts](../../services/frontend/src/ui/header/motion/index.ts) — Expõe o comportamento da gaveta, da busca do celular, do menu lateral e da saída da conta executado no navegador.
+- [menu.ts](../../services/frontend/src/ui/header/motion/menu.ts) — Leva o foco à página aberta da gaveta de seções, sem abrir o teclado, e ao campo da busca do celular quando abrem e as fecha ao voltar pelo histórico e ao alargar a tela. Escape, o toque fora e a devolução do foco vêm da Popover API.
 - [side.ts](../../services/frontend/src/ui/header/motion/side.ts) — Recolhe e expande o menu lateral pelo botão **Recolher menu**, mantém `aria-expanded`, grava a escolha no cookie `atlas_menu` lido pelo Worker e num espelho local e acompanha outras abas.
+- [signout.ts](../../services/frontend/src/ui/header/motion/signout.ts) — Encerra a sessão pelo item **Sair** do menu da conta e leva à tela de entrada. Sem JavaScript, o item leva à página **Minha conta**, que também oferece a saída.
 
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
 - [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação e a ordem das páginas.
-- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), as ferramentas do caderno, os atalhos pessoais, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço.
+- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), as ferramentas do caderno, os atalhos pessoais, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço. Também encontra a seção aberta a partir do endereço.
 - [travel.ts](../../services/frontend/src/ui/header/order/travel.ts) — Ordena as seções e os atalhos para a direção da chegada das páginas, reconhece as páginas de seção e devolve a seção de um endereço para o caminho das páginas de erro.
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
@@ -1309,12 +1326,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da conexão do aparelho.
 - [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão e remove a marca ao reconectar.
 
+**[ui/header/side/](../../services/frontend/src/ui/header/side/)**
+
+- [index.ts](../../services/frontend/src/ui/header/side/index.ts) — Expõe o menu lateral, a linha da conta e o tipo de quem está vendo a página.
+- [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções e o grupo **Seu caderno**, ou o menu de configurações da página) e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
+- [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e oferece o link de seção reutilizado pelo grupo **Seu caderno**.
+- [account.tsx](../../services/frontend/src/ui/header/side/account.tsx) — Mostra a conta no pé do menu, como no Replit: avatar com a inicial, nome com reticências e a engrenagem das configurações. A linha abre para cima o menu da conta com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, resta o avatar.
+- [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece **Entrar** e, com o cadastro aberto, **Criar conta** no pé do menu para quem visita uma instalação aberta.
+
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
-- [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe a barra superior, os atalhos, o menu da conta, o menu lateral, a conexão e as preferências.
-- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão, **Aparência** e o menu da conta ou **Entrar**. Logo depois vem o menu lateral. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** quando o cadastro está aberto e **Entrar**.
-- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno**, **Sincronizar aparelhos** e **Entrar** como atalhos com nome acessível, dica e estado atual, e o menu **Minha conta**, que reúne a conta e a área editorial para quem tem acesso.
-- [side.tsx](../../services/frontend/src/ui/header/view/side.tsx) — Desenha o menu lateral `#secoes` com as seções, as subpáginas de Provas e Treinos e a marca na página aberta. No celular, o mesmo elemento vira a gaveta da Popover API e acrescenta as ferramentas do caderno, a conta e a aparência.
+- [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe a barra superior, os atalhos, a conexão e as preferências.
+- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão e, só para quem não entrou, **Aparência**. A conta fica no pé do menu lateral, que vem logo depois e recebe o menu de configurações da página quando há um. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** quando o cadastro está aberto e **Entrar**.
+- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** e **Entrar** como atalhos com nome acessível, dica e estado atual. No computador, **Entrar** sai da barra porque o pé do menu lateral já o oferece.
 - [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Mostra o aviso **Sem conexão** na barra, com ícone, rótulo e explicação para leitores de tela, apenas quando a raiz recebe `data-offline`, e abre o painel **Aparência** pelo botão da barra.
 
 **[ui/session/](../../services/frontend/src/ui/session/)**

@@ -155,6 +155,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título e a apresentação de créditos e fórmulas dentro do link de uma questão.
 
+### [tests/settings/](../../services/frontend/tests/settings/)
+
+- [nav.test.ts](../../services/frontend/tests/settings/nav.test.ts) — Confere a escolha do item aberto, o filtro sem acentos e por palavras-chave e o desenho do menu de configurações com a busca escondida até a hidratação.
+- [shell.test.ts](../../services/frontend/tests/settings/shell.test.ts) — Renderiza o menu lateral e verifica a conta fixa no pé com o menu, a área editorial da equipe, a saída para a tela certa, a entrada de quem visita e a troca das seções pelo menu de configurações.
+
 ### [tests/study/](../../services/frontend/tests/study/)
 
 
