@@ -1,13 +1,15 @@
 import { expect, type Locator, test } from "@playwright/test";
 
-test("o botão de busca e o rodapé reagem sem deslocamento ao passar o ponteiro", async ({
+test("o botão de busca e o menu lateral reagem sem deslocamento ao passar o ponteiro", async ({
   page,
   hasTouch,
 }) => {
   const search = page
     .getByRole("main")
     .getByRole("button", { name: "Buscar no Atlas" });
-  const lessons = page.getByRole("contentinfo").getByRole("link", { name: "Aulas" });
+  const lessons = page
+    .getByRole("navigation", { name: "Seções de estudo" })
+    .getByRole("link", { name: "Aulas" });
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
     await page.emulateMedia({ reducedMotion });
@@ -34,8 +36,17 @@ test("o botão de busca e o rodapé reagem sem deslocamento ao passar o ponteiro
       await expect(lessons).toHaveCSS("translate", "none");
     }
 
+    if (hasTouch) {
+      await page.getByRole("button", { name: "Abrir menu" }).click();
+    }
+
     await lessons.press("Enter");
     await expect(page).toHaveURL(/\/aulas$/u);
+
+    if (hasTouch) {
+      await page.getByRole("button", { name: "Abrir menu" }).click();
+    }
+
     await expect(lessons).toHaveAttribute("aria-current", "page");
   }
 });
