@@ -1,6 +1,5 @@
 import type { Lesson } from "~/features/reading/publication";
 import { type Course, duration } from "~/features/study/course";
-import { CourseIcon, Data } from "~/features/study/layout";
 import {
   type Resume,
   resume,
@@ -10,7 +9,7 @@ import {
 import { lessonLink, places } from "~/features/study/routing";
 import type { Stage } from "~/features/training/stages";
 import { Icon } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
+import { Crumb, PageHeader } from "~/ui/page";
 import { Complements, Stages } from "./sections";
 import { Summary } from "./summary";
 
@@ -20,9 +19,8 @@ export interface CourseData {
   complements: Lesson[];
 }
 
-interface CoverProps {
+interface ActionsProps {
   data: CourseData;
-  lessons: Lesson[];
   next: Resume;
 }
 
@@ -37,7 +35,11 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
   return (
     <>
       <Crumb trail={[places.library, { label: course.title }]} />
-      <Cover data={data} lessons={lessons} next={next} />
+      <PageHeader
+        title={course.title}
+        meta={facts(course, stages, lessons)}
+        actions={<Actions data={data} next={next} />}
+      />
       <div className="detail st-detail">
         <div className="detail-main">
           <Stages {...unit} stages={stages} active={url.searchParams.get("etapa")} />
@@ -49,36 +51,19 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
   );
 }
 
-function Cover({ data: { course, stages }, lessons, next }: CoverProps) {
+function Actions({ data: { course, stages }, next }: ActionsProps) {
   const track = stages.find((stage) => stage.trackSlug)?.trackSlug;
-  const area = course.category?.name;
-  const areaLink = `/aulas?area=${encodeURIComponent(course.area)}`;
 
   return (
-    <header className="st-cover">
-      <span className="st-cover-icon" aria-hidden="true">
-        <CourseIcon course={course} size={64} />
-      </span>
-      <div className="st-cover-copy">
-        {area && area !== course.title && (
-          <a className="st-cover-area" href={areaLink}>
-            {area}
-          </a>
-        )}
-        <h1>{course.title}</h1>
-        {course.description && <p>{course.description}</p>}
-        <Data items={facts(course, stages, lessons)} />
-      </div>
-      <div className="st-cover-actions">
-        {next.lesson && <Continue next={next} course={course.slug} />}
-        {track && (
-          <a className="button" href={`/treinos/${track}`}>
-            <Icon name="track" size={16} />
-            Treino guiado
-          </a>
-        )}
-      </div>
-    </header>
+    <>
+      {next.lesson && <Continue next={next} course={course.slug} />}
+      {track && (
+        <a className="button" href={`/treinos/${track}`}>
+          <Icon name="track" size={16} />
+          Treino guiado
+        </a>
+      )}
+    </>
   );
 }
 
@@ -97,11 +82,13 @@ function Continue({ next, course }: { next: Resume; course: string }) {
 
 function facts(course: Course, stages: Stage[], lessons: Lesson[]) {
   const minutes = course.readingMinutes ?? 0;
-  const items: [string, string][] = [
-    ["Etapas", stages.length ? stages.length.toLocaleString("pt-BR") : ""],
-    ["Aulas", lessons.length.toLocaleString("pt-BR")],
-    ["Leitura", minutes > 0 ? duration(minutes) : ""],
+  const area = course.category?.name;
+  const items = [
+    area && area !== course.title ? `Área: ${area}` : "",
+    stages.length ? `Etapas: ${stages.length.toLocaleString("pt-BR")}` : "",
+    `Aulas: ${lessons.length.toLocaleString("pt-BR")}`,
+    minutes > 0 ? `Leitura: ${duration(minutes)}` : "",
   ];
 
-  return items.filter(([, value]) => value);
+  return items.filter(Boolean);
 }

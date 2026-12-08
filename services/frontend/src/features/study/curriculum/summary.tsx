@@ -1,6 +1,6 @@
 import type { Lesson } from "~/features/reading/publication";
 import type { Course } from "~/features/study/course";
-import { Meter } from "~/features/study/layout";
+import { About, Meter, Panel } from "~/features/study/layout";
 import { type Resume, SignIn } from "~/features/study/progress";
 import { lessonLink } from "~/features/study/routing";
 import { Icon } from "~/ui/elements";
@@ -12,20 +12,18 @@ interface Props {
   member?: boolean;
 }
 
+interface TallyProps {
+  course: string;
+  lessons: Lesson[];
+  next: Resume;
+}
+
 export function Summary({ course, lessons, next, member }: Props) {
   const area = course.category?.name;
 
   return (
     <aside className="detail-rail" aria-label="Sobre o curso">
-      <section className="sheet" aria-labelledby="progresso-do-curso">
-        <header className="sheet-head">
-          <h2 id="progresso-do-curso">Seu progresso</h2>
-        </header>
-        {member ? (
-          <Tally course={course.slug} lessons={lessons} next={next} />
-        ) : (
-          <Visitor pending={member === undefined} />
-        )}
+      <About title="Sobre o curso" course={course} description={course.description}>
         {area && (
           <a
             className="row-link st-rail-link"
@@ -35,39 +33,43 @@ export function Summary({ course, lessons, next, member }: Props) {
             <Icon name="arrow" size={16} />
           </a>
         )}
-      </section>
+      </About>
+      <Panel title="Seu progresso" heading="progresso-do-curso">
+        {member ? (
+          <Tally course={course.slug} lessons={lessons} next={next} />
+        ) : (
+          <Visitor pending={member === undefined} />
+        )}
+      </Panel>
     </aside>
   );
 }
 
-function Tally({
-  course,
-  lessons,
-  next,
-}: {
-  course: string;
-  lessons: Lesson[];
-  next: Resume;
-}) {
+function Tally({ course, lessons, next }: TallyProps) {
   const total = lessons.length;
   const share = total ? Math.round((next.done / total) * 100) : 0;
 
   return (
-    <div className="st-tally arrive">
-      <p className="st-tally-share">
-        <b>{share}%</b>
-        <span>
-          {next.done} de {total} {total === 1 ? "aula" : "aulas"}
-        </span>
-      </p>
-      <Meter label="Aulas concluídas" value={next.done} max={total} />
+    <>
+      <div className="st-tally arrive">
+        <p className="st-tally-share">
+          <b>{share}%</b>
+          <span>
+            {next.done} de {total} {total === 1 ? "aula" : "aulas"}
+          </span>
+        </p>
+        <Meter label="Aulas concluídas" value={next.done} max={total} />
+      </div>
       {next.lesson && next.done < total && (
-        <div className="st-tally-next">
-          <small>{next.done ? "Próxima aula" : "Primeira aula"}</small>
-          <a href={lessonLink(next.lesson, course)}>{next.lesson.title}</a>
-        </div>
+        <a className="row-link st-rail-link" href={lessonLink(next.lesson, course)}>
+          <span className="st-rail-next">
+            <small>{next.done ? "Próxima aula" : "Primeira aula"}</small>
+            <strong>{next.lesson.title}</strong>
+          </span>
+          <Icon name="arrow" size={16} />
+        </a>
       )}
-    </div>
+    </>
   );
 }
 

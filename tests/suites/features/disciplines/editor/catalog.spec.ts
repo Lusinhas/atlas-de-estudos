@@ -74,9 +74,14 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
 
   await courses.getByRole("link", { name: /^Química/ }).click();
   await expect(page).toHaveURL(/\/aulas\/quimica$/);
-  const heading = page.locator(".st-cover");
-  await expect(heading.locator(".st-cover-area")).toHaveText("Ciências da Natureza");
-  await expectStill(heading, "magnet");
+  const heading = page.locator("main .masthead");
+  await expect(heading.locator(".masthead-meta > span").first()).toHaveText(
+    "Área: Ciências da Natureza",
+  );
+  await expectStill(
+    page.getByRole("complementary", { name: "Sobre o curso" }),
+    "magnet",
+  );
 });
 
 test("o nome de uma categoria editada chega à biblioteca e ao banco de questões", async ({

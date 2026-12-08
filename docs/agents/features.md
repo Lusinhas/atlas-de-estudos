@@ -68,11 +68,11 @@ A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend 
 - [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
 - [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
-Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. O cartão da biblioteca e a capa do curso mostram esse total sem somar de novo no navegador e o escondem quando vale zero. A função `duration`, em `course/outline.ts`, escreve “45 min” ou “1h20” sem quebra de linha.
+Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. O cartão da biblioteca e as etiquetas do cabeçalho do curso mostram esse total sem somar de novo no navegador e o escondem quando vale zero. A função `duration`, em `course/outline.ts`, escreve “45 min” ou “1h20” sem quebra de linha.
 
 - [Filtros e minutos da biblioteca](../../services/backend/src/features/study/facets/totals.rs)
 - [Minutos no SQL da biblioteca](../../services/backend/tests/listing/courses.rs)
-- [Tempo no cartão e na capa](../../services/frontend/tests/study/catalog/time.test.ts)
+- [Tempo no cartão e no cabeçalho](../../services/frontend/tests/study/catalog/time.test.ts)
 - [Tempo do curso no navegador](../../tests/suites/features/study/course/time.spec.ts)
 
 O documento de estudo da aula pode trazer a pergunta rápida em `check`, que o leitor recebe em `study.check` e corrige no aparelho, fora da verificação. O editor lê e grava a pergunta pelo detalhe da aula, e a importação confere o mesmo formato.
@@ -104,7 +104,7 @@ Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da le
 
 ## Estratégias, treinos e treino surpresa
 
-As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha com mais de uma etapa, **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. Com uma etapa só, a lista some e a contagem fica no cabeçalho da caixa da etapa. A ação principal da abertura vem de `stages/next.ts`, e a conclusão de cada atividade só aparece para quem entrou na conta. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
+As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha com mais de uma etapa, **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. Com uma etapa só, a lista some e a contagem fica no cabeçalho da caixa da etapa. A ação principal do cabeçalho da trilha vem de `stages/next.ts`, a barra **Seu progresso** fica sob ela para quem entrou, a introdução e o ícone ficam na caixa **Sobre o treino** da coluna lateral, e a conclusão de cada atividade só aparece para quem entrou na conta. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
 
 - [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs)
 - [Diretório de treinos](../../services/frontend/src/features/training/directory/)

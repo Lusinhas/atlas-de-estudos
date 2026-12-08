@@ -43,7 +43,7 @@ function library(courses: Course[]) {
   return renderToStaticMarkup(createElement(Library, { url, data }));
 }
 
-function cover(subject: Course) {
+function heading(subject: Course) {
   const stage = {
     id: "etapa",
     slug: "etapa",
@@ -54,7 +54,7 @@ function cover(subject: Course) {
   const url = new URL(`/aulas/${subject.slug}`, origin);
   const data = { course: subject, stages: [stage], complements: [] };
   const html = renderToStaticMarkup(createElement(Curriculum, { url, data }));
-  const start = html.indexOf('<header class="st-cover">');
+  const start = html.indexOf('<header class="masthead"');
 
   return html.slice(start, html.indexOf("</header>", start));
 }
@@ -92,14 +92,14 @@ test("o cartão do curso mostra o tempo de leitura com relógio e esconde o zero
   expect(card(html, ">Física</a>")).not.toContain("<time");
 });
 
-test("a capa do curso usa o total da API e omite a leitura sem tempo", () => {
-  const timed = cover(course("matematica", "Matemática", 80));
-  const short = cover(course("geometria", "Geometria", 45));
-  const empty = cover(course("fisica", "Física", 0));
+test("o cabeçalho do curso usa o total da API e omite a leitura sem tempo", () => {
+  const timed = heading(course("matematica", "Matemática", 80));
+  const short = heading(course("geometria", "Geometria", 45));
+  const empty = heading(course("fisica", "Física", 0));
 
-  expect(timed).toContain("<dt>Leitura</dt><dd>1h20</dd>");
+  expect(timed).toContain("<span>Leitura: <strong>1h20</strong></span>");
   expect(timed).not.toContain("7 min");
-  expect(short).toContain("<dt>Leitura</dt><dd>45 min</dd>");
-  expect(empty).toContain("<dt>Aulas</dt><dd>2</dd>");
-  expect(empty).not.toContain("<dt>Leitura</dt>");
+  expect(short).toContain("<span>Leitura: <strong>45 min</strong></span>");
+  expect(empty).toContain("<span>Aulas: <strong>2</strong></span>");
+  expect(empty).not.toContain("Leitura:");
 });
