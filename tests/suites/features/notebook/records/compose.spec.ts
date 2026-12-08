@@ -6,7 +6,7 @@ import {
   student,
 } from "~/features/notebook/account/site";
 
-test.describe.configure({ mode: "serial", timeout: 90_000 });
+test.describe.configure({ timeout: 90_000 });
 
 let site: Site;
 
