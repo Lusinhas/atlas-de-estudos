@@ -68,6 +68,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/access/](../../services/frontend/tests/access/)
 
 - [headers.test.ts](../../services/frontend/tests/access/headers.test.ts) — Confere quais cookies o proxy de `/api/*` repassa, com a sessão, o CSRF da equipe só no `/api/admin/*` e o marcador do D1 em todo caminho.
+- [next.test.ts](../../services/frontend/tests/access/next.test.ts) — Confere que o navegador e o servidor aceitam os mesmos destinos em `next`, inclusive `/conta/*`, recusam a API e outras origens, retiram parâmetros privados e só deixam a equipe voltar a `/admin`.
 
 ### [tests/admin/](../../services/frontend/tests/admin/)
 

@@ -1,3 +1,5 @@
+import { returnPath } from "~/features/identity/session/navigation";
+
 export type Step = "entrar" | "cadastro" | "confirmacao" | "recuperar" | "equipe";
 
 const steps: readonly string[] = [
@@ -35,18 +37,8 @@ export function legacyStep(url: URL): Step | undefined {
   return paths[url.pathname];
 }
 
-export function safeNext(value: string | null, origin: string) {
-  if (!value || value.length > 300 || !/^\/[^/\\]/.test(value)) {
-    return undefined;
-  }
-
-  if (/%2f|%5c|\\|\s/i.test(value) || [...value].some((char) => char < " ")) {
-    return undefined;
-  }
-
-  const target = new URL(value, origin);
-
-  return target.origin === origin ? target.pathname + target.search : undefined;
+export function safeNext(value: string | null, origin: string, scope?: "staff") {
+  return returnPath(value, origin, scope);
 }
 
 export function withStep(url: URL, step?: Step, next?: string) {

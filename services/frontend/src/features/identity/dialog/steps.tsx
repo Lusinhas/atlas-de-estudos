@@ -24,7 +24,7 @@ export function Steps({ step, session }: StepsProps) {
   const site = useSite();
   const url = new URL(location.href);
   const target = arrival(url, session.accessRequired);
-  const staff = safeNext(url.searchParams.get("next"), url.origin) ?? "/admin";
+  const staff = safeNext(url.searchParams.get("next"), url.origin, "staff") ?? "/admin";
 
   if (step === "cadastro" || step === "confirmacao") {
     return <Enrollment session={session} sent={step === "confirmacao"} />;
