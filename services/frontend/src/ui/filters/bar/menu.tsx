@@ -50,6 +50,15 @@ export function FacetMenu({ id, url, facet }: MenuProps) {
 }
 
 function Caption({ facet, chosen }: { facet: Facet; chosen: string[] }) {
+  if (!chosen.length && facet.align === "end") {
+    return (
+      <span className="filters-caption">
+        {`${facet.label}: `}
+        <strong>{facet.all ?? "Todas"}</strong>
+      </span>
+    );
+  }
+
   if (!chosen.length) {
     return <span className="filters-caption">{facet.label}</span>;
   }

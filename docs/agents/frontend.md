@@ -1176,8 +1176,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/filters/bar/](../../services/frontend/src/ui/filters/bar/)**
 
-- [index.ts](../../services/frontend/src/ui/filters/bar/index.ts) — Expõe a barra de filtros e o menu de cada filtro.
+- [index.ts](../../services/frontend/src/ui/filters/bar/index.ts) — Expõe a barra de filtros, seus grupos e o menu de cada filtro.
 - [bar.tsx](../../services/frontend/src/ui/filters/bar/bar.tsx) — Monta o formulário numa caixa com a busca de lupa interna, os botões dos filtros, **Mais filtros**, o botão **Filtros** do celular e a folha (só quando há filtros ou campos extras), **Limpar filtros**, as etiquetas aplicadas, a folha, os parâmetros preservados e o total, guardado fora da vista para a região que o anuncia depois de cada atualização.
+- [groups.tsx](../../services/frontend/src/ui/filters/bar/groups.tsx) — Agrupa à esquerda os botões dos filtros e **Mais filtros** e, no fim da barra, os filtros com `align: "end"`, como a ordenação, que mostram sempre o valor atual e não contam como filtro aplicado.
 - [menu.tsx](../../services/frontend/src/ui/filters/bar/menu.tsx) — Desenha o botão de um filtro com o valor escolhido, o botão de remover acoplado e o menu ancorado da Popover API.
 - [options.tsx](../../services/frontend/src/ui/filters/bar/options.tsx) — Lista as opções do menu como links com a consulta inteira, a marca na escolhida, as contagens e, nas listas longas, a busca e o aviso de nenhuma opção.
 
