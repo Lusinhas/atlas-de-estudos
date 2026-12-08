@@ -4,10 +4,6 @@
   --nb-pen: var(--danger);
 }
 
-.notebook .sheet-head::before {
-  content: none;
-}
-
 .nb-main {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
