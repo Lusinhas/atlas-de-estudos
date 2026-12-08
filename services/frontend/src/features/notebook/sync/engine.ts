@@ -1,7 +1,15 @@
 import type { Entry, SyncState } from "~/features/notebook/database";
 import { read, transaction } from "~/features/notebook/database";
 import { state } from "~/features/notebook/profile";
-import { incoming, type Page, pull, push, type Receipt, RemoteError } from "./client";
+import {
+  incoming,
+  type Page,
+  pull,
+  push,
+  type Receipt,
+  RemoteError,
+  remoteId,
+} from "./client";
 import { acknowledge, receive } from "./merge";
 
 const batchSize = 100;
@@ -15,6 +23,7 @@ export class Interrupted extends Error {
 
 export class Exchange {
   notice?: string;
+  readonly blocked = new Set<string>();
   private changed = false;
   private epoch?: string;
 
@@ -136,7 +145,7 @@ export class Exchange {
     const table = this.db.transaction("records").objectStore("records");
     const rows = await read<Entry[]>(table.getAll());
 
-    return rows.filter((row) => row.dirty);
+    return rows.filter((row) => row.dirty && !this.blocked.has(remoteId(row)));
   }
 
   private async send(batch: Entry[]): Promise<void> {
@@ -147,7 +156,12 @@ export class Exchange {
     try {
       receipt = await push(batch, this.owner);
     } catch (error) {
-      if (!splittable(error, batch.length)) {
+      if (tooLarge(error) && batch.length === 1) {
+        this.blocked.add(remoteId(batch[0]));
+        return;
+      }
+
+      if (!tooLarge(error)) {
         throw error;
       }
 
@@ -199,8 +213,8 @@ function expired(error: unknown): error is RemoteError {
   return error instanceof RemoteError && error.code === "CURSOR_EXPIRED";
 }
 
-function splittable(error: unknown, size: number) {
-  return error instanceof RemoteError && error.code === "PAYLOAD_TOO_LARGE" && size > 1;
+function tooLarge(error: unknown) {
+  return error instanceof RemoteError && error.code === "PAYLOAD_TOO_LARGE";
 }
 
 function* batches(rows: Entry[]) {

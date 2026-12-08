@@ -8,6 +8,10 @@ type Page = {
 
 type Sent = { id: string; payload: unknown; deleted: boolean };
 
+const large = {
+  error: { code: "PAYLOAD_TOO_LARGE", message: "Registro grande demais." },
+};
+
 const gone = {
   error: {
     code: "CURSOR_EXPIRED",
@@ -41,7 +45,7 @@ export class NotebookServer {
     }
 
     if (method === "POST") {
-      return Response.json(this.receive(String(init?.body)));
+      return this.receive(String(init?.body));
     }
 
     this.pulls.push(cursor ?? "");
@@ -75,9 +79,13 @@ export class NotebookServer {
     const { records } = JSON.parse(body) as { records: Sent[] };
     const applied = records.map((record) => ({ id: record.id, version: 1 }));
 
+    if (records.some((record) => JSON.stringify(record.payload).length > 65_536)) {
+      return Response.json(large, { status: 413 });
+    }
+
     this.pushed.push(...records);
 
-    return { applied, conflicts: [] };
+    return Response.json({ applied, conflicts: [] });
   }
 
   private next() {

@@ -56,6 +56,11 @@ export function Draft({ id, title, path }: DraftProps) {
           rascunho e o outro vira uma cópia no seu caderno.
         </p>
       )}
+      {draft.problem && (
+        <p className="notice danger" role="alert">
+          {draft.problem}
+        </p>
+      )}
       {draft.unavailable && (
         <p className="notice warning" role="status">
           Recarregue a página para abrir o rascunho.

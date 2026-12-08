@@ -6,6 +6,7 @@ import {
   saveNote,
   type Texts,
 } from "~/features/notebook/local";
+import { RecordTooLarge } from "~/features/notebook/sync";
 import { signedIn } from "~/ui/session";
 
 interface Target {
@@ -56,9 +57,12 @@ export function useDraft({ id, title, url, exercise }: Target) {
       await saveNote(kind, id, text, title, url, saved);
       setNote((current) => ({ ...current, saved: text, conflict: false }));
       setNotice({ message: exercise ? "Resposta salva." : "Anotação salva." });
-    } catch {
+    } catch (error) {
       setNotice({
-        message: "Não foi possível salvar. Tente novamente.",
+        message:
+          error instanceof RecordTooLarge
+            ? error.message
+            : "Não foi possível salvar. Tente novamente.",
         tone: "error",
       });
     } finally {

@@ -5,6 +5,7 @@ import {
   mergeText,
   saveDraft,
 } from "~/features/notebook/local";
+import { RecordTooLarge } from "~/features/notebook/sync";
 import { signedIn } from "~/ui/session";
 
 export interface Paper {
@@ -15,6 +16,7 @@ export interface Paper {
   failed: boolean;
   unavailable: boolean;
   conflict?: boolean;
+  problem?: string;
   visitor?: boolean;
 }
 
@@ -84,8 +86,10 @@ async function persist(id: string, title: string, paper: Paper, update: Update) 
     await saveDraft(id, paper.text, title, location.pathname, paper.saved);
     update((current) => saved(current, paper.text));
     return true;
-  } catch {
-    update((current) => ({ ...current, saving: false, failed: true }));
+  } catch (error) {
+    const problem = error instanceof RecordTooLarge ? error.message : undefined;
+
+    update((current) => ({ ...current, saving: false, failed: true, problem }));
     return false;
   }
 }
@@ -96,6 +100,7 @@ function saved(current: Paper, text: string): Paper {
     saving: false,
     failed: false,
     conflict: false,
+    problem: undefined,
     saved: text,
     at: Date.now(),
   };

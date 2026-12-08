@@ -14,6 +14,7 @@ import {
 const codes: Record<string, Phase> = {
   SESSION_REQUIRED: "expired",
   NOTEBOOK_FULL: "full",
+  PAYLOAD_TOO_LARGE: "large",
 };
 
 let timer: ReturnType<typeof setTimeout> | undefined;
@@ -69,14 +70,11 @@ async function exchange() {
   setStatus({ phase: "syncing" });
 
   try {
-    const { changed, notice } = await synchronize();
+    const { changed, notice, blocked } = await synchronize();
     const lastSyncAt = new Date().toISOString();
+    const phase = blocked ? "large" : "synced";
 
-    setStatus(
-      notice
-        ? { phase: "synced", lastSyncAt, notice }
-        : { phase: "synced", lastSyncAt },
-    );
+    setStatus(notice ? { phase, lastSyncAt, notice } : { phase, lastSyncAt });
 
     if (changed) {
       window.dispatchEvent(new Event("atlas-notebook"));
@@ -103,7 +101,7 @@ function synchronize() {
     const exchange = new Exchange(await database(), owner);
     const changed = await exchange.run();
 
-    return { changed, notice: exchange.notice };
+    return { changed, notice: exchange.notice, blocked: exchange.blocked.size };
   });
 }
 

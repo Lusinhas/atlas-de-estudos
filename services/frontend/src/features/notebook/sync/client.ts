@@ -28,6 +28,7 @@ export interface Receipt {
 }
 
 const ownerHeader = "x-atlas-student";
+const recordLimit = 65_536;
 const ownerMismatch = "OWNER_MISMATCH";
 
 let client = "";
@@ -74,6 +75,20 @@ export function erase(owner: string) {
   const query = new URLSearchParams({ client: clientId() });
 
   return request<unknown>(`?${query}`, "DELETE", owner);
+}
+
+export class RecordTooLarge extends Error {
+  constructor() {
+    super("Este registro passa de 64 KiB e não pode ir para a conta. Encurte o texto.");
+  }
+}
+
+export function fitsAccount(row: Entry) {
+  const payload = outgoing(row).payload;
+
+  return (
+    !payload || new TextEncoder().encode(JSON.stringify(payload)).length <= recordLimit
+  );
 }
 
 export function remoteId(row: Pick<Entry, "collection" | "recordId">) {

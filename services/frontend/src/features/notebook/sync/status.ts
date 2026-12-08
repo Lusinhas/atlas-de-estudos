@@ -9,7 +9,8 @@ export type Phase =
   | "offline"
   | "failed"
   | "expired"
-  | "full";
+  | "full"
+  | "large";
 
 export interface Status {
   phase: Phase;

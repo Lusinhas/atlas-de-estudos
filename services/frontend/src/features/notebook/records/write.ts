@@ -2,6 +2,7 @@ import type { Entry, Fields } from "~/features/notebook/database";
 import { read, transaction } from "~/features/notebook/database";
 import { scheduleSync } from "~/features/notebook/live";
 import { account, active, database } from "~/features/notebook/profile";
+import { fitsAccount, RecordTooLarge } from "~/features/notebook/sync";
 
 export type Change = (previous: Fields) => Fields | null;
 
@@ -32,6 +33,11 @@ export async function update(
     const table = tx.objectStore("records");
     const prior: Entry | undefined = await read(table.get([collection, recordId]));
     const kept = prior && !prior.deletedAt ? keep?.(prior.value) : null;
+    const next = revise(collection, recordId, prior, change, device.id);
+
+    if (!fitsAccount(next)) {
+      throw new RecordTooLarge();
+    }
 
     if (kept) {
       await read(
@@ -41,7 +47,7 @@ export async function update(
       );
     }
 
-    await read(table.put(revise(collection, recordId, prior, change, device.id)));
+    await read(table.put(next));
   });
   window.dispatchEvent(new Event("atlas-notebook"));
   scheduleSync();

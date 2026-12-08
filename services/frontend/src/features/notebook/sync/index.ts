@@ -1,4 +1,11 @@
-export { clientId, erase, isOwnerMismatch, RemoteError } from "./client";
+export {
+  clientId,
+  erase,
+  fitsAccount,
+  isOwnerMismatch,
+  RecordTooLarge,
+  RemoteError,
+} from "./client";
 export { Exchange, Interrupted } from "./engine";
 export {
   type Phase,

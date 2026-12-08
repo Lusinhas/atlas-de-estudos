@@ -18,6 +18,7 @@ const troubles: Partial<Record<Status["phase"], string>> = {
   expired: "Entre de novo para sincronizar",
   full: "Caderno cheio — remova registros para sincronizar",
   failed: "Sincronização pendente",
+  large: "Um registro passa de 64 KiB e ficou fora da sincronização — encurte o texto",
 };
 
 export function describe(status: Status): Shown {
