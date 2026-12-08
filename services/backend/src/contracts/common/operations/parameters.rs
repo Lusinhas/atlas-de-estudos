@@ -24,6 +24,18 @@ pub(in crate::openapi) fn options(names: &[&str]) -> Vec<Value> {
         .collect()
 }
 
+pub(in crate::openapi) fn sort() -> Value {
+    query(
+        "sort",
+        "A ordem padrão é a mais recente. Um valor desconhecido mantém o padrão.",
+        json!({
+            "type": "string",
+            "enum": ["newest", "oldest"],
+            "default": "newest"
+        }),
+    )
+}
+
 pub(in crate::openapi) fn query(name: &str, description: &str, schema: Value) -> Value {
     json!({
         "name": name,

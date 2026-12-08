@@ -2,7 +2,7 @@ use serde_json::json;
 
 use super::super::{
     Contract,
-    common::{get, list, option, options, query},
+    common::{get, list, option, options, query, sort},
 };
 
 pub(super) fn register(doc: &mut Contract) {
@@ -62,7 +62,7 @@ pub(super) fn register(doc: &mut Contract) {
     );
 
     let mut exams = options(&["institutions", "years", "kinds", "phases"]);
-    exams.push(option("search"));
+    exams.extend([option("search"), sort()]);
 
     doc.operation(
         "get",

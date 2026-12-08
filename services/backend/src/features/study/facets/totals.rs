@@ -27,12 +27,13 @@ const KINDS: &str = "
     ORDER BY kind
 ";
 
-const COURSES: &str = r#"
+pub(crate) const COURSES: &str = r#"
     SELECT
         c.id, c.slug, c.title, c.description, c.position, c.area,
         c.icon AS "@icon",
         c.category AS "@category",
         count(*) AS count,
+        coalesce(sum(l.readingMinutes), 0) AS readingMinutes,
         coalesce(t.stageCount, 0) AS stageCount
     FROM atlas_course c
     JOIN atlas_lesson l ON l.courseSlug = c.slug

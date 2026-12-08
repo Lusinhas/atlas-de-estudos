@@ -7,8 +7,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 | Tarefa | Percurso no código |
 | --- | --- |
 | Localizar uma rota ou alterar seu envelope | Comece em `src/application/routing.rs`, encontre o roteador da funcionalidade e confira parâmetros e respostas em `src/transport/`. |
-| Alterar a leitura pública | Siga a funcionalidade que forma o resultado e depois a visão D1 em `migrations/`. O banco de questões fica em `bank/`, cursos e treinos em `study/`, redação em `writing/` e descoberta em `library/`. |
-| Trabalhar no caderno ou nas atividades | Use `notebook/public/` para revisões e pacotes offline, `notebook/sync/` para as rotas do caderno da conta, `notebook/records/` para validação, cifra, cota e SQL dos registros e `notebook/live/` para a sala em tempo real. `practice/` guarda versões e respostas de aferições e simulados. |
+| Alterar a leitura pública | Siga a funcionalidade que forma o resultado e depois a visão D1 em `migrations/`. O banco de questões fica em `bank/`, cursos e treinos em `study/`, redação em `writing/` e descoberta em `library/`. As facetas de questões e provas ficam em `bank/facets/`, as da biblioteca em `study/facets/` e as de propostas e modelos em `writing/facets.rs`, e os índices que as sustentam em `migrations/0127_listing.sql`. |
+| Trabalhar no caderno ou nas atividades | Use `notebook/public/` para revisões e pacotes offline, `notebook/sync/` para as rotas do caderno da conta e a conferência da conta esperada pela aba, `notebook/records/` para validação, cifra, cota e SQL dos registros e `notebook/live/` para a sala em tempo real. `practice/` guarda versões e respostas de aferições e simulados. |
 | Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. As regras de categorias, disciplinas e etapas ficam em `editor/curriculum/`, os ícones em `editor/icon/` e as guardas de vínculo em `editor/relations/`. |
 | Ocultar ou reabrir uma seção do site | A chave e o caminho de cada leitura pública ficam em `sections/section.rs`, a camada que responde `SECTION_HIDDEN` em `sections/guard.rs`, a tabela `site_sections` em `migrations/0124_sections.sql` e as rotas `/api/sections` e `/api/admin/sections` em `sections/http.rs`. A busca, o inventário e o painel leem a visibilidade em `library/`. |
 | Alterar mídia ou transferência do acervo | Use `media/` para a entrega pública, `editor/media/` para o ciclo de vida dos objetos e `archive/` para o manifesto, o planejamento de volumes e a restauração. A execução de uma importação, com categorias provisórias e ícones, fica em `archive/intake/`. |
@@ -59,6 +59,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0124_sections.sql](../../services/backend/migrations/0124_sections.sql) — Cria `site_sections` com as seis chaves de seção aceitas por CHECK, a visibilidade e o horário da mudança, e semeia todas as seções como visíveis.
   - [0125_notebook.sql](../../services/backend/migrations/0125_notebook.sql) — Cria `student_notebook` com conteúdo cifrado, versão, posição e exclusão por conta, os índices de cursor e de exclusões antigas e `student_notebook_usage` com a posição e os totais mantidos por gatilhos, tudo removido em cascata com a conta.
   - [0126_vault_removal.sql](../../services/backend/migrations/0126_vault_removal.sql) — Apaga de forma definitiva as tabelas `vaults`, `vault_devices` e `vault_records` e o índice `atlas_sync_sequence` da antiga sincronização por frase.
+  - [0127_listing.sql](../../services/backend/migrations/0127_listing.sql) — Indexa as provas pelo ano e pelo título nos dois sentidos, cobrindo as colunas das facetas, e as propostas verificadas e os modelos para a ordem crescente e para a banca escrita, de modo que listas, facetas e o filtro `boards` não varrem as tabelas.
 
 </details>
 
@@ -66,7 +67,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 <summary>Aplicação, infraestrutura e transporte</summary>
 
 - `src/`
-  - [lib.rs](../../services/backend/src/lib.rs) — Expõe aplicação, domínios, infraestrutura e transporte, e registra os testes editoriais e de categorias que usam funções internas da crate.
+  - [lib.rs](../../services/backend/src/lib.rs) — Expõe aplicação, domínios, infraestrutura e transporte, e registra os testes editoriais, de categorias e das listagens que usam funções internas da crate.
   - `application/`
     - [events.rs](../../services/backend/src/application/events.rs) — Recebe eventos HTTP, despacha o roteador e executa as limpezas agendadas de mídia, contadores e exclusões antigas do caderno, com registro restrito de falhas.
     - [mod.rs](../../services/backend/src/application/mod.rs) — Conecta os eventos do Worker e disponibiliza o construtor do roteador da aplicação.
@@ -78,10 +79,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [verify.rs](../../services/backend/src/contracts/generator/verify.rs) — Confere as operações permitidas e exige que os esquemas sejam públicos e alcançáveis a partir das rotas.
     - `bank/`
       - [mod.rs](../../services/backend/src/contracts/bank/mod.rs) — Agrega operações e modelos do banco de questões e de provas.
-      - [exams.rs](../../services/backend/src/contracts/bank/exams.rs) — Especifica a listagem de provas e a leitura de um caderno com suas questões.
+      - [exams.rs](../../services/backend/src/contracts/bank/exams.rs) — Especifica a listagem de provas com as facetas `ExamFacets` e a leitura de um caderno com suas questões.
       - [questions.rs](../../services/backend/src/contracts/bank/questions.rs) — Define o cartão e o detalhe público de uma questão.
       - [components.rs](../../services/backend/src/contracts/bank/components.rs) — Descreve filtros, inclusive nome, ícone e categoria das áreas e dos assuntos, alternativas e partes da resolução.
-      - [routes.rs](../../services/backend/src/contracts/bank/routes.rs) — Documenta os filtros, a paginação e a leitura de questões por ocorrência em caderno.
+      - [routes.rs](../../services/backend/src/contracts/bank/routes.rs) — Documenta os filtros, a paginação, a ordem `sort` das provas e a leitura de questões por ocorrência em caderno.
     - `catalog/`
       - [mod.rs](../../services/backend/src/contracts/catalog/mod.rs) — Registra os modelos e operações de descoberta do acervo.
       - [models.rs](../../services/backend/src/contracts/catalog/models.rs) — Define saúde, instituições, assuntos com a categoria, anos e totais por área com nome e ícone.
@@ -97,7 +98,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [operation.rs](../../services/backend/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada, dispensa a sessão em saúde e seções e documenta `SECTION_HIDDEN` no 404 das leituras de seções ocultáveis.
       - `operations/`
         - [mod.rs](../../services/backend/src/contracts/common/operations/mod.rs) — Expõe os formatos compartilhados de requisição e parâmetros.
-        - [parameters.rs](../../services/backend/src/contracts/common/operations/parameters.rs) — Define consulta, filtros e paginação da coleção.
+        - [parameters.rs](../../services/backend/src/contracts/common/operations/parameters.rs) — Define consulta, filtros, paginação e a ordem `sort` por ano das coleções.
         - [requests.rs](../../services/backend/src/contracts/common/operations/requests.rs) — Compõe as operações de leitura e envio de JSON e suas respostas.
     - `media/`
       - [mod.rs](../../services/backend/src/contracts/media/mod.rs) — Conecta a documentação da mídia e da própria referência OpenAPI ao documento público.
@@ -113,7 +114,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `publication/`
         - [mod.rs](../../services/backend/src/contracts/reading/publication/mod.rs) — Agrega as rotas e os esquemas de leitura e treinamento.
         - [documents.rs](../../services/backend/src/contracts/reading/publication/documents.rs) — Define os blocos de conteúdo e as referências de mídia.
-        - [models.rs](../../services/backend/src/contracts/reading/publication/models.rs) — Define aula, curso com ícone e categoria, etapa, facetas da biblioteca e vizinhos da leitura.
+        - [models.rs](../../services/backend/src/contracts/reading/publication/models.rs) — Define aula, curso com ícone, categoria e minutos de leitura, etapa, facetas da biblioteca e vizinhos da leitura.
         - [routes.rs](../../services/backend/src/contracts/reading/publication/routes.rs) — Documenta catálogos de aulas e estratégias, endereços de leitura, cursos, trilhas e treino surpresa.
         - [training.rs](../../services/backend/src/contracts/reading/publication/training.rs) — Descreve os totais, o ícone e a categoria de uma trilha, suas etapas e as referências a aulas, questões e redações.
       - `supplement/`
@@ -122,13 +123,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [guides.rs](../../services/backend/src/contracts/reading/supplement/guides.rs) — Define os guias, as fórmulas e as explicações de conceitos.
         - [summary.rs](../../services/backend/src/contracts/reading/supplement/summary.rs) — Compõe o documento que reúne os suplementos de uma aula.
     - `types/`
-      - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro, do próprio documento OpenAPI e das categorias.
+      - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro, do próprio documento OpenAPI, das categorias e das facetas.
       - [category.rs](../../services/backend/src/contracts/types/category.rs) — Define `Icon` com as 26 chaves predefinidas ou a imagem própria, o resumo `Category` e a faceta `AreaFacet` da biblioteca.
+      - [facets.rs](../../services/backend/src/contracts/types/facets.rs) — Define os itens de faceta por instituição, ano, valor e tipo e os grupos `ExamFacets`, `EssayFacets` e `ModelFacets` das listagens.
       - [records.rs](../../services/backend/src/contracts/types/records.rs) — Reúne esquemas reutilizáveis de campos, paginação e referências opcionais.
     - `writing/`
       - [mod.rs](../../services/backend/src/contracts/writing/mod.rs) — Liga rotas e modelos públicos do catálogo de redação.
-      - [models.rs](../../services/backend/src/contracts/writing/models.rs) — Define propostas, modelos, repertórios, textos de apoio e totais da biblioteca.
-      - [routes.rs](../../services/backend/src/contracts/writing/routes.rs) — Documenta filtros de redação, leitura de cada coleção e a consulta da biblioteca.
+      - [models.rs](../../services/backend/src/contracts/writing/models.rs) — Define propostas, modelos, repertórios, textos de apoio, totais da biblioteca e as páginas de propostas e modelos com facetas.
+      - [routes.rs](../../services/backend/src/contracts/writing/routes.rs) — Documenta filtros de redação, a ordem `sort` de propostas e modelos, a leitura de cada coleção e a consulta da biblioteca.
   - `platform/`
     - [mod.rs](../../services/backend/src/platform/mod.rs) — Expõe persistência e liga os módulos de criptografia, monitoramento e compatibilidade HTTP.
     - `crypto/`
@@ -150,7 +152,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/src/transport/documentation/mod.rs) — Exporta a rota da referência compilada para o roteador da aplicação.
       - [route.rs](../../services/backend/src/transport/documentation/route.rs) — Entrega o JSON OpenAPI incorporado no Worker sem gerar ou buscar o documento a cada requisição.
     - `request/`
-      - [body.rs](../../services/backend/src/transport/request/body.rs) — Lê campos, cabeçalhos, identificadores, JSON e multipart com validação e limites de tamanho.
+      - [body.rs](../../services/backend/src/transport/request/body.rs) — Lê campos, cabeçalhos, identificadores, parâmetros repetidos, JSON e multipart com validação e limites de tamanho.
       - [mod.rs](../../services/backend/src/transport/request/mod.rs) — Expõe os validadores de requisição e separa o tratamento de corpo dos parâmetros de consulta.
       - [params.rs](../../services/backend/src/transport/request/params.rs) — Interpreta filtros repetidos e listas, valida inteiros e aplica a paginação pública.
     - `response/`
@@ -212,11 +214,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [plan.rs](../../services/backend/src/features/archive/store/plan.rs) — Percorre as seções escolhidas, ordena os volumes e soma os registros de cada seção.
     - `bank/`
       - [mod.rs](../../services/backend/src/features/bank/mod.rs) — Registra as rotas públicas de listagem e detalhe de questões e provas.
+      - `facets/`
+        - [exams.rs](../../services/backend/src/features/bank/facets/exams.rs) — Conta as provas listadas, sem os cadernos complementares ocultos, por instituição, inclusive as associadas, ano, fase e tipo, lendo os índices de cobertura das provas.
+        - [mod.rs](../../services/backend/src/features/bank/facets/mod.rs) — Expõe as facetas do banco de questões e da listagem de provas.
+        - [questions.rs](../../services/backend/src/features/bank/facets/questions.rs) — Agrupa as questões verificadas antes de consultar bancas, assuntos e fases para montar os filtros do banco, com nome e ícone das categorias nas áreas e nos assuntos.
       - `listing/`
         - [cards.rs](../../services/backend/src/features/bank/listing/cards.rs) — Filtra questões verificadas, conta os resultados e seleciona a página antes de montar os cartões.
-        - [exams.rs](../../services/backend/src/features/bank/listing/exams.rs) — Lista provas e lê a edição e os membros do caderno no mesmo lote, aplicando os números e códigos da edição.
-        - [facets.rs](../../services/backend/src/features/bank/listing/facets.rs) — Agrupa as questões verificadas antes de consultar bancas, assuntos e fases para montar os filtros do banco, com nome e ícone das categorias nas áreas e nos assuntos.
-        - [mod.rs](../../services/backend/src/features/bank/listing/mod.rs) — Reúne cartões, provas, filtros agregados e busca sob a interface de listagem do banco.
+        - [exams.rs](../../services/backend/src/features/bank/listing/exams.rs) — Lista provas na ordem pedida em `sort`, acrescenta as facetas à listagem e lê a edição e os membros do caderno no mesmo lote, aplicando os números e códigos da edição.
+          - [mod.rs](../../services/backend/src/features/bank/listing/mod.rs) — Reúne cartões, provas e busca sob a interface de listagem do banco.
         - [search.rs](../../services/backend/src/features/bank/listing/search.rs) — Reconhece bancas e anos na busca de provas e vincula os filtros ao inventário de edições.
       - `metadata/`
         - [mod.rs](../../services/backend/src/features/bank/metadata/mod.rs) — Disponibiliza ao banco os dois contratos de projeção pública de metadados.
@@ -341,7 +346,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [message.rs](../../services/backend/src/features/notebook/live/message.rs) — Define o participante guardado na conexão, o aviso `changed`, o batimento, o limite de 10 conexões e as decisões de envio, silêncio ou encerramento.
         - [mod.rs](../../services/backend/src/features/notebook/live/mod.rs) — Registra `/api/notebook/live`, valida o identificador da aba e avisa ou fecha a sala da conta em segundo plano.
         - [room.rs](../../services/backend/src/features/notebook/live/room.rs) — Implementa o Durable Object `NotebookRoom` com WebSockets hibernáveis, resposta automática ao batimento, repasse do cursor e alarme de vencimento da sessão.
-        - [socket.rs](../../services/backend/src/features/notebook/live/socket.rs) — Confere sessão completa, pedido de WebSocket e origem antes de entregar a conexão à sala da conta.
+        - [socket.rs](../../services/backend/src/features/notebook/live/socket.rs) — Confere sessão completa, pedido de WebSocket, origem e a conta esperada no cabeçalho `X-Atlas-Student` e no parâmetro `student` antes de entregar a conexão à sala da conta.
       - `public/`
         - [mod.rs](../../services/backend/src/features/notebook/public/mod.rs) — Registra as rotas públicas de revisões e pacotes de leitura offline para o caderno.
         - [packages.rs](../../services/backend/src/features/notebook/public/packages.rs) — Lista as aulas disponíveis offline e reúne material de leitura e exercícios publicados em um pacote.
@@ -353,7 +358,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [store.rs](../../services/backend/src/features/notebook/records/store.rs) — Grava o lote com controle de versão e posição, confere a cota no mesmo lote D1, lê as mudanças pelo cursor, apaga o caderno com exclusões e limpa as exclusões antigas.
       - `sync/`
         - [erase.rs](../../services/backend/src/features/notebook/sync/erase.rs) — Atende `DELETE /api/notebook` com origem e sessão e avisa os outros aparelhos.
-        - [mod.rs](../../services/backend/src/features/notebook/sync/mod.rs) — Registra as rotas de mudanças, exige sessão completa com `SESSION_REQUIRED` e marca as respostas como privadas.
+        - [mod.rs](../../services/backend/src/features/notebook/sync/mod.rs) — Registra as rotas de mudanças, exige sessão completa com `SESSION_REQUIRED`, recusa com `OWNER_MISMATCH` a conta esperada que difere da sessão e marca as respostas como privadas.
         - [pull.rs](../../services/backend/src/features/notebook/sync/pull.rs) — Lê uma página de mudanças a partir do cursor, abre o conteúdo e limita a página por quantidade e bytes.
         - [push.rs](../../services/backend/src/features/notebook/sync/push.rs) — Valida origem, JSON e sessão, cifra o lote, separa gravados e conflitos, confirma repetições e avisa a sala.
     - `practice/`
@@ -378,10 +383,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/src/features/study/mod.rs) — Registra biblioteca de aulas e estratégias, detalhes de curso, treinos e treino surpresa.
       - `facets/`
         - [mod.rs](../../services/backend/src/features/study/facets/mod.rs) — Expõe os filtros da biblioteca de aulas e estratégias.
-        - [totals.rs](../../services/backend/src/features/study/facets/totals.rs) — Conta aulas publicadas por categoria, formato e curso, com nome e ícone da categoria e ícone de cada curso.
+        - [totals.rs](../../services/backend/src/features/study/facets/totals.rs) — Conta aulas publicadas por categoria, formato e curso, com nome e ícone da categoria, ícone de cada curso e a soma dos minutos de leitura.
       - `reading/`
         - [cards.rs](../../services/backend/src/features/study/reading/cards.rs) — Filtra cartões de aulas publicadas, delimita estratégias e calcula a sequência própria delas.
-        - [courses.rs](../../services/backend/src/features/study/reading/courses.rs) — Consulta o curso com ícone e categoria, as aulas dos módulos e vínculos editoriais e calcula vizinhos da etapa ou dos complementos. A rota pública não entrega o curso das estratégias, que pertencem aos treinos.
+        - [courses.rs](../../services/backend/src/features/study/reading/courses.rs) — Consulta o curso com ícone e categoria, as aulas dos módulos e vínculos editoriais, soma os minutos de leitura das aulas listadas e calcula vizinhos da etapa ou dos complementos. A rota pública não entrega o curso das estratégias, que pertencem aos treinos.
         - [lessons.rs](../../services/backend/src/features/study/reading/lessons.rs) — Resolve aula por endereço ou ID e junta suplemento público, navegação de curso e mídias. As rotas de aulas não abrem estratégias e as de estratégias não abrem aulas.
         - [mod.rs](../../services/backend/src/features/study/reading/mod.rs) — Expõe seleção de aulas, montagem de curso e agrupamento de etapas, com o contrato de vizinhos da leitura.
         - [stages.rs](../../services/backend/src/features/study/reading/stages.rs) — Distribui cartões pelas etapas conforme a ordem curricular, preservando a ordem e as aulas complementares.
@@ -390,9 +395,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [schedule.rs](../../services/backend/src/features/study/training/schedule.rs) — Combina aulas-base da etapa com atividades persistidas e fornece a ordem de apresentação.
         - [tracks.rs](../../services/backend/src/features/study/training/tracks.rs) — Consulta trilhas e etapas, calcula atividades e seleciona itens publicados para o treino surpresa.
     - `writing/`
-      - [collection.rs](../../services/backend/src/features/writing/collection.rs) — Mapeia cada coleção de redação a sua projeção e aos filtros de catálogo suportados.
+      - [collection.rs](../../services/backend/src/features/writing/collection.rs) — Mapeia cada coleção de redação a sua projeção, aos filtros de catálogo suportados, à ordem `sort` e às facetas.
+      - [facets.rs](../../services/backend/src/features/writing/facets.rs) — Conta as propostas verificadas por instituição e ano e os modelos por banca escrita, instituição e ano.
       - [mod.rs](../../services/backend/src/features/writing/mod.rs) — Registra propostas, modelos, repertórios e o resumo público da biblioteca de redações.
-      - [works.rs](../../services/backend/src/features/writing/works.rs) — Monta listas e detalhes das coleções e lê totais e itens recentes da oficina em um lote. Só entrega o contexto de propostas verificadas.
+      - [works.rs](../../services/backend/src/features/writing/works.rs) — Monta listas, com as facetas de propostas e modelos, e detalhes das coleções e lê totais e itens recentes da oficina em um lote. Só entrega o contexto de propostas verificadas.
 
 </details>
 
@@ -463,6 +469,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [access.rs](../../services/backend/tests/http/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem nas gravações, pede WebSocket na rota em tempo real e confere o cache privado.
       - [erase.rs](../../services/backend/tests/http/notebook/erase.rs) — Apaga o caderno de uma conta, recebe as exclusões pelo cursor, recusa a versão antiga e preserva o caderno de outra conta.
       - [mod.rs](../../services/backend/tests/http/notebook/mod.rs) — Monta as três contas de teste e os auxiliares de leitura, envio e erro dos cenários do caderno.
+      - [owner.rs](../../services/backend/tests/http/notebook/owner.rs) — Recusa com `409 OWNER_MISMATCH` a leitura, o envio e a exclusão quando `X-Atlas-Student` traz outra conta ou vem vazio, sem alterar o caderno, e aceita a conta da sessão.
       - [records.rs](../../services/backend/tests/http/notebook/records.rs) — Grava e lê registros cifrados, isola as contas, devolve conflitos, confirma repetições, pagina e recusa lotes, registros e parâmetros acima dos limites.
     - `profile/`
       - [mod.rs](../../services/backend/tests/http/profile/mod.rs) — Valida a privacidade dos nomes e as exigências de origem e sessão completa.
@@ -492,6 +499,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [LICENSE](../../services/backend/tests/http/openapi/contract/LICENSE) — Preserva a licença Apache do metaesquema fornecido pela OpenAPI Initiative.
       - `samples/`
         - [assessment.rs](../../services/backend/tests/http/openapi/samples/assessment.rs) — Confere a submissão válida e inválida de respostas e a correção devolvida ao estudante.
+        - [facets.rs](../../services/backend/tests/http/openapi/samples/facets.rs) — Valida contra o OpenAPI as facetas e a ordem `sort` de provas, propostas e modelos, confere as contagens sobre todo o acervo e os minutos de leitura do curso e da biblioteca.
         - [listing.rs](../../services/backend/tests/http/openapi/samples/listing.rs) — Compara a visibilidade das seções, listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
         - [media.rs](../../services/backend/tests/http/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
         - [mod.rs](../../services/backend/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
@@ -516,10 +524,16 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
       - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de leitura de JSON e escrita nas rotas HTTP.
+  - `listing/`
+    - [courses.rs](../../services/backend/tests/listing/courses.rs) — Confere a soma dos minutos das aulas publicadas nos cursos da biblioteca e das estratégias, o zero sem tempo informado e a soma do detalhe do curso.
+    - [exams.rs](../../services/backend/tests/listing/exams.rs) — Conta as provas por instituição, inclusive a associada, ano, fase e tipo sem o caderno complementar oculto e confere a ordem `sort`.
+    - [mod.rs](../../services/backend/tests/listing/mod.rs) — Aplica as migrações em SQLite, lê linhas no formato das projeções e resume cada faceta como valor e contagem.
+    - [plans.rs](../../services/backend/tests/listing/plans.rs) — Confere com `EXPLAIN QUERY PLAN` que as facetas e as listas ordenadas leem índices, sem varrer provas, propostas, modelos e questões.
+    - [writing.rs](../../services/backend/tests/listing/writing.rs) — Conta só as propostas verificadas e os modelos por banca, instituição e ano e confere a ordem crescente de propostas e modelos.
   - `monitoring/`
-    - [incidents.rs](../../services/backend/tests/monitoring/incidents.rs) — Confere que a emissão é opcional e que falhas HTTP e de manutenção contêm apenas os campos esperados.
+    - [incidents.rs](../../services/backend/tests/monitoring/incidents.rs) — Confere que a emissão é opcional e que falhas HTTP e de manutenção contêm apenas os campos esperados, sem endereços nem parâmetros da requisição.
   - `notebook/`
-    - [changes.rs](../../services/backend/tests/notebook/changes.rs) — Confere a validação dos registros e dos lotes, a cifra presa à conta e ao registro e a recusa de chaves inválidas.
+    - [changes.rs](../../services/backend/tests/notebook/changes.rs) — Confere a validação dos registros e dos lotes, a cifra presa à conta e ao registro, a recusa de chaves inválidas e a recusa da conta esperada diferente, vazia ou repetida com valores distintos.
     - [live.rs](../../services/backend/tests/notebook/live.rs) — Confere o aviso sem conteúdo, o silêncio na aba de origem, o encerramento de sessões vencidas, o batimento e o identificador da aba.
     - [mod.rs](../../services/backend/tests/notebook/mod.rs) — Reúne os testes internos do caderno da conta com uma chave de teste fixa.
     - [receipt.rs](../../services/backend/tests/notebook/receipt.rs) — Separa gravados e conflitos, confirma repetições, pagina por cursor e por bytes e valida o cursor.

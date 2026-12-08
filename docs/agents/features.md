@@ -67,6 +67,11 @@ A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend 
 - [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
 - [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
+Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. Use esse total nas linhas, nos cartões e na abertura do curso, em vez de somar de novo no navegador.
+
+- [Filtros e minutos da biblioteca](../../services/backend/src/features/study/facets/totals.rs)
+- [Minutos no SQL da biblioteca](../../services/backend/tests/listing/courses.rs)
+
 O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, abre com a caixa da aula, que traz as ferramentas de leitura e a sequência de modos, apresenta cada modo em caixas numeradas pela mesma lista do sumário (`contents/entries.ts` e `boxes/numbers.ts`) e troca de modo pelo histórico do navegador, sem recarregar a página. Todos os modos terminam nas caixas de fontes e de anotações e no bloco **Ao terminar**, que reúne o resumo da leitura e da verificação, a conclusão e um único próximo passo calculado em `completion/next.ts`. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
 
 | Modo | Caminho e condições | Referências |
@@ -119,9 +124,18 @@ A lista de provas permite consultar bancas e edições e abrir um caderno com su
 - [Listagem e leitura no backend](../../services/backend/src/features/bank/)
 - [Ocorrências em cadernos](../../services/backend/migrations/0104_membership.sql)
 
+A listagem de provas devolve `facets` com instituições, anos, fases e tipos contados sobre todo o acervo listado, sem os cadernos complementares ocultos e sem depender dos filtros da página. Ela também aceita `sort=oldest`. Monte os filtros de `/provas` com esses grupos, sem amostras da listagem. Os índices de `0127_listing.sql` mantêm a contagem e as duas ordens fora de varreduras completas.
+
+- [Facetas de provas](../../services/backend/src/features/bank/facets/exams.rs)
+- [Ordem e listagem de provas](../../services/backend/src/features/bank/listing/exams.rs)
+- [Índices das listagens](../../services/backend/migrations/0127_listing.sql)
+
 Verificação direcionada. Confira o gabarito e a numeração por caderno, a escolha de fase e o contexto ao seguir os links do inventário.
 
 - [Teste de ocorrências em cadernos de prova](../../services/backend/tests/database/catalog/members.rs)
+- [Facetas e ordem das provas em SQLite](../../services/backend/tests/listing/exams.rs)
+- [Planos de consulta das listagens](../../services/backend/tests/listing/plans.rs)
+- [Facetas e ordem contra o OpenAPI](../../services/backend/tests/http/openapi/samples/facets.rs)
 - [Navegação por caderno](../../services/frontend/tests/practice/bank/booklet.test.ts)
 - [Filtro no navegador](../../tests/suites/features/practice/catalog/bank.spec.ts)
 - [Limpeza e largura dos filtros](../../tests/suites/features/practice/catalog/filters.spec.ts)
@@ -160,9 +174,15 @@ A biblioteca de redações reúne propostas, modelos e repertórios. Propostas v
 - [Atividade da oficina de redação](../../services/frontend/src/features/writing/activity/)
 - [Coleções no backend](../../services/backend/src/features/writing/works.rs)
 
+As listagens de propostas e modelos devolvem `facets`: instituições e anos das propostas verificadas e bancas escritas, instituições e anos dos modelos, sempre sobre toda a coleção. As duas aceitam `sort=oldest`, e os repertórios mantêm a ordem pelo nome.
+
+- [Facetas da oficina](../../services/backend/src/features/writing/facets.rs)
+- [Ordem e facetas por coleção](../../services/backend/src/features/writing/collection.rs)
+
 Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura de propostas e redações com o acervo local e o rascunho salvo na atividade da oficina.
 
 - [Filtros de redação](../../services/backend/tests/catalog/boundaries.rs)
+- [Facetas e ordem da oficina em SQLite](../../services/backend/tests/listing/writing.rs)
 - [Oficina no navegador](../../tests/suites/features/practice/writing/workshop.spec.ts)
 - [Linhas da oficina](../../tests/suites/features/practice/writing/library.spec.ts)
 - [Seleção das abas da oficina](../../tests/suites/features/practice/writing/tabs.spec.ts)
@@ -230,6 +250,11 @@ Depois de gravar, o Worker avisa a sala da conta, um Durable Object que mantém 
 - [Troca com a API no navegador](../../services/frontend/src/features/notebook/sync/)
 - [Socket, consulta e fila no navegador](../../services/frontend/src/features/notebook/live/)
 
+Para fechar a janela de uma troca de conta, a aba envia em `X-Atlas-Student` o `id` da sessão que conhece, e a conexão em tempo real envia o mesmo valor no parâmetro `student`, porque o navegador não põe cabeçalhos próprios no WebSocket. O backend compara o valor com a sessão e responde `409 OWNER_MISMATCH` antes de ler, gravar ou chamar a sala. A recusa do WebSocket chega ao navegador como uma conexão que não abriu, então a aba deve consultar a sessão de novo antes de reconectar. As rotas, o cabeçalho e o parâmetro ficam fora do OpenAPI distribuído.
+
+- [Conferência da conta esperada](../../services/backend/src/features/notebook/sync/mod.rs)
+- [Abertura da conexão em tempo real](../../services/backend/src/features/notebook/live/socket.rs)
+
 Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamento entre contas, os conflitos, os limites, a exclusão do caderno e o aviso entre duas abas da mesma conta.
 
 - [Contratos HTTP do caderno](../../services/backend/tests/http/notebook/)
@@ -238,6 +263,7 @@ Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamen
 - [Avisos em tempo real](../../tests/suites/features/notebook/live/rooms.test.ts)
 - [Dois aparelhos no navegador](../../tests/suites/features/notebook/live/devices.spec.ts)
 - [Mesclagem e envio](../../services/frontend/tests/notebook/sync/merge.test.ts)
+- [Conta esperada na conexão em tempo real](../../tests/suites/features/notebook/live/owner.test.ts)
 
 ## Conta do estudante
 

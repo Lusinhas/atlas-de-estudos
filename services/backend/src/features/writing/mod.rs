@@ -1,6 +1,7 @@
 use axum::{Router, routing::get};
 
 mod collection;
+pub(crate) mod facets;
 pub mod works;
 
 pub fn router() -> Router<worker::Env> {

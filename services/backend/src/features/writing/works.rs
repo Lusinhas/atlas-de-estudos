@@ -16,12 +16,16 @@ pub async fn browse(
     OriginalUri(uri): OriginalUri,
     RawQuery(raw): RawQuery,
 ) -> Reply {
+    let db = Store::open(&env)?;
     let p = Params::new(raw.as_deref());
-    Ok(Json(
-        Collection::from_path(uri.path())
-            .list(&Store::open(&env)?, &p, p.page()?)
-            .await?,
-    ))
+    let collection = Collection::from_path(uri.path());
+    let mut answer = collection.list(&db, &p, p.page()?).await?;
+
+    if let Some(sql) = collection.facets() {
+        answer["facets"] = db.one(sql, &[]).await?;
+    }
+
+    Ok(Json(answer))
 }
 
 #[send]

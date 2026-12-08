@@ -1,5 +1,6 @@
 mod access;
 mod erase;
+mod owner;
 mod records;
 
 use serde_json::{Value, json};
@@ -21,6 +22,7 @@ pub(super) fn verify(site: &Site) {
     records::exchange(site, &accounts);
     records::limits(site, &accounts.student);
     erase::wipe(site, &accounts);
+    owner::claims(site, &accounts);
 }
 
 fn accounts(site: &Site) -> Accounts {

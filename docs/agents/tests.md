@@ -94,6 +94,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [menu.spec.ts](../../tests/suites/features/notebook/layout/menu.spec.ts) — Confere o menu de configurações do caderno em cada área, com Voltar ao Atlas e a página aberta, o estado e a exclusão do caderno em Sincronização e a abertura do conteúdo por toda a linha com Remover separado.
       - **live/**
         - [devices.spec.ts](../../tests/suites/features/notebook/live/devices.spec.ts) — Abre dois aparelhos da mesma conta e confere que a anotação criada num e a remoção feita no outro chegam sem recarregar, e que a mudança feita sem conexão sai quando a rede volta.
+        - [owner.test.ts](../../tests/suites/features/notebook/live/owner.test.ts) — Recusa com `409 OWNER_MISMATCH` a abertura do WebSocket quando o cabeçalho `X-Atlas-Student` ou o parâmetro `student` traz outra conta ou vem vazio e aceita a conexão sem conta esperada ou com a conta da sessão.
         - [peers.ts](../../tests/suites/features/notebook/live/peers.ts) — Cria contas e sessões no D1 local, abre WebSockets com cookie e origem, grava registros e espera os avisos de cada conexão.
         - [rooms.test.ts](../../tests/suites/features/notebook/live/rooms.test.ts) — Confere que só as outras abas da mesma conta recebem o aviso, o batimento, a recusa sem sessão, de outra origem ou acima de 10 conexões e o fechamento ao sair da conta.
       - **offline/**
