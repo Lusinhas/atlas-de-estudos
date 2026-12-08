@@ -51,7 +51,7 @@ export function FilterBar(props: FilterBarProps) {
         <SheetOpener id={props.id} count={applied.length} />
         <Clear reset={reset} active={!!applied.length || !!query} />
       </div>
-      <Chips items={applied} />
+      <Chips items={applied} reset={reset} />
       <FilterSheet {...props} base={base} reset={reset} />
       <Kept url={base} names={props.keep ?? []} />
       <span hidden data-filter-total>
