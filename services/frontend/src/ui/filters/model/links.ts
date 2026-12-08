@@ -27,10 +27,11 @@ export function without(url: URL, name: string, value?: string) {
   return rewrite(url, name, kept);
 }
 
-export function cleared(url: URL, names: string[]) {
+export function cleared(url: URL, names: string[], kept: string[] = []) {
   const target = new URL(url);
+  const removed = ["busca", "pagina", ...names].filter((name) => !kept.includes(name));
 
-  for (const name of ["busca", "pagina", ...names]) {
+  for (const name of removed) {
     target.searchParams.delete(name);
   }
 
