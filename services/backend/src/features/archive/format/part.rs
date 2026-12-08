@@ -2,6 +2,9 @@ use serde_json::json;
 
 use super::{Manifest, Table, member_size};
 
+pub(crate) const ROWS: usize = 64;
+pub(crate) const BYTES: usize = 8 * 1024 * 1024;
+
 pub struct Part {
     start: usize,
     pub count: usize,
@@ -21,8 +24,8 @@ impl Part {
 
     pub fn split_before(&self, row_bytes: usize) -> bool {
         self.count > 0
-            && (self.count >= 64
-                || self.json_bytes + self.media_bytes + row_bytes > 8 * 1024 * 1024)
+            && (self.count >= ROWS
+                || self.json_bytes + self.media_bytes + row_bytes > BYTES)
     }
 
     pub fn add(&mut self, length: usize, media: Option<(&str, usize)>) {
