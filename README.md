@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://atlas.lucinhas.workers.dev/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/images/dark.webp">
-      <img src="docs/images/light.webp" width="100%" alt="Página inicial do Atlas de Estudos">
+      <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo/dark.webp">
+      <img src="docs/images/logo/light.webp" width="100%" alt="Atlas de Estudos">
     </picture>
   </a>
 </p>
@@ -48,9 +48,24 @@ Se esta é sua primeira instalação, comece pelo guia local. Quando já consegu
 | [Mapa do código para agentes](docs/agents/README.md) | Para localizar a implementação e os testes de um recurso a partir das árvores comentadas de arquivos. |
 | [Índice da documentação](docs/README.md) | Para navegar pelos guias, pelas instruções para agentes e pelas imagens usadas na documentação. |
 
+## Telas
+
+A página inicial apresenta o acervo e os caminhos de estudo. O tema segue a preferência do sistema, e o painel **Aparência** permite escolher entre claro e escuro.
+
+<table>
+  <tr>
+    <th>Tema claro</th>
+    <th>Tema escuro</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/screens/light.webp" alt="Página inicial do Atlas de Estudos no tema claro"></td>
+    <td><img src="docs/images/screens/dark.webp" alt="Página inicial do Atlas de Estudos no tema escuro"></td>
+  </tr>
+</table>
+
 ## Licença
 
-O código e as ilustrações em traço técnico são distribuídos sob a licença MIT. As fontes e os ícones têm licenças próprias. A capa mostra a página inicial do Atlas.
+O código e as ilustrações em traço técnico são distribuídos sob a licença MIT. As fontes e os ícones têm licenças próprias. A logo da capa usa a marca do Atlas e a fonte Instrument Sans.
 
 - [Créditos e condições de redistribuição do Atlas](docs/guides/licenses.md)
 - [Licença do código](LICENSE)

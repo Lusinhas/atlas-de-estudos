@@ -7,7 +7,7 @@
 
 ## Ilustrações e capa
 
-As ilustrações em traço técnico, como a pilha de livros do Início e os ícones 3D das áreas e das disciplinas, são desenhadas no navegador pelo próprio código do Atlas e seguem a licença MIT. O build não baixa nem distribui ilustrações de terceiros. A capa do README é uma captura da página inicial do Atlas.
+As ilustrações em traço técnico, como a pilha de livros do Início e os ícones 3D das áreas e das disciplinas, são desenhadas no navegador pelo próprio código do Atlas e seguem a licença MIT. O build não baixa nem distribui ilustrações de terceiros. A capa do README é a logo do Atlas, com a marca do site e o nome em Instrument Sans convertidos em imagem. A seção Telas do README mostra capturas da página inicial.
 
 ## Fontes, ícones e bibliotecas
 
