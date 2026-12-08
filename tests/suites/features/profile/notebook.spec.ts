@@ -1,4 +1,4 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { enter, studentSite } from "~/features/identity/fixture";
 import { closeBrowser } from "~/platform/hosting";
 
