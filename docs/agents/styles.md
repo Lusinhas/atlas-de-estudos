@@ -636,7 +636,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 
 - [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D na folha compartilhada, antes dos ícones de categorias e disciplinas.
-- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, amplia o canvas com `image-rendering: pixelated`, envolve a silhueta com o brilho `--glow-title` da área, exceto nas cenas com chão, e revela o canvas com `--duration-slow` depois do primeiro quadro.
+- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área e o tom claro do destaque, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
 
 ### [ui/emblem/](../../services/frontend/src/styles/ui/emblem/)
 

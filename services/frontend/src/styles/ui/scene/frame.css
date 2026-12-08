@@ -1,21 +1,45 @@
 :root {
-  --scene-ink: light-dark(#26324d, #11151c);
-  --scene-white: #f6f8fb;
-  --scene-metal: #8c97ab;
-  --scene-blue: #3d6af0;
-  --scene-sky: #9ab8ff;
-  --scene-navy: #1b2f73;
-  --scene-amber: #f2b84b;
-  --scene-leaf: #4fbf7f;
-  --scene-rose: #f07f93;
+  --scene-paper: light-dark(#fbf8f1, #222428);
+  --scene-wash: light-dark(#e6e1d5, #2e3137);
+  --scene-ink: light-dark(#24262b, #e9e6dc);
+  --scene-area: light-dark(#1f4fd8, #8aa6ff);
+}
+
+:root,
+[data-area] {
+  --scene-tint: color-mix(in srgb, var(--scene-area) 32%, var(--scene-paper));
+}
+
+[data-area="study"] {
+  --scene-area: light-dark(#2348c9, #8aa6ff);
+}
+
+[data-area="questions"] {
+  --scene-area: light-dark(#b8730e, #f0b54a);
+}
+
+[data-area="writing"] {
+  --scene-area: light-dark(#b5326f, #f08fbf);
+}
+
+[data-area="exams"] {
+  --scene-area: light-dark(#1b7f45, #5fd093);
+}
+
+[data-area="training"] {
+  --scene-area: light-dark(#6142c2, #b39dff);
+}
+
+[data-area="notebook"] {
+  --scene-area: light-dark(#4a5a75, #a9b8d0);
 }
 
 .scene {
   display: block;
   flex: 0 1 auto;
-  inline-size: var(--scene-size, calc(var(--space-20) * 3));
+  inline-size: 100%;
   min-inline-size: 0;
-  max-inline-size: 100%;
+  max-inline-size: var(--scene-size, calc(var(--space-20) * 3));
   aspect-ratio: var(--scene-ratio, 1);
   pointer-events: none;
 }
