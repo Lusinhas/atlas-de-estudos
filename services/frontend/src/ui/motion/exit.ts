@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 const pending = new WeakMap<HTMLElement, () => void>();
+const native = "opacity, translate, overlay, display";
 
 export function afterMotion(element: Element, done: () => void) {
   let active = true;
@@ -55,11 +56,15 @@ function markClosing(event: Event) {
   pending.get(popover)?.();
   pending.delete(popover);
 
-  if ((event as ToggleEvent).newState === "closed") {
+  if ((event as ToggleEvent).newState === "closed" && !ownMotion(popover)) {
     popover.dataset.closing = "";
   } else {
     delete popover.dataset.closing;
   }
+}
+
+function ownMotion(popover: HTMLElement) {
+  return getComputedStyle(popover).transitionProperty !== native;
 }
 
 function settleClosing(event: Event) {

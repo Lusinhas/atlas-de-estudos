@@ -65,6 +65,11 @@ dialog[open]::backdrop {
   transition-timing-function: var(--ease-out);
 }
 
+dialog[open][data-closing]::backdrop {
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-in);
+}
+
 @starting-style {
   dialog[open]::backdrop {
     opacity: 0;

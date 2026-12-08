@@ -110,11 +110,7 @@
 }
 
 @media (max-width: 1023px) {
-  .global-search:not(:popover-open) {
-    display: none;
-  }
-
-  .global-search:popover-open {
+  .global-search {
     position: fixed;
     inset: 0 0 auto;
     width: auto;
@@ -123,6 +119,18 @@
     border-bottom: 1px solid var(--line-strong);
     background: var(--surface);
     box-shadow: var(--depth-float);
+    clip-path: inset(0 0 100%);
+    transition:
+      clip-path var(--duration-quick) var(--ease-in),
+      overlay var(--duration-quick) allow-discrete,
+      display var(--duration-quick) allow-discrete;
+  }
+
+  .global-search:not(:popover-open) {
+    display: none;
+  }
+
+  .global-search:popover-open {
     clip-path: inset(0 0 calc(-1 * var(--clip-bleed)));
     transition:
       clip-path var(--duration-base) var(--ease-snap),
@@ -138,6 +146,23 @@
 
   .global-search::backdrop {
     background: var(--backdrop);
+    opacity: 0;
+    transition:
+      opacity var(--duration-quick) var(--ease-in),
+      overlay var(--duration-quick) allow-discrete,
+      display var(--duration-quick) allow-discrete;
+  }
+
+  .global-search:popover-open::backdrop {
+    opacity: 1;
+    transition-duration: var(--duration-base);
+    transition-timing-function: var(--ease-out);
+  }
+
+  @starting-style {
+    .global-search:popover-open::backdrop {
+      opacity: 0;
+    }
   }
 
   .finder {
