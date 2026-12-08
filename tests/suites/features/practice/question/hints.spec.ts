@@ -54,6 +54,10 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
   await expect(notice).toHaveCount(0);
   await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
 
+  await page.reload();
+  await expect(page.getByRole("radio", { name: "Cálculo" })).toBeChecked();
+  await expect(page.getByRole("button", { name: "Salvar motivo" })).toBeDisabled();
+
   await page.goto(address(site, "/caderno/erros"));
 
   const mistake = page.getByRole("article").filter({ hasText: "Questão 1" });

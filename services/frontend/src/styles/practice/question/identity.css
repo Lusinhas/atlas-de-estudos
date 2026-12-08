@@ -18,10 +18,8 @@
 }
 
 .pr-sheet-number > span:first-child {
-  font-size: var(--size-micro);
-  font-weight: var(--weight-strong);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--text-soft);
+  font-size: var(--size-small);
 }
 
 .pr-sheet-number > b {

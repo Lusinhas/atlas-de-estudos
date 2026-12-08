@@ -16,13 +16,11 @@
   width: 100%;
 }
 
+.pr-fold {
+  --panel-open-surface: var(--sunken);
+}
+
 .pr-fold > summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  min-height: 52px;
-  padding: var(--space-2) var(--space-4) var(--space-2) var(--space-5);
   list-style: none;
   cursor: pointer;
   transition: background-color var(--tint-time) var(--ease-out);
@@ -40,13 +38,8 @@
   outline-offset: -2px;
 }
 
-.pr-fold > summary > h2 {
-  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
-  letter-spacing: 0;
-}
-
-.pr-fold[open] > summary {
-  border-bottom: 1px solid var(--line);
+.pr-fold:not([open]) > summary {
+  border-bottom-color: transparent;
 }
 
 .pr-fold > summary > svg {

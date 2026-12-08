@@ -29,7 +29,7 @@ export function Notes({ q, href, compact }: NotesProps) {
 
   return (
     <details className="pr-panel pr-fold disclosure" data-panel-colors open>
-      <PanelSummary>
+      <PanelSummary className="sheet-head">
         <h2>Minhas anotações</h2>
         <Icon name="down" size={16} />
       </PanelSummary>

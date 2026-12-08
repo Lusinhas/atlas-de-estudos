@@ -1,16 +1,18 @@
-import { useRef, useState } from "react";
-import { saveReason } from "~/features/notebook/local";
+import { type Dispatch, type SetStateAction, useEffect, useRef, useState } from "react";
+import { listAttempts, saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
 import { Icon, Toast } from "~/ui/elements";
+import { signedIn } from "~/ui/session";
 
 export function Reason({ id }: { id: string }) {
   const [reason, set] = useState("");
+  const [saved, keep] = useSavedReason(id, set);
   const [notice, show] = useState<{ message: string; tone?: "error" }>();
   const [pending, busy] = useState(false);
   const writing = useRef(false);
 
   async function save() {
-    if (writing.current) {
+    if (writing.current || reason === saved) {
       return;
     }
 
@@ -20,6 +22,7 @@ export function Reason({ id }: { id: string }) {
 
     try {
       await saveReason(id, reason);
+      keep(reason);
       show({ message: "Motivo salvo." });
     } catch {
       show({ message: "Não foi possível salvar o motivo.", tone: "error" });
@@ -56,7 +59,7 @@ export function Reason({ id }: { id: string }) {
             className="button small"
             type="button"
             disabled={!reason}
-            aria-disabled={pending}
+            aria-disabled={pending || reason === saved}
             onClick={save}
           >
             <Icon name="later" size={16} />
@@ -73,4 +76,37 @@ export function Reason({ id }: { id: string }) {
       </fieldset>
     </div>
   );
+}
+
+function useSavedReason(id: string, choose: Dispatch<SetStateAction<string>>) {
+  const [saved, keep] = useState("");
+
+  useEffect(() => {
+    let active = true;
+
+    if (signedIn()) {
+      storedReason(id).then((value) => {
+        if (active && value) {
+          keep(value);
+          choose((current) => current || value);
+        }
+      });
+    }
+
+    return () => {
+      active = false;
+    };
+  }, [id, choose]);
+
+  return [saved, keep] as const;
+}
+
+async function storedReason(id: string) {
+  try {
+    const rows = await listAttempts();
+
+    return rows.find((row) => row.questionId === id)?.reason ?? "";
+  } catch {
+    return "";
+  }
 }
