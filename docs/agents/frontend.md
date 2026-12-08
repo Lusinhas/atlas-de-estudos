@@ -275,7 +275,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e créditos, considerando o estado da conta.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
-- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Renderiza **Sobre o Atlas** com a linha de apresentação e as perguntas frequentes, que oferecem os créditos das ilustrações.
+- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa, com o cabeçalho Sobre o Atlas e uma apresentação curta, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver créditos das artes** na resposta sobre a autoria.
 - [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** com os três registros mais recentes do caderno que têm destino, lidos no navegador depois da hidratação, com esqueleto durante a leitura e um convite ao caderno para quem ainda não registrou nada. Em modo compacto, só aparece quando existem registros.
 - [today.tsx](../../services/frontend/src/features/home/about/today.tsx) — Mostra **Para hoje** com as revisões vencidas e os erros classificados do caderno deste aparelho, contados no navegador; sem nenhum dos dois, não aparece.
 
@@ -283,7 +283,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe o painel de estudo, os caminhos, o cartão de caminho e a apresentação do Atlas.
 
-- [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta o cartão de um caminho: o ícone 3D parado da área, o título, a linha de apoio e a seta, com o cartão inteiro como link.
+- [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta o cartão de um caminho: o ícone parado da área no traço de ícone, o título, a linha de apoio e a seta, com o cartão inteiro como link.
 - [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início de quem já entrou com **O que você quer estudar hoje?**, o convite para entrar quando o acervo exige conta, **Continuar estudando** e **Para hoje**. A busca fica na barra superior.
 - [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Lista os cartões de Aulas, Questões, Simulados, Redações e Treinos em **Comece por um caminho**.
 - [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas com o título “Seu mundo de estudos.”, o marca-texto sob “estudos.”, a descrição, **Explorar aulas** e **Conhecer o Atlas** e a pilha de livros 3D sobre papel pautado, com o cadeado quando o visitante precisa de conta.

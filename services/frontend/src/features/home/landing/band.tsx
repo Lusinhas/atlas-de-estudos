@@ -14,7 +14,7 @@ export function Band({ area, model, title, text, href }: BandProps) {
     <li className="band path" data-area={area}>
       <a className="path-card" href={href}>
         <span className="band-object">
-          <Scene model={model} still size={44} />
+          <Scene model={model} still variant="glyph" size={40} />
         </span>
         <span className="path-copy">
           <strong>{title}</strong>

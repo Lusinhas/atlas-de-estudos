@@ -147,15 +147,15 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
 - [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, **Para hoje**, a coluna das dúvidas e o painel das perguntas frequentes.
-- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Desenha **Continuar estudando** como painel de linhas navegáveis com ícone do tipo, título cortado em uma linha e tipo do registro, além do esqueleto da leitura e do convite do caderno vazio.
+- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Desenha **Continuar estudando** como painel de linhas navegáveis com ícone do tipo, título cortado em uma linha e tipo do registro, além do esqueleto da leitura e do convite do caderno vazio, com o estado vazio no padrão de ícone numa vaga de 40 px à esquerda do texto e da ação.
 - [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** em cartões com ícone, título, contagem destacada e uma linha de apoio, que se erguem ao passar o ponteiro.
-- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Distribui o título "Sobre o Atlas" e sua linha de apresentação, fixos sob a barra, ao lado das perguntas frequentes, com o mesmo alinhamento superior.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Dá à faixa Sobre o Atlas do Início o fundo rebaixado e o respiro e põe a apresentação curta como descrição da caixa única que reúne as perguntas frequentes.
 - [items.css](../../services/frontend/src/styles/home/about/items.css) — Reúne as perguntas frequentes num único painel com linhas de 60 px, ícone discreto que assume a cor de destaque, seta giratória e resposta recuada sobre o fundo rebaixado da pergunta aberta.
 
 ### [home/bands/](../../services/frontend/src/styles/home/bands/)
 
 - [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos.
-- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com ícone 3D sobre o tom da área, título, apoio e seta que avança, com borda e sombra suave ao passar o ponteiro.
+- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com o ícone no traço de ícone, monocromático, numa vaga neutra de 40 px, o título, o apoio e a seta que avança, com borda e sombra.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
@@ -545,7 +545,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo), cabeçalhos de seção e colunas fixas sob `--sticky-top`.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha cortada pelo início.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
-- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Organiza os estados vazios com o ícone numa vaga neutra de 40 px à esquerda, alinhada à primeira linha, e o título, o texto e a ação na coluna da direita, além das linhas de caminhos das páginas de erro, montadas sobre o painel `.board`.
 
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 

@@ -117,7 +117,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `<dialog>`, `.dialog-actions` | Confirmações. A abertura e o fechamento já são animados. |
 | `.menu`, `.menu-label`, `.menu-item` | Menu flutuante da Popover API, como o da conta e o da aparência. |
 | `.next-step` | Último bloco da coluna principal de uma página de detalhe, com o próximo passo. |
-| `.empty` | Estado vazio, com um caminho para continuar. |
+| `.empty` | Estado vazio, com um caminho para continuar: o ícone numa vaga neutra de 40 px à esquerda, alinhada à primeira linha, e o título curto, o texto e a ação na coluna da direita. |
 | `PageHeader` em `~/ui/page` | Cabeçalho de toda página: `eyebrow`, `title`, `description`, `meta`, `actions` e `art` ou `image`. |
 | `Crumb` em `~/ui/page` | Caminho da página, a partir do segundo nível. |
 | `Icon` em `~/ui/elements` | Único componente de ícone, com os nomes do vocabulário de `~/ui/glyphs`. |

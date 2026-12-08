@@ -66,7 +66,9 @@ function Rows({ items }: { items: Item[] }) {
 function Blank() {
   return (
     <div className="resume-empty arrive">
-      <Icon name="notebook" size={20} />
+      <span className="empty-tile" aria-hidden="true">
+        <Icon name="notebook" size={20} />
+      </span>
       <p>
         As aulas que você ler, as questões que responder e as suas anotações aparecem
         aqui para você continuar de onde parou.

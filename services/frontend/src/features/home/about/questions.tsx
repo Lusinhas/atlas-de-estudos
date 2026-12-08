@@ -1,5 +1,4 @@
 import { ButtonLink, Icon } from "~/ui/elements";
-import { illustrationCredit } from "~/ui/media";
 import { type Access, entries } from "./entries";
 
 export function Questions({ access }: { access?: Access }) {
@@ -8,26 +7,15 @@ export function Questions({ access }: { access?: Access }) {
   return (
     <section className="about" aria-labelledby="sobre-o-atlas">
       <div className="wrap faqs">
-        <section className="sheet faq-art" data-area="study">
-          <header className="sheet-head">
-            <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
-            <span className="sheet-label">Acervo e privacidade</span>
-          </header>
-          <div className="sheet-body">
-            <p>
-              De onde vêm as questões, o que fica guardado na sua conta e quem fez cada
-              parte do acervo.
-            </p>
-            <a className="faq-credit" href={illustrationCredit.worksUrl}>
-              <Icon name="license" size={16} />
-              Ver créditos das artes
-            </a>
-          </div>
-        </section>
         <section className="sheet faq-items" data-area="study">
           <header className="sheet-head">
-            <h3>Dúvidas frequentes</h3>
+            <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
+            <span className="sheet-label">Dúvidas frequentes</span>
           </header>
+          <p className="faq-intro">
+            De onde vêm as questões, o que fica guardado na sua conta e quem fez cada
+            parte do acervo.
+          </p>
           {items.map(([icon, title, text, link, href]) => (
             <details key={icon} className="disclosure faq-item">
               <summary>

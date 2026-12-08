@@ -34,8 +34,7 @@
   padding-inline: var(--space-5);
 }
 
-.resume .row-link > .icon:first-child,
-.resume .resume-empty > .icon:first-child {
+.resume .row-link > .icon:first-child {
   color: var(--text-faint);
 }
 
@@ -58,9 +57,19 @@
 
 .resume-empty {
   display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: start;
   justify-items: start;
-  gap: var(--space-3);
-  padding: var(--space-5);
+  gap: var(--space-3) var(--space-4);
+  padding: var(--pad-box);
+}
+
+.resume-empty > :not(.empty-tile) {
+  grid-column: 2;
+}
+
+.resume-empty > .empty-tile {
+  grid-row: span 2;
 }
 
 .resume-empty p {
