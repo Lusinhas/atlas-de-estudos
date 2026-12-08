@@ -58,9 +58,9 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
   await operation.locator(".opblock-summary-control").press("Enter");
   await expect(operation.locator(".opblock-summary-method")).toHaveText("POST");
   await expect(operation.getByRole("heading", { name: "Respostas" })).toBeVisible();
-  await expect(operation.locator(".opblock-control-arrow")).toHaveAttribute(
+  await expect(page.locator(".opblock-tag .expand-operation")).toHaveAttribute(
     "title",
-    "Fechar operação",
+    "Fechar grupo",
   );
   await expect(
     page.getByRole("button", { name: /try it out|execute|authorize/i }),

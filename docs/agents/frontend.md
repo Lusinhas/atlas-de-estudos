@@ -78,7 +78,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra do Atlas, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, no tema que a pessoa escolheu no aparelho.
 - [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria e o tema lido do cookie de aparência.
 - [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, troca as setas pelo desenho de 16 px do Atlas, girado meia volta quando o grupo está aberto, traduz os rótulos e liga o painel **Aparência** da barra.
-- [words.ts](../../services/frontend/src/application/documentation/words.ts) — Traduz para o português os rótulos, os textos de apoio e as dicas fixas do Swagger UI, como **Servidores**, **Esquemas**, **Parâmetros** e **Abrir operação**, e acompanha as partes que o leitor desenha depois, sem tocar nos nomes dos esquemas nem nos exemplos.
+- [words.ts](../../services/frontend/src/application/documentation/words.ts) — Traduz para o português os rótulos, os textos de apoio e as dicas fixas do Swagger UI, como **Servidores**, **Esquemas**, **Parâmetros** e **Abrir grupo**, e acompanha as partes que o leitor desenha depois, sem tocar nos nomes dos esquemas nem nos exemplos.
 
 **[application/routing/](../../services/frontend/src/application/routing/)**
 

@@ -8,7 +8,7 @@ test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
   await tag.locator(".opblock-tag button").press("Enter");
   const operation = tag.locator(".opblock").first();
   await operation.locator(".opblock-summary-control").press("Enter");
-  await expect(operation.getByLabel("Media Type").first()).toBeVisible();
+  await expect(operation.getByLabel("Tipo de mídia").first()).toBeVisible();
 
   const arrows = await page.locator("#swagger-ui svg.arrow").evaluateAll((icons) =>
     icons.map((icon) => {

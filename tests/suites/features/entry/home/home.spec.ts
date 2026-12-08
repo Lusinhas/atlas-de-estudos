@@ -105,7 +105,9 @@ test.describe("instalação de acesso protegido", () => {
 
       const offsets = await card.evaluate((node) => {
         const bounds = node.getBoundingClientRect();
-        return [bounds.top, innerWidth - bounds.right];
+        const bar =
+          document.querySelector(".mast")?.getBoundingClientRect().bottom ?? 0;
+        return [bounds.top - bar, innerWidth - bounds.right];
       });
       expect(Math.min(...offsets)).toBeGreaterThanOrEqual(0);
       expect(Math.max(...offsets)).toBeLessThanOrEqual(32);

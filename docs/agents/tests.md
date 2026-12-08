@@ -160,7 +160,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [presentation.spec.ts](../../tests/suites/features/recovery/presentation.spec.ts) — Distingue falha temporária de link vencido e verifica ações, estado do formulário e dica da senha.
 
     - **search/**
-      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita o teclado, as respostas concorrentes e o texto digitado antes de carregar o cabeçalho, abrindo antes a folha da busca quando o campo fica recolhido. Antes de decidir se abre a folha da busca no celular, espera a saída da folha terminar.
+      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita o teclado, as respostas concorrentes e o texto digitado antes de carregar o cabeçalho, abrindo antes a folha da busca quando o campo fica recolhido. Antes de decidir se abre a folha da busca no celular, espera a saída da folha terminar. No celular, confere que Escape com o campo vazio fecha a folha e que, com texto, fecha primeiro a lista e depois a folha, sem apagar o termo.
       - [results.spec.ts](../../tests/suites/features/search/results.spec.ts) — Confere os grupos de resultados sem campo de busca na página, com o tipo e o contexto em partes separadas e a ordem do teclado, o filtro de tipo com as contagens e o termo conservado, os atalhos sem resultados e o convite sem termo, que leva o foco à busca do topo.
 
     - **study/**

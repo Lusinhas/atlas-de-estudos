@@ -30,8 +30,8 @@ const labels = new Map<string, string>(
     "Failed to load API definition.": "Não foi possível carregar a definição da API.",
     "No operations defined in spec!": "A especificação não define operações.",
     "Filter by tag or path": "Filtrar por tag ou caminho",
-    "Expand operation": "Abrir operação",
-    "Collapse operation": "Fechar operação",
+    "Expand operation": "Abrir grupo",
+    "Collapse operation": "Fechar grupo",
     "Copy path to clipboard": "Copiar o caminho",
   }),
 );

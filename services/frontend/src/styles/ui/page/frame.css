@@ -130,7 +130,7 @@
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 359px) {
   .crumb:has(> :nth-child(5))::before {
     content: "…";
     flex: none;
