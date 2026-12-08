@@ -41,8 +41,4 @@ export function longList(facet: Facet) {
   return (facet.options?.length ?? 0) > 8;
 }
 
-const counts = new Intl.NumberFormat("pt-BR");
-
-export function formatCount(count: number) {
-  return counts.format(count);
-}
+export { formatCount } from "~/ui/count";

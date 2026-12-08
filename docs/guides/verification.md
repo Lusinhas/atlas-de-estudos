@@ -7,8 +7,8 @@ Este guia é para quem muda o código do Atlas. Ele explica como rodar os testes
 1. Prepare as ferramentas, uma vez por computador:
 
    ```sh
-   make chromium
-   make install-deny
+   make install PART=chromium
+   make install PART=deny
    ```
 
    O primeiro comando baixa o Chromium usado nos testes de navegador. O segundo instala a versão fixa do cargo-deny, que confere as dependências Rust. Num Linux sem as bibliotecas de sistema do navegador, troque o primeiro por:
@@ -35,21 +35,23 @@ Este guia é para quem muda o código do Atlas. Ele explica como rodar os testes
 
 ## Quero rodar só uma parte
 
+Os comandos `make install`, `make build`, `make check`, `make test` e `make probe` aceitam `PART="…"` com uma ou mais partes, na ordem dada. Sem `PART`, cada um roda as partes padrão listadas em `make help`.
+
 | Quero… | Comando |
 | --- | --- |
-| Conferir se cada arquivo do projeto aparece no mapa para agentes | `make check-docs` |
-| Conferir a organização dos módulos e o espaçamento do código | `make check-tree`, `make check-space` |
-| Conferir a formatação e rodar o Clippy no código nativo e no WebAssembly | `make check-rust` |
-| Conferir avisos, licenças, versões e origens das bibliotecas Rust | `make check-deny` |
-| Conferir o Biome e os tipos do TypeScript | `make check-ts` |
-| Rodar os testes Rust de domínio e migrações e os testes Bun do frontend | `make test-unit` |
-| Testar a API por HTTP, com os Workers já compilados | `make test-http` |
-| Testar a interface no Chromium, com os Workers já compilados | `make test-browser` |
+| Conferir se cada arquivo do projeto aparece no mapa para agentes | `make check PART=docs` |
+| Conferir a organização dos módulos e o espaçamento do código | `make check PART="tree space"` |
+| Conferir a formatação e rodar o Clippy no código nativo e no WebAssembly | `make check PART=rust` |
+| Conferir avisos, licenças, versões e origens das bibliotecas Rust | `make check PART=deny` |
+| Conferir o Biome e os tipos do TypeScript | `make check PART=ts` |
+| Rodar os testes Rust de domínio e migrações e os testes Bun do frontend | `make test PART="rust frontend"` |
+| Testar a API por HTTP contra os Workers, compilando antes; `HTTP_THREADS` limita os cenários em paralelo (2 por padrão) | `make test PART=http` |
+| Testar a interface no Chromium, com os Workers já compilados | `make test PART=browser` |
 | Testar só um tamanho de tela | `bun run --cwd tests browser --project=celular` ou `--project=computador` |
-| Testar a ordem de publicação, os bindings e a parada depois de uma falha | `make test-operations` |
-| Exportar, restaurar e conferir um acervo de teste em dois ambientes locais | `make test-recovery` |
-| Conferir a sintaxe dos fluxos do GitHub Actions, com o actionlint instalado | `make check-workflows` |
-| Consultar os avisos de segurança das dependências, com o cargo-audit instalado | `make audit` |
+| Testar a ordem de publicação, os bindings e a parada depois de uma falha | `make test PART=operations` |
+| Exportar, restaurar e conferir um acervo de teste em dois ambientes locais | `make test PART=recovery` |
+| Conferir a sintaxe dos fluxos do GitHub Actions, com o actionlint instalado | `make check PART=workflows` |
+| Consultar os avisos de segurança das dependências, com o cargo-audit instalado | `make check PART=audit` |
 
 O teste de recuperação de senha usa o programa `openssl` para criar um certificado de curta duração para `127.0.0.1`. O navegador confia na chave desse teste, e o cliente da caixa de saída confere o certificado. Os Workers e as mensagens do Miniflare, o simulador local da Cloudflare, ficam no seu computador.
 
@@ -85,7 +87,7 @@ O pacote aprovado é o mesmo que segue para a publicação na `master`.
 
 ## Regras para as dependências Rust
 
-`make check` inclui `make check-deny`. Ele examina as bibliotecas registradas no lockfile do backend e recusa:
+`make check` inclui a parte `deny`. Ele examina as bibliotecas registradas no lockfile do backend e recusa:
 
 - vulnerabilidades conhecidas;
 - versões retiradas do registro;
@@ -95,7 +97,7 @@ O pacote aprovado é o mesmo que segue para a publicação na `master`.
 
 Versões repetidas de uma mesma biblioteca geram só um aviso. No lockfile atual, elas vêm de gerações diferentes das bibliotecas de criptografia, do roteador Axum e de macros Rust. No GitHub, o binário oficial do cargo-deny fica em cache e tem a impressão digital SHA-256 conferida antes de cada uso.
 
-`make audit` consulta o banco de avisos RustSec com o cargo-audit e audita os três lockfiles do Bun. O aviso de manutenção do Chrono, uma dependência do SDK de Workers para Rust, continua aparecendo no cargo-audit. A política do cargo-deny abre exceção só para esse aviso, até que o SDK deixe de depender do Chrono ou surja uma versão que o resolva.
+`make check PART=audit` consulta o banco de avisos RustSec com o cargo-audit e audita os três lockfiles do Bun. O aviso de manutenção do Chrono, uma dependência do SDK de Workers para Rust, continua aparecendo no cargo-audit. A política do cargo-deny abre exceção só para esse aviso, até que o SDK deixe de depender do Chrono ou surja uma versão que o resolva.
 
 | Dependências | O que conferir |
 | --- | --- |
@@ -108,13 +110,13 @@ Versões repetidas de uma mesma biblioteca geram só um aviso. No lockfile atual
 O primeiro commit da reconstrução tem só a licença e as instruções de contribuição. O código novo segue os contratos públicos, os formatos do armazenamento e o comportamento observado da plataforma. As ilustrações, as fontes e o conteúdo educacional mantêm a sua identidade e os seus créditos.
 
 ```sh
-make check-origin
+make check PART=origin
 ```
 
 O comando compara as fontes e os testes com duas versões fixas: a antiga `master` e a pull request de restauração. Num clone parcial, ele baixa de `origin` só as versões que faltam. Para comparar com outras versões, informe-as assim:
 
 ```sh
-make check-origin REFERENCES="base1 base2"
+make check PART=origin REFERENCES="base1 base2"
 ```
 
 A ferramenta compara o conteúdo completo de cada arquivo por SHA-256 e procura trechos de 80 tokens iguais. O número de semelhanças depende da janela, dos arquivos e das versões informadas. Leia cada semelhança no contexto, principalmente em tipos públicos, migrações e configurações de ferramentas.

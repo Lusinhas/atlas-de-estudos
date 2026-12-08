@@ -158,7 +158,7 @@ O [guia de publicação](deployment.md#quero-voltar-à-versão-anterior-do-site)
 Depois de `make install`, rode na raiz do projeto:
 
 ```sh
-make test-recovery
+make test PART=recovery
 ```
 
 O comando compila os Workers e cria dois ambientes locais temporários, cada um com seu banco D1 e seu bucket R2. O primeiro recebe um acervo de exemplo. O ensaio entra pela API editorial, baixa o plano de exportação e os volumes, importa tudo no segundo ambiente e confere os registros, as ligações entre eles e o conteúdo de cada arquivo pela impressão digital SHA-256. Por fim, abre o material restaurado pela API pública.

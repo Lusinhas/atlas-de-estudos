@@ -37,10 +37,9 @@ describe("practice navigation", () => {
       new URL("/questoes/q?caderno=b", origin),
       async (path) => {
         calls.push(path);
-        const questions = { items: [{ id: "p" }, { id: "q" }], page: 1, pageSize: 100 };
         return Response.json(
-          path.startsWith("/api/exams/")
-            ? { questions: { ...questions, total: 2 } }
+          path.includes("/sequence?")
+            ? located(2, 2, { id: "p", page: 1 }, null)
             : { id: "q" },
         );
       },
@@ -48,7 +47,7 @@ describe("practice navigation", () => {
 
     expect(calls).toEqual([
       "/api/questions/q?examId=b",
-      "/api/exams/b?pageSize=100&page=1",
+      "/api/questions/q/sequence?examId=b&pageSize=100",
     ]);
     expect(page).toMatchObject({
       id: "q",
@@ -62,24 +61,21 @@ describe("practice navigation", () => {
     });
   });
 
-  test("walks the filtered bank across pages to find the neighbors", async () => {
+  test("asks the server once for the neighbors in the filtered bank", async () => {
     const calls: string[] = [];
     const url = new URL("/questoes/c?lista=anos%3D2026%26pagina%3D2", origin);
-    const pages: Record<string, string[]> = { "2": ["c"], "1": ["a", "b"], "3": ["d"] };
     const page = await loadPage(url, async (path) => {
       calls.push(path);
-      const number = new URL(path, origin).searchParams.get("page") ?? "";
-      const items = (pages[number] ?? []).map((id) => ({ id }));
       return Response.json(
-        path.startsWith("/api/questions?") ? listing(items, number) : { id: "c" },
+        path.includes("/sequence?")
+          ? located(19, 37, { id: "b", page: 1 }, { id: "d", page: 3 })
+          : { id: "c" },
       );
     });
 
     expect(calls).toEqual([
       "/api/questions/c",
-      "/api/questions?pageSize=18&years=2026&page=2",
-      "/api/questions?pageSize=18&years=2026&page=1",
-      "/api/questions?pageSize=18&years=2026&page=3",
+      "/api/questions/c/sequence?pageSize=18&years=2026&page=2",
     ]);
     expect(page).toMatchObject({
       sequence: {
@@ -95,9 +91,9 @@ describe("practice navigation", () => {
 
   test("keeps the list link when the question left the filtered results", async () => {
     const page = await loadPage(new URL("/questoes/z?lista=", origin), async (path) =>
-      Response.json(
-        path.startsWith("/api/questions?") ? listing([], "1") : { id: "z" },
-      ),
+      path.includes("/sequence?")
+        ? Response.json({ error: { code: "NOT_FOUND" } }, { status: 404 })
+        : Response.json({ id: "z" }),
     );
 
     expect(page).toEqual({ id: "z", sequence: { kind: "lista", scope: "" } });
@@ -197,6 +193,11 @@ describe("practice navigation", () => {
   });
 });
 
-function listing(items: { id: string }[], page: string) {
-  return { items, page: Number(page), pageSize: 18, total: 37 };
+function located(
+  position: number,
+  total: number,
+  previous: { id: string; page: number } | null,
+  next: { id: string; page: number } | null,
+) {
+  return { position, total, pageSize: 18, previous, next };
 }

@@ -4,6 +4,7 @@ type Entry = {
   stage: Drawable;
   visible: boolean;
   still: boolean;
+  moving?: boolean;
 };
 
 export class Clock {
@@ -83,8 +84,11 @@ export class Clock {
 
   private render(entry: Entry, calm: boolean, step: boolean, now: number) {
     const { stage } = entry;
+    const active = wanted(entry, calm, stage.live);
 
-    if (!wanted(entry, calm, stage.live)) {
+    this.mark(entry, active && !calm);
+
+    if (!active) {
       return false;
     }
 
@@ -96,5 +100,12 @@ export class Clock {
     }
 
     return !calm || !entry.still;
+  }
+
+  private mark(entry: Entry, moving: boolean) {
+    if (entry.moving !== moving) {
+      entry.moving = moving;
+      entry.stage.canvas.toggleAttribute("data-moving", moving);
+    }
   }
 }

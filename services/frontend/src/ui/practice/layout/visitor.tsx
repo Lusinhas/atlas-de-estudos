@@ -1,6 +1,6 @@
 import { Icon } from "~/ui/elements";
 
-export function signInHref(path: string) {
+function signInHref(path: string) {
   return `/?${new URLSearchParams({ acesso: "entrar", next: path })}`;
 }
 

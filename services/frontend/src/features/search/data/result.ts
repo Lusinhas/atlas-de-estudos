@@ -14,6 +14,7 @@ export interface Item {
   courseTitle?: string;
   course?: { slug: string; title?: string; category?: Area | null };
   subject?: { area?: string } | null;
+  area?: Area | null;
   urlSlug?: string;
   slug?: string;
   readingMinutes?: number;
@@ -62,7 +63,8 @@ function question(item: Item, id: string): Result {
   const exam = [item.exam?.institution?.shortName, item.exam?.year].filter(Boolean);
   const source = exam.join(" ");
 
-  const area = item.subject?.area;
+  const subject = item.subject?.area;
+  const area = item.area ?? (subject ? { slug: subject, name: subject } : undefined);
 
   return {
     category: "Questões",
@@ -70,7 +72,7 @@ function question(item: Item, id: string): Result {
     icon: "question",
     context: [source, number].filter(Boolean),
     href: `/questoes/${id}`,
-    area: area ? { slug: area, name: area } : undefined,
+    area: area ?? undefined,
     title: excerpt(item.statementPreview || item.title || number, {
       limit: 230,
       keepCitation: true,
@@ -88,7 +90,7 @@ function reading(kind: string, item: Item): Result {
   const name = strategy ? "Estratégia de prova" : "Aula";
   const minutes = item.readingMinutes ? `${item.readingMinutes} min de leitura` : "";
   const owner = strategy ? "" : (item.courseTitle ?? item.course?.title ?? "");
-  const area = item.course?.category;
+  const area = item.area ?? item.course?.category;
 
   return {
     category: strategy ? "Estratégias de prova" : "Aulas",

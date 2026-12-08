@@ -81,7 +81,7 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 
 Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as caixas.
 
-- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
+- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. `.sheet-label` põe um rótulo discreto à direita do título.
 - Toda caixa tem o mesmo cabeçalho, `.sheet-head`, e `.board-head` é desenhado igual: uma faixa rebaixada (`--sunken`) de pelo menos 48 px, com `--pad-box` nas laterais, o título da caixa em `--font-ui` a 15 px e peso 600, que quebra a linha em vez de ser cortado, e, à direita, uma nota discreta em `.meta` ou as ações da caixa. Não crie cabeçalhos próprios, barras coloridas nem títulos de caixa no tamanho de exibição.
 
   ```html
@@ -91,7 +91,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
   </header>
   ```
 
-- O estado vazio tem uma só anatomia, `.empty`, dentro do corpo da caixa: o ladrilho neutro `.empty-tile` de 40 px com o ícone à esquerda, com o título centralizado na altura dele, e, na coluna da direita, o título curto, uma frase e as ações opcionais. Dentro de `.sheet-body` ou `.board-row`, o bloco não soma recuo; logo depois de `.sheet-head`, no lugar do corpo, traz o próprio `--pad-box`. Sem ladrilho, vira uma coluna só. O título é `h3` sob o `h2` da caixa e `h2` quando o estado vazio fica sozinho. **Limpar filtros** fica só na barra de filtros, nunca repetido no estado vazio. O componente `EmptyState` de `~/ui/page` desenha exatamente esta marcação, com `icon`, `title`, `heading`, a frase como filho e `actions`; `action` põe um só botão como filho direto, e `status` faz a frase anunciar a mudança quando a lista é atualizada no lugar. As áreas não criam cópias locais do componente.
+- O estado vazio tem uma só anatomia, `.empty`, dentro do corpo da caixa: o ladrilho neutro `.empty-tile` de 40 px com o ícone à esquerda, com o título centralizado na altura dele, e, na coluna da direita, o título curto, uma frase e as ações opcionais. Dentro de `.sheet-body`, o bloco não soma recuo; logo depois de `.sheet-head`, no lugar do corpo, traz o próprio `--pad-box`. Sem ladrilho, vira uma coluna só. O título é `h3` sob o `h2` da caixa e `h2` quando o estado vazio fica sozinho. **Limpar filtros** fica só na barra de filtros, nunca repetido no estado vazio. O componente `EmptyState` de `~/ui/page` desenha exatamente esta marcação, com `icon`, `title`, `heading`, a frase como filho e `actions`; `action` põe um só botão como filho direto, e `status` faz a frase anunciar a mudança quando a lista é atualizada no lugar. As áreas não criam cópias locais do componente.
 
   ```html
   <div class="empty">
@@ -103,7 +103,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
   ```
 
 - `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
-- Agrupe caixas com `.sheet-stack`. Dentro de uma caixa, separe grupos com `.sheet-divider`, nunca com outra caixa: só um nível de aninhamento.
+- Dentro de uma caixa, separe grupos com fios ou espaço, nunca com outra caixa: só um nível de aninhamento.
 - A hierarquia é: caixa principal do conteúdo, caixas secundárias da coluna lateral e do material relacionado, e grupos divididos por fios dentro de uma caixa.
 
 ## Dados e metadados
@@ -111,7 +111,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 - Não encadeie fatos com pontos numa linha só. Agrupe por significado com `.facts` (ou `.fact` para um único dado): cada item traz um rótulo curto e um valor, em posições previsíveis. O rótulo termina em dois-pontos, como “Prova: BL 2026”: os primitivos (`Data`, `Facts`, `Fact` e as listas `.facts`) passam o texto por `labelled`, de `~/ui/common`, que acrescenta o sinal sem espaço antes e não o repete. As linhas de configuração com título e descrição não são pares de rótulo e valor e ficam sem o sinal. Em todo par de rótulo e valor (fatos, etiquetas de filtro, filtros escolhidos e dados do cabeçalho de página), o rótulo fica em `--text-soft` de peso normal e o valor, sobretudo o número, em negrito com o contraste pleno de `--text` e algarismos tabulares. O `PageHeader` já destaca o número inicial ou o valor depois de dois-pontos de cada item de `meta`.
 - Toda linha simples de metadados usa `.meta`, com um item por elemento filho: o ponto médio é desenhado pelo CSS entre os itens, com 8 px de cada lado em `--text-faint`, nunca abre uma linha quebrada e acompanha algarismos tabulares. Use-a nas linhas de lista e de cartão, nos cabeçalhos de lista, nos subtítulos de resultados e nos identificadores de questão e de caderno (“BL 2026 · Questão 1 · Matemática · Objetiva”). Não escreva o ponto no texto nem monte a linha com espaços. Fatos estruturados continuam em `.facts`, e ações nunca entram nessas linhas.
 - A linha de metadados do cabeçalho de página mostra cada fato numa etiqueta discreta.
-- Ações nunca entram na linha de dados: use `.action-row` logo depois do conteúdo.
+- Ações nunca entram na linha de dados: ponha-as no rodapé da caixa, logo depois do conteúdo.
 - A referência de uma prova ou de um caderno vira um bloco próprio com `.reference`, no espírito do cabeçalho do caderno de questões.
 
 ## Componentes compartilhados
@@ -119,7 +119,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Classe ou componente | Quando usar |
 | --- | --- |
 | `.button` com `.primary`, `.quiet`, `.danger`, `.small`, `.square`, `.wide` | Toda ação clicável. Não crie variantes de botão por área. Indisponível, o `.quiet` continua sem borda nem fundo. |
-| `.group`, `.toolbar`, `.toolbar-divider`, `.push` | Botões vizinhos com bordas compartilhadas e barras de ferramentas. Use-os sempre que duas ações ficarem lado a lado. |
+| `.group`, `.toolbar`, `.push` | Botões vizinhos com bordas compartilhadas e barras de ferramentas. Use-os sempre que duas ações ficarem lado a lado. |
 | `.segmented` | Escolha entre poucas opções equivalentes, com rádios nativos, links ou botões. |
 | `.chip` com `.count` | Filtro aplicado e removível, numa linha acima dos resultados. |
 | `FilterBar`, `FacetMenu`, `FilterSheet`, `Chips`, `Select`, `Field` em `~/ui/filters` | Barra de filtros de um catálogo. `FilterBar` recebe `id`, `action`, `url`, `placeholder`, `facets` (cada um com `name`, `label`, `options` com `value`, `label` e `count`, e opcionalmente `all`, `multiple`, `more` e `align: "end"`, que leva um controle como a ordenação ao fim da barra, sempre com o valor atual e fora da contagem e da limpeza dos filtros), `extras` para os campos próprios de `more`, `total` (só anunciado aos leitores de tela depois de cada atualização; mostre a contagem no cabeçalho da lista), `more`, `moreTitle`, `label` e `keep` (parâmetros preservados no envio). Cada opção é um link com a consulta inteira, então tudo funciona sem JavaScript; nas listagens, `hydrateListing` liga `FilterControls`, que atualiza os resultados no lugar, troca a barra pela da página recebida, devolve o foco ao controle de origem e anuncia o novo total. |
@@ -128,12 +128,12 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`: marcadas, ficam no tom suave de seleção, com o visto (`--check-mark`), o ponto ou o botão da chave em `--choice-ink`, sem preenchimento azul. |
 | `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
 | `.eyebrow.signal` | Sobretítulo do cabeçalho de página (`eyebrow` do `PageHeader`): uma etiqueta pequena no tom da área, com cantos de 4 px e texto de 13 px, sem barra. Pode trazer um ícone pequeno da área e, quando leva a outra página, um link dentro dela. Não repita nele o nome da seção. |
-| `.sheet`, `.sheet-head`, `.sheet-body`, `.sheet-foot`, `.sheet-label`, `.sheet-number`, `.sheet-divider`, `.sheet-stack` | Caixa de conteúdo com cabeçalho, corpo e rodapé. Variantes `.reading` e `.quiet`. |
-| `.facts`, `.fact`, `.reference`, `.action-row` | Dados rotulados, referência de prova e linha de ações. |
+| `.sheet`, `.sheet-head`, `.sheet-body`, `.sheet-foot`, `.sheet-label` | Caixa de conteúdo com cabeçalho, corpo e rodapé. Variantes `.reading` e `.quiet`. |
+| `.facts`, `.fact`, `.reference` | Dados rotulados e referência de prova. |
 | `.question-options`, `.question-option` | Alternativas de múltipla escolha do componente `ui/question`, uma caixa por alternativa com a bolha `.question-bubble` de cartão-resposta, em toda questão do produto. |
-| `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos simples. Use a janela quando o grupo tiver um título funcional. |
+| `.panel`, `.window` | Agrupamentos simples. |
 | `.card`, `a.card` | Itens navegáveis soltos. |
-| `.board`, `.board-head`, `.board-row`, `.row-link` | Painel de lista compartilhado, com o cabeçalho igual a `.sheet-head`, e a linha navegável que o preenche. |
+| `.board`, `.board-head`, `.row-link` | Painel de lista compartilhado, com o cabeçalho igual a `.sheet-head`, e a linha navegável que o preenche. |
 | `.table`, `.meta` | Tabelas densas e metadados em linha. |
 | `.notice`, `.progress`, `.skeleton`, `.arrive`, `.loading-dots` | Mensagens de estado, progresso, carregamento e chegada do conteúdo. |
 | `<dialog>`, `.dialog-actions` | Confirmações. A abertura e o fechamento já são animados. |
@@ -237,7 +237,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 | `AtlasIcon` | `Icon` |
 | `.split` novo | `.detail` com `.detail-main` e `.detail-rail` |
 | Uma busca própria na página | A busca da barra superior |
-| `.strip`, `.strip-field`, faixa de fichas de área e botão **Buscar** ao lado da busca | `FilterBar` de `~/ui/filters`, com a área como filtro |
+| `.strip`, faixa de fichas de área e botão **Buscar** ao lado da busca | `FilterBar` de `~/ui/filters`, com a área como filtro |
 | `Select` e `Field` de `~/ui/practice` | Os de `~/ui/filters`, com rótulo visível, dentro de `more` |
 | Página de conta ou de administração com navegação própria | `SettingsPage`, `SettingsSection` e `SettingRow` de `~/ui/settings`, com o `SettingsMenu` da área registrado em `application/routing/settings.ts` |
 | Menu **Minha conta** na barra e o painel de aparência na gaveta | Nada: a conta, a aparência e **Pausar animações** ficam na linha da conta, no pé do menu lateral |

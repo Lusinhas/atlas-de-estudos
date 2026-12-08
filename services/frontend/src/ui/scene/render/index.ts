@@ -15,7 +15,11 @@ export type Settings = Framing & {
 let clock: Clock | undefined;
 let studio: Studio | undefined;
 
-export async function play(canvas: HTMLCanvasElement, settings: Settings) {
+export async function play(
+  canvas: HTMLCanvasElement,
+  settings: Settings,
+  done?: () => void,
+) {
   if (!isModel(settings.model)) {
     return undefined;
   }
@@ -26,13 +30,13 @@ export async function play(canvas: HTMLCanvasElement, settings: Settings) {
   const shadow = contact(shape.surface, setup.floor, spin);
   const shot = { shape, setup, shadow, glyph: settings.variant === "glyph" };
 
-  return settings.still ? photograph(canvas, shot) : animate(canvas, shot);
+  return settings.still ? photograph(canvas, shot, done) : animate(canvas, shot);
 }
 
-function photograph(target: HTMLCanvasElement, shot: Shot) {
+function photograph(target: HTMLCanvasElement, shot: Shot, done?: () => void) {
   studio ??= new Studio();
 
-  return studio.request({ ...shot, target });
+  return studio.request({ ...shot, target, done });
 }
 
 function animate(canvas: HTMLCanvasElement, shot: Shot) {
@@ -42,6 +46,7 @@ function animate(canvas: HTMLCanvasElement, shot: Shot) {
   const stage: Stage = new Stage(canvas, shot, () => timer.refresh(stage));
 
   if (!stage.live) {
+    canvas.setAttribute("data-failed", "");
     stage.dispose();
 
     return undefined;

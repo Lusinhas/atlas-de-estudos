@@ -1,5 +1,6 @@
-import { expect, type Page } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { address, enroll } from "~/features/practice/context/student";
+import { token } from "~/platform/browser";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
 
@@ -39,7 +40,7 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(review).toBeChecked();
   await expect(review.locator("..")).toHaveCSS(
     "background-color",
-    await token(second, "--choice"),
+    await token(second, "--choice", "background-color"),
   );
   await second.close();
 
@@ -64,11 +65,11 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(key).toBeVisible();
   await expect(answer.locator("..")).toHaveCSS(
     "background-color",
-    await token(page, "--danger-surface"),
+    await token(page, "--danger-surface", "background-color"),
   );
   await expect(key.locator("..")).toHaveCSS(
     "background-color",
-    await token(page, "--success-surface"),
+    await token(page, "--success-surface", "background-color"),
   );
   await expect(answer.locator("..").locator(".question-pen")).toHaveAttribute(
     "data-kind",
@@ -107,14 +108,3 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await page.reload();
   await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toBeChecked();
 });
-
-function token(page: Page, name: string) {
-  return page.evaluate((property) => {
-    const probe = document.createElement("i");
-    probe.style.backgroundColor = `var(${property})`;
-    document.body.append(probe);
-    const color = getComputedStyle(probe).backgroundColor;
-    probe.remove();
-    return color;
-  }, name);
-}

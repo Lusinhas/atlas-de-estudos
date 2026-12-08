@@ -1,7 +1,7 @@
 import { expect, type Locator } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 import { enrol } from "~/features/study/support/student";
-import { resolved } from "~/features/study/support/tokens";
+import { resolved } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 
 const locked = "Disponível depois de concluir a leitura e passar na verificação.";

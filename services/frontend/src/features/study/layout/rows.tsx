@@ -13,7 +13,7 @@ interface LineProps {
   current?: boolean;
 }
 
-export type Datum = [term: string, value: ReactNode, icon?: string];
+type Datum = [term: string, value: ReactNode, icon?: string];
 
 export type Count = [value: number, singular: string, plural: string];
 

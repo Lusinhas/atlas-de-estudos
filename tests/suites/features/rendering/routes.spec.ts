@@ -81,6 +81,10 @@ for (const [name, path] of Object.entries(routes)) {
       await expect(page.getByRole("main")).toContainText(expected);
     }
 
+    if (name === "curso") {
+      await expect(page.getByRole("main").locator(".emblem").first()).toBeVisible();
+    }
+
     if (name === "proposta") {
       await expect(
         page.getByRole("img", { name: "Escala", exact: true }),

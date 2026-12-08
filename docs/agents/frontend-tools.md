@@ -50,11 +50,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [scripts/bundle/](../../services/frontend/scripts/bundle/)
 
-- [index.ts](../../services/frontend/scripts/bundle/index.ts) — Compila as folhas por seção, o cliente, o Service Worker e o Worker de renderização, injeta os nomes versionados e define o cache imutável de `/modules/` e `/styles/`.
-- [compile.ts](../../services/frontend/scripts/bundle/compile.ts) — Chama `Bun.build` com formato ESM, minificação, nomes de módulos com hash e recursos externos, propaga os diagnósticos e gera uma folha com hash para cada pasta de estilos.
+- [index.ts](../../services/frontend/scripts/bundle/index.ts) — Expõe a compilação completa do site.
+- [build.ts](../../services/frontend/scripts/bundle/build.ts) — Compila as folhas por seção, o cliente, o Service Worker e o Worker de renderização, injeta os nomes versionados e define o cache imutável de `/modules/` e `/styles/`.
+- [compile.ts](../../services/frontend/scripts/bundle/compile.ts) — Chama `Bun.build` com formato ESM, minificação, nomes de módulos com hash e recursos externos, propaga os diagnósticos e gera uma folha com hash para cada pasta de estilos. Também aplica no build do cliente o plugin que redireciona a formatação de conteúdo para a implementação de carregamento adiado.
 - [graph.ts](../../services/frontend/scripts/bundle/graph.ts) — Percorre o grafo produzido pelo Bun para descobrir módulos a pré-carregar por seção e os necessários ao leitor offline.
 - [outputs.ts](../../services/frontend/scripts/bundle/outputs.ts) — Mantém o inventário dos módulos JavaScript gerados e remove arquivos antigos após a conclusão do build.
-- [rendering.ts](../../services/frontend/scripts/bundle/rendering.ts) — Aplica no build do cliente o plugin que redireciona a formatação de conteúdo para a implementação de carregamento adiado.
 
 ### [scripts/notices/](../../services/frontend/scripts/notices/)
 
@@ -67,9 +67,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/access/](../../services/frontend/tests/access/)
 
+- [api.test.ts](../../services/frontend/tests/access/api.test.ts) — Confere a leitura do corpo, do código e da mensagem do envelope de erro da API e o texto padrão quando a resposta não traz mensagem.
 - [headers.test.ts](../../services/frontend/tests/access/headers.test.ts) — Confere quais cookies o proxy de `/api/*` repassa, com a sessão, o CSRF da equipe só no `/api/admin/*` e o marcador do D1 em todo caminho.
+- [parallel.test.ts](../../services/frontend/tests/access/parallel.test.ts) — Confere que a página de quem entrou pede os dados enquanto a sessão ainda é conferida e que a de quem visita espera a sessão antes de ler dados.
 - [session.test.ts](../../services/frontend/tests/access/session.test.ts) — Confere que, sem sessão, **Perfil** e as outras páginas de **Minha conta** mostram a tela de entrada no lugar, sem redirecionar.
-- [signout.test.ts](../../services/frontend/tests/access/signout.test.ts) — Confere que **Sair** confirmado grava a revisão da sessão para as outras abas antes de levar ao destino e que, sem resposta do servidor, segue o link.
 
 ### [tests/admin/](../../services/frontend/tests/admin/)
 
@@ -96,6 +97,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [content.test.ts](../../services/frontend/tests/content/content.test.ts) — Verifica tabelas, fórmulas, valores monetários e escape de marcação, além da hierarquia dos títulos e dos parágrafos, listas e links do texto simples.
 - [icons.test.ts](../../services/frontend/tests/content/icons.test.ts) — Garante que cada nome do vocabulário de ícones tem um desenho vetorial válido em grade de 16 ou 32 unidades, que o tamanho pedido é respeitado, que nomes desconhecidos usam o desenho padrão e que o ícone com rótulo é anunciado como imagem.
 - [media.test.ts](../../services/frontend/tests/content/media.test.ts) — Verifica as dimensões das figuras renderizadas, a leitura de mídia do acervo e a preservação das imagens editoriais HTTPS.
+- [math.test.ts](../../services/frontend/tests/content/math.test.ts) — Confere que preços em reais não contam como fórmula, a busca de fórmulas nos dados aninhados e que o cabeçalho só pede a folha do KaTeX quando a página tem fórmulas.
 
 ### [tests/disciplines/](../../services/frontend/tests/disciplines/)
 
@@ -122,6 +124,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [travel.test.ts](../../services/frontend/tests/header/travel.test.ts) — Confere quando uma navegação troca de seção, o que leva o foco ao conteúdo na chegada, e que subpáginas, a área editorial e endereços desconhecidos não contam.
 - [team.test.ts](../../services/frontend/tests/header/team.test.ts) — Confere que o visitante sem o cookie editorial não paga a consulta da equipe, que a sessão editorial fora da área editorial mostra a linha da conta com **Conta editorial**, **Área editorial** e **Sair da área editorial** numa resposta `private, no-store` com `Vary: Cookie`, e que a conta de estudante e o leitor sem rede dispensam a consulta.
 - [title.test.ts](../../services/frontend/tests/header/title.test.ts) — Confere o título da aba com o nome do repertório e o título da atividade, a preferência do título sobre o nome, a volta à seção sem dado e o título de **Sincronização**.
+
+### [tests/navigation/](../../services/frontend/tests/navigation/)
+
+- [next.test.ts](../../services/frontend/tests/navigation/next.test.ts) — Confere que o navegador e o servidor aceitam os mesmos destinos em `next`, inclusive `/conta/*`, recusam a API e outras origens, retiram parâmetros privados e só deixam a equipe voltar a `/admin`.
+- [signout.test.ts](../../services/frontend/tests/navigation/signout.test.ts) — Confere que **Sair** confirmado grava a revisão da sessão para as outras abas antes de levar ao destino e que, sem resposta do servidor, segue o link.
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
@@ -173,7 +180,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [booklet.test.ts](../../services/frontend/tests/practice/bank/booklet.test.ts) — Renderiza uma questão do caderno e uma da lista do banco e verifica a variante preservada, os links de questão anterior e seguinte, a volta à lista com a âncora da linha e a posição.
 - [filters.test.ts](../../services/frontend/tests/practice/bank/filters.test.ts) — Confere os filtros do banco na barra, em **Mais filtros** e **Ordenar** no fim, a combinação de bancas, a contagem de **Mais filtros** sem a ordem, a ordem padrão ignorada, o encaminhamento da redação à oficina, os filtros do arquivo vindos das facetas, com contagens, **Ordenar** só com mais de um ano ou com `ordem` no endereço, conservado por **Limpar filtros**, os filtros das propostas e dos modelos com as facetas da coleção e a busca sozinha dos repertórios.
 - [records.test.ts](../../services/frontend/tests/practice/bank/records.test.ts) — Confere o trecho do enunciado que a resposta guarda no caderno, tirado da prévia ou dos blocos de texto, em texto simples e com cerca de 120 caracteres.
-- [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada entre páginas, a questão que saiu da lista e a leitura única de cada listagem, com `sort=oldest` vindo de `ordem=antigas` e sem catálogo, instituições ou amostra, e os dados do modelo, do repertório e da atividade nas chaves que dão o título da aba.
+- [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada numa só chamada a `/sequence`, a questão que saiu da lista e a leitura única de cada listagem, com `sort=oldest` vindo de `ordem=antigas` e sem catálogo, instituições ou amostra, e os dados do modelo, do repertório e da atividade nas chaves que dão o título da aba.
 
 #### [tests/practice/reading/](../../services/frontend/tests/practice/reading/)
 
@@ -187,6 +194,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/question/](../../services/frontend/tests/question/)
 
+- [attempt.test.ts](../../services/frontend/tests/question/attempt.test.ts) — Confere que a resposta e o motivo do erro de uma questão são lidos pela chave, sem percorrer todas as respostas do caderno.
 - [group.test.ts](../../services/frontend/tests/question/group.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
 - [option.test.ts](../../services/frontend/tests/question/option.test.ts) — Confere a regra única de correção das alternativas e a mesma marcação para botão de opção, somatória e gabarito.
 
@@ -209,10 +217,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/scene/glyphs/](../../services/frontend/tests/scene/glyphs/)
 
 - [glyph.test.ts](../../services/frontend/tests/scene/glyphs/glyph.test.ts) — Confere que o traço de ícone fica parado, sem sombra e marcado no HTML, que a espessura acompanha os ícones da interface de 20 a 32 px sem hachura, que o ladrilho compacto põe o traço de 24 px numa caixa de 40 px, inclusive com imagem própria, e que as listagens sem hidratação mantêm a variante.
+- [cache.test.ts](../../services/frontend/tests/scene/glyphs/cache.test.ts) — Confere que a chave do ícone guardado muda com o modelo, o tamanho, as cores e a variante e que a cena visível ao montar não espera o tempo ocioso.
 
 ### [tests/search/](../../services/frontend/tests/search/)
 
-- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título, o crédito da prova e o número da questão como partes separadas do contexto, as fórmulas dentro do link da questão e o enunciado preservado depois de uma citação ou com reticências.
+- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título, o crédito da prova e o número da questão como partes separadas do contexto, as fórmulas dentro do link da questão e o enunciado preservado depois de uma citação ou com reticências. Confere também que os nomes das áreas vêm da resposta da busca, sem consultar o catálogo.
 
 ### [tests/settings/](../../services/frontend/tests/settings/)
 

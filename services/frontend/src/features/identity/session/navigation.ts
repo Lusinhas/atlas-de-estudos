@@ -8,8 +8,10 @@ const screens: Record<string, string> = {
   "/conta/caderno": "conta",
 };
 const study =
-  /^\/(?:aulas|treinos|questoes|provas|redacoes|simulados|busca|caderno|sincronizar)(?:\/|$)/;
+  /^\/(?:aulas|treinos|questoes|provas|redacoes|simulados|busca|caderno|sincronizar|conta)(?:\/|$)/;
+const staff = /^\/admin(?:\/|$)/;
 const visible = new Set([
+  "modo",
   "examId",
   "page",
   "pagina",
@@ -42,15 +44,29 @@ export function homeEntry(url: URL) {
 }
 
 export function destination(url: URL) {
-  const path = url.searchParams.get("next") ?? "";
+  return returnPath(url.searchParams.get("next"), url.origin) ?? "/conta";
+}
 
-  if (!path.startsWith("/") || /^\/\/|\\|%2f|%5c/i.test(path)) {
-    return "/conta";
+export function returnPath(value: string | null, origin: string, scope?: "staff") {
+  if (!value || value.length > 300 || !/^\/[^/\\]/.test(value)) {
+    return undefined;
   }
 
-  const target = new URL(path, url);
+  if (/%2f|%5c|\\|\s/i.test(value) || [...value].some((char) => char < " ")) {
+    return undefined;
+  }
 
-  return target.origin === url.origin ? (studyReturn(target) ?? "/conta") : "/conta";
+  const target = new URL(value, origin);
+
+  if (target.origin !== origin) {
+    return undefined;
+  }
+
+  return (
+    (scope === "staff" && staff.test(target.pathname) && target.pathname) ||
+    studyReturn(target) ||
+    undefined
+  );
 }
 
 function studyReturn(url: URL) {

@@ -509,7 +509,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/sets/index.ts) — Carrega os grupos de controles depois dos controles isolados.
 - [segmented.css](../../services/frontend/src/styles/ui/sets/segmented.css) — Divide o controle segmentado em partes iguais, contadas pelo tipo dos controles para ignorar a legenda de um `fieldset`, com alvos de 44 px no toque e no celular, numa trilha de 36 px com 2 px de folga e desliza o marcador da escolha, no tom suave de seleção com sombra discreta, entre as partes, de imediato com movimento reduzido. A variante `compact` mostra só os ícones, com o nome no título.
-- [group.css](../../services/frontend/src/styles/ui/sets/group.css) — Junta botões vizinhos em `.group`, com bordas compartilhadas e cantos só nas pontas, e organiza a barra de ferramentas `.toolbar` com divisores `.toolbar-divider` e o empurrão `.push`.
+- [group.css](../../services/frontend/src/styles/ui/sets/group.css) — Junta botões vizinhos em `.group`, com bordas compartilhadas e cantos só nas pontas, e organiza a barra de ferramentas `.toolbar` e o empurrão `.push`.
 - [chips.css](../../services/frontend/src/styles/ui/sets/chips.css) — Desenha os filtros `.chip`, com caixa nativa escondida, contagem `.count`, foco no próprio filtro e preenchimento de seleção quando marcado ou pressionado.
 - [tabs.css](../../services/frontend/src/styles/ui/sets/tabs.css) — Desenha a faixa de abas locais `.tabs` sob o cabeçalho da página, sempre dentro da margem da página, com alvos de 44 px no toque, e preenche a aba atual quando a faixa não usa a marca deslizante. Quando as abas não cabem, a faixa rola de lado com encaixe nas bordas e esmaece a borda que ainda tem abas, por uma animação ligada à rolagem.
 
@@ -524,8 +524,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/sheet/](../../services/frontend/src/styles/ui/sheet/)
 
 - [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo, os dados rotulados e as caixas de alternativa depois das superfícies.
-- [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` e o cabeçalho canônico das caixas, comum a `.sheet-head` e `.board-head`: faixa rebaixada de pelo menos 48 px, sem barra colorida, com o título na fonte de interface a 15/600, que quebra a linha em vez de ser cortado, e a nota `.meta` à direita; rótulo `.sheet-label`, número `.sheet-number`, corpo, rodapé, divisor interno e as variantes de leitura e discreta, além da pilha `.sheet-stack`.
-- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
+- [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` e o cabeçalho canônico das caixas, comum a `.sheet-head` e `.board-head`: faixa rebaixada de pelo menos 48 px, sem barra colorida, com o título na fonte de interface a 15/600, que quebra a linha em vez de ser cortado, e a nota `.meta` à direita; rótulo `.sheet-label`, corpo, rodapé, divisor interno e as variantes de leitura e discreta.
+- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference`.
 - [question.css](../../services/frontend/src/styles/ui/sheet/question.css) — Desenha a folha `.question-sheet` das verificações e do treino, com o cabeçalho rebaixado **Questão 01 de 03**, o título legível com nota discreta, o contexto e o enunciado no recuo padrão das caixas.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
@@ -542,7 +542,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo) e colunas fixas sob `--sticky-top`.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que até 720 px vira um só link de volta ao nível anterior, com a seta e o nome inteiro, que quebra a linha em vez de cortar, e esconde os demais níveis e a página aberta. Em telas estreitas ou com toque, os links do caminho têm alvo de 44 px. O trilho tem 4,25 rem, a largura em que os ícones centralizados ficam na mesma coluna do menu aberto.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro, e mantém numa linha só o link curto **Ver fonte** das citações (`.source-link`).
-- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro `.empty-tile` de 40 px à esquerda, com o título centralizado na altura dele, e a frase e `.empty-actions` na coluna da direita, sem recuo próprio dentro de `.sheet-body` ou `.board-row`. Também organiza as linhas de caminhos das páginas de erro, sobre o painel `.board`, com o ícone neutro alinhado à primeira linha.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro `.empty-tile` de 40 px à esquerda, com o título centralizado na altura dele, e a frase e `.empty-actions` na coluna da direita, sem recuo próprio dentro de `.sheet-body`. Também organiza as linhas de caminhos das páginas de erro, sobre o painel `.board`, com o ícone neutro alinhado à primeira linha.
 
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
@@ -553,13 +553,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/board/](../../services/frontend/src/styles/ui/board/)
 
 - [index.ts](../../services/frontend/src/styles/ui/board/index.ts) — Carrega o painel de lista compartilhado. Vem depois da faixa de título e antes do cabeçalho na cascata.
-- [board.css](../../services/frontend/src/styles/ui/board/board.css) — Define o painel `.board` com linhas separadas por fios (`.board-row`) e recuo menor quando o painel tem menos de 34rem. O cabeçalho `.board-head` usa a anatomia de `.sheet-head`, definida em `sheet.css`.
+- [board.css](../../services/frontend/src/styles/ui/board/board.css) — Define o painel `.board` com blocos separados por fios e recuo menor quando o painel tem menos de 34rem. O cabeçalho `.board-head` usa a anatomia de `.sheet-head`, definida em `sheet.css`.
 
 ### [ui/strip/](../../services/frontend/src/styles/ui/strip/)
 
 - [index.ts](../../services/frontend/src/styles/ui/strip/index.ts) — Carrega a barra de filtros compartilhada e seus campos com rótulo colado.
 - [strip.css](../../services/frontend/src/styles/ui/strip/strip.css) — Define a barra `.strip`, uma faixa de uma linha com borda que quebra quando falta espaço e leva os botões a 44 px, ocupando a largura toda no celular.
-- [field.css](../../services/frontend/src/styles/ui/strip/field.css) — Cola o rótulo em Instrument Sans à esquerda de cada campo `.strip-field`, com controles de 44 px e rótulo de largura mínima no celular.
 
 ### [ui/status/](../../services/frontend/src/styles/ui/status/)
 

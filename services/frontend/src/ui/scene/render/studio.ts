@@ -1,9 +1,8 @@
 import { type Bench, bench } from "~/ui/scene/gpu";
-import { Orbit } from "~/ui/scene/motion";
-import { onScheme, sample } from "~/ui/scene/palette";
-import { aim, density, fit, present, type Shot } from "./raster";
+import { onScheme } from "~/ui/scene/palette";
+import { type Shot, shoot } from "./raster";
 
-type Job = Shot & { target: HTMLCanvasElement };
+type Job = Shot & { target: HTMLCanvasElement; done?: () => void };
 
 const budget = 8;
 const rest = 2000;
@@ -27,6 +26,7 @@ export class Studio {
     return () => {
       this.mounted.delete(job);
       this.queue = this.queue.filter((item) => item !== job);
+      this.settle();
     };
   }
 
@@ -57,33 +57,27 @@ export class Studio {
     if (this.queue.length) {
       this.wake();
     } else {
-      this.timer = window.setTimeout(() => this.close(), rest);
+      this.settle();
     }
   };
 
+  private settle() {
+    clearTimeout(this.timer);
+
+    if (!this.mounted.size && !this.queue.length) {
+      this.timer = window.setTimeout(() => this.close(), rest);
+    }
+  }
+
   private drain(bench: Bench, start: number) {
     for (let job = this.queue.shift(); job; job = this.queue.shift()) {
-      this.shoot(bench, job);
+      shoot(bench, job);
+      job.done?.();
 
       if (performance.now() - start > budget) {
         return;
       }
     }
-  }
-
-  private shoot({ canvas, pipeline }: Bench, job: Job) {
-    const orbit = new Orbit(job.setup);
-
-    fit(job.target, Math.max(2, density()));
-    canvas.width = job.target.width;
-    canvas.height = job.target.height;
-    orbit.update(0);
-    const { lens, style } = aim(job, job.target);
-
-    pipeline.load(job.shape, job.shadow);
-    pipeline.paint(sample(job.target), lens, style);
-    pipeline.render(orbit);
-    present(job.target, canvas);
   }
 
   private open() {

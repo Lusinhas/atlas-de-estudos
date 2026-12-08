@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Count } from "~/features/editor/history/list";
+import { Count } from "~/features/admin/history/list";
 import { Pages, Search, type Section, sections } from "~/features/editor/navigation";
 import type { EditorState } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";

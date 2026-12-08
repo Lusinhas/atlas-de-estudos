@@ -1,4 +1,5 @@
-import { createContext, Suspense, useContext } from "react";
+import { createContext, Suspense, useContext, useEffect } from "react";
+import { hasMath, loadMath } from "~/ui/math";
 import { Formula, Markdown } from "~/ui/text/formats";
 import type { Props as MarkdownProps } from "~/ui/text/markdown";
 
@@ -11,6 +12,8 @@ export const GroupInlineMath = createContext(false);
 
 function MathText({ text, compact }: MarkdownProps) {
   const groupInline = useContext(GroupInlineMath) || compact === "result";
+  useEffect(loadMath, []);
+
   return <Formula text={text} compact={compact} groupInline={groupInline} />;
 }
 
@@ -31,7 +34,7 @@ export function Prose({ text: source, compact }: Props) {
     return compact ? text : <p>{text}</p>;
   }
 
-  const Renderer = /\$|\\[[(]|\[math\]/i.test(text) ? MathText : Markdown;
+  const Renderer = hasMath(text) ? MathText : Markdown;
 
   return (
     <Suspense fallback={text}>

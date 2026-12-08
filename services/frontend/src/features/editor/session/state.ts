@@ -1,5 +1,5 @@
-import type { Directory, Settings } from "~/features/editor/students/model";
-import type { SiteSection } from "~/features/editor/visibility/model";
+import type { Directory, Settings } from "~/features/admin/students/model";
+import type { SiteSection } from "~/features/admin/visibility/model";
 import type { StudentRole } from "~/features/identity/session/model";
 import type { Site } from "~/ui/brand";
 

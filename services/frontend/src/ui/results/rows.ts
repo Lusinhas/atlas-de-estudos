@@ -2,7 +2,7 @@ import { swapView, viewSwaps } from "~/ui/motion";
 import { animateRows } from "./motion";
 import { placeResults, resultItems } from "./place";
 
-export interface ResultSwap {
+interface ResultSwap {
   companions?: HTMLElement[];
   apply?: () => void;
 }

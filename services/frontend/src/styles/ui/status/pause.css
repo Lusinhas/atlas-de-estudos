@@ -1,4 +1,4 @@
-:root[data-motion="paused"] :is(.marquee-track, .skeleton, .nb-status > .button > svg) {
+:root[data-motion="paused"] :is(.skeleton) {
   animation-play-state: paused;
 }
 

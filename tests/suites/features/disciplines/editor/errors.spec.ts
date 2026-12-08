@@ -62,7 +62,9 @@ test("a exclusão de uma categoria com disciplinas é recusada junto da ação",
     (response) => response.request().method() === "DELETE",
   );
   await dialog.getByRole("button", { name: "Excluir registro" }).click();
-  expect((await refused).status()).toBe(409);
+  const refusal = await refused;
+  expect(refusal.status()).toBe(409);
+  expect(new URL(refusal.url()).searchParams.get("revision")).toMatch(/.+/);
 
   await expect(page.locator(".editor-record-actions .field-problem")).toHaveText(
     message,

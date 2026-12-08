@@ -1,10 +1,10 @@
 import type { Api } from "~/application/routing";
-import { identityOf } from "~/features/editor/brand/model";
+import { identityOf } from "~/features/admin/brand/model";
+import { searchHistory } from "~/features/admin/history/terms";
+import { directory, policies } from "~/features/admin/students/model";
+import { visibility } from "~/features/admin/visibility/model";
 import { family } from "~/features/editor/detail/family";
-import { searchHistory } from "~/features/editor/history/terms";
 import { overview } from "~/features/editor/overview/model";
-import { directory, policies } from "~/features/editor/students/model";
-import { visibility } from "~/features/editor/visibility/model";
 import { read } from "./request";
 import { editorRoute, newRecords, resources } from "./route";
 import { type EditorState, managesStudents, type Row } from "./state";

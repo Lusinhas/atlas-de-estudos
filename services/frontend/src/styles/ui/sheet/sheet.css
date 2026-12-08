@@ -59,34 +59,11 @@ h2.board-head {
   font: var(--weight-strong) var(--size-micro) / 1.2 var(--font-ui);
 }
 
-.sheet-number {
-  display: inline-grid;
-  place-items: center;
-  min-width: 26px;
-  height: 22px;
-  padding-inline: var(--space-1);
-  border: 1px solid var(--area-line);
-  border-radius: var(--radius-s);
-  background: var(--area-surface);
-  color: var(--area);
-  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
-  font-variant-numeric: tabular-nums;
-}
-
 .sheet-body {
   display: grid;
   align-content: start;
   gap: var(--gap-box);
   padding: var(--pad-box);
-}
-
-.sheet .sheet-divider {
-  border: 0;
-  border-top: 1px solid var(--line);
-}
-
-.sheet .sheet-body > * + .sheet-divider {
-  margin-top: var(--space-1);
 }
 
 .sheet-foot {
@@ -116,13 +93,6 @@ h2.board-head {
 
 .sheet.quiet > .sheet-head {
   background: none;
-}
-
-.sheet-stack {
-  display: grid;
-  align-content: start;
-  gap: var(--gap-box);
-  min-width: 0;
 }
 
 @media (max-width: 720px) {

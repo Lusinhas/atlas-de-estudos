@@ -20,25 +20,6 @@ test("a página inicial mantém o cabeçalho operável pelo teclado", async ({ p
   expect(errors).toEqual([]);
 });
 
-test("a capa e a aula corretas aparecem diretamente no curso", async ({ page }) => {
-  await page.goto("/aulas/matematica");
-
-  await expect(
-    page.getByRole("heading", { level: 1, name: "Matemática" }),
-  ).toBeVisible();
-  await expect(page.getByRole("main").locator(".emblem").first()).toBeVisible();
-  await expect(
-    page
-      .getByRole("main")
-      .getByRole("link", { name: /Unidades do desenho/ })
-      .first(),
-  ).toBeVisible();
-
-  expect(
-    await page.locator("body").evaluate((node) => node.scrollWidth <= innerWidth + 1),
-  ).toBe(true);
-});
-
 test("a página de questão mostra o enunciado com JavaScript desativado", async ({
   browser,
   baseURL,

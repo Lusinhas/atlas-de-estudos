@@ -1,18 +1,21 @@
 import type { ReactElement } from "react";
 import type { PageProps } from "~/application/routing";
+import {
+  Audit,
+  Exports,
+  Imports,
+  Policies,
+  SiteIdentity,
+  SiteSections,
+  Students,
+} from "~/features/admin";
 import { Account, Login } from "~/features/editor/account";
-import { SiteIdentity } from "~/features/editor/brand";
 import { RecordForm } from "~/features/editor/detail";
-import { Exports } from "~/features/editor/exports";
 import { Hints } from "~/features/editor/hints";
-import { Audit } from "~/features/editor/history";
 import { Overview } from "~/features/editor/overview";
 import { Catalog } from "~/features/editor/records";
 import { type EditorState, resources } from "~/features/editor/session";
-import { Policies, Students } from "~/features/editor/students";
-import { Imports } from "~/features/editor/transfer";
 import { Utilities } from "~/features/editor/utilities";
-import { SiteSections } from "~/features/editor/visibility";
 import { Shell } from "./shell";
 
 type View = (state: EditorState, token: string) => ReactElement | null;

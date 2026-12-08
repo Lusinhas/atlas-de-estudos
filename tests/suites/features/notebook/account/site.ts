@@ -2,6 +2,7 @@ import { createHash, randomBytes } from "node:crypto";
 
 import type { BrowserContext, Page } from "@playwright/test";
 import { fixture } from "~/platform/hosting";
+import { onLocalhost } from "~/platform/hosting/local";
 
 export type Site = Awaited<ReturnType<typeof notebookSite>>;
 
@@ -14,10 +15,8 @@ export interface Record {
 
 export async function notebookSite(accessRequired = false) {
   const site = await fixture(0, true, accessRequired);
-  const address = new URL(site.origin);
-  address.hostname = "localhost";
 
-  return { origin: address.origin, host: site.host, close: site.close };
+  return { origin: onLocalhost(site.origin), host: site.host, close: site.close };
 }
 
 export async function student(site: Site) {

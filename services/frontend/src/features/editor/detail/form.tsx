@@ -2,12 +2,7 @@ import { type FormEvent, useRef } from "react";
 import { fieldSets, values } from "~/features/editor/fields";
 import { keptPreview } from "~/features/editor/icons";
 import { Commands, Conflict, Status, useDraft } from "~/features/editor/revision";
-import {
-  type EditorState,
-  request,
-  resources,
-  useAction,
-} from "~/features/editor/session";
+import { type EditorState, resources, useAction } from "~/features/editor/session";
 import { Toast } from "~/ui/elements";
 import { Family } from "./family";
 import { Fields } from "./fields";
@@ -46,7 +41,7 @@ export function RecordForm({ state }: { state: EditorState }) {
   function remove() {
     action.run(() =>
       guard(async () => {
-        await request(path, "DELETE", token);
+        await draft.remove(path, token);
         location.assign(back);
 
         return undefined;

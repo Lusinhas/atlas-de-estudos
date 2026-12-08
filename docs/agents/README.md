@@ -19,7 +19,7 @@ Leia as três referências da raiz antes de editar. O primeiro arquivo estabelec
 | Jornadas de navegador, comparações visuais e serviços usados pelos testes | [Suíte de sistema](tests.md) |
 | Comandos da raiz, GitHub Actions, alertas e publicação dos Workers | [Ferramentas do repositório](repository.md) |
 
-Ao adicionar, mover ou remover um arquivo, atualize a folha correspondente na árvore. Registre o que o arquivo entrega aos consumidores. Se ele importa estilos, descreva sua posição na cascata. Se é um teste, indique o comportamento que ele protege. Execute `make check-docs` para detectar caminhos ausentes, duplicados ou desatualizados.
+Ao adicionar, mover ou remover um arquivo, atualize a folha correspondente na árvore. Registre o que o arquivo entrega aos consumidores. Se ele importa estilos, descreva sua posição na cascata. Se é um teste, indique o comportamento que ele protege. Execute `make check PART=docs` para detectar caminhos ausentes, duplicados ou desatualizados.
 
 - [Índice da documentação](../README.md)
 - [Como verificar uma alteração](../guides/verification.md)

@@ -2,6 +2,17 @@ import { rm } from "node:fs/promises";
 import { basename } from "node:path";
 import { sheetsFor, styleSheets } from "~/application/routing/section";
 
+const deferred = Bun.fileURLToPath(
+  new URL("../../src/ui/text/deferred.ts", import.meta.url),
+);
+
+export const deferredFormatting: Bun.BunPlugin = {
+  name: "deferred-formatting",
+  setup(build) {
+    build.onResolve({ filter: /^~\/ui\/text\/formats$/ }, () => ({ path: deferred }));
+  },
+};
+
 type Options = Pick<Bun.BuildConfig, "conditions" | "define" | "plugins" | "splitting">;
 
 export async function compile(

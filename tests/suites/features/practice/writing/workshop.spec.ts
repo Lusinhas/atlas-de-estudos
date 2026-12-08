@@ -108,10 +108,9 @@ test("o rascunho salva sozinho depois de uma pausa na digitação", async ({
   );
 });
 
-test("no celular, a proposta e o rascunho alternam no mesmo lugar", async ({
-  page,
-  site,
-}) => {
+test("no celular, a proposta e o rascunho alternam no mesmo lugar", {
+  tag: "@celular",
+}, async ({ page, site }) => {
   await enroll(page, site);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(address(site, "/redacoes/espaco"));
@@ -128,7 +127,10 @@ test("no celular, a proposta e o rascunho alternam no mesmo lugar", async ({
   await expect(page.getByRole("button", { name: "Salvar rascunho" })).toBeInViewport();
 });
 
-test("as abas da oficina cabem inteiras em 320 px", async ({ page, site }) => {
+test("as abas da oficina cabem inteiras em 320 px", { tag: "@celular" }, async ({
+  page,
+  site,
+}) => {
   await page.setViewportSize({ width: 320, height: 640 });
 
   for (const path of ["/redacoes", "/redacoes/modelos", "/redacoes/repertorios"]) {

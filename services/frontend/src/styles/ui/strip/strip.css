@@ -15,14 +15,6 @@
   min-height: 44px;
 }
 
-.strip > .strip-divider {
-  flex: none;
-  align-self: center;
-  width: 1px;
-  height: 28px;
-  background: var(--line-strong);
-}
-
 @media (max-width: 720px) {
   .strip {
     padding: var(--space-2);
@@ -30,9 +22,5 @@
 
   .strip > .button {
     flex: 1 1 100%;
-  }
-
-  .strip > .strip-divider {
-    display: none;
   }
 }

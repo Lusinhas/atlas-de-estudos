@@ -1,4 +1,5 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
+import { token } from "~/platform/browser";
 
 for (const motion of ["no-preference", "reduce"] as const) {
   test(`a aba aberta da oficina usa a marca da navegação (${motion})`, async ({
@@ -18,17 +19,6 @@ for (const motion of ["no-preference", "reduce"] as const) {
     expect(await mark(tab)).toBe(`${current} normal -1`);
     expect(await dominant(page, tab)).toBe(current);
   });
-}
-
-function token(page: Page, name: string) {
-  return page.evaluate((property) => {
-    const probe = document.createElement("i");
-    probe.style.color = `var(${property})`;
-    document.body.append(probe);
-    const color = getComputedStyle(probe).color;
-    probe.remove();
-    return color;
-  }, name);
 }
 
 function mark(tab: Locator) {

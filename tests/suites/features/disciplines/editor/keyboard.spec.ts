@@ -1,4 +1,4 @@
-import { expect, type Page } from "@playwright/test";
+import { expect } from "@playwright/test";
 import {
   enter,
   open,
@@ -6,6 +6,7 @@ import {
   recordId,
   tile,
 } from "~/features/disciplines/support/editor";
+import { token } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 
 test("as setas escolhem o ícone, o foco aparece e a escolha é gravada", async ({
@@ -54,21 +55,9 @@ test("as setas escolhem o ícone, o foco aparece e a escolha é gravada", async 
   await expect(radio(page, "Globo")).toBeChecked();
 });
 
-async function token(page: Page, name: string) {
-  return page.evaluate((property) => {
-    const probe = document.createElement("span");
-    probe.style.color = `var(${property})`;
-    document.body.append(probe);
-    const color = getComputedStyle(probe).color;
-    probe.remove();
-    return color;
-  }, name);
-}
-
-test("os alvos do seletor têm 44 px e a grade se ajusta a 320 px", async ({
-  page,
-  site,
-}) => {
+test("os alvos do seletor têm 44 px e a grade se ajusta a 320 px", {
+  tag: "@celular",
+}, async ({ page, site }) => {
   await enter(page, site);
   await page.setViewportSize({ width: 320, height: 720 });
   await open(page, site, "/admin/disciplinas/novo");

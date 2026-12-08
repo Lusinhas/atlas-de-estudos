@@ -1,5 +1,6 @@
-import { expect, type Locator, type Page } from "@playwright/test";
+import { expect, type Locator } from "@playwright/test";
 import { enterTeam } from "~/features/entry/team/session";
+import { token } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
@@ -41,7 +42,9 @@ test("as chaves e as caixas marcadas usam o cinza de seleção, sem azul", async
   await page.emulateMedia({ reducedMotion: "reduce" });
   await enterTeam(page, site);
   await page.goto(`${site.origin}/admin/politicas`);
-  const tones = await selection(page);
+  const tones = await Promise.all(
+    ["--choice", "--choice-line", "--choice-ink"].map((name) => token(page, name)),
+  );
   const switches = page
     .getByRole("region", { name: "Acesso à plataforma" })
     .getByRole("switch");
@@ -74,22 +77,12 @@ test("no celular, a caixa da escolha múltipla dos filtros fica no cinza de sele
     return [style.backgroundColor, style.borderTopColor, style.color];
   });
 
-  expect(colors).toEqual(await selection(page));
-});
-
-function selection(page: Page) {
-  return page.evaluate(() =>
-    ["--choice", "--choice-line", "--choice-ink"].map((token) => {
-      const probe = document.createElement("i");
-      probe.style.color = `var(${token})`;
-      document.body.append(probe);
-      const color = getComputedStyle(probe).color;
-      probe.remove();
-
-      return color;
-    }),
+  expect(colors).toEqual(
+    await Promise.all(
+      ["--choice", "--choice-line", "--choice-ink"].map((name) => token(page, name)),
+    ),
   );
-}
+});
 
 function marked(input: Locator, third: "color" | "backgroundImage") {
   return input.evaluate((box: HTMLInputElement, property) => {

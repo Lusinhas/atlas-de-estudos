@@ -3,6 +3,7 @@ import { useLoad, useTask } from "~/features/notebook/shared";
 import type { Choice, Packet } from "~/features/offline";
 import { downloads, media, prepareReader, savePacket } from "~/features/offline";
 import { useCached } from "~/features/offline/download/cache";
+import { json } from "~/ui/session";
 
 export function size(bytes: number) {
   const [quantity, unit]: [number, string] =
@@ -68,13 +69,11 @@ function usePreview(id: string) {
 }
 
 async function consult(id: string, signal: AbortSignal): Promise<Packet> {
-  const response = await fetch(`/api/offline/${encodeURIComponent(id)}`, { signal });
-
-  if (!response.ok) {
-    throw new Error("Não foi possível consultar o conjunto.");
-  }
-
-  const packet: Packet = await response.json();
+  const packet: Packet = await json(
+    `/api/offline/${encodeURIComponent(id)}`,
+    { signal },
+    "Não foi possível consultar o conjunto.",
+  );
 
   if (packet.lesson?.lesson?.id !== id || packet.questions?.length !== 5) {
     throw new Error("Este conjunto está incompleto.");

@@ -1,5 +1,5 @@
 import type { Entry, Fields } from "~/features/sync/database";
-import { listCollections, update } from "~/features/sync/records";
+import { findEntry, listCollections, update } from "~/features/sync/records";
 
 export interface Attempt extends Fields {
   questionId: string;
@@ -45,6 +45,15 @@ export async function listAttempts(): Promise<Attempt[]> {
   return readAttempts([...answers, ...settings]);
 }
 
+export async function readAttempt(id: string): Promise<Attempt | undefined> {
+  const [answer, reason] = await Promise.all([
+    findEntry("answer", [id]),
+    findEntry("setting", [`question-error:${id}`]),
+  ]);
+
+  return answer ? attempt(answer, reason?.value) : undefined;
+}
+
 export function readAttempts(rows: Entry[]): Attempt[] {
   const reasons = new Map(
     rows
@@ -82,7 +91,7 @@ function optionalText(value: unknown) {
 }
 
 export async function saveReason(id: string, reason: string, expectedOwner?: string) {
-  const attempt = (await listAttempts()).find((item) => item.questionId === id);
+  const attempt = await readAttempt(id);
   await update(
     "setting",
     `question-error:${id}`,

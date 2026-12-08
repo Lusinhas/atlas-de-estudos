@@ -44,7 +44,7 @@ function Caption({ source, attribution }: { source?: Block; attribution?: string
   );
 }
 
-export function SourceCaption({ source }: { source: Block }) {
+function SourceCaption({ source }: { source: Block }) {
   return (
     <div className="rich">
       <p>

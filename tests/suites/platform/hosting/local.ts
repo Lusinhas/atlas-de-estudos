@@ -25,3 +25,10 @@ export function localOrigin(address: string) {
 
   return url.origin;
 }
+
+export function onLocalhost(origin: string) {
+  const address = new URL(origin);
+  address.hostname = "localhost";
+
+  return address.origin;
+}

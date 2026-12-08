@@ -41,7 +41,7 @@ export function hydrateListing(root: HTMLElement, islands: Islands = {}) {
   });
 }
 
-export function catalogResults(
+function catalogResults(
   form: HTMLFormElement | null,
   container: HTMLElement,
   controls: FilterControls | null = null,

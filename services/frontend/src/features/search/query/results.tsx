@@ -1,11 +1,5 @@
 import type { Api, PageProps } from "~/application/routing";
-import {
-  nameAreas,
-  narrowed,
-  pageLimit,
-  type Result,
-  search,
-} from "~/features/search/data";
+import { narrowed, pageLimit, type Result, search } from "~/features/search/data";
 import { PageHeader } from "~/ui/elements";
 import { Blank, Missing } from "./empty";
 import { Filters } from "./filters";
@@ -14,9 +8,7 @@ import { Groups } from "./groups";
 const summary = "Procure aulas, questões, propostas de redação e estratégias de prova.";
 
 export async function loadSearch(url: URL, api: Api) {
-  const results = await search(url.searchParams.get("busca") ?? "", api, pageLimit);
-
-  return nameAreas(results, api);
+  return search(url.searchParams.get("busca") ?? "", api, pageLimit);
 }
 
 export function SearchPage({ url, data }: PageProps) {

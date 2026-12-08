@@ -26,7 +26,7 @@ test("o destino depois da entrada aceita só caminhos da mesma origem", () => {
   expect(safeNext("/aulas/matematica?pagina=2", origin)).toBe(
     "/aulas/matematica?pagina=2",
   );
-  expect(safeNext("/admin", origin)).toBe("/admin");
+  expect(safeNext("/admin", origin, "staff")).toBe("/admin");
 
   for (const value of [
     "//evil.test",

@@ -1,4 +1,5 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
+import { token } from "~/platform/browser";
 import { question } from "~/platform/fixtures/catalog";
 import { deliver } from "./exam";
 
@@ -25,7 +26,7 @@ test("o preparo limita o tamanho ao que o acervo oferece", async ({ page }) => {
   );
 });
 
-test("a entrega pede confirmação e a prova esconde a abertura da seção", async ({
+test("a entrega pede confirmação e o resultado leva aos erros e à resolução", async ({
   page,
 }) => {
   await page.goto("/simulados");
@@ -54,13 +55,6 @@ test("a entrega pede confirmação e a prova esconde a abertura da seção", asy
   await expect(
     page.getByRole("heading", { name: "Resultado do simulado", level: 1 }),
   ).toBeFocused();
-});
-
-test("o resultado leva aos erros e à resolução de cada questão", async ({ page }) => {
-  await page.goto("/simulados");
-  await page.getByRole("button", { name: "Iniciar simulado" }).click();
-  await page.getByRole("radio", { name: /A Um/ }).check();
-  await deliver(page, "Você respondeu a questão.");
 
   const corrections = page.locator(".sim-correction");
   await expect(corrections.getByRole("link", { name: "Questão 1" })).toHaveAttribute(
@@ -75,7 +69,7 @@ test("o resultado leva aos erros e à resolução de cada questão", async ({ pa
   await expect(corrections.getByRole("listitem")).toHaveCount(1);
   await expect(corrections.locator(".question-pen[data-kind='wrong']")).toHaveCount(1);
   const outcome = corrections.getByText("Incorreta", { exact: true });
-  await expect(outcome).toHaveCSS("color", await ink(page, "--text-soft"));
+  await expect(outcome).toHaveCSS("color", await token(page, "--text-soft"));
   await expect(page.getByRole("link", { name: "Abrir caderno de erros" })).toHaveCount(
     0,
   );
@@ -83,14 +77,3 @@ test("o resultado leva aos erros e à resolução de cada questão", async ({ pa
   await page.getByRole("button", { name: "Iniciar outro simulado" }).click();
   await expect(page.getByRole("button", { name: "Iniciar simulado" })).toBeVisible();
 });
-
-function ink(page: Page, name: string) {
-  return page.evaluate((property) => {
-    const probe = document.createElement("i");
-    probe.style.color = `var(${property})`;
-    document.body.append(probe);
-    const color = getComputedStyle(probe).color;
-    probe.remove();
-    return color;
-  }, name);
-}

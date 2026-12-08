@@ -94,7 +94,7 @@ O token de notificações e a URL do webhook nunca entram nos pacotes publicados
 ## Quero testar sem disparar um aviso de verdade
 
 ```sh
-make test-operations
+make test PART=operations
 ```
 
 O comando confere a configuração, os conflitos de destino e as respostas da API com um envio simulado. Para incluir os contratos dos Workers e os fluxos no navegador, rode `make test`, como explica o guia de [verificação](verification.md).
@@ -114,7 +114,7 @@ A rota `GET /api/health` confere se o D1 lê a configuração básica do banco e
 Para medir pelo endereço público, troque a origem do exemplo pela sua:
 
 ```sh
-ATLAS_PROBE_ORIGIN=https://estudos.example.org make probe-health
+ATLAS_PROBE_ORIGIN=https://estudos.example.org make probe PART=health
 ```
 
 O comando consulta `/api/health` pelo frontend, com prazo de cinco segundos. Se o serviço estiver degradado, a conexão falhar ou a resposta for 502, 503 ou 504, ele tenta de novo uma vez, 750 ms depois. O resultado `recovered` mostra que a primeira tentativa falhou e a segunda deu certo. Falhas que continuam, redirecionamentos e respostas inesperadas encerram o comando com erro.
@@ -128,7 +128,7 @@ Uma aula pode responder HTTP 200 e mesmo assim não abrir no leitor, ou o botão
 3. Na raiz do projeto, instale o Chromium e rode a sonda, trocando a origem pelo endereço do seu Atlas, sem caminho, parâmetros ou senha:
 
    ```sh
-   make chromium
+   make install PART=chromium
    ATLAS_PROBE_ORIGIN=https://estudos.example.org make probe
    ```
 

@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Control, described } from "~/features/editor/controls";
 import { display } from "~/features/editor/fields/blocks";
 import type { Row } from "~/features/editor/session/state";
 import { type Choice, choices, labelOf, resolve } from "./options";
+import { useCurrent, useMatches } from "./search";
 
 interface RelationProps {
   id: string;
@@ -15,14 +16,25 @@ interface RelationProps {
   required?: boolean;
 }
 
-const guide = "Escolha na lista ou cole o identificador.";
+const guide = "Escolha na lista, busque pelo nome ou cole o identificador.";
 
 export function Relation(props: RelationProps) {
   const { id, label, name, problem, required } = props;
-  const list = choices(props.options);
-  const [typed, setTyped] = useState(() => labelOf(list, display(props.value)));
+  const value = display(props.value);
+  const [typed, setTyped] = useState(() => labelOf(choices(props.options), value));
+  const current = useCurrent(name, value, props.options);
+  const rows = useMatches(name, typed, [...(props.options ?? []), ...wrap(current)]);
+  const list = choices(rows);
   const chosen = resolve(list, typed);
   const hint = linked(list, chosen) ? `Identificador: ${chosen}` : guide;
+
+  useEffect(() => {
+    if (current) {
+      setTyped((shown) =>
+        shown === value ? labelOf(choices([current]), value) : shown,
+      );
+    }
+  }, [current, value]);
 
   return (
     <Control id={id} label={label} span={props.span} hint={hint} problem={problem}>
@@ -44,6 +56,10 @@ export function Relation(props: RelationProps) {
       </datalist>
     </Control>
   );
+}
+
+function wrap(row?: Row) {
+  return row ? [row] : [];
 }
 
 function linked(list: Choice[], id: string) {
