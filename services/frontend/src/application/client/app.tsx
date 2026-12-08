@@ -4,7 +4,7 @@ import { settingsMenu } from "~/application/routing/settings";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { Header, Missing, PublicBar, sectionLink } from "~/ui";
 import { SiteProvider } from "~/ui/brand";
-import type { SettingsAccount } from "~/ui/settings";
+import { type SettingsAccount, staffAccount } from "~/ui/settings";
 
 interface AtlasProps {
   page: Snapshot;
@@ -82,8 +82,9 @@ function Frame({ page, screen }: AtlasProps) {
   );
 }
 
-function viewerOf({ student }: Snapshot, account?: SettingsAccount) {
-  const team = student?.id ? undefined : account;
+function viewerOf({ student, team: staff }: Snapshot, account?: SettingsAccount) {
+  const session = staff === undefined ? undefined : staffAccount(staff);
+  const team = student?.id ? undefined : (account ?? session);
 
   return {
     signedIn: !!student?.id || !!team,

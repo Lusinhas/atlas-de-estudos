@@ -43,7 +43,7 @@ export function documentResponse(
     headers.set("x-request-id", requestId);
   }
 
-  if (page.student?.id || page.student?.restricted) {
+  if (page.student?.id || page.student?.restricted || page.team !== undefined) {
     headers.set("cache-control", "private, no-store");
   } else if (
     page.student &&

@@ -1,4 +1,9 @@
-import { accountEntry, authorize, privateRedirect } from "~/application/access";
+import {
+  accountEntry,
+  authorize,
+  editorialTeam,
+  privateRedirect,
+} from "~/application/access";
 import { pageTitle, route, type Snapshot, UnknownPage } from "~/application/routing";
 import { siteCache } from "~/application/site";
 import type { WorkerRuntime } from "~/application/worker";
@@ -92,6 +97,10 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       if (code >= 400 && code < 600) {
         state.status = code;
       }
+    }
+
+    if (state.status < 500) {
+      state.team = await editorialTeam(request, api, student?.id);
     }
   } catch (error) {
     const code = Number((error as { status?: number })?.status);

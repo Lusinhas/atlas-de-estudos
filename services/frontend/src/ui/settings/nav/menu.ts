@@ -29,6 +29,18 @@ export function homeBack(name: string) {
   return { href: "/", label: `Voltar ao ${name}` };
 }
 
+export function staffAccount(name: string): SettingsAccount {
+  return {
+    name,
+    role: "Área editorial",
+    links: [
+      { href: "/admin/conta", label: "Conta editorial", icon: "key" },
+      { href: "/admin", label: "Área editorial", icon: "edit" },
+    ],
+    signout: { href: "/admin/conta", label: "Sair da área editorial", icon: "logout" },
+  };
+}
+
 export function currentLink(menu: SettingsMenu, path: string) {
   const hrefs = menu.groups.flatMap(({ links }) => links.map(({ href }) => href));
   const matches = hrefs.filter(
