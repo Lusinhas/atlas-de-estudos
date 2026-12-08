@@ -201,6 +201,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/scene/glyphs/](../../services/frontend/tests/scene/glyphs/)
 
 - [glyph.test.ts](../../services/frontend/tests/scene/glyphs/glyph.test.ts) — Confere que o traço de ícone fica parado, sem sombra e marcado no HTML, que a espessura acompanha os ícones da interface de 20 a 32 px sem hachura, que o ladrilho compacto põe o traço de 24 px numa caixa de 40 px, inclusive com imagem própria, e que as listagens sem hidratação mantêm a variante.
+- [cache.test.ts](../../services/frontend/tests/scene/glyphs/cache.test.ts) — Confere que a chave do ícone guardado muda com o modelo, o tamanho, as cores e a variante e que a cena visível ao montar não espera o tempo ocioso.
 
 ### [tests/search/](../../services/frontend/tests/search/)
 

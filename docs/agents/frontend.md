@@ -1606,12 +1606,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/scene/index.ts) — Expõe o componente `Scene`, as chaves `models` com os nomes `labels` em português, a validação `isModel` e os tipos `Model`, `Preset` e `Variant`, sem incluir o renderizador no módulo da página.
 
+**[ui/scene/cache/](../../services/frontend/src/ui/scene/cache/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/cache/index.ts) — Expõe a chave e a prateleira dos ícones parados já desenhados.
+- [key.ts](../../services/frontend/src/ui/scene/cache/key.ts) — Monta a chave de um ícone parado pelo modelo, a variante, a predefinição, a sombra, o tamanho da caixa, a densidade da tela e as cores do tema.
+- [shelf.ts](../../services/frontend/src/ui/scene/cache/shelf.ts) — Guarda em memória e no Cache Storage, num cache por versão do app que apaga os anteriores, o PNG de cada ícone parado, e pinta o guardado direto no canvas nas navegações seguintes.
+
 **[ui/scene/view/](../../services/frontend/src/ui/scene/view/)**
 
 - [index.ts](../../services/frontend/src/ui/scene/view/index.ts) — Expõe o componente das cenas.
+- [launch.ts](../../services/frontend/src/ui/scene/view/launch.ts) — Espera a cena entrar na tela; a que já está visível ao montar começa na hora, e as demais esperam o navegador ficar ocioso por no máximo 100 ms. Pinta o ícone parado guardado quando existe, sem importar o renderizador, e só o desenha de novo se o tema mudar; senão importa o renderizador uma única vez, antecipado nas cenas animadas, e guarda o quadro pronto.
 - [scene.tsx](../../services/frontend/src/ui/scene/view/scene.tsx) — Renderiza no servidor a caixa de `--scene-size` com a proporção de `width` e `height`, o canvas no tamanho da caixa e os atributos das escolhas. Sem `label`, a caixa fica oculta dos leitores de tela; com `label`, vira uma imagem nomeada.
 - [settings.ts](../../services/frontend/src/ui/scene/view/settings.ts) — Resolve os padrões de cada predefinição, inclusive a sombra hachurada da abertura e dos ícones parados e o traço de ícone, sempre parado e sem sombra, e grava as escolhas em atributos `data-` usados pelas folhas de estilo e pelos testes.
-- [loader.ts](../../services/frontend/src/ui/scene/view/loader.ts) — Espera a cena entrar na tela e o navegador ficar ocioso para importar o renderizador uma única vez, impede ativações duplicadas do mesmo canvas e mantém a caixa vazia quando o módulo, o `IntersectionObserver` ou o `ResizeObserver` faltam.
+- [loader.ts](../../services/frontend/src/ui/scene/view/loader.ts) — Liga cada canvas a uma `Launch`, impede ativações duplicadas do mesmo canvas e mantém a caixa vazia quando o `IntersectionObserver` ou o `ResizeObserver` faltam.
 
 **[ui/scene/presets/](../../services/frontend/src/ui/scene/presets/)**
 
@@ -1624,8 +1631,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/scene/render/index.ts) — Entrada do módulo carregado sob demanda. Valida a chave, carrega a malha e os traços, calcula a sombra de contato e entrega a cena animada ao relógio ou o ícone parado ao estúdio, devolvendo a liberação.
 - [clock.ts](../../services/frontend/src/ui/scene/render/clock.ts) — Conduz um único laço de quadros para as cenas animadas, pausa as que saem da tela e a aba oculta e, com movimento reduzido ou com `data-motion="paused"` no documento, observado por um único `MutationObserver`, desenha um só quadro parado na pose em que a cena estava, sem salto ao pausar nem ao retomar.
 - [stage.ts](../../services/frontend/src/ui/scene/render/stage.ts) — Mantém o contexto WebGL de uma cena animada, ajusta a resolução à caixa e à densidade da tela com um `ResizeObserver`, relê as cores quando o tema muda, revela o canvas depois do primeiro quadro e refaz os recursos quando o contexto perdido é restaurado.
-- [studio.ts](../../services/frontend/src/ui/scene/render/studio.ts) — Desenha os ícones parados num único contexto fora da tela com pelo menos o dobro de pixels, transfere cada quadro para o canvas do ícone em lotes de até 8 ms, redesenha os ícones montados quando o tema muda e libera o contexto depois de dois segundos ociosos.
-- [raster.ts](../../services/frontend/src/ui/scene/render/raster.ts) — Calcula a resolução pela caixa e pela densidade da tela, limitada a 1,6 milhão de pixels, monta a câmera e o estilo de cada quadro e entrega o quadro ao canvas visível.
+- [studio.ts](../../services/frontend/src/ui/scene/render/studio.ts) — Desenha os ícones parados num único contexto fora da tela com pelo menos o dobro de pixels, transfere cada quadro para o canvas do ícone em lotes de até 8 ms, avisa quando cada quadro fica pronto, redesenha os ícones montados quando o tema muda e só libera o contexto dois segundos depois que o último ícone sai da página.
+- [raster.ts](../../services/frontend/src/ui/scene/render/raster.ts) — Calcula a resolução pela caixa e pela densidade da tela, limitada a 1,6 milhão de pixels, monta a câmera e o estilo de cada quadro, desenha o ícone parado no contexto compartilhado com `shoot` e entrega o quadro ao canvas visível.
 
 **[ui/scene/gpu/](../../services/frontend/src/ui/scene/gpu/)**
 
