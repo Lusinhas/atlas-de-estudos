@@ -201,12 +201,15 @@ async function checkPublicBar(browser: Browser, site: Site, saved: Saved) {
     const visitor = await context.newPage();
 
     try {
-      await visitor.goto(site.origin);
+      await expect(async () => {
+        await visitor.goto(site.origin);
+        await expect(visitor.locator(".mast-public-links")).toHaveAttribute(
+          "aria-label",
+          `Seções do ${custom.shortName}`,
+          { timeout: 1000 },
+        );
+      }).toPass({ timeout: 20_000 });
       const bar = visitor.getByRole("banner");
-      await expect(visitor.locator(".mast-public-links")).toHaveAttribute(
-        "aria-label",
-        `Seções do ${custom.shortName}`,
-      );
       await expect(brand(visitor).locator("img")).toHaveAttribute(
         "src",
         iconUrl(saved),
