@@ -50,7 +50,7 @@ Números em tabelas, horários e contagens usam algarismos tabulares. Não use c
 - Os raios são `--radius-s` (4 px), `--radius-m` (6 px) e `--radius-l` (8 px). Não use raios maiores.
 - Os controles têm 40 px de altura, ou 44 px no toque; as linhas do menu lateral têm 36 px.
 - Toda superfície em repouso usa `--depth-rest`; controles usam `--depth-key`, com `--depth-key-hover` ao receber o ponteiro e `--depth-key-pressed` na pressão. Cartões navegáveis sobem para `--depth-raise`, menus e gavetas usam `--depth-float` e janelas modais `--depth-modal`.
-- Campos mantêm a borda nítida e um leve poço interno. O botão principal recebe uma sombra tingida de azul.
+- Campos e seleções têm a mesma superfície, 40 px de altura (a dos botões ao lado), 12 px de recuo, a borda de 1 px que se reforça ao passar o ponteiro e um leve poço interno; a seleção mostra a seta de 16 px e corta o texto com reticências. Toda seleção tem um rótulo visível. O botão principal recebe uma sombra tingida de azul.
 
 ### Movimento
 
@@ -106,6 +106,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
 | `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
+| `.eyebrow.signal` | Sobretítulo do cabeçalho de página (`eyebrow` do `PageHeader`): uma etiqueta pequena no tom da área, com cantos de 4 px e texto de 13 px, sem barra. Pode trazer um ícone pequeno da área e, quando leva a outra página, um link dentro dela. Não repita nele o nome da seção. |
 | `.sheet`, `.sheet-head`, `.sheet-body`, `.sheet-foot`, `.sheet-label`, `.sheet-number`, `.sheet-divider`, `.sheet-stack` | Caixa de conteúdo com cabeçalho, corpo e rodapé. Variantes `.reading` e `.quiet`. |
 | `.facts`, `.fact`, `.reference`, `.action-row` | Dados rotulados, referência de prova e linha de ações. |
 | `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos simples. Use a janela quando o grupo tiver um título funcional. |
@@ -181,7 +182,7 @@ A página tem até 1320 px de largura com margens de 16 a 40 px. Use somente os 
 
 - Alvos de toque têm pelo menos 44 px nas telas estreitas e com ponteiro de toque.
 - Textos atendem a WCAG 2.2 AA nos dois temas. Bordas de controle usam `--control-line`.
-- Todo controle mostra o anel de foco de 2 px. Não remova o contorno sem oferecer outro indicador.
+- Todo controle mostra o anel de foco de 2 px em `--focus`: o azul de caneta no tema claro e um azul-claro (`#7aa2ff`) no escuro, com pelo menos 5:1 sobre as superfícies e o fundo de seleção. Não remova o contorno sem oferecer outro indicador.
 - A raiz declara `scroll-padding-top` com a altura da barra, para o foco e as âncoras nunca ficarem sob ela.
 
 ## Estados de correção

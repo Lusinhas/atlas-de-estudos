@@ -122,8 +122,8 @@ test("a sessao de estudante só chega ao catálogo e à API de conta", async () 
   ).toBeNull();
   const reader = await site.get("/caderno/sem-rede/leitor.html", cookie);
   const offline = await reader.text();
-  expect(offline).toContain("A leitura sem rede está");
-  expect(offline).toContain("Voltar ao caderno");
+  expect(offline).not.toContain("A leitura sem rede está");
+  expect(offline).toContain("Aulas baixadas");
   expect(offline).not.toContain("Baixar conjunto");
   expect(reader.headers.get("cache-control")).toContain("private");
   expect(

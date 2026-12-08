@@ -7,7 +7,8 @@
     position: relative;
   }
 
-  .side-link[data-tip]::after {
+  .side-link[data-tip]::after,
+  .side-user[data-tip]::after {
     content: attr(data-tip);
     position: absolute;
     z-index: 40;
@@ -66,7 +67,9 @@
   }
 
   .side-link[data-tip]:hover::after,
-  .side-link[data-tip]:focus-visible::after {
+  .side-link[data-tip]:focus-visible::after,
+  .side-user[data-tip]:hover::after,
+  .side-user[data-tip]:focus-visible::after {
     opacity: 1;
     translate: 0 -50%;
     visibility: visible;

@@ -3,6 +3,7 @@ import {
   choose,
   type Facet,
   facetChoices,
+  formatCount,
   longList,
   type Option,
 } from "~/ui/filters/model";
@@ -58,7 +59,7 @@ function Item({ url, facet, option, chosen }: OptionsProps & { option: Option })
         <Icon name="check" size={16} />
         <span className="filters-label">{option.label}</span>
         {option.count !== undefined && (
-          <span className="filters-count">{option.count}</span>
+          <span className="filters-count">{formatCount(option.count)}</span>
         )}
       </a>
     </li>

@@ -13,6 +13,12 @@ export function watchAccess(restricted: boolean, authenticated: boolean) {
     document.documentElement.hidden = true;
   });
 
+  if (!authenticated) {
+    clearOffline();
+  }
+}
+
+function clearOffline() {
   if ("serviceWorker" in navigator) {
     void navigator.serviceWorker
       .getRegistration("/caderno/sem-rede/")

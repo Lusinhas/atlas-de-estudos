@@ -38,6 +38,7 @@
 
 .filters-options {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
   gap: 1px;
   min-height: 0;
@@ -55,6 +56,14 @@
 
 .filters-option[aria-current] > .icon {
   visibility: visible;
+  animation: filters-check var(--duration-base) var(--ease-snap);
+}
+
+@keyframes filters-check {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
 }
 
 .filters-label {

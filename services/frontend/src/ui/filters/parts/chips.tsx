@@ -2,7 +2,7 @@ import { Icon } from "~/ui/elements";
 import type { Applied } from "~/ui/filters/model";
 
 export function Chips({ items, reset }: { items: Applied[]; reset?: string }) {
-  if (!items.length) {
+  if (!items.length && !reset) {
     return null;
   }
 
