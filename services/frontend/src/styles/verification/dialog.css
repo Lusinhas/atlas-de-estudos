@@ -12,6 +12,13 @@
   overflow: auto;
 }
 
+.account-dialog[data-closing]::backdrop,
+.account-erase[data-closing]::backdrop {
+  opacity: 0;
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-in);
+}
+
 .account-dialog-heading {
   display: flex;
   align-items: center;

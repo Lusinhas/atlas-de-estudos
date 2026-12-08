@@ -1,4 +1,5 @@
 import { useId, useRef, useState } from "react";
+import { closeModal } from "~/features/identity/controls";
 import { Icon } from "~/ui/elements";
 
 interface EraseProps {
@@ -30,7 +31,7 @@ export function Erase({ erased }: EraseProps) {
 
     try {
       await erase();
-      dialog.current?.close();
+      closeModal(dialog.current);
       erased();
     } catch (error) {
       setProblem(error instanceof Error ? error.message : failure);
@@ -56,8 +57,9 @@ export function Erase({ erased }: EraseProps) {
         aria-labelledby={id}
         aria-describedby={`${id}-detail`}
         onCancel={(event) => {
-          if (busy) {
-            event.preventDefault();
+          event.preventDefault();
+          if (!busy) {
+            closeModal(dialog.current);
           }
         }}
       >
@@ -79,7 +81,7 @@ export function Erase({ erased }: EraseProps) {
             type="button"
             className="button"
             disabled={busy}
-            onClick={() => dialog.current?.close()}
+            onClick={() => closeModal(dialog.current)}
           >
             Cancelar
           </button>

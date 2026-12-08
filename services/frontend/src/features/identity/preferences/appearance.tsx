@@ -17,8 +17,11 @@ export function Appearance() {
           title="Tema da interface"
           description="Claro, escuro ou o mesmo tema do sistema. A escolha vale neste aparelho e nas outras abas abertas."
         >
-          <fieldset className="segmented setting-themes">
-            <legend className="visually-hidden">Tema da interface</legend>
+          <div
+            className="segmented setting-themes"
+            role="radiogroup"
+            aria-labelledby="preferences-tema-da-interface-titulo"
+          >
             {themes.map(([value, label, icon]) => (
               <label key={value}>
                 <input
@@ -31,7 +34,7 @@ export function Appearance() {
                 <span>{label}</span>
               </label>
             ))}
-          </fieldset>
+          </div>
         </SettingRow>
       </ContentSection>
       <ContentSection rows title="Movimento">

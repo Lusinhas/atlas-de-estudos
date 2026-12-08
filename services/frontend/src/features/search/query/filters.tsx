@@ -50,7 +50,7 @@ export function Filters({ url, results, total }: FiltersProps) {
         <SheetOpener id={id} count={applied.length} />
         <Clear reset={back} active={applied.length > 0} />
       </div>
-      <Chips items={applied} />
+      <Chips items={applied} reset={applied.length ? back : undefined} />
       <FilterSheet id={id} base={url} reset={back} facets={list} moreTitle="Filtros" />
       <Kept url={url} names={["busca"]} />
       <span hidden data-filter-total>

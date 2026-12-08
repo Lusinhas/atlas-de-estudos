@@ -1,5 +1,6 @@
 import { type ReactNode, type RefObject, useEffect, useId, useRef } from "react";
 import { Icon } from "~/ui/elements";
+import { afterMotion } from "~/ui/motion";
 
 interface DialogProps {
   title: string;
@@ -87,16 +88,19 @@ function useSettled(ref: RefObject<HTMLDialogElement | null>, finish?: () => voi
       return;
     }
 
-    let cancelled = false;
-    const transitions = ref.current.getAnimations();
-    void Promise.allSettled(transitions.map((motion) => motion.finished)).then(() => {
-      if (!cancelled) {
-        finish();
-      }
-    });
-
-    return () => {
-      cancelled = true;
-    };
+    return afterMotion(ref.current, finish);
   }, [ref, finish]);
+}
+
+export function closeModal(dialog: HTMLDialogElement | null, done?: () => void) {
+  if (!dialog?.open || dialog.hasAttribute("data-closing")) {
+    return;
+  }
+
+  dialog.setAttribute("data-closing", "");
+  afterMotion(dialog, () => {
+    dialog.close();
+    dialog.removeAttribute("data-closing");
+    done?.();
+  });
 }

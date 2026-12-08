@@ -1,4 +1,5 @@
 import { useId, useRef } from "react";
+import { closeModal } from "~/features/identity/controls";
 import { Icon } from "~/ui/elements";
 
 interface RemoveProps {
@@ -18,7 +19,7 @@ export function Remove({ pending, described, confirm }: RemoveProps) {
   }
 
   function accept() {
-    dialog.current?.close();
+    closeModal(dialog.current);
     confirm();
   }
 
@@ -40,6 +41,10 @@ export function Remove({ pending, described, confirm }: RemoveProps) {
         className="editor-remove"
         aria-labelledby={id}
         aria-describedby={`${id}-detail`}
+        onCancel={(event) => {
+          event.preventDefault();
+          closeModal(dialog.current);
+        }}
       >
         <h2 id={id}>Excluir este registro?</h2>
         <p id={`${id}-detail`}>
@@ -50,7 +55,7 @@ export function Remove({ pending, described, confirm }: RemoveProps) {
             ref={cancel}
             className="button"
             type="button"
-            onClick={() => dialog.current?.close()}
+            onClick={() => closeModal(dialog.current)}
           >
             Cancelar
           </button>

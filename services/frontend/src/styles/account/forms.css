@@ -37,12 +37,11 @@
 .setting-form {
   display: grid;
   gap: var(--space-4);
-  max-width: calc(34rem + 2 * var(--pad-box));
   padding: var(--space-1) var(--pad-box) var(--space-5);
 }
 
-.setting-form.field-grid {
-  max-width: none;
+.setting-form:not(.field-grid) > * {
+  max-width: 34rem;
 }
 
 .settings-form {

@@ -81,7 +81,7 @@
 
 @media (max-width: 720px) {
   .editor-totals tbody tr {
-    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-columns: minmax(0, 1fr) auto 5.5rem;
     align-items: center;
     gap: var(--space-3);
     padding-block: var(--space-3);
@@ -90,6 +90,10 @@
   .editor-totals tbody th,
   .editor-totals td.editor-record-actions {
     grid-column: auto;
+  }
+
+  .editor-totals td.editor-record-actions {
+    justify-content: flex-end;
   }
 
   .editor-totals td[data-label]::before {

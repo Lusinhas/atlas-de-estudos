@@ -29,6 +29,12 @@
   width: min(30rem, 100vw - 2 * var(--space-4));
 }
 
+.editor-remove[data-closing]::backdrop {
+  opacity: 0;
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-in);
+}
+
 .editor-remove > p {
   margin-top: var(--space-3);
   color: var(--text-soft);
