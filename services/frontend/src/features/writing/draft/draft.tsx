@@ -34,7 +34,7 @@ export function Draft({ id, title, path }: DraftProps) {
     >
       <header className="wr-draft-head">
         <h2 id="rascunho-titulo">Seu rascunho</h2>
-        <p className="wr-draft-state" data-tone={stateTones[state]}>
+        <p className="meta wr-draft-state" data-tone={stateTones[state]}>
           <span key={state}>{stateLabel(state, draft.at)}</span>
           <span>{wordCount(draft.text)}</span>
         </p>

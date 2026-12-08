@@ -291,7 +291,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/essay/](../../services/frontend/src/styles/practice/essay/)
 
 - [index.ts](../../services/frontend/src/styles/practice/essay/index.ts) — Reúne as folhas de documento, as páginas de proposta e rascunho e o modelo comentado da oficina, carregados depois das folhas da oficina.
-- [draft.css](../../services/frontend/src/styles/practice/essay/draft.css) — Desenha o painel de rascunho fixo à altura da tela, com estado e contagem separados por espaço, folha pautada e rodapé de gravação, que fica preso à base no celular.
+- [draft.css](../../services/frontend/src/styles/practice/essay/draft.css) — Desenha o painel de rascunho fixo à altura da tela, com estado e contagem na linha `.meta`, folha pautada e rodapé de gravação, que fica preso à base no celular.
 - [model.css](../../services/frontend/src/styles/practice/essay/model.css) — Coloca o texto do modelo em painel de leitura e numera os comentários expansíveis da coluna lateral.
 - [prompt.css](../../services/frontend/src/styles/practice/essay/prompt.css) — Formata a abertura, o tema numa caixa com borda de 1 px e fundo na cor da área, a fonte original como dado rotulado e a lista de orientações da proposta com letras na cor da área.
 - [sheet.css](../../services/frontend/src/styles/practice/essay/sheet.css) — Desenha as folhas da proposta como documentos com barra de título, corpo de leitura e crédito no rodapé, com a folha do tema na cor da área.
@@ -314,7 +314,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/question/index.ts) — Agrupa a dificuldade, a folha da questão, os blocos da coluna lateral e as alternativas.
 - [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha as alternativas como linhas da folha com bolhas de cartão-resposta, preenchidas ao marcar, com o texto alinhado ao enunciado.
-- [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque, a prova por banca e ano e os demais dados separados por espaço.
+- [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque, a prova por banca e ano e os demais dados na linha `.meta`, separados por pontos médios.
 - [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Desenha a folha da questão como uma única caixa com recuo `--pad-box` e filetes entre cabeçalho, apoio, enunciado, alternativas e rodapé, e alinha a resposta discursiva.
 - [sidebar.css](../../services/frontend/src/styles/practice/question/sidebar.css) — Dimensiona as anotações e os avisos da coluna lateral e desenha as anotações dobradas no lugar no celular.
 

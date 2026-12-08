@@ -32,10 +32,6 @@
 }
 
 .pr-sheet-source {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 var(--space-4);
   min-width: 0;
   color: var(--text-faint);
   font: var(--size-small) / 1.4 var(--font-ui);

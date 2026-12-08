@@ -16,7 +16,7 @@ export function SheetHead({ number, total, identity, facts }: HeadProps) {
         <span>Questão</span> <b>{padded(number)}</b>
         {total !== undefined && <span> de {padded(total)}</span>}
       </p>
-      <p className="pr-sheet-source">
+      <p className="meta pr-sheet-source">
         <strong>{identity}</strong>
         {present.map((fact) => (
           <span key={String(fact)}>{fact}</span>

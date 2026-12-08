@@ -1112,7 +1112,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/writing/draft/](../../services/frontend/src/features/writing/draft/)**
 
 - [desk.tsx](../../services/frontend/src/features/writing/draft/desk.tsx) — Divide a página entre a proposta e o rascunho fixo no computador e, no celular, alterna as duas vistas pelo seletor **Proposta | Rascunho** com uma troca animada.
-- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Apresenta o rascunho em folha pautada com o estado e a contagem de palavras, **Salvar rascunho** para o estudante conectado e **Entre para salvar seu rascunho** para o visitante.
+- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Apresenta o rascunho em folha pautada com o estado e a contagem de palavras numa linha `.meta`, **Salvar rascunho** para o estudante conectado e **Entre para salvar seu rascunho** para o visitante.
 - [index.ts](../../services/frontend/src/features/writing/draft/index.ts) — Expõe a mesa de escrita e o editor de rascunho da oficina.
 - [saving.ts](../../services/frontend/src/features/writing/draft/saving.ts) — Carrega o rascunho do caderno do estudante conectado e o salva sozinho 1,5 s depois da última digitação e ao esconder a página, além do salvamento explícito; para visitantes, não lê nem grava.
 - [status.ts](../../services/frontend/src/features/writing/draft/status.ts) — Deriva o estado do rascunho, inclusive o de visitante e a falha, o rótulo com a hora do último salvamento e a contagem de palavras.
@@ -1407,7 +1407,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [badge.tsx](../../services/frontend/src/ui/practice/listing/badge.tsx) — Mostra a etiqueta de dificuldade com barras pixeladas, tom do estado e nome acessível.
 - [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe a paginação, a etiqueta de dificuldade e os filtros comuns das listas de prática.
 - [filters.tsx](../../services/frontend/src/ui/practice/listing/filters.tsx) — Declara a instituição múltipla e o ano das provas e das propostas, o campo **Ano** de **Mais filtros** e o rótulo **Mais filtros (n)** com a contagem dos filtros guardados ali.
-- [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta.
+- [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta, com o total e a página atual numa linha `.meta`.
 
 **[ui/practice/reading/](../../services/frontend/src/ui/practice/reading/)**
 
@@ -1418,7 +1418,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/practice/sheet/](../../services/frontend/src/ui/practice/sheet/)**
 
-- [head.tsx](../../services/frontend/src/ui/practice/sheet/head.tsx) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque, a prova por banca e ano e os demais dados em linha.
+- [head.tsx](../../services/frontend/src/ui/practice/sheet/head.tsx) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque e a prova por banca e ano seguida dos demais dados numa linha `.meta`.
 - [index.ts](../../services/frontend/src/ui/practice/sheet/index.ts) — Expõe o cabeçalho da folha e as marcas de caneta.
 - [marks.tsx](../../services/frontend/src/ui/practice/sheet/marks.tsx) — Desenha as marcas de caneta da correção (círculo, visto e xis) com traço que se desenha uma vez.
 
