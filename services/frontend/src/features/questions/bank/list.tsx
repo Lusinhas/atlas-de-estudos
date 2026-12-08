@@ -85,7 +85,6 @@ function Item({ q, scope, page }: { q: Question; scope: string; page: number }) 
 function Empty({ workshop }: { workshop?: string }) {
   return (
     <p className="pr-catalog-notice" role="status">
-      <Icon name="search" size={32} />
       {workshop ? (
         <span>
           Consulte as <a href={workshop}>propostas de redação na oficina</a>.

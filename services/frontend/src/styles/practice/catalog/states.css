@@ -1,19 +1,6 @@
 .pr-catalog-notice {
-  display: grid;
-  justify-items: center;
-  gap: var(--space-3);
-  padding: var(--space-10) var(--space-5);
+  padding: var(--pad-box);
   color: var(--text-soft);
-  text-align: center;
-  text-wrap: balance;
-}
-
-.pr-catalog-notice > p {
-  max-width: 48ch;
-}
-
-.pr-catalog-notice > svg {
-  color: var(--text-faint);
 }
 
 [data-catalog-results] .pr-list {

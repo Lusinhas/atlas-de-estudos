@@ -68,7 +68,6 @@ function Results({ url, listing, found }: ResultsProps) {
       </ul>
       {!listing.items.length && (
         <p className="pr-catalog-notice" role="status">
-          <Icon name="search" size={32} />
           Nenhuma prova encontrada para essa seleção.
         </p>
       )}

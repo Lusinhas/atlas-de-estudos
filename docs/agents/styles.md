@@ -252,7 +252,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [action.css](../../services/frontend/src/styles/practice/catalog/action.css) — Desenha o verbo e a seta de cada linha e o número em caixa de margem, com passagem do ponteiro em `--overlay` e verbo oculto no celular.
 - [lists.css](../../services/frontend/src/styles/practice/catalog/lists.css) — Separa por filetes as linhas dos painéis de cadernos, questões e propostas, com altura mínima de 64 px, recuo `--pad-box`, número opcional, título limitado a duas linhas e título em cor de link sob o ponteiro.
 - [pager.css](../../services/frontend/src/styles/practice/catalog/pager.css) — Fecha o painel com o intervalo exibido e as teclas de página, a página atual no tom suave `--choice`, o recuo `--pad-box` e a centralização no celular.
-- [states.css](../../services/frontend/src/styles/practice/catalog/states.css) — Centraliza o aviso de busca sem resultados, esmaece as linhas durante o carregamento e escalona a entrada inicial com múltiplos de `--stagger`.
+- [states.css](../../services/frontend/src/styles/practice/catalog/states.css) — Deixa o aviso de busca sem resultados compacto, com o recuo padrão das caixas e o texto numa linha, como na biblioteca de aulas, esmaece as linhas durante o carregamento e escalona a entrada inicial com múltiplos de `--stagger`.
 
 ### [practice/coaching/](../../services/frontend/src/styles/practice/coaching/)
 

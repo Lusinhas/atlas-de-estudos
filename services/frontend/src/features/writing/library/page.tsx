@@ -101,7 +101,6 @@ function guided(url: URL) {
 function Empty({ tab, published }: { tab: Section; published: number }) {
   return (
     <div className="pr-catalog-notice" role="status">
-      <Icon name={published ? "search" : tab.icon} size={32} />
       <p>
         {published
           ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."
