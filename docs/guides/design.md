@@ -142,7 +142,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Leitura e detalhe | `.detail` com a medida de leitura na coluna principal e o contexto na lateral. Toda ação principal da lateral precisa existir também no fim da coluna principal, para chegar ao celular. |
 | Próximo passo | Toda página de detalhe termina a coluna principal com `.next-step`. |
 | Início | Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos." com a pilha de livros no estúdio. Os dois veem os cartões dos caminhos e a faixa **Sobre o Atlas**. |
-| Rodapé | Mapa do site em duas colunas de links compactos, com a marca à esquerda e uma faixa fina com a documentação da API, o acesso da equipe e os créditos. |
+| Rodapé | Não há rodapé. **Mais**, no pé do menu lateral, reúne **Créditos das artes** (que leva à seção Sobre o Atlas do Início), **Documentação da API** e **Acesso da equipe** nas instalações abertas. Não crie mapas do site no fim das páginas. |
 | Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir**; concluído, fica verde com **Concluída**. |
 
 ## Conta e configurações

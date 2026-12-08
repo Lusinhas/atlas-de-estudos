@@ -78,7 +78,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
 - [arrows.ts](../../services/frontend/src/application/documentation/arrows.ts) — Substitui as setas do Swagger pelo desenho pixelado de 16 px do Atlas, girado meia volta quando o grupo está aberto.
-- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra do Atlas, o caminho, a faixa de título com o link do contrato OpenAPI e o rodapé do site, e ativa a base escura do leitor.
+- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra do Atlas, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, e ativa a base escura do leitor.
 - [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria.
 - [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais.
 
@@ -1271,11 +1271,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [view.tsx](../../services/frontend/src/ui/emblem/view.tsx) — Desenha o ícone numa caixa quadrada: um objeto 3D parado com o nome em português ou uma imagem própria com o texto alternativo, ambos decorativos quando o texto ao lado já nomeia o item.
 - [listing.ts](../../services/frontend/src/ui/emblem/listing.ts) — Encontra os ícones 3D do HTML de uma listagem sem hidratação e prepara a cena de cada um para ser hidratada no próprio lugar.
 
-**[ui/footer/](../../services/frontend/src/ui/footer/)**
+**[ui/about/](../../services/frontend/src/ui/about/)**
 
-- [index.ts](../../services/frontend/src/ui/footer/index.ts) — Expõe o rodapé da estrutura compartilhada.
-- [bar.tsx](../../services/frontend/src/ui/footer/bar.tsx) — Organiza o rodapé como mapa do site: a marca e a frase do Atlas e as colunas Estudar, Seu caderno e Atlas, com a documentação da API, a área editorial e os créditos, marcando a página aberta.
-- [credits.tsx](../../services/frontend/src/ui/footer/credits.tsx) — Abre os créditos das ilustrações no painel nativo do rodapé.
+- [index.ts](../../services/frontend/src/ui/about/index.ts) — Expõe o menu **Mais** do pé do menu lateral.
+- [more.tsx](../../services/frontend/src/ui/about/more.tsx) — Abre para cima, pela Popover API e também sem JavaScript, o menu **Mais** com **Créditos das artes**, que leva à seção Sobre o Atlas do Início, **Documentação da API** e, nas instalações abertas, **Acesso da equipe**. No trilho, resta o ícone com a dica.
 
 **[ui/glyphs/](../../services/frontend/src/ui/glyphs/)**
 

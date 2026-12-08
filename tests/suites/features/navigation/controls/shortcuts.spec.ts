@@ -4,7 +4,7 @@ import { test } from "~/platform/hosting/site";
 
 const current = ["rgb(231, 231, 227)", "rgb(24, 25, 27)"];
 
-test("sem sessão, a barra oferece a entrada e esconde o caderno pessoal", async ({
+test("sem sessão, a barra ou o pé do menu oferecem a entrada e escondem o caderno pessoal", async ({
   page,
   site,
 }) => {
@@ -13,22 +13,15 @@ test("sem sessão, a barra oferece a entrada e esconde o caderno pessoal", async
   const shortcuts = page
     .getByRole("banner")
     .getByRole("navigation", { name: "Atalhos pessoais" });
-  const login = shortcuts.getByRole("link", { name: "Entrar" });
+  const wide = (page.viewportSize()?.width ?? 0) >= 1024;
+  const login = (wide ? page.locator("#secoes") : shortcuts).getByRole("link", {
+    name: "Entrar",
+  });
 
   await expect(login).toHaveAttribute("href", "/?conta=entrar");
   await expect(shortcuts.getByRole("link", { name: "Meu caderno" })).toHaveCount(0);
   await expect(page.getByRole("navigation", { name: "Seu caderno" })).toHaveCount(0);
-
-  const footer = page
-    .getByRole("contentinfo")
-    .getByRole("navigation", { name: "Rodapé" });
-  for (const [name, href] of [
-    ["Meu caderno", "/caderno"],
-    ["Revisão espaçada", "/caderno/revisao"],
-    ["Estudar sem rede", "/caderno/sem-rede"],
-  ] as const) {
-    await expect(footer.getByRole("link", { name })).toHaveAttribute("href", href);
-  }
+  await expect(page.getByRole("contentinfo")).toHaveCount(0);
 
   await login.focus();
   await login.press("Enter");
