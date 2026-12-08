@@ -3,7 +3,6 @@ import type { Snapshot } from "~/application/routing";
 import { settingsMenu } from "~/application/routing/settings";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { Header, Missing, PublicBar, sectionLink } from "~/ui";
-import { Footer } from "~/ui/footer";
 
 export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) {
   const url = new URL(page.url);
@@ -47,7 +46,6 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
           sections={!page.landing && url.pathname !== "/"}
         />
         {content}
-        <Footer path={url.pathname} />
       </>
     );
   }
@@ -62,7 +60,6 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
         settings={settingsMenu(url.pathname, page.student)}
       />
       {content}
-      <Footer path={url.pathname} />
     </>
   );
 }
@@ -72,6 +69,7 @@ function viewerOf({ student }: Snapshot) {
     signedIn: !!student?.id,
     name: student?.name,
     staff: !!student?.editorial,
+    editorial: !student?.restricted || !!student?.editorial,
     restricted: !!student?.restricted,
     registration: !!student?.registrationOpen,
   };

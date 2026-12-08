@@ -1,6 +1,5 @@
 import { StyleSheets } from "~/application/server/head";
 import { Icon, PageHeader } from "~/ui/elements";
-import { Footer } from "~/ui/footer";
 import { Header } from "~/ui/header";
 import { Crumb } from "~/ui/page";
 
@@ -36,6 +35,7 @@ export function Layout({ restricted }: { restricted: boolean }) {
             viewer={{
               signedIn: restricted,
               staff: false,
+              editorial: !restricted,
               restricted,
               registration: false,
             }}
@@ -43,7 +43,6 @@ export function Layout({ restricted }: { restricted: boolean }) {
           <main id="conteudo" tabIndex={-1}>
             <Reference />
           </main>
-          <Footer path={address.pathname} />
         </div>
       </body>
     </html>

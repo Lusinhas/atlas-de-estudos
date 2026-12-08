@@ -540,7 +540,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo), cabeçalhos de seção e colunas fixas sob `--sticky-top`.
-- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo e o rodapé à direita, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha cortada pelo início.
+- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha cortada pelo início.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
 - [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`.
 
@@ -569,16 +569,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [appearance.css](../../services/frontend/src/styles/ui/status/appearance.css) — Organiza o painel **Aparência** com o seletor de tema e a pausa das animações.
 - [pause.css](../../services/frontend/src/styles/ui/status/pause.css) — Reúne a pausa de toda animação em laço, como a faixa corrida, os esqueletos, as reticências, a faixa de carregamento e a sincronização do caderno, com `animation-play-state: paused` sob `data-motion="paused"`.
 
-### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
+### [ui/about/](../../services/frontend/src/styles/ui/about/)
 
-- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega o rodapé, o painel de créditos e sua abertura.
-- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Organiza o rodapé como mapa do site, com a marca e a frase ao lado de três colunas de links que viram duas no celular, com alvos de 44 px no toque.
-- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Apresenta o painel de créditos com cabeçalho, botão de fechar e texto, com alvos de toque ampliados.
-- [popover.css](../../services/frontend/src/styles/ui/footer/popover.css) — Ancora o painel de créditos sobre o botão quando o navegador permite e o desenrola para cima na abertura, recolhendo-o com esmaecimento no fechamento.
+- [index.ts](../../services/frontend/src/styles/ui/about/index.ts) — Carrega o menu **Mais** depois das interações, para que a posição ancorada vença a do menu genérico.
+- [more.css](../../services/frontend/src/styles/ui/about/more.css) — Desenha o item **Mais** como uma linha do menu lateral e ancora seu menu acima dele, desenrolando de baixo para cima, com o item aberto no fundo suave.
 
 ### [ui/brand/](../../services/frontend/src/styles/ui/brand/)
 
-- [index.ts](../../services/frontend/src/styles/ui/brand/index.ts) — Carrega a marca do Atlas, usada no cabeçalho e no rodapé. Vem antes do cabeçalho na cascata.
+- [index.ts](../../services/frontend/src/styles/ui/brand/index.ts) — Carrega a marca do Atlas, usada no cabeçalho. Vem antes do cabeçalho na cascata.
 - [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Compõe a assinatura com o símbolo de 32 px e o nome em duas linhas, “Atlas” e “de estudos”, na altura do símbolo, e leva a marca à cor de link sob o ponteiro.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)

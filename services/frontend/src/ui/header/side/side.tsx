@@ -1,3 +1,4 @@
+import { More } from "~/ui/about";
 import { currentSection, notebookTools } from "~/ui/header/order";
 import { type SettingsMenu, SettingsNav } from "~/ui/settings";
 import { AccountRow, type Viewer } from "./account";
@@ -24,6 +25,7 @@ export function Side({ path, viewer, settings }: SideProps) {
           )}
         </div>
         <div className="side-foot">
+          <More editorial={viewer.editorial && !viewer.staff} />
           <AccountRow viewer={viewer} path={path} />
         </div>
       </div>
