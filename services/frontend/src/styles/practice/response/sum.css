@@ -1,13 +1,5 @@
 .pr-sum {
-  overflow: clip;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--surface);
-}
-
-.pr-sum .pr-options {
-  border: 0;
-  border-radius: 0;
+  display: grid;
 }
 
 .pr-selection {
@@ -15,8 +7,8 @@
   align-items: baseline;
   justify-content: space-between;
   gap: var(--space-3);
-  padding: var(--space-3) var(--space-4);
-  border-top: 1px solid var(--line-strong);
+  padding: var(--space-3) var(--sheet-pad, var(--space-5));
+  border-top: 1px solid var(--line);
   background: var(--sunken);
   color: var(--text-soft);
   font: var(--size-label) / 1.4 var(--font-ui);
@@ -28,5 +20,6 @@
 
 .pr-selection strong {
   color: var(--text);
-  font: 400 var(--display-s) / 1 var(--font-display);
+  font: var(--weight-strong) var(--size-title) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }

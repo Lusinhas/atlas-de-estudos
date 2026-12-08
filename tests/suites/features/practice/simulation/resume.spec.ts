@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { deliver, openCard } from "./exam";
 
 test("o simulado retoma a resposta e a corrige no servidor", async ({ page }) => {
   await page.goto("/simulados");
@@ -29,10 +30,12 @@ test("o simulado retoma a resposta e a corrige no servidor", async ({ page }) =>
   await expect(page.getByRole("progressbar")).toHaveAccessibleName(
     "Questões respondidas 1 de 1",
   );
+  await openCard(page);
   await expect(
-    page.getByRole("button", { name: "Questão 1, respondida" }),
+    page.getByRole("button", { name: "Questão 1, respondida (B)" }),
   ).toHaveAttribute("aria-current", "step");
-  await page.getByRole("button", { name: "Corrigir simulado" }).click();
+  await page.keyboard.press("Escape");
+  await deliver(page, "Você respondeu a questão.");
 
   await expect(
     page.getByRole("heading", { name: "Resultado do simulado" }),

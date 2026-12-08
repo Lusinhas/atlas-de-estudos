@@ -1,5 +1,5 @@
 import type { Exam } from "~/features/exams";
-
+import type { Block } from "~/ui/practice/reading";
 import { excerpt } from "~/ui/text";
 
 const words: Record<string, string> = {
@@ -37,12 +37,22 @@ export function examLink(exam: Exam) {
   );
 }
 
+export function examTitle(exam: Exam) {
+  const { shortName, name } = exam.institution;
+
+  return `${shortName || name || ""} ${exam.year}`.trim();
+}
+
+export function bookletName(exam: Exam) {
+  return caption(exam.booklet) || exam.title;
+}
+
 export function webAddress(href?: string) {
   return href && /^https?:\/\//i.test(href) ? href : undefined;
 }
 
-export function snippet(text: string) {
-  const preview = excerpt(text, { limit: 230 });
+export function snippet(text: string, limit = 230) {
+  const preview = excerpt(text, { limit });
   const math = preview.match(/\\(?:[[(]|[A-Za-z]+)|\$/);
 
   if (math?.index && /^\\[A-Za-z]/.test(math[0])) {
@@ -50,4 +60,11 @@ export function snippet(text: string) {
   }
 
   return preview;
+}
+
+export function statementExcerpt(preview?: string, blocks: Block[] = []) {
+  const text = preview || blocks.map((block) => block.text ?? "").join(" ");
+  const plain = text.replace(/\s+/g, " ").trim();
+
+  return plain ? snippet(plain, 120) : undefined;
 }

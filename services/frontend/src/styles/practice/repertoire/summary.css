@@ -1,16 +1,13 @@
-.wr-ref {
-  --panel-open-surface: var(--raised);
-}
-
 .wr-ref > summary {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space-2) var(--space-6);
-  min-height: 56px;
+  min-height: 64px;
   padding: var(--space-3) var(--space-5);
   list-style: none;
-  transition: background-color var(--duration-quick) var(--ease-out);
+  cursor: pointer;
+  transition: background-color var(--tint-time) var(--ease-out);
 }
 
 .wr-ref > summary::-webkit-details-marker {
@@ -18,21 +15,20 @@
 }
 
 .wr-ref > summary:hover {
-  background: var(--panel-hover-surface, var(--overlay));
+  background: var(--overlay);
 }
 
 .wr-ref > summary:focus-visible {
-  outline-offset: -3px;
+  outline-offset: -2px;
 }
 
 .wr-ref[open] > summary {
   border-bottom: 1px solid var(--line);
-  background: var(--panel-open-surface);
 }
 
 .wr-ref-title {
   display: grid;
-  gap: var(--space-1);
+  gap: 2px;
   min-width: 0;
 }
 
@@ -41,9 +37,26 @@
   font: var(--weight-medium) var(--size-body) / var(--leading-tight) var(--font-text);
 }
 
+.wr-ref > summary:hover .wr-ref-title strong {
+  color: var(--link);
+}
+
 .wr-fold {
   display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
   color: var(--text-faint);
+}
+
+.wr-fold svg {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.wr-ref[open] .wr-fold svg {
+  rotate: 180deg;
 }
 
 @media (max-width: 720px) {

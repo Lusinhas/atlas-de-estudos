@@ -1,20 +1,47 @@
-.pr-paper {
+.pr-sheet {
+  --sheet-pad: var(--pad-box);
+  --gutter: 2.75rem;
   display: grid;
-  gap: var(--space-6);
   min-width: 0;
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-rest);
 }
 
-.pr-paper > .pr-reading {
+.pr-sheet > * + *,
+.pr-answer > * + * {
+  border-top: 1px solid var(--line);
+}
+
+.pr-sheet-body {
+  padding: var(--space-5) var(--sheet-pad) var(--space-4)
+    calc(var(--sheet-pad) + var(--gutter) + var(--space-3));
+}
+
+.pr-sheet-body > .pr-reading {
+  max-width: var(--measure);
   color: var(--text);
   font-size: var(--size-read);
 }
 
-.pr-paper > .pr-reading .rich p {
+.pr-sheet-body > .pr-reading .rich p {
   white-space: pre-wrap;
 }
 
-.pr-explanation .pr-reading {
-  font-size: var(--size-read);
+.pr-sheet-context {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--sheet-pad);
+}
+
+.pr-answer {
+  display: grid;
+}
+
+.pr-feedback:empty {
+  display: none;
 }
 
 .pr-self {
@@ -38,9 +65,27 @@
   color: var(--text-read);
 }
 
+.pr-answer > .pr-field,
+.pr-answer > .pr-self {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--sheet-pad);
+}
+
+.pr-answer textarea {
+  width: 100%;
+}
+
 @media (max-width: 720px) {
-  .pr-paper > .pr-reading,
-  .pr-explanation .pr-reading {
+  .pr-sheet {
+    --gutter: 30px;
+  }
+
+  .pr-sheet-body {
+    padding-left: var(--sheet-pad);
+  }
+
+  .pr-sheet-body > .pr-reading {
     font-size: var(--size-body);
   }
 }

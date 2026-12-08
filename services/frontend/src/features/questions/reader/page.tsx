@@ -1,68 +1,49 @@
-import { Line } from "~/features/practice/layout";
-import { Answer, propositions } from "~/features/questions/answer";
-import { Context } from "~/features/questions/document";
+import { propositions } from "~/features/questions/answer";
+import { Paper, questionRoute, Steps } from "~/features/questions/sheet";
 import { Guidance } from "~/features/questions/solution";
-import { PageHeader } from "~/ui/elements";
-import { Badge, caption, Frame, Reading } from "~/ui/practice";
+import { caption, Frame, Head, useNarrow } from "~/ui/practice";
+import { Notes } from "./notes";
 import type { Question } from "./question";
 import { Resources } from "./resources";
 
+const levels: Record<string, string> = {
+  facil: "Fácil",
+  medio: "Média",
+  dificil: "Difícil",
+};
+
 export function QuestionPage({ q, url }: { q: Question; url: URL }) {
-  const numeric = propositions(q).length > 0;
-  const booklet = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
-  const context = booklet ? `?${new URLSearchParams({ caderno: booklet })}` : "";
+  const route = questionRoute(q, url);
+  const narrow = useNarrow();
+  const href = notebookAddress(url);
 
   return (
-    <Frame label="Banco de questões" back="/questoes">
-      <Heading q={q} kind={numeric ? "Somatória" : caption(q.kind)} />
-      <div className="pr-detail">
+    <Frame trail={route.trail}>
+      <Head title={`Questão ${q.code ?? q.number}`} meta={facts(q)} />
+      <div className="pr-detail pr-question">
         <div className="pr-main">
-          <Paper q={q} numeric={numeric} />
+          <Paper q={q} path={href} place={route.place} />
           <Guidance q={q} />
+          {narrow && <Notes q={q} href={href} compact />}
+          <Steps route={route} />
         </div>
-        <Resources
-          q={q}
-          href={url.pathname + context}
-          next={q.nextQuestionId && `/questoes/${q.nextQuestionId}${context}`}
-        />
+        <Resources q={q} href={href} notes={!narrow} />
       </div>
     </Frame>
   );
 }
 
-function Heading({ q, kind }: { q: Question; kind: string }) {
-  const origin = [`${q.exam.institution.shortName} ${q.exam.year}`, q.exam.phase];
+function facts(q: Question) {
+  const kind = propositions(q).length > 0 ? "Somatória" : caption(q.kind);
+  const level =
+    levels[q.difficulty] && `Dificuldade ${levels[q.difficulty].toLowerCase()}`;
 
-  return (
-    <PageHeader
-      title={`Questão ${q.code ?? q.number}`}
-      eyebrow={origin.filter(Boolean).join(" · ")}
-      description={q.topic?.name}
-    >
-      <Line
-        items={[
-          q.subject?.name,
-          kind,
-          q.difficulty && <Badge key="difficulty" value={q.difficulty} />,
-        ]}
-      />
-    </PageHeader>
-  );
+  return [q.subject?.name, kind, level];
 }
 
-function Paper({ q, numeric }: { q: Question; numeric: boolean }) {
-  const statement = numeric
-    ? q.statement?.filter((b) => b.type !== "subitems")
-    : q.statement;
+function notebookAddress(url: URL) {
+  const booklet = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
+  const query = booklet ? `?${new URLSearchParams({ caderno: booklet })}` : "";
 
-  return (
-    <article className="pr-paper" aria-labelledby="questao-tarefa">
-      <h2 id="questao-tarefa" className="visually-hidden">
-        Resolva a questão
-      </h2>
-      {q.context && <Context blocks={q.context} />}
-      <Reading blocks={statement} />
-      <Answer question={q} />
-    </article>
-  );
+  return url.pathname + query;
 }

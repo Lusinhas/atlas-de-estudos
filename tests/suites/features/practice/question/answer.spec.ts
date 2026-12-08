@@ -1,13 +1,16 @@
-import { expect, test } from "@playwright/test";
-
+import { expect, type Page } from "@playwright/test";
+import { address, enroll } from "~/features/practice/context/student";
 import { question } from "~/platform/fixtures/catalog";
+import { test } from "~/platform/hosting/site";
 
 test("responder preserva a marca de revisão feita em outra aba", async ({
   page,
   context,
+  site,
 }) => {
+  await enroll(page, site);
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  const path = `/questoes/${question}`;
+  const path = address(site, `/questoes/${question}`);
   await page.goto(path);
   const answer = page.getByRole("radio", { name: /A Um/ });
   const highlighted = await answer.evaluate((input) => {
@@ -55,8 +58,22 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await expect(answer).toBeChecked();
   const key = form.getByRole("radio", { name: /B Dois Gabarito/ });
   await expect(key).toBeVisible();
-  await expect(answer.locator("..")).toHaveCSS("background-color", "rgb(44, 18, 21)");
-  await expect(key.locator("..")).toHaveCSS("background-color", "rgb(15, 38, 25)");
+  await expect(answer.locator("..")).toHaveCSS(
+    "background-color",
+    await token(page, "--danger-surface"),
+  );
+  await expect(key.locator("..")).toHaveCSS(
+    "background-color",
+    await token(page, "--success-surface"),
+  );
+  await expect(answer.locator("..").locator(".pr-pen")).toHaveAttribute(
+    "data-kind",
+    "wrong",
+  );
+  await expect(key.locator("..").locator(".pr-pen")).toHaveAttribute(
+    "data-kind",
+    "right",
+  );
 
   const reason = form.getByRole("radio", { name: "Cálculo" });
   await reason.press("Space");
@@ -86,3 +103,14 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   await page.reload();
   await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toBeChecked();
 });
+
+function token(page: Page, name: string) {
+  return page.evaluate((property) => {
+    const probe = document.createElement("i");
+    probe.style.backgroundColor = `var(${property})`;
+    document.body.append(probe);
+    const color = getComputedStyle(probe).backgroundColor;
+    probe.remove();
+    return color;
+  }, name);
+}

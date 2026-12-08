@@ -1,35 +1,43 @@
-.sim-settings > * {
+.sim-settings {
   display: grid;
-  grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr);
-  align-items: center;
-  gap: var(--space-2) var(--space-6);
-  min-height: 60px;
+}
+
+.sim-settings > * {
   margin: 0;
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-4) var(--pad-box);
 }
 
 .sim-settings > * + * {
   border-top: 1px solid var(--line);
 }
 
-.sim-settings .label,
-.sim-unlimited > span {
+.sim-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3) var(--space-4);
+}
+
+.sim-field {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.sim-field > .label {
   margin: 0;
-  color: var(--text);
-  font: var(--weight-medium) var(--size-ui) / 1.3 var(--font-text);
 }
 
-.sim-settings select {
-  max-width: 24rem;
-}
-
-.sim-settings > .sim-start {
-  display: flex;
-  background: var(--sunken);
+.sim-field > select {
+  width: 100%;
 }
 
 .sim-setup > .notice {
-  margin: 0 var(--space-5) var(--space-5);
+  margin: 0 var(--pad-box) var(--space-4);
+}
+
+.sim-start {
+  display: flex;
+  justify-content: flex-end;
+  background: var(--sunken);
 }
 
 .sim-guide {
@@ -43,7 +51,7 @@
   display: grid;
   grid-template-columns: 16px minmax(0, 1fr);
   gap: var(--space-3);
-  padding: var(--space-3) var(--space-4);
+  padding: var(--space-3) var(--pad-box);
   color: var(--text-soft);
   font-size: var(--size-small);
   line-height: 1.5;
@@ -55,20 +63,15 @@
 
 .sim-guide li svg {
   margin-top: 2px;
-  color: var(--area);
+  color: var(--text-faint);
 }
 
 @media (max-width: 720px) {
-  .sim-settings > * {
+  .sim-filters {
     grid-template-columns: minmax(0, 1fr);
-    padding-inline: var(--space-4);
   }
 
-  .sim-settings select {
-    max-width: none;
-  }
-
-  .sim-settings > .sim-start > .button {
+  .sim-start > .button {
     flex: 1;
   }
 }

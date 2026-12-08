@@ -8,6 +8,20 @@ export interface Choice {
   asset?: { url?: string; alt?: string };
 }
 
+export interface Neighbor {
+  id: string;
+  page: number;
+}
+
+export interface Sequence {
+  kind: "lista" | "caderno";
+  scope: string;
+  position?: number;
+  total?: number;
+  previous?: Neighbor;
+  next?: Neighbor;
+}
+
 export interface Question {
   id: string;
   code?: string;
@@ -23,8 +37,8 @@ export interface Question {
   context?: Block[];
   choices?: Choice[];
   answer?: string;
-  nextQuestionId?: string;
-  previousQuestionId?: string;
+  nextQuestionId?: string | null;
+  sequence?: Sequence;
   hasSolution?: boolean;
   solution?: {
     title?: string;

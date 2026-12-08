@@ -1,6 +1,7 @@
 const names: Record<string, string> = {
   busca: "search",
   instituicoes: "institutions",
+  bancas: "boards",
   anos: "years",
   fases: "phases",
   dificuldades: "difficulties",

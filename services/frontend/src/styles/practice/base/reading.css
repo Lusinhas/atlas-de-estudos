@@ -1,6 +1,7 @@
 .pr-reading {
+  color: var(--text-read);
   font-size: var(--size-body);
-  line-height: 1.6;
+  line-height: var(--leading-read);
 }
 
 .pr-reading > * + * {
@@ -17,6 +18,13 @@
   padding: var(--space-3) var(--space-4);
 }
 
+.pr-reading blockquote {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-read);
+}
+
 .pr-reading blockquote .rich p {
   white-space: pre-line;
 }
@@ -25,9 +33,21 @@
   padding-top: 0;
 }
 
+.practice .pr-reading > figure {
+  overflow: clip;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+}
+
 .pr-reading figcaption {
   border-top: 1px solid var(--line);
+  color: var(--text-faint);
   font-size: var(--size-small);
+}
+
+.practice .pr-reading figcaption {
+  background: var(--sunken);
 }
 
 .pr-reading dl > div {
@@ -37,35 +57,11 @@
   border-top: 1px solid var(--line);
 }
 
-.practice .pr-reading {
-  color: var(--text-read);
-  line-height: var(--leading-read);
-}
-
-.practice .pr-reading > figure {
-  overflow: clip;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-m);
-  background: var(--raised);
-  box-shadow: none;
-}
-
-.practice .pr-reading blockquote {
-  border-left: 3px solid var(--area);
-  background: transparent;
-  color: var(--text-read);
-}
-
-.practice .pr-reading > figure > figcaption {
-  background: var(--sunken);
-  color: var(--text-faint);
-}
-
-.practice .pr-reading dt {
+.pr-reading dt {
   color: var(--text-soft);
   font-family: var(--font-ui);
 }
 
-.practice .pr-reading .pr-attribution {
+.pr-reading .pr-attribution {
   color: var(--text-faint);
 }

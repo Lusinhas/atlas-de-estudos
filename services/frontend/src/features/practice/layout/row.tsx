@@ -8,13 +8,15 @@ interface RowProps {
   title: ReactNode;
   facts: ReactNode[];
   action: string;
-  marker?: string;
+  marker?: ReactNode;
+  item?: string;
+  anchor?: string;
 }
 
-export function Row({ href, title, facts, action, marker }: RowProps) {
+export function Row({ href, title, facts, action, marker, item, anchor }: RowProps) {
   return (
-    <li data-result-key={href}>
-      <a className="pr-row" href={href}>
+    <li data-result-key={item ?? href} id={anchor}>
+      <a className="pr-row" href={href} data-invert="">
         {marker && (
           <span className="pr-row-mark" aria-hidden="true">
             {marker}
@@ -33,7 +35,7 @@ export function Row({ href, title, facts, action, marker }: RowProps) {
   );
 }
 
-export function Line({ items }: { items: ReactNode[] }) {
+function Line({ items }: { items: ReactNode[] }) {
   const present = items.filter((item) => item || item === 0);
 
   if (!present.length) {
@@ -41,7 +43,7 @@ export function Line({ items }: { items: ReactNode[] }) {
   }
 
   return (
-    <p className="pr-line">
+    <p className="meta">
       {Children.map(present, (item) => (
         <span>{item}</span>
       ))}

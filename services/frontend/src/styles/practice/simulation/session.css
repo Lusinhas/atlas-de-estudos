@@ -1,64 +1,27 @@
-.practice:has(.sim-active) .pr-banner .masthead-art,
-.practice:has(.sim-active) .pr-banner .masthead-copy > p {
-  display: none;
+.sim-active {
+  --sim-bar: 4rem;
+  display: grid;
+  gap: var(--space-5);
 }
 
 .sim-session {
   display: grid;
-  gap: var(--space-6);
   min-width: 0;
   margin: 0;
   padding: 0;
   border: 0;
 }
 
-.sim-paper {
-  display: grid;
-  gap: var(--space-5);
-  min-width: 0;
-}
-
-.sim-paper-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-1) var(--space-4);
-}
-
-.sim-paper-head h3 {
-  font: var(--weight-strong) var(--size-title) / var(--leading-tight) var(--font-text);
-}
-
-.sim-question-content {
-  display: grid;
-  gap: var(--space-5);
-}
-
-.sim-question-content > .pr-reading {
-  color: var(--text);
-  font-size: var(--size-read);
-}
-
-.sim-clear {
-  justify-self: start;
-}
-
 .sim-status:empty {
   display: none;
 }
 
-.sim-paging {
-  justify-content: space-between;
+.sim-paging > .sim-clear {
+  margin-inline: auto;
 }
 
-.sim-paging > .button:first-child svg {
-  scale: -1 1;
-}
-
-.sim-submit {
-  width: 100%;
-  min-height: 44px;
+.sim-active .pr-rail {
+  top: calc(var(--sticky-top) + var(--sim-bar) + var(--space-4));
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -71,16 +34,36 @@
 }
 
 @media (max-width: 720px) {
-  .sim-question-content > .pr-reading {
-    font-size: var(--size-body);
-  }
-
   .sim-paging {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .sim-paging .button {
-    padding-inline: var(--space-2);
+  .sim-paging > .sim-clear {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    justify-self: center;
   }
+}
+
+.sim-confirm {
+  width: min(30rem, calc(100vw - 2 * var(--space-4)));
+}
+
+.sim-confirm > h2 {
+  font:
+    var(--weight-display) var(--display-s) / var(--leading-display) var(--font-display);
+}
+
+.sim-confirm > p {
+  margin-top: var(--space-3);
+  color: var(--text-soft);
+}
+
+.sim-active > .notice {
+  margin: 0;
+}
+
+.sim-rail > .sim-session {
+  display: block;
 }

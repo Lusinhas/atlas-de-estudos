@@ -1,8 +1,9 @@
 import { Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
+import { rowAnchor } from "~/features/questions/sheet";
 import { Prose } from "~/ui/content/prose";
-import { Badge, caption, Pages, SectionTitle, snippet } from "~/ui/practice";
+import { caption, Pages, padded, SectionTitle, snippet } from "~/ui/practice";
 import type { Exam } from "./exam";
 
 interface Props {
@@ -18,7 +19,7 @@ export function Questions({ url, exam, questions }: Props) {
   const context = new URLSearchParams({ caderno: exam.id });
 
   return (
-    <div className="pr-panel" data-catalog-results tabIndex={-1}>
+    <div className="pr-panel pr-booklet" data-catalog-results tabIndex={-1}>
       <SectionTitle
         detail={
           partial ? `${total} de ${original} questões disponíveis` : range(questions)
@@ -58,14 +59,11 @@ function Item({ q, href }: { q: Question; href: string }) {
   return (
     <Row
       href={href}
-      marker={String(q.code ?? q.number).padStart(2, "0")}
+      anchor={rowAnchor(q.id)}
+      marker={padded(q.code ?? q.number)}
       title={title}
       action="Resolver"
-      facts={[
-        q.subject?.name,
-        caption(q.kind),
-        q.difficulty && <Badge key="difficulty" value={q.difficulty} />,
-      ]}
+      facts={[q.subject?.name, caption(q.kind), caption(q.difficulty)]}
     />
   );
 }

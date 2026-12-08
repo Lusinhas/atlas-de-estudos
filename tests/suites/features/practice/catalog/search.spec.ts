@@ -20,8 +20,9 @@ test("o catálogo preserva a busca global e normaliza os filtros nativos", async
   await search.press("Escape");
 
   const main = page.getByRole("main");
-  await main.getByRole("searchbox", { name: "Pesquisar" }).fill("  razão  ");
-  await main.getByRole("button", { name: "Buscar questões" }).click();
+  const field = main.getByRole("searchbox", { name: "Pesquisar" });
+  await field.fill("  razão  ");
+  await field.press("Enter");
 
   await expect(page).toHaveURL(/\/questoes\?busca=raz%C3%A3o$/);
   await expect(main.getByRole("link", { name: /Resolver/ })).toBeVisible();
@@ -58,14 +59,17 @@ test.describe("catálogo sem JavaScript", () => {
   test("abre e recolhe os filtros adicionais pelo teclado", async ({ page }) => {
     await page.goto("/questoes");
 
-    const summary = page.locator("summary").filter({ hasText: "Mais filtros" });
-    const sort = page.getByRole("combobox", { name: "Ordenação" });
-    await summary.focus();
-    await summary.press("Enter");
-    await expect(sort).toBeVisible();
+    const opener = page
+      .getByRole("button", { name: /^(Mais filtros|Filtros)/ })
+      .filter({ visible: true });
+    const solved = page.getByRole("group", { name: "Resolução" });
+    await expect(solved).toBeHidden();
+    await opener.focus();
+    await opener.press("Enter");
+    await expect(solved).toBeVisible();
 
-    await summary.press("Space");
-    await expect(sort).toBeHidden();
-    await expect(summary).toBeFocused();
+    await page.keyboard.press("Escape");
+    await expect(solved).toBeHidden();
+    await expect(opener).toBeFocused();
   });
 });

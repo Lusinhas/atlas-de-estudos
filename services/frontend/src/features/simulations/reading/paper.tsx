@@ -1,6 +1,6 @@
-import { Line } from "~/features/practice/layout";
 import type { Item } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
+import { SheetHead } from "~/ui/practice";
 import { ItemReader } from "./item";
 
 interface Props {
@@ -9,27 +9,48 @@ interface Props {
   total: number;
   selection: string;
   choose: (value: string) => void;
+  navigate: (index: number) => void;
 }
 
-export function Paper({ item, index, total, selection, choose }: Props) {
+export function Paper({ item, index, total, selection, choose, navigate }: Props) {
   return (
-    <article className="sim-paper" aria-label="Questão atual">
-      <header className="sim-paper-head">
-        <h3>
-          Questão {index + 1} de {total}
-        </h3>
-        <Line items={[item.board, item.year, item.subject]} />
-      </header>
+    <article className="pr-sheet sim-paper" aria-label="Questão atual">
+      <SheetHead
+        number={index + 1}
+        total={total}
+        identity={`${item.board} ${item.year}`}
+        facts={[item.subject]}
+      />
       <ItemReader key={item.id} id={item.id} selection={selection} choose={choose} />
-      <button
-        className="button quiet small sim-clear"
-        type="button"
-        disabled={!selection}
-        onClick={() => choose("")}
-      >
-        <Icon name="close" size={16} />
-        Limpar resposta
-      </button>
+      <footer className="pr-sheet-foot sim-paging">
+        <button
+          className="button"
+          type="button"
+          disabled={!index}
+          onClick={() => navigate(index - 1)}
+        >
+          <Icon name="previous" size={16} />
+          Questão anterior
+        </button>
+        <button
+          className="button quiet sim-clear"
+          type="button"
+          disabled={!selection}
+          onClick={() => choose("")}
+        >
+          <Icon name="close" size={16} />
+          Limpar resposta
+        </button>
+        <button
+          className="button"
+          type="button"
+          disabled={index === total - 1}
+          onClick={() => navigate(index + 1)}
+        >
+          Próxima questão
+          <Icon name="next" size={16} />
+        </button>
+      </footer>
     </article>
   );
 }

@@ -1,51 +1,68 @@
-interface Progress {
-  text: string;
-  saved: string | null;
-  saving: boolean;
-  unavailable: boolean;
-}
+import type { Paper } from "./saving";
 
 export type DraftState =
+  | "visitor"
   | "loading"
   | "unavailable"
   | "saving"
+  | "failed"
   | "changed"
   | "saved"
   | "blank";
 
-export const stateLabels: Record<DraftState, string> = {
+const labels: Record<DraftState, string> = {
+  visitor: "Rascunho não salvo",
   loading: "Abrindo rascunho",
   unavailable: "Rascunho indisponível",
-  saving: "Salvando",
+  saving: "Salvando…",
+  failed: "Não foi possível salvar",
   changed: "Alterações não salvas",
   saved: "Salvo neste navegador",
   blank: "Rascunho em branco",
 };
 
 export const stateTones: Partial<Record<DraftState, string>> = {
+  failed: "danger",
   changed: "warning",
   saved: "success",
   unavailable: "danger",
 };
 
-export function draftState({ text, saved, saving, unavailable }: Progress): DraftState {
-  if (unavailable) {
+export function draftState(paper: Paper): DraftState {
+  if (paper.visitor) {
+    return "visitor";
+  }
+
+  if (paper.unavailable) {
     return "unavailable";
   }
 
-  if (saved === null) {
+  if (paper.saved === null) {
     return "loading";
   }
 
-  if (saving) {
+  if (paper.saving) {
     return "saving";
   }
 
-  if (text !== saved) {
-    return "changed";
+  if (paper.text !== paper.saved) {
+    return paper.failed ? "failed" : "changed";
   }
 
-  return text.trim() ? "saved" : "blank";
+  return paper.text.trim() ? "saved" : "blank";
+}
+
+export function stateLabel(state: DraftState, at: number | null) {
+  if (state !== "saved" || at === null) {
+    return labels[state];
+  }
+
+  const time = new Date(at).toLocaleTimeString("pt-BR", {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+
+  return `${labels.saved} às ${time}`;
 }
 
 export function wordCount(text: string) {

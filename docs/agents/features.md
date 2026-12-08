@@ -111,7 +111,7 @@ A lista de provas permite consultar bancas e edições e abrir um caderno com su
 Verificação direcionada. Confira o gabarito e a numeração por caderno, a escolha de fase e o contexto ao seguir os links do inventário.
 
 - [Teste de ocorrências em cadernos de prova](../../services/backend/tests/database/catalog/members.rs)
-- [Navegação por caderno](../../services/frontend/tests/practice/booklet.test.ts)
+- [Navegação por caderno](../../services/frontend/tests/practice/bank/booklet.test.ts)
 - [Filtro no navegador](../../tests/suites/features/practice/catalog/bank.spec.ts)
 - [Limpeza e largura dos filtros](../../tests/suites/features/practice/catalog/filters.spec.ts)
 

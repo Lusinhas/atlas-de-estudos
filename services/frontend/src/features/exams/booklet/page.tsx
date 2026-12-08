@@ -1,7 +1,7 @@
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
 import { Icon } from "~/ui/elements";
-import { Banner, caption, Frame, Outside, webAddress } from "~/ui/practice";
+import { bookletName, examTitle, Frame, formatCount, Head } from "~/ui/practice";
 import type { Exam } from "./exam";
 import { Questions } from "./questions";
 import { Summary } from "./rail";
@@ -13,40 +13,35 @@ interface BookProps {
 }
 
 export function Book({ url, exam, questions }: BookProps) {
+  const title = examTitle(exam);
+  const first = questions.items[0];
+  const total = questions.total;
+
   return (
-    <Frame label="Arquivo de provas" back="/provas">
-      <Banner
-        eyebrow="Caderno de prova"
-        title={caption(exam.booklet) || exam.title}
-        description={[exam.institution.shortName, exam.year, exam.phase]
-          .filter(Boolean)
-          .join(" · ")}
-      >
-        <Originals exam={exam} />
-      </Banner>
+    <Frame trail={[{ label: "Arquivo de provas", href: "/provas" }, { label: title }]}>
+      <Head
+        title={title}
+        meta={[
+          bookletName(exam),
+          exam.phase,
+          `${formatCount(total)} ${total === 1 ? "questão" : "questões"}`,
+        ]}
+        actions={
+          first && (
+            <a
+              className="button primary"
+              href={`/questoes/${first.id}?${new URLSearchParams({ caderno: exam.id })}`}
+            >
+              Resolver em sequência
+              <Icon name="arrow" size={16} />
+            </a>
+          )
+        }
+      />
       <div className="pr-detail">
         <Questions url={url} exam={exam} questions={questions} />
         <Summary exam={exam} questions={questions} />
       </div>
     </Frame>
-  );
-}
-
-function Originals({ exam }: { exam: Exam }) {
-  if (!webAddress(exam.sourceUrl) && !webAddress(exam.answerUrl)) {
-    return null;
-  }
-
-  return (
-    <div className="actions">
-      <Outside primary href={exam.sourceUrl}>
-        <Icon name="externalFile" size={16} />
-        Abrir prova original
-      </Outside>
-      <Outside href={exam.answerUrl}>
-        <Icon name="exam" size={16} />
-        Consultar gabarito
-      </Outside>
-    </div>
   );
 }

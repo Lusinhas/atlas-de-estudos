@@ -1,6 +1,16 @@
 import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
 import { Icon } from "~/ui/elements";
+import { PenMark } from "~/ui/practice";
+
+type Result = { correct: boolean | null; value: string };
+
+interface FeedbackProps {
+  question: Question;
+  numeric: boolean;
+  result: Result | null;
+  unavailable: boolean;
+}
 
 const tones = { true: "success", false: "danger", null: "" };
 const titles = {
@@ -9,23 +19,9 @@ const titles = {
   null: "Resposta registrada",
 };
 
-export function Feedback({
-  question: q,
-  numeric,
-  result,
-  unavailable,
-}: {
-  question: Question;
-  numeric: boolean;
-  result: { correct: boolean | null; value: string } | null;
-  unavailable: boolean;
-}) {
-  const hasKey = numeric || !!q.choices?.length;
-  const key = answerKey(q);
-  const grade = String(result?.correct ?? null) as keyof typeof tones;
-
+export function Feedback({ question: q, numeric, result, unavailable }: FeedbackProps) {
   return (
-    <div role="status">
+    <div role="status" className="pr-feedback">
       {unavailable && (
         <p className="notice warning">
           Não foi possível consultar a resposta anterior.
@@ -34,30 +30,47 @@ export function Feedback({
       {result && (
         <div className="pr-answer-reveal">
           <div>
-            <div className={`notice pr-response ${tones[grade]}`} data-grade={grade}>
-              <i>
-                <Icon name={grade === "false" ? "close" : "check"} size={16} />
-              </i>
-              <div>
-                <strong>{titles[grade]}</strong>
-                <p>
-                  {hasKey
-                    ? `Você marcou ${result.value}.`
-                    : "Sua resposta foi registrada."}
-                </p>
-              </div>
-              {key && (
-                <span className="pr-response-key">
-                  Gabarito{" "}
-                  <span>
-                    {key.terms && `${key.terms} = `}
-                    <b>{key.label}</b>
-                  </span>
-                </span>
-              )}
-            </div>
+            <Verdict q={q} result={result} keyed={numeric || !!q.choices?.length} />
           </div>
         </div>
+      )}
+    </div>
+  );
+}
+
+function Verdict({
+  q,
+  result,
+  keyed,
+}: {
+  q: Question;
+  result: Result;
+  keyed: boolean;
+}) {
+  const grade = String(result.correct) as keyof typeof tones;
+  const key = answerKey(q);
+
+  return (
+    <div className={`pr-response ${tones[grade]}`} data-grade={grade}>
+      <i aria-hidden="true">
+        {grade === "null" ? (
+          <Icon name="check" size={16} />
+        ) : (
+          <PenMark kind={grade === "true" ? "right" : "cross"} />
+        )}
+      </i>
+      <div>
+        <strong>{titles[grade]}</strong>
+        <p>{keyed ? `Você marcou ${result.value}.` : "Sua resposta foi registrada."}</p>
+      </div>
+      {key && (
+        <span className="pr-response-key">
+          Gabarito{" "}
+          <span>
+            {key.terms && `${key.terms} = `}
+            <b>{key.label}</b>
+          </span>
+        </span>
       )}
     </div>
   );

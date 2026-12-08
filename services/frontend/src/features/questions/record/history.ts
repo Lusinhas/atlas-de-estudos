@@ -2,12 +2,17 @@ import { useEffect, useState } from "react";
 import { type Attempt, listAttempts } from "~/features/notebook/local";
 import { propositions } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
+import { signedIn } from "~/ui/session";
 
 export function useRecorded(q: Question, restore: (record: Attempt) => void) {
   const [unavailable, setUnavailable] = useState(false);
 
   useEffect(() => {
     let active = true;
+
+    if (!signedIn()) {
+      return;
+    }
 
     listAttempts()
       .then((records) => {

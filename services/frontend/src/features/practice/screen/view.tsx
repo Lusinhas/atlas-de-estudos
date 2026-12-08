@@ -20,7 +20,9 @@ import { ImageDimensions, type ImageMetadata, imageDimensions } from "~/ui/media
 interface Results<T> {
   listing: Listing<T>;
   boards: { items: Institution[] };
+  catalog: Catalog | null;
   library: { counts: Counts };
+  sample: Listing<T> | null;
 }
 
 export function Screen({ url, data }: { url: URL; data: unknown }): ReactElement {
