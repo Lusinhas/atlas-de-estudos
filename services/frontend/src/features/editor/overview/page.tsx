@@ -1,4 +1,4 @@
-import { Changes } from "~/features/editor/history/table";
+import { Changes } from "~/features/admin/history/table";
 import { collections, type Section, sections } from "~/features/editor/navigation";
 import { type EditorState, type Row, resources } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";

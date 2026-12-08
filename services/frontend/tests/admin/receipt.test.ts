@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { emptyReceipt, merge, Summary } from "~/features/editor/transfer/receipt";
+import { emptyReceipt, merge, Summary } from "~/features/admin/transfer/receipt";
 
 test("o recibo soma os volumes e lista as categorias provisórias uma vez", () => {
   const first = merge(emptyReceipt, {

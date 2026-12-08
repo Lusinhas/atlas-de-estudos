@@ -125,6 +125,67 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 <details>
 <summary>Arquivos de <code>features/editor/</code></summary>
 
+**[features/admin/](../../services/frontend/src/features/admin/)**
+
+- [index.ts](../../services/frontend/src/features/admin/index.ts) — Expõe as telas exclusivas da administração usadas pelo editor: identidade do site, exportação, auditoria, contas e políticas, importação e seções do site.
+
+**[features/admin/brand/](../../services/frontend/src/features/admin/brand/)**
+
+- [index.ts](../../services/frontend/src/features/admin/brand/index.ts) — Expõe a leitura administrativa da identidade e a página **Identidade do site**.
+- [model.ts](../../services/frontend/src/features/admin/brand/model.ts) — Lê a identidade em `/api/admin/site`, no SSR e de novo depois de um conflito, monta o rascunho, recusa nomes vazios ou acima de 60 e de 20 caracteres, separa só os campos alterados, com o ícone novo em Base64 (`{"icon":{"upload":…}}`) ou `icon: null` para voltar ao símbolo padrão, e grava com `PATCH`.
+- [panel.tsx](../../services/frontend/src/features/admin/brand/panel.tsx) — Apresenta **Nome e ícone do site** numa caixa de configurações e fecha a caixa com o rodapé: a nota da situação, **Restaurar padrão**, que põe o nome, o nome curto e o símbolo padrão no rascunho, **Desfazer alterações**, que devolve o foco a **Salvar identidade**, e **Salvar identidade**. O estado e a gravação ficam no hook `useIdentity`. Leva o foco ao primeiro campo recusado e, depois de salvar, atualiza a marca, o título e o favicon da própria página. Num conflito 409, recarrega a identidade atual e avisa que outra pessoa a mudou.
+- [fields.tsx](../../services/frontend/src/features/admin/brand/fields.tsx) — Desenha as linhas **Nome completo** e **Nome curto** com o limite e a recusa ligados ao campo, e a linha **Ícone**, com o ícone atual, **Escolher imagem**, que abre o campo de arquivo, nomeado também pelo texto visível, e recorta e reduz a imagem no navegador, descartando o resultado de uma escolha anterior mais lenta, **Usar o ícone padrão**, que leva o foco a **Escolher imagem**, a situação anunciada do ícone (padrão, personalizado ou imagem nova ainda não salva) e o alerta de uma imagem recusada.
+- [preview.tsx](../../services/frontend/src/features/admin/brand/preview.tsx) — Mostra a prévia do rascunho em três quadros da mesma altura, com as legendas na mesma linha: a marca numa faixa de barra superior, o favicon numa aba do navegador e o ícone da tela inicial do celular, com o ícone novo entrando num esmaecimento.
+
+**[features/admin/exports/](../../services/frontend/src/features/admin/exports/)**
+
+- [index.ts](../../services/frontend/src/features/admin/exports/index.ts) — Expõe a exportação do acervo usada pela página **Importar e exportar**.
+- [panel.tsx](../../services/frontend/src/features/admin/exports/panel.tsx) — Oferece na caixa **Exportar acervo** a linha **Plano de exportação**, que pede o plano e abre com transição, dentro da mesma caixa, os volumes numerados na ordem de restauração, cada um com a contagem de registros e o download. O mesmo botão, da largura do maior rótulo, troca o texto por **Preparando…** durante a consulta e por **Ocultar volumes** com os volumes abertos, sem mudar de lugar.
+
+**[features/admin/history/](../../services/frontend/src/features/admin/history/)**
+
+- [index.ts](../../services/frontend/src/features/admin/history/index.ts) — Expõe a **Auditoria**, a contagem usada no título das caixas e a tabela de alterações.
+- [list.tsx](../../services/frontend/src/features/admin/history/list.tsx) — Apresenta a **Auditoria** com a busca da barra de filtros, a contagem no título da caixa, a tabela de alterações, o estado vazio conforme a busca e a paginação, e oferece a contagem de registros ou de contas usada pelas outras caixas.
+- [table.tsx](../../services/frontend/src/features/admin/history/table.tsx) — Desenha a tabela de alterações com a ação em texto neutro, o recurso, o identificador, que nomeia a seção do site nas mudanças de visibilidade, e a data e a hora no fuso de São Paulo.
+- [terms.ts](../../services/frontend/src/features/admin/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas, etapas, seções e identidade do site, com a **Restauração** do ícone padrão, para exibição e busca em português, nomeia a seção ou o campo da identidade alterado e formata a data das entradas.
+
+**[features/admin/students/](../../services/frontend/src/features/admin/students/)**
+
+- [index.ts](../../services/frontend/src/features/admin/students/index.ts) — Expõe as contas, as políticas de acesso e suas consultas.
+- [model.ts](../../services/frontend/src/features/admin/students/model.ts) — Consulta a página de contas com a busca por e-mail e as políticas de acesso e descreve a situação de cada conta.
+- [panel.tsx](../../services/frontend/src/features/admin/students/panel.tsx) — Apresenta **Contas cadastradas** com a contagem, a busca por e-mail, a tabela de e-mail, cargo e situação ou o estado vazio conforme a busca e a paginação, seguidas do cadastro de conta.
+- [settings.tsx](../../services/frontend/src/features/admin/students/settings.tsx) — Apresenta em **Políticas de acesso** a caixa **Acesso à plataforma**, com as chaves de acesso obrigatório, cadastro público e confirmação de e-mail, trava as que o ambiente define, com o aviso correspondente, e grava só as editáveis por **Salvar configurações**, no rodapé da caixa.
+- [accounts.tsx](../../services/frontend/src/features/admin/students/accounts.tsx) — Apresenta a caixa **Criar conta**, para estudantes, editores e administradores, com **E-mail**, **Cargo** e **Senha** na grade de campos e o envio no rodapé da caixa, e desenha cada conta como linha da tabela, com a situação em marca neutra e **Editar acesso**, que abre uma janela para mudar o cargo ou desativar a conta numa chave.
+
+**[features/admin/visibility/](../../services/frontend/src/features/admin/visibility/)**
+
+- [index.ts](../../services/frontend/src/features/admin/visibility/index.ts) — Expõe as seções do site, sua leitura e a página **Seções do site**.
+- [model.ts](../../services/frontend/src/features/admin/visibility/model.ts) — Declara as seis seções do site com o nome e o que cada uma reúne, lê e grava a visibilidade em `/api/admin/sections`, descarta chaves desconhecidas e valores inválidos e separa só as seções alteradas.
+- [panel.tsx](../../services/frontend/src/features/admin/visibility/panel.tsx) — Apresenta uma chave por seção em **Seções do site** e fecha a caixa com o rodapé que reúne a nota com quantas seções estão visíveis, **Desfazer alterações**, enquanto houver mudanças pendentes, e **Salvar seções**, que envia só as alterações. Num conflito 409, recarrega o estado atual e avisa que outra pessoa mudou as seções.
+
+</details>
+
+<a id="features-exams"></a>
+
+### Arquivo de provas
+
+<details>
+<summary>Arquivos de <code>features/exams/</code></summary>
+
+**[features/admin/package/](../../services/frontend/src/features/admin/package/)**
+
+- [index.ts](../../services/frontend/src/features/admin/package/index.ts) — Expõe a leitura e a conversão do pacote e o envio dos volumes da importação.
+- [archive.ts](../../services/frontend/src/features/admin/package/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
+- [upload.ts](../../services/frontend/src/features/admin/package/upload.ts) — Prepara os volumes do lote, com o limite de 24 MiB e a conversão dos ZIPs, envia cada volume e retoma o envio no primeiro volume ainda pendente.
+
+**[features/admin/transfer/](../../services/frontend/src/features/admin/transfer/)**
+
+- [imports.tsx](../../services/frontend/src/features/admin/transfer/imports.tsx) — Apresenta **Importar pacote** numa caixa com a área de soltar de `drop` e **Importar acervo** no rodapé, envia os volumes do lote em ordem, retoma o envio em **Continuar importação** e mostra o progresso e, ao concluir, o recibo.
+- [index.ts](../../services/frontend/src/features/admin/transfer/index.ts) — Expõe a importação usada pela página **Importar e exportar**.
+- [progress.tsx](../../services/frontend/src/features/admin/transfer/progress.tsx) — Anuncia o andamento de um lote com texto e barra de progresso compartilhada.
+- [receipt.tsx](../../services/frontend/src/features/admin/transfer/receipt.tsx) — Soma os registros importados de cada volume e apresenta o recibo com as coleções em português e as categorias provisórias criadas, cada uma com o link para receber um nome.
+- [zone.tsx](../../services/frontend/src/features/admin/transfer/zone.tsx) — Desenha a área tracejada que recebe o pacote por arrastar e soltar ou por **Escolher arquivo**, com o ícone num ladrilho neutro e os formatos aceitos; enquanto um arquivo passa por cima, diz **Solte para enviar**, e, depois da escolha, mostra o ícone de documento, o nome, o tamanho e **Trocar arquivo**.
+
 **[features/editor/](../../services/frontend/src/features/editor/)**
 
 - [index.ts](../../services/frontend/src/features/editor/index.ts) — Expõe a tela `Editor` e seu carregador de sessão e conteúdo `loadEditor`.
@@ -136,14 +197,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [signout.ts](../../services/frontend/src/features/editor/account/signout.ts) — Encerra a sessão editorial própria quando a pessoa escolhe **Sair da área editorial** no menu da conta (`data-team-signout`), marca o link como ocupado e volta a `/admin`; se a saída falhar, ou sem JavaScript, o link leva à **Conta editorial**, que oferece a mesma saída.
 - [password.tsx](../../services/frontend/src/features/editor/account/password.tsx) — Monta a **Conta editorial**: com a conta de estudante da equipe, leva à página **Segurança**; com a sessão editorial própria, troca a senha numa caixa com **Alterar senha** no rodapé, avisando que as outras sessões serão encerradas, e oferece **Sair da área editorial** na linha **Sessão neste aparelho**.
 
-**[features/editor/brand/](../../services/frontend/src/features/editor/brand/)**
-
-- [index.ts](../../services/frontend/src/features/editor/brand/index.ts) — Expõe a leitura administrativa da identidade e a página **Identidade do site**.
-- [model.ts](../../services/frontend/src/features/editor/brand/model.ts) — Lê a identidade em `/api/admin/site`, no SSR e de novo depois de um conflito, monta o rascunho, recusa nomes vazios ou acima de 60 e de 20 caracteres, separa só os campos alterados, com o ícone novo em Base64 (`{"icon":{"upload":…}}`) ou `icon: null` para voltar ao símbolo padrão, e grava com `PATCH`.
-- [panel.tsx](../../services/frontend/src/features/editor/brand/panel.tsx) — Apresenta **Nome e ícone do site** numa caixa de configurações e fecha a caixa com o rodapé: a nota da situação, **Restaurar padrão**, que põe o nome, o nome curto e o símbolo padrão no rascunho, **Desfazer alterações**, que devolve o foco a **Salvar identidade**, e **Salvar identidade**. O estado e a gravação ficam no hook `useIdentity`. Leva o foco ao primeiro campo recusado e, depois de salvar, atualiza a marca, o título e o favicon da própria página. Num conflito 409, recarrega a identidade atual e avisa que outra pessoa a mudou.
-- [fields.tsx](../../services/frontend/src/features/editor/brand/fields.tsx) — Desenha as linhas **Nome completo** e **Nome curto** com o limite e a recusa ligados ao campo, e a linha **Ícone**, com o ícone atual, **Escolher imagem**, que abre o campo de arquivo, nomeado também pelo texto visível, e recorta e reduz a imagem no navegador, descartando o resultado de uma escolha anterior mais lenta, **Usar o ícone padrão**, que leva o foco a **Escolher imagem**, a situação anunciada do ícone (padrão, personalizado ou imagem nova ainda não salva) e o alerta de uma imagem recusada.
-- [preview.tsx](../../services/frontend/src/features/editor/brand/preview.tsx) — Mostra a prévia do rascunho em três quadros da mesma altura, com as legendas na mesma linha: a marca numa faixa de barra superior, o favicon numa aba do navegador e o ícone da tela inicial do celular, com o ícone novo entrando num esmaecimento.
-
 **[features/editor/check/](../../services/frontend/src/features/editor/check/)**
 
 - [field.tsx](../../services/frontend/src/features/editor/check/field.tsx) — Apresenta a seção **Pergunta rápida** da aula, com a legenda só para leitores de tela, porque o título da seção já a nomeia, o enunciado, as alternativas em linhas com a letra e **Correta**, a explicação e o problema da gravação.
@@ -152,11 +205,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/controls/](../../services/frontend/src/features/editor/controls/)**
 
-- [index.ts](../../services/frontend/src/features/editor/controls/index.ts) — Reúne os controles de formulário compartilhados pelas telas editoriais.
+- [index.ts](../../services/frontend/src/features/editor/controls/index.ts) — Reúne os controles de formulário e a marca de situação compartilhados pelas telas editoriais.
+- [mark.tsx](../../services/frontend/src/features/editor/controls/mark.tsx) — Mostra a situação de um registro ou de uma conta em texto neutro: a concluída com a marca cinza de confirmação sobre o tom de seleção, a pendente com um círculo vazio e só a conta desativada em vermelho, com o ícone de alerta.
 - [field.tsx](../../services/frontend/src/features/editor/controls/field.tsx) — Associa rótulo, controle, dica e erro em um campo `.field` com identificadores estáveis. O erro aparece logo abaixo do controle, que fica marcado como inválido e descrito pela dica e pela mensagem.
 - [select.tsx](../../services/frontend/src/features/editor/controls/select.tsx) — Monta as listas de formato, publicação, categoria e disciplina e o seletor de cargo, preservando valores importados fora das opções.
 - [choices.tsx](../../services/frontend/src/features/editor/controls/choices.tsx) — Edita as alternativas numa lista em que cada linha tem a tecla da letra, o campo marcado como **Opcional** e o rádio **Correta**, que marca o gabarito na própria linha e grava a escolha no campo `answer`. Abaixo da lista, oferece **Sem gabarito** e, quando o gabarito importado não corresponde a nenhuma letra, **Manter o gabarito importado**.
-- [progress.tsx](../../services/frontend/src/features/editor/controls/progress.tsx) — Anuncia o andamento de um lote com texto e barra de progresso compartilhada.
 
 **[features/editor/detail/](../../services/frontend/src/features/editor/detail/)**
 
@@ -165,16 +218,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [fields.tsx](../../services/frontend/src/features/editor/detail/fields.tsx) — Distribui os campos visíveis do recurso em seções rotuladas, cada uma com a grade de campos numa caixa, nas linhas e larguras definidas em `grid`, como **Identificação**, **Texto da questão**, **Respostas**, **Pergunta rápida** e **Ícone**, com o seletor de ícone, a seção da pergunta rápida da aula, os campos obrigatórios, o erro de cada campo e as dicas do identificador, que fica somente para leitura na categoria já criada, e da categoria ou disciplina que ainda falta cadastrar.
 - [family.tsx](../../services/frontend/src/features/editor/detail/family.tsx) — Consulta as disciplinas de uma categoria ou as etapas de uma disciplina e as lista no registro em **Disciplinas desta categoria** ou **Etapas desta disciplina**, com a contagem de etapas ou aulas de cada uma, o estado vazio e o atalho que abre o novo registro com o vínculo preenchido por `?categoria=` ou `?disciplina=`.
 - [problems.ts](../../services/frontend/src/features/editor/detail/problems.ts) — Associa as mensagens de recusa da API ao identificador, à categoria, à disciplina, ao ícone ou à pergunta rápida, usa a ação de exclusão como destino das recusas de exclusão e guarda o erro da última tentativa, levando o foco ao campo recusado.
-
-**[features/editor/drop/](../../services/frontend/src/features/editor/drop/)**
-
-- [index.ts](../../services/frontend/src/features/editor/drop/index.ts) — Expõe a área de soltar o pacote do acervo.
-- [zone.tsx](../../services/frontend/src/features/editor/drop/zone.tsx) — Desenha a área tracejada que recebe o pacote por arrastar e soltar ou por **Escolher arquivo**, com o ícone num ladrilho neutro e os formatos aceitos; enquanto um arquivo passa por cima, diz **Solte para enviar**, e, depois da escolha, mostra o ícone de documento, o nome, o tamanho e **Trocar arquivo**.
-
-**[features/editor/exports/](../../services/frontend/src/features/editor/exports/)**
-
-- [index.ts](../../services/frontend/src/features/editor/exports/index.ts) — Expõe a exportação do acervo usada pela página **Importar e exportar**.
-- [panel.tsx](../../services/frontend/src/features/editor/exports/panel.tsx) — Oferece na caixa **Exportar acervo** a linha **Plano de exportação**, que pede o plano e abre com transição, dentro da mesma caixa, os volumes numerados na ordem de restauração, cada um com a contagem de registros e o download. O mesmo botão, da largura do maior rótulo, troca o texto por **Preparando…** durante a consulta e por **Ocultar volumes** com os volumes abertos, sem mudar de lugar.
 
 **[features/editor/fields/](../../services/frontend/src/features/editor/fields/)**
 
@@ -205,24 +248,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [picker.tsx](../../services/frontend/src/features/editor/icons/picker.tsx) — Agrupa num `fieldset` os botões de opção nativos dos 26 objetos 3D parados, da imagem própria e de sem ícone, guarda a escolha e a imagem enviada mesmo depois de uma gravação recusada e mostra o erro do ícone.
 - [upload.tsx](../../services/frontend/src/features/editor/icons/upload.tsx) — Pede o texto alternativo e o arquivo da imagem própria, mostra a prévia e indica se ela já é o ícone gravado ou ainda precisa ser salva.
 
-**[features/editor/history/](../../services/frontend/src/features/editor/history/)**
-
-- [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a **Auditoria**, a contagem usada no título das caixas e a tabela de alterações.
-- [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta a **Auditoria** com a busca da barra de filtros, a contagem no título da caixa, a tabela de alterações, o estado vazio conforme a busca e a paginação, e oferece a contagem de registros ou de contas usada pelas outras caixas.
-- [table.tsx](../../services/frontend/src/features/editor/history/table.tsx) — Desenha a tabela de alterações com a ação em texto neutro, o recurso, o identificador, que nomeia a seção do site nas mudanças de visibilidade, e a data e a hora no fuso de São Paulo.
-- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas, etapas, seções e identidade do site, com a **Restauração** do ícone padrão, para exibição e busca em português, nomeia a seção ou o campo da identidade alterado e formata a data das entradas.
-
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
 
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre o acesso da equipe e as páginas da área editorial.
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Escolhe, a partir da sessão, da seção e da operação, entre o acesso da equipe, a **Visão geral**, as ferramentas, a edição das pistas, o formulário de um registro e a listagem da coleção, sempre dentro da moldura editorial.
 - [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe cada página editorial na moldura de configurações, sempre na coluna larga, para que o título não mude de lugar entre os itens do menu, com o título também na aba do navegador, terminado pelo nome do site, o caminho dos registros, **Criar registro** no cabeçalho e as abas **Registro** e **Pistas** da questão. As abas Registro e Pistas pintam a seleção com `paintTabs`, que desliza entre as páginas, e a moldura liga a saída da sessão editorial pelo menu da conta.
 - [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define o título, a descrição e a área de cada página editorial, a começar pela **Visão geral**, e o caminho dos registros, que termina no título do registro ou em **Pistas**. Também indica quando o cabeçalho oferece **Criar registro** e quando a questão mostra suas abas.
-
-**[features/editor/marks/](../../services/frontend/src/features/editor/marks/)**
-
-- [index.ts](../../services/frontend/src/features/editor/marks/index.ts) — Expõe as marcas visuais compartilhadas pelas telas editoriais; os estados vazios das coleções, das famílias do registro, das contas e do histórico usam o `EmptyState` de `~/ui/page` numa caixa `.settings-rows`.
-- [state.tsx](../../services/frontend/src/features/editor/marks/state.tsx) — Mostra a situação de um registro ou de uma conta em texto neutro: a concluída com a marca cinza de confirmação sobre o tom de seleção, a pendente com um círculo vazio e só a conta desativada em vermelho, com o ícone de alerta.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
@@ -269,42 +300,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Lê os dados da API durante a renderização, executa as gravações do editor com o token CSRF pelo `json` compartilhado e fornece às telas o estado de envio e o aviso de resultado.
 - [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, inclusive `categorias`, `disciplinas` e `etapas`, o identificador no caminho ou no parâmetro histórico `id`, as ferramentas, como `politicas`, `secoes` e `identidade`, os endereços antigos da transferência e da senha e a edição de pistas de questões.
 
-**[features/editor/students/](../../services/frontend/src/features/editor/students/)**
-
-- [index.ts](../../services/frontend/src/features/editor/students/index.ts) — Expõe as contas, as políticas de acesso e suas consultas.
-- [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta a página de contas com a busca por e-mail e as políticas de acesso e descreve a situação de cada conta.
-- [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Apresenta **Contas cadastradas** com a contagem, a busca por e-mail, a tabela de e-mail, cargo e situação ou o estado vazio conforme a busca e a paginação, seguidas do cadastro de conta.
-- [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta em **Políticas de acesso** a caixa **Acesso à plataforma**, com as chaves de acesso obrigatório, cadastro público e confirmação de e-mail, trava as que o ambiente define, com o aviso correspondente, e grava só as editáveis por **Salvar configurações**, no rodapé da caixa.
-- [accounts.tsx](../../services/frontend/src/features/editor/students/accounts.tsx) — Apresenta a caixa **Criar conta**, para estudantes, editores e administradores, com **E-mail**, **Cargo** e **Senha** na grade de campos e o envio no rodapé da caixa, e desenha cada conta como linha da tabela, com a situação em marca neutra e **Editar acesso**, que abre uma janela para mudar o cargo ou desativar a conta numa chave.
-
-**[features/editor/transfer/](../../services/frontend/src/features/editor/transfer/)**
-
-- [archive.ts](../../services/frontend/src/features/editor/transfer/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
-- [imports.tsx](../../services/frontend/src/features/editor/transfer/imports.tsx) — Apresenta **Importar pacote** numa caixa com a área de soltar de `drop` e **Importar acervo** no rodapé, envia os volumes do lote em ordem, retoma o envio em **Continuar importação** e mostra o progresso e, ao concluir, o recibo.
-- [index.ts](../../services/frontend/src/features/editor/transfer/index.ts) — Expõe a importação usada pela página **Importar e exportar**.
-- [receipt.tsx](../../services/frontend/src/features/editor/transfer/receipt.tsx) — Soma os registros importados de cada volume e apresenta o recibo com as coleções em português e as categorias provisórias criadas, cada uma com o link para receber um nome.
-- [upload.ts](../../services/frontend/src/features/editor/transfer/upload.ts) — Prepara os volumes do lote, com o limite de 24 MiB e a conversão dos ZIPs, envia cada volume e retoma o envio no primeiro volume ainda pendente.
-
 **[features/editor/utilities/](../../services/frontend/src/features/editor/utilities/)**
 
 - [index.ts](../../services/frontend/src/features/editor/utilities/index.ts) — Expõe o cadastro rápido de instituições e o envio de arquivos.
 - [panel.tsx](../../services/frontend/src/features/editor/utilities/panel.tsx) — Abre o formulário numa linha expansível acima da coleção, envia o cadastro da instituição ou o arquivo e oferece a edição do registro criado.
 - [fields.tsx](../../services/frontend/src/features/editor/utilities/fields.tsx) — Declara os campos do envio de arquivos e do cadastro de instituições com suas dicas.
-
-**[features/editor/visibility/](../../services/frontend/src/features/editor/visibility/)**
-
-- [index.ts](../../services/frontend/src/features/editor/visibility/index.ts) — Expõe as seções do site, sua leitura e a página **Seções do site**.
-- [model.ts](../../services/frontend/src/features/editor/visibility/model.ts) — Declara as seis seções do site com o nome e o que cada uma reúne, lê e grava a visibilidade em `/api/admin/sections`, descarta chaves desconhecidas e valores inválidos e separa só as seções alteradas.
-- [panel.tsx](../../services/frontend/src/features/editor/visibility/panel.tsx) — Apresenta uma chave por seção em **Seções do site** e fecha a caixa com o rodapé que reúne a nota com quantas seções estão visíveis, **Desfazer alterações**, enquanto houver mudanças pendentes, e **Salvar seções**, que envia só as alterações. Num conflito 409, recarrega o estado atual e avisa que outra pessoa mudou as seções.
-
-</details>
-
-<a id="features-exams"></a>
-
-### Arquivo de provas
-
-<details>
-<summary>Arquivos de <code>features/exams/</code></summary>
 
 **[features/exams/](../../services/frontend/src/features/exams/)**
 

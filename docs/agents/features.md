@@ -336,7 +336,7 @@ A área editorial (`/admin`) exige autenticação editorial e usa o modo de conf
 - [Visão geral](../../services/frontend/src/features/editor/overview/)
 - [Sessão editorial no frontend](../../services/frontend/src/features/editor/session/)
 - [Tabelas das coleções](../../services/frontend/src/features/editor/records/)
-- [Contas e políticas de acesso](../../services/frontend/src/features/editor/students/)
+- [Contas e políticas de acesso](../../services/frontend/src/features/admin/students/)
 - [Conta editorial no backend](../../services/backend/src/features/account/)
 - [Consulta da equipe no SSR](../../services/frontend/src/application/access/session.ts)
 - [Conta da equipe no menu](../../services/frontend/src/ui/settings/nav/menu.ts)
@@ -351,8 +351,8 @@ O formulário organiza os campos rotulados em seções e reúne a situação e a
 
 **Importar e exportar** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com o link para dar nome a cada categoria provisória. O backend valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
 
-- [Importação e recibo no frontend](../../services/frontend/src/features/editor/transfer/)
-- [Exportação no frontend](../../services/frontend/src/features/editor/exports/)
+- [Importação e recibo no frontend](../../services/frontend/src/features/admin/transfer/)
+- [Exportação no frontend](../../services/frontend/src/features/admin/exports/)
 - [Importar e exportar](../../services/backend/src/features/archive/)
 - [Estágio e publicação](../../services/backend/src/features/editor/media/)
 - [Entrega de mídia](../../services/backend/src/features/media/serve.rs)
@@ -424,9 +424,9 @@ O administrador escolhe quais seções do site ficam visíveis aos estudantes: a
 
 Na área editorial, **Seções do site** (`/admin/secoes`) mostra uma chave por seção, na ordem das chaves, com o nome e o que a seção reúne. No rodapé da caixa, **Salvar seções** envia só as seções alteradas, **Desfazer alterações** volta ao estado salvo e a nota conta as seções visíveis. Quando a gravação recebe `409 CONFLICT`, a página recarrega o estado atual e avisa que outra pessoa mudou as seções. No histórico, as entradas aparecem como **Ocultação** e **Exibição** do tipo **Seção do site**, com o nome da seção.
 
-- [Página das seções do site](../../services/frontend/src/features/editor/visibility/panel.tsx)
-- [Leitura e gravação das seções no frontend](../../services/frontend/src/features/editor/visibility/model.ts)
-- [Rótulos do histórico](../../services/frontend/src/features/editor/history/terms.ts)
+- [Página das seções do site](../../services/frontend/src/features/admin/visibility/panel.tsx)
+- [Leitura e gravação das seções no frontend](../../services/frontend/src/features/admin/visibility/model.ts)
+- [Rótulos do histórico](../../services/frontend/src/features/admin/history/terms.ts)
 
 Verificação direcionada. Os testes internos cobrem a validação da alteração, as seções donas de cada caminho, a abertura para a equipe, a aferição compartilhada, a migração e o 404 documentado no OpenAPI. A suíte HTTP oculta e reabre seções como estudante, editor e administrador, nos modos restrito e aberto, e confere a busca, os totais, o painel e o histórico. No frontend, o teste de unidade confere o envio só das chaves alteradas e a leitura sem valores inválidos, e a jornada da equipe oculta uma seção, confere o histórico e recarrega as chaves num conflito.
 
@@ -451,10 +451,10 @@ O administrador troca o nome completo, o nome curto e o ícone do site, e `icon:
 
 No console editorial, a página **Identidade do site** (`/admin/identidade`), no grupo **Acesso**, lê a identidade em `GET /api/admin/site`, prepara o ícone no navegador, recortando o centro e reduzindo para um PNG de até 512 px e 512 KB, mostra a prévia na marca da barra, no favicon da aba e no ícone do celular e envia só os campos alterados em `PATCH /api/admin/site`, com `icon: null` para voltar ao símbolo padrão. Depois de salvar, a própria página adota a identidade nova na marca, no título e no favicon; num `409 CONFLICT`, recarrega a identidade atual e avisa que outra pessoa a mudou.
 
-- [Página da identidade do site](../../services/frontend/src/features/editor/brand/panel.tsx)
-- [Campos do nome e do ícone](../../services/frontend/src/features/editor/brand/fields.tsx)
-- [Prévia da marca, da aba e do celular](../../services/frontend/src/features/editor/brand/preview.tsx)
-- [Rascunho, validação e gravação](../../services/frontend/src/features/editor/brand/model.ts)
+- [Página da identidade do site](../../services/frontend/src/features/admin/brand/panel.tsx)
+- [Campos do nome e do ícone](../../services/frontend/src/features/admin/brand/fields.tsx)
+- [Prévia da marca, da aba e do celular](../../services/frontend/src/features/admin/brand/preview.tsx)
+- [Rascunho, validação e gravação](../../services/frontend/src/features/admin/brand/model.ts)
 - [Preparo do ícone quadrado](../../services/frontend/src/ui/media/square.ts)
 
 O SSR lê a identidade pública em `GET /api/site` pelo cache do Worker do frontend, com 10 segundos na memória do isolado e 60 segundos no cache da borda, e a coloca no estado da página. `SiteProvider` a distribui à marca, aos títulos e aos textos que nomeiam o site, e o navegador a adota para as raízes React separadas. O cabeçalho do documento leva o nome da aplicação, o favicon, o ícone de toque e o manifesto versionado, que o Worker serve em `/manifest.webmanifest`. Um `PATCH /api/admin/site` aceito descarta a cópia guardada. O service worker do leitor sem rede guarda o ícone personalizado citado no leitor.

@@ -1,4 +1,4 @@
-import { Mark } from "~/features/editor/marks";
+import { Mark } from "~/features/editor/controls";
 import type { Row } from "~/features/editor/session/state";
 import { Icon } from "~/ui/elements";
 import { type Column, columns, type Jump, rowActions, type Value } from "./columns";
