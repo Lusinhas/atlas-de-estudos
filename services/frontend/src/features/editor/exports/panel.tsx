@@ -11,6 +11,7 @@ interface Part {
 }
 
 const records = (count: number) => `${count} ${count === 1 ? "registro" : "registros"}`;
+const order = "Lista os volumes na ordem em que a outra instalação deve importá-los.";
 
 export function Exports({ token }: { token: string }) {
   const [parts, setParts] = useState<Part[]>([]);
@@ -41,11 +42,7 @@ export function Exports({ token }: { token: string }) {
       anchor="exportar"
       description="Prepare os volumes numerados e baixe-os na ordem indicada para restaurar o acervo em outra instalação."
     >
-      <SettingRow
-        id="exportar-plano"
-        title="Plano de exportação"
-        description="Lista os volumes na ordem em que a outra instalação deve importá-los."
-      >
+      <SettingRow id="exportar-plano" title="Plano de exportação" description={order}>
         <button
           ref={control}
           type="button"

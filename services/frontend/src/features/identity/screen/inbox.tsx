@@ -4,6 +4,11 @@ import { submit } from "~/features/identity/session";
 import { useSite } from "~/ui/brand";
 import { ButtonLink, Icon } from "~/ui/elements";
 
+interface InstructionsProps {
+  login: string;
+  required: boolean;
+}
+
 const resent =
   "Se o endereço ainda precisar de confirmação, você receberá outra mensagem.";
 const pending =
@@ -57,13 +62,7 @@ function Resend({ recipient }: { recipient: string }) {
   );
 }
 
-export function Instructions({
-  login,
-  required,
-}: {
-  login: string;
-  required: boolean;
-}) {
+export function Instructions({ login, required }: InstructionsProps) {
   const { shortName } = useSite();
   const lead = required ? pending : `O ${shortName} ${optional}`;
 
