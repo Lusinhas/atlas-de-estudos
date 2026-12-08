@@ -50,16 +50,50 @@ Se esta é sua primeira instalação, comece pelo guia local. Quando já consegu
 
 ## Telas
 
-A página inicial apresenta o acervo e os caminhos de estudo. O tema segue a preferência do sistema, e o painel **Aparência** permite escolher entre claro e escuro.
+O site acompanha a preferência de tema do sistema, e o painel **Aparência** permite escolher entre claro e escuro. As capturas mostram cada página nos dois temas, com o tema claro à esquerda.
 
 <table>
   <tr>
-    <th>Tema claro</th>
-    <th>Tema escuro</th>
+    <th colspan="2">Início com a conta conectada</th>
   </tr>
   <tr>
-    <td><img src="docs/images/screens/light.webp" alt="Página inicial do Atlas de Estudos no tema claro"></td>
-    <td><img src="docs/images/screens/dark.webp" alt="Página inicial do Atlas de Estudos no tema escuro"></td>
+    <td><img src="docs/images/screens/home/light.webp" alt="Tema claro: o Início de quem entrou, com a continuação dos estudos e os caminhos"></td>
+    <td><img src="docs/images/screens/home/dark.webp" alt="Tema escuro: o Início de quem entrou, com a continuação dos estudos e os caminhos"></td>
+  </tr>
+  <tr>
+    <th colspan="2">Biblioteca de aulas</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/screens/library/light.webp" alt="Tema claro: a biblioteca de aulas com a barra de filtros"></td>
+    <td><img src="docs/images/screens/library/dark.webp" alt="Tema escuro: a biblioteca de aulas com a barra de filtros"></td>
+  </tr>
+  <tr>
+    <th colspan="2">Aula em etapas</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/screens/lesson/light.webp" alt="Tema claro: uma aula em etapas, com a pergunta rápida e o painel de etapas"></td>
+    <td><img src="docs/images/screens/lesson/dark.webp" alt="Tema escuro: uma aula em etapas, com a pergunta rápida e o painel de etapas"></td>
+  </tr>
+  <tr>
+    <th colspan="2">Questão</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/screens/question/light.webp" alt="Tema claro: uma questão com as alternativas, as dicas e as anotações"></td>
+    <td><img src="docs/images/screens/question/dark.webp" alt="Tema escuro: uma questão com as alternativas, as dicas e as anotações"></td>
+  </tr>
+  <tr>
+    <th colspan="2">Meu caderno</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/screens/notebook/light.webp" alt="Tema claro: Meu caderno, com as anotações e os registros salvos"></td>
+    <td><img src="docs/images/screens/notebook/dark.webp" alt="Tema escuro: Meu caderno, com as anotações e os registros salvos"></td>
+  </tr>
+  <tr>
+    <th colspan="2">Área editorial</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/screens/console/light.webp" alt="Tema claro: a visão geral da área editorial, com o acervo e a transferência"></td>
+    <td><img src="docs/images/screens/console/dark.webp" alt="Tema escuro: a visão geral da área editorial, com o acervo e a transferência"></td>
   </tr>
 </table>
 
