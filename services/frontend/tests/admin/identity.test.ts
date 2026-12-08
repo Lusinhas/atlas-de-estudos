@@ -116,6 +116,11 @@ test("o painel reúne os nomes, o ícone, a prévia e as ações no rodapé da c
     /<input id="identidade-shortName-campo" type="text" maxLength="20"[^>]* value="Cursinho"/,
   );
   expect(html).toContain('accept="image/png,image/jpeg,image/webp"');
+  expect(html).toContain(
+    'aria-labelledby="identidade-icone-titulo identidade-icone-escolher"',
+  );
+  expect(html).toContain('id="identidade-icone-escolher" for="identidade-icone-campo"');
+  expect(html).toContain("Ícone personalizado de 256 × 256 px.");
   expect(html).toContain("Usar o ícone padrão");
   expect(html).toContain("<figcaption>Barra superior</figcaption>");
   expect(html).toContain("<figcaption>Aba do navegador</figcaption>");
@@ -124,7 +129,7 @@ test("o painel reúne os nomes, o ícone, a prévia e as ações no rodapé da c
   expect(html).toContain(`src="${icon.url}"`);
   expect(html).toContain("Identidade personalizada em uso");
   expect(html).toMatch(
-    /<button type="submit" class="button primary" aria-disabled="true"/,
+    /<button id="identidade-salvar" type="submit" class="button primary" aria-disabled="true"/,
   );
   expect(html).not.toContain("Desfazer alterações");
 });

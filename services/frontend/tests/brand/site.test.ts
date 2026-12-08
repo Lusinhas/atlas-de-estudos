@@ -60,6 +60,8 @@ test("só aceita ícones servidos pela API do próprio site", () => {
     "https://cdn.example/icone.png",
     "//cdn.example/icone.png",
     "/api/site/icon/../../admin",
+    "/api/site/icon/a/b.png",
+    "/api/assets/foto.png",
     "javascript:alert(1)",
     "/favicon.svg",
   ]) {
@@ -88,6 +90,12 @@ test("a marca mostra o nome curto e anuncia o nome completo", () => {
   expect(html).toContain(`src="${icon.url}"`);
   expect(branded(defaultSite)).toContain('aria-label="Atlas de Estudos, início"');
   expect(branded(defaultSite)).toContain('src="/favicon.svg"');
+
+  const acronym = parseSite({ name: "Cursinho Pré-Vestibular", shortName: "CPV" });
+
+  expect(branded(acronym)).toContain(
+    'aria-label="CPV, Cursinho Pré-Vestibular, início"',
+  );
 
   const still = branded(custom, true);
 

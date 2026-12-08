@@ -80,6 +80,8 @@ test("Desfazer alterações e Usar o ícone padrão só mudam o rascunho", async
   await name.fill("   ");
   await panel.getByRole("button", { name: "Usar o ícone padrão" }).click();
   await expect(tile).toHaveAttribute("src", "/favicon.svg");
+  await expect(panel.getByLabel("Escolher imagem")).toBeFocused();
+  await expect(panel.getByText("Símbolo padrão, sem imagem enviada.")).toBeVisible();
   await panel.getByRole("button", { name: "Salvar identidade" }).click();
   await expect(name).toBeFocused();
   await expect(name).toHaveAttribute("aria-invalid", "true");
@@ -94,6 +96,7 @@ test("Desfazer alterações e Usar o ícone padrão só mudam o rascunho", async
   await expect(panel.getByRole("button", { name: "Desfazer alterações" })).toHaveCount(
     0,
   );
+  await expect(panel.getByRole("button", { name: "Salvar identidade" })).toBeFocused();
   expect(patches).toBe(0);
 });
 

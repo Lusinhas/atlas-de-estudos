@@ -24,6 +24,9 @@ interface PanelProps {
   token: string;
 }
 
+type Form = ReturnType<typeof useIdentity>;
+
+const saveId = "identidade-salvar";
 const summary =
   "Valem para todas as páginas, a aba do navegador, os favoritos, o leitor sem rede, " +
   "a documentação da API e o site adicionado à tela inicial do celular.";
@@ -32,6 +35,38 @@ const conflict =
   "de novo.";
 
 export function SiteIdentity({ identity, token }: PanelProps) {
+  const form = useIdentity(identity, token);
+  const { draft, problems, change } = form;
+
+  return (
+    <form
+      method="post"
+      className="settings-form brand-form"
+      onSubmit={form.save}
+      noValidate
+    >
+      <SettingsSection
+        id="identidade"
+        title="Nome e ícone do site"
+        description={summary}
+        footer={<Commands form={form} />}
+      >
+        <TextRow field="name" draft={draft} problem={problems.name} change={change} />
+        <TextRow
+          field="shortName"
+          draft={draft}
+          problem={problems.shortName}
+          change={change}
+        />
+        <IconRow draft={draft} change={change} />
+        <Preview draft={draft} />
+      </SettingsSection>
+      <Toast {...form.notice} />
+    </form>
+  );
+}
+
+function useIdentity(identity: Site, token: string) {
   const [saved, setSaved] = useState(identity);
   const [draft, setDraft] = useState(() => draftOf(identity));
   const [problems, setProblems] = useState<Problems>({});
@@ -52,10 +87,7 @@ export function SiteIdentity({ identity, token }: PanelProps) {
     if (first) {
       setProblems(found);
       document.getElementById(`identidade-${first}-campo`)?.focus();
-      return;
-    }
-
-    if (dirty) {
+    } else if (dirty) {
       action.run(() => store(patch));
     }
   }
@@ -82,49 +114,20 @@ export function SiteIdentity({ identity, token }: PanelProps) {
     paintHead(site);
   }
 
-  const footer = (
-    <Commands
-      dirty={dirty}
-      draft={draft}
-      pending={action.pending}
-      restore={() => change(defaultDraft)}
-      reset={() => change(draftOf(saved))}
-    />
-  );
+  function reset() {
+    change(draftOf(saved));
+    document.getElementById(saveId)?.focus();
+  }
 
-  return (
-    <form method="post" className="settings-form brand-form" onSubmit={save} noValidate>
-      <SettingsSection
-        id="identidade"
-        title="Nome e ícone do site"
-        description={summary}
-        footer={footer}
-      >
-        <TextRow field="name" draft={draft} problem={problems.name} change={change} />
-        <TextRow
-          field="shortName"
-          draft={draft}
-          problem={problems.shortName}
-          change={change}
-        />
-        <IconRow draft={draft} change={change} />
-        <Preview draft={draft} />
-      </SettingsSection>
-      <Toast {...action.notice} />
-    </form>
-  );
+  const { pending, notice } = action;
+  const restore = () => change(defaultDraft);
+
+  return { draft, problems, dirty, pending, notice, change, save, restore, reset };
 }
 
-interface CommandsProps {
-  dirty: boolean;
-  draft: Draft;
-  pending: boolean;
-  restore: () => void;
-  reset: () => void;
-}
-
-function Commands({ dirty, draft, pending, restore, reset }: CommandsProps) {
-  const original = standard(draft);
+function Commands({ form }: { form: Form }) {
+  const { dirty, pending } = form;
+  const original = standard(form.draft);
   const note = dirty
     ? "Alterações ainda não salvas"
     : original
@@ -137,16 +140,17 @@ function Commands({ dirty, draft, pending, restore, reset }: CommandsProps) {
         type="button"
         className="button quiet"
         aria-disabled={original || pending || undefined}
-        onClick={() => !original && !pending && restore()}
+        onClick={() => !original && !pending && form.restore()}
       >
         Restaurar padrão
       </button>
       {dirty && (
-        <button type="button" className="button quiet arrive" onClick={reset}>
+        <button type="button" className="button quiet arrive" onClick={form.reset}>
           Desfazer alterações
         </button>
       )}
       <button
+        id={saveId}
         type="submit"
         className="button primary"
         aria-disabled={!dirty || pending || undefined}

@@ -69,7 +69,7 @@ async function editIdentity(page: Page) {
   await expect(save).toHaveAttribute("aria-disabled", "true");
   await panel.getByRole("textbox", { name: "Nome completo" }).fill(custom.name);
   await panel.getByRole("textbox", { name: "Nome curto" }).fill(custom.shortName);
-  await panel.getByLabel("Ícone", { exact: true }).setInputFiles(await drawIcon(page));
+  await panel.getByLabel("Escolher imagem").setInputFiles(await drawIcon(page));
 
   await expect(preview("Barra superior")).toContainText(custom.shortName);
   await expect(preview("Barra superior").locator("img")).toHaveAttribute(

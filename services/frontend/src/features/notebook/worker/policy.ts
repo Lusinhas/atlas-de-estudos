@@ -1,3 +1,5 @@
+import { iconPath } from "~/ui/brand/site";
+
 declare const ATLAS_READER_MODULES: string[];
 declare const ATLAS_READER_STYLES: string[];
 
@@ -40,7 +42,6 @@ export const resources = [
   "/fonts/schibsted/normal.woff2",
 ];
 
-const iconRoute = /^\/api\/site\/icon\/[\w.-]+$/;
 const iconLink = /<link rel="(?:icon|apple-touch-icon)" href="([^"]+)"/g;
 
 export function readerUrl(id: string) {
@@ -59,13 +60,13 @@ export function cacheable(url: URL, origin: string) {
 }
 
 export function brandIcon(url: URL) {
-  return iconRoute.test(url.pathname);
+  return iconPath.test(url.pathname);
 }
 
 export function brandIcons(markup: string) {
   const links = [...markup.matchAll(iconLink)].map(([, href]) => href);
 
-  return [...new Set(links.filter((href) => iconRoute.test(href)))];
+  return [...new Set(links.filter((href) => iconPath.test(href)))];
 }
 
 export function versionedAsset(url: URL) {

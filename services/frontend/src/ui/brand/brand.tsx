@@ -1,5 +1,5 @@
 import { useSite } from "./context";
-import { iconHref } from "./site";
+import { iconHref, type Site } from "./site";
 
 export function Brand({ still = false }: { still?: boolean }) {
   const site = useSite();
@@ -15,8 +15,16 @@ export function Brand({ still = false }: { still?: boolean }) {
   }
 
   return (
-    <a className="brand" href="/" aria-label={`${site.name}, início`}>
+    <a className="brand" href="/" aria-label={`${spoken(site)}, início`}>
       {mark}
     </a>
   );
+}
+
+function spoken({ name, shortName }: Site) {
+  const contained = name
+    .toLocaleLowerCase("pt-BR")
+    .includes(shortName.toLocaleLowerCase("pt-BR"));
+
+  return contained ? name : `${shortName}, ${name}`;
 }

@@ -67,6 +67,9 @@ test("o Worker serve o manifesto da identidade com cache público curto", async 
 
   const head = await site.send("/manifest.webmanifest", "HEAD");
   expect(await head.text()).toBe("");
+
+  const stale = await site.send("/manifest.webmanifest?v=antiga");
+  expect(stale.headers.get("cache-control")).toBe("no-store");
 });
 
 test("o Worker esquece a identidade guardada depois de uma gravação aceita", async () => {

@@ -7,14 +7,14 @@ interface ManifestIcon {
   type?: string;
 }
 
-const headers = {
-  "content-type": "application/manifest+json; charset=utf-8",
-  "cache-control": "public, max-age=300",
-  "x-content-type-options": "nosniff",
-};
-
-export function manifestResponse(site: Site, method: string) {
+export function manifestResponse(site: Site, method: string, version?: string | null) {
   const body = method === "HEAD" ? null : JSON.stringify(manifestOf(site));
+  const stale = !!version && version !== site.version;
+  const headers = {
+    "content-type": "application/manifest+json; charset=utf-8",
+    "cache-control": stale ? "no-store" : "public, max-age=300",
+    "x-content-type-options": "nosniff",
+  };
 
   return new Response(body, { headers });
 }

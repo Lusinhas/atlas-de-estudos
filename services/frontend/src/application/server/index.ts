@@ -46,7 +46,7 @@ export default {
     if (url.pathname === "/manifest.webmanifest") {
       const site = await siteCache.read(runtime, url.origin);
 
-      return manifestResponse(site, request.method);
+      return manifestResponse(site, request.method, url.searchParams.get("v"));
     }
 
     if (

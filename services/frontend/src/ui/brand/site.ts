@@ -28,7 +28,8 @@ export const defaultIcons = {
   install: ["/brand/192.png", "/brand/512.png"],
 } as const;
 
-const iconPath = /^\/api\/[\w./-]+$/;
+export const iconPath = /^\/api\/site\/icon\/[\w.-]+$/;
+
 const versionText = /^[\w.:-]{1,64}$/;
 
 export function parseSite(value: unknown): Site {

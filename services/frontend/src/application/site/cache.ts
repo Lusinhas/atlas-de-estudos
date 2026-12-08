@@ -14,7 +14,6 @@ const changes = "/api/admin/site";
 
 export class SiteCache {
   private held?: Held;
-  private pending?: Promise<Site>;
   private generation = 0;
 
   constructor(
@@ -22,54 +21,67 @@ export class SiteCache {
     private readonly clock: () => number = Date.now,
   ) {}
 
-  read(runtime: WorkerRuntime, origin: string): Promise<Site> {
+  async read(runtime: WorkerRuntime, origin: string): Promise<Site> {
     if (this.held && this.held.until > this.clock()) {
-      return Promise.resolve(this.held.site);
+      return this.held.site;
     }
 
-    if (!this.pending) {
-      const pending = this.refresh(runtime, origin).finally(() => {
-        if (this.pending === pending) {
-          this.pending = undefined;
-        }
-      });
-      this.pending = pending;
-    }
+    const generation = this.generation;
+    const site = await this.lookup(runtime, origin, generation);
+    const result = site ?? this.held?.site ?? defaultSite;
 
-    return this.pending;
+    return generation === this.generation ? this.hold(result) : result;
   }
 
   async observe(request: Request, response: Response) {
     const url = new URL(request.url);
 
-    if (request.method === "PATCH" && url.pathname === changes && response.ok) {
-      await this.purge(url.origin);
+    if (request.method !== "PATCH" || url.pathname !== changes || !response.ok) {
+      return;
     }
+
+    const body = await response
+      .clone()
+      .json()
+      .catch(() => undefined);
+
+    await this.replace(url.origin, complete(body) ? parseSite(body) : undefined);
   }
 
   async purge(origin: string) {
-    this.generation += 1;
-    this.held = undefined;
-    this.pending = undefined;
-    await this.edge()
-      ?.delete(keyFor(origin))
-      .catch(() => false);
+    await this.replace(origin);
   }
 
-  private async refresh(runtime: WorkerRuntime, origin: string) {
-    const generation = this.generation;
-    const key = keyFor(origin);
-    const stored = await this.stored(key);
-    const site = stored ?? (await this.fetched(runtime, origin));
-    const current = generation === this.generation;
+  private async replace(origin: string, site?: Site) {
+    this.generation += 1;
+    this.held = undefined;
 
-    if (current && site && !stored) {
-      await this.store(key, site);
+    if (site) {
+      this.hold(site);
     }
 
-    const result = site ?? this.held?.site ?? defaultSite;
+    await this.settle(keyFor(origin));
+  }
 
-    return current ? this.hold(result) : result;
+  private async lookup(runtime: WorkerRuntime, origin: string, generation: number) {
+    const key = keyFor(origin);
+    const stored = await this.stored(key);
+
+    if (stored) {
+      return stored;
+    }
+
+    const site = await this.fetched(runtime, origin);
+
+    if (site && generation === this.generation) {
+      await this.store(key, site);
+
+      if (generation !== this.generation) {
+        await this.settle(key);
+      }
+    }
+
+    return site;
   }
 
   private async stored(key: string) {
@@ -89,6 +101,18 @@ export class SiteCache {
     const body = response.ok ? await response.json().catch(() => undefined) : undefined;
 
     return body === undefined ? undefined : parseSite(body);
+  }
+
+  private async settle(key: string) {
+    const site = this.held?.site;
+
+    if (site) {
+      await this.store(key, site);
+    } else {
+      await this.edge()
+        ?.delete(key)
+        .catch(() => false);
+    }
   }
 
   private async store(key: string, site: Site) {
@@ -111,6 +135,14 @@ export const siteCache = new SiteCache();
 
 function keyFor(origin: string) {
   return new URL("/__atlas/site", origin).href;
+}
+
+function complete(body: unknown) {
+  const fields = (body ?? {}) as Record<string, unknown>;
+
+  return ["name", "shortName", "version"].every(
+    (field) => typeof fields[field] === "string",
+  );
 }
 
 function edgeCache() {

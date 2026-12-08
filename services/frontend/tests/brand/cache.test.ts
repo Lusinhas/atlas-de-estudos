@@ -77,13 +77,16 @@ test("divide a cópia pelo cache da borda entre isolados por 60 segundos", async
   expect(second.requests).toHaveLength(0);
 });
 
-test("une as leituras simultâneas num só pedido à API", async () => {
-  const api = backend(() => Response.json(stored));
+test("uma leitura presa de outro pedido não prende as páginas seguintes", async () => {
+  const stuck = backend(() => new Promise<Response>(() => {}));
+  const healthy = backend(() => Response.json(stored));
   const cache = new SiteCache(edgeCache());
-  const pages = await Promise.all([1, 2, 3].map(() => cache.read(api.runtime, origin)));
+  const first = cache.read(stuck.runtime, origin);
 
-  expect(pages).toEqual([stored, stored, stored]);
-  expect(api.requests).toHaveLength(1);
+  expect(await cache.read(healthy.runtime, origin)).toEqual(stored);
+  expect(stuck.requests).toHaveLength(1);
+  expect(healthy.requests).toHaveLength(1);
+  void first;
 });
 
 test("conserva a última identidade quando a API falha e usa o padrão sem histórico", async () => {
@@ -104,27 +107,70 @@ test("conserva a última identidade quando a API falha e usa o padrão sem hist�
   );
 });
 
-test("uma gravação aceita da identidade limpa a memória e a borda", async () => {
+test("uma gravação aceita adota na memória e na borda a identidade devolvida", async () => {
+  const edge = new Edge();
+  const api = backend(() => Response.json(stored));
+  const cache = new SiteCache(edgeCache(edge));
+  const patch = new Request(`${origin}/api/admin/site`, { method: "PATCH" });
+  const renamed = { ...stored, name: "Escola Aberta", version: "4", updatedBy: "id" };
+
+  await cache.read(api.runtime, origin);
+  await cache.observe(patch, new Response(null, { status: 400 }));
+  await cache.observe(new Request(`${origin}/api/admin/site`), Response.json(renamed));
+  await cache.observe(
+    new Request(`${origin}/api/admin/sections`, { method: "PATCH" }),
+    Response.json(renamed),
+  );
+  expect((await cache.read(api.runtime, origin)).name).toBe(stored.name);
+
+  const response = Response.json(renamed);
+  await cache.observe(patch, response);
+  expect(await response.json()).toEqual(renamed);
+  expect(await cache.read(api.runtime, origin)).toEqual({
+    ...stored,
+    name: "Escola Aberta",
+    version: "4",
+  });
+  expect(await (await edge.match(`${origin}/__atlas/site`))?.json()).toMatchObject({
+    name: "Escola Aberta",
+  });
+  expect(api.requests).toHaveLength(1);
+});
+
+test("uma gravação sem a identidade completa só descarta as cópias", async () => {
   const edge = new Edge();
   const api = backend(() => Response.json(stored));
   const cache = new SiteCache(edgeCache(edge));
   const patch = new Request(`${origin}/api/admin/site`, { method: "PATCH" });
 
   await cache.read(api.runtime, origin);
-  await cache.observe(patch, new Response(null, { status: 400 }));
-  await cache.observe(new Request(`${origin}/api/admin/site`), new Response());
-  await cache.observe(
-    new Request(`${origin}/api/admin/sections`, { method: "PATCH" }),
-    new Response(),
-  );
-  await cache.read(api.runtime, origin);
-  expect(api.requests).toHaveLength(1);
-  expect(edge.entries.size).toBe(1);
-
-  await cache.observe(patch, Response.json(stored));
+  await cache.observe(patch, Response.json({ ok: true }));
   expect(edge.entries.size).toBe(0);
   await cache.read(api.runtime, origin);
   expect(api.requests).toHaveLength(2);
+});
+
+test("uma gravação durante a cópia da borda não deixa o nome antigo guardado", async () => {
+  const edge = new Edge();
+  const api = backend(() => Response.json(stored));
+  const cache = new SiteCache(edgeCache(edge));
+  const renamed = { ...stored, name: "Escola Aberta", version: "4" };
+  const put = edge.put.bind(edge);
+
+  edge.put = async (key, response) => {
+    edge.put = put;
+    await cache.observe(
+      new Request(`${origin}/api/admin/site`, { method: "PATCH" }),
+      Response.json(renamed),
+    );
+    await put(key, response);
+  };
+
+  expect((await cache.read(api.runtime, origin)).name).toBe(stored.name);
+  expect(await (await edge.match(`${origin}/__atlas/site`))?.json()).toMatchObject({
+    name: "Escola Aberta",
+  });
+  expect((await cache.read(api.runtime, origin)).name).toBe("Escola Aberta");
 });
 
 test("uma leitura iniciada antes da gravação não guarda o nome antigo", async () => {

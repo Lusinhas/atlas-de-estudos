@@ -1,5 +1,6 @@
 import type SwaggerUI from "swagger-ui";
 import { watchAppearance } from "~/ui/appearance";
+import { defaultSite } from "~/ui/brand/site";
 import { enhanceMenu } from "~/ui/header/motion";
 
 import { glyphArrows } from "./arrows";
@@ -55,7 +56,7 @@ function branded(response: SwaggerUI.Response) {
     .querySelector('meta[name="application-name"]')
     ?.getAttribute("content");
 
-  spec.info = { ...spec.info, title: `API do ${name || "Atlas de Estudos"}` };
+  spec.info = { ...spec.info, title: `API do ${name || defaultSite.name}` };
 
   const text = JSON.stringify(spec);
 

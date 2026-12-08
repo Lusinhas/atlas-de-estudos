@@ -57,8 +57,12 @@ export function TextRow({ field, draft, problem, change }: TextProps) {
 
 export function IconRow({ draft, change }: { draft: Draft; change: Change }) {
   const id = "identidade-icone";
-  const { problem, busy, choose } = useIconChoice(change);
-  const notes = [`${id}-descricao`, `${id}-situacao`, problem && `${id}-problema`];
+  const choice = useIconChoice(change);
+  const notes = [
+    `${id}-descricao`,
+    `${id}-situacao`,
+    choice.problem && `${id}-problema`,
+  ];
 
   return (
     <SettingRow id={id} title="Ícone" description={iconRules} layout="stack">
@@ -73,39 +77,52 @@ export function IconRow({ draft, change }: { draft: Draft; change: Change }) {
         </span>
         <div className="brand-choice">
           <input
+            ref={choice.input}
             id={`${id}-campo`}
             className="visually-hidden"
             type="file"
             accept="image/png,image/jpeg,image/webp"
-            aria-labelledby={`${id}-titulo`}
+            aria-labelledby={`${id}-titulo ${id}-escolher`}
             aria-describedby={notes.filter(Boolean).join(" ")}
-            aria-invalid={problem ? true : undefined}
-            aria-busy={busy || undefined}
-            onChange={choose}
+            aria-invalid={choice.problem ? true : undefined}
+            aria-busy={choice.busy || undefined}
+            onChange={choice.choose}
           />
-          <div className="brand-actions">
-            <label className="button" htmlFor={`${id}-campo`}>
-              <Icon name="upload" size={16} />
-              Escolher imagem
-            </label>
-            {draft.icon && (
-              <button
-                type="button"
-                className="button quiet arrive"
-                onClick={() => change({ icon: null })}
-              >
-                <Icon name="refresh" size={16} />
-                Usar o ícone padrão
-              </button>
-            )}
-          </div>
+          <Actions id={id} custom={!!draft.icon} reset={choice.reset} />
           <p className="brand-status" id={`${id}-situacao`} role="status">
-            {iconStatus(draft.icon, busy)}
+            {iconStatus(draft.icon, choice.busy)}
           </p>
         </div>
       </div>
-      {problem && <Problem id={`${id}-problema`} message={problem} />}
+      {choice.problem && (
+        <div role="alert">
+          <Problem id={`${id}-problema`} message={choice.problem} />
+        </div>
+      )}
     </SettingRow>
+  );
+}
+
+interface ActionsProps {
+  id: string;
+  custom: boolean;
+  reset: () => void;
+}
+
+function Actions({ id, custom, reset }: ActionsProps) {
+  return (
+    <div className="brand-actions">
+      <label className="button" id={`${id}-escolher`} htmlFor={`${id}-campo`}>
+        <Icon name="upload" size={16} />
+        Escolher imagem
+      </label>
+      {custom && (
+        <button type="button" className="button quiet arrive" onClick={reset}>
+          <Icon name="refresh" size={16} />
+          Usar o ícone padrão
+        </button>
+      )}
+    </div>
   );
 }
 
@@ -128,30 +145,54 @@ function iconStatus(icon: Draft["icon"], busy: boolean) {
 function useIconChoice(change: Change) {
   const [problem, setProblem] = useState<string>();
   const [busy, setBusy] = useState(false);
+  const input = useRef<HTMLInputElement>(null);
+  const latest = useRef(0);
   const created = useCreated();
 
   async function choose(event: ChangeEvent<HTMLInputElement>) {
-    const input = event.currentTarget;
-    const file = input.files?.[0];
+    const file = event.currentTarget.files?.[0];
+    event.currentTarget.value = "";
 
-    if (!file) {
-      return;
-    }
-
-    setBusy(true);
-    setProblem(undefined);
-
-    try {
-      change({ icon: created(await squareImage(file)) });
-    } catch (error) {
-      setProblem((error as Error).message);
-    } finally {
-      setBusy(false);
-      input.value = "";
+    if (file) {
+      latest.current += 1;
+      await prepare(file, latest.current);
     }
   }
 
-  return { problem, busy, choose };
+  async function prepare(file: File, ticket: number) {
+    setBusy(true);
+    setProblem(undefined);
+
+    const outcome = await squareImage(file).then(created, failure);
+
+    if (ticket !== latest.current) {
+      return;
+    }
+
+    setBusy(false);
+
+    if (outcome instanceof Error) {
+      setProblem(outcome.message);
+    } else {
+      change({ icon: outcome });
+    }
+  }
+
+  function reset() {
+    latest.current += 1;
+    setBusy(false);
+    setProblem(undefined);
+    change({ icon: null });
+    input.current?.focus();
+  }
+
+  return { input, problem, busy, choose, reset };
+}
+
+function failure(error: unknown) {
+  return error instanceof Error
+    ? error
+    : new Error("Não foi possível abrir esta imagem.");
 }
 
 function useCreated() {
