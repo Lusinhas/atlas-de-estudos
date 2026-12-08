@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 
 test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
   page,
@@ -72,7 +72,7 @@ test("no celular, o menu da documentação fecha com Escape, toque fora e histó
 
   await toggle.tap();
   await expect(lessons).toBeVisible();
-  await page.getByText("Consulte as operações públicas de leitura e prática").tap();
+  await tapBeside(page, drawer);
   await expect(drawer).toBeHidden();
   await expect(lessons).toBeHidden();
 
@@ -84,3 +84,14 @@ test("no celular, o menu da documentação fecha com Escape, toque fora e histó
   await expect(drawer).toBeHidden();
   await expect(toggle).toBeVisible();
 });
+
+async function tapBeside(page: Page, drawer: Locator) {
+  const edge = await drawer.boundingBox();
+  const size = page.viewportSize();
+
+  if (!edge || !size) {
+    throw new Error("O menu aberto e a janela precisam ter dimensões.");
+  }
+
+  await page.touchscreen.tap((edge.x + edge.width + size.width) / 2, size.height / 2);
+}
