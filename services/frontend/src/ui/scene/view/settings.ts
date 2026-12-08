@@ -1,4 +1,4 @@
-import type { Preset } from "~/ui/scene/motion";
+import type { Preset, Variant } from "~/ui/scene/motion";
 import type { Model } from "~/ui/scene/presets";
 import type { Settings } from "~/ui/scene/render";
 
@@ -7,18 +7,22 @@ export type Choice = {
   still?: boolean;
   orbit?: boolean;
   floor?: boolean;
+  variant?: Variant;
 };
 
 export function resolve(model: Model, choice: Choice): Settings {
   const preset = choice.preset ?? "band";
-  const still = choice.still ?? false;
+  const variant = choice.variant ?? "illustration";
+  const glyph = variant === "glyph";
+  const still = glyph || (choice.still ?? false);
 
   return {
     model,
     preset,
     still,
+    variant,
     orbit: !still && (choice.orbit ?? preset === "band"),
-    floor: choice.floor ?? (still || preset === "hero"),
+    floor: !glyph && (choice.floor ?? (still || preset === "hero")),
   };
 }
 
@@ -26,6 +30,7 @@ export function marks(settings: Settings) {
   return {
     "data-scene": settings.model,
     "data-preset": settings.preset === "band" ? undefined : settings.preset,
+    "data-variant": settings.variant === "glyph" ? settings.variant : undefined,
     "data-still": flag(settings.still),
     "data-orbit": flag(settings.orbit),
     "data-floor": flag(settings.floor),

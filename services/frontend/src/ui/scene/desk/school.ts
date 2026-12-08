@@ -35,7 +35,7 @@ export function calculator(mesh: Mesh) {
   box(mesh.place(tone.paper | finish.flat, [0, 0.56, 0.105]), 0.94, 0.36, 0.012);
 
   for (const x of [0.12, 0.25, 0.38]) {
-    box(mesh.place(ink, [x, 0.56, 0.112]), 0.07, 0.18, 0.006);
+    box(mesh.place(ink | finish.minor, [x, 0.56, 0.112]), 0.07, 0.18, 0.006);
   }
 
   for (const [column, x] of keys.entries()) {

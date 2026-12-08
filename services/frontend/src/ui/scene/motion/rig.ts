@@ -1,10 +1,13 @@
 export type Preset = "band" | "hero";
 
+export type Variant = "illustration" | "glyph";
+
 export type Framing = {
   preset: Preset;
   still: boolean;
   orbit: boolean;
   floor: boolean;
+  variant?: Variant;
 };
 
 export type Rig = {
@@ -58,12 +61,24 @@ const presets = {
     reach: 0.78,
     drop: 0,
   },
+
+  glyph: {
+    field: 0.36,
+    pitch: 0.3,
+    distance: 6.5,
+    rate: 0,
+    sway: 0,
+    opening: -0.3,
+    fit: true,
+    reach: 0.82,
+    drop: 0,
+  },
 };
 
 const close = 0.68;
 
-export function rig({ preset, still, orbit, floor }: Framing): Rig {
-  const base = presets[still ? "still" : preset];
+export function rig({ preset, still, orbit, floor, variant }: Framing): Rig {
+  const base = presets[pose(preset, still, variant)];
   const near = !orbit && !still && preset === "band" ? close : 1;
 
   return {
@@ -74,4 +89,12 @@ export function rig({ preset, still, orbit, floor }: Framing): Rig {
     floor,
     still,
   };
+}
+
+function pose(preset: Preset, still: boolean, variant?: Variant) {
+  if (variant === "glyph") {
+    return variant;
+  }
+
+  return still ? "still" : preset;
 }

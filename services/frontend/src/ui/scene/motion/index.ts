@@ -9,4 +9,4 @@ export {
   paused,
   wanted,
 } from "./policy";
-export { type Framing, type Preset, type Rig, rig } from "./rig";
+export { type Framing, type Preset, type Rig, rig, type Variant } from "./rig";

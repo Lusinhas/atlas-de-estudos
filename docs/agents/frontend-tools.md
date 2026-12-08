@@ -143,14 +143,19 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [geometry.test.ts](../../services/frontend/tests/scene/shapes/geometry.test.ts) — Verifica a inscrição da malha e dos traços na esfera unitária, as normais de contorno ponderadas pelo ângulo de cada vértice, o peso guardado pelas linhas de detalhe e o posicionamento em referencial girado e inclinado.
 - [solids.test.ts](../../services/frontend/tests/scene/shapes/solids.test.ts) — Verifica caixas com doze arestas de tinta, o bloco de folhas com linhas finas, sólidos de revolução lisos com quinas vivas, tubos em arco, o giro do torno em outro eixo e a esfera lisa com contornos só entre cores.
-- [models.test.ts](../../services/frontend/tests/scene/shapes/models.test.ts) — Fixa a lista das 26 chaves gravadas e seus nomes em português, constrói cada modelo e confere a esfera unitária, as normais e os contornos, o orçamento de triângulos, os traços de tinta, os materiais da paleta, a recusa de nomes desconhecidos e o reaproveitamento das malhas.
+- [models.test.ts](../../services/frontend/tests/scene/shapes/models.test.ts) — Fixa a lista das 26 chaves gravadas e seus nomes em português, constrói cada modelo e confere a esfera unitária, as normais e os contornos, o orçamento de triângulos, os traços de tinta, os tons e as marcas de acabamento da paleta, a recusa de nomes desconhecidos e o reaproveitamento das malhas.
 - [palette.test.ts](../../services/frontend/tests/scene/shapes/palette.test.ts) — Lê cores em hexadecimal, `rgb()` e `color(srgb)`, usa um cinza neutro para valores desconhecidos e monta papel, aguada, tinta, destaque e tom claro a partir dos tokens.
 
 #### [tests/scene/frames/](../../services/frontend/tests/scene/frames/)
 
 - [motion.test.ts](../../services/frontend/tests/scene/frames/motion.test.ts) — Confere as predefinições de órbita, chão, balanço e enquadramento, os giros de 20 e de 10 graus por segundo, o limite de 30 quadros por segundo, o avanço do tempo sem saltos e o quadro parado da pausa global e do movimento reduzido.
-- [camera.test.ts](../../services/frontend/tests/scene/frames/camera.test.ts) — Projeta os 26 ícones parados e confere a margem de 11% em cada lado, o preenchimento e a centralização, a pilha da abertura sem cortes em toda a volta e a faixa com as órbitas dentro do quadro.
+- [camera.test.ts](../../services/frontend/tests/scene/frames/camera.test.ts) — Projeta os 26 ícones parados e os 26 traços de ícone e confere a margem de cada um, o preenchimento e a centralização, a pilha da abertura sem cortes em toda a volta e a faixa com as órbitas dentro do quadro.
+- [screen.ts](../../services/frontend/tests/scene/frames/screen.ts) — Projeta a malha e os traços de um modelo na tela e mede as bordas, a margem, o preenchimento e a centralização de cada enquadramento.
 - [settings.test.ts](../../services/frontend/tests/scene/frames/settings.test.ts) — Verifica os padrões de cada predefinição, os atributos do HTML que registram as escolhas, a resolução pela caixa, pela densidade e pelo limite de pixels, a sombra hachurada encostada no ponto mais baixo e o traço mais grosso, sem detalhes e com menos hachura dos ícones pequenos.
+
+#### [tests/scene/glyphs/](../../services/frontend/tests/scene/glyphs/)
+
+- [glyph.test.ts](../../services/frontend/tests/scene/glyphs/glyph.test.ts) — Confere que o traço de ícone fica parado, sem sombra e marcado no HTML, que a espessura acompanha os ícones da interface de 20 a 32 px sem hachura, que o ladrilho compacto põe o traço de 24 px numa caixa de 40 px, inclusive com imagem própria, e que as listagens sem hidratação mantêm a variante.
 
 ### [tests/search/](../../services/frontend/tests/search/)
 
