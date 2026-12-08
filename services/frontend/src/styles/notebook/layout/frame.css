@@ -35,7 +35,9 @@
   .notebook > .masthead:has(+ .nb-tabs) {
     padding-bottom: var(--space-3);
   }
+}
 
+@media (min-width: 481px) and (max-width: 720px) {
   .notebook > .masthead:has(.nb-write) {
     grid-template-columns: minmax(0, 1fr) auto;
   }
