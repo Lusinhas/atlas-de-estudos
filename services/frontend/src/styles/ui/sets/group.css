@@ -38,14 +38,6 @@
   gap: var(--space-2);
 }
 
-.toolbar-divider {
-  flex: none;
-  align-self: stretch;
-  width: 1px;
-  margin-inline: var(--space-1);
-  background: var(--line-strong);
-}
-
 .toolbar > .push {
   margin-inline-start: auto;
 }

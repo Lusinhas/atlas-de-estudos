@@ -22,23 +22,7 @@
   box-shadow: var(--depth-rest);
 }
 
-.window-title {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: 40px;
-  padding: 0 var(--pad-box);
-  border-bottom: 1px solid var(--line);
-  background: var(--sunken);
-  color: var(--text);
-  font: var(--weight-strong) var(--size-label) / 1.2 var(--font-ui);
-}
-
-.window-body {
-  padding: var(--pad-box);
-}
-
-.card :where(h2, h3, h4, strong, .card-title) {
+.card :where(h2, h3, h4, strong) {
   color: var(--text);
 }
 

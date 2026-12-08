@@ -11,17 +11,8 @@
   border-top: 1px solid var(--line);
 }
 
-.board-row {
-  padding: var(--space-4) var(--pad-box);
-}
-
-.board-row :where(h3, h4, strong) {
-  color: var(--text);
-}
-
 @container board (width < 34rem) {
-  .board-head,
-  .board-row {
+  .board-head {
     padding-inline: var(--space-4);
   }
 }

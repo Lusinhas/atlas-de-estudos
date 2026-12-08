@@ -86,7 +86,7 @@
   background: var(--overlay);
 }
 
-.row-link:hover :where(strong, .row-title) {
+.row-link:hover :where(strong) {
   color: var(--link);
 }
 

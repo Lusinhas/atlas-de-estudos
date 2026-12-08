@@ -40,7 +40,3 @@
   font-weight: var(--weight-strong);
   font-variant-numeric: tabular-nums;
 }
-
-.pr-back svg {
-  scale: -1 1;
-}

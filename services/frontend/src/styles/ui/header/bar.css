@@ -38,8 +38,7 @@
 }
 
 .mast-icon,
-.mast .tab,
-.mast-menu-trigger {
+.mast .tab {
   position: relative;
   isolation: isolate;
   display: inline-flex;
@@ -64,40 +63,24 @@
     box-shadow var(--key-time) var(--ease-out);
 }
 
-.mast .tab,
-.mast-menu-trigger {
+.mast .tab {
   padding-inline: var(--space-3);
 }
 
 .mast-icon:hover,
 .mast .tab:hover,
-.mast-menu-trigger:hover,
-.mast-menu-trigger:has(+ :popover-open),
 .appearance-trigger:has(+ :popover-open) {
   background: var(--overlay);
   color: var(--text);
 }
 
 .mast-icon:active,
-.mast .tab:active,
-.mast-menu-trigger:active {
+.mast .tab:active {
   box-shadow: var(--depth-key-pressed);
 }
 
 .mast-bar .side-collapse > .icon {
   transition: rotate var(--duration-base) var(--ease-snap);
-}
-
-.mast-menu-trigger > .icon:last-child {
-  transition: rotate var(--duration-base) var(--ease-snap);
-}
-
-.mast-menu-trigger:has(+ :popover-open) > .icon:last-child {
-  rotate: 180deg;
-}
-
-.mast-icon-label {
-  font-weight: var(--weight-strong);
 }
 
 .side-drawer,
@@ -116,8 +99,7 @@
     display: none;
   }
 
-  .mast .tab,
-  .mast-menu-trigger {
+  .mast .tab {
     padding-inline: var(--space-2);
   }
 }
@@ -144,27 +126,15 @@
     display: inline-flex;
   }
 
-  .mast-tools > :not(.notebook, .login),
-  .mast-account {
+  .mast-tools > :not(.notebook, .login) {
     display: none;
   }
 }
 
 @media (max-width: 1023px), (pointer: coarse) {
   .mast-icon,
-  .mast .tab,
-  .mast-menu-trigger {
+  .mast .tab {
     min-width: 44px;
     min-height: 44px;
-  }
-}
-
-@media (max-width: 359px) {
-  .side-drawer .mast-icon-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
   }
 }
