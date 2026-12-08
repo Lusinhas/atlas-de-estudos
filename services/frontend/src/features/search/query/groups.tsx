@@ -1,85 +1,73 @@
+import { kinds, pageLimit, type Result } from "~/features/search/data";
 import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
-import { pageLimit, type Result, starters } from "./model";
-
-const areas: Record<string, string> = {
-  Aulas: "study",
-  "Estratégias de prova": "training",
-  Questões: "questions",
-  Redações: "writing",
-};
 
 export function Groups({ results, term }: { results: Result[]; term: string }) {
-  const categories = [...new Set(results.map((item) => item.category))];
+  const groups = kinds
+    .map((kind) => ({
+      kind,
+      items: results.filter((item) => item.category === kind.category),
+    }))
+    .filter(({ items }) => items.length > 0);
 
-  return categories.map((category) => {
-    const items = results.filter((item) => item.category === category);
-    const more = category === "Questões" && items.length >= pageLimit;
-    const unit = items.length === 1 ? "resultado" : "resultados";
-
-    return (
-      <section key={category} className="board" data-area={areas[category]}>
-        <header className="board-head">
-          <h2>{category}</h2>
-          <p>
-            {items.length} {unit}
-          </p>
-        </header>
-        <ul className="search-results">
-          {items.map((item) => (
-            <li key={item.href}>
-              <Entry item={item} />
-            </li>
-          ))}
-        </ul>
-        {more && (
-          <a
-            className="search-more"
-            href={`/questoes?busca=${encodeURIComponent(term)}`}
-          >
-            Ver todas as questões
-            <Icon name="arrow" size={16} />
-          </a>
-        )}
-      </section>
-    );
-  });
+  return (
+    <div className="search-groups">
+      {groups.map(({ kind, items }) => (
+        <section
+          key={kind.key}
+          className="board search-group"
+          data-area={kind.area}
+          aria-labelledby={`busca-${kind.key}`}
+        >
+          <header className="board-head">
+            <h2 id={`busca-${kind.key}`}>{kind.label}</h2>
+            <p>
+              {items.length} {items.length === 1 ? "resultado" : "resultados"}
+            </p>
+          </header>
+          <ul className="search-results">
+            {items.map((item) => (
+              <li key={item.href}>
+                <Entry item={item} />
+              </li>
+            ))}
+          </ul>
+          {kind.key === "questoes" && items.length >= pageLimit && <More term={term} />}
+        </section>
+      ))}
+    </div>
+  );
 }
 
-function Entry({ item }: { item: Result }) {
+export function Entry({ item }: { item: Result }) {
   const question = item.category === "Questões";
 
   return (
-    <a className="search-result" data-question={question || undefined} href={item.href}>
+    <a className="search-result" data-invert="" href={item.href}>
       <span className="search-mark">
         <Icon name={item.icon} size={16} />
       </span>
-      <span className="search-copy">
-        <small>{item.caption ?? item.meta}</small>
-        <h3>{question ? <Prose compact="result" text={item.title} /> : item.title}</h3>
-      </span>
-      <span className="search-go" aria-hidden="true">
-        Abrir
-        <Icon name="arrow" size={16} />
-      </span>
+      <div className="search-copy">
+        <h3 className="search-title">
+          {question ? <Prose compact="result" text={item.title} /> : item.title}
+        </h3>
+        <span className="search-context">
+          <span className="search-kind">{item.kind}</span>
+          {item.context.map((fact) => (
+            <span key={fact}>{fact}</span>
+          ))}
+        </span>
+      </div>
+      <Icon name="arrow" size={16} />
     </a>
   );
 }
 
-export function Starters() {
+function More({ term }: { term: string }) {
   return (
-    <section className="board" aria-labelledby="search-starters">
-      <header className="board-head">
-        <h2 id="search-starters">Comece por uma seção</h2>
-        <p>Atalhos do acervo</p>
-      </header>
-      <ul className="search-results">
-        {starters.map((item) => (
-          <li key={item.href} data-area={areas[item.category]}>
-            <Entry item={{ ...item, caption: item.category }} />
-          </li>
-        ))}
-      </ul>
-    </section>
+    <a className="search-more" href={`/questoes?busca=${encodeURIComponent(term)}`}>
+      Ver todas as questões no banco
+      <Icon name="arrow" size={16} />
+    </a>
   );
 }

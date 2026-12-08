@@ -1,2 +1,1 @@
-export * from "./model";
-export * from "./results";
+export { loadSearch, SearchPage } from "./results";

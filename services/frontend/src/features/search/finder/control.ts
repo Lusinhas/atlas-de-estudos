@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { type Result, search, starters } from "~/features/search/query/model";
+import { type Result, search, starters } from "~/features/search/data/model";
 
 interface Matches {
   query: string;

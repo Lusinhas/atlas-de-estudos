@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { SearchPage } from "~/features/search";
-import { search } from "~/features/search/query/model";
+import { search } from "~/features/search/data/model";
 
 test("retains per-kind destinations for identically titled results", async () => {
   const data = {
@@ -52,13 +52,13 @@ test("search cards keep exam credits and typeset math within a single link", asy
     createElement(SearchPage, { url: "https://atlas.test/busca?busca=energia", data }),
   );
 
-  expect(html).toContain("Fuvest · 2026 · Questão 4");
+  expect(html).toContain("<span>Fuvest 2026</span><span>Questão 4</span>");
   expect(html).toContain('href="/questoes/q"');
   expect(html).toContain('class="katex"');
   expect(html).not.toContain('href="/referencia"');
   expect(html).not.toContain("Aplique o resultado");
   expect(html).not.toContain("Ver todas as questões");
-  expect(data[0].meta).toBe("Questão 4 · Fuvest · 2026");
+  expect(data[0].context).toEqual(["Fuvest 2026", "Questão 4"]);
 });
 
 test("retains the prompt after a quoted passage in a question preview", async () => {

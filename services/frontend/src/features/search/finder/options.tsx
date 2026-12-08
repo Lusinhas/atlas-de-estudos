@@ -1,4 +1,4 @@
-import type { Result } from "~/features/search/query/model";
+import type { Result } from "~/features/search/data/model";
 import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
 
@@ -24,6 +24,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
             href={item.href}
             aria-selected={i === active}
             id={`search-result-${i}`}
+            data-invert=""
             onMouseEnter={() => setActive(i)}
           >
             <span className={`cue ${item.icon}`}>
@@ -37,7 +38,12 @@ export function Options({ open, items, active, setActive, label, term }: Options
                   item.title
                 )}
               </strong>
-              <Metadata text={item.meta} />
+              <small>
+                <span>{item.kind}</span>
+                {item.context.map((fact) => (
+                  <span key={fact}>{fact}</span>
+                ))}
+              </small>
             </span>
             <Icon name="arrow" size={16} />
           </a>
@@ -51,16 +57,5 @@ export function Options({ open, items, active, setActive, label, term }: Options
         </a>
       )}
     </div>
-  );
-}
-
-function Metadata({ text }: { text: string }) {
-  const [label, ...details] = text.split(" · ");
-
-  return (
-    <small>
-      <span>{label}</span>
-      {details.length > 0 && ` · ${details.join(" · ")}`}
-    </small>
   );
 }

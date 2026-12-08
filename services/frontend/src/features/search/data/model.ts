@@ -9,23 +9,26 @@ export const pageLimit = 12;
 export const starters: Result[] = [
   {
     title: "Biblioteca de aulas",
-    meta: "Aulas",
+    kind: "Seção",
+    context: ["Cursos e aulas por disciplina"],
     category: "Aulas",
     icon: "lesson",
     href: "/aulas",
   },
   {
     title: "Banco de questões",
-    meta: "Questões",
+    kind: "Seção",
+    context: ["Questões de vestibular com resolução"],
     category: "Questões",
     icon: "question",
     href: "/questoes",
   },
   {
     title: "Oficina de redação",
-    meta: "Redações",
+    kind: "Seção",
+    context: ["Propostas, modelos e repertórios"],
     category: "Redações",
-    icon: "edit",
+    icon: "essay",
     href: "/redacoes",
   },
 ];
