@@ -36,7 +36,7 @@ export function SettingsNav({ menu, path }: NavProps) {
       </a>
       <label className="settings-find" hidden={!ready}>
         <span className="visually-hidden">{hint}</span>
-        <Icon name="search" size={14} />
+        <Icon name="search" size={16} />
         <input
           type="search"
           placeholder={hint}
