@@ -24,7 +24,10 @@ pub(super) fn register(doc: &mut Contract) {
         object(&["id", "title", "year", "institution"], exam),
     );
 
-    doc.schema("ExamPage", page("Exam", json!(null)));
+    doc.schema(
+        "ExamPage",
+        page("Exam", json!({"facets": reference("ExamFacets")})),
+    );
 
     doc.schema(
         "ExamDetail",

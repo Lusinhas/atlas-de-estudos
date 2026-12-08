@@ -6,10 +6,14 @@ use worker::Env;
 
 use super::message::Peer;
 use crate::{
-    features::{account::access::origin, notebook::sync::owner},
+    features::{
+        account::access::origin,
+        notebook::sync::{account, claim, confirm},
+        student::session::Identity,
+    },
     platform::store::Db,
     transport::{
-        request::header,
+        request::{header, queries},
         response::{Failure, Result},
     },
 };
@@ -17,17 +21,9 @@ use crate::{
 #[worker::send]
 pub(super) async fn connect(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
-    let student = owner(&db, &req, &env).await?;
+    let student = account(&db, &req, &env).await?;
 
-    if !header(req.headers(), "upgrade").eq_ignore_ascii_case("websocket") {
-        return Err(Failure(
-            426,
-            "UPGRADE_REQUIRED",
-            "Abra esta conexão como WebSocket.",
-        ));
-    }
-
-    origin::require(&req, &env)?;
+    admit(&req, &env, &student)?;
     let peer = Peer {
         client: super::client(req.uri())?.unwrap_or_default(),
         session: super::tag(&student.token_hash),
@@ -40,6 +36,22 @@ pub(super) async fn connect(State(env): State<Env>, req: Request) -> Result<Resp
         .await?;
 
     Ok(response.into())
+}
+
+fn admit(req: &Request, env: &Env, student: &Identity) -> Result<()> {
+    if !header(req.headers(), "upgrade").eq_ignore_ascii_case("websocket") {
+        return Err(Failure(
+            426,
+            "UPGRADE_REQUIRED",
+            "Abra esta conexão como WebSocket.",
+        ));
+    }
+
+    origin::require(req, env)?;
+    claim(req, student)?;
+    let expected = queries(req.uri(), "student");
+
+    confirm(expected.iter().map(String::as_bytes), &student.id)
 }
 
 fn expiry(expires_at: &str) -> Result<u64> {

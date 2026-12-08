@@ -23,7 +23,10 @@ pub(super) fn register(doc: &mut Contract) {
         object(&["id", "slug", "title", "context"], essay),
     );
 
-    doc.schema("EssayPage", page("Essay", json!(null)));
+    doc.schema(
+        "EssayPage",
+        page("Essay", json!({"facets": reference("EssayFacets")})),
+    );
 
     doc.schema(
         "EssayDetail",
@@ -60,7 +63,10 @@ pub(super) fn register(doc: &mut Contract) {
         object(&["id", "slug", "title", "content", "comments"], model),
     );
 
-    doc.schema("ModelPage", page("Model", json!(null)));
+    doc.schema(
+        "ModelPage",
+        page("Model", json!({"facets": reference("ModelFacets")})),
+    );
 
     doc.schema(
         "Repertoire",
@@ -88,9 +94,12 @@ pub(super) fn register(doc: &mut Contract) {
     doc.schema(
         "EssayLibrary",
         object(
-            &["counts","recentModels","recentRepertoires"],
+            &["counts", "recentModels", "recentRepertoires"],
             json!({
-                "counts": object(&["models", "prompts", "repertoires"], fields(&[], &["models", "prompts", "repertoires"], &[])),
+                "counts": object(
+                    &["models", "prompts", "repertoires"],
+                    fields(&[], &["models", "prompts", "repertoires"], &[])
+                ),
                 "recentModels": array("Model"),
                 "recentRepertoires": array("Repertoire")
             }),

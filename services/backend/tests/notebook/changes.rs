@@ -1,6 +1,9 @@
 use serde_json::{Value, json};
 
-use super::super::records::{Change, Locker, PAYLOAD, RECORDS, changes};
+use super::super::{
+    records::{Change, Locker, PAYLOAD, RECORDS, changes},
+    sync::confirm,
+};
 
 fn one(record: Value) -> Result<Change, u16> {
     changes(&json!({ "records": [record] }))
@@ -112,5 +115,27 @@ fn an_invalid_server_key_makes_the_notebook_unavailable() {
         let failure = Locker::with_key(key, "aluno").err().unwrap();
 
         assert_eq!((failure.0, failure.1), (503, "NOTEBOOK_UNAVAILABLE"));
+    }
+}
+
+#[test]
+fn only_the_signed_in_student_may_be_claimed() {
+    let refused = |claims: &[&str]| {
+        confirm(claims.iter().map(|claim| claim.as_bytes()), "aluno-1")
+            .err()
+            .map(|failure| (failure.0, failure.1))
+    };
+
+    assert_eq!(refused(&[]), None);
+    assert_eq!(refused(&["aluno-1"]), None);
+    assert_eq!(refused(&["aluno-1", "aluno-1"]), None);
+
+    for claims in [
+        &["aluno-2"][..],
+        &[""],
+        &["ALUNO-1"],
+        &["aluno-1", "aluno-2"],
+    ] {
+        assert_eq!(refused(claims), Some((409, "OWNER_MISMATCH")), "{claims:?}");
     }
 }

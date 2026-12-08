@@ -110,6 +110,20 @@ As listagens paginadas devolvem `items`, `page`, `pageSize` e `total`. Cada recu
 
 Todo resumo público de curso traz `icon` e `category`: o detalhe de `/api/courses/{slug}`, os cursos das facetas da biblioteca, o curso de cada aula e as trilhas de treino, que usam o ícone do curso com o mesmo identificador. `icon` vale `null`, `{"kind": "preset", "name": "flask"}` para um ícone 3D predefinido ou `{"kind": "image", "key": "…", "alt": "…"}` para uma imagem própria servida em `/api/assets/{key}`. `category` reúne `slug`, `name` e `icon` da categoria indicada em `area` e vale `null` quando a área está vazia. Se a categoria não estiver cadastrada, `name` repete o identificador. As áreas das facetas da biblioteca e os totais por área de `/api/catalog` e `/api/dashboard` seguem a posição e o nome da categoria e trazem `slug`, `name` e `icon` com as contagens anteriores. As facetas de área do banco de questões conservam a ordem e recebem os mesmos três campos. Os assuntos de `/api/catalog` e das facetas do banco trazem `category`. Os campos que já existiam continuam iguais.
 
+O detalhe de `/api/courses/{slug}` e os cursos das facetas de `/api/lessons` e `/api/strategies` trazem `readingMinutes`, a soma dos minutos de leitura das aulas publicadas do curso. O valor é `0` quando nenhuma aula informa tempo. Nas facetas, a soma usa as mesmas aulas contadas em `count`. No detalhe, usa as aulas listadas nas etapas e nos complementos. O resumo do curso dentro de cada aula não traz o campo.
+
+As listagens de `/api/exams`, `/api/essays` e `/api/models` trazem `facets`, com contagens sobre todo o conjunto visível, sem depender dos filtros, da busca ou da página pedidos. As provas seguem a mesma regra da listagem e deixam de fora os cadernos complementares ocultos. As propostas contam só as verificadas.
+
+| Listagem | Grupos de `facets` |
+| --- | --- |
+| `/api/exams` | `institutions`, `years`, `phases` e `kinds` |
+| `/api/essays` | `institutions` e `years` |
+| `/api/models` | `boards`, `institutions` e `years` |
+
+Cada instituição traz `slug`, `name`, `shortName` e `count`. Nas provas, a contagem inclui os cadernos em que a instituição aparece como associada, como faz o filtro `institutions`. Cada ano traz `year` e `count`. As fases das provas e as bancas escritas nos modelos trazem `value` e `count`, e as fases usam o mesmo rótulo do caderno. Cada tipo de prova traz `kind` e `count`. Valores vazios ficam de fora. As instituições seguem o nome curto, os anos vão do mais recente ao mais antigo e os demais grupos seguem a ordem alfabética. `/api/repertoires` não traz facetas.
+
+`/api/exams`, `/api/essays` e `/api/models` aceitam `sort=oldest`, que lista do ano mais antigo ao mais recente. O padrão continua do mais recente ao mais antigo, inclusive com `sort=newest` ou com um valor desconhecido. Dentro do mesmo ano, as provas seguem o título e as propostas e os modelos seguem o `slug`.
+
 | Operação | Contrato |
 | --- | --- |
 | Consultar o catálogo ou buscar | `GET /api/catalog`, `GET /api/search?search=fracoes` |
@@ -136,7 +150,7 @@ O servidor guarda o conteúdo de cada registro cifrado com AES-256-GCM e uma cha
 | Ler as mudanças | `GET /api/notebook/changes?cursor=&limit=` |
 | Enviar mudanças | `POST /api/notebook/changes?client=` |
 | Apagar o caderno da conta | `DELETE /api/notebook?client=` |
-| Receber avisos em tempo real | `GET /api/notebook/live?client=` por WebSocket |
+| Receber avisos em tempo real | `GET /api/notebook/live?client=&student=` por WebSocket |
 
 `GET /api/notebook/changes` devolve `{"records":[{"id","collection","payload","version","updatedAt","deleted"}],"nextCursor","hasMore"}` na ordem das gravações. `limit` vai de 1 a 100, com padrão 100, e a página também termina perto de 2 MB. `cursor` é a posição opaca recebida em `nextCursor`. Sem cursor, a leitura começa do início. Sem novidades, `nextCursor` repete o cursor enviado e vale `null` numa conta vazia lida desde o início. `updatedAt` é o horário da gravação no servidor, em ISO 8601 UTC. Um registro excluído chega com `deleted: true` e `payload: null`.
 
@@ -146,7 +160,9 @@ O servidor guarda o conteúdo de cada registro cifrado com AES-256-GCM e uma cha
 
 Cada conta guarda até 10.000 registros ativos, 20.000 linhas contando as exclusões e 8 MiB de conteúdo cifrado. Um envio que passaria desses limites responde `413 NOTEBOOK_FULL` e não grava nenhum registro do lote.
 
-Sem sessão completa, como visitante, com a sessão vencida ou com a segunda etapa pendente, as quatro rotas respondem `401 SESSION_REQUIRED` em qualquer modo de instalação. As gravações e a conexão em tempo real exigem a origem do site, ou recebem `403 ORIGIN_INVALID`. O envio exige `Content-Type: application/json`, ou recebe `415 UNSUPPORTED_MEDIA_TYPE`. Com o cookie `SameSite=Lax`, essa conferência protege as gravações contra CSRF. Corpo, registro ou lote acima do limite recebem `413 PAYLOAD_TOO_LARGE`. Campos inválidos, identificadores repetidos, mais de 100 registros e `limit`, `cursor` ou `client` inválidos recebem `400 INVALID_INPUT`. Sem a chave do servidor, a resposta é `503 NOTEBOOK_UNAVAILABLE`. As respostas usam `Cache-Control: private, no-store` e `Vary: Cookie`. Essas rotas ficam fora do documento OpenAPI distribuído, como os demais dados privados.
+As quatro rotas aceitam o cabeçalho opcional `X-Atlas-Student`, com o identificador do estudante que a aba espera encontrar na sessão: o campo `id` de `GET /api/student/session`. O navegador não envia cabeçalhos próprios ao abrir um WebSocket, por isso `GET /api/notebook/live` aceita o mesmo identificador no parâmetro opcional `student`. O valor é só o identificador opaco da conta, sem dados pessoais, e os eventos de falha e de monitoramento não registram endereços nem parâmetros. Quando o cabeçalho ou o parâmetro aparece com um valor diferente do estudante da sessão, inclusive vazio ou repetido com valores distintos, a rota responde `409 OWNER_MISMATCH` sem ler nem gravar o caderno, e a conexão em tempo real é recusada antes de chegar à sala da conta. A conferência vem depois da sessão. Nas gravações, vem também depois da origem e, no envio, depois do tipo do corpo, antes de ler o corpo. Na conexão em tempo real, vem depois do pedido de WebSocket e da origem e antes do limite de conexões. Sem o cabeçalho e sem o parâmetro, o comportamento não muda. As consultas continuam a usar a conta da sessão.
+
+Sem sessão completa, como visitante, com a sessão vencida ou com a segunda etapa pendente, as quatro rotas respondem `401 SESSION_REQUIRED` em qualquer modo de instalação. As gravações e a conexão em tempo real exigem a origem do site, ou recebem `403 ORIGIN_INVALID`. O envio exige `Content-Type: application/json`, ou recebe `415 UNSUPPORTED_MEDIA_TYPE`. Com o cookie `SameSite=Lax`, essa conferência protege as gravações contra CSRF. Corpo, registro ou lote acima do limite recebem `413 PAYLOAD_TOO_LARGE`. Campos inválidos, identificadores repetidos, mais de 100 registros e `limit`, `cursor` ou `client` inválidos recebem `400 INVALID_INPUT`. Sem a chave do servidor, a resposta é `503 NOTEBOOK_UNAVAILABLE`. As respostas usam `Cache-Control: private, no-store` e `Vary: Cookie`. Essas rotas, o cabeçalho `X-Atlas-Student`, o parâmetro `student` e o código `OWNER_MISMATCH` ficam fora do documento OpenAPI distribuído, como os demais dados privados.
 
 `GET /api/notebook/live` abre um WebSocket depois de conferir a sessão completa e a origem. O parâmetro opcional `client` identifica a aba com 1 a 64 letras, números, `-` ou `_`. Sem `Upgrade: websocket`, a rota responde `426 UPGRADE_REQUIRED`. Cada conta mantém até 10 conexões, e a seguinte recebe `429 LIVE_LIMIT`.
 

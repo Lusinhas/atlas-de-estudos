@@ -17,6 +17,15 @@ pub fn query(uri: &Uri, key: &str) -> Option<String> {
         .map(|(_, v)| v.into_owned())
 }
 
+pub fn queries(uri: &Uri, key: &str) -> Vec<String> {
+    let raw = uri.query().unwrap_or_default();
+
+    url::form_urlencoded::parse(raw.as_bytes())
+        .filter(|(k, _)| k == key)
+        .map(|(_, v)| v.into_owned())
+        .collect()
+}
+
 pub fn field<'a>(v: &'a Value, key: &str, max: usize) -> Result<&'a str> {
     v[key]
         .as_str()

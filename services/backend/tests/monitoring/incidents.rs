@@ -69,3 +69,25 @@ fn health_errors_name_only_the_dependency_that_failed() {
         );
     }
 }
+
+#[test]
+fn incidents_never_record_request_addresses_or_parameters() {
+    let id = RequestId("5e3f7062-8f76-4ed3-babc-72cec31de061".into());
+    let allowed = ["category", "status", "requestId", "dependency"];
+    let events = [
+        Incident::api(500, &id).unwrap(),
+        Incident::health(Dependency::DatabaseAndStorage, &id),
+        Incident::maintenance(),
+    ];
+
+    for event in events {
+        let payload = to_value(event).unwrap();
+        let text = payload.to_string();
+
+        for key in payload.as_object().unwrap().keys() {
+            assert!(allowed.contains(&key.as_str()), "{key}");
+        }
+
+        assert!(!text.contains('/') && !text.contains('?'), "{text}");
+    }
+}

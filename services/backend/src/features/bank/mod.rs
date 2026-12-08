@@ -1,5 +1,6 @@
 use axum::{Router, routing::get};
 
+pub(crate) mod facets;
 mod listing;
 mod metadata;
 mod reading;

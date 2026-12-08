@@ -29,20 +29,25 @@ pub async fn list(
     search::institutions(&mut f, &p.values("institutions"));
     search::exams(db, p, &mut f).await?;
 
-    super::cards::projected(
-        db,
-        "atlas_exam_inventory",
-        &f,
-        "year DESC, title, id",
-        page,
-    )
-    .await
+    super::cards::projected(db, "atlas_exam_inventory", &f, order(p), page).await
+}
+
+pub(crate) fn order(p: &Params) -> &'static str {
+    match p.one("sort") {
+        Some("oldest") => "year, title, id",
+        _ => "year DESC, title, id",
+    }
 }
 
 #[send]
 pub async fn browse(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
+    let db = Store::open(&env)?;
     let p = Params::new(raw.as_deref());
-    Ok(Json(list(&Store::open(&env)?, &p, p.page()?).await?))
+    let mut answer = list(&db, &p, p.page()?).await?;
+
+    answer["facets"] = crate::features::bank::facets::exams(&db).await?;
+
+    Ok(Json(answer))
 }
 
 #[send]
