@@ -39,7 +39,7 @@ export const sections = {
     "Envie imagens e revise descrições, legendas e créditos.",
   ],
   transferir: [
-    "Importação e exportação",
+    "Importar e exportar",
     "sync",
     "Importe um pacote de conteúdo ou baixe o acervo em volumes.",
   ],

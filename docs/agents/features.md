@@ -341,11 +341,11 @@ O formulário organiza os campos rotulados em seções e reúne a situação e a
 - [Gravações editoriais no backend](../../services/backend/src/features/editor/mutation/)
 - [Controle de revisões editoriais](../../services/backend/src/features/editor/records/review.rs)
 
-**Importação e exportação** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com o link para dar nome a cada categoria provisória. O backend valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
+**Importar e exportar** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com o link para dar nome a cada categoria provisória. O backend valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
 
 - [Importação e recibo no frontend](../../services/frontend/src/features/editor/transfer/)
 - [Exportação no frontend](../../services/frontend/src/features/editor/exports/)
-- [Importação e exportação](../../services/backend/src/features/archive/)
+- [Importar e exportar](../../services/backend/src/features/archive/)
 - [Estágio e publicação](../../services/backend/src/features/editor/media/)
 - [Entrega de mídia](../../services/backend/src/features/media/serve.rs)
 
