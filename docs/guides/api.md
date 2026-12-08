@@ -1,37 +1,52 @@
-# Consultar a API no Swagger
+# API e Swagger
 
-A referência da API acompanha a versão do Atlas que você abriu. Escolha o endereço conforme a instalação.
+A API é a porta pela qual outros programas consultam o acervo do Atlas: cursos, questões, provas e redações. Use este guia se você quer montar uma integração ou só entender que dados o Atlas oferece. A referência fica numa página chamada **Swagger**, que lista cada operação com exemplos.
 
-| Instalação | Como abrir a referência |
+## Quero abrir a referência
+
+| Onde está o Atlas | Endereço do Swagger |
 | --- | --- |
-| [Swagger local](http://127.0.0.1:8787/api/docs) | Execute `make setup` e `make dev` na raiz. Uma instalação nova exige login. Crie a primeira conta com `make admin` e entre pelo Início. |
-| Site publicado | Acrescente `/api/docs` ao domínio do Atlas. |
+| No seu computador | `http://127.0.0.1:8787/api/docs`, com o site ligado por `make dev`. A [instalação local](local.md) explica como chegar lá. |
+| Num site publicado | O endereço do site seguido de `/api/docs`, por exemplo `https://estudos.example.org/api/docs`. |
 
-## Encontrar uma operação
+A referência sempre corresponde à versão do Atlas que você abriu. Uma instalação nova exige login para ler o acervo, e o Swagger segue a mesma regra: entre no site pelo **Início** antes de abrir a página. No computador, crie a primeira conta com `make admin`.
 
-1. Abra a seção de cursos, questões, provas ou redações. Cada operação mostra o método HTTP, o endereço e os parâmetros que aceita.
-2. Expanda **Responses** para consultar os códigos de resposta e os campos do resultado. Os nomes das rotas e campos JSON estão em inglês.
-3. Use a referência para montar a requisição no seu cliente. A interface apenas apresenta o contrato. Seus arquivos e o documento OpenAPI são servidos pela própria instalação.
+## Quero encontrar uma operação
 
-Para conferir a disponibilidade da instalação local, use o terminal:
+1. Abra a seção que interessa: cursos, questões, provas ou redações.
+2. Escolha uma operação. Ela mostra o método HTTP (como `GET`), o endereço e os parâmetros que aceita.
+3. Abra **Responses** para ver os códigos de resposta e os campos do resultado. Os nomes das rotas e dos campos estão em inglês.
+4. Use essas informações para montar o pedido no seu programa. O Swagger só apresenta o contrato e é servido pela própria instalação.
+
+## Quero testar pelo terminal
+
+Confira se a instalação local está no ar:
 
 ```sh
 curl --fail --show-error http://127.0.0.1:8787/api/health
 ```
 
-Para obter a especificação usada pelo Swagger em formato legível por ferramentas:
+O comando responde com o estado do banco e do armazenamento. Uma resposta com `status` igual a `ok` indica que tudo está pronto.
+
+Baixe a especificação completa num arquivo que outras ferramentas sabem ler, no formato OpenAPI:
 
 ```sh
 curl --fail --show-error http://127.0.0.1:8787/api/openapi.json --output atlas-openapi.json
 ```
 
-O documento descreve o contrato de integração do acervo. A instalação pode exigir uma sessão de estudante para consultar os dados. Quando a instalação exige login, entre pelo Início para consultar o Swagger e o documento JSON. O exemplo de download pelo terminal funciona em uma instalação com acesso público. As operações administrativas, os mecanismos internos de identidade e os dados de sincronização ficam fora do documento distribuído.
+O comando cria o arquivo `atlas-openapi.json` na pasta atual. Ele só funciona numa instalação com o acervo aberto a visitantes, porque o terminal não está conectado. Numa instalação restrita, entre pelo **Início** e baixe o arquivo pelo navegador.
 
-O JSON publicado é gerado durante a compilação a partir das operações e dos tipos do Atlas, usando Utoipa sob MIT ou Apache 2.0. O metaesquema OpenAPI 3.1 de 23 de novembro de 2025 integra apenas os testes. A cópia é idêntica à revisão publicada pela OpenAPI Initiative e conserva a licença Apache 2.0 com o aviso de copyright da Linux Foundation.
+## O que fica de fora da referência
+
+O documento descreve apenas a integração com o acervo. As operações da área editorial, os mecanismos internos de identidade e os dados do caderno dos estudantes não aparecem nele.
+
+## De onde vem o documento
+
+O Atlas gera o documento OpenAPI durante a compilação, a partir das próprias operações, com a biblioteca Utoipa, distribuída sob as licenças MIT ou Apache 2.0. Os testes conferem o documento contra o metaesquema OpenAPI 3.1 de 23 de novembro de 2025. Essa cópia é idêntica à publicada pela OpenAPI Initiative, é usada só nos testes e mantém a licença Apache 2.0 com o aviso de copyright da Linux Foundation.
 
 | Referência | O que consultar |
 | --- | --- |
 | [Especificação do produto](../../SPEC.md) | Comportamento esperado e contratos de integração do Atlas. |
 | [Utoipa 6.0.0](https://docs.rs/utoipa/6.0.0/utoipa/) | Versão do gerador usado na compilação. |
 | [Metaesquema original](https://spec.openapis.org/oas/3.1/schema/2025-11-23) | Revisão do esquema usada para validar o documento nos testes. |
-| [Licença da cópia](../../services/backend/tests/http/openapi/contract/LICENSE) | Aviso de autoria e condições de redistribuição do metaesquema de teste. |
+| [Licença da cópia](../../services/backend/tests/http/openapi/contract/LICENSE) | Autoria e condições de redistribuição do metaesquema de teste. |

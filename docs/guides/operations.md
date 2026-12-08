@@ -1,116 +1,186 @@
-# Operar os Workers do Atlas
+# Operação e recuperação
 
-O Worker público atende o domínio do Atlas. Seu binding `API` chama o backend. O backend usa os bindings `DB` e `MEDIA` para acessar o banco D1 e o bucket R2 da mesma instalação.
+Este guia é para quem mantém uma instalação do Atlas no ar. Ele reúne as tarefas do dia a dia depois da primeira publicação: atualizar o site, guardar as chaves secretas, configurar o envio de e-mail, voltar atrás e recuperar o acervo. Para a primeira publicação, siga antes o [guia de publicação](deployment.md), que também explica os termos usados aqui.
 
-| Variável | Valor |
-| --- | --- |
-| `ATLAS_FRONTEND_WORKER` | Nome do Worker público. Também aceita `WEB_WORKER_NAME` ou `ATLAS_WEB_WORKER`. |
-| `ATLAS_BACKEND_WORKER` | Nome do Worker interno. Também aceita `API_WORKER_NAME` ou `ATLAS_API_WORKER`. |
-| `ATLAS_D1_ID` | Identificador do D1. Também aceita `D1_DATABASE_ID`. |
-| `ATLAS_R2_BUCKET` | Nome do bucket. Também aceita `R2_BUCKET`. |
-| `WEB_DOMAIN` | Domínio HTTPS do frontend para as verificações de origem. |
-| `STUDENT_EMAIL_FROM` | Remetente opcional autorizado no Cloudflare Email Service para as confirmações. |
-| `ATLAS_STUDENT_REGISTRATION_OPEN` | Use `1` para abrir o cadastro público ou `0` para fechá-lo. Deixe a variável vazia para aplicar a preferência salva no D1. |
-| `ATLAS_STUDENT_ACCESS_REQUIRED` | Use `0` para permitir leitura anônima do acervo ou `1` para exigir login. Deixe a variável vazia para aplicar a preferência salva no D1. |
-| `ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED` | Use `1` para exigir confirmação de e-mail ou `0` para dispensá-la. Deixe a variável vazia para aplicar a preferência salva no D1. |
+## Como as peças se ligam
 
-## Publicação automática pelo GitHub
+- O **Worker do frontend** atende o endereço público do Atlas. Ele chega ao backend pelo binding `API`.
+- O **Worker do backend** atende a API. Ele chega ao banco D1 pelo binding `DB` e ao bucket R2 pelo binding `MEDIA`.
+- O frontend também responde no endereço principal `workers.dev`. Os endereços de prévia por versão ficam desligados nos dois Workers.
 
-Um push na `master`, inclusive o merge de uma pull request, executa a verificação completa. Após o sucesso de **Pacotes de produção**, o job **Publicação na Cloudflare** baixa os Workers compilados, aplica as migrações pendentes ao D1 e publica o backend seguido do frontend. Pull requests chegam até a simulação do Wrangler. O GitHub guarda os pacotes por sete dias.
+## Variáveis de configuração
 
-O frontend atende pelo endereço principal em `workers.dev`. As URLs de prévia por versão ficam desativadas nos dois Workers.
+As variáveis ficam no arquivo `.env`, para publicar pelo terminal, ou no ambiente `production` do GitHub, para publicar pelo GitHub Actions. Algumas aceitam um nome alternativo, usado por instalações antigas.
 
-Configure o ambiente **production** em *Settings → Environments* do repositório. Os valores definidos no Codex Cloud pertencem a outro ambiente.
+| Variável | O que guarda | Nomes alternativos |
+| --- | --- | --- |
+| `ATLAS_FRONTEND_WORKER` | Nome do Worker do site. | `WEB_WORKER_NAME`, `ATLAS_WEB_WORKER` |
+| `ATLAS_BACKEND_WORKER` | Nome do Worker da API. | `API_WORKER_NAME`, `ATLAS_API_WORKER` |
+| `ATLAS_D1_ID` | UUID do banco D1. | `D1_DATABASE_ID` |
+| `ATLAS_R2_BUCKET` | Nome do bucket R2. | `R2_BUCKET` |
+| `WEB_DOMAIN` | Endereço HTTPS do site, usado nas conferências de origem e nos links enviados por e-mail. | — |
+| `STUDENT_EMAIL_FROM` | Opcional. Remetente autorizado no Cloudflare Email Service. | — |
+| `ATLAS_STUDENT_REGISTRATION_OPEN` | `1` abre o cadastro público, `0` fecha. Vazio usa a escolha salva no D1. | — |
+| `ATLAS_STUDENT_ACCESS_REQUIRED` | `0` deixa o acervo aberto a visitantes, `1` exige login. Vazio usa a escolha salva no D1. | — |
+| `ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED` | `1` exige confirmação de e-mail, `0` dispensa. Vazio usa a escolha salva no D1. | — |
+| `ATLAS_MONITORING` | Opcional. `1` registra as falhas no Workers Logs. | — |
+
+As chaves `ATLAS_NOTEBOOK_KEY` e `ATLAS_STUDENT_MFA_KEY` nunca entram nessa lista. Elas ficam só como segredos no Worker do backend, como explica [Quero guardar as chaves secretas](#quero-guardar-as-chaves-secretas).
+
+## Quero publicar uma atualização pelo GitHub
+
+Configure uma vez o ambiente `production` em **Settings → Environments** do repositório:
 
 | Em `production` | O que cadastrar |
 | --- | --- |
-| Environment secrets | `CLOUDFLARE_API_TOKEN` com acesso para publicar os Workers e aplicar as migrações no D1 da instalação |
-| Environment variables | `CLOUDFLARE_ACCOUNT_ID`, os nomes dos Workers, do D1 e do R2, `WEB_DOMAIN` e as opções da tabela acima usadas pela instalação. |
+| Environment secrets | `CLOUDFLARE_API_TOKEN`, com permissão para publicar os Workers e aplicar as migrações no D1 da instalação. |
+| Environment variables | `CLOUDFLARE_ACCOUNT_ID`, os nomes dos Workers, o UUID do D1, o nome do R2, `WEB_DOMAIN` e as opções da tabela acima que a instalação usa. |
 
-Antes da primeira publicação, confirme que o ID do D1 e o nome do R2 apontam para o acervo existente. Se o ambiente exigir aprovação, o GitHub aguarda a liberação antes de entregar o token ao job. Uma revisão que já saiu da ponta da `master` é recusada antes da migração.
+Os valores cadastrados no Codex Cloud pertencem a outro ambiente e não valem aqui. Antes da primeira publicação, confira se o UUID do D1 e o nome do R2 apontam para o acervo existente.
+
+Depois disso, cada publicação segue sozinha:
+
+1. Você abre uma pull request. O GitHub roda as verificações e simula a publicação, sem mudar o site.
+2. Você mescla a PR, ou envia um push direto para a `master`. O GitHub roda a verificação completa de novo.
+3. Se o ambiente exigir aprovação, o GitHub espera a liberação antes de entregar o token.
+4. Depois de **Pacotes de produção** passar, o job **Publicação na Cloudflare** baixa os Workers compilados, aplica as migrações pendentes no D1 e publica o backend e depois o frontend.
+
+Uma versão que já não é a mais recente da `master` é recusada antes da migração. O GitHub guarda os pacotes compilados por sete dias.
 
 | Publicação | O que consultar |
 | --- | --- |
-| [Publicação passo a passo](deployment.md) | Comandos e telas da Cloudflare e do GitHub para a primeira instalação e as atualizações. |
-| [Verificação no GitHub](../../.github/workflows/verify.yml) | Etapas que validam as mudanças no repositório. |
-| [Publicação com Wrangler](../../.github/workflows/deploy.yml) | Migrações e publicação dos Workers na Cloudflare. |
+| [Publicação passo a passo](deployment.md) | Telas da Cloudflare e do GitHub, da primeira instalação às atualizações. |
+| [Fluxo de verificação](../../.github/workflows/verify.yml) | Etapas que conferem as mudanças no repositório. |
+| [Fluxo de publicação](../../.github/workflows/deploy.yml) | Migrações e publicação dos Workers na Cloudflare. |
 
-## Preparar e publicar manualmente
+## Quero publicar uma atualização pelo terminal
 
-Na raiz do repositório, crie o arquivo local se ele ainda não existir.
+Rode os comandos na raiz do projeto.
 
-```sh
-cp -n .env.example .env
-```
+1. Crie o arquivo de configuração, se ele ainda não existir, e preencha-o com os dados da instalação:
 
-Preencha `.env` com os destinos da sua instalação. O Bun lê esse arquivo ao executar os comandos de publicação do Makefile. Com uma sessão interativa do Wrangler, o campo de token pode ficar em branco. Para autenticação por token, preencha `CLOUDFLARE_API_TOKEN`. O Git ignora o arquivo local.
+   ```sh
+   cp -n .env.example .env
+   ```
 
-1. Autentique o Wrangler na conta de destino. Anote as versões ativas dos Workers e registre o marcador e a janela de recuperação do D1. Preserve cópias separadas das mídias do R2 e dos arquivos estáticos adicionais da versão anterior.
-2. Aplique as migrações em uma cópia local do banco existente. Abra uma aula, uma prova e uma imagem conhecida nessa cópia. Use o mesmo domínio público ao atualizar a instalação para conservar o acesso ao armazenamento do navegador.
-3. Execute `make plan`. O Wrangler empacota os Workers em modo de simulação. Confira os bindings e os nomes dos recursos.
-4. Com o destino confirmado, `make migrate-remote` aplica o esquema e `make deploy` publica os serviços na ordem backend, frontend. O domínio personalizado aponta para o frontend.
+   O Bun lê esse arquivo nos comandos de publicação. Se você entrou com `wrangler login`, deixe `CLOUDFLARE_API_TOKEN` vazio. O Git ignora o arquivo.
 
-A migração `0126_vault_removal.sql` apaga de forma definitiva as tabelas `vaults`, `vault_devices` e `vault_records` e o índice `atlas_sync_sequence`, que guardavam a antiga sincronização por frase. A sincronização do caderno passou para as contas, e essas tabelas não voltam. Antes de `make migrate-remote`, registre o marcador do D1 como no passo 1 e confirme a janela de recuperação. Esse marcador é a única forma de recuperar os registros apagados.
+2. Prepare a volta: entre no Wrangler pela conta certa, anote as versões ativas dos Workers e guarde o bookmark do D1 e o prazo de recuperação do seu plano. Guarde cópias das imagens do R2 e dos arquivos extras do site. O [passo 4 do guia de publicação](deployment.md#4-guardar-um-ponto-de-recuperação) mostra como.
+3. Teste as migrações numa cópia local do banco. Abra nela uma aula, uma prova e uma imagem conhecidas.
+4. Ensaie a publicação e confira os bindings e os nomes dos recursos:
 
-O backend publica a classe `NotebookRoom` como Durable Object com SQLite, ligada pelo binding `NOTEBOOK_ROOMS`. A migração `notebook-rooms` do `wrangler.jsonc` cria a classe no primeiro deploy. Cada conta usa uma sala que só repassa avisos de mudança em tempo real e não guarda dados do caderno.
+   ```sh
+   make plan
+   ```
 
-| Para publicar manualmente | Referência |
+5. Com o destino confirmado, aplique as migrações e publique:
+
+   ```sh
+   make migrate-remote
+   make deploy
+   ```
+
+   O primeiro comando atualiza o banco publicado. O segundo publica o backend e depois o frontend. O domínio próprio continua apontando para o frontend.
+
+Mantenha sempre o mesmo endereço público. O navegador guarda os dados locais do estudante ligados a ele.
+
+**Atenção à migração `0126_vault_removal.sql`.** Ela apaga para sempre as tabelas `vaults`, `vault_devices` e `vault_records` e o índice `atlas_sync_sequence`, que guardavam a antiga sincronização por frase. O caderno agora sincroniza pelas contas e essas tabelas não voltam. Antes de `make migrate-remote`, guarde o bookmark do D1 e confira o prazo de recuperação. Esse bookmark é a única forma de recuperar o que foi apagado.
+
+| Para publicar pelo terminal | Referência |
 | --- | --- |
-| Conferir as variáveis esperadas no arquivo `.env` | [Modelo de configuração](../../.env.example) |
-| Habilitar registros de falhas ou receber avisos agregados em um webhook | [Monitoramento e avisos](monitoring.md) |
+| Conferir as variáveis esperadas no `.env` | [Modelo de configuração](../../.env.example) |
+| Ligar os registros de falha ou receber avisos num webhook | [Monitoramento e avisos](monitoring.md) |
 
-## Configurar o e-mail e o segundo fator
+## Quero guardar as chaves secretas
 
-Para confirmar endereços de e-mail, configure o Cloudflare Email Service para a origem remetente e publique com `STUDENT_EMAIL_FROM`. Os links de confirmação e de recuperação usam `WEB_DOMAIN`. Quando o remetente está configurado, a simulação e a publicação exigem essa origem antes de chamar o Wrangler. O Wrangler vincula o serviço de envio apenas ao Worker do backend e limita o remetente ao endereço configurado. No painel de estudantes, habilite a confirmação depois de validar a entrega.
+O backend usa duas chaves, cada uma com 32 bytes aleatórios escritos em 64 caracteres hexadecimais. Gere cada valor com `openssl rand -hex 32` e guarde uma cópia privada, junto com as instruções de recuperação da instalação.
 
-Para permitir TOTP, gere 32 bytes aleatórios em hexadecimal, totalizando 64 caracteres, e salve o valor como segredo `ATLAS_STUDENT_MFA_KEY` no Worker do backend. Use **Settings → Variables and Secrets** no painel da Cloudflare ou a entrada padrão de `wrangler secret put`. Guarde uma cópia privada da chave junto das instruções de recuperação do ambiente. O deploy preserva o segredo configurado no Worker. Ao recuperar um D1 que contém autenticadores TOTP, restaure a chave original.
+| Segredo no Worker do backend | Para que serve | Se faltar |
+| --- | --- | --- |
+| `ATLAS_NOTEBOOK_KEY` | Criptografa o caderno de cada conta no D1, com AES-256-GCM. | É obrigatório: `make deploy` para antes de publicar. Sem a chave original, os cadernos de um D1 restaurado não podem ser lidos e a API responde `503 NOTEBOOK_UNAVAILABLE`. |
+| `ATLAS_STUDENT_MFA_KEY` | Protege os aplicativos autenticadores (códigos TOTP) da segunda etapa. | A segunda etapa por aplicativo não funciona. Ao restaurar um D1 com autenticadores, use a chave original. |
 
-O caderno de cada conta fica cifrado no D1 com AES-256-GCM. Gere outros 32 bytes aleatórios em hexadecimal e salve o valor como segredo `ATLAS_NOTEBOOK_KEY` no Worker do backend, pelo mesmo painel ou por `wrangler secret put`. A configuração de publicação declara esse segredo como obrigatório, então `make deploy` para antes de publicar se ele faltar no Worker. O valor nunca entra no `.env`, nas configurações geradas nem nos bundles. Guarde uma cópia privada junto das instruções de recuperação. Sem a chave original, os cadernos de um D1 restaurado não podem ser lidos e a API responde `503 NOTEBOOK_UNAVAILABLE`.
+Para gravar uma chave, use uma destas formas:
 
-O ambiente local gera chaves próprias no diretório de estado. Se quiser preservar os autenticadores e os cadernos de uma instalação local ao restaurar esse estado, guarde `student-mfa.key` e `notebook.key` com as cópias privadas. A primeira conta administrativa é provisionada separadamente da publicação.
+- No painel da Cloudflare, abra o Worker do backend, vá em **Settings → Variables and Secrets** e adicione um valor do tipo **Secret**.
+- No terminal, rode o comando abaixo, troque `meu-atlas-api` pelo nome do Worker do backend e cole o valor quando o Wrangler pedir:
+
+  ```sh
+  wrangler secret put ATLAS_NOTEBOOK_KEY --name meu-atlas-api
+  ```
+
+  O atalho `wrangler` é criado no [passo 2 do guia de publicação](deployment.md#2-conectar-o-wrangler-e-identificar-os-recursos).
+
+A publicação preserva os segredos gravados. O valor nunca entra no `.env`, nas configurações geradas nem nos pacotes publicados.
+
+No computador, o Atlas cria chaves próprias na pasta do estado local. Para preservar os autenticadores e os cadernos de uma instalação local, guarde `student-mfa.key` e `notebook.key` junto com as cópias do estado.
+
+## Quero configurar o envio de e-mail
+
+1. Configure o Cloudflare Email Service para o domínio do remetente.
+2. Preencha `STUDENT_EMAIL_FROM` com o remetente e `WEB_DOMAIN` com o endereço do site. Os links de confirmação e de recuperação usam esse endereço.
+3. Publique de novo. Com um remetente preenchido, `make plan` e `make deploy` exigem `WEB_DOMAIN` antes de chamar o Wrangler. A publicação liga o serviço de envio só ao Worker do backend e só permite o remetente configurado.
+4. Confira a entrega com um cadastro de teste.
+5. Só então ligue a confirmação de e-mail em **Acesso → Políticas de acesso**, na área editorial.
+
+O guia de [contas e acesso](accounts.md#quero-exigir-a-confirmação-de-e-mail) explica as regras para estudantes e os limites do plano gratuito.
+
+## Como o caderno se atualiza em tempo real
+
+O backend publica a classe `NotebookRoom` como um Durable Object com SQLite, ligada pelo binding `NOTEBOOK_ROOMS`. Um Durable Object é um pequeno serviço da Cloudflare que mantém conexões abertas. A migração `notebook-rooms`, declarada no `wrangler.jsonc`, cria a classe na primeira publicação. Cada conta usa uma sala que só repassa avisos de mudança entre aparelhos e não guarda dados do caderno.
 
 | Procedimento | Quando consultar |
 | --- | --- |
 | [Cloudflare Email Service](https://developers.cloudflare.com/email-service/) | Autorizar o remetente do Atlas. |
-| [Segredos do Worker](https://developers.cloudflare.com/workers/configuration/secrets/) | Armazenar as chaves de segunda etapa e do caderno no backend. |
-| [Durable Objects com WebSocket](https://developers.cloudflare.com/durable-objects/best-practices/websockets/) | Entender a hibernação das conexões em tempo real do caderno. |
-| [Configuração de contas](accounts.md) | Gerenciar políticas de e-mail, autenticadores e cargos. |
-| [Criar o primeiro administrador](deployment.md#8-criar-o-primeiro-administrador) | Provisionar a conta que abre o painel em produção. |
+| [Segredos do Worker](https://developers.cloudflare.com/workers/configuration/secrets/) | Guardar as chaves da segunda etapa e do caderno no backend. |
+| [Durable Objects com WebSocket](https://developers.cloudflare.com/durable-objects/best-practices/websockets/) | Entender como as conexões em tempo real do caderno hibernam. |
+| [Contas e acesso](accounts.md) | Regras de e-mail, autenticadores e cargos. |
+| [Criar o primeiro administrador](deployment.md#8-criar-o-primeiro-administrador) | Criar a conta que abre a área editorial em produção. |
 
-## Recuperação
+## Quero voltar atrás ou recuperar dados
 
-Uma reversão de Worker troca a versão que atende as requisições. Verifique também os agendamentos ativos do backend. A reversão de código mantém as migrações aplicadas e os objetos do bucket. Para restaurar dados, use um ponto de D1 e um conjunto de objetos R2 compatíveis.
+Existem dois tipos de volta, e eles não se substituem:
+
+- **Voltar a versão de um Worker** troca o programa que atende o site. O banco, as migrações já aplicadas e os arquivos do bucket continuam como estão. Confira também as tarefas agendadas do backend.
+- **Recuperar dados** volta o banco a um bookmark do D1. Use junto uma cópia dos arquivos do R2 do mesmo momento, e as mesmas chaves secretas.
+
+O [guia de publicação](deployment.md#quero-voltar-à-versão-anterior-do-site) traz o passo a passo das duas.
 
 | Recuperação | O que verificar |
 | --- | --- |
-| [Preservar e recuperar os dados da instalação](deployment.md) | Preparar as cópias do banco e das mídias antes de publicar. |
-| [Versões e reversão de Workers](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/rollbacks/) | Voltar a uma versão do código. |
-| [Recuperação do D1](https://developers.cloudflare.com/d1/reference/time-travel/) | Consultar pontos de recuperação e restaurar o banco. |
-| [Bindings de serviço](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/) | Conferir como o frontend chega ao backend da instalação. |
+| [Guardar um ponto de recuperação](deployment.md#4-guardar-um-ponto-de-recuperação) | Preparar as cópias do banco e dos arquivos antes de publicar. |
+| [Versões e rollback de Workers](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/rollbacks/) | Voltar a uma versão anterior do código. |
+| [Time Travel do D1](https://developers.cloudflare.com/d1/reference/time-travel/) | Consultar os pontos de recuperação e restaurar o banco. |
+| [Bindings de serviço](https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/) | Entender como o frontend chega ao backend. |
 
-### Ensaiar a recuperação de um acervo
+## Quero ensaiar a recuperação do acervo
 
-Após `make install`, execute o ensaio a partir da raiz.
+Depois de `make install`, rode na raiz do projeto:
 
 ```sh
 make test-recovery
 ```
 
-O comando compila os Workers e prepara dois ambientes locais temporários com bancos D1 e buckets R2 distintos. No primeiro há um acervo fictício. O ensaio entra pela API editorial, baixa o plano e seus volumes, importa os arquivos no segundo ambiente e confere os registros, os vínculos e os bytes da mídia por SHA-256. Também abre os materiais restaurados pela API pública. A verificação falha se uma parte do acervo estiver ausente ou se o conteúdo da mídia mudar, mesmo que o tamanho continue igual.
+O comando compila os Workers e cria dois ambientes locais temporários, cada um com seu banco D1 e seu bucket R2. O primeiro recebe um acervo de exemplo. O ensaio entra pela API editorial, baixa o plano de exportação e os volumes, importa tudo no segundo ambiente e confere os registros, as ligações entre eles e o conteúdo de cada arquivo pela impressão digital SHA-256. Por fim, abre o material restaurado pela API pública.
 
-Um resultado positivo demonstra que essa versão consegue recuperar o acervo de teste pelo formato de transferência editorial. Para recuperar uma instalação real, guarde cópias correspondentes do D1 e do R2, inclusive para os dados que ficam fora da exportação editorial.
+O ensaio falha se faltar qualquer parte do acervo ou se o conteúdo de um arquivo mudar, mesmo com o mesmo tamanho. Um resultado positivo mostra que esta versão consegue recuperar o acervo pela exportação editorial. Numa instalação real, guarde também as cópias do D1 e do R2, porque as contas e os cadernos ficam fora da exportação.
 
-Pacotes exportados antes das categorias de disciplina continuam aceitos. Quando uma disciplina ou um assunto do pacote cita uma área sem categoria, a importação cria a categoria com o identificador como nome provisório e lista esses identificadores em `createdAreas` no recibo. Depois da importação, revise o nome, a posição e o ícone dessas categorias na área editorial.
+Pacotes exportados antes das categorias de disciplina continuam aceitos. Se uma disciplina ou um assunto do pacote citar uma área sem categoria, a importação cria a categoria com o identificador como nome provisório e lista esses identificadores em `createdAreas`, no recibo. Depois, revise o nome, a posição e o ícone dessas categorias na área editorial.
 
-## Manter arquivos estáticos entre publicações
+## Quero manter arquivos extras do site entre publicações
 
-O Wrangler publica o conteúdo de `services/frontend/dist/`. O build prepara as artes e fontes do catálogo e também gera JavaScript, CSS e o leitor offline. Para conservar arquivos adicionais de uma antiga pasta `public/` sem versionar os bytes no Git, mantenha uma cópia integral fora do repositório, por exemplo em um bucket R2 privado. Mantenha com a cópia um manifesto de caminhos e hashes.
+O Wrangler publica o conteúdo de `services/frontend/dist/`. A compilação gera ali as artes, as fontes, o JavaScript, o CSS e o leitor sem internet. Ela não traz arquivos extras de uma antiga pasta `public/`.
 
-Antes de empacotar o frontend, restaure esses arquivos no diretório de saída, confira o manifesto e resolva colisões com os arquivos gerados. Use a mesma etapa no CI e na publicação manual. A publicação atual reconstitui os ativos do catálogo e depende do operador para fornecer os arquivos adicionais.
+Para manter esses arquivos sem guardá-los no Git:
 
-A API da Cloudflare também oferece `keep_assets` para uma atualização exclusiva do código do Worker. Essa opção conserva o conjunto anterior inteiro. Uma publicação que introduz módulos do navegador precisa enviar o novo conjunto contendo esses módulos.
+1. Guarde uma cópia completa fora do repositório, por exemplo num bucket R2 privado, com uma lista dos caminhos e das impressões digitais.
+2. Antes de empacotar o frontend, copie os arquivos para `services/frontend/dist/` e confira a lista.
+3. Resolva os conflitos com os arquivos gerados pela compilação.
+4. Use a mesma etapa no GitHub Actions e na publicação pelo terminal. Na publicação automática, os arquivos precisam estar disponíveis no job de compilação. Um arquivo guardado só no seu computador fica fora do pacote do GitHub.
+
+A API da Cloudflare também oferece a opção `keep_assets` para atualizar só o código do Worker. Ela mantém o conjunto anterior de arquivos inteiro. Uma publicação que traz módulos novos para o navegador precisa enviar o conjunto novo, com esses módulos.
 
 | Documentação da Cloudflare | O que consultar |
 | --- | --- |
-| [Assets no Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/#assets) | Configurar o conjunto de arquivos servido pelo frontend. |
-| [Atualização de um Worker pela API](https://developers.cloudflare.com/api/resources/workers/subresources/scripts/methods/update/) | Conferir o parâmetro `keep_assets` em uma atualização. |
+| [Assets no Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/#assets) | Configurar os arquivos servidos pelo frontend. |
+| [Atualizar um Worker pela API](https://developers.cloudflare.com/api/resources/workers/subresources/scripts/methods/update/) | Conferir o parâmetro `keep_assets`. |
