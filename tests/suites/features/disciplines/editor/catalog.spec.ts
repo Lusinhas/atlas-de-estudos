@@ -114,9 +114,8 @@ test("o nome de uma categoria editada chega à biblioteca e ao banco de questõe
   );
 
   await open(page, site, "/questoes");
-  const choice = 'label.filters-choice:has(input[name="areas"][value="matematica"])';
   const option = page.locator(
-    `${choice} .filters-label, select[name="areas"] option[value="matematica"]`,
+    'label.filters-choice:has(input[name="areas"][value="matematica"]) .filters-label',
   );
   await expect(option.first()).toHaveText(name);
 });
