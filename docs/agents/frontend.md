@@ -157,10 +157,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [family.tsx](../../services/frontend/src/features/editor/detail/family.tsx) — Consulta as disciplinas de uma categoria ou as etapas de uma disciplina e as lista no registro em **Disciplinas desta categoria** ou **Etapas desta disciplina**, com a contagem de etapas ou aulas de cada uma, o estado vazio e o atalho que abre o novo registro com o vínculo preenchido por `?categoria=` ou `?disciplina=`.
 - [problems.ts](../../services/frontend/src/features/editor/detail/problems.ts) — Associa as mensagens de recusa da API ao identificador, à categoria, à disciplina, ao ícone ou à pergunta rápida, usa a ação de exclusão como destino das recusas de exclusão e guarda o erro da última tentativa, levando o foco ao campo recusado.
 
+**[features/editor/drop/](../../services/frontend/src/features/editor/drop/)**
+
+- [index.ts](../../services/frontend/src/features/editor/drop/index.ts) — Expõe a área de soltar o pacote do acervo.
+- [zone.tsx](../../services/frontend/src/features/editor/drop/zone.tsx) — Desenha a área tracejada que recebe o pacote por arrastar e soltar ou por **Escolher arquivo**, com o ícone num ladrilho neutro e os formatos aceitos; enquanto um arquivo passa por cima, diz **Solte para enviar**, e, depois da escolha, mostra o nome, o tamanho e **Trocar arquivo**.
+
 **[features/editor/exports/](../../services/frontend/src/features/editor/exports/)**
 
 - [index.ts](../../services/frontend/src/features/editor/exports/index.ts) — Expõe a exportação do acervo usada pela página **Importação e exportação**.
-- [panel.tsx](../../services/frontend/src/features/editor/exports/panel.tsx) — Oferece na caixa **Exportar acervo** a linha **Plano de exportação**, que pede o plano e abre com transição, dentro da mesma caixa, os volumes numerados na ordem de restauração, cada um com a contagem de registros e o download. O mesmo botão anuncia a consulta em andamento e oculta os volumes.
+- [panel.tsx](../../services/frontend/src/features/editor/exports/panel.tsx) — Oferece na caixa **Exportar acervo** a linha **Plano de exportação**, que pede o plano e abre com transição, dentro da mesma caixa, os volumes numerados na ordem de restauração, cada um com a contagem de registros e o download. O mesmo botão, do tamanho do próprio rótulo, troca o texto por **Preparando…** durante a consulta e oculta os volumes.
 
 **[features/editor/fields/](../../services/frontend/src/features/editor/fields/)**
 
@@ -215,7 +220,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as seções editoriais, os grupos da equipe, o menu da área editorial e a busca e a paginação das listas.
 - [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara o título, o ícone e a descrição de cada coleção, ferramenta e página de acesso, a cor de área das coleções e a ordem das coleções que aceitam cadastro, com categorias, disciplinas e etapas antes das aulas.
-- [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso**, que termina em **Seções do site** e **Identidade do site**, aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, com o nome de quem entrou na linha de contexto, a busca **Buscar na área editorial** e o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria.
+- [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso**, que termina em **Seções do site** e **Identidade do site**, aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, sem linha de contexto acima da busca, com a busca **Buscar na área editorial** e o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria.
 - [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a busca das listas editoriais pela barra de filtros compartilhada, sem facetas, e a paginação com **Anterior**, **Próxima** e a página atual.
 
 **[features/editor/overview/](../../services/frontend/src/features/editor/overview/)**
@@ -266,7 +271,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/transfer/](../../services/frontend/src/features/editor/transfer/)**
 
 - [archive.ts](../../services/frontend/src/features/editor/transfer/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
-- [imports.tsx](../../services/frontend/src/features/editor/transfer/imports.tsx) — Apresenta **Importar pacote** numa caixa com a área de escolha dos arquivos e **Importar acervo** no rodapé, envia os volumes do lote em ordem, retoma o envio em **Continuar importação** e mostra o progresso e, ao concluir, o recibo.
+- [imports.tsx](../../services/frontend/src/features/editor/transfer/imports.tsx) — Apresenta **Importar pacote** numa caixa com a área de soltar de `drop` e **Importar acervo** no rodapé, envia os volumes do lote em ordem, retoma o envio em **Continuar importação** e mostra o progresso e, ao concluir, o recibo.
 - [index.ts](../../services/frontend/src/features/editor/transfer/index.ts) — Expõe a importação usada pela página **Importação e exportação**.
 - [receipt.tsx](../../services/frontend/src/features/editor/transfer/receipt.tsx) — Soma os registros importados de cada volume e apresenta o recibo com as coleções em português e as categorias provisórias criadas, cada uma com o link para receber um nome.
 - [upload.ts](../../services/frontend/src/features/editor/transfer/upload.ts) — Prepara os volumes do lote, com o limite de 24 MiB e a conversão dos ZIPs, envia cada volume e retoma o envio no primeiro volume ainda pendente.
@@ -409,8 +414,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/password/](../../services/frontend/src/features/identity/password/)**
 
 - [index.ts](../../services/frontend/src/features/identity/password/index.ts) — Expõe o campo de senha compartilhado pelas telas de conta.
-- [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Rotula o campo de senha e permite revelar e ocultar o valor com um botão associado ao campo.
-- [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mostra desde o início os requisitos de uma senha nova, sinaliza o estado durante a digitação e considera o tamanho máximo aceito.
+- [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Rotula o campo de senha e permite revelar e ocultar o valor com um botão associado ao campo. Numa senha nova, liga a digitação e o envio inválido à regra e descreve o campo pela regra desde o início.
+- [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mede o comprimento da senha nova, inclusive o tamanho máximo aceito, e desenha a regra numa abertura que só se desenrola quando há o que mostrar, com uma região discreta que anuncia o novo estado do comprimento.
+- [rule.ts](../../services/frontend/src/features/identity/password/rule.ts) — Guarda o estado da regra de uma senha nova: mostra a regra depois do primeiro caractere ou de um envio inválido, a recolhe quando o campo fica vazio e só anuncia o comprimento quando ele muda de faixa (curto, adequado ou longo demais).
 
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 

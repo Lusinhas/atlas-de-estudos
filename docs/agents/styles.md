@@ -79,7 +79,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/identity/form/index.ts) — Reúne as linhas de campo, a linha de ações e o campo de senha.
 - [rows.css](../../services/frontend/src/styles/identity/form/rows.css) — Empilha os campos dos formulários de conta em largura total, com o envio ocupando a linha no cartão, o texto de abertura, os conjuntos com legenda e ícone, como a confirmação do autenticador, e o campo espaçado do código de seis dígitos.
 - [actions.css](../../services/frontend/src/styles/identity/form/actions.css) — Alinha os botões da linha de ações, centraliza a troca do rótulo por **Aguarde…**, mostra o cursor de espera nos botões ocupados e alinha o ícone da recusa abaixo do botão.
-- [secret.css](../../services/frontend/src/styles/identity/form/secret.css) — Apresenta o campo de senha com botão de visibilidade e a regra de comprimento das senhas novas.
+- [secret.css](../../services/frontend/src/styles/identity/form/secret.css) — Apresenta o campo de senha com botão de visibilidade e a regra de comprimento das senhas novas, que se desenrola em altura e opacidade ao aparecer e se recolhe ao sumir, imediata com movimento reduzido ou com as animações pausadas, com o estado adequado em tinta e o longo demais em vermelho.
 
 ### [identity/screen/](../../services/frontend/src/styles/identity/screen/)
 
@@ -121,7 +121,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne a **Visão geral**, a importação e exportação e as pistas.
 - [overview.css](../../services/frontend/src/styles/editor/tools/overview.css) — Ancora o menu **Criar registro** ao botão do cabeçalho, destaca a contagem de registros por coleção e desenha a lista da família do registro com a contagem de cada item. No celular, compacta as linhas da **Visão geral** com a ação alinhada à direita e abre o menu a partir da esquerda.
-- [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Desenha a área de escolha do pacote, com o ícone neutro alinhado à primeira linha do texto e o botão centralizado na altura, que realça a borda sob o ponteiro e no foco, o formulário de importação na largura da caixa, o progresso, o recibo neutro sobre fundo rebaixado com as categorias provisórias e a lista numerada dos volumes de exportação, que abre com transição sob um fio dentro da caixa.
+- [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Desenha a área de soltar o pacote, tracejada sobre o fundo rebaixado, com o ladrilho do ícone, o texto, os formatos e o botão empilhados e centralizados, que realça a borda sob o ponteiro e no foco, ganha borda e fundo de destaque com transição enquanto um arquivo passa por cima e fica com borda contínua depois da escolha, o formulário de importação na largura da caixa, o progresso, o recibo neutro sobre fundo rebaixado com as categorias provisórias e a lista numerada dos volumes de exportação, que abre com transição sob um fio dentro da caixa.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Apresenta as pistas numeradas, recuadas dentro da caixa, com a etiqueta neutra do número, o enunciado de referência com rolagem própria no computador e o aviso animado da versão atual.
 
 ## [home/](../../services/frontend/src/styles/home/)

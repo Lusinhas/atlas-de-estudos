@@ -76,7 +76,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/admin/](../../services/frontend/tests/admin/)
 
-- [menu.test.ts](../../services/frontend/tests/admin/menu.test.ts) — Confere os grupos do menu da área editorial com o cargo desconhecido, para editores e para a conta de estudante da equipe, a ausência do menu sem sessão editorial e o menu da conta, que só recebe os grupos da equipe para editores e administradores.
+- [menu.test.ts](../../services/frontend/tests/admin/menu.test.ts) — Confere os grupos do menu da área editorial com o cargo desconhecido, a busca **Buscar na área editorial** sem linha de contexto, para editores e para a conta de estudante da equipe, a ausência do menu sem sessão editorial e o menu da conta, que só recebe os grupos da equipe para editores e administradores.
 - [receipt.test.ts](../../services/frontend/tests/admin/receipt.test.ts) — Soma os volumes no recibo da importação, lista uma vez cada categoria provisória, nomeia as coleções em português, omite as contagens zeradas e leva à categoria criada.
 - [sections.test.ts](../../services/frontend/tests/admin/sections.test.ts) — Confere que a gravação das seções do site envia só as chaves alteradas e que a leitura descarta chaves desconhecidas e valores inválidos.
 - [identity.test.ts](../../services/frontend/tests/admin/identity.test.ts) — Confere que a identidade do site grava só os campos alterados, recusa nomes vazios ou longos, reconhece o padrão, reduz o ícone sem ampliar, nomeia no histórico a atualização, a restauração e o campo alterado, fica no grupo **Acesso** só para administradores, é lida pela rota administrativa com a recusa 403 respeitada e que o painel reúne os campos, a prévia e as ações do rodapé.

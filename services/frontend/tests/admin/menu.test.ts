@@ -24,18 +24,20 @@ test("o menu editorial mostra todos os grupos enquanto não conhece o cargo", ()
   ]);
   expect(hrefs(menu)).toContain("/admin/conta");
   expect(hrefs(menu)).toContain("/admin/secoes");
-  expect(menu?.context).toBe("Área editorial");
   expect(menu?.placeholder).toBe("Buscar na área editorial");
 });
 
-test("a sessão editorial própria mostra o usuário na linha de contexto", () => {
-  const menu = editorMenu(
+test("o menu editorial não repete o nome de quem entrou acima da busca", () => {
+  const own = editorMenu(
     { restricted: false },
     { token: "t", username: "conferencia" },
   );
+  const viewer = { restricted: true, id: "estudante", name: "coordenacao" };
+  const delegated = editorMenu(viewer, { token: "t", role: "admin" });
 
-  expect(menu?.context).toBe("conferencia");
-  expect(hrefs(menu)).toContain("/admin/conta");
+  expect(own?.context).toBeUndefined();
+  expect(delegated?.context).toBeUndefined();
+  expect(hrefs(own)).toContain("/admin/conta");
 });
 
 test("o editor não recebe a auditoria nem o grupo de acesso", () => {
@@ -55,7 +57,6 @@ test("a conta delegada da equipe leva o grupo Conta às páginas da conta", () =
   const viewer = { restricted: true, id: "estudante", name: "coordenacao" };
   const menu = editorMenu(viewer, { token: "t", role: "admin" });
 
-  expect(menu?.context).toBe("coordenacao");
   expect(menu?.groups[0].links.map((link) => link.href)).toEqual([
     "/conta",
     "/conta/seguranca",

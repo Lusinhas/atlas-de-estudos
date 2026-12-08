@@ -1,7 +1,8 @@
 import { useId, useState } from "react";
 import { Icon } from "~/ui/elements";
 
-import { type Length, minimum, Requirement, validate } from "./requirement";
+import { minimum, Requirement } from "./requirement";
+import { useRule } from "./rule";
 
 interface SecretProps {
   label: string;
@@ -11,7 +12,7 @@ interface SecretProps {
 
 export function Secret({ label, name = "password", creating = false }: SecretProps) {
   const [visible, reveal] = useState(false);
-  const [length, setLength] = useState<Length>("empty");
+  const rule = useRule();
   const id = useId();
   const hint = `${id}-length`;
 
@@ -26,11 +27,8 @@ export function Secret({ label, name = "password", creating = false }: SecretPro
           aria-describedby={creating ? hint : undefined}
           autoComplete={creating ? "new-password" : "current-password"}
           minLength={creating ? minimum : undefined}
-          onInput={
-            creating
-              ? ({ currentTarget }) => setLength(validate(currentTarget))
-              : undefined
-          }
+          onInput={creating ? rule.input : undefined}
+          onInvalid={creating ? rule.invalid : undefined}
           required
         />
         <button
@@ -44,7 +42,7 @@ export function Secret({ label, name = "password", creating = false }: SecretPro
           </span>
         </button>
       </div>
-      {creating && <Requirement id={hint} state={length} />}
+      {creating && <Requirement id={hint} {...rule.view} />}
     </div>
   );
 }

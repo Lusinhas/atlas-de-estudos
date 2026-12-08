@@ -1,23 +1,27 @@
 .editor-drop {
   position: relative;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: start;
-  gap: var(--space-4);
-  min-height: 88px;
-  padding: var(--space-4) var(--space-5);
-  border: 1px solid var(--control-line);
+  justify-items: center;
+  gap: var(--space-2);
+  padding: var(--space-5) var(--pad-box);
+  border: 1px dashed var(--control-line);
   border-radius: var(--radius-l);
   background: var(--sunken);
   color: var(--text-soft);
+  text-align: center;
   cursor: pointer;
   transition:
     border-color var(--tint-time) var(--ease-out),
     background-color var(--tint-time) var(--ease-out);
 }
 
-.editor-drop:hover,
-.editor-drop:has(input:focus-visible) {
+.editor-drop:hover {
+  border-color: var(--text-faint);
+  background: var(--overlay);
+}
+
+.editor-drop[data-over] {
+  border-style: solid;
   border-color: var(--accent);
   background: var(--accent-surface);
 }
@@ -27,34 +31,31 @@
   outline-offset: 2px;
 }
 
-.editor-drop[data-filled] {
-  border-color: var(--accent-line);
+.editor-drop[data-filled]:not([data-over]) {
+  border-style: solid;
 }
 
-.editor-drop > .icon {
-  margin-top: calc((var(--size-ui) * 1.3 - 24px) / 2);
-  color: var(--text-soft);
+.editor-drop > .empty-tile {
+  background: var(--surface);
+}
+
+.editor-drop-title {
+  max-width: 100%;
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
+  overflow-wrap: anywhere;
 }
 
 .editor-drop > .button {
-  align-self: center;
+  margin-top: var(--space-1);
 }
 
-.editor-drop-copy {
-  display: grid;
-  gap: 2px;
-  min-width: 0;
+.editor-drop:hover > .button {
+  --button-surface: var(--overlay);
 }
 
-.editor-drop-copy > strong {
-  color: var(--text);
-  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
-}
-
-.editor-drop-copy > small {
-  color: var(--text-soft);
-  font-size: var(--size-small);
-  overflow-wrap: anywhere;
+.editor-drop:has(input:disabled) {
+  cursor: not-allowed;
 }
 
 .editor-drop > input {
@@ -64,6 +65,10 @@
   height: 100%;
   opacity: 0;
   cursor: pointer;
+}
+
+:root[data-motion="paused"] .editor-drop {
+  transition-duration: 0s;
 }
 
 .setting-form.editor-import > * {
@@ -166,14 +171,4 @@
 .editor-volume-copy > small {
   color: var(--text-faint);
   font-size: var(--size-small);
-}
-
-@media (max-width: 720px) {
-  .editor-drop {
-    grid-template-columns: auto minmax(0, 1fr);
-  }
-
-  .editor-drop > .button {
-    grid-column: 1 / -1;
-  }
 }

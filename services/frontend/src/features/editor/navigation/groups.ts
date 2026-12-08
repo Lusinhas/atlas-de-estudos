@@ -45,11 +45,9 @@ export function editorMenu(viewer?: Viewer, data?: unknown): SettingsMenu | unde
 
   const delegated = viewer?.restricted && viewer.id;
   const account = delegated ? accountGroup : { label: "Conta", links: [link("conta")] };
-  const name = delegated ? viewer.name : session?.username;
 
   return {
     label: "Área editorial",
-    context: name || "Área editorial",
     placeholder: "Buscar na área editorial",
     groups: [account, ...staffGroups(session)],
   };

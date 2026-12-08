@@ -59,9 +59,7 @@ export function Exports({ token }: { token: string }) {
             <span data-hidden={action.pending || undefined}>
               {expanded ? "Ocultar volumes" : "Preparar exportação"}
             </span>
-            <span data-hidden={action.pending ? undefined : ""}>
-              Consultando volumes…
-            </span>
+            <span data-hidden={action.pending ? undefined : ""}>Preparando…</span>
           </span>
         </button>
       </SettingRow>
