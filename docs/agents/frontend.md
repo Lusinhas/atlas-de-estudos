@@ -60,7 +60,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/access/](../../services/frontend/src/application/access/)**
 
 - [index.ts](../../services/frontend/src/application/access/index.ts) — Reúne a autorização da página e a seleção de cookies para o binding da API.
-- [assets.ts](../../services/frontend/src/application/access/assets.ts) — Consulta a política antes de servir a interface Swagger ou disponibilizar o Service Worker de leitura pública.
+- [assets.ts](../../services/frontend/src/application/access/assets.ts) — Consulta a política antes de servir a interface Swagger ou o Service Worker do leitor sem rede, que fica fechado só nas instalações protegidas.
 - [headers.ts](../../services/frontend/src/application/access/headers.ts) — Filtra os cookies encaminhados conforme o domínio estudantil ou editorial.
 - [session.ts](../../services/frontend/src/application/access/session.ts) — Exige sessão e cargo antes do SSR e responde aos redirecionamentos de acesso com cache privado.
 
@@ -302,7 +302,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/access/](../../services/frontend/src/features/identity/access/)**
 
 - [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
-- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão e, no modo privado, esconde a página ao sair e retira o leitor sem rede e seus caches apenas de quem não entrou, para que o estudante com conta continue estudando sem rede.
+- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão, confere em todos os modos o dono das leituras sem rede do aparelho e, no modo privado, esconde a página ao sair.
 - [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
 - [tabs.ts](../../services/frontend/src/features/identity/access/tabs.ts) — Comunica a troca de sessão entre abas, invalida páginas restauradas após a troca e abre canais de atualização quando o navegador os permite.
 
@@ -473,12 +473,21 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [offer.tsx](../../services/frontend/src/features/notebook/overview/offer.tsx) — Oferece adicionar à conta as anotações guardadas antes de entrar, com Adicionar e Agora não.
 - [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a oferta de importação, a contagem dos registros, a escrita e a coleção.
 
+**[features/notebook/owner/](../../services/frontend/src/features/notebook/owner/)**
+
+- [guard.ts](../../services/frontend/src/features/notebook/owner/guard.ts) — Compara a sessão de cada página servida com o dono das leituras do aparelho, apaga as leituras das outras contas e, quando a conta sai ou muda, o leitor e seus caches, e recarrega as abas que ficaram com a conta anterior.
+- [index.ts](../../services/frontend/src/features/notebook/owner/index.ts) — Expõe a guarda, a limpeza, o registro do dono e a sessão do leitor.
+- [purge.ts](../../services/frontend/src/features/notebook/owner/purge.ts) — Retira o Service Worker do leitor e seus caches e apaga as bibliotecas e as marcas de download das outras contas.
+- [record.ts](../../services/frontend/src/features/notebook/owner/record.ts) — Guarda no aparelho a última sessão confirmada pelo servidor, com cópia em memória quando o armazenamento falha.
+- [resolve.ts](../../services/frontend/src/features/notebook/owner/resolve.ts) — Resolve a sessão do leitor pela API quando há rede e, sem rede, pelo dono registrado, e a aplica à página.
+
 **[features/notebook/profile/](../../services/frontend/src/features/notebook/profile/)**
 
+- [errors.ts](../../services/frontend/src/features/notebook/profile/errors.ts) — Define os erros de caderno sem sessão e de conta trocada no aparelho.
 - [events.ts](../../services/frontend/src/features/notebook/profile/events.ts) — Informa o dono ativo do caderno e avisa quando a sessão muda.
 - [imports.ts](../../services/frontend/src/features/notebook/profile/imports.ts) — Reúne as anotações dos bancos sem conta e dos arquivos do cofre, adia ou adiciona sem apagar a origem e esquece os segredos do cofre.
 - [index.ts](../../services/frontend/src/features/notebook/profile/index.ts) — Expõe a conta ativa, o banco, a importação e o dono do caderno.
-- [state.ts](../../services/frontend/src/features/notebook/profile/state.ts) — Abre o banco da conta que entrou, recusa sem sessão e registra o aparelho.
+- [state.ts](../../services/frontend/src/features/notebook/profile/state.ts) — Abre o banco da conta que entrou, recusa sem sessão ou quando a página ficou com outra conta, fecha a conexão anterior e registra o aparelho.
 
 **[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**
 
@@ -520,9 +529,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
 
-- [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker e atende recursos de leitura sem rede conforme a política de cache.
-- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota do leitor, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada.
+- [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker, guarda só o leitor sem dados de conta e atende recursos de leitura sem rede conforme a política de cache.
+- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota e o escopo do leitor, os nomes dos caches e da biblioteca, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada.
 - [refresh.ts](../../services/frontend/src/features/notebook/worker/refresh.ts) — Serve os recursos com hash a partir do cache e, ao ativar uma nova versão, atualiza os leitores guardados e remove os arquivos antigos quando todos foram renovados.
+- [shell.ts](../../services/frontend/src/features/notebook/worker/shell.ts) — Busca o leitor sem cookies e só o aceita público, com a sessão vazia e sem o identificador de uma conta.
 
 </details>
 
@@ -539,10 +549,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/offline/download/](../../services/frontend/src/features/offline/download/)**
 
-- [cache.ts](../../services/frontend/src/features/offline/download/cache.ts) — Consulta a disponibilidade dos recursos do leitor e atualiza o estado exibido na biblioteca.
+- [cache.ts](../../services/frontend/src/features/offline/download/cache.ts) — Consulta a disponibilidade dos recursos do leitor depois da limpeza pendente e atualiza o estado exibido na biblioteca.
 - [catalog.ts](../../services/frontend/src/features/offline/download/catalog.ts) — Consulta os materiais disponíveis para download e valida as opções resultantes.
 - [index.ts](../../services/frontend/src/features/offline/download/index.ts) — Expõe o catálogo de conjuntos, a preparação do leitor offline e o endereço a abrir após o download.
-- [prepare.ts](../../services/frontend/src/features/offline/download/prepare.ts) — Prepara o service worker e os recursos necessários antes de abrir o leitor sem rede.
+- [prepare.ts](../../services/frontend/src/features/offline/download/prepare.ts) — Espera a limpeza pendente e prepara o service worker e os recursos necessários antes de abrir o leitor sem rede.
 - [restriction.ts](../../services/frontend/src/features/offline/download/restriction.ts) — Consulta o desafio surpresa e o período de pausa da disciplina antes de autorizar o estudo sem rede.
 
 **[features/offline/library/](../../services/frontend/src/features/offline/library/)**
@@ -566,15 +576,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [chapters.tsx](../../services/frontend/src/features/offline/reader/chapters.tsx) — Renderiza teoria, exemplos, exercícios e fontes do pacote local em painéis expansíveis cujo cabeçalho funciona como barra de título.
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
-- [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Carrega o pacote pelo identificador e prepara endereços locais para as imagens.
+- [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Resolve a sessão do leitor, carrega o pacote pelo identificador e prepara endereços locais para as imagens.
 - [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 
-- [commit.ts](../../services/frontend/src/features/offline/storage/commit.ts) — Grava registros e mídia de um pacote em uma transação de manutenção da biblioteca.
+- [database.ts](../../services/frontend/src/features/offline/storage/database.ts) — Abre a biblioteca da conta aberta, fecha a da conta anterior e grava registros e mídia de um pacote numa transação.
 - [index.ts](../../services/frontend/src/features/offline/storage/index.ts) — Expõe as operações da biblioteca local e os contratos de pacotes, itens e mídia.
 - [legacy.ts](../../services/frontend/src/features/offline/storage/legacy.ts) — Importa pacotes completos do esquema anterior e remove as cópias legadas quando cabível.
-- [library.ts](../../services/frontend/src/features/offline/storage/library.ts) — Inicializa a biblioteca do aparelho e coordena salvar, abrir, listar e excluir pacotes.
+- [library.ts](../../services/frontend/src/features/offline/storage/library.ts) — Coordena salvar, abrir, listar e excluir pacotes da biblioteca do aparelho.
 - [types.ts](../../services/frontend/src/features/offline/storage/types.ts) — Descreve os dados de um pacote e os recursos de mídia necessários para a leitura local.
 
 </details>

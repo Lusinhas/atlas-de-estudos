@@ -99,7 +99,9 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [peers.ts](../../tests/suites/features/notebook/live/peers.ts) — Cria contas e sessões no D1 local, abre WebSockets com cookie e origem, grava registros e espera os avisos de cada conexão.
         - [rooms.test.ts](../../tests/suites/features/notebook/live/rooms.test.ts) — Confere que só as outras abas da mesma conta recebem o aviso, o batimento, a recusa sem sessão, de outra origem ou acima de 10 conexões e o fechamento ao sair da conta.
       - **offline/**
+        - [privacy.spec.ts](../../tests/suites/features/notebook/offline/privacy.spec.ts) — Baixa uma aula com a conta A e lê sem rede, confere o leitor guardado sem dados da conta, sai e vê o leitor apagado e a outra aba escondida, abre o leitor de visitante sem mostrar nem gravar nada de A e entra como B sem encontrar as leituras de A.
         - [reader.spec.ts](../../tests/suites/features/notebook/offline/reader.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão, o espaço do aviso no leitor e a janela e a resolução dos exemplos de um conjunto salvo.
+        - [shelf.ts](../../tests/suites/features/notebook/offline/shelf.ts) — Monta os pacotes da aula e do visitante, grava a biblioteca, prepara o leitor pelo Service Worker e lê o leitor guardado, os rastros sem rede e os registros de uma conta.
       - **records/**
         - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta, marca o trecho encontrado e remove com confirmação.
         - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, a folha pautada e o desdobrar da anotação nova.

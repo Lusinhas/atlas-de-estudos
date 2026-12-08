@@ -1,12 +1,8 @@
 import { studentId } from "~/features/identity/session/scope";
 import type { Device, Profile } from "~/features/notebook/database";
 import { notebook, read, transaction } from "~/features/notebook/database";
-
-export class SessionRequired extends Error {
-  constructor() {
-    super("Entre para usar seu caderno.");
-  }
-}
+import { readOwner } from "~/features/notebook/owner";
+import { SessionChanged, SessionRequired } from "./errors";
 
 let opening: { owner: string; db: Promise<IDBDatabase> } | undefined;
 
@@ -21,7 +17,14 @@ export function database() {
     return Promise.reject(new SessionRequired());
   }
 
+  if (readOwner() !== owner) {
+    close();
+    return Promise.reject(new SessionChanged());
+  }
+
   if (opening?.owner !== owner) {
+    close();
+
     const db = initialize().catch((error) => {
       opening = undefined;
       throw error;
@@ -31,6 +34,16 @@ export function database() {
   }
 
   return opening.db;
+}
+
+function close() {
+  const previous = opening;
+
+  opening = undefined;
+  void previous?.db.then(
+    (db) => db.close(),
+    () => undefined,
+  );
 }
 
 async function initialize() {

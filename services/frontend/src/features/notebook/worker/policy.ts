@@ -1,9 +1,12 @@
 declare const ATLAS_READER_MODULES: string[];
 declare const ATLAS_READER_STYLES: string[];
 
-export const readerPath = "/caderno/sem-rede/leitor.html";
+export const readerScope = "/caderno/sem-rede/";
+export const readerPath = `${readerScope}leitor.html`;
 export const legacyCache = "atlas-reader-independent-v1";
 export const cacheName = "atlas-reader-public-v2";
+export const libraryStore = "atlas-leituras-offline";
+export const removedMark = "atlas-download-removed:";
 const legacyAssets = ["/app.js", "/app.css"];
 const mathFonts = [
   "AMS-Regular",

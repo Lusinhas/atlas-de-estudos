@@ -9,11 +9,17 @@ import {
   saveAttempt,
   saveNote,
 } from "~/features/notebook/local";
-import { database, SessionRequired } from "~/features/notebook/profile";
+import { writeOwner } from "~/features/notebook/owner";
+import { database, SessionChanged, SessionRequired } from "~/features/notebook/profile";
 
 const globals = ["window", "document"] as const;
 const saved = globals.map((name) => Object.getOwnPropertyDescriptor(globalThis, name));
 const root = { dataset: {} as Record<string, string | undefined> };
+
+function sign(student?: string) {
+  root.dataset.student = student;
+  writeOwner(student ?? "");
+}
 
 beforeAll(() => {
   Object.defineProperty(globalThis, "window", {
@@ -39,27 +45,47 @@ afterAll(() => {
 });
 
 test("cada conta abre o próprio caderno e sem conta nada é gravado", async () => {
-  root.dataset.student = "ana";
+  sign("ana");
   await saveNote("question", "77", "Anotação da Ana");
   expect(await getNote("question", "77")).toBe("Anotação da Ana");
 
-  root.dataset.student = "bia";
+  sign("bia");
   expect(await getNote("question", "77")).toBe("");
   await saveAttempt({ questionId: "q1", choice: "D", correct: true });
   expect((await entries()).map((row) => row.collection)).toEqual(["answer"]);
 
-  root.dataset.student = undefined;
+  sign();
   await saveNote("question", "77", "Anotação de visitante");
   expect(await entries()).toEqual([]);
   await expect(database()).rejects.toBeInstanceOf(SessionRequired);
 
-  root.dataset.student = "ana";
+  sign("ana");
   expect(await getNote("question", "77")).toBe("Anotação da Ana");
   expect((await entries()).some((row) => row.collection === "answer")).toBe(false);
 });
 
+test("a página que ficou com outra conta não lê nem grava no caderno dela", async () => {
+  sign("ana");
+  await saveNote("question", "88", "Anotação antes da saída");
+  writeOwner("");
+
+  await expect(database()).rejects.toBeInstanceOf(SessionChanged);
+  await expect(saveNote("question", "88", "Depois da saída")).rejects.toBeInstanceOf(
+    SessionChanged,
+  );
+
+  writeOwner("bia");
+  await expect(
+    saveAttempt({ questionId: "q2", choice: "A", correct: false }),
+  ).rejects.toBeInstanceOf(SessionChanged);
+
+  sign("ana");
+  expect(await getNote("question", "88")).toBe("Anotação antes da saída");
+  expect((await entries()).some((row) => row.recordId === "q2")).toBe(false);
+});
+
 test("consulta o progresso e as respostas pelo índice e conserva motivos", async () => {
-  root.dataset.student = "carla";
+  sign("carla");
   const db = await database();
   const base = { deviceId: "teste", updatedAt: "2026-07-01", version: 1, dirty: false };
   const fixtures = [

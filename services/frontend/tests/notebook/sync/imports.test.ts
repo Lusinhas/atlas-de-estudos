@@ -2,6 +2,7 @@ import { afterAll, beforeAll, expect, test } from "bun:test";
 import { IDBFactory } from "fake-indexeddb";
 import { openStore, read, transaction } from "~/features/notebook/database";
 import { entries } from "~/features/notebook/local";
+import { writeOwner } from "~/features/notebook/owner";
 import {
   importLocal,
   pendingImport,
@@ -24,6 +25,7 @@ const visitor = {
 
 beforeAll(async () => {
   const values = { window: new EventTarget(), document: { documentElement: root } };
+  writeOwner("ana");
 
   for (const [name, value] of Object.entries(values)) {
     Object.defineProperty(globalThis, name, { configurable: true, value });
@@ -82,6 +84,7 @@ test("oferece as anotações do aparelho, adia e depois adiciona sem apagar", as
 
 test("outra conta no mesmo aparelho não recebe a oferta já aceita", async () => {
   root.dataset.student = "bia";
+  writeOwner("bia");
 
   expect(await pendingImport()).toBeNull();
   expect(await entries()).toEqual([]);

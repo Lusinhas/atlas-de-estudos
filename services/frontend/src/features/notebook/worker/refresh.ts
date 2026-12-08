@@ -1,4 +1,5 @@
 import { cacheName, readerPath, resources, versionedAsset } from "./policy";
+import { fetchShell } from "./shell";
 
 export async function refreshReaders() {
   const cache = await caches.open(cacheName);
@@ -40,17 +41,13 @@ export async function cachedAsset(request: Request) {
 }
 
 async function refresh(cache: Cache, request: Request) {
-  const response = await fetch(request.url, {
-    credentials: "same-origin",
-    redirect: "error",
-    cache: "no-store",
-  });
+  const shell = await fetchShell(request.url);
 
-  if (!response.ok || response.headers.get("x-atlas-offline") !== "public") {
+  if (!shell) {
     return false;
   }
 
-  await cache.put(request, response);
+  await cache.put(request, shell);
 
   return true;
 }
