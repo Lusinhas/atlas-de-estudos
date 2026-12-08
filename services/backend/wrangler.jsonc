@@ -25,6 +25,9 @@
     ]
   },
   "preview_urls": false,
+  "placement": {
+    "mode": "smart"
+  },
   "d1_databases": [
     {
       "binding": "DB",

@@ -1,13 +1,14 @@
 use serde_json::Value;
 
 use super::decode;
+use crate::platform::replica::Link;
 use crate::transport::response::Failure;
 
-pub struct Store(worker::D1Database);
+pub struct Store(Link);
 
 impl Store {
     pub fn open(env: &worker::Env) -> Result<Self, Failure> {
-        Ok(Self(env.d1("DB")?))
+        Ok(Self(Link::open(env)?))
     }
 
     fn prepare(
@@ -105,7 +106,7 @@ impl Store {
 }
 
 pub(super) async fn read_batch<const N: usize>(
-    db: &worker::D1Database,
+    db: &Link,
     statements: Vec<worker::D1PreparedStatement>,
 ) -> worker::Result<[Vec<Value>; N]> {
     let results = db.batch(statements).await?;
