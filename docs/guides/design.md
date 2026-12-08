@@ -80,7 +80,7 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 
 Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as caixas.
 
-- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. A originalidade está no cabeçalho: uma faixa rebaixada com um traço curto na cor da área no canto superior, no lugar de mais uma sombra genérica. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
+- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. O cabeçalho é uma faixa rebaixada com o título, sem barra colorida. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
 - `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
 - Agrupe caixas com `.sheet-stack`. Dentro de uma caixa, separe grupos com `.sheet-divider`, nunca com outra caixa: só um nível de aninhamento.
 - A hierarquia é: caixa principal do conteúdo, caixas secundárias da coluna lateral e do material relacionado, e grupos divididos por fios dentro de uma caixa.
@@ -226,6 +226,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 ## Evite
 
 - Degradês decorativos, desfoque, vidro, texto em degradê e brilho de néon.
+- Barras e traços coloridos decorativos: o traço curto em cabeçalhos de caixa, a barra antes do sobretítulo, sublinhados de aba e faixas laterais coloridas em avisos, citações e cartões. O estado aparece no fundo, na borda de 1 px, no ícone ou no texto.
 - Sobretítulo em caixa alta sobre todo título, grades de cartões com ícone, título e descrição repetidas, etiquetas em pílula por toda parte, faixas alternadas, cursores ornamentais, faixas corridas e pontilhados.
 - Raios acima de 8 px, cartões dentro de cartões, um cartão por item de lista e mais de dois tons de fundo no mesmo grupo.
 - Cores literais nas folhas das áreas e durações fora dos tokens.
