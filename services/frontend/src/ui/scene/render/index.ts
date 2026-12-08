@@ -46,6 +46,7 @@ function animate(canvas: HTMLCanvasElement, shot: Shot) {
   const stage: Stage = new Stage(canvas, shot, () => timer.refresh(stage));
 
   if (!stage.live) {
+    canvas.setAttribute("data-failed", "");
     stage.dispose();
 
     return undefined;

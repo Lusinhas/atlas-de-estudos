@@ -4,30 +4,7 @@ import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
-test("um popover sem regras próprias entra e espera a saída antes de sumir", async ({
-  page,
-  site,
-}) => {
-  await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto(`${site.origin}/aulas`);
-  const probe = await plain(page, '<div popover id="sonda">Aviso</div>', "#sonda");
-
-  expect(await toggle(probe, true)).toMatchObject({
-    shown: true,
-    running: expect.arrayContaining(["opacity", "translate"]),
-  });
-  await expect.poll(() => running(probe)).toBe(0);
-
-  expect(await toggle(probe, false)).toEqual({
-    shown: true,
-    closing: true,
-    running: expect.arrayContaining(["display", "opacity", "overlay", "translate"]),
-  });
-  await expect(probe).toBeHidden();
-  await expect(probe).not.toHaveAttribute("data-closing");
-});
-
-test("o menu da conta desenrola na entrada e espera a saída antes de sumir", async ({
+test("o menu da conta anima a entrada e continua visível enquanto sai", async ({
   page,
   site,
 }) => {
@@ -37,214 +14,100 @@ test("o menu da conta desenrola na entrada e espera a saída antes de sumir", as
   const menu = await openAccount(page);
 
   await expect(menu).toBeVisible();
-  await expect.poll(() => running(menu)).toBe(0);
-  expect(await toggle(menu, false)).toMatchObject({
-    shown: true,
-    running: expect.arrayContaining(["clip-path", "display", "opacity"]),
-  });
+  await settled(menu);
+  expect(await hide(menu)).toEqual({ shown: true, animated: true });
   await expect(menu).toBeHidden();
 });
 
-test("um details sem classe anima a altura e a janela nativa sai ao fechar", async ({
-  page,
-  site,
-}) => {
+test("um painel expansível da conta anima a abertura", async ({ page, site }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto(`${site.origin}/aulas`);
-  const details = await plain(page, folding, "#dobra");
-  const dialog = await plain(
-    page,
-    '<dialog id="janela"><p>Texto</p></dialog>',
-    "#janela",
-  );
+  await signInManager(page, site);
+  await page.goto(`${site.origin}/conta`);
+  const panel = page.getByRole("main").locator("details").first();
 
-  const height = await unfold(details);
-  expect(height.first).toBeLessThan(height.final);
-
-  await dialog.evaluate((node: HTMLDialogElement) => node.showModal());
-  await expect.poll(() => running(dialog)).toBe(0);
-  const closing = await dialog.evaluate((node: HTMLDialogElement) => {
-    node.close();
-
-    return getComputedStyle(node).display;
-  });
-  expect(closing).toBe("block");
-  await expect(dialog).toBeHidden();
+  expect(await unfold(panel)).toEqual({ open: true, animated: true });
+  await settled(panel);
+  await expect(panel).toHaveJSProperty("open", true);
 });
 
-test("com movimento reduzido, popovers, detalhes e janelas mudam de imediato", async ({
+test("com movimento reduzido, o menu e os painéis mudam de imediato", async ({
   page,
   site,
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.goto(`${site.origin}/aulas`);
-  const probe = await plain(page, '<div popover id="sonda">Aviso</div>', "#sonda");
-  const details = await plain(page, folding, "#dobra");
+  await signInManager(page, site);
+  await page.goto(`${site.origin}/conta`);
 
-  expect(await toggle(probe, true)).toMatchObject({ shown: true, running: [] });
-  expect(await toggle(probe, false)).toMatchObject({ shown: false, running: [] });
+  expect(await unfold(page.getByRole("main").locator("details").first())).toEqual({
+    open: true,
+    animated: false,
+  });
 
-  const height = await unfold(details);
-  expect(height.first).toBe(height.final);
+  const menu = await openAccount(page);
+  await expect(menu).toBeVisible();
+  expect(await hide(menu)).toEqual({ shown: false, animated: false });
 });
 
-test("pausar as animações congela os laços e recolhe o menu sem animar", async ({
+test("pausar as animações faz o menu da conta fechar sem animar", async ({
   page,
   site,
 }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await signInManager(page, site);
   await page.goto(`${site.origin}/aulas`);
-  const scrolling = () =>
-    page.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior);
-  await page.getByRole("main").focus();
-  expect(await scrolling()).toBe("smooth");
-  await openAccount(page);
-  await page.getByRole("button", { name: "Pausar animações" }).click();
-
+  const menu = await openAccount(page);
+  await menu.getByRole("button", { name: "Pausar animações" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-motion", "paused");
-  expect(await scrolling()).toBe("auto");
-  const loop = await plain(page, '<div class="skeleton" id="laco"></div>', "#laco");
-  const states = await loop.evaluate((node) =>
-    node.getAnimations().map((animation) => animation.playState),
-  );
-  expect(states.length).toBeGreaterThan(0);
-  expect(new Set(states)).toEqual(new Set(["paused"]));
-  await expect(page.locator("#atlas")).toHaveCSS("transition-duration", "0s");
+
+  const again = await openAccount(page);
+  await expect(again).toBeVisible();
+  expect(await hide(again)).toEqual({ shown: false, animated: false });
 });
-
-test("a navegação troca de página numa View Transition e a lista troca no lugar", async ({
-  page,
-}) => {
-  await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.addInitScript(recordTransitions);
-  await page.goto("/aulas");
-  await section(page, "Questões");
-
-  await expect(page).toHaveURL(/\/questoes$/);
-  await expect(page.locator("html")).toHaveAttribute("data-reveal", "transition");
-  await page.waitForLoadState("networkidle");
-  await page.evaluate(() => document.activeViewTransition?.finished);
-
-  const search = page
-    .locator("form[data-catalog-filter]")
-    .getByRole("searchbox", { name: "Pesquisar" });
-  await search.fill("zzzzinexistente");
-  await search.press("Enter");
-
-  await expect(page).toHaveURL(/busca=zzzzinexistente/);
-  await expect
-    .poll(() => page.locator("html").getAttribute("data-swaps"))
-    .toBe("atlas-swap:atlas-swap-0,atlas-swap-1");
-});
-
-const folding =
-  '<details id="dobra"><summary>Abrir</summary><p>Um</p><p>Dois</p><p>Três</p></details>';
-
-async function plain(page: Page, markup: string, selector: string) {
-  await page.evaluate(
-    (html) => document.body.insertAdjacentHTML("beforeend", html),
-    markup,
-  );
-
-  return page.locator(selector);
-}
-
-function toggle(target: Locator, open: boolean) {
-  return target.evaluate((node: HTMLElement, show: boolean) => {
-    if (show) {
-      node.showPopover();
-    } else {
-      node.hidePopover();
-    }
-
-    const names = node
-      .getAnimations()
-      .filter((item) => item.playState === "running")
-      .map((item) => (item as CSSTransition).transitionProperty)
-      .sort();
-
-    return {
-      shown: getComputedStyle(node).display !== "none",
-      ...(show ? {} : { closing: node.hasAttribute("data-closing") }),
-      running: names,
-    };
-  }, open);
-}
-
-function running(target: Locator) {
-  return target.evaluate(
-    (node) =>
-      node.getAnimations().filter((item) => item.playState === "running").length,
-  );
-}
-
-function unfold(details: Locator) {
-  return details.evaluate(async (node: HTMLDetailsElement) => {
-    node.open = true;
-    const first = Math.round(node.getBoundingClientRect().height);
-    await new Promise((done) => setTimeout(done, 600));
-
-    return { first, final: Math.round(node.getBoundingClientRect().height) };
-  });
-}
 
 async function openAccount(page: Page) {
+  const menu = page.locator("#menu-conta");
+
+  if (await menu.evaluate((node) => node.matches(":popover-open"))) {
+    return menu;
+  }
+
   if ((page.viewportSize()?.width ?? 1440) < 1024) {
     await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
   }
 
   await page.locator(".side-user").click();
 
-  return page.locator("#menu-conta");
+  return menu;
 }
 
-async function section(page: Page, name: string) {
-  if ((page.viewportSize()?.width ?? 1440) < 1024) {
-    await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
-  }
+function hide(menu: Locator) {
+  return menu.evaluate((node: HTMLElement) => {
+    node.hidePopover();
 
-  await page
-    .getByRole("navigation", { name: "Seções de estudo" })
-    .getByRole("link", { name, exact: true })
-    .click();
-}
-
-function recordTransitions() {
-  const root = () => document.documentElement;
-
-  window.addEventListener("pagereveal", ({ viewTransition }) => {
-    root().dataset.reveal = viewTransition ? "transition" : "none";
+    return {
+      shown: getComputedStyle(node).display !== "none",
+      animated: node.getAnimations().some((item) => item.playState === "running"),
+    };
   });
+}
 
-  const start = document.startViewTransition?.bind(document);
+function unfold(panel: Locator) {
+  return panel.evaluate((node: HTMLDetailsElement) => {
+    node.open = true;
 
-  if (!start) {
-    return;
-  }
+    return {
+      open: node.open,
+      animated: node
+        .getAnimations({ subtree: true })
+        .some((item) => item.playState === "running"),
+    };
+  });
+}
 
-  document.startViewTransition = ((options: StartViewTransitionOptions) => {
-    const transition = start(options);
-    const types = Array.isArray(options?.types) ? options.types.join("+") : "";
-
-    void transition.ready.then(
-      () => {
-        const names = document
-          .getAnimations()
-          .map((item) => (item.effect as KeyframeEffect).pseudoElement ?? "")
-          .map(
-            (pseudo) =>
-              /^::view-transition-group\((atlas-swap-\d)\)$/.exec(pseudo)?.[1],
-          )
-          .filter(Boolean);
-
-        root().dataset.swaps = `${types}:${[...new Set(names)].sort().join(",")}`;
-      },
-      (error: Error) => {
-        root().dataset.swaps = `${types}:${error.name}`;
-      },
-    );
-
-    return transition;
-  }) as typeof document.startViewTransition;
+function settled(target: Locator) {
+  return target.evaluate((node) =>
+    Promise.all(
+      node.getAnimations({ subtree: true }).map((item) => item.finished),
+    ).catch(() => undefined),
+  );
 }

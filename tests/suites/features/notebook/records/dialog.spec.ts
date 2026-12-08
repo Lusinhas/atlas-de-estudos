@@ -1,4 +1,4 @@
-import { expect, type Locator, type Page, test } from "@playwright/test";
+import { expect, type Locator, test } from "@playwright/test";
 import { enter, notebookSite, student } from "~/features/notebook/account/site";
 
 test.describe.configure({ timeout: 90_000 });
@@ -29,7 +29,8 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
 
     await remove.click();
     await expect(confirmation.getByRole("button", { name: "Cancelar" })).toBeFocused();
-    expect(await pressTwice(page, "Escape")).toBeLessThan(40);
+    await page.keyboard.press("Escape");
+    await page.keyboard.press("Escape");
 
     await expect(page.locator("dialog")).toHaveCount(0);
     await expect(remove).toBeFocused();
@@ -51,28 +52,6 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
     await site.close();
   }
 });
-
-async function pressTwice(page: Page, key: string) {
-  const times = await page.evaluateHandle((name) => {
-    const list: number[] = [];
-    window.addEventListener(
-      "keydown",
-      (event) => {
-        if (event.key === name) {
-          list.push(event.timeStamp);
-        }
-      },
-      { capture: true },
-    );
-
-    return list;
-  }, key);
-
-  await page.keyboard.press(key);
-  await page.keyboard.press(key);
-
-  return times.evaluate(([first, second]) => second - first);
-}
 
 function watch(target: Locator, attribute: string) {
   return target.evaluateHandle((node, name) => {

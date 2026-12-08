@@ -25,7 +25,7 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 - [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/frame/header.spec.ts)
 - [Teste de movimento do Início](../../tests/suites/features/entry/home/motion.spec.ts)
 - [Teste de movimento no navegador](../../tests/suites/features/navigation/motion/motion.spec.ts)
-- [Teste da camada global de movimento](../../tests/suites/features/navigation/motion/layer.spec.ts)
+- [Teste do movimento dos menus e painéis](../../tests/suites/features/navigation/motion/layer.spec.ts)
 - [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
 
 ## Navegação e busca

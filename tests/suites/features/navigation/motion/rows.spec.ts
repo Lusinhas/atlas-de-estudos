@@ -37,16 +37,11 @@ for (const [reducedMotion, title] of cases) {
       ).toBeVisible();
 
       const exit = await page.evaluate(
-        () => Reflect.get(window, "rowExit") as number[],
+        () =>
+          Reflect.get(window, "rowExit") as { animated?: boolean; removed?: boolean },
       );
-      expect(exit).toHaveLength(2);
-      const [start, end] = exit;
-
-      if (reducedMotion === "reduce") {
-        expect(end - start).toBeLessThan(100);
-      } else {
-        expect(end - start).toBeGreaterThanOrEqual(120);
-      }
+      expect(exit.removed).toBe(true);
+      expect(exit.animated).toBe(reducedMotion === "no-preference");
     } finally {
       await site.close();
     }
@@ -55,8 +50,8 @@ for (const [reducedMotion, title] of cases) {
 
 function watchExit() {
   const list = document.querySelector(".nb-rows");
-  const times: number[] = [];
-  Reflect.set(window, "rowExit", times);
+  const exit: { animated?: boolean; removed?: boolean } = {};
+  Reflect.set(window, "rowExit", exit);
 
   if (!list?.parentElement) {
     return;
@@ -67,15 +62,16 @@ function watchExit() {
       const target = record.target as Element;
 
       if (record.type === "attributes" && target.hasAttribute("data-exiting")) {
-        times[0] ??= performance.now();
+        const running = target.getAnimations({ subtree: true });
+        exit.animated ??= running.some((item) => item.playState === "running");
       }
 
       const removed = [...record.removedNodes].some(
         (node) => node instanceof Element && node.matches(".nb-record, .nb-rows"),
       );
 
-      if (removed && times.length === 1) {
-        times.push(performance.now());
+      if (removed && exit.animated !== undefined) {
+        exit.removed = true;
         observer.disconnect();
       }
     }

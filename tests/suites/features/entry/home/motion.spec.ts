@@ -1,4 +1,4 @@
-import { expect, type Locator, type Page, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 
 const hero = ".welcome-stage canvas";
 
@@ -23,7 +23,8 @@ test("o renderizador só é baixado quando uma cena entra na tela", async ({ pag
     }
   });
   await page.goto("/caderno");
-  await page.evaluate(() => new Promise((resolve) => setTimeout(resolve, 2000)));
+  await page.waitForLoadState("networkidle");
+  await expect(page.locator(".scene")).toHaveCount(0);
   expect(await Promise.all(modules)).not.toContain(true);
 
   await page.goto("/");
@@ -40,7 +41,7 @@ test("com movimento reduzido, a abertura e as cenas ficam paradas", async ({
 
   expect(await entrance(page)).toEqual([0, 0, 0, 0]);
   await expect(page.locator(hero)).toHaveAttribute("data-ready", "");
-  expect(await moving(page.locator(hero))).toBe(false);
+  await expect(page.locator(hero)).not.toHaveAttribute("data-moving");
 });
 
 test("sem WebGL, as caixas das cenas mantêm o tamanho e ficam vazias", async ({
@@ -73,7 +74,7 @@ test("sem WebGL, as caixas das cenas mantêm o tamanho e ficam vazias", async ({
   const sizes = await scenes.evaluateAll(measure);
 
   await renderer;
-  await page.evaluate(() => new Promise((resolve) => setTimeout(resolve, 1000)));
+  await expect(page.locator(hero)).toHaveAttribute("data-failed", "");
   expect(await scenes.evaluateAll(measure)).toEqual(sizes);
   await expect(page.locator(".scene canvas[data-ready]")).toHaveCount(0);
   await expect(page.locator(hero)).toHaveCSS("opacity", "0");
@@ -84,22 +85,22 @@ test("o botão pausa as cenas e lembra a escolha", async ({ page, hasTouch }) =>
   await page.goto("/");
   const canvas = page.locator(hero);
   await expect(canvas).toHaveAttribute("data-ready", "");
-  expect(await moving(canvas)).toBe(true);
+  await expect(canvas).toHaveAttribute("data-moving", "");
 
   await (await toggle(page, "Pausar animações")).press("Enter");
   await expect(page.locator("html")).toHaveAttribute("data-motion", "paused");
-  expect(await moving(canvas)).toBe(false);
+  await expect(canvas).not.toHaveAttribute("data-moving");
 
   await page.reload();
   const resume = await toggle(page, "Retomar animações");
   await expect(resume).toBeVisible();
   await expect(canvas).toHaveAttribute("data-ready", "");
-  expect(await moving(canvas)).toBe(false);
+  await expect(canvas).not.toHaveAttribute("data-moving");
 
   await resume.press(hasTouch ? "Enter" : "Space");
   await expect(page.locator("html")).toHaveAttribute("data-motion", "running");
   await expect(await toggle(page, "Pausar animações")).toBeVisible();
-  expect(await moving(canvas)).toBe(true);
+  await expect(canvas).toHaveAttribute("data-moving", "");
 });
 
 async function toggle(page: Page, name: string) {
@@ -132,32 +133,13 @@ function measure(nodes: Element[]) {
   });
 }
 
-async function moving(piece: Locator) {
-  await piece.evaluate(() =>
-    Promise.all(
-      document
-        .getAnimations()
-        .filter((motion) => motion.effect?.getComputedTiming().endTime !== Infinity)
-        .map((motion) => motion.finished),
-    ).catch(() => undefined),
-  );
-  const first = await piece.screenshot({ animations: "allow" });
-  await piece.page().waitForTimeout(500);
-
-  return !first.equals(await piece.screenshot({ animations: "allow" }));
-}
-
 function layoutShift(page: Page) {
-  return page.evaluate(
-    () =>
-      new Promise<number>((resolve) => {
-        let total = 0;
-        new PerformanceObserver((list) => {
-          for (const entry of list.getEntries()) {
-            total += (entry as PerformanceEntry & { value: number }).value;
-          }
-        }).observe({ type: "layout-shift", buffered: true });
-        setTimeout(() => resolve(total), 300);
-      }),
-  );
+  return page.evaluate(() => {
+    const observer = new PerformanceObserver(() => undefined);
+    observer.observe({ type: "layout-shift", buffered: true });
+    const entries = observer.takeRecords() as (PerformanceEntry & { value: number })[];
+    observer.disconnect();
+
+    return entries.reduce((total, entry) => total + entry.value, 0);
+  });
 }
