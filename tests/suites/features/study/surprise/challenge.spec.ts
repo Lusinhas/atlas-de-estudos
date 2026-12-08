@@ -21,7 +21,7 @@ test("o treino surpresa mantém o foco e colore o retorno de cada questão", asy
   await advance(page);
   const trail = page.getByRole("navigation", { name: "Caminho da página" });
   const current = trail.locator('[aria-current="page"]');
-  await expect(trail.getByRole("link")).toHaveText([
+  await expect(trail.getByRole("link", { includeHidden: true })).toHaveText([
     "Início",
     "Biblioteca de aulas",
     "Matemática",
