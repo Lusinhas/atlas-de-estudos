@@ -50,7 +50,7 @@ Números em tabelas, horários e contagens usam algarismos tabulares. Não use c
 - Os raios são `--radius-s` (4 px), `--radius-m` (6 px) e `--radius-l` (8 px). Não use raios maiores.
 - Os controles têm 40 px de altura, ou 44 px no toque; as linhas do menu lateral têm 36 px.
 - Toda superfície em repouso usa `--depth-rest`; controles usam `--depth-key`, com `--depth-key-hover` ao receber o ponteiro e `--depth-key-pressed` na pressão. Cartões navegáveis sobem para `--depth-raise`, menus e gavetas usam `--depth-float` e janelas modais `--depth-modal`.
-- Campos mantêm a borda nítida e um leve poço interno. O botão principal recebe uma sombra tingida de azul.
+- Campos e seleções têm a mesma superfície, 40 px de altura (a dos botões ao lado), 12 px de recuo, a borda de 1 px que se reforça ao passar o ponteiro e um leve poço interno; a seleção mostra a seta de 16 px e corta o texto com reticências. Toda seleção tem um rótulo visível. O botão principal recebe uma sombra tingida de azul.
 
 ### Movimento
 
