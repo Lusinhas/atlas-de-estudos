@@ -1,3 +1,4 @@
+pub(crate) mod batch;
 pub(crate) mod cache;
 pub(crate) mod crypto;
 pub(crate) mod monitoring;

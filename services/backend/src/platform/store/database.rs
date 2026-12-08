@@ -50,6 +50,24 @@ impl Store {
         Ok(pages.map(|rows| rows.into_iter().map(decode).collect()))
     }
 
+    pub(crate) async fn many(
+        &self,
+        commands: Vec<(&str, &[&str])>,
+    ) -> Result<Vec<Vec<Value>>, Failure> {
+        let statements = commands
+            .into_iter()
+            .map(|(sql, bindings)| self.prepare(sql, bindings))
+            .collect::<Result<Vec<_>, _>>()?;
+        let results = self.0.batch(statements).await?;
+
+        results
+            .into_iter()
+            .map(|result| {
+                Ok(result.results::<Value>()?.into_iter().map(decode).collect())
+            })
+            .collect()
+    }
+
     pub async fn list(
         &self,
         table: &str,

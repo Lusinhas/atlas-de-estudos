@@ -14,6 +14,14 @@ pub async fn list(
     p: &Params,
     page: (u32, u32),
 ) -> Result<Value, crate::transport::response::Failure> {
+    let mut f = base(p);
+
+    search::exams(db, p, &mut f).await?;
+
+    super::cards::projected(db, "atlas_exam_inventory", &f, order(p), page).await
+}
+
+pub(crate) fn base(p: &Params) -> crate::platform::store::Filter {
     let mut f = crate::platform::store::Filter::default();
 
     f.require("id NOT IN (SELECT examId FROM atlas_hidden_supplement)");
@@ -27,9 +35,7 @@ pub async fn list(
     }
 
     search::institutions(&mut f, &p.values("institutions"));
-    search::exams(db, p, &mut f).await?;
-
-    super::cards::projected(db, "atlas_exam_inventory", &f, order(p), page).await
+    f
 }
 
 pub(crate) fn order(p: &Params) -> &'static str {

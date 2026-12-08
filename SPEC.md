@@ -189,7 +189,7 @@ O detalhe de uma aula ou estratégia, em `/api/lessons/{id}`, `/api/lessons/{cou
 | `answer` | Letra de uma das alternativas, como `"A"`. |
 | `explanation` | Texto simples de 1 a 1.000 caracteres. |
 
-`GET /api/questions/{id}/sequence` aceita os mesmos filtros e a mesma ordem de `/api/questions`, ou `examId` para seguir a ordem do caderno, e `pageSize`, de 1 a 100, com padrão 18. A resposta traz só identificadores: `{"position","total","pageSize","previous","next"}`, com `position` a partir de 1 e cada vizinho como `{"id","page"}` ou `null` nas pontas. Uma questão fora da seleção recebe `404 NOT_FOUND`. `/api/questions` aceita `facets=0` para omitir as facetas.
+`GET /api/questions/{id}/sequence` aceita os mesmos filtros e a mesma ordem de `/api/questions`, ou `examId` para seguir a ordem do caderno, e `pageSize`, de 1 a 100, com padrão 18. A resposta traz só identificadores: `{"position","total","pageSize","previous","next"}`, com `position` a partir de 1 e cada vizinho como `{"id","page"}` ou `null` nas pontas. Uma questão fora da seleção recebe `404 NOT_FOUND`. `/api/questions` aceita `facets=0` para omitir as facetas. Em `GET /api/search`, cada item de `questions`, `lessons` e `strategies` traz `area`, com `slug` e o nome da categoria em `name`, ou `null`; as quatro seções saem de uma só leitura do banco.
 
 A pergunta segue o formato das alternativas do banco de questões, com letra e conteúdo, mas usa texto simples em vez de blocos. A resposta acompanha a pergunta porque a correção acontece no aparelho.
 

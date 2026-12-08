@@ -29,7 +29,7 @@ impl Collection {
             .await
     }
 
-    pub(super) fn source(&self) -> (&'static str, &'static str) {
+    pub(crate) fn source(&self) -> (&'static str, &'static str) {
         match self {
             Self::Essays => ("atlas_essay", "year DESC, slug, id"),
             Self::Models => ("atlas_model", "year DESC, slug, id"),
