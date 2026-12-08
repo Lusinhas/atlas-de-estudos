@@ -38,8 +38,6 @@ test("o editor criado pela administração entra no painel com a sessão de estu
     await expect(
       page.getByRole("table", { name: "Coleções editoriais" }),
     ).toBeVisible();
-    await expect(page.locator('a[href="/admin/estudantes"]')).toHaveCount(0);
-    await expect(page.locator('a[href="/admin/secoes"]')).toHaveCount(0);
     expect((await page.goto(`${site.origin}/admin/estudantes`))?.status()).toBe(403);
 
     expect((await page.goto(`${site.origin}/admin/auditoria`))?.status()).toBe(403);
@@ -60,6 +58,13 @@ test("o editor criado pela administração entra no painel com a sessão de estu
     await expect(
       page.getByRole("link", { name: "Catálogo", exact: true }),
     ).toBeVisible();
+
+    await page.goto(`${site.origin}/admin`);
+    const menu = page.getByRole("navigation", { name: "Área editorial" });
+    await expect(menu.getByRole("link", { name: "Visão geral" })).toBeVisible();
+    await expect(menu.locator('a[href="/admin/estudantes"]')).toHaveCount(0);
+    await expect(menu.locator('a[href="/admin/secoes"]')).toHaveCount(0);
+    await expect(menu.locator('a[href="/admin/auditoria"]')).toHaveCount(0);
   } finally {
     await closeBrowser(page, site);
   }
