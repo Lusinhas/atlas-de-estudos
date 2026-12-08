@@ -17,8 +17,10 @@ export function Chips({ items, reset }: { items: Applied[]; reset?: string }) {
             data-filter-link
             data-filter-key={`chip:${item.name}:${item.raw}`}
           >
-            <span>{item.label}</span>
-            <strong>{item.value}</strong>
+            <span className="filters-chip-text">
+              {`${item.label}: `}
+              <strong>{item.value}</strong>
+            </span>
             <Icon name="close" size={16} />
           </a>
         </li>

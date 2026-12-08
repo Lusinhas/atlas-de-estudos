@@ -138,7 +138,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/bands/](../../services/frontend/src/styles/home/bands/)
 
 - [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos.
-- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com o ícone no traço de ícone, monocromático, numa vaga neutra de 40 px, o título, o apoio e a seta que avança, com borda e sombra.
+- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com o ícone no traço de ícone, monocromático, numa vaga neutra de 40 px, o título, o apoio e a seta que avança, com borda e sombra. O ícone de cada cartão usa o ladrilho compacto do `Emblem`.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
@@ -489,14 +489,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
 - [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Instrument Sans e Schibsted Grotesk, ambas variáveis, com troca imediata e intervalos Unicode latinos.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
-- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco azul (azul de caneta no claro, azul-claro no escuro), oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
+- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, que só ganha sombra ao receber o foco, para que a sombra não vaze no topo da página, desenha o foco azul (azul de caneta no claro, azul-claro no escuro), oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Declara `--tint-time` e `--key-time`, que fazem os estados engajados entrarem rápido e voltarem devagar, desenha a faixa de carregamento e os quadros-chave compartilhados de entrada.
 
 ### [ui/controls/](../../services/frontend/src/styles/ui/controls/)
 
 - [index.ts](../../services/frontend/src/styles/ui/controls/index.ts) — Carrega botões, campos, escolhas e etiquetas compartilhados.
 - [button.css](../../services/frontend/src/styles/ui/controls/button.css) — Desenha o botão em relevo de tecla e suas variantes principal, discreta, de perigo e compacta, com pressão que dispensa o deslocamento no movimento reduzido.
-- [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, às seleções e às áreas de texto a mesma superfície, a borda de 1 px que se reforça ao passar o ponteiro, a altura dos botões e um leve poço interno, com a seta de 16 px nas seleções, rótulos, dicas e estados inválido e desativado.
+- [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, às seleções e às áreas de texto a mesma superfície, a borda de 1 px que se reforça ao passar o ponteiro, a altura dos botões e um leve poço interno, com a seta de 16 px nas seleções, rótulos, dicas e estados inválido e desativado. A seta das seleções desce 1 px para o centro óptico do texto, e o botão nativo de limpar a busca só ocupa espaço quando há texto.
 - [choice.css](../../services/frontend/src/styles/ui/controls/choice.css) — Redesenha caixas de seleção, opções e interruptores com marca pixelada e transições de estado.
 - [tag.css](../../services/frontend/src/styles/ui/controls/tag.css) — Define etiquetas, indicadores de área, teclas, grupos de ações, rótulos de apoio e o sobretítulo `.eyebrow.signal`, uma etiqueta pequena no tom da área, com cantos de 4 px, ícone opcional e fundo mais forte quando é link.
 
@@ -533,7 +533,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
 - [index.ts](../../services/frontend/src/styles/ui/heading/index.ts) — Carrega o cabeçalho da página e a área da arte, logo depois da página na cascata.
-- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sobretítulo, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha fina. O espaço entre a descrição e o que vem depois é igual ao espaço até a linha, pelo token `--gap-head`. No celular, tudo empilha e as ações ocupam a largura.
+- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sobretítulo, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha fina. O espaço entre a descrição e o que vem depois é igual ao espaço até a linha, pelo token `--gap-head`. No celular, tudo empilha e as ações ocupam a largura. As fichas de dados do cabeçalho mantêm o espaço comum entre o número e a palavra.
 - [art.css](../../services/frontend/src/styles/ui/heading/art.css) — Dimensiona a ilustração do cabeçalho em 96 px, esconde-a no celular e mantém a capa (`data-cover`) numa moldura no tom da área, também no celular.
 
 ### [ui/board/](../../services/frontend/src/styles/ui/board/)
@@ -569,7 +569,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a barra superior do painel, a barra pública, os menus da barra e a busca.
 - [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Fixa a barra superior de `--bar-height` no topo numa grade de três colunas que centraliza a busca entre o grupo da marca e o grupo dos atalhos. Os botões da barra têm 40 px, ou 44 px no toque. Abaixo de 1600 px os atalhos mostram só o ícone com o nome acessível e a dica; abaixo de 1024 px a barra deixa de ser fixa, mostra **Menu**, a lupa, o caderno e **Entrar**, e esconde os demais atalhos, que vão para a gaveta.
-- [public.css](../../services/frontend/src/styles/ui/header/public.css) — Desenha a barra pública das instalações protegidas: a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** e **Entrar**, com os atalhos numa linha rolável no celular.
+- [public.css](../../services/frontend/src/styles/ui/header/public.css) — Desenha a barra pública das instalações protegidas: a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** e **Entrar**, com os atalhos numa linha rolável no celular. No celular, a barra fica numa só linha, sem os atalhos.
 - [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Ancora o menu **Aparência** da barra sob seu botão quando o navegador oferece posicionamento por âncora e o alinha à direita sob a barra nos demais.
 - [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um campo largo com lupa, atalho de teclado e botão de envio, o acesso de entrada do acervo restrito e, abaixo de 1024 px, a folha de busca que se desenrola do topo quando a lupa é tocada.
 
@@ -606,8 +606,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/filters/](../../services/frontend/src/styles/ui/filters/)
 
 - [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
-- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio com o mesmo espaço dos dois lados, **Limpar filtros**. No celular, a busca ocupa a primeira linha inteira, e a segunda reúne **Filtros (n)** e as etiquetas aplicadas, que rolam de lado, com **Limpar filtros** discreto no fim, todos na mesma altura. A busca cresce até o recuo final da caixa, e a barra sem busca perde a moldura e encolhe até o conteúdo.
-- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões dos filtros com o aspecto dos campos (superfície, borda de 1 px que se reforça ao passar o ponteiro, rótulo de 14 px e seta de 16 px em `--text-soft` que gira ao abrir), no tom suave de seleção quando abertos ou escolhidos, e une o valor escolhido, com o rótulo discreto e o valor em negrito, e o botão de remover num só controle com um fio entre as partes.
+- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio com o mesmo espaço dos dois lados, **Limpar filtros**. No celular, a primeira linha traz a busca e o botão **Filtros (n)** na mesma altura, que encolhe para o ícone e a contagem quando a barra marca `data-narrow` ou abaixo de 360 px, e a segunda, só com filtro ativo, reúne as etiquetas aplicadas, que rolam de lado, e **Limpar filtros**; sem busca, tudo fica numa só linha. A busca cresce até o recuo final da caixa, e a barra sem busca perde a moldura e encolhe até o conteúdo.
+- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões dos filtros com o aspecto dos campos (superfície, borda de 1 px que se reforça ao passar o ponteiro, rótulo de 14 px e seta de 16 px em `--text-soft` que gira ao abrir), no tom suave de seleção quando abertos ou escolhidos, e une o valor escolhido, com o rótulo discreto e o valor em negrito, e o botão de remover num só controle com um fio entre as partes, a 16 px da seta e do ×. A seta desce 1 px para alinhar ao centro óptico do texto.
 - [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável numa coluna que corta os rótulos longos com reticências, a marca da opção escolhida, que entra com uma escala curta, as contagens e o aviso de nenhuma opção.
 
 ### [ui/refine/](../../services/frontend/src/styles/ui/refine/)
@@ -615,7 +615,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/refine/index.ts) — Carrega a folha de filtros, seus grupos, as etiquetas aplicadas e o posicionamento por tela.
 - [sheet.css](../../services/frontend/src/styles/ui/refine/sheet.css) — Desenha a folha `.filters-sheet` com cabeçalho, corpo rolável e rodapé de ações, que se desenrola ao abrir e se recolhe com esmaecimento ao fechar.
 - [groups.css](../../services/frontend/src/styles/ui/refine/groups.css) — Organiza os grupos de cada filtro numa coluna que não se alarga com rótulos longos, as opções marcáveis em `.filters-choice` com a escolhida no tom suave de seleção e os campos de **Mais filtros** com rótulo visível.
-- [chips.css](../../services/frontend/src/styles/ui/refine/chips.css) — Alinha as etiquetas dos filtros aplicados e corta o valor com reticências.
+- [chips.css](../../services/frontend/src/styles/ui/refine/chips.css) — Alinha as etiquetas dos filtros aplicados, com o rótulo e o valor num só texto, e corta o valor com reticências.
 - [place.css](../../services/frontend/src/styles/ui/refine/place.css) — Esconde no computador o botão **Filtros**, as etiquetas e os grupos que já têm menu, ancora o painel **Mais filtros** ao botão e, no celular, transforma a folha numa gaveta inferior que sobe sobre um fundo esmaecido.
 
 ### [ui/account/](../../services/frontend/src/styles/ui/account/)
@@ -627,7 +627,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/settings/](../../services/frontend/src/styles/ui/settings/)
 
 - [index.ts](../../services/frontend/src/styles/ui/settings/index.ts) — Carrega o menu de configurações, a página e as linhas e o rodapé de ações.
-- [nav.css](../../services/frontend/src/styles/ui/settings/nav.css) — Organiza no menu lateral a volta, o contexto, a busca com lupa interna e os grupos, e no trilho deixa só os ícones.
+- [nav.css](../../services/frontend/src/styles/ui/settings/nav.css) — Organiza no menu lateral a volta, o contexto, a busca com lupa interna e os grupos, e no trilho deixa só os ícones. A busca é compacta: da altura das linhas do menu, com texto pequeno e lupa de 14 px.
 - [page.css](../../services/frontend/src/styles/ui/settings/page.css) — Centraliza a coluna de até 52 rem e separa as seções por fios, com as linhas de cada seção numa caixa. O fio entre seções tem o mesmo espaço acima e abaixo, sem recuo extra no fim da seção.
 - [foot.css](../../services/frontend/src/styles/ui/settings/foot.css) — Fecha a caixa de configurações com o rodapé de ações: fio superior, `--pad-box`, fundo rebaixado, a nota à esquerda e os botões à direita, empilhados no celular.
 - [row.css](../../services/frontend/src/styles/ui/settings/row.css) — Alinha o texto à esquerda e o controle à direita em cada linha, com fios entre elas, título vermelho nas ações perigosas, o formulário empilhado e, no celular, o controle abaixo do texto, exceto nas chaves.

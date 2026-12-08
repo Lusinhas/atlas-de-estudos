@@ -19,6 +19,8 @@ export interface FilterBarProps {
   keep?: string[];
 }
 
+const hintRoom = 18;
+
 export function FilterBar(props: FilterBarProps) {
   const base = new URL(props.url);
   base.pathname = props.action;
@@ -32,6 +34,7 @@ export function FilterBar(props: FilterBarProps) {
   );
   const active = !!applied.length || !!query;
   const sheet = !!props.facets.length || !!props.more;
+  const narrow = (props.placeholder ?? "").length > hintRoom;
 
   return (
     <form
@@ -41,6 +44,7 @@ export function FilterBar(props: FilterBarProps) {
       data-catalog-filter
       data-filters
       data-filter-bar={props.id}
+      data-narrow={narrow ? "" : undefined}
     >
       <div className="filters-bar">
         {props.search !== false && (

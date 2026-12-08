@@ -19,6 +19,7 @@ export function SettingsNav({ menu, path }: NavProps) {
   const current = currentLink(menu, path);
   const groups = matchLinks(menu, query);
   const back = menu.back ?? atlasBack;
+  const hint = menu.placeholder ?? "Buscar configurações";
 
   useEffect(() => setReady(true), []);
 
@@ -30,11 +31,11 @@ export function SettingsNav({ menu, path }: NavProps) {
       </a>
       {menu.context && <p className="settings-context">{menu.context}</p>}
       <label className="settings-find" hidden={!ready}>
-        <span className="visually-hidden">Buscar configurações</span>
-        <Icon name="search" size={16} />
+        <span className="visually-hidden">{hint}</span>
+        <Icon name="search" size={14} />
         <input
           type="search"
-          placeholder="Buscar configurações"
+          placeholder={hint}
           value={query}
           onChange={(event) => setQuery(event.target.value)}
         />

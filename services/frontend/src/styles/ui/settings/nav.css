@@ -36,9 +36,11 @@
 .settings-find > input {
   flex: 1;
   width: 100%;
-  min-height: 36px;
-  padding-inline-start: calc(var(--space-4) + var(--space-5));
-  font-size: var(--size-label);
+  min-height: 0;
+  height: 36px;
+  padding-inline: calc(var(--space-3) + 14px + var(--space-2)) var(--space-2);
+  box-shadow: none;
+  font-size: var(--size-small);
 }
 
 .settings-group {
@@ -50,6 +52,12 @@
   padding: var(--space-3);
   color: var(--text-faint);
   font-size: var(--size-label);
+}
+
+@media (max-width: 1023px) {
+  .settings-find > input {
+    height: 44px;
+  }
 }
 
 @container side (width < 120px) {

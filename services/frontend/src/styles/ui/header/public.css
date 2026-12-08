@@ -55,19 +55,10 @@
 
 @media (max-width: 720px) {
   .mast-public .mast-bar {
-    flex-wrap: wrap;
     gap: var(--space-2);
-    height: auto;
-    padding-block: var(--space-2);
   }
 
-  .mast-public-links {
-    order: 3;
-    flex: 1 1 100%;
-    margin-inline: calc(-1 * var(--space-2));
-    padding-inline: var(--space-2);
-  }
-
+  .mast-public-links,
   .mast-public .mast-end .button.quiet {
     display: none;
   }

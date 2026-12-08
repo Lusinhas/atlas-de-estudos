@@ -10,14 +10,16 @@
   color: var(--select-ink);
   font: var(--weight-strong) var(--size-label) / 1.2 var(--font-ui);
   text-decoration: none;
-  box-shadow: var(--depth-float);
+  box-shadow: none;
   translate: 0 calc(-100% - var(--space-4));
   transition:
     translate var(--duration-base) var(--ease-snap),
+    box-shadow var(--duration-base) var(--ease-out),
     color var(--tint-time) var(--ease-out);
 }
 
 .skip:focus-visible {
+  box-shadow: var(--depth-float);
   translate: 0;
 }
 
