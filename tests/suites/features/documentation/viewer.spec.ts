@@ -31,13 +31,31 @@ test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
   const selects = await page.locator("#swagger-ui select").evaluateAll((fields) =>
     fields.map((field) => {
       const style = getComputedStyle(field);
-      return [style.backgroundSize, style.paddingRight, style.backgroundRepeat];
+      return [
+        style.backgroundSize,
+        style.paddingRight,
+        style.backgroundRepeat,
+        style.backgroundColor,
+      ];
     }),
   );
+  const surface = await tone(page, "--surface");
   expect(selects.length).toBeGreaterThan(1);
   for (const select of selects) {
-    expect(select).toEqual(["10px 6px", "32px", "no-repeat"]);
+    expect(select).toEqual(["16px 16px", "40px", "no-repeat", surface]);
   }
+
+  await expect(operation.locator(".opblock-summary-method")).toHaveCSS(
+    "background-color",
+    await tone(page, "--sunken"),
+  );
+  await expect(operation.locator(".tab-item.active .opblock-title span")).toHaveCSS(
+    "background-color",
+    await tone(page, "--choice"),
+  );
+  const example = operation.locator(".response-col_description pre").first();
+  await expect(example).toHaveCSS("color", await tone(page, "--text"));
+  await expect(example.locator("span[style]")).toHaveCount(0);
 
   await page.emulateMedia({ forcedColors: "active" });
   const native = await page.locator("#swagger-ui select").evaluateAll((fields) =>
@@ -84,6 +102,18 @@ test("no celular, o menu da documentação fecha com Escape, toque fora e histó
   await expect(drawer).toBeHidden();
   await expect(toggle).toBeVisible();
 });
+
+function tone(page: Page, token: string) {
+  return page.evaluate((name) => {
+    const probe = document.createElement("i");
+    probe.style.color = `var(${name})`;
+    document.body.append(probe);
+    const color = getComputedStyle(probe).color;
+    probe.remove();
+
+    return color;
+  }, token);
+}
 
 async function tapBeside(page: Page, drawer: Locator) {
   const edge = await drawer.boundingBox();

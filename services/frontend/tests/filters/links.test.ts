@@ -71,4 +71,5 @@ test("limpa a busca e os filtros conhecidos e mantém o resto da consulta", () =
   const url = page("?busca=x&area=matematica&ordem=recentes&pagina=2");
 
   expect(cleared(url, ["area"])).toBe("/aulas?ordem=recentes");
+  expect(cleared(url, ["area"], ["busca"])).toBe("/aulas?busca=x&ordem=recentes");
 });

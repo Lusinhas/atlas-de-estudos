@@ -14,10 +14,6 @@
   font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
 }
 
-#swagger-ui .opblock .tab-header .tab-item .opblock-title span::after {
-  background: var(--method);
-}
-
 #swagger-ui .opblock .opblock-description-wrapper p,
 #swagger-ui .opblock .renderedMarkdown p {
   color: var(--text-soft);
@@ -67,4 +63,22 @@
 
 #swagger-ui .parameter__type {
   color: var(--blue-300);
+}
+
+#swagger-ui .opblock .tab-header .tab-item {
+  padding: 0;
+}
+
+#swagger-ui .opblock .tab-header .tab-item.active .opblock-title span {
+  display: inline-block;
+  padding: 2px var(--space-2);
+  border: 1px solid var(--choice-line);
+  border-radius: var(--radius-s);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+#swagger-ui .opblock .tab-header .tab-item .opblock-title span::after {
+  display: none;
 }

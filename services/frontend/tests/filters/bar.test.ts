@@ -125,6 +125,22 @@ test("sem campo de busca, a barra traz só os filtros e preserva a busca da pág
   expect(html).not.toContain("filters-search");
   expect(html).toContain('type="hidden" name="busca" value="funcao"');
   expect(html).toContain("Área: <strong>Matemática</strong>");
+  expect(html).toMatch(
+    /filters-clear" href="\/aulas\?busca=funcao" data-clear="active"/,
+  );
+});
+
+test("sem campo de busca, o termo da página não liga Limpar filtros", () => {
+  const html = render("?busca=funcao", {
+    search: false,
+    placeholder: undefined,
+    keep: ["busca"],
+  });
+
+  expect(html).toMatch(
+    /filters-clear" href="\/aulas\?busca=funcao" data-clear="empty"/,
+  );
+  expect(html).not.toContain("filters-reset");
 });
 
 test("escreve cada etiqueta com dois-pontos e encolhe o botão do celular", () => {

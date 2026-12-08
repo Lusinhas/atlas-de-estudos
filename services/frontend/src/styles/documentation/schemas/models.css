@@ -36,6 +36,11 @@
   background: var(--raised);
 }
 
+#swagger-ui section.models .models-control:focus:not(:focus-visible),
+#swagger-ui .model-box-control:focus:not(:focus-visible) {
+  outline: none;
+}
+
 #swagger-ui section.models > .no-margin {
   padding: 0;
 }

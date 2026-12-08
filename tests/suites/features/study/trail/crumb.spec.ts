@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 
 const sections = [routes.biblioteca, routes.treinos, routes.estrategias];
@@ -25,7 +25,7 @@ test("o caminho do estudo segue o endereço e usa o título de cada página", as
     await page.goto(path);
     const title = (await page.getByRole("heading", { level: 1 }).textContent()) ?? "";
     const trail = page.getByRole("navigation", { name: "Caminho da página" });
-    const steps = trail.getByRole("link");
+    const steps = trail.getByRole("link", { includeHidden: true });
 
     await expect(trail.locator(":scope > :last-child")).toHaveText(title);
     await expect(trail.locator(":scope > :last-child")).toHaveAttribute(
@@ -33,6 +33,9 @@ test("o caminho do estudo segue o endereço e usa o título de cada página", as
       "page",
     );
     await expect(steps).toHaveCount(path.split("/").length - 1);
+    if ((page.viewportSize()?.width ?? 1440) <= 720) {
+      await expectBack(trail, path);
+    }
     titles.set(path, title);
     links.push(
       ...(await steps.evaluateAll((items) =>
@@ -45,3 +48,17 @@ test("o caminho do estudo segue o endereço e usa o título de cada página", as
     expect(href === "/" ? "Início" : titles.get(href), href).toBe(label);
   }
 });
+
+async function expectBack(trail: Locator, path: string) {
+  const back = trail.getByRole("link");
+  const parent = path.split("/").slice(0, -1).join("/") || "/";
+
+  await expect(back).toHaveCount(1);
+  await expect(back).toHaveAttribute("href", parent);
+  await expect(trail.locator('[aria-current="page"]')).toBeHidden();
+  const box = await back.evaluate((link) => ({
+    height: Math.round(link.getBoundingClientRect().height),
+    whole: link.scrollWidth <= link.clientWidth,
+  }));
+  expect(box).toEqual({ height: 44, whole: true });
+}

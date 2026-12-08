@@ -13,6 +13,11 @@ test("a busca e as linhas do menu de configurações dividem as mesmas colunas",
   await page.goto(`${site.origin}/admin/transferir`);
   if (hasTouch) {
     await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
+    await page
+      .locator("#secoes")
+      .evaluate((drawer) =>
+        Promise.allSettled(drawer.getAnimations().map((motion) => motion.finished)),
+      );
   }
 
   const nav = page.locator("#secoes .settings-nav");

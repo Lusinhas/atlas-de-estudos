@@ -1,6 +1,9 @@
 import type { Api } from "~/application/routing";
 import { session } from "~/features/identity/session/model";
 import { destination, homeEntry } from "~/features/identity/session/navigation";
+import { readerPath } from "~/features/notebook/worker/policy";
+
+const teamCookie = /(?:^|;\s*)atlas_admin_session=/;
 
 export async function authorize(url: URL, api: Api) {
   const response = await api("/api/student/session");
@@ -43,6 +46,25 @@ export async function authorize(url: URL, api: Api) {
   }
 
   return { student, landing: accountEntry(url) };
+}
+
+export async function editorialTeam(request: Request, api: Api, student?: string) {
+  const path = new URL(request.url).pathname;
+  const editorial = /^\/admin(?:\/|$)/.test(path);
+  const cookie = request.headers.get("cookie") ?? "";
+
+  if (student || editorial || path === readerPath || !teamCookie.test(cookie)) {
+    return undefined;
+  }
+
+  try {
+    const response = await api("/api/admin/me");
+    const body = response.ok ? await response.json() : null;
+
+    return body ? body.admin?.username || "Conta editorial" : undefined;
+  } catch {
+    return undefined;
+  }
 }
 
 export function accountEntry(url: URL) {

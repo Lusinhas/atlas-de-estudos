@@ -3,9 +3,12 @@
 #swagger-ui textarea {
   border: 1px solid var(--control-line);
   border-radius: var(--radius-m);
-  background-color: var(--sunken);
+  background-color: var(--surface);
   color: var(--text);
-  box-shadow: none;
+  box-shadow: inset 0 1px 2px var(--well-shadow);
+  transition:
+    border-color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 #swagger-ui select,
@@ -17,23 +20,37 @@
 }
 
 #swagger-ui select {
-  padding: 0 var(--space-8) 0 var(--space-3);
+  padding: 0 var(--space-10) 0 var(--space-3);
   background-image: var(--chevron);
-  background-position: right var(--space-3) center;
+  background-position: right var(--space-3) top calc(50% + 1px);
   background-repeat: no-repeat;
-  background-size: 10px 6px;
+  background-size: 16px 16px;
+  text-overflow: ellipsis;
+  cursor: pointer;
 }
 
 #swagger-ui .filter-container .operation-filter-input {
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 0 var(--space-4);
+  padding: 0 var(--space-3);
 }
 
 #swagger-ui .filter-container .operation-filter-input::placeholder {
   color: var(--text-faint);
   opacity: 1;
+}
+
+#swagger-ui select:hover,
+#swagger-ui input:not([type="checkbox"]):hover,
+#swagger-ui textarea:hover {
+  border-color: var(--text-faint);
+}
+
+#swagger-ui select:focus,
+#swagger-ui input:not([type="checkbox"]):focus,
+#swagger-ui textarea:focus {
+  border-color: var(--accent);
 }
 
 @media (forced-colors: active) {

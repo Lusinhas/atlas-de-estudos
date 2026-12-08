@@ -27,10 +27,11 @@ export function FilterBar(props: FilterBarProps) {
   const filters = props.facets.filter(({ align }) => align !== "end");
   const described = [...filters, ...(props.extras ?? [])];
   const applied = appliedFilters(base, described);
-  const query = base.searchParams.get("busca") ?? "";
+  const query = props.search === false ? "" : (base.searchParams.get("busca") ?? "");
   const reset = cleared(
     base,
     described.map(({ name }) => name),
+    props.keep,
   );
   const active = !!applied.length || !!query;
   const sheet = !!props.facets.length || !!props.more;

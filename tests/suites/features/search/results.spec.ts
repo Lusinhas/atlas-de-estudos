@@ -51,12 +51,16 @@ test("o filtro de tipo separa os resultados e conserva o termo", async ({ page }
     { text: "Aulas1", href: "/busca?busca=de&tipo=aulas" },
     { text: "Questões1", href: "/busca?busca=de&tipo=questoes" },
   ]);
+  const clear = filters.getByRole("link", { name: "Limpar filtros" });
+  await expect(clear).toHaveCount(0);
 
   await page.goto("/busca?busca=de&tipo=questoes");
   await expect(main.getByRole("status")).toHaveText("Mostrando 1 resultado para “de”.");
   await expect(main.getByRole("heading", { name: "Aulas", level: 2 })).toHaveCount(0);
   const remove = main.locator('a[aria-label^="Remover filtro Tipo"]').first();
   await expect(remove).toHaveAttribute("href", "/busca?busca=de");
+  await expect(clear).toHaveCount(1);
+  await expect(clear).toHaveAttribute("href", "/busca?busca=de");
   await expect(main.locator('[data-filter-key="open:tipo"]')).toContainText("Questões");
   await expect(page.locator("#busca-global input[name=busca]")).toHaveValue("de");
 });

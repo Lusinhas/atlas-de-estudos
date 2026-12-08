@@ -1,5 +1,4 @@
 #swagger-ui .opblock {
-  --method: var(--blue-300);
   margin: 0;
   border: 0;
   border-radius: 0;
@@ -9,30 +8,6 @@
 
 #swagger-ui .operation-tag-content > span + span > .opblock {
   border-top: 1px solid var(--line);
-}
-
-#swagger-ui .opblock.opblock-get {
-  --method: var(--info);
-}
-
-#swagger-ui .opblock.opblock-post {
-  --method: var(--success);
-}
-
-#swagger-ui .opblock.opblock-put {
-  --method: var(--warning);
-}
-
-#swagger-ui .opblock.opblock-delete {
-  --method: var(--danger);
-}
-
-#swagger-ui .opblock.opblock-patch {
-  --method: var(--area-training);
-}
-
-#swagger-ui .opblock.opblock-deprecated {
-  --method: var(--text-disabled);
 }
 
 #swagger-ui .opblock .opblock-summary {
@@ -73,15 +48,24 @@
   border-radius: var(--radius-s);
 }
 
+#swagger-ui .opblock .opblock-summary-control:focus:not(:focus-visible) {
+  outline: none;
+}
+
 #swagger-ui .opblock .opblock-summary-method {
   min-width: 4.25rem;
-  padding: 6px var(--space-2);
+  padding: 4px var(--space-2);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
-  background: var(--method);
-  color: var(--canvas);
-  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
+  background: var(--sunken);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1.2 var(--font-ui);
   text-align: center;
   text-shadow: none;
+}
+
+#swagger-ui .opblock.opblock-deprecated .opblock-summary-method {
+  color: var(--text-disabled);
 }
 
 #swagger-ui .opblock .opblock-summary-path,

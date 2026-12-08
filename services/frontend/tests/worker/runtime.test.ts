@@ -193,7 +193,7 @@ test("o SSR distingue conexão, leitura e renderização sem registrar a exceç�
     expect(response.headers.get("content-security-policy")).toContain("object-src");
     expect(response.headers.get("cache-control")).toBe("no-store");
     expect(await response.text()).toMatch(
-      /class="crumb"[^>]*>.*?href="\/aulas">Biblioteca/u,
+      /class="crumb"[^>]*>.*?href="\/aulas"[^>]*>(?:<svg.*?<\/svg>)?Biblioteca/u,
     );
     expectIncident(response, category);
   }

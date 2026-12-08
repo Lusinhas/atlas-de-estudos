@@ -16,8 +16,20 @@ export interface Snapshot {
     editorial: boolean;
     registrationOpen?: boolean;
   };
+  team?: string;
   menu?: "collapsed";
 }
+
+const entities = [
+  "lesson",
+  "course",
+  "track",
+  "essay",
+  "model",
+  "exam",
+  "reference",
+  "activity",
+];
 
 const titles: Record<string, string> = {
   simulados: "Simulados",
@@ -31,6 +43,7 @@ const specific: Record<string, string> = {
   "/caderno/erros": "Caderno de erros",
   "/caderno/revisao": "Revisão espaçada",
   "/caderno/sem-rede": "Estudar sem rede",
+  "/caderno/sincronizacao": "Sincronização",
   [readerPath]: "Leitura sem rede",
   "/redacoes/modelos": "Modelos de redação",
   "/redacoes/repertorios": "Repertórios de redação",
@@ -59,21 +72,30 @@ function routeTitle(url: URL, data: unknown, site: Site) {
   const fallback = segment.charAt(0).toUpperCase() + segment.slice(1);
   const item =
     data && typeof data === "object" ? (data as Record<string, unknown>) : {};
-  const keys = ["lesson", "course", "track", "essay", "model", "exam"];
-  const entity = keys
-    .map((key) => item[key] as { title?: string } | undefined)
-    .find((row) => typeof row?.title === "string" && row.title);
   const entry = url.pathname === "/entrar" ? `Entrar no ${site.shortName}` : undefined;
 
   return (
     questionTitle(url, item) ||
-    entity?.title ||
+    entityName(item) ||
     entry ||
     specific[url.pathname] ||
     sectionNames[`/${segment}`] ||
     titles[segment] ||
     fallback
   );
+}
+
+function entityName(item: Record<string, unknown>) {
+  for (const key of entities) {
+    const row = item[key] as { title?: unknown; name?: unknown } | undefined;
+    const name = typeof row?.title === "string" && row.title ? row.title : row?.name;
+
+    if (typeof name === "string" && name) {
+      return name;
+    }
+  }
+
+  return undefined;
 }
 
 function questionTitle(url: URL, item: Record<string, unknown>) {
