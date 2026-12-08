@@ -43,7 +43,7 @@ Para montar os avisos, a compilação lê os pacotes instalados. Quando falta um
 O backend é o programa que atende a API. O comando abaixo, rodado na raiz do projeto, compila o backend e cria a pasta de avisos `services/backend/build/notices/`:
 
 ```sh
-make build-backend
+make build PART=backend
 ```
 
 Ao redistribuir o JavaScript e o WebAssembly compilados do backend, inclua essa pasta. Ela também acompanha o pacote gerado pelo GitHub Actions e fica fora dos módulos que o backend executa.
@@ -54,7 +54,7 @@ Ao redistribuir o JavaScript e o WebAssembly compilados do backend, inclua essa 
 | `THIRD_PARTY_NOTICES.txt` | As licenças e atribuições das bibliotecas Rust compiladas no backend, incluindo `passkey-auth`. |
 | `rust/` | Os avisos da biblioteca padrão do Rust. |
 
-O gerador usa as versões registradas em `services/backend/Cargo.lock` e lê os avisos da biblioteca padrão no componente `rust-docs`, instalado por `make install-worker`. A biblioteca Utoipa é usada só na compilação. O metaesquema OpenAPI usado nos testes mantém a própria atribuição e licença.
+O gerador usa as versões registradas em `services/backend/Cargo.lock` e lê os avisos da biblioteca padrão no componente `rust-docs`, instalado por `make install PART=worker`. A biblioteca Utoipa é usada só na compilação. O metaesquema OpenAPI usado nos testes mantém a própria atribuição e licença.
 
 | Backend | O que consultar |
 | --- | --- |

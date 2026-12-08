@@ -14,7 +14,7 @@ runs:
         path: services
     - if: inputs.installation == 'tests'
       shell: bash
-      run: make install-bun
+      run: make install PART=bun
     - if: inputs.installation == 'release'
       shell: bash
       run: |

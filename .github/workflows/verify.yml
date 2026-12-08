@@ -25,7 +25,7 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/bun
       - uses: ./.github/actions/rust
-      - run: make install-bun
+      - run: make install PART=bun
       - name: Reaproveitar o arquivo oficial do cargo-deny
         uses: actions/cache@v6.1.0
         with:
@@ -50,14 +50,14 @@ jobs:
           printf '%s  cargo-deny.tgz\n' "$CARGO_DENY_SHA256" | sha256sum -c
           tar -xzOf cargo-deny.tgz --wildcards '*/cargo-deny' > atlas-bin/cargo-deny
           chmod +x atlas-bin/{cargo-audit,cargo-deny,actionlint}
-      - run: make check-workflows check audit
+      - run: make check PART="workflows tree space docs rust deny ts audit"
       - name: Comparar com as revisões históricas
         env:
           GH_TOKEN: ${{ github.token }}
           GIT_CONFIG_COUNT: '1'
           GIT_CONFIG_KEY_0: credential.helper
           GIT_CONFIG_VALUE_0: '!gh auth git-credential'
-        run: make check-origin
+        run: make check PART=origin
 
   native:
     name: Compilação dos testes da API
@@ -111,7 +111,7 @@ jobs:
           CARGO_INSTALL_ROOT: ${{ runner.temp }}/worker-tools
           CARGO_PROFILE_DEV_DEBUG: '0'
         run: |
-          make install-worker
+          make install PART=worker
           echo "$CARGO_INSTALL_ROOT/bin" >> "$GITHUB_PATH"
       - name: Reaproveitar apenas as fontes OFL
         uses: actions/cache@v6.1.0
@@ -170,9 +170,9 @@ jobs:
           cargo-nextest nextest run --archive-file "$RUNNER_TEMP/api.tar.zst" \
             --workspace-remap "$PWD"
       - name: Testar o frontend e os comandos de publicação
-        run: make test-frontend test-operations
+        run: make test PART="frontend operations"
       - name: Recuperar um acervo em outro banco e bucket
-        run: make PREBUILT=1 test-recovery
+        run: make PREBUILT=1 test PART=recovery
 
   browser-tools:
     name: Preparação do Chromium

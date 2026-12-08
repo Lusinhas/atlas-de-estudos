@@ -106,7 +106,7 @@ Na primeira compilação, o Atlas baixa as fontes Instrument Sans e Schibsted Gr
 Depois da primeira compilação, você pode compilar sem internet:
 
 ```sh
-ATLAS_ASSET_OFFLINE=1 make build-frontend
+ATLAS_ASSET_OFFLINE=1 make build PART=frontend
 ```
 
 O comando usa só os arquivos já baixados, das fontes e dos avisos de licença, e confere cada um antes de usar.
