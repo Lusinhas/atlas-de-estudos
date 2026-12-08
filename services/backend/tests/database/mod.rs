@@ -3,4 +3,5 @@
 mod catalog;
 mod curriculum;
 mod enrollment;
+mod notebook;
 mod storage;

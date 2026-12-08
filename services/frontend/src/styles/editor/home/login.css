@@ -1,9 +1,0 @@
-.editor-login-board {
-  max-width: 48rem;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .editor-login-board {
-    animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
-  }
-}

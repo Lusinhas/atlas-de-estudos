@@ -1,37 +1,17 @@
-import { openChannel } from "~/features/identity/access";
-import { scoped } from "~/features/identity/session/scope";
-import { profile } from "./state";
-
-const name = "atlas-notebook-owner";
+import { account } from "./state";
 
 export async function activeOwner() {
-  return (await profile()).owner;
-}
-
-export function announceOwner(owner: string) {
-  const channel = openChannel(scoped(name));
-  if (channel) {
-    channel.postMessage(owner);
-    channel.close();
-  } else {
-    window.dispatchEvent(new CustomEvent(name, { detail: owner }));
-  }
+  return owner();
 }
 
 export function onOwnerChange(listener: (owner: string) => void) {
-  const channel = openChannel(scoped(name));
-  if (channel) {
-    channel.onmessage = (event) => {
-      if (typeof event.data === "string") {
-        listener(event.data);
-      }
-    };
+  const notify = () => listener(owner());
 
-    return () => channel.close();
-  }
+  window.addEventListener("atlas-session", notify);
 
-  const handler = (event: Event) => listener((event as CustomEvent<string>).detail);
-  window.addEventListener(name, handler);
+  return () => window.removeEventListener("atlas-session", notify);
+}
 
-  return () => window.removeEventListener(name, handler);
+function owner() {
+  return account() ?? "offline";
 }

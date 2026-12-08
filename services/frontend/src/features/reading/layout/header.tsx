@@ -1,54 +1,64 @@
+import type { ReactNode } from "react";
 import type { Reading } from "~/features/reading/publication";
-import { kinds } from "~/features/study/course";
-import { Facts } from "~/features/study/layout";
-import { courseLink, lessonTrail } from "~/features/study/routing";
-import { Icon, PageHeader } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
 
-export function ReaderHeader({ data, strategy }: { data: Reading; strategy: boolean }) {
+interface Props {
+  data: Reading;
+  tools: ReactNode;
+  steps: ReactNode;
+}
+
+type Fact = [term: string, value: string];
+
+export function ReaderHeader({ data, tools, steps }: Props) {
   const { lesson } = data;
+  const context = contextLabel(data);
+  const items = facts(data);
 
   return (
-    <div className="st-readerhead">
-      <Crumb trail={[...lessonTrail(lesson), { label: lesson.title }]} />
-      <PageHeader
-        area={strategy ? "training" : "study"}
-        eyebrow={lesson.module?.title}
-        title={lesson.title}
-        description={lesson.subtitle}
-      >
-        <Details data={data} strategy={strategy} />
-      </PageHeader>
-    </div>
+    <header className="sheet st-headbox">
+      {context && <p className="st-context">{context}</p>}
+      {tools}
+      <h1>{lesson.title}</h1>
+      {lesson.subtitle && <p className="st-subtitle">{lesson.subtitle}</p>}
+      {items.length > 0 && (
+        <dl className="facts st-headbox-facts">
+          {items.map(([term, value]) => (
+            <div key={term}>
+              <dt>{term}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {steps}
+    </header>
   );
 }
 
-interface DetailsProps {
-  data: Reading;
-  strategy: boolean;
+function contextLabel({ lesson }: Reading) {
+  const module = lesson.module?.title?.trim();
+  const repeated = [lesson.title, lesson.course?.title].includes(module);
+
+  return module && !repeated ? module : undefined;
 }
 
-function Details({ data: { lesson, stage }, strategy }: DetailsProps) {
-  const kind = kinds[lesson.kind ?? "base"] ?? kinds.base;
-  const facts = [strategy ? "Estratégia de prova" : kind];
-  const base = courseLink(lesson.course?.slug ?? "");
+function facts({ lesson, stage, study }: Reading) {
+  const items: Fact[] = [];
+  const strategy = lesson.course?.slug === "estrategias-de-prova";
 
-  if (lesson.readingMinutes > 0) {
-    facts.push(`${lesson.readingMinutes} min de leitura`);
+  if (stage) {
+    items.push([`Etapa ${stage.position + 1}`, stage.title]);
   }
 
-  return (
-    <div className="st-meta">
-      {stage && (
-        <a
-          className="tag area"
-          href={`${base}?etapa=${stage.slug}#etapa-${stage.slug}`}
-        >
-          <Icon name="track" size={16} />
-          Etapa {stage.position + 1} · {stage.title}
-        </a>
-      )}
-      <Facts items={facts} />
-    </div>
-  );
+  if (lesson.readingMinutes > 0) {
+    items.push(["Leitura", `${lesson.readingMinutes} min`]);
+  }
+
+  if (study.coursePosition && study.courseTotal) {
+    const kind = strategy ? "Estratégia" : "Aula";
+
+    items.push([kind, `${study.coursePosition} de ${study.courseTotal}`]);
+  }
+
+  return items;
 }

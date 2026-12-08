@@ -72,9 +72,13 @@ export async function probe(
     result.lesson = "failed";
     const path = await measure("lesson", () => openLesson(page, access));
     result.lesson = "ok";
-    result.notebook = "failed";
-    await measure("notebook", () => notebook(page, access, path));
-    result.notebook = "ok";
+
+    if (identity.signedIn) {
+      result.notebook = "failed";
+      await measure("notebook", () => notebook(page, access, path));
+      result.notebook = "ok";
+    }
+
     result.status = "ok";
   } catch {
     result.status = "failed";

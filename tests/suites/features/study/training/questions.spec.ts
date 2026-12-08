@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { enrol } from "~/features/study/support/student";
 import { exam, question } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
@@ -22,13 +23,18 @@ test("a questão do treino mantém o título legível e a conclusão reversível
         `)
         .bind(question, title),
     ]);
+    await enrol(page, site);
     await page.goto(new URL("/treinos/matematica", site.origin).href);
 
     const name = page.getByText(title, { exact: true });
     const row = page.getByRole("listitem").filter({ has: name });
-    const solve = row.getByRole("link", { name: "Resolver" });
-    const complete = row.getByRole("button", { name: /^Concluir:/ });
-    await expect(row.getByText("Unesp 2025 · Questão 83")).toBeVisible();
+    const solve = row.getByRole("link", { name: title });
+    const complete = row.getByRole("checkbox", { name: /^Concluir: Resolver/ });
+    await expect(row.locator(".meta > span")).toHaveText([
+      "Questão",
+      "Unesp 2025",
+      "nº 83",
+    ]);
     await expect(name).toBeVisible();
     expect(
       await name.evaluate(
@@ -38,15 +44,16 @@ test("a questão do treino mantém o título legível e a conclusão reversível
       ),
     ).toBe(true);
 
-    await solve.focus();
+    await complete.focus();
     await page.keyboard.press("Tab");
+    await expect(solve).toBeFocused();
+    await page.keyboard.press("Shift+Tab");
     await expect(complete).toBeFocused();
     await complete.press("Space");
-    const completed = row.getByRole("button", { name: /^Concluída:/ });
-    await expect(completed).toHaveAttribute("aria-pressed", "true");
+    await expect(complete).toBeChecked();
     await page.reload();
-    await completed.click();
-    await expect(complete).toHaveAttribute("aria-pressed", "false");
+    await complete.click();
+    await expect(complete).not.toBeChecked();
     await solve.focus();
     await solve.press("Enter");
     await expect(page).toHaveURL(new URL(`/questoes/${question}`, site.origin).href);

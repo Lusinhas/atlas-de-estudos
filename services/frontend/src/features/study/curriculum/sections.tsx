@@ -8,9 +8,17 @@ interface StagesProps {
   course: string;
   stages: Stage[];
   active: string | null;
+  completed?: Set<string>;
 }
 
-export function Stages({ course, stages, active }: StagesProps) {
+interface ComplementsProps {
+  course: string;
+  lessons: Lesson[];
+  staged: boolean;
+  completed?: Set<string>;
+}
+
+export function Stages({ course, stages, active, completed }: StagesProps) {
   if (!stages.length) {
     return null;
   }
@@ -30,19 +38,14 @@ export function Stages({ course, stages, active }: StagesProps) {
           open={stage.id === open.id}
           lessons={stage.lessons ?? []}
           train={stage.trackSlug}
+          completed={completed}
         />
       ))}
     </Panel>
   );
 }
 
-interface ComplementsProps {
-  course: string;
-  lessons: Lesson[];
-  staged: boolean;
-}
-
-export function Complements({ course, lessons, staged }: ComplementsProps) {
+export function Complements({ course, lessons, staged, completed }: ComplementsProps) {
   if (!lessons.length) {
     return staged ? null : <Vacant />;
   }
@@ -60,6 +63,7 @@ export function Complements({ course, lessons, staged }: ComplementsProps) {
           slug={list[0].module?.slug ?? "unidade"}
           title={name}
           open={!staged && index === 0}
+          completed={completed}
         />
       ))}
     </Panel>

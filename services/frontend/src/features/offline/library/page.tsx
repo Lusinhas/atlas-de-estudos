@@ -1,15 +1,17 @@
-import { useState } from "react";
-import { Layout } from "~/features/notebook/layout";
+import { useEffect, useState } from "react";
+import { Box, Frame } from "~/features/notebook/layout";
 import { type Choice, readCatalog } from "~/features/offline";
-import { Icon, Toast } from "~/ui/elements";
+import { ButtonLink, Icon, Toast } from "~/ui/elements";
 import { Picker } from "./picker";
 import { Saved } from "./saved";
 import { type Downloads, useDownloads } from "./state";
 
-export function Offline({ initial }: { initial: Choice[] | null }) {
+type Props = { initial: Choice[] | null; lesson?: string | null; guest: boolean };
+
+export function Offline({ initial, lesson, guest }: Props) {
   const [choices, setChoices] = useState(initial);
   const [retrying, setRetrying] = useState(false);
-  const downloads = useDownloads(choices ?? []);
+  const downloads = useDownloads(choices ?? [], lesson);
 
   async function retry() {
     setRetrying(true);
@@ -21,36 +23,31 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
     setRetrying(false);
   }
 
-  const catalog = (
-    <section className="nb-side nb-picker" aria-labelledby="nb-picker-title">
-      <h2 id="nb-picker-title" className="nb-side-title">
-        Baixar um conjunto
-      </h2>
-      <Catalog
-        choices={choices}
-        retrying={retrying}
-        retry={retry}
-        downloads={downloads}
-      />
-    </section>
-  );
-
   return (
-    <Layout path="/caderno/sem-rede" rail={catalog}>
+    <Frame path="/caderno/sem-rede" guest={guest}>
+      <Support />
+      <Box id="nb-picker-title" title="Baixar um conjunto" className="nb-picker">
+        <Catalog
+          choices={choices}
+          retrying={retrying}
+          retry={retry}
+          downloads={downloads}
+        />
+      </Box>
       <Saved downloads={downloads} />
       <Toast {...downloads.task.notice} />
-    </Layout>
+    </Frame>
   );
 }
 
-type Props = {
+type CatalogProps = {
   choices: Choice[] | null;
   retrying: boolean;
   retry: () => void;
   downloads: Downloads;
 };
 
-function Catalog({ choices, retrying, retry, downloads }: Props) {
+function Catalog({ choices, retrying, retry, downloads }: CatalogProps) {
   if (choices === null) {
     return (
       <div className="nb-picker-state">
@@ -66,12 +63,42 @@ function Catalog({ choices, retrying, retry, downloads }: Props) {
   }
 
   if (!choices.length) {
-    return (
-      <p role="status" className="nb-picker-state">
-        Nenhum conjunto está disponível para baixar.
-      </p>
-    );
+    return <Unavailable />;
   }
 
   return <Picker choices={choices} downloads={downloads} />;
+}
+
+function Support() {
+  const [supported, setSupported] = useState(true);
+
+  useEffect(() => {
+    setSupported("serviceWorker" in navigator && "caches" in window);
+  }, []);
+
+  return supported ? null : (
+    <p role="status" className="notice warning">
+      Este navegador não guarda aulas para estudar sem rede. Abra o Atlas em um
+      navegador atualizado para baixar um conjunto.
+    </p>
+  );
+}
+
+function Unavailable() {
+  return (
+    <div className="nb-empty" role="status">
+      <span className="nb-empty-mark" aria-hidden="true">
+        <Icon name="download" size={24} />
+      </span>
+      <h3>Nenhuma aula está pronta para baixar</h3>
+      <p>
+        Uma aula entra nesta lista quando tem cinco questões revisadas com resolução.
+        Enquanto isso, estude as aulas online.
+      </p>
+      <ButtonLink primary href="/aulas">
+        <Icon name="lesson" size={16} />
+        Explorar aulas
+      </ButtonLink>
+    </div>
+  );
 }

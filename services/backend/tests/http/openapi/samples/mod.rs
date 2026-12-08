@@ -1,4 +1,5 @@
 mod assessment;
+mod facets;
 mod listing;
 mod media;
 
@@ -7,6 +8,7 @@ use serde_json::{Value, json};
 
 pub(super) fn verify(site: &Site, doc: &Value) {
     listing::verify(site, doc);
+    facets::verify(site, doc);
     assessment::verify(site, doc);
     media::verify(site, doc);
 }

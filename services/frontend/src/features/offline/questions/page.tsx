@@ -26,7 +26,7 @@ export function Exercise({ item, images }: { item: Question; images: Gallery }) 
       <div className="nb-exercise-body">
         {Array.isArray(item.context) && item.context.length > 0 && (
           <details className="nb-support disclosure" open>
-            <PanelSummary className="press-feedback">
+            <PanelSummary>
               Material de apoio <Icon name="down" size={16} />
             </PanelSummary>
             <div className="disclosure-content">

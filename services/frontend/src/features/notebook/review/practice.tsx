@@ -34,7 +34,7 @@ export function Practice({ attempt }: { attempt: Attempt }) {
       {attempt.subjectSlug && !next && (
         <button
           type="button"
-          className="button small"
+          className="button small quiet"
           disabled={task.busy}
           onClick={() => task.run(search)}
         >
@@ -43,18 +43,18 @@ export function Practice({ attempt }: { attempt: Attempt }) {
         </button>
       )}
       {next && (
-        <a ref={found} className="button small primary" href={next}>
+        <a ref={found} className="button small" href={next}>
           Resolver questão do mesmo assunto
           <Icon name="arrow" size={16} />
         </a>
       )}
       <button
         type="button"
-        className="button small"
+        className="button small quiet"
         disabled={task.busy}
         onClick={() => task.run(schedule, "Revisão agendada.")}
       >
-        <Icon name="history" size={16} />
+        <Icon name="calendar" size={16} />
         Agendar revisão espaçada
       </button>
       <Toast {...task.notice} />

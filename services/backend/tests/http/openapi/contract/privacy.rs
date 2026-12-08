@@ -29,6 +29,7 @@ pub(super) fn components(doc: &Value) {
     for private in [
         "/api/admin",
         "/api/vault",
+        "/api/notebook",
         "/api/sync",
         "/api/student",
         "atlas_admin_session",

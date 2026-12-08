@@ -1,73 +1,83 @@
 import type { Exam } from "~/features/exams/booklet";
 import { Row, range } from "~/features/practice/layout";
-import type { Institution, Listing } from "~/features/practice/transport";
+import type { Catalog, Listing } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
 import {
-  Banner,
-  caption,
+  bookletName,
   examLink,
+  examTitle,
   Frame,
   formatCount,
+  Head,
   Pages,
   SectionTitle,
 } from "~/ui/practice";
+import { boards } from "./facets";
 import { Filters } from "./filters";
 
 interface Props {
   url: URL;
   listing: Listing<Exam>;
-  boards: { items: Institution[] };
+  catalog?: Catalog | null;
+  sample?: Listing<Exam> | null;
 }
 
-export function Exams({ url, listing, boards }: Props) {
+export function Exams({ url, listing, catalog, sample }: Props) {
+  const count = boards(catalog).length;
+  const found = amount(listing.total);
+
   return (
-    <Frame label="Provas">
-      <Banner
+    <Frame>
+      <Head
         title="Arquivo de provas"
-        art="exams.webp"
-        eyebrow="Vestibulares"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
-      >
-        <div className="actions">
-          <a className="button" href="/simulados">
-            Explorar simulados <Icon name="arrow" size={16} />
+        meta={[count && `Bancas: ${formatCount(count)}`]}
+        actions={
+          <a className="button primary" href="/simulados">
+            <Icon name="clock" size={16} />
+            Montar simulado
           </a>
-        </div>
-      </Banner>
-      <Filters url={url} boards={boards.items} />
-      <Results url={url} listing={listing} />
+        }
+      />
+      <Filters url={url} catalog={catalog} sample={sample} total={found} />
+      <Results url={url} listing={listing} found={found} />
     </Frame>
   );
 }
 
-function Results({ url, listing }: { url: URL; listing: Listing<Exam> }) {
-  const total = listing.total;
+interface ResultsProps {
+  url: URL;
+  listing: Listing<Exam>;
+  found: string;
+}
 
+function Results({ url, listing, found }: ResultsProps) {
   return (
     <section className="pr-panel" data-catalog-results tabIndex={-1}>
-      <SectionTitle detail={range(listing)}>
-        {formatCount(total)} {total === 1 ? "caderno" : "cadernos"}
-      </SectionTitle>
+      <SectionTitle detail={range(listing)}>{found}</SectionTitle>
       <ul aria-label="Cadernos de prova" className="pr-list">
         {listing.items.map((exam) => (
           <Row
             key={exam.id}
             href={examLink(exam)}
-            title={caption(exam.booklet) || exam.title}
+            title={examTitle(exam)}
             action="Abrir caderno"
-            facts={[exam.institution.shortName, exam.year, exam.phase, size(exam)]}
+            facts={[bookletName(exam), exam.phase, size(exam)]}
           />
         ))}
       </ul>
       {!listing.items.length && (
         <p className="pr-catalog-notice" role="status">
-          <Icon name="search" size={32} />
-          Nenhum caderno encontrado para essa seleção.
+          Nenhuma prova encontrada para essa seleção.
         </p>
       )}
       <Pages url={url} {...listing} />
     </section>
   );
+}
+
+function amount(total: number) {
+  return `${formatCount(total)} ${total === 1 ? "prova" : "provas"}`;
 }
 
 function size({ questionCount = 0 }: Exam) {

@@ -12,7 +12,10 @@ test("propostas e modelos usam a linha de resultado dos outros catálogos", asyn
 
   for (const [path, action] of rows) {
     await page.goto(path);
-    const row = page.locator("[data-catalog-results] .pr-row").first();
+    const row = page
+      .locator("[data-catalog-results] .pr-row")
+      .filter({ hasText: action })
+      .first();
     const key = row.locator(".pr-row-action");
     await expect(key).toHaveText(action);
     expect(await typography(key)).toBe(reference);

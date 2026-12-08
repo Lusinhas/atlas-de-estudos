@@ -58,7 +58,7 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
         url={url}
         viewer={viewerOf(page)}
         collapsed={page.menu === "collapsed"}
-        settings={settingsMenu(url.pathname, page.student)}
+        settings={settingsMenu(url.pathname, page.student, page.data)}
       />
       {content}
     </>

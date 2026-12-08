@@ -10,9 +10,9 @@ test("as políticas de acesso reúnem a caixa e o texto em um alvo completo", as
   hasTouch,
 }) => {
   await enterTeam(page, site);
-  await page.goto(`${site.origin}/admin/estudantes`);
+  await page.goto(`${site.origin}/admin/politicas`);
   const policies = page.getByRole("region", { name: "Acesso à plataforma" });
-  const boxes = policies.getByRole("checkbox");
+  const boxes = policies.getByRole("switch");
   await expect(boxes).toHaveCount(3);
   const minimum = (page.viewportSize()?.width ?? 1440) <= 720 ? 44 : 40;
 
@@ -31,5 +31,5 @@ test("as políticas de acesso reúnem a caixa e o texto em um alvo completo", as
   const name = "Permitir que estudantes criem contas";
   const text = policies.getByText(name, { exact: true });
   await (hasTouch ? text.tap() : text.click());
-  await expect(policies.getByRole("checkbox", { name })).toBeChecked();
+  await expect(policies.getByRole("switch", { name })).toBeChecked();
 });

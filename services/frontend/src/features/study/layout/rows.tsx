@@ -6,20 +6,25 @@ interface LineProps {
   title: ReactNode;
   marker?: ReactNode;
   detail?: ReactNode;
-  facts?: string[];
-  cue?: string;
+  meta?: ReactNode;
+  status?: ReactNode;
   action?: boolean;
   current?: boolean;
 }
 
+export type Datum = [term: string, value: ReactNode, icon?: string];
+
+export type Count = [value: number, singular: string, plural: string];
+
 export function Line(props: LineProps) {
-  const { href, title, marker, detail, facts = [], cue, action, current } = props;
+  const { href, title, marker, detail, meta, status, current } = props;
 
   return (
     <a
       className="st-row"
       href={href}
-      data-action={action || undefined}
+      data-invert=""
+      data-action={props.action || undefined}
       aria-current={current ? "page" : undefined}
     >
       <span className="st-index" aria-hidden="true">
@@ -30,22 +35,73 @@ export function Line(props: LineProps) {
           <strong>{title}</strong>
           {detail && <small>{detail}</small>}
         </span>
-        {facts.length > 0 && <Facts items={facts} />}
+        {(meta || status) && (
+          <span className="meta">
+            {meta}
+            {status}
+          </span>
+        )}
       </span>
-      <span className="st-cue">
-        {cue && <span>{cue}</span>}
-        {!current && <Icon name="arrow" size={16} />}
+      <span className="st-chevron" aria-hidden="true">
+        {!current && <Icon name="next" size={16} />}
       </span>
     </a>
   );
 }
 
+export function Minutes({ value }: { value: number }) {
+  return (
+    <span className="st-time">
+      <Icon name="clock" size={16} />
+      <time dateTime={`PT${value}M`}>{value} min</time>
+    </span>
+  );
+}
+
 export function Facts({ items }: { items: string[] }) {
   return (
-    <small className="st-facts">
+    <small className="meta st-facts">
       {items.map((item) => (
         <span key={item}>{item}</span>
       ))}
     </small>
+  );
+}
+
+export function Counts({ items, className }: { items: Count[]; className?: string }) {
+  return (
+    <span className={className ? `meta ${className}` : "meta"}>
+      {items.map(([value, singular, plural]) => (
+        <span key={singular}>
+          <span>
+            <b>{value.toLocaleString("pt-BR")}</b> {value === 1 ? singular : plural}
+          </span>
+        </span>
+      ))}
+    </span>
+  );
+}
+
+interface DataProps {
+  items: Datum[];
+  plain?: boolean;
+  className?: string;
+}
+
+export function Data({ items, plain, className }: DataProps) {
+  const classes = ["facts", plain && "plain", className].filter(Boolean);
+
+  return (
+    <dl className={classes.join(" ")}>
+      {items.map(([term, value, icon]) => (
+        <div key={term}>
+          <dt>
+            {icon && <Icon name={icon} size={16} />}
+            {term}
+          </dt>
+          <dd>{value}</dd>
+        </div>
+      ))}
+    </dl>
   );
 }

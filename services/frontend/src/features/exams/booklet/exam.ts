@@ -5,6 +5,7 @@ export interface Exam {
   year: number;
   phase: string;
   booklet: string;
+  kind?: string;
   title: string;
   questionCount?: number;
   institution: Label;

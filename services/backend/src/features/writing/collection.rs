@@ -1,3 +1,4 @@
+use super::facets::{ESSAYS, MODELS};
 use crate::platform::store::Filter;
 use crate::transport::params::Params;
 
@@ -22,9 +23,10 @@ impl Collection {
         params: &Params,
         page: (u32, u32),
     ) -> Result<serde_json::Value, crate::transport::Error> {
-        let (table, sort) = self.source();
+        let (table, _) = self.source();
 
-        db.list(table, &self.select(params), sort, page).await
+        db.list(table, &self.select(params), self.order(params), page)
+            .await
     }
 
     pub(super) fn source(&self) -> (&'static str, &'static str) {
@@ -32,6 +34,23 @@ impl Collection {
             Self::Essays => ("atlas_essay", "year DESC, slug, id"),
             Self::Models => ("atlas_model", "year DESC, slug, id"),
             Self::Repertoires => ("atlas_repertoire", "name, id"),
+        }
+    }
+
+    pub(crate) fn order(&self, params: &Params) -> &'static str {
+        let oldest = params.one("sort") == Some("oldest");
+
+        match self {
+            Self::Essays | Self::Models if oldest => "year, slug, id",
+            _ => self.source().1,
+        }
+    }
+
+    pub(super) fn facets(&self) -> Option<&'static str> {
+        match self {
+            Self::Essays => Some(ESSAYS),
+            Self::Models => Some(MODELS),
+            Self::Repertoires => None,
         }
     }
 

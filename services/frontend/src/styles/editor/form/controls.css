@@ -1,38 +1,43 @@
-.field-rows .editor-code {
-  font-family: var(--font-code);
-  font-size: var(--size-small);
-}
-
-.field-rows input[type="file"] {
+.editor-form input[type="file"],
+.setting-form input[type="file"] {
   min-height: var(--control-height);
   padding: var(--space-1);
-  border: 1px dashed var(--control-line);
+  border: 1px solid var(--control-line);
   border-radius: var(--radius-m);
   background: var(--sunken);
   color: var(--text-soft);
   font-size: var(--size-small);
 }
 
-.field-rows input[type="file"]::file-selector-button {
+.editor-form input[type="file"]::file-selector-button,
+.setting-form input[type="file"]::file-selector-button {
   min-height: calc(var(--control-height) - 0.625rem);
   margin-right: var(--space-3);
   padding: 0 var(--space-3);
   border: 1px solid var(--control-line);
   border-radius: var(--radius-s);
-  background: var(--raised);
+  background: var(--surface);
   color: var(--text);
-  font: var(--weight-strong) var(--size-small) / 1 var(--font-text);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
   cursor: pointer;
-  transition: background-color var(--duration-quick) var(--ease-out);
+  transition: background-color var(--tint-time) var(--ease-out);
 }
 
-.field-rows input[type="file"]::file-selector-button:hover {
+.editor-form input[type="file"]::file-selector-button:hover,
+.setting-form input[type="file"]::file-selector-button:hover {
   background: var(--overlay);
+}
+
+.editor-form input[readonly] {
+  background: var(--sunken);
+  color: var(--text-soft);
+  box-shadow: none;
 }
 
 .editor-check {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: var(--space-3);
   min-height: var(--control-height);
   color: var(--text);
@@ -40,30 +45,22 @@
   cursor: pointer;
 }
 
-.field-rows input[readonly] {
-  border-style: dashed;
-  background: var(--raised);
-  color: var(--text-soft);
-  box-shadow: none;
-}
-
 .field-problem {
   display: flex;
   align-items: flex-start;
   gap: var(--space-2);
   margin-top: var(--space-2);
-  padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--danger-line);
-  border-radius: var(--radius-m);
-  background: var(--danger-surface);
-  color: var(--text);
-  font-size: var(--size-small);
-  line-height: 1.45;
-  animation: atlas-rise var(--duration-base) var(--ease-out);
+  color: var(--danger);
+  font: var(--weight-medium) var(--size-small) / 1.45 var(--font-ui);
 }
 
 .field-problem > svg {
   flex: none;
   margin-top: 0.15em;
-  color: var(--danger);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .field-problem {
+    animation: atlas-rise var(--duration-base) var(--ease-out);
+  }
 }

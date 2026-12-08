@@ -1,61 +1,61 @@
 import { amount } from "~/features/study/course";
-import { Group, Panel } from "~/features/study/layout";
+import { SignIn } from "~/features/study/progress";
 import type {
   groupedActivities,
   Stage,
   useCourseProgress,
 } from "~/features/training/stages";
-import { Icon } from "~/ui/elements";
 import { Row } from "./row";
-
-const icons: Record<string, string> = {
-  Aulas: "lesson",
-  "Exercícios do Atlas": "edit",
-  "Questões de vestibular": "question",
-  Redações: "essay",
-};
 
 interface Props {
   stage: Stage;
-  position: number;
-  total: number;
+  stages: Stage[];
   sections: ReturnType<typeof groupedActivities>;
   progress: ReturnType<typeof useCourseProgress>;
 }
 
-export function Activities({ stage, position, total, sections, progress }: Props) {
-  const count = amount(stage.items?.length ?? 0, "atividade", "atividades");
+export function Activities({ stage, stages, sections, progress }: Props) {
+  const total = stage.items?.length ?? 0;
+  const count = stage.items?.filter((item) => progress.done.has(item.id)).length ?? 0;
+  const mixed = sections.length > 1;
 
   return (
-    <Panel
-      title={stage.title}
-      meta={[`Etapa ${position} de ${total}`, count]}
-      heading="training-stage"
-    >
-      {sections.map(([title, entries], index) => {
-        const id = `training-activities-${index + 1}`;
-
-        return (
-          <div className="st-set" key={title}>
-            <Group
-              id={id}
-              title={title}
-              marker={<Icon name={icons[title] ?? "lesson"} size={16} />}
-              meta={amount(entries.length, "atividade", "atividades")}
-            />
-            <ol className="st-rows" start={entries[0]?.number} aria-labelledby={id}>
-              {entries.map((entry) => (
-                <Row
-                  key={entry.item.id}
-                  entry={entry}
-                  complete={progress.done.has(entry.item.id)}
-                  toggle={progress.toggle}
-                />
-              ))}
-            </ol>
-          </div>
-        );
-      })}
-    </Panel>
+    <section className="sheet st-checklist" aria-labelledby="training-stage">
+      <header className="sheet-head">
+        <h2 id="training-stage">
+          <span className="st-marker" aria-hidden="true">
+            {stages.indexOf(stage) + 1}
+          </span>
+          {stage.title}
+        </h2>
+        <p className="meta">
+          <span>{`Etapa ${stages.indexOf(stage) + 1} de ${stages.length}`}</span>
+          <span>{amount(total, "atividade", "atividades")}</span>
+          {progress.member && <span>{`${count}/${total} concluídas`}</span>}
+        </p>
+      </header>
+      {progress.member === false && (
+        <p className="st-visitor st-checklist-note">
+          Entre para marcar o que você já fez neste treino.
+          <SignIn label="Entrar" quiet />
+        </p>
+      )}
+      {sections.map(([title, entries]) => (
+        <div className="st-set" key={title}>
+          {mixed && <h3 className="st-checklist-group">{title}</h3>}
+          <ol className="st-rows" start={entries[0]?.number} aria-label={title}>
+            {entries.map((entry) => (
+              <Row
+                key={entry.item.id}
+                entry={entry}
+                complete={progress.done.has(entry.item.id)}
+                member={progress.member}
+                toggle={progress.toggle}
+              />
+            ))}
+          </ol>
+        </div>
+      ))}
+    </section>
   );
 }

@@ -4,8 +4,13 @@
   gap: var(--space-3);
 }
 
+.sim-loading {
+  padding: var(--space-5) var(--sheet-pad, var(--space-5));
+}
+
 .pr-waiting .skeleton {
   height: 56px;
+  border-radius: var(--radius-l);
 }
 
 .sim-loading .skeleton {

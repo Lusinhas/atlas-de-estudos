@@ -1,0 +1,164 @@
+import type { Entry, SyncState } from "~/features/notebook/database";
+import { read, transaction } from "~/features/notebook/database";
+import { state } from "~/features/notebook/profile";
+import { incoming, type Page, pull, push, type Receipt, RemoteError } from "./client";
+import { acknowledge, receive } from "./merge";
+
+const batchSize = 100;
+const batchBytes = 900_000;
+
+export class Exchange {
+  private changed = false;
+
+  constructor(private readonly db: IDBDatabase) {}
+
+  async run() {
+    await this.prepare();
+
+    for (let round = 0; round < 20; round += 1) {
+      await this.download();
+
+      const rows = await this.pending();
+
+      if (!rows.length) {
+        await this.finish();
+        return this.changed;
+      }
+
+      for (const batch of batches(rows)) {
+        await this.send(batch);
+      }
+    }
+
+    throw new Error("A sincronização não terminou. Tente novamente.");
+  }
+
+  private async prepare() {
+    await transaction(this.db, ["meta", "records"], true, async (tx) => {
+      const meta = tx.objectStore("meta");
+      const sync: SyncState | undefined = (await read(meta.get("sync")))?.value;
+
+      if (sync?.account) {
+        return;
+      }
+
+      const table = tx.objectStore("records");
+
+      for (const row of await read<Entry[]>(table.getAll())) {
+        if (!row.deletedAt) {
+          await read(table.put({ ...row, dirty: true, baseVersion: 0, version: 1 }));
+        }
+      }
+
+      meta.put({ key: "sync", value: { cursor: null, account: true } });
+    });
+  }
+
+  private async download() {
+    let cursor = (await this.sync()).cursor ?? "";
+
+    while (true) {
+      const page = await pull(cursor);
+
+      await this.store(page, cursor);
+
+      if (!page.hasMore) {
+        return;
+      }
+
+      if (!page.nextCursor || page.nextCursor === cursor) {
+        throw new Error("A sincronização foi interrompida. Tente novamente.");
+      }
+
+      cursor = page.nextCursor;
+    }
+  }
+
+  private async store(page: Page, cursor: string) {
+    await transaction(this.db, ["meta", "records"], true, async (tx) => {
+      const { device } = await state(tx);
+
+      for (const row of page.records) {
+        this.changed = (await receive(tx, incoming(row), device.id)) || this.changed;
+      }
+
+      await save(tx, { cursor: page.nextCursor || cursor || null });
+    });
+  }
+
+  private async pending() {
+    const table = this.db.transaction("records").objectStore("records");
+    const rows = await read<Entry[]>(table.getAll());
+
+    return rows.filter((row) => row.dirty);
+  }
+
+  private async send(batch: Entry[]): Promise<void> {
+    let receipt: Receipt;
+
+    try {
+      receipt = await push(batch);
+    } catch (error) {
+      if (!splittable(error, batch.length)) {
+        throw error;
+      }
+
+      const middle = Math.ceil(batch.length / 2);
+
+      await this.send(batch.slice(0, middle));
+      await this.send(batch.slice(middle));
+
+      return;
+    }
+
+    await transaction(this.db, ["meta", "records"], true, async (tx) => {
+      await acknowledge(tx, batch, receipt, (await state(tx)).device.id);
+    });
+    this.changed = receipt.conflicts.length > 0 || this.changed;
+  }
+
+  private async sync(): Promise<SyncState> {
+    const meta = this.db.transaction("meta").objectStore("meta");
+
+    return (await read(meta.get("sync")))?.value ?? { cursor: null };
+  }
+
+  private async finish() {
+    await transaction(this.db, ["meta"], true, (tx) =>
+      save(tx, { lastSyncAt: new Date().toISOString() }),
+    );
+  }
+}
+
+async function save(tx: IDBTransaction, change: Partial<SyncState>) {
+  const meta = tx.objectStore("meta");
+  const previous = (await read(meta.get("sync")))?.value ?? {};
+
+  meta.put({ key: "sync", value: { ...previous, ...change } });
+}
+
+function splittable(error: unknown, size: number) {
+  return error instanceof RemoteError && error.code === "PAYLOAD_TOO_LARGE" && size > 1;
+}
+
+function* batches(rows: Entry[]) {
+  let batch: Entry[] = [];
+  let bytes = 0;
+
+  for (const row of rows) {
+    const size = JSON.stringify(row).length;
+
+    if (batch.length && (batch.length >= batchSize || bytes + size > batchBytes)) {
+      yield batch;
+      batch = [];
+      bytes = 0;
+    }
+
+    batch.push(row);
+    bytes += size;
+  }
+
+  if (batch.length) {
+    yield batch;
+  }
+}

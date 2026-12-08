@@ -1,7 +1,3 @@
-html.dark-mode {
-  background: var(--canvas);
-}
-
 .api-docs .masthead h1 {
   overflow-wrap: anywhere;
 }
@@ -38,13 +34,12 @@ html.dark-mode {
   font-family: var(--font-text);
 }
 
+#swagger-ui :is(code, pre, pre *, .microlight, .microlight *) {
+  font-family: var(--font-code);
+}
+
 #swagger-ui
   :is(
-    code,
-    pre,
-    pre *,
-    .microlight,
-    .microlight *,
     .opblock-summary-path,
     .opblock-summary-path *,
     .parameter__type,
@@ -54,7 +49,8 @@ html.dark-mode {
     .model *,
     .response-col_status
   ) {
-  font-family: var(--font-code);
+  font-family: var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 #swagger-ui a {

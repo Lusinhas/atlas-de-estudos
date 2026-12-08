@@ -1,7 +1,16 @@
 import { expect, type Page } from "@playwright/test";
 import { code } from "./authenticator";
 
+export async function openSecurity(page: Page) {
+  await page.waitForURL((url) => !url.searchParams.has("acesso"));
+  await page.goto(new URL("/conta/seguranca", page.url()).href);
+  await expect(
+    page.getByRole("heading", { name: "Segurança", level: 1 }),
+  ).toBeVisible();
+}
+
 export async function enrollPasskey(page: Page, password: string) {
+  await openSecurity(page);
   await page.getByRole("button", { name: "Cadastrar passkey" }).click();
   const dialog = page.getByRole("dialog", { name: "Configurar passkey" });
   await dialog.getByLabel("Nome da passkey").fill("Chave local");
@@ -31,6 +40,7 @@ export async function enrollPasskey(page: Page, password: string) {
 }
 
 export async function enrollTotp(page: Page, password: string) {
+  await openSecurity(page);
   await page
     .getByRole("button", { name: "Configurar aplicativo autenticador" })
     .click();

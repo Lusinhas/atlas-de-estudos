@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Line } from "~/features/practice/layout";
+import { Fact } from "~/features/practice/layout";
 import { External, sourceAddress } from "~/features/writing/layout";
 import type { Reference } from "~/features/writing/reader";
 import { Icon } from "~/ui/elements";
@@ -77,7 +77,7 @@ function Source({ item }: { item: Reference }) {
 
   return (
     <footer className="wr-origin">
-      {source && <Line items={["Fonte", source]} />}
+      {source && <Fact label="Fonte">{source}</Fact>}
       <External
         href={item.sourceUrl}
         label="Consultar fonte (abre em nova aba)"

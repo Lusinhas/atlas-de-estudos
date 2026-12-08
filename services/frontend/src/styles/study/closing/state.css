@@ -1,26 +1,10 @@
-.st-lessonactions .st-complete {
+.st-complete {
   position: relative;
   overflow: hidden;
   white-space: nowrap;
 }
 
-.st-complete[aria-pressed="true"] {
-  border-color: var(--success-line);
-  background: var(--success-surface);
-  color: var(--success);
-}
-
-.st-complete[aria-pressed="true"]:hover {
-  border-color: var(--success);
-  background: var(--success-surface);
-  color: var(--success);
-}
-
-.st-complete[aria-pressed="true"]:is(:active, [data-pressed]) {
-  background: var(--success-surface);
-}
-
-.st-complete > span {
+.st-complete > .st-complete-face {
   display: inline-flex;
   flex: none;
   align-items: center;
@@ -29,45 +13,44 @@
   pointer-events: none;
 }
 
-.st-complete > [data-current="false"] {
+.st-complete[aria-pressed="false"] > [data-face="done"],
+.st-complete[aria-pressed="true"] > [data-face="open"] {
   position: absolute;
   opacity: 0;
-  translate: 0 -4px;
+  translate: 0 calc(-1 * var(--space-1));
 }
 
-.st-complete [data-current] path {
-  stroke-dasharray: 16;
-  stroke-dashoffset: 0;
+.st-complete > [data-face="open"] > .icon {
+  color: var(--text-faint);
+  transition: color var(--tint-time) var(--ease-out);
 }
 
-.st-complete [data-current="false"] path {
-  stroke-dashoffset: 16;
+.st-complete:hover > [data-face="open"] > .icon {
+  color: var(--success);
+}
+
+.st-complete .st-done-mark {
+  width: 18px;
+  height: 18px;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .st-reader .st-complete[data-motion] {
-    transition:
-      background-color var(--duration-base) var(--ease-out),
-      border-color var(--duration-base) var(--ease-out),
-      color var(--duration-base) var(--ease-out),
-      box-shadow var(--duration-instant) var(--ease-out),
-      translate var(--duration-instant) var(--ease-out);
-  }
-
-  .st-complete[data-motion] > span {
+  .st-complete[data-motion] > .st-complete-face {
     transition:
       opacity var(--duration-instant) var(--ease-in),
       translate var(--duration-instant) var(--ease-in);
   }
 
-  .st-complete[data-motion] > [data-current="true"] {
-    transition-timing-function: var(--ease-out);
+  .st-complete[data-motion][aria-pressed="true"] > [data-face="done"],
+  .st-complete[data-motion][aria-pressed="false"] > [data-face="open"] {
     transition-duration: var(--duration-base);
     transition-delay: var(--duration-instant);
+    transition-timing-function: var(--ease-out);
   }
+}
 
-  .st-complete[data-motion] path {
-    transition: stroke-dashoffset var(--duration-slow) var(--ease-out)
-      var(--duration-instant);
+@media (forced-colors: active) {
+  .st-complete[aria-pressed="true"] {
+    border-color: Highlight;
   }
 }

@@ -1,7 +1,7 @@
 import { Block, Facts, Jump, Rail } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
-import { caption, formatCount } from "~/ui/practice";
+import { caption, formatCount, webAddress } from "~/ui/practice";
 import type { Exam } from "./exam";
 
 interface Props {
@@ -10,8 +10,8 @@ interface Props {
 }
 
 export function Summary({ exam, questions }: Props) {
-  const first = questions.items[0];
-  const context = new URLSearchParams({ caderno: exam.id });
+  const source = webAddress(exam.sourceUrl);
+  const answers = webAddress(exam.answerUrl);
 
   return (
     <Rail label="Sobre o caderno">
@@ -25,11 +25,14 @@ export function Summary({ exam, questions }: Props) {
             ["Questões", available(exam, questions.total)],
           ]}
         />
-      </Block>
-      <Block title="Próximo passo">
-        {first && (
-          <Jump href={`/questoes/${first.id}?${context}`}>
-            Resolver a questão {first.code ?? first.number}
+        {source && (
+          <Jump href={source} external label="Abrir prova original (abre em nova aba)">
+            Abrir prova original
+          </Jump>
+        )}
+        {answers && (
+          <Jump href={answers} external label="Consultar gabarito (abre em nova aba)">
+            Consultar gabarito
           </Jump>
         )}
         <Jump href="/simulados">Montar um simulado</Jump>

@@ -5,7 +5,7 @@ import { Inbox, Login, Register, Verify } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
 
 import { useSignupNavigation } from "./navigation";
-import { titles } from "./route";
+import { entryLead, settingsScreen, titles } from "./route";
 import { IdentityPanel } from "./status";
 
 export function Identity({ url: address, data }: PageProps) {
@@ -15,10 +15,9 @@ export function Identity({ url: address, data }: PageProps) {
     state.authenticated,
   );
   const login = state.accessRequired ? "/?conta=entrar" : "/entrar";
-  const entry = screen === "entrar";
 
-  if (screen === "conta") {
-    return <Account initial={state} />;
+  if (settingsScreen(screen)) {
+    return <Account initial={state} screen={screen} />;
   }
 
   if (screen === "cadastro") {
@@ -33,17 +32,21 @@ export function Identity({ url: address, data }: PageProps) {
     return <Verify login={login} />;
   }
 
+  if (screen === "entrar") {
+    return (
+      <IdentityPanel title={titles.entrar} back="/" description={entryLead}>
+        <Login initial={state} url={url} />
+      </IdentityPanel>
+    );
+  }
+
   return (
-    <IdentityPanel
-      title={titles[screen]}
-      scene={entry ? "access" : "recovery"}
-      back={entry ? "/" : login}
-    >
-      {screen === "recuperar" && (
-        <Recover available={state.passwordRecoveryAvailable} />
+    <IdentityPanel title={titles[screen]} back={login}>
+      {screen === "recuperar" ? (
+        <Recover available={state.passwordRecoveryAvailable} login={login} />
+      ) : (
+        <Reset available={state.passwordRecoveryAvailable} login={login} />
       )}
-      {screen === "redefinir" && <Reset available={state.passwordRecoveryAvailable} />}
-      {entry && <Login initial={state} url={url} />}
     </IdentityPanel>
   );
 }

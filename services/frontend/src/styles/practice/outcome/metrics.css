@@ -1,42 +1,69 @@
 .sim-result {
-  --sim-indent: calc(var(--space-5) + 2.5rem + var(--space-4));
   display: grid;
-  gap: var(--space-8);
+  gap: var(--space-5);
+}
+
+.sim-result .masthead {
+  margin-bottom: 0;
 }
 
 .sim-result [data-outcome] {
   --tone: var(--text-faint);
-  --tone-line: var(--line-strong);
 }
 
 .sim-result [data-outcome="correct"] {
   --tone: var(--success);
-  --tone-line: var(--success-line);
 }
 
 .sim-result [data-outcome="incorrect"] {
   --tone: var(--danger);
-  --tone-line: var(--danger-line);
 }
 
 .sim-result [data-outcome="changed"] {
   --tone: var(--warning);
-  --tone-line: var(--warning-line);
+}
+
+.sim-score {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.sim-rate {
+  display: grid;
+  align-content: center;
+  gap: var(--space-1);
+  min-width: 10rem;
+  padding: var(--space-5) var(--space-6);
+  border-right: 1px solid var(--line);
+}
+
+.sim-rate > b {
+  color: var(--text);
+  font: var(--weight-display) var(--display-l) / 1 var(--font-display);
+  letter-spacing: var(--tracking-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.sim-rate > span {
+  color: var(--text-faint);
+  font: var(--size-small) / 1.3 var(--font-ui);
 }
 
 .sim-metrics {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1px;
-  background: var(--line);
 }
 
 .sim-metrics > div {
   display: grid;
-  gap: var(--space-3);
-  padding: var(--space-4) var(--space-5) var(--space-5);
-  background: var(--surface);
-  box-shadow: inset 0 3px 0 var(--tone);
+  align-content: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+}
+
+.sim-metrics > div + div {
+  border-left: 1px solid var(--line);
 }
 
 .sim-metrics dt {
@@ -53,15 +80,34 @@
 
 .sim-metrics dd {
   color: var(--text);
-  font: 400 var(--display-l) / 0.9 var(--font-display);
+  font: var(--weight-strong) var(--display-s) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 720px) {
+  .sim-score {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sim-rate {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: var(--space-4);
+  }
+
   .sim-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .sim-metrics > div {
-    padding-inline: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .sim-metrics > div:nth-child(3) {
+    border-left: 0;
+  }
+
+  .sim-metrics > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
   }
 }

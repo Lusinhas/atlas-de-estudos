@@ -1,15 +1,28 @@
-import { expect, test } from "@playwright/test";
-
+import { expect } from "@playwright/test";
+import { address, enroll } from "~/features/practice/context/student";
 import { question } from "~/platform/fixtures/catalog";
+import { test } from "~/platform/hosting/site";
 
 test("as pistas e o motivo do erro acompanham a questão até o caderno", async ({
   page,
+  site,
 }) => {
+  await enroll(page, site);
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto(`/questoes/${question}`);
+  await page.goto(address(site, `/questoes/${question}`));
 
   await expect(page.getByText("Divida vinte por dez.")).toHaveCount(0);
+  const unfolded = await page.locator(".pr-hints").evaluateHandle((panel) => {
+    const properties: string[] = [];
+    panel.addEventListener("transitionrun", (event) => {
+      if (event instanceof TransitionEvent && event.target instanceof HTMLLIElement) {
+        properties.push(event.propertyName);
+      }
+    });
+    return properties;
+  });
   await page.getByRole("button", { name: /revelar primeira pista/i }).click();
+  await expect.poll(() => unfolded.jsonValue()).toContain("grid-template-rows");
 
   const firstHint = page
     .getByRole("listitem")
@@ -41,13 +54,16 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
   await expect(notice).toHaveCount(0);
   await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
 
-  await page.goto("/caderno/erros");
+  await page.goto(address(site, "/caderno/erros"));
 
+  const mistake = page.getByRole("article").filter({ hasText: "Questão 1" });
   await expect(
-    page
-      .getByRole("link", { name: /questão/i, exact: false })
+    mistake
+      .getByRole("link", { name: "Qual é a razão entre vinte e dez?", exact: true })
       .and(page.locator(`a[href="/questoes/${question}"]`)),
   ).toBeVisible();
+  await expect(mistake.getByText("BL 2026", { exact: true })).toBeVisible();
+  await expect(mistake.getByText("Questão 1", { exact: true })).toBeVisible();
 
   await page.getByText("Editar classificação", { exact: true }).click();
   await page

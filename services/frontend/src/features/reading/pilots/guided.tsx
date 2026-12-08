@@ -1,8 +1,8 @@
 import { useState } from "react";
+import { Box } from "~/features/reading/boxes";
 import type { Study } from "~/features/reading/publication";
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
-import { Icon } from "~/ui/elements";
 
 export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
   const [selection, select] = useState<number | null>(null);
@@ -10,14 +10,14 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
   const step = model.steps[index];
 
   return (
-    <section id="estudo-guiado" className="st-panel st-worked">
-      <header className="st-head">
-        <h2>
-          <Icon name="lesson" size={16} />
-          {model.title}
-        </h2>
-      </header>
-      <div className="st-worked-body">
+    <Box
+      id="estudo-guiado"
+      title={model.title}
+      icon="lesson"
+      className="st-worked"
+      bare
+    >
+      <div className="sheet-body">
         <p className="st-lab-definition">
           <Prose compact text={model.definition} />
         </p>
@@ -40,7 +40,7 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
           </div>
         </div>
       </div>
-    </section>
+    </Box>
   );
 }
 

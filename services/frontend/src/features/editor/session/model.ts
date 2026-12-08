@@ -1,9 +1,14 @@
 import type { Api } from "~/application/routing";
+import { family } from "~/features/editor/detail/family";
 import { searchHistory } from "~/features/editor/history/terms";
-import { directory } from "~/features/editor/students/model";
-
+import { overview } from "~/features/editor/overview/model";
+import { directory, policies } from "~/features/editor/students/model";
+import { visibility } from "~/features/editor/visibility/model";
+import { read } from "./request";
 import { editorRoute, newRecords, resources } from "./route";
-import type { EditorState } from "./state";
+import { type EditorState, managesStudents, type Row } from "./state";
+
+type Loader = (state: EditorState, url: URL, api: Api) => Promise<Partial<EditorState>>;
 
 const relations: Record<string, string> = {
   questions: "exams",
@@ -12,6 +17,18 @@ const relations: Record<string, string> = {
   essays: "institutions",
   courses: "areas",
   modules: "courses",
+};
+
+const parents: Record<string, [string, string]> = {
+  courses: ["categoria", "area"],
+  modules: ["disciplina", "courseId"],
+};
+
+const tools: Record<string, Loader> = {
+  "": async (state, _, api) => overview(api, managesStudents(state)),
+  estudantes: async (_, url, api) => ({ students: await directory(url, api) }),
+  politicas: async (_, __, api) => ({ settings: await policies(api) }),
+  secoes: async (_, __, api) => ({ sections: await visibility(api) }),
 };
 
 export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
@@ -30,13 +47,9 @@ export async function loadEditor(url: URL, api: Api): Promise<EditorState> {
 
   Object.assign(state, identity(await auth.json()));
 
-  if (section === "estudantes") {
-    state.students = await directory(url, api);
+  const load = tools[section] ?? content;
 
-    return state;
-  }
-
-  return content(state, url, api);
+  return Object.assign(state, await load(state, url, api));
 }
 
 function identity(session: {
@@ -57,10 +70,8 @@ async function content(state: EditorState, url: URL, api: Api) {
   const resource = audit ? "audit" : resources[state.section]?.[0];
 
   if (!resource) {
-    return state;
+    return {};
   }
-
-  const base = `/api/admin/${resource}`;
 
   if (!state.id || audit) {
     const term = state.term ?? "";
@@ -69,33 +80,34 @@ async function content(state: EditorState, url: URL, api: Api) {
       search: audit ? searchHistory(term) : term,
     });
 
-    return Object.assign(state, await json(api, `${base}?${query}`));
+    return read(api, `/api/admin/${resource}?${query}`);
   }
 
-  return record(state, resource, api);
+  return record(state, resource, url, api);
 }
 
-async function record(state: EditorState, resource: string, api: Api) {
+async function record(state: EditorState, resource: string, url: URL, api: Api) {
   const base = `/api/admin/${resource}`;
+  const fresh = newRecords.has(state.id);
+  const item: Row | undefined = fresh
+    ? undefined
+    : (await read(api, `${base}/${encodeURIComponent(state.id)}`)).item;
+  const related = relations[resource];
+  const options = related
+    ? (await read(api, `/api/admin/${related}?pageSize=100`)).items
+    : undefined;
 
-  if (!newRecords.has(state.id)) {
-    state.item = (await json(api, `${base}/${encodeURIComponent(state.id)}`)).item;
-  }
-
-  if (relations[resource]) {
-    const path = `/api/admin/${relations[resource]}?pageSize=100`;
-    state.options = (await json(api, path)).items;
-  }
-
-  return state;
+  return {
+    item,
+    options,
+    family: item ? await family(resource, item, api) : undefined,
+    prefill: fresh ? prefill(resource, url) : undefined,
+  };
 }
 
-async function json(api: Api, path: string) {
-  const response = await api(path);
+function prefill(resource: string, url: URL): Row | undefined {
+  const [param, field] = parents[resource] ?? [];
+  const value = param ? url.searchParams.get(param)?.trim() : undefined;
 
-  if (!response.ok) {
-    throw Object.assign(new Error(), { status: response.status });
-  }
-
-  return response.json();
+  return field && value ? { [field]: value } : undefined;
 }

@@ -9,7 +9,7 @@ use worker::Env;
 use crate::{
     features::{
         account::{access::origin, password},
-        factors,
+        factors, notebook,
         student::{policy, session},
     },
     platform::store::Db,
@@ -86,12 +86,17 @@ pub(in crate::features::student) async fn login(
 pub(crate) async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
     origin::require(&req, &env)?;
     if let Some(token) = session::token(&req) {
-        Db::open(&env)?
-            .run(
-                "DELETE FROM student_sessions WHERE token_hash=?",
+        let ended = Db::open(&env)?
+            .one(
+                "DELETE FROM student_sessions WHERE token_hash=? RETURNING student_id",
                 &[json!(token)],
             )
             .await?;
+
+        if let Some(student) = ended.as_ref().and_then(|row| row["student_id"].as_str())
+        {
+            notebook::live::close(&env, student, &token).await;
+        }
     }
 
     let mut response = reply(200, json!({"ok":true}));

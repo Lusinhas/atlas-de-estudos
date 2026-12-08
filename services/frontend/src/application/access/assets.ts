@@ -13,10 +13,7 @@ export async function protectedAsset(
     const { redirect, student } = await authorize(url, pageApi(request, runtime));
     const restricted = !!student?.accessRequired;
 
-    if (
-      url.pathname === "/sw.js" &&
-      (redirect || restricted || student?.authenticated)
-    ) {
+    if (url.pathname === "/sw.js" && (redirect || restricted)) {
       return new Response(null, {
         status: 403,
         headers: { "cache-control": "private, no-store", vary: "Cookie" },

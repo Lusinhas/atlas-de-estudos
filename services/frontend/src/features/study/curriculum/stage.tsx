@@ -1,8 +1,14 @@
 import type { Lesson } from "~/features/reading/publication";
 import { lessonLabel } from "~/features/study/course";
-import { Facts, Line } from "~/features/study/layout";
+import { Done, Line, Minutes } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
 import { Icon, usePress } from "~/ui/elements";
+
+interface OverviewProps {
+  lessons: Lesson[];
+  label: string;
+  done?: number;
+}
 
 interface Props {
   title: string;
@@ -13,15 +19,16 @@ interface Props {
   number?: number;
   train?: string;
   strategy?: boolean;
+  completed?: Set<string>;
 }
 
 export function Directory(props: Props) {
-  const { title, lessons, slug, course, number, train, strategy } = props;
+  const { title, lessons, slug, number, strategy, completed } = props;
   const summary = usePress<HTMLElement>(true);
   const count = lessons.length.toLocaleString("pt-BR");
   const quantity = `${count} ${lessonLabel(lessons, strategy)}`;
+  const done = lessons.filter((lesson) => completed?.has(lesson.slug)).length;
   const name = number ? `Etapa ${number}. ${title}. ${quantity}` : undefined;
-  const list = strategy ? "Estratégias disponíveis" : "Aulas da unidade";
 
   return (
     <details
@@ -32,41 +39,91 @@ export function Directory(props: Props) {
     >
       <summary ref={summary} aria-label={name}>
         <span className="st-marker" aria-hidden="true">
-          {number ? String(number) : <Icon name="lesson" />}
+          {number ? String(number) : <Icon name="lesson" size={16} />}
         </span>
         <span className="st-line">
           <strong>{title}</strong>
-          <Facts items={[quantity]} />
+          <Overview
+            lessons={lessons}
+            label={lessonLabel(lessons, strategy)}
+            done={completed && done}
+          />
         </span>
-        <span className="st-fold" aria-hidden="true">
+        <span className="st-caret" aria-hidden="true">
           <Icon name="down" size={16} />
         </span>
       </summary>
       <div className="disclosure-content">
+        <Entries {...props} />
+      </div>
+    </details>
+  );
+}
+
+function Entries(props: Props) {
+  const { lessons, course, number, train, slug, strategy, completed } = props;
+  const list = strategy ? "Estratégias disponíveis" : "Aulas da unidade";
+
+  return (
+    <>
+      {lessons.length > 0 && (
         <ol className="st-rows" aria-label={train ? "Aulas da sequência" : list}>
           {lessons.map((lesson, index) => (
             <li key={lesson.id}>
               <Line
                 href={lessonLink(lesson, course)}
-                marker={index + 1}
+                marker={number ? `${number}.${index + 1}` : String(index + 1)}
                 title={lesson.title}
-                facts={
-                  lesson.readingMinutes > 0 ? [`${lesson.readingMinutes} min`] : []
+                detail={lesson.subtitle}
+                meta={
+                  lesson.readingMinutes > 0 && <Minutes value={lesson.readingMinutes} />
                 }
-                cue={strategy ? "Ler estratégia" : "Ler aula"}
+                status={completed?.has(lesson.slug) && <Done />}
               />
             </li>
           ))}
         </ol>
-        {train && (
-          <Line
-            action
-            href={`/treinos/${train}?etapa=${slug}`}
-            marker={<Icon name="track" size={16} />}
-            title="Abrir treino da etapa"
-          />
-        )}
-      </div>
-    </details>
+      )}
+      {!lessons.length && (
+        <p className="st-note">Esta etapa tem só atividades de treino.</p>
+      )}
+      {train && (
+        <Line
+          href={`/treinos/${train}?etapa=${slug}`}
+          marker={<Icon name="track" size={16} />}
+          title="Praticar esta etapa"
+          detail="Atividades do treino guiado"
+        />
+      )}
+    </>
+  );
+}
+
+function Overview({ lessons, label, done }: OverviewProps) {
+  const minutes = lessons.reduce(
+    (sum, lesson) => sum + (lesson.readingMinutes || 0),
+    0,
+  );
+
+  if (!lessons.length) {
+    return <span className="meta">Só treino</span>;
+  }
+
+  return (
+    <span className="meta">
+      <span>
+        <span>
+          <b>{lessons.length.toLocaleString("pt-BR")}</b> {label}
+        </span>
+      </span>
+      {minutes > 0 && <Minutes value={minutes} />}
+      {done !== undefined && (
+        <span aria-hidden="true">
+          <span>
+            <b>{done}</b>/{lessons.length} concluídas
+          </span>
+        </span>
+      )}
+    </span>
   );
 }

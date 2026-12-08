@@ -4,11 +4,16 @@
   align-items: start;
   gap: var(--space-4);
   padding: var(--space-4);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-m);
-  background: var(--raised);
-  box-shadow: 3px 3px 0 var(--line);
-  animation: atlas-rise var(--duration-base) var(--ease-out);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-rest);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .icon-upload {
+    animation: atlas-rise var(--duration-base) var(--ease-out);
+  }
 }
 
 .icon-preview {
@@ -56,7 +61,7 @@
   width: 100%;
 }
 
-@container board (width < 34rem) {
+@media (max-width: 720px) {
   .icon-upload {
     grid-template-columns: minmax(0, 1fr);
   }

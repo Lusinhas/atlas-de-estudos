@@ -2,12 +2,12 @@ import {
   cacheable,
   cacheName,
   legacyCache,
-  readerPath,
   readerUrl,
   resources,
   versionedAsset,
 } from "./policy";
 import { cachedAsset, refreshReaders } from "./refresh";
+import { fetchShell } from "./shell";
 
 type Lifetime = { waitUntil(promise: Promise<unknown>): void };
 interface WorkerScope {
@@ -43,20 +43,16 @@ worker.addEventListener("message", (event) => {
   const port = event.ports[0];
   const run = async () => {
     const target = readerUrl(event.data.id);
-    const response = await fetch(target, {
-      credentials: "same-origin",
-      redirect: "error",
-      cache: "no-store",
-    });
+    const shell = await fetchShell(target);
 
-    if (!response.ok || response.headers.get("x-atlas-offline") !== "public") {
+    if (!shell) {
       await caches.delete(cacheName);
       throw new Error("O leitor exige uma conexão.");
     }
 
     const cache = await caches.open(cacheName);
     await cache.addAll(resources);
-    await cache.put(target, response);
+    await cache.put(target, shell);
     port?.postMessage({ ready: true });
   };
   event.waitUntil(run().catch(() => port?.postMessage({ ready: false })));
@@ -76,20 +72,9 @@ worker.addEventListener("fetch", (event) => {
   }
 
   event.respondWith(
-    fetch(request)
-      .then(async (response) => {
-        if (
-          url.pathname === readerPath &&
-          response.headers.get("x-atlas-offline") !== "public"
-        ) {
-          await caches.delete(cacheName);
-        }
-
-        return response;
-      })
-      .catch(async () => {
-        const cache = await caches.open(cacheName);
-        return (await cache.match(request)) ?? Response.error();
-      }),
+    fetch(request).catch(async () => {
+      const cache = await caches.open(cacheName);
+      return (await cache.match(request)) ?? Response.error();
+    }),
   );
 });

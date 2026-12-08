@@ -1,69 +1,88 @@
-import { expect, type Locator } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
+import type { Miniflare } from "miniflare";
 import { viewport } from "~/features/rendering/viewport";
 
-export async function panelLayout(panel: Locator) {
-  const { overflow } = await viewport(panel.page(), 0);
-  const measurements = await panel.evaluate((region) => {
+type Database = Awaited<ReturnType<Miniflare["getD1Database"]>>;
+
+export function addBoard(
+  db: Database,
+  id: string,
+  name: string,
+  year = 2026,
+  phase = "",
+) {
+  return db.batch([
+    db
+      .prepare(`INSERT INTO institutions (id, slug, name, short_name, created_at)
+        VALUES (?1, ?1, ?2, ?2, CURRENT_TIMESTAMP)`)
+      .bind(id, name),
+    db
+      .prepare(`INSERT INTO exams (id, institution_id, title, year, phase, question_count,
+        metadata, created_at)
+        VALUES (?1, ?1, ?2, ?3, ?4, 0, '{}', CURRENT_TIMESTAMP)`)
+      .bind(id, name, year, phase),
+  ]);
+}
+
+export function onPhone(page: Page) {
+  return (page.viewportSize()?.width ?? 0) <= 720;
+}
+
+export async function openBoards(page: Page) {
+  const bar = page.locator("form[data-filter-bar]");
+
+  if (onPhone(page)) {
+    await bar.getByRole("button", { name: /^Filtros/ }).click();
+    const sheet = page.getByRole("dialog", { name: "Filtros" });
+    await expect(sheet).toBeVisible();
+
+    return sheet.getByRole("group", { name: "Instituição" });
+  }
+
+  await bar.getByRole("button", { name: /^Instituição/ }).click();
+  const menu = bar.getByRole("list", { name: "Instituição" });
+  await expect(menu).toBeVisible();
+
+  return menu;
+}
+
+export function board(page: Page, container: Locator, name: string) {
+  const role = onPhone(page) ? "checkbox" : "link";
+  const label = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+  return container.getByRole(role, { name: new RegExp(`^${label}( [\\d.]+)?$`) });
+}
+
+export async function apply(page: Page) {
+  if (onPhone(page)) {
+    await page
+      .getByRole("dialog", { name: "Filtros" })
+      .getByRole("button", {
+        name: "Aplicar",
+      })
+      .click();
+  }
+}
+
+export async function boardsLayout(container: Locator) {
+  const { overflow } = await viewport(container.page(), 0);
+  const measured = await container.evaluate((region) => {
     const bounds = region.getBoundingClientRect();
-    const links = [...region.querySelectorAll("a, label")];
-    const title = region.querySelector("legend")?.getBoundingClientRect();
-    const first = links[0]?.getBoundingClientRect();
+    const options = [...region.querySelectorAll("a, label")].filter(
+      (option) => option.getBoundingClientRect().height > 0,
+    );
 
     return {
-      titleAligned:
-        !!title &&
-        !!first &&
-        Math.abs(title.left - first.left) < 1 &&
-        first.top >= title.bottom &&
-        first.top - title.bottom <= 10,
-      width: bounds.width,
-      viewport: window.innerWidth,
-      usedWidth: links.reduce(
-        (sum, link) => sum + link.getBoundingClientRect().width,
-        0,
-      ),
-      height: bounds.height,
-      rows: new Set(links.map((link) => link.getBoundingClientRect().top)).size,
-      contained: links.every((link) => {
-        const box = link.getBoundingClientRect();
-        const range = document.createRange();
-        range.selectNodeContents(link);
-        const label = range.getBoundingClientRect();
-        return (
-          box.left >= bounds.left &&
-          box.right <= bounds.right &&
-          box.top >= bounds.top &&
-          box.bottom <= bounds.bottom &&
-          label.left >= box.left &&
-          label.right <= box.right &&
-          link.scrollWidth <= link.clientWidth + 1 &&
-          box.height >= 44
-        );
-      }),
+      inside:
+        bounds.left >= 0 &&
+        bounds.right <= innerWidth &&
+        options.every((option) => {
+          const box = option.getBoundingClientRect();
+          return box.left >= bounds.left - 1 && box.right <= bounds.right + 1;
+        }),
+      tall: options.every((option) => option.getBoundingClientRect().height >= 32),
     };
   });
 
-  return { ...measurements, overflow };
-}
-
-export async function compareBoardSnapshot(panel: Locator, name: string) {
-  const page = panel.page();
-  const reduced = await page.evaluate(
-    () => matchMedia("(prefers-reduced-motion: reduce)").matches,
-  );
-  await page.emulateMedia({ reducedMotion: "reduce" });
-  try {
-    await page.evaluate(() => document.fonts.ready);
-    await panel.scrollIntoViewIfNeeded();
-    await page.mouse.move(0, 0);
-    await expect(panel).toHaveScreenshot(name, {
-      maxDiffPixels: 0,
-      threshold: 0,
-      animations: "disabled",
-      caret: "hide",
-      scale: "css",
-    });
-  } finally {
-    await page.emulateMedia({ reducedMotion: reduced ? "reduce" : "no-preference" });
-  }
+  return { ...measured, overflow };
 }

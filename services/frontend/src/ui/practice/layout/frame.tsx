@@ -1,48 +1,26 @@
 import { createContext, type ReactNode, useContext } from "react";
 import { PageHeader } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
+import { Crumb, type CrumbStep } from "~/ui/page";
 import { webAddress } from "./text";
 
 export const PracticeArea = createContext<string | undefined>(undefined);
 
+type Fact = string | number | false | null | undefined;
+
 interface FrameProps {
-  label: string;
-  back?: string;
+  trail?: CrumbStep[];
+  kind?: "practice" | "writing";
+  mode?: string;
   children: ReactNode;
 }
 
-export function Frame({ label, back, children }: FrameProps) {
-  const area = useContext(PracticeArea);
-
-  return (
-    <div className="wrap page practice" data-area={area}>
-      <Crumb trail={[{ label, href: back }]} />
-      {children}
-    </div>
-  );
-}
-
-interface BannerProps {
+interface HeadProps {
   title: string;
   description?: ReactNode;
-  eyebrow?: ReactNode;
+  meta?: Fact[];
+  actions?: ReactNode;
   art?: string;
   children?: ReactNode;
-}
-
-export function Banner({ title, description, eyebrow, art, children }: BannerProps) {
-  return (
-    <div className="pr-banner">
-      <PageHeader
-        title={title}
-        description={description}
-        eyebrow={eyebrow}
-        image={art ? `/art/sections/${art}` : undefined}
-      >
-        {children}
-      </PageHeader>
-    </div>
-  );
 }
 
 interface OutsideProps {
@@ -50,6 +28,35 @@ interface OutsideProps {
   children: ReactNode;
   primary?: boolean;
   label?: string;
+}
+
+export function Frame({ trail = [], kind = "practice", mode, children }: FrameProps) {
+  const area = useContext(PracticeArea);
+
+  return (
+    <div className={`wrap page ${kind}`} data-area={area} data-mode={mode}>
+      {trail.length > 0 && <Crumb trail={trail} />}
+      {children}
+    </div>
+  );
+}
+
+export function Head({ title, description, meta, actions, art, children }: HeadProps) {
+  const facts = (meta ?? []).filter((fact) => fact || fact === 0).map(String);
+
+  return (
+    <div className="pr-banner">
+      <PageHeader
+        title={title}
+        description={description}
+        meta={facts}
+        actions={actions}
+        image={art ? `/art/sections/${art}` : undefined}
+      >
+        {children}
+      </PageHeader>
+    </div>
+  );
 }
 
 export function Outside({ href, children, primary, label }: OutsideProps) {

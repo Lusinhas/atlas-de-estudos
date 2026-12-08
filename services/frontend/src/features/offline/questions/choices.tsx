@@ -4,6 +4,7 @@ import { Notice, useTask } from "~/features/notebook/shared";
 import type { Question } from "~/features/offline";
 import { Figures, type Gallery, Material } from "~/features/offline/reader/figures";
 import { Toast } from "~/ui/elements";
+import { useSession } from "~/ui/session";
 
 type Props = { item: Question; images: Gallery; title: string };
 
@@ -11,6 +12,7 @@ export function Answer({ item, images, title }: Props) {
   const [choice, setChoice] = useState("");
   const [result, setResult] = useState("");
   const task = useTask();
+  const guest = useSession() === "none";
   const correct = choice === item.answer;
   const mark = (letter: string) =>
     !result
@@ -76,6 +78,9 @@ export function Answer({ item, images, title }: Props) {
         >
           Registrar resposta
         </button>
+        {guest && (
+          <p className="nb-guest-note">Entre para guardar seu progresso no caderno.</p>
+        )}
       </form>
       <Notice text={result} tone={correct ? "success" : "danger"} />
       <Toast {...task.notice} />

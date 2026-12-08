@@ -1,22 +1,40 @@
 import { type FormEvent, useState } from "react";
 import { type EditorState, request, useAction } from "~/features/editor/session";
-import { Icon, PanelSummary, Toast } from "~/ui/elements";
+import { ExpandSetting } from "~/features/identity/settings";
+import { Icon, Toast } from "~/ui/elements";
 import { Asset, Institution } from "./fields";
+
+const copy = {
+  arquivos: {
+    title: "Novo arquivo",
+    description: "Envie uma imagem PNG, JPEG ou WebP com texto alternativo.",
+    cue: "Enviar arquivo",
+    done: "Arquivo enviado.",
+  },
+  instituicoes: {
+    title: "Nova instituição",
+    description:
+      "Cadastre o nome completo, a sigla e o identificador usado nos endereços.",
+    cue: "Cadastrar instituição",
+    done: "Instituição cadastrada.",
+  },
+};
 
 export function Utilities({ state }: { state: EditorState }) {
   const upload = state.section === "arquivos";
-  const institution = state.section === "instituicoes";
   const action = useAction();
   const [saved, setSaved] = useState("");
 
-  if (!upload && !institution) {
+  if (!upload && state.section !== "instituicoes") {
     return null;
   }
 
-  function submit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
+  const text = upload ? copy.arquivos : copy.instituicoes;
 
-    const body = new FormData(e.currentTarget);
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+
+    const body = new FormData(event.currentTarget);
 
     if (upload && !String(body.get("key") ?? "").trim()) {
       body.delete("key");
@@ -28,36 +46,49 @@ export function Utilities({ state }: { state: EditorState }) {
       const result = await request(resource, "POST", state.token ?? "", payload);
       setSaved(result.id);
 
-      return upload ? "Arquivo enviado." : "Instituição cadastrada.";
+      return text.done;
     });
   }
 
-  const title = upload ? "Enviar arquivo" : "Cadastrar instituição";
-  const record = `/admin/${state.section}/${encodeURIComponent(saved)}`;
-
   return (
-    <details className="editor-utility disclosure">
-      <PanelSummary>
-        <Icon name="plus" size={16} />
-        <span>{title}</span>
-        <Icon name="down" size={16} />
-      </PanelSummary>
-      <div className="disclosure-content">
-        <form method="post" className="field-rows" onSubmit={submit}>
+    <div className="settings-rows editor-utility">
+      <ExpandSetting
+        title={text.title}
+        description={text.description}
+        cue={text.cue}
+        icon="plus"
+      >
+        <form method="post" className="setting-form field-grid" onSubmit={submit}>
           {upload ? <Asset /> : <Institution />}
-          <div className="row-actions">
-            <button className="button primary" disabled={action.pending} type="submit">
-              {institution ? "Salvar instituição" : title}
-            </button>
-            {saved && (
-              <a className="button editor-saved" href={record}>
-                Editar registro
-              </a>
-            )}
-          </div>
+          <Commands
+            label={upload ? text.cue : "Salvar instituição"}
+            pending={action.pending}
+            record={saved ? `/admin/${state.section}/${encodeURIComponent(saved)}` : ""}
+          />
           <Toast {...action.notice} />
         </form>
-      </div>
-    </details>
+      </ExpandSetting>
+    </div>
+  );
+}
+
+function Commands(props: { label: string; pending: boolean; record: string }) {
+  return (
+    <div className="row-actions">
+      <button
+        className="button primary"
+        type="submit"
+        aria-disabled={props.pending || undefined}
+        data-busy={props.pending || undefined}
+      >
+        {props.label}
+      </button>
+      {props.record && (
+        <a className="button editor-saved" href={props.record}>
+          <Icon name="edit" size={16} />
+          Editar registro
+        </a>
+      )}
+    </div>
   );
 }

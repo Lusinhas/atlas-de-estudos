@@ -1,49 +1,60 @@
 import type { Label } from "~/features/practice/transport";
-import { caption } from "~/ui/practice";
+import type { Facet, Option } from "~/ui/filters";
+import { caption, offered } from "~/ui/practice";
 
-export const fields = [
-  ["Instituição", "instituicoes", "institutions"],
-  ["Ano", "anos", "years"],
-  ["Área", "areas", "areas"],
-  ["Assunto", "assuntos", "subjects"],
-  ["Tipo", "tipos", "kinds"],
-  ["Fase", "fases", "phases"],
-  ["Dificuldade", "dificuldades", "difficulties"],
+interface Source {
+  name: string;
+  label: string;
+  key: string;
+  all?: string;
+  more?: boolean;
+}
+
+const sources: Source[] = [
+  { name: "instituicoes", label: "Banca", key: "institutions" },
+  { name: "anos", label: "Ano", key: "years", all: "Todos" },
+  { name: "areas", label: "Área", key: "areas" },
+  { name: "assuntos", label: "Assunto", key: "subjects", all: "Todos", more: true },
+  { name: "tipos", label: "Tipo", key: "kinds", all: "Todos", more: true },
+  { name: "fases", label: "Fase", key: "phases", more: true },
+  { name: "dificuldades", label: "Dificuldade", key: "difficulties", more: true },
 ];
 
-export const orders = [
-  { value: "recentes", label: "Mais recentes" },
-  { value: "antigas", label: "Mais antigas" },
-  { value: "dificuldade", label: "Dificuldade" },
-];
+const solved: Facet = {
+  name: "comResolucao",
+  label: "Resolução",
+  more: true,
+  options: [{ value: "true", label: "Com resolução" }],
+};
 
-export const solved = [{ value: "true", label: "Com resolução" }];
+const order: Facet = {
+  name: "ordem",
+  label: "Ordenar",
+  all: "Mais recentes",
+  align: "end",
+  options: [
+    { value: "antigas", label: "Mais antigas" },
+    { value: "dificuldade", label: "Mais fáceis primeiro" },
+  ],
+};
 
-export const filterNames = [
-  "busca",
-  "ordem",
-  "comResolucao",
-  ...fields.map(([, name]) => name),
-];
+export function bankFacets(facets: Record<string, Label[]>, url: URL): Facet[] {
+  const described = sources.map(
+    ({ key, ...source }): Facet => ({
+      ...source,
+      multiple: ["instituicoes", "anos"].includes(source.name),
+      options: facetOptions(key, facets[key]),
+    }),
+  );
 
-export const refinements = sentence([
-  ...fields.slice(2).map(([label]) => label),
-  "Ordenação",
-  "Resolução",
-]);
+  return [...offered(described, url), solved, order];
+}
 
-export function facetOptions(key: string, items: Label[] = []) {
+function facetOptions(key: string, items: Label[] = []): Option[] {
   return items.filter((item) => key !== "kinds" || item.kind !== "redacao").map(option);
 }
 
-function sentence(labels: string[]) {
-  const words = labels.map((label) => label.toLowerCase());
-  const text = `${words.slice(0, -1).join(", ")} e ${words.at(-1)}`;
-
-  return text.charAt(0).toUpperCase() + text.slice(1);
-}
-
-function option(item: Label) {
+function option(item: Label): Option {
   const value = String(
     item.slug ??
       item.value ??
@@ -54,5 +65,9 @@ function option(item: Label) {
       "",
   );
 
-  return { value, label: item.shortName ?? item.name ?? caption(value) };
+  return {
+    value,
+    label: item.shortName ?? item.name ?? caption(value),
+    count: item.count,
+  };
 }

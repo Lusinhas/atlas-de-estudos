@@ -5,45 +5,31 @@
   gap: var(--space-3);
 }
 
+.action-swap {
+  justify-items: center;
+}
+
 .action-label {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
 }
 
-.action-busy {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-}
-
 .button[data-busy] {
-  position: relative;
-  border-color: var(--control-line);
-  background: var(--overlay);
-  color: var(--text);
-  box-shadow: var(--depth-key-pressed);
   cursor: progress;
 }
 
-.button[data-busy] > .action-label {
-  visibility: hidden;
+.action-error {
+  align-items: flex-start;
+  margin: 0;
 }
 
-.button.primary[data-busy] {
-  border-color: var(--blue-700);
-  background: var(--accent-press);
-  color: var(--accent-ink);
+.action-error > .icon {
+  flex: none;
+  margin-top: 0.15em;
 }
 
-.button.danger[data-busy] {
-  border-color: var(--danger-line);
-  background: var(--danger-surface);
-  color: var(--danger);
-}
-
-@container board (width < 34rem) {
+@media (max-width: 720px) {
   .row-actions > .button {
     flex: 1 1 auto;
   }

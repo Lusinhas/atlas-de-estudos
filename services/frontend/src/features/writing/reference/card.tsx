@@ -9,7 +9,7 @@ export function ReferenceCard({ item }: { item: Reference }) {
         <span className="wr-ref-title">
           <strong>{item.name}</strong>
           {item.author && (
-            <span className="pr-line">
+            <span className="meta">
               <span>{item.author}</span>
             </span>
           )}

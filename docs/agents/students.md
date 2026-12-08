@@ -19,7 +19,7 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
   - [issue.rs](../../services/backend/src/features/student/session/issue.rs) — Vincula a sessão ao estado atual de senha e fatores e troca sua credencial ao concluir a segunda etapa.
 - **signin/**
   - [mod.rs](../../services/backend/src/features/student/signin/mod.rs) — Agrupa a autenticação por senha e a leitura do estado da sessão.
-  - [credentials.rs](../../services/backend/src/features/student/signin/credentials.rs) — Valida origem, limita tentativas e verifica credenciais no login. Ao sair, revoga a sessão e expira o cookie.
+  - [credentials.rs](../../services/backend/src/features/student/signin/credentials.rs) — Valida origem, limita tentativas e verifica credenciais no login. Ao sair, revoga a sessão, pede à sala do caderno que feche as conexões em tempo real da sessão e expira o cookie.
   - [password.rs](../../services/backend/src/features/student/signin/password.rs) — Confere a senha atual e a sessão, grava o novo hash Argon2 e revoga todas as sessões do estudante no mesmo lote D1.
   - [status.rs](../../services/backend/src/features/student/signin/status.rs) — Combina a política pública efetiva com o estado e os métodos disponíveis para a própria sessão.
 

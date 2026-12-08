@@ -9,6 +9,10 @@ pub(super) fn register(doc: &mut Contract) {
     course["cover"] = optional("Asset");
     course["icon"] = optional("Icon");
     course["category"] = optional("Category");
+    course["readingMinutes"] = json!({
+        "type": "integer",
+        "description": "Soma dos minutos de leitura das aulas publicadas do curso."
+    });
 
     doc.schema(
         "Course",

@@ -16,15 +16,14 @@ const numeral = /^[IVXLCDM]+[.)]\s+/u;
 export function ExampleCard({ example, changed = false, formula = false }: Props) {
   return (
     <div className="st-examplecard" data-changed={changed || undefined}>
-      {example.board && <Citation example={example} />}
-      <div className="st-examplebody">
+      <div className="sheet-body st-examplebody">
         {example.support && <Support text={example.support} />}
         {example.situation && <RichText value={example.situation} />}
         <div className="st-prompt">
           <RichText value={example.prompt} />
         </div>
         {example.method && (
-          <aside>
+          <aside className="st-hint">
             <h3>
               <Icon name="compass" size={16} />
               {example.board ? "Ponto de partida" : "Por onde começar"}
@@ -34,6 +33,28 @@ export function ExampleCard({ example, changed = false, formula = false }: Props
         )}
       </div>
       <Resolution example={example} formula={formula} />
+    </div>
+  );
+}
+
+export function Origin({ example }: { example: Example }) {
+  const internal = Boolean(example.questionId);
+  const source = internal ? `/questoes/${example.questionId}` : example.sourceUrl;
+  const exam = [example.board, example.year].filter(Boolean).join(" ");
+
+  if (!exam) {
+    return null;
+  }
+
+  return (
+    <div className="st-origin">
+      <p className="meta">
+        <span>
+          Baseado em <b className="st-origin-exam">{exam}</b>
+        </span>{" "}
+        {example.number != null && <span>Questão {example.number}</span>}
+      </p>
+      {source && <Source href={source} internal={internal} />}
     </div>
   );
 }
@@ -59,42 +80,17 @@ function Support({ text }: { text: string }) {
   );
 }
 
-function Citation({ example }: { example: Example }) {
-  const internal = Boolean(example.questionId);
-  const source = internal ? `/questoes/${example.questionId}` : example.sourceUrl;
-  const caption = `Questão de origem${source && !internal ? " · PDF da prova" : ""}`;
-  const citation = [example.board, example.year, "· Questão", example.number].join(" ");
-
-  return source ? (
-    <a
-      className="st-row st-step st-citation"
-      href={source}
-      aria-label={`${caption}: ${citation}${internal ? "" : " (abre em nova aba)"}`}
-      target={internal ? undefined : "_blank"}
-      rel="noreferrer"
-    >
-      <Origin caption={caption} citation={citation} />
-      <span className="st-cue">
-        <Icon name={internal ? "arrow" : "externalFile"} size={16} />
-      </span>
+function Source({ href, internal }: { href: string; internal: boolean }) {
+  return internal ? (
+    <a className="st-origin-link" href={href}>
+      Ver questão original
+      <Icon name="arrow" size={16} />
     </a>
   ) : (
-    <p className="st-step st-citation" data-static>
-      <Origin caption={caption} citation={citation} />
-    </p>
-  );
-}
-
-function Origin({ caption, citation }: { caption: string; citation: string }) {
-  return (
-    <>
-      <span className="st-index" aria-hidden="true">
-        <Icon name="question" size={16} />
-      </span>
-      <span className="st-text">
-        <small>{caption}</small>
-        <strong>{citation}</strong>
-      </span>
-    </>
+    <a className="st-origin-link" href={href} target="_blank" rel="noreferrer">
+      Ver prova original
+      <span className="visually-hidden"> (PDF, abre em nova aba)</span>
+      <Icon name="externalFile" size={16} />
+    </a>
   );
 }

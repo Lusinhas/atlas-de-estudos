@@ -2,7 +2,7 @@ import { expect, type Page, test } from "@playwright/test";
 import { closeBrowser } from "~/platform/hosting";
 import { code, passkeys } from "./authenticator";
 import { sessionCookie, signIn, signOut, studentSite } from "./fixture";
-import { enrollPasskey, enrollTotp } from "./index";
+import { enrollPasskey, enrollTotp, openSecurity } from "./index";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
 
@@ -16,7 +16,8 @@ test("as janelas de configuração animam a entrada e a saída e devolvem o foco
 
   try {
     await signIn(page, site.origin, site.first);
-    await expect(page.getByRole("heading", { name: "Minha conta" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Perfil", level: 1 })).toBeVisible();
+    await openSecurity(page);
     await page.evaluate(() => {
       document.addEventListener("transitionrun", (event) => {
         const dialog = event.target;
@@ -147,6 +148,8 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     );
     await entry.fill(await code(enrollment.uri));
     await factors.getByRole("button", { name: "Confirmar código" }).click();
+    await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
+    await openSecurity(page);
 
     await expect(
       page.getByRole("button", { name: "Remover aplicativo autenticador" }),

@@ -1,4 +1,5 @@
 import type { Entry } from "~/features/notebook/database";
+import { fold } from "~/features/notebook/highlight";
 import { href } from "~/features/notebook/shared";
 
 export const collections: Record<string, string> = {
@@ -36,6 +37,8 @@ export function describe(entry: Entry) {
   const body = String(value.body ?? value.text ?? value.writing ?? value.choice ?? "");
   const subject = String(value.subject ?? value.topic ?? "");
   const search = fold([title, body, subject, label].join(" "));
+  const excerpt =
+    group === "answer" && /^[a-z]$/i.test(body) ? `Alternativa ${body}` : body;
 
   return {
     entry,
@@ -46,9 +49,25 @@ export function describe(entry: Entry) {
     title,
     group,
     body,
+    excerpt,
     search,
+    marks: flags(group, value),
     url: href(value.href),
   };
+}
+
+function flags(group: string, value: Entry["value"]) {
+  const marks: [string, string][] = [];
+
+  if (group === "answer" && typeof value.correct === "boolean") {
+    marks.push(value.correct ? ["Correta", "success"] : ["Incorreta", "danger"]);
+  }
+
+  if (group === "answer" && value.review) {
+    marks.push(["Na fila de revisão", "warning"]);
+  }
+
+  return marks;
 }
 
 export type RecordItem = ReturnType<typeof describe>;
@@ -63,14 +82,6 @@ export function arrange(rows: Entry[], kept: (RecordItem | undefined)[]) {
   }
 
   return visible.sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt));
-}
-
-export function fold(value: string) {
-  return value
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .toLocaleLowerCase("pt-BR")
-    .trim();
 }
 
 export function belongs(item: RecordItem, group: string) {

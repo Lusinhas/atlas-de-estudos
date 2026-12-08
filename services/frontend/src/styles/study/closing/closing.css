@@ -1,32 +1,52 @@
-.st-closing {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-4);
+.st-finish > .sheet-body {
+  gap: var(--space-3);
 }
 
-.st-lessonactions {
+.st-status {
+  gap: var(--space-3) var(--space-8);
+}
+
+.st-status > div {
+  padding: 0;
+}
+
+.st-status dd {
+  display: inline-flex;
   align-items: center;
-  scroll-margin-top: var(--space-20);
+  gap: var(--space-2);
 }
 
-.st-lessonactions .st-complete {
+.st-status .st-done-mark {
+  width: 18px;
+  height: 18px;
+}
+
+.st-next {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.st-next-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-finish .st-box-foot > .st-complete,
+.st-finish .st-box-foot > .st-signin {
   margin-inline-end: auto;
 }
 
-.st-lessonactions > [role="status"] {
-  flex-basis: 100%;
-  order: 2;
-  margin: 0;
-  padding: 0 var(--space-2) var(--space-1);
-}
-
-@container reader-column (max-width: 32rem) {
-  .st-lessonactions > .button {
-    flex: 1 1 0;
-    min-width: 0;
+@container reader-column (max-width: 34rem) {
+  .st-finish .st-box-foot > .st-complete,
+  .st-finish .st-box-foot > .st-signin {
+    flex: 1 1 100%;
+    margin-inline-end: 0;
   }
 
-  .st-lessonactions .st-complete {
-    flex-basis: 100%;
+  .st-finish .st-next {
+    flex: 1 1 100%;
+    order: -1;
   }
 }

@@ -41,13 +41,23 @@ export async function signIn(
   user: Awaited<ReturnType<typeof learner>>,
   remember = false,
 ) {
-  await page.goto(`${origin}/?conta=entrar`);
-  await page.getByRole("textbox", { name: "E-mail", exact: true }).fill(user.email);
-  await page.getByLabel("Senha", { exact: true }).fill(user.password);
+  await page.goto(`${origin}/?acesso=entrar&next=/conta`);
+  const dialog = page.getByRole("dialog", { name: "Entrar no Atlas" });
+  await dialog.getByRole("textbox", { name: "E-mail", exact: true }).fill(user.email);
+  await dialog.getByLabel("Senha", { exact: true }).fill(user.password);
   if (remember) {
-    await page.getByRole("checkbox", { name: "Lembrar de mim" }).check();
+    await dialog.getByRole("checkbox", { name: "Lembrar de mim" }).check();
   }
-  await page.getByRole("button", { name: "Entrar", exact: true }).click();
+  await dialog.getByRole("button", { name: "Entrar", exact: true }).click();
+}
+
+export async function enter(
+  page: Page,
+  origin: string,
+  user: Awaited<ReturnType<typeof learner>>,
+) {
+  await signIn(page, origin, user);
+  await page.waitForURL((url) => !url.searchParams.has("acesso"));
 }
 
 export async function signOut(page: Page, origin: string) {

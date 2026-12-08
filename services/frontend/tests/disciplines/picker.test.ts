@@ -134,7 +134,7 @@ test("o seletor oferece os objetos 3D, a imagem própria e a opção sem ícone"
   );
   const radios = html.match(/type="radio" name="icon"/g) ?? [];
 
-  expect(html).toContain("<legend>Ícone</legend>");
+  expect(html).toContain(">Ícone</legend>");
   expect(radios).toHaveLength(models.length + 2);
   expect(html).toContain('name="icon" checked="" value="flask"');
   expect(html).toContain('value="image"');

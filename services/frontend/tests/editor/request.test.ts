@@ -81,9 +81,10 @@ test("o HTML editorial mantém a coleção, os campos da proposta e a busca de a
   const essayHtml = await essay.text();
   expect(essay.status).toBe(200);
   expect(essayHtml).toMatch(/<a href="\/admin\/redacoes">Redações<\/a>/u);
-  expect(essayHtml).toMatch(/<span class="eyebrow signal">Redações<\/span>/u);
+  expect(essayHtml).toMatch(/<a href="\/admin\/redacoes"[^>]*aria-current="page"/u);
   expect(essayHtml).toMatch(/<h1[^>]*>Novo registro<\/h1>/u);
-  expect(essayHtml).toMatch(/<h2[^>]*>Criar registro<\/h2>/u);
+  expect(essayHtml).toMatch(/<h2[^>]*>Identificação<\/h2>/u);
+  expect(essayHtml).toMatch(/<button[^>]*type="submit"[^>]*>[\s\S]*?Criar registro/u);
   expect(essayHtml).toMatch(/name="title"[\s\S]*name="slug"[\s\S]*name="year"/u);
   expect(essayHtml).toMatch(
     /name="context"[\s\S]*<input\b(?=[^>]*name="sourceUrl")(?=[^>]*type="url")/u,

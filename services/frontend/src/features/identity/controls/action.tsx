@@ -14,6 +14,7 @@ interface ActionProps {
   variant?: Variant;
   className?: string;
   onBusy?: (busy: boolean) => void;
+  footer?: (actions: ReactNode) => ReactNode;
   children?: ReactNode;
 }
 
@@ -38,6 +39,21 @@ export function Action(props: ActionProps) {
   const submission = useSubmission(perform, blocked, onBusy);
   const { ready, busy, notice, error, commit, clear } = submission;
   useFieldError(form, problem, error);
+  const buttons = (
+    <>
+      {cancel && (
+        <button className="button" type="button" disabled={busy} onClick={cancel}>
+          Cancelar
+        </button>
+      )}
+      <Submit
+        label={label}
+        variant={variant}
+        busy={busy}
+        disabled={blocked || !ready}
+      />
+    </>
+  );
 
   return (
     <form
@@ -49,20 +65,9 @@ export function Action(props: ActionProps) {
       aria-busy={busy}
     >
       {children}
-      <div className="row-actions">
-        {cancel && (
-          <button className="button" type="button" disabled={busy} onClick={cancel}>
-            Cancelar
-          </button>
-        )}
-        <Submit
-          label={label}
-          variant={variant}
-          busy={busy}
-          disabled={blocked || !ready}
-        />
-      </div>
-      {error && <Problem id={problem} message={error.message} />}
+      {props.footer && error && <Problem id={problem} message={error.message} />}
+      {props.footer?.(buttons) ?? <div className="row-actions">{buttons}</div>}
+      {!props.footer && error && <Problem id={problem} message={error.message} />}
       <Toast message={notice?.message ?? ""} tone={notice?.tone} dismiss={clear} />
     </form>
   );
@@ -82,15 +87,21 @@ function Submit({ label, variant, busy, disabled }: SubmitProps) {
       disabled={disabled}
       aria-disabled={busy || undefined}
     >
-      <span className="action-label">{label}</span>
-      {busy && <span className="action-busy">Aguarde…</span>}
+      <span className="swap action-swap">
+        <span className="action-label" data-hidden={busy || undefined}>
+          {label}
+        </span>
+        <span className="action-busy" data-hidden={busy ? undefined : ""}>
+          Aguarde…
+        </span>
+      </span>
     </button>
   );
 }
 
 function Problem({ id, message }: { id: string; message: string }) {
   return (
-    <p className="row-note danger action-error" id={id} aria-hidden="true">
+    <p className="field-error action-error" id={id} aria-hidden="true">
       <Icon name="alert" size={16} />
       {message}
     </p>

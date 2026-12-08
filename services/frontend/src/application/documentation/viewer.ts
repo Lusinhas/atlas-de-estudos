@@ -1,4 +1,5 @@
 import type SwaggerUI from "swagger-ui";
+import { watchAppearance } from "~/ui/appearance";
 import { enhanceMenu } from "~/ui/header/motion";
 
 import { glyphArrows } from "./arrows";
@@ -8,6 +9,7 @@ declare const SwaggerUIBundle: typeof SwaggerUI;
 const contract = new URL("/api/openapi.json", location.origin);
 const hidden = () => null;
 
+watchAppearance();
 enhanceMenu();
 SwaggerUIBundle({
   dom_id: "#swagger-ui",

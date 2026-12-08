@@ -5,10 +5,15 @@ import {
   request,
   useAction,
 } from "~/features/editor/session";
+import { ContentSection } from "~/features/identity/settings";
 import { Toast } from "~/ui/elements";
 import { Current } from "./current";
 import { Statement } from "./statement";
 import { Commands, HintSteps } from "./steps";
+
+const help =
+  "Até 500 caracteres por pista. O estudante abre uma pista de cada vez enquanto " +
+  "resolve a questão.";
 
 export function Hints({ state }: { state: EditorState }) {
   const action = useAction();
@@ -16,7 +21,6 @@ export function Hints({ state }: { state: EditorState }) {
   const [remote, setRemote] = useState<Row>();
   const path = `questions/${encodeURIComponent(state.id)}`;
   const token = state.token ?? "";
-  const number = state.item?.number;
 
   function save(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -43,34 +47,33 @@ export function Hints({ state }: { state: EditorState }) {
     });
   }
 
+  function adopt(latest: Row) {
+    setRevision(latest.revision);
+    setRemote(undefined);
+  }
+
   return (
-    <div className="hint-sheet">
-      <form
-        className="board"
-        method="post"
-        aria-labelledby="hint-heading"
-        onSubmit={save}
-      >
-        <header className="board-head">
-          <h2 id="hint-heading">Pistas da questão</h2>
-          <p>Até 500 caracteres por pista</p>
-        </header>
-        <div className="field-rows">
+    <form
+      className="editor-form"
+      method="post"
+      aria-labelledby="hint-heading"
+      onSubmit={save}
+    >
+      <div className="editor-form-main">
+        <ContentSection
+          title="Pistas da questão"
+          description={help}
+          headingId="hint-heading"
+        >
           <HintSteps hints={state.item?.hints} />
-          {remote && (
-            <Current
-              remote={remote}
-              adopt={() => {
-                setRevision(remote.revision);
-                setRemote(undefined);
-              }}
-            />
-          )}
-          <Commands blocked={action.pending || !!remote} />
-        </div>
+          {remote && <Current remote={remote} adopt={() => adopt(remote)} />}
+        </ContentSection>
+      </div>
+      <aside className="editor-form-side" aria-label="Ações e enunciado da questão">
+        <Commands blocked={!!remote} pending={action.pending} />
+        <Statement statement={state.item?.statement} />
         <Toast {...action.notice} />
-      </form>
-      <Statement statement={state.item?.statement} number={number} />
-    </div>
+      </aside>
+    </form>
   );
 }

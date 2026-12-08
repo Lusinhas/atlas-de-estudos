@@ -1,26 +1,39 @@
-import { WritingFrame } from "~/features/writing/layout";
+import { Move, NextStep } from "~/features/practice/layout";
 import type { Model } from "~/features/writing/reader";
-import { Banner, Reading } from "~/ui/practice";
+import { Frame, Head, Reading } from "~/ui/practice";
 import { Notes } from "./notes";
+
+const trail = [
+  { label: "Oficina de redação", href: "/redacoes" },
+  { label: "Modelos de redação", href: "/redacoes/modelos" },
+];
 
 export function ModelPage({ model: m }: { model: Model }) {
   return (
-    <WritingFrame label="Modelos de redação" back="/redacoes/modelos">
-      <Banner
-        eyebrow="Modelo comentado"
+    <Frame kind="writing" trail={[...trail, { label: m.title }]}>
+      <Head
         title={m.title}
-        description={m.theme}
-        art="models.png"
+        meta={[m.board, m.year, m.genre, m.author && `Por ${m.author}`, m.theme]}
       />
       <div className="pr-detail">
-        <article className="pr-main wr-text" aria-labelledby="modelo-texto">
-          <h2 id="modelo-texto" className="visually-hidden">
-            Texto do modelo
-          </h2>
-          <Reading blocks={m.content} />
-        </article>
+        <div className="pr-main">
+          <article className="pr-panel wr-text" aria-labelledby="modelo-texto">
+            <h2 id="modelo-texto" className="visually-hidden">
+              Texto do modelo
+            </h2>
+            <Reading blocks={m.content} />
+          </article>
+          <NextStep detail="Agora escreva o seu texto.">
+            <Move href="/redacoes/modelos" tone="quiet" icon="list">
+              Ver outros modelos
+            </Move>
+            <Move href="/redacoes" tone="primary">
+              Escolher uma proposta
+            </Move>
+          </NextStep>
+        </div>
         <Notes model={m} />
       </div>
-    </WritingFrame>
+    </Frame>
   );
 }

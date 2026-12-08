@@ -13,66 +13,65 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
   - **features/**
 
+    - **access/**
+      - [dialog.spec.ts](../../tests/suites/features/access/dialog.spec.ts) — Na instalação aberta, no computador e no celular, abre a janela pelo **Entrar** do menu lateral e confere `?acesso=entrar` no endereço, o foco no e-mail, a ausência do ícone e a animação, troca para **Criar conta** e volta ao login sem fechar a janela e a fecha com Escape, devolvendo o foco a quem abriu, com **Fechar**, com um clique no fundo e com **Voltar** do navegador. Confere também a chegada com a sessão na mesma página, o acesso da equipe pelo menu **Mais** até a área editorial e os endereços antigos, que abrem a janela sem animação com movimento reduzido e mostram a página completa sem JavaScript.
+      - [landing.spec.ts](../../tests/suites/features/access/landing.spec.ts) — Com login obrigatório, confere que **Entrar** abre a janela sobre a apresentação do início público e devolve o foco ao fechar, que um caminho protegido e o cartão de um caminho levam o destino em `next` e voltam a ele depois da entrada e que um destino de outra origem termina no início.
+      - [support.ts](../../tests/suites/features/access/support.ts) — Localiza a janela de acesso pelo nome, abre **Entrar** no pé do menu lateral, passando pela gaveta no celular, preenche e envia as credenciais e confere a janela fechada sem `acesso` no endereço e a duração da animação de abertura conforme o movimento reduzido.
     - **disciplines/**
 
+      - **curriculum/**
+        - [family.spec.ts](../../tests/suites/features/disciplines/curriculum/family.spec.ts) — Segue da tabela de categorias para **Disciplinas desta categoria**, cria pelo registro uma disciplina com a categoria preenchida por `?categoria=` e, na disciplina ainda sem etapas, abre **Nova etapa nesta disciplina** com a disciplina preenchida.
       - **editor/**
-        - [catalog.spec.ts](../../tests/suites/features/disciplines/editor/catalog.spec.ts) — Cria pela área editorial uma categoria e uma disciplina com ícones 3D diferentes e uma etapa, confere a etapa com o nome da disciplina na aula, os ícones desenhados na faixa de áreas, na linha do curso, na abertura da área e na página do curso, e leva o nome de uma categoria editada à biblioteca e ao banco de questões.
-        - [errors.spec.ts](../../tests/suites/features/disciplines/editor/errors.spec.ts) — Mostra o identificador inválido junto ao campo, com foco e descrição acessível, sem perder o ícone escolhido, e a exclusão recusada de uma categoria com disciplinas junto da ação.
-        - [keyboard.spec.ts](../../tests/suites/features/disciplines/editor/keyboard.spec.ts) — Percorre o seletor de ícone com as setas, confere o foco âmbar e a seleção invertida, grava a escolha pelo teclado e mede alvos de 44 px e a grade de duas colunas sem rolagem lateral a 320 px.
-        - [upload.spec.ts](../../tests/suites/features/disciplines/editor/upload.spec.ts) — Exige a descrição e recusa o SVG antes do envio, envia um PNG como ícone próprio, grava a disciplina e confere a imagem na linha da biblioteca e na abertura do curso.
+        - [catalog.spec.ts](../../tests/suites/features/disciplines/editor/catalog.spec.ts) — Cria pela área editorial uma categoria e uma disciplina com ícones 3D diferentes e uma etapa, confere a etapa com o nome da disciplina na aula, os ícones desenhados no título da prateleira da área, no cartão do curso e na abertura do curso, a área marcada no filtro da biblioteca e leva o nome de uma categoria editada ao filtro e à prateleira da biblioteca e ao filtro de áreas do banco de questões.
+        - [errors.spec.ts](../../tests/suites/features/disciplines/editor/errors.spec.ts) — Mostra o identificador inválido junto ao campo, com foco e descrição acessível, sem perder o ícone escolhido, e a exclusão recusada de uma categoria com disciplinas junto da ação, com a categoria mantida na tabela da coleção.
+        - [keyboard.spec.ts](../../tests/suites/features/disciplines/editor/keyboard.spec.ts) — Percorre o seletor de ícone com as setas, confere o contorno de foco com o token `--focus` e a escolhida com o fundo `--choice`, grava a escolha pelo teclado e mede alvos de 44 px e a grade de duas colunas sem rolagem lateral a 320 px.
+        - [upload.spec.ts](../../tests/suites/features/disciplines/editor/upload.spec.ts) — Exige a descrição e recusa o SVG antes do envio, envia um PNG como ícone próprio, grava a disciplina e confere a imagem no cartão da biblioteca e na abertura do curso.
       - **support/**
-        - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão e espera o desenho dos ícones 3D.
+        - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão, espera o endereço do registro salvo para ler o identificador e espera o desenho dos ícones 3D.
     - **documentation/**
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
       - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas, inclusive em cores forçadas, e que o menu da documentação fecha com Escape, toque fora e retorno pelo histórico no celular.
     - **enrollment/**
 
-      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e as políticas de acervo, cadastro e confirmação definidas pelo ambiente sem alterar as preferências salvas.
+      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e as políticas de acervo, cadastro e confirmação definidas pelo ambiente, nas chaves de **Políticas de acesso**, sem alterar as preferências salvas.
       - [confirmation.spec.ts](../../tests/suites/features/enrollment/confirmation.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o retorno ao login e o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
-      - [index.ts](../../tests/suites/features/enrollment/index.ts) — Preenche o cadastro público e confere o bloqueio de contas pendentes e a privacidade do endereço no navegador.
+      - [index.ts](../../tests/suites/features/enrollment/index.ts) — Abre o cadastro pelo link **Criar conta** da janela de acesso, entra e confere a marca de sessão `data-session="student"` e os métodos vazios em **Segurança**, o bloqueio de contas pendentes e a privacidade do endereço no navegador.
       - [manager.ts](../../tests/suites/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
-      - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela interface, usa a mesma sessão no painel e verifica o bloqueio da gestão de contas.
+      - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela tabela de contas, entra com a mesma sessão de estudante na área editorial e confere a **Visão geral**, o bloqueio das contas, da auditoria e das seções do site, a documentação da API sem as rotas administrativas e o menu **Área editorial** sem os links de contas, seções do site e auditoria.
 
     - **entry/**
+      - **editor/**
+        - [choices.spec.ts](../../tests/suites/features/entry/editor/choices.spec.ts) — Abre uma questão na área editorial e confere as alternativas com o campo **Opcional**, sem a lista **Gabarito** e com B marcada como correta, marca C pelo **Correta** da própria linha e verifica que **Salvar registro** grava `C` no gabarito lido pela API.
       - **home/**
-        - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
+        - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público, abre e fecha a janela de entrada e segue o caminho protegido de entrada.
         - [motion.spec.ts](../../tests/suites/features/entry/home/motion.spec.ts) — Confere a entrada da apresentação em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a apresentação e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL e o botão **Pausar animações** do painel de aparência, que para as cenas e continua valendo depois de recarregar.
         - [entry.ts](../../tests/suites/features/entry/home/entry.ts) — Encontra o atalho **Entrar** na barra superior ou, nas telas estreitas, na gaveta do menu.
       - **links/**
         - [links.spec.ts](../../tests/suites/features/entry/links/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
       - **team/**
-        - [session.ts](../../tests/suites/features/entry/team/session.ts) — Abre a sessão editorial pela API para os cenários da equipe e da navegação editorial.
-        - [team.spec.ts](../../tests/suites/features/entry/team/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la. Percorre busca, cadastro, área atual na navegação e histórico em tabela e confirma ou cancela a exclusão de um registro pela janela modal.
+        - [busy.spec.ts](../../tests/suites/features/entry/team/busy.spec.ts) — Confere que **Entrar na administração** troca o rótulo por **Aguarde…** sem mudar de largura e mostra a linha de espera, que para com as animações pausadas, e que o botão volta ao normal depois da recusa.
+        - [sections.spec.ts](../../tests/suites/features/entry/team/sections.spec.ts) — Oculta **Questões** em **Seções do site**, confere o envio só da mudança, a visibilidade pública e a entrada **Ocultação** no histórico e, num conflito 409, recarrega as chaves e explica que outra pessoa mudou as seções.
+        - [session.ts](../../tests/suites/features/entry/team/session.ts) — Abre a sessão editorial pela API e segura o pedido de entrada da equipe para os cenários que conferem o botão em espera.
+        - [team.spec.ts](../../tests/suites/features/entry/team/team.spec.ts) — Verifica o cartão de acesso da equipe na instalação de leitura aberta, a recusa da senha com uma única tentativa e a chegada à **Visão geral** ao corrigi-la, com a **Conta editorial**. Busca uma aula na tabela da coleção, cadastra uma instituição, filtra a auditoria e confirma ou cancela a exclusão de um registro pela janela modal.
 
     - **exams/**
-      - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Alterna zero, uma e oito bancas no D1, confere a navegação por instituição e por simulados e exercita filtros de ano e busca.
+      - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Confere o arquivo sem provas só com a busca, a instituição escolhida que conserva a busca digitada e o ano, a opção **Todas**, muitas instituições no menu, com busca própria e nomes longos que cabem no computador e na folha do celular, e os anos do mais recente ao mais antigo e as fases nos menus.
       - [booklet.spec.ts](../../tests/suites/features/exams/booklet.spec.ts) — Confere no Worker a sequência de questões distribuídas entre um caderno e seu complemento.
-      - [selection.spec.ts](../../tests/suites/features/exams/selection.spec.ts) — Combina instituições e verifica resultados, histórico e animação com e sem preferência por movimento reduzido e envio sem JavaScript.
-      - [layout.ts](../../tests/suites/features/exams/layout.ts) — Mede o painel de instituições no Chromium e verifica se todos os nomes e controles couberam nas linhas disponíveis.
-      - **snapshots/**
-        - **celular/**
-          - [instituicoes-marcadas.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-marcadas.png) — Registra o seletor com uma seleção múltipla no celular.
-          - [instituicoes-muitas.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-muitas.png) — Registra o seletor com várias instituições disponíveis no celular.
-          - [instituicoes-nenhuma.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-nenhuma.png) — Registra o seletor com o acervo sem instituições no celular.
-          - [instituicoes-uma.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-uma.png) — Registra o seletor com uma instituição disponível no celular.
-        - **computador/**
-          - [instituicoes-marcadas.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-marcadas.png) — Registra o seletor com uma seleção múltipla no computador.
-          - [instituicoes-muitas.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-muitas.png) — Registra o seletor com várias instituições disponíveis no computador.
-          - [instituicoes-nenhuma.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-nenhuma.png) — Registra o seletor com o acervo sem instituições no computador.
-          - [instituicoes-uma.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-uma.png) — Registra o seletor com uma instituição disponível no computador.
+      - [selection.spec.ts](../../tests/suites/features/exams/selection.spec.ts) — Combina instituições pelo menu ou pela folha, verifica a lista atualizada no lugar, o total anunciado, o histórico e a opção **Todas**, e envia o conjunto sem JavaScript por links e pelo formulário GET.
+      - [layout.ts](../../tests/suites/features/exams/layout.ts) — Cadastra instituições com uma prova, abre as instituições no menu do computador ou na folha **Filtros** do celular, aplica a escolha da folha e mede se as opções couberam no menu, na folha e na tela.
     - **identity/**
 
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
-      - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
-      - [index.ts](../../tests/suites/features/identity/index.ts) — Cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
-      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura, o fechamento e a devolução do foco nos diálogos de segurança, o cadastro de passkey e TOTP e o login com segunda etapa.
+      - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita pela interface o login, inclusive com a espera pela página de chegada, e o encerramento de sessão.
+      - [index.ts](../../tests/suites/features/identity/index.ts) — Abre a página **Segurança** depois da entrada, cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
+      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura, o fechamento e a devolução do foco nos diálogos de segurança, o cadastro de passkey e TOTP, o login com segunda etapa e a remoção confirmada do último fator.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes, verifica a separação das anotações e acompanha a atualização do caderno em outra aba sem BroadcastChannel.
     - **navigation/**
 
       - **controls/**
         - [feedback.spec.ts](../../tests/suites/features/navigation/controls/feedback.spec.ts) — Confere que o botão de busca e os links do menu lateral reagem ao ponteiro e à pressão sem deslocamento, com e sem movimento reduzido, e que a alternativa marcada continua distinguível em cores forçadas.
         - [shortcuts.spec.ts](../../tests/suites/features/navigation/controls/shortcuts.spec.ts) — Verifica a entrada na barra ou no pé do menu para quem visita, o foco e a seção atual na navegação pessoal, a imagem do atalho de sincronização, sua adaptação à largura e a navegação pela tecla Enter.
-        - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada política de acesso do painel reúne a caixa e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
+        - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada chave das políticas de acesso, em `/admin/politicas`, reúne o controle e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
         - **snapshots/**
           - **celular/**
             - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/celular/caderno.png) — Registra o atalho do caderno no celular.
@@ -82,87 +81,118 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas, com **Ver créditos das artes** na resposta sobre a autoria.
         - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, ícone do curso do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.
       - **motion/**
-        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere que a seleção das áreas editoriais desliza só na página de origem e muda sem deslizar com movimento reduzido.
+        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza só na página de origem, não se repete na chegada e muda sem deslizar com movimento reduzido.
         - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere que as páginas esmaecem e sobem com a barra parada, a subida alternativa sem View Transition, as camadas da troca de documento no histórico e o comportamento com movimento reduzido.
         - [layer.spec.ts](../../tests/suites/features/navigation/motion/layer.spec.ts) — Confere a camada global de movimento: um popover sem regras e o menu da conta esperam a saída antes de sumir, um `details` sem classe anima a altura, a janela nativa sai ao fechar, tudo muda de imediato com movimento reduzido, a pausa congela os laços e o recolhimento do menu, a navegação roda uma View Transition e a lista troca no lugar junto com a barra de filtros.
     - **notebook/**
 
+      - **account/**
+        - [guest.spec.ts](../../tests/suites/features/notebook/account/guest.spec.ts) — Confere a entrada renderizada no servidor para o visitante nas páginas do caderno, o retorno de Entrar, a página antiga de sincronização levando ao caderno com aviso e Estudar sem rede aberto ao visitante com o download primeiro.
+        - [imports.spec.ts](../../tests/suites/features/notebook/account/imports.spec.ts) — Oferece as anotações guardadas antes da entrada, adia com Agora não, adiciona à conta e não repete a oferta.
+        - [session.spec.ts](../../tests/suites/features/notebook/account/session.spec.ts) — Leva o visitante à entrada com retorno quando a conta é exigida e esconde o caderno ao sair da conta, devolvendo-o ao entrar de novo.
+        - [site.ts](../../tests/suites/features/notebook/account/site.ts) — Sobe uma instalação com catálogo, cria estudantes com sessão no D1 local, entrega o cookie ao navegador e grava registros no IndexedDB da conta ou do visitante.
       - **layout/**
-        - [rail.spec.ts](../../tests/suites/features/notebook/layout/rail.spec.ts) — Confere a ferramenta aberta marcada na coluna lateral de cada página do caderno e a abertura do conteúdo por toda a linha do registro, com a remoção acima do link.
+        - [menu.spec.ts](../../tests/suites/features/notebook/layout/menu.spec.ts) — Confere o menu de configurações do caderno em cada área, com Voltar ao Atlas e a página aberta, o estado e a exclusão do caderno em Sincronização e a abertura do conteúdo por toda a linha com Remover separado.
+      - **live/**
+        - [devices.spec.ts](../../tests/suites/features/notebook/live/devices.spec.ts) — Abre dois aparelhos da mesma conta e confere que a anotação criada num e a remoção feita no outro chegam sem recarregar, e que a mudança feita sem conexão sai quando a rede volta.
+        - [owner.test.ts](../../tests/suites/features/notebook/live/owner.test.ts) — Recusa com `409 OWNER_MISMATCH` a abertura do WebSocket quando o cabeçalho `X-Atlas-Student` ou o parâmetro `student` traz outra conta ou vem vazio e aceita a conexão sem conta esperada ou com a conta da sessão.
+        - [peers.ts](../../tests/suites/features/notebook/live/peers.ts) — Cria contas e sessões no D1 local, abre WebSockets com cookie e origem, grava registros e espera os avisos de cada conexão.
+        - [rooms.test.ts](../../tests/suites/features/notebook/live/rooms.test.ts) — Confere que só as outras abas da mesma conta recebem o aviso, o batimento, a recusa sem sessão, de outra origem ou acima de 10 conexões e o fechamento ao sair da conta.
       - **offline/**
+        - [privacy.spec.ts](../../tests/suites/features/notebook/offline/privacy.spec.ts) — Baixa uma aula com a conta A e lê sem rede, confere o leitor guardado sem dados da conta, sai e vê o leitor apagado e a outra aba escondida, abre o leitor de visitante sem mostrar nem gravar nada de A e entra como B sem encontrar as leituras de A.
         - [reader.spec.ts](../../tests/suites/features/notebook/offline/reader.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão, o espaço do aviso no leitor e a janela e a resolução dos exemplos de um conjunto salvo.
+        - [shelf.ts](../../tests/suites/features/notebook/offline/shelf.ts) — Monta os pacotes da aula e do visitante, grava a biblioteca, prepara o leitor pelo Service Worker e lê o leitor guardado, os rastros sem rede e os registros de uma conta.
       - **records/**
-        - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Exercita a persistência, a busca e a remoção confirmada de anotações.
-        - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre no caderno e confere o foco e o painel recolhido.
-        - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção com o foco no título dos registros.
-        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que os estados vazios do caderno, do caderno de erros e da revisão separam título e texto apenas pelo espaço da grade.
-      - **vault/**
-        - [confirm.spec.ts](../../tests/suites/features/notebook/vault/confirm.spec.ts) — Exige confirmação antes de excluir o cofre, conclui uma exclusão interrompida e leva o foco ao título da conexão.
-        - [focus.spec.ts](../../tests/suites/features/notebook/vault/focus.spec.ts) — Leva o foco ao campo da frase recusada, mantém o botão de criação focável e sem repetir o pedido enquanto o cofre é criado e depois foca o título dos aparelhos conectados.
-        - [sync.spec.ts](../../tests/suites/features/notebook/vault/sync.spec.ts) — Sincroniza a edição local de uma anotação ausente no backup restaurado do cofre e confere que a frase só fica na página enquanto visível.
+        - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta, marca o trecho encontrado e remove com confirmação.
+        - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o campo sem pautas e o desdobrar da anotação nova.
+        - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção pela saída animada, com o foco no título dos registros.
+        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente tem a altura do estado vazio e que os estados vazios separam título e texto pelo espaço da grade.
     - **practice/**
 
       - **catalog/**
-        - [bank.spec.ts](../../tests/suites/features/practice/catalog/bank.spec.ts) — Mantém no formulário do banco a fase recebida por link e mostra a faixa de carregamento até a chegada de uma busca demorada.
-        - [clear.spec.ts](../../tests/suites/features/practice/catalog/clear.spec.ts) — Confere a animação ao preencher, o foco, o espaço liberado e a limpeza nativa dos seis catálogos em movimento reduzido.
-        - [filters.spec.ts](../../tests/suites/features/practice/catalog/filters.spec.ts) — Leva o foco ao campo de busca ao limpar os filtros pelo teclado em questões, provas e redações e confere no celular que o botão de busca acompanha a largura dos campos.
-        - [search.spec.ts](../../tests/suites/features/practice/catalog/search.spec.ts) — Verifica a busca global, o envio dos filtros, as coleções sem resultados com o encaminhamento à oficina e a abertura das opções adicionais pelo teclado sem JavaScript.
+        - [bank.spec.ts](../../tests/suites/features/practice/catalog/bank.spec.ts) — Mantém no formulário do banco a fase recebida por link, marcada em **Mais filtros** ou na folha, depois de uma busca enviada pelo Enter, e mostra a faixa de carregamento até a chegada de uma busca demorada.
+        - [clear.spec.ts](../../tests/suites/features/practice/catalog/clear.spec.ts) — Confere a animação ao preencher, o foco, o espaço liberado e a limpeza nativa dos seis catálogos em movimento reduzido e, no celular, o **Limpar filtros** da linha de filtros aplicados, que também aparece só com a busca, com e sem JavaScript.
+        - [filters.spec.ts](../../tests/suites/features/practice/catalog/filters.spec.ts) — Leva o foco ao campo de busca ao limpar os filtros pelo teclado, no link da barra ou na etiqueta do celular, confere no celular a busca e o botão **Filtros** na mesma linha e a folha que fecha com Escape, e no computador o tipo em **Mais filtros**, sobre a lista, e a contagem no botão.
+        - [search.spec.ts](../../tests/suites/features/practice/catalog/search.spec.ts) — Verifica a busca global (pela lupa no celular), o envio da busca pelo Enter, as coleções sem resultados com o encaminhamento à oficina e a abertura e o fechamento dos filtros adicionais pelo teclado sem JavaScript.
+      - **context/**
+        - [list.spec.ts](../../tests/suites/features/practice/context/list.spec.ts) — Percorre a lista filtrada do banco a partir de uma questão, com posição, **Questão anterior**, **Próxima questão** e **Voltar à lista** com os filtros e a âncora, e grava a resposta sem o contexto no endereço, com a prova, o número e o trecho do enunciado.
+        - [student.ts](../../tests/suites/features/practice/context/student.ts) — Cria um estudante com sessão completa no banco do teste e guarda o cookie de sessão no navegador.
+        - [visitor.spec.ts](../../tests/suites/features/practice/context/visitor.spec.ts) — Mostra ao visitante **Entrar para salvar**, **Entre para anotar**, o aviso de guardar o progresso e o rascunho sem gravação, e ao estudante conectado as ações do caderno.
       - **question/**
-        - [answer.spec.ts](../../tests/suites/features/practice/question/answer.spec.ts) — Registra a resposta sem perder a marca de revisão feita em outra aba, confere as cores da correção e mantém o foco do motivo do erro dentro do painel.
-        - [hints.spec.ts](../../tests/suites/features/practice/question/hints.spec.ts) — Revela as pistas em sequência, salva o motivo do erro e acompanha a classificação até o caderno de erros.
-        - [saving.spec.ts](../../tests/suites/features/practice/question/saving.spec.ts) — Segura a gravação no IndexedDB e confere que **Registrar resposta** e **Salvar motivo** mantêm o foco, ficam indisponíveis por `aria-disabled` e gravam uma única vez ao serem acionados de novo.
+        - [answer.spec.ts](../../tests/suites/features/practice/question/answer.spec.ts) — Com um estudante conectado, registra a resposta sem perder a marca de revisão feita em outra aba, confere as cores e as marcas de caneta da correção e mantém o foco do motivo do erro dentro da folha.
+        - [hints.spec.ts](../../tests/suites/features/practice/question/hints.spec.ts) — Com um estudante conectado, desdobra as pistas em sequência, salva o motivo do erro e acompanha a classificação até o caderno de erros.
+        - [saving.spec.ts](../../tests/suites/features/practice/question/saving.spec.ts) — Com um estudante conectado, segura a gravação no IndexedDB do caderno da conta e confere que **Registrar resposta** e **Salvar motivo** mantêm o foco, ficam indisponíveis por `aria-disabled` e gravam uma única vez.
         - [support.spec.ts](../../tests/suites/features/practice/question/support.spec.ts) — Recolhe e reabre o material de apoio pelo teclado, com transição e com movimento reduzido.
       - **simulation/**
-        - [resume.spec.ts](../../tests/suites/features/practice/simulation/resume.spec.ts) — Confere os limites de quantidade e duração, retoma a resposta após recarregar e corrige o simulado no servidor.
-        - [timer.spec.ts](../../tests/suites/features/practice/simulation/timer.spec.ts) — Verifica a entrega manual após seis horas no modo sem prazo, a rejeição da duração zero e a correção automática ao vencer o prazo.
+        - [delivery.spec.ts](../../tests/suites/features/practice/simulation/delivery.spec.ts) — Limita o preparo ao acervo, aplica o atalho de duração, pede confirmação ao entregar com o foco em **Continuar respondendo**, esconde a abertura no modo de prova e leva o resultado à resolução e ao filtro **Só as erradas**.
+        - [exam.ts](../../tests/suites/features/practice/simulation/exam.ts) — Abre o cartão-resposta quando ele é folha e entrega o simulado pela confirmação.
+        - [resume.spec.ts](../../tests/suites/features/practice/simulation/resume.spec.ts) — Confere os limites de quantidade e duração, retoma a resposta após recarregar, abre o cartão-resposta e entrega pela confirmação para corrigir no servidor.
+        - [timer.spec.ts](../../tests/suites/features/practice/simulation/timer.spec.ts) — Verifica a entrega confirmada após seis horas no modo sem prazo, a rejeição da duração zero e a correção automática ao vencer o prazo, sem confirmação.
       - **writing/**
         - [library.spec.ts](../../tests/suites/features/practice/writing/library.spec.ts) — Compara as linhas de propostas e modelos com a linha de Provas e mantém a tecla do repertório na linha do título.
-        - [tabs.spec.ts](../../tests/suites/features/practice/writing/tabs.spec.ts) — Confere que a aba aberta da oficina usa `--select` e `--select-ink`, pelas cores computadas e pela cor predominante da captura, com e sem movimento.
-        - [workshop.spec.ts](../../tests/suites/features/practice/writing/workshop.spec.ts) — Indica a seção aberta da oficina, registra o rascunho da atividade e confere a moldura do repertório e da atividade inexistente.
+        - [tabs.spec.ts](../../tests/suites/features/practice/writing/tabs.spec.ts) — Confere que a aba aberta da oficina usa a marca `--nav-current` e o texto `--text`, pelas cores computadas e pela cor predominante da captura, com e sem movimento.
+        - [workshop.spec.ts](../../tests/suites/features/practice/writing/workshop.spec.ts) — Indica a seção aberta, registra o rascunho da atividade e o salvamento automático com a hora para um estudante conectado, alterna **Proposta | Rascunho** no celular, confere as abas inteiras em 320 px e a moldura do repertório e da atividade inexistente.
     - **rendering/**
       - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.
       - [routes.ts](../../tests/suites/features/rendering/routes.ts) — Reúne os endereços exercitados com o acervo temporário.
       - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação.
       - [viewport.ts](../../tests/suites/features/rendering/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
-      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens.
+      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens, com a busca enviada pelo Enter.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
     - **profile/**
 
-      - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Confere a persistência do nome de usuário e a expansão dos formulários da conta pelo teclado com as duas preferências de movimento.
+      - [appearance.spec.ts](../../tests/suites/features/profile/appearance.spec.ts) — Troca o tema em **Aparência** pelo grupo de rádios, confere o cookie e a escolha depois de recarregar, volta a **Sistema** e pausa e retoma as animações sem mudar a largura do botão.
+      - [notebook.spec.ts](../../tests/suites/features/profile/notebook.spec.ts) — Confere que **Apagar meu caderno** começa em **Cancelar**, fecha com Escape sem chamar a API e envia `DELETE /api/notebook` ao confirmar, que uma recusa fica na própria janela e que as páginas da conta não mencionam o cofre.
+      - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Confere a persistência e a remoção do nome de usuário no **Perfil**, o aviso de erro da troca de senha visível sobre a janela de configuração e a expansão dos formulários do **Perfil** e de **Segurança** pelo teclado com as duas preferências de movimento.
 
     - **recovery/**
-      - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Retorna ao login após solicitar recuperação, redefine a senha por e-mail e confere os fatores e o cookie persistente por HTTPS.
+      - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Retorna ao login após solicitar recuperação, redefine a senha por e-mail e confere em **Segurança** os fatores preservados e o cookie persistente por HTTPS.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
       - [index.ts](../../tests/suites/features/recovery/index.ts) — Abre o link entregue por e-mail, lê os métodos exigidos e verifica no D1 o estado da conta após cada tentativa.
       - [availability.spec.ts](../../tests/suites/features/recovery/availability.spec.ts) — Verifica que, sem remetente, o login omite a recuperação, links diretos mostram indisponibilidade, e o Worker não cria tokens.
-      - [presentation.spec.ts](../../tests/suites/features/recovery/presentation.spec.ts) — Distinge falha temporária de link vencido e verifica ações, estado do formulário e dica da senha.
+      - [presentation.spec.ts](../../tests/suites/features/recovery/presentation.spec.ts) — Distingue falha temporária de link vencido e verifica ações, estado do formulário e dica da senha.
 
     - **search/**
-      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita teclado, respostas concorrentes e o texto digitado antes de carregar o cabeçalho.
-      - [results.spec.ts](../../tests/suites/features/search/results.spec.ts) — Confere os grupos de resultados e a ordem de foco até a navegação, os atalhos sem resultados e a abertura com ilustração ausente ou disponível nos dois lados de 720 px.
+      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita o teclado, as respostas concorrentes e o texto digitado antes de carregar o cabeçalho, abrindo antes a folha da busca quando o campo fica recolhido.
+      - [results.spec.ts](../../tests/suites/features/search/results.spec.ts) — Confere os grupos de resultados sem campo de busca na página, com o tipo e o contexto em partes separadas e a ordem do teclado, o filtro de tipo com as contagens e o termo conservado, os atalhos sem resultados e o convite sem termo, que leva o foco à busca do topo.
 
     - **study/**
+      - **course/**
+        - [resume.spec.ts](../../tests/suites/features/study/course/resume.spec.ts) — Com um estudante conectado, troca **Começar: <aula>** por **Continuar: <aula>** e por **Rever o curso** na capa, confere o medidor da coluna lateral, a numeração 1.1 e a marca **Concluída** só nas aulas feitas.
       - **examples/**
-        - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a questão de origem sem fonte aparece como texto, sem link, aviso de nova aba, indicação de destino nem inversão sob o ponteiro.
+        - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a origem do exemplo aparece no cabeçalho como **Baseado em BL 2026 · Questão 1**, sem link quando não há fonte e alinhada ao título, e que o **Ponto de partida** e a resposta ficam em caixas próprias.
+      - **outline/**
+        - [spy.spec.ts](../../tests/suites/features/study/outline/spy.spec.ts) — Confere que a caixa **Nesta estratégia** marca a seção em leitura e as já lidas ao rolar, conta as seções lidas, leva às partes seguintes sem recarregar e que as caixas da leitura repetem os números do sumário.
+      - **quiz/**
+        - [cards.spec.ts](../../tests/suites/features/study/quiz/cards.spec.ts) — Confere a explicação inicial da verificação com dados e **Iniciar verificação** abaixo dela, uma folha por questão com o contador de respondidas e o que falta, e depois da correção o estado no cabeçalho de cada folha, o círculo de caneta, o gabarito omitido e o resumo da nota com **Rever a teoria**.
       - **reader/**
-        - [modes.spec.ts](../../tests/suites/features/study/reader/modes.spec.ts) — Realinha a seleção das abas de modo a cada largura e confere a largura da página durante a troca animada.
+        - [modes.spec.ts](../../tests/suites/features/study/reader/modes.spec.ts) — Confere que a marca em cinza suave da sequência de modos acompanha a etapa aberta em cada largura sem rolagem horizontal, a largura da página durante a troca animada e a troca de modo pelo histórico sem recarregar.
         - [opening.spec.ts](../../tests/suites/features/study/reader/opening.spec.ts) — Segue a abertura da unidade pela sequência de estudo até a primeira aula e confere o texto sem rolagem interna.
-        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Confere se concluir a leitura e passar na verificação libera a aula rápida no mesmo aparelho e se o retorno das questões usa as cores de sucesso.
-        - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre o sumário **Nesta estratégia** pelo teclado e pelo toque e guarda uma anotação local.
+        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Com um estudante conectado, confere a explicação da Aula rápida bloqueada, o menu **Tamanho do texto**, **Concluir sem verificar** e **Concluída** em cinza suave com a transição só depois do clique, as cores do retorno nas folhas da verificação e o foco na primeira questão, também depois de uma falha ao abrir.
+        - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre o sumário **Nesta estratégia** na coluna lateral e no painel recolhível do celular, guarda uma anotação na caixa **Minhas anotações** e confere que **Tamanho do texto** e **Baixar para ler sem rede** ficam separados no cabeçalho, com dica.
+      - **reading/**
+        - [finish.spec.ts](../../tests/suites/features/study/reading/finish.spec.ts) — Segue **Fazer a verificação** do bloco **Ao terminar** sem recarregar, confere o foco, o resumo da nota, o registro da leitura ao passar, os estados da sequência de modos e **Abrir a Aula rápida**, e que nos exercícios o próximo passo do bloco não disputa o destaque com **Iniciar verificação**.
+        - [margin.spec.ts](../../tests/suites/features/study/reading/margin.spec.ts) — Publica uma fonte numa seção e confere a nota de margem ao lado do texto em tela larga, abaixo dele no celular, e a caixa **Fontes da aula** com o link da obra.
+        - [sizes.spec.ts](../../tests/suites/features/study/reading/sizes.spec.ts) — Troca o tamanho do texto pelo menu e confere uma única transição de tipo `atlas-swap` sem nome de transição em `main`, nenhuma com movimento reduzido e a escolha guardada.
+        - [states.spec.ts](../../tests/suites/features/study/reading/states.spec.ts) — Confere as transições de cor das alternativas e da bolha, a troca do rótulo da resolução sem mudar a largura, o sublinhado pronto nos links do treino e o realce conjunto do sumário.
       - **support/**
         - [lessons.ts](../../tests/suites/features/study/support/lessons.ts) — Guarda os endereços das jornadas do treino surpresa e publica a aula seguinte de matemática e uma aula de outro curso com a categoria dele.
-        - [surprise.ts](../../tests/suites/features/study/support/surprise.ts) — Conclui a leitura, avança entre aulas, responde às questões, registra os pedidos de sorteio e espera os bloqueios do treino surpresa.
+        - [student.ts](../../tests/suites/features/study/support/student.ts) — Cria um estudante com sessão completa no D1 e grava o cookie da sessão no navegador, para as jornadas que usam o caderno.
+        - [surprise.ts](../../tests/suites/features/study/support/surprise.ts) — Conclui a leitura com **Concluir aula** ou **Concluir sem verificar**, avança entre aulas, responde às questões, registra os pedidos de sorteio e espera os bloqueios do treino surpresa.
         - [tokens.ts](../../tests/suites/features/study/support/tokens.ts) — Resolve tokens de CSS em valores calculados para comparar os estilos das jornadas de estudo.
       - **surprise/**
-        - [challenge.spec.ts](../../tests/suites/features/study/surprise/challenge.spec.ts) — Responde ao treino surpresa e confere o caminho até a aula, o foco pelo teclado, as cores do retorno de cada questão e a pausa depois da aprovação.
+        - [challenge.spec.ts](../../tests/suites/features/study/surprise/challenge.spec.ts) — Responde ao treino surpresa como estudante conectado e confere o caminho até a aula, o foco pelo teclado, as cores do retorno de cada questão e a pausa depois da aprovação.
         - [draws.spec.ts](../../tests/suites/features/study/surprise/draws.spec.ts) — Sorteia o treino surpresa ao passar de uma aula concluída para a seguinte com `Referrer-Policy: no-referrer`, com e sem a Navigation API, e confirma que outra página no caminho ou a ida e a volta a uma aula de outro curso não fazem o sorteio.
       - **trail/**
-        - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Percorre a biblioteca, o curso, a aula, os treinos, a trilha e as estratégias e confere que o caminho segue os níveis do endereço, termina no título da página e nomeia cada link pelo título do destino.
+        - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Confere que a biblioteca e os treinos não repetem o caminho e que o curso, a aula, a trilha e as estratégias seguem os níveis do endereço, terminam no título da página e nomeiam cada link pelo título do destino.
       - **training/**
-        - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica o número, o título completo e a duração abaixo do título de cada aula no treino, com abertura por toque ou teclado, preservação do progresso e o rótulo **Concluída** no início do nome do botão concluído.
-        - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a leitura da referência da prova e do título da questão, a abertura por teclado e a conclusão reversível no treino.
-        - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa a lista de etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso, a posição e a contagem da etapa como dados separados na barra de título, com texto de apoio, e o destaque em cores forçadas.
+        - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica a linha da atividade como lista de verificação: caixa de seleção circular de 44 px chamada “Concluir: …”, título completo e legível depois de concluído, duração, ausência de **Ler aula**, a conclusão à esquerda do link e a abertura por toque ou teclado.
+        - [continue.spec.ts](../../tests/suites/features/study/training/continue.spec.ts) — Troca **Começar: <atividade>** por **Continuar treino: <atividade>** e **Escolher outro treino** conforme as caixas de seleção são marcadas, confere o progresso da capa, a contagem acessível da etapa e a faixa de abas entre os treinos e as estratégias.
+        - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a referência da prova, o tipo Questão e o título legível, a ordem de foco da caixa de seleção para o link e a conclusão reversível no treino.
+        - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa as etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso, os dados do cabeçalho da etapa e o destaque em cores forçadas.
+      - **visitor/**
+        - [notebook.spec.ts](../../tests/suites/features/study/visitor/notebook.spec.ts) — Confere que o visitante lê, faz a verificação e abre a Aula rápida só durante a visita, vê **Entrar** no bloco **Ao terminar**, **Entre para anotar** na caixa de anotações e a nota do caderno no leitor, no curso e na trilha, e que o estudante conectado vê as ações do caderno nas mesmas páginas.
   - **platform/**
 
     - **alerts/**
@@ -215,18 +245,18 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **checks/**
 
         - [identity.spec.ts](../../tests/suites/platform/probe/checks/identity.spec.ts) — Verifica as requisições permitidas no modo restrito, a rejeição de contas da equipe e de segundo fator e o encerramento da sessão temporária.
-        - [index.ts](../../tests/suites/platform/probe/checks/index.ts) — Encaminha leituras dos testes de monitoramento aos Workers locais com a codificação de transporte resolvida.
-        - [probe.spec.ts](../../tests/suites/platform/probe/checks/probe.spec.ts) — Testa o percurso público, registra falhas por etapa e verifica que o navegador não encaminha credenciais, outros destinos ou métodos.
+        - [index.ts](../../tests/suites/platform/probe/checks/index.ts) — Encaminha as requisições dos testes de monitoramento aos Workers locais com método, corpo, cookie e origem, devolve a resposta com a codificação de transporte resolvida e os cookies, e cria a conta de teste da sonda com senha e sessão.
+        - [probe.spec.ts](../../tests/suites/platform/probe/checks/probe.spec.ts) — Testa o percurso do visitante, que pula o caderno, e o da conta de teste, que reabre a anotação, registra falhas por etapa e verifica que o navegador não encaminha credenciais, outros destinos ou métodos.
       - **flow/**
 
         - [index.ts](../../tests/suites/platform/probe/flow/index.ts) — Expõe o executor da jornada e o formato resumido do resultado.
         - [journey.ts](../../tests/suites/platform/probe/flow/journey.ts) — Descobre a aula na biblioteca, confirma o texto de leitura, salva a anotação e procura seu vínculo no caderno recarregado.
-        - [session.ts](../../tests/suites/platform/probe/flow/session.ts) — Controla a sessão efêmera do Chromium, o prazo e o resultado de cada etapa.
+        - [session.ts](../../tests/suites/platform/probe/flow/session.ts) — Controla a sessão efêmera do Chromium, o prazo e o resultado de cada etapa, e só confere o caderno quando a conta de teste entrou.
       - **network/**
         - [resources.ts](../../tests/suites/platform/probe/network/resources.ts) — Identifica os recursos permitidos durante a leitura monitorada no navegador.
 
         - [access.ts](../../tests/suites/platform/probe/network/access.ts) — Valida a origem e medeia leituras de aula, caderno e recursos com credenciais apenas para documentos e dados permitidos.
-        - [identity.ts](../../tests/suites/platform/probe/network/identity.ts) — Detecta políticas de acesso, confirma o papel de estudante e guarda apenas em memória o cookie usado para ler o acervo restrito e encerrar a sessão.
+        - [identity.ts](../../tests/suites/platform/probe/network/identity.ts) — Detecta políticas de acesso, entra com a conta de teste quando ela está configurada, inclusive em instalação aberta, confirma o papel de estudante e guarda apenas em memória o cookie usado para ler o acervo e o caderno e encerrar a sessão.
         - [index.ts](../../tests/suites/platform/probe/network/index.ts) — Expõe a política de rede e a autenticação temporária ao executor.
         - [request.ts](../../tests/suites/platform/probe/network/request.ts) — Executa as requisições dedicadas para detectar a política, iniciar ou encerrar a sessão, mantendo qualquer redirecionamento fora do fluxo.
     - **recovery/**
@@ -240,7 +270,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [admin.test.ts](../../tests/suites/platform/release/admin.test.ts) — Verifica credenciais independentes, arquivo privado e preservação de cadastros existentes ao aplicar o plano inicial.
       - [database.ts](../../tests/suites/platform/release/database.ts) — Aplica em memória as migrações utilizadas para conferir o provisionamento das identidades.
       - [identity.test.ts](../../tests/suites/platform/release/identity.test.ts) — Exercita a criação concorrente da chave local, permissões do arquivo e validação do remetente autorizado.
-      - [workers.test.ts](../../tests/suites/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.
+      - [workers.test.ts](../../tests/suites/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, o segredo obrigatório do caderno, a sala em tempo real, as opções de monitoramento e a limpeza da configuração temporária.
     - **tls/**
       - [drain.test.ts](../../tests/suites/platform/tls/drain.test.ts) — Inicia o encerramento com uma leitura em curso e confere a entrega inteira da resposta antes de liberar os Workers.
       - [index.ts](../../tests/suites/platform/tls/index.ts) — Limita a confiança do Chromium à chave pública efêmera do certificado de loopback usado no cenário.

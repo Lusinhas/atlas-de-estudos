@@ -1,6 +1,6 @@
 use super::super::{
     Contract,
-    common::{get, list, option, options},
+    common::{get, list, option, options, sort},
 };
 
 pub(super) fn register(doc: &mut Contract) {
@@ -29,6 +29,11 @@ pub(super) fn register(doc: &mut Contract) {
     ] {
         let mut filters = options(filters);
         filters.push(option("search"));
+
+        if base != "/api/repertoires" {
+            filters.push(sort());
+        }
+
         doc.operation(
             "get",
             base,

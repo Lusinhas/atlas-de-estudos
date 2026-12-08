@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Progress } from "~/features/reading/actions/progress";
+import type { Progress } from "~/features/reading/progress";
 import type { Quiz, Score } from "~/features/study/questions";
 
 export function useQuiz(id: string, progress: Progress) {
@@ -8,6 +8,7 @@ export function useQuiz(id: string, progress: Progress) {
   const [answers, select] = useState<Record<string, string>>({});
   const [error, setError] = useState("");
   const [busy, working] = useState(false);
+  const [marked, setMarked] = useState(false);
   const url = `/api/assessments/${encodeURIComponent(id)}`;
 
   async function start() {
@@ -22,6 +23,7 @@ export function useQuiz(id: string, progress: Progress) {
       const response = await fetch(url);
 
       if (!response.ok) {
+        void response.body?.cancel();
         throw new Error("Não foi possível abrir a verificação.");
       }
 
@@ -67,10 +69,7 @@ export function useQuiz(id: string, progress: Progress) {
 
       const result: Score = await response.json();
 
-      if (result.passed) {
-        await progress.approve(quiz.version);
-      }
-
+      setMarked(result.passed && (await progress.approve(quiz.version)));
       setScore(result);
     } catch (failure) {
       setError((failure as Error).message);
@@ -82,6 +81,7 @@ export function useQuiz(id: string, progress: Progress) {
   return {
     quiz,
     score,
+    marked,
     answers,
     select,
     error,

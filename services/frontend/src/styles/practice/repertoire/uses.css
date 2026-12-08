@@ -21,7 +21,7 @@
 .wr-ref-body .wr-ref-label {
   margin-bottom: var(--space-1);
   color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
 }
 
 .wr-uses ul {
@@ -51,24 +51,13 @@
   color: var(--text-soft);
 }
 
-.wr-origin {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-3);
-}
-
-.wr-origin > .pr-line {
-  margin-right: auto;
-}
-
 .wr-ref .wr-origin {
   padding-top: var(--space-4);
   border-top: 1px solid var(--line);
 }
 
 .wr-ref-body[data-standalone] {
-  gap: var(--space-8);
+  gap: var(--space-5);
 }
 
 .pr-panel.wr-uses li {

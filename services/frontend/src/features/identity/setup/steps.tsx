@@ -12,7 +12,7 @@ interface SetupProps {
 export function SetupSteps({ method, removing, stage }: SetupProps) {
   if (stage === "passkey") {
     return (
-      <p className="row-note" role="status">
+      <p className="notice" role="status">
         <Icon name="key" size={16} />
         Confirme o acesso com a mesma passkey para ativá-la na sua conta.
       </p>
@@ -48,7 +48,7 @@ export function SetupSteps({ method, removing, stage }: SetupProps) {
 
 function Removal({ last }: { last: boolean }) {
   return (
-    <div className="row-note danger">
+    <div className="notice danger">
       <Icon name="alert" size={16} />
       <div>
         <p>

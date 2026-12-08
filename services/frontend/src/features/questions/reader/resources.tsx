@@ -1,5 +1,4 @@
 import { Block, Facts, Jump, Rail } from "~/features/practice/layout";
-import { Icon } from "~/ui/elements";
 import { caption, examLink, webAddress } from "~/ui/practice";
 import { Notes } from "./notes";
 import type { Question } from "./question";
@@ -7,10 +6,10 @@ import type { Question } from "./question";
 interface Props {
   q: Question;
   href: string;
-  next?: string;
+  notes: boolean;
 }
 
-export function Resources({ q, href, next }: Props) {
+export function Resources({ q, href, notes }: Props) {
   const source = webAddress(q.sourceUrl);
 
   return (
@@ -30,27 +29,7 @@ export function Resources({ q, href, next }: Props) {
           </Jump>
         )}
       </Block>
-      <Notes q={q} href={href} />
-      <Steps next={next} />
+      {notes && <Notes q={q} href={href} />}
     </Rail>
-  );
-}
-
-function Steps({ next }: { next?: string }) {
-  return (
-    <Block title="Próximo passo">
-      <nav className="pr-block-body" aria-label="Navegação entre questões">
-        {next && (
-          <a className="button primary" href={next}>
-            Próxima questão
-            <Icon name="arrow" size={16} />
-          </a>
-        )}
-        <a className="button pr-back" href="/questoes">
-          <Icon name="arrow" size={16} />
-          Voltar ao banco
-        </a>
-      </nav>
-    </Block>
   );
 }

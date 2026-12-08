@@ -10,6 +10,11 @@ interface BlockProps {
   children: ReactNode;
 }
 
+interface FactProps {
+  label: string;
+  children: ReactNode;
+}
+
 interface JumpProps {
   href: string;
   children: ReactNode;
@@ -45,7 +50,7 @@ export function Facts({ items }: { items: Fact[] }) {
   }
 
   return (
-    <dl className="pr-facts">
+    <dl className="facts pr-facts">
       {present.map(([label, value]) => (
         <div key={label}>
           <dt>{label}</dt>
@@ -53,6 +58,15 @@ export function Facts({ items }: { items: Fact[] }) {
         </div>
       ))}
     </dl>
+  );
+}
+
+export function Fact({ label, children }: FactProps) {
+  return (
+    <p className="fact plain">
+      <span>{label}</span>
+      <span>{children}</span>
+    </p>
   );
 }
 
@@ -64,6 +78,7 @@ export function Jump({ href, children, external, label }: JumpProps) {
       aria-label={label}
       target={external ? "_blank" : undefined}
       rel={external ? "noreferrer" : undefined}
+      data-invert=""
     >
       <span>{children}</span>
       <Icon name={external ? "externalFile" : "arrow"} size={16} />

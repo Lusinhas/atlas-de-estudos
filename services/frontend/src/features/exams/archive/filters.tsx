@@ -1,77 +1,24 @@
-import type { Institution } from "~/features/practice/transport";
-import {
-  clearInstitutions,
-  clearState,
-  selectedInstitutions,
-} from "~/ui/catalog/query";
-import { Icon } from "~/ui/elements";
-import { Field } from "~/ui/practice";
+import type { Exam } from "~/features/exams/booklet";
+import type { Catalog, Listing } from "~/features/practice/transport";
+import { FilterBar } from "~/ui/filters";
+import { archiveFacets } from "./facets";
 
-export function Filters({ url, boards }: { url: URL; boards: Institution[] }) {
-  const get = (name: string) => url.searchParams.get(name);
-  const applied = clearState(url.searchParams, ["busca", "anos", "instituicoes"]);
-
-  return (
-    <form action="/provas" className="pr-toolbar" data-catalog-filter data-filters>
-      <div className="pr-fields">
-        <Field
-          name="busca"
-          label="Pesquisar"
-          initial={get("busca")}
-          placeholder="Título, edição ou caderno"
-        />
-        <Field
-          label="Ano"
-          name="anos"
-          placeholder="Todos os anos"
-          initial={get("anos")}
-        />
-        <div className="pr-actions">
-          <button type="submit" className="button primary">
-            Procurar provas
-          </button>
-          <a href="/provas" className="button quiet" data-clear={applied}>
-            Limpar filtros
-          </a>
-        </div>
-      </div>
-      <Institutions url={url} items={boards} />
-    </form>
-  );
+interface Props {
+  url: URL;
+  catalog?: Catalog | null;
+  sample?: Listing<Exam> | null;
+  total: string;
 }
 
-function Institutions({ url, items }: { url: URL; items: Institution[] }) {
-  const selected = selectedInstitutions(url);
-  const cleared = clearInstitutions(url);
-
+export function Filters({ url, catalog, sample, total }: Props) {
   return (
-    <fieldset className="pr-institution-group">
-      <legend className="label">Filtrar por instituição</legend>
-      {items.length ? (
-        <div className="pr-institution-options">
-          <a
-            href={cleared.pathname + cleared.search}
-            data-all-institutions
-            aria-current={selected.size ? undefined : "true"}
-          >
-            Todas
-          </a>
-          {items.map((item) => (
-            <label key={item.slug}>
-              <input
-                type="checkbox"
-                name="instituicoes"
-                value={item.slug}
-                defaultChecked={selected.has(item.slug)}
-              />
-              <Icon name="check" size={16} />
-              {item.shortName || item.slug}
-            </label>
-          ))}
-        </div>
-      ) : (
-        <span className="muted">Nenhuma instituição no acervo</span>
-      )}
-    </fieldset>
+    <FilterBar
+      id="provas"
+      action="/provas"
+      url={url}
+      placeholder="Título, edição ou caderno"
+      facets={archiveFacets(catalog, sample, url)}
+      total={total}
+    />
   );
 }

@@ -1,22 +1,29 @@
-import { type FormEvent, useId, useRef, useState } from "react";
+import { type FormEvent, useRef, useState } from "react";
 import { Progress } from "~/features/editor/controls";
 import { useAction } from "~/features/editor/session";
+import { ContentSection } from "~/features/identity/settings";
 import { Icon, Toast, usePress } from "~/ui/elements";
+import { emptyReceipt, merge, type Receipt, Summary } from "./receipt";
 import { ImportBatch, sendVolume } from "./upload";
 
 export function Imports({ token }: { token: string }) {
   const [files, setFiles] = useState<File[]>([]);
   const [completed, setCompleted] = useState(0);
   const [began, setBegan] = useState(false);
+  const [receipt, setReceipt] = useState<Receipt>(emptyReceipt);
   const batch = useRef(new ImportBatch());
   const control = usePress<HTMLButtonElement>(true);
   const action = useAction();
-  const id = useId();
   const total = batch.current.total;
-  const names = files.map((file) => file.name).join(", ");
+  const done = began && total > 0 && completed === total;
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+
+    if (done) {
+      return;
+    }
+
     action.run(async () => {
       if (!began) {
         await batch.current.prepare(files);
@@ -25,7 +32,10 @@ export function Imports({ token }: { token: string }) {
 
       await batch.current.resume(
         (file) => sendVolume(file, token),
-        () => setCompleted(batch.current.completed),
+        (volume) => {
+          setCompleted(batch.current.completed);
+          setReceipt((current) => merge(current, volume ?? {}));
+        },
       );
 
       return "Pacote importado.";
@@ -36,50 +46,29 @@ export function Imports({ token }: { token: string }) {
     setFiles(Array.from(list ?? []));
     setCompleted(0);
     setBegan(false);
+    setReceipt(emptyReceipt);
     batch.current = new ImportBatch();
   }
 
   return (
-    <section className="board" aria-labelledby={`${id}-title`}>
-      <header className="board-head">
-        <h2 id={`${id}-title`}>Importar pacote</h2>
-        <p>TAR.GZ, TGZ ou ZIP</p>
-      </header>
-      <form className="field-rows" method="post" onSubmit={submit}>
-        <p className="identity-lead">
-          Selecione um pacote, um ZIP de volumes ou as partes numeradas.
-        </p>
-        <div>
-          <label
-            className="editor-transfer-picker"
-            data-filled={names ? "" : undefined}
-          >
-            <span className="label">Arquivo do acervo</span>
-            <strong>
-              <Icon name="externalFile" size={16} />
-              Escolher arquivos
-            </strong>
-            <small>{names || "Nenhum arquivo selecionado"}</small>
-            <input
-              type="file"
-              name="file"
-              accept=".gz,.tgz,.zip"
-              multiple
-              required
-              disabled={action.pending}
-              onChange={(event) => choose(event.target.files)}
-            />
-          </label>
-        </div>
+    <ContentSection
+      title="Importar pacote"
+      description="Selecione um pacote, um ZIP de volumes ou as partes numeradas, na ordem do plano de exportação."
+    >
+      <form className="setting-form editor-import" method="post" onSubmit={submit}>
+        <Picker files={files} pending={action.pending} choose={choose} />
         <div className="row-actions">
           <button
             ref={control}
             className="button primary"
             data-press
             type="submit"
-            disabled={action.pending || !files.length || (began && completed === total)}
+            data-busy={action.pending || undefined}
+            aria-disabled={action.pending || done || undefined}
+            disabled={!files.length}
           >
-            {began && completed < total ? "Continuar importação" : "Importar acervo"}
+            <Icon name="upload" size={16} />
+            {began && !done ? "Continuar importação" : "Importar acervo"}
           </button>
         </div>
         {began && (
@@ -90,8 +79,43 @@ export function Imports({ token }: { token: string }) {
             summary={`${completed} de ${total} volumes importados.`}
           />
         )}
+        {done && <Summary receipt={receipt} />}
         <Toast {...action.notice} />
       </form>
-    </section>
+    </ContentSection>
+  );
+}
+
+interface PickerProps {
+  files: File[];
+  pending: boolean;
+  choose: (list: FileList | null) => void;
+}
+
+function Picker({ files, pending, choose }: PickerProps) {
+  const names = files.map((file) => file.name).join(", ");
+
+  return (
+    <label className="editor-drop" data-filled={names ? "" : undefined}>
+      <Icon name="upload" size={24} />
+      <span className="editor-drop-copy">
+        <strong>Arquivo do acervo</strong>
+        <small>
+          {names || "TAR.GZ, TGZ ou ZIP. Arraste até aqui ou escolha no aparelho."}
+        </small>
+      </span>
+      <span className="button small" aria-hidden="true">
+        Escolher arquivos
+      </span>
+      <input
+        type="file"
+        name="file"
+        accept=".gz,.tgz,.zip"
+        multiple
+        required
+        disabled={pending}
+        onChange={(event) => choose(event.target.files)}
+      />
+    </label>
   );
 }

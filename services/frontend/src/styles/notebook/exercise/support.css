@@ -1,6 +1,6 @@
 .nb-support {
   overflow: clip;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line);
   border-radius: var(--radius-l);
   background: var(--surface);
 }
@@ -15,9 +15,9 @@
   padding: var(--space-2) var(--space-4);
   background: var(--raised);
   color: var(--text);
-  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-ui);
   list-style: none;
-  transition: background-color var(--duration-quick) var(--ease-out);
+  transition: background-color var(--tint-time) var(--ease-out);
 }
 
 .nb-support > summary::-webkit-details-marker {

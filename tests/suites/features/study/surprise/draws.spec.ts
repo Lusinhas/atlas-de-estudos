@@ -6,6 +6,7 @@ import {
   publishOtherCourse,
   reading,
 } from "~/features/study/support/lessons";
+import { enrol } from "~/features/study/support/student";
 import {
   advance,
   complete,
@@ -17,6 +18,7 @@ import { test } from "~/platform/hosting/site";
 
 test.beforeEach(async ({ page, site }) => {
   await publishFollowingLesson(site);
+  await enrol(page, site);
   await page.addInitScript(() => {
     Math.random = () => 0;
   });
@@ -57,7 +59,7 @@ test("outra página entre as aulas não sorteia o treino surpresa", async ({
   await page.goto(`${site.origin}/aulas`);
   await page.goto(`${site.origin}${following}`);
 
-  await settle(page, "Marcar aula como concluída");
+  await settle(page, "Concluir aula");
   expect(draws).toEqual([]);
   await expect(surprise(page)).toHaveCount(0);
 });
@@ -73,9 +75,9 @@ test("ir a uma aula de outro curso e voltar não sorteia o treino surpresa", asy
 
   await page.goto(`${site.origin}${elsewhere}`);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cinemática");
-  await settle(page, "Marcar aula como concluída");
+  await settle(page, "Concluir aula");
   await page.goto(`${site.origin}${reading}`);
-  await settle(page, "Aula concluída");
+  await settle(page, "Concluída");
 
   expect(draws).toEqual([]);
   await expect(surprise(page)).toHaveCount(0);

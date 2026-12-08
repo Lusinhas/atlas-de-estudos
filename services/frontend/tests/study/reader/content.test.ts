@@ -230,7 +230,11 @@ test("abre a questão de aplicação no fim dos exercícios e no sumário", asyn
   const theory = renderToStaticMarkup(createElement(Page, { url, data }));
   expect(exercises).toContain('href="#questoes-da-unidade"');
   expect(exercises).toContain('href="/questoes/membrana"');
-  expect(exercises).toContain("Banca · 2024 · Questão 1");
+  expect(exercises).toContain(
+    '<dl class="facts"><div><dt>Banca</dt><dd>Banca</dd></div>' +
+      "<div><dt>Ano</dt><dd>2024</dd></div><div><dt>Questão</dt><dd>1</dd></div></dl>",
+  );
+  expect(exercises).toContain("Resolver questão");
   expect(theory).not.toContain('href="/questoes/membrana"');
 });
 

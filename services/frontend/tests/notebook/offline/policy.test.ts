@@ -4,6 +4,7 @@ import {
   readerUrl,
   versionedAsset,
 } from "~/features/notebook/worker/policy";
+import { fetchShell } from "~/features/notebook/worker/shell";
 import type { Packet } from "~/features/offline/storage";
 import { media, savePacket } from "~/features/offline/storage";
 
@@ -79,6 +80,32 @@ test("baixa a mídia legada no endereço público atual sem a sessão editorial"
       credentials: "omit",
       redirect: "error",
       referrerPolicy: "no-referrer",
+    });
+  } finally {
+    transfer.mockRestore();
+  }
+});
+
+test("guarda só o leitor pedido sem cookies e sem dados de uma conta", async () => {
+  const shell = (attributes: string, offline = "public") =>
+    new Response(`<!doctype html><html lang="pt-BR" ${attributes}></html>`, {
+      headers: { "x-atlas-offline": offline },
+    });
+  const transfer = spyOn(globalThis, "fetch")
+    .mockResolvedValueOnce(shell('data-session="none"'))
+    .mockResolvedValueOnce(shell('data-student="ana" data-session="student"'))
+    .mockResolvedValueOnce(shell('data-session="none"', ""));
+
+  try {
+    const kept = await fetchShell(readerUrl("geo"));
+
+    expect(await kept?.text()).toContain('data-session="none"');
+    expect(await fetchShell(readerUrl("geo"))).toBeNull();
+    expect(await fetchShell(readerUrl("geo"))).toBeNull();
+    expect(transfer.mock.calls[0][1]).toMatchObject({
+      credentials: "omit",
+      redirect: "error",
+      cache: "no-store",
     });
   } finally {
     transfer.mockRestore();

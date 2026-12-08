@@ -6,10 +6,12 @@ pub(super) use super::common::{array, object, reference};
 pub(super) use records::{fields, items, nullable, optional, page};
 
 mod category;
+mod facets;
 mod records;
 
 pub(super) fn register(doc: &mut Contract) {
     category::register(doc);
+    facets::register(doc);
     doc.schema("UnknownObject", json!({"type": "object"}));
     doc.schema(
         "OpenApiDocument",
@@ -29,7 +31,10 @@ pub(super) fn register(doc: &mut Contract) {
         object(
             &["error"],
             json!({
-                "error": object(&["code", "message", "requestId"], fields(&["code", "message", "requestId"], &[], &[]))
+                "error": object(
+                    &["code", "message", "requestId"],
+                    fields(&["code", "message", "requestId"], &[], &[])
+                )
             }),
         ),
     );

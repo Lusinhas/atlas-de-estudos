@@ -1,3 +1,4 @@
+import { Box } from "~/features/reading/boxes";
 import type { Study } from "~/features/reading/publication";
 import { Icon } from "~/ui/elements";
 
@@ -6,40 +7,39 @@ interface Props {
 }
 
 export function Application({ question }: Props) {
-  const source = [
-    question.board,
-    question.year,
-    question.phase,
-    question.number != null && `Questão ${question.number}`,
-  ]
-    .filter(Boolean)
-    .join(" · ");
+  const items: [string, string][] = [
+    ["Banca", question.board ?? ""],
+    ["Ano", question.year ? String(question.year) : ""],
+    ["Fase", question.phase ?? ""],
+    ["Questão", question.number != null ? String(question.number) : ""],
+  ];
+  const facts = items.filter(([, value]) => value);
+  const action = (
+    <a className="button" href={`/questoes/${question.questionId}`}>
+      Resolver questão
+      <Icon name="arrow" size={16} />
+    </a>
+  );
 
   return (
-    <section
-      className="st-panel st-application"
+    <Box
       id="questoes-da-unidade"
-      aria-labelledby="titulo-aplicacao"
+      title="Aplique na prova"
+      icon="question"
+      className="st-application"
+      foot={action}
     >
-      <header className="st-head">
-        <h2 id="titulo-aplicacao">
-          <Icon name="question" size={16} />
-          Aplique na prova
-        </h2>
-      </header>
-      <a className="st-row st-step" href={`/questoes/${question.questionId}`}>
-        <span className="st-index" aria-hidden="true">
-          <Icon name="exam" size={16} />
-        </span>
-        <span className="st-text">
-          {source && <small>{source}</small>}
-          <strong>{question.title}</strong>
-        </span>
-        <span className="st-cue">
-          <span>Resolver questão</span>
-          <Icon name="arrow" size={16} />
-        </span>
-      </a>
-    </section>
+      <p className="st-application-title">{question.title}</p>
+      {facts.length > 0 && (
+        <dl className="facts">
+          {facts.map(([term, value]) => (
+            <div key={term}>
+              <dt>{term}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </Box>
   );
 }

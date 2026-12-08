@@ -1,16 +1,8 @@
-import { listRecords } from "~/features/notebook/local";
+import { completedLessons } from "~/features/study/progress";
 import { accumulate, type Candidate, type CourseState, type Quiz } from "./model";
 
 export async function enterCourse(course: string, state: CourseState, draw: boolean) {
-  const progress = await listRecords("progress");
-  const completed = new Set(
-    progress
-      .filter((record) => record.value.completed !== false)
-      .flatMap((record) => [
-        record.id.replace(/^lesson:/, ""),
-        String(record.value.lessonId ?? ""),
-      ]),
-  );
+  const completed = await completedLessons();
   const eligible = (lesson: Candidate) =>
     completed.has(lesson.lessonId) || completed.has(lesson.slug);
 

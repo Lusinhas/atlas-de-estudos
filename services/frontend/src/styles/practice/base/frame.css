@@ -1,18 +1,60 @@
-.practice {
+.practice,
+.writing {
   overflow-wrap: break-word;
 }
 
 .practice .label,
 .writing .label {
-  color: var(--text-faint);
+  color: var(--text-soft);
 }
 
 .practice [data-catalog-results],
 .writing [data-catalog-results] {
-  scroll-margin-top: var(--space-4);
+  scroll-margin-top: var(--sticky-top);
 }
 
 .practice [data-catalog-results]:focus-visible,
 .writing [data-catalog-results]:focus-visible {
   outline-offset: var(--space-1);
+}
+
+.pr-list > [id] {
+  scroll-margin-top: calc(var(--sticky-top) + var(--space-4));
+}
+
+.pr-list > :target > .pr-row {
+  box-shadow: inset 0 0 0 1px var(--accent-line);
+  background: var(--accent-surface);
+}
+
+:root:not([data-session="student"]):not([data-session="staff"]) .pr-member,
+:root[data-session="student"] .pr-visitor,
+:root[data-session="staff"] .pr-visitor {
+  display: none;
+}
+
+.pr-keep {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3) var(--sheet-pad, var(--space-5));
+  color: var(--text-soft);
+  font: var(--size-small) / 1.4 var(--font-ui);
+}
+
+.pr-keep > .icon {
+  color: var(--text-faint);
+}
+
+.sim-result > .pr-keep {
+  padding: var(--space-3) var(--space-4);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-l);
+}
+
+.pr-invite {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: var(--size-small);
 }

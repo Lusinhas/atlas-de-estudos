@@ -13,8 +13,10 @@ export function Reveal({ open, close, icon, children }: Props) {
     <details className="st-summary disclosure">
       <PanelSummary>
         {icon && <Icon name={icon} size={16} />}
-        <span>{open}</span>
-        <span>{close}</span>
+        <span className="swap">
+          <span>{open}</span>
+          <span>{close}</span>
+        </span>
         <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">{children}</div>

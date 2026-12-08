@@ -23,7 +23,8 @@ test("a estratégia isolada tem um único destino, com o nome da coleção", () 
   expect(card.match(/<a /g)).toHaveLength(1);
   expect(card.match(/Estratégias de prova/g)).toHaveLength(1);
   expect(card).toContain('href="/treinos/estrategias"');
-  expect(card).toContain("Ver estratégias de prova");
+  expect(card).toContain("Todas as estratégias de prova");
+  expect(card).toContain('aria-label="Sequência de estudo"');
 });
 
 test("uma unidade antiga sem lista de aulas mantém o retorno ao curso", () => {
@@ -34,7 +35,7 @@ test("uma unidade antiga sem lista de aulas mantém o retorno ao curso", () => {
     }),
   );
   expect(html).toContain('href="/aulas/geografia"');
-  expect(html).toContain("Início da sequência");
+  expect(html).toContain("Todas as aulas do curso");
 });
 
 test("a unidade usa a rota da aula e não cria links para referências sem destino", () => {
@@ -90,4 +91,34 @@ test("a unidade preserva sua introdução, aula atual, progresso e destinos", ()
   expect(quick).not.toContain("<details>");
   expect(quick).toContain("Aula anterior");
   expect(quick).toContain("Próxima aula");
+});
+
+test("cada linha da sequência tem ícone, texto e a mesma seta", () => {
+  const data = {
+    lesson,
+    next: {
+      ...lesson,
+      id: "escala",
+      slug: "escala",
+      urlSlug: "escala",
+      title: "Comparar escalas",
+      subtitle: "Duas escalas no mesmo mapa.",
+    },
+    study: {},
+  };
+  const card = view(data);
+  const rows = card.match(/<a class="st-row st-step"/g) ?? [];
+  const cues = card.match(
+    /<span class="st-cue" aria-hidden="true"><svg[^>]*data-glyph="next"/g,
+  );
+
+  expect(rows).toHaveLength(2);
+  expect(cues).toHaveLength(2);
+  expect(card).toContain(
+    "<small>Próxima aula</small><strong>Comparar escalas</strong>",
+  );
+  expect(card).toContain(
+    '<span class="st-step-detail">Duas escalas no mesmo mapa.</span>',
+  );
+  expect(card).not.toContain("data-action");
 });

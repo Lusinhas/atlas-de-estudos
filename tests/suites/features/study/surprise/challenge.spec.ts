@@ -1,11 +1,13 @@
 import { expect } from "@playwright/test";
 import { publishFollowingLesson, reading } from "~/features/study/support/lessons";
+import { enrol } from "~/features/study/support/student";
 import { advance, answer } from "~/features/study/support/surprise";
 import { resolved } from "~/features/study/support/tokens";
 import { test } from "~/platform/hosting/site";
 
 test.beforeEach(async ({ page, site }) => {
   await publishFollowingLesson(site);
+  await enrol(page, site);
   await page.addInitScript(() => {
     Math.random = () => 0;
   });
@@ -31,13 +33,19 @@ test("o treino surpresa mantém o foco e colore o retorno de cada questão", asy
   await page.keyboard.press("ArrowDown");
   await expect(first.getByRole("radio", { name: /\b100\b/ })).toBeFocused();
 
+  const tray = page.locator(".st-challenge .st-quiz-meter");
+  await expect(tray).toContainText("1 de 3 respondidas");
   await answer(page, [100, 20, 300]);
+  await expect(tray).toContainText("3 de 3 respondidas");
   await page.getByRole("button", { name: "Corrigir respostas" }).click();
-  await expect(page.getByText(/^1 de 3 acertos\./)).toBeVisible();
+  const outcome = page.getByRole("region", { name: "Resultado do treino" });
+  await expect(outcome).toContainText("1 de 3 acertos");
+  await expect(outcome).toContainText("São precisos 2 acertos");
+  await expect(outcome).toBeFocused();
   const danger = await resolved(page, "background-color", "var(--danger-surface)");
   const success = await resolved(page, "background-color", "var(--success-surface)");
   const chosen = first.locator("label").filter({ has: page.locator(":checked") });
-  await expect(chosen).toHaveAttribute("data-correct", "false");
+  await expect(chosen).toHaveAttribute("data-grade", "false");
   await expect(chosen).toHaveCSS("background-color", danger);
   await expect(first.getByRole("status")).toHaveCSS("background-color", danger);
   await expect(

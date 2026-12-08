@@ -1,39 +1,68 @@
+import { useState } from "react";
 import { Role } from "~/features/editor/controls";
 import { request } from "~/features/editor/session/request";
-import { Action, Credentials } from "~/features/identity/controls";
+import { Action, Dialog, Email, Secret } from "~/features/identity/controls";
 import { roles } from "~/features/identity/session";
-import { Icon } from "~/ui/elements";
+import { ContentSection } from "~/features/identity/settings";
+import { SettingSwitch, SettingsFooter } from "~/ui/settings";
 import { type Student, situation } from "./model";
 
 export function NewAccount({ token }: { token: string }) {
+  async function create(form: FormData) {
+    await request("students", "POST", token, Object.fromEntries(form));
+    location.reload();
+  }
+
   return (
-    <section className="board" aria-labelledby="access-create">
-      <h2 className="board-title" id="access-create">
-        <Icon name="enroll" size={16} />
-        Criar conta de estudante
-      </h2>
+    <ContentSection
+      rows
+      title="Criar conta"
+      description="Contas de estudantes, editores e administradores, mesmo com o cadastro público fechado."
+    >
       <Action
         label="Criar conta"
-        perform={async (form) => {
-          await request("students", "POST", token, Object.fromEntries(form));
-          location.reload();
-        }}
+        perform={create}
+        className="setting-form field-grid editor-create-account"
+        footer={(buttons) => <SettingsFooter>{buttons}</SettingsFooter>}
       >
-        <Credentials creating />
+        <Email />
         <Role />
+        <Secret label="Senha" creating />
       </Action>
-    </section>
+    </ContentSection>
   );
 }
 
-export function ManagedAccount({
-  student,
-  token,
-}: {
-  student: Student;
-  token: string;
-}) {
+export function AccountRow({ student, token }: { student: Student; token: string }) {
   const [status, tone] = situation(student);
+  const [open, setOpen] = useState(false);
+
+  return (
+    <tr data-invert="">
+      <th scope="row">
+        <strong className="editor-email">{student.email}</strong>
+      </th>
+      <td data-label="Cargo">{roles[student.role]}</td>
+      <td data-label="Situação">
+        <span className={`tag ${tone}`}>{status}</span>
+      </td>
+      <td className="editor-record-actions">
+        <button type="button" className="button small" onClick={() => setOpen(true)}>
+          Editar acesso
+          <span className="visually-hidden"> de {student.email}</span>
+        </button>
+        {open && (
+          <Access student={student} token={token} close={() => setOpen(false)} />
+        )}
+      </td>
+    </tr>
+  );
+}
+
+function Access(props: { student: Student; token: string; close: () => void }) {
+  const { student, token } = props;
+  const [busy, setBusy] = useState(false);
+  const [closing, setClosing] = useState(false);
 
   async function update(form: FormData) {
     const path = `students/${encodeURIComponent(student.id)}`;
@@ -44,33 +73,29 @@ export function ManagedAccount({
   }
 
   return (
-    <li className="access-account">
-      <div className="access-identity">
-        <h3>{student.email}</h3>
-        <span className="chips">
-          <span className="tag">{roles[student.role]}</span>
-          <span className={`tag ${tone}`}>{status}</span>
-        </span>
-      </div>
-      <details className="disclosure access-edit">
-        <summary>
-          Editar acesso
-          <Icon name="down" size={16} />
-        </summary>
-        <div className="disclosure-content">
-          <Action label="Atualizar conta" perform={update}>
-            <Role value={student.role} />
-            <label className="editor-check row-indent">
-              <input
-                type="checkbox"
-                name="disabled"
-                defaultChecked={student.disabled}
-              />
-              Desativar conta
-            </label>
-          </Action>
-        </div>
-      </details>
-    </li>
+    <Dialog
+      title={`Editar acesso de ${student.email}`}
+      icon="account"
+      close={() => setClosing(true)}
+      finish={closing ? props.close : undefined}
+      busy={busy}
+      focusStep={false}
+    >
+      <Action
+        label="Atualizar conta"
+        perform={update}
+        onBusy={setBusy}
+        cancel={() => setClosing(true)}
+        submitDisabled={closing}
+      >
+        <Role value={student.role} />
+        <SettingSwitch
+          name="disabled"
+          title="Desativar conta"
+          description="A pessoa deixa de entrar até a conta ser reativada."
+          defaultChecked={student.disabled}
+        />
+      </Action>
+    </Dialog>
   );
 }

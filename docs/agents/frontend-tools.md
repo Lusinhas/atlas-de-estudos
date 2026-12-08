@@ -74,6 +74,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## [tests/](../../services/frontend/tests/)
 
+### [tests/admin/](../../services/frontend/tests/admin/)
+
+- [menu.test.ts](../../services/frontend/tests/admin/menu.test.ts) — Confere os grupos do menu da área editorial com o cargo desconhecido, para editores e para a conta de estudante da equipe, a ausência do menu sem sessão editorial e o menu da conta, que só recebe os grupos da equipe para editores e administradores.
+- [receipt.test.ts](../../services/frontend/tests/admin/receipt.test.ts) — Soma os volumes no recibo da importação, lista uma vez cada categoria provisória, nomeia as coleções em português, omite as contagens zeradas e leva à categoria criada.
+- [sections.test.ts](../../services/frontend/tests/admin/sections.test.ts) — Confere que a gravação das seções do site envia só as chaves alteradas e que a leitura descarta chaves desconhecidas e valores inválidos.
 
 ### [tests/assets/](../../services/frontend/tests/assets/)
 
@@ -84,6 +89,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [render.test.ts](../../services/frontend/tests/catalog/render.test.ts) — Verifica a entrega única dos resultados, o cache privado e os links de uma biblioteca com milhares de páginas.
 - [islands.test.ts](../../services/frontend/tests/catalog/islands.test.ts) — Confere a marcação de uma ilha com o nome, as propriedades em JSON e o componente desenhado no servidor.
+- [address.test.ts](../../services/frontend/tests/catalog/address.test.ts) — Confere que o endereço dos resultados ignora os parâmetros da janela de acesso, o fragmento e a ordem da consulta, e muda com um filtro ou uma página.
 
 ### [tests/content/](../../services/frontend/tests/content/)
 
@@ -94,15 +100,15 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/disciplines/](../../services/frontend/tests/disciplines/)
 
 - [emblem.test.ts](../../services/frontend/tests/disciplines/emblem.test.ts) — Confere a ordem do ícone da disciplina, do ícone da categoria e do ícone neutro, o descarte de formatos inesperados, o objeto 3D nomeado ou decorativo, a imagem própria com a chave codificada e as ilhas das listagens sem hidratação.
-- [form.test.ts](../../services/frontend/tests/disciplines/form.test.ts) — Confere as coleções de estrutura, as listas obrigatórias de categoria e disciplina, as etapas da aula com o nome da disciplina, o identificador da categoria somente para leitura, o erro junto ao campo, a descrição em texto simples, a localização das mensagens da API e as contagens das listagens.
+- [form.test.ts](../../services/frontend/tests/disciplines/form.test.ts) — Confere as coleções de estrutura, as listas obrigatórias de categoria e disciplina, as etapas da aula com o nome da disciplina, o identificador da categoria somente para leitura, o erro junto ao campo, a descrição em texto simples, a localização das mensagens da API, as colunas das listagens, com as contagens que levam à família do registro, e as ações que criam a disciplina ou a etapa com o vínculo preenchido.
 - [picker.test.ts](../../services/frontend/tests/disciplines/picker.test.ts) — Confere o estado inicial do seletor de ícone, a gravação sem alterações, a troca que envia o novo campo e anula o outro, a imagem própria que exige envio, a prévia conservada, as regras do arquivo e as opções renderizadas.
 
 ### [tests/editor/](../../services/frontend/tests/editor/)
 
-- [archive.test.ts](../../services/frontend/tests/editor/archive.test.ts) — Verifica a importação de acervos legados com os nomes publicados e a rejeição de seções incompatíveis antes de iniciar o envio.
+- [archive.test.ts](../../services/frontend/tests/editor/archive.test.ts) — Verifica a importação de acervos legados com os nomes publicados e a rejeição de seções incompatíveis e de nomes que escapam do pacote antes de iniciar o envio.
 - [import.test.ts](../../services/frontend/tests/editor/import.test.ts) — Interrompe a importação de um ZIP numerado e confere que a retomada reenvia apenas o volume pendente e os seguintes.
-- [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas e que apagar a data de publicação gera um valor nulo explícito.
-- [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais usadas pelas operações de escrita do painel e a recusa de redirecionamento na requisição.
+- [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas, que apagar a data de publicação gera um valor nulo explícito, que o gabarito e o formato importados continuam selecionados, que a revisão do texto mantém a ordem e os vínculos das alternativas e que os tipos dos campos preservam o contrato dos valores.
+- [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais e a recusa de redirecionamento das gravações editoriais, o aviso em português das falhas sem JSON, o HTML de um registro novo com a coleção marcada no menu, a seção **Identificação** e **Criar registro**, a busca de arquivos, a abertura da questão pelo caminho ou pelo parâmetro histórico e as rotas inválidas ou sem permissão.
 
 ### [tests/filters/](../../services/frontend/tests/filters/)
 
@@ -115,33 +121,43 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
-
 #### [tests/notebook/local/](../../services/frontend/tests/notebook/local/)
 
-- [link.test.ts](../../services/frontend/tests/notebook/local/link.test.ts) — Verifica que a desconexão impede restaurar a frase de sincronização legada e conserva os demais dados no IndexedDB.
-- [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica a recuperação do caderno de cada proprietário e bloqueia a gravação por uma aba com o proprietário desatualizado.
+- [answers.test.ts](../../services/frontend/tests/notebook/local/answers.test.ts) — Confere que as respostas guardadas levam ao caderno de erros o trecho do enunciado, a prova e o número da questão, e que registros antigos ou malformados ficam sem esses dados.
+- [erase.test.ts](../../services/frontend/tests/notebook/local/erase.test.ts) — Confere que apagar o caderno limpa a cópia do aparelho e o ponto de sincronização e pede a exclusão à API. Ao terminar, desfaz a conexão aberta com o banco próprio do teste antes de devolver o IndexedDB global.
+- [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica que cada conta abre o próprio caderno, que sem conta nada é gravado, que a página que ficou com outra conta não lê nem grava no caderno dela e que o progresso e as respostas são lidos pelo índice.
 
 #### [tests/notebook/offline/](../../services/frontend/tests/notebook/offline/)
 
 - [catalog.test.ts](../../services/frontend/tests/notebook/offline/catalog.test.ts) — Confirma que a biblioteca continua a mostrar os materiais do aparelho quando o catálogo remoto falha.
 - [legacy.test.ts](../../services/frontend/tests/notebook/offline/legacy.test.ts) — Verifica a migração de pacotes legados completos e a remoção da mídia armazenada nas duas bases locais.
-- [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
+- [owner.test.ts](../../services/frontend/tests/notebook/offline/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira e que o leitor resolve a própria sessão.
+- [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
 
-#### [tests/notebook/vault/](../../services/frontend/tests/notebook/vault/)
+#### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
 
-- [batches.test.ts](../../services/frontend/tests/notebook/vault/batches.test.ts) — Verifica o limite de quantidade e de bytes de cada lote de registros depois da cifragem.
-- [identity.test.ts](../../services/frontend/tests/notebook/vault/identity.test.ts) — Confere a compatibilidade entre formatos da frase do cofre, a decifragem e a rejeição de frases ou identificadores alterados.
-- [transport.test.ts](../../services/frontend/tests/notebook/vault/transport.test.ts) — Inspeciona a requisição de vínculo para confirmar o uso do token derivado, a omissão de cookies e a recusa de redirecionamento.
+- [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a remoção sem conteúdo, a leitura por cursor e a recusa sem sessão.
+- [imports.test.ts](../../services/frontend/tests/notebook/sync/imports.test.ts) — Oferece as anotações de antes da entrada, adia, adiciona sem apagar a origem, esquece o cofre local e não repete a oferta para outra conta.
+- [merge.test.ts](../../services/frontend/tests/notebook/sync/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
+- [status.test.ts](../../services/frontend/tests/notebook/sync/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
 
 ### [tests/practice/](../../services/frontend/tests/practice/)
 
-- [answers.test.ts](../../services/frontend/tests/practice/answers.test.ts) — Testa alternativas simples e compostas, somatória, autoavaliação discursiva e o registro de questões anuladas ou contestadas.
-- [booklet.test.ts](../../services/frontend/tests/practice/booklet.test.ts) — Renderiza uma questão da lista de um caderno e verifica se o link de resolução conserva a variante escolhida.
-- [routing.test.ts](../../services/frontend/tests/practice/routing.test.ts) — Confere a tradução dos filtros, a paginação das questões e a seleção da variante de um caderno ao entrar pela instituição e pelo ano.
-- [simulation.test.ts](../../services/frontend/tests/practice/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
+#### [tests/practice/bank/](../../services/frontend/tests/practice/bank/)
+
+- [booklet.test.ts](../../services/frontend/tests/practice/bank/booklet.test.ts) — Renderiza uma questão do caderno e uma da lista do banco e verifica a variante preservada, os links de questão anterior e seguinte, a volta à lista com a âncora da linha e a posição.
+- [filters.test.ts](../../services/frontend/tests/practice/bank/filters.test.ts) — Confere os filtros do banco na barra, em **Mais filtros** e **Ordenar** no fim, a combinação de bancas, a contagem de **Mais filtros** sem a ordem, a ordem padrão ignorada, o encaminhamento da redação à oficina, os filtros do arquivo vindos do catálogo e da amostra, com contagens só na amostra completa, os filtros das propostas e dos modelos e a busca sozinha dos repertórios.
+- [records.test.ts](../../services/frontend/tests/practice/bank/records.test.ts) — Confere o trecho do enunciado que a resposta guarda no caderno, tirado da prévia ou dos blocos de texto, em texto simples e com cerca de 120 caracteres.
+- [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada entre páginas, a questão que saiu da lista e as consultas do catálogo e da amostra que descrevem os filtros das listagens.
+
+#### [tests/practice/tasks/](../../services/frontend/tests/practice/tasks/)
+
+- [answers.test.ts](../../services/frontend/tests/practice/tasks/answers.test.ts) — Testa alternativas simples e compostas, somatória, autoavaliação discursiva e o registro de questões anuladas ou contestadas.
+- [delivery.test.ts](../../services/frontend/tests/practice/tasks/delivery.test.ts) — Verifica a frase de confirmação da entrega com as questões em branco e o número de questões disponíveis por banca e disciplina.
+- [draft.test.ts](../../services/frontend/tests/practice/tasks/draft.test.ts) — Verifica os estados do rascunho, inclusive o de visitante e a falha, a hora do último salvamento e a contagem de palavras.
+- [simulation.test.ts](../../services/frontend/tests/practice/tasks/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
 
 ### [tests/scene/](../../services/frontend/tests/scene/)
-
 
 #### [tests/scene/shapes/](../../services/frontend/tests/scene/shapes/)
 
@@ -163,7 +179,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/search/](../../services/frontend/tests/search/)
 
-- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título e a apresentação de créditos e fórmulas dentro do link de uma questão.
+- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título, o crédito da prova e o número da questão como partes separadas do contexto, as fórmulas dentro do link da questão e o enunciado preservado depois de uma citação ou com reticências.
 
 ### [tests/settings/](../../services/frontend/tests/settings/)
 
@@ -173,18 +189,23 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/study/](../../services/frontend/tests/study/)
 
-
 #### [tests/study/catalog/](../../services/frontend/tests/study/catalog/)
 
 - [library.test.ts](../../services/frontend/tests/study/catalog/library.test.ts) — Confere que o rótulo e a arte da abertura da biblioteca vêm do nome e do ícone da categoria escolhida, que sem área a arte da biblioteca continua e que chaves herdadas do parâmetro de área valem como uma área desconhecida.
 - [request.test.ts](../../services/frontend/tests/study/catalog/request.test.ts) — Confere os parâmetros enviados à API, os caminhos antigos e atuais de estratégia e o tratamento de falhas e segmentos excedentes.
 
+#### [tests/study/flow/](../../services/frontend/tests/study/flow/)
+
+- [card.test.ts](../../services/frontend/tests/study/flow/card.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
+- [finish.test.ts](../../services/frontend/tests/study/flow/finish.test.ts) — Confere o próximo passo e o rótulo da conclusão de cada estado, o resumo do bloco **Ao terminar**, o destaque único nos exercícios e o convite **Entrar** do visitante.
+- [steps.test.ts](../../services/frontend/tests/study/flow/steps.test.ts) — Confere a sequência de modos com números, linhas de estado, a Aula rápida bloqueada com o motivo e as etapas concluídas.
+
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)
 
-- [citation.test.ts](../../services/frontend/tests/study/reader/citation.test.ts) — Confere que a citação da questão de origem abre a questão do banco na mesma aba, abre o PDF da prova em nova aba com aviso no nome e fica como texto quando não há fonte.
+- [citation.test.ts](../../services/frontend/tests/study/reader/citation.test.ts) — Confere a linha de origem do exemplo com **Ver questão original** na mesma aba, **Ver prova original** em nova aba com aviso no nome, sem link quando não há fonte e ausente sem banca, e o **Ponto de partida** numa caixa antes da resolução.
 - [content.test.ts](../../services/frontend/tests/study/reader/content.test.ts) — Verifica a separação entre teoria, exemplos e prática, a preservação de fórmulas e resumos e as etapas de divisão sintética.
-- [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, os níveis, a ordem e a abertura do sumário nos modos da aula.
-- [sequence.test.ts](../../services/frontend/tests/study/reader/sequence.test.ts) — Confere o retorno à coleção, os destinos vizinhos, a posição no curso e a introdução à unidade.
+- [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, a profundidade, a ordem e a numeração das caixas de cada modo, o sumário com o progresso, as marcas, o tempo e as partes seguintes e o painel recolhível do celular.
+- [sequence.test.ts](../../services/frontend/tests/study/reader/sequence.test.ts) — Confere o retorno neutro à coleção, os destinos vizinhos com a mesma seta, a descrição da próxima aula, a posição no curso e a introdução à unidade.
 
 #### [tests/study/training/](../../services/frontend/tests/study/training/)
 
@@ -192,6 +213,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/identity/](../../services/frontend/tests/identity/)
 
+- [dialog.test.ts](../../services/frontend/tests/identity/dialog.test.ts) — Confere o passo da janela de acesso lido de `?acesso=` e dos endereços antigos, o `next` aceito só como caminho da mesma origem, o endereço que guarda o passo e o destino e volta ao original ao fechar e a chegada depois da entrada, no destino, no painel ou na mesma página.
 - [gate.test.ts](../../services/frontend/tests/identity/gate.test.ts) — Confere as políticas de SSR, as rotas e os recursos restritos, a leitura sem rede aberta ao estudante que entrou, o retorno seguro à prova e o isolamento dos cookies.
 
 - [password.test.ts](../../services/frontend/tests/identity/password.test.ts) — Confere o tamanho de senha em caracteres Unicode e bytes e as orientações do campo de nova senha.

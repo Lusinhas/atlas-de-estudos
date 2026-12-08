@@ -1,41 +1,41 @@
-.account-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
+.settings-page[data-width="wide"] {
+  --settings-width: 76rem;
+}
+
+.settings-head[data-trail] {
   align-items: start;
-  gap: var(--space-8) var(--space-10);
 }
 
-.account-state .led {
-  width: 6px;
-  height: 6px;
-  color: inherit;
+.settings-head > .crumb {
+  flex: 1 1 100%;
+  margin-bottom: 0;
 }
 
-.account-pending > .skeleton {
-  display: block;
-  height: 64px;
-  border-radius: 0;
-}
-
-.account-pending > .skeleton + .skeleton {
-  border-top: 1px solid var(--line);
-}
-
-.board-head > h2[tabindex="-1"]:focus {
+.settings-head h1:focus {
   outline: none;
 }
 
-.account-error {
-  align-items: center;
-  flex-wrap: wrap;
+.settings-head-actions:empty {
+  display: none;
 }
 
-.account-error > p {
-  flex: 1 1 12rem;
+.settings-head > .tabs {
+  flex: 1 1 100%;
+  max-width: max-content;
 }
 
-@media (max-width: 960px) {
-  .account-layout {
-    grid-template-columns: minmax(0, 1fr);
+@media (max-width: 720px) {
+  .settings-head h1 {
+    font-size: var(--display-s);
+  }
+
+  .settings-head-actions,
+  .settings-head-actions > .button,
+  .settings-head-actions > * {
+    width: 100%;
+  }
+
+  .settings-head > .tabs {
+    max-width: none;
   }
 }

@@ -1,40 +1,49 @@
-import { amount, type Collection, groups } from "~/features/study/course";
+import { type Collection, groups } from "~/features/study/course";
 import { Directory } from "~/features/study/curriculum";
-import { Banner, Blank, Panel } from "~/features/study/layout";
+import { Blank } from "~/features/study/layout";
+import { useCompletedLessons, useMember } from "~/features/study/progress";
 import { places } from "~/features/study/routing";
-import { Crumb } from "~/ui/page";
+import { Crumb, PageHeader } from "~/ui/page";
+import { Sections } from "./tabs";
+
+const description =
+  "Estratégias são roteiros curtos para ler comandos, comparar alternativas e revisar as respostas antes de entregar a prova.";
 
 export function Strategies({ data }: { data: Collection }) {
   const modules = groups(data.items, (lesson) => lesson.module?.title ?? "Estratégias");
-  const meta = [
-    amount(data.total, "estratégia", "estratégias"),
-    amount(modules.length, "módulo", "módulos"),
-  ];
+  const member = useMember();
+  const completed = useCompletedLessons();
 
   return (
     <>
       <Crumb trail={[places.training, { label: places.strategies.label }]} />
-      <Banner
+      <PageHeader
         area="training"
-        eyebrow="Treinos · Método"
         title={places.strategies.label}
-        image="/art/sections/strategy.png"
-        description="Aprenda a interpretar comandos, comparar alternativas e revisar suas respostas antes de entregar a prova."
+        description={description}
       />
-      <Panel title="Estratégias por módulo" meta={meta}>
+      <Sections current={places.strategies.href} />
+      <div className="st-modules">
         {modules.map(([title, lessons], index) => (
-          <Directory
-            key={title}
-            course="estrategias-de-prova"
-            title={title}
-            slug={lessons[0].module?.slug ?? "estrategias"}
-            lessons={lessons}
-            open={index === 0}
-            strategy
-          />
+          <section key={title} className="sheet" aria-label={title}>
+            <Directory
+              course="estrategias-de-prova"
+              title={title}
+              slug={lessons[0].module?.slug ?? "estrategias"}
+              lessons={lessons}
+              number={modules.length > 1 ? index + 1 : undefined}
+              completed={member ? completed : undefined}
+              open
+              strategy
+            />
+          </section>
         ))}
-        {!modules.length && <Blank>Nenhuma estratégia publicada ainda.</Blank>}
-      </Panel>
+        {!modules.length && (
+          <div className="sheet">
+            <Blank>Nenhuma estratégia publicada ainda.</Blank>
+          </div>
+        )}
+      </div>
     </>
   );
 }

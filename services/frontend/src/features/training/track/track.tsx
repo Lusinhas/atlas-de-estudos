@@ -1,17 +1,28 @@
 import { useMemo } from "react";
-import { amount, type Course } from "~/features/study/course";
-import { Banner, Blank, Panel } from "~/features/study/layout";
+import type { Course } from "~/features/study/course";
+import { Blank, CourseIcon, Data, Meter, Panel } from "~/features/study/layout";
 import { places } from "~/features/study/routing";
 import { introductions } from "~/features/training/directory/copy";
 import {
   groupedActivities,
+  nextStep,
+  type Stage,
   type TrackData,
   useCourseProgress,
 } from "~/features/training/stages";
-import { Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import { Crumb } from "~/ui/page";
 import { Activities } from "./activities";
 import { Overview } from "./overview";
+
+interface HeadProps {
+  track: Course;
+  stages: Stage[];
+  stage?: Stage;
+  done: Set<string>;
+  path: string;
+  member?: boolean;
+}
 
 export function Track({ url, data }: { url: URL; data: TrackData }) {
   const { track, stages } = data;
@@ -19,30 +30,14 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
   const stage = stages.find((entry) => entry.slug === requested) ?? stages[0];
   const sections = useMemo(() => groupedActivities(stage?.items), [stage]);
   const progress = useCourseProgress(stages, url.pathname);
+  const path = url.pathname;
+  const { done, member } = progress;
 
   return (
     <>
       <Crumb trail={[places.training, { label: track.title }]} />
-      <Banner
-        area="training"
-        eyebrow="Treino guiado"
-        title={track.title}
-        image={`/art/tracks/${track.slug}.webp`}
-        description={introduction(track)}
-        facts={[
-          amount(track.stageCount ?? stages.length, "etapa", "etapas"),
-          amount(track.itemCount, "atividade", "atividades"),
-        ]}
-      />
-      {stage && (
-        <Overview
-          path={url.pathname}
-          track={track}
-          stage={stage}
-          stages={stages}
-          done={progress.done.size}
-        />
-      )}
+      <Head {...{ track, stages, stage, done, path, member }} />
+      {stage && <Overview {...{ path, stage, stages, done, member }} />}
       {progress.unavailable && (
         <p role="status" className="notice warning">
           O progresso não pôde ser carregado.
@@ -52,8 +47,7 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
       {stage ? (
         <Activities
           stage={stage}
-          position={stages.indexOf(stage) + 1}
-          total={stages.length}
+          stages={stages}
           sections={sections}
           progress={progress}
         />
@@ -61,6 +55,46 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
         <Vacant />
       )}
     </>
+  );
+}
+
+function Head({ track, stages, stage, done, path, member }: HeadProps) {
+  const total = stages.reduce((sum, entry) => sum + (entry.items?.length ?? 0), 0);
+  const step = stage && nextStep(stage, stages, done, path);
+  const facts: [string, string][] = [
+    ["Etapas", String(track.stageCount ?? stages.length)],
+    ["Atividades", String(total)],
+  ];
+
+  return (
+    <header className="st-cover">
+      <span className="st-cover-icon" aria-hidden="true">
+        <CourseIcon course={track} size={64} />
+      </span>
+      <div className="st-cover-copy">
+        <h1>{track.title}</h1>
+        <p>{introduction(track)}</p>
+        <Data items={facts} />
+        {member && (
+          <div className="st-cover-progress">
+            <Meter label="Seu progresso" value={done.size} max={total} />
+            <span>
+              <b>{done.size}</b> de {total} {total === 1 ? "atividade" : "atividades"}
+            </span>
+          </div>
+        )}
+      </div>
+      {step && (
+        <div className="st-cover-actions">
+          <a className="button primary st-resume" href={step.href} title={step.label}>
+            <span key={step.label} className="arrive">
+              {step.label}
+            </span>
+            <Icon name="arrow" size={16} />
+          </a>
+        </div>
+      )}
+    </header>
   );
 }
 

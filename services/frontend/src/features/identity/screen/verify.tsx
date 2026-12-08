@@ -23,26 +23,28 @@ export function Verify({ login }: { login: string }) {
   return (
     <IdentityPanel
       title={done ? "E-mail confirmado" : "Verificar e-mail"}
-      scene="confirmation"
       back={done ? undefined : login}
       step={step}
     >
-      <div className="board">
-        {done ? (
-          <Confirmed login={login} />
-        ) : token ? (
-          <Action key={token} label="Verificar e-mail" perform={verify}>
-            <p className="identity-lead">
-              Confirme que este endereço de e-mail é seu para concluir o cadastro.
-            </p>
-          </Action>
-        ) : (
-          <p className="row-note">
-            <Icon name="mail" size={16} />
-            Abra o link de verificação enviado ao seu e-mail.
+      {done ? (
+        <Confirmed login={login} />
+      ) : token ? (
+        <Action
+          key={token}
+          label="Verificar e-mail"
+          perform={verify}
+          className="identity-form"
+        >
+          <p className="identity-lead">
+            Confirme que este endereço de e-mail é seu para concluir o cadastro.
           </p>
-        )}
-      </div>
+        </Action>
+      ) : (
+        <p className="notice">
+          <Icon name="mail" size={16} />
+          Abra o link de verificação enviado ao seu e-mail.
+        </p>
+      )}
     </IdentityPanel>
   );
 }
@@ -50,11 +52,11 @@ export function Verify({ login }: { login: string }) {
 function Confirmed({ login }: { login: string }) {
   return (
     <>
-      <p className="row-note success" role="status">
+      <p className="notice success" role="status">
         <Icon name="mailed" size={16} />
         Você já pode entrar no Atlas com seu e-mail e senha.
       </p>
-      <div className="board-row row-actions">
+      <div className="identity-actions">
         <ButtonLink href={login} primary press>
           Entrar
         </ButtonLink>

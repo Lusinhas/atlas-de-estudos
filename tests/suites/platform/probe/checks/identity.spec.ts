@@ -1,7 +1,8 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "~/platform/hosting/site";
 import { probe } from "~/platform/probe/flow";
 import { ProbeIdentity } from "~/platform/probe/network";
-import { forward } from "./index";
+import { forward, probeStudent } from "./index";
 
 const credentials = { email: "student@example.invalid", password: "fixture" };
 const cookie = `atlas_student_session=${"a".repeat(64)}`;
@@ -61,9 +62,10 @@ test("uma falha HTTP no acesso da sonda é atribuída ao serviço", async () => 
 
 test("a sonda restrita usa apenas a sessão de estudante em requisições autorizadas", async ({
   browser,
-  baseURL,
+  site,
   viewport,
 }) => {
+  const { cookie: session } = await probeStudent(site.host);
   const calls: string[] = [];
   let role = "student";
   let pendingMfa = false;
@@ -109,7 +111,11 @@ test("a sonda restrita usa apenas a sessão de estudante em requisições autori
 
       const protectedPath = /^\/(?:aulas|caderno|api)(?:\/|$)/.test(path);
       valid &&= request.method === "GET" && authenticated === protectedPath;
-      return forward(new URL(path, baseURL));
+      return forward(
+        new URL(path, site.origin),
+        undefined,
+        authenticated ? session : "",
+      );
     },
   });
 

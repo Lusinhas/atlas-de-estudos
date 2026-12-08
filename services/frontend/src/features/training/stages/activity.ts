@@ -12,11 +12,11 @@ function entries(items: Activity[]) {
   return items.map((item, index) => ({
     item,
     number: index + 1,
-    destination: target(item),
+    destination: destination(item),
   }));
 }
 
-function target(item: Activity) {
+export function destination(item: Activity) {
   if (item.lesson) {
     const exercise = item.note?.trim() === "Exercício do Atlas";
     return {
@@ -34,7 +34,7 @@ function target(item: Activity) {
     const source = `${exam.institution.shortName} ${exam.year}`;
     return {
       title: item.note ?? `Questão ${number}`,
-      detail: `${source} · Questão ${number}`,
+      detail: [source, `nº ${number}`],
       group: "Questões de vestibular",
       label: "Resolver",
       href: `/questoes/${id}`,
@@ -43,7 +43,9 @@ function target(item: Activity) {
 
   return {
     title: item.essay?.title ?? item.note ?? "Proposta de redação",
-    detail: ["Proposta", item.essay?.year].filter(Boolean).join(" · "),
+    detail: ["Proposta", item.essay?.year ? String(item.essay.year) : ""].filter(
+      Boolean,
+    ),
     note: item.note?.trim(),
     group: "Redações",
     label: "Abrir proposta",

@@ -1,13 +1,16 @@
-import { expect, type Page, test } from "@playwright/test";
-
+import { expect, type Page } from "@playwright/test";
+import { address, enroll } from "~/features/practice/context/student";
 import { question } from "~/platform/fixtures/catalog";
+import { test } from "~/platform/hosting/site";
 
 test.use({ reducedMotion: "reduce" });
 
 test("os botões de gravação mantêm o foco e ignoram a repetição enquanto salvam", async ({
   page,
+  site,
 }) => {
-  await page.goto(`/questoes/${question}`);
+  await enroll(page, site);
+  await page.goto(address(site, `/questoes/${question}`));
   await expect.poll(() => notebookCreated(page)).toBe(true);
   const writes = await countWrites(page);
   await page.getByRole("radio", { name: /A Um/ }).check();
@@ -44,7 +47,7 @@ test("os botões de gravação mantêm o foco e ignoram a repetição enquanto s
 
 function notebookCreated(page: Page) {
   return page.evaluate(async () =>
-    (await indexedDB.databases()).some(({ name }) => name === "atlas-vivo"),
+    (await indexedDB.databases()).some(({ name }) => name?.startsWith("atlas-vivo")),
   );
 }
 
@@ -63,8 +66,11 @@ function countWrites(page: Page) {
 
 async function holdNotebook(page: Page) {
   const release = await page.evaluateHandle(async () => {
+    const name = (await indexedDB.databases())
+      .map((item) => item.name ?? "")
+      .find((item) => item.startsWith("atlas-vivo"));
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const open = indexedDB.open("atlas-vivo");
+      const open = indexedDB.open(name ?? "atlas-vivo");
       open.onsuccess = () => resolve(open.result);
       open.onerror = () => reject(open.error);
     });

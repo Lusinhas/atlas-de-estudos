@@ -82,7 +82,7 @@ test("o exemplo do leitor sem rede conserva a janela e abre a resolução", asyn
 
   const example = page.locator("#exemplo");
   await expect(example).toHaveCSS("border-top-width", "1px");
-  await expect(example.locator(".st-head svg")).toBeVisible();
+  await expect(example.locator(".sheet-head .st-box-title svg")).toBeVisible();
   await example.getByText("Ver resolução e resposta").click();
   await expect(example.getByText("Recolher resolução")).toBeVisible();
   await expect(example.getByText("Dez metros.")).toBeVisible();

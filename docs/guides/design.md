@@ -39,7 +39,7 @@ Os tokens ficam em `services/frontend/src/styles/ui/tokens/` e as cores de área
 | Títulos `h1` e `h2`, marca e números de destaque | Instrument Sans (`--font-display`), peso `--weight-display` e espaçamento `--tracking-display` | `--display-s` (20 px), `--display-m` (28 px), `--display-l` (36 px) e `--display-xl` (52 px). Uma única medida grande por tela. |
 | Navegação, rótulos, botões, metadados e etiquetas | Instrument Sans (`--font-ui`) | `--size-nav` (15 px), `--size-label` (14 px) e `--size-small` (13 px), em caixa normal. |
 | Texto corrido, campos e `h3` | Schibsted Grotesk (`--font-text`) | `--size-ui` (15 px) nos controles, `--size-body` (16 px) na interface e `--size-read` (17 px) na leitura. |
-| Código, frases de sincronização e segredos | Fonte monoespaçada do sistema (`--font-code`) | Herdam o tamanho do contexto. |
+| Código e segredos | Fonte monoespaçada do sistema (`--font-code`) | Herdam o tamanho do contexto. |
 
 Números em tabelas, horários e contagens usam algarismos tabulares. Não use caixa alta com espaçamento largo. O espaçamento `--tracking-display` acompanha o tamanho do título: cerca de -0,02 em a 56 px, -0,012 em entre 30 e 38 px e -0,005 em a 22 px, sem nunca ficar positivo.
 
@@ -218,7 +218,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 | `.strip`, `.strip-field`, faixa de fichas de área e botão **Buscar** ao lado da busca | `FilterBar` de `~/ui/filters`, com a área como filtro |
 | `Select` e `Field` de `~/ui/practice` | Os de `~/ui/filters`, com rótulo visível, dentro de `more` |
 | Página de conta ou de administração com navegação própria | `SettingsPage`, `SettingsSection` e `SettingRow` de `~/ui/settings`, com o `SettingsMenu` da área registrado em `application/routing/settings.ts` |
-| Menu **Minha conta** na barra, **Sincronizar aparelhos** e o painel de aparência na gaveta | Nada: a conta, a aparência e **Pausar animações** ficam na linha da conta, no pé do menu lateral |
+| Menu **Minha conta** na barra e o painel de aparência na gaveta | Nada: a conta, a aparência e **Pausar animações** ficam na linha da conta, no pé do menu lateral |
 | Mapa do site ou créditos no rodapé | Nada: não há rodapé; os créditos e a documentação ficam no item **Mais** |
 | Pontos escritos no texto ou espaços entre metadados | `.meta`, com um item por elemento |
 | Rótulo e valor no mesmo peso | `.facts`, ou `<strong>` no valor, que o primitivo destaca |

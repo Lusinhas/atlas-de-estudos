@@ -79,6 +79,14 @@ test("publica o backend antes do frontend e preserva os bindings da instalação
       expect(config.r2_buckets).toEqual([
         { binding: "MEDIA", bucket_name: settings.ATLAS_R2_BUCKET },
       ]);
+      expect(config.secrets).toEqual({ required: ["ATLAS_NOTEBOOK_KEY"] });
+      expect(JSON.stringify(config)).not.toContain("ATLAS_NOTEBOOK_KEY=");
+      expect(config.durable_objects.bindings).toEqual([
+        { name: "NOTEBOOK_ROOMS", class_name: "NotebookRoom" },
+      ]);
+      expect(config.migrations).toEqual([
+        { tag: "notebook-rooms", new_sqlite_classes: ["NotebookRoom"] },
+      ]);
     } else {
       expect(config.workers_dev).toBe(true);
       expect(config.vars.ATLAS_STUDENT_REGISTRATION_OPEN).toBeUndefined();

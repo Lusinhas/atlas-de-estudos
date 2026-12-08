@@ -1,98 +1,151 @@
-:root:has(.sim-tracker) {
-  scroll-padding-top: calc(var(--space-3) + 5rem);
-}
-
-.sim-tracker {
-  position: sticky;
-  z-index: 4;
-  top: var(--sticky-top);
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-3) var(--space-6);
-  min-height: 60px;
-  padding: var(--space-2) var(--space-5);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--sunken);
-  box-shadow: 0 calc(-1 * var(--space-3) - 1px) 0 var(--canvas);
-}
-
-.sim-tracker > h2 {
-  margin-right: auto;
-}
-
-.sim-time {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-.sim-time > svg {
-  color: var(--area);
-}
-
-.sim-time span {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-2);
-  color: var(--text-faint);
-  font: var(--size-label) / 1.3 var(--font-ui);
-}
-
-.sim-time b {
-  color: var(--text);
-  font: 400 var(--display-s) / 1 var(--font-display);
-}
-
-.sim-tracker label {
+.sim-card {
   display: grid;
-  gap: var(--space-1);
-  min-width: 11rem;
-}
-
-.sim-tracker label > span {
-  color: var(--text-faint);
-  font: var(--size-label) / 1.3 var(--font-ui);
-}
-
-.sim-tracker label b {
-  color: var(--text);
-  font-weight: var(--weight-medium);
-}
-
-.sim-tracker progress {
-  width: 100%;
-  height: 10px;
-  overflow: hidden;
+  overflow: clip;
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--canvas);
-  appearance: none;
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--depth-rest);
 }
 
-.sim-tracker progress::-webkit-progress-bar {
-  background: var(--canvas);
+.sim-card > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0 var(--space-2) 0 var(--space-4);
+  border-bottom: 1px solid var(--line);
 }
 
-.sim-tracker progress::-webkit-progress-value {
-  background: repeating-linear-gradient(90deg, var(--area) 0 6px, transparent 6px 8px);
-  transition: width var(--duration-slow) var(--ease-out);
+.sim-card > header > h2 {
+  font: var(--weight-strong) var(--size-label) / 1.2 var(--font-ui);
+  letter-spacing: 0;
 }
 
-.sim-tracker progress::-moz-progress-bar {
-  background: repeating-linear-gradient(90deg, var(--area) 0 6px, transparent 6px 8px);
+.sim-card > header > .button {
+  display: none;
 }
 
-@media (max-width: 720px) {
-  .sim-tracker {
+.sim-card > ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(52px, 1fr));
+  gap: var(--space-1);
+  margin: 0;
+  padding: var(--space-3);
+  list-style: none;
+}
+
+.sim-card button {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  width: 100%;
+  min-height: 60px;
+  padding: var(--space-2) 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+  background: none;
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.sim-card button:disabled {
+  cursor: not-allowed;
+}
+
+.sim-card button:hover:enabled {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.sim-card button > .pr-bubble {
+  width: 26px;
+  height: 26px;
+  border-style: dashed;
+  font-size: var(--size-small);
+}
+
+.sim-card button[data-answered] > .pr-bubble {
+  border-style: solid;
+  border-color: var(--select);
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.sim-card button[aria-current] {
+  border-color: var(--accent-line);
+  background: var(--accent-surface);
+  color: var(--text);
+}
+
+.sim-card button[aria-current] > .pr-bubble {
+  box-shadow:
+    0 0 0 3px var(--accent-surface),
+    0 0 0 4px var(--accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sim-card button[data-answered] > .pr-bubble {
+    animation: pr-mark var(--duration-base) var(--ease-snap);
+  }
+}
+
+@media (min-width: 961px) {
+  .sim-card:not(:popover-open) {
     position: static;
-    padding-inline: var(--space-4);
-    box-shadow: none;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    inset: auto;
+  }
+}
+
+@media (max-width: 960px) {
+  .sim-card {
+    position: fixed;
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: min(80dvh, 36rem);
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    border-bottom: 0;
+    border-radius: var(--radius-l) var(--radius-l) 0 0;
+    background: var(--raised);
+    box-shadow: var(--depth-modal);
+    visibility: hidden;
+    translate: 0 100%;
+    transition:
+      translate var(--duration-base) var(--ease-in),
+      visibility 0s linear var(--duration-base),
+      overlay var(--duration-base) allow-discrete;
   }
 
-  .sim-tracker label {
-    flex: 1 1 100%;
-    order: 1;
+  .sim-card:popover-open {
+    visibility: visible;
+    translate: 0;
+    transition:
+      translate var(--duration-slow) var(--ease-sheet),
+      visibility 0s,
+      overlay var(--duration-slow) allow-discrete;
+  }
+
+  .sim-card > header > .button {
+    display: inline-flex;
+  }
+
+  .sim-card::backdrop {
+    background: var(--backdrop);
+  }
+
+  .sim-active .sim-rail {
+    display: contents;
   }
 }

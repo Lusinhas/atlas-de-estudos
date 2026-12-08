@@ -22,10 +22,6 @@ export function Notes({ model: m }: { model: Model }) {
       </Block>
       {comments.length > 0 && <Comments comments={comments} />}
       <Sources model={m} />
-      <Block title="Próximo passo">
-        <Jump href="/redacoes/modelos">Ver outros modelos</Jump>
-        <Jump href="/redacoes">Escolher uma proposta</Jump>
-      </Block>
     </Rail>
   );
 }

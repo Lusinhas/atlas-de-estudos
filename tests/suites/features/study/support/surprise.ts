@@ -2,15 +2,18 @@ import { expect, type Page } from "@playwright/test";
 import { following } from "./lessons";
 
 export async function complete(page: Page) {
-  await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
+  await page.getByRole("button", { name: /^Concluir (aula|sem verificar)$/ }).click();
   await expect(
-    page.getByRole("button", { name: "Aula concluída", exact: true }),
+    page.getByRole("button", { name: "Concluída", exact: true }),
   ).toHaveAttribute("aria-pressed", "true");
 }
 
 export async function advance(page: Page) {
   await complete(page);
-  await page.getByRole("link", { name: "Próxima aula", exact: true }).click();
+  await page
+    .getByRole("link", { name: /^Próxima aula/ })
+    .first()
+    .click();
   await expect(page).toHaveURL(new RegExp(`${following}$`));
 }
 

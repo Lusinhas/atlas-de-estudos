@@ -1,14 +1,11 @@
 @media (forced-colors: active) {
-  .pr-institution-options a[aria-current],
-  .pr-institution-options label:has(:checked),
   .pr-option:has(> input:checked),
   .pr-review:has(> input:checked),
-  .sim-nav button[aria-current] {
+  .sim-card button[aria-current] {
     outline: 2px solid Highlight;
     outline-offset: -2px;
   }
 
-  .pr-institution-options label:has(:focus-visible),
   .pr-option:has(> input:focus-visible),
   .pr-review:has(> input:focus-visible) {
     outline: 3px solid CanvasText;
@@ -21,7 +18,17 @@
     outline-offset: -1px;
   }
 
-  .pr-options .pr-option[data-grade] {
+  .pr-option[data-grade] {
     border-inline-start: 4px solid CanvasText;
+  }
+
+  .pr-bubble,
+  .pr-pen path {
+    forced-color-adjust: none;
+  }
+
+  .sim-card:popover-open {
+    border: 1px solid CanvasText;
+    clip-path: none;
   }
 }

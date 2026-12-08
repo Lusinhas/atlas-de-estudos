@@ -44,7 +44,7 @@ export function IconPicker({ record, resource, token, problem }: PickerProps) {
 
   return (
     <fieldset className="icon-picker" aria-describedby={notes.join(" ")}>
-      <legend>Ícone</legend>
+      <legend className="visually-hidden">Ícone</legend>
       <div className="icon-body">
         <p className="hint" id={`${id}-hint`}>
           Escolha um objeto 3D ou envie uma imagem própria. {fallbacks[resource]}
@@ -80,7 +80,7 @@ function Grid({ current, preview, choose }: GridProps) {
         )}
       </Option>
       <Option value="none" label="Sem ícone" {...option}>
-        <span className="icon-empty" />
+        <Icon name="close" size={24} />
       </Option>
     </div>
   );

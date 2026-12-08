@@ -19,8 +19,7 @@ export function writingRow(item: Essay | Model | Reference) {
         title={item.title}
         action="Ler modelo"
         facts={[
-          item.board,
-          item.year,
+          edition(item.board, item.year),
           item.genre,
           item.author && `Por ${item.author}`,
           item.theme,
@@ -36,10 +35,13 @@ export function writingRow(item: Essay | Model | Reference) {
       title={item.title}
       action="Abrir proposta"
       facts={[
-        item.institution.shortName,
-        item.year,
+        edition(item.institution.shortName, item.year),
         item.theme !== item.title && item.theme,
       ]}
     />
   );
+}
+
+function edition(board?: string, year?: number | string) {
+  return [board, year].filter(Boolean).join(" ");
 }

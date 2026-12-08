@@ -6,8 +6,7 @@ import { usePacket } from "./packet";
 export function Reader({ id }: { id: string }) {
   const { packet, images, error } = usePacket(id);
   const lesson = packet?.lesson.lesson;
-  const course = lesson?.course?.title ?? "";
-  const eyebrow = `${course} · ${lesson?.readingMinutes} min de leitura`;
+  const minutes = lesson?.readingMinutes;
 
   return (
     <div className="nb-reading" data-area="notebook">
@@ -17,9 +16,10 @@ export function Reader({ id }: { id: string }) {
           <>
             <PageHeader
               area="notebook"
-              eyebrow={eyebrow}
+              eyebrow={lesson.course?.title}
               title={lesson.title}
               description={lesson.subtitle}
+              meta={minutes ? [`${minutes} min de leitura`] : []}
             />
             <article className="nb-lesson">
               <Chapters packet={packet} images={images} />

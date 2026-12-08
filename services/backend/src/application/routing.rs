@@ -29,6 +29,6 @@ pub fn router() -> Router<Env> {
         .merge(features::factors::routes())
         .merge(features::editor::routes())
         .merge(features::archive::routes())
-        .merge(features::vault::routes())
+        .merge(features::notebook::routes())
         .merge(transport::documentation::routes())
 }

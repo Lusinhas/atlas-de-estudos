@@ -29,16 +29,21 @@ test("clearing a publication date sends an explicit null", () => {
 });
 
 test("o gabarito e o formato de questões importadas continuam selecionados", () => {
-  const choices = [{ letter: "F" }, { letter: "II" }];
-  const answer = renderToStaticMarkup(
-    createElement(Input, { name: "answer", value: "F", choices }),
-  );
+  const value = [{ letter: "F" }, { letter: "II" }];
+  const marked = (answer: string) =>
+    renderToStaticMarkup(createElement(Input, { name: "choices", value, answer }));
+  const radio = (letter: string) =>
+    new RegExp(`<input(?=[^>]*value="${letter}")(?=[^>]*checked="")[^>]*>`);
   const kind = renderToStaticMarkup(
     createElement(Input, { name: "kind", value: "somatória" }),
   );
 
-  expect(answer).toContain('<option value="F" selected="">F</option>');
-  expect(answer).toContain('<option value="II">II</option>');
+  expect(marked("F")).toMatch(radio("F"));
+  expect(marked("F")).toContain("Marcar II como correta");
+  expect(marked("F")).not.toMatch(radio(""));
+  expect(marked("V")).toMatch(radio("V"));
+  expect(marked("V")).toContain("Manter o gabarito importado (V)");
+  expect(marked("")).toMatch(radio(""));
   expect(kind).toContain('<option value="somatória" selected="">somatória</option>');
 });
 

@@ -4,19 +4,26 @@ test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async
   page,
 }) => {
   await page.goto("/questoes?fases=Etapa+%C3%BAnica");
+  const bar = page.locator("form[data-filter-bar]");
+  const phase = bar.getByRole("radio", { name: "Etapa única", exact: true });
+  const open = bar
+    .getByRole("button", { name: /^(Mais filtros|Filtros)/ })
+    .filter({ visible: true });
+  await open.click();
 
-  const phase = page.getByRole("combobox", { name: "Fase", exact: true });
-
-  await expect(phase).toHaveValue("Etapa única");
-  await page.getByRole("searchbox", { name: "Pesquisar" }).fill("razão");
-  await page.getByRole("button", { name: "Buscar questões" }).click();
+  await expect(phase).toBeChecked();
+  await page.keyboard.press("Escape");
+  const search = bar.getByRole("searchbox", { name: "Pesquisar" });
+  await search.fill("razão");
+  await search.press("Enter");
 
   await expect(page).toHaveURL(
     (url) =>
       url.searchParams.get("busca") === "razão" &&
       url.searchParams.get("fases") === "Etapa única",
   );
-  await expect(phase).toHaveValue("Etapa única");
+  await open.click();
+  await expect(phase).toBeChecked();
 });
 
 test("a busca demorada mostra a faixa até a chegada dos resultados", async ({
@@ -37,8 +44,9 @@ test("a busca demorada mostra a faixa até a chegada dos resultados", async ({
   );
   const main = page.getByRole("main");
   const results = main.locator("[data-catalog-results]");
-  await main.getByRole("searchbox", { name: "Pesquisar" }).fill(term);
-  const search = main.getByRole("button", { name: "Buscar questões" }).click();
+  const field = main.getByRole("searchbox", { name: "Pesquisar" });
+  await field.fill(term);
+  const search = field.press("Enter");
 
   try {
     await expect(results).toHaveAttribute("aria-busy", "true");
@@ -57,6 +65,7 @@ test("a busca demorada mostra a faixa até a chegada dos resultados", async ({
     "Nenhuma questão corresponde a esses filtros.",
   );
   await expect(results).not.toHaveAttribute("aria-busy", "true");
+  await expect(results.locator("h2")).toHaveText("0 questões encontradas");
   expect(
     await main.evaluate((node) => getComputedStyle(node, "::before").content),
   ).toBe("none");

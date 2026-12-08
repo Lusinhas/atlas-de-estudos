@@ -1,4 +1,5 @@
 import { expect, type Locator } from "@playwright/test";
+import { enrol } from "~/features/study/support/student";
 import { resolved } from "~/features/study/support/tokens";
 import { test } from "~/platform/hosting/site";
 
@@ -15,6 +16,7 @@ test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", a
       )
     `)
     .run();
+  await enrol(page, site);
   await page.goto(new URL("/treinos/matematica", site.origin).href);
 
   const stages = page.getByRole("navigation", { name: "Etapas do treino" });
@@ -25,9 +27,9 @@ test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", a
   await expect(first).toHaveAttribute("aria-current", "page");
   await expect(second).not.toHaveAttribute("aria-current");
   await page
-    .getByRole("button", { name: /^Concluir:/ })
+    .getByRole("checkbox", { name: /^Concluir:/ })
     .first()
-    .click();
+    .check();
   await expect(progress).toHaveAttribute("value", "1");
 
   const row = await bounds(second);
@@ -49,11 +51,11 @@ test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", a
   await expect(progress).toHaveAttribute("value", "1");
   const facts = page
     .getByRole("region", { name: "Escala e proporção" })
-    .locator("header .st-facts");
-  await expect(facts.locator("span")).toHaveText(["Etapa 2 de 2", "0 atividades"]);
-  await expect(facts).toHaveCSS(
+    .locator("header .meta > span");
+  await expect(facts).toHaveText(["Etapa 2 de 2", "0 atividades", "0/0 concluídas"]);
+  await expect(facts.first()).toHaveCSS(
     "color",
-    await resolved(page, "color", "var(--text-soft)"),
+    await resolved(page, "color", "var(--text-faint)"),
   );
 
   await page.emulateMedia({ forcedColors: "active" });

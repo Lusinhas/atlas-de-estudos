@@ -1,7 +1,9 @@
+mod cipher;
 mod entropy;
 
 use sha2::Digest;
 
+pub(crate) use cipher::Cipher;
 pub(crate) use entropy::random;
 
 pub(crate) fn hash(data: &[u8]) -> String {

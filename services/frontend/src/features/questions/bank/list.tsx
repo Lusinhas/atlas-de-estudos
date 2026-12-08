@@ -1,14 +1,15 @@
 import { Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
+import { listLink, rowAnchor } from "~/features/questions/sheet";
 import { Icon } from "~/ui/elements";
 import {
-  Badge,
-  Banner,
   caption,
   Frame,
   formatCount,
+  Head,
   Pages,
+  padded,
   SectionTitle,
 } from "~/ui/practice";
 import { Filters } from "./filters";
@@ -16,21 +17,28 @@ import { questionSelection } from "./selection";
 
 export function Bank({ url, listing }: { url: URL; listing: Listing<Question> }) {
   const { filters, workshop } = questionSelection(url);
+  const facets = listing.facets ?? {};
+  const found = heading(listing.total);
 
   return (
-    <Frame label="Questões">
-      <Banner
+    <Frame>
+      <Head
         title="Banco de questões"
-        eyebrow="Vestibulares comentados"
         description="Resolva questões de vestibular e acompanhe seu raciocínio."
-        art="questions.webp"
+        meta={summary(facets)}
+        actions={
+          <a className="button primary" href="/simulados">
+            <Icon name="clock" size={16} />
+            Montar simulado
+          </a>
+        }
       />
-      <Filters url={filters} facets={listing.facets ?? {}} />
+      <Filters url={filters} facets={facets} total={found} />
       <div className="pr-panel" data-catalog-results tabIndex={-1}>
-        <SectionTitle detail={range(listing)}>{heading(listing.total)}</SectionTitle>
+        <SectionTitle detail={range(listing)}>{found}</SectionTitle>
         <ul className="pr-list" aria-label="Questões disponíveis">
           {listing.items.map((q) => (
-            <Item key={q.id} q={q} />
+            <Item key={q.id} q={q} scope={url.search.slice(1)} page={listing.page} />
           ))}
         </ul>
         {!listing.items.length && <Empty workshop={workshop} />}
@@ -40,25 +48,34 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
   );
 }
 
+function summary(facets: NonNullable<Listing<Question>["facets"]>) {
+  const boards = facets.institutions?.length ?? 0;
+  const years = (facets.years ?? []).map((item) => Number(item.year)).sort();
+  const span = years.length > 1 ? `${years[0]}–${years.at(-1)}` : years[0];
+
+  return [boards && `Bancas: ${formatCount(boards)}`, span && `Anos: ${span}`];
+}
+
 function heading(total: number) {
   return total === 1
     ? "1 questão encontrada"
     : `${formatCount(total)} questões encontradas`;
 }
 
-function Item({ q }: { q: Question }) {
+function Item({ q, scope, page }: { q: Question; scope: string; page: number }) {
   return (
     <Row
-      href={`/questoes/${q.id}`}
-      title={q.topic?.name || q.title || `Questão ${q.number}`}
+      href={listLink(q.id, scope, page)}
+      item={`/questoes/${q.id}`}
+      anchor={rowAnchor(q.id)}
+      marker={padded(q.code ?? q.number)}
+      title={q.statementPreview || q.title || q.topic?.name || `Questão ${q.number}`}
       action="Resolver"
       facts={[
         [q.exam.institution.shortName, q.exam.year].join(" "),
-        q.exam.phase,
         `Questão ${q.code ?? q.number}`,
         q.subject?.name,
         caption(q.kind),
-        q.difficulty && <Badge key="difficulty" value={q.difficulty} />,
         q.hasSolution && "Com resolução",
       ]}
     />
@@ -68,7 +85,6 @@ function Item({ q }: { q: Question }) {
 function Empty({ workshop }: { workshop?: string }) {
   return (
     <p className="pr-catalog-notice" role="status">
-      <Icon name="search" size={32} />
       {workshop ? (
         <span>
           Consulte as <a href={workshop}>propostas de redação na oficina</a>.

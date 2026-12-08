@@ -1,90 +1,111 @@
-import { useEffect, useRef } from "react";
-import type { Progress } from "~/features/reading/actions/progress";
-import { Facts } from "~/features/study/layout";
-import type { Score } from "~/features/study/questions";
+import type { CSSProperties } from "react";
+import { Box } from "~/features/reading/boxes";
+import type { Progress } from "~/features/reading/progress";
 import { Icon, Toast } from "~/ui/elements";
 import { useQuiz } from "./controller";
 import { QuizForm } from "./form";
+import { type Reader, Result } from "./result";
+
+export type { Reader } from "./result";
+
+type Quiz = ReturnType<typeof useQuiz>;
 
 interface Props {
   id: string;
   progress: Progress;
-  exit?: () => void;
+  reader: Reader;
 }
 
-export function Assessment({ id, progress, exit }: Props) {
+export function Assessment({ id, progress, reader }: Props) {
   const state = useQuiz(id, progress);
-  const { quiz, score, error, busy, start } = state;
-  const again = !!score || progress.approved;
+  const { quiz, score } = state;
+  const noun = reader.strategy ? "estratégia" : "aula";
+  const result = score && (
+    <Result score={score} marked={state.marked} progress={progress} reader={reader} />
+  );
 
   return (
-    <section
+    <Box
       id="verificacao"
-      className="st-panel st-assessment"
-      aria-labelledby="titulo-verificacao"
+      title={`Verificação da ${noun}`}
+      icon="exam"
+      aside={quiz && <Meter state={state} />}
+      className="st-quiz"
+      bare
     >
-      <header className="st-head">
-        <h2 id="titulo-verificacao">
-          <Icon name="exam" size={16} />
-          Verificação da aula
-        </h2>
-        <Facts items={["3 questões", "Mínimo de 2 acertos"]} />
-      </header>
-      {(!quiz || score) && (
-        <div className="st-assessment-start">
-          <p>
-            {quiz
-              ? "Refaça a verificação para conferir de novo a leitura."
-              : "Conclua a leitura e a verificação para liberar a Aula rápida."}
-          </p>
-          <button
-            type="button"
-            className="button primary"
-            onClick={start}
-            aria-disabled={busy}
-          >
-            {again ? "Refazer verificação" : "Iniciar verificação"}
-            <Icon name={again ? "refresh" : "arrow"} size={16} />
-          </button>
+      {quiz && (
+        <div className="st-quiz-reveal">
+          <QuizForm state={state} result={result} />
         </div>
       )}
-      <div className="st-assessment-body" data-active={!!quiz || undefined}>
-        <div>
-          <QuizForm state={state} />
-          {score && <Result score={score} exit={exit} />}
+      {!quiz && progress.missing && (
+        <div className="sheet-body st-quiz-intro">
+          <p>Esta aula ainda não tem uma verificação publicada.</p>
         </div>
-      </div>
-      <Toast message={error} tone="error" dismiss={state.dismissError} />
-    </section>
+      )}
+      {!quiz && !progress.missing && (
+        <Start state={state} approved={progress.approved} />
+      )}
+      <Toast message={state.error} tone="error" dismiss={state.dismissError} />
+    </Box>
   );
 }
 
-function Result({ score, exit }: { score: Score; exit?: () => void }) {
-  const summary = useRef<HTMLElement>(null);
+function Start({ state, approved }: { state: Quiz; approved: boolean }) {
+  return (
+    <>
+      <div className="sheet-body st-quiz-intro">
+        <p>
+          {approved
+            ? "Você já passou nesta verificação. Refaça quando quiser revisar as questões."
+            : "Responda a três questões sobre a leitura para conferir o que ficou claro."}
+        </p>
+        <dl className="facts">
+          <Fact term="Questões" value="3" />
+          <Fact term="Mínimo" value="2 acertos" />
+          <Fact term="Ao passar" value="Libera a Aula rápida" />
+        </dl>
+      </div>
+      <footer className="sheet-foot st-box-foot">
+        <button
+          type="button"
+          className={approved ? "button" : "button primary"}
+          onClick={state.start}
+          aria-disabled={state.busy}
+          aria-busy={state.busy || undefined}
+        >
+          {approved ? "Refazer verificação" : "Iniciar verificação"}
+          <Icon name={approved ? "refresh" : "arrow"} size={16} />
+        </button>
+      </footer>
+    </>
+  );
+}
 
-  useEffect(() => {
-    summary.current?.focus();
-  }, []);
+function Fact({ term, value }: { term: string; value: string }) {
+  return (
+    <div>
+      <dt>{term}</dt>
+      <dd>{value}</dd>
+    </div>
+  );
+}
+
+function Meter({ state }: { state: Quiz }) {
+  const items = state.quiz?.items ?? [];
+  const answered = items.filter((item) => state.answers[item.id]).length;
+  const fill = {
+    "--value": `${(answered / (items.length || 1)) * 100}%`,
+  } as CSSProperties;
 
   return (
-    <footer
-      ref={summary}
-      className="st-assessment-result"
-      tabIndex={-1}
-      data-passed={score.passed || undefined}
-    >
-      <Icon name={score.passed ? "success" : "alert"} size={16} />
+    <span className="st-quiz-meter">
       <span>
-        <strong>
-          {score.correct} de {score.total} acertos.
-        </strong>{" "}
-        {score.passed ? "Verificação concluída." : "Revise e tente novamente."}
+        {answered} de {items.length} respondidas
       </span>
-      {score.passed && exit && (
-        <button type="button" className="button small" onClick={exit}>
-          Continuar
-        </button>
-      )}
-    </footer>
+      <span className="progress" aria-hidden="true">
+        <span style={fill} />
+      </span>
+    </span>
   );
 }

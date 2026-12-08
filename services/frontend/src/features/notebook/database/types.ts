@@ -18,20 +18,15 @@ export interface Device {
   platform: string;
 }
 
-export interface Vault {
-  vaultId: string;
-  phrase: string;
-  createdAt: string;
-}
-
 export interface SyncState {
   cursor: string | null;
   lastSyncAt?: string;
+  account?: boolean;
 }
 
 export interface Profile {
   device: Device;
   owner: string;
-  vault?: Vault;
   sync?: SyncState;
+  import?: "done" | "later";
 }

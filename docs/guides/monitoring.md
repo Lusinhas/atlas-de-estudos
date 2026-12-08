@@ -70,13 +70,13 @@ make chromium
 ATLAS_PROBE_ORIGIN=https://estudos.example.org make probe
 ```
 
-O Chromium abre a biblioteca, escolhe um curso e uma aula, grava uma anotação de teste e a procura depois de recarregar o caderno. A anotação fica no perfil temporário, que é descartado no fim. A sonda usa a rota da sessão para identificar se a instalação aceita acesso anônimo. Uma instalação anterior à política de contas continua sendo consultada pelo fluxo público.
+O Chromium abre a biblioteca, escolhe um curso e uma aula e confere o texto da leitura. Como o caderno só funciona com sessão de estudante, a etapa do caderno depende da conta de teste: a sonda grava uma anotação na aula e a procura depois de recarregar o caderno. A anotação fica no perfil temporário, que é descartado no fim, e a sincronização com a conta fica bloqueada, então o caderno da conta não recebe a anotação. Sem a conta de teste, numa instalação aberta, a sonda confere só a aula e informa o caderno como `skipped`. A sonda usa a rota da sessão para identificar se a instalação aceita acesso anônimo. Uma instalação anterior à política de contas continua sendo consultada pelo fluxo público.
 
-Em uma instalação restrita, use uma conta de teste dedicada com papel `student`, sem segundo fator e com e-mail confirmado quando exigido. Configure `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` no `.env` local ou no ambiente do comando. A sonda confere o papel e a ausência de uma etapa pendente antes de abrir uma aula. O login e a saída ocorrem na mesma origem. O cookie fica em memória e as etapas do navegador só acessam os métodos e endereços de leitura permitidos.
+Use uma conta de teste dedicada com papel `student`, sem segundo fator e com e-mail confirmado quando exigido. Ela é obrigatória numa instalação restrita e, numa instalação aberta, habilita a etapa do caderno. Configure `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` no `.env` local ou no ambiente do comando. A sonda confere o papel e a ausência de uma etapa pendente antes de abrir uma aula. O login e a saída ocorrem na mesma origem. O cookie fica em memória e as etapas do navegador só acessam os métodos e endereços de leitura permitidos.
 
 | Resultado | Código de saída | Interpretação |
 | --- | --- | --- |
-| `ok` | 0 | A aula e a anotação passaram. |
+| `ok` | 0 | A aula passou e, com a conta de teste, a anotação também. |
 | `disabled` | 0 | A origem da sonda está vazia. |
 | `restricted` | 1 | A instalação exige login e as credenciais opcionais estão ausentes. |
 | `failed` | 1 | Uma etapa ou a preparação falhou. No login e na consulta da sessão, HTTP 408, 429 ou 5xx indica falha do serviço. Confira as etapas e suas durações no relatório. |
@@ -84,7 +84,7 @@ Em uma instalação restrita, use uma conta de teste dedicada com papel `student
 
 Uma aula publicada é necessária para a verificação. Em um teste manual no próprio computador, use uma origem de loopback como `http://127.0.0.1:8787`. No CI, a origem precisa ser HTTPS.
 
-**Para agendar pelo GitHub**, crie a variável de repositório `ATLAS_PROBE_ORIGIN` em **Settings → Secrets and variables → Actions → Variables**. Se o acervo for restrito, cadastre `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` separadamente em **Secrets**, usando apenas a conta de teste. Em **Actions → Disponibilidade do Atlas**, use **Run workflow** para conferir a primeira execução. O GitHub agenda a sonda uma vez por hora. Remova a variável de origem para desligar o agendamento. O resultado inclui apenas o estado das etapas, sem endereço, credenciais ou capturas do navegador.
+**Para agendar pelo GitHub**, crie a variável de repositório `ATLAS_PROBE_ORIGIN` em **Settings → Secrets and variables → Actions → Variables**. Para conferir o caderno, ou se o acervo for restrito, cadastre `ATLAS_PROBE_EMAIL` e `ATLAS_PROBE_PASSWORD` separadamente em **Secrets**, usando apenas a conta de teste. Em **Actions → Disponibilidade do Atlas**, use **Run workflow** para conferir a primeira execução. O GitHub agenda a sonda uma vez por hora. Remova a variável de origem para desligar o agendamento. O resultado inclui apenas o estado das etapas, sem endereço, credenciais ou capturas do navegador.
 
 | Verificação | Onde consultar |
 | --- | --- |

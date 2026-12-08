@@ -1,4 +1,5 @@
-import { readerUrl } from "~/features/notebook/worker/policy";
+import { offlineSettled } from "~/features/notebook/owner";
+import { readerScope, readerUrl } from "~/features/notebook/worker/policy";
 
 export { readerUrl };
 
@@ -7,8 +8,10 @@ export async function prepareReader(id: string) {
     throw new Error("Este navegador não oferece leitura sem rede.");
   }
 
+  await offlineSettled();
+
   const registration = await navigator.serviceWorker.register("/sw.js", {
-    scope: "/caderno/sem-rede/",
+    scope: readerScope,
   });
   const worker = registration.installing ?? registration.waiting ?? registration.active;
 

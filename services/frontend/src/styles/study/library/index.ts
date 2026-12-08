@@ -1,3 +1,3 @@
-import "./areas.css";
-import "./filter.css";
+import "./cards.css";
+import "./status.css";
 import "./results.css";

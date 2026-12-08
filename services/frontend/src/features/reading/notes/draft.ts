@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { getNote, saveNote } from "~/features/notebook/local";
+import { signedIn } from "~/ui/session";
 
 interface Target {
   id: string;
@@ -19,6 +20,10 @@ export function useDraft({ id, title, url, exercise }: Target) {
 
   useEffect(() => {
     let active = true;
+
+    if (!signedIn()) {
+      return;
+    }
 
     getNote(kind, id)
       .then((value) => {

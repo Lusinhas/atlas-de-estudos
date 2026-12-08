@@ -5,10 +5,9 @@ import {
   activityTitle,
   suggestsActivity,
 } from "~/features/writing/activity";
-import { WritingFrame } from "~/features/writing/layout";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
-import { Icon, Illustration } from "~/ui/elements";
-import { Banner, Pages, SectionTitle } from "~/ui/practice";
+import { Icon } from "~/ui/elements";
+import { Frame, Head, Pages, SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
 import { writingRow } from "./rows";
 import { amount, type Section, sections, Tabs } from "./sections";
@@ -19,33 +18,7 @@ interface Props {
   listing: Listing<Item>;
   boards?: { items: Label[] };
   library: { counts: Counts };
-}
-
-export function Workshop({ url, listing, boards, library }: Props) {
-  const tab = sections.find((s) => s.path === url.pathname) ?? sections[0];
-  const first = tab === sections[0];
-  const published = library.counts[tab.count];
-
-  return (
-    <WritingFrame
-      back={first ? undefined : "/redacoes"}
-      label={first ? "Redações" : "Oficina de redação"}
-    >
-      <Banner
-        eyebrow={tab.eyebrow}
-        title={tab.title}
-        description={tab.description}
-        art={tab.art}
-      />
-      <div className="pr-toolbar">
-        <Tabs tab={tab} counts={library.counts} />
-        {(published > 0 || first) && (
-          <Filters url={url} tab={tab} boards={boards?.items ?? []} wide={first} />
-        )}
-      </div>
-      <Results url={url} tab={tab} listing={listing} published={published} />
-    </WritingFrame>
-  );
+  sample?: Listing<Item> | null;
 }
 
 interface ResultsProps {
@@ -53,21 +26,58 @@ interface ResultsProps {
   tab: Section;
   listing: Listing<Item>;
   published: number;
+  activity: boolean;
+  found: string;
 }
 
-function Results({ url, tab, listing, published }: ResultsProps) {
+export function Workshop({ url, listing, boards, library, sample }: Props) {
+  const tab = sections.find((s) => s.path === url.pathname) ?? sections[0];
   const first = tab === sections[0];
-  const activity = first && listing.page === 1 && suggestsActivity(url);
-  const total = listing.total + (activity ? 1 : 0);
+  const published = library.counts[tab.count];
+  const activity = first && listing.page === 1 && guided(url);
+  const found = amount(listing.total + (activity ? 1 : 0), tab.unit);
+
+  return (
+    <Frame kind="writing">
+      <Head
+        title={tab.title}
+        description={tab.description}
+        meta={[amount(published, tab.unit)]}
+      />
+      <Tabs tab={tab} counts={library.counts} />
+      {(published > 0 || first) && (
+        <Filters
+          url={url}
+          tab={tab}
+          boards={boards?.items ?? []}
+          sample={sample}
+          total={found}
+        />
+      )}
+      <Results
+        url={url}
+        tab={tab}
+        listing={listing}
+        published={published}
+        activity={activity}
+        found={found}
+      />
+    </Frame>
+  );
+}
+
+function Results({ url, tab, listing, published, activity, found }: ResultsProps) {
+  const first = tab === sections[0];
 
   return (
     <div className="pr-panel" data-catalog-results tabIndex={-1}>
-      <SectionTitle detail={amount(total, tab.unit)}>{tab.heading}</SectionTitle>
+      <SectionTitle detail={found}>{tab.heading}</SectionTitle>
       <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
         {activity && (
           <Row
             href={activityPath}
-            facts={["Atividade adaptada pelo Atlas"]}
+            marker={<Icon name="edit" size={16} />}
+            facts={["Atividade guiada", "Adaptada pelo Atlas"]}
             title={activityTitle}
             action="Abrir atividade"
           />
@@ -80,14 +90,17 @@ function Results({ url, tab, listing, published }: ResultsProps) {
   );
 }
 
+function guided(url: URL) {
+  const filtered = ["busca", "instituicoes", "anos"].some((name) =>
+    url.searchParams.get(name)?.trim(),
+  );
+
+  return !filtered || suggestsActivity(url);
+}
+
 function Empty({ tab, published }: { tab: Section; published: number }) {
   return (
     <div className="pr-catalog-notice" role="status">
-      {published ? (
-        <Icon name="search" size={32} />
-      ) : (
-        <Illustration src={`/art/sections/${tab.art}`} />
-      )}
       <p>
         {published
           ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."

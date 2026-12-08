@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 
 test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape", async ({
   page,
@@ -6,7 +6,7 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
   await page.route("**/api/search?*", (route) => route.fulfill({ json: {} }));
   await page.goto("/");
   const header = page.getByRole("banner");
-  const search = header.getByRole("combobox", { name: "Buscar em todo o Atlas" });
+  const search = await finder(page);
 
   await search.press("ArrowUp");
   await expect(
@@ -52,7 +52,7 @@ test("uma resposta antiga não repõe as sugestões depois de mudar a consulta",
 
   try {
     await page.goto("/");
-    const search = page.getByRole("combobox", { name: "Buscar em todo o Atlas" });
+    const search = await finder(page);
     const request = page.waitForRequest((value) =>
       value.url().includes("search=primeira"),
     );
@@ -81,11 +81,12 @@ test("a busca conserva o texto digitado antes de o JavaScript carregar", async (
 
   try {
     await page.goto("/", { waitUntil: "commit" });
-    const search = page.getByRole("combobox", { name: "Buscar em todo o Atlas" });
+    const search = await finder(page);
     const term = "digitado antes de carregar";
     await search.fill(term);
     assets.resolve();
     await page.waitForLoadState();
+    await finder(page);
     await search.click();
     await expect(search).toHaveAttribute("aria-expanded", "true");
     await expect(search).toHaveValue(term);
@@ -98,3 +99,19 @@ test("a busca conserva o texto digitado antes de o JavaScript carregar", async (
     assets.resolve();
   }
 });
+
+async function finder(page: Page) {
+  const header = page.getByRole("banner");
+  const search = header.getByRole("combobox", { name: "Buscar em todo o Atlas" });
+  const opener = header.getByRole("button", { name: "Buscar no Atlas" });
+
+  await opener.or(search).first().waitFor();
+
+  if (!(await search.isVisible())) {
+    await opener.click();
+  }
+
+  await expect(search).toBeVisible();
+
+  return search;
+}

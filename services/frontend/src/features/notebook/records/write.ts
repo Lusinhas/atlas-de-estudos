@@ -1,6 +1,7 @@
 import type { Entry, Fields } from "~/features/notebook/database";
 import { read, transaction } from "~/features/notebook/database";
-import { active, database } from "~/features/notebook/profile";
+import { scheduleSync } from "~/features/notebook/live";
+import { account, active, database } from "~/features/notebook/profile";
 
 export type Change = (previous: Fields) => Fields | null;
 
@@ -10,6 +11,10 @@ export async function update(
   change: Change,
   expectedOwner?: string,
 ) {
+  if (!account()) {
+    return;
+  }
+
   const db = await database();
   await transaction(db, ["meta", "records"], true, async (tx) => {
     const { device, owner } = await active(tx);
@@ -20,25 +25,37 @@ export async function update(
 
     const table = tx.objectStore("records");
     const prior: Entry | undefined = await read(table.get([collection, recordId]));
-    const value = change(prior?.value ?? {});
-    const now = new Date().toISOString();
-    const baseVersion = prior?.dirty
-      ? (prior.baseVersion ?? Math.max(0, prior.version - 1))
-      : (prior?.version ?? 0);
-    const entry: Entry = {
-      collection,
-      recordId,
-      value: value ?? prior?.value ?? {},
-      deviceId: device.id,
-      updatedAt: now,
-      deletedAt: value ? null : now,
-      dirty: true,
-      version: baseVersion + 1,
-      baseVersion,
-    };
-    await read(table.put(entry));
+
+    await read(table.put(revise(collection, recordId, prior, change, device.id)));
   });
   window.dispatchEvent(new Event("atlas-notebook"));
+  scheduleSync();
+}
+
+function revise(
+  collection: string,
+  recordId: string,
+  prior: Entry | undefined,
+  change: Change,
+  deviceId: string,
+): Entry {
+  const value = change(prior?.value ?? {});
+  const now = new Date().toISOString();
+  const baseVersion = prior?.dirty
+    ? (prior.baseVersion ?? Math.max(0, prior.version - 1))
+    : (prior?.version ?? 0);
+
+  return {
+    collection,
+    recordId,
+    value: value ?? prior?.value ?? {},
+    deviceId,
+    updatedAt: now,
+    deletedAt: value ? null : now,
+    dirty: true,
+    version: baseVersion + 1,
+    baseVersion,
+  };
 }
 
 export async function saveRecord(collection: string, id: string, fields: Fields) {

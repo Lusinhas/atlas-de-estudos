@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { resolveReader } from "~/features/notebook/owner";
 import type { Packet } from "~/features/offline";
 import { loadPacket, media } from "~/features/offline";
 import { restriction } from "~/features/offline/download/restriction";
@@ -20,7 +21,8 @@ export function usePacket(id: string) {
   useEffect(() => {
     let valid = true;
     const urls = new Map<string, CachedFigure>();
-    loadPacket(id)
+    resolveReader()
+      .then(() => loadPacket(id))
       .then(async (saved) => {
         const blocked = await restriction(saved.packet?.lesson.lesson.courseSlug);
 

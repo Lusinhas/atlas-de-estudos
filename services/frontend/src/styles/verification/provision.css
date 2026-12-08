@@ -8,7 +8,7 @@
 .totp-key {
   padding: var(--space-2);
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-m);
   background: var(--paper);
 }
 
@@ -16,7 +16,6 @@
   display: block;
   width: 9rem;
   height: 9rem;
-  image-rendering: pixelated;
 }
 
 .totp-instructions {
@@ -47,7 +46,8 @@
 .totp-manual > summary {
   color: var(--link);
   list-style: none;
-  transition: color var(--duration-quick) var(--ease-out);
+  cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
 }
 
 .totp-manual > summary::-webkit-details-marker {
@@ -58,16 +58,12 @@
   color: var(--link-hover);
 }
 
-.totp-manual[open] > summary > svg {
-  transform: rotate(180deg);
-}
-
 .totp-manual code {
   display: block;
   margin-top: var(--space-1);
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--line);
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-m);
   background: var(--sunken);
   color: var(--text);
   letter-spacing: 0.08em;
@@ -77,17 +73,9 @@
 
 .totp-confirm {
   grid-column: 1 / -1;
-  padding-top: var(--space-4);
-  border-top: 1px solid var(--line);
 }
 
-.totp-code {
-  max-width: 12rem;
-  font: var(--weight-medium) var(--size-title) / 1 var(--font-code);
-  letter-spacing: 0.3em;
-}
-
-@container board (width < 30rem) {
+@media (max-width: 720px) {
   .totp-provision {
     grid-template-columns: minmax(0, 1fr);
   }
