@@ -107,13 +107,15 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/filters/](../../services/frontend/tests/filters/)
 
-- [links.test.ts](../../services/frontend/tests/filters/links.test.ts) — Confere os endereços das opções com a consulta inteira, a alternância dos filtros múltiplos, os filtros aplicados com o link de remoção e a limpeza que preserva os outros parâmetros.
-- [bar.test.ts](../../services/frontend/tests/filters/bar.test.ts) — Renderiza a barra de filtros e verifica os menus de links sem botão de busca, o valor escolhido com o botão de remover, a busca nas listas longas, **Mais filtros** e os parâmetros preservados no envio sem JavaScript. Cobre também a barra sem campo de busca, que preserva a busca da página.
+- [links.test.ts](../../services/frontend/tests/filters/links.test.ts) — Confere os endereços das opções com a consulta inteira, a alternância dos filtros múltiplos, os filtros aplicados com o link de remoção e a limpeza que preserva os outros parâmetros e os pedidos em `keep`.
+- [bar.test.ts](../../services/frontend/tests/filters/bar.test.ts) — Renderiza a barra de filtros e verifica os menus de links sem botão de busca, o valor escolhido com o botão de remover, a busca nas listas longas, **Mais filtros** e os parâmetros preservados no envio sem JavaScript. Cobre também a barra sem campo de busca, que preserva a busca da página, inclusive no link de **Limpar filtros**, que só liga com algum filtro escolhido.
 
 ### [tests/header/](../../services/frontend/tests/header/)
 
 - [masthead.test.ts](../../services/frontend/tests/header/masthead.test.ts) — Confere que a linha de metadados do cabeçalho de página destaca o valor depois de “rótulo: ” e o número que abre o dado, sem partir um horário nos dois-pontos.
 - [travel.test.ts](../../services/frontend/tests/header/travel.test.ts) — Confere quando uma navegação troca de seção, o que leva o foco ao conteúdo na chegada, e que subpáginas, a área editorial e endereços desconhecidos não contam.
+- [team.test.ts](../../services/frontend/tests/header/team.test.ts) — Confere que o visitante sem o cookie editorial não paga a consulta da equipe, que a sessão editorial fora da área editorial mostra a linha da conta com **Conta editorial**, **Área editorial** e **Sair da área editorial** numa resposta `private, no-store` com `Vary: Cookie`, e que a conta de estudante e o leitor sem rede dispensam a consulta.
+- [title.test.ts](../../services/frontend/tests/header/title.test.ts) — Confere o título da aba com o nome do repertório e o título da atividade, a preferência do título sobre o nome, a volta à seção sem dado e o título de **Sincronização**.
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
