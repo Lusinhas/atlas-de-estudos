@@ -15,7 +15,7 @@ interface Source {
   name: FieldName;
   value: unknown;
   options?: Row[];
-  choices?: unknown;
+  answer?: unknown;
   resource?: string;
   hint?: string;
   problem?: string;
@@ -29,13 +29,13 @@ const relations = new Set<FieldName>(["examId", "moduleId", "institutionId"]);
 const codes = new Set<FieldName>([...relations, "slug", "code"]);
 
 export function Input(props: Source) {
-  const { name, value, options, choices, resource, hint, problem, required } = props;
+  const { name, value, options, resource, hint, problem, required } = props;
   const id = useId();
   const label = fieldLabel(name, resource);
-  const entries = selectOptions(name, value, choices, options);
+  const entries = selectOptions(name, value, options);
 
   if (name === "choices") {
-    return <Choices id={id} value={value} />;
+    return <Choices id={id} value={value} answer={props.answer} />;
   }
 
   if (entries) {

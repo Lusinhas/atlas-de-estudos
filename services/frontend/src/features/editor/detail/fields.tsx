@@ -68,6 +68,10 @@ function Field(props: Omit<FieldsProps, "fields"> & { name: FieldName }) {
   const locked = resource === "areas" && !!state.item;
   const message = problem?.field === name ? problem.message : undefined;
 
+  if (name === "answer") {
+    return null;
+  }
+
   if (name === "icon") {
     const token = state.token ?? "";
 
@@ -81,7 +85,7 @@ function Field(props: Omit<FieldsProps, "fields"> & { name: FieldName }) {
       name={name}
       resource={resource}
       options={state.options}
-      choices={draft?.choices}
+      answer={draft?.answer}
       value={draft?.[name]}
       hint={guidance(name, resource, locked, state.options)}
       problem={message}
