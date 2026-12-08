@@ -56,7 +56,7 @@ dev: build migrate ## Compilar, preparar o banco e iniciar o site local.
 build: build-backend build-frontend ## Compilar o backend e o frontend.
 
 build-backend: ## Compilar a API Rust para WebAssembly.
-	$(CARGO_JOBSERVER)cd $(API) && worker-build --release --locked
+	$(CARGO_JOBSERVER)cd $(API) && worker-build --release --out-dir ../../build crates/application --locked
 	$(BUN) scripts/src/notices/index.ts
 
 build-frontend: ## Compilar o site e preparar as fontes.
