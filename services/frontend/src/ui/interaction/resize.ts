@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
+import { reducedMotion } from "~/ui/motion/size";
 import { motionDuration, motionEasing } from "./tokens";
 
 const animationId = "toggle-width";
@@ -11,12 +12,7 @@ export function useToggleWidth(active: boolean) {
     const button = control.current;
     const change = pending.current;
     pending.current = undefined;
-    if (
-      !button ||
-      !change ||
-      change.active !== active ||
-      matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
+    if (!button || !change || change.active !== active || reducedMotion()) {
       return;
     }
 

@@ -1,3 +1,4 @@
+import { reducedMotion } from "~/ui/motion";
 import { Follow, type Painter } from "./follow";
 import { forgetTab, linkFor, previousTab, rememberTab } from "./history";
 
@@ -7,7 +8,7 @@ export function paintTabs(rail: HTMLElement) {
   const links = [...rail.querySelectorAll<HTMLAnchorElement>("a[href]")];
   const selected = links.find((link) => link.ariaCurrent === "page");
 
-  if (!selected || !matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  if (!selected || reducedMotion()) {
     return;
   }
 

@@ -75,13 +75,33 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 - **Nada de traços marchando.** A espera de um botão é uma linha fina que corre na base (`[data-busy]` ou `aria-busy="true"`), e o carregamento da página é uma barra suave; ambos param com as animações pausadas.
 - **Tamanho sem tranco.** Para abrir e fechar, anime `grid-template-rows` de `0fr` a `1fr` ou `block-size` até `auto`. Para um contêiner cujo conteúdo muda, use `animateSize` ou `useAnimatedSize`. Para reordenar, use `flip`. Para trocar um bloco inteiro na mesma página, como os resultados e a barra de filtros, use `swapView`, que faz um esmaecimento de View Transition e acompanha o tamanho. O menu lateral recolhe animando a coluna da grade: os rótulos esmaecem no início, os ícones não saem do lugar e os títulos dos grupos encolhem.
 - **Foco imediato.** O anel aparece inteiro no primeiro quadro e só afina de 4 para 2 px, por `snapFocus`.
-- Com `prefers-reduced-motion: reduce` todas as durações valem zero. O botão **Pausar animações** marca a raiz com `data-motion="paused"`: toda animação em laço nova precisa declarar a pausa em `styles/ui/status/pause.css`.
+- Com `prefers-reduced-motion: reduce` todas as durações valem zero, inclusive o atraso de saída das subseções (`--hover-leave`). O botão **Pausar animações** marca a raiz com `data-motion="paused"`, que tem o mesmo efeito: zera as durações em `styles/ui/tokens/motion.css`, pula as transições entre páginas e faz `reducedMotion()` de `~/ui/motion` responder `true`, então todo script de movimento consulta essa função em vez de ler a preferência do sistema. Além disso, as animações em laço param onde estão: toda animação em laço nova precisa declarar a pausa em `styles/ui/status/pause.css`.
 
 ## Caixas de conteúdo
 
 Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as caixas.
 
-- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. O cabeçalho é uma faixa rebaixada com o título, sem barra colorida. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
+- Use `.sheet` com `.sheet-head`, `.sheet-body` e, quando houver ações, `.sheet-foot`. `.sheet-label` põe um rótulo discreto à direita do título, e `.sheet-number` numera a seção como num caderno de prova.
+- Toda caixa tem o mesmo cabeçalho, `.sheet-head`, e `.board-head` é desenhado igual: uma faixa rebaixada (`--sunken`) de pelo menos 48 px, com `--pad-box` nas laterais, o título da caixa em `--font-ui` a 15 px e peso 600, que quebra a linha em vez de ser cortado, e, à direita, uma nota discreta em `.meta` ou as ações da caixa. Não crie cabeçalhos próprios, barras coloridas nem títulos de caixa no tamanho de exibição.
+
+  ```html
+  <header class="sheet-head">
+    <h2>Título da caixa</h2>
+    <p class="meta"><span>12 resultados</span></p>
+  </header>
+  ```
+
+- O estado vazio tem uma só anatomia, `.empty`, dentro do corpo da caixa: o ladrilho neutro `.empty-tile` de 40 px com o ícone à esquerda, com o título centralizado na altura dele, e, na coluna da direita, o título curto, uma frase e as ações opcionais. Dentro de `.sheet-body` ou `.board-row`, o bloco não soma recuo; logo depois de `.sheet-head`, no lugar do corpo, traz o próprio `--pad-box`. Sem ladrilho, vira uma coluna só. O título é `h3` sob o `h2` da caixa e `h2` quando o estado vazio fica sozinho. **Limpar filtros** fica só na barra de filtros, nunca repetido no estado vazio. O componente `EmptyState` de `~/ui/page` desenha exatamente esta marcação, com `icon`, `title`, `heading`, a frase como filho e `actions`.
+
+  ```html
+  <div class="empty">
+    <span class="empty-tile" aria-hidden="true"><svg class="icon">…</svg></span>
+    <h3>Nenhum estudo recente</h3>
+    <p>Uma frase sobre o que aparece aqui.</p>
+    <div class="empty-actions"><a class="button small" href="…">Ação</a></div>
+  </div>
+  ```
+
 - `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
 - Agrupe caixas com `.sheet-stack`. Dentro de uma caixa, separe grupos com `.sheet-divider`, nunca com outra caixa: só um nível de aninhamento.
 - A hierarquia é: caixa principal do conteúdo, caixas secundárias da coluna lateral e do material relacionado, e grupos divididos por fios dentro de uma caixa.
@@ -103,7 +123,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `.segmented` | Escolha entre poucas opções equivalentes, com rádios nativos, links ou botões. |
 | `.chip` com `.count` | Filtro aplicado e removível, numa linha acima dos resultados. |
 | `FilterBar`, `FacetMenu`, `FilterSheet`, `Chips`, `Select`, `Field` em `~/ui/filters` | Barra de filtros de um catálogo. `FilterBar` recebe `id`, `action`, `url`, `placeholder`, `facets` (cada um com `name`, `label`, `options` com `value`, `label` e `count`, e opcionalmente `all`, `multiple`, `more` e `align: "end"`, que leva um controle como a ordenação ao fim da barra, sempre com o valor atual e fora da contagem e da limpeza dos filtros), `extras` para os campos próprios de `more`, `total` (só anunciado aos leitores de tela depois de cada atualização; mostre a contagem no cabeçalho da lista), `more`, `moreTitle`, `label` e `keep` (parâmetros preservados no envio). Cada opção é um link com a consulta inteira, então tudo funciona sem JavaScript; nas listagens, `hydrateListing` liga `FilterControls`, que atualiza os resultados no lugar, troca a barra pela da página recebida, devolve o foco ao controle de origem e anuncia o novo total. |
-| `.tabs` | Abas locais de uma seção, logo abaixo do cabeçalho da página. |
+| `.tabs` | Abas locais de uma seção, logo abaixo do cabeçalho da página, sempre dentro da margem. Quando as abas não cabem, a faixa rola de lado com encaixe nas bordas, esmaece a borda que ainda tem abas e abre com a aba atual à vista. |
 | Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
 | `.tag`, `.tag.area`, `.led`, `kbd` | Metadados curtos, estados e atalhos de teclado. |
@@ -112,13 +132,13 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `.facts`, `.fact`, `.reference`, `.action-row` | Dados rotulados, referência de prova e linha de ações. |
 | `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos simples. Use a janela quando o grupo tiver um título funcional. |
 | `.card`, `a.card` | Itens navegáveis soltos. |
-| `.board`, `.board-head`, `.board-title`, `.board-row`, `.board-stack`, `.row-link` | Painel de lista compartilhado e a linha navegável que o preenche. |
+| `.board`, `.board-head`, `.board-row`, `.row-link` | Painel de lista compartilhado, com o cabeçalho igual a `.sheet-head`, e a linha navegável que o preenche. |
 | `.table`, `.meta` | Tabelas densas e metadados em linha. |
 | `.notice`, `.progress`, `.skeleton`, `.arrive`, `.loading-dots` | Mensagens de estado, progresso, carregamento e chegada do conteúdo. |
 | `<dialog>`, `.dialog-actions` | Confirmações. A abertura e o fechamento já são animados. |
 | `.menu`, `.menu-label`, `.menu-item` | Menu flutuante da Popover API, como o da conta e o da aparência. |
 | `.next-step` | Último bloco da coluna principal de uma página de detalhe, com o próximo passo. |
-| `.empty` | Estado vazio, com um caminho para continuar: o ícone numa vaga neutra de 40 px à esquerda, alinhada à primeira linha, e o título curto, o texto e a ação na coluna da direita. |
+| `.empty`, `.empty-tile`, `.empty-actions`, `EmptyState` em `~/ui/page` | Estado vazio dentro do corpo da caixa: o ladrilho neutro de 40 px à esquerda, o título curto, uma frase e as ações opcionais na coluna da direita. Veja a anatomia em **Caixas de conteúdo**. |
 | `PageHeader` em `~/ui/page` | Cabeçalho de toda página: `eyebrow`, `title`, `description`, `meta`, `actions` e `art` ou `image`. |
 | `Crumb` em `~/ui/page` | Caminho da página, a partir do segundo nível. |
 | `Icon` em `~/ui/elements` | Único componente de ícone, com os nomes do vocabulário de `~/ui/glyphs`. |
@@ -144,7 +164,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Barras de filtro | Use `FilterBar` de `~/ui/filters`: uma caixa com a busca de lupa interna, enviada pelo Enter, e um botão discreto por filtro (**Área**, **Disciplina**, **Formato**) que mostra o valor escolhido (**Área: Matemática**, unido ao botão de remover num só controle, com o fio no meio, a 16 px da seta e do ×) e abre um menu ancorado com as opções, as contagens, a marca na escolhida e uma busca nas listas longas. Todos os controles têm a mesma altura e o mesmo intervalo, e **Limpar filtros** vem depois de um fio, só com algum filtro ativo. A contagem de resultados não fica na barra: ela pertence à barra de título da lista de resultados. Filtros secundários vão para **Mais filtros**. No celular, a primeira linha traz a busca e, ao lado, na mesma altura, o botão **Filtros (n)**, que abre uma folha inferior com **Limpar** e **Aplicar**; a segunda linha só aparece com filtro ativo e reúne as etiquetas removíveis (**Área: Matemática**, com dois-pontos e espaço comum) e **Limpar filtros**. Quando o texto de apoio da busca passa de 18 caracteres, ou abaixo de 360 px, o botão encolhe para o ícone e a contagem, com o nome acessível completo, em vez de descer para outra linha. Sem busca, a barra do celular é uma só linha, sem moldura. Não use faixas de fichas de área: a área é um filtro. Sem campo de busca próprio, como em /busca, onde a busca é a da barra superior, passe `search={false}` e `keep={["busca"]}`: a barra perde a moldura e encolhe até o conteúdo, alinhada ao início, para não desenhar uma caixa larga e vazia. Com busca, o campo cresce até ocupar o espaço livre, e os controles terminam no recuo da caixa. |
 | Leitura e detalhe | `.detail` com a medida de leitura na coluna principal e o contexto na lateral. Toda ação principal da lateral precisa existir também no fim da coluna principal, para chegar ao celular. |
 | Próximo passo | Toda página de detalhe termina a coluna principal com `.next-step`. |
-| Início | Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos." com a pilha de livros no estúdio. Os dois veem os cartões dos caminhos e a faixa **Sobre o Atlas**. |
+| Início | Uma só coluna de caixas sobre o fundo da página, espaçadas por `--gap-page`, sem faixas alternadas. Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos.", uma caixa com o texto à esquerda e a pilha de livros sobre papel quadriculado à direita, lado a lado até 860 px. Os dois veem os cartões dos caminhos e a caixa **Sobre o Atlas**. |
 | Rodapé | Não há rodapé. **Mais**, no pé do menu lateral, reúne **Créditos das artes** (que leva à seção Sobre o Atlas do Início), **Documentação da API** e **Acesso da equipe** nas instalações abertas. Não crie mapas do site no fim das páginas. |
 | Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir aula**; concluído, vira **Concluída** no tom suave de seleção (`--choice`), sem verde, carimbo, caixa alta ou etiqueta. Nas listas, um item concluído mostra só um ícone de confirmação discreto e preenchido. |
 
@@ -223,7 +243,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 | Pontos escritos no texto ou espaços entre metadados | `.meta`, com um item por elemento |
 | Rótulo e valor no mesmo peso | `.facts`, ou `<strong>` no valor, que o primitivo destaca |
 | Sobretítulo com barra ou traço colorido | `eyebrow` do `PageHeader`, que vira a etiqueta `.eyebrow.signal` |
-| `image="/art/..."` no `PageHeader` | `icon` com uma chave de cena, ou nada |
+| `image="/art/..."` no `PageHeader` | `icon` com uma chave de cena, ou nada: o build não gera mais ilustrações em `/art/` |
 | Componente interativo numa listagem servida em HTML | `Island` de `~/ui/islands`, registrado em `application/client/view.ts` |
 
 ## Restrições do build
@@ -231,7 +251,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 - O empacotador converte `:is()` em `:-webkit-any()`, que o Chromium conta como uma classe. Não use `:is()` com seletores de elemento em regras que competem por estado. Escreva a lista de seletores por extenso.
 - `light-dark()` é convertido em variáveis de alternância. Declare os valores dos dois temas no mesmo token e nunca duplique a regra por tema.
 - O analisador de CSS do empacotador rejeita `@container scroll-state(...)` e mantém `@custom-media` sem resolver. Escreva nas folhas a consulta da tabela de pontos de quebra.
-- Fontes, ilustrações, o KaTeX e o favicon ficam em cache por um dia. Ao trocar um desses arquivos, mude o caminho.
+- Fontes, o KaTeX e o favicon ficam em cache por um dia. Ao trocar um desses arquivos, mude o caminho.
 - Cada pasta de `styles/` vira uma folha própria. Uma seção só recebe as folhas listadas em `application/routing/section.ts`.
 
 ## Evite

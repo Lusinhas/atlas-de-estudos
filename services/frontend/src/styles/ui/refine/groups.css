@@ -81,6 +81,27 @@
   font-weight: var(--weight-strong);
 }
 
+.filters-choice[data-multiple] > .icon {
+  flex: none;
+  box-sizing: border-box;
+  margin-inline-start: calc(-1 * var(--space-1));
+  padding: 1px;
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  color: transparent;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.filters-choice[data-multiple]:has(> input:checked) > .icon {
+  border-color: var(--choice-ink);
+  background: var(--choice-ink);
+  color: var(--choice);
+}
+
 @media (forced-colors: active) {
   .filters-choice:has(> input:checked) {
     outline: 2px solid Highlight;

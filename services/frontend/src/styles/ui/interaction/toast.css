@@ -8,7 +8,7 @@
 }
 
 .toast {
-  --top: max(1rem, env(safe-area-inset-top));
+  --top: max(calc(var(--bar-height) + var(--space-3)), env(safe-area-inset-top));
   --right: max(1rem, env(safe-area-inset-right));
   position: fixed;
   z-index: 100;

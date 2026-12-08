@@ -119,9 +119,8 @@
     border-bottom: 1px solid var(--line-strong);
     background: var(--surface);
     box-shadow: var(--depth-float);
-    clip-path: inset(0 0 100%);
+    animation: search-curtain-close var(--duration-quick) var(--ease-in) both;
     transition:
-      clip-path var(--duration-quick) var(--ease-in),
       overlay var(--duration-quick) allow-discrete,
       display var(--duration-quick) allow-discrete;
   }
@@ -131,17 +130,10 @@
   }
 
   .global-search:popover-open {
-    clip-path: inset(0 0 calc(-1 * var(--clip-bleed)));
+    animation: search-curtain-open var(--duration-base) var(--ease-snap);
     transition:
-      clip-path var(--duration-base) var(--ease-snap),
       overlay var(--duration-base) allow-discrete,
       display var(--duration-base) allow-discrete;
-  }
-
-  @starting-style {
-    .global-search:popover-open {
-      clip-path: inset(0 0 100%);
-    }
   }
 
   .global-search::backdrop {
@@ -168,5 +160,31 @@
 
   .finder {
     height: calc(var(--control-height) + 2px);
+  }
+}
+
+@keyframes search-curtain-open {
+  from {
+    clip-path: inset(0 0 100%);
+  }
+
+  to {
+    clip-path: inset(0 0 calc(-1 * var(--clip-bleed)));
+  }
+}
+
+@keyframes search-curtain-close {
+  from {
+    clip-path: inset(0 0 calc(-1 * var(--clip-bleed)));
+  }
+
+  to {
+    clip-path: inset(0 0 100%);
+  }
+}
+
+@media (forced-colors: active) {
+  .global-search {
+    animation: none;
   }
 }

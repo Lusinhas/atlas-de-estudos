@@ -20,6 +20,7 @@
   max-width: 28ch;
   color: var(--text);
   overflow-wrap: break-word;
+  text-wrap: balance;
 }
 
 .masthead-copy > p:not(.masthead-meta) {
@@ -27,6 +28,7 @@
   color: var(--text-soft);
   font-size: var(--size-lead);
   line-height: 1.55;
+  text-wrap: balance;
 }
 
 .masthead-meta {
@@ -38,7 +40,7 @@
 
 .masthead-meta > * {
   display: inline-block;
-  padding: var(--space-1) var(--space-3);
+  padding: 2px var(--space-2);
   border: 1px solid var(--line);
   border-radius: var(--radius-m);
   background: var(--sunken);

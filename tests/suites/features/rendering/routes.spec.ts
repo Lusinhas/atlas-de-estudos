@@ -8,13 +8,6 @@ test.use({ screenshot: "only-on-failure", reducedMotion: "reduce" });
 test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largura", async ({
   page,
 }, { project }) => {
-  const art: string[] = [];
-  page.on("request", (request) => {
-    if (new URL(request.url()).pathname.startsWith("/art/sections/notebook")) {
-      art.push(request.url());
-    }
-  });
-
   await page.goto("/caderno");
   const heading = page.getByRole("heading", {
     name: "Entre para usar seu caderno",
@@ -27,7 +20,6 @@ test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largur
     "font-size",
     project.name === "celular" ? "28px" : "36px",
   );
-  expect(art).toEqual([]);
 
   await page.setViewportSize({ width: 740, height: 620 });
   const head = page.locator(".notebook > .masthead");
@@ -45,11 +37,7 @@ test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largur
   expect(bounds).toEqual({ copy: 0, actions: 0 });
 });
 
-test("o catálogo de redação descarta a ilustração ausente", async ({ page }) => {
-  await page.route("**/art/sections/writing.png", (route) =>
-    route.fulfill({ status: 404, body: "" }),
-  );
-
+test("o catálogo de redação abre sem ilustração no cabeçalho", async ({ page }) => {
   await page.goto("/redacoes");
 
   await expect(page.getByRole("heading", { name: "Oficina de redação" })).toBeVisible();

@@ -41,7 +41,7 @@ export function Appearance() {
         <SettingRow
           id="preferences-animacoes"
           title="Animações"
-          description="Pausa as animações em laço e de carregamento neste aparelho. Com o movimento reduzido no sistema, elas já ficam paradas."
+          description="Deixa imediatos os menus, as janelas, os avisos e as trocas de página e para as animações em laço e de carregamento neste aparelho, como o movimento reduzido do sistema."
         >
           <button type="button" className="button setting-motion" data-motion-toggle="">
             <span className="motion-glyph" aria-hidden="true" />

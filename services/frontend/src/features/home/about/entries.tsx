@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import type { StudentSession } from "~/features/identity/session";
-import { illustrationCredit } from "~/ui/media";
 
 export type Access = Partial<
   Pick<StudentSession, "authenticated" | "registrationOpen">
@@ -42,15 +41,14 @@ export function entries(name: string, access?: Access): Question[] {
       "essay",
       `Quem criou as ilustrações, as fontes e os ícones do ${name}?`,
       <>
-        As ilustrações são de{" "}
-        <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>
-        {`. O ${name} usa as fontes `}
-        <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
-        <a href="/fonts/schibsted/OFL.txt">Schibsted Grotesk</a> e os{" "}
-        <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>.
+        {`As ilustrações em traço técnico são desenhadas pelo próprio ${name}.`} As
+        fontes <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
+        <a href="/fonts/schibsted/OFL.txt">Schibsted Grotesk</a> seguem a SIL Open Font
+        License, e os <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>, a licença
+        Apache 2.0.
       </>,
-      "Ver créditos das artes",
-      illustrationCredit.worksUrl,
+      "Ver todas as licenças",
+      "/licenses.txt",
     ],
   ];
 }

@@ -15,11 +15,11 @@
   background: var(--sunken);
 }
 
-.segmented:has(> :nth-child(3)) {
+.segmented:has(> :where(a, button, label):nth-of-type(3)) {
   --segments: 3;
 }
 
-.segmented:has(> :nth-child(4)) {
+.segmented:has(> :where(a, button, label):nth-of-type(4)) {
   --segments: 4;
 }
 
@@ -47,22 +47,34 @@
 }
 
 .segmented:has(
-  > :nth-child(2) > input:checked,
-  > :nth-child(2):where([aria-current], [aria-pressed="true"], [aria-selected="true"])
+  > label:nth-of-type(2) > input:checked,
+  > :where(a, button):nth-of-type(2):where(
+      [aria-current],
+      [aria-pressed="true"],
+      [aria-selected="true"]
+    )
 ) {
   --segment: 1;
 }
 
 .segmented:has(
-  > :nth-child(3) > input:checked,
-  > :nth-child(3):where([aria-current], [aria-pressed="true"], [aria-selected="true"])
+  > label:nth-of-type(3) > input:checked,
+  > :where(a, button):nth-of-type(3):where(
+      [aria-current],
+      [aria-pressed="true"],
+      [aria-selected="true"]
+    )
 ) {
   --segment: 2;
 }
 
 .segmented:has(
-  > :nth-child(4) > input:checked,
-  > :nth-child(4):where([aria-current], [aria-pressed="true"], [aria-selected="true"])
+  > label:nth-of-type(4) > input:checked,
+  > :where(a, button):nth-of-type(4):where(
+      [aria-current],
+      [aria-pressed="true"],
+      [aria-selected="true"]
+    )
 ) {
   --segment: 3;
 }
@@ -114,6 +126,16 @@
 
 .segmented.compact > label {
   padding: 0;
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .segmented > :where(a, button, label) {
+    min-height: 44px;
+  }
+
+  .segmented.compact {
+    grid-auto-columns: 44px;
+  }
 }
 
 @media (forced-colors: active) {

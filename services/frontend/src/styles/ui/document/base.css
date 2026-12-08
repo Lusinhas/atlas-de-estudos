@@ -125,7 +125,7 @@ hr {
 }
 
 .truncate,
-:where(.tab-label, .side-label, .path-copy strong, .board-head > h2, .card-title) {
+:where(.tab-label, .side-label, .path-copy strong, .card-title) {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;

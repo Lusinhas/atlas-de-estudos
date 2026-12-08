@@ -79,21 +79,8 @@
   height: 32px;
   border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--sunken);
-  color: var(--area-study);
-}
-
-.cue.question {
-  color: var(--area-questions);
-}
-
-.cue.essay,
-.cue.edit {
-  color: var(--area-writing);
-}
-
-.cue.track {
-  color: var(--area-training);
+  background: var(--raised);
+  color: var(--text-soft);
 }
 
 .match {

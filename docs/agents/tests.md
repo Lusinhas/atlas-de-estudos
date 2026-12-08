@@ -34,7 +34,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **support/**
         - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão, espera o endereço do registro salvo para ler o identificador e espera o desenho dos ícones 3D.
     - **documentation/**
-      - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
+      - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo, os rótulos do Swagger em português e os métodos HTTP aceitos pela página.
       - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas, inclusive em cores forçadas, e que o menu da documentação fecha com Escape, toque fora e retorno pelo histórico no celular.
     - **enrollment/**
 
@@ -84,7 +84,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
           - **computador/**
             - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/computador/caderno.png) — Registra o atalho do caderno no computador.
       - **frame/**
-        - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas, com **Ver créditos das artes** na resposta sobre a autoria.
+        - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas: as ilustrações do próprio Atlas, as licenças das fontes e dos ícones e **Ver todas as licenças**, que abre `/licenses.txt`, sem a antiga ficha `/art/credits.txt`.
         - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, ícone do curso do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.
       - **motion/**
         - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza só na página de origem, não se repete na chegada e muda sem deslizar com movimento reduzido.
@@ -165,7 +165,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [presentation.spec.ts](../../tests/suites/features/recovery/presentation.spec.ts) — Distingue falha temporária de link vencido e verifica ações, estado do formulário e dica da senha.
 
     - **search/**
-      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita o teclado, as respostas concorrentes e o texto digitado antes de carregar o cabeçalho, abrindo antes a folha da busca quando o campo fica recolhido. Antes de decidir se abre a folha da busca no celular, espera a saída da folha terminar.
+      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita o teclado, as respostas concorrentes e o texto digitado antes de carregar o cabeçalho, abrindo antes a folha da busca quando o campo fica recolhido. Antes de decidir se abre a folha da busca no celular, espera a saída da folha terminar. No celular, confere que Escape com o campo vazio fecha a folha e que, com texto, fecha primeiro a lista e depois a folha, sem apagar o termo.
       - [results.spec.ts](../../tests/suites/features/search/results.spec.ts) — Confere os grupos de resultados sem campo de busca na página, com o tipo e o contexto em partes separadas e a ordem do teclado, o filtro de tipo com as contagens e o termo conservado, os atalhos sem resultados e o convite sem termo, que leva o foco à busca do topo.
 
     - **study/**

@@ -32,7 +32,7 @@ test("fixa a conta no pé do menu com o nome, a engrenagem e o menu da conta", (
   expect(html).toContain('data-signout="/?conta=entrar"');
   expect(html).toContain('name="aparencia-conta"');
   expect(html).not.toContain("Área editorial");
-  expect(html).toContain("Seu caderno");
+  expect(html).not.toContain('href="/caderno"');
 });
 
 test("oferece a área editorial à equipe e a saída para a tela de entrada aberta", () => {

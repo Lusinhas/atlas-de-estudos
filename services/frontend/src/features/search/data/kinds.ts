@@ -5,18 +5,16 @@ export interface Kind {
   key: string;
   label: string;
   category: string;
-  area: string;
 }
 
 export const kinds: readonly Kind[] = [
-  { key: "aulas", label: "Aulas", category: "Aulas", area: "study" },
-  { key: "questoes", label: "Questões", category: "Questões", area: "questions" },
-  { key: "redacoes", label: "Redações", category: "Redações", area: "writing" },
+  { key: "aulas", label: "Aulas", category: "Aulas" },
+  { key: "questoes", label: "Questões", category: "Questões" },
+  { key: "redacoes", label: "Redações", category: "Redações" },
   {
     key: "estrategias",
     label: "Estratégias de prova",
     category: "Estratégias de prova",
-    area: "training",
   },
 ];
 

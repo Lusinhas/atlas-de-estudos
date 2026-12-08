@@ -1,3 +1,4 @@
+import { reducedMotion } from "~/ui/motion/size";
 import {
   cookieTheme,
   parseTheme,
@@ -27,7 +28,7 @@ export function watchTheme(root: HTMLElement) {
 
 function choose(root: HTMLElement, theme: Theme) {
   const update = () => apply(root, theme);
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduced = reducedMotion();
 
   persist(theme);
 

@@ -51,9 +51,10 @@ export async function bundles() {
       "  Cache-Control: public, max-age=31536000, immutable",
       "/styles/*",
       "  Cache-Control: public, max-age=31536000, immutable",
-      ...["/fonts/*", "/art/*", "/brand/*", "/math/*", "/favicon.svg"].flatMap(
-        (path) => [path, lasting],
-      ),
+      ...["/fonts/*", "/brand/*", "/math/*", "/favicon.svg"].flatMap((path) => [
+        path,
+        lasting,
+      ]),
       "/*.txt",
       "  Content-Type: text/plain; charset=utf-8",
       "",

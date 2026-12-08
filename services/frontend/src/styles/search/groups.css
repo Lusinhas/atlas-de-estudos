@@ -4,16 +4,10 @@
   gap: var(--gap-page);
 }
 
-.search-group > .board-head > p {
-  white-space: nowrap;
+.search-groups > .sheet {
+  overflow: clip;
 }
 
-.search-tips > ul {
-  display: grid;
-  gap: var(--space-2);
-  margin: 0;
-  padding-left: calc(var(--pad-box) + var(--space-4));
-  color: var(--text-soft);
-  font-size: var(--size-label);
-  line-height: 1.5;
+.search-group > .sheet-head > p {
+  white-space: nowrap;
 }

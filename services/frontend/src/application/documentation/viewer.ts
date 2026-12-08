@@ -1,14 +1,23 @@
 import type SwaggerUI from "swagger-ui";
 import { watchAppearance } from "~/ui/appearance";
 import { defaultSite } from "~/ui/brand/site";
+import { glyph } from "~/ui/glyphs";
 import { enhanceMenu } from "~/ui/header/motion";
 
-import { glyphArrows } from "./arrows";
+import { translateViewer } from "./words";
 
 declare const SwaggerUIBundle: typeof SwaggerUI;
 
+type Create = (type: string, props: object, ...children: unknown[]) => unknown;
+
+interface System {
+  React: { createElement: Create };
+}
+
 const contract = new URL("/api/openapi.json", location.origin);
 const hidden = () => null;
+const [box, ...paths] = glyph("down");
+const turn = `rotate(180 ${box / 2} ${box / 2})`;
 
 watchAppearance();
 enhanceMenu();
@@ -43,6 +52,40 @@ SwaggerUIBundle({
   },
   responseInterceptor: branded,
 });
+
+const root = document.getElementById("swagger-ui");
+
+if (root) {
+  translateViewer(root);
+}
+
+function glyphArrows({ React }: System) {
+  return {
+    components: {
+      ArrowDownIcon: arrow(React.createElement, false),
+      ArrowUpIcon: arrow(React.createElement, true),
+    },
+  };
+}
+
+function arrow(create: Create, up: boolean) {
+  return ({ className }: { className?: string }) =>
+    create(
+      "svg",
+      {
+        className,
+        width: 16,
+        height: 16,
+        viewBox: `0 0 ${box} ${box}`,
+        fill: "currentColor",
+        "aria-hidden": "true",
+        focusable: "false",
+      },
+      ...paths.map((d) =>
+        create("path", { d, key: d, transform: up ? turn : undefined }),
+      ),
+    );
+}
 
 function branded(response: SwaggerUI.Response) {
   const own = new URL(response.url, contract).href === contract.href;

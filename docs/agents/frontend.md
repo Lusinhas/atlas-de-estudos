@@ -69,16 +69,16 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal dentro da identidade do site, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial, adota a identidade do site para as raízes separadas e hidrata a busca das listagens ou a tela interativa da rota.
-- [motion.ts](../../services/frontend/src/application/client/motion.ts) — Liga os movimentos compartilhados da página (marcas, menu lateral, foco e a saída dos popovers), marca o conteúdo como ocupado durante a troca de documento, leva o foco ao conteúdo ao trocar de seção e aplica a subida de entrada quando não há View Transition.
+- [motion.ts](../../services/frontend/src/application/client/motion.ts) — Liga os movimentos compartilhados da página (marcas, menu lateral, foco, a saída dos popovers, a contenção do foco nas folhas e menus e a aba atual à vista), marca o conteúdo como ocupado durante a troca de documento, leva o foco ao conteúdo ao trocar de seção, aplica a subida de entrada quando não há View Transition e pula a transição entre páginas quando as animações estão pausadas.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação, e registra as ilhas das listagens servidas só em HTML, cada uma com o nome usado em `data-island` e o carregamento sob demanda do componente.
 
 **[application/documentation/](../../services/frontend/src/application/documentation/)**
 
 - [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
-- [arrows.ts](../../services/frontend/src/application/documentation/arrows.ts) — Substitui as setas do Swagger pelo desenho pixelado de 16 px do Atlas, girado meia volta quando o grupo está aberto.
 - [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra com a marca configurada, o título com o nome do site, o favicon e o manifesto, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, no tema que a pessoa escolheu no aparelho.
 - [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria, que libera o manifesto da mesma origem, o tema lido do cookie de aparência e a identidade lida pelo cache do Worker.
-- [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, troca o título fixo do contrato por “API do <nome do site>” e liga o painel **Aparência** da barra.
+- [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, troca as setas pelo desenho de 16 px do Atlas, girado meia volta quando o grupo está aberto, troca o título fixo do contrato por “API do <nome do site>”, traduz os rótulos e liga o painel **Aparência** da barra.
+- [words.ts](../../services/frontend/src/application/documentation/words.ts) — Traduz para o português os rótulos, os textos de apoio e as dicas fixas do Swagger UI, como **Servidores**, **Esquemas**, **Parâmetros** e **Abrir grupo**, e acompanha as partes que o leitor desenha depois, sem tocar nos nomes dos esquemas nem nos exemplos.
 
 **[application/routing/](../../services/frontend/src/application/routing/)**
 
@@ -90,9 +90,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[application/server/](../../services/frontend/src/application/server/)**
 
-- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/` e os ícones de `/brand/`, servir o manifesto `/manifest.webmanifest` ou renderizar um documento. Depois de um `PATCH /api/admin/site` aceito, esquece a identidade guardada.
+- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as fontes, as licenças, as folhas de `/styles/` e os ícones de `/brand/`, servir o manifesto `/manifest.webmanifest` ou renderizar um documento. Depois de um `PATCH /api/admin/site` aceito, esquece a identidade guardada.
 - [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, a identidade do site (nome da aplicação, favicon, ícone de toque e manifesto), as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
-- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, lê a identidade do site pelo cache do Worker, consulta os dados da rota, entrega ao Início o estado da sessão em qualquer instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
+- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, lê a identidade do site pelo cache do Worker, consulta os dados da rota, entrega ao Início o estado da sessão em qualquer instalação, com a exigência de conta efetiva da instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
 
@@ -305,14 +305,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/home/](../../services/frontend/src/features/home/)**
 
-- [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe o Início: o painel de estudo para quem já entrou, a apresentação do Atlas e **Continuar estudando** para os demais, os caminhos e as perguntas frequentes.
+- [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe o Início numa só coluna de caixas: o painel de estudo para quem já entrou ou a apresentação do Atlas, os caminhos e as perguntas frequentes. A apresentação e os caminhos só pedem conta quando a instalação exige login, e a pergunta sobre a conta muda para quem entrou.
 
 **[features/home/about/](../../services/frontend/src/features/home/about/)**
 
-- [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e créditos, considerando o estado da conta.
+- [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e autoria, considerando o estado da conta. A autoria credita as ilustrações em traço técnico ao próprio Atlas, liga as licenças das fontes e dos ícones e oferece **Ver todas as licenças**.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
-- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa, com o cabeçalho Sobre o Atlas e uma apresentação curta, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver créditos das artes** na resposta sobre a autoria.
-- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** com os três registros mais recentes do caderno que têm destino, lidos no navegador depois da hidratação, com esqueleto durante a leitura e um convite ao caderno para quem ainda não registrou nada. Em modo compacto, só aparece quando existem registros.
+- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa `.sheet`, com o cabeçalho Sobre o Atlas e a nota Dúvidas frequentes, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver todas as licenças** na resposta sobre a autoria.
+- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** numa caixa `.sheet` com os três registros mais recentes do caderno que têm destino, sem os motivos de erro salvos, lidos no navegador depois da hidratação, com esqueleto durante a leitura e o estado vazio `EmptyState`, com **Conhecer o caderno**, para quem ainda não registrou nada.
 - [today.tsx](../../services/frontend/src/features/home/about/today.tsx) — Mostra **Para hoje** com as revisões vencidas e os erros classificados do caderno deste aparelho, contados no navegador; sem nenhum dos dois, não aparece.
 
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
@@ -320,9 +320,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe o painel de estudo, os caminhos, o cartão de caminho e a apresentação do Atlas.
 
 - [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta o cartão de um caminho: o ícone parado da área no ladrilho compacto do `Emblem`, com o traço em 60% da caixa, o título, a linha de apoio e a seta, com o cartão inteiro como link.
-- [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início de quem já entrou com **O que você quer estudar hoje?**, o convite para entrar quando o acervo exige conta, **Continuar estudando** e **Para hoje**. A busca fica na barra superior.
+- [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início de quem já entrou com **O que você quer estudar hoje?**, **Continuar estudando** e **Para hoje**. A busca fica na barra superior.
 - [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Lista os cartões de Aulas, Questões, Simulados, Redações e Treinos em **Comece por um caminho**.
-- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas com o título “Seu mundo de estudos.”, o marca-texto sob “estudos.”, a descrição, **Explorar aulas** e **Conhecer o Atlas** e a pilha de livros 3D sobre papel pautado, com o cadeado quando o visitante precisa de conta.
+- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas numa caixa de duas partes: o título “Seu mundo de estudos.”, com o marca-texto sob “estudos.”, a descrição, **Explorar aulas** e **Conhecer o Atlas** de um lado e a pilha de livros 3D sobre papel quadriculado do outro. O cadeado e o convite para entrar só aparecem quando a instalação exige conta.
 
 </details>
 
@@ -377,7 +377,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/preferences/](../../services/frontend/src/features/identity/preferences/)**
 
 - [index.ts](../../services/frontend/src/features/identity/preferences/index.ts) — Expõe as páginas **Aparência** e **Caderno** de Minha conta.
-- [appearance.tsx](../../services/frontend/src/features/identity/preferences/appearance.tsx) — Apresenta a página **Aparência** com o grupo de rádios **Tema da interface**, em controle segmentado com **Claro**, **Escuro** e **Sistema**, e o botão **Pausar animações**, que troca o rótulo para **Retomar animações**. Os dois controles usam os mesmos ganchos do painel de aparência do cabeçalho.
+- [appearance.tsx](../../services/frontend/src/features/identity/preferences/appearance.tsx) — Apresenta a página **Aparência** com o grupo de rádios **Tema da interface**, em controle segmentado com **Claro**, **Escuro** e **Sistema**, e o botão **Pausar animações**, que torna imediato todo movimento, como o movimento reduzido, para as animações em laço e troca o rótulo para **Retomar animações**. Os dois controles usam os mesmos ganchos do painel de aparência do cabeçalho.
 - [notebook.tsx](../../services/frontend/src/features/identity/preferences/notebook.tsx) — Apresenta a página **Caderno** com **Abrir meu caderno** e a linha perigosa **Apagar meu caderno**, e anuncia a exclusão concluída.
 - [erase.tsx](../../services/frontend/src/features/identity/preferences/erase.tsx) — Confirma **Apagar meu caderno** numa janela que começa em **Cancelar**, envia `DELETE /api/notebook` pelo cliente do caderno, com a conta da página em `X-Atlas-Student`, recarrega a aba quando a API responde `OWNER_MISMATCH`, ignora Escape enquanto a exclusão aguarda, mostra a recusa na própria janela e fecha com a animação de saída.
 
@@ -981,24 +981,24 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/search/data/](../../services/frontend/src/features/search/data/)**
 
 - [index.ts](../../services/frontend/src/features/search/data/index.ts) — Reúne a consulta ao acervo, os atalhos iniciais, os tipos e filtros dos resultados e a nomeação das áreas.
-- [model.ts](../../services/frontend/src/features/search/data/model.ts) — Define o tamanho da página e os atalhos para a biblioteca de aulas, o banco de questões e a oficina de redação e consulta o acervo a partir de dois caracteres, convertendo cada grupo da resposta em resultados.
+- [model.ts](../../services/frontend/src/features/search/data/model.ts) — Define o tamanho da página e os atalhos, sem rótulo de tipo, para a biblioteca de aulas, o banco de questões e a oficina de redação e consulta o acervo a partir de dois caracteres, convertendo cada grupo da resposta em resultados.
 - [result.ts](../../services/frontend/src/features/search/data/result.ts) — Converte um item encontrado no título, no tipo, no contexto em partes separadas, no ícone, no destino e na área de cada aula, estratégia, questão ou proposta de redação.
-- [kinds.ts](../../services/frontend/src/features/search/data/kinds.ts) — Declara os quatro tipos de resultado com a cor de área e lê `tipo` e `area` do endereço para filtrar os resultados e montar as facetas **Tipo** e **Área** com as contagens, omitindo a faceta de uma só opção quando ela não está aplicada.
+- [kinds.ts](../../services/frontend/src/features/search/data/kinds.ts) — Declara os quatro tipos de resultado e lê `tipo` e `area` do endereço para filtrar os resultados e montar as facetas **Tipo** e **Área** com as contagens, omitindo a faceta de uma só opção quando ela não está aplicada.
 - [areas.ts](../../services/frontend/src/features/search/data/areas.ts) — Troca o identificador das áreas pelo nome da categoria e consulta o catálogo só quando algum resultado chegou sem esse nome.
 
 **[features/search/finder/](../../services/frontend/src/features/search/finder/)**
 
 - [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Vincula as sugestões ao termo consultado e descarta respostas antigas.
-- [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões.
+- [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões. Escape fecha primeiro a lista; na folha do celular, a segunda vez, ou a primeira com o campo vazio, fecha a folha sem apagar o termo, e limpar o campo com Escape no computador não reabre a lista.
 - [index.ts](../../services/frontend/src/features/search/finder/index.ts) — Expõe o componente de busca rápida `Finder`.
-- [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo pelos atalhos de teclado e pelos botões marcados com `data-search-focus`, abrindo antes a folha da busca no celular, e calcula o próximo item da lista ao usar as setas.
-- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis, com a opção ativa invertida por inteiro e o tipo e o contexto em partes separadas, e o link para todos os resultados. O painel anima a altura quando as sugestões mudam, e cada sugestão entra com esmaecimento.
+- [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo pelos atalhos de teclado e pelos botões marcados com `data-search-focus`, abrindo antes a folha da busca no celular, calcula o próximo item da lista ao usar as setas e encontra a folha da busca aberta.
+- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis, com o ícone num ladrilho neutro, a opção ativa invertida por inteiro e o tipo, quando existe, e o contexto em partes separadas, e o link para todos os resultados. O painel anima a altura quando as sugestões mudam, e cada sugestão entra com esmaecimento.
 
 **[features/search/query/](../../services/frontend/src/features/search/query/)**
 
-- [empty.tsx](../../services/frontend/src/features/search/query/empty.tsx) — Apresenta os estados sem termo, com o convite **Buscar no Atlas**, que leva à busca do topo, e sem resultados, com dicas para ajustar o termo, ambos seguidos dos atalhos de **Comece por uma seção**.
+- [empty.tsx](../../services/frontend/src/features/search/query/empty.tsx) — Apresenta, com o estado vazio `EmptyState`, a página sem termo, com **Buscar no Atlas**, que leva à busca do topo, e sem resultados, com as dicas para ajustar o termo numa frase, ambas seguidas da caixa **Comece por uma seção** com o cabeçalho `.sheet-head`.
 - [filters.tsx](../../services/frontend/src/features/search/query/filters.tsx) — Monta os filtros dos resultados com a `FilterBar` compartilhada, sem campo de busca (`search={false}`), com os menus de **Tipo** e **Área**, conserva o termo da página por `keep` e informa o total filtrado.
-- [groups.tsx](../../services/frontend/src/features/search/query/groups.tsx) — Agrupa os resultados por tipo em caixas na cor da área, com a contagem no título, desenha cada resultado com o tipo e as partes do contexto na linha `.meta`, separados por pontos, e leva ao banco de questões quando a página de questões fica cheia.
+- [groups.tsx](../../services/frontend/src/features/search/query/groups.tsx) — Agrupa os resultados por tipo em caixas `.sheet`, com a contagem no cabeçalho, desenha o ícone de cada resultado num ladrilho neutro, desenha cada resultado com o tipo e as partes do contexto na linha `.meta`, separados por pontos, e leva ao banco de questões quando a página de questões fica cheia.
 - [index.ts](../../services/frontend/src/features/search/query/index.ts) — Expõe o carregador e a página de resultados.
 - [results.tsx](../../services/frontend/src/features/search/query/results.tsx) — Carrega a consulta da URL com os nomes das áreas e apresenta a página **Busca no acervo**, sem campo próprio, com a situação da consulta em texto no cabeçalho, sem marcador de cor, os filtros, os grupos de resultados e os estados sem termo e sem resultados.
 
@@ -1287,12 +1287,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo, cancela pedidos substituídos e aplica na mesma troca os resultados e a atualização pedida pela barra de filtros, que também entra na View Transition.
 - [rows.ts](../../services/frontend/src/ui/results/rows.ts) — Troca os resultados dentro de uma View Transition `atlas-swap` quando há suporte e movimento; sem isso, anima a saída dos itens removidos, posiciona a lista e anima os novos.
 - [place.ts](../../services/frontend/src/ui/results/place.ts) — Posiciona a nova lista mantendo os itens comuns e o estado aberto dos detalhes, e substitui o cabeçalho, o estado vazio e a paginação ao redor.
-- [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem com as durações e curvas dos tokens de movimento e respeita a preferência por movimento reduzido.
+- [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem com as durações e curvas dos tokens de movimento e fica imediato com movimento reduzido ou com as animações pausadas.
 
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
-- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros, monta as ilhas registradas na página e nos resultados atualizados e aplica os filtros dos catálogos de prática.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, liga os controles da barra de filtros, monta as ilhas registradas na página e nos resultados atualizados e aplica os filtros dos catálogos de prática.
 - [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, compara endereços de resultados sem os parâmetros da janela de acesso, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reconhece o clique principal num link.
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, os links da barra de filtros, a paginação e o histórico às listas de cadernos, questões e redações, aplica as seleções ao mudar fora da folha de filtros, fecha os painéis abertos ao enviar, atualiza a barra com a página recebida e devolve o foco aos resultados. Ao voltar pelo histórico, só recarrega a lista quando o endereço dos resultados mudou, então abrir e fechar a janela de acesso não mexe na lista nem no foco, e entrega a barra de filtros aos resultados para que as duas mudem na mesma View Transition.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
@@ -1320,7 +1320,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/filters/sheet/index.ts) — Expõe a folha de filtros e o botão que a abre no celular.
 - [sheet.tsx](../../services/frontend/src/ui/filters/sheet/sheet.tsx) — Desenha a folha inferior **Filtros** do celular, que no computador vira o painel **Mais filtros**, com **Limpar**, **Aplicar** e o botão **Filtros (n)**, cujo nome acessível traz a contagem mesmo quando o rótulo some no celular.
-- [groups.tsx](../../services/frontend/src/ui/filters/sheet/groups.tsx) — Apresenta cada filtro da folha como grupo de opções marcáveis ou, nas listas longas, como seleção, e mantém escolhido um valor desconhecido do endereço.
+- [groups.tsx](../../services/frontend/src/ui/filters/sheet/groups.tsx) — Apresenta cada filtro da folha como grupo de opções marcáveis ou, nas listas longas, como seleção, marca as opções de escolha múltipla com uma caixa de seleção que recebe o visto e mantém escolhido um valor desconhecido do endereço.
 
 **[ui/filters/parts/](../../services/frontend/src/ui/filters/parts/)**
 
@@ -1365,20 +1365,22 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/marks/index.ts) — Expõe o deslizamento da marca de seleção do cabeçalho e o recorte da marca nas faixas de abas.
 - [follow.ts](../../services/frontend/src/ui/marks/follow.ts) — Acompanha a navegação entre documentos de uma faixa: leva a marca à aba de destino quando a navegação começa, devolve a seleção se o pedido for cancelado e a restaura ao voltar do cache do navegador. Sem a Navigation API, as faixas de abas seguem o clique simples.
 - [slide.ts](../../services/frontend/src/ui/marks/slide.ts) — Desliza a marca do cabeçalho até o destino nos dois eixos com `translate` e `scale` e marca a saída do documento para a View Transition continuar o movimento na página nova.
-- [clip.ts](../../services/frontend/src/ui/marks/clip.ts) — Recorta a marca de cada aba das faixas pela aba ativa, considera as quebras de linha e só desliza na chegada quando a página anterior não fez o trajeto. Com movimento reduzido, a seleção muda de imediato.
+- [clip.ts](../../services/frontend/src/ui/marks/clip.ts) — Recorta a marca de cada aba das faixas pela aba ativa, considera as quebras de linha e só desliza na chegada quando a página anterior não fez o trajeto. Com movimento reduzido ou com as animações pausadas, a seleção muda de imediato.
 - [history.ts](../../services/frontend/src/ui/marks/history.ts) — Guarda a aba de origem e a escolhida até a chegada ou o cancelamento, reconhece a chegada cujo deslizamento já começou na página anterior e encontra a aba de um endereço.
 
 **[ui/navigation/](../../services/frontend/src/ui/navigation/)**
 
-- [index.ts](../../services/frontend/src/ui/navigation/index.ts) — Expõe a identificação das navegações entre documentos, o clique simples e a marca de saída guardada na aba.
+- [index.ts](../../services/frontend/src/ui/navigation/index.ts) — Expõe a identificação das navegações entre documentos, o clique simples, a marca de saída guardada na aba, a contenção do foco nas folhas e menus e a revelação da aba atual.
 - [events.ts](../../services/frontend/src/ui/navigation/events.ts) — Identifica as navegações entre documentos que a página pode acompanhar e o clique simples, sem botão secundário nem teclas modificadoras.
 - [departure.ts](../../services/frontend/src/ui/navigation/departure.ts) — Guarda no `sessionStorage` a origem e o destino de uma saída e devolve a origem uma única vez à página de destino, mesmo quando o armazenamento está indisponível.
+- [tabs.ts](../../services/frontend/src/ui/navigation/tabs.ts) — Centraliza a aba atual das faixas `.tabs` que rolam de lado, para que ela nunca abra cortada.
+- [trap.ts](../../services/frontend/src/ui/navigation/trap.ts) — Mantém o foco dentro das folhas modais abertas da Popover API, reconhecidas pelo fundo escurecido, como a gaveta, a folha de filtros e a busca do celular: Tab no último controle volta ao primeiro, e Shift+Tab no primeiro vai ao último. Fecha os menus sem fundo quando o foco sai deles para outro ponto da página.
 
 **[ui/appearance/](../../services/frontend/src/ui/appearance/)**
 
 - [index.ts](../../services/frontend/src/ui/appearance/index.ts) — Expõe o painel **Aparência**, a leitura da preferência de tema e `watchAppearance`, que liga o tema e a pausa das animações no navegador.
 - [preference.ts](../../services/frontend/src/ui/appearance/preference.ts) — Define os temas Claro, Escuro e Sistema, lê o cookie `atlas_theme` enviado ao Worker do frontend, monta o cookie gravado pelo navegador e guarda as cores da barra do navegador de cada tema.
-- [theme.ts](../../services/frontend/src/ui/appearance/theme.ts) — Aplica `data-theme` na raiz, marca a opção escolhida, grava o cookie e o espelho no `localStorage`, acompanha a escolha feita em outra aba e troca o tema com um esmaecimento da View Transition quando o movimento é permitido.
+- [theme.ts](../../services/frontend/src/ui/appearance/theme.ts) — Aplica `data-theme` na raiz, marca a opção escolhida, grava o cookie e o espelho no `localStorage`, acompanha a escolha feita em outra aba e troca o tema com um esmaecimento da View Transition, salvo com movimento reduzido ou com as animações pausadas.
 - [motion.ts](../../services/frontend/src/ui/appearance/motion.ts) — Restaura a escolha guardada no `localStorage` como `data-motion` na raiz, alterna entre `paused` e `running` no botão **Pausar animações** e acompanha a mesma escolha feita em outra aba.
 - [panel.tsx](../../services/frontend/src/ui/appearance/panel.tsx) — Oferece o painel **Aparência** completo (Claro, Escuro e Sistema com rótulos e **Pausar animações**), a linha compacta `ThemeChoice` com as três opções só em ícone para o menu da conta e o botão `MotionToggle`, que vira uma linha de menu.
 
@@ -1407,10 +1409,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
-- [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis, estados vazios e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Oferece o componente único `Icon`, que desenha em SVG o ícone do vocabulário compartilhado no tamanho pedido, com `currentColor`, oculto dos leitores de tela ou anunciado como imagem quando recebe `label`. Nomes desconhecidos usam o livro aberto.
-- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
+- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, os ícones e o aviso compartilhado.
 
 **[ui/emblem/](../../services/frontend/src/ui/emblem/)**
 
@@ -1446,7 +1447,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
 - [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação e a ordem das páginas.
-- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), a entrada única Meu caderno, os atalhos pessoais, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço. Também encontra a seção aberta a partir do endereço.
+- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), os atalhos pessoais da barra superior, com **Meu caderno**, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço. Também encontra a seção aberta a partir do endereço.
 - [travel.ts](../../services/frontend/src/ui/header/order/travel.ts) — Ordena as seções e os atalhos, diz se uma navegação trocou de seção, para o foco ir ao conteúdo, e devolve a seção de um endereço para o caminho das páginas de erro.
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
@@ -1458,8 +1459,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/header/side/](../../services/frontend/src/ui/header/side/)**
 
 - [index.ts](../../services/frontend/src/ui/header/side/index.ts) — Expõe o menu lateral, a linha da conta e o tipo de quem está vendo a página.
-- [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções e a entrada **Meu caderno**, ou o menu de configurações da página, como o do caderno) e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
-- [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e oferece o link de seção reutilizado pelo grupo **Seu caderno**.
+- [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções, ou o menu de configurações da página, como o do caderno), sem repetir **Meu caderno**, que fica na barra superior, e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
+- [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e o link de cada seção e subpágina.
 - [account.tsx](../../services/frontend/src/ui/header/side/account.tsx) — Mostra a conta no pé do menu, como no Replit: avatar com a inicial, nome com reticências e a engrenagem das configurações. A linha abre para cima o menu da conta com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, resta o avatar.
 - [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece no pé do menu, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto; reúne ainda o avatar e o link de menu usados pela conta.
 
@@ -1478,7 +1479,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/motion/](../../services/frontend/src/ui/motion/)
 
 - [index.ts](../../services/frontend/src/ui/motion/index.ts) — Expõe os auxiliares de movimento compartilhados pelas áreas.
-- [size.ts](../../services/frontend/src/ui/motion/size.ts) — `animateSize` e `useAnimatedSize` animam a altura de um contêiner cujo conteúdo muda, partindo da altura atual quando outra animação está em curso, e `reducedMotion` consulta a preferência.
+- [size.ts](../../services/frontend/src/ui/motion/size.ts) — `animateSize` e `useAnimatedSize` animam a altura de um contêiner cujo conteúdo muda, partindo da altura atual quando outra animação está em curso, e `reducedMotion` responde `true` com a preferência por movimento reduzido ou com as animações pausadas (`data-motion="paused"`).
 - [flip.ts](../../services/frontend/src/ui/motion/flip.ts) — `flip` mede os elementos antes e depois de uma mudança e os desliza da posição anterior até a nova, cancelando o deslizamento anterior.
 - [exit.ts](../../services/frontend/src/ui/motion/exit.ts) — `afterMotion` espera as animações finitas do próprio elemento e de seus pseudoelementos, sem esperar as dos descendentes, como um aviso dentro de uma janela, e `useExit` mantém o elemento montado com `closing` até a saída terminar. `watchPopovers` marca `data-closing` no `beforetoggle` de fechamento de qualquer `[popover]` e tira a marca quando a saída termina, para que o padrão global anime a saída sem regras próprias. Um popover com transições próprias não recebe a marca e usa a própria saída.
 - [swap.ts](../../services/frontend/src/ui/motion/swap.ts) — `swapView` troca um ou mais conteúdos dentro de uma View Transition do tipo `atlas-swap`, dando a cada um o nome `atlas-swap-n` e a classe `atlas-swap`, devolve a promessa da atualização e aplica a mudança de imediato sem suporte ou com movimento reduzido; `viewSwaps` diz se a troca animada está disponível.
@@ -1488,13 +1489,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão, o anel de foco animado, a lista que espera a saída das linhas removidas e a leitura dos tokens de movimento.
 - [focus.ts](../../services/frontend/src/ui/interaction/focus.ts) — Liga, a partir de `entryMotion`, o anel de foco que aparece inteiro no primeiro quadro e afina de 4 para 2 px em `--duration-quick`. Com movimento reduzido ou sem contorno, nada anima.
 - [leave.ts](../../services/frontend/src/ui/interaction/leave.ts) — `useLeaving` mantém na lista, na posição anterior, as linhas que saíram dos itens, marca cada uma com `data-exiting` e `inert`, anima a opacidade, a altura, o recuo e a margem até zero e só então a tira; com movimento reduzido, a linha sai de imediato, e uma linha que volta antes do fim recupera o estado. O contêiner recebe `list` e tem um filho por linha, na ordem de `entries`.
-- [resize.ts](../../services/frontend/src/ui/interaction/resize.ts) — Mede a largura antes e depois da mudança de estado e respeita a preferência por movimento reduzido.
+- [resize.ts](../../services/frontend/src/ui/interaction/resize.ts) — Mede a largura antes e depois da mudança de estado e fica imediato com movimento reduzido ou com as animações pausadas.
 - [tokens.ts](../../services/frontend/src/ui/interaction/tokens.ts) — Lê as durações e curvas de movimento dos tokens com uma única regra de valor ausente.
 
 **[ui/media/](../../services/frontend/src/ui/media/)**
 
 - [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
-- [credits.ts](../../services/frontend/src/ui/media/credits.ts) — Centraliza a autoria das ilustrações e o endereço das obras e licenças.
 - [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
 - [square.ts](../../services/frontend/src/ui/media/square.ts) — Prepara no navegador um ícone quadrado: aceita PNG, JPEG ou WebP de até 16 MB com pelo menos 192 px de lado, recorta o centro, reduz para até 512 px sem ampliar e grava PNG abaixo de 512 KB, descendo de tamanho quando preciso. Também converte o arquivo em Base64 para o envio em JSON.
 - [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo, a seleção de endereços de imagem aceitos pela interface e o preparo de ícones quadrados.
@@ -1508,10 +1508,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/page/](../../services/frontend/src/ui/page/)**
 
-- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas e a lista de caminhos das páginas de erro.
+- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas, o estado vazio `EmptyState` e a lista de caminhos das páginas de erro.
+- [empty.tsx](../../services/frontend/src/ui/page/empty.tsx) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro de 40 px com o ícone, o título em `h3`, ou `h2` quando fica sozinho, uma frase e as ações opcionais em `.empty-actions`.
 - [crumb.tsx](../../services/frontend/src/ui/page/crumb.tsx) — Monta a trilha "Caminho da página" a partir de Início com os passos recebidos. Cada passo com endereço vira link, e o último sem endereço recebe `aria-current="page"`.
 - [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
-- [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, com ícone, título, descrição e seta.
+- [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, sob o cabeçalho `.board-head`, com ícone neutro alinhado à primeira linha, título, descrição e seta.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 
@@ -1524,7 +1525,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
 
-- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática e da oficina com o caminho a partir do segundo nível, a abertura `PageHeader` com linha de dados e ações e o link externo.
+- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática e da oficina com o caminho a partir do segundo nível, a abertura `PageHeader` com linha de dados e ações, sem ilustração, e o link externo.
 - [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura, o sinal de tela estreita, os formatadores e os convites para entrar.
 - [media.ts](../../services/frontend/src/ui/practice/layout/media.ts) — Informa com `useSyncExternalStore` se a tela está abaixo de 960 px para mover as anotações para o lugar no celular.
 - [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos de dificuldade e formato e contagens, nomeia a prova por banca e ano e o caderno pelo rótulo ou pelo título, valida endereços externos e cria os endereços de cadernos, os resumos de enunciados e o trecho de cerca de 120 caracteres que as respostas guardam no caderno.

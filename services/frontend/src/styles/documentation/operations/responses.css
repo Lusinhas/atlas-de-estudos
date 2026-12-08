@@ -31,7 +31,8 @@
 }
 
 #swagger-ui .responses-table .response-col_status {
-  width: 4.25rem;
+  width: 5.5rem;
+  overflow-wrap: normal;
 }
 
 #swagger-ui .responses-table .response-col_links {
@@ -46,11 +47,11 @@
 }
 
 #swagger-ui .response-control-media-type__accept-message {
-  color: var(--success);
+  color: var(--text-soft);
 }
 
 #swagger-ui .response-control-media-type--accept-controller select {
-  border-color: var(--success-line);
+  border-color: var(--control-line);
 }
 
 @media (max-width: 720px) {

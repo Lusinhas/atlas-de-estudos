@@ -19,7 +19,6 @@ interface HeadProps {
   description?: ReactNode;
   meta?: Fact[];
   actions?: ReactNode;
-  art?: string;
   children?: ReactNode;
 }
 
@@ -41,7 +40,7 @@ export function Frame({ trail = [], kind = "practice", mode, children }: FramePr
   );
 }
 
-export function Head({ title, description, meta, actions, art, children }: HeadProps) {
+export function Head({ title, description, meta, actions, children }: HeadProps) {
   const facts = (meta ?? []).filter((fact) => fact || fact === 0).map(String);
 
   return (
@@ -51,7 +50,6 @@ export function Head({ title, description, meta, actions, art, children }: HeadP
         description={description}
         meta={facts}
         actions={actions}
-        image={art ? `/art/sections/${art}` : undefined}
       >
         {children}
       </PageHeader>

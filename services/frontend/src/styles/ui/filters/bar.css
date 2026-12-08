@@ -116,16 +116,10 @@
 
   .filters > .filters-chips {
     grid-column: 1 / -1;
-    flex-wrap: nowrap;
-    margin-block: -3px;
-    padding-block: 3px;
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-    scrollbar-width: none;
   }
 
   .filters > .filters-chips > li {
-    flex: none;
+    max-width: 100%;
   }
 
   .filters-facets,

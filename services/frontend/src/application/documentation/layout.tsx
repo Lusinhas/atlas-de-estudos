@@ -66,14 +66,13 @@ function Reference() {
         eyebrow="Integração"
         title="Documentação da API"
         description={summary}
-      >
-        <div className="actions">
+        actions={
           <a className="button" href="/api/openapi.json">
             <Icon name="externalFile" size={16} />
             OpenAPI em JSON
           </a>
-        </div>
-      </PageHeader>
+        }
+      />
       <div id="swagger-ui" />
       <noscript>
         <p className="panel">Consulte a especificação pelo link OpenAPI em JSON.</p>

@@ -38,7 +38,7 @@ Confira que `bun --version` mostrou `1.4.5`. Para instalar as dependências e o 
 make install
 ```
 
-A primeira compilação também precisa de internet para baixar fontes e ilustrações. Para experimentar o Atlas antes de configurar a Cloudflare, use um acervo local.
+A primeira compilação também precisa de internet para baixar as fontes. Para experimentar o Atlas antes de configurar a Cloudflare, use um acervo local.
 
 ## 2. Identificar a conta e os destinos
 

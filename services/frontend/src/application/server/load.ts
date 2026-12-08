@@ -68,7 +68,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       state.data = { offlineDisabled: true };
     } else if (url.pathname === "/" && !landing && student) {
       state.data = {
-        accessRequired: true,
+        accessRequired: student.accessRequired,
         authenticated: student.authenticated,
         registrationOpen: student.registrationOpen,
       };

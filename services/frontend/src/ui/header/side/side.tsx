@@ -1,8 +1,8 @@
 import { More } from "~/ui/about";
-import { currentSection, notebookTools } from "~/ui/header/order";
+import { currentSection } from "~/ui/header/order";
 import { type SettingsMenu, SettingsNav } from "~/ui/settings";
 import { AccountRow, type Viewer } from "./account";
-import { Sections, SideLink } from "./sections";
+import { Sections } from "./sections";
 
 interface SideProps {
   path: string;
@@ -18,10 +18,7 @@ export function Side({ path, viewer, settings }: SideProps) {
           {settings ? (
             <SettingsNav menu={settings} path={path} />
           ) : (
-            <>
-              <Sections current={currentSection(path)} />
-              {viewer.name && <Tools path={path} />}
-            </>
+            <Sections current={currentSection(path)} />
           )}
         </div>
         <div className="side-foot">
@@ -30,25 +27,5 @@ export function Side({ path, viewer, settings }: SideProps) {
         </div>
       </div>
     </div>
-  );
-}
-
-function Tools({ path }: { path: string }) {
-  return (
-    <nav className="side-tools" aria-label="Seu caderno">
-      <ul className="sections-rail">
-        {notebookTools.map(([href, label, icon]) => (
-          <li key={href}>
-            <SideLink
-              href={href}
-              label={label}
-              icon={icon}
-              current={path === href}
-              tip
-            />
-          </li>
-        ))}
-      </ul>
-    </nav>
   );
 }

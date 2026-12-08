@@ -41,18 +41,9 @@
   background: var(--raised);
 }
 
-#swagger-ui .info .title small.version-stamp {
-  border-color: var(--success-line);
-  background: var(--success-surface);
-}
-
 #swagger-ui .info .title small pre {
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
-}
-
-#swagger-ui .info .title small.version-stamp pre {
-  color: var(--success);
 }
 
 #swagger-ui .info .description {

@@ -17,11 +17,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## [scripts/](../../services/frontend/scripts/)
 
-- [index.ts](../../services/frontend/scripts/index.ts) — Executa primeiro a preparação de recursos visuais e em seguida a compilação dos programas do navegador e dos Workers.
+- [index.ts](../../services/frontend/scripts/index.ts) — Executa primeiro a preparação das fontes, da licença dos ícones, do KaTeX e do Swagger UI e em seguida a compilação dos programas do navegador e dos Workers.
 
 ### [scripts/assets/](../../services/frontend/scripts/assets/)
 
-- [index.ts](../../services/frontend/scripts/assets/index.ts) — Processa artes e fontes verificadas em lotes, separa o cache de fontes do CI e repõe apenas as ilustrações e a ficha de créditos quando o restante do frontend já foi compilado.
+- [index.ts](../../services/frontend/scripts/assets/index.ts) — Copia em lotes as fontes e a licença dos ícones verificadas, usando o cache de fontes do CI quando `ATLAS_FONT_CACHE` está definido, e prepara o favicon, o KaTeX e o Swagger UI.
 
 #### [scripts/assets/cache/](../../services/frontend/scripts/assets/cache/)
 
@@ -30,25 +30,16 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [scripts/assets/catalog/](../../services/frontend/scripts/assets/catalog/)
 
-- [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes e de ícones.
-- [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais e dos ícones do IBM Carbon.
+- [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Reúne as entradas de fontes e de ícones com o caminho, o endereço de download e o SHA-256 de cada arquivo.
 - [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos variáveis de Instrument Sans e Schibsted Grotesk e das respectivas licenças OFL.
 - [icons.ts](../../services/frontend/scripts/assets/catalog/icons.ts) — Fixa a versão do pacote de ícones do IBM Carbon de onde vieram os desenhos de `ui/glyphs` e baixa sua licença Apache 2.0 para `/icons/LICENSE.txt`.
-- [stickers.tsv](../../services/frontend/scripts/assets/catalog/stickers.tsv) — Registra o caminho, a página da obra, a descrição e o SHA-256 de origem. As ilustrações convertidas incluem também o SHA-256 da variante WebP.
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
 
-- [index.ts](../../services/frontend/scripts/assets/output/index.ts) — Grava cada recurso em `dist/` e converte toda ilustração em arte pixelada, reaproveitando as variantes WebP registradas no cache.
+- [index.ts](../../services/frontend/scripts/assets/output/index.ts) — Grava cada recurso verificado em `dist/` e expõe o favicon, os ícones da marca, o KaTeX e o Swagger UI.
 - [brand.ts](../../services/frontend/scripts/assets/output/brand.ts) — Renderiza o símbolo padrão da marca em SVG para o favicon e o converte, com o sharp, nos PNG de 180, 192 e 512 px em `dist/brand/`, usados como ícone de toque e no manifesto enquanto não há ícone personalizado.
-- [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Reduz cada ilustração a uma grade de 128 px, ou 96 px nas trilhas, aplica o pontilhado da paleta do Atlas e grava WebP ou PNG sem perdas.
 - [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia o CSS e as fontes KaTeX e combina os avisos de nome reservado incorporados nos TTF com o texto completo da OFL.
 - [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Confere a versão e o hash do JavaScript, depois copia o Swagger UI, seus avisos oficiais e as licenças dos componentes para a documentação da API.
-
-#### [scripts/assets/raster/](../../services/frontend/scripts/assets/raster/)
-
-- [index.ts](../../services/frontend/scripts/assets/raster/index.ts) — Redimensiona a arte com alfa pré-multiplicado para preservar as bordas semitransparentes e expõe o pontilhado.
-- [dither.ts](../../services/frontend/scripts/assets/raster/dither.ts) — Aproxima cada pixel da paleta do Atlas com a matriz de Bayer 4×4 e contorna a silhueta com um pixel escuro.
-- [lanczos.ts](../../services/frontend/scripts/assets/raster/lanczos.ts) — Aplica o filtro Lanczos de três lóbulos a um eixo e transpõe os pixels para a segunda passagem.
 
 #### [scripts/assets/swagger/](../../services/frontend/scripts/assets/swagger/)
 
@@ -80,11 +71,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [receipt.test.ts](../../services/frontend/tests/admin/receipt.test.ts) — Soma os volumes no recibo da importação, lista uma vez cada categoria provisória, nomeia as coleções em português, omite as contagens zeradas e leva à categoria criada.
 - [sections.test.ts](../../services/frontend/tests/admin/sections.test.ts) — Confere que a gravação das seções do site envia só as chaves alteradas e que a leitura descarta chaves desconhecidas e valores inválidos.
 - [identity.test.ts](../../services/frontend/tests/admin/identity.test.ts) — Confere que a identidade do site grava só os campos alterados, recusa nomes vazios ou longos, reconhece o padrão, reduz o ícone sem ampliar, nomeia no histórico a atualização, a restauração e o campo alterado, fica no grupo **Acesso** só para administradores, é lida pela rota administrativa com a recusa 403 respeitada e que o painel reúne os campos, a prévia e as ações do rodapé.
-
-### [tests/assets/](../../services/frontend/tests/assets/)
-
-- [cache.test.ts](../../services/frontend/tests/assets/cache.test.ts) — Garante a separação por origem e a recuperação de variantes corrompidas mesmo sem rede.
-- [resize.test.ts](../../services/frontend/tests/assets/resize.test.ts) — Confere a reamostragem dos dois eixos e a transparência nas bordas coloridas.
 
 ### [tests/brand/](../../services/frontend/tests/brand/)
 
@@ -197,7 +183,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [nav.test.ts](../../services/frontend/tests/settings/nav.test.ts) — Confere a escolha do item aberto, o filtro sem acentos e por palavras-chave e o desenho do menu de configurações com a busca escondida até a hidratação.
 - [page.test.ts](../../services/frontend/tests/settings/page.test.ts) — Confere que o rodapé de ações fecha a caixa de configurações, com a nota e os botões, e que a caixa e o rodapé dispensam as partes vazias.
-- [shell.test.ts](../../services/frontend/tests/settings/shell.test.ts) — Renderiza o menu lateral e verifica a conta fixa no pé com o menu, a área editorial da equipe, a saída para a tela certa, a entrada de quem visita e a troca das seções pelo menu de configurações.
+- [shell.test.ts](../../services/frontend/tests/settings/shell.test.ts) — Renderiza o menu lateral e verifica a conta fixa no pé com o menu, que o caderno não se repete no menu, a área editorial da equipe, a saída para a tela certa, a entrada de quem visita e a troca das seções pelo menu de configurações.
 
 ### [tests/study/](../../services/frontend/tests/study/)
 
@@ -238,4 +224,4 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos, inclusive as licenças das fontes e dos ícones, chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de fórmulas.
 - [privacy.test.ts](../../services/frontend/tests/worker/privacy.test.ts) — Inspeciona os cookies encaminhados durante a renderização no servidor e limita o envio da sessão editorial ao painel.
 - [requests.ts](../../services/frontend/tests/worker/requests.ts) — Fornece requisições com marcadores aleatórios e serviços simulados com falha para os testes de privacidade e de monitoramento do Worker.
-- [runtime.test.ts](../../services/frontend/tests/worker/runtime.test.ts) — Testa a ativação explícita do monitoramento, a omissão de dados da requisição nos logs e o tratamento de erros de proxy, arquivos e renderização.
+- [runtime.test.ts](../../services/frontend/tests/worker/runtime.test.ts) — Testa a ativação explícita do monitoramento, a omissão de dados da requisição nos logs e o tratamento de erros de proxy, de arquivos estáticos, como as fontes, e de renderização.

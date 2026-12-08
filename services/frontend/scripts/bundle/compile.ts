@@ -16,7 +16,7 @@ export async function compile(
     minify: true,
     entrypoints: [entry],
     outdir,
-    external: ["/fonts/*", "/art/*", "/math/*"],
+    external: ["/fonts/*", "/math/*"],
     naming: {
       entry: name,
       chunk: "modules/[hash].[ext]",

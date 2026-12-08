@@ -26,7 +26,7 @@ export interface Item {
 
 export interface Result {
   title: string;
-  kind: string;
+  kind?: string;
   context: string[];
   category: string;
   icon: string;

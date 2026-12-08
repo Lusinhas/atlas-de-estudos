@@ -17,8 +17,14 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
     header.getByRole("option", { name: /Biblioteca de aulas/ }),
   ).toHaveAttribute("aria-selected", "true");
 
+  const narrow = (page.viewportSize()?.width ?? 0) < 1024;
   await search.press("Escape");
   await expect(search).toHaveAttribute("aria-expanded", "false");
+  if (narrow) {
+    await expect(search).toBeHidden();
+    await finder(page);
+  }
+
   await search.click();
   await expect(search).toHaveAttribute("aria-expanded", "true");
   await search.fill("sem correspondência");
@@ -31,6 +37,13 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
   await page.keyboard.press("Escape");
   await expect(search).toBeFocused();
   await expect(search).toHaveAttribute("aria-expanded", "false");
+  if (narrow) {
+    await page.keyboard.press("Escape");
+    await expect(search).toBeHidden();
+    await expect(page.locator("#busca-global input[name=busca]")).toHaveValue(
+      "sem correspondência",
+    );
+  }
 });
 
 test("uma resposta antiga não repõe as sugestões depois de mudar a consulta", async ({

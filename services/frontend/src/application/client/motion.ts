@@ -7,8 +7,8 @@ import {
 } from "~/ui/header";
 import { snapFocus } from "~/ui/interaction";
 import { slideMarks } from "~/ui/marks";
-import { watchPopovers } from "~/ui/motion";
-import { crossDocument } from "~/ui/navigation";
+import { reducedMotion, watchPopovers } from "~/ui/motion";
+import { crossDocument, holdFocus, revealTabs } from "~/ui/navigation";
 
 import { departedSection, watchDeparture } from "./arrival";
 
@@ -19,6 +19,9 @@ export function entryMotion() {
   watchSignOut();
   snapFocus();
   watchPopovers();
+  holdFocus();
+  revealTabs();
+  skipPausedTransitions();
 
   watchDeparture();
   const root = document.documentElement;
@@ -70,4 +73,15 @@ export function entryMotion() {
 
 function painted() {
   return performance.getEntriesByType("paint").length > 0;
+}
+
+function skipPausedTransitions() {
+  const skip = ({ viewTransition }: { viewTransition: ViewTransition | null }) => {
+    if (reducedMotion()) {
+      viewTransition?.skipTransition();
+    }
+  };
+
+  window.addEventListener("pageswap", skip);
+  window.addEventListener("pagereveal", skip);
 }

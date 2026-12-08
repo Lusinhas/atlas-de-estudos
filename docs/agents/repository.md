@@ -15,7 +15,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
     - **rust/**
       - [action.yml](../../.github/actions/rust/action.yml) — Prepara a toolchain, seus alvos e o cache de dependências do Cargo para o job que vai compilar.
     - **site/**
-      - [action.yml](../../.github/actions/site/action.yml) — Recupera o artefato dos Workers, instala as dependências Bun necessárias para testes ou publicação e prepara as ilustrações verificadas no runner.
+      - [action.yml](../../.github/actions/site/action.yml) — Recupera o artefato dos Workers, e instala as dependências Bun necessárias para testes ou publicação.
   - **workflows/**
     - [monitor.yml](../../.github/workflows/monitor.yml) — Quando a instalação habilita a sonda, abre uma aula em navegador temporário e, com a conta de teste, verifica a gravação local do caderno; a mesma conta abre o acervo restrito.
     - [verify.yml](../../.github/workflows/verify.yml) — Coordena lint, compilação, testes de contratos, Playwright e simulação de publicação. Une os resultados antes de aprovar o pacote.

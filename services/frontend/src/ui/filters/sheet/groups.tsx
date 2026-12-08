@@ -1,3 +1,4 @@
+import { Icon } from "~/ui/elements";
 import {
   type Facet,
   facetChoices,
@@ -35,13 +36,18 @@ function Choices({ facet, chosen }: { facet: Facet; chosen: string[] }) {
   return (
     <div className="filters-choices">
       {options.map((option) => (
-        <label key={option.value || "todas"} className="filters-choice">
+        <label
+          key={option.value || "todas"}
+          className="filters-choice"
+          data-multiple={facet.multiple || undefined}
+        >
           <input
             type={type}
             name={facet.name}
             value={option.value}
             defaultChecked={isChosen(chosen, option.value)}
           />
+          {facet.multiple && <Icon name="check" size={16} />}
           <span className="filters-label">{option.label}</span>
           {option.count !== undefined && (
             <span className="filters-count">{formatCount(option.count)}</span>

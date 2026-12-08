@@ -57,10 +57,58 @@
   opacity: 0.72;
 }
 
-@media (max-width: 720px) {
-  .tabs {
-    margin-inline: calc(-1 * var(--page-gutter));
-    border-inline: 0;
-    border-radius: 0;
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.tabs {
+  scroll-snap-type: inline proximity;
+  scroll-padding-inline: var(--space-6);
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 var(--fade-start),
+    #000 calc(100% - var(--fade-end)),
+    transparent
+  );
+  animation: scroll-hint linear both;
+  animation-timeline: scroll(self inline);
+}
+
+.tabs > a,
+.tabs > button {
+  scroll-snap-align: start;
+}
+
+@keyframes scroll-hint {
+  0% {
+    --fade-start: 0px;
+    --fade-end: var(--space-8);
+  }
+
+  12%,
+  88% {
+    --fade-start: var(--space-8);
+    --fade-end: var(--space-8);
+  }
+
+  100% {
+    --fade-start: var(--space-8);
+    --fade-end: 0px;
+  }
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .tabs > a,
+  .tabs > button {
+    min-height: var(--control-height);
   }
 }

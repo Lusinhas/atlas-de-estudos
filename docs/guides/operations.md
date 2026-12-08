@@ -16,7 +16,7 @@ O Worker público atende o domínio do Atlas. Seu binding `API` chama o backend.
 
 ## Publicação automática pelo GitHub
 
-Um push na `master`, inclusive o merge de uma pull request, executa a verificação completa. Após o sucesso de **Pacotes de produção**, o job **Publicação na Cloudflare** baixa os Workers compilados, recupera as ilustrações com o SHA-256 do catálogo, aplica as migrações pendentes ao D1 e publica o backend seguido do frontend. Pull requests chegam até a simulação do Wrangler. O GitHub guarda os pacotes por sete dias. As ilustrações avulsas ficam fora desses pacotes e do cache compartilhado.
+Um push na `master`, inclusive o merge de uma pull request, executa a verificação completa. Após o sucesso de **Pacotes de produção**, o job **Publicação na Cloudflare** baixa os Workers compilados, aplica as migrações pendentes ao D1 e publica o backend seguido do frontend. Pull requests chegam até a simulação do Wrangler. O GitHub guarda os pacotes por sete dias.
 
 O frontend atende pelo endereço principal em `workers.dev`. As URLs de prévia por versão ficam desativadas nos dois Workers.
 
