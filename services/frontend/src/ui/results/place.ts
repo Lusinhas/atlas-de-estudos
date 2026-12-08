@@ -30,13 +30,14 @@ function arrange(
   after: Map<string, HTMLElement>,
 ) {
   const added: HTMLElement[] = [];
-  let position = list.firstElementChild;
 
   for (const [id, row] of before) {
     if (!after.has(id)) {
       row.remove();
     }
   }
+
+  let position = list.firstElementChild;
 
   for (const [id, fresh] of after) {
     const saved = before.get(id);
