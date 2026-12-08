@@ -3,12 +3,7 @@ import { answerWrong } from "~/features/practice/context/mistake";
 import { address, enroll } from "~/features/practice/context/student";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
-
-interface Remote {
-  collection: string;
-  deleted: boolean;
-  payload: { value?: Record<string, unknown> } | null;
-}
+import { secondDevice, serverRecords } from "~/platform/notebook";
 
 const reminder = "Dividir antes de comparar.";
 const consulting = "Consultando o seu caderno…";
@@ -28,17 +23,9 @@ test("um navegador novo espera o caderno da conta antes de mostrar a resposta", 
     .poll(() => synced(page, site.origin), { timeout: 15_000 })
     .toEqual({ note: reminder, reason: "calculo", review: true });
 
-  const other = await browser.newContext({
-    locale: "pt-BR",
-    reducedMotion: "reduce",
-    viewport: page.viewportSize(),
-    hasTouch: (page.viewportSize()?.width ?? 0) < 720,
-  });
+  const { context, page: fresh, release } = await secondDevice(browser, page);
 
   try {
-    await other.addCookies(await page.context().cookies());
-    const fresh = await other.newPage();
-    const release = await holdPull(fresh);
     await fresh.goto(path);
     const form = fresh.locator(".pr-answer");
     const note = fresh.getByRole("textbox", { name: "Anotação sobre a questão" });
@@ -67,7 +54,7 @@ test("um navegador novo espera o caderno da conta antes de mostrar a resposta", 
     await expect(note).not.toHaveAttribute("readonly", "");
     await expect(form.getByText(consulting)).toHaveCount(0);
   } finally {
-    await other.close();
+    await context.close();
   }
 });
 
@@ -85,9 +72,7 @@ async function answer(page: Page) {
 }
 
 async function synced(page: Page, origin: string) {
-  const response = await page.request.get(`${origin}/api/notebook/changes`);
-  const { records } = (await response.json()) as { records: Remote[] };
-  const kept = records.filter((record) => !record.deleted);
+  const kept = await serverRecords(page, origin);
   const field = (collection: string, name: string) =>
     kept
       .filter((record) => record.collection === collection)
@@ -99,18 +84,4 @@ async function synced(page: Page, origin: string) {
     reason: field("setting", "reason"),
     review: field("answer", "review"),
   };
-}
-
-async function holdPull(page: Page) {
-  const gate = Promise.withResolvers<void>();
-
-  await page.route("**/api/notebook/changes**", async (route) => {
-    if (route.request().method() === "GET") {
-      await gate.promise;
-    }
-
-    await route.continue();
-  });
-
-  return () => gate.resolve();
 }
