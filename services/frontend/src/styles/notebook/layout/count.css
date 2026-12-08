@@ -39,6 +39,7 @@
 @media (max-width: 720px) {
   .nb-tabs {
     flex-wrap: wrap;
+    align-items: center;
   }
 
   .nb-tabs-nav {

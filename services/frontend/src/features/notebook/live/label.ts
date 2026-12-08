@@ -13,6 +13,7 @@ const calm = { short: "Sincronizado", attention: false };
 const connecting: Shown = {
   icon: "sync",
   label: "Conectando ao caderno da sua conta",
+  short: "Conectando",
   attention: false,
 };
 

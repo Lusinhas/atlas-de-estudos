@@ -96,6 +96,10 @@ test("o estado discreto só ganha texto quando pede atenção", () => {
     label: "Caderno cheio — remova registros para sincronizar",
     attention: true,
   });
+  expect(describe({ phase: "waiting", live: false })).toMatchObject({
+    short: "Conectando",
+    attention: false,
+  });
   expect(describe({ phase: "syncing", live: false })).toMatchObject({
     attention: false,
   });

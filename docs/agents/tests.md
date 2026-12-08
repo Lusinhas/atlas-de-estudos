@@ -93,6 +93,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [session.spec.ts](../../tests/suites/features/notebook/account/session.spec.ts) — Leva o visitante à entrada com retorno quando a conta é exigida e esconde o caderno ao sair da conta, devolvendo-o ao entrar de novo.
         - [site.ts](../../tests/suites/features/notebook/account/site.ts) — Sobe uma instalação com catálogo, cria estudantes com sessão no D1 local, entrega o cookie ao navegador e grava registros no IndexedDB da conta ou do visitante.
       - **layout/**
+        - [status.spec.ts](../../tests/suites/features/notebook/layout/status.spec.ts) — Compara a faixa das abas renderizada pelo servidor, com Conectando, e depois da sincronização, com Sincronizado, para confirmar que o estado chega sem mover as abas.
         - [tabs.spec.ts](../../tests/suites/features/notebook/layout/tabs.spec.ts) — Confere as abas do caderno com a página aberta, os contadores e o estado da sincronização no fim da faixa, a ausência de faixas decorativas, a abertura do conteúdo por toda a linha e Remover separado do link.
       - **live/**
         - [devices.spec.ts](../../tests/suites/features/notebook/live/devices.spec.ts) — Abre dois aparelhos da mesma conta e confere que a anotação criada num e a remoção feita no outro chegam sem recarregar, e que a mudança feita sem conexão sai quando a rede volta.
