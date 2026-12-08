@@ -15,7 +15,7 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 
 - [Renderização de HTML no servidor](../../services/frontend/src/application/server/render.tsx)
 - [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
-- [Transições entre seções](../../services/frontend/src/application/client/motion.ts)
+- [Transições entre páginas](../../services/frontend/src/application/client/motion.ts)
 - [Pausa das animações](../../services/frontend/src/ui/appearance/motion.ts)
 - [Tema claro, escuro ou do sistema](../../services/frontend/src/ui/appearance/theme.ts)
 - [Cenas 3D](../../services/frontend/src/ui/scene/)

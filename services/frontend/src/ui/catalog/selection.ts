@@ -17,7 +17,7 @@ export class CatalogSelection {
     private readonly controls: FilterControls | null,
     private readonly updated: () => unknown,
   ) {
-    this.results = new Results(container);
+    this.results = new Results(container, form ? [form] : []);
     this.filters = new FilterForm(form);
   }
 
@@ -86,10 +86,11 @@ export class CatalogSelection {
 
   private async refresh(url: URL, push = true) {
     this.filters.reflect(url);
-    const page = await this.results.load(url, push);
+    const page = await this.results.load(url, push, (fresh) =>
+      this.controls?.sync(fresh),
+    );
 
     if (page) {
-      this.controls?.sync(page);
       this.updated();
     }
   }

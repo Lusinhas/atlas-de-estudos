@@ -62,7 +62,7 @@ Números em tabelas, horários e contagens usam algarismos tabulares. Não use c
 | `--duration-base` | 180 ms | Entrada de menus e sugestões, mudanças de tamanho, reordenação. |
 | `--duration-release` | 280 ms | Retorno das cores ao repouso. |
 | `--duration-slow` | 260 ms | Janelas, gaveta do celular, expansão de painéis, deslizamento da seleção. |
-| `--duration-page` | 280 ms | Chegada de página. |
+| `--duration-page` | 220 ms | Chegada de página: esmaecer e subir 8 px. |
 
 As curvas são `--ease-out` para entradas e cores, `--ease-in` para saídas, `--ease-snap` (`cubic-bezier(0.16, 1, 0.3, 1)`) para tudo que se desenrola, redimensiona ou desliza, `--ease-sheet` para a gaveta e `--ease-in-out` para trajetos contínuos. `--stagger` (24 ms) escalona no máximo seis itens. As cadências em laço são `--cadence-blink`, `--cadence-loading`, `--cadence-shimmer` e `--cadence-toast`.
 
@@ -70,9 +70,10 @@ A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional
 
 - **Entrar rápido, voltar devagar.** Declare as cores com `var(--tint-time)` e a geometria de tecla com `var(--key-time)`. A regra de `styles/ui/document/motion.css` troca `--tint-time` para 80 ms quando o controle está sob o ponteiro, com foco, aberto, selecionado ou pressionado, e o deixa em 280 ms no repouso. Não use `transition-duration` fixo nos estados.
 - **Desenrolar, nunca estourar.** Menus, sugestões, créditos, as subseções do menu lateral e a gaveta do celular abrem por `clip-path` ou por linhas de grade a partir da borda do acionador, sem esmaecer na entrada, e se recolhem com esmaecimento na saída. As janelas `<dialog>` abrem de uma linha central com uma leve escala, e o fundo esmaece. O brilho de tubo de raios catódicos do kyun.sh foi descartado: num site institucional ele parece erro de impressão.
-- **Toda entrada tem saída.** Use `transition-behavior: allow-discrete`, `@starting-style` ou `[data-closing]` com `afterMotion`. Nada desaparece com `display: none` sem transição.
+- **Toda entrada tem saída.** Use `transition-behavior: allow-discrete`, `@starting-style` ou `[data-closing]` com `afterMotion`. Nada desaparece com `display: none` sem transição. Um nó que o script remove espera a saída com `afterMotion` ou `useExit`.
+- **Camada global.** `styles/ui/transitions/native.css` dá movimento à marcação nativa sem regras próprias, com especificidade zero, para que as áreas herdem sem editar: todo `[popover]` entra com esmaecimento e queda de 4 px e sai pelo `data-closing` que `watchPopovers` marca no fechamento; todo `<dialog>` usa a abertura de `styles/ui/surfaces/overlay.css`, também ao fechar com Esc; todo `<details>` sem `.disclosure` anima a altura por `::details-content` (sem suporte, abre de imediato); `progress` anima o valor; e `interpolate-size: allow-keywords` na raiz faz transições até `auto` funcionarem. Uma regra própria do componente vence o padrão. Um popover que fica visível fechado, como o menu lateral no computador, nunca recebe `data-closing` e não some.
 - **Nada de traços marchando.** A espera de um botão é uma linha fina que corre na base (`[data-busy]` ou `aria-busy="true"`), e o carregamento da página é uma barra suave; ambos param com as animações pausadas.
-- **Tamanho sem tranco.** Para abrir e fechar, anime `grid-template-rows` de `0fr` a `1fr`. Para um contêiner cujo conteúdo muda, use `animateSize` ou `useAnimatedSize`. Para reordenar, use `flip`. Para trocar o tamanho do texto, use `swapView`, que faz um esmaecimento de View Transition.
+- **Tamanho sem tranco.** Para abrir e fechar, anime `grid-template-rows` de `0fr` a `1fr` ou `block-size` até `auto`. Para um contêiner cujo conteúdo muda, use `animateSize` ou `useAnimatedSize`. Para reordenar, use `flip`. Para trocar um bloco inteiro na mesma página, como os resultados e a barra de filtros, use `swapView`, que faz um esmaecimento de View Transition e acompanha o tamanho. O menu lateral recolhe animando a coluna da grade: os rótulos esmaecem no início, os ícones não saem do lugar e os títulos dos grupos encolhem.
 - **Foco imediato.** O anel aparece inteiro no primeiro quadro e só afina de 4 para 2 px, por `snapFocus`.
 - Com `prefers-reduced-motion: reduce` todas as durações valem zero. O botão **Pausar animações** marca a raiz com `data-motion="paused"`: toda animação em laço nova precisa declarar a pausa em `styles/ui/status/pause.css`.
 
@@ -191,7 +192,7 @@ Marque a correção com atributos de dados e pinte com os tokens de estado: `--s
 
 ## Transições entre páginas
 
-A chegada da página e a marca de seleção usam View Transitions entre documentos. A permissão `@view-transition` fica num estilo do próprio cabeçalho do documento. A marca da seção é um elemento nomeado nos dois documentos, de modo que o navegador a leve até a seção de destino; na gaveta do celular ela não recebe nome, para não voar até um alvo invisível. As trocas na mesma página usam os tipos `atlas-swap` e `atlas-theme`, que não nomeiam o conteúdo.
+A chegada da página e a marca de seleção usam View Transitions entre documentos. A permissão `@view-transition` fica num estilo do próprio cabeçalho do documento. A partir de 1024 px, a barra (`atlas-bar`, acima de tudo) e o menu lateral (`atlas-side`) ficam parados; só o conteúdo (`atlas-page`) muda: o antigo some em 80 ms e o novo esmaece e sobe 8 px em `--duration-page`. Sem View Transition, `.arriving` repete a mesma subida antes da primeira pintura. A marca da seção é um elemento nomeado nos dois documentos, de modo que o navegador a leve até a seção de destino; na gaveta do celular ela não recebe nome, para não voar até um alvo invisível. As trocas na mesma página usam os tipos `atlas-swap` e `atlas-theme`, que não nomeiam o conteúdo.
 
 ## Migração das áreas
 

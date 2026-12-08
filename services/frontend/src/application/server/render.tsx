@@ -6,7 +6,6 @@ import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
 import type { Menu, Theme } from "~/ui/appearance";
-import { isSectionPage } from "~/ui/header";
 import { sessionOf } from "~/ui/session";
 import { appScript, Head } from "./head";
 
@@ -61,14 +60,12 @@ function Document({ page, preferences }: { page: Snapshot; preferences: Preferen
   const { theme, menu } = preferences;
   const path = new URL(page.url).pathname;
   const listing = isListing(page);
-  const sectionPage = !page.landing && page.status === 200 && isSectionPage(path);
 
   return (
     <html
       lang="pt-BR"
       data-student={page.student?.id}
       data-session={sessionOf(page.student)}
-      data-section-page={sectionPage || undefined}
       data-theme={theme === "system" ? undefined : theme}
       data-menu={menu === "collapsed" ? menu : undefined}
     >
