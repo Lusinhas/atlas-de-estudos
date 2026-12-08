@@ -1,5 +1,5 @@
 import { type Dispatch, type SetStateAction, useEffect, useRef, useState } from "react";
-import { listAttempts, saveReason } from "~/features/notebook/local";
+import { followRecords, listAttempts, saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
 import { Icon, Toast } from "~/ui/elements";
 import { signedIn } from "~/ui/session";
@@ -82,20 +82,19 @@ function useSavedReason(id: string, choose: Dispatch<SetStateAction<string>>) {
   const [saved, keep] = useState("");
 
   useEffect(() => {
-    let active = true;
+    if (!signedIn()) {
+      return;
+    }
 
-    if (signedIn()) {
-      storedReason(id).then((value) => {
-        if (active && value) {
+    return followRecords(
+      () => storedReason(id),
+      (value) => {
+        if (value) {
           keep(value);
           choose((current) => current || value);
         }
-      });
-    }
-
-    return () => {
-      active = false;
-    };
+      },
+    );
   }, [id, choose]);
 
   return [saved, keep] as const;

@@ -740,10 +740,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/questions/answer/](../../services/frontend/src/features/questions/answer/)**
 
 - [choices.tsx](../../services/frontend/src/features/questions/answer/choices.tsx) — Renderiza as alternativas como bolhas de cartão-resposta, com o círculo de caneta vermelha na escolha errada e o visto no gabarito, e as proposições das questões de somatória.
-- [form.tsx](../../services/frontend/src/features/questions/answer/form.tsx) — Compõe a resposta dentro da folha da questão: alternativas, retorno, motivo do erro e o rodapé com **Registrar resposta** e **Revisar depois**; para visitantes, troca a marcação por **Entrar para salvar** e o motivo pelo convite a guardar o progresso.
+- [form.tsx](../../services/frontend/src/features/questions/answer/form.tsx) — Compõe a resposta dentro da folha da questão: alternativas, retorno, motivo do erro e o rodapé com **Registrar resposta** e **Revisar depois**; enquanto o caderno da conta não chega, o rodapé diz “Consultando o seu caderno…” e mantém o registro e a marcação indisponíveis; para visitantes, troca a marcação por **Entrar para salvar** e o motivo pelo convite a guardar o progresso.
 - [grading.ts](../../services/frontend/src/features/questions/answer/grading.ts) — Calcula somatórias, interpreta o gabarito e classifica respostas objetivas, discursivas ou anuladas.
 - [index.ts](../../services/frontend/src/features/questions/answer/index.ts) — Expõe seletores de respostas, formulário, regras de correção e registro do motivo do erro.
-- [reason.tsx](../../services/frontend/src/features/questions/answer/reason.tsx) — Oferece os motivos de erro, marca o motivo já gravado ao abrir a questão, mantém **Salvar motivo** indisponível até a escolha mudar e grava a classificação da tentativa no caderno local.
+- [reason.tsx](../../services/frontend/src/features/questions/answer/reason.tsx) — Oferece os motivos de erro, marca o motivo já gravado depois da primeira troca do caderno com `followRecords`, sem desfazer uma escolha nova, mantém **Salvar motivo** indisponível até a escolha mudar e grava a classificação da tentativa no caderno local.
 
 **[features/questions/bank/](../../services/frontend/src/features/questions/bank/)**
 
@@ -760,19 +760,24 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/questions/document/index.ts) — Expõe a apresentação expansível dos documentos de apoio de uma questão.
 - [sources.tsx](../../services/frontend/src/features/questions/document/sources.tsx) — Exibe as atribuições de cada passagem, com a fonte e o provedor, pela citação comum `Citation`: o texto seguido do link curto **Ver fonte** quando há endereço web.
 
+**[features/questions/notes/](../../services/frontend/src/features/questions/notes/)**
+
+- [index.ts](../../services/frontend/src/features/questions/notes/index.ts) — Expõe o painel **Minhas anotações** da questão.
+- [note.ts](../../services/frontend/src/features/questions/notes/note.ts) — Lê a anotação da questão depois da primeira troca do caderno da conta com `followRecords`, acompanha as mudanças seguintes sem apagar o texto em edição e grava a anotação com o título da prova e da questão.
+- [panel.tsx](../../services/frontend/src/features/questions/notes/panel.tsx) — Mostra o campo e **Salvar anotação** na coluna lateral ou dobrados no lugar no celular, com o cabeçalho `.sheet-head`; enquanto o caderno não chega, o campo fica só para leitura com “Consultando o seu caderno…” e o botão indisponível, e o visitante vê **Entre para anotar**.
+
 **[features/questions/reader/](../../services/frontend/src/features/questions/reader/)**
 
 - [index.ts](../../services/frontend/src/features/questions/reader/index.ts) — Expõe a tela de resolução e os contratos de questão e alternativa.
 - [page.tsx](../../services/frontend/src/features/questions/reader/page.tsx) — Monta a página da questão com o caminho da lista ou do caderno, a abertura com disciplina, tipo e dificuldade, a folha da questão, pistas, resolução, anotações no lugar no celular e **Próximo passo**.
 - [question.ts](../../services/frontend/src/features/questions/reader/question.ts) — Define o formato consumido pelo leitor para enunciado, alternativas, comentários, dados da prova e a sequência da lista ou do caderno.
-- [notes.tsx](../../services/frontend/src/features/questions/reader/notes.tsx) — Carrega e salva a anotação da questão no caderno do estudante conectado, na coluna lateral ou dobrada no lugar no celular, com o cabeçalho `.sheet-head`, e mostra **Entre para anotar** aos visitantes.
 - [resources.tsx](../../services/frontend/src/features/questions/reader/resources.tsx) — Compõe a coluna lateral fixa com a região **Caderno da prova**, os acessos ao caderno e ao PDF e, no computador, as anotações.
 
 **[features/questions/record/](../../services/frontend/src/features/questions/record/)**
 
-- [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, restaura o registro salvo, executa a correção e grava no caderno o resultado, com o trecho do enunciado, a prova e o número da questão, e a marcação de revisão, só com sessão de estudante.
+- [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, restaura o registro salvo sem desfazer uma resposta que a pessoa já começou a mudar, executa a correção e grava no caderno o resultado, com o trecho do enunciado, a prova e o número da questão, e a marcação de revisão, só com sessão de estudante.
 - [feedback.tsx](../../services/frontend/src/features/questions/record/feedback.tsx) — Apresenta dentro da folha o resultado da correção com a marca de caneta, a escolha e o gabarito.
-- [history.ts](../../services/frontend/src/features/questions/record/history.ts) — Lê a tentativa já registrada no caderno do estudante conectado, informa quando ele está indisponível e converte a resposta salva em proposições e autoavaliação.
+- [history.ts](../../services/frontend/src/features/questions/record/history.ts) — Espera a primeira troca do caderno da conta com `followRecords`, lê a tentativa já registrada e a relê a cada mudança, informa a espera e a indisponibilidade e converte a resposta salva em proposições e autoavaliação.
 - [index.ts](../../services/frontend/src/features/questions/record/index.ts) — Expõe o estado da tentativa, o retorno da correção e o formulário de autoavaliação.
 - [written.tsx](../../services/frontend/src/features/questions/record/written.tsx) — Coleta a resposta discursiva e a avaliação do próprio estudante.
 

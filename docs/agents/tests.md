@@ -144,6 +144,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [exam.ts](../../tests/suites/features/practice/simulation/exam.ts) — Abre o cartão-resposta quando ele é folha e entrega o simulado pela confirmação.
         - [resume.spec.ts](../../tests/suites/features/practice/simulation/resume.spec.ts) — Confere os limites de quantidade e duração, retoma a resposta após recarregar, abre o cartão-resposta e entrega pela confirmação para corrigir no servidor.
         - [timer.spec.ts](../../tests/suites/features/practice/simulation/timer.spec.ts) — Verifica a entrega confirmada após seis horas no modo sem prazo, a rejeição da duração zero e a correção automática ao vencer o prazo, sem confirmação.
+      - **sync/**
+        - [question.spec.ts](../../tests/suites/features/practice/sync/question.spec.ts) — Responde uma questão, salva o motivo, a marca de revisão e a anotação e, num navegador novo da mesma conta com a primeira troca do caderno retida, confere “Consultando o seu caderno…”, **Registrar resposta** e **Revisar depois** indisponíveis e o campo de anotação vazio só para leitura com **Salvar anotação** indisponível; liberada a troca, a questão mostra a resposta incorreta, **Atualizar resposta**, o motivo, a marca e a anotação.
       - **writing/**
         - [library.spec.ts](../../tests/suites/features/practice/writing/library.spec.ts) — Compara as linhas de propostas e modelos com a linha de Provas e mantém a tecla do repertório na linha do título.
         - [tabs.spec.ts](../../tests/suites/features/practice/writing/tabs.spec.ts) — Confere que a aba aberta da oficina usa a marca `--nav-current` e o texto `--text`, pelas cores computadas e pela cor predominante da captura, com e sem movimento.

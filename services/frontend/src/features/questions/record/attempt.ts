@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState } from "react";
+import { type RefObject, useCallback, useRef, useState } from "react";
 import { type Attempt, saveAttempt, setReview } from "~/features/notebook/local";
 import { grade, propositions, sum } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
@@ -9,32 +9,20 @@ import { assessment, recordedCodes, useRecorded } from "./history";
 type Result = { correct: boolean | null; value: string };
 
 export function useAttempt(q: Question) {
-  const [choice, choose] = useState("");
-  const [codes, select] = useState<string[]>([]);
-  const [self, assess] = useState("later");
+  const { recall, settle, ...answer } = useAnswer(q);
   const [review, mark] = useState(false);
-  const [result, report] = useState<Result | null>(null);
   const [error, warn] = useState("");
   const [saving, busy] = useState(false);
   const writing = useRef(false);
-  const numeric = propositions(q).length > 0;
-  const value = numeric ? String(sum(codes)).padStart(2, "0") : choice.trim();
   const title = q.topic?.name ?? `Questão ${q.number}`;
-
   const restore = useCallback(
     (record: Attempt) => {
       mark(!!record.reviewLater);
-
-      if (record.choice) {
-        choose(record.choice);
-        select(recordedCodes(q, record.choice));
-        assess(assessment(record.correct));
-        report({ value: record.choice, correct: record.correct });
-      }
+      recall(record);
     },
-    [q],
+    [recall],
   );
-  const [unavailable, setUnavailable] = useRecorded(q, restore);
+  const history = useRecorded(q, restore);
 
   async function submit() {
     if (writing.current) {
@@ -43,15 +31,16 @@ export function useAttempt(q: Question) {
 
     writing.current = true;
     busy(true);
-    const correct = grade(q, value, self);
+    const { value } = answer;
+    const correct = grade(q, value, answer.self);
 
     try {
       if (signedIn()) {
         await saveAttempt(attempt(q, value, correct, title));
       }
 
-      setUnavailable(false);
-      report({ correct, value });
+      history.setUnavailable(false);
+      settle({ correct, value });
       warn("");
     } catch {
       warn("Não foi possível registrar a resposta.");
@@ -71,22 +60,64 @@ export function useAttempt(q: Question) {
   }
 
   return {
-    choice,
-    choose,
-    codes,
-    select,
-    self,
-    assess,
+    ...answer,
     review,
     toggle,
-    result,
     error,
-    unavailable,
+    loading: history.loading,
+    unavailable: history.unavailable,
     dismissError: () => warn(""),
     saving,
+    submit,
+  };
+}
+
+function useAnswer(q: Question) {
+  const [choice, setChoice] = useState("");
+  const [codes, setCodes] = useState<string[]>([]);
+  const [self, setSelf] = useState("later");
+  const [result, report] = useState<Result | null>(null);
+  const edited = useRef(false);
+  const numeric = propositions(q).length > 0;
+  const value = numeric ? String(sum(codes)).padStart(2, "0") : choice.trim();
+
+  const recall = useCallback(
+    (record: Attempt) => {
+      if (!record.choice || edited.current) {
+        return;
+      }
+
+      setChoice(record.choice);
+      setCodes(recordedCodes(q, record.choice));
+      setSelf(assessment(record.correct));
+      report({ value: record.choice, correct: record.correct });
+    },
+    [q],
+  );
+  const settle = useCallback((next: Result) => {
+    edited.current = false;
+    report(next);
+  }, []);
+
+  return {
+    choice,
+    choose: edit(edited, setChoice),
+    codes,
+    select: edit(edited, setCodes),
+    self,
+    assess: edit(edited, setSelf),
+    result,
     numeric,
     value,
-    submit,
+    recall,
+    settle,
+  };
+}
+
+function edit<T>(edited: RefObject<boolean>, set: (next: T) => void) {
+  return (next: T) => {
+    edited.current = true;
+    set(next);
   };
 }
 

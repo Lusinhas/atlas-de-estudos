@@ -156,9 +156,11 @@ Verificação direcionada. Confira o gabarito e a numeração por caderno, a esc
 
 ## Respostas, pistas e simulados
 
-O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno, e ao reabrir a questão o motivo gravado volta marcado a partir da tentativa do caderno local. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão.
+O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno, e ao reabrir a questão o motivo gravado volta marcado a partir da tentativa do caderno local. Para quem entrou, a resposta, o motivo, a marca de revisão e a anotação esperam a primeira troca do caderno com a conta por `followRecords` (`features/notebook/records/pull.ts`), como o leitor de aulas: até lá, a questão diz “Consultando o seu caderno…”, e o registro, a marcação e a anotação ficam indisponíveis, para que um campo vazio não grave sobre o que ainda não chegou. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão.
 
 - [Leitor e dados da questão](../../services/frontend/src/features/questions/reader/)
+- [Anotações da questão](../../services/frontend/src/features/questions/notes/)
+- [Tentativa e espera pelo caderno](../../services/frontend/src/features/questions/record/history.ts)
 - [Exibição das pistas editoriais](../../services/frontend/src/features/questions/solution/guidance.tsx)
 - [Correção e registro](../../services/frontend/src/features/questions/answer/)
 - [Projeção pública](../../services/backend/src/features/bank/metadata/projection.rs)
@@ -173,6 +175,7 @@ Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do
 
 - [Pistas e motivo do erro](../../tests/suites/features/practice/question/hints.spec.ts)
 - [Foco durante a gravação](../../tests/suites/features/practice/question/saving.spec.ts)
+- [Questão num navegador novo da conta](../../tests/suites/features/practice/sync/question.spec.ts)
 - [Retomada do simulado](../../tests/suites/features/practice/simulation/resume.spec.ts)
 - [Teste de pontuação](../../services/backend/tests/catalog/scoring.rs)
 - [Revisão de gabarito](../../services/backend/tests/database/storage/grading.rs)
