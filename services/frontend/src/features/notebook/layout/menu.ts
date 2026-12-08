@@ -2,6 +2,7 @@ import type { SettingsMenu } from "~/ui/settings";
 
 const menu: SettingsMenu = {
   label: "Seu caderno",
+  placeholder: "Buscar no caderno",
   groups: [
     {
       label: "Estudo",
