@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { type Attempt, followRecords, listAttempts } from "~/features/notebook/local";
+import { type Attempt, followRecords, readAttempt } from "~/features/notebook/local";
 import { propositions } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
 import { signedIn } from "~/ui/session";
@@ -37,9 +37,7 @@ export function useRecorded(q: Question, restore: (record: Attempt) => void) {
 
 async function recorded(id: string): Promise<Recorded> {
   try {
-    const records = await listAttempts();
-
-    return { available: true, record: records.find((row) => row.questionId === id) };
+    return { available: true, record: await readAttempt(id) };
   } catch {
     return { available: false };
   }

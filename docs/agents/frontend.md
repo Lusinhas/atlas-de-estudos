@@ -564,7 +564,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/local/](../../services/frontend/src/features/notebook/local/)**
 
-- [answers.ts](../../services/frontend/src/features/notebook/local/answers.ts) — Grava tentativas, motivos de erro e decisões de revisão e monta as tentativas a partir dos registros.
+- [answers.ts](../../services/frontend/src/features/notebook/local/answers.ts) — Grava tentativas, motivos de erro e decisões de revisão, monta as tentativas a partir dos registros e lê com `readAttempt` a tentativa de uma questão pela chave.
 - [index.ts](../../services/frontend/src/features/notebook/local/index.ts) — Expõe registros, respostas, planos, notas, resumo e o dono ativo para os fluxos de estudo.
 - [notes.ts](../../services/frontend/src/features/notebook/local/notes.ts) — Consulta e grava anotações, conclusão de aulas e rascunhos de redação. `setComplete` aceita campos extras para a conclusão, como o tipo da atividade do treino em `activity`.
 - [plans.ts](../../services/frontend/src/features/notebook/local/plans.ts) — Consulta habilidades de uma questão, agenda as etapas na fila de revisão e procura outra questão do mesmo assunto.

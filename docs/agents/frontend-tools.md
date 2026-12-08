@@ -177,6 +177,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/question/](../../services/frontend/tests/question/)
 
+- [attempt.test.ts](../../services/frontend/tests/question/attempt.test.ts) — Confere que a resposta e o motivo do erro de uma questão são lidos pela chave, sem percorrer todas as respostas do caderno.
 - [group.test.ts](../../services/frontend/tests/question/group.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
 - [option.test.ts](../../services/frontend/tests/question/option.test.ts) — Confere a regra única de correção das alternativas e a mesma marcação para botão de opção, somatória e gabarito.
 

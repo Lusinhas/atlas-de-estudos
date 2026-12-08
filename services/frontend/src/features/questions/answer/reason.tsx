@@ -1,5 +1,5 @@
 import { type Dispatch, type SetStateAction, useEffect, useRef, useState } from "react";
-import { followRecords, listAttempts, saveReason } from "~/features/notebook/local";
+import { followRecords, readAttempt, saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
 import { Icon, Toast } from "~/ui/elements";
 import { signedIn } from "~/ui/session";
@@ -102,9 +102,7 @@ function useSavedReason(id: string, choose: Dispatch<SetStateAction<string>>) {
 
 async function storedReason(id: string) {
   try {
-    const rows = await listAttempts();
-
-    return rows.find((row) => row.questionId === id)?.reason ?? "";
+    return (await readAttempt(id))?.reason ?? "";
   } catch {
     return "";
   }
