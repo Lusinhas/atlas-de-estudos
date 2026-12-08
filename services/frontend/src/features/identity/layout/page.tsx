@@ -31,7 +31,7 @@ export function Identity({ url: address, data }: PageProps) {
   }
 
   if (screen === "verificar") {
-    return <Verify login={login} />;
+    return <Verify login={login} required={state.emailVerificationRequired} />;
   }
 
   if (screen === "entrar") {

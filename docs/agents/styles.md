@@ -72,7 +72,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [identity/panel/](../../services/frontend/src/styles/identity/panel/)
 
 - [index.ts](../../services/frontend/src/styles/identity/panel/index.ts) — Carrega os ícones, os estados e o desafio de segundo fator das telas de conta.
-- [notes.css](../../services/frontend/src/styles/identity/panel/notes.css) — Define a caixa de ícone das opções e janelas de conta, o estado da recuperação com título e texto, a lista numerada de próximos passos da recuperação indisponível, o andamento da verificação do link e o cabeçalho focável do desafio de segundo fator.
+- [notes.css](../../services/frontend/src/styles/identity/panel/notes.css) — Define a caixa de ícone das opções e janelas de conta, o estado da recuperação com título e texto, que na confirmação neutra põe o ícone num ladrilho alinhado ao título, a lista numerada de próximos passos da recuperação indisponível e da verificação do e-mail, o andamento da verificação do link e o cabeçalho focável do desafio de segundo fator.
 
 ### [identity/form/](../../services/frontend/src/styles/identity/form/)
 
@@ -89,7 +89,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [identity/dialog/](../../services/frontend/src/styles/identity/dialog/)
 
 - [index.ts](../../services/frontend/src/styles/identity/dialog/index.ts) — Carrega a janela de acesso depois do cartão das telas de conta, que ela reaproveita.
-- [access.css](../../services/frontend/src/styles/identity/dialog/access.css) — Trava a rolagem da página enquanto a janela de acesso está aberta e a ancora perto do topo, com até 27,5 rem, altura limitada à tela e rolagem interna, com **Fechar** no canto superior direito, o cartão sem borda nem sombra próprias, o título menor e a altura reservada ao carregamento. Esmaece o fundo ao fechar e, no celular, transforma a janela numa folha presa ao pé da tela, com os cantos de cima arredondados, que se revela de baixo para cima.
+- [access.css](../../services/frontend/src/styles/identity/dialog/access.css) — Trava a rolagem da página enquanto a janela de acesso está aberta e a ancora perto do topo, com até 27,5 rem, altura limitada à tela e rolagem interna, com **Fechar** no canto superior direito, o cartão sem borda nem sombra próprias, o título menor e a altura reservada ao carregamento. Esmaece o fundo ao fechar e, no celular, transforma a janela numa folha presa ao pé da tela, com a altura do conteúdo, sem faixa vazia, e os cantos de cima arredondados, que se revela de baixo para cima.
 
 ## [editor/](../../services/frontend/src/styles/editor/)
 

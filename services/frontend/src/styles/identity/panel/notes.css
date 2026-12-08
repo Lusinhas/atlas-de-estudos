@@ -39,6 +39,12 @@
   font-variant-numeric: tabular-nums;
 }
 
+.recovery-status:not(.notice) {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
 .recovery-status > div {
   display: grid;
   gap: var(--space-1);
@@ -81,4 +87,8 @@
   color: var(--text-soft);
   font-size: var(--size-label);
   line-height: 1.5;
+}
+
+.recovery-status > .identity-glyph + div > h2 {
+  margin-top: calc((2.25rem - 1lh) / 2);
 }

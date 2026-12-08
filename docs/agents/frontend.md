@@ -367,7 +367,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Declara os títulos das telas de conta e das quatro páginas de **Minha conta**, monta com o nome curto do site o título **Entrar no …** (`screenTitle`) e a frase de abertura da entrada (`entryLead`), que a página e a janela de acesso compartilham, e resolve a tela pelo caminho ou pelo parâmetro `conta`, levando à entrada quem abre uma página de configurações sem sessão.
 - [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
 - [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o cartão das telas públicas de conta, sem ícone, com o retorno ao início ou ao login, o título focável, a descrição e a etapa animada. O contexto `IdentityFrame` troca a moldura: na página, o cartão usa `h1`, atualiza o título da aba e leva o foco ao título quando ele muda; na janela de acesso, usa `h2` como nome da janela e dispensa o retorno ao início.
-- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Escolhe a tela pela rota: as páginas de **Minha conta** com a sessão e, no cartão de conta, o cadastro, a confirmação do e-mail, a entrada e a recuperação, com o endereço de entrada conforme a política de acesso.
+- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Escolhe a tela pela rota: as páginas de **Minha conta** com a sessão e, no cartão de conta, o cadastro, a confirmação do e-mail, que recebe a política de confirmação, a entrada e a recuperação, com o endereço de entrada conforme a política de acesso.
 
 **[features/identity/dialog/](../../services/frontend/src/features/identity/dialog/)**
 
@@ -415,10 +415,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 
 - [index.ts](../../services/frontend/src/features/identity/screen/index.ts) — Expõe os formulários de login, cadastro e verificação ao componente de página.
-- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta no cartão de conta as instruções para confirmar o e-mail, com o prazo do link, mostra o endereço informado e permite o reenvio depois do cadastro na mesma aba.
+- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta no cartão de conta as instruções para confirmar o e-mail, com o prazo do link, mostra o endereço informado e permite o reenvio depois do cadastro na mesma aba. `Instructions` orienta quem abre **Verificar e-mail** sem o link: explica sem tom de alerta como concluir o cadastro, lista os passos em **Como confirmar**, ou avisa que a instalação não pede confirmação, e oferece **Voltar para o login** como ação principal.
 - [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha, oferece **Lembrar de mim**, **Esqueci minha senha** quando a recuperação está disponível e **Criar conta** quando o cadastro está aberto, anuncia a troca de senha concluída e abre o desafio de segundo fator quando a API exige. Ao concluir, segue para o destino recebido em `target`, como o que a janela de acesso calcula, ou para o destino seguro do endereço.
-- [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Apresenta no cartão de conta o cadastro de estudante conforme a política da instalação, leva à confirmação do e-mail quando ela é exigida e mostra os avisos de cadastro fechado e recebido.
-- [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e anima o conteúdo ao passar das instruções à verificação e à confirmação do e-mail.
+- [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Apresenta no cartão de conta o cadastro de estudante conforme a política da instalação, leva à confirmação do e-mail quando ela é exigida e explica o cadastro fechado ou recebido num texto neutro com **Entrar** como ação principal.
+- [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e anima o conteúdo ao passar das instruções à verificação e à confirmação do e-mail, que fica num texto neutro com **Entrar**.
 
 **[features/identity/session/](../../services/frontend/src/features/identity/session/)**
 
@@ -469,7 +469,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [challenge.tsx](../../services/frontend/src/features/identity/verification/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
 - [methods.tsx](../../services/frontend/src/features/identity/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
 - [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a nova senha e a prova exigida na redefinição, a verificação do link em andamento e a falha que pede outra tentativa ou outro link.
-- [status.tsx](../../services/frontend/src/features/identity/verification/status.tsx) — Apresenta os avisos de confirmação, alerta e falha da recuperação com título e tom. `RecoveryUnavailable` explica, sem tom de alerta, que a instalação não envia e-mails de recuperação, lista os próximos passos em **Como voltar a entrar** e oferece **Voltar para o login** como ação principal.
+- [status.tsx](../../services/frontend/src/features/identity/verification/status.tsx) — Apresenta a confirmação da recuperação em tom neutro, com o ícone num ladrilho, e os avisos de alerta e falha com título e tom. `RecoveryUnavailable` explica, sem tom de alerta, que a instalação não envia e-mails de recuperação, lista os próximos passos em **Como voltar a entrar** e oferece **Voltar para o login** como ação principal.
 
 **[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
 

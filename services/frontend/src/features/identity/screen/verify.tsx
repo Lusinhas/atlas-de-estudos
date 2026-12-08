@@ -4,9 +4,15 @@ import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
 import { useSite } from "~/ui/brand";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { ButtonLink } from "~/ui/elements";
+import { Instructions } from "./inbox";
 
-export function Verify({ login }: { login: string }) {
+interface VerifyProps {
+  login: string;
+  required: boolean;
+}
+
+export function Verify({ login, required }: VerifyProps) {
   const [token, clear] = useFragment();
   const [confirmed, confirm] = useState(false);
   const done = !token && confirmed;
@@ -41,10 +47,7 @@ export function Verify({ login }: { login: string }) {
           </p>
         </Action>
       ) : (
-        <p className="notice">
-          <Icon name="mail" size={16} />
-          Abra o link de verificação enviado ao seu e-mail.
-        </p>
+        <Instructions login={login} required={required} />
       )}
     </IdentityPanel>
   );
@@ -54,9 +57,8 @@ function Confirmed({ login }: { login: string }) {
   const { shortName } = useSite();
 
   return (
-    <>
-      <p className="notice success" role="status">
-        <Icon name="mailed" size={16} />
+    <div className="identity-status">
+      <p className="identity-lead" role="status">
         {`Você já pode entrar no ${shortName} com seu e-mail e senha.`}
       </p>
       <div className="identity-actions">
@@ -64,6 +66,6 @@ function Confirmed({ login }: { login: string }) {
           Entrar
         </ButtonLink>
       </div>
-    </>
+    </div>
   );
 }

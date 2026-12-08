@@ -18,13 +18,21 @@ const marks: Record<Tone, string> = {
 };
 
 export function RecoveryStatus({ heading, tone, actions, children }: StatusProps) {
+  const done = tone === "success";
+
   return (
     <div className="identity-status identity-step">
       <div
-        className={`notice ${tone} recovery-status`}
-        role={tone === "success" ? "status" : "alert"}
+        className={done ? "recovery-status" : `notice ${tone} recovery-status`}
+        role={done ? "status" : "alert"}
       >
-        <Icon name={marks[tone]} size={16} />
+        {done ? (
+          <span className="identity-glyph" aria-hidden="true">
+            <Icon name={marks[tone]} size={20} />
+          </span>
+        ) : (
+          <Icon name={marks[tone]} size={16} />
+        )}
         <div>
           <h2>{heading}</h2>
           <p>{children}</p>
