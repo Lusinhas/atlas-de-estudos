@@ -1,7 +1,14 @@
+import { reloadSession } from "~/features/identity/access";
 import type { SyncState } from "~/features/notebook/database";
 import { read } from "~/features/notebook/database";
 import { account, database } from "~/features/notebook/profile";
-import { Exchange, type Phase, RemoteError, setStatus } from "~/features/notebook/sync";
+import {
+  Exchange,
+  isOwnerMismatch,
+  type Phase,
+  RemoteError,
+  setStatus,
+} from "~/features/notebook/sync";
 
 const codes: Record<string, Phase> = {
   SESSION_REQUIRED: "expired",
@@ -15,6 +22,11 @@ let again = false;
 export function plan(delay: number) {
   clearTimeout(timer);
   timer = setTimeout(() => void run(), delay);
+}
+
+export function accountChanged() {
+  setStatus({ phase: "expired" });
+  reloadSession();
 }
 
 export async function restore() {
@@ -56,7 +68,7 @@ async function exchange() {
   setStatus({ phase: "syncing" });
 
   try {
-    const changed = await locked(async () => new Exchange(await database()).run());
+    const changed = await synchronize();
 
     setStatus({ phase: "synced", lastSyncAt: new Date().toISOString() });
 
@@ -64,8 +76,19 @@ async function exchange() {
       window.dispatchEvent(new Event("atlas-notebook"));
     }
   } catch (error) {
+    if (isOwnerMismatch(error)) {
+      accountChanged();
+      return;
+    }
+
     setStatus({ phase: phase(error) });
   }
+}
+
+function synchronize() {
+  const owner = account() ?? "";
+
+  return locked(owner, async () => new Exchange(await database(), owner).run());
 }
 
 function phase(error: unknown) {
@@ -76,8 +99,8 @@ function phase(error: unknown) {
   return error instanceof TypeError || !navigator.onLine ? "offline" : "failed";
 }
 
-function locked<T>(operation: () => Promise<T>) {
-  const name = `atlas-notebook-sync-${account()}`;
+function locked<T>(owner: string, operation: () => Promise<T>) {
+  const name = `atlas-notebook-sync-${owner}`;
 
   return navigator.locks ? navigator.locks.request(name, operation) : operation();
 }

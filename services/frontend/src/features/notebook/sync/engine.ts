@@ -10,7 +10,10 @@ const batchBytes = 900_000;
 export class Exchange {
   private changed = false;
 
-  constructor(private readonly db: IDBDatabase) {}
+  constructor(
+    private readonly db: IDBDatabase,
+    private readonly owner: string,
+  ) {}
 
   async run() {
     await this.prepare();
@@ -58,7 +61,7 @@ export class Exchange {
     let cursor = (await this.sync()).cursor ?? "";
 
     while (true) {
-      const page = await pull(cursor);
+      const page = await pull(cursor, this.owner);
 
       await this.store(page, cursor);
 
@@ -97,7 +100,7 @@ export class Exchange {
     let receipt: Receipt;
 
     try {
-      receipt = await push(batch);
+      receipt = await push(batch, this.owner);
     } catch (error) {
       if (!splittable(error, batch.length)) {
         throw error;

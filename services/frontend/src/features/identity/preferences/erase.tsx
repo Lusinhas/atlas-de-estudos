@@ -1,5 +1,12 @@
 import { useId, useRef, useState } from "react";
+import { reloadSession } from "~/features/identity/access";
 import { closeModal } from "~/features/identity/controls";
+import { studentId } from "~/features/identity/session";
+import {
+  erase as eraseAccount,
+  isOwnerMismatch,
+  RemoteError,
+} from "~/features/notebook/sync";
 import { Icon } from "~/ui/elements";
 
 interface EraseProps {
@@ -101,19 +108,17 @@ export function Erase({ erased }: EraseProps) {
 }
 
 async function erase() {
-  const response = await fetch("/api/notebook", {
-    method: "DELETE",
-    credentials: "same-origin",
-    mode: "same-origin",
-    redirect: "error",
-    cache: "no-store",
-    referrerPolicy: "no-referrer",
-  });
+  try {
+    await eraseAccount(studentId() ?? "");
+  } catch (error) {
+    if (isOwnerMismatch(error)) {
+      reloadSession();
+    }
 
-  if (!response.ok) {
-    const body = await response.json().catch(() => undefined);
-    const message = body?.error?.message;
-
-    throw new Error(typeof message === "string" && message ? message : failure);
+    throw new Error(refusal(error));
   }
+}
+
+function refusal(error: unknown) {
+  return error instanceof RemoteError && error.code ? error.message : failure;
 }

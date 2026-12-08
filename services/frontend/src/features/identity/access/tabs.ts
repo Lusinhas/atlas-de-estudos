@@ -14,12 +14,12 @@ export function watchSession(privatePage: boolean) {
   const initial = revision();
   channel = openChannel(sessionKey);
   if (channel) {
-    channel.onmessage = invalidate;
+    channel.onmessage = reloadSession;
   }
 
   window.addEventListener("storage", (event) => {
     if (event.key === sessionKey) {
-      invalidate();
+      reloadSession();
     }
   });
   window.addEventListener("pageshow", (event) => {
@@ -27,7 +27,7 @@ export function watchSession(privatePage: boolean) {
       event.persisted &&
       (privatePage || initial === undefined || initial !== revision())
     ) {
-      invalidate();
+      reloadSession();
     }
   });
 }
@@ -36,7 +36,7 @@ export function openChannel(name: string) {
   return available(() => new BroadcastChannel(name));
 }
 
-function invalidate() {
+export function reloadSession() {
   if (!reloading) {
     reloading = true;
     document.documentElement.hidden = true;

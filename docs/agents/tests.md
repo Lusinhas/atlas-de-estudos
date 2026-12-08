@@ -88,7 +88,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **account/**
         - [guest.spec.ts](../../tests/suites/features/notebook/account/guest.spec.ts) — Confere a entrada renderizada no servidor para o visitante nas páginas do caderno, o retorno de Entrar, a página antiga de sincronização levando ao caderno com aviso e Estudar sem rede aberto ao visitante com o download primeiro.
         - [imports.spec.ts](../../tests/suites/features/notebook/account/imports.spec.ts) — Oferece as anotações guardadas antes da entrada, adia com Agora não, adiciona à conta e não repete a oferta.
-        - [session.spec.ts](../../tests/suites/features/notebook/account/session.spec.ts) — Leva o visitante à entrada com retorno quando a conta é exigida e esconde o caderno ao sair da conta, devolvendo-o ao entrar de novo.
+        - [session.spec.ts](../../tests/suites/features/notebook/account/session.spec.ts) — Leva o visitante à entrada com retorno quando a conta é exigida, esconde o caderno ao sair da conta, devolvendo-o ao entrar de novo, e recarrega com a nova conta a aba que guardou sem rede uma anotação da conta anterior, sem enviar nem receber registros pela sessão nova e com a conta esperada no socket.
         - [site.ts](../../tests/suites/features/notebook/account/site.ts) — Sobe uma instalação com catálogo, cria estudantes com sessão no D1 local, entrega o cookie ao navegador e grava registros no IndexedDB da conta ou do visitante.
       - **layout/**
         - [menu.spec.ts](../../tests/suites/features/notebook/layout/menu.spec.ts) — Confere o menu de configurações do caderno em cada área, com Voltar ao Atlas e a página aberta, o estado e a exclusão do caderno em Sincronização e a abertura do conteúdo por toda a linha com Remover separado.
@@ -146,7 +146,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **profile/**
 
       - [appearance.spec.ts](../../tests/suites/features/profile/appearance.spec.ts) — Troca o tema em **Aparência** pelo grupo de rádios, confere o cookie e a escolha depois de recarregar, volta a **Sistema** e pausa e retoma as animações sem mudar a largura do botão.
-      - [notebook.spec.ts](../../tests/suites/features/profile/notebook.spec.ts) — Confere que **Apagar meu caderno** começa em **Cancelar**, fecha com Escape sem chamar a API e envia `DELETE /api/notebook` ao confirmar, que uma recusa fica na própria janela e que as páginas da conta não mencionam o cofre.
+      - [notebook.spec.ts](../../tests/suites/features/profile/notebook.spec.ts) — Confere que **Apagar meu caderno** começa em **Cancelar**, fecha com Escape sem chamar a API e envia `DELETE /api/notebook` com a conta da página em `X-Atlas-Student` ao confirmar, que uma recusa fica na própria janela, que `OWNER_MISMATCH` recarrega a página e que as páginas da conta não mencionam o cofre.
       - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Confere a persistência e a remoção do nome de usuário no **Perfil**, o aviso de erro da troca de senha visível sobre a janela de configuração e a expansão dos formulários do **Perfil** e de **Segurança** pelo teclado com as duas preferências de movimento.
 
     - **recovery/**

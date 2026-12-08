@@ -1,7 +1,10 @@
+import { currentStudent } from "~/features/notebook/owner";
 import { account } from "~/features/notebook/profile";
 import { readStatus, setStatus, watchStatus } from "~/features/notebook/sync";
-import { plan, restore } from "./schedule";
+import { accountChanged, plan, restore } from "./schedule";
 import { Live } from "./socket";
+
+export { accountChanged } from "./schedule";
 
 const polling = 10_000;
 const safety = 6;
@@ -11,16 +14,17 @@ let open = false;
 let ticks = 0;
 
 export function startSync() {
-  if (live || !account() || typeof document.addEventListener !== "function") {
+  const owner = account();
+
+  if (live || !owner || typeof document.addEventListener !== "function") {
     return;
   }
 
   live = new Live(
+    owner,
     () => plan(0),
-    (state) => {
-      open = state;
-      setStatus({ live: state });
-    },
+    report,
+    () => confirmOwner(owner),
   );
   window.addEventListener("online", wake);
   window.addEventListener("offline", () => setStatus({ phase: "offline" }));
@@ -38,6 +42,27 @@ export function scheduleSync(delay = 400) {
   if (live) {
     plan(delay);
   }
+}
+
+function report(state: boolean) {
+  open = state;
+  setStatus({ live: state });
+}
+
+async function confirmOwner(owner: string) {
+  const current = await currentStudent();
+
+  if (current === undefined || current === owner) {
+    return true;
+  }
+
+  if (current) {
+    accountChanged();
+  } else {
+    setStatus({ phase: "expired" });
+  }
+
+  return false;
 }
 
 function wake() {

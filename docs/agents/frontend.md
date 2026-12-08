@@ -319,10 +319,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/identity/access/](../../services/frontend/src/features/identity/access/)**
 
-- [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
+- [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação, sincronização do estado de acesso entre abas e a recarga da aba quando a conta muda.
 - [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão, confere em todos os modos o dono das leituras sem rede do aparelho, liga a janela de acesso para quem não entrou e, no modo privado, esconde a página ao sair.
 - [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
-- [tabs.ts](../../services/frontend/src/features/identity/access/tabs.ts) — Comunica a troca de sessão entre abas, invalida páginas restauradas após a troca e abre canais de atualização quando o navegador os permite.
+- [tabs.ts](../../services/frontend/src/features/identity/access/tabs.ts) — Comunica a troca de sessão entre abas, esconde e recarrega uma única vez a aba que ficou com a sessão anterior, inclusive páginas restauradas, e abre canais de atualização quando o navegador os permite.
 
 **[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
 
@@ -359,7 +359,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/identity/preferences/index.ts) — Expõe as páginas **Aparência** e **Caderno** de Minha conta.
 - [appearance.tsx](../../services/frontend/src/features/identity/preferences/appearance.tsx) — Apresenta a página **Aparência** com o grupo de rádios **Tema da interface**, em controle segmentado com **Claro**, **Escuro** e **Sistema**, e o botão **Pausar animações**, que troca o rótulo para **Retomar animações**. Os dois controles usam os mesmos ganchos do painel de aparência do cabeçalho.
 - [notebook.tsx](../../services/frontend/src/features/identity/preferences/notebook.tsx) — Apresenta a página **Caderno** com **Abrir meu caderno** e a linha perigosa **Apagar meu caderno**, e anuncia a exclusão concluída.
-- [erase.tsx](../../services/frontend/src/features/identity/preferences/erase.tsx) — Confirma **Apagar meu caderno** numa janela que começa em **Cancelar**, envia `DELETE /api/notebook`, ignora Escape enquanto a exclusão aguarda, mostra a recusa na própria janela e fecha com a animação de saída.
+- [erase.tsx](../../services/frontend/src/features/identity/preferences/erase.tsx) — Confirma **Apagar meu caderno** numa janela que começa em **Cancelar**, envia `DELETE /api/notebook` pelo cliente do caderno, com a conta da página em `X-Atlas-Student`, recarrega a aba quando a API responde `OWNER_MISMATCH`, ignora Escape enquanto a exclusão aguarda, mostra a recusa na própria janela e fecha com a animação de saída.
 
 **[features/identity/settings/](../../services/frontend/src/features/identity/settings/)**
 
@@ -498,10 +498,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/live/](../../services/frontend/src/features/notebook/live/)**
 
-- [index.ts](../../services/frontend/src/features/notebook/live/index.ts) — Liga a sincronização ao abrir o caderno da conta, agenda o envio depois das gravações e alterna socket, consulta a cada 10 s, rede e visibilidade.
+- [index.ts](../../services/frontend/src/features/notebook/live/index.ts) — Liga a sincronização ao abrir o caderno da conta, prende o socket à conta da página, agenda o envio depois das gravações, alterna socket, consulta a cada 10 s, rede e visibilidade e, antes de reconectar o socket, confere a sessão: outra conta recarrega a aba e a falta de sessão vira **Entre de novo para sincronizar**.
 - [label.ts](../../services/frontend/src/features/notebook/live/label.ts) — Traduz a fase da sincronização em ícone e texto e marca os estados que pedem atenção.
-- [schedule.ts](../../services/frontend/src/features/notebook/live/schedule.ts) — Executa uma troca por vez com trava entre abas, traduz as falhas em estados e avisa as telas quando algo chegou.
-- [socket.ts](../../services/frontend/src/features/notebook/live/socket.ts) — Mantém o WebSocket de `/api/notebook/live` com o id do cliente, batimento, espera exponencial com variação e parada ao fim da sessão.
+- [schedule.ts](../../services/frontend/src/features/notebook/live/schedule.ts) — Executa uma troca por vez com trava entre abas, presa à conta que a aba conhecia no início, traduz as falhas em estados, avisa as telas quando algo chegou e, diante de `OWNER_MISMATCH`, encerra a sincronização e recarrega a aba.
+- [socket.ts](../../services/frontend/src/features/notebook/live/socket.ts) — Mantém o WebSocket de `/api/notebook/live` com o id do cliente e a conta esperada em `student`, batimento, espera exponencial com variação, conferência da sessão antes de cada reconexão e parada única ao fim da sessão.
 - [status.tsx](../../services/frontend/src/features/notebook/live/status.tsx) — Mostra o aviso da sincronização só quando ela pede atenção e o estado completo na página Sincronização.
 
 **[features/notebook/local/](../../services/frontend/src/features/notebook/local/)**
@@ -523,10 +523,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/owner/](../../services/frontend/src/features/notebook/owner/)**
 
 - [guard.ts](../../services/frontend/src/features/notebook/owner/guard.ts) — Compara a sessão de cada página servida com o dono das leituras do aparelho, apaga as leituras das outras contas e, quando a conta sai ou muda, o leitor e seus caches, e recarrega as abas que ficaram com a conta anterior.
-- [index.ts](../../services/frontend/src/features/notebook/owner/index.ts) — Expõe a guarda, a limpeza, o registro do dono e a sessão do leitor.
+- [index.ts](../../services/frontend/src/features/notebook/owner/index.ts) — Expõe a guarda, a limpeza, o registro do dono, a sessão do leitor e a consulta da conta da sessão.
 - [purge.ts](../../services/frontend/src/features/notebook/owner/purge.ts) — Retira o Service Worker do leitor e seus caches e apaga as bibliotecas e as marcas de download das outras contas.
 - [record.ts](../../services/frontend/src/features/notebook/owner/record.ts) — Guarda no aparelho a última sessão confirmada pelo servidor, com cópia em memória quando o armazenamento falha.
-- [resolve.ts](../../services/frontend/src/features/notebook/owner/resolve.ts) — Resolve a sessão do leitor pela API quando há rede e, sem rede, pelo dono registrado, e a aplica à página.
+- [resolve.ts](../../services/frontend/src/features/notebook/owner/resolve.ts) — Resolve a sessão do leitor pela API quando há rede e, sem rede, pelo dono registrado, e a aplica à página, e informa a conta atual da sessão, vazia sem sessão e ausente sem resposta.
 
 **[features/notebook/profile/](../../services/frontend/src/features/notebook/profile/)**
 
@@ -560,7 +560,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/settings/](../../services/frontend/src/features/notebook/settings/)**
 
-- [erase.ts](../../services/frontend/src/features/notebook/settings/erase.ts) — Apaga a cópia do aparelho e o ponto de sincronização e pede à API a exclusão do caderno da conta.
+- [erase.ts](../../services/frontend/src/features/notebook/settings/erase.ts) — Apaga a cópia do aparelho e o ponto de sincronização e pede à API a exclusão do caderno da conta da página, recarregando a aba quando a sessão já é de outra conta.
 - [index.ts](../../services/frontend/src/features/notebook/settings/index.ts) — Expõe a página Sincronização e a exclusão do caderno.
 - [page.tsx](../../services/frontend/src/features/notebook/settings/page.tsx) — Mostra o estado da sincronização com **Sincronizar agora** e **Apagar meu caderno** com confirmação em linhas de configuração.
 
@@ -574,8 +574,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/sync/](../../services/frontend/src/features/notebook/sync/)**
 
-- [client.ts](../../services/frontend/src/features/notebook/sync/client.ts) — Chama `/api/notebook/changes` e `/api/notebook` com o id do cliente e converte os registros para ids `coleção:registro`.
-- [engine.ts](../../services/frontend/src/features/notebook/sync/engine.ts) — Recebe as páginas pelo cursor, envia os registros pendentes em lotes de até 100 e 1 MiB e divide o lote grande demais.
+- [client.ts](../../services/frontend/src/features/notebook/sync/client.ts) — Chama `/api/notebook/changes` e `/api/notebook` com o id do cliente e a conta esperada em `X-Atlas-Student`, reconhece a recusa `OWNER_MISMATCH` e converte os registros para ids `coleção:registro`.
+- [engine.ts](../../services/frontend/src/features/notebook/sync/engine.ts) — Troca as mudanças em nome da conta dona da cópia local, recebe as páginas pelo cursor, envia os registros pendentes em lotes de até 100 e 1 MiB e divide o lote grande demais.
 - [index.ts](../../services/frontend/src/features/notebook/sync/index.ts) — Expõe a troca, o cliente e o estado da sincronização.
 - [merge.ts](../../services/frontend/src/features/notebook/sync/merge.ts) — Concilia registros recebidos, guarda como cópia a versão local divergente e marca os envios confirmados.
 - [status.ts](../../services/frontend/src/features/notebook/sync/status.ts) — Mantém o estado da sincronização para os componentes e para o socket, marca a troca demorada depois de 800 ms e leva o mesmo texto à nota do menu da conta.

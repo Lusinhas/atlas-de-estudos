@@ -1,4 +1,4 @@
-export { clientId, erase, RemoteError } from "./client";
+export { clientId, erase, isOwnerMismatch, RemoteError } from "./client";
 export { Exchange } from "./engine";
 export {
   type Phase,

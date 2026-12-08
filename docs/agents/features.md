@@ -256,10 +256,13 @@ Depois de gravar, o Worker avisa a sala da conta, um Durable Object que mantém 
 - [Troca com a API no navegador](../../services/frontend/src/features/notebook/sync/)
 - [Socket, consulta e fila no navegador](../../services/frontend/src/features/notebook/live/)
 
-Para fechar a janela de uma troca de conta, a aba envia em `X-Atlas-Student` o `id` da sessão que conhece, e a conexão em tempo real envia o mesmo valor no parâmetro `student`, porque o navegador não põe cabeçalhos próprios no WebSocket. O backend compara o valor com a sessão e responde `409 OWNER_MISMATCH` antes de ler, gravar ou chamar a sala. A recusa do WebSocket chega ao navegador como uma conexão que não abriu, então a aba deve consultar a sessão de novo antes de reconectar. As rotas, o cabeçalho e o parâmetro ficam fora do OpenAPI distribuído.
+Para fechar a janela de uma troca de conta, a aba envia em `X-Atlas-Student` o `id` da sessão que conhece, e a conexão em tempo real envia o mesmo valor no parâmetro `student`, porque o navegador não põe cabeçalhos próprios no WebSocket. O backend compara o valor com a sessão e responde `409 OWNER_MISMATCH` antes de ler, gravar ou chamar a sala. A recusa do WebSocket chega ao navegador como uma conexão que não abriu, então a aba consulta a sessão de novo antes de reconectar. No site, o cliente do caderno envia a conta da página nas trocas e nas duas exclusões, e o socket a leva em `student`. Uma recusa `OWNER_MISMATCH` ou uma sessão de outra conta encerra a sincronização, fecha o socket e recarrega a aba, pelo mesmo caminho da troca de conta entre abas. As rotas, o cabeçalho e o parâmetro ficam fora do OpenAPI distribuído.
 
 - [Conferência da conta esperada](../../services/backend/src/features/notebook/sync/mod.rs)
 - [Abertura da conexão em tempo real](../../services/backend/src/features/notebook/live/socket.rs)
+- [Conta esperada no navegador](../../services/frontend/src/features/notebook/live/)
+- [Cabeçalho e endereço no cliente](../../services/frontend/tests/notebook/live/socket.test.ts)
+- [Aba com a conta anterior](../../tests/suites/features/notebook/account/session.spec.ts)
 
 Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamento entre contas, os conflitos, os limites, a exclusão do caderno e o aviso entre duas abas da mesma conta.
 

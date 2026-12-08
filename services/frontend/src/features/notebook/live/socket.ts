@@ -14,8 +14,10 @@ export class Live {
   private stopped = false;
 
   constructor(
+    private readonly owner: string,
     private readonly changed: () => void,
     private readonly report: (open: boolean) => void,
+    private readonly verify: () => Promise<boolean>,
   ) {}
 
   connect() {
@@ -25,7 +27,7 @@ export class Live {
 
     clearTimeout(this.retry);
 
-    const socket = new WebSocket(address());
+    const socket = new WebSocket(liveAddress(location.href, this.owner));
 
     this.socket = socket;
     socket.onopen = () => this.opened();
@@ -45,6 +47,10 @@ export class Live {
   }
 
   stop() {
+    if (this.stopped) {
+      return;
+    }
+
     this.stopped = true;
     this.pause();
   }
@@ -88,9 +94,15 @@ export class Live {
 
     this.attempts += 1;
     this.retry = setTimeout(
-      () => this.connect(),
+      () => void this.resume(),
       span / 2 + (Math.random() * span) / 2,
     );
+  }
+
+  private async resume() {
+    if (await this.verify()) {
+      this.connect();
+    }
   }
 
   private pulse() {
@@ -106,11 +118,12 @@ export class Live {
   }
 }
 
-function address() {
-  const url = new URL("/api/notebook/live", location.href);
+export function liveAddress(page: string, owner: string) {
+  const url = new URL("/api/notebook/live", page);
 
   url.protocol = url.protocol === "https:" ? "wss:" : "ws:";
   url.searchParams.set("client", clientId());
+  url.searchParams.set("student", owner);
 
   return url;
 }

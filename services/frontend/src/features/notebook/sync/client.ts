@@ -27,6 +27,9 @@ export interface Receipt {
   conflicts: Remote[];
 }
 
+const ownerHeader = "x-atlas-student";
+const ownerMismatch = "OWNER_MISMATCH";
+
 let client = "";
 
 export function clientId() {
@@ -45,26 +48,32 @@ export class RemoteError extends Error {
   }
 }
 
-export function pull(cursor: string) {
+export function isOwnerMismatch(error: unknown) {
+  return error instanceof RemoteError && error.code === ownerMismatch;
+}
+
+export function pull(cursor: string, owner: string) {
   const query = new URLSearchParams({ limit: "100" });
 
   if (cursor) {
     query.set("cursor", cursor);
   }
 
-  return request<Page>(`changes?${query}`, "GET");
+  return request<Page>(`changes?${query}`, "GET", owner);
 }
 
-export function push(rows: Entry[]) {
+export function push(rows: Entry[], owner: string) {
   const query = new URLSearchParams({ client: clientId() });
 
-  return request<Receipt>(`changes?${query}`, "POST", {
+  return request<Receipt>(`changes?${query}`, "POST", owner, {
     records: rows.map(outgoing),
   });
 }
 
-export function erase() {
-  return request<unknown>(`?${new URLSearchParams({ client: clientId() })}`, "DELETE");
+export function erase(owner: string) {
+  const query = new URLSearchParams({ client: clientId() });
+
+  return request<unknown>(`?${query}`, "DELETE", owner);
 }
 
 export function remoteId(row: Pick<Entry, "collection" | "recordId">) {
@@ -105,7 +114,7 @@ function iso(value: number) {
   return new Date(value < 1e12 ? value * 1000 : value).toISOString();
 }
 
-async function request<T>(path: string, method: string, body?: unknown) {
+async function request<T>(path: string, method: string, owner: string, body?: unknown) {
   const separator = !path || path.startsWith("?") ? "" : "/";
   const response = await fetch(`/api/notebook${separator}${path}`, {
     method,
@@ -114,7 +123,7 @@ async function request<T>(path: string, method: string, body?: unknown) {
     redirect: "error",
     cache: "no-store",
     referrerPolicy: "no-referrer",
-    headers: { "content-type": "application/json" },
+    headers: { "content-type": "application/json", [ownerHeader]: owner },
     body: body === undefined ? undefined : JSON.stringify(body),
   });
   const result = await response.json().catch(() => null);

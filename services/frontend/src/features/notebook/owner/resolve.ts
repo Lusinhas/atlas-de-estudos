@@ -12,6 +12,10 @@ export function resolveReader() {
   return resolving;
 }
 
+export async function currentStudent() {
+  return (await probe())?.id;
+}
+
 async function resolve() {
   const live = await probe();
 
