@@ -9,13 +9,13 @@ import {
   SiteSections,
   Students,
 } from "~/features/admin";
-import { Account, Login } from "~/features/identity/staff";
 import { RecordForm } from "~/features/editor/detail";
 import { Hints } from "~/features/editor/hints";
 import { Overview } from "~/features/editor/overview";
 import { Catalog } from "~/features/editor/records";
 import { type EditorState, resources } from "~/features/editor/session";
 import { Utilities } from "~/features/editor/utilities";
+import { Account, Login } from "~/features/identity/staff";
 import { Shell } from "./shell";
 
 type View = (state: EditorState, token: string) => ReactElement | null;

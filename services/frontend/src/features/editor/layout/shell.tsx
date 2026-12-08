@@ -1,8 +1,8 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef } from "react";
-import { watchTeamSignOut } from "~/features/identity/staff";
 import { CreateMenu } from "~/features/editor/overview/create";
 import type { EditorState } from "~/features/editor/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
+import { watchTeamSignOut } from "~/features/identity/staff";
 import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { paintTabs } from "~/ui/marks";
