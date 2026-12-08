@@ -163,7 +163,7 @@ test("o formulário mostra a pergunta salva com a letra e a correta marcada", ()
   const html = renderToStaticMarkup(createElement(CheckField, { value: check }));
 
   expect(html).toContain('<fieldset name="check" tabindex="-1"');
-  expect(html).toContain("<legend>Pergunta rápida</legend>");
+  expect(html).toContain('<legend class="visually-hidden">Pergunta rápida</legend>');
   expect(html).toContain(
     'name="check-A" rows="1" maxLength="200" placeholder="Opcional">15 m',
   );

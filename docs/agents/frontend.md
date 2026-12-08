@@ -137,7 +137,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/check/](../../services/frontend/src/features/editor/check/)**
 
-- [field.tsx](../../services/frontend/src/features/editor/check/field.tsx) — Apresenta a seção **Pergunta rápida** da aula com o enunciado, as alternativas em linhas com a letra e **Correta**, a explicação e o problema da gravação.
+- [field.tsx](../../services/frontend/src/features/editor/check/field.tsx) — Apresenta a seção **Pergunta rápida** da aula, com a legenda só para leitores de tela, porque o título da seção já a nomeia, o enunciado, as alternativas em linhas com a letra e **Correta**, a explicação e o problema da gravação.
 - [index.ts](../../services/frontend/src/features/editor/check/index.ts) — Expõe a seção, a leitura e a validação da pergunta rápida do editor.
 - [values.ts](../../services/frontend/src/features/editor/check/values.ts) — Converte o formulário na pergunta rápida com alternativas `{letter, content}`, remove a pergunta vazia, recusa letras puladas, correta vazia e textos acima dos limites e resume a versão atual nos conflitos.
 
@@ -153,7 +153,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/editor/detail/index.ts) — Expõe o formulário de cadastro e alteração de registros, as seções de campos e a localização dos erros da API.
 - [form.tsx](../../services/frontend/src/features/editor/detail/form.tsx) — Monta o formulário de cadastro ou alteração com as seções de campos, a família do registro e a coluna de situação e ações, preenche num registro novo o vínculo recebido no endereço, envia os campos ao recurso correto e abre o registro criado. Leva o foco ao campo recusado, mostra a exclusão recusada junto da ação e, ao adotar a versão remota, conserva a prévia de uma imagem de ícone recém-enviada.
-- [fields.tsx](../../services/frontend/src/features/editor/detail/fields.tsx) — Distribui os campos visíveis do recurso em seções rotuladas, cada uma com a grade de campos numa caixa, como **Identificação**, **Texto da questão**, **Respostas**, **Pergunta rápida** e **Ícone**, com o seletor de ícone, a seção da pergunta rápida da aula, os campos obrigatórios, o erro de cada campo e as dicas do identificador, que fica somente para leitura na categoria já criada, e da categoria ou disciplina que ainda falta cadastrar.
+- [fields.tsx](../../services/frontend/src/features/editor/detail/fields.tsx) — Distribui os campos visíveis do recurso em seções rotuladas, cada uma com a grade de campos numa caixa, nas linhas e larguras definidas em `grid`, como **Identificação**, **Texto da questão**, **Respostas**, **Pergunta rápida** e **Ícone**, com o seletor de ícone, a seção da pergunta rápida da aula, os campos obrigatórios, o erro de cada campo e as dicas do identificador, que fica somente para leitura na categoria já criada, e da categoria ou disciplina que ainda falta cadastrar.
 - [family.tsx](../../services/frontend/src/features/editor/detail/family.tsx) — Consulta as disciplinas de uma categoria ou as etapas de uma disciplina e as lista no registro em **Disciplinas desta categoria** ou **Etapas desta disciplina**, com a contagem de etapas ou aulas de cada uma, o estado vazio e o atalho que abre o novo registro com o vínculo preenchido por `?categoria=` ou `?disciplina=`.
 - [problems.ts](../../services/frontend/src/features/editor/detail/problems.ts) — Associa as mensagens de recusa da API ao identificador, à categoria, à disciplina, ao ícone ou à pergunta rápida, usa a ação de exclusão como destino das recusas de exclusão e guarda o erro da última tentativa, levando o foco ao campo recusado.
 
@@ -165,10 +165,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/fields/](../../services/frontend/src/features/editor/fields/)**
 
 - [index.ts](../../services/frontend/src/features/editor/fields/index.ts) — Reúne o campo editorial, o esquema dos tipos de material e os conversores de valores do formulário.
-- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de cada campo, preenche o valor inicial e a dica recebida, marca o erro e oferece sugestões aos vínculos, com uma dica que nomeia o registro vinculado. As etapas sugeridas trazem o nome da disciplina, e as provas, a instituição e o ano.
-- [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara rótulos, rótulos próprios de cada recurso, campos por recurso, inclusive a pergunta rápida das aulas, e os obrigatórios das categorias, disciplinas e etapas, tipos de entrada, inclusive a descrição em texto simples, e a largura de cada campo na grade.
+- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de cada campo, com a largura recebida da grade, preenche o valor inicial e a dica recebida, marca o erro, entrega os vínculos de prova, etapa e instituição ao campo de `relation` e abre o teclado numérico nos campos de número.
+- [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara rótulos, rótulos próprios de cada recurso, campos por recurso, inclusive a pergunta rápida das aulas, e os obrigatórios das categorias, disciplinas e etapas, e tipos de entrada, inclusive a descrição em texto simples.
 - [blocks.ts](../../services/frontend/src/features/editor/fields/blocks.ts) — Converte blocos de parágrafo em texto e reúne as alternativas de A a E.
 - [values.ts](../../services/frontend/src/features/editor/fields/values.ts) — Compara o formulário com a versão-base e envia apenas os campos, alternativas, publicações, ícones e a pergunta rápida alterados.
+
+**[features/editor/grid/](../../services/frontend/src/features/editor/grid/)**
+
+- [index.ts](../../services/frontend/src/features/editor/grid/index.ts) — Expõe a disposição dos campos de cada recurso e a largura de cada campo na grade.
+- [rows.ts](../../services/frontend/src/features/editor/grid/rows.ts) — Declara as seções e as linhas de campos de cada recurso, como **Etapa vinculada** ao lado de **Identificador na URL** nas aulas, e calcula a largura de cada campo pela composição da linha: um campo ocupa a linha toda, dois dividem as seis colunas ao meio ou em quatro e duas quando um deles é número, ano ou posição, e três ficam com duas colunas cada, para que todas as linhas terminem na mesma borda.
 
 **[features/editor/hints/](../../services/frontend/src/features/editor/hints/)**
 
@@ -227,6 +232,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [table.tsx](../../services/frontend/src/features/editor/records/table.tsx) — Desenha a tabela densa da coleção: o registro na primeira coluna, com miniatura, link e detalhe; as colunas próprias da coleção, com a situação em marca neutra, atalhos e travessão nos valores ausentes; e as ações da linha, que terminam no sinal **Editar**, um botão pequeno e discreto com o ícone de edição, oculto aos leitores de tela porque o link da linha já leva ao registro.
 - [columns.ts](../../services/frontend/src/features/editor/records/columns.ts) — Declara o título da primeira coluna e as colunas de cada coleção, como ícone, contagens, categoria, disciplina, formato, com os nomes editoriais dos formatos de aula e de questão, como **Aula**, situação, prova e instituição, com as contagens de disciplinas e etapas que levam à família no registro, e as ações **Nova disciplina** e **Nova etapa**, que abrem o novo registro com o vínculo preenchido.
 - [display.ts](../../services/frontend/src/features/editor/records/display.ts) — Prepara o título, o detalhe e a miniatura de cada registro, com o trecho do enunciado nas questões e o identificador nas coleções de estrutura, além do título do registro aberto, da sigla da instituição e da conversão de valores em texto.
+
+**[features/editor/relation/](../../services/frontend/src/features/editor/relation/)**
+
+- [index.ts](../../services/frontend/src/features/editor/relation/index.ts) — Expõe o campo de vínculo e as sugestões nomeadas.
+- [field.tsx](../../services/frontend/src/features/editor/relation/field.tsx) — Mostra no campo de vínculo o nome do registro, sugere os registros pelo nome com o identificador como texto secundário, grava o identificador num campo oculto e põe o identificador do registro escolhido na dica.
+- [options.ts](../../services/frontend/src/features/editor/relation/options.ts) — Nomeia cada sugestão, com a disciplina nas etapas e a instituição e o ano nas provas, acrescenta o identificador aos nomes repetidos e traduz o texto digitado no identificador, aceitando também um identificador colado ou fora das sugestões.
 
 **[features/editor/revision/](../../services/frontend/src/features/editor/revision/)**
 

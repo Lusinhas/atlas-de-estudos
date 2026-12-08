@@ -68,12 +68,6 @@ const renamed: Record<string, Partial<Record<FieldName, string>>> = {
   modules: { title: "Nome da etapa" },
 };
 
-const spans: Record<string, readonly FieldName[]> = {
-  "span-2": ["number", "year", "position"],
-  "span-4": ["examId", "moduleId", "courseId", "area"],
-  wide: ["title", "subtitle", "name", "theme", "alt", "caption", "credit", "sourceUrl"],
-};
-
 const rows: Partial<Record<FieldName, number>> = {
   statement: 6,
   context: 5,
@@ -102,14 +96,6 @@ export function inputType(name: FieldName) {
     default:
       return "text";
   }
-}
-
-export function fieldSpan(name: FieldName) {
-  if (["textarea", "memo"].includes(inputType(name))) {
-    return "wide";
-  }
-
-  return Object.keys(spans).find((span) => spans[span].includes(name));
 }
 
 export function fieldRows(name: FieldName) {

@@ -78,7 +78,10 @@ test("a etapa escolhe a disciplina e a aula mostra a disciplina de cada etapa", 
   );
   expect(course).toContain('<option value="d1">Química</option>');
   expect(lesson).toContain(">Etapa vinculada</label>");
-  expect(lesson).toContain('<option value="m1">Misturas · Química</option>');
+  expect(lesson).toContain('value="Misturas · Química"/>');
+  expect(lesson).toContain('<input type="hidden" name="moduleId" value="m1"/>');
+  expect(lesson).toContain('<option value="Misturas · Química" label="m1"></option>');
+  expect(lesson).toContain("Identificador: m1");
 });
 
 test("o identificador da categoria fica somente para leitura depois da criação", () => {

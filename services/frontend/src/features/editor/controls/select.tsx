@@ -1,6 +1,6 @@
 import { useId } from "react";
 import { display } from "~/features/editor/fields/blocks";
-import { type FieldName, fieldSpan } from "~/features/editor/fields/schema";
+import type { FieldName } from "~/features/editor/fields/schema";
 import type { Row } from "~/features/editor/session/state";
 import { roles, type StudentRole } from "~/features/identity/session";
 import { Control, described, type Wrapper } from "./field";
@@ -15,11 +15,11 @@ interface SelectProps extends Wrapper {
 }
 
 export function Select(props: SelectProps) {
-  const { id, label, name, entries, value, required, hint, problem } = props;
+  const { id, label, name, entries, value, required, hint, problem, span } = props;
   const selected = name === "publication" ? "" : display(value);
   const known = !selected || entries.some(([key]) => key === selected);
   const options = known ? entries : [...entries, [selected, selected] as Entry];
-  const wrapper = { id, label, hint, problem, span: fieldSpan(name) };
+  const wrapper = { id, label, hint, problem, span };
 
   return (
     <Control {...wrapper}>

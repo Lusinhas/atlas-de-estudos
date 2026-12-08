@@ -50,8 +50,8 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   });
 
   await open(page, site, "/admin/aulas/novo");
-  const options = page.locator(`datalist option[value="${stage}"]`);
-  await expect(options).toHaveText("Misturas · Química");
+  const options = page.locator(`datalist option[label="${stage}"]`);
+  await expect(options).toHaveAttribute("value", "Misturas · Química");
 
   await open(page, site, "/aulas");
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });

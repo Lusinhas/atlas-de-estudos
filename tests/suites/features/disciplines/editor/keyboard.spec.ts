@@ -16,7 +16,7 @@ test("as setas escolhem o ícone, o foco aparece e a escolha é gravada", async 
   await open(page, site, "/admin/categorias/novo");
   await page.getByLabel("Nome da categoria").fill("Ciências Humanas");
   await page.getByLabel("Identificador na URL").fill("humanas");
-  await page.getByLabel("Posição na lista").focus();
+  await page.getByLabel("Descrição", { exact: true }).focus();
   await page.keyboard.press("Tab");
   const none = radio(page, "Sem ícone");
   await expect(none).toBeFocused();

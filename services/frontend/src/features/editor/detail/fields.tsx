@@ -1,5 +1,6 @@
 import { CheckField } from "~/features/editor/check";
 import { type FieldName, Input, requiredFields } from "~/features/editor/fields";
+import { layoutOf, spanOf } from "~/features/editor/grid";
 import { IconPicker } from "~/features/editor/icons";
 import { type EditorState, type Row, resources } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
@@ -12,33 +13,7 @@ interface FieldsProps {
   problem?: Problem;
 }
 
-type Group = readonly [string, readonly FieldName[]];
-
-const identity = "Identificação";
-const groups: Record<string, readonly Group[]> = {
-  questions: [
-    [identity, ["examId", "number", "code", "kind"]],
-    ["Texto da questão", ["statement", "context"]],
-    ["Respostas", ["choices", "answer"]],
-  ],
-  lessons: [
-    [identity, ["moduleId", "slug", "title", "subtitle"]],
-    ["Texto da aula", ["content"]],
-    ["Pergunta rápida", ["check"]],
-  ],
-  essays: [
-    [identity, ["title", "slug", "year", "institutionId"]],
-    ["Proposta", ["theme", "context", "sourceUrl"]],
-  ],
-  areas: [
-    [identity, ["name", "slug", "description", "position"]],
-    ["Ícone", ["icon"]],
-  ],
-  courses: [
-    [identity, ["title", "slug", "area", "description", "position"]],
-    ["Ícone", ["icon"]],
-  ],
-};
+type FieldProps = Omit<FieldsProps, "fields"> & { name: FieldName; span?: string };
 
 const structure = new Set(["areas", "courses", "modules"]);
 const missing: Partial<Record<FieldName, string>> = {
@@ -48,31 +23,27 @@ const missing: Partial<Record<FieldName, string>> = {
 
 export function Fields({ state, fields, draft, problem }: FieldsProps) {
   const resource = resources[state.section]?.[0] ?? "";
-  const visible: readonly FieldName[] = fields.filter((key) => key !== "publication");
-  const sections = groups[resource] ?? [[identity, visible] as const];
+  const visible = fields.filter((key) => key !== "publication");
+  const shared = { state, draft, problem };
 
-  return sections.map(([title, keys]) => (
+  return layoutOf(resource, visible).map(([title, lines]) => (
     <ContentSection key={title} rows title={title}>
       <div className="field-grid editor-fields">
-        {keys
-          .filter((key) => visible.includes(key))
-          .map((key) => (
-            <Field key={key} name={key} state={state} draft={draft} problem={problem} />
-          ))}
+        {lines.flatMap((line) =>
+          line.map((key) => (
+            <Field key={key} name={key} span={spanOf(line, key)} {...shared} />
+          )),
+        )}
       </div>
     </ContentSection>
   ));
 }
 
-function Field(props: Omit<FieldsProps, "fields"> & { name: FieldName }) {
+function Field(props: FieldProps) {
   const { name, state, draft, problem } = props;
   const resource = resources[state.section]?.[0] ?? "";
   const locked = resource === "areas" && !!state.item;
   const message = problem?.field === name ? problem.message : undefined;
-
-  if (name === "answer") {
-    return null;
-  }
 
   if (name === "check") {
     return <CheckField value={draft?.check} problem={message} />;
@@ -97,6 +68,7 @@ function Field(props: Omit<FieldsProps, "fields"> & { name: FieldName }) {
       problem={message}
       required={(requiredFields[resource] ?? []).includes(name)}
       locked={name === "slug" && locked}
+      span={props.span}
     />
   );
 }
