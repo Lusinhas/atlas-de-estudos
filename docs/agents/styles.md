@@ -147,15 +147,15 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
 - [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, **Para hoje**, a coluna das dúvidas e o painel das perguntas frequentes.
-- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Desenha **Continuar estudando** como painel de linhas navegáveis com ícone do tipo, título cortado em uma linha e tipo do registro, além do esqueleto da leitura e do convite do caderno vazio.
+- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Desenha **Continuar estudando** como painel de linhas navegáveis com ícone do tipo, título cortado em uma linha e tipo do registro, além do esqueleto da leitura e do convite do caderno vazio, com o estado vazio no padrão de ícone numa vaga de 40 px à esquerda do texto e da ação.
 - [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** em cartões com ícone, título, contagem destacada e uma linha de apoio, que se erguem ao passar o ponteiro.
-- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Distribui o título "Sobre o Atlas" e sua linha de apresentação, fixos sob a barra, ao lado das perguntas frequentes, com o mesmo alinhamento superior.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Dá à faixa Sobre o Atlas do Início o fundo rebaixado e o respiro e põe a apresentação curta como descrição da caixa única que reúne as perguntas frequentes.
 - [items.css](../../services/frontend/src/styles/home/about/items.css) — Reúne as perguntas frequentes num único painel com linhas de 60 px, ícone discreto que assume a cor de destaque, seta giratória e resposta recuada sobre o fundo rebaixado da pergunta aberta.
 
 ### [home/bands/](../../services/frontend/src/styles/home/bands/)
 
 - [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos.
-- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com ícone 3D sobre o tom da área, título, apoio e seta que avança, com borda e sombra suave ao passar o ponteiro.
+- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com o ícone no traço de ícone, monocromático, numa vaga neutra de 40 px, o título, o apoio e a seta que avança, com borda e sombra.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
@@ -540,7 +540,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo e os dados rotulados depois das superfícies.
 - [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` com cabeçalho rebaixado, sem barra colorida, rótulo `.sheet-label`, número `.sheet-number`, corpo, rodapé, divisor interno e as variantes de leitura e discreta, além da pilha `.sheet-stack`.
-- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com rótulo acima e valor em algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
+- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 
@@ -556,7 +556,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo), cabeçalhos de seção e colunas fixas sob `--sticky-top`.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha cortada pelo início.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
-- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Organiza os estados vazios com o ícone numa vaga neutra de 40 px à esquerda, alinhada à primeira linha, e o título, o texto e a ação na coluna da direita, além das linhas de caminhos das páginas de erro, montadas sobre o painel `.board`.
 
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
@@ -604,7 +604,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/sidebar/](../../services/frontend/src/styles/ui/sidebar/)
 
 - [index.ts](../../services/frontend/src/styles/ui/sidebar/index.ts) — Carrega o menu lateral depois da barra superior: base, grupos, trilho e gaveta.
-- [base.css](../../services/frontend/src/styles/ui/sidebar/base.css) — Estica o menu lateral até o fim da página, com o fundo e o fio colados à borda, e fixa sob a barra a coluna interna com a área rolável e o pé da conta, linhas discretas de 36 px com ícone fino e rótulo de 14 px, o fundo sutil na página aberta, o botão de subseções e as subpáginas alinhadas ao texto da seção.
+- [base.css](../../services/frontend/src/styles/ui/sidebar/base.css) — Estica o menu lateral até o fim da página, com o fundo e o fio colados à borda, e fixa sob a barra a coluna interna com a área rolável e o pé da conta, com uma coluna de ícones de 28 px (`--side-slot`) e um intervalo único (`--side-gap`) para que ícones, o item **Mais** e o avatar fiquem no mesmo eixo e os rótulos comecem na mesma posição, linhas discretas de 36 px com ícone fino e rótulo de 14 px, o fundo sutil na página aberta, o botão de subseções e as subpáginas alinhadas ao texto da seção.
 - [groups.css](../../services/frontend/src/styles/ui/sidebar/groups.css) — Esconde as subpáginas de Provas e Treinos e as revela ao passar o ponteiro (com atraso curto ao sair), com o foco do teclado, pelo botão de subseções ou quando a página aberta está na seção, e as mostra de imediato com as animações pausadas.
 - [rail.css](../../services/frontend/src/styles/ui/sidebar/rail.css) — Quando o menu tem menos de 120 px (trilho entre 1024 e 1279 px ou menu recolhido), esconde os rótulos, mostra dicas que entram rápido e saem devagar e abre as subpáginas num painel flutuante à direita, com o nome da seção, que se desenrola na entrada e se recolhe na saída.
 - [drawer.css](../../services/frontend/src/styles/ui/sidebar/drawer.css) — Abaixo de 1024 px, transforma o menu numa gaveta que desliza da esquerda sobre um fundo escurecido, com alvos de 44 px e a conta no pé.
@@ -635,7 +635,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
 - [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio, **Limpar filtros**. No celular deixa só a busca e o botão **Filtros**.
-- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões discretos dos filtros com a seta que gira ao abrir e as reticências, e une o valor escolhido e o botão de remover num só controle no tom suave de seleção, com a mesma altura dos outros e um fio entre as partes.
+- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões dos filtros com o aspecto dos campos (superfície, borda de 1 px que se reforça ao passar o ponteiro, rótulo de 14 px e seta de 16 px em `--text-soft` que gira ao abrir), no tom suave de seleção quando abertos ou escolhidos, e une o valor escolhido, com o rótulo discreto e o valor em negrito, e o botão de remover num só controle com um fio entre as partes.
 - [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável numa coluna que corta os rótulos longos com reticências, a marca da opção escolhida, que entra com uma escala curta, as contagens e o aviso de nenhuma opção.
 
 ### [ui/refine/](../../services/frontend/src/styles/ui/refine/)
@@ -662,9 +662,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 
 - [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D na folha compartilhada, antes dos ícones de categorias e disciplinas.
-- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área e o tom claro do destaque, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
+- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área o tom claro do destaque e a cor `--scene-glyph` do traço de ícone, que parte de `--text-soft` e aceita `currentColor`, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
 
 ### [ui/emblem/](../../services/frontend/src/styles/ui/emblem/)
 
 - [index.ts](../../services/frontend/src/styles/ui/emblem/index.ts) — Carrega a caixa dos ícones de categorias e disciplinas por último na folha compartilhada.
-- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.
+- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção, desenha o ladrilho compacto do traço de ícone com borda de 1 px, cantos `--radius-m` e fundo `--raised`, com a imagem própria recuada, de cantos arredondados e em tons de cinza com um leve reforço de contraste, e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.

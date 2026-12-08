@@ -46,10 +46,6 @@
   gap: var(--space-1);
 }
 
-.settings-group > .menu-label {
-  padding: var(--space-2) var(--space-3) var(--space-1);
-}
-
 .settings-none {
   padding: var(--space-3);
   color: var(--text-faint);

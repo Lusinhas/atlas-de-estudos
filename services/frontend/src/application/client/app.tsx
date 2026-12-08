@@ -42,6 +42,7 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
       <>
         {skip}
         <PublicBar
+          entry={url.searchParams.has("conta") || url.pathname !== "/"}
           registration={page.student?.registrationOpen}
           sections={!page.landing && url.pathname !== "/"}
         />

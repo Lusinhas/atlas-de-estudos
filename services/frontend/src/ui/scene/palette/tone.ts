@@ -9,6 +9,7 @@ export const tone = {
 export const finish = {
   toon: 0,
   flat: 16,
+  minor: 32,
 } as const;
 
 export type Tone = keyof typeof tone;

@@ -33,6 +33,10 @@ test("o menu Mais leva aos créditos e à documentação sem JavaScript", async 
   await expect(page).toHaveURL(/\/#sobre-o-atlas$/u);
   const region = page.getByRole("region", { name: "Sobre o Atlas" });
   await expect(region).toBeVisible();
+  await region
+    .locator("summary")
+    .filter({ hasText: "Quem criou as ilustrações, as fontes e os ícones do Atlas?" })
+    .click();
   await expect(
     region.getByRole("link", { name: "Ver créditos das artes" }),
   ).toHaveAttribute("href", "/art/credits.txt");
@@ -45,7 +49,7 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
     hasText: "Quem criou as ilustrações, as fontes e os ícones do Atlas?",
   });
   const author = about.getByRole("link", { name: "Stickers no Flaticon" });
-  const credits = about.getByRole("link", { name: "Obras e licenças" });
+  const credits = about.getByRole("link", { name: "Ver créditos das artes" });
   await expect(credits).toBeHidden();
   await question.focus();
   await page.keyboard.press("Enter");

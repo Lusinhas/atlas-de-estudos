@@ -48,10 +48,21 @@ function Meta({ items }: { items: string[] }) {
   return (
     <p className="masthead-meta">
       {keyed(items).map(({ key, value }) => (
-        <span key={key}>{value}</span>
+        <span key={key}>{emphasize(value)}</span>
       ))}
     </p>
   );
+}
+
+function emphasize(value: string) {
+  const pair = /^(.+?):\s*(.+)$/.exec(value);
+  const count = /^(\d[\d.,]*)(\s.+)$/.exec(value);
+
+  if (pair) {
+    return [`${pair[1]}: `, <strong key="valor">{pair[2]}</strong>];
+  }
+
+  return count ? [<strong key="numero">{count[1]}</strong>, count[2]] : value;
 }
 
 function Art({ art, icon }: { art?: ReactNode; icon?: Model }) {

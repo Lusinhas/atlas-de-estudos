@@ -21,6 +21,7 @@ export const uniforms = [
   "crossing",
   "shade",
   "strength",
+  "glyph",
 ] as const;
 
 export const vertex = `
@@ -40,12 +41,14 @@ varying vec3 vNormal;
 varying vec3 vPlace;
 varying vec3 vColor;
 varying float vFinish;
+varying float vAccent;
 
 void main() {
   vec4 world = model * vec4(position, 1.0);
   vec4 clip = view * world;
   float code = material + 0.5;
-  float finish = floor(code / 16.0);
+  float flags = floor(code / 16.0);
+  float slot = code - flags * 16.0;
 
   if (mode > 1.5) {
     vec4 bend = view * vec4((model * vec4(outline, 0.0)).xyz, 0.0);
@@ -58,7 +61,8 @@ void main() {
   vFacing = normal;
   vNormal = (model * vec4(normal, 0.0)).xyz;
   vPlace = world.xyz;
-  vColor = tones[int(code - finish * 16.0)];
-  vFinish = finish;
+  vColor = tones[int(slot)];
+  vFinish = mod(flags, 2.0);
+  vAccent = step(3.0, slot) * step(slot, 4.0);
   gl_Position = clip;
 }`;

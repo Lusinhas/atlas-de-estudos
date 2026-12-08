@@ -7,12 +7,14 @@ uniform float crossing;
 uniform float shade;
 uniform float mode;
 uniform float strength;
+uniform float glyph;
 varying vec3 vLocal;
 varying vec3 vFacing;
 varying vec3 vNormal;
 varying vec3 vPlace;
 varying vec3 vColor;
 varying float vFinish;
+varying float vAccent;
 
 const vec3 KEY = vec3(${key.join(", ")});
 const vec3 FILL = vec3(0.62, 0.18, 0.76);
@@ -76,6 +78,8 @@ void main() {
     gl_FragColor = vec4(ink, 1.0);
   } else if (mode > 0.5) {
     gl_FragColor = ground();
+  } else if (glyph > 0.5) {
+    gl_FragColor = vec4(ink, 1.0) * vAccent * 0.2;
   } else {
     gl_FragColor = vec4(mix(ink, fill(), shade), 1.0);
   }

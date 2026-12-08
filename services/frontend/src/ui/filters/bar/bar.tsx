@@ -1,15 +1,8 @@
 import type { ReactNode } from "react";
-import { Icon } from "~/ui/elements";
-import {
-  anchor,
-  appliedFilters,
-  cleared,
-  type Facet,
-  sheetId,
-} from "~/ui/filters/model";
+import { appliedFilters, cleared, type Facet } from "~/ui/filters/model";
 import { Chips, Clear, Kept, Search } from "~/ui/filters/parts";
 import { FilterSheet, SheetOpener } from "~/ui/filters/sheet";
-import { FacetMenu } from "./menu";
+import { End, Toolbar } from "./groups";
 
 export interface FilterBarProps {
   id: string;
@@ -28,7 +21,8 @@ export interface FilterBarProps {
 export function FilterBar(props: FilterBarProps) {
   const base = new URL(props.url);
   base.pathname = props.action;
-  const described = [...props.facets, ...(props.extras ?? [])];
+  const filters = props.facets.filter(({ align }) => align !== "end");
+  const described = [...filters, ...(props.extras ?? [])];
   const applied = appliedFilters(base, described);
   const query = base.searchParams.get("busca") ?? "";
   const reset = cleared(
@@ -52,6 +46,7 @@ export function FilterBar(props: FilterBarProps) {
         <Toolbar {...props} base={base} />
         {sheet && <SheetOpener id={props.id} count={applied.length} />}
         <Clear reset={reset} active={active} />
+        <End {...props} base={base} />
       </div>
       <Chips items={applied} reset={active ? reset : undefined} />
       {sheet && <FilterSheet {...props} base={base} reset={reset} />}
@@ -61,31 +56,5 @@ export function FilterBar(props: FilterBarProps) {
       </span>
       <p className="visually-hidden" aria-live="polite" data-filter-status />
     </form>
-  );
-}
-
-function Toolbar(props: FilterBarProps & { base: URL }) {
-  const menus = props.facets.filter((facet) => !facet.more);
-  const extra = !!props.more || props.facets.some((facet) => facet.more);
-  const sheet = sheetId(props.id);
-
-  return (
-    <div className="filters-facets">
-      {menus.map((facet) => (
-        <FacetMenu key={facet.name} id={props.id} url={props.base} facet={facet} />
-      ))}
-      {extra && (
-        <button
-          type="button"
-          className="button filters-open filters-more"
-          popoverTarget={sheet}
-          style={anchor(sheet)}
-          data-filter-key="more"
-        >
-          <Icon name="adjust" size={16} />
-          {props.moreTitle ?? "Mais filtros"}
-        </button>
-      )}
-    </div>
   );
 }

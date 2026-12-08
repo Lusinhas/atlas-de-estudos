@@ -2,9 +2,8 @@ import type { Lens } from "~/ui/scene/camera";
 import { span } from "~/ui/scene/geometry";
 import { lineFragment, lineVertex, pens, plain, strokes } from "~/ui/scene/glsl";
 import type { Orbit } from "~/ui/scene/motion";
+import type { Style } from "~/ui/scene/pen";
 import { Shader } from "./program";
-
-export type Style = { pen: number; density: number; crossing: number; least: number };
 
 const width = 8;
 
@@ -51,7 +50,7 @@ export class Strokes {
     gl.uniformMatrix4fv(line.view, false, lens.view);
     gl.uniform3fv(line.eye, lens.eye);
     gl.uniform2fv(line.viewport, [gl.drawingBufferWidth, gl.drawingBufferHeight]);
-    gl.uniform1f(line.pen, style.pen * 0.8);
+    gl.uniform1f(line.pen, style.pen * style.trace);
     gl.uniform1f(line.least, style.least);
   }
 

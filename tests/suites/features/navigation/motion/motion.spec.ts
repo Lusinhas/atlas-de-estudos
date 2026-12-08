@@ -168,7 +168,7 @@ async function section(page: Page, name: string) {
   const open = await drawer.evaluate((node) => node.matches(":popover-open"));
 
   if ((page.viewportSize()?.width ?? 1440) < 1024 && !open) {
-    await page.getByRole("button", { name: "Menu", exact: true }).click();
+    await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
   }
 
   return page
@@ -303,7 +303,7 @@ test("a transição compõe o conteúdo só durante a troca de documento e o his
   await expect(content).toHaveCSS("view-transition-name", "none");
 
   const transitions = [
-    () => page.getByRole("link", { name: "Meu caderno" }).first().click(),
+    async () => (await section(page, "Aulas")).click(),
     () => page.goBack({ waitUntil: "commit" }),
     () => page.goForward({ waitUntil: "commit" }),
   ];

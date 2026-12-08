@@ -3,6 +3,7 @@
   --scene-wash: light-dark(#e6e1d5, #2e3137);
   --scene-ink: light-dark(#24262b, #e9e6dc);
   --scene-area: light-dark(#1f4fd8, #8aa6ff);
+  --scene-glyph: var(--text-soft);
 }
 
 :root,
@@ -42,6 +43,10 @@
   max-inline-size: var(--scene-size, calc(var(--space-20) * 3));
   aspect-ratio: var(--scene-ratio, 1);
   pointer-events: none;
+}
+
+.scene[data-variant="glyph"] {
+  --scene-ink: var(--scene-glyph);
 }
 
 .scene > canvas {

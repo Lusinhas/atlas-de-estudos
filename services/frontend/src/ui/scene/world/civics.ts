@@ -1,5 +1,5 @@
 import type { Mesh, Point } from "~/ui/scene/geometry";
-import { tone } from "~/ui/scene/palette";
+import { finish, tone } from "~/ui/scene/palette";
 import { box, lathe, type Profile, quarter, ring, turn } from "~/ui/scene/solids";
 
 const prism: Profile = [
@@ -39,7 +39,7 @@ const flat: Point = [0, 0, 0];
 const gable: Point = [1, 0.34, 1];
 
 export function temple(mesh: Mesh) {
-  box(mesh.place(tone.paper, [0, -0.8, 0]), 1.9, 0.12, 1);
+  box(mesh.place(tone.paper | finish.minor, [0, -0.8, 0]), 1.9, 0.12, 1);
   box(mesh.place(tone.wash, [0, -0.69, 0]), 1.76, 0.1, 0.9);
 
   for (const x of [-0.66, -0.22, 0.22, 0.66]) {
@@ -51,7 +51,7 @@ export function temple(mesh: Mesh) {
 }
 
 export function scales(mesh: Mesh) {
-  lathe(mesh.place(tone.wash, [0, 0, 0], upright), stand, 40);
+  lathe(mesh.place(tone.wash | finish.minor, [0, 0, 0], upright), stand, 40);
   ring(mesh.place(tone.wash, [0, -0.12, 0], upright), [0, 0.06], 1.36, 16, 0);
   ring(mesh.place(tone.paper, [0, 0.62, 0], upright), [0, 0.1], 0.12, 20);
   box(mesh.place(tone.wash, [0, 0.52, 0]), 1.8, 0.07, 0.08);
@@ -63,7 +63,7 @@ export function scales(mesh: Mesh) {
 }
 
 export function signpost(mesh: Mesh) {
-  lathe(mesh.place(tone.wash, [0, -0.95, 0], upright), mound, 32);
+  lathe(mesh.place(tone.wash | finish.minor, [0, -0.95, 0], upright), mound, 32);
   box(mesh.place(tone.paper), 0.12, 1.85, 0.12);
   arrow(mesh, 0.6, 1, tone.accent);
   arrow(mesh, 0.18, -1, tone.paper);
