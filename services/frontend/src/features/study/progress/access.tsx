@@ -25,12 +25,12 @@ export function useMember() {
 }
 
 export function SignIn({ label, quiet }: SignInProps) {
-  const [href, setHref] = useState("/?conta=entrar");
+  const [href, setHref] = useState("/?acesso=entrar");
 
   useEffect(() => {
     const next = `${location.pathname}${location.search}`;
 
-    setHref(`/?${new URLSearchParams({ conta: "entrar", next })}`);
+    setHref(`/?${new URLSearchParams({ acesso: "entrar", next })}`);
   }, []);
 
   return (

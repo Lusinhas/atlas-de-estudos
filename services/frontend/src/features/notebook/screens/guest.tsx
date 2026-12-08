@@ -22,12 +22,12 @@ export function Guest({ path, registration }: Props) {
         description={invitation}
         actions={
           <>
-            <ButtonLink primary href={`/?conta=entrar&next=${next}`}>
+            <ButtonLink primary href={`/?acesso=entrar&next=${next}`}>
               <Icon name="login" size={16} />
               Entrar
             </ButtonLink>
             {registration && (
-              <ButtonLink href={`/?conta=cadastro&next=${next}`}>
+              <ButtonLink href={`/?acesso=cadastro&next=${next}`}>
                 Criar conta
               </ButtonLink>
             )}

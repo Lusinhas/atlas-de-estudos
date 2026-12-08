@@ -5,7 +5,7 @@ import { test as signed } from "~/platform/hosting/site";
 
 const note = "Entre para guardar seu progresso no caderno.";
 const back = (path: string) =>
-  `/?${new URLSearchParams({ conta: "entrar", next: path })}`;
+  `/?${new URLSearchParams({ acesso: "entrar", next: path })}`;
 
 test("o visitante estuda sem gravar e encontra como entrar em cada página", async ({
   page,

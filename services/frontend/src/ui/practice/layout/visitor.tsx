@@ -1,7 +1,7 @@
 import { Icon } from "~/ui/elements";
 
 export function signInHref(path: string) {
-  return `/?${new URLSearchParams({ conta: "entrar", next: path })}`;
+  return `/?${new URLSearchParams({ acesso: "entrar", next: path })}`;
 }
 
 export function SignIn({ path, label }: { path: string; label: string }) {

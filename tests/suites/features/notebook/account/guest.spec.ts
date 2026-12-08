@@ -15,7 +15,7 @@ test("o visitante recebe a entrada já renderizada em cada página do caderno", 
     ).toBeVisible();
     await expect(
       main.getByRole("link", { name: "Entrar", exact: true }),
-    ).toHaveAttribute("href", `/?conta=entrar&next=${encodeURIComponent(path)}`);
+    ).toHaveAttribute("href", `/?acesso=entrar&next=${encodeURIComponent(path)}`);
     await expect(main.getByRole("link", { name: "Criar conta" })).toHaveCount(0);
     await expect(
       page.getByRole("navigation", { name: "Ferramentas do caderno" }),

@@ -6,7 +6,7 @@ import { address, enroll } from "./student";
 test.use({ reducedMotion: "reduce" });
 
 const entry = (path: string) =>
-  `/?${new URLSearchParams({ conta: "entrar", next: path })}`;
+  `/?${new URLSearchParams({ acesso: "entrar", next: path })}`;
 
 test("o visitante responde a questão sem gravar e vê como entrar", async ({
   page,
