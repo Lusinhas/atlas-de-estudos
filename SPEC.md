@@ -189,6 +189,8 @@ O detalhe de uma aula ou estratégia, em `/api/lessons/{id}`, `/api/lessons/{cou
 | `answer` | Letra de uma das alternativas, como `"A"`. |
 | `explanation` | Texto simples de 1 a 1.000 caracteres. |
 
+`GET /api/questions/{id}/sequence` aceita os mesmos filtros e a mesma ordem de `/api/questions`, ou `examId` para seguir a ordem do caderno, e `pageSize`, de 1 a 100, com padrão 18. A resposta traz só identificadores: `{"position","total","pageSize","previous","next"}`, com `position` a partir de 1 e cada vizinho como `{"id","page"}` ou `null` nas pontas. Uma questão fora da seleção recebe `404 NOT_FOUND`. `/api/questions` aceita `facets=0` para omitir as facetas.
+
 A pergunta segue o formato das alternativas do banco de questões, com letra e conteúdo, mas usa texto simples em vez de blocos. A resposta acompanha a pergunta porque a correção acontece no aparelho.
 
 | Operação | Contrato |
@@ -196,6 +198,7 @@ A pergunta segue o formato das alternativas do banco de questões, com letra e c
 | Consultar o catálogo ou buscar | `GET /api/catalog`, `GET /api/search?search=fracoes` |
 | Abrir um curso ou uma aula | `GET /api/courses/{slug}`, `GET /api/lessons/{course}/{slug}` |
 | Buscar questões de uma banca | `GET /api/questions?institutions=fuvest&pageSize=10` |
+| Localizar uma questão e os vizinhos | `GET /api/questions/{id}/sequence?areas=natureza&pageSize=18`, `GET /api/questions/{id}/sequence?examId={caderno}&pageSize=100` |
 | Abrir uma prova ou um treino | `GET /api/exams/{id}`, `GET /api/training/{id}` |
 | Sortear e corrigir um simulado | `GET /api/simulations?count=10`, `POST /api/simulations` |
 | Ler ou corrigir uma aferição | `GET /api/assessments/{id}`, `POST /api/assessments/{id}` |

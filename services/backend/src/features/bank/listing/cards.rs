@@ -69,7 +69,11 @@ pub async fn list(
     p: &Params,
     page: (u32, u32),
 ) -> Result<serde_json::Value, crate::transport::response::Failure> {
-    let order = match p.one("sort") {
+    projected(db, QUESTION, &selection(p), order(p), page).await
+}
+
+pub(crate) fn order(p: &Params) -> &'static str {
+    match p.one("sort") {
         Some("oldest") => "_year, _exam, number, id",
         Some("difficulty") => {
             "
@@ -81,8 +85,7 @@ pub async fn list(
             "
         }
         _ => "_year DESC, _exam, number, id",
-    };
-    projected(db, QUESTION, &selection(p), order, page).await
+    }
 }
 
 pub(super) async fn projected(

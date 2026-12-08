@@ -70,4 +70,26 @@ pub(super) fn register(doc: &mut Contract) {
     );
 
     doc.schema("QuestionDetail", object(&required, question));
+    sequence(doc);
+}
+
+fn sequence(doc: &mut Contract) {
+    let neighbour = json!({
+        "type": ["object", "null"],
+        "required": ["id", "page"],
+        "properties": {
+            "id": {"type": "string"},
+            "page": {"type": "integer", "minimum": 1}
+        }
+    });
+    let fields = json!({
+        "position": {"type": "integer", "minimum": 1},
+        "total": {"type": "integer", "minimum": 1},
+        "pageSize": {"type": "integer", "minimum": 1, "maximum": 100},
+        "previous": neighbour,
+        "next": neighbour
+    });
+    let names = ["position", "total", "pageSize", "previous", "next"];
+
+    doc.schema("QuestionSequence", object(&names, fields));
 }

@@ -33,6 +33,26 @@ pub(super) fn register(doc: &mut Contract) {
         ),
     ]);
 
+    let mut around = questions.clone();
+
+    around.extend([
+        query(
+            "examId",
+            "Caderno cuja ordem substitui os filtros.",
+            json!({"type": "string"}),
+        ),
+        query(
+            "pageSize",
+            "Tamanho da página usado para calcular a página dos vizinhos.",
+            json!({"type": "integer", "minimum": 1, "maximum": 100, "default": 18}),
+        ),
+    ]);
+    questions.push(query(
+        "facets",
+        "Use 0 para omitir as facetas.",
+        json!({"type": "string", "enum": ["0", "1"]}),
+    ));
+
     doc.operation(
         "get",
         "/api/questions",
@@ -42,6 +62,18 @@ pub(super) fn register(doc: &mut Contract) {
             "QuestionPage",
             list(questions),
             &["400"],
+        ),
+    );
+
+    doc.operation(
+        "get",
+        "/api/questions/{id}/sequence",
+        get(
+            "Questões",
+            "Localizar a questão e os vizinhos na lista ou no caderno",
+            "QuestionSequence",
+            around,
+            &["400", "404"],
         ),
     );
 
