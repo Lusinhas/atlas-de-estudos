@@ -48,7 +48,7 @@ function Status({ term, count }: { term: string; count: number }) {
   const unit = count === 1 ? "resultado" : "resultados";
 
   return (
-    <p className="search-status" role="status" data-found={count > 0 || undefined}>
+    <p className="search-status" role="status">
       {count
         ? `Mostrando ${count} ${unit} para “${term}”.`
         : `Nenhum resultado para “${term}”. Experimente outro termo.`}

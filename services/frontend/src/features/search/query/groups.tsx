@@ -51,7 +51,7 @@ export function Entry({ item }: { item: Result }) {
         <h3 className="search-title">
           {question ? <Prose compact="result" text={item.title} /> : item.title}
         </h3>
-        <span className="search-context">
+        <span className="meta search-context">
           <span className="search-kind">{item.kind}</span>
           {item.context.map((fact) => (
             <span key={fact}>{fact}</span>
