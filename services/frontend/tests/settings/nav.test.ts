@@ -5,7 +5,6 @@ import { currentLink, matchLinks, type SettingsMenu, SettingsNav } from "~/ui/se
 
 const menu: SettingsMenu = {
   label: "Configurações da conta",
-  context: "anabeatriz",
   groups: [
     {
       label: "Conta",
@@ -42,7 +41,7 @@ test("filtra os itens sem acentos e pelas palavras-chave, mantendo os grupos", (
   expect(matchLinks(menu, "  ")).toBe(menu.groups);
 });
 
-test("desenha a volta ao Atlas, o contexto, os grupos e a busca só depois do script", () => {
+test("desenha a volta ao Atlas, os grupos e a busca só depois do script", () => {
   const html = renderToStaticMarkup(
     createElement(SettingsNav, { menu, path: "/conta/seguranca" }),
   );
@@ -50,7 +49,7 @@ test("desenha a volta ao Atlas, o contexto, os grupos e a busca só depois do sc
   expect(html).toContain('aria-label="Configurações da conta"');
   expect(html).toContain('href="/"');
   expect(html).toContain("Voltar ao Atlas");
-  expect(html).toContain('class="settings-context">anabeatriz</p>');
+  expect(html).not.toContain("settings-context");
   expect(html).toMatch(/<label class="settings-find" hidden="">/);
   expect(html).toMatch(/href="\/conta\/seguranca"[^>]*aria-current="page"/);
   expect(html).not.toMatch(/href="\/conta"[^>]*aria-current/);

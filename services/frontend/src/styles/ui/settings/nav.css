@@ -10,15 +10,6 @@
   margin-bottom: var(--space-1);
 }
 
-.settings-context {
-  overflow: hidden;
-  padding: 0 var(--space-3);
-  color: var(--text-faint);
-  font: var(--size-small) / 1.4 var(--font-ui);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
 .settings-find {
   position: relative;
   display: flex;
@@ -86,7 +77,6 @@
 }
 
 @container side (width < 80px) {
-  .settings-context,
   .settings-find,
   .settings-none {
     display: none;

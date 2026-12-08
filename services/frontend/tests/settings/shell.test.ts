@@ -64,6 +64,26 @@ test("mostra Entrar e Criar conta para quem visita uma instalação aberta", () 
   expect(html).not.toContain("Seu caderno");
 });
 
+test("mostra a conta da sessão editorial, sem os botões de quem visita", () => {
+  const link = { href: "/admin/conta", label: "Conta editorial", icon: "key" };
+  const signout = { ...link, label: "Sair da área editorial", icon: "logout" };
+  const team = { name: "conferencia", role: "Área editorial", links: [link], signout };
+  const viewer = { ...student, staff: true, registration: true, team };
+  const html = side("/admin", viewer, settings);
+
+  expect(html).toContain('aria-label="Menu da conta de conferencia"');
+  expect(html).toContain('class="side-name">conferencia</span>');
+  expect(html).toContain("<span>Área editorial</span>");
+  expect(html).toContain('href="/admin/conta"');
+  expect(html).toContain('data-team-signout=""');
+  expect(html).toContain("Sair da área editorial");
+  expect(html).not.toContain("Criar conta");
+  expect(html).not.toContain('href="/?conta=entrar"');
+  expect(html).not.toContain("Acesso da equipe");
+  expect(html).not.toContain("Minha conta");
+  expect(html).not.toContain("data-sync-status");
+});
+
 test("troca as seções pelo menu de configurações da página", () => {
   const html = side("/conta", student, settings);
 

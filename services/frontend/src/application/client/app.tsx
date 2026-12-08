@@ -4,6 +4,7 @@ import { settingsMenu } from "~/application/routing/settings";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { Header, Missing, PublicBar, sectionLink } from "~/ui";
 import { SiteProvider } from "~/ui/brand";
+import type { SettingsAccount } from "~/ui/settings";
 
 interface AtlasProps {
   page: Snapshot;
@@ -65,27 +66,32 @@ function Frame({ page, screen }: AtlasProps) {
     );
   }
 
+  const settings = settingsMenu(url.pathname, page.student, page.data);
+
   return (
     <>
       {skip}
       <Header
         url={url}
-        viewer={viewerOf(page)}
+        viewer={viewerOf(page, settings?.account)}
         collapsed={page.menu === "collapsed"}
-        settings={settingsMenu(url.pathname, page.student, page.data)}
+        settings={settings}
       />
       {content}
     </>
   );
 }
 
-function viewerOf({ student }: Snapshot) {
+function viewerOf({ student }: Snapshot, account?: SettingsAccount) {
+  const team = student?.id ? undefined : account;
+
   return {
-    signedIn: !!student?.id,
-    name: student?.name,
-    staff: !!student?.editorial,
+    signedIn: !!student?.id || !!team,
+    name: student?.name ?? team?.name,
+    staff: !!student?.editorial || !!team,
     editorial: !student?.restricted || !!student?.editorial,
     restricted: !!student?.restricted,
     registration: !!student?.registrationOpen,
+    team,
   };
 }

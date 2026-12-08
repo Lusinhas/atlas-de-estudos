@@ -1,7 +1,8 @@
 import { Finder } from "~/features/search/finder";
 import { Brand, useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
-import { Side, type Viewer } from "~/ui/header/side";
+import type { Viewer } from "~/ui/header/account";
+import { Side } from "~/ui/header/side";
 import type { SettingsMenu } from "~/ui/settings";
 import { Links } from "./links";
 import { Connection, Preferences } from "./status";
@@ -17,7 +18,6 @@ export function Header(props: HeaderProps) {
   const { url, viewer } = props;
   const { shortName } = useSite();
   const path = url.pathname;
-  const account = viewer.signedIn ? "account" : "login";
 
   return (
     <>
@@ -64,7 +64,7 @@ export function Header(props: HeaderProps) {
               aria-label="Atalhos pessoais"
               data-marks="tools"
             >
-              <Links path={path} account={account} />
+              <Links path={path} access={access(viewer)} />
             </nav>
             {!viewer.signedIn && <Preferences />}
           </div>
@@ -132,4 +132,12 @@ export function PublicBar(props: PublicBarProps) {
 
 function initial(url: URL) {
   return url.pathname === "/busca" ? (url.searchParams.get("busca") ?? "") : "";
+}
+
+function access(viewer: Viewer) {
+  if (viewer.team) {
+    return undefined;
+  }
+
+  return viewer.signedIn ? "account" : "login";
 }

@@ -5,9 +5,9 @@ type Access = "account" | "login" | undefined;
 
 const login: Destination = ["/?conta=entrar", "Entrar", "login"];
 
-export function Links({ path, account }: { path: string; account: Access }) {
+export function Links({ path, access }: { path: string; access: Access }) {
   const tools = personal.filter(([href]) => href !== "/admin");
-  const links = account === "account" ? tools : [login];
+  const links = { account: tools, login: [login], none: [] }[access ?? "none"];
 
   return links.map(([href, label, icon]) => {
     const active = within(path, href);

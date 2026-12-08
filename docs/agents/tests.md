@@ -56,6 +56,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [entry.ts](../../tests/suites/features/entry/home/entry.ts) — Encontra o atalho **Entrar** na barra superior ou, nas telas estreitas, na gaveta do menu.
       - **links/**
         - [links.spec.ts](../../tests/suites/features/entry/links/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
+      - **staff/**
+        - [account.spec.ts](../../tests/suites/features/entry/staff/account.spec.ts) — Com a sessão editorial própria e o cadastro aberto, confere na área editorial a linha da conta com o usuário, sem **Entrar**, **Criar conta**, **Meu caderno** nem **Acesso da equipe**, no menu aberto e no trilho do computador e na gaveta do celular, o menu da conta com **Conta editorial** e **Sair da área editorial** e a volta ao cartão **Acesso da equipe** depois da saída.
       - **team/**
         - [busy.spec.ts](../../tests/suites/features/entry/team/busy.spec.ts) — Confere que **Entrar na área editorial** troca o rótulo por **Aguarde…** sem mudar de largura e mostra a linha de espera, que para com as animações pausadas, e que o botão volta ao normal depois da recusa.
         - [sections.spec.ts](../../tests/suites/features/entry/team/sections.spec.ts) — Oculta **Questões** em **Seções do site**, confere o envio só da mudança, a visibilidade pública e a entrada **Ocultação** no histórico e, num conflito 409, recarrega as chaves e explica que outra pessoa mudou as seções.

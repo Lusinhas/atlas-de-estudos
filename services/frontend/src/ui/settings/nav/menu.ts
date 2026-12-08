@@ -10,12 +10,19 @@ export interface SettingsGroup {
   links: SettingsLink[];
 }
 
+export interface SettingsAccount {
+  name: string;
+  role: string;
+  links: SettingsLink[];
+  signout: SettingsLink;
+}
+
 export interface SettingsMenu {
   label: string;
-  context?: string;
   placeholder?: string;
   back?: { href: string; label: string };
   groups: SettingsGroup[];
+  account?: SettingsAccount;
 }
 
 export function homeBack(name: string) {

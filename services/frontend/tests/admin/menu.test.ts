@@ -1,8 +1,10 @@
 import { expect, test } from "bun:test";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { settingsMenu } from "~/application/routing/settings";
 import { editorMenu, staffGroups } from "~/features/editor/navigation";
 import { accountMenu } from "~/features/identity/settings";
-import type { SettingsMenu } from "~/ui/settings";
+import { type SettingsMenu, SettingsNav } from "~/ui/settings";
 
 function labels(menu?: SettingsMenu) {
   return menu?.groups.map((group) => group.label);
@@ -10,6 +12,14 @@ function labels(menu?: SettingsMenu) {
 
 function hrefs(menu?: SettingsMenu) {
   return menu?.groups.flatMap((group) => group.links.map((link) => link.href));
+}
+
+function nav(menu?: SettingsMenu) {
+  if (!menu) {
+    throw new Error("O menu de configurações precisa existir.");
+  }
+
+  return renderToStaticMarkup(createElement(SettingsNav, { menu, path: "/admin" }));
 }
 
 test("o menu editorial mostra todos os grupos enquanto não conhece o cargo", () => {
@@ -35,9 +45,35 @@ test("o menu editorial não repete o nome de quem entrou acima da busca", () => 
   const viewer = { restricted: true, id: "estudante", name: "coordenacao" };
   const delegated = editorMenu(viewer, { token: "t", role: "admin" });
 
-  expect(own?.context).toBeUndefined();
-  expect(delegated?.context).toBeUndefined();
+  expect(nav(own)).not.toContain("conferencia");
+  expect(nav(delegated)).not.toContain("coordenacao");
   expect(hrefs(own)).toContain("/admin/conta");
+});
+
+test("a sessão editorial própria leva a conta ao pé do menu lateral", () => {
+  const own = editorMenu(
+    { restricted: false },
+    { token: "t", username: "conferencia" },
+  );
+
+  expect(own?.account?.name).toBe("conferencia");
+  expect(own?.account?.role).toBe("Área editorial");
+  expect(own?.account?.links.map((link) => link.href)).toEqual(["/admin/conta"]);
+  expect(own?.account?.signout).toEqual({
+    href: "/admin/conta",
+    label: "Sair da área editorial",
+    icon: "logout",
+  });
+});
+
+test("a conta delegada e a área sem sessão não recebem a conta editorial", () => {
+  const viewer = { restricted: true, id: "estudante", name: "coordenacao" };
+
+  expect(editorMenu(viewer, { token: "t", role: "admin" })?.account).toBeUndefined();
+  expect(editorMenu({ restricted: false })?.account).toBeUndefined();
+  expect(editorMenu({ restricted: false }, { token: "t" })?.account?.name).toBe(
+    "Conta editorial",
+  );
 });
 
 test("o editor não recebe a auditoria nem o grupo de acesso", () => {
@@ -67,15 +103,15 @@ test("a conta delegada da equipe leva o grupo Conta às páginas da conta", () =
 });
 
 test("o menu da conta acrescenta a área editorial só para a equipe", () => {
-  const student = accountMenu({ name: "aluna", editorial: false }, staffGroups());
-  const editor = accountMenu(
-    { name: "editora", editorial: true },
-    staffGroups({ role: "editor" }),
-  );
+  const aluna = { name: "aluna", editorial: false };
+  const editora = { name: "editora", editorial: true };
+  const student = accountMenu(aluna, staffGroups());
+  const editor = accountMenu(editora, staffGroups({ role: "editor" }));
 
   expect(labels(student)).toEqual(["Conta"]);
-  expect(student.context).toBe("aluna");
+  expect(nav(student)).not.toContain("aluna");
   expect(labels(editor)).toEqual(["Conta", "Administração", "Coleções", "Ferramentas"]);
+  expect(nav(editor)).not.toContain("editora");
 });
 
 test("o registro de menus repassa os dados da página aos menus da equipe", () => {

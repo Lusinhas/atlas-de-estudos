@@ -1,7 +1,7 @@
 import { More } from "~/ui/about";
+import { AccountRow, type Viewer } from "~/ui/header/account";
 import { currentSection } from "~/ui/header/order";
 import { type SettingsMenu, SettingsNav } from "~/ui/settings";
-import { AccountRow, type Viewer } from "./account";
 import { Sections } from "./sections";
 
 interface SideProps {

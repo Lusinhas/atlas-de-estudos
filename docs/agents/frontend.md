@@ -66,7 +66,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[application/client/](../../services/frontend/src/application/client/)**
 
-- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal dentro da identidade do site, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal.
+- [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal dentro da identidade do site, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal. Sem sessão de estudante, a conta que o menu de configurações traz, como a da sessão editorial própria, vale como quem entrou: a linha da conta mostra esse nome, e a barra deixa de oferecer **Entrar**, **Aparência** e **Acesso da equipe**.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial, adota a identidade do site para as raízes separadas e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Liga os movimentos compartilhados da página (marcas, menu lateral, foco, a saída dos popovers, a contenção do foco nas folhas e menus e a aba atual à vista), marca o conteúdo como ocupado durante a troca de documento, leva o foco ao conteúdo ao trocar de seção, aplica a subida de entrada quando não há View Transition e pula a transição entre páginas quando as animações estão pausadas.
@@ -123,8 +123,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/account/](../../services/frontend/src/features/editor/account/)**
 
-- [index.ts](../../services/frontend/src/features/editor/account/index.ts) — Expõe o acesso da equipe e a página **Conta editorial**.
+- [index.ts](../../services/frontend/src/features/editor/account/index.ts) — Expõe o acesso da equipe, a página **Conta editorial** e a saída da sessão editorial pelo menu da conta.
 - [login.tsx](../../services/frontend/src/features/editor/account/login.tsx) — Apresenta o acesso da equipe no cartão das telas de conta, com usuário, senha, **Entrar na área editorial** e o link **Entrar como estudante**. `StaffPanel` recebe a ação de chegada, que a janela de acesso usa para seguir à área editorial, e `Login`, usado na página `/admin`, recarrega a página depois da entrada.
+- [signout.ts](../../services/frontend/src/features/editor/account/signout.ts) — Encerra a sessão editorial própria quando a pessoa escolhe **Sair da área editorial** no menu da conta (`data-team-signout`), marca o link como ocupado e volta a `/admin`; se a saída falhar, ou sem JavaScript, o link leva à **Conta editorial**, que oferece a mesma saída.
 - [password.tsx](../../services/frontend/src/features/editor/account/password.tsx) — Monta a **Conta editorial**: com a conta de estudante da equipe, leva à página **Segurança**; com a sessão editorial própria, troca a senha numa caixa com **Alterar senha** no rodapé, avisando que as outras sessões serão encerradas, e oferece **Sair da área editorial** na linha **Sessão neste aparelho**.
 
 **[features/editor/brand/](../../services/frontend/src/features/editor/brand/)**
@@ -207,7 +208,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre o acesso da equipe e as páginas da área editorial.
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Escolhe, a partir da sessão, da seção e da operação, entre o acesso da equipe, a **Visão geral**, as ferramentas, a edição das pistas, o formulário de um registro e a listagem da coleção, sempre dentro da moldura editorial.
-- [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe cada página editorial na moldura de configurações, sempre na coluna larga, para que o título não mude de lugar entre os itens do menu, com o título também na aba do navegador, terminado pelo nome do site, o caminho dos registros, **Criar registro** no cabeçalho e as abas **Registro** e **Pistas** da questão. As abas Registro e Pistas pintam a seleção com `paintTabs`, que desliza entre as páginas.
+- [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe cada página editorial na moldura de configurações, sempre na coluna larga, para que o título não mude de lugar entre os itens do menu, com o título também na aba do navegador, terminado pelo nome do site, o caminho dos registros, **Criar registro** no cabeçalho e as abas **Registro** e **Pistas** da questão. As abas Registro e Pistas pintam a seleção com `paintTabs`, que desliza entre as páginas, e a moldura liga a saída da sessão editorial pelo menu da conta.
 - [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define o título, a descrição e a área de cada página editorial, a começar pela **Visão geral**, e o caminho dos registros, que termina no título do registro ou em **Pistas**. Também indica quando o cabeçalho oferece **Criar registro** e quando a questão mostra suas abas.
 
 **[features/editor/marks/](../../services/frontend/src/features/editor/marks/)**
@@ -219,7 +220,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as seções editoriais, os grupos da equipe, o menu da área editorial e a busca e a paginação das listas.
 - [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara o título, o ícone e a descrição de cada coleção, ferramenta e página de acesso, a cor de área das coleções e a ordem das coleções que aceitam cadastro, com categorias, disciplinas e etapas antes das aulas.
-- [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso**, que termina em **Seções do site** e **Identidade do site**, aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, sem linha de contexto acima da busca, com a busca **Buscar na área editorial** e o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria.
+- [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso**, que termina em **Seções do site** e **Identidade do site**, aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, com a busca **Buscar na área editorial** e o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria. Na sessão editorial própria, o menu entrega também a conta do pé do menu lateral: o usuário, o papel **Área editorial**, **Conta editorial** e **Sair da área editorial**.
 - [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a busca das listas editoriais pela barra de filtros compartilhada, sem facetas, e a paginação com **Anterior**, **Próxima** e a página atual.
 
 **[features/editor/overview/](../../services/frontend/src/features/editor/overview/)**
@@ -408,7 +409,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [frame.tsx](../../services/frontend/src/features/identity/settings/frame.tsx) — Define a moldura das páginas de configurações, centralizada ou larga, e o cabeçalho com o caminho opcional, o título focável, a descrição, as ações e um conteúdo extra, como abas.
 - [rows.tsx](../../services/frontend/src/features/identity/settings/rows.tsx) — Oferece a seção de configurações com título, descrição e conteúdo lateral, em linhas ou em blocos, com o `footer` opcional que fecha a caixa, como o rodapé de ações, e a linha expansível que abre um formulário curto pelo botão com a seta. `Availability` desenha a marca neutra de um valor ligado, a confirmação cinza sobre o tom de seleção, ou desligado, um círculo vazio.
 - [links.ts](../../services/frontend/src/features/identity/settings/links.ts) — Declara o grupo **Conta** do menu de configurações com **Perfil**, **Segurança**, **Aparência** e **Caderno**, cada um com ícone e palavras-chave para a busca.
-- [menu.ts](../../services/frontend/src/features/identity/settings/menu.ts) — Monta o menu **Configurações da conta** com o nome de quem entrou e o grupo **Conta**, seguido dos grupos da equipe só para editores e administradores.
+- [menu.ts](../../services/frontend/src/features/identity/settings/menu.ts) — Monta o menu **Configurações da conta** com o grupo **Conta**, seguido dos grupos da equipe só para editores e administradores; o nome de quem entrou fica só na linha da conta do pé.
 
 **[features/identity/password/](../../services/frontend/src/features/identity/password/)**
 
@@ -1371,8 +1372,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/settings/nav/](../../services/frontend/src/ui/settings/nav/)**
 
 - [index.ts](../../services/frontend/src/ui/settings/nav/index.ts) — Reúne o modelo e o desenho do menu de configurações.
-- [menu.ts](../../services/frontend/src/ui/settings/nav/menu.ts) — Define o menu de configurações (rótulo, contexto, volta e grupos de links com ícone e palavras-chave), monta a volta padrão **Voltar ao …** com o nome curto do site, encontra o item da página aberta e filtra os itens sem acentos. O menu pode trocar o texto de apoio da busca em `placeholder`.
-- [nav.tsx](../../services/frontend/src/ui/settings/nav/nav.tsx) — Desenha no menu lateral **Voltar ao Atlas**, a linha de contexto, **Buscar configurações** (revelada depois da hidratação; sem JavaScript, a lista inteira) e os grupos com a página aberta no fundo suave. O texto de apoio vem de `placeholder`, com **Buscar configurações** por padrão. Os grupos e os itens que a busca tira saem com `useLeaving`.
+- [menu.ts](../../services/frontend/src/ui/settings/nav/menu.ts) — Define o menu de configurações (rótulo, volta e grupos de links com ícone e palavras-chave), monta a volta padrão **Voltar ao …** com o nome curto do site, encontra o item da página aberta e filtra os itens sem acentos. O menu pode trocar o texto de apoio da busca em `placeholder` e trazer em `account` a conta de uma sessão sem estudante (nome, papel, links e saída), que a linha da conta mostra no pé.
+- [nav.tsx](../../services/frontend/src/ui/settings/nav/nav.tsx) — Desenha no menu lateral **Voltar ao Atlas**, **Buscar configurações** (revelada depois da hidratação; sem JavaScript, a lista inteira) e os grupos com a página aberta no fundo suave. O texto de apoio vem de `placeholder`, com **Buscar configurações** por padrão. Os grupos e os itens que a busca tira saem com `useLeaving`.
 
 **[ui/settings/page/](../../services/frontend/src/ui/settings/page/)**
 
@@ -1463,6 +1464,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe a barra superior, o menu lateral, os atalhos, a ordem e os nomes das seções, o comportamento do menu e da gaveta e a observação da conexão.
 
+**[ui/header/account/](../../services/frontend/src/ui/header/account/)**
+
+- [index.ts](../../services/frontend/src/ui/header/account/index.ts) — Expõe a linha da conta do pé do menu lateral e o tipo de quem está vendo a página.
+- [row.tsx](../../services/frontend/src/ui/header/account/row.tsx) — Escolhe a linha do pé: a da sessão editorial própria, com o usuário, **Conta editorial**, **Aparência**, **Pausar animações** e **Sair da área editorial**; a de quem entrou, com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**; ou a de quem visita.
+- [user.tsx](../../services/frontend/src/ui/header/account/user.tsx) — Desenha a linha de quem entrou, como no Replit: avatar com a inicial, nome com reticências e a engrenagem que leva às configurações; a linha abre para cima o menu da conta, com o cabeçalho do nome e do papel, os links, o tema, **Pausar animações** e os grupos de cada sessão. No trilho, resta o avatar.
+- [visitor.tsx](../../services/frontend/src/ui/header/account/visitor.tsx) — Oferece, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto.
+- [avatar.tsx](../../services/frontend/src/ui/header/account/avatar.tsx) — Desenha o avatar da conta com a inicial do nome ou, sem nome, o ícone genérico.
+
 **[ui/header/motion/](../../services/frontend/src/ui/header/motion/)**
 
 - [index.ts](../../services/frontend/src/ui/header/motion/index.ts) — Expõe o comportamento da gaveta, da busca do celular, do menu lateral e da saída da conta executado no navegador.
@@ -1484,17 +1493,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/header/side/](../../services/frontend/src/ui/header/side/)**
 
-- [index.ts](../../services/frontend/src/ui/header/side/index.ts) — Expõe o menu lateral, a linha da conta e o tipo de quem está vendo a página.
+- [index.ts](../../services/frontend/src/ui/header/side/index.ts) — Expõe o menu lateral.
 - [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções, ou o menu de configurações da página, como o do caderno), sem repetir **Meu caderno**, que fica na barra superior, e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
 - [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e o link de cada seção e subpágina.
-- [account.tsx](../../services/frontend/src/ui/header/side/account.tsx) — Mostra a conta no pé do menu, como no Replit: avatar com a inicial, nome com reticências e a engrenagem das configurações. A linha abre para cima o menu da conta com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, resta o avatar.
-- [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece no pé do menu, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto; reúne ainda o avatar e o link de menu usados pela conta.
 
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
 - [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe a barra superior, os atalhos, a conexão e as preferências.
 - [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão e, só para quem não entrou, **Aparência**. A conta fica no pé do menu lateral, que vem logo depois e recebe o menu de configurações da página quando há um. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência** e, fora das telas de entrada e cadastro, **Criar conta** quando o cadastro está aberto e **Entrar**.
-- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** e **Entrar** como atalhos com nome acessível, dica e estado atual.
+- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** para quem entrou e **Entrar** para quem visita como atalhos com nome acessível, dica e estado atual; a sessão editorial própria, que não tem caderno, não recebe nenhum dos dois.
 - [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Mostra o aviso **Sem conexão** na barra, com ícone, rótulo e explicação para leitores de tela, apenas quando a raiz recebe `data-offline`, e abre o painel **Aparência** pelo botão da barra.
 
 **[ui/session/](../../services/frontend/src/ui/session/)**

@@ -1,5 +1,10 @@
 import { accountGroup } from "~/features/identity/settings";
-import type { SettingsGroup, SettingsLink, SettingsMenu } from "~/ui/settings";
+import type {
+  SettingsAccount,
+  SettingsGroup,
+  SettingsLink,
+  SettingsMenu,
+} from "~/ui/settings";
 import { collections, type Section, sections } from "./sections";
 
 interface Viewer {
@@ -50,6 +55,7 @@ export function editorMenu(viewer?: Viewer, data?: unknown): SettingsMenu | unde
     label: "Área editorial",
     placeholder: "Buscar na área editorial",
     groups: [account, ...staffGroups(session)],
+    account: viewer?.id || !session?.token ? undefined : team(session.username),
   };
 }
 
@@ -57,4 +63,13 @@ function link(key: Section): SettingsLink {
   const [label, icon, description] = sections[key];
 
   return { href: `/admin/${key}`, label, icon, keywords: description };
+}
+
+function team(name = "Conta editorial"): SettingsAccount {
+  return {
+    name,
+    role: "Área editorial",
+    links: [link("conta")],
+    signout: { href: "/admin/conta", label: "Sair da área editorial", icon: "logout" },
+  };
 }

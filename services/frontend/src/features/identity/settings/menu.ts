@@ -2,7 +2,6 @@ import type { SettingsGroup, SettingsMenu } from "~/ui/settings";
 import { accountGroup } from "./links";
 
 interface Viewer {
-  name?: string;
   editorial?: boolean;
 }
 
@@ -14,7 +13,6 @@ export function accountMenu(
 
   return {
     label: "Configurações da conta",
-    context: viewer?.name,
     groups,
   };
 }

@@ -1,4 +1,5 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef } from "react";
+import { watchTeamSignOut } from "~/features/editor/account";
 import { CreateMenu } from "~/features/editor/overview/create";
 import type { EditorState } from "~/features/editor/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
@@ -19,6 +20,7 @@ export function Shell({ state, children }: ShellProps) {
   useEffect(() => {
     document.title = `${head.title} · Área editorial · ${name}`;
   }, [head.title, name]);
+  useEffect(() => watchTeamSignOut(state.token ?? ""), [state.token]);
 
   return (
     <SettingsFrame wide>

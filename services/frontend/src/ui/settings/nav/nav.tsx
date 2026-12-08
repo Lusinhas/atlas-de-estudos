@@ -34,7 +34,6 @@ export function SettingsNav({ menu, path }: NavProps) {
         <Icon name="back" size={20} />
         <span className="side-label">{back.label}</span>
       </a>
-      {menu.context && <p className="settings-context">{menu.context}</p>}
       <label className="settings-find" hidden={!ready}>
         <span className="visually-hidden">{hint}</span>
         <Icon name="search" size={14} />
