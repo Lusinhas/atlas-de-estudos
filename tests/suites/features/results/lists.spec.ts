@@ -9,7 +9,9 @@ const listings = [
 ];
 
 for (const path of listings) {
-  test(`anima a saída e a volta dos resultados em ${path}`, async ({ page }) => {
+  test(`troca os resultados de ${path} junto com a barra de filtros`, async ({
+    page,
+  }) => {
     await page.emulateMedia({ reducedMotion: "no-preference" });
     await page.goto(path);
     const region = page.locator("[data-catalog-results]");
@@ -17,17 +19,26 @@ for (const path of listings) {
     const count = await rows.count();
     expect(count).toBeGreaterThan(0);
     const form = page.locator("[data-catalog-filter]");
-    const phases = await page.evaluateHandle(() => {
-      const history: number[][] = [];
+    const motion = await page.evaluateHandle(() => {
+      const history = { rows: [] as number[][], swaps: [] as string[] };
       const animate = Element.prototype.animate;
+      const start = document.startViewTransition.bind(document);
+
       Element.prototype.animate = function (keyframes, options) {
-        const effect = animate.call(this, keyframes, options);
         if (this.hasAttribute("data-result-key") && Array.isArray(keyframes)) {
-          history.push(keyframes.map((frame) => Number(frame.opacity)));
+          history.rows.push(keyframes.map((frame) => Number(frame.opacity)));
         }
 
-        return effect;
+        return animate.call(this, keyframes, options);
       };
+      document.startViewTransition = ((options: StartViewTransitionOptions) => {
+        history.swaps.push(
+          Array.isArray(options?.types) ? options.types.join("+") : "",
+        );
+
+        return start(options);
+      }) as typeof document.startViewTransition;
+
       return history;
     });
 
@@ -36,21 +47,20 @@ for (const path of listings) {
     await expect(rows).toHaveCount(0);
     await form.getByRole("link", { name: "Limpar filtros" }).click();
     await expect(rows).toHaveCount(count);
-    expect(await phases.jsonValue()).toEqual(
-      expect.arrayContaining([
-        [1, 0],
-        [0, 1],
-      ]),
-    );
+    expect(await motion.jsonValue()).toEqual({
+      rows: [],
+      swaps: ["atlas-swap", "atlas-swap"],
+    });
 
     await page.emulateMedia({ reducedMotion: "reduce" });
-    await phases.evaluate((history) => {
-      history.length = 0;
+    await motion.evaluate((history) => {
+      history.rows.length = 0;
+      history.swaps.length = 0;
     });
     await page.goBack();
     await expect(rows).toHaveCount(0);
     await page.goForward();
     await expect(rows).toHaveCount(count);
-    expect(await phases.jsonValue()).toEqual([]);
+    expect(await motion.jsonValue()).toEqual({ rows: [], swaps: [] });
   });
 }

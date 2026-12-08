@@ -83,7 +83,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, ícone do curso do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.
       - **motion/**
         - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere que a seleção das áreas editoriais desliza só na página de origem e muda sem deslizar com movimento reduzido.
-        - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
+        - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere que as páginas esmaecem e sobem com a barra parada, a subida alternativa sem View Transition, as camadas da troca de documento no histórico e o comportamento com movimento reduzido.
+        - [layer.spec.ts](../../tests/suites/features/navigation/motion/layer.spec.ts) — Confere a camada global de movimento: um popover sem regras e o menu da conta esperam a saída antes de sumir, um `details` sem classe anima a altura, a janela nativa sai ao fechar, tudo muda de imediato com movimento reduzido, a pausa congela os laços e o recolhimento do menu, a navegação roda uma View Transition e a lista troca no lugar junto com a barra de filtros.
     - **notebook/**
 
       - **layout/**
@@ -124,7 +125,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação.
       - [viewport.ts](../../tests/suites/features/rendering/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
-      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica entrada e saída de itens, resultados vazios e movimento reduzido em Provas, Questões e Redações.
+      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
     - **profile/**
 
