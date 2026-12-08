@@ -442,7 +442,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/shelves/index.ts) — Carrega as prateleiras da biblioteca e os cartões de curso.
 - [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Monta as prateleiras numa grade de três colunas a partir de 1280 px, duas até 360 px e uma abaixo disso, em que cada prateleira ocupa as colunas dos seus cartões e herda as colunas e as linhas por subgrade, para as pequenas ficarem lado a lado com os títulos e os cartões alinhados; no celular, cada prateleira ocupa a linha inteira para o título caber numa linha; mostra uma linha de cartões, com **Ver todos** quando a linha esconde cursos, e alinha o ícone, o nome e a etiqueta da quantidade no título.
-- [card.css](../../services/frontend/src/styles/study/shelves/card.css) — Desenha o cartão de curso com o ícone grande num ladrilho neutro em `--raised`, o título que cobre o cartão, a descrição em duas linhas, os dados e a faixa de rodapé com o placar e a indicação, com elevação na passagem e foco no cartão inteiro; no celular, compacta o ícone, o título e o rodapé e estica a indicação.
+- [card.css](../../services/frontend/src/styles/study/shelves/card.css) — Desenha o cartão de curso com o ícone grande num ladrilho neutro em `--raised`, o título que cobre o cartão, a descrição em duas linhas, os dados e a faixa de rodapé com o placar e a indicação, com elevação na passagem, que não desloca o cartão com movimento reduzido nem com as animações pausadas, e foco no cartão inteiro; no celular, compacta o ícone, o título e o rodapé e estica a indicação.
 
 ### [study/sequence/](../../services/frontend/src/styles/study/sequence/)
 

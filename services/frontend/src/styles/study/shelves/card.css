@@ -109,6 +109,10 @@
   }
 }
 
+:root[data-motion="paused"] .st-card:hover {
+  translate: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .st-card:hover {
     translate: none;
