@@ -87,13 +87,11 @@ function Presets({
   }
 
   return (
-    <fieldset className="sim-presets">
-      <legend className="visually-hidden">Atalhos para {subject}</legend>
+    <fieldset className="segmented sim-presets" aria-label={`Atalhos para ${subject}`}>
       {values.map((option) => (
         <button
           key={option}
           type="button"
-          className="chip"
           aria-pressed={value === String(option)}
           aria-label={`${option} ${unit}`}
           disabled={disabled}

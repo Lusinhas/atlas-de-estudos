@@ -94,8 +94,16 @@
 }
 
 @media (max-width: 720px) {
+  .st-resume {
+    padding-block: var(--space-2);
+    white-space: normal;
+  }
+
   .st-resume > span {
     max-inline-size: none;
+    overflow: visible;
+    white-space: normal;
+    text-wrap: balance;
   }
 }
 

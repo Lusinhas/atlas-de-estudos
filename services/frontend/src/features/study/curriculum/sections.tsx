@@ -79,7 +79,9 @@ function Vacant() {
 
   return (
     <Panel title="Unidades do curso">
-      <Blank action={action}>Este curso ainda não tem aulas publicadas.</Blank>
+      <Blank icon="lesson" title="Curso em preparação" action={action}>
+        Este curso ainda não tem aulas publicadas.
+      </Blank>
     </Panel>
   );
 }

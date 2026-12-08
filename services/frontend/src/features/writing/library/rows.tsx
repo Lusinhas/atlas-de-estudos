@@ -1,6 +1,7 @@
 import { Row } from "~/features/practice/layout";
 import type { Essay, Model, Reference } from "~/features/writing/reader";
 import { ReferenceCard } from "~/features/writing/reference";
+import { Icon } from "~/ui/elements";
 
 export function writingRow(item: Essay | Model | Reference) {
   if ("uses" in item) {
@@ -32,6 +33,7 @@ export function writingRow(item: Essay | Model | Reference) {
     <Row
       key={item.id}
       href={`/redacoes/${item.id}`}
+      marker={<Icon name="edit" size={16} />}
       title={item.title}
       action="Abrir proposta"
       facts={[

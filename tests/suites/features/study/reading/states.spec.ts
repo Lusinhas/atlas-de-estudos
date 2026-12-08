@@ -40,16 +40,17 @@ test("a resolução troca o rótulo sem mudar a largura do resumo", async ({ pag
   await expect(close).toHaveCSS("transition-property", /opacity/);
 });
 
-test("os links de estudo deixam o sublinhado pronto antes da passagem", async ({
-  page,
-}) => {
+test("os links de estudo deixam a resposta à passagem pronta", async ({ page }) => {
   await page.goto(routes.curso);
-  const other = page.getByRole("link", { name: /^Outros cursos de/ });
+  const other = page
+    .getByRole("complementary", { name: "Sobre o curso" })
+    .locator(".sheet")
+    .getByRole("link", { name: /^Outros cursos de/ });
+  const rest = await other.evaluate((node) => getComputedStyle(node).backgroundColor);
 
-  await expect(other).toHaveCSS("text-decoration-line", "underline");
-  await expect(other).toHaveCSS("text-decoration-color", "rgba(0, 0, 0, 0)");
+  await expect(other).toHaveCSS("transition-property", /background-color/);
   await other.hover();
-  await expect(other).not.toHaveCSS("text-decoration-color", "rgba(0, 0, 0, 0)");
+  await expect(other).not.toHaveCSS("background-color", rest);
 
   await page.goto(routes.estrategia);
   const sections = page.locator(".st-trail-parts[data-open] a");

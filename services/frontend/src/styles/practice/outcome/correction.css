@@ -31,9 +31,9 @@
   text-decoration-color: currentColor;
 }
 
-.sim-outcome .tag {
-  border-color: color-mix(in srgb, var(--tone) 40%, var(--line-strong));
-  color: var(--tone);
+[data-outcome="incorrect"] > .sim-outcome > .tag {
+  border-color: var(--danger-line);
+  color: var(--danger);
 }
 
 .sim-correction .pr-classification {
@@ -49,10 +49,6 @@
   color: inherit;
   opacity: 0.72;
   font-variant-numeric: tabular-nums;
-}
-
-.sim-corrections > .section-head > p {
-  color: inherit;
 }
 
 @media (prefers-reduced-motion: no-preference) {

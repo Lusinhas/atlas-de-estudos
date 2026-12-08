@@ -189,8 +189,8 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/study/catalog/](../../services/frontend/tests/study/catalog/)
 
-- [library.test.ts](../../services/frontend/tests/study/catalog/library.test.ts) — Confere que o rótulo e a arte da abertura da biblioteca vêm do nome e do ícone da categoria escolhida, que sem área a arte da biblioteca continua e que chaves herdadas do parâmetro de área valem como uma área desconhecida.
-- [request.test.ts](../../services/frontend/tests/study/catalog/request.test.ts) — Confere os parâmetros enviados à API, os caminhos antigos e atuais de estratégia e o tratamento de falhas e segmentos excedentes.
+- [library.test.ts](../../services/frontend/tests/study/catalog/library.test.ts) — Confere que o rótulo e a arte da abertura da biblioteca vêm do nome e do ícone da categoria escolhida, que sem área a arte da biblioteca continua e que chaves herdadas do parâmetro de área valem como uma área desconhecida, com o estado vazio **Nenhum curso encontrado**.
+- [request.test.ts](../../services/frontend/tests/study/catalog/request.test.ts) — Confere os parâmetros enviados à API, os caminhos antigos e atuais de estratégia, o estado vazio **Nenhuma aula encontrada** e o tratamento de falhas e segmentos excedentes.
 - [time.test.ts](../../services/frontend/tests/study/catalog/time.test.ts) — Confere o tempo em minutos abaixo de uma hora e em horas a partir dela, o relógio no cartão do curso sem o tempo zero e a capa do curso alimentada pelo total da API em vez da soma das aulas.
 
 #### [tests/study/flow/](../../services/frontend/tests/study/flow/)

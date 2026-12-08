@@ -71,14 +71,14 @@
 }
 
 .st-check:hover > .st-check-mark {
-  border-color: var(--success);
-  color: color-mix(in srgb, var(--success) 45%, transparent);
+  border-color: var(--text-soft);
+  color: var(--text-faint);
 }
 
 .st-check:has(> input:checked) > .st-check-mark {
-  border-color: var(--success);
-  background: var(--success-surface);
-  color: var(--success);
+  border-color: var(--choice);
+  background: var(--choice);
+  color: var(--text-soft);
 }
 
 .st-check:has(> input:focus-visible) {

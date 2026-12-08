@@ -33,6 +33,10 @@
   }
 }
 
+.sim-label-short {
+  display: none;
+}
+
 @media (max-width: 720px) {
   .sim-paging {
     display: grid;
@@ -43,6 +47,16 @@
     grid-column: 1 / -1;
     grid-row: 1;
     justify-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .sim-label-full {
+    display: none;
+  }
+
+  .sim-label-short {
+    display: inline;
   }
 }
 

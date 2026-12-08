@@ -5,7 +5,6 @@ export type Fact = [string, ReactNode];
 
 interface BlockProps {
   title: string;
-  detail?: ReactNode;
   label?: string;
   children: ReactNode;
 }
@@ -30,12 +29,11 @@ export function Rail({ label, children }: { label: string; children: ReactNode }
   );
 }
 
-export function Block({ title, detail, label, children }: BlockProps) {
+export function Block({ title, label, children }: BlockProps) {
   return (
     <section className="pr-block" aria-label={label}>
-      <header className="pr-block-title">
+      <header className="sheet-head">
         <h2>{title}</h2>
-        {detail && <span>{detail}</span>}
       </header>
       {children}
     </section>

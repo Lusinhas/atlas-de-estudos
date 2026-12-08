@@ -32,8 +32,9 @@
   width: 72px;
   aspect-ratio: 1;
   margin-bottom: var(--space-2);
+  border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
+  background: var(--raised);
 }
 
 .st-card-body > h3 {

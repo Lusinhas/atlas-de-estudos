@@ -55,8 +55,8 @@
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: var(--success-surface);
-  color: var(--success);
+  background: var(--choice);
+  color: var(--text-soft);
   transition:
     scale var(--duration-base) var(--ease-snap),
     opacity var(--duration-base) var(--ease-out);

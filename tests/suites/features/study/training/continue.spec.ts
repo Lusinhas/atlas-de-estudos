@@ -15,13 +15,17 @@ test("o treino indica como continuar e conta o progresso de cada etapa", async (
   await enrol(page, site);
   await page.goto(`${site.origin}/treinos/matematica`);
   const head = page.locator(".st-cover");
-  const stages = page.getByRole("navigation", { name: "Etapas do treino" });
-  const current = stages.getByRole("link", { name: /^Medição/ });
+  const facts = page
+    .getByRole("region", { name: "Medição" })
+    .locator("header .meta > span");
 
+  await expect(page.getByRole("navigation", { name: "Etapas do treino" })).toHaveCount(
+    0,
+  );
   await expect(
     head.getByRole("link", { name: "Começar: Unidades do desenho" }),
   ).toHaveAttribute("href", reading);
-  await expect(current).toHaveAccessibleName(/0 de 2 atividades concluídas$/);
+  await expect(facts).toHaveText(["Etapa 1 de 1", "2 atividades", "0/2 concluídas"]);
 
   await page
     .getByRole("checkbox", { name: /^Concluir: .*Unidades do desenho$/ })
@@ -30,18 +34,16 @@ test("o treino indica como continuar e conta o progresso de cada etapa", async (
     head.getByRole("link", { name: "Continuar treino: Medir um trajeto" }),
   ).toHaveAttribute("href", following);
   await expect(head.locator(".st-cover-progress")).toContainText("1 de 2 atividades");
-  await expect(current).toHaveAccessibleName(/1 de 2 atividades concluídas$/);
+  await expect(facts.last()).toHaveText("1/2 concluídas");
 
   await page.getByRole("checkbox", { name: /^Concluir: .*Medir um trajeto$/ }).check();
   await expect(
     head.getByRole("link", { name: "Escolher outro treino" }),
   ).toHaveAttribute("href", "/treinos");
-  await expect(current).toHaveAttribute("data-done", "true");
+  await expect(facts.last()).toHaveText("2/2 concluídas");
 
   await page.goto(`${site.origin}/treinos`);
-  const row = page
-    .getByRole("region", { name: "Treinos por disciplina" })
-    .locator(".st-item");
+  const row = page.getByRole("region", { name: "Disciplinas" }).locator(".st-item");
   await expect(
     row.getByRole("progressbar", { name: "Atividades concluídas" }),
   ).toHaveAttribute("value", "2");
@@ -54,7 +56,7 @@ test("as seções dos treinos trocam pela faixa de abas", async ({ page, site })
   const tracks = sections.getByRole("link", { name: "Treinos por disciplina" });
   const strategies = sections.getByRole("link", { name: "Estratégias de prova" });
 
-  const catalog = page.getByRole("region", { name: "Treinos por disciplina" });
+  const catalog = page.getByRole("region", { name: "Disciplinas" });
 
   await expect(tracks).toHaveAttribute("aria-current", "page");
   await expect(catalog.getByRole("link")).toHaveCount(1);

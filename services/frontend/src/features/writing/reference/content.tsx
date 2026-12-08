@@ -1,9 +1,8 @@
 import type { ReactNode } from "react";
-import { Fact } from "~/features/practice/layout";
+import { BoxHead, Fact } from "~/features/practice/layout";
 import { External, sourceAddress } from "~/features/writing/layout";
 import type { Reference } from "~/features/writing/reader";
 import { Icon } from "~/ui/elements";
-import { SectionTitle } from "~/ui/practice";
 
 type Variant = { standalone: boolean };
 type Use = Reference["uses"][number];
@@ -53,7 +52,7 @@ function Uses({ uses, standalone }: Variant & { uses: Use[] }) {
       <ul>
         {uses.map((use) => (
           <li key={use.trecho ?? use.tema}>
-            {use.eixo && <span className="tag area">{use.eixo}</span>}
+            {use.eixo && <span className="tag">{use.eixo}</span>}
             {use.tema && <Theme>{use.tema}</Theme>}
             {use.trecho && <p>{use.trecho}</p>}
           </li>
@@ -65,7 +64,7 @@ function Uses({ uses, standalone }: Variant & { uses: Use[] }) {
 
 function Heading({ standalone, children }: Variant & { children: ReactNode }) {
   return standalone ? (
-    <SectionTitle>{children}</SectionTitle>
+    <BoxHead title={children} />
   ) : (
     <h3 className="wr-ref-label">{children}</h3>
   );

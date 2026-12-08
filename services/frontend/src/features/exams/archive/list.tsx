@@ -1,5 +1,5 @@
 import type { Exam } from "~/features/exams/booklet";
-import { Row, range } from "~/features/practice/layout";
+import { BoxHead, Empty, Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
 import {
@@ -10,7 +10,6 @@ import {
   formatCount,
   Head,
   Pages,
-  SectionTitle,
 } from "~/ui/practice";
 import { Filters } from "./filters";
 
@@ -33,7 +32,7 @@ export function Exams({ url, listing }: { url: URL; listing: Listing<Exam> }) {
         }
       />
       <Filters url={url} facets={facets} total={found} />
-      <Results url={url} listing={listing} found={found} />
+      <Results url={url} listing={listing} found={found} archived={count > 0} />
     </Frame>
   );
 }
@@ -42,12 +41,14 @@ interface ResultsProps {
   url: URL;
   listing: Listing<Exam>;
   found: string;
+  archived: boolean;
 }
 
-function Results({ url, listing, found }: ResultsProps) {
+function Results({ url, listing, found, archived }: ResultsProps) {
   return (
     <section className="pr-panel" data-catalog-results tabIndex={-1}>
-      <SectionTitle detail={range(listing)}>{found}</SectionTitle>
+      <BoxHead title={found} meta={[range(listing)]} />
+      {!listing.items.length && <Missing archived={archived} />}
       <ul aria-label="Cadernos de prova" className="pr-list">
         {listing.items.map((exam) => (
           <Row
@@ -59,13 +60,24 @@ function Results({ url, listing, found }: ResultsProps) {
           />
         ))}
       </ul>
-      {!listing.items.length && (
-        <p className="pr-catalog-notice" role="status">
-          Nenhuma prova encontrada para essa seleção.
-        </p>
-      )}
       <Pages url={url} {...listing} />
     </section>
+  );
+}
+
+function Missing({ archived }: { archived: boolean }) {
+  if (!archived) {
+    return (
+      <Empty icon="exam" title="Nenhuma prova publicada">
+        Os cadernos aparecem aqui assim que forem publicados.
+      </Empty>
+    );
+  }
+
+  return (
+    <Empty icon="exam" title="Nenhuma prova encontrada">
+      Tente outro termo ou remova um filtro.
+    </Empty>
   );
 }
 

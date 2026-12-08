@@ -31,7 +31,7 @@ function Resolution({ q }: { q: Question }) {
       aria-label="Resolução do Atlas"
     >
       <details ref={panel} className="disclosure" data-panel-colors>
-        <PanelSummary>
+        <PanelSummary className="sheet-head">
           <h2>Resolução do Atlas</h2>
           <Toggle />
         </PanelSummary>

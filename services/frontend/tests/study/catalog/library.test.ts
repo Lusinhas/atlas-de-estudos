@@ -180,7 +180,8 @@ test("uma chave herdada no parâmetro de área equivale a uma área desconhecida
   const unknown = render("?area=desconhecida");
 
   expect(unknown).toContain('data-scene="stack"');
-  expect(unknown).toContain("Nenhum curso encontrado nesta seleção.");
+  expect(unknown).toContain("<h3>Nenhum curso encontrado</h3>");
+  expect(unknown).toContain("Escolha outra área ou veja todas as áreas.");
 
   for (const key of ["constructor", "__proto__", "toString", "hasOwnProperty"]) {
     expect(render(`?area=${key}`)).toBe(unknown);

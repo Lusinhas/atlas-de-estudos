@@ -1,4 +1,4 @@
-import { Row } from "~/features/practice/layout";
+import { BoxHead, Empty, Row } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import {
   activityPath,
@@ -7,7 +7,7 @@ import {
 } from "~/features/writing/activity";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { Icon } from "~/ui/elements";
-import { Frame, Head, Pages, SectionTitle } from "~/ui/practice";
+import { Frame, Head, Pages } from "~/ui/practice";
 import { Filters } from "./filters";
 import { writingRow } from "./rows";
 import { amount, type Section, sections, Tabs } from "./sections";
@@ -25,7 +25,6 @@ interface ResultsProps {
   listing: Listing<Item>;
   published: number;
   activity: boolean;
-  found: string;
 }
 
 export function Workshop({ url, listing, library }: Props) {
@@ -33,15 +32,11 @@ export function Workshop({ url, listing, library }: Props) {
   const first = tab === sections[0];
   const published = library.counts[tab.count];
   const activity = first && listing.page === 1 && guided(url);
-  const found = amount(listing.total + (activity ? 1 : 0), tab.unit);
+  const found = amount(listing.total, tab.unit);
 
   return (
     <Frame kind="writing">
-      <Head
-        title={tab.title}
-        description={tab.description}
-        meta={[amount(published, tab.unit)]}
-      />
+      <Head title={tab.title} description={tab.description} />
       <Tabs tab={tab} counts={library.counts} />
       {(published > 0 || first) && (
         <Filters url={url} tab={tab} facets={listing.facets ?? {}} total={found} />
@@ -52,23 +47,26 @@ export function Workshop({ url, listing, library }: Props) {
         listing={listing}
         published={published}
         activity={activity}
-        found={found}
       />
     </Frame>
   );
 }
 
-function Results({ url, tab, listing, published, activity, found }: ResultsProps) {
+function Results({ url, tab, listing, published, activity }: ResultsProps) {
   const first = tab === sections[0];
+  const meta = [amount(listing.total, tab.unit), activity && "1 atividade guiada"];
 
   return (
     <div className="pr-panel" data-catalog-results tabIndex={-1}>
-      <SectionTitle detail={found}>{tab.heading}</SectionTitle>
+      <BoxHead title={tab.heading} meta={meta} />
+      {!listing.items.length && !activity && (
+        <Missing tab={tab} published={published} />
+      )}
       <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
         {activity && (
           <Row
             href={activityPath}
-            marker={<Icon name="edit" size={16} />}
+            marker={<Icon name="track" size={16} />}
             facts={["Atividade guiada", "Adaptada pelo Atlas"]}
             title={activityTitle}
             action="Abrir atividade"
@@ -76,7 +74,6 @@ function Results({ url, tab, listing, published, activity, found }: ResultsProps
         )}
         {listing.items.map(writingRow)}
       </ul>
-      {!listing.items.length && !activity && <Empty tab={tab} published={published} />}
       <Pages url={url} {...listing} />
     </div>
   );
@@ -90,14 +87,20 @@ function guided(url: URL) {
   return !filtered || suggestsActivity(url);
 }
 
-function Empty({ tab, published }: { tab: Section; published: number }) {
+function Missing({ tab, published }: { tab: Section; published: number }) {
+  if (!published) {
+    return (
+      <Empty icon={tab.icon} title={tab.blank}>
+        {tab.empty}
+      </Empty>
+    );
+  }
+
   return (
-    <div className="pr-catalog-notice" role="status">
-      <p>
-        {published
-          ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."
-          : tab.empty}
-      </p>
-    </div>
+    <Empty icon={tab.icon} title={tab.missing}>
+      {tab.count === "repertoires"
+        ? "Tente outro termo de busca."
+        : "Tente outro termo ou remova um filtro."}
+    </Empty>
   );
 }

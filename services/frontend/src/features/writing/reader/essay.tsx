@@ -1,6 +1,6 @@
 import { Fact } from "~/features/practice/layout";
 import { Desk } from "~/features/writing/draft";
-import { External, sourceAddress } from "~/features/writing/layout";
+import { External, reference, sourceAddress } from "~/features/writing/layout";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { type Block, Frame, Head, Reading } from "~/ui/practice";
@@ -21,11 +21,7 @@ export function EssayPage({ essay }: { essay: Essay }) {
     >
       <Head
         title={essay.title}
-        meta={[
-          essay.institution?.shortName,
-          essay.year,
-          essay.theme && `Tema: ${essay.theme}`,
-        ]}
+        meta={reference(essay.institution?.shortName, essay.year, essay.theme)}
       />
       <Desk
         id={essay.slug ?? essay.id}

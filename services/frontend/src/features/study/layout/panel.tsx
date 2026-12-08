@@ -1,4 +1,5 @@
 import { type ReactNode, useId } from "react";
+import { Icon } from "~/ui/elements";
 
 interface PanelProps {
   title: ReactNode;
@@ -35,19 +36,21 @@ export function Panel({ title, meta = [], heading, results, children }: PanelPro
 }
 
 interface BlankProps {
+  icon: string;
+  title: string;
   children: ReactNode;
-  art?: ReactNode;
   action?: ReactNode;
 }
 
-export function Blank({ children, art, action }: BlankProps) {
+export function Blank({ icon, title, children, action }: BlankProps) {
   return (
-    <div className="st-blank" data-art={art ? true : undefined}>
-      {art}
-      <div>
-        <p role="status">{children}</p>
-        {action}
-      </div>
+    <div className="empty">
+      <span className="empty-tile" aria-hidden="true">
+        <Icon name={icon} size={20} />
+      </span>
+      <h3>{title}</h3>
+      <p role="status">{children}</p>
+      {action}
     </div>
   );
 }

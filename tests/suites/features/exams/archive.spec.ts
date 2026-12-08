@@ -23,8 +23,11 @@ test("o arquivo sem provas oferece só a busca", async ({ page, site }) => {
   await expect(
     bar.getByRole("button", { name: /^(Instituição|Ano|Fase)/ }),
   ).toHaveCount(0);
+  await expect(
+    page.locator("main").getByRole("heading", { name: "Nenhuma prova publicada" }),
+  ).toBeVisible();
   await expect(page.locator("main").getByRole("status")).toHaveText(
-    "Nenhuma prova encontrada para essa seleção.",
+    "Os cadernos aparecem aqui assim que forem publicados.",
   );
   await expect(page.locator("[data-catalog-results] h2")).toHaveText("0 provas");
   if (onPhone(page)) {

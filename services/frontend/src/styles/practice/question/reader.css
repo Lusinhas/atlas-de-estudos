@@ -16,8 +16,7 @@
 }
 
 .pr-sheet-body {
-  padding: var(--space-5) var(--sheet-pad) var(--space-4)
-    calc(var(--sheet-pad) + var(--gutter) + var(--space-3));
+  padding: var(--space-5) var(--sheet-pad) var(--space-4);
 }
 
 .pr-sheet-body > .pr-reading {
@@ -79,10 +78,6 @@
 @media (max-width: 720px) {
   .pr-sheet {
     --gutter: 30px;
-  }
-
-  .pr-sheet-body {
-    padding-left: var(--sheet-pad);
   }
 
   .pr-sheet-body > .pr-reading {

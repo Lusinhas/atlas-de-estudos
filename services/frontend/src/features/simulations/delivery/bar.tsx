@@ -1,3 +1,4 @@
+import { Label } from "~/features/simulations/reading";
 import { clock, type Session } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
 
@@ -67,23 +68,24 @@ function Clock({ session, now }: { session: Session; now: number }) {
 }
 
 function Deliver({ session, grading, deliver }: Omit<BarProps, "now">) {
-  const label = grading
-    ? "Corrigindo…"
+  const [full, short] = grading
+    ? ["Corrigindo…", "Corrigindo…"]
     : session.locked
-      ? "Tentar corrigir novamente"
-      : "Entregar simulado";
+      ? ["Tentar corrigir novamente", "Corrigir de novo"]
+      : ["Entregar simulado", "Entregar"];
 
   return (
     <button
       type="button"
       className="button primary sim-deliver"
+      aria-label={full}
       aria-busy={grading || undefined}
       disabled={grading}
       onClick={deliver}
     >
       <Icon name="done" size={16} />
-      <span key={label} className="arrive">
-        {label}
+      <span key={full} className="arrive">
+        <Label full={full} short={short} />
       </span>
     </button>
   );

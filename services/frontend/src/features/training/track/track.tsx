@@ -37,7 +37,9 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
     <>
       <Crumb trail={[places.training, { label: track.title }]} />
       <Head {...{ track, stages, stage, done, path, member }} />
-      {stage && <Overview {...{ path, stage, stages, done, member }} />}
+      {stage && stages.length > 1 && (
+        <Overview {...{ path, stage, stages, done, member }} />
+      )}
       {progress.unavailable && (
         <p role="status" className="notice warning">
           O progresso não pôde ser carregado.
@@ -107,7 +109,7 @@ function Vacant() {
 
   return (
     <Panel title="Etapas do treino">
-      <Blank action={action}>
+      <Blank icon="track" title="Atividades em preparação" action={action}>
         As atividades deste treino ainda não foram publicadas.
       </Blank>
     </Panel>

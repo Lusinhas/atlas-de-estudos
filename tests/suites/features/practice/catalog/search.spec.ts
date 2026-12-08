@@ -35,7 +35,10 @@ test("as coleções explicam uma busca sem resultados e a questão de redação 
   const query = "consulta-sem-correspondencia";
   await page.goto(`/questoes?busca=${query}`);
   const notice = page.locator("main").getByRole("status");
-  await expect(notice).toHaveText("Nenhuma questão corresponde a esses filtros.");
+  const missing = (name: string) =>
+    expect(page.locator("main").getByRole("heading", { name })).toBeVisible();
+  await missing("Nenhuma questão encontrada");
+  await expect(notice).toHaveText("Tente outro termo ou remova um filtro.");
 
   await page.goto(`/questoes?tipos=redacao&anos=2026&busca=${query}&dificuldades=alta`);
   const workshop = notice.getByRole("link", {
@@ -45,12 +48,15 @@ test("as coleções explicam uma busca sem resultados e a questão de redação 
   await workshop.click();
   await expect(page.getByRole("heading", { name: "Oficina de redação" })).toBeVisible();
 
-  const text = "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros.";
-  await expect(notice).toHaveText(text);
-  for (const path of ["/redacoes/modelos", "/redacoes/repertorios"]) {
-    await page.goto(`${path}?busca=${query}`);
-    await expect(notice).toHaveText(text);
-  }
+  const filtered = "Tente outro termo ou remova um filtro.";
+  await missing("Nenhuma proposta encontrada");
+  await expect(notice).toHaveText(filtered);
+  await page.goto(`/redacoes/modelos?busca=${query}`);
+  await missing("Nenhum modelo encontrado");
+  await expect(notice).toHaveText(filtered);
+  await page.goto(`/redacoes/repertorios?busca=${query}`);
+  await missing("Nenhum repertório encontrado");
+  await expect(notice).toHaveText("Tente outro termo de busca.");
 });
 
 test.describe("catálogo sem JavaScript", () => {

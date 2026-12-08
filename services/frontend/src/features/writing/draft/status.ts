@@ -23,8 +23,6 @@ const labels: Record<DraftState, string> = {
 
 export const stateTones: Partial<Record<DraftState, string>> = {
   failed: "danger",
-  changed: "warning",
-  saved: "success",
   unavailable: "danger",
 };
 

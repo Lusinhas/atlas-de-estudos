@@ -26,7 +26,7 @@
 }
 
 .st-complete:hover > [data-face="open"] > .icon {
-  color: var(--success);
+  color: var(--text);
 }
 
 .st-complete .st-done-mark {

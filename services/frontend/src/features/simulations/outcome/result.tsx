@@ -26,7 +26,7 @@ export function Result({ session, restart }: Props) {
         title="Resultado do simulado"
         meta={[
           `${score.correct} de ${total} ${total === 1 ? "correta" : "corretas"}`,
-          `Tempo total ${clock(spent)}`,
+          `Tempo total: ${clock(spent)}`,
         ]}
       />
       <KeepNote path="/simulados" />

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
 import { webAddress } from "~/ui/practice";
 
@@ -7,6 +8,23 @@ interface ExternalProps {
   label?: string;
   className?: string;
   children: ReactNode;
+}
+
+interface CitationProps {
+  text?: string;
+  href?: string;
+}
+
+export function reference(board?: string, year?: number | string, theme?: string) {
+  const facts = [
+    ["Banca", board],
+    ["Ano", year],
+    ["Tema", theme],
+  ];
+
+  return facts
+    .filter(([, value]) => value)
+    .map(([label, value]) => `${label}: ${value}`);
 }
 
 export function sourceAddress(href?: string) {
@@ -35,5 +53,30 @@ export function External({ href, label, className, children }: ExternalProps) {
       {children}
       <Icon name="externalFile" size={16} />
     </a>
+  );
+}
+
+export function Citation({ text, href }: CitationProps) {
+  const address = webAddress(href);
+  const label = text ? `Ver fonte: ${text} (abre em nova aba)` : undefined;
+
+  return (
+    <>
+      {text && <Prose compact="citation" text={text} />}
+      {address && (
+        <>
+          {" "}
+          <a
+            className="wr-source"
+            href={address}
+            aria-label={label ?? "Ver fonte (abre em nova aba)"}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Ver fonte
+          </a>
+        </>
+      )}
+    </>
   );
 }

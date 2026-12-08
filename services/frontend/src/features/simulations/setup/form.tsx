@@ -1,8 +1,8 @@
 import { type FormEvent, useState } from "react";
+import { BoxHead } from "~/features/practice/layout";
 import type { Catalog } from "~/features/practice/transport";
 import { begin, draw, invalidPlan, type Session } from "~/features/simulations/session";
 import { Icon, Toast } from "~/ui/elements";
-import { SectionTitle } from "~/ui/practice";
 import { Filters } from "./filters";
 import { Guide, type Plan, Settings, usePlan } from "./plan";
 
@@ -46,7 +46,7 @@ export function Setup({ catalog, start }: SetupProps) {
   return (
     <section className="pr-detail sim-configure">
       <form className="pr-panel sim-setup" onSubmit={submit} aria-busy={pending}>
-        <SectionTitle>Monte seu simulado</SectionTitle>
+        <BoxHead title="Monte seu simulado" />
         <div className="sim-settings">
           <Filters catalog={catalog} {...plan} />
           <Settings plan={plan} />

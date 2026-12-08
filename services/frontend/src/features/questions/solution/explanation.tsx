@@ -9,7 +9,7 @@ export function Solution({ q }: { q: Question }) {
   const provider =
     q.solution?.sourceProvider ?? source?.provider ?? "Consultar documento";
   const page = q.solution?.sourcePage ?? source?.page;
-  const label = page ? `${provider} · p. ${page}` : provider;
+  const label = page ? `${provider}, p. ${page}` : provider;
 
   return (
     <article aria-label="Resolução" className="pr-explanation">

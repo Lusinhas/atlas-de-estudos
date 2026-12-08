@@ -64,13 +64,13 @@
 }
 
 [aria-current] > .st-stages-number {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--choice);
+  color: var(--choice-ink);
 }
 
 [data-done] > .st-stages-number {
-  background: var(--success-surface);
-  color: var(--success);
+  background: var(--choice);
+  color: var(--text-soft);
 }
 
 .st-stages-title,
@@ -94,6 +94,14 @@
     flex: 1 0 auto;
     justify-content: center;
     padding-inline: var(--space-3);
+  }
+
+  .st-section-full {
+    display: none;
+  }
+
+  .tabs.st-sections > a::after {
+    content: attr(data-short);
   }
 
   .st-stages > ol {

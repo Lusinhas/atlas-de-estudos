@@ -35,7 +35,7 @@ export function Summary({ exam, questions }: Props) {
             Consultar gabarito
           </Jump>
         )}
-        <Jump href="/simulados">Montar um simulado</Jump>
+        <Jump href="/simulados">Montar simulado</Jump>
       </Block>
     </Rail>
   );

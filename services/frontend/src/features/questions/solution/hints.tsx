@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import { BoxHead } from "~/features/practice/layout";
 import { keyed } from "~/ui/common/keys";
 import { Icon } from "~/ui/elements";
-import { SectionTitle } from "~/ui/practice";
 
 export function Hints({ items }: { items: string[] }) {
   const [shown, reveal] = useState(0);
@@ -15,7 +15,7 @@ export function Hints({ items }: { items: string[] }) {
 
   return (
     <section className="pr-panel pr-hints" aria-label="Pistas da questão">
-      <SectionTitle detail={`${shown} de ${items.length}`}>Pistas</SectionTitle>
+      <BoxHead title="Pistas" meta={[`${shown} de ${items.length}`]} />
       <div aria-live="polite" aria-relevant="additions">
         {shown > 0 && (
           <ol ref={list}>

@@ -8,22 +8,20 @@
   box-shadow: var(--depth-rest);
 }
 
-.sim-card > header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 44px;
-  padding: 0 var(--space-2) 0 var(--space-4);
-  border-bottom: 1px solid var(--line);
+.sim-card > .sheet-head {
+  flex-wrap: nowrap;
 }
 
-.sim-card > header > h2 {
-  font: var(--weight-strong) var(--size-label) / 1.2 var(--font-ui);
-  letter-spacing: 0;
+.sim-card > .sheet-head > h2 {
+  flex: 1;
 }
 
-.sim-card > header > .button {
+.sim-card > .sheet-head > .button {
   display: none;
+  flex: none;
+  width: var(--control-height);
+  margin: calc(-1 * var(--space-3));
+  margin-inline-start: 0;
 }
 
 .sim-card > ol {
@@ -35,7 +33,7 @@
   list-style: none;
 }
 
-.sim-card button {
+.sim-card li > button {
   display: grid;
   justify-items: center;
   gap: 4px;
@@ -54,43 +52,38 @@
     color var(--tint-time) var(--ease-out);
 }
 
-.sim-card button:disabled {
+.sim-card li > button:disabled {
   cursor: not-allowed;
 }
 
-.sim-card button:hover:enabled {
+.sim-card li > button:hover:enabled {
   background: var(--overlay);
   color: var(--text);
 }
 
-.sim-card button > .pr-bubble {
+.sim-card li > button > .pr-bubble {
   width: 26px;
   height: 26px;
   border-style: dashed;
   font-size: var(--size-small);
 }
 
-.sim-card button[data-answered] > .pr-bubble {
+.sim-card li > button[data-answered] > .pr-bubble {
   border-style: solid;
   border-color: var(--select);
   background: var(--select);
   color: var(--select-ink);
 }
 
-.sim-card button[aria-current] {
-  border-color: var(--accent-line);
-  background: var(--accent-surface);
-  color: var(--text);
-}
-
-.sim-card button[aria-current] > .pr-bubble {
-  box-shadow:
-    0 0 0 3px var(--accent-surface),
-    0 0 0 4px var(--accent);
+.sim-card li > button[aria-current] {
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .sim-card button[data-answered] > .pr-bubble {
+  .sim-card li > button[data-answered] > .pr-bubble {
     animation: pr-mark var(--duration-base) var(--ease-snap);
   }
 }
@@ -137,7 +130,7 @@
       overlay var(--duration-slow) allow-discrete;
   }
 
-  .sim-card > header > .button {
+  .sim-card > .sheet-head > .button {
     display: inline-flex;
   }
 

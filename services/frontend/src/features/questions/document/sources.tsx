@@ -7,20 +7,36 @@ export function Sources({ blocks }: { blocks: Block[] }) {
     <div className="pr-citations">
       {keyed(blocks).map(({ key, value }) => (
         <p key={key}>
-          {value.url && /^https?:\/\//i.test(value.url) ? (
-            <a href={value.url} target="_blank" rel="noreferrer">
-              <Prose
-                compact="label"
-                text={[value.text ?? value.url, value.provider]
-                  .filter(Boolean)
-                  .join(" · ")}
-              />
-            </a>
-          ) : (
-            <Prose compact="citation" text={value.text} />
-          )}
+          <Citation block={value} />
         </p>
       ))}
     </div>
+  );
+}
+
+function Citation({ block }: { block: Block }) {
+  const link = block.url && /^https?:\/\//i.test(block.url) ? block.url : undefined;
+  const text = [block.text ?? (link ? undefined : block.url), block.provider]
+    .filter(Boolean)
+    .join(", ");
+
+  return (
+    <>
+      {text && <Prose compact="citation" text={text} />}
+      {link && (
+        <>
+          {" "}
+          <a
+            className="pr-source"
+            href={link}
+            aria-label={`Ver fonte${text ? `: ${text}` : ""} (abre em nova aba)`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Ver fonte
+          </a>
+        </>
+      )}
+    </>
   );
 }
