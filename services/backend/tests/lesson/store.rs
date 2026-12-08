@@ -3,7 +3,7 @@ use std::collections::BTreeMap;
 use rusqlite::{Connection, params_from_iter};
 use serde_json::{Value, json};
 
-use super::super::study::{CREATE, found, keys, update};
+use super::super::study::{CREATE, FORGET, RENAME, found, keys, update};
 
 const SET: &str = "json_set(document, '$.check', json(?3))";
 const REMOVE: &str = "json_remove(document, '$.check')";
@@ -97,6 +97,72 @@ fn saving_a_check_creates_the_study_only_when_the_lesson_has_none() {
     }
 
     assert_eq!(document(&db, "outra"), None);
+}
+
+#[test]
+fn every_reader_resolves_one_study_per_lesson() {
+    let db = database();
+
+    db.execute_batch(
+        r#"PRAGMA foreign_keys = OFF;
+        INSERT INTO lessons(id,module_id,slug,source_key,title,content,created_at)
+            VALUES ('l1','m','a-slug','z-key','Aula','[]','2026-01-01'),
+                   ('l2','m','so-slug',NULL,'Aula','[]','2026-01-01');
+        INSERT INTO lesson_studies VALUES
+            ('a-slug','"SLUG"'),('z-key','"KEY"'),('so-slug','"ONLY"');"#,
+    )
+    .unwrap();
+
+    let sql = "SELECT lessonId, document FROM atlas_lesson_study ORDER BY lessonId";
+    let mut statement = db.prepare(sql).unwrap();
+    let rows: Vec<(String, String)> = statement
+        .query_map([], |row| Ok((row.get(0)?, row.get(1)?)))
+        .unwrap()
+        .map(Result::unwrap)
+        .collect();
+
+    assert_eq!(
+        rows,
+        [
+            ("l1".into(), r#""KEY""#.into()),
+            ("l2".into(), r#""ONLY""#.into())
+        ]
+    );
+}
+
+#[test]
+fn renaming_a_lesson_carries_its_slug_study_and_deleting_drops_it() {
+    let db = database();
+
+    db.execute_batch(
+        r#"PRAGMA foreign_keys = OFF;
+        INSERT INTO lessons(id,module_id,slug,title,content,created_at)
+            VALUES ('l1','m','nova','Aula','[]','2026-01-01'),
+                   ('l2','m','comum','Aula','[]','2026-01-01');
+        INSERT INTO lesson_studies VALUES ('antiga','{"unit":1}'),('comum','{}');"#,
+    )
+    .unwrap();
+
+    run(
+        &db,
+        RENAME,
+        &[Some("antiga"), Some("nova"), None, Some("l1")],
+    );
+    assert_eq!(document(&db, "nova"), Some(json!({"unit": 1})));
+    assert_eq!(document(&db, "antiga"), None);
+
+    run(
+        &db,
+        RENAME,
+        &[Some("comum"), Some("outra"), None, Some("l1")],
+    );
+    assert_eq!(document(&db, "comum"), Some(json!({})));
+
+    run(&db, FORGET, &[None, Some("comum"), Some("l1")]);
+    assert_eq!(document(&db, "comum"), Some(json!({})));
+
+    run(&db, FORGET, &[None, Some("nova"), Some("l1")]);
+    assert_eq!(document(&db, "nova"), None);
 }
 
 #[test]

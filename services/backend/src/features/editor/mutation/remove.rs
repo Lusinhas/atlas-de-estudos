@@ -5,7 +5,7 @@ use worker::D1PreparedStatement;
 use crate::features::account::authorize;
 use crate::features::editor::{
     fields::Section,
-    media,
+    lesson, media,
     records::{read, review},
     relations,
 };
@@ -65,6 +65,7 @@ async fn dependents(
                 )
             })
             .collect(),
+        "lessons" => Ok(vec![lesson::forget(db, record)?]),
         "courses" => Ok(vec![db.sql(
             "DELETE FROM course_study_orders WHERE course_slug=?",
             std::slice::from_ref(&record["slug"]),

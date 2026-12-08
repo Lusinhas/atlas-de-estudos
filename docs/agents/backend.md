@@ -63,6 +63,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0127_listing.sql](../../services/backend/migrations/0127_listing.sql) — Indexa as provas pelo ano e pelo título nos dois sentidos, cobrindo as colunas das facetas, e as propostas verificadas e os modelos para a ordem crescente e para a banca escrita, de modo que listas, facetas e o filtro `boards` não varrem as tabelas.
   - [0128_identity.sql](../../services/backend/migrations/0128_identity.sql) — Cria `site_icons`, com a chave `<sha256>.<extensão>` conferida contra o tipo, o tamanho e o lado quadrado, e a linha única `site_identity`, com nome, nome curto, ícone protegido por `ON DELETE RESTRICT`, horário e autor da alteração, semeada com os valores padrão.
   - [0129_purge.sql](../../services/backend/migrations/0129_purge.sql) — Acrescenta `purged` a `student_notebook_usage` e o gatilho que guarda a posição da última exclusão removida pela limpeza de 90 dias.
+  - [0130_studies.sql](../../services/backend/migrations/0130_studies.sql) — Cria `atlas_lesson_study`, que escolhe um documento de estudo por aula, pelo `source_key` ou, na falta dele, pelo `slug`, e refaz `atlas_offline` sobre ela.
 
 </details>
 

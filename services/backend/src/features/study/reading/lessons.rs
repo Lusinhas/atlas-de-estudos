@@ -14,11 +14,11 @@ const DETAIL: &str = r#"
     SELECT l.*, r.content AS "@content", s.document AS "@study"
     FROM atlas_lesson l
     JOIN lessons r ON r.id = l.id
-    LEFT JOIN lesson_studies s ON s.source_key IN (r.source_key, r.slug)
+    LEFT JOIN atlas_lesson_study s ON s.lessonId = l.id
     WHERE (l.id = ?1 OR l.slug = ?1 OR l.urlSlug = ?1)
         AND (?2 = '' OR l.courseSlug = ?2)
         AND (?3 = '' OR (l.courseSlug = ?4) = (?3 = 'strategy'))
-    ORDER BY l.position, s.source_key IS NOT r.source_key
+    ORDER BY l.position
     LIMIT 1
 "#;
 

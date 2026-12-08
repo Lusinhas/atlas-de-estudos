@@ -38,7 +38,7 @@ pub async fn load(db: &Store, id: &str) -> Result<Value, Error> {
     let row = db
         .rows(
             "SELECT json_extract(s.document,'$.assessment') AS \"@assessment\"
-        FROM atlas_lesson l JOIN lesson_studies s ON s.source_key IN (l.slug,l._source)
+        FROM atlas_lesson l JOIN atlas_lesson_study s ON s.lessonId = l.id
         WHERE l.id=?",
             &[id],
         )
