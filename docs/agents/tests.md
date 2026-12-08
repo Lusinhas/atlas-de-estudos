@@ -156,7 +156,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **profile/**
 
       - [appearance.spec.ts](../../tests/suites/features/profile/appearance.spec.ts) — Troca o tema em **Aparência** pelo grupo de rádios, confere o cookie e a escolha depois de recarregar, volta a **Sistema** e pausa e retoma as animações sem mudar a largura do botão.
-      - [notebook.spec.ts](../../tests/suites/features/profile/notebook.spec.ts) — Confere que **Apagar meu caderno** começa em **Cancelar**, fecha com Escape sem chamar a API e envia `DELETE /api/notebook` com a conta da página em `X-Atlas-Student` ao confirmar, que uma recusa fica na própria janela, que `OWNER_MISMATCH` recarrega a página e que as páginas da conta não mencionam o cofre.
+      - [notebook.spec.ts](../../tests/suites/features/profile/notebook.spec.ts) — Confere que **Apagar meu caderno** começa em **Cancelar**, fecha com Escape sem chamar a API e envia `DELETE /api/notebook` com a conta da página em `X-Atlas-Student` ao confirmar, que uma recusa fica na própria janela, que `OWNER_MISMATCH` recarrega a página, conferido depois do evento `load` do novo documento, e que as páginas da conta não mencionam o cofre.
       - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Confere a persistência e a remoção do nome de usuário no **Perfil**, o aviso de erro da troca de senha visível sobre a janela de configuração e a expansão dos formulários do **Perfil** e de **Segurança** pelo teclado com as duas preferências de movimento.
 
     - **recovery/**

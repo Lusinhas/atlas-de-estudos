@@ -91,9 +91,11 @@ test("outra conta na sessão recarrega a página em vez de apagar o caderno", as
     await page.evaluate(() => Object.assign(window, { stale: true }));
     await page.getByRole("button", { name: "Apagar meu caderno" }).click();
     const dialog = page.getByRole("dialog", { name: "Apagar todo o seu caderno?" });
+    const reloaded = page.waitForEvent("load");
     await dialog.getByRole("button", { name: "Apagar meu caderno" }).click();
+    await reloaded;
 
-    await expect.poll(() => page.evaluate(() => "stale" in window)).toBe(false);
+    expect(await page.evaluate(() => "stale" in window)).toBe(false);
     await expect(
       page.getByRole("button", { name: "Apagar meu caderno" }),
     ).toBeVisible();
