@@ -28,9 +28,12 @@ test("as fontes de uma seção viram notas de margem ao lado do texto", async ({
   await expect(source).toHaveAttribute("target", "_blank");
   await expect(note).toContainText("IBGE");
   expect(await placement(page)).toBe("margem");
-  await expect(
-    page.locator("summary").filter({ hasText: "Fontes da aula" }),
-  ).toBeVisible();
+  const sources = page.getByRole("region", { name: "Fontes da aula" });
+  await expect(sources).toBeVisible();
+  await expect(sources.getByRole("link", { name: /^Atlas escolar/ })).toHaveAttribute(
+    "href",
+    atlas,
+  );
 
   await page.setViewportSize({ width: 390, height: 844 });
   await expect.poll(() => placement(page)).toBe("abaixo");

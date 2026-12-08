@@ -7,19 +7,21 @@ test("as respostas da verificação mudam de cor com transição", async ({ page
   await page.goto(routes.exercicios);
   await page.getByRole("button", { name: "Iniciar verificação" }).click();
   const option = page
-    .getByRole("group", { name: "Questão 1" })
+    .getByRole("group", { name: "Questão 1 de 3" })
     .locator("label")
     .first();
+  const expected = {
+    label: ["background-color", "color"],
+    bubble: ["background-color", "border-color", "color"],
+  };
 
-  for (const pseudo of [undefined, "::before"]) {
-    const transition = await option.evaluate(
-      (node, element) => getComputedStyle(node, element).transitionProperty,
-      pseudo,
+  for (const [part, properties] of Object.entries(expected)) {
+    const target = part === "label" ? option : option.locator(".st-bubble");
+    const transition = await target.evaluate(
+      (node) => getComputedStyle(node).transitionProperty,
     );
 
-    expect(transition.split(", ")).toEqual(
-      expect.arrayContaining(["background-color", "border-color", "color"]),
-    );
+    expect(transition.split(", ")).toEqual(expect.arrayContaining(properties));
   }
 });
 
@@ -55,7 +57,10 @@ test("os links de estudo deixam o sublinhado pronto antes da passagem", async ({
 
   if (await outline.isVisible()) {
     await expect(entry).toHaveAttribute("data-invert", "");
-    await expect(entry.locator("small")).toHaveCSS("transition-property", /color/);
+    await expect(entry.locator(".st-outline-number")).toHaveCSS(
+      "transition-property",
+      /color/,
+    );
   }
 });
 

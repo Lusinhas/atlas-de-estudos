@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { ExampleCard } from "~/features/reading/examples";
+import { ExampleCard, Origin } from "~/features/reading/examples";
 import type { Example } from "~/features/reading/publication";
 
 const example: Example = {
@@ -9,49 +9,60 @@ const example: Example = {
   year: 2026,
   number: 1,
   prompt: "Qual é o comprimento do trajeto em metros?",
+  method: "Use a escala indicada no desenho.",
   answer: "Dez metros.",
   steps: ["Multiplique pela escala."],
 };
 
-const data =
-  '<dl class="facts"><div><dt>Banca</dt><dd>BL</dd></div>' +
-  "<div><dt>Ano</dt><dd>2026</dd></div><div><dt>Questão</dt><dd>1</dd></div></dl>";
+const line =
+  '<p class="meta"><span>Baseado em <b class="st-origin-exam">BL 2026</b></span> ' +
+  "<span>Questão 1</span></p>";
 
-test("a questão do banco abre o destino na mesma aba por uma ação própria", () => {
-  const html = citation({ questionId: "razao" });
+test("a questão do banco abre a questão original na mesma aba", () => {
+  const html = origin({ questionId: "razao" });
 
-  expect(html).toContain(data);
-  expect(html).toContain('<a class="button small" href="/questoes/razao">');
-  expect(html).toContain("Abrir questão");
+  expect(html).toContain(line);
+  expect(html).toContain('<a class="st-origin-link" href="/questoes/razao">');
+  expect(html).toContain("Ver questão original");
   expect(html).not.toContain("target=");
 });
 
 test("o PDF da prova abre em nova aba e avisa no nome", () => {
-  const html = citation({ sourceUrl: "https://atlas.test/prova.pdf" });
+  const html = origin({ sourceUrl: "https://atlas.test/prova.pdf" });
 
   expect(html).toContain('href="https://atlas.test/prova.pdf"');
   expect(html).toContain('target="_blank"');
   expect(html).toContain(
-    'PDF da prova<span class="visually-hidden"> (abre em nova aba)</span>',
+    'Ver prova original<span class="visually-hidden"> (PDF, abre em nova aba)</span>',
   );
 });
 
-test("a citação sem fonte mostra os dados sem destino nem indicação", () => {
-  const html = citation({});
+test("a origem sem fonte mostra banca, ano e número sem destino", () => {
+  const html = origin({});
 
-  expect(html).toStartWith('<div class="st-examplecard"><div class="st-citation">');
-  expect(html).toContain("<small>Questão de origem</small>");
-  expect(html).toContain(data);
+  expect(html).toStartWith('<div class="st-origin">');
+  expect(html).toContain(line);
   expect(html).not.toContain("<a");
-  expect(html).not.toContain("st-cue");
   expect(html).not.toContain("aria-label");
-  expect(html).not.toContain("PDF da prova");
 });
 
-function citation(source: Partial<Example>) {
-  const html = renderToStaticMarkup(
-    createElement(ExampleCard, { example: { ...example, ...source } }),
-  );
+test("o exemplo sem banca não mostra a linha de origem", () => {
+  expect(origin({ board: undefined, year: undefined })).toBe("");
+});
 
-  return html.slice(0, html.indexOf('<div class="st-examplebody">'));
+test("o ponto de partida fica numa caixa neutra antes da resolução", () => {
+  const html = renderToStaticMarkup(createElement(ExampleCard, { example }));
+  const hint = html.indexOf('<aside class="st-hint">');
+
+  expect(hint).toBeGreaterThan(html.indexOf('<div class="st-prompt">'));
+  expect(html.indexOf("Ver resolução e resposta")).toBeGreaterThan(hint);
+  expect(html).toContain("Ponto de partida");
+  expect(html).toContain('<ol class="st-steps">');
+  expect(html).toContain('<div class="st-answer">');
+});
+
+function origin(source: Partial<Example>) {
+  return renderToStaticMarkup(
+    createElement(Origin, { example: { ...example, ...source } }),
+  );
 }

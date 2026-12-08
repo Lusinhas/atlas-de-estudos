@@ -1,12 +1,14 @@
 import type { Ref } from "react";
 import { RichText } from "~/ui/content";
-import { type Item, options, type Score } from "./model";
-
-type Result = Score["items"][number];
+import { Icon } from "~/ui/elements";
+import { Response, type Result } from "./marks";
+import { type Item, options, padded } from "./model";
+import { Option } from "./option";
 
 interface Props {
   item: Item;
   number: number;
+  total?: number;
   answer?: string;
   select: (letter: string) => void;
   disabled: boolean;
@@ -14,62 +16,58 @@ interface Props {
   legend?: Ref<HTMLLegendElement>;
 }
 
-export function QuestionGroup({
-  item,
-  number,
-  answer,
-  select,
-  disabled,
-  result,
-  legend,
-}: Props) {
-  const explanation = result?.explanation;
+export function QuestionGroup(props: Props) {
+  const { item, answer, result } = props;
 
   return (
-    <fieldset className="st-question" disabled={disabled}>
-      <legend ref={legend} tabIndex={legend ? -1 : undefined}>
-        Questão {number}
-      </legend>
-      <RichText value={item.context} />
-      <RichText value={item.prompt ?? item.statement} />
-      {options(item).map((choice) => (
-        <label
-          key={choice.letter}
-          data-letter={choice.letter}
-          data-correct={grade(choice.letter, answer, result)}
-        >
-          <input
-            type="radio"
-            name={item.id}
-            value={choice.letter}
-            checked={answer === choice.letter}
-            onChange={() => select(choice.letter)}
-          />
-          <RichText value={choice.content} />
-          {choice.asset && <RichText value={{ type: "image", asset: choice.asset }} />}
-        </label>
-      ))}
-      {result && (
-        <div role="status" data-correct={result.correct}>
-          <strong>{result.correct ? "Correta" : "Rever questão"}</strong>
-          {result.answer && <p>Gabarito · {result.answer}</p>}
-          <RichText
-            value={typeof explanation === "string" ? explanation : explanation?.steps}
-          />
+    <div className="st-qsheet" data-grade={result ? String(result.correct) : undefined}>
+      <fieldset className="st-qsheet-set" disabled={props.disabled}>
+        <Head {...props} />
+        {!!item.context && (
+          <div className="st-qsheet-context">
+            <RichText value={item.context} />
+          </div>
+        )}
+        <div className="st-qsheet-body">
+          <RichText value={item.prompt ?? item.statement} />
         </div>
-      )}
-    </fieldset>
+        <div className="st-options">
+          {options(item).map((choice) => (
+            <Option
+              key={choice.letter}
+              choice={choice}
+              name={item.id}
+              answer={answer}
+              result={result}
+              select={props.select}
+            />
+          ))}
+        </div>
+        {result && <Response result={result} answer={answer} />}
+      </fieldset>
+    </div>
   );
 }
 
-function grade(letter: string, answer?: string, result?: Result) {
-  if (!result) {
-    return undefined;
-  }
+function Head({ number, total, result, legend }: Props) {
+  const place = total ? `Questão ${number} de ${total}` : `Questão ${number}`;
 
-  if (result.answer?.toUpperCase() === letter.toUpperCase()) {
-    return true;
-  }
-
-  return letter === answer ? result.correct : undefined;
+  return (
+    <legend ref={legend} tabIndex={legend ? -1 : undefined} className="st-qsheet-head">
+      <span className="visually-hidden">
+        {place}
+        {result ? ", " : ""}
+      </span>
+      <span className="st-qsheet-number" aria-hidden="true">
+        <span>Questão</span> <b>{padded(number)}</b>
+        {total ? <span> de {padded(total)}</span> : null}
+      </span>
+      {result && (
+        <span className="st-qsheet-status">
+          <Icon name={result.correct ? "correct" : "close"} size={16} />
+          {result.correct ? "Correta" : "Incorreta"}
+        </span>
+      )}
+    </legend>
+  );
 }

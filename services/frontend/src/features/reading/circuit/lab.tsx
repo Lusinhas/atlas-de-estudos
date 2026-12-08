@@ -1,6 +1,6 @@
 import { useState } from "react";
+import { Box } from "~/features/reading/boxes";
 import { current, useExperiment } from "~/features/reading/experiment";
-import { Icon } from "~/ui/elements";
 import { CircuitDiagram } from "./diagram";
 import { Review } from "./review";
 
@@ -30,13 +30,7 @@ function Experiment({ id, round, next, arrived }: Props) {
   const { base, trial, change } = lab;
 
   return (
-    <section className="st-panel st-pilot">
-      <header className="st-head">
-        <h2>
-          <Icon name="adjust" size={16} />
-          Experimente a lei de Ohm
-        </h2>
-      </header>
+    <Box title="Experimente a lei de Ohm" icon="adjust" className="st-pilot" bare>
       <div ref={lab.body} className="st-pilot-body" tabIndex={-1}>
         <p>
           Uma fonte ideal de {base.volts} V está ligada a um resistor de {base.ohms} Ω.
@@ -75,6 +69,6 @@ function Experiment({ id, round, next, arrived }: Props) {
           <Review lab={lab} next={next} />
         )}
       </div>
-    </section>
+    </Box>
   );
 }

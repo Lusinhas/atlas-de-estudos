@@ -11,23 +11,24 @@
 .st-steps li {
   position: relative;
   min-height: var(--space-6);
-  padding-inline-start: calc(var(--space-8) + var(--space-3));
+  padding-inline-start: calc(var(--space-6) + var(--space-3));
   counter-increment: step;
 }
 
 .st-steps li::before {
-  content: counter(step, decimal-leading-zero) / "";
+  content: counter(step) / "";
   position: absolute;
   inset: 0.15em auto auto 0;
   display: grid;
   place-items: center;
-  width: var(--space-8);
+  width: var(--space-6);
   height: var(--space-6);
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--sunken);
-  color: var(--area);
-  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 .st-steps li > .katex-display:only-child {
@@ -35,22 +36,28 @@
   text-align: left;
 }
 
-:is(.st-answer, .st-worked-answer) {
+.st-answer,
+.st-worked-answer {
   display: grid;
   gap: var(--space-2);
   padding: var(--space-3) var(--space-4);
   border: 1px solid var(--success-line);
-  border-inline-start-width: 3px;
   border-radius: var(--radius-m);
   background: var(--success-surface);
   color: var(--text);
 }
 
-:is(.st-answer h3, .st-worked-answer > strong) {
+.st-answer h3,
+.st-worked-answer > strong {
   display: flex;
   align-items: center;
   gap: var(--space-2);
   color: var(--success);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.st-answer .rich {
+  color: var(--text);
 }
 
 .st-worked-answer dl {
@@ -76,7 +83,7 @@
 }
 
 .st-exercise .st-summary .disclosure-content > .rich {
-  padding: var(--space-4) var(--space-5) var(--space-5);
+  padding: var(--space-4) var(--pad-box) var(--pad-box);
   border-top: 1px solid var(--line);
 }
 
@@ -90,8 +97,8 @@
 }
 
 .st-exercise .st-summary .rich > ol > li::marker {
-  color: var(--area);
-  font: var(--weight-medium) 0.9em var(--font-ui);
+  color: var(--text-faint);
+  font: var(--weight-strong) 0.9em var(--font-ui);
 }
 
 .st-exercise .st-summary .rich li > p {

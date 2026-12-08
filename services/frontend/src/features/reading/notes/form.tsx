@@ -1,7 +1,7 @@
-import { Panel } from "~/features/reading/materials";
+import { Box } from "~/features/reading/boxes";
 import { SignIn, useMember } from "~/features/study/progress";
-import { Icon, Toast } from "~/ui/elements";
 import { useDraft } from "./draft";
+import { Field, Save } from "./field";
 
 interface Props {
   id: string;
@@ -10,81 +10,77 @@ interface Props {
   exercise?: boolean;
 }
 
+const anchor = "minhas-anotacoes";
+
 export function Notes(props: Props) {
   const member = useMember();
-  const form = member === false ? <Visitor {...props} /> : <Entry {...props} />;
 
-  return props.exercise ? (
-    form
-  ) : (
-    <Panel title="Minhas anotações" icon="annotation">
-      {form}
-    </Panel>
+  if (member === false) {
+    return props.exercise ? <Invite /> : <VisitorBox />;
+  }
+
+  return props.exercise ? <Answer {...props} /> : <NoteBox {...props} />;
+}
+
+function NoteBox(props: Props) {
+  const note = useDraft(props);
+  const strategy = props.url.startsWith("/treinos/estrategias");
+  const foot = (
+    <>
+      <p className="hint">A anotação fica guardada em Meu caderno.</p>
+      <Save note={note} label="Salvar anotação" />
+    </>
+  );
+
+  return (
+    <Box id={anchor} title="Minhas anotações" icon="annotation" foot={foot}>
+      <Field
+        note={note}
+        label={strategy ? "Anotação sobre a estratégia" : "Anotação sobre a aula"}
+        placeholder="Registre uma ideia ou dúvida desta aula."
+      />
+    </Box>
   );
 }
 
-function Visitor({ exercise }: Props) {
+function Answer(props: Props) {
+  const note = useDraft(props);
+
   return (
-    <div className="st-notes st-visitor">
-      <p>
-        {exercise
-          ? "Entre para guardar seu raciocínio no caderno."
-          : "Entre para anotar ideias e dúvidas desta aula no seu caderno."}
-      </p>
-      <SignIn label="Entre para anotar" quiet />
+    <div className="st-answer-note">
+      <Field
+        note={note}
+        label="Sua resposta"
+        placeholder="Escreva seu raciocínio."
+        compact
+      />
+      <div className="st-answer-actions">
+        <Save note={note} label="Salvar resposta" small />
+      </div>
     </div>
   );
 }
 
-function Entry(props: Props) {
-  const { exercise, url } = props;
-  const { draft, notice, unavailable, busy, save, write, dismiss } = useDraft(props);
-  const label = exercise
-    ? "Sua resposta"
-    : url.startsWith("/treinos/estrategias")
-      ? "Anotação sobre a estratégia"
-      : "Anotação sobre a aula";
-
+function VisitorBox() {
   return (
-    <div className="st-notes" aria-busy={busy}>
-      <fieldset className="st-entry">
-        <label>
-          <span className={exercise ? "label" : "visually-hidden"}>{label}</span>
-          <textarea
-            rows={exercise ? 3 : 5}
-            value={draft ?? ""}
-            readOnly={draft === null || busy}
-            onChange={(event) => write(event.target.value)}
-            placeholder={
-              exercise
-                ? "Escreva seu raciocínio."
-                : "Registre uma ideia ou dúvida desta aula."
-            }
-          />
-        </label>
-        <div className="st-entry-actions">
-          <button
-            type="button"
-            className={exercise ? "button small" : "button"}
-            disabled={!draft?.trim() || busy}
-            onClick={save}
-          >
-            <Icon name="save" size={16} />
-            <span>
-              {busy ? "Salvando…" : exercise ? "Salvar resposta" : "Salvar anotação"}
-            </span>
-          </button>
-          {!exercise && (
-            <p className="hint">A anotação fica guardada em Meu caderno.</p>
-          )}
-        </div>
-        {unavailable && (
-          <p className="hint" role="status">
-            Recarregue a página para abrir este registro.
-          </p>
-        )}
-        <Toast message={notice?.message ?? ""} tone={notice?.tone} dismiss={dismiss} />
-      </fieldset>
+    <Box
+      id={anchor}
+      title="Minhas anotações"
+      icon="annotation"
+      foot={<SignIn label="Entre para anotar" />}
+    >
+      <p className="st-remark">
+        Entre para anotar ideias e dúvidas desta aula no seu caderno.
+      </p>
+    </Box>
+  );
+}
+
+function Invite() {
+  return (
+    <div className="st-notes st-visitor">
+      <p>Entre para guardar seu raciocínio no caderno.</p>
+      <SignIn label="Entre para anotar" quiet />
     </div>
   );
 }

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Progress } from "~/features/reading/actions/progress";
+import type { Progress } from "~/features/reading/progress";
 import type { Quiz, Score } from "~/features/study/questions";
 
 export function useQuiz(id: string, progress: Progress) {
@@ -23,6 +23,7 @@ export function useQuiz(id: string, progress: Progress) {
       const response = await fetch(url);
 
       if (!response.ok) {
+        void response.body?.cancel();
         throw new Error("Não foi possível abrir a verificação.");
       }
 

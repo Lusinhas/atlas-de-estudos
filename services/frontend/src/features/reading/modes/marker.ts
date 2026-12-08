@@ -1,57 +1,51 @@
 import { useLayoutEffect, useRef } from "react";
 import type { Mode } from "./options";
 
-export function useMarker(mode: Mode) {
-  const rail = useRef<HTMLDivElement>(null);
+export function useInk(mode: Mode) {
+  const list = useRef<HTMLOListElement>(null);
 
   useLayoutEffect(() => {
-    const container = rail.current;
-    const tab = container?.querySelector<HTMLElement>(`a[data-mode="${mode}"]`);
+    const rail = list.current;
+    const step = rail?.querySelector<HTMLElement>(`a[data-mode="${mode}"]`);
 
-    if (!container || !tab) {
+    if (!rail || !step) {
       return;
     }
 
-    const measure = () => paint(container, tab);
+    const measure = () => paint(rail, step);
+    const observer = new ResizeObserver(measure);
 
     measure();
-    center(container.parentElement, tab);
+    observer.observe(rail);
 
-    const observer = new ResizeObserver(measure);
-    observer.observe(container);
-    for (const anchor of container.querySelectorAll("a")) {
-      observer.observe(anchor);
+    for (const link of rail.querySelectorAll("a")) {
+      observer.observe(link);
     }
 
     return () => observer.disconnect();
   }, [mode]);
 
-  return rail;
+  return list;
 }
 
-function paint(container: HTMLElement, tab: HTMLElement) {
-  const bounds = container.getBoundingClientRect();
-  const item = tab.getBoundingClientRect();
-  const edges = [
-    item.top - bounds.top,
-    bounds.right - item.right,
-    bounds.bottom - item.bottom,
-    item.left - bounds.left,
-  ].map((offset) => `${offset}px`);
+function paint(rail: HTMLElement, step: HTMLElement) {
+  const bounds = rail.getBoundingClientRect();
+  const item = step.getBoundingClientRect();
+  const values = {
+    "--ink-x": item.left - bounds.left - rail.clientLeft,
+    "--ink-y": item.top - bounds.top - rail.clientTop,
+    "--ink-w": item.width,
+    "--ink-h": item.height,
+  };
 
-  container.style.setProperty(
-    "--mode-clip",
-    `inset(${edges.join(" ")} round var(--radius-m))`,
-  );
-}
-
-function center(track: HTMLElement | null, tab: HTMLElement) {
-  if (!track || track.scrollWidth <= track.clientWidth) {
-    return;
+  for (const [name, value] of Object.entries(values)) {
+    rail.style.setProperty(name, `${value}px`);
   }
 
-  const left = tab.offsetLeft - (track.clientWidth - tab.offsetWidth) / 2;
-  const smooth = matchMedia("(prefers-reduced-motion: no-preference)").matches;
-
-  track.scrollTo({ left, behavior: smooth ? "smooth" : "instant" });
+  if (!rail.dataset.ink) {
+    rail.dataset.ink = "placed";
+    requestAnimationFrame(() => {
+      rail.dataset.ink = "ready";
+    });
+  }
 }

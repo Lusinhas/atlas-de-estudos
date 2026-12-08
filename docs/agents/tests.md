@@ -145,21 +145,25 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **course/**
         - [resume.spec.ts](../../tests/suites/features/study/course/resume.spec.ts) — Com um estudante conectado, troca **Começar: <aula>** por **Continuar: <aula>** e por **Rever o curso** na capa, confere o medidor da coluna lateral, a numeração 1.1 e a marca **Concluída** só nas aulas feitas.
       - **examples/**
-        - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a questão de origem sem fonte mostra banca, ano e número como dados, sem link, aviso de nova aba, indicação de destino nem inversão sob o ponteiro.
+        - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a origem do exemplo aparece no cabeçalho como **Baseado em BL 2026 · Questão 1**, sem link quando não há fonte e alinhada ao título, e que o **Ponto de partida** e a resposta ficam em caixas próprias.
+      - **outline/**
+        - [spy.spec.ts](../../tests/suites/features/study/outline/spy.spec.ts) — Confere que a caixa **Nesta estratégia** marca a seção em leitura e as já lidas ao rolar, conta as seções lidas, leva às partes seguintes sem recarregar e que as caixas da leitura repetem os números do sumário.
+      - **quiz/**
+        - [cards.spec.ts](../../tests/suites/features/study/quiz/cards.spec.ts) — Confere a explicação inicial da verificação com dados e **Iniciar verificação** abaixo dela, uma folha por questão com o contador de respondidas e o que falta, e depois da correção o estado no cabeçalho de cada folha, o círculo de caneta, o gabarito omitido e o resumo da nota com **Rever a teoria**.
       - **reader/**
-        - [modes.spec.ts](../../tests/suites/features/study/reader/modes.spec.ts) — Realinha a seleção das abas de modo a cada largura e confere a largura da página durante a troca animada.
+        - [modes.spec.ts](../../tests/suites/features/study/reader/modes.spec.ts) — Confere que a marca em cinza suave da sequência de modos acompanha a etapa aberta em cada largura sem rolagem horizontal, a largura da página durante a troca animada e a troca de modo pelo histórico sem recarregar.
         - [opening.spec.ts](../../tests/suites/features/study/reader/opening.spec.ts) — Segue a abertura da unidade pela sequência de estudo até a primeira aula e confere o texto sem rolagem interna.
-        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Com um estudante conectado, confere se concluir a leitura e passar na verificação libera a aula rápida, abre o menu **Tamanho do texto** e verifica as cores de sucesso do retorno e o foco da verificação.
-        - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre o sumário **Nesta estratégia** pelo teclado e pelo toque e guarda uma anotação no caderno do estudante conectado.
+        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Com um estudante conectado, confere a explicação da Aula rápida bloqueada, o menu **Tamanho do texto**, **Concluir sem verificar** e **Concluída** em cinza suave com a transição só depois do clique, as cores do retorno nas folhas da verificação e o foco na primeira questão, também depois de uma falha ao abrir.
+        - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre o sumário **Nesta estratégia** na coluna lateral e no painel recolhível do celular, guarda uma anotação na caixa **Minhas anotações** e confere que **Tamanho do texto** e **Baixar para ler sem rede** ficam separados no cabeçalho, com dica.
       - **reading/**
-        - [finish.spec.ts](../../tests/suites/features/study/reading/finish.spec.ts) — Segue **Fazer a verificação** do bloco **Ao terminar** sem recarregar, confere o foco, o registro da leitura ao passar, os estados nas abas e **Abrir a Aula rápida**, e o próximo passo do bloco em outros modos.
-        - [margin.spec.ts](../../tests/suites/features/study/reading/margin.spec.ts) — Publica uma fonte numa seção e confere a nota de margem ao lado do texto em tela larga, abaixo dele no celular, e o painel **Fontes da aula**.
+        - [finish.spec.ts](../../tests/suites/features/study/reading/finish.spec.ts) — Segue **Fazer a verificação** do bloco **Ao terminar** sem recarregar, confere o foco, o resumo da nota, o registro da leitura ao passar, os estados da sequência de modos e **Abrir a Aula rápida**, e que nos exercícios o próximo passo do bloco não disputa o destaque com **Iniciar verificação**.
+        - [margin.spec.ts](../../tests/suites/features/study/reading/margin.spec.ts) — Publica uma fonte numa seção e confere a nota de margem ao lado do texto em tela larga, abaixo dele no celular, e a caixa **Fontes da aula** com o link da obra.
         - [sizes.spec.ts](../../tests/suites/features/study/reading/sizes.spec.ts) — Troca o tamanho do texto pelo menu e confere uma única transição de tipo `atlas-swap` sem nome de transição em `main`, nenhuma com movimento reduzido e a escolha guardada.
-        - [states.spec.ts](../../tests/suites/features/study/reading/states.spec.ts) — Confere as transições de cor das alternativas e da letra, a troca do rótulo da resolução sem mudar a largura, o sublinhado pronto nos links do treino e o realce conjunto do sumário.
+        - [states.spec.ts](../../tests/suites/features/study/reading/states.spec.ts) — Confere as transições de cor das alternativas e da bolha, a troca do rótulo da resolução sem mudar a largura, o sublinhado pronto nos links do treino e o realce conjunto do sumário.
       - **support/**
         - [lessons.ts](../../tests/suites/features/study/support/lessons.ts) — Guarda os endereços das jornadas do treino surpresa e publica a aula seguinte de matemática e uma aula de outro curso com a categoria dele.
         - [student.ts](../../tests/suites/features/study/support/student.ts) — Cria um estudante com sessão completa no D1 e grava o cookie da sessão no navegador, para as jornadas que usam o caderno.
-        - [surprise.ts](../../tests/suites/features/study/support/surprise.ts) — Conclui a leitura, avança entre aulas, responde às questões, registra os pedidos de sorteio e espera os bloqueios do treino surpresa.
+        - [surprise.ts](../../tests/suites/features/study/support/surprise.ts) — Conclui a leitura com **Concluir aula** ou **Concluir sem verificar**, avança entre aulas, responde às questões, registra os pedidos de sorteio e espera os bloqueios do treino surpresa.
         - [tokens.ts](../../tests/suites/features/study/support/tokens.ts) — Resolve tokens de CSS em valores calculados para comparar os estilos das jornadas de estudo.
       - **surprise/**
         - [challenge.spec.ts](../../tests/suites/features/study/surprise/challenge.spec.ts) — Responde ao treino surpresa como estudante conectado e confere o caminho até a aula, o foco pelo teclado, as cores do retorno de cada questão e a pausa depois da aprovação.
@@ -172,7 +176,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a referência da prova, o tipo Questão e o título legível, a ordem de foco da caixa de seleção para o link e a conclusão reversível no treino.
         - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa as etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso, os dados do cabeçalho da etapa e o destaque em cores forçadas.
       - **visitor/**
-        - [notebook.spec.ts](../../tests/suites/features/study/visitor/notebook.spec.ts) — Confere que o visitante lê, faz a verificação e abre a Aula rápida só durante a visita, vê **Entrar para salvar**, **Entre para anotar** e a nota do caderno no leitor, no curso e na trilha, e que o estudante conectado vê as ações do caderno nas mesmas páginas.
+        - [notebook.spec.ts](../../tests/suites/features/study/visitor/notebook.spec.ts) — Confere que o visitante lê, faz a verificação e abre a Aula rápida só durante a visita, vê **Entrar** no bloco **Ao terminar**, **Entre para anotar** na caixa de anotações e a nota do caderno no leitor, no curso e na trilha, e que o estudante conectado vê as ações do caderno nas mesmas páginas.
   - **platform/**
 
     - **alerts/**

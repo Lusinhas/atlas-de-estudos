@@ -4,7 +4,7 @@
   anchor-name: --st-size;
 }
 
-.st-size-trigger > span {
+.st-size-glyph {
   font: var(--weight-strong) var(--size-ui) / 1 var(--font-text);
   letter-spacing: -0.02em;
 }
@@ -53,12 +53,12 @@
 }
 
 .st-sizes > .menu-item[aria-pressed="true"] {
-  background: var(--select);
-  color: var(--select-ink);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
 }
 
 .st-sizes > .menu-item[aria-pressed="true"] > .icon {
-  color: var(--select-ink);
   opacity: 1;
 }
 

@@ -52,7 +52,8 @@
 }
 
 :is(.st-lab-choices, .st-polynomial-terms) button[aria-pressed="true"] {
-  border-color: var(--select);
-  background: var(--select);
-  color: var(--select-ink);
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
 }

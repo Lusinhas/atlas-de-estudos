@@ -60,20 +60,22 @@ A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend 
 - [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
 - [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
-O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, apresenta cada modo segundo o material disponível e troca de modo pelo histórico do navegador, sem recarregar a página. Todos os modos terminam no bloco **Ao terminar**, que reúne a conclusão e o próximo passo calculado em `completion/next.ts`. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
+O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, abre com a caixa da aula, que traz as ferramentas de leitura e a sequência de modos, apresenta cada modo em caixas numeradas pela mesma lista do sumário (`contents/entries.ts` e `boxes/numbers.ts`) e troca de modo pelo histórico do navegador, sem recarregar a página. Todos os modos terminam nas caixas de fontes e de anotações e no bloco **Ao terminar**, que reúne o resumo da leitura e da verificação, a conclusão e um único próximo passo calculado em `completion/next.ts`. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
 
 | Modo | Caminho e condições | Referências |
 | --- | --- | --- |
 | Teoria | Divide o conteúdo da aula em capítulos e monta explicações, conceitos, figuras e referências conforme os dados publicados. Algumas aulas podem ativar atividades próprias quando o endereço coincide com o material previsto. | [Teoria](../../services/frontend/src/features/reading/sections/theory.tsx) |
 | Exemplos | Seleciona exemplos vinculados ou escritos para a aula e monta os cartões e as resoluções disponíveis. | [Exemplos](../../services/frontend/src/features/reading/content/examples.tsx) |
-| Exercícios | Apresenta práticas e, quando presente, a aferição. A correção no servidor confere a versão, os IDs e as escolhas e devolve o resultado da atividade. | [Exercícios](../../services/frontend/src/features/reading/actions/exercises.tsx)<br>[Aferição no backend](../../services/backend/src/features/practice/assessments/) |
-| Aula rápida | Abre uma leitura resumida depois que a leitura foi concluída e a aferição foi aprovada; passar na aferição registra a leitura pendente. O progresso fica no caderno da conta e aparece nas próprias abas de modo; o visitante libera a aula rápida só durante a visita. | [Aula rápida](../../services/frontend/src/features/reading/screen/quick.tsx)<br>[Estado de progresso](../../services/frontend/src/features/reading/actions/progress.ts)<br>[Abas com o estado](../../services/frontend/src/features/reading/modes/index.tsx)<br>[Bloco Ao terminar](../../services/frontend/src/features/reading/completion/closing.tsx) |
+| Exercícios | Apresenta práticas e, quando presente, a aferição, com uma folha por questão no padrão da página de questão e o resumo da nota. A correção no servidor confere a versão, os IDs e as escolhas e devolve o resultado da atividade. | [Exercícios](../../services/frontend/src/features/reading/actions/exercises.tsx)<br>[Verificação](../../services/frontend/src/features/reading/verification/assessment.tsx)<br>[Folha da questão](../../services/frontend/src/features/study/questions/group.tsx)<br>[Aferição no backend](../../services/backend/src/features/practice/assessments/) |
+| Aula rápida | Abre uma leitura resumida depois que a leitura foi concluída e a aferição foi aprovada; passar na aferição registra a leitura pendente. O progresso fica no caderno da conta e aparece na própria sequência de modos; o visitante libera a aula rápida só durante a visita. | [Aula rápida](../../services/frontend/src/features/reading/quick/lesson.tsx)<br>[Estado de progresso](../../services/frontend/src/features/reading/progress/state.ts)<br>[Sequência com o estado](../../services/frontend/src/features/reading/modes/index.tsx)<br>[Bloco Ao terminar](../../services/frontend/src/features/reading/completion/closing.tsx) |
 
 Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida.
 
 - [Navegação Rust](../../services/backend/tests/catalog/navigation.rs)
 - [Jornadas do leitor](../../tests/suites/features/study/reader/)
 - [Fim da aula, notas de margem e tamanho do texto](../../tests/suites/features/study/reading/)
+- [Sumário que acompanha a leitura](../../tests/suites/features/study/outline/)
+- [Folhas da verificação](../../tests/suites/features/study/quiz/)
 - [Visitante e estudante conectado](../../tests/suites/features/study/visitor/notebook.spec.ts)
 
 ## Estratégias, treinos e treino surpresa

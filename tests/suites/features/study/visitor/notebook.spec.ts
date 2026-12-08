@@ -14,17 +14,19 @@ test("o visitante estuda sem gravar e encontra como entrar em cada página", asy
   const finish = page.getByRole("region", { name: "Ao terminar" });
   await expect(finish).toContainText(note);
   await expect(
-    finish.getByRole("link", { name: "Entrar para salvar" }),
+    finish.getByRole("link", { name: "Entrar", exact: true }),
   ).toHaveAttribute("href", back(routes.leitura));
-  await expect(finish.getByRole("button", { name: /concluída/ })).toHaveCount(0);
-  await page.locator("summary").filter({ hasText: "Minhas anotações" }).click();
-  await expect(page.getByRole("link", { name: "Entre para anotar" })).toBeVisible();
+  await expect(finish.getByRole("button", { name: /^Conclu/ })).toHaveCount(0);
+  const notes = page.getByRole("region", { name: "Minhas anotações" });
+  await expect(notes.getByRole("link", { name: "Entre para anotar" })).toBeVisible();
   await expect(
     page.getByRole("textbox", { name: "Anotação sobre a aula" }),
   ).toHaveCount(0);
 
   await pass(page);
-  await expect(page.locator(".st-assessment-result")).toContainText(note);
+  await expect(
+    page.getByRole("region", { name: "Resultado da verificação" }),
+  ).toContainText(note);
   await expect(
     tabs(page).getByRole("link", { name: "Aula rápida" }),
   ).not.toHaveAttribute("aria-describedby");
@@ -61,14 +63,15 @@ signed(
     await page.goto(`${site.origin}${routes.leitura}`);
     const finish = page.getByRole("region", { name: "Ao terminar" });
     await expect(
-      finish.getByRole("button", { name: "Marcar aula como concluída" }),
+      finish.getByRole("button", { name: "Concluir sem verificar" }),
     ).toBeEnabled();
-    await expect(finish.getByRole("link", { name: "Entrar para salvar" })).toHaveCount(
+    await expect(finish.getByRole("link", { name: "Entrar", exact: true })).toHaveCount(
       0,
     );
-    await page.locator("summary").filter({ hasText: "Minhas anotações" }).click();
     await expect(
-      page.getByRole("textbox", { name: "Anotação sobre a aula" }),
+      page
+        .getByRole("region", { name: "Minhas anotações" })
+        .getByRole("textbox", { name: "Anotação sobre a aula" }),
     ).toBeVisible();
 
     await page.goto(`${site.origin}${routes.curso}`);
@@ -84,7 +87,7 @@ signed(
 );
 
 function tabs(page: Page) {
-  return page.getByRole("navigation", { name: "Abas da aula" });
+  return page.getByRole("navigation", { name: "Modos da aula" });
 }
 
 async function pass(page: Page) {
@@ -92,7 +95,7 @@ async function pass(page: Page) {
   await page.getByRole("button", { name: "Iniciar verificação" }).click();
 
   for (const [index, value] of [10, 20, 30].entries()) {
-    const group = page.getByRole("group", { name: `Questão ${index + 1}` });
+    const group = page.getByRole("group", { name: `Questão ${index + 1} de 3` });
     await group.getByRole("radio", { name: new RegExp(`\\b${value}\\b`) }).check();
   }
 

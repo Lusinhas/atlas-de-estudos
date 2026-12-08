@@ -1,4 +1,3 @@
 import "./assessment.css";
-import "./questions.css";
-import "./results.css";
+import "./result.css";
 import "./quick.css";

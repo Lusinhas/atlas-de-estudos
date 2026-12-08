@@ -1,10 +1,12 @@
+import { Box } from "~/features/reading/boxes";
 import type { Chapter } from "~/features/reading/content/chapters";
-import { ReadingText } from "~/features/reading/materials";
+import { type Heading, ReadingText } from "~/features/reading/materials";
 import type { Block } from "~/features/reading/publication";
 import { WorkedAnswer } from "~/features/reading/solution";
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
-import { Icon } from "~/ui/elements";
+
+const labeled = /^Exemplo resolvido\s*·\s*(.+)$/u;
 
 export function WorkedBlock({ block }: { block: Block }) {
   if (block.type === "list" && Array.isArray(block.items) && block.ordered) {
@@ -35,52 +37,53 @@ export function WorkedBlock({ block }: { block: Block }) {
 }
 
 export function WorkedChapter({ chapter }: { chapter: Chapter }) {
-  const labeled = /^Exemplo resolvido\s*·\s*(.+)$/u.exec(chapter.title);
-  const Heading = chapter.level === 3 ? "h3" : chapter.level === 4 ? "h4" : "h2";
-  const heading = {
-    id: `${chapter.id}-titulo`,
-    title: chapter.title,
-  };
+  const match = labeled.exec(chapter.title);
+  const heading = { id: `${chapter.id}-titulo`, title: chapter.title };
+  const kind = match && <span className="sheet-label">Exemplo resolvido</span>;
 
   return (
-    <section id={chapter.id} className="st-panel st-worked">
-      <header className="st-head">
-        <Heading id={heading.id}>
-          <Icon name="lesson" size={16} />
-          <span>
-            {labeled ? (
-              <>
-                <span className="st-label st-worked-kind">Exemplo resolvido</span>
-                {labeled[1]}
-              </>
-            ) : (
-              chapter.title
-            )}
-          </span>
-        </Heading>
-      </header>
-      <div className="st-worked-body">
-        {keyed(chapter.blocks).map(({ key, value }, i) => {
-          const next = chapter.blocks[i + 1];
-          if (value.type === "paragraph" && next?.type === "table" && next.caption) {
-            return <ReadingText key={key} blocks={[value, next]} heading={heading} />;
-          }
-
-          if (
-            value.type === "table" &&
-            value.caption &&
-            chapter.blocks[i - 1]?.type === "paragraph"
-          ) {
-            return null;
-          }
-
-          if (value.type === "table") {
-            return <ReadingText key={key} blocks={[value]} heading={heading} />;
-          }
-
-          return <WorkedBlock key={key} block={value} />;
-        })}
-      </div>
-    </section>
+    <Box
+      id={chapter.id}
+      title={match ? match[1] : chapter.title}
+      icon="lesson"
+      className="st-worked"
+      level={(chapter.level ?? 2) >= 4 ? 3 : 2}
+      aside={kind}
+    >
+      {keyed(chapter.blocks).map(({ key }, index) => (
+        <Part key={key} blocks={chapter.blocks} index={index} heading={heading} />
+      ))}
+    </Box>
   );
+}
+
+function Part({
+  blocks,
+  index,
+  heading,
+}: {
+  blocks: Block[];
+  index: number;
+  heading: Heading;
+}) {
+  const value = blocks[index];
+  const next = blocks[index + 1];
+
+  if (value.type === "paragraph" && next?.type === "table" && next.caption) {
+    return <ReadingText blocks={[value, next]} heading={heading} />;
+  }
+
+  if (
+    value.type === "table" &&
+    value.caption &&
+    blocks[index - 1]?.type === "paragraph"
+  ) {
+    return null;
+  }
+
+  if (value.type === "table") {
+    return <ReadingText blocks={[value]} heading={heading} />;
+  }
+
+  return <WorkedBlock block={value} />;
 }

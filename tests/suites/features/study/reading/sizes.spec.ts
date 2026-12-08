@@ -12,12 +12,11 @@ test("o tamanho do texto troca com uma transição cruzada fora do menu", async 
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto(routes.leitura);
   await recordSwaps(page);
-  const tabs = page.getByRole("navigation", { name: "Abas da aula" });
   const prose = page.locator(".st-paper").first();
   const before = await prose.evaluate((node) => getComputedStyle(node).fontSize);
 
-  await tabs.getByRole("button", { name: "Tamanho do texto" }).click();
-  const sizes = tabs.getByRole("group", { name: "Tamanho do texto" });
+  await page.getByRole("button", { name: "Tamanho do texto" }).click();
+  const sizes = page.getByRole("group", { name: "Tamanho do texto" });
   await sizes.getByRole("button", { name: "Texto amplo" }).click();
 
   await expect.poll(() => swaps(page)).toHaveLength(1);

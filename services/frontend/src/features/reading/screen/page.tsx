@@ -1,71 +1,64 @@
 import { useMemo } from "react";
-import { useProgress } from "~/features/reading/actions";
-import { Closing } from "~/features/reading/completion";
-import { Outline } from "~/features/reading/contents";
-import { modesFor, ReaderHeader, Tabs, useTextSize } from "~/features/reading/layout";
+import { NumberContext, numbering } from "~/features/reading/boxes";
+import { entries, sectionMinutes } from "~/features/reading/contents";
+import { useTextSize } from "~/features/reading/layout";
+import { modesFor } from "~/features/reading/modes";
+import { useProgress } from "~/features/reading/progress";
 import type { Reading } from "~/features/reading/publication";
-import { Sequence } from "~/features/reading/sequence";
-import { lessonLink } from "~/features/study/routing";
+import { lessonLink, lessonTrail } from "~/features/study/routing";
 import { GroupInlineMath } from "~/ui/content/prose";
-import { Lesson } from "./lesson";
+import { Crumb } from "~/ui/page";
 import { useReaderMode } from "./mode";
+import { exampleCount, Head, Pages, Rail } from "./parts";
+
+const none: ReadonlyMap<string, number> = new Map();
 
 export function Reader({ url, data }: { url: URL; data: Reading }) {
-  const { lesson } = data;
-  const path = lessonLink(lesson);
+  const path = lessonLink(data.lesson);
   const modes = useMemo(() => modesFor(data), [data]);
   const { mode, change, panel } = useReaderMode(url, path, modes);
-  const strategy = lesson.course?.slug === "estrategias-de-prova";
-  const progress = useProgress(lesson, path);
+  const progress = useProgress(data.lesson, path);
+  const links = useMemo(() => entries(data, mode), [data, mode]);
+  const numbers = useMemo(() => numbering(links), [links]);
+  const examples = useMemo(() => exampleCount(data), [data]);
+  const minutes = useMemo(() => sectionMinutes(data), [data]);
+  const strategy = data.lesson.course?.slug === "estrategias-de-prova";
+  const view = {
+    data,
+    path,
+    mode,
+    modes,
+    change,
+    progress,
+    strategy,
+    links,
+    examples,
+    minutes: mode === "teoria" ? minutes : none,
+  };
   const [size, resize] = useTextSize();
-  const unlocked = progress.complete && progress.approved;
-  const closing = mode !== "rapida" || unlocked;
-  const reader = { path, strategy, change };
+  const trail = [...lessonTrail(data.lesson), { label: data.lesson.title }];
 
   return (
     <GroupInlineMath value>
-      <div
-        className="st-reader"
-        data-area={strategy ? "training" : "study"}
-        data-size={size}
-        data-reader-mode={mode}
-      >
-        <ReaderHeader data={data} strategy={strategy} />
-        <div className="detail">
-          <div className="detail-main st-reading">
-            <Tabs
-              path={path}
-              mode={mode}
-              modes={modes}
-              change={change}
-              size={size}
-              data={data}
-              state={progress}
-              setSize={resize}
-              strategy={strategy}
-            />
-            <div ref={panel} className="st-pages" key={mode}>
-              <Lesson mode={mode} data={data} progress={progress} reader={reader} />
-              {closing && (
-                <Closing
-                  data={data}
-                  path={path}
-                  mode={mode}
-                  progress={progress}
-                  strategy={strategy}
-                  change={change}
-                />
-              )}
+      <NumberContext value={numbers}>
+        <div
+          className="st-reader"
+          data-area={strategy ? "training" : "study"}
+          data-size={size}
+          data-reader-mode={mode}
+        >
+          <Crumb trail={trail} />
+          <div className="detail">
+            <div className="detail-main st-reading">
+              <Head view={view} size={size} resize={resize} />
+              <div ref={panel} className="st-pages" key={mode}>
+                <Pages view={view} />
+              </div>
             </div>
+            <Rail view={view} />
           </div>
-          <aside className="detail-rail st-rail" aria-label="Navegação da aula">
-            {mode !== "rapida" && (
-              <Outline data={data} mode={mode} strategy={strategy} />
-            )}
-            <Sequence data={data} strategy={strategy} quick={mode !== "teoria"} />
-          </aside>
         </div>
-      </div>
+      </NumberContext>
     </GroupInlineMath>
   );
 }
