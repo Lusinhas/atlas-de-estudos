@@ -89,7 +89,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [identity/dialog/](../../services/frontend/src/styles/identity/dialog/)
 
 - [index.ts](../../services/frontend/src/styles/identity/dialog/index.ts) — Carrega a janela de acesso depois do cartão das telas de conta, que ela reaproveita.
-- [access.css](../../services/frontend/src/styles/identity/dialog/access.css) — Trava a rolagem da página enquanto a janela de acesso está aberta e a ancora perto do topo, com até 27,5 rem, altura limitada à tela e rolagem interna, com **Fechar** no canto superior direito, o cartão sem borda nem sombra próprias, o título menor e a altura reservada ao carregamento. Esmaece o fundo ao fechar e, no celular, transforma a janela numa folha presa ao pé da tela, com a altura do conteúdo, sem faixa vazia, e os cantos de cima arredondados, que se revela de baixo para cima.
+- [access.css](../../services/frontend/src/styles/identity/dialog/access.css) — Trava a rolagem da página enquanto a janela de acesso está aberta e a ancora perto do topo, com até 27,5 rem, altura limitada à tela e rolagem interna, com **Fechar** no canto superior direito, o cartão sem borda nem sombra próprias, o título menor e a altura reservada ao carregamento. Esmaece o fundo ao fechar e, no celular, transforma a janela numa folha presa ao pé da tela, com a altura do conteúdo, sem faixa vazia, e os cantos de cima arredondados, que se revela de baixo para cima. Sob os botões, a folha reserva a linha da mensagem de recusa, para que o aviso não empurre **Entrar** para cima quando aparece.
 
 ## [editor/](../../services/frontend/src/styles/editor/)
 

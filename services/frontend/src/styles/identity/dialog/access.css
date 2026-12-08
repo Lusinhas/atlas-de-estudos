@@ -74,4 +74,8 @@ html:has(.access-dialog[open]) {
   .access-panel {
     padding: var(--space-6) var(--space-4) var(--space-8);
   }
+
+  .access-panel .row-actions:not(:has(+ .action-error)) {
+    margin-bottom: calc(var(--space-4) + var(--size-small) * 1.4);
+  }
 }
