@@ -15,7 +15,7 @@ export function Listing({ lesson, number, course }: Props) {
     <>
       {course && (
         <span className="tag st-course-tag">
-          <CourseIcon course={course} size={16} />
+          <CourseIcon course={course} size={20} variant="glyph" />
           {course.title}
         </span>
       )}

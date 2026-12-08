@@ -88,6 +88,9 @@
 
 .st-course-tag > .emblem {
   flex: none;
+  margin-inline-start: calc(-1 * var(--space-1));
+  border: 0;
+  background: none;
 }
 
 .st-chevron {

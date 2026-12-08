@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Library } from "~/features/study/catalog";
+import type { Collection } from "~/features/study/course";
 
 const category = {
   slug: "matematica",
@@ -38,7 +39,7 @@ const courses = [
   },
 ];
 
-const data = {
+const data: Collection = {
   items: [],
   total: 0,
   page: 1,
@@ -53,7 +54,7 @@ const data = {
   },
 };
 
-function render(query: string, collection = data) {
+function render(query: string, collection: Collection = data) {
   const url = new URL(`/aulas${query}`, "https://atlas.test");
 
   return renderToStaticMarkup(createElement(Library, { url, data: collection }));
@@ -130,6 +131,31 @@ test("a área vira o primeiro filtro da barra e os formatos usam nomes claros", 
   expect(html).toContain(">Aulas<");
   expect(html).not.toContain("Aula base");
   expect(html).not.toContain('class="strip');
+});
+
+test("a busca mostra aulas em linhas com o curso em etiqueta quando a lista mistura cursos", () => {
+  const lesson = (id: string, course: (typeof courses)[number], minutes: number) => ({
+    id,
+    slug: id,
+    urlSlug: id,
+    title: `Aula ${id}`,
+    readingMinutes: minutes,
+    course,
+  });
+  const found = {
+    ...data,
+    items: [lesson("escala", courses[0], 4), lesson("forca", courses[1], 0)],
+    total: 2,
+  };
+  const html = render("?busca=a", found);
+
+  expect(html).toContain("Resultados para “a”");
+  expect(html).toContain('<ul class="pr-list st-rows" aria-label="Aulas encontradas">');
+  expect(html).toContain('<span class="tag st-course-tag">');
+  expect(html).toContain('data-variant="glyph"');
+  expect(html).toContain('<time dateTime="PT4M">4 min</time>');
+  expect(html).not.toContain("Ler aula");
+  expect(html).not.toContain('class="sheet st-card"');
 });
 
 test("uma chave herdada no parâmetro de área equivale a uma área desconhecida", () => {
