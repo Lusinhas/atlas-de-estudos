@@ -825,7 +825,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/questions/notes/](../../services/frontend/src/features/questions/notes/)**
 
 - [index.ts](../../services/frontend/src/features/questions/notes/index.ts) — Expõe o painel **Minhas anotações** da questão.
-- [note.ts](../../services/frontend/src/features/questions/notes/note.ts) — Lê a anotação da questão depois da primeira troca do caderno da conta com `followRecords`, acompanha as mudanças seguintes sem apagar o texto em edição e grava a anotação com o título da prova e da questão.
+- [note.ts](../../services/frontend/src/features/questions/notes/note.ts) — Lê a anotação da questão depois da primeira troca do caderno da conta com `followRecords`, acompanha as mudanças seguintes sem apagar o texto em edição e grava a anotação com o título da prova e da questão em `storeNote`, que passa o texto aberto como base para guardar uma cópia quando outro aparelho mudou a anotação.
 - [panel.tsx](../../services/frontend/src/features/questions/notes/panel.tsx) — Mostra o campo e **Salvar anotação** na coluna lateral ou dobrados no lugar no celular, com o cabeçalho `.sheet-head`; enquanto o caderno não chega, o campo fica só para leitura com “Consultando o seu caderno…” e o botão indisponível, e o visitante vê **Entre para anotar**.
 
 **[features/questions/reader/](../../services/frontend/src/features/questions/reader/)**

@@ -38,7 +38,7 @@ export function useNote(q: Question, href: string) {
     const { text } = draft;
 
     try {
-      await saveNote("question", q.id, text, noteTitle(q), href);
+      await storeNote(q, href, draft);
       setDraft((current) => ({ ...current, saved: text }));
       show({ message: "Anotação salva." });
     } catch {
@@ -55,6 +55,12 @@ export function useNote(q: Question, href: string) {
     unavailable,
     save,
   };
+}
+
+export async function storeNote(q: Question, href: string, draft: Draft) {
+  const base = draft.saved ?? undefined;
+
+  await saveNote("question", q.id, draft.text, noteTitle(q), href, base);
 }
 
 function adopt(current: Draft, value: string): Draft {
