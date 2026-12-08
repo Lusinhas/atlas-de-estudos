@@ -1,21 +1,22 @@
 import { Finder } from "~/features/search/finder";
 import { Brand } from "~/ui/common";
 import { Icon } from "~/ui/elements";
-import { Account, Links } from "./links";
-import { Side } from "./side";
+import { Side, type Viewer } from "~/ui/header/side";
+import type { SettingsMenu } from "~/ui/settings";
+import { Links } from "./links";
 import { Connection, Preferences } from "./status";
 
 interface HeaderProps {
   url: URL;
-  editorial?: boolean;
-  signedIn?: boolean;
+  viewer: Viewer;
   collapsed?: boolean;
+  settings?: SettingsMenu;
 }
 
 export function Header(props: HeaderProps) {
-  const { url, editorial = true, signedIn = false } = props;
+  const { url, viewer } = props;
   const path = url.pathname;
-  const account = signedIn ? "account" : "login";
+  const account = viewer.signedIn ? "account" : "login";
 
   return (
     <>
@@ -64,12 +65,11 @@ export function Header(props: HeaderProps) {
             >
               <Links path={path} account={account} />
             </nav>
-            <Preferences />
-            <Account path={path} account={account} editorial={editorial} />
+            {!viewer.signedIn && <Preferences />}
           </div>
         </div>
       </header>
-      <Side path={path} account={account} editorial={editorial} />
+      <Side path={path} viewer={viewer} settings={props.settings} />
     </>
   );
 }

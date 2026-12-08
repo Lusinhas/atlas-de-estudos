@@ -1,4 +1,10 @@
-import { enhanceMenu, sectionOrder, sectionSlide, watchSide } from "~/ui/header";
+import {
+  enhanceMenu,
+  sectionOrder,
+  sectionSlide,
+  watchSide,
+  watchSignOut,
+} from "~/ui/header";
 import { snapFocus } from "~/ui/interaction";
 import { slideMarks } from "~/ui/marks";
 import { crossDocument } from "~/ui/navigation";
@@ -9,6 +15,7 @@ export function entryMotion() {
   slideMarks();
   enhanceMenu();
   watchSide();
+  watchSignOut();
   snapFocus();
 
   watchDeparture();

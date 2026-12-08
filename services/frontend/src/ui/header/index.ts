@@ -6,5 +6,6 @@ export {
   sectionOrder,
   sectionSlide,
 } from "./order";
+export * from "./side";
 export { watchConnection } from "./status";
 export * from "./view";

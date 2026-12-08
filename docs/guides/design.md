@@ -121,6 +121,8 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `Crumb` em `~/ui/page` | Caminho da página, a partir do segundo nível. |
 | `Icon` em `~/ui/elements` | Único componente de ícone, com os nomes do vocabulário de `~/ui/glyphs`. |
 | `Appearance` em `~/ui/appearance` | Seletor Claro, Escuro e Sistema com o botão **Pausar animações**. |
+| `SettingsPage`, `SettingsSection`, `SettingRow`, `SettingSwitch` em `~/ui/settings` | Páginas de configurações: coluna centralizada de até 52 rem com título, seções separadas por fios com título opcional e linhas com título e descrição à esquerda e o controle à direita. `SettingRow` recebe `id`, `title`, `description`, o controle como filho, `tone="danger"` e `layout="stack"` para formulários; `SettingSwitch` desenha a chave nativa rotulada pelo título. |
+| `SettingsMenu` em `~/ui/settings` e `application/routing/settings.ts` | Menu de configurações que troca as seções do menu lateral: `label`, `context`, `back` (padrão **Voltar ao Atlas**) e `groups` com `links` (`href`, `label`, `icon` e `keywords` para a busca). Registre o construtor do menu pelo prefixo do endereço em `application/routing/settings.ts`. |
 | `Scene` em `~/ui/scene` | Objeto 3D desenhado a traço técnico. `model` aceita uma das chaves de `models`, com o nome em `labels`. Informe `size` em px ou `width` e `height`. `preset="hero"` dá câmera alta, giro lento e sombra hachurada; `still` desenha um ícone parado; `orbit` e `floor` ligam as cópias em órbita e a sombra no chão. Com `label`, a cena vira uma imagem nomeada. As cores vêm dos tokens `--scene-*` e o destaque, de `--scene-area`. O próprio componente ativa a cena depois da hidratação; em HTML sem hidratação, a caixa fica vazia. Nas listagens sem raiz React, como a biblioteca, os ícones de `Emblem` são hidratados como ilhas. |
 | `Emblem` em `~/ui/emblem` | Ícone de categoria ou disciplina recebido da API. Passe as opções em ordem em `sources`, como o ícone da disciplina e depois o da categoria: vale a primeira válida e, sem nenhuma, aparece o livro neutro. O ícone predefinido vira um desenho 3D parado, a traço, com o nome em português, e a imagem própria ocupa a mesma caixa quadrada com o texto alternativo. Use `decorative` quando o texto ao lado já nomeia o item. Nas listas de estudo, `CourseIcon` aplica essa ordem a um curso ou trilha. |
 | `.detail` com `.detail-main` e `.detail-rail`, `.sticky` | Página de detalhe com coluna principal e coluna lateral. |
@@ -132,7 +134,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 
 | Peça | Como montar |
 | --- | --- |
-| Moldura | Uma barra superior fixa de `--bar-height` com a marca, a busca centralizada, **Meu caderno**, **Sincronizar aparelhos**, **Aparência**, a conta e o aviso de falta de conexão. À esquerda, o menu lateral com as seções e suas subpáginas; **Recolher menu** o reduz a um trilho de ícones a partir de 1280 px, e abaixo de 1024 px ele vira a gaveta do botão **Menu**. O conteúdo e o rodapé ficam à direita, na mesma grade. |
+| Moldura | Uma barra superior fixa de `--bar-height` com a marca, a busca centralizada, **Meu caderno** para quem entrou, **Aparência** e **Entrar** para quem visita, e o aviso de falta de conexão. À esquerda, o menu lateral é uma coluna da altura da tela sob a barra, com a navegação rolável no alto e a conta fixa no pé, e se estica até o fim da página com o fundo e o fio colados à borda. **Recolher menu** o reduz a um trilho de ícones a partir de 1280 px, e abaixo de 1024 px ele vira a gaveta do botão **Menu**. O conteúdo fica à direita, na mesma grade. |
 | Cabeçalho de página | O caminho só a partir do segundo nível, o título, a descrição, a linha de metadados e a ação principal à direita, fechados por uma linha fina, sem barra colorida. O espaço acima e abaixo da linha de metadados é o mesmo (`--gap-head`), e as áreas não acrescentam margens ao cabeçalho. Reserve as ilustrações para as páginas de seção e os estados de erro. |
 | Listas | Uma coleção é um único `.board` com barra de título, linhas separadas por fios e o item inteiro como link. Nunca envolva cada item num cartão. |
 | Formulários | O formulário é um painel com barra de título e linhas de campo, com a coluna de rótulo à esquerda e as ações recuadas sob os campos. |
@@ -142,6 +144,12 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Início | Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos." com a pilha de livros no estúdio. Os dois veem os cartões dos caminhos e a faixa **Sobre o Atlas**. |
 | Rodapé | Mapa do site em duas colunas de links compactos, com a marca à esquerda e uma faixa fina com a documentação da API, o acesso da equipe e os créditos. |
 | Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir**; concluído, fica verde com **Concluída**. |
+
+## Conta e configurações
+
+- A conta mora no pé do menu lateral: avatar com a inicial, nome com reticências e a engrenagem das configurações. O menu da conta abre para cima e reúne **Minha conta**, **Área editorial** para a equipe, a aparência, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, só o avatar; na gaveta, a mesma linha no pé.
+- Uma área com configurações (como **Minha conta** ou a área editorial) registra um `SettingsMenu` em `application/routing/settings.ts`. Nessas páginas, o menu lateral mostra **Voltar ao Atlas**, a linha de contexto, **Buscar configurações** e os grupos com ícone, com a página aberta no fundo suave `--nav-current`, e o trilho e a gaveta acompanham.
+- Monte o conteúdo com `SettingsPage`, `SettingsSection` e `SettingRow`. Uma ação perigosa usa `tone="danger"` e o botão `.button.danger`; um formulário curto usa `layout="stack"`; uma chave usa `SettingSwitch`. Não envolva cada linha numa caixa própria: as linhas de uma seção dividem uma só caixa, com fios entre elas.
 
 ## Ícones
 
