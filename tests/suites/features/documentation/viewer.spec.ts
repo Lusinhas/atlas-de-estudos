@@ -59,7 +59,7 @@ test("no celular, o menu da documentação fecha com Escape, toque fora e histó
   await page.goto("/api/docs");
   const header = page.getByRole("banner");
   const drawer = page.locator("#secoes");
-  const toggle = header.getByRole("button", { name: "Menu", exact: true });
+  const toggle = header.getByRole("button", { name: "Abrir menu", exact: true });
   const lessons = page
     .getByRole("navigation", { name: "Seções de estudo" })
     .getByRole("link", { name: "Aulas" });
