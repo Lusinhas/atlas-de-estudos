@@ -48,6 +48,33 @@ pub(crate) async fn graded(db: &Store, id: &str) -> Result<Value, Failure> {
     load(db, id, None, &query).await
 }
 
+pub async fn read_all(db: &Store, ids: &[&str]) -> Result<Vec<Value>, Failure> {
+    if ids.is_empty() {
+        return Ok(Vec::new());
+    }
+
+    let bindings: Vec<[&str; 2]> = ids.iter().map(|id| [*id, ""]).collect();
+    let commands = bindings
+        .iter()
+        .flat_map(|args| {
+            [
+                (ITEM, &args[..]),
+                (CHOICES, &args[..1]),
+                (SOLUTION, &args[..1]),
+            ]
+        })
+        .collect();
+    let pages = db.many(commands).await?;
+
+    let questions = pages
+        .chunks(3)
+        .map(|page| assemble(page[0].clone(), page[1].clone(), page[2].clone()))
+        .collect::<Result<Vec<_>, _>>()?;
+    let assets = crate::library::media::gather(db, &questions).await?;
+
+    Ok(questions.into_iter().zip(assets).map(attach).collect())
+}
+
 async fn load(
     db: &Store,
     id: &str,
@@ -61,6 +88,17 @@ async fn load(
             (SOLUTION, &[id]),
         ])
         .await?;
+    let q = assemble(rows, choices, solutions)?;
+    let assets = crate::library::media::collect(db, &q).await?;
+
+    Ok(attach((q, assets)))
+}
+
+fn assemble(
+    rows: Vec<Value>,
+    choices: Vec<Value>,
+    solutions: Vec<Value>,
+) -> Result<Value, Failure> {
     let mut q = rows.into_iter().next().ok_or_else(Failure::missing)?;
 
     if atlas_infrastructure::data::store::field(&mut q, "visible") != 1 {
@@ -77,8 +115,10 @@ async fn load(
         .unwrap_or_default()
         .into();
 
-    let assets = crate::library::media::collect(db, &q).await?;
+    Ok(q)
+}
 
+fn attach((mut q, assets): (Value, Vec<Value>)) -> Value {
     for choice in q["choices"].as_array_mut().unwrap() {
         choice["asset"] = assets
             .iter()
@@ -89,5 +129,5 @@ async fn load(
 
     q["assets"] = assets.into();
 
-    Ok(q)
+    q
 }

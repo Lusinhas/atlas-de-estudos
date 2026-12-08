@@ -33,11 +33,11 @@ pub(crate) async fn read(State(env): State<Env>, Path(id): Path<String>) -> Repl
         }
     }
 
-    let mut questions = Vec::new();
-
-    for entry in &items {
-        questions.push(questions::detail(&db, text(entry, "questionId"), None).await?);
-    }
+    let ids: Vec<&str> = items
+        .iter()
+        .map(|entry| text(entry, "questionId"))
+        .collect();
+    let questions = questions::details(&db, &ids).await?;
 
     Ok(Json(json!({ "lesson": lesson, "questions": questions })))
 }

@@ -9,7 +9,7 @@ use atlas_infrastructure::data::{cache::Catalog, store::Store};
 use atlas_interface::{Reply, params::Params};
 
 pub(crate) use super::content::graded;
-pub use super::content::read as detail;
+pub use super::content::{read as detail, read_all as details};
 
 static FACETS: Catalog = Catalog::new();
 

@@ -1,10 +1,15 @@
 use serde_json::Value;
 use std::collections::BTreeSet;
 
-pub async fn collect(
-    db: &atlas_infrastructure::data::store::Store,
-    doc: &Value,
-) -> Result<Vec<Value>, atlas_interface::response::Failure> {
+use atlas_infrastructure::data::store::Store;
+use atlas_interface::response::Failure;
+
+const ASSETS: &str =
+    "SELECT id,key,mime,width,height,bytes,alt,caption,credit,blurhash,url
+        FROM atlas_asset WHERE key IN (SELECT value FROM json_each(?1))
+        OR id IN (SELECT value FROM json_each(?1)) ORDER BY id";
+
+pub async fn collect(db: &Store, doc: &Value) -> Result<Vec<Value>, Failure> {
     let mut ids = BTreeSet::new();
     inspect(doc, &mut ids);
 
@@ -13,13 +18,36 @@ pub async fn collect(
     }
 
     let values = serde_json::to_string(&ids).unwrap();
-    db.rows(
-        "SELECT id,key,mime,width,height,bytes,alt,caption,credit,blurhash,url
-        FROM atlas_asset WHERE key IN (SELECT value FROM json_each(?1))
-        OR id IN (SELECT value FROM json_each(?1)) ORDER BY id",
-        &[&values],
-    )
-    .await
+    db.rows(ASSETS, &[&values]).await
+}
+
+pub async fn gather(db: &Store, docs: &[Value]) -> Result<Vec<Vec<Value>>, Failure> {
+    let sets: Vec<BTreeSet<&str>> = docs.iter().map(references).collect();
+    let all: BTreeSet<&str> = sets.iter().flatten().copied().collect();
+
+    if all.is_empty() {
+        return Ok(vec![Vec::new(); docs.len()]);
+    }
+
+    let values = serde_json::to_string(&all).unwrap();
+    let rows = db.rows(ASSETS, &[&values]).await?;
+
+    Ok(sets.iter().map(|set| owned(&rows, set)).collect())
+}
+
+fn references(doc: &Value) -> BTreeSet<&str> {
+    let mut ids = BTreeSet::new();
+    inspect(doc, &mut ids);
+    ids
+}
+
+fn owned(rows: &[Value], set: &BTreeSet<&str>) -> Vec<Value> {
+    let listed = |value: &Value| value.as_str().is_some_and(|text| set.contains(text));
+
+    rows.iter()
+        .filter(|row| listed(&row["key"]) || listed(&row["id"]))
+        .cloned()
+        .collect()
 }
 
 fn inspect<'a>(value: &'a Value, keys: &mut BTreeSet<&'a str>) {
