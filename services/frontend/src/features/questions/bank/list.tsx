@@ -1,17 +1,9 @@
-import { Row, range } from "~/features/practice/layout";
+import { BoxHead, Empty, Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
 import { listLink, rowAnchor } from "~/features/questions/sheet";
 import { Icon } from "~/ui/elements";
-import {
-  caption,
-  Frame,
-  formatCount,
-  Head,
-  Pages,
-  padded,
-  SectionTitle,
-} from "~/ui/practice";
+import { caption, Frame, formatCount, Head, Pages, padded } from "~/ui/practice";
 import { Filters } from "./filters";
 import { questionSelection } from "./selection";
 
@@ -35,13 +27,15 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
       />
       <Filters url={filters} facets={facets} total={found} />
       <div className="pr-panel" data-catalog-results tabIndex={-1}>
-        <SectionTitle detail={range(listing)}>{found}</SectionTitle>
+        <BoxHead title={found} meta={[range(listing)]} />
+        {!listing.items.length && (
+          <Missing workshop={workshop} stocked={!!facets.institutions?.length} />
+        )}
         <ul className="pr-list" aria-label="Questões disponíveis">
           {listing.items.map((q) => (
             <Item key={q.id} q={q} scope={url.search.slice(1)} page={listing.page} />
           ))}
         </ul>
-        {!listing.items.length && <Empty workshop={workshop} />}
         <Pages url={url} {...listing} />
       </div>
     </Frame>
@@ -82,16 +76,26 @@ function Item({ q, scope, page }: { q: Question; scope: string; page: number }) 
   );
 }
 
-function Empty({ workshop }: { workshop?: string }) {
+function Missing({ workshop, stocked }: { workshop?: string; stocked: boolean }) {
+  if (workshop) {
+    return (
+      <Empty icon="edit" title="As questões de redação ficam na oficina">
+        Consulte as <a href={workshop}>propostas de redação na oficina</a>.
+      </Empty>
+    );
+  }
+
+  if (!stocked) {
+    return (
+      <Empty icon="question" title="Nenhuma questão publicada">
+        As questões aparecem aqui assim que forem publicadas.
+      </Empty>
+    );
+  }
+
   return (
-    <p className="pr-catalog-notice" role="status">
-      {workshop ? (
-        <span>
-          Consulte as <a href={workshop}>propostas de redação na oficina</a>.
-        </span>
-      ) : (
-        "Nenhuma questão corresponde a esses filtros."
-      )}
-    </p>
+    <Empty icon="question" title="Nenhuma questão encontrada">
+      Tente outro termo ou remova um filtro.
+    </Empty>
   );
 }

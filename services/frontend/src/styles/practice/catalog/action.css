@@ -36,7 +36,7 @@
 }
 
 .pr-row:hover .pr-row-mark {
-  border-color: var(--area-line);
+  border-color: var(--control-line);
   color: var(--text);
 }
 

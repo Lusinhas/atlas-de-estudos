@@ -35,7 +35,7 @@ export function Row({ href, title, facts, action, marker, item, anchor }: RowPro
   );
 }
 
-function Line({ items }: { items: ReactNode[] }) {
+export function Line({ items }: { items: ReactNode[] }) {
   const present = items.filter((item) => item || item === 0);
 
   if (!present.length) {

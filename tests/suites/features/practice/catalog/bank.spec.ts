@@ -61,8 +61,11 @@ test("a busca demorada mostra a faixa até a chegada dos resultados", async ({
     await search;
   }
 
+  await expect(
+    results.getByRole("heading", { name: "Nenhuma questão encontrada" }),
+  ).toBeVisible();
   await expect(results.getByRole("status")).toHaveText(
-    "Nenhuma questão corresponde a esses filtros.",
+    "Tente outro termo ou remova um filtro.",
   );
   await expect(results).not.toHaveAttribute("aria-busy", "true");
   await expect(results.locator("h2")).toHaveText("0 questões encontradas");

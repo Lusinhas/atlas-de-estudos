@@ -20,29 +20,6 @@
   box-shadow: var(--depth-rest);
 }
 
-.pr-block-title {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  min-height: 44px;
-  padding: 0 var(--pad-box);
-  border-bottom: 1px solid var(--line);
-  color: var(--text);
-  font: var(--weight-strong) var(--size-label) / 1.2 var(--font-ui);
-}
-
-.pr-block-title h2 {
-  color: inherit;
-  font: inherit;
-  letter-spacing: 0;
-}
-
-.pr-block-title > span {
-  color: var(--text-faint);
-  font-weight: var(--weight-medium);
-}
-
 .pr-block-body {
   display: grid;
   gap: var(--space-3);
@@ -86,7 +63,7 @@
   border-top: 1px solid var(--line);
 }
 
-.pr-block-title + .pr-jump {
+.pr-block > .sheet-head + .pr-jump {
   border-top: 0;
 }
 

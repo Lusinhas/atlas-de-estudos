@@ -8,12 +8,13 @@ export const sections = [
     path: "/redacoes",
     title: "Oficina de redação",
     icon: "edit",
-    description:
-      "Escolha uma proposta, leia um texto comentado ou pesquise argumentos para a sua redação.",
+    description: "Escolha uma proposta, leia textos comentados e pesquise argumentos.",
     heading: "Propostas para escrever",
     search: "Tema da proposta",
     count: "prompts",
-    empty: "Ainda não há propostas de redação publicadas.",
+    blank: "Nenhuma proposta publicada",
+    missing: "Nenhuma proposta encontrada",
+    empty: "As propostas aparecem aqui assim que forem publicadas.",
     unit: "proposta",
   },
   {
@@ -26,7 +27,9 @@ export const sections = [
     heading: "Textos comentados",
     search: "Autor, título ou tema",
     count: "models",
-    empty: "Ainda não há modelos comentados publicados.",
+    blank: "Nenhum modelo publicado",
+    missing: "Nenhum modelo encontrado",
+    empty: "Os modelos comentados aparecem aqui assim que forem publicados.",
     unit: "modelo",
   },
   {
@@ -38,7 +41,9 @@ export const sections = [
     heading: "Referências para argumentar",
     search: "Autor, obra ou ideia",
     count: "repertoires",
-    empty: "Ainda não há repertórios publicados.",
+    blank: "Nenhum repertório publicado",
+    missing: "Nenhum repertório encontrado",
+    empty: "Os repertórios aparecem aqui assim que forem publicados.",
     unit: "repertório",
   },
 ] as const;

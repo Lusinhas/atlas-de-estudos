@@ -1,9 +1,9 @@
-import { Row, range } from "~/features/practice/layout";
+import { BoxHead, Empty, Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
 import { rowAnchor } from "~/features/questions/sheet";
 import { Prose } from "~/ui/content/prose";
-import { caption, Pages, padded, SectionTitle, snippet } from "~/ui/practice";
+import { caption, Pages, padded, snippet } from "~/ui/practice";
 import type { Exam } from "./exam";
 
 interface Props {
@@ -20,19 +20,20 @@ export function Questions({ url, exam, questions }: Props) {
 
   return (
     <div className="pr-panel pr-booklet" data-catalog-results tabIndex={-1}>
-      <SectionTitle
-        detail={
-          partial ? `${total} de ${original} questões disponíveis` : range(questions)
+      <BoxHead
+        title={
+          partial
+            ? "Questões deste caderno"
+            : `${total} ${total === 1 ? "questão" : "questões"} neste caderno`
         }
-      >
-        {partial
-          ? "Questões deste caderno"
-          : `${total} ${total === 1 ? "questão" : "questões"} neste caderno`}
-      </SectionTitle>
+        meta={[
+          partial ? `${total} de ${original} questões disponíveis` : range(questions),
+        ]}
+      />
       {!total && (
-        <p className="pr-catalog-notice">
+        <Empty icon="question" title="Questões ainda não separadas">
           As questões deste caderno ainda não foram individualizadas.
-        </p>
+        </Empty>
       )}
       <ul className="pr-list" aria-label="Questões do caderno">
         {questions.items.map((q) => (
