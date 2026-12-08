@@ -204,7 +204,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/search/](../../services/frontend/tests/search/)
 
-- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título, o crédito da prova e o número da questão como partes separadas do contexto, as fórmulas dentro do link da questão e o enunciado preservado depois de uma citação ou com reticências.
+- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título, o crédito da prova e o número da questão como partes separadas do contexto, as fórmulas dentro do link da questão e o enunciado preservado depois de uma citação ou com reticências. Confere também que os nomes das áreas vêm da resposta da busca, sem consultar o catálogo.
 
 ### [tests/settings/](../../services/frontend/tests/settings/)
 
