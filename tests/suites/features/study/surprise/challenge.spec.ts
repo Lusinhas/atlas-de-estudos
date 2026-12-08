@@ -33,9 +33,15 @@ test("o treino surpresa mantém o foco e colore o retorno de cada questão", asy
   await page.keyboard.press("ArrowDown");
   await expect(first.getByRole("radio", { name: /\b100\b/ })).toBeFocused();
 
+  const tray = page.locator(".st-challenge .st-quiz-meter");
+  await expect(tray).toContainText("1 de 3 respondidas");
   await answer(page, [100, 20, 300]);
+  await expect(tray).toContainText("3 de 3 respondidas");
   await page.getByRole("button", { name: "Corrigir respostas" }).click();
-  await expect(page.getByText(/^1 de 3 acertos\./)).toBeVisible();
+  const outcome = page.getByRole("region", { name: "Resultado do treino" });
+  await expect(outcome).toContainText("1 de 3 acertos");
+  await expect(outcome).toContainText("São precisos 2 acertos");
+  await expect(outcome).toBeFocused();
   const danger = await resolved(page, "background-color", "var(--danger-surface)");
   const success = await resolved(page, "background-color", "var(--success-surface)");
   const chosen = first.locator("label").filter({ has: page.locator(":checked") });

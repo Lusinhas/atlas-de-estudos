@@ -1011,7 +1011,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [attempt.ts](../../services/frontend/src/features/training/challenge/attempt.ts) — Grava cada escolha sem desativar as questões, corrige a tentativa sem tirar o foco do botão e guarda o retorno de cada questão até a resposta mudar, com a escolha, a correção e as mensagens em funções separadas.
 - [guard.tsx](../../services/frontend/src/features/training/challenge/guard.tsx) — Decide entre a leitura, o desafio surpresa e a pausa a partir do estado do curso e repassa os passos que antecedem a página no caminho.
 - [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
-- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento, com **Treino surpresa** no fim do caminho e a disciplina e as respostas como dados da abertura, as questões com alternativas em bolha e a correção na última linha, e informa o acerto de cada questão, o retorno geral e as falhas de gravação.
+- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento no padrão da verificação, com **Treino surpresa** no fim do caminho, a disciplina revisada como dado, uma folha por questão, a contagem de respondidas no cabeçalho, a barra de ações fixa com o que falta e **Corrigir respostas** e o resumo depois de uma correção sem sucesso.
 - [pause.tsx](../../services/frontend/src/features/training/challenge/pause.tsx) — Mostra o horário de retomada da disciplina após o desafio, com o título da pausa no fim do caminho, e o bloco **Enquanto isso** com a biblioteca e os treinos guiados.
 
 **[features/training/completion/](../../services/frontend/src/features/training/completion/)**
@@ -1048,6 +1048,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra **Etapas do treino** como links compactos com número, nome e as atividades feitas, a etapa aberta marcada como página atual e as concluídas com o número verde.
 - [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha da lista de verificação com a caixa de seleção circular (ou o número para o visitante) e o link que ocupa o resto da linha, com título, tipo, minutos, a marca **Concluída** e a seta.
 - [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, a capa em caixa (ícone, título, introdução, dados, progresso da conta e a ação principal), as etapas, avisos e a etapa aberta ou o aviso de etapas não publicadas.
+
+**[features/training/tray/](../../services/frontend/src/features/training/tray/)**
+
+- [index.ts](../../services/frontend/src/features/training/tray/index.ts) — Expõe a contagem de respondidas e o resumo da correção do treino surpresa.
+- [tray.tsx](../../services/frontend/src/features/training/tray/tray.tsx) — Mostra no cabeçalho do treino surpresa "x de 3 respondidas" com a barra e, depois de uma correção sem sucesso, o resumo com os acertos e o que falta, que recebe o foco.
 
 </details>
 
