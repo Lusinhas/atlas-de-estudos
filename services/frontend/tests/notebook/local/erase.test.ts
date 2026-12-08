@@ -24,7 +24,10 @@ beforeAll(() => {
   writeOwner("ana");
 });
 
-afterAll(() => {
+afterAll(async () => {
+  writeOwner("");
+  await database().catch(() => undefined);
+
   globals.forEach((name, index) => {
     const original = saved[index];
 
