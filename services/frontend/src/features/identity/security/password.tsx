@@ -6,7 +6,7 @@ import { ExpandSetting } from "~/features/identity/settings";
 export function Password() {
   async function save(data: FormData) {
     await submit("password", Object.fromEntries(data));
-    navigate("/?conta=entrar&senha=alterada");
+    navigate("/?acesso=entrar&senha=alterada");
   }
 
   return (

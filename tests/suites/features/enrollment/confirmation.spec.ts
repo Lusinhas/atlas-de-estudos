@@ -23,17 +23,14 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
         email_verification_required=1 WHERE id=1`)
       .run();
     await page.goto(`${site.origin}/?conta=entrar`);
+    await expect(page).toHaveURL(`${site.origin}/?acesso=entrar`);
     await expect(page.getByRole("link", { name: /reenviar/i })).toHaveCount(0);
-    await page
-      .getByRole("main")
-      .getByRole("link", { name: "Criar conta", exact: true })
-      .click();
-    const back = page
-      .getByRole("main")
-      .getByRole("link", { name: "Voltar para o login" });
+    const dialog = page.getByRole("dialog");
+    await dialog.getByRole("link", { name: "Criar conta", exact: true }).click();
+    const back = dialog.getByRole("link", { name: "Voltar para o login" });
     await expect(back).toHaveClass(/\bidentity-back\b/);
     await back.click();
-    await expect(page).toHaveURL(`${site.origin}/?conta=entrar`);
+    await expect(page).toHaveURL(`${site.origin}/?acesso=entrar`);
     await register(page, email, password);
 
     await expect(
@@ -41,8 +38,8 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     ).toBeVisible();
     const step = page.locator(".identity-content > .identity-step");
     await expect(step).toHaveCSS("animation-name", "atlas-rise");
-    await expect(page).toHaveURL(`${site.origin}/?conta=confira-email`);
-    await expect(back).toHaveAttribute("href", "/?conta=entrar");
+    await expect(page).toHaveURL(`${site.origin}/?acesso=confirmacao`);
+    await expect(back).toHaveAttribute("href", "/?acesso=entrar");
     await expect(page.getByLabel("E-mail", { exact: true })).toHaveCount(0);
     await checkPending(page, email, password);
     const first = await site.inbox.link(email, "verificar");
@@ -65,7 +62,9 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(`${site.origin}/?conta=verificar`);
     await expect(step).toHaveCSS("animation-name", "none");
-    await expect(back).toHaveAttribute("href", "/?conta=entrar");
+    await expect(
+      page.getByRole("main").getByRole("link", { name: "Voltar para o login" }),
+    ).toHaveAttribute("href", "/?conta=entrar");
     const verify = page.getByRole("button", { name: "Verificar e-mail" });
     await expect(verify).toHaveCount(0);
     await expect(page.getByRole("button", { name: /reenviar/i })).toHaveCount(0);

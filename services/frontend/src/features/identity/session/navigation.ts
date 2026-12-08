@@ -24,11 +24,14 @@ export function identityPath(path: string) {
   return Object.hasOwn(screens, path);
 }
 
+const dialogs = new Set(["entrar", "cadastro"]);
+
 export function homeEntry(url: URL) {
   const screen = screens[url.pathname];
-  const params = new URLSearchParams({
-    conta: screen && screen !== "conta" ? screen : "entrar",
-  });
+  const entry = screen && screen !== "conta" ? screen : "entrar";
+  const params = new URLSearchParams(
+    dialogs.has(entry) ? { acesso: entry } : { conta: entry },
+  );
   const target = studyReturn(url);
 
   if (target) {

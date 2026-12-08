@@ -45,7 +45,7 @@ export function Profile({ state, update }: { state: StudentSession; update: Upda
 function Session({ state }: { state: StudentSession }) {
   async function leave() {
     await submit("logout");
-    navigate(state.accessRequired ? "/?conta=entrar" : "/entrar");
+    navigate("/?acesso=entrar");
   }
 
   return (

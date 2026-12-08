@@ -64,7 +64,7 @@ export function ResetForm({
 
       if (!signal.aborted) {
         clear();
-        navigate("/?conta=entrar&senha=alterada");
+        navigate("/?acesso=entrar&senha=alterada");
       }
     } catch (error) {
       if (recoveryUnavailable(error) && !signal.aborted) {

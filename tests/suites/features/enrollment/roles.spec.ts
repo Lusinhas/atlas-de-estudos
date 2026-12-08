@@ -30,6 +30,8 @@ test("o editor criado pela administração entra no painel com a sessão de estu
     await page.getByLabel("E-mail", { exact: true }).fill(email);
     await page.getByLabel("Senha", { exact: true }).fill(password);
     await page.getByRole("button", { name: "Entrar", exact: true }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-session", "staff");
+    await page.goto(`${site.origin}/conta`);
     await expect(page.getByText("Editor", { exact: true })).toBeVisible();
     await expect(
       page.locator('a[href="/admin"]', { hasText: "Visão geral" }),

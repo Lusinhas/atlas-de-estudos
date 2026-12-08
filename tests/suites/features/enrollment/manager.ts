@@ -23,5 +23,5 @@ export async function signInManager(
     await page.getByRole("checkbox", { name: "Lembrar de mim" }).check();
   }
   await page.getByRole("button", { name: "Entrar", exact: true }).click();
-  await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
+  await expect(page.locator("html")).toHaveAttribute("data-session", "staff");
 }

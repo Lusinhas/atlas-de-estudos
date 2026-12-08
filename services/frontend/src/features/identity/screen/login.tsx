@@ -4,9 +4,15 @@ import { Action, Credentials, Toast } from "~/features/identity/controls";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
 import { MfaChallenge } from "~/features/identity/verification";
 
-export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
+interface LoginProps {
+  initial: StudentSession;
+  url: URL;
+  target?: string;
+}
+
+export function Login({ initial, url, target }: LoginProps) {
   const [state, update] = useState(initial);
-  const complete = () => navigate(destination(url));
+  const complete = () => navigate(target ?? destination(url));
 
   if (state.pendingMfa) {
     return <MfaChallenge methods={state.methods} onComplete={complete} />;

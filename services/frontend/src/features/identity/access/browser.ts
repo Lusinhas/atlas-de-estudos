@@ -1,9 +1,14 @@
+import { watchDialog } from "~/features/identity/dialog";
 import { cacheName, legacyCache } from "~/features/notebook/worker/policy";
 import { watchSession } from "./tabs";
 
 export function watchAccess(restricted: boolean, authenticated: boolean) {
   const privatePage = restricted || authenticated;
   watchSession(privatePage);
+
+  if (!authenticated) {
+    watchDialog();
+  }
 
   if (!privatePage) {
     return;

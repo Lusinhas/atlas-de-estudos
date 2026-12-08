@@ -2,7 +2,7 @@ import { expect, type Page } from "@playwright/test";
 
 export async function register(page: Page, email: string, password: string) {
   await page
-    .getByRole("main")
+    .getByRole("dialog")
     .getByRole("link", { name: "Criar conta", exact: true })
     .click();
   await page.getByLabel("E-mail", { exact: true }).fill(email);
@@ -23,9 +23,7 @@ export async function enter(page: Page, email: string, password: string) {
   await page.getByLabel("E-mail", { exact: true }).fill(email);
   await page.getByLabel("Senha", { exact: true }).fill(password);
   await page.getByRole("button", { name: "Entrar", exact: true }).click();
-  await expect(
-    page.getByRole("heading", { name: "Perfil", exact: true }),
-  ).toBeVisible();
+  await expect(page.locator("html")).toHaveAttribute("data-session", "student");
 
   const factors = page.waitForResponse(
     (res) => new URL(res.url()).pathname === "/api/student/mfa",

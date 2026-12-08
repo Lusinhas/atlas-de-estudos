@@ -2,7 +2,7 @@ import { expect, type Page } from "@playwright/test";
 import { code } from "./authenticator";
 
 export async function openSecurity(page: Page) {
-  await page.waitForURL((url) => url.searchParams.get("conta") !== "entrar");
+  await page.waitForURL((url) => !url.searchParams.has("acesso"));
   await page.goto(new URL("/conta/seguranca", page.url()).href);
   await expect(
     page.getByRole("heading", { name: "Segurança", level: 1 }),

@@ -31,11 +31,12 @@ test.describe("retorno ao acervo protegido", () => {
     page,
   }) => {
     await page.goto(`${site.origin}/?conta=cadastro`);
-    await expect(page.getByRole("heading", { name: "Cadastro fechado" })).toBeVisible();
+    const closed = page.getByRole("dialog", { name: "Cadastro fechado" });
+    await expect(closed).toBeVisible();
     await expect(page.getByRole("button", { name: "Criar conta" })).toHaveCount(0);
     await expect(
-      page.getByRole("main").getByRole("link", { name: "Voltar para o login" }),
-    ).toHaveAttribute("href", "/?conta=entrar");
+      closed.getByRole("link", { name: "Voltar para o login" }),
+    ).toHaveAttribute("href", "/?acesso=entrar");
     const path = `/questoes/${question}?caderno=${exam}`;
     await page.goto(`${site.origin + path}&busca=anotacao`);
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
@@ -93,9 +94,10 @@ test("o cadastro aberto pela administração permite entrar sem confirmar o e-ma
 
     await expect(page.getByRole("button", { name: /reenviar/i })).toHaveCount(0);
     await page
-      .getByRole("main")
+      .getByRole("dialog")
       .getByRole("link", { name: "Entrar", exact: true })
       .click();
+    await expect(page.getByRole("dialog", { name: "Entrar no Atlas" })).toBeVisible();
     await enter(page, email, password);
   } finally {
     await closeBrowser(page, site);
@@ -177,11 +179,12 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
     expect((await page.request.get(`${origin}/api/student/mfa`)).status()).toBe(401);
     await page.goto(`${origin}/?conta=recuperar`);
     const back = page
-      .getByRole("main")
-      .getByRole("link", { name: "Voltar para o login" });
+      .getByRole("dialog", { name: "Recuperar senha" })
+      .locator("a.identity-back");
     await expect(back).toHaveClass(/\bidentity-back\b/);
     await back.click();
-    await expect(page).toHaveURL(`${origin}/entrar`);
+    await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
+    await expect(page.getByRole("dialog", { name: "Entrar no Atlas" })).toBeVisible();
 
     const session = await page.request.post(`${origin}/api/admin/login`, {
       headers: { Origin: origin },

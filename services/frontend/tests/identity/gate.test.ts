@@ -67,7 +67,11 @@ test("somente o Início anônimo renderiza HTML no modo obrigatório", async () 
     const response = await site.get(path);
 
     expect(response.status).toBe(303);
-    expect(response.headers.get("location")).toStartWith("/?conta=");
+    expect(response.headers.get("location")).toMatch(
+      path === "/verificar-email"
+        ? /^\/\?conta=verificar/
+        : /^\/\?acesso=(entrar|cadastro)/,
+    );
     expect(response.headers.get("cache-control")).toContain("no-store");
     expect(response.headers.get("vary")).toBe("Cookie");
     expect(await response.text()).toBe("");
