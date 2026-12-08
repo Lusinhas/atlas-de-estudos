@@ -23,7 +23,7 @@
 }
 
 .st-study .masthead-meta > :has(> strong) {
-  gap: 0;
+  display: inline-block;
 }
 
 .st-detail > .detail-rail {
