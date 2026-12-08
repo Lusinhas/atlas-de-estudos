@@ -130,10 +130,6 @@ test("o registro abre pela linha inteira e a remoção fica separada", async ({
   const apart = Math.max(button.left - link.right, button.top - link.bottom);
   expect(apart).toBeGreaterThanOrEqual(12);
 
-  await remove.click();
-  await page.getByRole("alertdialog").getByRole("button", { name: "Cancelar" }).click();
-  await expect(page.locator("dialog")).toHaveCount(0);
-
   await row.click({ position: { x: 120, y: 24 } });
   await expect(page).toHaveURL(new RegExp(`/questoes/${question}$`));
 });

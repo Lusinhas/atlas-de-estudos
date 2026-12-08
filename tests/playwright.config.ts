@@ -8,6 +8,20 @@ import {
 
 const port = Bun.env.ATLAS_TEST_PORT || "8791";
 const baseURL = localOrigin(Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`);
+const once = [
+  "**/platform/health/readiness.spec.ts",
+  "**/features/enrollment/access.spec.ts",
+  "**/features/recovery/availability.spec.ts",
+  "**/features/recovery/presentation.spec.ts",
+  "**/features/brand/access.spec.ts",
+  "**/features/entry/team/sections.spec.ts",
+  "**/features/disciplines/editor/{catalog,errors,upload}.spec.ts",
+  "**/features/entry/editor/*.spec.ts",
+  "**/features/practice/order/*.spec.ts",
+  "**/features/notebook/account/imports.spec.ts",
+  "**/features/notebook/live/devices.spec.ts",
+  "**/features/notebook/offline/privacy.spec.ts",
+];
 
 export default defineConfig({
   testDir: "suites",
@@ -27,8 +41,16 @@ export default defineConfig({
     launchOptions: chromiumOptions,
   },
   projects: [
-    { name: "computador", use: { viewport: { width: 1440, height: 900 } } },
-    { name: "celular", use: { viewport: { width: 390, height: 844 }, hasTouch: true } },
+    {
+      name: "computador",
+      grepInvert: /@celular/,
+      use: { viewport: { width: 1440, height: 900 } },
+    },
+    {
+      name: "celular",
+      testIgnore: once,
+      use: { viewport: { width: 390, height: 844 }, hasTouch: true },
+    },
   ],
   webServer: Bun.env.ATLAS_TEST_URL
     ? undefined

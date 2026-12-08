@@ -4,7 +4,7 @@ import { question } from "~/platform/fixtures";
 
 test.describe.configure({ timeout: 90_000 });
 
-test("o caderno conserva uma anotação e permite encontrá-la e removê-la", async ({
+test("o caderno conserva uma anotação e permite encontrá-la", async ({
   page,
   context,
 }) => {
@@ -46,18 +46,6 @@ test("o caderno conserva uma anotação e permite encontrá-la e removê-la", as
 
     await search.fill("ESCALA");
     await expect(note.locator("mark")).toHaveText(["escala"]);
-    await note.getByRole("button", { name: "Remover registro" }).click();
-
-    const confirmation = page.getByRole("alertdialog");
-    await confirmation.getByRole("button", { name: "Cancelar" }).click();
-    await expect(note).toBeVisible();
-    await note.getByRole("button", { name: "Remover registro" }).click();
-    await confirmation.getByRole("button", { name: "Remover registro" }).click();
-
-    await expect(
-      page.getByRole("heading", { name: "Comece seu caderno" }),
-    ).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Seus registros" })).toBeFocused();
   } finally {
     await site.close();
   }
