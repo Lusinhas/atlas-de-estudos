@@ -256,7 +256,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/revision/](../../services/frontend/src/features/editor/revision/)**
 
 - [index.ts](../../services/frontend/src/features/editor/revision/index.ts) — Expõe o rascunho, a revisão de conflitos e a coluna de situação e ações do registro.
-- [draft.ts](../../services/frontend/src/features/editor/revision/draft.ts) — Mantém a versão-base e os campos locais durante a gravação e a reconciliação de uma edição.
+- [draft.ts](../../services/frontend/src/features/editor/revision/draft.ts) — Mantém a versão-base e os campos locais durante a gravação e a reconciliação de uma edição e exclui com `?revision=` da versão-base; um 409 por versão diferente, ao salvar ou excluir, traz a versão atual para o aviso de conflito.
 - [review.tsx](../../services/frontend/src/features/editor/revision/review.tsx) — Avisa que o registro mudou durante a edição, mostra a versão remota com os rótulos do recurso, o ícone e a pergunta rápida em palavras, oferece adotá-la como base e apresenta o controle de conferência da transcrição.
 - [side.tsx](../../services/frontend/src/features/editor/revision/side.tsx) — Mostra na coluna lateral a situação de publicação ou conferência das aulas, questões e redações em marcas neutras e as ações **Salvar registro** ou **Criar registro**, **Voltar à coleção** e **Excluir registro**, com a recusa da exclusão logo abaixo da ação.
 - [remove.tsx](../../services/frontend/src/features/editor/revision/remove.tsx) — Confirma a exclusão numa janela modal que começa em **Cancelar**, fecha com a animação de saída, inclusive por Escape, e devolve o foco ao botão. O botão fica descrito pela recusa da exclusão quando ela acontece.

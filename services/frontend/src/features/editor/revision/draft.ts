@@ -15,22 +15,36 @@ export function useDraft(initial?: Row) {
   }
 
   async function save(path: string, token: string, changes: Row) {
-    try {
-      const result = await request(path, initial ? "PUT" : "POST", token, {
-        ...changes,
-        revision: baseline?.revision,
-      });
-      replace(result.item);
+    const method = initial ? "PUT" : "POST";
+    const body = { ...changes, revision: baseline?.revision };
+    const result = await request(path, method, token, body).catch((error) =>
+      conflict(error, path, token),
+    );
+    replace(result.item);
 
-      return result;
-    } catch (error) {
-      if ((error as { status?: number })?.status === 409 && initial) {
-        const latest = await request(path, "GET", token);
+    return result;
+  }
+
+  async function remove(path: string, token: string) {
+    const revision = new URLSearchParams({
+      revision: String(baseline?.revision ?? ""),
+    });
+
+    await request(`${path}?${revision}`, "DELETE", token).catch((error) =>
+      conflict(error, path, token),
+    );
+  }
+
+  async function conflict(error: unknown, path: string, token: string): Promise<never> {
+    if ((error as { status?: number })?.status === 409 && initial) {
+      const latest = await request(path, "GET", token);
+
+      if (latest.item?.revision !== baseline?.revision) {
         setRemote(latest.item);
       }
-
-      throw error;
     }
+
+    throw error;
   }
 
   function reconcile(local: Row) {
@@ -39,5 +53,5 @@ export function useDraft(initial?: Row) {
     }
   }
 
-  return { fields, baseline, remote, version, save, reconcile };
+  return { fields, baseline, remote, version, save, remove, reconcile };
 }
