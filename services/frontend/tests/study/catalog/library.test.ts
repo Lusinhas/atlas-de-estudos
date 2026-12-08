@@ -97,13 +97,19 @@ test("a área vira o primeiro filtro da barra e os formatos usam nomes claros", 
   expect(html).not.toContain('class="strip');
 });
 
-test("o curso com o nome da área não repete o nome e mantém o link acessível", () => {
+test("o único curso com o nome da área vira a própria caixa da área", () => {
   const html = render("?area=matematica");
+  const other = render("?area=natureza");
 
-  expect(html).toContain('data-unnamed="true"');
-  expect(html).toContain('<span class="visually-hidden">Matemática</span>');
-  expect(html).toContain("Frações, proporções e probabilidade.");
-  expect(render("?area=natureza")).not.toContain("data-unnamed");
+  expect(html).toContain('class="sheet st-shelf st-solo"');
+  expect(html).toContain('<a href="/aulas/matematica">Matemática</a></h2>');
+  expect(html).toContain(
+    '<p class="st-solo-body">Frações, proporções e probabilidade.</p>',
+  );
+  expect(html).not.toContain('class="st-items"');
+  expect(html).not.toContain("<p>1 curso</p>");
+  expect(other).not.toContain("st-solo");
+  expect(other).toContain('<a href="/aulas/fisica">Física</a></h3>');
 });
 
 test("uma chave herdada no parâmetro de área equivale a uma área desconhecida", () => {

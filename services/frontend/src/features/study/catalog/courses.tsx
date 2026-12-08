@@ -1,6 +1,12 @@
 import { useId } from "react";
 import { type AreaFacet, amount, type Course, groups } from "~/features/study/course";
-import { Blank, CatalogItem, CourseIcon, type Datum } from "~/features/study/layout";
+import {
+  Blank,
+  CatalogBox,
+  CatalogItem,
+  CourseIcon,
+  type Datum,
+} from "~/features/study/layout";
 import { CourseProgress } from "~/features/study/progress";
 import { courseLink } from "~/features/study/routing";
 import { Emblem } from "~/ui/emblem";
@@ -40,18 +46,16 @@ export function Courses({ courses, areas, scoped }: Props) {
 function Shelf({ label, area, courses }: ShelfProps) {
   const id = useId();
   const [first] = courses;
-  const single = courses.length === 1 && first.title === label;
-  const sources = [area?.icon, first.category?.icon];
+
+  if (courses.length === 1 && first.title === label) {
+    return <CatalogBox {...entry(first, 28)} />;
+  }
 
   return (
     <section className="sheet st-shelf" aria-labelledby={id}>
       <header className="sheet-head">
         <h2 id={id}>
-          <Emblem
-            sources={single ? [first.icon, ...sources] : sources}
-            size={28}
-            decorative
-          />
+          <Emblem sources={[area?.icon, first.category?.icon]} size={28} decorative />
           {label}
         </h2>
         <p>{amount(courses.length, "curso", "cursos")}</p>
@@ -59,20 +63,23 @@ function Shelf({ label, area, courses }: ShelfProps) {
       <ul className="st-items">
         {courses.map((course) => (
           <li key={course.id}>
-            <CatalogItem
-              href={courseLink(course.slug)}
-              title={course.title}
-              description={course.description?.trim()}
-              icon={<CourseIcon course={course} size={48} />}
-              facts={facts(course)}
-              status={<CourseProgress slug={course.slug} total={course.count ?? 0} />}
-              named={!single}
-            />
+            <CatalogItem {...entry(course, 48)} />
           </li>
         ))}
       </ul>
     </section>
   );
+}
+
+function entry(course: Course, size: number) {
+  return {
+    href: courseLink(course.slug),
+    title: course.title,
+    description: course.description?.trim(),
+    icon: <CourseIcon course={course} size={size} />,
+    facts: facts(course),
+    status: <CourseProgress slug={course.slug} total={course.count ?? 0} />,
+  };
 }
 
 function Empty({ scoped }: { scoped: boolean }) {

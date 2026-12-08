@@ -437,9 +437,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/library/](../../services/frontend/src/styles/study/library/)
 
-- [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega os atalhos de área, as linhas de catálogo e a paginação da biblioteca.
+- [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega os atalhos de área, as linhas de catálogo, o estado das linhas e a caixa de curso único e a paginação da biblioteca.
 - [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Distribui os atalhos de área em colunas iguais, com a última área ocupando duas colunas quando ficaria sozinha, e desenha cada atalho com o ícone, o nome, as quantidades e a elevação na passagem; duas colunas no celular.
-- [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Empilha as caixas por área e desenha as linhas de catálogo com o ícone, o título que cobre a linha, a descrição em até duas linhas, os dados com ícones alinhados ao centro, o placar com barra e a indicação, com foco na linha inteira e os dados sob o título no celular.
+- [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Empilha as caixas por área e desenha as linhas de catálogo com o ícone, o título que cobre a linha, a descrição em até duas linhas e os dados com ícones alinhados ao centro, com foco na linha inteira e os dados sob o título no celular.
+- [status.css](../../services/frontend/src/styles/study/library/status.css) — Dispõe o placar com barra e a indicação Começar, Continuar ou Rever, que reage à passagem sobre a linha, e a caixa do curso único, com ícone, título, dados e estado no cabeçalho, a descrição no corpo e a caixa inteira como link.
 - [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a paginação em botões compactos com a página atual preenchida e contorno no modo de alto contraste.
 
 ### [study/reader/](../../services/frontend/src/styles/study/reader/)

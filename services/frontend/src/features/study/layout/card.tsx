@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { type ReactNode, useId } from "react";
 import { Data, type Datum } from "./rows";
 
 interface ItemProps {
@@ -8,30 +8,43 @@ interface ItemProps {
   icon: ReactNode;
   facts: Datum[];
   status?: ReactNode;
-  named?: boolean;
 }
 
 export function CatalogItem(props: ItemProps) {
   const { href, title, description, icon, facts, status } = props;
-  const unnamed = props.named === false && !!description;
 
   return (
-    <article className="st-item" data-unnamed={unnamed || undefined}>
-      {!unnamed && (
-        <span className="st-item-icon" aria-hidden="true">
-          {icon}
-        </span>
-      )}
+    <article className="st-item">
+      <span className="st-item-icon" aria-hidden="true">
+        {icon}
+      </span>
       <div className="st-item-copy">
         <h3>
-          <a href={href}>
-            {unnamed ? <span className="visually-hidden">{title}</span> : title}
-          </a>
+          <a href={href}>{title}</a>
         </h3>
         {description && <p>{description}</p>}
       </div>
       <Data items={facts} plain className="st-item-facts" />
       {status && <div className="st-item-status">{status}</div>}
     </article>
+  );
+}
+
+export function CatalogBox(props: ItemProps) {
+  const { href, title, description, icon, facts, status } = props;
+  const id = useId();
+
+  return (
+    <section className="sheet st-shelf st-solo" aria-labelledby={id}>
+      <header className="sheet-head">
+        <h2 id={id}>
+          {icon}
+          <a href={href}>{title}</a>
+        </h2>
+        <Data items={facts} plain className="st-item-facts" />
+        {status && <div className="st-item-status">{status}</div>}
+      </header>
+      {description && <p className="st-solo-body">{description}</p>}
+    </section>
   );
 }
