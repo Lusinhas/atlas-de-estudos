@@ -43,7 +43,7 @@ Este guia é para quem muda o código do Atlas. Ele explica como rodar os testes
 | Conferir avisos, licenças, versões e origens das bibliotecas Rust | `make check-deny` |
 | Conferir o Biome e os tipos do TypeScript | `make check-ts` |
 | Rodar os testes Rust de domínio e migrações e os testes Bun do frontend | `make test-unit` |
-| Testar a API por HTTP, com os Workers já compilados | `make test-http` |
+| Testar a API por HTTP contra os Workers, compilando antes; `HTTP_THREADS` limita os cenários em paralelo (2 por padrão) | `make test-http` |
 | Testar a interface no Chromium, com os Workers já compilados | `make test-browser` |
 | Testar só um tamanho de tela | `bun run --cwd tests browser --project=celular` ou `--project=computador` |
 | Testar a ordem de publicação, os bindings e a parada depois de uma falha | `make test-operations` |

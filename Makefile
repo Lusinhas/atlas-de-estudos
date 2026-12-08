@@ -1,27 +1,41 @@
 SHELL := /bin/bash
 .DEFAULT_GOAL := help
+
 BUN ?= bun
 WEB := services/frontend
 API := services/backend
 TARGET := wasm32-unknown-unknown
 CARGO_DENY_VERSION := 0.22.3
-LINT := ./node_modules/@biomejs/biome/bin/biome
-INSTALL := $(BUN) run --bun bun install
+HTTP_THREADS ?= 2
+
+export STATE ?= $(CURDIR)/.atlas/state
+export PORT ?= 8787
+export WRANGLER_SEND_METRICS := false
+
 MAKE_MODES := $(firstword -$(MAKEFLAGS))
 SIMULATION := $(strip $(foreach flag,n q t,$(findstring $(flag),$(MAKE_MODES))))
 CARGO_JOBSERVER := $(if $(SIMULATION),,+)
-export STATE ?= $(CURDIR)/.atlas/state
-export PORT ?= 8787
-HTTP_THREADS ?= 2
-export WRANGLER_SEND_METRICS := false
+CARGO := $(CARGO_JOBSERVER)cd $(API) &&
+ATLAS := $(BUN) scripts/src/index.ts
+INSTALL := $(BUN) run --bun bun install
+LINT := $(BUN) "./node_modules/@biomejs/biome/bin/biome" check --error-on-warnings
+TYPES := $(BUN) ./node_modules/typescript/bin/tsc --noEmit
 
-.PHONY: help install install-bun install-worker install-deny setup build build-frontend build-backend dev serve admin admin-plan migrate \
-        check check-tree check-space check-docs check-origin check-rust check-deny check-ts check-workflows test test-unit \
-        test-http test-browser test-frontend test-operations test-recovery chromium probe \
-        audit plan deploy migrate-remote alerts alerts-plan
+.PHONY: help setup install install-bun install-worker install-deny chromium migrate admin \
+        dev serve build build-backend build-frontend \
+        check check-tree check-space check-docs check-ts check-rust check-deny check-origin \
+        check-workflows audit \
+        test test-unit test-frontend test-http test-browser test-operations test-recovery \
+        plan deploy migrate-remote admin-plan alerts-plan alerts probe probe-health
+
+##@ Preparação
 
 help: ## Listar todos os comandos disponíveis.
-	@awk -F ' ## ' '/^[a-z][a-z-]*:/ { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
+	@awk -F ' ## ' '/^##@/ { printf "\n%s\n", substr($$0, 5) } \
+		/^[a-z][a-z-]*:.* ## / { sub(/:.*/, "", $$1); printf "  make %-16s %s\n", $$1, $$2 }' \
+		$(MAKEFILE_LIST)
+
+setup: install migrate ## Instalar as dependências e preparar o banco local.
 
 install: install-bun install-worker ## Instalar as dependências do Bun e as ferramentas Rust.
 
@@ -32,77 +46,93 @@ install-bun: ## Instalar as dependências JavaScript do frontend, dos scripts e 
 
 install-worker: ## Instalar o compilador do Worker com a toolchain do backend.
 	cd $(API) && rustup toolchain install --component rust-docs
-	$(CARGO_JOBSERVER)cd $(API) && cargo install --locked --debug --version 0.9.0 worker-build
+	$(CARGO) cargo install --locked --debug --version 0.9.0 worker-build
 
 install-deny: ## Instalar a versão fixada do cargo-deny para as verificações locais.
-	$(CARGO_JOBSERVER)cd $(API) && cargo install --locked --version $(CARGO_DENY_VERSION) cargo-deny
+	$(CARGO) cargo install --locked --version $(CARGO_DENY_VERSION) cargo-deny
 
-setup: install migrate ## Instalar as dependências e preparar o banco local.
+chromium: ## Instalar o Chromium usado pelos testes.
+	$(BUN) run --bun --cwd tests chromium --only-shell
 
 migrate: ## Aplicar as migrações ao D1 local.
-	$(BUN) scripts/src/index.ts migrate
+	$(ATLAS) migrate
 
 admin: ## Criar o administrador inicial e o editor do modo aberto no banco local.
-	$(BUN) scripts/src/index.ts admin
+	$(ATLAS) admin
 
-admin-plan: ## Preparar o SQL privado para o primeiro administrador de produção.
-	$(BUN) scripts/src/index.ts admin-plan
-
-serve: ## Iniciar os Workers usando a última compilação.
-	$(BUN) scripts/src/index.ts serve
+##@ Execução local
 
 dev: build migrate ## Compilar, preparar o banco e iniciar o site local.
-	$(BUN) scripts/src/index.ts serve
+	$(ATLAS) serve
+
+serve: ## Iniciar os Workers usando a última compilação.
+	$(ATLAS) serve
 
 build: build-backend build-frontend ## Compilar o backend e o frontend.
 
 build-backend: ## Compilar a API Rust para WebAssembly.
-	$(CARGO_JOBSERVER)cd $(API) && worker-build --release --locked
+	$(CARGO) worker-build --release --locked
 	$(BUN) scripts/src/notices/index.ts
 
 build-frontend: ## Compilar o site e preparar as fontes.
 	$(BUN) run --bun --cwd $(WEB) build
 
+##@ Verificação
+
 check: check-tree check-space check-docs check-rust check-deny check-ts ## Verificar código, tipos e política de dependências.
 
 check-tree: ## Conferir a organização dos módulos e testes.
-	$(BUN) scripts/src/index.ts verify tree
-
-check-docs: ## Conferir se o mapa descreve os arquivos do projeto.
-	$(BUN) scripts/src/index.ts verify docs
+	$(ATLAS) verify tree
 
 check-space: ## Conferir o espaçamento entre blocos de código.
-	$(BUN) scripts/src/index.ts verify space
+	$(ATLAS) verify space
 
-check-origin: ## Comparar as fontes com as revisões de referência.
-	$(BUN) scripts/src/index.ts origin $(REFERENCES)
-
-check-rust: ## Executar rustfmt e Clippy em código nativo e WebAssembly.
-	$(CARGO_JOBSERVER)cd $(API) && cargo fmt --check
-	$(CARGO_JOBSERVER)cd $(API) && cargo clippy --locked --all-targets -- -D warnings
-	$(CARGO_JOBSERVER)cd $(API) && cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
-
-check-deny: ## Conferir avisos, licenças, versões e origens das crates Rust.
-	$(CARGO_JOBSERVER)cd $(API) && cargo deny --locked check
+check-docs: ## Conferir se o mapa descreve os arquivos do projeto.
+	$(ATLAS) verify docs
 
 check-ts: ## Executar Biome e verificar os tipos com TypeScript.
-	cd $(WEB) && $(BUN) "$(LINT)" check --error-on-warnings .
-	cd tests && $(BUN) "$(LINT)" check --error-on-warnings . ../scripts/src ../scripts/package.json
-	cd $(WEB) && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
-	cd tests && $(BUN) ./node_modules/typescript/bin/tsc --noEmit
+	cd $(WEB) && $(LINT) .
+	cd tests && $(LINT) . ../scripts/src ../scripts/package.json
+	cd $(WEB) && $(TYPES)
+	cd tests && $(TYPES)
+
+check-rust: ## Executar rustfmt e Clippy em código nativo e WebAssembly.
+	$(CARGO) cargo fmt --check
+	$(CARGO) cargo clippy --locked --all-targets -- -D warnings
+	$(CARGO) cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
+
+check-deny: ## Conferir avisos, licenças, versões e origens das crates Rust.
+	$(CARGO) cargo deny --locked check
+
+check-origin: ## Comparar as fontes com as revisões de referência.
+	$(ATLAS) origin $(REFERENCES)
 
 check-workflows: ## Validar os workflows do GitHub Actions com actionlint.
 	actionlint
 
+audit: ## Consultar os avisos de segurança das dependências.
+	$(CARGO) cargo audit
+	$(BUN) audit --cwd $(WEB)
+	$(BUN) audit --cwd scripts
+	$(BUN) audit --cwd tests
+
+##@ Testes
+
 test: build ## Compilar e rodar as suítes de backend, frontend e navegador.
-	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked
+	$(CARGO) cargo test --locked
 	$(MAKE) PREBUILT=1 test-http test-frontend test-operations test-recovery test-browser
 
 test-unit: test-frontend ## Testar domínio, migrações e componentes com Rust e Bun.
-	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --lib --test catalog --test database
+	$(CARGO) cargo test --locked --lib --test catalog --test database
 
 test-frontend: ## Rodar os testes do frontend com Bun.
 	cd $(WEB) && $(BUN) test ./tests
+
+test-http: ## Testar os contratos HTTP contra os Workers compilados.
+	$(CARGO) cargo test --locked --test http -- --test-threads=$(HTTP_THREADS)
+
+test-browser: ## Percorrer os fluxos de desktop e celular no Chromium.
+	$(BUN) run --bun --cwd tests browser
 
 test-operations: ## Conferir a publicação e a recuperação de erros do Wrangler.
 	$(BUN) test --path-ignore-patterns='**/*.spec.ts' \
@@ -111,44 +141,32 @@ test-operations: ## Conferir a publicação e a recuperação de erros do Wrangl
 test-recovery: ## Recuperar um acervo de teste em outro D1 e R2 locais.
 	cd tests && $(BUN) test ./suites/platform/recovery
 
-test-http: ## Testar os contratos HTTP contra os Workers compilados.
-	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --test http -- --test-threads=$(HTTP_THREADS)
+##@ Publicação e operação
 
-test-browser: ## Percorrer os fluxos de desktop e celular no Chromium.
-	$(BUN) run --bun --cwd tests browser
+plan: ## Simular a publicação dos dois Workers.
+	$(ATLAS) plan
 
-chromium: ## Instalar o Chromium usado pelos testes.
-	$(BUN) run --bun --cwd tests chromium --only-shell
+deploy: ## Publicar os dois Workers no ambiente configurado.
+	$(ATLAS) deploy
 
-audit: ## Consultar os avisos de segurança das dependências.
-	$(CARGO_JOBSERVER)cd $(API) && cargo audit
-	$(BUN) audit --cwd $(WEB)
-	$(BUN) audit --cwd scripts
-	$(BUN) audit --cwd tests
+migrate-remote: ## Aplicar as migrações ao D1 remoto configurado.
+	$(ATLAS) migrate-remote
 
-ifneq ($(PREBUILT),1)
-plan deploy test-recovery test-http: build
-endif
+admin-plan: ## Preparar o SQL privado para o primeiro administrador de produção.
+	$(ATLAS) admin-plan
 
-probe-health: ## Medir a prontidão do D1 e do R2 pelo domínio do Atlas.
-	$(BUN) tests/suites/platform/probe/availability/index.ts
+alerts-plan: ## Exibir o plano local de monitoramento da conta Cloudflare.
+	$(ATLAS) alerts-plan
 
-.PHONY: probe-health
+alerts: ## Cadastrar o destino de webhook no Cloudflare Alerts.
+	$(ATLAS) alerts
 
 probe: ## Conferir uma aula e o caderno em um navegador temporário.
 	$(BUN) tests/suites/platform/probe/index.ts
 
-plan: ## Simular a publicação dos dois Workers.
-	$(BUN) scripts/src/index.ts plan
+probe-health: ## Medir a prontidão do D1 e do R2 pelo domínio do Atlas.
+	$(BUN) tests/suites/platform/probe/availability/index.ts
 
-deploy: ## Publicar os dois Workers no ambiente configurado.
-	$(BUN) scripts/src/index.ts deploy
-
-migrate-remote: ## Aplicar as migrações ao D1 remoto configurado.
-	$(BUN) scripts/src/index.ts migrate-remote
-
-alerts-plan: ## Exibir o plano local de monitoramento da conta Cloudflare.
-	$(BUN) scripts/src/index.ts alerts-plan
-
-alerts: ## Cadastrar o destino de webhook no Cloudflare Alerts.
-	$(BUN) scripts/src/index.ts alerts
+ifneq ($(PREBUILT),1)
+plan deploy test-recovery test-http: build
+endif
