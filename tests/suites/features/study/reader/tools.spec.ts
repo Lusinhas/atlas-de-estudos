@@ -35,9 +35,9 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await expect(answer).not.toBeVisible();
 
   await page.goto(`${site.origin}${routes.estrategia}?modo=exemplos`);
-  const tabs = page.getByRole("navigation", { name: "Abas da aula" });
-  await expect(tabs.getByRole("link", { name: "Exemplos resolvidos" })).toHaveCount(0);
-  await expect(tabs.getByRole("link", { name: "Teoria" })).toHaveAttribute(
+  const flow = page.getByRole("navigation", { name: "Modos da estratégia" });
+  await expect(flow.getByRole("link", { name: "Exemplos resolvidos" })).toHaveCount(0);
+  await expect(flow.getByRole("link", { name: "Teoria" })).toHaveAttribute(
     "aria-current",
     "page",
   );
@@ -51,24 +51,46 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
   await page.goto(`${site.origin}${routes.leitura}`);
   await expect(page.getByText("Um centímetro representa dez metros.")).toBeVisible();
   await expect(trigger).toHaveCount(0);
-  const notes = page.locator("summary").filter({ hasText: "Minhas anotações" });
-  const draft = page.getByRole("textbox", { name: "Anotação sobre a aula" });
-  await notes.click();
+  const notes = page.getByRole("region", { name: "Minhas anotações" });
+  const draft = notes.getByRole("textbox", { name: "Anotação sobre a aula" });
   await draft.fill("Rever a razão entre centímetros e metros.");
-  await page.getByRole("button", { name: "Salvar anotação" }).click();
+  await notes.getByRole("button", { name: "Salvar anotação" }).click();
   await expect(
     page.locator(".toast-card", { hasText: "Anotação salva." }),
   ).toBeVisible();
   await page.reload();
-  await notes.click();
   await expect(draft).toHaveValue("Rever a razão entre centímetros e metros.");
+});
+
+test("as ferramentas de leitura ficam no cabeçalho, separadas e com dica", async ({
+  page,
+  hasTouch,
+}) => {
+  await page.goto(routes.leitura);
+  const head = page.locator(".st-headbox");
+  const size = head.getByRole("button", { name: "Tamanho do texto" });
+  const offline = head.getByRole("link", { name: "Baixar para ler sem rede" });
+
+  await expect(offline).toHaveAttribute("href", /\/caderno\/sem-rede\?aula=/);
+  const [first, second] = await Promise.all([
+    size.boundingBox(),
+    offline.boundingBox(),
+  ]);
+  expect((second?.x ?? 0) - ((first?.x ?? 0) + (first?.width ?? 0))).toBeGreaterThan(4);
+
+  if (!hasTouch) {
+    await offline.hover();
+    await expect(offline.locator(".st-tip")).toBeVisible();
+    await expect(offline.locator(".st-tip")).toHaveText("Baixar para ler sem rede");
+  }
 });
 
 async function useOutline(page: Page, trigger: Locator) {
   const outline = page.getByRole("navigation", { name: "Nesta estratégia" });
 
   await expect(trigger).toBeHidden();
-  await expect(outline.getByText("01", { exact: true })).toHaveCSS(
+  await expect(outline.locator(".st-outline-number").first()).toHaveText("1");
+  await expect(outline.locator(".st-outline-number").first()).toHaveCSS(
     "font-variant-numeric",
     "tabular-nums",
   );

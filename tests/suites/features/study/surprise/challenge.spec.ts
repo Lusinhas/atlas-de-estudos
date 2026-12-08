@@ -39,7 +39,7 @@ test("o treino surpresa mantém o foco e colore o retorno de cada questão", asy
   const danger = await resolved(page, "background-color", "var(--danger-surface)");
   const success = await resolved(page, "background-color", "var(--success-surface)");
   const chosen = first.locator("label").filter({ has: page.locator(":checked") });
-  await expect(chosen).toHaveAttribute("data-correct", "false");
+  await expect(chosen).toHaveAttribute("data-grade", "false");
   await expect(chosen).toHaveCSS("background-color", danger);
   await expect(first.getByRole("status")).toHaveCSS("background-color", danger);
   await expect(
