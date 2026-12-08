@@ -76,9 +76,9 @@ function Record({
         {rowActions(section, item).map((action) => (
           <Action key={action.href} action={action} />
         ))}
-        <span className="editor-cue" aria-hidden="true">
+        <span className="button small quiet editor-cue" aria-hidden="true">
+          <Icon name="edit" size={16} />
           Editar
-          <Icon name="arrow" size={16} />
         </span>
       </td>
     </tr>

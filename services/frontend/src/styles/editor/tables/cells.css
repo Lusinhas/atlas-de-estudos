@@ -89,25 +89,14 @@ td.editor-record-actions > * + * {
   margin-inline-start: var(--space-2);
 }
 
-.editor-cue {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-1);
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-small) / 1 var(--font-ui);
+.button.editor-cue {
   vertical-align: middle;
+  pointer-events: none;
 }
 
-.editor-cue > .icon {
-  transition: translate var(--duration-quick) var(--ease-out);
-}
-
-tr:hover .editor-cue {
-  color: var(--link);
-}
-
-tr:hover .editor-cue > .icon {
-  translate: 3px 0;
+tr:hover .button.editor-cue {
+  --button-surface: var(--overlay);
+  --button-ink: var(--text);
 }
 
 .editor-id {
