@@ -1,6 +1,9 @@
 use rusqlite::{Connection, params};
 
-use super::super::identity::write::{CURRENT, SAVE};
+use super::super::{
+    icon::ORPHANS,
+    identity::write::{CURRENT, SAVE},
+};
 
 const MIGRATION: &str = include_str!("../../migrations/0128_identity.sql");
 
@@ -106,11 +109,11 @@ fn the_icon_in_use_cannot_be_deleted() {
 #[test]
 fn saving_moves_the_stamp_that_guards_concurrent_edits() {
     let db = database();
-    let read = "SELECT updated_at FROM site_identity";
-    let stamp: String = db.query_row(read, [], |row| row.get(0)).unwrap();
+    let stamp = "2000-01-01T00:00:00.000Z";
 
-    assert!(current(&db, None, &stamp));
-    std::thread::sleep(std::time::Duration::from_millis(5));
+    db.execute("UPDATE site_identity SET updated_at = ?1", [stamp])
+        .unwrap();
+    assert!(current(&db, None, stamp));
     db.execute(
         SAVE,
         params!["Atlas de Estudos", "Atlas", None::<String>, "admin"],
@@ -125,7 +128,42 @@ fn saving_moves_the_stamp_that_guards_concurrent_edits() {
         )
         .unwrap();
 
-    assert!(!current(&db, None, &stamp));
+    assert!(!current(&db, None, stamp));
     assert!(current(&db, None, &saved.0));
     assert_eq!(saved.1, "admin");
+}
+
+#[test]
+fn the_sweep_removes_only_old_icons_out_of_use() {
+    let db = database();
+    let used = format!("{KEY}.png");
+    let stale = format!("{SPARE}.webp");
+    let fresh = format!("{SPARE}.png");
+    let age =
+        "UPDATE site_icons SET created_at = '2000-01-01T00:00:00.000Z' WHERE key <> ?1";
+
+    for (key, mime) in [
+        (&used, "image/png"),
+        (&stale, "image/webp"),
+        (&fresh, "image/png"),
+    ] {
+        icon(&db, key, mime, 256).unwrap();
+    }
+
+    db.execute("UPDATE site_identity SET icon_key = ?1", [&used])
+        .unwrap();
+    db.execute(age, [&fresh]).unwrap();
+
+    let mut statement = db.prepare(ORPHANS).unwrap();
+    let removed: Vec<String> = statement
+        .query_map([], |row| row.get(0))
+        .unwrap()
+        .map(Result::unwrap)
+        .collect();
+    let left: i64 = db
+        .query_row("SELECT count(*) FROM site_icons", [], |row| row.get(0))
+        .unwrap();
+
+    assert_eq!(removed, [stale]);
+    assert_eq!(left, 2);
 }

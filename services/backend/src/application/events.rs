@@ -65,7 +65,10 @@ async fn scheduled(
     let failed = if event.cron() == crate::features::account::limits::CLEANUP_CRON {
         expire_accounts(&env).await.is_err()
     } else {
-        crate::features::editor::media::cleanup(&env).await.is_err()
+        let media = crate::features::editor::media::cleanup(&env).await;
+        let icons = crate::features::site::sweep(&env).await;
+
+        media.is_err() || icons.is_err()
     };
 
     if failed {
