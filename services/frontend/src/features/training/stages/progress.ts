@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
-import { listRecords, setComplete } from "~/features/notebook/local";
+import { followRecords, listRecords, setComplete } from "~/features/notebook/local";
 import { useMember } from "~/features/study/progress";
 import type { Stage } from "./outline";
 
+const empty = new Set<string>();
+
 export function useCourseProgress(stages: Stage[], path: string) {
   const member = useMember();
-  const [done, setDone] = useState(() => new Set<string>());
+  const [done, setDone] = useState<Set<string>>();
   const [error, setError] = useState("");
   const [unavailable, setUnavailable] = useState(false);
 
@@ -15,42 +17,24 @@ export function useCourseProgress(stages: Stage[], path: string) {
       return;
     }
 
-    let active = true;
     const ids = new Set(
       stages.flatMap((stage) => stage.items?.map((item) => item.id) ?? []),
     );
-    const refresh = async () => {
-      const rows = await listRecords("progress");
-      const selected = rows
-        .filter((row) => row.value.completed !== false)
-        .map((row) => String(row.value.trainingId ?? row.id.replace(/^training:/, "")))
-        .filter((key) => ids.has(key));
+    setDone(undefined);
 
-      if (active) {
-        setDone(new Set(selected));
-        setUnavailable(false);
-      }
-    };
-    const check = () => {
-      void refresh().catch(() => {
-        if (active) {
-          setUnavailable(true);
-        }
-      });
-    };
-    check();
-    window.addEventListener("atlas-notebook", check);
-
-    return () => {
-      active = false;
-      window.removeEventListener("atlas-notebook", check);
-    };
+    return followRecords(
+      () => finished(ids),
+      (next) => {
+        setDone(next ?? new Set());
+        setUnavailable(next === null);
+      },
+    );
   }, [stages, member]);
 
   async function toggle(id: string, title: string) {
     setError("");
 
-    if (!member) {
+    if (!member || !done) {
       return false;
     }
 
@@ -64,11 +48,26 @@ export function useCourseProgress(stages: Stage[], path: string) {
   }
 
   return {
-    done,
+    done: done ?? empty,
     member,
+    loading: !!member && !done,
     error,
     unavailable,
     toggle,
     dismissError: () => setError(""),
   };
+}
+
+async function finished(ids: Set<string>) {
+  try {
+    const rows = await listRecords("progress");
+    const keys = rows
+      .filter((row) => row.value.completed !== false)
+      .map((row) => String(row.value.trainingId ?? row.id.replace(/^training:/, "")))
+      .filter((key) => ids.has(key));
+
+    return new Set(keys);
+  } catch {
+    return null;
+  }
 }

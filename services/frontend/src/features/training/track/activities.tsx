@@ -18,6 +18,7 @@ export function Activities({ stage, stages, sections, progress }: Props) {
   const total = stage.items?.length ?? 0;
   const count = stage.items?.filter((item) => progress.done.has(item.id)).length ?? 0;
   const mixed = sections.length > 1;
+  const ready = !!progress.member && !progress.loading;
 
   return (
     <section className="sheet st-checklist" aria-labelledby="training-stage">
@@ -31,7 +32,7 @@ export function Activities({ stage, stages, sections, progress }: Props) {
         <p className="meta">
           <span>{`Etapa ${stages.indexOf(stage) + 1} de ${stages.length}`}</span>
           <span>{amount(total, "atividade", "atividades")}</span>
-          {progress.member && <span>{`${count}/${total} concluídas`}</span>}
+          {ready && <span>{`${count}/${total} concluídas`}</span>}
         </p>
       </header>
       {progress.member === false && (
@@ -49,7 +50,7 @@ export function Activities({ stage, stages, sections, progress }: Props) {
                 key={entry.item.id}
                 entry={entry}
                 complete={progress.done.has(entry.item.id)}
-                member={progress.member}
+                member={ready}
                 toggle={progress.toggle}
               />
             ))}

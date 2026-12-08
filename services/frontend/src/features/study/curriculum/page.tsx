@@ -50,7 +50,13 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
           <Stages {...unit} stages={stages} active={url.searchParams.get("etapa")} />
           <Complements {...unit} lessons={complements} staged={!!stages.length} />
         </div>
-        <Summary course={course} lessons={lessons} next={next} member={member} />
+        <Summary
+          course={course}
+          lessons={lessons}
+          next={next}
+          member={member}
+          loading={!!member && !completed}
+        />
       </div>
     </>
   );

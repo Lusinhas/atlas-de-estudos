@@ -10,6 +10,7 @@ interface Props {
   lessons: Lesson[];
   next: Resume;
   member?: boolean;
+  loading: boolean;
 }
 
 interface TallyProps {
@@ -18,7 +19,7 @@ interface TallyProps {
   next: Resume;
 }
 
-export function Summary({ course, lessons, next, member }: Props) {
+export function Summary({ course, lessons, next, member, loading }: Props) {
   const area = course.category?.name;
 
   return (
@@ -35,11 +36,11 @@ export function Summary({ course, lessons, next, member }: Props) {
         )}
       </About>
       <Panel title="Seu progresso" heading="progresso-do-curso">
-        {member ? (
+        {member && loading && <Pending />}
+        {member && !loading && (
           <Tally course={course.slug} lessons={lessons} next={next} />
-        ) : (
-          <Visitor pending={member === undefined} />
         )}
+        {!member && <Visitor pending={member === undefined} />}
       </Panel>
     </aside>
   );
@@ -70,6 +71,14 @@ function Tally({ course, lessons, next }: TallyProps) {
         </a>
       )}
     </>
+  );
+}
+
+function Pending() {
+  return (
+    <div className="st-tally" aria-busy="true">
+      <p>Carregando o progresso…</p>
+    </div>
   );
 }
 
