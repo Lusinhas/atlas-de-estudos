@@ -1,7 +1,7 @@
-import { Blank } from "~/features/editor/marks";
 import { Pages, Search } from "~/features/editor/navigation";
 import type { EditorState } from "~/features/editor/session/state";
 import { ContentSection } from "~/features/identity/settings";
+import { EmptyState } from "~/ui/page";
 import { Changes } from "./table";
 
 const path = "/admin/auditoria";
@@ -28,11 +28,13 @@ export function Audit({ state }: { state: EditorState }) {
       {items.length ? (
         <Changes items={items} label="Alterações registradas" />
       ) : (
-        <Blank icon="history" title="Nenhuma alteração encontrada">
-          {term
-            ? "Revise o termo ou limpe a busca para ver todo o histórico."
-            : "As criações, edições e entradas da equipe aparecem aqui."}
-        </Blank>
+        <div className="settings-rows">
+          <EmptyState icon="history" title="Nenhuma alteração encontrada">
+            {term
+              ? "Revise o termo ou limpe a busca para ver todo o histórico."
+              : "As criações, edições e entradas da equipe aparecem aqui."}
+          </EmptyState>
+        </div>
       )}
       <Pages
         page={state.page ?? 1}

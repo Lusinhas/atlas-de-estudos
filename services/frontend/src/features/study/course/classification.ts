@@ -24,16 +24,6 @@ export interface Collection {
   };
 }
 
-export const kinds = dictionary({
-  advanced: "Aprofundamento",
-  base: "Aula base",
-  exam: "Problemas de prova",
-  extension: "Extensão",
-  sub: "Aprofundamento da unidade",
-  unit: "Guia de unidade",
-  strategy: "Estratégia de prova",
-});
-
 export const formats = dictionary({
   base: "Aulas",
   unit: "Aberturas de unidade",

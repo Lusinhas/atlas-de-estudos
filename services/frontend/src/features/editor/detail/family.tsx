@@ -1,9 +1,9 @@
 import type { Api } from "~/application/routing";
-import { Blank } from "~/features/editor/marks";
 import { read } from "~/features/editor/session/request";
 import type { Row } from "~/features/editor/session/state";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 
 interface Kin {
   resource: string;
@@ -102,9 +102,11 @@ export function Family({
           ))}
         </ul>
       ) : (
-        <Blank icon={relation.icon} title={relation.none}>
-          {relation.empty}
-        </Blank>
+        <div className="settings-rows">
+          <EmptyState icon={relation.icon} title={relation.none}>
+            {relation.empty}
+          </EmptyState>
+        </div>
       )}
     </ContentSection>
   );

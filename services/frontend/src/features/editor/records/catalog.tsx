@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { Count } from "~/features/editor/history/list";
-import { Blank } from "~/features/editor/marks";
 import { Pages, Search, type Section, sections } from "~/features/editor/navigation";
 import type { EditorState } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
+import { EmptyState } from "~/ui/page";
 import { Records } from "./table";
 
 const plural: Record<string, string> = {
@@ -68,10 +68,12 @@ function Nothing({ section, term }: { section: string; term: string }) {
       : "Nenhum registro encontrado";
 
   return (
-    <Blank icon={icon} title={title}>
-      {term
-        ? `Nada corresponde a “${term}”. Revise o termo ou limpe a busca.`
-        : "Cadastre o primeiro registro para começar esta coleção."}
-    </Blank>
+    <div className="settings-rows">
+      <EmptyState icon={icon} title={title}>
+        {term
+          ? `Nada corresponde a “${term}”. Revise o termo ou limpe a busca.`
+          : "Cadastre o primeiro registro para começar esta coleção."}
+      </EmptyState>
+    </div>
   );
 }

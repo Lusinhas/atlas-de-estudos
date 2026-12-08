@@ -212,9 +212,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/marks/](../../services/frontend/src/features/editor/marks/)**
 
-- [index.ts](../../services/frontend/src/features/editor/marks/index.ts) — Expõe as marcas visuais compartilhadas pelas telas editoriais.
+- [index.ts](../../services/frontend/src/features/editor/marks/index.ts) — Expõe as marcas visuais compartilhadas pelas telas editoriais; os estados vazios das coleções, das famílias do registro, das contas e do histórico usam o `EmptyState` de `~/ui/page` numa caixa `.settings-rows`.
 - [state.tsx](../../services/frontend/src/features/editor/marks/state.tsx) — Mostra a situação de um registro ou de uma conta em texto neutro: a concluída com a marca cinza de confirmação sobre o tom de seleção, a pendente com um círculo vazio e só a conta desativada em vermelho, com o ícone de alerta.
-- [blank.tsx](../../services/frontend/src/features/editor/marks/blank.tsx) — Desenha numa caixa o estado vazio canônico, com o ladrilho neutro do ícone, o título curto e uma frase, usado nas coleções, nas famílias do registro, nas contas e no histórico.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
@@ -1108,7 +1107,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/course/](../../services/frontend/src/features/study/course/)**
 
-- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes internos dos tipos de conteúdo, os nomes claros dos formatos para o estudante e o rótulo da contagem de aulas.
+- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes claros dos formatos para o estudante e o rótulo da contagem de aulas; a área editorial tem os próprios nomes dos tipos.
 - [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe os rótulos de classificação, os contratos de cursos e tópicos e os auxiliares de agrupamento, contagem e duração.
 - [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos, com o ícone, o resumo da categoria e o tempo de leitura somado pela API, e tópicos, agrupa os itens da estrutura curricular, formata quantidades no singular ou no plural e escreve os tempos como “45 min” ou “1h20”, com espaço inseparável antes de “min”.
 

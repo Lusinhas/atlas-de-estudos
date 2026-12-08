@@ -1,9 +1,9 @@
 import { Changes } from "~/features/editor/history/table";
-import { Blank } from "~/features/editor/marks";
 import { collections, type Section, sections } from "~/features/editor/navigation";
 import { type EditorState, type Row, resources } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 import { SettingRow } from "~/ui/settings";
 
 const keys = Object.keys(resources) as Section[];
@@ -130,9 +130,11 @@ function Recent({ items }: { items: Row[] }) {
       {items.length ? (
         <Changes items={items} label="Alterações recentes" />
       ) : (
-        <Blank icon="history" title="Nenhuma alteração ainda">
-          As criações, edições e entradas da equipe aparecem aqui assim que acontecem.
-        </Blank>
+        <div className="settings-rows">
+          <EmptyState icon="history" title="Nenhuma alteração ainda">
+            As criações, edições e entradas da equipe aparecem aqui assim que acontecem.
+          </EmptyState>
+        </div>
       )}
     </ContentSection>
   );
