@@ -29,7 +29,10 @@ test("a verificação explica o início e abre uma folha por questão", async ({
   await expect(quiz.getByText("1 de 3 respondidas")).toBeVisible();
   await expect(quiz.getByText("Faltam 2 questões.")).toBeVisible();
   await expect(
-    page.getByRole("group", { name: "Questão 1 de 3" }).locator(".question-bubble").first(),
+    page
+      .getByRole("group", { name: "Questão 1 de 3" })
+      .locator(".question-bubble")
+      .first(),
   ).toHaveCSS("border-radius", "50%");
 });
 
