@@ -68,4 +68,9 @@
   .editor-pages > .button {
     flex: 1 1 auto;
   }
+
+  .editor-table .editor-state {
+    align-items: flex-start;
+    white-space: normal;
+  }
 }
