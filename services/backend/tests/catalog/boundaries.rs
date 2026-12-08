@@ -77,5 +77,7 @@ fn both_question_subject_parameters_select_from_one_set() {
     let query = Params::new(Some("subjects=filosofia&subject=matematica"));
     let selection = atlas_api::features::bank::cards::selection(&query);
 
-    assert_eq!(selection.bindings(), [r#"["filosofia","matematica"]"#]);
+    let set = r#"["filosofia","matematica"]"#;
+
+    assert_eq!(selection.bindings(), [set, set]);
 }

@@ -64,6 +64,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0128_identity.sql](../../services/backend/migrations/0128_identity.sql) — Cria `site_icons`, com a chave `<sha256>.<extensão>` conferida contra o tipo, o tamanho e o lado quadrado, e a linha única `site_identity`, com nome, nome curto, ícone protegido por `ON DELETE RESTRICT`, horário e autor da alteração, semeada com os valores padrão.
   - [0129_purge.sql](../../services/backend/migrations/0129_purge.sql) — Acrescenta `purged` a `student_notebook_usage` e o gatilho que guarda a posição da última exclusão removida pela limpeza de 90 dias.
   - [0130_studies.sql](../../services/backend/migrations/0130_studies.sql) — Cria `atlas_lesson_study`, que escolhe um documento de estudo por aula, pelo `source_key` ou, na falta dele, pelo `slug`, e refaz `atlas_offline` sobre ela.
+  - [0131_columns.sql](../../services/backend/migrations/0131_columns.sql) — Guarda `verified` e `preview` em `questions`, com os gatilhos e a visão `atlas_question_derived`, refaz `atlas_question`, `atlas_verified_question`, `atlas_answer_key` e os índices parciais sobre a coluna e cria o índice de assuntos.
 
 </details>
 

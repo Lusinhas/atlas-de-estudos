@@ -57,6 +57,41 @@ impl Filter {
     }
 
     pub fn full_text(&mut self, params: &Params, table: &str) {
+        let terms = format!("{table}_terms");
+        let sql = format!(
+            "id IN (SELECT t.id FROM {table} t JOIN {terms} f
+                ON f.rowid=t.rowid WHERE {terms} MATCH ?)"
+        );
+
+        self.matching(params, &sql);
+    }
+
+    pub fn indexed_text(&mut self, params: &Params, table: &str) {
+        let terms = format!("{table}_terms");
+        let sql = format!("_row IN (SELECT rowid FROM {terms} WHERE {terms} MATCH ?)");
+
+        self.matching(params, &sql);
+    }
+
+    pub fn bind_all(&mut self, sql: &str, values: &[&str]) {
+        self.require(sql);
+        self.args
+            .extend(values.iter().map(|value| (*value).to_owned()));
+    }
+
+    pub fn condition(&self) -> String {
+        if self.predicates.is_empty() {
+            "1".into()
+        } else {
+            self.predicates.join(" AND ")
+        }
+    }
+
+    pub fn bindings(&self) -> Vec<&str> {
+        self.args.iter().map(String::as_str).collect()
+    }
+
+    fn matching(&mut self, params: &Params, sql: &str) {
         let Some(raw) = params.one("search").filter(|s| !s.trim().is_empty()) else {
             return;
         };
@@ -70,26 +105,7 @@ impl Filter {
         if words.is_empty() {
             self.require("0");
         } else {
-            let terms = format!("{table}_terms");
-            self.bind(
-                &format!(
-                    "id IN (SELECT t.id FROM {table} t JOIN {terms} f
-                ON f.rowid=t.rowid WHERE {terms} MATCH ?)"
-                ),
-                &words.join(" AND "),
-            );
+            self.bind(sql, &words.join(" AND "));
         }
-    }
-
-    pub fn condition(&self) -> String {
-        if self.predicates.is_empty() {
-            "1".into()
-        } else {
-            self.predicates.join(" AND ")
-        }
-    }
-
-    pub fn bindings(&self) -> Vec<&str> {
-        self.args.iter().map(String::as_str).collect()
     }
 }
