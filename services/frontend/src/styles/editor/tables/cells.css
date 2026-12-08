@@ -138,7 +138,7 @@ tr:hover .editor-cue > .icon {
     margin-inline-start: 0;
   }
 
-  .editor-cue {
+  td.editor-record-actions > .editor-cue {
     margin-inline-start: auto;
   }
 

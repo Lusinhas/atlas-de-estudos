@@ -44,6 +44,14 @@
   max-width: 34rem;
 }
 
+.settings-blocks > .setting-form {
+  padding: 0;
+}
+
+.settings-blocks > .setting-form > * {
+  max-width: none;
+}
+
 .settings-form {
   display: grid;
   align-content: start;

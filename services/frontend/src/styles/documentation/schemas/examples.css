@@ -34,6 +34,7 @@
 }
 
 #swagger-ui :is(.copy-to-clipboard, .download-contents) {
+  --copy-glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M13 5H7a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1Zm0 9H7V6h6ZM3 10H2V2a1 1 0 0 1 1-1h8v1H3Z'/%3E%3C/svg%3E");
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
   background-color: var(--raised);
@@ -44,4 +45,9 @@
   position: static;
   width: 2rem;
   height: 2rem;
+}
+
+#swagger-ui .copy-to-clipboard button {
+  background: currentColor;
+  mask: var(--copy-glyph) center / 14px no-repeat;
 }
