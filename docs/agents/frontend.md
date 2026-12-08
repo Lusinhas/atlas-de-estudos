@@ -1245,7 +1245,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [preference.ts](../../services/frontend/src/ui/appearance/preference.ts) — Define os temas Claro, Escuro e Sistema, lê o cookie `atlas_theme` enviado ao Worker do frontend, monta o cookie gravado pelo navegador e guarda as cores da barra do navegador de cada tema.
 - [theme.ts](../../services/frontend/src/ui/appearance/theme.ts) — Aplica `data-theme` na raiz, marca a opção escolhida, grava o cookie e o espelho no `localStorage`, acompanha a escolha feita em outra aba e troca o tema com um esmaecimento da View Transition quando o movimento é permitido.
 - [motion.ts](../../services/frontend/src/ui/appearance/motion.ts) — Restaura a escolha guardada no `localStorage` como `data-motion` na raiz, alterna entre `paused` e `running` no botão **Pausar animações** e acompanha a mesma escolha feita em outra aba.
-- [panel.tsx](../../services/frontend/src/ui/appearance/panel.tsx) — Desenha o seletor segmentado Claro, Escuro e Sistema e o botão **Pausar animações**, com os dois rótulos sobrepostos para a troca não mudar a largura.
+- [panel.tsx](../../services/frontend/src/ui/appearance/panel.tsx) — Oferece o painel **Aparência** completo (Claro, Escuro e Sistema com rótulos e **Pausar animações**), a linha compacta `ThemeChoice` com as três opções só em ícone para o menu da conta e o botão `MotionToggle`, que vira uma linha de menu.
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 

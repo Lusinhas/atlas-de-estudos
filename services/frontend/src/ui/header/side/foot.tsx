@@ -15,3 +15,31 @@ export function Visitor({ registration }: { registration: boolean }) {
     </div>
   );
 }
+
+export function MenuLink(props: {
+  href: string;
+  label: string;
+  icon: string;
+  path: string;
+}) {
+  const current = props.path === props.href || props.path.startsWith(`${props.href}/`);
+
+  return (
+    <a
+      className="menu-item"
+      href={props.href}
+      aria-current={current ? "page" : undefined}
+    >
+      <Icon name={props.icon} size={16} />
+      {props.label}
+    </a>
+  );
+}
+
+export function Avatar({ name }: { name?: string }) {
+  return (
+    <span className="side-avatar" aria-hidden="true">
+      {name ? [...name][0]?.toUpperCase() : <Icon name="account" size={16} />}
+    </span>
+  );
+}
