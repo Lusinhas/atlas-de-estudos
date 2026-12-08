@@ -2,7 +2,7 @@ use axum::extract::{Path, State};
 use serde_json::{Value, json};
 
 use super::{Navigation, cards::STRATEGY_COURSE};
-use crate::platform::store::{Store, text};
+use crate::platform::store::Store;
 
 const COURSE: &str = r#"
     SELECT
@@ -29,21 +29,23 @@ const STAGES: &str = "
 ";
 
 const MEMBERS: &str = r#"
-    WITH study_order AS MATERIALIZED (
+    WITH course AS MATERIALIZED (
+        SELECT id FROM atlas_course WHERE slug = ?1
+    ), study_order AS MATERIALIZED (
         SELECT o.key position, o.value slug
         FROM course_study_orders seq, json_each(seq.lessons) o
-        WHERE seq.course_slug = ?2
+        WHERE seq.course_slug = ?1
     ), members(id) AS (
         SELECT l.id
         FROM modules m
         JOIN lessons l ON l.module_id = m.id
-        WHERE m.course_id = ?1
+        WHERE m.course_id = (SELECT id FROM course)
 
         UNION
 
         SELECT lesson_id
         FROM course_lessons
-        WHERE course_id = ?1
+        WHERE course_id = (SELECT id FROM course)
 
         UNION
 
@@ -61,11 +63,12 @@ const MEMBERS: &str = r#"
             FROM training_items i
             JOIN training_stages s ON s.id = i.stage_id
             JOIN training_tracks t ON t.id = s.track_id
-            WHERE i.lesson_id = l.id AND t.slug = ?2
+            WHERE i.lesson_id = l.id AND t.slug = ?1
         ) AS "@stageIds"
     FROM members m
     JOIN atlas_lesson l ON l.id = m.id
-    LEFT JOIN course_lessons cl ON cl.lesson_id = l.id AND cl.course_id = ?1
+    LEFT JOIN course_lessons cl
+        ON cl.lesson_id = l.id AND cl.course_id = (SELECT id FROM course)
     LEFT JOIN study_order o ON o.slug = l.slug
     ORDER BY sequence IS NULL, sequence, l._modulePosition, l.position, l.id
 "#;
@@ -86,9 +89,13 @@ pub async fn detail(
     db: &Store,
     slug: &str,
 ) -> Result<Value, crate::transport::response::Failure> {
-    let mut course = db.one(COURSE, &[slug]).await?;
-    let mut stages = db.rows(STAGES, &[slug]).await?;
-    let rows = db.rows(MEMBERS, &[text(&course, "id"), slug]).await?;
+    let [courses, mut stages, rows] = db
+        .batch([(COURSE, &[slug]), (STAGES, &[slug]), (MEMBERS, &[slug])])
+        .await?;
+    let mut course = courses
+        .into_iter()
+        .next()
+        .ok_or_else(crate::transport::response::Failure::missing)?;
 
     course["readingMinutes"] = json!(minutes(&rows));
     let complements = super::stages::arrange(&mut stages, rows);
