@@ -21,7 +21,7 @@ export async function bundles() {
   const clean = await trackModules(app.outputs);
 
   const viewer = await compile(
-    "src/application/documentation/viewer.ts",
+    "src/application/documentation/viewer/index.ts",
     "dist/api/docs",
     "viewer.js",
   );

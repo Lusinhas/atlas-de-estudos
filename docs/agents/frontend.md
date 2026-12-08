@@ -75,10 +75,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/documentation/](../../services/frontend/src/application/documentation/)**
 
 - [index.ts](../../services/frontend/src/application/documentation/index.ts) — Expõe a resposta da documentação da API para o Worker do frontend.
-- [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra com a marca configurada, o título com o nome do site, o favicon e o manifesto, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, no tema que a pessoa escolheu no aparelho.
-- [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria, que libera o manifesto da mesma origem, o tema lido do cookie de aparência e a identidade lida pelo cache do Worker.
-- [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, troca as setas pelo desenho de 16 px do Atlas, girado meia volta quando o grupo está aberto, troca o título fixo do contrato por “API do <nome do site>”, desliga o realce de sintaxe, feito para fundo escuro, para os exemplos ficarem em texto simples legível nos dois temas, traduz os rótulos e liga o painel **Aparência** da barra.
-- [words.ts](../../services/frontend/src/application/documentation/words.ts) — Traduz para o português os rótulos, os textos de apoio e as dicas fixas do Swagger UI, como **Servidores**, **Esquemas**, **Parâmetros**, **Vínculos**, **Tipo** e **Abrir grupo**, e acompanha as partes que o leitor desenha depois, sem tocar nos nomes dos esquemas nem nos exemplos.
+
+**[application/documentation/page/](../../services/frontend/src/application/documentation/page/)**
+
+- [index.ts](../../services/frontend/src/application/documentation/page/index.ts) — Expõe a resposta que serve a página da documentação da API.
+- [layout.tsx](../../services/frontend/src/application/documentation/page/layout.tsx) — Aplica ao Swagger local a barra com a marca configurada, o título com o nome do site, o favicon e o manifesto, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, no tema que a pessoa escolheu no aparelho.
+- [page.ts](../../services/frontend/src/application/documentation/page/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria, que libera o manifesto da mesma origem, o tema lido do cookie de aparência e a identidade lida pelo cache do Worker.
+
+**[application/documentation/viewer/](../../services/frontend/src/application/documentation/viewer/)**
+
+- [index.ts](../../services/frontend/src/application/documentation/viewer/index.ts) — Entrada do navegador que inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, troca o título fixo do contrato por “API do <nome do site>”, desliga o realce de sintaxe, feito para fundo escuro, para os exemplos ficarem em texto simples legível nos dois temas, aplica os complementos do leitor, traduz os rótulos e liga o painel **Aparência** da barra.
+- [plugins.ts](../../services/frontend/src/application/documentation/viewer/plugins.ts) — Complementos do Swagger UI: escondem os botões de autorização, trocam as setas pelo desenho de 16 px do Atlas, girado meia volta quando o grupo está aberto, e rebaixam a `h2` o título do contrato OpenAPI 3.1, para o `h1` da página continuar único.
+- [words.ts](../../services/frontend/src/application/documentation/viewer/words.ts) — Traduz para o português os rótulos, os textos de apoio e as dicas fixas do Swagger UI, como **Servidores**, **Esquemas**, **Parâmetros**, **Vínculos**, **Tipo** e **Abrir grupo**, e acompanha as partes que o leitor desenha depois, sem tocar nos nomes dos esquemas nem nos exemplos.
 
 **[application/routing/](../../services/frontend/src/application/routing/)**
 

@@ -38,8 +38,11 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
 
   const spec = await contract.json();
   await expect(
-    page.getByRole("heading", { name: new RegExp(spec.info.title) }),
+    page.getByRole("heading", { level: 2, name: new RegExp(spec.info.title) }),
   ).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText([
+    "Documentação da API",
+  ]);
   expect(spec.paths["/api/health"].get).toBeTruthy();
   expect(
     Object.keys(spec.paths).filter((path) => /\/(admin|sync|student)(\/|$)/.test(path)),

@@ -35,7 +35,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **support/**
         - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão, espera o endereço do registro salvo para ler o identificador e espera o desenho dos ícones 3D.
     - **documentation/**
-      - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo, os rótulos do Swagger em português e os métodos HTTP aceitos pela página.
+      - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo, o título do contrato em `h2` sob o único `h1` da página, os rótulos do Swagger em português e os métodos HTTP aceitos pela página.
       - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos e a superfície dos campos do Atlas, com a seta de 16 px, inclusive em cores forçadas, o método numa etiqueta neutra, a aba aberta no tom de seleção e o exemplo em texto simples, e que o menu da documentação fecha com Escape, toque fora e retorno pelo histórico no celular.
     - **enrollment/**
 
