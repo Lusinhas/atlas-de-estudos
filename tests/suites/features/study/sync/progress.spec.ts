@@ -37,8 +37,8 @@ test("um navegador novo espera o caderno da conta antes de mostrar o progresso",
     await expect(ending.getByText("Pendente")).toHaveCount(0);
 
     release();
-    await expect(trail.getByText("1 de 4 etapas")).toBeVisible();
-    await expect(trail.getByText("25%")).toBeVisible();
+    await expect(trail.getByText("2 de 4 etapas")).toBeVisible();
+    await expect(trail.getByText("50%")).toBeVisible();
     await expect(
       fresh.getByRole("button", { name: "Concluída", exact: true }),
     ).toHaveAttribute("aria-pressed", "true");
@@ -70,7 +70,7 @@ test("o leitor aberto recebe a leitura concluída em outro aparelho da conta", a
     await other.close();
   }
 
-  await expect(trail.getByText("1 de 4 etapas")).toBeVisible({ timeout: 15_000 });
+  await expect(trail.getByText("2 de 4 etapas")).toBeVisible({ timeout: 15_000 });
   await expect(
     page.getByRole("button", { name: "Concluída", exact: true }),
   ).toHaveAttribute("aria-pressed", "true");
