@@ -2,7 +2,7 @@ use axum::{Extension, Json, extract::State};
 use serde_json::{Value, json};
 use worker::{Env, send};
 
-use super::{catalog, discovery::items};
+use super::catalog;
 use crate::{
     features::{
         bank::{cards, exams},
@@ -13,8 +13,8 @@ use crate::{
         study::{cards as lessons, tracks},
         writing::works::Collection,
     },
-    platform::store::Store,
-    transport::{Error, Reply, params::Params},
+    platform::{batch::Shelf, store::Store},
+    transport::{Reply, params::Params, response::Failure},
 };
 
 struct Highlights {
@@ -51,20 +51,20 @@ pub async fn read(
 }
 
 impl Highlights {
-    async fn load(db: &Store, view: Visibility) -> Result<Self, Error> {
-        let p = Params::default();
-        let six = (1, 6);
+    async fn load(db: &Store, view: Visibility) -> Result<Self, Failure> {
         let tracks = if view.shows(Training) {
             tracks::all(db).await?
         } else {
             Vec::new()
         };
+        let [exams, questions, essays, lessons] =
+            Shelf::fetch(db, shelves(view), None).await?;
 
         Ok(Self {
-            exams: items(view, Exams, exams::list(db, &p, six)).await?,
-            questions: items(view, Questions, cards::list(db, &p, six)).await?,
-            essays: items(view, Writing, Collection::Essays.list(db, &p, six)).await?,
-            lessons: items(view, Lessons, lessons::list(db, &p, six, false)).await?,
+            exams: exams.into(),
+            questions: questions.into(),
+            essays: essays.into(),
+            lessons: lessons.into(),
             tracks,
         })
     }
@@ -77,6 +77,43 @@ impl Highlights {
             "training": self.tracks.first()
         })
     }
+}
+
+fn shelves(view: Visibility) -> [Shelf; 4] {
+    let p = Params::default();
+    let essays = Collection::Essays;
+    let lessons_filter = lessons::selection(&p, false);
+
+    [
+        Shelf::new(
+            view.shows(Exams),
+            "atlas_exam_inventory",
+            &exams::base(&p),
+            exams::order(&p),
+            6,
+        ),
+        Shelf::new(
+            view.shows(Questions),
+            "atlas_question",
+            &cards::selection(&p),
+            cards::order(&p),
+            6,
+        ),
+        Shelf::new(
+            view.shows(Writing),
+            essays.source().0,
+            &essays.select(&p),
+            essays.order(&p),
+            6,
+        ),
+        Shelf::new(
+            view.shows(Lessons),
+            "atlas_lesson",
+            &lessons_filter,
+            lessons::ORDER,
+            6,
+        ),
+    ]
 }
 
 fn now() -> String {

@@ -80,12 +80,7 @@ fn claim(db: &Connection, token: &str, student: &str, origin: &str) -> Option<St
 }
 
 fn storage() -> Connection {
-    let db = Connection::open_in_memory().unwrap();
-    db.execute_batch("PRAGMA foreign_keys=ON;").unwrap();
-    db.execute_batch(include_str!("../../../../migrations/0115_students.sql"))
-        .unwrap();
-    db.execute_batch(include_str!("../../../../migrations/0116_mfa.sql"))
-        .unwrap();
+    let db = crate::schema::database();
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash) VALUES
              ('student','student@example.test','test-only'),

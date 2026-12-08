@@ -5,12 +5,13 @@ use worker::D1PreparedStatement;
 use crate::features::account::authorize;
 use crate::features::editor::{
     fields::Section,
-    media,
+    lesson, media,
     records::{read, review},
     relations,
 };
 use crate::platform::store::Db;
-use crate::transport::response::{Result, reply};
+use crate::transport::request::query;
+use crate::transport::response::{Failure, Result, reply};
 
 #[worker::send]
 pub async fn remove(
@@ -21,13 +22,17 @@ pub async fn remove(
     let db = Db::open(&env)?;
     let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
+    let revision = query(req.uri(), "revision")
+        .filter(|value| !value.is_empty())
+        .ok_or_else(Failure::input)?;
     let record = read::detail(&db, section, &id).await?;
+    let request = json!({ "revision": revision });
 
     relations::release(&db, section.name, &id).await?;
 
     let args = [json!(id)];
     let mut writes = vec![
-        review::guard(&db, section.name, &id, &record, &record)?,
+        review::guard(&db, section.name, &id, &record, &request)?,
         relations::removable(&db, section.name, &id)?,
     ];
 
@@ -39,6 +44,7 @@ pub async fn remove(
     )?);
     writes.push(admin.audit(&db, "delete", section.name, &id)?);
     db.commit(writes).await?;
+    crate::platform::cache::changed();
 
     Ok(reply(200, json!({ "ok": true, "id": id })))
 }
@@ -60,6 +66,7 @@ async fn dependents(
                 )
             })
             .collect(),
+        "lessons" => Ok(vec![lesson::forget(db, record)?]),
         "courses" => Ok(vec![db.sql(
             "DELETE FROM course_study_orders WHERE course_slug=?",
             std::slice::from_ref(&record["slug"]),

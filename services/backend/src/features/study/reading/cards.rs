@@ -1,11 +1,11 @@
 use serde_json::Value;
 
 use super::Navigation;
-use crate::platform::store::Store;
-use crate::transport::Error;
+use crate::platform::store::{Filter, Store};
+use crate::transport::response::Failure;
 
 pub(crate) const STRATEGY_COURSE: &str = "estrategias-de-prova";
-const ORDER: &str = "_coursePosition, _modulePosition, position, id";
+pub(crate) const ORDER: &str = "_coursePosition, _modulePosition, position, id";
 
 pub(crate) fn scope(strategy: bool) -> &'static str {
     if strategy {
@@ -18,7 +18,7 @@ pub(crate) fn scope(strategy: bool) -> &'static str {
 pub(super) async fn strategy_navigation(
     db: &Store,
     id: &str,
-) -> Result<Navigation, Error> {
+) -> Result<Navigation, Failure> {
     let query = format!(
         "
             WITH sequence AS (
@@ -50,8 +50,16 @@ pub async fn list(
     p: &crate::transport::params::Params,
     page: (u32, u32),
     strategy: bool,
-) -> Result<Value, Error> {
-    let mut f = crate::platform::store::Filter::default();
+) -> Result<Value, Failure> {
+    db.list("atlas_lesson", &selection(p, strategy), ORDER, page)
+        .await
+}
+
+pub(crate) fn selection(
+    p: &crate::transport::params::Params,
+    strategy: bool,
+) -> Filter {
+    let mut f = Filter::default();
     f.bind(scope(strategy), STRATEGY_COURSE);
 
     for (key, col) in [
@@ -63,5 +71,5 @@ pub async fn list(
     }
 
     f.full_text(p, "lessons");
-    db.list("atlas_lesson", &f, ORDER, page).await
+    f
 }

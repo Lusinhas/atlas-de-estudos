@@ -1,13 +1,14 @@
 use serde_json::Value;
 use worker::{D1PreparedStatement, wasm_bindgen::JsValue};
 
+use crate::platform::replica::Link;
 use crate::transport::response::{Failure, Result};
 
-pub struct Db(pub worker::D1Database);
+pub struct Db(pub Link);
 
 impl Db {
     pub fn open(env: &worker::Env) -> Result<Self> {
-        Ok(Self(env.d1("DB")?))
+        Ok(Self(Link::open(env)?))
     }
 
     pub fn sql(&self, query: &str, args: &[Value]) -> Result<D1PreparedStatement> {

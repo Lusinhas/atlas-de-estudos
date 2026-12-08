@@ -137,6 +137,19 @@ O backend publica a classe `NotebookRoom` como um Durable Object com SQLite, lig
 | [Contas e acesso](accounts.md) | Regras de e-mail, autenticadores e cargos. |
 | [Criar o primeiro administrador](deployment.md#8-criar-o-primeiro-administrador) | Criar a conta que abre a área editorial em produção. |
 
+## Como o backend fica perto do banco
+
+O `wrangler.jsonc` do backend liga o **Smart Placement** (`"placement": {"mode": "smart"}`). Com ele, a Cloudflare passa a rodar o backend perto do banco D1, em vez de perto do estudante, depois de observar o tráfego por alguns minutos. O frontend continua respondendo perto do estudante e chama o backend uma vez por pedido, então as várias consultas de uma página deixam de cruzar o oceano uma a uma.
+
+O backend também abre, em cada pedido, uma sessão do D1 que aceita cópias de leitura do banco (as réplicas). As leituras podem usar a réplica mais próxima, e as gravações vão ao banco principal. Depois de uma gravação, a resposta deixa no navegador o cookie `atlas_bookmark`, válido por dois minutos, com uma marca opaca da última gravação, sem dado da conta. As leituras seguintes do mesmo navegador levam essa marca, e o D1 só responde com uma cópia que já tenha a gravação; assim o estudante vê a própria anotação ou resposta logo depois de salvar. Uma marca inválida é ignorada.
+
+As réplicas só existem quando a leitura replicada está ligada no banco. Se o painel da Cloudflare não mostrar a opção ligada, abra **Storage & Databases** > **D1**, escolha o banco do Atlas e ligue **Read replication** em **Settings**. Sem ela, tudo continua funcionando com o banco principal.
+
+| Procedimento | Quando consultar |
+| --- | --- |
+| [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement/) | Entender onde o backend passa a rodar. |
+| [Leitura replicada do D1](https://developers.cloudflare.com/d1/best-practices/read-replication/) | Ligar as réplicas e entender as sessões. |
+
 ## Quero voltar atrás ou recuperar dados
 
 Existem dois tipos de volta, e eles não se substituem:

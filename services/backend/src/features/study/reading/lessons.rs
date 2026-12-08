@@ -7,18 +7,21 @@ use serde_json::{Value, json};
 use worker::{Env, send};
 
 use super::{Navigation, cards, courses};
-use crate::platform::store::{Store, text};
-use crate::transport::{Error, Reply};
+use crate::platform::{
+    cache::Catalog,
+    store::{Store, text},
+};
+use crate::transport::{Reply, response::Failure};
 
 const DETAIL: &str = r#"
     SELECT l.*, r.content AS "@content", s.document AS "@study"
     FROM atlas_lesson l
     JOIN lessons r ON r.id = l.id
-    LEFT JOIN lesson_studies s ON s.source_key IN (r.source_key, r.slug)
+    LEFT JOIN atlas_lesson_study s ON s.lessonId = l.id
     WHERE (l.id = ?1 OR l.slug = ?1 OR l.urlSlug = ?1)
         AND (?2 = '' OR l.courseSlug = ?2)
         AND (?3 = '' OR (l.courseSlug = ?4) = (?3 = 'strategy'))
-    ORDER BY l.position, s.source_key IS NOT r.source_key
+    ORDER BY l.position
     LIMIT 1
 "#;
 
@@ -37,6 +40,10 @@ const STUDY: [&str; 12] = [
     "application",
 ];
 
+static LESSONS: Catalog = Catalog::new();
+
+static STRATEGIES: Catalog = Catalog::new();
+
 #[send]
 pub async fn browse(
     State(env): State<Env>,
@@ -48,7 +55,13 @@ pub async fn browse(
     let strategy = strategies(&uri);
     let mut result = cards::list(&db, &p, p.page()?, strategy).await?;
 
-    result["facets"] = crate::features::study::facets::lessons(&db, strategy).await?;
+    let memo = if strategy { &STRATEGIES } else { &LESSONS };
+
+    result["facets"] = memo
+        .read(&db, || {
+            crate::features::study::facets::lessons(&db, strategy)
+        })
+        .await?;
 
     Ok(Json(result))
 }
@@ -86,7 +99,7 @@ pub async fn detail(
     id: &str,
     course: Option<&str>,
     strategy: Option<bool>,
-) -> Result<Value, Error> {
+) -> Result<Value, Failure> {
     let kind = strategy.map_or("", |only| if only { "strategy" } else { "lesson" });
     let bindings = [id, course.unwrap_or(""), kind, cards::STRATEGY_COURSE];
     let mut lesson = db.one(DETAIL, &bindings).await?;
@@ -114,7 +127,7 @@ fn supplement(lesson: &mut Value) -> Value {
     study
 }
 
-async fn sequence(db: &Store, lesson: &Value) -> Result<Navigation, Error> {
+async fn sequence(db: &Store, lesson: &Value) -> Result<Navigation, Failure> {
     let slug = text(lesson, "courseSlug");
     let id = text(lesson, "id");
 

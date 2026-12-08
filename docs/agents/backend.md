@@ -62,6 +62,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0126_vault_removal.sql](../../services/backend/migrations/0126_vault_removal.sql) — Apaga de forma definitiva as tabelas `vaults`, `vault_devices` e `vault_records` e o índice `atlas_sync_sequence` da antiga sincronização por frase.
   - [0127_listing.sql](../../services/backend/migrations/0127_listing.sql) — Indexa as provas pelo ano e pelo título nos dois sentidos, cobrindo as colunas das facetas, e as propostas verificadas e os modelos para a ordem crescente e para a banca escrita, de modo que listas, facetas e o filtro `boards` não varrem as tabelas.
   - [0128_identity.sql](../../services/backend/migrations/0128_identity.sql) — Cria `site_icons`, com a chave `<sha256>.<extensão>` conferida contra o tipo, o tamanho e o lado quadrado, e a linha única `site_identity`, com nome, nome curto, ícone protegido por `ON DELETE RESTRICT`, horário e autor da alteração, semeada com os valores padrão.
+  - [0129_purge.sql](../../services/backend/migrations/0129_purge.sql) — Acrescenta `purged` a `student_notebook_usage` e o gatilho que guarda a posição da última exclusão removida pela limpeza de 90 dias.
+  - [0130_studies.sql](../../services/backend/migrations/0130_studies.sql) — Cria `atlas_lesson_study`, que escolhe um documento de estudo por aula, pelo `source_key` ou, na falta dele, pelo `slug`, e refaz `atlas_offline` sobre ela.
+  - [0131_columns.sql](../../services/backend/migrations/0131_columns.sql) — Guarda `verified` e `preview` em `questions`, com os gatilhos e a visão `atlas_question_derived`, refaz `atlas_question`, `atlas_verified_question`, `atlas_answer_key` e os índices parciais sobre a coluna e cria o índice de assuntos.
 
 </details>
 
@@ -140,6 +143,13 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [routes.rs](../../services/backend/src/contracts/writing/routes.rs) — Documenta filtros de redação, a ordem `sort` de propostas e modelos, a leitura de cada coleção e a consulta da biblioteca.
   - `platform/`
     - [mod.rs](../../services/backend/src/platform/mod.rs) — Expõe persistência e liga os módulos de criptografia, monitoramento e compatibilidade HTTP.
+    - `batch/`
+      - [mod.rs](../../services/backend/src/platform/batch/mod.rs) — Expõe as páginas curtas lidas em lote.
+      - [shelf.rs](../../services/backend/src/platform/batch/shelf.rs) — Monta a página curta de cada seção, sem contagem, e envia todas num só lote D1, com uma consulta extra opcional; a busca e o painel usam esse lote.
+    - `cache/`
+      - [catalog.rs](../../services/backend/src/platform/cache/catalog.rs) — Guarda um valor do acervo, como as facetas, pela versão de `export_revision`, conferida no máximo a cada 10 segundos.
+      - [memo.rs](../../services/backend/src/platform/cache/memo.rs) — Guarda um valor na memória do isolado por um prazo, com leitura, gravação e limpeza.
+      - [mod.rs](../../services/backend/src/platform/cache/mod.rs) — Expõe as memórias do isolado e o prazo de 10 segundos e liga os testes de `tests/cache`.
     - `crypto/`
       - [cipher.rs](../../services/backend/src/platform/crypto/cipher.rs) — Cifra e abre conteúdo com AES-256-GCM, vetor aleatório e contexto autenticado, guardando o resultado em base64url.
       - [entropy.rs](../../services/backend/src/platform/crypto/entropy.rs) — Obtém aleatoriedade do runtime apropriado e gera identificadores e tokens opacos.
@@ -147,6 +157,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `monitoring/`
       - [incident.rs](../../services/backend/src/platform/monitoring/incident.rs) — Formata eventos de falha e manutenção com campos permitidos e exige ativação explícita da emissão.
       - [mod.rs](../../services/backend/src/platform/monitoring/mod.rs) — Define o identificador de requisição controlado pelo servidor e apresenta os eventos permitidos.
+    - `replica/`
+      - [bookmark.rs](../../services/backend/src/platform/replica/bookmark.rs) — Abre a sessão D1 do pedido pela marca do cookie `atlas_bookmark`, pelo primário nas gravações ou por qualquer réplica nas leituras, e devolve a nova marca depois de uma gravação.
+      - [link.rs](../../services/backend/src/platform/replica/link.rs) — Esconde o banco ou a sessão D1 do pedido atrás de `prepare` e `batch`, usados por `Db` e `Store`.
+      - [mod.rs](../../services/backend/src/platform/replica/mod.rs) — Expõe a sessão do pedido e a conexão e liga os testes de `tests/replica`.
     - `store/`
       - [commands.rs](../../services/backend/src/platform/store/commands.rs) — Executa comandos e lotes parametrizados com guardas transacionais, usados em gravações e autenticação.
       - [database.rs](../../services/backend/src/platform/store/database.rs) — Executa leituras, lotes de leitura e paginação por meio do binding D1.
@@ -160,14 +174,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [route.rs](../../services/backend/src/transport/documentation/route.rs) — Entrega o JSON OpenAPI incorporado no Worker sem gerar ou buscar o documento a cada requisição.
     - `request/`
       - [body.rs](../../services/backend/src/transport/request/body.rs) — Lê campos, cabeçalhos, identificadores, parâmetros repetidos, JSON e multipart com validação e limites de tamanho.
+      - [cookies.rs](../../services/backend/src/transport/request/cookies.rs) — Lê um cookie do cabeçalho `Cookie` e escreve os cookies de estudante, da equipe e do marcador do D1 com `Path=/`, `SameSite`, `Max-Age`, `HttpOnly` e `Secure`, exceto em origem `http` local.
       - [condition.rs](../../services/backend/src/transport/request/condition.rs) — Compara `If-None-Match` com a ETag, aceitando listas, `*` e a forma fraca, para responder `304` às revalidações.
       - [mod.rs](../../services/backend/src/transport/request/mod.rs) — Expõe os validadores de requisição e separa o tratamento de corpo, das requisições condicionais e dos parâmetros de consulta.
-      - [params.rs](../../services/backend/src/transport/request/params.rs) — Interpreta filtros repetidos e listas, valida inteiros e aplica a paginação pública.
+      - [params.rs](../../services/backend/src/transport/request/params.rs) — Interpreta filtros repetidos e listas, valida inteiros limitados e aplica a paginação; `page` lê um número limitado direto do endereço com a mesma regra.
     - `response/`
       - [envelope.rs](../../services/backend/src/transport/response/envelope.rs) — Padroniza respostas de falha, identifica a requisição e aplica cabeçalhos de cache e tipo de conteúdo.
-      - [error.rs](../../services/backend/src/transport/response/error.rs) — Converte falhas de leitura, material ausente ou em conferência em respostas HTTP públicas.
-      - [mod.rs](../../services/backend/src/transport/response/mod.rs) — Disponibiliza o middleware, o envelope comum e os tipos de erro para rotas de leitura e gravação.
-      - [status.rs](../../services/backend/src/transport/response/status.rs) — Define falhas de sessão, entrada, inclusive a recusa `INVALID_INPUT` com mensagem própria, conflito e tamanho e monta respostas JSON das mutações.
+      - [mod.rs](../../services/backend/src/transport/response/mod.rs) — Disponibiliza o middleware, o envelope comum, `Failure` e o apelido `Reply` das respostas JSON.
+      - [status.rs](../../services/backend/src/transport/response/status.rs) — Define `Failure`, o único tipo de erro da API, com os construtores de entrada inválida, sessão, ausência, transcrição em conferência, conflito e corpo grande, e converte falhas do Worker em `INTERNAL_ERROR`.
 
 </details>
 
@@ -183,12 +197,15 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [identity.rs](../../services/backend/src/features/account/access/identity.rs) — Representa a identidade editorial, monta o resumo de sessão e prepara auditoria condicionada a sessão ainda ativa.
         - [mod.rs](../../services/backend/src/features/account/access/mod.rs) — Valida os cookies de sessão e, em mutações, exige origem válida e o token CSRF vinculado à sessão. Expõe também o reconhecimento da equipe usado pelas seções ocultas.
         - [origin.rs](../../services/backend/src/features/account/access/origin.rs) — Compara a origem HTTP com `WEB_ORIGIN` ou com a origem do endereço recebido na operação.
+      - `limits/`
+        - [counters.rs](../../services/backend/src/features/account/limits/counters.rs) — Define os tetos por rede, por par de usuário e rede e por usuário, as consultas dos contadores por janela de dez minutos, a chave de cada ator e a poda dos contadores vencidos.
+        - [limiter.rs](../../services/backend/src/features/account/limits/limiter.rs) — `Limiter` abre a janela, recusa com `429 RATE_LIMIT` o ator que chegou ao teto e registra só as falhas, ou todo pedido nas rotas que enviam e-mail.
+        - [mod.rs](../../services/backend/src/features/account/limits/mod.rs) — Expõe o `Limiter`, a limpeza agendada e, nos testes, as consultas dos contadores.
       - `password/`
         - [hash.rs](../../services/backend/src/features/account/password/hash.rs) — Confere credenciais existentes com Argon2 e cria hashes com salt aleatório para novas senhas aprovadas.
         - [mod.rs](../../services/backend/src/features/account/password/mod.rs) — Expõe a verificação de credenciais e o tipo para estabelecer uma nova senha.
         - [policy.rs](../../services/backend/src/features/account/password/policy.rs) — Valida localmente comprimento, valores previsíveis e coincidência com a identificação ao estabelecer senhas.
       - `signin/`
-        - [limits.rs](../../services/backend/src/features/account/signin/limits.rs) — Calcula identificadores por janela, reaproveita tentativas ativas do contador anterior e poda contadores expirados.
         - [login.rs](../../services/backend/src/features/account/signin/login.rs) — Aplica o limite de tentativas, verifica o hash da conta e coordena login e troca de senha.
         - [mod.rs](../../services/backend/src/features/account/signin/mod.rs) — Declara os módulos de credenciais, login e emissão de cookies usados pelas rotas de conta.
         - [session.rs](../../services/backend/src/features/account/signin/session.rs) — Emite sessões com expiração e cookies. Na troca de senha, revalida a sessão, registra a ação e revoga as sessões anteriores no mesmo lote.
@@ -238,6 +255,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [content.rs](../../services/backend/src/features/bank/reading/content.rs) — Monta o detalhe publicado no caderno selecionado com enunciado, variantes, alternativas, resolução, mídias e sucessor.
         - [mod.rs](../../services/backend/src/features/bank/reading/mod.rs) — Separa o carregamento de conteúdo de questão dos pontos de entrada HTTP do leitor.
         - [questions.rs](../../services/backend/src/features/bank/reading/questions.rs) — Interpreta parâmetros de lista e detalhe, inclusive o caderno, e oferece o leitor de questões elegíveis à correção.
+        - [sequence.rs](../../services/backend/src/features/bank/reading/sequence.rs) — Localiza a questão na lista filtrada ou no caderno com `row_number()` e devolve a posição, o total e os vizinhos com a página de cada um.
     - `editor/`
       - [mod.rs](../../services/backend/src/features/editor/mod.rs) — Combina rotas de registros e envio editorial de mídia, mantendo campos, regras curriculares, vínculos e mutações no domínio.
       - `curriculum/`
@@ -315,6 +333,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [options.rs](../../services/backend/src/features/factors/ceremony/options.rs) — Gera os desafios e as opções de cadastro, confirmação, login e recuperação.
         - [registration.rs](../../services/backend/src/features/factors/ceremony/registration.rs) — Valida a atestação e extrai a chave pública COSE e o identificador da credencial.
         - [response.rs](../../services/backend/src/features/factors/ceremony/response.rs) — Lê o envelope WebAuthn do navegador e converte os campos base64url.
+  - `enrollment/`
+    - [delivery.rs](../../services/backend/tests/enrollment/delivery.rs) — Confere que o remetente exige uma caixa de correio e uma origem HTTPS exata, sem caminho nem consulta.
+  - `factors/`
+    - [store.rs](../../services/backend/tests/factors/store.rs) — Exercita, no esquema completo, a expiração, o vínculo dos desafios, a proteção contra repetição e o limite de tentativas.
+    - [totp.rs](../../services/backend/tests/factors/totp.rs) — Confere o vetor RFC 6238 em SHA-1 truncado em seis dígitos e a tolerância de um intervalo.
       - `http/`
         - [mod.rs](../../services/backend/src/features/factors/http/mod.rs) — Registra as rotas de configuração e verificação de fatores e protege a remoção com reautenticação.
         - [enrollment.rs](../../services/backend/src/features/factors/http/enrollment.rs) — Exige senha e, quando já há um fator ativo, uma verificação recente antes de cadastrar outro.
@@ -330,11 +353,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [passkey.rs](../../services/backend/src/features/factors/recovery/passkey.rs) — Verifica a asserção ligada ao desafio de recuperação e prepara a conferência e atualização do contador no lote da troca.
         - [totp.rs](../../services/backend/src/features/factors/recovery/totp.rs) — Valida o código antes de preparar o consumo do passo TOTP que a recuperação compartilha com o login.
       - `store/`
-        - [mod.rs](../../services/backend/src/features/factors/store/mod.rs) — Agrupa as transações de desafios, tentativas e registros de fatores.
+        - [mod.rs](../../services/backend/src/features/factors/store/mod.rs) — Declara as transações de desafios, tentativas, registros e métodos de fatores e liga os testes de `tests/factors/store.rs`.
+        - [methods.rs](../../services/backend/src/features/factors/store/methods.rs) — Lista os métodos e as chaves de acesso do aluno e exige a confirmação recente de um fator antes das mudanças sensíveis.
         - [attempts.rs](../../services/backend/src/features/factors/store/attempts.rs) — Limita as tentativas por aluno em uma janela fixa, inclusive quando há várias sessões.
         - [challenge.rs](../../services/backend/src/features/factors/store/challenge.rs) — Vincula desafios à sessão, ao aluno, à origem e à finalidade e os consome de forma atômica.
         - [management.rs](../../services/backend/src/features/factors/store/management.rs) — Lista os fatores e revisa inscrições e remoções no mesmo lote que revoga outras sessões.
-        - [tests.rs](../../services/backend/src/features/factors/store/tests.rs) — Exercita a expiração, o vínculo dos desafios, a proteção contra repetição e o limite de tentativas em SQLite.
       - `totp/`
         - [mod.rs](../../services/backend/src/features/factors/totp/mod.rs) — Configura a inscrição, confere a confirmação e vincula o segredo TOTP ao aluno.
         - [code.rs](../../services/backend/src/features/factors/totp/code.rs) — Monta os dados para o autenticador e confere códigos RFC 6238 com tolerância de um intervalo.
@@ -352,6 +375,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/src/features/media/mod.rs) — Registra leitura pública por chave e apresenta o coletor de mídia referenciada aos outros domínios.
       - [range.rs](../../services/backend/src/features/media/range.rs) — Converte um intervalo HTTP simples em posições limitadas pelo tamanho real do objeto.
       - [serve.rs](../../services/backend/src/features/media/serve.rs) — Consulta a chave no D1, serve o objeto R2 em fluxo e responde a HEAD, ETag e intervalos.
+    - `authorization/`
+      - [mod.rs](../../services/backend/tests/http/authorization/mod.rs) — Confere que a tabela cobre todas as rotas `/api/admin` do roteador e percorre cada rota e método nos dois modos de instalação, com visitante, estudante, editor, administrador, CSRF ausente e origem estranha.
+      - [checks.rs](../../services/backend/tests/http/authorization/checks.rs) — Envia cada pedido com a sessão do papel e confere a recusa, a passagem pela autorização e as recusas `CSRF_INVALID` e `ORIGIN_INVALID`.
+      - [routes.rs](../../services/backend/tests/http/authorization/routes.rs) — Lista as rotas administrativas com o método e o papel exigido, inclusive as cinco rotas de cada coleção editorial.
+      - [scan.rs](../../services/backend/tests/http/authorization/scan.rs) — Lê em `src/` as rotas `/api/admin` declaradas com `.route(` e os métodos de cada uma, e as coleções de `fields/catalog.rs`.
+    - `limits/`
+      - [mod.rs](../../services/backend/tests/http/limits/mod.rs) — Declara os tetos esperados por rede e por par de usuário e rede.
+      - [signin.rs](../../services/backend/tests/http/limits/signin.rs) — Confere que as entradas certas nunca contam e que as senhas erradas bloqueiam só a rede que errou, sem bloquear a dona da conta em outra rede.
     - `notebook/`
       - [mod.rs](../../services/backend/src/features/notebook/mod.rs) — Combina as rotas do caderno da conta e da sala em tempo real e entrega à prática as rotas públicas de revisão e leitura offline.
       - `live/`
@@ -478,7 +509,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [phases.rs](../../services/backend/tests/database/catalog/phases.rs) — Exercita as fases de filtro e a leitura de links diretos com variantes de fase.
       - [search.rs](../../services/backend/tests/database/catalog/search.rs) — Verifica prévias a partir de blocos publicados e a atualização FTS após edição ou remoção.
     - `storage/`
-      - [fixture.rs](../../services/backend/tests/database/storage/fixture.rs) — Aplica as migrações em memória e prepara registros sintéticos de catálogo, cadernos e alternativas.
+      - [fixture.rs](../../services/backend/tests/database/storage/fixture.rs) — Aplica uma migração com o nome do arquivo no erro e prepara, sobre o esquema completo, o caderno de provas usado pelas consultas.
       - [grading.rs](../../services/backend/tests/database/storage/grading.rs) — Testa mudança da revisão após editar alternativa e exclusão de gabaritos inválidos da correção.
       - [mod.rs](../../services/backend/tests/database/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados e compartilha a aplicação das migrações.
       - [upgrade.rs](../../services/backend/tests/database/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
@@ -498,7 +529,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `notebook/`
       - [access.rs](../../services/backend/tests/http/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem nas gravações, pede WebSocket na rota em tempo real e confere o cache privado.
       - [erase.rs](../../services/backend/tests/http/notebook/erase.rs) — Apaga o caderno de uma conta, recebe as exclusões pelo cursor, recusa a versão antiga e preserva o caderno de outra conta.
-      - [mod.rs](../../services/backend/tests/http/notebook/mod.rs) — Monta as três contas de teste e os auxiliares de leitura, envio e erro dos cenários do caderno.
+      - [mod.rs](../../services/backend/tests/http/notebook/mod.rs) — Monta as três contas de teste, roda o percurso completo do caderno com a exigência de login e, com a leitura aberta, só a recusa sem sessão e uma troca, e reúne os auxiliares de leitura, envio e erro.
       - [owner.rs](../../services/backend/tests/http/notebook/owner.rs) — Recusa com `409 OWNER_MISMATCH` a leitura, o envio e a exclusão quando `X-Atlas-Student` traz outra conta ou vem vazio, sem alterar o caderno, e aceita a conta da sessão.
       - [records.rs](../../services/backend/tests/http/notebook/records.rs) — Grava e lê registros cifrados, isola as contas, devolve conflitos, confirma repetições, pagina e recusa lotes, registros e parâmetros acima dos limites.
     - `profile/`
@@ -561,6 +592,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
       - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de HEAD, leitura de JSON e escrita nas rotas HTTP, em JSON ou com corpo e tipo livres.
+  - `cache/`
+    - [memo.rs](../../services/backend/tests/cache/memo.rs) — Confere o prazo da memória do isolado e a limpeza.
+    - [mod.rs](../../services/backend/tests/cache/mod.rs) — Reúne os testes da memória do isolado.
   - `lesson/`
     - [import.rs](../../services/backend/tests/lesson/import.rs) — Confere que a importação recusa a pergunta rápida inválida e continua a aceitar documentos sem pergunta ou que não sejam objetos JSON.
     - [mod.rs](../../services/backend/tests/lesson/mod.rs) — Monta a pergunta rápida de exemplo e as variações usadas pelos cenários.
@@ -580,17 +614,25 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [mod.rs](../../services/backend/tests/notebook/mod.rs) — Reúne os testes internos do caderno da conta com uma chave de teste fixa.
     - [receipt.rs](../../services/backend/tests/notebook/receipt.rs) — Separa gravados e conflitos, confirma repetições, pagina por cursor e por bytes e valida o cursor.
     - [store.rs](../../services/backend/tests/notebook/store.rs) — Executa em SQLite o SQL do caderno: versões, posição, isolamento das contas, cota desfeita, exclusão do caderno, limpeza e cascata da conta.
+  - `replica/`
+    - [bookmark.rs](../../services/backend/tests/replica/bookmark.rs) — Confere a escolha da sessão D1 pela marca válida, pelo primário nas gravações e por qualquer réplica nas leituras, e recusa marcas forjadas.
+    - [mod.rs](../../services/backend/tests/replica/mod.rs) — Reúne os testes da sessão D1 do pedido.
   - `sections/`
     - [mod.rs](../../services/backend/tests/sections/mod.rs) — Reúne os testes internos das seções ocultas e monta a visibilidade a partir das seções escondidas em cada cenário.
     - [contract.rs](../../services/backend/tests/sections/contract.rs) — Compara o 404 `SECTION_HIDDEN` do OpenAPI com as seções donas de cada caminho e confere a consulta sem sessão, a ordem e a forma das respostas.
     - [guard.rs](../../services/backend/tests/sections/guard.rs) — Confere a recusa a estudantes, a abertura de todas as seções para a equipe, a aferição compartilhada entre aulas e treinos e a visibilidade entregue à busca.
     - [section.rs](../../services/backend/tests/sections/section.rs) — Confere as seções donas dos caminhos públicos e as rotas fora da verificação, aceita alterações parciais com as chaves estáveis e recusa chaves desconhecidas, valores não booleanos, objetos vazios e outros campos.
     - [storage.rs](../../services/backend/tests/sections/storage.rs) — Aplica a migração em SQLite e confere as seções semeadas, a reaplicação sem perder escolhas, as restrições e a leitura de linhas ausentes ou desconhecidas.
+  - `sequence/`
+    - [located.rs](../../services/backend/tests/sequence/located.rs) — Confere a posição, o total, as páginas dos vizinhos, as pontas e a questão fora da seleção.
+    - [mod.rs](../../services/backend/tests/sequence/mod.rs) — Reúne os testes da localização de questões.
   - `site/`
     - [mod.rs](../../services/backend/tests/site/mod.rs) — Reúne os testes internos da identidade do site e monta cabeçalhos PNG, JPEG e WebP com as dimensões de cada cenário.
     - [change.rs](../../services/backend/tests/site/change.rs) — Confere nomes aparados e medidos em caracteres, a recusa de vazios, quebras de linha, outros tipos e campos desconhecidos e o plano que só registra o que muda.
     - [formats.rs](../../services/backend/tests/site/formats.rs) — Lê as dimensões de JPEG com tabelas e bytes de preenchimento e de WebP com perdas, sem perdas e estendido e recusa cabeçalhos truncados ou desconhecidos.
     - [image.rs](../../services/backend/tests/site/image.rs) — Confere a chave pelo SHA-256, o tipo pelos bytes e não pela data URL, a recusa de SVG e GIF, o quadrado de 192 a 1024 pixels, o limite de 512 KB e o base64 inválido.
     - [storage.rs](../../services/backend/tests/site/storage.rs) — Aplica a migração em SQLite e confere a linha padrão, as restrições de nome e de ícone, a proteção do ícone em uso e a guarda de concorrência pelo horário gravado.
+  - `support/`
+    - [schema.rs](../../services/backend/tests/support/schema.rs) — Lê as migrações em ordem e monta em memória o banco com o esquema completo e as chaves estrangeiras ligadas, para todas as suítes.
 
 </details>

@@ -3,7 +3,7 @@ use axum::{
     extract::{Request, State},
     response::Response,
 };
-use serde_json::json;
+use serde_json::{Value, json};
 use worker::Env;
 
 use crate::{
@@ -29,35 +29,14 @@ pub(in crate::features::student) async fn login(
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
     let address = policy::email(&data)?;
-    let guess = field(&data, "password", 512)?;
+    let guess = field(&data, "password", password::MAX_BYTES)?;
     let remember = match data.get("rememberMe") {
         Some(value) => value.as_bool().ok_or_else(Failure::input)?,
         None => false,
     };
 
-    policy::limit(&db, &parts.headers, "login", &address).await?;
-
-    let user = db
-        .one(
-            "SELECT id,email,username,role,password_hash,email_verified,disabled
-             FROM student_users WHERE email=?",
-            &[json!(address)],
-        )
-        .await?;
-    let Some(user) = user else {
-        let _ = argon2::Argon2::default().hash_password_into(
-            guess.as_bytes(),
-            b"student password verification",
-            &mut [0; 32],
-        );
-        return Err(Failure::denied());
-    };
-
-    if !password::verify(guess, user["password_hash"].as_str().unwrap_or_default())
-        || user["disabled"] != 0
-    {
-        return Err(Failure::denied());
-    }
+    let limiter = policy::limit(&db, &parts.headers, "login", &address).await?;
+    let user = limiter.settle(account(&db, &address, guess).await).await?;
 
     let policy = super::status::settings(&db, &env).await?;
     if policy["emailVerificationRequired"] == true && user["email_verified"] != 1 {
@@ -80,6 +59,30 @@ pub(in crate::features::student) async fn login(
         policy::email_verification_override(&env),
     )
     .await
+}
+
+async fn account(db: &Db, address: &str, guess: &str) -> Result<Value> {
+    let user = db
+        .one(
+            "SELECT id,email,username,role,password_hash,email_verified,disabled
+             FROM student_users WHERE email=?",
+            &[json!(address)],
+        )
+        .await?;
+
+    let Some(user) = user else {
+        password::dummy(guess);
+
+        return Err(Failure::denied());
+    };
+
+    let hash = user["password_hash"].as_str().unwrap_or_default();
+
+    if !password::verify(guess, hash) || user["disabled"] != 0 {
+        return Err(Failure::denied());
+    }
+
+    Ok(user)
 }
 
 #[worker::send]

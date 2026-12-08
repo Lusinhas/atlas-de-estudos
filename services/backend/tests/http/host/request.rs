@@ -89,6 +89,18 @@ impl Site {
         self.submit(method, path, &typed, body)
     }
 
+    pub fn remove(&self, path: &str, headers: &[(&str, &str)]) -> Response {
+        let detail = json_body(self.get(path, headers));
+        let revision = detail["revision"].as_str().expect("record revision");
+
+        self.write(
+            "DELETE",
+            &format!("{path}?revision={revision}"),
+            headers,
+            (),
+        )
+    }
+
     pub fn submit(
         &self,
         method: &str,

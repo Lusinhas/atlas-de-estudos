@@ -22,14 +22,14 @@ impl Collection {
         db: &crate::platform::store::Store,
         params: &Params,
         page: (u32, u32),
-    ) -> Result<serde_json::Value, crate::transport::Error> {
+    ) -> Result<serde_json::Value, crate::transport::response::Failure> {
         let (table, _) = self.source();
 
         db.list(table, &self.select(params), self.order(params), page)
             .await
     }
 
-    pub(super) fn source(&self) -> (&'static str, &'static str) {
+    pub(crate) fn source(&self) -> (&'static str, &'static str) {
         match self {
             Self::Essays => ("atlas_essay", "year DESC, slug, id"),
             Self::Models => ("atlas_model", "year DESC, slug, id"),

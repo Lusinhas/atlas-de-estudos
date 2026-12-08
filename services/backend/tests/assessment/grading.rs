@@ -71,15 +71,15 @@ fn grades_require_current_version_unique_items_and_valid_choices() {
 
     answers["answers"][0]["id"] = json!("2");
 
-    assert_eq!(report(&form, &answers).unwrap_err().0.as_u16(), 400);
+    assert_eq!(report(&form, &answers).unwrap_err().0, 400);
 
     for choice in ["C", "", "Ç", "@", "AB"] {
         let attempt = submission([choice, "A", "A"]);
 
-        assert_eq!(report(&form, &attempt).unwrap_err().0.as_u16(), 400);
+        assert_eq!(report(&form, &attempt).unwrap_err().0, 400);
     }
 
     answers["version"] = json!("v0");
 
-    assert_eq!(report(&form, &answers).unwrap_err().0.as_u16(), 409);
+    assert_eq!(report(&form, &answers).unwrap_err().0, 409);
 }

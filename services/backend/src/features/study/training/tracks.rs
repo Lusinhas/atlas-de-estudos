@@ -8,7 +8,9 @@ use worker::{Env, send};
 use crate::platform::store::{Store, text};
 use crate::transport::Reply;
 
-pub async fn all(db: &Store) -> Result<Vec<Value>, crate::transport::Error> {
+pub async fn all(
+    db: &Store,
+) -> Result<Vec<Value>, crate::transport::response::Failure> {
     db.rows("SELECT * FROM atlas_track ORDER BY position, title", &[])
         .await
 }
@@ -105,7 +107,7 @@ pub async fn surprise(State(env): State<Env>, Path(course): Path<String>) -> Rep
             "
                 SELECT l.id lessonId, l.title, l.urlSlug, l.slug
                 FROM atlas_lesson l
-                JOIN lesson_studies s ON s.source_key IN (l.slug, l._source)
+                JOIN atlas_lesson_study s ON s.lessonId = l.id
                 WHERE l.courseSlug = ?
                     AND json_array_length(s.document, '$.assessment') = 3
                     AND NOT EXISTS (

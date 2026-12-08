@@ -4,7 +4,7 @@ use worker::{Env, send};
 
 use crate::features::sections::{Section, Visibility};
 use crate::platform::store::Store;
-use crate::transport::{Error, Reply};
+use crate::transport::{Reply, response::Failure};
 
 const COUNTERS: [(&str, Section); 5] = [
     ("questions", Section::Questions),
@@ -128,10 +128,13 @@ const YEARS: &str = "
     ORDER BY e.year DESC
 ";
 
-pub async fn summary(db: &Store) -> Result<(Value, Vec<Value>), Error> {
+pub async fn summary(db: &Store) -> Result<(Value, Vec<Value>), Failure> {
     let [totals, areas] = db.batch([(TOTALS, &[]), (AREAS, &[])]).await?;
 
-    Ok((totals.into_iter().next().ok_or_else(Error::missing)?, areas))
+    Ok((
+        totals.into_iter().next().ok_or_else(Failure::missing)?,
+        areas,
+    ))
 }
 
 #[send]
@@ -149,7 +152,7 @@ pub async fn read(
             (TOTALS, &[]),
         ])
         .await?;
-    let mut totals = totals.into_iter().next().ok_or_else(Error::missing)?;
+    let mut totals = totals.into_iter().next().ok_or_else(Failure::missing)?;
     redact(&mut totals, view);
 
     Ok(Json(json!({

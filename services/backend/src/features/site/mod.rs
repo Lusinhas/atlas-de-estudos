@@ -2,6 +2,7 @@ mod change;
 mod icon;
 mod identity;
 
+pub(crate) use icon::sweep;
 pub(crate) use identity::short_name;
 
 use axum::{Router, routing::get};

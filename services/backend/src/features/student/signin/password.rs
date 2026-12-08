@@ -12,6 +12,7 @@ use crate::{
             access::{Identity as Editor, origin},
             password,
         },
+        notebook,
         student::{policy, session},
     },
     platform::{
@@ -44,24 +45,11 @@ pub(crate) async fn rotate(
     let user = session::identify(db, &req, "full", env).await?;
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
-    let current = field(&data, "currentPassword", 512)?;
-    policy::limit(db, &parts.headers, "password", &user.email).await?;
+    let current = field(&data, "currentPassword", password::MAX_BYTES)?;
+    let limiter = policy::limit(db, &parts.headers, "password", &user.email).await?;
 
-    let row = db
-        .one(
-            "SELECT u.password_hash,s.mfa_verified_at,s.remember_me,
-                CASE WHEN s.remember_me=1 THEN s.expires_at-unixepoch() END AS cookie_age
-             FROM student_users u JOIN student_sessions s ON s.student_id=u.id
-             WHERE u.id=? AND s.token_hash=? AND s.expires_at>unixepoch()",
-            &[json!(user.id), json!(user.token_hash)],
-        )
-        .await?
-        .ok_or_else(Failure::denied)?;
+    let row = limiter.settle(confirm(db, &user, current).await).await?;
     let old = row["password_hash"].as_str().ok_or_else(Failure::denied)?;
-
-    if !password::verify(current, old) {
-        return Err(Failure::denied());
-    }
 
     let encoded =
         password::Replacement::read(&data, "newPassword", &user.email)?.encode()?;
@@ -89,6 +77,7 @@ pub(crate) async fn rotate(
         (json!({"ok":true}), String::new(), Some(0))
     };
     db.commit(writes).await?;
+    notebook::live::revoke(env, &user.id, None).await;
 
     let mut response = reply(200, body);
     session::attach(
@@ -99,6 +88,29 @@ pub(crate) async fn rotate(
     )?;
 
     Ok(response)
+}
+
+async fn confirm(
+    db: &Db,
+    user: &session::Identity,
+    current: &str,
+) -> Result<serde_json::Value> {
+    let row = db
+        .one(
+            "SELECT u.password_hash,s.mfa_verified_at,s.remember_me,
+                CASE WHEN s.remember_me=1 THEN s.expires_at-unixepoch() END AS cookie_age
+             FROM student_users u JOIN student_sessions s ON s.student_id=u.id
+             WHERE u.id=? AND s.token_hash=? AND s.expires_at>unixepoch()",
+            &[json!(user.id), json!(user.token_hash)],
+        )
+        .await?
+        .ok_or_else(Failure::denied)?;
+
+    if !password::verify(current, row["password_hash"].as_str().unwrap_or_default()) {
+        return Err(Failure::denied());
+    }
+
+    Ok(row)
 }
 
 fn replacement(

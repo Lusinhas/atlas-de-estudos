@@ -2,7 +2,7 @@ use unicode_normalization::UnicodeNormalization;
 
 use crate::transport::response::{Failure, Result};
 
-pub(super) const MAX_BYTES: usize = 512;
+pub(crate) const MAX_BYTES: usize = 512;
 
 const COMMON: &str = concat!(
     "admin administrator administrador atlas bemvindo changeme ",

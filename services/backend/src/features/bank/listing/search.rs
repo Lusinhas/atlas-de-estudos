@@ -6,7 +6,7 @@ pub async fn exams(
     db: &crate::platform::store::Store,
     params: &crate::transport::params::Params,
     filter: &mut Filter,
-) -> Result<(), crate::transport::Error> {
+) -> Result<(), crate::transport::response::Failure> {
     let Some(term) = params.one("search").filter(|term| !term.trim().is_empty()) else {
         return Ok(());
     };

@@ -3,7 +3,7 @@ use serde_json::{Value, json};
 
 use super::scoring::score;
 use crate::platform::store::text;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 #[worker::send]
 pub async fn grade(
@@ -27,7 +27,7 @@ pub async fn grade(
     Ok(Json(score(answers, &rows)))
 }
 
-fn validate(answers: &[Value]) -> Result<(), Error> {
+fn validate(answers: &[Value]) -> Result<(), Failure> {
     let mut ids = std::collections::BTreeSet::new();
 
     if !(1..=60).contains(&answers.len()) {
@@ -56,9 +56,9 @@ fn validate(answers: &[Value]) -> Result<(), Error> {
     Ok(())
 }
 
-fn invalid() -> Error {
-    Error(
-        axum::http::StatusCode::BAD_REQUEST,
+fn invalid() -> Failure {
+    Failure(
+        400,
         "INVALID_ATTEMPT",
         "Verifique as respostas do simulado.",
     )

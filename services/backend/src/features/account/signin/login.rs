@@ -1,9 +1,10 @@
 use axum::extract::{Request, State};
 use axum::response::Response;
-use serde_json::json;
+use serde_json::{Value, json};
 use worker::Env;
 
-use super::{limits, session};
+use super::session;
+use crate::features::account::limits::Limiter;
 use crate::features::account::{access, authorize, password as credentials};
 use crate::features::student::policy;
 use crate::platform::store::Db;
@@ -27,25 +28,38 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
     let username = field(&data, "username", 128)?;
-    let password = field(&data, "password", 512)?;
-    limits::check(&db, header(&parts.headers, "cf-connecting-ip"), username).await?;
+    let password = field(&data, "password", credentials::MAX_BYTES)?;
+    let ip = header(&parts.headers, "cf-connecting-ip");
+    let limiter = Limiter::credentials(&db, ip, username).await?;
 
+    let user = limiter
+        .settle(account(&db, username, password).await)
+        .await?;
+
+    let request = Request::from_parts(parts, axum::body::Body::empty());
+    session::issue(&db, &request, &user, None, access_override).await
+}
+
+async fn account(db: &Db, username: &str, password: &str) -> Result<Value> {
     let user = db
         .one(
             "SELECT id,username,password_hash FROM admin_users
         WHERE username=? COLLATE NOCASE AND disabled=0",
             &[json!(username)],
         )
-        .await?
-        .ok_or_else(Failure::denied)?;
-    let old = user["password_hash"].as_str().unwrap_or_default();
+        .await?;
 
-    if !credentials::verify(password, old) {
+    let Some(user) = user else {
+        credentials::dummy(password);
+
+        return Err(Failure::denied());
+    };
+
+    if !credentials::verify(password, user["password_hash"].as_str().unwrap_or("")) {
         return Err(Failure::denied());
     }
 
-    let request = Request::from_parts(parts, axum::body::Body::empty());
-    session::issue(&db, &request, &user, None, access_override).await
+    Ok(user)
 }
 
 #[worker::send]
@@ -65,7 +79,7 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
         )
         .await?
         .ok_or_else(Failure::denied)?;
-    let current = field(&data, "currentPassword", 512)?;
+    let current = field(&data, "currentPassword", credentials::MAX_BYTES)?;
 
     if !credentials::verify(current, user["password_hash"].as_str().unwrap_or("")) {
         return Err(Failure::denied());

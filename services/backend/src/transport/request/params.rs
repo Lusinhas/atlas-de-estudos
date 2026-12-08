@@ -1,4 +1,6 @@
-use crate::transport::Error;
+use axum::http::Uri;
+
+use crate::transport::response::Failure;
 
 #[derive(Default)]
 pub struct Params(std::collections::BTreeMap<String, Vec<String>>);
@@ -33,19 +35,31 @@ impl Params {
             .collect()
     }
 
-    pub fn number(&self, key: &str, default: u32, max: u32) -> Result<u32, Error> {
+    pub fn number(&self, key: &str, default: u32, max: u32) -> Result<u32, Failure> {
         self.one(key).map_or(Ok(default), |v| {
             v.parse::<u32>()
                 .ok()
                 .filter(|n| (1..=max).contains(n))
-                .ok_or_else(Error::input)
+                .ok_or_else(Failure::input)
         })
     }
 
-    pub fn page(&self) -> Result<(u32, u32), Error> {
+    pub fn page(&self) -> Result<(u32, u32), Failure> {
         Ok((
             self.number("page", 1, 10_000)?,
             self.number("pageSize", 24, 100)?,
         ))
     }
+}
+
+pub fn page(
+    uri: &Uri,
+    key: &str,
+    default: usize,
+    max: usize,
+) -> Result<usize, Failure> {
+    let bound = |value: usize| u32::try_from(value).unwrap_or(u32::MAX);
+    let value = Params::new(uri.query()).number(key, bound(default), bound(max))?;
+
+    Ok(value as usize)
 }

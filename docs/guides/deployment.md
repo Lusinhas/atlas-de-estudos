@@ -224,6 +224,8 @@ Um ensaio bem-sucedido mostra que os pacotes podem ser montados. Ele não confer
 
 ## 7. Publicar
 
+O backend sai com o Smart Placement ligado, para rodar perto do banco. Para que as leituras também usem cópias do banco perto dos estudantes, ligue **Read replication** nas configurações do banco D1, no painel da Cloudflare, caso ainda não esteja ligada; o guia de [operações](operations.md#como-o-backend-fica-perto-do-banco) explica o que muda.
+
 Escolha **uma** forma de publicar. Pelo GitHub, as verificações e a publicação ficam registradas junto de cada mudança. Pelo terminal, você publica direto do seu computador.
 
 ### 7A. Publicar pelo GitHub

@@ -1,7 +1,7 @@
 use crate::platform::store::Store;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
-pub async fn questions(db: &Store) -> Result<serde_json::Value, Error> {
+pub async fn questions(db: &Store) -> Result<serde_json::Value, Failure> {
     let sql = r#"
         WITH counts AS MATERIALIZED (
             SELECT exam_id, subject_id, kind, difficulty, count(*) n

@@ -52,6 +52,12 @@ pub(crate) async fn close(env: &Env, student: &str, token_hash: &str) {
     deliver(env.clone(), student.to_owned(), "close", body).await;
 }
 
+pub(crate) async fn revoke(env: &Env, student: &str, keep: Option<&str>) {
+    let body = json!({ "except": keep.map(tag) }).to_string();
+
+    deliver(env.clone(), student.to_owned(), "close", body).await;
+}
+
 pub(crate) fn tag(token_hash: &str) -> String {
     hash(format!("atlas:notebook:live:{token_hash}").as_bytes())
 }

@@ -5,7 +5,7 @@ use axum::{
 use serde_json::{Value, json};
 
 use super::{answers, form};
-use crate::transport::{Error, Reply};
+use crate::transport::{Reply, response::Failure};
 
 #[worker::send]
 pub async fn grade(
@@ -19,7 +19,7 @@ pub async fn grade(
     Ok(Json(report(&form, &submission)?))
 }
 
-fn report(form: &Value, submission: &Value) -> Result<Value, Error> {
+fn report(form: &Value, submission: &Value) -> Result<Value, Failure> {
     let answers = answers::validate(form, submission)?;
     let correct = answers.iter().filter(|answer| answer.correct).count();
     let passed = correct >= 2;

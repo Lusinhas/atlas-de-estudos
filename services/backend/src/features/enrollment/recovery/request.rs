@@ -38,7 +38,10 @@ pub(super) async fn send(
     let db = Db::open(&env)?;
     let headers = req.headers().clone();
     let address = email(&json_body(req, 4096).await?)?;
-    limit(&db, &headers, "reset-request", &address).await?;
+    limit(&db, &headers, "reset-request", &address)
+        .await?
+        .record()
+        .await?;
 
     if let Some(Extension(context)) = context {
         context.wait_until(async move {

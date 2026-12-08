@@ -46,7 +46,10 @@ pub(super) async fn register(
     }
 
     let address = email(&data)?;
-    limit(&db, &headers, "register", &address).await?;
+    limit(&db, &headers, "register", &address)
+        .await?
+        .record()
+        .await?;
 
     let password =
         password::Replacement::read(&data, "password", &address)?.encode()?;

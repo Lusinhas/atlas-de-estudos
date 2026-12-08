@@ -4,27 +4,17 @@ use serde_json::{Value, json};
 use super::super::{
     records::{
         Change, QUOTA_BYTES, QUOTA_RECORDS, QUOTA_ROWS,
-        store::{ADVANCE, ENSURE, PURGE, ROOM, SAVE, SETTLE, WIPE, changes, written},
+        store::{
+            ADVANCE, ENSURE, MARK, PURGE, ROOM, SAVE, SETTLE, WIPE, changes, written,
+        },
     },
-    sync::push::sealed,
+    sync::{pull::current, push::sealed},
 };
 
 const DAY: i64 = 86_400_000;
 
 fn database() -> Connection {
-    let db = Connection::open_in_memory().unwrap();
-    let mut files: Vec<_> = std::fs::read_dir("migrations")
-        .unwrap()
-        .map(|entry| entry.unwrap().path())
-        .collect();
-
-    files.sort();
-    db.execute_batch("PRAGMA foreign_keys = ON").unwrap();
-
-    for file in files {
-        db.execute_batch(&std::fs::read_to_string(file).unwrap())
-            .unwrap();
-    }
+    let db = crate::schema::database();
 
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash)
@@ -239,6 +229,8 @@ fn old_tombstones_expire_and_account_removal_cascades() {
         1
     );
     assert_eq!(usage(&db, "ana")[3], 1);
+    assert_eq!(purged(&db, "ana"), 1);
+    assert_eq!(purged(&db, "bia"), 0);
 
     db.execute("DELETE FROM student_users WHERE id='ana'", [])
         .unwrap();
@@ -256,4 +248,31 @@ fn old_tombstones_expire_and_account_removal_cascades() {
         read(&db, &changes(), params!["bia", 0, 100]).unwrap().len(),
         1
     );
+}
+
+#[test]
+fn cursors_before_the_last_purged_deletion_must_reset() {
+    let mut db = database();
+    let notes = [
+        note("a", 0, None),
+        note("b", 0, Some("dois")),
+        note("c", 0, None),
+    ];
+    save(&mut db, "ana", &notes).unwrap();
+
+    db.execute(PURGE, [1_000 + 91 * DAY]).unwrap();
+    let mark = purged(&db, "ana");
+    let expired = current(2, mark).unwrap_err();
+
+    assert_eq!(mark, 3);
+    assert_eq!((expired.0, expired.1), (409, "CURSOR_EXPIRED"));
+    assert!(current(0, mark).is_ok());
+    assert!(current(3, mark).is_ok());
+    assert!(current(9, mark).is_ok());
+}
+
+fn purged(db: &Connection, student: &str) -> u64 {
+    let mark: i64 = db.query_row(MARK, [student], |row| row.get(0)).unwrap();
+
+    mark.try_into().unwrap()
 }

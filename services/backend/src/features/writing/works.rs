@@ -65,7 +65,7 @@ pub async fn read(
 
     if matches!(collection, Collection::Essays) {
         if crate::platform::store::field(&mut value, "visible") != 1 {
-            return Err(crate::transport::Error::pending());
+            return Err(crate::transport::response::Failure::pending());
         }
 
         let assets = crate::features::media::collect(&db, &value).await?;
@@ -93,7 +93,7 @@ pub async fn library(State(env): State<Env>) -> Reply {
     let totals = totals
         .into_iter()
         .next()
-        .ok_or_else(crate::transport::Error::missing)?;
+        .ok_or_else(crate::transport::response::Failure::missing)?;
 
     Ok(Json(json!({
         "counts": totals,

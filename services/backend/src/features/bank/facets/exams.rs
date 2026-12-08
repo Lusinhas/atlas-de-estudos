@@ -1,5 +1,5 @@
 use crate::platform::store::Store;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 pub(crate) const EXAMS: &str = r#"
     WITH listed AS MATERIALIZED (
@@ -54,6 +54,6 @@ pub(crate) const EXAMS: &str = r#"
         ) AS "@kinds"
 "#;
 
-pub async fn exams(db: &Store) -> Result<serde_json::Value, Error> {
+pub async fn exams(db: &Store) -> Result<serde_json::Value, Failure> {
     db.one(EXAMS, &[]).await
 }

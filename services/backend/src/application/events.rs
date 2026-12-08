@@ -2,7 +2,10 @@ use std::sync::Arc;
 
 use worker::{Env, event, web_sys};
 
-use crate::platform::monitoring::{Dependency, Incident, RequestId};
+use crate::platform::{
+    monitoring::{Dependency, Incident, RequestId},
+    replica,
+};
 
 #[event(fetch)]
 async fn fetch(
@@ -37,8 +40,13 @@ async fn dispatch(
     request.extensions_mut().insert(id);
     request.extensions_mut().insert(Arc::new(context));
 
-    let service = super::routing::service(env);
-    let response = tower::ServiceExt::oneshot(service, request).await?;
+    let method = request.method().clone();
+    let headers = request.headers().clone();
+    let env = replica::scope(&env, &method, &headers);
+    let service = super::routing::service(env.clone());
+    let mut response = tower::ServiceExt::oneshot(service, request).await?;
+
+    replica::remember(&env, &method, &headers, &mut response);
 
     let dependency = response.extensions().get::<Dependency>().copied();
 
@@ -62,12 +70,14 @@ async fn scheduled(
     env: Env,
     _: worker::ScheduleContext,
 ) {
-    let failed =
-        if event.cron() == crate::features::account::signin::limits::CLEANUP_CRON {
-            expire_accounts(&env).await.is_err()
-        } else {
-            crate::features::editor::media::cleanup(&env).await.is_err()
-        };
+    let failed = if event.cron() == crate::features::account::limits::CLEANUP_CRON {
+        expire_accounts(&env).await.is_err()
+    } else {
+        let media = crate::features::editor::media::cleanup(&env).await;
+        let icons = crate::features::site::sweep(&env).await;
+
+        media.is_err() || icons.is_err()
+    };
 
     if failed {
         Incident::maintenance().emit(&env);
@@ -77,7 +87,7 @@ async fn scheduled(
 async fn expire_accounts(env: &Env) -> crate::transport::response::Result<()> {
     let db = crate::platform::store::Db::open(env)?;
 
-    let counters = crate::features::account::signin::limits::cleanup(&db).await;
+    let counters = crate::features::account::limits::cleanup(&db).await;
     let enrollment = crate::features::enrollment::cleanup(&db).await;
     let now = worker::Date::now().as_millis();
     let notebook = crate::features::notebook::records::purge(&db, now).await;

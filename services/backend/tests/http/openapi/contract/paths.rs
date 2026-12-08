@@ -17,6 +17,7 @@ pub(super) fn published() -> BTreeSet<String> {
         "reviews",
         "surprise-training/{course}",
         "essay-library",
+        "questions/{id}/sequence",
     ]
     .map(|path| format!("/api/{path}"))
     .into_iter()

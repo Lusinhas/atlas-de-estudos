@@ -32,5 +32,5 @@ fn categories(site: &Site, auth: &[(&str, &str)]) {
         json_body(created)["id"].as_str().unwrap()
     );
 
-    assert_eq!(site.write("DELETE", &path, auth, json!({})).status(), 200);
+    assert_eq!(site.remove(&path, auth).status(), 200);
 }

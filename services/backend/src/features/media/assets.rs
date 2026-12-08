@@ -4,7 +4,7 @@ use std::collections::BTreeSet;
 pub async fn collect(
     db: &crate::platform::store::Store,
     doc: &Value,
-) -> Result<Vec<Value>, crate::transport::Error> {
+) -> Result<Vec<Value>, crate::transport::response::Failure> {
     let mut ids = BTreeSet::new();
     inspect(doc, &mut ids);
 

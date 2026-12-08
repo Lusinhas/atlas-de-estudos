@@ -7,6 +7,7 @@ use serde_json::json;
 use worker::{Context, Env};
 
 use crate::features::account::{authorize_admin, password};
+use crate::features::notebook;
 use crate::features::student::policy::{
     access_required_override, effective_settings, email, email_verification_override,
 };
@@ -98,6 +99,10 @@ pub(super) async fn toggle(
         &args,
     )?);
     db.commit(writes).await?;
+
+    if args[1] == true || !args[2].is_null() {
+        notebook::live::revoke(&env, &id, None).await;
+    }
 
     Ok(reply(200, get(&db, &id).await?))
 }

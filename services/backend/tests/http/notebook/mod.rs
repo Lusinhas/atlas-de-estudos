@@ -25,6 +25,13 @@ pub(super) fn verify(site: &Site) {
     owner::claims(site, &accounts);
 }
 
+pub(super) fn open(site: &Site) {
+    let accounts = accounts(site);
+
+    access::required(site, &accounts.student);
+    records::exchange(site, &accounts);
+}
+
 fn accounts(site: &Site) -> Accounts {
     let student = site.settings.student.as_ref().unwrap();
 

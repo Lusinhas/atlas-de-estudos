@@ -8,14 +8,37 @@ use axum::http::HeaderMap;
 use serde_json::{Value, json};
 use worker::Env;
 
-use crate::features::account::signin::limits;
-use crate::platform::store::Db;
+use crate::features::account::limits::Limiter;
+use crate::platform::{
+    cache::{self, Memo},
+    store::Db,
+};
 use crate::transport::{
     request::header,
     response::{Failure, Result},
 };
 
+static SETTINGS: Memo = Memo::new(cache::LIFETIME);
+
 pub(crate) async fn settings(db: &Db) -> Result<Value> {
+    let now = cache::now();
+
+    if let Some(policy) = SETTINGS.get(now) {
+        return Ok(policy);
+    }
+
+    let policy = stored(db).await?;
+
+    SETTINGS.put(now, policy.clone());
+
+    Ok(policy)
+}
+
+pub(crate) fn forget_settings() {
+    SETTINGS.clear();
+}
+
+async fn stored(db: &Db) -> Result<Value> {
     let policy = db
         .one(
             "SELECT access_required,registration_open,email_verification_required
@@ -84,22 +107,23 @@ fn configured(env: &Env, name: &str) -> Option<String> {
         .filter(|value| !value.is_empty())
 }
 
-pub(crate) async fn limit(
-    db: &Db,
+pub(crate) async fn limit<'a>(
+    db: &'a Db,
     headers: &HeaderMap,
     scope: &str,
     email: &str,
-) -> Result<()> {
+) -> Result<Limiter<'a>> {
     let ip = network_actor(headers, scope);
-    limits::check(db, &ip, &format!("student:{scope}:{email}")).await
+
+    Limiter::credentials(db, &ip, &format!("student:{scope}:{email}")).await
 }
 
-pub(crate) async fn network_limit(
-    db: &Db,
+pub(crate) async fn network_limit<'a>(
+    db: &'a Db,
     headers: &HeaderMap,
     scope: &str,
-) -> Result<()> {
-    limits::network(db, &network_actor(headers, scope)).await
+) -> Result<Limiter<'a>> {
+    Limiter::network(db, &network_actor(headers, scope)).await
 }
 
 fn network_actor(headers: &HeaderMap, scope: &str) -> String {

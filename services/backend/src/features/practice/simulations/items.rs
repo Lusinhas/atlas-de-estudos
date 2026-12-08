@@ -13,8 +13,8 @@ pub async fn draw(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
     let p = crate::transport::params::Params::new(raw.as_deref());
     let count = p.number("count", 10, 60).map_err(|_| {
-        crate::transport::Error(
-            axum::http::StatusCode::BAD_REQUEST,
+        crate::transport::response::Failure(
+            400,
             "INVALID_COUNT",
             "Escolha de 1 a 60 questões.",
         )

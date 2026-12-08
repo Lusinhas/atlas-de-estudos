@@ -4,7 +4,7 @@ pub(crate) mod origin;
 
 use crate::platform::crypto::{equal, hash};
 use crate::platform::store::Db;
-use crate::transport::request::header;
+use crate::transport::request::{self, header};
 use crate::transport::response::{Failure, Result};
 use axum::extract::Request;
 pub(crate) use identity::Identity;
@@ -86,10 +86,5 @@ async fn legacy(
 }
 
 fn cookie<'a>(req: &'a Request, name: &str) -> &'a str {
-    header(req.headers(), "cookie")
-        .split(';')
-        .filter_map(|part| part.trim().split_once('='))
-        .find(|(k, _)| *k == name)
-        .map(|(_, v)| v)
-        .unwrap_or("")
+    request::cookie(req.headers(), name).unwrap_or("")
 }

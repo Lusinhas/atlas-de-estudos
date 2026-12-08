@@ -7,7 +7,7 @@ use serde_json::json;
 use crate::platform::monitoring::RequestId;
 
 pub async fn missing() -> Response {
-    super::Error::missing().into_response()
+    super::Failure::missing().into_response()
 }
 
 pub async fn finish(

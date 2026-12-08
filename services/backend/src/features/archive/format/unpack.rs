@@ -1,6 +1,7 @@
-use super::Manifest;
+use super::{Manifest, part};
 use crate::transport::response::{Failure, Result};
 use flate2::read::GzDecoder;
+use serde::de::IgnoredAny;
 use std::collections::BTreeMap;
 use std::io::Read;
 
@@ -78,5 +79,41 @@ pub fn unpack(bytes: &[u8]) -> Result<(Manifest, BTreeMap<String, Vec<u8>>)> {
         return Err(Failure::input());
     }
 
+    if manifest.volume.is_none() {
+        bounded(&manifest, &files)?;
+    }
+
     Ok((manifest, files))
+}
+
+fn bounded(manifest: &Manifest, files: &BTreeMap<String, Vec<u8>>) -> Result<()> {
+    let bytes: usize = files.values().map(Vec::len).sum();
+
+    if bytes > part::BYTES {
+        return Err(oversized());
+    }
+
+    for path in manifest.files.values() {
+        let rows: Vec<IgnoredAny> = files
+            .get(path)
+            .map(|raw| serde_json::from_slice(raw))
+            .transpose()
+            .map_err(|_| Failure::input())?
+            .unwrap_or_default();
+
+        if rows.len() > part::ROWS {
+            return Err(oversized());
+        }
+    }
+
+    Ok(())
+}
+
+fn oversized() -> Failure {
+    Failure(
+        413,
+        "PACKAGE_TOO_LARGE",
+        "Pacotes sem volumes aceitam até 64 registros por seção e 8 MiB. \
+        Exporte o acervo de novo para receber os volumes.",
+    )
 }

@@ -29,3 +29,30 @@ pub(super) fn changed<'a>(
 
     Ok(Some(choices))
 }
+
+pub(crate) fn answer(data: &Value, previous: Option<&Value>) -> Result<()> {
+    let before = |key: &str| previous.map_or(&Value::Null, |item| &item[key]);
+    let merged = |key: &str| data.get(key).unwrap_or_else(|| before(key));
+    let kind = merged("kind").as_str().unwrap_or("objetiva");
+    let answer = merged("answer");
+
+    if kind != "objetiva" || answer.is_null() {
+        return Ok(());
+    }
+
+    let legacy = answer == before("answer") && !listed(before("choices"), answer);
+
+    if legacy || listed(merged("choices"), answer) {
+        return Ok(());
+    }
+
+    Err(Failure::invalid(
+        "O gabarito precisa ser a letra de uma das alternativas.",
+    ))
+}
+
+fn listed(choices: &Value, answer: &Value) -> bool {
+    choices
+        .as_array()
+        .is_some_and(|items| items.iter().any(|item| &item["letter"] == answer))
+}

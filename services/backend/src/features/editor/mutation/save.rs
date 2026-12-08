@@ -42,6 +42,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
 
     batch.push(admin.audit(&db, action, section.name, &id)?);
     db.commit(batch).await?;
+    crate::platform::cache::changed();
 
     read::respond(&db, section, &id, status).await
 }

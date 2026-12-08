@@ -10,6 +10,34 @@ const REGISTER: &str = "
     ON CONFLICT(key) DO NOTHING
 ";
 
+pub(crate) const ORPHANS: &str = "
+    DELETE FROM site_icons
+    WHERE key IN (
+        SELECT key
+        FROM site_icons
+        WHERE created_at < strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-1 day')
+            AND key NOT IN (
+                SELECT icon_key FROM site_identity WHERE icon_key IS NOT NULL
+            )
+        ORDER BY created_at
+        LIMIT 20
+    )
+    RETURNING key
+";
+
+pub(crate) async fn sweep(env: &Env) -> Result<()> {
+    let db = Db::open(env)?;
+    let bucket = env.bucket("MEDIA")?;
+
+    for row in db.rows(ORPHANS, &[]).await? {
+        if let Some(key) = row["key"].as_str() {
+            bucket.delete(location(key)).await?;
+        }
+    }
+
+    Ok(())
+}
+
 pub(super) fn location(key: &str) -> String {
     format!("@atlas/site/icon/{key}")
 }

@@ -6,14 +6,22 @@ use serde_json::Value;
 use worker::{Env, send};
 
 use super::search;
-use crate::platform::store::Store;
+use crate::platform::{cache::Catalog, store::Store};
 use crate::transport::{Reply, params::Params};
 
 pub async fn list(
     db: &Store,
     p: &Params,
     page: (u32, u32),
-) -> Result<Value, crate::transport::Error> {
+) -> Result<Value, crate::transport::response::Failure> {
+    let mut f = base(p);
+
+    search::exams(db, p, &mut f).await?;
+
+    super::cards::projected(db, "atlas_exam_inventory", &f, order(p), page).await
+}
+
+pub(crate) fn base(p: &Params) -> crate::platform::store::Filter {
     let mut f = crate::platform::store::Filter::default();
 
     f.require("id NOT IN (SELECT examId FROM atlas_hidden_supplement)");
@@ -27,9 +35,7 @@ pub async fn list(
     }
 
     search::institutions(&mut f, &p.values("institutions"));
-    search::exams(db, p, &mut f).await?;
-
-    super::cards::projected(db, "atlas_exam_inventory", &f, order(p), page).await
+    f
 }
 
 pub(crate) fn order(p: &Params) -> &'static str {
@@ -39,13 +45,17 @@ pub(crate) fn order(p: &Params) -> &'static str {
     }
 }
 
+static FACETS: Catalog = Catalog::new();
+
 #[send]
 pub async fn browse(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
     let p = Params::new(raw.as_deref());
     let mut answer = list(&db, &p, p.page()?).await?;
 
-    answer["facets"] = crate::features::bank::facets::exams(&db).await?;
+    answer["facets"] = FACETS
+        .read(&db, || crate::features::bank::facets::exams(&db))
+        .await?;
 
     Ok(Json(answer))
 }
@@ -86,7 +96,7 @@ pub async fn read(
     let mut exam = exams
         .into_iter()
         .next()
-        .ok_or_else(crate::transport::Error::missing)?;
+        .ok_or_else(crate::transport::response::Failure::missing)?;
     exam["metadata"] = super::super::metadata::exam(&exam["metadata"]);
 
     for row in &mut items {

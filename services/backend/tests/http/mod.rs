@@ -1,9 +1,11 @@
 #![cfg(not(target_arch = "wasm32"))]
 
 mod access;
+mod authorization;
 mod contracts;
 mod curriculum;
 mod host;
+mod limits;
 mod notebook;
 mod openapi;
 mod profile;
@@ -31,6 +33,7 @@ fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
 #[test]
 fn restricted_catalog_requires_an_eligible_student() {
     let (fixture, site) = host::Fixture::restricted(false);
+    limits::verify(&site);
     access::restricted(&site);
     fixture.finish();
 }
@@ -59,6 +62,6 @@ fn notebooks_belong_to_signed_in_accounts_when_reading_needs_login() {
 #[test]
 fn notebooks_belong_to_signed_in_accounts_when_reading_is_open() {
     let (fixture, site) = host::Fixture::access("0");
-    notebook::verify(&site);
+    notebook::open(&site);
     fixture.finish();
 }

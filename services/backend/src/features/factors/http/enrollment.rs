@@ -7,7 +7,7 @@ use crate::transport::request::field;
 use crate::transport::response::{Result, reply};
 
 use super::super::{passkey, store, totp};
-use super::{done, reauthenticate, request};
+use super::{done, others, reauthenticate, request};
 
 #[worker::send]
 pub(super) async fn start_totp(
@@ -31,6 +31,7 @@ pub(super) async fn finish_totp(
 ) -> Result<Response> {
     let (db, student, origin, _, body) = request(&env, req, "full", 4096).await?;
     totp::finish(&env, &db, &student, &origin.value, field(&body, "code", 6)?).await?;
+    others(&env, &student).await;
 
     Ok(done())
 }
@@ -70,6 +71,7 @@ pub(super) async fn confirm_passkey(
 ) -> Result<Response> {
     let (db, student, origin, _, body) = request(&env, req, "full", 32_768).await?;
     passkey::confirm(&db, &student, &origin, &body["credential"]).await?;
+    others(&env, &student).await;
 
     Ok(done())
 }

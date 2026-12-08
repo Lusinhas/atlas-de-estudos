@@ -68,6 +68,7 @@ fn a_new_database_has_account_notebooks_and_no_vaults() {
             "student_notebook_added",
             "student_notebook_changed",
             "student_notebook_changes",
+            "student_notebook_purged",
             "student_notebook_removed",
             "student_notebook_tombstones",
             "student_notebook_usage",
