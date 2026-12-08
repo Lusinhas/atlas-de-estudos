@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { gradeCheck, QuickCheck, readCheck } from "~/features/reading/check";
+import { gradeCheck, QuickCheck, readCheck } from "~/features/exercises/check";
 
 const stored = {
   prompt:

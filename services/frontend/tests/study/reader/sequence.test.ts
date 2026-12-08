@@ -1,8 +1,8 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import type { Reading } from "~/features/reading/publication";
-import { Sequence } from "~/features/reading/sequence";
+import type { Reading } from "~/features/lesson/publication";
+import { Sequence } from "~/features/reader/sequence";
 import { Page } from "~/features/study/screen";
 
 const lesson = {

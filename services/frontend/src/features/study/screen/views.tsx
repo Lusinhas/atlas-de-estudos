@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { Reader } from "~/features/reading";
-import type { Reading } from "~/features/reading/publication";
+import type { Reading } from "~/features/lesson/publication";
+import { Reader } from "~/features/reader";
 import { Library } from "~/features/study/catalog";
 import type { Collection, Course } from "~/features/study/course";
 import { type CourseData, Curriculum } from "~/features/study/curriculum";

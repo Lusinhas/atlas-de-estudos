@@ -22,7 +22,7 @@ Navegador ── HTTPS ── Frontend ── binding API ── Backend Rust / 
 | --- | --- |
 | Navegação, página inicial, busca ou painel editorial | [Frontend](services/frontend/src) |
 | Markdown, matemática ou componentes compartilhados | [Conteúdo rico](services/frontend/src/ui/content) e [componentes](services/frontend/src/ui/elements) |
-| Curso, leitura, exercícios e treino | [Cursos](services/frontend/src/features/study), [leitura](services/frontend/src/features/reading) e [treino](services/frontend/src/features/training) |
+| Curso, leitura, exercícios e treino | [Cursos](services/frontend/src/features/study), [leitor](services/frontend/src/features/reader), [aulas](services/frontend/src/features/lesson), [laboratórios](services/frontend/src/features/labs), [exercícios](services/frontend/src/features/exercises) e [treino](services/frontend/src/features/training) |
 | Provas, questões, correção e redação | [Provas](services/frontend/src/features/exams), [questões](services/frontend/src/features/questions), [simulados](services/frontend/src/features/simulations) e [redação](services/frontend/src/features/writing) |
 | Anotações, revisão e leituras sem rede | [Caderno](services/frontend/src/features/notebook), [sincronização do caderno](services/frontend/src/features/sync) e [leituras offline](services/frontend/src/features/offline) |
 | Consultas públicas e validação das respostas de simulado | [Funcionalidades do backend](services/backend/src/features) |

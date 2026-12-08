@@ -1,8 +1,8 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { ExampleCard, Origin } from "~/features/reading/examples";
-import type { Example } from "~/features/reading/publication";
+import { ExampleCard, Origin } from "~/features/lesson/examples";
+import type { Example } from "~/features/lesson/publication";
 
 const example: Example = {
   board: "BL",

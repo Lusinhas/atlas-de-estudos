@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import type { Lesson } from "~/features/reading/publication";
+import type { Lesson } from "~/features/lesson/publication";
 import { Library } from "~/features/study/catalog";
 import { type Collection, type Course, duration } from "~/features/study/course";
 import { Curriculum } from "~/features/study/curriculum";

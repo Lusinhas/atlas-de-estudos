@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import type { Mode } from "~/features/reading/modes";
+import type { Mode } from "~/features/reader/modes";
 import {
   lockedNote,
   type Part,
@@ -9,7 +9,7 @@ import {
   stages,
   summary,
   Trail,
-} from "~/features/reading/trail";
+} from "~/features/reader/trail";
 
 const path = "/aulas/matematica/unidades";
 const modes: Mode[] = ["teoria", "exemplos", "exercicios", "rapida"];

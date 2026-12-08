@@ -1,4 +1,4 @@
-import type { Lesson } from "~/features/reading/publication";
+import type { Lesson } from "~/features/lesson/publication";
 import type { Course } from "~/features/study/course";
 import { CourseIcon, Line, Minutes } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";

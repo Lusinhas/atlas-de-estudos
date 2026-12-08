@@ -1,4 +1,4 @@
-import type { Study } from "~/features/reading/publication";
+import type { Study } from "~/features/lesson/publication";
 import type { Fields } from "~/features/sync/database";
 import { assetPath } from "~/ui/media";
 

@@ -1,6 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import type { Reading } from "~/features/lesson/publication";
 import {
   completionLabel,
   Ending,
@@ -9,11 +10,10 @@ import {
   type Target,
   targetLabel,
   verificationTarget,
-} from "~/features/reading/completion";
-import type { Mode } from "~/features/reading/modes";
-import type { Progress } from "~/features/reading/progress";
-import type { Reading } from "~/features/reading/publication";
-import { type StageFacts, stages } from "~/features/reading/trail";
+} from "~/features/reader/completion";
+import type { Mode } from "~/features/reader/modes";
+import type { Progress } from "~/features/reader/progress";
+import { type StageFacts, stages } from "~/features/reader/trail";
 
 const path = "/aulas/matematica/unidades";
 const lesson = {
