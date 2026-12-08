@@ -1,8 +1,9 @@
 use crate::platform::crypto::{hash, random};
 use crate::platform::store::Db;
+use crate::transport::request::{Cookie, attach};
 use crate::transport::response::{Failure, Result, reply};
 use axum::extract::Request;
-use axum::http::header::{HeaderValue, SET_COOKIE};
+
 use axum::response::Response;
 use serde_json::{Value, json};
 
@@ -100,25 +101,19 @@ pub fn cookies(
     csrf: &str,
     age: u32,
 ) -> Result<()> {
-    let secure = if !crate::transport::request::header(req.headers(), "origin")
-        .starts_with("https://")
-    {
-        ""
-    } else {
-        "; Secure"
-    };
-
-    for (name, token, flags) in [
-        ("atlas_admin_session", session, "; HttpOnly"),
-        ("atlas_admin_csrf", csrf, ""),
+    for (name, value, script) in [
+        ("atlas_admin_session", session, false),
+        ("atlas_admin_csrf", csrf, true),
     ] {
-        let raw = format!(
-            "{name}={token}; Path=/; SameSite=Strict; Max-Age={age}{secure}{flags}"
-        );
-        res.headers_mut().append(
-            SET_COOKIE,
-            HeaderValue::from_str(&raw).map_err(|_| Failure::input())?,
-        );
+        let cookie = Cookie {
+            name,
+            value,
+            age: Some(age),
+            site: "Strict",
+            script,
+        };
+
+        attach(res, req.headers(), cookie)?;
     }
 
     Ok(())

@@ -66,6 +66,53 @@ fn editorial_origin_includes_scheme_host_and_port() {
 }
 
 #[test]
+fn every_session_cookie_is_secure_unless_the_origin_is_local_http() {
+    use crate::transport::request::{Cookie, attach, cookie};
+
+    let issued = |origin: Option<&str>| {
+        let mut headers = axum::http::HeaderMap::new();
+        let mut response = axum::response::Response::new(Body::empty());
+        let session = Cookie {
+            name: "atlas_admin_session",
+            value: "token",
+            age: Some(60),
+            site: "Strict",
+            script: false,
+        };
+
+        if let Some(origin) = origin {
+            headers.insert("origin", origin.parse().unwrap());
+        }
+
+        attach(&mut response, &headers, session).unwrap();
+        response.headers()["set-cookie"]
+            .to_str()
+            .unwrap()
+            .to_owned()
+    };
+
+    for origin in [
+        None,
+        Some("https://estudo.example"),
+        Some("http://estudo.example"),
+    ] {
+        assert!(issued(origin).ends_with("; Secure; HttpOnly"), "{origin:?}");
+    }
+
+    let local = issued(Some("http://localhost:8787"));
+    let mut headers = axum::http::HeaderMap::new();
+
+    headers.insert("cookie", "a=1; atlas_admin_session=abc".parse().unwrap());
+
+    assert_eq!(
+        local,
+        "atlas_admin_session=token; Path=/; SameSite=Strict; Max-Age=60; HttpOnly"
+    );
+    assert_eq!(cookie(&headers, "atlas_admin_session"), Some("abc"));
+    assert_eq!(cookie(&headers, "atlas_admin_csrf"), None);
+}
+
+#[test]
 fn configured_frontend_origin_controls_requests_on_the_service_host() {
     let prepare = |origin: &str| {
         Request::builder()
