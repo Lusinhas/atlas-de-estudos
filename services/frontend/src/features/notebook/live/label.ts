@@ -31,6 +31,10 @@ export function describe(status: Status): Shown {
     return { icon: "offline", label: offline, attention: true };
   }
 
+  if (status.notice) {
+    return { icon: "alert", label: status.notice, attention: true };
+  }
+
   if (status.live) {
     return { icon: "success", label: "Sincronizado em tempo real", attention: false };
   }

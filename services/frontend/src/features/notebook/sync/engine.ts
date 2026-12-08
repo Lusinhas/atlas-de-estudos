@@ -14,6 +14,7 @@ export class Interrupted extends Error {
 }
 
 export class Exchange {
+  notice?: string;
   private changed = false;
   private epoch?: string;
 
@@ -67,7 +68,21 @@ export class Exchange {
   }
 
   private async download() {
-    let cursor = (await this.sync()).cursor ?? "";
+    try {
+      await this.follow((await this.sync()).cursor ?? "");
+    } catch (error) {
+      if (!expired(error)) {
+        throw error;
+      }
+
+      this.notice = error.message;
+      await this.restart();
+      await this.follow("");
+    }
+  }
+
+  private async follow(start: string) {
+    let cursor = start;
 
     while (true) {
       const page = await pull(cursor, this.owner);
@@ -98,6 +113,23 @@ export class Exchange {
 
       await save(tx, { cursor: page.nextCursor || cursor || null });
     });
+  }
+
+  private async restart() {
+    await transaction(this.db, ["meta", "records"], true, async (tx) => {
+      await this.confirm(tx);
+
+      const table = tx.objectStore("records");
+
+      for (const row of await read<Entry[]>(table.getAll())) {
+        if (!row.dirty) {
+          await read(table.delete([row.collection, row.recordId]));
+        }
+      }
+
+      await save(tx, { cursor: null });
+    });
+    this.changed = true;
   }
 
   private async pending() {
@@ -161,6 +193,10 @@ async function save(tx: IDBTransaction, change: Partial<SyncState>) {
   const previous = (await read(meta.get("sync")))?.value ?? {};
 
   meta.put({ key: "sync", value: { ...previous, ...change } });
+}
+
+function expired(error: unknown): error is RemoteError {
+  return error instanceof RemoteError && error.code === "CURSOR_EXPIRED";
 }
 
 function splittable(error: unknown, size: number) {

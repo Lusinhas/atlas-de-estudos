@@ -16,6 +16,7 @@ export interface Status {
   live: boolean;
   slow?: boolean;
   lastSyncAt?: string;
+  notice?: string;
 }
 
 const patience = 800;

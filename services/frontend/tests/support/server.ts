@@ -8,9 +8,18 @@ type Page = {
 
 type Sent = { id: string; payload: unknown; deleted: boolean };
 
+const gone = {
+  error: {
+    code: "CURSOR_EXPIRED",
+    message: "Este aparelho ficou muito tempo sem sincronizar.",
+  },
+};
+
 export class NotebookServer {
   pushed: Sent[] = [];
+  pulls: string[] = [];
   erased = 0;
+  expired = "";
   pulling: Promise<void>;
   private started: () => void = () => undefined;
   private held?: (page: Page) => void;
@@ -22,8 +31,9 @@ export class NotebookServer {
     });
   }
 
-  handle = async (_input: RequestInfo | URL, init?: RequestInit) => {
+  handle = async (input: RequestInfo | URL, init?: RequestInit) => {
     const method = init?.method ?? "GET";
+    const cursor = new URL(String(input), "http://atlas").searchParams.get("cursor");
 
     if (method === "DELETE") {
       this.erased += 1;
@@ -32,6 +42,12 @@ export class NotebookServer {
 
     if (method === "POST") {
       return Response.json(this.receive(String(init?.body)));
+    }
+
+    this.pulls.push(cursor ?? "");
+
+    if (cursor && cursor === this.expired) {
+      return Response.json(gone, { status: 409 });
     }
 
     return Response.json(await this.next());

@@ -69,9 +69,14 @@ async function exchange() {
   setStatus({ phase: "syncing" });
 
   try {
-    const changed = await synchronize();
+    const { changed, notice } = await synchronize();
+    const lastSyncAt = new Date().toISOString();
 
-    setStatus({ phase: "synced", lastSyncAt: new Date().toISOString() });
+    setStatus(
+      notice
+        ? { phase: "synced", lastSyncAt, notice }
+        : { phase: "synced", lastSyncAt },
+    );
 
     if (changed) {
       window.dispatchEvent(new Event("atlas-notebook"));
@@ -94,7 +99,12 @@ async function exchange() {
 function synchronize() {
   const owner = account() ?? "";
 
-  return syncLock(owner, async () => new Exchange(await database(), owner).run());
+  return syncLock(owner, async () => {
+    const exchange = new Exchange(await database(), owner);
+    const changed = await exchange.run();
+
+    return { changed, notice: exchange.notice };
+  });
 }
 
 function phase(error: unknown) {

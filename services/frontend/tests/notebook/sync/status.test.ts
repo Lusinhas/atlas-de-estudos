@@ -14,7 +14,12 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  setStatus({ phase: "waiting", live: false, lastSyncAt: undefined });
+  setStatus({
+    phase: "waiting",
+    live: false,
+    lastSyncAt: undefined,
+    notice: undefined,
+  });
   Reflect.deleteProperty(globalThis, "window");
   notes.length = 0;
   jest.useRealTimers();
@@ -49,6 +54,19 @@ test("o estado só pede atenção sem conexão, com o caderno cheio ou na troca 
     describe({ phase: "synced", live: false, lastSyncAt: "2026-07-01T13:05:00Z" })
       .label,
   ).toMatch(/^Sincronizado com sua conta às \d\d:\d\d$/);
+});
+
+test("o aviso do servidor sobre o cursor vencido aparece no estado", () => {
+  const notice = "Este aparelho ficou muito tempo sem sincronizar.";
+
+  expect(describe({ phase: "synced", live: true, notice })).toEqual({
+    icon: "alert",
+    label: notice,
+    attention: true,
+  });
+  expect(describe({ phase: "offline", live: false, notice }).label).toStartWith(
+    "Sem conexão",
+  );
 });
 
 test("o menu da conta recebe o mesmo texto do estado de cada mudança", () => {
