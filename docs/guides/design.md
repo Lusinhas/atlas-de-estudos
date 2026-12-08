@@ -209,7 +209,7 @@ A página tem até 1320 px de largura com margens de 16 a 40 px. Use somente os 
 
 ## Estados de correção
 
-Marque a correção com atributos de dados e pinte com os tokens de estado: `--success`, `--success-surface` e `--success-line` para o acerto e o gabarito, e `--danger`, `--danger-surface` e `--danger-line` para a escolha errada. As questões usam `data-grade` e as verificações usam `data-correct`. Nunca indique o estado só pela cor: mantenha o texto ou o ícone do resultado.
+Marque a correção com atributos de dados e pinte com os tokens de estado: `--success`, `--success-surface` e `--success-line` para o acerto e o gabarito, e `--danger`, `--danger-surface` e `--danger-line` para a escolha errada. As questões usam `data-grade` e as verificações usam `data-correct`. Nunca indique o estado só pela cor: mantenha o texto ou o ícone do resultado. Essas cores ficam só no retorno de uma resposta, dentro da questão, da verificação e das bolhas da correção do simulado, e nos erros e avisos reais. Linhas de lista, etiquetas e fichas são neutras, inclusive o desfecho **Incorreta** da correção do simulado e o resultado das respostas no caderno, e o gabarito da resolução comentada fica numa faixa neutra, porque a resolução abre também antes de a pessoa responder.
 
 ## Transições entre páginas
 

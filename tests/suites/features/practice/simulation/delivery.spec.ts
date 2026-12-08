@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 import { question } from "~/platform/fixtures/catalog";
 import { deliver } from "./exam";
 
@@ -74,6 +74,8 @@ test("o resultado leva aos erros e à resolução de cada questão", async ({ pa
   );
   await expect(corrections.getByRole("listitem")).toHaveCount(1);
   await expect(corrections.locator(".pr-pen[data-kind='wrong']")).toHaveCount(1);
+  const outcome = corrections.getByText("Incorreta", { exact: true });
+  await expect(outcome).toHaveCSS("color", await ink(page, "--text-soft"));
   await expect(page.getByRole("link", { name: "Abrir caderno de erros" })).toHaveCount(
     0,
   );
@@ -81,3 +83,14 @@ test("o resultado leva aos erros e à resolução de cada questão", async ({ pa
   await page.getByRole("button", { name: "Iniciar outro simulado" }).click();
   await expect(page.getByRole("button", { name: "Iniciar simulado" })).toBeVisible();
 });
+
+function ink(page: Page, name: string) {
+  return page.evaluate((property) => {
+    const probe = document.createElement("i");
+    probe.style.color = `var(${property})`;
+    document.body.append(probe);
+    const color = getComputedStyle(probe).color;
+    probe.remove();
+    return color;
+  }, name);
+}

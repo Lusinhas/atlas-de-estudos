@@ -257,7 +257,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/coaching/](../../services/frontend/src/styles/practice/coaching/)
 
 - [index.ts](../../services/frontend/src/styles/practice/coaching/index.ts) — Agrupa as pistas progressivas, a classificação de erros e a resolução comentada da questão.
-- [explanation.css](../../services/frontend/src/styles/practice/coaching/explanation.css) — Apresenta dentro do painel o gabarito em faixa de acerto, as partes, a justificativa numa caixa discreta com borda de 1 px e os passos da resolução comentada.
+- [explanation.css](../../services/frontend/src/styles/practice/coaching/explanation.css) — Apresenta dentro do painel o gabarito numa faixa neutra rebaixada, com a alternativa numa ficha neutra, as partes, a justificativa numa caixa discreta com borda de 1 px e os passos da resolução comentada.
 - [hints.css](../../services/frontend/src/styles/practice/coaching/hints.css) — Numera as pistas reveladas com fichas neutras, alinhadas ao recuo `--pad-box`, e desdobra cada nova pista com `grid-template-rows` e `@starting-style`.
 - [reason.css](../../services/frontend/src/styles/practice/coaching/reason.css) — Apresenta **Por que você errou?** dentro da folha, com as opções em fichas no tom suave de escolha, foco visível e **Salvar motivo** na mesma linha.
 - [solution.css](../../services/frontend/src/styles/practice/coaching/solution.css) — Transforma o cabeçalho `.sheet-head` da resolução em controle expansível, com o rótulo trocado por `.swap`, a seta que gira e o fio inferior só com o painel aberto, conservado pelo painel comum enquanto ele recolhe.
@@ -297,7 +297,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/outcome/index.ts) — Agrupa os totais, as linhas da correção por questão e as respostas de cada linha do resultado do simulado.
 - [answers.css](../../services/frontend/src/styles/practice/outcome/answers.css) — Mostra a resposta e o gabarito de cada questão como bolhas, em vermelho quando errada, em verde no gabarito e tracejada quando em branco, ao lado do tempo.
-- [correction.css](../../services/frontend/src/styles/practice/outcome/correction.css) — Organiza a correção em linhas numeradas com título, desfecho em etiqueta neutra, só **Incorreta** em vermelho, entrada escalonada, o filtro **Só as erradas** e o recuo do motivo do erro.
+- [correction.css](../../services/frontend/src/styles/practice/outcome/correction.css) — Organiza a correção em linhas numeradas com título, desfecho em etiqueta neutra, inclusive **Incorreta**, entrada escalonada, o filtro **Só as erradas** e o recuo do motivo do erro.
 - [metrics.css](../../services/frontend/src/styles/practice/outcome/metrics.css) — Apresenta a taxa de acerto e os quatro totais do resultado em um painel dividido, com ícones neutros.
 
 ### [practice/question/](../../services/frontend/src/styles/practice/question/)
