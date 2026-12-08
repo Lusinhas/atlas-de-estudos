@@ -32,8 +32,6 @@ export async function authorize(url: URL, api: Api) {
     }
   } else if (closed && path !== "/") {
     return { redirect: homeEntry(url) };
-  } else if (!student.authenticated && path === "/conta") {
-    return { redirect: "/entrar" };
   }
 
   if (student.authenticated && path === "/entrar") {
