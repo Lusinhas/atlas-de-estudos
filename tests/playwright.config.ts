@@ -18,7 +18,6 @@ const once = [
   "**/features/disciplines/editor/{catalog,errors,upload}.spec.ts",
   "**/features/entry/editor/*.spec.ts",
   "**/features/practice/order/*.spec.ts",
-  "**/features/notebook/account/imports.spec.ts",
   "**/features/notebook/live/devices.spec.ts",
   "**/features/notebook/offline/privacy.spec.ts",
 ];
