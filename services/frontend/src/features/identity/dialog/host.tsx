@@ -196,7 +196,11 @@ function useFirstField(
   useEffect(() => {
     const node = dialog.current;
 
-    if (!node?.open || !step || !state || focusFirst(node)) {
+    if (!node?.open || !step || !state) {
+      return;
+    }
+
+    if (focusFirst(node)) {
       return;
     }
 

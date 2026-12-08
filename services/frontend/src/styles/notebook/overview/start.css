@@ -6,6 +6,12 @@
   transition: opacity var(--duration-base) var(--ease-out);
 }
 
+@starting-style {
+  .nb-start > .empty {
+    opacity: 0;
+  }
+}
+
 .nb-start[data-pending] > .empty {
   opacity: 0;
   visibility: hidden;
