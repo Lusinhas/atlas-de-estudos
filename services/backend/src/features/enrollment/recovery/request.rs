@@ -11,6 +11,7 @@ use worker::{Context, Env};
 use crate::{
     features::{
         account::access::origin,
+        site::short_name,
         student::policy::{email, limit},
     },
     platform::{
@@ -62,7 +63,13 @@ async fn deliver(env: &Env, address: &str) -> Result<()> {
         )
         .await?;
 
-    if saved.is_some() && sender.reset(address, &token).await.is_err() {
+    if saved.is_none() {
+        return Ok(());
+    }
+
+    let site = short_name(&db).await;
+
+    if sender.reset(address, &token, &site).await.is_err() {
         db.run(
             "DELETE FROM student_password_resets WHERE token_hash=?",
             &[json!(digest)],

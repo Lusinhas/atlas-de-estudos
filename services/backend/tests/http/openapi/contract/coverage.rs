@@ -58,9 +58,15 @@ pub(super) fn is_method(key: &str) -> bool {
 }
 
 fn concrete(path: &str) -> String {
+    let key = if path.starts_with("/api/assets/") {
+        "probe/a.png"
+    } else {
+        "probe.png"
+    };
+
     path.split('/')
         .map(|part| match part {
-            "{key}" => "probe/a.png",
+            "{key}" => key,
             variable if variable.starts_with('{') => "probe",
             fixed => fixed,
         })
@@ -70,7 +76,14 @@ fn concrete(path: &str) -> String {
 
 pub(super) fn security(doc: &Value, op: &Value, path: &str) {
     let policy = op.get("security").unwrap_or(&doc["security"]);
-    if matches!(path, "/api/health" | "/api/sections") {
+    let open = [
+        "/api/health",
+        "/api/sections",
+        "/api/site",
+        "/api/site/icon/{key}",
+    ];
+
+    if open.contains(&path) {
         assert!(
             policy.is_null() || policy == &serde_json::json!([]),
             "{path}"

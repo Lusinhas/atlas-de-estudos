@@ -12,6 +12,10 @@ impl Failure {
         Self(400, "INVALID_INPUT", "Confira os dados enviados.")
     }
 
+    pub fn invalid(message: &'static str) -> Self {
+        Self(400, "INVALID_INPUT", message)
+    }
+
     pub fn denied() -> Self {
         Self(
             401,

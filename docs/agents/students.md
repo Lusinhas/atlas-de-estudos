@@ -7,7 +7,7 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
 - [mod.rs](../../services/backend/src/features/student/mod.rs) — Registra as operações de login, consulta de sessão e saída do estudante.
 - **policy/**
   - [mod.rs](../../services/backend/src/features/student/policy/mod.rs) — Lê as políticas do D1 e de ambiente. Aplica limites por ação e endereço de rede, com contador adicional por conta quando a operação recebe um e-mail.
-  - [access.rs](../../services/backend/src/features/student/policy/access.rs) — Aplica a política efetiva do acervo e impede que caches compartilhem respostas privadas. Deixa `/api/sections` aberta a visitantes para a navegação.
+  - [access.rs](../../services/backend/src/features/student/policy/access.rs) — Aplica a política efetiva do acervo e impede que caches compartilhem respostas privadas. Deixa `/api/sections`, `/api/site` e os ícones em `/api/site/icon/` abertos a visitantes, sem reescrever o cache público dessas respostas.
   - [fields.rs](../../services/backend/src/features/student/policy/fields.rs) — Valida a forma do endereço de e-mail e a normaliza para cadastro e autenticação.
 - **profile/**
   - [mod.rs](../../services/backend/src/features/student/profile/mod.rs) — Grava o nome da própria conta e revalida a sessão no momento da alteração.

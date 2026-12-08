@@ -115,6 +115,28 @@ Uma sessão completa de estudante com cargo de editor ou administrador não é a
 
 As estratégias de prova pertencem aos treinos. Os endereços de leitura de aulas, `/api/lessons/{id}` e `/api/lessons/{course}/{slug}`, não abrem estratégias, e os endereços equivalentes de `/api/strategies` não abrem aulas. `/api/courses/estrategias-de-prova` também não responde, porque a lista das estratégias fica em `/api/strategies`. Esses pedidos recebem `404 NOT_FOUND`.
 
+## Identidade do site
+
+O administrador pode trocar o nome completo do site, o nome curto e o ícone. Uma instalação nova usa **Atlas de Estudos**, **Atlas** e o símbolo distribuído com o site, e restaurar o padrão volta a esses valores.
+
+`GET /api/site` responde sem sessão, inclusive quando a instalação exige login, com `{"name","shortName","icon","version"}`. `icon` vale `null` enquanto o site usa o símbolo padrão, ou `{"key","url","width","height"}` para o ícone enviado. `version` tem 16 caracteres hexadecimais, muda a cada alteração e se repete na ETag. A resposta não traz dados pessoais e usa `Cache-Control: public, max-age=0, s-maxage=60`: caches compartilhados, como o do Worker do frontend, guardam a identidade por até 60 segundos, e o navegador revalida a cada uso. Um pedido com `If-None-Match` igual à ETag recebe `304`.
+
+`GET /api/admin/site` devolve os mesmos campos e acrescenta `updatedAt`, em ISO 8601 UTC, `updatedBy`, com o identificador da conta que fez a última alteração, e `defaults`, com o nome e o nome curto padrão. `PATCH /api/admin/site` recebe uma alteração parcial em JSON e devolve o estado completo no mesmo formato. As duas rotas exigem uma sessão de administrador, como as políticas de acesso; a gravação confere também a origem e o token CSRF e exige `Content-Type: application/json`, ou responde `415 UNSUPPORTED_MEDIA_TYPE`. O corpo aceita até 786.432 bytes (768 KiB) e, acima disso, recebe `413 PAYLOAD_TOO_LARGE`.
+
+| Campo | Regra |
+| --- | --- |
+| `name` | Texto de 1 a 60 caracteres, sem quebras de linha nem outros caracteres de controle. Os espaços das pontas são removidos antes da contagem. |
+| `shortName` | A mesma regra, com 1 a 20 caracteres. |
+| `icon` | `null` restaura o símbolo padrão. `{"upload": "…"}` envia um novo ícone em base64 ou como data URL `data:…;base64,…`. |
+
+O ícone precisa ser PNG, WebP ou JPEG, reconhecido pelos primeiros bytes do arquivo e nunca pelo tipo declarado, e SVG ou qualquer outro formato recebe `400 INVALID_INPUT`. O arquivo tem no máximo 512 KB (524.288 bytes), ou recebe `413 PAYLOAD_TOO_LARGE`, e precisa ser quadrado, com 192 a 1024 pixels de lado. Um corpo vazio, um campo desconhecido, um base64 inválido ou um valor fora das regras recebe `400 INVALID_INPUT` com uma mensagem própria, e nada é gravado.
+
+O ícone aceito recebe a chave `<sha256>.<extensão>`, formada pelo conteúdo do arquivo, e fica disponível sem sessão em `/api/site/icon/{key}`, com o tipo do arquivo, ETag, `Cache-Control: public, max-age=31536000, immutable` e `Content-Security-Policy: default-src 'none'; sandbox`. HEAD informa o tamanho sem enviar o corpo, e `If-None-Match` recebe `304`. A rota entrega somente ícones enviados pela administração, nunca a mídia do acervo, e responde `404 NOT_FOUND` a qualquer outra chave. Um ícone substituído continua no mesmo endereço, para as páginas que ainda o citam, e o ícone em uso não pode ser excluído. A identidade e os ícones não fazem parte da transferência do acervo.
+
+Cada campo que muda registra no histórico de alterações uma entrada do tipo `site_identity`, com o nome do campo (`name`, `shortName` ou `icon`) como identificador: `update` para um novo valor e `restore` quando o ícone volta ao símbolo padrão. Um pedido que repete o estado atual não grava entrada nem muda `version`. Se outra pessoa alterar a identidade durante a gravação, a API responde `409 CONFLICT` sem gravar parte do pedido.
+
+Os e-mails de confirmação de cadastro e de recuperação de senha trazem o nome curto no assunto, como “Atlas: confirme seu e-mail” e “Atlas: redefina sua senha”.
+
 ## Interface HTTP
 
 O contrato OpenAPI do acervo está em `/api/openapi.json` e pode ser consultado pelo Swagger em `/api/docs`. A especificação distribuída contém somente operações de integração aprovadas e os esquemas a que elas se referem.
@@ -163,6 +185,7 @@ A pergunta segue o formato das alternativas do banco de questões, com letra e c
 | Sortear e corrigir um simulado | `GET /api/simulations?count=10`, `POST /api/simulations` |
 | Ler ou corrigir uma aferição | `GET /api/assessments/{id}`, `POST /api/assessments/{id}` |
 | Listar ou abrir conjuntos offline | `GET /api/offline`, `GET /api/offline/{id}` |
+| Consultar o nome e o ícone do site | `GET /api/site`, `GET /api/site/icon/{key}` |
 | Entrar no painel ou consultar a sessão | `POST /api/admin/login`, `GET /api/admin/me` |
 | Transferir o acervo | `GET /api/admin/export/plan`, `GET /api/admin/export/{name}`, `POST /api/admin/import` |
 | Sincronizar o caderno da conta | `GET /api/notebook/changes`, `POST /api/notebook/changes` |

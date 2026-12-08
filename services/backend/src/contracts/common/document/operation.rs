@@ -4,6 +4,13 @@ use utoipa::openapi::path::HttpMethod;
 const HIDDEN: &str =
     "Material ausente ou seção oculta aos estudantes (`SECTION_HIDDEN`).";
 
+const OPEN: [&str; 4] = [
+    "/api/health",
+    "/api/sections",
+    "/api/site",
+    "/api/site/icon/{key}",
+];
+
 const HIDEABLE: [&str; 14] = [
     "assessments",
     "courses",
@@ -22,7 +29,7 @@ const HIDEABLE: [&str; 14] = [
 ];
 
 pub(super) fn complete(method: &str, path: &str, operation: &mut Value) {
-    let authenticated = !matches!(path, "/api/health" | "/api/sections");
+    let authenticated = !OPEN.contains(&path);
     if authenticated {
         operation["security"] = json!([{"studentSession": []}, {}]);
     }

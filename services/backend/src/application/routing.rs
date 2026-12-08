@@ -23,6 +23,7 @@ pub fn router() -> Router<Env> {
         .merge(features::study::router())
         .merge(features::writing::router())
         .merge(features::sections::routes())
+        .merge(features::site::routes())
         .merge(features::account::routes())
         .merge(features::student::routes())
         .merge(features::enrollment::routes())
