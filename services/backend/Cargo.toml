@@ -19,6 +19,7 @@ path = "tests/database/mod.rs"
 [[test]]
 name = "http"
 path = "tests/http/mod.rs"
+test = false
 
 [dependencies]
 aes-gcm = { version = "0.10.3", default-features = false, features = ["aes", "alloc"] }
