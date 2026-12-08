@@ -25,18 +25,33 @@ export interface SettingsMenu {
   account?: SettingsAccount;
 }
 
+interface StaffOptions {
+  outside?: boolean;
+}
+
+const staffLink: SettingsLink = {
+  href: "/admin/conta",
+  label: "Conta editorial",
+  icon: "key",
+};
+const areaLink: SettingsLink = {
+  href: "/admin",
+  label: "Área editorial",
+  icon: "edit",
+};
+
 export function homeBack(name: string) {
   return { href: "/", label: `Voltar ao ${name}` };
 }
 
-export function staffAccount(name: string): SettingsAccount {
+export function staffAccount(
+  name = "Conta editorial",
+  { outside = false }: StaffOptions = {},
+): SettingsAccount {
   return {
     name,
     role: "Área editorial",
-    links: [
-      { href: "/admin/conta", label: "Conta editorial", icon: "key" },
-      { href: "/admin", label: "Área editorial", icon: "edit" },
-    ],
+    links: outside ? [staffLink, areaLink] : [staffLink],
     signout: { href: "/admin/conta", label: "Sair da área editorial", icon: "logout" },
   };
 }

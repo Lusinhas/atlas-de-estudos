@@ -83,7 +83,8 @@ function Frame({ page, screen }: AtlasProps) {
 }
 
 function viewerOf({ student, team: staff }: Snapshot, account?: SettingsAccount) {
-  const session = staff === undefined ? undefined : staffAccount(staff);
+  const session =
+    staff === undefined ? undefined : staffAccount(staff, { outside: true });
   const team = student?.id ? undefined : (account ?? session);
 
   return {
