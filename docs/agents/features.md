@@ -29,7 +29,7 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 
 ## Navegação e busca
 
-O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. As faixas de abas da área editorial e da oficina de redação usam o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
+O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. A faixa de abas da oficina de redação usa o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação; a área editorial troca as seções pelo menu de configurações e não tem faixa de abas própria. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
 
 - [Cabeçalho](../../services/frontend/src/ui/header/view/header.tsx)
 - [Abas e atalhos](../../services/frontend/src/ui/header/view/links.tsx)
@@ -40,15 +40,21 @@ O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das
 - [Estilo da marca](../../services/frontend/src/styles/ui/marks/mark.css)
 - [Transições da marca](../../services/frontend/src/styles/ui/marks/slide.css)
 
-A busca recebe um termo, solicita os grupos de resultados públicos e prepara cartões por tipo de registro. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. Uma busca sem correspondências mostra um resultado vazio. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
+A página **Busca no acervo** (`/busca`) recebe o termo pela busca do cabeçalho e não repete o campo no conteúdo. O carregador consulta os grupos de resultados públicos, converte cada item em título, tipo, contexto em partes separadas e área e troca o identificador da área pelo nome da categoria, consultando o catálogo só quando falta esse nome. A página agrupa os resultados por tipo, com a contagem no título de cada caixa, e a barra de filtros compartilhada refina por tipo (`tipo`) e área (`area`), com a contagem de cada opção e sem o filtro que teria uma só opção. Sem termo, a página convida a usar a busca do topo, e **Buscar no Atlas** leva o foco ao campo do cabeçalho, abrindo antes a folha da busca no celular. Sem resultados, ela mostra dicas para ajustar o termo, e os dois estados oferecem atalhos para as seções do acervo. O backend consulta as projeções e os índices do acervo, e a apresentação recorta trechos com a marcação necessária à leitura. O catálogo pode estar vazio sem impedir o uso do cabeçalho.
 
-- [Busca no frontend](../../services/frontend/src/features/search/)
+- [Consulta, tipos e áreas da busca](../../services/frontend/src/features/search/data/)
+- [Página de resultados](../../services/frontend/src/features/search/query/results.tsx)
+- [Filtros por tipo e área](../../services/frontend/src/features/search/query/filters.tsx)
+- [Estados sem termo e sem resultados](../../services/frontend/src/features/search/query/empty.tsx)
+- [Busca do cabeçalho](../../services/frontend/src/features/search/finder/)
 - [Descoberta no backend](../../services/backend/src/features/library/discovery.rs)
 - [Índices de busca](../../services/backend/migrations/0106_search.sql)
 
-Verificação direcionada. Confira seleção, foco e atalhos no navegador e trechos, fórmulas e links no teste da busca.
+Verificação direcionada. Confira seleção, foco e atalhos no navegador, os grupos, os filtros e os estados da página de busca e trechos, fórmulas e links no teste da busca.
 
 - [Atalhos do cabeçalho](../../tests/suites/features/navigation/controls/shortcuts.spec.ts)
+- [Busca do cabeçalho no navegador](../../tests/suites/features/search/finder.spec.ts)
+- [Página de resultados no navegador](../../tests/suites/features/search/results.spec.ts)
 - [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
 
 ## Biblioteca, cursos e leitor de aula
@@ -220,35 +226,66 @@ Verificação direcionada. Use casos sintéticos para derivação, associação 
 - [Confirmação no navegador](../../tests/suites/features/notebook/vault/confirm.spec.ts)
 - [Foco na conexão de aparelhos](../../tests/suites/features/notebook/vault/focus.spec.ts)
 
+## Conta do estudante
+
+**Minha conta** usa o modo de configurações da moldura. O menu lateral troca as seções pelo menu **Configurações da conta**, registrado para `/conta`, e o conteúdo fica numa coluna com seções separadas por fios e linhas de configuração. As páginas são **Perfil** (`/conta`), com o e-mail, o nome de usuário, o cargo e **Sair da conta**; **Segurança** (`/conta/seguranca`), com a troca de senha, a verificação em duas etapas e a recuperação por e-mail; **Aparência** (`/conta/aparencia`), com o tema e a pausa das animações; e **Caderno** (`/conta/caderno`), com o acesso ao caderno e **Apagar meu caderno**. Sem sessão, essas rotas mostram a tela de entrada. Para editores e administradores, o menu acrescenta os grupos da área editorial. Essa composição fica no registro dos menus da aplicação, para que a identidade não dependa do editor.
+
+- [Páginas da conta](../../services/frontend/src/features/identity/account/)
+- [Segurança](../../services/frontend/src/features/identity/security/)
+- [Aparência e caderno](../../services/frontend/src/features/identity/preferences/)
+- [Moldura, seções e menu da conta](../../services/frontend/src/features/identity/settings/)
+- [Registro dos menus de configurações](../../services/frontend/src/application/routing/settings.ts)
+- [Menu e páginas do modo de configurações](../../services/frontend/src/ui/settings/)
+- [Sessão, perfil e senha no backend](../../services/backend/src/features/student/)
+
+A troca de senha encerra as sessões e leva à entrada com o aviso de senha alterada. **Apagar meu caderno** pede confirmação numa janela que começa em **Cancelar** e envia `DELETE /api/notebook`. Enquanto o pedido aguarda, Escape não fecha a janela, e uma recusa aparece na própria janela; ao concluir, a janela fecha com a animação de saída e a página anuncia a exclusão.
+
+Verificação direcionada. Confira a persistência do nome de usuário, a expansão das linhas pelo teclado, os métodos de verificação em **Segurança**, o tema e a pausa das animações, a confirmação e a recusa de **Apagar meu caderno** e os menus de cada cargo.
+
+- [Perfil e formulários da conta](../../tests/suites/features/profile/username.spec.ts)
+- [Métodos de verificação em Segurança](../../tests/suites/features/identity/mfa.spec.ts)
+- [Aparência da conta](../../tests/suites/features/profile/appearance.spec.ts)
+- [Exclusão do caderno](../../tests/suites/features/profile/notebook.spec.ts)
+- [Menus da conta e da área editorial](../../services/frontend/tests/admin/menu.test.ts)
+
 ## Área editorial, transferência e mídia
 
-O painel exige autenticação editorial. O backend valida cookies de sessão e expiração nas consultas privadas, além de origem e CSRF em operações de escrita. Na troca de senha, o lote do D1 confere se a sessão continua ativa antes de registrar a ação, revogar as sessões anteriores e emitir a nova. O editor trabalha com um inventário separado do catálogo público e pode cadastrar conteúdo mesmo em uma instalação vazia.
+A área editorial (`/admin`) exige autenticação editorial e usa o modo de configurações da moldura. Sem sessão editorial, a página mostra o acesso da equipe. Com a sessão, o menu **Área editorial** reúne **Conta**, **Administração**, **Coleções**, **Ferramentas** e **Acesso**; a **Auditoria** e o grupo **Acesso** pertencem aos administradores, e o servidor recusa essas páginas aos editores. A **Visão geral** mostra o total de cada coleção, o menu **Criar registro** e os atalhos de transferência e, para administradores, as alterações recentes. As coleções aparecem em tabelas densas, com a busca da barra de filtros, a contagem no título da caixa, ações em cada linha e paginação. O backend valida cookies de sessão e expiração nas consultas privadas, além de origem e CSRF em operações de escrita. Na troca de senha, o lote do D1 confere se a sessão continua ativa antes de registrar a ação, revogar as sessões anteriores e emitir a nova. O editor trabalha com um inventário separado do catálogo público e pode cadastrar conteúdo mesmo em uma instalação vazia.
 
+- [Escolha e moldura das páginas editoriais](../../services/frontend/src/features/editor/layout/)
+- [Menu e grupos da área editorial](../../services/frontend/src/features/editor/navigation/groups.ts)
+- [Registro dos menus de configurações](../../services/frontend/src/application/routing/settings.ts)
+- [Visão geral](../../services/frontend/src/features/editor/overview/)
 - [Sessão editorial no frontend](../../services/frontend/src/features/editor/session/)
+- [Tabelas das coleções](../../services/frontend/src/features/editor/records/)
 - [Conta editorial no backend](../../services/backend/src/features/account/)
-- [Gestão de registros](../../services/frontend/src/features/editor/records/)
 
-O formulário mantém a revisão do registro durante a edição. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
+O formulário organiza os campos rotulados em seções e reúne a situação e as ações numa coluna lateral; no celular, **Salvar registro** fica fixo ao pé da tela. Ele mantém a revisão do registro durante a edição. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou, e a página mostra a versão atual para que a pessoa a adote como base. A exclusão pede confirmação numa janela que começa em **Cancelar**. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
 
 - [Formulário de registro no frontend](../../services/frontend/src/features/editor/detail/)
 - [Revisão no frontend](../../services/frontend/src/features/editor/revision/)
 - [Gravações editoriais no backend](../../services/backend/src/features/editor/mutation/)
 - [Controle de revisões editoriais](../../services/backend/src/features/editor/records/review.rs)
 
-A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
+**Importação e exportação** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com o link para dar nome a cada categoria provisória. O backend valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
 
-- [Transferência no frontend](../../services/frontend/src/features/editor/transfer/)
+- [Importação e recibo no frontend](../../services/frontend/src/features/editor/transfer/)
+- [Exportação no frontend](../../services/frontend/src/features/editor/exports/)
 - [Importação e exportação](../../services/backend/src/features/archive/)
 - [Estágio e publicação](../../services/backend/src/features/editor/media/)
 - [Entrega de mídia](../../services/backend/src/features/media/serve.rs)
 
-Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies, edição concorrente e separação entre resposta editorial e pública. Os testes de arquivos cobrem preparação da importação e preservação dos bytes.
+Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies, edição concorrente e separação entre resposta editorial e pública. Os testes de arquivos cobrem preparação da importação, o recibo e a preservação dos bytes. No navegador, as jornadas da equipe percorrem o acesso, a **Visão geral**, as tabelas, a auditoria, a exclusão confirmada e o botão em espera.
 
 - [Sessão na gravação](../../services/backend/tests/account/rotation.rs)
 - [Contratos HTTP](../../services/backend/tests/http/contracts/)
 - [Formulários e gravações](../../services/frontend/tests/editor/records.test.ts)
+- [HTML e rotas editoriais](../../services/frontend/tests/editor/request.test.ts)
+- [Menus da área editorial](../../services/frontend/tests/admin/menu.test.ts)
 - [Teste de importação de volumes](../../services/frontend/tests/editor/import.test.ts)
+- [Recibo da importação](../../services/frontend/tests/admin/receipt.test.ts)
 - [Teste de preservação de arquivos binários](../../services/backend/tests/editorial/archives.rs)
+- [Jornadas da equipe no navegador](../../tests/suites/features/entry/team/)
 
 ## Categorias, disciplinas, etapas e ícones
 
@@ -266,22 +303,26 @@ As leituras públicas recebem o ícone e o resumo da categoria pelas visões do 
 - [Contrato público de ícone e categoria](../../services/backend/src/contracts/types/category.rs)
 - [Execução da importação](../../services/backend/src/features/archive/intake/)
 
-No painel, as coleções **Categorias**, **Disciplinas** e **Etapas** usam o formulário genérico do editor. A categoria da disciplina e a disciplina da etapa são listas carregadas com o registro, e a aula mostra o nome da disciplina de cada etapa sugerida. O seletor de ícone grava `iconPreset` ou `iconAssetId` e anula o outro campo na troca. A imagem própria passa pelo upload editorial antes de salvar o registro. As mensagens de recusa da API voltam para o campo correspondente ou para a ação de exclusão. No site, o mesmo componente desenha o ícone da disciplina, o da categoria ou o ícone neutro na faixa de áreas, nas linhas de cursos e trilhas e nas aberturas. Como a biblioteca é uma listagem sem raiz React, o navegador hidrata uma ilha para cada ícone 3D.
+Na área editorial, as coleções **Categorias**, **Disciplinas** e **Etapas** usam o formulário genérico do editor. A categoria da disciplina e a disciplina da etapa são listas carregadas com o registro, e a aula mostra o nome da disciplina de cada etapa sugerida. Nas tabelas, as contagens de disciplinas e de etapas levam à família no registro, e cada linha oferece **Nova disciplina** ou **Nova etapa**. O registro de uma categoria lista as suas disciplinas e o de uma disciplina lista as etapas, com **Nova disciplina nesta categoria** e **Nova etapa nesta disciplina**. Esses atalhos abrem o formulário com o pai preenchido por `?categoria=` ou `?disciplina=`, que o carregador converte no valor inicial do campo. O seletor de ícone grava `iconPreset` ou `iconAssetId` e anula o outro campo na troca. A imagem própria passa pelo upload editorial antes de salvar o registro. As mensagens de recusa da API voltam para o campo correspondente ou para a ação de exclusão. No site, o mesmo componente desenha o ícone da disciplina, o da categoria ou o ícone neutro na faixa de áreas, nas linhas de cursos e trilhas e nas aberturas. Como a biblioteca é uma listagem sem raiz React, o navegador hidrata uma ilha para cada ícone 3D.
 
 - [Seletor de ícone](../../services/frontend/src/features/editor/icons/)
 - [Campos, erros e exclusão no formulário](../../services/frontend/src/features/editor/detail/)
+- [Família e atalhos de criação no registro](../../services/frontend/src/features/editor/detail/family.tsx)
+- [Colunas e ações das tabelas](../../services/frontend/src/features/editor/records/columns.ts)
+- [Vínculo pré-preenchido no carregador](../../services/frontend/src/features/editor/session/model.ts)
 - [Esquema dos campos editoriais](../../services/frontend/src/features/editor/fields/schema.ts)
 - [Ícone de categorias e disciplinas](../../services/frontend/src/ui/emblem/)
 - [Faixa de áreas e linhas de cursos](../../services/frontend/src/features/study/catalog/)
 - [Ilhas das listagens estáticas](../../services/frontend/src/ui/catalog/hydrate.ts)
 
-Verificação direcionada. Os testes de unidade cobrem as regras de campo, a lista de chaves, a ida e volta do arquivo e os pacotes anteriores. Os testes de banco cobrem a migração em um banco populado e as visões públicas. A suíte HTTP percorre a gravação, as recusas, a imagem enviada e os campos públicos validados contra o OpenAPI. No frontend, os testes de unidade cobrem o estado e a conversão do seletor e a ordem dos ícones, e as jornadas de navegador criam categoria, disciplina e etapa, enviam uma imagem própria, escolhem ícones pelo teclado e conferem os erros junto ao campo no computador e no celular.
+Verificação direcionada. Os testes de unidade cobrem as regras de campo, a lista de chaves, a ida e volta do arquivo e os pacotes anteriores. Os testes de banco cobrem a migração em um banco populado e as visões públicas. A suíte HTTP percorre a gravação, as recusas, a imagem enviada e os campos públicos validados contra o OpenAPI. No frontend, os testes de unidade cobrem o estado e a conversão do seletor, a ordem dos ícones e as colunas e ações das tabelas. As jornadas de navegador criam categoria, disciplina e etapa, enviam uma imagem própria, escolhem ícones pelo teclado, conferem os erros junto ao campo no computador e no celular e seguem a família da categoria até a disciplina e a etapa criadas com o vínculo preenchido.
 
 - [Regras e chaves](../../services/backend/tests/curriculum/)
 - [Migração e visões](../../services/backend/tests/database/curriculum/)
 - [Contratos HTTP](../../services/backend/tests/http/curriculum/)
 - [Seletor, ícone e formulário no frontend](../../services/frontend/tests/disciplines/)
 - [Jornadas editoriais no navegador](../../tests/suites/features/disciplines/editor/)
+- [Família e vínculo pré-preenchido no navegador](../../tests/suites/features/disciplines/curriculum/family.spec.ts)
 
 ## Seções ocultas
 
@@ -297,11 +338,19 @@ O administrador escolhe quais seções do site ficam visíveis aos estudantes: a
 
 `GET /api/sections` responde sem sessão para que a navegação conheça as seções disponíveis antes do login. A gestão fica em `GET` e `PATCH /api/admin/sections`, fora do documento OpenAPI distribuído.
 
-Verificação direcionada. Os testes internos cobrem a validação da alteração, as seções donas de cada caminho, a abertura para a equipe, a aferição compartilhada, a migração e o 404 documentado no OpenAPI. A suíte HTTP oculta e reabre seções como estudante, editor e administrador, nos modos restrito e aberto, e confere a busca, os totais, o painel e o histórico.
+Na área editorial, **Seções do site** (`/admin/secoes`) mostra uma chave por seção, na ordem das chaves, com o nome e o que a seção reúne. **Salvar seções** envia só as seções alteradas, **Desfazer alterações** volta ao estado salvo e a linha de situação conta as seções visíveis. Quando a gravação recebe `409 CONFLICT`, a página recarrega o estado atual e avisa que outra pessoa mudou as seções. No histórico, as entradas aparecem como **Ocultação** e **Exibição** do tipo **Seção do site**, com o nome da seção.
+
+- [Página das seções do site](../../services/frontend/src/features/editor/visibility/panel.tsx)
+- [Leitura e gravação das seções no frontend](../../services/frontend/src/features/editor/visibility/model.ts)
+- [Rótulos do histórico](../../services/frontend/src/features/editor/history/terms.ts)
+
+Verificação direcionada. Os testes internos cobrem a validação da alteração, as seções donas de cada caminho, a abertura para a equipe, a aferição compartilhada, a migração e o 404 documentado no OpenAPI. A suíte HTTP oculta e reabre seções como estudante, editor e administrador, nos modos restrito e aberto, e confere a busca, os totais, o painel e o histórico. No frontend, o teste de unidade confere o envio só das chaves alteradas e a leitura sem valores inválidos, e a jornada da equipe oculta uma seção, confere o histórico e recarrega as chaves num conflito.
 
 - [Testes internos das seções](../../services/backend/tests/sections/)
 - [Regra de cargo da equipe](../../services/backend/tests/account/staff.rs)
 - [Contratos HTTP das seções](../../services/backend/tests/http/sections/)
+- [Gravação parcial das seções no frontend](../../services/frontend/tests/admin/sections.test.ts)
+- [Seções do site no navegador](../../tests/suites/features/entry/team/sections.spec.ts)
 
 ## Saúde e observabilidade opcional
 

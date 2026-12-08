@@ -75,6 +75,12 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ## [tests/](../../services/frontend/tests/)
 
 
+### [tests/admin/](../../services/frontend/tests/admin/)
+
+- [menu.test.ts](../../services/frontend/tests/admin/menu.test.ts) — Confere os grupos do menu da área editorial com o cargo desconhecido, para editores e para a conta de estudante da equipe, a ausência do menu sem sessão editorial e o menu da conta, que só recebe os grupos da equipe para editores e administradores.
+- [receipt.test.ts](../../services/frontend/tests/admin/receipt.test.ts) — Soma os volumes no recibo da importação, lista uma vez cada categoria provisória, nomeia as coleções em português, omite as contagens zeradas e leva à categoria criada.
+- [sections.test.ts](../../services/frontend/tests/admin/sections.test.ts) — Confere que a gravação das seções do site envia só as chaves alteradas e que a leitura descarta chaves desconhecidas e valores inválidos.
+
 ### [tests/assets/](../../services/frontend/tests/assets/)
 
 - [cache.test.ts](../../services/frontend/tests/assets/cache.test.ts) — Garante a separação por origem e a recuperação de variantes corrompidas mesmo sem rede.
@@ -94,15 +100,15 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/disciplines/](../../services/frontend/tests/disciplines/)
 
 - [emblem.test.ts](../../services/frontend/tests/disciplines/emblem.test.ts) — Confere a ordem do ícone da disciplina, do ícone da categoria e do ícone neutro, o descarte de formatos inesperados, o objeto 3D nomeado ou decorativo, a imagem própria com a chave codificada e as ilhas das listagens sem hidratação.
-- [form.test.ts](../../services/frontend/tests/disciplines/form.test.ts) — Confere as coleções de estrutura, as listas obrigatórias de categoria e disciplina, as etapas da aula com o nome da disciplina, o identificador da categoria somente para leitura, o erro junto ao campo, a descrição em texto simples, a localização das mensagens da API e as contagens das listagens.
+- [form.test.ts](../../services/frontend/tests/disciplines/form.test.ts) — Confere as coleções de estrutura, as listas obrigatórias de categoria e disciplina, as etapas da aula com o nome da disciplina, o identificador da categoria somente para leitura, o erro junto ao campo, a descrição em texto simples, a localização das mensagens da API, as colunas das listagens, com as contagens que levam à família do registro, e as ações que criam a disciplina ou a etapa com o vínculo preenchido.
 - [picker.test.ts](../../services/frontend/tests/disciplines/picker.test.ts) — Confere o estado inicial do seletor de ícone, a gravação sem alterações, a troca que envia o novo campo e anula o outro, a imagem própria que exige envio, a prévia conservada, as regras do arquivo e as opções renderizadas.
 
 ### [tests/editor/](../../services/frontend/tests/editor/)
 
-- [archive.test.ts](../../services/frontend/tests/editor/archive.test.ts) — Verifica a importação de acervos legados com os nomes publicados e a rejeição de seções incompatíveis antes de iniciar o envio.
+- [archive.test.ts](../../services/frontend/tests/editor/archive.test.ts) — Verifica a importação de acervos legados com os nomes publicados e a rejeição de seções incompatíveis e de nomes que escapam do pacote antes de iniciar o envio.
 - [import.test.ts](../../services/frontend/tests/editor/import.test.ts) — Interrompe a importação de um ZIP numerado e confere que a retomada reenvia apenas o volume pendente e os seguintes.
-- [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas e que apagar a data de publicação gera um valor nulo explícito.
-- [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais usadas pelas operações de escrita do painel e a recusa de redirecionamento na requisição.
+- [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas, que apagar a data de publicação gera um valor nulo explícito, que o gabarito e o formato importados continuam selecionados, que a revisão do texto mantém a ordem e os vínculos das alternativas e que os tipos dos campos preservam o contrato dos valores.
+- [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais e a recusa de redirecionamento das gravações editoriais, o aviso em português das falhas sem JSON, o HTML de um registro novo com a coleção marcada no menu, a seção **Identificação** e **Criar registro**, a busca de arquivos, a abertura da questão pelo caminho ou pelo parâmetro histórico e as rotas inválidas ou sem permissão.
 
 ### [tests/filters/](../../services/frontend/tests/filters/)
 
@@ -154,7 +160,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/search/](../../services/frontend/tests/search/)
 
-- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título e a apresentação de créditos e fórmulas dentro do link de uma questão.
+- [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título, o crédito da prova e o número da questão como partes separadas do contexto, as fórmulas dentro do link da questão e o enunciado preservado depois de uma citação ou com reticências.
 
 ### [tests/settings/](../../services/frontend/tests/settings/)
 
