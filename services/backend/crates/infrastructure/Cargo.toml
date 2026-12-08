@@ -1,0 +1,25 @@
+[package]
+name = "atlas-infrastructure"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aes-gcm.workspace = true
+atlas-interface.workspace = true
+axum.workspace = true
+base64.workspace = true
+getrandom.workspace = true
+hex.workspace = true
+serde.workspace = true
+serde-wasm-bindgen.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+subtle.workspace = true
+worker.workspace = true
+
+[target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
+rusqlite.workspace = true
+
+[lints]
+workspace = true

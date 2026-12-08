@@ -96,36 +96,81 @@ dependencies = [
 ]
 
 [[package]]
-name = "atlas-api"
+name = "atlas-application"
+version = "1.0.0"
+dependencies = [
+ "atlas-functionality",
+ "atlas-infrastructure",
+ "atlas-interface",
+ "axum",
+ "base64 0.22.1",
+ "jsonschema",
+ "serde_json",
+ "sha2 0.10.9",
+ "tower",
+ "ureq",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "worker",
+]
+
+[[package]]
+name = "atlas-functionality"
 version = "1.0.0"
 dependencies = [
  "aes-gcm",
  "argon2",
+ "atlas-infrastructure",
+ "atlas-interface",
  "axum",
  "base64 0.22.1",
  "ciborium",
  "ed25519-dalek",
  "flate2",
+ "hex",
+ "passkey-auth",
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tar",
+ "time",
+ "totp-rs",
+ "unicode-normalization",
+ "url",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "worker",
+]
+
+[[package]]
+name = "atlas-infrastructure"
+version = "1.0.0"
+dependencies = [
+ "aes-gcm",
+ "atlas-interface",
+ "axum",
+ "base64 0.22.1",
  "getrandom 0.4.3",
  "hex",
- "jsonschema",
- "passkey-auth",
  "rusqlite",
  "serde",
  "serde-wasm-bindgen",
  "serde_json",
  "sha2 0.10.9",
  "subtle",
- "tar",
- "time",
- "totp-rs",
- "tower",
- "unicode-normalization",
- "ureq",
+ "worker",
+]
+
+[[package]]
+name = "atlas-interface"
+version = "1.0.0"
+dependencies = [
+ "axum",
+ "serde",
+ "serde_json",
  "url",
  "utoipa",
- "wasm-bindgen",
- "wasm-bindgen-futures",
  "web-sys",
  "worker",
 ]

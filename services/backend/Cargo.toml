@@ -1,63 +1,52 @@
-[package]
-name = "atlas-api"
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
 version = "1.0.0"
 edition = "2024"
-build = "src/contracts/generator/mod.rs"
 license = "MIT"
 
-[lib]
-crate-type = ["cdylib", "rlib"]
-
-[[test]]
-name = "catalog"
-path = "tests/catalog/mod.rs"
-
-[[test]]
-name = "database"
-path = "tests/database/mod.rs"
-
-[[test]]
-name = "http"
-path = "tests/http/mod.rs"
-test = false
-
-[dependencies]
+[workspace.dependencies]
+atlas-functionality = { path = "crates/functionality" }
+atlas-infrastructure = { path = "crates/infrastructure" }
+atlas-interface = { path = "crates/interface" }
 aes-gcm = { version = "0.10.3", default-features = false, features = ["aes", "alloc"] }
 argon2 = "0.5"
+axum = { version = "0.8", default-features = false, features = ["json", "original-uri"] }
 base64 = "0.22"
 flate2 = "1"
 getrandom = { version = "0.4", features = ["wasm_js"] }
 hex = "0.4"
+passkey-auth = { version = "0.3.2", features = ["pqc"] }
 serde = { version = "1", features = ["derive"] }
-subtle = "2"
-tar = { version = "0.4", default-features = false }
-time = { version = "0.3", features = ["parsing", "formatting"] }
-axum = { version = "0.8", default-features = false, features = ["json", "original-uri"] }
 serde-wasm-bindgen = "0.6"
 serde_json = { version = "1", features = ["float_roundtrip"] }
 sha2 = "0.10"
+subtle = "2"
+tar = { version = "0.4", default-features = false }
+time = { version = "0.3", features = ["parsing", "formatting"] }
 totp-rs = { version = "6", default-features = false, features = ["alloc", "zeroize"] }
 tower = { version = "0.5", default-features = false, features = ["util"] }
 unicode-normalization = "0.1"
 url = "2"
-worker = { version = "0.9", features = ["http", "axum", "d1"] }
-web-sys = { version = "0.3", features = ["Crypto", "WorkerGlobalScope"] }
-passkey-auth = { version = "0.3.2", features = ["pqc"] }
-
-[build-dependencies]
-serde_json = "1"
 utoipa = "6.0.0"
-
-[target.'cfg(target_arch = "wasm32")'.dependencies]
 wasm-bindgen = "0.2"
 wasm-bindgen-futures = "0.4"
-
-[target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
+web-sys = { version = "0.3", features = ["Crypto", "WorkerGlobalScope"] }
+worker = { version = "0.9", features = ["http", "axum", "d1"] }
 ciborium = "0.2"
 ed25519-dalek = "3"
 jsonschema = { version = "0.64.1", default-features = false }
 rusqlite = { version = "0.43", features = ["bundled"] }
 ureq = { version = "3.5", default-features = false }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
 
 [profile.release]
 lto = true

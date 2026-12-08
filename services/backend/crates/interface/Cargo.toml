@@ -1,0 +1,21 @@
+[package]
+name = "atlas-interface"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "src/contracts/generator/mod.rs"
+
+[dependencies]
+axum.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+url.workspace = true
+web-sys.workspace = true
+worker.workspace = true
+
+[build-dependencies]
+serde_json = "1"
+utoipa.workspace = true
+
+[lints]
+workspace = true

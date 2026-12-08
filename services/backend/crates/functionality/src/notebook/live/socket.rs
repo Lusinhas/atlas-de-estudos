@@ -1,0 +1,59 @@
+use axum::{
+    extract::{Request, State},
+    response::Response,
+};
+use worker::Env;
+
+use super::message::Peer;
+use crate::accounts::{account::access::origin, student::session::Identity};
+use crate::notebook::sync::{account, claim, confirm};
+use atlas_infrastructure::data::store::Db;
+use atlas_interface::{
+    request::{header, queries},
+    response::{Failure, Result},
+};
+
+#[worker::send]
+pub(super) async fn connect(State(env): State<Env>, req: Request) -> Result<Response> {
+    let db = Db::open(&env)?;
+    let student = account(&db, &req, &env).await?;
+
+    admit(&req, &env, &student)?;
+    let peer = Peer {
+        client: super::client(req.uri())?.unwrap_or_default(),
+        session: super::tag(&student.token_hash),
+        expires: expiry(&student.expires_at)?,
+    };
+
+    let request = super::internal("connect", None, Some(&peer))?;
+    let response = super::room(&env, &student.id)?
+        .fetch_with_request(request)
+        .await?;
+
+    Ok(response.into())
+}
+
+fn admit(req: &Request, env: &Env, student: &Identity) -> Result<()> {
+    if !header(req.headers(), "upgrade").eq_ignore_ascii_case("websocket") {
+        return Err(Failure(
+            426,
+            "UPGRADE_REQUIRED",
+            "Abra esta conexão como WebSocket.",
+        ));
+    }
+
+    origin::require(req, env)?;
+    claim(req, student)?;
+    let expected = queries(req.uri(), "student");
+
+    confirm(expected.iter().map(String::as_bytes), &student.id)
+}
+
+fn expiry(expires_at: &str) -> Result<u64> {
+    let format = time::format_description::well_known::Rfc3339;
+    let moment = time::OffsetDateTime::parse(expires_at, &format)
+        .map_err(|_| Failure::input())?;
+
+    u64::try_from(moment.unix_timestamp_nanos() / 1_000_000)
+        .map_err(|_| Failure::input())
+}
