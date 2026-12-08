@@ -15,7 +15,7 @@ export function Resolution({
   formula: boolean;
 }) {
   return (
-    <Reveal open="Ver resolução e resposta" close="Recolher resolução">
+    <Reveal open="Ver resolução e resposta" close="Recolher resolução" icon="lesson">
       <div className="st-reasoning">
         <ol className="st-steps">
           {keyed(example.steps).map(({ key, value }) => (
@@ -32,7 +32,8 @@ export function Resolution({
         ))}
         <div className="st-answer">
           <h3 className="st-label">
-            <Icon name="correct" size={16} /> Resposta
+            <Icon name="correct" size={16} />
+            Resposta
           </h3>
           <RichText value={example.answer} />
         </div>

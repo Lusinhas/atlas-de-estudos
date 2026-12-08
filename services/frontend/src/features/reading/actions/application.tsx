@@ -1,5 +1,5 @@
+import { Box } from "~/features/reading/boxes";
 import type { Study } from "~/features/reading/publication";
-import { Data } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
 
 interface Props {
@@ -13,27 +13,33 @@ export function Application({ question }: Props) {
     ["Fase", question.phase ?? ""],
     ["Questão", question.number != null ? String(question.number) : ""],
   ];
+  const facts = items.filter(([, value]) => value);
+  const action = (
+    <a className="button" href={`/questoes/${question.questionId}`}>
+      Resolver questão
+      <Icon name="arrow" size={16} />
+    </a>
+  );
 
   return (
-    <section
-      className="st-panel st-application"
+    <Box
       id="questoes-da-unidade"
-      aria-labelledby="titulo-aplicacao"
+      title="Aplique na prova"
+      icon="question"
+      className="st-application"
+      foot={action}
     >
-      <header className="st-head">
-        <h2 id="titulo-aplicacao">
-          <Icon name="question" size={16} />
-          Aplique na prova
-        </h2>
-        <Data items={items.filter(([, value]) => value)} />
-      </header>
-      <div className="st-reference">
-        <p>{question.title}</p>
-        <a className="button" href={`/questoes/${question.questionId}`}>
-          Resolver questão
-          <Icon name="arrow" size={16} />
-        </a>
-      </div>
-    </section>
+      <p className="st-application-title">{question.title}</p>
+      {facts.length > 0 && (
+        <dl className="facts">
+          {facts.map(([term, value]) => (
+            <div key={term}>
+              <dt>{term}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </Box>
   );
 }

@@ -3,51 +3,85 @@
   font-family: var(--font-text);
 }
 
-.st-reader .rich {
-  max-width: var(--measure);
-}
-
-.st-readerhead {
-  min-width: 0;
-}
-
-.st-readerhead .eyebrow a {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 0.24em;
-}
-
-.st-readerhead .eyebrow a:hover {
-  color: var(--text);
-  text-decoration-color: currentColor;
-}
-
 .st-reading {
   container: reader-column / inline-size;
-  min-width: 0;
-}
-
-.st-reading > * {
+  gap: var(--gap-box);
   min-width: 0;
 }
 
 .st-pages {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-8);
+  gap: var(--gap-box);
 }
 
 .st-pages [id] {
-  scroll-margin-top: calc(var(--sticky-top) + var(--space-16));
+  scroll-margin-top: var(--space-2);
+}
+
+.st-anchor {
+  display: block;
+  height: 0;
+}
+
+.st-box > .sheet-head > .st-box-title {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.st-box-title > .icon {
+  flex: none;
+  color: var(--area);
+}
+
+.st-box-title > .sheet-number {
+  flex: none;
+}
+
+.st-box-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.st-box > .sheet-head > .sheet-label {
+  flex: none;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-box-sub {
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+.st-box-foot {
+  justify-content: flex-end;
+}
+
+.st-box-foot > :first-child:not(:only-child) {
+  margin-inline-end: auto;
+}
+
+.st-box-foot > .hint {
+  flex: 1 1 14rem;
+  max-width: 48ch;
+}
+
+.st-remark {
+  max-width: 60ch;
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  line-height: 1.55;
 }
 
 .st-rail {
   position: sticky;
   top: calc(var(--sticky-top) - var(--space-3));
-  display: grid;
-  align-content: start;
-  gap: var(--space-4);
   max-height: calc(100dvh - var(--sticky-top));
   margin: calc(-1 * var(--space-3));
   padding: var(--space-3);
@@ -60,8 +94,19 @@
   .st-rail {
     position: static;
     max-height: none;
-    margin: var(--space-6) 0 0;
+    margin: 0;
     padding: 0;
     overflow: visible;
+  }
+}
+
+@container reader-column (max-width: 34rem) {
+  .st-box-foot > :first-child:not(:only-child) {
+    margin-inline-end: 0;
+  }
+
+  .st-box-foot > .button,
+  .st-box-foot > .hint {
+    flex: 1 1 100%;
   }
 }

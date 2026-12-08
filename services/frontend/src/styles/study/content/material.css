@@ -1,18 +1,11 @@
-.st-reader .rich :is(.st-material-note, .st-material-recap) {
+.st-reader .rich .st-material-note,
+.st-reader .rich .st-material-recap {
   overflow: hidden;
   padding: 0;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
   color: var(--text-read);
-}
-
-.st-reader .rich .st-material-note {
-  border-inline-start: 3px solid var(--info);
-}
-
-.st-reader .rich .st-material-note[data-example] {
-  border-inline-start-color: var(--area);
 }
 
 .st-material-note > strong,
@@ -33,7 +26,8 @@
   color: var(--area);
 }
 
-.st-reader .rich :is(.st-material-note, .st-material-recap) > :not(:first-child) {
+.st-reader .rich .st-material-note > :not(:first-child),
+.st-reader .rich .st-material-recap > :not(:first-child) {
   margin: 0;
   padding: var(--space-2) var(--space-4) var(--space-3);
 }

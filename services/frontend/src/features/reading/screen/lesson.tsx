@@ -1,11 +1,12 @@
-import { Exercises, type Progress } from "~/features/reading/actions";
+import { Exercises } from "~/features/reading/actions";
 import { Examples } from "~/features/reading/content";
-import type { Mode } from "~/features/reading/layout";
+import type { Mode } from "~/features/reading/modes";
 import { Circuit, Interest } from "~/features/reading/pilots";
+import type { Progress } from "~/features/reading/progress";
 import type { Reading } from "~/features/reading/publication";
+import { Quick } from "~/features/reading/quick";
 import { Theory } from "~/features/reading/sections";
 import type { Reader } from "~/features/reading/verification";
-import { Quick } from "./quick";
 
 interface LessonProps {
   mode: Mode;

@@ -1,9 +1,3 @@
-@media (min-width: 961px) {
-  .st-contents-trigger {
-    display: none;
-  }
-}
-
 @media (max-width: 960px) {
   .st-outline {
     display: none;

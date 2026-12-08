@@ -1,5 +1,5 @@
+import { Box } from "~/features/reading/boxes";
 import { cite } from "~/features/reading/margin";
-import { Panel } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { Icon } from "~/ui/elements";
 
@@ -15,7 +15,7 @@ export function Sources({ data }: { data: Reading }) {
 
   return (
     works.size > 0 && (
-      <Panel title="Fontes da aula" icon="book" id={sourceAnchor(data)}>
+      <Box id={sourceAnchor(data)} title="Fontes da aula" icon="book">
         <ul className="st-bibliography">
           {Array.from(works, ([key, work]) => (
             <li key={key}>
@@ -35,7 +35,7 @@ export function Sources({ data }: { data: Reading }) {
             </li>
           ))}
         </ul>
-      </Panel>
+      </Box>
     )
   );
 }

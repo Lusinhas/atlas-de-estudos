@@ -18,7 +18,6 @@ export function UnitIntroduction({ unit, lesson, base }: Props) {
   const links = entries
     .map((entry) => unitLink(entry, lesson))
     .filter((item): item is Target => item !== null);
-  const fold = <Icon name="down" size={16} />;
 
   if (!unit.opening?.length && !links.length) {
     return null;
@@ -31,7 +30,11 @@ export function UnitIntroduction({ unit, lesson, base }: Props) {
           label="Introdução à unidade"
           title={unit.title}
           icon="lesson"
-          end={<span className="st-fold">{fold}</span>}
+          end={
+            <span className="st-fold">
+              <Icon name="down" size={16} />
+            </span>
+          }
         />
       </PanelSummary>
       <div className="disclosure-content">

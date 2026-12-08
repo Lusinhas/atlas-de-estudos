@@ -1,8 +1,7 @@
-import type { ReactNode } from "react";
+import { Box } from "~/features/reading/boxes";
 import type { Study } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { Icon } from "~/ui/elements";
 
 export function Formulas({ study }: { study: Study }) {
   const guide = study.formulaGuide;
@@ -11,15 +10,25 @@ export function Formulas({ study }: { study: Study }) {
   return (
     <>
       {relation && (
-        <Sheet id="relacao-da-aula" title="Leia a relação">
+        <Box
+          id="relacao-da-aula"
+          title="Leia a relação"
+          icon="exam"
+          className="st-formulas"
+        >
           <RichText value={[{ type: "formula", tex: relation.tex, display: true }]} />
           <p>{relation.spoken}</p>
           <RichText value={relation.interpretation} />
           <Terms pairs={relation.terms} />
-        </Sheet>
+        </Box>
       )}
       {guide && (
-        <Sheet id="formulas-da-aula" title="Fórmulas da aula">
+        <Box
+          id="formulas-da-aula"
+          title="Fórmulas da aula"
+          icon="exam"
+          className="st-formulas"
+        >
           <RichText value={guide.idea} />
           <div className="st-equations">
             <RichText value={guide.notes?.join("\n\n")} />
@@ -29,31 +38,9 @@ export function Formulas({ study }: { study: Study }) {
           </div>
           <h3 className="st-label">Símbolos da fórmula</h3>
           <Terms pairs={guide.symbols} symbols />
-        </Sheet>
+        </Box>
       )}
     </>
-  );
-}
-
-function Sheet({
-  id,
-  title,
-  children,
-}: {
-  id: string;
-  title: string;
-  children: ReactNode;
-}) {
-  return (
-    <section id={id} className="st-panel st-paper">
-      <header className="st-head">
-        <h2>
-          <Icon name="exam" size={16} />
-          {title}
-        </h2>
-      </header>
-      <div className="st-formulas-body">{children}</div>
-    </section>
   );
 }
 

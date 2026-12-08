@@ -1,0 +1,35 @@
+.st-flow a[aria-current] {
+  color: var(--choice-ink);
+}
+
+.st-flow ol:not([data-ink]) a[aria-current] {
+  background: var(--choice);
+  box-shadow: inset 0 0 0 1px var(--choice-line);
+}
+
+.st-flow ol[data-ink] a[aria-current]:hover {
+  background: transparent;
+}
+
+.st-flow ol[data-ink]::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  width: var(--ink-w);
+  height: var(--ink-h);
+  border-radius: var(--radius-m);
+  background: var(--choice);
+  box-shadow:
+    inset 0 0 0 1px var(--choice-line),
+    var(--depth-key);
+  translate: var(--ink-x) var(--ink-y);
+}
+
+.st-flow ol[data-ink="ready"]::before {
+  transition:
+    translate var(--duration-slow) var(--ease-snap),
+    width var(--duration-slow) var(--ease-snap),
+    height var(--duration-slow) var(--ease-snap);
+}

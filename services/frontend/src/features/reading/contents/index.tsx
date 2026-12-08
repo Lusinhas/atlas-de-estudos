@@ -1,25 +1,29 @@
-import { useId, useMemo } from "react";
-import type { Mode } from "~/features/reading/modes";
-import type { Reading } from "~/features/reading/publication";
+import { useContext, useId, useMemo } from "react";
+import { Box, NumberContext } from "~/features/reading/boxes";
 import { Icon } from "~/ui/elements";
-import { type Entry, entries } from "./entries";
+import type { Entry } from "./entries";
 import { usePosition } from "./position";
+import { useCurrent } from "./spy";
+
+export { type Entry, entries } from "./entries";
 
 interface Props {
-  data: Reading;
-  mode: Mode;
+  links: Entry[];
   strategy?: boolean;
 }
 
-export function Contents({ data, mode, strategy }: Props) {
-  const links = useMemo(() => entries(data, mode), [data, mode]);
+interface ItemsProps {
+  links: Entry[];
+  pick?: () => void;
+}
+
+export function Contents({ links, strategy }: Props) {
   const label = `Sumário da ${strategy ? "estratégia" : "aula"}`;
 
   return links.length > 1 ? <ContentsMenu links={links} label={label} /> : null;
 }
 
-export function Outline({ data, mode, strategy }: Props) {
-  const links = useMemo(() => entries(data, mode), [data, mode]);
+export function Outline({ links, strategy }: Props) {
   const title = `Nesta ${strategy ? "estratégia" : "aula"}`;
 
   if (links.length < 2) {
@@ -27,12 +31,9 @@ export function Outline({ data, mode, strategy }: Props) {
   }
 
   return (
-    <nav className="st-panel st-outline" aria-label={title}>
-      <header className="st-bar">
-        <h2>{title}</h2>
-      </header>
+    <Box tag="nav" title={title} className="st-outline" bare>
       <Items links={links} />
-    </nav>
+    </Box>
   );
 }
 
@@ -44,7 +45,7 @@ function ContentsMenu({ links, label }: { links: Entry[]; label: string }) {
     <>
       <button
         type="button"
-        className="button quiet small st-contents-trigger"
+        className="button small st-tool st-contents-trigger"
         ref={trigger}
         popoverTarget={id}
       >
@@ -58,14 +59,25 @@ function ContentsMenu({ links, label }: { links: Entry[]; label: string }) {
   );
 }
 
-function Items({ links, pick }: { links: Entry[]; pick?: () => void }) {
+function Items({ links, pick }: ItemsProps) {
+  const numbers = useContext(NumberContext);
+  const ids = useMemo(() => links.map((link) => link.id), [links]);
+  const current = useCurrent(ids);
+
   return (
-    <ol>
-      {links.map(({ id: anchor, title, level }, i) => (
-        <li key={anchor} data-depth={level}>
-          <a href={`#${anchor}`} onClick={pick} data-invert="">
-            <small aria-hidden="true">{String(i + 1).padStart(2, "0")}</small>
-            <span>{title}</span>
+    <ol className="st-outline-list">
+      {links.map(({ id, title, depth }) => (
+        <li key={id} data-depth={depth}>
+          <a
+            href={`#${id}`}
+            onClick={pick}
+            data-invert=""
+            aria-current={current === id ? "location" : undefined}
+          >
+            <span className="st-outline-number" aria-hidden="true">
+              {numbers.get(id)}
+            </span>
+            <span className="st-outline-title">{title}</span>
           </a>
         </li>
       ))}

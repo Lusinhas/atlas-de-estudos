@@ -2,6 +2,7 @@ import { useEffect, useId, useState } from "react";
 import { scoped } from "~/features/identity/session/scope";
 import { Icon } from "~/ui/elements";
 import { swapView } from "~/ui/motion";
+import { Tip } from "./tip";
 
 interface Props {
   size: number;
@@ -18,13 +19,15 @@ export function Sizes({ size, setSize }: Props) {
     <>
       <button
         type="button"
-        className="button quiet small st-size-trigger"
+        className="button small st-tool st-size-trigger"
         popoverTarget={id}
         aria-label="Tamanho do texto"
-        title="Tamanho do texto"
       >
-        <span aria-hidden="true">Aa</span>
+        <span className="st-size-glyph" aria-hidden="true">
+          Aa
+        </span>
         <Icon name="down" size={16} />
+        <Tip text="Tamanho do texto" />
       </button>
       <div id={id} popover="auto" className="menu st-size-menu">
         <fieldset className="st-sizes" aria-label="Tamanho do texto">

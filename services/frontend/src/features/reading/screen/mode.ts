@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { type Mode, modeLink } from "~/features/reading/layout";
+import { type Mode, modeLink } from "~/features/reading/modes";
 import { motionDuration, motionEasing } from "~/ui/interaction";
 
 export type Change = (next: Mode, anchor?: string) => void;
