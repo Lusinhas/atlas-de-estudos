@@ -11,16 +11,16 @@
   max-width: 100%;
 }
 
-.filters-chips .chip > span {
-  font-weight: 400;
-}
-
-.filters-chips .chip > strong {
+.filters-chip-text {
   min-width: 0;
   overflow: hidden;
+  font-weight: 400;
+  text-overflow: ellipsis;
+}
+
+.filters-chip-text > strong {
   color: var(--text);
   font-weight: var(--weight-strong);
-  text-overflow: ellipsis;
 }
 
 .filters-chips .filters-reset {

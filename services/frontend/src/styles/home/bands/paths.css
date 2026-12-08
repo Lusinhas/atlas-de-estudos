@@ -43,16 +43,6 @@
   box-shadow: var(--depth-key-pressed);
 }
 
-.band-object {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  aspect-ratio: 1;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-m);
-  background: var(--sunken);
-}
-
 .path-card > .icon {
   color: var(--text-faint);
   transition:

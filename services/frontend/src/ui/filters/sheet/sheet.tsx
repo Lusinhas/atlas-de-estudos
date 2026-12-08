@@ -65,15 +65,21 @@ export function FilterSheet(props: SheetProps) {
 }
 
 export function SheetOpener({ id, count }: { id: string; count: number }) {
+  const label = count > 0 ? `Filtros (${count})` : "Filtros";
+
   return (
     <button
       type="button"
       className="button filters-sheet-open"
       popoverTarget={sheetId(id)}
+      aria-label={label}
       data-filter-key="sheet"
     >
       <Icon name="filter" size={16} />
-      {count > 0 ? `Filtros (${count})` : "Filtros"}
+      <span className="filters-sheet-text">
+        <span className="filters-sheet-label">Filtros</span>
+        {count > 0 && <span className="filters-sheet-count">{count}</span>}
+      </span>
     </button>
   );
 }

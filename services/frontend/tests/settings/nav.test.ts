@@ -55,3 +55,17 @@ test("desenha a volta ao Atlas, o contexto, os grupos e a busca só depois do sc
   expect(html).toMatch(/href="\/conta\/seguranca"[^>]*aria-current="page"/);
   expect(html).not.toMatch(/href="\/conta"[^>]*aria-current/);
 });
+
+test("usa o texto de apoio do menu na busca, com Buscar configurações por padrão", () => {
+  const notebook = { ...menu, placeholder: "Buscar no caderno" };
+  const own = renderToStaticMarkup(
+    createElement(SettingsNav, { menu: notebook, path: "/conta" }),
+  );
+  const plain = renderToStaticMarkup(
+    createElement(SettingsNav, { menu, path: "/conta" }),
+  );
+
+  expect(own).toContain('placeholder="Buscar no caderno"');
+  expect(own).toContain('<span class="visually-hidden">Buscar no caderno</span>');
+  expect(plain).toContain('placeholder="Buscar configurações"');
+});

@@ -39,8 +39,8 @@
 }
 
 .settings-section + .settings-section {
-  margin-top: var(--gap-page);
-  padding-top: var(--gap-page);
+  margin-top: var(--gap-box);
+  padding-top: var(--gap-box);
   border-top: 1px solid var(--line);
 }
 
