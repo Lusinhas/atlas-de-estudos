@@ -11,6 +11,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 | Trabalhar no caderno ou nas atividades | Use `notebook/public/` para revisões e pacotes offline, `notebook/sync/` para as rotas do caderno da conta e a conferência da conta esperada pela aba, `notebook/records/` para validação, cifra, cota e SQL dos registros e `notebook/live/` para a sala em tempo real. `practice/` guarda versões e respostas de aferições e simulados. |
 | Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. A pergunta rápida da aula fica em `editor/lesson/`, que também valida o documento de estudo importado. As regras de categorias, disciplinas e etapas ficam em `editor/curriculum/`, os ícones em `editor/icon/` e as guardas de vínculo em `editor/relations/`. |
 | Ocultar ou reabrir uma seção do site | A chave e o caminho de cada leitura pública ficam em `sections/section.rs`, a camada que responde `SECTION_HIDDEN` em `sections/guard.rs`, a tabela `site_sections` em `migrations/0124_sections.sql` e as rotas `/api/sections` e `/api/admin/sections` em `sections/http.rs`. A busca, o inventário e o painel leem a visibilidade em `library/`. |
+| Trocar o nome ou o ícone do site | A linha única e a versão ficam em `site/identity/`, a validação do pedido e o plano de mudanças em `site/change/`, a leitura do arquivo enviado, o R2 e a rota pública do ícone em `site/icon/` e as tabelas em `migrations/0128_identity.sql`. O contrato público está em `contracts/site/`, e a camada de acesso ao acervo libera as duas leituras públicas em `student/policy/access.rs`. |
 | Alterar mídia ou transferência do acervo | Use `media/` para a entrega pública, `editor/media/` para o ciclo de vida dos objetos e `archive/` para o manifesto, o planejamento de volumes e a restauração. A execução de uma importação, com categorias provisórias e ícones, fica em `archive/intake/`. |
 | Conferir uma mudança | Use os testes de domínio para regras puras, os testes de banco para migrações e projeções SQL, e a suíte HTTP para percorrer Worker, transporte, armazenamento e autorização juntos. |
 
@@ -60,6 +61,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - [0125_notebook.sql](../../services/backend/migrations/0125_notebook.sql) — Cria `student_notebook` com conteúdo cifrado, versão, posição e exclusão por conta, os índices de cursor e de exclusões antigas e `student_notebook_usage` com a posição e os totais mantidos por gatilhos, tudo removido em cascata com a conta.
   - [0126_vault_removal.sql](../../services/backend/migrations/0126_vault_removal.sql) — Apaga de forma definitiva as tabelas `vaults`, `vault_devices` e `vault_records` e o índice `atlas_sync_sequence` da antiga sincronização por frase.
   - [0127_listing.sql](../../services/backend/migrations/0127_listing.sql) — Indexa as provas pelo ano e pelo título nos dois sentidos, cobrindo as colunas das facetas, e as propostas verificadas e os modelos para a ordem crescente e para a banca escrita, de modo que listas, facetas e o filtro `boards` não varrem as tabelas.
+  - [0128_identity.sql](../../services/backend/migrations/0128_identity.sql) — Cria `site_icons`, com a chave `<sha256>.<extensão>` conferida contra o tipo, o tamanho e o lado quadrado, e a linha única `site_identity`, com nome, nome curto, ícone protegido por `ON DELETE RESTRICT`, horário e autor da alteração, semeada com os valores padrão.
 
 </details>
 
@@ -95,7 +97,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/contracts/common/document/mod.rs) — Expõe a montagem do documento e os esquemas de campos reutilizáveis.
         - [contract.rs](../../services/backend/src/contracts/common/document/contract.rs) — Constrói info, componentes, segurança por cookie e itens da especificação usando os modelos do Utoipa.
         - [fields.rs](../../services/backend/src/contracts/common/document/fields.rs) — Cria referências locais, arrays tipados e objetos com campos obrigatórios.
-        - [operation.rs](../../services/backend/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada, dispensa a sessão em saúde e seções e documenta `SECTION_HIDDEN` no 404 das leituras de seções ocultáveis.
+        - [operation.rs](../../services/backend/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada, dispensa a sessão em saúde, seções e identidade do site e documenta `SECTION_HIDDEN` no 404 das leituras de seções ocultáveis.
       - `operations/`
         - [mod.rs](../../services/backend/src/contracts/common/operations/mod.rs) — Expõe os formatos compartilhados de requisição e parâmetros.
         - [parameters.rs](../../services/backend/src/contracts/common/operations/parameters.rs) — Define consulta, filtros, paginação e a ordem `sort` por ano das coleções.
@@ -123,6 +125,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [examples.rs](../../services/backend/src/contracts/reading/supplement/examples.rs) — Descreve os exemplos, o plano da unidade e os modelos de frações.
         - [guides.rs](../../services/backend/src/contracts/reading/supplement/guides.rs) — Define os guias, as fórmulas e as explicações de conceitos.
         - [summary.rs](../../services/backend/src/contracts/reading/supplement/summary.rs) — Compõe o documento que reúne os suplementos de uma aula, inclusive a pergunta rápida.
+    - `site/`
+      - [mod.rs](../../services/backend/src/contracts/site/mod.rs) — Registra as leituras públicas da identidade do site e compartilha a etiqueta, o formato da chave do ícone, o cabeçalho `If-None-Match` e os cabeçalhos de cache.
+      - [identity.rs](../../services/backend/src/contracts/site/identity.rs) — Publica `GET /api/site` sem sessão, com a resposta `304`, e os esquemas `Site` e `SiteIcon` com os limites do nome, do nome curto, do lado e da versão.
+      - [icon.rs](../../services/backend/src/contracts/site/icon.rs) — Publica `GET /api/site/icon/{key}` sem sessão, com o corpo PNG, WebP ou JPEG, a resposta `304` e o `404` das chaves desconhecidas.
     - `types/`
       - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro, do próprio documento OpenAPI, das categorias e das facetas.
       - [category.rs](../../services/backend/src/contracts/types/category.rs) — Define `Icon` com as 26 chaves predefinidas ou a imagem própria, o resumo `Category` e a faceta `AreaFacet` da biblioteca.
@@ -154,13 +160,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [route.rs](../../services/backend/src/transport/documentation/route.rs) — Entrega o JSON OpenAPI incorporado no Worker sem gerar ou buscar o documento a cada requisição.
     - `request/`
       - [body.rs](../../services/backend/src/transport/request/body.rs) — Lê campos, cabeçalhos, identificadores, parâmetros repetidos, JSON e multipart com validação e limites de tamanho.
-      - [mod.rs](../../services/backend/src/transport/request/mod.rs) — Expõe os validadores de requisição e separa o tratamento de corpo dos parâmetros de consulta.
+      - [condition.rs](../../services/backend/src/transport/request/condition.rs) — Compara `If-None-Match` com a ETag, aceitando listas, `*` e a forma fraca, para responder `304` às revalidações.
+      - [mod.rs](../../services/backend/src/transport/request/mod.rs) — Expõe os validadores de requisição e separa o tratamento de corpo, das requisições condicionais e dos parâmetros de consulta.
       - [params.rs](../../services/backend/src/transport/request/params.rs) — Interpreta filtros repetidos e listas, valida inteiros e aplica a paginação pública.
     - `response/`
       - [envelope.rs](../../services/backend/src/transport/response/envelope.rs) — Padroniza respostas de falha, identifica a requisição e aplica cabeçalhos de cache e tipo de conteúdo.
       - [error.rs](../../services/backend/src/transport/response/error.rs) — Converte falhas de leitura, material ausente ou em conferência em respostas HTTP públicas.
       - [mod.rs](../../services/backend/src/transport/response/mod.rs) — Disponibiliza o middleware, o envelope comum e os tipos de erro para rotas de leitura e gravação.
-      - [status.rs](../../services/backend/src/transport/response/status.rs) — Define falhas de sessão, entrada, conflito e tamanho e monta respostas JSON das mutações.
+      - [status.rs](../../services/backend/src/transport/response/status.rs) — Define falhas de sessão, entrada, inclusive a recusa `INVALID_INPUT` com mensagem própria, conflito e tamanho e monta respostas JSON das mutações.
 
 </details>
 
@@ -254,7 +261,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `media/`
         - [cleanup.rs](../../services/backend/src/features/editor/media/cleanup.rs) — Identifica estágios vencidos, verifica referências ao objeto e remove do R2 apenas localizações abandonadas.
         - [journal.rs](../../services/backend/src/features/editor/media/journal.rs) — Reserva chaves físicas provisórias e marca ativos retirados para a coleta posterior, com a busca de referências dividida dentro do limite de termos do D1.
-        - [mod.rs](../../services/backend/src/features/editor/media/mod.rs) — Reúne envio, reserva, retirada e limpeza de mídia e compartilha a validação de chave com a importação.
+        - [mod.rs](../../services/backend/src/features/editor/media/mod.rs) — Reúne envio, reserva, retirada e limpeza de mídia, compartilha a validação de chave com a importação e o reconhecimento do formato da imagem com o ícone do site.
         - [source.rs](../../services/backend/src/features/editor/media/source.rs) — Valida chaves públicas de mídia e identifica formatos de imagem pelos bytes enviados.
         - [upload.rs](../../services/backend/src/features/editor/media/upload.rs) — Recebe imagem com sessão e CSRF, escreve bytes no R2 e publica o registro no D1 com auditoria.
       - `mutation/`
@@ -286,8 +293,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [read.rs](../../services/backend/src/features/enrollment/admin/read.rs) — Lista contas e projeta os campos administrativos sem credenciais.
         - [roles.rs](../../services/backend/src/features/enrollment/admin/roles.rs) — Valida cargos e alterações parciais nas contas geridas pelo administrador.
       - `delivery/`
-        - [email.rs](../../services/backend/src/features/enrollment/delivery/email.rs) — Valida remetente e domínio e envia links de confirmação e recuperação pelo binding de e-mail do Worker.
-        - [mod.rs](../../services/backend/src/features/enrollment/delivery/mod.rs) — Bloqueia a criação se a política exigir confirmação e faltar configuração. Falhas de entrega preservam a conta pendente para reenvio.
+        - [email.rs](../../services/backend/src/features/enrollment/delivery/email.rs) — Valida remetente e domínio e envia links de confirmação e recuperação pelo binding de e-mail do Worker, com o nome curto do site no assunto.
+        - [mod.rs](../../services/backend/src/features/enrollment/delivery/mod.rs) — Bloqueia a criação se a política exigir confirmação e faltar configuração. Falhas de entrega preservam a conta pendente para reenvio. Lê o nome curto do site para o assunto da confirmação.
         - [settings.rs](../../services/backend/src/features/enrollment/delivery/settings.rs) — Confere o endereço do remetente e a origem HTTPS usada pelos links de confirmação e recuperação.
         - [token.rs](../../services/backend/src/features/enrollment/delivery/token.rs) — Emite códigos aleatórios, conserva apenas o hash e confere permissões antes de preparar o envio.
       - `public/`
@@ -297,7 +304,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `recovery/`
         - [mod.rs](../../services/backend/src/features/enrollment/recovery/mod.rs) — Registra a solicitação, a descoberta do fator obrigatório e a conclusão da redefinição.
         - [options.rs](../../services/backend/src/features/enrollment/recovery/options.rs) — Informa o método de verificação para um link válido e emite opções WebAuthn quando a conta só usa passkey.
-        - [request.rs](../../services/backend/src/features/enrollment/recovery/request.rs) — Solicita envio em segundo plano, limita tentativas e preserva a privacidade do cadastro.
+        - [request.rs](../../services/backend/src/features/enrollment/recovery/request.rs) — Solicita envio em segundo plano, limita tentativas e preserva a privacidade do cadastro. Só lê o nome curto do site para o assunto quando o link foi gravado.
         - [reset.rs](../../services/backend/src/features/enrollment/recovery/reset.rs) — Grava a senha e a prova do fator no mesmo lote D1 e depende do link ativo até a conclusão.
         - [state.rs](../../services/backend/src/features/enrollment/recovery/state.rs) — Resolve a conta pelo hash do link, prioriza TOTP e retesta o estado da conta e dos fatores antes da troca.
     - `factors/`
@@ -384,6 +391,24 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [http.rs](../../services/backend/src/features/sections/http.rs) — Responde `GET /api/sections` sem sessão e com cache curto, lista as seções ao administrador e grava cada mudança efetiva com a guarda de estado e a auditoria `hide` ou `show` no mesmo lote.
       - [section.rs](../../services/backend/src/features/sections/section.rs) — Fixa as seis chaves e sua ordem, associa cada recurso público às seções donas, reconhece busca, inventário e painel e valida a alteração parcial enviada pelo administrador.
       - [visibility.rs](../../services/backend/src/features/sections/visibility.rs) — Lê `site_sections`, decide quais leituras ficam abertas, abre todas as seções para a equipe, monta as respostas pública e administrativa e prepara a gravação de uma seção.
+    - `site/`
+      - [mod.rs](../../services/backend/src/features/site/mod.rs) — Registra `GET /api/site`, a rota pública do ícone e `GET` e `PATCH /api/admin/site` e expõe o nome curto aos e-mails.
+      - `change/`
+        - [mod.rs](../../services/backend/src/features/site/change/mod.rs) — Expõe a alteração validada e o plano que a gravação executa.
+        - [fields.rs](../../services/backend/src/features/site/change/fields.rs) — Aceita só `name`, `shortName` e `icon`, apara e mede os nomes em caracteres, recusa caracteres de controle e lê `icon` como `null` ou `{upload}`.
+        - [plan.rs](../../services/backend/src/features/site/change/plan.rs) — Combina a alteração com a identidade atual e lista as entradas `update` ou `restore` de cada campo que realmente muda, sem reenviar o ícone já em uso.
+      - `icon/`
+        - [mod.rs](../../services/backend/src/features/site/icon/mod.rs) — Expõe a leitura do arquivo enviado, o registro, a escrita no R2 e a rota pública do ícone.
+        - [image.rs](../../services/backend/src/features/site/icon/image.rs) — Decodifica o base64 ou a data URL, limita o arquivo a 512 KB, reconhece PNG, WebP ou JPEG pelos bytes, exige um quadrado de 192 a 1024 pixels e nomeia o ícone pelo SHA-256.
+        - [serve.rs](../../services/backend/src/features/site/icon/serve.rs) — Entrega sem sessão só os ícones registrados, com o tipo, a ETag do conteúdo, cache imutável, sandbox, `304` para revalidações e HEAD sem corpo.
+        - [size.rs](../../services/backend/src/features/site/icon/size.rs) — Lê largura e altura do cabeçalho IHDR do PNG, do quadro SOF do JPEG, ignorando tabelas e bytes de preenchimento, e dos blocos VP8, VP8L e VP8X do WebP.
+        - [store.rs](../../services/backend/src/features/site/icon/store.rs) — Grava o arquivo em `@atlas/site/icon/<chave>`, prefixo reservado que nenhuma chave de mídia alcança, com a soma SHA-256, e prepara o registro idempotente em `site_icons`.
+      - `identity/`
+        - [mod.rs](../../services/backend/src/features/site/identity/mod.rs) — Expõe as rotas, o estado gravado e o nome curto usado nos e-mails.
+        - [http.rs](../../services/backend/src/features/site/identity/http.rs) — Responde a leitura pública com cache compartilhado de 60 segundos, ETag e `304` e exige administrador, origem, CSRF e JSON na gestão antes de validar e gravar a alteração.
+        - [record.rs](../../services/backend/src/features/site/identity/record.rs) — Lê a linha única com o lado do ícone, usa os valores padrão quando ela falta e entrega o nome curto aos e-mails, com o padrão quando a leitura falha.
+        - [view.rs](../../services/backend/src/features/site/identity/view.rs) — Monta as respostas pública e administrativa, com o endereço do ícone, os valores padrão e a versão derivada do conteúdo e do horário.
+        - [write.rs](../../services/backend/src/features/site/identity/write.rs) — Grava o ícone no R2 antes do lote e monta o lote D1 com a guarda da identidade lida, o registro do ícone, a auditoria de cada campo e a atualização com horário e autor.
     - `study/`
       - [mod.rs](../../services/backend/src/features/study/mod.rs) — Registra biblioteca de aulas e estratégias, detalhes de curso, treinos e treino surpresa.
       - `facets/`
@@ -458,12 +483,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/tests/database/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados e compartilha a aplicação das migrações.
       - [upgrade.rs](../../services/backend/tests/database/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
   - `editorial/`
-    - [archives.rs](../../services/backend/tests/editorial/archives.rs) — Verifica a ida e volta dos volumes binários, as medidas do TAR e que a lista de tabelas transferíveis deixa de fora contas e cadernos.
+    - [archives.rs](../../services/backend/tests/editorial/archives.rs) — Verifica a ida e volta dos volumes binários, as medidas do TAR e que a lista de tabelas transferíveis deixa de fora contas, cadernos e a identidade do site.
     - [authentication.rs](../../services/backend/tests/editorial/authentication.rs) — Confere o hash Argon2, a origem editorial e a transição e limpeza dos limites temporários de login.
     - [mod.rs](../../services/backend/tests/editorial/mod.rs) — Reúne testes que acessam internamente transferência, autenticação e documentos.
     - [records.rs](../../services/backend/tests/editorial/records.rs) — Testa edição de documentos persistidos e rejeição de tipos ou vínculos inválidos.
   - `http/`
-    - [mod.rs](../../services/backend/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão, edição concorrente, cadastro curricular, seções ocultas e o caderno da conta nos dois modos de acesso.
+    - [mod.rs](../../services/backend/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão, edição concorrente, cadastro curricular, seções ocultas, identidade do site e o caderno da conta nos dois modos de acesso.
     - `access/`
       - [mod.rs](../../services/backend/tests/http/access/mod.rs) — Coordena a integração entre conta administrativa, autenticação estudantil e leitura privada.
       - [account.rs](../../services/backend/tests/http/access/account.rs) — Verifica criação administrativa, consulta, desativação, reativação e encerramento de sessão.
@@ -495,9 +520,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - `openapi/`
       - [mod.rs](../../services/backend/tests/http/openapi/mod.rs) — Lê a referência anônima pelo mesmo transporte usado pelos visitantes.
       - `contract/`
-        - [coverage.rs](../../services/backend/tests/http/openapi/contract/coverage.rs) — Compara a lista permitida de caminhos e métodos públicos com o cabeçalho Allow das rotas Axum e dispensa a sessão somente em saúde e seções.
+        - [coverage.rs](../../services/backend/tests/http/openapi/contract/coverage.rs) — Compara a lista permitida de caminhos e métodos públicos com o cabeçalho Allow das rotas Axum e dispensa a sessão somente em saúde, seções e identidade do site.
         - [mod.rs](../../services/backend/tests/http/openapi/contract/mod.rs) — Reúne a validação estrutural e a conferência das operações publicadas.
-        - [paths.rs](../../services/backend/tests/http/openapi/contract/paths.rs) — Enumera as rotas de leitura, prática e visibilidade das seções autorizadas para publicação.
+        - [paths.rs](../../services/backend/tests/http/openapi/contract/paths.rs) — Enumera as rotas de leitura, prática, visibilidade das seções e identidade do site autorizadas para publicação.
         - [privacy.rs](../../services/backend/tests/http/openapi/contract/privacy.rs) — Percorre dependências do documento e rejeita componentes órfãos, credenciais e referências privadas, como as rotas do caderno da conta.
         - [structure.rs](../../services/backend/tests/http/openapi/contract/structure.rs) — Valida o documento OpenAPI 3.1, os parâmetros de caminho e a política de autenticação.
         - [schema.json](../../services/backend/tests/http/openapi/contract/schema.json) — Fornece o metaesquema oficial OpenAPI 3.1 de 23 de novembro de 2025 para verificação local.
@@ -519,6 +544,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [boundaries.rs](../../services/backend/tests/http/sections/boundaries.rs) — Mantém a aferição com aulas ou treinos visíveis e o simulado com questões ocultas, recusa com `404 NOT_FOUND` os endereços cruzados entre aulas e estratégias e o curso das estratégias e, no modo aberto, grava com a sessão editorial própria e mantém a seção aberta à conta de estudante com cargo de administrador.
       - [reads.rs](../../services/backend/tests/http/sections/reads.rs) — Oculta questões e depois todas as seções e recebe `404 SECTION_HIDDEN` como estudante e 200 como editor e administrador nas listagens, nos detalhes, nos conjuntos offline, na aferição e na correção, mantendo abertas as rotas compartilhadas.
       - [summary.rs](../../services/backend/tests/http/sections/summary.rs) — Confere que a busca, os totais do inventário e o painel omitem as seções ocultas para o estudante e continuam completos para a equipe.
+    - `site/`
+      - [mod.rs](../../services/backend/tests/http/site/mod.rs) — Percorre a identidade do site no modo restrito e no modo aberto e reúne a sessão, os pedidos e as imagens PNG e WebP montadas pelo teste.
+      - [admin.rs](../../services/backend/tests/http/site/admin.rs) — Recusa visitante, estudante e editor, a gravação sem CSRF, de outra origem ou sem JSON e cada nome, campo ou ícone inválido, inclusive SVG e arquivos acima de 512 KB, sem mudar a identidade.
+      - [changes.rs](../../services/backend/tests/http/site/changes.rs) — Renomeia o site, confere as respostas administrativa e pública, a versão e a ETag, restaura os valores padrão e conta as entradas `update` e `restore` do histórico, sem entrada para pedidos repetidos.
+      - [icon.rs](../../services/backend/tests/http/site/icon.rs) — Envia um PNG por data URL e um WebP em base64, serve os dois sem sessão com cache imutável, ETag, `304` e HEAD, mantém o ícone substituído e recusa chaves desconhecidas.
+      - [public.rs](../../services/backend/tests/http/site/public.rs) — Lê a identidade padrão sem sessão, com cache compartilhado, ETag e `304`, valida a resposta contra o OpenAPI e confere no modo aberto que os caches públicos não são reescritos.
     - `roles/`
       - [mod.rs](../../services/backend/tests/http/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
       - [demotion.rs](../../services/backend/tests/http/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.
@@ -529,7 +560,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [form.rs](../../services/backend/tests/http/host/form.rs) — Monta o envio multipart de uma imagem com texto alternativo para o upload editorial.
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
-      - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de leitura de JSON e escrita nas rotas HTTP.
+      - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de HEAD, leitura de JSON e escrita nas rotas HTTP, em JSON ou com corpo e tipo livres.
   - `lesson/`
     - [import.rs](../../services/backend/tests/lesson/import.rs) — Confere que a importação recusa a pergunta rápida inválida e continua a aceitar documentos sem pergunta ou que não sejam objetos JSON.
     - [mod.rs](../../services/backend/tests/lesson/mod.rs) — Monta a pergunta rápida de exemplo e as variações usadas pelos cenários.
@@ -555,5 +586,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [guard.rs](../../services/backend/tests/sections/guard.rs) — Confere a recusa a estudantes, a abertura de todas as seções para a equipe, a aferição compartilhada entre aulas e treinos e a visibilidade entregue à busca.
     - [section.rs](../../services/backend/tests/sections/section.rs) — Confere as seções donas dos caminhos públicos e as rotas fora da verificação, aceita alterações parciais com as chaves estáveis e recusa chaves desconhecidas, valores não booleanos, objetos vazios e outros campos.
     - [storage.rs](../../services/backend/tests/sections/storage.rs) — Aplica a migração em SQLite e confere as seções semeadas, a reaplicação sem perder escolhas, as restrições e a leitura de linhas ausentes ou desconhecidas.
+  - `site/`
+    - [mod.rs](../../services/backend/tests/site/mod.rs) — Reúne os testes internos da identidade do site e monta cabeçalhos PNG, JPEG e WebP com as dimensões de cada cenário.
+    - [change.rs](../../services/backend/tests/site/change.rs) — Confere nomes aparados e medidos em caracteres, a recusa de vazios, quebras de linha, outros tipos e campos desconhecidos e o plano que só registra o que muda.
+    - [formats.rs](../../services/backend/tests/site/formats.rs) — Lê as dimensões de JPEG com tabelas e bytes de preenchimento e de WebP com perdas, sem perdas e estendido e recusa cabeçalhos truncados ou desconhecidos.
+    - [image.rs](../../services/backend/tests/site/image.rs) — Confere a chave pelo SHA-256, o tipo pelos bytes e não pela data URL, a recusa de SVG e GIF, o quadrado de 192 a 1024 pixels, o limite de 512 KB e o base64 inválido.
+    - [storage.rs](../../services/backend/tests/site/storage.rs) — Aplica a migração em SQLite e confere a linha padrão, as restrições de nome e de ícone, a proteção do ícone em uso e a guarda de concorrência pelo horário gravado.
 
 </details>

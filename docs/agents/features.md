@@ -429,7 +429,18 @@ Verificação direcionada. Os testes internos cobrem a validação da alteraçã
 
 ## Identidade do site
 
-O administrador troca o nome completo, o nome curto e o ícone do site em **Identidade do site** (`/admin/identidade`), no grupo **Acesso**. O painel lê a identidade em `GET /api/admin/site`, prepara o ícone no navegador, recortando o centro e reduzindo para um PNG de até 512 px e 512 KB, mostra a prévia na marca da barra, no favicon da aba e no ícone do celular e envia só os campos alterados em `PATCH /api/admin/site`, com `icon: null` para voltar ao símbolo padrão. Depois de salvar, a própria página adota a identidade nova na marca, no título e no favicon.
+O administrador troca o nome completo, o nome curto e o ícone do site, e `icon: null` volta ao símbolo distribuído com o site. `GET /api/site` responde sem sessão, inclusive com login obrigatório, e sai com cache compartilhado de 60 segundos e a versão na ETag, para que o frontend renderize a marca sem uma leitura do D1 por página. A gestão em `GET` e `PATCH /api/admin/site` exige administrador, origem, CSRF e JSON. O ícone chega em base64 ou data URL no próprio `PATCH`, é reconhecido pelos bytes como PNG, WebP ou JPEG quadrado de 192 a 1024 pixels e até 512 KB, vai para o R2 com a chave do SHA-256 e passa a ser servido sem sessão, com cache imutável, por `/api/site/icon/{key}`. A rota só entrega ícones registrados pela administração, os substituídos continuam no endereço antigo e a chave estrangeira impede excluir o ícone em uso. Cada campo alterado grava `update` ou `restore` no histórico, com o tipo `site_identity`, e um pedido repetido não grava nada. Os e-mails de confirmação e recuperação usam o nome curto no assunto.
+
+- [Rotas da identidade](../../services/backend/src/features/site/identity/http.rs)
+- [Lote de gravação e guarda de concorrência](../../services/backend/src/features/site/identity/write.rs)
+- [Validação do pedido](../../services/backend/src/features/site/change/fields.rs)
+- [Arquivo enviado e dimensões](../../services/backend/src/features/site/icon/image.rs)
+- [Rota pública do ícone](../../services/backend/src/features/site/icon/serve.rs)
+- [Tabelas da identidade e dos ícones](../../services/backend/migrations/0128_identity.sql)
+- [Contrato público](../../services/backend/src/contracts/site/)
+- [Leituras abertas na política de acesso](../../services/backend/src/features/student/policy/access.rs)
+
+No console editorial, a página **Identidade do site** (`/admin/identidade`), no grupo **Acesso**, lê a identidade em `GET /api/admin/site`, prepara o ícone no navegador, recortando o centro e reduzindo para um PNG de até 512 px e 512 KB, mostra a prévia na marca da barra, no favicon da aba e no ícone do celular e envia só os campos alterados em `PATCH /api/admin/site`, com `icon: null` para voltar ao símbolo padrão. Depois de salvar, a própria página adota a identidade nova na marca, no título e no favicon; num `409 CONFLICT`, recarrega a identidade atual e avisa que outra pessoa a mudou.
 
 - [Página da identidade do site](../../services/frontend/src/features/editor/brand/panel.tsx)
 - [Campos do nome e do ícone](../../services/frontend/src/features/editor/brand/fields.tsx)
@@ -448,11 +459,14 @@ O SSR lê a identidade pública em `GET /api/site` pelo cache do Worker do front
 - [Ícones padrão gerados no build](../../services/frontend/scripts/assets/output/brand.ts)
 - [Ícone guardado com o leitor sem rede](../../services/frontend/src/features/notebook/worker/policy.ts)
 
-Verificação direcionada. Os testes de unidade validam a identidade recebida, o cache da memória e da borda, a troca depois de uma gravação, o manifesto, o HTML sem JavaScript de várias páginas com uma identidade personalizada e o painel. As jornadas de navegador trocam o nome e o ícone, conferem cada lugar onde a marca aparece, restauram o padrão e recusam o painel a quem não é administrador.
+Verificação direcionada. Os testes internos cobrem a validação dos nomes e do corpo, o plano de mudanças, os formatos e limites do ícone, a migração, a proteção do ícone em uso e a guarda de concorrência. A suíte HTTP percorre as recusas por cargo, CSRF, origem e tipo do corpo, a renomeação, o envio e a troca do ícone, o cache e o `304` das duas leituras públicas, a validação contra o OpenAPI, a restauração do padrão e o histórico, nos modos restrito e aberto. No frontend, os testes de unidade validam a identidade recebida, o cache da memória e da borda, a troca depois de uma gravação, o manifesto, o HTML sem JavaScript de várias páginas com uma identidade personalizada e o painel, e as jornadas de navegador trocam o nome e o ícone, conferem cada lugar onde a marca aparece, restauram o padrão e recusam o painel a quem não é administrador, no computador e no celular.
 
+- [Testes internos da identidade](../../services/backend/tests/site/)
+- [Contratos HTTP da identidade](../../services/backend/tests/http/site/)
 - [Identidade e marca no frontend](../../services/frontend/tests/brand/)
 - [Painel da identidade no frontend](../../services/frontend/tests/admin/identity.test.ts)
 - [Ícone do leitor sem rede](../../services/frontend/tests/notebook/offline/policy.test.ts)
+- [Identidade do site no navegador](../../tests/suites/features/brand/)
 
 ## Saúde e observabilidade opcional
 

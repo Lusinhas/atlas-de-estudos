@@ -47,6 +47,8 @@ fn archive_catalog_only_contains_public_material() {
         "admin_sessions",
         "student_notebook",
         "student_notebook_usage",
+        "site_identity",
+        "site_icons",
         "lessonEdits",
     ] {
         assert!(table(name).is_err());

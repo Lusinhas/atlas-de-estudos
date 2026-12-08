@@ -9,6 +9,7 @@ pub mod media;
 pub(crate) mod notebook;
 pub mod practice;
 pub(crate) mod sections;
+pub(crate) mod site;
 pub(crate) mod student;
 pub mod study;
 pub mod writing;

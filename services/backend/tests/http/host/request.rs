@@ -64,6 +64,12 @@ impl Site {
         self.send(request, headers, ())
     }
 
+    pub fn head(&self, path: &str, headers: &[(&str, &str)]) -> Response {
+        let request = Request::head(format!("{}{path}", self.settings.origin));
+
+        self.send(request, headers, ())
+    }
+
     pub fn options(&self, path: &str) -> Response {
         let request = Request::options(format!("{}{path}", self.settings.origin));
 
@@ -77,10 +83,22 @@ impl Site {
         headers: &[(&str, &str)],
         value: impl serde::Serialize,
     ) -> Response {
+        let body = serde_json::to_vec(&value).expect("serialize request body");
+        let typed = [&[("content-type", "application/json")][..], headers].concat();
+
+        self.submit(method, path, &typed, body)
+    }
+
+    pub fn submit(
+        &self,
+        method: &str,
+        path: &str,
+        headers: &[(&str, &str)],
+        body: Vec<u8>,
+    ) -> Response {
         let mut request = Request::builder()
             .method(method)
-            .uri(format!("{}{path}", self.settings.origin))
-            .header("content-type", "application/json");
+            .uri(format!("{}{path}", self.settings.origin));
         if !headers
             .iter()
             .any(|(key, _)| key.eq_ignore_ascii_case("origin"))
@@ -93,8 +111,6 @@ impl Site {
                     .unwrap_or(&self.settings.origin),
             );
         }
-
-        let body = serde_json::to_vec(&value).expect("serialize request body");
 
         self.send(request, headers, body)
     }

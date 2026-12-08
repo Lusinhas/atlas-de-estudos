@@ -117,7 +117,7 @@ As estratégias de prova pertencem aos treinos. Os endereços de leitura de aula
 
 ## Identidade do site
 
-O administrador pode trocar o nome e o ícone do site. O padrão é o nome completo “Atlas de Estudos”, o nome curto “Atlas” e o símbolo azul do Atlas.
+O administrador pode trocar o nome completo do site, o nome curto e o ícone. Uma instalação nova usa **Atlas de Estudos**, **Atlas** e o símbolo distribuído com o site, e restaurar o padrão volta a esses valores.
 
 Na área editorial, **Identidade do site** (`/admin/identidade`) fica no grupo **Acesso**, logo depois de **Seções do site**, e só abre para administradores: editores e estudantes recebem 403 e não veem o item no menu. A caixa **Nome e ícone do site** reúne:
 
@@ -126,11 +126,31 @@ Na área editorial, **Identidade do site** (`/admin/identidade`) fica no grupo *
 - **Ícone**, um PNG, JPEG ou WebP com pelo menos 192 px de lado. O navegador recorta o centro, reduz para até 512 px sem ampliar e envia um PNG de até 512 KB, que o servidor confere de novo. **Usar o ícone padrão** volta ao símbolo do Atlas;
 - **Prévia**, que mostra o rascunho na marca da barra superior, no favicon da aba do navegador e no ícone da tela inicial do celular antes de salvar, com o ícone novo entrando num esmaecimento.
 
-O rodapé da caixa informa se está em uso a identidade padrão ou a personalizada, ou se há alterações não salvas, e oferece **Restaurar padrão**, que põe no rascunho o nome, o nome curto e o símbolo padrão e fica indisponível quando o rascunho já é o padrão, **Desfazer alterações**, enquanto houver mudanças, e **Salvar identidade**, que envia só os campos alterados em `PATCH /api/admin/site`: `name`, `shortName` e `icon`, com `{"upload": "<Base64>"}` para um ícone novo e `null` para voltar ao símbolo padrão. Um nome vazio ou longo demais recebe a mensagem junto ao campo, que recebe o foco, e nada é enviado; uma recusa da API aparece no aviso da página. Depois de salvar, a marca, o título e o favicon da própria página já mostram a identidade nova.
+O rodapé da caixa informa se está em uso a identidade padrão ou a personalizada, ou se há alterações não salvas, e oferece **Restaurar padrão**, que põe no rascunho o nome, o nome curto e o símbolo padrão e fica indisponível quando o rascunho já é o padrão, **Desfazer alterações**, enquanto houver mudanças, e **Salvar identidade**, que envia só os campos alterados em `PATCH /api/admin/site`: `name`, `shortName` e `icon`, com `{"upload": "<Base64>"}` para um ícone novo e `null` para voltar ao símbolo padrão. Um nome vazio ou longo demais recebe a mensagem junto ao campo, que recebe o foco, e nada é enviado; uma recusa da API aparece no aviso da página. Depois de salvar, a marca, o título e o favicon da própria página já mostram a identidade nova. Quando a gravação recebe `409 CONFLICT`, a página recarrega a identidade atual e avisa que outra pessoa mudou a identidade durante a edição.
 
 A identidade vale em todo o site: a marca da barra do painel, inclusive com o menu reduzido ao trilho, e da barra pública, o título de todas as páginas, no formato “<página> · <nome completo>”, o nome da aplicação e `og:site_name`, o manifesto `/manifest.webmanifest`, com o nome, o nome curto e os ícones, o favicon e o ícone de toque, o leitor sem rede, a documentação da API e os textos que nomeiam o site, como **Entrar no …**, **Buscar no …**, **Voltar ao …**, **Conhecer o …** e a caixa **Sobre o …** das perguntas frequentes. Esses textos usam o nome curto com o artigo masculino. Os rótulos que indicam a autoria do conteúdo, como **Resolução do Atlas**, **Exercícios do Atlas** e **Adaptada pelo Atlas**, não mudam. Sem ícone personalizado, o favicon é o símbolo vetorial e o ícone de toque e os ícones do manifesto são os PNG de 180, 192 e 512 px gerados no build em `/brand/`.
 
 O HTML entregue sem JavaScript já traz o nome e o ícone configurados. O Worker do frontend lê `GET /api/site` sem cookies e guarda a identidade por 10 segundos na memória do isolado e por 60 segundos no cache da borda, então as páginas não fazem cada uma uma consulta ao D1. Um `PATCH /api/admin/site` aceito descarta as cópias do Worker que encaminhou a gravação; nos demais isolados e locais, a identidade nova aparece em até um minuto. Quando a leitura falha, o site mantém a última identidade conhecida ou o padrão. O manifesto é servido com cache público de cinco minutos, e o link no cabeçalho do documento leva a versão da identidade, que muda a cada gravação. O leitor sem rede guardado no aparelho mostra a identidade de quando foi preparado ou atualizado, e o ícone personalizado fica guardado junto com ele.
+
+`GET /api/site` responde sem sessão, inclusive quando a instalação exige login, com `{"name","shortName","icon","version"}`. `icon` vale `null` enquanto o site usa o símbolo padrão, ou `{"key","url","width","height"}` para o ícone enviado. `version` tem 16 caracteres hexadecimais, muda a cada alteração e se repete na ETag. A resposta não traz dados pessoais e usa `Cache-Control: public, max-age=0, s-maxage=60`: caches compartilhados, como o do Worker do frontend, guardam a identidade por até 60 segundos, e o navegador revalida a cada uso. Um pedido com `If-None-Match` igual à ETag recebe `304`.
+
+`GET /api/admin/site` devolve os mesmos campos e acrescenta `updatedAt`, em ISO 8601 UTC, `updatedBy`, com o identificador da conta que fez a última alteração, e `defaults`, com o nome e o nome curto padrão. `PATCH /api/admin/site` recebe uma alteração parcial em JSON e devolve o estado completo no mesmo formato. As duas rotas exigem uma sessão de administrador, como as políticas de acesso; a gravação confere também a origem e o token CSRF e exige `Content-Type: application/json`, ou responde `415 UNSUPPORTED_MEDIA_TYPE`. O corpo aceita até 786.432 bytes (768 KiB) e, acima disso, recebe `413 PAYLOAD_TOO_LARGE`.
+
+| Campo | Regra |
+| --- | --- |
+| `name` | Texto de 1 a 60 caracteres, sem quebras de linha nem outros caracteres de controle. Os espaços das pontas são removidos antes da contagem. |
+| `shortName` | A mesma regra, com 1 a 20 caracteres. |
+| `icon` | `null` restaura o símbolo padrão. `{"upload": "…"}` envia um novo ícone em base64 ou como data URL `data:…;base64,…`. |
+
+O ícone precisa ser PNG, WebP ou JPEG, reconhecido pelos primeiros bytes do arquivo e nunca pelo tipo declarado, e SVG ou qualquer outro formato recebe `400 INVALID_INPUT`. O arquivo tem no máximo 512 KB (524.288 bytes), ou recebe `413 PAYLOAD_TOO_LARGE`, e precisa ser quadrado, com 192 a 1024 pixels de lado. Um corpo vazio, um campo desconhecido, um base64 inválido ou um valor fora das regras recebe `400 INVALID_INPUT` com uma mensagem própria, e nada é gravado.
+
+O ícone aceito recebe a chave `<sha256>.<extensão>`, formada pelo conteúdo do arquivo, e fica disponível sem sessão em `/api/site/icon/{key}`, com o tipo do arquivo, ETag, `Cache-Control: public, max-age=31536000, immutable` e `Content-Security-Policy: default-src 'none'; sandbox`. HEAD informa o tamanho sem enviar o corpo, e `If-None-Match` recebe `304`. A rota entrega somente ícones enviados pela administração, nunca a mídia do acervo, e responde `404 NOT_FOUND` a qualquer outra chave. Um ícone substituído continua no mesmo endereço, para as páginas que ainda o citam, e o ícone em uso não pode ser excluído. A identidade e os ícones não fazem parte da transferência do acervo.
+
+Cada campo que muda registra no histórico de alterações uma entrada do tipo `site_identity`, com o nome do campo (`name`, `shortName` ou `icon`) como identificador: `update` para um novo valor e `restore` quando o ícone volta ao símbolo padrão. Um pedido que repete o estado atual não grava entrada nem muda `version`. Se outra pessoa alterar a identidade durante a gravação, a API responde `409 CONFLICT` sem gravar parte do pedido.
+
+No histórico de alterações, essas entradas aparecem como **Atualização** e **Restauração** do tipo **Identidade do site**, com o campo alterado como identificador: **Nome completo**, **Nome curto** ou **Ícone**.
+
+Os e-mails de confirmação de cadastro e de recuperação de senha trazem o nome curto no assunto, como “Atlas: confirme seu e-mail” e “Atlas: redefina sua senha”.
 
 ## Interface HTTP
 
@@ -180,6 +200,7 @@ A pergunta segue o formato das alternativas do banco de questões, com letra e c
 | Sortear e corrigir um simulado | `GET /api/simulations?count=10`, `POST /api/simulations` |
 | Ler ou corrigir uma aferição | `GET /api/assessments/{id}`, `POST /api/assessments/{id}` |
 | Listar ou abrir conjuntos offline | `GET /api/offline`, `GET /api/offline/{id}` |
+| Consultar o nome e o ícone do site | `GET /api/site`, `GET /api/site/icon/{key}` |
 | Entrar no painel ou consultar a sessão | `POST /api/admin/login`, `GET /api/admin/me` |
 | Transferir o acervo | `GET /api/admin/export/plan`, `GET /api/admin/export/{name}`, `POST /api/admin/import` |
 | Sincronizar o caderno da conta | `GET /api/notebook/changes`, `POST /api/notebook/changes` |

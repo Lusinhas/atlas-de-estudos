@@ -29,7 +29,12 @@ pub(in super::super) fn sender(env: &Env) -> Result<Sender> {
 }
 
 impl Sender {
-    pub(super) async fn deliver(&self, to: &str, token: &str) -> Result<()> {
+    pub(super) async fn deliver(
+        &self,
+        to: &str,
+        token: &str,
+        site: &str,
+    ) -> Result<()> {
         let text = format!(
             concat!(
                 "Confirme seu endereço em {}/?conta=verificar#{}\n\n",
@@ -37,10 +42,17 @@ impl Sender {
             ),
             self.origin, token,
         );
-        self.send(to, "Confirme seu e-mail no Atlas", &text).await
+        let subject = format!("{site}: confirme seu e-mail");
+
+        self.send(to, &subject, &text).await
     }
 
-    pub(in super::super) async fn reset(&self, to: &str, token: &str) -> Result<()> {
+    pub(in super::super) async fn reset(
+        &self,
+        to: &str,
+        token: &str,
+        site: &str,
+    ) -> Result<()> {
         let text = format!(
             concat!(
                 "Redefina sua senha em {}/?conta=redefinir#{}\n\n",
@@ -48,8 +60,9 @@ impl Sender {
             ),
             self.origin, token,
         );
+        let subject = format!("{site}: redefina sua senha");
 
-        self.send(to, "Redefina sua senha no Atlas", &text).await
+        self.send(to, &subject, &text).await
     }
 
     async fn send(&self, to: &str, subject: &str, text: &str) -> Result<()> {

@@ -9,6 +9,8 @@ pub(super) fn published() -> BTreeSet<String> {
         "institutions",
         "search",
         "sections",
+        "site",
+        "site/icon/{key}",
         "assets/{key}",
         "assessments/{id}",
         "courses/{slug}",
