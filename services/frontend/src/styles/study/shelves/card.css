@@ -67,16 +67,6 @@
   line-clamp: 2;
 }
 
-.st-card-facts {
-  margin-top: var(--space-1);
-  gap: var(--space-1) var(--space-4);
-  font-size: var(--size-small);
-}
-
-.st-card-facts .icon {
-  color: var(--text-faint);
-}
-
 .st-card-foot {
   justify-content: flex-end;
   min-height: 56px;

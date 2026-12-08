@@ -28,7 +28,7 @@ export function Activities({ stage, stages, sections, progress }: Props) {
           </span>
           {stage.title}
         </h2>
-        <p className="st-box-meta">
+        <p className="meta">
           <span>{`Etapa ${stages.indexOf(stage) + 1} de ${stages.length}`}</span>
           <span>{amount(total, "atividade", "atividades")}</span>
           {progress.member && <span>{`${count}/${total} concluídas`}</span>}

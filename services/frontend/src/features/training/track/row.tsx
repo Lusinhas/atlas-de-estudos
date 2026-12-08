@@ -31,7 +31,7 @@ export function Row({ entry, complete, member, toggle }: Props) {
         {member ? (
           <ActivityCompletion
             complete={complete}
-            description={activity.filter(Boolean).join(" · ")}
+            description={activity.filter(Boolean).join(", ")}
             toggle={() => toggle(item.id, destination.title)}
           />
         ) : (
@@ -44,9 +44,11 @@ export function Row({ entry, complete, member, toggle }: Props) {
             <strong id={title} title={destination.title}>
               {destination.title}
             </strong>
-            {destination.detail && <small>{destination.detail}</small>}
-            <span className="meta st-row-meta">
+            <span className="meta">
               <span>{kinds[destination.group] ?? "Atividade"}</span>
+              {destination.detail?.map((part) => (
+                <span key={part}>{part}</span>
+              ))}
               {!!minutes && <Minutes value={minutes} />}
               {complete && <Done />}
             </span>

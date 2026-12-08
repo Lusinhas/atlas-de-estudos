@@ -37,10 +37,10 @@ function Tracks({ items }: { items: Course[] }) {
             href={`/treinos/${track.slug}`}
             title={track.title}
             description={descriptions[track.slug] ?? track.description?.trim()}
-            icon={<CourseIcon course={track} size={48} />}
-            facts={[
-              ["Etapas", track.stageCount ?? 0, "list"],
-              ["Atividades", track.itemCount ?? 0, "track"],
+            icon={<CourseIcon course={track} size={40} variant="glyph" />}
+            counts={[
+              [track.stageCount ?? 0, "etapa", "etapas"],
+              [track.itemCount ?? 0, "atividade", "atividades"],
             ]}
             status={<TrackProgress slug={track.slug} total={track.itemCount ?? 0} />}
           />

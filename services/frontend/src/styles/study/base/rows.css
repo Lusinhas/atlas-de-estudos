@@ -7,7 +7,7 @@
 .st-row,
 .st-foot {
   display: grid;
-  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space-4);
   padding: var(--space-2) var(--pad-box);
@@ -71,12 +71,6 @@
   color: var(--link-hover);
 }
 
-.st-row-meta {
-  flex: none;
-  gap: var(--space-1) var(--space-4);
-  font-size: var(--size-small);
-}
-
 .st-time {
   color: var(--text-soft);
   white-space: nowrap;
@@ -117,7 +111,7 @@
 @media (max-width: 720px) {
   .st-row,
   .st-foot {
-    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+    grid-template-columns: 2rem minmax(0, 1fr) auto;
     gap: var(--space-3);
   }
 }

@@ -51,7 +51,8 @@ function Shelf({ label, area, courses, limit }: ShelfProps) {
       <header className="st-shelf-head">
         <Emblem
           sources={[area?.icon, courses[0].category?.icon]}
-          size={32}
+          size={36}
+          variant="glyph"
           decorative
           className="st-shelf-icon"
         />

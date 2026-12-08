@@ -30,8 +30,11 @@ test("a questão do treino mantém o título legível e a conclusão reversível
     const row = page.getByRole("listitem").filter({ has: name });
     const solve = row.getByRole("link", { name: title });
     const complete = row.getByRole("checkbox", { name: /^Concluir: Resolver/ });
-    await expect(row.getByText("Unesp 2025 · Questão 83")).toBeVisible();
-    await expect(row.getByText("Questão", { exact: true })).toBeVisible();
+    await expect(row.locator(".meta > span")).toHaveText([
+      "Questão",
+      "Unesp 2025",
+      "nº 83",
+    ]);
     await expect(name).toBeVisible();
     expect(
       await name.evaluate(

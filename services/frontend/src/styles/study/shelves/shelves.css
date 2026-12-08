@@ -19,8 +19,6 @@
 
 .st-shelf-icon {
   flex: none;
-  border-radius: var(--radius-m);
-  background: var(--area-surface);
 }
 
 .st-shelf-title {

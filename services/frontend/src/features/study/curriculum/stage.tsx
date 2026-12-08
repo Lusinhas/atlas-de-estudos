@@ -4,6 +4,12 @@ import { Done, Line, Minutes } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
 import { Icon, usePress } from "~/ui/elements";
 
+interface OverviewProps {
+  lessons: Lesson[];
+  label: string;
+  done?: number;
+}
+
 interface Props {
   title: string;
   lessons: Lesson[];
@@ -37,13 +43,12 @@ export function Directory(props: Props) {
         </span>
         <span className="st-line">
           <strong>{title}</strong>
-          <Overview lessons={lessons} quantity={quantity} />
+          <Overview
+            lessons={lessons}
+            label={lessonLabel(lessons, strategy)}
+            done={completed && done}
+          />
         </span>
-        {completed && lessons.length > 0 && (
-          <span className="st-tally-mini" aria-hidden="true">
-            {done}/{lessons.length}
-          </span>
-        )}
         <span className="st-fold" aria-hidden="true">
           <Icon name="down" size={16} />
         </span>
@@ -94,16 +99,31 @@ function Entries(props: Props) {
   );
 }
 
-function Overview({ lessons, quantity }: { lessons: Lesson[]; quantity: string }) {
+function Overview({ lessons, label, done }: OverviewProps) {
   const minutes = lessons.reduce(
     (sum, lesson) => sum + (lesson.readingMinutes || 0),
     0,
   );
 
+  if (!lessons.length) {
+    return <span className="meta">Só treino</span>;
+  }
+
   return (
-    <span className="meta st-summary-meta">
-      <span>{lessons.length ? quantity : "Só treino"}</span>
+    <span className="meta">
+      <span>
+        <span>
+          <b>{lessons.length.toLocaleString("pt-BR")}</b> {label}
+        </span>
+      </span>
       {minutes > 0 && <Minutes value={minutes} />}
+      {done !== undefined && (
+        <span aria-hidden="true">
+          <span>
+            <b>{done}</b>/{lessons.length} concluídas
+          </span>
+        </span>
+      )}
     </span>
   );
 }

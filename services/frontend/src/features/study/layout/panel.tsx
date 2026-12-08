@@ -22,7 +22,7 @@ export function Panel({ title, meta = [], heading, results, children }: PanelPro
       <header className="sheet-head">
         <h2 id={id}>{title}</h2>
         {meta.length > 0 && (
-          <p className="st-box-meta">
+          <p className="meta">
             {meta.map((item) => (
               <span key={item}>{item}</span>
             ))}

@@ -78,12 +78,6 @@
   max-width: 20rem;
 }
 
-.st-tally-mini {
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-small) / 1 var(--font-ui);
-  font-variant-numeric: tabular-nums;
-}
-
 .st-quiet-link {
   display: inline-flex;
   align-items: center;

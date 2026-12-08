@@ -1,9 +1,12 @@
 .st-item-status {
   display: flex;
+  align-self: center;
   align-items: center;
   justify-content: flex-end;
   gap: var(--space-4);
   min-width: 8rem;
+  padding-left: var(--space-6);
+  border-left: 1px solid var(--line);
 }
 
 .st-item-progress {
@@ -39,6 +42,9 @@
   .st-item-status {
     justify-content: space-between;
     min-width: 0;
+    padding: var(--space-3) 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
   }
 
   .st-item > .st-item-status {

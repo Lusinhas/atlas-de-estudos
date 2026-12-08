@@ -1,8 +1,7 @@
-import { amount, type Course } from "~/features/study/course";
-import { CourseIcon } from "~/features/study/layout";
+import type { Course } from "~/features/study/course";
+import { type Count, Counts, CourseIcon } from "~/features/study/layout";
 import { CourseProgress } from "~/features/study/progress";
 import { courseLink } from "~/features/study/routing";
-import { Icon } from "~/ui/elements";
 import { Island } from "~/ui/islands";
 
 export function CourseCard({ course }: { course: Course }) {
@@ -19,18 +18,7 @@ export function CourseCard({ course }: { course: Course }) {
           <a href={courseLink(course.slug)}>{course.title}</a>
         </h3>
         {description && <p>{description}</p>}
-        <span className="meta st-card-facts">
-          {!!course.stageCount && (
-            <span>
-              <Icon name="list" size={16} />
-              {amount(course.stageCount, "etapa", "etapas")}
-            </span>
-          )}
-          <span>
-            <Icon name="lesson" size={16} />
-            {amount(total, "aula", "aulas")}
-          </span>
-        </span>
+        <Counts items={counts(course, total)} className="st-card-counts" />
       </div>
       <footer className="sheet-foot st-card-foot">
         <Island
@@ -41,4 +29,12 @@ export function CourseCard({ course }: { course: Course }) {
       </footer>
     </article>
   );
+}
+
+function counts(course: Course, total: number): Count[] {
+  const lessons: Count = [total, "aula", "aulas"];
+
+  return course.stageCount
+    ? [[course.stageCount, "etapa", "etapas"], lessons]
+    : [lessons];
 }

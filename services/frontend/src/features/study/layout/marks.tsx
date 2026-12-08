@@ -1,10 +1,12 @@
 import type { Course } from "~/features/study/course";
 import { Icon } from "~/ui/elements";
 import { Emblem } from "~/ui/emblem";
+import type { Variant } from "~/ui/scene";
 
 interface CourseIconProps {
   course: Pick<Course, "icon" | "category">;
   size?: number;
+  variant?: Variant;
 }
 
 interface MeterProps {
@@ -13,9 +15,14 @@ interface MeterProps {
   max: number;
 }
 
-export function CourseIcon({ course, size = 40 }: CourseIconProps) {
+export function CourseIcon({ course, size = 40, variant }: CourseIconProps) {
   return (
-    <Emblem sources={[course.icon, course.category?.icon]} size={size} decorative />
+    <Emblem
+      sources={[course.icon, course.category?.icon]}
+      size={size}
+      variant={variant}
+      decorative
+    />
   );
 }
 

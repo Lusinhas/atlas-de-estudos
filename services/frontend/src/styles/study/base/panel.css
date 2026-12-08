@@ -70,3 +70,7 @@
     padding-inline: var(--space-4);
   }
 }
+
+.sheet-head > .meta {
+  margin-inline-end: calc(-1 * var(--dot-space));
+}

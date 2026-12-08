@@ -51,7 +51,7 @@ test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", a
   await expect(progress).toHaveAttribute("value", "1");
   const facts = page
     .getByRole("region", { name: "Escala e proporção" })
-    .locator("header .st-box-meta > span");
+    .locator("header .meta > span");
   await expect(facts).toHaveText(["Etapa 2 de 2", "0 atividades", "0/0 concluídas"]);
   await expect(facts.first()).toHaveCSS(
     "color",

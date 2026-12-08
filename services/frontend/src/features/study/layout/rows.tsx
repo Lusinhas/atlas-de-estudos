@@ -14,6 +14,8 @@ interface LineProps {
 
 export type Datum = [term: string, value: ReactNode, icon?: string];
 
+export type Count = [value: number, singular: string, plural: string];
+
 export function Line(props: LineProps) {
   const { href, title, marker, detail, meta, status, current } = props;
 
@@ -34,7 +36,7 @@ export function Line(props: LineProps) {
           {detail && <small>{detail}</small>}
         </span>
         {(meta || status) && (
-          <span className="meta st-row-meta">
+          <span className="meta">
             {meta}
             {status}
           </span>
@@ -58,11 +60,25 @@ export function Minutes({ value }: { value: number }) {
 
 export function Facts({ items }: { items: string[] }) {
   return (
-    <small className="st-facts">
+    <small className="meta st-facts">
       {items.map((item) => (
         <span key={item}>{item}</span>
       ))}
     </small>
+  );
+}
+
+export function Counts({ items, className }: { items: Count[]; className?: string }) {
+  return (
+    <span className={className ? `meta ${className}` : "meta"}>
+      {items.map(([value, singular, plural]) => (
+        <span key={singular}>
+          <span>
+            <b>{value.toLocaleString("pt-BR")}</b> {value === 1 ? singular : plural}
+          </span>
+        </span>
+      ))}
+    </span>
   );
 }
 

@@ -34,7 +34,7 @@ export function destination(item: Activity) {
     const source = `${exam.institution.shortName} ${exam.year}`;
     return {
       title: item.note ?? `Questão ${number}`,
-      detail: `${source} · Questão ${number}`,
+      detail: [source, `nº ${number}`],
       group: "Questões de vestibular",
       label: "Resolver",
       href: `/questoes/${id}`,
@@ -43,7 +43,9 @@ export function destination(item: Activity) {
 
   return {
     title: item.essay?.title ?? item.note ?? "Proposta de redação",
-    detail: ["Proposta", item.essay?.year].filter(Boolean).join(" · "),
+    detail: ["Proposta", item.essay?.year ? String(item.essay.year) : ""].filter(
+      Boolean,
+    ),
     note: item.note?.trim(),
     group: "Redações",
     label: "Abrir proposta",

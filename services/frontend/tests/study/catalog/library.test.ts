@@ -93,8 +93,10 @@ test("cada área vira uma prateleira de cartões de curso com o progresso em ilh
   expect(html).toContain('<article class="sheet st-card">');
   expect(html).toContain('<a href="/aulas/matematica">Matemática</a></h3>');
   expect(html).toContain("Frações, proporções e probabilidade.");
-  expect(html).toContain("2 etapas");
-  expect(html).toContain("2 aulas");
+  expect(html).toContain('<span class="meta st-card-counts">');
+  expect(html).toContain("<b>2</b> etapas");
+  expect(html).toContain("<b>2</b> aulas");
+  expect(html).toContain('data-variant="glyph"');
   expect(html).toContain('data-island="course-progress"');
   expect(html).toContain('data-island-props="{&quot;slug&quot;:&quot;matematica&quot;');
   expect(html).not.toContain("Ver todos");

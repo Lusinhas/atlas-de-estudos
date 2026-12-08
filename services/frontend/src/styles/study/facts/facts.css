@@ -1,15 +1,5 @@
 .st-facts {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-1) var(--space-4);
   color: var(--text-faint);
   font: var(--size-small) / 1.3 var(--font-ui);
   font-variant-numeric: tabular-nums;
-}
-
-.st-box-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-4);
 }

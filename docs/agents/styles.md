@@ -372,8 +372,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/base/index.ts) — Carrega o ritmo das páginas de estudo, os painéis, as linhas de lista e as marcas compartilhadas.
 - [marks.css](../../services/frontend/src/styles/study/base/marks.css) — Define o marcador das linhas, o ponto de estado, o título e o detalhe da linha, o rótulo em caixa normal e a marca **Concluída** com o círculo verde que entra com escala.
-- [panel.css](../../services/frontend/src/styles/study/base/panel.css) — Desenha o painel com borda de 1 px e a sombra de repouso, recorta o fim das caixas de lista, as barras de título dos painéis e das janelas do leitor com título sem serifa e ícone na cor da área e a moldura dos ícones.
-- [rows.css](../../services/frontend/src/styles/study/base/rows.css) — Dispõe as linhas de item e de rodapé na grade de três colunas, separa-as com linhas de 1 px, realça a linha sob o ponteiro com a sobreposição e a seta que avança, alinha os dados, o tempo com relógio e a etiqueta de curso e marca a página atual com a seleção suave.
+- [panel.css](../../services/frontend/src/styles/study/base/panel.css) — Desenha o painel com borda de 1 px e a sombra de repouso, recorta o fim das caixas de lista, alinha à borda as quantidades dos cabeçalhos de caixa, as barras de título dos painéis e das janelas do leitor com título sem serifa e ícone na cor da área e a moldura dos ícones.
+- [rows.css](../../services/frontend/src/styles/study/base/rows.css) — Dispõe as linhas de item e de rodapé com o marcador no recuo da caixa, separa-as com linhas de 1 px, realça a linha sob o ponteiro com a sobreposição e a seta que avança, colore o tempo com relógio e a etiqueta de curso e marca a página atual com a seleção suave.
 - [shell.css](../../services/frontend/src/styles/study/base/shell.css) — Dá às páginas de estudo, ao leitor e ao treino surpresa uma só grade com 24 px entre os blocos (16 px no celular), aproxima o caminho da abertura, remove o traço da abertura, fixa a coluna lateral a partir de 961 px e formata o estado vazio e o convite ao visitante.
 
 ### [study/closing/](../../services/frontend/src/styles/study/closing/)
@@ -425,7 +425,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/facts/](../../services/frontend/src/styles/study/facts/)
 
 - [index.ts](../../services/frontend/src/styles/study/facts/index.ts) — Carrega os dados e as indicações em linha logo depois da base, antes das folhas das áreas.
-- [facts.css](../../services/frontend/src/styles/study/facts/facts.css) — Separa os dados das linhas por espaço, com números tabulares, e dispõe as quantidades à direita dos cabeçalhos de caixa.
+- [facts.css](../../services/frontend/src/styles/study/facts/facts.css) — Dá aos dados em linha do leitor a cor discreta e os números tabulares; os separadores vêm da linha de metadados compartilhada.
 
 ### [study/labs/](../../services/frontend/src/styles/study/labs/)
 
@@ -438,8 +438,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/library/](../../services/frontend/src/styles/study/library/)
 
 - [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega as linhas de catálogo dos treinos, o estado das linhas e dos cartões e a paginação da biblioteca.
-- [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Desenha a caixa de linhas de catálogo dos treinos e cada linha com o ícone, o título que cobre a linha, a descrição em até duas linhas e os dados com ícones alinhados ao centro, com foco na linha inteira e os dados sob o título no celular.
-- [status.css](../../services/frontend/src/styles/study/library/status.css) — Dispõe o placar com barra e unidade e a indicação Começar, Continuar ou Rever, que reage à passagem sobre a linha ou o cartão.
+- [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Desenha a caixa de linhas de catálogo dos treinos e cada linha com o ladrilho do ícone alinhado ao topo e ao recuo da caixa, o título que cobre a linha, a descrição em até duas linhas e os contadores, com foco na linha inteira.
+- [status.css](../../services/frontend/src/styles/study/library/status.css) — Separa por um fio o estado da linha do catálogo e dispõe o placar com barra e unidade e a indicação Começar, Continuar ou Rever, que reage à passagem sobre a linha ou o cartão; no celular, o estado desce sob o texto.
 - [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a paginação em botões compactos com a página atual preenchida e contorno no modo de alto contraste.
 
 ### [study/reader/](../../services/frontend/src/styles/study/reader/)

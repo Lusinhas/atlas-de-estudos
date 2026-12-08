@@ -1,17 +1,17 @@
 import type { ReactNode } from "react";
-import { Data, type Datum } from "./rows";
+import { type Count, Counts } from "./rows";
 
 interface ItemProps {
   href: string;
   title: string;
   description?: string;
   icon: ReactNode;
-  facts: Datum[];
+  counts: Count[];
   status?: ReactNode;
 }
 
 export function CatalogItem(props: ItemProps) {
-  const { href, title, description, icon, facts, status } = props;
+  const { href, title, description, icon, counts, status } = props;
 
   return (
     <article className="st-item">
@@ -23,8 +23,8 @@ export function CatalogItem(props: ItemProps) {
           <a href={href}>{title}</a>
         </h3>
         {description && <p>{description}</p>}
+        <Counts items={counts} className="st-item-counts" />
       </div>
-      <Data items={facts} plain className="st-item-facts" />
       {status && <div className="st-item-status">{status}</div>}
     </article>
   );
