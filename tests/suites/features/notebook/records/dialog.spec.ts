@@ -1,4 +1,4 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 import { enter, notebookSite, student } from "~/features/notebook/account/site";
 
 test.describe.configure({ timeout: 90_000 });
@@ -36,13 +36,16 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
 
     await remove.click();
     await expect(confirmation).toBeVisible();
+    const closing = await watch(confirmation, "data-closing");
+    const leaving = await watch(note, "data-leaving");
     await confirmation.getByRole("button", { name: "Remover registro" }).click();
-    await expect(confirmation).toHaveAttribute("data-closing", "confirmed");
-    await expect(note).toHaveAttribute("data-leaving");
 
     await expect(
       page.getByRole("heading", { name: "Comece seu caderno" }),
     ).toBeVisible();
+    await expect(note).toHaveCount(0);
+    expect(await closing.jsonValue()).toContain("confirmed");
+    expect(await leaving.jsonValue()).not.toHaveLength(0);
     await expect(page.getByRole("heading", { name: "Seus registros" })).toBeFocused();
   } finally {
     await site.close();
@@ -69,4 +72,21 @@ async function pressTwice(page: Page, key: string) {
   await page.keyboard.press(key);
 
   return times.evaluate(([first, second]) => second - first);
+}
+
+function watch(target: Locator, attribute: string) {
+  return target.evaluateHandle((node, name) => {
+    const seen: string[] = [];
+    const observer = new MutationObserver(() => {
+      const value = node.getAttribute(name);
+
+      if (value !== null) {
+        seen.push(value);
+      }
+    });
+
+    observer.observe(node, { attributes: true, attributeFilter: [name] });
+
+    return seen;
+  }, attribute);
 }

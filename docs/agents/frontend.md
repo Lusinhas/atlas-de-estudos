@@ -468,7 +468,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
 
-- [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica a coleção e a busca do endereço, mostra a barra de filtros, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada. A área dos registros anima a altura ao filtrar, e o aviso de lista vazia esmaece.
+- [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica a coleção e a busca do endereço, mostra a barra de filtros, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada. A área dos registros anima a altura ao filtrar, os registros que saem esperam a saída com `useLeaving`, e o aviso de lista vazia esmaece.
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros.
 - [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, áreas, ícones, etiquetas e o resumo de cada linha e prepara o texto pesquisável.
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava a remoção no caderno da conta.
@@ -550,7 +550,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
 
-- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai.
+- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe a tela do caderno de erros.
 - [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a matéria e a data, a resposta riscada e o motivo em caneta vermelha em linhas de metadados, Praticar de novo e a edição da classificação.
 - [practice.tsx](../../services/frontend/src/features/notebook/review/practice.tsx) — Procura outra questão do assunto, leva o foco à questão encontrada e agenda a revisão espaçada.
@@ -619,7 +619,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a página da biblioteca sem rede e reexporta a consulta ao catálogo.
 - [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio com Explorar aulas e a biblioteca do aparelho, com as abas do caderno para quem entrou.
 - [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, já com a preseleção de ?aula=, o tamanho calculado ao escolher e Baixar no aparelho, em três etapas animadas.
-- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com Abrir sem rede como ação de cada linha e Remover separado. Um download removido sai com esmaecimento antes de deixar a lista.
+- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com Abrir sem rede como ação de cada linha e Remover separado. Um download removido sai com esmaecimento e encolhe antes de deixar a lista, por `useLeaving`.
 - [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém a aula escolhida, consulta o conjunto ao escolher, calcula o tamanho e guarda o pacote no aparelho.
 
 **[features/offline/questions/](../../services/frontend/src/features/offline/questions/)**
@@ -1332,7 +1332,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/settings/nav/index.ts) — Reúne o modelo e o desenho do menu de configurações.
 - [menu.ts](../../services/frontend/src/ui/settings/nav/menu.ts) — Define o menu de configurações (rótulo, contexto, volta e grupos de links com ícone e palavras-chave), encontra o item da página aberta e filtra os itens sem acentos. O menu pode trocar o texto de apoio da busca em `placeholder`.
-- [nav.tsx](../../services/frontend/src/ui/settings/nav/nav.tsx) — Desenha no menu lateral **Voltar ao Atlas**, a linha de contexto, **Buscar configurações** (revelada depois da hidratação; sem JavaScript, a lista inteira) e os grupos com a página aberta no fundo suave. O texto de apoio vem de `placeholder`, com **Buscar configurações** por padrão.
+- [nav.tsx](../../services/frontend/src/ui/settings/nav/nav.tsx) — Desenha no menu lateral **Voltar ao Atlas**, a linha de contexto, **Buscar configurações** (revelada depois da hidratação; sem JavaScript, a lista inteira) e os grupos com a página aberta no fundo suave. O texto de apoio vem de `placeholder`, com **Buscar configurações** por padrão. Os grupos e os itens que a busca tira saem com `useLeaving`.
 
 **[ui/settings/page/](../../services/frontend/src/ui/settings/page/)**
 
@@ -1464,8 +1464,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/interaction/](../../services/frontend/src/ui/interaction/)**
 
-- [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão, o anel de foco animado e a leitura dos tokens de movimento.
+- [index.ts](../../services/frontend/src/ui/interaction/index.ts) — Expõe o ajuste animado dos botões de conclusão, o anel de foco animado, a lista que espera a saída das linhas removidas e a leitura dos tokens de movimento.
 - [focus.ts](../../services/frontend/src/ui/interaction/focus.ts) — Liga, a partir de `entryMotion`, o anel de foco que aparece inteiro no primeiro quadro e afina de 4 para 2 px em `--duration-quick`. Com movimento reduzido ou sem contorno, nada anima.
+- [leave.ts](../../services/frontend/src/ui/interaction/leave.ts) — `useLeaving` mantém na lista, na posição anterior, as linhas que saíram dos itens, marca cada uma com `data-exiting` e `inert`, anima a opacidade, a altura, o recuo e a margem até zero e só então a tira; com movimento reduzido, a linha sai de imediato, e uma linha que volta antes do fim recupera o estado. O contêiner recebe `list` e tem um filho por linha, na ordem de `entries`.
 - [resize.ts](../../services/frontend/src/ui/interaction/resize.ts) — Mede a largura antes e depois da mudança de estado e respeita a preferência por movimento reduzido.
 - [tokens.ts](../../services/frontend/src/ui/interaction/tokens.ts) — Lê as durações e curvas de movimento dos tokens com uma única regra de valor ausente.
 

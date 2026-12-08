@@ -3,6 +3,7 @@ import type { Entry } from "~/features/notebook/database";
 import { Filters, useFilterUrl } from "~/features/notebook/filters";
 import { fold } from "~/features/notebook/highlight";
 import { Confirm } from "~/features/notebook/shared";
+import { useLeaving } from "~/ui/interaction";
 import { useAnimatedSize } from "~/ui/motion";
 import { arrange, belongs, collections, identity, type RecordItem } from "./model";
 import { useRemoval } from "./removal";
@@ -32,6 +33,9 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
   const exiting = leaving && identity(leaving);
   const key = shown.map((item) => identity(item)).join(" ");
   const list = useAnimatedSize<HTMLDivElement>(key);
+  const visible = useLeaving<RecordItem, HTMLDivElement>(shown, (item) =>
+    identity(item),
+  );
 
   useEffect(() => setReady(true), []);
 
@@ -47,20 +51,25 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
         counts={tally(records)}
         shown={shown.length}
       />
-      {shown.length > 0 ? (
-        <div className="nb-rows nb-list" data-ready={ready || undefined}>
-          {shown.map((item) => (
+      {visible.entries.length > 0 && (
+        <div
+          className="nb-rows nb-list"
+          ref={visible.list}
+          data-ready={ready || undefined}
+        >
+          {visible.entries.map(({ key, item }) => (
             <Row
-              key={identity(item)}
+              key={key}
               item={item}
               term={filter.query}
-              leaving={identity(item) === exiting}
+              leaving={key === exiting}
               left={removal.left}
               remove={() => removal.ask(item)}
             />
           ))}
         </div>
-      ) : (
+      )}
+      {shown.length === 0 && (
         <p className="nb-none arrive" role="status">
           Nenhum registro corresponde à seleção.
         </p>
