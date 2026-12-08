@@ -71,7 +71,15 @@ A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend 
 Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. Use esse total nas linhas, nos cartões e na abertura do curso, em vez de somar de novo no navegador.
 
 - [Filtros e minutos da biblioteca](../../services/backend/src/features/study/facets/totals.rs)
+
+O documento de estudo da aula pode trazer a pergunta rápida em `check`, que o leitor recebe em `study.check` e corrige no aparelho, fora da verificação. O editor lê e grava a pergunta pelo detalhe da aula, e a importação confere o mesmo formato.
+
+- [Regras da pergunta rápida](../../services/backend/src/features/editor/lesson/check.rs)
+- [Documento de estudo no editor](../../services/backend/src/features/editor/lesson/study.rs)
+- [Pergunta rápida no OpenAPI](../../services/backend/src/contracts/reading/supplement/check.rs)
 - [Minutos no SQL da biblioteca](../../services/backend/tests/listing/courses.rs)
+- [Regras, importação e SQL da pergunta rápida](../../services/backend/tests/lesson/)
+- [Pergunta rápida no editor](../../services/backend/tests/http/roles/lessons.rs)
 
 O endereço do leitor conserva o modo por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, abre com a caixa da aula, que traz as ferramentas de leitura e a sequência de modos, apresenta cada modo em caixas numeradas pela mesma lista do sumário (`contents/entries.ts` e `boxes/numbers.ts`) e troca de modo pelo histórico do navegador, sem recarregar a página. Todos os modos terminam nas caixas de fontes e de anotações e no bloco **Ao terminar**, que reúne o resumo da leitura e da verificação, a conclusão e um único próximo passo calculado em `completion/next.ts`. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
 

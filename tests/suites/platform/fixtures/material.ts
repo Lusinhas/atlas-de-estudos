@@ -16,6 +16,17 @@ const example = {
   answer: "Dez metros.",
 };
 const context = [...text, { type: "figure", asset: { key: figure, alt: "Escala" } }];
+const check = {
+  prompt:
+    "Numa planta na escala 1:500, uma parede mede 3 cm. " +
+    "Qual é o comprimento real da parede?",
+  choices: [
+    { letter: "A", content: "15 m" },
+    { letter: "B", content: "150 m" },
+  ],
+  answer: "A",
+  explanation: "Em 1:500, 3 cm representam 1.500 cm, ou seja, 15 m.",
+};
 const assessment = [1, 2, 3].map((length) => ({
   prompt: `Se 1 cm representa 10 m, quantos metros correspondem a ${length} cm?`,
   choices: [String(length * 10), String(length * 100)],
@@ -128,6 +139,7 @@ function training(db: Database, date: string, lesson: string) {
           concept: null,
           guided: null,
           assessment,
+          check,
           examples: [example],
           editorialComment: "Nota de revisão da aula",
         }),

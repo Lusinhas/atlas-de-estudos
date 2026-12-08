@@ -211,7 +211,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
       - [catalog.ts](../../tests/suites/platform/fixtures/catalog.ts) — Define os registros de prova, questão e aula e prepara o catálogo, a categoria de matemática e a conta editorial para os testes locais.
       - [index.ts](../../tests/suites/platform/fixtures/index.ts) — Expõe o conteúdo de teste e a operação de preparação usados pelos testes HTTP e de navegador.
-      - [material.ts](../../tests/suites/platform/fixtures/material.ts) — Prepara atividades de leitura, treino, redação e estratégias, com a categoria de linguagens, no D1 local e grava no R2 a figura usada nos testes.
+      - [material.ts](../../tests/suites/platform/fixtures/material.ts) — Prepara atividades de leitura, treino, redação e estratégias, com a categoria de linguagens e a pergunta rápida da aula Unidades do desenho, no D1 local e grava no R2 a figura usada nos testes.
       - [recovery.ts](../../tests/suites/platform/fixtures/recovery.ts) — Prepara hashes de códigos descartáveis, com expirações distintas, e uma segunda credencial sintética para testar recuperação e MFA.
       - [students.ts](../../tests/suites/platform/fixtures/students.ts) — Prepara estudantes, sessões e confirmações descartáveis no D1 temporário dos contratos de acesso.
     - **health/**

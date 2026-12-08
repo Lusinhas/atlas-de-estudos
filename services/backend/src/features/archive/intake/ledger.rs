@@ -2,7 +2,7 @@ use serde_json::{Value, json};
 use std::collections::{BTreeMap, BTreeSet};
 
 use crate::features::archive::format::Table;
-use crate::features::editor::icon;
+use crate::features::editor::{icon, lesson};
 use crate::transport::response::Result;
 
 #[derive(Default)]
@@ -19,6 +19,7 @@ impl Ledger {
             "assets" => self.image(row),
             "areas" => self.declared.extend(text(row, "slug")),
             "courses" | "subjects" => self.referenced.extend(text(row, "area")),
+            "lesson_studies" => lesson::document(&row["document"])?,
             _ => {}
         }
 

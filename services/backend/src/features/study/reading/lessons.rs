@@ -18,11 +18,12 @@ const DETAIL: &str = r#"
     WHERE (l.id = ?1 OR l.slug = ?1 OR l.urlSlug = ?1)
         AND (?2 = '' OR l.courseSlug = ?2)
         AND (?3 = '' OR (l.courseSlug = ?4) = (?3 = 'strategy'))
-    ORDER BY l.position
+    ORDER BY l.position, s.source_key IS NOT r.source_key
     LIMIT 1
 "#;
 
-const STUDY: [&str; 11] = [
+const STUDY: [&str; 12] = [
+    "check",
     "coursePosition",
     "courseTotal",
     "examples",
