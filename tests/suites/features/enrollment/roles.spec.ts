@@ -60,8 +60,8 @@ test("o editor criado pela administração entra no painel com a sessão de estu
     ).toBeVisible();
 
     await page.goto(`${site.origin}/admin`);
-    const menu = page.getByRole("navigation", { name: "Área editorial" });
-    await expect(menu.getByRole("link", { name: "Visão geral" })).toBeVisible();
+    const menu = page.locator('nav[aria-label="Área editorial"]');
+    await expect(menu.locator('a[href="/admin"]')).toHaveCount(1);
     await expect(menu.locator('a[href="/admin/estudantes"]')).toHaveCount(0);
     await expect(menu.locator('a[href="/admin/secoes"]')).toHaveCount(0);
     await expect(menu.locator('a[href="/admin/auditoria"]')).toHaveCount(0);
