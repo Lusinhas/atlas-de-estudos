@@ -53,7 +53,7 @@ function Tally({
   const share = total ? Math.round((next.done / total) * 100) : 0;
 
   return (
-    <div className="st-tally">
+    <div className="st-tally arrive">
       <p className="st-tally-share">
         <b>{share}%</b>
         <span>

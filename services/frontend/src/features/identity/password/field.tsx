@@ -39,7 +39,9 @@ export function Secret({ label, name = "password", creating = false }: SecretPro
           aria-controls={id}
           onClick={() => reveal(!visible)}
         >
-          <Icon name={visible ? "hide" : "show"} size={16} />
+          <span key={visible ? "hide" : "show"} className="arrive">
+            <Icon name={visible ? "hide" : "show"} size={16} />
+          </span>
         </button>
       </div>
       {creating && <Requirement id={hint} state={length} />}

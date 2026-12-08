@@ -14,24 +14,32 @@
 
   :root:not(:active-view-transition-type(atlas-theme))::view-transition-group(root),
   :root:not(:active-view-transition-type(atlas-theme))::view-transition-new(root),
-  ::view-transition-group(atlas-page) {
+  ::view-transition-group(atlas-page),
+  ::view-transition-group(atlas-bar),
+  ::view-transition-new(atlas-bar),
+  ::view-transition-group(atlas-side),
+  ::view-transition-new(atlas-side) {
     animation: none;
   }
 
-  :root:not(:active-view-transition-type(atlas-theme))::view-transition-old(root) {
+  :root:not(:active-view-transition-type(atlas-theme))::view-transition-old(root),
+  ::view-transition-old(atlas-bar),
+  ::view-transition-old(atlas-side) {
     display: none;
+  }
+
+  ::view-transition-group(atlas-bar) {
+    z-index: 1;
+  }
+
+  :root:active-view-transition-type(atlas-theme)::view-transition-old(root),
+  :root:active-view-transition-type(atlas-theme)::view-transition-new(root) {
+    animation-duration: var(--duration-slow);
+    animation-timing-function: var(--ease-in-out);
   }
 
   ::view-transition-old(atlas-page) {
     animation: atlas-leave var(--duration-instant) var(--ease-in) both;
-  }
-
-  :root:where([data-section-page]):active-view-transition-type(
-    atlas-navigation
-  )::view-transition-old(atlas-page),
-  .section-arrival::view-transition-old(atlas-page) {
-    display: none;
-    animation: none;
   }
 
   ::view-transition-new(atlas-page) {
@@ -39,39 +47,50 @@
   }
 
   .arriving main {
-    animation: atlas-arrive var(--duration-page) var(--ease-out) backwards;
+    animation: atlas-enter var(--duration-page) var(--ease-out) backwards;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (min-width: 1024px) {
+  :where(
+      :root:active-view-transition:not(
+        :active-view-transition-type(atlas-swap, atlas-theme)
+      )
+    )
+    .mast {
+    view-transition-name: atlas-bar;
   }
 
-  .arriving #atlas {
-    animation: atlas-viewport var(--duration-page);
+  :where(
+      :root:active-view-transition:not(
+        :active-view-transition-type(atlas-swap, atlas-theme)
+      )
+    )
+    #atlas
+    > .side {
+    view-transition-name: atlas-side;
   }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  ::view-transition-group(atlas-swap) {
-    animation: none;
+  ::view-transition-group(*.atlas-swap) {
+    animation-duration: var(--duration-base);
+    animation-timing-function: var(--ease-snap);
   }
 
-  ::view-transition-old(atlas-swap) {
+  ::view-transition-old(*.atlas-swap) {
     animation: atlas-leave var(--duration-quick) var(--ease-in) both;
   }
 
-  ::view-transition-new(atlas-swap) {
+  ::view-transition-new(*.atlas-swap) {
     animation: atlas-fade var(--duration-base) var(--ease-out) both;
   }
 
-  ::view-transition-old(atlas-swap),
-  ::view-transition-new(atlas-swap) {
+  ::view-transition-old(*.atlas-swap),
+  ::view-transition-new(*.atlas-swap) {
     height: auto;
     object-fit: none;
     object-position: 50% 0;
-  }
-}
-
-@keyframes atlas-viewport {
-  from,
-  to {
-    overflow-x: clip;
   }
 }
 
@@ -81,15 +100,9 @@
   }
 }
 
-@keyframes atlas-arrive {
-  from {
-    transform: translateX(var(--arrival-offset, 24px));
-  }
-}
-
 @keyframes atlas-enter {
   from {
     opacity: 0;
-    transform: translateX(var(--arrival-offset, 24px));
+    translate: 0 var(--space-2);
   }
 }

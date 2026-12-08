@@ -82,7 +82,9 @@ function Deliver({ session, grading, deliver }: Omit<BarProps, "now">) {
       onClick={deliver}
     >
       <Icon name="done" size={16} />
-      {label}
+      <span key={label} className="arrive">
+        {label}
+      </span>
     </button>
   );
 }

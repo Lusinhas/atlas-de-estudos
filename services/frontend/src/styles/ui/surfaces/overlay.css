@@ -50,8 +50,13 @@ dialog[open][data-closing] {
   }
 }
 
+:root:has(dialog:modal) {
+  overflow: hidden;
+}
+
 dialog::backdrop {
   background: var(--backdrop);
+  backdrop-filter: var(--scrim-blur);
   opacity: 0;
   transition:
     opacity var(--duration-base) var(--ease-in),
@@ -63,6 +68,11 @@ dialog[open]::backdrop {
   opacity: 1;
   transition-duration: var(--duration-slow);
   transition-timing-function: var(--ease-out);
+}
+
+dialog[open][data-closing]::backdrop {
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-in);
 }
 
 @starting-style {

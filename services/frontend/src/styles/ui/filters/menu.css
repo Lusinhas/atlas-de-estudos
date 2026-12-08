@@ -49,6 +49,22 @@
   list-style: none;
 }
 
+.filters-options > li {
+  transition:
+    opacity var(--duration-quick) var(--ease-out),
+    display var(--duration-quick) allow-discrete;
+}
+
+.filters-options > li[hidden] {
+  opacity: 0;
+}
+
+@starting-style {
+  .filters-options > li:not([hidden]) {
+    opacity: 0;
+  }
+}
+
 .filters-option > .icon {
   flex: none;
   visibility: hidden;

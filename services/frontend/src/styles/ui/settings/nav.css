@@ -23,6 +23,14 @@
   position: relative;
   display: flex;
   margin: var(--space-1) 0;
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    visibility 0s;
+}
+
+.settings-find[hidden] {
+  visibility: hidden;
+  opacity: 0;
 }
 
 .settings-find > .icon {
@@ -48,6 +56,18 @@
   gap: var(--space-1);
 }
 
+.settings-group,
+.settings-group li {
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+@starting-style {
+  .settings-group,
+  .settings-group li {
+    opacity: 0;
+  }
+}
+
 .settings-none {
   padding: var(--space-3);
   color: var(--text-faint);
@@ -60,7 +80,7 @@
   }
 }
 
-@container side (width < 120px) {
+@container side (width < 80px) {
   .settings-context,
   .settings-find,
   .settings-none {

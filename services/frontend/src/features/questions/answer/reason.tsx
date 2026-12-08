@@ -60,7 +60,9 @@ export function Reason({ id }: { id: string }) {
             onClick={save}
           >
             <Icon name="later" size={16} />
-            {pending ? "Salvando…" : "Salvar motivo"}
+            <span key={pending ? "pending" : "idle"} className="arrive">
+              {pending ? "Salvando…" : "Salvar motivo"}
+            </span>
           </button>
           <Toast
             message={notice?.message ?? ""}

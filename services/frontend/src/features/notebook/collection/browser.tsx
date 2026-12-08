@@ -3,6 +3,7 @@ import type { Entry } from "~/features/notebook/database";
 import { Filters, useFilterUrl } from "~/features/notebook/filters";
 import { fold } from "~/features/notebook/highlight";
 import { Confirm } from "~/features/notebook/shared";
+import { useAnimatedSize } from "~/ui/motion";
 import { arrange, belongs, collections, identity, type RecordItem } from "./model";
 import { useRemoval } from "./removal";
 import { Row } from "./row";
@@ -29,6 +30,8 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
     (item) => belongs(item, filter.group) && item.search.includes(term),
   );
   const exiting = leaving && identity(leaving);
+  const key = shown.map((item) => identity(item)).join(" ");
+  const list = useAnimatedSize<HTMLDivElement>(key);
 
   useEffect(() => setReady(true), []);
 
@@ -37,7 +40,7 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
   }
 
   return (
-    <div className="nb-browser">
+    <div className="nb-browser" ref={list}>
       <Filters
         filter={filter}
         options={collections}
@@ -58,7 +61,7 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
           ))}
         </div>
       ) : (
-        <p className="nb-none" role="status">
+        <p className="nb-none arrive" role="status">
           Nenhum registro corresponde à seleção.
         </p>
       )}

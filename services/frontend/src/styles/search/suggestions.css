@@ -153,3 +153,21 @@
     clip-path: none;
   }
 }
+
+.search-menu [role="option"],
+.search-menu .all-results {
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-snap);
+}
+
+@starting-style {
+  .search-menu [role="option"],
+  .search-menu .all-results {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--space-1));
+  }
+}

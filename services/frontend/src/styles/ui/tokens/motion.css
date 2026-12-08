@@ -11,7 +11,7 @@
   --duration-base: 180ms;
   --duration-release: 280ms;
   --duration-slow: 260ms;
-  --duration-page: 280ms;
+  --duration-page: 220ms;
   --stagger: 24ms;
   --cadence-blink: 1s;
   --cadence-loading: 1.2s;

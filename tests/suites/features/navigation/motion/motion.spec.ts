@@ -99,10 +99,10 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
   await expect(page.getByRole("main")).not.toHaveAttribute("aria-busy", "true");
 });
 
-test("as seções deslizam na direção de leitura e respeitam movimento reduzido", async ({
+test("as páginas esmaecem e sobem com a moldura parada e respeitam movimento reduzido", async ({
   page,
 }) => {
-  const distance = (page.viewportSize()?.width ?? 1440) <= 720 ? 16 : 36;
+  const bar = (page.viewportSize()?.width ?? 1440) >= 1024 ? "atlas-bar" : "none";
   await page.addInitScript(() => {
     window.addEventListener("pagereveal", ({ viewTransition }) => {
       if (!viewTransition) {
@@ -112,16 +112,17 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
       void viewTransition.ready.then(() => {
         const root = document.documentElement;
         const arrival = getComputedStyle(root, "::view-transition-new(atlas-page)");
+        const leaving = getComputedStyle(root, "::view-transition-old(atlas-page)");
         const marker = document.querySelector(".sections-rail .tab-mark");
-        if (!marker) {
-          return;
-        }
+        const shell = document.querySelector(".mast");
 
-        const tab = getComputedStyle(marker);
-
-        root.dataset.turn = [arrival.animationDuration, tab.transitionDuration].join(
-          "|",
-        );
+        root.dataset.turn = [
+          arrival.animationName,
+          arrival.animationDuration,
+          leaving.animationDuration,
+          marker ? getComputedStyle(marker).transitionDuration : "",
+          shell ? getComputedStyle(shell).viewTransitionName : "",
+        ].join("|");
       });
     });
   });
@@ -130,8 +131,8 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
 
   await (await section(page, "Treinos")).click();
 
-  const turn = "0.28s|0.26s, 0.26s";
-  await expect.poll(() => movement(page)).toBe(`${turn}|${distance}px`);
+  const turn = `atlas-enter|0.22s|0.08s|0.26s, 0.26s|${bar}`;
+  await expect.poll(() => movement(page)).toBe(turn);
   const curve = "cubic-bezier(0.22, 1, 0.36, 1)";
   await expect
     .poll(() =>
@@ -144,7 +145,6 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
       ),
     )
     .toBe(curve);
-  await expect.poll(() => previousSection(page)).toBe("none");
   expect(
     await page.evaluate(() => ({
       referrer: document.referrer,
@@ -154,13 +154,12 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
   await expect(await section(page, "Treinos")).toBeInViewport();
   await (await section(page, "Aulas")).click();
 
-  await expect.poll(() => movement(page)).toBe(`${turn}|-${distance}px`);
-  await expect.poll(() => previousSection(page)).toBe("none");
+  await expect.poll(() => movement(page)).toBe(turn);
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await (await section(page, "Treinos")).click();
 
-  await expect.poll(() => movement(page)).toBe(`0s|0s, 0s|${distance}px`);
+  await expect.poll(() => movement(page)).toBe("none|0s|-|0s, 0s|-");
 });
 
 async function section(page: Page, name: string) {
@@ -176,14 +175,6 @@ async function section(page: Page, name: string) {
     .getByRole("link", { name, exact: true });
 }
 
-function previousSection(page: Page) {
-  return page.evaluate(
-    () =>
-      getComputedStyle(document.documentElement, "::view-transition-old(atlas-page)")
-        .display,
-  );
-}
-
 function movement(page: Page) {
   return page.evaluate(() => {
     const root = document.documentElement;
@@ -194,19 +185,22 @@ function movement(page: Page) {
       return "";
     }
 
-    const visual =
+    const content = getComputedStyle(screen);
+
+    return (
       root.dataset.turn ??
       [
-        getComputedStyle(screen).animationDuration,
+        content.animationName,
+        content.animationDuration,
+        "-",
         getComputedStyle(marker).transitionDuration,
-      ].join("|");
-    const offset = getComputedStyle(root).getPropertyValue("--arrival-offset");
-
-    return [visual, offset].join("|");
+        "-",
+      ].join("|")
+    );
   });
 }
 
-test("a entrada alternativa contém o deslocamento e libera a largura ao terminar", async ({
+test("a entrada alternativa sobe o conteúdo sem rolagem lateral e termina parada", async ({
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
@@ -214,43 +208,39 @@ test("a entrada alternativa contém o deslocamento e libera a largura ao termina
   const layout = await page.evaluate(() => {
     const root = document.documentElement;
     root.classList.add("arriving");
-    const wrapper = document.getElementById("atlas");
     const main = document.querySelector("main");
-    if (!wrapper || !main) {
-      throw new Error("O arquivo de provas precisa do conteúdo e de seu contêiner.");
+    if (!main) {
+      throw new Error("O arquivo de provas precisa do conteúdo.");
     }
 
-    const animations = [...wrapper.getAnimations(), ...main.getAnimations()];
+    const animations = main.getAnimations();
     for (const animation of animations) {
       animation.pause();
       animation.currentTime = 0;
     }
 
-    const moving = main.getBoundingClientRect().right > innerWidth;
+    const start = getComputedStyle(main);
+    const rising = { translate: start.translate, opacity: start.opacity };
     const horizontal = root.scrollWidth > innerWidth;
     for (const animation of animations) {
       animation.finish();
     }
 
-    return {
-      moving,
-      horizontal,
-      released: getComputedStyle(wrapper).overflowX,
-      transform: getComputedStyle(main).transform,
-    };
+    const end = getComputedStyle(main);
+
+    return { rising, horizontal, translate: end.translate, opacity: end.opacity };
   });
   expect(layout).toEqual({
-    moving: true,
+    rising: { translate: "0px 8px", opacity: "0" },
     horizontal: false,
-    released: "visible",
-    transform: "none",
+    translate: "none",
+    opacity: "1",
   });
 });
 
 test("a transição compõe o conteúdo só durante a troca de documento e o histórico", async ({
   page,
 }) => {
-  const distance = (page.viewportSize()?.width ?? 1440) <= 720 ? 16 : 36;
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.addInitScript(() => {
     function snapshots() {
@@ -308,21 +298,14 @@ test("a transição compõe o conteúdo só durante a troca de documento e o his
     () => page.goForward({ waitUntil: "commit" }),
   ];
 
-  for (const [step, navigate] of transitions.entries()) {
+  for (const navigate of transitions) {
     await navigate();
-    await expect(root).toHaveAttribute(
-      "data-page-snapshots",
-      /^(false,true|fallback)$/,
-    );
+    await expect(root).toHaveAttribute("data-page-snapshots", /^(true,true|fallback)$/);
     await page.evaluate(() => document.activeViewTransition?.finished);
     await expect(content).toHaveCSS("view-transition-name", "none");
-    await expect(root).toHaveCSS(
-      "--arrival-offset",
-      `${step === 1 ? -distance : distance}px`,
-    );
 
     if ((await root.getAttribute("data-page-snapshots")) === "fallback") {
-      await expect(content).toHaveCSS("animation-name", "atlas-arrive");
+      await expect(content).toHaveCSS("animation-name", "atlas-enter");
     }
   }
 });

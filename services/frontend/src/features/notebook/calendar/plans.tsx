@@ -53,7 +53,7 @@ function Plan({ plan, index, answered }: PlanProps) {
   const done = list.filter((step) => answered(step.id)).length;
 
   return (
-    <article className="nb-plan">
+    <article className="nb-plan arrive">
       <header className="nb-group">
         <span className="nb-marker" aria-hidden="true">
           {String(index + 1)}

@@ -4,6 +4,7 @@ import { closeModal } from "~/features/identity/controls";
 import { IdentityFrame } from "~/features/identity/layout/status";
 import { read, type StudentSession, session } from "~/features/identity/session";
 import { Icon } from "~/ui/elements";
+import { useAnimatedSize } from "~/ui/motion";
 import { type Step, withStep } from "./links";
 import { Steps, Waiting } from "./steps";
 
@@ -67,6 +68,7 @@ function Access({ step, dismiss, closed }: AccessProps) {
   const [last, setLast] = useState(step);
   const shown = step ?? last;
   const state = useSession();
+  const body = useAnimatedSize<HTMLDivElement>(`${shown}|${state ? "ready" : "wait"}`);
   useModal(dialog, step, setLast);
   useBackdrop(dialog, dismiss);
   useFirstField(dialog, shown, state);
@@ -96,9 +98,11 @@ function Access({ step, dismiss, closed }: AccessProps) {
       >
         <Icon name="close" size={16} />
       </button>
-      <IdentityFrame.Provider value="dialog">
-        <Content step={shown} state={state} />
-      </IdentityFrame.Provider>
+      <div ref={body}>
+        <IdentityFrame.Provider value="dialog">
+          <Content step={shown} state={state} />
+        </IdentityFrame.Provider>
+      </div>
     </dialog>
   );
 }

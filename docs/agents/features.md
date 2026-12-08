@@ -15,7 +15,7 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 
 - [Renderização de HTML no servidor](../../services/frontend/src/application/server/render.tsx)
 - [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
-- [Transições entre seções](../../services/frontend/src/application/client/motion.ts)
+- [Transições entre páginas](../../services/frontend/src/application/client/motion.ts)
 - [Pausa das animações](../../services/frontend/src/ui/appearance/motion.ts)
 - [Tema claro, escuro ou do sistema](../../services/frontend/src/ui/appearance/theme.ts)
 - [Cenas 3D](../../services/frontend/src/ui/scene/)
@@ -25,6 +25,7 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 - [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/frame/header.spec.ts)
 - [Teste de movimento do Início](../../tests/suites/features/entry/home/motion.spec.ts)
 - [Teste de movimento no navegador](../../tests/suites/features/navigation/motion/motion.spec.ts)
+- [Teste da camada global de movimento](../../tests/suites/features/navigation/motion/layer.spec.ts)
 - [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
 
 ## Navegação e busca

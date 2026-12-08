@@ -11,6 +11,13 @@
     translate var(--duration-base) var(--ease-snap);
 }
 
+.nb-download[data-leaving] {
+  opacity: 0;
+  translate: 0 calc(-1 * var(--space-1));
+  transition-duration: var(--duration-quick);
+  transition-timing-function: var(--ease-in);
+}
+
 @starting-style {
   .nb-download {
     opacity: 0;

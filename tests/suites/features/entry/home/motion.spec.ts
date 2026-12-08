@@ -9,7 +9,7 @@ test("a abertura entra numa duração de página sem deslocar o conteúdo", asyn
   const stage = page.locator(".welcome-stage");
   const before = await stage.boundingBox();
 
-  expect(await entrance(page)).toEqual([0.28, 0.28, 0.28, 0.28]);
+  expect(await entrance(page)).toEqual([0.22, 0.22, 0.22, 0.22]);
   await expect(stage.locator("canvas")).toHaveAttribute("data-ready", "");
   expect(await stage.boundingBox()).toEqual(before);
   expect(await layoutShift(page)).toBeLessThan(0.01);

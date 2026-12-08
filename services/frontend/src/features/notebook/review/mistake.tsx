@@ -19,7 +19,7 @@ export function Mistake({ attempt, page }: Props) {
   const url = href(attempt.url);
 
   return (
-    <article className="nb-mistake">
+    <article className="nb-mistake arrive">
       <Facts attempt={attempt} />
       <h3>
         <a href={url}>{attempt.excerpt || attempt.title || "Abrir questão"}</a>

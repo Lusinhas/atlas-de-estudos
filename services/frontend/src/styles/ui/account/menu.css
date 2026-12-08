@@ -75,6 +75,13 @@
   padding-top: var(--space-2);
 }
 
+.menu-note {
+  opacity: 0;
+  transition:
+    opacity var(--duration-quick) var(--ease-in),
+    display var(--duration-quick) allow-discrete;
+}
+
 .menu-note:not([hidden]) {
   display: flex;
   align-items: center;
@@ -83,4 +90,13 @@
   padding: 0 var(--space-3);
   color: var(--text-faint);
   font: var(--size-small) / 1.4 var(--font-ui);
+  opacity: 1;
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-out);
+}
+
+@starting-style {
+  .menu-note:not([hidden]) {
+    opacity: 0;
+  }
 }

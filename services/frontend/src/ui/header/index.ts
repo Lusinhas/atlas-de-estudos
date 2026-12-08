@@ -1,11 +1,5 @@
 export * from "./motion";
-export {
-  isSectionPage,
-  sectionLink,
-  sectionNames,
-  sectionOrder,
-  sectionSlide,
-} from "./order";
+export { betweenSections, sectionLink, sectionNames, sectionOrder } from "./order";
 export * from "./side";
 export {
   announceSync,

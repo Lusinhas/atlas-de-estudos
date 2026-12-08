@@ -58,7 +58,9 @@ export function Setup({ catalog, start }: SetupProps) {
         )}
         <footer className="pr-foot sim-start">
           <button type="submit" className="button primary" disabled={pending}>
-            {pending ? "Preparando simulado…" : "Iniciar simulado"}
+            <span key={pending ? "pending" : "idle"} className="arrive">
+              {pending ? "Preparando simulado…" : "Iniciar simulado"}
+            </span>
             {!pending && <Icon name="arrow" size={16} />}
           </button>
         </footer>

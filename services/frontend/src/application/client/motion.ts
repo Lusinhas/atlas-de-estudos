@@ -1,12 +1,13 @@
 import {
+  betweenSections,
   enhanceMenu,
   sectionOrder,
-  sectionSlide,
   watchSide,
   watchSignOut,
 } from "~/ui/header";
 import { snapFocus } from "~/ui/interaction";
 import { slideMarks } from "~/ui/marks";
+import { watchPopovers } from "~/ui/motion";
 import { crossDocument } from "~/ui/navigation";
 
 import { departedSection, watchDeparture } from "./arrival";
@@ -17,6 +18,7 @@ export function entryMotion() {
   watchSide();
   watchSignOut();
   snapFocus();
+  watchPopovers();
 
   watchDeparture();
   const root = document.documentElement;
@@ -37,21 +39,13 @@ export function entryMotion() {
   const before = departedSection();
 
   function arrive(source = before) {
-    const distance = window.matchMedia("(max-width: 720px)").matches ? 16 : 36;
-    const slide = source === null ? undefined : sectionSlide(source, after, distance);
-    root.classList.toggle("section-arrival", slide !== undefined);
     if (source === null) {
       return;
     }
 
-    let offset = slide ?? (after >= 0 && after < source ? -36 : 36);
-    const activation = window.navigation?.activation;
-    if (slide && activation?.navigationType === "traverse" && activation.from) {
-      offset = activation.entry.index < activation.from.index ? -distance : distance;
-    }
+    const moved = betweenSections(source, after);
 
-    root.style.setProperty("--arrival-offset", `${offset}px`);
-    if (slide && !location.hash && document.activeElement === document.body) {
+    if (moved && !location.hash && document.activeElement === document.body) {
       main?.focus({ preventScroll: true });
     }
 

@@ -1,8 +1,9 @@
-import { type ReactNode, useEffect } from "react";
+import { type ReactNode, useEffect, useLayoutEffect, useRef } from "react";
 import { CreateMenu } from "~/features/editor/overview/create";
 import type { EditorState } from "~/features/editor/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
 import { Icon } from "~/ui/elements";
+import { paintTabs } from "~/ui/marks";
 import { creates, heading, questionRecord } from "./heading";
 
 interface ShellProps {
@@ -51,9 +52,17 @@ function Actions({ state }: { state: EditorState }) {
 function QuestionTabs({ state }: { state: EditorState }) {
   const record = `/admin/questoes/${encodeURIComponent(state.id)}`;
   const hints = state.mode === "pistas";
+  const rail = useRef<HTMLElement>(null);
+
+  useLayoutEffect(() => (rail.current ? paintTabs(rail.current) : undefined), []);
 
   return (
-    <nav className="tabs editor-tabs" aria-label="Partes da questão">
+    <nav
+      ref={rail}
+      className="tabs editor-tabs"
+      data-tab-strip
+      aria-label="Partes da questão"
+    >
       <a href={record} aria-current={hints ? undefined : "page"}>
         <Icon name="edit" size={16} />
         Registro

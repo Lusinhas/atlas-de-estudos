@@ -143,6 +143,24 @@
 
   .sim-card::backdrop {
     background: var(--backdrop);
+    backdrop-filter: var(--scrim-blur);
+    opacity: 0;
+    transition:
+      opacity var(--duration-base) var(--ease-in),
+      overlay var(--duration-base) allow-discrete,
+      display var(--duration-base) allow-discrete;
+  }
+
+  .sim-card:popover-open::backdrop {
+    opacity: 1;
+    transition-duration: var(--duration-slow);
+    transition-timing-function: var(--ease-out);
+  }
+
+  @starting-style {
+    .sim-card:popover-open::backdrop {
+      opacity: 0;
+    }
   }
 
   .sim-active .sim-rail {

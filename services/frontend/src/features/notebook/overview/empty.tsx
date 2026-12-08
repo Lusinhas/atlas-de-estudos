@@ -27,7 +27,13 @@ export function EmptyBook({ pending = false }: { pending?: boolean }) {
       <ul>
         {starts.map(([href, icon, title, text]) => (
           <li key={href}>
-            {pending ? <Ghost /> : <Start item={[href, icon, title, text]} />}
+            {pending ? (
+              <Ghost />
+            ) : (
+              <div className="arrive">
+                <Start item={[href, icon, title, text]} />
+              </div>
+            )}
           </li>
         ))}
       </ul>

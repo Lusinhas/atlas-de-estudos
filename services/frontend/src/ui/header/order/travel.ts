@@ -5,26 +5,16 @@ const destinations = [
   ...personal.map(([href]) => href),
 ];
 
-export function isSectionPage(path: string) {
-  return path !== "/admin" && destinations.includes(path);
-}
-
 export function sectionOrder(path: string) {
   return destinations.findIndex((href) => within(path, href));
 }
 
-export function sectionSlide(from: number, to: number, distance: number) {
+export function betweenSections(from: number, to: number) {
   const source = destinations[from];
   const target = destinations[to];
   const editorial = source === "/admin" || target === "/admin";
 
-  if (!source || !target || source === target || editorial) {
-    return;
-  }
-
-  return Math.min(to, sections.length) < Math.min(from, sections.length)
-    ? -distance
-    : distance;
+  return !!source && !!target && source !== target && !editorial;
 }
 
 export function sectionLink(path: string) {

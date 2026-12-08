@@ -32,6 +32,7 @@
 
   .side::backdrop {
     background: var(--backdrop);
+    backdrop-filter: var(--scrim-blur);
     opacity: 0;
     transition:
       opacity var(--duration-base) var(--ease-in),

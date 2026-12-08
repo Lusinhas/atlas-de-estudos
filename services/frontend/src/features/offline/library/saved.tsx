@@ -2,6 +2,7 @@ import { Box } from "~/features/notebook/layout";
 import { Notice } from "~/features/notebook/shared";
 import { type Item, readerUrl, removePacket } from "~/features/offline";
 import { Icon } from "~/ui/elements";
+import { afterMotion } from "~/ui/motion";
 import { type Downloads, size } from "./state";
 
 export function Saved({ downloads }: { downloads: Downloads }) {
@@ -63,12 +64,15 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
           type="button"
           className="button small quiet nb-remove"
           disabled={task.busy}
-          onClick={() =>
-            task.run(async () => {
+          onClick={(event) => {
+            const row = event.currentTarget.closest("li");
+
+            void task.run(async () => {
+              await leave(row);
               await removePacket(item.id);
               await saved.refresh();
-            }, "Download removido.")
-          }
+            }, "Download removido.");
+          }}
         >
           <Icon name="trash" size={16} />
           Remover<span className="visually-hidden"> download</span>
@@ -78,10 +82,20 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
   );
 }
 
+function leave(row: HTMLElement | null) {
+  if (!row) {
+    return Promise.resolve();
+  }
+
+  row.dataset.leaving = "";
+
+  return new Promise<void>((done) => afterMotion(row, done));
+}
+
 function Open({ id, ready }: { id: string; ready?: boolean }) {
   if (ready === undefined) {
     return (
-      <span role="status" className="meta">
+      <span role="status" className="meta arrive">
         Preparando leitor…
       </span>
     );
