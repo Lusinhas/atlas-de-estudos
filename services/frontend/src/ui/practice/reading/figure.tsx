@@ -1,7 +1,6 @@
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
-import { Prose } from "~/ui/content/prose";
-import { webAddress } from "~/ui/practice/layout";
+import { Citation } from "./citation";
 import type { Block } from "./structure";
 
 export function Figure({ group }: { group: Block[] }) {
@@ -46,18 +45,10 @@ function Caption({ source, attribution }: { source?: Block; attribution?: string
 }
 
 export function SourceCaption({ source }: { source: Block }) {
-  const destination = webAddress(source.url);
-
   return (
     <div className="rich">
       <p>
-        {destination ? (
-          <a href={destination} target="_blank" rel="noreferrer">
-            <Prose compact="label" text={source.text ?? destination} />
-          </a>
-        ) : (
-          <Prose compact="citation" text={source.text} />
-        )}
+        <Citation text={source.text} href={source.url} />
       </p>
     </div>
   );

@@ -16,10 +16,6 @@
   color: var(--link);
 }
 
-.pr-source {
-  white-space: nowrap;
-}
-
 .pr-explanation footer {
   padding-top: var(--space-4);
   border-top: 1px solid var(--line);

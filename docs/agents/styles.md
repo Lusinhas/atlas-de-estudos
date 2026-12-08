@@ -260,18 +260,18 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [explanation.css](../../services/frontend/src/styles/practice/coaching/explanation.css) — Apresenta dentro do painel o gabarito em faixa de acerto, as partes, a justificativa numa caixa discreta com borda de 1 px e os passos da resolução comentada.
 - [hints.css](../../services/frontend/src/styles/practice/coaching/hints.css) — Numera as pistas reveladas com fichas neutras, alinhadas ao recuo `--pad-box`, e desdobra cada nova pista com `grid-template-rows` e `@starting-style`.
 - [reason.css](../../services/frontend/src/styles/practice/coaching/reason.css) — Apresenta **Por que você errou?** dentro da folha, com as opções em fichas no tom suave de escolha, foco visível e **Salvar motivo** na mesma linha.
-- [solution.css](../../services/frontend/src/styles/practice/coaching/solution.css) — Transforma o cabeçalho `.sheet-head` da resolução em controle expansível, com o rótulo trocado por `.swap`, a seta que gira e o fio inferior só com o painel aberto.
+- [solution.css](../../services/frontend/src/styles/practice/coaching/solution.css) — Transforma o cabeçalho `.sheet-head` da resolução em controle expansível, com o rótulo trocado por `.swap`, a seta que gira e o fio inferior só com o painel aberto, conservado pelo painel comum enquanto ele recolhe.
 
 ### [practice/controls/](../../services/frontend/src/styles/practice/controls/)
 
 - [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Inclui os ajustes da prática à barra de filtros compartilhada.
-- [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Separa por `--gap-box` as abas, a barra de filtros e os resultados, deixa a busca ocupar a barra inteira quando ela não tem filtros, como nos repertórios, e esconde o grupo de filtros vazio para o recuo ficar igual dos dois lados.
+- [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Separa por `--gap-box` as abas, a barra de filtros e os resultados.
 
 ### [practice/document/](../../services/frontend/src/styles/practice/document/)
 
 - [index.ts](../../services/frontend/src/styles/practice/document/index.ts) — Carrega o material de apoio da questão e a fonte da resolução.
 - [context.css](../../services/frontend/src/styles/practice/document/context.css) — Desenha o material de apoio da questão como documento expansível dentro da folha, com barra de título e citações em caixa com borda de 1 px.
-- [source.css](../../services/frontend/src/styles/practice/document/source.css) — Formata os créditos no rodapé dos documentos de apoio, com o link curto **Ver fonte** sem quebra de linha, e o atalho para a fonte da resolução, com ícone e legenda.
+- [source.css](../../services/frontend/src/styles/practice/document/source.css) — Formata os créditos no rodapé dos documentos de apoio, com o link curto **Ver fonte**, e o atalho para a fonte da resolução, com ícone e legenda.
 
 ### [practice/entry/](../../services/frontend/src/styles/practice/entry/)
 
@@ -284,7 +284,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [draft.css](../../services/frontend/src/styles/practice/essay/draft.css) — Desenha o painel de rascunho fixo à altura da tela, com o cabeçalho `.sheet-head`, estado e contagem na linha `.meta`, campo liso em `--surface`, sem pauta, e rodapé de gravação, que fica preso à base no celular; só a falha de gravação recebe cor.
 - [model.css](../../services/frontend/src/styles/practice/essay/model.css) — Coloca o texto do modelo em painel de leitura e numera em tom neutro os comentários expansíveis da coluna lateral, cujo cabeçalho usa `.sheet-head`.
 - [prompt.css](../../services/frontend/src/styles/practice/essay/prompt.css) — Formata a abertura, o tema numa caixa neutra com borda de 1 px, a fonte original como dado rotulado e a lista de orientações da proposta com letras em `--text-soft`.
-- [sheet.css](../../services/frontend/src/styles/practice/essay/sheet.css) — Desenha as folhas da proposta como documentos com cabeçalho `.sheet-head`, corpo de leitura com recuo `--pad-box` e crédito no rodapé, com o link **Ver fonte** sem quebra.
+- [sheet.css](../../services/frontend/src/styles/practice/essay/sheet.css) — Desenha as folhas da proposta como documentos com cabeçalho `.sheet-head`, corpo de leitura com recuo `--pad-box` e crédito no rodapé.
 
 ### [practice/layout/](../../services/frontend/src/styles/practice/layout/)
 
@@ -550,7 +550,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo) e colunas fixas sob `--sticky-top`.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha com reticências nos níveis anteriores e um mínimo para a página aberta, mostra só “… / nível anterior / página” abaixo de 360 px e amplia os links para alvos de 44 px no toque. O trilho tem 4,25 rem, a largura em que os ícones centralizados ficam na mesma coluna do menu aberto.
-- [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
+- [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro, e mantém numa linha só o link curto **Ver fonte** das citações (`.source-link`).
 - [states.css](../../services/frontend/src/styles/ui/page/states.css) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro `.empty-tile` de 40 px à esquerda, com o título centralizado na altura dele, e a frase e `.empty-actions` na coluna da direita, sem recuo próprio dentro de `.sheet-body` ou `.board-row`. Também organiza as linhas de caminhos das páginas de erro, sobre o painel `.board`, com o ícone neutro alinhado à primeira linha.
 
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
@@ -622,7 +622,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 
 - [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Carrega os painéis expansíveis, a ação de limpar filtros, os avisos transitórios e os menus flutuantes.
-- [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha.
+- [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha. Nos painéis com `data-panel-colors`, o fio sob o resumo continua enquanto o conteúdo recolhe, sem trocar o fundo do resumo.
 - [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos nomeados ativos ou rascunhos, ignorando a busca interna dos menus, anima sua entrada e respeita a preferência de movimento reduzido.
 - [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório logo abaixo da barra superior, no canto direito, sem cobrir a barra, em janela sem faixa colorida, com contagem visual do tempo e saída lateral.
 - [menu.css](../../services/frontend/src/styles/ui/interaction/menu.css) — Desenha o menu flutuante `.menu` aberto com a Popover API, que se desenrola da borda do acionador sem esmaecer na entrada e se recolhe com esmaecimento na saída, e seus rótulos e itens com o atual preenchido.
@@ -630,7 +630,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/filters/](../../services/frontend/src/styles/ui/filters/)
 
 - [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
-- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio com o mesmo espaço dos dois lados, **Limpar filtros**. No celular, a primeira linha traz a busca e o botão **Filtros (n)** na mesma altura, que encolhe para o ícone e a contagem quando a barra marca `data-narrow` ou abaixo de 360 px, e a segunda, só com filtro ativo, reúne as etiquetas aplicadas, que quebram a linha em vez de rolar, e **Limpar filtros**; sem busca, tudo fica numa só linha. A busca cresce até o recuo final da caixa, e a barra sem busca perde a moldura e encolhe até o conteúdo.
+- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio com o mesmo espaço dos dois lados, **Limpar filtros**. No celular, a primeira linha traz a busca e o botão **Filtros (n)** na mesma altura, que encolhe para o ícone e a contagem quando a barra marca `data-narrow` ou abaixo de 360 px, e a segunda, só com filtro ativo, reúne as etiquetas aplicadas, que quebram a linha em vez de rolar, e **Limpar filtros**; sem busca, tudo fica numa só linha. A busca cresce até o recuo final da caixa, porque o grupo de filtros vazio não ocupa espaço, e a barra sem busca perde a moldura e encolhe até o conteúdo.
 - [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões dos filtros com o aspecto dos campos (superfície, borda de 1 px que se reforça ao passar o ponteiro, rótulo de 14 px e seta de 16 px em `--text-soft` que gira ao abrir), no tom suave de seleção quando abertos ou escolhidos, e une o valor escolhido, com o rótulo discreto e o valor em negrito, e o botão de remover num só controle com um fio entre as partes, a 16 px da seta e do ×. A seta desce 1 px para alinhar ao centro óptico do texto.
 - [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável numa coluna que corta os rótulos longos com reticências, a marca da opção escolhida, que entra com uma escala curta, as contagens e o aviso de nenhuma opção. As opções filtradas pela busca do menu esmaecem ao sumir e ao voltar.
 

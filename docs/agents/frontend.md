@@ -735,7 +735,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [body.tsx](../../services/frontend/src/features/questions/document/body.tsx) — Agrupa passagens, citações e fontes do material de apoio preservando a sequência de leitura.
 - [context.tsx](../../services/frontend/src/features/questions/document/context.tsx) — Separa o apoio em documentos pelos cabeçalhos e permite expandir e recolher cada texto com o painel compartilhado.
 - [index.ts](../../services/frontend/src/features/questions/document/index.ts) — Expõe a apresentação expansível dos documentos de apoio de uma questão.
-- [sources.tsx](../../services/frontend/src/features/questions/document/sources.tsx) — Exibe as atribuições de cada passagem como texto, com o link curto **Ver fonte** à fonte publicada quando disponível.
+- [sources.tsx](../../services/frontend/src/features/questions/document/sources.tsx) — Exibe as atribuições de cada passagem, com a fonte e o provedor, pela citação comum `Citation`: o texto seguido do link curto **Ver fonte** quando há endereço web.
 
 **[features/questions/reader/](../../services/frontend/src/features/questions/reader/)**
 
@@ -1242,7 +1242,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/writing/layout/](../../services/frontend/src/features/writing/layout/)**
 
 - [index.ts](../../services/frontend/src/features/writing/layout/index.ts) — Expõe os links e as citações das fontes externas e as etiquetas de referência das telas da oficina.
-- [links.tsx](../../services/frontend/src/features/writing/layout/links.tsx) — Identifica o domínio das fontes externas, monta as etiquetas rotuladas de banca, ano e tema, apresenta o link de fonte que abre em nova aba e a citação em texto com o link curto **Ver fonte**.
+- [links.tsx](../../services/frontend/src/features/writing/layout/links.tsx) — Identifica o domínio das fontes externas, monta as etiquetas rotuladas de banca, ano e tema e apresenta o link de fonte que abre em nova aba; as citações usam o `Citation` de `~/ui/practice`.
 
 **[features/writing/library/](../../services/frontend/src/features/writing/library/)**
 
@@ -1515,7 +1515,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas, o estado vazio `EmptyState` e a lista de caminhos das páginas de erro.
 - [empty.tsx](../../services/frontend/src/ui/page/empty.tsx) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro de 40 px com o ícone, o título em `h3`, ou `h2` quando fica sozinho, uma frase, que anuncia a mudança com `role="status"` quando `status` é pedido, e as ações opcionais, um só botão como filho direto (`action`) ou o grupo em `.empty-actions` (`actions`).
 - [crumb.tsx](../../services/frontend/src/ui/page/crumb.tsx) — Monta a trilha "Caminho da página" a partir de Início com os passos recebidos. Cada passo com endereço vira link, e o último sem endereço recebe `aria-current="page"`.
-- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
+- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático. Na linha de metadados, destaca o valor depois de “rótulo: ” e o número que abre o dado, sem partir um horário como “00:01”.
 - [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, sob o cabeçalho `.board-head`, com ícone neutro alinhado à primeira linha, título, descrição e seta.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
@@ -1539,8 +1539,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/practice/reading/](../../services/frontend/src/ui/practice/reading/)**
 
 - [blocks.tsx](../../services/frontend/src/ui/practice/reading/blocks.tsx) — Agrupa parágrafos, citações e subitens para apresentar materiais dentro de questões, simulados e redações.
-- [figure.tsx](../../services/frontend/src/ui/practice/reading/figure.tsx) — Apresenta citações e textos de apoio como figuras com a fonte ou a atribuição na legenda.
-- [index.ts](../../services/frontend/src/ui/practice/reading/index.ts) — Expõe a leitura de blocos, a legenda de fonte e o contrato dos blocos de conteúdo.
+- [citation.tsx](../../services/frontend/src/ui/practice/reading/citation.tsx) — Escreve uma citação como texto seguido do link curto **Ver fonte**, que não quebra a linha, abre em nova aba e leva a citação inteira no nome acessível; sem endereço web, fica só o texto.
+- [figure.tsx](../../services/frontend/src/ui/practice/reading/figure.tsx) — Apresenta citações e textos de apoio como figuras com a fonte, pela citação comum, ou a atribuição na legenda.
+- [index.ts](../../services/frontend/src/ui/practice/reading/index.ts) — Expõe a leitura de blocos, a citação, a legenda de fonte e o contrato dos blocos de conteúdo.
 - [structure.ts](../../services/frontend/src/ui/practice/reading/structure.ts) — Descreve a estrutura dos blocos de apoio, incluindo mídia, atribuição, fonte e subitens.
 
 **[ui/practice/sheet/](../../services/frontend/src/ui/practice/sheet/)**

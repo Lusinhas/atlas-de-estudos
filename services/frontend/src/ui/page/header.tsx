@@ -54,7 +54,7 @@ function Meta({ items }: { items: string[] }) {
 }
 
 function emphasize(value: string) {
-  const pair = /^(.+?):\s*(.+)$/.exec(value);
+  const pair = /^(.+?):\s+(.+)$/.exec(value);
   const count = /^(\d[\d.,]*)(\s.+)$/.exec(value);
 
   if (pair) {

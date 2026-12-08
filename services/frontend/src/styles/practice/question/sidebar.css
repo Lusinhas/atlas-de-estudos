@@ -16,10 +16,6 @@
   width: 100%;
 }
 
-.pr-fold {
-  --panel-open-surface: var(--sunken);
-}
-
 .pr-fold > summary {
   list-style: none;
   cursor: pointer;

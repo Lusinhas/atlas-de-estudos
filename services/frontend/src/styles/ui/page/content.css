@@ -66,6 +66,10 @@
   color: var(--paper-ink-soft);
 }
 
+.source-link {
+  white-space: nowrap;
+}
+
 .rich aside,
 .rich blockquote {
   padding: var(--space-3) var(--space-5);

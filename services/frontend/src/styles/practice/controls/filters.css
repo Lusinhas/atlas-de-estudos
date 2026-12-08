@@ -3,11 +3,3 @@
 :where(.practice, .writing) > .filters + [data-catalog-results] {
   margin-top: var(--gap-box);
 }
-
-:where(.practice, .writing) .filters-bar:not(:has(.filters-end)) > .filters-search {
-  max-width: none;
-}
-
-:where(.practice, .writing) .filters-facets:empty {
-  display: none;
-}

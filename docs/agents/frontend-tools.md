@@ -111,6 +111,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/header/](../../services/frontend/tests/header/)
 
+- [masthead.test.ts](../../services/frontend/tests/header/masthead.test.ts) — Confere que a linha de metadados do cabeçalho de página destaca o valor depois de “rótulo: ” e o número que abre o dado, sem partir um horário nos dois-pontos.
 - [travel.test.ts](../../services/frontend/tests/header/travel.test.ts) — Confere quando uma navegação troca de seção, o que leva o foco ao conteúdo na chegada, e que subpáginas, a área editorial e endereços desconhecidos não contam.
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
@@ -152,6 +153,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [filters.test.ts](../../services/frontend/tests/practice/bank/filters.test.ts) — Confere os filtros do banco na barra, em **Mais filtros** e **Ordenar** no fim, a combinação de bancas, a contagem de **Mais filtros** sem a ordem, a ordem padrão ignorada, o encaminhamento da redação à oficina, os filtros do arquivo vindos das facetas, com contagens, **Ordenar** só com mais de um ano ou com `ordem` no endereço, conservado por **Limpar filtros**, os filtros das propostas e dos modelos com as facetas da coleção e a busca sozinha dos repertórios.
 - [records.test.ts](../../services/frontend/tests/practice/bank/records.test.ts) — Confere o trecho do enunciado que a resposta guarda no caderno, tirado da prévia ou dos blocos de texto, em texto simples e com cerca de 120 caracteres.
 - [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada entre páginas, a questão que saiu da lista e a leitura única de cada listagem, com `sort=oldest` vindo de `ordem=antigas` e sem catálogo, instituições ou amostra.
+
+#### [tests/practice/reading/](../../services/frontend/tests/practice/reading/)
+
+- [citation.test.ts](../../services/frontend/tests/practice/reading/citation.test.ts) — Confere que a legenda de fonte das figuras traz a citação em texto seguida do link curto **Ver fonte**, com a citação no nome acessível, e que sem endereço web fica só o texto.
 
 #### [tests/practice/tasks/](../../services/frontend/tests/practice/tasks/)
 

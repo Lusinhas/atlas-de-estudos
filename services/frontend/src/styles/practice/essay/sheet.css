@@ -22,10 +22,6 @@
   font: var(--size-small) / 1.5 var(--font-text);
 }
 
-.wr-source {
-  white-space: nowrap;
-}
-
 @media (max-width: 720px) {
   .wr-sheet-body {
     font-size: var(--size-body);

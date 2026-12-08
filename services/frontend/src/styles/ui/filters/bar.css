@@ -58,6 +58,10 @@
   min-width: 0;
 }
 
+.filters-facets:empty {
+  display: none;
+}
+
 .filters-clear {
   --rule-space: 2px;
   margin-inline-start: calc(var(--rule-space) + 1px);

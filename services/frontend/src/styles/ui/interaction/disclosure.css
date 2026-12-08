@@ -54,9 +54,7 @@
     }
     @container panel style(--panel-colors: open) {
       .disclosure[data-panel-colors]:not([open]) > summary {
-        --panel-hover-surface: var(--panel-open-surface);
         border-bottom: 1px solid var(--line);
-        background: var(--panel-open-surface);
       }
     }
   }

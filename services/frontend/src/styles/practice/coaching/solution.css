@@ -1,5 +1,4 @@
 .pr-solution {
-  --panel-open-surface: var(--sunken);
   scroll-margin-top: var(--sticky-top);
 }
 

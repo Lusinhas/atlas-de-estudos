@@ -1,7 +1,6 @@
 import { Desk } from "~/features/writing/draft";
-import { Citation } from "~/features/writing/layout";
 import { Sheet } from "~/features/writing/reader";
-import { Frame, Head } from "~/ui/practice";
+import { Citation, Frame, Head } from "~/ui/practice";
 import content from "./content.json";
 
 export const activityPath = "/redacoes/atividades/convocacao-comunitaria";
