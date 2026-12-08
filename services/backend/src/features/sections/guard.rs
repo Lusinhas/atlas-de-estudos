@@ -26,7 +26,7 @@ pub(crate) async fn guard(
     }
 
     let db = Db::open(&env)?;
-    let stored = Visibility::load(&db).await?;
+    let stored = Visibility::current(&db).await?;
     let staff = stored.restricts(owners) && account::staff(&db, &req, &env).await?;
     let view = stored.resolve(owners, staff).ok_or_else(hidden)?;
 

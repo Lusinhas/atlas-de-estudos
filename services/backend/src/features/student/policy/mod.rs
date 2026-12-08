@@ -9,13 +9,36 @@ use serde_json::{Value, json};
 use worker::Env;
 
 use crate::features::account::limits::Limiter;
-use crate::platform::store::Db;
+use crate::platform::{
+    cache::{self, Memo},
+    store::Db,
+};
 use crate::transport::{
     request::header,
     response::{Failure, Result},
 };
 
+static SETTINGS: Memo = Memo::new(cache::LIFETIME);
+
 pub(crate) async fn settings(db: &Db) -> Result<Value> {
+    let now = cache::now();
+
+    if let Some(policy) = SETTINGS.get(now) {
+        return Ok(policy);
+    }
+
+    let policy = stored(db).await?;
+
+    SETTINGS.put(now, policy.clone());
+
+    Ok(policy)
+}
+
+pub(crate) fn forget_settings() {
+    SETTINGS.clear();
+}
+
+async fn stored(db: &Db) -> Result<Value> {
     let policy = db
         .one(
             "SELECT access_required,registration_open,email_verification_required

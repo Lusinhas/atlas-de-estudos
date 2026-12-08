@@ -20,7 +20,7 @@ use crate::{
 
 #[worker::send]
 pub(super) async fn public(State(env): State<Env>) -> Result<Response> {
-    let view = Visibility::load(&Db::open(&env)?).await?;
+    let view = Visibility::current(&Db::open(&env)?).await?;
     let mut response = reply(200, view.public());
 
     response
@@ -59,6 +59,7 @@ pub(super) async fn change(State(env): State<Env>, req: Request) -> Result<Respo
 
     if !writes.is_empty() {
         db.commit(writes).await?;
+        Visibility::forget();
     }
 
     Ok(reply(200, Visibility::load(&db).await?.listing()))

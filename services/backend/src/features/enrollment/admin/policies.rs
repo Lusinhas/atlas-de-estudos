@@ -5,8 +5,8 @@ use worker::Env;
 
 use crate::features::account::authorize_admin;
 use crate::features::student::policy::{
-    access_required_override, email_verification_override, registration_override,
-    settings,
+    access_required_override, email_verification_override, forget_settings,
+    registration_override, settings,
 };
 use crate::platform::store::Db;
 use crate::transport::request::json_body;
@@ -77,6 +77,7 @@ pub(super) async fn change(State(env): State<Env>, req: Request) -> Result<Respo
         )?,
     ])
     .await;
+    forget_settings();
 
     if result.as_ref().is_err_and(|failure| failure.0 == 409) {
         return Err(Failure(

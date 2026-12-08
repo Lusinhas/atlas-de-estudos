@@ -1,3 +1,4 @@
+pub(crate) mod cache;
 pub(crate) mod crypto;
 pub(crate) mod monitoring;
 pub mod store;

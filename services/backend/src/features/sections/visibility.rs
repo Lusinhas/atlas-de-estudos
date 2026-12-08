@@ -2,7 +2,15 @@ use serde_json::{Map, Value, json};
 use worker::D1PreparedStatement;
 
 use super::section::Section;
-use crate::{platform::store::Db, transport::response::Result};
+use crate::{
+    platform::{
+        cache::{self, Memo},
+        store::Db,
+    },
+    transport::response::Result,
+};
+
+static MEMO: Memo = Memo::new(cache::LIFETIME);
 
 const READ: &str = "SELECT section, visible FROM site_sections";
 
@@ -24,6 +32,24 @@ impl Visibility {
 
     pub(crate) async fn load(db: &Db) -> Result<Self> {
         Ok(Self::from_rows(&db.rows(READ, &[]).await?))
+    }
+
+    pub(crate) async fn current(db: &Db) -> Result<Self> {
+        let now = cache::now();
+
+        if let Some(Value::Array(rows)) = MEMO.get(now) {
+            return Ok(Self::from_rows(&rows));
+        }
+
+        let rows = db.rows(READ, &[]).await?;
+
+        MEMO.put(now, Value::from(rows.clone()));
+
+        Ok(Self::from_rows(&rows))
+    }
+
+    pub(crate) fn forget() {
+        MEMO.clear();
     }
 
     pub(crate) fn from_rows(rows: &[Value]) -> Self {
