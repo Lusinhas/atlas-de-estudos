@@ -1,3 +1,5 @@
+use axum::http::Uri;
+
 use crate::transport::response::Failure;
 
 #[derive(Default)]
@@ -48,4 +50,16 @@ impl Params {
             self.number("pageSize", 24, 100)?,
         ))
     }
+}
+
+pub fn page(
+    uri: &Uri,
+    key: &str,
+    default: usize,
+    max: usize,
+) -> Result<usize, Failure> {
+    let bound = |value: usize| u32::try_from(value).unwrap_or(u32::MAX);
+    let value = Params::new(uri.query()).number(key, bound(default), bound(max))?;
+
+    Ok(value as usize)
 }
