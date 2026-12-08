@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
-import { navigate } from "~/features/identity/access";
-import { Action } from "~/features/identity/controls";
 import {
   RecoveryFields,
   RecoveryPending,
   RecoveryProblem,
-} from "~/features/identity/verification";
+} from "~/features/factors/verification";
+import { navigate } from "~/features/identity/access";
+import { Action } from "~/features/identity/controls";
 import { invalidLink, RecoveryChallenge } from "./challenge";
 import { recoveryLink, recoveryUnavailable } from "./request";
 

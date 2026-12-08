@@ -398,13 +398,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [profile.tsx](../../services/frontend/src/features/identity/account/profile.tsx) — Apresenta o **Perfil** com o e-mail, que quebra antes da arroba, o nome de usuário, o cargo com o que ele permite e a seção **Sessão**, em que a linha **Sessão neste aparelho** oferece **Sair da conta**, que encerra a sessão e leva à entrada.
 - [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Expande a linha do nome de usuário, que mostra o nome atual, para definir, editar ou remover o identificador opcional da conta, com a regra de formato junto ao campo.
 
-**[features/identity/security/](../../services/frontend/src/features/identity/security/)**
-
-- [index.ts](../../services/frontend/src/features/identity/security/index.ts) — Expõe a página **Segurança** de Minha conta.
-- [page.tsx](../../services/frontend/src/features/identity/security/page.tsx) — Monta a página **Segurança** com a troca de senha na seção **Acesso**, a verificação em duas etapas e a recuperação de senha.
-- [password.tsx](../../services/frontend/src/features/identity/security/password.tsx) — Expande a linha **Senha** para trocar a senha atual pela nova e leva à entrada com o aviso de senha alterada, porque a troca encerra as sessões.
-- [recovery.tsx](../../services/frontend/src/features/identity/security/recovery.tsx) — Informa em **Recuperação de senha**, com a marca neutra de disponibilidade, se o link por e-mail está disponível e explica como usá-lo, com o prazo de 15 minutos e o código do autenticador pedido às contas com TOTP.
-
 **[features/identity/preferences/](../../services/frontend/src/features/identity/preferences/)**
 
 - [index.ts](../../services/frontend/src/features/identity/preferences/index.ts) — Expõe as páginas **Aparência** e **Caderno** de Minha conta.
@@ -460,41 +453,48 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Mantém a janela modal de conta aberta até concluir a transição de saída e devolve o foco ao controle de origem. `closeModal` fecha outras janelas nativas depois da animação de saída, como a janela de acesso, a exclusão de registro e **Apagar meu caderno**.
 - [field.tsx](../../services/frontend/src/features/identity/controls/field.tsx) — Associa rótulo, campo e dica pelo identificador nos formulários de conta e oferece os campos de e-mail e de credenciais.
 
-**[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
+### Fatores de autenticação
 
-- [index.ts](../../services/frontend/src/features/identity/factors/index.ts) — Expõe a gestão dos métodos de verificação da conta.
-- [account.tsx](../../services/frontend/src/features/identity/factors/account.tsx) — Reúne na seção **Verificação em duas etapas** a situação **Ativada** ou **Desativada** com a marca neutra de disponibilidade, os métodos cadastrados, o carregamento e a falha com **Tentar novamente**, e abre a janela para configurar ou remover um método, levando o foco ao título ao concluir.
-- [passkeys.tsx](../../services/frontend/src/features/identity/factors/passkeys.tsx) — Apresenta a linha **Passkeys** com **Cadastrar passkey** e a lista das passkeys cadastradas, cada uma com o nome, a data e a remoção.
-- [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos, descartando respostas antigas, e apresenta a linha do aplicativo autenticador, com a configuração ou a remoção, as passkeys e o estado de carregamento.
+A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recuperação por e-mail e a página **Segurança**.
 
-**[features/identity/setup/](../../services/frontend/src/features/identity/setup/)**
+**[features/factors/](../../services/frontend/src/features/factors/)**
 
-- [index.ts](../../services/frontend/src/features/identity/setup/index.ts) — Expõe a janela de configuração e remoção de um método de verificação e o tipo da escolha feita em Minha conta.
-- [dialog.tsx](../../services/frontend/src/features/identity/setup/dialog.tsx) — Coordena na janela modal a confirmação de posse ou a remoção do método escolhido e fecha a janela após a transição de saída.
-- [flow.ts](../../services/frontend/src/features/identity/setup/flow.ts) — Inicia o cadastro da passkey ou do autenticador com a senha atual e conclui a ativação ou a remoção na API da conta.
-- [steps.tsx](../../services/frontend/src/features/identity/setup/steps.tsx) — Apresenta a senha, a confirmação de passkey, o vínculo do autenticador ou o alerta de remoção conforme a etapa.
+- [index.ts](../../services/frontend/src/features/factors/index.ts) — Reúne os fatores da conta, a página **Segurança**, a configuração e a verificação.
 
-**[features/identity/totp/](../../services/frontend/src/features/identity/totp/)**
+**[features/factors/account/](../../services/frontend/src/features/factors/account/)**
 
-- [index.ts](../../services/frontend/src/features/identity/totp/index.ts) — Expõe a preparação do autenticador e o campo de código numérico.
-- [provision.tsx](../../services/frontend/src/features/identity/totp/provision.tsx) — Valida o endereço otpauth, gera o QR no navegador e oferece a chave de configuração manual.
+- [index.ts](../../services/frontend/src/features/factors/account/index.ts) — Expõe a gestão dos métodos de verificação da conta.
+- [account.tsx](../../services/frontend/src/features/factors/account/account.tsx) — Reúne na seção **Verificação em duas etapas** a situação **Ativada** ou **Desativada** com a marca neutra de disponibilidade, os métodos cadastrados, o carregamento e a falha com **Tentar novamente**, e abre a janela para configurar ou remover um método, levando o foco ao título ao concluir.
+- [passkeys.tsx](../../services/frontend/src/features/factors/account/passkeys.tsx) — Apresenta a linha **Passkeys** com **Cadastrar passkey** e a lista das passkeys cadastradas, cada uma com o nome, a data e a remoção.
+- [registry.tsx](../../services/frontend/src/features/factors/account/registry.tsx) — Carrega o inventário autenticado de métodos, descartando respostas antigas, e apresenta a linha do aplicativo autenticador, com a configuração ou a remoção, as passkeys e o estado de carregamento.
 
-**[features/identity/verification/](../../services/frontend/src/features/identity/verification/)**
+**[features/factors/methods/](../../services/frontend/src/features/factors/methods/)**
 
-- [index.ts](../../services/frontend/src/features/identity/verification/index.ts) — Expõe a segunda etapa de login, as opções de método e a prova e os estados da recuperação de senha.
-- [challenge.tsx](../../services/frontend/src/features/identity/verification/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
-- [methods.tsx](../../services/frontend/src/features/identity/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
-- [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a nova senha e a prova exigida na redefinição, a verificação do link em andamento e a falha que pede outra tentativa ou outro link.
-- [status.tsx](../../services/frontend/src/features/identity/verification/status.tsx) — Apresenta a confirmação da recuperação em tom neutro, com o ícone num ladrilho, e os avisos de alerta e falha com título e tom. `RecoveryUnavailable` explica, sem tom de alerta, que a instalação não envia e-mails de recuperação, lista os próximos passos em **Como voltar a entrar** e oferece **Voltar para o login** como ação principal.
+- [credential.ts](../../services/frontend/src/features/factors/methods/credential.ts) — Executa as cerimônias WebAuthn com o autenticador do aparelho e entrega as respostas à API da mesma origem.
+- [index.ts](../../services/frontend/src/features/factors/methods/index.ts) — Expõe a preparação do autenticador, o campo de código e as cerimônias de passkey.
+- [provision.tsx](../../services/frontend/src/features/factors/methods/provision.tsx) — Valida o endereço otpauth, gera o QR no navegador e oferece a chave de configuração manual.
 
-**[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
+**[features/factors/security/](../../services/frontend/src/features/factors/security/)**
 
-- [index.ts](../../services/frontend/src/features/identity/webauthn/index.ts) — Expõe criação, prova de posse, autenticação e assinatura de um desafio de recuperação com passkey.
-- [credential.ts](../../services/frontend/src/features/identity/webauthn/credential.ts) — Executa as cerimônias WebAuthn com o autenticador do aparelho e entrega as respostas à API da mesma origem.
+- [index.ts](../../services/frontend/src/features/factors/security/index.ts) — Expõe a página **Segurança** de Minha conta.
+- [page.tsx](../../services/frontend/src/features/factors/security/page.tsx) — Monta a página **Segurança** com a troca de senha na seção **Acesso**, a verificação em duas etapas e a recuperação de senha.
+- [password.tsx](../../services/frontend/src/features/factors/security/password.tsx) — Expande a linha **Senha** para trocar a senha atual pela nova e leva à entrada com o aviso de senha alterada, porque a troca encerra as sessões.
+- [recovery.tsx](../../services/frontend/src/features/factors/security/recovery.tsx) — Informa em **Recuperação de senha**, com a marca neutra de disponibilidade, se o link por e-mail está disponível e explica como usá-lo, com o prazo de 15 minutos e o código do autenticador pedido às contas com TOTP.
 
-</details>
+**[features/factors/setup/](../../services/frontend/src/features/factors/setup/)**
 
-<a id="features-notebook"></a>
+- [index.ts](../../services/frontend/src/features/factors/setup/index.ts) — Expõe a janela de configuração e remoção de um método de verificação e o tipo da escolha feita em Minha conta.
+- [dialog.tsx](../../services/frontend/src/features/factors/setup/dialog.tsx) — Coordena na janela modal a confirmação de posse ou a remoção do método escolhido e fecha a janela após a transição de saída.
+- [flow.ts](../../services/frontend/src/features/factors/setup/flow.ts) — Inicia o cadastro da passkey ou do autenticador com a senha atual e conclui a ativação ou a remoção na API da conta.
+- [steps.tsx](../../services/frontend/src/features/factors/setup/steps.tsx) — Apresenta a senha, a confirmação de passkey, o vínculo do autenticador ou o alerta de remoção conforme a etapa.
+
+**[features/factors/verification/](../../services/frontend/src/features/factors/verification/)**
+
+- [index.ts](../../services/frontend/src/features/factors/verification/index.ts) — Expõe a segunda etapa de login, as opções de método e a prova e os estados da recuperação de senha.
+- [challenge.tsx](../../services/frontend/src/features/factors/verification/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
+- [methods.tsx](../../services/frontend/src/features/factors/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
+- [recovery.tsx](../../services/frontend/src/features/factors/verification/recovery.tsx) — Apresenta a nova senha e a prova exigida na redefinição, a verificação do link em andamento e a falha que pede outra tentativa ou outro link.
+- [status.tsx](../../services/frontend/src/features/factors/verification/status.tsx) — Apresenta a confirmação da recuperação em tom neutro, com o ícone num ladrilho, e os avisos de alerta e falha com título e tom. `RecoveryUnavailable` explica, sem tom de alerta, que a instalação não envia e-mails de recuperação, lista os próximos passos em **Como voltar a entrar** e oferece **Voltar para o login** como ação principal.
 
 ### Caderno da conta
 

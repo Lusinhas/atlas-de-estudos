@@ -1,6 +1,6 @@
+import type { Assertion } from "~/features/factors/methods";
+import { type Prepared, prepare, type Setup } from "~/features/factors/methods";
 import { type Factor, submit } from "~/features/identity/session";
-import { type Prepared, prepare, type Setup } from "~/features/identity/totp";
-import type { Assertion } from "~/features/identity/webauthn";
 
 export interface Selection {
   method: Factor;
@@ -19,7 +19,7 @@ export async function start(
   const password = String(data.get("password") ?? "");
 
   if (method === "passkey") {
-    const { enrollPasskey } = await import("~/features/identity/webauthn");
+    const { enrollPasskey } = await import("~/features/factors/methods");
     const label = String(data.get("label") ?? "").trim();
     return { method, challenge: await enrollPasskey(password, label, signal) };
   }
@@ -38,7 +38,7 @@ export async function conclude(
     const password = String(data.get("password") ?? "");
     await submit("mfa/remove", { method, id: remove.id, password });
   } else if (pending?.method === "passkey") {
-    const { confirmPasskey } = await import("~/features/identity/webauthn");
+    const { confirmPasskey } = await import("~/features/factors/methods");
     await confirmPasskey(pending.challenge, signal);
   } else if (pending?.method === "totp") {
     await submit("mfa/totp/finish", { code: data.get("code") });

@@ -1,5 +1,5 @@
+import { Code } from "~/features/factors/methods";
 import { Secret } from "~/features/identity/controls";
-import { Code } from "~/features/identity/totp";
 import { ButtonLink, Icon, usePress } from "~/ui/elements";
 
 import { RecoveryStatus } from "./status";

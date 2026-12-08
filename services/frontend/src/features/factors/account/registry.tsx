@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { Selection } from "~/features/factors/setup";
 import { read } from "~/features/identity/session";
-import type { Selection } from "~/features/identity/setup";
 import { SettingRow } from "~/ui/settings";
 
 import { Passkeys } from "./passkeys";

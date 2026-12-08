@@ -1,4 +1,4 @@
-import type { Selection } from "~/features/identity/setup";
+import type { Selection } from "~/features/factors/setup";
 import { Icon } from "~/ui/elements";
 import { SettingRow } from "~/ui/settings";
 

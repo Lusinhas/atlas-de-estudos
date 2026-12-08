@@ -1,6 +1,6 @@
+import { type Prepared, Provision } from "~/features/factors/methods";
 import { Field, Secret } from "~/features/identity/controls";
 import type { Factor } from "~/features/identity/session";
-import { type Prepared, Provision } from "~/features/identity/totp";
 import { Icon } from "~/ui/elements";
 
 interface SetupProps {

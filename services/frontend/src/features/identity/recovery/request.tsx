@@ -1,9 +1,9 @@
 import { useState } from "react";
+import { RecoveryStatus, RecoveryUnavailable } from "~/features/factors/verification";
 import { Action, Email } from "~/features/identity/controls";
 import { titles } from "~/features/identity/layout/route";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { IdentityError, submit } from "~/features/identity/session";
-import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verification";
 import { useSite } from "~/ui/brand";
 
 export const recoveryLink = "/?conta=recuperar";

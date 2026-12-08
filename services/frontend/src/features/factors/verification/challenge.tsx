@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
+import { Code } from "~/features/factors/methods";
 import { Action } from "~/features/identity/controls";
 import { type Factor, submit } from "~/features/identity/session";
-import { Code } from "~/features/identity/totp";
 import { Icon } from "~/ui/elements";
 
 import { MethodOptions, methodLabels } from "./methods";
@@ -24,7 +24,7 @@ export function MfaChallenge({ methods, onComplete }: ChallengeProps) {
 
   async function verify(data: FormData, signal: AbortSignal) {
     if (method === "passkey") {
-      const { verifyPasskey } = await import("~/features/identity/webauthn");
+      const { verifyPasskey } = await import("~/features/factors/methods");
       await verifyPasskey(signal);
     } else {
       await submit("mfa/login/totp", { code: data.get("code") }, signal);

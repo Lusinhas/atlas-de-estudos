@@ -1,7 +1,7 @@
 import { useState } from "react";
+import { Enrollment, type Selection } from "~/features/factors/setup";
 import type { Factor } from "~/features/identity/session";
 import { Availability, ContentSection } from "~/features/identity/settings";
-import { Enrollment, type Selection } from "~/features/identity/setup";
 import { Icon } from "~/ui/elements";
 
 import { Pending, Registered, useRegistry } from "./registry";

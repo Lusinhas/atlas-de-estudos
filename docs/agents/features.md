@@ -298,14 +298,14 @@ A entrada, o cadastro, a confirmação do cadastro, a recuperação de senha e o
 - [Ligação da janela para quem não entrou](../../services/frontend/src/features/identity/access/browser.ts)
 - [Cartão de conta na página e na janela](../../services/frontend/src/features/identity/layout/status.tsx)
 - [Redirecionamento das rotas protegidas](../../services/frontend/src/features/identity/session/navigation.ts)
-- [Recuperação indisponível](../../services/frontend/src/features/identity/verification/status.tsx)
+- [Recuperação indisponível](../../services/frontend/src/features/factors/verification/status.tsx)
 - [Acesso da equipe](../../services/frontend/src/features/editor/account/login.tsx)
 - [Estilos da janela de acesso](../../services/frontend/src/styles/identity/dialog/access.css)
 
 **Minha conta** usa o modo de configurações da moldura. O menu lateral troca as seções pelo menu **Configurações da conta**, registrado para `/conta`, e o conteúdo fica numa coluna com seções separadas por fios e linhas de configuração. As páginas são **Perfil** (`/conta`), com o e-mail, o nome de usuário, o cargo e **Sair da conta**; **Segurança** (`/conta/seguranca`), com a troca de senha, a verificação em duas etapas e a recuperação por e-mail; **Aparência** (`/conta/aparencia`), com o tema e a pausa das animações; e **Caderno** (`/conta/caderno`), com o acesso ao caderno e **Apagar meu caderno**. Sem sessão, essas rotas levam à entrada. Para editores e administradores, o menu acrescenta os grupos da área editorial. Essa composição fica no registro dos menus da aplicação, para que a identidade não dependa do editor.
 
 - [Páginas da conta](../../services/frontend/src/features/identity/account/)
-- [Segurança](../../services/frontend/src/features/identity/security/)
+- [Segurança](../../services/frontend/src/features/factors/security/)
 - [Aparência e caderno](../../services/frontend/src/features/identity/preferences/)
 - [Moldura, seções e menu da conta](../../services/frontend/src/features/identity/settings/)
 - [Registro dos menus de configurações](../../services/frontend/src/application/routing/settings.ts)

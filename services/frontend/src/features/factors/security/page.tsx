@@ -1,4 +1,4 @@
-import { AccountFactors } from "~/features/identity/factors";
+import { AccountFactors } from "~/features/factors/account";
 import type { StudentSession } from "~/features/identity/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Password } from "./password";
