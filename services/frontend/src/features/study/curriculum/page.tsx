@@ -20,8 +20,9 @@ export interface CourseData {
 }
 
 interface ActionsProps {
-  data: CourseData;
+  course: string;
   next: Resume;
+  track?: string;
 }
 
 export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
@@ -30,7 +31,11 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
   const member = useMember();
   const completed = useCompletedLessons();
   const next = resume(lessons, completed);
+  const track = stages.find((stage) => stage.trackSlug)?.trackSlug;
   const unit = { course: course.slug, completed: member ? completed : undefined };
+  const actions = (next.lesson || track) && (
+    <Actions course={course.slug} next={next} track={track} />
+  );
 
   return (
     <>
@@ -38,7 +43,7 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
       <PageHeader
         title={course.title}
         meta={facts(course, stages, lessons)}
-        actions={<Actions data={data} next={next} />}
+        actions={actions}
       />
       <div className="detail st-detail">
         <div className="detail-main">
@@ -51,12 +56,10 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
   );
 }
 
-function Actions({ data: { course, stages }, next }: ActionsProps) {
-  const track = stages.find((stage) => stage.trackSlug)?.trackSlug;
-
+function Actions({ course, next, track }: ActionsProps) {
   return (
     <>
-      {next.lesson && <Continue next={next} course={course.slug} />}
+      {next.lesson && <Continue next={next} course={course} />}
       {track && (
         <a className="button" href={`/treinos/${track}`}>
           <Icon name="track" size={16} />
