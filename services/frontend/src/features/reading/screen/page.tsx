@@ -1,6 +1,7 @@
 import { stageTarget, verifying } from "~/features/reading/completion";
 import { ReaderHeader, Tools, useTextSize } from "~/features/reading/layout";
 import { NotesPanel } from "~/features/reading/notes";
+import { waiting } from "~/features/reading/progress";
 import type { Reading } from "~/features/reading/publication";
 import { Sequence } from "~/features/reading/sequence";
 import { Stage, StageNav } from "~/features/reading/stage";
@@ -40,6 +41,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
             parts={view.parts}
             mode={view.mode}
             path={view.path}
+            pending={waiting(view.progress)}
             change={view.change}
           />
           <Panel view={view} size={size} resize={resize} />

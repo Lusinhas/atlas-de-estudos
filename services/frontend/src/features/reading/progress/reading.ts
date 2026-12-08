@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { isComplete, setComplete } from "~/features/notebook/local";
+import { followRecords, isComplete, setComplete } from "~/features/notebook/local";
 import type { Lesson } from "~/features/reading/publication";
 
 interface Loaded {
@@ -17,22 +17,13 @@ export function useReading(lesson: Lesson, path: string, member?: boolean) {
       return;
     }
 
-    let active = true;
-    const settle = (available: boolean, read = false) => {
-      if (active) {
+    return followRecords(
+      () => stored(lesson.slug, member),
+      ({ available, read }) => {
         setRead(read);
         setLoaded({ lesson: lesson.slug, available });
-      }
-    };
-
-    stored(lesson.slug, member).then(
-      (read) => settle(true, read),
-      () => settle(false),
+      },
     );
-
-    return () => {
-      active = false;
-    };
   }, [lesson.slug, member]);
 
   async function save(next: boolean) {
@@ -54,5 +45,11 @@ export function useReading(lesson: Lesson, path: string, member?: boolean) {
 }
 
 async function stored(slug: string, member: boolean) {
-  return member ? isComplete("lesson", slug) : false;
+  try {
+    const read = member ? await isComplete("lesson", slug) : false;
+
+    return { available: true, read };
+  } catch {
+    return { available: false, read: false };
+  }
 }

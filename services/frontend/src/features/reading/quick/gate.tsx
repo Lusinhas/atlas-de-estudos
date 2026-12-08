@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Box } from "~/features/reading/boxes";
 import { follow, type Mode, modeLink } from "~/features/reading/modes";
-import type { Progress } from "~/features/reading/progress";
+import { type Progress, waiting } from "~/features/reading/progress";
 import type { Reader } from "~/features/reading/verification";
 import { Icon } from "~/ui/elements";
 
@@ -14,6 +14,7 @@ interface MilestoneProps {
   number: number;
   title: string;
   done: boolean;
+  pending: boolean;
   children: ReactNode;
 }
 
@@ -25,6 +26,8 @@ interface GoProps {
 }
 
 export function Gate({ progress, reader }: Props) {
+  const pending = waiting(progress);
+
   return (
     <Box
       id="liberar-aula-rapida"
@@ -38,12 +41,22 @@ export function Gate({ progress, reader }: Props) {
         passar na verificação, a leitura também fica registrada.
       </p>
       <ol className="st-rows" aria-live="polite">
-        <Milestone number={1} title="Leitura da aula" done={progress.complete}>
+        <Milestone
+          number={1}
+          title="Leitura da aula"
+          done={progress.complete}
+          pending={pending}
+        >
           <Go reader={reader} mode="teoria">
             Ler a aula
           </Go>
         </Milestone>
-        <Milestone number={2} title="Verificação da aula" done={progress.approved}>
+        <Milestone
+          number={2}
+          title="Verificação da aula"
+          done={progress.approved}
+          pending={pending}
+        >
           <Go reader={reader} mode="exercicios" anchor="verificacao">
             Fazer a verificação
           </Go>
@@ -68,8 +81,8 @@ export function Go({ reader, mode, anchor, children }: GoProps) {
   );
 }
 
-function Milestone({ number, title, done, children }: MilestoneProps) {
-  const state = done ? "Concluída" : "A concluir";
+function Milestone({ number, title, done, pending, children }: MilestoneProps) {
+  const state = pending ? "Carregando…" : done ? "Concluída" : "A concluir";
 
   return (
     <li className="st-milestone" data-done={done || undefined}>

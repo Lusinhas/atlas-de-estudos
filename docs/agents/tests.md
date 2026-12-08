@@ -141,7 +141,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **rendering/**
       - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.
       - [routes.ts](../../tests/suites/features/rendering/routes.ts) — Reúne os endereços exercitados com o acervo temporário.
-      - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação.
+      - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação e espera sumirem os textos de carregamento, inclusive o do progresso do leitor.
       - [viewport.ts](../../tests/suites/features/rendering/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
       - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens, com a busca enviada pelo Enter.
@@ -194,6 +194,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [draws.spec.ts](../../tests/suites/features/study/surprise/draws.spec.ts) — Sorteia o treino surpresa ao passar de uma aula concluída para a seguinte com `Referrer-Policy: no-referrer`, com e sem a Navigation API, e confirma que outra página no caminho ou a ida e a volta a uma aula de outro curso não fazem o sorteio.
       - **trail/**
         - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Confere que a biblioteca e os treinos não repetem o caminho e que o curso, a aula, a trilha e as estratégias seguem os níveis do endereço, terminam no título da página e nomeiam cada link pelo título do destino.
+      - **sync/**
+        - [progress.spec.ts](../../tests/suites/features/study/sync/progress.spec.ts) — Conclui a leitura num navegador e confere que um navegador novo da mesma conta mostra “Carregando o progresso…” e “Consultando o seu caderno…” enquanto a primeira troca do caderno espera, e depois “1 de 4 etapas”, “25%” e **Concluída**; confere também que o leitor aberto recebe a conclusão feita em outro aparelho.
       - **training/**
         - [activities.spec.ts](../../tests/suites/features/study/training/activities.spec.ts) — Verifica a linha da atividade como lista de verificação: caixa de seleção circular de 44 px chamada “Concluir: …”, título completo e legível depois de concluído, duração, ausência de **Ler aula**, a conclusão à esquerda do link e a abertura por toque ou teclado.
         - [continue.spec.ts](../../tests/suites/features/study/training/continue.spec.ts) — Troca **Começar: <atividade>** por **Continuar treino: <atividade>** e **Escolher outro treino** conforme as caixas de seleção são marcadas, confere o progresso da capa, a contagem acessível da etapa e a faixa de abas entre os treinos e as estratégias.

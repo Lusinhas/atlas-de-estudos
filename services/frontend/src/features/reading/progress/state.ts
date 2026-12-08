@@ -48,6 +48,10 @@ export function useProgress(lesson: Lesson, path: string): Progress {
   };
 }
 
+export function waiting({ member, ready, unavailable }: Progress) {
+  return member !== false && !ready && !unavailable;
+}
+
 async function mark(reading: Reading) {
   try {
     await reading.save(true);

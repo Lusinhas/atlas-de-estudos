@@ -544,7 +544,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**
 
-- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros.
+- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros e a espera pela primeira troca.
+- [pull.ts](../../services/frontend/src/features/notebook/records/pull.ts) — Liga a sincronização e espera a primeira troca da aba com a API, ou a última troca guardada no aparelho, até oito segundos; `followRecords` lê os registros depois dessa espera e lê de novo a cada mudança do caderno.
 - [read.ts](../../services/frontend/src/features/notebook/records/read.ts) — Consulta o perfil e os registros na mesma transação, devolve vazio sem sessão e liga a sincronização.
 - [write.ts](../../services/frontend/src/features/notebook/records/write.ts) — Atualiza um registro da conta, calcula sua versão, avisa as telas e agenda o envio.
 
@@ -787,7 +788,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/completion/](../../services/frontend/src/features/reading/completion/)**
 
 - [button.tsx](../../services/frontend/src/features/reading/completion/button.tsx) — Alterna a conclusão da aula ou estratégia entre o rótulo do momento (**Concluir aula**, **Concluir estratégia** ou **Concluir sem verificar**) e **Concluída** com a seleção em cinza suave, anima a largura e a troca dos rótulos e avisa quando a gravação falha.
-- [ending.tsx](../../services/frontend/src/features/reading/completion/ending.tsx) — Monta o bloco **Ao terminar a leitura** no fim da teoria, com a situação da leitura e da verificação, a conclusão ou o convite para entrar e o atalho secundário para a verificação.
+- [ending.tsx](../../services/frontend/src/features/reading/completion/ending.tsx) — Monta o bloco **Ao terminar a leitura** no fim da teoria, com a situação da leitura e da verificação, a conclusão ou o convite para entrar e o atalho secundário para a verificação. Enquanto o progresso da conta não chegou, a frase e a situação dizem que o caderno está sendo consultado.
 - [index.ts](../../services/frontend/src/features/reading/completion/index.ts) — Expõe o botão de conclusão, o bloco **Ao terminar a leitura**, os destinos do rodapé, as fontes e a âncora das fontes.
 - [next.ts](../../services/frontend/src/features/reading/completion/next.ts) — Escolhe o destino do rodapé da etapa (a próxima etapa liberada, a próxima aula ou estratégia, o treino da etapa ou o curso), o atalho da verificação e o rótulo da conclusão.
 - [sources.tsx](../../services/frontend/src/features/reading/completion/sources.tsx) — Organiza as citações com o leitor de fontes compartilhado e apresenta a bibliografia publicada com a aula na caixa **Fontes da aula**.
@@ -881,10 +882,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/progress/](../../services/frontend/src/features/reading/progress/)**
 
-- [assessment.ts](../../services/frontend/src/features/reading/progress/assessment.ts) — Consulta a verificação da aula, distingue a aula sem verificação de uma falha da consulta, lê a aprovação guardada no caderno quando há sessão e grava a nova aprovação.
+- [assessment.ts](../../services/frontend/src/features/reading/progress/assessment.ts) — Consulta a verificação da aula uma vez, distingue a aula sem verificação de uma falha da consulta, lê a aprovação guardada no caderno depois da primeira troca com a conta, lê de novo a cada mudança do caderno e grava a nova aprovação.
 - [index.ts](../../services/frontend/src/features/reading/progress/index.ts) — Expõe o estado de progresso do leitor.
-- [reading.ts](../../services/frontend/src/features/reading/progress/reading.ts) — Carrega a conclusão da leitura no caderno da conta quando há sessão, grava as mudanças e, para o visitante, marca a leitura só durante a visita.
-- [state.ts](../../services/frontend/src/features/reading/progress/state.ts) — Combina a leitura e a verificação no progresso do leitor e registra a leitura pendente ao passar na verificação, sem gravar nada para o visitante.
+- [reading.ts](../../services/frontend/src/features/reading/progress/reading.ts) — Carrega a conclusão da leitura no caderno da conta quando há sessão, depois da primeira troca com a API, lê de novo a cada mudança do caderno, grava as mudanças e, para o visitante, marca a leitura só durante a visita.
+- [state.ts](../../services/frontend/src/features/reading/progress/state.ts) — Combina a leitura e a verificação no progresso do leitor e registra a leitura pendente ao passar na verificação, sem gravar nada para o visitante; `waiting` indica que o progresso da conta ainda não chegou.
 
 **[features/reading/publication/](../../services/frontend/src/features/reading/publication/)**
 
@@ -941,8 +942,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/trail/index.ts) — Expõe a trilha de etapas, a situação de cada etapa e o resumo do avanço.
 - [ink.ts](../../services/frontend/src/features/reading/trail/ink.ts) — Mede a etapa aberta e posiciona a seleção em cinza suave da trilha, que desliza depois da primeira medida.
 - [parts.tsx](../../services/frontend/src/features/reading/trail/parts.tsx) — Lista as partes da etapa aberta com a marca de lida ou em leitura e o tempo, recolhidas e inertes nas etapas fechadas.
-- [stages.ts](../../services/frontend/src/features/reading/trail/stages.ts) — Calcula o estado, a linha de situação, o progresso e o motivo do bloqueio de cada etapa e o resumo “N de M etapas”.
-- [trail.tsx](../../services/frontend/src/features/reading/trail/trail.tsx) — Renderiza **Etapas da aula** com o avanço geral e cada etapa com número ou estado, situação, barra e partes; no celular vira o seletor de quatro segmentos.
+- [stages.ts](../../services/frontend/src/features/reading/trail/stages.ts) — Calcula o estado, a linha de situação, o progresso e o motivo do bloqueio de cada etapa e o resumo “N de M etapas”, cuja porcentagem também conta só as etapas concluídas.
+- [trail.tsx](../../services/frontend/src/features/reading/trail/trail.tsx) — Renderiza **Etapas da aula** com o avanço geral e cada etapa com número ou estado, situação, barra e partes; no celular vira o seletor de quatro segmentos. Enquanto o progresso da conta não chegou, o avanço diz “Carregando o progresso…”, e os textos que mudam entram com esmaecimento.
 
 **[features/reading/verification/](../../services/frontend/src/features/reading/verification/)**
 

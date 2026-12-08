@@ -1,5 +1,5 @@
 import { follow, type Mode } from "~/features/reading/modes";
-import type { Progress } from "~/features/reading/progress";
+import { type Progress, waiting } from "~/features/reading/progress";
 import { SignIn, visitorNote } from "~/features/study/progress";
 import { Icon } from "~/ui/elements";
 import { Completion, doneLabel } from "./button";
@@ -80,6 +80,10 @@ function sentence(progress: Progress, visitor: boolean, strategy: boolean) {
     return visitorNote;
   }
 
+  if (waiting(progress)) {
+    return "Consultando o seu caderno…";
+  }
+
   if (verifying(progress)) {
     return "Responda às 3 questões da verificação. Com 2 acertos, a leitura fica registrada e a Aula rápida é liberada.";
   }
@@ -93,16 +97,25 @@ function sentence(progress: Progress, visitor: boolean, strategy: boolean) {
   return `Conclua ${noun} para registrar a leitura no seu caderno.`;
 }
 
-function facts({ complete, approved, version }: Progress, visitor: boolean): Fact[] {
+function facts(progress: Progress, visitor: boolean): Fact[] {
+  const { complete, approved, version } = progress;
   const items: Fact[] = [];
 
   if (!visitor) {
-    items.push(["Leitura", complete ? doneLabel : "Pendente", complete]);
+    items.push(["Leitura", state(progress, complete, doneLabel), complete]);
   }
 
   if (version) {
-    items.push(["Verificação", approved ? "Aprovada" : "Pendente", approved]);
+    items.push(["Verificação", state(progress, approved, "Aprovada"), approved]);
   }
 
   return items;
+}
+
+function state(progress: Progress, done: boolean, value: string) {
+  if (waiting(progress)) {
+    return "Carregando…";
+  }
+
+  return done ? value : "Pendente";
 }

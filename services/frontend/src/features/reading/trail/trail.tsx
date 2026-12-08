@@ -11,6 +11,7 @@ export interface TrailProps {
   parts: Partial<Record<Mode, readonly Part[]>>;
   mode: Mode;
   path: string;
+  pending?: boolean;
   change: (next: Mode) => void;
 }
 
@@ -28,7 +29,8 @@ const glyphs: Partial<Record<Stage["state"], string>> = {
   locked: "padlock",
 };
 
-export function Trail({ label, stages, parts, mode, path, change }: TrailProps) {
+export function Trail(props: TrailProps) {
+  const { label, stages, parts, mode, path, change } = props;
   const id = useId();
   const list = useInk(mode);
 
@@ -36,7 +38,7 @@ export function Trail({ label, stages, parts, mode, path, change }: TrailProps) 
     <nav className="st-trail" aria-labelledby={id}>
       <header className="st-trail-head">
         <h2 id={id}>{label}</h2>
-        <Summary stages={stages} />
+        <Summary stages={stages} pending={!!props.pending} />
       </header>
       <ol ref={list} className="st-trail-stages">
         {stages.map((stage, index) => (
@@ -55,15 +57,21 @@ export function Trail({ label, stages, parts, mode, path, change }: TrailProps) 
   );
 }
 
-function Summary({ stages }: { stages: readonly Stage[] }) {
+function Summary({ stages, pending }: { stages: readonly Stage[]; pending: boolean }) {
   const { done, total, value } = summary(stages);
 
   return (
-    <div className="st-trail-summary">
-      <Bar value={value} />
+    <div className="st-trail-summary" aria-busy={pending || undefined}>
+      <Bar value={pending ? 0 : value} />
       <p className="meta">
-        <Fresh text={`${done} de ${total} etapas`} />
-        <Fresh text={`${Math.round(value * 100)}%`} />
+        {pending ? (
+          <Fresh text="Carregando o progresso…" />
+        ) : (
+          <>
+            <Fresh text={`${done} de ${total} etapas`} />
+            <Fresh text={`${Math.round(value * 100)}%`} />
+          </>
+        )}
       </p>
     </div>
   );
