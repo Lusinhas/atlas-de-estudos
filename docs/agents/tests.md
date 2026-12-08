@@ -258,7 +258,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **flow/**
 
         - [index.ts](../../tests/suites/platform/probe/flow/index.ts) — Expõe o executor da jornada e o formato resumido do resultado.
-        - [journey.ts](../../tests/suites/platform/probe/flow/journey.ts) — Descobre a aula na biblioteca, confirma o texto de leitura, salva a anotação e procura seu vínculo no caderno recarregado.
+        - [journey.ts](../../tests/suites/platform/probe/flow/journey.ts) — Descobre a aula na biblioteca, confirma o texto de leitura, abre **Anotações** no painel da etapa quando o campo está fechado, salva a anotação e procura seu vínculo no caderno recarregado.
         - [session.ts](../../tests/suites/platform/probe/flow/session.ts) — Controla a sessão efêmera do Chromium, o prazo e o resultado de cada etapa, e só confere o caderno quando a conta de teste entrou.
       - **network/**
         - [resources.ts](../../tests/suites/platform/probe/network/resources.ts) — Identifica os recursos permitidos durante a leitura monitorada no navegador.
