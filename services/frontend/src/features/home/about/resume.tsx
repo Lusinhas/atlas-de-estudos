@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 
 interface Item {
   key: string;
@@ -9,11 +10,7 @@ interface Item {
   url: string;
 }
 
-interface ResumeProps {
-  compact?: boolean;
-}
-
-export function Resume({ compact = false }: ResumeProps) {
+export function Resume() {
   const [items, setItems] = useState<Item[] | null>(null);
 
   useEffect(() => {
@@ -28,17 +25,15 @@ export function Resume({ compact = false }: ResumeProps) {
     };
   }, []);
 
-  if (compact && !items?.length) {
-    return null;
-  }
-
   return (
     <section
-      className={compact ? "wrap resume" : "resume"}
+      className="sheet resume"
       aria-labelledby="resume-titulo"
       aria-busy={!items}
     >
-      <h2 id="resume-titulo">Continuar estudando</h2>
+      <header className="sheet-head">
+        <h2 id="resume-titulo">Continuar estudando</h2>
+      </header>
       {items === null ? <Waiting /> : items.length ? <Rows items={items} /> : <Blank />}
     </section>
   );
@@ -64,18 +59,18 @@ function Rows({ items }: { items: Item[] }) {
 }
 
 function Blank() {
+  const action = (
+    <a className="button small" href="/caderno">
+      Conhecer o caderno
+    </a>
+  );
+
   return (
-    <div className="resume-empty arrive">
-      <span className="empty-tile" aria-hidden="true">
-        <Icon name="notebook" size={20} />
-      </span>
-      <p>
+    <div className="arrive">
+      <EmptyState icon="notebook" title="Nenhum estudo recente" actions={action}>
         As aulas que você ler, as questões que responder e as suas anotações aparecem
         aqui para você continuar de onde parou.
-      </p>
-      <a className="button small" href="/caderno">
-        Conhecer o caderno
-      </a>
+      </EmptyState>
     </div>
   );
 }
@@ -97,7 +92,7 @@ async function recent(): Promise<Item[]> {
   const rows = await entries();
 
   return rows
-    .filter((row) => !row.deletedAt)
+    .filter((row) => !row.deletedAt && row.collection !== "setting")
     .map(describe)
     .filter((item) => item.url)
     .sort((left, right) => right.entry.updatedAt.localeCompare(left.entry.updatedAt))

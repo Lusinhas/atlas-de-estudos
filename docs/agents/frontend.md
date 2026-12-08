@@ -92,7 +92,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as fontes, as licenças e as folhas de `/styles/`, ou renderizar um documento.
 - [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
-- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados, entrega ao Início o estado da sessão em qualquer instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
+- [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados, entrega ao Início o estado da sessão em qualquer instalação, com a exigência de conta efetiva da instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
 
@@ -291,14 +291,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/home/](../../services/frontend/src/features/home/)**
 
-- [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe o Início: o painel de estudo para quem já entrou, a apresentação do Atlas e **Continuar estudando** para os demais, os caminhos e as perguntas frequentes.
+- [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe o Início numa só coluna de caixas: o painel de estudo para quem já entrou ou a apresentação do Atlas, os caminhos e as perguntas frequentes. A apresentação e os caminhos só pedem conta quando a instalação exige login, e a pergunta sobre a conta muda para quem entrou.
 
 **[features/home/about/](../../services/frontend/src/features/home/about/)**
 
 - [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e autoria, considerando o estado da conta. A autoria credita as ilustrações em traço técnico ao próprio Atlas, liga as licenças das fontes e dos ícones e oferece **Ver todas as licenças**.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
-- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa, com o cabeçalho Sobre o Atlas e uma apresentação curta, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver créditos das artes** na resposta sobre a autoria.
-- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** com os três registros mais recentes do caderno que têm destino, lidos no navegador depois da hidratação, com esqueleto durante a leitura e um convite ao caderno para quem ainda não registrou nada. Em modo compacto, só aparece quando existem registros.
+- [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa `.sheet`, com o cabeçalho Sobre o Atlas e a nota Dúvidas frequentes, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver todas as licenças** na resposta sobre a autoria.
+- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** numa caixa `.sheet` com os três registros mais recentes do caderno que têm destino, sem os motivos de erro salvos, lidos no navegador depois da hidratação, com esqueleto durante a leitura e o estado vazio `EmptyState`, com **Conhecer o caderno**, para quem ainda não registrou nada.
 - [today.tsx](../../services/frontend/src/features/home/about/today.tsx) — Mostra **Para hoje** com as revisões vencidas e os erros classificados do caderno deste aparelho, contados no navegador; sem nenhum dos dois, não aparece.
 
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
@@ -306,9 +306,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe o painel de estudo, os caminhos, o cartão de caminho e a apresentação do Atlas.
 
 - [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta o cartão de um caminho: o ícone parado da área no ladrilho compacto do `Emblem`, com o traço em 60% da caixa, o título, a linha de apoio e a seta, com o cartão inteiro como link.
-- [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início de quem já entrou com **O que você quer estudar hoje?**, o convite para entrar quando o acervo exige conta, **Continuar estudando** e **Para hoje**. A busca fica na barra superior.
+- [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início de quem já entrou com **O que você quer estudar hoje?**, **Continuar estudando** e **Para hoje**. A busca fica na barra superior.
 - [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Lista os cartões de Aulas, Questões, Simulados, Redações e Treinos em **Comece por um caminho**.
-- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas com o título “Seu mundo de estudos.”, o marca-texto sob “estudos.”, a descrição, **Explorar aulas** e **Conhecer o Atlas** e a pilha de livros 3D sobre papel pautado, com o cadeado quando o visitante precisa de conta.
+- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas numa caixa de duas partes: o título “Seu mundo de estudos.”, com o marca-texto sob “estudos.”, a descrição, **Explorar aulas** e **Conhecer o Atlas** de um lado e a pilha de livros 3D sobre papel quadriculado do outro. O cadeado e o convite para entrar só aparecem quando a instalação exige conta.
 
 </details>
 
@@ -1484,10 +1484,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/page/](../../services/frontend/src/ui/page/)**
 
-- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas e a lista de caminhos das páginas de erro.
+- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas, o estado vazio `EmptyState` e a lista de caminhos das páginas de erro.
+- [empty.tsx](../../services/frontend/src/ui/page/empty.tsx) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro de 40 px com o ícone, o título em `h3`, ou `h2` quando fica sozinho, uma frase e as ações opcionais em `.empty-actions`.
 - [crumb.tsx](../../services/frontend/src/ui/page/crumb.tsx) — Monta a trilha "Caminho da página" a partir de Início com os passos recebidos. Cada passo com endereço vira link, e o último sem endereço recebe `aria-current="page"`.
 - [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
-- [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, com ícone, título, descrição e seta.
+- [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, sob o cabeçalho `.board-head`, com ícone neutro alinhado à primeira linha, título, descrição e seta.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 

@@ -1,4 +1,4 @@
-import { createElement, Fragment } from "react";
+import { createElement } from "react";
 import type { StudentSession } from "~/features/identity/session";
 import { Questions } from "./about";
 import { Dash, Paths, Welcome } from "./landing";
@@ -9,17 +9,17 @@ type HomeAccess = Partial<
 
 export function Home({ data }: { data?: unknown } = {}) {
   const state = data as HomeAccess | null;
-  const access = state?.accessRequired ? state : undefined;
-  const guest = !!access && !access.authenticated;
+  const guest = !!state?.accessRequired && !state.authenticated;
+  const access = state?.accessRequired || state?.authenticated ? state : undefined;
   const opening = state?.authenticated
-    ? [createElement(Dash, { guest, key: "painel" })]
-    : [createElement(Welcome, { guest, key: "atlas" })];
+    ? createElement(Dash, { key: "painel" })
+    : createElement(Welcome, { guest, key: "atlas" });
 
   return createElement(
-    Fragment,
-    null,
-    ...opening,
+    "div",
+    { className: "wrap page home" },
+    opening,
     createElement(Paths, { locked: guest }),
-    createElement(Questions, { access }),
+    createElement(Questions, { access: access ?? undefined }),
   );
 }

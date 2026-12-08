@@ -10,26 +10,24 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
 
   return (
     <section className="welcome" data-area="study" aria-labelledby="atlas-titulo">
-      <div className="wrap welcome-grid">
-        <div className="welcome-copy">
-          <h1 id="atlas-titulo">
-            Seu mundo
-            <br />
-            de <em>estudos.</em>
-          </h1>
-          <p className="welcome-lead">{`${introduction} ${invitation}`}</p>
-          <div className="actions">
-            <ButtonLink href="/aulas" primary press>
-              <Icon name={guest ? "lock" : "lesson"} size={16} /> Explorar aulas
-            </ButtonLink>
-            <ButtonLink href="#plataforma" press>
-              Conhecer o Atlas <Icon name="arrow" size={16} />
-            </ButtonLink>
-          </div>
+      <div className="welcome-copy">
+        <h1 id="atlas-titulo">
+          Seu mundo
+          <br />
+          de <em>estudos.</em>
+        </h1>
+        <p className="welcome-lead">{`${introduction} ${invitation}`}</p>
+        <div className="actions">
+          <ButtonLink href="/aulas" primary press>
+            <Icon name={guest ? "lock" : "lesson"} size={16} /> Explorar aulas
+          </ButtonLink>
+          <ButtonLink href="#plataforma" press>
+            Conhecer o Atlas <Icon name="arrow" size={16} />
+          </ButtonLink>
         </div>
-        <div className="welcome-stage">
-          <Scene model="stack" preset="hero" width={560} height={440} />
-        </div>
+      </div>
+      <div className="welcome-stage">
+        <Scene model="stack" preset="hero" width={560} height={440} />
       </div>
     </section>
   );

@@ -57,21 +57,19 @@ export function Paths({ locked = false }: PathsProps) {
 
   return (
     <section className="paths" id="plataforma" aria-labelledby="caminhos">
-      <div className="wrap">
-        <h2 id="caminhos">Comece por um caminho</h2>
-        <ul className="paths-list">
-          {paths.map(([area, model, title, text, href]) => (
-            <Band
-              key={href}
-              area={area}
-              model={model}
-              title={title}
-              text={text}
-              href={target(href)}
-            />
-          ))}
-        </ul>
-      </div>
+      <h2 id="caminhos">Comece por um caminho</h2>
+      <ul className="paths-list">
+        {paths.map(([area, model, title, text, href]) => (
+          <Band
+            key={href}
+            area={area}
+            model={model}
+            title={title}
+            text={text}
+            href={target(href)}
+          />
+        ))}
+      </ul>
     </section>
   );
 }

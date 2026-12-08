@@ -4,18 +4,33 @@
   position: relative;
   display: grid;
   place-items: center;
-  aspect-ratio: 560 / 440;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
+  min-width: 0;
+  padding: var(--space-6);
+  border-inline-start: 1px solid var(--line);
   background:
     repeating-linear-gradient(90deg, var(--paper-grid) 0 1px, transparent 1px 32px),
     repeating-linear-gradient(var(--paper-grid) 0 1px, transparent 1px 32px),
     var(--paper-sheet);
-  box-shadow: var(--depth-rest);
 }
 
 .welcome-stage > .scene {
   position: relative;
-  inline-size: 86%;
+  inline-size: min(100%, 30rem);
+}
+
+@media (max-width: 860px) {
+  .welcome-stage {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--line);
+  }
+
+  .welcome-stage > .scene {
+    inline-size: min(100%, 26rem);
+  }
+}
+
+@media (max-width: 720px) {
+  .welcome-stage {
+    padding: var(--space-4);
+  }
 }

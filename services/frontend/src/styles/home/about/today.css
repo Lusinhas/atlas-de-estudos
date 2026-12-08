@@ -1,12 +1,12 @@
 .today h2 {
-  margin-bottom: var(--space-3);
+  margin-bottom: var(--gap-box);
   font-size: var(--display-s);
 }
 
 .today ul {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
-  gap: var(--space-3);
+  gap: var(--gap-box);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -18,7 +18,7 @@
   align-items: center;
   gap: var(--space-2) var(--space-3);
   height: 100%;
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-4) var(--pad-box);
   border: 1px solid var(--line);
   border-radius: var(--radius-l);
   background: var(--surface);
@@ -36,7 +36,7 @@
 }
 
 .today-card > .icon {
-  color: var(--accent);
+  color: var(--text-soft);
 }
 
 .today-card strong {
@@ -44,12 +44,15 @@
 }
 
 .today-count {
+  min-width: 24px;
   padding: 0 var(--space-2);
+  border: 1px solid var(--line);
   border-radius: var(--radius-s);
-  background: var(--accent-surface);
-  color: var(--accent);
+  background: var(--sunken);
+  color: var(--text);
   font: var(--weight-strong) var(--size-label) / 22px var(--font-ui);
   font-variant-numeric: tabular-nums;
+  text-align: center;
 }
 
 .today-card small {

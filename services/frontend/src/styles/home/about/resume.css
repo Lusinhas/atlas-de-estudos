@@ -1,22 +1,5 @@
 .resume {
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-  box-shadow: var(--depth-rest);
-}
-
-.wrap.resume {
-  margin-block: var(--space-8);
-}
-
-.resume h2 {
-  padding: var(--space-3) var(--space-5);
-  border-bottom: 1px solid var(--line);
-  background: var(--sunken);
-  color: var(--text);
-  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
-  letter-spacing: 0;
+  overflow: clip;
 }
 
 .resume ul {
@@ -30,12 +13,19 @@
 }
 
 .resume .row-link {
+  align-items: flex-start;
   min-height: 60px;
-  padding-inline: var(--space-5);
+  padding-inline: var(--pad-box);
 }
 
 .resume .row-link > .icon:first-child {
-  color: var(--text-faint);
+  flex: none;
+  margin-top: calc((var(--size-ui) * 1.4 - 20px) / 2);
+  color: var(--text-soft);
+}
+
+.resume .row-link > .icon:last-child {
+  align-self: center;
 }
 
 .resume .row-link > span {
@@ -55,32 +45,10 @@
   font-size: var(--size-small);
 }
 
-.resume-empty {
-  display: grid;
-  grid-template-columns: 40px minmax(0, 1fr);
-  align-items: start;
-  justify-items: start;
-  gap: var(--space-3) var(--space-4);
-  padding: var(--pad-box);
-}
-
-.resume-empty > :not(.empty-tile) {
-  grid-column: 2;
-}
-
-.resume-empty > .empty-tile {
-  grid-row: span 2;
-}
-
-.resume-empty p {
-  max-width: 62ch;
-  color: var(--text-soft);
-}
-
 .resume-wait {
   display: grid;
   gap: var(--space-3);
-  padding: var(--space-5);
+  padding: var(--pad-box);
 }
 
 .resume-wait > .skeleton {
