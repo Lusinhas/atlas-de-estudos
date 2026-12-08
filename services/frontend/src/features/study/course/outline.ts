@@ -6,7 +6,7 @@ export interface Topic {
   title: string;
 }
 
-export interface Category {
+interface Category {
   slug: string;
   name: string;
   icon?: EmblemIcon | null;

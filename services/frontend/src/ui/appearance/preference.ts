@@ -1,8 +1,8 @@
 export type Theme = "light" | "dark" | "system";
 export type Menu = "expanded" | "collapsed";
 
-export const themeCookie = "atlas_theme";
-export const menuCookie = "atlas_menu";
+const themeCookie = "atlas_theme";
+const menuCookie = "atlas_menu";
 export const themeColors = { light: "#ffffff", dark: "#151920" } as const;
 
 export function parseTheme(value: string | null | undefined): Theme {
