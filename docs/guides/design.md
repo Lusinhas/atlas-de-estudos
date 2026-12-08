@@ -12,7 +12,7 @@ O Atlas é uma plataforma de estudos para o vestibular, e sua interface tem a po
 | Seleção legível | A navegação marca a página aberta com um fundo sutil (`--nav-current`) e peso maior. Os controles de escolha — segmentos, filtros, abas locais e botões pressionados — usam o tom suave de destaque `--choice`, com texto `--choice-ink`, borda `--choice-line` e peso maior, nos dois temas. O preenchimento forte `--select` fica reservado ao que é marca por significado, como a bolha do cartão-resposta nas alternativas, e à dica do trilho. |
 | Entrar rápido, voltar devagar | Estados engajados chegam em 80 ms e voltam ao repouso em 280 ms. Superfícies se desenrolam na entrada e se recolhem na saída. |
 | Disciplina tipográfica | Dois pesos por tela: 400 na leitura e na navegação, 500 ou 600 nos controles e títulos. Um único título grande por tela. |
-| Identidade com restrição | Um recurso de estudo por tela: a letra do cartão-resposta na alternativa, o número da questão, o marca-texto no título do Início, a correção em vermelho, o carimbo de **Concluída**. Nunca empilhe esses recursos. |
+| Identidade com restrição | Um recurso de estudo por tela: a letra do cartão-resposta na alternativa, o número da questão, o marca-texto no título do Início, a correção em vermelho. Nunca empilhe esses recursos. |
 
 ## Tokens
 
@@ -58,7 +58,7 @@ Números em tabelas, horários e contagens usam algarismos tabulares. Não use c
 | --- | --- | --- |
 | `--duration-press` | 60 ms | Geometria da pressão. |
 | `--duration-instant` | 80 ms | Estado engajado: passagem do ponteiro, foco, aberto, selecionado. |
-| `--duration-quick` | 120 ms | Saídas curtas, trocas de rótulo, carimbos. |
+| `--duration-quick` | 120 ms | Saídas curtas e trocas de rótulo. |
 | `--duration-base` | 180 ms | Entrada de menus e sugestões, mudanças de tamanho, reordenação. |
 | `--duration-release` | 280 ms | Retorno das cores ao repouso. |
 | `--duration-slow` | 260 ms | Janelas, gaveta do celular, expansão de painéis, deslizamento da seleção. |
@@ -145,7 +145,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Próximo passo | Toda página de detalhe termina a coluna principal com `.next-step`. |
 | Início | Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos." com a pilha de livros no estúdio. Os dois veem os cartões dos caminhos e a faixa **Sobre o Atlas**. |
 | Rodapé | Não há rodapé. **Mais**, no pé do menu lateral, reúne **Créditos das artes** (que leva à seção Sobre o Atlas do Início), **Documentação da API** e **Acesso da equipe** nas instalações abertas. Não crie mapas do site no fim das páginas. |
-| Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir**; concluído, fica verde com **Concluída**. |
+| Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir aula**; concluído, vira **Concluída** no tom suave de seleção (`--choice`), sem verde, carimbo, caixa alta ou etiqueta. Nas listas, um item concluído mostra só um ícone de confirmação discreto e preenchido. |
 
 ## Conta e configurações
 
