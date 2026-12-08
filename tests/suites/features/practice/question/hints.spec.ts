@@ -1,4 +1,5 @@
 import { expect } from "@playwright/test";
+import { answerWrong } from "~/features/practice/context/mistake";
 import { address, enroll } from "~/features/practice/context/student";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
@@ -39,17 +40,7 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
   await expect(lastHint).toBeFocused();
   await expect(lastHint).toHaveCSS("animation-name", "none");
 
-  await page.getByRole("radio", { name: /A Um/ }).check();
-  await page.getByRole("button", { name: "Registrar resposta" }).click();
-  await expect(page.locator(".pr-answer-reveal").first()).toHaveCSS(
-    "transition-property",
-    "all",
-  );
-  await page.getByRole("radio", { name: "Cálculo" }).check();
-  await page.getByRole("button", { name: "Salvar motivo" }).click();
-
-  const notice = page.locator(".toast-card", { hasText: "Motivo salvo." });
-  await expect(notice).toBeVisible();
+  const notice = await answerWrong(page);
   await notice.getByRole("button", { name: "Fechar aviso" }).click();
   await expect(notice).toHaveCount(0);
   await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();

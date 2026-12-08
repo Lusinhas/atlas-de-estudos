@@ -1,4 +1,5 @@
 import { expect, type Page } from "@playwright/test";
+import { answerWrong } from "~/features/practice/context/mistake";
 import { address, enroll } from "~/features/practice/context/student";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
@@ -71,12 +72,7 @@ test("um navegador novo espera o caderno da conta antes de mostrar a resposta", 
 });
 
 async function answer(page: Page) {
-  await page.getByRole("radio", { name: /A Um/ }).check();
-  await page.getByRole("button", { name: "Registrar resposta" }).click();
-  await expect(page.getByText("Resposta incorreta", { exact: true })).toBeVisible();
-  await page.getByRole("radio", { name: "Cálculo" }).check();
-  await page.getByRole("button", { name: "Salvar motivo" }).click();
-  await expect(page.locator(".toast-card", { hasText: "Motivo salvo." })).toBeVisible();
+  await answerWrong(page);
   const review = page.getByRole("checkbox", { name: "Revisar depois" });
   await review.click();
   await expect(review).toBeChecked();
