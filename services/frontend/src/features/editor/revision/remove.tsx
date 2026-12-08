@@ -1,14 +1,13 @@
 import { useId, useRef } from "react";
+import { Icon } from "~/ui/elements";
 
-export function Remove({
-  pending,
-  described,
-  confirm,
-}: {
+interface RemoveProps {
   pending: boolean;
   described?: string;
   confirm: () => void;
-}) {
+}
+
+export function Remove({ pending, described, confirm }: RemoveProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const cancel = useRef<HTMLButtonElement>(null);
   const id = useId();
@@ -33,6 +32,7 @@ export function Remove({
         aria-describedby={described}
         onClick={open}
       >
+        <Icon name="trash" size={16} />
         Excluir registro
       </button>
       <dialog
@@ -45,7 +45,7 @@ export function Remove({
         <p id={`${id}-detail`}>
           O registro sai do acervo agora. Esta ação não pode ser desfeita.
         </p>
-        <div className="actions">
+        <div className="dialog-actions">
           <button
             ref={cancel}
             className="button"

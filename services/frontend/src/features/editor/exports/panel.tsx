@@ -1,7 +1,7 @@
 import { useId, useState } from "react";
 import { request, useAction } from "~/features/editor/session";
+import { ContentSection } from "~/features/identity/settings";
 import { Icon, Toast, usePress } from "~/ui/elements";
-import { Imports } from "./imports";
 
 interface Part {
   url: string;
@@ -11,16 +11,7 @@ interface Part {
 
 const records = (count: number) => `${count} ${count === 1 ? "registro" : "registros"}`;
 
-export function Transfer({ token }: { token: string }) {
-  return (
-    <div className="board-stack">
-      <Imports token={token} />
-      <Exports token={token} />
-    </div>
-  );
-}
-
-function Exports({ token }: { token: string }) {
+export function Exports({ token }: { token: string }) {
   const [parts, setParts] = useState<Part[]>([]);
   const [expanded, setExpanded] = useState(false);
   const panel = useId();
@@ -43,30 +34,31 @@ function Exports({ token }: { token: string }) {
   }
 
   return (
-    <section className="board" aria-labelledby={`${panel}-title`}>
-      <header className="board-head">
-        <h2 id={`${panel}-title`}>Exportar acervo</h2>
-        <p>Volumes TAR.GZ numerados</p>
-      </header>
-      <p className="board-row identity-lead">
-        Prepare volumes numerados e baixe-os na ordem indicada para restaurar.
-      </p>
-      <div className="board-row row-actions">
+    <ContentSection
+      title="Exportar acervo"
+      anchor="exportar"
+      description="Prepare os volumes numerados e baixe-os na ordem indicada para restaurar o acervo em outra instalação."
+    >
+      <div className="row-actions">
         <button
           ref={control}
           type="button"
-          className="button primary"
+          className="button"
           data-press
-          disabled={action.pending}
+          data-busy={action.pending || undefined}
+          aria-disabled={action.pending || undefined}
           aria-expanded={expanded}
           aria-controls={panel}
           onClick={toggle}
         >
-          <span className="editor-transfer-label">
-            <span aria-hidden={action.pending}>
+          <Icon name="download" size={16} />
+          <span className="swap">
+            <span data-hidden={action.pending || undefined}>
               {expanded ? "Ocultar volumes" : "Preparar exportação"}
             </span>
-            <span aria-hidden={!action.pending}>Consultando volumes…</span>
+            <span data-hidden={action.pending ? undefined : ""}>
+              Consultando volumes…
+            </span>
           </span>
         </button>
       </div>
@@ -79,19 +71,27 @@ function Exports({ token }: { token: string }) {
         <div>{parts.length > 0 && <Volumes parts={parts} />}</div>
       </div>
       <Toast {...action.notice} />
-    </section>
+    </ContentSection>
   );
 }
 
 function Volumes({ parts }: { parts: Part[] }) {
   return (
-    <ol className="editor-transfer-volumes" aria-label="Volumes do acervo">
-      {parts.map((part) => (
+    <ol className="editor-volumes" aria-label="Volumes do acervo">
+      {parts.map((part, index) => (
         <li key={part.url}>
-          <a className="editor-volume" href={part.url} download={part.filename}>
+          <a
+            className="row-link"
+            data-invert=""
+            href={part.url}
+            download={part.filename}
+          >
+            <span className="editor-volume-order">{index + 1}</span>
+            <span className="editor-volume-copy">
+              <strong>{part.filename}</strong>
+              {part.count != null && <small>{records(part.count)}</small>}
+            </span>
             <Icon name="download" size={16} />
-            <span>{part.filename}</span>
-            {part.count != null && <small>{records(part.count)}</small>}
           </a>
         </li>
       ))}

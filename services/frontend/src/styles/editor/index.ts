@@ -1,7 +1,4 @@
-import "./shell";
-import "./home";
-import "./records";
+import "./tables";
 import "./form";
 import "./icons";
 import "./tools";
-import "./transfer";

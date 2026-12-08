@@ -1,33 +1,62 @@
-.editor-record-fields textarea {
+.editor-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 18.5rem;
+  align-items: start;
+  gap: var(--space-8) var(--space-10);
+}
+
+.editor-form-main {
+  display: grid;
+  align-content: start;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.editor-form-side {
+  position: sticky;
+  top: var(--sticky-top);
+  display: grid;
+  align-content: start;
+  gap: var(--gap-box);
+  min-width: 0;
+}
+
+.editor-form-main textarea {
   min-height: calc(3 * var(--control-height));
 }
 
 .editor-remove {
-  width: min(32rem, 100vw - 2 * var(--space-4));
-  padding: 0;
-}
-
-.editor-remove > * {
-  padding: var(--space-4) var(--space-5);
-}
-
-.editor-remove > * + * {
-  border-top: 1px solid var(--line-strong);
-}
-
-.editor-remove > h2 {
-  display: flex;
-  align-items: center;
-  min-height: 56px;
-  padding-block: var(--space-3);
-  background: var(--sunken);
+  width: min(30rem, 100vw - 2 * var(--space-4));
 }
 
 .editor-remove > p {
+  margin-top: var(--space-3);
   color: var(--text-soft);
   line-height: var(--leading-ui);
 }
 
-.editor-remove > .actions {
-  justify-content: flex-end;
+@media (max-width: 960px) {
+  .editor-form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+
+  .editor-form-side,
+  .editor-commands,
+  .editor-commands > .editor-record-actions {
+    display: contents;
+  }
+
+  .editor-commands > h2 {
+    display: none;
+  }
+
+  .editor-commands .button.primary {
+    position: sticky;
+    bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+    z-index: 5;
+    box-shadow:
+      0 0 0 var(--space-2) var(--canvas),
+      var(--depth-float);
+  }
 }

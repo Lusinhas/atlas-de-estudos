@@ -68,7 +68,7 @@ const renamed: Record<string, Partial<Record<FieldName, string>>> = {
 };
 
 const spans: Record<string, readonly FieldName[]> = {
-  "span-2": ["number", "year", "slug", "institutionId", "position"],
+  "span-2": ["number", "year", "position"],
   "span-4": ["examId", "moduleId", "courseId", "area"],
   wide: ["title", "subtitle", "name", "theme", "alt", "caption", "credit", "sourceUrl"],
 };

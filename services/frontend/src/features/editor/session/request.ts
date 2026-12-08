@@ -1,4 +1,15 @@
 import { useCallback, useRef, useState } from "react";
+import type { Api } from "~/application/routing";
+
+export async function read(api: Api, path: string) {
+  const response = await api(path);
+
+  if (!response.ok) {
+    throw Object.assign(new Error(), { status: response.status });
+  }
+
+  return response.json();
+}
 
 export async function request(
   path: string,

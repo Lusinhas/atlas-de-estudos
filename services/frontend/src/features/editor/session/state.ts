@@ -1,4 +1,5 @@
-import type { Directory } from "~/features/editor/students/model";
+import type { Directory, Settings } from "~/features/editor/students/model";
+import type { SiteSection } from "~/features/editor/visibility/model";
 import type { StudentRole } from "~/features/identity/session/model";
 
 export type Row = Record<string, unknown>;
@@ -6,6 +7,12 @@ export type Row = Record<string, unknown>;
 export interface EditorState {
   token?: string;
   students?: Directory;
+  settings?: Settings;
+  sections?: SiteSection[];
+  counts?: Record<string, number | null>;
+  recent?: Row[];
+  family?: Row[];
+  prefill?: Row;
   role?: StudentRole;
   studentSession?: boolean;
   term?: string;
@@ -23,7 +30,7 @@ export interface EditorState {
 
 export interface Tag {
   label: string;
-  tone?: "success" | "warning";
+  tone?: "success" | "warning" | "danger";
 }
 
 export function managesStudents(state: EditorState) {

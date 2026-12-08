@@ -1,4 +1,3 @@
-export { EditorDirectory } from "./directory";
-export { EditorNav } from "./links";
+export { adminGroups, editorMenu } from "./groups";
 export * from "./sections";
 export { Pages, Search } from "./toolbar";

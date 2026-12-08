@@ -1,15 +1,21 @@
 import { request } from "~/features/editor/session/request";
 import { Action } from "~/features/identity/controls";
-import { Icon } from "~/ui/elements";
+import { ContentSection } from "~/features/identity/settings";
+import { SettingSwitch } from "~/ui/settings";
 import type { EditableSettings, Settings } from "./model";
 
 type Setting = keyof EditableSettings;
 type Override = Exclude<keyof Settings, Setting>;
 
-const policies: Record<
-  Setting,
-  { label: string; help: string; override: Override; on: string; off: string }
-> = {
+interface Policy {
+  label: string;
+  help: string;
+  override: Override;
+  on: string;
+  off: string;
+}
+
+const policies: Record<Setting, Policy> = {
   accessRequired: {
     label: "Exigir login para acessar o acervo",
     help: "O início continua aberto aos visitantes.",
@@ -50,25 +56,26 @@ export function Policies({ settings, token }: { settings: Settings; token: strin
   }
 
   return (
-    <section className="board" aria-labelledby="access-policies">
-      <h2 className="board-title" id="access-policies">
-        <Icon name="lock" size={16} />
-        Acesso à plataforma
-      </h2>
-      <Action
-        label="Salvar configurações"
-        submitDisabled={editable.length === 0}
-        perform={save}
+    <Action
+      label="Salvar configurações"
+      submitDisabled={editable.length === 0}
+      perform={save}
+      className="settings-form"
+    >
+      <ContentSection
+        rows
+        title="Acesso à plataforma"
+        description="Valem para todas as contas de estudantes desta instalação."
       >
         {fields.map((key) => (
-          <Policy key={key} name={key} settings={settings} />
+          <Rule key={key} name={key} settings={settings} />
         ))}
-      </Action>
-    </section>
+      </ContentSection>
+    </Action>
   );
 }
 
-function Policy({ name, settings }: { name: Setting; settings: Settings }) {
+function Rule({ name, settings }: { name: Setting; settings: Settings }) {
   const policy = policies[name];
   const forced = settings[policy.override];
   const locked = typeof forced === "boolean";
@@ -77,19 +84,20 @@ function Policy({ name, settings }: { name: Setting; settings: Settings }) {
     : policy.help;
 
   return (
-    <div className="policy-row" data-locked={locked || undefined}>
-      <label>
-        <input
-          type="checkbox"
-          name={name}
-          defaultChecked={forced ?? settings[name]}
-          disabled={locked}
-          aria-describedby={`${name}-details`}
-        />
-        <span>{policy.label}</span>
-      </label>
-      {locked && <span className="tag warning">Definido pelo ambiente</span>}
-      <p id={`${name}-details`}>{details}</p>
-    </div>
+    <SettingSwitch
+      name={name}
+      title={policy.label}
+      description={locked ? <Locked text={details} /> : details}
+      defaultChecked={forced ?? settings[name]}
+      disabled={locked}
+    />
+  );
+}
+
+function Locked({ text }: { text: string }) {
+  return (
+    <>
+      {text} <strong className="setting-note">Definido pelo ambiente.</strong>
+    </>
   );
 }

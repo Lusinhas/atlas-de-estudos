@@ -21,7 +21,15 @@ const aliases = new Map([
   ["senha", "conta"],
 ]);
 
-const tools = new Set(["", "auditoria", "conta", "estudantes", "transferir"]);
+const tools = new Set([
+  "",
+  "auditoria",
+  "conta",
+  "estudantes",
+  "politicas",
+  "secoes",
+  "transferir",
+]);
 export const newRecords = new Set(["novo", "nova", "criar"]);
 
 export function editorRoute(url: URL) {

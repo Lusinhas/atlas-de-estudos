@@ -16,34 +16,35 @@ export function Conflict({
   adopt: () => void;
 }) {
   return (
-    <aside className="board editor-conflict" aria-labelledby="editor-conflict">
-      <div className="row-note warning">
-        <Icon name="alert" size={16} />
-        <div>
-          <h3 id="editor-conflict">O registro mudou durante a edição.</h3>
-          <p>Confira a versão atual do acervo e concilie suas alterações.</p>
-          <details className="disclosure editor-remote">
-            <summary>
-              Ver versão atual
-              <Icon name="down" size={16} />
-            </summary>
-            <div className="disclosure-content">
-              <dl>
-                {fields.map((key) => (
-                  <div key={key}>
-                    <dt>{fieldLabel(key, resource)}</dt>
-                    <dd>{remoteValue(remote, key) || "—"}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </details>
-          <button className="button small" type="button" onClick={adopt}>
-            Usar versão atual como base
-          </button>
-        </div>
+    <section
+      className="notice warning editor-conflict"
+      aria-labelledby="editor-conflict"
+    >
+      <Icon name="alert" size={16} />
+      <div>
+        <h3 id="editor-conflict">O registro mudou durante a edição.</h3>
+        <p>Confira a versão atual do acervo e concilie suas alterações.</p>
+        <details className="disclosure editor-remote">
+          <summary>
+            Ver versão atual
+            <Icon name="down" size={16} />
+          </summary>
+          <div className="disclosure-content">
+            <dl>
+              {fields.map((key) => (
+                <div key={key}>
+                  <dt>{fieldLabel(key, resource)}</dt>
+                  <dd>{remoteValue(remote, key) || "—"}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </details>
+        <button className="button small" type="button" onClick={adopt}>
+          Usar versão atual como base
+        </button>
       </div>
-    </aside>
+    </section>
   );
 }
 
@@ -65,7 +66,7 @@ export function Review({ verified }: { verified: unknown }) {
           typeof verified === "boolean" ? (verified ? "verified" : "pending") : ""
         }
       >
-        <option value="">Manter o fluxo de conferência</option>
+        <option value="">Manter a situação atual</option>
         <option value="pending">Marcar como pendente</option>
         <option value="verified">Marcar como verificada</option>
       </select>

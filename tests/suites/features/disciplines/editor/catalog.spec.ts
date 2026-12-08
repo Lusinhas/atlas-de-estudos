@@ -102,6 +102,9 @@ test("o nome de uma categoria editada chega à biblioteca e ao banco de questõe
   await expectStill(courses.getByRole("link", { name: /^Matemática/ }), "calculator");
 
   await open(page, site, "/questoes");
-  const option = page.locator('select[name="areas"] option[value="matematica"]');
-  await expect(option).toHaveText(name);
+  const choice = 'label.filters-choice:has(input[name="areas"][value="matematica"])';
+  const option = page.locator(
+    `${choice} .filters-label, select[name="areas"] option[value="matematica"]`,
+  );
+  await expect(option.first()).toHaveText(name);
 });

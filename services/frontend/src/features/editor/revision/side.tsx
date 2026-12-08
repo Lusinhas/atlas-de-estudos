@@ -22,7 +22,6 @@ interface CommandsProps {
   pending: boolean;
   blocked: boolean;
   back: string;
-  hints?: string;
   problem?: string;
   remove: () => void;
 }
@@ -41,53 +40,54 @@ export function Status({ resource, baseline, fields }: StatusProps) {
   }
 
   return (
-    <section className="board" aria-labelledby={id}>
-      <h3 className="board-title" id={id}>
-        Situação do registro
-      </h3>
-      <div className="field-rows">
-        {tags.length > 0 && (
-          <p className="chips">
-            {tags.map((tag) => (
-              <span key={tag.label} className={`tag ${tag.tone ?? ""}`}>
-                {tag.label}
-              </span>
-            ))}
-          </p>
-        )}
-        {lesson && <Input name="publication" value={fields?.publishedAt} />}
-        {reviewed && <Review verified={fields?.verified} />}
-      </div>
+    <section className="editor-side-block" aria-labelledby={id}>
+      <h2 id={id}>Situação do registro</h2>
+      {tags.length > 0 && (
+        <p className="editor-side-tags">
+          {tags.map((tag) => (
+            <span key={tag.label} className={`tag ${tag.tone ?? ""}`}>
+              {tag.label}
+            </span>
+          ))}
+        </p>
+      )}
+      {lesson && <Input name="publication" value={fields?.publishedAt} />}
+      {reviewed && <Review verified={fields?.verified} />}
     </section>
   );
 }
 
 export function Commands(props: CommandsProps) {
-  const { editing, pending, blocked, back, hints, problem, remove } = props;
+  const { editing, pending, blocked, back, problem, remove } = props;
   const refusal = problem ? "editor-remove-problem" : undefined;
 
   return (
-    <section className="board" aria-labelledby="editor-commands">
-      <h3 className="board-title" id="editor-commands">
-        Ações do registro
-      </h3>
-      <div className="board-row editor-record-actions">
-        <button className="button primary" type="submit" disabled={pending || blocked}>
+    <section
+      className="editor-side-block editor-commands"
+      aria-labelledby="editor-commands"
+    >
+      <h2 id="editor-commands">Ações do registro</h2>
+      <div className="editor-record-actions">
+        <button
+          className="button primary"
+          type="submit"
+          disabled={blocked}
+          aria-disabled={pending || undefined}
+          data-busy={pending || undefined}
+        >
           <Icon name="save" size={16} />
           {editing ? "Salvar registro" : "Criar registro"}
         </button>
-        {hints && (
-          <a className="button" href={hints}>
-            <Icon name="note" size={16} />
-            Editar pistas
-          </a>
-        )}
         <a className="button quiet" href={back}>
           <Icon name="back" size={16} />
           Voltar à coleção
         </a>
-        {editing && <Remove pending={pending} described={refusal} confirm={remove} />}
-        {refusal && problem && <Problem id={refusal} message={problem} />}
+        {editing && (
+          <div className="editor-danger">
+            <Remove pending={pending} described={refusal} confirm={remove} />
+            {refusal && problem && <Problem id={refusal} message={problem} />}
+          </div>
+        )}
       </div>
     </section>
   );

@@ -1,4 +1,4 @@
-import { type EditorState, managesStudents } from "~/features/editor/session/state";
+import type { EditorState } from "~/features/editor/session/state";
 
 export const sections = {
   categorias: [
@@ -24,7 +24,7 @@ export const sections = {
   ],
   redacoes: [
     "Redações",
-    "edit",
+    "essay",
     "Gerencie temas, propostas de escrita e textos de apoio.",
   ],
   provas: ["Provas", "exam", "Consulte e edite os cadernos de cada instituição."],
@@ -41,13 +41,32 @@ export const sections = {
   transferir: [
     "Importação e exportação",
     "sync",
-    "Importe um pacote de conteúdo ou baixe o acervo.",
+    "Importe um pacote de conteúdo ou baixe o acervo em volumes.",
   ],
-  auditoria: ["Auditoria", "history", "Consulte o histórico de alterações no acervo."],
+  auditoria: [
+    "Auditoria",
+    "history",
+    "Consulte o histórico de alterações do acervo e de entradas da equipe.",
+  ],
   estudantes: [
-    "Contas e acesso",
+    "Contas",
+    "account",
+    "Crie contas e defina o cargo e o acesso de estudantes e da equipe.",
+  ],
+  politicas: [
+    "Políticas de acesso",
     "shield",
-    "Gerencie as contas e as permissões de acesso ao Atlas.",
+    "Defina quem pode ler o acervo, criar contas e precisa confirmar o e-mail.",
+  ],
+  secoes: [
+    "Seções do site",
+    "show",
+    "Escolha quais seções do site ficam abertas para os estudantes.",
+  ],
+  conta: [
+    "Conta editorial",
+    "key",
+    "Altere a senha usada para entrar na administração ou encerre a sessão.",
   ],
 } as const;
 
@@ -72,25 +91,6 @@ export const collections: Section[] = [
   "redacoes",
   "provas",
 ];
-const utilities: Section[] = ["instituicoes", "arquivos", "transferir"];
-const administration: Section[] = ["auditoria", "estudantes"];
-
-export function groups(state: EditorState): [string, Section[]][] {
-  const entries: [string, Section[]][] = [
-    ["Coleções", collections],
-    ["Ferramentas", utilities],
-  ];
-
-  return managesStudents(state)
-    ? [...entries, ["Administração", administration]]
-    : entries;
-}
-
-export function tools(state: EditorState) {
-  return groups(state).flatMap(([, keys]) =>
-    keys.filter((key) => !collections.includes(key)),
-  );
-}
 
 export function section(state: EditorState) {
   return Object.hasOwn(sections, state.section)

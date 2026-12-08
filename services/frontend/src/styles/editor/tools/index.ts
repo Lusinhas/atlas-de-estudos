@@ -1,4 +1,3 @@
-import "./access.css";
-import "./accounts.css";
+import "./overview.css";
+import "./transfer.css";
 import "./hints.css";
-import "./audit.css";

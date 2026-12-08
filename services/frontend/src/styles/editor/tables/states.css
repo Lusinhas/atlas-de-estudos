@@ -1,0 +1,64 @@
+.editor-main {
+  display: grid;
+  align-content: start;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.editor-count {
+  color: var(--text-faint);
+  font: var(--size-label) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.editor-empty {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-6) var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--sunken);
+  color: var(--text-soft);
+  font-size: var(--size-label);
+  text-align: center;
+}
+
+.editor-empty strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.editor-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+  color: var(--text-soft);
+  font: var(--size-label) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.editor-tabs {
+  max-width: 100%;
+}
+
+.editor-utility {
+  border-block: 1px solid var(--line);
+}
+
+.editor-main .filters {
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .editor-main {
+    gap: var(--space-6);
+  }
+
+  .editor-pages > .button {
+    flex: 1 1 auto;
+  }
+}

@@ -32,23 +32,29 @@ export function HintSteps({ hints }: { hints: unknown }) {
   );
 }
 
-export function Commands({ blocked }: { blocked: boolean }) {
+export function Commands({ blocked, pending }: { blocked: boolean; pending: boolean }) {
   return (
-    <div className="row-actions">
-      <button className="button primary" type="submit" disabled={blocked}>
-        <Icon name="save" size={16} />
-        Salvar pistas
-      </button>
-      <a
-        className="button quiet"
-        href="/admin/questoes"
-        aria-label="Voltar às questões"
-      >
-        <Icon name="back" size={16} />
-        <span>
-          Voltar<span className="hint-destination"> às questões</span>
-        </span>
-      </a>
-    </div>
+    <section
+      className="editor-side-block editor-commands"
+      aria-labelledby="hint-commands"
+    >
+      <h2 id="hint-commands">Ações das pistas</h2>
+      <div className="editor-record-actions">
+        <button
+          className="button primary"
+          type="submit"
+          disabled={blocked}
+          aria-disabled={pending || undefined}
+          data-busy={pending || undefined}
+        >
+          <Icon name="save" size={16} />
+          Salvar pistas
+        </button>
+        <a className="button quiet" href="/admin/questoes">
+          <Icon name="back" size={16} />
+          Voltar às questões
+        </a>
+      </div>
+    </section>
   );
 }

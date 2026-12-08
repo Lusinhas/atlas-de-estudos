@@ -1,7 +1,7 @@
 import { Pages, Search } from "~/features/editor/navigation";
-import type { EditorState, Row } from "~/features/editor/session/state";
-
-import { formatDate, moment, resources, tones, verbs } from "./terms";
+import type { EditorState } from "~/features/editor/session/state";
+import { ContentSection } from "~/features/identity/settings";
+import { Changes } from "./table";
 
 const path = "/admin/auditoria";
 
@@ -13,85 +13,47 @@ export function Audit({ state }: { state: EditorState }) {
     `${path}?${new URLSearchParams({ busca: term, pagina: String(page) })}`;
 
   return (
-    <div className="editor-catalog">
+    <ContentSection
+      title="Histórico de alterações"
+      description="Cada criação, atualização, exclusão, importação e entrada da equipe."
+      aside={<Count total={total} />}
+    >
       <Search
         action={path}
         term={term}
         label="Procurar registro"
         placeholder="Ação, recurso ou identificador"
-        submit="Pesquisar registros"
       />
-      <section className="board" aria-labelledby="audit-heading">
-        <header className="board-head">
-          <h2 id="audit-heading">Histórico de alterações</h2>
-          <p className="editor-count" role="status">
-            {total} {total === 1 ? "registro" : "registros"}
+      {items.length ? (
+        <Changes items={items} label="Alterações registradas" />
+      ) : (
+        <div className="editor-empty">
+          <p>
+            <strong>Nenhuma alteração encontrada.</strong>
           </p>
-        </header>
-        {items.length ? (
-          <Changes items={items} />
-        ) : (
-          <div className="empty editor-empty">
-            <p>
-              <strong>Nenhuma alteração encontrada.</strong>
-            </p>
-          </div>
-        )}
-        <Pages
-          page={state.page ?? 1}
-          count={state.pageCount ?? 0}
-          label="Páginas do histórico"
-          link={link}
-        />
-      </section>
-    </div>
+          {term && <p>Revise o termo ou limpe a busca para ver todo o histórico.</p>}
+        </div>
+      )}
+      <Pages
+        page={state.page ?? 1}
+        count={state.pageCount ?? 0}
+        label="Páginas do histórico"
+        link={link}
+      />
+    </ContentSection>
   );
 }
 
-function Changes({ items }: { items: Row[] }) {
+export function Count({
+  total,
+  unit = ["registro", "registros"],
+}: {
+  total: number;
+  unit?: [string, string];
+}) {
   return (
-    <div className="editor-audit">
-      <table aria-label="Alterações registradas">
-        <thead>
-          <tr>
-            <th scope="col">Ação</th>
-            <th scope="col">Recurso</th>
-            <th scope="col" className="numeric">
-              Data e hora
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          {items.map((item) => (
-            <Change key={String(item.id)} item={item} />
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
-
-function Change({ item }: { item: Row }) {
-  const action = String(item.action);
-  const resource = String(item.resourceType);
-  const time = moment(String(item.createdAt));
-
-  return (
-    <tr>
-      <td>
-        <span className={`tag ${tones[action] ?? ""}`}>{verbs[action] ?? action}</span>
-      </td>
-      <td>
-        <span className="editor-audit-resource">{resources[resource] ?? resource}</span>
-        {item.resourceId ? (
-          <code title={String(item.resourceId)}>{String(item.resourceId)}</code>
-        ) : null}
-      </td>
-      <td className="numeric">
-        {Number.isFinite(time.getTime()) && (
-          <time dateTime={time.toISOString()}>{formatDate(time)}</time>
-        )}
-      </td>
-    </tr>
+    <p className="editor-count" role="status">
+      {total} {total === 1 ? unit[0] : unit[1]}
+    </p>
   );
 }

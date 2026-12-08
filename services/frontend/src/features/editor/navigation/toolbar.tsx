@@ -1,12 +1,12 @@
-import { useId } from "react";
 import { Icon } from "~/ui/elements";
+import { FilterBar } from "~/ui/filters";
 
 interface SearchProps {
   action: string;
   term?: string;
   label: string;
   placeholder: string;
-  submit: string;
+  total?: string;
 }
 
 interface PagesProps {
@@ -16,28 +16,23 @@ interface PagesProps {
   link: (page: number) => string;
 }
 
-export function Search({ action, term, label, placeholder, submit }: SearchProps) {
-  const id = useId();
+export function Search({ action, term, label, placeholder, total }: SearchProps) {
+  const url = new URL(action, "https://atlas.local");
+
+  if (term) {
+    url.searchParams.set("busca", term);
+  }
 
   return (
-    <search>
-      <form method="get" action={action} className="search-bar">
-        <label htmlFor={id}>{label}</label>
-        <span className="search-command">
-          <Icon name="search" size={16} />
-          <input
-            id={id}
-            name="busca"
-            type="search"
-            placeholder={placeholder}
-            defaultValue={term}
-          />
-        </span>
-        <button type="submit" className="button">
-          {submit}
-        </button>
-      </form>
-    </search>
+    <FilterBar
+      id={`editor${action.replaceAll("/", "-")}`}
+      action={action}
+      url={url}
+      placeholder={placeholder}
+      facets={[]}
+      label={label}
+      total={total}
+    />
   );
 }
 
@@ -47,10 +42,10 @@ export function Pages({ page, count, label, link }: PagesProps) {
   }
 
   return (
-    <nav className="board-row editor-pages" aria-label={label}>
+    <nav className="editor-pages" aria-label={label}>
       {page > 1 && (
         <a className="button small" href={link(page - 1)} rel="prev">
-          <Icon name="back" size={16} />
+          <Icon name="previous" size={16} />
           Anterior
         </a>
       )}

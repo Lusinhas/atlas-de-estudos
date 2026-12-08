@@ -1,30 +1,67 @@
-import type { ReactNode } from "react";
-import { EditorAccount } from "~/features/editor/account";
-import { EditorNav, section } from "~/features/editor/navigation";
+import { type ReactNode, useEffect } from "react";
+import { CreateMenu } from "~/features/editor/overview/create";
 import type { EditorState } from "~/features/editor/session";
-import { PageHeader } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
-import { Actions, intro, steps } from "./heading";
+import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
+import { Icon } from "~/ui/elements";
+import { creates, heading, questionRecord } from "./heading";
 
-export function Shell({
-  state,
-  children,
-}: {
+interface ShellProps {
   state: EditorState;
   children: ReactNode;
-}) {
-  const key = section(state);
-  const { area, ...heading } = intro(state, key);
+}
+
+export function Shell({ state, children }: ShellProps) {
+  const head = heading(state);
+
+  useEffect(() => {
+    document.title = `${head.title} · Área editorial · Atlas de Estudos`;
+  }, [head.title]);
 
   return (
-    <div className="wrap page editor editor-shell" data-area={area}>
-      <Crumb trail={steps(state, key)} />
-      <PageHeader {...heading}>
-        <Actions state={state} />
-      </PageHeader>
-      <EditorNav state={state} />
-      <div className="editor-main">{children}</div>
-      <EditorAccount state={state} compact />
-    </div>
+    <SettingsFrame wide={head.wide}>
+      <SettingsHead
+        title={head.title}
+        description={head.description}
+        trail={head.trail}
+        titleId="editor-title"
+        actions={<Actions state={state} />}
+      >
+        {questionRecord(state) && <QuestionTabs state={state} />}
+      </SettingsHead>
+      <div className="editor-main" data-area={head.area}>
+        {children}
+      </div>
+    </SettingsFrame>
+  );
+}
+
+function Actions({ state }: { state: EditorState }) {
+  if (!state.section) {
+    return <CreateMenu />;
+  }
+
+  return creates(state) ? (
+    <a className="button primary" href={`/admin/${state.section}/novo`}>
+      <Icon name="plus" size={16} />
+      Criar registro
+    </a>
+  ) : null;
+}
+
+function QuestionTabs({ state }: { state: EditorState }) {
+  const record = `/admin/questoes/${encodeURIComponent(state.id)}`;
+  const hints = state.mode === "pistas";
+
+  return (
+    <nav className="tabs editor-tabs" aria-label="Partes da questão">
+      <a href={record} aria-current={hints ? undefined : "page"}>
+        <Icon name="edit" size={16} />
+        Registro
+      </a>
+      <a href={`${record}/pistas`} aria-current={hints ? "page" : undefined}>
+        <Icon name="note" size={16} />
+        Pistas
+      </a>
+    </nav>
   );
 }
