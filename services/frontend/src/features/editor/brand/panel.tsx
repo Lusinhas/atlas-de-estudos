@@ -142,11 +142,9 @@ function Commands({ dirty, draft, pending, restore, reset }: CommandsProps) {
         Restaurar padrão
       </button>
       {dirty && (
-        <span className="arrive">
-          <button type="button" className="button quiet" onClick={reset}>
-            Desfazer alterações
-          </button>
-        </span>
+        <button type="button" className="button quiet arrive" onClick={reset}>
+          Desfazer alterações
+        </button>
       )}
       <button
         type="submit"

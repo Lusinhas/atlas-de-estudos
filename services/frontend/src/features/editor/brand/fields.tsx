@@ -58,7 +58,7 @@ export function TextRow({ field, draft, problem, change }: TextProps) {
 export function IconRow({ draft, change }: { draft: Draft; change: Change }) {
   const id = "identidade-icone";
   const { problem, busy, choose } = useIconChoice(change);
-  const notes = [`${id}-descricao`, problem && `${id}-problema`].filter(Boolean);
+  const notes = [`${id}-descricao`, `${id}-situacao`, problem && `${id}-problema`];
 
   return (
     <SettingRow id={id} title="Ícone" description={iconRules} layout="stack">
@@ -71,30 +71,58 @@ export function IconRow({ draft, change }: { draft: Draft; change: Change }) {
             alt=""
           />
         </span>
-        <input
-          id={`${id}-campo`}
-          type="file"
-          accept="image/png,image/jpeg,image/webp"
-          aria-labelledby={`${id}-titulo`}
-          aria-describedby={notes.join(" ")}
-          aria-invalid={problem ? true : undefined}
-          aria-busy={busy || undefined}
-          onChange={choose}
-        />
-        {draft.icon && (
-          <button
-            type="button"
-            className="button quiet arrive"
-            onClick={() => change({ icon: null })}
-          >
-            <Icon name="refresh" size={16} />
-            Usar o ícone padrão
-          </button>
-        )}
+        <div className="brand-choice">
+          <input
+            id={`${id}-campo`}
+            className="visually-hidden"
+            type="file"
+            accept="image/png,image/jpeg,image/webp"
+            aria-labelledby={`${id}-titulo`}
+            aria-describedby={notes.filter(Boolean).join(" ")}
+            aria-invalid={problem ? true : undefined}
+            aria-busy={busy || undefined}
+            onChange={choose}
+          />
+          <div className="brand-actions">
+            <label className="button" htmlFor={`${id}-campo`}>
+              <Icon name="upload" size={16} />
+              Escolher imagem
+            </label>
+            {draft.icon && (
+              <button
+                type="button"
+                className="button quiet arrive"
+                onClick={() => change({ icon: null })}
+              >
+                <Icon name="refresh" size={16} />
+                Usar o ícone padrão
+              </button>
+            )}
+          </div>
+          <p className="brand-status" id={`${id}-situacao`} role="status">
+            {iconStatus(draft.icon, busy)}
+          </p>
+        </div>
       </div>
       {problem && <Problem id={`${id}-problema`} message={problem} />}
     </SettingRow>
   );
+}
+
+function iconStatus(icon: Draft["icon"], busy: boolean) {
+  if (busy) {
+    return "Preparando a imagem…";
+  }
+
+  if (!icon) {
+    return "Símbolo padrão, sem imagem enviada.";
+  }
+
+  const size = `${icon.width} × ${icon.height} px`;
+
+  return "blob" in icon
+    ? `Imagem nova de ${size}, ainda não salva.`
+    : `Ícone personalizado de ${size}.`;
 }
 
 function useIconChoice(change: Change) {
