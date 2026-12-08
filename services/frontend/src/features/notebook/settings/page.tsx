@@ -14,10 +14,10 @@ export function Device() {
     <Frame path="/caderno/sincronizacao">
       <SettingsSection
         id="sincronizacao"
-        title="Sincronização"
+        title="Estado"
         description="O caderno fica na sua conta e numa cópia neste navegador."
       >
-        <SettingRow id="estado" title="Estado" description={<SyncSummary />}>
+        <SettingRow id="estado" title="Este navegador" description={<SyncSummary />}>
           <button type="button" className="button" onClick={() => scheduleSync(0)}>
             <Icon name="sync" size={16} />
             Sincronizar agora
@@ -38,7 +38,7 @@ function Erase() {
     <SettingsSection id="apagar" title="Dados do caderno">
       <SettingRow
         id="apagar-caderno"
-        title="Apagar meu caderno"
+        title="Apagar todos os dados do caderno"
         tone="danger"
         description="Apaga as anotações, as respostas, as revisões e os rascunhos da sua conta em todos os aparelhos. Não dá para desfazer."
       >

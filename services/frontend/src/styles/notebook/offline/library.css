@@ -21,9 +21,9 @@
 .nb-download > .nb-mark {
   width: 2.25rem;
   height: 2.25rem;
-  border: 1px solid var(--area-line);
+  border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
+  background: var(--sunken);
 }
 
 .nb-download-copy {

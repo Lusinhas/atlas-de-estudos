@@ -123,6 +123,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/notebook/collection/](../../services/frontend/tests/notebook/collection/)
 
+- [model.test.ts](../../services/frontend/tests/notebook/collection/model.test.ts) — Confere que o título do registro troca o ponto médio digitado por vírgula, que uma coleção sem nome aparece como “Registro” e que o resultado da resposta vira texto neutro com ícone.
 - [pull.test.ts](../../services/frontend/tests/notebook/collection/pull.test.ts) — Confere que, com conta, a leitura dos registros espera a primeira troca, ou a falha dela, lê de novo a cada mudança do caderno e para depois de encerrada, e que sem conta a leitura acontece logo.
 
 #### [tests/notebook/live/](../../services/frontend/tests/notebook/live/)

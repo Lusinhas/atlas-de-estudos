@@ -88,19 +88,20 @@ function Support() {
 
 function Unavailable() {
   return (
-    <div className="nb-empty" role="status">
-      <span className="nb-empty-mark" aria-hidden="true">
-        <Icon name="download" size={24} />
+    <div className="empty" role="status">
+      <span className="empty-tile" aria-hidden="true">
+        <Icon name="download" size={20} />
       </span>
       <h3>Nenhuma aula está pronta para baixar</h3>
       <p>
         Uma aula entra nesta lista quando tem cinco questões revisadas com resolução.
-        Enquanto isso, estude as aulas online.
       </p>
-      <ButtonLink primary href="/aulas">
-        <Icon name="lesson" size={16} />
-        Explorar aulas
-      </ButtonLink>
+      <div className="empty-actions">
+        <ButtonLink primary href="/aulas">
+          <Icon name="lesson" size={16} />
+          Explorar aulas
+        </ButtonLink>
+      </div>
     </div>
   );
 }

@@ -13,26 +13,30 @@ export const collections: Record<string, string> = {
   bookmark: "Favoritos",
 };
 
-const kinds: Record<string, [string, string, string]> = {
-  note: ["Anotação", "notebook", "annotation"],
-  answer: ["Resposta", "questions", "question"],
-  progress: ["Aula concluída", "study", "done"],
-  essay: ["Rascunho", "writing", "essay"],
-  training: ["Treino", "training", "track"],
-  bookmark: ["Favorito", "study", "bookmark"],
+const kinds: Record<string, [string, string]> = {
+  note: ["Anotação", "annotation"],
+  answer: ["Resposta", "question"],
+  progress: ["Aula concluída", "done"],
+  essay: ["Rascunho", "essay"],
+  training: ["Treino", "track"],
+  bookmark: ["Favorito", "bookmark"],
 };
+
+const fallback: [string, string] = ["Registro", "note"];
 
 export function describe(entry: Entry) {
   const value = entry.value;
   const group = entry.collection === "draft" ? "essay" : entry.collection;
-  const label = collections[group] ?? group;
-  const [kind, area, icon] = kinds[group] ?? [label, "notebook", "note"];
-  const title = String(
-    value.anchorLabel ||
-      value.title ||
-      value.questionTitle ||
-      value.essayTitle ||
-      label,
+  const label = collections[group] ?? fallback[0];
+  const [kind, icon] = kinds[group] ?? fallback;
+  const title = untyped(
+    String(
+      value.anchorLabel ||
+        value.title ||
+        value.questionTitle ||
+        value.essayTitle ||
+        label,
+    ),
   );
   const body = String(value.body ?? value.text ?? value.writing ?? value.choice ?? "");
   const subject = String(value.subject ?? value.topic ?? "");
@@ -44,7 +48,6 @@ export function describe(entry: Entry) {
     entry,
     label,
     kind,
-    area,
     icon,
     title,
     group,
@@ -56,15 +59,19 @@ export function describe(entry: Entry) {
   };
 }
 
+function untyped(title: string) {
+  return title.replace(/\s*·\s*/gu, ", ");
+}
+
 function flags(group: string, value: Entry["value"]) {
   const marks: [string, string][] = [];
 
   if (group === "answer" && typeof value.correct === "boolean") {
-    marks.push(value.correct ? ["Correta", "success"] : ["Incorreta", "danger"]);
+    marks.push(value.correct ? ["Correta", "correct"] : ["Incorreta", "close"]);
   }
 
   if (group === "answer" && value.review) {
-    marks.push(["Na fila de revisão", "warning"]);
+    marks.push(["Na fila de revisão", "bookmark"]);
   }
 
   return marks;

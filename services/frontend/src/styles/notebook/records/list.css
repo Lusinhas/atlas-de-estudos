@@ -20,9 +20,9 @@
   align-self: start;
   width: 2.25rem;
   height: 2.25rem;
-  border: 1px solid var(--area-line);
+  border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
+  background: var(--sunken);
 }
 
 .nb-record-copy {
@@ -52,6 +52,11 @@
 }
 
 .nb-kind {
-  color: var(--area);
+  color: var(--text-soft);
   font-weight: var(--weight-medium);
+}
+
+.nb-flag > .icon {
+  flex: none;
+  color: var(--text-faint);
 }

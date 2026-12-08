@@ -462,17 +462,17 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/notebook/calendar/index.ts) — Expõe a tela de revisão espaçada pelo componente `Calendar`.
 - [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão da conta, separa as etapas vencidas e põe Começar revisão de hoje no cabeçalho, seguida de Para hoje e do calendário.
-- [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o calendário com um grupo numerado por habilidade e as etapas em linha do tempo, com a fila manual e o caderno de erros no rodapé da caixa.
-- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou informa a próxima retomada.
-- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação e a linha de metadados com data e etiqueta, e torna a linha inteira o acesso à questão disponível.
+- [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o calendário com um grupo numerado por habilidade e as etapas em linha do tempo, com a fila manual e o caderno de erros no rodapé da caixa; sem revisões, mostra o estado vazio padrão com o ícone do calendário.
+- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou mostra o estado vazio padrão **Nenhuma revisão vence hoje** com a marca cinza e a próxima retomada.
+- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação, que vira uma marca cinza quando concluída, e a linha de metadados com data e etiqueta neutra, e torna a linha inteira o acesso à questão disponível.
 
 **[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
 
 - [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica a coleção e a busca do endereço, mostra a barra de filtros, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada. A área dos registros anima a altura ao filtrar, os registros que saem esperam a saída com `useLeaving`, e o aviso de lista vazia esmaece.
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros.
-- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, áreas, ícones, etiquetas e o resumo de cada linha e prepara o texto pesquisável.
+- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, ícones, o resultado da resposta como texto com ícone e o resumo de cada linha, troca por vírgula o ponto médio digitado nos títulos, usa “Registro” para coleções sem nome e prepara o texto pesquisável.
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava a remoção no caderno da conta.
-- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com tipo, data e estados na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio e a linha alterada em outro aparelho pisca ao chegar.
+- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com o ícone num quadro neutro, tipo, data e estados com ícone cinza na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio, centralizado na linha, e a linha alterada em outro aparelho pisca ao chegar.
 
 **[features/notebook/database/](../../services/frontend/src/features/notebook/database/)**
 
@@ -551,16 +551,16 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
 
-- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`.
+- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`. Sem classificações, mostra o estado vazio padrão com **Praticar questões**.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe a tela do caderno de erros.
 - [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a matéria e a data, a resposta riscada e o motivo em caneta vermelha em linhas de metadados, Praticar de novo e a edição da classificação.
 - [practice.tsx](../../services/frontend/src/features/notebook/review/practice.tsx) — Procura outra questão do assunto, leva o foco à questão encontrada e agenda a revisão espaçada.
-- [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Filtra as questões por causa com contagens e barras e oferece a edição ou a remoção da classificação.
+- [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Filtra as questões por causa com etiquetas de seleção e contagem e oferece a edição ou a remoção da classificação.
 
 **[features/notebook/screens/](../../services/frontend/src/features/notebook/screens/)**
 
 - [access.ts](../../services/frontend/src/features/notebook/screens/access.ts) — Lê a sessão do estudante no carregamento do servidor e entrega à página se há conta e se o cadastro está aberto.
-- [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante Entre para usar seu caderno no cabeçalho da página, com a explicação e Entrar e Criar conta voltando à mesma página.
+- [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante o título da página e uma caixa compacta com o estado vazio padrão **Entre para usar seu caderno**, a explicação e **Entrar** e **Criar conta** voltando à mesma página.
 - [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
 - [notices.tsx](../../services/frontend/src/features/notebook/screens/notices.tsx) — Mostra no caderno o aviso de que a sincronização acontece pela conta quando a pessoa chega do endereço antigo /sincronizar.
 - [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela de cada rota entre visitante, conta, leitura sem rede e sincronização, com a coluna de configurações para quem entrou.
@@ -569,7 +569,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [erase.ts](../../services/frontend/src/features/notebook/settings/erase.ts) — Apaga a cópia do aparelho e o ponto de sincronização e pede à API a exclusão do caderno da conta da página, recarregando a aba quando a sessão já é de outra conta.
 - [index.ts](../../services/frontend/src/features/notebook/settings/index.ts) — Expõe a página Sincronização e a exclusão do caderno.
-- [page.tsx](../../services/frontend/src/features/notebook/settings/page.tsx) — Mostra o estado da sincronização com **Sincronizar agora** e **Apagar meu caderno** com confirmação em linhas de configuração.
+- [page.tsx](../../services/frontend/src/features/notebook/settings/page.tsx) — Mostra em **Estado** a linha **Este navegador** com **Sincronizar agora** e, em **Dados do caderno**, a linha **Apagar todos os dados do caderno** com **Apagar meu caderno** e confirmação.
 
 **[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
 
@@ -618,7 +618,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/offline/library/](../../services/frontend/src/features/offline/library/)**
 
 - [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a página da biblioteca sem rede e reexporta a consulta ao catálogo.
-- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio com Explorar aulas e a biblioteca do aparelho, com as abas do caderno para quem entrou.
+- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio no estado vazio padrão com Explorar aulas e a biblioteca do aparelho, com as abas do caderno para quem entrou.
 - [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, já com a preseleção de ?aula=, o tamanho calculado ao escolher e Baixar no aparelho, em três etapas animadas.
 - [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com Abrir sem rede como ação de cada linha e Remover separado. Um download removido sai com esmaecimento e encolhe antes de deixar a lista, por `useLeaving`.
 - [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém a aula escolhida, consulta o conjunto ao escolher, calcula o tamanho e guarda o pacote no aparelho.
@@ -767,8 +767,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/actions/](../../services/frontend/src/features/reading/actions/)**
 
-- [application.tsx](../../services/frontend/src/features/reading/actions/application.tsx) — Apresenta a questão de prova vinculada ao fim dos exercícios numa caixa com o enunciado resumido, banca, ano, fase e número como dados rotulados e **Resolver questão** no rodapé.
 - [answer.tsx](../../services/frontend/src/features/reading/actions/answer.tsx) — Apresenta o campo da resposta de cada exercício, gravado no caderno, ou, para o visitante, o convite para entrar.
+- [application.tsx](../../services/frontend/src/features/reading/actions/application.tsx) — Apresenta a questão de prova vinculada ao fim dos exercícios numa caixa com o enunciado resumido, banca, ano, fase e número como dados rotulados e **Resolver questão** no rodapé.
 - [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta a verificação e cada atividade de prática numa caixa com o enunciado, o campo de resposta e o raciocínio num painel expansível no fim da caixa.
 - [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe os exercícios do leitor.
 - [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.

@@ -36,27 +36,9 @@
   transition: color var(--tint-time) var(--ease-out);
 }
 
-.nb-calm {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  padding: var(--pad-box);
-  color: var(--text-soft);
-  line-height: var(--leading-ui);
-}
-
-.nb-calm > .icon {
-  flex: none;
-  color: var(--success);
-}
-
 @media (max-width: 720px) {
   .nb-due-row {
     gap: var(--space-3);
     padding-block: var(--space-3);
-  }
-
-  .nb-calm {
-    padding: var(--space-4);
   }
 }

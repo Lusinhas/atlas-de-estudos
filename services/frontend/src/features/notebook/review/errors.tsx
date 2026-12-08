@@ -69,16 +69,18 @@ function useLostFocus(length: number) {
 
 function Clean() {
   return (
-    <section className="nb-empty" aria-labelledby="nb-errors-empty">
-      <span className="nb-empty-mark" aria-hidden="true">
-        <Icon name="flag" size={24} />
+    <div className="empty">
+      <span className="empty-tile" aria-hidden="true">
+        <Icon name="flag" size={20} />
       </span>
-      <h3 id="nb-errors-empty">Nenhuma questão classificada</h3>
+      <h3>Nenhuma questão classificada</h3>
       <p>Após errar uma questão, registre o motivo da resposta para retomá-la aqui.</p>
-      <ButtonLink primary href="/questoes">
-        <Icon name="question" size={16} />
-        Praticar questões
-      </ButtonLink>
-    </section>
+      <div className="empty-actions">
+        <ButtonLink primary href="/questoes">
+          <Icon name="question" size={16} />
+          Praticar questões
+        </ButtonLink>
+      </div>
+    </div>
   );
 }

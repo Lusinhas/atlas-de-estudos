@@ -1,4 +1,4 @@
-import { type CSSProperties, useState } from "react";
+import { useState } from "react";
 import type { Attempt } from "~/features/notebook/local";
 import { saveReason } from "~/features/notebook/local";
 import { reasonKey, reasons, useTask } from "~/features/notebook/shared";
@@ -17,7 +17,7 @@ export function Causes({ items, cause, choose }: Filter) {
   const options = Object.entries(reasons).filter(([key]) => totals[key]);
 
   return (
-    <fieldset className="nb-causes">
+    <fieldset className="chips nb-causes">
       <legend className="visually-hidden">Causas dos erros</legend>
       <Cause label="Todas" count={items.length} on={!cause} pick={() => choose("")} />
       {options.map(([key, label]) => (
@@ -25,7 +25,6 @@ export function Causes({ items, cause, choose }: Filter) {
           key={key}
           label={label}
           count={totals[key]}
-          share={totals[key] / items.length}
           on={cause === key}
           pick={() => choose(cause === key ? "" : key)}
         />
@@ -37,23 +36,15 @@ export function Causes({ items, cause, choose }: Filter) {
 type CauseProps = {
   label: string;
   count: number;
-  share?: number;
   on: boolean;
   pick: () => void;
 };
 
-function Cause({ label, count, share, on, pick }: CauseProps) {
-  const bar = { "--value": `${(share ?? 0) * 100}%` } as CSSProperties;
-
+function Cause({ label, count, on, pick }: CauseProps) {
   return (
-    <button type="button" className="nb-cause" aria-pressed={on} onClick={pick}>
-      <span className="nb-cause-label">{label}</span>
-      <span className="nb-cause-count">{count}</span>
-      {share !== undefined && (
-        <span className="progress" aria-hidden="true">
-          <span style={bar} />
-        </span>
-      )}
+    <button type="button" className="chip" aria-pressed={on} onClick={pick}>
+      {label}
+      <span className="count">{count}</span>
     </button>
   );
 }

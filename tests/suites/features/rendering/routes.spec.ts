@@ -16,12 +16,11 @@ test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largur
   });
 
   await page.goto("/caderno");
-  const heading = page.getByRole("heading", {
-    name: "Entre para usar seu caderno",
-    level: 1,
-  });
+  const heading = page.getByRole("heading", { name: "Meu caderno", level: 1 });
+  const invite = page.getByRole("region", { name: "Entre para usar seu caderno" });
 
   await expect(heading).toBeVisible();
+  await expect(invite).toBeVisible();
   await expect(page.locator(".notebook :is(.masthead-art, img)")).toHaveCount(0);
   await expect(heading).toHaveCSS(
     "font-size",
@@ -30,19 +29,17 @@ test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largur
   expect(art).toEqual([]);
 
   await page.setViewportSize({ width: 740, height: 620 });
-  const head = page.locator(".notebook > .masthead");
-  const bounds = await head.evaluate((element) => {
-    const box = element.getBoundingClientRect();
-    const part = (selector: string) =>
-      element.querySelector(selector)?.getBoundingClientRect();
+  const [head, box] = await Promise.all(
+    [page.locator(".notebook > .masthead"), invite].map((part) =>
+      part.evaluate((element) => {
+        const { left, right } = element.getBoundingClientRect();
 
-    return {
-      copy: (part(".masthead-copy")?.left ?? 0) - box.left,
-      actions: box.right - (part(".masthead-actions")?.right ?? 0),
-    };
-  });
+        return { left: Math.round(left), right: Math.round(right) };
+      }),
+    ),
+  );
 
-  expect(bounds).toEqual({ copy: 0, actions: 0 });
+  expect(box).toEqual(head);
 });
 
 test("o catálogo de redação descarta a ilustração ausente", async ({ page }) => {

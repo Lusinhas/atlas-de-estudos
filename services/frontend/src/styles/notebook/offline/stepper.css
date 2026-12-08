@@ -44,13 +44,13 @@
 }
 
 .nb-stepper > [data-done] > span {
-  border-color: var(--success-line);
-  background: var(--success-surface);
-  color: var(--success);
+  border-color: var(--choice);
+  background: var(--choice);
+  color: var(--text-soft);
 }
 
 .nb-stepper > [data-done] > span > .icon {
-  animation: nb-stamp var(--duration-base) steps(3, end);
+  animation: nb-check var(--duration-base) var(--ease-snap);
 }
 
 .nb-stepper > [aria-current] {
@@ -60,15 +60,15 @@
 }
 
 .nb-stepper > [aria-current] > span {
-  border-color: var(--text);
-  background: var(--text);
-  color: var(--surface);
+  border-color: var(--choice-line);
+  background: var(--surface);
+  color: var(--choice-ink);
 }
 
-@keyframes nb-stamp {
+@keyframes nb-check {
   from {
     opacity: 0;
-    scale: 1.6;
+    scale: 0.6;
   }
 }
 

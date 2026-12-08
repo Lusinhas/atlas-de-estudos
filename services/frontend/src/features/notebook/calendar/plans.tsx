@@ -24,7 +24,10 @@ export function Plans({ plans, answered, error }: Props) {
           <Plan key={plan.recordId} plan={plan} index={index} answered={answered} />
         ))
       ) : (
-        <div className="nb-empty">
+        <div className="empty">
+          <span className="empty-tile" aria-hidden="true">
+            <Icon name="calendar" size={20} />
+          </span>
           <h3>Nenhuma revisão agendada</h3>
           <p>
             Ao errar uma questão de frações ou porcentagem, ou marcá-la para revisar,

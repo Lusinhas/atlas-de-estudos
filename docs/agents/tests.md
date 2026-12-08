@@ -89,7 +89,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **notebook/**
 
       - **account/**
-        - [guest.spec.ts](../../tests/suites/features/notebook/account/guest.spec.ts) — Confere a entrada renderizada no servidor para o visitante nas páginas do caderno, o retorno de Entrar, a página antiga de sincronização levando ao caderno com aviso e Estudar sem rede aberto ao visitante com o download primeiro.
+        - [guest.spec.ts](../../tests/suites/features/notebook/account/guest.spec.ts) — Confere a entrada renderizada no servidor para o visitante nas páginas do caderno, com o título da página e a caixa **Entre para usar seu caderno** com o quadro do ícone, o retorno de Entrar, a página antiga de sincronização levando ao caderno com aviso e Estudar sem rede aberto ao visitante com o download primeiro.
         - [imports.spec.ts](../../tests/suites/features/notebook/account/imports.spec.ts) — Oferece as anotações guardadas antes da entrada, adia com Agora não, adiciona à conta e não repete a oferta.
         - [session.spec.ts](../../tests/suites/features/notebook/account/session.spec.ts) — Leva o visitante à entrada com retorno quando a conta é exigida, esconde o caderno ao sair da conta, devolvendo-o ao entrar de novo, e recarrega com a nova conta a aba que guardou sem rede uma anotação da conta anterior, sem enviar nem receber registros pela sessão nova e com a conta esperada no socket.
         - [site.ts](../../tests/suites/features/notebook/account/site.ts) — Sobe uma instalação com catálogo, cria estudantes com sessão no D1 local, entrega o cookie ao navegador e grava registros no IndexedDB da conta ou do visitante.
@@ -108,7 +108,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta, marca o trecho encontrado e remove com confirmação.
         - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o campo sem pautas e o desdobrar da anotação nova.
         - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção pela saída animada, com o foco no título dos registros. Um `MutationObserver` instalado antes da confirmação registra o fechamento confirmado da janela e a saída da linha, que são breves, sem depender de quando a verificação acontece.
-        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente tem a altura do estado vazio e que os estados vazios separam título e texto pelo espaço da grade.
+        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente tem a altura do estado vazio e que os estados vazios padrão do caderno de erros e da revisão separam título e texto pelo espaço da grade.
     - **practice/**
 
       - **catalog/**

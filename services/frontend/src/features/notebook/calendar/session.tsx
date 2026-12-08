@@ -52,11 +52,15 @@ function Due({ due }: { due: Step[] }) {
 
 function Calm({ next }: { next?: Step }) {
   return (
-    <div className="nb-calm" role="status">
-      <Icon name="done" size={20} />
+    <div className="empty" role="status">
+      <span className="empty-tile" aria-hidden="true">
+        <Icon name="done" size={20} />
+      </span>
+      <h3>Nenhuma revisão vence hoje</h3>
       <p>
-        Nenhuma revisão vence hoje.
-        {next && ` A próxima retomada é em ${day(next.due)}.`}
+        {next
+          ? `A próxima retomada é em ${day(next.due)}.`
+          : "As retomadas agendadas aparecem aqui no dia previsto."}
       </p>
     </div>
   );

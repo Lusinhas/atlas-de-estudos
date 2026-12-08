@@ -49,7 +49,7 @@ test("os estados vazios do caderno separam título e texto pelo mesmo espaço", 
     for (const path of ["/caderno/erros", "/caderno/revisao"]) {
       await page.goto(`${site.origin}${path}`);
 
-      const empty = page.locator(".nb-empty").first();
+      const empty = page.locator(".empty").first();
       await expect(empty).toBeVisible();
 
       const spacing = await empty.evaluate((panel) => {

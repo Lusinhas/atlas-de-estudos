@@ -6,11 +6,7 @@ type Props = { step: Step; index: number; done?: Entry };
 
 export function Stage({ step, index, done }: Props) {
   const open = Date.parse(step.due) <= Date.now();
-  const [label, tone] = done
-    ? ["Concluída", "success"]
-    : open
-      ? ["Disponível", "warning"]
-      : [distance(step.due), ""];
+  const label = done ? "Concluída" : open ? "Disponível" : distance(step.due);
   const first = String(done?.value.firstAttemptAt ?? done?.updatedAt ?? "");
   const state = done ? "done" : open ? "open" : "later";
 
@@ -28,7 +24,7 @@ export function Stage({ step, index, done }: Props) {
         <p className="meta">
           <time dateTime={step.due}>{day(step.due)}</time>
           <span>
-            <span className={`tag ${tone}`}>{label}</span>
+            <span className="tag">{label}</span>
           </span>
           {done && <span>Primeira tentativa em {day(first)}</span>}
         </p>
