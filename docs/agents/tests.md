@@ -84,6 +84,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza só na página de origem, não se repete na chegada e muda sem deslizar com movimento reduzido.
         - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere que as páginas esmaecem e sobem com a barra parada, a subida alternativa sem View Transition, as camadas da troca de documento no histórico e o comportamento com movimento reduzido.
         - [layer.spec.ts](../../tests/suites/features/navigation/motion/layer.spec.ts) — Confere a camada global de movimento: um popover sem regras e o menu da conta esperam a saída antes de sumir, um `details` sem classe anima a altura, a janela nativa sai ao fechar, tudo muda de imediato com movimento reduzido, a pausa congela os laços e o recolhimento do menu, a navegação roda uma View Transition e a lista troca no lugar junto com a barra de filtros.
+        - [rows.spec.ts](../../tests/suites/features/navigation/motion/rows.spec.ts) — Confere que um registro do caderno tirado pela busca fica na lista com `data-exiting` durante a saída e só então some, e que com movimento reduzido sai de imediato.
     - **notebook/**
 
       - **account/**

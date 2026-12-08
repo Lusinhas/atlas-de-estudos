@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
 import { Icon } from "~/ui/elements";
+import { useLeaving } from "~/ui/interaction";
 import {
   atlasBack,
   currentLink,
   matchLinks,
   type SettingsGroup,
+  type SettingsLink,
   type SettingsMenu,
 } from "./menu";
 
@@ -20,6 +22,7 @@ export function SettingsNav({ menu, path }: NavProps) {
   const groups = matchLinks(menu, query);
   const back = menu.back ?? atlasBack;
   const hint = menu.placeholder ?? "Buscar configurações";
+  const shown = useLeaving<SettingsGroup, HTMLDivElement>(groups, groupKey);
 
   useEffect(() => setReady(true), []);
 
@@ -40,9 +43,11 @@ export function SettingsNav({ menu, path }: NavProps) {
           onChange={(event) => setQuery(event.target.value)}
         />
       </label>
-      {groups.map((group) => (
-        <Group key={group.label ?? "geral"} group={group} current={current} />
-      ))}
+      <div className="settings-groups" ref={shown.list}>
+        {shown.entries.map(({ key, item }) => (
+          <Group key={key} group={item} current={current} />
+        ))}
+      </div>
       {!groups.length && (
         <p className="settings-none" role="status">
           Nenhuma configuração encontrada.
@@ -53,12 +58,14 @@ export function SettingsNav({ menu, path }: NavProps) {
 }
 
 function Group({ group, current }: { group: SettingsGroup; current?: string }) {
+  const links = useLeaving<SettingsLink, HTMLUListElement>(group.links, linkKey);
+
   return (
     <div className="settings-group">
       {group.label && <p className="menu-label">{group.label}</p>}
-      <ul className="sections-rail">
-        {group.links.map(({ href, label, icon }) => (
-          <li key={href}>
+      <ul className="sections-rail" ref={links.list}>
+        {links.entries.map(({ key, item: { href, label, icon } }) => (
+          <li key={key}>
             <a
               href={href}
               className="tab side-link"
@@ -74,4 +81,12 @@ function Group({ group, current }: { group: SettingsGroup; current?: string }) {
       </ul>
     </div>
   );
+}
+
+function groupKey(group: SettingsGroup) {
+  return group.label ?? "geral";
+}
+
+function linkKey(link: SettingsLink) {
+  return link.href;
 }

@@ -9,6 +9,7 @@ import {
   useTask,
 } from "~/features/notebook/shared";
 import { ButtonLink, Icon, Toast } from "~/ui/elements";
+import { useLeaving } from "~/ui/interaction";
 import { Mistake } from "./mistake";
 import { Causes } from "./reasons";
 
@@ -21,6 +22,7 @@ export function Errors() {
   const shown = marked.filter((row) => !cause || of(row) === cause);
   const heading = useLostFocus(marked.length);
   const task = useTask();
+  const rows = useLeaving<Attempt, HTMLDivElement>(shown, (row) => row.questionId);
   const count = marked.length === 1 ? "1 questão" : `${marked.length} questões`;
 
   return (
@@ -35,10 +37,10 @@ export function Errors() {
         <Notice text={error} />
         {value === null && !error && <Pending label="Abrindo o caderno de erros…" />}
         {marked.length > 0 && <Causes items={marked} cause={cause} choose={setCause} />}
-        {shown.length > 0 && (
-          <div className="nb-rows">
-            {shown.map((item) => (
-              <Mistake key={item.questionId} attempt={item} page={task} />
+        {rows.entries.length > 0 && (
+          <div className="nb-rows" ref={rows.list}>
+            {rows.entries.map(({ key, item }) => (
+              <Mistake key={key} attempt={item} page={task} />
             ))}
           </div>
         )}
