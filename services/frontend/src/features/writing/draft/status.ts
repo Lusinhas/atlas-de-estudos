@@ -17,7 +17,7 @@ const labels: Record<DraftState, string> = {
   saving: "Salvando…",
   failed: "Não foi possível salvar",
   changed: "Alterações não salvas",
-  saved: "Salvo neste navegador",
+  saved: "Salvo na sua conta",
   blank: "Rascunho em branco",
 };
 
@@ -50,9 +50,17 @@ export function draftState(paper: Paper): DraftState {
   return paper.text.trim() ? "saved" : "blank";
 }
 
-export function stateLabel(state: DraftState, at: number | null) {
-  if (state !== "saved" || at === null) {
+export function stateLabel(state: DraftState, at: number | null, offline = false) {
+  if (state !== "saved") {
     return labels[state];
+  }
+
+  if (offline) {
+    return "Salvo neste aparelho; sincroniza ao reconectar";
+  }
+
+  if (at === null) {
+    return labels.saved;
   }
 
   const time = new Date(at).toLocaleTimeString("pt-BR", {

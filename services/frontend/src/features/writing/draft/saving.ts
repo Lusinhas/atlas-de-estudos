@@ -1,5 +1,10 @@
 import { type Dispatch, type SetStateAction, useEffect, useRef, useState } from "react";
-import { getDraft, saveDraft } from "~/features/notebook/local";
+import {
+  followRecords,
+  getDraft,
+  mergeText,
+  saveDraft,
+} from "~/features/notebook/local";
 import { signedIn } from "~/ui/session";
 
 export interface Paper {
@@ -9,6 +14,7 @@ export interface Paper {
   saving: boolean;
   failed: boolean;
   unavailable: boolean;
+  conflict?: boolean;
   visitor?: boolean;
 }
 
@@ -53,27 +59,18 @@ export function useDraft(id: string, title: string) {
 }
 
 function open(id: string, update: Update) {
-  let active = true;
-  const fill = (text: string) => {
-    if (active) {
-      update((current) => ({ ...current, text, saved: text }));
-    }
-  };
-  const fail = () => {
-    if (active) {
-      update((current) => ({ ...current, unavailable: true }));
-    }
-  };
-
-  if (signedIn()) {
-    getDraft(id, location.pathname).then(fill, fail);
-  } else {
+  if (!signedIn()) {
     update((current) => ({ ...current, visitor: true }));
+    return;
   }
 
-  return () => {
-    active = false;
-  };
+  return followRecords(
+    () => getDraft(id, location.pathname).catch(() => null),
+    (text) =>
+      update((current) =>
+        text === null ? { ...current, unavailable: true } : mergeText(current, text),
+      ),
+  );
 }
 
 async function persist(id: string, title: string, paper: Paper, update: Update) {
@@ -84,7 +81,7 @@ async function persist(id: string, title: string, paper: Paper, update: Update) 
   update((current) => ({ ...current, saving: true }));
 
   try {
-    await saveDraft(id, paper.text, title, location.pathname);
+    await saveDraft(id, paper.text, title, location.pathname, paper.saved);
     update((current) => saved(current, paper.text));
     return true;
   } catch {
@@ -94,7 +91,14 @@ async function persist(id: string, title: string, paper: Paper, update: Update) 
 }
 
 function saved(current: Paper, text: string): Paper {
-  return { ...current, saving: false, failed: false, saved: text, at: Date.now() };
+  return {
+    ...current,
+    saving: false,
+    failed: false,
+    conflict: false,
+    saved: text,
+    at: Date.now(),
+  };
 }
 
 function flushOnHide(flush: () => void) {

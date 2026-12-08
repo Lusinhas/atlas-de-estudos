@@ -5,31 +5,50 @@ import { account, active, database } from "~/features/notebook/profile";
 
 export type Change = (previous: Fields) => Fields | null;
 
+export interface Revision {
+  owner?: string;
+  keep?: (previous: Fields) => Fields | null;
+}
+
 export async function update(
   collection: string,
   recordId: string,
   change: Change,
-  expectedOwner?: string,
+  { owner: expected, keep }: Revision = {},
 ) {
   if (!account()) {
     return;
   }
 
   const db = await database();
+
   await transaction(db, ["meta", "records"], true, async (tx) => {
     const { device, owner } = await active(tx);
 
-    if (expectedOwner !== undefined && expectedOwner !== owner) {
+    if (expected !== undefined && expected !== owner) {
       throw new Error("O caderno ativo mudou. Reabra esta página.");
     }
 
     const table = tx.objectStore("records");
     const prior: Entry | undefined = await read(table.get([collection, recordId]));
+    const kept = prior && !prior.deletedAt ? keep?.(prior.value) : null;
+
+    if (kept) {
+      await read(
+        table.put(
+          revise(collection, copyId(recordId), undefined, () => kept, device.id),
+        ),
+      );
+    }
 
     await read(table.put(revise(collection, recordId, prior, change, device.id)));
   });
   window.dispatchEvent(new Event("atlas-notebook"));
   scheduleSync();
+}
+
+function copyId(recordId: string) {
+  return `${recordId.slice(0, 100)}-copia-${crypto.randomUUID()}`;
 }
 
 function revise(

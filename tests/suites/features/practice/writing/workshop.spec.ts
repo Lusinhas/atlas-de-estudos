@@ -34,7 +34,7 @@ test("a oficina indica a seção aberta e registra o rascunho da atividade", asy
   await expect(state).toContainText("3 palavras");
 
   await page.getByRole("button", { name: "Salvar rascunho" }).click();
-  await expect(state).toContainText("Salvo neste navegador");
+  await expect(state).toContainText("Salvo na sua conta");
   await page.reload();
   await showDraft(page);
 
@@ -96,7 +96,7 @@ test("o rascunho salva sozinho depois de uma pausa na digitação", async ({
 
   await draft.fill("Convocamos os moradores para a reunião");
   await expect(state).toContainText("Alterações não salvas");
-  await expect(state).toContainText(/Salvo neste navegador às \d{2}:\d{2}/, {
+  await expect(state).toContainText(/Salvo na sua conta às \d{2}:\d{2}/, {
     timeout: 5000,
   });
   await expect(state).toContainText("6 palavras");

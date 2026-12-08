@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
-import { getNote, saveNote } from "~/features/notebook/local";
+import {
+  followRecords,
+  getNote,
+  mergeText,
+  saveNote,
+  type Texts,
+} from "~/features/notebook/local";
 import { signedIn } from "~/ui/session";
 
 interface Target {
@@ -11,50 +17,44 @@ interface Target {
 
 type Notice = { message: string; tone?: "error" };
 
+const unopened: Texts = { text: "", saved: null };
+
 export function useDraft({ id, title, url, exercise }: Target) {
   const kind = exercise ? "exercise" : "lesson";
-  const [draft, setDraft] = useState<string | null>(null);
-  const [saved, setSaved] = useState("");
+  const [note, setNote] = useState(unopened);
   const [notice, setNotice] = useState<Notice>();
   const [unavailable, setUnavailable] = useState(false);
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    let active = true;
-
     if (!signedIn()) {
       return;
     }
 
-    getNote(kind, id)
-      .then((value) => {
-        if (active) {
-          setUnavailable(false);
-          setDraft(value);
-          setSaved(value);
-        }
-      })
-      .catch(() => {
-        if (active) {
-          setUnavailable(true);
-        }
-      });
+    return followRecords(
+      () => getNote(kind, id).catch(() => null),
+      (value) => {
+        setUnavailable(value === null);
 
-    return () => {
-      active = false;
-    };
+        if (value !== null) {
+          setNote((current) => mergeText(current, value));
+        }
+      },
+    );
   }, [id, kind]);
 
   async function save() {
-    if (draft === null || busy) {
+    const { text, saved } = note;
+
+    if (saved === null || busy) {
       return;
     }
 
     setBusy(true);
 
     try {
-      await saveNote(kind, id, draft, title, url);
-      setSaved(draft);
+      await saveNote(kind, id, text, title, url, saved);
+      setNote((current) => ({ ...current, saved: text, conflict: false }));
       setNotice({ message: exercise ? "Resposta salva." : "Anotação salva." });
     } catch {
       setNotice({
@@ -66,14 +66,15 @@ export function useDraft({ id, title, url, exercise }: Target) {
     }
   }
 
-  function write(value: string) {
-    setDraft(value);
+  function write(text: string) {
+    setNote((current) => ({ ...current, text }));
     setNotice(undefined);
   }
 
   return {
-    draft,
-    saved,
+    draft: note.saved === null ? null : note.text,
+    saved: note.saved ?? "",
+    conflict: !!note.conflict,
     notice,
     unavailable,
     busy,

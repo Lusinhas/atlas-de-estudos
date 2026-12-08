@@ -11,7 +11,7 @@ const paper: Paper = {
   unavailable: false,
 };
 
-test("the draft state follows loading, typing, saving and failures", () => {
+test("o estado do rascunho acompanha a abertura, a escrita, o salvamento e as falhas", () => {
   expect(draftState({ ...paper, saved: null })).toBe("loading");
   expect(draftState({ ...paper, unavailable: true })).toBe("unavailable");
   expect(draftState({ ...paper, text: "Convocamos" })).toBe("changed");
@@ -21,12 +21,19 @@ test("the draft state follows loading, typing, saving and failures", () => {
   expect(draftState({ ...paper, text: " ", saved: " " })).toBe("blank");
 });
 
-test("the saved label shows the time of the last automatic save", () => {
+test("o rótulo salvo diz que o texto está na conta e mostra a hora", () => {
   const at = new Date(2030, 0, 2, 17, 7).getTime();
 
-  expect(stateLabel("saved", at)).toBe("Salvo neste navegador às 17:07");
-  expect(stateLabel("saved", null)).toBe("Salvo neste navegador");
+  expect(stateLabel("saved", at)).toBe("Salvo na sua conta às 17:07");
+  expect(stateLabel("saved", null)).toBe("Salvo na sua conta");
   expect(stateLabel("changed", at)).toBe("Alterações não salvas");
   expect(wordCount("uma")).toBe("1 palavra");
   expect(wordCount(" duas   palavras ")).toBe("2 palavras");
+});
+
+test("sem conexão, o rótulo avisa que a sincronização vem depois", () => {
+  expect(stateLabel("saved", Date.now(), true)).toBe(
+    "Salvo neste aparelho; sincroniza ao reconectar",
+  );
+  expect(stateLabel("changed", null, true)).toBe("Alterações não salvas");
 });

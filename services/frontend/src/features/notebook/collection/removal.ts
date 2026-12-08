@@ -12,7 +12,7 @@ export function useRemoval(owner: string) {
     let removed = false;
     await task.run(async () => {
       for (const { collection, recordId } of [...twins, entry]) {
-        await update(collection, recordId, () => null, owner);
+        await update(collection, recordId, () => null, { owner });
       }
 
       removed = true;

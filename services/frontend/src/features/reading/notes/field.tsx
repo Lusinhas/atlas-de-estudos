@@ -29,6 +29,12 @@ export function Field({ note, label, placeholder, compact }: FieldProps) {
           placeholder={placeholder}
         />
       </label>
+      {note.conflict && (
+        <p className="hint" role="status">
+          Esta anotação mudou em outro aparelho. Ao salvar, o texto daqui fica na
+          anotação e o outro vira uma cópia no seu caderno.
+        </p>
+      )}
       {note.unavailable && (
         <p className="hint" role="status">
           Recarregue a página para abrir este registro.

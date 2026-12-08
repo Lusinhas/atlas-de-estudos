@@ -31,7 +31,7 @@ export async function saveAttempt(attempt: Attempt, expectedOwner?: string) {
       firstAttemptAt:
         prior.firstAttemptAt ?? prior.answeredAt ?? new Date().toISOString(),
     }),
-    expectedOwner,
+    { owner: expectedOwner },
   );
 
   if (attempt.reason) {
@@ -95,7 +95,7 @@ export async function saveReason(id: string, reason: string, expectedOwner?: str
       subject: attempt?.subject,
       subjectId: attempt?.subjectSlug,
     }),
-    expectedOwner,
+    { owner: expectedOwner },
   );
 }
 
