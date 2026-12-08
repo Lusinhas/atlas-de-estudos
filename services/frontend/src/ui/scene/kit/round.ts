@@ -53,7 +53,7 @@ export function target(mesh: Mesh) {
   const aim: Point = [-0.5, 0.75, 0];
 
   for (let index = 0; index < 5; index++) {
-    const color = index === 4 ? tone.accent : index % 2 ? tone.paper : tone.wash;
+    const color = index === 4 ? tone.accent : band(index);
 
     ring(
       mesh.place(color),
@@ -76,4 +76,10 @@ function crown(mesh: Mesh) {
   ring(mesh.place(tone.wash, [0, 1.2, 0], upright), [0, 0.18], 0.12, 20);
   tube(mesh.place(tone.wash, [0, 1.4, 0]), 0.13, 0.035, 20);
   ring(mesh.place(tone.wash, [0.74, 0.74, 0], side), [0, 0.07], 0.2, 16);
+}
+
+function band(index: number) {
+  const color = index % 2 ? tone.paper : tone.wash;
+
+  return index === 1 || index === 2 ? color | finish.minor : color;
 }

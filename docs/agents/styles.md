@@ -618,9 +618,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 
 - [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D na folha compartilhada, antes dos ícones de categorias e disciplinas.
-- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área e o tom claro do destaque, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
+- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área o tom claro do destaque e a cor `--scene-glyph` do traço de ícone, que parte de `--text-soft` e aceita `currentColor`, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
 
 ### [ui/emblem/](../../services/frontend/src/styles/ui/emblem/)
 
 - [index.ts](../../services/frontend/src/styles/ui/emblem/index.ts) — Carrega a caixa dos ícones de categorias e disciplinas por último na folha compartilhada.
-- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.
+- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção, desenha o ladrilho compacto do traço de ícone com borda de 1 px, cantos `--radius-m` e fundo `--raised`, com a imagem própria recuada e de cantos arredondados, e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.

@@ -1,19 +1,15 @@
-import { camera, type Lens } from "~/ui/scene/camera";
+import { camera } from "~/ui/scene/camera";
 import type { Contact } from "~/ui/scene/floor";
 import type { Model } from "~/ui/scene/geometry";
-import { context, Pipeline, type Style, type Surface } from "~/ui/scene/gpu";
+import type { Surface } from "~/ui/scene/gpu";
 import type { Rig } from "~/ui/scene/motion";
+import { style } from "~/ui/scene/pen";
 
 export type Shot = {
   shape: Model;
   setup: Rig;
   shadow: Contact;
-};
-
-export type Bench = {
-  canvas: Surface;
-  gl: WebGLRenderingContext;
-  pipeline: Pipeline;
+  glyph: boolean;
 };
 
 type Box = Pick<HTMLCanvasElement, "clientWidth" | "clientHeight" | "width" | "height">;
@@ -39,34 +35,10 @@ export function fit(canvas: Box, scale: number) {
   return changed;
 }
 
-export function aim({ shape, setup, shadow }: Shot, canvas: Box) {
+export function aim({ shape, setup, shadow, glyph }: Shot, canvas: Box) {
   const lens = camera(setup, canvas.width / Math.max(1, canvas.height), shape, shadow);
 
-  return { lens, style: style(canvas, lens) };
-}
-
-export function style(canvas: Box, lens: Lens): Style {
-  const ratio = canvas.height / Math.max(1, canvas.clientHeight);
-  const small = Math.min(canvas.clientWidth, canvas.clientHeight) <= 64;
-  const unit = (lens.reach * canvas.height) / 2;
-  const spacing = (small ? 3.4 : 4.6) * ratio;
-
-  return {
-    pen: (small ? 1.5 : 1.35) * ratio,
-    density: unit / spacing,
-    crossing: small ? 0 : 1,
-    least: small ? 0.9 : 0,
-  };
-}
-
-export function bench(): Bench | null {
-  const canvas =
-    typeof OffscreenCanvas === "function"
-      ? new OffscreenCanvas(1, 1)
-      : document.createElement("canvas");
-  const gl = context(canvas);
-
-  return gl ? { canvas, gl, pipeline: new Pipeline(gl) } : null;
+  return { lens, style: style(canvas, lens, glyph) };
 }
 
 export function reveal(canvas: HTMLCanvasElement) {

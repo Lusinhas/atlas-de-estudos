@@ -18,6 +18,19 @@
   object-fit: contain;
 }
 
+.emblem[data-variant="glyph"] {
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+}
+
+.emblem[data-variant="glyph"] > img {
+  inline-size: calc(100% - var(--space-2));
+  block-size: calc(100% - var(--space-2));
+  border-radius: var(--radius-s);
+}
+
 .masthead-copy > .emblem {
   box-sizing: content-box;
   margin-bottom: var(--space-1);

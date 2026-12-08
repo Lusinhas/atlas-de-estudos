@@ -51,6 +51,15 @@ export function facing(a: Point, b: Point, c: Point) {
   return Math.hypot(...normal) > 1e-12 ? unit(normal) : undefined;
 }
 
+export function angle(at: Point, next: Point, last: Point) {
+  const a = next.map((value, axis) => value - at[axis]);
+  const b = last.map((value, axis) => value - at[axis]);
+  const cos =
+    (a[0] * b[0] + a[1] * b[1] + a[2] * b[2]) / (Math.hypot(...a) * Math.hypot(...b));
+
+  return Math.acos(Math.max(-1, Math.min(1, cos)));
+}
+
 export function spot(
   origin: Point,
   yaw: number,

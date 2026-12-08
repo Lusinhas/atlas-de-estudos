@@ -73,7 +73,7 @@ export function bulb(mesh: Mesh) {
     3,
     () => tone.tint,
   );
-  lathe(mesh.place(tone.wash, flat, upright), screw, 32);
+  lathe(mesh.place(tone.wash | finish.minor, flat, upright), screw, 32);
   mesh.place(tone.wash, [0, 0.2, 0]);
 
   for (const angle of [-1, -0.5, 0, 0.5, 1]) {
