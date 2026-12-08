@@ -1,10 +1,10 @@
+import { watchSignOut } from "~/features/identity/access";
 import {
   betweenSections,
   enhanceMenu,
   leaveDrawer,
   sectionOrder,
   watchSide,
-  watchSignOut,
 } from "~/ui/header";
 import { snapFocus } from "~/ui/interaction";
 import { slideMarks } from "~/ui/marks";

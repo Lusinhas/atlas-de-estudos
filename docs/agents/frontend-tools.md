@@ -68,6 +68,8 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/access/](../../services/frontend/tests/access/)
 
 - [headers.test.ts](../../services/frontend/tests/access/headers.test.ts) — Confere quais cookies o proxy de `/api/*` repassa, com a sessão, o CSRF da equipe só no `/api/admin/*` e o marcador do D1 em todo caminho.
+- [session.test.ts](../../services/frontend/tests/access/session.test.ts) — Confere que, sem sessão, **Perfil** e as outras páginas de **Minha conta** mostram a tela de entrada no lugar, sem redirecionar.
+- [signout.test.ts](../../services/frontend/tests/access/signout.test.ts) — Confere que **Sair** confirmado grava a revisão da sessão para as outras abas antes de levar ao destino e que, sem resposta do servidor, segue o link.
 
 ### [tests/admin/](../../services/frontend/tests/admin/)
 

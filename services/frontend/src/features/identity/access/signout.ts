@@ -1,3 +1,5 @@
+import { navigate } from "./tabs";
+
 export function watchSignOut() {
   document.addEventListener("click", (event) => {
     const target = event.target instanceof Element ? event.target : null;
@@ -13,7 +15,7 @@ export function watchSignOut() {
   });
 }
 
-async function signOut(link: HTMLAnchorElement) {
+export async function signOut(link: HTMLAnchorElement) {
   link.setAttribute("aria-busy", "true");
 
   const response = await fetch("/api/student/logout", {
@@ -25,5 +27,9 @@ async function signOut(link: HTMLAnchorElement) {
     referrerPolicy: "no-referrer",
   }).catch(() => null);
 
-  location.assign(response?.ok ? (link.dataset.signout ?? "/") : link.href);
+  if (response?.ok) {
+    navigate(link.dataset.signout ?? "/");
+  } else {
+    location.assign(link.href);
+  }
 }

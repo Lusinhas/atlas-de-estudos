@@ -372,6 +372,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação, sincronização do estado de acesso entre abas e a recarga da aba quando a conta muda.
 - [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão, confere em todos os modos o dono das leituras sem rede do aparelho, liga a janela de acesso para quem não entrou e, no modo privado, esconde a página ao sair.
 - [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
+- [signout.ts](../../services/frontend/src/features/identity/access/signout.ts) — Encerra a sessão pelo item **Sair** do menu da conta e, com a saída confirmada, avisa as outras abas pelo mesmo caminho de `navigate` antes de levar à tela de entrada. Sem JavaScript, ou sem resposta do servidor, o item leva à página **Minha conta**, que também oferece a saída.
 - [tabs.ts](../../services/frontend/src/features/identity/access/tabs.ts) — Comunica a troca de sessão entre abas, esconde e recarrega uma única vez a aba que ficou com a sessão anterior, inclusive páginas restauradas, e abre canais de atualização quando o navegador os permite.
 
 **[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
@@ -1491,7 +1492,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [drawer.ts](../../services/frontend/src/ui/header/motion/drawer.ts) — Quando um link da gaveta aberta inicia uma navegação entre documentos, cancela o pedido, fecha a gaveta com o deslizamento de saída e só então navega, para a gaveta não sumir num quadro; com movimento reduzido ou pausado, a navegação segue de imediato. Um novo pedido durante a saída cancela o anterior.
 - [menu.ts](../../services/frontend/src/ui/header/motion/menu.ts) — Leva o foco à página aberta da gaveta de seções, sem abrir o teclado, e ao campo da busca do celular quando abrem e as fecha ao voltar pelo histórico e ao alargar a tela. Escape, o toque fora e a devolução do foco vêm da Popover API.
 - [side.ts](../../services/frontend/src/ui/header/motion/side.ts) — Recolhe e expande o menu lateral pelo botão **Recolher menu**, mantém `aria-expanded`, grava a escolha no cookie `atlas_menu` lido pelo Worker e num espelho local e acompanha outras abas.
-- [signout.ts](../../services/frontend/src/ui/header/motion/signout.ts) — Encerra a sessão pelo item **Sair** do menu da conta e leva à tela de entrada. Sem JavaScript, o item leva à página **Minha conta**, que também oferece a saída.
 
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
