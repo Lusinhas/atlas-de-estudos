@@ -29,6 +29,7 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
 
     await remove.click();
     await expect(confirmation.getByRole("button", { name: "Cancelar" })).toBeFocused();
+    await settled(confirmation);
     expect(await pressTwice(page, "Escape")).toEqual([true, true]);
 
     await expect(page.locator("dialog")).toHaveCount(0);
@@ -67,11 +68,65 @@ async function pressTwice(page: Page, key: string) {
 
     return list;
   }, key);
+  const held = await holdExit(page);
 
   await page.keyboard.press(key);
   await page.keyboard.press(key);
+  const resumed = await held.evaluate((list) => {
+    for (const animation of list) {
+      animation.play();
+    }
+
+    return list.length;
+  });
+
+  expect(resumed).toBeGreaterThan(0);
 
   return times.jsonValue();
+}
+
+function holdExit(page: Page) {
+  return page.evaluateHandle(() => {
+    const held: Animation[] = [];
+    const observer = new MutationObserver(() => {
+      const dialog = document.querySelector<HTMLElement>("dialog[data-closing]");
+
+      if (!dialog) {
+        return;
+      }
+
+      observer.disconnect();
+
+      for (const animation of dialog.getAnimations({ subtree: true })) {
+        const effect = animation.effect;
+
+        if (effect instanceof KeyframeEffect && effect.target === dialog) {
+          animation.pause();
+          held.push(animation);
+        }
+      }
+    });
+
+    observer.observe(document.documentElement, {
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["data-closing"],
+    });
+
+    return held;
+  });
+}
+
+function settled(dialog: Locator) {
+  return dialog.evaluate(async (node) => {
+    const opening = node.getAnimations({ subtree: true }).filter((animation) => {
+      const effect = animation.effect;
+
+      return effect instanceof KeyframeEffect && effect.target === node;
+    });
+
+    await Promise.allSettled(opening.map((animation) => animation.finished));
+  });
 }
 
 function watch(target: Locator, attribute: string) {
