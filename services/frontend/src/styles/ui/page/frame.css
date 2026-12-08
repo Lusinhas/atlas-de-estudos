@@ -32,11 +32,6 @@
   overflow-x: clip;
 }
 
-:root[data-motion="paused"] #atlas,
-:root[data-motion="paused"] .mast-start {
-  transition: none;
-}
-
 @media (min-width: 1024px) and (max-width: 1279px) {
   :root {
     --side: var(--rail-width);
@@ -107,7 +102,7 @@
 @media (max-width: 720px) {
   .crumb {
     flex-wrap: nowrap;
-    overflow: hidden;
+    overflow-x: clip;
     white-space: nowrap;
   }
 
@@ -115,8 +110,34 @@
     flex: none;
   }
 
+  .crumb > a {
+    flex: 0 1 auto;
+    min-width: 3ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
   .crumb > [aria-current="page"] {
-    flex: 1 1 auto;
-    min-width: 0;
+    flex: 0 1 auto;
+    min-width: min(9rem, 45%);
+  }
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .crumb a {
+    margin-block: -12px;
+    padding-block: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .crumb:has(> :nth-child(5))::before {
+    content: "…";
+    flex: none;
+    color: var(--text-faint);
+  }
+
+  .crumb:has(> :nth-child(5)) > :nth-last-child(n + 5) {
+    display: none;
   }
 }

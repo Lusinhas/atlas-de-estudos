@@ -32,7 +32,10 @@ export function useAnimatedSize<T extends HTMLElement>(key: unknown) {
 }
 
 export function reducedMotion() {
-  return matchMedia("(prefers-reduced-motion: reduce)").matches;
+  return (
+    matchMedia("(prefers-reduced-motion: reduce)").matches ||
+    document.documentElement.dataset.motion === "paused"
+  );
 }
 
 function resize(element: HTMLElement, from: number) {

@@ -77,7 +77,7 @@ function target({ href, label, icon }: Section) {
   return { href, label, icon };
 }
 
-export function SideLink({ href, label, icon, current, within, tip }: LinkProps) {
+function SideLink({ href, label, icon, current, within, tip }: LinkProps) {
   return (
     <a
       href={href}

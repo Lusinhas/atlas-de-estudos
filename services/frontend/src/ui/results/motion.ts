@@ -1,14 +1,10 @@
 import { motionDuration, motionEasing } from "~/ui/interaction";
+import { reducedMotion } from "~/ui/motion";
 
 const visible = { opacity: 1, transform: "translateY(0)" };
 
 export function animateRows(rows: Element[], entering: boolean, signal: AbortSignal) {
-  if (
-    !rows.length ||
-    !Element.prototype.animate ||
-    signal.aborted ||
-    matchMedia("(prefers-reduced-motion: reduce)").matches
-  ) {
+  if (!rows.length || !Element.prototype.animate || signal.aborted || reducedMotion()) {
     return Promise.resolve();
   }
 

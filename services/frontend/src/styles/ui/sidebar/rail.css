@@ -57,7 +57,6 @@
     display: none;
   }
 
-  .side-tools > .menu-label,
   .settings-group > .menu-label {
     inline-size: 0;
     block-size: 0;
@@ -98,9 +97,9 @@
     opacity: 0;
     visibility: hidden;
     transition:
-      clip-path var(--duration-quick) var(--ease-in) 160ms,
-      opacity var(--duration-quick) var(--ease-in) 160ms,
-      visibility 0s calc(var(--duration-quick) + 160ms);
+      clip-path var(--duration-quick) var(--ease-in) var(--hover-leave),
+      opacity var(--duration-quick) var(--ease-in) var(--hover-leave),
+      visibility 0s calc(var(--duration-quick) + var(--hover-leave));
   }
 
   .side-group .side-sub-inner {

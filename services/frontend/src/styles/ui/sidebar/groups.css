@@ -40,14 +40,6 @@
   }
 }
 
-:root[data-motion="paused"] .side .side-group .side-sub-wrap,
-:root[data-motion="paused"] .side .side-group .side-sub-inner,
-:root[data-motion="paused"] .side .side-group .side-more > .icon {
-  transition-duration: 0s;
-  transition-delay: 0s;
-}
-
-.side-tools > .menu-label,
 .settings-group > .menu-label {
   padding: var(--space-3) var(--space-2) var(--space-1)
     calc(var(--space-3) + (var(--side-slot) - 18px) / 2);

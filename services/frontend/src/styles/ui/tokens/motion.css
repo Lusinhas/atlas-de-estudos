@@ -18,6 +18,19 @@
   --cadence-shimmer: 1.4s;
   --cadence-toast: 6s;
   --cadence-marquee: 192s;
+  --hover-leave: 160ms;
+}
+
+:root[data-motion="paused"] {
+  --duration-press: 0s;
+  --duration-instant: 0s;
+  --duration-quick: 0s;
+  --duration-base: 0s;
+  --duration-release: 0s;
+  --duration-slow: 0s;
+  --duration-page: 0s;
+  --stagger: 0s;
+  --hover-leave: 0s;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -30,5 +43,6 @@
     --duration-slow: 0s;
     --duration-page: 0s;
     --stagger: 0s;
+    --hover-leave: 0s;
   }
 }

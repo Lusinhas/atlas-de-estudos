@@ -12,3 +12,13 @@
   )::before {
   animation-play-state: paused;
 }
+
+:root[data-motion="paused"] .toast-card::after {
+  animation: none;
+}
+
+:root[data-motion="paused"]
+  .button:where(:not(:disabled, [aria-disabled="true"])):where(:active, [data-pressed]),
+:root[data-motion="paused"] .motion-toggle:active {
+  translate: none;
+}

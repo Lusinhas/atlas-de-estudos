@@ -32,10 +32,6 @@ export const sections: readonly Section[] = [
   },
 ];
 
-export const notebookTools: readonly Destination[] = [
-  ["/caderno", "Meu caderno", "notebook"],
-];
-
 export const personal: readonly Destination[] = [
   ["/caderno", "Meu caderno", "notebook"],
   ["/admin", "Área editorial", "edit"],
