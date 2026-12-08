@@ -61,7 +61,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/access/index.ts) — Reúne a autorização da página e a seleção de cookies para o binding da API.
 - [assets.ts](../../services/frontend/src/application/access/assets.ts) — Consulta a política antes de servir a interface Swagger ou o Service Worker do leitor sem rede, que fica fechado só nas instalações protegidas.
-- [headers.ts](../../services/frontend/src/application/access/headers.ts) — Filtra os cookies encaminhados conforme o domínio estudantil ou editorial.
+- [headers.ts](../../services/frontend/src/application/access/headers.ts) — Filtra os cookies encaminhados conforme o domínio estudantil ou editorial e deixa passar o marcador `atlas_bookmark` do D1 em todo caminho da API.
 - [session.ts](../../services/frontend/src/application/access/session.ts) — Exige sessão e cargo antes do SSR e responde aos redirecionamentos de acesso com cache privado. `editorialTeam` consulta `/api/admin/me` fora da área editorial e do leitor sem rede só quando o pedido traz o cookie da sessão editorial e não há sessão de estudante, e devolve o usuário da equipe; uma falha da consulta deixa a página sem a conta, sem derrubá-la.
 
 **[application/client/](../../services/frontend/src/application/client/)**

@@ -65,6 +65,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## [tests/](../../services/frontend/tests/)
 
+### [tests/access/](../../services/frontend/tests/access/)
+
+- [headers.test.ts](../../services/frontend/tests/access/headers.test.ts) — Confere quais cookies o proxy de `/api/*` repassa, com a sessão, o CSRF da equipe só no `/api/admin/*` e o marcador do D1 em todo caminho.
+
 ### [tests/admin/](../../services/frontend/tests/admin/)
 
 - [menu.test.ts](../../services/frontend/tests/admin/menu.test.ts) — Confere os grupos do menu da área editorial com o cargo desconhecido, a busca **Buscar na área editorial**, para editores e para a conta de estudante da equipe, a ausência do menu sem sessão editorial, a conta da sessão editorial própria entregue ao pé do menu, sem a conta delegada, e o menu da conta, que só recebe os grupos da equipe para editores e administradores; nenhum desses menus desenha o nome de quem entrou.
