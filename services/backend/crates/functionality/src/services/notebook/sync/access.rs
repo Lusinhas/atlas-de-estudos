@@ -53,3 +53,30 @@ fn required() -> Failure {
         "Entre na sua conta para usar o caderno.",
     )
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use super::confirm;
+
+    #[test]
+    fn only_the_signed_in_student_may_be_claimed() {
+        let refused = |claims: &[&str]| {
+            confirm(claims.iter().map(|claim| claim.as_bytes()), "aluno-1")
+                .err()
+                .map(|failure| (failure.0, failure.1))
+        };
+
+        assert_eq!(refused(&[]), None);
+        assert_eq!(refused(&["aluno-1"]), None);
+        assert_eq!(refused(&["aluno-1", "aluno-1"]), None);
+
+        for claims in [
+            &["aluno-2"][..],
+            &[""],
+            &["ALUNO-1"],
+            &["aluno-1", "aluno-2"],
+        ] {
+            assert_eq!(refused(claims), Some((409, "OWNER_MISMATCH")), "{claims:?}");
+        }
+    }
+}

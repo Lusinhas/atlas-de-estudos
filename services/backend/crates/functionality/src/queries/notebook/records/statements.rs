@@ -58,3 +58,110 @@ pub(crate) fn written() -> String {
         ORDER BY j.key"
     )
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use rusqlite::params;
+    use serde_json::json;
+
+    use super::changes;
+    use crate::models::notebook::QUOTA_BYTES;
+    use crate::queries::notebook::records::harness::{
+        database, note, read, save, usage,
+    };
+
+    #[test]
+    fn saving_assigns_versions_and_a_growing_cursor() {
+        let mut db = database();
+        let first = save(
+            &mut db,
+            "ana",
+            &[note("a", 0, Some("um")), note("b", 0, None)],
+        );
+        let rows = first.unwrap();
+
+        assert_eq!(rows[0]["written"], 1);
+        assert_eq!(
+            (rows[0]["version"].clone(), rows[0]["seq"].clone()),
+            (json!(1), json!(1))
+        );
+        assert_eq!(
+            (rows[1]["deleted"].clone(), rows[1]["seq"].clone()),
+            (json!(1), json!(2))
+        );
+        assert_eq!(rows[0]["updatedAt"], "1970-01-01T00:00:01.000Z");
+
+        let size = rows[0]["payload"].as_str().unwrap().len() as i64;
+
+        assert_eq!(usage(&db, "ana"), [2, size, 1, 2]);
+
+        let rows = save(&mut db, "ana", &[note("a", 1, Some("dois"))]).unwrap();
+
+        assert_eq!(
+            (rows[0]["version"].clone(), rows[0]["seq"].clone()),
+            (json!(2), json!(3))
+        );
+        assert_eq!(usage(&db, "ana")[0], 3);
+    }
+
+    #[test]
+    fn stale_versions_and_other_collections_keep_the_stored_record() {
+        let mut db = database();
+        save(&mut db, "ana", &[note("a", 0, Some("um"))]).unwrap();
+
+        let stale = save(&mut db, "ana", &[note("a", 0, Some("outro"))]).unwrap();
+        let mut moved = note("a", 1, Some("outro"));
+        moved.collection = "progress".into();
+        let crossed = save(&mut db, "ana", &[moved]).unwrap();
+
+        for rows in [stale, crossed] {
+            assert_eq!(rows[0]["written"], 0);
+            assert_eq!(rows[0]["version"], 1);
+            assert_eq!(rows[0]["collection"], "note");
+        }
+    }
+
+    #[test]
+    fn each_account_reads_only_its_own_records() {
+        let mut db = database();
+        save(&mut db, "ana", &[note("a", 0, Some("ana"))]).unwrap();
+        save(
+            &mut db,
+            "bia",
+            &[note("a", 0, Some("bia")), note("c", 0, Some("c"))],
+        )
+        .unwrap();
+
+        let ana = read(&db, &changes(), params!["ana", 0, 100]).unwrap();
+        let bia = read(&db, &changes(), params!["bia", 1, 100]).unwrap();
+
+        assert_eq!(ana.len(), 1);
+        assert_eq!(bia.len(), 1);
+        assert_eq!(bia[0]["id"], "c");
+    }
+
+    #[test]
+    fn the_account_quota_rolls_back_the_whole_batch() {
+        let mut db = database();
+        save(&mut db, "ana", &[note("a", 0, Some("um"))]).unwrap();
+        db.execute(
+            "UPDATE student_notebook_usage SET bytes=? WHERE student_id='ana'",
+            [QUOTA_BYTES as i64],
+        )
+        .unwrap();
+
+        let refused = save(&mut db, "ana", &[note("b", 0, Some("dois"))]).unwrap_err();
+
+        assert!(
+            refused
+                .to_string()
+                .to_lowercase()
+                .contains("malformed json")
+        );
+        assert_eq!(usage(&db, "ana")[0], 1);
+        assert_eq!(
+            read(&db, &changes(), params!["ana", 0, 100]).unwrap().len(),
+            1
+        );
+    }
+}

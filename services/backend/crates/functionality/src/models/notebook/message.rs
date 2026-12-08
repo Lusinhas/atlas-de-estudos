@@ -32,3 +32,21 @@ pub(crate) enum Answer {
     Ignore,
     End,
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use super::Peer;
+
+    #[test]
+    fn peers_survive_the_hibernation_attachment() {
+        let original = Peer {
+            client: "aba-1".into(),
+            session: "sessao".into(),
+            expires: 1_765_000_000_000,
+        };
+        let restored: Peer =
+            serde_json::from_value(serde_json::to_value(&original).unwrap()).unwrap();
+
+        assert_eq!(restored, original);
+    }
+}

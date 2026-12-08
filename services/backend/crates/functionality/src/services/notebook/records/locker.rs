@@ -76,3 +76,48 @@ fn unavailable() -> Failure {
         "O caderno está temporariamente indisponível.",
     )
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+pub(crate) mod tests {
+    use serde_json::{Value, json};
+
+    use super::Locker;
+    use crate::services::notebook::records::change::tests::one;
+
+    const KEY: &str =
+        "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f";
+
+    pub(crate) fn locker(student: &str) -> Locker {
+        Locker::with_key(KEY, student).unwrap()
+    }
+
+    #[test]
+    fn sealed_payloads_open_only_for_the_same_account_and_record() {
+        let owner = locker("aluno-1");
+        let change = one(json!({
+            "id": "note:1",
+            "collection": "note",
+            "payload": {"text": "segredo"}
+        }))
+        .unwrap();
+        let sealed = json!(owner.seal(&change).unwrap().unwrap());
+
+        assert!(!sealed.as_str().unwrap().contains("segredo"));
+        assert_eq!(owner.reveal("note:1", &sealed).unwrap()["text"], "segredo");
+        assert_eq!(owner.reveal("note:1", &Value::Null).unwrap(), Value::Null);
+        assert_eq!(owner.reveal("note:2", &sealed).unwrap_err().0, 503);
+        assert_eq!(
+            locker("aluno-2").reveal("note:1", &sealed).unwrap_err().0,
+            503
+        );
+    }
+
+    #[test]
+    fn an_invalid_server_key_makes_the_notebook_unavailable() {
+        for key in ["", "abc", &"0".repeat(62), &"z".repeat(64)] {
+            let failure = Locker::with_key(key, "aluno").err().unwrap();
+
+            assert_eq!((failure.0, failure.1), (503, "NOTEBOOK_UNAVAILABLE"));
+        }
+    }
+}
