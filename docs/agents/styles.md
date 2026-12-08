@@ -24,7 +24,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [documentation/frame/](../../services/frontend/src/styles/documentation/frame/)
 
 - [index.ts](../../services/frontend/src/styles/documentation/frame/index.ts) — Reúne a página, o bloco de informações, a faixa de ferramentas e os campos do Swagger.
-- [layout.css](../../services/frontend/src/styles/documentation/frame/layout.css) — Troca o fundo da base escura do Swagger pelo do Atlas e dispõe o conteúdo do leitor em grade, que empilha no celular. Aplica a fonte de texto, a fonte de código nos exemplos e a fonte de interface com algarismos tabulares nos caminhos, tipos, modelos e códigos de resposta, além da cor dos links, do contorno de foco e do carregamento nas cores do Atlas.
+- [layout.css](../../services/frontend/src/styles/documentation/frame/layout.css) — Dispõe o conteúdo do leitor em grade, que empilha no celular. Aplica a fonte de texto, a fonte de código nos exemplos e a fonte de interface com algarismos tabulares nos caminhos, tipos, modelos e códigos de resposta, além da cor dos links, do contorno de foco e do carregamento nas cores do Atlas.
 - [info.css](../../services/frontend/src/styles/documentation/frame/info.css) — Apresenta o título do contrato, as etiquetas de versão e a descrição em um painel com faixa de cabeçalho.
 - [toolbar.css](../../services/frontend/src/styles/documentation/frame/toolbar.css) — Reúne servidores e filtro por tag numa faixa de ferramentas, com o aviso de erro do contrato e o empilhamento no celular.
 - [fields.css](../../services/frontend/src/styles/documentation/frame/fields.css) — Ajusta seletores, campos e o filtro por tag aos poços do Atlas e mantém o seletor nativo nas cores forçadas.

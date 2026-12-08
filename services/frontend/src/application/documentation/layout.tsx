@@ -1,4 +1,5 @@
-import { StyleSheets } from "~/application/server/head";
+import { Scheme, StyleSheets } from "~/application/server/head";
+import type { Theme } from "~/ui/appearance";
 import { Icon, PageHeader } from "~/ui/elements";
 import { Header } from "~/ui/header";
 import { Crumb } from "~/ui/page";
@@ -6,18 +7,22 @@ import { Crumb } from "~/ui/page";
 const summary = "Consulte as operações públicas de leitura e prática do acervo.";
 const address = new URL("https://atlas.local/api/docs");
 
-export function Layout({ restricted }: { restricted: boolean }) {
+interface LayoutProps {
+  restricted: boolean;
+  theme: Theme;
+}
+
+export function Layout({ restricted, theme }: LayoutProps) {
   return (
     <html
       lang="pt-BR"
-      className="dark-mode"
-      data-theme="dark"
+      data-theme={theme === "system" ? undefined : theme}
       data-session={restricted ? "" : undefined}
     >
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="color-scheme" content="dark" />
+        <Scheme theme={theme} />
         <title>Documentação da API · Atlas de Estudos</title>
         <link rel="icon" href="/favicon.svg" />
         <link rel="stylesheet" href="/api/docs/swagger-ui.css" />

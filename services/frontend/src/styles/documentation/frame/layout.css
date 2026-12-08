@@ -1,7 +1,3 @@
-html.dark-mode {
-  background: var(--canvas);
-}
-
 .api-docs .masthead h1 {
   overflow-wrap: anywhere;
 }

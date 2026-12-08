@@ -1,6 +1,7 @@
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server.edge";
 import { documentHeaders, type WorkerRuntime } from "~/application/worker";
+import { cookieTheme } from "~/ui/appearance";
 import { Layout } from "./layout";
 
 const policy = [
@@ -29,10 +30,10 @@ export function documentation(
     return runtime.forward("ASSETS", request);
   }
 
+  const theme = cookieTheme(request.headers.get("cookie"));
+  const page = createElement(Layout, { restricted, theme });
   const body =
-    request.method === "HEAD"
-      ? null
-      : `<!doctype html>${renderToStaticMarkup(createElement(Layout, { restricted }))}`;
+    request.method === "HEAD" ? null : `<!doctype html>${renderToStaticMarkup(page)}`;
 
   return new Response(body, {
     headers: { ...documentHeaders, "content-security-policy": policy },
