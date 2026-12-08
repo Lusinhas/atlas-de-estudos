@@ -39,14 +39,8 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
 }
 
 function Empty() {
-  const action = (
-    <a className="button" href="/aulas">
-      Limpar filtros
-    </a>
-  );
-
   return (
-    <Blank action={action}>
+    <Blank>
       Nenhuma aula encontrada com esses filtros. Tente outro termo ou remova um filtro.
     </Blank>
   );

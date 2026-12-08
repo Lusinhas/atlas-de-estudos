@@ -92,7 +92,9 @@ test("cada área vira uma prateleira de cartões de curso com o progresso em ilh
 
   expect(html).not.toContain("Explorar por área");
   expect(html).toContain('<section class="st-shelf"');
-  expect(html).toContain('Matemática</h2><span class="st-shelf-count">1 curso</span>');
+  expect(html).toContain(
+    'Matemática</h2><span class="st-shelf-count"><b>1</b> curso</span>',
+  );
   expect(html).toContain('<article class="sheet st-card">');
   expect(html).toContain('<a href="/aulas/matematica">Matemática</a></h3>');
   expect(html).toContain("Frações, proporções e probabilidade.");

@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { type AreaFacet, amount, type Course, groups } from "~/features/study/course";
+import { type AreaFacet, type Course, groups } from "~/features/study/course";
 import { Blank } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
 import { Emblem } from "~/ui/emblem";
@@ -59,7 +59,8 @@ function Shelf({ label, area, courses, limit }: ShelfProps) {
         <span className="st-shelf-title">
           <h2 id={id}>{label}</h2>
           <span className="st-shelf-count">
-            {amount(courses.length, "curso", "cursos")}
+            <b>{courses.length.toLocaleString("pt-BR")}</b>{" "}
+            {courses.length === 1 ? "curso" : "cursos"}
           </span>
         </span>
         {area && hidden && <More area={area} label={label} />}

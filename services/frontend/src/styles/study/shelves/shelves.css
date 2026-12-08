@@ -46,6 +46,10 @@
   white-space: nowrap;
 }
 
+.st-shelf-count > b {
+  color: var(--text);
+}
+
 .st-more {
   flex: none;
   margin-left: auto;

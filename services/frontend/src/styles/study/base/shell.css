@@ -22,6 +22,10 @@
   margin-bottom: 0;
 }
 
+.st-study .masthead-meta > :has(> strong) {
+  gap: 0;
+}
+
 .st-detail > .detail-rail {
   position: sticky;
   top: var(--sticky-top);
@@ -31,7 +35,7 @@
   display: grid;
   justify-items: start;
   gap: var(--space-4) var(--space-6);
-  padding: var(--space-5) var(--pad-box);
+  padding: var(--pad-box);
 }
 
 .st-blank[data-art] {
@@ -46,7 +50,6 @@
 }
 
 .st-blank p {
-  max-width: 52ch;
   color: var(--text-soft);
 }
 
