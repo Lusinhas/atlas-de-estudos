@@ -14,13 +14,22 @@ interface StatusProps {
   done?: number;
   total: number;
   label: string;
+  unit: [singular: string, plural: string];
 }
 
 export function CourseProgress({ slug, total }: Props) {
   const member = useMember();
   const done = useCount(`/aulas/${encodeURIComponent(slug)}/`, false, member);
 
-  return <Status member={member} done={done} total={total} label="Aulas concluídas" />;
+  return (
+    <Status
+      member={member}
+      done={done}
+      total={total}
+      label="Aulas concluídas"
+      unit={["aula", "aulas"]}
+    />
+  );
 }
 
 export function TrackProgress({ slug, total }: Props) {
@@ -28,20 +37,26 @@ export function TrackProgress({ slug, total }: Props) {
   const done = useCount(`/treinos/${encodeURIComponent(slug)}`, true, member);
 
   return (
-    <Status member={member} done={done} total={total} label="Atividades concluídas" />
+    <Status
+      member={member}
+      done={done}
+      total={total}
+      label="Atividades concluídas"
+      unit={["atividade", "atividades"]}
+    />
   );
 }
 
-function Status({ member, done, total, label }: StatusProps) {
+function Status({ member, done, total, label, unit }: StatusProps) {
   const count = member ? (done ?? 0) : 0;
   const cue = !count ? "Começar" : count < total ? "Continuar" : "Rever";
 
   return (
     <>
-      {member && done !== undefined && total > 0 && (
+      {member && !!done && total > 0 && (
         <span className="st-item-progress">
           <span>
-            <b>{done}</b>/{total}
+            <b>{done}</b>/{total} {total === 1 ? unit[0] : unit[1]}
           </span>
           <Meter label={label} value={done} max={total} />
         </span>

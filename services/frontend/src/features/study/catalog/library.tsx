@@ -2,7 +2,6 @@ import { amount, type Collection } from "~/features/study/course";
 import { Results } from "~/features/study/results";
 import { libraryFilters, places } from "~/features/study/routing";
 import { PageHeader } from "~/ui/page";
-import { Areas } from "./areas";
 import { Courses } from "./courses";
 import { Filter } from "./filter";
 
@@ -31,10 +30,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         {filtered ? (
           <Results url={url} data={data} />
         ) : (
-          <>
-            {!area && <Areas facets={data.facets} />}
-            <Courses courses={courses} areas={data.facets.areas} scoped={!!area} />
-          </>
+          <Courses courses={courses} areas={data.facets.areas} scoped={!!area} />
         )}
       </div>
     </>

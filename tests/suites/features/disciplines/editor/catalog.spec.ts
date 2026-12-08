@@ -54,25 +54,23 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   await expect(options).toHaveText("Misturas · Química");
 
   await open(page, site, "/aulas");
-  const areas = page.getByRole("region", { name: "Explorar por área" });
-  const category = areas.getByRole("link", { name: /^Ciências da Natureza/ });
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });
   const course = courses
     .getByRole("listitem")
     .filter({ has: page.getByRole("link", { name: /^Química/ }) });
-  const shelf = courses.getByRole("heading", { name: "Ciências da Natureza" });
-  await expectStill(category, "flask");
+  const shelf = courses.getByRole("region", { name: "Ciências da Natureza" });
+  const head = shelf.locator(".st-shelf-head");
+  await expectStill(head, "flask");
   await expectStill(course, "magnet");
-  await expectStill(shelf, "flask");
+  await expect(head).toContainText("1 curso");
 
-  await category.click();
-  await expect(page).toHaveURL(/\/aulas\?area=natureza$/);
+  await open(page, site, "/aulas?area=natureza");
   const filters = page.getByRole("form", { name: "Filtrar aulas" });
   await expect(
     filters.locator('input[name="area"][value="natureza"]').first(),
   ).toBeChecked();
-  await expect(areas).toHaveCount(0);
-  await expectStill(shelf, "flask");
+  await expect(courses.getByRole("region")).toHaveCount(1);
+  await expectStill(head, "flask");
 
   await courses.getByRole("link", { name: /^Química/ }).click();
   await expect(page).toHaveURL(/\/aulas\/quimica$/);
@@ -104,7 +102,10 @@ test("o nome de uma categoria editada chega à biblioteca e ao banco de questõe
   await expect(
     filters.locator('a[href="/aulas?area=matematica"]').first(),
   ).toContainText(name);
-  await expectStill(courses.getByRole("heading", { name }), "calculator");
+  await expectStill(
+    courses.getByRole("region", { name }).locator(".st-shelf-head"),
+    "calculator",
+  );
   await expectStill(
     courses
       .getByRole("listitem")

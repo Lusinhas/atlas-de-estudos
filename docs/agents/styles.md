@@ -366,7 +366,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [study/](../../services/frontend/src/styles/study/)
 
-- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, os dados e as indicações em linha, a biblioteca com as fichas de catálogo, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
+- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, os dados e as indicações em linha, a biblioteca com as linhas de catálogo, as prateleiras de cursos, o curso e os treinos, o leitor com sumário, sequência e encerramento, os textos e complementos da aula, a verificação, os laboratórios, os exemplos e os exercícios.
 
 ### [study/base/](../../services/frontend/src/styles/study/base/)
 
@@ -437,10 +437,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/library/](../../services/frontend/src/styles/study/library/)
 
-- [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega os atalhos de área, as linhas de catálogo, o estado das linhas e a caixa de curso único e a paginação da biblioteca.
-- [areas.css](../../services/frontend/src/styles/study/library/areas.css) — Distribui os atalhos de área em colunas iguais, com a última área ocupando duas colunas quando ficaria sozinha, e desenha cada atalho com o ícone, o nome, as quantidades e a elevação na passagem; duas colunas no celular.
-- [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Empilha as caixas por área e desenha as linhas de catálogo com o ícone, o título que cobre a linha, a descrição em até duas linhas e os dados com ícones alinhados ao centro, com foco na linha inteira e os dados sob o título no celular.
-- [status.css](../../services/frontend/src/styles/study/library/status.css) — Dispõe o placar com barra e a indicação Começar, Continuar ou Rever, que reage à passagem sobre a linha, e a caixa do curso único, com ícone, título, dados e estado no cabeçalho, a descrição no corpo e a caixa inteira como link.
+- [index.ts](../../services/frontend/src/styles/study/library/index.ts) — Carrega as linhas de catálogo dos treinos, o estado das linhas e dos cartões e a paginação da biblioteca.
+- [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Desenha a caixa de linhas de catálogo dos treinos e cada linha com o ícone, o título que cobre a linha, a descrição em até duas linhas e os dados com ícones alinhados ao centro, com foco na linha inteira e os dados sob o título no celular.
+- [status.css](../../services/frontend/src/styles/study/library/status.css) — Dispõe o placar com barra e unidade e a indicação Começar, Continuar ou Rever, que reage à passagem sobre a linha ou o cartão.
 - [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a paginação em botões compactos com a página atual preenchida e contorno no modo de alto contraste.
 
 ### [study/reader/](../../services/frontend/src/styles/study/reader/)
@@ -450,6 +449,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [rail.css](../../services/frontend/src/styles/study/reader/rail.css) — Desenha as abas de modo com o estado de cada etapa, a seleção que desliza entre elas e a dica da Aula rápida bloqueada, com contorno no modo de alto contraste.
 - [sizes.css](../../services/frontend/src/styles/study/reader/sizes.css) — Ancora o menu **Tamanho do texto** ao botão **Aa**, com a amostra de cada tamanho e a escolha atual preenchida.
 - [toolbar.css](../../services/frontend/src/styles/study/reader/toolbar.css) — Fixa a barra de modos ao rolar, separa os ajustes da aula e reorganiza a barra em cada largura da coluna, com rótulos compactos e rolagem no celular.
+
+### [study/shelves/](../../services/frontend/src/styles/study/shelves/)
+
+- [index.ts](../../services/frontend/src/styles/study/shelves/index.ts) — Carrega as prateleiras da biblioteca e os cartões de curso.
+- [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Separa as prateleiras pelo ritmo da página, alinha o ícone da área, o nome, a quantidade e **Ver todos** na linha do título e distribui os cartões em três colunas a partir de 1280 px, duas no tablet e uma no celular.
+- [card.css](../../services/frontend/src/styles/study/shelves/card.css) — Desenha o cartão de curso com o ícone grande, o título que cobre o cartão, a descrição em duas linhas, os dados com ícones e a faixa de rodapé com o placar e a indicação, com elevação na passagem e foco no cartão inteiro.
 
 ### [study/sequence/](../../services/frontend/src/styles/study/sequence/)
 

@@ -9,37 +9,19 @@
   outline: none;
 }
 
-.st-shelves {
-  display: grid;
-  gap: var(--gap-box);
-}
-
-.st-shelf > .sheet-head > h2,
-.st-areas > .sheet-head > h2 {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-}
-
-.st-shelf > .sheet-head .emblem {
-  flex: none;
-  border-radius: var(--radius-s);
-  background: var(--area-surface);
-}
-
 .st-items {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.st-items > li + li {
-  border-top: 1px solid var(--line);
-}
-
-.st-shelf > .st-items {
+.st-catalog > .st-items {
   overflow: clip;
   border-radius: 0 0 var(--radius-l) var(--radius-l);
+}
+
+.st-items > li + li {
+  border-top: 1px solid var(--line);
 }
 
 .st-item {
@@ -75,27 +57,23 @@
   font: var(--weight-strong) var(--size-body) / 1.3 var(--font-ui);
 }
 
-.st-item-copy > h3 > a,
-.st-solo h2 > a {
+.st-item-copy > h3 > a {
   color: var(--text);
   text-decoration: none;
 }
 
-.st-item-copy > h3 > a::after,
-.st-solo h2 > a::after {
+.st-item-copy > h3 > a::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: inherit;
 }
 
-.st-item-copy > h3 > a:focus-visible,
-.st-solo h2 > a:focus-visible {
+.st-item-copy > h3 > a:focus-visible {
   outline: none;
 }
 
-.st-item:has(h3 > a:focus-visible),
-.st-solo:has(h2 > a:focus-visible) {
+.st-item:has(h3 > a:focus-visible) {
   outline: 2px solid var(--focus);
   outline-offset: -2px;
 }

@@ -53,10 +53,21 @@ const data = {
   },
 };
 
-function render(query: string) {
+function render(query: string, collection = data) {
   const url = new URL(`/aulas${query}`, "https://atlas.test");
 
-  return renderToStaticMarkup(createElement(Library, { url, data }));
+  return renderToStaticMarkup(createElement(Library, { url, data: collection }));
+}
+
+function crowded() {
+  const extra = ["algebra", "geometria", "estatistica"].map((slug, index) => ({
+    ...courses[0],
+    id: slug,
+    slug,
+    title: `Curso ${index + 2}`,
+  }));
+
+  return { ...data, facets: { ...data.facets, courses: [...courses, ...extra] } };
 }
 
 function head(html: string) {
@@ -73,14 +84,36 @@ test("a abertura mostra o ícone da seção e os totais da biblioteca", () => {
   expect(band).toBe(head(render("")));
 });
 
-test("sem área escolhida, as áreas aparecem como atalhos com os totais", () => {
+test("cada área vira uma prateleira de cartões de curso com o progresso em ilha", () => {
   const html = render("");
 
-  expect(html).toContain("Explorar por área");
-  expect(html).toContain('href="/aulas?area=natureza"');
-  expect(html).toContain('data-emblem="flask" data-size="44"');
-  expect(html).toContain("<span>1 curso</span><span>1 aula</span>");
-  expect(render("?area=matematica")).not.toContain("Explorar por área");
+  expect(html).not.toContain("Explorar por área");
+  expect(html).toContain('<section class="st-shelf"');
+  expect(html).toContain("Matemática</h2><span>1 curso</span>");
+  expect(html).toContain('<article class="sheet st-card">');
+  expect(html).toContain('<a href="/aulas/matematica">Matemática</a></h3>');
+  expect(html).toContain("Frações, proporções e probabilidade.");
+  expect(html).toContain("2 etapas");
+  expect(html).toContain("2 aulas");
+  expect(html).toContain('data-island="course-progress"');
+  expect(html).toContain('data-island-props="{&quot;slug&quot;:&quot;matematica&quot;');
+  expect(html).not.toContain("Ver todos");
+});
+
+test("Ver todos aparece só quando a área tem mais cursos que a prateleira", () => {
+  const html = render("", crowded());
+  const scoped = render("?area=matematica", crowded());
+  const cards = (markup: string) => markup.split('class="sheet st-card"').length - 1;
+
+  expect(html).toContain(
+    '<a class="button small st-more" href="/aulas?area=matematica">',
+  );
+  expect(html).toContain(
+    'Ver todos<span class="visually-hidden"> os cursos de Matemática</span>',
+  );
+  expect(cards(html)).toBe(4);
+  expect(scoped).not.toContain("Ver todos");
+  expect(cards(scoped)).toBe(4);
 });
 
 test("a área vira o primeiro filtro da barra e os formatos usam nomes claros", () => {
@@ -95,21 +128,6 @@ test("a área vira o primeiro filtro da barra e os formatos usam nomes claros", 
   expect(html).toContain(">Aulas<");
   expect(html).not.toContain("Aula base");
   expect(html).not.toContain('class="strip');
-});
-
-test("o único curso com o nome da área vira a própria caixa da área", () => {
-  const html = render("?area=matematica");
-  const other = render("?area=natureza");
-
-  expect(html).toContain('class="sheet st-shelf st-solo"');
-  expect(html).toContain('<a href="/aulas/matematica">Matemática</a></h2>');
-  expect(html).toContain(
-    '<p class="st-solo-body">Frações, proporções e probabilidade.</p>',
-  );
-  expect(html).not.toContain('class="st-items"');
-  expect(html).not.toContain("<p>1 curso</p>");
-  expect(other).not.toContain("st-solo");
-  expect(other).toContain('<a href="/aulas/fisica">Física</a></h3>');
 });
 
 test("uma chave herdada no parâmetro de área equivale a uma área desconhecida", () => {

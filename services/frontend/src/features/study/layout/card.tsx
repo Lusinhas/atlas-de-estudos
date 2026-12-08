@@ -1,4 +1,4 @@
-import { type ReactNode, useId } from "react";
+import type { ReactNode } from "react";
 import { Data, type Datum } from "./rows";
 
 interface ItemProps {
@@ -27,24 +27,5 @@ export function CatalogItem(props: ItemProps) {
       <Data items={facts} plain className="st-item-facts" />
       {status && <div className="st-item-status">{status}</div>}
     </article>
-  );
-}
-
-export function CatalogBox(props: ItemProps) {
-  const { href, title, description, icon, facts, status } = props;
-  const id = useId();
-
-  return (
-    <section className="sheet st-shelf st-solo" aria-labelledby={id}>
-      <header className="sheet-head">
-        <h2 id={id}>
-          {icon}
-          <a href={href}>{title}</a>
-        </h2>
-        <Data items={facts} plain className="st-item-facts" />
-        {status && <div className="st-item-status">{status}</div>}
-      </header>
-      {description && <p className="st-solo-body">{description}</p>}
-    </section>
   );
 }

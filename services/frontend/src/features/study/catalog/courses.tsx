@@ -1,16 +1,9 @@
 import { useId } from "react";
 import { type AreaFacet, amount, type Course, groups } from "~/features/study/course";
-import {
-  Blank,
-  CatalogBox,
-  CatalogItem,
-  CourseIcon,
-  type Datum,
-} from "~/features/study/layout";
-import { CourseProgress } from "~/features/study/progress";
-import { courseLink } from "~/features/study/routing";
+import { Blank } from "~/features/study/layout";
+import { Icon } from "~/ui/elements";
 import { Emblem } from "~/ui/emblem";
-import { Island } from "~/ui/islands";
+import { CourseCard } from "./card";
 
 interface Props {
   courses: Course[];
@@ -22,7 +15,10 @@ interface ShelfProps {
   label: string;
   area?: AreaFacet;
   courses: Course[];
+  limit?: number;
 }
+
+const shelf = 3;
 
 export function Courses({ courses, areas, scoped }: Props) {
   const order = areas.map((facet) => facet.area);
@@ -37,6 +33,7 @@ export function Courses({ courses, areas, scoped }: Props) {
           label={list[0].category?.name || "Outras áreas"}
           area={areas.find((facet) => facet.area === key)}
           courses={list}
+          limit={scoped ? undefined : shelf}
         />
       ))}
       {!courses.length && <Empty scoped={scoped} />}
@@ -44,27 +41,30 @@ export function Courses({ courses, areas, scoped }: Props) {
   );
 }
 
-function Shelf({ label, area, courses }: ShelfProps) {
+function Shelf({ label, area, courses, limit }: ShelfProps) {
   const id = useId();
-  const [first] = courses;
-
-  if (courses.length === 1 && first.title === label) {
-    return <CatalogBox {...entry(first, 28)} />;
-  }
+  const visible = limit ? courses.slice(0, limit) : courses;
+  const hidden = visible.length < courses.length;
 
   return (
-    <section className="sheet st-shelf" aria-labelledby={id}>
-      <header className="sheet-head">
-        <h2 id={id}>
-          <Emblem sources={[area?.icon, first.category?.icon]} size={28} decorative />
-          {label}
-        </h2>
-        <p>{amount(courses.length, "curso", "cursos")}</p>
+    <section className="st-shelf" aria-labelledby={id}>
+      <header className="st-shelf-head">
+        <Emblem
+          sources={[area?.icon, courses[0].category?.icon]}
+          size={32}
+          decorative
+          className="st-shelf-icon"
+        />
+        <span className="st-shelf-title">
+          <h2 id={id}>{label}</h2>
+          <span>{amount(courses.length, "curso", "cursos")}</span>
+        </span>
+        {area && hidden && <More area={area} label={label} />}
       </header>
-      <ul className="st-items">
-        {courses.map((course) => (
+      <ul className="st-cards">
+        {visible.map((course) => (
           <li key={course.id}>
-            <CatalogItem {...entry(course, 48)} />
+            <CourseCard course={course} />
           </li>
         ))}
       </ul>
@@ -72,21 +72,16 @@ function Shelf({ label, area, courses }: ShelfProps) {
   );
 }
 
-function entry(course: Course, size: number) {
-  return {
-    href: courseLink(course.slug),
-    title: course.title,
-    description: course.description?.trim(),
-    icon: <CourseIcon course={course} size={size} />,
-    facts: facts(course),
-    status: (
-      <Island
-        name="course-progress"
-        component={CourseProgress}
-        props={{ slug: course.slug, total: course.count ?? 0 }}
-      />
-    ),
-  };
+function More({ area, label }: { area: AreaFacet; label: string }) {
+  const href = `/aulas?${new URLSearchParams({ area: area.area })}`;
+
+  return (
+    <a className="button small st-more" href={href}>
+      Ver todos
+      <span className="visually-hidden"> os cursos de {label}</span>
+      <Icon name="next" size={16} />
+    </a>
+  );
 }
 
 function Empty({ scoped }: { scoped: boolean }) {
@@ -107,14 +102,4 @@ function rank(order: string[], area: string) {
   const index = order.indexOf(area);
 
   return index < 0 ? order.length : index;
-}
-
-function facts(course: Course): Datum[] {
-  const items: Datum[] = [["Aulas", course.count ?? 0, "lesson"]];
-
-  if (course.stageCount) {
-    items.unshift(["Etapas", course.stageCount, "list"]);
-  }
-
-  return items;
 }
