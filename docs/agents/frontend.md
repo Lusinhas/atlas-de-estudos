@@ -99,7 +99,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[application/server/](../../services/frontend/src/application/server/)**
 
 - [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as fontes, as licenças, as folhas de `/styles/` e os ícones de `/brand/`, servir o manifesto `/manifest.webmanifest` ou renderizar um documento. Depois de um `PATCH /api/admin/site` aceito, esquece a identidade guardada.
-- [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, a identidade do site (nome da aplicação, favicon, ícone de toque e manifesto), as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
+- [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, a identidade do site (nome da aplicação, favicon, ícone de toque e manifesto), as fontes pré-carregadas, a folha do KaTeX só quando os dados da página têm fórmulas, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
 - [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, lê a identidade do site pelo cache do Worker, consulta os dados da rota, entrega ao Início o estado da sessão em qualquer instalação, com a exigência de conta efetiva da instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida. Nas páginas sem falha do servidor, pede o usuário da sessão editorial para a linha da conta.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta, privados (`private, no-store`) quando a página traz a sessão de estudante ou a conta da equipe.
 - [subrequest.ts](../../services/frontend/src/application/server/subrequest.ts) — Constrói chamadas de leitura da página para a API e restringe o encaminhamento de cookies administrativos.
@@ -1718,6 +1718,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [color.ts](../../services/frontend/src/ui/scene/palette/color.ts) — Converte `--scene-paper`, `--scene-wash`, `--scene-ink`, `--scene-area` e `--scene-tint` lidos em hexadecimal, `rgb()` ou `color(srgb)` na paleta do shader.
 - [probe.ts](../../services/frontend/src/ui/scene/palette/probe.ts) — Resolve os tokens num elemento temporário dentro da cena, para que `light-dark()` e `color-mix()` cheguem ao shader já calculados no tema e na área da página.
 - [scheme.ts](../../services/frontend/src/ui/scene/palette/scheme.ts) — Avisa as cenas quando `data-theme` ou a preferência de cor do sistema mudam, com um único `MutationObserver`.
+
+**[ui/math/](../../services/frontend/src/ui/math/)**
+
+- [detect.ts](../../services/frontend/src/ui/math/detect.ts) — Reconhece fórmulas reais num texto, sem confundir preços como “R$ 12,00”, procura fórmulas nos dados da página sem serializá-los e liga a folha do KaTeX no navegador quando uma fórmula aparece.
+- [index.ts](../../services/frontend/src/ui/math/index.ts) — Expõe a detecção de fórmulas e a folha do KaTeX.
 
 **[ui/text/](../../services/frontend/src/ui/text/)**
 

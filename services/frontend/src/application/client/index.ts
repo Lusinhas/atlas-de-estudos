@@ -14,8 +14,6 @@ import { islands, view } from "./view";
 const payload = document.getElementById("atlas-state");
 const root = document.getElementById("atlas");
 
-document.querySelector("link[data-math]")?.setAttribute("media", "all");
-
 if (payload?.textContent && root) {
   const page: Snapshot = JSON.parse(payload.textContent);
   adoptSite(page.site);

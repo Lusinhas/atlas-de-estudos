@@ -2,6 +2,7 @@ import type { Snapshot } from "~/application/routing";
 import { section, sheetsFor } from "~/application/routing/section";
 import { type Theme, themeColors } from "~/ui/appearance";
 import { BrandHead, defaultSite } from "~/ui/brand";
+import { containsMath, mathSheet } from "~/ui/math";
 
 declare const ATLAS_PAGE_MODULES: Record<string, string[]>;
 declare const ATLAS_STYLE_SHEETS: Record<string, string>;
@@ -27,11 +28,8 @@ const scriptless =
   " { grid-template-rows: 1fr; visibility: visible; }" +
   " html .side .side-sub-inner { opacity: 1; }" +
   " html .side .side-more { display: none; } }";
-const mathPattern = /\$|\\[[(]|\[math\]/i;
 
 export function Head({ page, view, listing, theme = "system" }: HeadProps) {
-  const math = blockingMath(page) ? undefined : "print";
-
   return (
     <head>
       <meta charSet="utf-8" />
@@ -45,7 +43,7 @@ export function Head({ page, view, listing, theme = "system" }: HeadProps) {
       </noscript>
       <BrandHead site={page.site ?? defaultSite} />
       <Fonts />
-      <link rel="stylesheet" href="/math/katex.min.css" media={math} data-math="" />
+      {mathPage(page) && <link rel="stylesheet" href={mathSheet} data-math="" />}
       <StyleSheets view={view} />
       <link rel="expect" href="#conteudo" blocking="render" media={arrival} />
       <Preload page={page} listing={listing} />
@@ -114,10 +112,6 @@ function pageModules() {
   return typeof ATLAS_PAGE_MODULES === "undefined" ? {} : ATLAS_PAGE_MODULES;
 }
 
-function blockingMath(page: Snapshot) {
-  return (
-    !page.landing &&
-    page.status < 400 &&
-    mathPattern.test(JSON.stringify(page.data ?? null))
-  );
+function mathPage(page: Snapshot) {
+  return !page.landing && page.status < 400 && containsMath(page.data);
 }

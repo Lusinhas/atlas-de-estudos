@@ -94,6 +94,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [content.test.ts](../../services/frontend/tests/content/content.test.ts) — Verifica tabelas, fórmulas, valores monetários e escape de marcação, além da hierarquia dos títulos e dos parágrafos, listas e links do texto simples.
 - [icons.test.ts](../../services/frontend/tests/content/icons.test.ts) — Garante que cada nome do vocabulário de ícones tem um desenho vetorial válido em grade de 16 ou 32 unidades, que o tamanho pedido é respeitado, que nomes desconhecidos usam o desenho padrão e que o ícone com rótulo é anunciado como imagem.
 - [media.test.ts](../../services/frontend/tests/content/media.test.ts) — Verifica as dimensões das figuras renderizadas, a leitura de mídia do acervo e a preservação das imagens editoriais HTTPS.
+- [math.test.ts](../../services/frontend/tests/content/math.test.ts) — Confere que preços em reais não contam como fórmula, a busca de fórmulas nos dados aninhados e que o cabeçalho só pede a folha do KaTeX quando a página tem fórmulas.
 
 ### [tests/disciplines/](../../services/frontend/tests/disciplines/)
 
