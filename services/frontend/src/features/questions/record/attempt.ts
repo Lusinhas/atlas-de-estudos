@@ -2,6 +2,7 @@ import { useCallback, useRef, useState } from "react";
 import { type Attempt, saveAttempt, setReview } from "~/features/notebook/local";
 import { grade, propositions, sum } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
+import { examTitle, statementExcerpt } from "~/ui/practice";
 import { signedIn } from "~/ui/session";
 import { assessment, recordedCodes, useRecorded } from "./history";
 
@@ -98,6 +99,9 @@ function attempt(q: Question, choice: string, correct: boolean | null, title: st
     url: address(),
     subject: q.subject?.name,
     subjectSlug: q.subject?.slug,
+    excerpt: statementExcerpt(q.statementPreview, q.statement),
+    exam: examTitle(q.exam),
+    number: q.number,
   };
 }
 

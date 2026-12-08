@@ -58,7 +58,7 @@ test("a questão aberta do banco percorre a lista filtrada e volta a ela", async
   await expect(rows).toHaveCount(3);
 });
 
-test("a resposta registrada a partir da lista guarda o endereço sem o contexto", async ({
+test("a resposta registrada a partir da lista guarda a prova e o trecho sem o contexto", async ({
   page,
   site,
 }) => {
@@ -77,14 +77,19 @@ test("a resposta registrada a partir da lista guarda o endereço sem o contexto"
       open.onsuccess = () => resolve(open.result);
       open.onerror = () => reject(open.error);
     });
-    const all = await new Promise<{ value?: { url?: string } }[]>((resolve) => {
+    const all = await new Promise<{ value?: Record<string, unknown> }[]>((resolve) => {
       const request = db.transaction("records").objectStore("records").getAll();
       request.onsuccess = () => resolve(request.result);
     });
     db.close();
-    return all.map((record) => record.value?.url).filter(Boolean);
+    return all.map((record) => record.value ?? {}).filter((value) => value.url);
   });
 
-  expect(saved).toContain(`/questoes/${question}`);
-  expect(saved.join(" ")).not.toContain("lista");
+  expect(saved.map((value) => value.url)).toContain(`/questoes/${question}`);
+  expect(JSON.stringify(saved.map((value) => value.url))).not.toContain("lista");
+  expect(saved[0]).toMatchObject({
+    exam: "BL 2026",
+    number: 1,
+    excerpt: "Qual é a razão entre vinte e dez?",
+  });
 });

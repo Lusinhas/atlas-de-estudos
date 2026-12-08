@@ -633,7 +633,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/questions/record/](../../services/frontend/src/features/questions/record/)**
 
-- [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, restaura o registro salvo, executa a correção e grava o resultado e a marcação de revisão no caderno somente com sessão de estudante, sem o contexto `lista` no endereço salvo.
+- [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, restaura o registro salvo, executa a correção e grava no caderno o resultado, com o trecho do enunciado, a prova e o número da questão, e a marcação de revisão, só com sessão de estudante.
 - [feedback.tsx](../../services/frontend/src/features/questions/record/feedback.tsx) — Apresenta dentro da folha o resultado da correção com a marca de caneta, a escolha e o gabarito.
 - [history.ts](../../services/frontend/src/features/questions/record/history.ts) — Lê a tentativa já registrada no caderno do estudante conectado, informa quando ele está indisponível e converte a resposta salva em proposições e autoavaliação.
 - [index.ts](../../services/frontend/src/features/questions/record/index.ts) — Expõe o estado da tentativa, o retorno da correção e o formulário de autoavaliação.
@@ -879,7 +879,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/simulations/session/](../../services/frontend/src/features/simulations/session/)**
 
 - [index.ts](../../services/frontend/src/features/simulations/session/index.ts) — Expõe as operações de consulta e correção, o modelo da sessão e sua persistência.
-- [service.ts](../../services/frontend/src/features/simulations/session/service.ts) — Sorteia itens pela API, consulta seus detalhes e registra os resultados corrigidos no caderno.
+- [service.ts](../../services/frontend/src/features/simulations/session/service.ts) — Sorteia itens pela API, consulta e guarda na aba os detalhes de cada questão e registra os resultados corrigidos no caderno com o trecho do enunciado, a prova e o número.
 - [state.ts](../../services/frontend/src/features/simulations/session/state.ts) — Define o estado da prova e calcula a navegação entre itens e o relógio da sessão.
 - [storage.ts](../../services/frontend/src/features/simulations/session/storage.ts) — Persiste a sessão do simulado e a recupera após recarregar a página.
 
@@ -1391,7 +1391,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática e da oficina com o caminho a partir do segundo nível, a abertura `PageHeader` com linha de dados e ações e o link externo.
 - [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura, o sinal de tela estreita, os formatadores e os convites para entrar.
 - [media.ts](../../services/frontend/src/ui/practice/layout/media.ts) — Informa com `useSyncExternalStore` se a tela está abaixo de 960 px para mover as anotações para o lugar no celular.
-- [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos de dificuldade e formato e contagens, nomeia a prova por banca e ano e o caderno pelo rótulo ou pelo título, valida endereços externos e cria os endereços de cadernos e resumos de enunciados.
+- [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos de dificuldade e formato e contagens, nomeia a prova por banca e ano e o caderno pelo rótulo ou pelo título, valida endereços externos e cria os endereços de cadernos, os resumos de enunciados e o trecho de cerca de 120 caracteres que as respostas guardam no caderno.
 - [visitor.tsx](../../services/frontend/src/ui/practice/layout/visitor.tsx) — Oferece o link de entrada com retorno e o aviso “Entre para guardar seu progresso no caderno”, exibidos só a visitantes pelo atributo `data-session`.
 
 **[ui/practice/listing/](../../services/frontend/src/ui/practice/listing/)**

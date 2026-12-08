@@ -134,6 +134,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [booklet.test.ts](../../services/frontend/tests/practice/bank/booklet.test.ts) — Renderiza uma questão do caderno e uma da lista do banco e verifica a variante preservada, os links de questão anterior e seguinte, a volta à lista com a âncora da linha e a posição.
 - [filters.test.ts](../../services/frontend/tests/practice/bank/filters.test.ts) — Confere os filtros do banco na barra e em **Mais filtros**, a combinação de bancas, a contagem de **Mais filtros**, a ordem padrão ignorada, o encaminhamento da redação à oficina, as instituições e o ano das provas e a busca sozinha dos modelos.
+- [records.test.ts](../../services/frontend/tests/practice/bank/records.test.ts) — Confere o trecho do enunciado que a resposta guarda no caderno, tirado da prévia ou dos blocos de texto, em texto simples e com cerca de 120 caracteres.
 - [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada entre páginas e a questão que saiu da lista.
 
 #### [tests/practice/tasks/](../../services/frontend/tests/practice/tasks/)
