@@ -1,12 +1,16 @@
 import { useEffect, useState } from "react";
 import { Icon } from "~/ui/elements";
+import { useExit } from "~/ui/motion";
+import { useNotebook } from "./resume";
 
 interface Counts {
   due: number;
   mistakes: number;
 }
 
-const cards = [
+type Task = (typeof tasks)[number];
+
+const tasks = [
   [
     "due",
     "calendar",
@@ -24,59 +28,84 @@ const cards = [
 ] as const;
 
 export function Today() {
-  const [counts, setCounts] = useState<Counts | null>(null);
+  const counts = useNotebook(pending);
+  const late = useLate(300);
+  const shown = tasks.filter(([key]) => (counts?.[key] ?? 0) > 0);
+  const open = shown.length > 0 || (!counts && late);
+  const { ref, mounted, closing } = useExit<HTMLElement>(open);
 
-  useEffect(() => {
-    let active = true;
-
-    pending()
-      .then((value) => active && setCounts(value))
-      .catch(() => undefined);
-
-    return () => {
-      active = false;
-    };
-  }, []);
-
-  const shown = cards.filter(([key]) => (counts?.[key] ?? 0) > 0);
-
-  if (!shown.length) {
+  if (!mounted) {
     return null;
   }
 
   return (
-    <section className="today arrive" aria-labelledby="hoje-titulo">
-      <h2 id="hoje-titulo">Para hoje</h2>
-      <ul>
-        {shown.map(([key, icon, title, text, href]) => (
-          <li key={key}>
-            <a className="today-card" href={href}>
-              <Icon name={icon} size={20} />
-              <strong>{title}</strong>
-              <span className="today-count">{counts?.[key]}</span>
-              <small>{text}</small>
-            </a>
-          </li>
-        ))}
-      </ul>
+    <section
+      ref={ref}
+      className="sheet today arrive"
+      aria-labelledby="hoje-titulo"
+      aria-busy={!counts}
+      data-closing={closing || undefined}
+    >
+      <header className="sheet-head">
+        <h2 id="hoje-titulo">Para hoje</h2>
+      </header>
+      {counts && shown.length ? <Tasks shown={shown} counts={counts} /> : <Waiting />}
     </section>
   );
 }
 
-async function pending(): Promise<Counts> {
-  const { entries, listAttempts } = await import("~/features/notebook/local");
-  const [rows, attempts] = await Promise.all([entries(), listAttempts()]);
-  const live = rows.filter((row) => !row.deletedAt);
-  const answered = (id: string) =>
-    live.some((row) => row.collection === "answer" && row.recordId === id);
-  const steps = live
-    .filter((row) => row.collection === "setting" && Array.isArray(row.value.steps))
-    .flatMap((row) => row.value.steps as { id: string; due: string }[]);
+function Tasks({ shown, counts }: { shown: Task[]; counts: Counts }) {
+  return (
+    <ul className="today-list arrive">
+      {shown.map(([key, icon, title, text, href]) => (
+        <li key={key}>
+          <a className="row-link today-row" href={href} data-invert="">
+            <span className="home-tile" aria-hidden="true">
+              <Icon name={icon} size={20} />
+            </span>
+            <span className="today-copy">
+              <strong>{title}</strong>
+              <small>{text}</small>
+            </span>
+            <span className="today-count">{counts[key]}</span>
+            <Icon name="arrow" size={16} />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
-  return {
-    due: steps.filter(
-      (step) => Date.parse(step.due) <= Date.now() && !answered(step.id),
-    ).length,
-    mistakes: attempts.filter((attempt) => attempt.reason).length,
-  };
+function Waiting() {
+  return (
+    <div className="today-wait">
+      <p className="visually-hidden" role="status">
+        Carregando…
+      </p>
+      <span className="skeleton" aria-hidden="true" />
+      <span className="skeleton" aria-hidden="true" />
+    </div>
+  );
+}
+
+function useLate(delay: number) {
+  const [late, setLate] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setLate(true), delay);
+
+    return () => clearTimeout(timer);
+  }, [delay]);
+
+  return late;
+}
+
+async function pending(): Promise<Counts> {
+  try {
+    const { summary } = await import("~/features/notebook/local");
+
+    return await summary();
+  } catch {
+    return { due: 0, mistakes: 0 };
+  }
 }

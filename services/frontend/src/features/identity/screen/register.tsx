@@ -55,7 +55,7 @@ export function Register({ state, login, onRegistered }: RegisterProps) {
 
 function Closed({ login }: { login: string }) {
   return (
-    <IdentityPanel title="Cadastro fechado" back={login}>
+    <IdentityPanel title="Cadastro fechado">
       <Outcome login={login}>
         Novas contas não estão sendo aceitas no momento. Quem já tem conta pode entrar
         normalmente.

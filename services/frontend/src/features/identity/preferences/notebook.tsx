@@ -29,7 +29,7 @@ export function Notebook() {
         <SettingRow
           id="preferences-apagar-meu-caderno"
           tone="danger"
-          title="Apagar meu caderno"
+          title="Apagar todos os dados do caderno"
           description="Remove todas as anotações, os registros de estudo, as respostas e o progresso guardados na sua conta. Esta ação não pode ser desfeita."
         >
           <Erase erased={() => setNotice("Seu caderno foi apagado.")} />

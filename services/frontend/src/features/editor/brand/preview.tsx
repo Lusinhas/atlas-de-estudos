@@ -27,14 +27,18 @@ export function Preview({ draft }: { draft: Draft }) {
     >
       <div className="brand-preview">
         <Sample caption="Barra superior" kind="bar">
-          <span className="brand">
-            {mark(28)}
-            <span className="brand-name">{short}</span>
+          <span className="brand-sample-bar">
+            <span className="brand">
+              {mark(28)}
+              <span className="brand-name">{short}</span>
+            </span>
           </span>
         </Sample>
         <Sample caption="Aba do navegador" kind="tab">
-          {mark(16)}
-          <span className="brand-sample-title">{tab}</span>
+          <span className="brand-sample-tab">
+            {mark(16)}
+            <span className="brand-sample-title">{tab}</span>
+          </span>
         </Sample>
         <Sample caption="Tela inicial do celular" kind="app">
           {mark(48)}

@@ -1,6 +1,8 @@
 import { expect, test } from "@playwright/test";
 import { lesson } from "~/platform/fixtures";
 
+const empty = "Nenhum conjunto neste aparelho";
+
 test("o leitor carrega os módulos em uma nova aba sem conexão", async ({
   context,
   page,
@@ -54,7 +56,7 @@ test("o exemplo do leitor sem rede conserva a janela e abre a resolução", asyn
   const reading = await request.get("/api/lessons/matematica/unidades");
   const packet = { lesson: await reading.json(), questions: [] };
   await page.goto("/caderno/sem-rede");
-  await expect(page.getByText("Você ainda não baixou um conjunto.")).toBeVisible();
+  await expect(page.getByRole("heading", { name: empty })).toBeVisible();
 
   await page.evaluate(
     async ({ id, value }) => {

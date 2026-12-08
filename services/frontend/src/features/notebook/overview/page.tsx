@@ -1,8 +1,8 @@
-import { type RefObject, useRef, useState } from "react";
-import { Collection } from "~/features/notebook/collection";
+import { type RefObject, useMemo, useRef, useState } from "react";
+import { Collection, distinct } from "~/features/notebook/collection";
 import { Box, Frame } from "~/features/notebook/layout";
-import { snapshot } from "~/features/notebook/local";
-import { Fold, Notice, useLoad, useTask } from "~/features/notebook/shared";
+import { snapshot, useRecords } from "~/features/notebook/local";
+import { Fold, Notice, useTask } from "~/features/notebook/shared";
 import { Icon, Toast } from "~/ui/elements";
 import { Compose } from "./compose";
 import { EmptyBook } from "./empty";
@@ -15,10 +15,8 @@ export function Book({ manual }: { manual: boolean }) {
   const toggle = useRef<HTMLButtonElement>(null);
   const [composing, setComposing] = useState(false);
   const task = useTask();
-  const { value, error } = useLoad<Snapshot | null>(snapshot, null);
-  const records = (value?.rows ?? []).filter(
-    (entry) => !entry.deletedAt && entry.collection !== "setting",
-  );
+  const { value, error } = useRecords<Snapshot | null>(snapshot, null);
+  const records = useMemo(() => distinct(value?.rows ?? []), [value]);
 
   function finish() {
     setComposing(false);
@@ -48,7 +46,7 @@ export function Book({ manual }: { manual: boolean }) {
             key={value?.owner}
             empty={<EmptyBook />}
             heading={heading}
-            rows={records}
+            items={records}
             owner={value?.owner ?? ""}
             manual={manual}
           />

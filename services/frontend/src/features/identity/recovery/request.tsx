@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { Action, Email } from "~/features/identity/controls";
+import { titles } from "~/features/identity/layout/route";
+import { IdentityPanel } from "~/features/identity/layout/status";
 import { IdentityError, submit } from "~/features/identity/session";
 import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verification";
 import { useSite } from "~/ui/brand";
@@ -11,13 +13,11 @@ interface RecoverProps {
   login: string;
 }
 
-export function Recover({ available, login }: RecoverProps) {
-  const [result, setResult] = useState<"sent" | "unavailable">();
-  const { shortName } = useSite();
+type Result = "sent" | "unavailable";
 
-  if (!available || result === "unavailable") {
-    return <RecoveryUnavailable login={login} />;
-  }
+export function Recover({ available, login }: RecoverProps) {
+  const [result, setResult] = useState<Result>();
+  const unavailable = !available || result === "unavailable";
 
   async function send(form: FormData, signal: AbortSignal) {
     try {
@@ -36,7 +36,26 @@ export function Recover({ available, login }: RecoverProps) {
     }
   }
 
-  return result === "sent" ? (
+  return (
+    <IdentityPanel title={titles.recuperar} back={unavailable ? undefined : login}>
+      {unavailable ? (
+        <RecoveryUnavailable login={login} />
+      ) : (
+        <Request sent={result === "sent"} send={send} />
+      )}
+    </IdentityPanel>
+  );
+}
+
+interface RequestProps {
+  sent: boolean;
+  send: (form: FormData, signal: AbortSignal) => Promise<void>;
+}
+
+function Request({ sent, send }: RequestProps) {
+  const { shortName } = useSite();
+
+  return sent ? (
     <RecoveryStatus heading="Confira sua caixa de entrada" tone="success">
       Se houver uma conta com esse e-mail, você receberá um link para criar uma nova
       senha.

@@ -30,6 +30,16 @@
   margin-top: var(--space-1);
 }
 
+.nb-outcome strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.nb-outcome .icon {
+  flex: none;
+  color: var(--text-faint);
+}
+
 .nb-edit > .icon {
   transition: rotate var(--duration-base) var(--ease-snap);
 }

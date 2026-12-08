@@ -1,20 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { Box, Frame } from "~/features/notebook/layout";
-import { type Attempt, listAttempts } from "~/features/notebook/local";
-import {
-  Notice,
-  Pending,
-  reasonKey,
-  useLoad,
-  useTask,
-} from "~/features/notebook/shared";
+import { type Attempt, listAttempts, useRecords } from "~/features/notebook/local";
+import { Notice, Pending, reasonKey, useTask } from "~/features/notebook/shared";
 import { ButtonLink, Icon, Toast } from "~/ui/elements";
 import { useLeaving } from "~/ui/interaction";
 import { Mistake } from "./mistake";
 import { Causes } from "./reasons";
 
 export function Errors() {
-  const { value, error } = useLoad<Attempt[] | null>(listAttempts, null);
+  const { value, error } = useRecords<Attempt[] | null>(listAttempts, null);
   const [chosen, setCause] = useState("");
   const marked = value?.filter((row) => row.reason) ?? [];
   const of = (row: Attempt) => reasonKey(row.reason ?? "");

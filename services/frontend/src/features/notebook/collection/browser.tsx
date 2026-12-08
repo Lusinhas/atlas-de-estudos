@@ -1,30 +1,30 @@
 import { type ReactNode, type RefObject, useEffect, useMemo, useState } from "react";
-import type { Entry } from "~/features/notebook/database";
 import { Filters, useFilterUrl } from "~/features/notebook/filters";
 import { fold } from "~/features/notebook/highlight";
+import { collections } from "~/features/notebook/labels";
 import { Confirm } from "~/features/notebook/shared";
 import { useLeaving } from "~/ui/interaction";
 import { useAnimatedSize } from "~/ui/motion";
-import { arrange, belongs, collections, identity, type RecordItem } from "./model";
+import { arrange, belongs, identity, type RecordItem } from "./model";
 import { useRemoval } from "./removal";
 import { Row } from "./row";
 
 type Props = {
-  rows: Entry[];
+  items: RecordItem[];
   owner: string;
   manual: boolean;
   empty: ReactNode;
   heading: RefObject<HTMLHeadingElement | null>;
 };
 
-export function Collection({ rows, owner, manual, empty, heading }: Props) {
+export function Collection({ items, owner, manual, empty, heading }: Props) {
   const filter = useFilterUrl(manual);
   const [ready, setReady] = useState(false);
   const removal = useRemoval(owner);
   const { request, leaving, task } = removal;
   const records = useMemo(
-    () => arrange(rows, [request, leaving]),
-    [rows, request, leaving],
+    () => arrange(items, [request, leaving]),
+    [items, request, leaving],
   );
   const term = fold(filter.query);
   const shown = records.filter(

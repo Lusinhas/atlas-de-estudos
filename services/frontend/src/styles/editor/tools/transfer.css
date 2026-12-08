@@ -22,8 +22,8 @@
 
 .editor-drop[data-over] {
   border-style: solid;
-  border-color: var(--accent);
-  background: var(--accent-surface);
+  border-color: var(--text-soft);
+  background: var(--overlay);
 }
 
 .editor-drop:has(input:focus-visible) {

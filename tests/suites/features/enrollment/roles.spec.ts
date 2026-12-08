@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { enterTeam } from "~/features/entry/team/session";
 import { closeBrowser, fixture } from "~/platform/hosting";
 import { signInManager } from "./manager";
 
@@ -64,6 +65,36 @@ test("o editor criado pela administração entra no painel com a sessão de estu
     await expect(menu.locator('a[href="/admin/estudantes"]')).toHaveCount(0);
     await expect(menu.locator('a[href="/admin/secoes"]')).toHaveCount(0);
     await expect(menu.locator('a[href="/admin/auditoria"]')).toHaveCount(0);
+  } finally {
+    await closeBrowser(page, site);
+  }
+});
+
+test("no celular, a situação de cada conta cabe no cartão", async ({ page }, {
+  project,
+}) => {
+  test.skip(project.name !== "celular", "As contas viram cartões só no celular.");
+  const site = await fixture(0, false, false);
+
+  try {
+    const db = await site.host.getD1Database("DB", "atlas-backend");
+    await db
+      .prepare(`INSERT INTO student_users (id,email,password_hash,email_verified)
+        VALUES (?,?,'x',0)`)
+      .bind(crypto.randomUUID(), `${crypto.randomUUID()}@example.test`)
+      .run();
+    await enterTeam(page, site);
+    await page.setViewportSize({ width: 320, height: 640 });
+    await page.goto(`${site.origin}/admin/estudantes`);
+    const state = page.locator('td[data-label="Situação"] .editor-state').first();
+    await expect(state).toHaveText("Verificação pendente");
+
+    const [mark, cell] = await Promise.all([
+      state.boundingBox(),
+      state.locator("xpath=..").boundingBox(),
+    ]);
+    const edge = (box: typeof cell) => (box?.x ?? 0) + (box?.width ?? 0);
+    expect(edge(mark)).toBeLessThanOrEqual(edge(cell) + 0.5);
   } finally {
     await closeBrowser(page, site);
   }

@@ -100,7 +100,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/editor/tables/index.ts) — Reúne a caixa das tabelas, as células e os estados das listas editoriais.
 - [table.css](../../services/frontend/src/styles/editor/tables/table.css) — Envolve as tabelas editoriais numa caixa com borda, rolagem lateral e sombra de repouso, com o cabeçalho numa linha, fios entre as linhas e o foco do link na linha inteira. No celular, cada linha vira um cartão em grade com o rótulo de cada célula.
 - [cells.css](../../services/frontend/src/styles/editor/tables/cells.css) — Desenha a célula do registro com miniatura ou ícone, título em até duas linhas e link que cobre a linha, os atalhos e as ações acima desse link, o travessão dos valores ausentes, o sinal **Editar**, um botão discreto que ignora o ponteiro e ganha o fundo de passagem quando o ponteiro está sobre a linha, e os identificadores com reticências, e reorganiza as ações no celular.
-- [states.css](../../services/frontend/src/styles/editor/tables/states.css) — Dispõe o conteúdo das páginas editoriais em grade, com `--gap-box` entre as caixas e o mesmo espaço acima e abaixo do fio entre duas seções, e define a situação neutra com ícone discreto, vermelha só na conta desativada, a ação do histórico em texto, a contagem no título das caixas, a paginação centralizada, as abas da questão, o cadastro rápido entre fios e a barra de filtros sem margem.
+- [states.css](../../services/frontend/src/styles/editor/tables/states.css) — Dispõe o conteúdo das páginas editoriais em grade, com `--gap-box` entre as caixas e o mesmo espaço acima e abaixo do fio entre duas seções, e define a situação neutra com ícone discreto, vermelha só na conta desativada, a ação do histórico em texto, a contagem no título das caixas, a paginação centralizada, as abas da questão, o cadastro rápido entre fios e a barra de filtros sem margem. Nos cartões das tabelas no celular, a situação quebra a linha dentro da própria coluna.
 
 ### [editor/form/](../../services/frontend/src/styles/editor/form/)
 
@@ -115,13 +115,13 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/editor/icons/index.ts) — Carrega a grade de opções do seletor de ícone, o painel da imagem própria e a página **Identidade do site** depois dos formulários.
 - [picker.css](../../services/frontend/src/styles/editor/icons/picker.css) — Faz o seletor ocupar a largura do formulário e organiza as opções numa grade rebaixada que quebra as linhas no celular, com alvos de 44 px, passagem do ponteiro, pressão, contorno de foco na opção inteira e a escolhida com as cores de seleção e o nome em negrito, inclusive nas cores forçadas.
 - [upload.css](../../services/frontend/src/styles/editor/icons/upload.css) — Apresenta o envio da imagem própria numa caixa com sombra de repouso, a prévia emoldurada ao lado dos campos e a entrada animada, empilhada no celular.
-- [brand.css](../../services/frontend/src/styles/editor/icons/brand.css) — Faz os campos de nome ocuparem a linha até a medida de leitura, também no celular, põe o ícone atual num ladrilho rebaixado ao lado de **Escolher imagem**, que recebe o contorno de foco do campo de arquivo oculto, e da situação do ícone, e organiza a prévia em três amostras (barra superior, aba do navegador e tela inicial do celular) que cortam nomes longos com reticências, ganham borda e sombra sob o ponteiro e empilham no celular.
+- [brand.css](../../services/frontend/src/styles/editor/icons/brand.css) — Faz os campos de nome ocuparem a linha até a medida de leitura, também no celular, põe o ícone atual num ladrilho rebaixado ao lado de **Escolher imagem**, que recebe o contorno de foco do campo de arquivo oculto, e da situação do ícone, e organiza a prévia em três quadros rebaixados da mesma altura (a faixa da barra superior, a aba presa ao pé do quadro e a tela inicial do celular), com as legendas na mesma linha, que cortam nomes longos com reticências, ganham borda e sombra sob o ponteiro e empilham no celular. Enquanto a regra compartilhada não chega, mantém sem borda nem fundo o botão discreto indisponível do rodapé.
 
 ### [editor/tools/](../../services/frontend/src/styles/editor/tools/)
 
 - [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne a **Visão geral**, a importação e exportação e as pistas.
 - [overview.css](../../services/frontend/src/styles/editor/tools/overview.css) — Ancora o menu **Criar registro** ao botão do cabeçalho, destaca a contagem de registros por coleção e desenha a lista da família do registro com a contagem de cada item. No celular, compacta as linhas da **Visão geral** com a ação alinhada à direita e abre o menu a partir da esquerda.
-- [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Desenha a área de soltar o pacote, tracejada sobre o fundo rebaixado, com o ladrilho do ícone, o texto, os formatos e o botão empilhados e centralizados, que realça a borda sob o ponteiro e no foco, ganha borda e fundo de destaque com transição enquanto um arquivo passa por cima e fica com borda contínua depois da escolha, o formulário de importação na largura da caixa, o progresso, o recibo neutro sobre fundo rebaixado com as categorias provisórias e a lista numerada dos volumes de exportação, que abre com transição sob um fio dentro da caixa.
+- [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Desenha a área de soltar o pacote, tracejada sobre o fundo rebaixado, com o ladrilho do ícone, o texto, os formatos e o botão empilhados e centralizados, que realça a borda sob o ponteiro e no foco, ganha borda contínua em tinta suave e o fundo de sobreposição, sem azul, com transição enquanto um arquivo passa por cima e fica com borda contínua depois da escolha, o formulário de importação na largura da caixa, o progresso, o recibo neutro sobre fundo rebaixado com as categorias provisórias e a lista numerada dos volumes de exportação, que abre com transição sob um fio dentro da caixa.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Apresenta as pistas numeradas, recuadas dentro da caixa, com a etiqueta neutra do número, o enunciado de referência com rolagem própria no computador e o aviso animado da versão atual.
 
 ## [home/](../../services/frontend/src/styles/home/)
@@ -131,8 +131,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
 - [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, **Para hoje**, a coluna das dúvidas e o painel das perguntas frequentes.
-- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Ajusta a caixa **Continuar estudando** às linhas navegáveis, com o ícone do tipo alinhado à primeira linha, o título cortado em uma linha e o tipo do registro, e desenha o esqueleto da leitura.
-- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** em cartões com ícone neutro, título, contagem numa etiqueta neutra e uma linha de apoio, que se erguem ao passar o ponteiro.
+- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Ajusta a caixa **Continuar estudando** às linhas navegáveis de 60 px, com o ladrilho neutro `.home-tile` de 36 px, que **Para hoje** também usa, o título cortado em uma linha e o tipo do registro, e desenha o esqueleto da leitura.
+- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** numa caixa com linhas navegáveis, como a lista de caminhos: o ladrilho `.home-tile` de **Continuar estudando** com o ícone, o nome e a frase lado a lado, empilhados abaixo de 860 px, a contagem numa etiqueta neutra e a seta; define o esqueleto da espera e o esmaecimento da saída quando nada fica pendente.
 - [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Recorta a caixa Sobre o Atlas para que as linhas das perguntas respeitem os cantos.
 - [items.css](../../services/frontend/src/styles/home/about/items.css) — Separa as perguntas frequentes por fios, em linhas de 60 px com ícone discreto, que passa a `--text-soft` ao abrir, seta giratória e resposta recuada sob o texto da pergunta, com cada link da resposta numa linha só.
 
@@ -190,13 +190,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura e as caixas.
 - [box.css](../../services/frontend/src/styles/notebook/layout/box.css) — Recorta as caixas do caderno, separa as linhas por 1 px e define as linhas de espera, notas e avisos.
-- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara a cor da caneta, afasta o aviso da sincronização das caixas, deixa o espaço entre as seções de configuração só com o fio compartilhado e estende a ação principal no celular.
+- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Afasta o aviso da sincronização das caixas, deixa o espaço entre as seções de configuração só com o fio compartilhado e estende a ação principal no celular.
 
 ### [notebook/marks/](../../services/frontend/src/styles/notebook/marks/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o marca-texto e a caneta vermelha.
+- [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o marca-texto.
 - [highlight.css](../../services/frontend/src/styles/notebook/marks/highlight.css) — Pinta em marca-texto os trechos encontrados e faz piscar a linha alterada em outro aparelho.
-- [pen.css](../../services/frontend/src/styles/notebook/marks/pen.css) — Marca em caneta vermelha a resposta riscada e o motivo sublinhado.
 
 ### [notebook/offline/](../../services/frontend/src/styles/notebook/offline/)
 
@@ -209,7 +208,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega a escrita da anotação e o estado inicial do caderno.
 - [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Estiliza a faixa de escrita no topo dos registros e o giro do ícone de Nova anotação.
-- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Desenha Comece seu caderno com caminhos em linhas de ícone monocromático e o esqueleto de mesma altura enquanto os registros abrem.
+- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Esconde o estado vazio Comece seu caderno enquanto os registros abrem, com o esqueleto do ladrilho, do título e da frase por cima e na mesma altura, e o revela com esmaecimento.
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 
@@ -217,7 +216,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
 - [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Emoldura os capítulos com a barra de título e formata passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
 - [examples.css](../../services/frontend/src/styles/notebook/reader/examples.css) — Aplica às janelas de exemplos do leitor sem rede o tamanho de leitura e a barra expansível da resolução que o leitor online reserva à sua página.
-- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura sem recortar a faixa de título, espaça capítulos e questões, define o aviso de indisponibilidade e, nas aulas baixadas, a lista de linhas navegáveis com o título e o tamanho e o estado vazio sem recuo extra.
+- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura na mesma medida da barra, com o conteúdo alinhado à marca, espaça capítulos e questões, define o aviso de indisponibilidade sem recuo próprio e, nas aulas baixadas, as linhas navegáveis com o título e o tamanho dentro da caixa **Neste aparelho**, e deixa a ação do estado vazio quebrar a linha em vez de passar da caixa no celular.
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 
@@ -231,7 +230,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/review/index.ts) — Carrega o filtro por causa, as questões classificadas e a edição da classificação.
 - [classify.css](../../services/frontend/src/styles/notebook/review/classify.css) — Alinha o motivo e as ações da classificação numa faixa rebaixada abaixo das ações da questão.
-- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com as linhas de metadados, o título, Praticar de novo e o botão de edição aberto.
+- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com as linhas de metadados, o título, os valores de **Sua resposta** e **Motivo** em `--text` com o × em tom discreto, Praticar de novo e o botão de edição aberto.
 - [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Põe numa faixa rebaixada as causas como etiquetas de seleção compartilhadas com contagem, na altura dos controles, e a escolhida em cinza suave.
 
 ## [practice/](../../services/frontend/src/styles/practice/)

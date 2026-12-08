@@ -28,7 +28,7 @@ export function DropZone({ files, pending, choose }: ZoneProps) {
       onDrop={() => setOver(false)}
     >
       <span className="empty-tile" aria-hidden="true">
-        <Icon name={chosen ? "externalFile" : "upload"} size={20} />
+        <Icon name={chosen ? "license" : "upload"} size={20} />
       </span>
       <strong className="editor-drop-title">{title(files, over)}</strong>
       <span className="meta">

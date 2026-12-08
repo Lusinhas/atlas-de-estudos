@@ -1,13 +1,18 @@
 import type { Entry } from "~/features/notebook/database";
 import { Frame } from "~/features/notebook/layout";
-import { dueSteps, entries, live, reviewPlans } from "~/features/notebook/local";
-import { useLoad } from "~/features/notebook/shared";
+import {
+  dueSteps,
+  entries,
+  live,
+  reviewPlans,
+  useRecords,
+} from "~/features/notebook/local";
 import { Icon } from "~/ui/elements";
 import { Plans } from "./plans";
 import { Session } from "./session";
 
 export function Calendar() {
-  const { value, error } = useLoad<Entry[] | null>(entries, null);
+  const { value, error } = useRecords<Entry[] | null>(entries, null);
   const rows = live(value ?? []);
   const plans = reviewPlans(rows);
   const due = dueSteps(rows);

@@ -56,8 +56,11 @@ export function Exports({ token }: { token: string }) {
         >
           <Icon name="download" size={16} />
           <span className="swap">
-            <span data-hidden={action.pending || undefined}>
-              {expanded ? "Ocultar volumes" : "Preparar exportação"}
+            <span data-hidden={action.pending || expanded || undefined}>
+              Preparar exportação
+            </span>
+            <span data-hidden={action.pending || !expanded || undefined}>
+              Ocultar volumes
             </span>
             <span data-hidden={action.pending ? undefined : ""}>Preparando…</span>
           </span>

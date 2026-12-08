@@ -81,11 +81,30 @@ async function content(state: EditorState, url: URL, api: Api) {
       page: url.searchParams.get("pagina") ?? "1",
       search: audit ? searchHistory(term) : term,
     });
+    const page = read(api, `/api/admin/${resource}?${query}`);
 
-    return read(api, `/api/admin/${resource}?${query}`);
+    return resource === "questions" ? withBoards(page, api) : page;
   }
 
   return record(state, resource, url, api);
+}
+
+async function withBoards(page: Promise<Partial<EditorState>>, api: Api) {
+  const [list, boards] = await Promise.all([page, institutions(api)]);
+  const items = list.items?.map((item) => ({
+    ...item,
+    institution: boards.get(String(item.institutionSlug)),
+  }));
+
+  return { ...list, items };
+}
+
+async function institutions(api: Api) {
+  const path = "/api/admin/institutions?pageSize=100";
+  const list = await read(api, path).catch(() => ({}));
+  const boards: Row[] = list.items ?? [];
+
+  return new Map(boards.map((board) => [String(board.slug), board]));
 }
 
 async function record(state: EditorState, resource: string, url: URL, api: Api) {

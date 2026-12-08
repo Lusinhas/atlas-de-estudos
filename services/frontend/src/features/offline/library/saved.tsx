@@ -3,6 +3,7 @@ import { Notice } from "~/features/notebook/shared";
 import { type Item, readerUrl, removePacket } from "~/features/offline";
 import { Icon } from "~/ui/elements";
 import { useLeaving } from "~/ui/interaction";
+import { EmptyState } from "~/ui/page";
 import { type Downloads, size } from "./state";
 
 export function Saved({ downloads }: { downloads: Downloads }) {
@@ -25,7 +26,9 @@ export function Saved({ downloads }: { downloads: Downloads }) {
         </p>
       )}
       {saved.value?.length === 0 && (
-        <p className="nb-note">Você ainda não baixou um conjunto.</p>
+        <EmptyState icon="devices" title="Nenhum conjunto neste aparelho">
+          Os conjuntos que você baixar aparecem aqui e abrem mesmo sem conexão.
+        </EmptyState>
       )}
       {rows.entries.length > 0 && (
         <ul className="nb-rows" ref={rows.list}>

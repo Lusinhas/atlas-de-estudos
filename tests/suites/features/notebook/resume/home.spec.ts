@@ -1,0 +1,87 @@
+import { expect, test } from "@playwright/test";
+import { enter, notebookSite, seed, student } from "~/features/notebook/account/site";
+import { activity, freshPage, lesson, pushed, title } from "./records";
+
+test.describe.configure({ timeout: 90_000 });
+
+test("um navegador novo espera o caderno da conta antes de listar os estudos", async ({
+  page,
+  context,
+  browser,
+}) => {
+  const site = await notebookSite();
+
+  try {
+    const { token } = await student(site);
+    await enter(context, site, token);
+    await pushed(page, site);
+    const { other, fresh, release } = await freshPage(browser, page, context);
+
+    try {
+      await fresh.goto(site.origin);
+      const resume = fresh.getByRole("region", { name: "Continuar estudando" });
+      const today = fresh.getByRole("region", { name: "Para hoje" });
+
+      await expect(resume).toHaveAttribute("aria-busy", "true");
+      await expect(resume.getByText("Nenhum estudo recente")).toHaveCount(0);
+      await expect(today).toHaveAttribute("aria-busy", "true");
+      await expect(today.getByRole("status")).toHaveText("Carregando…");
+      await expect(today.getByRole("link")).toHaveCount(0);
+
+      release();
+      await expect(resume).toHaveAttribute("aria-busy", "false");
+      await expect(today).toHaveAttribute("aria-busy", "false");
+      await expect(resume.getByRole("link", { name: title })).toHaveAttribute(
+        "href",
+        lesson.value.href,
+      );
+      await expect(resume.getByRole("link").filter({ hasText: title })).toHaveCount(1);
+      await expect(resume.getByRole("link")).toHaveCount(2);
+      await expect(resume.locator(".home-tile")).toHaveCount(2);
+      await expect(today.getByRole("link")).toContainText("Erros para revisar");
+    } finally {
+      await other.close();
+    }
+  } finally {
+    await site.close();
+  }
+});
+
+test("a aula concluída também no treino ocupa uma linha do caderno", async ({
+  page,
+  context,
+}) => {
+  const site = await notebookSite();
+
+  try {
+    const { token } = await student(site);
+    await enter(context, site, token);
+    await page.goto(`${site.origin}/caderno`);
+    await seed(page, [lesson, activity]);
+    await page.reload();
+
+    const records = page.getByRole("region", { name: "Seus registros" });
+    const row = records.getByRole("article").filter({ hasText: title });
+    await expect(row).toHaveCount(1);
+    await expect(row.getByRole("link", { name: /^Abrir conteúdo/u })).toHaveAttribute(
+      "href",
+      lesson.value.href,
+    );
+    await expect(records.locator(".sheet-head")).toContainText("1 registro");
+
+    await row.getByRole("button", { name: "Remover registro" }).click();
+    const confirmation = page.getByRole("alertdialog");
+    await confirmation.getByRole("button", { name: "Remover registro" }).click();
+    await expect(
+      page.getByRole("heading", { name: "Comece seu caderno" }),
+    ).toBeVisible();
+
+    await page.reload();
+    await expect(
+      page.getByRole("heading", { name: "Comece seu caderno" }),
+    ).toBeVisible();
+    await expect(records.getByRole("article")).toHaveCount(0);
+  } finally {
+    await site.close();
+  }
+});

@@ -63,10 +63,7 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await page.goto(`${site.origin}/?conta=verificar`);
     await expect(step).toHaveCSS("animation-name", "none");
     const card = page.getByRole("main");
-    await expect(card.locator("a.identity-back")).toHaveAttribute(
-      "href",
-      "/?conta=entrar",
-    );
+    await expect(card.locator("a.identity-back")).toHaveCount(0);
     const guide = card.getByRole("region", { name: "Como confirmar" });
     await expect(guide.getByRole("listitem")).toHaveCount(3);
     const login = card
