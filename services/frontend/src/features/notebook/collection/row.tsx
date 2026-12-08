@@ -85,8 +85,8 @@ function Meta({ item }: { item: RecordItem }) {
         <time dateTime={item.entry.updatedAt}>{date.toLocaleDateString("pt-BR")}</time>
       )}
       {item.marks.map(([label, tone]) => (
-        <span className={`tag ${tone}`} key={label}>
-          {label}
+        <span key={label}>
+          <span className={`tag ${tone}`}>{label}</span>
         </span>
       ))}
     </p>

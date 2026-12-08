@@ -1,8 +1,7 @@
 .nb-mistake {
   display: grid;
   gap: var(--space-2);
-  padding: var(--space-4) var(--pad-box) var(--space-4)
-    calc(var(--pad-box) + var(--space-1));
+  padding: var(--space-4) var(--pad-box);
 }
 
 .nb-mistake > h3 {
@@ -26,15 +25,6 @@
   text-decoration-color: currentColor;
 }
 
-.nb-correction {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--space-1) var(--space-5);
-  color: var(--text-soft);
-  font: var(--size-small) / 1.5 var(--font-ui);
-}
-
 .nb-mistake > .actions {
   gap: var(--space-2);
   margin-top: var(--space-1);
@@ -54,10 +44,6 @@
 }
 
 @media (max-width: 720px) {
-  .nb-mistake {
-    padding: var(--space-4) var(--space-4) var(--space-4) var(--space-5);
-  }
-
   .nb-mistake > .actions > :first-child {
     flex: 1 1 100%;
   }

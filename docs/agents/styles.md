@@ -252,7 +252,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/review/index.ts) — Carrega o filtro por causa, as questões classificadas e a edição da classificação.
 - [classify.css](../../services/frontend/src/styles/notebook/review/classify.css) — Alinha o motivo e as ações da classificação numa faixa rebaixada abaixo das ações da questão.
-- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com dados, título, correção, Praticar de novo e o botão de edição aberto.
+- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com as linhas de metadados, o título, Praticar de novo e o botão de edição aberto.
 - [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Mostra as causas como filtros com contagem e barra neutra de proporção e a escolhida em cinza suave.
 
 ## [practice/](../../services/frontend/src/styles/practice/)

@@ -411,7 +411,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão da conta, separa as etapas vencidas e põe Começar revisão de hoje no cabeçalho, seguida de Para hoje e do calendário.
 - [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o calendário com um grupo numerado por habilidade e as etapas em linha do tempo, com a fila manual e o caderno de erros no rodapé da caixa.
 - [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou informa a próxima retomada.
-- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação, data e etiqueta, e torna a linha inteira o acesso à questão disponível.
+- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação e a linha de metadados com data e etiqueta, e torna a linha inteira o acesso à questão disponível.
 
 **[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
 
@@ -419,7 +419,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros.
 - [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, áreas, ícones, etiquetas e o resumo de cada linha e prepara o texto pesquisável.
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava a remoção no caderno da conta.
-- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com tipo, data, estados e texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio e a linha alterada em outro aparelho pisca ao chegar.
+- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com tipo, data e estados na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio e a linha alterada em outro aparelho pisca ao chegar.
 
 **[features/notebook/database/](../../services/frontend/src/features/notebook/database/)**
 
@@ -490,7 +490,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe a tela do caderno de erros.
-- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a resposta riscada e o motivo em caneta vermelha, Praticar de novo e a edição da classificação.
+- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a matéria e a data, a resposta riscada e o motivo em caneta vermelha em linhas de metadados, Praticar de novo e a edição da classificação.
 - [practice.tsx](../../services/frontend/src/features/notebook/review/practice.tsx) — Procura outra questão do assunto, leva o foco à questão encontrada e agenda a revisão espaçada.
 - [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Filtra as questões por causa com contagens e barras e oferece a edição ou a remoção da classificação.
 
@@ -567,7 +567,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
 - [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Carrega o pacote pelo identificador e prepara endereços locais para as imagens.
-- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, a faixa de título da aula, os capítulos, as questões ou o estado de indisponibilidade.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 

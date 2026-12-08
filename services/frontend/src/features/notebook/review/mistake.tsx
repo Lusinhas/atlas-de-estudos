@@ -73,7 +73,7 @@ function Correction({ attempt }: { attempt: Attempt }) {
   const reason = reasons[reasonKey(attempt.reason ?? "")] ?? attempt.reason;
 
   return (
-    <p className="nb-correction">
+    <p className="meta">
       {attempt.choice && attempt.correct === false && (
         <span>
           Sua resposta <s className="nb-pen">{attempt.choice.toUpperCase()}</s>

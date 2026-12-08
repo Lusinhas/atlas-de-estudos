@@ -27,7 +27,9 @@ export function Stage({ step, index, done }: Props) {
         <p className="nb-step-title">{step.title}</p>
         <p className="meta">
           <time dateTime={step.due}>{day(step.due)}</time>
-          <span className={`tag ${tone}`}>{label}</span>
+          <span>
+            <span className={`tag ${tone}`}>{label}</span>
+          </span>
           {done && <span>Primeira tentativa em {day(first)}</span>}
         </p>
       </div>
