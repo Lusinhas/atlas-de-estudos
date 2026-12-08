@@ -30,7 +30,7 @@ export function Verify({ login, required }: VerifyProps) {
   return (
     <IdentityPanel
       title={done ? "E-mail confirmado" : "Verificar e-mail"}
-      back={done ? undefined : login}
+      back={token ? login : undefined}
       step={step}
     >
       {done ? (

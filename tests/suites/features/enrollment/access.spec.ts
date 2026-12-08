@@ -34,8 +34,9 @@ test.describe("retorno ao acervo protegido", () => {
     const closed = page.getByRole("dialog", { name: "Cadastro fechado" });
     await expect(closed).toBeVisible();
     await expect(page.getByRole("button", { name: "Criar conta" })).toHaveCount(0);
+    await expect(closed.locator("a.identity-back")).toHaveCount(0);
     await expect(
-      closed.getByRole("link", { name: "Voltar para o login" }),
+      closed.getByRole("link", { name: "Entrar", exact: true }),
     ).toHaveAttribute("href", "/?acesso=entrar");
     const path = `/questoes/${question}?caderno=${exam}`;
     await page.goto(`${site.origin + path}&busca=anotacao`);
@@ -180,8 +181,8 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
     await page.goto(`${origin}/?conta=recuperar`);
     const back = page
       .getByRole("dialog", { name: "Recuperar senha" })
-      .locator("a.identity-back");
-    await expect(back).toHaveClass(/\bidentity-back\b/);
+      .getByRole("link", { name: "Voltar para o login" });
+    await expect(back).toHaveCount(1);
     await back.click();
     await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
     await expect(page.getByRole("dialog", { name: "Entrar no Atlas" })).toBeVisible();

@@ -78,7 +78,11 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     const response = await factors;
     expect(response.status()).toBe(200);
     expect(await response.json()).toEqual({ totp: false, passkeys: [] });
-    await expect(page.getByText(/ainda não cadastrou um segundo método/)).toBeVisible();
+    await expect(
+      page
+        .getByRole("region", { name: "Verificação em duas etapas" })
+        .getByText("Desativada", { exact: true }),
+    ).toBeVisible();
 
     const cookie = await sessionCookie(page);
     expect(cookie).toMatchObject({

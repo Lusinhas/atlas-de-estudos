@@ -196,15 +196,28 @@ function useFirstField(
   useEffect(() => {
     const node = dialog.current;
 
-    if (!node?.open || !step || !state) {
+    if (!node?.open || !step || !state || focusFirst(node)) {
       return;
     }
 
-    const field = node.querySelector<HTMLElement>(
-      ".identity-content input:not([type='hidden'], [type='checkbox'])",
-    );
-    (field ?? node.querySelector<HTMLElement>("#access-title"))?.focus({
-      preventScroll: true,
+    const arrival = new MutationObserver(() => {
+      if (focusFirst(node)) {
+        arrival.disconnect();
+      }
     });
+    arrival.observe(node, { childList: true, subtree: true });
+
+    return () => arrival.disconnect();
   }, [dialog, step, state]);
+}
+
+function focusFirst(node: HTMLDialogElement) {
+  const target =
+    node.querySelector<HTMLElement>(
+      ".identity-content input:not([type='hidden'], [type='checkbox'])",
+    ) ?? node.querySelector<HTMLElement>("#access-title");
+
+  target?.focus({ preventScroll: true });
+
+  return !!target;
 }

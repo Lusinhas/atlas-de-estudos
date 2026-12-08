@@ -54,6 +54,31 @@ test("um envio inválido mostra a regra junto do erro", async ({ page, site }) =
   await expect(hint).toBeVisible();
 });
 
+test("no celular, a folha do cadastro fica parada quando a regra aparece", async ({
+  page,
+  site,
+}, { project }) => {
+  test.skip(project.name !== "celular", "A folha presa ao pé existe só no celular.");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const dialog = await enrollment(page, site);
+  const password = dialog.getByLabel("Senha", { exact: true });
+  const create = dialog.getByRole("button", { name: "Criar conta" });
+  const email = `${crypto.randomUUID()}@example.test`;
+
+  await dialog.getByRole("textbox", { name: "E-mail", exact: true }).fill(email);
+  await password.tap();
+  const before = await place(dialog, password);
+  await password.pressSequentially("a");
+  await expect(dialog.locator(".secret-rule")).toBeVisible();
+
+  expect(await place(dialog, password)).toEqual(before);
+  await expect(create).toBeInViewport({ ratio: 1 });
+
+  await password.fill("aaaaaaaaaaaaaaaa");
+  await create.click();
+  await expect(dialog.locator(".action-error")).toBeInViewport({ ratio: 1 });
+});
+
 test("a regra aparece sem transição com movimento reduzido ou pausado", async ({
   page,
   site,
@@ -103,6 +128,12 @@ async function enrollment(page: Page, site: Site) {
   await expect(dialog).toBeVisible();
 
   return dialog;
+}
+
+async function place(dialog: Locator, field: Locator) {
+  const [sheet, input] = await Promise.all([dialog.boundingBox(), field.boundingBox()]);
+
+  return [Math.round(sheet?.y ?? 0), Math.round(input?.y ?? 0)];
 }
 
 async function message(field: Locator) {

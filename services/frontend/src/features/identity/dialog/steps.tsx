@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from "react";
-import { entryLead, screenTitle, titles } from "~/features/identity/layout/route";
+import { entryLead, screenTitle } from "~/features/identity/layout/route";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { Recover } from "~/features/identity/recovery";
 import { Inbox, Login, Register } from "~/features/identity/screen";
@@ -31,11 +31,7 @@ export function Steps({ step, session }: StepsProps) {
   }
 
   if (step === "recuperar") {
-    return (
-      <IdentityPanel title={titles.recuperar} back={login}>
-        <Recover available={session.passwordRecoveryAvailable} login={login} />
-      </IdentityPanel>
-    );
+    return <Recover available={session.passwordRecoveryAvailable} login={login} />;
   }
 
   if (step === "equipe" && !session.accessRequired) {

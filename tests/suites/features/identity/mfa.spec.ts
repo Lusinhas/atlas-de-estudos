@@ -184,9 +184,9 @@ test("o estudante confirma a remoção do último fator com a senha", async ({ p
     await dialog.getByLabel("Senha atual").fill(site.first.password);
     await dialog.getByRole("button", { name: "Remover método" }).click();
     await expect(remove).toHaveCount(0);
-    await expect(
-      page.getByText("Você ainda não cadastrou um segundo método de acesso."),
-    ).toBeVisible();
+    const factors = page.getByRole("region", { name: "Verificação em duas etapas" });
+    await expect(factors.getByText("Desativada", { exact: true })).toBeVisible();
+    await expect(factors.getByText(/ainda não cadastrou/)).toHaveCount(0);
     await detach();
   } finally {
     await closeBrowser(page, site);

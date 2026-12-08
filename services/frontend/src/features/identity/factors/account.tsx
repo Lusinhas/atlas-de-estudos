@@ -35,12 +35,6 @@ export function AccountFactors({ methods, onChange }: FactorsProps) {
         description="Proteja a conta com um método adicional depois da senha."
         aside={<State enabled={enabled} />}
       >
-        {records && !enabled && (
-          <p className="notice setting-notice">
-            <Icon name="shield" size={16} />
-            Você ainda não cadastrou um segundo método de acesso.
-          </p>
-        )}
         {records && <Registered records={records} select={select} />}
         {!records && !error && <Pending />}
         {error && <Failure retry={() => refresh()} />}

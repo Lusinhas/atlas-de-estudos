@@ -46,13 +46,11 @@ export function Identity({ url: address, data }: PageProps) {
     );
   }
 
-  return (
-    <IdentityPanel title={screenTitle(screen, site)} back={login}>
-      {screen === "recuperar" ? (
-        <Recover available={state.passwordRecoveryAvailable} login={login} />
-      ) : (
-        <Reset available={state.passwordRecoveryAvailable} login={login} />
-      )}
-    </IdentityPanel>
+  const available = state.passwordRecoveryAvailable;
+
+  return screen === "recuperar" ? (
+    <Recover available={available} login={login} />
+  ) : (
+    <Reset available={available} login={login} />
   );
 }
