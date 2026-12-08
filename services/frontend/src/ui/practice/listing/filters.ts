@@ -1,32 +1,27 @@
+import type { Label } from "~/features/practice/transport";
 import { appliedFilters, type Facet, type Option, values } from "~/ui/filters";
+import { caption } from "~/ui/practice/layout";
 
-interface Sample<T> {
-  items: T[];
-  total: number;
-}
+const oldest: Option = { value: "antigas", label: "Mais antigas" };
 
-export function tally<T>(
-  sample: Sample<T> | null | undefined,
-  read: (item: T) => unknown,
-) {
-  const counts = new Map<string, number>();
-  const complete = !!sample && sample.total <= sample.items.length;
+export function facetOptions(items: Label[] = []): Option[] {
+  return items.map((item) => {
+    const value = String(
+      item.slug ??
+        item.value ??
+        item.year ??
+        item.area ??
+        item.difficulty ??
+        item.kind ??
+        "",
+    );
 
-  for (const item of sample?.items ?? []) {
-    const value = String(read(item) ?? "").trim();
-
-    if (value) {
-      counts.set(value, (counts.get(value) ?? 0) + 1);
-    }
-  }
-
-  return [...counts].map(
-    ([value, count]): Option => ({
+    return {
       value,
-      label: value,
-      count: complete ? count : undefined,
-    }),
-  );
+      label: item.shortName || item.name || caption(value),
+      count: item.count,
+    };
+  });
 }
 
 export function alphabetical(options: Option[]) {
@@ -50,6 +45,22 @@ export function yearFilter(options: Option[]): Facet {
     multiple: true,
     options: [...options].sort((a, b) => Number(b.value) - Number(a.value)),
   };
+}
+
+export function orderFilter(extra: Option[] = []): Facet {
+  return {
+    name: "ordem",
+    label: "Ordenar",
+    all: "Mais recentes",
+    align: "end",
+    options: [oldest, ...extra],
+  };
+}
+
+export function yearOrder(years: Facet, url: URL) {
+  const spread = (years.options?.length ?? 0) > 1;
+
+  return spread || values(url, "ordem").length ? [orderFilter()] : [];
 }
 
 export function offered(facets: Facet[], url: URL) {

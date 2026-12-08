@@ -117,7 +117,7 @@ describe("practice navigation", () => {
     ]);
   });
 
-  test("loads the catalog and one sample page to describe the listing filters", async () => {
+  test("reads each listing once, with its facets and the requested order", async () => {
     const calls: string[] = [];
     const read = async (url: string) => {
       await loadPage(new URL(url, origin), async (path) => {
@@ -126,17 +126,17 @@ describe("practice navigation", () => {
       });
     };
 
-    await read("/provas?anos=2026&bancas=x");
-    await read("/redacoes/modelos?bancas=Fuvest");
+    await read("/provas?anos=2026&bancas=x&ordem=antigas");
+    await read("/redacoes?instituicoes=enem");
+    await read("/redacoes/modelos?bancas=Fuvest&ordem=antigas");
     await read("/redacoes/repertorios");
 
     expect(calls).toEqual([
-      "/api/exams?pageSize=18&years=2026&boards=x",
-      "/api/catalog",
-      "/api/exams?pageSize=100",
-      "/api/models?pageSize=18&boards=Fuvest",
+      "/api/exams?pageSize=18&years=2026&boards=x&sort=oldest",
+      "/api/essays?pageSize=18&institutions=enem",
       "/api/essay-library",
-      "/api/models?pageSize=100",
+      "/api/models?pageSize=18&boards=Fuvest&sort=oldest",
+      "/api/essay-library",
       "/api/repertoires?pageSize=18",
       "/api/essay-library",
     ]);

@@ -2,13 +2,12 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { archiveFacets } from "~/features/exams/archive/facets";
-import type { Exam } from "~/features/exams/booklet";
+import { Filters as Archive } from "~/features/exams/archive/filters";
 import { bankFacets } from "~/features/questions/bank/facets";
 import { Filters as Bank } from "~/features/questions/bank/filters";
 import { questionSelection } from "~/features/questions/bank/selection";
 import { Filters as Workshop } from "~/features/writing/library/filters";
 import { sections } from "~/features/writing/library/sections";
-import type { Essay, Model } from "~/features/writing/reader";
 
 const origin = "https://atlas.example";
 const facets = {
@@ -24,31 +23,28 @@ const facets = {
   ],
   difficulties: [{ difficulty: "medio", value: "medio", count: 7 }],
 };
-const catalog = {
+const archive = {
   institutions: [
-    { slug: "fuvest", shortName: "Fuvest", examCount: 3, years: [2025, 2026] },
-    { slug: "vazia", shortName: "Vazia", examCount: 0, years: [] },
+    { slug: "fuvest", name: "Fundação Universitária", shortName: "Fuvest", count: 3 },
   ],
-  subjects: [],
+  years: [
+    { year: 2026, count: 2 },
+    { year: 2025, count: 1 },
+  ],
+  phases: [
+    { value: "2ª fase", count: 1 },
+    { value: "1ª fase", count: 2 },
+  ],
+  kinds: [
+    { kind: "vestibular", count: 2 },
+    { kind: "seriado", count: 1 },
+  ],
 };
-
-function exam(year: number, phase: string, kind: string): Exam {
-  const institution = { slug: "fuvest", shortName: "Fuvest" };
-
-  return {
-    id: `${year}-${phase}-${kind}`,
-    year,
-    phase,
-    kind,
-    booklet: "",
-    title: "",
-    institution,
-  };
-}
-
-function sample<T>(items: T[], total = items.length) {
-  return { items, total, page: 1, pageSize: 100 };
-}
+const single = {
+  ...archive,
+  years: [{ year: 2026, count: 3 }],
+  kinds: [{ kind: "vestibular", count: 3 }],
+};
 
 function names(list: { name: string }[]) {
   return list.map(({ name }) => name);
@@ -113,18 +109,12 @@ test("a seleção do banco ignora a ordem padrão e leva a redação à oficina"
   expect(essays.workshop).toBe("/redacoes?anos=2026");
 });
 
-test("as provas mostram instituições com provas, anos recentes, fases e tipos", () => {
-  const url = new URL("/provas", origin);
-  const exams = [
-    exam(2026, "1ª fase", "vestibular"),
-    exam(2025, "2ª fase", "vestibular"),
-    exam(2026, "1ª fase", "seriado"),
-  ];
-  const described = archiveFacets(catalog, sample(exams), url);
+test("as provas usam as facetas da API, com contagens, e terminam em Ordenar", () => {
+  const described = archiveFacets(archive, new URL("/provas", origin));
   const options = (name: string) =>
     described.find((facet) => facet.name === name)?.options;
 
-  expect(names(described)).toEqual(["instituicoes", "anos", "fases", "tipos"]);
+  expect(names(described)).toEqual(["instituicoes", "anos", "fases", "tipos", "ordem"]);
   expect(options("instituicoes")).toEqual([
     { value: "fuvest", label: "Fuvest", count: 3 },
   ]);
@@ -140,53 +130,83 @@ test("as provas mostram instituições com provas, anos recentes, fases e tipos"
     "Seriado",
     "Vestibular",
   ]);
+  expect(described.at(-1)).toEqual({
+    name: "ordem",
+    label: "Ordenar",
+    all: "Mais recentes",
+    align: "end",
+    options: [{ value: "antigas", label: "Mais antigas" }],
+  });
 });
 
-test("uma amostra parcial não mostra contagens e um tipo único não vira filtro", () => {
-  const partial = sample([exam(2026, "1ª fase", "vestibular")], 300);
-  const described = archiveFacets(catalog, partial, new URL("/provas", origin));
+test("um ano só dispensa Ordenar, salvo com a ordem no endereço, e um tipo único some", () => {
+  const plain = archiveFacets(single, new URL("/provas", origin));
+  const sorted = archiveFacets(single, new URL("/provas?ordem=antigas", origin));
 
-  expect(names(described)).toEqual(["instituicoes", "anos", "fases"]);
-  expect(described[1].options?.every(({ count }) => count === undefined)).toBe(true);
-  expect(archiveFacets(null, null, new URL("/provas?anos=2020", origin))).toHaveLength(
-    1,
+  expect(names(plain)).toEqual(["instituicoes", "anos", "fases"]);
+  expect(names(sorted)).toEqual(["instituicoes", "anos", "fases", "ordem"]);
+  expect(names(archiveFacets({}, new URL("/provas?anos=2020", origin)))).toEqual([
+    "anos",
+  ]);
+  expect(archiveFacets({}, new URL("/provas", origin))).toEqual([]);
+});
+
+test("a ordem das provas fica no fim da barra e Limpar filtros a conserva", () => {
+  const url = new URL("/provas?anos=2026&ordem=antigas&pagina=2", origin);
+  const markup = renderToStaticMarkup(
+    createElement(Archive, { url, facets: archive, total: "2 provas" }),
   );
+
+  expect(markup).toContain('<div class="filters-end">');
+  expect(markup).toContain("Ordenar: <strong>Mais antigas</strong>");
+  expect(markup).toContain('href="/provas?anos=2026"');
+  expect(markup).toContain(
+    'class="button quiet filters-clear" href="/provas?ordem=antigas"',
+  );
+  expect(markup).toContain("Filtros (1)");
+  expect(markup).toContain('aria-label="Remover filtro Ano: 2026"');
+  expect(markup).not.toContain("Remover filtro Ordenar:");
 });
 
-test("as propostas e os modelos filtram pelos itens publicados", () => {
-  const institution = { slug: "enem", shortName: "Enem" };
-  const essay: Essay = { id: "e", title: "", theme: "", year: 2024, institution };
-  const model = {
-    id: "m",
-    slug: "m",
-    title: "",
-    theme: "",
-    board: "Fuvest",
-    year: 2023,
-  };
+test("as propostas e os modelos usam as facetas da coleção inteira", () => {
   const prompts = renderToStaticMarkup(
     createElement(Workshop, {
       url: new URL("/redacoes", origin),
       tab: sections[0],
-      boards: [],
-      sample: sample([essay]),
-      total: "1 proposta",
+      facets: {
+        institutions: [{ slug: "enem", name: "Exame", shortName: "Enem", count: 4 }],
+        years: [
+          { year: 2024, count: 3 },
+          { year: 2023, count: 1 },
+        ],
+      },
+      total: "4 propostas",
     }),
   );
   const models = renderToStaticMarkup(
     createElement(Workshop, {
       url: new URL("/redacoes/modelos?bancas=Fuvest", origin),
       tab: sections[1],
-      boards: [],
-      sample: sample([model as Model]),
-      total: "1 modelo",
+      facets: {
+        boards: [{ value: "Fuvest", count: 2 }],
+        institutions: [
+          { slug: "fuvest", name: "Fuvest", shortName: "Fuvest", count: 2 },
+        ],
+        years: [{ year: 2023, count: 2 }],
+      },
+      total: "2 modelos",
     }),
   );
 
   expect(prompts).toContain('href="/redacoes?instituicoes=enem"');
+  expect(prompts).toContain('<span class="filters-count">4</span>');
   expect(prompts).toContain('href="/redacoes?anos=2024"');
+  expect(prompts).toContain("Ordenar: <strong>Mais recentes</strong>");
+  expect(prompts).toContain('href="/redacoes?ordem=antigas"');
   expect(models).toContain("Banca: <strong>Fuvest</strong>");
   expect(models).toContain('href="/redacoes/modelos?bancas=Fuvest&amp;anos=2023"');
+  expect(models).not.toContain("Instituição");
+  expect(models).not.toContain("Ordenar");
 });
 
 test("os repertórios oferecem só a busca", () => {
@@ -194,8 +214,7 @@ test("os repertórios oferecem só a busca", () => {
     createElement(Workshop, {
       url: new URL("/redacoes/repertorios?busca=enem", origin),
       tab: sections[2],
-      boards: [],
-      sample: null,
+      facets: {},
       total: "1 repertório",
     }),
   );

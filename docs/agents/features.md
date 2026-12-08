@@ -126,11 +126,13 @@ A lista de provas permite consultar bancas e edições e abrir um caderno com su
 - [Listagem e leitura no backend](../../services/backend/src/features/bank/)
 - [Ocorrências em cadernos](../../services/backend/migrations/0104_membership.sql)
 
-A listagem de provas devolve `facets` com instituições, anos, fases e tipos contados sobre todo o acervo listado, sem os cadernos complementares ocultos e sem depender dos filtros da página. Ela também aceita `sort=oldest`. Monte os filtros de `/provas` com esses grupos, sem amostras da listagem. Os índices de `0127_listing.sql` mantêm a contagem e as duas ordens fora de varreduras completas.
+A listagem de provas devolve `facets` com instituições, anos, fases e tipos contados sobre todo o acervo listado, sem os cadernos complementares ocultos e sem depender dos filtros da página. Ela também aceita `sort=oldest`. O site monta os filtros de `/provas` com esses grupos, sem amostras da listagem, e leva `ordem=antigas` a `sort=oldest` pelo **Ordenar** do fim da barra, que só aparece quando o arquivo tem mais de um ano ou o endereço já traz `ordem`. Os índices de `0127_listing.sql` mantêm a contagem e as duas ordens fora de varreduras completas.
 
 - [Facetas de provas](../../services/backend/src/features/bank/facets/exams.rs)
 - [Ordem e listagem de provas](../../services/backend/src/features/bank/listing/exams.rs)
 - [Índices das listagens](../../services/backend/migrations/0127_listing.sql)
+- [Filtros do arquivo no site](../../services/frontend/src/features/exams/archive/facets.ts)
+- [Ordem e contagens no navegador](../../tests/suites/features/practice/order/archive.spec.ts)
 
 Verificação direcionada. Confira o gabarito e a numeração por caderno, a escolha de fase e o contexto ao seguir os links do inventário.
 
@@ -176,10 +178,12 @@ A biblioteca de redações reúne propostas, modelos e repertórios. Propostas v
 - [Atividade da oficina de redação](../../services/frontend/src/features/writing/activity/)
 - [Coleções no backend](../../services/backend/src/features/writing/works.rs)
 
-As listagens de propostas e modelos devolvem `facets`: instituições e anos das propostas verificadas e bancas escritas, instituições e anos dos modelos, sempre sobre toda a coleção. As duas aceitam `sort=oldest`, e os repertórios mantêm a ordem pelo nome.
+As listagens de propostas e modelos devolvem `facets`: instituições e anos das propostas verificadas e bancas escritas, instituições e anos dos modelos, sempre sobre toda a coleção. As duas aceitam `sort=oldest`, e os repertórios mantêm a ordem pelo nome. A barra da oficina usa essas facetas nas propostas e nos modelos e acrescenta **Ordenar** pela mesma regra do arquivo de provas.
 
 - [Facetas da oficina](../../services/backend/src/features/writing/facets.rs)
 - [Ordem e facetas por coleção](../../services/backend/src/features/writing/collection.rs)
+- [Filtros da oficina no site](../../services/frontend/src/features/writing/library/filters.tsx)
+- [Ordem da oficina no navegador](../../tests/suites/features/practice/order/writing.spec.ts)
 
 Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura de propostas e redações com o acervo local e o rascunho salvo na atividade da oficina.
 

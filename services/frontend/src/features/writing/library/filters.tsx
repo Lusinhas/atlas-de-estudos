@@ -1,79 +1,57 @@
-import type { Label, Listing } from "~/features/practice/transport";
-import type { Essay, Model, Reference } from "~/features/writing/reader";
-import { type Facet, FilterBar, type Option } from "~/ui/filters";
+import type { Label } from "~/features/practice/transport";
+import { type Facet, FilterBar } from "~/ui/filters";
 import {
   alphabetical,
+  facetOptions,
   institutionFilter,
   offered,
-  tally,
   yearFilter,
+  yearOrder,
 } from "~/ui/practice";
 import type { Section } from "./sections";
 
-type Sample = Listing<Essay | Model | Reference> | null | undefined;
+type Groups = Record<string, Label[]>;
 
 interface Props {
   url: URL;
   tab: Section;
-  boards: Label[];
-  sample: Sample;
+  facets: Groups;
   total: string;
 }
 
-export function Filters({ url, tab, boards, sample, total }: Props) {
+export function Filters({ url, tab, facets, total }: Props) {
   return (
     <FilterBar
       id={`redacoes-${tab.count}`}
       action={tab.path}
       url={url}
       placeholder={tab.search}
-      facets={offered(collectionFacets(tab, boards, sample), url)}
+      facets={collectionFacets(tab, facets, url)}
       total={total}
     />
   );
 }
 
-function collectionFacets(tab: Section, boards: Label[], sample: Sample): Facet[] {
-  const years = yearFilter(tally(sample, (item) => ("year" in item ? item.year : "")));
-
-  if (tab.count === "prompts") {
-    return [institutionFilter(institutions(boards, sample)), years];
-  }
-
-  if (tab.count !== "models") {
+function collectionFacets(tab: Section, groups: Groups, url: URL): Facet[] {
+  if (tab.count === "repertoires") {
     return [];
   }
 
-  const names = tally(sample, (item) => ("board" in item ? item.board : ""));
-  const bank: Facet = {
+  const years = yearFilter(facetOptions(groups.years));
+  const first = tab.count === "prompts" ? prompts(groups) : boards(groups);
+
+  return [...offered([first, years], url), ...yearOrder(years, url)];
+}
+
+function prompts(groups: Groups) {
+  return institutionFilter(facetOptions(groups.institutions));
+}
+
+function boards(groups: Groups): Facet {
+  return {
     name: "bancas",
     label: "Banca",
     multiple: true,
-    options: alphabetical(names),
+    options: alphabetical(facetOptions(groups.boards)),
   };
-
-  return [bank, years];
-}
-
-function institutions(boards: Label[], sample: Sample): Option[] {
-  if (!sample || sample.total > sample.items.length) {
-    return boards.map((board) => ({
-      value: board.slug ?? "",
-      label: board.shortName ?? "",
-    }));
-  }
-
-  const names = new Map(
-    sample.items
-      .map((item) => ("institution" in item ? item.institution : {}))
-      .map((board) => [board.slug, board.shortName]),
-  );
-  const counted = tally(sample, (item) =>
-    "institution" in item ? item.institution.slug : "",
-  );
-
-  return counted.map((option) => ({
-    ...option,
-    label: names.get(option.value) ?? option.value,
-  }));
 }

@@ -1,6 +1,6 @@
 import type { Label } from "~/features/practice/transport";
-import type { Facet, Option } from "~/ui/filters";
-import { caption, offered } from "~/ui/practice";
+import type { Facet } from "~/ui/filters";
+import { facetOptions, offered, orderFilter } from "~/ui/practice";
 
 interface Source {
   name: string;
@@ -27,47 +27,22 @@ const solved: Facet = {
   options: [{ value: "true", label: "Com resolução" }],
 };
 
-const order: Facet = {
-  name: "ordem",
-  label: "Ordenar",
-  all: "Mais recentes",
-  align: "end",
-  options: [
-    { value: "antigas", label: "Mais antigas" },
-    { value: "dificuldade", label: "Mais fáceis primeiro" },
-  ],
-};
+const order = orderFilter([{ value: "dificuldade", label: "Mais fáceis primeiro" }]);
 
 export function bankFacets(facets: Record<string, Label[]>, url: URL): Facet[] {
   const described = sources.map(
     ({ key, ...source }): Facet => ({
       ...source,
       multiple: ["instituicoes", "anos"].includes(source.name),
-      options: facetOptions(key, facets[key]),
+      options: bankOptions(key, facets[key]),
     }),
   );
 
   return [...offered(described, url), solved, order];
 }
 
-function facetOptions(key: string, items: Label[] = []): Option[] {
-  return items.filter((item) => key !== "kinds" || item.kind !== "redacao").map(option);
-}
+function bankOptions(key: string, items: Label[] = []) {
+  const shown = items.filter((item) => key !== "kinds" || item.kind !== "redacao");
 
-function option(item: Label): Option {
-  const value = String(
-    item.slug ??
-      item.value ??
-      item.year ??
-      item.area ??
-      item.difficulty ??
-      item.kind ??
-      "",
-  );
-
-  return {
-    value,
-    label: item.shortName ?? item.name ?? caption(value),
-    count: item.count,
-  };
+  return facetOptions(shown);
 }

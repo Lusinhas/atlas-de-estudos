@@ -1,5 +1,5 @@
 import { Row } from "~/features/practice/layout";
-import type { Label, Listing } from "~/features/practice/transport";
+import type { Listing } from "~/features/practice/transport";
 import {
   activityPath,
   activityTitle,
@@ -16,9 +16,7 @@ type Item = Essay | Model | Reference;
 interface Props {
   url: URL;
   listing: Listing<Item>;
-  boards?: { items: Label[] };
   library: { counts: Counts };
-  sample?: Listing<Item> | null;
 }
 
 interface ResultsProps {
@@ -30,7 +28,7 @@ interface ResultsProps {
   found: string;
 }
 
-export function Workshop({ url, listing, boards, library, sample }: Props) {
+export function Workshop({ url, listing, library }: Props) {
   const tab = sections.find((s) => s.path === url.pathname) ?? sections[0];
   const first = tab === sections[0];
   const published = library.counts[tab.count];
@@ -46,13 +44,7 @@ export function Workshop({ url, listing, boards, library, sample }: Props) {
       />
       <Tabs tab={tab} counts={library.counts} />
       {(published > 0 || first) && (
-        <Filters
-          url={url}
-          tab={tab}
-          boards={boards?.items ?? []}
-          sample={sample}
-          total={found}
-        />
+        <Filters url={url} tab={tab} facets={listing.facets ?? {}} total={found} />
       )}
       <Results
         url={url}

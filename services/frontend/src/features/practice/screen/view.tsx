@@ -1,7 +1,7 @@
 import type { ReactElement } from "react";
 import type { Exam } from "~/features/exams";
 import { Book, Exams } from "~/features/exams";
-import type { Catalog, Institution, Listing } from "~/features/practice/transport";
+import type { Catalog, Listing } from "~/features/practice/transport";
 import { QuestionPage } from "~/features/questions";
 import { Bank } from "~/features/questions/bank";
 import type { Question } from "~/features/questions/reader";
@@ -19,10 +19,7 @@ import { ImageDimensions, type ImageMetadata, imageDimensions } from "~/ui/media
 
 interface Results<T> {
   listing: Listing<T>;
-  boards: { items: Institution[] };
-  catalog: Catalog | null;
   library: { counts: Counts };
-  sample: Listing<T> | null;
 }
 
 export function Screen({ url, data }: { url: URL; data: unknown }): ReactElement {
