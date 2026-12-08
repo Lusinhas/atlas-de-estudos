@@ -13,6 +13,7 @@ export interface SettingsGroup {
 export interface SettingsMenu {
   label: string;
   context?: string;
+  placeholder?: string;
   back?: { href: string; label: string };
   groups: SettingsGroup[];
 }

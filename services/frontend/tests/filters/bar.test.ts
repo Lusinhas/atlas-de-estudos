@@ -126,3 +126,16 @@ test("sem campo de busca, a barra traz só os filtros e preserva a busca da pág
   expect(html).toContain('type="hidden" name="busca" value="funcao"');
   expect(html).toContain("Área: <strong>Matemática</strong>");
 });
+
+test("escreve cada etiqueta com dois-pontos e encolhe o botão do celular", () => {
+  const html = render("?area=matematica");
+  const short = render("?area=matematica", { placeholder: "Título ou assunto" });
+
+  expect(html).toContain(
+    '<span class="filters-chip-text">Área: <strong>Matemática</strong></span>',
+  );
+  expect(html).toContain('aria-label="Filtros (1)"');
+  expect(html).toContain('<span class="filters-sheet-count">1</span>');
+  expect(html).toContain('data-narrow=""');
+  expect(short).not.toContain("data-narrow");
+});
