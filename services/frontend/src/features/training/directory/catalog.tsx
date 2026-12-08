@@ -13,15 +13,19 @@ export function Training({ items }: { items: Course[] }) {
     <>
       <PageHeader area="training" title={places.training.label} description={summary} />
       <Sections current="/treinos" />
-      <section className="sheet st-catalog" aria-labelledby="treinos-por-disciplina">
+      <section className="sheet st-catalog" aria-labelledby="treinos-disciplinas">
         <header className="sheet-head">
-          <h2 id="treinos-por-disciplina">Treinos por disciplina</h2>
-          <p>{amount(items.length, "trilha", "trilhas")}</p>
+          <h2 id="treinos-disciplinas">Disciplinas</h2>
+          <p className="meta">
+            <span>{amount(items.length, "trilha", "trilhas")}</span>
+          </p>
         </header>
         {items.length ? (
           <Tracks items={items} />
         ) : (
-          <Blank>Nenhum treino publicado ainda.</Blank>
+          <Blank icon="track" title="Nenhum treino publicado">
+            Os treinos por disciplina aparecem aqui assim que forem publicados.
+          </Blank>
         )}
       </section>
     </>

@@ -1,14 +1,8 @@
 import { expect, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 
-const sections = [routes.biblioteca, routes.treinos];
-const pages = [
-  routes.curso,
-  routes.leitura,
-  routes.matematica,
-  routes.estrategias,
-  routes.estrategia,
-];
+const sections = [routes.biblioteca, routes.treinos, routes.estrategias];
+const pages = [routes.curso, routes.leitura, routes.matematica, routes.estrategia];
 
 test("o caminho do estudo segue o endereço e usa o título de cada página", async ({
   page,

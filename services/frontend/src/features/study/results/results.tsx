@@ -17,6 +17,7 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
       meta={[amount(data.total, "aula", "aulas"), ...position]}
       results
     >
+      {!data.items.length && <Empty />}
       <ul className="pr-list st-rows" aria-label="Aulas encontradas">
         {data.items.map((lesson, index) => (
           <li key={lesson.id} data-result-key={lesson.id}>
@@ -28,7 +29,6 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
           </li>
         ))}
       </ul>
-      {!data.items.length && <Empty />}
       {pages > 1 && (
         <footer className="st-foot">
           <Pages url={url} page={data.page} last={pages} />
@@ -40,8 +40,8 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
 
 function Empty() {
   return (
-    <Blank>
-      Nenhuma aula encontrada com esses filtros. Tente outro termo ou remova um filtro.
+    <Blank icon="lesson" title="Nenhuma aula encontrada">
+      Tente outro termo ou remova um filtro.
     </Blank>
   );
 }

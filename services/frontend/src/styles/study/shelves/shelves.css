@@ -113,6 +113,10 @@
 }
 
 @media (max-width: 720px) {
+  .st-shelf[data-size] {
+    grid-column: 1 / -1;
+  }
+
   .st-shelf-head {
     gap: var(--space-2);
   }
@@ -129,9 +133,5 @@
 @media (max-width: 359px) {
   .st-shelves {
     --columns: 1;
-  }
-
-  .st-shelf[data-size] {
-    grid-column: 1 / -1;
   }
 }

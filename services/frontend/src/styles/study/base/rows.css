@@ -63,10 +63,6 @@
   justify-self: end;
 }
 
-.st-row[data-done] > .st-index {
-  color: var(--success);
-}
-
 .st-row > .st-line {
   flex-direction: row;
   align-items: center;

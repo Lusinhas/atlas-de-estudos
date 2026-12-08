@@ -103,9 +103,17 @@ function Empty({ scoped }: { scoped: boolean }) {
     </a>
   );
 
+  const [title, text] = scoped
+    ? ["Nenhum curso encontrado", "Escolha outra área ou veja todas as áreas."]
+    : ["Nenhum curso publicado", "Os cursos aparecem aqui assim que forem publicados."];
+
   return (
     <div className="sheet">
-      <Blank action={action}>Nenhum curso encontrado nesta seleção.</Blank>
+      <div className="sheet-body">
+        <Blank icon="lesson" title={title} action={action}>
+          {text}
+        </Blank>
+      </div>
     </div>
   );
 }

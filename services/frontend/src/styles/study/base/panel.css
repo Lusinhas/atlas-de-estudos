@@ -1,56 +1,6 @@
-.st-panel {
-  overflow: clip;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-  box-shadow: var(--depth-rest);
-}
-
 .st-box > :last-child:not(.sheet-head) {
   overflow: clip;
   border-radius: 0 0 var(--radius-l) var(--radius-l);
-}
-
-.st-bar,
-.st-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-1) var(--space-6);
-  min-height: 52px;
-  padding: var(--space-3) var(--space-5);
-  border-bottom: 1px solid var(--line);
-}
-
-.st-bar {
-  justify-content: space-between;
-}
-
-.st-bar > h2,
-.st-head h2,
-.st-head h3,
-.st-head h4 {
-  min-width: 0;
-  margin: 0;
-  color: var(--text);
-  font: var(--weight-strong) var(--size-body) / 1.3 var(--font-ui);
-  letter-spacing: 0;
-  overflow-wrap: anywhere;
-}
-
-.st-head h2,
-.st-head h3,
-.st-head h4 {
-  display: flex;
-  align-items: center;
-  flex: 1 1 16rem;
-  gap: var(--space-3);
-}
-
-.st-head h2 > svg,
-.st-head h3 > svg,
-.st-head h4 > svg {
-  color: var(--area);
 }
 
 .st-glyph {
@@ -59,14 +9,8 @@
   flex: none;
   width: var(--control-compact);
   height: var(--control-compact);
+  border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
-  color: var(--area);
-}
-
-@media (max-width: 720px) {
-  .st-bar,
-  .st-head {
-    padding-inline: var(--space-4);
-  }
+  background: var(--sunken);
+  color: var(--text-soft);
 }

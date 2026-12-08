@@ -23,5 +23,4 @@
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
   align-items: start;
   gap: var(--gap-box);
-  max-width: 64rem;
 }

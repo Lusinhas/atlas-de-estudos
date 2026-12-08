@@ -3,11 +3,11 @@ import { Directory } from "~/features/study/curriculum";
 import { Blank } from "~/features/study/layout";
 import { useCompletedLessons, useMember } from "~/features/study/progress";
 import { places } from "~/features/study/routing";
-import { Crumb, PageHeader } from "~/ui/page";
+import { PageHeader } from "~/ui/page";
 import { Sections } from "./tabs";
 
 const description =
-  "Estratégias são roteiros curtos para ler comandos, comparar alternativas e revisar as respostas antes de entregar a prova.";
+  "Roteiros curtos para ler comandos, comparar alternativas e revisar a prova.";
 
 export function Strategies({ data }: { data: Collection }) {
   const modules = groups(data.items, (lesson) => lesson.module?.title ?? "Estratégias");
@@ -16,7 +16,6 @@ export function Strategies({ data }: { data: Collection }) {
 
   return (
     <>
-      <Crumb trail={[places.training, { label: places.strategies.label }]} />
       <PageHeader
         area="training"
         title={places.strategies.label}
@@ -40,7 +39,11 @@ export function Strategies({ data }: { data: Collection }) {
         ))}
         {!modules.length && (
           <div className="sheet">
-            <Blank>Nenhuma estratégia publicada ainda.</Blank>
+            <div className="sheet-body">
+              <Blank icon="compass" title="Nenhuma estratégia publicada">
+                As estratégias de prova aparecem aqui assim que forem publicadas.
+              </Blank>
+            </div>
           </div>
         )}
       </div>

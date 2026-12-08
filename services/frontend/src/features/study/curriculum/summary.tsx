@@ -26,16 +26,16 @@ export function Summary({ course, lessons, next, member }: Props) {
         ) : (
           <Visitor pending={member === undefined} />
         )}
+        {area && (
+          <a
+            className="row-link st-rail-link"
+            href={`/aulas?area=${encodeURIComponent(course.area)}`}
+          >
+            <span>Outros cursos de {area}</span>
+            <Icon name="arrow" size={16} />
+          </a>
+        )}
       </section>
-      {area && (
-        <a
-          className="st-quiet-link"
-          href={`/aulas?area=${encodeURIComponent(course.area)}`}
-        >
-          Outros cursos de {area}
-          <Icon name="next" size={16} />
-        </a>
-      )}
     </aside>
   );
 }

@@ -4,8 +4,8 @@ import { Icon } from "~/ui/elements";
 import { paintTabs } from "~/ui/marks";
 
 const sections = [
-  ["/treinos", "Treinos por disciplina", "track"],
-  [places.strategies.href, places.strategies.label, "compass"],
+  ["/treinos", "Treinos por disciplina", "Por disciplina", "track"],
+  [places.strategies.href, places.strategies.label, "Estratégias", "compass"],
 ] as const;
 
 export function Sections({ current }: { current: string }) {
@@ -20,10 +20,16 @@ export function Sections({ current }: { current: string }) {
       data-tab-strip
       aria-label="Seções dos treinos"
     >
-      {sections.map(([href, label, icon]) => (
-        <a key={href} href={href} aria-current={href === current ? "page" : undefined}>
+      {sections.map(([href, label, short, icon]) => (
+        <a
+          key={href}
+          href={href}
+          aria-label={label}
+          aria-current={href === current ? "page" : undefined}
+          data-short={short}
+        >
           <Icon name={icon} size={16} />
-          {label}
+          <span className="st-section-full">{label}</span>
         </a>
       ))}
     </nav>
