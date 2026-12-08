@@ -468,8 +468,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/shelves/](../../services/frontend/src/styles/study/shelves/)
 
 - [index.ts](../../services/frontend/src/styles/study/shelves/index.ts) — Carrega as prateleiras da biblioteca e os cartões de curso.
-- [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Separa as prateleiras pelo ritmo da página, alinha o ícone da área, o nome, a quantidade de cursos em etiqueta discreta e **Ver todos** na linha do título e distribui os cartões em três colunas a partir de 1280 px, duas no tablet e uma no celular.
-- [card.css](../../services/frontend/src/styles/study/shelves/card.css) — Desenha o cartão de curso com o ícone grande, o título que cobre o cartão, a descrição em duas linhas, os dados com ícones e a faixa de rodapé com o placar e a indicação, com elevação na passagem e foco no cartão inteiro.
+- [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Monta as prateleiras numa grade de três colunas a partir de 1280 px, duas até 360 px e uma abaixo disso, em que cada prateleira ocupa as colunas dos seus cartões e herda as colunas e as linhas por subgrade, para as pequenas ficarem lado a lado com os títulos e os cartões alinhados; mostra uma linha de cartões, com **Ver todos** quando a linha esconde cursos, e alinha o ícone, o nome e a etiqueta da quantidade no título.
+- [card.css](../../services/frontend/src/styles/study/shelves/card.css) — Desenha o cartão de curso com o ícone grande, o título que cobre o cartão, a descrição em duas linhas, os dados e a faixa de rodapé com o placar e a indicação, com elevação na passagem e foco no cartão inteiro; no celular, compacta o ícone, o título e o rodapé e estica a indicação.
 
 ### [study/sequence/](../../services/frontend/src/styles/study/sequence/)
 

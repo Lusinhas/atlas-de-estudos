@@ -26,7 +26,11 @@ export function Courses({ courses, areas, scoped }: Props) {
   const sets = groups(sorted, (course) => course.area);
 
   return (
-    <section className="st-shelves" aria-label="Cursos por disciplina">
+    <section
+      className="st-shelves"
+      aria-label="Cursos por disciplina"
+      data-scoped={scoped || undefined}
+    >
       {sets.map(([key, list]) => (
         <Shelf
           key={key}
@@ -44,10 +48,14 @@ export function Courses({ courses, areas, scoped }: Props) {
 function Shelf({ label, area, courses, limit }: ShelfProps) {
   const id = useId();
   const visible = limit ? courses.slice(0, limit) : courses;
-  const hidden = visible.length < courses.length;
+  const more = !!limit && courses.length > 2;
 
   return (
-    <section className="st-shelf" aria-labelledby={id}>
+    <section
+      className="st-shelf"
+      data-size={Math.min(courses.length, 4)}
+      aria-labelledby={id}
+    >
       <header className="st-shelf-head">
         <Emblem
           sources={[area?.icon, courses[0].category?.icon]}
@@ -63,7 +71,7 @@ function Shelf({ label, area, courses, limit }: ShelfProps) {
             {courses.length === 1 ? "curso" : "cursos"}
           </span>
         </span>
-        {area && hidden && <More area={area} label={label} />}
+        {area && more && <More area={area} label={label} />}
       </header>
       <ul className="st-cards">
         {visible.map((course) => (

@@ -80,8 +80,31 @@
 }
 
 @media (max-width: 720px) {
+  .st-card-body {
+    gap: var(--space-1);
+  }
+
   .st-card-icon {
-    width: 64px;
+    width: 52px;
+    margin-bottom: var(--space-1);
+  }
+
+  .st-card-icon > .emblem {
+    scale: 0.75;
+  }
+
+  .st-card-body > h3 {
+    font-size: var(--size-ui);
+  }
+
+  .st-card-foot {
+    min-height: 0;
+    padding-block: var(--space-2);
+  }
+
+  .st-card-foot > [data-island] .st-item-cue {
+    flex: 1 1 auto;
+    justify-content: center;
   }
 }
 

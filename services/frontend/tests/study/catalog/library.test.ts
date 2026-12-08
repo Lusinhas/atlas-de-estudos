@@ -60,8 +60,9 @@ function render(query: string, collection: Collection = data) {
   return renderToStaticMarkup(createElement(Library, { url, data: collection }));
 }
 
-function crowded() {
-  const extra = ["algebra", "geometria", "estatistica"].map((slug, index) => ({
+function crowded(count = 3) {
+  const slugs = ["algebra", "geometria", "estatistica"].slice(0, count);
+  const extra = slugs.map((slug, index) => ({
     ...courses[0],
     id: slug,
     slug,
@@ -121,6 +122,19 @@ test("Ver todos aparece só quando a área tem mais cursos que a prateleira", ()
   expect(cards(html)).toBe(4);
   expect(scoped).not.toContain("Ver todos");
   expect(cards(scoped)).toBe(4);
+});
+
+test("as prateleiras informam o tamanho para ficar lado a lado quando cabem", () => {
+  const small = render("");
+  const three = render("", crowded(2));
+  const four = render("", crowded());
+
+  expect(small).toContain('<section class="st-shelf" data-size="1"');
+  expect(small).not.toContain("Ver todos");
+  expect(three).toContain('<section class="st-shelf" data-size="3"');
+  expect(three).toContain('href="/aulas?area=matematica">Ver todos');
+  expect(four).toContain('<section class="st-shelf" data-size="4"');
+  expect(render("?area=matematica")).toContain('data-scoped="true"');
 });
 
 test("a área vira o primeiro filtro da barra e os formatos usam nomes claros", () => {
