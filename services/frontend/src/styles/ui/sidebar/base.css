@@ -1,4 +1,6 @@
 .side {
+  --side-slot: 28px;
+  --side-gap: 10px;
   position: relative;
   z-index: 20;
   align-self: stretch;
@@ -59,7 +61,7 @@
   isolation: isolate;
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--side-gap);
   min-height: 36px;
   padding: 0 var(--space-3);
   border-radius: var(--radius-m);
@@ -76,6 +78,7 @@
   flex: none;
   width: 18px;
   height: 18px;
+  margin-inline: calc((var(--side-slot) - 18px) / 2);
 }
 
 .side .tab:hover {
@@ -153,7 +156,7 @@
 
 .side .side-sublink {
   min-height: 34px;
-  padding-inline-start: calc(var(--space-6) + 18px);
+  padding-inline-start: calc(var(--space-3) + var(--side-slot) + var(--side-gap));
 }
 
 .side-label {

@@ -25,12 +25,13 @@ test("a capa e a aula corretas aparecem diretamente no curso", async ({ page }) 
   await expect(
     page.getByRole("heading", { level: 1, name: "Matemática" }),
   ).toBeVisible();
-  const cover = page.locator('img[src*="/art/courses/matematica.webp"]');
-
-  await expect(cover).toBeVisible();
-  await expect
-    .poll(() => cover.evaluate((node) => (node as HTMLImageElement).naturalWidth))
-    .toBeGreaterThan(0);
+  await expect(page.getByRole("main").locator(".emblem").first()).toBeVisible();
+  await expect(
+    page
+      .getByRole("main")
+      .getByRole("link", { name: /Unidades do desenho/ })
+      .first(),
+  ).toBeVisible();
 
   expect(
     await page.locator("body").evaluate((node) => node.scrollWidth <= innerWidth + 1),

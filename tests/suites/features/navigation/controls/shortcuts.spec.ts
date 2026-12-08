@@ -91,7 +91,7 @@ async function shortcut(page: Page, name: string) {
 
   const drawer = page.locator("#secoes");
   if (!(await drawer.evaluate((node) => node.matches(":popover-open")))) {
-    await page.getByRole("button", { name: "Menu", exact: true }).click();
+    await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
   }
 
   return page

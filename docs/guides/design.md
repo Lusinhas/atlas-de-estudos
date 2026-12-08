@@ -12,7 +12,7 @@ O Atlas é uma plataforma de estudos para o vestibular, e sua interface tem a po
 | Seleção legível | A navegação marca a página aberta com um fundo sutil (`--nav-current`) e peso maior. Os controles de escolha — segmentos, filtros, abas locais e botões pressionados — usam o tom suave de destaque `--choice`, com texto `--choice-ink`, borda `--choice-line` e peso maior, nos dois temas. O preenchimento forte `--select` fica reservado ao que é marca por significado, como a bolha do cartão-resposta nas alternativas, e à dica do trilho. |
 | Entrar rápido, voltar devagar | Estados engajados chegam em 80 ms e voltam ao repouso em 280 ms. Superfícies se desenrolam na entrada e se recolhem na saída. |
 | Disciplina tipográfica | Dois pesos por tela: 400 na leitura e na navegação, 500 ou 600 nos controles e títulos. Um único título grande por tela. |
-| Identidade com restrição | Um recurso de estudo por tela: a letra do cartão-resposta na alternativa, o número da questão, o marca-texto no título do Início, a correção em vermelho, o carimbo de **Concluída**. Nunca empilhe esses recursos. |
+| Identidade com restrição | Um recurso de estudo por tela: a letra do cartão-resposta na alternativa, o número da questão, o marca-texto no título do Início, a correção em vermelho. Nunca empilhe esses recursos. |
 
 ## Tokens
 
@@ -58,7 +58,7 @@ Números em tabelas, horários e contagens usam algarismos tabulares. Não use c
 | --- | --- | --- |
 | `--duration-press` | 60 ms | Geometria da pressão. |
 | `--duration-instant` | 80 ms | Estado engajado: passagem do ponteiro, foco, aberto, selecionado. |
-| `--duration-quick` | 120 ms | Saídas curtas, trocas de rótulo, carimbos. |
+| `--duration-quick` | 120 ms | Saídas curtas e trocas de rótulo. |
 | `--duration-base` | 180 ms | Entrada de menus e sugestões, mudanças de tamanho, reordenação. |
 | `--duration-release` | 280 ms | Retorno das cores ao repouso. |
 | `--duration-slow` | 260 ms | Janelas, gaveta do celular, expansão de painéis, deslizamento da seleção. |
@@ -87,7 +87,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 
 ## Dados e metadados
 
-- Não encadeie fatos com pontos numa linha só. Agrupe por significado com `.facts` (ou `.fact` para um único dado): cada item traz um rótulo curto e um valor, em posições previsíveis.
+- Não encadeie fatos com pontos numa linha só. Agrupe por significado com `.facts` (ou `.fact` para um único dado): cada item traz um rótulo curto e um valor, em posições previsíveis. Em todo par de rótulo e valor (fatos, etiquetas de filtro, filtros escolhidos e dados do cabeçalho de página), o rótulo fica em `--text-soft` de peso normal e o valor, sobretudo o número, em negrito com o contraste pleno de `--text` e algarismos tabulares. O `PageHeader` já destaca o número inicial ou o valor depois de dois-pontos de cada item de `meta`.
 - Toda linha simples de metadados usa `.meta`, com um item por elemento filho: o ponto médio é desenhado pelo CSS entre os itens, com 8 px de cada lado em `--text-faint`, nunca abre uma linha quebrada e acompanha algarismos tabulares. Use-a nas linhas de lista e de cartão, nos cabeçalhos de lista, nos subtítulos de resultados e nos identificadores de questão e de caderno (“BL 2026 · Questão 1 · Matemática · Objetiva”). Não escreva o ponto no texto nem monte a linha com espaços. Fatos estruturados continuam em `.facts`, e ações nunca entram nessas linhas.
 - A linha de metadados do cabeçalho de página mostra cada fato numa etiqueta discreta.
 - Ações nunca entram na linha de dados: use `.action-row` logo depois do conteúdo.
@@ -101,7 +101,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `.group`, `.toolbar`, `.toolbar-divider`, `.push` | Botões vizinhos com bordas compartilhadas e barras de ferramentas. Use-os sempre que duas ações ficarem lado a lado. |
 | `.segmented` | Escolha entre poucas opções equivalentes, com rádios nativos, links ou botões. |
 | `.chip` com `.count` | Filtro aplicado e removível, numa linha acima dos resultados. |
-| `FilterBar`, `FacetMenu`, `FilterSheet`, `Chips`, `Select`, `Field` em `~/ui/filters` | Barra de filtros de um catálogo. `FilterBar` recebe `id`, `action`, `url`, `placeholder`, `facets` (cada um com `name`, `label`, `options` com `value`, `label` e `count`, e opcionalmente `all`, `multiple` e `more`), `extras` para os campos próprios de `more`, `total` (só anunciado aos leitores de tela depois de cada atualização; mostre a contagem no cabeçalho da lista), `more`, `moreTitle`, `label` e `keep` (parâmetros preservados no envio). Cada opção é um link com a consulta inteira, então tudo funciona sem JavaScript; nas listagens, `hydrateListing` liga `FilterControls`, que atualiza os resultados no lugar, troca a barra pela da página recebida, devolve o foco ao controle de origem e anuncia o novo total. |
+| `FilterBar`, `FacetMenu`, `FilterSheet`, `Chips`, `Select`, `Field` em `~/ui/filters` | Barra de filtros de um catálogo. `FilterBar` recebe `id`, `action`, `url`, `placeholder`, `facets` (cada um com `name`, `label`, `options` com `value`, `label` e `count`, e opcionalmente `all`, `multiple`, `more` e `align: "end"`, que leva um controle como a ordenação ao fim da barra, sempre com o valor atual e fora da contagem e da limpeza dos filtros), `extras` para os campos próprios de `more`, `total` (só anunciado aos leitores de tela depois de cada atualização; mostre a contagem no cabeçalho da lista), `more`, `moreTitle`, `label` e `keep` (parâmetros preservados no envio). Cada opção é um link com a consulta inteira, então tudo funciona sem JavaScript; nas listagens, `hydrateListing` liga `FilterControls`, que atualiza os resultados no lugar, troca a barra pela da página recebida, devolve o foco ao controle de origem e anuncia o novo total. |
 | `.tabs` | Abas locais de uma seção, logo abaixo do cabeçalho da página. |
 | Campos nativos, `.label`, `.hint`, `.field-error` | Formulários. Os campos já têm borda, foco e estado inválido. |
 | Caixas de seleção, opções e `role="switch"` | Escolhas. O aspecto vem de `controls/choice.css`. |
@@ -117,7 +117,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `<dialog>`, `.dialog-actions` | Confirmações. A abertura e o fechamento já são animados. |
 | `.menu`, `.menu-label`, `.menu-item` | Menu flutuante da Popover API, como o da conta e o da aparência. |
 | `.next-step` | Último bloco da coluna principal de uma página de detalhe, com o próximo passo. |
-| `.empty` | Estado vazio, com um caminho para continuar. |
+| `.empty` | Estado vazio, com um caminho para continuar: o ícone numa vaga neutra de 40 px à esquerda, alinhada à primeira linha, e o título curto, o texto e a ação na coluna da direita. |
 | `PageHeader` em `~/ui/page` | Cabeçalho de toda página: `eyebrow`, `title`, `description`, `meta`, `actions` e `art` ou `image`. |
 | `Crumb` em `~/ui/page` | Caminho da página, a partir do segundo nível. |
 | `Icon` em `~/ui/elements` | Único componente de ícone, com os nomes do vocabulário de `~/ui/glyphs`. |
@@ -145,7 +145,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Próximo passo | Toda página de detalhe termina a coluna principal com `.next-step`. |
 | Início | Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos." com a pilha de livros no estúdio. Os dois veem os cartões dos caminhos e a faixa **Sobre o Atlas**. |
 | Rodapé | Não há rodapé. **Mais**, no pé do menu lateral, reúne **Créditos das artes** (que leva à seção Sobre o Atlas do Início), **Documentação da API** e **Acesso da equipe** nas instalações abertas. Não crie mapas do site no fim das páginas. |
-| Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir**; concluído, fica verde com **Concluída**. |
+| Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir aula**; concluído, vira **Concluída** no tom suave de seleção (`--choice`), sem verde, carimbo, caixa alta ou etiqueta. Nas listas, um item concluído mostra só um ícone de confirmação discreto e preenchido. |
 
 ## Conta e configurações
 
@@ -216,6 +216,14 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 | Uma busca própria na página | A busca da barra superior |
 | `.strip`, `.strip-field`, faixa de fichas de área e botão **Buscar** ao lado da busca | `FilterBar` de `~/ui/filters`, com a área como filtro |
 | `Select` e `Field` de `~/ui/practice` | Os de `~/ui/filters`, com rótulo visível, dentro de `more` |
+| Página de conta ou de administração com navegação própria | `SettingsPage`, `SettingsSection` e `SettingRow` de `~/ui/settings`, com o `SettingsMenu` da área registrado em `application/routing/settings.ts` |
+| Menu **Minha conta** na barra, **Sincronizar aparelhos** e o painel de aparência na gaveta | Nada: a conta, a aparência e **Pausar animações** ficam na linha da conta, no pé do menu lateral |
+| Mapa do site ou créditos no rodapé | Nada: não há rodapé; os créditos e a documentação ficam no item **Mais** |
+| Pontos escritos no texto ou espaços entre metadados | `.meta`, com um item por elemento |
+| Rótulo e valor no mesmo peso | `.facts`, ou `<strong>` no valor, que o primitivo destaca |
+| Sobretítulo com barra ou traço colorido | `eyebrow` do `PageHeader`, que vira a etiqueta `.eyebrow.signal` |
+| `image="/art/..."` no `PageHeader` | `icon` com uma chave de cena, ou nada |
+| Componente interativo numa listagem servida em HTML | `Island` de `~/ui/islands`, registrado em `application/client/view.ts` |
 
 ## Restrições do build
 

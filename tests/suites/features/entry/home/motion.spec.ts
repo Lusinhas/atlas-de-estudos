@@ -103,12 +103,10 @@ test("o botão pausa as cenas e lembra a escolha", async ({ page, hasTouch }) =>
 });
 
 async function toggle(page: Page, name: string) {
-  const narrow = (page.viewportSize()?.width ?? 1440) < 1024;
-  const sheet = page.locator(narrow ? "#secoes" : "#aparencia-menu");
+  const sheet = page.locator("#aparencia-menu");
 
   if (!(await sheet.evaluate((node) => node.matches(":popover-open")))) {
-    const opener = narrow ? "Menu" : "Aparência";
-    await page.getByRole("button", { name: opener, exact: true }).click();
+    await page.getByRole("button", { name: "Aparência", exact: true }).click();
   }
 
   return sheet.getByRole("button", { name });

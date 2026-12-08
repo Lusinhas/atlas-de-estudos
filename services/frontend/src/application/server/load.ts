@@ -64,7 +64,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
     const offline = url.pathname === readerPath || url.pathname === "/caderno/sem-rede";
     if (offline && student?.accessRequired && !student.authenticated) {
       state.data = { offlineDisabled: true };
-    } else if (url.pathname === "/" && !landing && student?.accessRequired) {
+    } else if (url.pathname === "/" && !landing && student) {
       state.data = {
         accessRequired: true,
         authenticated: student.authenticated,

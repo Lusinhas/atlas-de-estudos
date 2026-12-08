@@ -61,6 +61,13 @@
   background: var(--line-strong);
 }
 
+.filters-end {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-bar);
+  margin-inline-start: auto;
+}
+
 @media (max-width: 720px) {
   .filters-search {
     flex: 1 1 0;
@@ -68,7 +75,8 @@
   }
 
   .filters-facets,
-  .filters-clear {
+  .filters-clear,
+  .filters-end {
     display: none;
   }
 }

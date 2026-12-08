@@ -145,7 +145,6 @@
   }
 
   .mast-tools > :not(.notebook, .login),
-  .mast-preferences,
   .mast-account {
     display: none;
   }
