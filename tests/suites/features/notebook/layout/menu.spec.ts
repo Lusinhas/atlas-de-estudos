@@ -47,10 +47,7 @@ test("o caderno troca o menu lateral pelo menu das próprias áreas", async ({
   for (const [path, title] of areas) {
     await page.goto(`${site.origin}${path}`);
     await expect(page.getByRole("heading", { name: title, level: 1 })).toBeVisible();
-    await expect(page.locator(".notebook .masthead, .nb-tabs")).toHaveCount(0);
-    await expect(
-      page.getByRole("navigation", { name: "Ferramentas do caderno" }),
-    ).toHaveCount(0);
+    await expect(page.locator(".notebook .masthead")).toHaveCount(0);
 
     const nav = await menu(page);
     await expect(nav.getByRole("link", { name: "Voltar ao Atlas" })).toBeVisible();

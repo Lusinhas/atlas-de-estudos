@@ -3,76 +3,93 @@ import { followRecords } from "~/features/sync/local";
 import { setStatus } from "~/features/sync/status";
 
 const root = { dataset: {} as Record<string, string | undefined> };
+const saved = ["window", "document"].map((name) => [
+  name,
+  Object.getOwnPropertyDescriptor(globalThis, name),
+]) as [string, PropertyDescriptor | undefined][];
 
 beforeEach(() => {
-  Object.assign(globalThis, {
+  for (const [name, value] of Object.entries({
     window: new EventTarget(),
     document: { documentElement: root },
-  });
+  })) {
+    Object.defineProperty(globalThis, name, { configurable: true, value });
+  }
 });
 
 afterEach(() => {
   setStatus({ phase: "waiting", live: false, lastSyncAt: undefined });
   root.dataset.student = undefined;
-  Reflect.deleteProperty(globalThis, "window");
-  Reflect.deleteProperty(globalThis, "document");
+
+  for (const [name, original] of saved) {
+    if (original) {
+      Object.defineProperty(globalThis, name, original);
+    } else {
+      Reflect.deleteProperty(globalThis, name);
+    }
+  }
 });
 
 test("com conta, a leitura espera a primeira troca e acompanha cada mudança", async () => {
   root.dataset.student = "ana";
-  const seen: number[] = [];
+  const seen = new Applied<number>();
   let reads = 0;
-  const stop = followRecords(
-    async () => ++reads,
-    (value) => seen.push(value),
-  );
+  const stop = followRecords(async () => ++reads, seen.apply);
 
-  await Bun.sleep(10);
-  expect(seen).toEqual([]);
+  await settled();
+  expect(seen.values).toEqual([]);
 
   setStatus({ phase: "synced", lastSyncAt: "2026-12-08T10:00:00Z" });
-  await until(() => seen.length === 1);
+  await seen.next();
   window.dispatchEvent(new Event("atlas-notebook"));
-  await until(() => seen.length === 2);
+  await seen.next();
   stop();
   window.dispatchEvent(new Event("atlas-notebook"));
-  await Bun.sleep(10);
+  await settled();
 
-  expect(seen).toEqual([1, 2]);
+  expect(seen.values).toEqual([1, 2]);
 });
 
 test("uma troca que falha também libera a leitura do que está no aparelho", async () => {
   root.dataset.student = "ana";
-  const seen: string[] = [];
-  const stop = followRecords(
-    async () => "local",
-    (value) => seen.push(value),
-  );
+  const seen = new Applied<string>();
+  const stop = followRecords(async () => "local", seen.apply);
 
   setStatus({ phase: "offline" });
-  await until(() => seen.length === 1);
+  await seen.next();
   stop();
 
-  expect(seen).toEqual(["local"]);
+  expect(seen.values).toEqual(["local"]);
 });
 
 test("sem conta, a leitura acontece logo", async () => {
-  const seen: string[] = [];
-  const stop = followRecords(
-    async () => "visita",
-    (value) => seen.push(value),
-  );
+  const seen = new Applied<string>();
+  const stop = followRecords(async () => "visita", seen.apply);
 
-  await until(() => seen.length === 1);
+  await seen.next();
   stop();
 
-  expect(seen).toEqual(["visita"]);
+  expect(seen.values).toEqual(["visita"]);
 });
 
-async function until(check: () => boolean) {
-  for (let attempt = 0; attempt < 50 && !check(); attempt += 1) {
-    await Bun.sleep(5);
-  }
+class Applied<T> {
+  values: T[] = [];
+  private waiting: (() => void)[] = [];
 
-  expect(check()).toBe(true);
+  apply = (value: T) => {
+    this.values.push(value);
+    this.waiting.splice(0).forEach((resolve) => {
+      resolve();
+    });
+  };
+
+  next() {
+    return new Promise<void>((resolve) => this.waiting.push(resolve));
+  }
+}
+
+async function settled() {
+  for (let turn = 0; turn < 10; turn += 1) {
+    await Promise.resolve();
+  }
 }
