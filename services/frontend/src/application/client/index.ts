@@ -5,7 +5,7 @@ import { isListing } from "~/application/routing/section";
 import { watchAccess } from "~/features/identity/access";
 import { watchAppearance } from "~/ui/appearance";
 import { hydrateListing } from "~/ui/catalog";
-import { watchConnection } from "~/ui/header";
+import { watchConnection, watchSync } from "~/ui/header";
 import { Atlas } from "./app";
 import { entryMotion } from "./motion";
 import { islands, view } from "./view";
@@ -21,6 +21,7 @@ if (payload?.textContent && root) {
   watchAppearance();
   entryMotion();
   watchConnection();
+  watchSync();
 
   if (isListing(page)) {
     hydrateListing(root, islands);

@@ -7,5 +7,11 @@ export {
   sectionSlide,
 } from "./order";
 export * from "./side";
-export { watchConnection } from "./status";
+export {
+  announceSync,
+  type SyncNote,
+  syncEvent,
+  watchConnection,
+  watchSync,
+} from "./status";
 export * from "./view";

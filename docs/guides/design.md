@@ -181,7 +181,7 @@ A página tem até 1320 px de largura com margens de 16 a 40 px. Use somente os 
 
 - Alvos de toque têm pelo menos 44 px nas telas estreitas e com ponteiro de toque.
 - Textos atendem a WCAG 2.2 AA nos dois temas. Bordas de controle usam `--control-line`.
-- Todo controle mostra o anel de foco de 2 px. Não remova o contorno sem oferecer outro indicador.
+- Todo controle mostra o anel de foco de 2 px em `--focus`: o azul de caneta no tema claro e um azul-claro (`#7aa2ff`) no escuro, com pelo menos 5:1 sobre as superfícies e o fundo de seleção. Não remova o contorno sem oferecer outro indicador.
 - A raiz declara `scroll-padding-top` com a altura da barra, para o foco e as âncoras nunca ficarem sob ela.
 
 ## Estados de correção
