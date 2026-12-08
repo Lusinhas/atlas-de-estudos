@@ -347,10 +347,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ## [search/](../../services/frontend/src/styles/search/)
 
 - [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o menu de sugestões do cabeçalho, a página de busca, as linhas de resultado e as caixas de grupo.
-- [page.css](../../services/frontend/src/styles/search/page.css) — Separa a barra de filtros dos resultados, apresenta a situação da consulta como texto simples, sem marcador de cor, e organiza o convite da página sem termo, com o ícone, o texto e **Buscar no Atlas**, que desce para a linha seguinte no celular.
-- [results.css](../../services/frontend/src/styles/search/results.css) — Desenha as linhas de resultado com o ícone na cor da área, o título em até duas linhas, o contexto em letra pequena sobre a linha `.meta` compartilhada, que separa as partes por pontos, com o tipo destacado na cor da área, e a seta que avança sob o ponteiro, além do link para todas as questões, e esconde a seta no celular.
-- [groups.css](../../services/frontend/src/styles/search/groups.css) — Espaça as caixas de resultados e atalhos, mantém numa linha a contagem do título de cada caixa e organiza a lista de dicas da busca sem resultados.
-- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões numa janela flutuante revelada de cima para baixo, destaca a opção ativa com as cores de seleção, colore o ícone pela área, separa o tipo e o contexto e dá acesso a todos os resultados.
+- [page.css](../../services/frontend/src/styles/search/page.css) — Separa a barra de filtros dos resultados e apresenta a situação da consulta como texto simples, sem marcador de cor.
+- [results.css](../../services/frontend/src/styles/search/results.css) — Desenha as linhas de resultado com o ícone num ladrilho neutro, o título em até duas linhas, o contexto em letra pequena sobre a linha `.meta` compartilhada, que separa as partes por pontos, com o tipo no mesmo tom discreto, e a seta que avança sob o ponteiro, além do link para todas as questões, separado por um fio, e esconde a seta no celular.
+- [groups.css](../../services/frontend/src/styles/search/groups.css) — Espaça as caixas de resultados e atalhos, recorta os cantos de cada caixa e mantém numa linha a contagem do cabeçalho.
+- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões numa janela flutuante revelada de cima para baixo, destaca a opção ativa com as cores de seleção, mostra o ícone num ladrilho neutro, separa o tipo e o contexto e dá acesso a todos os resultados.
 
 ## [study/](../../services/frontend/src/styles/study/)
 
@@ -594,7 +594,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Fixa a barra superior de `--bar-height` no topo numa grade de três colunas que centraliza a busca entre o grupo da marca e o grupo dos atalhos. Os botões da barra têm 40 px, ou 44 px no toque. Abaixo de 1600 px os atalhos mostram só o ícone com o nome acessível e a dica; abaixo de 1024 px a barra deixa de ser fixa, mostra **Menu**, a lupa, o caderno e **Entrar**, e esconde os demais atalhos, que vão para a gaveta.
 - [public.css](../../services/frontend/src/styles/ui/header/public.css) — Desenha a barra pública das instalações protegidas: a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** e **Entrar**, com os atalhos numa linha rolável no celular. No celular, a barra fica numa só linha, sem os atalhos.
 - [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Ancora o menu **Aparência** da barra sob seu botão quando o navegador oferece posicionamento por âncora e o alinha à direita sob a barra nos demais.
-- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um campo largo com lupa, atalho de teclado e botão de envio, o acesso de entrada do acervo restrito e, abaixo de 1024 px, a folha de busca que se desenrola do topo quando a lupa é tocada. No celular, a folha da busca também recolhe a cortina e esmaece o fundo ao fechar.
+- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um campo largo com lupa, atalho de teclado e botão de envio, o acesso de entrada do acervo restrito e, abaixo de 1024 px, a folha de busca que se desenrola do topo quando a lupa é tocada, por uma animação de cortina que termina sem recorte, para que as sugestões apareçam inteiras e recebam o toque. Ao fechar, a folha recolhe a cortina e esmaece o fundo.
 
 ### [ui/sidebar/](../../services/frontend/src/styles/ui/sidebar/)
 

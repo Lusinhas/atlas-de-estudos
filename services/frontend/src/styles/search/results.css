@@ -33,10 +33,10 @@
   place-items: center;
   width: 2.25rem;
   height: 2.25rem;
-  border: 1px solid var(--area-line);
+  border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
-  color: var(--area);
+  background: var(--raised);
+  color: var(--text-soft);
 }
 
 .search-copy {
@@ -64,11 +64,6 @@
   font-size: var(--size-small);
 }
 
-.search-kind {
-  color: var(--area);
-  font-weight: var(--weight-strong);
-}
-
 .search-result > .icon:last-child {
   flex: none;
   color: var(--text-faint);
@@ -89,6 +84,7 @@
   gap: var(--space-3);
   min-height: 48px;
   padding: 0 var(--pad-box);
+  border-top: 1px solid var(--line);
   color: var(--link);
   font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
   text-decoration: none;

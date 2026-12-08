@@ -59,3 +59,9 @@ export function nextIndex(current: number, size: number, forward: boolean) {
 
   return (start + offset + size) % size;
 }
+
+export function openSheet(element: Element) {
+  const sheet = element.closest<HTMLElement>("[popover]");
+
+  return sheet?.matches(":popover-open") ? sheet : null;
+}

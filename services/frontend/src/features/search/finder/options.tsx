@@ -31,7 +31,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
             data-invert=""
             onMouseEnter={() => setActive(i)}
           >
-            <span className={`cue ${item.icon}`}>
+            <span className="cue">
               <Icon name={item.icon} size={16} />
             </span>
             <span className="match">
@@ -43,7 +43,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
                 )}
               </strong>
               <small>
-                <span>{item.kind}</span>
+                {item.kind && <span>{item.kind}</span>}
                 {item.context.map((fact) => (
                   <span key={fact}>{fact}</span>
                 ))}

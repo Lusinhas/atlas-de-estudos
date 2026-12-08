@@ -15,11 +15,10 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
       {groups.map(({ kind, items }) => (
         <section
           key={kind.key}
-          className="board search-group"
-          data-area={kind.area}
+          className="sheet search-group"
           aria-labelledby={`busca-${kind.key}`}
         >
-          <header className="board-head">
+          <header className="sheet-head">
             <h2 id={`busca-${kind.key}`}>{kind.label}</h2>
             <p>
               {items.length} {items.length === 1 ? "resultado" : "resultados"}
@@ -52,7 +51,7 @@ export function Entry({ item }: { item: Result }) {
           {question ? <Prose compact="result" text={item.title} /> : item.title}
         </h3>
         <span className="meta search-context">
-          <span className="search-kind">{item.kind}</span>
+          {item.kind && <span>{item.kind}</span>}
           {item.context.map((fact) => (
             <span key={fact}>{fact}</span>
           ))}

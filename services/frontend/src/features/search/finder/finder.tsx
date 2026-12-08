@@ -1,7 +1,7 @@
 import { type KeyboardEvent, useEffect, useRef, useState } from "react";
 import { Icon } from "~/ui/elements";
 import { useMatches } from "./control";
-import { nextIndex, useSearchShortcut } from "./keys";
+import { nextIndex, openSheet, useSearchShortcut } from "./keys";
 import { Options } from "./options";
 
 export function Finder({ initial }: { initial: string }) {
@@ -9,6 +9,7 @@ export function Finder({ initial }: { initial: string }) {
   const [open, setOpen] = useState<boolean>();
   const [active, setActive] = useState(-1);
   const input = useRef<HTMLInputElement>(null);
+  const cleared = useRef(false);
   const { items, label } = useMatches(term, open === true);
   useSearchShortcut(input);
 
@@ -21,6 +22,43 @@ export function Finder({ initial }: { initial: string }) {
   function show(value: string) {
     setTerm(value);
     setOpen(true);
+  }
+
+  function close() {
+    setOpen(false);
+    setActive(-1);
+  }
+
+  function change(value: string) {
+    if (cleared.current) {
+      cleared.current = false;
+      setTerm(value);
+      return;
+    }
+
+    show(value);
+    setActive(-1);
+  }
+
+  function dismiss(event: KeyboardEvent<HTMLFormElement>) {
+    const value = input.current?.value ?? "";
+    const sheet = openSheet(event.currentTarget);
+    cleared.current = false;
+
+    if (event.key !== "Escape") {
+      return;
+    }
+
+    if (open && !(sheet && !value.trim())) {
+      event.preventDefault();
+      input.current?.focus();
+      close();
+    } else if (sheet) {
+      event.preventDefault();
+      sheet.hidePopover();
+    } else {
+      cleared.current = value !== "";
+    }
   }
 
   function navigate(event: KeyboardEvent<HTMLInputElement>) {
@@ -42,18 +80,10 @@ export function Finder({ initial }: { initial: string }) {
       className="finder"
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) {
-          setOpen(false);
-          setActive(-1);
+          close();
         }
       }}
-      onKeyDown={(event) => {
-        if (event.key === "Escape" && open) {
-          event.preventDefault();
-          input.current?.focus();
-          setOpen(false);
-          setActive(-1);
-        }
-      }}
+      onKeyDown={dismiss}
     >
       <input
         type="search"
@@ -71,10 +101,7 @@ export function Finder({ initial }: { initial: string }) {
         name="busca"
         placeholder="Encontre aulas, temas e questões"
         defaultValue={initial}
-        onChange={(e) => {
-          show(e.currentTarget.value);
-          setActive(-1);
-        }}
+        onChange={(e) => change(e.currentTarget.value)}
         maxLength={160}
         onFocus={(event) => show(event.currentTarget.value)}
         onClick={(event) => show(event.currentTarget.value)}
