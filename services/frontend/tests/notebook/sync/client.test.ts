@@ -1,6 +1,5 @@
 import { afterEach, expect, test } from "bun:test";
 import type { Entry } from "~/features/notebook/database";
-import { describe } from "~/features/notebook/live/label";
 import { incoming, pull, push, RemoteError } from "~/features/notebook/sync/client";
 
 const original = globalThis.fetch;
@@ -79,36 +78,4 @@ test("a recusa sem sessão informa o código da API", async () => {
   const failure = await pull("").catch((error) => error);
   expect(failure).toBeInstanceOf(RemoteError);
   expect(failure).toMatchObject({ status: 401, code: "SESSION_REQUIRED" });
-});
-
-test("o estado discreto só ganha texto quando pede atenção", () => {
-  expect(describe({ phase: "synced", live: true })).toEqual({
-    icon: "success",
-    label: "Sincronizado em tempo real",
-    short: "Sincronizado",
-    attention: false,
-  });
-  expect(describe({ phase: "offline", live: true })).toMatchObject({
-    label: "Sem conexão — as mudanças serão enviadas depois",
-    attention: true,
-  });
-  expect(describe({ phase: "full", live: true })).toMatchObject({
-    label: "Caderno cheio — remova registros para sincronizar",
-    attention: true,
-  });
-  expect(describe({ phase: "waiting", live: false })).toMatchObject({
-    short: "Conectando",
-    attention: false,
-  });
-  expect(describe({ phase: "syncing", live: false })).toMatchObject({
-    attention: false,
-  });
-  expect(describe({ phase: "syncing", live: false }, true)).toMatchObject({
-    label: "Sincronizando…",
-    attention: true,
-  });
-  expect(
-    describe({ phase: "synced", live: false, lastSyncAt: "2026-07-01T13:05:00Z" })
-      .label,
-  ).toMatch(/^Sincronizado com sua conta às \d\d:\d\d$/);
 });

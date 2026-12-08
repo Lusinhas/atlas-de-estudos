@@ -23,7 +23,7 @@ const troubles: Partial<Record<Status["phase"], string>> = {
   failed: "Sincronização pendente",
 };
 
-export function describe(status: Status, slow = false): Shown {
+export function describe(status: Status): Shown {
   const trouble = troubles[status.phase];
 
   if (trouble) {
@@ -38,7 +38,7 @@ export function describe(status: Status, slow = false): Shown {
     return { icon: "success", label: "Sincronizado em tempo real", ...calm };
   }
 
-  if (slow) {
+  if (status.slow) {
     return { icon: "sync", label: "Sincronizando…", attention: true };
   }
 

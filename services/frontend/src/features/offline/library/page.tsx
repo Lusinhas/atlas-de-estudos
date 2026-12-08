@@ -6,9 +6,9 @@ import { Picker } from "./picker";
 import { Saved } from "./saved";
 import { type Downloads, useDownloads } from "./state";
 
-type Props = { initial: Choice[] | null; lesson?: string | null };
+type Props = { initial: Choice[] | null; lesson?: string | null; guest: boolean };
 
-export function Offline({ initial, lesson }: Props) {
+export function Offline({ initial, lesson, guest }: Props) {
   const [choices, setChoices] = useState(initial);
   const [retrying, setRetrying] = useState(false);
   const downloads = useDownloads(choices ?? [], lesson);
@@ -24,7 +24,7 @@ export function Offline({ initial, lesson }: Props) {
   }
 
   return (
-    <Frame path="/caderno/sem-rede" guest>
+    <Frame path="/caderno/sem-rede" guest={guest}>
       <Support />
       <Box id="nb-picker-title" title="Baixar um conjunto" className="nb-picker">
         <Catalog

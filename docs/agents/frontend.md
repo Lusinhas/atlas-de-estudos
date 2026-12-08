@@ -499,8 +499,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [access.ts](../../services/frontend/src/features/notebook/screens/access.ts) — Lê a sessão do estudante no carregamento do servidor e entrega à página se há conta e se o cadastro está aberto.
 - [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante Entre para usar seu caderno, com Entrar e Criar conta voltando à mesma página e a folha pautada do que o caderno guarda.
 - [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
-- [notices.tsx](../../services/frontend/src/features/notebook/screens/notices.tsx) — Explica a leitura sem rede indisponível com sessão, leva /sincronizar ao caderno e mostra o aviso de que a sincronização acontece pela conta.
-- [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela de cada rota entre visitante, conta, leitura sem rede e a página antiga de sincronização.
+- [notices.tsx](../../services/frontend/src/features/notebook/screens/notices.tsx) — Mostra no caderno o aviso de que a sincronização acontece pela conta quando a pessoa chega do endereço antigo /sincronizar.
+- [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela de cada rota entre visitante, conta e leitura sem rede, com a biblioteca offline nas abas do caderno para quem entrou.
 
 **[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
 
@@ -516,7 +516,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [engine.ts](../../services/frontend/src/features/notebook/sync/engine.ts) — Recebe as páginas pelo cursor, envia os registros pendentes em lotes de até 100 e 1 MiB e divide o lote grande demais.
 - [index.ts](../../services/frontend/src/features/notebook/sync/index.ts) — Expõe a troca, o cliente e o estado da sincronização.
 - [merge.ts](../../services/frontend/src/features/notebook/sync/merge.ts) — Concilia registros recebidos, guarda como cópia a versão local divergente e marca os envios confirmados.
-- [status.ts](../../services/frontend/src/features/notebook/sync/status.ts) — Mantém o estado da sincronização para os componentes e para o socket.
+- [status.ts](../../services/frontend/src/features/notebook/sync/status.ts) — Mantém o estado da sincronização para os componentes e para o socket, marca a troca demorada depois de 800 ms e leva o mesmo texto à nota do menu da conta.
 
 **[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
 
@@ -548,7 +548,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/offline/library/](../../services/frontend/src/features/offline/library/)**
 
 - [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a página da biblioteca sem rede e reexporta a consulta ao catálogo.
-- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio com Explorar aulas e a biblioteca do aparelho.
+- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio com Explorar aulas e a biblioteca do aparelho, com as abas do caderno para quem entrou.
 - [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, já com a preseleção de ?aula=, o tamanho calculado ao escolher e Baixar no aparelho, em três etapas animadas.
 - [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com Abrir sem rede como ação de cada linha e Remover separado.
 - [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém a aula escolhida, consulta o conjunto ao escolher, calcula o tamanho e guarda o pacote no aparelho.

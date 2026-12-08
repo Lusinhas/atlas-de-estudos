@@ -29,24 +29,6 @@
   margin-top: var(--space-2);
 }
 
-.nb-moved {
-  display: grid;
-  justify-items: start;
-  gap: var(--space-4);
-  max-width: 40rem;
-  padding-block: var(--space-10);
-}
-
-.nb-moved > h1 {
-  font-size: var(--display-m);
-}
-
-.nb-moved > p {
-  color: var(--text-soft);
-  font-size: var(--size-lead);
-  line-height: 1.55;
-}
-
 @media (max-width: 960px) {
   .nb-guest {
     grid-template-columns: minmax(0, 1fr);

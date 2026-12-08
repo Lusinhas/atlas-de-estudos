@@ -1,14 +1,9 @@
-import { useEffect, useState } from "react";
 import { useSyncStatus } from "~/features/notebook/sync";
 import { Icon } from "~/ui/elements";
 import { describe } from "./label";
 
-const patience = 800;
-
 export function SyncStatus() {
-  const status = useSyncStatus();
-  const slow = useLate(status.phase === "syncing" && !status.live, patience);
-  const shown = describe(status, slow);
+  const shown = describe(useSyncStatus());
 
   return (
     <p
@@ -31,21 +26,4 @@ export function SyncStatus() {
       )}
     </p>
   );
-}
-
-function useLate(flag: boolean, delay: number) {
-  const [late, setLate] = useState(false);
-
-  useEffect(() => {
-    if (!flag) {
-      setLate(false);
-      return;
-    }
-
-    const timer = setTimeout(() => setLate(true), delay);
-
-    return () => clearTimeout(timer);
-  }, [flag, delay]);
-
-  return late;
 }

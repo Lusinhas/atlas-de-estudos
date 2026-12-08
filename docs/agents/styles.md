@@ -172,7 +172,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [notebook/account/](../../services/frontend/src/styles/notebook/account/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a entrada do visitante, a oferta de importação e o estado da sincronização.
-- [guest.css](../../services/frontend/src/styles/notebook/account/guest.css) — Põe o convite Entre para usar seu caderno ao lado da folha pautada e a empilha no celular, além da página antiga de sincronização.
+- [guest.css](../../services/frontend/src/styles/notebook/account/guest.css) — Põe o convite Entre para usar seu caderno ao lado da folha pautada e a empilha no celular.
 - [offer.css](../../services/frontend/src/styles/notebook/account/offer.css) — Desenha a oferta de adicionar as anotações do aparelho, a versão discreta depois de Agora não e a entrada e a saída animadas.
 - [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Deixa o estado da sincronização discreto no fim da faixa das abas, com ícone e rótulo curto numa largura reservada, só o ícone no celular, e destaca o texto dos estados que pedem atenção.
 
