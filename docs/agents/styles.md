@@ -25,7 +25,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/documentation/frame/index.ts) — Reúne a página, o bloco de informações, a faixa de ferramentas e os campos do Swagger.
 - [layout.css](../../services/frontend/src/styles/documentation/frame/layout.css) — Dispõe o conteúdo do leitor em grade, que empilha no celular. Aplica a fonte de texto, a fonte de código nos exemplos e a fonte de interface com algarismos tabulares nos caminhos, tipos, modelos e códigos de resposta, além da cor dos links, do contorno de foco e do carregamento nas cores do Atlas.
-- [info.css](../../services/frontend/src/styles/documentation/frame/info.css) — Apresenta o título do contrato, as etiquetas de versão e a descrição em um painel com faixa de cabeçalho.
+- [info.css](../../services/frontend/src/styles/documentation/frame/info.css) — Apresenta o título do contrato, as etiquetas neutras de versão, inclusive a do OpenAPI, e a descrição em um painel com faixa de cabeçalho.
 - [toolbar.css](../../services/frontend/src/styles/documentation/frame/toolbar.css) — Reúne servidores e filtro por tag numa faixa de ferramentas, com o aviso de erro do contrato e o empilhamento no celular.
 - [fields.css](../../services/frontend/src/styles/documentation/frame/fields.css) — Ajusta seletores, campos e o filtro por tag aos poços do Atlas e mantém o seletor nativo nas cores forçadas.
 
@@ -34,14 +34,14 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/documentation/operations/index.ts) — Reúne grupos, operações, parâmetros e respostas.
 - [tags.css](../../services/frontend/src/styles/documentation/operations/tags.css) — Reúne as tags em um painel de linhas com passagem do ponteiro e botões de abertura com área de toque ampla.
 - [summary.css](../../services/frontend/src/styles/documentation/operations/summary.css) — Apresenta cada operação como linha separada por fios, sem faixa lateral, com o selo do método na cor correspondente, e organiza o caminho e a descrição do resumo, que desce para a linha seguinte no celular.
-- [params.css](../../services/frontend/src/styles/documentation/operations/params.css) — Converte os cabeçalhos de seção em faixas de título e estiliza descrições e tabelas de parâmetros sem caixa alta.
-- [responses.css](../../services/frontend/src/styles/documentation/operations/responses.css) — Fixa as colunas das respostas e as empilha no celular para manter os links dentro da tela.
+- [params.css](../../services/frontend/src/styles/documentation/operations/params.css) — Converte os cabeçalhos de seção em faixas de título e estiliza descrições e tabelas de parâmetros sem caixa alta, com a marca **obrigatório** em tom discreto.
+- [responses.css](../../services/frontend/src/styles/documentation/operations/responses.css) — Fixa as colunas das respostas, com o código numa coluna que não quebra a palavra, mostra o tipo de mídia e a nota do cabeçalho `Accept` em tons neutros e empilha as colunas no celular para manter os links dentro da tela.
 
 ### [documentation/schemas/](../../services/frontend/src/styles/documentation/schemas/)
 
 - [index.ts](../../services/frontend/src/styles/documentation/schemas/index.ts) — Reúne exemplos e esquemas do contrato.
 - [examples.css](../../services/frontend/src/styles/documentation/schemas/examples.css) — Ajusta as abas de exemplo, os blocos de código sobre o fundo do Atlas e os botões de cópia e download, com o ícone de cópia desenhado em máscara.
-- [models.css](../../services/frontend/src/styles/documentation/schemas/models.css) — Apresenta a seção de esquemas em um painel com faixa de título e cada modelo JSON Schema em uma linha com tipos e restrições.
+- [models.css](../../services/frontend/src/styles/documentation/schemas/models.css) — Apresenta a seção de esquemas em um painel com o botão de abertura na altura dos controles e cada modelo JSON Schema em uma linha com tipos e restrições.
 
 ## [verification/](../../services/frontend/src/styles/verification/)
 

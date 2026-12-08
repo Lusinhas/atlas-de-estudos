@@ -50,7 +50,12 @@
 
 #swagger-ui .parameter__name.required span,
 #swagger-ui .parameter__name.required::after {
-  color: var(--danger);
+  color: var(--text-soft);
+}
+
+#swagger-ui .parameter__name.required::after {
+  content: "obrigatório";
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
 }
 
 #swagger-ui .parameter__type,
