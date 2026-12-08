@@ -216,6 +216,14 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 | Uma busca própria na página | A busca da barra superior |
 | `.strip`, `.strip-field`, faixa de fichas de área e botão **Buscar** ao lado da busca | `FilterBar` de `~/ui/filters`, com a área como filtro |
 | `Select` e `Field` de `~/ui/practice` | Os de `~/ui/filters`, com rótulo visível, dentro de `more` |
+| Página de conta ou de administração com navegação própria | `SettingsPage`, `SettingsSection` e `SettingRow` de `~/ui/settings`, com o `SettingsMenu` da área registrado em `application/routing/settings.ts` |
+| Menu **Minha conta** na barra, **Sincronizar aparelhos** e o painel de aparência na gaveta | Nada: a conta, a aparência e **Pausar animações** ficam na linha da conta, no pé do menu lateral |
+| Mapa do site ou créditos no rodapé | Nada: não há rodapé; os créditos e a documentação ficam no item **Mais** |
+| Pontos escritos no texto ou espaços entre metadados | `.meta`, com um item por elemento |
+| Rótulo e valor no mesmo peso | `.facts`, ou `<strong>` no valor, que o primitivo destaca |
+| Sobretítulo com barra ou traço colorido | `eyebrow` do `PageHeader`, que vira a etiqueta `.eyebrow.signal` |
+| `image="/art/..."` no `PageHeader` | `icon` com uma chave de cena, ou nada |
+| Componente interativo numa listagem servida em HTML | `Island` de `~/ui/islands`, registrado em `application/client/view.ts` |
 
 ## Restrições do build
 

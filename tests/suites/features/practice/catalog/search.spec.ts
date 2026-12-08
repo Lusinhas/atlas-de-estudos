@@ -4,10 +4,15 @@ test.use({ reducedMotion: "reduce" });
 
 test("o catálogo preserva a busca global e normaliza os filtros nativos", async ({
   page,
+  hasTouch,
 }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/questoes");
+
+  if (hasTouch) {
+    await page.getByRole("button", { name: "Buscar no Atlas" }).first().click();
+  }
 
   const search = page.getByRole("combobox", { name: "Buscar em todo o Atlas" });
   await search.focus();
