@@ -1,8 +1,8 @@
 import { useId } from "react";
 import { type AreaFacet, type Course, groups } from "~/features/study/course";
-import { Blank } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
 import { Emblem } from "~/ui/emblem";
+import { EmptyState } from "~/ui/page";
 import { CourseCard } from "./card";
 
 interface Props {
@@ -110,9 +110,9 @@ function Empty({ scoped }: { scoped: boolean }) {
   return (
     <div className="sheet">
       <div className="sheet-body">
-        <Blank icon="lesson" title={title} action={action}>
+        <EmptyState status icon="lesson" title={title} action={action}>
           {text}
-        </Blank>
+        </EmptyState>
       </div>
     </div>
   );

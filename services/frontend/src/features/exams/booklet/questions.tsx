@@ -1,8 +1,9 @@
-import { BoxHead, Empty, Row, range } from "~/features/practice/layout";
+import { BoxHead, Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
 import { rowAnchor } from "~/features/questions/sheet";
 import { Prose } from "~/ui/content/prose";
+import { EmptyState } from "~/ui/page";
 import { caption, Pages, padded, snippet } from "~/ui/practice";
 import type { Exam } from "./exam";
 
@@ -31,9 +32,9 @@ export function Questions({ url, exam, questions }: Props) {
         ]}
       />
       {!total && (
-        <Empty icon="question" title="Questões ainda não separadas">
+        <EmptyState status icon="question" title="Questões ainda não separadas">
           As questões deste caderno ainda não foram individualizadas.
-        </Empty>
+        </EmptyState>
       )}
       <ul className="pr-list" aria-label="Questões do caderno">
         {questions.items.map((q) => (

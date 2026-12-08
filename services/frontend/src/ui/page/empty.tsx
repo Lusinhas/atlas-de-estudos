@@ -5,13 +5,15 @@ interface EmptyStateProps {
   icon: string;
   title: string;
   heading?: "h2" | "h3";
+  status?: boolean;
   children: ReactNode;
+  action?: ReactNode;
   actions?: ReactNode;
   id?: string;
 }
 
 export function EmptyState(props: EmptyStateProps) {
-  const { icon, title, heading: Heading = "h3", children, actions } = props;
+  const { icon, title, heading: Heading = "h3", status, children, actions } = props;
 
   return (
     <div className="empty">
@@ -19,7 +21,8 @@ export function EmptyState(props: EmptyStateProps) {
         <Icon name={icon} size={20} />
       </span>
       <Heading id={props.id}>{title}</Heading>
-      <p>{children}</p>
+      <p role={status ? "status" : undefined}>{children}</p>
+      {props.action}
       {actions && <div className="empty-actions">{actions}</div>}
     </div>
   );

@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import type { Course } from "~/features/study/course";
-import { Blank, CourseIcon, Data, Meter, Panel } from "~/features/study/layout";
+import { CourseIcon, Data, Meter, Panel } from "~/features/study/layout";
 import { places } from "~/features/study/routing";
 import { introductions } from "~/features/training/directory/copy";
 import {
@@ -11,7 +11,7 @@ import {
   useCourseProgress,
 } from "~/features/training/stages";
 import { Icon, Toast } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
+import { Crumb, EmptyState } from "~/ui/page";
 import { Activities } from "./activities";
 import { Overview } from "./overview";
 
@@ -109,9 +109,9 @@ function Vacant() {
 
   return (
     <Panel title="Etapas do treino">
-      <Blank icon="track" title="Atividades em preparação" action={action}>
+      <EmptyState status icon="track" title="Atividades em preparação" action={action}>
         As atividades deste treino ainda não foram publicadas.
-      </Blank>
+      </EmptyState>
     </Panel>
   );
 }

@@ -51,15 +51,6 @@ function trackPress(control: HTMLElement) {
   };
 }
 
-export function Empty({ title, children }: Content & { title: string }) {
-  return (
-    <section className="panel empty">
-      <h2>{title}</h2>
-      {children}
-    </section>
-  );
-}
-
 export function ButtonLink({
   href,
   primary,

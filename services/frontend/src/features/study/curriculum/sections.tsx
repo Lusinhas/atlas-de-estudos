@@ -1,7 +1,8 @@
 import type { Lesson } from "~/features/reading/publication";
 import { amount, groups } from "~/features/study/course";
-import { Blank, Panel } from "~/features/study/layout";
+import { Panel } from "~/features/study/layout";
 import type { Stage } from "~/features/training/stages";
+import { EmptyState } from "~/ui/page";
 import { Directory } from "./stage";
 
 interface StagesProps {
@@ -79,9 +80,9 @@ function Vacant() {
 
   return (
     <Panel title="Unidades do curso">
-      <Blank icon="lesson" title="Curso em preparação" action={action}>
+      <EmptyState status icon="lesson" title="Curso em preparação" action={action}>
         Este curso ainda não tem aulas publicadas.
-      </Blank>
+      </EmptyState>
     </Panel>
   );
 }

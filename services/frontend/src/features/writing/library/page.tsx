@@ -1,4 +1,4 @@
-import { BoxHead, Empty, Row } from "~/features/practice/layout";
+import { BoxHead, Row } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import {
   activityPath,
@@ -7,6 +7,7 @@ import {
 } from "~/features/writing/activity";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 import { Frame, Head, Pages } from "~/ui/practice";
 import { Filters } from "./filters";
 import { writingRow } from "./rows";
@@ -90,17 +91,17 @@ function guided(url: URL) {
 function Missing({ tab, published }: { tab: Section; published: number }) {
   if (!published) {
     return (
-      <Empty icon={tab.icon} title={tab.blank}>
+      <EmptyState status icon={tab.icon} title={tab.blank}>
         {tab.empty}
-      </Empty>
+      </EmptyState>
     );
   }
 
   return (
-    <Empty icon={tab.icon} title={tab.missing}>
+    <EmptyState status icon={tab.icon} title={tab.missing}>
       {tab.count === "repertoires"
         ? "Tente outro termo de busca."
         : "Tente outro termo ou remova um filtro."}
-    </Empty>
+    </EmptyState>
   );
 }

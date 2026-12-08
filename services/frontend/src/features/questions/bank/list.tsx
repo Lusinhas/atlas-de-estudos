@@ -1,8 +1,9 @@
-import { BoxHead, Empty, Row, range } from "~/features/practice/layout";
+import { BoxHead, Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
 import { listLink, rowAnchor } from "~/features/questions/sheet";
 import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 import { caption, Frame, formatCount, Head, Pages, padded } from "~/ui/practice";
 import { Filters } from "./filters";
 import { questionSelection } from "./selection";
@@ -79,23 +80,23 @@ function Item({ q, scope, page }: { q: Question; scope: string; page: number }) 
 function Missing({ workshop, stocked }: { workshop?: string; stocked: boolean }) {
   if (workshop) {
     return (
-      <Empty icon="edit" title="As questões de redação ficam na oficina">
+      <EmptyState status icon="edit" title="As questões de redação ficam na oficina">
         Consulte as <a href={workshop}>propostas de redação na oficina</a>.
-      </Empty>
+      </EmptyState>
     );
   }
 
   if (!stocked) {
     return (
-      <Empty icon="question" title="Nenhuma questão publicada">
+      <EmptyState status icon="question" title="Nenhuma questão publicada">
         As questões aparecem aqui assim que forem publicadas.
-      </Empty>
+      </EmptyState>
     );
   }
 
   return (
-    <Empty icon="question" title="Nenhuma questão encontrada">
+    <EmptyState status icon="question" title="Nenhuma questão encontrada">
       Tente outro termo ou remova um filtro.
-    </Empty>
+    </EmptyState>
   );
 }

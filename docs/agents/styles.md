@@ -289,7 +289,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/layout/](../../services/frontend/src/styles/practice/layout/)
 
 - [index.ts](../../services/frontend/src/styles/practice/layout/index.ts) — Agrupa os painéis com barra de título, a coluna lateral e as linhas de dados das páginas de prática.
-- [facts.css](../../services/frontend/src/styles/practice/layout/facts.css) — Organiza os dados rotulados `.facts` dos blocos da coluna lateral numa grade de duas colunas iguais com recuo `--pad-box` e dá o espaço da etiqueta de dificuldade.
+- [facts.css](../../services/frontend/src/styles/practice/layout/facts.css) — Organiza os dados rotulados `.facts` dos blocos da coluna lateral numa grade de duas colunas iguais com recuo `--pad-box`.
 - [panel.css](../../services/frontend/src/styles/practice/layout/panel.css) — Desenha o painel de lista com borda e sombra de repouso, cujo cabeçalho usa `.sheet-head`, o rodapé com recuo `--pad-box` e o bloco **Próximo passo**.
 - [rail.css](../../services/frontend/src/styles/practice/layout/rail.css) — Fixa a coluna lateral durante a rolagem, separa seus blocos por `--gap-box`, desenha os blocos com cabeçalho `.sheet-head` e atalhos com recuo `--pad-box` e passagem em `--overlay` e a coloca abaixo da coluna principal em telas estreitas.
 
@@ -548,7 +548,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/page/](../../services/frontend/src/styles/ui/page/)
 
 - [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
-- [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo), cabeçalhos de seção e colunas fixas sob `--sticky-top`.
+- [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo) e colunas fixas sob `--sticky-top`.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha com reticências nos níveis anteriores e um mínimo para a página aberta, mostra só “… / nível anterior / página” abaixo de 360 px e amplia os links para alvos de 44 px no toque. O trilho tem 4,25 rem, a largura em que os ícones centralizados ficam na mesma coluna do menu aberto.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
 - [states.css](../../services/frontend/src/styles/ui/page/states.css) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro `.empty-tile` de 40 px à esquerda, com o título centralizado na altura dele, e a frase e `.empty-actions` na coluna da direita, sem recuo próprio dentro de `.sheet-body` ou `.board-row`. Também organiza as linhas de caminhos das páginas de erro, sobre o painel `.board`, com o ícone neutro alinhado à primeira linha.

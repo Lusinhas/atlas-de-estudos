@@ -1,9 +1,9 @@
 import { type CSSProperties, useState } from "react";
-import { Empty } from "~/features/practice/layout";
 import { Reason } from "~/features/questions";
 import { clock, type Score } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
 import { useAnimatedSize } from "~/ui/motion";
+import { EmptyState } from "~/ui/page";
 import { PenMark, padded } from "~/ui/practice";
 import { outcomeName } from "./labels";
 
@@ -27,9 +27,9 @@ export function Corrections({ items, elapsed }: ListProps) {
         <Filter wrong={wrong} filter={filter} counts={[items, missed]} />
       </header>
       {!shown.length && (
-        <Empty icon="check" title="Nenhuma questão errada">
+        <EmptyState status icon="check" title="Nenhuma questão errada">
           Nenhuma das respostas marcadas neste simulado está errada.
-        </Empty>
+        </EmptyState>
       )}
       <ol className="sim-correction" ref={list}>
         {shown.map((item) => (

@@ -1,9 +1,8 @@
 import { type Collection, groups } from "~/features/study/course";
 import { Directory } from "~/features/study/curriculum";
-import { Blank } from "~/features/study/layout";
 import { useCompletedLessons, useMember } from "~/features/study/progress";
 import { places } from "~/features/study/routing";
-import { PageHeader } from "~/ui/page";
+import { EmptyState, PageHeader } from "~/ui/page";
 import { Sections } from "./tabs";
 
 const description =
@@ -40,9 +39,9 @@ export function Strategies({ data }: { data: Collection }) {
         {!modules.length && (
           <div className="sheet">
             <div className="sheet-body">
-              <Blank icon="compass" title="Nenhuma estratégia publicada">
+              <EmptyState status icon="compass" title="Nenhuma estratégia publicada">
                 As estratégias de prova aparecem aqui assim que forem publicadas.
-              </Blank>
+              </EmptyState>
             </div>
           </div>
         )}

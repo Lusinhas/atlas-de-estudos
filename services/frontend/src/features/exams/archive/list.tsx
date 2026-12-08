@@ -1,7 +1,8 @@
 import type { Exam } from "~/features/exams/booklet";
-import { BoxHead, Empty, Row, range } from "~/features/practice/layout";
+import { BoxHead, Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 import {
   bookletName,
   examLink,
@@ -68,16 +69,16 @@ function Results({ url, listing, found, archived }: ResultsProps) {
 function Missing({ archived }: { archived: boolean }) {
   if (!archived) {
     return (
-      <Empty icon="exam" title="Nenhuma prova publicada">
+      <EmptyState status icon="exam" title="Nenhuma prova publicada">
         Os cadernos aparecem aqui assim que forem publicados.
-      </Empty>
+      </EmptyState>
     );
   }
 
   return (
-    <Empty icon="exam" title="Nenhuma prova encontrada">
+    <EmptyState status icon="exam" title="Nenhuma prova encontrada">
       Tente outro termo ou remova um filtro.
-    </Empty>
+    </EmptyState>
   );
 }
 

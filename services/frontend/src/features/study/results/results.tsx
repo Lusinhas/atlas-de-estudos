@@ -1,6 +1,7 @@
 import type { Lesson } from "~/features/reading/publication";
 import { amount, type Collection, type Course } from "~/features/study/course";
-import { Blank, Panel } from "~/features/study/layout";
+import { Panel } from "~/features/study/layout";
+import { EmptyState } from "~/ui/page";
 import { heading } from "./heading";
 import { Listing } from "./listing";
 import { Pages } from "./pages";
@@ -40,9 +41,9 @@ export function Results({ url, data }: { url: URL; data: Collection }) {
 
 function Empty() {
   return (
-    <Blank icon="lesson" title="Nenhuma aula encontrada">
+    <EmptyState status icon="lesson" title="Nenhuma aula encontrada">
       Tente outro termo ou remova um filtro.
-    </Blank>
+    </EmptyState>
   );
 }
 

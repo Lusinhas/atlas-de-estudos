@@ -676,7 +676,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/practice/layout/](../../services/frontend/src/features/practice/layout/)**
 
-- [box.tsx](../../services/frontend/src/features/practice/layout/box.tsx) — Desenha o cabeçalho de caixa `.sheet-head`, com o título e a linha `.meta` opcional, e o estado vazio `.empty`, com o ícone num ladrilho neutro, o título, a frase de status e as ações opcionais.
+- [box.tsx](../../services/frontend/src/features/practice/layout/box.tsx) — Desenha o cabeçalho de caixa `.sheet-head`, com o título e a linha `.meta` opcional; os estados vazios da prática usam o `EmptyState` de `~/ui/page` com a frase de status.
 - [index.ts](../../services/frontend/src/features/practice/layout/index.ts) — Expõe o cabeçalho e o estado vazio das caixas, a coluna lateral, a linha de coleção e o bloco **Próximo passo** das telas de questões, provas, simulados e redação.
 - [rail.tsx](../../services/frontend/src/features/practice/layout/rail.tsx) — Oferece a coluna lateral das páginas de detalhe, os blocos com cabeçalho `.sheet-head`, que podem formar uma região nomeada, os dados rotulados em `.facts`, o dado único em `.fact` e as linhas de atalho, internas ou externas.
 - [row.tsx](../../services/frontend/src/features/practice/layout/row.tsx) — Desenha a linha clicável das coleções com `data-invert`, marcador opcional, âncora `q-<id>` para a volta à lista, título, linha de dados em `.meta` e ação, exporta a linha `.meta` e calcula o intervalo exibido de uma página.
@@ -1102,7 +1102,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [card.tsx](../../services/frontend/src/features/study/layout/card.tsx) — Renderiza a linha de catálogo de uma trilha: o ladrilho compacto do ícone, o título como link que cobre a linha, a descrição em até duas linhas e os contadores em linha de metadados logo abaixo, com o estado da conta à direita, depois de um fio.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe a ficha de catálogo, as marcas, o painel e as linhas comuns ao catálogo e às telas de estudo.
 - [marks.tsx](../../services/frontend/src/features/study/layout/marks.tsx) — Mostra o ícone decorativo de um curso ou trilha, a marca discreta **Concluída** com o círculo verde que entra com escala, o tempo de leitura com relógio num `<time>` com a duração ISO e o medidor de progresso.
-- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece a caixa rotulada com cabeçalho e a linha de metadados das quantidades à direita, que pode servir de região de resultados atualizada no lugar, e o estado vazio `.empty`, com ícone, título, frase de status e ação opcional.
+- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece a caixa rotulada com cabeçalho e a linha de metadados das quantidades à direita, que pode servir de região de resultados atualizada no lugar; os estados vazios do estudo usam o `EmptyState` de `~/ui/page` com a frase de status.
 - [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe e, logo abaixo, a linha de metadados com o estado e a seta, os contadores com número em negrito, que aceitam itens extras como o tempo de leitura, e a lista de termos, valores e ícones.
 
 **[features/study/progress/](../../services/frontend/src/features/study/progress/)**
@@ -1413,7 +1413,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
-- [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis, estados vazios e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
+- [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Oferece o componente único `Icon`, que desenha em SVG o ícone do vocabulário compartilhado no tamanho pedido, com `currentColor`, oculto dos leitores de tela ou anunciado como imagem quando recebe `label`. Nomes desconhecidos usam o livro aberto.
 - [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, os ícones e o aviso compartilhado.
 
@@ -1513,19 +1513,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/page/](../../services/frontend/src/ui/page/)**
 
 - [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas, o estado vazio `EmptyState` e a lista de caminhos das páginas de erro.
-- [empty.tsx](../../services/frontend/src/ui/page/empty.tsx) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro de 40 px com o ícone, o título em `h3`, ou `h2` quando fica sozinho, uma frase e as ações opcionais em `.empty-actions`.
+- [empty.tsx](../../services/frontend/src/ui/page/empty.tsx) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro de 40 px com o ícone, o título em `h3`, ou `h2` quando fica sozinho, uma frase, que anuncia a mudança com `role="status"` quando `status` é pedido, e as ações opcionais, um só botão como filho direto (`action`) ou o grupo em `.empty-actions` (`actions`).
 - [crumb.tsx](../../services/frontend/src/ui/page/crumb.tsx) — Monta a trilha "Caminho da página" a partir de Início com os passos recebidos. Cada passo com endereço vira link, e o último sem endereço recebe `aria-current="page"`.
 - [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático.
 - [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, sob o cabeçalho `.board-head`, com ícone neutro alinhado à primeira linha, título, descrição e seta.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
 
-- [index.ts](../../services/frontend/src/ui/practice/index.ts) — Expõe cabeçalhos, moldura, folha da questão, leitura de blocos, paginação, listagem e os filtros comuns compartilhados na prática e na oficina.
-
-**[ui/practice/heading/](../../services/frontend/src/ui/practice/heading/)**
-
-- [index.ts](../../services/frontend/src/ui/practice/heading/index.ts) — Expõe o título das seções de prática.
-- [titles.tsx](../../services/frontend/src/ui/practice/heading/titles.tsx) — Apresenta o título das seções de prática com o detalhe opcional.
+- [index.ts](../../services/frontend/src/ui/practice/index.ts) — Expõe moldura, folha da questão, leitura de blocos, paginação, listagem e os filtros comuns compartilhados na prática e na oficina.
 
 **[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
 
@@ -1537,8 +1532,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/practice/listing/](../../services/frontend/src/ui/practice/listing/)**
 
-- [badge.tsx](../../services/frontend/src/ui/practice/listing/badge.tsx) — Mostra a etiqueta de dificuldade com barras pixeladas, tom do estado e nome acessível.
-- [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe a paginação, a etiqueta de dificuldade e os filtros comuns das listas de prática.
+- [index.ts](../../services/frontend/src/ui/practice/listing/index.ts) — Expõe a paginação e os filtros comuns das listas de prática.
 - [filters.ts](../../services/frontend/src/ui/practice/listing/filters.ts) — Converte as facetas da API em opções com contagem, ordena por nome, declara os filtros comuns de instituição e de ano, do mais recente ao mais antigo, e o **Ordenar** do fim da barra, que nas listagens por ano só aparece com mais de um ano ou com `ordem` no endereço, esconde os filtros sem opções e escreve o rótulo **Mais filtros (n)**.
 - [pages.tsx](../../services/frontend/src/ui/practice/listing/pages.tsx) — Produz os controles de página anterior e seguinte mantendo os parâmetros da consulta, com o total e a página atual numa linha `.meta`.
 

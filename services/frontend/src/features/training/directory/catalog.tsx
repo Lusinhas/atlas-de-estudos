@@ -1,8 +1,8 @@
 import { amount, type Course } from "~/features/study/course";
-import { Blank, CatalogItem, CourseIcon } from "~/features/study/layout";
+import { CatalogItem, CourseIcon } from "~/features/study/layout";
 import { TrackProgress } from "~/features/study/progress";
 import { places } from "~/features/study/routing";
-import { PageHeader } from "~/ui/page";
+import { EmptyState, PageHeader } from "~/ui/page";
 import { descriptions } from "./copy";
 import { Sections } from "./tabs";
 
@@ -23,9 +23,9 @@ export function Training({ items }: { items: Course[] }) {
         {items.length ? (
           <Tracks items={items} />
         ) : (
-          <Blank icon="track" title="Nenhum treino publicado">
+          <EmptyState status icon="track" title="Nenhum treino publicado">
             Os treinos por disciplina aparecem aqui assim que forem publicados.
-          </Blank>
+          </EmptyState>
         )}
       </section>
     </>

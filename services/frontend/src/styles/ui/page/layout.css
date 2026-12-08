@@ -32,22 +32,6 @@
   min-width: 0;
 }
 
-.section-head {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: var(--space-3) var(--space-6);
-  margin-bottom: var(--gap-box);
-  padding-bottom: var(--space-3);
-  border-bottom: 1px solid var(--line);
-}
-
-.section-head > p {
-  color: var(--text-faint);
-  font: var(--size-label) / 1.4 var(--font-ui);
-}
-
 .sticky {
   position: sticky;
   top: var(--sticky-top, var(--space-6));
