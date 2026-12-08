@@ -265,7 +265,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/session/index.ts) — Reúne o carregador editorial, o estado da tela e o cliente de ações autenticadas.
 - [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e, conforme a rota, as contagens da **Visão geral**, as contas, as políticas, as seções e a identidade do site, o histórico, a coleção ou o registro, com as opções de vínculo, o nome curto da instituição em cada questão da lista, a família da categoria ou da disciplina e, num registro novo, o vínculo recebido por `?categoria=` ou `?disciplina=`.
 - [state.ts](../../services/frontend/src/features/editor/session/state.ts) — Declara o estado editorial, com contagens, alterações recentes, família, vínculo pré-preenchido e identidade do site, o acesso à gestão de contas e as situações de publicação e conferência, concluídas ou pendentes.
-- [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Lê os dados da API durante a renderização, executa as gravações do editor com o token CSRF e sem redirecionamentos e fornece às telas o estado de envio e o aviso de resultado.
+- [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Lê os dados da API durante a renderização, executa as gravações do editor com o token CSRF pelo `json` compartilhado e fornece às telas o estado de envio e o aviso de resultado.
 - [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, inclusive `categorias`, `disciplinas` e `etapas`, o identificador no caminho ou no parâmetro histórico `id`, as ferramentas, como `politicas`, `secoes` e `identidade`, os endereços antigos da transferência e da senha e a edição de pistas de questões.
 
 **[features/editor/students/](../../services/frontend/src/features/editor/students/)**
@@ -1521,7 +1521,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/session/](../../services/frontend/src/ui/session/)**
 
-- [index.ts](../../services/frontend/src/ui/session/index.ts) — Expõe o sinal de sessão compartilhado pelas áreas.
+- [index.ts](../../services/frontend/src/ui/session/index.ts) — Expõe o sinal de sessão e o leitor de respostas da API compartilhados pelas áreas.
+- [api.ts](../../services/frontend/src/ui/session/api.ts) — Faz as chamadas de mesma origem sem redirecionamento nem cache e lê o envelope `{error:{code,message}}` numa `ApiError` com o status, o código e a mensagem, ou um texto padrão quando a resposta não traz mensagem; usado pelo editor, pela prática, pelo treino surpresa e pela preparação do leitor sem rede.
 - [session.ts](../../services/frontend/src/ui/session/session.ts) — Classifica a sessão em `student`, `staff` ou `none` para o atributo `data-session` da raiz, responde `signedIn()` no navegador e oferece `useSession`, que acompanha o evento `atlas-session`.
 
 **[ui/motion/](../../services/frontend/src/ui/motion/)
