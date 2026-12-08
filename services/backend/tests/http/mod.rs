@@ -1,6 +1,7 @@
 #![cfg(not(target_arch = "wasm32"))]
 
 mod access;
+mod authorization;
 mod contracts;
 mod curriculum;
 mod host;
@@ -61,6 +62,6 @@ fn notebooks_belong_to_signed_in_accounts_when_reading_needs_login() {
 #[test]
 fn notebooks_belong_to_signed_in_accounts_when_reading_is_open() {
     let (fixture, site) = host::Fixture::access("0");
-    notebook::verify(&site);
+    notebook::open(&site);
     fixture.finish();
 }
