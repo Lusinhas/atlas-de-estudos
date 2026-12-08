@@ -507,7 +507,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [actions.tsx](../../services/frontend/src/features/notebook/shared/actions.tsx) — Fornece o carregamento e a execução de tarefas, os avisos, as linhas de espera e os destinos de registros.
 - [confirm.tsx](../../services/frontend/src/features/notebook/shared/confirm.tsx) — Exibe a confirmação de uma ação destrutiva e informa se ela foi confirmada ou cancelada.
 - [index.ts](../../services/frontend/src/features/notebook/shared/index.ts) — Expõe os auxiliares assíncronos, avisos, confirmações, transições e causas das telas do caderno.
-- [motion.tsx](../../services/frontend/src/features/notebook/shared/motion.tsx) — Abre e recolhe painéis com transição e conduz o diálogo modal pela saída compartilhada, esperando só as transições da própria janela.
+- [motion.tsx](../../services/frontend/src/features/notebook/shared/motion.tsx) — Abre e recolhe painéis com transição e fecha o diálogo modal depois da saída compartilhada da própria janela.
 - [reasons.ts](../../services/frontend/src/features/notebook/shared/reasons.ts) — Define as quatro causas exibidas na correção e normaliza classificações antigas.
 
 **[features/notebook/sync/](../../services/frontend/src/features/notebook/sync/)**

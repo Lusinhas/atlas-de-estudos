@@ -1,6 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { closePopovers, FilterControls } from "~/ui/filters";
-import { captureFocus, restoreFocus, type SavedFocus } from "~/ui/filters/client/focus";
+import {
+  captureFocus,
+  closePopovers,
+  FilterControls,
+  restoreFocus,
+  type SavedFocus,
+} from "~/ui/filters";
 
 type Go = (next: URL, typing?: boolean) => void;
 
