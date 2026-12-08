@@ -14,7 +14,7 @@ test("com a exigência de conta, o caderno pede a entrada e volta para ele", asy
 
     const target = new URL(page.url());
     expect(target.pathname).toBe("/");
-    expect(target.searchParams.get("conta")).toBe("entrar");
+    expect(target.searchParams.get("acesso")).toBe("entrar");
     expect(target.searchParams.get("next")).toBe("/caderno/erros");
   } finally {
     await site.close();
