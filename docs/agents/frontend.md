@@ -642,8 +642,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker, guarda só o leitor sem dados de conta, junto com o ícone personalizado que ele usa, e atende recursos de leitura sem rede conforme a política de cache.
 - [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota e o escopo do leitor, os nomes dos caches e da biblioteca, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada e os ícones do site em `/api/site/icon/`, que encontra nos links do cabeçalho do leitor.
+- [prepare.ts](../../services/frontend/src/features/notebook/worker/prepare.ts) — Guarda o leitor pedido com os recursos e os ícones; numa falha passageira tira do cache só essa aula e, diante de um leitor com dados de conta ou da recusa 403, apaga o cache inteiro do leitor.
 - [refresh.ts](../../services/frontend/src/features/notebook/worker/refresh.ts) — Serve os recursos com hash e os ícones do site a partir do cache e, ao ativar uma nova versão, atualiza os leitores guardados com os ícones que eles citam e remove os arquivos e os ícones antigos quando todos foram renovados.
-- [shell.ts](../../services/frontend/src/features/notebook/worker/shell.ts) — Busca o leitor sem cookies e só o aceita público, com a sessão vazia e sem o identificador de uma conta, e lista os ícones do site citados no leitor.
+- [shell.ts](../../services/frontend/src/features/notebook/worker/shell.ts) — Busca o leitor sem cookies e só o aceita público, com a sessão vazia e sem o identificador de uma conta, informa se a recusa expôs dados de conta e lista os ícones do site citados no leitor.
 
 </details>
 
@@ -663,7 +664,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [cache.ts](../../services/frontend/src/features/offline/download/cache.ts) — Consulta a disponibilidade dos recursos do leitor depois da limpeza pendente e atualiza o estado exibido na biblioteca.
 - [catalog.ts](../../services/frontend/src/features/offline/download/catalog.ts) — Consulta os materiais disponíveis para download e valida as opções resultantes.
 - [index.ts](../../services/frontend/src/features/offline/download/index.ts) — Expõe o catálogo de conjuntos, a preparação do leitor offline e o endereço a abrir após o download.
-- [prepare.ts](../../services/frontend/src/features/offline/download/prepare.ts) — Espera a limpeza pendente e prepara o service worker e os recursos necessários antes de abrir o leitor sem rede.
+- [prepare.ts](../../services/frontend/src/features/offline/download/prepare.ts) — Espera a limpeza pendente e prepara o service worker e os recursos necessários antes de abrir o leitor sem rede, desistindo depois de 30 s sem resposta ou quando uma versão nova substitui o worker.
 - [restriction.ts](../../services/frontend/src/features/offline/download/restriction.ts) — Consulta o desafio surpresa e o período de pausa da disciplina antes de autorizar o estudo sem rede.
 
 **[features/offline/library/](../../services/frontend/src/features/offline/library/)**

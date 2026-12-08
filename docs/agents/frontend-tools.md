@@ -151,6 +151,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [owner.test.ts](../../services/frontend/tests/notebook/offline/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira e que o leitor resolve a própria sessão.
 - [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o ícone personalizado guardado junto com o leitor, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
 
+#### [tests/notebook/worker/](../../services/frontend/tests/notebook/worker/)
+
+- [prepare.test.ts](../../services/frontend/tests/notebook/worker/prepare.test.ts) — Confere que uma falha passageira do servidor tira do cache só a aula pedida e que um leitor com dados de conta apaga todo o cache do leitor.
+- [request.test.ts](../../services/frontend/tests/notebook/worker/request.test.ts) — Confere que o pedido ao service worker termina com a resposta, falha quando o worker é substituído e desiste depois da espera.
+
 #### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
 
 - [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a conta esperada em `X-Atlas-Student` na leitura, no envio e na exclusão, a remoção sem conteúdo, a leitura por cursor, a recusa sem sessão e o reconhecimento de `OWNER_MISMATCH`.

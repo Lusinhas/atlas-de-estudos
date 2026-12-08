@@ -34,12 +34,31 @@ export async function prepareReader(id: string) {
     });
   }
 
-  await new Promise<void>((resolve, reject) => {
+  await requestReader(worker, id);
+}
+
+export function requestReader(worker: ServiceWorker, id: string, patience = 30_000) {
+  return new Promise<void>((resolve, reject) => {
     const channel = new MessageChannel();
-    channel.port1.onmessage = ({ data }) => {
+    const finish = (error?: Error) => {
+      clearTimeout(timer);
+      worker.removeEventListener("statechange", replaced);
       channel.port1.close();
-      data?.ready ? resolve() : reject(new Error("O leitor não pôde ser baixado."));
+      error ? reject(error) : resolve();
     };
+    const replaced = () => {
+      if (worker.state === "redundant") {
+        finish(new Error("O leitor foi atualizado. Tente baixar de novo."));
+      }
+    };
+    const timer = setTimeout(
+      () => finish(new Error("O leitor demorou demais. Tente novamente.")),
+      patience,
+    );
+
+    channel.port1.onmessage = ({ data }) =>
+      finish(data?.ready ? undefined : new Error("O leitor não pôde ser baixado."));
+    worker.addEventListener("statechange", replaced);
     worker.postMessage({ type: "prepare-reader", id }, [channel.port2]);
   });
 }
