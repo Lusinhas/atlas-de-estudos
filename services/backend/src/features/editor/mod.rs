@@ -4,7 +4,7 @@ pub(crate) mod icon;
 pub(crate) mod lesson;
 pub(crate) mod media;
 mod mutation;
-mod question;
+pub(crate) mod question;
 mod records;
 mod relations;
 
