@@ -17,4 +17,7 @@ export function view(url: string, status: number, landing = false) {
   return status < 400 && domain ? views[domain]() : undefined;
 }
 
-export const islands: Islands = {};
+export const islands: Islands = {
+  "course-progress": async () =>
+    (await import("~/features/study/progress")).CourseProgress,
+};

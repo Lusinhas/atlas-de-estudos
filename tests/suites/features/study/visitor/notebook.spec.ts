@@ -33,6 +33,11 @@ test("o visitante estuda sem gravar e encontra como entrar em cada página", asy
     "aria-describedby",
   );
 
+  await page.goto(routes.biblioteca);
+  const library = page.getByRole("region", { name: "Cursos por disciplina" });
+  await expect(library.locator(".st-item-cue").first()).toHaveText("Começar");
+  await expect(library.getByRole("progressbar")).toHaveCount(0);
+
   await page.goto(routes.curso);
   const rail = page.getByRole("complementary", { name: "Sobre o curso" });
   await expect(rail).toContainText("Entre para acompanhar seu progresso.");

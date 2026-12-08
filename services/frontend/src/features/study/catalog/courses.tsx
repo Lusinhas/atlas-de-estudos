@@ -10,6 +10,7 @@ import {
 import { CourseProgress } from "~/features/study/progress";
 import { courseLink } from "~/features/study/routing";
 import { Emblem } from "~/ui/emblem";
+import { Island } from "~/ui/islands";
 
 interface Props {
   courses: Course[];
@@ -78,7 +79,13 @@ function entry(course: Course, size: number) {
     description: course.description?.trim(),
     icon: <CourseIcon course={course} size={size} />,
     facts: facts(course),
-    status: <CourseProgress slug={course.slug} total={course.count ?? 0} />,
+    status: (
+      <Island
+        name="course-progress"
+        component={CourseProgress}
+        props={{ slug: course.slug, total: course.count ?? 0 }}
+      />
+    ),
   };
 }
 
