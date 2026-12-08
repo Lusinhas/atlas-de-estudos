@@ -70,3 +70,12 @@ export function closest(path: string, hrefs: readonly string[]) {
 
   return matches.sort((left, right) => right.length - left.length)[0];
 }
+
+const sectionHrefs = sections.flatMap(({ href, children = [] }) => [
+  href,
+  ...children.map(([child]) => child),
+]);
+
+export function currentSection(path: string) {
+  return path === "/" ? "/" : closest(path, sectionHrefs);
+}

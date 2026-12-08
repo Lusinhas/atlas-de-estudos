@@ -1,0 +1,67 @@
+.setting {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3) var(--space-6);
+  padding: var(--space-4) var(--pad-box);
+}
+
+.setting + .setting {
+  border-top: 1px solid var(--line);
+}
+
+.setting-text {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.setting-title {
+  color: var(--text);
+  font: var(--weight-medium) var(--size-ui) / 1.35 var(--font-ui);
+  letter-spacing: 0;
+}
+
+.setting-description {
+  color: var(--text-soft);
+  font: var(--size-label) / 1.5 var(--font-text);
+}
+
+.setting-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.setting[data-layout="stack"] {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.setting[data-layout="stack"] > .setting-control {
+  display: grid;
+  justify-content: stretch;
+}
+
+.setting[data-tone="danger"] .setting-title {
+  color: var(--danger);
+}
+
+.setting-switch {
+  cursor: pointer;
+}
+
+.setting-switch:has(input:disabled) {
+  cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
+  .setting:not(.setting-switch) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .setting:not(.setting-switch) > .setting-control {
+    justify-content: flex-start;
+  }
+}

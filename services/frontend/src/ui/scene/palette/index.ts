@@ -1,2 +1,4 @@
-export { type Color, palette, parse } from "./color";
-export { type Tone, tone } from "./tone";
+export { type Color, palette, parse, type Reader } from "./color";
+export { sample } from "./probe";
+export { onScheme } from "./scheme";
+export { finish, type Tone, tone } from "./tone";

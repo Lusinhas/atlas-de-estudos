@@ -1,0 +1,115 @@
+.side-account {
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  padding-inline-end: var(--space-1);
+  border-radius: var(--radius-m);
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.side-user {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-m);
+  background: none;
+  color: var(--text);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-align: start;
+  anchor-name: --account;
+}
+
+.side-avatar {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--sunken);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+}
+
+.side-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.side-gear {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  align-self: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.side-visitor {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-1);
+}
+
+.side-account:not(.side-visitor):hover,
+.side-account:has(> .account-menu:popover-open) {
+  background: var(--overlay);
+}
+
+.side-gear:hover,
+.side-gear[aria-current] {
+  background: var(--nav-current);
+  color: var(--text);
+}
+
+.side-user:focus-visible,
+.side-gear:focus-visible {
+  outline-offset: -2px;
+}
+
+@container side (width < 120px) {
+  .side-account {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .side-user {
+    flex: none;
+    justify-content: center;
+    padding: var(--space-2);
+  }
+
+  .side-name,
+  .side-gear,
+  .side-join {
+    display: none;
+  }
+
+  .side-visitor {
+    padding: 0;
+  }
+
+  .side-enter {
+    width: 44px;
+    padding: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mast-tools > .login {
+    display: none;
+  }
+}

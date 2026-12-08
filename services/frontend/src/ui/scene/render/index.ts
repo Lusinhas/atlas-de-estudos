@@ -1,3 +1,4 @@
+import { contact } from "~/ui/scene/floor";
 import { build } from "~/ui/scene/models";
 import { type Framing, rig } from "~/ui/scene/motion";
 import { isModel } from "~/ui/scene/presets";
@@ -8,7 +9,6 @@ import { Studio } from "./studio";
 
 export type Settings = Framing & {
   model: string;
-  grain: number;
 };
 
 let clock: Clock | undefined;
@@ -19,11 +19,10 @@ export async function play(canvas: HTMLCanvasElement, settings: Settings) {
     return undefined;
   }
 
-  const shot = {
-    mesh: await build(settings.model),
-    setup: rig(settings),
-    grain: settings.grain,
-  };
+  const shape = await build(settings.model);
+  const setup = rig(settings);
+  const spin = setup.still ? setup.opening : undefined;
+  const shot = { shape, setup, shadow: contact(shape.surface, setup.floor, spin) };
 
   return settings.still ? photograph(canvas, shot) : animate(canvas, shot);
 }

@@ -2,45 +2,40 @@ import { expect, test } from "@playwright/test";
 
 test.use({ javaScriptEnabled: false });
 
-test("o rodapé abre e fecha os créditos pelo teclado sem JavaScript", async ({
+test("o menu Mais leva aos créditos e à documentação sem JavaScript", async ({
   page,
+  hasTouch,
 }) => {
-  await page.goto("/");
-  const footer = page.getByRole("contentinfo");
-  const links = footer.getByRole("navigation", { name: "Rodapé" });
-  const about = footer.getByRole("navigation", { name: "Sobre o Atlas" });
-  await expect(links.getByRole("link", { name: "Aulas" })).toHaveAttribute(
-    "href",
-    "/aulas",
-  );
-  await expect(links.getByRole("link", { name: "Meu caderno" })).toHaveAttribute(
-    "href",
-    "/caderno",
-  );
-  const credits = about.getByRole("button", { name: "Créditos das artes" });
-  const dialog = footer.getByRole("dialog", { name: "Créditos das ilustrações" });
-  await credits.press("Enter");
-  await expect(dialog).toBeVisible();
-  await expect(dialog).toHaveCSS("opacity", "1");
-  await expect(
-    dialog.getByRole("link", { name: "Consultar obras e licenças" }),
-  ).toHaveAttribute("href", "/art/credits.txt");
-  await expect(
-    dialog.getByRole("link", { name: "Stickers no Flaticon" }),
-  ).toHaveAttribute("href", "https://www.flaticon.com/authors/stickers");
+  await page.goto("/aulas");
+  await expect(page.getByRole("contentinfo")).toHaveCount(0);
 
-  const close = dialog.getByRole("button", { name: "Fechar créditos" });
-  await close.focus();
+  if (hasTouch) {
+    await page.getByRole("button", { name: "Abrir menu" }).press("Enter");
+  }
+
+  const more = page.locator("#secoes").getByRole("button", { name: "Mais" });
+  const about = page.getByRole("navigation", { name: "Sobre o Atlas" });
+  await more.press("Enter");
+  await expect(about).toBeVisible();
+  await expect(
+    about.getByRole("link", { name: "Documentação da API" }),
+  ).toHaveAttribute("href", "/api/docs");
+
   await page.keyboard.press("Escape");
-  await expect(dialog).toBeHidden();
-  await expect(credits).toBeFocused();
+  await expect(about).toBeHidden();
+  if (!hasTouch) {
+    await expect(more).toBeFocused();
+  }
 
-  await page.emulateMedia({ reducedMotion: "reduce" });
+  await more.press("Enter");
+  const credits = about.getByRole("link", { name: "Créditos das artes" });
   await credits.press("Enter");
-  await expect(dialog).toHaveCSS("transition-duration", /^0s(, 0s)*$/);
-  await close.press("Enter");
-  await expect(dialog).toBeHidden();
-  await expect(credits).toBeFocused();
+  await expect(page).toHaveURL(/\/#sobre-o-atlas$/u);
+  const region = page.getByRole("region", { name: "Sobre o Atlas" });
+  await expect(region).toBeVisible();
+  await expect(
+    region.getByRole("link", { name: "Ver créditos das artes" }),
+  ).toHaveAttribute("href", "/art/credits.txt");
 });
 
 test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ page }) => {
