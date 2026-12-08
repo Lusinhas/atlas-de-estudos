@@ -1,6 +1,6 @@
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Banner, caption, Frame, Outside, webAddress } from "~/ui/practice";
 import type { Exam } from "./exam";
 import { Questions } from "./questions";
@@ -40,11 +40,11 @@ function Originals({ exam }: { exam: Exam }) {
   return (
     <div className="actions">
       <Outside primary href={exam.sourceUrl}>
-        <AtlasIcon name="externalFile" size={16} />
+        <Icon name="externalFile" size={16} />
         Abrir prova original
       </Outside>
       <Outside href={exam.answerUrl}>
-        <AtlasIcon name="exam" size={16} />
+        <Icon name="exam" size={16} />
         Consultar gabarito
       </Outside>
     </div>

@@ -1,3 +1,3 @@
-export { Header } from "./header";
+export { Header, PublicBar } from "./header";
 export { Links } from "./links";
-export { Status } from "./status";
+export { Connection, Preferences } from "./status";

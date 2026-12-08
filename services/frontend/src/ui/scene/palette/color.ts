@@ -2,36 +2,24 @@ import { type Tone, tone } from "./tone";
 
 export type Color = readonly [number, number, number];
 
-type Style = Pick<CSSStyleDeclaration, "getPropertyValue">;
+export type Reader = (token: string) => string;
 
-const tokens: Partial<Record<Tone, string>> = {
-  area: "--area",
-  paper: "--paper",
-  metal: "--text-soft",
-  ink: "--surface",
-  white: "--select",
-  blue: "--blue-400",
-  sky: "--blue-300",
-  navy: "--blue-600",
-  amber: "--warning",
-  leaf: "--success",
-  rose: "--danger",
-  line: "--paper-line",
-  tile: "--control-line",
-  ground: "--line-strong",
+const tokens: Record<Tone, string> = {
+  paper: "--scene-paper",
+  wash: "--scene-wash",
+  ink: "--scene-ink",
+  accent: "--scene-area",
+  tint: "--scene-tint",
 };
 
 const neutral: Color = [0.6, 0.6, 0.6];
 
-export function palette(style: Style) {
+export function palette(read: Reader) {
   const colors: Color[] = [];
 
   for (const [name, token] of Object.entries(tokens)) {
-    colors[tone[name as Tone]] = parse(style.getPropertyValue(token));
+    colors[tone[name as Tone]] = parse(read(token));
   }
-
-  colors[tone.deep] = mix(colors[tone.area], colors[tone.ink], 0.45);
-  colors[tone.light] = mix(colors[tone.area], colors[tone.white], 0.55);
 
   return Float32Array.from(colors.flat());
 }
@@ -67,10 +55,4 @@ function numbers(list: string, scale: number): Color {
     .map((part) => Number.parseFloat(part) / (part.endsWith("%") ? 100 : scale));
 
   return [r, g, b].every(Number.isFinite) ? [r, g, b] : neutral;
-}
-
-function mix(from: Color, to: Color, amount: number): Color {
-  const [r, g, b] = from.map((value, index) => value + (to[index] - value) * amount);
-
-  return [r, g, b];
 }

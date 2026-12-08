@@ -1,6 +1,6 @@
 import { type Collection, kinds } from "~/features/study/course";
 import { clearState } from "~/ui/catalog/query";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 type Field = [title: string, name: string, options: [string, string][]];
 
@@ -34,11 +34,11 @@ export function Filter({ params, facets }: Props) {
       ))}
       {known && <input type="hidden" name="area" value={area} />}
       <button type="submit" className="button primary">
-        <AtlasIcon name="search" size={16} />
+        <Icon name="search" size={16} />
         Buscar aulas
       </button>
       <a className="button quiet" href="/aulas" data-clear={clearState(params, names)}>
-        <AtlasIcon name="close" size={16} />
+        <Icon name="close" size={16} />
         Limpar filtros
       </a>
     </form>

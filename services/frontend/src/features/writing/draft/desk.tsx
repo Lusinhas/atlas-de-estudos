@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Draft } from "./draft";
 
 interface DeskProps {
@@ -16,7 +16,7 @@ export function Desk({ id, title, children }: DeskProps) {
           Proposta de escrita
         </h2>
         <a className="button small wr-jump" href="#rascunho">
-          <AtlasIcon name="edit" size={16} />
+          <Icon name="edit" size={16} />
           Ir ao rascunho
         </a>
         {children}

@@ -1,52 +1,58 @@
-import { box, type Mesh, quarter, tube } from "~/ui/scene/geometry";
-import { tone } from "~/ui/scene/palette";
+import type { Mesh, Point } from "~/ui/scene/geometry";
+import { finish, tone } from "~/ui/scene/palette";
+import { box, drum, lathe, leaves, quarter, tube } from "~/ui/scene/solids";
+
+const ink = tone.ink | finish.flat;
+const pages = tone.paper | finish.minor;
+const ribbon = tone.wash | finish.minor;
+const upright = [quarter, 0, 0] as const;
 
 export function book(mesh: Mesh) {
-  for (const depth of [-0.34, 0.34]) {
-    box(mesh.place(tone.area, [0.02, 0, depth]), 1.46, 2.04, 0.08);
+  for (const side of [-1, 1]) {
+    const cover = side < 0 ? tone.tint | finish.minor : tone.tint;
+
+    box(mesh.place(cover, [0.03, 0, side * 0.335]), 1.44, 2.04, 0.07);
   }
 
-  box(mesh.place(tone.deep, [-0.71, 0, 0]), 0.08, 2.04, 0.76);
-  box(mesh.place(tone.paper, [0.02, 0, 0]), 1.38, 1.92, 0.6);
-  box(mesh.place(tone.light, [0.06, 0.45, 0.385]), 0.86, 0.34, 0.02);
-  box(mesh.place(tone.white, [0.28, -1.12, 0], [0, 0, 0.15]), 0.13, 0.36, 0.03);
+  mesh.place(tone.tint, [-0.69, 0, 0], [0, 0, 0], [0.42, 1, 1]);
+  lathe(mesh, drum(1.02, 0.37), 12, Math.PI, Math.PI, 1);
+  bands(mesh, [0.7, -0.7]);
+  leaves(mesh.place(pages, [0.03, 0, 0], upright), 1.36, 0.6, 1.94);
+  box(mesh.place(tone.paper | finish.flat, [0.1, 0.42, 0.375]), 0.8, 0.36, 0.012);
+  mesh.line([-0.22, 0.04, 0.007], [0.22, 0.04, 0.007], 1);
+  mesh.line([-0.22, -0.07, 0.007], [0.1, -0.07, 0.007]);
+  box(mesh.place(ribbon, [0.36, -1.1, 0.06], [0, 0, 0.12]), 0.12, 0.34, 0.016);
+}
 
-  for (const height of [-0.62, 0.62]) {
-    box(mesh.place(tone.light, [-0.75, height, 0]), 0.02, 0.1, 0.78);
+function bands(mesh: Mesh, heights: number[]) {
+  const point = (angle: number, y: number): Point => [
+    0.375 * Math.sin(angle),
+    y,
+    0.375 * Math.cos(angle),
+  ];
+
+  for (const y of heights) {
+    for (let step = 0; step < 8; step++) {
+      const [from, to] = [step, step + 1].map(
+        (index) => Math.PI + (index * Math.PI) / 8,
+      );
+
+      mesh.line(point(from, y), point(to, y), 1);
+    }
   }
 }
 
 export function notebook(mesh: Mesh) {
-  box(mesh.place(tone.deep, [0, 0, -0.17]), 1.4, 1.9, 0.06);
-  box(mesh.place(tone.paper, [0.03, 0, 0]), 1.32, 1.84, 0.28);
-  box(mesh.place(tone.area, [0, 0, 0.17]), 1.4, 1.9, 0.06);
-  box(mesh.place(tone.paper, [0.06, 0.45, 0.205]), 0.72, 0.3, 0.02);
-  box(mesh.place(tone.ink, [0.5, 0, 0]), 0.1, 1.92, 0.42);
+  box(mesh.place(tone.wash | finish.minor, [0, 0, -0.17]), 1.4, 1.9, 0.05);
+  leaves(mesh.place(pages, [0.04, 0, 0], upright), 1.3, 0.28, 1.82);
+  box(mesh.place(tone.tint, [0, 0, 0.17]), 1.4, 1.9, 0.05);
+  box(mesh.place(tone.paper | finish.flat, [0.1, 0.45, 0.2]), 0.66, 0.3, 0.012);
+  mesh.line([-0.2, 0, 0.007], [0.2, 0, 0.007], 1);
+  box(mesh.place(ink, [0.52, 0, 0]), 0.08, 1.92, 0.42);
 
-  for (let index = 0; index < 8; index++) {
-    const height = -0.79 + index * 0.225;
+  for (let index = 0; index < 9; index++) {
+    const height = -0.82 + index * 0.205;
 
-    tube(mesh.place(tone.metal, [-0.66, height, 0], [-quarter, 0, 0]), 0.2, 0.03, 8);
+    tube(mesh.place(ink, [-0.66, height, 0], [-quarter, 0, 0]), 0.19, 0.022, 12);
   }
-}
-
-export function clipboard(mesh: Mesh) {
-  box(mesh.place(tone.area), 1.5, 2, 0.08);
-  box(mesh.place(tone.paper, [0, -0.1, 0.05]), 1.3, 1.7, 0.02);
-  box(mesh.place(tone.metal, [0, 0.86, 0.09]), 0.62, 0.24, 0.12);
-  tube(mesh.place(tone.metal, [0, 0.98, 0.09]), 0.17, 0.04, 8, Math.PI);
-
-  for (const height of [0.4, -0.05, -0.5]) {
-    check(mesh, -0.38, height);
-    box(mesh.place(tone.ink, [0.15, height, 0.07]), 0.6, 0.07, 0.02);
-  }
-}
-
-function check(mesh: Mesh, x: number, y: number) {
-  stroke(mesh, x - 0.09, y - 0.04, 0.15, -0.79);
-  stroke(mesh, x + 0.04, y + 0.02, 0.29, 0.84);
-}
-
-function stroke(mesh: Mesh, x: number, y: number, length: number, angle: number) {
-  box(mesh.place(tone.deep, [x, y, 0.07], [0, 0, angle]), length, 0.07, 0.02);
 }

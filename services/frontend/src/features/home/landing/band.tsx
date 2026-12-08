@@ -1,39 +1,34 @@
-import type { ReactNode } from "react";
-import { type Model, Scene } from "~/ui/scene";
+import { Icon } from "~/ui/elements";
+import { Emblem } from "~/ui/emblem";
+import type { Model } from "~/ui/scene";
 
 interface BandProps {
-  id: string;
   area: string;
   model: Model;
-  label: string;
   title: string;
-  heading?: "h2" | "h3";
-  tone?: "paper";
-  labelled?: boolean;
-  children: ReactNode;
+  text: string;
+  href: string;
 }
 
-export function Band(props: BandProps) {
-  const { id, area, model, label, title, tone, children } = props;
-  const Heading = props.heading ?? "h3";
+export function Band({ area, model, title, text, href }: BandProps) {
+  const icon = { kind: "preset", name: model };
 
   return (
-    <section
-      className="band path"
-      data-area={area}
-      data-tone={tone}
-      aria-labelledby={props.labelled ? id : undefined}
-    >
-      <div className="wrap band-grid">
-        <div className="band-object">
-          <Scene model={model} size={384} />
-        </div>
-        <div className="band-copy">
-          <Heading id={id}>{title}</Heading>
-          <p className="band-label">{label}</p>
-          {children}
-        </div>
-      </div>
-    </section>
+    <li className="band path" data-area={area}>
+      <a className="path-card" href={href}>
+        <Emblem
+          sources={[icon]}
+          size={40}
+          variant="glyph"
+          decorative
+          className="band-object"
+        />
+        <span className="path-copy">
+          <strong>{title}</strong>
+          <small>{text}</small>
+        </span>
+        <Icon name="arrow" size={16} />
+      </a>
+    </li>
   );
 }

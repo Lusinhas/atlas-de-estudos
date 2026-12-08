@@ -20,6 +20,5 @@
 }
 
 [data-tab-strip][data-moving] > a::before {
-  z-index: auto;
-  mix-blend-mode: difference;
+  z-index: -1;
 }

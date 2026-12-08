@@ -3,7 +3,7 @@ import type { Packet } from "~/features/offline/storage";
 import { type Chapter, Examples, partition } from "~/features/reading/content";
 import type { Block } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
-import { AtlasIcon, PanelSummary } from "~/ui/elements";
+import { Icon, PanelSummary } from "~/ui/elements";
 import { Figures, type Gallery, Material, unplaced } from "./figures";
 
 export function Chapters({ packet, images }: { packet: Packet; images: Gallery }) {
@@ -79,7 +79,7 @@ function Part({
     <details className="disclosure nb-panel nb-chapter" open={open}>
       <PanelSummary>
         {title}
-        <AtlasIcon name="down" size={16} />
+        <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">
         <div className="nb-chapter-body">{children}</div>

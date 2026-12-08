@@ -30,9 +30,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [scripts/assets/catalog/](../../services/frontend/scripts/assets/catalog/)
 
-- [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes.
-- [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais.
-- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos de IBM Plex Sans, Instrument Sans e Jersey 15 e das respectivas licenças OFL.
+- [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Converte as linhas do catálogo de ilustrações em endereços de download e as reúne com as entradas de fontes e de ícones.
+- [credits.ts](../../services/frontend/scripts/assets/catalog/credits.ts) — Produz o texto de atribuição das ilustrações e indica a licença e os créditos das fontes locais e dos ícones do IBM Carbon.
+- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos variáveis de Instrument Sans e Schibsted Grotesk e das respectivas licenças OFL.
+- [icons.ts](../../services/frontend/scripts/assets/catalog/icons.ts) — Fixa a versão do pacote de ícones do IBM Carbon de onde vieram os desenhos de `ui/glyphs` e baixa sua licença Apache 2.0 para `/icons/LICENSE.txt`.
 - [stickers.tsv](../../services/frontend/scripts/assets/catalog/stickers.tsv) — Registra o caminho, a página da obra, a descrição e o SHA-256 de origem. As ilustrações convertidas incluem também o SHA-256 da variante WebP.
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
@@ -82,11 +83,12 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/catalog/](../../services/frontend/tests/catalog/)
 
 - [render.test.ts](../../services/frontend/tests/catalog/render.test.ts) — Verifica a entrega única dos resultados, o cache privado e os links de uma biblioteca com milhares de páginas.
+- [islands.test.ts](../../services/frontend/tests/catalog/islands.test.ts) — Confere a marcação de uma ilha com o nome, as propriedades em JSON e o componente desenhado no servidor.
 
 ### [tests/content/](../../services/frontend/tests/content/)
 
 - [content.test.ts](../../services/frontend/tests/content/content.test.ts) — Verifica tabelas, fórmulas, valores monetários e escape de marcação, além da hierarquia dos títulos e dos parágrafos, listas e links do texto simples.
-- [icons.test.ts](../../services/frontend/tests/content/icons.test.ts) — Garante que cada nome do vocabulário de ícones é desenhado com retângulos inteiros sem sobreposição na grade de 16 px, que o tamanho se ajusta a 16 ou 32 px e que nomes desconhecidos usam o desenho padrão.
+- [icons.test.ts](../../services/frontend/tests/content/icons.test.ts) — Garante que cada nome do vocabulário de ícones tem um desenho vetorial válido em grade de 16 ou 32 unidades, que o tamanho pedido é respeitado, que nomes desconhecidos usam o desenho padrão e que o ícone com rótulo é anunciado como imagem.
 - [media.test.ts](../../services/frontend/tests/content/media.test.ts) — Verifica as dimensões das figuras renderizadas, a leitura de mídia do acervo e a preservação das imagens editoriais HTTPS.
 
 ### [tests/disciplines/](../../services/frontend/tests/disciplines/)
@@ -101,6 +103,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [import.test.ts](../../services/frontend/tests/editor/import.test.ts) — Interrompe a importação de um ZIP numerado e confere que a retomada reenvia apenas o volume pendente e os seguintes.
 - [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas e que apagar a data de publicação gera um valor nulo explícito.
 - [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais usadas pelas operações de escrita do painel e a recusa de redirecionamento na requisição.
+
+### [tests/filters/](../../services/frontend/tests/filters/)
+
+- [links.test.ts](../../services/frontend/tests/filters/links.test.ts) — Confere os endereços das opções com a consulta inteira, a alternância dos filtros múltiplos, os filtros aplicados com o link de remoção e a limpeza que preserva os outros parâmetros.
+- [bar.test.ts](../../services/frontend/tests/filters/bar.test.ts) — Renderiza a barra de filtros e verifica os menus de links sem botão de busca, o valor escolhido com o botão de remover, a busca nas listas longas, **Mais filtros** e os parâmetros preservados no envio sem JavaScript. Cobre também a barra sem campo de busca, que preserva a busca da página.
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
@@ -134,19 +141,31 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/scene/shapes/](../../services/frontend/tests/scene/shapes/)
 
-- [geometry.test.ts](../../services/frontend/tests/scene/shapes/geometry.test.ts) — Verifica caixas, sólidos de revolução, tubos em arco e a esfera subdividida com faces voltadas para fora, a rotação das peças, o posicionamento em referencial girado e inclinado, as direções do icosaedro e a inscrição da malha na esfera unitária.
-- [models.test.ts](../../services/frontend/tests/scene/shapes/models.test.ts) — Fixa a lista das 26 chaves gravadas e seus nomes em português, constrói cada modelo e confere a esfera unitária, as normais, o orçamento de triângulos, os tons da paleta, a recusa de nomes desconhecidos e o reaproveitamento das malhas.
-- [palette.test.ts](../../services/frontend/tests/scene/shapes/palette.test.ts) — Lê cores em hexadecimal, `rgb()` e `color(srgb)`, usa um cinza neutro para valores desconhecidos e monta as dezesseis posições da paleta a partir dos tokens.
+- [geometry.test.ts](../../services/frontend/tests/scene/shapes/geometry.test.ts) — Verifica a inscrição da malha e dos traços na esfera unitária, as normais de contorno ponderadas pelo ângulo de cada vértice, o peso guardado pelas linhas de detalhe e o posicionamento em referencial girado e inclinado.
+- [solids.test.ts](../../services/frontend/tests/scene/shapes/solids.test.ts) — Verifica caixas com doze arestas de tinta, o bloco de folhas com linhas finas, sólidos de revolução lisos com quinas vivas, tubos em arco, o giro do torno em outro eixo e a esfera lisa com contornos só entre cores.
+- [models.test.ts](../../services/frontend/tests/scene/shapes/models.test.ts) — Fixa a lista das 26 chaves gravadas e seus nomes em português, constrói cada modelo e confere a esfera unitária, as normais e os contornos, o orçamento de triângulos, os traços de tinta, os tons e as marcas de acabamento da paleta, a recusa de nomes desconhecidos e o reaproveitamento das malhas.
+- [palette.test.ts](../../services/frontend/tests/scene/shapes/palette.test.ts) — Lê cores em hexadecimal, `rgb()` e `color(srgb)`, usa um cinza neutro para valores desconhecidos e monta papel, aguada, tinta, destaque e tom claro a partir dos tokens.
 
 #### [tests/scene/frames/](../../services/frontend/tests/scene/frames/)
 
-- [motion.test.ts](../../services/frontend/tests/scene/frames/motion.test.ts) — Confere o limite de 30 quadros por segundo, o avanço do tempo sem saltos e o quadro parado da pausa global e do movimento reduzido.
-- [camera.test.ts](../../services/frontend/tests/scene/frames/camera.test.ts) — Verifica as predefinições de órbita, chão, balanço e distância, os giros de 20 e de 10 graus por segundo, as cópias menores e mais escuras e o enquadramento da faixa, da abertura e dos ícones.
-- [settings.test.ts](../../services/frontend/tests/scene/frames/settings.test.ts) — Verifica os padrões de cada predefinição e o grão dos ícones pequenos, os atributos do HTML que registram as escolhas, a resolução calculada pela caixa desenhada e o plano do chão encostado no ponto mais baixo.
+- [motion.test.ts](../../services/frontend/tests/scene/frames/motion.test.ts) — Confere as predefinições de órbita, chão, balanço e enquadramento, os giros de 20 e de 10 graus por segundo, o limite de 30 quadros por segundo, o avanço do tempo sem saltos e o quadro parado da pausa global e do movimento reduzido.
+- [camera.test.ts](../../services/frontend/tests/scene/frames/camera.test.ts) — Projeta os 26 ícones parados e os 26 traços de ícone e confere a margem de cada um, o preenchimento e a centralização, a pilha da abertura sem cortes em toda a volta e a faixa com as órbitas dentro do quadro.
+- [screen.ts](../../services/frontend/tests/scene/frames/screen.ts) — Projeta a malha e os traços de um modelo na tela e mede as bordas, a margem, o preenchimento e a centralização de cada enquadramento.
+- [settings.test.ts](../../services/frontend/tests/scene/frames/settings.test.ts) — Verifica os padrões de cada predefinição, os atributos do HTML que registram as escolhas, a resolução pela caixa, pela densidade e pelo limite de pixels, a sombra hachurada encostada no ponto mais baixo e o traço mais grosso, sem detalhes e com menos hachura dos ícones pequenos.
+
+#### [tests/scene/glyphs/](../../services/frontend/tests/scene/glyphs/)
+
+- [glyph.test.ts](../../services/frontend/tests/scene/glyphs/glyph.test.ts) — Confere que o traço de ícone fica parado, sem sombra e marcado no HTML, que a espessura acompanha os ícones da interface de 20 a 32 px sem hachura, que o ladrilho compacto põe o traço de 24 px numa caixa de 40 px, inclusive com imagem própria, e que as listagens sem hidratação mantêm a variante.
 
 ### [tests/search/](../../services/frontend/tests/search/)
 
 - [query.test.ts](../../services/frontend/tests/search/query.test.ts) — Verifica destinos distintos para resultados de mesmo título e a apresentação de créditos e fórmulas dentro do link de uma questão.
+
+### [tests/settings/](../../services/frontend/tests/settings/)
+
+- [nav.test.ts](../../services/frontend/tests/settings/nav.test.ts) — Confere a escolha do item aberto, o filtro sem acentos e por palavras-chave e o desenho do menu de configurações com a busca escondida até a hidratação.
+- [page.test.ts](../../services/frontend/tests/settings/page.test.ts) — Confere que o rodapé de ações fecha a caixa de configurações, com a nota e os botões, e que a caixa e o rodapé dispensam as partes vazias.
+- [shell.test.ts](../../services/frontend/tests/settings/shell.test.ts) — Renderiza o menu lateral e verifica a conta fixa no pé com o menu, a área editorial da equipe, a saída para a tela certa, a entrada de quem visita e a troca das seções pelo menu de configurações.
 
 ### [tests/study/](../../services/frontend/tests/study/)
 
@@ -169,14 +188,14 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/identity/](../../services/frontend/tests/identity/)
 
-- [gate.test.ts](../../services/frontend/tests/identity/gate.test.ts) — Confere as políticas de SSR, as rotas e os recursos restritos, o retorno seguro à prova e o isolamento dos cookies.
+- [gate.test.ts](../../services/frontend/tests/identity/gate.test.ts) — Confere as políticas de SSR, as rotas e os recursos restritos, a leitura sem rede aberta ao estudante que entrou, o retorno seguro à prova e o isolamento dos cookies.
 
 - [password.test.ts](../../services/frontend/tests/identity/password.test.ts) — Confere o tamanho de senha em caracteres Unicode e bytes e as orientações do campo de nova senha.
 - [recovery.test.ts](../../services/frontend/tests/identity/recovery.test.ts) — Confere que a consulta usa o token apenas no corpo do POST e rejeita métodos desconhecidos ou passkeys sem desafio.
 
 ### [tests/worker/](../../services/frontend/tests/worker/)
 
-- [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de fórmulas.
+- [notices.test.ts](../../services/frontend/tests/worker/notices.test.ts) — Verifica que os avisos públicos, inclusive as licenças das fontes e dos ícones, chegam ao binding de arquivos sem depender da autenticação e que o build inclui os avisos ausentes nos pacotes de fórmulas.
 - [privacy.test.ts](../../services/frontend/tests/worker/privacy.test.ts) — Inspeciona os cookies encaminhados durante a renderização no servidor e limita o envio da sessão editorial ao painel.
 - [requests.ts](../../services/frontend/tests/worker/requests.ts) — Fornece requisições com marcadores aleatórios e serviços simulados com falha para os testes de privacidade e de monitoramento do Worker.
 - [runtime.test.ts](../../services/frontend/tests/worker/runtime.test.ts) — Testa a ativação explícita do monitoramento, a omissão de dados da requisição nos logs e o tratamento de erros de proxy, arquivos e renderização.

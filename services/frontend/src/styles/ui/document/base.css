@@ -41,8 +41,10 @@ main:focus {
 
 :where(h1, h2) {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: var(--weight-display);
+  font-synthesis: none;
   line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
   text-wrap: balance;
 }
 
@@ -69,7 +71,9 @@ a {
   color: var(--link);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
-  transition: color var(--duration-quick) var(--ease-out);
+  transition:
+    color var(--tint-time) var(--ease-out),
+    text-decoration-color var(--tint-time) var(--ease-out);
 }
 
 a:hover {
@@ -106,14 +110,36 @@ svg {
   font-family: var(--font-ui);
 }
 
+:where(table, .numeric, time) {
+  font-variant-numeric: tabular-nums;
+}
+
 hr {
   border: 0;
   border-top: 1px solid var(--line);
 }
 
 ::selection {
-  background: var(--blue-500);
-  color: var(--accent-ink);
+  background: var(--highlight);
+  color: var(--highlight-ink);
+}
+
+.truncate,
+:where(.tab-label, .side-label, .path-copy strong, .board-head > h2, .card-title) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.clamp {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+[data-island] {
+  display: contents;
 }
 
 .wrap {

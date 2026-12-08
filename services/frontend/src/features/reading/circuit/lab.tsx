@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { current, useExperiment } from "~/features/reading/experiment";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { CircuitDiagram } from "./diagram";
 import { Review } from "./review";
 
@@ -33,7 +33,7 @@ function Experiment({ id, round, next, arrived }: Props) {
     <section className="st-panel st-pilot">
       <header className="st-head">
         <h2>
-          <AtlasIcon name="adjust" size={16} />
+          <Icon name="adjust" size={16} />
           Experimente a lei de Ohm
         </h2>
       </header>

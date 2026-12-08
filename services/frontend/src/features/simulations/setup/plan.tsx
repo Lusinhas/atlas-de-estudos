@@ -1,6 +1,6 @@
 import { Block, Rail } from "~/features/practice/layout";
 import { maximum } from "~/features/simulations/session";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Quantity } from "./quantity";
 
 const rules = [
@@ -51,7 +51,7 @@ export function Plan({ pending, unlimited, choose }: PlanProps) {
       <div className="sim-start">
         <button type="submit" className="button primary" disabled={pending}>
           {pending ? "Preparando simulado…" : "Iniciar simulado"}
-          {!pending && <AtlasIcon name="arrow" size={16} />}
+          {!pending && <Icon name="arrow" size={16} />}
         </button>
       </div>
     </>
@@ -65,7 +65,7 @@ export function Guide() {
         <ul className="sim-guide">
           {rules.map(([icon, text]) => (
             <li key={icon}>
-              <AtlasIcon name={icon} size={16} />
+              <Icon name={icon} size={16} />
               {text}
             </li>
           ))}

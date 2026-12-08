@@ -1,6 +1,6 @@
 import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 const tones = { true: "success", false: "danger", null: "" };
 const titles = {
@@ -36,7 +36,7 @@ export function Feedback({
           <div>
             <div className={`notice pr-response ${tones[grade]}`} data-grade={grade}>
               <i>
-                <AtlasIcon name={grade === "false" ? "close" : "check"} size={16} />
+                <Icon name={grade === "false" ? "close" : "check"} size={16} />
               </i>
               <div>
                 <strong>{titles[grade]}</strong>

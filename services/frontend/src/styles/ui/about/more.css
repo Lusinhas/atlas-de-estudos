@@ -1,0 +1,47 @@
+.side-more-menu {
+  min-width: 0;
+}
+
+.more-open {
+  width: 100%;
+  border: 0;
+  background: none;
+  anchor-name: --more;
+}
+
+.more-menu {
+  --menu-width: 16rem;
+  --menu-closed: inset(
+    100% calc(-1 * var(--clip-bleed)) calc(-1 * var(--clip-bleed))
+      calc(-1 * var(--clip-bleed))
+  );
+  position: fixed;
+  inset: auto auto var(--space-20) var(--space-2);
+  translate: 0 var(--space-2);
+}
+
+@starting-style {
+  .more-menu:popover-open {
+    translate: 0 var(--space-2);
+  }
+}
+
+@supports (anchor-name: --more) {
+  .more-menu {
+    position-anchor: --more;
+    inset: auto;
+    bottom: calc(anchor(top) + var(--space-1));
+    left: anchor(left);
+    position-try-fallbacks: flip-block;
+  }
+}
+
+.more-menu > nav {
+  display: grid;
+  gap: 2px;
+}
+
+.side-more-menu:has(.more-menu:popover-open) > .more-open {
+  background: var(--overlay);
+  color: var(--text);
+}

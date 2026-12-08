@@ -9,6 +9,10 @@ import { pageApi } from "./subrequest";
 function redirectLegacy(url: URL) {
   const prefix = "/aulas/estrategias-de-prova";
 
+  if (url.pathname === "/sincronizar") {
+    return new URL("/caderno?aviso=sincronizacao", url).href;
+  }
+
   if (url.pathname === prefix || url.pathname.startsWith(`${prefix}/`)) {
     const next = new URL(url);
     next.pathname = `/treinos/estrategias${url.pathname.slice(prefix.length)}`;
@@ -37,7 +41,9 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       state.student = {
         restricted: student.accessRequired,
         id: student.id,
+        name: student.id ? student.username || student.email || undefined : undefined,
         editorial: student.role === "admin" || student.role === "editor",
+        registrationOpen: student.registrationOpen,
       };
     }
 
@@ -56,9 +62,9 @@ export async function load(request: Request, runtime: WorkerRuntime) {
     }
 
     const offline = url.pathname === readerPath || url.pathname === "/caderno/sem-rede";
-    if (offline && (student?.accessRequired || student?.authenticated)) {
+    if (offline && student?.accessRequired && !student.authenticated) {
       state.data = { offlineDisabled: true };
-    } else if (url.pathname === "/" && !landing && student?.accessRequired) {
+    } else if (url.pathname === "/" && !landing && student) {
       state.data = {
         accessRequired: true,
         authenticated: student.authenticated,

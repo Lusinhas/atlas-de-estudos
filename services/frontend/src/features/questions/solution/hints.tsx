@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { keyed } from "~/ui/common/keys";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 
 export function Hints({ items }: { items: string[] }) {
@@ -37,7 +37,7 @@ export function Hints({ items }: { items: string[] }) {
             className="button small"
             onClick={() => reveal((n) => Math.min(n + 1, items.length))}
           >
-            <AtlasIcon name="plus" size={16} />
+            <Icon name="plus" size={16} />
             {shown ? "Revelar próxima pista" : "Revelar primeira pista"}
           </button>
         </footer>

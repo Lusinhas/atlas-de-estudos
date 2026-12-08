@@ -1,11 +1,11 @@
 :root {
   --font-text:
-    "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    "Schibsted Grotesk", "Instrument Sans", system-ui, -apple-system, sans-serif;
   --font-ui: "Instrument Sans", "IBM Plex Sans", system-ui, sans-serif;
   --font-code:
     ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
-  --font-display: "Jersey 15", "Instrument Sans", system-ui, sans-serif;
-  --size-micro: 0.6875rem;
+  --font-display: "Instrument Sans", "IBM Plex Sans", system-ui, sans-serif;
+  --size-micro: 0.75rem;
   --size-small: 0.8125rem;
   --size-label: 0.875rem;
   --size-nav: 0.9375rem;
@@ -14,15 +14,17 @@
   --size-read: 1.0625rem;
   --size-lead: 1.125rem;
   --size-title: 1.25rem;
-  --display-s: 1.6875rem;
-  --display-m: 2.53125rem;
-  --display-l: 3.375rem;
-  --display-xl: 5.0625rem;
-  --leading-display: 0.94;
+  --display-s: 1.25rem;
+  --display-m: 1.75rem;
+  --display-l: 2.25rem;
+  --display-xl: 3.25rem;
+  --leading-display: 1.12;
   --leading-tight: 1.25;
   --leading-ui: 1.45;
   --leading-read: 1.7;
-  --tracking-label: 0.04em;
+  --tracking-label: 0.02em;
+  --tracking-display: min(0px, calc(0.6px - 0.031em));
   --weight-medium: 500;
   --weight-strong: 600;
+  --weight-display: 560;
 }

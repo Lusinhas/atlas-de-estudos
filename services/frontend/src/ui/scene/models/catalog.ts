@@ -1,4 +1,4 @@
-import { Mesh } from "~/ui/scene/geometry";
+import { Mesh, type Model as Shape } from "~/ui/scene/geometry";
 import { type Family, family, type Model } from "~/ui/scene/presets";
 
 type Builder = (mesh: Mesh) => void;
@@ -9,7 +9,7 @@ const families: Record<Family, () => Promise<Record<string, Builder>>> = {
   world: () => import("~/ui/scene/world"),
 };
 
-const meshes = new Map<Model, Promise<Float32Array>>();
+const meshes = new Map<Model, Promise<Shape>>();
 
 export function build(model: Model) {
   let mesh = meshes.get(model);

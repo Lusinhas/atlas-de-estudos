@@ -142,28 +142,28 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [home/](../../services/frontend/src/styles/home/)
 
-- [index.ts](../../services/frontend/src/styles/home/index.ts) — Une os estilos da abertura do início aos das seções de apresentação.
+- [index.ts](../../services/frontend/src/styles/home/index.ts) — Une os estilos do painel e da apresentação do Início aos das seções de caminhos, caderno e perguntas.
 
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
-- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega a coluna das dúvidas e o painel das perguntas frequentes.
-- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Distribui o título "Sobre o Atlas" e a arte pixelada fixa ao lado das perguntas frequentes.
-- [items.css](../../services/frontend/src/styles/home/about/items.css) — Reúne as perguntas frequentes num único painel com barra de título, linhas separadas, ícone, seta giratória e resposta recuada.
+- [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, **Para hoje**, a coluna das dúvidas e o painel das perguntas frequentes.
+- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Desenha **Continuar estudando** como painel de linhas navegáveis com ícone do tipo, título cortado em uma linha e tipo do registro, além do esqueleto da leitura e do convite do caderno vazio, com o estado vazio no padrão de ícone numa vaga de 40 px à esquerda do texto e da ação.
+- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** em cartões com ícone, título, contagem destacada e uma linha de apoio, que se erguem ao passar o ponteiro.
+- [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Dá à faixa Sobre o Atlas do Início o fundo rebaixado e o respiro e põe a apresentação curta como descrição da caixa única que reúne as perguntas frequentes.
+- [items.css](../../services/frontend/src/styles/home/about/items.css) — Reúne as perguntas frequentes num único painel com linhas de 60 px, ícone discreto que assume a cor de destaque, seta giratória e resposta recuada sobre o fundo rebaixado da pergunta aberta.
 
 ### [home/bands/](../../services/frontend/src/styles/home/bands/)
 
-- [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega a composição das faixas, o tom claro e a lista do caderno.
-- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Centraliza o título dos caminhos, alterna objeto e texto em cada faixa e deixa a cena encolher dentro da própria coluna, empilhando os dois nas telas estreitas.
-- [tone.css](../../services/frontend/src/styles/home/bands/tone.css) — Redefine os tokens de texto, linha e superfície para o papel nas faixas claras e desenha as bordas pontilhadas de entrada e de saída.
-- [list.css](../../services/frontend/src/styles/home/bands/list.css) — Alinha os itens do caderno com ícones em teclas e texto de apoio.
+- [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos.
+- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa grade de cartões com o ícone no traço de ícone, monocromático, numa vaga neutra de 40 px, o título, o apoio e a seta que avança, com borda e sombra. O ícone de cada cartão usa o ladrilho compacto do `Emblem`.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
-- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega a abertura, a caixa da cena, a faixa corrida e as animações de entrada.
-- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Põe a caixa da cena ao lado do título com cursor, da descrição e das ações, centraliza o conjunto e empilha a caixa antes do título nas telas estreitas.
-- [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Desenha a caixa da pilha de livros com borda de 1 px, fundo azul-marinho em degradê e marcas em L nos cantos superior esquerdo e inferior direito, e estica a cena até a largura da caixa.
-- [marquee.css](../../services/frontend/src/styles/home/landing/marquee.css) — Desliza os nomes das seções numa faixa contínua sob a abertura, uma metade a cada `--cadence-marquee`, e a mantém parada com movimento reduzido.
-- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a caixa da cena surgir e o texto da abertura subir em sequência dentro de `--duration-page` e pisca o cursor quatro vezes quando o movimento é permitido, deixando-o fixo com as animações pausadas.
+- [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega o painel de estudo, a apresentação, o papel pautado e as animações de entrada.
+- [dash.css](../../services/frontend/src/styles/home/landing/dash.css) — Alinha o título do painel, o aviso de entrada e os blocos do painel na mesma coluna da página, com o aviso empilhado no celular.
+- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Põe o título “Seu mundo de estudos.” com o marca-texto, a descrição e as ações ao lado da pilha de livros e empilha a cena depois das ações nas telas estreitas.
+- [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Desenha o papel pautado, com pautas azuis e a margem vermelha, sob a pilha de livros da apresentação.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a apresentação subir em sequência dentro de `--duration-page` e passa o marca-texto sob “estudos.” quando o movimento é permitido.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 
@@ -486,53 +486,72 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D e os ícones de categorias e disciplinas, antes das folhas de cada área.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D, os ícones de categorias e disciplinas e a barra de filtros com sua folha, antes das folhas de cada área.
 
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
 - [index.ts](../../services/frontend/src/styles/ui/tokens/index.ts) — Carrega os tokens de cor, tipografia, espaço e movimento antes de qualquer regra que os consome.
-- [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define as superfícies azul-carvão, as linhas, os textos, a escala de azul, os estados e a cor de cada área de estudo exposta por `data-area`.
-- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias IBM Plex Sans, Instrument Sans, Jersey 15 e a monoespaçada do sistema e a escala tipográfica, com títulos em múltiplos de 27 px e rótulos de 14 e 16 px.
+- [color.css](../../services/frontend/src/styles/ui/tokens/color.css) — Define cada token de cor com `light-dark()`, um valor para o tema claro e outro para o escuro: superfícies, linhas, textos, a escala de azul ordenada por contraste com o fundo, o azul de caneta das ações, o foco, a seleção preenchida, o marca-texto, os estados e o papel das figuras. A raiz segue o sistema, e `data-theme="light"` ou `"dark"` fixa o esquema de cores.
+- [type.css](../../services/frontend/src/styles/ui/tokens/type.css) — Declara as famílias Schibsted Grotesk (texto e campos), Instrument Sans (títulos, navegação e rótulos) e a monoespaçada do sistema, a escala de texto e de títulos, as entrelinhas, o espaçamento negativo dos títulos, que aperta mais os tamanhos grandes do que os pequenos, e os pesos.
 - [space.css](../../services/frontend/src/styles/ui/tokens/space.css) — Fixa espaçamentos, raios, largura da página, alturas de controle, relevos de tecla e de janela e o padrão pontilhado das transições.
-- [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas e durações e zera todas as durações quando a pessoa prefere movimento reduzido.
+- [motion.css](../../services/frontend/src/styles/ui/tokens/motion.css) — Centraliza curvas, durações, o intervalo de escalonamento e as cadências e zera todas as durações quando a pessoa prefere movimento reduzido.
+
+### [ui/areas/](../../services/frontend/src/styles/ui/areas/)
+
+- [index.ts](../../services/frontend/src/styles/ui/areas/index.ts) — Carrega as cores das áreas logo depois dos tokens.
+- [areas.css](../../services/frontend/src/styles/ui/areas/areas.css) — Define a cor de cada área nos dois temas, legível como texto sobre as superfícies, e a expõe como `--area` em `data-area`, com o fundo `--area-surface`, a linha `--area-line` e o tom sólido `--area-solid` derivados.
 
 ### [ui/document/](../../services/frontend/src/styles/ui/document/)
 
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
-- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais IBM Plex Sans normal e itálica, Instrument Sans variável e Jersey 15 com troca imediata e intervalos Unicode latinos.
+- [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Instrument Sans e Schibsted Grotesk, ambas variáveis, com troca imediata e intervalos Unicode latinos.
 - [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
-- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, desenha o foco âmbar, oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
-- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Desenha a faixa segmentada de carregamento e os quadros-chave compartilhados de entrada.
+- [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, que só ganha sombra ao receber o foco, para que a sombra não vaze no topo da página, desenha o foco azul (azul de caneta no claro, azul-claro no escuro), oferece o texto apenas para leitores de tela e adapta o modo de cores forçadas.
+- [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Declara `--tint-time` e `--key-time`, que fazem os estados engajados entrarem rápido e voltarem devagar, desenha a faixa de carregamento e os quadros-chave compartilhados de entrada.
 
 ### [ui/controls/](../../services/frontend/src/styles/ui/controls/)
 
 - [index.ts](../../services/frontend/src/styles/ui/controls/index.ts) — Carrega botões, campos, escolhas e etiquetas compartilhados.
 - [button.css](../../services/frontend/src/styles/ui/controls/button.css) — Desenha o botão em relevo de tecla e suas variantes principal, discreta, de perigo e compacta, com pressão que dispensa o deslocamento no movimento reduzido.
-- [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, seletores e áreas de texto o aspecto de poço rebaixado, com rótulos, dicas e estados inválido e desativado.
+- [field.css](../../services/frontend/src/styles/ui/controls/field.css) — Dá aos campos, às seleções e às áreas de texto a mesma superfície, a borda de 1 px que se reforça ao passar o ponteiro, a altura dos botões e um leve poço interno, com a seta de 16 px nas seleções, rótulos, dicas e estados inválido e desativado. A seta das seleções desce 1 px para o centro óptico do texto, e o botão nativo de limpar a busca só ocupa espaço quando há texto.
 - [choice.css](../../services/frontend/src/styles/ui/controls/choice.css) — Redesenha caixas de seleção, opções e interruptores com marca pixelada e transições de estado.
-- [tag.css](../../services/frontend/src/styles/ui/controls/tag.css) — Define etiquetas, indicadores de área, teclas, grupos de ações e rótulos de apoio.
+- [tag.css](../../services/frontend/src/styles/ui/controls/tag.css) — Define etiquetas, indicadores de área, teclas, grupos de ações, rótulos de apoio e o sobretítulo `.eyebrow.signal`, uma etiqueta pequena no tom da área, com cantos de 4 px, ícone opcional e fundo mais forte quando é link.
+
+### [ui/sets/](../../services/frontend/src/styles/ui/sets/)
+
+- [index.ts](../../services/frontend/src/styles/ui/sets/index.ts) — Carrega os grupos de controles depois dos controles isolados.
+- [segmented.css](../../services/frontend/src/styles/ui/sets/segmented.css) — Divide o controle segmentado em partes iguais numa trilha de 36 px com 2 px de folga e desliza o marcador da escolha, no tom suave de seleção com sombra discreta, entre as partes, de imediato com movimento reduzido. A variante `compact` mostra só os ícones, com o nome no título.
+- [group.css](../../services/frontend/src/styles/ui/sets/group.css) — Junta botões vizinhos em `.group`, com bordas compartilhadas e cantos só nas pontas, e organiza a barra de ferramentas `.toolbar` com divisores `.toolbar-divider` e o empurrão `.push`.
+- [chips.css](../../services/frontend/src/styles/ui/sets/chips.css) — Desenha os filtros `.chip`, com caixa nativa escondida, contagem `.count`, foco no próprio filtro e preenchimento de seleção quando marcado ou pressionado.
+- [tabs.css](../../services/frontend/src/styles/ui/sets/tabs.css) — Desenha a faixa de abas locais `.tabs` sob o cabeçalho da página, com rolagem horizontal no celular, e preenche a aba atual quando a faixa não usa a marca deslizante.
+
+### [ui/sheet/](../../services/frontend/src/styles/ui/sheet/)
+
+- [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo e os dados rotulados depois das superfícies.
+- [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` com cabeçalho rebaixado, sem barra colorida, rótulo `.sheet-label`, número `.sheet-number`, corpo, rodapé, divisor interno e as variantes de leitura e discreta, além da pilha `.sheet-stack`.
+- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 
 - [index.ts](../../services/frontend/src/styles/ui/surfaces/index.ts) — Carrega painéis, sobreposições, tabelas e mensagens de estado.
 - [panel.css](../../services/frontend/src/styles/ui/surfaces/panel.css) — Define painéis, janelas com barra de título e cartões que se erguem com sombra rígida ao receber o ponteiro.
 - [overlay.css](../../services/frontend/src/styles/ui/surfaces/overlay.css) — Anima a entrada e a saída das janelas modais e do fundo pontilhado e estiliza as dicas flutuantes.
-- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas e linhas de metadados em fonte pixelada, em caixa normal.
-- [feedback.css](../../services/frontend/src/styles/ui/surfaces/feedback.css) — Desenha barras de progresso segmentadas, esqueletos de carregamento, avisos por tom e reticências animadas.
+- [table.css](../../services/frontend/src/styles/ui/surfaces/table.css) — Organiza tabelas densas e linhas de metadados em fonte pixelada, em caixa normal. A linha `.meta` separa seus itens por um ponto médio desenhado no CSS, sem ponto no começo das linhas quebradas.
+- [feedback.css](../../services/frontend/src/styles/ui/surfaces/feedback.css) — Desenha barras de progresso segmentadas, esqueletos de carregamento, avisos com fundo e borda do tom, sem faixa lateral, e reticências animadas.
 
 ### [ui/page/](../../services/frontend/src/styles/ui/page/)
 
 - [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
-- [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, divisão com coluna lateral, cabeçalhos de seção e colunas fixas.
-- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Define o respiro da página e o caminho com links e separadores.
+- [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo), cabeçalhos de seção e colunas fixas sob `--sticky-top`.
+- [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, o respiro da página e o caminho, que no celular fica numa linha cortada pelo início.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro.
-- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza os estados vazios, a faixa e as linhas de caminhos das páginas de erro, montadas sobre o painel `.board`, e a nitidez das ilustrações.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Organiza os estados vazios com o ícone numa vaga neutra de 40 px à esquerda, alinhada à primeira linha, e o título, o texto e a ação na coluna da direita, além das linhas de caminhos das páginas de erro, montadas sobre o painel `.board`.
 
-### [ui/band/](../../services/frontend/src/styles/ui/band/)
+### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
-- [index.ts](../../services/frontend/src/styles/ui/band/index.ts) — Carrega a faixa de título e a área da arte. Vem logo depois da página na cascata, para que a faixa prevaleça sobre o respiro e o caminho.
-- [title.css](../../services/frontend/src/styles/ui/band/title.css) — Une o caminho e a abertura numa faixa de borda a borda no tom da área, com texto centralizado na vertical, ritmo fixo e borda inferior `--dither-edge`.
-- [media.css](../../services/frontend/src/styles/ui/band/media.css) — Dimensiona a arte da faixa em 128 px e adapta título, descrição e capa ao celular.
+- [index.ts](../../services/frontend/src/styles/ui/heading/index.ts) — Carrega o cabeçalho da página e a área da arte, logo depois da página na cascata.
+- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sobretítulo, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha fina. O espaço entre a descrição e o que vem depois é igual ao espaço até a linha, pelo token `--gap-head`. No celular, tudo empilha e as ações ocupam a largura. As fichas de dados do cabeçalho mantêm o espaço comum entre o número e a palavra.
+- [art.css](../../services/frontend/src/styles/ui/heading/art.css) — Dimensiona a ilustração do cabeçalho em 96 px, esconde-a no celular e mantém a capa (`data-cover`) numa moldura no tom da área, também no celular.
 
 ### [ui/board/](../../services/frontend/src/styles/ui/board/)
 
@@ -547,30 +566,37 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/status/](../../services/frontend/src/styles/ui/status/)
 
-- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega a linha de estado, o botão de pausa e a pausa das animações em laço.
-- [status.css](../../services/frontend/src/styles/ui/status/status.css) — Desenha a linha de estado com o LED verde de conexão e troca a mensagem e a cor para âmbar quando a raiz recebe `data-offline`.
-- [toggle.css](../../services/frontend/src/styles/ui/status/toggle.css) — Desenha o botão **Pausar animações** como uma tecla compacta com 44 px de área de toque nas telas estreitas, mostra-o só depois que o script marca a raiz com `data-motion` e troca o rótulo e o símbolo quando a raiz está pausada.
+- [index.ts](../../services/frontend/src/styles/ui/status/index.ts) — Carrega o indicador de conexão, o botão de pausa, o painel de aparência e a pausa das animações em laço.
+- [status.css](../../services/frontend/src/styles/ui/status/status.css) — Desenha a conexão como um ponto verde na barra, com o nome só para leitores de tela, e, quando a raiz recebe `data-offline`, troca para âmbar e mostra a faixa **Sem conexão** sob a barra.
+- [toggle.css](../../services/frontend/src/styles/ui/status/toggle.css) — Desenha o botão **Pausar animações** como linha do painel de aparência, transforma o símbolo de pausa em reprodução e troca o rótulo sem mudar a largura quando a raiz está pausada. O acesso à aparência só aparece depois que o script marca a raiz com `data-motion`.
+- [appearance.css](../../services/frontend/src/styles/ui/status/appearance.css) — Organiza o painel **Aparência** com o seletor de tema e a pausa das animações.
 - [pause.css](../../services/frontend/src/styles/ui/status/pause.css) — Reúne a pausa de toda animação em laço, como a faixa corrida, os esqueletos, as reticências, a faixa de carregamento e a sincronização do caderno, com `animation-play-state: paused` sob `data-motion="paused"`.
 
-### [ui/footer/](../../services/frontend/src/styles/ui/footer/)
+### [ui/about/](../../services/frontend/src/styles/ui/about/)
 
-- [index.ts](../../services/frontend/src/styles/ui/footer/index.ts) — Carrega o rodapé, o painel de créditos e sua abertura.
-- [bar.css](../../services/frontend/src/styles/ui/footer/bar.css) — Abre o rodapé com uma transição pontilhada e centraliza a marca, a frase e os links compactos separados por pontos.
-- [credits.css](../../services/frontend/src/styles/ui/footer/credits.css) — Apresenta o painel de créditos com cabeçalho, botão de fechar e texto, com alvos de toque ampliados.
-- [popover.css](../../services/frontend/src/styles/ui/footer/popover.css) — Ancora o painel de créditos sobre o botão quando o navegador permite e anima sua abertura e seu fechamento.
+- [index.ts](../../services/frontend/src/styles/ui/about/index.ts) — Carrega o menu **Mais** depois das interações, para que a posição ancorada vença a do menu genérico.
+- [more.css](../../services/frontend/src/styles/ui/about/more.css) — Desenha o item **Mais** como uma linha do menu lateral e ancora seu menu acima dele, desenrolando de baixo para cima, com o item aberto no fundo suave.
 
 ### [ui/brand/](../../services/frontend/src/styles/ui/brand/)
 
-- [index.ts](../../services/frontend/src/styles/ui/brand/index.ts) — Carrega a marca do Atlas, usada no cabeçalho e no rodapé. Vem antes do cabeçalho na cascata.
-- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Alinha o símbolo pixelado e o nome em Jersey 15 com o complemento em Instrument Sans e clareia a marca sob o ponteiro.
+- [index.ts](../../services/frontend/src/styles/ui/brand/index.ts) — Carrega a marca do Atlas, usada no cabeçalho. Vem antes do cabeçalho na cascata.
+- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Compõe a assinatura com o símbolo de 28 px e o nome “Atlas” ao lado, e leva a marca à cor de link sob o ponteiro.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 
-- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a faixa da marca, as abas, o menu móvel e o campo de busca.
-- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Pinta a moldura pontilhada do cabeçalho e distribui marca, busca e atalhos numa caixa com borda. A busca ocupa o espaço livre, os atalhos são teclas com borda e relevo, e nas telas estreitas os atalhos se reduzem ao caderno e a marca vira um alvo de toque completo. Até 480 px, a marca mostra só “Atlas” ao lado do símbolo.
-- [tabs.css](../../services/frontend/src/styles/ui/header/tabs.css) — Divide a faixa de seções igualmente numa caixa com borda e desenha as abas com passagem do ponteiro e pressão.
-- [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Converte a faixa de seções em um painel expansível controlado pelo botão **Menu** nas telas estreitas, aberto numa caixa rebaixada como a faixa do computador.
-- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um prompt rebaixado com atalho de teclado, lupa e o acesso de entrada do acervo restrito, e encerra com reticências o texto de exemplo que não cabe no campo.
+- [index.ts](../../services/frontend/src/styles/ui/header/index.ts) — Carrega a barra superior do painel, a barra pública, os menus da barra e a busca.
+- [bar.css](../../services/frontend/src/styles/ui/header/bar.css) — Fixa a barra superior de `--bar-height` no topo numa grade de três colunas que centraliza a busca entre o grupo da marca e o grupo dos atalhos. Os botões da barra têm 40 px, ou 44 px no toque. Abaixo de 1600 px os atalhos mostram só o ícone com o nome acessível e a dica; abaixo de 1024 px a barra deixa de ser fixa, mostra **Menu**, a lupa, o caderno e **Entrar**, e esconde os demais atalhos, que vão para a gaveta.
+- [public.css](../../services/frontend/src/styles/ui/header/public.css) — Desenha a barra pública das instalações protegidas: a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** e **Entrar**, com os atalhos numa linha rolável no celular. No celular, a barra fica numa só linha, sem os atalhos.
+- [menu.css](../../services/frontend/src/styles/ui/header/menu.css) — Ancora o menu **Aparência** da barra sob seu botão quando o navegador oferece posicionamento por âncora e o alinha à direita sob a barra nos demais.
+- [search.css](../../services/frontend/src/styles/ui/header/search.css) — Apresenta a busca como um campo largo com lupa, atalho de teclado e botão de envio, o acesso de entrada do acervo restrito e, abaixo de 1024 px, a folha de busca que se desenrola do topo quando a lupa é tocada.
+
+### [ui/sidebar/](../../services/frontend/src/styles/ui/sidebar/)
+
+- [index.ts](../../services/frontend/src/styles/ui/sidebar/index.ts) — Carrega o menu lateral depois da barra superior: base, grupos, trilho e gaveta.
+- [base.css](../../services/frontend/src/styles/ui/sidebar/base.css) — Estica o menu lateral até o fim da página, com o fundo e o fio colados à borda, e fixa sob a barra a coluna interna com a área rolável e o pé da conta, com uma coluna de ícones de 28 px (`--side-slot`) e um intervalo único (`--side-gap`) para que ícones, o item **Mais** e o avatar fiquem no mesmo eixo e os rótulos comecem na mesma posição, linhas discretas de 36 px com ícone fino e rótulo de 14 px, o fundo sutil na página aberta, o botão de subseções e as subpáginas alinhadas ao texto da seção.
+- [groups.css](../../services/frontend/src/styles/ui/sidebar/groups.css) — Esconde as subpáginas de Provas e Treinos e as revela ao passar o ponteiro (com atraso curto ao sair), com o foco do teclado, pelo botão de subseções ou quando a página aberta está na seção, e as mostra de imediato com as animações pausadas.
+- [rail.css](../../services/frontend/src/styles/ui/sidebar/rail.css) — Quando o menu tem menos de 120 px (trilho entre 1024 e 1279 px ou menu recolhido), esconde os rótulos, mostra dicas que entram rápido e saem devagar e abre as subpáginas num painel flutuante à direita, com o nome da seção, que se desenrola na entrada e se recolhe na saída.
+- [drawer.css](../../services/frontend/src/styles/ui/sidebar/drawer.css) — Abaixo de 1024 px, transforma o menu numa gaveta que desliza da esquerda sobre um fundo escurecido, com alvos de 44 px e a conta no pé.
 
 ### [ui/marks/](../../services/frontend/src/styles/ui/marks/)
 
@@ -581,22 +607,54 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/transitions/](../../services/frontend/src/styles/ui/transitions/)
 
-- [index.ts](../../services/frontend/src/styles/ui/transitions/index.ts) — Carrega a transição de chegada da página entre documentos.
-- [page.css](../../services/frontend/src/styles/ui/transitions/page.css) — Define a chegada da página na direção de leitura, com esmaecimento só na View Transition, e o deslizamento sem esmaecer que serve de alternativa antes da primeira pintura.
+- [index.ts](../../services/frontend/src/styles/ui/transitions/index.ts) — Carrega a chegada da página, a inversão em bloco das linhas e a troca de rótulos.
+- [page.css](../../services/frontend/src/styles/ui/transitions/page.css) — Define a chegada da página na direção de leitura, com esmaecimento só na View Transition, e o deslizamento sem esmaecer que serve de alternativa antes da primeira pintura. As trocas na mesma página dos tipos `atlas-swap` e `atlas-theme` não nomeiam o conteúdo, e a troca de tema usa o esmaecimento padrão do navegador.
+- [invert.css](../../services/frontend/src/styles/ui/transitions/invert.css) — Faz a linha marcada com `data-invert` e todos os descendentes trocarem cor, fundo e borda com a mesma duração, sem descompasso de contraste.
+- [swap.css](../../services/frontend/src/styles/ui/transitions/swap.css) — Sobrepõe os rótulos de `.swap` numa única célula, para que a troca de texto mantenha a largura, e anima a saída e a entrada de cada rótulo.
 
 ### [ui/interaction/](../../services/frontend/src/styles/ui/interaction/)
 
-- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Carrega os painéis expansíveis, a ação de limpar filtros e os avisos transitórios.
+- [index.ts](../../services/frontend/src/styles/ui/interaction/index.ts) — Carrega os painéis expansíveis, a ação de limpar filtros, os avisos transitórios e os menus flutuantes.
 - [disclosure.css](../../services/frontend/src/styles/ui/interaction/disclosure.css) — Anima os painéis nativos nos dois sentidos e retira o conteúdo do percurso do teclado assim que a seção fecha.
-- [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos ativos ou rascunhos, anima sua entrada e respeita a preferência de movimento reduzido.
-- [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório em janela com faixa de tom, contagem visual do tempo e saída lateral.
+- [filters.css](../../services/frontend/src/styles/ui/interaction/filters.css) — Mostra a ação de limpar ao detectar campos nomeados ativos ou rascunhos, ignorando a busca interna dos menus, anima sua entrada e respeita a preferência de movimento reduzido.
+- [toast.css](../../services/frontend/src/styles/ui/interaction/toast.css) — Posiciona o aviso transitório em janela sem faixa colorida, com contagem visual do tempo e saída lateral.
+- [menu.css](../../services/frontend/src/styles/ui/interaction/menu.css) — Desenha o menu flutuante `.menu` aberto com a Popover API, que se desenrola da borda do acionador sem esmaecer na entrada e se recolhe com esmaecimento na saída, e seus rótulos e itens com o atual preenchido.
+
+### [ui/filters/](../../services/frontend/src/styles/ui/filters/)
+
+- [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
+- [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio com o mesmo espaço dos dois lados, **Limpar filtros**. No celular, a primeira linha traz a busca e o botão **Filtros (n)** na mesma altura, que encolhe para o ícone e a contagem quando a barra marca `data-narrow` ou abaixo de 360 px, e a segunda, só com filtro ativo, reúne as etiquetas aplicadas, que rolam de lado, e **Limpar filtros**; sem busca, tudo fica numa só linha. A busca cresce até o recuo final da caixa, e a barra sem busca perde a moldura e encolhe até o conteúdo.
+- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões dos filtros com o aspecto dos campos (superfície, borda de 1 px que se reforça ao passar o ponteiro, rótulo de 14 px e seta de 16 px em `--text-soft` que gira ao abrir), no tom suave de seleção quando abertos ou escolhidos, e une o valor escolhido, com o rótulo discreto e o valor em negrito, e o botão de remover num só controle com um fio entre as partes, a 16 px da seta e do ×. A seta desce 1 px para alinhar ao centro óptico do texto.
+- [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável numa coluna que corta os rótulos longos com reticências, a marca da opção escolhida, que entra com uma escala curta, as contagens e o aviso de nenhuma opção.
+
+### [ui/refine/](../../services/frontend/src/styles/ui/refine/)
+
+- [index.ts](../../services/frontend/src/styles/ui/refine/index.ts) — Carrega a folha de filtros, seus grupos, as etiquetas aplicadas e o posicionamento por tela.
+- [sheet.css](../../services/frontend/src/styles/ui/refine/sheet.css) — Desenha a folha `.filters-sheet` com cabeçalho, corpo rolável e rodapé de ações, que se desenrola ao abrir e se recolhe com esmaecimento ao fechar.
+- [groups.css](../../services/frontend/src/styles/ui/refine/groups.css) — Organiza os grupos de cada filtro numa coluna que não se alarga com rótulos longos, as opções marcáveis em `.filters-choice` com a escolhida no tom suave de seleção e os campos de **Mais filtros** com rótulo visível.
+- [chips.css](../../services/frontend/src/styles/ui/refine/chips.css) — Alinha as etiquetas dos filtros aplicados, com o rótulo e o valor num só texto, e corta o valor com reticências.
+- [place.css](../../services/frontend/src/styles/ui/refine/place.css) — Esconde no computador o botão **Filtros**, as etiquetas e os grupos que já têm menu, ancora o painel **Mais filtros** ao botão e, no celular, transforma a folha numa gaveta inferior que sobe sobre um fundo esmaecido.
+
+### [ui/account/](../../services/frontend/src/styles/ui/account/)
+
+- [index.ts](../../services/frontend/src/styles/ui/account/index.ts) — Carrega a linha da conta e seu menu.
+- [row.css](../../services/frontend/src/styles/ui/account/row.css) — Desenha a linha da conta no pé do menu lateral com avatar redondo, nome com reticências e engrenagem, a entrada discreta de quem visita, com **Criar conta** à direita, e o trilho só com o avatar e sua dica.
+- [menu.css](../../services/frontend/src/styles/ui/account/menu.css) — Ancora o menu da conta acima da linha, desenrolando de baixo para cima, com o cabeçalho de nome e papel numa faixa rebaixada e os grupos de conta, preferências, equipe e sessão separados por fios de ponta a ponta, além da nota discreta do estado da sincronização.
+
+### [ui/settings/](../../services/frontend/src/styles/ui/settings/)
+
+- [index.ts](../../services/frontend/src/styles/ui/settings/index.ts) — Carrega o menu de configurações, a página e as linhas e o rodapé de ações.
+- [nav.css](../../services/frontend/src/styles/ui/settings/nav.css) — Organiza no menu lateral a volta, o contexto, a busca com lupa interna e os grupos, e no trilho deixa só os ícones. A busca é compacta: da altura das linhas do menu, com texto pequeno e lupa de 14 px.
+- [page.css](../../services/frontend/src/styles/ui/settings/page.css) — Centraliza a coluna de até 52 rem e separa as seções por fios, com as linhas de cada seção numa caixa. O fio entre seções tem o mesmo espaço acima e abaixo, sem recuo extra no fim da seção.
+- [foot.css](../../services/frontend/src/styles/ui/settings/foot.css) — Fecha a caixa de configurações com o rodapé de ações: fio superior, `--pad-box`, fundo rebaixado, a nota à esquerda e os botões à direita, empilhados no celular.
+- [row.css](../../services/frontend/src/styles/ui/settings/row.css) — Alinha o texto à esquerda e o controle à direita em cada linha, com fios entre elas, título vermelho nas ações perigosas, o formulário empilhado e, no celular, o controle abaixo do texto, exceto nas chaves.
 
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 
 - [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D na folha compartilhada, antes dos ícones de categorias e disciplinas.
-- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, amplia o canvas com `image-rendering: pixelated`, envolve a silhueta com o brilho `--glow-title` da área, exceto nas cenas com chão, e revela o canvas com `--duration-slow` depois do primeiro quadro.
+- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área o tom claro do destaque e a cor `--scene-glyph` do traço de ícone, que parte de `--text-soft` e aceita `currentColor`, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
 
 ### [ui/emblem/](../../services/frontend/src/styles/ui/emblem/)
 
 - [index.ts](../../services/frontend/src/styles/ui/emblem/index.ts) — Carrega a caixa dos ícones de categorias e disciplinas por último na folha compartilhada.
-- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.
+- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção, desenha o ladrilho compacto do traço de ícone com borda de 1 px, cantos `--radius-m` e fundo `--raised`, com a imagem própria recuada, de cantos arredondados e em tons de cinza com um leve reforço de contraste, e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.

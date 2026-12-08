@@ -5,7 +5,7 @@ export class Results {
 
   constructor(private readonly container: HTMLElement) {}
 
-  async load(target: URL, push: boolean) {
+  async load(target: URL, push: boolean): Promise<Document | null> {
     this.pending?.abort();
     const request = new AbortController();
     this.pending = request;
@@ -30,10 +30,14 @@ export class Results {
       if (push && target.href !== location.href) {
         history.pushState(null, "", target);
       }
+
+      return html;
     } catch {
       if (!signal.aborted) {
         location.assign(target.href);
       }
+
+      return null;
     } finally {
       if (this.pending === request) {
         this.container.removeAttribute("aria-busy");

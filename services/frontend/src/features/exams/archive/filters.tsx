@@ -4,7 +4,7 @@ import {
   clearState,
   selectedInstitutions,
 } from "~/ui/catalog/query";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Field } from "~/ui/practice";
 
 export function Filters({ url, boards }: { url: URL; boards: Institution[] }) {
@@ -64,7 +64,7 @@ function Institutions({ url, items }: { url: URL; items: Institution[] }) {
                 value={item.slug}
                 defaultChecked={selected.has(item.slug)}
               />
-              <AtlasIcon name="check" size={16} />
+              <Icon name="check" size={16} />
               {item.shortName || item.slug}
             </label>
           ))}

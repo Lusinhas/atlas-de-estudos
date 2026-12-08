@@ -2,7 +2,7 @@ import type { Reading } from "~/features/reading/publication";
 import { kinds } from "~/features/study/course";
 import { Facts } from "~/features/study/layout";
 import { courseLink, lessonTrail } from "~/features/study/routing";
-import { AtlasIcon, PageHeader } from "~/ui/elements";
+import { Icon, PageHeader } from "~/ui/elements";
 import { Crumb } from "~/ui/page";
 
 export function ReaderHeader({ data, strategy }: { data: Reading; strategy: boolean }) {
@@ -44,7 +44,7 @@ function Details({ data: { lesson, stage }, strategy }: DetailsProps) {
           className="tag area"
           href={`${base}?etapa=${stage.slug}#etapa-${stage.slug}`}
         >
-          <AtlasIcon name="track" size={16} />
+          <Icon name="track" size={16} />
           Etapa {stage.position + 1} · {stage.title}
         </a>
       )}

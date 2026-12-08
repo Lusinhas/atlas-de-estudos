@@ -1,6 +1,6 @@
 import { Reason } from "~/features/questions";
 import { clock, type Score } from "~/features/simulations/session";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 import { outcomeName } from "./labels";
 
@@ -33,7 +33,7 @@ export function Corrections({ items, elapsed, restart }: ListProps) {
       </ol>
       <footer className="pr-foot">
         <button type="button" className="button primary" onClick={restart}>
-          <AtlasIcon name="refresh" size={16} />
+          <Icon name="refresh" size={16} />
           Iniciar outro simulado
         </button>
       </footer>
@@ -74,7 +74,7 @@ function Answers({ item, time }: { item: Item; time: number }) {
       )}
       <div>
         <dt>
-          <AtlasIcon name="clock" size={16} />
+          <Icon name="clock" size={16} />
           Tempo por questão
         </dt>
         <dd>{clock(time)}</dd>

@@ -20,7 +20,12 @@ export function Ways({ ways }: { ways: Way[] }) {
 function Link({ way: [href, icon, title, text], id }: { way: Way; id: string }) {
   return (
     <li>
-      <a href={href} aria-labelledby={id} aria-describedby={`${id}-text`}>
+      <a
+        href={href}
+        aria-labelledby={id}
+        aria-describedby={`${id}-text`}
+        data-invert=""
+      >
         <Icon name={icon} size={16} />
         <span>
           <strong id={id}>{title}</strong>

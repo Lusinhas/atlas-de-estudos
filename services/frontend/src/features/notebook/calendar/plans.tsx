@@ -2,7 +2,7 @@ import type { Entry } from "~/features/notebook/database";
 import { Box } from "~/features/notebook/layout";
 import type { Step } from "~/features/notebook/local";
 import { Notice } from "~/features/notebook/shared";
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
 import { Stage } from "./stage";
 
 type Lookup = (id: string) => Entry | undefined;
@@ -31,14 +31,14 @@ export function Plans({ plans, answered, error }: Props) {
             você poderá agendar uma retomada.
           </p>
           <ButtonLink primary href="/caderno/erros">
-            <AtlasIcon name="error" size={16} />
+            <Icon name="error" size={16} />
             Abrir caderno de erros
           </ButtonLink>
         </div>
       )}
       <footer className="nb-foot">
         <a className="button small" href="/caderno?fila=revisao">
-          <AtlasIcon name="bookmark" size={16} />
+          <Icon name="bookmark" size={16} />
           Abrir fila manual de revisão
         </a>
       </footer>

@@ -1,92 +1,170 @@
 .mast {
-  position: relative;
-  z-index: 20;
-  padding-bottom: var(--space-3);
-  border-bottom: 1px solid var(--line);
-  background:
-    radial-gradient(var(--line) 1px, transparent 1.5px) 0 0 / 6px 6px,
-    var(--canvas);
+  position: sticky;
+  z-index: 30;
+  top: 0;
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--surface);
 }
 
 .mast-bar {
+  --bar-side: 13.5rem;
   display: grid;
-  grid-template-columns: auto minmax(240px, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  gap: var(--space-3) var(--space-5);
-  min-height: 60px;
-  margin-top: var(--space-3);
-  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--surface);
+  gap: var(--space-4);
+  height: var(--bar-height);
+  padding-inline: var(--space-3);
+}
+
+.mast-start {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.mast-end {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: var(--space-1);
 }
 
 .mast-tools {
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.mast-icon,
+.mast .tab,
+.mast-menu-trigger {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
   gap: var(--space-2);
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+  background: none;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out);
 }
 
-.mast-tools .tab {
-  min-height: var(--control-compact);
-  border: 1px solid var(--line-strong);
-  background: var(--raised);
-  box-shadow: var(--depth-key);
+.mast .tab,
+.mast-menu-trigger {
+  padding-inline: var(--space-3);
 }
 
-.mast-tools .tab:hover {
-  border-color: var(--control-line);
+.mast-icon:hover,
+.mast .tab:hover,
+.mast-menu-trigger:hover,
+.mast-menu-trigger:has(+ :popover-open),
+.appearance-trigger:has(+ :popover-open) {
+  background: var(--overlay);
+  color: var(--text);
 }
 
-.mast-tools .tab[aria-current] {
-  border-color: var(--select);
+.mast-icon:active,
+.mast .tab:active,
+.mast-menu-trigger:active {
+  box-shadow: var(--depth-key-pressed);
 }
 
-.mast-menu {
+.mast-bar .side-collapse > .icon {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.mast-menu-trigger > .icon:last-child {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.mast-menu-trigger:has(+ :popover-open) > .icon:last-child {
+  rotate: 180deg;
+}
+
+.mast-icon-label {
+  font-weight: var(--weight-strong);
+}
+
+.side-drawer,
+.search-open {
   display: none;
 }
 
-@media (max-width: 1279px) {
-  .mast-tools .tab-label {
+@media (min-width: 1600px) {
+  .mast-bar {
+    --bar-side: 32rem;
+  }
+}
+
+@media (max-width: 1599px) {
+  .mast .tab-label {
     display: none;
   }
 
-  .mast-tools .tab {
-    justify-content: center;
-    min-width: var(--control-compact);
+  .mast .tab,
+  .mast-menu-trigger {
     padding-inline: var(--space-2);
   }
 }
 
-@media (max-width: 860px) {
-  .mast-bar {
-    grid-template-columns: 1fr auto auto;
-    gap: var(--space-2);
-    min-height: 0;
-    margin-top: var(--space-2);
-    padding: var(--space-2);
-  }
-
-  .mast-bar .brand {
-    min-height: var(--control-height);
-  }
-
-  .global-search {
-    grid-column: 1 / -1;
-    order: 4;
-  }
-
-  .mast-tools > :not(.notebook, .login) {
+@media (max-width: 1279px) {
+  .side-collapse {
     display: none;
-  }
-
-  .mast-menu {
-    display: block;
   }
 }
 
-@media (max-width: 480px) {
-  .mast-bar .brand-name small {
+@media (max-width: 1023px) {
+  .mast {
+    position: relative;
+  }
+
+  .mast-bar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--space-1);
+    padding-inline: var(--space-2);
+  }
+
+  .side-drawer,
+  .search-open {
+    display: inline-flex;
+  }
+
+  .mast-tools > :not(.notebook, .login),
+  .mast-account {
     display: none;
+  }
+}
+
+@media (max-width: 1023px), (pointer: coarse) {
+  .mast-icon,
+  .mast .tab,
+  .mast-menu-trigger {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 359px) {
+  .side-drawer .mast-icon-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 }

@@ -1,12 +1,13 @@
 import { renderToString } from "react-dom/server.edge";
 import { Atlas } from "~/application/client/app";
 import { route, type Snapshot } from "~/application/routing";
-import { isListing } from "~/application/routing/catalog";
-import { section } from "~/application/routing/section";
+import { isListing, section } from "~/application/routing/section";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
 import { readerPath } from "~/features/notebook/worker/policy";
+import type { Menu, Theme } from "~/ui/appearance";
 import { isSectionPage } from "~/ui/header";
+import { sessionOf } from "~/ui/session";
 import { appScript, Head } from "./head";
 
 interface BodyProps {
@@ -15,8 +16,25 @@ interface BodyProps {
   listing: boolean;
 }
 
-export function documentResponse(page: Snapshot, method: string, requestId?: string) {
-  const markup = method === "HEAD" ? null : renderToString(<Document page={page} />);
+interface Preferences {
+  theme: Theme;
+  menu: Menu;
+}
+
+const defaults: Preferences = { theme: "system", menu: "expanded" };
+
+export function documentResponse(
+  page: Snapshot,
+  method: string,
+  requestId?: string,
+  preferences: Preferences = defaults,
+) {
+  const shown =
+    preferences.menu === "collapsed" ? { ...page, menu: "collapsed" as const } : page;
+  const markup =
+    method === "HEAD"
+      ? null
+      : renderToString(<Document page={shown} preferences={preferences} />);
   const body = markup === null ? null : `<!doctype html>${markup}`;
 
   const headers = new Headers(documentHeaders);
@@ -39,7 +57,8 @@ export function documentResponse(page: Snapshot, method: string, requestId?: str
   return new Response(body, { status: page.status, headers });
 }
 
-function Document({ page }: { page: Snapshot }) {
+function Document({ page, preferences }: { page: Snapshot; preferences: Preferences }) {
+  const { theme, menu } = preferences;
   const path = new URL(page.url).pathname;
   const listing = isListing(page);
   const sectionPage = !page.landing && page.status === 200 && isSectionPage(path);
@@ -48,9 +67,12 @@ function Document({ page }: { page: Snapshot }) {
     <html
       lang="pt-BR"
       data-student={page.student?.id}
+      data-session={sessionOf(page.student)}
       data-section-page={sectionPage || undefined}
+      data-theme={theme === "system" ? undefined : theme}
+      data-menu={menu === "collapsed" ? menu : undefined}
     >
-      <Head page={page} view={sheetView(page, path)} listing={listing} />
+      <Head page={page} view={sheetView(page, path)} listing={listing} theme={theme} />
       <Body page={page} path={path} listing={listing} />
     </html>
   );

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 export type Fact = [string, ReactNode];
 
@@ -66,7 +66,7 @@ export function Jump({ href, children, external, label }: JumpProps) {
       rel={external ? "noreferrer" : undefined}
     >
       <span>{children}</span>
-      <AtlasIcon name={external ? "externalFile" : "arrow"} size={16} />
+      <Icon name={external ? "externalFile" : "arrow"} size={16} />
     </a>
   );
 }

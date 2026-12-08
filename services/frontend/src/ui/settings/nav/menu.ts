@@ -1,0 +1,53 @@
+export interface SettingsLink {
+  href: string;
+  label: string;
+  icon: string;
+  keywords?: string;
+}
+
+export interface SettingsGroup {
+  label?: string;
+  links: SettingsLink[];
+}
+
+export interface SettingsMenu {
+  label: string;
+  context?: string;
+  placeholder?: string;
+  back?: { href: string; label: string };
+  groups: SettingsGroup[];
+}
+
+export const atlasBack = { href: "/", label: "Voltar ao Atlas" };
+
+export function currentLink(menu: SettingsMenu, path: string) {
+  const hrefs = menu.groups.flatMap(({ links }) => links.map(({ href }) => href));
+  const matches = hrefs.filter(
+    (href) => path === href || path.startsWith(`${href.replace(/\/$/, "")}/`),
+  );
+
+  return matches.sort((left, right) => right.length - left.length)[0];
+}
+
+export function matchLinks(menu: SettingsMenu, query: string): SettingsGroup[] {
+  const wanted = fold(query);
+
+  if (!wanted) {
+    return menu.groups;
+  }
+
+  return menu.groups
+    .map((group) => ({
+      ...group,
+      links: group.links.filter((link) =>
+        fold(`${link.label} ${link.keywords ?? ""} ${group.label ?? ""}`).includes(
+          wanted,
+        ),
+      ),
+    }))
+    .filter((group) => group.links.length > 0);
+}
+
+function fold(text: string) {
+  return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+}

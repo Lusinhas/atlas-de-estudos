@@ -35,7 +35,9 @@
           "correctness": {
             "noUnknownProperty": {
               "level": "error",
-              "options": { "ignore": ["interactivity"] }
+              "options": {
+                "ignore": ["interactivity"]
+              }
             }
           }
         }
@@ -47,6 +49,16 @@
         "rules": {
           "correctness": {
             "useHookAtTopLevel": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/ui/appearance/theme.ts", "src/ui/header/motion/side.ts"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noDocumentCookie": "off"
           }
         }
       }

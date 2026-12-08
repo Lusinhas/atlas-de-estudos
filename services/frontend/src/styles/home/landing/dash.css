@@ -1,0 +1,42 @@
+.dash {
+  padding-block: var(--space-10) 0;
+}
+
+.dash-column {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.dash h1 {
+  font-size: var(--display-m);
+}
+
+.dash-notice {
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  font-size: var(--size-ui);
+}
+
+.dash-notice > span {
+  flex: 1 1 auto;
+}
+
+@media (max-width: 720px) {
+  .dash {
+    padding-top: var(--space-6);
+  }
+
+  .dash h1 {
+    font-size: var(--display-s);
+  }
+
+  .dash-notice {
+    flex-wrap: wrap;
+  }
+
+  .dash-notice > .button {
+    width: 100%;
+  }
+}

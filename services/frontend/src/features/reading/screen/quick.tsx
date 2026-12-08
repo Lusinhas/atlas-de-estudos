@@ -5,7 +5,7 @@ import { Formulas } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { Facts } from "~/features/study/layout";
 import { RichText } from "~/ui/content";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   path: string;
@@ -42,7 +42,7 @@ function Gate({ path, progress }: Omit<Props, "data">) {
     <section className="st-panel" aria-labelledby="titulo-aula-rapida">
       <header className="st-head">
         <h2 id="titulo-aula-rapida">
-          <AtlasIcon name="padlock" size={16} />
+          <Icon name="padlock" size={16} />
           Liberar a Aula rápida
         </h2>
       </header>
@@ -54,13 +54,13 @@ function Gate({ path, progress }: Omit<Props, "data">) {
         <Milestone number={1} title="Leitura da aula" done={complete}>
           <a className="st-go" href={path}>
             Ler a aula
-            <AtlasIcon name="arrow" size={16} />
+            <Icon name="arrow" size={16} />
           </a>
         </Milestone>
         <Milestone number={2} title="Verificação da aula" done={approved}>
           <a className="st-go" href={`${modeLink(path, "exercicios")}#verificacao`}>
             Fazer a verificação
-            <AtlasIcon name="arrow" size={16} />
+            <Icon name="arrow" size={16} />
           </a>
         </Milestone>
       </ol>
@@ -79,7 +79,7 @@ function Milestone({ number, title, done, children }: MilestoneProps) {
   return (
     <li className="st-milestone" data-done={done || undefined}>
       <span className="st-index" aria-hidden="true">
-        {done ? <AtlasIcon name="correct" size={16} /> : number}
+        {done ? <Icon name="correct" size={16} /> : number}
       </span>
       <span className="st-line">
         <strong>{title}</strong>

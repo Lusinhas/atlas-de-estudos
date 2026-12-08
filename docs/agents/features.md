@@ -16,7 +16,8 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 - [Renderização de HTML no servidor](../../services/frontend/src/application/server/render.tsx)
 - [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
 - [Transições entre seções](../../services/frontend/src/application/client/motion.ts)
-- [Pausa das animações](../../services/frontend/src/ui/header/status/motion.ts)
+- [Pausa das animações](../../services/frontend/src/ui/appearance/motion.ts)
+- [Tema claro, escuro ou do sistema](../../services/frontend/src/ui/appearance/theme.ts)
 - [Cenas 3D](../../services/frontend/src/ui/scene/)
 
 Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as caixas vazias sem WebGL, a largura da faixa corrida e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.

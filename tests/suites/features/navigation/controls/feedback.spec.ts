@@ -1,13 +1,15 @@
 import { expect, type Locator, test } from "@playwright/test";
 
-test("o botão de busca e o rodapé reagem sem deslocamento ao passar o ponteiro", async ({
+test("o botão de busca e o menu lateral reagem sem deslocamento ao passar o ponteiro", async ({
   page,
   hasTouch,
 }) => {
   const search = page
     .getByRole("main")
     .getByRole("button", { name: "Buscar no Atlas" });
-  const lessons = page.getByRole("contentinfo").getByRole("link", { name: "Aulas" });
+  const lessons = page
+    .getByRole("navigation", { name: "Seções de estudo" })
+    .getByRole("link", { name: "Aulas" });
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
     await page.emulateMedia({ reducedMotion });
@@ -22,7 +24,7 @@ test("o botão de busca e o rodapé reagem sem deslocamento ao passar o ponteiro
       await page.mouse.down();
       await expect
         .poll(async () => (await face(search)).translate)
-        .toBe(reducedMotion === "reduce" ? "none" : "0px 2px");
+        .toBe(reducedMotion === "reduce" ? "none" : "0px 1px");
       await page.mouse.move(0, 0);
       await page.mouse.up();
 
@@ -34,8 +36,17 @@ test("o botão de busca e o rodapé reagem sem deslocamento ao passar o ponteiro
       await expect(lessons).toHaveCSS("translate", "none");
     }
 
+    if (hasTouch) {
+      await page.getByRole("button", { name: "Abrir menu" }).click();
+    }
+
     await lessons.press("Enter");
     await expect(page).toHaveURL(/\/aulas$/u);
+
+    if (hasTouch) {
+      await page.getByRole("button", { name: "Abrir menu" }).click();
+    }
+
     await expect(lessons).toHaveAttribute("aria-current", "page");
   }
 });
@@ -46,7 +57,10 @@ test("no modo de cores forçadas a alternativa marcada continua distinguível", 
   await page.emulateMedia({ forcedColors: "active" });
   await page.goto("/aulas/matematica/unidades?modo=exercicios");
   await page.getByRole("button", { name: /Iniciar verificação/ }).click();
-  const option = page.locator('label:has(input[type="radio"])').first();
+  const option = page
+    .getByRole("main")
+    .locator('label:has(input[type="radio"])')
+    .first();
   const choice = option.locator('input[type="radio"]');
   await option.click();
   await expect(choice).toBeChecked();

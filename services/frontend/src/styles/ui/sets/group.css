@@ -1,0 +1,62 @@
+.group {
+  display: inline-flex;
+  isolation: isolate;
+  border-radius: var(--radius-m);
+  box-shadow: var(--depth-key);
+}
+
+.group > :where(.button, a, button) {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.group > :where(.button, a, button) + :where(.button, a, button) {
+  margin-inline-start: -1px;
+}
+
+.group > :first-child {
+  border-start-start-radius: var(--radius-m);
+  border-end-start-radius: var(--radius-m);
+}
+
+.group > :last-child {
+  border-start-end-radius: var(--radius-m);
+  border-end-end-radius: var(--radius-m);
+}
+
+.group > :hover,
+.group > :focus-visible,
+.group > [aria-pressed="true"],
+.group > [aria-current] {
+  z-index: 1;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.toolbar-divider {
+  flex: none;
+  align-self: stretch;
+  width: 1px;
+  margin-inline: var(--space-1);
+  background: var(--line-strong);
+}
+
+.toolbar > .push {
+  margin-inline-start: auto;
+}
+
+@media (max-width: 720px) {
+  .group {
+    display: flex;
+  }
+
+  .group > :where(.button, a, button) {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

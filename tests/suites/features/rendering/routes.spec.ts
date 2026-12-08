@@ -19,7 +19,7 @@ test("a falha da ilustração conserva as dimensões do título do caderno", asy
   await expect(page.locator(".notebook .masthead-art")).toHaveCount(0);
   await expect(heading).toHaveCSS(
     "font-size",
-    project.name === "celular" ? "40.5px" : "54px",
+    project.name === "celular" ? "28px" : "36px",
   );
 
   await page.setViewportSize({ width: 740, height: 620 });

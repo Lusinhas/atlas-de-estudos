@@ -58,7 +58,9 @@ test("o carregamento da seção sinaliza a espera e respeita movimento reduzido"
           const shift = mark.translate === "none" ? [] : mark.translate.split(" ");
           const [x = 0, y = 0] = shift.map(Number.parseFloat);
           const scale = mark.scale === "none" ? 1 : Number.parseFloat(mark.scale);
-          const target = link.parentElement?.querySelector('a[href="/aulas"]');
+          const target = link
+            .closest(".sections-rail")
+            ?.querySelector('a[href="/aulas"]');
           const from = link.getBoundingClientRect();
           const to = target?.getBoundingClientRect() ?? from;
           Reflect.get(
@@ -162,17 +164,14 @@ test("as seções deslizam na direção de leitura e respeitam movimento reduzid
 });
 
 async function section(page: Page, name: string) {
-  const header = page.getByRole("banner");
-  const menu = header.locator(".mast-menu");
+  const drawer = page.locator("#secoes");
+  const open = await drawer.evaluate((node) => node.matches(":popover-open"));
 
-  if (
-    (page.viewportSize()?.width ?? 1440) <= 860 &&
-    !(await menu.evaluate((node) => (node as HTMLDetailsElement).open))
-  ) {
-    await header.getByText("Menu", { exact: true }).click();
+  if ((page.viewportSize()?.width ?? 1440) < 1024 && !open) {
+    await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
   }
 
-  return header
+  return page
     .getByRole("navigation", { name: "Seções de estudo" })
     .getByRole("link", { name, exact: true });
 }
@@ -304,7 +303,7 @@ test("a transição compõe o conteúdo só durante a troca de documento e o his
   await expect(content).toHaveCSS("view-transition-name", "none");
 
   const transitions = [
-    () => page.getByRole("link", { name: "Sincronizar aparelhos" }).first().click(),
+    async () => (await section(page, "Aulas")).click(),
     () => page.goBack({ waitUntil: "commit" }),
     () => page.goForward({ waitUntil: "commit" }),
   ];

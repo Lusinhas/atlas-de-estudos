@@ -1,81 +1,77 @@
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
 import type { Model } from "~/ui/scene";
 import { Band } from "./band";
 
-type Path = readonly [string, Model, string, string, string, string, string];
+type Path = readonly [
+  area: string,
+  model: Model,
+  title: string,
+  text: string,
+  href: string,
+];
 
 const paths: readonly Path[] = [
   [
     "study",
     "book",
-    "aulas",
-    "Entenda o assunto.",
-    "Leia a teoria por disciplina, acompanhe os exemplos e anote as suas dúvidas.",
-    "Visitar a biblioteca",
+    "Aulas",
+    "Leia a teoria por disciplina, com exemplos e atividades.",
     "/aulas",
   ],
   [
     "questions",
     "clipboard",
-    "questões",
-    "Questões comentadas.",
-    "Responda questões de vestibular, revele pistas quando precisar e " +
-      "acompanhe seu raciocínio.",
-    "Abrir o banco de questões",
+    "Questões",
+    "Resolva questões de vestibular com pistas e resoluções.",
     "/questoes",
   ],
   [
     "exams",
     "stopwatch",
-    "provas e simulados",
-    "Pratique com provas.",
-    "Compare edições e resolva as questões no contexto em que a banca perguntou.",
-    "Explorar provas",
-    "/provas",
+    "Simulados",
+    "Monte um simulado cronometrado com questões das provas.",
+    "/simulados",
   ],
   [
     "writing",
     "pencil",
-    "redações",
-    "Trabalhe sua escrita.",
-    "Conheça as propostas, consulte repertórios e desenvolva seus próprios textos.",
-    "Conhecer a oficina",
+    "Redações",
+    "Pratique com propostas, modelos comentados e repertórios.",
     "/redacoes",
   ],
   [
     "training",
     "target",
-    "treinos guiados",
-    "Siga um treino guiado.",
-    "Pratique por disciplina com aulas, questões e redações em sequência.",
-    "Ver treinos guiados",
+    "Treinos",
+    "Siga uma trilha por disciplina com aulas e questões em sequência.",
     "/treinos",
   ],
 ];
 
-export function Paths() {
+interface PathsProps {
+  locked?: boolean;
+}
+
+export function Paths({ locked = false }: PathsProps) {
+  const target = (href: string) =>
+    locked ? `/?conta=entrar&next=${encodeURIComponent(href)}` : href;
+
   return (
     <section className="paths" id="plataforma" aria-labelledby="caminhos">
-      <header className="wrap paths-head">
-        <h2 id="caminhos">Como você quer estudar hoje?</h2>
-        <p>escolha um caminho</p>
-      </header>
-      {paths.map(([area, model, label, title, text, action, href], index) => (
-        <Band
-          key={href}
-          id={`caminho-${area}`}
-          area={area}
-          model={model}
-          label={label}
-          title={title}
-          tone={index % 2 ? "paper" : undefined}
-        >
-          <p className="band-text">{text}</p>
-          <ButtonLink href={href} press>
-            {action} <AtlasIcon name="arrow" size={16} />
-          </ButtonLink>
-        </Band>
-      ))}
+      <div className="wrap">
+        <h2 id="caminhos">Comece por um caminho</h2>
+        <ul className="paths-list">
+          {paths.map(([area, model, title, text, href]) => (
+            <Band
+              key={href}
+              area={area}
+              model={model}
+              title={title}
+              text={text}
+              href={target(href)}
+            />
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }

@@ -1,0 +1,41 @@
+.masthead-art {
+  display: grid;
+  place-items: center;
+  width: 96px;
+  aspect-ratio: 1;
+}
+
+.masthead-art img {
+  width: 96px;
+  height: auto;
+}
+
+.masthead[data-cover] .masthead-art {
+  width: 128px;
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--area-surface);
+}
+
+.masthead[data-cover] .masthead-art img {
+  width: 100%;
+}
+
+@media (max-width: 720px) {
+  .masthead-art {
+    display: none;
+  }
+
+  .masthead[data-cover] {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+  }
+
+  .masthead[data-cover] .masthead-art {
+    display: grid;
+    grid-row: 1;
+    grid-column: 2;
+    width: 80px;
+  }
+}

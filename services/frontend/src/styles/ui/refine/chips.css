@@ -1,0 +1,30 @@
+.filters-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.filters-chips .chip {
+  max-width: 100%;
+}
+
+.filters-chip-text {
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 400;
+  text-overflow: ellipsis;
+}
+
+.filters-chip-text > strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.filters-chips .filters-reset {
+  border-color: transparent;
+  background: none;
+  color: var(--text-soft);
+}

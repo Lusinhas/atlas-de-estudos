@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface LineProps {
   href: string;
@@ -34,7 +34,7 @@ export function Line(props: LineProps) {
       </span>
       <span className="st-cue">
         {cue && <span>{cue}</span>}
-        {!current && <AtlasIcon name="arrow" size={16} />}
+        {!current && <Icon name="arrow" size={16} />}
       </span>
     </a>
   );

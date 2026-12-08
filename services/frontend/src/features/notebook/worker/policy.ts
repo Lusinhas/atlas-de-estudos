@@ -33,9 +33,8 @@ export const resources = [
   ...(typeof ATLAS_READER_STYLES === "undefined" ? [] : ATLAS_READER_STYLES),
   "/favicon.svg",
   "/math/katex.min.css",
-  "/fonts/plex/normal.woff2",
   "/fonts/instrument/normal.woff2",
-  "/fonts/jersey/regular.woff2",
+  "/fonts/schibsted/normal.woff2",
 ];
 
 export function readerUrl(id: string) {

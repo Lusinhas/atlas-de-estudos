@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
-import { AtlasIcon, Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 
 export function Reason({ id }: { id: string }) {
   const [reason, set] = useState("");
@@ -59,7 +59,7 @@ export function Reason({ id }: { id: string }) {
             aria-disabled={pending}
             onClick={save}
           >
-            <AtlasIcon name="later" size={16} />
+            <Icon name="later" size={16} />
             {pending ? "Salvando…" : "Salvar motivo"}
           </button>
           <Toast

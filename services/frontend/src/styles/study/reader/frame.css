@@ -55,7 +55,7 @@
 
 .st-rail {
   position: sticky;
-  top: var(--space-3);
+  top: var(--sticky-top);
   grid-column: 2;
   grid-row: 2;
   display: grid;

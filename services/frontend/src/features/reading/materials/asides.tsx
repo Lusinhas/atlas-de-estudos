@@ -3,7 +3,7 @@ import type { Block } from "~/features/reading/publication";
 import { Block as RichBlock } from "~/ui/content";
 import { Table } from "~/ui/content/objects";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 export interface Heading {
   title: string;
@@ -18,7 +18,7 @@ export function Callout({ value }: { value: Block }) {
       <aside className="st-material-recap">
         <header>
           <span className="st-glyph">
-            <AtlasIcon name="compass" size={16} />
+            <Icon name="compass" size={16} />
           </span>
           <div>
             <span className="st-label">Retomada</span>
@@ -37,7 +37,7 @@ export function Callout({ value }: { value: Block }) {
   return (
     <aside className="st-material-note" data-example={example || undefined}>
       <strong>
-        <AtlasIcon name={example ? "lesson" : "notebook"} size={16} />
+        <Icon name={example ? "lesson" : "notebook"} size={16} />
         <Prose compact text={value.title} />
       </strong>
       <Prose text={value.text} />

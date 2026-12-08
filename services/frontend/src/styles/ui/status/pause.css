@@ -3,7 +3,12 @@
 }
 
 :root[data-motion="paused"] .loading-dots::after,
+:root[data-motion="paused"] .button[data-busy]::after,
+:root[data-motion="paused"] .button[aria-busy="true"]::after,
 :root[data-motion="paused"]
-  main:is([aria-busy="true"], :has([data-catalog-results][aria-busy="true"]))::before {
+  main:where(
+    [aria-busy="true"],
+    :has([data-catalog-results][aria-busy="true"])
+  )::before {
   animation-play-state: paused;
 }

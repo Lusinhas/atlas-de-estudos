@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Icon } from "~/ui/elements";
-import { glyphs } from "~/ui/glyphs";
+import { glyph, glyphs } from "~/ui/glyphs";
 
 const vocabulary = [
   "search",
@@ -63,49 +63,54 @@ const vocabulary = [
   "shuffle",
   "at",
   "untimed",
+  "light",
+  "dark",
+  "system",
+  "appearance",
+  "pause",
+  "play",
+  "settings",
+  "offline",
 ];
-const rectangle = /M(\d+) (\d+)h(\d+)v(\d+)(?:H(\d+)|h-(\d+))z/g;
+const pathData = /^[MmLlHhVvCcSsQqTtAaZz0-9.,\s-]+$/;
 
-test("o vocabulário de ícones desenha cada nome com pixels inteiros na grade", () => {
+test("o vocabulário de ícones tem um desenho vetorial para cada nome", () => {
   for (const name of vocabulary) {
-    const path = glyphs[name];
-    expect(path, name).toBeString();
+    expect(Object.hasOwn(glyphs, name), name).toBe(true);
 
-    const pixels = new Set<string>();
-    let area = 0;
+    const [box, ...paths] = glyphs[name];
+    expect([16, 32], name).toContain(box);
+    expect(paths.length, name).toBeGreaterThan(0);
 
-    for (const match of path.matchAll(rectangle)) {
-      const [x, y, width, height] = match.slice(1, 5).map(Number);
-      area += width * height;
-      expect(x + width <= 16 && y + height <= 16, name).toBe(true);
-
-      for (let row = y; row < y + height; row++) {
-        for (let column = x; column < x + width; column++) {
-          pixels.add(`${column},${row}`);
-        }
-      }
+    for (const path of paths) {
+      expect(path, name).toMatch(pathData);
     }
-
-    expect(path.replace(rectangle, ""), name).toBe("");
-    expect(pixels.size, name).toBe(area);
-    expect(area, name).toBeGreaterThan(0);
   }
 });
 
-test("os ícones ajustam o tamanho à grade e usam um desenho conhecido", () => {
+test("os ícones respeitam o tamanho pedido e usam um desenho conhecido", () => {
   const side = (size: number) => {
     const markup = renderToStaticMarkup(Icon({ name: "search", size }));
 
     return Number(markup.match(/width="(\d+)"/)?.[1]);
   };
 
-  expect([12, 16, 20, 23, 24, 32, 35].map(side)).toEqual([16, 16, 16, 16, 32, 32, 32]);
+  expect([16, 20, 24, 32].map(side)).toEqual([16, 20, 24, 32]);
 
   for (const name of ["constructor", "__proto__", "toString", "inexistente"]) {
     const markup = renderToStaticMarkup(Icon({ name }));
+    const [, first] = glyph("lesson");
 
-    expect(markup, name).toContain(`d="${glyphs.lesson}"`);
-    expect(markup, name).toContain('shape-rendering="crispEdges"');
+    expect(markup, name).toContain(`d="${first}"`);
     expect(markup, name).toContain('aria-hidden="true"');
+    expect(markup, name).toContain('fill="currentColor"');
   }
+});
+
+test("o ícone com rótulo é anunciado como imagem", () => {
+  const markup = renderToStaticMarkup(Icon({ name: "offline", label: "Sem conexão" }));
+
+  expect(markup).toContain('role="img"');
+  expect(markup).toContain('aria-label="Sem conexão"');
+  expect(markup).not.toContain("aria-hidden");
 });

@@ -1,4 +1,4 @@
+import "./dash.css";
 import "./welcome.css";
 import "./stage.css";
-import "./marquee.css";
 import "./motion.css";

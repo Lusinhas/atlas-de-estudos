@@ -5,7 +5,7 @@ import { Assessment } from "~/features/reading/verification";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Application } from "./application";
 import type { Progress } from "./progress";
 import { prompts } from "./prompts";
@@ -46,14 +46,14 @@ function Exercise({ task, data, path }: { task: Task; data: Reading; path: strin
       <header className="st-head" id={task.id === task.anchor ? undefined : task.id}>
         <h2 data-contents-title={task.title}>
           <span className="st-label">
-            <AtlasIcon name="edit" size={16} />
+            <Icon name="edit" size={16} />
             {task.category}
           </span>
           <span>{task.title}</span>
         </h2>
         {task.review && (
           <a className="button quiet small" href={path + task.review[1]}>
-            <AtlasIcon name="lesson" size={16} />
+            <Icon name="lesson" size={16} />
             {task.review[0]}
           </a>
         )}

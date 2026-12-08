@@ -1,4 +1,5 @@
 import { identityPath } from "~/features/identity/session/navigation";
+import type { Snapshot } from "./request";
 
 const sections = {
   aulas: "study",
@@ -57,4 +58,23 @@ export function sheetsFor(view: string | null | undefined) {
   const wanted = new Set([...shell, ...(sheetGroups[view ?? ""] ?? [])]);
 
   return sheets.filter((sheet) => wanted.has(sheet));
+}
+
+const listings = new Set([
+  "/aulas",
+  "/busca",
+  "/provas",
+  "/questoes",
+  "/redacoes",
+  "/redacoes/modelos",
+  "/redacoes/repertorios",
+]);
+
+export function isListing(page: Snapshot) {
+  if (page.status !== 200 || page.landing) {
+    return false;
+  }
+
+  const path = new URL(page.url).pathname;
+  return listings.has(path) || /^\/provas\/[^/]+\/\d{4}$/.test(path);
 }

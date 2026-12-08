@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import type { Study } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 export function Formulas({ study }: { study: Study }) {
   const guide = study.formulaGuide;
@@ -48,7 +48,7 @@ function Sheet({
     <section id={id} className="st-panel st-paper">
       <header className="st-head">
         <h2>
-          <AtlasIcon name="exam" size={16} />
+          <Icon name="exam" size={16} />
           {title}
         </h2>
       </header>

@@ -3,7 +3,7 @@ import { Banner, Facts } from "~/features/study/layout";
 import { QuestionGroup } from "~/features/study/questions";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
-import { AtlasIcon, Toast } from "~/ui/elements";
+import { Icon, Toast } from "~/ui/elements";
 import { Crumb, type CrumbStep } from "~/ui/page";
 import { useAttempt } from "./attempt";
 
@@ -35,7 +35,7 @@ export function ChallengePanel({ challenge, session, update, trail }: Props) {
       >
         <header className="st-head">
           <h2 id="challenge-title">
-            <AtlasIcon name="exam" size={16} />
+            <Icon name="exam" size={16} />
             {challenge.title}
           </h2>
           <Facts items={[amount(quiz.items.length, "questão", "questões")]} />

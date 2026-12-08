@@ -1,5 +1,5 @@
 import type { Score, Session } from "~/features/simulations/session";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 import { Corrections } from "./correction";
 import { type Outcome, outcomes } from "./labels";
@@ -36,7 +36,7 @@ function Metrics({ score }: { score: Score }) {
         {Object.entries(outcomes).map(([key, { many, icon }]) => (
           <div key={key} data-outcome={key}>
             <dt>
-              <AtlasIcon name={icon} size={16} />
+              <Icon name={icon} size={16} />
               {many}
             </dt>
             <dd>{score[key as Outcome]}</dd>

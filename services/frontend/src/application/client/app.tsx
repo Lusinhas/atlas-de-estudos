@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import type { Snapshot } from "~/application/routing";
+import { settingsMenu } from "~/application/routing/settings";
 import { readerPath } from "~/features/notebook/worker/policy";
-import { Header, Missing, sectionLink } from "~/ui";
-import { Footer } from "~/ui/footer";
+import { Header, Missing, PublicBar, sectionLink } from "~/ui";
 
 export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) {
   const url = new URL(page.url);
@@ -10,6 +10,15 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
     <a className="skip" href="#conteudo">
       Ir para o conteúdo
     </a>
+  );
+  const content = (
+    <main id="conteudo" tabIndex={-1}>
+      {page.status >= 400 ? (
+        <Missing status={page.status} url={url} section={sectionLink(url.pathname)} />
+      ) : (
+        screen
+      )}
+    </main>
   );
 
   if (
@@ -26,23 +35,43 @@ export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) 
     );
   }
 
+  const locked = !!page.student?.restricted && !page.student.id;
+
+  if (locked) {
+    return (
+      <>
+        {skip}
+        <PublicBar
+          entry={url.searchParams.has("conta") || url.pathname !== "/"}
+          registration={page.student?.registrationOpen}
+          sections={!page.landing && url.pathname !== "/"}
+        />
+        {content}
+      </>
+    );
+  }
+
   return (
     <>
       {skip}
       <Header
         url={url}
-        editorial={!page.student?.restricted || page.student.editorial}
-        locked={!!page.student?.restricted && !page.student.id}
-        signedIn={!!page.student?.id}
+        viewer={viewerOf(page)}
+        collapsed={page.menu === "collapsed"}
+        settings={settingsMenu(url.pathname, page.student)}
       />
-      <main id="conteudo" tabIndex={-1}>
-        {page.status >= 400 ? (
-          <Missing status={page.status} url={url} section={sectionLink(url.pathname)} />
-        ) : (
-          screen
-        )}
-      </main>
-      <Footer path={url.pathname} />
+      {content}
     </>
   );
+}
+
+function viewerOf({ student }: Snapshot) {
+  return {
+    signedIn: !!student?.id,
+    name: student?.name,
+    staff: !!student?.editorial,
+    editorial: !student?.restricted || !!student?.editorial,
+    restricted: !!student?.restricted,
+    registration: !!student?.registrationOpen,
+  };
 }

@@ -1,6 +1,5 @@
 import { StyleSheets } from "~/application/server/head";
 import { Icon, PageHeader } from "~/ui/elements";
-import { Footer } from "~/ui/footer";
 import { Header } from "~/ui/header";
 import { Crumb } from "~/ui/page";
 
@@ -9,7 +8,12 @@ const address = new URL("https://atlas.local/api/docs");
 
 export function Layout({ restricted }: { restricted: boolean }) {
   return (
-    <html lang="pt-BR" className="dark-mode" data-session={restricted ? "" : undefined}>
+    <html
+      lang="pt-BR"
+      className="dark-mode"
+      data-theme="dark"
+      data-session={restricted ? "" : undefined}
+    >
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -26,11 +30,19 @@ export function Layout({ restricted }: { restricted: boolean }) {
           Ir para o conteúdo
         </a>
         <div id="atlas">
-          <Header url={address} editorial={!restricted} signedIn={restricted} />
+          <Header
+            url={address}
+            viewer={{
+              signedIn: restricted,
+              staff: false,
+              editorial: !restricted,
+              restricted,
+              registration: false,
+            }}
+          />
           <main id="conteudo" tabIndex={-1}>
             <Reference />
           </main>
-          <Footer path={address.pathname} />
         </div>
       </body>
     </html>

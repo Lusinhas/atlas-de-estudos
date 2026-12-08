@@ -1,0 +1,108 @@
+.masthead {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: var(--gap-stack) var(--space-8);
+  margin-bottom: var(--gap-page);
+  padding-bottom: var(--gap-head);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.masthead-copy {
+  display: grid;
+  justify-items: start;
+  gap: var(--gap-stack);
+  min-width: 0;
+}
+
+.masthead h1 {
+  max-width: 28ch;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+
+.masthead-copy > p:not(.masthead-meta) {
+  max-width: 64ch;
+  color: var(--text-soft);
+  font-size: var(--size-lead);
+  line-height: 1.55;
+}
+
+.masthead-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+
+.masthead-meta > * {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-soft);
+  font: var(--size-small) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.masthead-meta strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.masthead-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.masthead-copy > h1 ~ * {
+  margin-top: calc(var(--gap-head) - var(--gap-stack));
+}
+
+.masthead-copy > h1 + p:not(.masthead-meta) {
+  margin-top: 0;
+}
+
+.masthead-copy > h1 + p:not(.masthead-meta) ~ * {
+  margin-top: calc(var(--gap-head) - var(--gap-stack) - var(--space-1));
+}
+
+.masthead:has(> .masthead-art, > .masthead-actions) {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.masthead:has(> .masthead-art):has(> .masthead-actions) {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+@media (max-width: 720px) {
+  .masthead,
+  .masthead:has(> .masthead-art, > .masthead-actions),
+  .masthead:has(> .masthead-art):has(> .masthead-actions) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .masthead h1 {
+    font-size: var(--display-m);
+  }
+
+  .masthead-copy > p:not(.masthead-meta) {
+    font-size: var(--size-body);
+  }
+
+  .masthead-actions {
+    justify-content: stretch;
+    padding-top: 0;
+  }
+
+  .masthead-actions > * {
+    flex: 1 1 100%;
+  }
+}

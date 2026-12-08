@@ -3,7 +3,7 @@ import type { Course } from "~/features/study/course";
 import { Banner, CourseIcon } from "~/features/study/layout";
 import { lessonLink, places } from "~/features/study/routing";
 import type { Stage } from "~/features/training/stages";
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
 import { Crumb } from "~/ui/page";
 import { Complements, Stages } from "./sections";
 import { Summary } from "./summary";
@@ -35,7 +35,7 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
         {first && (
           <ButtonLink primary href={lessonLink(first, course.slug)}>
             Começar a leitura
-            <AtlasIcon name="arrow" size={16} />
+            <Icon name="arrow" size={16} />
           </ButtonLink>
         )}
       </Banner>

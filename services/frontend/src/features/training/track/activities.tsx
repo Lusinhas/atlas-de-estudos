@@ -5,7 +5,7 @@ import type {
   Stage,
   useCourseProgress,
 } from "~/features/training/stages";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Row } from "./row";
 
 const icons: Record<string, string> = {
@@ -40,7 +40,7 @@ export function Activities({ stage, position, total, sections, progress }: Props
             <Group
               id={id}
               title={title}
-              marker={<AtlasIcon name={icons[title] ?? "lesson"} size={16} />}
+              marker={<Icon name={icons[title] ?? "lesson"} size={16} />}
               meta={amount(entries.length, "atividade", "atividades")}
             />
             <ol className="st-rows" start={entries[0]?.number} aria-labelledby={id}>

@@ -41,10 +41,9 @@
   align-items: center;
   gap: var(--space-3);
   overflow: hidden;
-  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
   border: 1px solid var(--line-strong);
-  border-left: 3px solid var(--tone);
-  border-radius: var(--radius-m);
+  border-radius: var(--radius-l);
   background: var(--raised);
   color: var(--text);
   box-shadow: var(--depth-float);
@@ -62,11 +61,11 @@
 .toast-card::after {
   content: "";
   position: absolute;
-  inset: auto 0 0;
+  inset: auto 0 0 3px;
   height: 2px;
   background: var(--tone);
   transform-origin: left;
-  opacity: 0.7;
+  opacity: 0.55;
 }
 
 .toast-card p {
@@ -92,12 +91,13 @@
   height: var(--control-height);
   padding: 0;
   border: 1px solid transparent;
-  border-radius: var(--radius-s);
+  border-radius: var(--radius-m);
   background: none;
   color: var(--text-soft);
   transition:
-    background-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out);
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
 }
 
 .toast-close:hover,
@@ -113,7 +113,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .toast-card {
-    animation: toast-enter var(--duration-base) var(--ease-out) both;
+    animation: toast-enter var(--duration-base) var(--ease-snap) both;
   }
 
   .toast-card::after {

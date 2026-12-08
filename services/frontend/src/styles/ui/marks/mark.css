@@ -5,13 +5,13 @@
   z-index: -1;
   inset: 0;
   border-radius: inherit;
-  background: var(--select);
+  background: var(--nav-current);
   pointer-events: none;
 }
 
 .tab[aria-current],
 [data-tab-strip] > a[aria-current] {
-  color: var(--select-ink);
+  color: var(--text);
 }
 
 @media (forced-colors: active) {

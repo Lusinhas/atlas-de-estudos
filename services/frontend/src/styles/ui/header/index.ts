@@ -1,4 +1,4 @@
 import "./bar.css";
-import "./tabs.css";
+import "./public.css";
 import "./menu.css";
 import "./search.css";

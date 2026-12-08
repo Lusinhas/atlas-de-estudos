@@ -1,5 +1,5 @@
 import { Layout } from "~/features/notebook/layout";
-import { AtlasIcon, ButtonLink, Illustration } from "~/ui/elements";
+import { ButtonLink, Icon, Illustration } from "~/ui/elements";
 
 export function Connection() {
   return (
@@ -13,11 +13,11 @@ export function Connection() {
         </p>
         <div className="actions">
           <ButtonLink primary href="/aulas">
-            <AtlasIcon name="lesson" size={16} />
+            <Icon name="lesson" size={16} />
             Abrir biblioteca de aulas
           </ButtonLink>
           <ButtonLink href="/caderno">
-            <AtlasIcon name="notebook" size={16} />
+            <Icon name="notebook" size={16} />
             Voltar ao caderno
           </ButtonLink>
         </div>

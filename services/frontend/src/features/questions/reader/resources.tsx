@@ -1,5 +1,5 @@
 import { Block, Facts, Jump, Rail } from "~/features/practice/layout";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { caption, examLink, webAddress } from "~/ui/practice";
 import { Notes } from "./notes";
 import type { Question } from "./question";
@@ -43,11 +43,11 @@ function Steps({ next }: { next?: string }) {
         {next && (
           <a className="button primary" href={next}>
             Próxima questão
-            <AtlasIcon name="arrow" size={16} />
+            <Icon name="arrow" size={16} />
           </a>
         )}
         <a className="button pr-back" href="/questoes">
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
           Voltar ao banco
         </a>
       </nav>

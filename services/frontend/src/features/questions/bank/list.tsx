@@ -1,7 +1,7 @@
 import { Row, range } from "~/features/practice/layout";
 import type { Listing } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import {
   Badge,
   Banner,
@@ -68,7 +68,7 @@ function Item({ q }: { q: Question }) {
 function Empty({ workshop }: { workshop?: string }) {
   return (
     <p className="pr-catalog-notice" role="status">
-      <AtlasIcon name="search" size={32} />
+      <Icon name="search" size={32} />
       {workshop ? (
         <span>
           Consulte as <a href={workshop}>propostas de redação na oficina</a>.

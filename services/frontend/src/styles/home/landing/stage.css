@@ -1,42 +1,21 @@
 .welcome-stage {
+  --paper-sheet: light-dark(#fbfaf7, #1c1d1f);
+  --paper-grid: light-dark(rgb(24 25 27 / 0.05), rgb(236 236 238 / 0.05));
   position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 560 / 440;
   overflow: hidden;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-m);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
   background:
-    radial-gradient(
-      120% 75% at 50% 0%,
-      color-mix(in srgb, var(--blue-800) 40%, var(--line-strong)),
-      transparent 75%
-    ),
-    color-mix(in srgb, var(--blue-900) 55%, var(--surface));
+    repeating-linear-gradient(90deg, var(--paper-grid) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(var(--paper-grid) 0 1px, transparent 1px 32px),
+    var(--paper-sheet);
+  box-shadow: var(--depth-rest);
 }
 
-.welcome-stage .scene {
-  inline-size: 100%;
-}
-
-.welcome-stage::before,
-.welcome-stage::after {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  inline-size: var(--space-3);
-  block-size: var(--space-3);
-  border: 0 solid var(--text-faint);
-  pointer-events: none;
-}
-
-.welcome-stage::before {
-  inset-block-start: var(--space-3);
-  inset-inline-start: var(--space-3);
-  border-block-start-width: 1px;
-  border-inline-start-width: 1px;
-}
-
-.welcome-stage::after {
-  inset-block-end: var(--space-3);
-  inset-inline-end: var(--space-3);
-  border-block-end-width: 1px;
-  border-inline-end-width: 1px;
+.welcome-stage > .scene {
+  position: relative;
+  inline-size: 86%;
 }

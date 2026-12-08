@@ -33,7 +33,7 @@
 }
 
 .rich li::marker {
-  color: var(--blue-300);
+  color: var(--area);
 }
 
 .rich strong {
@@ -69,8 +69,9 @@
 .rich aside,
 .rich blockquote {
   padding: var(--space-3) var(--space-5);
-  border-left: 3px solid var(--blue-400);
-  background: var(--raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
 }
 
 .rich .katex-display,
@@ -106,7 +107,7 @@
 }
 
 .rich th {
-  background: var(--overlay);
+  background: var(--sunken);
   color: var(--text);
 }
 

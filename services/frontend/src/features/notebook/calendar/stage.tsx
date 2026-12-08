@@ -1,6 +1,6 @@
 import type { Entry } from "~/features/notebook/database";
 import type { Step } from "~/features/notebook/local";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 type Props = { step: Step; index: number; done?: Entry };
 
@@ -29,7 +29,7 @@ export function Stage({ step, index, done }: Props) {
       {!done && open && (
         <a className="nb-open" href={`/questoes/${encodeURIComponent(step.id)}`}>
           Abrir questão de revisão
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
         </a>
       )}
     </li>

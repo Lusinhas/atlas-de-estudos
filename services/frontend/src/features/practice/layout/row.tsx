@@ -1,6 +1,6 @@
 import { Children, type ReactNode } from "react";
 import type { Listing } from "~/features/practice/transport";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { formatCount } from "~/ui/practice";
 
 interface RowProps {
@@ -26,7 +26,7 @@ export function Row({ href, title, facts, action, marker }: RowProps) {
         </div>
         <span className="pr-row-action">
           <span className="pr-row-verb">{action}</span>
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
         </span>
       </a>
     </li>

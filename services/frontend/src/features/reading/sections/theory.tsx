@@ -2,7 +2,7 @@ import { partition } from "~/features/reading/content/chapters";
 import { Formulas, Terms } from "~/features/reading/materials";
 import type { Reading } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
-import { AtlasIcon, Empty } from "~/ui/elements";
+import { Empty, Icon } from "~/ui/elements";
 import { readingPages } from "./pages";
 import { ProsePage } from "./prose";
 
@@ -40,7 +40,7 @@ export function Theory({ data }: { data: Reading }) {
           <span id="conceito-da-aula" />
           <header className="st-head">
             <h2>
-              <AtlasIcon name="lesson" size={16} />O assunto em detalhes
+              <Icon name="lesson" size={16} />O assunto em detalhes
             </h2>
           </header>
           <div className="st-concept-body">
@@ -59,7 +59,7 @@ export function Theory({ data }: { data: Reading }) {
         <section id="conceitos-da-unidade" className="st-panel st-paper">
           <header className="st-head">
             <h2>
-              <AtlasIcon name="notebook" size={16} />
+              <Icon name="notebook" size={16} />
               Conceitos da unidade
             </h2>
           </header>

@@ -1,20 +1,15 @@
 export const tone = {
-  area: 0,
-  deep: 1,
-  paper: 2,
-  metal: 3,
-  ink: 4,
-  light: 5,
-  white: 6,
-  blue: 7,
-  sky: 8,
-  navy: 9,
-  amber: 10,
-  leaf: 11,
-  rose: 12,
-  line: 13,
-  tile: 14,
-  ground: 15,
+  paper: 0,
+  wash: 1,
+  ink: 2,
+  accent: 3,
+  tint: 4,
+} as const;
+
+export const finish = {
+  toon: 0,
+  flat: 16,
+  minor: 32,
 } as const;
 
 export type Tone = keyof typeof tone;

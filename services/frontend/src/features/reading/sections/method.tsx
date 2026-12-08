@@ -1,6 +1,6 @@
 import type { Chapter } from "~/features/reading/content/chapters";
 import { ReadingText } from "~/features/reading/materials";
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 export function Method({ chapters }: { chapters: Chapter[] }) {
   const [introduction, ...steps] = chapters;
@@ -10,7 +10,7 @@ export function Method({ chapters }: { chapters: Chapter[] }) {
       <header id={introduction.id} className="st-head">
         <h3>
           <span className="st-glyph">
-            <AtlasIcon name="compass" size={16} />
+            <Icon name="compass" size={16} />
           </span>
           {introduction.title}
         </h3>

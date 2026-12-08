@@ -1,4 +1,4 @@
-import { AtlasIcon, Icon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { pages } from "./pages";
 
 const tools = [
@@ -17,7 +17,7 @@ export function Tools({ path }: { path: string }) {
         {tools.map(([href, icon]) => (
           <li key={href}>
             <a href={href} aria-current={href === path ? "page" : undefined}>
-              <AtlasIcon name={icon} size={16} />
+              <Icon name={icon} size={16} />
               {pages[href].title}
               <Icon name="next" size={16} />
             </a>

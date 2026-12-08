@@ -9,9 +9,9 @@ export async function writeNotices(builds: Bun.BuildOutput[]) {
   const sections = [
     "Atlas de Estudos",
     await Bun.file("../../LICENSE").text(),
-    "IBM Plex Sans · /fonts/plex/OFL.txt",
     "Instrument Sans · /fonts/instrument/OFL.txt",
-    "Jersey 15 · /fonts/jersey/OFL.txt",
+    "Schibsted Grotesk · /fonts/schibsted/OFL.txt",
+    "Ícones IBM Carbon · Copyright IBM Corp. 2016, 2023 · /icons/LICENSE.txt",
     "Fontes matemáticas KaTeX · /math/fonts/OFL.txt",
     "Ilustrações · /art/credits.txt",
     "Swagger UI · /api/docs/license.txt · /api/docs/notice.txt · /api/docs/swagger-ui-bundle.js.LICENSE.txt · /api/docs/components.txt",

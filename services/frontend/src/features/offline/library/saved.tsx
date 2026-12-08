@@ -1,7 +1,7 @@
 import { Box } from "~/features/notebook/layout";
 import { Notice } from "~/features/notebook/shared";
 import { type Item, readerUrl, removePacket } from "~/features/offline";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { type Downloads, size } from "./state";
 
 export function Saved({ downloads }: { downloads: Downloads }) {
@@ -44,7 +44,7 @@ function Download({ item, downloads }: { item: Item; downloads: Downloads }) {
   return (
     <li className="nb-download">
       <span className="nb-mark" aria-hidden="true">
-        <AtlasIcon name="lesson" size={16} />
+        <Icon name="lesson" size={16} />
       </span>
       <div className="nb-download-copy">
         <h3>{item.title}</h3>
@@ -90,7 +90,7 @@ function Open({ id, ready }: { id: string; ready?: boolean }) {
   return (
     <a className="nb-open" href={readerUrl(id)}>
       {ready ? "Abrir sem rede" : "Abrir aula neste navegador"}
-      <AtlasIcon name="arrow" size={16} />
+      <Icon name="arrow" size={16} />
     </a>
   );
 }

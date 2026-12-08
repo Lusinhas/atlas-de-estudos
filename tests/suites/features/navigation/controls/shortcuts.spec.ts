@@ -1,55 +1,47 @@
-import { expect, type Locator, type Page, test } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
+import { signInManager } from "~/features/enrollment/manager";
+import { test } from "~/platform/hosting/site";
 
-const inverted = ["rgb(242, 245, 252)", "rgb(12, 15, 22)"];
+const current = ["rgb(231, 231, 227)", "rgb(24, 25, 27)"];
 
-test("a navegação pessoal transfere o foco e marca a seção atual em vídeo invertido", async ({
+test("sem sessão, a barra ou o pé do menu oferecem a entrada e escondem o caderno pessoal", async ({
   page,
-  hasTouch,
+  site,
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.goto("/");
-  const header = page.getByRole("banner");
-  const notebook = header.getByRole("link", { name: "Meu caderno" });
-  if (hasTouch) {
-    await notebook.tap();
-  } else {
-    await notebook.click();
-  }
+  await page.goto(`${site.origin}/aulas`);
+  const shortcuts = page
+    .getByRole("banner")
+    .getByRole("navigation", { name: "Atalhos pessoais" });
+  const wide = (page.viewportSize()?.width ?? 0) >= 1024;
+  const login = (wide ? page.locator("#secoes") : shortcuts).getByRole("link", {
+    name: "Entrar",
+  });
 
-  await expect(page).toHaveURL(/\/caderno$/u);
-  await expect(page.getByRole("main")).toBeFocused();
-  await expect(notebook).toHaveAttribute("aria-current", "page");
-  expect(await mark(notebook)).toEqual(inverted);
+  await expect(login).toHaveAttribute("href", "/?conta=entrar");
+  await expect(shortcuts.getByRole("link", { name: "Meu caderno" })).toHaveCount(0);
+  await expect(page.getByRole("navigation", { name: "Seu caderno" })).toHaveCount(0);
+  await expect(page.getByRole("contentinfo")).toHaveCount(0);
 
-  const sync = await shortcut(page, "Sincronizar aparelhos");
-  if (!hasTouch) {
-    const rest = await fill(sync);
-    await sync.hover();
-    await expect.poll(() => fill(sync)).not.toBe(rest);
-    await page.mouse.move(0, 0);
-    await expect.poll(() => fill(sync)).toBe(rest);
-  }
+  await login.focus();
+  await login.press("Enter");
 
-  await sync.focus();
-  await sync.press("Enter");
-  await expect(page).toHaveURL(/\/sincronizar$/u);
-  await expect(page.getByRole("main")).toBeFocused();
-  const current = await shortcut(page, "Sincronizar aparelhos");
-  await expect(current).toHaveAttribute("aria-current", "page");
-  expect(await mark(current)).toEqual(inverted);
+  await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
 });
 
-test("o atalho de sincronização conserva o nome e só mostra o rótulo quando cabe", async ({
+test("com sessão, o atalho do caderno conserva o nome e mostra o rótulo quando cabe", async ({
   page,
+  site,
 }) => {
   const widths =
     page.viewportSize()?.width === 390
-      ? [320, 360, 375, 390, 414, 720]
-      : [861, 1024, 1279, 1280, 1440, 1920];
-  const name = "Sincronizar aparelhos";
-  await page.goto("/");
+      ? [320, 360, 375, 390, 414, 720, 1000]
+      : [1024, 1279, 1280, 1599, 1600, 1920];
+  const name = "Meu caderno";
+  await signInManager(page, site);
+  await page.goto(`${site.origin}/`);
   await page.evaluate(() => document.fonts.ready);
-  await expect(await shortcut(page, name)).toHaveScreenshot("sincronizar.png", {
+  await expect(await shortcut(page, name)).toHaveScreenshot("caderno.png", {
     animations: "disabled",
     maxDiffPixelRatio: 0.015,
     scale: "css",
@@ -58,61 +50,59 @@ test("o atalho de sincronização conserva o nome e só mostra o rótulo quando 
   for (const width of widths) {
     await page.setViewportSize({ width, height: 844 });
     const link = await shortcut(page, name);
-    const label = link.locator(".tab-label");
 
     await expect(link).toBeVisible();
-    await expect(link).toHaveAttribute("title", name);
-    await expect(label).toBeVisible({ visible: width <= 860 || width >= 1280 });
-    expect(await label.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(
-      true,
-    );
+    await expect(link).toHaveAccessibleName(name);
     const bounds = await link.boundingBox();
-    expect(bounds?.height).toBeGreaterThanOrEqual(width <= 860 ? 44 : 32);
+    expect(bounds?.height).toBeGreaterThanOrEqual(width < 1024 ? 44 : 40);
     expect((bounds?.x ?? 0) + (bounds?.width ?? 0)).toBeLessThanOrEqual(width);
+
+    if (width >= 1024) {
+      const label = link.locator(".tab-label");
+      await expect(link).toHaveAttribute("title", name);
+      await expect(label).toBeVisible({ visible: width >= 1600 });
+      expect(await label.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(
+        true,
+      );
+    }
   }
 
   const link = await shortcut(page, name);
+  await expect(link).toBeVisible();
   await link.focus();
   await expect(link).toBeFocused();
   await page.keyboard.press("Enter");
 
-  await expect(page).toHaveURL(/\/sincronizar$/);
-  await expect(await shortcut(page, name)).toHaveAttribute("aria-current", "page");
+  await expect(page).toHaveURL(/\/caderno$/);
+  const reached = await shortcut(page, name);
+  await expect(reached).toHaveAttribute("aria-current", "page");
+  expect(await mark(reached)).toEqual(current);
 });
 
 async function shortcut(page: Page, name: string) {
-  const wide = (page.viewportSize()?.width ?? 1440) > 860;
-  const header = page.getByRole("banner");
+  const bar = page
+    .getByRole("banner")
+    .getByRole("navigation", { name: "Atalhos pessoais" })
+    .getByRole("link", { name });
 
-  if (wide) {
-    return header
-      .getByRole("navigation", { name: "Atalhos pessoais" })
-      .getByRole("link", { name });
+  if (await bar.count()) {
+    return bar;
   }
 
-  const menu = header.locator(".mast-menu");
-  if (!(await menu.evaluate((node) => (node as HTMLDetailsElement).open))) {
-    await header.getByText("Menu", { exact: true }).click();
+  const drawer = page.locator("#secoes");
+  if (!(await drawer.evaluate((node) => node.matches(":popover-open")))) {
+    await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
   }
 
-  return header
-    .getByRole("navigation", { name: "Seções de estudo" })
-    .getByRole("link", {
-      name,
-    });
+  return page
+    .getByRole("navigation", { name: "Seu caderno" })
+    .getByRole("link", { name });
 }
 
 function mark(link: Locator) {
   return link.evaluate((node) => {
-    const surface = node.querySelector(".tab-mark");
+    const surface = node.querySelector(".tab-mark") ?? node;
 
-    return [
-      surface ? getComputedStyle(surface).backgroundColor : "",
-      getComputedStyle(node).color,
-    ];
+    return [getComputedStyle(surface).backgroundColor, getComputedStyle(node).color];
   });
-}
-
-function fill(link: Locator) {
-  return link.evaluate((node) => getComputedStyle(node).backgroundColor);
 }

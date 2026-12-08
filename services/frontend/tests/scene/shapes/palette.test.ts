@@ -2,20 +2,11 @@ import { expect, test } from "bun:test";
 import { palette, parse, tone } from "~/ui/scene/palette";
 
 const tokens: Record<string, string> = {
-  "--area": " #ff0000",
-  "--paper": "#ffffff",
-  "--text-soft": "rgb(128, 128, 128)",
-  "--surface": "#000",
-  "--select": "color(srgb 1 1 1)",
-  "--blue-400": "#6386ff",
-  "--blue-300": "#86a3ff",
-  "--blue-600": "#2a4bcf",
-  "--warning": "#ffc04d",
-  "--success": "#4fd38a",
-  "--danger": "#ff7a7a",
-  "--paper-line": "#c9d0e0",
-  "--control-line": "#5f6e95",
-  "--line-strong": "#323d58",
+  "--scene-paper": "#fbf8f1",
+  "--scene-wash": "rgb(230, 225, 213)",
+  "--scene-ink": "#24262b",
+  "--scene-area": " #2348c9",
+  "--scene-tint": "color(srgb 0.75 0.79 0.9)",
 };
 
 function near(actual: ArrayLike<number>, expected: number[]) {
@@ -53,19 +44,14 @@ test("usa um cinza neutro quando o token falta ou não é reconhecido", () => {
   }
 });
 
-test("monta a paleta na ordem dos tons a partir dos tokens da página", () => {
-  const colors = palette({ getPropertyValue: (name) => tokens[name] ?? "" });
+test("monta papel, aguada, tinta, destaque e tom claro a partir dos tokens", () => {
+  const colors = palette((name) => tokens[name] ?? "");
   const slot = (index: number) => colors.subarray(index * 3, index * 3 + 3);
 
   expect(colors).toHaveLength(Object.keys(tone).length * 3);
-  near(slot(tone.area), [1, 0, 0]);
-  near(slot(tone.deep), [0.55, 0, 0]);
-  near(slot(tone.light), [1, 0.55, 0.55]);
-  near(slot(tone.metal), [128 / 255, 128 / 255, 128 / 255]);
-  near(slot(tone.ink), [0, 0, 0]);
-  near(slot(tone.blue), hex("6386ff"));
-  near(slot(tone.navy), hex("2a4bcf"));
-  near(slot(tone.amber), hex("ffc04d"));
-  near(slot(tone.tile), hex("5f6e95"));
-  near(slot(tone.ground), hex("323d58"));
+  near(slot(tone.paper), hex("fbf8f1"));
+  near(slot(tone.wash), [230 / 255, 225 / 255, 213 / 255]);
+  near(slot(tone.ink), hex("24262b"));
+  near(slot(tone.accent), hex("2348c9"));
+  near(slot(tone.tint), [0.75, 0.79, 0.9]);
 });

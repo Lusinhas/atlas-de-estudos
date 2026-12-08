@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Line } from "~/features/practice/layout";
 import { External, sourceAddress } from "~/features/writing/layout";
 import type { Reference } from "~/features/writing/reader";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { SectionTitle } from "~/ui/practice";
 
 type Variant = { standalone: boolean };
@@ -26,7 +26,7 @@ export function Content({
       ) : (
         standalone && (
           <p className="notice" role="status">
-            <AtlasIcon name="info" size={16} />
+            <Icon name="info" size={16} />
             Este repertório ainda não registra usos na dissertação.
           </p>
         )
@@ -87,7 +87,7 @@ function Source({ item }: { item: Reference }) {
       </External>
       <a className="button small quiet" href={page}>
         Abrir repertório
-        <AtlasIcon name="arrow" size={16} />
+        <Icon name="arrow" size={16} />
       </a>
     </footer>
   );

@@ -1,0 +1,129 @@
+.segmented {
+  --segments: 2;
+  --segment: 0;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 2px;
+  min-width: 0;
+  margin: 0;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.segmented:has(> :nth-child(3)) {
+  --segments: 3;
+}
+
+.segmented:has(> :nth-child(4)) {
+  --segments: 4;
+}
+
+.segmented::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 2px auto 2px 2px;
+  width: calc((100% - 4px - (var(--segments) - 1) * 2px) / var(--segments));
+  border-radius: calc(var(--radius-m) - 2px);
+  background: var(--choice);
+  box-shadow: var(--depth-key);
+  opacity: 0;
+  translate: calc(var(--segment) * (100% + 2px)) 0;
+  transition:
+    translate var(--duration-slow) var(--ease-snap),
+    opacity var(--duration-quick) var(--ease-out);
+}
+
+.segmented:has(
+  > label > input:checked,
+  > :where([aria-current], [aria-pressed="true"], [aria-selected="true"])
+)::before {
+  opacity: 1;
+}
+
+.segmented:has(
+  > :nth-child(2) > input:checked,
+  > :nth-child(2):where([aria-current], [aria-pressed="true"], [aria-selected="true"])
+) {
+  --segment: 1;
+}
+
+.segmented:has(
+  > :nth-child(3) > input:checked,
+  > :nth-child(3):where([aria-current], [aria-pressed="true"], [aria-selected="true"])
+) {
+  --segment: 2;
+}
+
+.segmented:has(
+  > :nth-child(4) > input:checked,
+  > :nth-child(4):where([aria-current], [aria-pressed="true"], [aria-selected="true"])
+) {
+  --segment: 3;
+}
+
+.segmented > :where(a, button, label) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  min-height: 30px;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: calc(var(--radius-m) - 2px);
+  background: none;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.segmented > label > input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.segmented > :where(a, button, label):hover,
+.segmented > label:has(:checked),
+.segmented > :where(a, button)[aria-current],
+.segmented > :where(a, button)[aria-pressed="true"],
+.segmented > :where(a, button)[aria-selected="true"] {
+  color: var(--text);
+}
+
+.segmented > label:has(:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 0;
+}
+
+.segmented.compact {
+  grid-auto-columns: 32px;
+}
+
+.segmented.compact > label {
+  padding: 0;
+}
+
+@media (forced-colors: active) {
+  .segmented::before {
+    display: none;
+  }
+
+  .segmented > label:has(:checked),
+  .segmented > :where(a, button)[aria-current] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}

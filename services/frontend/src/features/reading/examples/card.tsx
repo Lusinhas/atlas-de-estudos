@@ -3,7 +3,7 @@ import { Resolution } from "~/features/reading/solution";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   example: Example;
@@ -26,7 +26,7 @@ export function ExampleCard({ example, changed = false, formula = false }: Props
         {example.method && (
           <aside>
             <h3>
-              <AtlasIcon name="compass" size={16} />
+              <Icon name="compass" size={16} />
               {example.board ? "Ponto de partida" : "Por onde começar"}
             </h3>
             <RichText value={example.method} />
@@ -75,7 +75,7 @@ function Citation({ example }: { example: Example }) {
     >
       <Origin caption={caption} citation={citation} />
       <span className="st-cue">
-        <AtlasIcon name={internal ? "arrow" : "externalFile"} size={16} />
+        <Icon name={internal ? "arrow" : "externalFile"} size={16} />
       </span>
     </a>
   ) : (
@@ -89,7 +89,7 @@ function Origin({ caption, citation }: { caption: string; citation: string }) {
   return (
     <>
       <span className="st-index" aria-hidden="true">
-        <AtlasIcon name="question" size={16} />
+        <Icon name="question" size={16} />
       </span>
       <span className="st-text">
         <small>{caption}</small>

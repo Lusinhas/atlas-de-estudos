@@ -1,11 +1,15 @@
 import type { ReactNode } from "react";
-import { Illustration } from "~/ui/elements/art";
+import { keyed } from "~/ui/common/keys";
+import { type Model, Scene } from "~/ui/scene";
 
 type Heading = {
   children?: ReactNode;
   title: string;
   description?: ReactNode;
   eyebrow?: ReactNode;
+  meta?: string[];
+  actions?: ReactNode;
+  icon?: Model;
   image?: string;
   art?: ReactNode;
   badge?: ReactNode;
@@ -15,43 +19,60 @@ type Heading = {
   focusable?: boolean;
 };
 
-export function PageHeader({
-  title,
-  description,
-  eyebrow,
-  image,
-  art,
-  badge,
-  area,
-  cover,
-  titleId,
-  focusable,
-  children,
-}: Heading) {
+export function PageHeader(props: Heading) {
+  const { title, description, eyebrow, meta, icon, art, area } = props;
+
   return (
     <header
       className="masthead"
       data-area={area}
-      data-illustrated={image || art ? true : undefined}
-      data-cover={(image && cover) || undefined}
+      data-illustrated={icon || art ? true : undefined}
     >
       <div className="masthead-copy">
-        {badge}
+        {props.badge}
         {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}
-        <h1 id={titleId} tabIndex={focusable ? -1 : undefined}>
+        <h1 id={props.titleId} tabIndex={props.focusable ? -1 : undefined}>
           {title}
         </h1>
         {description && <p>{description}</p>}
-        {children}
+        {meta && meta.length > 0 && <Meta items={meta} />}
+        {props.children}
       </div>
-      {art && (
-        <div className="masthead-art" aria-hidden="true">
-          {art}
-        </div>
-      )}
-      {image && !art && (
-        <Illustration key={image} src={image} as="div" className="masthead-art" />
-      )}
+      {props.actions && <div className="masthead-actions">{props.actions}</div>}
+      <Art art={art} icon={icon} />
     </header>
+  );
+}
+
+function Meta({ items }: { items: string[] }) {
+  return (
+    <p className="masthead-meta">
+      {keyed(items).map(({ key, value }) => (
+        <span key={key}>{emphasize(value)}</span>
+      ))}
+    </p>
+  );
+}
+
+function emphasize(value: string) {
+  const pair = /^(.+?):\s*(.+)$/.exec(value);
+  const count = /^(\d[\d.,]*)(\s.+)$/.exec(value);
+
+  if (pair) {
+    return [`${pair[1]}: `, <strong key="valor">{pair[2]}</strong>];
+  }
+
+  return count ? [<strong key="numero">{count[1]}</strong>, count[2]] : value;
+}
+
+function Art({ art, icon }: { art?: ReactNode; icon?: Model }) {
+  if (!art && !icon) {
+    return null;
+  }
+
+  return (
+    <div className="masthead-art" aria-hidden="true">
+      {art ?? (icon && <Scene model={icon} still size={64} />)}
+    </div>
   );
 }

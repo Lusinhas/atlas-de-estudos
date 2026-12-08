@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import type { Label } from "~/features/practice/transport";
 import { clearState } from "~/ui/catalog/query";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { Field, Select } from "~/ui/practice";
 import {
   facetOptions,
@@ -68,10 +68,10 @@ function More({ url, children }: { url: URL; children: ReactNode }) {
       open={refined || !!get("ordem") || !!get("comResolucao")}
     >
       <summary>
-        <AtlasIcon name="adjust" size={16} />
+        <Icon name="adjust" size={16} />
         <span>Mais filtros</span>
         <small aria-hidden="true">{refinements}</small>
-        <AtlasIcon name="down" size={16} />
+        <Icon name="down" size={16} />
       </summary>
       <div className="disclosure-content">
         <div className="pr-filter-grid">

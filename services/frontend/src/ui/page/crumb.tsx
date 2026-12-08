@@ -14,6 +14,10 @@ export function Crumb({ trail }: { trail: CrumbStep[] }) {
   const steps: CrumbStep[] = [{ label: "Início", href: "/" }, ...trail];
   const last = steps.length - 1;
 
+  if (trail.length < 2 && !trail[0]?.href) {
+    return null;
+  }
+
   return (
     <nav className="crumb" aria-label="Caminho da página">
       {steps.map((step, index) => (

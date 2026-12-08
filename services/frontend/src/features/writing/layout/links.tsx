@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { webAddress } from "~/ui/practice";
 
 interface ExternalProps {
@@ -33,7 +33,7 @@ export function External({ href, label, className, children }: ExternalProps) {
       rel="noreferrer"
     >
       {children}
-      <AtlasIcon name="externalFile" size={16} />
+      <Icon name="externalFile" size={16} />
     </a>
   );
 }

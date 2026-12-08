@@ -1,6 +1,6 @@
 import { Line } from "~/features/practice/layout";
 import type { Item } from "~/features/simulations/session";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { ItemReader } from "./item";
 
 interface Props {
@@ -27,7 +27,7 @@ export function Paper({ item, index, total, selection, choose }: Props) {
         disabled={!selection}
         onClick={() => choose("")}
       >
-        <AtlasIcon name="close" size={16} />
+        <Icon name="close" size={16} />
         Limpar resposta
       </button>
     </article>
