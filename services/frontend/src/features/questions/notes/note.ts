@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { followRecords, getNote, saveNote } from "~/features/notebook/local";
 import type { Question } from "~/features/questions/reader";
+import { followRecords, getNote, saveNote } from "~/features/sync/local";
 import { signedIn } from "~/ui/session";
 
 type Notice = { message: string; tone?: "error" };

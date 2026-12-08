@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import type { Snapshot } from "~/application/routing";
 import { settingsMenu } from "~/application/routing/settings";
-import { readerPath } from "~/features/notebook/worker/policy";
+import { readerPath } from "~/features/sync/worker/policy";
 import { Header, Missing, PublicBar, sectionLink } from "~/ui";
 import { SiteProvider } from "~/ui/brand";
 import { type SettingsAccount, staffAccount } from "~/ui/settings";

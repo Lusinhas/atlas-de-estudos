@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import { resolveReader } from "~/features/notebook/owner";
 import type { Packet } from "~/features/offline";
 import { loadPacket, media } from "~/features/offline";
 import { restriction } from "~/features/offline/download/restriction";
+import { resolveReader } from "~/features/sync/owner";
 import type { CachedFigure } from "./figures";
 
 const bitmap = new Set([

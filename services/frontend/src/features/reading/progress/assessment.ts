@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { followRecords, readRecord, saveRecord } from "~/features/notebook/local";
+import { followRecords, readRecord, saveRecord } from "~/features/sync/local";
 
 interface Stored {
   version: string;

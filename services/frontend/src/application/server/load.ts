@@ -9,7 +9,7 @@ import { siteCache } from "~/application/site";
 import type { WorkerRuntime } from "~/application/worker";
 import { accountScreen, screenTitle } from "~/features/identity/layout/route";
 import { identityPath } from "~/features/identity/session";
-import { readerPath } from "~/features/notebook/worker/policy";
+import { readerPath } from "~/features/sync/worker/policy";
 import { pageApi } from "./subrequest";
 
 function redirectLegacy(url: URL) {

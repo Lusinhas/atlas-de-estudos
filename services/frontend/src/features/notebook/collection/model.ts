@@ -1,4 +1,3 @@
-import type { Entry } from "~/features/notebook/database";
 import { fold } from "~/features/notebook/highlight";
 import {
   collections,
@@ -8,6 +7,7 @@ import {
   plainTitle,
 } from "~/features/notebook/labels";
 import { href } from "~/features/notebook/shared";
+import type { Entry } from "~/features/sync/database";
 
 export function describe(entry: Entry) {
   const value = entry.value;

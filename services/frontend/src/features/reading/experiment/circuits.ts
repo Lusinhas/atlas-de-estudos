@@ -1,4 +1,4 @@
-import { saveRecord } from "~/features/notebook/local";
+import { saveRecord } from "~/features/sync/local";
 import { signedIn } from "~/ui/session";
 
 export interface Trial {

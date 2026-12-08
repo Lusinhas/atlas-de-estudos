@@ -1,5 +1,5 @@
-import type { Fields } from "~/features/notebook/database";
 import type { Study } from "~/features/reading/publication";
+import type { Fields } from "~/features/sync/database";
 import { assetPath } from "~/ui/media";
 
 export interface Asset {

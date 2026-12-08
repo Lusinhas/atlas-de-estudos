@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useSyncStatus } from "~/features/notebook/sync";
+import { useSyncStatus } from "~/features/sync/status";
 import { Icon, Toast } from "~/ui/elements";
 import { SignIn } from "~/ui/practice";
 import { useDraft } from "./saving";

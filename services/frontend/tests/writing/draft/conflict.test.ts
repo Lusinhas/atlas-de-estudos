@@ -6,7 +6,7 @@ import {
   saveDraft,
   type Texts,
   update,
-} from "~/features/notebook/local";
+} from "~/features/sync/local";
 import { Browser } from "../../support/browser";
 
 const browser = new Browser("elis");

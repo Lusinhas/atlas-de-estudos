@@ -1,7 +1,7 @@
 import { useId, useRef, useState } from "react";
 import { closeModal } from "~/features/identity/controls";
-import { eraseNotebook } from "~/features/notebook/settings";
-import { RemoteError } from "~/features/notebook/sync";
+import { RemoteError } from "~/features/sync/client";
+import { eraseNotebook } from "~/features/sync/control";
 import { Icon } from "~/ui/elements";
 
 interface EraseProps {

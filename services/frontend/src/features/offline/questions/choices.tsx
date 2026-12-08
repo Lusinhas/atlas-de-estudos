@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { saveAttempt } from "~/features/notebook/local";
 import { Notice, useTask } from "~/features/notebook/shared";
 import type { Question } from "~/features/offline";
 import { Figures, type Gallery, Material } from "~/features/offline/reader/figures";
+import { saveAttempt } from "~/features/sync/local";
 import { Toast } from "~/ui/elements";
 import { gradeOf, Option, OptionSet } from "~/ui/question";
 import { useSession } from "~/ui/session";

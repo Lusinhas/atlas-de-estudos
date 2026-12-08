@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Box, Frame } from "~/features/notebook/layout";
-import { type Attempt, listAttempts, useRecords } from "~/features/notebook/local";
 import { Notice, Pending, reasonKey, useTask } from "~/features/notebook/shared";
+import { type Attempt, listAttempts, useRecords } from "~/features/sync/local";
 import { ButtonLink, Icon, Toast } from "~/ui/elements";
 import { useLeaving } from "~/ui/interaction";
 import { Mistake } from "./mistake";

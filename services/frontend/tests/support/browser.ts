@@ -1,6 +1,6 @@
 import { IDBFactory } from "fake-indexeddb";
-import { writeOwner } from "~/features/notebook/owner";
-import { database } from "~/features/notebook/profile";
+import { writeOwner } from "~/features/sync/owner";
+import { database } from "~/features/sync/profile";
 
 const globals = ["window", "document", "indexedDB"] as const;
 

@@ -1,4 +1,4 @@
-import { readRecord, saveRecord } from "~/features/notebook/local";
+import { readRecord, saveRecord } from "~/features/sync/local";
 import { signedIn } from "~/ui/session";
 import { enterCourse } from "./draw";
 import { finishChallenge } from "./grading";

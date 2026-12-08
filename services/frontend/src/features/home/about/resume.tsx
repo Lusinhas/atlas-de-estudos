@@ -34,7 +34,7 @@ export function useNotebook<T>(read: () => Promise<T>) {
     let active = true;
     let stop = () => {};
 
-    void import("~/features/notebook/records").then(({ followRecords }) => {
+    void import("~/features/sync/records").then(({ followRecords }) => {
       if (active) {
         stop = followRecords(read, setValue);
       }
@@ -103,7 +103,7 @@ function Waiting() {
 async function recent(): Promise<Item[]> {
   try {
     const [{ entries }, { distinct }] = await Promise.all([
-      import("~/features/notebook/records"),
+      import("~/features/sync/records"),
       import("~/features/notebook/collection/model"),
     ]);
 

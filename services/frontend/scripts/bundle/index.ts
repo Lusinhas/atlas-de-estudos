@@ -25,17 +25,12 @@ export async function bundles() {
     "dist/api/docs",
     "viewer.js",
   );
-  const offline = await compile(
-    "src/features/notebook/worker/index.ts",
-    "dist",
-    "sw.js",
-    {
-      define: {
-        ATLAS_READER_MODULES: JSON.stringify(reader),
-        ATLAS_READER_STYLES: JSON.stringify(styles.reader),
-      },
+  const offline = await compile("src/features/sync/worker/index.ts", "dist", "sw.js", {
+    define: {
+      ATLAS_READER_MODULES: JSON.stringify(reader),
+      ATLAS_READER_STYLES: JSON.stringify(styles.reader),
     },
-  );
+  });
   const server = await compile("src/index.ts", "build", "index.[ext]", {
     conditions: ["worker", "workerd", "browser"],
     define: {

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { followRecords, listRecords } from "~/features/notebook/local";
 import { Meter } from "~/features/study/layout";
+import { followRecords, listRecords } from "~/features/sync/local";
 import { Icon } from "~/ui/elements";
 import { useMember } from "./access";
 

@@ -1,12 +1,12 @@
-import type { Entry } from "~/features/notebook/database";
 import { Frame } from "~/features/notebook/layout";
+import type { Entry } from "~/features/sync/database";
 import {
   dueSteps,
   entries,
   live,
   reviewPlans,
   useRecords,
-} from "~/features/notebook/local";
+} from "~/features/sync/local";
 import { Icon } from "~/ui/elements";
 import { Plans } from "./plans";
 import { Session } from "./session";

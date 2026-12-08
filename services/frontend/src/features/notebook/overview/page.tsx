@@ -1,8 +1,8 @@
 import { type RefObject, useMemo, useRef, useState } from "react";
 import { Collection, distinct } from "~/features/notebook/collection";
 import { Box, Frame } from "~/features/notebook/layout";
-import { snapshot, useRecords } from "~/features/notebook/local";
 import { Fold, Notice, useTask } from "~/features/notebook/shared";
+import { snapshot, useRecords } from "~/features/sync/local";
 import { Icon, Toast } from "~/ui/elements";
 import { Compose } from "./compose";
 import { EmptyBook } from "./empty";

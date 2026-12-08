@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, expect, test } from "bun:test";
-import { followRecords } from "~/features/notebook/local";
-import { setStatus } from "~/features/notebook/sync";
+import { followRecords } from "~/features/sync/local";
+import { setStatus } from "~/features/sync/status";
 
 const root = { dataset: {} as Record<string, string | undefined> };
 

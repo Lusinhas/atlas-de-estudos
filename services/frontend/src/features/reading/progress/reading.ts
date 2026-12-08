@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { followRecords, isComplete, setComplete } from "~/features/notebook/local";
 import type { Lesson } from "~/features/reading/publication";
+import { followRecords, isComplete, setComplete } from "~/features/sync/local";
 
 interface Loaded {
   lesson: string;

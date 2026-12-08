@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, expect, test } from "bun:test";
 import worker from "~/application/server";
 import { siteCache } from "~/application/site";
-import { brandIcons, readerPath } from "~/features/notebook/worker/policy";
+import { brandIcons, readerPath } from "~/features/sync/worker/policy";
 import { bindings } from "../worker/requests";
 
 const origin = "https://atlas.test";

@@ -521,14 +521,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava no caderno da conta a remoção do registro e das atividades de treino juntadas a ele, estas primeiro.
 - [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com o ícone num quadro neutro, tipo, data e estados com ícone cinza na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio, centralizado na linha, e a linha alterada em outro aparelho pisca ao chegar.
 
-**[features/notebook/database/](../../services/frontend/src/features/notebook/database/)**
-
-- [compare.ts](../../services/frontend/src/features/notebook/database/compare.ts) — Compara valores de registros sem depender da ordem dos campos.
-- [index.ts](../../services/frontend/src/features/notebook/database/index.ts) — Expõe abertura, leitura, transações e comparação de IndexedDB junto aos tipos persistidos.
-- [io.ts](../../services/frontend/src/features/notebook/database/io.ts) — Encapsula a abertura de bancos, os pedidos de leitura e a conclusão de transações.
-- [schema.ts](../../services/frontend/src/features/notebook/database/schema.ts) — Define a estrutura de armazenamento do caderno e abre o banco IndexedDB da conta.
-- [types.ts](../../services/frontend/src/features/notebook/database/types.ts) — Descreve registros, perfis, aparelhos e o estado de sincronização guardados no navegador.
-
 **[features/notebook/filters/](../../services/frontend/src/features/notebook/filters/)**
 
 - [bar.tsx](../../services/frontend/src/features/notebook/filters/bar.tsx) — Monta o `FilterBar` compartilhado com a coleção em menu, com as contagens de cada coleção, e anuncia o total filtrado.
@@ -555,51 +547,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [menu.ts](../../services/frontend/src/features/notebook/layout/menu.ts) — Define o menu de configurações do caderno, com a busca **Buscar no caderno** e os grupos de **Meu caderno**, **Revisão espaçada**, **Caderno de erros**, **Estudar sem rede**, **Sincronização** e **Apagar meu caderno**, só para quem entrou.
 - [pages.ts](../../services/frontend/src/features/notebook/layout/pages.ts) — Define o título e a descrição de cada rota do caderno.
 
-**[features/notebook/live/](../../services/frontend/src/features/notebook/live/)**
-
-- [index.ts](../../services/frontend/src/features/notebook/live/index.ts) — Liga a sincronização ao abrir o caderno da conta, prende o socket à conta da página, agenda o envio depois das gravações, alterna socket, consulta a cada 10 s, rede e visibilidade e, antes de reconectar o socket, confere a sessão: outra conta recarrega a aba e a falta de sessão vira **Entre de novo para sincronizar**.
-- [label.ts](../../services/frontend/src/features/notebook/live/label.ts) — Traduz a fase da sincronização em ícone e texto e marca os estados que pedem atenção.
-- [schedule.ts](../../services/frontend/src/features/notebook/live/schedule.ts) — Executa uma troca por vez com trava entre abas, presa à conta que a aba conhecia no início, traduz as falhas em estados, avisa as telas quando algo chegou e, diante de `OWNER_MISMATCH`, encerra a sincronização e recarrega a aba.
-- [socket.ts](../../services/frontend/src/features/notebook/live/socket.ts) — Mantém o WebSocket de `/api/notebook/live` com o id do cliente e a conta esperada em `student`, batimento, espera exponencial com variação, conferência da sessão antes de cada reconexão e parada única ao fim da sessão.
-- [status.tsx](../../services/frontend/src/features/notebook/live/status.tsx) — Mostra o aviso da sincronização só quando ela pede atenção e o estado completo na página Sincronização.
-
-**[features/notebook/local/](../../services/frontend/src/features/notebook/local/)**
-
-- [answers.ts](../../services/frontend/src/features/notebook/local/answers.ts) — Grava tentativas, motivos de erro e decisões de revisão e monta as tentativas a partir dos registros.
-- [index.ts](../../services/frontend/src/features/notebook/local/index.ts) — Expõe registros, respostas, planos, notas, resumo e o dono ativo para os fluxos de estudo.
-- [notes.ts](../../services/frontend/src/features/notebook/local/notes.ts) — Consulta e grava anotações, conclusão de aulas e rascunhos de redação. `setComplete` aceita campos extras para a conclusão, como o tipo da atividade do treino em `activity`.
-- [plans.ts](../../services/frontend/src/features/notebook/local/plans.ts) — Consulta habilidades de uma questão, agenda as etapas na fila de revisão e procura outra questão do mesmo assunto.
-- [summary.ts](../../services/frontend/src/features/notebook/local/summary.ts) — Conta registros, revisões vencidas e erros classificados para as abas.
-
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
 - [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título no campo simples que se abre no topo dos registros.
 - [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob um esqueleto, para ocupar a mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a contagem dos registros, a escrita e a coleção, lida com `useRecords` depois da primeira troca; até lá, mostra o estado pendente na altura do estado vazio.
-
-**[features/notebook/owner/](../../services/frontend/src/features/notebook/owner/)**
-
-- [guard.ts](../../services/frontend/src/features/notebook/owner/guard.ts) — Compara a sessão de cada página servida com o dono das leituras do aparelho, apaga as leituras das outras contas e, quando a conta sai ou muda, o leitor e seus caches, e recarrega as abas que ficaram com a conta anterior.
-- [index.ts](../../services/frontend/src/features/notebook/owner/index.ts) — Expõe a guarda, a limpeza, o registro do dono, a sessão do leitor e a consulta da conta da sessão.
-- [purge.ts](../../services/frontend/src/features/notebook/owner/purge.ts) — Retira o Service Worker do leitor e seus caches e apaga as bibliotecas e as marcas de download das outras contas.
-- [record.ts](../../services/frontend/src/features/notebook/owner/record.ts) — Guarda no aparelho a última sessão confirmada pelo servidor, com cópia em memória quando o armazenamento falha.
-- [resolve.ts](../../services/frontend/src/features/notebook/owner/resolve.ts) — Resolve a sessão do leitor pela API quando há rede e, sem rede, pelo dono registrado, e a aplica à página, e informa a conta atual da sessão, vazia sem sessão e ausente sem resposta.
-
-**[features/notebook/profile/](../../services/frontend/src/features/notebook/profile/)**
-
-- [errors.ts](../../services/frontend/src/features/notebook/profile/errors.ts) — Define os erros de caderno sem sessão e de conta trocada no aparelho.
-- [events.ts](../../services/frontend/src/features/notebook/profile/events.ts) — Informa o dono ativo do caderno e avisa quando a sessão muda.
-- [index.ts](../../services/frontend/src/features/notebook/profile/index.ts) — Expõe a conta ativa, o banco e o dono do caderno.
-- [state.ts](../../services/frontend/src/features/notebook/profile/state.ts) — Abre o banco da conta que entrou, recusa sem sessão ou quando a página ficou com outra conta, fecha a conexão anterior e registra o aparelho.
-
-**[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**
-
-- [follow.ts](../../services/frontend/src/features/notebook/records/follow.ts) — Oferece às páginas do caderno o gancho `useRecords`, que guarda a leitura e o erro, espera a primeira troca com `followRecords` e lê de novo a cada mudança do caderno.
-- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros, a espera pela primeira troca e o gancho `useRecords`.
-- [pull.ts](../../services/frontend/src/features/notebook/records/pull.ts) — Liga a sincronização e espera a primeira troca da aba com a API, ou a última troca guardada no aparelho, até oito segundos; `followRecords` lê os registros depois dessa espera e lê de novo a cada mudança do caderno.
-- [read.ts](../../services/frontend/src/features/notebook/records/read.ts) — Consulta o perfil e os registros na mesma transação, devolve vazio sem sessão e liga a sincronização.
-- [write.ts](../../services/frontend/src/features/notebook/records/write.ts) — Atualiza um registro da conta, calcula sua versão, avisa as telas e agenda o envio.
 
 **[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
 
@@ -619,7 +572,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/settings/](../../services/frontend/src/features/notebook/settings/)**
 
-- [erase.ts](../../services/frontend/src/features/notebook/settings/erase.ts) — Apaga a cópia do aparelho e o ponto de sincronização e pede à API a exclusão do caderno da conta da página, recarregando a aba quando a sessão já é de outra conta.
 - [index.ts](../../services/frontend/src/features/notebook/settings/index.ts) — Expõe a página Sincronização e a exclusão do caderno.
 - [page.tsx](../../services/frontend/src/features/notebook/settings/page.tsx) — Mostra em **Estado** a linha **Este navegador** com **Sincronizar agora** e, em **Dados do caderno**, a linha **Apagar todos os dados do caderno** com **Apagar meu caderno** e confirmação.
 
@@ -631,21 +583,108 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [motion.tsx](../../services/frontend/src/features/notebook/shared/motion.tsx) — Abre e recolhe painéis com transição e fecha o diálogo modal depois da saída compartilhada da própria janela.
 - [reasons.ts](../../services/frontend/src/features/notebook/shared/reasons.ts) — Define as quatro causas exibidas na correção e normaliza classificações antigas.
 
-**[features/notebook/sync/](../../services/frontend/src/features/notebook/sync/)**
+### Sincronização do caderno
 
-- [client.ts](../../services/frontend/src/features/notebook/sync/client.ts) — Chama `/api/notebook/changes` e `/api/notebook` com o id do cliente e a conta esperada em `X-Atlas-Student`, reconhece a recusa `OWNER_MISMATCH` e converte os registros para ids `coleção:registro`.
-- [engine.ts](../../services/frontend/src/features/notebook/sync/engine.ts) — Troca as mudanças em nome da conta dona da cópia local, recebe as páginas pelo cursor, envia os registros pendentes em lotes de até 100 e 1 MiB e divide o lote grande demais.
-- [index.ts](../../services/frontend/src/features/notebook/sync/index.ts) — Expõe a troca, o cliente e o estado da sincronização.
-- [merge.ts](../../services/frontend/src/features/notebook/sync/merge.ts) — Concilia registros recebidos, guarda como cópia a versão local divergente e marca os envios confirmados.
-- [status.ts](../../services/frontend/src/features/notebook/sync/status.ts) — Mantém o estado da sincronização para os componentes e para o socket, marca a troca demorada depois de 800 ms e leva o mesmo texto à nota do menu da conta.
+O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket em tempo real, o dono do aparelho e o Service Worker do leitor sem rede.
 
-**[features/notebook/worker/](../../services/frontend/src/features/notebook/worker/)**
+**[features/sync/](../../services/frontend/src/features/sync/)**
 
-- [index.ts](../../services/frontend/src/features/notebook/worker/index.ts) — Implementa o ciclo do service worker, guarda só o leitor sem dados de conta, junto com o ícone personalizado que ele usa, e atende recursos de leitura sem rede conforme a política de cache.
-- [policy.ts](../../services/frontend/src/features/notebook/worker/policy.ts) — Define a rota e o escopo do leitor, os nomes dos caches e da biblioteca, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada e os ícones do site em `/api/site/icon/`, que encontra nos links do cabeçalho do leitor.
-- [prepare.ts](../../services/frontend/src/features/notebook/worker/prepare.ts) — Guarda o leitor pedido com os recursos e os ícones; numa falha passageira tira do cache só essa aula e, diante de um leitor com dados de conta ou da recusa 403, apaga o cache inteiro do leitor.
-- [refresh.ts](../../services/frontend/src/features/notebook/worker/refresh.ts) — Serve os recursos com hash e os ícones do site a partir do cache e, ao ativar uma nova versão, atualiza os leitores guardados com os ícones que eles citam e remove os arquivos e os ícones antigos quando todos foram renovados.
-- [shell.ts](../../services/frontend/src/features/notebook/worker/shell.ts) — Busca o leitor sem cookies e só o aceita público, com a sessão vazia e sem o identificador de uma conta, informa se a recusa expôs dados de conta e lista os ícones do site citados no leitor.
+- [index.ts](../../services/frontend/src/features/sync/index.ts) — Expõe a exclusão do caderno, os registros e o estado da sincronização para as páginas.
+
+**[features/sync/answers/](../../services/frontend/src/features/sync/answers/)**
+
+- [answers.ts](../../services/frontend/src/features/sync/answers/answers.ts) — Grava tentativas, motivos de erro e decisões de revisão e monta as tentativas a partir dos registros.
+- [index.ts](../../services/frontend/src/features/sync/answers/index.ts) — Expõe as respostas, os planos de revisão e o resumo do caderno.
+- [plans.ts](../../services/frontend/src/features/sync/answers/plans.ts) — Consulta habilidades de uma questão, agenda as etapas na fila de revisão e procura outra questão do mesmo assunto.
+- [summary.ts](../../services/frontend/src/features/sync/answers/summary.ts) — Conta registros, revisões vencidas e erros classificados para as abas.
+
+**[features/sync/client/](../../services/frontend/src/features/sync/client/)**
+
+- [api.ts](../../services/frontend/src/features/sync/client/api.ts) — Chama `/api/notebook/changes` e `/api/notebook` com o id do cliente e a conta esperada em `X-Atlas-Student` e converte as recusas em `RemoteError`.
+- [errors.ts](../../services/frontend/src/features/sync/client/errors.ts) — Define `RemoteError`, `RecordTooLarge` e o reconhecimento de `OWNER_MISMATCH` e de outros códigos da API.
+- [index.ts](../../services/frontend/src/features/sync/client/index.ts) — Expõe o cliente da API do caderno, seus erros e a conversão dos registros.
+- [rows.ts](../../services/frontend/src/features/sync/client/rows.ts) — Converte os registros para ids `coleção:registro` nos dois sentidos e mede o conteúdo enviado contra o limite de 64 KiB.
+
+**[features/sync/control/](../../services/frontend/src/features/sync/control/)**
+
+- [erase.ts](../../services/frontend/src/features/sync/control/erase.ts) — Apaga o caderno sob a trava da sincronização: pede a exclusão à API e só então limpa a cópia do aparelho e grava um ponto de sincronização com época nova.
+- [index.ts](../../services/frontend/src/features/sync/control/index.ts) — Expõe a exclusão do caderno, o agendamento das trocas, a trava entre abas e a troca de conta.
+- [schedule.ts](../../services/frontend/src/features/sync/control/schedule.ts) — Executa uma troca por vez numa instância de `Scheduler`, presa à conta que a aba conhecia no início, avisa as telas quando algo chegou, refaz a troca interrompida por uma exclusão e, diante de `OWNER_MISMATCH`, recarrega a aba.
+- [session.ts](../../services/frontend/src/features/sync/control/session.ts) — Traduz as falhas em estados, guarda a trava `atlas-notebook-sync-<conta>` entre abas, recupera a hora da última troca e trata a troca de conta.
+
+**[features/sync/database/](../../services/frontend/src/features/sync/database/)**
+
+- [compare.ts](../../services/frontend/src/features/sync/database/compare.ts) — Compara valores de registros sem depender da ordem dos campos.
+- [index.ts](../../services/frontend/src/features/sync/database/index.ts) — Expõe abertura, leitura, transações e comparação de IndexedDB junto aos tipos persistidos.
+- [io.ts](../../services/frontend/src/features/sync/database/io.ts) — Encapsula a abertura de bancos, os pedidos de leitura e a conclusão de transações.
+- [schema.ts](../../services/frontend/src/features/sync/database/schema.ts) — Define a estrutura de armazenamento do caderno e abre o banco IndexedDB da conta.
+- [types.ts](../../services/frontend/src/features/sync/database/types.ts) — Descreve registros, perfis, aparelhos e o estado de sincronização guardados no navegador.
+
+**[features/sync/exchange/](../../services/frontend/src/features/sync/exchange/)**
+
+- [exchange.ts](../../services/frontend/src/features/sync/exchange/exchange.ts) — Troca as mudanças em nome da conta dona da cópia local, recebe as páginas pelo cursor, recarrega a conta inteira diante de `CURSOR_EXPIRED` e envia os registros pendentes.
+- [index.ts](../../services/frontend/src/features/sync/exchange/index.ts) — Expõe a troca e a interrupção por exclusão do caderno.
+- [ledger.ts](../../services/frontend/src/features/sync/exchange/ledger.ts) — Guarda o ponto de sincronização da troca, adota as cópias antigas na primeira troca da conta e interrompe a troca quando a época muda durante uma exclusão.
+- [send.ts](../../services/frontend/src/features/sync/exchange/send.ts) — Envia os registros pendentes em lotes de até 100 e 1 MiB, divide o lote grande demais e deixa pendente, fora da troca, o registro que sozinho passa do limite.
+
+**[features/sync/live/](../../services/frontend/src/features/sync/live/)**
+
+- [address.ts](../../services/frontend/src/features/sync/live/address.ts) — Monta o endereço do WebSocket com o id do cliente e a conta esperada e lê as mensagens recebidas.
+- [beat.ts](../../services/frontend/src/features/sync/live/beat.ts) — Envia o batimento a cada 30 s e fecha o socket depois de 75 s sem resposta.
+- [index.ts](../../services/frontend/src/features/sync/live/index.ts) — Expõe o início da sincronização, o agendamento depois das gravações e o socket.
+- [lifecycle.ts](../../services/frontend/src/features/sync/live/lifecycle.ts) — Liga a sincronização ao abrir o caderno da conta numa instância de `SyncLifecycle`: alterna socket, consulta a cada 10 s, rede e visibilidade e, antes de reconectar, confere a sessão; outra conta recarrega a aba e a falta de sessão vira **Entre de novo para sincronizar**.
+- [socket.ts](../../services/frontend/src/features/sync/live/socket.ts) — Mantém o WebSocket de `/api/notebook/live` com espera exponencial com variação, conferência da sessão antes de cada reconexão e parada única ao fim da sessão.
+
+**[features/sync/local/](../../services/frontend/src/features/sync/local/)**
+
+- [conflict.ts](../../services/frontend/src/features/sync/local/conflict.ts) — Lê o texto das anotações e dos rascunhos e decide quando guardar como cópia, com “(outro aparelho)” no título, a versão que mudou nos dois lados.
+- [drafts.ts](../../services/frontend/src/features/sync/local/drafts.ts) — Consulta e grava os rascunhos de redação só em `text`, com a cópia de conflito quando o texto aberto pela página mudou em outro aparelho.
+- [index.ts](../../services/frontend/src/features/sync/local/index.ts) — Expõe registros, respostas, planos, notas, rascunhos, resumo e o dono ativo para os fluxos de estudo.
+- [notes.ts](../../services/frontend/src/features/sync/local/notes.ts) — Consulta e grava anotações e a conclusão de aulas. `setComplete` aceita campos extras para a conclusão, como o tipo da atividade do treino em `activity`.
+
+**[features/sync/merge/](../../services/frontend/src/features/sync/merge/)**
+
+- [acknowledge.ts](../../services/frontend/src/features/sync/merge/acknowledge.ts) — Marca os envios confirmados, reabre o que mudou depois do envio e recebe a versão do servidor nos conflitos.
+- [index.ts](../../services/frontend/src/features/sync/merge/index.ts) — Expõe a conciliação dos registros recebidos e confirmados.
+- [receive.ts](../../services/frontend/src/features/sync/merge/receive.ts) — Concilia um registro recebido e guarda como cópia a versão local divergente.
+
+**[features/sync/owner/](../../services/frontend/src/features/sync/owner/)**
+
+- [guard.ts](../../services/frontend/src/features/sync/owner/guard.ts) — Compara a sessão de cada página servida com o dono das leituras do aparelho, apaga as leituras das outras contas e, quando a conta sai ou muda, o leitor e seus caches, e recarrega as abas que ficaram com a conta anterior.
+- [index.ts](../../services/frontend/src/features/sync/owner/index.ts) — Expõe a guarda, a limpeza, o registro do dono, a sessão do leitor e a consulta da conta da sessão.
+- [purge.ts](../../services/frontend/src/features/sync/owner/purge.ts) — Retira o Service Worker do leitor e seus caches e apaga as bibliotecas e as marcas de download das outras contas.
+- [record.ts](../../services/frontend/src/features/sync/owner/record.ts) — Guarda no aparelho a última sessão confirmada pelo servidor, com cópia em memória quando o armazenamento falha.
+- [resolve.ts](../../services/frontend/src/features/sync/owner/resolve.ts) — Resolve a sessão do leitor pela API quando há rede e, sem rede, pelo dono registrado, e a aplica à página, e informa a conta atual da sessão, vazia sem sessão e ausente sem resposta.
+
+**[features/sync/profile/](../../services/frontend/src/features/sync/profile/)**
+
+- [errors.ts](../../services/frontend/src/features/sync/profile/errors.ts) — Define os erros de caderno sem sessão e de conta trocada no aparelho.
+- [events.ts](../../services/frontend/src/features/sync/profile/events.ts) — Informa o dono ativo do caderno e avisa quando a sessão muda.
+- [index.ts](../../services/frontend/src/features/sync/profile/index.ts) — Expõe a conta ativa, o banco e o dono do caderno.
+- [state.ts](../../services/frontend/src/features/sync/profile/state.ts) — Abre o banco da conta que entrou, recusa sem sessão ou quando a página ficou com outra conta, fecha a conexão anterior e registra o aparelho.
+
+**[features/sync/records/](../../services/frontend/src/features/sync/records/)**
+
+- [follow.ts](../../services/frontend/src/features/sync/records/follow.ts) — Oferece às páginas do caderno o gancho `useRecords`, que guarda a leitura e o erro, espera a primeira troca com `followRecords` e lê de novo a cada mudança do caderno.
+- [index.ts](../../services/frontend/src/features/sync/records/index.ts) — Expõe as operações de consulta e gravação dos registros, a espera pela primeira troca e o gancho `useRecords`.
+- [pull.ts](../../services/frontend/src/features/sync/records/pull.ts) — Liga a sincronização e espera a primeira troca da aba com a API, ou a última troca guardada no aparelho, até oito segundos; `followRecords` lê os registros depois dessa espera e lê de novo a cada mudança do caderno.
+- [read.ts](../../services/frontend/src/features/sync/records/read.ts) — Consulta o perfil e os registros na mesma transação, devolve vazio sem sessão e liga a sincronização.
+- [write.ts](../../services/frontend/src/features/sync/records/write.ts) — Atualiza um registro da conta, calcula sua versão, avisa as telas e agenda o envio.
+
+**[features/sync/status/](../../services/frontend/src/features/sync/status/)**
+
+- [index.ts](../../services/frontend/src/features/sync/status/index.ts) — Expõe o estado da sincronização, seus textos e os avisos da página.
+- [label.ts](../../services/frontend/src/features/sync/status/label.ts) — Traduz a fase da sincronização em ícone e texto, inclusive o aviso do servidor e o registro grande demais, e marca os estados que pedem atenção.
+- [status.ts](../../services/frontend/src/features/sync/status/status.ts) — Mantém o estado da sincronização para os componentes e para o socket, marca a troca demorada depois de 800 ms e leva o mesmo texto à nota do menu da conta.
+- [view.tsx](../../services/frontend/src/features/sync/status/view.tsx) — Mostra o aviso da sincronização só quando ela pede atenção e o estado completo na página Sincronização.
+
+**[features/sync/worker/](../../services/frontend/src/features/sync/worker/)**
+
+- [index.ts](../../services/frontend/src/features/sync/worker/index.ts) — Implementa o ciclo do service worker, guarda só o leitor sem dados de conta, junto com o ícone personalizado que ele usa, e atende recursos de leitura sem rede conforme a política de cache.
+- [policy.ts](../../services/frontend/src/features/sync/worker/policy.ts) — Define a rota e o escopo do leitor, os nomes dos caches e da biblioteca, os recursos do cache e reconhece as folhas, os módulos e a entrada com hash de qualquer versão publicada e os ícones do site em `/api/site/icon/`, que encontra nos links do cabeçalho do leitor.
+- [prepare.ts](../../services/frontend/src/features/sync/worker/prepare.ts) — Guarda o leitor pedido com os recursos e os ícones; numa falha passageira tira do cache só essa aula e, diante de um leitor com dados de conta ou da recusa 403, apaga o cache inteiro do leitor.
+- [refresh.ts](../../services/frontend/src/features/sync/worker/refresh.ts) — Serve os recursos com hash e os ícones do site a partir do cache e, ao ativar uma nova versão, atualiza os leitores guardados com os ícones que eles citam e remove os arquivos e os ícones antigos quando todos foram renovados.
+- [shell.ts](../../services/frontend/src/features/sync/worker/shell.ts) — Busca o leitor sem cookies e só o aceita público, com a sessão vazia e sem o identificador de uma conta, informa se a recusa expôs dados de conta e lista os ícones do site citados no leitor.
 
 </details>
 

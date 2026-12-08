@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
+import { RecordTooLarge } from "~/features/sync/client";
 import {
   followRecords,
   getNote,
   mergeText,
   saveNote,
   type Texts,
-} from "~/features/notebook/local";
-import { RecordTooLarge } from "~/features/notebook/sync";
+} from "~/features/sync/local";
 import { signedIn } from "~/ui/session";
 
 interface Target {

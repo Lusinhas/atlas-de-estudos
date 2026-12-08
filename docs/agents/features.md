@@ -214,10 +214,10 @@ O caderno reúne anotações, tentativas, progresso e planejamento de quem entro
 
 - [Moldura e painéis do caderno](../../services/frontend/src/features/notebook/layout/)
 - [Coleções do caderno](../../services/frontend/src/features/notebook/collection/)
-- [Registros locais](../../services/frontend/src/features/notebook/local/)
-- [Conta ativa](../../services/frontend/src/features/notebook/profile/)
+- [Registros locais](../../services/frontend/src/features/sync/local/)
+- [Conta ativa](../../services/frontend/src/features/sync/profile/)
 - [Páginas e entrada do visitante](../../services/frontend/src/features/notebook/screens/)
-- [Banco do navegador](../../services/frontend/src/features/notebook/database/)
+- [Banco do navegador](../../services/frontend/src/features/sync/database/)
 
 O calendário de revisões e o caderno de erros usam o histórico da conta. Os motivos de erro são salvos junto à tentativa e ajudam a localizar registros. Quando uma revisão precisa de outra questão, o serviço público oferece candidatos publicados e elegíveis nos assuntos com suporte. A ausência de candidatos ou de histórico limita as sugestões exibidas.
 
@@ -226,15 +226,15 @@ O calendário de revisões e o caderno de erros usam o histórico da conta. Os m
 
 Verificação direcionada. Cubra a separação entre contas, a entrada do visitante, a reabertura de notas e a remoção confirmada.
 
-- [Teste de separação entre contas](../../services/frontend/tests/notebook/local/ownership.test.ts)
+- [Teste de separação entre contas](../../services/frontend/tests/sync/local/ownership.test.ts)
 - [Entrada do visitante](../../tests/suites/features/notebook/account/guest.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Início à espera do caderno e aula juntada ao treino](../../tests/suites/features/notebook/resume/home.spec.ts)
 - [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)
 - [Menu de configurações, sincronização e linhas com link](../../tests/suites/features/notebook/layout/menu.spec.ts)
-- [Exclusão do caderno](../../services/frontend/tests/notebook/local/erase.test.ts)
+- [Exclusão do caderno](../../services/frontend/tests/sync/local/erase.test.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
-- [Trecho, prova e número no caderno de erros](../../services/frontend/tests/notebook/local/answers.test.ts)
+- [Trecho, prova e número no caderno de erros](../../services/frontend/tests/sync/local/answers.test.ts)
 
 ## Leitura sem rede
 
@@ -244,7 +244,7 @@ A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prep
 - [Preparação de conjuntos para download](../../services/frontend/src/features/offline/download/)
 - [Armazenamento local dos conjuntos offline](../../services/frontend/src/features/offline/storage/)
 - [Leitor offline](../../services/frontend/src/features/offline/reader/)
-- [Dono das leituras do aparelho](../../services/frontend/src/features/notebook/owner/)
+- [Dono das leituras do aparelho](../../services/frontend/src/features/sync/owner/)
 - [Exemplos no leitor sem rede](../../services/frontend/src/styles/notebook/reader/examples.css)
 - [Pacotes na API](../../services/backend/src/features/notebook/public/packages.rs)
 
@@ -252,8 +252,8 @@ Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confi
 
 - [Jornada offline](../../tests/suites/features/notebook/offline/reader.spec.ts)
 - [Privacidade entre contas sem rede](../../tests/suites/features/notebook/offline/privacy.spec.ts)
-- [Dono e limpeza das leituras](../../services/frontend/tests/notebook/offline/owner.test.ts)
-- [Política do Service Worker](../../services/frontend/tests/notebook/offline/policy.test.ts)
+- [Dono e limpeza das leituras](../../services/frontend/tests/sync/worker/owner.test.ts)
+- [Política do Service Worker](../../services/frontend/tests/sync/worker/policy.test.ts)
 - [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
 
 ## Caderno na conta e tempo real
@@ -268,15 +268,15 @@ O caderno pertence à conta de estudante e só funciona com uma sessão completa
 Depois de gravar, o Worker avisa a sala da conta, um Durable Object que mantém os WebSockets de `/api/notebook/live` pela API de hibernação. A sala envia às outras abas somente o novo cursor e a aba de origem, e cada aparelho lê as mudanças no D1. A saída da conta fecha as conexões daquela sessão, e um alarme fecha as conexões de sessões vencidas.
 
 - [Sala em tempo real](../../services/backend/src/features/notebook/live/)
-- [Troca com a API no navegador](../../services/frontend/src/features/notebook/sync/)
-- [Socket, consulta e fila no navegador](../../services/frontend/src/features/notebook/live/)
+- [Troca com a API no navegador](../../services/frontend/src/features/sync/exchange/)
+- [Socket, consulta e fila no navegador](../../services/frontend/src/features/sync/live/)
 
 Para fechar a janela de uma troca de conta, a aba envia em `X-Atlas-Student` o `id` da sessão que conhece, e a conexão em tempo real envia o mesmo valor no parâmetro `student`, porque o navegador não põe cabeçalhos próprios no WebSocket. O backend compara o valor com a sessão e responde `409 OWNER_MISMATCH` antes de ler, gravar ou chamar a sala. A recusa do WebSocket chega ao navegador como uma conexão que não abriu, então a aba consulta a sessão de novo antes de reconectar. No site, o cliente do caderno envia a conta da página nas trocas e nas duas exclusões, e o socket a leva em `student`. Uma recusa `OWNER_MISMATCH` ou uma sessão de outra conta encerra a sincronização, fecha o socket e recarrega a aba, pelo mesmo caminho da troca de conta entre abas. As rotas, o cabeçalho e o parâmetro ficam fora do OpenAPI distribuído.
 
 - [Conferência da conta esperada](../../services/backend/src/features/notebook/sync/mod.rs)
 - [Abertura da conexão em tempo real](../../services/backend/src/features/notebook/live/socket.rs)
-- [Conta esperada no navegador](../../services/frontend/src/features/notebook/live/)
-- [Cabeçalho e endereço no cliente](../../services/frontend/tests/notebook/live/socket.test.ts)
+- [Conta esperada no navegador](../../services/frontend/src/features/sync/live/)
+- [Cabeçalho e endereço no cliente](../../services/frontend/tests/sync/remote/socket.test.ts)
 - [Aba com a conta anterior](../../tests/suites/features/notebook/account/session.spec.ts)
 
 Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamento entre contas, os conflitos, os limites, a exclusão do caderno e o aviso entre duas abas da mesma conta.
@@ -286,7 +286,7 @@ Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamen
 - [Migração dos cofres](../../services/backend/tests/database/notebook/migration.rs)
 - [Avisos em tempo real](../../tests/suites/features/notebook/live/rooms.test.ts)
 - [Dois aparelhos no navegador](../../tests/suites/features/notebook/live/devices.spec.ts)
-- [Mesclagem e envio](../../services/frontend/tests/notebook/sync/merge.test.ts)
+- [Mesclagem e envio](../../services/frontend/tests/sync/exchange/merge.test.ts)
 - [Conta esperada na conexão em tempo real](../../tests/suites/features/notebook/live/owner.test.ts)
 
 ## Conta do estudante
@@ -465,7 +465,7 @@ O SSR lê a identidade pública em `GET /api/site` pelo cache do Worker do front
 - [Cache da identidade no Worker](../../services/frontend/src/application/site/cache.ts)
 - [Manifesto web](../../services/frontend/src/application/site/manifest.ts)
 - [Ícones padrão gerados no build](../../services/frontend/scripts/assets/output/brand.ts)
-- [Ícone guardado com o leitor sem rede](../../services/frontend/src/features/notebook/worker/policy.ts)
+- [Ícone guardado com o leitor sem rede](../../services/frontend/src/features/sync/worker/policy.ts)
 
 Verificação direcionada. Os testes internos cobrem a validação dos nomes e do corpo, o plano de mudanças, os formatos e limites do ícone, a migração, a proteção do ícone em uso e a guarda de concorrência. A suíte HTTP percorre as recusas por cargo, CSRF, origem e tipo do corpo, a renomeação, o envio e a troca do ícone, o cache e o `304` das duas leituras públicas, a validação contra o OpenAPI, a restauração do padrão e o histórico, nos modos restrito e aberto. No frontend, os testes de unidade validam a identidade recebida, o cache da memória e da borda, a troca depois de uma gravação, o manifesto, o HTML sem JavaScript de várias páginas com uma identidade personalizada e o painel, e as jornadas de navegador trocam o nome e o ícone, conferem cada lugar onde a marca aparece, restauram o padrão e recusam o painel a quem não é administrador, no computador e no celular.
 
@@ -473,7 +473,7 @@ Verificação direcionada. Os testes internos cobrem a validação dos nomes e d
 - [Contratos HTTP da identidade](../../services/backend/tests/http/site/)
 - [Identidade e marca no frontend](../../services/frontend/tests/brand/)
 - [Painel da identidade no frontend](../../services/frontend/tests/admin/identity.test.ts)
-- [Ícone do leitor sem rede](../../services/frontend/tests/notebook/offline/policy.test.ts)
+- [Ícone do leitor sem rede](../../services/frontend/tests/sync/worker/policy.test.ts)
 - [Identidade do site no navegador](../../tests/suites/features/brand/)
 
 ## Saúde e observabilidade opcional

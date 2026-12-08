@@ -1,6 +1,6 @@
 import { type Dispatch, type SetStateAction, useEffect, useRef, useState } from "react";
-import { followRecords, listAttempts, saveReason } from "~/features/notebook/local";
 import { reasons } from "~/features/notebook/shared";
+import { followRecords, listAttempts, saveReason } from "~/features/sync/local";
 import { Icon, Toast } from "~/ui/elements";
 import { signedIn } from "~/ui/session";
 

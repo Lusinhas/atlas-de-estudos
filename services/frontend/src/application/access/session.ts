@@ -1,7 +1,7 @@
 import type { Api } from "~/application/routing";
 import { session } from "~/features/identity/session/model";
 import { destination, homeEntry } from "~/features/identity/session/navigation";
-import { readerPath } from "~/features/notebook/worker/policy";
+import { readerPath } from "~/features/sync/worker/policy";
 
 const teamCookie = /(?:^|;\s*)atlas_admin_session=/;
 

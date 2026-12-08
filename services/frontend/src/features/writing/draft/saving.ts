@@ -1,11 +1,6 @@
 import { type Dispatch, type SetStateAction, useEffect, useRef, useState } from "react";
-import {
-  followRecords,
-  getDraft,
-  mergeText,
-  saveDraft,
-} from "~/features/notebook/local";
-import { RecordTooLarge } from "~/features/notebook/sync";
+import { RecordTooLarge } from "~/features/sync/client";
+import { followRecords, getDraft, mergeText, saveDraft } from "~/features/sync/local";
 import { signedIn } from "~/ui/session";
 
 export interface Paper {

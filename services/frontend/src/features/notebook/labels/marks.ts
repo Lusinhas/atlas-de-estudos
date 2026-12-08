@@ -1,4 +1,4 @@
-import type { Entry } from "~/features/notebook/database";
+import type { Entry } from "~/features/sync/database";
 
 export function marksOf(group: string, value: Entry["value"]) {
   const marks: [string, string][] = [];

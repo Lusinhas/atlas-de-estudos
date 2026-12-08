@@ -1,4 +1,4 @@
-import type { Entry } from "~/features/notebook/database";
+import type { Entry } from "~/features/sync/database";
 
 type Kind = [label: string, icon: string];
 

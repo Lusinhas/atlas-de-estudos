@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { readRecord, saveRecord } from "~/features/notebook/local";
+import { readRecord, saveRecord } from "~/features/sync/local";
 import { swapView } from "~/ui/motion";
 import { signedIn } from "~/ui/session";
 

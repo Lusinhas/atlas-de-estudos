@@ -1,5 +1,5 @@
-import { offlineSettled } from "~/features/notebook/owner";
-import { readerScope, readerUrl } from "~/features/notebook/worker/policy";
+import { offlineSettled } from "~/features/sync/owner";
+import { readerScope, readerUrl } from "~/features/sync/worker/policy";
 
 export { readerUrl };
 

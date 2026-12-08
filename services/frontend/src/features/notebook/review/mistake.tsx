@@ -1,5 +1,4 @@
 import { useId, useState } from "react";
-import type { Attempt } from "~/features/notebook/local";
 import {
   Fold,
   href,
@@ -7,6 +6,7 @@ import {
   reasons,
   type useTask,
 } from "~/features/notebook/shared";
+import type { Attempt } from "~/features/sync/local";
 import { Icon } from "~/ui/elements";
 import { Practice } from "./practice";
 import { Classify } from "./reasons";

@@ -1,4 +1,4 @@
-import { readerPath } from "~/features/notebook/worker/policy";
+import { readerPath } from "~/features/sync/worker/policy";
 import { problemTitle, sectionLink, sectionNames } from "~/ui";
 import { defaultSite, type Site } from "~/ui/brand";
 

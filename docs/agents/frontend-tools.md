@@ -130,39 +130,41 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [model.test.ts](../../services/frontend/tests/notebook/collection/model.test.ts) — Confere que o título do registro troca o ponto médio digitado por vírgula, que uma coleção sem nome aparece como “Registro”, que o resultado da resposta vira texto neutro com ícone, que a aula e cada tipo de atividade do treino têm o próprio nome, com **Atividade concluída** quando o tipo falta, e que a lista junta à aula as atividades do treino da mesma aula, deixa de fora os apagados e os ajustes e começa pelo mais recente.
 - [pull.test.ts](../../services/frontend/tests/notebook/collection/pull.test.ts) — Confere que, com conta, a leitura dos registros espera a primeira troca, ou a falha dela, lê de novo a cada mudança do caderno e para depois de encerrada, e que sem conta a leitura acontece logo.
 
-#### [tests/notebook/exchange/](../../services/frontend/tests/notebook/exchange/)
-
-- [expired.test.ts](../../services/frontend/tests/notebook/exchange/expired.test.ts) — Confere que um cursor vencido descarta as cópias limpas, lê a conta desde o início, envia só os registros pendentes e guarda a mensagem do servidor.
-- [large.test.ts](../../services/frontend/tests/notebook/exchange/large.test.ts) — Confere que um registro acima de 64 KiB fica pendente e fora do envio enquanto o resto da fila sincroniza e que o aparelho recusa gravar um registro novo acima do limite.
-
-#### [tests/notebook/live/](../../services/frontend/tests/notebook/live/)
-
-- [socket.test.ts](../../services/frontend/tests/notebook/live/socket.test.ts) — Confere o endereço do WebSocket com o cliente e a conta esperada, a reconexão que só acontece depois de a sessão confirmar a mesma conta e a parada que não se repete quando o próprio aviso pede outra.
-
-#### [tests/notebook/local/](../../services/frontend/tests/notebook/local/)
-
-- [answers.test.ts](../../services/frontend/tests/notebook/local/answers.test.ts) — Confere que as respostas guardadas levam ao caderno de erros o trecho do enunciado, a prova e o número da questão, e que registros antigos ou malformados ficam sem esses dados.
-- [erase.test.ts](../../services/frontend/tests/notebook/local/erase.test.ts) — Confere que apagar o caderno pede a exclusão à API antes de limpar a cópia do aparelho, grava o ponto de sincronização com a marca da conta, conserva o caderno quando o servidor recusa e não deixa uma troca em andamento devolver os registros apagados. Ao terminar, desfaz a conexão aberta com o banco próprio do teste antes de devolver o IndexedDB global.
-- [progress.test.ts](../../services/frontend/tests/notebook/local/progress.test.ts) — Confere que a conclusão de uma atividade do treino guarda o tipo recebido em `activity` e que o caderno a nomeia **Questão respondida**.
-- [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica que cada conta abre o próprio caderno, que sem conta nada é gravado, que a página que ficou com outra conta não lê nem grava no caderno dela e que o progresso e as respostas são lidos pelo índice.
-
 #### [tests/notebook/offline/](../../services/frontend/tests/notebook/offline/)
 
 - [catalog.test.ts](../../services/frontend/tests/notebook/offline/catalog.test.ts) — Confirma que a biblioteca continua a mostrar os materiais do aparelho quando o catálogo remoto falha.
 - [legacy.test.ts](../../services/frontend/tests/notebook/offline/legacy.test.ts) — Verifica a migração de pacotes legados completos e a remoção da mídia armazenada nas duas bases locais.
-- [owner.test.ts](../../services/frontend/tests/notebook/offline/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira e que o leitor resolve a própria sessão.
-- [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o ícone personalizado guardado junto com o leitor, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
 
-#### [tests/notebook/worker/](../../services/frontend/tests/notebook/worker/)
+### [tests/sync/](../../services/frontend/tests/sync/)
 
-- [prepare.test.ts](../../services/frontend/tests/notebook/worker/prepare.test.ts) — Confere que uma falha passageira do servidor tira do cache só a aula pedida e que um leitor com dados de conta apaga todo o cache do leitor.
-- [request.test.ts](../../services/frontend/tests/notebook/worker/request.test.ts) — Confere que o pedido ao service worker termina com a resposta, falha quando o worker é substituído e desiste depois da espera.
+#### [tests/sync/exchange/](../../services/frontend/tests/sync/exchange/)
 
-#### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
+- [expired.test.ts](../../services/frontend/tests/sync/exchange/expired.test.ts) — Confere que um cursor vencido descarta as cópias limpas, lê a conta desde o início, envia só os registros pendentes e guarda a mensagem do servidor.
+- [large.test.ts](../../services/frontend/tests/sync/exchange/large.test.ts) — Confere que um registro acima de 64 KiB fica pendente e fora do envio enquanto o resto da fila sincroniza e que o aparelho recusa gravar um registro novo acima do limite.
+- [merge.test.ts](../../services/frontend/tests/sync/exchange/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
 
-- [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a conta esperada em `X-Atlas-Student` na leitura, no envio e na exclusão, a remoção sem conteúdo, a leitura por cursor, a recusa sem sessão e o reconhecimento de `OWNER_MISMATCH`.
-- [merge.test.ts](../../services/frontend/tests/notebook/sync/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
-- [status.test.ts](../../services/frontend/tests/notebook/sync/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
+#### [tests/sync/local/](../../services/frontend/tests/sync/local/)
+
+- [answers.test.ts](../../services/frontend/tests/sync/local/answers.test.ts) — Confere que as respostas guardadas levam ao caderno de erros o trecho do enunciado, a prova e o número da questão, e que registros antigos ou malformados ficam sem esses dados.
+- [erase.test.ts](../../services/frontend/tests/sync/local/erase.test.ts) — Confere que apagar o caderno pede a exclusão à API antes de limpar a cópia do aparelho, grava o ponto de sincronização com a marca da conta, conserva o caderno quando o servidor recusa e não deixa uma troca em andamento devolver os registros apagados. Ao terminar, desfaz a conexão aberta com o banco próprio do teste antes de devolver o IndexedDB global.
+- [ownership.test.ts](../../services/frontend/tests/sync/local/ownership.test.ts) — Verifica que cada conta abre o próprio caderno, que sem conta nada é gravado, que a página que ficou com outra conta não lê nem grava no caderno dela e que o progresso e as respostas são lidos pelo índice.
+- [progress.test.ts](../../services/frontend/tests/sync/local/progress.test.ts) — Confere que a conclusão de uma atividade do treino guarda o tipo recebido em `activity` e que o caderno a nomeia **Questão respondida**.
+
+#### [tests/sync/remote/](../../services/frontend/tests/sync/remote/)
+
+- [client.test.ts](../../services/frontend/tests/sync/remote/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a conta esperada em `X-Atlas-Student` na leitura, no envio e na exclusão, a remoção sem conteúdo, a leitura por cursor, a recusa sem sessão e o reconhecimento de `OWNER_MISMATCH`.
+- [socket.test.ts](../../services/frontend/tests/sync/remote/socket.test.ts) — Confere o endereço do WebSocket com o cliente e a conta esperada, a reconexão que só acontece depois de a sessão confirmar a mesma conta e a parada que não se repete quando o próprio aviso pede outra.
+
+#### [tests/sync/status/](../../services/frontend/tests/sync/status/)
+
+- [status.test.ts](../../services/frontend/tests/sync/status/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
+
+#### [tests/sync/worker/](../../services/frontend/tests/sync/worker/)
+
+- [owner.test.ts](../../services/frontend/tests/sync/worker/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira e que o leitor resolve a própria sessão.
+- [policy.test.ts](../../services/frontend/tests/sync/worker/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o ícone personalizado guardado junto com o leitor, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
+- [prepare.test.ts](../../services/frontend/tests/sync/worker/prepare.test.ts) — Confere que uma falha passageira do servidor tira do cache só a aula pedida e que um leitor com dados de conta apaga todo o cache do leitor.
+- [request.test.ts](../../services/frontend/tests/sync/worker/request.test.ts) — Confere que o pedido ao service worker termina com a resposta, falha quando o worker é substituído e desiste depois da espera.
 
 ### [tests/practice/](../../services/frontend/tests/practice/)
 
