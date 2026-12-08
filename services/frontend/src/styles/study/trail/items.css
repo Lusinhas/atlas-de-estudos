@@ -39,10 +39,10 @@
     scale var(--duration-base) var(--ease-snap);
 }
 
-.st-trail-stages > li:is([data-current], [data-state="done"]) .st-trail-mark {
-  border-color: var(--area);
-  background: var(--area);
-  color: var(--canvas);
+.st-trail-stages > li[data-state="done"] .st-trail-mark {
+  border-color: var(--choice);
+  background: var(--choice);
+  color: var(--text-soft);
 }
 
 .st-trail-stages > li[data-state="locked"] .st-trail-mark {
@@ -50,8 +50,17 @@
   color: var(--text-faint);
 }
 
+.st-trail-stages > li[data-current] .st-trail-mark {
+  border-color: var(--choice-line);
+  background: var(--surface);
+}
+
 .st-trail-stages > li > a:active > .st-trail-mark {
   scale: 0.92;
+}
+
+.st-trail-stages > li[data-current][data-state="open"] .st-trail-mark {
+  color: var(--choice-ink);
 }
 
 .st-trail-text {

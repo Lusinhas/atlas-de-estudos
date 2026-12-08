@@ -1,5 +1,5 @@
 .st-qsheet {
-  --sheet-pad: var(--space-5);
+  --sheet-pad: var(--pad-box);
   --gutter: 2.75rem;
   min-width: 0;
   overflow: clip;
@@ -45,10 +45,8 @@
 }
 
 .st-qsheet-number > span:first-child {
-  font-size: var(--size-micro);
-  font-weight: var(--weight-strong);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--text-soft);
+  font-size: var(--size-small);
 }
 
 .st-qsheet-number > b {
@@ -66,8 +64,7 @@
 }
 
 .st-qsheet-body {
-  padding: var(--space-5) var(--sheet-pad) var(--space-4)
-    calc(var(--sheet-pad) + var(--gutter) + var(--space-3));
+  padding: var(--space-5) var(--sheet-pad) var(--space-4);
 }
 
 .st-qsheet-body > .rich {
@@ -78,12 +75,7 @@
 
 @media (max-width: 720px) {
   .st-qsheet {
-    --sheet-pad: var(--space-4);
     --gutter: 30px;
-  }
-
-  .st-qsheet-body {
-    padding-left: var(--sheet-pad);
   }
 
   .st-qsheet-body > .rich {

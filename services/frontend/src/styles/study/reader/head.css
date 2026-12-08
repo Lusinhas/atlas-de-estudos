@@ -5,6 +5,24 @@
   min-width: 0;
 }
 
+.st-context {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  min-height: 24px;
+  padding: 2px var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  font-size: var(--size-small);
+}
+
+.st-context > .icon {
+  flex: none;
+  color: var(--text-faint);
+}
+
 .st-heading > h1 {
   max-width: 28ch;
   color: var(--text);

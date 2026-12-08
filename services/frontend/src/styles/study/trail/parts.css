@@ -43,6 +43,10 @@
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-label) / 1.35 var(--font-ui);
   text-decoration: none;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    box-shadow var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
 }
 
 .st-trail-parts a:hover {
@@ -64,20 +68,33 @@
   height: 16px;
   border: 1.5px solid var(--line-strong);
   border-radius: 50%;
-  color: var(--canvas);
+  color: var(--text-soft);
   transition:
     background-color var(--tint-time) var(--ease-out),
     border-color var(--tint-time) var(--ease-out);
 }
 
+.st-trail-dot > svg {
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    scale var(--duration-base) var(--ease-snap);
+}
+
+@starting-style {
+  .st-trail-dot > svg {
+    opacity: 0;
+    scale: 0.4;
+  }
+}
+
 .st-trail-parts [data-status="read"] .st-trail-dot {
-  border-color: var(--area);
-  background: var(--area);
+  border-color: var(--choice-line);
+  background: var(--surface);
 }
 
 .st-trail-parts [data-status="current"] .st-trail-dot {
-  border-color: var(--area);
-  background: radial-gradient(circle, var(--area) 0 3px, transparent 3.5px);
+  border-color: var(--choice-line);
+  background: radial-gradient(circle, var(--text-soft) 0 3px, transparent 3.5px);
 }
 
 .st-trail-part {

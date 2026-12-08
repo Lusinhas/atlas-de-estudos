@@ -31,7 +31,7 @@
 }
 
 .st-worked-definition dt > svg {
-  color: var(--area);
+  color: var(--text-faint);
 }
 
 .st-scene {

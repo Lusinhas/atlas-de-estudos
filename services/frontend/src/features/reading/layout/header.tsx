@@ -14,7 +14,7 @@ export function ReaderHeader({ data, questions }: Props) {
   return (
     <header className="st-heading">
       {context && (
-        <p className="eyebrow signal st-context">
+        <p className="eyebrow st-context">
           <Icon name={context.icon} size={14} />
           <span>{context.title}</span>
         </p>

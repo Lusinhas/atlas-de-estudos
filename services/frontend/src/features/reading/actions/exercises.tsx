@@ -1,5 +1,4 @@
 import { Box } from "~/features/reading/boxes";
-import { Answer } from "~/features/reading/notes";
 import type { Progress } from "~/features/reading/progress";
 import type { Reading } from "~/features/reading/publication";
 import { Reveal } from "~/features/reading/solution";
@@ -8,6 +7,7 @@ import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
+import { Answer } from "./answer";
 import { Application } from "./application";
 import { prompts } from "./prompts";
 

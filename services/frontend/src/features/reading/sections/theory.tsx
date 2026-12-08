@@ -4,7 +4,7 @@ import { marginNotes } from "~/features/reading/margin";
 import { Formulas, Terms } from "~/features/reading/materials";
 import type { Reading, Study } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
-import { Empty } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { type ReadingPage, readingPages } from "./pages";
 import { ProsePage } from "./prose";
 
@@ -26,12 +26,7 @@ export function Theory({ data }: { data: Reading }) {
 
   return (
     <>
-      {!chapters.length && (
-        <Empty title="Leitura da aula">
-          <RichText value={lesson.excerpt} />
-          <p>A leitura completa desta aula ainda não está disponível.</p>
-        </Empty>
-      )}
+      {!chapters.length && <Pending excerpt={lesson.excerpt} />}
       {main.map(render)}
       <Formulas study={study} />
       {study.concept && <Concept concept={study.concept} rows={rows} />}
@@ -41,6 +36,21 @@ export function Theory({ data }: { data: Reading }) {
           <Terms pairs={study.unit.terms} />
         </Box>
       )}
+    </>
+  );
+}
+
+function Pending({ excerpt }: { excerpt?: string }) {
+  return (
+    <>
+      {excerpt && <RichText value={excerpt} />}
+      <div className="empty">
+        <span className="empty-tile" aria-hidden="true">
+          <Icon name="lesson" size={20} />
+        </span>
+        <h2>Leitura da aula</h2>
+        <p>A leitura completa desta aula ainda não está disponível.</p>
+      </div>
     </>
   );
 }

@@ -20,7 +20,7 @@
 }
 
 .st-reader .st-summary > summary > .icon:first-child {
-  color: var(--area);
+  color: var(--text-faint);
 }
 
 .st-reader .st-summary > summary > .icon:last-child {

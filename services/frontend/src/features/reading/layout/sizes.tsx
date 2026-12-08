@@ -41,11 +41,11 @@ export function Sizes({ size, setSize }: Props) {
               aria-pressed={size === index}
               onClick={() => setSize(index)}
             >
+              <Icon name="check" size={16} />
+              <span className="st-size-name">Texto {name}</span>
               <span className="st-size-sample" aria-hidden="true">
                 A
               </span>
-              Texto {name}
-              <Icon name="correct" size={16} />
             </button>
           ))}
         </fieldset>

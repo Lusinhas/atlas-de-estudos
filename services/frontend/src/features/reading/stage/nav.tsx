@@ -41,11 +41,6 @@ export function StageNav({ stages, mode, path, next, primary, change }: Props) {
           <span>Anterior</span>
         </button>
       )}
-      <span className="st-stage-dots" aria-hidden="true">
-        {stages.map((stage) => (
-          <i key={stage.key} data-current={stage.key === mode || undefined} />
-        ))}
-      </span>
       <Next next={next} primary={primary} change={change} />
     </>
   );

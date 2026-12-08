@@ -3,7 +3,6 @@ import { Box } from "~/features/reading/boxes";
 import { follow, type Mode, modeLink } from "~/features/reading/modes";
 import type { Progress } from "~/features/reading/progress";
 import type { Reader } from "~/features/reading/verification";
-import { Done } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
 
 interface Props {
@@ -70,16 +69,20 @@ export function Go({ reader, mode, anchor, children }: GoProps) {
 }
 
 function Milestone({ number, title, done, children }: MilestoneProps) {
+  const state = done ? "Concluída" : "A concluir";
+
   return (
     <li className="st-milestone" data-done={done || undefined}>
       <span className="st-index" aria-hidden="true">
-        {done ? <Icon name="correct" size={16} /> : number}
+        {done ? <Icon name="check" size={14} /> : number}
       </span>
       <span className="meta st-milestone-text">
         <strong>{title}</strong>
-        {done ? <Done /> : <span>A concluir</span>}
+        <span key={state} className="arrive">
+          {state}
+        </span>
       </span>
-      {children}
+      {!done && children}
     </li>
   );
 }

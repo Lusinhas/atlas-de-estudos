@@ -767,6 +767,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/actions/](../../services/frontend/src/features/reading/actions/)**
 
 - [application.tsx](../../services/frontend/src/features/reading/actions/application.tsx) — Apresenta a questão de prova vinculada ao fim dos exercícios numa caixa com o enunciado resumido, banca, ano, fase e número como dados rotulados e **Resolver questão** no rodapé.
+- [answer.tsx](../../services/frontend/src/features/reading/actions/answer.tsx) — Apresenta o campo da resposta de cada exercício, gravado no caderno, ou, para o visitante, o convite para entrar.
 - [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta a verificação e cada atividade de prática numa caixa com o enunciado, o campo de resposta e o raciocínio num painel expansível no fim da caixa.
 - [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe os exercícios do leitor.
 - [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.
@@ -838,9 +839,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Monta o cabeçalho da página da aula com a etiqueta da unidade quando ela acrescenta informação, o título, o subtítulo e a linha de dados separados por pontos médios.
+- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Monta o cabeçalho da página da aula com a etiqueta neutra da unidade quando ela acrescenta informação, o título, o subtítulo e a linha de dados separados por pontos médios.
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, as ferramentas de leitura e a preferência de tamanho do texto.
-- [sizes.tsx](../../services/frontend/src/features/reading/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
+- [sizes.tsx](../../services/frontend/src/features/reading/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, com a marca da escolhida no início da linha e a amostra do tamanho no fim, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
 - [tip.tsx](../../services/frontend/src/features/reading/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
 - [tools.tsx](../../services/frontend/src/features/reading/layout/tools.tsx) — Reúne no cabeçalho do painel da etapa os botões separados **Tamanho do texto** e **Baixar para ler sem rede**, cada um com dica.
 
@@ -866,10 +867,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/notes/](../../services/frontend/src/features/reading/notes/)**
 
 - [draft.ts](../../services/frontend/src/features/reading/notes/draft.ts) — Carrega e grava o rascunho da anotação ou da resposta no caderno da conta quando há sessão, guarda o texto salvo e informa o resultado.
-- [field.tsx](../../services/frontend/src/features/reading/notes/field.tsx) — Apresenta o campo da anotação ou da resposta com o aviso de falha e o botão de salvar com estado de espera.
-- [form.tsx](../../services/frontend/src/features/reading/notes/form.tsx) — Apresenta o campo da resposta de cada exercício ou, para o visitante, o convite para entrar.
-- [index.ts](../../services/frontend/src/features/reading/notes/index.ts) — Expõe o painel **Minhas anotações** e o campo de resposta dos exercícios.
-- [panel.tsx](../../services/frontend/src/features/reading/notes/panel.tsx) — Abre **Minhas anotações** pelo botão **Anotações** do painel da etapa, junto ao botão ou como folha no celular, com o campo, a dica e **Salvar anotação**; marca 1 quando há anotação salva, mostra **Entre para anotar** ao visitante e devolve o foco ao fechar.
+- [field.tsx](../../services/frontend/src/features/reading/notes/field.tsx) — Apresenta o campo da anotação ou da resposta com o aviso de falha e o botão de salvar, que troca o rótulo por **Salvando…** no mesmo lugar, sem mudar de largura.
+- [focus.ts](../../services/frontend/src/features/reading/notes/focus.ts) — Leva o foco ao campo quando o painel abre, devolve o foco ao botão quando ele fecha e mantém Tab e Shift+Tab dentro do painel aberto.
+- [index.ts](../../services/frontend/src/features/reading/notes/index.ts) — Expõe o painel **Minhas anotações**, o campo, o botão de salvar e o rascunho usados pelos exercícios.
+- [panel.tsx](../../services/frontend/src/features/reading/notes/panel.tsx) — Abre **Minhas anotações** pelo botão **Anotações** do painel da etapa, junto ao botão ou como folha no celular, com o campo, a dica e **Salvar anotação**; marca 1 quando há anotação salva e mostra **Entre para anotar** ao visitante. Em leitores estreitos, o botão mostra só o ícone, com o nome acessível e a dica.
 
 **[features/reading/pilots/](../../services/frontend/src/features/reading/pilots/)**
 
@@ -895,7 +896,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/quick/](../../services/frontend/src/features/reading/quick/)**
 
-- [gate.tsx](../../services/frontend/src/features/reading/quick/gate.tsx) — Apresenta **Liberar a Aula rápida** com os marcos da leitura e da verificação, a situação de cada um separada por ponto médio e os links **Ler a aula** e **Fazer a verificação**, que trocam de etapa sem recarregar.
+- [gate.tsx](../../services/frontend/src/features/reading/quick/gate.tsx) — Apresenta **Liberar a Aula rápida** com os marcos da leitura e da verificação, a situação de cada um separada por ponto médio e os links **Ler a aula** e **Fazer a verificação**, que trocam de etapa sem recarregar; o marco concluído troca o número por uma marca cinza e perde o link.
 - [index.ts](../../services/frontend/src/features/reading/quick/index.ts) — Expõe a Aula rápida do leitor.
 - [lesson.tsx](../../services/frontend/src/features/reading/quick/lesson.tsx) — Mostra o resumo, os conceitos e as fórmulas da Aula rápida liberada ou, sem resumo publicado, o aviso com **Rever a teoria**.
 
@@ -913,7 +914,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [method.tsx](../../services/frontend/src/features/reading/sections/method.tsx) — Renderiza o método com a introdução e os passos numerados dentro do painel da etapa.
 - [pages.ts](../../services/frontend/src/features/reading/sections/pages.ts) — Agrupa os capítulos em teoria, método e leitura complementar, na ordem usada pelo sumário.
 - [prose.tsx](../../services/frontend/src/features/reading/sections/prose.tsx) — Apresenta cada página da teoria como parte do painel, com o título de leitura, as subseções e as notas de margem.
-- [theory.tsx](../../services/frontend/src/features/reading/sections/theory.tsx) — Apresenta as páginas da teoria, as fórmulas, **O assunto em detalhes** e **Conceitos da unidade** em caixas e reúne as fontes por seção para as notas de margem.
+- [theory.tsx](../../services/frontend/src/features/reading/sections/theory.tsx) — Apresenta as páginas da teoria, as fórmulas, **O assunto em detalhes** e **Conceitos da unidade** em caixas e reúne as fontes por seção para as notas de margem; sem leitura publicada, mostra o resumo e o estado vazio padrão.
 
 **[features/reading/sequence/](../../services/frontend/src/features/reading/sequence/)**
 
@@ -932,7 +933,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/stage/](../../services/frontend/src/features/reading/stage/)**
 
 - [index.ts](../../services/frontend/src/features/reading/stage/index.ts) — Expõe o painel da etapa e o rodapé de navegação.
-- [nav.tsx](../../services/frontend/src/features/reading/stage/nav.tsx) — Monta o rodapé da etapa com **Anterior**, os pontos de posição e o único próximo passo, **Próxima etapa: <nome>** ou o destino seguinte da aula.
+- [nav.tsx](../../services/frontend/src/features/reading/stage/nav.tsx) — Monta o rodapé da etapa com **Anterior** e o único próximo passo, **Próxima etapa: <nome>** ou o destino seguinte da aula, que quebra a linha em vez de cortar o nome.
 - [panel.tsx](../../services/frontend/src/features/reading/stage/panel.tsx) — Monta o painel da etapa sobre `.sheet.reading`, com “Etapa 1 de 4 · Teoria” no cabeçalho, as ferramentas, o conteúdo que troca de etapa e o rodapé.
 
 **[features/reading/trail/](../../services/frontend/src/features/reading/trail/)**

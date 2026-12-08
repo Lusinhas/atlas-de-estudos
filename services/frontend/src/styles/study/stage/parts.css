@@ -72,10 +72,10 @@
   place-items: center;
   min-width: 30px;
   height: 30px;
-  border: 1px solid var(--area-line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
-  color: var(--area);
+  background: var(--sunken);
+  color: var(--text-soft);
   font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
 }
