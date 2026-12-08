@@ -16,7 +16,7 @@ export function Option({ choice, name, answer, result, select }: Props) {
   const key = result?.answer?.toUpperCase() === choice.letter.toUpperCase();
 
   return (
-    <label className="st-option" data-grade={grade}>
+    <label className="st-option option-box" data-grade={grade}>
       <input
         type="radio"
         name={name}

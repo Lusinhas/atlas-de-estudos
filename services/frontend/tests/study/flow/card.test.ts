@@ -43,8 +43,8 @@ test("a correção marca a escolha errada, o gabarito e a explicação na própr
   expect(html).toContain('<div class="st-qsheet" data-grade="false">');
   expect(html).toContain('<span class="visually-hidden">Questão 2 de 3, </span>');
   expect(html).toContain("Incorreta</span></legend>");
-  expect(html).toContain('<label class="st-option" data-grade="true">');
-  expect(html).toContain('<label class="st-option" data-grade="false">');
+  expect(html).toContain('<label class="st-option option-box" data-grade="true">');
+  expect(html).toContain('<label class="st-option option-box" data-grade="false">');
   expect(html).toContain('class="pr-pen" data-kind="wrong"');
   expect(html).toContain("<span>Gabarito</span>");
   expect(html).toContain(
@@ -57,7 +57,7 @@ test("a correção marca a escolha errada, o gabarito e a explicação na própr
 test("uma tentativa sem sucesso não revela o gabarito das outras alternativas", () => {
   const html = card("B", { id: "2", correct: false });
 
-  expect(html).toContain('<label class="st-option" data-grade="false">');
+  expect(html).toContain('<label class="st-option option-box" data-grade="false">');
   expect(html).not.toContain('data-grade="true"');
   expect(html).not.toContain("Gabarito");
 });
