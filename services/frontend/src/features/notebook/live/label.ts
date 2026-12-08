@@ -3,17 +3,14 @@ import type { Status } from "~/features/notebook/sync";
 export interface Shown {
   icon: string;
   label: string;
-  short?: string;
   attention: boolean;
 }
 
 const offline = "Sem conexão — as mudanças serão enviadas depois";
-const calm = { short: "Sincronizado", attention: false };
 
 const connecting: Shown = {
   icon: "sync",
   label: "Conectando ao caderno da sua conta",
-  short: "Conectando",
   attention: false,
 };
 
@@ -35,7 +32,7 @@ export function describe(status: Status): Shown {
   }
 
   if (status.live) {
-    return { icon: "success", label: "Sincronizado em tempo real", ...calm };
+    return { icon: "success", label: "Sincronizado em tempo real", attention: false };
   }
 
   if (status.slow) {
@@ -52,7 +49,7 @@ function settled({ phase, lastSyncAt }: Status): Shown {
 
   const label = `Sincronizado com sua conta${time(lastSyncAt)}`;
 
-  return { icon: "success", label, ...calm };
+  return { icon: "success", label, attention: false };
 }
 
 function time(value?: string) {

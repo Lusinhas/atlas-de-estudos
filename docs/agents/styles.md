@@ -174,7 +174,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a entrada do visitante, a oferta de importação e o estado da sincronização.
 - [guest.css](../../services/frontend/src/styles/notebook/account/guest.css) — Põe o convite Entre para usar seu caderno ao lado da folha pautada e a empilha no celular.
 - [offer.css](../../services/frontend/src/styles/notebook/account/offer.css) — Desenha a oferta de adicionar as anotações do aparelho, a versão discreta depois de Agora não e a entrada e a saída animadas.
-- [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Deixa o estado da sincronização discreto no fim da faixa das abas, com ícone e rótulo curto numa largura reservada, só o ícone no celular, e destaca o texto dos estados que pedem atenção.
+- [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Desenha o aviso da sincronização que pede atenção e o estado com ícone na página Sincronização.
 
 ### [notebook/base/](../../services/frontend/src/styles/notebook/base/)
 
@@ -206,11 +206,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/layout/](../../services/frontend/src/styles/notebook/layout/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura, as caixas, as abas e os contadores.
+- [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura e as caixas.
 - [box.css](../../services/frontend/src/styles/notebook/layout/box.css) — Recorta as caixas do caderno, separa as linhas por 1 px e define as linhas de espera, notas e avisos.
-- [count.css](../../services/frontend/src/styles/notebook/layout/count.css) — Desenha os contadores das abas como etiquetas neutras, com um ponto discreto nas revisões e nos erros, revela os números ao chegarem e transforma as abas numa grade 2 x 2 no celular.
-- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara as pautas neutras e a cor da caneta, aproxima o cabeçalho das abas e põe Nova anotação ao lado do título entre 481 e 720 px.
-- [tabs.css](../../services/frontend/src/styles/notebook/layout/tabs.css) — Alinha as abas e o estado da sincronização numa faixa, com ícones neutros, altura uniforme e a aba aberta na seleção cinza compartilhada.
+- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara as pautas neutras e a cor da caneta, afasta o aviso da sincronização das caixas e estende a ação principal no celular.
 
 ### [notebook/marks/](../../services/frontend/src/styles/notebook/marks/)
 

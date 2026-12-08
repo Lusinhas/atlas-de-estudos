@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
+import { SyncNotice } from "~/features/notebook/live/status";
 import { PageHeader } from "~/ui/elements";
 import { Crumb } from "~/ui/page";
+import { SettingsPage } from "~/ui/settings";
 import { pages } from "./pages";
-import { Tabs } from "./tabs";
 
 type Props = {
   path: string;
@@ -12,26 +13,22 @@ type Props = {
 };
 
 export function Frame({ path, actions, guest = false, children }: Props) {
+  const { title, description } = pages[path];
+
+  if (guest) {
+    return (
+      <>
+        <Crumb trail={[{ label: title }]} />
+        <PageHeader area="notebook" title={title} actions={actions} />
+        <div className="nb-main">{children}</div>
+      </>
+    );
+  }
+
   return (
-    <>
-      <Head path={path} actions={actions} guest={guest} />
-      {!guest && <Tabs path={path} />}
+    <SettingsPage title={title} description={description} actions={actions}>
+      <SyncNotice />
       <div className="nb-main">{children}</div>
-    </>
-  );
-}
-
-type HeadProps = { path: string; actions?: ReactNode; guest: boolean };
-
-function Head({ path, actions, guest }: HeadProps) {
-  const { title, meta } = pages[path];
-  const trail =
-    path === "/caderno" || guest ? [] : [{ label: "Meu caderno", href: "/caderno" }];
-
-  return (
-    <>
-      <Crumb trail={[...trail, { label: title }]} />
-      <PageHeader area="notebook" title={title} meta={meta} actions={actions} />
-    </>
+    </SettingsPage>
   );
 }

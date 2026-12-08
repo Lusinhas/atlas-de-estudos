@@ -2,6 +2,7 @@ import { Calendar } from "~/features/notebook/calendar";
 import { pages } from "~/features/notebook/layout";
 import { Book } from "~/features/notebook/overview";
 import { Errors } from "~/features/notebook/review";
+import { Device } from "~/features/notebook/settings";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { type Choice, Offline, readCatalog } from "~/features/offline/library";
 import { Reader } from "~/features/offline/reader";
@@ -38,8 +39,10 @@ export function Page({ url: input, data }: { url: string | URL; data: unknown })
     return <Reader key={url.search} id={url.searchParams.get("aula") ?? ""} />;
   }
 
+  const guest = accessOf(state).session === "none";
+
   return (
-    <div className="wrap page notebook" data-area="notebook">
+    <div className={guest ? "wrap page notebook" : "notebook"} data-area="notebook">
       <Screen url={url} data={state} />
     </div>
   );
@@ -78,6 +81,8 @@ function Notebook({ url }: { url: URL }) {
       return <Errors />;
     case "/caderno/revisao":
       return <Calendar />;
+    case "/caderno/sincronizacao":
+      return <Device />;
     default:
       return <Book manual={url.searchParams.get("fila") === "revisao"} />;
   }

@@ -179,23 +179,27 @@ Verificação direcionada. Cubra a separação entre contas, a entrada do visita
 - [Oferta de importação](../../tests/suites/features/notebook/account/imports.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)
-- [Abas e linhas com link](../../tests/suites/features/notebook/layout/tabs.spec.ts)
+- [Menu de configurações, sincronização e linhas com link](../../tests/suites/features/notebook/layout/menu.spec.ts)
+- [Exclusão do caderno](../../services/frontend/tests/notebook/local/erase.test.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
 
 ## Leitura sem rede
 
-A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prepara o pacote antes de ficar sem conexão, e o navegador grava a versão disponível no aparelho. A preparação reúne a aula, as atividades elegíveis e os recursos que o leitor precisa abrir. O Service Worker atende o caminho de leitura sem rede, e o leitor consulta o conjunto local. Sem conjunto preparado, a leitura depende do catálogo e da conexão. Os exemplos resolvidos usam as janelas do leitor de aulas, e a folha do leitor sem rede acrescenta o tamanho de leitura e a resolução expansível que o leitor online aplica à própria página.
+A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prepara o pacote antes de ficar sem conexão, e o navegador grava a versão disponível no aparelho. A preparação reúne a aula, as atividades elegíveis e os recursos que o leitor precisa abrir. O Service Worker atende o caminho de leitura sem rede, e o leitor consulta o conjunto local. Sem conjunto preparado, a leitura depende do catálogo e da conexão. O leitor guardado nunca traz dados de conta: a sessão vem da API ou, sem rede, da última conta confirmada no aparelho, e a saída ou a troca de conta apaga o leitor, seus caches e as aulas baixadas pela conta anterior. Os exemplos resolvidos usam as janelas do leitor de aulas, e a folha do leitor sem rede acrescenta o tamanho de leitura e a resolução expansível que o leitor online aplica à própria página.
 
 - [Biblioteca de downloads](../../services/frontend/src/features/offline/library/)
 - [Preparação de conjuntos para download](../../services/frontend/src/features/offline/download/)
 - [Armazenamento local dos conjuntos offline](../../services/frontend/src/features/offline/storage/)
 - [Leitor offline](../../services/frontend/src/features/offline/reader/)
+- [Dono das leituras do aparelho](../../services/frontend/src/features/notebook/owner/)
 - [Exemplos no leitor sem rede](../../services/frontend/src/styles/notebook/reader/examples.css)
 - [Pacotes na API](../../services/backend/src/features/notebook/public/packages.rs)
 
 Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Abra também os exemplos de um conjunto salvo e confira a janela e a resolução. Os testes menores cobrem política de origem e pacotes anteriores.
 
 - [Jornada offline](../../tests/suites/features/notebook/offline/reader.spec.ts)
+- [Privacidade entre contas sem rede](../../tests/suites/features/notebook/offline/privacy.spec.ts)
+- [Dono e limpeza das leituras](../../services/frontend/tests/notebook/offline/owner.test.ts)
 - [Política do Service Worker](../../services/frontend/tests/notebook/offline/policy.test.ts)
 - [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
 

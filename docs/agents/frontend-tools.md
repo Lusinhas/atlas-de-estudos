@@ -112,6 +112,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/notebook/local/](../../services/frontend/tests/notebook/local/)
 
+- [erase.test.ts](../../services/frontend/tests/notebook/local/erase.test.ts) — Confere que apagar o caderno limpa a cópia do aparelho e o ponto de sincronização e pede a exclusão à API.
 - [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica que cada conta abre o próprio caderno, que sem conta nada é gravado, que a página que ficou com outra conta não lê nem grava no caderno dela e que o progresso e as respostas são lidos pelo índice.
 
 #### [tests/notebook/offline/](../../services/frontend/tests/notebook/offline/)
@@ -126,7 +127,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a remoção sem conteúdo, a leitura por cursor e a recusa sem sessão.
 - [imports.test.ts](../../services/frontend/tests/notebook/sync/imports.test.ts) — Oferece as anotações de antes da entrada, adia, adiciona sem apagar a origem, esquece o cofre local e não repete a oferta para outra conta.
 - [merge.test.ts](../../services/frontend/tests/notebook/sync/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
-- [status.test.ts](../../services/frontend/tests/notebook/sync/status.test.ts) — Confere o texto discreto de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
+- [status.test.ts](../../services/frontend/tests/notebook/sync/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
 
 ### [tests/practice/](../../services/frontend/tests/practice/)
 

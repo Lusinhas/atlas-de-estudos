@@ -1,49 +1,31 @@
-import type { Summary } from "~/features/notebook/local";
-
 export interface Opening {
   title: string;
-  label: string;
-  icon: string;
-  meta: string[];
-  count?: keyof Summary;
+  description?: string;
 }
 
 export const pages: Record<string, Opening> = {
   "/caderno": {
     title: "Meu caderno",
-    label: "Registros",
-    icon: "notebook",
-    meta: [],
-    count: "records",
+    description: "Anotações, respostas, aulas concluídas e rascunhos da sua conta.",
   },
 
   "/caderno/revisao": {
     title: "Revisão espaçada",
-    label: "Revisão espaçada",
-    icon: "calendar",
-    meta: ["Retomadas em 2, 7 e 14 dias"],
-    count: "due",
+    description: "Retomadas das questões em 2, 7 e 14 dias.",
   },
 
   "/caderno/erros": {
     title: "Caderno de erros",
-    label: "Caderno de erros",
-    icon: "flag",
-    meta: ["Causas e próxima prática"],
-    count: "mistakes",
+    description: "As questões erradas com a causa de cada erro e a próxima prática.",
   },
 
   "/caderno/sem-rede": {
     title: "Estudar sem rede",
-    label: "Estudar sem rede",
-    icon: "download",
-    meta: ["Uma aula, cinco questões e as resoluções no aparelho"],
+    description: "Uma aula, cinco questões e as resoluções guardadas neste aparelho.",
+  },
+
+  "/caderno/sincronizacao": {
+    title: "Sincronização",
+    description: "Como o caderno da sua conta chega a este aparelho.",
   },
 };
-
-export const order = [
-  "/caderno",
-  "/caderno/revisao",
-  "/caderno/erros",
-  "/caderno/sem-rede",
-];

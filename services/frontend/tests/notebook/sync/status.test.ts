@@ -20,11 +20,10 @@ afterEach(() => {
   jest.useRealTimers();
 });
 
-test("o estado discreto só ganha texto quando pede atenção", () => {
+test("o estado só pede atenção sem conexão, com o caderno cheio ou na troca demorada", () => {
   expect(describe({ phase: "synced", live: true })).toEqual({
     icon: "success",
     label: "Sincronizado em tempo real",
-    short: "Sincronizado",
     attention: false,
   });
   expect(describe({ phase: "offline", live: true })).toMatchObject({
@@ -36,7 +35,7 @@ test("o estado discreto só ganha texto quando pede atenção", () => {
     attention: true,
   });
   expect(describe({ phase: "waiting", live: false })).toMatchObject({
-    short: "Conectando",
+    label: "Conectando ao caderno da sua conta",
     attention: false,
   });
   expect(describe({ phase: "syncing", live: false })).toMatchObject({

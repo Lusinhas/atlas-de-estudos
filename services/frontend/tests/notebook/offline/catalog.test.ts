@@ -14,12 +14,14 @@ test("preserva a biblioteca do aparelho quando o catálogo está indisponível",
   expect(page).toContain("Não foi possível consultar o catálogo de conjuntos.");
 });
 
-test("quem entrou encontra a biblioteca sem rede nas abas do caderno", () => {
+test("quem entrou encontra a biblioteca sem rede na página de configurações", () => {
   const [visitor, student] = [true, false].map((guest) =>
     renderToStaticMarkup(createElement(Offline, { initial: [], guest })),
   );
 
-  expect(visitor).not.toContain("Ferramentas do caderno");
-  expect(student).toContain('aria-label="Ferramentas do caderno"');
-  expect(student).toContain('href="/caderno/sem-rede" aria-current="page"');
+  expect(visitor).toContain('class="masthead"');
+  expect(visitor).not.toContain("settings-page");
+  expect(student).toContain('class="wrap page settings-page"');
+  expect(student).toContain("<h1>Estudar sem rede</h1>");
+  expect(student).not.toContain("Ferramentas do caderno");
 });

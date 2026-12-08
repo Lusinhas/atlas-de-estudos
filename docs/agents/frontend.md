@@ -85,7 +85,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/application/routing/index.ts) — Reúne a seleção de rotas, o contrato de dados da página e a geração do título.
 - [pages.ts](../../services/frontend/src/application/routing/pages.ts) — Associa cada domínio ao carregador e componente que atendem o caminho solicitado.
 - [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página, com o nome de quem entrou para a linha da conta, e calcula o título do documento para uma rota.
-- [settings.ts](../../services/frontend/src/application/routing/settings.ts) — Registra, por prefixo de endereço, os menus de configurações que trocam as seções do menu lateral, como os de **Minha conta** e da área editorial.
+- [settings.ts](../../services/frontend/src/application/routing/settings.ts) — Registra, por prefixo de endereço, os menus de configurações que trocam as seções do menu lateral, como o do caderno em `/caderno`, o de **Minha conta** e o da área editorial.
 - [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção e define a ordem das folhas de estilo e quais delas cada seção carrega. Também identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
 
 **[application/server/](../../services/frontend/src/application/server/)**
@@ -444,18 +444,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/layout/](../../services/frontend/src/features/notebook/layout/)**
 
 - [box.tsx](../../services/frontend/src/features/notebook/layout/box.tsx) — Monta a caixa `.sheet` do caderno com o título focável e a área de metadados.
-- [frame.tsx](../../services/frontend/src/features/notebook/layout/frame.tsx) — Compõe o caminho, o cabeçalho com os metadados e a ação principal, as abas e a coluna de conteúdo.
-- [index.ts](../../services/frontend/src/features/notebook/layout/index.ts) — Expõe a caixa, a moldura, as abas e as aberturas das rotas.
-- [pages.ts](../../services/frontend/src/features/notebook/layout/pages.ts) — Define o título, o rótulo da aba, o ícone, os metadados e o contador de cada rota do caderno.
-- [tabs.tsx](../../services/frontend/src/features/notebook/layout/tabs.tsx) — Lista as ferramentas do caderno em abas de índice com a marca deslizante e os contadores de registros, revisões para hoje e erros, com o estado da sincronização no fim da faixa.
+- [frame.tsx](../../services/frontend/src/features/notebook/layout/frame.tsx) — Monta cada página do caderno com conta em `SettingsPage`, com o título, a descrição, a ação principal e o aviso da sincronização que pede atenção, e a de quem visita com o cabeçalho de página.
+- [index.ts](../../services/frontend/src/features/notebook/layout/index.ts) — Expõe a caixa, a moldura, o menu e as aberturas das rotas.
+- [menu.ts](../../services/frontend/src/features/notebook/layout/menu.ts) — Define o menu de configurações do caderno, com **Meu caderno**, **Revisão espaçada**, **Caderno de erros**, **Estudar sem rede**, **Sincronização** e **Apagar meu caderno**, só para quem entrou.
+- [pages.ts](../../services/frontend/src/features/notebook/layout/pages.ts) — Define o título e a descrição de cada rota do caderno.
 
 **[features/notebook/live/](../../services/frontend/src/features/notebook/live/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/live/index.ts) — Liga a sincronização ao abrir o caderno da conta, agenda o envio depois das gravações e alterna socket, consulta a cada 10 s, rede e visibilidade.
-- [label.ts](../../services/frontend/src/features/notebook/live/label.ts) — Traduz a fase da sincronização em ícone, rótulo curto e texto completo e marca os estados que pedem atenção.
+- [label.ts](../../services/frontend/src/features/notebook/live/label.ts) — Traduz a fase da sincronização em ícone e texto e marca os estados que pedem atenção.
 - [schedule.ts](../../services/frontend/src/features/notebook/live/schedule.ts) — Executa uma troca por vez com trava entre abas, traduz as falhas em estados e avisa as telas quando algo chegou.
 - [socket.ts](../../services/frontend/src/features/notebook/live/socket.ts) — Mantém o WebSocket de `/api/notebook/live` com o id do cliente, batimento, espera exponencial com variação e parada ao fim da sessão.
-- [status.tsx](../../services/frontend/src/features/notebook/live/status.tsx) — Mostra o estado discreto da sincronização no fim das abas, com o texto na dica enquanto está em dia e por extenso quando pede atenção ou a troca demora.
+- [status.tsx](../../services/frontend/src/features/notebook/live/status.tsx) — Mostra o aviso da sincronização só quando ela pede atenção e o estado completo na página Sincronização.
 
 **[features/notebook/local/](../../services/frontend/src/features/notebook/local/)**
 
@@ -509,7 +509,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante Entre para usar seu caderno, com Entrar e Criar conta voltando à mesma página e a folha pautada do que o caderno guarda.
 - [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
 - [notices.tsx](../../services/frontend/src/features/notebook/screens/notices.tsx) — Mostra no caderno o aviso de que a sincronização acontece pela conta quando a pessoa chega do endereço antigo /sincronizar.
-- [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela de cada rota entre visitante, conta e leitura sem rede, com a biblioteca offline nas abas do caderno para quem entrou.
+- [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela de cada rota entre visitante, conta, leitura sem rede e sincronização, com a coluna de configurações para quem entrou.
+
+**[features/notebook/settings/](../../services/frontend/src/features/notebook/settings/)**
+
+- [erase.ts](../../services/frontend/src/features/notebook/settings/erase.ts) — Apaga a cópia do aparelho e o ponto de sincronização e pede à API a exclusão do caderno da conta.
+- [index.ts](../../services/frontend/src/features/notebook/settings/index.ts) — Expõe a página Sincronização e a exclusão do caderno.
+- [page.tsx](../../services/frontend/src/features/notebook/settings/page.tsx) — Mostra o estado da sincronização com **Sincronizar agora** e **Apagar meu caderno** com confirmação em linhas de configuração.
 
 **[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
 
@@ -1277,7 +1283,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
 - [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação e a ordem das páginas.
-- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), as ferramentas do caderno, os atalhos pessoais, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço. Também encontra a seção aberta a partir do endereço.
+- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), a entrada única Meu caderno, os atalhos pessoais, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço. Também encontra a seção aberta a partir do endereço.
 - [travel.ts](../../services/frontend/src/ui/header/order/travel.ts) — Ordena as seções e os atalhos para a direção da chegada das páginas, reconhece as páginas de seção e devolve a seção de um endereço para o caminho das páginas de erro.
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
@@ -1289,7 +1295,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/header/side/](../../services/frontend/src/ui/header/side/)**
 
 - [index.ts](../../services/frontend/src/ui/header/side/index.ts) — Expõe o menu lateral, a linha da conta e o tipo de quem está vendo a página.
-- [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções e o grupo **Seu caderno**, ou o menu de configurações da página) e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
+- [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções e a entrada **Meu caderno**, ou o menu de configurações da página, como o do caderno) e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
 - [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e oferece o link de seção reutilizado pelo grupo **Seu caderno**.
 - [account.tsx](../../services/frontend/src/ui/header/side/account.tsx) — Mostra a conta no pé do menu, como no Replit: avatar com a inicial, nome com reticências e a engrenagem das configurações. A linha abre para cima o menu da conta com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, resta o avatar.
 - [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece no pé do menu, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto; reúne ainda o avatar e o link de menu usados pela conta.

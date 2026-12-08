@@ -12,18 +12,16 @@
   min-width: 0;
 }
 
-.notebook > .masthead:has(+ .nb-tabs) {
+.notebook .settings-page > .nb-sync {
   margin-bottom: var(--gap-box);
 }
 
-@media (min-width: 481px) and (max-width: 720px) {
-  .notebook > .masthead:has(.nb-write) {
-    grid-template-columns: minmax(0, 1fr) auto;
+@media (max-width: 720px) {
+  .notebook .settings-head-actions {
+    flex: 1 1 100%;
   }
 
-  .notebook > .masthead:has(.nb-write) > .masthead-actions > .nb-write {
-    flex: none;
-    min-height: 2.5rem;
-    padding-inline: var(--space-3);
+  .notebook .settings-head-actions > .button {
+    flex: 1 1 auto;
   }
 }
