@@ -41,9 +41,7 @@
   border: 1px solid var(--info-line);
   border-radius: var(--radius-m);
   background: var(--info-surface);
-  box-shadow:
-    inset 3px 0 0 var(--info),
-    var(--depth-key);
+  box-shadow: var(--depth-key);
   color: var(--text);
   font-size: var(--size-small);
   line-height: 1.5;
@@ -57,9 +55,7 @@
 .notice.success {
   border-color: var(--success-line);
   background: var(--success-surface);
-  box-shadow:
-    inset 3px 0 0 var(--success),
-    var(--depth-key);
+  box-shadow: var(--depth-key);
 }
 
 .notice.success > .icon {
@@ -69,9 +65,7 @@
 .notice.warning {
   border-color: var(--warning-line);
   background: var(--warning-surface);
-  box-shadow:
-    inset 3px 0 0 var(--warning),
-    var(--depth-key);
+  box-shadow: var(--depth-key);
 }
 
 .notice.warning > .icon {
@@ -81,9 +75,7 @@
 .notice.danger {
   border-color: var(--danger-line);
   background: var(--danger-surface);
-  box-shadow:
-    inset 3px 0 0 var(--danger),
-    var(--depth-key);
+  box-shadow: var(--depth-key);
 }
 
 .notice.danger > .icon {

@@ -32,7 +32,8 @@
 }
 
 @container side (width < 120px) {
-  .side-inner {
+  .side-inner,
+  .side-scroll {
     overflow: visible;
   }
 
@@ -55,20 +56,8 @@
     display: none;
   }
 
-  .side-tools > .menu-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-
-  .side-tools .menu-item {
-    justify-content: center;
-    padding-inline: 0;
-  }
-
-  .side-tools .menu-item > :not(.icon) {
+  .side-tools > .menu-label,
+  .settings-group > .menu-label {
     position: absolute;
     width: 1px;
     height: 1px;

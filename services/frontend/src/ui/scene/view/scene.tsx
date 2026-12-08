@@ -17,14 +17,14 @@ export function Scene(props: SceneProps) {
   const width = props.width ?? props.size ?? 240;
   const height = props.height ?? props.size ?? width;
   const settings = resolve(props.model, props);
-  const { model, preset, still, orbit, floor, grain } = settings;
+  const { model, preset, still, orbit, floor } = settings;
 
   useEffect(() => {
     const element = frame.current;
-    const chosen = { model, preset, still, orbit, floor, grain };
+    const chosen = { model, preset, still, orbit, floor };
 
     return element ? watch(element, chosen) : undefined;
-  }, [model, preset, still, orbit, floor, grain]);
+  }, [model, preset, still, orbit, floor]);
 
   return (
     <div
@@ -34,11 +34,7 @@ export function Scene(props: SceneProps) {
       {...naming(props.label)}
       {...marks(settings)}
     >
-      <canvas
-        key={`${model}:${still}`}
-        width={pixels(width, grain)}
-        height={pixels(height, grain)}
-      />
+      <canvas key={`${model}:${still}`} width={pixels(width)} height={pixels(height)} />
     </div>
   );
 }
@@ -53,6 +49,6 @@ function dimensions(width: number, height: number) {
   return { "--scene-size": `${width}px`, "--scene-ratio": ratio } as CSSProperties;
 }
 
-function pixels(length: number, grain: number) {
-  return Math.max(1, Math.round(length / grain));
+function pixels(length: number) {
+  return Math.max(1, Math.round(length));
 }

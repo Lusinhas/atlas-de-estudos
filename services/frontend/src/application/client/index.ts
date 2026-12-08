@@ -1,7 +1,7 @@
 import { createElement } from "react";
 import { hydrateRoot } from "react-dom/client";
 import type { Snapshot } from "~/application/routing";
-import { isListing } from "~/application/routing/catalog";
+import { isListing } from "~/application/routing/section";
 import { watchAccess } from "~/features/identity/access";
 import { watchAppearance } from "~/ui/appearance";
 import { hydrateListing } from "~/ui/catalog";
