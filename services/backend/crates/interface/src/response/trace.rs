@@ -15,3 +15,9 @@ impl RequestId {
         &self.0
     }
 }
+
+impl From<&str> for RequestId {
+    fn from(value: &str) -> Self {
+        Self(value.to_owned())
+    }
+}
