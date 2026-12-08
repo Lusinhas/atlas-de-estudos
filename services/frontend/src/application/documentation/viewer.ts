@@ -27,6 +27,7 @@ SwaggerUIBundle({
   deepLinking: true,
   filter: true,
   docExpansion: "none",
+  syntaxHighlight: false,
   validatorUrl: "none",
   queryConfigEnabled: false,
   persistAuthorization: false,
