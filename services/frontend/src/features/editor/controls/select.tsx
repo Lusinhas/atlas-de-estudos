@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { alternatives, display } from "~/features/editor/fields/blocks";
+import { display } from "~/features/editor/fields/blocks";
 import { type FieldName, fieldSpan } from "~/features/editor/fields/schema";
 import type { Row } from "~/features/editor/session/state";
 import { roles, type StudentRole } from "~/features/identity/session";
@@ -43,7 +43,6 @@ export function Select(props: SelectProps) {
 export function selectOptions(
   name: FieldName,
   value: unknown,
-  choices: unknown,
   options: Row[] = [],
 ): Entry[] | undefined {
   switch (name) {
@@ -57,11 +56,6 @@ export function selectOptions(
         ["", "Manter formato padrão"],
         ["objetiva", "Objetiva"],
         ["discursiva", "Discursiva"],
-      ];
-    case "answer":
-      return [
-        ["", "Sem gabarito"],
-        ...Array.from(alternatives(choices).keys(), (key): Entry => [key, key]),
       ];
     case "area":
       return [["", "Escolha uma categoria"], ...entries(options, "slug", "name")];

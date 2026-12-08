@@ -1,14 +1,14 @@
 import { useId, useRef } from "react";
+import { closeModal } from "~/features/identity/controls";
+import { Icon } from "~/ui/elements";
 
-export function Remove({
-  pending,
-  described,
-  confirm,
-}: {
+interface RemoveProps {
   pending: boolean;
   described?: string;
   confirm: () => void;
-}) {
+}
+
+export function Remove({ pending, described, confirm }: RemoveProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const cancel = useRef<HTMLButtonElement>(null);
   const id = useId();
@@ -19,7 +19,7 @@ export function Remove({
   }
 
   function accept() {
-    dialog.current?.close();
+    closeModal(dialog.current);
     confirm();
   }
 
@@ -33,6 +33,7 @@ export function Remove({
         aria-describedby={described}
         onClick={open}
       >
+        <Icon name="trash" size={16} />
         Excluir registro
       </button>
       <dialog
@@ -40,17 +41,21 @@ export function Remove({
         className="editor-remove"
         aria-labelledby={id}
         aria-describedby={`${id}-detail`}
+        onCancel={(event) => {
+          event.preventDefault();
+          closeModal(dialog.current);
+        }}
       >
         <h2 id={id}>Excluir este registro?</h2>
         <p id={`${id}-detail`}>
           O registro sai do acervo agora. Esta ação não pode ser desfeita.
         </p>
-        <div className="actions">
+        <div className="dialog-actions">
           <button
             ref={cancel}
             className="button"
             type="button"
-            onClick={() => dialog.current?.close()}
+            onClick={() => closeModal(dialog.current)}
           >
             Cancelar
           </button>

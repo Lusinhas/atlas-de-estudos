@@ -5,7 +5,7 @@ import { Fields, locate } from "~/features/editor/detail";
 import { fieldSets, Input, values } from "~/features/editor/fields";
 import { missingImage } from "~/features/editor/icons";
 import { collections } from "~/features/editor/navigation";
-import { recordDisplay } from "~/features/editor/records";
+import { columns, recordDisplay, rowActions } from "~/features/editor/records";
 import { type EditorState, resources } from "~/features/editor/session";
 
 const categories = [
@@ -109,7 +109,7 @@ test("sem categorias cadastradas, a disciplina explica onde criar a primeira", (
   expect(html).toContain(
     "Nenhuma categoria cadastrada. Crie uma em Categorias antes da disciplina.",
   );
-  expect(html).toContain("<legend>Ícone</legend>");
+  expect(html).toContain(">Ícone</legend>");
 });
 
 test("o erro de um campo fica ao lado dele e marca o controle como inválido", () => {
@@ -185,10 +185,49 @@ test("as listagens mostram contagens, categoria e disciplina", () => {
     lessonCount: 0,
   });
 
-  expect(area.meta).toEqual(["natureza", "Frasco de laboratório"]);
-  expect(area.tags?.map((tag) => tag.label)).toEqual(["2 disciplinas", "1 assunto"]);
-  expect(course.meta).toEqual(["Ciências da Natureza", "quimica", "Sem ícone"]);
-  expect(course.tags?.map((tag) => tag.label)).toEqual(["1 etapa"]);
-  expect(stage.meta).toEqual(["Química", "misturas"]);
-  expect(stage.tags?.map((tag) => tag.label)).toEqual(["0 aulas"]);
+  const cells = (section: string, item: Record<string, unknown>) =>
+    columns(section).cells.map((cell) => [cell.label, cell.value(item, "/admin/x")]);
+
+  expect(area).toEqual({ title: "Ciências da Natureza", detail: "natureza" });
+  expect(course).toEqual({ title: "Química", detail: "quimica" });
+  expect(stage).toEqual({ title: "Misturas", detail: "misturas" });
+  expect(
+    cells("categorias", { name: "Natureza", iconPreset: "flask", courseCount: 2 }),
+  ).toEqual([
+    ["Ícone", "Frasco de laboratório"],
+    [
+      "Disciplinas",
+      { text: "2", href: "/admin/x#disciplinas", label: "Ver disciplinas de Natureza" },
+    ],
+    ["Assuntos", ""],
+  ]);
+  expect(
+    cells("disciplinas", { title: "Química", areaName: "Natureza", moduleCount: 1 }),
+  ).toEqual([
+    ["Categoria", "Natureza"],
+    ["Ícone", "Sem ícone"],
+    ["Etapas", { text: "1", href: "/admin/x#etapas", label: "Ver etapas de Química" }],
+  ]);
+  expect(cells("etapas", { courseTitle: "Química", lessonCount: 0 })).toEqual([
+    ["Disciplina", "Química"],
+    ["Aulas", "0"],
+  ]);
+});
+
+test("as linhas de categoria e disciplina criam o filho com o vínculo preenchido", () => {
+  expect(rowActions("categorias", { slug: "natureza", name: "Natureza" })).toEqual([
+    {
+      text: "Nova disciplina",
+      href: "/admin/disciplinas/novo?categoria=natureza",
+      label: "Nova disciplina em Natureza",
+    },
+  ]);
+  expect(rowActions("disciplinas", { id: "d1", title: "Química" })).toEqual([
+    {
+      text: "Nova etapa",
+      href: "/admin/etapas/novo?disciplina=d1",
+      label: "Nova etapa em Química",
+    },
+  ]);
+  expect(rowActions("aulas", { id: "a1" })).toEqual([]);
 });

@@ -1,7 +1,14 @@
 import type { ReactNode } from "react";
+import { Count } from "~/features/editor/history/list";
 import { Pages, Search } from "~/features/editor/navigation";
 import type { EditorState } from "~/features/editor/session";
-import { Rows } from "./rows";
+import { ContentSection } from "~/features/identity/settings";
+import { Records } from "./table";
+
+const plural: Record<string, string> = {
+  instituicoes: "Instituições cadastradas",
+  arquivos: "Arquivos do acervo",
+};
 
 export function Catalog({
   state,
@@ -13,40 +20,33 @@ export function Catalog({
   const path = `/admin/${state.section}`;
   const term = state.term ?? "";
   const institution = state.section === "instituicoes";
-  const total = state.total ?? 0;
   const items = state.items ?? [];
   const link = (page: number) =>
     `${path}?${new URLSearchParams({ busca: term, pagina: String(page) })}`;
 
   return (
-    <div className="editor-catalog">
-      {!institution && (
-        <Search
-          action={path}
-          term={term}
-          label="Procurar registro"
-          placeholder="Pesquisar por título ou identificador"
-          submit="Pesquisar registros"
-        />
-      )}
-      <section className="board" aria-labelledby="editor-records-heading">
-        <header className="board-head">
-          <h2 id="editor-records-heading">
-            {institution ? "Instituições cadastradas" : "Registros do acervo"}
-          </h2>
-          <p className="editor-count" role="status">
-            {total} {total === 1 ? "registro" : "registros"}
-          </p>
-        </header>
-        {children}
+    <>
+      {children}
+      <ContentSection
+        title={plural[state.section] ?? "Registros do acervo"}
+        aside={<Count total={state.total ?? 0} />}
+      >
+        {!institution && (
+          <Search
+            action={path}
+            term={term}
+            label="Procurar registro"
+            placeholder="Pesquisar por título ou identificador"
+          />
+        )}
         {items.length ? (
-          <Rows
+          <Records
             section={state.section}
             items={items}
             label={institution ? "Instituições" : "Registros editoriais"}
           />
         ) : (
-          <Nothing institution={institution} term={term} path={path} />
+          <Nothing institution={institution} term={term} />
         )}
         <Pages
           page={state.page ?? 1}
@@ -54,22 +54,14 @@ export function Catalog({
           label="Páginas de registros"
           link={link}
         />
-      </section>
-    </div>
+      </ContentSection>
+    </>
   );
 }
 
-function Nothing({
-  institution,
-  term,
-  path,
-}: {
-  institution: boolean;
-  term: string;
-  path: string;
-}) {
+function Nothing({ institution, term }: { institution: boolean; term: string }) {
   return (
-    <div className="empty editor-empty">
+    <div className="editor-empty">
       <p>
         <strong>
           {institution
@@ -82,11 +74,6 @@ function Nothing({
           ? `Nada corresponde a “${term}”. Revise o termo ou limpe a busca.`
           : "Cadastre o primeiro registro para começar esta coleção."}
       </p>
-      {term && (
-        <a className="button small" href={path}>
-          Limpar busca
-        </a>
-      )}
     </div>
   );
 }

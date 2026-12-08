@@ -1,3 +1,2 @@
-export { Login } from "./login";
-export { EditorAccount } from "./menu";
+export { Login, StaffPanel } from "./login";
 export { Account } from "./password";

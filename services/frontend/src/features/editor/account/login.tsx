@@ -1,47 +1,51 @@
-import { Field } from "~/features/editor/controls";
 import { request } from "~/features/editor/session";
-import { Action, Secret } from "~/features/identity/controls";
-import { PageHeader } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
+import { Action, Field, Secret } from "~/features/identity/controls";
+import { IdentityPanel } from "~/features/identity/layout/status";
 
 export function Login() {
+  return <StaffPanel done={() => location.reload()} />;
+}
+
+export function StaffPanel({ done }: { done: () => void }) {
   return (
-    <div className="wrap page">
-      <Crumb trail={[{ label: "Acesso da equipe" }]} />
-      <PageHeader
-        eyebrow="Área restrita"
-        title="Acesso da equipe"
-        description="Entre para revisar e publicar o material da plataforma."
-        image="/art/sections/home-faq.png"
-      />
-      <section className="board editor-login-board" aria-labelledby="team-heading">
-        <header className="board-head">
-          <h2 id="team-heading">Credenciais da equipe</h2>
-          <p>Usuário e senha</p>
-        </header>
-        <Action label="Entrar na administração" perform={signIn}>
-          <Field
-            label="Usuário"
-            name="usuario"
-            autoComplete="username"
-            autoCapitalize="none"
-            spellCheck={false}
-            required
-          />
-          <Secret name="senha" label="Senha" />
-        </Action>
-        <p className="board-row identity-switch">
-          Estuda no Atlas? <a href="/entrar">Entre com a sua conta de estudante</a>.
-        </p>
-      </section>
-    </div>
+    <IdentityPanel
+      title="Acesso da equipe"
+      description="Entre para revisar e publicar o material da plataforma."
+    >
+      <StaffForm done={done} />
+    </IdentityPanel>
   );
 }
 
-async function signIn(form: FormData) {
-  await request("login", "POST", "", {
-    username: form.get("usuario"),
-    password: form.get("senha"),
-  });
-  location.reload();
+function StaffForm({ done }: { done: () => void }) {
+  async function signIn(form: FormData) {
+    await request("login", "POST", "", {
+      username: form.get("usuario"),
+      password: form.get("senha"),
+    });
+    done();
+  }
+
+  return (
+    <>
+      <Action
+        label="Entrar na administração"
+        perform={signIn}
+        className="identity-form"
+      >
+        <Field
+          label="Usuário"
+          name="usuario"
+          autoComplete="username"
+          autoCapitalize="none"
+          spellCheck={false}
+          required
+        />
+        <Secret name="senha" label="Senha" />
+      </Action>
+      <p className="identity-switch">
+        Estuda no Atlas? <a href="/entrar">Entrar como estudante</a>
+      </p>
+    </>
+  );
 }

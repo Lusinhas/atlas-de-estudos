@@ -20,13 +20,13 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.getByRole("link", { name: "Entrar", exact: true }).click();
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
     const back = page
-      .getByRole("main")
+      .getByRole("dialog", { name: "Recuperar senha" })
       .getByRole("link", { name: "Voltar para o login" });
     await expect(back).toHaveClass(/\bidentity-back\b/);
-    await expect(back).toHaveAttribute("href", "/?conta=entrar");
+    await expect(back).toHaveAttribute("href", "/?acesso=entrar");
     const link = await requestLink(page, site, email);
     await back.click();
-    await expect(page).toHaveURL(`${origin}/?conta=entrar`);
+    await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
 
     const token = link.hash.slice(1);
     let disclosed = false;
@@ -45,7 +45,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.getByRole("button", { name: "Redefinir senha" }).click();
     expect((await completed).status()).toBe(200);
     await expect(page.getByRole("status")).toContainText("Senha alterada");
-    await expect(page).toHaveURL(`${origin}/?conta=entrar`);
+    await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
     const toast = page.locator(".toast");
     await expect(toast).toHaveCSS("position", "fixed");
     await expect(toast).toHaveCSS("animation-name", "none");
@@ -69,10 +69,12 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await expect(remember).not.toBeChecked();
     await remember.check();
 
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-session", "student");
     const factors = page.waitForResponse(
       (res) => new URL(res.url()).pathname === "/api/student/mfa",
     );
-    await page.getByRole("button", { name: "Entrar", exact: true }).click();
+    await page.goto(`${origin}/conta/seguranca`);
     const response = await factors;
     expect(response.status()).toBe(200);
     expect(await response.json()).toEqual({ totp: false, passkeys: [] });
@@ -86,6 +88,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
       sameSite: "Lax",
     });
     expect(cookie?.expires).toBeGreaterThan(Date.now() / 1000);
+    await page.goto(`${origin}/conta`);
     await page.getByRole("button", { name: "Sair da conta" }).click();
     await expect(
       page.getByRole("button", { name: "Entrar", exact: true }),

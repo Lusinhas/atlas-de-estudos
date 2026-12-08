@@ -6,6 +6,7 @@ import {
   Select,
   selectOptions,
 } from "~/features/editor/controls";
+import { institution, text } from "~/features/editor/records/display";
 import type { Row } from "~/features/editor/session/state";
 import { display } from "./blocks";
 import { type FieldName, fieldLabel, fieldRows, fieldSpan, inputType } from "./schema";
@@ -14,7 +15,7 @@ interface Source {
   name: FieldName;
   value: unknown;
   options?: Row[];
-  choices?: unknown;
+  answer?: unknown;
   resource?: string;
   hint?: string;
   problem?: string;
@@ -28,13 +29,13 @@ const relations = new Set<FieldName>(["examId", "moduleId", "institutionId"]);
 const codes = new Set<FieldName>([...relations, "slug", "code"]);
 
 export function Input(props: Source) {
-  const { name, value, options, choices, resource, hint, problem, required } = props;
+  const { name, value, options, resource, hint, problem, required } = props;
   const id = useId();
   const label = fieldLabel(name, resource);
-  const entries = selectOptions(name, value, choices, options);
+  const entries = selectOptions(name, value, options);
 
   if (name === "choices") {
-    return <Choices id={id} value={value} />;
+    return <Choices id={id} value={value} answer={props.answer} />;
   }
 
   if (entries) {
@@ -64,7 +65,7 @@ export function Input(props: Source) {
 function Text(props: TextProps) {
   const { id, label, name, value, options, problem, required, locked } = props;
   const list = relations.has(name) ? `${id}-options` : undefined;
-  const hint = list ? "Escolha na lista ou cole o identificador." : props.hint;
+  const hint = list ? relationHint(value, options) : props.hint;
 
   return (
     <Control id={id} label={label} span={fieldSpan(name)} hint={hint} problem={problem}>
@@ -92,8 +93,20 @@ function Text(props: TextProps) {
   );
 }
 
+function relationHint(value: unknown, options?: Row[]) {
+  const current = options?.find((item) => String(item.id) === display(value));
+  const guide = "Escolha na lista ou cole o identificador.";
+
+  return current ? `Vinculada a ${optionLabel(current)}. ${guide}` : guide;
+}
+
 function optionLabel(item: Row) {
   const title = String(item.title ?? item.name ?? item.id);
+  const source = [institution(item), text(item.year)].filter(Boolean).join(" ");
 
-  return item.courseTitle ? `${title} · ${String(item.courseTitle)}` : title;
+  if (item.courseTitle) {
+    return `${title} · ${String(item.courseTitle)}`;
+  }
+
+  return source ? `${title} (${source})` : title;
 }

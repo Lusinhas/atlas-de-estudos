@@ -4,9 +4,15 @@ import { Action, Credentials, Toast } from "~/features/identity/controls";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
 import { MfaChallenge } from "~/features/identity/verification";
 
-export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
+interface LoginProps {
+  initial: StudentSession;
+  url: URL;
+  target?: string;
+}
+
+export function Login({ initial, url, target }: LoginProps) {
   const [state, update] = useState(initial);
-  const complete = () => navigate(destination(url));
+  const complete = () => navigate(target ?? destination(url));
 
   if (state.pendingMfa) {
     return <MfaChallenge methods={state.methods} onComplete={complete} />;
@@ -28,24 +34,18 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
 
   return (
     <>
-      <section className="board" aria-labelledby="login-heading">
-        <header className="board-head">
-          <h2 id="login-heading">Dados de acesso</h2>
-          <p>E-mail e senha</p>
-        </header>
-        <Action label="Entrar" perform={enter}>
-          <Credentials />
-          <Options recovery={state.passwordRecoveryAvailable} />
-        </Action>
-        {state.registrationOpen && (
-          <p className="board-row identity-switch">
-            Não tem conta?{" "}
-            <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>
-              Criar conta
-            </a>
-          </p>
-        )}
-      </section>
+      <Action label="Entrar" perform={enter} className="identity-form">
+        <Credentials />
+        <Options recovery={state.passwordRecoveryAvailable} />
+      </Action>
+      {state.registrationOpen && (
+        <p className="identity-switch">
+          Não tem conta?{" "}
+          <a href={state.accessRequired ? "/?conta=cadastro" : "/cadastro"}>
+            Criar conta
+          </a>
+        </p>
+      )}
       <PasswordChanged />
     </>
   );
@@ -53,7 +53,7 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
 
 function Options({ recovery }: { recovery: boolean }) {
   return (
-    <div className="identity-options row-indent">
+    <div className="identity-options">
       <label className="identity-check">
         <input name="rememberMe" type="checkbox" />
         Lembrar de mim

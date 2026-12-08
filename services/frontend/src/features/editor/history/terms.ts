@@ -8,13 +8,17 @@ export const verbs: Record<string, string> = {
   upload: "Envio de arquivo",
   import: "Importação",
   change_password: "Troca de senha",
+  hide: "Ocultação",
+  show: "Exibição",
 };
 
 export const tones: Record<string, string> = {
   create: "success",
   upload: "success",
   import: "success",
+  show: "success",
   delete: "danger",
+  hide: "warning",
   change_password: "warning",
 };
 
@@ -32,7 +36,17 @@ export const resources: Record<string, string> = {
   admin_users: "Equipe",
   student_users: "Conta",
   student_settings: "Configurações",
+  site_sections: "Seção do site",
   archive: "Acervo",
+};
+
+export const sectionNames: Record<string, string> = {
+  lessons: "Aulas",
+  questions: "Questões",
+  exams: "Provas",
+  simulations: "Simulados",
+  writing: "Redações",
+  training: "Treinos",
 };
 
 let date: Intl.DateTimeFormat | undefined;
@@ -51,6 +65,12 @@ export function formatDate(time: Date) {
   });
 
   return date.format(time);
+}
+
+export function subject(type: string, id: unknown) {
+  const key = typeof id === "string" ? id : "";
+
+  return type === "site_sections" ? (sectionNames[key] ?? key) : key;
 }
 
 export function searchHistory(text: string) {

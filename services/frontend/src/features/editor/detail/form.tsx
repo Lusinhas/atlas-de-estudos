@@ -9,6 +9,7 @@ import {
   useAction,
 } from "~/features/editor/session";
 import { Toast } from "~/ui/elements";
+import { Family } from "./family";
 import { Fields } from "./fields";
 import { useProblem } from "./problems";
 
@@ -22,7 +23,6 @@ export function RecordForm({ state }: { state: EditorState }) {
   const { problem, guard, report } = useProblem(formRef);
   const fields = fieldSets[resource];
   const back = `/admin/${section}`;
-  const hints = item && resource === "questions";
   const refusal = problem?.field === "remove" ? problem.message : undefined;
 
   function submit(event: FormEvent<HTMLFormElement>) {
@@ -74,13 +74,23 @@ export function RecordForm({ state }: { state: EditorState }) {
       key={draft.version}
       ref={formRef}
       method="post"
-      aria-labelledby="editor-record-heading"
+      aria-labelledby="editor-title"
       aria-busy={action.pending}
-      className="editor-record"
+      className="editor-form"
       onSubmit={submit}
     >
-      <Fields state={state} fields={fields} draft={draft.fields} problem={problem} />
-      <aside className="editor-record-side" aria-label="Situação e ações do registro">
+      <div className="editor-form-main">
+        <Fields
+          state={state}
+          fields={fields}
+          draft={draft.fields ?? state.prefill}
+          problem={problem}
+        />
+        {item && state.family && (
+          <Family resource={resource} item={item} rows={state.family} />
+        )}
+      </div>
+      <aside className="editor-form-side" aria-label="Situação e ações do registro">
         <Status resource={resource} baseline={draft.baseline} fields={draft.fields} />
         {draft.remote && (
           <Conflict
@@ -95,7 +105,6 @@ export function RecordForm({ state }: { state: EditorState }) {
           pending={action.pending}
           blocked={!!draft.remote}
           back={back}
-          hints={hints ? `${back}/${encodeURIComponent(state.id)}/pistas` : undefined}
           problem={refusal}
           remove={remove}
         />

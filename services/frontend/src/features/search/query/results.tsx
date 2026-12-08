@@ -1,67 +1,57 @@
 import type { Api, PageProps } from "~/application/routing";
-import { Icon, PageHeader } from "~/ui/elements";
-import { Crumb } from "~/ui/page";
-import { Groups, Starters } from "./groups";
-import { pageLimit, type Result, search } from "./model";
+import {
+  nameAreas,
+  narrowed,
+  pageLimit,
+  type Result,
+  search,
+} from "~/features/search/data";
+import { PageHeader } from "~/ui/elements";
+import { Blank, Missing } from "./empty";
+import { Filters } from "./filters";
+import { Groups } from "./groups";
 
 const summary = "Procure aulas, questões, propostas de redação e estratégias de prova.";
 
-export function loadSearch(url: URL, api: Api) {
-  return search(url.searchParams.get("busca") ?? "", api, pageLimit);
+export async function loadSearch(url: URL, api: Api) {
+  const results = await search(url.searchParams.get("busca") ?? "", api, pageLimit);
+
+  return nameAreas(results, api);
 }
 
 export function SearchPage({ url, data }: PageProps) {
-  const term = new URL(url).searchParams.get("busca") ?? "";
+  const address = new URL(url);
+  const term = (address.searchParams.get("busca") ?? "").trim();
   const results = data as Result[];
+  const shown = narrowed(results, address);
 
   return (
     <div className="wrap page search-page">
-      <Crumb trail={[{ label: "Busca no acervo" }]} />
-      <PageHeader
-        eyebrow="Acervo completo"
-        title="Busca no acervo"
-        description={summary}
-        image="/art/sections/search.png"
-      />
-      <div className="search-body">
-        <Tools term={term} count={results.length} />
-        {results.length ? <Groups results={results} term={term} /> : <Starters />}
-      </div>
+      <PageHeader title="Busca no acervo" description={term ? undefined : summary}>
+        {term && <Status term={term} count={shown.length} />}
+      </PageHeader>
+      {results.length > 0 && (
+        <Filters url={address} results={results} total={shown.length} />
+      )}
+      {results.length > 0 ? (
+        <Groups results={shown} term={term} />
+      ) : term ? (
+        <Missing />
+      ) : (
+        <Blank />
+      )}
     </div>
   );
 }
 
-function Tools({ term, count }: { term: string; count: number }) {
+function Status({ term, count }: { term: string; count: number }) {
   const unit = count === 1 ? "resultado" : "resultados";
 
   return (
-    <search className="search-tools" aria-label="Pesquisar no acervo">
-      <form action="/busca" className="search-bar">
-        <label htmlFor="search-term">Tema ou palavra</label>
-        <span className="search-command">
-          <Icon name="search" size={16} />
-          <input
-            id="search-term"
-            name="busca"
-            type="search"
-            defaultValue={term}
-            maxLength={160}
-            required
-            minLength={2}
-            placeholder="Frações, revolução industrial, crase…"
-          />
-        </span>
-        <button type="submit" className="button primary">
-          Buscar no Atlas
-        </button>
-      </form>
-      {term && (
-        <p className="search-status" role="status" data-found={count > 0 || undefined}>
-          {count
-            ? `Mostrando ${count} ${unit} para “${term}”.`
-            : `Nenhum resultado para “${term}”. Experimente outro termo.`}
-        </p>
-      )}
-    </search>
+    <p className="search-status" role="status">
+      {count
+        ? `Mostrando ${count} ${unit} para “${term}”.`
+        : `Nenhum resultado para “${term}”. Experimente outro termo.`}
+    </p>
   );
 }

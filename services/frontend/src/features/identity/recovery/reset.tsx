@@ -8,14 +8,14 @@ import {
 
 import { ResetForm } from "./form";
 
-export function Reset({ available }: { available: boolean }) {
+export function Reset({ available, login }: { available: boolean; login: string }) {
   const [blocked, setBlocked] = useState(false);
   const enabled = available && !blocked;
   const [token, clear] = useFragment(enabled);
   const disable = useCallback(() => setBlocked(true), []);
 
   if (!enabled) {
-    return <RecoveryUnavailable />;
+    return <RecoveryUnavailable login={login} />;
   }
 
   if (token === undefined) {

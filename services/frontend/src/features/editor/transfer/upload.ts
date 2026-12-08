@@ -1,6 +1,11 @@
 import { request } from "~/features/editor/session";
 import { convert, unpack } from "./archive";
 
+export interface Volume {
+  imported?: Record<string, number>;
+  createdAreas?: string[];
+}
+
 export class ImportBatch {
   private volumes: File[] = [];
   private cursor = 0;
@@ -53,18 +58,20 @@ export class ImportBatch {
     this.cursor = 0;
   }
 
-  async resume(write: (file: File) => Promise<void>, progress: () => void) {
+  async resume<T>(write: (file: File) => Promise<T>, progress: (result: T) => void) {
     while (this.cursor < this.total) {
-      await write(this.volumes[this.cursor]);
+      const result = await write(this.volumes[this.cursor]);
+
       this.cursor++;
-      progress();
+      progress(result);
     }
   }
 }
 
-export async function sendVolume(file: File, token: string) {
+export async function sendVolume(file: File, token: string): Promise<Volume> {
   const form = new FormData();
 
   form.set("file", file);
-  await request("import", "POST", token, form);
+
+  return request("import", "POST", token, form);
 }

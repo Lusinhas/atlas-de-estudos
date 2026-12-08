@@ -11,7 +11,7 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
     <>
       <Secret label="Nova senha" creating />
       {method === "totp" && (
-        <fieldset className="row-group">
+        <fieldset className="identity-group">
           <legend>
             <Icon name="phone" size={16} />
             Confirme com o autenticador
@@ -20,7 +20,7 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
         </fieldset>
       )}
       {method === "passkey" && (
-        <p className="row-note">
+        <p className="notice">
           <Icon name="key" size={16} />
           Use a passkey cadastrada para confirmar a troca.
         </p>
@@ -72,10 +72,8 @@ function Retry({ retry }: { retry: () => void }) {
 
 export function RecoveryPending() {
   return (
-    <div className="board">
-      <p className="board-row recovery-progress" role="status">
-        <span className="loading-dots">Verificando o link de recuperação</span>
-      </p>
-    </div>
+    <p className="identity-progress" role="status">
+      <span className="loading-dots">Verificando o link de recuperação</span>
+    </p>
   );
 }

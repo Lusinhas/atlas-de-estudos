@@ -1,1 +1,2 @@
-export { Audit } from "./list";
+export { Audit, Count } from "./list";
+export { Changes } from "./table";

@@ -1,4 +1,5 @@
 import type { Api } from "~/application/routing";
+import { read } from "~/features/editor/session/request";
 import type { StudentRole, StudentSession } from "~/features/identity/session";
 
 export type EditableSettings = Pick<
@@ -21,7 +22,6 @@ export interface Student {
 }
 
 export interface Directory {
-  settings: Settings;
   items: Student[];
   page: number;
   total: number;
@@ -30,33 +30,23 @@ export interface Directory {
 
 export function situation(student: Student) {
   if (student.disabled) {
-    return ["Acesso desativado", "danger"];
+    return ["Acesso desativado", "danger"] as const;
   }
 
   return student.emailVerified
-    ? ["E-mail verificado", "success"]
-    : ["Verificação pendente", "warning"];
+    ? (["E-mail verificado", "success"] as const)
+    : (["Verificação pendente", "warning"] as const);
 }
 
-export async function directory(url: URL, api: Api): Promise<Directory> {
+export function directory(url: URL, api: Api): Promise<Directory> {
   const query = new URLSearchParams({
     page: url.searchParams.get("pagina") ?? "1",
     search: url.searchParams.get("busca") ?? "",
   });
-  const [settings, result] = await Promise.all([
-    get(api, "/api/admin/student-settings"),
-    get(api, `/api/admin/students?${query}`),
-  ]);
 
-  return { ...result, settings };
+  return read(api, `/api/admin/students?${query}`);
 }
 
-async function get(api: Api, path: string) {
-  const response = await api(path);
-
-  if (!response.ok) {
-    throw Object.assign(new Error(), { status: response.status });
-  }
-
-  return response.json();
+export function policies(api: Api): Promise<Settings> {
+  return read(api, "/api/admin/student-settings");
 }

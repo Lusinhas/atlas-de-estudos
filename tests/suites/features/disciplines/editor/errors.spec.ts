@@ -71,6 +71,8 @@ test("a exclusão de uma categoria com disciplinas é recusada junto da ação",
   await expect(page).toHaveURL(/\/admin\/categorias\/matematica$/);
 
   await open(page, site, "/admin/categorias");
-  const records = page.getByRole("list", { name: "Registros editoriais" });
-  await expect(records.getByRole("heading", { name: "Matemática" })).toBeVisible();
+  const records = page.getByRole("table", { name: "Registros editoriais" });
+  await expect(
+    records.getByRole("link", { name: "Matemática", exact: true }),
+  ).toBeVisible();
 });

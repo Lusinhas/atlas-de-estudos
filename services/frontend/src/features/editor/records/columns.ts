@@ -1,0 +1,133 @@
+import { iconSummary } from "~/features/editor/icons/choice";
+import {
+  publication,
+  type Row,
+  type Tag,
+  transcription,
+} from "~/features/editor/session/state";
+import { kinds } from "~/features/study/course";
+import { institution, text } from "./display";
+
+export interface Jump {
+  text: string;
+  href: string;
+  label: string;
+}
+
+export type Value = string | Tag | Jump | undefined;
+
+export interface Column {
+  label: string;
+  numeric?: boolean;
+  value: (item: Row, href: string) => Value;
+}
+
+const questionKinds: Record<string, string> = {
+  objetiva: "Objetiva",
+  discursiva: "Discursiva",
+  somatorio: "Somatório",
+};
+
+const plain = (key: string) => (item: Row) => text(item[key]);
+
+const titles: Record<string, string> = {
+  categorias: "Categoria",
+  disciplinas: "Disciplina",
+  etapas: "Etapa",
+  aulas: "Aula",
+  questoes: "Questão",
+  redacoes: "Proposta",
+  provas: "Prova",
+  instituicoes: "Instituição",
+  arquivos: "Arquivo",
+};
+
+const sheets: Record<string, Column[]> = {
+  categorias: [
+    { label: "Ícone", value: (item) => iconSummary(item) },
+    { label: "Disciplinas", numeric: true, value: children("disciplinas") },
+    { label: "Assuntos", numeric: true, value: plain("subjectCount") },
+  ],
+  disciplinas: [
+    { label: "Categoria", value: (item) => text(item.areaName || item.area) },
+    { label: "Ícone", value: (item) => iconSummary(item) },
+    { label: "Etapas", numeric: true, value: children("etapas") },
+  ],
+  etapas: [
+    { label: "Disciplina", value: plain("courseTitle") },
+    { label: "Aulas", numeric: true, value: plain("lessonCount") },
+  ],
+  aulas: [
+    { label: "Disciplina", value: plain("courseTitle") },
+    { label: "Etapa", value: plain("moduleTitle") },
+    { label: "Formato", value: (item) => kinds[text(item.kind)] },
+    { label: "Situação", value: (item) => publication(item) },
+  ],
+  questoes: [
+    { label: "Prova", value: source },
+    { label: "Formato", value: (item) => questionKinds[text(item.kind)] },
+    { label: "Conferência", value: (item) => transcription(item) },
+  ],
+  redacoes: [
+    { label: "Instituição", value: institution },
+    { label: "Ano", numeric: true, value: plain("year") },
+    { label: "Conferência", value: (item) => transcription(item) },
+  ],
+  provas: [
+    { label: "Instituição", value: institution },
+    { label: "Ano", numeric: true, value: plain("year") },
+    { label: "Fase", value: plain("phase") },
+    { label: "Questões", numeric: true, value: plain("questionCount") },
+  ],
+  instituicoes: [
+    { label: "Sigla", value: plain("shortName") },
+    { label: "Identificador", value: plain("slug") },
+  ],
+  arquivos: [
+    { label: "Tipo", value: (item) => text(item.mime || item.contentType) },
+    { label: "Crédito", value: plain("credit") },
+  ],
+};
+
+export function columns(section: string) {
+  return { title: titles[section] ?? "Registro", cells: sheets[section] ?? [] };
+}
+
+export function rowActions(section: string, item: Row): Jump[] {
+  const name = text(item.name || item.title);
+
+  if (section === "categorias" && item.slug) {
+    const query = new URLSearchParams({ categoria: text(item.slug) });
+    const href = `/admin/disciplinas/novo?${query}`;
+
+    return [{ text: "Nova disciplina", href, label: `Nova disciplina em ${name}` }];
+  }
+
+  if (section === "disciplinas" && item.id) {
+    const query = new URLSearchParams({ disciplina: text(item.id) });
+    const href = `/admin/etapas/novo?${query}`;
+
+    return [{ text: "Nova etapa", href, label: `Nova etapa em ${name}` }];
+  }
+
+  return [];
+}
+
+function children(kind: "disciplinas" | "etapas") {
+  const field = kind === "disciplinas" ? "courseCount" : "moduleCount";
+
+  return (item: Row, href: string): Value => {
+    const total = text(item[field]);
+    const name = text(item.name || item.title);
+
+    return total
+      ? { text: total, href: `${href}#${kind}`, label: `Ver ${kind} de ${name}` }
+      : undefined;
+  };
+}
+
+function source(item: Row) {
+  return [institution(item), text(item.year ?? item.examYear)]
+    .filter(Boolean)
+    .join(" ");
+}

@@ -4,25 +4,26 @@ export const titles: Record<string, string> = {
   redefinir: "Redefinir senha",
   cadastro: "Criar conta de estudante",
   "confira-email": "Confira seu e-mail",
-  conta: "Minha conta",
+  conta: "Perfil",
+  "conta/seguranca": "Segurança",
+  "conta/aparencia": "Aparência",
+  "conta/caderno": "Caderno",
   verificar: "Verificar e-mail",
 };
 
-export const scenes = {
-  access: { flow: "Acesso do estudante", art: "/art/sections/home-write.png" },
-  enrollment: { flow: "Cadastro", art: "/art/sections/student.png" },
-  confirmation: { flow: "Confirmação de e-mail", art: "/art/sections/sync.png" },
-  recovery: { flow: "Recuperação de senha", art: "/art/sections/notebook.png" },
-};
-
-export type Scene = keyof typeof scenes;
+export const entryLead = "Use o e-mail e a senha da sua conta do Atlas.";
 
 export function accountScreen(url: URL, authenticated: boolean) {
   const route =
     url.pathname === "/" ? url.searchParams.get("conta") : url.pathname.slice(1);
   const name = route === "verificar-email" ? "verificar" : route;
+  const settings = !!name && (name === "conta" || name.startsWith("conta/"));
 
-  return name && Object.hasOwn(titles, name) && (name !== "conta" || authenticated)
+  return name && Object.hasOwn(titles, name) && (!settings || authenticated)
     ? name
     : "entrar";
+}
+
+export function settingsScreen(screen: string) {
+  return screen === "conta" || screen.startsWith("conta/");
 }

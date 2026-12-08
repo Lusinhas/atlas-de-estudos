@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Action, Field } from "~/features/identity/controls";
 import { updateUsername } from "~/features/identity/session";
-import { Icon, PanelSummary } from "~/ui/elements";
+import { ExpandSetting } from "~/features/identity/settings";
 
 interface UsernameProps {
   initial?: string | null;
@@ -26,38 +26,36 @@ export function Username({ initial, onChange }: UsernameProps) {
   }
 
   return (
-    <details className="disclosure account-card">
-      <PanelSummary>
-        <span className="identity-glyph">
-          <Icon name="at" size={16} />
-        </span>
-        <span className="account-summary">
-          <strong>Nome de usuário</strong>
-          <small>Opcional. Você continua entrando com seu e-mail.</small>
-        </span>
-        <span className="account-toggle">
-          {initial ? "Editar" : "Adicionar"}
-          <Icon name="down" size={16} />
-        </span>
-      </PanelSummary>
-      <div className="disclosure-content">
-        <Action label="Salvar nome de usuário" onBusy={setBusy} perform={save}>
-          <Field
-            label="Nome de usuário"
-            name="username"
-            autoComplete="off"
-            autoCapitalize="none"
-            spellCheck={false}
-            disabled={busy}
-            minLength={3}
-            maxLength={32}
-            pattern={"[A-Za-z0-9._\\-]{3,32}"}
-            hint={rule}
-            value={value}
-            onChange={(event) => edit(event.target.value)}
-          />
-        </Action>
-      </div>
-    </details>
+    <ExpandSetting
+      title="Nome de usuário"
+      description={
+        initial
+          ? `Sua conta aparece como ${initial}. Você continua entrando com o e-mail.`
+          : "Opcional. Você continua entrando com o e-mail."
+      }
+      cue={initial ? "Editar" : "Adicionar"}
+    >
+      <Action
+        label="Salvar nome de usuário"
+        onBusy={setBusy}
+        perform={save}
+        className="setting-form"
+      >
+        <Field
+          label="Nome de usuário"
+          name="username"
+          autoComplete="off"
+          autoCapitalize="none"
+          spellCheck={false}
+          disabled={busy}
+          minLength={3}
+          maxLength={32}
+          pattern={"[A-Za-z0-9._\\-]{3,32}"}
+          hint={rule}
+          value={value}
+          onChange={(event) => edit(event.target.value)}
+        />
+      </Action>
+    </ExpandSetting>
   );
 }

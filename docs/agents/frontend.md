@@ -85,8 +85,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/application/routing/index.ts) — Reúne a seleção de rotas, o contrato de dados da página e a geração do título.
 - [pages.ts](../../services/frontend/src/application/routing/pages.ts) — Associa cada domínio ao carregador e componente que atendem o caminho solicitado.
 - [request.ts](../../services/frontend/src/application/routing/request.ts) — Define o estado inicial da página, com o nome de quem entrou para a linha da conta, e calcula o título do documento para uma rota.
-- [settings.ts](../../services/frontend/src/application/routing/settings.ts) — Registra, por prefixo de endereço, os menus de configurações que trocam as seções do menu lateral, como o do caderno em `/caderno`, o de **Minha conta** e o da área editorial.
-- [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção e define a ordem das folhas de estilo e quais delas cada seção carrega. Também identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
+- [settings.ts](../../services/frontend/src/application/routing/settings.ts) — Registra, por prefixo de endereço, os menus de configurações que trocam as seções do menu lateral e lhes repassa os dados da página: em `/conta`, o menu da conta com os grupos da equipe ajustados ao cargo, em `/admin`, o menu da área editorial, e em `/caderno`, o menu do caderno.
+- [section.ts](../../services/frontend/src/application/routing/section.ts) — Converte o primeiro segmento da URL no nome da seção e define a ordem das folhas de estilo e quais delas cada seção carrega, com a base, a busca e as folhas de identidade e verificação em todas as páginas, para que a janela de acesso abra estilizada em qualquer rota. Também identifica as listagens e os cadernos de prova que entregam os resultados inteiramente em HTML.
 
 **[application/server/](../../services/frontend/src/application/server/)**
 
@@ -117,30 +117,35 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/account/](../../services/frontend/src/features/editor/account/)**
 
-- [index.ts](../../services/frontend/src/features/editor/account/index.ts) — Expõe o acesso da equipe, o menu da conta editorial e a troca de senha.
-- [login.tsx](../../services/frontend/src/features/editor/account/login.tsx) — Apresenta o caminho, a faixa de título e o painel de entrada da equipe em linhas de campo, com o atalho para a conta de estudante.
-- [menu.tsx](../../services/frontend/src/features/editor/account/menu.tsx) — Mostra a conta editorial em um painel expansível ao fim de cada área ou no painel inicial, com troca de senha e saída da administração.
-- [password.tsx](../../services/frontend/src/features/editor/account/password.tsx) — Troca a senha editorial e avisa que as outras sessões da conta serão encerradas.
+- [index.ts](../../services/frontend/src/features/editor/account/index.ts) — Expõe o acesso da equipe e a página **Conta editorial**.
+- [login.tsx](../../services/frontend/src/features/editor/account/login.tsx) — Apresenta o acesso da equipe no cartão das telas de conta, com usuário, senha e o link **Entrar como estudante**. `StaffPanel` recebe a ação de chegada, que a janela de acesso usa para seguir à área editorial, e `Login`, usado na página `/admin`, recarrega a página depois da entrada.
+- [password.tsx](../../services/frontend/src/features/editor/account/password.tsx) — Monta a **Conta editorial**: com a conta de estudante da equipe, leva à página **Segurança**; com a sessão editorial própria, troca a senha, avisando que as outras sessões serão encerradas, e oferece **Sair da administração**.
 
 **[features/editor/controls/](../../services/frontend/src/features/editor/controls/)**
 
 - [index.ts](../../services/frontend/src/features/editor/controls/index.ts) — Reúne os controles de formulário compartilhados pelas telas editoriais.
 - [field.tsx](../../services/frontend/src/features/editor/controls/field.tsx) — Associa rótulo, controle, dica e erro em um campo `.field` com identificadores estáveis. O erro aparece logo abaixo do controle, que fica marcado como inválido e descrito pela dica e pela mensagem.
-- [select.tsx](../../services/frontend/src/features/editor/controls/select.tsx) — Monta as listas de formato, gabarito, publicação, cargo, categoria e disciplina, preservando valores importados fora das opções e avisando quando ainda não há categoria ou disciplina cadastrada.
-- [choices.tsx](../../services/frontend/src/features/editor/controls/choices.tsx) — Edita as alternativas com uma tecla por letra e o nome acessível completo de cada campo.
+- [select.tsx](../../services/frontend/src/features/editor/controls/select.tsx) — Monta as listas de formato, publicação, categoria e disciplina e o seletor de cargo, preservando valores importados fora das opções.
+- [choices.tsx](../../services/frontend/src/features/editor/controls/choices.tsx) — Edita as alternativas numa lista em que cada linha tem a tecla da letra, o campo marcado como **Opcional** e o rádio **Correta**, que marca o gabarito na própria linha e grava a escolha no campo `answer`. Abaixo da lista, oferece **Sem gabarito** e, quando o gabarito importado não corresponde a nenhuma letra, **Manter o gabarito importado**.
 - [progress.tsx](../../services/frontend/src/features/editor/controls/progress.tsx) — Anuncia o andamento de um lote com texto e barra de progresso compartilhada.
 
 **[features/editor/detail/](../../services/frontend/src/features/editor/detail/)**
 
-- [index.ts](../../services/frontend/src/features/editor/detail/index.ts) — Expõe o formulário de cadastro e alteração de registros, o painel de campos e a localização dos erros da API.
-- [form.tsx](../../services/frontend/src/features/editor/detail/form.tsx) — Monta o formulário de cadastro ou alteração com o painel de campos e a coluna de situação e ações, envia os campos ao recurso correto, leva o foco ao campo recusado e mostra a exclusão recusada junto da ação. Ao adotar a versão remota, conserva a prévia de uma imagem de ícone recém-enviada.
-- [fields.tsx](../../services/frontend/src/features/editor/detail/fields.tsx) — Reúne em um painel os campos visíveis do recurso, com o título da operação e a contagem de campos, o seletor de ícone, os campos obrigatórios, o erro de cada campo e as dicas do identificador, que fica somente para leitura na categoria já criada, e da categoria ou disciplina que ainda falta cadastrar.
+- [index.ts](../../services/frontend/src/features/editor/detail/index.ts) — Expõe o formulário de cadastro e alteração de registros, as seções de campos e a localização dos erros da API.
+- [form.tsx](../../services/frontend/src/features/editor/detail/form.tsx) — Monta o formulário de cadastro ou alteração com as seções de campos, a família do registro e a coluna de situação e ações, preenche num registro novo o vínculo recebido no endereço, envia os campos ao recurso correto e abre o registro criado. Leva o foco ao campo recusado, mostra a exclusão recusada junto da ação e, ao adotar a versão remota, conserva a prévia de uma imagem de ícone recém-enviada.
+- [fields.tsx](../../services/frontend/src/features/editor/detail/fields.tsx) — Distribui os campos visíveis do recurso em seções rotuladas, como **Identificação**, **Texto da questão**, **Respostas** e **Ícone**, com o seletor de ícone, os campos obrigatórios, o erro de cada campo e as dicas do identificador, que fica somente para leitura na categoria já criada, e da categoria ou disciplina que ainda falta cadastrar.
+- [family.tsx](../../services/frontend/src/features/editor/detail/family.tsx) — Consulta as disciplinas de uma categoria ou as etapas de uma disciplina e as lista no registro em **Disciplinas desta categoria** ou **Etapas desta disciplina**, com a contagem de etapas ou aulas de cada uma e o atalho que abre o novo registro com o vínculo preenchido por `?categoria=` ou `?disciplina=`.
 - [problems.ts](../../services/frontend/src/features/editor/detail/problems.ts) — Associa as mensagens de recusa da API ao identificador, à categoria, à disciplina ou ao ícone, usa a ação de exclusão como destino das recusas de exclusão e guarda o erro da última tentativa, levando o foco ao campo recusado.
+
+**[features/editor/exports/](../../services/frontend/src/features/editor/exports/)**
+
+- [index.ts](../../services/frontend/src/features/editor/exports/index.ts) — Expõe a exportação do acervo usada pela página **Importação e exportação**.
+- [panel.tsx](../../services/frontend/src/features/editor/exports/panel.tsx) — Pede o plano de exportação e abre com transição os volumes numerados na ordem de restauração, cada um com a contagem de registros e o download. O mesmo botão anuncia a consulta em andamento e oculta os volumes.
 
 **[features/editor/fields/](../../services/frontend/src/features/editor/fields/)**
 
 - [index.ts](../../services/frontend/src/features/editor/fields/index.ts) — Reúne o campo editorial, o esquema dos tipos de material e os conversores de valores do formulário.
-- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de cada campo, preenche o valor inicial e a dica recebida, marca o erro e oferece sugestões aos vínculos. As etapas sugeridas para a aula trazem o nome da disciplina.
+- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de cada campo, preenche o valor inicial e a dica recebida, marca o erro e oferece sugestões aos vínculos, com uma dica que nomeia o registro vinculado. As etapas sugeridas trazem o nome da disciplina, e as provas, a instituição e o ano.
 - [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara rótulos, rótulos próprios de cada recurso, campos por recurso e os obrigatórios das categorias, disciplinas e etapas, tipos de entrada, inclusive a descrição em texto simples, e a largura de cada campo na grade.
 - [blocks.ts](../../services/frontend/src/features/editor/fields/blocks.ts) — Converte blocos de parágrafo em texto e reúne as alternativas de A a E.
 - [values.ts](../../services/frontend/src/features/editor/fields/values.ts) — Compara o formulário com a versão-base e envia apenas os campos, alternativas, publicações e ícones alterados.
@@ -148,9 +153,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/hints/](../../services/frontend/src/features/editor/hints/)**
 
 - [index.ts](../../services/frontend/src/features/editor/hints/index.ts) — Expõe a edição das pistas de uma questão.
-- [page.tsx](../../services/frontend/src/features/editor/hints/page.tsx) — Compõe o formulário das pistas ao lado do enunciado, grava a revisão e busca a versão atual em caso de conflito.
-- [steps.tsx](../../services/frontend/src/features/editor/hints/steps.tsx) — Reúne os campos para orientar o estudante na primeira pista e sugerir o próximo passo na segunda, e a linha com as ações de salvar e voltar.
-- [statement.tsx](../../services/frontend/src/features/editor/hints/statement.tsx) — Mostra o enunciado da questão em um painel da coluna lateral.
+- [page.tsx](../../services/frontend/src/features/editor/hints/page.tsx) — Compõe a seção **Pistas da questão** ao lado da coluna com as ações e o enunciado, grava a revisão e busca a versão atual em caso de conflito.
+- [steps.tsx](../../services/frontend/src/features/editor/hints/steps.tsx) — Reúne os campos para orientar o estudante na primeira pista e sugerir o próximo passo na segunda e o bloco lateral com **Salvar pistas** e **Voltar às questões**.
+- [statement.tsx](../../services/frontend/src/features/editor/hints/statement.tsx) — Mostra o enunciado da questão num bloco da coluna lateral.
 - [current.tsx](../../services/frontend/src/features/editor/hints/current.tsx) — Apresenta as pistas da versão atual e permite adotá-la como base.
 
 **[features/editor/icons/](../../services/frontend/src/features/editor/icons/)**
@@ -163,71 +168,83 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/history/](../../services/frontend/src/features/editor/history/)**
 
-- [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a consulta administrativa de alterações.
-- [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta o histórico paginado em um painel com tabela de ação, recurso, identificador e data.
-- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas e etapas, para exibição e busca em português e define o tom de cada ação.
+- [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a **Auditoria**, a contagem usada no título das caixas e a tabela de alterações.
+- [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta a **Auditoria** com a busca da barra de filtros, a contagem no título da caixa, a tabela de alterações, o estado vazio e a paginação, e oferece a contagem de registros ou de contas usada pelas outras caixas.
+- [table.tsx](../../services/frontend/src/features/editor/history/table.tsx) — Desenha a tabela de alterações com a ação numa etiqueta no tom correspondente, o recurso, o identificador, que nomeia a seção do site nas mudanças de visibilidade, e a data e a hora no fuso de São Paulo.
+- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas, etapas e seções do site, para exibição e busca em português, define o tom de cada ação, nomeia a seção alterada e formata a data das entradas.
 
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
 
-- [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre login, painel e edição de um recurso.
-- [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Seleciona a tela administrativa a partir da sessão, do recurso e da operação solicitada.
-- [dashboard.tsx](../../services/frontend/src/features/editor/layout/dashboard.tsx) — Exibe o painel inicial com a faixa de título, o diretório do acervo em linhas agrupadas e a conta editorial.
-- [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe o caminho, a faixa de título com as ações, a faixa de áreas, o conteúdo e a conta de cada área editorial.
-- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define título, sobretítulo, descrição, ações e caminho de cada área. O caminho usa o título de cada página e termina na página atual, e o título do registro aparece na faixa e no caminho da edição.
+- [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre o acesso da equipe e as páginas da área editorial.
+- [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Escolhe, a partir da sessão, da seção e da operação, entre o acesso da equipe, a **Visão geral**, as ferramentas, a edição das pistas, o formulário de um registro e a listagem da coleção, sempre dentro da moldura editorial.
+- [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe cada página editorial na moldura de configurações, com o título também na aba do navegador, o caminho dos registros, **Criar registro** no cabeçalho e as abas **Registro** e **Pistas** da questão.
+- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define o título, a descrição, a área e a largura de cada página editorial, a começar pela **Visão geral**, e o caminho dos registros, que termina no título do registro ou em **Pistas**. Também indica quando o cabeçalho oferece **Criar registro** e quando a questão mostra suas abas.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
-- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as áreas, a navegação, o diretório e a barra de busca editorial.
-- [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara títulos, ícones, descrições e grupos das áreas, com as coleções de categorias, disciplinas e etapas antes das aulas, e reserva a administração ao cargo autorizado.
-- [links.tsx](../../services/frontend/src/features/editor/navigation/links.tsx) — Apresenta as áreas em uma faixa de abas horizontal com divisores de grupo, centraliza a área atual e pinta a seleção com a marca compartilhada das faixas.
-- [directory.tsx](../../services/frontend/src/features/editor/navigation/directory.tsx) — Lista as coleções e as ferramentas em linhas navegáveis agrupadas no painel inicial.
-- [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a faixa de busca por termo e a paginação com a posição atual das listas editoriais.
+- [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as seções editoriais, os grupos da equipe, o menu da área editorial e a busca e a paginação das listas.
+- [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara o título, o ícone e a descrição de cada coleção, ferramenta e página de acesso, a cor de área das coleções e a ordem das coleções que aceitam cadastro, com categorias, disciplinas e etapas antes das aulas.
+- [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso** aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, com o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria.
+- [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a busca das listas editoriais pela barra de filtros compartilhada, sem facetas, e a paginação com **Anterior**, **Próxima** e a página atual.
+
+**[features/editor/overview/](../../services/frontend/src/features/editor/overview/)**
+
+- [index.ts](../../services/frontend/src/features/editor/overview/index.ts) — Expõe o menu **Criar registro**, o carregador e a página **Visão geral**.
+- [create.tsx](../../services/frontend/src/features/editor/overview/create.tsx) — Abre no cabeçalho da **Visão geral** o menu **Criar registro**, com um link de cadastro para cada coleção do acervo.
+- [model.ts](../../services/frontend/src/features/editor/overview/model.ts) — Consulta o total de cada coleção, que fica vazio quando a contagem falha, e, para administradores, as seis alterações mais recentes do histórico.
+- [page.tsx](../../services/frontend/src/features/editor/overview/page.tsx) — Apresenta a **Visão geral** com a tabela de registros por coleção, com **Criar** nas coleções do acervo, os atalhos para importar e exportar e, para administradores, as alterações recentes com o link para o histórico completo.
 
 **[features/editor/records/](../../services/frontend/src/features/editor/records/)**
 
-- [index.ts](../../services/frontend/src/features/editor/records/index.ts) — Expõe a listagem, a apresentação das linhas e a preparação dos dados de cada registro.
-- [catalog.tsx](../../services/frontend/src/features/editor/records/catalog.tsx) — Reúne a faixa de busca e, em um painel, a contagem, as linhas, o estado vazio e a paginação de uma coleção editorial.
-- [rows.tsx](../../services/frontend/src/features/editor/records/rows.tsx) — Desenha cada registro como linha navegável com metadados, situação, miniatura e nome acessível curto.
-- [display.ts](../../services/frontend/src/features/editor/records/display.ts) — Prepara título, metadados, trecho, situação e miniatura dos registros de cada coleção.
-- [structure.ts](../../services/frontend/src/features/editor/records/structure.ts) — Prepara as linhas das coleções de estrutura: as categorias mostram o ícone e as contagens de disciplinas e assuntos, as disciplinas mostram a categoria, o ícone e as etapas, e as etapas mostram a disciplina e as aulas.
+- [index.ts](../../services/frontend/src/features/editor/records/index.ts) — Expõe a listagem, a tabela, as colunas e as ações de cada linha e a preparação dos dados de cada registro.
+- [catalog.tsx](../../services/frontend/src/features/editor/records/catalog.tsx) — Põe o cadastro rápido acima da seção da coleção, que reúne a busca da barra de filtros, exceto nas instituições, a contagem no título da caixa, a tabela, o estado vazio conforme a busca e a paginação.
+- [table.tsx](../../services/frontend/src/features/editor/records/table.tsx) — Desenha a tabela densa da coleção: o registro na primeira coluna, com miniatura, link e detalhe; as colunas próprias da coleção, com etiquetas de situação, atalhos e travessão nos valores ausentes; e as ações da linha, que terminam no sinal **Editar**, um botão pequeno e discreto com o ícone de edição, oculto aos leitores de tela porque o link da linha já leva ao registro.
+- [columns.ts](../../services/frontend/src/features/editor/records/columns.ts) — Declara o título da primeira coluna e as colunas de cada coleção, como ícone, contagens, categoria, disciplina, formato, situação, prova e instituição, com as contagens de disciplinas e etapas que levam à família no registro, e as ações **Nova disciplina** e **Nova etapa**, que abrem o novo registro com o vínculo preenchido.
+- [display.ts](../../services/frontend/src/features/editor/records/display.ts) — Prepara o título, o detalhe e a miniatura de cada registro, com o trecho do enunciado nas questões e o identificador nas coleções de estrutura, além do título do registro aberto, da sigla da instituição e da conversão de valores em texto.
 
 **[features/editor/revision/](../../services/frontend/src/features/editor/revision/)**
 
 - [index.ts](../../services/frontend/src/features/editor/revision/index.ts) — Expõe o rascunho, a revisão de conflitos e a coluna de situação e ações do registro.
 - [draft.ts](../../services/frontend/src/features/editor/revision/draft.ts) — Mantém a versão-base e os campos locais durante a gravação e a reconciliação de uma edição.
-- [review.tsx](../../services/frontend/src/features/editor/revision/review.tsx) — Apresenta a versão remota após um conflito, com os rótulos do recurso e o ícone em palavras, e o controle de conferência da transcrição.
-- [side.tsx](../../services/frontend/src/features/editor/revision/side.tsx) — Mostra em painéis da coluna lateral a situação de publicação ou conferência e as ações de salvar, editar pistas, voltar e excluir, com a recusa da exclusão logo abaixo da ação.
-- [remove.tsx](../../services/frontend/src/features/editor/revision/remove.tsx) — Confirma a exclusão em uma janela modal que começa em **Cancelar** e devolve o foco ao fechar. O botão fica descrito pela recusa da exclusão quando ela acontece.
+- [review.tsx](../../services/frontend/src/features/editor/revision/review.tsx) — Avisa que o registro mudou durante a edição, mostra a versão remota com os rótulos do recurso e o ícone em palavras, oferece adotá-la como base e apresenta o controle de conferência da transcrição.
+- [side.tsx](../../services/frontend/src/features/editor/revision/side.tsx) — Mostra na coluna lateral a situação de publicação ou conferência das aulas, questões e redações e as ações **Salvar registro** ou **Criar registro**, **Voltar à coleção** e **Excluir registro**, com a recusa da exclusão logo abaixo da ação.
+- [remove.tsx](../../services/frontend/src/features/editor/revision/remove.tsx) — Confirma a exclusão numa janela modal que começa em **Cancelar**, fecha com a animação de saída, inclusive por Escape, e devolve o foco ao botão. O botão fica descrito pela recusa da exclusão quando ela acontece.
 
 **[features/editor/session/](../../services/frontend/src/features/editor/session/)**
 
 - [index.ts](../../services/frontend/src/features/editor/session/index.ts) — Reúne o carregador editorial, o estado da tela e o cliente de ações autenticadas.
-- [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e consulta o registro, catálogo ou recurso indicado pela rota, com as categorias da disciplina, as disciplinas da etapa e as etapas da aula como opções.
-- [state.ts](../../services/frontend/src/features/editor/session/state.ts) — Declara o estado editorial, o acesso à gestão de contas e a situação de publicação e conferência.
-- [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Executa requisições do editor e fornece ao formulário o estado de envio e erro.
-- [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, inclusive `categorias`, `disciplinas` e `etapas`, os identificadores históricos, as ferramentas e a edição de pistas de questões.
+- [model.ts](../../services/frontend/src/features/editor/session/model.ts) — Carrega a sessão administrativa e, conforme a rota, as contagens da **Visão geral**, as contas, as políticas, as seções do site, o histórico, a coleção ou o registro, com as opções de vínculo, a família da categoria ou da disciplina e, num registro novo, o vínculo recebido por `?categoria=` ou `?disciplina=`.
+- [state.ts](../../services/frontend/src/features/editor/session/state.ts) — Declara o estado editorial, com contagens, alterações recentes, família e vínculo pré-preenchido, o acesso à gestão de contas e as etiquetas de publicação e conferência.
+- [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Lê os dados da API durante a renderização, executa as gravações do editor com o token CSRF e sem redirecionamentos e fornece às telas o estado de envio e o aviso de resultado.
+- [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, inclusive `categorias`, `disciplinas` e `etapas`, o identificador no caminho ou no parâmetro histórico `id`, as ferramentas, como `politicas` e `secoes`, os endereços antigos da transferência e da senha e a edição de pistas de questões.
 
 **[features/editor/students/](../../services/frontend/src/features/editor/students/)**
 
-- [index.ts](../../services/frontend/src/features/editor/students/index.ts) — Expõe a lista administrativa de estudantes e o painel de acesso.
-- [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta configurações e página de contas em paralelo e descreve a situação de cada conta.
-- [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Reúne a busca e a lista paginada das contas no conteúdo principal e as políticas de acesso e o cadastro na coluna lateral.
-- [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta os controles de acesso obrigatório, cadastro público e confirmação de e-mail. Identifica os valores definidos pelo ambiente e preserva as preferências salvas.
-- [accounts.tsx](../../services/frontend/src/features/editor/students/accounts.tsx) — Cria contas com cargo e permite à administração mudar o cargo ou desativar um estudante.
+- [index.ts](../../services/frontend/src/features/editor/students/index.ts) — Expõe as contas, as políticas de acesso e suas consultas.
+- [model.ts](../../services/frontend/src/features/editor/students/model.ts) — Consulta a página de contas com a busca por e-mail e as políticas de acesso e descreve a situação de cada conta.
+- [panel.tsx](../../services/frontend/src/features/editor/students/panel.tsx) — Apresenta **Contas cadastradas** com a contagem, a busca por e-mail, a tabela de e-mail, cargo e situação e a paginação, seguidas do cadastro de conta.
+- [settings.tsx](../../services/frontend/src/features/editor/students/settings.tsx) — Apresenta em **Políticas de acesso** a caixa **Acesso à plataforma**, com as chaves de acesso obrigatório, cadastro público e confirmação de e-mail, trava as que o ambiente define, com o aviso correspondente, e grava só as editáveis por **Salvar configurações**, no rodapé da caixa.
+- [accounts.tsx](../../services/frontend/src/features/editor/students/accounts.tsx) — Apresenta a caixa **Criar conta**, para estudantes, editores e administradores, com **E-mail**, **Cargo** e **Senha** na grade de campos e o envio no rodapé da caixa, e desenha cada conta como linha da tabela, com **Editar acesso**, que abre uma janela para mudar o cargo ou desativar a conta numa chave.
 
 **[features/editor/transfer/](../../services/frontend/src/features/editor/transfer/)**
 
 - [archive.ts](../../services/frontend/src/features/editor/transfer/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
-- [imports.tsx](../../services/frontend/src/features/editor/transfer/imports.tsx) — Seleciona os arquivos de importação e acompanha o envio dos volumes do lote atual.
-- [index.ts](../../services/frontend/src/features/editor/transfer/index.ts) — Expõe a tela de transferência usada pelo painel editorial.
-- [transfer.tsx](../../services/frontend/src/features/editor/transfer/transfer.tsx) — Solicita o plano de exportação, expande os volumes em ordem para download e incorpora a importação.
-- [upload.ts](../../services/frontend/src/features/editor/transfer/upload.ts) — Prepara os volumes do lote e retoma o envio no primeiro volume ainda pendente.
+- [imports.tsx](../../services/frontend/src/features/editor/transfer/imports.tsx) — Apresenta **Importar pacote** com a área de escolha dos arquivos, envia os volumes do lote em ordem, retoma o envio em **Continuar importação** e mostra o progresso e, ao concluir, o recibo.
+- [index.ts](../../services/frontend/src/features/editor/transfer/index.ts) — Expõe a importação usada pela página **Importação e exportação**.
+- [receipt.tsx](../../services/frontend/src/features/editor/transfer/receipt.tsx) — Soma os registros importados de cada volume e apresenta o recibo com as coleções em português e as categorias provisórias criadas, cada uma com o link para receber um nome.
+- [upload.ts](../../services/frontend/src/features/editor/transfer/upload.ts) — Prepara os volumes do lote, com o limite de 24 MiB e a conversão dos ZIPs, envia cada volume e retoma o envio no primeiro volume ainda pendente.
 
 **[features/editor/utilities/](../../services/frontend/src/features/editor/utilities/)**
 
 - [index.ts](../../services/frontend/src/features/editor/utilities/index.ts) — Expõe o cadastro rápido de instituições e o envio de arquivos.
-- [panel.tsx](../../services/frontend/src/features/editor/utilities/panel.tsx) — Abre o formulário em um painel expansível, envia o cadastro e oferece a edição do registro criado.
+- [panel.tsx](../../services/frontend/src/features/editor/utilities/panel.tsx) — Abre o formulário numa linha expansível acima da coleção, envia o cadastro da instituição ou o arquivo e oferece a edição do registro criado.
 - [fields.tsx](../../services/frontend/src/features/editor/utilities/fields.tsx) — Declara os campos do envio de arquivos e do cadastro de instituições com suas dicas.
+
+**[features/editor/visibility/](../../services/frontend/src/features/editor/visibility/)**
+
+- [index.ts](../../services/frontend/src/features/editor/visibility/index.ts) — Expõe as seções do site, sua leitura e a página **Seções do site**.
+- [model.ts](../../services/frontend/src/features/editor/visibility/model.ts) — Declara as seis seções do site com o nome e o que cada uma reúne, lê e grava a visibilidade em `/api/admin/sections`, descarta chaves desconhecidas e valores inválidos e separa só as seções alteradas.
+- [panel.tsx](../../services/frontend/src/features/editor/visibility/panel.tsx) — Apresenta uma chave por seção em **Seções do site** e fecha a caixa com o rodapé que reúne a nota com quantas seções estão visíveis, **Desfazer alterações**, enquanto houver mudanças pendentes, e **Salvar seções**, que envia só as alterações. Num conflito 409, recarrega o estado atual e avisa que outra pessoa mudou as seções.
 
 </details>
 
@@ -303,25 +320,54 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/access/](../../services/frontend/src/features/identity/access/)**
 
 - [index.ts](../../services/frontend/src/features/identity/access/index.ts) — Expõe navegação após autenticação e sincronização do estado de acesso entre abas.
-- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão, confere em todos os modos o dono das leituras sem rede do aparelho e, no modo privado, esconde a página ao sair.
+- [browser.ts](../../services/frontend/src/features/identity/access/browser.ts) — Inicializa a observação da sessão, confere em todos os modos o dono das leituras sem rede do aparelho, liga a janela de acesso para quem não entrou e, no modo privado, esconde a página ao sair.
 - [fragment.ts](../../services/frontend/src/features/identity/access/fragment.ts) — Retira o token da URL e só guarda o fragmento em memória quando o fluxo pode usá-lo.
 - [tabs.ts](../../services/frontend/src/features/identity/access/tabs.ts) — Comunica a troca de sessão entre abas, invalida páginas restauradas após a troca e abre canais de atualização quando o navegador os permite.
 
 **[features/identity/layout/](../../services/frontend/src/features/identity/layout/)**
 
 - [index.ts](../../services/frontend/src/features/identity/layout/index.ts) — Expõe o componente de identidade para o navegador e o Worker.
-- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Resolve o título e a etapa de conta das rotas de identidade e associa cada fluxo ao rótulo da janela e à ilustração.
+- [route.ts](../../services/frontend/src/features/identity/layout/route.ts) — Declara os títulos das telas de conta e das quatro páginas de **Minha conta** e a frase de abertura da entrada, `entryLead`, que a página e a janela de acesso compartilham, e resolve a tela pelo caminho ou pelo parâmetro `conta`, levando à entrada quem abre uma página de configurações sem sessão.
 - [navigation.ts](../../services/frontend/src/features/identity/layout/navigation.ts) — Mantém o endereço de confirmação em memória e acompanha a mudança de etapa na aba.
-- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe as telas de conta com o caminho ou o retorno, a faixa de título focável com a ilustração e a etapa animada, e leva o foco ao título quando a etapa muda.
-- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Seleciona a etapa exibida, determina a rota de entrada conforme a política de acesso e abre a entrada e a recuperação nas telas de conta.
+- [status.tsx](../../services/frontend/src/features/identity/layout/status.tsx) — Compõe o cartão das telas públicas de conta, sem ícone, com o retorno ao início ou ao login, o título focável, a descrição e a etapa animada. O contexto `IdentityFrame` troca a moldura: na página, o cartão usa `h1`, atualiza o título da aba e leva o foco ao título quando ele muda; na janela de acesso, usa `h2` como nome da janela e dispensa o retorno ao início.
+- [page.tsx](../../services/frontend/src/features/identity/layout/page.tsx) — Escolhe a tela pela rota: as páginas de **Minha conta** com a sessão e, no cartão de conta, o cadastro, a confirmação do e-mail, a entrada e a recuperação, com o endereço de entrada conforme a política de acesso.
+
+**[features/identity/dialog/](../../services/frontend/src/features/identity/dialog/)**
+
+- [index.ts](../../services/frontend/src/features/identity/dialog/index.ts) — Expõe `watchDialog`, que liga a janela de acesso, e `openAccess`, que abre um passo da janela por código.
+- [links.ts](../../services/frontend/src/features/identity/dialog/links.ts) — Declara os passos da janela (`entrar`, `cadastro`, `confirmacao`, `recuperar` e `equipe`), lê o passo de `?acesso=` ou dos endereços antigos (`/entrar`, `/cadastro` e `/?conta=`) e aceita em `next` só caminhos relativos da mesma origem. `withStep` grava ou retira do endereço o passo e o destino, e `arrival` escolhe a chegada depois da entrada: o `next`, o painel com login obrigatório ou a mesma página sem o passo.
+- [watch.ts](../../services/frontend/src/features/identity/dialog/watch.ts) — Liga a janela para quem não entrou: troca os endereços antigos de entrada, cadastro, confirmação e recuperação pelo início com `?acesso=`, intercepta por delegação os cliques sem tecla modificadora nos links de entrada da mesma origem e no **Acesso da equipe** do menu **Mais** e acompanha **Voltar** e **Avançar** pelo `popstate`. `openAccess` grava o passo e o `next` seguro numa nova entrada do histórico, ou substitui a atual ao trocar de passo, e carrega `host.tsx` só no primeiro uso.
+- [host.tsx](../../services/frontend/src/features/identity/dialog/host.tsx) — Monta numa raiz React própria o `<dialog>` de acesso, que abre como modal, consulta a sessão, mostra o passo pedido ou o aviso **Acesso indisponível** e leva o foco ao primeiro campo. Fecha com Escape, **Fechar** ou um clique no fundo, exceto durante um envio ou com o foco num aviso, volta no histórico quando a abertura criou uma entrada, anima a saída e devolve o foco a quem abriu ou ao botão do menu, já fechado, que continha esse controle.
+- [steps.tsx](../../services/frontend/src/features/identity/dialog/steps.tsx) — Escolhe o conteúdo da janela pelo passo: a entrada com a frase de abertura, que leva ao destino calculado por `arrival`; o cadastro e a confirmação do e-mail, com o endereço trocado para `confirmacao` depois do cadastro; a recuperação com o retorno ao login; e o acesso da equipe, carregado sob demanda, que leva a `next` ou a `/admin` e vai direto à área editorial quando já existe sessão editorial. Com login obrigatório, o passo `equipe` usa a entrada de estudante, e `Waiting` mostra o esqueleto enquanto a sessão carrega.
 
 **[features/identity/account/](../../services/frontend/src/features/identity/account/)**
 
-- [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe a tela da conta autenticada.
-- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Organiza Minha conta em painéis de acesso e de verificação em duas etapas ao lado da coluna de perfil.
-- [profile.tsx](../../services/frontend/src/features/identity/account/profile.tsx) — Mostra na coluna lateral o painel de perfil com avatar, nome ou e-mail com quebra antes da arroba e cargo, e reúne o painel editorial e a saída da conta.
-- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Expande a linha do nome de usuário para definir, editar ou remover o identificador opcional da conta.
-- [password.tsx](../../services/frontend/src/features/identity/account/password.tsx) — Expande a linha de senha, envia a alteração e volta ao login após a revogação das sessões.
+- [index.ts](../../services/frontend/src/features/identity/account/index.ts) — Expõe as páginas de **Minha conta**.
+- [account.tsx](../../services/frontend/src/features/identity/account/account.tsx) — Monta as páginas de **Minha conta** na moldura de configurações, com o título e a descrição de cada uma, e escolhe entre **Perfil**, **Segurança**, **Aparência** e **Caderno**, relendo a sessão quando os métodos de verificação mudam.
+- [profile.tsx](../../services/frontend/src/features/identity/account/profile.tsx) — Apresenta o **Perfil** com o e-mail, que quebra antes da arroba, o nome de usuário, o cargo com o que ele permite e a seção **Sessão**, em que **Sair da conta** encerra a sessão e leva à entrada.
+- [username.tsx](../../services/frontend/src/features/identity/account/username.tsx) — Expande a linha do nome de usuário, que mostra o nome atual, para definir, editar ou remover o identificador opcional da conta, com a regra de formato junto ao campo.
+
+**[features/identity/security/](../../services/frontend/src/features/identity/security/)**
+
+- [index.ts](../../services/frontend/src/features/identity/security/index.ts) — Expõe a página **Segurança** de Minha conta.
+- [page.tsx](../../services/frontend/src/features/identity/security/page.tsx) — Monta a página **Segurança** com a troca de senha na seção **Acesso**, a verificação em duas etapas e a recuperação de senha.
+- [password.tsx](../../services/frontend/src/features/identity/security/password.tsx) — Expande a linha **Senha** para trocar a senha atual pela nova e leva à entrada com o aviso de senha alterada, porque a troca encerra as sessões.
+- [recovery.tsx](../../services/frontend/src/features/identity/security/recovery.tsx) — Informa em **Recuperação de senha** se o link por e-mail está disponível e explica como usá-lo, com o prazo de 15 minutos e o código do autenticador pedido às contas com TOTP.
+
+**[features/identity/preferences/](../../services/frontend/src/features/identity/preferences/)**
+
+- [index.ts](../../services/frontend/src/features/identity/preferences/index.ts) — Expõe as páginas **Aparência** e **Caderno** de Minha conta.
+- [appearance.tsx](../../services/frontend/src/features/identity/preferences/appearance.tsx) — Apresenta a página **Aparência** com o grupo de rádios **Tema da interface**, em controle segmentado com **Claro**, **Escuro** e **Sistema**, e o botão **Pausar animações**, que troca o rótulo para **Retomar animações**. Os dois controles usam os mesmos ganchos do painel de aparência do cabeçalho.
+- [notebook.tsx](../../services/frontend/src/features/identity/preferences/notebook.tsx) — Apresenta a página **Caderno** com **Abrir meu caderno** e a linha perigosa **Apagar meu caderno**, e anuncia a exclusão concluída.
+- [erase.tsx](../../services/frontend/src/features/identity/preferences/erase.tsx) — Confirma **Apagar meu caderno** numa janela que começa em **Cancelar**, envia `DELETE /api/notebook`, ignora Escape enquanto a exclusão aguarda, mostra a recusa na própria janela e fecha com a animação de saída.
+
+**[features/identity/settings/](../../services/frontend/src/features/identity/settings/)**
+
+- [index.ts](../../services/frontend/src/features/identity/settings/index.ts) — Expõe a moldura e o cabeçalho das páginas de configurações, a seção e a linha expansível, o grupo **Conta** e o menu da conta.
+- [frame.tsx](../../services/frontend/src/features/identity/settings/frame.tsx) — Define a moldura das páginas de configurações, centralizada ou larga, e o cabeçalho com o caminho opcional, o título focável, a descrição, as ações e um conteúdo extra, como abas.
+- [rows.tsx](../../services/frontend/src/features/identity/settings/rows.tsx) — Oferece a seção de configurações com título, descrição e conteúdo lateral, em linhas ou em blocos, com o `footer` opcional que fecha a caixa, como o rodapé de ações, e a linha expansível que abre um formulário curto pelo botão com a seta.
+- [links.ts](../../services/frontend/src/features/identity/settings/links.ts) — Declara o grupo **Conta** do menu de configurações com **Perfil**, **Segurança**, **Aparência** e **Caderno**, cada um com ícone e palavras-chave para a busca.
+- [menu.ts](../../services/frontend/src/features/identity/settings/menu.ts) — Monta o menu **Configurações da conta** com o nome de quem entrou e o grupo **Conta**, seguido dos grupos da equipe só para editores e administradores.
 
 **[features/identity/password/](../../services/frontend/src/features/identity/password/)**
 
@@ -332,9 +378,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 
 - [index.ts](../../services/frontend/src/features/identity/screen/index.ts) — Expõe os formulários de login, cadastro e verificação ao componente de página.
-- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta instruções para confirmar o e-mail, mostra o endereço informado e permite reenvio depois do cadastro na mesma aba.
-- [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha, anuncia a troca de senha concluída e abre o desafio de segundo fator quando a API exige.
-- [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Renderiza o cadastro de estudante conforme a política da instalação, com os avisos de cadastro fechado e recebido.
+- [inbox.tsx](../../services/frontend/src/features/identity/screen/inbox.tsx) — Apresenta no cartão de conta as instruções para confirmar o e-mail, com o prazo do link, mostra o endereço informado e permite o reenvio depois do cadastro na mesma aba.
+- [login.tsx](../../services/frontend/src/features/identity/screen/login.tsx) — Autentica com e-mail e senha, oferece **Lembrar de mim**, **Esqueci minha senha** quando a recuperação está disponível e **Criar conta** quando o cadastro está aberto, anuncia a troca de senha concluída e abre o desafio de segundo fator quando a API exige. Ao concluir, segue para o destino recebido em `target`, como o que a janela de acesso calcula, ou para o destino seguro do endereço.
+- [register.tsx](../../services/frontend/src/features/identity/screen/register.tsx) — Apresenta no cartão de conta o cadastro de estudante conforme a política da instalação, leva à confirmação do e-mail quando ela é exigida e mostra os avisos de cadastro fechado e recebido.
 - [verify.tsx](../../services/frontend/src/features/identity/screen/verify.tsx) — Retira o token do fragmento da URL e anima o conteúdo ao passar das instruções à verificação e à confirmação do e-mail.
 
 **[features/identity/session/](../../services/frontend/src/features/identity/session/)**
@@ -343,30 +389,30 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [model.ts](../../services/frontend/src/features/identity/session/model.ts) — Valida o estado de autenticação retornado pela API e traduz cargos para a interface.
 - [request.ts](../../services/frontend/src/features/identity/session/request.ts) — Consulta e altera os recursos de conta no mesmo domínio com cache desativado.
 - [scope.ts](../../services/frontend/src/features/identity/session/scope.ts) — Deriva nomes distintos de armazenamento local a partir do identificador opaco do estudante.
-- [navigation.ts](../../services/frontend/src/features/identity/session/navigation.ts) — Mantém filtros de estudo conhecidos no destino pós-login e remove destinos externos e dados privados.
+- [navigation.ts](../../services/frontend/src/features/identity/session/navigation.ts) — Reconhece os endereços das telas de conta, inclusive as páginas de **Minha conta**, e monta em `homeEntry` o redirecionamento de quem não tem sessão quando o login é obrigatório: a entrada, o cadastro e os caminhos protegidos vão para a janela no início (`/?acesso=entrar` ou `/?acesso=cadastro`), com `next` nos caminhos de estudo, e a verificação do e-mail continua em `/?conta=verificar`. Mantém filtros de estudo conhecidos no destino pós-login, que leva ao **Perfil** por padrão, e remove destinos externos e dados privados.
 
 **[features/identity/recovery/](../../services/frontend/src/features/identity/recovery/)**
 
 - [index.ts](../../services/frontend/src/features/identity/recovery/index.ts) — Expõe o pedido de link e a redefinição da senha.
-- [request.tsx](../../services/frontend/src/features/identity/recovery/request.tsx) — Envia o e-mail informado e apresenta a mesma confirmação para todos os endereços.
+- [request.tsx](../../services/frontend/src/features/identity/recovery/request.tsx) — Envia o e-mail informado e apresenta a mesma confirmação para todos os endereços. Sem recuperação disponível, mostra a explicação da recuperação indisponível com **Voltar para o login** apontando para o endereço recebido em `login`.
 - [challenge.ts](../../services/frontend/src/features/identity/recovery/challenge.ts) — Consulta o método exigido pelo link, obtém a prova correspondente e renova o desafio de passkey quando o estudante tenta novamente.
-- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Mostra a disponibilidade do fluxo e encaminha um token presente ao formulário de redefinição.
+- [reset.tsx](../../services/frontend/src/features/identity/recovery/reset.tsx) — Encaminha um token presente ao formulário de redefinição, mostra a espera enquanto lê o fragmento e a falha quando falta o token e, sem recuperação disponível, a explicação com **Voltar para o login** apontando para o endereço recebido em `login`.
 - [form.tsx](../../services/frontend/src/features/identity/recovery/form.tsx) — Mostra a senha nova e a prova exigida, confirma a troca e encaminha ao login.
 
 **[features/identity/controls/](../../services/frontend/src/features/identity/controls/)**
 
-- [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de confirmação, os campos rotulados de e-mail e credenciais e a janela modal usados pela conta de estudante.
-- [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Monta o formulário em linhas de campo com a classe do contexto, reúne os botões na linha de ações, mantém a largura do botão enquanto aguarda e anuncia o resultado.
+- [index.ts](../../services/frontend/src/features/identity/controls/index.ts) — Expõe o formulário de ação, os campos rotulados de e-mail, senha e credenciais, o aviso, a janela modal e o fechamento animado das janelas, usados pelas telas de conta e pela área editorial.
+- [action.tsx](../../services/frontend/src/features/identity/controls/action.tsx) — Monta o formulário com a classe do contexto, reúne **Cancelar** e o envio na linha de ações ou no rodapé entregue por `footer`, como o das caixas de configurações, troca o rótulo do botão por **Aguarde…** sem mudar a largura, mostra a recusa ligada aos campos, abaixo do botão ou acima do rodapé, e anuncia o resultado.
 - [submission.ts](../../services/frontend/src/features/identity/controls/submission.ts) — Controla o envio do formulário, evita submissões simultâneas e converte falhas em avisos de confirmação.
-- [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Mantém a janela modal aberta até concluir a transição de saída e devolve o foco ao controle de origem.
+- [dialog.tsx](../../services/frontend/src/features/identity/controls/dialog.tsx) — Mantém a janela modal de conta aberta até concluir a transição de saída e devolve o foco ao controle de origem. `closeModal` fecha outras janelas nativas depois da animação de saída, como a janela de acesso, a exclusão de registro e **Apagar meu caderno**.
 - [field.tsx](../../services/frontend/src/features/identity/controls/field.tsx) — Associa rótulo, campo e dica pelo identificador nos formulários de conta e oferece os campos de e-mail e de credenciais.
 
 **[features/identity/factors/](../../services/frontend/src/features/identity/factors/)**
 
 - [index.ts](../../services/frontend/src/features/identity/factors/index.ts) — Expõe a gestão dos métodos de verificação da conta.
-- [account.tsx](../../services/frontend/src/features/identity/factors/account.tsx) — Apresenta os métodos ativos e abre os diálogos para configurar ou remover um método.
-- [passkeys.tsx](../../services/frontend/src/features/identity/factors/passkeys.tsx) — Apresenta a linha de passkeys com o cadastro e cada passkey pelo nome, data e ação de remoção.
-- [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos e apresenta a linha do aplicativo autenticador e o estado de carregamento.
+- [account.tsx](../../services/frontend/src/features/identity/factors/account.tsx) — Reúne na seção **Verificação em duas etapas** a situação **Ativada** ou **Desativada**, o aviso de conta sem segundo método, os métodos cadastrados, o carregamento e a falha com **Tentar novamente**, e abre a janela para configurar ou remover um método, levando o foco ao título ao concluir.
+- [passkeys.tsx](../../services/frontend/src/features/identity/factors/passkeys.tsx) — Apresenta a linha **Passkeys** com **Cadastrar passkey** e a lista das passkeys cadastradas, cada uma com o nome, a data e a remoção.
+- [registry.tsx](../../services/frontend/src/features/identity/factors/registry.tsx) — Carrega o inventário autenticado de métodos, descartando respostas antigas, e apresenta a linha do aplicativo autenticador, com a configuração ou a remoção, as passkeys e o estado de carregamento.
 
 **[features/identity/setup/](../../services/frontend/src/features/identity/setup/)**
 
@@ -386,7 +432,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [challenge.tsx](../../services/frontend/src/features/identity/verification/challenge.tsx) — Oferece as passkeys e o aplicativo autenticador disponíveis para confirmar o acesso atual.
 - [methods.tsx](../../services/frontend/src/features/identity/verification/methods.tsx) — Exibe o método disponível ou um grupo acessível de opções de segundo fator.
 - [recovery.tsx](../../services/frontend/src/features/identity/verification/recovery.tsx) — Apresenta a nova senha e a prova exigida na redefinição, a verificação do link em andamento e a falha que pede outra tentativa ou outro link.
-- [status.tsx](../../services/frontend/src/features/identity/verification/status.tsx) — Apresenta os avisos de confirmação, alerta e falha da recuperação com título e tom e o aviso de recuperação indisponível.
+- [status.tsx](../../services/frontend/src/features/identity/verification/status.tsx) — Apresenta os avisos de confirmação, alerta e falha da recuperação com título e tom. `RecoveryUnavailable` explica, sem tom de alerta, que a instalação não envia e-mails de recuperação, lista os próximos passos em **Como voltar a entrar** e oferece **Voltar para o login** como ação principal.
 
 **[features/identity/webauthn/](../../services/frontend/src/features/identity/webauthn/)**
 
@@ -894,21 +940,29 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/search/index.ts) — Expõe a busca rápida do cabeçalho, o carregador de resultados e a página de pesquisa completa.
 
+**[features/search/data/](../../services/frontend/src/features/search/data/)**
+
+- [index.ts](../../services/frontend/src/features/search/data/index.ts) — Reúne a consulta ao acervo, os atalhos iniciais, os tipos e filtros dos resultados e a nomeação das áreas.
+- [model.ts](../../services/frontend/src/features/search/data/model.ts) — Define o tamanho da página e os atalhos para a biblioteca de aulas, o banco de questões e a oficina de redação e consulta o acervo a partir de dois caracteres, convertendo cada grupo da resposta em resultados.
+- [result.ts](../../services/frontend/src/features/search/data/result.ts) — Converte um item encontrado no título, no tipo, no contexto em partes separadas, no ícone, no destino e na área de cada aula, estratégia, questão ou proposta de redação.
+- [kinds.ts](../../services/frontend/src/features/search/data/kinds.ts) — Declara os quatro tipos de resultado com a cor de área e lê `tipo` e `area` do endereço para filtrar os resultados e montar as facetas **Tipo** e **Área** com as contagens, omitindo a faceta de uma só opção quando ela não está aplicada.
+- [areas.ts](../../services/frontend/src/features/search/data/areas.ts) — Troca o identificador das áreas pelo nome da categoria e consulta o catálogo só quando algum resultado chegou sem esse nome.
+
 **[features/search/finder/](../../services/frontend/src/features/search/finder/)**
 
 - [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Vincula as sugestões ao termo consultado e descarta respostas antigas.
 - [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões.
 - [index.ts](../../services/frontend/src/features/search/finder/index.ts) — Expõe o componente de busca rápida `Finder`.
-- [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo por atalho e calcula o próximo item da lista ao usar as setas.
-- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis com a opção ativa da busca rápida.
+- [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo pelos atalhos de teclado e pelos botões marcados com `data-search-focus`, abrindo antes a folha da busca no celular, e calcula o próximo item da lista ao usar as setas.
+- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis, com a opção ativa invertida por inteiro e o tipo e o contexto em partes separadas, e o link para todos os resultados.
 
 **[features/search/query/](../../services/frontend/src/features/search/query/)**
 
-- [groups.tsx](../../services/frontend/src/features/search/query/groups.tsx) — Agrupa os resultados por tipo de material em painéis de linhas com a cor da área e oferece atalhos às seções quando não há resultados.
-- [index.ts](../../services/frontend/src/features/search/query/index.ts) — Expõe a consulta ao acervo, as sugestões iniciais e a página de resultados.
-- [model.ts](../../services/frontend/src/features/search/query/model.ts) — Define o tamanho da página e consulta o acervo para o termo pesquisado.
-- [result.ts](../../services/frontend/src/features/search/query/result.ts) — Converte um item encontrado em título, metadados e destino apropriados ao seu tipo.
-- [results.tsx](../../services/frontend/src/features/search/query/results.tsx) — Carrega a consulta da URL e apresenta a faixa de busca com o campo, o botão e a situação da consulta acima dos resultados ou atalhos.
+- [empty.tsx](../../services/frontend/src/features/search/query/empty.tsx) — Apresenta os estados sem termo, com o convite **Buscar no Atlas**, que leva à busca do topo, e sem resultados, com dicas para ajustar o termo, ambos seguidos dos atalhos de **Comece por uma seção**.
+- [filters.tsx](../../services/frontend/src/features/search/query/filters.tsx) — Monta os filtros dos resultados com a `FilterBar` compartilhada, sem campo de busca (`search={false}`), com os menus de **Tipo** e **Área**, conserva o termo da página por `keep` e informa o total filtrado.
+- [groups.tsx](../../services/frontend/src/features/search/query/groups.tsx) — Agrupa os resultados por tipo em caixas na cor da área, com a contagem no título, desenha cada resultado com o tipo e as partes do contexto na linha `.meta`, separados por pontos, e leva ao banco de questões quando a página de questões fica cheia.
+- [index.ts](../../services/frontend/src/features/search/query/index.ts) — Expõe o carregador e a página de resultados.
+- [results.tsx](../../services/frontend/src/features/search/query/results.tsx) — Carrega a consulta da URL com os nomes das áreas e apresenta a página **Busca no acervo**, sem campo próprio, com a situação da consulta em texto no cabeçalho, sem marcador de cor, os filtros, os grupos de resultados e os estados sem termo e sem resultados.
 
 </details>
 

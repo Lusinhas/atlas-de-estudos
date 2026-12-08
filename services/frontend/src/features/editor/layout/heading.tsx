@@ -2,89 +2,69 @@ import {
   areas,
   collections,
   type Section,
+  section,
   sections,
 } from "~/features/editor/navigation";
-import { recordDisplay } from "~/features/editor/records/display";
+import { recordHeading } from "~/features/editor/records/display";
 import type { EditorState } from "~/features/editor/session";
-import { Icon } from "~/ui/elements";
 import type { CrumbStep } from "~/ui/page";
 
-const home: CrumbStep = { label: "Administração do Atlas", href: "/admin" };
-const creatable = new Set<string>(collections);
-const hints = "Prepare a ajuda que o estudante poderá abrir durante a resolução.";
-
-export function Actions({ state }: { state: EditorState }) {
-  return creatable.has(state.section) && !state.id ? (
-    <div className="actions">
-      <a className="button primary" href={`/admin/${state.section}/novo`}>
-        <Icon name="plus" size={16} />
-        Criar registro
-      </a>
-    </div>
-  ) : null;
+export interface Heading {
+  title: string;
+  description?: string;
+  trail?: CrumbStep[];
+  area?: string;
+  wide: boolean;
 }
 
-export function intro(state: EditorState, key?: Section) {
-  if (state.mode === "pistas") {
-    const number = state.item?.number;
-    const eyebrow = number == null ? "Questão" : `Questão ${String(number)}`;
+const home: CrumbStep = { label: "Área editorial", href: "/admin" };
+const narrow = new Set<string>(["politicas", "secoes", "conta", "transferir"]);
+const overview: Heading = {
+  title: "Visão geral",
+  description: "Acompanhe o acervo e comece uma tarefa editorial.",
+  wide: true,
+};
 
-    return { title: "Editar pistas", eyebrow, description: hints, area: "questions" };
-  }
+export function heading(state: EditorState): Heading {
+  const key = section(state);
 
   if (!key) {
-    const description = "Altere a senha usada para entrar na administração.";
-
-    return {
-      title: "Conta editorial",
-      eyebrow: "Área editorial",
-      description,
-      area: undefined,
-    };
+    return overview;
   }
 
   const [title, , summary] = sections[key];
+  const area = areas[key];
 
   if (!state.id) {
-    return { title, eyebrow: group(key), description: summary, area: areas[key] };
+    return { title, description: summary, area, wide: !narrow.has(key) };
   }
 
-  const record = state.item && recordDisplay(key, state.item).title;
-  const description = record ? undefined : "Preencha os campos do novo registro.";
-  const heading = recordTitle(state, key);
+  const record = recordTitle(state, key);
+  const collection = { label: title, href: `/admin/${key}` };
 
-  return { title: heading, eyebrow: title, description, area: areas[key] };
+  return { title: record, trail: trail(state, collection, record), area, wide: true };
 }
 
-function group(key: Section) {
-  if (creatable.has(key)) {
-    return "Coleção editorial";
-  }
-
-  const restricted = key === "auditoria" || key === "estudantes";
-
-  return restricted ? "Administração" : "Ferramenta do acervo";
+export function creates(state: EditorState) {
+  return collections.includes(state.section as Section) && !state.id;
 }
 
-export function steps(state: EditorState, key?: Section): CrumbStep[] {
-  if (!key) {
-    return [home, { label: "Conta editorial" }];
+export function questionRecord(state: EditorState) {
+  return state.section === "questoes" && !!state.item;
+}
+
+function trail(state: EditorState, collection: CrumbStep, record: string) {
+  if (state.mode !== "pistas") {
+    return [home, collection, { label: record }];
   }
 
-  const collection = { label: sections[key][0], href: `/admin/${key}` };
-  const record = { label: recordTitle(state, key) };
+  const href = `/admin/questoes/${encodeURIComponent(state.id)}`;
 
-  if (state.mode === "pistas") {
-    const href = `/admin/${key}/${encodeURIComponent(state.id)}`;
-
-    return [home, collection, { ...record, href }, { label: "Editar pistas" }];
-  }
-
-  return state.id ? [home, collection, record] : [home, { label: collection.label }];
+  return [home, collection, { label: record, href }, { label: "Pistas" }];
 }
 
 function recordTitle(state: EditorState, key: Section) {
-  const record = state.item && recordDisplay(key, state.item).title;
+  const record = state.item && recordHeading(key, state.item);
 
   return record || (state.item ? "Editar registro" : "Novo registro");
 }

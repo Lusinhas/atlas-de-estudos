@@ -17,13 +17,25 @@ export function useSearchShortcut(input: RefObject<HTMLInputElement | null>) {
       ) {
         event.preventDefault();
         reveal(input.current);
-        input.current?.focus();
+      }
+    }
+
+    function invite(event: MouseEvent) {
+      const target = event.target instanceof Element ? event.target : null;
+
+      if (target?.closest("[data-search-focus]")) {
+        event.preventDefault();
+        reveal(input.current);
       }
     }
 
     window.addEventListener("keydown", focus);
+    document.addEventListener("click", invite);
 
-    return () => window.removeEventListener("keydown", focus);
+    return () => {
+      window.removeEventListener("keydown", focus);
+      document.removeEventListener("click", invite);
+    };
   }, [input]);
 }
 
@@ -33,6 +45,8 @@ function reveal(input: HTMLInputElement | null) {
   if (sheet && !sheet.checkVisibility()) {
     sheet.showPopover();
   }
+
+  input?.focus();
 }
 
 export function nextIndex(current: number, size: number, forward: boolean) {

@@ -40,7 +40,7 @@ const sheets = [
   "editor",
   "documentation",
 ] as const;
-const shell: readonly string[] = ["ui", "search"];
+const shell: readonly string[] = ["ui", "search", "identity", "verification"];
 const sheetGroups: Record<string, readonly string[]> = {
   home: ["home"],
   study: ["study"],

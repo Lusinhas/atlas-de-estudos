@@ -1,4 +1,4 @@
-import { expect } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 import {
   enter,
   open,
@@ -7,8 +7,6 @@ import {
   tile,
 } from "~/features/disciplines/support/editor";
 import { test } from "~/platform/hosting/site";
-
-const focus = "rgb(255, 210, 74)";
 
 test("as setas escolhem o ícone, o foco aparece e a escolha é gravada", async ({
   page,
@@ -39,25 +37,33 @@ test("as setas escolhem o ícone, o foco aparece e a escolha é gravada", async 
   }
 
   const globe = radio(page, "Globo");
+  const chosen = tile(page, "Globo");
   await expect(globe).toBeFocused();
   await expect(globe).toBeChecked();
-  await expect(tile(page, "Globo")).toHaveCSS("outline-style", "solid");
-  await expect(tile(page, "Globo")).toHaveCSS("outline-color", focus);
+  await expect(chosen).toHaveCSS("outline-style", "solid");
+  await expect(chosen).toHaveCSS("outline-color", await token(page, "--focus"));
   await expect(tile(page, "Livro")).toHaveCSS("outline-style", "none");
-  const select = await page.evaluate(() => {
-    const probe = document.createElement("span");
-    probe.style.color = "var(--select)";
-    document.body.append(probe);
-    const color = getComputedStyle(probe).color;
-    probe.remove();
-    return color;
-  });
-  await expect(tile(page, "Globo")).toHaveCSS("background-color", select);
+  const ring = await chosen.evaluate((node) => getComputedStyle(node).outlineWidth);
+  expect(Number.parseFloat(ring)).toBeGreaterThanOrEqual(2);
+  const choice = await token(page, "--choice");
+  await expect(chosen).toHaveCSS("background-color", choice);
+  await expect(tile(page, "Livro")).not.toHaveCSS("background-color", choice);
 
   await page.getByLabel("Nome da categoria").press("Enter");
   await recordId(page, "categorias");
   await expect(radio(page, "Globo")).toBeChecked();
 });
+
+async function token(page: Page, name: string) {
+  return page.evaluate((property) => {
+    const probe = document.createElement("span");
+    probe.style.color = `var(${property})`;
+    document.body.append(probe);
+    const color = getComputedStyle(probe).color;
+    probe.remove();
+    return color;
+  }, name);
+}
 
 test("os alvos do seletor têm 44 px e a grade se ajusta a 320 px", async ({
   page,

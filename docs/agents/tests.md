@@ -13,27 +13,35 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
   - **features/**
 
+    - **access/**
+      - [dialog.spec.ts](../../tests/suites/features/access/dialog.spec.ts) — Na instalação aberta, no computador e no celular, abre a janela pelo **Entrar** do menu lateral e confere `?acesso=entrar` no endereço, o foco no e-mail, a ausência do ícone e a animação, troca para **Criar conta** e volta ao login sem fechar a janela e a fecha com Escape, devolvendo o foco a quem abriu, com **Fechar**, com um clique no fundo e com **Voltar** do navegador. Confere também a chegada com a sessão na mesma página, o acesso da equipe pelo menu **Mais** até a área editorial e os endereços antigos, que abrem a janela sem animação com movimento reduzido e mostram a página completa sem JavaScript.
+      - [landing.spec.ts](../../tests/suites/features/access/landing.spec.ts) — Com login obrigatório, confere que **Entrar** abre a janela sobre a apresentação do início público e devolve o foco ao fechar, que um caminho protegido e o cartão de um caminho levam o destino em `next` e voltam a ele depois da entrada e que um destino de outra origem termina no início.
+      - [support.ts](../../tests/suites/features/access/support.ts) — Localiza a janela de acesso pelo nome, abre **Entrar** no pé do menu lateral, passando pela gaveta no celular, preenche e envia as credenciais e confere a janela fechada sem `acesso` no endereço e a duração da animação de abertura conforme o movimento reduzido.
     - **disciplines/**
 
+      - **curriculum/**
+        - [family.spec.ts](../../tests/suites/features/disciplines/curriculum/family.spec.ts) — Segue da tabela de categorias para **Disciplinas desta categoria**, cria pelo registro uma disciplina com a categoria preenchida por `?categoria=` e, na disciplina ainda sem etapas, abre **Nova etapa nesta disciplina** com a disciplina preenchida.
       - **editor/**
-        - [catalog.spec.ts](../../tests/suites/features/disciplines/editor/catalog.spec.ts) — Cria pela área editorial uma categoria e uma disciplina com ícones 3D diferentes e uma etapa, confere a etapa com o nome da disciplina na aula, os ícones desenhados nos chips de áreas, na ficha do curso, na abertura da área e na página do curso, o nome da categoria nos dados da abertura e leva o nome de uma categoria editada à biblioteca e ao banco de questões.
-        - [errors.spec.ts](../../tests/suites/features/disciplines/editor/errors.spec.ts) — Mostra o identificador inválido junto ao campo, com foco e descrição acessível, sem perder o ícone escolhido, e a exclusão recusada de uma categoria com disciplinas junto da ação.
-        - [keyboard.spec.ts](../../tests/suites/features/disciplines/editor/keyboard.spec.ts) — Percorre o seletor de ícone com as setas, confere o foco âmbar e a seleção invertida, grava a escolha pelo teclado e mede alvos de 44 px e a grade de duas colunas sem rolagem lateral a 320 px.
-        - [upload.spec.ts](../../tests/suites/features/disciplines/editor/upload.spec.ts) — Exige a descrição e recusa o SVG antes do envio, envia um PNG como ícone próprio, grava a disciplina e confere a imagem na ficha da biblioteca e na abertura do curso.
+        - [catalog.spec.ts](../../tests/suites/features/disciplines/editor/catalog.spec.ts) — Cria pela área editorial uma categoria e uma disciplina com ícones 3D diferentes e uma etapa, confere a etapa com o nome da disciplina na aula, os ícones desenhados no título da prateleira da área, no cartão do curso e na abertura do curso, a área marcada no filtro da biblioteca e leva o nome de uma categoria editada ao filtro e à prateleira da biblioteca e ao filtro de áreas do banco de questões.
+        - [errors.spec.ts](../../tests/suites/features/disciplines/editor/errors.spec.ts) — Mostra o identificador inválido junto ao campo, com foco e descrição acessível, sem perder o ícone escolhido, e a exclusão recusada de uma categoria com disciplinas junto da ação, com a categoria mantida na tabela da coleção.
+        - [keyboard.spec.ts](../../tests/suites/features/disciplines/editor/keyboard.spec.ts) — Percorre o seletor de ícone com as setas, confere o contorno de foco com o token `--focus` e a escolhida com o fundo `--choice`, grava a escolha pelo teclado e mede alvos de 44 px e a grade de duas colunas sem rolagem lateral a 320 px.
+        - [upload.spec.ts](../../tests/suites/features/disciplines/editor/upload.spec.ts) — Exige a descrição e recusa o SVG antes do envio, envia um PNG como ícone próprio, grava a disciplina e confere a imagem no cartão da biblioteca e na abertura do curso.
       - **support/**
-        - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão e espera o desenho dos ícones 3D.
+        - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão, espera o endereço do registro salvo para ler o identificador e espera o desenho dos ícones 3D.
     - **documentation/**
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo e verifica os métodos HTTP aceitos pela página.
       - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas, inclusive em cores forçadas, e que o menu da documentação fecha com Escape, toque fora e retorno pelo histórico no celular.
     - **enrollment/**
 
-      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e as políticas de acervo, cadastro e confirmação definidas pelo ambiente sem alterar as preferências salvas.
+      - [access.spec.ts](../../tests/suites/features/enrollment/access.spec.ts) — Confere o cadastro fechado, o retorno à questão protegida e as políticas de acervo, cadastro e confirmação definidas pelo ambiente, nas chaves de **Políticas de acesso**, sem alterar as preferências salvas.
       - [confirmation.spec.ts](../../tests/suites/features/enrollment/confirmation.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o retorno ao login e o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
-      - [index.ts](../../tests/suites/features/enrollment/index.ts) — Preenche o cadastro público e confere o bloqueio de contas pendentes e a privacidade do endereço no navegador.
+      - [index.ts](../../tests/suites/features/enrollment/index.ts) — Abre o cadastro pelo link **Criar conta** da janela de acesso, entra e confere a marca de sessão `data-session="student"` e os métodos vazios em **Segurança**, o bloqueio de contas pendentes e a privacidade do endereço no navegador.
       - [manager.ts](../../tests/suites/features/enrollment/manager.ts) — Prepara um administrador no D1 da suíte e autentica sua sessão pela página inicial.
-      - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela interface, usa a mesma sessão no painel e verifica o bloqueio da gestão de contas.
+      - [roles.spec.ts](../../tests/suites/features/enrollment/roles.spec.ts) — Cria um editor pela tabela de contas, entra com a mesma sessão de estudante na área editorial e confere a **Visão geral**, o bloqueio das contas, da auditoria e das seções do site, a documentação da API sem as rotas administrativas e o menu **Área editorial** sem os links de contas, seções do site e auditoria.
 
     - **entry/**
+      - **editor/**
+        - [choices.spec.ts](../../tests/suites/features/entry/editor/choices.spec.ts) — Abre uma questão na área editorial e confere as alternativas com o campo **Opcional**, sem a lista **Gabarito** e com B marcada como correta, marca C pelo **Correta** da própria linha e verifica que **Salvar registro** grava `C` no gabarito lido pela API.
       - **home/**
         - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
         - [motion.spec.ts](../../tests/suites/features/entry/home/motion.spec.ts) — Confere a entrada da apresentação em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a apresentação e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL e o botão **Pausar animações** do painel de aparência, que para as cenas e continua valendo depois de recarregar.
@@ -41,8 +49,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **links/**
         - [links.spec.ts](../../tests/suites/features/entry/links/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
       - **team/**
-        - [session.ts](../../tests/suites/features/entry/team/session.ts) — Abre a sessão editorial pela API para os cenários da equipe e da navegação editorial.
-        - [team.spec.ts](../../tests/suites/features/entry/team/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la. Percorre busca, cadastro, área atual na navegação e histórico em tabela e confirma ou cancela a exclusão de um registro pela janela modal.
+        - [busy.spec.ts](../../tests/suites/features/entry/team/busy.spec.ts) — Confere que **Entrar na administração** troca o rótulo por **Aguarde…** sem mudar de largura e mostra a linha de espera, que para com as animações pausadas, e que o botão volta ao normal depois da recusa.
+        - [sections.spec.ts](../../tests/suites/features/entry/team/sections.spec.ts) — Oculta **Questões** em **Seções do site**, confere o envio só da mudança, a visibilidade pública e a entrada **Ocultação** no histórico e, num conflito 409, recarrega as chaves e explica que outra pessoa mudou as seções.
+        - [session.ts](../../tests/suites/features/entry/team/session.ts) — Abre a sessão editorial pela API e segura o pedido de entrada da equipe para os cenários que conferem o botão em espera.
+        - [team.spec.ts](../../tests/suites/features/entry/team/team.spec.ts) — Verifica o cartão de acesso da equipe na instalação de leitura aberta, a recusa da senha com uma única tentativa e a chegada à **Visão geral** ao corrigi-la, com a **Conta editorial**. Busca uma aula na tabela da coleção, cadastra uma instituição, filtra a auditoria e confirma ou cancela a exclusão de um registro pela janela modal.
 
     - **exams/**
       - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Confere o arquivo sem provas só com a busca, a instituição escolhida que conserva a busca digitada e o ano, a opção **Todas**, muitas instituições no menu, com busca própria e nomes longos que cabem no computador e na folha do celular, e os anos do mais recente ao mais antigo e as fases nos menus.
@@ -52,9 +62,9 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **identity/**
 
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
-      - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita o login e o encerramento de sessão pela interface.
-      - [index.ts](../../tests/suites/features/identity/index.ts) — Cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
-      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura, o fechamento e a devolução do foco nos diálogos de segurança, o cadastro de passkey e TOTP e o login com segunda etapa.
+      - [fixture.ts](../../tests/suites/features/identity/fixture.ts) — Prepara estudantes sintéticos em um D1 isolado e facilita pela interface o login, inclusive com a espera pela página de chegada, e o encerramento de sessão.
+      - [index.ts](../../tests/suites/features/identity/index.ts) — Abre a página **Segurança** depois da entrada, cadastra o aplicativo autenticador e a passkey pela interface e verifica os métodos efetivamente registrados.
+      - [mfa.spec.ts](../../tests/suites/features/identity/mfa.spec.ts) — Confere a abertura, o fechamento e a devolução do foco nos diálogos de segurança, o cadastro de passkey e TOTP, o login com segunda etapa e a remoção confirmada do último fator.
       - [privacy.spec.ts](../../tests/suites/features/identity/privacy.spec.ts) — Alterna dois estudantes, verifica a separação das anotações e acompanha a atualização do caderno em outra aba sem BroadcastChannel.
     - **navigation/**
 
@@ -130,18 +140,20 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
     - **profile/**
 
-      - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Confere a persistência do nome de usuário e a expansão dos formulários da conta pelo teclado com as duas preferências de movimento.
+      - [appearance.spec.ts](../../tests/suites/features/profile/appearance.spec.ts) — Troca o tema em **Aparência** pelo grupo de rádios, confere o cookie e a escolha depois de recarregar, volta a **Sistema** e pausa e retoma as animações sem mudar a largura do botão.
+      - [notebook.spec.ts](../../tests/suites/features/profile/notebook.spec.ts) — Confere que **Apagar meu caderno** começa em **Cancelar**, fecha com Escape sem chamar a API e envia `DELETE /api/notebook` ao confirmar, que uma recusa fica na própria janela e que as páginas da conta não mencionam o cofre.
+      - [username.spec.ts](../../tests/suites/features/profile/username.spec.ts) — Confere a persistência e a remoção do nome de usuário no **Perfil**, o aviso de erro da troca de senha visível sobre a janela de configuração e a expansão dos formulários do **Perfil** e de **Segurança** pelo teclado com as duas preferências de movimento.
 
     - **recovery/**
-      - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Retorna ao login após solicitar recuperação, redefine a senha por e-mail e confere os fatores e o cookie persistente por HTTPS.
+      - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Retorna ao login após solicitar recuperação, redefine a senha por e-mail e confere em **Segurança** os fatores preservados e o cookie persistente por HTTPS.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
       - [index.ts](../../tests/suites/features/recovery/index.ts) — Abre o link entregue por e-mail, lê os métodos exigidos e verifica no D1 o estado da conta após cada tentativa.
       - [availability.spec.ts](../../tests/suites/features/recovery/availability.spec.ts) — Verifica que, sem remetente, o login omite a recuperação, links diretos mostram indisponibilidade, e o Worker não cria tokens.
-      - [presentation.spec.ts](../../tests/suites/features/recovery/presentation.spec.ts) — Distinge falha temporária de link vencido e verifica ações, estado do formulário e dica da senha.
+      - [presentation.spec.ts](../../tests/suites/features/recovery/presentation.spec.ts) — Distingue falha temporária de link vencido e verifica ações, estado do formulário e dica da senha.
 
     - **search/**
-      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita teclado, respostas concorrentes e o texto digitado antes de carregar o cabeçalho.
-      - [results.spec.ts](../../tests/suites/features/search/results.spec.ts) — Confere os grupos de resultados e a ordem de foco até a navegação, os atalhos sem resultados e a abertura com ilustração ausente ou disponível nos dois lados de 720 px.
+      - [finder.spec.ts](../../tests/suites/features/search/finder.spec.ts) — Exercita o teclado, as respostas concorrentes e o texto digitado antes de carregar o cabeçalho, abrindo antes a folha da busca quando o campo fica recolhido.
+      - [results.spec.ts](../../tests/suites/features/search/results.spec.ts) — Confere os grupos de resultados sem campo de busca na página, com o tipo e o contexto em partes separadas e a ordem do teclado, o filtro de tipo com as contagens e o termo conservado, os atalhos sem resultados e o convite sem termo, que leva o foco à busca do topo.
 
     - **study/**
       - **course/**
