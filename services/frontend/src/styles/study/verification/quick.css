@@ -1,27 +1,49 @@
+.st-gate > .st-rows {
+  border-top: 1px solid var(--line);
+}
+
 .st-milestone {
   display: grid;
-  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  grid-template-columns: 1rem minmax(0, 1fr) auto;
   align-items: center;
-  gap: var(--space-2) var(--space-4);
-  min-height: 52px;
-  padding: var(--space-2) var(--space-5);
+  gap: var(--space-2) var(--space-3);
+  min-height: 56px;
+  padding: var(--space-3) var(--pad-box);
+}
+
+.st-milestone > .st-index {
+  justify-self: start;
+  color: var(--text-faint);
+  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
 }
 
 .st-milestone strong {
   color: var(--text);
-  font: var(--weight-medium) var(--size-body) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
 }
 
-.st-milestone[data-done] > .st-index,
-.st-milestone[data-done] .st-facts {
+.st-milestone[data-done] > .st-index {
   color: var(--success);
 }
 
-@media (max-width: 720px) {
+.st-quick > .sheet-body {
+  color: var(--text-read);
+  font-size: var(--reader-font);
+  line-height: var(--leading-read);
+}
+
+.st-quick > .sheet-body > .st-go {
+  justify-self: start;
+}
+
+.st-quick h3 {
+  color: var(--text);
+  font: var(--weight-strong) 1.06em / var(--leading-tight) var(--font-ui);
+}
+
+@container reader-column (max-width: 34rem) {
   .st-milestone {
-    grid-template-columns: 1.75rem minmax(0, 1fr);
-    gap: var(--space-1) var(--space-3);
-    padding-inline: var(--space-4);
+    grid-template-columns: 1rem minmax(0, 1fr);
   }
 
   .st-milestone > .st-go {
