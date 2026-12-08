@@ -104,7 +104,7 @@ Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da le
 
 ## Estratégias, treinos e treino surpresa
 
-As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha, **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. A ação principal da abertura vem de `stages/next.ts`, e a conclusão de cada atividade só aparece para quem entrou na conta. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
+As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha com mais de uma etapa, **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. Com uma etapa só, a lista some e a contagem fica no cabeçalho da caixa da etapa. A ação principal da abertura vem de `stages/next.ts`, e a conclusão de cada atividade só aparece para quem entrou na conta. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
 
 - [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs)
 - [Diretório de treinos](../../services/frontend/src/features/training/directory/)
@@ -156,7 +156,7 @@ Verificação direcionada. Confira o gabarito e a numeração por caderno, a esc
 
 ## Respostas, pistas e simulados
 
-O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão.
+O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno, e ao reabrir a questão o motivo gravado volta marcado a partir da tentativa do caderno local. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão.
 
 - [Leitor e dados da questão](../../services/frontend/src/features/questions/reader/)
 - [Exibição das pistas editoriais](../../services/frontend/src/features/questions/solution/guidance.tsx)
