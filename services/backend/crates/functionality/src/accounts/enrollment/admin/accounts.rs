@@ -101,7 +101,7 @@ pub(super) async fn toggle(
     db.commit(writes).await?;
 
     if args[1] == true || !args[2].is_null() {
-        crate::notebook::live::revoke(&env, &id, None).await;
+        crate::services::notebook::live::revoke(&env, &id, None).await;
     }
 
     Ok(reply(200, get(&db, &id).await?))

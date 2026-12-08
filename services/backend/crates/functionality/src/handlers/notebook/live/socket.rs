@@ -4,9 +4,12 @@ use axum::{
 };
 use worker::Env;
 
-use super::message::Peer;
 use crate::accounts::{account::access::origin, student::session::Identity};
-use crate::notebook::sync::{account, claim, confirm};
+use crate::models::notebook::Peer;
+use crate::services::notebook::{
+    live::{client, internal, room, tag},
+    sync::{account, claim, confirm},
+};
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::{
     request::{header, queries},
@@ -14,21 +17,19 @@ use atlas_interface::{
 };
 
 #[worker::send]
-pub(super) async fn connect(State(env): State<Env>, req: Request) -> Result<Response> {
+pub(crate) async fn connect(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     let student = account(&db, &req, &env).await?;
 
     admit(&req, &env, &student)?;
     let peer = Peer {
-        client: super::client(req.uri())?.unwrap_or_default(),
-        session: super::tag(&student.token_hash),
+        client: client(req.uri())?.unwrap_or_default(),
+        session: tag(&student.token_hash),
         expires: expiry(&student.expires_at)?,
     };
 
-    let request = super::internal("connect", None, Some(&peer))?;
-    let response = super::room(&env, &student.id)?
-        .fetch_with_request(request)
-        .await?;
+    let request = internal("connect", None, Some(&peer))?;
+    let response = room(&env, &student.id)?.fetch_with_request(request).await?;
 
     Ok(response.into())
 }

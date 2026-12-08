@@ -1,47 +1,10 @@
-use std::{collections::HashMap, sync::Arc};
+use std::collections::HashMap;
 
-use axum::{
-    Extension,
-    extract::{Request, State},
-    response::Response,
-};
 use serde_json::{Value, json};
-use worker::{Context, Env};
 
-use super::{owner, private};
-use crate::accounts::account::access::origin;
-use crate::notebook::live;
-use crate::notebook::records::{BODY, Change, Locker, Store, changes, now};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::{
-    request::{header, json_body},
-    response::{Failure, Result, reply},
-};
-
-#[worker::send]
-pub(super) async fn save(
-    State(env): State<Env>,
-    context: Option<Extension<Arc<Context>>>,
-    req: Request,
-) -> Result<Response> {
-    origin::require(&req, &env)?;
-    json_content(&req)?;
-    let db = Db::open(&env)?;
-    let student = owner(&db, &req, &env).await?;
-    let client = live::client(req.uri())?;
-    let changes = changes(&json_body(req, BODY).await?)?;
-    let locker = Locker::open(&env, &student.id)?;
-
-    let items = sealed(&locker, &changes)?;
-    let rows = Store::new(&db, &student.id).save(&items, now()).await?;
-    let (body, cursor) = receipt(&locker, &changes, &rows)?;
-
-    if let Some(cursor) = cursor {
-        live::announce(&env, context, &student.id, cursor, client).await;
-    }
-
-    Ok(private(reply(200, body)))
-}
+use crate::models::notebook::Change;
+use crate::services::notebook::records::Locker;
+use atlas_interface::response::{Failure, Result};
 
 pub(crate) fn sealed(locker: &Locker, changes: &[Change]) -> Result<Vec<Value>> {
     changes
@@ -107,20 +70,6 @@ fn settled(change: &Change, entry: &Value) -> bool {
             .payload
             .as_ref()
             .is_none_or(|payload| &entry["payload"] == payload)
-}
-
-fn json_content(req: &Request) -> Result<()> {
-    let kind = header(req.headers(), "content-type").to_ascii_lowercase();
-
-    if kind.split(';').next().map(str::trim) != Some("application/json") {
-        return Err(Failure(
-            415,
-            "UNSUPPORTED_MEDIA_TYPE",
-            "Envie os registros em JSON.",
-        ));
-    }
-
-    Ok(())
 }
 
 fn missing() -> Failure {

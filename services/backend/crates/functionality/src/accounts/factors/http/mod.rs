@@ -11,7 +11,7 @@ use serde_json::{Value, json};
 
 use crate::accounts::account::password::MAX_BYTES;
 use crate::accounts::student::session::{Identity, check_password, identify};
-use crate::notebook::live;
+use crate::services::notebook::live;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::request::{field, json_body};
 use atlas_interface::response::{Result, reply};

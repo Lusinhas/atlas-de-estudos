@@ -8,15 +8,15 @@ use axum::{
 use serde_json::json;
 use worker::{Context, Env};
 
-use super::{owner, private};
+use super::cache::private;
 use crate::accounts::account::access::origin;
-use crate::notebook::live;
-use crate::notebook::records::{Store, now};
+use crate::queries::notebook::records::Store;
+use crate::services::notebook::{live, records::now, sync::owner};
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::response::{Result, reply};
 
 #[worker::send]
-pub(super) async fn handle(
+pub(crate) async fn handle(
     State(env): State<Env>,
     context: Option<Extension<Arc<Context>>>,
     req: Request,

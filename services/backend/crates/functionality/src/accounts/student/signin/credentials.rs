@@ -96,7 +96,7 @@ pub(crate) async fn logout(State(env): State<Env>, req: Request) -> Result<Respo
 
         if let Some(student) = ended.as_ref().and_then(|row| row["student_id"].as_str())
         {
-            crate::notebook::live::close(&env, student, &token).await;
+            crate::services::notebook::live::close(&env, student, &token).await;
         }
     }
 

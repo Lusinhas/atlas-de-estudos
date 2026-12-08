@@ -1,24 +1,15 @@
-#[cfg_attr(not(target_arch = "wasm32"), allow(dead_code))]
-pub(crate) mod message;
-#[cfg(target_arch = "wasm32")]
-mod room;
-mod socket;
-
 use std::sync::Arc;
 
-use axum::{Extension, Router, http::Uri, routing::get};
+use axum::{Extension, http::Uri};
 use serde_json::json;
 use worker::{Context, Env, Headers, Method, RequestInit, Stub, wasm_bindgen::JsValue};
 
+use super::message;
+use crate::models::notebook::{Notice, PEER, Peer};
 use atlas_infrastructure::crypto::hash;
 use atlas_interface::{request::query, response::Result};
-use message::{Notice, PEER, Peer};
 
 const BINDING: &str = "NOTEBOOK_ROOMS";
-
-pub(crate) fn routes() -> Router<Env> {
-    Router::new().route("/api/notebook/live", get(socket::connect))
-}
 
 pub(crate) fn client(uri: &Uri) -> Result<Option<String>> {
     message::client(query(uri, "client").as_deref())
@@ -70,13 +61,13 @@ async fn deliver(env: Env, student: String, path: &'static str, body: String) {
     }
 }
 
-fn room(env: &Env, student: &str) -> worker::Result<Stub> {
+pub(crate) fn room(env: &Env, student: &str) -> worker::Result<Stub> {
     env.durable_object(BINDING)?
         .id_from_name(student)?
         .get_stub()
 }
 
-fn internal(
+pub(crate) fn internal(
     path: &str,
     body: Option<String>,
     peer: Option<&Peer>,

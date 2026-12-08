@@ -5,8 +5,9 @@ use worker::{
     wasm_bindgen::JsValue,
 };
 
-use super::message::{
-    self, Answer, Delivery, ENDED, LIMIT, Notice, PEER, PING, PONG, Peer,
+use super::message;
+use crate::models::notebook::{
+    Answer, Delivery, ENDED, LIMIT, Notice, PEER, PING, PONG, Peer,
 };
 
 #[durable_object]

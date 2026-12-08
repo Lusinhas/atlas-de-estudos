@@ -8,7 +8,7 @@ use worker::{D1PreparedStatement, Env};
 use crate::accounts::{
     account::password, factors::recovery, student::policy::network_limit,
 };
-use crate::notebook::live;
+use crate::services::notebook::live;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::{
     request::{field, json_body},

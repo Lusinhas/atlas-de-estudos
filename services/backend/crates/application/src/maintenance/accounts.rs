@@ -1,6 +1,6 @@
 use atlas_functionality::{
     accounts::{account::limits, enrollment},
-    notebook::records,
+    queries::notebook::records,
 };
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::response::Result;

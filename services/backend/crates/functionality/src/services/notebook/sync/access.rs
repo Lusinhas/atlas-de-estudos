@@ -1,14 +1,4 @@
-mod erase;
-pub(super) mod pull;
-pub(super) mod push;
-
-use axum::{
-    Router,
-    extract::Request,
-    http::HeaderValue,
-    response::Response,
-    routing::{delete, get},
-};
+use axum::{extract::Request, http::HeaderValue};
 use worker::Env;
 
 use crate::accounts::student::session::{self, Identity};
@@ -16,12 +6,6 @@ use atlas_infrastructure::data::store::Db;
 use atlas_interface::response::{Failure, Result};
 
 const CLAIM: &str = "x-atlas-student";
-
-pub(crate) fn routes() -> Router<Env> {
-    Router::new()
-        .route("/api/notebook", delete(erase::handle))
-        .route("/api/notebook/changes", get(pull::changes).post(push::save))
-}
 
 pub(crate) async fn owner(db: &Db, req: &Request, env: &Env) -> Result<Identity> {
     let student = account(db, req, env).await?;
@@ -60,18 +44,6 @@ pub(crate) fn confirm<'a>(
         "OWNER_MISMATCH",
         "Esta aba usa o caderno de outra conta. Recarregue a página para continuar.",
     ))
-}
-
-pub(crate) fn private(mut response: Response) -> Response {
-    let headers = response.headers_mut();
-
-    headers.insert(
-        "cache-control",
-        HeaderValue::from_static("private, no-store"),
-    );
-    headers.append("vary", HeaderValue::from_static("Cookie"));
-
-    response
 }
 
 fn required() -> Failure {

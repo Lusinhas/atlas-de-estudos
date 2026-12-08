@@ -74,7 +74,7 @@ pub(crate) async fn rotate(
         (json!({"ok":true}), String::new(), Some(0))
     };
     db.commit(writes).await?;
-    crate::notebook::live::revoke(env, &user.id, None).await;
+    crate::services::notebook::live::revoke(env, &user.id, None).await;
 
     let mut response = reply(200, body);
     session::attach(

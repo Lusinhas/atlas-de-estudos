@@ -1,4 +1,4 @@
-use atlas_functionality::{accounts, catalog, editor, library, notebook};
+use atlas_functionality::{accounts, catalog, editor, library, routes::notebook};
 use atlas_interface::documentation;
 use axum::Router;
 use worker::Env;

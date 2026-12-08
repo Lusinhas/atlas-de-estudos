@@ -2,18 +2,10 @@ use std::collections::HashSet;
 
 use serde_json::{Map, Value};
 
-use super::{PAYLOAD, RECORDS};
+use crate::models::notebook::{Change, PAYLOAD, RECORDS};
 use atlas_interface::response::{Failure, Result};
 
 const VERSION: u64 = 9_007_199_254_740_990;
-
-#[derive(Debug, PartialEq)]
-pub(crate) struct Change {
-    pub id: String,
-    pub collection: String,
-    pub base: u64,
-    pub payload: Option<Value>,
-}
 
 pub(crate) fn changes(body: &Value) -> Result<Vec<Change>> {
     let records = body

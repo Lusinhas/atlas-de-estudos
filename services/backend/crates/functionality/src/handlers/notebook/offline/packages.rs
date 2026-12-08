@@ -1,0 +1,55 @@
+use axum::{
+    Json,
+    extract::{Path, State},
+};
+use serde_json::{Value, json};
+use worker::{Env, send};
+
+use crate::catalog::{bank::questions, study::lessons};
+use crate::queries::notebook::offline::packages;
+use atlas_infrastructure::data::store::{Store, text};
+use atlas_interface::Reply;
+
+#[send]
+pub(crate) async fn browse(State(env): State<Env>) -> Reply {
+    let rows = packages::list(&Store::open(&env)?).await?;
+
+    Ok(Json(json!({ "items": rows })))
+}
+
+#[send]
+pub(crate) async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
+    let db = Store::open(&env)?;
+    let row = packages::examples(&db, &id).await?;
+    let mut lesson = lessons::detail(&db, &id, None, None).await?;
+    let items: Vec<&Value> = row["items"].as_array().into_iter().flatten().collect();
+
+    if let Some(study) = lesson["study"].as_object_mut() {
+        study.insert("bankExamples".into(), json!([]));
+
+        if let Some(examples) = study.get_mut("examples").and_then(Value::as_array_mut)
+        {
+            hide(examples, &items);
+        }
+    }
+
+    let mut questions = Vec::new();
+
+    for entry in &items {
+        questions.push(questions::detail(&db, text(entry, "questionId"), None).await?);
+    }
+
+    Ok(Json(json!({ "lesson": lesson, "questions": questions })))
+}
+
+fn hide(examples: &mut [Value], items: &[&Value]) {
+    for example in examples {
+        let available = items
+            .iter()
+            .any(|entry| entry["questionId"] == example["questionId"]);
+
+        if !available {
+            example["questionId"] = Value::Null;
+        }
+    }
+}

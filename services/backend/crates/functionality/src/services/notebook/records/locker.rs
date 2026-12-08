@@ -1,6 +1,6 @@
 use serde_json::{Value, json};
 
-use super::Change;
+use crate::models::notebook::Change;
 use atlas_infrastructure::crypto::Cipher;
 use atlas_interface::response::{Failure, Result};
 
