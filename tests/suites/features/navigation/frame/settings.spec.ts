@@ -4,7 +4,9 @@ import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
-test("a busca e as linhas do menu de configurações dividem as mesmas colunas", async ({
+const recess = 17;
+
+test("a busca fica recuada no menu e o texto começa na coluna dos rótulos", async ({
   page,
   site,
   hasTouch,
@@ -26,11 +28,12 @@ test("a busca e as linhas do menu de configurações dividem as mesmas colunas",
   const field = await search(nav);
   const row = await line(current);
 
-  expect(field.height).toBe(hasTouch ? 44 : 32);
-  expect(field.left).toBeCloseTo(row.left, 0);
-  expect(field.right).toBeCloseTo(row.right, 0);
-  expect(field.glass).toBeCloseTo(row.icon, 0);
+  expect(field.height).toBe(hasTouch ? 44 : 40);
+  expect(field.left).toBeCloseTo(row.left + recess, 0);
+  expect(field.right).toBeCloseTo(row.right - recess, 0);
+  expect(field.left).toBeCloseTo(await heading(nav), 0);
   expect(field.text).toBeCloseTo(row.label, 0);
+  expect(field.border).toBe("rgba(0, 0, 0, 0)");
   expect(await pills(nav)).toHaveLength(1);
   expect(await clipped(nav)).toEqual([]);
 });
@@ -38,7 +41,6 @@ test("a busca e as linhas do menu de configurações dividem as mesmas colunas",
 function search(nav: Locator) {
   return nav.locator(".settings-find").evaluate((label) => {
     const input = label.querySelector("input") as HTMLInputElement;
-    const glass = label.querySelector("svg")?.getBoundingClientRect();
     const box = input.getBoundingClientRect();
     const style = getComputedStyle(input);
     const inset =
@@ -48,22 +50,31 @@ function search(nav: Locator) {
       left: box.left,
       right: box.right,
       height: box.height,
-      glass: (glass?.left ?? 0) + (glass?.width ?? 0) / 2,
       text: box.left + inset,
+      border: style.borderTopColor,
     };
   });
+}
+
+function heading(nav: Locator) {
+  return nav
+    .locator(".settings-group > .menu-label")
+    .first()
+    .evaluate((label) => {
+      const style = getComputedStyle(label);
+
+      return label.getBoundingClientRect().left + Number.parseFloat(style.paddingLeft);
+    });
 }
 
 function line(row: Locator) {
   return row.evaluate((link) => {
     const box = link.getBoundingClientRect();
-    const icon = link.querySelector("svg")?.getBoundingClientRect();
     const label = link.querySelector(".side-label")?.getBoundingClientRect();
 
     return {
       left: box.left,
       right: box.right,
-      icon: (icon?.left ?? 0) + (icon?.width ?? 0) / 2,
       label: label?.left ?? 0,
     };
   });

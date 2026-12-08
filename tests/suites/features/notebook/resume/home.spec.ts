@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 import { enter, notebookSite, seed, student } from "~/features/notebook/account/site";
 import { activity, freshPage, lesson, pushed, title } from "./records";
 
@@ -39,6 +39,8 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
       await expect(resume.getByRole("link")).toHaveCount(2);
       await expect(resume.locator(".home-tile")).toHaveCount(2);
       await expect(today.getByRole("link")).toContainText("Erros para revisar");
+      await expect(today.locator(".today-row > .home-tile")).toHaveCount(1);
+      expect(await columns(fresh)).toHaveLength(1);
     } finally {
       await other.close();
     }
@@ -85,3 +87,11 @@ test("a aula concluída também no treino ocupa uma linha do caderno", async ({
     await site.close();
   }
 });
+
+function columns(page: Page) {
+  return page
+    .locator(".home-tile")
+    .evaluateAll((tiles) => [
+      ...new Set(tiles.map((tile) => Math.round(tile.getBoundingClientRect().left))),
+    ]);
+}

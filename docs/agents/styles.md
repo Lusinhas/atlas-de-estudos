@@ -302,7 +302,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/question/](../../services/frontend/src/styles/practice/question/)
 
 - [index.ts](../../services/frontend/src/styles/practice/question/index.ts) — Agrupa a dificuldade, a folha da questão, os blocos da coluna lateral e as alternativas.
-- [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha as alternativas como linhas da folha com bolhas de cartão-resposta, preenchidas ao marcar, com o texto alinhado ao enunciado.
+- [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha a bolha de cartão-resposta das alternativas da questão, preenchida ao marcar, e o texto da alternativa; a caixa de cada alternativa vem de `.option-box`.
 - [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com “Questão” em caixa normal e o número em destaque, a prova por banca e ano e os demais dados na linha `.meta`, separados por pontos médios.
 - [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Desenha a folha da questão como uma única caixa com recuo `--pad-box`, com o enunciado no mesmo recuo do cabeçalho, filetes entre cabeçalho, apoio, enunciado, alternativas e rodapé, e alinha a resposta discursiva.
 - [sidebar.css](../../services/frontend/src/styles/practice/question/sidebar.css) — Dimensiona as anotações e os avisos da coluna lateral e desenha as anotações dobradas no lugar no celular, com o cabeçalho `.sheet-head` como controle.
@@ -425,7 +425,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/questions/index.ts) — Carrega a folha da questão, as alternativas, as marcas de correção e o retorno, compartilhados com o treino surpresa.
 - [sheet.css](../../services/frontend/src/styles/study/questions/sheet.css) — Desenha a folha da questão no padrão da página de questão, com o cabeçalho rebaixado **Questão 01 de 03**, o rótulo “Questão” em caixa normal, o contexto e o enunciado no recuo padrão das caixas.
-- [options.css](../../services/frontend/src/styles/study/questions/options.css) — Estiliza as alternativas como linhas inteiras clicáveis com a bolha de cartão-resposta, que se preenche ao escolher, a linha escolhida em cinza suave, foco por teclado e transições de cor.
+- [options.css](../../services/frontend/src/styles/study/questions/options.css) — Estiliza a bolha de cartão-resposta das alternativas do estudo, que se preenche ao escolher, e o texto da alternativa; a caixa de cada alternativa vem de `.option-box`, a mesma da questão.
 - [grades.css](../../services/frontend/src/styles/study/questions/grades.css) — Pinta as alternativas corrigidas, o estado do cabeçalho, o rótulo **Gabarito** e as marcas de caneta compartilhadas, que se desenham depois da correção.
 - [response.css](../../services/frontend/src/styles/study/questions/response.css) — Apresenta o retorno de cada questão com a marca, o veredito, a escolha, o gabarito e a explicação dentro da folha.
 
@@ -532,9 +532,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [ui/sheet/](../../services/frontend/src/styles/ui/sheet/)
 
-- [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo e os dados rotulados depois das superfícies.
+- [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo, os dados rotulados e as caixas de alternativa depois das superfícies.
 - [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` e o cabeçalho canônico das caixas, comum a `.sheet-head` e `.board-head`: faixa rebaixada de pelo menos 48 px, sem barra colorida, com o título na fonte de interface a 15/600, que quebra a linha em vez de ser cortado, e a nota `.meta` à direita; rótulo `.sheet-label`, número `.sheet-number`, corpo, rodapé, divisor interno e as variantes de leitura e discreta, além da pilha `.sheet-stack`.
 - [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
+- [options.css](../../services/frontend/src/styles/ui/sheet/options.css) — Põe cada alternativa de múltipla escolha numa caixa `.option-box` da largura da folha, dentro de `.option-set`, com borda de 1 px, raio dos controles, fundo `--surface` e intervalo igual entre as caixas, a bolha centrada na primeira linha do texto e toda a caixa como rótulo do botão de opção. Sob o ponteiro e no foco a borda escurece, o foco ganha o anel, a escolha fica em `--choice` com `--choice-line`, a correção mantém as cores de acerto e erro, e as caixas desativadas perdem o ponteiro; vale para a questão, o simulado, a verificação, os exercícios e a checagem rápida.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 
@@ -650,7 +651,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/settings/](../../services/frontend/src/styles/ui/settings/)
 
 - [index.ts](../../services/frontend/src/styles/ui/settings/index.ts) — Carrega o menu de configurações, a página e as linhas e o rodapé de ações.
-- [nav.css](../../services/frontend/src/styles/ui/settings/nav.css) — Organiza no menu lateral a volta, a busca com lupa interna e os grupos, e no trilho deixa só os ícones. A busca é compacta e discreta: 32 px no computador, 40 px na gaveta e 44 px com toque, texto de 13 px e lupa de 14 px, fundo rebaixado e borda de controle que escurece sob o ponteiro e fica azul no foco. A caixa tem a largura, o recuo e o raio das linhas do menu, a lupa fica na coluna dos ícones e o texto começa na coluna dos rótulos. A busca guarda o lugar até o script ligá-la e então esmaece, e os grupos e itens que voltam ao filtrar entram com esmaecimento. `.settings-groups` reúne os grupos com o mesmo intervalo, numa coluna que nunca passa da largura do menu.
+- [nav.css](../../services/frontend/src/styles/ui/settings/nav.css) — Organiza no menu lateral a volta, a busca com lupa interna e os grupos, e no trilho deixa só os ícones. A busca é discreta: 40 px no computador e na gaveta e 44 px com toque, texto de 13 px e lupa de 16 px, fundo suave como a linha sob o ponteiro, sem borda em repouso, borda de controle sob o ponteiro e azul no foco. A caixa tem o raio das linhas do menu, começa na coluna dos rótulos dos grupos e para à mesma distância da borda direita, e o texto começa na coluna dos nomes. A busca guarda o lugar até o script ligá-la e então esmaece, e os grupos e itens que voltam ao filtrar entram com esmaecimento. `.settings-groups` reúne os grupos com o mesmo intervalo, numa coluna que nunca passa da largura do menu.
 - [page.css](../../services/frontend/src/styles/ui/settings/page.css) — Centraliza a coluna de até 52 rem e separa as seções por fios, com as linhas de cada seção numa caixa. O fio entre seções tem o mesmo espaço acima e abaixo, sem recuo extra no fim da seção.
 - [foot.css](../../services/frontend/src/styles/ui/settings/foot.css) — Fecha a caixa de configurações com o rodapé de ações: fio superior, `--pad-box`, fundo rebaixado, a nota à esquerda e os botões à direita, empilhados no celular.
 - [row.css](../../services/frontend/src/styles/ui/settings/row.css) — Alinha o texto à esquerda e o controle à direita em cada linha, com fios entre elas, título vermelho nas ações perigosas, o formulário empilhado e, no celular, o controle abaixo do texto, exceto nas chaves.

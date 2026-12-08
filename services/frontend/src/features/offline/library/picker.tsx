@@ -1,4 +1,5 @@
 import type { Choice } from "~/features/offline";
+import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
 import { type Downloads, size } from "./state";
 
@@ -76,7 +77,7 @@ function Receipt({ downloads: { preview } }: { downloads: Downloads }) {
     <dl className="facts nb-receipt" aria-busy={!ready || undefined}>
       {rows.map(([term, value]) => (
         <div key={term}>
-          <dt>{term}</dt>
+          <dt>{labelled(term)}</dt>
           <dd>
             {value === undefined ? (
               <span className="skeleton" aria-hidden="true" />

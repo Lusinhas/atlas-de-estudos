@@ -1442,9 +1442,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/common/](../../services/frontend/src/ui/common/)**
 
-- [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a tela de conteúdo indisponível e o título das páginas de erro.
+- [index.ts](../../services/frontend/src/ui/common/index.ts) — Expõe a tela de conteúdo indisponível, o título das páginas de erro e o rótulo dos pares de rótulo e valor.
 - [keys.ts](../../services/frontend/src/ui/common/keys.ts) — Gera chaves React estáveis para listas e distingue ocorrências repetidas com o mesmo conteúdo.
 - [mark.tsx](../../services/frontend/src/ui/common/mark.tsx) — Desenha o símbolo vetorial padrão da marca, um A branco sobre o quadrado azul de caneta cortado por um traço de marca-texto, que o build grava como favicon e converte nos ícones de toque e de instalação.
+- [label.ts](../../services/frontend/src/ui/common/label.ts) — Termina o rótulo de um par de rótulo e valor com dois-pontos, sem espaço antes e sem repetir o sinal quando o rótulo já o traz, para que a leitura soe como “Prova: BL 2026”.
 - [message.tsx](../../services/frontend/src/ui/common/message.tsx) — Apresenta os estados de endereço inexistente ou conteúdo indisponível com a trilha da seção, a faixa de erro e os caminhos de `~/ui/page` para continuar, com o nome curto do site nos textos.
 
 **[ui/content/](../../services/frontend/src/ui/content/)**

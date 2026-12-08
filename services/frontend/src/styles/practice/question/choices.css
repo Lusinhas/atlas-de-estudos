@@ -1,57 +1,7 @@
-.pr-options {
-  display: grid;
-  min-width: 0;
-  margin: 0;
-  padding: var(--space-2) 0;
-  border: 0;
-}
-
-.pr-option {
-  position: relative;
-  display: grid;
-  grid-template-columns: var(--gutter, 2.75rem) minmax(0, 1fr);
-  align-items: start;
-  gap: var(--space-3);
-  min-height: 52px;
-  padding: var(--space-3) var(--sheet-pad, var(--space-5));
-  color: var(--text);
-  cursor: pointer;
-  transition: background-color var(--tint-time) var(--ease-out);
-}
-
-.pr-option:has(> .pr-option-key) {
-  grid-template-columns: var(--gutter, 2.75rem) minmax(0, 1fr) auto;
-}
-
-.pr-option > input {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-  opacity: 0;
-  cursor: pointer;
-}
-
-.pr-option-text,
-.pr-option > .pr-reading {
-  align-self: center;
-  min-width: 0;
-}
-
 .pr-option .pr-reading {
   color: inherit;
   font-size: var(--size-body);
   line-height: 1.6;
-}
-
-.pr-option:hover {
-  background: var(--overlay);
-}
-
-.pr-option:has(> input:focus-visible) {
-  outline: 2px solid var(--focus);
-  outline-offset: -2px;
 }
 
 .pr-bubble {
@@ -105,15 +55,5 @@
 @keyframes pr-mark {
   from {
     scale: 0.8;
-  }
-}
-
-@media (max-width: 720px) {
-  .pr-option {
-    grid-template-columns: 30px minmax(0, 1fr);
-  }
-
-  .pr-option:has(> .pr-option-key) {
-    grid-template-columns: 30px minmax(0, 1fr) auto;
   }
 }

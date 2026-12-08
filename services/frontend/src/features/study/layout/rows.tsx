@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
 
 interface LineProps {
@@ -85,7 +86,7 @@ export function Data({ items, plain, className }: DataProps) {
         <div key={term}>
           <dt>
             {icon && <Icon name={icon} size={16} />}
-            {term}
+            {labelled(term)}
           </dt>
           <dd>{value}</dd>
         </div>

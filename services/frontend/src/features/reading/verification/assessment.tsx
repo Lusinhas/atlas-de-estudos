@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import { Box } from "~/features/reading/boxes";
 import type { Progress } from "~/features/reading/progress";
+import { labelled } from "~/ui/common";
 import { Icon, Toast } from "~/ui/elements";
 import type { Quiz } from "./controller";
 import { QuizForm } from "./form";
@@ -79,7 +80,7 @@ function Start({ state, approved }: { state: Quiz; approved: boolean }) {
 function Fact({ term, value }: { term: string; value: string }) {
   return (
     <div>
-      <dt>{term}</dt>
+      <dt>{labelled(term)}</dt>
       <dd>{value}</dd>
     </div>
   );

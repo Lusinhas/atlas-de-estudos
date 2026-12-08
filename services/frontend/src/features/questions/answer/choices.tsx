@@ -20,7 +20,7 @@ export function Alternatives(props: AlternativesProps) {
   const { choices, selected, onChange, keys, incorrect } = props;
 
   return (
-    <fieldset className="pr-options">
+    <fieldset className="pr-options option-set">
       <legend className="visually-hidden">Escolha uma alternativa</legend>
       {choices.map((choice) => (
         <Alternative
@@ -49,7 +49,7 @@ function Alternative({
   const figure = choice.content.some((block) => block.type === "figure");
 
   return (
-    <label className="pr-option" data-grade={grade}>
+    <label className="pr-option option-box" data-grade={grade}>
       <input
         type="radio"
         name="alternativa"
@@ -95,10 +95,10 @@ export function SumChoices({ question, selected, change }: SumProps) {
 
   return (
     <div className="pr-sum">
-      <fieldset className="pr-options">
+      <fieldset className="pr-options option-set">
         <legend className="visually-hidden">Selecione as proposições corretas</legend>
         {propositions(question).map((item) => (
-          <label key={item.label} className="pr-option">
+          <label key={item.label} className="pr-option option-box">
             <input
               type="checkbox"
               checked={selected.includes(item.label)}

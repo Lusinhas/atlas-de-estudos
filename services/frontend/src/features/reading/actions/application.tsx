@@ -1,5 +1,6 @@
 import { Box } from "~/features/reading/boxes";
 import type { Study } from "~/features/reading/publication";
+import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
 
 interface Props {
@@ -34,7 +35,7 @@ export function Application({ question }: Props) {
         <dl className="facts">
           {facts.map(([term, value]) => (
             <div key={term}>
-              <dt>{term}</dt>
+              <dt>{labelled(term)}</dt>
               <dd>{value}</dd>
             </div>
           ))}

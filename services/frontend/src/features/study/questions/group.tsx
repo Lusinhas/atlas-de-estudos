@@ -34,7 +34,7 @@ export function QuestionGroup(props: Props) {
         <div className="st-qsheet-body">
           <RichText value={item.prompt ?? item.statement} />
         </div>
-        <div className="st-options">
+        <div className="st-options option-set">
           {options(item).map((choice) => (
             <Option
               key={choice.letter}

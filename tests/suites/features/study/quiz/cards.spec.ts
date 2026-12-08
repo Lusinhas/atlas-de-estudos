@@ -11,7 +11,7 @@ test("a verificação explica o início e abre uma folha por questão", async ({
   const start = quiz.getByRole("button", { name: "Iniciar verificação" });
 
   await expect(intro).toContainText("Responda a três questões sobre a leitura");
-  await expect(facts.locator("dt")).toHaveText(["Questões", "Mínimo", "Ao passar"]);
+  await expect(facts.locator("dt")).toHaveText(["Questões:", "Mínimo:", "Ao passar:"]);
   await expect(facts.locator("dd")).toHaveText([
     "3",
     "2 acertos",

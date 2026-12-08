@@ -3,6 +3,7 @@ import { checkSummary } from "~/features/editor/check";
 import { display, type FieldName, fieldLabel } from "~/features/editor/fields";
 import { iconSummary } from "~/features/editor/icons";
 import type { Row } from "~/features/editor/session/state";
+import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
 
 export function Conflict({
@@ -34,7 +35,7 @@ export function Conflict({
             <dl>
               {fields.map((key) => (
                 <div key={key}>
-                  <dt>{fieldLabel(key, resource)}</dt>
+                  <dt>{labelled(fieldLabel(key, resource))}</dt>
                   <dd>{remoteValue(remote, key) || "—"}</dd>
                 </div>
               ))}
