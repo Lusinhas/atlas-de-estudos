@@ -1,35 +1,20 @@
 import type { Entry } from "~/features/notebook/database";
 import { fold } from "~/features/notebook/highlight";
+import {
+  collections,
+  completion,
+  kindOf,
+  marksOf,
+  plainTitle,
+} from "~/features/notebook/labels";
 import { href } from "~/features/notebook/shared";
-
-export const collections: Record<string, string> = {
-  all: "Todas as coleções",
-  review: "Fila de revisão",
-  note: "Anotações",
-  answer: "Respostas",
-  progress: "Aulas concluídas",
-  essay: "Rascunhos",
-  training: "Treinos",
-  bookmark: "Favoritos",
-};
-
-const kinds: Record<string, [string, string]> = {
-  note: ["Anotação", "annotation"],
-  answer: ["Resposta", "question"],
-  progress: ["Aula concluída", "done"],
-  essay: ["Rascunho", "essay"],
-  training: ["Treino", "track"],
-  bookmark: ["Favorito", "bookmark"],
-};
-
-const fallback: [string, string] = ["Registro", "note"];
 
 export function describe(entry: Entry) {
   const value = entry.value;
   const group = entry.collection === "draft" ? "essay" : entry.collection;
-  const label = collections[group] ?? fallback[0];
-  const [kind, icon] = kinds[group] ?? fallback;
-  const title = untyped(
+  const label = collections[group] ?? "Registro";
+  const [kind, icon] = kindOf(group, entry);
+  const title = plainTitle(
     String(
       value.anchorLabel ||
         value.title ||
@@ -56,27 +41,9 @@ export function describe(entry: Entry) {
     body,
     excerpt,
     search,
-    marks: flags(group, value),
+    marks: marksOf(group, value),
     url: href(value.href),
   };
-}
-
-function untyped(title: string) {
-  return title.replace(/\s*·\s*/gu, ", ");
-}
-
-function flags(group: string, value: Entry["value"]) {
-  const marks: [string, string][] = [];
-
-  if (group === "answer" && typeof value.correct === "boolean") {
-    marks.push(value.correct ? ["Correta", "correct"] : ["Incorreta", "close"]);
-  }
-
-  if (group === "answer" && value.review) {
-    marks.push(["Na fila de revisão", "bookmark"]);
-  }
-
-  return marks;
 }
 
 export type RecordItem = ReturnType<typeof describe>;
@@ -97,15 +64,13 @@ export function arrange(items: RecordItem[], kept: (RecordItem | undefined)[]) {
 }
 
 function merge(items: RecordItem[]) {
+  const done = (item: RecordItem) => completion(item.group, item.entry);
   const lessons = new Map(
-    items
-      .filter((item) => completion(item) === "lesson")
-      .map((item) => [fold(item.title), item]),
+    items.filter((item) => done(item) === "lesson").map((item) => [key(item), item]),
   );
 
   return items.filter((item) => {
-    const lesson =
-      completion(item) === "training" ? lessons.get(fold(item.title)) : undefined;
+    const lesson = done(item) === "training" ? lessons.get(key(item)) : undefined;
 
     if (lesson) {
       lesson.twins.push(item.entry);
@@ -115,14 +80,8 @@ function merge(items: RecordItem[]) {
   });
 }
 
-function completion({ group, entry }: RecordItem) {
-  const { title, trainingId } = entry.value;
-
-  if (group !== "progress" || typeof title !== "string" || !title.trim()) {
-    return undefined;
-  }
-
-  return trainingId || entry.recordId.startsWith("training:") ? "training" : "lesson";
+function key(item: RecordItem) {
+  return fold(item.title);
 }
 
 function latest(items: RecordItem[]) {

@@ -1,10 +1,11 @@
 import { type ReactNode, type RefObject, useEffect, useMemo, useState } from "react";
 import { Filters, useFilterUrl } from "~/features/notebook/filters";
 import { fold } from "~/features/notebook/highlight";
+import { collections } from "~/features/notebook/labels";
 import { Confirm } from "~/features/notebook/shared";
 import { useLeaving } from "~/ui/interaction";
 import { useAnimatedSize } from "~/ui/motion";
-import { arrange, belongs, collections, identity, type RecordItem } from "./model";
+import { arrange, belongs, identity, type RecordItem } from "./model";
 import { useRemoval } from "./removal";
 import { Row } from "./row";
 

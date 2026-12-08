@@ -119,7 +119,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/notebook/collection/](../../services/frontend/tests/notebook/collection/)
 
-- [model.test.ts](../../services/frontend/tests/notebook/collection/model.test.ts) — Confere que o título do registro troca o ponto médio digitado por vírgula, que uma coleção sem nome aparece como “Registro” e que o resultado da resposta vira texto neutro com ícone.
+- [model.test.ts](../../services/frontend/tests/notebook/collection/model.test.ts) — Confere que o título do registro troca o ponto médio digitado por vírgula, que uma coleção sem nome aparece como “Registro”, que o resultado da resposta vira texto neutro com ícone, que a aula e cada tipo de atividade do treino têm o próprio nome, com **Atividade concluída** quando o tipo falta, e que a lista junta à aula as atividades do treino da mesma aula, deixa de fora os apagados e os ajustes e começa pelo mais recente.
 - [pull.test.ts](../../services/frontend/tests/notebook/collection/pull.test.ts) — Confere que, com conta, a leitura dos registros espera a primeira troca, ou a falha dela, lê de novo a cada mudança do caderno e para depois de encerrada, e que sem conta a leitura acontece logo.
 
 #### [tests/notebook/live/](../../services/frontend/tests/notebook/live/)
@@ -130,6 +130,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [answers.test.ts](../../services/frontend/tests/notebook/local/answers.test.ts) — Confere que as respostas guardadas levam ao caderno de erros o trecho do enunciado, a prova e o número da questão, e que registros antigos ou malformados ficam sem esses dados.
 - [erase.test.ts](../../services/frontend/tests/notebook/local/erase.test.ts) — Confere que apagar o caderno limpa a cópia do aparelho e o ponto de sincronização e pede a exclusão à API. Ao terminar, desfaz a conexão aberta com o banco próprio do teste antes de devolver o IndexedDB global.
+- [progress.test.ts](../../services/frontend/tests/notebook/local/progress.test.ts) — Confere que a conclusão de uma atividade do treino guarda o tipo recebido em `activity` e que o caderno a nomeia **Questão respondida**.
 - [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica que cada conta abre o próprio caderno, que sem conta nada é gravado, que a página que ficou com outra conta não lê nem grava no caderno dela e que o progresso e as respostas são lidos pelo índice.
 
 #### [tests/notebook/offline/](../../services/frontend/tests/notebook/offline/)

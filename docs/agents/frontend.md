@@ -334,7 +334,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e autoria, considerando o estado da conta. A autoria credita as ilustrações em traço técnico ao próprio Atlas, liga as licenças das fontes e dos ícones e oferece **Ver todas as licenças**.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
 - [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa `.sheet`, com o cabeçalho Sobre o Atlas e a nota Dúvidas frequentes, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver todas as licenças** na resposta sobre a autoria.
-- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** numa caixa `.sheet` com os três registros mais recentes do caderno que têm destino, já sem os motivos de erro salvos e com uma linha por aula, pela mesma lista de `distinct` do caderno. Com `useNotebook`, que também atende **Para hoje**, espera a primeira troca do caderno da conta com `followRecords`, mostra o esqueleto enquanto isso e lê de novo a cada mudança do caderno; para quem ainda não registrou nada, mostra o estado vazio `EmptyState`, com **Conhecer o caderno**.
+- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** numa caixa `.sheet` com os três registros mais recentes do caderno que têm destino, já sem os motivos de erro salvos e com uma linha por aula, pela mesma lista de `distinct` do caderno, em linhas com o ladrilho neutro de 36 px, o título, o tipo e a seta, como **Para hoje** e a lista de caminhos. Com `useNotebook`, que também atende **Para hoje**, espera a primeira troca do caderno da conta com `followRecords`, mostra o esqueleto enquanto isso e lê de novo a cada mudança do caderno; para quem ainda não registrou nada, mostra o estado vazio `EmptyState`, com **Conhecer o caderno**.
 - [today.tsx](../../services/frontend/src/features/home/about/today.tsx) — Mostra **Para hoje** com as revisões vencidas e os erros classificados, contados por `summary` no caderno da conta depois da primeira troca e de novo a cada mudança, numa caixa com uma linha por tarefa. Se a troca passa de 300 ms, a caixa aparece com o esqueleto e **Carregando…** para leitores de tela; sem nenhuma tarefa, a caixa não aparece ou sai com esmaecimento.
 
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
@@ -499,7 +499,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/calendar/](../../services/frontend/src/features/notebook/calendar/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/calendar/index.ts) — Expõe a tela de revisão espaçada pelo componente `Calendar`.
-- [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão da conta, separa as etapas vencidas e põe Começar revisão de hoje no cabeçalho, seguida de Para hoje e do calendário.
+- [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão da conta depois da primeira troca do caderno, com `useRecords`, separa as etapas vencidas e põe Começar revisão de hoje no cabeçalho, seguida de Para hoje e do calendário.
 - [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o calendário com um grupo numerado por habilidade e as etapas em linha do tempo, com a fila manual e o caderno de erros no rodapé da caixa; sem revisões, mostra o estado vazio padrão com o ícone do calendário.
 - [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou mostra o estado vazio padrão **Nenhuma revisão vence hoje** com a marca cinza e a próxima retomada.
 - [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação, que vira uma marca cinza quando concluída, e a linha de metadados com data e etiqueta neutra, e torna a linha inteira o acesso à questão disponível.
@@ -508,7 +508,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica a coleção e a busca do endereço, mostra a barra de filtros, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada. A área dos registros anima a altura ao filtrar, os registros que saem esperam a saída com `useLeaving`, e o aviso de lista vazia esmaece.
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros e a lista `distinct` com o tipo `RecordItem`.
-- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, ícones, o resultado da resposta como texto com ícone e o resumo de cada linha, troca por vírgula o ponto médio digitado nos títulos, usa “Registro” para coleções sem nome e prepara o texto pesquisável. `distinct` deixa de fora os registros apagados e os ajustes, junta à aula concluída a atividade de treino concluída com o mesmo título, guardada em `twins`, e ordena do mais recente ao mais antigo; o caderno e **Continuar estudando** usam essa mesma lista.
+- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Monta cada linha com o tipo, o ícone e as marcas de `labels`, o título sem ponto médio, o resumo e o texto pesquisável, e usa “Registro” para coleções sem nome. `distinct` deixa de fora os registros apagados e os ajustes, junta à aula concluída a atividade de treino concluída com o mesmo título, guardada em `twins`, e ordena do mais recente ao mais antigo; o caderno e **Continuar estudando** usam essa mesma lista.
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava no caderno da conta a remoção do registro e das atividades de treino juntadas a ele, estas primeiro.
 - [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com o ícone num quadro neutro, tipo, data e estados com ícone cinza na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio, centralizado na linha, e a linha alterada em outro aparelho pisca ao chegar.
 
@@ -532,6 +532,12 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/notebook/highlight/index.ts) — Expõe a normalização da busca, a marcação de trechos e o destaque de mudança.
 - [marked.tsx](../../services/frontend/src/features/notebook/highlight/marked.tsx) — Normaliza acentos e caixa e envolve em marca-texto os trechos que correspondem à busca.
 
+**[features/notebook/labels/](../../services/frontend/src/features/notebook/labels/)**
+
+- [index.ts](../../services/frontend/src/features/notebook/labels/index.ts) — Expõe os nomes das coleções, o tipo de cada registro, a classificação das conclusões e as marcas da resposta.
+- [kinds.ts](../../services/frontend/src/features/notebook/labels/kinds.ts) — Dá nome às coleções do filtro, com **Aulas e atividades** para as conclusões, e o tipo e o ícone de cada registro: a aula concluída no leitor diz **Aula concluída**, e a atividade do treino diz o que foi feito pelo campo `activity` (**Aula concluída**, **Exercício concluído**, **Questão respondida** ou **Redação concluída**), ou **Atividade concluída** quando o registro não traz o tipo. `completion` separa a aula concluída das atividades do treino que podem se juntar a ela; questões e redações do treino nunca se juntam.
+- [marks.ts](../../services/frontend/src/features/notebook/labels/marks.ts) — Escreve o resultado da resposta e a fila de revisão como marcas neutras com ícone e troca por vírgula o ponto médio digitado nos títulos.
+
 **[features/notebook/layout/](../../services/frontend/src/features/notebook/layout/)**
 
 - [box.tsx](../../services/frontend/src/features/notebook/layout/box.tsx) — Monta a caixa `.sheet` do caderno com o título focável e a área de metadados.
@@ -552,7 +558,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [answers.ts](../../services/frontend/src/features/notebook/local/answers.ts) — Grava tentativas, motivos de erro e decisões de revisão e monta as tentativas a partir dos registros.
 - [index.ts](../../services/frontend/src/features/notebook/local/index.ts) — Expõe registros, respostas, planos, notas, resumo e o dono ativo para os fluxos de estudo.
-- [notes.ts](../../services/frontend/src/features/notebook/local/notes.ts) — Consulta e grava anotações, conclusão de aulas e rascunhos de redação.
+- [notes.ts](../../services/frontend/src/features/notebook/local/notes.ts) — Consulta e grava anotações, conclusão de aulas e rascunhos de redação. `setComplete` aceita campos extras para a conclusão, como o tipo da atividade do treino em `activity`.
 - [plans.ts](../../services/frontend/src/features/notebook/local/plans.ts) — Consulta habilidades de uma questão, agenda as etapas na fila de revisão e procura outra questão do mesmo assunto.
 - [summary.ts](../../services/frontend/src/features/notebook/local/summary.ts) — Conta registros, revisões vencidas e erros classificados para as abas.
 
@@ -562,7 +568,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob um esqueleto, para ocupar a mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [offer.tsx](../../services/frontend/src/features/notebook/overview/offer.tsx) — Oferece adicionar à conta as anotações guardadas antes de entrar, com Adicionar e Agora não.
-- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a oferta de importação, a contagem dos registros, a escrita e a coleção.
+- [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a oferta de importação, a contagem dos registros, a escrita e a coleção, lida com `useRecords` depois da primeira troca; até lá, mostra o estado pendente na altura do estado vazio.
 
 **[features/notebook/owner/](../../services/frontend/src/features/notebook/owner/)**
 
@@ -582,14 +588,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**
 
-- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros e a espera pela primeira troca.
+- [follow.ts](../../services/frontend/src/features/notebook/records/follow.ts) — Oferece às páginas do caderno o gancho `useRecords`, que guarda a leitura e o erro, espera a primeira troca com `followRecords` e lê de novo a cada mudança do caderno.
+- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros, a espera pela primeira troca e o gancho `useRecords`.
 - [pull.ts](../../services/frontend/src/features/notebook/records/pull.ts) — Liga a sincronização e espera a primeira troca da aba com a API, ou a última troca guardada no aparelho, até oito segundos; `followRecords` lê os registros depois dessa espera e lê de novo a cada mudança do caderno.
 - [read.ts](../../services/frontend/src/features/notebook/records/read.ts) — Consulta o perfil e os registros na mesma transação, devolve vazio sem sessão e liga a sincronização.
 - [write.ts](../../services/frontend/src/features/notebook/records/write.ts) — Atualiza um registro da conta, calcula sua versão, avisa as telas e agenda o envio.
 
 **[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
 
-- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`. Sem classificações, mostra o estado vazio padrão com **Praticar questões**.
+- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas, lidas com `useRecords` depois da primeira troca, com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`. Sem classificações, mostra o estado vazio padrão com **Praticar questões**.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe a tela do caderno de erros.
 - [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a matéria e a data, **Sua resposta** com o × neutro e **Motivo** como pares de rótulo e valor em tons neutros numa linha de metadados, Praticar de novo e a edição da classificação.
 - [practice.tsx](../../services/frontend/src/features/notebook/review/practice.tsx) — Procura outra questão do assunto, leva o foco à questão encontrada e agenda a revisão espaçada.

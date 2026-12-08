@@ -60,7 +60,7 @@ function Tasks({ shown, counts }: { shown: Task[]; counts: Counts }) {
       {shown.map(([key, icon, title, text, href]) => (
         <li key={key}>
           <a className="row-link today-row" href={href} data-invert="">
-            <span className="today-tile" aria-hidden="true">
+            <span className="home-tile" aria-hidden="true">
               <Icon name={icon} size={20} />
             </span>
             <span className="today-copy">

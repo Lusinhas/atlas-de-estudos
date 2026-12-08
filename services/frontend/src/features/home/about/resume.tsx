@@ -58,9 +58,11 @@ function Rows({ items }: { items: Item[] }) {
     <ul className="arrive">
       {items.map((item) => (
         <li key={item.key}>
-          <a className="row-link" href={item.url} data-invert="">
-            <Icon name={item.icon} size={20} />
-            <span>
+          <a className="row-link resume-row" href={item.url} data-invert="">
+            <span className="home-tile" aria-hidden="true">
+              <Icon name={item.icon} size={20} />
+            </span>
+            <span className="resume-copy">
               <strong>{item.title}</strong>
               <small>{item.kind}</small>
             </span>

@@ -131,8 +131,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
 - [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, **Para hoje**, a coluna das dúvidas e o painel das perguntas frequentes.
-- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Ajusta a caixa **Continuar estudando** às linhas navegáveis, com o ícone do tipo alinhado à primeira linha, o título cortado em uma linha e o tipo do registro, e desenha o esqueleto da leitura.
-- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** numa caixa com linhas navegáveis, como a lista de caminhos: o ladrilho neutro de 36 px com o ícone, o nome e a frase lado a lado, empilhados abaixo de 860 px, a contagem numa etiqueta neutra e a seta; define o esqueleto da espera e o esmaecimento da saída quando nada fica pendente.
+- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Ajusta a caixa **Continuar estudando** às linhas navegáveis de 60 px, com o ladrilho neutro `.home-tile` de 36 px, que **Para hoje** também usa, o título cortado em uma linha e o tipo do registro, e desenha o esqueleto da leitura.
+- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** numa caixa com linhas navegáveis, como a lista de caminhos: o ladrilho `.home-tile` de **Continuar estudando** com o ícone, o nome e a frase lado a lado, empilhados abaixo de 860 px, a contagem numa etiqueta neutra e a seta; define o esqueleto da espera e o esmaecimento da saída quando nada fica pendente.
 - [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Recorta a caixa Sobre o Atlas para que as linhas das perguntas respeitem os cantos.
 - [items.css](../../services/frontend/src/styles/home/about/items.css) — Separa as perguntas frequentes por fios, em linhas de 60 px com ícone discreto, que passa a `--text-soft` ao abrir, seta giratória e resposta recuada sob o texto da pergunta.
 

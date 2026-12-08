@@ -1,3 +1,4 @@
+import type { Fields } from "~/features/notebook/database";
 import { findEntry, update } from "~/features/notebook/records";
 
 async function sheet(collection: string, kind: string, id: string, url?: string) {
@@ -52,12 +53,14 @@ export async function setComplete(
   complete: boolean,
   title = "",
   url = "",
+  fields: Fields = {},
 ) {
   const row = await sheet("progress", kind, id);
   await update("progress", row?.recordId ?? `${kind}:${id}`, (prior) =>
     complete
       ? {
           ...prior,
+          ...fields,
           [`${kind}Id`]: id,
           completed: true,
           completedAt: new Date().toISOString(),

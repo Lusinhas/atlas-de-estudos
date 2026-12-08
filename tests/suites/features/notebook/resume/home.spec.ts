@@ -1,56 +1,8 @@
-import { expect, type Page, type Response, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { enter, notebookSite, seed, student } from "~/features/notebook/account/site";
-import { question } from "~/platform/fixtures";
+import { activity, freshPage, lesson, pushed, title } from "./records";
 
 test.describe.configure({ timeout: 90_000 });
-
-const title = "Unidades do desenho";
-const done = {
-  completed: true,
-  completedAt: "2026-12-08T12:00:00.000Z",
-  title,
-};
-
-const lesson = {
-  collection: "progress",
-  recordId: "lesson:unidades",
-  value: {
-    ...done,
-    lessonId: "unidades",
-    href: "/aulas/matematica/unidades",
-  },
-};
-
-const activity = {
-  collection: "progress",
-  recordId: "training:item",
-  value: {
-    ...done,
-    trainingId: "item",
-    href: "/treinos/matematica",
-  },
-};
-
-const mistake = [
-  {
-    collection: "answer",
-    recordId: question,
-    value: {
-      choice: "A",
-      correct: false,
-      title: "Questão 1",
-      href: `/questoes/${question}`,
-    },
-  },
-  {
-    collection: "setting",
-    recordId: `question-error:${question}`,
-    value: {
-      id: question,
-      reason: "calculo",
-    },
-  },
-];
 
 test("um navegador novo espera o caderno da conta antes de listar os estudos", async ({
   page,
@@ -62,22 +14,10 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
   try {
     const { token } = await student(site);
     await enter(context, site, token);
-    await page.goto(`${site.origin}/caderno`);
-    await seed(page, [lesson, activity, ...mistake]);
-    const sent = page.waitForResponse(sync("POST"));
-    await page.reload();
-    await sent;
-
-    const other = await browser.newContext({
-      locale: "pt-BR",
-      viewport: page.viewportSize(),
-      hasTouch: (page.viewportSize()?.width ?? 0) < 720,
-    });
+    await pushed(page, site);
+    const { other, fresh, release } = await freshPage(browser, page, context);
 
     try {
-      await other.addCookies(await context.cookies());
-      const fresh = await other.newPage();
-      const release = await holdPull(fresh);
       await fresh.goto(site.origin);
       const resume = fresh.getByRole("region", { name: "Continuar estudando" });
       const today = fresh.getByRole("region", { name: "Para hoje" });
@@ -96,6 +36,8 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
         lesson.value.href,
       );
       await expect(resume.getByRole("link").filter({ hasText: title })).toHaveCount(1);
+      await expect(resume.getByRole("link")).toHaveCount(2);
+      await expect(resume.locator(".home-tile")).toHaveCount(2);
       await expect(today.getByRole("link")).toContainText("Erros para revisar");
     } finally {
       await other.close();
@@ -143,24 +85,3 @@ test("a aula concluída também no treino ocupa uma linha do caderno", async ({
     await site.close();
   }
 });
-
-function sync(method: string) {
-  return (response: Response) =>
-    response.url().includes("/api/notebook/changes") &&
-    response.request().method() === method &&
-    response.ok();
-}
-
-async function holdPull(page: Page) {
-  const gate = Promise.withResolvers<void>();
-
-  await page.route("**/api/notebook/changes**", async (route) => {
-    if (route.request().method() === "GET") {
-      await gate.promise;
-    }
-
-    await route.continue();
-  });
-
-  return () => gate.resolve();
-}
