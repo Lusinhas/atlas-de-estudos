@@ -84,10 +84,13 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
 
       await expect(resume).toHaveAttribute("aria-busy", "true");
       await expect(resume.getByText("Nenhum estudo recente")).toHaveCount(0);
-      await expect(today).toHaveCount(0);
+      await expect(today).toHaveAttribute("aria-busy", "true");
+      await expect(today.getByRole("status")).toHaveText("Carregando…");
+      await expect(today.getByRole("link")).toHaveCount(0);
 
       release();
       await expect(resume).toHaveAttribute("aria-busy", "false");
+      await expect(today).toHaveAttribute("aria-busy", "false");
       await expect(resume.getByRole("link", { name: title })).toHaveAttribute(
         "href",
         lesson.value.href,
