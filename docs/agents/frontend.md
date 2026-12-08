@@ -851,7 +851,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [entries.ts](../../services/frontend/src/features/reading/contents/entries.ts) — Lista as partes de cada etapa (seções da teoria, exemplos e exercícios) com a profundidade de cada título.
 - [index.ts](../../services/frontend/src/features/reading/contents/index.ts) — Expõe as partes de cada etapa, o tempo por seção e o acompanhamento da leitura.
-- [spy.ts](../../services/frontend/src/features/reading/contents/spy.ts) — Acompanha a rolagem e o redimensionamento para indicar a seção em leitura e as seções já passadas, conserva o avanço quando a etapa troca e marca tudo como lido quando a aula está concluída.
+- [spy.ts](../../services/frontend/src/features/reading/contents/spy.ts) — Acompanha a rolagem e o redimensionamento para indicar a seção em leitura e as seções já passadas, conserva o avanço quando a etapa troca e marca tudo como lido quando a aula está concluída. A seção escolhida pelo endereço, como um link da trilha, continua em leitura até a pessoa rolar pela roda, pelo toque ou pelas teclas, mesmo quando a página curta já chegou ao fim.
 - [theory.ts](../../services/frontend/src/features/reading/contents/theory.ts) — Separa os títulos de cada página da teoria em caixas e subseções, acrescenta as representações e os complementos da aula e distribui o tempo de leitura informado entre as seções pelo número de palavras.
 
 **[features/reading/diagnostic/](../../services/frontend/src/features/reading/diagnostic/)**

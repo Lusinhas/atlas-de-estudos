@@ -10,34 +10,85 @@ interface Spot {
   furthest: number;
 }
 
+type Listener = (event: Event) => void;
+
+const scrollKeys = new Set([
+  "ArrowDown",
+  "ArrowUp",
+  "PageDown",
+  "PageUp",
+  "Home",
+  "End",
+  " ",
+]);
+
 export function useReadState(ids: readonly string[], complete: boolean): ReadState {
   const [spot, setSpot] = useState<Spot>({ furthest: -1 });
 
   useEffect(() => {
-    let frame = 0;
-    const measure = () => {
-      frame = 0;
-      setSpot((previous) => advance(previous, locate(ids)));
-    };
-    const schedule = () => {
-      frame ||= requestAnimationFrame(measure);
-    };
-
     setSpot({ furthest: -1 });
-    measure();
-    addEventListener("scroll", schedule, { passive: true });
-    addEventListener("resize", schedule);
 
-    return () => {
-      cancelAnimationFrame(frame);
-      removeEventListener("scroll", schedule);
-      removeEventListener("resize", schedule);
-    };
+    return watch(ids, (next) => setSpot((previous) => advance(previous, next)));
   }, [ids]);
 
   const reached = complete ? ids.length - 1 : spot.furthest;
 
   return { current: spot.current, read: new Set(ids.slice(0, reached + 1)) };
+}
+
+function watch(ids: readonly string[], report: (spot: Spot) => void) {
+  let frame = 0;
+  let chosen = target(ids);
+  const measure = () => {
+    frame = 0;
+    report(chosen ? { ...locate(ids), current: chosen } : locate(ids));
+  };
+  const schedule = () => {
+    frame ||= requestAnimationFrame(measure);
+  };
+  const follow = () => {
+    chosen = target(ids);
+    schedule();
+  };
+  const release = (event: Event) => {
+    if (!(event instanceof KeyboardEvent) || scrollKeys.has(event.key)) {
+      chosen = undefined;
+      schedule();
+    }
+  };
+  const unbind = bind([
+    ["scroll", schedule],
+    ["resize", schedule],
+    ["hashchange", follow],
+    ["wheel", release],
+    ["touchmove", release],
+    ["keydown", release],
+  ]);
+
+  measure();
+
+  return () => {
+    cancelAnimationFrame(frame);
+    unbind();
+  };
+}
+
+function bind(events: [string, Listener][]) {
+  for (const [name, listener] of events) {
+    addEventListener(name, listener, { passive: true });
+  }
+
+  return () => {
+    for (const [name, listener] of events) {
+      removeEventListener(name, listener);
+    }
+  };
+}
+
+function target(ids: readonly string[]) {
+  const id = decodeURIComponent(location.hash.slice(1));
+
+  return ids.includes(id) ? id : undefined;
 }
 
 function advance(previous: Spot, next: Spot): Spot {
