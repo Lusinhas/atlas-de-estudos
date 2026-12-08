@@ -1,8 +1,9 @@
 import { camera } from "~/ui/scene/camera";
 import type { Contact } from "~/ui/scene/floor";
 import type { Model } from "~/ui/scene/geometry";
-import type { Surface } from "~/ui/scene/gpu";
-import type { Rig } from "~/ui/scene/motion";
+import type { Bench, Surface } from "~/ui/scene/gpu";
+import { Orbit, type Rig } from "~/ui/scene/motion";
+import { sample } from "~/ui/scene/palette";
 import { style } from "~/ui/scene/pen";
 
 export type Shot = {
@@ -60,4 +61,22 @@ export function present(target: HTMLCanvasElement, source: Surface) {
   }
 
   reveal(target);
+}
+
+export function shoot(
+  { canvas, pipeline }: Bench,
+  job: Shot & { target: HTMLCanvasElement },
+) {
+  const orbit = new Orbit(job.setup);
+
+  fit(job.target, Math.max(2, density()));
+  canvas.width = job.target.width;
+  canvas.height = job.target.height;
+  orbit.update(0);
+  const { lens, style: look } = aim(job, job.target);
+
+  pipeline.load(job.shape, job.shadow);
+  pipeline.paint(sample(job.target), lens, look);
+  pipeline.render(orbit);
+  present(job.target, canvas);
 }
