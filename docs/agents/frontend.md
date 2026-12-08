@@ -1230,11 +1230,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/stages/](../../services/frontend/src/features/training/stages/)**
 
-- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa, reúne seus destinos por grupo e expõe o destino de cada atividade, com título, origem, duração da aula e ação de estudo.
+- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa, reúne seus destinos por grupo e expõe o destino de cada atividade, com título, origem, duração da aula, ação de estudo e o tipo gravado na conclusão (`lesson`, `exercise`, `question` ou `essay`).
 - [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe os contratos da trilha, o agrupamento das atividades e o progresso registrado.
 - [next.ts](../../services/frontend/src/features/training/stages/next.ts) — Escolhe a ação principal da trilha: **Começar: <primeira atividade>**, **Continuar treino: <próxima atividade>**, ir à próxima etapa ou escolher outro treino.
 - [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa, os tipos de atividade e a resposta da trilha.
-- [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Espera a primeira troca do caderno com `followRecords`, informa a espera em `loading`, relê o avanço a cada mudança, alterna as atividades no caderno da conta e não grava nada para o visitante.
+- [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Espera a primeira troca do caderno com `followRecords`, informa a espera em `loading`, relê o avanço a cada mudança, alterna as atividades no caderno da conta, gravando o tipo da atividade em `activity` e o endereço da trilha em `href`, que o medidor de progresso conta, e não grava nada para o visitante.
 
 **[features/training/surprise/](../../services/frontend/src/features/training/surprise/)**
 
@@ -1247,7 +1247,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa aberta numa caixa com o número, a posição, as atividades e as concluídas, o convite para entrar do visitante e as linhas da lista, agrupadas por tipo só quando a etapa mistura tipos; enquanto o caderno da conta não chega, as linhas mostram o número e o placar das concluídas fica de fora.
 - [index.ts](../../services/frontend/src/features/training/track/index.ts) — Expõe a página da trilha.
 - [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra **Etapas do treino** como links compactos com número, nome e as atividades feitas, a etapa aberta marcada como página atual e as concluídas com o número verde.
-- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha da lista de verificação com a caixa de seleção circular (ou o número para o visitante) e o link que ocupa o resto da linha, com título, tipo, minutos, a marca **Concluída** e a seta.
+- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha da lista de verificação com a caixa de seleção circular (ou o número para o visitante) e o link que ocupa o resto da linha, com título, tipo, minutos, a marca **Concluída** e a seta. A caixa conclui a atividade com o título e o tipo do destino.
 - [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, o cabeçalho de página `PageHeader` (título, etiquetas de etapas e atividades, a ação principal e, para quem entrou, a barra **Seu progresso** sob ela), as etapas quando há mais de uma, avisos, a etapa aberta ou o estado vazio de etapas não publicadas e a coluna lateral **Sobre o treino** com o ícone e a introdução; enquanto o caderno da conta não chega, o lugar da barra diz “Carregando o progresso…”.
 
 **[features/training/tray/](../../services/frontend/src/features/training/tray/)**

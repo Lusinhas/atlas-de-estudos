@@ -31,7 +31,7 @@ export function useCourseProgress(stages: Stage[], path: string) {
     );
   }, [stages, member]);
 
-  async function toggle(id: string, title: string) {
+  async function toggle(id: string, title: string, activity: string) {
     setError("");
 
     if (!member || !done) {
@@ -39,7 +39,7 @@ export function useCourseProgress(stages: Stage[], path: string) {
     }
 
     try {
-      await setComplete("training", id, !done.has(id), title, path);
+      await setComplete("training", id, !done.has(id), title, path, { activity });
       return true;
     } catch {
       setError("Não foi possível salvar o progresso.");

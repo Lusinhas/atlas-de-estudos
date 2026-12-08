@@ -26,6 +26,7 @@ export function destination(item: Activity) {
       label: exercise ? "Praticar" : "Ler aula",
       group: exercise ? "Exercícios do Atlas" : "Aulas",
       href: lessonLink(item.lesson) + (exercise ? "?modo=exercicios" : ""),
+      activity: exercise ? "exercise" : "lesson",
     };
   }
 
@@ -38,6 +39,7 @@ export function destination(item: Activity) {
       group: "Questões de vestibular",
       label: "Resolver",
       href: `/questoes/${id}`,
+      activity: "question",
     };
   }
 
@@ -50,5 +52,6 @@ export function destination(item: Activity) {
     group: "Redações",
     label: "Abrir proposta",
     href: `/redacoes/${item.essay?.id}`,
+    activity: "essay",
   };
 }

@@ -8,7 +8,7 @@ interface Props {
   entry: Entry;
   complete: boolean;
   member?: boolean;
-  toggle: (id: string, title: string) => Promise<boolean>;
+  toggle: (id: string, title: string, activity: string) => Promise<boolean>;
 }
 
 const kinds: Record<string, string> = {
@@ -32,7 +32,7 @@ export function Row({ entry, complete, member, toggle }: Props) {
           <ActivityCompletion
             complete={complete}
             description={activity.filter(Boolean).join(", ")}
-            toggle={() => toggle(item.id, destination.title)}
+            toggle={() => toggle(item.id, destination.title, destination.activity)}
           />
         ) : (
           <span className="st-index" aria-hidden="true">
