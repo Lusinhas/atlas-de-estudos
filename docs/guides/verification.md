@@ -1,71 +1,120 @@
-# Verificar código, comportamento e aparência
+# Verificação
 
-## O que bloqueia a publicação
+Este guia é para quem muda o código do Atlas. Ele explica como rodar os testes no seu computador e o que precisa passar no GitHub antes de uma mudança ir ao ar. Rode todos os comandos na raiz do projeto, depois de `make install`.
 
-O workflow **Atlas** roda nas pull requests. Em um push na `master`, o workflow de publicação chama a mesma verificação para o commit que vai ao ar. A verificação de código, a compilação e a preparação do navegador começam em paralelo.
+## Quero conferir uma mudança antes de abrir a pull request
+
+1. Prepare as ferramentas, uma vez por computador:
+
+   ```sh
+   make chromium
+   make install-deny
+   ```
+
+   O primeiro comando baixa o Chromium usado nos testes de navegador. O segundo instala a versão fixa do cargo-deny, que confere as dependências Rust. Num Linux sem as bibliotecas de sistema do navegador, troque o primeiro por:
+
+   ```sh
+   bun run --cwd tests chromium --only-shell --with-deps
+   ```
+
+2. Confira o código:
+
+   ```sh
+   make check
+   ```
+
+   O comando confere a organização dos arquivos, o espaçamento, a documentação para agentes, a formatação e o Clippy do Rust, as dependências Rust, o Biome e os tipos do TypeScript.
+
+3. Rode os testes:
+
+   ```sh
+   make test
+   ```
+
+   O comando compila o Atlas e roda os testes do backend, do frontend, da publicação, da recuperação e do navegador. Os testes de integração ligam Workers isolados, com um banco e um bucket temporários. Os testes de navegador percorrem o site nas medidas de um computador e de um celular.
+
+## Quero rodar só uma parte
+
+| Quero… | Comando |
+| --- | --- |
+| Conferir se cada arquivo do projeto aparece no mapa para agentes | `make check-docs` |
+| Conferir a organização dos módulos e o espaçamento do código | `make check-tree`, `make check-space` |
+| Conferir a formatação e rodar o Clippy no código nativo e no WebAssembly | `make check-rust` |
+| Conferir avisos, licenças, versões e origens das bibliotecas Rust | `make check-deny` |
+| Conferir o Biome e os tipos do TypeScript | `make check-ts` |
+| Rodar os testes Rust de domínio e migrações e os testes Bun do frontend | `make test-unit` |
+| Testar a API por HTTP, com os Workers já compilados | `make test-http` |
+| Testar a interface no Chromium, com os Workers já compilados | `make test-browser` |
+| Testar só um tamanho de tela | `bun run --cwd tests browser --project=celular` ou `--project=computador` |
+| Testar a ordem de publicação, os bindings e a parada depois de uma falha | `make test-operations` |
+| Exportar, restaurar e conferir um acervo de teste em dois ambientes locais | `make test-recovery` |
+| Conferir a sintaxe dos fluxos do GitHub Actions, com o actionlint instalado | `make check-workflows` |
+| Consultar os avisos de segurança das dependências, com o cargo-audit instalado | `make audit` |
+
+O teste de recuperação de senha usa o programa `openssl` para criar um certificado de curta duração para `127.0.0.1`. O navegador confia na chave desse teste, e o cliente da caixa de saída confere o certificado. Os Workers e as mensagens do Miniflare, o simulador local da Cloudflare, ficam no seu computador.
+
+## O que precisa passar no GitHub
+
+O fluxo **Atlas** roda em cada pull request. Num envio para a `master`, o fluxo de publicação roda a mesma verificação antes de publicar. A conferência do código, a compilação e a preparação do navegador começam ao mesmo tempo.
 
 | Etapa | O que precisa passar |
 | --- | --- |
-| Código e dependências | Validação dos workflows com actionlint, estrutura e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, cargo-deny, cargo-audit e auditoria dos três lockfiles Bun (frontend, scripts e testes). |
-| Compilação dos testes da API | Nextest compila e arquiva os executáveis das suítes Rust descobertas pelo Cargo. O Cargo também executa os testes de documentação. |
-| Compilação dos Workers | Compila o backend WebAssembly em release, prepara o frontend e guarda os arquivos dos dois Workers. |
-| Contratos da API e testes Bun | Executa os binários Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e bucket R2 locais. |
-| Navegador no computador e Navegador no celular | O CI descobre os arquivos de cada dispositivo e os distribui em quatro partes, equilibrando o número de casos de cada área. Oito runners executam a matriz em paralelo. Cada um usa até quatro processos, de acordo com os núcleos disponíveis, e todas as partes precisam passar. Um teste Playwright marcado com `.only` faz o CI falhar. |
-| Pacotes de produção | Exige o sucesso de todas as etapas, baixa os mesmos Workers em um runner limpo e executa `wrangler deploy --dry-run` para o backend e o frontend. |
+| Código e dependências | actionlint nos fluxos, organização e espaçamento, rustfmt, Clippy nativo e WebAssembly, Biome, TypeScript, comparação de origem, cargo-deny, cargo-audit e auditoria dos três lockfiles do Bun (frontend, scripts e testes). |
+| Compilação dos testes da API | O Nextest compila e guarda os testes Rust encontrados pelo Cargo. O Cargo também roda os testes da documentação. |
+| Compilação dos Workers | Compila o backend em WebAssembly, no modo de produção, prepara o frontend e guarda os arquivos dos dois Workers. |
+| Contratos da API e testes Bun | Roda os testes Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e outro bucket R2 locais. |
+| Navegador no computador e Navegador no celular | Os testes de cada tamanho de tela são divididos em quatro partes equilibradas. Oito máquinas rodam as partes ao mesmo tempo, cada uma com até quatro processos. Todas precisam passar. Um teste Playwright marcado com `.only` faz a verificação falhar. |
+| Pacotes de produção | Só roda se tudo acima passar. Baixa os mesmos Workers numa máquina limpa e simula a publicação dos dois com `wrangler deploy --dry-run`. |
 
-Os testes de renderização percorrem as telas de estudo com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, verificam o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O botão de sincronização tem uma imagem de referência para cada tamanho de tela. Em caso de falha visual, o GitHub guarda as capturas para inspeção por sete dias.
+Os testes de navegador percorrem as telas de estudo com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, conferem o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O atalho **Meu caderno**, na barra superior, é comparado com uma imagem de referência para cada largura de tela. Se uma comparação visual falhar, o GitHub guarda as capturas por sete dias.
 
-O job de compilação dos Workers prepara o cache de pacotes do Bun para os demais runners. O GitHub identifica o cache pelo sistema, pela arquitetura, pela versão do Bun e pelos três lockfiles. Depois de uma mudança nas dependências, a instalação pode recuperar pacotes do cache anterior e busca as versões que faltam. Cada instalação continua usando `--frozen-lockfile`.
+### Como o GitHub reaproveita trabalho
 
-Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job. Na mesma execução, os testes nativos viajam com suas bibliotecas já vinculadas no arquivo do Nextest. O runner de integração pode executá-los sem compilar Rust. O Worker usa bibliotecas geradas separadamente para WebAssembly. A compilação do frontend começa junto com a do backend. O CI mantém caches separados para as fontes OFL e os avisos de licença. O build verifica a integridade dos avisos recuperados e baixa as versões que faltarem. As auditorias consultam os avisos disponíveis a cada execução. O pacote aprovado é o que segue para a publicação na `master`.
+- O job de compilação dos Workers prepara um cache de pacotes do Bun para as outras máquinas. O cache é identificado pelo sistema, pela arquitetura, pela versão do Bun e pelos três lockfiles. Depois de uma mudança nas dependências, a instalação reaproveita o cache anterior e baixa o que falta. Toda instalação usa `--frozen-lockfile`, que recusa versões diferentes das registradas.
+- Entre execuções, o cache do Cargo reaproveita as dependências compatíveis com a toolchain e o perfil de cada job.
+- Na mesma execução, os testes Rust viajam já compilados dentro do arquivo do Nextest. A máquina de integração roda esses testes sem compilar Rust. O Worker usa bibliotecas compiladas à parte, para WebAssembly. A compilação do frontend começa junto com a do backend.
+- As fontes OFL e os avisos de licença têm caches separados. A compilação confere a integridade dos avisos recuperados e baixa os que faltam.
+- As auditorias consultam os avisos de segurança atuais em cada execução.
+
+O pacote aprovado é o mesmo que segue para a publicação na `master`.
 
 | Referência | O que consultar |
 | --- | --- |
-| [Workflow de verificação](../../.github/workflows/verify.yml) | Etapas executadas pelo CI, suas dependências e os artefatos gerados. |
-| [Configuração da produção](operations.md) | Variáveis e sequência de publicação dos Workers. |
+| [Fluxo de verificação](../../.github/workflows/verify.yml) | Etapas do GitHub Actions, as dependências entre elas e os arquivos gerados. |
+| [Operação e recuperação](operations.md) | Variáveis e sequência de publicação dos Workers. |
 
-## Verificações de desenvolvimento
+## Regras para as dependências Rust
 
-```sh
-make chromium
-make install-deny
-make check
-make test
-```
+`make check` inclui `make check-deny`. Ele examina as bibliotecas registradas no lockfile do backend e recusa:
 
-Os dois primeiros comandos preparam o Chromium do Playwright e instalam a versão fixada do cargo-deny. Em Linux sem as bibliotecas de sistema, use `bun run --cwd tests chromium --only-shell --with-deps`. Os testes de integração iniciam Workers isolados e usam um banco e um bucket temporários. Os testes de navegador percorrem o frontend nas dimensões de um computador e de um celular.
+- vulnerabilidades conhecidas;
+- versões retiradas do registro;
+- licenças fora da lista permitida;
+- versões declaradas com curinga;
+- registros e repositórios Git fora da lista aprovada.
 
-| Tarefa | Comando |
-| --- | --- |
-| Verificar se cada arquivo do projeto tem uma entrada no mapa para agentes | `make check-docs` |
-| Conferir a árvore de módulos ou o espaçamento | `make check-tree`, `make check-space` |
-| Verificar a formatação e executar Clippy nos testes nativos e no Worker WebAssembly | `make check-rust` |
-| Conferir avisos, licenças, versões e origens das crates do backend | `make check-deny` |
-| Verificar Biome e tipos | `make check-ts` |
-| Executar testes Rust de domínio e migrações e testes Bun do frontend | `make test-unit` |
-| Testar a API via HTTP em Rust e a interface em Chromium após compilar | `make test-http`, `make test-browser` |
-| Conferir a sintaxe e as expressões do GitHub Actions | `make check-workflows`, com actionlint instalado |
-| Testar a ordem de publicação, os bindings e a interrupção após falha | `make test-operations` |
-| Exportar, restaurar e verificar um acervo de teste em dois ambientes locais | `make test-recovery` |
-| Testar só um dispositivo | `bun run --cwd tests browser --project=celular` ou `--project=computador` |
-| Consultar avisos das dependências | `make audit`, com cargo-audit instalado |
+Versões repetidas de uma mesma biblioteca geram só um aviso. No lockfile atual, elas vêm de gerações diferentes das bibliotecas de criptografia, do roteador Axum e de macros Rust. No GitHub, o binário oficial do cargo-deny fica em cache e tem a impressão digital SHA-256 conferida antes de cada uso.
 
-O cenário de recuperação de senha usa o executável `openssl` para emitir um certificado de curta duração para `127.0.0.1`. O navegador reconhece a chave desse cenário e o cliente da caixa de saída verifica o certificado. Os Workers e as mensagens do Miniflare ficam no computador do teste.
-
-## Política de dependências Rust
-
-`make check` inclui `make check-deny`. A política examina o grafo resolvido a partir do lockfile do backend e rejeita vulnerabilidades, versões retiradas do registro, licenças fora da lista permitida, versões declaradas com curinga e registros ou repositórios Git fora da lista aprovada. As versões transitivas duplicadas geram avisos. No lockfile atual, elas vêm de gerações distintas das dependências criptográficas, do roteador Axum e de macros Rust. No CI, o arquivo binário oficial do cargo-deny fica em cache e tem seu SHA-256 conferido antes de cada uso.
-
-`make audit` continua consultando o RustSec com cargo-audit e os três lockfiles Bun. O aviso de manutenção do Chrono, dependência do Workers Rust SDK, continua aparecendo em cargo-audit. A política do cargo-deny registra somente a exceção desse aviso até que o SDK deixe de depender do Chrono ou haja outra versão que resolva o aviso.
+`make audit` consulta o banco de avisos RustSec com o cargo-audit e audita os três lockfiles do Bun. O aviso de manutenção do Chrono, uma dependência do SDK de Workers para Rust, continua aparecendo no cargo-audit. A política do cargo-deny abre exceção só para esse aviso, até que o SDK deixe de depender do Chrono ou surja uma versão que o resolva.
 
 | Dependências | O que conferir |
 | --- | --- |
-| [Política do backend](../../services/backend/deny.toml) | Regras e exceções aplicadas às dependências Rust do Atlas. |
-| [Release do cargo-deny](https://github.com/EmbarkStudios/cargo-deny/releases/tag/0.22.3) | Versão e binários oficiais usados no CI. |
+| [Política do backend](../../services/backend/deny.toml) | Regras e exceções para as dependências Rust do Atlas. |
+| [Release do cargo-deny](https://github.com/EmbarkStudios/cargo-deny/releases/tag/0.22.3) | Versão e binários oficiais usados no GitHub. |
 | [Aviso RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543.html) | Aviso sobre a manutenção do Chrono. |
 
-## Origem da implementação
+## Quero conferir a origem do código
 
-O primeiro commit da reconstrução tem somente a licença e as instruções de contribuição. Os contratos públicos, os metadados do armazenamento e a observação da plataforma orientam o código novo. As ilustrações, as fontes e o conteúdo educacional conservam sua identidade e seus créditos.
+O primeiro commit da reconstrução tem só a licença e as instruções de contribuição. O código novo segue os contratos públicos, os formatos do armazenamento e o comportamento observado da plataforma. As ilustrações, as fontes e o conteúdo educacional mantêm a sua identidade e os seus créditos.
 
-`make check-origin` compara arquivos de fontes e testes contra duas revisões fixas, a antiga `master` e a PR de restauração. Em um clone raso, o comando busca em `origin` apenas as revisões que faltam. Para escolher outras revisões, use `make check-origin REFERENCES="base1 base2"`. A ferramenta compara o conteúdo completo por SHA-256 e procura sequências de 80 tokens iguais. A contagem de semelhanças depende da janela, dos arquivos e das revisões informadas. Uma correspondência merece leitura no contexto, especialmente em tipos públicos, migrações e configurações de ferramentas.
+```sh
+make check-origin
+```
+
+O comando compara as fontes e os testes com duas versões fixas: a antiga `master` e a pull request de restauração. Num clone parcial, ele baixa de `origin` só as versões que faltam. Para comparar com outras versões, informe-as assim:
+
+```sh
+make check-origin REFERENCES="base1 base2"
+```
+
+A ferramenta compara o conteúdo completo de cada arquivo por SHA-256 e procura trechos de 80 tokens iguais. O número de semelhanças depende da janela, dos arquivos e das versões informadas. Leia cada semelhança no contexto, principalmente em tipos públicos, migrações e configurações de ferramentas.
