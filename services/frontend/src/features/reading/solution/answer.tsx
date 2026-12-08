@@ -1,6 +1,5 @@
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
-import { Icon } from "~/ui/elements";
 
 export function WorkedAnswer({ text, title }: { text?: string; title?: string }) {
   const units = text?.match(/[^.!?]+[.!?]+(?:[”’])?|[^.!?]+$/gu) ?? [];
@@ -16,10 +15,7 @@ export function WorkedAnswer({ text, title }: { text?: string; title?: string })
 
   return (
     <aside className="st-worked-answer">
-      <strong className="st-label">
-        <Icon name="correct" size={16} />
-        {title}
-      </strong>
+      <strong className="st-label">{title}</strong>
       {classes.length > 1 ? (
         <>
           <dl>

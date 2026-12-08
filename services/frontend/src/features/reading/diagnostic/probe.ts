@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { readRecord, saveRecord } from "~/features/notebook/local";
+import { swapView } from "~/ui/motion";
 import { signedIn } from "~/ui/session";
 
 export type Probe = ReturnType<typeof useProbe>;
@@ -32,15 +33,17 @@ export function useProbe(id: string) {
 
   function move(n: number) {
     body.current?.focus();
-    choose(-1);
-    explain(false);
-    advance(n);
+    void swapView(body.current ?? [], () => {
+      choose(-1);
+      explain(false);
+      advance(n);
+    });
   }
 
   async function check() {
     if (choice !== 1) {
       body.current?.focus();
-      explain(true);
+      void swapView(body.current ?? [], () => explain(true));
       return;
     }
 

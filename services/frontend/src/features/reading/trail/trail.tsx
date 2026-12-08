@@ -11,6 +11,7 @@ export interface TrailProps {
   parts: Partial<Record<Mode, readonly Part[]>>;
   mode: Mode;
   path: string;
+  pending?: boolean;
   change: (next: Mode) => void;
 }
 
@@ -28,24 +29,16 @@ const glyphs: Partial<Record<Stage["state"], string>> = {
   locked: "padlock",
 };
 
-export function Trail({ label, stages, parts, mode, path, change }: TrailProps) {
+export function Trail(props: TrailProps) {
+  const { label, stages, parts, mode, path, change } = props;
   const id = useId();
   const list = useInk(mode);
-  const { done, total, value } = summary(stages);
 
   return (
     <nav className="st-trail" aria-labelledby={id}>
       <header className="st-trail-head">
         <h2 id={id}>{label}</h2>
-        <div className="st-trail-summary">
-          <Bar value={value} />
-          <p className="meta">
-            <span>
-              {done} de {total} etapas
-            </span>
-            <span>{Math.round(value * 100)}%</span>
-          </p>
-        </div>
+        <Summary stages={stages} pending={!!props.pending} />
       </header>
       <ol ref={list} className="st-trail-stages">
         {stages.map((stage, index) => (
@@ -61,6 +54,36 @@ export function Trail({ label, stages, parts, mode, path, change }: TrailProps) 
         ))}
       </ol>
     </nav>
+  );
+}
+
+function Summary({ stages, pending }: { stages: readonly Stage[]; pending: boolean }) {
+  const { done, total, value } = summary(stages);
+
+  return (
+    <div className="st-trail-summary" aria-busy={pending || undefined}>
+      <Bar value={pending ? 0 : value} />
+      <p className="meta">
+        {pending ? (
+          <Fresh text="Carregando o progresso…" />
+        ) : (
+          <>
+            <Fresh text={`${done} de ${total} etapas`} />
+            <Fresh text={`${Math.round(value * 100)}%`} />
+          </>
+        )}
+      </p>
+    </div>
+  );
+}
+
+function Fresh({ text }: { text: string }) {
+  return (
+    <span>
+      <span key={text} className="arrive">
+        {text}
+      </span>
+    </span>
   );
 }
 
@@ -87,7 +110,9 @@ function Item({ stage, index, current, parts, path, change }: ItemProps) {
           </span>
           <span className="meta st-trail-status">
             {stage.status.map((item) => (
-              <span key={item}>{item}</span>
+              <span key={item} className="arrive">
+                {item}
+              </span>
             ))}
           </span>
         </span>

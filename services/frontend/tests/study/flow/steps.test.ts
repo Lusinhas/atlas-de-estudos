@@ -50,9 +50,13 @@ test("a trilha mostra cada etapa com número, nome, estado e progresso", () => {
   expect(html).toContain("<h2");
   expect(html).toContain(">Etapas da aula</h2>");
   expect(html).toContain(`<a href="${path}" aria-current="step">`);
-  expect(html).toContain("<span>Em andamento</span><span>2 de 4 seções</span>");
-  expect(html).toContain("<span>1 exemplo resolvido</span>");
-  expect(html).toContain("<span>Verificação</span><span>3 questões</span>");
+  expect(html).toContain(
+    '<span class="arrive">Em andamento</span><span class="arrive">2 de 4 seções</span>',
+  );
+  expect(html).toContain('<span class="arrive">1 exemplo resolvido</span>');
+  expect(html).toContain(
+    '<span class="arrive">Verificação</span><span class="arrive">3 questões</span>',
+  );
   expect(html).toContain(`href="${path}?modo=exercicios"`);
   expect(html).toContain(
     '<span class="st-trail-short" aria-hidden="true">Rápida</span>',
@@ -63,7 +67,7 @@ test("a Aula rápida bloqueada explica o motivo na própria etapa", () => {
   const html = trail({ complete: true });
 
   expect(html).toContain('<li data-mode="rapida" data-state="locked">');
-  expect(html).toContain("<span>Libera após a verificação</span>");
+  expect(html).toContain('<span class="arrive">Libera após a verificação</span>');
   expect(html).toContain(lockedNote);
   expect(html).toContain(
     '<li data-mode="teoria" data-state="done" data-current="true">',
@@ -87,13 +91,25 @@ test("as seções de uma etapa fechada ficam recolhidas e inertes", () => {
   expect(html).toContain(`<a href="${path}?modo=exemplos" aria-current="step">`);
 });
 
-test("o resumo conta as etapas concluídas e soma o avanço parcial", () => {
+test("o resumo tira a contagem e a porcentagem das etapas concluídas", () => {
   expect(summary(list({ sections: { done: 2, total: 4 } }))).toEqual({
     done: 0,
     total: 4,
-    value: 0.125,
+    value: 0,
   });
-  expect(summary(list({ complete: true, approved: true })).done).toBe(4);
+  expect(summary(list({ complete: true }))).toEqual({
+    done: 2,
+    total: 4,
+    value: 0.5,
+  });
+  expect(summary(list({ complete: true, approved: true })).value).toBe(1);
+});
+
+test("a trilha mostra o número de etapas e a porcentagem da mesma medida", () => {
+  const html = trail({ complete: true });
+
+  expect(html).toContain('<span class="arrive">2 de 4 etapas</span>');
+  expect(html).toContain('<span class="arrive">50%</span>');
 });
 
 test("a verificação em andamento mostra quantas questões já foram respondidas", () => {

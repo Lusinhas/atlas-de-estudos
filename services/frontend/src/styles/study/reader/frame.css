@@ -43,7 +43,7 @@
 
 .st-box-title > .icon {
   flex: none;
-  color: var(--area);
+  color: var(--text-faint);
 }
 
 .st-box-name {

@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
-import { readRecord, saveRecord } from "~/features/notebook/local";
+import { followRecords, readRecord, saveRecord } from "~/features/notebook/local";
 
 interface Stored {
   version: string;
   passed: boolean;
 }
+
+type Published = string | null | undefined;
 
 export function useAssessment(id: string, member?: boolean) {
   const [version, setVersion] = useState("");
@@ -16,24 +18,19 @@ export function useAssessment(id: string, member?: boolean) {
       return;
     }
 
-    let active = true;
+    const published = lookup(id);
 
-    void lookup(id, member).then((state) => {
-      if (!active) {
-        return;
-      }
+    return followRecords(
+      () => compare(published, id, member),
+      (state) => {
+        setMissing(state === null);
 
-      setMissing(state === null);
-
-      if (state) {
-        setVersion(state.version);
-        setApproved(state.passed);
-      }
-    });
-
-    return () => {
-      active = false;
-    };
+        if (state) {
+          setVersion(state.version);
+          setApproved(state.passed);
+        }
+      },
+    );
   }, [id, member]);
 
   async function pass(current: string, keep: boolean) {
@@ -52,7 +49,7 @@ export function useAssessment(id: string, member?: boolean) {
   return { version, approved, missing, pass };
 }
 
-async function lookup(id: string, member: boolean): Promise<Stored | null | undefined> {
+async function lookup(id: string): Promise<Published> {
   try {
     const response = await fetch(`/api/assessments/${id}`);
 
@@ -61,7 +58,24 @@ async function lookup(id: string, member: boolean): Promise<Stored | null | unde
       return response.status === 404 ? null : undefined;
     }
 
-    const version: string = (await response.json()).version;
+    return (await response.json()).version;
+  } catch {
+    return undefined;
+  }
+}
+
+async function compare(
+  published: Promise<Published>,
+  id: string,
+  member: boolean,
+): Promise<Stored | null | undefined> {
+  const version = await published;
+
+  if (typeof version !== "string") {
+    return version;
+  }
+
+  try {
     const stored = member ? await readRecord("setting", `assessment:${id}`) : undefined;
 
     return { version, passed: stored?.version === version };

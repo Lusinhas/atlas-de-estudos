@@ -1,20 +1,27 @@
 import { expect, test } from "@playwright/test";
 
-const pages = ["/caderno", "/caderno/revisao", "/caderno/erros"];
+const pages = [
+  ["/caderno", "Meu caderno"],
+  ["/caderno/revisao", "Revisão espaçada"],
+  ["/caderno/erros", "Caderno de erros"],
+] as const;
 
 test("o visitante recebe a entrada já renderizada em cada página do caderno", async ({
   page,
 }) => {
-  for (const path of pages) {
+  for (const [path, title] of pages) {
     const response = await page.goto(path);
     const main = page.getByRole("main");
+    const invite = main.getByRole("region", { name: "Entre para usar seu caderno" });
 
     expect(await response?.text()).toContain("Entre para usar seu caderno");
+    await expect(main.getByRole("heading", { level: 1, name: title })).toBeVisible();
     await expect(
-      main.getByRole("heading", { level: 1, name: "Entre para usar seu caderno" }),
+      invite.getByRole("heading", { level: 2, name: "Entre para usar seu caderno" }),
     ).toBeVisible();
+    await expect(invite.locator(".empty-tile")).toBeVisible();
     await expect(
-      main.getByRole("link", { name: "Entrar", exact: true }),
+      invite.getByRole("link", { name: "Entrar", exact: true }),
     ).toHaveAttribute("href", `/?acesso=entrar&next=${encodeURIComponent(path)}`);
     await expect(main.getByRole("link", { name: "Criar conta" })).toHaveCount(0);
     await expect(
@@ -34,7 +41,7 @@ test("a página antiga de sincronização leva ao caderno com um aviso", async (
     "A sincronização agora acontece pela sua conta.",
   );
   await expect(
-    page.getByRole("heading", { level: 1, name: "Entre para usar seu caderno" }),
+    page.getByRole("heading", { level: 2, name: "Entre para usar seu caderno" }),
   ).toBeVisible();
 });
 

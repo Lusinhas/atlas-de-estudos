@@ -1,13 +1,21 @@
-import { useEffect, useId, useRef } from "react";
+import { type RefObject, useId } from "react";
+import { Tip } from "~/features/reading/layout";
 import { SignIn, useMember } from "~/features/study/progress";
 import { Icon } from "~/ui/elements";
 import { useDraft } from "./draft";
 import { Field, type Note, Save } from "./field";
+import { usePanelFocus } from "./focus";
 
 interface Props {
   id: string;
   title: string;
   url: string;
+}
+
+interface TriggerProps {
+  control: RefObject<HTMLButtonElement | null>;
+  popover: string;
+  saved: boolean;
 }
 
 export function NotesPanel(props: Props) {
@@ -20,22 +28,7 @@ export function NotesPanel(props: Props) {
 
   return (
     <>
-      <button
-        ref={trigger}
-        type="button"
-        className="button small st-notes-trigger"
-        popoverTarget={popover}
-        aria-haspopup="dialog"
-        aria-label={saved ? "Anotações, 1 anotação salva" : "Anotações"}
-      >
-        <Icon name="annotation" size={16} />
-        <span>Anotações</span>
-        {saved && (
-          <span className="st-count" aria-hidden="true">
-            1
-          </span>
-        )}
-      </button>
+      <Trigger control={trigger} popover={popover} saved={saved} />
       <div
         ref={panel}
         id={popover}
@@ -59,6 +52,28 @@ export function NotesPanel(props: Props) {
         {member === false ? <Visitor /> : <Editor note={note} strategy={strategy} />}
       </div>
     </>
+  );
+}
+
+function Trigger({ control, popover, saved }: TriggerProps) {
+  return (
+    <button
+      ref={control}
+      type="button"
+      className="button small st-tool st-notes-trigger"
+      popoverTarget={popover}
+      aria-haspopup="dialog"
+      aria-label={saved ? "Anotações, 1 anotação salva" : "Anotações"}
+    >
+      <Icon name="annotation" size={16} />
+      <span className="st-notes-label">Anotações</span>
+      {saved && (
+        <span className="st-count" aria-hidden="true">
+          1
+        </span>
+      )}
+      <Tip text="Anotações" />
+    </button>
   );
 }
 
@@ -93,29 +108,4 @@ function Visitor() {
       </footer>
     </>
   );
-}
-
-function usePanelFocus() {
-  const panel = useRef<HTMLDivElement>(null);
-  const trigger = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => {
-    const element = panel.current;
-    const toggle = (event: Event) => {
-      const open = (event as ToggleEvent).newState === "open";
-      const active = document.activeElement;
-
-      if (open) {
-        element?.querySelector<HTMLElement>("textarea, .st-notes-foot a")?.focus();
-      } else if (!active || active === document.body || element?.contains(active)) {
-        trigger.current?.focus();
-      }
-    };
-
-    element?.addEventListener("toggle", toggle);
-
-    return () => element?.removeEventListener("toggle", toggle);
-  }, []);
-
-  return { panel, trigger };
 }

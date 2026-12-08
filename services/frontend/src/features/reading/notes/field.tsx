@@ -53,7 +53,10 @@ export function Save({ note, label, small }: SaveProps) {
       onClick={note.save}
     >
       <Icon name="save" size={16} />
-      <span>{note.busy ? "Salvando…" : label}</span>
+      <span className="swap">
+        <span data-hidden={note.busy || undefined}>{label}</span>
+        <span data-hidden={note.busy ? undefined : ""}>Salvando…</span>
+      </span>
     </button>
   );
 }

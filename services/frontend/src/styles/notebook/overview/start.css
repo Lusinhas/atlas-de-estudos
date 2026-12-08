@@ -40,7 +40,7 @@
 }
 
 .nb-start .row-link > .icon:first-child {
-  color: var(--area);
+  color: var(--text-soft);
 }
 
 .nb-start .row-link > span {

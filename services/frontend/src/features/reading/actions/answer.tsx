@@ -1,6 +1,5 @@
+import { Field, Save, useDraft } from "~/features/reading/notes";
 import { SignIn, useMember } from "~/features/study/progress";
-import { useDraft } from "./draft";
-import { Field, Save } from "./field";
 
 interface Props {
   id: string;

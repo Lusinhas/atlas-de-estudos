@@ -2,7 +2,7 @@ import type { Page } from "@playwright/test";
 import { viewport } from "./viewport";
 
 const pending =
-  /^(?:Carregando (?:o |a )?(?:acervo|conteúdo|aula|curso)|Consultando o estado desta disciplina no caderno)/i;
+  /^(?:Carregando (?:o |a )?(?:acervo|conteúdo|aula|curso|progresso)|Consultando o (?:estado desta disciplina no|seu) caderno)/i;
 
 export async function watch(page: Page, origin: string) {
   const errors: string[] = [];

@@ -94,7 +94,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **notebook/**
 
       - **account/**
-        - [guest.spec.ts](../../tests/suites/features/notebook/account/guest.spec.ts) — Confere a entrada renderizada no servidor para o visitante nas páginas do caderno, o retorno de Entrar, a página antiga de sincronização levando ao caderno com aviso e Estudar sem rede aberto ao visitante com o download primeiro.
+        - [guest.spec.ts](../../tests/suites/features/notebook/account/guest.spec.ts) — Confere a entrada renderizada no servidor para o visitante nas páginas do caderno, com o título da página e a caixa **Entre para usar seu caderno** com o quadro do ícone, o retorno de Entrar, a página antiga de sincronização levando ao caderno com aviso e Estudar sem rede aberto ao visitante com o download primeiro.
         - [imports.spec.ts](../../tests/suites/features/notebook/account/imports.spec.ts) — Oferece as anotações guardadas antes da entrada, adia com Agora não, adiciona à conta e não repete a oferta.
         - [session.spec.ts](../../tests/suites/features/notebook/account/session.spec.ts) — Leva o visitante à entrada com retorno quando a conta é exigida, esconde o caderno ao sair da conta, devolvendo-o ao entrar de novo, e recarrega com a nova conta a aba que guardou sem rede uma anotação da conta anterior, sem enviar nem receber registros pela sessão nova e com a conta esperada no socket.
         - [site.ts](../../tests/suites/features/notebook/account/site.ts) — Sobe uma instalação com catálogo, cria estudantes com sessão no D1 local, entrega o cookie ao navegador e grava registros no IndexedDB da conta ou do visitante.
@@ -113,7 +113,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta, marca o trecho encontrado e remove com confirmação.
         - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o campo sem pautas e o desdobrar da anotação nova.
         - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção pela saída animada, com o foco no título dos registros. Um `MutationObserver` instalado antes da confirmação registra o fechamento confirmado da janela e a saída da linha, que são breves, sem depender de quando a verificação acontece.
-        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente tem a altura do estado vazio e que os estados vazios separam título e texto pelo espaço da grade.
+        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente tem a altura do estado vazio e que os estados vazios padrão do caderno de erros e da revisão separam título e texto pelo espaço da grade.
     - **practice/**
 
       - **catalog/**
@@ -146,7 +146,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **rendering/**
       - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.
       - [routes.ts](../../tests/suites/features/rendering/routes.ts) — Reúne os endereços exercitados com o acervo temporário.
-      - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação.
+      - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação e espera sumirem os textos de carregamento, inclusive o do progresso do leitor.
       - [viewport.ts](../../tests/suites/features/rendering/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
       - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens, com a busca enviada pelo Enter.
@@ -174,6 +174,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [time.spec.ts](../../tests/suites/features/study/course/time.spec.ts) — Mostra “1h20” numa só linha no cartão da biblioteca e na capa do curso, com a duração ISO no `<time>`, e esconde a leitura do curso sem tempo.
       - **examples/**
         - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a origem do exemplo aparece no cabeçalho como **Baseado em BL 2026 · Questão 1**, sem link quando não há fonte e alinhada ao título, e que o **Ponto de partida** e a resposta ficam em caixas próprias da resolução.
+      - **labs/**
+        - [pilots.spec.ts](../../tests/suites/features/study/labs/pilots.spec.ts) — Publica as aulas piloto de circuitos e de juros no acervo do teste e confere que o laboratório de Ohm troca a previsão, o teste e o circuito e que a sondagem troca cada passo numa transição `atlas-swap`, com a cor das opções na lista de transições.
       - **outline/**
         - [spy.spec.ts](../../tests/suites/features/study/outline/spy.spec.ts) — Confere que a trilha marca a seção em leitura e as já lidas ao rolar, conta as seções da teoria, numera os passos da estratégia dentro do painel e troca de etapa sem recarregar, com o motivo do bloqueio da Aula rápida.
       - **quiz/**
@@ -197,6 +199,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **surprise/**
         - [challenge.spec.ts](../../tests/suites/features/study/surprise/challenge.spec.ts) — Responde ao treino surpresa como estudante conectado e confere o caminho até a aula, o foco pelo teclado, as cores do retorno de cada questão e a pausa depois da aprovação.
         - [draws.spec.ts](../../tests/suites/features/study/surprise/draws.spec.ts) — Sorteia o treino surpresa ao passar de uma aula concluída para a seguinte com `Referrer-Policy: no-referrer`, com e sem a Navigation API, e confirma que outra página no caminho ou a ida e a volta a uma aula de outro curso não fazem o sorteio.
+      - **sync/**
+        - [progress.spec.ts](../../tests/suites/features/study/sync/progress.spec.ts) — Conclui a leitura num navegador e confere que um navegador novo da mesma conta mostra “Carregando o progresso…” e “Consultando o seu caderno…” enquanto a primeira troca do caderno espera, e depois “2 de 4 etapas”, “50%” e **Concluída**, já que a leitura concluída também conclui os exemplos; confere também que o leitor aberto recebe a conclusão feita em outro aparelho.
       - **trail/**
         - [crumb.spec.ts](../../tests/suites/features/study/trail/crumb.spec.ts) — Confere que a biblioteca, os treinos e a aba das estratégias não repetem o caminho e que o curso, a aula, a trilha e a estratégia seguem os níveis do endereço, terminam no título da página e nomeiam cada link pelo título do destino.
       - **training/**

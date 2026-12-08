@@ -40,7 +40,7 @@ test("sair da conta esconde o caderno e entrar de novo o devolve", async ({ page
     await signOut(page, site.origin);
     await page.goto(`${site.origin}/caderno`);
     await expect(
-      page.getByRole("heading", { level: 1, name: "Entre para usar seu caderno" }),
+      page.getByRole("heading", { level: 2, name: "Entre para usar seu caderno" }),
     ).toBeVisible();
     await expect(page.getByRole("article")).toHaveCount(0);
 

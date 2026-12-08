@@ -476,17 +476,17 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/notebook/calendar/index.ts) — Expõe a tela de revisão espaçada pelo componente `Calendar`.
 - [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão da conta, separa as etapas vencidas e põe Começar revisão de hoje no cabeçalho, seguida de Para hoje e do calendário.
-- [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o calendário com um grupo numerado por habilidade e as etapas em linha do tempo, com a fila manual e o caderno de erros no rodapé da caixa.
-- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou informa a próxima retomada.
-- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação e a linha de metadados com data e etiqueta, e torna a linha inteira o acesso à questão disponível.
+- [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o calendário com um grupo numerado por habilidade e as etapas em linha do tempo, com a fila manual e o caderno de erros no rodapé da caixa; sem revisões, mostra o estado vazio padrão com o ícone do calendário.
+- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou mostra o estado vazio padrão **Nenhuma revisão vence hoje** com a marca cinza e a próxima retomada.
+- [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação, que vira uma marca cinza quando concluída, e a linha de metadados com data e etiqueta neutra, e torna a linha inteira o acesso à questão disponível.
 
 **[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
 
 - [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica a coleção e a busca do endereço, mostra a barra de filtros, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada. A área dos registros anima a altura ao filtrar, os registros que saem esperam a saída com `useLeaving`, e o aviso de lista vazia esmaece.
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros.
-- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, áreas, ícones, etiquetas e o resumo de cada linha e prepara o texto pesquisável.
+- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Classifica os registros por coleção, define rótulos, ícones, o resultado da resposta como texto com ícone e o resumo de cada linha, troca por vírgula o ponto médio digitado nos títulos, usa “Registro” para coleções sem nome e prepara o texto pesquisável.
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava a remoção no caderno da conta.
-- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com tipo, data e estados na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio e a linha alterada em outro aparelho pisca ao chegar.
+- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com o ícone num quadro neutro, tipo, data e estados com ícone cinza na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio, centralizado na linha, e a linha alterada em outro aparelho pisca ao chegar.
 
 **[features/notebook/database/](../../services/frontend/src/features/notebook/database/)**
 
@@ -558,22 +558,23 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/notebook/records/](../../services/frontend/src/features/notebook/records/)**
 
-- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros.
+- [index.ts](../../services/frontend/src/features/notebook/records/index.ts) — Expõe as operações de consulta e gravação dos registros e a espera pela primeira troca.
+- [pull.ts](../../services/frontend/src/features/notebook/records/pull.ts) — Liga a sincronização e espera a primeira troca da aba com a API, ou a última troca guardada no aparelho, até oito segundos; `followRecords` lê os registros depois dessa espera e lê de novo a cada mudança do caderno.
 - [read.ts](../../services/frontend/src/features/notebook/records/read.ts) — Consulta o perfil e os registros na mesma transação, devolve vazio sem sessão e liga a sincronização.
 - [write.ts](../../services/frontend/src/features/notebook/records/write.ts) — Atualiza um registro da conta, calcula sua versão, avisa as telas e agenda o envio.
 
 **[features/notebook/review/](../../services/frontend/src/features/notebook/review/)**
 
-- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`.
+- [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`. Sem classificações, mostra o estado vazio padrão com **Praticar questões**.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe a tela do caderno de erros.
 - [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a matéria e a data, a resposta riscada e o motivo em caneta vermelha em linhas de metadados, Praticar de novo e a edição da classificação.
 - [practice.tsx](../../services/frontend/src/features/notebook/review/practice.tsx) — Procura outra questão do assunto, leva o foco à questão encontrada e agenda a revisão espaçada.
-- [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Filtra as questões por causa com contagens e barras e oferece a edição ou a remoção da classificação.
+- [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Filtra as questões por causa com etiquetas de seleção e contagem e oferece a edição ou a remoção da classificação.
 
 **[features/notebook/screens/](../../services/frontend/src/features/notebook/screens/)**
 
 - [access.ts](../../services/frontend/src/features/notebook/screens/access.ts) — Lê a sessão do estudante no carregamento do servidor e entrega à página se há conta e se o cadastro está aberto.
-- [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante Entre para usar seu caderno no cabeçalho da página, com a explicação e Entrar e Criar conta voltando à mesma página.
+- [guest.tsx](../../services/frontend/src/features/notebook/screens/guest.tsx) — Mostra ao visitante o título da página e uma caixa compacta com o estado vazio padrão **Entre para usar seu caderno**, a explicação e **Entrar** e **Criar conta** voltando à mesma página.
 - [index.ts](../../services/frontend/src/features/notebook/screens/index.ts) — Expõe a correspondência de rotas, o carregador e o componente de página do caderno.
 - [notices.tsx](../../services/frontend/src/features/notebook/screens/notices.tsx) — Mostra no caderno o aviso de que a sincronização acontece pela conta quando a pessoa chega do endereço antigo /sincronizar.
 - [page.tsx](../../services/frontend/src/features/notebook/screens/page.tsx) — Resolve a tela de cada rota entre visitante, conta, leitura sem rede e sincronização, com a coluna de configurações para quem entrou.
@@ -582,7 +583,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [erase.ts](../../services/frontend/src/features/notebook/settings/erase.ts) — Apaga a cópia do aparelho e o ponto de sincronização e pede à API a exclusão do caderno da conta da página, recarregando a aba quando a sessão já é de outra conta.
 - [index.ts](../../services/frontend/src/features/notebook/settings/index.ts) — Expõe a página Sincronização e a exclusão do caderno.
-- [page.tsx](../../services/frontend/src/features/notebook/settings/page.tsx) — Mostra o estado da sincronização com **Sincronizar agora** e **Apagar meu caderno** com confirmação em linhas de configuração.
+- [page.tsx](../../services/frontend/src/features/notebook/settings/page.tsx) — Mostra em **Estado** a linha **Este navegador** com **Sincronizar agora** e, em **Dados do caderno**, a linha **Apagar todos os dados do caderno** com **Apagar meu caderno** e confirmação.
 
 **[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
 
@@ -631,7 +632,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/offline/library/](../../services/frontend/src/features/offline/library/)**
 
 - [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a página da biblioteca sem rede e reexporta a consulta ao catálogo.
-- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio com Explorar aulas e a biblioteca do aparelho, com as abas do caderno para quem entrou.
+- [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio no estado vazio padrão com Explorar aulas e a biblioteca do aparelho, com as abas do caderno para quem entrou.
 - [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, já com a preseleção de ?aula=, o tamanho calculado ao escolher e Baixar no aparelho, em três etapas animadas.
 - [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com Abrir sem rede como ação de cada linha e Remover separado. Um download removido sai com esmaecimento e encolhe antes de deixar a lista, por `useLeaving`.
 - [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém a aula escolhida, consulta o conjunto ao escolher, calcula o tamanho e guarda o pacote no aparelho.
@@ -781,6 +782,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/actions/](../../services/frontend/src/features/reading/actions/)**
 
+- [answer.tsx](../../services/frontend/src/features/reading/actions/answer.tsx) — Apresenta o campo da resposta de cada exercício, gravado no caderno, ou, para o visitante, o convite para entrar.
 - [application.tsx](../../services/frontend/src/features/reading/actions/application.tsx) — Apresenta a questão de prova vinculada ao fim dos exercícios numa caixa com o enunciado resumido, banca, ano, fase e número como dados rotulados e **Resolver questão** no rodapé.
 - [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta a verificação e cada atividade de prática numa caixa com o enunciado, o campo de resposta e o raciocínio num painel expansível no fim da caixa.
 - [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe os exercícios do leitor.
@@ -801,7 +803,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/completion/](../../services/frontend/src/features/reading/completion/)**
 
 - [button.tsx](../../services/frontend/src/features/reading/completion/button.tsx) — Alterna a conclusão da aula ou estratégia entre o rótulo do momento (**Concluir aula**, **Concluir estratégia** ou **Concluir sem verificar**) e **Concluída** com a seleção em cinza suave, anima a largura e a troca dos rótulos e avisa quando a gravação falha.
-- [ending.tsx](../../services/frontend/src/features/reading/completion/ending.tsx) — Monta o bloco **Ao terminar a leitura** no fim da teoria, com a situação da leitura e da verificação, a conclusão ou o convite para entrar e o atalho secundário para a verificação.
+- [ending.tsx](../../services/frontend/src/features/reading/completion/ending.tsx) — Monta o bloco **Ao terminar a leitura** no fim da teoria, com a situação da leitura e da verificação, a conclusão ou o convite para entrar e o atalho secundário para a verificação. Enquanto o progresso da conta não chegou, a frase e a situação dizem que o caderno está sendo consultado.
 - [index.ts](../../services/frontend/src/features/reading/completion/index.ts) — Expõe o botão de conclusão, o bloco **Ao terminar a leitura**, os destinos do rodapé, as fontes e a âncora das fontes.
 - [next.ts](../../services/frontend/src/features/reading/completion/next.ts) — Escolhe o destino do rodapé da etapa (a próxima etapa liberada, a próxima aula ou estratégia, o treino da etapa ou o curso), o atalho da verificação e o rótulo da conclusão.
 - [sources.tsx](../../services/frontend/src/features/reading/completion/sources.tsx) — Organiza as citações com o leitor de fontes compartilhado e apresenta a bibliografia publicada com a aula na caixa **Fontes da aula**.
@@ -810,7 +812,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [diagram.tsx](../../services/frontend/src/features/reading/circuit/diagram.tsx) — Desenha o circuito correspondente às escolhas feitas no laboratório da aula.
 - [index.ts](../../services/frontend/src/features/reading/circuit/index.ts) — Expõe o laboratório de circuitos que o leitor pode incorporar à aula.
-- [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Apresenta o laboratório de circuitos numa caixa com a situação inicial, o diagrama, a previsão e o teste e troca o circuito na rodada seguinte.
+- [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Apresenta o laboratório de circuitos numa caixa com a situação inicial, o diagrama, a previsão e o teste e troca o circuito na rodada seguinte com uma transição cruzada do painel da etapa.
 - [meter.tsx](../../services/frontend/src/features/reading/circuit/meter.tsx) — Oferece os controles de tensão e resistência e a tabela com as medidas inicial e proposta, que rola dentro da janela quando falta largura.
 - [review.tsx](../../services/frontend/src/features/reading/circuit/review.tsx) — Conduz a comparação depois do teste com os controles, o raciocínio do estudante, a conclusão e o aviso de falha ao gravar.
 
@@ -834,7 +836,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/diagnostic/index.ts) — Expõe o diagnóstico que antecede o estudo de juros compostos.
 - [interest.tsx](../../services/frontend/src/features/reading/diagnostic/interest.tsx) — Apresenta o diagnóstico de juros compostos numa caixa com a abertura, a questão da vez e a data de retorno.
 - [items.ts](../../services/frontend/src/features/reading/diagnostic/items.ts) — Mantém o conjunto de perguntas e pistas usadas nesse diagnóstico.
-- [probe.ts](../../services/frontend/src/features/reading/diagnostic/probe.ts) — Conduz as etapas do diagnóstico, confere a resposta, mostra a pista e, quando há sessão, guarda no caderno o momento de revisão.
+- [probe.ts](../../services/frontend/src/features/reading/diagnostic/probe.ts) — Conduz as etapas do diagnóstico, confere a resposta, mostra a pista com uma transição cruzada a cada troca de estado e, quando há sessão, guarda no caderno o momento de revisão.
 - [question.tsx](../../services/frontend/src/features/reading/diagnostic/question.tsx) — Mostra a questão do diagnóstico com as alternativas, a pista e as ações de conferir e de tentar outra questão.
 
 **[features/reading/examples/](../../services/frontend/src/features/reading/examples/)**
@@ -849,13 +851,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [circuits.ts](../../services/frontend/src/features/reading/experiment/circuits.ts) — Define os circuitos do laboratório, calcula a corrente e, quando há sessão, grava cada experiência no caderno.
 - [index.ts](../../services/frontend/src/features/reading/experiment/index.ts) — Expõe os circuitos, o cálculo da corrente e o estado do laboratório de circuitos.
-- [trial.ts](../../services/frontend/src/features/reading/experiment/trial.ts) — Mantém a previsão, o teste, as medidas, o raciocínio e a comparação de cada rodada do laboratório e devolve o foco ao corpo da janela.
+- [trial.ts](../../services/frontend/src/features/reading/experiment/trial.ts) — Mantém a previsão, o teste, as medidas, o raciocínio e a comparação de cada rodada do laboratório, troca a previsão pelo teste numa transição cruzada e devolve o foco ao corpo da janela.
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Monta o cabeçalho da página da aula com a etiqueta da unidade quando ela acrescenta informação, o título, o subtítulo e a linha de dados separados por pontos médios.
+- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Monta o cabeçalho da página da aula com a etiqueta neutra da unidade quando ela acrescenta informação, o título, o subtítulo e a linha de dados separados por pontos médios.
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor, as ferramentas de leitura e a preferência de tamanho do texto.
-- [sizes.tsx](../../services/frontend/src/features/reading/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
+- [sizes.tsx](../../services/frontend/src/features/reading/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, com a marca da escolhida no início da linha e a amostra do tamanho no fim, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
 - [tip.tsx](../../services/frontend/src/features/reading/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
 - [tools.tsx](../../services/frontend/src/features/reading/layout/tools.tsx) — Reúne no cabeçalho do painel da etapa os botões separados **Tamanho do texto** e **Baixar para ler sem rede**, cada um com dica.
 
@@ -881,10 +883,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/notes/](../../services/frontend/src/features/reading/notes/)**
 
 - [draft.ts](../../services/frontend/src/features/reading/notes/draft.ts) — Carrega e grava o rascunho da anotação ou da resposta no caderno da conta quando há sessão, guarda o texto salvo e informa o resultado.
-- [field.tsx](../../services/frontend/src/features/reading/notes/field.tsx) — Apresenta o campo da anotação ou da resposta com o aviso de falha e o botão de salvar com estado de espera.
-- [form.tsx](../../services/frontend/src/features/reading/notes/form.tsx) — Apresenta o campo da resposta de cada exercício ou, para o visitante, o convite para entrar.
-- [index.ts](../../services/frontend/src/features/reading/notes/index.ts) — Expõe o painel **Minhas anotações** e o campo de resposta dos exercícios.
-- [panel.tsx](../../services/frontend/src/features/reading/notes/panel.tsx) — Abre **Minhas anotações** pelo botão **Anotações** do painel da etapa, junto ao botão ou como folha no celular, com o campo, a dica e **Salvar anotação**; marca 1 quando há anotação salva, mostra **Entre para anotar** ao visitante e devolve o foco ao fechar.
+- [field.tsx](../../services/frontend/src/features/reading/notes/field.tsx) — Apresenta o campo da anotação ou da resposta com o aviso de falha e o botão de salvar, que troca o rótulo por **Salvando…** no mesmo lugar, sem mudar de largura.
+- [focus.ts](../../services/frontend/src/features/reading/notes/focus.ts) — Leva o foco ao campo quando o painel abre, devolve o foco ao botão quando ele fecha e mantém Tab e Shift+Tab dentro do painel aberto.
+- [index.ts](../../services/frontend/src/features/reading/notes/index.ts) — Expõe o painel **Minhas anotações**, o campo, o botão de salvar e o rascunho usados pelos exercícios.
+- [panel.tsx](../../services/frontend/src/features/reading/notes/panel.tsx) — Abre **Minhas anotações** pelo botão **Anotações** do painel da etapa, junto ao botão ou como folha no celular, com o campo, a dica e **Salvar anotação**; marca 1 quando há anotação salva e mostra **Entre para anotar** ao visitante. Em leitores estreitos, o botão mostra só o ícone, com o nome acessível e a dica.
 
 **[features/reading/pilots/](../../services/frontend/src/features/reading/pilots/)**
 
@@ -895,10 +897,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/progress/](../../services/frontend/src/features/reading/progress/)**
 
-- [assessment.ts](../../services/frontend/src/features/reading/progress/assessment.ts) — Consulta a verificação da aula, distingue a aula sem verificação de uma falha da consulta, lê a aprovação guardada no caderno quando há sessão e grava a nova aprovação.
+- [assessment.ts](../../services/frontend/src/features/reading/progress/assessment.ts) — Consulta a verificação da aula uma vez, distingue a aula sem verificação de uma falha da consulta, lê a aprovação guardada no caderno depois da primeira troca com a conta, lê de novo a cada mudança do caderno e grava a nova aprovação.
 - [index.ts](../../services/frontend/src/features/reading/progress/index.ts) — Expõe o estado de progresso do leitor.
-- [reading.ts](../../services/frontend/src/features/reading/progress/reading.ts) — Carrega a conclusão da leitura no caderno da conta quando há sessão, grava as mudanças e, para o visitante, marca a leitura só durante a visita.
-- [state.ts](../../services/frontend/src/features/reading/progress/state.ts) — Combina a leitura e a verificação no progresso do leitor e registra a leitura pendente ao passar na verificação, sem gravar nada para o visitante.
+- [reading.ts](../../services/frontend/src/features/reading/progress/reading.ts) — Carrega a conclusão da leitura no caderno da conta quando há sessão, depois da primeira troca com a API, lê de novo a cada mudança do caderno, grava as mudanças e, para o visitante, marca a leitura só durante a visita.
+- [state.ts](../../services/frontend/src/features/reading/progress/state.ts) — Combina a leitura e a verificação no progresso do leitor e registra a leitura pendente ao passar na verificação, sem gravar nada para o visitante; `waiting` indica que o progresso da conta ainda não chegou.
 
 **[features/reading/publication/](../../services/frontend/src/features/reading/publication/)**
 
@@ -910,7 +912,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/quick/](../../services/frontend/src/features/reading/quick/)**
 
-- [gate.tsx](../../services/frontend/src/features/reading/quick/gate.tsx) — Apresenta **Liberar a Aula rápida** com os marcos da leitura e da verificação, a situação de cada um separada por ponto médio e os links **Ler a aula** e **Fazer a verificação**, que trocam de etapa sem recarregar.
+- [gate.tsx](../../services/frontend/src/features/reading/quick/gate.tsx) — Apresenta **Liberar a Aula rápida** com os marcos da leitura e da verificação, a situação de cada um separada por ponto médio e os links **Ler a aula** e **Fazer a verificação**, que trocam de etapa sem recarregar; o marco concluído troca o número por uma marca cinza e perde o link.
 - [index.ts](../../services/frontend/src/features/reading/quick/index.ts) — Expõe a Aula rápida do leitor.
 - [lesson.tsx](../../services/frontend/src/features/reading/quick/lesson.tsx) — Mostra o resumo, os conceitos e as fórmulas da Aula rápida liberada ou, sem resumo publicado, o aviso com **Rever a teoria**.
 
@@ -928,7 +930,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [method.tsx](../../services/frontend/src/features/reading/sections/method.tsx) — Renderiza o método com a introdução e os passos numerados dentro do painel da etapa.
 - [pages.ts](../../services/frontend/src/features/reading/sections/pages.ts) — Agrupa os capítulos em teoria, método e leitura complementar, na ordem usada pelo sumário.
 - [prose.tsx](../../services/frontend/src/features/reading/sections/prose.tsx) — Apresenta cada página da teoria como parte do painel, com o título de leitura, as subseções e as notas de margem.
-- [theory.tsx](../../services/frontend/src/features/reading/sections/theory.tsx) — Apresenta as páginas da teoria, as fórmulas, **O assunto em detalhes** e **Conceitos da unidade** em caixas e reúne as fontes por seção para as notas de margem.
+- [theory.tsx](../../services/frontend/src/features/reading/sections/theory.tsx) — Apresenta as páginas da teoria, as fórmulas, **O assunto em detalhes** e **Conceitos da unidade** em caixas e reúne as fontes por seção para as notas de margem; sem leitura publicada, mostra o resumo e o estado vazio padrão.
 
 **[features/reading/sequence/](../../services/frontend/src/features/reading/sequence/)**
 
@@ -947,7 +949,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/stage/](../../services/frontend/src/features/reading/stage/)**
 
 - [index.ts](../../services/frontend/src/features/reading/stage/index.ts) — Expõe o painel da etapa e o rodapé de navegação.
-- [nav.tsx](../../services/frontend/src/features/reading/stage/nav.tsx) — Monta o rodapé da etapa com **Anterior**, os pontos de posição e o único próximo passo, **Próxima etapa: <nome>** ou o destino seguinte da aula.
+- [nav.tsx](../../services/frontend/src/features/reading/stage/nav.tsx) — Monta o rodapé da etapa com **Anterior** e o único próximo passo, **Próxima etapa: <nome>** ou o destino seguinte da aula, que quebra a linha em vez de cortar o nome.
 - [panel.tsx](../../services/frontend/src/features/reading/stage/panel.tsx) — Monta o painel da etapa sobre `.sheet.reading`, com “Etapa 1 de 4 · Teoria” no cabeçalho, as ferramentas, o conteúdo que troca de etapa e o rodapé.
 
 **[features/reading/trail/](../../services/frontend/src/features/reading/trail/)**
@@ -955,8 +957,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/trail/index.ts) — Expõe a trilha de etapas, a situação de cada etapa e o resumo do avanço.
 - [ink.ts](../../services/frontend/src/features/reading/trail/ink.ts) — Mede a etapa aberta e posiciona a seleção em cinza suave da trilha, que desliza depois da primeira medida.
 - [parts.tsx](../../services/frontend/src/features/reading/trail/parts.tsx) — Lista as partes da etapa aberta com a marca de lida ou em leitura e o tempo, recolhidas e inertes nas etapas fechadas.
-- [stages.ts](../../services/frontend/src/features/reading/trail/stages.ts) — Calcula o estado, a linha de situação, o progresso e o motivo do bloqueio de cada etapa e o resumo “N de M etapas”.
-- [trail.tsx](../../services/frontend/src/features/reading/trail/trail.tsx) — Renderiza **Etapas da aula** com o avanço geral e cada etapa com número ou estado, situação, barra e partes; no celular vira o seletor de quatro segmentos.
+- [stages.ts](../../services/frontend/src/features/reading/trail/stages.ts) — Calcula o estado, a linha de situação, o progresso e o motivo do bloqueio de cada etapa e o resumo “N de M etapas”, cuja porcentagem também conta só as etapas concluídas.
+- [trail.tsx](../../services/frontend/src/features/reading/trail/trail.tsx) — Renderiza **Etapas da aula** com o avanço geral e cada etapa com número ou estado, situação, barra e partes; no celular vira o seletor de quatro segmentos. Enquanto o progresso da conta não chegou, o avanço diz “Carregando o progresso…”, e os textos que mudam entram com esmaecimento.
 
 **[features/reading/verification/](../../services/frontend/src/features/reading/verification/)**
 

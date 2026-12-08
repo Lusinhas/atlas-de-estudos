@@ -37,9 +37,9 @@
 }
 
 .nb-step[data-state="done"] > .nb-index {
-  border-color: var(--success-line);
-  background: var(--success-surface);
-  color: var(--success);
+  border-color: var(--choice);
+  background: var(--choice);
+  color: var(--text-soft);
 }
 
 .nb-step[data-state="open"] > .nb-index {

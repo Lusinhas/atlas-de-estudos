@@ -30,7 +30,9 @@ export function Stage({
       <header className="sheet-head st-stage-head">
         <p ref={label} id={labelId} className="meta st-stage-label" tabIndex={-1}>
           <span>{place}</span>
-          <strong>{name}</strong>
+          <strong>
+            <span className="st-stage-name">{name}</span>
+          </strong>
         </p>
         <div className="st-stage-tools">{tools}</div>
       </header>

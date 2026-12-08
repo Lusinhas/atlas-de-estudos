@@ -50,9 +50,8 @@ export function stages(modes: readonly Mode[], facts: StageFacts): Stage[] {
 
 export function summary(list: readonly Stage[]) {
   const done = list.filter((stage) => stage.state === "done").length;
-  const total = list.reduce((sum, stage) => sum + (stage.value ?? 0), 0);
 
-  return { done, total: list.length, value: total / (list.length || 1) };
+  return { done, total: list.length, value: done / (list.length || 1) };
 }
 
 export function exampleCount(count: number) {

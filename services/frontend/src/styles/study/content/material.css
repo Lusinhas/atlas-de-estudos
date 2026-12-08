@@ -19,11 +19,7 @@
 }
 
 .st-material-note > strong > svg {
-  color: var(--info);
-}
-
-.st-material-note[data-example] > strong > svg {
-  color: var(--area);
+  color: var(--text-faint);
 }
 
 .st-reader .rich .st-material-note > :not(:first-child),

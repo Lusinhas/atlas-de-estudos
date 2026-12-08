@@ -69,3 +69,7 @@
 .st-hint .rich {
   color: var(--text-read);
 }
+
+.st-examplecard > .st-examplebody:not(.sheet-body) + .st-summary {
+  margin-top: var(--gap-stack);
+}

@@ -31,7 +31,7 @@ export function Row({ item, term, leaving, left, remove }: Props) {
       data-invert={item.url ? "" : undefined}
     >
       <div className="nb-record-body">
-        <span className="nb-mark" data-area={item.area} aria-hidden="true">
+        <span className="nb-mark" aria-hidden="true">
           <Icon name={item.icon} size={16} />
         </span>
         <div className="nb-record-copy">
@@ -78,15 +78,14 @@ function Meta({ item }: { item: RecordItem }) {
 
   return (
     <p className="meta">
-      <span className="nb-kind" data-area={item.area}>
-        {item.kind}
-      </span>
+      <span className="nb-kind">{item.kind}</span>
       {Number.isFinite(date.getTime()) && (
         <time dateTime={item.entry.updatedAt}>{date.toLocaleDateString("pt-BR")}</time>
       )}
-      {item.marks.map(([label, tone]) => (
-        <span key={label}>
-          <span className={`tag ${tone}`}>{label}</span>
+      {item.marks.map(([label, glyph]) => (
+        <span key={label} className="nb-flag">
+          <Icon name={glyph} size={14} />
+          {label}
         </span>
       ))}
     </p>

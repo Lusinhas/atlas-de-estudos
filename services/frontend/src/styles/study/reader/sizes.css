@@ -47,9 +47,12 @@
 }
 
 .st-sizes > .menu-item > .icon {
-  margin-inline-start: auto;
+  flex: none;
   opacity: 0;
-  transition: opacity var(--tint-time) var(--ease-out);
+  scale: 0.6;
+  transition:
+    opacity var(--tint-time) var(--ease-out),
+    scale var(--duration-base) var(--ease-snap);
 }
 
 .st-sizes > .menu-item[aria-pressed="true"] {
@@ -59,13 +62,21 @@
 }
 
 .st-sizes > .menu-item[aria-pressed="true"] > .icon {
+  color: var(--text);
   opacity: 1;
+  scale: 1;
+}
+
+.st-size-name {
+  flex: 1;
+  min-width: 0;
 }
 
 .st-size-sample {
   display: inline-grid;
   place-items: center;
   width: 1.5rem;
+  color: var(--text-faint);
   font: var(--weight-strong) var(--size-body) / 1 var(--font-text);
 }
 
