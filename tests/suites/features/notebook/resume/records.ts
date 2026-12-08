@@ -1,4 +1,4 @@
-import type { Browser, BrowserContext, Page, Response } from "@playwright/test";
+import { type Browser, type BrowserContext, expect, type Page } from "@playwright/test";
 import { type Site, seed } from "~/features/notebook/account/site";
 import { question } from "~/platform/fixtures";
 
@@ -54,12 +54,14 @@ export const mistake = [
 
 export async function pushed(page: Page, site: Site) {
   await page.goto(`${site.origin}/caderno`);
-  const sent = page.waitForResponse(
-    (response) => sync(response) && carries(response, lesson.recordId),
-  );
   await seed(page, [lesson, activity, ...mistake]);
   await page.reload();
-  await sent;
+  await expect
+    .poll(() => stored(page, lesson.recordId), {
+      message: "Os registros semeados não chegaram ao caderno da conta.",
+      timeout: 15_000,
+    })
+    .toBe(true);
 }
 
 export async function freshPage(browser: Browser, page: Page, context: BrowserContext) {
@@ -76,16 +78,16 @@ export async function freshPage(browser: Browser, page: Page, context: BrowserCo
   return { other, fresh, release };
 }
 
-function sync(response: Response) {
-  return (
-    response.url().includes("/api/notebook/changes") &&
-    response.request().method() === "POST" &&
-    response.ok()
-  );
-}
+function stored(page: Page, id: string) {
+  return page.evaluate(async (recordId) => {
+    const owner = document.documentElement.dataset.student ?? "";
+    const response = await fetch("/api/notebook/changes?limit=100", {
+      cache: "no-store",
+      headers: { "x-atlas-student": owner },
+    });
 
-function carries(response: Response, id: string) {
-  return response.request().postData()?.includes(id) ?? false;
+    return response.ok && (await response.text()).includes(recordId);
+  }, id);
 }
 
 async function holdPull(page: Page) {
