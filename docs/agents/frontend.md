@@ -1254,8 +1254,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
 - [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros, monta as ilhas registradas na página e nos resultados atualizados e aplica os filtros dos catálogos de prática.
-- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reconhece o clique principal num link.
-- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, os links da barra de filtros, a paginação e o histórico às listas de cadernos, questões e redações, aplica as seleções ao mudar fora da folha de filtros, fecha os painéis abertos ao enviar, atualiza a barra com a página recebida e devolve o foco aos resultados.
+- [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, compara endereços de resultados sem os parâmetros da janela de acesso, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reconhece o clique principal num link.
+- [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, os links da barra de filtros, a paginação e o histórico às listas de cadernos, questões e redações, aplica as seleções ao mudar fora da folha de filtros, fecha os painéis abertos ao enviar, atualiza a barra com a página recebida e devolve o foco aos resultados. Ao voltar pelo histórico, só recarrega a lista quando o endereço dos resultados mudou, então abrir e fechar a janela de acesso não mexe na lista nem no foco.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
 
 **[ui/filters/](../../services/frontend/src/ui/filters/)**

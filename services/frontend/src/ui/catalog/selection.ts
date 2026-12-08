@@ -5,11 +5,12 @@ import {
   linkTarget,
 } from "~/ui/filters";
 import { Results } from "~/ui/results";
-import { formURL, primaryLink } from "./query";
+import { formURL, primaryLink, resultsAddress } from "./query";
 
 export class CatalogSelection {
   private readonly results: Results;
   private readonly filters: FilterForm;
+  private shown = resultsAddress(location.href);
 
   constructor(
     private readonly container: HTMLElement,
@@ -72,6 +73,11 @@ export class CatalogSelection {
 
   revisit() {
     const url = new URL(location.href);
+
+    if (resultsAddress(url) === this.shown) {
+      return;
+    }
+
     this.filters.fill(url);
     void this.refresh(url, false);
   }
@@ -89,6 +95,7 @@ export class CatalogSelection {
     const page = await this.results.load(url, push);
 
     if (page) {
+      this.shown = resultsAddress(url);
       this.controls?.sync(page);
       this.updated();
     }

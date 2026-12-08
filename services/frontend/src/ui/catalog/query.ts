@@ -18,6 +18,20 @@ export function formURL(form: HTMLFormElement, source = form.action) {
   return target;
 }
 
+const dialogParams = ["acesso", "next"];
+
+export function resultsAddress(source: string | URL) {
+  const url = new URL(source);
+
+  for (const name of dialogParams) {
+    url.searchParams.delete(name);
+  }
+
+  url.searchParams.sort();
+
+  return url.pathname + url.search;
+}
+
 export function selectedInstitutions(url: URL) {
   return new Set(
     url.searchParams
