@@ -50,11 +50,11 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [scripts/bundle/](../../services/frontend/scripts/bundle/)
 
-- [index.ts](../../services/frontend/scripts/bundle/index.ts) — Compila as folhas por seção, o cliente, o Service Worker e o Worker de renderização, injeta os nomes versionados e define o cache imutável de `/modules/` e `/styles/`.
-- [compile.ts](../../services/frontend/scripts/bundle/compile.ts) — Chama `Bun.build` com formato ESM, minificação, nomes de módulos com hash e recursos externos, propaga os diagnósticos e gera uma folha com hash para cada pasta de estilos.
+- [index.ts](../../services/frontend/scripts/bundle/index.ts) — Expõe a compilação completa do site.
+- [build.ts](../../services/frontend/scripts/bundle/build.ts) — Compila as folhas por seção, o cliente, o Service Worker e o Worker de renderização, injeta os nomes versionados e define o cache imutável de `/modules/` e `/styles/`.
+- [compile.ts](../../services/frontend/scripts/bundle/compile.ts) — Chama `Bun.build` com formato ESM, minificação, nomes de módulos com hash e recursos externos, propaga os diagnósticos e gera uma folha com hash para cada pasta de estilos. Também aplica no build do cliente o plugin que redireciona a formatação de conteúdo para a implementação de carregamento adiado.
 - [graph.ts](../../services/frontend/scripts/bundle/graph.ts) — Percorre o grafo produzido pelo Bun para descobrir módulos a pré-carregar por seção e os necessários ao leitor offline.
 - [outputs.ts](../../services/frontend/scripts/bundle/outputs.ts) — Mantém o inventário dos módulos JavaScript gerados e remove arquivos antigos após a conclusão do build.
-- [rendering.ts](../../services/frontend/scripts/bundle/rendering.ts) — Aplica no build do cliente o plugin que redireciona a formatação de conteúdo para a implementação de carregamento adiado.
 
 ### [scripts/notices/](../../services/frontend/scripts/notices/)
 
@@ -70,6 +70,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [api.test.ts](../../services/frontend/tests/access/api.test.ts) — Confere a leitura do corpo, do código e da mensagem do envelope de erro da API e o texto padrão quando a resposta não traz mensagem.
 - [headers.test.ts](../../services/frontend/tests/access/headers.test.ts) — Confere quais cookies o proxy de `/api/*` repassa, com a sessão, o CSRF da equipe só no `/api/admin/*` e o marcador do D1 em todo caminho.
 - [next.test.ts](../../services/frontend/tests/access/next.test.ts) — Confere que o navegador e o servidor aceitam os mesmos destinos em `next`, inclusive `/conta/*`, recusam a API e outras origens, retiram parâmetros privados e só deixam a equipe voltar a `/admin`.
+- [parallel.test.ts](../../services/frontend/tests/access/parallel.test.ts) — Confere que a página de quem entrou pede os dados enquanto a sessão ainda é conferida e que a de quem visita espera a sessão antes de ler dados.
 
 ### [tests/admin/](../../services/frontend/tests/admin/)
 

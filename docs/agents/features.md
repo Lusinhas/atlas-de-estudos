@@ -13,7 +13,7 @@ A página inicial apresenta a abertura com a pilha de livros em 3D, os caminhos 
 
 A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. O botão **Pausar animações** da linha de estado marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. A faixa corrida e as demais animações em laço param onde estão, e as cenas 3D mostram um quadro parado, como no movimento reduzido. A tela do leitor offline tem composição própria.
 
-- [Renderização de HTML no servidor](../../services/frontend/src/application/server/render.tsx)
+- [Renderização de HTML no servidor](../../services/frontend/src/application/document/render.tsx)
 - [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
 - [Transições entre páginas](../../services/frontend/src/application/client/motion.ts)
 - [Pausa das animações](../../services/frontend/src/ui/appearance/motion.ts)

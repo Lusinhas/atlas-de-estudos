@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { documentResponse } from "~/application/server/render";
+import { documentResponse } from "~/application/document";
 
 const origin = "https://atlas.test";
 

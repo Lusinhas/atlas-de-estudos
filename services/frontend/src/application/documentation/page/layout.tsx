@@ -1,4 +1,4 @@
-import { Scheme, StyleSheets } from "~/application/server/head";
+import { Scheme, StyleSheets } from "~/application/document";
 import type { Theme } from "~/ui/appearance";
 import { BrandHead, type Site, SiteProvider } from "~/ui/brand";
 import { Icon, PageHeader } from "~/ui/elements";

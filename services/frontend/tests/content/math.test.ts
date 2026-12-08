@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { Head } from "~/application/server/head";
+import { Head } from "~/application/document";
 import { containsMath, hasMath } from "~/ui/math";
 
 function head(data: unknown, status = 200) {
