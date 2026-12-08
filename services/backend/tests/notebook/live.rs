@@ -2,6 +2,7 @@ use serde_json::{Value, json};
 
 use super::super::live::message::{
     Answer, Delivery, Notice, PING, PONG, Peer, answer, changed, client, delivery,
+    revoked,
 };
 
 fn peer(client: &str, expires: u64) -> Peer {
@@ -65,6 +66,20 @@ fn heartbeats_answer_while_the_session_lasts() {
     assert_eq!(answer(Some(&active), Some(PING), 5_000), Answer::End);
     assert_eq!(answer(None, Some(PING), 1_000), Answer::End);
     assert_eq!(PONG, r#"{"type":"pong"}"#);
+}
+
+#[test]
+fn revoking_sessions_ends_every_socket_except_the_kept_session() {
+    let current = peer("a", 5_000);
+    let other = Peer {
+        session: "outra".into(),
+        ..peer("b", 5_000)
+    };
+
+    assert!(revoked(Some(&current), None));
+    assert!(revoked(Some(&other), Some("sessao")));
+    assert!(!revoked(Some(&current), Some("sessao")));
+    assert!(revoked(None, Some("sessao")));
 }
 
 #[test]

@@ -32,6 +32,14 @@ impl<'a> Replacement<'a> {
     }
 }
 
+pub fn dummy(password: &str) {
+    let _ = Argon2::default().hash_password_into(
+        password.as_bytes(),
+        b"atlas password verification",
+        &mut [0; 32],
+    );
+}
+
 pub fn verify(password: &str, hash: &str) -> bool {
     PasswordHash::new(hash).is_ok_and(|phc| {
         Argon2::default()

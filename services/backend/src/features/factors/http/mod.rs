@@ -9,6 +9,8 @@ use axum::response::Response;
 use axum::routing::{get, post};
 use serde_json::{Value, json};
 
+use crate::features::account::password::MAX_BYTES;
+use crate::features::notebook::live;
 use crate::features::student::session::{Identity, check_password, identify};
 use crate::platform::store::Db;
 use crate::transport::request::{field, json_body};
@@ -56,8 +58,13 @@ async fn revoke(State(env): State<worker::Env>, req: Request) -> Result<Response
         body["id"].as_str(),
     )
     .await?;
+    others(&env, &student).await;
 
     Ok(done())
+}
+
+async fn others(env: &worker::Env, student: &Identity) {
+    live::revoke(env, &student.id, Some(&student.token_hash)).await;
 }
 
 async fn request(
@@ -83,7 +90,7 @@ async fn request(
 
 async fn reauthenticate(db: &Db, student: &Identity, body: &Value) -> Result<()> {
     attempt(db, &student.id).await?;
-    check_password(db, student, field(body, "password", 256)?).await
+    check_password(db, student, field(body, "password", MAX_BYTES)?).await
 }
 
 fn done() -> Response {

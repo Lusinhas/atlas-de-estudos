@@ -138,10 +138,23 @@ impl NotebookRoom {
 
     fn close(&self, body: &str) -> Result<Response> {
         let request: Value = serde_json::from_str(body)?;
-        let session = request["session"].as_str().unwrap_or_default();
 
-        for ws in self.state.get_websockets_with_tag(session) {
-            end(&ws)?;
+        if let Some(session) = request["session"].as_str() {
+            for ws in self.state.get_websockets_with_tag(session) {
+                end(&ws)?;
+            }
+
+            return Response::empty();
+        }
+
+        let keep = request["except"].as_str();
+
+        for ws in self.state.get_websockets() {
+            let peer = ws.deserialize_attachment::<Peer>().ok().flatten();
+
+            if message::revoked(peer.as_ref(), keep) {
+                end(&ws)?;
+            }
         }
 
         Response::empty()

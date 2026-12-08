@@ -38,7 +38,7 @@ fn rate_limit(site: &Site, path: &str) {
     let fresh = [("cf-connecting-ip", "192.0.2.42")];
     let body = json!({"token": "z".repeat(64)});
 
-    for _ in 0..12 {
+    for _ in 0..crate::limits::NETWORK {
         let response = site.write("POST", path, &blocked, &body);
 
         assert_eq!(response.status(), 400);
@@ -168,6 +168,13 @@ fn runtime_verification_allows_unconfirmed_students_when_disabled() {
         super::credentials(&site, address),
     );
     assert_eq!(created.status(), 202);
+    let resent = site.write(
+        "POST",
+        "/api/student/resend",
+        &[],
+        json!({"email": address}),
+    );
+    assert_eq!(resent.status(), 202);
     let token = super::login(&site, address, false);
     let session = json_body(site.get("/api/student/session", &[("cookie", &token)]));
     assert_eq!(session["emailVerificationRequired"], false);

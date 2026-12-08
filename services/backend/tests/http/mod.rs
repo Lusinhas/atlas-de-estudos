@@ -4,6 +4,7 @@ mod access;
 mod contracts;
 mod curriculum;
 mod host;
+mod limits;
 mod notebook;
 mod openapi;
 mod profile;
@@ -31,6 +32,7 @@ fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
 #[test]
 fn restricted_catalog_requires_an_eligible_student() {
     let (fixture, site) = host::Fixture::restricted(false);
+    limits::verify(&site);
     access::restricted(&site);
     fixture.finish();
 }

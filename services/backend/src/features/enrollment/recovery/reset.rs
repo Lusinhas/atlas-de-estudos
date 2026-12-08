@@ -6,7 +6,10 @@ use serde_json::{Value, json};
 use worker::{D1PreparedStatement, Env};
 
 use crate::{
-    features::{account::password, factors::recovery, student::policy::network_limit},
+    features::{
+        account::password, factors::recovery, notebook::live,
+        student::policy::network_limit,
+    },
     platform::store::Db,
     transport::{
         request::{field, json_body},
@@ -21,15 +24,24 @@ pub(super) async fn complete(State(env): State<Env>, req: Request) -> Result<Res
     super::require_delivery(&env)?;
     let origin = recovery::Origin::require(&req, &env)?;
     let db = Db::open(&env)?;
-    network_limit(&db, req.headers(), "reset-complete").await?;
+    let limiter = network_limit(&db, req.headers(), "reset-complete").await?;
 
+    limiter.settle(finish(&env, &db, &origin, req).await).await
+}
+
+async fn finish(
+    env: &Env,
+    db: &Db,
+    origin: &recovery::Origin,
+    req: Request,
+) -> Result<Response> {
     let data = json_body(req, 32_768).await?;
-    let reset = Reset::lookup(&db, &data).await?;
+    let reset = Reset::lookup(db, &data).await?;
     let replacement = password::Replacement::read(&data, "password", &reset.email)?;
 
-    let mut writes = vec![reset.guard(&db)?];
+    let mut writes = vec![reset.guard(db)?];
     writes.extend(
-        proof(&env, &db, &origin, &reset, &data)
+        proof(env, db, origin, &reset, &data)
             .await
             .map_err(neutral)?
             .into_iter()
@@ -42,6 +54,7 @@ pub(super) async fn complete(State(env): State<Env>, req: Request) -> Result<Res
         &[json!(encoded), json!(reset.student)],
     )?);
     db.commit(writes).await.map_err(neutral)?;
+    live::revoke(env, &reset.student, None).await;
 
     Ok(reply(200, json!({"ok":true})))
 }

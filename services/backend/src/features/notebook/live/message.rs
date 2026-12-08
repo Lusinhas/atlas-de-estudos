@@ -84,3 +84,7 @@ pub(crate) fn answer(peer: Option<&Peer>, text: Option<&str>, now: u64) -> Answe
         _ => Answer::Ignore,
     }
 }
+
+pub(crate) fn revoked(peer: Option<&Peer>, keep: Option<&str>) -> bool {
+    peer.is_none_or(|peer| keep != Some(peer.session.as_str()))
+}

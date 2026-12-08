@@ -62,12 +62,11 @@ async fn scheduled(
     env: Env,
     _: worker::ScheduleContext,
 ) {
-    let failed =
-        if event.cron() == crate::features::account::signin::limits::CLEANUP_CRON {
-            expire_accounts(&env).await.is_err()
-        } else {
-            crate::features::editor::media::cleanup(&env).await.is_err()
-        };
+    let failed = if event.cron() == crate::features::account::limits::CLEANUP_CRON {
+        expire_accounts(&env).await.is_err()
+    } else {
+        crate::features::editor::media::cleanup(&env).await.is_err()
+    };
 
     if failed {
         Incident::maintenance().emit(&env);
@@ -77,7 +76,7 @@ async fn scheduled(
 async fn expire_accounts(env: &Env) -> crate::transport::response::Result<()> {
     let db = crate::platform::store::Db::open(env)?;
 
-    let counters = crate::features::account::signin::limits::cleanup(&db).await;
+    let counters = crate::features::account::limits::cleanup(&db).await;
     let enrollment = crate::features::enrollment::cleanup(&db).await;
     let now = worker::Date::now().as_millis();
     let notebook = crate::features::notebook::records::purge(&db, now).await;
