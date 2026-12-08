@@ -3,8 +3,15 @@ html:has(.access-dialog[open]) {
 }
 
 .access-dialog {
+  --access-top: max(
+    env(safe-area-inset-top),
+    clamp(var(--space-4), 10dvh, var(--space-16))
+  );
+  inset: 0 0 auto;
   width: min(27.5rem, 100vw - 2 * var(--space-4));
   max-width: none;
+  max-height: calc(100dvh - var(--access-top) - var(--space-4));
+  margin: var(--access-top) auto 0;
   padding: 0;
   overflow: auto;
   overscroll-behavior: contain;
@@ -57,6 +64,7 @@ html:has(.access-dialog[open]) {
     --dialog-closed: inset(100% 0 0);
     inset: auto 0 0;
     width: 100%;
+    min-height: min(36rem, calc(100dvh - var(--space-8)));
     max-height: calc(100dvh - var(--space-8));
     margin: 0;
     border-width: 1px 0 0;
