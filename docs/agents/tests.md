@@ -43,7 +43,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **editor/**
         - [choices.spec.ts](../../tests/suites/features/entry/editor/choices.spec.ts) — Abre uma questão na área editorial e confere as alternativas com o campo **Opcional**, sem a lista **Gabarito** e com B marcada como correta, marca C pelo **Correta** da própria linha e verifica que **Salvar registro** grava `C` no gabarito lido pela API.
       - **home/**
-        - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público e segue os caminhos voluntário e protegido de entrada.
+        - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público, abre e fecha a janela de entrada e segue o caminho protegido de entrada.
         - [motion.spec.ts](../../tests/suites/features/entry/home/motion.spec.ts) — Confere a entrada da apresentação em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a apresentação e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL e o botão **Pausar animações** do painel de aparência, que para as cenas e continua valendo depois de recarregar.
         - [entry.ts](../../tests/suites/features/entry/home/entry.ts) — Encontra o atalho **Entrar** na barra superior ou, nas telas estreitas, na gaveta do menu.
       - **links/**
@@ -71,7 +71,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **controls/**
         - [feedback.spec.ts](../../tests/suites/features/navigation/controls/feedback.spec.ts) — Confere que o botão de busca e os links do menu lateral reagem ao ponteiro e à pressão sem deslocamento, com e sem movimento reduzido, e que a alternativa marcada continua distinguível em cores forçadas.
         - [shortcuts.spec.ts](../../tests/suites/features/navigation/controls/shortcuts.spec.ts) — Verifica a entrada na barra ou no pé do menu para quem visita, o foco e a seção atual na navegação pessoal, a imagem do atalho de sincronização, sua adaptação à largura e a navegação pela tecla Enter.
-        - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada política de acesso do painel reúne a caixa e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
+        - [targets.spec.ts](../../tests/suites/features/navigation/controls/targets.spec.ts) — Confere que cada chave das políticas de acesso, em `/admin/politicas`, reúne o controle e o texto num alvo de pelo menos 40 px, ou 44 px no celular, acionado pelo texto.
         - **snapshots/**
           - **celular/**
             - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/celular/caderno.png) — Registra o atalho do caderno no celular.
@@ -81,7 +81,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas, com **Ver créditos das artes** na resposta sobre a autoria.
         - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, ícone do curso do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.
       - **motion/**
-        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere que a seleção das áreas editoriais desliza só na página de origem e muda sem deslizar com movimento reduzido.
+        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza só na página de origem, não se repete na chegada e muda sem deslizar com movimento reduzido.
         - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
     - **notebook/**
 
@@ -243,18 +243,18 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **checks/**
 
         - [identity.spec.ts](../../tests/suites/platform/probe/checks/identity.spec.ts) — Verifica as requisições permitidas no modo restrito, a rejeição de contas da equipe e de segundo fator e o encerramento da sessão temporária.
-        - [index.ts](../../tests/suites/platform/probe/checks/index.ts) — Encaminha leituras dos testes de monitoramento aos Workers locais com a codificação de transporte resolvida.
-        - [probe.spec.ts](../../tests/suites/platform/probe/checks/probe.spec.ts) — Testa o percurso público, registra falhas por etapa e verifica que o navegador não encaminha credenciais, outros destinos ou métodos.
+        - [index.ts](../../tests/suites/platform/probe/checks/index.ts) — Encaminha as requisições dos testes de monitoramento aos Workers locais com método, corpo, cookie e origem, devolve a resposta com a codificação de transporte resolvida e os cookies, e cria a conta de teste da sonda com senha e sessão.
+        - [probe.spec.ts](../../tests/suites/platform/probe/checks/probe.spec.ts) — Testa o percurso do visitante, que pula o caderno, e o da conta de teste, que reabre a anotação, registra falhas por etapa e verifica que o navegador não encaminha credenciais, outros destinos ou métodos.
       - **flow/**
 
         - [index.ts](../../tests/suites/platform/probe/flow/index.ts) — Expõe o executor da jornada e o formato resumido do resultado.
         - [journey.ts](../../tests/suites/platform/probe/flow/journey.ts) — Descobre a aula na biblioteca, confirma o texto de leitura, salva a anotação e procura seu vínculo no caderno recarregado.
-        - [session.ts](../../tests/suites/platform/probe/flow/session.ts) — Controla a sessão efêmera do Chromium, o prazo e o resultado de cada etapa.
+        - [session.ts](../../tests/suites/platform/probe/flow/session.ts) — Controla a sessão efêmera do Chromium, o prazo e o resultado de cada etapa, e só confere o caderno quando a conta de teste entrou.
       - **network/**
         - [resources.ts](../../tests/suites/platform/probe/network/resources.ts) — Identifica os recursos permitidos durante a leitura monitorada no navegador.
 
         - [access.ts](../../tests/suites/platform/probe/network/access.ts) — Valida a origem e medeia leituras de aula, caderno e recursos com credenciais apenas para documentos e dados permitidos.
-        - [identity.ts](../../tests/suites/platform/probe/network/identity.ts) — Detecta políticas de acesso, confirma o papel de estudante e guarda apenas em memória o cookie usado para ler o acervo restrito e encerrar a sessão.
+        - [identity.ts](../../tests/suites/platform/probe/network/identity.ts) — Detecta políticas de acesso, entra com a conta de teste quando ela está configurada, inclusive em instalação aberta, confirma o papel de estudante e guarda apenas em memória o cookie usado para ler o acervo e o caderno e encerrar a sessão.
         - [index.ts](../../tests/suites/platform/probe/network/index.ts) — Expõe a política de rede e a autenticação temporária ao executor.
         - [request.ts](../../tests/suites/platform/probe/network/request.ts) — Executa as requisições dedicadas para detectar a política, iniciar ou encerrar a sessão, mantendo qualquer redirecionamento fora do fluxo.
     - **recovery/**

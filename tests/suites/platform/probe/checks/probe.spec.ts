@@ -1,14 +1,22 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "~/platform/hosting/site";
 import { probe } from "~/platform/probe/flow";
 import { origin, PublicAccess } from "~/platform/probe/network";
-import { forward } from "./index";
+import { forward, probeStudent } from "./index";
 
-test("a sonda confirma leitura e reabertura da anotação no Worker local", async ({
+test("a sonda confirma a leitura e, com a conta de teste, reabre a anotação", async ({
   browser,
-  baseURL,
+  site,
   viewport,
 }) => {
-  const result = await probe(browser, baseURL ?? "", viewport);
+  expect(await probe(browser, site.origin, viewport)).toMatchObject({
+    status: "ok",
+    lesson: "ok",
+    notebook: "skipped",
+  });
+
+  const { email, password } = await probeStudent(site.host);
+  const result = await probe(browser, site.origin, viewport, { email, password });
   expect(result).toMatchObject({
     status: "ok",
     lesson: "ok",
@@ -21,9 +29,11 @@ test("a sonda confirma leitura e reabertura da anotação no Worker local", asyn
 
 test("a sonda distingue falha ao abrir a aula de falha ao reabrir o caderno", async ({
   browser,
-  baseURL,
+  site,
   viewport,
 }) => {
+  const { email, password } = await probeStudent(site.host);
+  const credentials = { email, password };
   let unavailable = "/aulas";
   let opens = 0;
   const server = Bun.serve({
@@ -39,18 +49,22 @@ test("a sonda distingue falha ao abrir a aula de falha ao reabrir o caderno", as
         return new Response(null, { status: 503 });
       }
 
-      return forward(new URL(path, baseURL));
+      return forward(new URL(path, site.origin), request);
     },
   });
 
   try {
-    expect(await probe(browser, server.url.origin, viewport)).toMatchObject({
+    expect(
+      await probe(browser, server.url.origin, viewport, credentials),
+    ).toMatchObject({
       status: "failed",
       lesson: "failed",
       notebook: "skipped",
     });
     unavailable = "/caderno";
-    expect(await probe(browser, server.url.origin, viewport)).toMatchObject({
+    expect(
+      await probe(browser, server.url.origin, viewport, credentials),
+    ).toMatchObject({
       status: "failed",
       lesson: "ok",
       notebook: "failed",

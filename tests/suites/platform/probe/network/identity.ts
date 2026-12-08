@@ -21,6 +21,10 @@ export class ProbeIdentity {
     return this.session;
   }
 
+  get signedIn() {
+    return Boolean(this.session);
+  }
+
   async start(credentials: Credentials): Promise<State> {
     const { email, password } = credentials;
     if (Boolean(email) !== Boolean(password)) {
@@ -35,7 +39,7 @@ export class ProbeIdentity {
 
     const policy = await response.json();
     if (policy.accessRequired === false) {
-      return "ready";
+      return email && password ? this.authenticate(email, password) : "ready";
     }
 
     if (policy.accessRequired !== true) {
