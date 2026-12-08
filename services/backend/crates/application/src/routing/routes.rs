@@ -1,4 +1,4 @@
-use atlas_functionality::{accounts, catalog, editor, library, routes::notebook};
+use atlas_functionality::{accounts, catalog, library, routes};
 use atlas_interface::documentation;
 use axum::Router;
 use worker::Env;
@@ -16,8 +16,7 @@ pub fn router() -> Router<Env> {
         .merge(accounts::student::routes())
         .merge(accounts::enrollment::routes())
         .merge(accounts::factors::routes())
-        .merge(editor::routes())
-        .merge(editor::archive::routes())
-        .merge(notebook::routes())
+        .merge(routes::editor::router())
+        .merge(routes::notebook::routes())
         .merge(documentation::routes())
 }

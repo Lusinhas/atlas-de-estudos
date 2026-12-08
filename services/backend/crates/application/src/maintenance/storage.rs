@@ -1,4 +1,4 @@
-use atlas_functionality::{accounts::site, editor::media};
+use atlas_functionality::{accounts::site, services::editor::media};
 use worker::Env;
 
 pub async fn sweep(env: &Env) -> bool {

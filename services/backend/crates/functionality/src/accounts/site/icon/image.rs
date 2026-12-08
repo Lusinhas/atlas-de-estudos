@@ -4,7 +4,7 @@ use base64::{Engine, engine::general_purpose::STANDARD};
 use sha2::{Digest, Sha256};
 
 use super::size;
-use crate::editor::media::image as sniff;
+use crate::services::editor::media::source::image as sniff;
 use atlas_interface::response::{Failure, Result};
 
 pub(crate) const LIMIT: usize = 512 * 1024;
