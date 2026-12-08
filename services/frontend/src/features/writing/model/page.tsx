@@ -1,4 +1,5 @@
 import { Move, NextStep } from "~/features/practice/layout";
+import { reference } from "~/features/writing/layout";
 import type { Model } from "~/features/writing/reader";
 import { Frame, Head, Reading } from "~/ui/practice";
 import { Notes } from "./notes";
@@ -11,10 +12,7 @@ const trail = [
 export function ModelPage({ model: m }: { model: Model }) {
   return (
     <Frame kind="writing" trail={[...trail, { label: m.title }]}>
-      <Head
-        title={m.title}
-        meta={[m.board, m.year, m.genre, m.author && `Por ${m.author}`, m.theme]}
-      />
+      <Head title={m.title} meta={reference(m.board, m.year, m.theme)} />
       <div className="pr-detail">
         <div className="pr-main">
           <article className="pr-panel wr-text" aria-labelledby="modelo-texto">

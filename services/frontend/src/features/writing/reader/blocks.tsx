@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
+import { Citation } from "~/features/writing/layout";
 import { RichText } from "~/ui/content";
-import { type Block, Reading, SourceCaption } from "~/ui/practice";
+import { type Block, Reading } from "~/ui/practice";
 
 interface SheetProps {
   kind: "instruction" | "source" | "theme";
@@ -15,7 +16,9 @@ export function Sheet({ kind, title, children }: SheetProps) {
 
   return (
     <article className="wr-sheet" data-kind={kind}>
-      <h3 className="wr-sheet-title">{title}</h3>
+      <header className="sheet-head">
+        <h3>{title}</h3>
+      </header>
       <div className="wr-sheet-body">{children}</div>
     </article>
   );
@@ -43,7 +46,7 @@ export function SourceReading({ blocks }: { blocks: Block[] }) {
       <figure>
         <RichText value={body} />
         <figcaption>
-          <SourceCaption source={last} />
+          <Citation text={last.text} href={last.url} />
         </figcaption>
       </figure>
     </div>

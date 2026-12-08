@@ -1,4 +1,5 @@
 import { Desk } from "~/features/writing/draft";
+import { Citation } from "~/features/writing/layout";
 import { Sheet } from "~/features/writing/reader";
 import { Frame, Head } from "~/ui/practice";
 import content from "./content.json";
@@ -15,11 +16,7 @@ export function Activity() {
         { label: content.title },
       ]}
     >
-      <Head
-        title={content.title}
-        description={content.description}
-        meta={["Atividade guiada", "Adaptada pelo Atlas"]}
-      />
+      <Head title={content.title} description={content.description} />
       <Desk id="convocacao-comunitaria" title={content.title} path={activityPath}>
         {content.sections.map((section) => (
           <Material key={section.heading} section={section} />
@@ -39,9 +36,7 @@ function Material({ section }: { section: (typeof content.sections)[number] }) {
           <figure>
             <div className="rich">{paragraphs}</div>
             <figcaption>
-              <a href={section.source.url} target="_blank" rel="noreferrer">
-                {section.source.text}
-              </a>
+              <Citation text={section.source.text} href={section.source.url} />
             </figcaption>
           </figure>
         </div>

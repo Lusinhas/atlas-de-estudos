@@ -32,7 +32,7 @@ export function Draft({ id, title, path }: DraftProps) {
       id="rascunho-painel"
       aria-labelledby="rascunho-titulo"
     >
-      <header className="wr-draft-head">
+      <header className="sheet-head">
         <h2 id="rascunho-titulo">Seu rascunho</h2>
         <p className="meta wr-draft-state" data-tone={stateTones[state]}>
           <span key={state}>{stateLabel(state, draft.at)}</span>

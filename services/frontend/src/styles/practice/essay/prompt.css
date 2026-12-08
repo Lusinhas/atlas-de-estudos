@@ -10,15 +10,15 @@
   gap: var(--space-2);
   margin-top: var(--space-5);
   padding: var(--space-4) var(--space-5);
-  border: 1px solid var(--area-line);
+  border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--area-surface);
+  background: var(--sunken);
   color: var(--text);
   font: var(--weight-strong) var(--size-lead) / 1.45 var(--font-text);
 }
 
 .wr-prompts {
-  margin: var(--space-5) calc(-1 * var(--space-5)) calc(-1 * var(--space-5));
+  margin: var(--pad-box) calc(-1 * var(--pad-box)) calc(-1 * var(--pad-box));
   padding: 0;
   border-top: 1px solid var(--line);
   list-style: none;
@@ -30,7 +30,7 @@
   grid-template-columns: 1.75rem minmax(0, 1fr);
   align-items: baseline;
   gap: var(--space-3);
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   color: var(--text);
   line-height: 1.55;
   counter-increment: prompt;
@@ -42,7 +42,7 @@
 
 .wr-prompts li::before {
   content: counter(prompt, lower-alpha) ")";
-  color: var(--area);
+  color: var(--text-soft);
   font: var(--weight-strong) var(--size-body) / 1 var(--font-ui);
 }
 
@@ -58,18 +58,8 @@
 }
 
 .wr-material > .wr-origin {
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-l);
   background: var(--surface);
-}
-
-@media (max-width: 720px) {
-  .wr-prompts {
-    margin-inline: calc(-1 * var(--space-4));
-  }
-
-  .wr-prompts li {
-    padding-inline: var(--space-4);
-  }
 }

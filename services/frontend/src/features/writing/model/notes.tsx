@@ -39,9 +39,11 @@ function score({ score, maxScore }: Model) {
 function Comments({ comments }: { comments: NonNullable<Model["comments"]> }) {
   return (
     <details open className="pr-block disclosure wr-comments">
-      <summary className="pr-block-title">
+      <summary className="sheet-head">
         <h2>Comentários</h2>
-        <span>{comments.length}</span>
+        <span className="meta">
+          <span>{comments.length}</span>
+        </span>
         <Icon name="down" size={16} />
       </summary>
       <div className="disclosure-content">
