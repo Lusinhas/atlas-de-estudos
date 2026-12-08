@@ -274,11 +274,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [practice/controls/](../../services/frontend/src/styles/practice/controls/)
 
-- [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Agrupa a barra de filtros, o painel **Mais filtros**, a folha do celular e as opções de instituições e etiquetas.
-- [boards.css](../../services/frontend/src/styles/practice/controls/boards.css) — Desenha as instituições como opções de 44 px no painel **Instituições**, com **Todas**, marca de seleção e preenchimento `--select`, e as etiquetas removíveis dos filtros aplicados.
-- [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Ancora o painel **Mais filtros** sob o botão com posicionamento por âncora e abre e fecha com cortina, deslocamento e permanência na camada superior.
-- [forms.css](../../services/frontend/src/styles/practice/controls/forms.css) — Monta a barra de filtros em uma faixa com busca, seletores e ações, conta por CSS os filtros ativos nos botões **Mais filtros** e **Filtros** e reorganiza a faixa no celular.
-- [sheet.css](../../services/frontend/src/styles/practice/controls/sheet.css) — No celular, transforma os filtros em folha inferior com fundo escurecido, cabeçalho e rodapé fixos e **Aplicar filtros**, e mostra o painel **Mais filtros** em linha dentro dela.
+- [index.ts](../../services/frontend/src/styles/practice/controls/index.ts) — Inclui os ajustes da prática à barra de filtros compartilhada.
+- [filters.css](../../services/frontend/src/styles/practice/controls/filters.css) — Separa por `--gap-box` as abas, a barra de filtros e os resultados, esconde o botão **Filtros** quando a folha não tem filtros, como nos modelos e repertórios, e faz as opções longas dos menus e da folha caberem com reticências.
 
 ### [practice/document/](../../services/frontend/src/styles/practice/document/)
 
@@ -354,7 +351,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne a página da oficina, as abas das coleções e a mesa de escrita, carregadas depois da entrada de prática.
 - [desk.css](../../services/frontend/src/styles/practice/writing/desk.css) — Divide a mesa de escrita em duas colunas iguais no computador e, no celular, mostra o seletor **Proposta | Rascunho** fixo e só a vista escolhida.
-- [page.css](../../services/frontend/src/styles/practice/writing/page.css) — Define a cor e a leitura dos textos da oficina e o respiro entre as abas e a barra de filtros.
+- [page.css](../../services/frontend/src/styles/practice/writing/page.css) — Define a cor e a leitura dos textos da oficina.
 - [tabs.css](../../services/frontend/src/styles/practice/writing/tabs.css) — Ajusta a faixa `.tabs` da oficina com `--tab-radius`, divide a largura no celular e, até 480 px, esconde ícone e contagem e deixa o rótulo quebrar para nunca cortar.
 
 ## [search/](../../services/frontend/src/styles/search/)

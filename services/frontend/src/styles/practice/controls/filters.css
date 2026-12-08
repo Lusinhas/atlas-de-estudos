@@ -1,84 +1,15 @@
-.pr-more-open {
-  anchor-name: --pr-more;
+.wr-tabs + .filters,
+.wr-tabs + [data-catalog-results],
+:where(.practice, .writing) > .filters + [data-catalog-results] {
+  margin-top: var(--gap-box);
 }
 
-.pr-more {
-  --closed: inset(0 0 100% 0 round var(--radius-l));
-  position: fixed;
-  position-anchor: --pr-more;
-  inset: auto;
-  top: anchor(bottom);
-  left: anchor(left);
-  position-try-fallbacks: flip-inline;
-  display: grid;
-  gap: var(--space-4);
-  width: min(34rem, calc(100vw - 2 * var(--space-4)));
-  min-inline-size: 0;
-  margin: var(--space-2) 0 0;
-  padding: var(--space-4);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-l);
-  background: var(--raised);
-  color: var(--text);
-  box-shadow: var(--depth-float);
-  visibility: hidden;
-  opacity: 0;
-  clip-path: var(--closed);
-  translate: 0 calc(-1 * var(--space-1));
-  transition:
-    clip-path var(--duration-quick) var(--ease-in),
-    opacity var(--duration-quick) var(--ease-in),
-    translate var(--duration-quick) var(--ease-in),
-    visibility 0s linear var(--duration-quick),
-    overlay var(--duration-quick) allow-discrete;
+:where(.practice, .writing)
+  .filters:not(:has(.filters-group, .filters-extra))
+  .filters-sheet-open {
+  display: none;
 }
 
-.pr-more:popover-open {
-  visibility: visible;
-  opacity: 1;
-  clip-path: inset(-16px round var(--radius-l));
-  translate: 0;
-  transition:
-    clip-path var(--duration-base) var(--ease-snap),
-    opacity 0s,
-    translate var(--duration-base) var(--ease-snap),
-    visibility 0s,
-    overlay var(--duration-base) allow-discrete;
-}
-
-.pr-more > h3 {
-  color: var(--text);
-  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
-}
-
-.pr-more-fields {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
-  gap: var(--space-3);
-}
-
-.pr-more-fields > .strip-field {
-  flex-direction: column;
-}
-
-.pr-more-fields > .strip-field > span {
-  min-height: 0;
-  padding: 0 0 var(--space-1);
-  border: 0;
-  background: none;
-}
-
-.pr-more-fields > .strip-field > select,
-.pr-more-fields > .strip-field > input {
-  border-radius: var(--radius-m);
-}
-
-.pr-more > footer {
-  display: flex;
-  justify-content: flex-end;
-  gap: var(--space-2);
-  margin-inline: calc(-1 * var(--space-4));
-  margin-bottom: calc(-1 * var(--space-4));
-  padding: var(--space-3) var(--space-4);
-  border-top: 1px solid var(--line);
+:where(.practice, .writing) :is(.filters-options, .filters-group) {
+  grid-template-columns: minmax(0, 1fr);
 }

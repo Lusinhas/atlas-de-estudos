@@ -1,53 +1,26 @@
 import type { Label } from "~/features/practice/transport";
-import { clearState } from "~/ui/catalog/query";
-import { FilterBar, Select } from "~/ui/practice";
-import { facetOptions, fields, filterNames, orders, solved } from "./facets";
+import { FilterBar } from "~/ui/filters";
+import { moreTitle } from "~/ui/practice";
+import { bankFacets } from "./facets";
 
 interface Props {
   url: URL;
   facets: Record<string, Label[]>;
+  total: string;
 }
 
-export function Filters({ url, facets }: Props) {
-  const get = (name: string) => url.searchParams.get(name);
-  const selects = fields.map(([label, name, key]) => (
-    <Select
-      key={key}
-      label={label}
-      name={name}
-      initial={get(name)}
-      options={facetOptions(key, facets[key])}
-    />
-  ));
+export function Filters({ url, facets, total }: Props) {
+  const described = bankFacets(facets, url);
 
   return (
     <FilterBar
       id="questoes"
       action="/questoes"
+      url={url}
       placeholder="Assunto, enunciado ou banca"
-      query={get("busca")}
-      submit="Buscar questões"
-      clear={clearState(url.searchParams, filterNames)}
-      fields={selects.slice(0, 2)}
-      more={
-        <>
-          {selects.slice(2)}
-          <Select
-            label="Resolução"
-            name="comResolucao"
-            empty="Todas"
-            initial={get("comResolucao")}
-            options={solved}
-          />
-          <Select
-            label="Ordenação"
-            name="ordem"
-            empty="Padrão"
-            initial={get("ordem")}
-            options={orders}
-          />
-        </>
-      }
+      facets={described}
+      total={total}
+      moreTitle={moreTitle(url, described)}
     />
   );
 }

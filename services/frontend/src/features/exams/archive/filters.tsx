@@ -1,64 +1,31 @@
 import type { Institution } from "~/features/practice/transport";
-import {
-  clearInstitutions,
-  clearState,
-  selectedInstitutions,
-} from "~/ui/catalog/query";
-import { Icon } from "~/ui/elements";
-import { Field, FilterBar } from "~/ui/practice";
+import { FilterBar } from "~/ui/filters";
+import { institutionFilter, moreTitle, YearField, yearFilter } from "~/ui/practice";
 
-export function Filters({ url, boards }: { url: URL; boards: Institution[] }) {
-  const get = (name: string) => url.searchParams.get(name);
+interface Props {
+  url: URL;
+  boards: Institution[];
+  total: string;
+}
+
+export function Filters({ url, boards, total }: Props) {
+  const options = boards.map(({ slug, shortName }) => ({
+    value: slug,
+    label: shortName || slug,
+  }));
+  const facets = institutionFilter(options);
 
   return (
     <FilterBar
       id="provas"
       action="/provas"
+      url={url}
       placeholder="Título, edição ou caderno"
-      query={get("busca")}
-      submit="Buscar provas"
-      clear={clearState(url.searchParams, ["busca", "anos", "instituicoes"])}
-      fields={
-        <Field label="Ano" name="anos" placeholder="Todos" initial={get("anos")} />
-      }
-      more={<Institutions url={url} items={boards} />}
-      moreTitle="Instituições"
+      facets={facets}
+      extras={yearFilter}
+      total={total}
+      more={<YearField url={url} />}
+      moreTitle={moreTitle(url, facets, yearFilter)}
     />
-  );
-}
-
-function Institutions({ url, items }: { url: URL; items: Institution[] }) {
-  const selected = selectedInstitutions(url);
-  const cleared = clearInstitutions(url);
-
-  return (
-    <fieldset className="pr-boards">
-      <legend className="visually-hidden">Filtrar por instituição</legend>
-      {items.length ? (
-        <div className="pr-board-options">
-          <a
-            href={cleared.pathname + cleared.search}
-            data-all-institutions
-            aria-current={selected.size ? undefined : "true"}
-          >
-            Todas
-          </a>
-          {items.map((item) => (
-            <label key={item.slug}>
-              <input
-                type="checkbox"
-                name="instituicoes"
-                value={item.slug}
-                defaultChecked={selected.has(item.slug)}
-              />
-              <Icon name="check" size={16} />
-              {item.shortName || item.slug}
-            </label>
-          ))}
-        </div>
-      ) : (
-        <span className="muted">Nenhuma instituição no acervo</span>
-      )}
-    </fieldset>
   );
 }

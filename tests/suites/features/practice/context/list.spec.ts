@@ -53,8 +53,8 @@ test("a questão aberta do banco percorre a lista filtrada e volta a ela", async
     new URL(`/questoes?anos=2026#q-${order[0]}`, site.origin).href,
   );
   await expect(
-    page.getByRole("link", { name: "Remover filtro Ano: 2026" }),
-  ).toBeVisible();
+    page.getByRole("link", { name: /^Remover filtro Ano/ }).filter({ visible: true }),
+  ).toHaveCount(1);
   await expect(rows).toHaveCount(3);
 });
 

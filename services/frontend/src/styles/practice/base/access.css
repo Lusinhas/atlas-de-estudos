@@ -1,6 +1,4 @@
 @media (forced-colors: active) {
-  .pr-board-options a[aria-current],
-  .pr-board-options label:has(:checked),
   .pr-option:has(> input:checked),
   .pr-review:has(> input:checked),
   .sim-card button[aria-current] {
@@ -8,7 +6,6 @@
     outline-offset: -2px;
   }
 
-  .pr-board-options label:has(:focus-visible),
   .pr-option:has(> input:focus-visible),
   .pr-review:has(> input:focus-visible) {
     outline: 3px solid CanvasText;
@@ -30,8 +27,6 @@
     forced-color-adjust: none;
   }
 
-  .pr-filter-sheet:popover-open,
-  .pr-more:popover-open,
   .sim-card:popover-open {
     border: 1px solid CanvasText;
     clip-path: none;

@@ -4,8 +4,6 @@ import type { Question } from "~/features/questions/reader";
 import { listLink, rowAnchor } from "~/features/questions/sheet";
 import { Icon } from "~/ui/elements";
 import {
-  appliedFilters,
-  Chips,
   caption,
   Frame,
   formatCount,
@@ -14,13 +12,13 @@ import {
   padded,
   SectionTitle,
 } from "~/ui/practice";
-import { appliedFacets } from "./facets";
 import { Filters } from "./filters";
 import { questionSelection } from "./selection";
 
 export function Bank({ url, listing }: { url: URL; listing: Listing<Question> }) {
   const { filters, workshop } = questionSelection(url);
   const facets = listing.facets ?? {};
+  const found = heading(listing.total);
 
   return (
     <Frame>
@@ -35,10 +33,9 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
           </a>
         }
       />
-      <Filters url={filters} facets={facets} />
+      <Filters url={filters} facets={facets} total={found} />
       <div className="pr-panel" data-catalog-results tabIndex={-1}>
-        <SectionTitle detail={range(listing)}>{heading(listing.total)}</SectionTitle>
-        <Chips items={appliedFilters(filters, appliedFacets(facets))} />
+        <SectionTitle detail={range(listing)}>{found}</SectionTitle>
         <ul className="pr-list" aria-label="Questões disponíveis">
           {listing.items.map((q) => (
             <Item key={q.id} q={q} scope={url.search.slice(1)} page={listing.page} />

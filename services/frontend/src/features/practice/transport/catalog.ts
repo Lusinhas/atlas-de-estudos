@@ -14,6 +14,7 @@ export interface Label {
   value?: string;
   parentId?: string;
   questionCount?: number;
+  count?: number;
 }
 
 export interface Listing<T> {

@@ -7,15 +7,7 @@ import {
 } from "~/features/writing/activity";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
 import { Icon } from "~/ui/elements";
-import {
-  appliedFilters,
-  Chips,
-  Frame,
-  Head,
-  type Option,
-  Pages,
-  SectionTitle,
-} from "~/ui/practice";
+import { Frame, Head, Pages, SectionTitle } from "~/ui/practice";
 import { boardOptions, Filters } from "./filters";
 import { writingRow } from "./rows";
 import { amount, type Section, sections, Tabs } from "./sections";
@@ -33,7 +25,8 @@ interface ResultsProps {
   tab: Section;
   listing: Listing<Item>;
   published: number;
-  boards: Option[];
+  activity: boolean;
+  found: string;
 }
 
 export function Workshop({ url, listing, boards, library }: Props) {
@@ -41,6 +34,8 @@ export function Workshop({ url, listing, boards, library }: Props) {
   const first = tab === sections[0];
   const published = library.counts[tab.count];
   const options = boardOptions(boards?.items ?? []);
+  const activity = first && listing.page === 1 && guided(url);
+  const found = amount(listing.total + (activity ? 1 : 0), tab.unit);
 
   return (
     <Frame kind="writing">
@@ -51,33 +46,26 @@ export function Workshop({ url, listing, boards, library }: Props) {
       />
       <Tabs tab={tab} counts={library.counts} />
       {(published > 0 || first) && (
-        <Filters url={url} tab={tab} boards={options} wide={first} />
+        <Filters url={url} tab={tab} boards={options} wide={first} total={found} />
       )}
       <Results
         url={url}
         tab={tab}
         listing={listing}
         published={published}
-        boards={options}
+        activity={activity}
+        found={found}
       />
     </Frame>
   );
 }
 
-function Results({ url, tab, listing, published, boards }: ResultsProps) {
+function Results({ url, tab, listing, published, activity, found }: ResultsProps) {
   const first = tab === sections[0];
-  const activity = first && listing.page === 1 && guided(url);
-  const total = listing.total + (activity ? 1 : 0);
-  const applied = appliedFilters(url, [
-    { name: "busca", label: "Busca" },
-    { name: "instituicoes", label: "Instituição", options: boards },
-    { name: "anos", label: "Ano" },
-  ]);
 
   return (
     <div className="pr-panel" data-catalog-results tabIndex={-1}>
-      <SectionTitle detail={amount(total, tab.unit)}>{tab.heading}</SectionTitle>
-      <Chips items={applied} />
+      <SectionTitle detail={found}>{tab.heading}</SectionTitle>
       <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
         {activity && (
           <Row

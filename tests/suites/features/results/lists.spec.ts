@@ -31,10 +31,12 @@ for (const path of listings) {
       return history;
     });
 
-    await form.getByRole("searchbox").fill("zzzzinexistente");
-    await form.getByRole("button", { name: /Buscar|Procurar/ }).click();
+    const search = form.getByRole("searchbox", { name: "Pesquisar" });
+    await search.fill("zzzzinexistente");
+    await search.press("Enter");
     await expect(rows).toHaveCount(0);
-    await form.getByRole("link", { name: "Limpar filtros" }).click();
+    await search.fill("");
+    await search.press("Enter");
     await expect(rows).toHaveCount(count);
     expect(await phases.jsonValue()).toEqual(
       expect.arrayContaining([

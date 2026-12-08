@@ -29,11 +29,6 @@
   min-width: 0;
 }
 
-.pr-filter + [data-catalog-results],
-.wr-tabs + [data-catalog-results] {
-  margin-top: var(--space-4);
-}
-
 @media (max-width: 960px) {
   .pr-detail {
     grid-template-columns: minmax(0, 1fr);

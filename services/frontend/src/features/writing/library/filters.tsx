@@ -1,6 +1,6 @@
 import type { Label } from "~/features/practice/transport";
-import { clearState } from "~/ui/catalog/query";
-import { Field, FilterBar, type Option, Select } from "~/ui/practice";
+import { FilterBar, type Option } from "~/ui/filters";
+import { institutionFilter, moreTitle, YearField, yearFilter } from "~/ui/practice";
 import type { Section } from "./sections";
 
 interface Props {
@@ -8,39 +8,24 @@ interface Props {
   tab: Section;
   boards: Option[];
   wide: boolean;
+  total: string;
 }
 
-export function Filters({ url, tab, boards, wide }: Props) {
-  const query = url.searchParams;
-  const names = wide ? ["busca", "instituicoes", "anos"] : ["busca"];
+export function Filters({ url, tab, boards, wide, total }: Props) {
+  const facets = wide ? institutionFilter(boards) : [];
+  const extras = wide ? yearFilter : [];
 
   return (
     <FilterBar
       id={`redacoes-${tab.count}`}
       action={tab.path}
+      url={url}
       placeholder={tab.search}
-      query={query.get("busca")?.trim()}
-      submit={tab.action}
-      clear={clearState(query, names)}
-      fields={
-        wide && (
-          <>
-            <Select
-              label="Instituição"
-              name="instituicoes"
-              empty="Todas"
-              initial={query.get("instituicoes")}
-              options={boards}
-            />
-            <Field
-              label="Ano"
-              name="anos"
-              placeholder="Todos"
-              initial={query.get("anos")}
-            />
-          </>
-        )
-      }
+      facets={facets}
+      extras={extras}
+      total={total}
+      more={wide && <YearField url={url} />}
+      moreTitle={moreTitle(url, facets, extras)}
     />
   );
 }

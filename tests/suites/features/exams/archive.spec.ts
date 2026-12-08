@@ -1,102 +1,120 @@
 import { expect } from "@playwright/test";
 import { test } from "~/platform/hosting/site";
-import { compareBoardSnapshot, openBoards, panelLayout } from "./layout";
+import { apply, board, boardsLayout, onPhone, openBoards } from "./layout";
 
 test.use({ catalog: false });
 
-test("o arquivo acomoda zero, uma ou muitas instituições e preserva os filtros", async ({
+const names = [
+  "Academia das Águas",
+  "Centro de Estudos do Litoral",
+  "Comissão de Educação e Pesquisa do Vale",
+  "Escola dos Ipês",
+  "Faculdade do Sertão",
+  "Instituto da Serra",
+  "Núcleo de Estudos",
+  "Universidade do Planalto",
+  "SuperintendênciaIntermunicipalDeAvaliaçãoEducacional",
+];
+
+test("o arquivo sem instituições oferece só a busca e o ano", async ({
   page,
   site,
 }) => {
-  const archive = new URL("/provas", site.origin);
-  const db = await site.host.getD1Database("DB", "atlas-backend");
-  const insert = db.prepare(`
-      INSERT INTO institutions (id, slug, name, short_name, created_at)
-      VALUES (?1, ?1, ?2, ?2, CURRENT_TIMESTAMP)
-    `);
-  await page.goto(archive.href);
+  await page.goto(new URL("/provas", site.origin).href);
+  const bar = page.locator("form[data-filter-bar]");
 
-  let panel = await openBoards(page);
-  await expect(panel).toContainText("Nenhuma instituição no acervo");
+  await expect(bar.getByRole("button", { name: /^Instituição/ })).toHaveCount(0);
   await expect(page.locator("main").getByRole("status")).toHaveText(
-    "Nenhum caderno encontrado para essa seleção.",
+    "Nenhuma prova encontrada para essa seleção.",
   );
-  await expect(panel.getByRole("link")).toHaveCount(0);
-  const none = await panelLayout(panel);
-  await compareBoardSnapshot(panel, "instituicoes-nenhuma.png");
-  await page.keyboard.press("Escape");
-  const clear = page.getByRole("link", { name: "Limpar filtros" });
+  await expect(page.locator("[data-catalog-results] h2")).toHaveText("0 provas");
+  if (onPhone(page)) {
+    await bar.getByRole("button", { name: /^Filtros/ }).click();
+    await expect(page.getByRole("textbox", { name: "Ano" })).toBeVisible();
+    return;
+  }
+
+  const clear = bar.getByRole("link", { name: "Limpar filtros" });
   await expect(clear).toBeHidden();
-  await page.getByRole("searchbox", { name: "Pesquisar" }).fill("Fuvest");
+  await bar.getByRole("searchbox", { name: "Pesquisar" }).fill("Fuvest");
   await expect(clear).toBeVisible();
   await clear.click();
   await expect(clear).toBeHidden();
+});
 
-  await insert.bind("local", "BL").run();
-  archive.search = "anos=2025&busca=vestibular&pagina=2";
+test("a instituição escolhida conserva a busca digitada e o ano", async ({
+  page,
+  site,
+}) => {
+  const db = await site.host.getD1Database("DB", "atlas-backend");
+  await db
+    .prepare(`INSERT INTO institutions (id, slug, name, short_name, created_at)
+      VALUES ('local', 'local', 'BL', 'BL', CURRENT_TIMESTAMP)`)
+    .run();
+  const archive = new URL("/provas?anos=2025&busca=vestibular&pagina=2", site.origin);
   await page.goto(archive.href);
-
-  panel = await openBoards(page);
-  const choices = panel.getByRole("checkbox");
-  await expect(choices).toHaveCount(1);
-  const all = panel.getByRole("link", { name: "Todas", exact: true });
-  await expect(all).toHaveAttribute("aria-current", "true");
-  const single = await panelLayout(panel);
-  await compareBoardSnapshot(panel, "instituicoes-uma.png");
-  expect(single.rows).toBe(1);
-  expect(single.usedWidth).toBeLessThan(single.width / 2);
-  expect(single.width).toBeLessThan(single.viewport);
-
-  const local = panel.getByRole("checkbox", { name: "BL", exact: true });
   await page.getByRole("searchbox", { name: "Pesquisar" }).fill("  prova nova  ");
-  await local.focus();
-  await local.press("Space");
-  await expect(local).toBeChecked();
+
+  const boards = await openBoards(page);
+  const local = board(page, boards, "BL");
+  await local.click();
+  await apply(page);
+
   await expect(page).toHaveURL(/instituicoes=local/);
-  const filters = new URL(page.url()).searchParams;
-  expect(Object.fromEntries(filters)).toEqual({
+  expect(Object.fromEntries(new URL(page.url()).searchParams)).toEqual({
     anos: "2025",
     busca: "prova nova",
     instituicoes: "local",
   });
-  await page.getByRole("textbox", { name: "Ano" }).clear();
-  await all.click();
-  await expect(all).toHaveAttribute("aria-current", "true");
-  await expect(local).not.toBeChecked();
-  await expect(page).toHaveURL(/\?busca=prova\+nova$/);
-  expect(new URL(page.url()).search).toBe("?busca=prova+nova");
+  const filter = onPhone(page) ? /^Filtros \(2\)/ : /^Instituição: BL/;
+  await expect(page.getByRole("button", { name: filter })).toBeVisible();
+  if (onPhone(page)) {
+    return;
+  }
 
-  const longName = "SuperintendênciaIntermunicipalDeAvaliaçãoEducacional";
-  const names = [
-    "Academia das Águas",
-    "Centro de Estudos do Litoral",
-    "Comissão de Educação e Pesquisa do Vale",
-    "Escola dos Ipês",
-    "Instituto da Serra",
-    "Núcleo de Estudos",
-    longName,
-  ];
+  await openBoards(page);
+  await page.getByRole("link", { name: "Todas", exact: true }).click();
+  await expect(page).toHaveURL((url) => !url.searchParams.has("instituicoes"));
+  expect(Object.fromEntries(new URL(page.url()).searchParams)).toEqual({
+    anos: "2025",
+    busca: "prova nova",
+  });
+});
+
+test("muitas instituições cabem no menu, com busca e nomes longos", async ({
+  page,
+  site,
+}) => {
+  const db = await site.host.getD1Database("DB", "atlas-backend");
+  const insert =
+    db.prepare(`INSERT INTO institutions (id, slug, name, short_name, created_at)
+    VALUES (?1, ?1, ?2, ?2, CURRENT_TIMESTAMP)`);
   await db.batch(names.map((name, index) => insert.bind(`banca-${index}`, name)));
-  await page.reload();
-  panel = await openBoards(page);
-  await expect(panel.getByRole("checkbox")).toHaveCount(8);
-  await expect(panel.getByRole("checkbox", { name: longName })).toBeVisible();
-  const many = await panelLayout(panel);
-  await compareBoardSnapshot(panel, "instituicoes-muitas.png");
-  expect(many.usedWidth).toBeGreaterThan(single.usedWidth);
-  expect(many.rows).toBeGreaterThan(1);
-  expect(single.titleAligned && many.titleAligned).toBe(true);
-  expect(many.height).toBeGreaterThan(single.height);
-  expect(many.contained && single.contained).toBe(true);
-  expect([none.overflow, single.overflow, many.overflow]).toEqual([
-    false,
-    false,
-    false,
-  ]);
+  await page.goto(new URL("/provas", site.origin).href);
 
+  const boards = await openBoards(page);
+  await expect(board(page, boards, names.at(-1) ?? "")).toBeVisible();
+  expect(await boardsLayout(boards)).toEqual({
+    inside: true,
+    tall: true,
+    overflow: false,
+  });
+  if (onPhone(page)) {
+    await expect(boards.getByRole("checkbox")).toHaveCount(names.length);
+    return;
+  }
+
+  const find = page.getByRole("searchbox", { name: "Buscar opção de instituição" });
+  await expect(find).toBeFocused();
+  await find.fill("serra");
+  await expect(boards.getByRole("link")).toHaveText(["Instituto da Serra"]);
+  await find.fill("zzz");
+  await expect(page.getByText("Nenhuma opção encontrada.")).toBeVisible();
   await page.keyboard.press("Escape");
-  const simulations = page.getByRole("link", { name: "Montar simulado" });
-  await simulations.click();
+  await page.keyboard.press("Escape");
+  await expect(boards).toBeHidden();
+
+  await page.getByRole("link", { name: "Montar simulado" }).click();
   await expect(page).toHaveURL(new URL("/simulados", site.origin).href);
   await expect(page.getByRole("button", { name: "Iniciar simulado" })).toBeVisible();
 });

@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, test } from "@playwright/test";
 
 const catalogs = [
   "/questoes",
@@ -10,32 +10,48 @@ const catalogs = [
 
 test.use({ reducedMotion: "reduce" });
 
+const applied: Record<string, string> = {
+  "/questoes": "?anos=2026",
+  "/provas": "?anos=2026",
+  "/redacoes": "?anos=2026",
+};
+
 test("limpar filtros pelo teclado leva o foco ao campo de busca de cada catálogo", async ({
   page,
-}) => {
+}, { project }) => {
   for (const path of catalogs) {
     await test.step(path, async () => {
-      await page.goto(`${path}?busca=consulta-sem-correspondencia`);
+      const phone = project.name === "celular";
+      const query = phone ? applied[path] : "?busca=consulta-sem-correspondencia";
+      if (!query) {
+        return;
+      }
+
+      await page.goto(`${path}${query}`);
       const form = page.locator("form[data-catalog-filter]");
       const search = form.getByRole("searchbox", { name: "Pesquisar" });
-      const clear = form.getByRole("link", { name: "Limpar filtros" });
       const results = page.locator("[data-catalog-results] [data-result-key]");
+      const clear = form
+        .getByRole("link", { name: "Limpar filtros" })
+        .filter({ visible: true });
 
       await clear.focus();
       await page.keyboard.press("Enter");
       await expect(page).toHaveURL((url) => url.pathname === path && !url.search);
       await expect(search).toBeFocused();
       await expect(search).toHaveValue("");
-      await expect(clear).toBeHidden();
+      await expect(clear).toHaveCount(0);
       await expect(results).not.toHaveCount(0);
 
-      await page.keyboard.press("Tab");
-      await expect(form.locator(":focus")).toHaveCount(1);
+      if ((await form.locator(".filters-open").filter({ visible: true }).count()) > 0) {
+        await page.keyboard.press("Tab");
+        await expect(form.locator(":focus")).toHaveCount(1);
+      }
     });
   }
 });
 
-test("no celular, a busca ocupa uma linha e os filtros abrem numa folha", async ({
+test("no celular, a busca e o botão Filtros dividem uma linha e abrem a folha", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
@@ -43,32 +59,30 @@ test("no celular, a busca ocupa uma linha e os filtros abrem numa folha", async 
   for (const path of ["/questoes", "/provas", "/redacoes"]) {
     await page.goto(path);
     const form = page.locator("form[data-catalog-filter]");
-    const field = await form.locator(".pr-search").boundingBox();
+    const field = await form
+      .getByRole("searchbox", { name: "Pesquisar" })
+      .boundingBox();
     const open = form.getByRole("button", { name: /^Filtros/ });
-    const submit = form.locator(".pr-filter-submit");
-    const [left, right] = [await open.boundingBox(), await submit.boundingBox()];
+    const button = await open.boundingBox();
 
-    expect(left?.x).toBeCloseTo(field?.x ?? Number.NaN, 0);
-    expect((right?.x ?? 0) + (right?.width ?? 0)).toBeCloseTo(
-      (field?.x ?? 0) + (field?.width ?? 0),
+    expect(button?.x).toBeGreaterThan((field?.x ?? 0) + (field?.width ?? 0));
+    expect((button?.y ?? 0) + (button?.height ?? 0) / 2).toBeCloseTo(
+      (field?.y ?? 0) + (field?.height ?? 0) / 2,
       0,
     );
-    expect(left?.y).toBeCloseTo(right?.y ?? Number.NaN, 0);
     await expect(page.locator("[data-result-key]").first()).toBeInViewport();
 
     await open.click();
-    const sheet = page.getByRole("group", { name: "Filtros", exact: true });
+    const sheet = page.getByRole("dialog", { name: "Filtros" });
     await expect(sheet).toBeVisible();
-    await expect(
-      sheet.getByRole("button", { name: "Aplicar filtros" }),
-    ).toBeInViewport();
+    await expect(sheet.getByRole("button", { name: "Aplicar" })).toBeInViewport();
     await page.keyboard.press("Escape");
     await expect(sheet).toBeHidden();
     await expect(open).toBeFocused();
   }
 });
 
-test("os filtros extras abrem num painel sobre a lista e viram etiquetas", async ({
+test("os filtros extras abrem num painel sobre a lista e contam no botão", async ({
   page,
 }, { project }) => {
   test.skip(project.name === "celular", "No celular, os filtros ficam na folha.");
@@ -76,21 +90,23 @@ test("os filtros extras abrem num painel sobre a lista e viram etiquetas", async
   const results = page.locator("[data-catalog-results]");
   const before = await results.boundingBox();
   const more = page.getByRole("button", { name: /^Mais filtros/ });
+  const area = (panel: Locator, name: RegExp) =>
+    panel.getByRole("group", { name: "Área" }).getByRole("radio", { name });
 
   await more.click();
-  const panel = page.getByRole("group", { name: "Mais filtros" });
+  let panel = page.getByRole("dialog", { name: "Mais filtros" });
   await expect(panel).toBeVisible();
-  await expect(more.locator(".count")).toBeHidden();
   expect((await results.boundingBox())?.y).toBe(before?.y);
-  await panel.getByRole("combobox", { name: "Área" }).selectOption("matematica");
-  await expect(more.locator(".count")).toBeVisible();
-  await panel.getByRole("button", { name: "Aplicar filtros" }).click();
+  await area(panel, /^Matemática/).check();
+  await panel.getByRole("button", { name: "Aplicar" }).click();
 
   await expect(page).toHaveURL(/areas=matematica/);
-  const chip = results.getByRole("link", { name: "Remover filtro Área: Matemática" });
-  await expect(chip).toBeVisible();
-  await page.keyboard.press("Escape");
-  await chip.click();
+  await expect(panel).toBeHidden();
+  await expect(more).toHaveText("Mais filtros (1)");
+  await more.click();
+  panel = page.getByRole("dialog", { name: "Mais filtros (1)" });
+  await area(panel, /^Todas/).check();
+  await panel.getByRole("button", { name: "Aplicar" }).click();
   await expect(page).toHaveURL((url) => !url.searchParams.has("areas"));
-  await expect(page.locator('select[name="areas"]')).toHaveValue("");
+  await expect(more).toHaveText("Mais filtros");
 });

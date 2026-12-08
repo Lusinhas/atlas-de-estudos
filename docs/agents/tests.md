@@ -45,21 +45,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [team.spec.ts](../../tests/suites/features/entry/team/team.spec.ts) — Verifica o acesso da equipe em instalação de leitura aberta, a rejeição da senha e a entrada no painel ao corrigi-la. Percorre busca, cadastro, área atual na navegação e histórico em tabela e confirma ou cancela a exclusão de um registro pela janela modal.
 
     - **exams/**
-      - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Alterna zero, uma e oito bancas no D1, confere a navegação por instituição e por simulados e exercita filtros de ano e busca.
+      - [archive.spec.ts](../../tests/suites/features/exams/archive.spec.ts) — Confere o arquivo sem instituições, a instituição escolhida que conserva a busca digitada e o ano, a opção **Todas** e muitas instituições no menu, com busca própria e nomes longos que cabem no computador e na folha do celular.
       - [booklet.spec.ts](../../tests/suites/features/exams/booklet.spec.ts) — Confere no Worker a sequência de questões distribuídas entre um caderno e seu complemento.
-      - [selection.spec.ts](../../tests/suites/features/exams/selection.spec.ts) — Combina instituições e verifica resultados, histórico e animação com e sem preferência por movimento reduzido e envio sem JavaScript.
-      - [layout.ts](../../tests/suites/features/exams/layout.ts) — Mede o painel de instituições no Chromium e verifica se todos os nomes e controles couberam nas linhas disponíveis.
-      - **snapshots/**
-        - **celular/**
-          - [instituicoes-marcadas.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-marcadas.png) — Registra o seletor com uma seleção múltipla no celular.
-          - [instituicoes-muitas.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-muitas.png) — Registra o seletor com várias instituições disponíveis no celular.
-          - [instituicoes-nenhuma.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-nenhuma.png) — Registra o seletor com o acervo sem instituições no celular.
-          - [instituicoes-uma.png](../../tests/suites/features/exams/snapshots/celular/instituicoes-uma.png) — Registra o seletor com uma instituição disponível no celular.
-        - **computador/**
-          - [instituicoes-marcadas.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-marcadas.png) — Registra o seletor com uma seleção múltipla no computador.
-          - [instituicoes-muitas.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-muitas.png) — Registra o seletor com várias instituições disponíveis no computador.
-          - [instituicoes-nenhuma.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-nenhuma.png) — Registra o seletor com o acervo sem instituições no computador.
-          - [instituicoes-uma.png](../../tests/suites/features/exams/snapshots/computador/instituicoes-uma.png) — Registra o seletor com uma instituição disponível no computador.
+      - [selection.spec.ts](../../tests/suites/features/exams/selection.spec.ts) — Combina instituições pelo menu ou pela folha, verifica a lista atualizada no lugar, o total anunciado, o histórico e a opção **Todas**, e envia o conjunto sem JavaScript por links e pelo formulário GET.
+      - [layout.ts](../../tests/suites/features/exams/layout.ts) — Abre as instituições no menu do computador ou na folha **Filtros** do celular, aplica a escolha da folha e mede se as opções couberam no menu, na folha e na tela.
     - **identity/**
 
       - [authenticator.ts](../../tests/suites/features/identity/authenticator.ts) — Instala um autenticador CTAP2 virtual no Chromium e gera códigos TOTP a partir da chave temporária do teste.
@@ -103,10 +92,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **practice/**
 
       - **catalog/**
-        - [bank.spec.ts](../../tests/suites/features/practice/catalog/bank.spec.ts) — Mantém no formulário do banco a fase recebida por link, dentro do painel de filtros, e mostra a faixa de carregamento até a chegada de uma busca demorada.
-        - [clear.spec.ts](../../tests/suites/features/practice/catalog/clear.spec.ts) — Confere a animação ao preencher, o foco, o espaço liberado e a limpeza nativa dos seis catálogos em movimento reduzido, abrindo o painel de instituições antes de marcar uma banca sem JavaScript.
-        - [filters.spec.ts](../../tests/suites/features/practice/catalog/filters.spec.ts) — Leva o foco ao campo de busca ao limpar os filtros pelo teclado, confere no celular a busca em uma linha e a folha de filtros que fecha com Escape, e no computador o painel **Mais filtros** sobre a lista, o contador e as etiquetas removíveis.
-        - [search.spec.ts](../../tests/suites/features/practice/catalog/search.spec.ts) — Verifica a busca global (pela lupa no celular), o envio dos filtros, as coleções sem resultados com o encaminhamento à oficina e a abertura e o fechamento dos filtros adicionais pelo teclado sem JavaScript.
+        - [bank.spec.ts](../../tests/suites/features/practice/catalog/bank.spec.ts) — Mantém no formulário do banco a fase recebida por link, marcada em **Mais filtros** ou na folha, depois de uma busca enviada pelo Enter, e mostra a faixa de carregamento até a chegada de uma busca demorada.
+        - [clear.spec.ts](../../tests/suites/features/practice/catalog/clear.spec.ts) — Confere a animação ao preencher, o foco, o espaço liberado e a limpeza nativa dos seis catálogos em movimento reduzido, o ano de **Mais filtros** sem JavaScript e, no celular, o **Limpar filtros** que fecha a linha de filtros aplicados, com e sem JavaScript.
+        - [filters.spec.ts](../../tests/suites/features/practice/catalog/filters.spec.ts) — Leva o foco ao campo de busca ao limpar os filtros pelo teclado, no link da barra ou na etiqueta do celular, confere no celular a busca e o botão **Filtros** na mesma linha e a folha que fecha com Escape, e no computador o painel **Mais filtros** sobre a lista e a contagem no botão.
+        - [search.spec.ts](../../tests/suites/features/practice/catalog/search.spec.ts) — Verifica a busca global (pela lupa no celular), o envio da busca pelo Enter, as coleções sem resultados com o encaminhamento à oficina e a abertura e o fechamento dos filtros adicionais pelo teclado sem JavaScript.
       - **context/**
         - [list.spec.ts](../../tests/suites/features/practice/context/list.spec.ts) — Percorre a lista filtrada do banco a partir de uma questão, com posição, **Questão anterior**, **Próxima questão** e **Voltar à lista** com os filtros e a âncora, e grava a resposta sem o contexto no endereço.
         - [student.ts](../../tests/suites/features/practice/context/student.ts) — Cria um estudante com sessão completa no banco do teste e guarda o cookie de sessão no navegador.
@@ -131,7 +120,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação.
       - [viewport.ts](../../tests/suites/features/rendering/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
-      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica entrada e saída de itens, resultados vazios e movimento reduzido em Provas, Questões e Redações.
+      - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica entrada e saída de itens, resultados vazios e movimento reduzido em Provas, Questões e Redações, com a busca enviada pelo Enter.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
     - **profile/**
 

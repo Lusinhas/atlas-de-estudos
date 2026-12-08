@@ -3,9 +3,7 @@ import { Row, range } from "~/features/practice/layout";
 import type { Institution, Listing } from "~/features/practice/transport";
 import { Icon } from "~/ui/elements";
 import {
-  appliedFilters,
   bookletName,
-  Chips,
   examLink,
   examTitle,
   Frame,
@@ -24,6 +22,7 @@ interface Props {
 
 export function Exams({ url, listing, boards }: Props) {
   const count = boards.items.length;
+  const found = amount(listing.total);
 
   return (
     <Frame>
@@ -38,8 +37,8 @@ export function Exams({ url, listing, boards }: Props) {
           </a>
         }
       />
-      <Filters url={url} boards={boards.items} />
-      <Results url={url} listing={listing} boards={boards.items} />
+      <Filters url={url} boards={boards.items} total={found} />
+      <Results url={url} listing={listing} found={found} />
     </Frame>
   );
 }
@@ -47,24 +46,13 @@ export function Exams({ url, listing, boards }: Props) {
 interface ResultsProps {
   url: URL;
   listing: Listing<Exam>;
-  boards: Institution[];
+  found: string;
 }
 
-function Results({ url, listing, boards }: ResultsProps) {
-  const total = listing.total;
-  const options = boards.map((item) => ({ value: item.slug, label: item.shortName }));
-  const applied = appliedFilters(url, [
-    { name: "busca", label: "Busca" },
-    { name: "anos", label: "Ano" },
-    { name: "instituicoes", label: "Instituição", options },
-  ]);
-
+function Results({ url, listing, found }: ResultsProps) {
   return (
     <section className="pr-panel" data-catalog-results tabIndex={-1}>
-      <SectionTitle detail={range(listing)}>
-        {formatCount(total)} {total === 1 ? "caderno" : "cadernos"}
-      </SectionTitle>
-      <Chips items={applied} />
+      <SectionTitle detail={range(listing)}>{found}</SectionTitle>
       <ul aria-label="Cadernos de prova" className="pr-list">
         {listing.items.map((exam) => (
           <Row
@@ -79,12 +67,16 @@ function Results({ url, listing, boards }: ResultsProps) {
       {!listing.items.length && (
         <p className="pr-catalog-notice" role="status">
           <Icon name="search" size={32} />
-          Nenhum caderno encontrado para essa seleção.
+          Nenhuma prova encontrada para essa seleção.
         </p>
       )}
       <Pages url={url} {...listing} />
     </section>
   );
+}
+
+function amount(total: number) {
+  return `${formatCount(total)} ${total === 1 ? "prova" : "provas"}`;
 }
 
 function size({ questionCount = 0 }: Exam) {

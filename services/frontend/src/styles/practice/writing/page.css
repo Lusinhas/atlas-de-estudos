@@ -16,7 +16,3 @@
   padding-block: var(--space-1);
   border-left: 2px solid var(--area-line);
 }
-
-.wr-tabs + .pr-filter {
-  margin-top: var(--space-4);
-}
