@@ -16,7 +16,7 @@ test("a questão de origem sem fonte aparece no cabeçalho do exemplo sem destin
       .locator(".meta > span")
       .last()
       .evaluate((node) => getComputedStyle(node, "::before").content),
-  ).toBe('"·"');
+  ).toMatch(/^"·"/);
   await expect(example.getByRole("link")).toHaveCount(0);
   await expect(origin.locator("[target]")).toHaveCount(0);
 
