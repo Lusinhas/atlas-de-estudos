@@ -88,7 +88,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 ## Dados e metadados
 
 - Não encadeie fatos com pontos numa linha só. Agrupe por significado com `.facts` (ou `.fact` para um único dado): cada item traz um rótulo curto e um valor, em posições previsíveis.
-- `.meta` continua servindo às linhas simples de metadados, agora separadas por espaço, sem o ponto decorativo, e sempre com algarismos tabulares.
+- `.meta` continua servindo às linhas simples de metadados, separadas por espaço e sempre com algarismos tabulares. Para identificadores compactos, como a linha de uma questão (“BL 2026 · Questão 1 · Matemática · Objetiva”) e os cabeçalhos de questão, use `.meta.dots`: o ponto médio é desenhado pelo CSS entre os itens, com 8 px de cada lado em `--text-faint`, e nunca abre uma linha quebrada. Fatos estruturados continuam em `.facts`, e ações nunca entram nessas linhas.
 - A linha de metadados do cabeçalho de página mostra cada fato numa etiqueta discreta.
 - Ações nunca entram na linha de dados: use `.action-row` logo depois do conteúdo.
 - A referência de uma prova ou de um caderno vira um bloco próprio com `.reference`, no espírito do cabeçalho do caderno de questões.
