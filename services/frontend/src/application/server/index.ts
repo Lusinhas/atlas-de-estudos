@@ -2,13 +2,14 @@ import { publicRequest } from "~/application/access";
 import { protectedAsset } from "~/application/access/assets";
 import { documentation } from "~/application/documentation";
 import { pageTitle } from "~/application/routing";
+import { manifestResponse, siteCache } from "~/application/site";
 import { type Environment, unavailable, WorkerRuntime } from "~/application/worker";
 import { cookieMenu, cookieTheme } from "~/ui/appearance";
 import { load } from "./load";
 import { documentResponse } from "./render";
 
 const staticPath =
-  /^\/(?:art|math|fonts|modules|styles)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
+  /^\/(?:art|brand|math|fonts|modules|styles)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
 const licenseFile =
   /^\/(?:licenses|art\/credits|icons\/LICENSE|(?:fonts\/(?:instrument|schibsted)|math\/fonts)\/OFL)\.txt$/;
 const staticRoot = /^\/(?:sw\.js|favicon\.svg)$/;
@@ -25,7 +26,13 @@ export default {
     }
 
     if (url.pathname.startsWith("/api/")) {
-      return runtime.forward("API", publicRequest(request, url.pathname));
+      const response = await runtime.forward(
+        "API",
+        publicRequest(request, url.pathname),
+      );
+      await siteCache.observe(request, response);
+
+      return response;
     }
 
     if (!["GET", "HEAD"].includes(request.method)) {
@@ -34,6 +41,12 @@ export default {
 
     if (url.pathname === "/sw.js") {
       return protectedAsset(request, runtime, () => runtime.forward("ASSETS", request));
+    }
+
+    if (url.pathname === "/manifest.webmanifest") {
+      const site = await siteCache.read(runtime, url.origin);
+
+      return manifestResponse(site, request.method, url.searchParams.get("v"));
     }
 
     if (
@@ -63,8 +76,9 @@ async function documentRequest(request: Request, url: URL, runtime: WorkerRuntim
     const requestId = runtime.failure("ssr_render", 503);
 
     try {
-      const title = pageTitle(url, 503);
-      const page = { url: url.href, status: 503, title, data: null };
+      const site = await siteCache.read(runtime, url.origin);
+      const title = pageTitle(url, 503, null, site);
+      const page = { url: url.href, status: 503, title, data: null, site };
 
       return documentResponse(page, request.method, requestId, preferences);
     } catch {

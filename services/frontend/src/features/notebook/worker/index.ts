@@ -1,4 +1,5 @@
 import {
+  brandIcon,
   cacheable,
   cacheName,
   legacyCache,
@@ -7,7 +8,7 @@ import {
   versionedAsset,
 } from "./policy";
 import { cachedAsset, refreshReaders } from "./refresh";
-import { fetchShell } from "./shell";
+import { fetchShell, shellIcons } from "./shell";
 
 type Lifetime = { waitUntil(promise: Promise<unknown>): void };
 interface WorkerScope {
@@ -51,7 +52,7 @@ worker.addEventListener("message", (event) => {
     }
 
     const cache = await caches.open(cacheName);
-    await cache.addAll(resources);
+    await cache.addAll([...resources, ...(await shellIcons(shell))]);
     await cache.put(target, shell);
     port?.postMessage({ ready: true });
   };
@@ -65,7 +66,7 @@ worker.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (versionedAsset(url)) {
+  if (versionedAsset(url) || brandIcon(url)) {
     event.respondWith(cachedAsset(request));
 
     return;

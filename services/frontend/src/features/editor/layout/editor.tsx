@@ -1,6 +1,7 @@
 import type { ReactElement } from "react";
 import type { PageProps } from "~/application/routing";
 import { Account, Login } from "~/features/editor/account";
+import { SiteIdentity } from "~/features/editor/brand";
 import { RecordForm } from "~/features/editor/detail";
 import { Exports } from "~/features/editor/exports";
 import { Hints } from "~/features/editor/hints";
@@ -27,6 +28,8 @@ const tools: Record<string, View> = {
     state.settings ? <Policies settings={state.settings} token={token} /> : null,
   secoes: (state, token) =>
     state.sections ? <SiteSections sections={state.sections} token={token} /> : null,
+  identidade: (state, token) =>
+    state.identity ? <SiteIdentity identity={state.identity} token={token} /> : null,
   transferir: (_, token) => (
     <>
       <Imports token={token} />

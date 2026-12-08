@@ -2,6 +2,7 @@ import { type ReactNode, useEffect, useLayoutEffect, useRef } from "react";
 import { CreateMenu } from "~/features/editor/overview/create";
 import type { EditorState } from "~/features/editor/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { paintTabs } from "~/ui/marks";
 import { creates, heading, questionRecord } from "./heading";
@@ -12,11 +13,12 @@ interface ShellProps {
 }
 
 export function Shell({ state, children }: ShellProps) {
+  const { name } = useSite();
   const head = heading(state);
 
   useEffect(() => {
-    document.title = `${head.title} · Área editorial · Atlas de Estudos`;
-  }, [head.title]);
+    document.title = `${head.title} · Área editorial · ${name}`;
+  }, [head.title, name]);
 
   return (
     <SettingsFrame wide={head.wide}>

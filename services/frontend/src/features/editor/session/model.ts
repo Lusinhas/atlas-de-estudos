@@ -1,4 +1,5 @@
 import type { Api } from "~/application/routing";
+import { identityOf } from "~/features/editor/brand/model";
 import { family } from "~/features/editor/detail/family";
 import { searchHistory } from "~/features/editor/history/terms";
 import { overview } from "~/features/editor/overview/model";
@@ -29,6 +30,7 @@ const tools: Record<string, Loader> = {
   estudantes: async (_, url, api) => ({ students: await directory(url, api) }),
   politicas: async (_, __, api) => ({ settings: await policies(api) }),
   secoes: async (_, __, api) => ({ sections: await visibility(api) }),
+  identidade: async (_, __, api) => ({ identity: await identityOf(api) }),
 };
 
 export async function loadEditor(url: URL, api: Api): Promise<EditorState> {

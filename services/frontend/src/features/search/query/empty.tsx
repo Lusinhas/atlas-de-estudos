@@ -1,4 +1,5 @@
 import { kinds, starters } from "~/features/search/data";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { Entry } from "./groups";
 
@@ -9,6 +10,8 @@ const tips = [
 ];
 
 export function Blank() {
+  const { shortName } = useSite();
+
   return (
     <div className="search-groups">
       <section className="board search-start" aria-labelledby="busca-comecar">
@@ -26,7 +29,7 @@ export function Blank() {
           </div>
           <button type="button" className="button primary" data-search-focus="">
             <Icon name="search" size={16} />
-            Buscar no Atlas
+            {`Buscar no ${shortName}`}
           </button>
         </div>
       </section>

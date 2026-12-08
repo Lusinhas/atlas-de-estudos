@@ -7,7 +7,7 @@ use std::sync::Arc;
 use serde_json::Value;
 use worker::{Context, Env};
 
-use crate::features::student::policy::email_verification_override;
+use crate::features::{site::short_name, student::policy::email_verification_override};
 use crate::transport::response::Result;
 
 use crate::platform::store::Db;
@@ -47,6 +47,7 @@ async fn send(
 ) -> Result<()> {
     let sender = email::sender(env)?;
     let db = Db::open(env)?;
+    let site = short_name(&db).await;
 
     let id = if resend {
         token::pending(&db, address).await?
@@ -57,7 +58,7 @@ async fn send(
     if let Some(id) = id
         && let Some((plain, digest)) =
             token::issue(&db, &id, address, email_verification_override(env)).await?
-        && sender.deliver(address, &plain).await.is_err()
+        && sender.deliver(address, &plain, &site).await.is_err()
     {
         token::discard(&db, digest).await?;
     }

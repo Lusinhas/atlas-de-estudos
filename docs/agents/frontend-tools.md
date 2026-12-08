@@ -39,7 +39,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
 
 - [index.ts](../../services/frontend/scripts/assets/output/index.ts) — Grava cada recurso em `dist/` e converte toda ilustração em arte pixelada, reaproveitando as variantes WebP registradas no cache.
-- [brand.ts](../../services/frontend/scripts/assets/output/brand.ts) — Renderiza o componente da marca em SVG para gerar o favicon utilizado pelo site.
+- [brand.ts](../../services/frontend/scripts/assets/output/brand.ts) — Renderiza o símbolo padrão da marca em SVG para o favicon e o converte, com o sharp, nos PNG de 180, 192 e 512 px em `dist/brand/`, usados como ícone de toque e no manifesto enquanto não há ícone personalizado.
 - [image.ts](../../services/frontend/scripts/assets/output/image.ts) — Reduz cada ilustração a uma grade de 128 px, ou 96 px nas trilhas, aplica o pontilhado da paleta do Atlas e grava WebP ou PNG sem perdas.
 - [math.ts](../../services/frontend/scripts/assets/output/math.ts) — Copia o CSS e as fontes KaTeX e combina os avisos de nome reservado incorporados nos TTF com o texto completo da OFL.
 - [swagger.ts](../../services/frontend/scripts/assets/output/swagger.ts) — Confere a versão e o hash do JavaScript, depois copia o Swagger UI, seus avisos oficiais e as licenças dos componentes para a documentação da API.
@@ -79,11 +79,19 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [menu.test.ts](../../services/frontend/tests/admin/menu.test.ts) — Confere os grupos do menu da área editorial com o cargo desconhecido, para editores e para a conta de estudante da equipe, a ausência do menu sem sessão editorial e o menu da conta, que só recebe os grupos da equipe para editores e administradores.
 - [receipt.test.ts](../../services/frontend/tests/admin/receipt.test.ts) — Soma os volumes no recibo da importação, lista uma vez cada categoria provisória, nomeia as coleções em português, omite as contagens zeradas e leva à categoria criada.
 - [sections.test.ts](../../services/frontend/tests/admin/sections.test.ts) — Confere que a gravação das seções do site envia só as chaves alteradas e que a leitura descarta chaves desconhecidas e valores inválidos.
+- [identity.test.ts](../../services/frontend/tests/admin/identity.test.ts) — Confere que a identidade do site grava só os campos alterados, recusa nomes vazios ou longos, reconhece o padrão, reduz o ícone sem ampliar, nomeia no histórico a atualização, a restauração e o campo alterado, fica no grupo **Acesso** só para administradores, é lida pela rota administrativa com a recusa 403 respeitada e que o painel reúne os campos, a prévia e as ações do rodapé.
 
 ### [tests/assets/](../../services/frontend/tests/assets/)
 
 - [cache.test.ts](../../services/frontend/tests/assets/cache.test.ts) — Garante a separação por origem e a recuperação de variantes corrompidas mesmo sem rede.
 - [resize.test.ts](../../services/frontend/tests/assets/resize.test.ts) — Confere a reamostragem dos dois eixos e a transparência nas bordas coloridas.
+
+### [tests/brand/](../../services/frontend/tests/brand/)
+
+- [site.test.ts](../../services/frontend/tests/brand/site.test.ts) — Valida a identidade recebida da API, com os limites contados por caractere, a recusa de controles e de ícones fora da API do site, os endereços do favicon, do ícone de toque e do manifesto, a marca com o nome curto e o nome completo anunciado, precedido do nome curto quando ele não faz parte do nome completo, as etiquetas do cabeçalho e a identidade adotada pelas raízes separadas do navegador.
+- [cache.test.ts](../../services/frontend/tests/brand/cache.test.ts) — Confere que o SSR lê a identidade uma vez por janela de memória, sem cookies, divide a cópia pelo cache da borda, não fica presa à leitura de outro pedido, sobrevive a falhas da API, adota a identidade devolvida por uma gravação aceita, descarta as cópias quando a resposta não a traz completa e não guarda o nome antigo de uma leitura atrasada, nem durante a cópia da borda.
+- [manifest.test.ts](../../services/frontend/tests/brand/manifest.test.ts) — Confere o manifesto padrão e o personalizado, o cabeçalho e o cache da rota `/manifest.webmanifest`, sem cache para uma versão antiga, e a troca da identidade servida logo depois de um `PATCH /api/admin/site` encaminhado pelo Worker.
+- [render.test.ts](../../services/frontend/tests/brand/render.test.ts) — Renderiza sem JavaScript o Início, a entrada, a página ausente, a documentação da API e o leitor sem rede com uma identidade personalizada e confere o título, as etiquetas, a marca e os textos sem nenhuma menção ao nome padrão, além do ícone que o service worker guarda com o leitor, da lista de aulas baixadas sem link para si mesma e da volta à lista no leitor de uma aula.
 
 ### [tests/catalog/](../../services/frontend/tests/catalog/)
 
@@ -136,7 +144,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [catalog.test.ts](../../services/frontend/tests/notebook/offline/catalog.test.ts) — Confirma que a biblioteca continua a mostrar os materiais do aparelho quando o catálogo remoto falha.
 - [legacy.test.ts](../../services/frontend/tests/notebook/offline/legacy.test.ts) — Verifica a migração de pacotes legados completos e a remoção da mídia armazenada nas duas bases locais.
 - [owner.test.ts](../../services/frontend/tests/notebook/offline/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira e que o leitor resolve a própria sessão.
-- [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
+- [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o ícone personalizado guardado junto com o leitor, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
 
 #### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
 

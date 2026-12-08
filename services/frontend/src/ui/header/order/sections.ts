@@ -48,7 +48,7 @@ export const sectionNames: Record<string, string> = {
   "/provas": "Arquivo de provas",
   "/redacoes": "Oficina de redação",
   "/caderno": "Meu caderno",
-  "/admin": "Administração do Atlas",
+  "/admin": "Área editorial",
   "/treinos": "Treinos guiados",
 };
 

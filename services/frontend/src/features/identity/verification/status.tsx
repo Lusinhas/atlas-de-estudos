@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 
 type Tone = "success" | "warning" | "danger";
@@ -34,12 +35,13 @@ export function RecoveryStatus({ heading, tone, actions, children }: StatusProps
   );
 }
 
-const steps = [
-  "Peça à equipe responsável pelo Atlas que redefina a sua senha.",
-  "Entre com a senha nova e troque-a em Minha conta, na página Segurança.",
-];
-
 export function RecoveryUnavailable({ login }: { login: string }) {
+  const { shortName } = useSite();
+  const steps = [
+    `Peça à equipe responsável pelo ${shortName} que redefina a sua senha.`,
+    "Entre com a senha nova e troque-a em Minha conta, na página Segurança.",
+  ];
+
   return (
     <div className="identity-status">
       <p className="identity-lead" role="status">

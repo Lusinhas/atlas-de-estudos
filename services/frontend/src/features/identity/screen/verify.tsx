@@ -3,6 +3,7 @@ import { useFragment } from "~/features/identity/access";
 import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
+import { useSite } from "~/ui/brand";
 import { ButtonLink, Icon } from "~/ui/elements";
 
 export function Verify({ login }: { login: string }) {
@@ -50,11 +51,13 @@ export function Verify({ login }: { login: string }) {
 }
 
 function Confirmed({ login }: { login: string }) {
+  const { shortName } = useSite();
+
   return (
     <>
       <p className="notice success" role="status">
         <Icon name="mailed" size={16} />
-        Você já pode entrar no Atlas com seu e-mail e senha.
+        {`Você já pode entrar no ${shortName} com seu e-mail e senha.`}
       </p>
       <div className="identity-actions">
         <ButtonLink href={login} primary press>

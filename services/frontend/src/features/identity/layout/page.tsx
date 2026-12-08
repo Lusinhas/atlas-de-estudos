@@ -3,12 +3,14 @@ import { Account } from "~/features/identity/account";
 import { Recover, Reset } from "~/features/identity/recovery";
 import { Inbox, Login, Register, Verify } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
+import { useSite } from "~/ui/brand";
 
 import { useSignupNavigation } from "./navigation";
-import { entryLead, settingsScreen, titles } from "./route";
+import { entryLead, screenTitle, settingsScreen } from "./route";
 import { IdentityPanel } from "./status";
 
 export function Identity({ url: address, data }: PageProps) {
+  const site = useSite();
   const state = data as StudentSession;
   const { url, screen, recipient, registered } = useSignupNavigation(
     address,
@@ -34,14 +36,18 @@ export function Identity({ url: address, data }: PageProps) {
 
   if (screen === "entrar") {
     return (
-      <IdentityPanel title={titles.entrar} back="/" description={entryLead}>
+      <IdentityPanel
+        title={screenTitle(screen, site)}
+        back="/"
+        description={entryLead(site)}
+      >
         <Login initial={state} url={url} />
       </IdentityPanel>
     );
   }
 
   return (
-    <IdentityPanel title={titles[screen]} back={login}>
+    <IdentityPanel title={screenTitle(screen, site)} back={login}>
       {screen === "recuperar" ? (
         <Recover available={state.passwordRecoveryAvailable} login={login} />
       ) : (

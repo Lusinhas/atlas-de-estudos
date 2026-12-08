@@ -14,7 +14,7 @@ interface Session {
 }
 
 const catalog: Section[] = [...collections, "instituicoes", "arquivos"];
-const access: Section[] = ["estudantes", "politicas", "secoes"];
+const access: Section[] = ["estudantes", "politicas", "secoes", "identidade"];
 const overview: SettingsLink = {
   href: "/admin",
   label: "Visão geral",

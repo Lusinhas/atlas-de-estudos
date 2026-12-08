@@ -1,7 +1,9 @@
+import { useSite } from "~/ui/brand";
 import { ButtonLink, Icon } from "~/ui/elements";
 import { Scene } from "~/ui/scene";
 
 export function Welcome({ guest = false }: { guest?: boolean }) {
+  const { shortName } = useSite();
   const introduction =
     "Aulas, questões comentadas e provas originais dos vestibulares brasileiros.";
   const invitation = guest
@@ -23,7 +25,8 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
               <Icon name={guest ? "lock" : "lesson"} size={16} /> Explorar aulas
             </ButtonLink>
             <ButtonLink href="#plataforma" press>
-              Conhecer o Atlas <Icon name="arrow" size={16} />
+              {`Conhecer o ${shortName} `}
+              <Icon name="arrow" size={16} />
             </ButtonLink>
           </div>
         </div>

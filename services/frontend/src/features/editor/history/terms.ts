@@ -10,6 +10,7 @@ export const verbs: Record<string, string> = {
   change_password: "Troca de senha",
   hide: "Ocultação",
   show: "Exibição",
+  restore: "Restauração",
 };
 
 export const tones: Record<string, string> = {
@@ -37,6 +38,7 @@ export const resources: Record<string, string> = {
   student_users: "Conta",
   student_settings: "Configurações",
   site_sections: "Seção do site",
+  site_identity: "Identidade do site",
   archive: "Acervo",
 };
 
@@ -47,6 +49,17 @@ export const sectionNames: Record<string, string> = {
   simulations: "Simulados",
   writing: "Redações",
   training: "Treinos",
+};
+
+const identityFields: Record<string, string> = {
+  name: "Nome completo",
+  shortName: "Nome curto",
+  icon: "Ícone",
+};
+
+const subjects: Record<string, Record<string, string>> = {
+  site_sections: sectionNames,
+  site_identity: identityFields,
 };
 
 let date: Intl.DateTimeFormat | undefined;
@@ -69,8 +82,9 @@ export function formatDate(time: Date) {
 
 export function subject(type: string, id: unknown) {
   const key = typeof id === "string" ? id : "";
+  const names = Object.hasOwn(subjects, type) ? subjects[type] : {};
 
-  return type === "site_sections" ? (sectionNames[key] ?? key) : key;
+  return Object.hasOwn(names, key) ? names[key] : key;
 }
 
 export function searchHistory(text: string) {

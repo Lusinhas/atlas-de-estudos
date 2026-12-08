@@ -3,7 +3,7 @@ import type { AssetCache } from "../cache";
 import type { Asset } from "../catalog";
 import { pixelArt } from "./image";
 
-export { favicon } from "./brand";
+export { brandIcons, favicon } from "./brand";
 export { copyMath } from "./math";
 export { copySwagger } from "./swagger";
 

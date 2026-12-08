@@ -1,12 +1,15 @@
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 
 export function Visitor({ registration }: { registration: boolean }) {
+  const { shortName } = useSite();
+
   return (
     <div className="side-account side-visitor">
       <a
         className="side-user"
         href="/?conta=entrar"
-        aria-label="Entrar no Atlas"
+        aria-label={`Entrar no ${shortName}`}
         data-tip="Entrar"
       >
         <Avatar />

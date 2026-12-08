@@ -3,8 +3,22 @@ import type { Snapshot } from "~/application/routing";
 import { settingsMenu } from "~/application/routing/settings";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { Header, Missing, PublicBar, sectionLink } from "~/ui";
+import { SiteProvider } from "~/ui/brand";
 
-export function Atlas({ page, screen }: { page: Snapshot; screen?: ReactNode }) {
+interface AtlasProps {
+  page: Snapshot;
+  screen?: ReactNode;
+}
+
+export function Atlas({ page, screen }: AtlasProps) {
+  return (
+    <SiteProvider site={page.site}>
+      <Frame page={page} screen={screen} />
+    </SiteProvider>
+  );
+}
+
+function Frame({ page, screen }: AtlasProps) {
   const url = new URL(page.url);
   const skip = (
     <a className="skip" href="#conteudo">

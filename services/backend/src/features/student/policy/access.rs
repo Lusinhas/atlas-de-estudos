@@ -9,6 +9,15 @@ use axum::{
 };
 use worker::Env;
 
+const OPEN: [&str; 4] = ["/api/health", "/api/sections", "/api/site", "/api/notebook"];
+
+const OWNED: [&str; 4] = [
+    "/api/student/",
+    "/api/admin/",
+    "/api/notebook/",
+    "/api/site/icon/",
+];
+
 #[worker::send]
 pub(crate) async fn gate(
     State(env): State<Env>,
@@ -17,11 +26,7 @@ pub(crate) async fn gate(
 ) -> Result<Response> {
     let path = req.uri().path();
 
-    if matches!(path, "/api/health" | "/api/sections" | "/api/notebook")
-        || ["/api/student/", "/api/admin/", "/api/notebook/"]
-            .iter()
-            .any(|prefix| path.starts_with(prefix))
-    {
+    if OPEN.contains(&path) || OWNED.iter().any(|prefix| path.starts_with(prefix)) {
         return Ok(next.run(req).await);
     }
 

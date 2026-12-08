@@ -63,6 +63,11 @@ export const sections = {
     "show",
     "Escolha quais seções do site ficam abertas para os estudantes.",
   ],
+  identidade: [
+    "Identidade do site",
+    "identification",
+    "Escolha o nome e o ícone que identificam o site em todas as páginas.",
+  ],
   conta: [
     "Conta editorial",
     "key",

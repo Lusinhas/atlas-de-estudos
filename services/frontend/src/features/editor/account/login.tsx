@@ -1,6 +1,7 @@
 import { request } from "~/features/editor/session";
 import { Action, Field, Secret } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
+import { useSite } from "~/ui/brand";
 
 export function Login() {
   return <StaffPanel done={() => location.reload()} />;
@@ -18,6 +19,8 @@ export function StaffPanel({ done }: { done: () => void }) {
 }
 
 function StaffForm({ done }: { done: () => void }) {
+  const { shortName } = useSite();
+
   async function signIn(form: FormData) {
     await request("login", "POST", "", {
       username: form.get("usuario"),
@@ -44,7 +47,8 @@ function StaffForm({ done }: { done: () => void }) {
         <Secret name="senha" label="Senha" />
       </Action>
       <p className="identity-switch">
-        Estuda no Atlas? <a href="/entrar">Entrar como estudante</a>
+        {`Estuda no ${shortName}? `}
+        <a href="/entrar">Entrar como estudante</a>
       </p>
     </>
   );

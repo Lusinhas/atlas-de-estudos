@@ -1,5 +1,6 @@
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server.edge";
+import { siteCache } from "~/application/site";
 import { documentHeaders, type WorkerRuntime } from "~/application/worker";
 import { cookieTheme } from "~/ui/appearance";
 import { Layout } from "./layout";
@@ -11,12 +12,13 @@ const policy = [
   "img-src 'self' data:",
   "font-src 'self'",
   "connect-src 'self'",
+  "manifest-src 'self'",
   "base-uri 'none'",
   "frame-ancestors 'none'",
   "form-action 'none'",
 ].join("; ");
 
-export function documentation(
+export async function documentation(
   request: Request,
   path: string,
   runtime: WorkerRuntime,
@@ -31,7 +33,8 @@ export function documentation(
   }
 
   const theme = cookieTheme(request.headers.get("cookie"));
-  const page = createElement(Layout, { restricted, theme });
+  const site = await siteCache.read(runtime, new URL(request.url).origin);
+  const page = createElement(Layout, { restricted, theme, site });
   const body =
     request.method === "HEAD" ? null : `<!doctype html>${renderToStaticMarkup(page)}`;
 

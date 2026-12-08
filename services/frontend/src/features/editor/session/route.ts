@@ -26,6 +26,7 @@ const tools = new Set([
   "auditoria",
   "conta",
   "estudantes",
+  "identidade",
   "politicas",
   "secoes",
   "transferir",

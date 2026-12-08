@@ -1,9 +1,10 @@
 import { lazy, Suspense, useEffect, useState } from "react";
-import { entryLead, titles } from "~/features/identity/layout/route";
+import { entryLead, screenTitle, titles } from "~/features/identity/layout/route";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { Recover } from "~/features/identity/recovery";
 import { Inbox, Login, Register } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
+import { useSite } from "~/ui/brand";
 import { arrival, type Step, safeNext, withStep } from "./links";
 
 interface StepsProps {
@@ -20,6 +21,7 @@ const StaffPanel = lazy(async () => {
 });
 
 export function Steps({ step, session }: StepsProps) {
+  const site = useSite();
   const url = new URL(location.href);
   const target = arrival(url, session.accessRequired);
   const staff = safeNext(url.searchParams.get("next"), url.origin) ?? "/admin";
@@ -41,7 +43,7 @@ export function Steps({ step, session }: StepsProps) {
   }
 
   return (
-    <IdentityPanel title={titles.entrar} description={entryLead}>
+    <IdentityPanel title={screenTitle("entrar", site)} description={entryLead(site)}>
       <Login initial={session} url={url} target={step === "equipe" ? staff : target} />
     </IdentityPanel>
   );

@@ -1,9 +1,9 @@
+import { useSite } from "~/ui/brand";
 import { PageHeader } from "~/ui/elements";
 import { Crumb, type CrumbStep, type Way, Ways } from "~/ui/page";
 
 const searching =
   "Procure aulas, questões, propostas de redação e estratégias de prova.";
-const home: Way = ["/", "home", "Voltar ao início", "Abra a página inicial do Atlas."];
 
 export function problemTitle(status: number, contextual: boolean) {
   if (status === 404) {
@@ -22,10 +22,11 @@ export function Missing({
   url?: URL;
   section?: CrumbStep;
 }) {
+  const { shortName } = useSite();
   const unknown = status === 404 && !section;
   const title = problemTitle(status, !!section);
   const message = unknown
-    ? "Este endereço não corresponde a uma página do Atlas."
+    ? `Este endereço não corresponde a uma página do ${shortName}.`
     : status === 404
       ? "Confira o endereço ou encontre o conteúdo pela busca."
       : "Houve uma falha ao carregar a página. Você pode tentar novamente.";
@@ -39,13 +40,19 @@ export function Missing({
         description={message}
         icon={status >= 500 ? "signpost" : "magnifier"}
       />
-      <Ways ways={ways(status >= 500 ? url : undefined, unknown)} />
+      <Ways ways={ways(shortName, status >= 500 ? url : undefined, unknown)} />
     </div>
   );
 }
 
-function ways(retry: URL | undefined, unknown: boolean): Way[] {
-  const search: Way = ["/busca", "search", "Buscar no Atlas", searching];
+function ways(name: string, retry: URL | undefined, unknown: boolean): Way[] {
+  const home: Way = [
+    "/",
+    "home",
+    "Voltar ao início",
+    `Abra a página inicial do ${name}.`,
+  ];
+  const search: Way = ["/busca", "search", `Buscar no ${name}`, searching];
   const again: Way[] = retry
     ? [[retry.href, "refresh", "Tentar novamente", "Recarregue com os filtros em uso."]]
     : [];

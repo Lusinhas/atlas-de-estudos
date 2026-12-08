@@ -112,9 +112,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [editor/icons/](../../services/frontend/src/styles/editor/icons/)
 
-- [index.ts](../../services/frontend/src/styles/editor/icons/index.ts) — Carrega a grade de opções do seletor de ícone e o painel da imagem própria depois dos formulários.
+- [index.ts](../../services/frontend/src/styles/editor/icons/index.ts) — Carrega a grade de opções do seletor de ícone, o painel da imagem própria e a página **Identidade do site** depois dos formulários.
 - [picker.css](../../services/frontend/src/styles/editor/icons/picker.css) — Faz o seletor ocupar a largura do formulário e organiza as opções numa grade rebaixada que quebra as linhas no celular, com alvos de 44 px, passagem do ponteiro, pressão, contorno de foco na opção inteira e a escolhida com as cores de seleção e o nome em negrito, inclusive nas cores forçadas.
 - [upload.css](../../services/frontend/src/styles/editor/icons/upload.css) — Apresenta o envio da imagem própria numa caixa com sombra de repouso, a prévia emoldurada ao lado dos campos e a entrada animada, empilhada no celular.
+- [brand.css](../../services/frontend/src/styles/editor/icons/brand.css) — Faz os campos de nome ocuparem a linha até a medida de leitura, também no celular, põe o ícone atual num ladrilho rebaixado ao lado de **Escolher imagem**, que recebe o contorno de foco do campo de arquivo oculto, e da situação do ícone, e organiza a prévia em três amostras (barra superior, aba do navegador e tela inicial do celular) que cortam nomes longos com reticências, ganham borda e sombra sob o ponteiro e empilham no celular.
 
 ### [editor/tools/](../../services/frontend/src/styles/editor/tools/)
 
@@ -217,7 +218,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
 - [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Emoldura os capítulos com a barra de título e formata passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
 - [examples.css](../../services/frontend/src/styles/notebook/reader/examples.css) — Aplica às janelas de exemplos do leitor sem rede o tamanho de leitura e a barra expansível da resolução que o leitor online reserva à sua página.
-- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura sem recortar a faixa de título, espaça capítulos e questões e define o aviso de indisponibilidade.
+- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura sem recortar a faixa de título, espaça capítulos e questões, define o aviso de indisponibilidade e, nas aulas baixadas, a lista de linhas navegáveis com o título e o tamanho e o estado vazio sem recuo extra.
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 
@@ -586,7 +587,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/brand/](../../services/frontend/src/styles/ui/brand/)
 
 - [index.ts](../../services/frontend/src/styles/ui/brand/index.ts) — Carrega a marca do Atlas, usada no cabeçalho. Vem antes do cabeçalho na cascata.
-- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Compõe a assinatura com o símbolo de 28 px e o nome “Atlas” ao lado, e leva a marca à cor de link sob o ponteiro.
+- [brand.css](../../services/frontend/src/styles/ui/brand/brand.css) — Compõe a assinatura com o ícone de 28 px, de cantos levemente arredondados, e o nome curto ao lado, cortado com reticências quando falta espaço, e leva a marca à cor de link sob o ponteiro.
 
 ### [ui/header/](../../services/frontend/src/styles/ui/header/)
 

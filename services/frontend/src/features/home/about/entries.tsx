@@ -13,7 +13,7 @@ type Question = [
   href: string,
 ];
 
-export function entries(access?: Access): Question[] {
+export function entries(name: string, access?: Access): Question[] {
   return [
     [
       "exam",
@@ -40,11 +40,12 @@ export function entries(access?: Access): Question[] {
     ],
     [
       "essay",
-      "Quem criou as ilustrações, as fontes e os ícones do Atlas?",
+      `Quem criou as ilustrações, as fontes e os ícones do ${name}?`,
       <>
         As ilustrações são de{" "}
-        <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>. O Atlas
-        usa as fontes <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
+        <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>
+        {`. O ${name} usa as fontes `}
+        <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
         <a href="/fonts/schibsted/OFL.txt">Schibsted Grotesk</a> e os{" "}
         <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>.
       </>,

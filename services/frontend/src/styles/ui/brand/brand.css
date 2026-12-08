@@ -2,6 +2,7 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
+  min-width: 0;
   min-height: 40px;
   padding: var(--space-1);
   border-radius: var(--radius-m);
@@ -14,11 +15,17 @@
   flex: none;
   width: 28px;
   height: 28px;
+  border-radius: var(--radius-s);
+  object-fit: cover;
 }
 
 .brand-name {
-  font: var(--weight-medium) var(--size-nav) / 1 var(--font-ui);
+  min-width: 0;
+  overflow: hidden;
+  font: var(--weight-medium) var(--size-nav) / 1.2 var(--font-ui);
   letter-spacing: -0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .brand:hover {
