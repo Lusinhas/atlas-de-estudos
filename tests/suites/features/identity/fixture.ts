@@ -1,17 +1,16 @@
 import type { Page } from "@playwright/test";
 import { fixture } from "~/platform/hosting";
+import { onLocalhost } from "~/platform/hosting/local";
 
 type Site = Awaited<ReturnType<typeof fixture>>;
 
 export async function studentSite(catalog = false, accessRequired = true) {
   const site = await fixture(0, catalog, accessRequired);
-  const address = new URL(site.origin);
-  address.hostname = "localhost";
 
   try {
     const [first, second] = await Promise.all([learner(site), learner(site)]);
 
-    return { origin: address.origin, first, second, close: site.close };
+    return { origin: onLocalhost(site.origin), first, second, close: site.close };
   } catch (error) {
     await site.close();
     throw error;
