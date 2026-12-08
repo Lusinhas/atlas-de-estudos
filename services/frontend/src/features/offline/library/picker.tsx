@@ -46,7 +46,9 @@ export function Picker({ choices, downloads }: Props) {
           onClick={() => void download()}
         >
           <Icon name="download" size={16} />
-          {saving ? "Baixando…" : "Baixar no aparelho"}
+          <span key={saving ? "saving" : "idle"} className="arrive">
+            {saving ? "Baixando…" : "Baixar no aparelho"}
+          </span>
         </button>
       </div>
     </div>
@@ -64,7 +66,7 @@ function Receipt({ downloads: { preview } }: { downloads: Downloads }) {
 
   if (preview.error) {
     return (
-      <p role="status" className="notice warning">
+      <p role="status" className="notice warning arrive">
         {preview.error}
       </p>
     );
@@ -75,7 +77,13 @@ function Receipt({ downloads: { preview } }: { downloads: Downloads }) {
       {rows.map(([term, value]) => (
         <div key={term}>
           <dt>{term}</dt>
-          <dd>{value ?? <span className="skeleton" aria-hidden="true" />}</dd>
+          <dd>
+            {value === undefined ? (
+              <span className="skeleton" aria-hidden="true" />
+            ) : (
+              <span className="arrive">{value}</span>
+            )}
+          </dd>
         </div>
       ))}
     </dl>

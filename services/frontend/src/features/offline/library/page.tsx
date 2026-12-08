@@ -56,7 +56,9 @@ function Catalog({ choices, retrying, retry, downloads }: CatalogProps) {
         </p>
         <button type="button" className="button" disabled={retrying} onClick={retry}>
           <Icon name="refresh" size={16} />
-          {retrying ? "Consultando…" : "Tentar novamente"}
+          <span key={retrying ? "retrying" : "idle"} className="arrive">
+            {retrying ? "Consultando…" : "Tentar novamente"}
+          </span>
         </button>
       </div>
     );

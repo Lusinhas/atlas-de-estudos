@@ -1,6 +1,7 @@
 import type { Result } from "~/features/search/data/model";
 import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
+import { useAnimatedSize } from "~/ui/motion";
 
 interface Options {
   open: boolean;
@@ -12,8 +13,11 @@ interface Options {
 }
 
 export function Options({ open, items, active, setActive, label, term }: Options) {
+  const shown = items.map(({ href }) => href).join(" ");
+  const menu = useAnimatedSize<HTMLDivElement>(open ? `${shown}|${label}` : undefined);
+
   return (
-    <div className="search-menu" inert={!open}>
+    <div className="search-menu" inert={!open} ref={menu}>
       <p role="status">{label}</p>
       <div role="listbox" id="search-list" aria-label="Sugestões de busca">
         {items.map((item, i) => (

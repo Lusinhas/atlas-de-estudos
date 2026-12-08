@@ -123,9 +123,11 @@ function Commands({ dirty, pending, draft, reset }: CommandsProps) {
   return (
     <SettingsFooter note={note}>
       {dirty && (
-        <button type="button" className="button quiet" onClick={reset}>
-          Desfazer alterações
-        </button>
+        <span className="arrive">
+          <button type="button" className="button quiet" onClick={reset}>
+            Desfazer alterações
+          </button>
+        </span>
       )}
       <button
         type="submit"

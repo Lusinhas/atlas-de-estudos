@@ -11,7 +11,9 @@
   box-shadow: var(--depth-rest);
   transition:
     opacity var(--duration-base) var(--ease-out),
-    translate var(--duration-base) var(--ease-snap);
+    translate var(--duration-base) var(--ease-snap),
+    background-color var(--duration-base) var(--ease-out),
+    border-color var(--duration-base) var(--ease-out);
 }
 
 @starting-style {

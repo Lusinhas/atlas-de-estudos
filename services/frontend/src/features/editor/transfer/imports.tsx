@@ -68,7 +68,9 @@ export function Imports({ token }: { token: string }) {
             disabled={!files.length}
           >
             <Icon name="upload" size={16} />
-            {began && !done ? "Continuar importação" : "Importar acervo"}
+            <span key={began && !done ? "resume" : "start"} className="arrive">
+              {began && !done ? "Continuar importação" : "Importar acervo"}
+            </span>
           </button>
         </div>
         {began && (

@@ -19,7 +19,9 @@ export function SyncSummary() {
   return (
     <span className="nb-sync-state" data-attention={shown.attention || undefined}>
       <Icon name={shown.icon} size={16} />
-      <span>{shown.label}</span>
+      <span key={shown.label} className="arrive">
+        {shown.label}
+      </span>
     </span>
   );
 }

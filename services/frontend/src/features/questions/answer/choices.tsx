@@ -120,7 +120,7 @@ function Selection({ selected }: { selected: string[] }) {
       <b>Sua seleção</b>
       <output aria-label="Sua seleção">
         {selected.length > 1 && `${selected.join(" + ")} = `}
-        <strong>
+        <strong key={selected.join("+")} className="arrive">
           {selected.length ? String(sum(selected)).padStart(2, "0") : "0"}
         </strong>
       </output>

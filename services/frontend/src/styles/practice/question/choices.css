@@ -70,6 +70,7 @@
     background-color var(--tint-time) var(--ease-out),
     border-color var(--tint-time) var(--ease-out),
     color var(--tint-time) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-snap),
     scale var(--duration-base) var(--ease-snap);
 }
 

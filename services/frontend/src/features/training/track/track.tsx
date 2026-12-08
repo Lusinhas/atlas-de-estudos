@@ -76,7 +76,7 @@ function Head({ track, stages, stage, done, path, member }: HeadProps) {
         <p>{introduction(track)}</p>
         <Data items={facts} />
         {member && (
-          <div className="st-cover-progress">
+          <div className="st-cover-progress arrive">
             <Meter label="Seu progresso" value={done.size} max={total} />
             <span>
               <b>{done.size}</b> de {total} {total === 1 ? "atividade" : "atividades"}

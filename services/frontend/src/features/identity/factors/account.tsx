@@ -58,7 +58,11 @@ export function AccountFactors({ methods, onChange }: FactorsProps) {
 
 function State({ enabled }: { enabled: boolean }) {
   return (
-    <span className="setting-value" data-tone={enabled ? "success" : undefined}>
+    <span
+      key={enabled ? "on" : "off"}
+      className="setting-value arrive"
+      data-tone={enabled ? "success" : undefined}
+    >
       <Icon name={enabled ? "success" : "dot"} size={16} />
       {enabled ? "Ativada" : "Desativada"}
     </span>

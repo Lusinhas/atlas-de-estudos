@@ -70,8 +70,19 @@
   height: 16px;
   color: var(--text-faint);
   fill: currentColor;
+  transition: rotate var(--duration-base) var(--ease-snap);
 }
 
 #swagger-ui .opblock-tag-section > .no-margin {
   padding: 0;
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-snap);
+}
+
+@starting-style {
+  #swagger-ui .opblock-tag-section > .no-margin {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--space-1));
+  }
 }

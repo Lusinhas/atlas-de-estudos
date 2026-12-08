@@ -54,7 +54,7 @@ function Status({ member, done, total, label, unit }: StatusProps) {
   return (
     <>
       {member && !!done && total > 0 && (
-        <span className="st-item-progress">
+        <span className="st-item-progress arrive">
           <span>
             <b>{done}</b>/{total} {total === 1 ? unit[0] : unit[1]}
           </span>
@@ -62,7 +62,9 @@ function Status({ member, done, total, label, unit }: StatusProps) {
         </span>
       )}
       <span className="button small st-item-cue" aria-hidden="true">
-        {cue}
+        <span key={cue} className="arrive">
+          {cue}
+        </span>
         <Icon name="arrow" size={16} />
       </span>
     </>

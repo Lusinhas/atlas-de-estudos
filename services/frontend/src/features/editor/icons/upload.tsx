@@ -78,7 +78,9 @@ export function Upload({ token, preview, saved, accept }: UploadProps) {
         onClick={submit}
       >
         <Icon name="externalFile" size={16} />
-        {upload.busy ? "Enviando imagem…" : "Enviar imagem"}
+        <span key={upload.busy ? "busy" : "idle"} className="arrive">
+          {upload.busy ? "Enviando imagem…" : "Enviar imagem"}
+        </span>
       </button>
     </div>
   );

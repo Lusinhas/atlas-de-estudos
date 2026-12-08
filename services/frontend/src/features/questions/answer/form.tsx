@@ -102,10 +102,12 @@ function Actions({
         aria-disabled={attempt.saving}
         aria-describedby={blocked ? "resposta-pendente" : undefined}
       >
-        {label}
+        <span key={label} className="arrive">
+          {label}
+        </span>
       </button>
       {blocked && (
-        <p id="resposta-pendente" className="pr-answer-hint">
+        <p id="resposta-pendente" className="pr-answer-hint arrive">
           {hint}
         </p>
       )}

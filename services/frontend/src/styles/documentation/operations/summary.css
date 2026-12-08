@@ -54,6 +54,16 @@
 
 #swagger-ui .opblock .opblock-body {
   background: var(--sunken);
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-snap);
+}
+
+@starting-style {
+  #swagger-ui .opblock .opblock-body {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--space-1));
+  }
 }
 
 #swagger-ui .opblock .opblock-summary-control {

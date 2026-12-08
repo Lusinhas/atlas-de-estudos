@@ -43,10 +43,12 @@ export function Practice({ attempt }: { attempt: Attempt }) {
         </button>
       )}
       {next && (
-        <a ref={found} className="button small" href={next}>
-          Resolver questão do mesmo assunto
-          <Icon name="arrow" size={16} />
-        </a>
+        <span className="arrive">
+          <a ref={found} className="button small" href={next}>
+            Resolver questão do mesmo assunto
+            <Icon name="arrow" size={16} />
+          </a>
+        </span>
       )}
       <button
         type="button"
