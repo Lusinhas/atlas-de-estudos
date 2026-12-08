@@ -28,7 +28,6 @@ export const routes = {
   caderno: "/caderno",
   revisao: "/caderno/revisao",
   leituras: "/caderno/sem-rede",
-  aparelhos: "/sincronizar",
   equipe: "/admin",
   busca: "/busca?busca=raz%C3%A3o",
   historica: "/busca?busca=história",

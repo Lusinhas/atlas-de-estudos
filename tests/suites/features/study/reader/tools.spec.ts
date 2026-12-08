@@ -1,7 +1,7 @@
 import { expect, type Locator, type Page } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 import { enrol } from "~/features/study/support/student";
-import { resolved } from "~/features/study/support/tokens";
+import { resolved } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 
 test("o leitor mantém a resolução, as seções da trilha e as anotações da conta", async ({

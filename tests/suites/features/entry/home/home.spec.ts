@@ -1,7 +1,6 @@
 import { expect, type Locator, test } from "@playwright/test";
 
 import { fixture } from "~/platform/hosting";
-import { entry } from "./entry";
 
 test.describe("instalação de acesso protegido", () => {
   let site: Awaited<ReturnType<typeof fixture>>;
@@ -48,20 +47,6 @@ test.describe("instalação de acesso protegido", () => {
       expect(!html.includes(title) && !dom.includes(title)).toBe(true);
     }
     expect(requests.filter((path) => path !== "/api/student/session")).toEqual([]);
-
-    const login = await entry(page);
-    await login.click();
-    await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
-    await page.getByRole("dialog").getByRole("button", { name: "Fechar" }).click();
-    await expect(page).toHaveURL(`${site.origin}/`);
-    const preview = page
-      .getByRole("link", { name: /^Aulas/ })
-      .filter({ has: page.locator(".band-object") });
-    await preview.click();
-    await expect(
-      page.getByRole("button", { name: "Entrar", exact: true }),
-    ).toBeVisible();
-    expect(new URL(page.url()).searchParams.get("next")).toBe("/aulas");
   });
 
   test("o login anuncia cada recusa no topo sem deslocar o botão Entrar", async ({

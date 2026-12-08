@@ -14,3 +14,7 @@ export async function resolved(page: Page, property: string, value: string) {
     [property, value],
   );
 }
+
+export function token(page: Page, name: string, property = "color") {
+  return resolved(page, property, `var(${name})`);
+}

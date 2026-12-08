@@ -52,9 +52,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [relation.spec.ts](../../tests/suites/features/entry/editor/relation.spec.ts) — Confere que, com mais de cem provas, o campo **Prova vinculada** busca no servidor uma prova fora da primeira página e grava o identificador dela.
         - [transfer.spec.ts](../../tests/suites/features/entry/editor/transfer.spec.ts) — Confere a área de importação vazia com os formatos e **Escolher arquivo**, o destaque e **Solte para enviar** enquanto um arquivo passa por cima, o nome, o tamanho e **Trocar arquivo** depois da escolha, com **Importar acervo** liberado, e o mesmo recuo dos dois lados em **Preparar exportação**.
       - **home/**
-        - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público, abre e fecha a janela de entrada e segue o caminho protegido de entrada. Confere também que os caminhos formam uma só lista na caixa, sem buraco, em várias larguras, que a linha responde ao ponteiro e que os links das perguntas frequentes não quebram no meio do nome.
+        - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público sem dados do acervo; a janela de entrada e o destino dos caminhos ficam em `access/landing.spec.ts`. Confere também que os caminhos formam uma só lista na caixa, sem buraco, em várias larguras, que a linha responde ao ponteiro e que os links das perguntas frequentes não quebram no meio do nome.
         - [motion.spec.ts](../../tests/suites/features/entry/home/motion.spec.ts) — Confere a entrada da apresentação em uma duração de página sem deslocar o conteúdo, o download do renderizador só quando uma cena aparece, a apresentação e as cenas paradas com movimento reduzido, as caixas vazias e do mesmo tamanho sem WebGL e o botão **Pausar animações** do painel de aparência, que para as cenas e continua valendo depois de recarregar.
-        - [entry.ts](../../tests/suites/features/entry/home/entry.ts) — Encontra o atalho **Entrar** na barra superior ou, nas telas estreitas, na gaveta do menu.
       - **links/**
         - [links.spec.ts](../../tests/suites/features/entry/links/links.spec.ts) — Compara os efeitos de ponteiro e pressão dos atalhos da capa e do botão Entrar com o botão Conhecer o Atlas. Exercita navegação e envio do formulário por teclado ou toque.
       - **staff/**
@@ -90,7 +89,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
             - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/computador/caderno.png) — Registra o atalho do caderno no computador.
       - **frame/**
         - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas: as ilustrações do próprio Atlas, as licenças das fontes e dos ícones e **Ver todas as licenças**, que abre `/licenses.txt`, sem a antiga ficha `/art/credits.txt`.
-        - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, ícone do curso do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura, a marca com alvo de 44 px no celular e o título da página que ocupa a coluna antes de quebrar a linha, no cabeçalho comum e no da aula.
+        - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura, a marca com alvo de 44 px no celular e o título da página que ocupa a coluna antes de quebrar a linha, no cabeçalho comum e no da aula.
         - [settings.spec.ts](../../tests/suites/features/navigation/frame/settings.spec.ts) — Com a sessão editorial, confere que a busca do menu de configurações tem 40 px no computador e 44 px com toque, começa na coluna dos rótulos dos grupos com o mesmo recuo nos dois lados, não tem borda em repouso e põe o texto na coluna dos nomes, e que todas as linhas têm a mesma marca de seleção, sem nome cortado, inclusive **Importar e exportar**.
       - **motion/**
         - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza só na página de origem, não se repete na chegada e muda sem deslizar com movimento reduzido.
@@ -116,7 +115,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [reader.spec.ts](../../tests/suites/features/notebook/offline/reader.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão, o espaço do aviso no leitor e a janela e a resolução dos exemplos de um conjunto salvo.
         - [shelf.ts](../../tests/suites/features/notebook/offline/shelf.ts) — Monta os pacotes da aula e do visitante, grava a biblioteca, prepara o leitor pelo Service Worker e lê o leitor guardado, os rastros sem rede e os registros de uma conta.
       - **records/**
-        - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta, marca o trecho encontrado e remove com confirmação.
+        - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta e marca o trecho encontrado; a remoção com confirmação fica em `dialog.spec.ts`.
         - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o campo sem pautas e o desdobrar da anotação nova.
         - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção pela saída animada, com o foco no título dos registros. Um `MutationObserver` instalado antes da confirmação registra o fechamento confirmado da janela e a saída da linha, que são breves, sem depender de quando a verificação acontece.
         - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente, já com o esqueleto sobreposto estilizado e as fontes carregadas, tem a altura do estado vazio e que os estados vazios padrão do caderno de erros e da revisão separam título e texto pelo espaço da grade.
@@ -156,7 +155,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [tabs.spec.ts](../../tests/suites/features/practice/writing/tabs.spec.ts) — Confere que a aba aberta da oficina usa a marca `--nav-current` e o texto `--text`, pelas cores computadas e pela cor predominante da captura, com e sem movimento.
         - [workshop.spec.ts](../../tests/suites/features/practice/writing/workshop.spec.ts) — Indica a seção aberta, registra o rascunho da atividade e o salvamento automático com a hora para um estudante conectado, alterna **Proposta | Rascunho** no celular, confere as abas inteiras em 320 px e a moldura do repertório e da atividade inexistente.
     - **rendering/**
-      - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.
+      - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página, com a ilustração do curso visível na capa do curso.
       - [routes.ts](../../tests/suites/features/rendering/routes.ts) — Reúne os endereços exercitados com o acervo temporário.
       - [page.ts](../../tests/suites/features/rendering/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação e espera sumirem os textos de carregamento, inclusive o do progresso do leitor.
       - [viewport.ts](../../tests/suites/features/rendering/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
@@ -207,7 +206,6 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [lessons.ts](../../tests/suites/features/study/support/lessons.ts) — Guarda os endereços das jornadas do treino surpresa e publica a aula seguinte de matemática e uma aula de outro curso com a categoria dele.
         - [student.ts](../../tests/suites/features/study/support/student.ts) — Cria um estudante com sessão completa no D1 e grava o cookie da sessão no navegador, para as jornadas que usam o caderno.
         - [surprise.ts](../../tests/suites/features/study/support/surprise.ts) — Conclui a leitura com **Concluir aula** ou **Concluir sem verificar**, avança entre aulas, responde às questões, registra os pedidos de sorteio e espera os bloqueios do treino surpresa.
-        - [tokens.ts](../../tests/suites/features/study/support/tokens.ts) — Resolve tokens de CSS em valores calculados para comparar os estilos das jornadas de estudo.
       - **surprise/**
         - [challenge.spec.ts](../../tests/suites/features/study/surprise/challenge.spec.ts) — Responde ao treino surpresa como estudante conectado e confere o caminho até a aula, o foco pelo teclado, as cores do retorno de cada questão e a pausa depois da aprovação.
         - [draws.spec.ts](../../tests/suites/features/study/surprise/draws.spec.ts) — Sorteia o treino surpresa ao passar de uma aula concluída para a seguinte com `Referrer-Policy: no-referrer`, com e sem a Navigation API, e confirma que outra página no caminho ou a ida e a volta a uma aula de outro curso não fazem o sorteio.
@@ -230,6 +228,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [destination.test.ts](../../tests/suites/platform/alerts/destination.test.ts) — Verifica cadastro e reutilização do destino de alertas, tratamento de conflitos e proteção de credenciais nas mensagens de erro.
       - [index.ts](../../tests/suites/platform/alerts/index.ts) — Fornece os identificadores de conta e Workers usados nas consultas e destinos simulados dos testes de alertas.
       - [plan.test.ts](../../tests/suites/platform/alerts/plan.test.ts) — Confere o escopo das consultas agregadas por host e Worker e a rejeição de valores inválidos antes de formar o SQL.
+    - **browser/**
+
+      - [index.ts](../../tests/suites/platform/browser/index.ts) — Expõe a leitura de tokens de CSS compartilhada pelas jornadas.
+      - [tokens.ts](../../tests/suites/platform/browser/tokens.ts) — Resolve tokens de CSS em valores calculados, com `resolved` para qualquer propriedade e `token` para a cor de um token, usados no lugar das cópias locais de cada cenário.
     - **database/**
 
       - [schema.ts](../../tests/suites/platform/database/schema.ts) — Aplica os arquivos de migração em ordem pelo binding D1 da fixture e registra cada arquivo no mesmo lote.
@@ -254,8 +256,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [browser.ts](../../tests/suites/platform/hosting/browser.ts) — Inicia os Workers do Playwright, sinaliza prontidão depois de aplicar as migrações e preparar o acervo e encerra os serviços ao receber um sinal.
       - [http.ts](../../tests/suites/platform/hosting/http.ts) — Controla pela entrada e saída padrão a instância local solicitada pelos testes de contrato HTTP em Rust.
       - [index.ts](../../tests/suites/platform/hosting/index.ts) — Prepara o D1 temporário e o acervo dos testes e fecha a página do navegador antes de liberar os Workers e o disco.
-      - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida origens de loopback para suítes que gravam dados e define o sinal de prontidão aguardado pelo Playwright.
-      - [site.ts](../../tests/suites/platform/hosting/site.ts) — Prepara e encerra o site isolado de cada teste com o catálogo e a política de acesso escolhidos pela jornada.
+      - [local.ts](../../tests/suites/platform/hosting/local.ts) — Valida origens de loopback para suítes que gravam dados, troca a origem por `localhost` com `onLocalhost` e define o sinal de prontidão aguardado pelo Playwright.
+      - [site.ts](../../tests/suites/platform/hosting/site.ts) — Prepara e encerra o site isolado de cada teste com o catálogo, a política de acesso e a origem `localhost` escolhidos pela jornada.
     - **mail/**
       - [site.ts](../../tests/suites/platform/mail/site.ts) — Prepara e encerra a instância HTTPS de cada jornada de cadastro ou recuperação antes e depois das ações de navegador.
       - [index.ts](../../tests/suites/platform/mail/index.ts) — Liga o envio de e-mail à caixa de saída de uma instância local e aguarda as requisições HTTPS antes de encerrar os Workers.

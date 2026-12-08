@@ -1,6 +1,6 @@
 import { expect, type Locator } from "@playwright/test";
 import { enrol } from "~/features/study/support/student";
-import { resolved } from "~/features/study/support/tokens";
+import { resolved } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 
 test("a lista de etapas acompanha o progresso e só troca de etapa pelo link", async ({
