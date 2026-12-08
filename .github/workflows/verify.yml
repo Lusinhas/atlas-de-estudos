@@ -73,7 +73,7 @@ jobs:
       - uses: ./.github/actions/nextest
       - name: Compilar e arquivar as suítes nativas
         working-directory: services/backend
-        run: cargo nextest archive --locked --archive-file "$RUNNER_TEMP/api.tar.zst"
+        run: cargo nextest archive --locked --lib --tests --test http --archive-file "$RUNNER_TEMP/api.tar.zst"
       - name: Executar os testes de documentação
         working-directory: services/backend
         run: cargo test --locked --doc

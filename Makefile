@@ -12,6 +12,7 @@ SIMULATION := $(strip $(foreach flag,n q t,$(findstring $(flag),$(MAKE_MODES))))
 CARGO_JOBSERVER := $(if $(SIMULATION),,+)
 export STATE ?= $(CURDIR)/.atlas/state
 export PORT ?= 8787
+HTTP_THREADS ?= 2
 export WRANGLER_SEND_METRICS := false
 
 .PHONY: help install install-bun install-worker install-deny setup build build-frontend build-backend dev serve admin admin-plan migrate \
@@ -95,7 +96,7 @@ check-workflows: ## Validar os workflows do GitHub Actions com actionlint.
 
 test: build ## Compilar e rodar as suítes de backend, frontend e navegador.
 	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked
-	$(MAKE) PREBUILT=1 test-frontend test-operations test-recovery test-browser
+	$(MAKE) PREBUILT=1 test-http test-frontend test-operations test-recovery test-browser
 
 test-unit: test-frontend ## Testar domínio, migrações e componentes com Rust e Bun.
 	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --lib --test catalog --test database
@@ -111,7 +112,7 @@ test-recovery: ## Recuperar um acervo de teste em outro D1 e R2 locais.
 	cd tests && $(BUN) test ./suites/platform/recovery
 
 test-http: ## Testar os contratos HTTP contra os Workers compilados.
-	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --test http
+	$(CARGO_JOBSERVER)cd $(API) && cargo test --locked --test http -- --test-threads=$(HTTP_THREADS)
 
 test-browser: ## Percorrer os fluxos de desktop e celular no Chromium.
 	$(BUN) run --bun --cwd tests browser
@@ -126,7 +127,7 @@ audit: ## Consultar os avisos de segurança das dependências.
 	$(BUN) audit --cwd tests
 
 ifneq ($(PREBUILT),1)
-plan deploy test-recovery: build
+plan deploy test-recovery test-http: build
 endif
 
 probe-health: ## Medir a prontidão do D1 e do R2 pelo domínio do Atlas.
