@@ -33,3 +33,23 @@ export function options(item: Item): Answer[] {
       : value,
   );
 }
+
+export function grading(
+  letter: string,
+  answer?: string,
+  result?: Score["items"][number],
+) {
+  if (!result) {
+    return undefined;
+  }
+
+  if (result.answer?.toUpperCase() === letter.toUpperCase()) {
+    return "true";
+  }
+
+  return letter === answer ? String(result.correct) : undefined;
+}
+
+export function padded(value: number) {
+  return String(value).padStart(2, "0");
+}

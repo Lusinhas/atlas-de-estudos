@@ -5,13 +5,12 @@
 }
 
 .st-row,
-.st-group,
 .st-foot {
   display: grid;
-  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  grid-template-columns: var(--index, 1.25rem) minmax(0, 1fr) auto;
   align-items: center;
-  gap: var(--space-4);
-  padding: var(--space-2) var(--space-5);
+  column-gap: var(--space-3);
+  padding: var(--space-2) var(--pad-box);
 }
 
 .st-foot {
@@ -24,9 +23,12 @@
 }
 
 .st-rows + *,
-.st-group + *,
 .st-rows > li + li {
   border-top: 1px solid var(--line);
+}
+
+.st-rows:empty + * {
+  border-top: 0;
 }
 
 .st-set + .st-set,
@@ -35,42 +37,55 @@
 }
 
 .st-row {
-  min-height: 52px;
+  min-height: 56px;
   color: var(--text);
   text-decoration: none;
-  transition:
-    background-color var(--duration-quick) var(--ease-out),
-    color var(--duration-quick) var(--ease-out);
-}
-
-.st-row .st-led {
-  color: inherit;
-  box-shadow: none;
+  transition: background-color var(--tint-time) var(--ease-out);
 }
 
 .st-row:hover {
-  background: var(--select);
-  color: var(--select-ink);
-}
-
-.st-row:hover .st-index,
-.st-row:hover .st-text > small,
-.st-row:hover .st-facts,
-.st-row:hover .st-cue {
-  color: var(--select-ink-soft);
+  background: var(--overlay);
 }
 
 .st-row:active {
-  background: var(--blue-100);
+  background: var(--line);
+}
+
+.st-row[aria-current] {
+  background: var(--nav-current);
 }
 
 .st-row:focus-visible {
   outline-offset: -3px;
 }
 
-.st-row[data-done]:not(:hover) > .st-index,
-.st-row[data-done]:not(:hover) .st-facts {
+.st-row > .st-index {
+  justify-self: end;
+}
+
+.st-row[data-done] > .st-index {
   color: var(--success);
+}
+
+.st-row > .st-line {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+}
+
+.st-row .st-text {
+  flex: 1 1 auto;
+}
+
+.st-row .st-text > strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-row > .st-line > .meta {
+  flex: none;
 }
 
 .st-row[data-action] strong {
@@ -78,16 +93,57 @@
 }
 
 .st-row[data-action]:hover strong {
-  color: inherit;
+  color: var(--link-hover);
+}
+
+.st-time {
+  color: var(--text-soft);
+  white-space: nowrap;
+}
+
+.st-time > .icon {
+  color: var(--text-faint);
+}
+
+.st-course-tag {
+  max-width: 16rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.st-course-tag > .emblem {
+  flex: none;
+  margin-inline-start: calc(-1 * var(--space-1));
+  border: 0;
+  background: none;
+}
+
+.st-chevron {
+  display: grid;
+  place-items: center;
+  width: 16px;
+  color: var(--text-faint);
+}
+
+.st-chevron > .icon {
+  transition:
+    translate var(--duration-quick) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.st-row:hover .st-chevron > .icon {
+  color: var(--text);
+  translate: 3px 0;
 }
 
 @media (max-width: 720px) {
-  .st-row,
-  .st-group,
-  .st-foot {
-    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
-    gap: var(--space-3);
-    padding-inline: var(--space-4);
+  .st-row .st-done-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 

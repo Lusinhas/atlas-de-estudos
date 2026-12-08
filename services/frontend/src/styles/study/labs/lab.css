@@ -36,8 +36,8 @@
   font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
   overflow-wrap: anywhere;
   transition:
-    color var(--duration-quick) var(--ease-out),
-    background-color var(--duration-quick) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
 }
 
 .st-polynomial-terms button[aria-pressed] {
@@ -52,7 +52,8 @@
 }
 
 :is(.st-lab-choices, .st-polynomial-terms) button[aria-pressed="true"] {
-  border-color: var(--select);
-  background: var(--select);
-  color: var(--select-ink);
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
 }

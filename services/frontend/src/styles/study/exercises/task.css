@@ -1,30 +1,7 @@
-.st-exercise {
+.st-exercise > .sheet-body {
   color: var(--text-read);
   font-size: var(--reader-font);
   line-height: var(--leading-read);
-}
-
-.st-exercise .st-head h2 {
-  flex-wrap: wrap;
-  row-gap: var(--space-1);
-}
-
-.st-exercise .st-head h2 > .st-label {
-  display: inline-flex;
-  align-items: center;
-  flex: 1 0 100%;
-  gap: var(--space-2);
-  color: var(--area);
-}
-
-.st-exercise[data-advanced] .st-head h2 > .st-label {
-  color: var(--warning);
-}
-
-.st-exercise-body {
-  display: grid;
-  gap: var(--space-4);
-  padding: var(--space-5);
 }
 
 .st-task-intro {
@@ -41,8 +18,10 @@
 }
 
 .st-task-lead {
-  padding-inline-start: var(--space-4);
-  border-inline-start: 3px solid var(--area);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
 }
 
 .st-task-question {
@@ -51,18 +30,6 @@
   font-weight: var(--weight-strong);
 }
 
-.st-exercise-body > .st-summary {
-  margin: var(--space-1) calc(-1 * var(--space-5)) calc(-1 * var(--space-5));
-  border-top: 1px solid var(--line);
-}
-
-@media (max-width: 720px) {
-  .st-exercise-body {
-    padding: var(--space-4);
-  }
-
-  .st-exercise-body > .st-summary {
-    margin-inline: calc(-1 * var(--space-4));
-    margin-bottom: calc(-1 * var(--space-4));
-  }
+.st-review {
+  justify-self: start;
 }

@@ -1,0 +1,57 @@
+.st-item-status {
+  display: flex;
+  align-self: center;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  min-width: 8rem;
+  padding-left: var(--space-6);
+  border-left: 1px solid var(--line);
+}
+
+.st-item-progress {
+  display: grid;
+  gap: var(--space-1);
+  width: 7rem;
+  color: var(--text-soft);
+  font: var(--size-small) / 1.2 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+.st-item-progress b {
+  color: var(--text);
+}
+
+.st-item-cue > .icon {
+  transition: translate var(--duration-quick) var(--ease-out);
+}
+
+.st-item:hover .st-item-cue,
+.st-card:hover .st-item-cue {
+  border-color: var(--control-line);
+  background: var(--raised);
+}
+
+.st-item:hover .st-item-cue > .icon,
+.st-card:hover .st-item-cue > .icon {
+  translate: 3px 0;
+}
+
+@media (max-width: 720px) {
+  .st-item-status {
+    justify-content: space-between;
+    min-width: 0;
+    padding: var(--space-3) 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .st-item > .st-item-status {
+    grid-column: 2;
+  }
+
+  .st-item-progress {
+    text-align: start;
+  }
+}

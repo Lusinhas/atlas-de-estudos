@@ -669,98 +669,120 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/reading/actions/](../../services/frontend/src/features/reading/actions/)**
 
-- [application.tsx](../../services/frontend/src/features/reading/actions/application.tsx) — Apresenta num painel a questão de prova vinculada ao fim dos exercícios, com a origem e a linha que leva à resolução.
-- [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta a verificação e as atividades de prática da aula em janelas com enunciado, resposta e raciocínio.
-- [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe os exercícios do leitor e o acompanhamento do progresso.
-- [progress.ts](../../services/frontend/src/features/reading/actions/progress.ts) — Carrega o progresso da aula no aparelho e coordena as atualizações de conclusão.
+- [application.tsx](../../services/frontend/src/features/reading/actions/application.tsx) — Apresenta a questão de prova vinculada ao fim dos exercícios numa caixa com o enunciado resumido, banca, ano, fase e número como dados rotulados e **Resolver questão** no rodapé.
+- [exercises.tsx](../../services/frontend/src/features/reading/actions/exercises.tsx) — Apresenta a verificação e cada atividade de prática numa caixa com o enunciado, o campo de resposta e o raciocínio num painel expansível no fim da caixa.
+- [index.ts](../../services/frontend/src/features/reading/actions/index.ts) — Expõe os exercícios do leitor.
 - [prompts.ts](../../services/frontend/src/features/reading/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.
+
+**[features/reading/boxes/](../../services/frontend/src/features/reading/boxes/)**
+
+- [box.tsx](../../services/frontend/src/features/reading/boxes/box.tsx) — Monta a caixa de conteúdo do leitor sobre `.sheet`, com o cabeçalho numerado ou com ícone, as ações à direita, a linha secundária, o corpo e o rodapé de ações.
+- [index.ts](../../services/frontend/src/features/reading/boxes/index.ts) — Expõe a caixa do leitor e a numeração das caixas de cada modo.
+- [numbers.ts](../../services/frontend/src/features/reading/boxes/numbers.ts) — Numera as caixas de primeiro nível do modo quando há duas ou mais e entrega o número de cada caixa pelo contexto que o sumário também usa.
 
 **[features/reading/completion/](../../services/frontend/src/features/reading/completion/)**
 
-- [button.tsx](../../services/frontend/src/features/reading/completion/button.tsx) — Confere a gravação local e anima a mudança de largura, cor e rótulo do botão de conclusão da aula ou estratégia.
-- [closing.tsx](../../services/frontend/src/features/reading/completion/closing.tsx) — Reúne no fim da aula as fontes, as anotações e a faixa `#concluir` com a conclusão e os atalhos para a aula anterior e a próxima.
-- [index.ts](../../services/frontend/src/features/reading/completion/index.ts) — Expõe o botão de conclusão, o encerramento da aula, o painel de progresso e a âncora das fontes usada pelo sumário.
-- [sources.tsx](../../services/frontend/src/features/reading/completion/sources.tsx) — Organiza as citações e apresenta a bibliografia publicada com a aula no painel de fontes.
-- [status.tsx](../../services/frontend/src/features/reading/completion/status.tsx) — Mostra na coluna lateral o estado da leitura, da verificação e da aula rápida em linhas que levam a cada etapa e o acesso ao estudo sem rede.
+- [button.tsx](../../services/frontend/src/features/reading/completion/button.tsx) — Alterna a conclusão da aula ou estratégia entre o rótulo do momento (**Concluir aula**, **Concluir estratégia** ou **Concluir sem verificar**) e **Concluída** com a seleção em cinza suave, anima a largura e a troca dos rótulos e avisa quando a gravação falha.
+- [closing.tsx](../../services/frontend/src/features/reading/completion/closing.tsx) — Monta as fontes, a caixa **Minhas anotações** e o bloco **Ao terminar**, com o resumo da leitura e da verificação e um rodapé com a conclusão (ou **Entrar** para o visitante) e um único próximo passo em destaque.
+- [next.ts](../../services/frontend/src/features/reading/completion/next.ts) — Escolhe o próximo passo do fim da aula (verificação fora dos exercícios, **Próxima aula: <título>**, treino da etapa ou curso), o rótulo da conclusão e se a verificação continua pendente.
+- [index.ts](../../services/frontend/src/features/reading/completion/index.ts) — Expõe o botão de conclusão, o bloco **Ao terminar**, o próximo passo, o rótulo da conclusão e a âncora das fontes usada pelo sumário.
+- [sources.tsx](../../services/frontend/src/features/reading/completion/sources.tsx) — Organiza as citações com o leitor de fontes compartilhado e apresenta a bibliografia publicada com a aula na caixa **Fontes da aula**.
 
 **[features/reading/circuit/](../../services/frontend/src/features/reading/circuit/)**
 
 - [diagram.tsx](../../services/frontend/src/features/reading/circuit/diagram.tsx) — Desenha o circuito correspondente às escolhas feitas no laboratório da aula.
 - [index.ts](../../services/frontend/src/features/reading/circuit/index.ts) — Expõe o laboratório de circuitos que o leitor pode incorporar à aula.
-- [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Apresenta o laboratório de circuitos com a situação inicial, o diagrama, a previsão e o teste e troca o circuito na rodada seguinte.
+- [lab.tsx](../../services/frontend/src/features/reading/circuit/lab.tsx) — Apresenta o laboratório de circuitos numa caixa com a situação inicial, o diagrama, a previsão e o teste e troca o circuito na rodada seguinte.
 - [meter.tsx](../../services/frontend/src/features/reading/circuit/meter.tsx) — Oferece os controles de tensão e resistência e a tabela com as medidas inicial e proposta, que rola dentro da janela quando falta largura.
 - [review.tsx](../../services/frontend/src/features/reading/circuit/review.tsx) — Conduz a comparação depois do teste com os controles, o raciocínio do estudante, a conclusão e o aviso de falha ao gravar.
 
 **[features/reading/content/](../../services/frontend/src/features/reading/content/)**
 
 - [chapters.ts](../../services/frontend/src/features/reading/content/chapters.ts) — Define o capítulo da aula e particiona os blocos em teoria, exemplos e exercícios, descartando fontes, citações e legendas repetidas.
-- [examples.tsx](../../services/frontend/src/features/reading/content/examples.tsx) — Organiza a seção de exemplos resolvidos a partir do material publicado.
+- [examples.tsx](../../services/frontend/src/features/reading/content/examples.tsx) — Organiza o modo Exemplos com a caixa do exemplo adaptado, que traz a origem no cabeçalho e **Sortear outro exemplo**, o exemplo guiado, o estudo guiado e os exemplos autorais.
 - [index.ts](../../services/frontend/src/features/reading/content/index.ts) — Expõe a divisão em capítulos e a seção de exemplos resolvidos.
 - [lanes.ts](../../services/frontend/src/features/reading/content/lanes.ts) — Classifica cada título em teoria, exemplos ou exercícios e reconhece a pergunta que abre uma prática e o enunciado da resolução comentada.
 - [sorter.ts](../../services/frontend/src/features/reading/content/sorter.ts) — Mantém as faixas de capítulos enquanto percorre a aula, agrupa as atividades editoriais e os exemplos destacados e abre capítulos e práticas.
 
 **[features/reading/contents/](../../services/frontend/src/features/reading/contents/)**
 
-- [entries.ts](../../services/frontend/src/features/reading/contents/entries.ts) — Seleciona os links de cada modo, inclui os exercícios da aula e acrescenta as fontes ao final.
-- [examples.ts](../../services/frontend/src/features/reading/contents/examples.ts) — Ordena os exemplos adaptados, guiados e resolvidos no sumário.
-- [index.tsx](../../services/frontend/src/features/reading/contents/index.tsx) — Exibe o botão e o menu do sumário e o painel lateral **Nesta aula**, ou **Nesta estratégia** nas estratégias de prova, com os destinos da página.
-- [position.ts](../../services/frontend/src/features/reading/contents/position.ts) — Acompanha o botão ao abrir, rolar e redimensionar o menu em navegadores sem posicionamento por âncora CSS.
-- [theory.ts](../../services/frontend/src/features/reading/contents/theory.ts) — Organiza os títulos, as representações e os complementos da teoria.
+- [entries.ts](../../services/frontend/src/features/reading/contents/entries.ts) — Lista as caixas de cada modo com a profundidade usada pela numeração, inclui as fontes ao final e não lista nada na Aula rápida.
+- [index.tsx](../../services/frontend/src/features/reading/contents/index.tsx) — Exibe a caixa **Nesta aula**, ou **Nesta estratégia**, na coluna lateral e o painel recolhível **Sumário** do celular, ambos com o progresso das seções lidas e as partes seguintes.
+- [list.tsx](../../services/frontend/src/features/reading/contents/list.tsx) — Lista as caixas do modo com a marca de lida ou em leitura, o número, o título, o tempo estimado e a seção em leitura destacada em cinza suave, e as partes seguintes (exemplos, verificação e Aula rápida, com o estado), que trocam o modo sem recarregar.
+- [spy.ts](../../services/frontend/src/features/reading/contents/spy.ts) — Acompanha a rolagem e o redimensionamento para indicar a seção em leitura e as seções já passadas, que continuam lidas na visita e ficam todas lidas quando a leitura está concluída.
+- [theory.ts](../../services/frontend/src/features/reading/contents/theory.ts) — Separa os títulos de cada página da teoria em caixas e subseções, acrescenta as representações e os complementos da aula e distribui o tempo de leitura informado entre as seções pelo número de palavras.
 
 **[features/reading/diagnostic/](../../services/frontend/src/features/reading/diagnostic/)**
 
 - [index.ts](../../services/frontend/src/features/reading/diagnostic/index.ts) — Expõe o diagnóstico que antecede o estudo de juros compostos.
-- [interest.tsx](../../services/frontend/src/features/reading/diagnostic/interest.tsx) — Apresenta o diagnóstico de juros compostos com a abertura, a questão da vez e a data de retorno.
+- [interest.tsx](../../services/frontend/src/features/reading/diagnostic/interest.tsx) — Apresenta o diagnóstico de juros compostos numa caixa com a abertura, a questão da vez e a data de retorno.
 - [items.ts](../../services/frontend/src/features/reading/diagnostic/items.ts) — Mantém o conjunto de perguntas e pistas usadas nesse diagnóstico.
-- [probe.ts](../../services/frontend/src/features/reading/diagnostic/probe.ts) — Conduz as etapas do diagnóstico, confere a resposta, mostra a pista e guarda no caderno o momento de revisão.
+- [probe.ts](../../services/frontend/src/features/reading/diagnostic/probe.ts) — Conduz as etapas do diagnóstico, confere a resposta, mostra a pista e, quando há sessão, guarda no caderno o momento de revisão.
 - [question.tsx](../../services/frontend/src/features/reading/diagnostic/question.tsx) — Mostra a questão do diagnóstico com as alternativas, a pista e as ações de conferir e de tentar outra questão.
 
 **[features/reading/examples/](../../services/frontend/src/features/reading/examples/)**
 
-- [card.tsx](../../services/frontend/src/features/reading/examples/card.tsx) — Exibe a citação da questão de origem como primeira linha, que só vira link quando há questão no banco ou PDF da prova, o texto de apoio e o ponto de partida com fio lateral, o enunciado e a resolução na última linha.
+- [card.tsx](../../services/frontend/src/features/reading/examples/card.tsx) — Apresenta o corpo do exemplo adaptado (apoio, enunciado, **Ponto de partida** numa caixa neutra e resolução) e a linha de origem **Baseado em <banca e ano> · Questão <número>**, com **Ver questão original** ou **Ver prova original** só quando existe destino.
 - [choices.ts](../../services/frontend/src/features/reading/examples/choices.ts) — Seleciona exemplos com enunciado e solução e organiza o estudo guiado e a aplicação da fórmula na posição editorial da aula.
-- [index.ts](../../services/frontend/src/features/reading/examples/index.ts) — Expõe o cartão de exemplo, a abertura do exemplo guiado, os exemplos autorais e a seleção dos exemplos válidos da aula.
-- [opening.tsx](../../services/frontend/src/features/reading/examples/opening.tsx) — Abre o exemplo guiado com a cena, a definição em duas colunas e os passos da situação.
-- [worked.tsx](../../services/frontend/src/features/reading/examples/worked.tsx) — Exibe os exemplos autorais da aula, associa o título às tabelas que repetem a mesma legenda e apresenta passos, respostas e perguntas.
+- [index.ts](../../services/frontend/src/features/reading/examples/index.ts) — Expõe o cartão de exemplo, a linha de origem, a abertura do exemplo guiado, os exemplos autorais e a seleção dos exemplos válidos da aula.
+- [opening.tsx](../../services/frontend/src/features/reading/examples/opening.tsx) — Abre o exemplo guiado numa caixa com a cena, a definição em duas colunas e os passos da situação.
+- [worked.tsx](../../services/frontend/src/features/reading/examples/worked.tsx) — Exibe cada exemplo autoral numa caixa, associa o título às tabelas que repetem a mesma legenda e apresenta passos, respostas e perguntas.
 
 **[features/reading/experiment/](../../services/frontend/src/features/reading/experiment/)**
 
-- [circuits.ts](../../services/frontend/src/features/reading/experiment/circuits.ts) — Define os circuitos do laboratório, calcula a corrente e grava cada experiência no caderno local.
+- [circuits.ts](../../services/frontend/src/features/reading/experiment/circuits.ts) — Define os circuitos do laboratório, calcula a corrente e, quando há sessão, grava cada experiência no caderno.
 - [index.ts](../../services/frontend/src/features/reading/experiment/index.ts) — Expõe os circuitos, o cálculo da corrente e o estado do laboratório de circuitos.
 - [trial.ts](../../services/frontend/src/features/reading/experiment/trial.ts) — Mantém a previsão, o teste, as medidas, o raciocínio e a comparação de cada rodada do laboratório e devolve o foco ao corpo da janela.
 
 **[features/reading/layout/](../../services/frontend/src/features/reading/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Compõe o caminho da página, terminado no título da aula ou estratégia, e a abertura com módulo, título, etapa e os dados de formato e duração.
-- [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe o cabeçalho do leitor e as abas de modo.
-- [tabs.tsx](../../services/frontend/src/features/reading/layout/tabs.tsx) — Constrói a barra de abas da aula com o sumário e o tamanho do texto e guarda essa preferência no aparelho.
+- [header.tsx](../../services/frontend/src/features/reading/layout/header.tsx) — Monta a caixa de abertura da aula com o rótulo da unidade quando ele acrescenta informação, o título, o subtítulo, a etapa, o tempo de leitura e a posição como dados rotulados, as ferramentas e a sequência de modos.
+- [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe a abertura do leitor, as ferramentas de leitura e a preferência de tamanho do texto.
+- [sizes.tsx](../../services/frontend/src/features/reading/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
+- [tip.tsx](../../services/frontend/src/features/reading/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
+- [tools.tsx](../../services/frontend/src/features/reading/layout/tools.tsx) — Reúne no cabeçalho os botões separados **Tamanho do texto** e **Baixar para ler sem rede**.
+
+**[features/reading/margin/](../../services/frontend/src/features/reading/margin/)**
+
+- [cite.ts](../../services/frontend/src/features/reading/margin/cite.ts) — Separa autor, título e nota de uma fonte da aula e só aceita endereços externos com HTTP ou HTTPS.
+- [index.ts](../../services/frontend/src/features/reading/margin/index.ts) — Expõe o leitor de fontes e as notas de margem do leitor.
+- [notes.tsx](../../services/frontend/src/features/reading/margin/notes.tsx) — Agrupa as fontes pelo título da seção em que aparecem e as apresenta como notas de margem, ao lado do texto em colunas largas e logo abaixo dele nas estreitas.
 
 **[features/reading/materials/](../../services/frontend/src/features/reading/materials/)**
 
 - [asides.tsx](../../services/frontend/src/features/reading/materials/asides.tsx) — Apresenta os lembretes, as retomadas e as tabelas comparativas que ocupam a coluna de leitura.
 - [blocks.tsx](../../services/frontend/src/features/reading/materials/blocks.tsx) — Escolhe a apresentação de cada bloco de leitura, une parágrafo e tabela com legenda e identifica a repetição do guia de fórmulas.
-- [formulas.tsx](../../services/frontend/src/features/reading/materials/formulas.tsx) — Apresenta fórmulas e seus termos usando os componentes matemáticos do conteúdo rico.
-- [index.ts](../../services/frontend/src/features/reading/materials/index.ts) — Expõe os blocos de leitura, os painéis e as fórmulas.
-- [panel.tsx](../../services/frontend/src/features/reading/materials/panel.tsx) — Encapsula material suplementar num painel expansível cuja barra traz ícone, título e a seta de abertura.
+- [formulas.tsx](../../services/frontend/src/features/reading/materials/formulas.tsx) — Apresenta **Leia a relação** e **Fórmulas da aula** em caixas, com os termos e os símbolos usando os componentes matemáticos do conteúdo rico.
+- [index.ts](../../services/frontend/src/features/reading/materials/index.ts) — Expõe os blocos de leitura, o título compartilhado com as tabelas e as fórmulas.
 
 **[features/reading/modes/](../../services/frontend/src/features/reading/modes/)**
 
-- [index.tsx](../../services/frontend/src/features/reading/modes/index.tsx) — Renderiza os links de navegação dos modos e a camada visual que realça o texto sob o marcador.
-- [marker.ts](../../services/frontend/src/features/reading/modes/marker.ts) — Mede os quatro limites do modo selecionado após a navegação ou o redimensionamento da barra.
+- [follow.ts](../../services/frontend/src/features/reading/modes/follow.ts) — Intercepta o clique simples num link para trocar o modo sem recarregar a página e deixa passar cliques com modificadores.
+- [index.tsx](../../services/frontend/src/features/reading/modes/index.tsx) — Renderiza a sequência de modos da abertura: cada etapa com número ou estado (concluída ou bloqueada com o motivo), nome, linha de estado e conector, e a marca em cinza suave que desliza até o modo aberto.
+- [marker.ts](../../services/frontend/src/features/reading/modes/marker.ts) — Mede a etapa aberta depois da navegação ou do redimensionamento e posiciona a marca da sequência sem animar a primeira medição.
 - [options.ts](../../services/frontend/src/features/reading/modes/options.ts) — Define os modos da aula, seus nomes e os endereços de cada um.
+- [states.ts](../../services/frontend/src/features/reading/modes/states.ts) — Calcula o estado e a linha de cada etapa (leitura, exemplos, verificação e liberação da Aula rápida) e a explicação do bloqueio.
 
 **[features/reading/notes/](../../services/frontend/src/features/reading/notes/)**
 
-- [draft.ts](../../services/frontend/src/features/reading/notes/draft.ts) — Carrega e grava o rascunho da anotação ou da resposta no caderno local e informa o resultado.
-- [form.tsx](../../services/frontend/src/features/reading/notes/form.tsx) — Apresenta o campo de anotação da aula no painel expansível ou o campo de resposta do exercício.
+- [draft.ts](../../services/frontend/src/features/reading/notes/draft.ts) — Carrega e grava o rascunho da anotação ou da resposta no caderno da conta quando há sessão e informa o resultado.
+- [field.tsx](../../services/frontend/src/features/reading/notes/field.tsx) — Apresenta o campo da anotação ou da resposta com o aviso de falha e o botão de salvar com estado de espera.
+- [form.tsx](../../services/frontend/src/features/reading/notes/form.tsx) — Escolhe entre a caixa **Minhas anotações**, com o campo e o rodapé de ações, o campo de resposta do exercício e, para o visitante, o convite **Entre para anotar**.
 - [index.ts](../../services/frontend/src/features/reading/notes/index.ts) — Expõe o formulário de anotações do leitor.
 
 **[features/reading/pilots/](../../services/frontend/src/features/reading/pilots/)**
 
 - [fractions.tsx](../../services/frontend/src/features/reading/pilots/fractions.tsx) — Desenha as barras do modelo de frações e explica a equivalência entre elas.
-- [guided.tsx](../../services/frontend/src/features/reading/pilots/guided.tsx) — Conduz o estudo guiado por etapas selecionáveis, com a leitura anunciada a cada troca.
+- [guided.tsx](../../services/frontend/src/features/reading/pilots/guided.tsx) — Conduz o estudo guiado por etapas selecionáveis numa caixa, com a leitura anunciada a cada troca.
 - [index.ts](../../services/frontend/src/features/reading/pilots/index.ts) — Reúne os laboratórios de circuitos, juros, frações, estudo guiado e polinômios incorporáveis ao leitor.
 - [polynomial.tsx](../../services/frontend/src/features/reading/pilots/polynomial.tsx) — Calcula a divisão sintética e apresenta a manipulação dos coeficientes de um polinômio.
+
+**[features/reading/progress/](../../services/frontend/src/features/reading/progress/)**
+
+- [assessment.ts](../../services/frontend/src/features/reading/progress/assessment.ts) — Consulta a verificação da aula, distingue a aula sem verificação de uma falha da consulta, lê a aprovação guardada no caderno quando há sessão e grava a nova aprovação.
+- [index.ts](../../services/frontend/src/features/reading/progress/index.ts) — Expõe o estado de progresso do leitor.
+- [reading.ts](../../services/frontend/src/features/reading/progress/reading.ts) — Carrega a conclusão da leitura no caderno da conta quando há sessão, grava as mudanças e, para o visitante, marca a leitura só durante a visita.
+- [state.ts](../../services/frontend/src/features/reading/progress/state.ts) — Combina a leitura e a verificação no progresso do leitor e registra a leitura pendente ao passar na verificação, sem gravar nada para o visitante.
 
 **[features/reading/publication/](../../services/frontend/src/features/reading/publication/)**
 
@@ -770,42 +792,49 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [supplement.ts](../../services/frontend/src/features/reading/publication/supplement.ts) — Define exemplos, pares, material de estudo e o conjunto de dados de leitura.
 - [titles.ts](../../services/frontend/src/features/reading/publication/titles.ts) — Reúne os rótulos editoriais da prática de frações e os títulos próprios das atividades de outras aulas.
 
+**[features/reading/quick/](../../services/frontend/src/features/reading/quick/)**
+
+- [gate.tsx](../../services/frontend/src/features/reading/quick/gate.tsx) — Apresenta a caixa **Liberar a Aula rápida** com os marcos da leitura e da verificação e os links **Ler a aula** e **Fazer a verificação**, que trocam o modo sem recarregar.
+- [index.ts](../../services/frontend/src/features/reading/quick/index.ts) — Expõe a Aula rápida do leitor.
+- [lesson.tsx](../../services/frontend/src/features/reading/quick/lesson.tsx) — Mostra o resumo, os conceitos e as fórmulas da Aula rápida liberada ou, sem resumo publicado, o aviso com **Rever a teoria**.
+
 **[features/reading/screen/](../../services/frontend/src/features/reading/screen/)**
 
 - [index.ts](../../services/frontend/src/features/reading/screen/index.ts) — Expõe o componente da página de leitura de uma aula.
-- [lesson.tsx](../../services/frontend/src/features/reading/screen/lesson.tsx) — Escolhe o conteúdo do modo aberto: teoria com pilotos, exemplos, exercícios ou aula rápida.
-- [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém a seleção do modo de leitura sincronizada com o endereço e anima a chegada do conteúdo com os tokens de movimento.
-- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina abertura, abas, conteúdo do modo e encerramento na coluna principal e reúne o sumário, o progresso e a sequência na coluna lateral fixa.
-- [quick.tsx](../../services/frontend/src/features/reading/screen/quick.tsx) — Apresenta o resumo da aula ou um painel com os marcos da leitura e da verificação, cada um com seu estado e o link **Ler a aula** ou **Fazer a verificação**, que o estudante precisa concluir para liberá-lo.
+- [lesson.tsx](../../services/frontend/src/features/reading/screen/lesson.tsx) — Escolhe o conteúdo do modo aberto: teoria com pilotos, exemplos, exercícios ou Aula rápida.
+- [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém o modo de leitura sincronizado com o endereço, troca de modo sem recarregar, leva o foco ao primeiro controle do destino pedido e anima a chegada do conteúdo.
+- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina o caminho, a numeração das caixas, a contagem de exemplos, o tempo das seções, a coluna principal com a abertura e o conteúdo do modo e a coluna lateral fixa.
+- [parts.tsx](../../services/frontend/src/features/reading/screen/parts.tsx) — Monta a abertura com as ferramentas e a sequência de modos, o sumário recolhível do celular seguido do conteúdo do modo e do fim da aula e a coluna lateral com o sumário e a sequência.
 
 **[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
 
-- [index.ts](../../services/frontend/src/features/reading/sections/index.ts) — Expõe a teoria da aula, a divisão das páginas e a apresentação de uma metodologia dividida em etapas.
-- [method.tsx](../../services/frontend/src/features/reading/sections/method.tsx) — Renderiza a introdução e os passos do método com âncoras para a navegação entre capítulos.
+- [index.ts](../../services/frontend/src/features/reading/sections/index.ts) — Expõe a teoria da aula, a divisão das páginas e o tipo de cada página e a apresentação das páginas.
+- [method.tsx](../../services/frontend/src/features/reading/sections/method.tsx) — Renderiza o método numa caixa com a introdução e os passos numerados, com âncoras para a navegação entre capítulos.
 - [pages.ts](../../services/frontend/src/features/reading/sections/pages.ts) — Agrupa os capítulos em teoria, método e leitura complementar, na ordem usada pelo sumário.
-- [prose.tsx](../../services/frontend/src/features/reading/sections/prose.tsx) — Apresenta títulos, introduções, blocos editoriais e modelos dentro de cada página da aula.
-- [theory.tsx](../../services/frontend/src/features/reading/sections/theory.tsx) — Apresenta a explicação teórica, os capítulos selecionados e as janelas de conceitos da aula.
+- [prose.tsx](../../services/frontend/src/features/reading/sections/prose.tsx) — Apresenta cada página da teoria numa caixa com o número e o título da seção no cabeçalho, as subseções, os blocos editoriais, os modelos e as notas de margem; a abertura sem título fica numa caixa sem cabeçalho.
+- [theory.tsx](../../services/frontend/src/features/reading/sections/theory.tsx) — Apresenta as páginas da teoria, as fórmulas, **O assunto em detalhes** e **Conceitos da unidade** em caixas e reúne as fontes por seção para as notas de margem.
 
 **[features/reading/sequence/](../../services/frontend/src/features/reading/sequence/)**
 
 - [index.ts](../../services/frontend/src/features/reading/sequence/index.ts) — Expõe o painel da sequência de estudo usado na coluna lateral do leitor.
-- [panel.tsx](../../services/frontend/src/features/reading/sequence/panel.tsx) — Monta o painel da sequência com o nome da coleção e a posição no curso como dados separados na barra de título, a abertura ou a introdução da unidade, as leituras vizinhas e a linha de retorno ao curso.
-- [steps.tsx](../../services/frontend/src/features/reading/sequence/steps.tsx) — Renderiza a linha da sequência com ícone, rótulo e título e a seta só quando o destino avança.
-- [unit.tsx](../../services/frontend/src/features/reading/sequence/unit.tsx) — Mostra a introdução expansível da unidade com o texto de abertura e os links das aulas e resolve os endereços das aulas da unidade.
+- [panel.tsx](../../services/frontend/src/features/reading/sequence/panel.tsx) — Monta a caixa **Na sequência** com o curso ou a posição no cabeçalho, a abertura ou a introdução da unidade, a aula anterior, a próxima aula com descrição opcional e a linha neutra **Todas as aulas do curso**.
+- [steps.tsx](../../services/frontend/src/features/reading/sequence/steps.tsx) — Renderiza a linha da sequência com a mesma coluna de ícone, o rótulo, o título, a descrição de uma linha e a mesma seta em todas as linhas.
+- [unit.tsx](../../services/frontend/src/features/reading/sequence/unit.tsx) — Mostra a introdução expansível da unidade na mesma grade de ícone das linhas, com o texto de abertura e os links das aulas, e resolve os endereços das aulas da unidade.
 
 **[features/reading/solution/](../../services/frontend/src/features/reading/solution/)**
 
 - [answer.tsx](../../services/frontend/src/features/reading/solution/answer.tsx) — Apresenta respostas comentadas e relaciona cada classificação enumerada à respectiva explicação.
 - [index.ts](../../services/frontend/src/features/reading/solution/index.ts) — Expõe a faixa que revela a resolução, os passos dos exemplos e a resposta comentada.
-- [reveal.tsx](../../services/frontend/src/features/reading/solution/reveal.tsx) — Revela a resolução em um painel expansível com ícone opcional e rótulos de abrir e recolher.
-- [steps.tsx](../../services/frontend/src/features/reading/solution/steps.tsx) — Numera os passos da resolução de um exemplo, transforma igualdades em fórmulas e destaca a resposta.
+- [reveal.tsx](../../services/frontend/src/features/reading/solution/reveal.tsx) — Revela a resolução em um painel expansível com ícone opcional e troca os rótulos de abrir e recolher sem mudar a largura.
+- [steps.tsx](../../services/frontend/src/features/reading/solution/steps.tsx) — Numera os passos da resolução de um exemplo, transforma igualdades em fórmulas e põe a resposta final numa caixa própria.
 
 **[features/reading/verification/](../../services/frontend/src/features/reading/verification/)**
 
-- [assessment.tsx](../../services/frontend/src/features/reading/verification/assessment.tsx) — Compõe o painel de verificação com a barra de título, a linha que inicia ou refaz a prova, as questões e o retorno do resultado.
-- [controller.ts](../../services/frontend/src/features/reading/verification/controller.ts) — Carrega a verificação, envia as respostas e atualiza o estado observado pela tela.
-- [form.tsx](../../services/frontend/src/features/reading/verification/form.tsx) — Renderiza os itens de verificação e reúne as opções marcadas para a correção.
+- [assessment.tsx](../../services/frontend/src/features/reading/verification/assessment.tsx) — Compõe a verificação: o cabeçalho com as questões respondidas e a barra de progresso, a explicação inicial com dados e **Iniciar verificação** no rodapé e, depois de abrir, as folhas das questões.
+- [controller.ts](../../services/frontend/src/features/reading/verification/controller.ts) — Carrega a verificação, envia as respostas, registra a aprovação e a leitura e atualiza o estado observado pela tela.
+- [form.tsx](../../services/frontend/src/features/reading/verification/form.tsx) — Renderiza uma folha por questão, leva o foco à primeira ao abrir e mantém a barra de ações com o que falta responder, **Corrigir respostas** e **Refazer verificação**.
 - [index.ts](../../services/frontend/src/features/reading/verification/index.ts) — Expõe a seção de verificação que o leitor incorpora ao fim da aula.
+- [result.tsx](../../services/frontend/src/features/reading/verification/result.tsx) — Mostra o resumo da correção com a nota, o veredito e o próximo passo (**Abrir a Aula rápida**, **Rever a teoria**, a conclusão pendente ou **Entrar**) e recebe o foco ao aparecer.
 
 </details>
 
@@ -907,39 +936,49 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/catalog/](../../services/frontend/src/features/study/catalog/)**
 
-- [areas.tsx](../../services/frontend/src/features/study/catalog/areas.tsx) — Oferece todas as áreas e cada categoria com aulas publicadas, na ordem e com o nome e o ícone recebidos da API, numa faixa dividida em partes iguais, com as contagens de cursos e de aulas como dados separados, a área ativa em vídeo invertido e a opção de removê-la preservando os demais filtros.
-- [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Lista os cursos da seleção num painel agrupado pela categoria, na ordem das categorias, com o ícone, a descrição, as etapas e as aulas em cada linha, ou informa que não há curso.
-- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Apresenta numa faixa compacta a pesquisa e as seleções de disciplina e formato com rótulos acoplados, conserva num campo oculto a área escolhida quando ela é uma categoria publicada e oferece buscar e limpar.
+- [card.tsx](../../services/frontend/src/features/study/catalog/card.tsx) — Renderiza o cartão de curso da prateleira: ícone grande, título como link que cobre o cartão, descrição em duas linhas, etapas e aulas na linha de metadados e, no rodapé, o progresso montado como ilha `course-progress` com a indicação **Começar**, **Continuar** ou **Rever**.
+- [courses.tsx](../../services/frontend/src/features/study/catalog/courses.tsx) — Ordena as áreas pela posição da equipe e mostra cada uma como prateleira, com o ícone, o nome e a etiqueta da quantidade de cursos no título, até três cartões, o tamanho da prateleira em `data-size` para as prateleiras pequenas ficarem lado a lado e **Ver todos** a partir de três cursos, que o CSS mostra quando a linha esconde cursos; na área escolhida, mostra todos os cartões, e sem cursos, o estado vazio.
+- [filter.tsx](../../services/frontend/src/features/study/catalog/filter.tsx) — Monta a barra compartilhada de filtros com a busca e os filtros **Área**, **Disciplina** (limitada à área escolhida) e **Formato** com nomes claros e contagens, depois de converter `tipos` em `formato` e descartar valores desconhecidos.
 - [index.ts](../../services/frontend/src/features/study/catalog/index.ts) — Expõe a biblioteca de aulas.
-- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a página da biblioteca com a abertura da área escolhida, cujo rótulo e arte vêm do nome e do ícone da categoria, a faixa de áreas, a faixa de filtros e o painel de cursos ou de resultados.
+- [library.tsx](../../services/frontend/src/features/study/catalog/library.tsx) — Compõe a biblioteca com a abertura (ícone da seção e totais de cursos e aulas), a barra de filtros e, na região de resultados atualizada no lugar, as prateleiras de cursos ou a caixa de aulas encontradas.
 
 **[features/study/course/](../../services/frontend/src/features/study/course/)**
 
-- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes dos tipos de conteúdo e o rótulo da contagem de aulas.
+- [classification.ts](../../services/frontend/src/features/study/course/classification.ts) — Define a resposta da coleção de aulas com as categorias das facetas, os nomes internos dos tipos de conteúdo, os nomes claros dos formatos para o estudante e o rótulo da contagem de aulas.
 - [index.ts](../../services/frontend/src/features/study/course/index.ts) — Expõe os rótulos de classificação, os contratos de cursos e tópicos e os auxiliares de agrupamento e contagem.
 - [outline.ts](../../services/frontend/src/features/study/course/outline.ts) — Descreve cursos, com o ícone e o resumo da categoria, e tópicos, agrupa os itens da estrutura curricular e formata quantidades no singular ou no plural.
 
 **[features/study/curriculum/](../../services/frontend/src/features/study/curriculum/)**
 
 - [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
-- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com caminho, abertura com o ícone da disciplina, o nome da categoria, a capa e o acesso à primeira aula, os painéis de etapas e unidades na coluna principal e o resumo na coluna lateral.
-- [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o aviso de curso sem aulas publicadas.
-- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo de estratégias expansível com as linhas das aulas e, por último, a linha que abre o treino da etapa.
-- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com etapas, aulas e minutos de leitura, o atalho para os cursos da mesma categoria e o acesso ao treino guiado.
+- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Compõe a página do curso com o caminho, a capa em caixa (ícone da disciplina, área quando difere do título, título, descrição, dados e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral.
+- [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o aviso de curso sem aulas publicadas, repassando as aulas concluídas.
+- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título e, abaixo dele, a linha de metadados com aulas, minutos e, para quem entrou, as concluídas; as linhas de aula têm numeração 1.1, minutos e a marca **Concluída**, e a etapa termina com a linha neutra **Praticar esta etapa**.
+- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com o progresso da conta (porcentagem, barra, aulas e a próxima aula como link), o convite **Entrar** para o visitante e o link discreto para outros cursos da área.
 
 **[features/study/layout/](../../services/frontend/src/features/study/layout/)**
 
-- [chrome.tsx](../../services/frontend/src/features/study/layout/chrome.tsx) — Fornece a abertura sobre o PageHeader com os dados em linha, a capa ou a arte opcional, o ícone acima do rótulo e as ações.
-- [icon.tsx](../../services/frontend/src/features/study/layout/icon.tsx) — Mostra o ícone decorativo de um curso ou trilha, com o ícone da disciplina, depois o da categoria e por fim o ícone neutro.
-- [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe os componentes de apresentação comuns ao catálogo e às telas de estudo.
-- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece o painel rotulado com barra de título e dados separados em itens, a linha de grupo com marcador e contagem e a linha de estado vazio com arte e ação opcionais.
-- [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe, dados e indicação, marca a página atual com `aria-current` sem a seta e monta a sequência de dados separados por ponto.
+- [card.tsx](../../services/frontend/src/features/study/layout/card.tsx) — Renderiza a linha de catálogo de uma trilha: o ladrilho compacto do ícone, o título como link que cobre a linha, a descrição em até duas linhas e os contadores em linha de metadados logo abaixo, com o estado da conta à direita, depois de um fio.
+- [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe a ficha de catálogo, as marcas, o painel e as linhas comuns ao catálogo e às telas de estudo.
+- [marks.tsx](../../services/frontend/src/features/study/layout/marks.tsx) — Mostra o ícone decorativo de um curso ou trilha, a marca discreta **Concluída** com o círculo verde que entra com escala e o medidor de progresso.
+- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece a caixa rotulada com cabeçalho e a linha de metadados das quantidades à direita, que pode servir de região de resultados atualizada no lugar, e a linha de estado vazio com arte e ação opcionais.
+- [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, título, detalhe e, logo abaixo, a linha de metadados com o estado e a seta, o tempo de leitura com relógio, os contadores com número em negrito, a sequência de dados e a lista de termos, valores e ícones.
+
+**[features/study/progress/](../../services/frontend/src/features/study/progress/)**
+
+- [access.tsx](../../services/frontend/src/features/study/progress/access.tsx) — Lê o sinal de sessão depois da montagem e oferece a ação de entrar com retorno à página e a nota que convida o visitante a guardar o progresso.
+- [course.tsx](../../services/frontend/src/features/study/progress/course.tsx) — Conta, no caderno da conta, as aulas concluídas de um curso e as atividades feitas de uma trilha e mostra o placar com a unidade, a barra e a indicação **Começar**, **Continuar** ou **Rever** dos cartões e das linhas do catálogo.
+- [index.ts](../../services/frontend/src/features/study/progress/index.ts) — Expõe o acesso do estudante, o progresso por curso, as aulas concluídas e a próxima aula do curso.
+- [records.ts](../../services/frontend/src/features/study/progress/records.ts) — Reúne as aulas concluídas registradas no caderno da conta e acompanha as mudanças do caderno e da sessão.
+- [resume.ts](../../services/frontend/src/features/study/progress/resume.ts) — Escolhe a ação principal do curso: **Começar: <primeira aula>**, **Continuar: <próxima aula>** ou **Rever o curso**.
 
 **[features/study/questions/](../../services/frontend/src/features/study/questions/)**
 
-- [group.tsx](../../services/frontend/src/features/study/questions/group.tsx) — Apresenta uma questão com suas alternativas e, depois da correção, marca com `data-correct` o retorno e as alternativas escolhida e do gabarito.
-- [index.ts](../../services/frontend/src/features/study/questions/index.ts) — Expõe o grupo de questões e os contratos de avaliação de aprendizagem.
-- [model.ts](../../services/frontend/src/features/study/questions/model.ts) — Define itens, alternativas, respostas e resultados aceitos nas verificações.
+- [group.tsx](../../services/frontend/src/features/study/questions/group.tsx) — Apresenta a folha da questão no padrão da página de questão: cabeçalho **Questão 01 de 03** com o estado depois da correção, enunciado alinhado às alternativas, bolhas de cartão-resposta e o retorno dentro da folha.
+- [index.ts](../../services/frontend/src/features/study/questions/index.ts) — Expõe a folha da questão, as marcas de correção e os contratos de avaliação de aprendizagem.
+- [marks.tsx](../../services/frontend/src/features/study/questions/marks.tsx) — Desenha as marcas de caneta da correção (círculo na escolha errada, visto e cruz) e o bloco de retorno com o veredito, a escolha, o gabarito e a explicação.
+- [model.ts](../../services/frontend/src/features/study/questions/model.ts) — Define itens, alternativas, respostas e resultados aceitos nas verificações e calcula a marca de cada alternativa sem revelar o gabarito omitido.
+- [option.tsx](../../services/frontend/src/features/study/questions/option.tsx) — Renderiza a alternativa como linha inteira clicável com a bolha da letra, o texto e, depois da correção, o círculo de caneta ou o rótulo **Gabarito**.
 
 **[features/study/routing/](../../services/frontend/src/features/study/routing/)**
 
@@ -950,10 +989,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/study/results/](../../services/frontend/src/features/study/results/)**
 
+- [heading.ts](../../services/frontend/src/features/study/results/heading.ts) — Escolhe o título da caixa de resultados: **Resultados para “termo”**, o formato com o curso ou a área escolhidos ou **Aulas**.
 - [index.ts](../../services/frontend/src/features/study/results/index.ts) — Expõe a lista de resultados da biblioteca e a linha de aula.
-- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada como linha numerada com subtítulo, curso, formato, duração e o indicador de leitura.
+- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada como linha numerada com subtítulo, o curso em etiqueta com ícone quando a lista mistura cursos, o tempo com relógio e a seta.
 - [pages.tsx](../../services/frontend/src/features/study/results/pages.tsx) — Monta a faixa de paginação com todas as páginas até sete ou com a primeira, a última e as vizinhas, preservando os filtros.
-- [results.tsx](../../services/frontend/src/features/study/results/results.tsx) — Apresenta num painel o total e a posição da página, as aulas encontradas com a paginação na última linha ou o estado vazio com retorno à biblioteca completa.
+- [results.tsx](../../services/frontend/src/features/study/results/results.tsx) — Apresenta numa caixa atualizada no lugar o título da seleção, a quantidade e a posição da página, as aulas encontradas com a paginação na última linha ou o aviso de que nenhuma aula foi encontrada, sem repetir **Limpar filtros**, que fica na barra.
 
 **[features/study/screen/](../../services/frontend/src/features/study/screen/)**
 
@@ -976,38 +1016,40 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/attempt/](../../services/frontend/src/features/training/attempt/)**
 
-- [draw.ts](../../services/frontend/src/features/training/attempt/draw.ts) — Decide quando entrar em um desafio e sorteia a atividade entre os candidatos disponíveis.
+- [draw.ts](../../services/frontend/src/features/training/attempt/draw.ts) — Decide quando entrar em um desafio com as aulas concluídas da conta e sorteia a atividade entre os candidatos disponíveis.
 - [grading.ts](../../services/frontend/src/features/training/attempt/grading.ts) — Corrige a tentativa do desafio, calcula o estado resultante do treino e devolve o resultado de cada questão quando é preciso tentar de novo.
 - [index.ts](../../services/frontend/src/features/training/attempt/index.ts) — Expõe o estado acumulado do curso e o controlador das sessões de treino.
 - [model.ts](../../services/frontend/src/features/training/attempt/model.ts) — Normaliza o progresso salvo e acumula os resultados do curso.
-- [session.ts](../../services/frontend/src/features/training/attempt/session.ts) — Controla a entrada, a resposta e a atualização persistida do desafio de treino.
+- [session.ts](../../services/frontend/src/features/training/attempt/session.ts) — Controla a entrada, a resposta e a atualização persistida do desafio de treino e não toca no caderno sem sessão.
 
 **[features/training/challenge/](../../services/frontend/src/features/training/challenge/)**
 
 - [attempt.ts](../../services/frontend/src/features/training/challenge/attempt.ts) — Grava cada escolha sem desativar as questões, corrige a tentativa sem tirar o foco do botão e guarda o retorno de cada questão até a resposta mudar, com a escolha, a correção e as mensagens em funções separadas.
 - [guard.tsx](../../services/frontend/src/features/training/challenge/guard.tsx) — Decide entre a leitura, o desafio surpresa e a pausa a partir do estado do curso e repassa os passos que antecedem a página no caminho.
 - [index.ts](../../services/frontend/src/features/training/challenge/index.ts) — Expõe o controle que intercala o desafio no percurso de estudo.
-- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento, com **Treino surpresa** no fim do caminho, num painel com barra de título, questões na cor dos treinos e a correção na última linha, e informa o acerto de cada questão, o retorno geral e as falhas de gravação.
-- [pause.tsx](../../services/frontend/src/features/training/challenge/pause.tsx) — Mostra o horário de retomada da disciplina após o desafio, com o título da pausa no fim do caminho, e os caminhos para continuar estudando.
+- [panel.tsx](../../services/frontend/src/features/training/challenge/panel.tsx) — Exibe o desafio em andamento no padrão da verificação, com **Treino surpresa** no fim do caminho, a disciplina revisada como dado, uma folha por questão, a contagem de respondidas no cabeçalho, a barra de ações fixa com o que falta e **Corrigir respostas** e o resumo depois de uma correção sem sucesso.
+- [pause.tsx](../../services/frontend/src/features/training/challenge/pause.tsx) — Mostra o horário de retomada da disciplina após o desafio, com o título da pausa no fim do caminho, e o bloco **Enquanto isso** com a biblioteca e os treinos guiados.
 
 **[features/training/completion/](../../services/frontend/src/features/training/completion/)**
 
-- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Alterna a conclusão da atividade com marca de verificação e nome acessível iniciado pelo rótulo visível, **Concluir** ou **Concluída**, reflete o salvamento em andamento e anima a mudança de tamanho do botão.
+- [button.tsx](../../services/frontend/src/features/training/completion/button.tsx) — Oferece a caixa de seleção circular com alvo de 44 px que conclui ou reabre a atividade, chamada “Concluir: <atividade>”, ignora novos toques enquanto grava e anima a entrada da marca depois de um clique.
 - [index.ts](../../services/frontend/src/features/training/completion/index.ts) — Expõe o botão de conclusão de atividade.
 
 **[features/training/directory/](../../services/frontend/src/features/training/directory/)**
 
-- [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta a entrada de treinos num painel com as trilhas por disciplina, cada uma com o ícone da disciplina, e, no grupo de método, a linha das estratégias de prova.
+- [catalog.tsx](../../services/frontend/src/features/training/directory/catalog.tsx) — Apresenta os treinos com a faixa de abas das seções e uma caixa **Treinos por disciplina** com uma linha por trilha, ícone, descrição, etapas, atividades e **Abrir treino**.
 - [copy.ts](../../services/frontend/src/features/training/directory/copy.ts) — Fornece as descrições das disciplinas apresentadas no catálogo de treinos.
 - [index.ts](../../services/frontend/src/features/training/directory/index.ts) — Expõe as páginas de entrada de treinos e de estratégias de prova.
-- [strategies.tsx](../../services/frontend/src/features/training/directory/strategies.tsx) — Agrupa as estratégias de prova por módulo em diretórios expansíveis dentro de um painel, com o primeiro aberto, ou informa que não há estratégia publicada.
+- [strategies.tsx](../../services/frontend/src/features/training/directory/strategies.tsx) — Agrupa as estratégias de prova em caixas por módulo, abertas e numa grade de largura confortável, com a marca de concluída para quem entrou, ou informa que não há estratégia publicada.
+- [tabs.tsx](../../services/frontend/src/features/training/directory/tabs.tsx) — Mostra a faixa de abas **Treinos por disciplina** e **Estratégias de prova** com a marca compartilhada que desliza antes da troca de página.
 
 **[features/training/stages/](../../services/frontend/src/features/training/stages/)**
 
-- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa e reúne seus destinos por grupo, com título, origem, duração da aula e ação de estudo.
+- [activity.ts](../../services/frontend/src/features/training/stages/activity.ts) — Numera as atividades na ordem da etapa, reúne seus destinos por grupo e expõe o destino de cada atividade, com título, origem, duração da aula e ação de estudo.
 - [index.ts](../../services/frontend/src/features/training/stages/index.ts) — Expõe os contratos da trilha, o agrupamento das atividades e o progresso registrado.
+- [next.ts](../../services/frontend/src/features/training/stages/next.ts) — Escolhe a ação principal da trilha: **Começar: <primeira atividade>**, **Continuar treino: <próxima atividade>**, ir à próxima etapa ou escolher outro treino.
 - [outline.ts](../../services/frontend/src/features/training/stages/outline.ts) — Define os dados de cada etapa, os tipos de atividade e a resposta da trilha.
-- [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Consulta o avanço registrado no aparelho para as etapas do curso.
+- [progress.ts](../../services/frontend/src/features/training/stages/progress.ts) — Consulta e alterna o avanço registrado no caderno da conta para as etapas do curso e não grava nada para o visitante.
 
 **[features/training/surprise/](../../services/frontend/src/features/training/surprise/)**
 
@@ -1017,11 +1059,16 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/training/track/](../../services/frontend/src/features/training/track/)**
 
-- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa escolhida num painel com a posição, como **Etapa 1 de 3**, e a contagem de atividades como dados separados na barra de título e grupos de atividades identificados por ícone.
+- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa aberta numa caixa com o número, a posição, as atividades e as concluídas, o convite para entrar do visitante e as linhas da lista, agrupadas por tipo só quando a etapa mistura tipos.
 - [index.ts](../../services/frontend/src/features/training/track/index.ts) — Expõe a página da trilha.
-- [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra numa faixa compacta a porcentagem, a barra e a contagem do progresso e, abaixo dela, o painel **Etapas do treino** com um link por etapa e a etapa aberta marcada como página atual.
-- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha de uma atividade com número, título, origem, duração e nota, o link do destino e o botão de conclusão.
-- [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, abertura, faixa de progresso, avisos e o painel da etapa ou o aviso de etapas não publicadas.
+- [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra **Etapas do treino** como links compactos com número, nome e as atividades feitas, a etapa aberta marcada como página atual e as concluídas com o número verde.
+- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha da lista de verificação com a caixa de seleção circular (ou o número para o visitante) e o link que ocupa o resto da linha, com título, tipo, minutos, a marca **Concluída** e a seta.
+- [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, a capa em caixa (ícone, título, introdução, dados, progresso da conta e a ação principal), as etapas, avisos e a etapa aberta ou o aviso de etapas não publicadas.
+
+**[features/training/tray/](../../services/frontend/src/features/training/tray/)**
+
+- [index.ts](../../services/frontend/src/features/training/tray/index.ts) — Expõe a contagem de respondidas e o resumo da correção do treino surpresa.
+- [tray.tsx](../../services/frontend/src/features/training/tray/tray.tsx) — Mostra no cabeçalho do treino surpresa "x de 3 respondidas" com a barra e, depois de uma correção sem sucesso, o resumo com os acertos e o que falta, que recebe o foco.
 
 </details>
 

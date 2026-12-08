@@ -1,4 +1,4 @@
-import { Icon } from "~/ui/elements";
+import { Box } from "~/features/reading/boxes";
 import { useProbe } from "./probe";
 import { Question } from "./question";
 
@@ -7,13 +7,12 @@ export function Interest({ id }: { id: string }) {
   const { step, date, move } = probe;
 
   return (
-    <section className="st-panel st-pilot">
-      <header className="st-head">
-        <h2>
-          <Icon name="adjust" size={16} />
-          Antes de estudar juros compostos
-        </h2>
-      </header>
+    <Box
+      title="Antes de estudar juros compostos"
+      icon="adjust"
+      className="st-pilot"
+      bare
+    >
       <div ref={probe.body} className="st-pilot-body" tabIndex={-1}>
         {step === -1 && (
           <>
@@ -42,6 +41,6 @@ export function Interest({ id }: { id: string }) {
           </p>
         )}
       </div>
-    </section>
+    </Box>
   );
 }

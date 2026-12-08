@@ -1,0 +1,74 @@
+import { expect, type Locator, type Page, test } from "@playwright/test";
+import { routes } from "~/features/rendering/routes";
+
+test("a verificação explica o início e abre uma folha por questão", async ({
+  page,
+}) => {
+  await page.goto(routes.exercicios);
+  const quiz = page.getByRole("region", { name: "Verificação da aula" });
+  const intro = quiz.locator(".st-quiz-intro");
+  const start = quiz.getByRole("button", { name: "Iniciar verificação" });
+
+  await expect(intro).toContainText("Responda a três questões sobre a leitura");
+  await expect(intro.locator("dt")).toHaveText(["Questões", "Mínimo", "Ao passar"]);
+  await expect(intro.locator("dd")).toHaveText([
+    "3",
+    "2 acertos",
+    "Libera a Aula rápida",
+  ]);
+  expect(await below(start, intro)).toBe(true);
+
+  await start.click();
+  const cards = quiz.locator(".st-qsheet");
+  await expect(cards).toHaveCount(3);
+  await expect(quiz.getByText("0 de 3 respondidas")).toBeVisible();
+  await expect(quiz.getByText("Faltam 3 questões.")).toBeVisible();
+
+  await choose(page, 1, 10);
+  await expect(quiz.getByText("1 de 3 respondidas")).toBeVisible();
+  await expect(quiz.getByText("Faltam 2 questões.")).toBeVisible();
+  await expect(
+    page.getByRole("group", { name: "Questão 1 de 3" }).locator(".st-bubble").first(),
+  ).toHaveCSS("border-radius", "50%");
+});
+
+test("a correção mostra o estado no cabeçalho de cada folha e o resumo da nota", async ({
+  page,
+}) => {
+  await page.goto(routes.exercicios);
+  const quiz = page.getByRole("region", { name: "Verificação da aula" });
+  await quiz.getByRole("button", { name: "Iniciar verificação" }).click();
+  await choose(page, 1, 10);
+  await choose(page, 2, 200);
+  await choose(page, 3, 300);
+  await quiz.getByRole("button", { name: "Corrigir respostas" }).click();
+
+  const result = page.getByRole("region", { name: "Resultado da verificação" });
+  await expect(result).toBeFocused();
+  await expect(result).toContainText("1 de 3 acertos");
+  await expect(result.getByRole("link", { name: "Rever a teoria" })).toHaveAttribute(
+    "href",
+    routes.leitura,
+  );
+  const wrong = page.getByRole("group", { name: /^Questão 2 de 3/ });
+  await expect(wrong.locator(".st-qsheet-status")).toHaveText("Incorreta");
+  await expect(wrong.locator('label[data-grade="false"] .st-pen')).toHaveCount(1);
+  await expect(wrong.getByText("Gabarito")).toHaveCount(0);
+  await expect(quiz.getByRole("button", { name: "Refazer verificação" })).toBeVisible();
+  await expect(quiz.getByRole("button", { name: "Corrigir respostas" })).toHaveCount(0);
+});
+
+async function choose(page: Page, number: number, value: number) {
+  const group = page.getByRole("group", { name: `Questão ${number} de 3` });
+
+  await group.getByRole("radio", { name: new RegExp(`\\b${value}\\b`) }).check();
+}
+
+async function below(element: Locator, reference: Locator) {
+  const [box, anchor] = await Promise.all([
+    element.boundingBox(),
+    reference.boundingBox(),
+  ]);
+
+  return !!box && !!anchor && box.y >= anchor.y + anchor.height - 1;
+}

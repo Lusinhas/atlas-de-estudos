@@ -34,6 +34,16 @@ export const kinds = dictionary({
   strategy: "Estratégia de prova",
 });
 
+export const formats = dictionary({
+  base: "Aulas",
+  unit: "Aberturas de unidade",
+  sub: "Aprofundamentos da unidade",
+  advanced: "Aprofundamentos",
+  extension: "Materiais complementares",
+  exam: "Problemas de prova",
+  strategy: "Estratégias de prova",
+});
+
 export function dictionary(entries: Record<string, string>): Record<string, string> {
   return Object.assign(Object.create(null), entries);
 }

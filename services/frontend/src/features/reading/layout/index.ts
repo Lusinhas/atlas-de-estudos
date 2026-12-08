@@ -1,2 +1,3 @@
 export * from "./header";
-export * from "./tabs";
+export { useTextSize } from "./sizes";
+export { Tools } from "./tools";

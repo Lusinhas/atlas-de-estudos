@@ -54,26 +54,28 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   await expect(options).toHaveText("Misturas · Química");
 
   await open(page, site, "/aulas");
-  const areas = page.getByRole("navigation", { name: "Filtrar aulas por área" });
-  const category = areas.getByRole("link", { name: /^Ciências da Natureza/ });
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });
-  const course = courses.getByRole("link", { name: /^Química/ });
-  await expectStill(category, "flask");
+  const course = courses
+    .getByRole("listitem")
+    .filter({ has: page.getByRole("link", { name: /^Química/ }) });
+  const shelf = courses.getByRole("region", { name: "Ciências da Natureza" });
+  const head = shelf.locator(".st-shelf-head");
+  await expectStill(head, "flask");
   await expectStill(course, "magnet");
-  await expect(
-    courses.getByRole("heading", { name: "Ciências da Natureza" }),
-  ).toBeVisible();
+  await expect(head).toContainText("1 curso");
 
-  await category.click();
-  await expect(page).toHaveURL(/\/aulas\?area=natureza$/);
-  const band = page.locator(".masthead");
-  await expect(band.getByText("Aulas · Ciências da Natureza")).toBeVisible();
-  await expect(band.locator('.masthead-art [data-emblem="flask"]')).toHaveCount(1);
+  await open(page, site, "/aulas?area=natureza");
+  const filters = page.getByRole("form", { name: "Filtrar aulas" });
+  await expect(
+    filters.locator('input[name="area"][value="natureza"]').first(),
+  ).toBeChecked();
+  await expect(courses.getByRole("region")).toHaveCount(1);
+  await expectStill(head, "flask");
 
   await courses.getByRole("link", { name: /^Química/ }).click();
   await expect(page).toHaveURL(/\/aulas\/quimica$/);
-  const heading = page.locator(".masthead");
-  await expect(heading.getByText("Curso · Ciências da Natureza")).toBeVisible();
+  const heading = page.locator(".st-cover");
+  await expect(heading.locator(".st-cover-area")).toHaveText("Ciências da Natureza");
   await expectStill(heading, "magnet");
 });
 
@@ -95,11 +97,21 @@ test("o nome de uma categoria editada chega à biblioteca e ao banco de questõe
   await expect(radio(page, "Calculadora")).toBeChecked();
 
   await open(page, site, "/aulas");
-  const areas = page.getByRole("navigation", { name: "Filtrar aulas por área" });
-  const category = areas.getByRole("link", { name: new RegExp(`^${name}`) });
-  await expectStill(category, "calculator");
+  const filters = page.getByRole("form", { name: "Filtrar aulas" });
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });
-  await expectStill(courses.getByRole("link", { name: /^Matemática/ }), "calculator");
+  await expect(
+    filters.locator('a[href="/aulas?area=matematica"]').first(),
+  ).toContainText(name);
+  await expectStill(
+    courses.getByRole("region", { name }).locator(".st-shelf-head"),
+    "calculator",
+  );
+  await expectStill(
+    courses
+      .getByRole("listitem")
+      .filter({ has: page.getByRole("link", { name: /^Matemática/ }) }),
+    "calculator",
+  );
 
   await open(page, site, "/questoes");
   const option = page.locator('select[name="areas"] option[value="matematica"]');

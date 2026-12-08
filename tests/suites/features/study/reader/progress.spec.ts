@@ -1,64 +1,74 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
+import { enrol } from "~/features/study/support/student";
 import { resolved } from "~/features/study/support/tokens";
+import { test } from "~/platform/hosting/site";
+
+const locked = "Disponível depois de concluir a leitura e passar na verificação.";
+
+test.beforeEach(async ({ page, site }) => {
+  await enrol(page, site);
+});
 
 test("a conclusão da leitura e da verificação libera a aula rápida neste aparelho", async ({
   page,
+  site,
 }) => {
-  await page.goto(routes.rapida);
+  await page.goto(`${site.origin}${routes.rapida}`);
   const unlock = page.getByRole("region", { name: "Liberar a Aula rápida" });
   await expect(unlock).toBeVisible();
   await expect(
     unlock.getByRole("link", { name: "Fazer a verificação" }),
   ).toHaveAttribute("href", `${routes.exercicios}#verificacao`);
-  const tabs = page.getByRole("navigation", { name: "Abas da aula" });
-  const quick = tabs.getByRole("link", { name: "Aula rápida" });
-  await expect(quick).toHaveAccessibleDescription(
-    "Disponível após concluir a leitura e passar na verificação.",
-  );
-  await tabs.getByRole("link", { name: "Teoria" }).click();
-  await expect(tabs.getByRole("group", { name: "Tamanho do texto" })).toBeVisible();
-  await page.getByRole("button", { name: "Marcar aula como concluída" }).click();
-  const completed = page.getByRole("button", { name: "Aula concluída", exact: true });
+  const flow = page.getByRole("navigation", { name: "Modos da aula" });
+  const quick = flow.getByRole("link", { name: "Aula rápida" });
+  await expect(quick).toHaveAccessibleDescription(locked);
+  await flow.getByRole("link", { name: "Teoria" }).click();
+  await page.getByRole("button", { name: "Tamanho do texto" }).click();
+  await expect(page.getByRole("group", { name: "Tamanho do texto" })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("group", { name: "Tamanho do texto" })).toBeHidden();
+  await page.getByRole("button", { name: "Concluir sem verificar" }).click();
+  const completed = page.getByRole("button", { name: "Concluída", exact: true });
   await expect(completed).toHaveAttribute("aria-pressed", "true");
-  await expect(completed.locator('[data-current="true"] svg')).toBeVisible();
+  await expect(completed.locator('[data-face="done"] svg')).toBeVisible();
   await completed.blur();
   await page.mouse.move(0, 0);
   await expect(completed).toHaveCSS(
     "background-color",
-    await resolved(page, "background-color", "var(--success-surface)"),
+    await resolved(page, "background-color", "var(--choice)"),
   );
-  const current = completed.locator('[data-current="true"]');
+  const face = completed.locator('[data-face="done"]');
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await expect(current).toHaveCSS(
+  await expect(face).toHaveCSS(
     "transition-duration",
     await resolved(page, "transition-duration", "var(--duration-base)"),
   );
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect(current).toHaveCSS("transition-duration", "0s");
-  await tabs.getByRole("link", { name: "Exercícios" }).click();
+  await expect(face).toHaveCSS("transition-duration", "0s");
+  await flow.getByRole("link", { name: "Exercícios" }).click();
   const verification = page.getByRole("region", { name: "Verificação da aula" });
   await verification.getByRole("button", { name: "Iniciar verificação" }).click();
   const submit = page.getByRole("button", { name: "Corrigir respostas" });
   await expect(submit).toBeDisabled();
   await expect(submit).toHaveCSS(
     "background-color",
-    await resolved(page, "background-color", "var(--surface)"),
+    await resolved(page, "background-color", "var(--sunken)"),
   );
 
   for (const [index, value] of [10, 20, 30].entries()) {
-    const group = page.getByRole("group", { name: `Questão ${index + 1}` });
+    const group = page.getByRole("group", { name: `Questão ${index + 1} de 3` });
     await group.getByRole("radio", { name: new RegExp(`\\b${value}\\b`) }).check();
   }
 
   await submit.click();
   await expect(page.getByText("Correta", { exact: true })).toHaveCount(3);
-  const first = page.getByRole("group", { name: "Questão 1" });
+  const first = page.getByRole("group", { name: /^Questão 1 de 3/ });
   await expect(first.getByRole("status")).toHaveCSS(
     "background-color",
     await resolved(page, "background-color", "var(--success-surface)"),
   );
-  await expect(first.locator('label[data-correct="true"]')).toHaveCount(1);
+  await expect(first.locator('label[data-grade="true"]')).toHaveCount(1);
   await quick.click();
   await page.reload();
 
@@ -70,13 +80,12 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
 
 test("a verificação leva o foco à primeira questão e o mantém após uma falha", async ({
   page,
+  site,
 }) => {
   const assessment = "**/api/assessments/**";
   await page.route(assessment, (route) => route.fulfill({ status: 503 }));
-  await page.goto(routes.exercicios);
-  await expect(
-    page.getByRole("button", { name: "Marcar aula como concluída" }),
-  ).toBeEnabled();
+  await page.goto(`${site.origin}${routes.exercicios}`);
+  await expect(page.getByRole("button", { name: /^Concluir/ })).toBeEnabled();
   const verification = page.getByRole("region", { name: "Verificação da aula" });
   const start = verification.getByRole("button", { name: "Iniciar verificação" });
 
@@ -89,9 +98,8 @@ test("a verificação leva o foco à primeira questão e o mantém após uma fal
 
   await page.unroute(assessment);
   await page.keyboard.press("Enter");
-  await expect(verification.getByText("Questão 1", { exact: true })).toBeFocused();
+  const first = page.getByRole("group", { name: "Questão 1 de 3" });
+  await expect(first.locator("legend")).toBeFocused();
   await page.keyboard.press("Tab");
-  await expect(
-    page.getByRole("group", { name: "Questão 1" }).getByRole("radio").first(),
-  ).toBeFocused();
+  await expect(first.getByRole("radio").first()).toBeFocused();
 });

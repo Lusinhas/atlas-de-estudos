@@ -1,4 +1,4 @@
 import "./frame.css";
-import "./rail.css";
-import "./toolbar.css";
+import "./head.css";
+import "./tools.css";
 import "./sizes.css";

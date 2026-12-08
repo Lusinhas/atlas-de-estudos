@@ -41,7 +41,7 @@ export async function finishChallenge(state: CourseState, challenge: Challenge) 
 
   if (!score.passed) {
     throw new RetryChallenge(
-      `${score.correct} de 3 acertos. Revise as alternativas e tente novamente.`,
+      "São precisos 2 acertos para liberar a disciplina. Revise as alternativas e corrija de novo.",
       score.items ?? [],
     );
   }

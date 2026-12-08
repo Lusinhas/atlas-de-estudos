@@ -2,33 +2,26 @@
   max-width: 52rem;
 }
 
-.st-challenge-body {
-  display: grid;
-  gap: var(--space-6);
-  padding: var(--space-5);
+.st-pause {
+  max-width: 52rem;
 }
 
-.st-challenge .st-question:disabled label[data-letter] {
-  cursor: progress;
-}
-
-.st-challenge-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3) var(--space-5);
-  padding: var(--space-3) var(--space-5);
-  border-top: 1px solid var(--line);
-}
-
-.st-challenge-foot [role="status"] {
-  color: var(--warning);
-  font-size: var(--size-small);
+.st-pause > p {
+  flex: 1 1 16rem;
+  color: var(--text-soft);
+  font-size: var(--size-ui);
 }
 
 @media (max-width: 720px) {
-  .st-challenge-body,
-  .st-challenge-foot {
-    padding-inline: var(--space-4);
+  .st-challenge .st-quiz-actions > .button {
+    flex: 1 1 100%;
   }
+}
+
+.st-modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+  align-items: start;
+  gap: var(--gap-box);
+  max-width: 64rem;
 }

@@ -1,43 +1,51 @@
-.st-entry {
+.st-notes {
   display: grid;
-  gap: var(--space-3);
-  min-inline-size: 0;
-  margin: 0;
-  padding: 0;
-  border: 0;
+  gap: var(--space-2);
+  min-width: 0;
 }
 
-.st-entry > label {
+.st-entry {
   display: grid;
   gap: var(--space-2);
 }
 
-.st-entry > label > .label {
+.st-entry > .label {
   margin: 0;
 }
 
-.st-entry label > textarea {
+.st-entry > textarea {
   display: block;
   width: 100%;
-  min-height: 6rem;
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.st-notes > .hint,
+.st-notes > [role="status"] {
+  margin: 0;
+}
+
+.st-answer-note {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.st-answer-note .st-entry > textarea {
+  min-height: 5.5rem;
+}
+
+.st-answer-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.st-notes.st-visitor {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
 }
 
 .st-reader .st-notes[aria-busy="true"] textarea {
   color: var(--text-soft);
-}
-
-.st-reader .st-exercise .st-entry label > textarea {
-  min-height: 5.5rem;
-}
-
-.st-entry-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2) var(--space-4);
-}
-
-.st-entry-actions > .hint,
-.st-entry > [role="status"] {
-  margin: 0;
 }

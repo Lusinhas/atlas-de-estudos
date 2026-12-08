@@ -2,14 +2,7 @@
   animation: atlas-fade var(--duration-base) var(--ease-out);
 }
 
-.st-examplecard > * + * {
-  border-top: 1px solid var(--line);
-}
-
 .st-examplebody {
-  display: grid;
-  gap: var(--space-4);
-  padding: var(--space-5);
   color: var(--text-read);
   font-size: var(--reader-font);
   line-height: var(--leading-read);
@@ -20,10 +13,17 @@
   line-height: inherit;
 }
 
+.st-examplebody > .rich,
+.st-examplebody > .st-prompt {
+  max-width: var(--measure);
+}
+
 .st-examplebody blockquote {
   margin: 0;
-  padding: var(--space-1) 0 var(--space-1) var(--space-4);
-  border-inline-start: 3px solid var(--line-strong);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
   font-size: 0.96em;
 }
 
@@ -45,23 +45,27 @@
   font-weight: var(--weight-strong);
 }
 
-.st-examplebody aside {
+.st-hint {
   display: grid;
   gap: var(--space-1);
-  padding-inline-start: var(--space-4);
-  border-inline-start: 3px solid var(--area);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
 }
 
-.st-examplebody aside h3 {
+.st-hint > h3 {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  color: var(--area);
-  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
 }
 
-@media (max-width: 720px) {
-  .st-examplebody {
-    padding: var(--space-4);
-  }
+.st-hint > h3 > .icon {
+  color: var(--text-faint);
+}
+
+.st-hint .rich {
+  color: var(--text-read);
 }

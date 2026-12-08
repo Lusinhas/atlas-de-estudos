@@ -17,6 +17,11 @@ const applied: Record<string, string> = {
   "/redacoes/repertorios": "?busca=Atlas",
 };
 
+const removable: Record<string, [query: string, facet: string]> = {
+  "/aulas": ["?formato=base", "Formato"],
+  "/provas": ["?anos=2026", "Ano"],
+};
+
 function holder(clear: Locator) {
   return clear.locator("xpath=ancestor-or-self::*[@data-clear][1]");
 }
@@ -128,21 +133,27 @@ test.describe("filtros com formulário nativo", () => {
         await expect(holder(clear)).toHaveCSS("animation-name", "none");
         await input.fill("");
         await expect(clear).toHaveCount(0);
-        await draftFilter(form, clear, path);
+        await removeFilter(page, form, clear, path);
       });
     }
   });
 });
 
-async function draftFilter(form: Locator, clear: Locator, path: string) {
-  if (path !== "/aulas") {
+async function removeFilter(page: Page, form: Locator, clear: Locator, path: string) {
+  const filter = removable[path];
+
+  if (!filter) {
     return;
   }
 
-  const format = form.getByRole("combobox", { name: "Formato" });
-  await format.selectOption({ index: 1 });
+  const [query, facet] = filter;
+  await page.goto(`${path}${query}`);
   await expect(clear).toBeVisible();
-  await format.selectOption("");
+  await form
+    .locator(`a[aria-label^="Remover filtro ${facet}"]:visible`)
+    .first()
+    .click();
+  await expect(page).toHaveURL((url) => url.pathname === path && !url.search);
   await expect(clear).toHaveCount(0);
 }
 

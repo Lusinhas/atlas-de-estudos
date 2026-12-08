@@ -1,0 +1,137 @@
+.st-shelves {
+  --columns: 3;
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  gap: var(--gap-page) var(--gap-box);
+}
+
+.st-shelves > .sheet {
+  grid-column: 1 / -1;
+}
+
+.st-shelf {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-row: span 2;
+  grid-template-columns: subgrid;
+  grid-template-rows: subgrid;
+  row-gap: var(--space-3);
+  min-width: 0;
+}
+
+.st-shelf[data-size="1"] {
+  grid-column: span 1;
+}
+
+.st-shelf[data-size="2"] {
+  grid-column: span 2;
+}
+
+.st-shelf-head {
+  display: flex;
+  grid-column: 1 / -1;
+  align-self: end;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  min-height: var(--control-compact);
+}
+
+.st-shelf-icon {
+  flex: none;
+}
+
+.st-shelf-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  min-width: 0;
+}
+
+.st-shelf-title > h2 {
+  color: var(--text);
+  font: var(--weight-strong) var(--size-title) / 1.25 var(--font-display);
+  letter-spacing: 0;
+}
+
+.st-shelf-count {
+  padding: 1px var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-small) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.st-shelf-count > b {
+  color: var(--text);
+}
+
+.st-more {
+  flex: none;
+  margin-left: auto;
+}
+
+.st-shelf[data-size="3"] .st-more {
+  display: none;
+}
+
+.st-more > .icon {
+  transition: translate var(--duration-quick) var(--ease-out);
+}
+
+.st-more:hover > .icon {
+  translate: 2px 0;
+}
+
+.st-cards {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 1279px) {
+  .st-shelves {
+    --columns: 2;
+  }
+}
+
+@media (min-width: 360px) and (max-width: 1279px) {
+  .st-shelf[data-size="3"] .st-more {
+    display: inline-flex;
+  }
+
+  .st-shelves:not([data-scoped]) .st-cards > li:nth-child(n + 3) {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .st-shelf-head {
+    gap: var(--space-2);
+  }
+
+  .st-shelf-title {
+    column-gap: var(--space-2);
+  }
+
+  .st-shelf-title > h2 {
+    font-size: var(--size-lead);
+  }
+}
+
+@media (max-width: 359px) {
+  .st-shelves {
+    --columns: 1;
+  }
+
+  .st-shelf[data-size] {
+    grid-column: 1 / -1;
+  }
+}

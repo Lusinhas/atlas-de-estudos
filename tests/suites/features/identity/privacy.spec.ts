@@ -71,10 +71,9 @@ test("ao voltar pelo histórico, o caderno público recupera a sessão atual", a
 async function write(page: Page, origin: string, note: string) {
   await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
   await page.goto(`${origin}/aulas/matematica/unidades`);
-  const notes = page.locator("summary").filter({ hasText: "Minhas anotações" });
+  const notes = page.getByRole("region", { name: "Minhas anotações" });
   await expect(notes).toBeVisible();
-  await notes.click();
-  await page.getByRole("textbox", { name: "Anotação sobre a aula" }).fill(note);
+  await notes.getByRole("textbox", { name: "Anotação sobre a aula" }).fill(note);
   await page.getByRole("button", { name: "Salvar anotação", exact: true }).click();
   await expect(
     page.getByRole("status").filter({ hasText: "Anotação salva." }),

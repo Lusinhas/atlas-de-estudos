@@ -1,74 +1,81 @@
-import { useId, useMemo } from "react";
-import type { Mode } from "~/features/reading/modes";
-import type { Reading } from "~/features/reading/publication";
-import { Icon } from "~/ui/elements";
-import { type Entry, entries } from "./entries";
-import { usePosition } from "./position";
+import { useMemo } from "react";
+import { Box } from "~/features/reading/boxes";
+import { Icon, PanelSummary } from "~/ui/elements";
+import { Ahead, type Flow, Items } from "./list";
+import { useReadState } from "./spy";
+import type { Entry } from "./theory";
+
+export { type Entry, entries } from "./entries";
+export type { Flow } from "./list";
+export { sectionMinutes } from "./theory";
 
 interface Props {
-  data: Reading;
-  mode: Mode;
+  links: Entry[];
+  minutes: ReadonlyMap<string, number>;
+  flow: Flow;
   strategy?: boolean;
 }
 
-export function Contents({ data, mode, strategy }: Props) {
-  const links = useMemo(() => entries(data, mode), [data, mode]);
-  const label = `Sumário da ${strategy ? "estratégia" : "aula"}`;
+export function Outline(props: Props) {
+  const outline = useOutline(props);
 
-  return links.length > 1 ? <ContentsMenu links={links} label={label} /> : null;
-}
-
-export function Outline({ data, mode, strategy }: Props) {
-  const links = useMemo(() => entries(data, mode), [data, mode]);
-  const title = `Nesta ${strategy ? "estratégia" : "aula"}`;
-
-  if (links.length < 2) {
+  if (!outline) {
     return null;
   }
 
   return (
-    <nav className="st-panel st-outline" aria-label={title}>
-      <header className="st-bar">
-        <h2>{title}</h2>
-      </header>
-      <Items links={links} />
-    </nav>
+    <Box
+      tag="nav"
+      title={outline.title}
+      className="st-outline"
+      aside={<span className="sheet-label">{outline.progress}</span>}
+      bare
+    >
+      <Items links={props.links} state={outline.state} minutes={props.minutes} />
+      <Ahead flow={props.flow} />
+    </Box>
   );
 }
 
-function ContentsMenu({ links, label }: { links: Entry[]; label: string }) {
-  const id = useId();
-  const { trigger, menu } = usePosition();
+export function Fold(props: Props) {
+  const outline = useOutline(props);
+
+  if (!outline) {
+    return null;
+  }
 
   return (
-    <>
-      <button
-        type="button"
-        className="button small st-contents-trigger"
-        ref={trigger}
-        popoverTarget={id}
-      >
-        <Icon name="exam" size={16} />
-        Sumário
-      </button>
-      <nav id={id} popover="auto" ref={menu} className="st-contents" aria-label={label}>
-        <Items links={links} pick={() => menu.current?.hidePopover()} />
-      </nav>
-    </>
+    <details className="sheet st-fold disclosure">
+      <PanelSummary>
+        <Icon name="list" size={16} />
+        <span className="st-fold-title">Sumário</span>
+        <span className="st-fold-progress">{outline.progress}</span>
+        <Icon name="down" size={16} />
+      </PanelSummary>
+      <div className="disclosure-content">
+        <nav aria-label={outline.title}>
+          <Items links={props.links} state={outline.state} minutes={props.minutes} />
+          <Ahead flow={props.flow} />
+        </nav>
+      </div>
+    </details>
   );
 }
 
-function Items({ links, pick }: { links: Entry[]; pick?: () => void }) {
-  return (
-    <ol>
-      {links.map(({ id: anchor, title, level }, i) => (
-        <li key={anchor} data-depth={level}>
-          <a href={`#${anchor}`} onClick={pick}>
-            <small aria-hidden="true">{String(i + 1).padStart(2, "0")}</small>
-            <span>{title}</span>
-          </a>
-        </li>
-      ))}
-    </ol>
-  );
+function useOutline({ links, flow, strategy }: Props) {
+  const ids = useMemo(() => links.map((link) => link.id), [links]);
+  const state = useReadState(ids, flow.complete && flow.mode === "teoria");
+  const top = links.filter((link) => link.depth === 0);
+  const read = top.filter((link) => state.read.has(link.id)).length;
+  const unit = flow.mode === "teoria" ? ["seção", "seções"] : ["parte", "partes"];
+
+  if (links.length < 2) {
+    return undefined;
+  }
+
+  return {
+    state,
+    title: `Nesta ${strategy ? "estratégia" : "aula"}`,
+    progress: `${read} de ${top.length} ${top.length === 1 ? unit[0] : unit[1]}`,
+  };
 }

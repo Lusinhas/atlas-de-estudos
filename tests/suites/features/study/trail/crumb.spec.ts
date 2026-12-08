@@ -1,11 +1,10 @@
 import { expect, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 
+const sections = [routes.biblioteca, routes.treinos];
 const pages = [
-  routes.biblioteca,
   routes.curso,
   routes.leitura,
-  routes.treinos,
   routes.matematica,
   routes.estrategias,
   routes.estrategia,
@@ -16,6 +15,17 @@ test("o caminho do estudo segue o endereço e usa o título de cada página", as
 }) => {
   const titles = new Map<string, string>();
   const links: string[][] = [];
+
+  for (const path of sections) {
+    await page.goto(path);
+    titles.set(
+      path,
+      (await page.getByRole("heading", { level: 1 }).textContent()) ?? "",
+    );
+    await expect(
+      page.getByRole("navigation", { name: "Caminho da página" }),
+    ).toHaveCount(0);
+  }
 
   for (const path of pages) {
     await page.goto(path);

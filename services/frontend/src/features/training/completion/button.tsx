@@ -1,6 +1,5 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "~/ui/elements";
-import { useToggleWidth } from "~/ui/interaction";
 
 interface Props {
   complete: boolean;
@@ -9,11 +8,15 @@ interface Props {
 }
 
 export function ActivityCompletion({ complete, description, toggle }: Props) {
-  const { control, prepare, reset } = useToggleWidth(complete);
   const writing = useRef(false);
-  const [saving, setSaving] = useState(false);
+  const [wanted, setWanted] = useState<boolean>();
   const [interacted, setInteracted] = useState(false);
-  const label = complete ? "Concluída" : "Concluir";
+
+  useEffect(() => {
+    if (wanted === complete) {
+      setWanted(undefined);
+    }
+  }, [wanted, complete]);
 
   async function activate() {
     if (writing.current) {
@@ -21,35 +24,30 @@ export function ActivityCompletion({ complete, description, toggle }: Props) {
     }
 
     writing.current = true;
-    prepare();
-    setSaving(true);
+    setWanted(!complete);
     setInteracted(true);
+
     try {
       if (!(await toggle())) {
-        reset();
+        setWanted(undefined);
       }
     } finally {
       writing.current = false;
-      setSaving(false);
     }
   }
 
   return (
-    <button
-      ref={control}
-      type="button"
-      className="button small st-toggle"
-      aria-pressed={complete}
-      aria-busy={saving}
-      aria-disabled={saving}
-      data-motion={interacted || undefined}
-      aria-label={`${label}: ${description}`}
-      onClick={activate}
-    >
-      <span className="st-check" aria-hidden="true">
+    <label className="st-check" data-motion={interacted || undefined}>
+      <input
+        type="checkbox"
+        checked={wanted ?? complete}
+        aria-label={`Concluir: ${description}`}
+        aria-busy={wanted !== undefined || undefined}
+        onChange={() => void activate()}
+      />
+      <span className="st-check-mark" aria-hidden="true">
         <Icon name="correct" size={16} />
       </span>
-      {label}
-    </button>
+    </label>
   );
 }

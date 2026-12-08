@@ -1,4 +1,5 @@
 import { saveRecord } from "~/features/notebook/local";
+import { signedIn } from "~/ui/session";
 
 export interface Trial {
   prediction: string;
@@ -29,8 +30,12 @@ export const circuits = [
 export const current = (volts: number, ohms: number) =>
   (volts / ohms).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
 
-export function record(id: string, round: number, trial: Trial) {
-  return saveRecord("setting", `circuit:${id}:${round}`, {
+export async function record(id: string, round: number, trial: Trial) {
+  if (!signedIn()) {
+    return;
+  }
+
+  await saveRecord("setting", `circuit:${id}:${round}`, {
     ...trial,
     current: trial.volts / trial.ohms,
     round,
