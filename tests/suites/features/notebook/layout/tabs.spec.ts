@@ -48,6 +48,11 @@ test("as abas do caderno marcam a página aberta e contam o que pede atenção",
 
   for (const [path, label] of tabs) {
     await page.goto(`${site.origin}${path}`);
+    await expect(page.locator(".nb-tabs .nb-sync")).toHaveAttribute(
+      "title",
+      /^Sincronizado/u,
+    );
+    await expect(page.locator(".masthead .nb-sync")).toHaveCount(0);
 
     const strip = page.getByRole("navigation", { name: "Ferramentas do caderno" });
     await expect(strip.getByRole("link")).toHaveCount(tabs.length);
@@ -62,6 +67,34 @@ test("as abas do caderno marcam a página aberta e contam o que pede atenção",
       }),
     ).toBeVisible();
   }
+});
+
+test("as abas e as caixas do caderno não têm faixas decorativas", async ({
+  page,
+  context,
+}) => {
+  const { token } = await student(site);
+  await enter(context, site, token);
+  await page.goto(`${site.origin}/caderno/erros`);
+
+  const strokes = await page.evaluate(() => {
+    const current = document.querySelector('.nb-tabs-strip > a[aria-current="page"]');
+    const head = document.querySelector(".notebook .sheet-head");
+    const tab = current ? getComputedStyle(current, "::before") : null;
+
+    return {
+      tab: tab?.boxShadow,
+      head: head ? getComputedStyle(head, "::before").content : "",
+      icons: [
+        ...document.querySelectorAll(".nb-tabs-strip > a:not([aria-current]) .icon"),
+      ].map((icon) => getComputedStyle(icon).color),
+    };
+  });
+
+  expect(strokes.tab).toBe("none");
+  expect(strokes.head).toBe("none");
+  expect(strokes.icons).toHaveLength(3);
+  expect(new Set(strokes.icons).size).toBe(1);
 });
 
 test("o registro abre pela linha inteira e a remoção fica separada", async ({

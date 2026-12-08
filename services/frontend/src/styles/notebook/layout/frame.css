@@ -1,8 +1,11 @@
 .notebook {
   --nb-rule: 1.75rem;
-  --nb-line: color-mix(in srgb, var(--accent) 16%, transparent);
-  --nb-margin: color-mix(in srgb, var(--danger) 42%, transparent);
+  --nb-line: var(--line);
   --nb-pen: var(--danger);
+}
+
+.notebook .sheet-head::before {
+  content: none;
 }
 
 .nb-main {
@@ -14,27 +17,7 @@
 }
 
 .notebook > .masthead:has(+ .nb-tabs) {
-  margin-bottom: 0;
-  padding-bottom: var(--space-4);
-  border-bottom: 0;
-}
-
-.notebook > .masthead:has(+ .nb-tabs)::after {
-  content: none;
-}
-
-.nb-head-meta:empty {
-  display: none;
-}
-
-.notebook .masthead-copy > .nb-head-meta {
-  margin-top: 0;
-}
-
-@media (max-width: 720px) {
-  .notebook > .masthead:has(+ .nb-tabs) {
-    padding-bottom: var(--space-3);
-  }
+  margin-bottom: var(--gap-box);
 }
 
 @media (min-width: 481px) and (max-width: 720px) {

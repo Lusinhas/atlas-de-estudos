@@ -1,7 +1,3 @@
-.nb-mistake {
-  box-shadow: inset 2px 0 0 var(--nb-margin);
-}
-
 .nb-pen {
   color: var(--nb-pen);
   font-style: normal;

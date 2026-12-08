@@ -4,7 +4,6 @@ export interface Opening {
   title: string;
   label: string;
   icon: string;
-  tone: string;
   meta: string[];
   count?: keyof Summary;
 }
@@ -14,7 +13,6 @@ export const pages: Record<string, Opening> = {
     title: "Meu caderno",
     label: "Registros",
     icon: "notebook",
-    tone: "notebook",
     meta: [],
     count: "records",
   },
@@ -23,7 +21,6 @@ export const pages: Record<string, Opening> = {
     title: "Revisão espaçada",
     label: "Revisão espaçada",
     icon: "calendar",
-    tone: "study",
     meta: ["Retomadas em 2, 7 e 14 dias"],
     count: "due",
   },
@@ -32,7 +29,6 @@ export const pages: Record<string, Opening> = {
     title: "Caderno de erros",
     label: "Caderno de erros",
     icon: "flag",
-    tone: "mistakes",
     meta: ["Causas e próxima prática"],
     count: "mistakes",
   },
@@ -41,7 +37,6 @@ export const pages: Record<string, Opening> = {
     title: "Estudar sem rede",
     label: "Estudar sem rede",
     icon: "download",
-    tone: "exams",
     meta: ["Uma aula, cinco questões e as resoluções no aparelho"],
   },
 };

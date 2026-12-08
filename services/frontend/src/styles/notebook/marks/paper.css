@@ -4,13 +4,6 @@
   --nb-base: calc(var(--nb-rule) - 6px);
   background:
     linear-gradient(
-      to right,
-      transparent calc(var(--space-8) - 1px),
-      var(--nb-margin) calc(var(--space-8) - 1px),
-      var(--nb-margin) var(--space-8),
-      transparent var(--space-8)
-    ),
-    linear-gradient(
       to bottom,
       transparent var(--nb-base),
       var(--nb-line) var(--nb-base),
@@ -24,14 +17,14 @@
 
 .nb-ruled {
   min-height: calc(var(--nb-rule) * 5 + var(--nb-top) * 2);
-  padding: var(--nb-top) var(--space-3) var(--nb-top) var(--space-10);
+  padding: var(--nb-top) var(--space-3);
   background-attachment: local;
   resize: vertical;
 }
 
 .nb-guest-sheet {
   --nb-top: var(--space-4);
-  padding: var(--nb-top) var(--space-6) var(--space-5) var(--space-12);
+  padding: var(--nb-top) var(--pad-box) var(--space-5);
   border: 1px solid var(--line);
   border-radius: var(--radius-l);
   box-shadow: var(--depth-raise);
@@ -80,6 +73,6 @@
 @media (max-width: 720px) {
   .nb-guest-sheet {
     --nb-top: var(--space-3);
-    padding: var(--nb-top) var(--space-4) var(--space-4) var(--space-10);
+    padding: var(--nb-top) var(--pad-box) var(--space-4);
   }
 }

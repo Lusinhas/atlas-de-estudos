@@ -121,7 +121,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
 
-- [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a remoção sem conteúdo, a leitura por cursor, a recusa sem sessão e as frases do estado da sincronização.
+- [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a remoção sem conteúdo, a leitura por cursor, a recusa sem sessão e o estado discreto da sincronização, que só ganha texto quando pede atenção.
 - [imports.test.ts](../../services/frontend/tests/notebook/sync/imports.test.ts) — Oferece as anotações de antes da entrada, adia, adiciona sem apagar a origem, esquece o cofre local e não repete a oferta para outra conta.
 - [merge.test.ts](../../services/frontend/tests/notebook/sync/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
 

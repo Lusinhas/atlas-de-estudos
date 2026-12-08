@@ -37,7 +37,6 @@ export function describe(entry: Entry) {
   const body = String(value.body ?? value.text ?? value.writing ?? value.choice ?? "");
   const subject = String(value.subject ?? value.topic ?? "");
   const search = fold([title, body, subject, label].join(" "));
-  const passage = group === "note" && !value.notebookId && !!value.anchorLabel;
   const excerpt =
     group === "answer" && /^[a-z]$/i.test(body) ? `Alternativa ${body}` : body;
 
@@ -52,7 +51,6 @@ export function describe(entry: Entry) {
     body,
     excerpt,
     search,
-    passage,
     marks: flags(group, value),
     url: href(value.href),
   };

@@ -1,56 +1,51 @@
-import { type Status, useSyncStatus } from "~/features/notebook/sync";
+import { useEffect, useState } from "react";
+import { useSyncStatus } from "~/features/notebook/sync";
+import { Icon } from "~/ui/elements";
+import { describe } from "./label";
+
+const patience = 800;
 
 export function SyncStatus() {
   const status = useSyncStatus();
-  const [tone, label] = describe(status);
+  const slow = useLate(status.phase === "syncing" && !status.live, patience);
+  const shown = describe(status, slow);
 
   return (
-    <span className="nb-sync" data-tone={tone}>
-      <span className="led" aria-hidden="true" />
-      {label}
-    </span>
+    <p
+      className="nb-sync"
+      data-attention={shown.attention || undefined}
+      title={shown.attention ? undefined : shown.label}
+    >
+      <Icon name={shown.icon} size={16} />
+      {shown.attention ? (
+        <span>{shown.label}</span>
+      ) : (
+        <>
+          {shown.short && (
+            <span className="nb-sync-short" aria-hidden="true">
+              {shown.short}
+            </span>
+          )}
+          <span className="visually-hidden">{shown.label}</span>
+        </>
+      )}
+    </p>
   );
 }
 
-export function describe({ phase, live, lastSyncAt }: Status): [string, string] {
-  if (phase === "offline") {
-    return ["offline", "Sem conexão — as mudanças serão enviadas depois"];
-  }
+function useLate(flag: boolean, delay: number) {
+  const [late, setLate] = useState(false);
 
-  if (phase === "expired") {
-    return ["offline", "Entre de novo para sincronizar"];
-  }
+  useEffect(() => {
+    if (!flag) {
+      setLate(false);
+      return;
+    }
 
-  if (phase === "full") {
-    return ["offline", "Caderno cheio — remova registros para sincronizar"];
-  }
+    const timer = setTimeout(() => setLate(true), delay);
 
-  if (live && phase !== "failed") {
-    return ["live", "Sincronizado em tempo real"];
-  }
+    return () => clearTimeout(timer);
+  }, [flag, delay]);
 
-  if (phase === "syncing" || phase === "waiting") {
-    return ["busy", "Sincronizando…"];
-  }
-
-  if (phase === "failed") {
-    return ["offline", "Sincronização pendente"];
-  }
-
-  return ["done", `Sincronizado com sua conta${time(lastSyncAt)}`];
-}
-
-function time(value?: string) {
-  const date = value ? new Date(value) : null;
-
-  if (!date || !Number.isFinite(date.getTime())) {
-    return "";
-  }
-
-  const clock = date.toLocaleTimeString("pt-BR", {
-    hour: "2-digit",
-    minute: "2-digit",
-  });
-
-  return ` às ${clock}`;
+  return late;
 }

@@ -42,10 +42,6 @@
   color: var(--success);
 }
 
-.nb-step[data-state="done"] + .nb-step::before {
-  background: var(--success-line);
-}
-
 .nb-step[data-state="open"] > .nb-index {
   border-color: var(--choice-line);
   background: var(--choice);

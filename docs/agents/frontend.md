@@ -444,17 +444,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/layout/](../../services/frontend/src/features/notebook/layout/)**
 
 - [box.tsx](../../services/frontend/src/features/notebook/layout/box.tsx) — Monta a caixa `.sheet` do caderno com o título focável e a área de metadados.
-- [frame.tsx](../../services/frontend/src/features/notebook/layout/frame.tsx) — Compõe o caminho, o cabeçalho com a ação principal e o estado da sincronização, as abas e a coluna de conteúdo.
+- [frame.tsx](../../services/frontend/src/features/notebook/layout/frame.tsx) — Compõe o caminho, o cabeçalho com os metadados e a ação principal, as abas e a coluna de conteúdo.
 - [index.ts](../../services/frontend/src/features/notebook/layout/index.ts) — Expõe a caixa, a moldura, as abas e as aberturas das rotas.
-- [pages.ts](../../services/frontend/src/features/notebook/layout/pages.ts) — Define o título, o rótulo da aba, o ícone, o tom, os metadados e o contador de cada rota do caderno.
-- [tabs.tsx](../../services/frontend/src/features/notebook/layout/tabs.tsx) — Lista as ferramentas do caderno em abas de índice com a marca deslizante e os contadores de registros, revisões para hoje e erros.
+- [pages.ts](../../services/frontend/src/features/notebook/layout/pages.ts) — Define o título, o rótulo da aba, o ícone, os metadados e o contador de cada rota do caderno.
+- [tabs.tsx](../../services/frontend/src/features/notebook/layout/tabs.tsx) — Lista as ferramentas do caderno em abas de índice com a marca deslizante e os contadores de registros, revisões para hoje e erros, com o estado da sincronização no fim da faixa.
 
 **[features/notebook/live/](../../services/frontend/src/features/notebook/live/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/live/index.ts) — Liga a sincronização ao abrir o caderno da conta, agenda o envio depois das gravações e alterna socket, consulta a cada 10 s, rede e visibilidade.
+- [label.ts](../../services/frontend/src/features/notebook/live/label.ts) — Traduz a fase da sincronização em ícone, rótulo curto e texto completo e marca os estados que pedem atenção.
 - [schedule.ts](../../services/frontend/src/features/notebook/live/schedule.ts) — Executa uma troca por vez com trava entre abas, traduz as falhas em estados e avisa as telas quando algo chegou.
 - [socket.ts](../../services/frontend/src/features/notebook/live/socket.ts) — Mantém o WebSocket de `/api/notebook/live` com o id do cliente, batimento, espera exponencial com variação e parada ao fim da sessão.
-- [status.tsx](../../services/frontend/src/features/notebook/live/status.tsx) — Escreve o estado discreto da sincronização no cabeçalho do caderno.
+- [status.tsx](../../services/frontend/src/features/notebook/live/status.tsx) — Mostra o estado discreto da sincronização no fim das abas, com o texto na dica enquanto está em dia e por extenso quando pede atenção ou a troca demora.
 
 **[features/notebook/local/](../../services/frontend/src/features/notebook/local/)**
 

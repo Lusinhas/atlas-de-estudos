@@ -174,12 +174,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a entrada do visitante, a oferta de importação e o estado da sincronização.
 - [guest.css](../../services/frontend/src/styles/notebook/account/guest.css) — Põe o convite Entre para usar seu caderno ao lado da folha pautada e a empilha no celular, além da página antiga de sincronização.
 - [offer.css](../../services/frontend/src/styles/notebook/account/offer.css) — Desenha a oferta de adicionar as anotações do aparelho, a versão discreta depois de Agora não e a entrada e a saída animadas.
-- [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Dá ao estado da sincronização o indicador colorido de cada fase dentro da etiqueta do cabeçalho.
+- [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Deixa o estado da sincronização discreto no fim da faixa das abas, com ícone e rótulo curto, só o ícone no celular, e destaca o texto dos estados que pedem atenção.
 
 ### [notebook/base/](../../services/frontend/src/styles/notebook/base/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/base/index.ts) — Carrega a tipografia comum, os painéis expansíveis, a confirmação e os estados vazios do caderno.
-- [dialog.css](../../services/frontend/src/styles/notebook/base/dialog.css) — Ajusta a largura, o título com a faixa de alerta e o texto da confirmação, que entra e sai pela animação compartilhada do diálogo.
+- [dialog.css](../../services/frontend/src/styles/notebook/base/dialog.css) — Ajusta a largura, o título e o texto da confirmação, que entra e sai pela animação compartilhada do diálogo.
 - [empty.css](../../services/frontend/src/styles/notebook/base/empty.css) — Compõe os estados vazios com o ícone da área, o título, o texto e a ação em largura total no celular.
 - [fold.css](../../services/frontend/src/styles/notebook/base/fold.css) — Anima a abertura e o fechamento de painéis por linhas de grade e veste os capítulos expansíveis do leitor sem rede.
 - [type.css](../../services/frontend/src/styles/notebook/base/type.css) — Define campos, ícones de tipo, índices e os grupos numerados das listas do caderno.
@@ -189,7 +189,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/notebook/calendar/index.ts) — Carrega Para hoje, os grupos de habilidade e as etapas da revisão espaçada.
 - [plans.css](../../services/frontend/src/styles/notebook/calendar/plans.css) — Separa os grupos de habilidade do calendário e estica as ações do rodapé no celular.
 - [session.css](../../services/frontend/src/styles/notebook/calendar/session.css) — Organiza as questões que vencem hoje com entrada escalonada e a mensagem calma quando nada vence.
-- [steps.css](../../services/frontend/src/styles/notebook/calendar/steps.css) — Liga as etapas por um fio de linha do tempo e distingue as concluídas, disponíveis e futuras com transições de cor.
+- [steps.css](../../services/frontend/src/styles/notebook/calendar/steps.css) — Liga as etapas por um fio neutro de linha do tempo e distingue as concluídas, disponíveis e futuras com transições de cor.
 
 ### [notebook/exercise/](../../services/frontend/src/styles/notebook/exercise/)
 
@@ -208,16 +208,16 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura, as caixas, as abas e os contadores.
 - [box.css](../../services/frontend/src/styles/notebook/layout/box.css) — Recorta as caixas do caderno, separa as linhas por 1 px e define as linhas de espera, notas e avisos.
-- [count.css](../../services/frontend/src/styles/notebook/layout/count.css) — Reserva o espaço dos contadores das abas, revela os números ao chegarem e transforma as abas numa grade 2 x 2 no celular.
-- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara as cores do papel e da caneta, liga o cabeçalho às abas e põe Nova anotação ao lado do título no celular.
-- [tabs.css](../../services/frontend/src/styles/notebook/layout/tabs.css) — Desenha as abas de índice com cantos superiores, ícone no tom de cada ferramenta e a aba aberta sobre o fio do cabeçalho.
+- [count.css](../../services/frontend/src/styles/notebook/layout/count.css) — Desenha os contadores das abas como etiquetas neutras, com um ponto discreto nas revisões e nos erros, revela os números ao chegarem e transforma as abas numa grade 2 x 2 no celular.
+- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara as pautas neutras e a cor da caneta, aproxima o cabeçalho das abas e põe Nova anotação ao lado do título entre 481 e 720 px.
+- [tabs.css](../../services/frontend/src/styles/notebook/layout/tabs.css) — Alinha as abas e o estado da sincronização numa faixa, com ícones neutros, altura uniforme e a aba aberta na seleção cinza compartilhada.
 
 ### [notebook/marks/](../../services/frontend/src/styles/notebook/marks/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o papel pautado, o marca-texto e a caneta vermelha.
-- [highlight.css](../../services/frontend/src/styles/notebook/marks/highlight.css) — Pinta em marca-texto os trechos encontrados e o trecho de uma anotação e faz piscar a linha alterada em outro aparelho.
-- [paper.css](../../services/frontend/src/styles/notebook/marks/paper.css) — Desenha as linhas e a margem vermelha da folha pautada na escrita da anotação e na folha do visitante, com o texto sobre as linhas.
-- [pen.css](../../services/frontend/src/styles/notebook/marks/pen.css) — Marca em caneta vermelha a margem de cada erro, a resposta riscada e o motivo sublinhado.
+- [highlight.css](../../services/frontend/src/styles/notebook/marks/highlight.css) — Pinta em marca-texto os trechos encontrados e faz piscar a linha alterada em outro aparelho.
+- [paper.css](../../services/frontend/src/styles/notebook/marks/paper.css) — Desenha as pautas neutras da folha na escrita da anotação e na folha do visitante, com o texto sobre as linhas.
+- [pen.css](../../services/frontend/src/styles/notebook/marks/pen.css) — Marca em caneta vermelha a resposta riscada e o motivo sublinhado.
 
 ### [notebook/offline/](../../services/frontend/src/styles/notebook/offline/)
 
@@ -253,7 +253,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/notebook/review/index.ts) — Carrega o filtro por causa, as questões classificadas e a edição da classificação.
 - [classify.css](../../services/frontend/src/styles/notebook/review/classify.css) — Alinha o motivo e as ações da classificação numa faixa rebaixada abaixo das ações da questão.
 - [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com dados, título, correção, Praticar de novo e o botão de edição aberto.
-- [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Mostra as causas como filtros com contagem e barra de proporção e a escolhida em cinza suave.
+- [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Mostra as causas como filtros com contagem e barra neutra de proporção e a escolhida em cinza suave.
 
 ## [practice/](../../services/frontend/src/styles/practice/)
 

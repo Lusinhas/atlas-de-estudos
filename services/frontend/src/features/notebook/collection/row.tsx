@@ -36,10 +36,8 @@ export function Row({ item, term, leaving, left, remove }: Props) {
         </span>
         <div className="nb-record-copy">
           <Meta item={item} />
-          <h3 className={item.passage ? "nb-anchor" : undefined}>
-            <span>
-              <Marked text={item.title} term={term} />
-            </span>
+          <h3>
+            <Marked text={item.title} term={term} />
           </h3>
           {item.body && (
             <p className="nb-multiline">

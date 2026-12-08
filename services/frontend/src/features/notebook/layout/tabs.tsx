@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
+import { SyncStatus } from "~/features/notebook/live/status";
 import { type Summary, summary } from "~/features/notebook/local";
 import { useLoad } from "~/features/notebook/shared";
 import { Icon } from "~/ui/elements";
@@ -16,29 +17,31 @@ export function Tabs({ path }: { path: string }) {
   const { value } = useLoad<Summary | null>(summary, null);
 
   return (
-    <nav className="nb-tabs" aria-label="Ferramentas do caderno">
-      <div ref={strip} className="nb-tabs-strip" data-tab-strip>
-        {order.map((href) => {
-          const { label, icon, tone, count } = pages[href];
+    <div className="nb-tabs">
+      <nav className="nb-tabs-nav" aria-label="Ferramentas do caderno">
+        <div ref={strip} className="nb-tabs-strip" data-tab-strip>
+          {order.map((href) => {
+            const { label, icon, count } = pages[href];
 
-          return (
-            <a
-              key={href}
-              href={href}
-              data-tone={tone}
-              aria-current={href === path ? "page" : undefined}
-            >
-              <Icon name={icon} size={16} />
-              <span>
-                {label}
-                {count && <Spoken kind={count} value={value?.[count]} />}
-              </span>
-              {count && <Count kind={count} value={value?.[count]} />}
-            </a>
-          );
-        })}
-      </div>
-    </nav>
+            return (
+              <a
+                key={href}
+                href={href}
+                aria-current={href === path ? "page" : undefined}
+              >
+                <Icon name={icon} size={16} />
+                <span>
+                  {label}
+                  {count && <Spoken kind={count} value={value?.[count]} />}
+                </span>
+                {count && <Count kind={count} value={value?.[count]} />}
+              </a>
+            );
+          })}
+        </div>
+      </nav>
+      <SyncStatus />
+    </div>
   );
 }
 

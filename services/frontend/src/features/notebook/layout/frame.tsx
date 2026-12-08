@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { SyncStatus } from "~/features/notebook/live/status";
 import { PageHeader } from "~/ui/elements";
 import { Crumb } from "~/ui/page";
 import { pages } from "./pages";
@@ -32,14 +31,7 @@ function Head({ path, actions, guest }: HeadProps) {
   return (
     <>
       <Crumb trail={[...trail, { label: title }]} />
-      <PageHeader area="notebook" title={title} actions={actions}>
-        <p className="masthead-meta nb-head-meta">
-          {meta.map((item) => (
-            <span key={item}>{item}</span>
-          ))}
-          {!guest && <SyncStatus />}
-        </p>
-      </PageHeader>
+      <PageHeader area="notebook" title={title} meta={meta} actions={actions} />
     </>
   );
 }

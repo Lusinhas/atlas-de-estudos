@@ -10,7 +10,7 @@
 }
 
 .nb-cause {
-  --area: var(--danger);
+  --area: var(--text-faint);
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
