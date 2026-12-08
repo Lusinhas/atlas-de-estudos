@@ -50,7 +50,7 @@
 
 @media (max-width: 720px), (pointer: coarse) {
   .sim-stepper {
-    grid-template-columns: 48px 64px 48px;
+    grid-template-columns: 44px 64px 44px;
   }
 
   .sim-stepper button,
