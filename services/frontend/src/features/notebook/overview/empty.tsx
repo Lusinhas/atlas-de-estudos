@@ -1,9 +1,10 @@
 import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 
 const starts = [
-  ["/aulas", "lesson", "Anotar uma aula", "Salve notas no trecho que você lê."],
-  ["/questoes", "question", "Responder questões", "Respostas e erros ficam aqui."],
-  ["/redacoes", "essay", "Escrever uma redação", "Rascunhos guardados para depois."],
+  ["/aulas", "lesson", "Explorar aulas"],
+  ["/questoes", "question", "Responder questões"],
+  ["/redacoes", "essay", "Escrever uma redação"],
 ] as const;
 
 export function EmptyBook({ pending = false }: { pending?: boolean }) {
@@ -14,54 +15,38 @@ export function EmptyBook({ pending = false }: { pending?: boolean }) {
       aria-busy={pending || undefined}
       data-pending={pending || undefined}
     >
-      {pending ? (
-        <p className="nb-start-title" role="status">
-          <span className="visually-hidden">Abrindo seus registros…</span>
-          <span className="skeleton" aria-hidden="true" />
-        </p>
-      ) : (
-        <h3 id="nb-empty-title" className="nb-start-title">
-          Comece seu caderno
-        </h3>
-      )}
-      <ul>
-        {starts.map(([href, icon, title, text]) => (
-          <li key={href}>
-            {pending ? (
-              <Ghost />
-            ) : (
-              <div className="arrive">
-                <Start item={[href, icon, title, text]} />
-              </div>
-            )}
-          </li>
-        ))}
-      </ul>
+      <EmptyState
+        id="nb-empty-title"
+        icon="notebook"
+        title="Comece seu caderno"
+        actions={<Starts />}
+      >
+        As anotações, as respostas, as aulas concluídas e os rascunhos aparecem aqui
+        enquanto você estuda.
+      </EmptyState>
+      {pending && <Waiting />}
     </section>
   );
 }
 
-function Start({ item: [href, icon, title, text] }: { item: readonly string[] }) {
-  return (
-    <a className="row-link" href={href} data-invert="">
-      <Icon name={icon} size={20} />
-      <span>
-        <strong>{title}</strong>
-        <small>{text}</small>
-      </span>
-      <Icon name="arrow" size={16} />
+function Starts() {
+  return starts.map(([href, icon, label]) => (
+    <a key={href} className="button small" href={href}>
+      <Icon name={icon} size={16} />
+      {label}
     </a>
-  );
+  ));
 }
 
-function Ghost() {
+function Waiting() {
   return (
-    <span className="row-link nb-ghost" aria-hidden="true">
-      <span className="skeleton" />
-      <span>
-        <span className="skeleton" />
-        <span className="skeleton" />
-      </span>
-    </span>
+    <div className="nb-start-wait">
+      <p className="visually-hidden" role="status">
+        Abrindo seus registros…
+      </p>
+      <span className="skeleton" aria-hidden="true" />
+      <span className="skeleton" aria-hidden="true" />
+      <span className="skeleton" aria-hidden="true" />
+    </div>
   );
 }

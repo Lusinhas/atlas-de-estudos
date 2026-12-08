@@ -558,7 +558,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
 - [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título no campo simples que se abre no topo dos registros.
-- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno com caminhos para aulas, questões e redações e, antes da leitura, o mesmo desenho em esqueleto e na mesma altura.
+- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob um esqueleto, para ocupar a mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [offer.tsx](../../services/frontend/src/features/notebook/overview/offer.tsx) — Oferece adicionar à conta as anotações guardadas antes de entrar, com Adicionar e Agora não.
 - [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a oferta de importação, a contagem dos registros, a escrita e a coleção.
@@ -590,7 +590,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [errors.tsx](../../services/frontend/src/features/notebook/review/errors.tsx) — Monta as questões classificadas com o filtro por causa e devolve o foco ao título quando a última classificação sai. As questões que saem ao trocar a causa esperam a saída com `useLeaving`. Sem classificações, mostra o estado vazio padrão com **Praticar questões**.
 - [index.ts](../../services/frontend/src/features/notebook/review/index.ts) — Expõe a tela do caderno de erros.
-- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a matéria e a data, a resposta riscada e o motivo em caneta vermelha em linhas de metadados, Praticar de novo e a edição da classificação.
+- [mistake.tsx](../../services/frontend/src/features/notebook/review/mistake.tsx) — Apresenta uma questão classificada com a matéria e a data, **Sua resposta** com o × neutro e **Motivo** como pares de rótulo e valor em tons neutros numa linha de metadados, Praticar de novo e a edição da classificação.
 - [practice.tsx](../../services/frontend/src/features/notebook/review/practice.tsx) — Procura outra questão do assunto, leva o foco à questão encontrada e agenda a revisão espaçada.
 - [reasons.tsx](../../services/frontend/src/features/notebook/review/reasons.tsx) — Filtra as questões por causa com etiquetas de seleção e contagem e oferece a edição ou a remoção da classificação.
 
@@ -657,7 +657,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/offline/library/index.ts) — Expõe a página da biblioteca sem rede e reexporta a consulta ao catálogo.
 - [page.tsx](../../services/frontend/src/features/offline/library/page.tsx) — Compõe Estudar sem rede com o aviso de suporte do navegador, Baixar um conjunto primeiro, o catálogo vazio no estado vazio padrão com Explorar aulas e a biblioteca do aparelho, com as abas do caderno para quem entrou.
 - [picker.tsx](../../services/frontend/src/features/offline/library/picker.tsx) — Conduz a escolha da aula, já com a preseleção de ?aula=, o tamanho calculado ao escolher e Baixar no aparelho, em três etapas animadas.
-- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com Abrir sem rede como ação de cada linha e Remover separado. Um download removido sai com esmaecimento e encolhe antes de deixar a lista, por `useLeaving`.
+- [saved.tsx](../../services/frontend/src/features/offline/library/saved.tsx) — Mostra os conjuntos salvos com Abrir sem rede como ação de cada linha e Remover separado, ou o estado vazio padrão **Nenhum conjunto neste aparelho**. Um download removido sai com esmaecimento e encolhe antes de deixar a lista, por `useLeaving`.
 - [state.ts](../../services/frontend/src/features/offline/library/state.ts) — Mantém a aula escolhida, consulta o conjunto ao escolher, calcula o tamanho e guarda o pacote no aparelho.
 
 **[features/offline/questions/](../../services/frontend/src/features/offline/questions/)**
@@ -674,7 +674,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
 - [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Resolve a sessão do leitor, carrega o pacote pelo identificador e prepara endereços locais para as imagens.
-- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, com a marca configurada sem link e **Aulas baixadas** só quando uma aula está aberta, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade. Sem aula no endereço, lista as aulas baixadas no aparelho, ou mostra o estado vazio **Nenhuma aula baixada neste aparelho** com o caminho para baixar.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, com a marca configurada sem link e **Aulas baixadas** só quando uma aula está aberta, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade. Sem aula no endereço, abre com o cabeçalho de página **Aulas baixadas**, alinhado à marca da barra, e a caixa **Neste aparelho** com as aulas baixadas e **Gerenciar downloads quando estiver online** no rodapé, ou com o estado vazio padrão **Nenhuma aula baixada neste aparelho** e o caminho para baixar.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 

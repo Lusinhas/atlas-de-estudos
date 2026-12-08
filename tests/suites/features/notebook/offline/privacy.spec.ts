@@ -22,6 +22,8 @@ import {
 
 test.describe.configure({ mode: "serial", timeout: 120_000 });
 
+const empty = "Nenhum conjunto neste aparelho";
+
 let site: Site;
 let context: BrowserContext;
 let page: Page;
@@ -45,7 +47,7 @@ test.afterAll(async () => {
 test("a conta guarda o leitor sem a sessão e lê offline o que baixou", async () => {
   await enter(context, site, ana.token);
   await page.goto(`${site.origin}/caderno/sem-rede`);
-  await expect(page.getByText("Você ainda não baixou um conjunto.")).toBeVisible();
+  await expect(page.getByRole("heading", { name: empty })).toBeVisible();
   await seed(page, [
     {
       collection: "note",
@@ -131,7 +133,7 @@ test("outra conta no mesmo aparelho não encontra as leituras da anterior", asyn
   const bia = await student(site);
   await enter(context, site, bia.token);
   await page.goto(`${site.origin}/caderno/sem-rede`);
-  await expect(page.getByText("Você ainda não baixou um conjunto.")).toBeVisible();
+  await expect(page.getByRole("heading", { name: empty })).toBeVisible();
   expect((await traces(page)).stores).not.toContain(`${accountStores}${ana.id}`);
 
   await page.goto(readerFor(site.origin, lesson));

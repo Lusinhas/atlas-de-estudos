@@ -75,14 +75,15 @@ function Correction({ attempt }: { attempt: Attempt }) {
   const reason = reasons[reasonKey(attempt.reason ?? "")] ?? attempt.reason;
 
   return (
-    <p className="meta">
+    <p className="meta nb-outcome">
       {attempt.choice && attempt.correct === false && (
         <span>
-          Sua resposta <s className="nb-pen">{attempt.choice.toUpperCase()}</s>
+          <Icon name="close" size={14} />
+          Sua resposta: <strong>{attempt.choice.toUpperCase()}</strong>
         </span>
       )}
       <span>
-        Motivo <em className="nb-pen">{reason}</em>
+        Motivo: <strong>{reason}</strong>
       </span>
     </p>
   );

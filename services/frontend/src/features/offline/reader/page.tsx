@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
+import { Box } from "~/features/notebook/layout";
 import { resolveReader } from "~/features/notebook/owner";
 import { downloads, type Item, readerUrl } from "~/features/offline";
 import { size } from "~/features/offline/library/state";
 import { Exercise } from "~/features/offline/questions";
 import { Brand } from "~/ui/brand";
 import { Icon, PageHeader } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 import { Chapters } from "./chapters";
 import { usePacket } from "./packet";
 
@@ -59,14 +61,29 @@ function Lesson({ id }: { id: string }) {
 
 function Library() {
   const items = useLibrary();
+  const count = items?.length === 1 ? "1 aula" : `${items?.length} aulas`;
 
   return (
-    <section className="nb-box nb-reader-status" aria-labelledby="nb-library-title">
-      <h1 id="nb-library-title">Aulas baixadas</h1>
-      {items === null && <p role="status">Consultando as aulas deste aparelho…</p>}
-      {items?.length === 0 && <Nothing />}
-      {!!items?.length && <Saved items={items} />}
-    </section>
+    <>
+      <PageHeader
+        area="notebook"
+        title="Aulas baixadas"
+        description="As aulas guardadas neste aparelho abrem mesmo sem conexão."
+      />
+      <Box
+        id="nb-library-title"
+        title="Neste aparelho"
+        meta={!!items?.length && <p>{count}</p>}
+      >
+        {items === null && (
+          <p className="nb-note" role="status">
+            Consultando as aulas deste aparelho…
+          </p>
+        )}
+        {items?.length === 0 && <Nothing />}
+        {!!items?.length && <Saved items={items} />}
+      </Box>
+    </>
   );
 }
 
@@ -106,27 +123,34 @@ function Saved({ items }: { items: Item[] }) {
           </li>
         ))}
       </ul>
-      <a className="button" href={manager}>
-        <Icon name="download" size={16} />
-        Gerenciar downloads quando estiver online
-      </a>
+      <footer className="sheet-foot">
+        <a className="button small" href={manager}>
+          <Icon name="download" size={16} />
+          Gerenciar downloads quando estiver online
+        </a>
+      </footer>
     </>
   );
 }
 
 function Nothing() {
+  const action = (
+    <a className="button primary" href={manager}>
+      <Icon name="download" size={16} />
+      Baixar aulas para estudar sem rede
+    </a>
+  );
+
   return (
-    <div className="empty arrive">
-      <Icon name="download" size={20} />
-      <h2>Nenhuma aula baixada neste aparelho</h2>
-      <p>
+    <div className="arrive">
+      <EmptyState
+        icon="download"
+        title="Nenhuma aula baixada neste aparelho"
+        actions={action}
+      >
         Com conexão, abra Estudar sem rede no caderno e baixe um conjunto para ler aqui
         sem internet.
-      </p>
-      <a className="button primary" href={manager}>
-        <Icon name="download" size={16} />
-        Baixar aulas para estudar sem rede
-      </a>
+      </EmptyState>
     </div>
   );
 }

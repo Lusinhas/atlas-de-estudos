@@ -190,13 +190,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/layout/index.ts) — Carrega a moldura e as caixas.
 - [box.css](../../services/frontend/src/styles/notebook/layout/box.css) — Recorta as caixas do caderno, separa as linhas por 1 px e define as linhas de espera, notas e avisos.
-- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Declara a cor da caneta, afasta o aviso da sincronização das caixas, deixa o espaço entre as seções de configuração só com o fio compartilhado e estende a ação principal no celular.
+- [frame.css](../../services/frontend/src/styles/notebook/layout/frame.css) — Afasta o aviso da sincronização das caixas, deixa o espaço entre as seções de configuração só com o fio compartilhado e estende a ação principal no celular.
 
 ### [notebook/marks/](../../services/frontend/src/styles/notebook/marks/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o marca-texto e a caneta vermelha.
+- [index.ts](../../services/frontend/src/styles/notebook/marks/index.ts) — Carrega o marca-texto.
 - [highlight.css](../../services/frontend/src/styles/notebook/marks/highlight.css) — Pinta em marca-texto os trechos encontrados e faz piscar a linha alterada em outro aparelho.
-- [pen.css](../../services/frontend/src/styles/notebook/marks/pen.css) — Marca em caneta vermelha a resposta riscada e o motivo sublinhado.
 
 ### [notebook/offline/](../../services/frontend/src/styles/notebook/offline/)
 
@@ -209,7 +208,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega a escrita da anotação e o estado inicial do caderno.
 - [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Estiliza a faixa de escrita no topo dos registros e o giro do ícone de Nova anotação.
-- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Desenha Comece seu caderno com caminhos em linhas de ícone monocromático e o esqueleto de mesma altura enquanto os registros abrem.
+- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Esconde o estado vazio Comece seu caderno enquanto os registros abrem, com o esqueleto do ladrilho, do título e da frase por cima e na mesma altura, e o revela com esmaecimento.
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 
@@ -217,7 +216,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
 - [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Emoldura os capítulos com a barra de título e formata passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
 - [examples.css](../../services/frontend/src/styles/notebook/reader/examples.css) — Aplica às janelas de exemplos do leitor sem rede o tamanho de leitura e a barra expansível da resolução que o leitor online reserva à sua página.
-- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura sem recortar a faixa de título, espaça capítulos e questões, define o aviso de indisponibilidade e, nas aulas baixadas, a lista de linhas navegáveis com o título e o tamanho e o estado vazio sem recuo extra.
+- [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura na mesma medida da barra, com o conteúdo alinhado à marca, espaça capítulos e questões, define o aviso de indisponibilidade sem recuo próprio e, nas aulas baixadas, as linhas navegáveis com o título e o tamanho dentro da caixa **Neste aparelho**.
 
 ### [notebook/records/](../../services/frontend/src/styles/notebook/records/)
 
@@ -231,7 +230,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/review/index.ts) — Carrega o filtro por causa, as questões classificadas e a edição da classificação.
 - [classify.css](../../services/frontend/src/styles/notebook/review/classify.css) — Alinha o motivo e as ações da classificação numa faixa rebaixada abaixo das ações da questão.
-- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com as linhas de metadados, o título, Praticar de novo e o botão de edição aberto.
+- [errors.css](../../services/frontend/src/styles/notebook/review/errors.css) — Organiza cada questão classificada com as linhas de metadados, o título, os valores de **Sua resposta** e **Motivo** em `--text` com o × em tom discreto, Praticar de novo e o botão de edição aberto.
 - [stats.css](../../services/frontend/src/styles/notebook/review/stats.css) — Põe numa faixa rebaixada as causas como etiquetas de seleção compartilhadas com contagem, na altura dos controles, e a escolhida em cinza suave.
 
 ## [practice/](../../services/frontend/src/styles/practice/)

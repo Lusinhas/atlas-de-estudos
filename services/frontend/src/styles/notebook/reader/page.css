@@ -12,10 +12,6 @@
   padding-inline: max(var(--page-gutter), (100% - 52rem) / 2);
 }
 
-.nb-reader:has(> .masthead) {
-  padding-top: 0;
-}
-
 .nb-reader > .masthead {
   margin-bottom: 0;
 }
@@ -35,7 +31,6 @@
   display: grid;
   justify-items: start;
   gap: var(--space-3);
-  padding: var(--space-6) var(--space-5);
 }
 
 .nb-reader-status > h1 {
@@ -46,25 +41,8 @@
   color: var(--text-soft);
 }
 
-.nb-reader-status > .empty {
-  width: 100%;
-  padding: var(--space-2) 0 0;
-}
-
-.nb-library {
-  width: 100%;
-  overflow: clip;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-m);
-  background: var(--surface);
-}
-
-.nb-library > li + li {
-  border-top: 1px solid var(--line);
-}
-
 .nb-library .row-link {
-  padding-inline: var(--space-4);
+  padding-inline: var(--pad-box);
 }
 
 .nb-library .row-link > span {
@@ -92,9 +70,5 @@
   .nb-reader {
     gap: var(--space-6);
     padding-block: var(--space-6) var(--space-12);
-  }
-
-  .nb-reader-status {
-    padding-inline: var(--space-4);
   }
 }
