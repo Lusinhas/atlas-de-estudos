@@ -41,7 +41,6 @@ export function Register({ state, login, onRegistered }: RegisterProps) {
   return (
     <IdentityPanel
       title="Criar conta de estudante"
-      scene="enrollment"
       back={login}
       description={description}
     >
@@ -54,7 +53,7 @@ export function Register({ state, login, onRegistered }: RegisterProps) {
 
 function Closed({ login }: { login: string }) {
   return (
-    <IdentityPanel title="Cadastro fechado" scene="enrollment" back={login}>
+    <IdentityPanel title="Cadastro fechado" back={login}>
       <p className="notice">
         <Icon name="lock" size={16} />
         Novas contas não estão sendo aceitas no momento. Quem já tem conta pode entrar
@@ -66,7 +65,7 @@ function Closed({ login }: { login: string }) {
 
 function Received({ login }: { login: string }) {
   return (
-    <IdentityPanel title="Cadastro recebido" scene="enrollment">
+    <IdentityPanel title="Cadastro recebido">
       <p className="notice success" role="status">
         <Icon name="success" size={16} />
         Solicitação recebida. Entre com seu e-mail e senha.

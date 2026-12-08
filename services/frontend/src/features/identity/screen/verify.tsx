@@ -23,7 +23,6 @@ export function Verify({ login }: { login: string }) {
   return (
     <IdentityPanel
       title={done ? "E-mail confirmado" : "Verificar e-mail"}
-      scene="confirmation"
       back={done ? undefined : login}
       step={step}
     >

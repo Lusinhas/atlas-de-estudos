@@ -5,7 +5,7 @@ import { Inbox, Login, Register, Verify } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
 
 import { useSignupNavigation } from "./navigation";
-import { settingsScreen, titles } from "./route";
+import { entryLead, settingsScreen, titles } from "./route";
 import { IdentityPanel } from "./status";
 
 export function Identity({ url: address, data }: PageProps) {
@@ -34,18 +34,18 @@ export function Identity({ url: address, data }: PageProps) {
 
   if (screen === "entrar") {
     return (
-      <IdentityPanel title={titles.entrar} scene="access" back="/">
+      <IdentityPanel title={titles.entrar} back="/" description={entryLead}>
         <Login initial={state} url={url} />
       </IdentityPanel>
     );
   }
 
   return (
-    <IdentityPanel title={titles[screen]} scene="recovery" back={login}>
+    <IdentityPanel title={titles[screen]} back={login}>
       {screen === "recuperar" ? (
-        <Recover available={state.passwordRecoveryAvailable} />
+        <Recover available={state.passwordRecoveryAvailable} login={login} />
       ) : (
-        <Reset available={state.passwordRecoveryAvailable} />
+        <Reset available={state.passwordRecoveryAvailable} login={login} />
       )}
     </IdentityPanel>
   );

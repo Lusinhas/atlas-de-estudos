@@ -10,7 +10,6 @@ export function Inbox({ login, recipient }: { login: string; recipient?: string 
   return (
     <IdentityPanel
       title="Confira seu e-mail"
-      scene="confirmation"
       back={login}
       description="Abra a mensagem do Atlas e siga o link para confirmar seu endereço. O link é válido por 30 minutos."
     >

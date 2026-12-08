@@ -11,14 +11,7 @@ export const titles: Record<string, string> = {
   verificar: "Verificar e-mail",
 };
 
-export const scenes = {
-  access: { icon: "login" },
-  enrollment: { icon: "enroll" },
-  confirmation: { icon: "mail" },
-  recovery: { icon: "key" },
-};
-
-export type Scene = keyof typeof scenes;
+export const entryLead = "Use o e-mail e a senha da sua conta do Atlas.";
 
 export function accountScreen(url: URL, authenticated: boolean) {
   const route =

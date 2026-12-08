@@ -3,12 +3,31 @@ import { Action, Field, Secret } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 
 export function Login() {
+  return <StaffPanel done={() => location.reload()} />;
+}
+
+export function StaffPanel({ done }: { done: () => void }) {
   return (
     <IdentityPanel
       title="Acesso da equipe"
-      scene="access"
       description="Entre para revisar e publicar o material da plataforma."
     >
+      <StaffForm done={done} />
+    </IdentityPanel>
+  );
+}
+
+function StaffForm({ done }: { done: () => void }) {
+  async function signIn(form: FormData) {
+    await request("login", "POST", "", {
+      username: form.get("usuario"),
+      password: form.get("senha"),
+    });
+    done();
+  }
+
+  return (
+    <>
       <Action
         label="Entrar na administração"
         perform={signIn}
@@ -25,16 +44,8 @@ export function Login() {
         <Secret name="senha" label="Senha" />
       </Action>
       <p className="identity-switch">
-        Estuda no Atlas? <a href="/entrar">Entre com a sua conta de estudante</a>.
+        Estuda no Atlas? <a href="/entrar">Entrar como estudante</a>
       </p>
-    </IdentityPanel>
+    </>
   );
-}
-
-async function signIn(form: FormData) {
-  await request("login", "POST", "", {
-    username: form.get("usuario"),
-    password: form.get("senha"),
-  });
-  location.reload();
 }

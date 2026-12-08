@@ -5,11 +5,16 @@ import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verific
 
 export const recoveryLink = "/?conta=recuperar";
 
-export function Recover({ available }: { available: boolean }) {
+interface RecoverProps {
+  available: boolean;
+  login: string;
+}
+
+export function Recover({ available, login }: RecoverProps) {
   const [result, setResult] = useState<"sent" | "unavailable">();
 
   if (!available || result === "unavailable") {
-    return <RecoveryUnavailable />;
+    return <RecoveryUnavailable login={login} />;
   }
 
   async function send(form: FormData, signal: AbortSignal) {

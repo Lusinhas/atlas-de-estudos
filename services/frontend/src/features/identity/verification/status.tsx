@@ -34,11 +34,30 @@ export function RecoveryStatus({ heading, tone, actions, children }: StatusProps
   );
 }
 
-export function RecoveryUnavailable() {
+const steps = [
+  "Peça à equipe responsável pelo Atlas que redefina a sua senha.",
+  "Entre com a senha nova e troque-a em Minha conta, na página Segurança.",
+];
+
+export function RecoveryUnavailable({ login }: { login: string }) {
   return (
-    <RecoveryStatus heading="Recuperação indisponível" tone="warning">
-      A recuperação por e-mail não está disponível nesta instalação. Se precisar de
-      ajuda, fale com a equipe responsável.
-    </RecoveryStatus>
+    <div className="identity-status">
+      <p className="identity-lead" role="status">
+        Esta instalação não envia e-mails de recuperação.
+      </p>
+      <section className="identity-next" aria-labelledby="recuperacao-passos">
+        <h2 id="recuperacao-passos">Como voltar a entrar</h2>
+        <ol>
+          {steps.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
+        </ol>
+      </section>
+      <div className="identity-actions">
+        <a className="button primary" href={login}>
+          Voltar para o login
+        </a>
+      </div>
+    </div>
   );
 }
