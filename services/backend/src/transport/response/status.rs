@@ -4,6 +4,8 @@ use serde_json::{Value, json};
 
 pub type Result<T> = std::result::Result<T, Failure>;
 
+pub type Reply = Result<axum::Json<Value>>;
+
 #[derive(Debug)]
 pub struct Failure(pub u16, pub &'static str, pub &'static str);
 
@@ -26,6 +28,10 @@ impl Failure {
 
     pub fn missing() -> Self {
         Self(404, "NOT_FOUND", "O registro solicitado não existe.")
+    }
+
+    pub fn pending() -> Self {
+        Self(409, "TRANSCRIPTION_PENDING", "Transcrição em conferência.")
     }
 
     pub fn conflict() -> Self {

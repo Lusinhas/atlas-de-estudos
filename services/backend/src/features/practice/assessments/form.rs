@@ -3,11 +3,11 @@ use serde_json::{Value, json};
 use sha2::Digest;
 
 use crate::platform::store::{Store, field, object};
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
-pub fn unavailable() -> Error {
-    Error(
-        axum::http::StatusCode::NOT_FOUND,
+pub fn unavailable() -> Failure {
+    Failure(
+        404,
         "NO_ASSESSMENT",
         "Verificação indisponível para esta aula.",
     )
@@ -34,7 +34,7 @@ pub async fn read(
     Ok(axum::Json(form))
 }
 
-pub async fn load(db: &Store, id: &str) -> Result<Value, Error> {
+pub async fn load(db: &Store, id: &str) -> Result<Value, Failure> {
     let row = db
         .rows(
             "SELECT json_extract(s.document,'$.assessment') AS \"@assessment\"
@@ -72,7 +72,7 @@ pub async fn load(db: &Store, id: &str) -> Result<Value, Error> {
     }))
 }
 
-async fn from_question(db: &Store, key: &str) -> Result<Value, Error> {
+async fn from_question(db: &Store, key: &str) -> Result<Value, Failure> {
     let row = db
         .rows("SELECT id FROM atlas_answer_key WHERE sourceKey=?", &[key])
         .await?

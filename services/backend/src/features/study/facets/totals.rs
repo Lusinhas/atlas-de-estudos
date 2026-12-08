@@ -2,7 +2,7 @@ use serde_json::{Value, json};
 
 use crate::features::study::reading::cards::{STRATEGY_COURSE, scope};
 use crate::platform::store::Store;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 const AREAS: &str = r#"
     SELECT
@@ -43,7 +43,7 @@ pub(crate) const COURSES: &str = r#"
     ORDER BY c.position, c.title
 "#;
 
-pub async fn lessons(db: &Store, strategy: bool) -> Result<Value, Error> {
+pub async fn lessons(db: &Store, strategy: bool) -> Result<Value, Failure> {
     let scope = scope(strategy);
     let [areas, kinds, courses] =
         [AREAS, KINDS, COURSES].map(|query| query.replace("{scope}", scope));

@@ -18,7 +18,7 @@ use crate::{
         writing::works::Collection,
     },
     platform::store::Store,
-    transport::{Error, Reply, params::Params},
+    transport::{Reply, params::Params, response::Failure},
 };
 
 #[send]
@@ -32,7 +32,7 @@ pub async fn search(
     let search = p.one("search").unwrap_or("").trim();
 
     if !(2..=160).contains(&search.chars().count()) {
-        return Err(Error::input());
+        return Err(Failure::input());
     }
 
     let page = (1, p.number("limit", 12, 20).unwrap_or(12));
@@ -50,8 +50,8 @@ pub async fn search(
 pub(super) async fn items(
     view: Visibility,
     section: Section,
-    list: impl Future<Output = Result<Value, Error>>,
-) -> Result<Value, Error> {
+    list: impl Future<Output = Result<Value, Failure>>,
+) -> Result<Value, Failure> {
     if !view.shows(section) {
         return Ok(json!([]));
     }

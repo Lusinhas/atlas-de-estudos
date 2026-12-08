@@ -13,7 +13,7 @@ pub async fn list(
     db: &Store,
     p: &Params,
     page: (u32, u32),
-) -> Result<Value, crate::transport::Error> {
+) -> Result<Value, crate::transport::response::Failure> {
     let mut f = crate::platform::store::Filter::default();
 
     f.require("id NOT IN (SELECT examId FROM atlas_hidden_supplement)");
@@ -86,7 +86,7 @@ pub async fn read(
     let mut exam = exams
         .into_iter()
         .next()
-        .ok_or_else(crate::transport::Error::missing)?;
+        .ok_or_else(crate::transport::response::Failure::missing)?;
     exam["metadata"] = super::super::metadata::exam(&exam["metadata"]);
 
     for row in &mut items {

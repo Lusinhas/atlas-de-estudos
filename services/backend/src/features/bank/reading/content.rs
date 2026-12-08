@@ -1,7 +1,7 @@
 use serde_json::Value;
 
 use crate::platform::store::Store;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 const ITEM: &str = "
     WITH booklet AS (
@@ -36,11 +36,11 @@ const SOLUTION: &str = "SELECT id,title,steps AS \"@steps\",why,parts AS \"@part
     source_provider sourceProvider,source_url sourceUrl,source_page sourcePage,
     author,kind FROM question_solutions WHERE question_id=? ORDER BY id LIMIT 1";
 
-pub async fn read(db: &Store, id: &str, exam: Option<&str>) -> Result<Value, Error> {
+pub async fn read(db: &Store, id: &str, exam: Option<&str>) -> Result<Value, Failure> {
     load(db, id, exam, ITEM).await
 }
 
-pub(crate) async fn graded(db: &Store, id: &str) -> Result<Value, Error> {
+pub(crate) async fn graded(db: &Store, id: &str) -> Result<Value, Failure> {
     let query = format!("{ITEM} JOIN atlas_answer_key k ON k.id=c.id");
     load(db, id, None, &query).await
 }
@@ -50,7 +50,7 @@ async fn load(
     id: &str,
     exam: Option<&str>,
     query: &str,
-) -> Result<Value, Error> {
+) -> Result<Value, Failure> {
     let [rows, choices, solutions] = db
         .batch([
             (query, &[id, exam.unwrap_or("")]),
@@ -58,10 +58,10 @@ async fn load(
             (SOLUTION, &[id]),
         ])
         .await?;
-    let mut q = rows.into_iter().next().ok_or_else(Error::missing)?;
+    let mut q = rows.into_iter().next().ok_or_else(Failure::missing)?;
 
     if crate::platform::store::field(&mut q, "visible") != 1 {
-        return Err(Error::pending());
+        return Err(Failure::pending());
     }
 
     crate::features::bank::exams::apply_variant(&mut q);

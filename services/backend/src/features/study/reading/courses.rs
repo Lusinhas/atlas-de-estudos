@@ -76,13 +76,16 @@ pub async fn read(
     Path(slug): Path<String>,
 ) -> crate::transport::Reply {
     if slug == STRATEGY_COURSE {
-        return Err(crate::transport::Error::missing());
+        return Err(crate::transport::response::Failure::missing());
     }
 
     Ok(axum::Json(detail(&Store::open(&env)?, &slug).await?))
 }
 
-pub async fn detail(db: &Store, slug: &str) -> Result<Value, crate::transport::Error> {
+pub async fn detail(
+    db: &Store,
+    slug: &str,
+) -> Result<Value, crate::transport::response::Failure> {
     let mut course = db.one(COURSE, &[slug]).await?;
     let mut stages = db.rows(STAGES, &[slug]).await?;
     let rows = db.rows(MEMBERS, &[text(&course, "id"), slug]).await?;

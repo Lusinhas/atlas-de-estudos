@@ -68,7 +68,7 @@ pub async fn list(
     db: &crate::platform::store::Store,
     p: &Params,
     page: (u32, u32),
-) -> Result<serde_json::Value, crate::transport::Error> {
+) -> Result<serde_json::Value, crate::transport::response::Failure> {
     let order = match p.one("sort") {
         Some("oldest") => "_year, _exam, number, id",
         Some("difficulty") => {
@@ -91,7 +91,7 @@ pub(super) async fn projected(
     filter: &Filter,
     order: &str,
     page: (u32, u32),
-) -> Result<serde_json::Value, crate::transport::Error> {
+) -> Result<serde_json::Value, crate::transport::response::Failure> {
     let condition = filter.condition();
     let (number, size) = page;
     let offset = (number - 1) * size;

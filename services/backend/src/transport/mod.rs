@@ -3,4 +3,5 @@ pub mod request;
 pub mod response;
 
 pub use request::params;
-pub use response::{Error, Reply, finish, missing};
+pub(crate) use response::Reply;
+pub use response::{finish, missing};

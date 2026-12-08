@@ -1,12 +1,12 @@
 use serde_json::Value;
 
 use super::decode;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 pub struct Store(worker::D1Database);
 
 impl Store {
-    pub fn open(env: &worker::Env) -> Result<Self, Error> {
+    pub fn open(env: &worker::Env) -> Result<Self, Failure> {
         Ok(Self(env.d1("DB")?))
     }
 
@@ -14,7 +14,7 @@ impl Store {
         &self,
         sql: &str,
         args: &[&str],
-    ) -> Result<worker::D1PreparedStatement, Error> {
+    ) -> Result<worker::D1PreparedStatement, Failure> {
         let bindings: Vec<_> = args
             .iter()
             .map(|s| worker::wasm_bindgen::JsValue::from_str(s))
@@ -23,23 +23,23 @@ impl Store {
         Ok(self.0.prepare(sql).bind(&bindings)?)
     }
 
-    pub async fn rows(&self, sql: &str, args: &[&str]) -> Result<Vec<Value>, Error> {
+    pub async fn rows(&self, sql: &str, args: &[&str]) -> Result<Vec<Value>, Failure> {
         let result = self.prepare(sql, args)?.all().await?;
         Ok(result.results::<Value>()?.into_iter().map(decode).collect())
     }
 
-    pub async fn one(&self, sql: &str, args: &[&str]) -> Result<Value, Error> {
+    pub async fn one(&self, sql: &str, args: &[&str]) -> Result<Value, Failure> {
         self.rows(sql, args)
             .await?
             .into_iter()
             .next()
-            .ok_or_else(Error::missing)
+            .ok_or_else(Failure::missing)
     }
 
     pub async fn batch<const N: usize>(
         &self,
         commands: [(&str, &[&str]); N],
-    ) -> Result<[Vec<Value>; N], Error> {
+    ) -> Result<[Vec<Value>; N], Failure> {
         let mut statements = Vec::with_capacity(N);
 
         for (sql, bindings) in commands {
@@ -56,7 +56,7 @@ impl Store {
         filter: &super::Filter,
         order: &str,
         (page, size): (u32, u32),
-    ) -> Result<Value, Error> {
+    ) -> Result<Value, Failure> {
         let selection = format!("FROM {table} WHERE {}", filter.condition());
         let offset = (page - 1) * size;
         let count = format!("SELECT count(*) AS n {selection}");
@@ -72,7 +72,7 @@ impl Store {
         sql: &str,
         filter: &super::Filter,
         (page, size): (u32, u32),
-    ) -> Result<Value, Error> {
+    ) -> Result<Value, Failure> {
         let args = filter.bindings();
 
         let [counts, items] = self.batch([(count, &args), (sql, &args)]).await?;

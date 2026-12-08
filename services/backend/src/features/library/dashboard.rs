@@ -14,7 +14,7 @@ use crate::{
         writing::works::Collection,
     },
     platform::store::Store,
-    transport::{Error, Reply, params::Params},
+    transport::{Reply, params::Params, response::Failure},
 };
 
 struct Highlights {
@@ -51,7 +51,7 @@ pub async fn read(
 }
 
 impl Highlights {
-    async fn load(db: &Store, view: Visibility) -> Result<Self, Error> {
+    async fn load(db: &Store, view: Visibility) -> Result<Self, Failure> {
         let p = Params::default();
         let six = (1, 6);
         let tracks = if view.shows(Training) {

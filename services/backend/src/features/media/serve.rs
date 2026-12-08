@@ -9,7 +9,7 @@ use worker::{Bucket, Object};
 
 use super::{condition::Conditions, range};
 use crate::platform::store::text;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 const CONDITIONS: [&str; 5] = [
     "if-match",
@@ -25,7 +25,7 @@ pub async fn read(
     Path(key): Path<String>,
     headers: HeaderMap,
     method: Method,
-) -> Result<Response, Error> {
+) -> Result<Response, Failure> {
     let db = crate::platform::store::Store::open(&env)?;
     let row = db
         .one(
@@ -43,12 +43,12 @@ pub async fn read(
     conditional(&bucket, &row, &headers, method).await
 }
 
-async fn whole(bucket: &Bucket, row: &Value) -> Result<Response, Error> {
+async fn whole(bucket: &Bucket, row: &Value) -> Result<Response, Failure> {
     let object = bucket
         .get(text(row, "location"))
         .execute()
         .await?
-        .ok_or_else(Error::missing)?;
+        .ok_or_else(Failure::missing)?;
     let modified: worker::js_sys::Date = object.uploaded().into();
     let response = base(row, &object.http_etag(), modified.to_utc_string().into())
         .header("content-length", object.size());
@@ -61,9 +61,9 @@ async fn conditional(
     row: &Value,
     headers: &HeaderMap,
     method: Method,
-) -> Result<Response, Error> {
+) -> Result<Response, Failure> {
     let key = text(row, "location");
-    let meta = bucket.head(key).await?.ok_or_else(Error::missing)?;
+    let meta = bucket.head(key).await?.ok_or_else(Failure::missing)?;
     let size = meta.size();
     let etag = meta.http_etag();
     let conditions = Conditions::new(headers, &etag, meta.uploaded());
@@ -97,7 +97,7 @@ async fn conditional(
         return Ok(response.body(Body::empty()).unwrap());
     }
 
-    let object = get.execute().await?.ok_or_else(Error::missing)?;
+    let object = get.execute().await?.ok_or_else(Failure::missing)?;
 
     Ok(response.body(stream(&object)?).unwrap())
 }
@@ -112,8 +112,8 @@ fn base(row: &Value, etag: &str, modified: String) -> Builder {
         .header("content-security-policy", "default-src 'none'; sandbox")
 }
 
-fn stream(object: &Object) -> Result<Body, Error> {
-    let data = object.body().ok_or_else(Error::missing)?;
+fn stream(object: &Object) -> Result<Body, Failure> {
+    let data = object.body().ok_or_else(Failure::missing)?;
 
     Ok(match data.response_body()? {
         worker::ResponseBody::Stream(stream) => Body::new(worker::Body::new(stream)),

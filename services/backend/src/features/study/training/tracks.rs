@@ -8,7 +8,9 @@ use worker::{Env, send};
 use crate::platform::store::{Store, text};
 use crate::transport::Reply;
 
-pub async fn all(db: &Store) -> Result<Vec<Value>, crate::transport::Error> {
+pub async fn all(
+    db: &Store,
+) -> Result<Vec<Value>, crate::transport::response::Failure> {
     db.rows("SELECT * FROM atlas_track ORDER BY position, title", &[])
         .await
 }

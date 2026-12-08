@@ -1,6 +1,6 @@
 use serde_json::{Value, json};
 
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 pub(super) struct Answer<'a> {
     item: &'a Value,
@@ -10,15 +10,17 @@ pub(super) struct Answer<'a> {
 pub(super) fn validate<'a>(
     form: &'a Value,
     submission: &Value,
-) -> Result<Vec<Answer<'a>>, Error> {
+) -> Result<Vec<Answer<'a>>, Failure> {
     let items = form["items"]
         .as_array()
         .ok_or_else(super::form::unavailable)?;
-    let answers = submission["answers"].as_array().ok_or_else(Error::input)?;
-    let version = submission["version"].as_str().ok_or_else(Error::input)?;
+    let answers = submission["answers"]
+        .as_array()
+        .ok_or_else(Failure::input)?;
+    let version = submission["version"].as_str().ok_or_else(Failure::input)?;
 
     if answers.len() != items.len() {
-        return Err(Error::input());
+        return Err(Failure::input());
     }
 
     if form["version"] != version {
@@ -32,7 +34,7 @@ pub(super) fn validate<'a>(
         let position = remaining
             .iter()
             .position(|item| item["id"] == answer["id"])
-            .ok_or_else(Error::input)?;
+            .ok_or_else(Failure::input)?;
         let item = remaining.swap_remove(position);
 
         graded.push(Answer::grade(item, &answer["choice"])?);
@@ -42,16 +44,16 @@ pub(super) fn validate<'a>(
 }
 
 impl<'a> Answer<'a> {
-    fn grade(item: &'a Value, choice: &Value) -> Result<Self, Error> {
-        let choices = item["choices"].as_array().ok_or_else(Error::input)?;
+    fn grade(item: &'a Value, choice: &Value) -> Result<Self, Failure> {
+        let choices = item["choices"].as_array().ok_or_else(Failure::input)?;
         let [letter] = choice.as_str().unwrap_or_default().as_bytes() else {
-            return Err(Error::input());
+            return Err(Failure::input());
         };
 
-        let index = letter.checked_sub(b'A').ok_or_else(Error::input)?;
+        let index = letter.checked_sub(b'A').ok_or_else(Failure::input)?;
 
         if usize::from(index) >= choices.len() {
-            return Err(Error::input());
+            return Err(Failure::input());
         }
 
         Ok(Self {

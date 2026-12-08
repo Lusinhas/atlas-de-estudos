@@ -2,7 +2,7 @@ use serde_json::Value;
 
 use super::Navigation;
 use crate::platform::store::Store;
-use crate::transport::Error;
+use crate::transport::response::Failure;
 
 pub(crate) const STRATEGY_COURSE: &str = "estrategias-de-prova";
 const ORDER: &str = "_coursePosition, _modulePosition, position, id";
@@ -18,7 +18,7 @@ pub(crate) fn scope(strategy: bool) -> &'static str {
 pub(super) async fn strategy_navigation(
     db: &Store,
     id: &str,
-) -> Result<Navigation, Error> {
+) -> Result<Navigation, Failure> {
     let query = format!(
         "
             WITH sequence AS (
@@ -50,7 +50,7 @@ pub async fn list(
     p: &crate::transport::params::Params,
     page: (u32, u32),
     strategy: bool,
-) -> Result<Value, Error> {
+) -> Result<Value, Failure> {
     let mut f = crate::platform::store::Filter::default();
     f.bind(scope(strategy), STRATEGY_COURSE);
 

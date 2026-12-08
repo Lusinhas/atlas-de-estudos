@@ -8,7 +8,7 @@ use worker::{Env, send};
 
 use super::{Navigation, cards, courses};
 use crate::platform::store::{Store, text};
-use crate::transport::{Error, Reply};
+use crate::transport::{Reply, response::Failure};
 
 const DETAIL: &str = r#"
     SELECT l.*, r.content AS "@content", s.document AS "@study"
@@ -86,7 +86,7 @@ pub async fn detail(
     id: &str,
     course: Option<&str>,
     strategy: Option<bool>,
-) -> Result<Value, Error> {
+) -> Result<Value, Failure> {
     let kind = strategy.map_or("", |only| if only { "strategy" } else { "lesson" });
     let bindings = [id, course.unwrap_or(""), kind, cards::STRATEGY_COURSE];
     let mut lesson = db.one(DETAIL, &bindings).await?;
@@ -114,7 +114,7 @@ fn supplement(lesson: &mut Value) -> Value {
     study
 }
 
-async fn sequence(db: &Store, lesson: &Value) -> Result<Navigation, Error> {
+async fn sequence(db: &Store, lesson: &Value) -> Result<Navigation, Failure> {
     let slug = text(lesson, "courseSlug");
     let id = text(lesson, "id");
 
