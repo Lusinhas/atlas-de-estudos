@@ -1,4 +1,4 @@
-import type { Lesson } from "~/features/reading/publication";
+import type { Lesson } from "~/features/lesson/publication";
 import type { Course, Topic } from "~/features/study/course";
 
 export interface Stage extends Topic {

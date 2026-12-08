@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { SyncNotice } from "~/features/notebook/live/status";
+import { SyncNotice } from "~/features/sync/status";
 import { PageHeader } from "~/ui/elements";
 import { Crumb } from "~/ui/page";
 import { SettingsPage } from "~/ui/settings";

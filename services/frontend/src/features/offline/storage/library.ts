@@ -1,5 +1,5 @@
 import { scoped, studentId } from "~/features/identity/session/scope";
-import { read, transaction } from "~/features/notebook/database";
+import { read, transaction } from "~/features/sync/database";
 import { library, names, store } from "./database";
 import { removeOld } from "./legacy";
 import type { Item, Packet } from "./types";

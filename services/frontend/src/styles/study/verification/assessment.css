@@ -90,15 +90,15 @@
     }
   }
 
-  .st-quiz-cards > .st-qsheet {
+  .st-quiz-cards > .question-sheet {
     animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
   }
 
-  .st-quiz-cards > .st-qsheet:nth-child(2) {
+  .st-quiz-cards > .question-sheet:nth-child(2) {
     animation-delay: var(--stagger);
   }
 
-  .st-quiz-cards > .st-qsheet:nth-child(3) {
+  .st-quiz-cards > .question-sheet:nth-child(3) {
     animation-delay: calc(var(--stagger) * 2);
   }
 }

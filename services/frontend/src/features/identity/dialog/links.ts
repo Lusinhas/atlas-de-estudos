@@ -15,6 +15,24 @@ const entries: Record<string, Step> = {
   recuperar: "recuperar",
 };
 
+const legacy: Record<Step, string> = {
+  entrar: "/?conta=entrar",
+  cadastro: "/?conta=cadastro",
+  confirmacao: "/?conta=confira-email",
+  recuperar: "/?conta=recuperar",
+  equipe: "/admin",
+};
+
+export function legacyAddress(step: Step, next?: string) {
+  const address = new URL(legacy[step], "http://atlas.invalid");
+
+  if (next && step !== "equipe") {
+    address.searchParams.set("next", next);
+  }
+
+  return address.pathname + address.search;
+}
+
 export function isStep(value: string | null): value is Step {
   return value !== null && steps.includes(value);
 }

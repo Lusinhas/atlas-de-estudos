@@ -1,5 +1,4 @@
 import "./base";
-import "./facts";
 import "./library";
 import "./shelves";
 import "./course";
@@ -11,7 +10,6 @@ import "./sequence";
 import "./closing";
 import "./content";
 import "./supplements";
-import "./questions";
 import "./verification";
 import "./labs";
 import "./examples";

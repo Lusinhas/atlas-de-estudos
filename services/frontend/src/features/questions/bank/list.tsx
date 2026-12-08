@@ -4,7 +4,8 @@ import type { Question } from "~/features/questions/reader";
 import { listLink, rowAnchor } from "~/features/questions/sheet";
 import { Icon } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
-import { caption, Frame, formatCount, Head, Pages, padded } from "~/ui/practice";
+import { caption, Frame, formatCount, Head, Pages } from "~/ui/practice";
+import { padded } from "~/ui/question";
 import { Filters } from "./filters";
 import { questionSelection } from "./selection";
 

@@ -7,12 +7,14 @@ let site: Awaited<ReturnType<typeof fixture>>;
 let ana = "";
 let bia = "";
 let caio = "";
+let dani = "";
 
 beforeAll(async () => {
   site = await fixture(0, false, false);
   ana = await account(site.host, "ana");
   bia = await account(site.host, "bia");
   caio = await account(site.host, "caio");
+  dani = await account(site.host, "dani");
 }, 120_000);
 
 afterAll(() => site?.close());
@@ -31,9 +33,9 @@ test("avisa os outros aparelhos da mesma conta e mais ninguém", async () => {
     { type: "changed", cursor: expect.any(String), origin: "aba-1" },
   ]);
 
-  await Bun.sleep(500);
-  expect(first.messages).toEqual([]);
-  expect(other.messages).toEqual([]);
+  await Promise.all([answered(first), answered(other)]);
+  expect(first.messages).toEqual([{ type: "pong" }]);
+  expect(other.messages).toEqual([{ type: "pong" }]);
 
   for (const peer of [first, second, other]) {
     peer.socket.close();
@@ -70,13 +72,21 @@ test("recusa conexões sem sessão, de outra origem ou acima do limite", async (
 });
 
 test("encerra as conexões da sessão ao sair da conta", async () => {
-  const peer = await connect(site.origin, ana, "aba-7");
+  const peer = await connect(site.origin, dani, "aba-7");
   const left = await fetch(new URL("/api/student/logout", site.origin), {
     method: "POST",
-    headers: { cookie: ana, origin: site.origin },
+    headers: { cookie: dani, origin: site.origin },
   });
 
   expect(left.status).toBe(200);
   expect(await settle(() => peer.closes.length > 0, 20_000)).toBe(true);
   expect(peer.closes).toEqual([4001]);
 }, 30_000);
+
+async function answered(peer: Peer) {
+  peer.socket.send(JSON.stringify({ type: "ping" }));
+
+  expect(
+    await settle(() => peer.messages.some((message) => message.type === "pong")),
+  ).toBe(true);
+}

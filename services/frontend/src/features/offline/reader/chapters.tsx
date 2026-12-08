@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
+import { type Chapter, Examples, partition } from "~/features/lesson/content";
+import type { Block } from "~/features/lesson/publication";
 import type { Packet } from "~/features/offline/storage";
-import { type Chapter, Examples, partition } from "~/features/reading/content";
-import type { Block } from "~/features/reading/publication";
 import { RichText } from "~/ui/content";
 import { Icon, PanelSummary } from "~/ui/elements";
 import { Figures, type Gallery, Material, unplaced } from "./figures";

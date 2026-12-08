@@ -11,12 +11,10 @@
 @import "~/styles/practice/catalog/pager.css";
 @import "~/styles/practice/question/identity.css";
 @import "~/styles/practice/question/reader.css";
-@import "~/styles/practice/question/choices.css";
 @import "~/styles/practice/question/sidebar.css";
 @import "~/styles/practice/document/context.css";
 @import "~/styles/practice/document/source.css";
 @import "~/styles/practice/response/controls.css";
-@import "~/styles/practice/response/grade.css";
 @import "~/styles/practice/response/feedback.css";
 @import "~/styles/practice/response/sum.css";
 @import "~/styles/practice/coaching/hints.css";

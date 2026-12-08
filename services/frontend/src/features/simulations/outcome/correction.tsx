@@ -4,7 +4,7 @@ import { clock, type Score } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
 import { useAnimatedSize } from "~/ui/motion";
 import { EmptyState } from "~/ui/page";
-import { PenMark, padded } from "~/ui/practice";
+import { PenMark, padded } from "~/ui/question";
 import { outcomeName } from "./labels";
 
 type Item = Score["items"][number];
@@ -105,7 +105,7 @@ function Answers({ item, time }: { item: Item; time: number }) {
       <div data-key="choice">
         <dt>Sua resposta</dt>
         <dd>
-          <span className="pr-bubble">
+          <span className="question-bubble">
             {item.choice || <span aria-hidden="true">—</span>}
             {wrong && <PenMark kind="wrong" />}
           </span>
@@ -116,7 +116,7 @@ function Answers({ item, time }: { item: Item; time: number }) {
         <div data-key="answer">
           <dt>Gabarito</dt>
           <dd>
-            <span className="pr-bubble">{item.answer}</span>
+            <span className="question-bubble">{item.answer}</span>
             {item.status === "correct" && <PenMark kind="right" />}
           </dd>
         </div>

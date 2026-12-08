@@ -1,7 +1,7 @@
-import type { Entry } from "~/features/notebook/database";
 import { Box } from "~/features/notebook/layout";
-import type { Step } from "~/features/notebook/local";
 import { Pending } from "~/features/notebook/shared";
+import type { Entry } from "~/features/sync/database";
+import type { Step } from "~/features/sync/local";
 import { Icon } from "~/ui/elements";
 import { day } from "./stage";
 

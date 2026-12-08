@@ -1,4 +1,4 @@
-import type { Lesson } from "~/features/reading/publication";
+import type { Lesson } from "~/features/lesson/publication";
 
 export interface Resume {
   lesson?: Lesson;

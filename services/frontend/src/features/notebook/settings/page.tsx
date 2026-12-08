@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { Frame } from "~/features/notebook/layout";
-import { scheduleSync, startSync } from "~/features/notebook/live";
-import { SyncSummary } from "~/features/notebook/live/status";
 import { Confirm, useTask } from "~/features/notebook/shared";
+import { eraseNotebook } from "~/features/sync/control";
+import { scheduleSync, startSync } from "~/features/sync/live";
+import { SyncSummary } from "~/features/sync/status";
 import { Icon, Toast } from "~/ui/elements";
 import { SettingRow, SettingsSection } from "~/ui/settings";
-import { eraseNotebook } from "./erase";
 
 export function Device() {
   useEffect(() => startSync(), []);

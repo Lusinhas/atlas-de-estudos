@@ -1,7 +1,7 @@
 import type { Api } from "~/application/routing";
 import { session } from "~/features/identity/session/model";
 import { destination, homeEntry } from "~/features/identity/session/navigation";
-import { readerPath } from "~/features/notebook/worker/policy";
+import { readerPath } from "~/features/sync/worker/policy";
 
 const teamCookie = /(?:^|;\s*)atlas_admin_session=/;
 
@@ -32,8 +32,6 @@ export async function authorize(url: URL, api: Api) {
     }
   } else if (closed && path !== "/") {
     return { redirect: homeEntry(url) };
-  } else if (!student.authenticated && path === "/conta") {
-    return { redirect: "/entrar" };
   }
 
   if (student.authenticated && path === "/entrar") {

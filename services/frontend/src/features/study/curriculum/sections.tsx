@@ -1,4 +1,4 @@
-import type { Lesson } from "~/features/reading/publication";
+import type { Lesson } from "~/features/lesson/publication";
 import { amount, groups } from "~/features/study/course";
 import { Panel } from "~/features/study/layout";
 import type { Stage } from "~/features/training/stages";

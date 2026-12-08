@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { update } from "~/features/notebook/local";
 import { useTask } from "~/features/notebook/shared";
+import { update } from "~/features/sync/local";
 import type { RecordItem } from "./model";
 
 export function useRemoval(owner: string) {
@@ -12,7 +12,7 @@ export function useRemoval(owner: string) {
     let removed = false;
     await task.run(async () => {
       for (const { collection, recordId } of [...twins, entry]) {
-        await update(collection, recordId, () => null, owner);
+        await update(collection, recordId, () => null, { owner });
       }
 
       removed = true;

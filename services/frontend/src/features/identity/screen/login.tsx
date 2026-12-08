@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
+import { MfaChallenge } from "~/features/factors/verification";
 import { navigate } from "~/features/identity/access";
 import { Action, Credentials, Toast } from "~/features/identity/controls";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
-import { MfaChallenge } from "~/features/identity/verification";
 
 interface LoginProps {
   initial: StudentSession;

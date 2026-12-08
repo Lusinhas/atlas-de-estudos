@@ -1,5 +1,6 @@
 import type { Choice, Question } from "~/features/questions/reader";
-import { PenMark, Reading } from "~/ui/practice";
+import { Reading } from "~/ui/practice";
+import { gradeOf, Option, OptionSet } from "~/ui/question";
 import { propositions, sum } from "./grading";
 
 interface AlternativesProps {
@@ -18,71 +19,37 @@ interface SumProps {
 
 export function Alternatives(props: AlternativesProps) {
   const { choices, selected, onChange, keys, incorrect } = props;
+  const marking = { keys, chosen: incorrect, correct: incorrect ? false : undefined };
 
   return (
-    <fieldset className="pr-options option-set">
-      <legend className="visually-hidden">Escolha uma alternativa</legend>
+    <OptionSet legend="Escolha uma alternativa">
       {choices.map((choice) => (
-        <Alternative
+        <Option
           key={choice.letter}
-          choice={choice}
+          letter={choice.letter}
+          name="alternativa"
           checked={choice.letter === selected}
           choose={() => onChange(choice.letter)}
-          grade={grade(choice.letter, keys, incorrect)}
-        />
+          grade={gradeOf(choice.letter, marking)}
+        >
+          <Content choice={choice} />
+        </Option>
       ))}
-    </fieldset>
+    </OptionSet>
   );
 }
 
-function Alternative({
-  choice,
-  checked,
-  choose,
-  grade,
-}: {
-  choice: Choice;
-  checked: boolean;
-  choose: () => void;
-  grade?: "true" | "false";
-}) {
+function Content({ choice }: { choice: Choice }) {
   const figure = choice.content.some((block) => block.type === "figure");
 
   return (
-    <label className="pr-option option-box" data-grade={grade}>
-      <input
-        type="radio"
-        name="alternativa"
-        value={choice.letter}
-        checked={checked}
-        onChange={choose}
-      />
-      <strong className="pr-bubble">
-        {choice.letter}
-        {grade === "false" && <PenMark kind="wrong" />}
-      </strong>
-      <div className="pr-option-text">
-        <Reading blocks={choice.content} />
-        {choice.asset?.url && !figure && (
-          <img src={choice.asset.url} alt={choice.asset.alt ?? ""} />
-        )}
-      </div>
-      {grade === "true" && (
-        <span className="pr-option-key">
-          <PenMark kind="right" />
-          <span>Gabarito</span>
-        </span>
+    <>
+      <Reading blocks={choice.content} />
+      {choice.asset?.url && !figure && (
+        <img src={choice.asset.url} alt={choice.asset.alt ?? ""} />
       )}
-    </label>
+    </>
   );
-}
-
-function grade(letter: string, keys?: string[], incorrect?: string) {
-  if (keys?.includes(letter.toUpperCase())) {
-    return "true";
-  }
-
-  return letter === incorrect ? "false" : undefined;
 }
 
 export function SumChoices({ question, selected, change }: SumProps) {
@@ -95,20 +62,19 @@ export function SumChoices({ question, selected, change }: SumProps) {
 
   return (
     <div className="pr-sum">
-      <fieldset className="pr-options option-set">
-        <legend className="visually-hidden">Selecione as proposições corretas</legend>
+      <OptionSet legend="Selecione as proposições corretas">
         {propositions(question).map((item) => (
-          <label key={item.label} className="pr-option option-box">
-            <input
-              type="checkbox"
-              checked={selected.includes(item.label)}
-              onChange={(event) => toggle(item.label, event.target.checked)}
-            />
-            <strong className="pr-bubble">{item.label}</strong>
+          <Option
+            key={item.label}
+            letter={item.label}
+            kind="checkbox"
+            checked={selected.includes(item.label)}
+            choose={(checked) => toggle(item.label, checked)}
+          >
             <Reading blocks={item.blocks} />
-          </label>
+          </Option>
         ))}
-      </fieldset>
+      </OptionSet>
       <Selection selected={selected} />
     </div>
   );

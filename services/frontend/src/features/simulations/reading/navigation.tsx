@@ -1,6 +1,6 @@
 import type { Session } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
-import { padded } from "~/ui/practice";
+import { padded } from "~/ui/question";
 
 interface Props {
   session: Session;
@@ -62,7 +62,7 @@ function Key({ index, current, choice, select }: KeyProps) {
         onClick={select}
       >
         <span>{padded(index + 1)}</span>
-        <b className="pr-bubble">{choice}</b>
+        <b className="question-bubble">{choice}</b>
       </button>
     </li>
   );

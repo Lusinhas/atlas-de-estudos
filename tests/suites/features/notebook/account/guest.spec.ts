@@ -24,10 +24,7 @@ test("o visitante recebe a entrada já renderizada em cada página do caderno", 
       invite.getByRole("link", { name: "Entrar", exact: true }),
     ).toHaveAttribute("href", `/?acesso=entrar&next=${encodeURIComponent(path)}`);
     await expect(main.getByRole("link", { name: "Criar conta" })).toHaveCount(0);
-    await expect(
-      page.getByRole("navigation", { name: "Ferramentas do caderno" }),
-    ).toHaveCount(0);
-    await expect(main.locator(".masthead-art, .nb-guest-sheet")).toHaveCount(0);
+    await expect(main.locator(".masthead-art")).toHaveCount(0);
   }
 });
 

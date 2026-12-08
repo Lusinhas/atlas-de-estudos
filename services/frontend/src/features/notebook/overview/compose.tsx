@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { saveNote } from "~/features/notebook/local";
 import type { useTask } from "~/features/notebook/shared";
+import { saveNote } from "~/features/sync/local";
 import { Icon } from "~/ui/elements";
 
 type Props = { task: ReturnType<typeof useTask>; close: () => void };

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { followRecords, listRecords, setComplete } from "~/features/notebook/local";
 import { useMember } from "~/features/study/progress";
+import { followRecords, listRecords, setComplete } from "~/features/sync/local";
 import type { Stage } from "./outline";
 
 const empty = new Set<string>();

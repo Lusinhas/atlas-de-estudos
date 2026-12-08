@@ -1,5 +1,5 @@
-import type { Entry } from "~/features/notebook/database";
-import type { Step } from "~/features/notebook/local";
+import type { Entry } from "~/features/sync/database";
+import type { Step } from "~/features/sync/local";
 import { Icon } from "~/ui/elements";
 
 type Props = { step: Step; index: number; done?: Entry };

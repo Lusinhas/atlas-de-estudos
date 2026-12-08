@@ -1,7 +1,7 @@
 import { useState } from "react";
+import { Security } from "~/features/factors/security";
 import { titles } from "~/features/identity/layout/route";
 import { Appearance, Notebook } from "~/features/identity/preferences";
-import { Security } from "~/features/identity/security";
 import { read, type StudentSession } from "~/features/identity/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
 import { useSite } from "~/ui/brand";

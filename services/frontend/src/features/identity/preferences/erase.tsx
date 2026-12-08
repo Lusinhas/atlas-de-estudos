@@ -1,12 +1,7 @@
 import { useId, useRef, useState } from "react";
-import { reloadSession } from "~/features/identity/access";
 import { closeModal } from "~/features/identity/controls";
-import { studentId } from "~/features/identity/session";
-import {
-  erase as eraseAccount,
-  isOwnerMismatch,
-  RemoteError,
-} from "~/features/notebook/sync";
+import { RemoteError } from "~/features/sync/client";
+import { eraseNotebook } from "~/features/sync/control";
 import { Icon } from "~/ui/elements";
 
 interface EraseProps {
@@ -109,12 +104,8 @@ export function Erase({ erased }: EraseProps) {
 
 async function erase() {
   try {
-    await eraseAccount(studentId() ?? "");
+    await eraseNotebook();
   } catch (error) {
-    if (isOwnerMismatch(error)) {
-      reloadSession();
-    }
-
     throw new Error(refusal(error));
   }
 }

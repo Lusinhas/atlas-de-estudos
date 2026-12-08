@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import type { Attempt } from "~/features/notebook/local";
-import { relatedQuestion, scheduleReview } from "~/features/notebook/local";
 import { useTask } from "~/features/notebook/shared";
+import type { Attempt } from "~/features/sync/local";
+import { relatedQuestion, scheduleReview } from "~/features/sync/local";
 import { Icon, Toast } from "~/ui/elements";
 
 export function Practice({ attempt }: { attempt: Attempt }) {

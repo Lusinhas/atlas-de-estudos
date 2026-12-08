@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { followRecords, listRecords } from "~/features/notebook/local";
+import { followRecords, listRecords } from "~/features/sync/local";
 import { signedIn } from "~/ui/session";
 import { useMember } from "./access";
 

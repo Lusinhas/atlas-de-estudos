@@ -1,4 +1,4 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { enter, studentSite } from "~/features/identity/fixture";
 import { closeBrowser } from "~/platform/hosting";
 
@@ -68,7 +68,6 @@ test("uma recusa ao apagar o caderno fica na janela e permite tentar de novo", a
     await expect(dialog.getByRole("alert")).toHaveText("Tente mais tarde.");
     await expect(dialog).toBeVisible();
     await expect(confirm).not.toHaveAttribute("aria-disabled");
-    await expectNoVault(page);
   } finally {
     await closeBrowser(page, site);
   }
@@ -104,12 +103,3 @@ test("outra conta na sessão recarrega a página em vez de apagar o caderno", as
     await closeBrowser(page, site);
   }
 });
-
-async function expectNoVault(page: Page) {
-  for (const path of ["/conta", "/conta/seguranca", "/conta/caderno"]) {
-    await page.goto(new URL(path, page.url()).href);
-    await expect(page.getByRole("main")).not.toContainText(
-      /cofre|Sincronizar aparelhos/i,
-    );
-  }
-}

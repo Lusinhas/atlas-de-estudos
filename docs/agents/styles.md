@@ -155,8 +155,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [notebook/account/](../../services/frontend/src/styles/notebook/account/)
 
-- [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega a oferta de importação e o estado da sincronização.
-- [offer.css](../../services/frontend/src/styles/notebook/account/offer.css) — Desenha a oferta de adicionar as anotações do aparelho, a versão discreta depois de Agora não e a entrada e a saída animadas.
+- [index.ts](../../services/frontend/src/styles/notebook/account/index.ts) — Carrega o estado da sincronização.
 - [status.css](../../services/frontend/src/styles/notebook/account/status.css) — Desenha o aviso da sincronização que pede atenção e o estado com ícone na página Sincronização.
 
 ### [notebook/base/](../../services/frontend/src/styles/notebook/base/)
@@ -177,7 +176,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/exercise/index.ts) — Carrega o material de apoio, as alternativas e a correção das questões do leitor sem rede.
 - [answer.css](../../services/frontend/src/styles/notebook/exercise/answer.css) — Dá ao painel da questão a barra de título, organiza a resposta, o aviso de resultado, as cores de acerto e erro e a nota para o visitante.
-- [choices.css](../../services/frontend/src/styles/notebook/exercise/choices.css) — Desenha as alternativas com a escolha em cinza suave, passagem do ponteiro e foco pelo teclado.
 - [passage.css](../../services/frontend/src/styles/notebook/exercise/passage.css) — Formata o corpo, as citações, a atribuição e a troca animada entre Ler texto e Recolher texto.
 - [support.css](../../services/frontend/src/styles/notebook/exercise/support.css) — Emoldura o material de apoio e a resolução expansíveis, com cabeçalho destacado e rotação do indicador.
 
@@ -302,7 +300,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/question/](../../services/frontend/src/styles/practice/question/)
 
 - [index.ts](../../services/frontend/src/styles/practice/question/index.ts) — Agrupa a dificuldade, a folha da questão, os blocos da coluna lateral e as alternativas.
-- [choices.css](../../services/frontend/src/styles/practice/question/choices.css) — Desenha a bolha de cartão-resposta das alternativas da questão, preenchida ao marcar, e o texto da alternativa; a caixa de cada alternativa vem de `.option-box`.
 - [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com “Questão” em caixa normal e o número em destaque, a prova por banca e ano e os demais dados na linha `.meta`, separados por pontos médios.
 - [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Desenha a folha da questão como uma única caixa com recuo `--pad-box`, com o enunciado no mesmo recuo do cabeçalho, filetes entre cabeçalho, apoio, enunciado, alternativas e rodapé, e alinha a resposta discursiva.
 - [sidebar.css](../../services/frontend/src/styles/practice/question/sidebar.css) — Dimensiona as anotações e os avisos da coluna lateral e desenha as anotações dobradas no lugar no celular, com o cabeçalho `.sheet-head` como controle.
@@ -318,7 +315,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/practice/response/index.ts) — Carrega as ações de resposta, as cores da correção, o aviso de resultado e a somatória.
 - [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Fixa o rodapé de ações da folha à base da tela enquanto a questão está visível, separa **Registrar resposta** de **Revisar depois**, que marcado recebe a seleção em cinza suave (`--choice`) e um visto discreto que entra só depois do clique, mostra a dica de resposta pendente ou de consulta ao caderno e revela o resultado com uma expansão curta.
 - [feedback.css](../../services/frontend/src/styles/practice/response/feedback.css) — Apresenta dentro da folha o resultado com a marca de caneta, a mensagem e o gabarito em bolha verde.
-- [grade.css](../../services/frontend/src/styles/practice/response/grade.css) — Pinta as alternativas corrigidas, desenha o círculo de caneta vermelha na escolha errada e o visto no gabarito com traço animado uma vez.
 - [sum.css](../../services/frontend/src/styles/practice/response/sum.css) — Mostra a soma da seleção das proposições de somatória numa faixa rebaixada da folha.
 
 ### [practice/setup/](../../services/frontend/src/styles/practice/setup/)
@@ -401,11 +397,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [application.css](../../services/frontend/src/styles/study/exercises/application.css) — Ajusta o enunciado da questão de prova vinculada dentro da caixa **Aplique na prova**.
 - [task.css](../../services/frontend/src/styles/study/exercises/task.css) — Formata o enunciado, a abertura em caixa rebaixada, a pergunta e o atalho de revisão de cada exercício do leitor.
 
-### [study/facts/](../../services/frontend/src/styles/study/facts/)
-
-- [index.ts](../../services/frontend/src/styles/study/facts/index.ts) — Carrega os dados e as indicações em linha logo depois da base, antes das folhas das áreas.
-- [facts.css](../../services/frontend/src/styles/study/facts/facts.css) — Dá aos dados em linha do leitor a cor discreta e os números tabulares; os separadores vêm da linha de metadados compartilhada.
-
 ### [study/labs/](../../services/frontend/src/styles/study/labs/)
 
 - [index.ts](../../services/frontend/src/styles/study/labs/index.ts) — Carrega as janelas dos laboratórios, suas medidas, o laboratório guiado e as etapas de cada escolha.
@@ -420,14 +411,6 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [cards.css](../../services/frontend/src/styles/study/library/cards.css) — Desenha a caixa de linhas de catálogo dos treinos e cada linha com o ladrilho do ícone alinhado ao topo e ao recuo da caixa, o título que cobre a linha, a descrição em até duas linhas e os contadores, com foco na linha inteira.
 - [status.css](../../services/frontend/src/styles/study/library/status.css) — Separa por um fio o estado da linha do catálogo e dispõe o placar com barra e unidade e a indicação Começar, Continuar ou Rever, que reage à passagem sobre a linha ou o cartão; no celular, o estado desce sob o texto.
 - [results.css](../../services/frontend/src/styles/study/library/results.css) — Desenha a paginação em botões compactos com a página atual preenchida e contorno no modo de alto contraste.
-
-### [study/questions/](../../services/frontend/src/styles/study/questions/)
-
-- [index.ts](../../services/frontend/src/styles/study/questions/index.ts) — Carrega a folha da questão, as alternativas, as marcas de correção e o retorno, compartilhados com o treino surpresa.
-- [sheet.css](../../services/frontend/src/styles/study/questions/sheet.css) — Desenha a folha da questão no padrão da página de questão, com o cabeçalho rebaixado **Questão 01 de 03**, o rótulo “Questão” em caixa normal, o contexto e o enunciado no recuo padrão das caixas.
-- [options.css](../../services/frontend/src/styles/study/questions/options.css) — Estiliza a bolha de cartão-resposta das alternativas do estudo, que se preenche ao escolher, e o texto da alternativa; a caixa de cada alternativa vem de `.option-box`, a mesma da questão.
-- [grades.css](../../services/frontend/src/styles/study/questions/grades.css) — Pinta as alternativas corrigidas, o estado do cabeçalho, o rótulo **Gabarito** e as marcas de caneta compartilhadas, que se desenham depois da correção.
-- [response.css](../../services/frontend/src/styles/study/questions/response.css) — Apresenta o retorno de cada questão com a marca, o veredito, a escolha, o gabarito e a explicação dentro da folha.
 
 ### [study/reader/](../../services/frontend/src/styles/study/reader/)
 
@@ -530,12 +513,20 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [chips.css](../../services/frontend/src/styles/ui/sets/chips.css) — Desenha os filtros `.chip`, com caixa nativa escondida, contagem `.count`, foco no próprio filtro e preenchimento de seleção quando marcado ou pressionado.
 - [tabs.css](../../services/frontend/src/styles/ui/sets/tabs.css) — Desenha a faixa de abas locais `.tabs` sob o cabeçalho da página, sempre dentro da margem da página, com alvos de 44 px no toque, e preenche a aba atual quando a faixa não usa a marca deslizante. Quando as abas não cabem, a faixa rola de lado com encaixe nas bordas e esmaece a borda que ainda tem abas, por uma animação ligada à rolagem.
 
+### [ui/question/](../../services/frontend/src/styles/ui/question/)
+
+- [index.ts](../../services/frontend/src/styles/ui/question/index.ts) — Carrega as alternativas, a bolha, a correção e o retorno compartilhados por todas as questões.
+- [options.css](../../services/frontend/src/styles/ui/question/options.css) — Põe cada alternativa numa caixa `.question-option` da largura da folha, dentro de `.question-options`, com borda de 1 px, fundo `--surface`, a bolha centrada na primeira linha do texto e toda a caixa como rótulo do controle; sob o ponteiro e no foco a borda escurece, a escolha fica em `--choice` com `--choice-line` e as caixas desativadas perdem o ponteiro.
+- [bubble.css](../../services/frontend/src/styles/ui/question/bubble.css) — Desenha a bolha de cartão-resposta `.question-bubble`, preenchida ao marcar, a variante retangular da somatória e as marcas de caneta `.question-pen`, com traço animado uma vez.
+- [grades.css](../../services/frontend/src/styles/ui/question/grades.css) — Pinta as alternativas corrigidas, o estado do cabeçalho da folha e o rótulo **Gabarito**, com as cores de acerto e erro e o contorno em cores forçadas.
+- [response.css](../../services/frontend/src/styles/ui/question/response.css) — Apresenta o retorno `.question-response` com a marca, o veredito, a escolha, o gabarito e a explicação dentro da folha.
+
 ### [ui/sheet/](../../services/frontend/src/styles/ui/sheet/)
 
 - [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo, os dados rotulados e as caixas de alternativa depois das superfícies.
 - [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` e o cabeçalho canônico das caixas, comum a `.sheet-head` e `.board-head`: faixa rebaixada de pelo menos 48 px, sem barra colorida, com o título na fonte de interface a 15/600, que quebra a linha em vez de ser cortado, e a nota `.meta` à direita; rótulo `.sheet-label`, número `.sheet-number`, corpo, rodapé, divisor interno e as variantes de leitura e discreta, além da pilha `.sheet-stack`.
 - [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
-- [options.css](../../services/frontend/src/styles/ui/sheet/options.css) — Põe cada alternativa de múltipla escolha numa caixa `.option-box` da largura da folha, dentro de `.option-set`, com borda de 1 px, raio dos controles, fundo `--surface` e intervalo igual entre as caixas, a bolha centrada na primeira linha do texto e toda a caixa como rótulo do botão de opção. Sob o ponteiro e no foco a borda escurece, o foco ganha o anel, a escolha fica em `--choice` com `--choice-line`, a correção mantém as cores de acerto e erro, e as caixas desativadas perdem o ponteiro; vale para a questão, o simulado, a verificação, os exercícios e a checagem rápida.
+- [question.css](../../services/frontend/src/styles/ui/sheet/question.css) — Desenha a folha `.question-sheet` das verificações e do treino, com o cabeçalho rebaixado **Questão 01 de 03**, o título legível com nota discreta, o contexto e o enunciado no recuo padrão das caixas.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 

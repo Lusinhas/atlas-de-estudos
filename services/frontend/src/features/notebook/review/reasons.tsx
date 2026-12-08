@@ -1,7 +1,7 @@
 import { useState } from "react";
-import type { Attempt } from "~/features/notebook/local";
-import { saveReason } from "~/features/notebook/local";
 import { reasonKey, reasons, useTask } from "~/features/notebook/shared";
+import type { Attempt } from "~/features/sync/local";
+import { saveReason } from "~/features/sync/local";
 import { Icon, Toast } from "~/ui/elements";
 
 type Filter = { items: Attempt[]; cause: string; choose: (cause: string) => void };

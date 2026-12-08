@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 import worker from "~/application/server";
-import { readerPath } from "~/features/notebook/worker/policy";
+import { readerPath } from "~/features/sync/worker/policy";
 import { bindings } from "../worker/requests";
 
 const visitor = {

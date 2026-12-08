@@ -1,4 +1,4 @@
-import type { Lesson } from "~/features/reading/publication";
+import type { Lesson } from "~/features/lesson/publication";
 
 export function lessonLink(lesson: Lesson, course?: string) {
   const slug = course ?? lesson.course?.slug ?? lesson.courseSlug;

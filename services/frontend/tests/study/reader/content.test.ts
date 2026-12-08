@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
-import { partition } from "~/features/reading/content/chapters";
-import type { Block } from "~/features/reading/publication";
-import { readingPages } from "~/features/reading/sections/pages";
+import { partition } from "~/features/lesson/content/chapters";
+import type { Block } from "~/features/lesson/publication";
+import { readingPages } from "~/features/lesson/sections/pages";
 
 test("separa leitura, exercícios e exemplos sem mostrar o comentário na teoria", () => {
   const blocks: Block[] = [
@@ -37,7 +37,7 @@ test("reúne partes editoriais da mesma prática sob uma única atividade", () =
 });
 
 test("identifica alternativas do banco e alternativas editoriais em uma verificação", async () => {
-  const { options } = await import("~/features/study/questions/model");
+  const { options } = await import("~/ui/question");
   const block = { type: "paragraph", text: "Uma parte." };
   const item = { id: "1", choices: ["Editorial", { letter: "C", content: [block] }] };
 
@@ -48,7 +48,7 @@ test("identifica alternativas do banco e alternativas editoriais em uma verifica
 });
 
 test("preserva coeficientes e resto durante a divisão sintética", async () => {
-  const { syntheticDivision } = await import("~/features/reading/pilots/polynomial");
+  const { syntheticDivision } = await import("~/features/labs/pilots/polynomial");
 
   expect(syntheticDivision([2, -3, -8, 12], 2)).toEqual([2, 1, -6, 0]);
   expect(syntheticDivision([1, 0, 0], -2)).toEqual([1, -2, 4]);
@@ -81,7 +81,7 @@ test("abre uma publicação sem suplemento e preserva seu resumo", async () => {
 });
 
 test("mostra o guia uma vez e preserva fórmulas de outros trechos da teoria", async () => {
-  const { readingBlocks } = await import("~/features/reading/materials/blocks");
+  const { readingBlocks } = await import("~/features/lesson/materials/blocks");
   const guide = {
     idea: "Uma relação",
     equations: ["a=b"],
@@ -146,7 +146,7 @@ test("mantém exemplos na aba correta e ordena as leituras após o método", () 
 test("usa o título do exemplo para nomear a tabela de medidas", async () => {
   const { createElement } = await import("react");
   const { renderToStaticMarkup } = await import("react-dom/server");
-  const { WorkedChapter } = await import("~/features/reading/examples/worked");
+  const { WorkedChapter } = await import("~/features/lesson/examples/worked");
   const title = "Um bloco com lados de 2 cm, 3 cm e 4 cm";
   const table = {
     type: "table",
@@ -239,7 +239,7 @@ test("abre a questão de aplicação no fim dos exercícios e no sumário", asyn
 });
 
 test("o estudo guiado preserva a definição, os exemplos e as perguntas de cada atividade", async () => {
-  const { examplePages } = await import("~/features/reading/examples/choices");
+  const { examplePages } = await import("~/features/lesson/examples/choices");
   const blocks: Block[] = [
     { type: "heading", text: "Primeiro olhar", level: 3, id: "inicio" },
     { type: "paragraph", text: "Observe o percurso." },
@@ -275,7 +275,7 @@ test("o estudo guiado preserva a definição, os exemplos e as perguntas de cada
 });
 
 test("posiciona a aplicação da fórmula na atividade de origem e preserva acréscimos editoriais", async () => {
-  const { workedPages } = await import("~/features/reading/examples/choices");
+  const { workedPages } = await import("~/features/lesson/examples/choices");
   const example = { prompt: "Qual é a parte?", steps: ["5+5=10"], answer: "Dez." };
   const task = {
     id: "atividade",

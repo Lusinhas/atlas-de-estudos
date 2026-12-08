@@ -37,28 +37,6 @@
   }
 }
 
-label.nb-option[data-mark="right"] {
-  border-color: var(--success-line);
-  background: var(--success-surface);
-}
-
-.nb-option[data-mark="right"] > span.nb-letter {
-  border-color: var(--success);
-  background: var(--success);
-  color: var(--surface);
-}
-
-label.nb-option[data-mark="wrong"] {
-  border-color: var(--danger-line);
-  background: var(--danger-surface);
-}
-
-.nb-option[data-mark="wrong"] > span.nb-letter {
-  border-color: var(--danger);
-  background: var(--danger);
-  color: var(--surface);
-}
-
 .nb-guest-note {
   color: var(--text-faint);
   font-size: var(--size-small);

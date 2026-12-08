@@ -29,7 +29,7 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
 
     await remove.click();
     await expect(confirmation.getByRole("button", { name: "Cancelar" })).toBeFocused();
-    expect(await pressTwice(page, "Escape")).toBeLessThan(40);
+    expect(await pressTwice(page, "Escape")).toEqual([true, true]);
 
     await expect(page.locator("dialog")).toHaveCount(0);
     await expect(remove).toBeFocused();
@@ -54,12 +54,12 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
 
 async function pressTwice(page: Page, key: string) {
   const times = await page.evaluateHandle((name) => {
-    const list: number[] = [];
+    const list: boolean[] = [];
     window.addEventListener(
       "keydown",
       (event) => {
         if (event.key === name) {
-          list.push(event.timeStamp);
+          list.push(document.querySelector("dialog") !== null);
         }
       },
       { capture: true },
@@ -71,7 +71,7 @@ async function pressTwice(page: Page, key: string) {
   await page.keyboard.press(key);
   await page.keyboard.press(key);
 
-  return times.evaluate(([first, second]) => second - first);
+  return times.jsonValue();
 }
 
 function watch(target: Locator, attribute: string) {

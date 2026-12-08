@@ -1,6 +1,6 @@
 import { scoped, studentId } from "~/features/identity/session/scope";
-import { openStore, read, transaction } from "~/features/notebook/database";
-import { libraryStore } from "~/features/notebook/worker/policy";
+import { openStore, read, transaction } from "~/features/sync/database";
+import { libraryStore } from "~/features/sync/worker/policy";
 import { importOld } from "./legacy";
 import type { Packet } from "./types";
 

@@ -16,7 +16,7 @@ test("as respostas da verificação mudam de cor com transição", async ({ page
   };
 
   for (const [part, properties] of Object.entries(expected)) {
-    const target = part === "label" ? option : option.locator(".st-bubble");
+    const target = part === "label" ? option : option.locator(".question-bubble");
     const transition = await target.evaluate(
       (node) => getComputedStyle(node).transitionProperty,
     );

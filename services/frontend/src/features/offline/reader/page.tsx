@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { Box } from "~/features/notebook/layout";
-import { resolveReader } from "~/features/notebook/owner";
 import { downloads, type Item, readerUrl } from "~/features/offline";
 import { size } from "~/features/offline/library/state";
 import { Exercise } from "~/features/offline/questions";
+import { resolveReader } from "~/features/sync/owner";
 import { Brand } from "~/ui/brand";
 import { Icon, PageHeader } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";

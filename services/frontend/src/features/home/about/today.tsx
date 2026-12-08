@@ -102,7 +102,7 @@ function useLate(delay: number) {
 
 async function pending(): Promise<Counts> {
   try {
-    const { summary } = await import("~/features/notebook/local");
+    const { summary } = await import("~/features/sync/local");
 
     return await summary();
   } catch {

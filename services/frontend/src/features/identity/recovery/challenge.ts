@@ -1,5 +1,5 @@
+import type { Assertion } from "~/features/factors/methods";
 import { IdentityError, submit } from "~/features/identity/session";
-import type { Assertion } from "~/features/identity/webauthn";
 
 type Options =
   | { method: "none" | "totp" }
@@ -69,7 +69,7 @@ export class RecoveryChallenge {
   }
 
   private async assert(signal: AbortSignal) {
-    const { assertPasskey } = await import("~/features/identity/webauthn");
+    const { assertPasskey } = await import("~/features/factors/methods");
     let challenge = this.first;
     this.first = undefined;
 

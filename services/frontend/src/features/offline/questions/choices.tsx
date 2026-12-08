@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { saveAttempt } from "~/features/notebook/local";
 import { Notice, useTask } from "~/features/notebook/shared";
 import type { Question } from "~/features/offline";
 import { Figures, type Gallery, Material } from "~/features/offline/reader/figures";
+import { saveAttempt } from "~/features/sync/local";
 import { Toast } from "~/ui/elements";
+import { gradeOf, Option, OptionSet } from "~/ui/question";
 import { useSession } from "~/ui/session";
 
 type Props = { item: Question; images: Gallery; title: string };
@@ -14,12 +15,7 @@ export function Answer({ item, images, title }: Props) {
   const task = useTask();
   const guest = useSession() === "none";
   const correct = choice === item.answer;
-  const mark = (letter: string) =>
-    !result
-      ? undefined
-      : letter === item.answer
-        ? "right"
-        : letter === choice && "wrong";
+  const marking = result ? { keys: [item.answer], chosen: choice, correct } : {};
 
   return (
     <>
@@ -44,33 +40,25 @@ export function Answer({ item, images, title }: Props) {
           });
         }}
       >
-        <fieldset className="nb-choices">
-          <legend className="label">Escolha uma alternativa</legend>
+        <OptionSet legend="Escolha uma alternativa" shown>
           {item.choices.map((option) => (
-            <label
-              className="nb-option"
+            <Option
               key={option.letter}
-              data-mark={mark(option.letter) || undefined}
+              letter={option.letter}
+              name={item.id}
+              required
+              checked={choice === option.letter}
+              grade={gradeOf(option.letter, marking)}
+              choose={() => {
+                setChoice(option.letter);
+                setResult("");
+              }}
             >
-              <input
-                type="radio"
-                name={item.id}
-                required
-                value={option.letter}
-                checked={choice === option.letter}
-                onChange={() => {
-                  setChoice(option.letter);
-                  setResult("");
-                }}
-              />
-              <span className="nb-letter">{option.letter}</span>
-              <span className="nb-option-text">
-                <Material images={images} value={option.content} />
-                {option.asset && <Figures assets={[option.asset]} images={images} />}
-              </span>
-            </label>
+              <Material images={images} value={option.content} />
+              {option.asset && <Figures assets={[option.asset]} images={images} />}
+            </Option>
           ))}
-        </fieldset>
+        </OptionSet>
         <button
           type="submit"
           className="button primary"

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { type Attempt, followRecords, listAttempts } from "~/features/notebook/local";
 import { propositions } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
+import { type Attempt, followRecords, listAttempts } from "~/features/sync/local";
 import { signedIn } from "~/ui/session";
 
 interface Recorded {

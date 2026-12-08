@@ -1,12 +1,12 @@
 import { useCallback, useState } from "react";
-import { useFragment } from "~/features/identity/access";
-import { titles } from "~/features/identity/layout/route";
-import { IdentityPanel } from "~/features/identity/layout/status";
 import {
   RecoveryPending,
   RecoveryProblem,
   RecoveryUnavailable,
-} from "~/features/identity/verification";
+} from "~/features/factors/verification";
+import { useFragment } from "~/features/identity/access";
+import { titles } from "~/features/identity/layout/route";
+import { IdentityPanel } from "~/features/identity/layout/status";
 
 import { ResetForm } from "./form";
 

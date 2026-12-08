@@ -73,7 +73,7 @@ test("o resultado leva aos erros e à resolução de cada questão", async ({ pa
     "true",
   );
   await expect(corrections.getByRole("listitem")).toHaveCount(1);
-  await expect(corrections.locator(".pr-pen[data-kind='wrong']")).toHaveCount(1);
+  await expect(corrections.locator(".question-pen[data-kind='wrong']")).toHaveCount(1);
   const outcome = corrections.getByText("Incorreta", { exact: true });
   await expect(outcome).toHaveCSS("color", await ink(page, "--text-soft"));
   await expect(page.getByRole("link", { name: "Abrir caderno de erros" })).toHaveCount(

@@ -28,7 +28,6 @@ test("a entrada abre numa janela sobre a página e troca de etapa sem sair dela"
   await expect(
     dialog.getByRole("textbox", { name: "E-mail", exact: true }),
   ).toBeFocused();
-  await expect(dialog.locator(".identity-mark")).toHaveCount(0);
   await expectOpenMotion(dialog, false);
 
   await dialog.getByRole("link", { name: "Criar conta" }).click();

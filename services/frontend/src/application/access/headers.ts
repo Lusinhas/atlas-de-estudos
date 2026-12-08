@@ -1,8 +1,8 @@
 export function credentials(path: string, raw: string | null) {
   const admin = path.startsWith("/api/admin/");
   const allowed = admin
-    ? /^atlas_(?:admin_(?:session|csrf)|student_session)=/
-    : /^atlas_student_session=/;
+    ? /^atlas_(?:admin_(?:session|csrf)|student_session|bookmark)=/
+    : /^atlas_(?:student_session|bookmark)=/;
 
   return (raw ?? "")
     .split(";")

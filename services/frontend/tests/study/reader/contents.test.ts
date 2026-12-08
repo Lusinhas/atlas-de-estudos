@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
-import { entries, sectionMinutes } from "~/features/reading/contents";
-import type { Reading } from "~/features/reading/publication";
+import { entries, sectionMinutes } from "~/features/lesson/contents";
+import type { Reading } from "~/features/lesson/publication";
 
 const data: Reading = {
   lesson: {

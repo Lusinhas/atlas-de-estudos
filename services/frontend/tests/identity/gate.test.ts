@@ -1,5 +1,6 @@
-import { expect, test } from "bun:test";
+import { afterEach, beforeEach, expect, test } from "bun:test";
 import worker from "~/application/server";
+import { siteCache } from "~/application/site";
 import { destination } from "~/features/identity/session";
 import { bindings } from "../worker/requests";
 
@@ -12,14 +13,31 @@ const guest = {
   accessRequired: true,
 };
 
-function host(student: object) {
+const origin = "https://atlas.test";
+
+const identity = {
+  name: "Atlas de Estudos",
+  shortName: "Atlas",
+  icon: null,
+  version: "1",
+};
+
+beforeEach(async () => {
+  await siteCache.purge(origin);
+  await host(guest, { "/api/site": identity }).get("/");
+});
+
+afterEach(() => siteCache.purge(origin));
+
+function host(student: object, extra: Record<string, object> = {}) {
   const requests: { path: string; cookie: string | null }[] = [];
+  const replies: Record<string, object> = { ...extra, "/api/student/session": student };
   const API = {
     async fetch(request: Request) {
       const path = new URL(request.url).pathname;
       requests.push({ path, cookie: request.headers.get("cookie") });
-      return path === "/api/student/session"
-        ? Response.json(student)
+      return path in replies
+        ? Response.json(replies[path])
         : new Response(null, { status: 404 });
     },
   };

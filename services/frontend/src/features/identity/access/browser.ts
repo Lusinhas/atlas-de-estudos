@@ -1,5 +1,5 @@
 import { watchDialog } from "~/features/identity/dialog";
-import { guardOffline } from "~/features/notebook/owner";
+import { guardOffline } from "~/features/sync/owner";
 import { watchSession } from "./tabs";
 
 export function watchAccess(restricted: boolean, authenticated: boolean) {

@@ -130,7 +130,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | `.eyebrow.signal` | Sobretítulo do cabeçalho de página (`eyebrow` do `PageHeader`): uma etiqueta pequena no tom da área, com cantos de 4 px e texto de 13 px, sem barra. Pode trazer um ícone pequeno da área e, quando leva a outra página, um link dentro dela. Não repita nele o nome da seção. |
 | `.sheet`, `.sheet-head`, `.sheet-body`, `.sheet-foot`, `.sheet-label`, `.sheet-number`, `.sheet-divider`, `.sheet-stack` | Caixa de conteúdo com cabeçalho, corpo e rodapé. Variantes `.reading` e `.quiet`. |
 | `.facts`, `.fact`, `.reference`, `.action-row` | Dados rotulados, referência de prova e linha de ações. |
-| `.option-set`, `.option-box` | Alternativas de múltipla escolha, uma caixa por alternativa com a bolha de cartão-resposta. |
+| `.question-options`, `.question-option` | Alternativas de múltipla escolha do componente `ui/question`, uma caixa por alternativa com a bolha `.question-bubble` de cartão-resposta, em toda questão do produto. |
 | `.panel`, `.window`, `.window-title`, `.window-body` | Agrupamentos simples. Use a janela quando o grupo tiver um título funcional. |
 | `.card`, `a.card` | Itens navegáveis soltos. |
 | `.board`, `.board-head`, `.board-row`, `.row-link` | Painel de lista compartilhado, com o cabeçalho igual a `.sheet-head`, e a linha navegável que o preenche. |
