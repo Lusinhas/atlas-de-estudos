@@ -8,6 +8,7 @@ interface SectionProps {
   headingId?: string;
   anchor?: string;
   rows?: boolean;
+  footer?: ReactNode;
   children: ReactNode;
 }
 
@@ -39,6 +40,7 @@ export function ContentSection(props: SectionProps) {
       </header>
       <div className={props.rows ? "settings-rows" : "settings-blocks"}>
         {props.children}
+        {props.footer}
       </div>
     </section>
   );

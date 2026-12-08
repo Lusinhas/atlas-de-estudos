@@ -23,6 +23,18 @@
   grid-column: 1 / -1;
 }
 
+.field-grid > :where(.settings-foot, .action-error) {
+  grid-column: 1 / -1;
+}
+
+.editor-create-account > .field:has(.secret-input) {
+  grid-column: 1 / -1;
+}
+
+.setting-form > .settings-foot {
+  margin: var(--space-1) calc(-1 * var(--pad-box)) calc(-1 * var(--space-5));
+}
+
 .field-grid
   :where(input:not([type="checkbox"], [type="radio"], [type="file"]), select, textarea),
 .setting-form
@@ -59,24 +71,6 @@
   min-width: 0;
 }
 
-.settings-submit,
-.settings-form > .row-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3);
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--line);
-}
-
-.settings-state {
-  margin-inline-start: auto;
-  color: var(--text-faint);
-  font: var(--size-small) / 1.4 var(--font-ui);
-  font-variant-numeric: tabular-nums;
-}
-
-.settings-form > .action-error,
 .setting-form > .action-error {
   margin-top: calc(-1 * var(--space-2));
 }
@@ -86,14 +80,5 @@
   .field-grid > .span-2,
   .field-grid > .span-4 {
     grid-column: 1 / -1;
-  }
-
-  .settings-submit > .button,
-  .settings-form > .row-actions > .button {
-    flex: 1 1 100%;
-  }
-
-  .settings-state {
-    margin-inline-start: 0;
   }
 }

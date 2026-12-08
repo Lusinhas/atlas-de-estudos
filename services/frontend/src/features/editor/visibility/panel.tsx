@@ -2,7 +2,7 @@ import { type FormEvent, useState } from "react";
 import { useAction } from "~/features/editor/session/request";
 import { ContentSection } from "~/features/identity/settings";
 import { Toast } from "~/ui/elements";
-import { SettingSwitch } from "~/ui/settings";
+import { SettingSwitch, SettingsFooter } from "~/ui/settings";
 import {
   asMap,
   changed,
@@ -65,17 +65,19 @@ export function SiteSections(props: { sections: SiteSection[]; token: string }) 
         rows
         title="Seções visíveis para os estudantes"
         description={summary}
+        footer={
+          <Commands
+            dirty={dirty}
+            pending={action.pending}
+            draft={draft}
+            reset={() => setDraft(saved)}
+          />
+        }
       >
         {keys.map((key) => (
           <Switch key={key} name={key} draft={draft} change={setDraft} />
         ))}
       </ContentSection>
-      <Commands
-        dirty={dirty}
-        pending={action.pending}
-        draft={draft}
-        reset={() => setDraft(saved)}
-      />
       <Toast {...action.notice} />
     </form>
   );
@@ -112,8 +114,19 @@ interface CommandsProps {
 function Commands({ dirty, pending, draft, reset }: CommandsProps) {
   const open = keys.filter((key) => draft[key] !== false).length;
 
+  const note = (
+    <span role="status">
+      {open} de {keys.length} seções visíveis
+    </span>
+  );
+
   return (
-    <div className="settings-submit">
+    <SettingsFooter note={note}>
+      {dirty && (
+        <button type="button" className="button quiet" onClick={reset}>
+          Desfazer alterações
+        </button>
+      )}
       <button
         type="submit"
         className="button primary"
@@ -122,14 +135,6 @@ function Commands({ dirty, pending, draft, reset }: CommandsProps) {
       >
         Salvar seções
       </button>
-      {dirty && (
-        <button type="button" className="button quiet" onClick={reset}>
-          Desfazer alterações
-        </button>
-      )}
-      <p className="settings-state" role="status">
-        {open} de {keys.length} seções visíveis
-      </p>
-    </div>
+    </SettingsFooter>
   );
 }

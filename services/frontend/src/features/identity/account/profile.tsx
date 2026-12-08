@@ -37,12 +37,12 @@ export function Profile({ state, update }: { state: StudentSession; update: Upda
           <span className="setting-value">{roles[role]}</span>
         </SettingRow>
       </ContentSection>
-      <Session state={state} />
+      <Session />
     </>
   );
 }
 
-function Session({ state }: { state: StudentSession }) {
+function Session() {
   async function leave() {
     await submit("logout");
     navigate("/?acesso=entrar");

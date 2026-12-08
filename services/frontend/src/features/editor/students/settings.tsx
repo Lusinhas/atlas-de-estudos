@@ -1,7 +1,8 @@
-import { request } from "~/features/editor/session/request";
-import { Action } from "~/features/identity/controls";
+import type { FormEvent } from "react";
+import { request, useAction } from "~/features/editor/session/request";
 import { ContentSection } from "~/features/identity/settings";
-import { SettingSwitch } from "~/ui/settings";
+import { Toast } from "~/ui/elements";
+import { SettingSwitch, SettingsFooter } from "~/ui/settings";
 import type { EditableSettings, Settings } from "./model";
 
 type Setting = keyof EditableSettings;
@@ -48,30 +49,49 @@ export function Policies({ settings, token }: { settings: Settings; token: strin
     typeof settings[policies[key].override] === "boolean";
   const editable = fields.filter((key) => !locked(key));
 
-  async function save(form: FormData) {
+  const action = useAction();
+
+  function save(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
     const changes = Object.fromEntries(editable.map((key) => [key, form.has(key)]));
 
-    await request("student-settings", "PATCH", token, changes);
-    location.reload();
+    action.run(async () => {
+      await request("student-settings", "PATCH", token, changes);
+      location.reload();
+
+      return undefined;
+    });
   }
 
+  const footer = (
+    <SettingsFooter>
+      <button
+        type="submit"
+        className="button primary"
+        disabled={editable.length === 0}
+        aria-disabled={action.pending || undefined}
+        data-busy={action.pending || undefined}
+      >
+        Salvar configurações
+      </button>
+    </SettingsFooter>
+  );
+
   return (
-    <Action
-      label="Salvar configurações"
-      submitDisabled={editable.length === 0}
-      perform={save}
-      className="settings-form"
-    >
+    <form method="post" className="settings-form" onSubmit={save}>
       <ContentSection
         rows
         title="Acesso à plataforma"
         description="Valem para todas as contas de estudantes desta instalação."
+        footer={footer}
       >
         {fields.map((key) => (
           <Rule key={key} name={key} settings={settings} />
         ))}
       </ContentSection>
-    </Action>
+      <Toast {...action.notice} />
+    </form>
   );
 }
 

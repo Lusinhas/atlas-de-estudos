@@ -14,6 +14,7 @@ interface ActionProps {
   variant?: Variant;
   className?: string;
   onBusy?: (busy: boolean) => void;
+  footer?: (actions: ReactNode) => ReactNode;
   children?: ReactNode;
 }
 
@@ -38,6 +39,21 @@ export function Action(props: ActionProps) {
   const submission = useSubmission(perform, blocked, onBusy);
   const { ready, busy, notice, error, commit, clear } = submission;
   useFieldError(form, problem, error);
+  const buttons = (
+    <>
+      {cancel && (
+        <button className="button" type="button" disabled={busy} onClick={cancel}>
+          Cancelar
+        </button>
+      )}
+      <Submit
+        label={label}
+        variant={variant}
+        busy={busy}
+        disabled={blocked || !ready}
+      />
+    </>
+  );
 
   return (
     <form
@@ -49,20 +65,9 @@ export function Action(props: ActionProps) {
       aria-busy={busy}
     >
       {children}
-      <div className="row-actions">
-        {cancel && (
-          <button className="button" type="button" disabled={busy} onClick={cancel}>
-            Cancelar
-          </button>
-        )}
-        <Submit
-          label={label}
-          variant={variant}
-          busy={busy}
-          disabled={blocked || !ready}
-        />
-      </div>
-      {error && <Problem id={problem} message={error.message} />}
+      {props.footer && error && <Problem id={problem} message={error.message} />}
+      {props.footer?.(buttons) ?? <div className="row-actions">{buttons}</div>}
+      {!props.footer && error && <Problem id={problem} message={error.message} />}
       <Toast message={notice?.message ?? ""} tone={notice?.tone} dismiss={clear} />
     </form>
   );

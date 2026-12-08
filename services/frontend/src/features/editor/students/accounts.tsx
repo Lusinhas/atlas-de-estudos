@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { Role } from "~/features/editor/controls";
 import { request } from "~/features/editor/session/request";
-import { Action, Credentials, Dialog } from "~/features/identity/controls";
+import { Action, Dialog, Email, Secret } from "~/features/identity/controls";
 import { roles } from "~/features/identity/session";
 import { ContentSection } from "~/features/identity/settings";
-import { SettingSwitch } from "~/ui/settings";
+import { SettingSwitch, SettingsFooter } from "~/ui/settings";
 import { type Student, situation } from "./model";
 
 export function NewAccount({ token }: { token: string }) {
@@ -15,16 +15,19 @@ export function NewAccount({ token }: { token: string }) {
 
   return (
     <ContentSection
-      title="Criar conta de estudante"
-      description="A equipe pode criar contas mesmo com o cadastro público fechado."
+      rows
+      title="Criar conta"
+      description="Contas de estudantes, editores e administradores, mesmo com o cadastro público fechado."
     >
       <Action
         label="Criar conta"
         perform={create}
-        className="field-grid editor-create-account"
+        className="setting-form field-grid editor-create-account"
+        footer={(buttons) => <SettingsFooter>{buttons}</SettingsFooter>}
       >
-        <Credentials creating />
+        <Email />
         <Role />
+        <Secret label="Senha" creating />
       </Action>
     </ContentSection>
   );

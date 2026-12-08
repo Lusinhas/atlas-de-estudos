@@ -15,10 +15,7 @@ test("o editor criado pela administração entra no painel com a sessão de estu
   try {
     await signInManager(page, site);
     await page.goto(`${site.origin}/admin/estudantes`);
-    const creation = page.getByRole("region", {
-      name: "Criar conta de estudante",
-      exact: true,
-    });
+    const creation = page.getByRole("region", { name: "Criar conta", exact: true });
     const form = creation.getByRole("button", { name: "Criar conta", exact: true });
     await creation.getByLabel("E-mail", { exact: true }).fill(email);
     await creation.getByLabel("Senha", { exact: true }).fill(password);
