@@ -1,15 +1,15 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { SiteIdentity } from "~/features/editor/brand";
+import { SiteIdentity } from "~/features/admin/brand";
 import {
   defaultDraft,
   draftOf,
   patchOf,
   problemsOf,
   standard,
-} from "~/features/editor/brand/model";
-import { resources, subject, verbs } from "~/features/editor/history/terms";
+} from "~/features/admin/brand/model";
+import { resources, subject, verbs } from "~/features/admin/history/terms";
 import { staffGroups } from "~/features/editor/navigation";
 import { loadEditor } from "~/features/editor/session";
 import { editorRoute } from "~/features/editor/session/route";

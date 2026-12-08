@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { asMap, changed, visibility } from "~/features/editor/visibility/model";
+import { asMap, changed, visibility } from "~/features/admin/visibility/model";
 
 const all = [
   { key: "lessons", visible: true },

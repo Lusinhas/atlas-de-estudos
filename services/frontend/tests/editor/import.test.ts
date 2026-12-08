@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 import { strToU8, zipSync } from "fflate";
-import { ImportBatch } from "~/features/editor/transfer/upload";
+import { ImportBatch } from "~/features/admin/package/upload";
 
 test("resumes a numbered ZIP at the interrupted volume", async () => {
   const packed = zipSync({

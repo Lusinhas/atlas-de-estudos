@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 import { gunzipSync, strToU8, zipSync } from "fflate";
-import { convert, unpack } from "~/features/editor/transfer/archive";
+import { convert, unpack } from "~/features/admin/package/archive";
 
 test("rejects unsupported legacy sections before a request", async () => {
   const manifest = {

@@ -1,4 +1,4 @@
-import { Count } from "~/features/editor/history/list";
+import { Count } from "~/features/admin/history/list";
 import { Pages, Search } from "~/features/editor/navigation";
 import { ContentSection } from "~/features/identity/settings";
 import { EmptyState } from "~/ui/page";

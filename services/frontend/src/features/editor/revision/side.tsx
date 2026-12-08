@@ -1,7 +1,6 @@
 import { useId } from "react";
-import { Problem } from "~/features/editor/controls";
+import { Mark, Problem } from "~/features/editor/controls";
 import { Input } from "~/features/editor/fields";
-import { Mark } from "~/features/editor/marks";
 import {
   publication,
   type Row,

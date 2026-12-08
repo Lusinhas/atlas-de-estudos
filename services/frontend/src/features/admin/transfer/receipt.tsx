@@ -1,6 +1,6 @@
+import type { Volume } from "~/features/admin/package";
 import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
-import type { Volume } from "./upload";
 
 export interface Receipt {
   imported: Record<string, number>;

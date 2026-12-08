@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { Role } from "~/features/editor/controls";
-import { Mark } from "~/features/editor/marks";
+import { Mark, Role } from "~/features/editor/controls";
 import { request } from "~/features/editor/session/request";
 import { Action, Dialog, Email, Secret } from "~/features/identity/controls";
 import { roles } from "~/features/identity/session";
