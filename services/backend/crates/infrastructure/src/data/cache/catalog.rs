@@ -21,6 +21,12 @@ struct Entry {
 
 pub struct Catalog(Mutex<Option<Entry>>);
 
+impl Default for Catalog {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl Catalog {
     pub const fn new() -> Self {
         Self(Mutex::new(None))
