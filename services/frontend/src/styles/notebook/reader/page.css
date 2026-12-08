@@ -46,6 +46,44 @@
   color: var(--text-soft);
 }
 
+.nb-reader-status > .empty {
+  width: 100%;
+  padding: var(--space-2) 0 0;
+}
+
+.nb-library {
+  width: 100%;
+  overflow: clip;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+
+.nb-library > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.nb-library .row-link {
+  padding-inline: var(--space-4);
+}
+
+.nb-library .row-link > span {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.nb-library strong {
+  overflow-wrap: anywhere;
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
+}
+
+.nb-library small {
+  color: var(--text-soft);
+  font: var(--size-small) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 720px) {
   .nb-practice > h2 {
     font-size: var(--display-s);

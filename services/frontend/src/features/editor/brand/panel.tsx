@@ -9,6 +9,8 @@ import {
   defaultDraft,
   draftOf,
   type Field,
+  fetchIdentity,
+  type Patch,
   type Problems,
   patchOf,
   problemsOf,
@@ -25,6 +27,9 @@ interface PanelProps {
 const summary =
   "Valem para todas as páginas, a aba do navegador, os favoritos, o leitor sem rede, " +
   "a documentação da API e o site adicionado à tela inicial do celular.";
+const conflict =
+  "Outra pessoa mudou a identidade durante a edição. Confira o estado atual e salve " +
+  "de novo.";
 
 export function SiteIdentity({ identity, token }: PanelProps) {
   const [saved, setSaved] = useState(identity);
@@ -51,8 +56,23 @@ export function SiteIdentity({ identity, token }: PanelProps) {
     }
 
     if (dirty) {
-      action.run(async () => adopt(await saveIdentity(token, patch)));
+      action.run(() => store(patch));
     }
+  }
+
+  async function store(changes: Patch) {
+    try {
+      adopt(await saveIdentity(token, changes));
+    } catch (error) {
+      if ((error as { status?: number }).status !== 409) {
+        throw error;
+      }
+
+      adopt(await fetchIdentity(token));
+      throw new Error(conflict);
+    }
+
+    return "Identidade salva.";
   }
 
   function adopt(site: Site) {
@@ -60,8 +80,6 @@ export function SiteIdentity({ identity, token }: PanelProps) {
     setDraft(draftOf(site));
     adoptSite(site);
     paintHead(site);
-
-    return "Identidade salva.";
   }
 
   const footer = (

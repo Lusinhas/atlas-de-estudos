@@ -9,6 +9,7 @@ import {
   problemsOf,
   standard,
 } from "~/features/editor/brand/model";
+import { resources, subject, verbs } from "~/features/editor/history/terms";
 import { staffGroups } from "~/features/editor/navigation";
 import { loadEditor } from "~/features/editor/session";
 import { editorRoute } from "~/features/editor/session/route";
@@ -77,6 +78,18 @@ test("a identidade fica no grupo Acesso, ao lado das seções, só para administ
     mode: "",
   });
   expect(() => editorRoute(new URL("https://atlas.test/admin/identidade/x"))).toThrow();
+});
+
+test("o histórico nomeia as mudanças da identidade e o campo alterado", () => {
+  expect(resources.site_identity).toBe("Identidade do site");
+  expect(verbs.update).toBe("Atualização");
+  expect(verbs.restore).toBe("Restauração");
+  expect(subject("site_identity", "name")).toBe("Nome completo");
+  expect(subject("site_identity", "shortName")).toBe("Nome curto");
+  expect(subject("site_identity", "icon")).toBe("Ícone");
+  expect(subject("site_sections", "questions")).toBe("Questões");
+  expect(subject("site_identity", "constructor")).toBe("constructor");
+  expect(subject("constructor", "name")).toBe("name");
 });
 
 test("o carregador lê a identidade pela rota administrativa e respeita a recusa", async () => {

@@ -78,7 +78,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [arrows.ts](../../services/frontend/src/application/documentation/arrows.ts) — Substitui as setas do Swagger pelo desenho pixelado de 16 px do Atlas, girado meia volta quando o grupo está aberto.
 - [layout.tsx](../../services/frontend/src/application/documentation/layout.tsx) — Aplica ao Swagger local a barra com a marca configurada, o título com o nome do site, o favicon e o manifesto, o caminho, a faixa de título com o link do contrato OpenAPI e o menu lateral com a conta no pé, no tema que a pessoa escolheu no aparelho.
 - [page.ts](../../services/frontend/src/application/documentation/page.ts) — Serve a página do Swagger e seus arquivos locais em `/api/docs`, com política de conteúdo própria, que libera o manifesto da mesma origem, o tema lido do cookie de aparência e a identidade lida pelo cache do Worker.
-- [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, e liga o painel **Aparência** da barra.
+- [viewer.ts](../../services/frontend/src/application/documentation/viewer.ts) — Inicializa o leitor Swagger com o contrato de mesma origem, execução desabilitada e consulta sem credenciais, troca o título fixo do contrato por “API do <nome do site>” e liga o painel **Aparência** da barra.
 
 **[application/routing/](../../services/frontend/src/application/routing/)**
 
@@ -130,8 +130,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/brand/](../../services/frontend/src/features/editor/brand/)**
 
 - [index.ts](../../services/frontend/src/features/editor/brand/index.ts) — Expõe a leitura administrativa da identidade e a página **Identidade do site**.
-- [model.ts](../../services/frontend/src/features/editor/brand/model.ts) — Lê a identidade em `/api/admin/site`, monta o rascunho, recusa nomes vazios ou acima de 60 e de 20 caracteres, separa só os campos alterados, com o ícone novo em Base64 (`{"icon":{"upload":…}}`) ou `icon: null` para voltar ao símbolo padrão, e grava com `PATCH`.
-- [panel.tsx](../../services/frontend/src/features/editor/brand/panel.tsx) — Apresenta **Nome e ícone do site** numa caixa de configurações e fecha a caixa com o rodapé: a nota da situação, **Restaurar padrão**, que põe o nome, o nome curto e o símbolo padrão no rascunho, **Desfazer alterações** e **Salvar identidade**. Leva o foco ao primeiro campo recusado e, depois de salvar, atualiza a marca, o título e o favicon da própria página.
+- [model.ts](../../services/frontend/src/features/editor/brand/model.ts) — Lê a identidade em `/api/admin/site`, no SSR e de novo depois de um conflito, monta o rascunho, recusa nomes vazios ou acima de 60 e de 20 caracteres, separa só os campos alterados, com o ícone novo em Base64 (`{"icon":{"upload":…}}`) ou `icon: null` para voltar ao símbolo padrão, e grava com `PATCH`.
+- [panel.tsx](../../services/frontend/src/features/editor/brand/panel.tsx) — Apresenta **Nome e ícone do site** numa caixa de configurações e fecha a caixa com o rodapé: a nota da situação, **Restaurar padrão**, que põe o nome, o nome curto e o símbolo padrão no rascunho, **Desfazer alterações** e **Salvar identidade**. Leva o foco ao primeiro campo recusado e, depois de salvar, atualiza a marca, o título e o favicon da própria página. Num conflito 409, recarrega a identidade atual e avisa que outra pessoa a mudou.
 - [fields.tsx](../../services/frontend/src/features/editor/brand/fields.tsx) — Desenha as linhas **Nome completo** e **Nome curto** com o limite e a recusa ligados ao campo, e a linha **Ícone**, com o ícone atual, a escolha do arquivo, que recorta e reduz a imagem no navegador, e **Usar o ícone padrão**.
 - [preview.tsx](../../services/frontend/src/features/editor/brand/preview.tsx) — Mostra a prévia do rascunho na marca da barra superior, no favicon da aba do navegador e no ícone da tela inicial do celular, com o ícone novo entrando num esmaecimento.
 
@@ -191,7 +191,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/history/index.ts) — Expõe a **Auditoria**, a contagem usada no título das caixas e a tabela de alterações.
 - [list.tsx](../../services/frontend/src/features/editor/history/list.tsx) — Apresenta a **Auditoria** com a busca da barra de filtros, a contagem no título da caixa, a tabela de alterações, o estado vazio e a paginação, e oferece a contagem de registros ou de contas usada pelas outras caixas.
 - [table.tsx](../../services/frontend/src/features/editor/history/table.tsx) — Desenha a tabela de alterações com a ação numa etiqueta no tom correspondente, o recurso, o identificador, que nomeia a seção do site nas mudanças de visibilidade, e a data e a hora no fuso de São Paulo.
-- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas, etapas, seções e identidade do site, para exibição e busca em português, define o tom de cada ação, nomeia a seção alterada e formata a data das entradas.
+- [terms.ts](../../services/frontend/src/features/editor/history/terms.ts) — Traduz ações e recursos, inclusive categorias, disciplinas, etapas, seções e identidade do site, com a **Restauração** do ícone padrão, para exibição e busca em português, define o tom de cada ação, nomeia a seção ou o campo da identidade alterado e formata a data das entradas.
 
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**
 
@@ -650,7 +650,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
 - [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Resolve a sessão do leitor, carrega o pacote pelo identificador e prepara endereços locais para as imagens.
-- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, com a marca configurada sem link, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, com a marca configurada sem link e **Aulas baixadas** só quando uma aula está aberta, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade. Sem aula no endereço, lista as aulas baixadas no aparelho, ou mostra o estado vazio **Nenhuma aula baixada neste aparelho** com o caminho para baixar.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 

@@ -32,6 +32,10 @@ export async function identityOf(api: Api) {
   return parseSite(await read(api, "/api/admin/site"));
 }
 
+export async function fetchIdentity(token: string) {
+  return parseSite(await request("site", "GET", token));
+}
+
 export async function saveIdentity(token: string, patch: Patch) {
   const { icon, ...names } = patch;
   const upload = icon && { upload: await blobBase64(icon.blob) };

@@ -121,3 +121,14 @@ test("o leitor sem rede guardado leva a marca e o ícone que o aparelho vai guar
   expect(brandIcons(html)).toEqual([icon.url]);
   expect(mentions(html)).toEqual([]);
 });
+
+test("as aulas baixadas não apontam para si mesmas e o leitor de uma aula volta à lista", async () => {
+  const library = await page(readerPath);
+  const lesson = await page(`${readerPath}?aula=geo`);
+
+  expect(library.html).toContain('<h1 id="nb-library-title">Aulas baixadas</h1>');
+  expect(library.html).toContain("Consultando as aulas deste aparelho…");
+  expect(library.html).not.toContain("Aulas baixadas</a>");
+  expect(lesson.html).toContain("Aulas baixadas</a>");
+  expect(lesson.html).toContain("Abrindo aula…");
+});

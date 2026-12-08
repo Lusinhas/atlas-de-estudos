@@ -40,4 +40,24 @@ SwaggerUIBundle({
 
     return { ...request, credentials, redirect: "error" };
   },
+  responseInterceptor: branded,
 });
+
+function branded(response: SwaggerUI.Response) {
+  const own = new URL(response.url, contract).href === contract.href;
+
+  if (!own || !response.ok || typeof response.text !== "string") {
+    return response;
+  }
+
+  const spec = JSON.parse(response.text);
+  const name = document
+    .querySelector('meta[name="application-name"]')
+    ?.getAttribute("content");
+
+  spec.info = { ...spec.info, title: `API do ${name || "Atlas de Estudos"}` };
+
+  const text = JSON.stringify(spec);
+
+  return { ...response, text, data: text, body: spec, obj: spec };
+}
