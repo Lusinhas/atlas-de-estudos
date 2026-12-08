@@ -556,7 +556,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
 - [index.ts](../../services/frontend/src/styles/ui/heading/index.ts) — Carrega o cabeçalho da página e a área da arte, logo depois da página na cascata.
-- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sobretítulo, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha fina. O espaço entre a descrição e o que vem depois é igual ao espaço até a linha, pelo token `--gap-head`. No celular, tudo empilha e as ações ocupam a largura. As fichas de dados do cabeçalho mantêm o espaço comum entre o número e a palavra.
+- [masthead.css](../../services/frontend/src/styles/ui/heading/masthead.css) — Dispõe o cabeçalho de página `.masthead`: sobretítulo, título, descrição, linha de metadados `.masthead-meta`, ações `.masthead-actions` à direita e arte opcional, fechados por uma linha fina. O espaço entre a descrição e o que vem depois é igual ao espaço até a linha, pelo token `--gap-head`. No celular, tudo empilha e as ações ocupam a largura. As fichas de dados do cabeçalho têm 24 px e mantêm o espaço comum entre o número e a palavra. O título e a descrição equilibram as linhas (`text-wrap: balance`) para não deixar uma palavra solta.
 - [art.css](../../services/frontend/src/styles/ui/heading/art.css) — Dimensiona a ilustração do cabeçalho em 96 px, esconde-a no celular e mantém a capa (`data-cover`) numa moldura no tom da área, também no celular.
 
 ### [ui/board/](../../services/frontend/src/styles/ui/board/)
