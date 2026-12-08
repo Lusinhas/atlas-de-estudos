@@ -1,11 +1,13 @@
 import { readerPath } from "~/features/notebook/worker/policy";
 import { problemTitle, sectionLink, sectionNames } from "~/ui";
+import { defaultSite, type Site } from "~/ui/brand";
 
 export interface Snapshot {
   url: string;
   title: string;
   status: number;
   data: unknown;
+  site?: Site;
   landing?: boolean;
   student?: {
     restricted: boolean;
@@ -23,7 +25,6 @@ const titles: Record<string, string> = {
 };
 
 const specific: Record<string, string> = {
-  "/entrar": "Entrar no Atlas",
   "/cadastro": "Criar conta de estudante",
   "/conta": "Minha conta",
   "/verificar-email": "Verificar e-mail",
@@ -36,15 +37,24 @@ const specific: Record<string, string> = {
   "/treinos/estrategias": "Estratégias de prova",
 };
 
-export function pageTitle(url: URL, status: number, data?: unknown) {
+export function pageTitle(
+  url: URL,
+  status: number,
+  data?: unknown,
+  site: Site = defaultSite,
+) {
   if (status >= 400) {
-    return `${problemTitle(status, !!sectionLink(url.pathname))} · Atlas de Estudos`;
+    return `${problemTitle(status, !!sectionLink(url.pathname))} · ${site.name}`;
   }
 
   if (url.pathname === "/" && status === 200) {
-    return "Atlas de Estudos · Aulas, questões e provas de vestibular";
+    return `${site.name} · Aulas, questões e provas de vestibular`;
   }
 
+  return `${routeTitle(url, data, site)} · ${site.name}`;
+}
+
+function routeTitle(url: URL, data: unknown, site: Site) {
   const segment = url.pathname.split("/")[1] ?? "";
   const fallback = segment.charAt(0).toUpperCase() + segment.slice(1);
   const item =
@@ -53,15 +63,17 @@ export function pageTitle(url: URL, status: number, data?: unknown) {
   const entity = keys
     .map((key) => item[key] as { title?: string } | undefined)
     .find((row) => typeof row?.title === "string" && row.title);
-  const title =
+  const entry = url.pathname === "/entrar" ? `Entrar no ${site.shortName}` : undefined;
+
+  return (
     questionTitle(url, item) ||
     entity?.title ||
+    entry ||
     specific[url.pathname] ||
     sectionNames[`/${segment}`] ||
     titles[segment] ||
-    fallback;
-
-  return `${title} · Atlas de Estudos`;
+    fallback
+  );
 }
 
 function questionTitle(url: URL, item: Record<string, unknown>) {

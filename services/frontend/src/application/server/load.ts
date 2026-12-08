@@ -1,7 +1,8 @@
 import { accountEntry, authorize, privateRedirect } from "~/application/access";
 import { pageTitle, route, type Snapshot, UnknownPage } from "~/application/routing";
+import { siteCache } from "~/application/site";
 import type { WorkerRuntime } from "~/application/worker";
-import { accountScreen, titles } from "~/features/identity/layout/route";
+import { accountScreen, screenTitle } from "~/features/identity/layout/route";
 import { identityPath } from "~/features/identity/session";
 import { readerPath } from "~/features/notebook/worker/policy";
 import { pageApi } from "./subrequest";
@@ -26,7 +27,8 @@ function redirectLegacy(url: URL) {
 export async function load(request: Request, runtime: WorkerRuntime) {
   const url = new URL(request.url);
   const handler = route(url.pathname);
-  const state: Snapshot = { url: url.href, data: null, status: 200, title: "" };
+  const site = await siteCache.read(runtime, url.origin);
+  const state: Snapshot = { url: url.href, data: null, status: 200, title: "", site };
 
   try {
     const api = pageApi(request, runtime);
@@ -49,7 +51,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
 
     if (denied) {
       state.status = 403;
-      state.title = pageTitle(url, state.status);
+      state.title = pageTitle(url, state.status, null, site);
       return state;
     }
 
@@ -76,8 +78,8 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       const title =
         screen === "cadastro" && !student.registrationOpen
           ? "Cadastro fechado"
-          : titles[screen];
-      state.title = `${title} · Atlas de Estudos`;
+          : screenTitle(screen, site);
+      state.title = `${title} · ${site.name}`;
     } else {
       state.data = await handler.loadPage(url, api);
     }
@@ -101,14 +103,14 @@ export async function load(request: Request, runtime: WorkerRuntime) {
     if (!state.student && url.pathname === "/" && !accountEntry(url)) {
       state.student = { restricted: true, editorial: false };
       state.data = { accessRequired: true };
-      state.title = pageTitle(url, 200);
+      state.title = pageTitle(url, 200, null, site);
       return state;
     }
 
     state.status = httpError ? code : 503;
   }
 
-  state.title ||= pageTitle(url, state.status, state.data);
+  state.title ||= pageTitle(url, state.status, state.data, site);
 
   return state;
 }

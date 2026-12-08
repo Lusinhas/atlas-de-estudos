@@ -1,6 +1,7 @@
 import { type ReactNode, useId, useState } from "react";
 import { Problem } from "~/features/editor/controls";
 import type { Row } from "~/features/editor/session/state";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { labels, models, Scene } from "~/ui/scene";
 import {
@@ -30,12 +31,13 @@ interface OptionProps extends Omit<GridProps, "preview"> {
   children: ReactNode;
 }
 
-const fallbacks: Record<string, string> = {
-  areas: "Sem ícone, o site mostra o ícone neutro do Atlas.",
-  courses: "Sem ícone, o site mostra o ícone da categoria.",
+const fallbacks: Record<string, (name: string) => string> = {
+  areas: (name) => `Sem ícone, o site mostra o ícone neutro do ${name}.`,
+  courses: () => "Sem ícone, o site mostra o ícone da categoria.",
 };
 
 export function IconPicker({ record, resource, token, problem }: PickerProps) {
+  const { shortName } = useSite();
   const id = useId();
   const [current, setCurrent] = useState(() => initialSelection(record));
   const [preview, setPreview] = useState(() => initialPreview(record));
@@ -47,7 +49,7 @@ export function IconPicker({ record, resource, token, problem }: PickerProps) {
       <legend className="visually-hidden">Ícone</legend>
       <div className="icon-body">
         <p className="hint" id={`${id}-hint`}>
-          Escolha um objeto 3D ou envie uma imagem própria. {fallbacks[resource]}
+          {hint(fallbacks[resource]?.(shortName))}
         </p>
         <Grid current={current} preview={preview} choose={setCurrent} />
         {current === "image" && (
@@ -60,6 +62,12 @@ export function IconPicker({ record, resource, token, problem }: PickerProps) {
       </div>
     </fieldset>
   );
+}
+
+function hint(fallback?: string) {
+  const intro = "Escolha um objeto 3D ou envie uma imagem própria.";
+
+  return fallback ? `${intro} ${fallback}` : intro;
 }
 
 function Grid({ current, preview, choose }: GridProps) {

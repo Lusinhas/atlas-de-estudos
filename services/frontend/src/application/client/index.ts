@@ -4,6 +4,7 @@ import type { Snapshot } from "~/application/routing";
 import { isListing } from "~/application/routing/section";
 import { watchAccess } from "~/features/identity/access";
 import { watchAppearance } from "~/ui/appearance";
+import { adoptSite } from "~/ui/brand";
 import { hydrateListing } from "~/ui/catalog";
 import { watchConnection, watchSync } from "~/ui/header";
 import { Atlas } from "./app";
@@ -17,6 +18,7 @@ document.querySelector("link[data-math]")?.setAttribute("media", "all");
 
 if (payload?.textContent && root) {
   const page: Snapshot = JSON.parse(payload.textContent);
+  adoptSite(page.site);
   watchAccess(!!page.student?.restricted, !!page.student?.id);
   watchAppearance();
   entryMotion();

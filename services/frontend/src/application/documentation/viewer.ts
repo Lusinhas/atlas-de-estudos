@@ -31,7 +31,7 @@ SwaggerUIBundle({
       (request.method ?? "GET") !== "GET" ||
       new URL(request.url, contract).href !== contract.href
     ) {
-      throw new Error("A documentação consulta apenas o contrato público do Atlas.");
+      throw new Error("A documentação consulta apenas o contrato público do site.");
     }
 
     const credentials = document.documentElement.hasAttribute("data-session")

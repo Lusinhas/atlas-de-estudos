@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Action, Credentials } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { type StudentSession, submit } from "~/features/identity/session";
+import { useSite } from "~/ui/brand";
 import { ButtonLink, Icon } from "~/ui/elements";
 
 interface RegisterProps {
@@ -12,6 +13,7 @@ interface RegisterProps {
 
 export function Register({ state, login, onRegistered }: RegisterProps) {
   const [sent, confirm] = useState(false);
+  const { shortName } = useSite();
 
   if (!state.registrationOpen) {
     return <Closed login={login} />;
@@ -36,7 +38,7 @@ export function Register({ state, login, onRegistered }: RegisterProps) {
 
   const description = state.emailVerificationRequired
     ? "Depois do cadastro, enviaremos um link para confirmar o seu e-mail."
-    : "Use o seu e-mail e uma senha longa para entrar no Atlas.";
+    : `Use o seu e-mail e uma senha longa para entrar no ${shortName}.`;
 
   return (
     <IdentityPanel

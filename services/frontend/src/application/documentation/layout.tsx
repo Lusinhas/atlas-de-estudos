@@ -1,5 +1,6 @@
 import { Scheme, StyleSheets } from "~/application/server/head";
 import type { Theme } from "~/ui/appearance";
+import { BrandHead, type Site, SiteProvider } from "~/ui/brand";
 import { Icon, PageHeader } from "~/ui/elements";
 import { Header } from "~/ui/header";
 import { Crumb } from "~/ui/page";
@@ -10,9 +11,10 @@ const address = new URL("https://atlas.local/api/docs");
 interface LayoutProps {
   restricted: boolean;
   theme: Theme;
+  site: Site;
 }
 
-export function Layout({ restricted, theme }: LayoutProps) {
+export function Layout({ restricted, theme, site }: LayoutProps) {
   return (
     <html
       lang="pt-BR"
@@ -23,8 +25,8 @@ export function Layout({ restricted, theme }: LayoutProps) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Scheme theme={theme} />
-        <title>Documentação da API · Atlas de Estudos</title>
-        <link rel="icon" href="/favicon.svg" />
+        <title>{`Documentação da API · ${site.name}`}</title>
+        <BrandHead site={site} />
         <link rel="stylesheet" href="/api/docs/swagger-ui.css" />
         <StyleSheets view="documentation" />
         <script defer src="/api/docs/swagger-ui-bundle.js" />
@@ -35,16 +37,18 @@ export function Layout({ restricted, theme }: LayoutProps) {
           Ir para o conteúdo
         </a>
         <div id="atlas">
-          <Header
-            url={address}
-            viewer={{
-              signedIn: restricted,
-              staff: false,
-              editorial: !restricted,
-              restricted,
-              registration: false,
-            }}
-          />
+          <SiteProvider site={site}>
+            <Header
+              url={address}
+              viewer={{
+                signedIn: restricted,
+                staff: false,
+                editorial: !restricted,
+                restricted,
+                registration: false,
+              }}
+            />
+          </SiteProvider>
           <main id="conteudo" tabIndex={-1}>
             <Reference />
           </main>

@@ -50,7 +50,7 @@ export async function verifyPasskey(signal: AbortSignal) {
 function requireSupport() {
   if (!window.isSecureContext || !browserSupportsWebAuthn()) {
     throw new Error(
-      "Abra o Atlas em um navegador com suporte a passkeys e conexão segura.",
+      "Abra o site em um navegador com suporte a passkeys e conexão segura.",
     );
   }
 }

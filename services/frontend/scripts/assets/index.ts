@@ -1,7 +1,7 @@
 import { AssetCache } from "./cache";
 import { type Asset, catalog } from "./catalog";
 import { credits } from "./catalog/credits";
-import { copyMath, copySwagger, emit, favicon } from "./output";
+import { brandIcons, copyMath, copySwagger, emit, favicon } from "./output";
 
 export async function assets(scope: "all" | "art" | "without-art" = "all") {
   const catalogFiles = await catalog();
@@ -35,7 +35,7 @@ export async function assets(scope: "all" | "art" | "without-art" = "all") {
   }
 
   await Bun.write("dist/favicon.svg", favicon());
-  await Promise.all([copyMath(), copySwagger()]);
+  await Promise.all([brandIcons(), copyMath(), copySwagger()]);
 }
 
 async function materialize(file: Asset, cache: AssetCache) {

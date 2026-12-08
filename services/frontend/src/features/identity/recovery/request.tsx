@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Action, Email } from "~/features/identity/controls";
 import { IdentityError, submit } from "~/features/identity/session";
 import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verification";
+import { useSite } from "~/ui/brand";
 
 export const recoveryLink = "/?conta=recuperar";
 
@@ -12,6 +13,7 @@ interface RecoverProps {
 
 export function Recover({ available, login }: RecoverProps) {
   const [result, setResult] = useState<"sent" | "unavailable">();
+  const { shortName } = useSite();
 
   if (!available || result === "unavailable") {
     return <RecoveryUnavailable login={login} />;
@@ -42,7 +44,8 @@ export function Recover({ available, login }: RecoverProps) {
   ) : (
     <Action label="Enviar link de recuperação" perform={send} className="identity-form">
       <p className="identity-lead">
-        Informe o e-mail usado para entrar no Atlas. O link vale por 15 minutos.
+        {`Informe o e-mail usado para entrar no ${shortName}. ` +
+          "O link vale por 15 minutos."}
       </p>
       <Email />
     </Action>

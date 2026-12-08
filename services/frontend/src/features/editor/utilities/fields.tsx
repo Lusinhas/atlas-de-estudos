@@ -1,13 +1,16 @@
 import { Field } from "~/features/editor/controls";
+import { useSite } from "~/ui/brand";
 
 export function Asset() {
+  const { shortName } = useSite();
+
   return (
     <>
       <Field
         label="Chave no acervo"
         name="key"
         className="editor-code"
-        hint="Opcional. Sem chave, o Atlas gera uma."
+        hint={`Opcional. Sem chave, o ${shortName} gera uma.`}
       />
       <Field
         label="Arquivo"

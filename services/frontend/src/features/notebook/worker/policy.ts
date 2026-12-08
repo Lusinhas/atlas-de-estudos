@@ -40,6 +40,9 @@ export const resources = [
   "/fonts/schibsted/normal.woff2",
 ];
 
+const iconRoute = /^\/api\/site\/icon\/[\w.-]+$/;
+const iconLink = /<link rel="(?:icon|apple-touch-icon)" href="([^"]+)"/g;
+
 export function readerUrl(id: string) {
   return `${readerPath}?${new URLSearchParams({ aula: id })}`;
 }
@@ -50,8 +53,19 @@ export function cacheable(url: URL, origin: string) {
     (url.pathname === readerPath ||
       resources.includes(url.pathname) ||
       versionedAsset(url) ||
+      brandIcon(url) ||
       url.pathname.startsWith("/math/fonts/"))
   );
+}
+
+export function brandIcon(url: URL) {
+  return iconRoute.test(url.pathname);
+}
+
+export function brandIcons(markup: string) {
+  const links = [...markup.matchAll(iconLink)].map(([, href]) => href);
+
+  return [...new Set(links.filter((href) => iconRoute.test(href)))];
 }
 
 export function versionedAsset(url: URL) {

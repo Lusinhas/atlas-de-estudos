@@ -1,5 +1,5 @@
 import { Finder } from "~/features/search/finder";
-import { Brand } from "~/ui/common";
+import { Brand, useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { Side, type Viewer } from "~/ui/header/side";
 import type { SettingsMenu } from "~/ui/settings";
@@ -15,6 +15,7 @@ interface HeaderProps {
 
 export function Header(props: HeaderProps) {
   const { url, viewer } = props;
+  const { shortName } = useSite();
   const path = url.pathname;
   const account = viewer.signedIn ? "account" : "login";
 
@@ -54,7 +55,7 @@ export function Header(props: HeaderProps) {
               type="button"
               className="mast-icon search-open"
               popoverTarget="busca-global"
-              aria-label="Buscar no Atlas"
+              aria-label={`Buscar no ${shortName}`}
             >
               <Icon name="search" size={20} />
             </button>
@@ -95,6 +96,7 @@ const anchors: ReadonlyArray<readonly [string, string]> = [
 
 export function PublicBar(props: PublicBarProps) {
   const { registration = false, sections = false, entry = false } = props;
+  const { shortName } = useSite();
 
   return (
     <header className="mast mast-public">
@@ -102,7 +104,7 @@ export function PublicBar(props: PublicBarProps) {
         <div className="mast-start">
           <Brand />
         </div>
-        <nav className="mast-public-links" aria-label="Seções do Atlas">
+        <nav className="mast-public-links" aria-label={`Seções do ${shortName}`}>
           {(sections ? links : anchors).map(([href, label]) => (
             <a className="mast-link" href={href} key={href}>
               {label}

@@ -1,10 +1,12 @@
 import { type KeyboardEvent, useEffect, useRef, useState } from "react";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { useMatches } from "./control";
 import { nextIndex, useSearchShortcut } from "./keys";
 import { Options } from "./options";
 
 export function Finder({ initial }: { initial: string }) {
+  const { shortName } = useSite();
   const [term, setTerm] = useState(initial);
   const [open, setOpen] = useState<boolean>();
   const [active, setActive] = useState(-1);
@@ -59,7 +61,7 @@ export function Finder({ initial }: { initial: string }) {
         type="search"
         role="combobox"
         ref={input}
-        aria-label="Buscar em todo o Atlas"
+        aria-label={`Buscar em todo o ${shortName}`}
         aria-keyshortcuts="/ Control+k Meta+k"
         aria-expanded={open === true}
         aria-controls="search-list"

@@ -1,5 +1,5 @@
-import { cacheName, readerPath, resources, versionedAsset } from "./policy";
-import { fetchShell } from "./shell";
+import { brandIcon, cacheName, readerPath, resources, versionedAsset } from "./policy";
+import { fetchShell, shellIcons } from "./shell";
 
 export async function refreshReaders() {
   const cache = await caches.open(cacheName);
@@ -15,8 +15,8 @@ export async function refreshReaders() {
     await cache.addAll(resources);
     const fresh = await Promise.all(readers.map((request) => refresh(cache, request)));
 
-    if (fresh.every(Boolean)) {
-      await prune(cache);
+    if (fresh.every((icons): icons is string[] => icons !== null)) {
+      await prune(cache, fresh.flat());
     }
   } catch {
     return;
@@ -44,21 +44,23 @@ async function refresh(cache: Cache, request: Request) {
   const shell = await fetchShell(request.url);
 
   if (!shell) {
-    return false;
+    return null;
   }
 
+  const icons = await shellIcons(shell);
+  await cache.addAll(icons);
   await cache.put(request, shell);
 
-  return true;
+  return icons;
 }
 
-async function prune(cache: Cache) {
-  const kept = new Set(resources);
+async function prune(cache: Cache, icons: string[]) {
+  const kept = new Set([...resources, ...icons]);
 
   for (const request of await cache.keys()) {
     const url = new URL(request.url);
 
-    if (versionedAsset(url) && !kept.has(url.pathname)) {
+    if ((versionedAsset(url) || brandIcon(url)) && !kept.has(url.pathname)) {
       await cache.delete(request);
     }
   }

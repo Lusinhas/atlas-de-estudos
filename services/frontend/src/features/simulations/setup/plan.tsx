@@ -15,7 +15,10 @@ const rules = [
     `De 1 a ${maximum.minutes} minutos. Ao fim do prazo, a correção é automática.`,
   ],
   ["untimed", "Sem limite, você decide quando entregar."],
-  ["done", "Antes de entregar, o Atlas confirma quantas questões ficaram em branco."],
+  [
+    "done",
+    "Antes de entregar, o simulado confirma quantas questões ficaram em branco.",
+  ],
   ["refresh", "Recarregar a aba conserva as respostas e o tempo por questão."],
   ["notebook", "A correção registra acertos e erros no seu caderno."],
 ];

@@ -1,5 +1,7 @@
 import { expect, spyOn, test } from "bun:test";
 import {
+  brandIcon,
+  brandIcons,
   cacheable,
   readerUrl,
   versionedAsset,
@@ -41,6 +43,24 @@ test("guarda as folhas e a entrada com hash de qualquer versão publicada", () =
     expect(cacheable(url, origin)).toBe(true);
     expect(versionedAsset(url)).toBe(true);
   }
+});
+
+test("guarda o ícone personalizado que o leitor usa e nada mais da API", () => {
+  const origin = "https://teste.example";
+  const markup = [
+    '<link rel="icon" href="/api/site/icon/ab12.png"/>',
+    '<link rel="apple-touch-icon" href="/api/site/icon/ab12.png"/>',
+    '<link rel="icon" href="/favicon.svg"/>',
+    '<link rel="icon" href="https://outro.example/api/site/icon/x.png"/>',
+    '<img src="/api/site/icon/solto.png"/>',
+  ].join("");
+  const icon = new URL("/api/site/icon/ab12.png", origin);
+
+  expect(brandIcons(markup)).toEqual(["/api/site/icon/ab12.png"]);
+  expect(brandIcon(icon)).toBe(true);
+  expect(cacheable(icon, origin)).toBe(true);
+  expect(cacheable(new URL("/api/site/icon/../site", origin), origin)).toBe(false);
+  expect(cacheable(new URL("/api/site", origin), origin)).toBe(false);
 });
 
 test("reúne as figuras usadas nas alternativas e remove repetições", () => {

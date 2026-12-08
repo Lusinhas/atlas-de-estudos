@@ -1,5 +1,7 @@
+import type { Site } from "~/ui/brand";
+
 export const titles: Record<string, string> = {
-  entrar: "Entrar no Atlas",
+  entrar: "Entrar",
   recuperar: "Recuperar senha",
   redefinir: "Redefinir senha",
   cadastro: "Criar conta de estudante",
@@ -11,7 +13,13 @@ export const titles: Record<string, string> = {
   verificar: "Verificar e-mail",
 };
 
-export const entryLead = "Use o e-mail e a senha da sua conta do Atlas.";
+export function screenTitle(screen: string, site: Site) {
+  return screen === "entrar" ? `Entrar no ${site.shortName}` : titles[screen];
+}
+
+export function entryLead(site: Site) {
+  return `Use o e-mail e a senha da sua conta do ${site.shortName}.`;
+}
 
 export function accountScreen(url: URL, authenticated: boolean) {
   const route =

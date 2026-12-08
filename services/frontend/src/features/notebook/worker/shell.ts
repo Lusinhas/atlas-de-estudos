@@ -1,3 +1,5 @@
+import { brandIcons } from "./policy";
+
 const personal = /\sdata-student="/u;
 const anonymous = /\sdata-session="none"/u;
 
@@ -23,6 +25,10 @@ export async function fetchShell(url: string) {
     statusText: response.statusText,
     headers: response.headers,
   });
+}
+
+export async function shellIcons(shell: Response) {
+  return brandIcons(await shell.clone().text());
 }
 
 export function accountFree(markup: string) {

@@ -1,4 +1,5 @@
 import { Exercise } from "~/features/offline/questions";
+import { Brand } from "~/ui/brand";
 import { Icon, PageHeader } from "~/ui/elements";
 import { Chapters } from "./chapters";
 import { usePacket } from "./packet";
@@ -53,12 +54,7 @@ function Bar() {
   return (
     <header className="nb-readerbar">
       <div className="nb-readerbar-inner">
-        <span className="brand">
-          <img src="/favicon.svg" width="32" height="32" alt="" />
-          <span className="brand-name">
-            Atlas<small>de estudos</small>
-          </span>
-        </span>
+        <Brand still />
         <span className="nb-reader-mode">
           <span className="led" aria-hidden="true" />
           Leitura sem rede

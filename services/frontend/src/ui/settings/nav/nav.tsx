@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { useLeaving } from "~/ui/interaction";
 import {
-  atlasBack,
   currentLink,
+  homeBack,
   matchLinks,
   type SettingsGroup,
   type SettingsLink,
@@ -16,11 +17,12 @@ interface NavProps {
 }
 
 export function SettingsNav({ menu, path }: NavProps) {
+  const { shortName } = useSite();
   const [query, setQuery] = useState("");
   const [ready, setReady] = useState(false);
   const current = currentLink(menu, path);
   const groups = matchLinks(menu, query);
-  const back = menu.back ?? atlasBack;
+  const back = menu.back ?? homeBack(shortName);
   const hint = menu.placeholder ?? "Buscar configurações";
   const shown = useLeaving<SettingsGroup, HTMLDivElement>(groups, groupKey);
 

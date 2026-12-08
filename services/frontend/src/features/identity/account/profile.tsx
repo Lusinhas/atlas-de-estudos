@@ -2,6 +2,7 @@ import { navigate } from "~/features/identity/access";
 import { Action } from "~/features/identity/controls";
 import { roles, type StudentSession, submit } from "~/features/identity/session";
 import { ContentSection } from "~/features/identity/settings";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { SettingRow } from "~/ui/settings";
 import { Username } from "./username";
@@ -15,6 +16,7 @@ const duties = {
 };
 
 export function Profile({ state, update }: { state: StudentSession; update: Update }) {
+  const { shortName } = useSite();
   const role = state.role ?? "student";
 
   return (
@@ -23,7 +25,7 @@ export function Profile({ state, update }: { state: StudentSession; update: Upda
         <SettingRow
           id="account-e-mail"
           title="E-mail"
-          description="Você entra no Atlas com este endereço."
+          description={`Você entra no ${shortName} com este endereço.`}
         >
           <span className="setting-value">
             <Address value={state.email ?? ""} />

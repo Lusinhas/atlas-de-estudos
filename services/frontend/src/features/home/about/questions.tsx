@@ -1,15 +1,17 @@
+import { useSite } from "~/ui/brand";
 import { ButtonLink, Icon } from "~/ui/elements";
 import { type Access, entries } from "./entries";
 
 export function Questions({ access }: { access?: Access }) {
-  const items = entries(access);
+  const { shortName } = useSite();
+  const items = entries(shortName, access);
 
   return (
     <section className="about" aria-labelledby="sobre-o-atlas">
       <div className="wrap faqs">
         <section className="sheet faq-items" data-area="study">
           <header className="sheet-head">
-            <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
+            <h2 id="sobre-o-atlas">{`Sobre o ${shortName}`}</h2>
             <span className="sheet-label">Dúvidas frequentes</span>
           </header>
           {items.map(([icon, title, text, link, href]) => (

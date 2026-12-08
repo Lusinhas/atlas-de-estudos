@@ -1,6 +1,7 @@
 import type { Snapshot } from "~/application/routing";
 import { section, sheetsFor } from "~/application/routing/section";
 import { type Theme, themeColors } from "~/ui/appearance";
+import { BrandHead, defaultSite } from "~/ui/brand";
 
 declare const ATLAS_PAGE_MODULES: Record<string, string[]>;
 declare const ATLAS_STYLE_SHEETS: Record<string, string>;
@@ -42,7 +43,7 @@ export function Head({ page, view, listing, theme = "system" }: HeadProps) {
       <noscript>
         <style>{scriptless}</style>
       </noscript>
-      <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+      <BrandHead site={page.site ?? defaultSite} />
       <Fonts />
       <link rel="stylesheet" href="/math/katex.min.css" media={math} data-math="" />
       <StyleSheets view={view} />

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Box, Frame } from "~/features/notebook/layout";
 import { type Choice, readCatalog } from "~/features/offline";
+import { useSite } from "~/ui/brand";
 import { ButtonLink, Icon, Toast } from "~/ui/elements";
 import { Picker } from "./picker";
 import { Saved } from "./saved";
@@ -72,6 +73,7 @@ function Catalog({ choices, retrying, retry, downloads }: CatalogProps) {
 }
 
 function Support() {
+  const { shortName } = useSite();
   const [supported, setSupported] = useState(true);
 
   useEffect(() => {
@@ -80,8 +82,8 @@ function Support() {
 
   return supported ? null : (
     <p role="status" className="notice warning">
-      Este navegador não guarda aulas para estudar sem rede. Abra o Atlas em um
-      navegador atualizado para baixar um conjunto.
+      {`Este navegador não guarda aulas para estudar sem rede. Abra o ${shortName} ` +
+        "em um navegador atualizado para baixar um conjunto."}
     </p>
   );
 }

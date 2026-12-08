@@ -1,4 +1,5 @@
 import { createContext, type ReactNode, useContext, useEffect, useRef } from "react";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 
 interface PanelProps {
@@ -54,6 +55,7 @@ export function IdentityPanel(props: PanelProps) {
 }
 
 function useTitle(title: string, page: boolean) {
+  const { name } = useSite();
   const frame = useRef<HTMLDivElement>(null);
   const previous = useRef(title);
 
@@ -62,7 +64,7 @@ function useTitle(title: string, page: boolean) {
       return;
     }
 
-    document.title = `${title} · Atlas de Estudos`;
+    document.title = `${title} · ${name}`;
 
     if (title === previous.current) {
       return;
@@ -72,7 +74,7 @@ function useTitle(title: string, page: boolean) {
       preventScroll: true,
     });
     previous.current = title;
-  }, [title, page]);
+  }, [title, page, name]);
 
   return frame;
 }

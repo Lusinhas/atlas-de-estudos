@@ -18,7 +18,9 @@ export interface SettingsMenu {
   groups: SettingsGroup[];
 }
 
-export const atlasBack = { href: "/", label: "Voltar ao Atlas" };
+export function homeBack(name: string) {
+  return { href: "/", label: `Voltar ao ${name}` };
+}
 
 export function currentLink(menu: SettingsMenu, path: string) {
   const hrefs = menu.groups.flatMap(({ links }) => links.map(({ href }) => href));
