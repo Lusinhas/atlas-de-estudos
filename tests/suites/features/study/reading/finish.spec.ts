@@ -86,12 +86,15 @@ test("o rodapé leva à etapa seguinte e a verificação fica com o destaque", a
   await page.getByRole("link", { name: "Anterior" }).click();
   await page.getByRole("link", { name: "Anterior" }).click();
   const ending = page.getByRole("region", { name: "Ao terminar a leitura" });
-  await expect(ending.getByText("Pendente").first()).toBeVisible();
+  await expect(ending).toContainText("Responda às 3 questões da verificação.");
+  await expect(ending.locator("dl, [data-done]")).toHaveCount(0);
+  await expect(ending.getByText("Pendente")).toHaveCount(0);
   await ending.getByRole("button", { name: "Concluir sem verificar" }).click();
-  await expect(
-    ending.getByRole("button", { name: "Concluída", exact: true }),
-  ).toHaveClass(/st-complete/);
-  await expect(ending.locator("[data-done] dd").first()).toHaveText("Concluída");
+  const done = ending.getByRole("button", { name: "Concluída", exact: true });
+  await expect(done).toHaveClass(/st-complete/);
+  await expect(done).toHaveAttribute("aria-pressed", "true");
+  await expect(ending).toContainText("Leitura registrada no seu caderno.");
+  await expect(ending.locator("dl, [data-done]")).toHaveCount(0);
   expect(await marked(page)).toBe(true);
 });
 

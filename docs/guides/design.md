@@ -167,7 +167,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
 | Próximo passo | Toda página de detalhe termina a coluna principal com `.next-step`. |
 | Início | Uma só coluna de caixas sobre o fundo da página, espaçadas por `--gap-page`, sem faixas alternadas. Quem já entrou vê o painel: título, **Continuar estudando** e **Para hoje** com dados reais do caderno. Quem não entrou vê a apresentação "Seu mundo de estudos.", uma caixa com o texto à esquerda e a pilha de livros sobre papel quadriculado à direita, lado a lado até 860 px. Os dois veem os cartões dos caminhos e a caixa **Sobre o Atlas**. |
 | Rodapé | Não há rodapé. **Mais**, no pé do menu lateral, reúne **Créditos das artes** (que leva à seção Sobre o Atlas do Início), **Documentação da API** e **Acesso da equipe** nas instalações abertas. Não crie mapas do site no fim das páginas. |
-| Conclusão | O botão mostra o ícone de confirmação e o rótulo **Concluir aula**; concluído, vira **Concluída** no tom suave de seleção (`--choice`), sem verde, carimbo, caixa alta ou etiqueta. Nas listas, um item concluído mostra só um ícone de confirmação discreto e preenchido. |
+| Conclusão | O botão da aula mostra o ícone de confirmação e o rótulo **Concluir aula**; concluído, vira **Concluída** em verde preenchido (`--success-fill`), com o texto e o visto em branco (`--success-ink`), um verde um pouco mais escuro na passagem e a troca de cor em `--duration-base`. É a única marca de conclusão verde, sem carimbo, caixa alta ou etiqueta. Nas listas, na trilha, nos treinos e no caderno, um item concluído mostra só um ícone de confirmação discreto e preenchido, em cinza. |
 
 ## Conta e configurações
 
@@ -209,7 +209,7 @@ A página tem até 1320 px de largura com margens de 16 a 40 px. Use somente os 
 
 ## Estados de correção
 
-Marque a correção com atributos de dados e pinte com os tokens de estado: `--success`, `--success-surface` e `--success-line` para o acerto e o gabarito, e `--danger`, `--danger-surface` e `--danger-line` para a escolha errada. As questões usam `data-grade` e as verificações usam `data-correct`. Nunca indique o estado só pela cor: mantenha o texto ou o ícone do resultado. Essas cores ficam só no retorno de uma resposta, dentro da questão, da verificação e das bolhas da correção do simulado, e nos erros e avisos reais. Linhas de lista, etiquetas e fichas são neutras, inclusive o desfecho **Incorreta** da correção do simulado e o resultado das respostas no caderno, e o gabarito da resolução comentada fica numa faixa neutra, porque a resolução abre também antes de a pessoa responder.
+Marque a correção com atributos de dados e pinte com os tokens de estado: `--success`, `--success-surface` e `--success-line` para o acerto e o gabarito, e `--danger`, `--danger-surface` e `--danger-line` para a escolha errada. As questões usam `data-grade` e as verificações usam `data-correct`. Nunca indique o estado só pela cor: mantenha o texto ou o ícone do resultado. Essas cores ficam só no retorno de uma resposta, dentro da questão, da verificação e das bolhas da correção do simulado, e nos erros e avisos reais. O botão **Concluída** da aula é a única exceção fora da correção. Linhas de lista, etiquetas e fichas são neutras, inclusive o desfecho **Incorreta** da correção do simulado e o resultado das respostas no caderno, e o gabarito da resolução comentada fica numa faixa neutra, porque a resolução abre também antes de a pessoa responder.
 
 ## Transições entre páginas
 

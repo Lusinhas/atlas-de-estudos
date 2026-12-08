@@ -2,6 +2,23 @@
   position: relative;
   overflow: hidden;
   white-space: nowrap;
+  transition:
+    background-color var(--duration-base) var(--ease-out),
+    border-color var(--duration-base) var(--ease-out),
+    color var(--duration-base) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out),
+    translate var(--key-time) var(--ease-out);
+}
+
+.st-complete[aria-pressed="true"] {
+  --button-surface: var(--success-fill);
+  --button-line: var(--success-fill);
+  --button-ink: var(--success-ink);
+}
+
+.st-complete[aria-pressed="true"]:hover {
+  --button-surface: var(--success-fill-hover);
+  --button-line: var(--success-fill-hover);
 }
 
 .st-complete > .st-complete-face {
@@ -32,6 +49,8 @@
 .st-complete .st-done-mark {
   width: 18px;
   height: 18px;
+  background: none;
+  color: inherit;
 }
 
 @media (prefers-reduced-motion: no-preference) {

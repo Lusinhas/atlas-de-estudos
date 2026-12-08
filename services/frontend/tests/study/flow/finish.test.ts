@@ -114,16 +114,28 @@ test("a conclusão se chama Concluir sem verificar enquanto a verificação espe
   );
 });
 
-test("o bloco Ao terminar a leitura resume a leitura e a verificação antes das ações", () => {
+test("o bloco Ao terminar a leitura resume a leitura e a verificação numa frase", () => {
   const html = ending(progress({ complete: true }));
-  const status = html.indexOf('class="facts plain st-status"');
+  const sentence = html.indexOf(
+    "Leitura registrada no seu caderno. Faça a verificação para liberar a Aula rápida.",
+  );
 
-  expect(status).toBeGreaterThan(html.indexOf("Ao terminar a leitura"));
-  expect(html).toContain("<dt>Leitura</dt><dd>");
-  expect(html).toContain("Concluída</dd>");
-  expect(html).toContain("<dt>Verificação</dt><dd>Pendente</dd>");
+  expect(sentence).toBeGreaterThan(html.indexOf("Ao terminar a leitura"));
+  expect(html).not.toContain("st-status");
+  expect(html).not.toContain("<dt>");
+  expect(html).not.toContain("Pendente");
   expect(html).toContain('aria-pressed="true" aria-label="Concluída"');
-  expect(html.indexOf("st-complete")).toBeGreaterThan(status);
+  expect(html.indexOf("st-complete")).toBeGreaterThan(sentence);
+});
+
+test("a frase final diz o que a conta já registrou", () => {
+  const plain = ending(progress({ complete: true, version: "" }));
+  const approved = ending(progress({ complete: true, approved: true }));
+
+  expect(plain).toContain("Leitura registrada no seu caderno.</p>");
+  expect(approved).toContain(
+    "Leitura registrada e verificação aprovada. A Aula rápida está liberada.",
+  );
 });
 
 test("a verificação pendente vira um atalho que não disputa o destaque do rodapé", () => {
@@ -142,7 +154,7 @@ test("o visitante vê o convite para entrar no lugar da conclusão", () => {
   expect(html).toContain("Entre para guardar seu progresso no caderno.");
   expect(html).toContain("Entrar</a>");
   expect(html).not.toContain("st-complete");
-  expect(html).not.toContain("<dt>Leitura</dt>");
+  expect(html).not.toContain("<dt>");
 });
 
 function ending(state: Progress, shortcut?: Target) {

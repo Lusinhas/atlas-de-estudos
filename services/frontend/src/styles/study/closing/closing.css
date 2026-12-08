@@ -28,25 +28,6 @@
   line-height: 1.55;
 }
 
-.st-status {
-  gap: var(--space-3) var(--space-8);
-}
-
-.st-status > div {
-  padding: 0;
-}
-
-.st-status dd {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-.st-status .st-done-mark {
-  width: 18px;
-  height: 18px;
-}
-
 .st-ending-actions {
   display: flex;
   flex-wrap: wrap;

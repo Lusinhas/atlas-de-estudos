@@ -1,4 +1,4 @@
-import { expect } from "@playwright/test";
+import { expect, type Locator } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
 import { enrol } from "~/features/study/support/student";
 import { resolved } from "~/features/study/support/tokens";
@@ -36,16 +36,26 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await page.mouse.move(0, 0);
   await expect(completed).toHaveCSS(
     "background-color",
-    await resolved(page, "background-color", "var(--choice)"),
+    await resolved(page, "background-color", "var(--success-fill)"),
+  );
+  await expect(completed).toHaveCSS(
+    "color",
+    await resolved(page, "color", "var(--success-ink)"),
   );
   const face = completed.locator('[data-face="done"]');
+  const base = await resolved(page, "transition-duration", "var(--duration-base)");
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await expect(face).toHaveCSS(
-    "transition-duration",
-    await resolved(page, "transition-duration", "var(--duration-base)"),
-  );
+  await expect(face).toHaveCSS("transition-duration", base);
+  expect(await tint(completed)).toBe(base);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(face).toHaveCSS("transition-duration", "0s");
+  expect(await tint(completed)).toBe("0s");
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.evaluate(() =>
+    document.documentElement.setAttribute("data-motion", "paused"),
+  );
+  expect(await tint(completed)).toBe("0s");
+  await page.evaluate(() => document.documentElement.removeAttribute("data-motion"));
   await trail.getByRole("link", { name: /^Exercícios\b/ }).click();
   const verification = page.getByRole("region", { name: "Verificação da aula" });
   await verification.getByRole("button", { name: "Iniciar verificação" }).click();
@@ -103,3 +113,12 @@ test("a verificação leva o foco à primeira questão e o mantém após uma fal
   await page.keyboard.press("Tab");
   await expect(first.getByRole("radio").first()).toBeFocused();
 });
+
+function tint(button: Locator) {
+  return button.evaluate((node) => {
+    const style = getComputedStyle(node);
+    const index = style.transitionProperty.split(", ").indexOf("background-color");
+
+    return style.transitionDuration.split(", ")[index];
+  });
+}

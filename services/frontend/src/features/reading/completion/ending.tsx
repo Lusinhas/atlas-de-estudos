@@ -2,7 +2,7 @@ import { follow, type Mode } from "~/features/reading/modes";
 import { type Progress, waiting } from "~/features/reading/progress";
 import { SignIn, visitorNote } from "~/features/study/progress";
 import { Icon } from "~/ui/elements";
-import { Completion, doneLabel } from "./button";
+import { Completion } from "./button";
 import { completionLabel, type Target, targetLabel, verifying } from "./next";
 
 interface Props {
@@ -11,8 +11,6 @@ interface Props {
   shortcut?: Target;
   change: (next: Mode, anchor?: string) => void;
 }
-
-type Fact = [term: string, value: string, done: boolean];
 
 export function Ending({ progress, strategy, shortcut, change }: Props) {
   const visitor = progress.member === false;
@@ -25,7 +23,6 @@ export function Ending({ progress, strategy, shortcut, change }: Props) {
         Ao terminar a leitura
       </h2>
       <p className="st-ending-text">{sentence(progress, visitor, strategy)}</p>
-      <Status facts={facts(progress, visitor)} />
       <div className="st-ending-actions">
         {visitor ? (
           <SignIn label="Entrar" />
@@ -49,30 +46,6 @@ export function Ending({ progress, strategy, shortcut, change }: Props) {
   );
 }
 
-function Status({ facts }: { facts: Fact[] }) {
-  if (!facts.length) {
-    return null;
-  }
-
-  return (
-    <dl className="facts plain st-status">
-      {facts.map(([term, value, done]) => (
-        <div key={term} data-done={done || undefined}>
-          <dt>{term}</dt>
-          <dd>
-            {done && (
-              <span className="st-done-mark" aria-hidden="true">
-                <Icon name="correct" size={16} />
-              </span>
-            )}
-            {value}
-          </dd>
-        </div>
-      ))}
-    </dl>
-  );
-}
-
 function sentence(progress: Progress, visitor: boolean, strategy: boolean) {
   const noun = strategy ? "a estratégia" : "a aula";
 
@@ -84,38 +57,23 @@ function sentence(progress: Progress, visitor: boolean, strategy: boolean) {
     return "Consultando o seu caderno…";
   }
 
-  if (verifying(progress)) {
-    return "Responda às 3 questões da verificação. Com 2 acertos, a leitura fica registrada e a Aula rápida é liberada.";
+  if (progress.complete) {
+    return registered(progress);
   }
 
-  if (progress.complete) {
-    return progress.approved
-      ? "Leitura registrada e verificação aprovada. A Aula rápida está liberada."
-      : "Leitura registrada no seu caderno.";
+  if (verifying(progress)) {
+    return "Responda às 3 questões da verificação. Com 2 acertos, a leitura fica registrada e a Aula rápida é liberada.";
   }
 
   return `Conclua ${noun} para registrar a leitura no seu caderno.`;
 }
 
-function facts(progress: Progress, visitor: boolean): Fact[] {
-  const { complete, approved, version } = progress;
-  const items: Fact[] = [];
-
-  if (!visitor) {
-    items.push(["Leitura", state(progress, complete, doneLabel), complete]);
+function registered(progress: Progress) {
+  if (progress.approved) {
+    return "Leitura registrada e verificação aprovada. A Aula rápida está liberada.";
   }
 
-  if (version) {
-    items.push(["Verificação", state(progress, approved, "Aprovada"), approved]);
-  }
-
-  return items;
-}
-
-function state(progress: Progress, done: boolean, value: string) {
-  if (waiting(progress)) {
-    return "Carregando…";
-  }
-
-  return done ? value : "Pendente";
+  return verifying(progress)
+    ? "Leitura registrada no seu caderno. Faça a verificação para liberar a Aula rápida."
+    : "Leitura registrada no seu caderno.";
 }

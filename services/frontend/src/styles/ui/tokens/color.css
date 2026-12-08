@@ -44,6 +44,9 @@
   --success: light-dark(#12733d, #4fd08a);
   --success-surface: light-dark(#e7f5ec, #13281c);
   --success-line: light-dark(#9fd4b3, #275e3d);
+  --success-fill: light-dark(#12733d, #1b7d45);
+  --success-fill-hover: light-dark(#0f6234, #187142);
+  --success-ink: #fff;
   --warning: light-dark(#8a5300, #f2bb4a);
   --warning-surface: light-dark(#fdf3df, #2b2412);
   --warning-line: light-dark(#e6c27a, #6e5519);
