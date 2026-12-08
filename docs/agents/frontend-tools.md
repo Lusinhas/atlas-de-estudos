@@ -107,7 +107,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [archive.test.ts](../../services/frontend/tests/editor/archive.test.ts) — Verifica a importação de acervos legados com os nomes publicados e a rejeição de seções incompatíveis e de nomes que escapam do pacote antes de iniciar o envio.
 - [import.test.ts](../../services/frontend/tests/editor/import.test.ts) — Interrompe a importação de um ZIP numerado e confere que a retomada reenvia apenas o volume pendente e os seguintes.
-- [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas, que apagar a data de publicação gera um valor nulo explícito, que o gabarito e o formato importados continuam selecionados, que a revisão do texto mantém a ordem e os vínculos das alternativas e que os tipos dos campos preservam o contrato dos valores.
+- [records.test.ts](../../services/frontend/tests/editor/records.test.ts) — Confere que alterações preservam blocos ricos e metadados de alternativas, que apagar a data de publicação gera um valor nulo explícito, que o gabarito e o formato importados continuam selecionados, que a revisão do texto mantém a ordem publicada, que os tipos renderizados preservam o contrato ao salvar e que a pergunta rápida da aula vira alternativas com letra, é removida quando fica vazia e explica o que falta antes de salvar.
 - [request.test.ts](../../services/frontend/tests/editor/request.test.ts) — Verifica as credenciais e a recusa de redirecionamento das gravações editoriais, o aviso em português das falhas sem JSON, o HTML de um registro novo com a coleção marcada no menu, a seção **Identificação** e **Criar registro**, a busca de arquivos, a abertura da questão pelo caminho ou pelo parâmetro histórico e as rotas inválidas ou sem permissão.
 
 ### [tests/filters/](../../services/frontend/tests/filters/)
@@ -202,14 +202,15 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/study/flow/](../../services/frontend/tests/study/flow/)
 
 - [card.test.ts](../../services/frontend/tests/study/flow/card.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
-- [finish.test.ts](../../services/frontend/tests/study/flow/finish.test.ts) — Confere o próximo passo e o rótulo da conclusão de cada estado, o resumo do bloco **Ao terminar**, o destaque único nos exercícios e o convite **Entrar** do visitante.
-- [steps.test.ts](../../services/frontend/tests/study/flow/steps.test.ts) — Confere a sequência de modos com números, linhas de estado, a Aula rápida bloqueada com o motivo e as etapas concluídas.
+- [check.test.ts](../../services/frontend/tests/study/flow/check.test.ts) — Confere a leitura da pergunta rápida com alternativas em letra ou texto, a recusa das perguntas incompletas, a correção no aparelho com a explicação e o cartão com o título legível e a nota discreta.
+- [finish.test.ts](../../services/frontend/tests/study/flow/finish.test.ts) — Confere o destino do rodapé em cada etapa, o atalho da verificação, o rótulo da conclusão, o resumo do bloco **Ao terminar a leitura** e o convite para entrar do visitante.
+- [steps.test.ts](../../services/frontend/tests/study/flow/steps.test.ts) — Confere a trilha de etapas com números, linhas de situação, a Aula rápida bloqueada com o motivo, as seções da etapa aberta com o tempo e a marca de lida e o resumo do avanço.
 
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)
 
 - [citation.test.ts](../../services/frontend/tests/study/reader/citation.test.ts) — Confere a linha de origem do exemplo com **Ver questão original** na mesma aba, **Ver prova original** em nova aba com aviso no nome, sem link quando não há fonte e ausente sem banca, e o **Ponto de partida** numa caixa antes da resolução.
 - [content.test.ts](../../services/frontend/tests/study/reader/content.test.ts) — Verifica a separação entre teoria, exemplos e prática, a preservação de fórmulas e resumos e as etapas de divisão sintética.
-- [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, a profundidade, a ordem e a numeração das caixas de cada modo, o sumário com o progresso, as marcas, o tempo e as partes seguintes e o painel recolhível do celular.
+- [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, a profundidade e a ordem das partes de cada etapa e a divisão do tempo de leitura entre as seções.
 - [sequence.test.ts](../../services/frontend/tests/study/reader/sequence.test.ts) — Confere o retorno neutro à coleção, os destinos vizinhos com a mesma seta, a descrição da próxima aula, a posição no curso e a introdução à unidade.
 
 #### [tests/study/training/](../../services/frontend/tests/study/training/)

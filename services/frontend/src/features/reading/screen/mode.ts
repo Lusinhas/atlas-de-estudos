@@ -4,36 +4,35 @@ import { motionDuration, motionEasing } from "~/ui/interaction";
 
 export type Change = (next: Mode, anchor?: string) => void;
 
-function selected(url: URL, modes: readonly Mode[]): Mode {
-  const value = url.searchParams.get("modo") ?? "teoria";
-  return modes.find((mode) => mode === value) ?? "teoria";
+interface Arrival {
+  anchor?: string;
+  focus: boolean;
 }
 
 export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]) {
   const [requested, update] = useState(() => selected(initial, modes));
   const mode = modes.includes(requested) ? requested : "teoria";
-  const panel = useRef<HTMLDivElement>(null);
+  const body = useRef<HTMLDivElement>(null);
+  const label = useRef<HTMLParagraphElement>(null);
   const previous = useRef(mode);
-  const anchor = useRef<string>(undefined);
+  const arrival = useRef<Arrival>(undefined);
 
   useLayoutEffect(() => {
     const from = previous.current;
+    const target = arrival.current;
+
     previous.current = mode;
-    const surface = panel.current;
-    const target = anchor.current;
-    anchor.current = undefined;
+    arrival.current = undefined;
 
-    if (target) {
-      reveal(target);
-    }
-
-    if (!surface || from === mode || !moving()) {
+    if (from === mode) {
       return;
     }
 
-    const arrival = slide(surface, modes.indexOf(mode) > modes.indexOf(from));
+    settle(target, label.current);
 
-    return () => arrival?.cancel();
+    const motion = body.current && slide(body.current, modes, from, mode);
+
+    return () => motion?.cancel();
   }, [mode, modes]);
 
   useEffect(() => {
@@ -43,23 +42,49 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
     return () => window.removeEventListener("popstate", restore);
   }, [modes]);
 
-  const change: Change = (next, target) => {
-    if (next === mode && !target) {
+  const change: Change = (next, anchor) => {
+    if (next === mode && !anchor) {
       return;
     }
 
-    history.pushState(null, "", modeLink(path, next) + (target ? `#${target}` : ""));
+    history.pushState(null, "", modeLink(path, next) + (anchor ? `#${anchor}` : ""));
 
-    if (next === mode && target) {
-      reveal(target);
+    if (next === mode && anchor) {
+      reveal(anchor);
       return;
     }
 
-    anchor.current = target;
+    arrival.current = { anchor, focus: fromPanel() };
     update(next);
   };
 
-  return { mode, change, panel };
+  return { mode, change, body, label };
+}
+
+function selected(url: URL, modes: readonly Mode[]): Mode {
+  const value = url.searchParams.get("modo") ?? "teoria";
+  return modes.find((mode) => mode === value) ?? "teoria";
+}
+
+function settle(target: Arrival | undefined, label: HTMLElement | null) {
+  if (target?.anchor) {
+    reveal(target.anchor);
+    return;
+  }
+
+  const panel = label?.closest<HTMLElement>(".st-stage");
+
+  if (panel && panel.getBoundingClientRect().top < 0) {
+    panel.scrollIntoView({ block: "start", behavior: moving() ? "smooth" : "instant" });
+  }
+
+  if (target?.focus) {
+    label?.focus({ preventScroll: true });
+  }
+}
+
+function fromPanel() {
+  return !!document.activeElement?.closest(".st-stage");
 }
 
 function reveal(id: string) {
@@ -74,18 +99,13 @@ function moving() {
   return matchMedia("(prefers-reduced-motion: no-preference)").matches;
 }
 
-function slide(surface: HTMLElement, forward: boolean) {
-  const bounds = surface.getBoundingClientRect();
-  const space = forward
-    ? document.documentElement.clientWidth - bounds.right
-    : bounds.left;
-  const distance = Math.min(Math.max(16, Math.round(bounds.width * 0.035)), space);
-
-  if (distance <= 0) {
-    return;
+function slide(surface: HTMLElement, modes: readonly Mode[], from: Mode, to: Mode) {
+  if (!moving() || document.documentElement.dataset.motion === "paused") {
+    return undefined;
   }
 
-  const offset = forward ? distance : -distance;
+  const forward = modes.indexOf(to) > modes.indexOf(from);
+  const offset = forward ? 24 : -24;
 
   return surface.animate(
     [
@@ -93,7 +113,7 @@ function slide(surface: HTMLElement, forward: boolean) {
       { transform: "translateX(0)", opacity: 1 },
     ],
     {
-      duration: motionDuration("--duration-page", 280),
+      duration: motionDuration("--duration-page", 220),
       easing: motionEasing("--ease-out", "ease-out"),
     },
   );

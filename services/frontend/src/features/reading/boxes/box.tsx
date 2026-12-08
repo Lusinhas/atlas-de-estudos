@@ -1,6 +1,6 @@
 import { type ReactNode, useId } from "react";
 import { Icon } from "~/ui/elements";
-import { useNumber } from "./numbers";
+import { useFlat } from "./flat";
 
 type Tag = "section" | "article" | "nav";
 
@@ -17,47 +17,66 @@ export interface BoxProps {
   label?: string;
   className?: string;
   bare?: boolean;
+  card?: boolean;
 }
 
 export function Box(props: BoxProps) {
-  const { id, tag: Tag = "section", children, foot, bare, label } = props;
-  const generated = useId();
-  const titleId = id ? `${id}-titulo` : generated;
+  const flat = useFlat() && !props.card;
+
+  return flat ? <Part {...props} /> : <Sheet {...props} />;
+}
+
+function Sheet(props: BoxProps) {
+  const { id, tag: Tag = "section", children, foot, bare } = props;
+  const naming = useNaming(props);
   const classes = ["sheet st-box", props.className].filter(Boolean).join(" ");
 
   return (
-    <Tag
-      id={id}
-      className={classes}
-      aria-labelledby={label ? undefined : titleId}
-      aria-label={label}
-    >
-      <Head {...props} titleId={titleId} />
+    <Tag id={id} className={classes} {...naming.attributes}>
+      <header className="sheet-head">
+        <Title {...props} titleId={naming.titleId} />
+        {props.aside}
+        {props.sub && <div className="st-box-sub">{props.sub}</div>}
+      </header>
       {bare ? children : <div className="sheet-body">{children}</div>}
       {foot && <footer className="sheet-foot st-box-foot">{foot}</footer>}
     </Tag>
   );
 }
 
-function Head(props: BoxProps & { titleId: string }) {
-  const { id, title, icon, aside, sub, level, titleId } = props;
-  const number = useNumber(id);
+function Part(props: BoxProps) {
+  const { id, tag: Tag = "section", children, foot } = props;
+  const naming = useNaming(props);
+  const classes = ["st-part", props.className].filter(Boolean).join(" ");
+
+  return (
+    <Tag id={id} className={classes} {...naming.attributes}>
+      <header className="st-part-head">
+        <Title {...props} titleId={naming.titleId} />
+        {props.aside}
+        {props.sub && <div className="st-box-sub">{props.sub}</div>}
+      </header>
+      {children}
+      {foot && <footer className="st-part-foot">{foot}</footer>}
+    </Tag>
+  );
+}
+
+function useNaming({ id, label }: BoxProps) {
+  const generated = useId();
+  const titleId = id ? `${id}-titulo` : generated;
+  const attributes = label ? { "aria-label": label } : { "aria-labelledby": titleId };
+
+  return { titleId, attributes };
+}
+
+function Title({ title, icon, level, titleId }: BoxProps & { titleId: string }) {
   const Heading = level === 3 ? "h3" : "h2";
 
   return (
-    <header className="sheet-head">
-      <Heading id={titleId} className="st-box-title">
-        {number ? (
-          <span className="sheet-number" aria-hidden="true">
-            {number}
-          </span>
-        ) : (
-          icon && <Icon name={icon} size={16} />
-        )}
-        <span className="st-box-name">{title}</span>
-      </Heading>
-      {aside}
-      {sub && <div className="st-box-sub">{sub}</div>}
-    </header>
+    <Heading id={titleId} className="st-box-title">
+      {icon && <Icon name={icon} size={16} />}
+      <span className="st-box-name">{title}</span>
+    </Heading>
   );
 }

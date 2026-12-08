@@ -18,7 +18,7 @@
   color: var(--grade);
 }
 
-.st-response > i > .st-pen {
+.st-qsheet .st-response > i > .pr-pen {
   position: static;
   width: 28px;
   height: 26px;

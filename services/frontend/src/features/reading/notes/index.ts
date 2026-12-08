@@ -1,1 +1,2 @@
-export { Notes } from "./form";
+export { Answer } from "./form";
+export { NotesPanel } from "./panel";

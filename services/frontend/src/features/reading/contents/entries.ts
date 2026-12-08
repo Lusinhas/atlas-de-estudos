@@ -1,5 +1,4 @@
 import { prompts } from "~/features/reading/actions/prompts";
-import { sourceAnchor } from "~/features/reading/completion";
 import { type Chapter, partition } from "~/features/reading/content/chapters";
 import {
   availableExamples,
@@ -17,15 +16,7 @@ export function entries(data: Reading, mode: Mode): Entry[] {
     return [];
   }
 
-  const links =
-    mode === "exercicios" ? exerciseEntries(data) : chapterEntries(data, mode);
-  const source = sourceAnchor(data);
-
-  if (source) {
-    links.push({ id: source, title: "Fontes da aula", depth: 0 });
-  }
-
-  return links;
+  return mode === "exercicios" ? exerciseEntries(data) : chapterEntries(data, mode);
 }
 
 function chapterEntries({ lesson, study }: Reading, mode: Mode): Entry[] {

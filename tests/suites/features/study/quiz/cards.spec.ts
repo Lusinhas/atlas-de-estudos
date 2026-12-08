@@ -6,17 +6,18 @@ test("a verificação explica o início e abre uma folha por questão", async ({
 }) => {
   await page.goto(routes.exercicios);
   const quiz = page.getByRole("region", { name: "Verificação da aula" });
-  const intro = quiz.locator(".st-quiz-intro");
+  const intro = quiz.locator(".st-quiz-start");
+  const facts = intro.locator("dl");
   const start = quiz.getByRole("button", { name: "Iniciar verificação" });
 
   await expect(intro).toContainText("Responda a três questões sobre a leitura");
-  await expect(intro.locator("dt")).toHaveText(["Questões", "Mínimo", "Ao passar"]);
-  await expect(intro.locator("dd")).toHaveText([
+  await expect(facts.locator("dt")).toHaveText(["Questões", "Mínimo", "Ao passar"]);
+  await expect(facts.locator("dd")).toHaveText([
     "3",
     "2 acertos",
     "Libera a Aula rápida",
   ]);
-  expect(await below(start, intro)).toBe(true);
+  expect(await below(start, facts)).toBe(true);
 
   await start.click();
   const cards = quiz.locator(".st-qsheet");
@@ -52,7 +53,7 @@ test("a correção mostra o estado no cabeçalho de cada folha e o resumo da not
   );
   const wrong = page.getByRole("group", { name: /^Questão 2 de 3/ });
   await expect(wrong.locator(".st-qsheet-status")).toHaveText("Incorreta");
-  await expect(wrong.locator('label[data-grade="false"] .st-pen')).toHaveCount(1);
+  await expect(wrong.locator('label[data-grade="false"] .pr-pen')).toHaveCount(1);
   await expect(wrong.getByText("Gabarito")).toHaveCount(0);
   await expect(quiz.getByRole("button", { name: "Refazer verificação" })).toBeVisible();
   await expect(quiz.getByRole("button", { name: "Corrigir respostas" })).toHaveCount(0);

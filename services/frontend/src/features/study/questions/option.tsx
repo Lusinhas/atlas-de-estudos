@@ -1,5 +1,6 @@
 import { RichText } from "~/ui/content";
-import { PenMark, type Result } from "./marks";
+import { PenMark } from "~/ui/practice";
+import type { Result } from "./marks";
 import { type Answer, grading } from "./model";
 
 interface Props {

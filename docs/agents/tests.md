@@ -41,6 +41,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
     - **entry/**
       - **editor/**
+        - [check.spec.ts](../../tests/suites/features/entry/editor/check.spec.ts) — Abre a aula na área editorial, confere a pergunta rápida salva, recusa a alternativa com letra pulada, marca outra correta, confirma o gabarito gravado na API e vê as três alternativas no leitor.
         - [choices.spec.ts](../../tests/suites/features/entry/editor/choices.spec.ts) — Abre uma questão na área editorial e confere as alternativas com o campo **Opcional**, sem a lista **Gabarito** e com B marcada como correta, marca C pelo **Correta** da própria linha e verifica que **Salvar registro** grava `C` no gabarito lido pela API.
       - **home/**
         - [home.spec.ts](../../tests/suites/features/entry/home/home.spec.ts) — Abre a capa restrita como visitante, confere o conteúdo público, abre e fecha a janela de entrada e segue o caminho protegido de entrada.
@@ -166,21 +167,22 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [resume.spec.ts](../../tests/suites/features/study/course/resume.spec.ts) — Com um estudante conectado, troca **Começar: <aula>** por **Continuar: <aula>** e por **Rever o curso** na capa, confere o medidor da coluna lateral, a numeração 1.1 e a marca **Concluída** só nas aulas feitas.
         - [time.spec.ts](../../tests/suites/features/study/course/time.spec.ts) — Mostra “1h20” numa só linha no cartão da biblioteca e na capa do curso, com a duração ISO no `<time>`, e esconde a leitura do curso sem tempo.
       - **examples/**
-        - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a origem do exemplo aparece no cabeçalho como **Baseado em BL 2026 · Questão 1**, sem link quando não há fonte e alinhada ao título, e que o **Ponto de partida** e a resposta ficam em caixas próprias.
+        - [citation.spec.ts](../../tests/suites/features/study/examples/citation.spec.ts) — Confere que a origem do exemplo aparece no cabeçalho como **Baseado em BL 2026 · Questão 1**, sem link quando não há fonte e alinhada ao título, e que o **Ponto de partida** e a resposta ficam em caixas próprias da resolução.
       - **outline/**
-        - [spy.spec.ts](../../tests/suites/features/study/outline/spy.spec.ts) — Confere que a caixa **Nesta estratégia** marca a seção em leitura e as já lidas ao rolar, conta as seções lidas, leva às partes seguintes sem recarregar e que as caixas da leitura repetem os números do sumário.
+        - [spy.spec.ts](../../tests/suites/features/study/outline/spy.spec.ts) — Confere que a trilha marca a seção em leitura e as já lidas ao rolar, conta as seções da teoria, numera os passos da estratégia dentro do painel e troca de etapa sem recarregar, com o motivo do bloqueio da Aula rápida.
       - **quiz/**
-        - [cards.spec.ts](../../tests/suites/features/study/quiz/cards.spec.ts) — Confere a explicação inicial da verificação com dados e **Iniciar verificação** abaixo dela, uma folha por questão com o contador de respondidas e o que falta, e depois da correção o estado no cabeçalho de cada folha, o círculo de caneta, o gabarito omitido e o resumo da nota com **Rever a teoria**.
+        - [cards.spec.ts](../../tests/suites/features/study/quiz/cards.spec.ts) — Confere a explicação inicial da verificação com dados e **Iniciar verificação** abaixo dela, uma folha por questão, o contador de respostas, o estado no cabeçalho de cada folha, a marca da escolha errada e o resumo da nota.
+        - [recall.spec.ts](../../tests/suites/features/study/quiz/recall.spec.ts) — Confere que a pergunta rápida corrige no aparelho, mostra o retorno com o gabarito e a explicação, leva o foco ao retorno, permite responder de novo e não altera a verificação da aula.
       - **reader/**
-        - [modes.spec.ts](../../tests/suites/features/study/reader/modes.spec.ts) — Confere que a marca em cinza suave da sequência de modos acompanha a etapa aberta em cada largura sem rolagem horizontal, a largura da página durante a troca animada e a troca de modo pelo histórico sem recarregar.
+        - [modes.spec.ts](../../tests/suites/features/study/reader/modes.spec.ts) — Confere que a seleção em cinza suave da trilha acompanha a etapa aberta em cada largura sem rolagem horizontal, a largura da página durante a troca animada, a troca de etapa pelo histórico sem recarregar e o rodapé que avança e leva o foco ao início da etapa.
         - [opening.spec.ts](../../tests/suites/features/study/reader/opening.spec.ts) — Segue a abertura da unidade pela sequência de estudo até a primeira aula e confere o texto sem rolagem interna.
-        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Com um estudante conectado, confere a explicação da Aula rápida bloqueada, o menu **Tamanho do texto**, **Concluir sem verificar** e **Concluída** em cinza suave com a transição só depois do clique, as cores do retorno nas folhas da verificação e o foco na primeira questão, também depois de uma falha ao abrir.
-        - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre o sumário **Nesta estratégia** na coluna lateral e no painel recolhível do celular, guarda uma anotação na caixa **Minhas anotações** e confere que **Tamanho do texto** e **Baixar para ler sem rede** ficam separados no cabeçalho, com dica.
+        - [progress.spec.ts](../../tests/suites/features/study/reader/progress.spec.ts) — Com um estudante conectado, confere a explicação da Aula rápida bloqueada, o menu **Tamanho do texto**, **Concluir sem verificar** e **Concluída** em cinza suave com a transição só depois do clique, as cores da correção e o foco da verificação, inclusive depois de uma falha.
+        - [tools.spec.ts](../../tests/suites/features/study/reader/tools.spec.ts) — Abre a resolução dos exemplos, percorre as seções da trilha no computador e o seletor compacto do celular, guarda uma anotação no painel **Minhas anotações** com o foco devolvido ao fechar e confere que **Tamanho do texto** e **Baixar para ler sem rede** ficam separados no cabeçalho da etapa, com dica.
       - **reading/**
-        - [finish.spec.ts](../../tests/suites/features/study/reading/finish.spec.ts) — Segue **Fazer a verificação** do bloco **Ao terminar** sem recarregar, confere o foco, o resumo da nota, o registro da leitura ao passar, os estados da sequência de modos e **Abrir a Aula rápida**, e que nos exercícios o próximo passo do bloco não disputa o destaque com **Iniciar verificação**.
+        - [finish.spec.ts](../../tests/suites/features/study/reading/finish.spec.ts) — Segue **Fazer a verificação** do bloco **Ao terminar a leitura** sem recarregar, confere o foco, o resumo da nota, o registro da leitura ao passar, a situação das etapas na trilha e **Abrir a Aula rápida**, e que o rodapé avança de etapa sem disputar o destaque com a verificação.
         - [margin.spec.ts](../../tests/suites/features/study/reading/margin.spec.ts) — Publica uma fonte numa seção e confere a nota de margem ao lado do texto em tela larga, abaixo dele no celular, e a caixa **Fontes da aula** com o link da obra.
         - [sizes.spec.ts](../../tests/suites/features/study/reading/sizes.spec.ts) — Troca o tamanho do texto pelo menu e confere uma única transição de tipo `atlas-swap` sem nome de transição em `main`, nenhuma com movimento reduzido e a escolha guardada.
-        - [states.spec.ts](../../tests/suites/features/study/reading/states.spec.ts) — Confere as transições de cor das alternativas e da bolha, a troca do rótulo da resolução sem mudar a largura, o sublinhado pronto nos links do treino e o realce conjunto do sumário.
+        - [states.spec.ts](../../tests/suites/features/study/reading/states.spec.ts) — Confere as transições de cor das alternativas e da bolha, a troca do rótulo da resolução sem mudar a largura, o sublinhado pronto nos links do treino e o realce conjunto das seções na trilha.
       - **support/**
         - [lessons.ts](../../tests/suites/features/study/support/lessons.ts) — Guarda os endereços das jornadas do treino surpresa e publica a aula seguinte de matemática e uma aula de outro curso com a categoria dele.
         - [student.ts](../../tests/suites/features/study/support/student.ts) — Cria um estudante com sessão completa no D1 e grava o cookie da sessão no navegador, para as jornadas que usam o caderno.
@@ -197,7 +199,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [questions.spec.ts](../../tests/suites/features/study/training/questions.spec.ts) — Confere a referência da prova, o tipo Questão e o título legível, a ordem de foco da caixa de seleção para o link e a conclusão reversível no treino.
         - [stages.spec.ts](../../tests/suites/features/study/training/stages.spec.ts) — Testa as etapas do treino: a etapa aberta marcada, a troca só ao seguir o link, inclusive pelo teclado, a preservação do progresso, os dados do cabeçalho da etapa e o destaque em cores forçadas.
       - **visitor/**
-        - [notebook.spec.ts](../../tests/suites/features/study/visitor/notebook.spec.ts) — Confere que o visitante lê, faz a verificação e abre a Aula rápida só durante a visita, vê **Entrar** no bloco **Ao terminar**, **Entre para anotar** na caixa de anotações e a nota do caderno no leitor, no curso e na trilha, e que o estudante conectado vê as ações do caderno nas mesmas páginas.
+        - [notebook.spec.ts](../../tests/suites/features/study/visitor/notebook.spec.ts) — Confere que o visitante lê, faz a verificação e abre a Aula rápida só durante a visita, vê **Entrar** no bloco **Ao terminar a leitura**, **Entre para anotar** no painel de anotações e a nota do caderno no leitor, no curso e no treino, e que o estudante conectado vê as ações do caderno nas mesmas páginas.
   - **platform/**
 
     - **alerts/**
@@ -216,7 +218,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 
       - [catalog.ts](../../tests/suites/platform/fixtures/catalog.ts) — Define os registros de prova, questão e aula e prepara o catálogo, a categoria de matemática e a conta editorial para os testes locais.
       - [index.ts](../../tests/suites/platform/fixtures/index.ts) — Expõe o conteúdo de teste e a operação de preparação usados pelos testes HTTP e de navegador.
-      - [material.ts](../../tests/suites/platform/fixtures/material.ts) — Prepara atividades de leitura, treino, redação e estratégias, com a categoria de linguagens, no D1 local e grava no R2 a figura usada nos testes.
+      - [material.ts](../../tests/suites/platform/fixtures/material.ts) — Prepara atividades de leitura, treino, redação e estratégias, com a categoria de linguagens e a pergunta rápida da aula Unidades do desenho, no D1 local e grava no R2 a figura usada nos testes.
       - [recovery.ts](../../tests/suites/platform/fixtures/recovery.ts) — Prepara hashes de códigos descartáveis, com expirações distintas, e uma segunda credencial sintética para testar recuperação e MFA.
       - [students.ts](../../tests/suites/platform/fixtures/students.ts) — Prepara estudantes, sessões e confirmações descartáveis no D1 temporário dos contratos de acesso.
     - **health/**

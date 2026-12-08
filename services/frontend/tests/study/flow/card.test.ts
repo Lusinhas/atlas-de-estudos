@@ -45,9 +45,11 @@ test("a correção marca a escolha errada, o gabarito e a explicação na própr
   expect(html).toContain("Incorreta</span></legend>");
   expect(html).toContain('<label class="st-option" data-grade="true">');
   expect(html).toContain('<label class="st-option" data-grade="false">');
-  expect(html).toContain('class="st-pen" data-kind="wrong"');
+  expect(html).toContain('class="pr-pen" data-kind="wrong"');
   expect(html).toContain("<span>Gabarito</span>");
-  expect(html).toContain('<div class="st-response" data-grade="false" role="status">');
+  expect(html).toContain(
+    '<div class="st-response" data-grade="false" role="status" tabindex="-1">',
+  );
   expect(html).toContain("Você marcou B.");
   expect(html).toContain("Multiplique.");
 });

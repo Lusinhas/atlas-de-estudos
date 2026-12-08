@@ -1,57 +1,113 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { lockedNote, type Mode, Steps } from "~/features/reading/modes";
+import type { Mode } from "~/features/reading/modes";
+import {
+  lockedNote,
+  type Part,
+  type StageFacts,
+  stages,
+  summary,
+  Trail,
+} from "~/features/reading/trail";
 
+const path = "/aulas/matematica/unidades";
 const modes: Mode[] = ["teoria", "exemplos", "exercicios", "rapida"];
-const facts = { minutes: 4, examples: 1 };
+const sections: Part[] = [
+  { id: "introducao", title: "Introdução", minutes: 1, status: "read" },
+  { id: "ler", title: "Ler a escala", minutes: 1, status: "current" },
+  { id: "resumo", title: "Resumo", minutes: 1, status: "open" },
+];
 
-function flow(state: { complete: boolean; approved: boolean }, mode: Mode = "teoria") {
+function list(change: Partial<StageFacts> = {}) {
+  return stages(modes, {
+    complete: false,
+    approved: false,
+    missing: false,
+    minutes: 4,
+    examples: 1,
+    sections: { done: 0, total: 4 },
+    ...change,
+  });
+}
+
+function trail(change: Partial<StageFacts> = {}, mode: Mode = "teoria") {
   return renderToStaticMarkup(
-    createElement(Steps, {
+    createElement(Trail, {
+      label: "Etapas da aula",
+      stages: list(change),
+      parts: { teoria: sections },
       mode,
-      modes,
+      path,
       change: () => {},
-      path: "/aulas/matematica/unidades",
-      state,
-      facts,
-      label: "Modos da aula",
     }),
   );
 }
 
-test("a sequência mostra cada modo como etapa com número, nome e estado", () => {
-  const html = flow({ complete: false, approved: false });
+test("a trilha mostra cada etapa com número, nome, estado e progresso", () => {
+  const html = trail({ sections: { done: 2, total: 4 } });
 
-  expect(html).toContain('<nav class="st-flow" aria-label="Modos da aula">');
-  expect(html).toContain('<ol data-count="4">');
+  expect(html).toContain("<h2");
+  expect(html).toContain(">Etapas da aula</h2>");
+  expect(html).toContain(`<a href="${path}" aria-current="step">`);
+  expect(html).toContain("<span>Em andamento</span><span>2 de 4 seções</span>");
+  expect(html).toContain("<span>1 exemplo resolvido</span>");
+  expect(html).toContain("<span>Verificação</span><span>3 questões</span>");
+  expect(html).toContain(`href="${path}?modo=exercicios"`);
   expect(html).toContain(
-    '<a data-mode="teoria" href="/aulas/matematica/unidades" aria-current="page">',
+    '<span class="st-trail-short" aria-hidden="true">Rápida</span>',
   );
-  expect(html).toContain('href="/aulas/matematica/unidades?modo=exercicios"');
-  expect(html).toContain("4 min de leitura");
-  expect(html).toContain("1 exemplo");
-  expect(html).toContain('<span class="st-flow-tail"> resolvidos</span>');
 });
 
-test("a Aula rápida bloqueada explica o motivo na etapa", () => {
-  const html = flow({ complete: true, approved: false });
+test("a Aula rápida bloqueada explica o motivo na própria etapa", () => {
+  const html = trail({ complete: true });
 
-  expect(html).toContain('<li data-state="locked">');
-  expect(html).toContain("Depois da verificação");
+  expect(html).toContain('<li data-mode="rapida" data-state="locked">');
+  expect(html).toContain("<span>Libera após a verificação</span>");
   expect(html).toContain(lockedNote);
-  expect(html).toContain('<li data-state="done">');
-  expect(html).toContain("Leitura concluída.");
+  expect(html).toContain(
+    '<li data-mode="teoria" data-state="done" data-current="true">',
+  );
 });
 
-test("a leitura e a verificação concluídas liberam a última etapa", () => {
-  const html = flow({ complete: true, approved: true }, "rapida");
+test("as seções da teoria mostram a leitura, a posição atual e o tempo", () => {
+  const html = trail();
 
-  expect(html.match(/data-state="done"/g)).toHaveLength(2);
-  expect(html).not.toContain('data-state="locked"');
-  expect(html).toContain("Liberada");
-  expect(html).toContain("Verificação aprovada.");
-  expect(html).toContain(
-    'data-mode="rapida" href="/aulas/matematica/unidades?modo=rapida"',
-  );
+  expect(html).toContain('<div class="st-trail-parts" data-open="true">');
+  expect(html).toContain('aria-label="Introdução, 1 min, lida"');
+  expect(html).toContain('aria-current="location" aria-label="Ler a escala, 1 min"');
+  expect(html).toContain('<li data-status="open"><a href="#resumo"');
+});
+
+test("as seções de uma etapa fechada ficam recolhidas e inertes", () => {
+  const html = trail({}, "exemplos");
+
+  expect(html).toContain('<div class="st-trail-parts" inert="">');
+  expect(html).not.toContain("data-open");
+  expect(html).toContain(`<a href="${path}?modo=exemplos" aria-current="step">`);
+});
+
+test("o resumo conta as etapas concluídas e soma o avanço parcial", () => {
+  expect(summary(list({ sections: { done: 2, total: 4 } }))).toEqual({
+    done: 0,
+    total: 4,
+    value: 0.125,
+  });
+  expect(summary(list({ complete: true, approved: true })).done).toBe(4);
+});
+
+test("a verificação em andamento mostra quantas questões já foram respondidas", () => {
+  const practice = list({ answers: { done: 1, total: 3 } })[2];
+
+  expect(practice.status).toEqual(["Em andamento", "1 de 3 respondidas"]);
+  expect(practice.value).toBeCloseTo(1 / 3);
+  expect(list({ approved: true })[2].status).toEqual(["Verificação aprovada"]);
+});
+
+test("sem verificação publicada, os exercícios viram prática", () => {
+  expect(list({ missing: true })[2]).toMatchObject({
+    state: "open",
+    status: ["Prática"],
+  });
+  expect(list({ missing: true, complete: true })[2].state).toBe("done");
 });

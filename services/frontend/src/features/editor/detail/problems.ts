@@ -1,4 +1,5 @@
 import { type RefObject, useEffect, useState } from "react";
+import { checkProblem } from "~/features/editor/check";
 import type { FieldName } from "~/features/editor/fields";
 import { missingImage } from "~/features/editor/icons";
 
@@ -40,7 +41,8 @@ const places: [Place, readonly string[]][] = [
 export function locate(error: unknown, fallback?: Place): Problem | undefined {
   const message = error instanceof Error ? error.message : "";
   const known = places.find(([, messages]) => messages.includes(message));
-  const field = known?.[0] ?? fallback;
+  const check = message.startsWith(checkProblem) ? "check" : undefined;
+  const field = known?.[0] ?? check ?? fallback;
 
   return field && message ? { field, message } : undefined;
 }

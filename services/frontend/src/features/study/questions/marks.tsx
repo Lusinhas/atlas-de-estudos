@@ -1,4 +1,5 @@
 import { RichText } from "~/ui/content";
+import { PenMark } from "~/ui/practice";
 import type { Score } from "./model";
 
 export type Result = Score["items"][number];
@@ -8,47 +9,17 @@ interface Props {
   answer?: string;
 }
 
-const strokes = {
-  wrong: {
-    box: "0 0 46 44",
-    path:
-      "M23 3.5c10.6-.4 19 7.3 19 18.2 0 10.2-8.3 18.6-19 18.8C11.8 40.7 3.6 32.6 " +
-      "3.5 22 3.4 11.6 11.4 4 22.2 4.4c3 .1 5.6.8 8 2",
-  },
-  right: {
-    box: "0 0 30 26",
-    path: "M3 14.5c2.6 1.9 4.9 4.4 7 7.5 3.7-7.6 9-13.9 16-18.5",
-  },
-  cross: {
-    box: "0 0 28 28",
-    path: "M5 5.5c6 5.4 11.6 11 17.5 17M22.5 5c-5.6 5.6-11.3 11.4-17 17.5",
-  },
-} as const;
-
-export type Mark = keyof typeof strokes;
-
-export function PenMark({ kind }: { kind: Mark }) {
-  const { box, path } = strokes[kind];
-
-  return (
-    <svg
-      className="st-pen"
-      data-kind={kind}
-      viewBox={box}
-      aria-hidden="true"
-      focusable="false"
-    >
-      <path d={path} pathLength={1} />
-    </svg>
-  );
-}
-
 export function Response({ result, answer }: Props) {
   const { correct, explanation } = result;
   const steps = typeof explanation === "string" ? explanation : explanation?.steps;
 
   return (
-    <div className="st-response" data-grade={String(correct)} role="status">
+    <div
+      className="st-response"
+      data-grade={String(correct)}
+      role="status"
+      tabIndex={-1}
+    >
       <i aria-hidden="true">
         <PenMark kind={correct ? "right" : "cross"} />
       </i>

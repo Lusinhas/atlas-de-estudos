@@ -9,7 +9,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 | Localizar uma rota ou alterar seu envelope | Comece em `src/application/routing.rs`, encontre o roteador da funcionalidade e confira parâmetros e respostas em `src/transport/`. |
 | Alterar a leitura pública | Siga a funcionalidade que forma o resultado e depois a visão D1 em `migrations/`. O banco de questões fica em `bank/`, cursos e treinos em `study/`, redação em `writing/` e descoberta em `library/`. As facetas de questões e provas ficam em `bank/facets/`, as da biblioteca em `study/facets/` e as de propostas e modelos em `writing/facets.rs`, e os índices que as sustentam em `migrations/0127_listing.sql`. |
 | Trabalhar no caderno ou nas atividades | Use `notebook/public/` para revisões e pacotes offline, `notebook/sync/` para as rotas do caderno da conta e a conferência da conta esperada pela aba, `notebook/records/` para validação, cifra, cota e SQL dos registros e `notebook/live/` para a sala em tempo real. `practice/` guarda versões e respostas de aferições e simulados. |
-| Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. As regras de categorias, disciplinas e etapas ficam em `editor/curriculum/`, os ícones em `editor/icon/` e as guardas de vínculo em `editor/relations/`. |
+| Alterar uma gravação editorial | Rastreie a sessão em `account/`, o recurso e sua revisão em `editor/records/`, os campos em `editor/fields/` e o lote D1 em `editor/mutation/`. Para alternativas e resoluções da questão, siga `editor/question/`. A pergunta rápida da aula fica em `editor/lesson/`, que também valida o documento de estudo importado. As regras de categorias, disciplinas e etapas ficam em `editor/curriculum/`, os ícones em `editor/icon/` e as guardas de vínculo em `editor/relations/`. |
 | Ocultar ou reabrir uma seção do site | A chave e o caminho de cada leitura pública ficam em `sections/section.rs`, a camada que responde `SECTION_HIDDEN` em `sections/guard.rs`, a tabela `site_sections` em `migrations/0124_sections.sql` e as rotas `/api/sections` e `/api/admin/sections` em `sections/http.rs`. A busca, o inventário e o painel leem a visibilidade em `library/`. |
 | Alterar mídia ou transferência do acervo | Use `media/` para a entrega pública, `editor/media/` para o ciclo de vida dos objetos e `archive/` para o manifesto, o planejamento de volumes e a restauração. A execução de uma importação, com categorias provisórias e ícones, fica em `archive/intake/`. |
 | Conferir uma mudança | Use os testes de domínio para regras puras, os testes de banco para migrações e projeções SQL, e a suíte HTTP para percorrer Worker, transporte, armazenamento e autorização juntos. |
@@ -119,9 +119,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [training.rs](../../services/backend/src/contracts/reading/publication/training.rs) — Descreve os totais, o ícone e a categoria de uma trilha, suas etapas e as referências a aulas, questões e redações.
       - `supplement/`
         - [mod.rs](../../services/backend/src/contracts/reading/supplement/mod.rs) — Agrega os esquemas dos recursos complementares da aula.
+        - [check.rs](../../services/backend/src/contracts/reading/supplement/check.rs) — Define `StudyCheck`, a pergunta rápida com enunciado, alternativas `{letter, content}` de A em diante, resposta e explicação dentro dos limites de tamanho.
         - [examples.rs](../../services/backend/src/contracts/reading/supplement/examples.rs) — Descreve os exemplos, o plano da unidade e os modelos de frações.
         - [guides.rs](../../services/backend/src/contracts/reading/supplement/guides.rs) — Define os guias, as fórmulas e as explicações de conceitos.
-        - [summary.rs](../../services/backend/src/contracts/reading/supplement/summary.rs) — Compõe o documento que reúne os suplementos de uma aula.
+        - [summary.rs](../../services/backend/src/contracts/reading/supplement/summary.rs) — Compõe o documento que reúne os suplementos de uma aula, inclusive a pergunta rápida.
     - `types/`
       - [mod.rs](../../services/backend/src/contracts/types/mod.rs) — Registra os esquemas públicos do envelope de erro, do próprio documento OpenAPI, das categorias e das facetas.
       - [category.rs](../../services/backend/src/contracts/types/category.rs) — Define `Icon` com as 26 chaves predefinidas ou a imagem própria, o resumo `Category` e a faceta `AreaFacet` da biblioteca.
@@ -197,7 +198,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [receipt.rs](../../services/backend/src/features/archive/format/receipt.rs) — Define o manifesto, a versão, os arquivos de conteúdo e a identificação do volume no pacote.
         - [unpack.rs](../../services/backend/src/features/archive/format/unpack.rs) — Descompacta arquivos sob limites de tamanho e entradas e valida caminhos e duplicatas antes de ler o manifesto.
       - `intake/`
-        - [ledger.rs](../../services/backend/src/features/archive/intake/ledger.rs) — Anota as imagens e categorias do pacote, valida os ícones com as regras da edição e aponta as áreas que ainda não têm categoria.
+        - [ledger.rs](../../services/backend/src/features/archive/intake/ledger.rs) — Anota as imagens e categorias do pacote, valida os ícones e a pergunta rápida dos documentos de estudo com as regras da edição e aponta as áreas que ainda não têm categoria.
         - [lookup.rs](../../services/backend/src/features/archive/intake/lookup.rs) — Adota instituições e categorias já cadastradas pelo identificador, confere as imagens do acervo e monta as categorias provisórias.
         - [media.rs](../../services/backend/src/features/archive/intake/media.rs) — Escreve mídia importada em local provisório e condiciona a publicação ao journal e à revisão do objeto anterior.
         - [mod.rs](../../services/backend/src/features/archive/intake/mod.rs) — Expõe a execução de uma importação e o registro de referências do pacote.
@@ -246,6 +247,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `icon/`
         - [mod.rs](../../services/backend/src/features/editor/icon/mod.rs) — Expõe as regras de ícone à edição e à importação.
         - [rules.rs](../../services/backend/src/features/editor/icon/rules.rs) — Fixa as 26 chaves predefinidas, exige no máximo um ícone e aceita como imagem própria apenas PNG, JPEG ou WebP cadastrados.
+      - `lesson/`
+        - [check.rs](../../services/backend/src/features/editor/lesson/check.rs) — Fixa as regras da pergunta rápida: enunciado, de 2 a 5 alternativas com letras de A em diante, resposta entre elas e explicação, sem outros campos. Também confere o `check` de um documento de estudo importado.
+        - [mod.rs](../../services/backend/src/features/editor/lesson/mod.rs) — Expõe a leitura e a gravação da pergunta rápida ao editor e a conferência do documento de estudo à importação.
+        - [study.rs](../../services/backend/src/features/editor/lesson/study.rs) — Lê a pergunta do documento de estudo que o leitor usa e monta as instruções que a gravam, a removem ou criam o documento que falta no lote da aula.
       - `media/`
         - [cleanup.rs](../../services/backend/src/features/editor/media/cleanup.rs) — Identifica estágios vencidos, verifica referências ao objeto e remove do R2 apenas localizações abandonadas.
         - [journal.rs](../../services/backend/src/features/editor/media/journal.rs) — Reserva chaves físicas provisórias e marca ativos retirados para a coleta posterior, com a busca de referências dividida dentro do limite de termos do D1.
@@ -256,7 +261,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/features/editor/mutation/mod.rs) — Expõe as operações de criação, edição e remoção de registros.
         - [remove.rs](../../services/backend/src/features/editor/mutation/remove.rs) — Recusa com mensagem a exclusão de registros com dependentes, confere revisão e vínculos e exclui a linha, seus filhos, a ordem de estudo da disciplina e a revisão editorial.
         - [save.rs](../../services/backend/src/features/editor/mutation/save.rs) — Localiza o registro, coordena criação e atualização protegidas e grava o recibo de auditoria.
-        - [statements.rs](../../services/backend/src/features/editor/mutation/statements.rs) — Valida os campos, aplica as regras curriculares e constrói as instruções parametrizadas de inserção ou atualização.
+        - [statements.rs](../../services/backend/src/features/editor/mutation/statements.rs) — Valida os campos, aplica as regras curriculares, constrói as instruções parametrizadas de inserção ou atualização e acrescenta a pergunta rápida das aulas.
       - `question/`
         - [mod.rs](../../services/backend/src/features/editor/question/mod.rs) — Valida as alterações da questão e acrescenta as gravações ao lote editorial.
         - [choices.rs](../../services/backend/src/features/editor/question/choices.rs) — Identifica edições nas alternativas e valida quantidade, letras distintas e conteúdo.
@@ -266,7 +271,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/src/features/editor/records/mod.rs) — Registra listagem, criação, leitura, edição e exclusão de cada recurso editorial e a rota de revisão de dicas.
         - [history.rs](../../services/backend/src/features/editor/records/history.rs) — Pagina o histórico de alterações para usuários com permissão administrativa.
         - [listing.rs](../../services/backend/src/features/editor/records/listing.rs) — Pagina os registros editoriais e associa curso, unidade, instituição, prova, nome da categoria e contagens de dependentes aos itens da página.
-        - [read.rs](../../services/backend/src/features/editor/records/read.rs) — Consulta os detalhes de edição com vínculos, revisão, material de apoio e a prévia da imagem usada como ícone.
+        - [read.rs](../../services/backend/src/features/editor/records/read.rs) — Consulta os detalhes de edição com vínculos, revisão, material de apoio, a pergunta rápida da aula e a prévia da imagem usada como ícone.
         - [review.rs](../../services/backend/src/features/editor/records/review.rs) — Calcula e confere revisão editorial, trata a transcrição e aplica alterações de dicas com controle de concorrência.
       - `relations/`
         - [dependents.rs](../../services/backend/src/features/editor/relations/dependents.rs) — Lista os dependentes de cada recurso, recusa com mensagem a exclusão de categorias, disciplinas e etapas em uso e protege as demais no lote com testes `EXISTS`.
@@ -387,7 +392,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `reading/`
         - [cards.rs](../../services/backend/src/features/study/reading/cards.rs) — Filtra cartões de aulas publicadas, delimita estratégias e calcula a sequência própria delas.
         - [courses.rs](../../services/backend/src/features/study/reading/courses.rs) — Consulta o curso com ícone e categoria, as aulas dos módulos e vínculos editoriais, soma os minutos de leitura das aulas listadas e calcula vizinhos da etapa ou dos complementos. A rota pública não entrega o curso das estratégias, que pertencem aos treinos.
-        - [lessons.rs](../../services/backend/src/features/study/reading/lessons.rs) — Resolve aula por endereço ou ID e junta suplemento público, navegação de curso e mídias. As rotas de aulas não abrem estratégias e as de estratégias não abrem aulas.
+        - [lessons.rs](../../services/backend/src/features/study/reading/lessons.rs) — Resolve aula por endereço ou ID e junta suplemento público, inclusive a pergunta rápida, navegação de curso e mídias, preferindo o documento de estudo do `source_key`. As rotas de aulas não abrem estratégias e as de estratégias não abrem aulas.
         - [mod.rs](../../services/backend/src/features/study/reading/mod.rs) — Expõe seleção de aulas, montagem de curso e agrupamento de etapas, com o contrato de vizinhos da leitura.
         - [stages.rs](../../services/backend/src/features/study/reading/stages.rs) — Distribui cartões pelas etapas conforme a ordem curricular, preservando a ordem e as aulas complementares.
       - `training/`
@@ -519,11 +524,17 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [demotion.rs](../../services/backend/tests/http/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.
       - [editing.rs](../../services/backend/tests/http/roles/editing.rs) — Exercita a revisão de uma questão e o cadastro de uma categoria pelo editor e a exigência de cargo administrativo para a gestão de contas.
       - [history.rs](../../services/backend/tests/http/roles/history.rs) — Confere o acesso administrativo ao histórico, os eventos de entrada e saída e a ocultação de identificadores de sessão na lista e na busca.
+      - [lessons.rs](../../services/backend/tests/http/roles/lessons.rs) — Lê e grava a pergunta rápida como editor, recusa a inválida sem mudar a revisão, remove a pergunta, cria o documento de uma aula nova, conta as entradas do histórico e recusa visitante e estudante.
     - `host/`
       - [form.rs](../../services/backend/tests/http/host/form.rs) — Monta o envio multipart de uma imagem com texto alternativo para o upload editorial.
       - [mod.rs](../../services/backend/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [process.rs](../../services/backend/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
       - [request.rs](../../services/backend/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de leitura de JSON e escrita nas rotas HTTP.
+  - `lesson/`
+    - [import.rs](../../services/backend/tests/lesson/import.rs) — Confere que a importação recusa a pergunta rápida inválida e continua a aceitar documentos sem pergunta ou que não sejam objetos JSON.
+    - [mod.rs](../../services/backend/tests/lesson/mod.rs) — Monta a pergunta rápida de exemplo e as variações usadas pelos cenários.
+    - [rules.rs](../../services/backend/tests/lesson/rules.rs) — Aceita a pergunta completa ou ausente e recusa textos fora dos limites, alternativas fora de ordem, em excesso ou só com texto, resposta fora das letras e campos desconhecidos.
+    - [store.rs](../../services/backend/tests/lesson/store.rs) — Executa em SQLite a leitura, a gravação e a remoção no documento preferido e a criação do documento só quando a aula não tem nenhum.
   - `listing/`
     - [courses.rs](../../services/backend/tests/listing/courses.rs) — Confere a soma dos minutos das aulas publicadas nos cursos da biblioteca e das estratégias, o zero sem tempo informado e a soma do detalhe do curso.
     - [exams.rs](../../services/backend/tests/listing/exams.rs) — Conta as provas por instituição, inclusive a associada, ano, fase e tipo sem o caderno complementar oculto e confere a ordem `sort`.

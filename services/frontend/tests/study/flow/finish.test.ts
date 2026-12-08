@@ -1,10 +1,21 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { Closing, completionLabel, nextStep } from "~/features/reading/completion";
+import {
+  completionLabel,
+  Ending,
+  lessonTarget,
+  stageTarget,
+  type Target,
+  targetLabel,
+  verificationTarget,
+} from "~/features/reading/completion";
+import type { Mode } from "~/features/reading/modes";
 import type { Progress } from "~/features/reading/progress";
 import type { Reading } from "~/features/reading/publication";
+import { type StageFacts, stages } from "~/features/reading/trail";
 
+const path = "/aulas/matematica/unidades";
 const lesson = {
   id: "unidades",
   slug: "unidades",
@@ -21,6 +32,7 @@ const next = {
   title: "Medir",
 };
 const data = { lesson, next, study: {} } as Reading;
+const modes: Mode[] = ["teoria", "exemplos", "exercicios", "rapida"];
 
 function progress(change: Partial<Progress> = {}): Progress {
   return {
@@ -38,19 +50,59 @@ function progress(change: Partial<Progress> = {}): Progress {
   };
 }
 
-test("a verificação pendente é o próximo passo fora dos exercícios", () => {
-  const pending = progress();
+function list(change: Partial<StageFacts> = {}) {
+  return stages(modes, {
+    complete: false,
+    approved: false,
+    missing: false,
+    minutes: 4,
+    examples: 1,
+    sections: { done: 0, total: 4 },
+    ...change,
+  });
+}
 
-  expect(nextStep(data, pending, "teoria")).toEqual({
-    label: "Fazer a verificação",
-    href: "/aulas/matematica/unidades?modo=exercicios#verificacao",
+test("o rodapé leva à próxima etapa liberada e, no fim, à próxima aula", () => {
+  expect(stageTarget(data, list(), "teoria")).toEqual({
+    lead: "Próxima etapa",
+    name: "Exemplos",
+    href: `${path}?modo=exemplos`,
+    mode: "exemplos",
+  });
+  expect(targetLabel(stageTarget(data, list(), "exercicios"))).toBe(
+    "Próxima aula: Medir",
+  );
+
+  const open = list({ complete: true, approved: true });
+
+  expect(stageTarget(data, open, "exercicios").name).toBe("Aula rápida");
+  expect(stageTarget(data, open, "rapida")).toEqual({
+    lead: "Próxima aula",
+    name: "Medir",
+    href: "/aulas/matematica/medir",
+  });
+});
+
+test("sem próxima aula, o rodapé abre o treino da etapa ou o curso", () => {
+  const alone = { ...data, next: undefined };
+  const stage = { slug: "medicao", title: "Medição", trackSlug: "matematica" };
+
+  expect(lessonTarget(alone)).toEqual({
+    lead: "Ver aulas do curso",
+    href: "/aulas/matematica",
+  });
+  expect(lessonTarget({ ...alone, stage } as Reading)).toEqual({
+    lead: "Abrir treino da etapa",
+    href: "/treinos/matematica?etapa=medicao",
+  });
+});
+
+test("o atalho da verificação abre os exercícios na verificação", () => {
+  expect(verificationTarget(path)).toEqual({
+    lead: "Fazer a verificação",
+    href: `${path}?modo=exercicios#verificacao`,
     mode: "exercicios",
     anchor: "verificacao",
-  });
-  expect(nextStep(data, pending, "exercicios").label).toBe("Próxima aula: Medir");
-  expect(nextStep(data, progress({ approved: true }), "teoria")).toEqual({
-    label: "Próxima aula: Medir",
-    href: "/aulas/matematica/medir",
   });
 });
 
@@ -62,29 +114,30 @@ test("a conclusão se chama Concluir sem verificar enquanto a verificação espe
   );
 });
 
-test("o bloco Ao terminar resume a leitura e a verificação antes das ações", () => {
-  const html = finish(progress({ complete: true }), "teoria");
+test("o bloco Ao terminar a leitura resume a leitura e a verificação antes das ações", () => {
+  const html = ending(progress({ complete: true }));
   const status = html.indexOf('class="facts plain st-status"');
 
-  expect(status).toBeGreaterThan(html.indexOf("Ao terminar"));
+  expect(status).toBeGreaterThan(html.indexOf("Ao terminar a leitura"));
   expect(html).toContain("<dt>Leitura</dt><dd>");
   expect(html).toContain("Concluída</dd>");
   expect(html).toContain("<dt>Verificação</dt><dd>Pendente</dd>");
   expect(html).toContain('aria-pressed="true" aria-label="Concluída"');
-  expect(html).toContain('class="button primary st-next"');
-  expect(html.indexOf("st-next")).toBeGreaterThan(html.indexOf("st-complete"));
+  expect(html.indexOf("st-complete")).toBeGreaterThan(status);
 });
 
-test("nos exercícios com verificação pendente o próximo passo não disputa o destaque", () => {
-  const html = finish(progress(), "exercicios");
+test("a verificação pendente vira um atalho que não disputa o destaque do rodapé", () => {
+  const html = ending(progress(), verificationTarget(path));
 
+  expect(html).toContain("Responda às 3 questões da verificação.");
   expect(html).toContain('aria-label="Concluir sem verificar"');
-  expect(html).toContain('class="button st-next"');
-  expect(html).not.toContain("button primary st-next");
+  expect(html).toContain('class="button st-ending-shortcut"');
+  expect(html).toContain("Fazer a verificação");
+  expect(html).not.toContain("button primary");
 });
 
 test("o visitante vê o convite para entrar no lugar da conclusão", () => {
-  const html = finish(progress({ member: false, ready: false }), "teoria");
+  const html = ending(progress({ member: false, ready: false }));
 
   expect(html).toContain("Entre para guardar seu progresso no caderno.");
   expect(html).toContain("Entrar</a>");
@@ -92,17 +145,13 @@ test("o visitante vê o convite para entrar no lugar da conclusão", () => {
   expect(html).not.toContain("<dt>Leitura</dt>");
 });
 
-function finish(state: Progress, mode: "teoria" | "exercicios") {
-  const html = renderToStaticMarkup(
-    createElement(Closing, {
-      data,
-      path: "/aulas/matematica/unidades",
-      mode,
+function ending(state: Progress, shortcut?: Target) {
+  return renderToStaticMarkup(
+    createElement(Ending, {
       progress: state,
       strategy: false,
+      shortcut,
       change: () => {},
     }),
   );
-
-  return html.slice(html.indexOf('id="concluir"'));
 }

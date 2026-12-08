@@ -1,4 +1,4 @@
-import type { Ref } from "react";
+import type { ReactNode, Ref } from "react";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 import { Response, type Result } from "./marks";
@@ -9,11 +9,14 @@ interface Props {
   item: Item;
   number: number;
   total?: number;
+  title?: string;
+  note?: string;
   answer?: string;
   select: (letter: string) => void;
   disabled: boolean;
   result?: Result;
   legend?: Ref<HTMLLegendElement>;
+  children?: ReactNode;
 }
 
 export function QuestionGroup(props: Props) {
@@ -45,15 +48,44 @@ export function QuestionGroup(props: Props) {
         </div>
         {result && <Response result={result} answer={answer} />}
       </fieldset>
+      {props.children}
     </div>
   );
 }
 
-function Head({ number, total, result, legend }: Props) {
-  const place = total ? `Questão ${number} de ${total}` : `Questão ${number}`;
+function Head(props: Props) {
+  const { result, legend, title } = props;
 
   return (
     <legend ref={legend} tabIndex={legend ? -1 : undefined} className="st-qsheet-head">
+      {title ? <Title {...props} /> : <Place {...props} />}
+      {result && (
+        <span className="st-qsheet-status">
+          <Icon name={result.correct ? "correct" : "close"} size={16} />
+          {result.correct ? "Correta" : "Incorreta"}
+        </span>
+      )}
+    </legend>
+  );
+}
+
+function Title({ title, note, result }: Props) {
+  return (
+    <>
+      <span className="st-qsheet-title">
+        {title}
+        {result ? <span className="visually-hidden">, </span> : null}
+      </span>
+      {!result && note && <span className="st-qsheet-note">{note}</span>}
+    </>
+  );
+}
+
+function Place({ number, total, result }: Props) {
+  const place = total ? `Questão ${number} de ${total}` : `Questão ${number}`;
+
+  return (
+    <>
       <span className="visually-hidden">
         {place}
         {result ? ", " : ""}
@@ -62,12 +94,6 @@ function Head({ number, total, result, legend }: Props) {
         <span>Questão</span> <b>{padded(number)}</b>
         {total ? <span> de {padded(total)}</span> : null}
       </span>
-      {result && (
-        <span className="st-qsheet-status">
-          <Icon name={result.correct ? "correct" : "close"} size={16} />
-          {result.correct ? "Correta" : "Incorreta"}
-        </span>
-      )}
-    </legend>
+    </>
   );
 }

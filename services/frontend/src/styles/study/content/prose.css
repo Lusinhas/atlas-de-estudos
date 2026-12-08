@@ -91,7 +91,7 @@
   color: var(--text-soft);
 }
 
-@container reader-column (min-width: 52rem) {
+@container stage (width >= 52rem) {
   .st-prose > section:has(> .st-margin) {
     display: grid;
     grid-template-columns: minmax(0, var(--measure)) minmax(10rem, 1fr);

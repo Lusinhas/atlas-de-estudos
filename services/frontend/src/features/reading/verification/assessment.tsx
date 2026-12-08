@@ -2,22 +2,20 @@ import type { CSSProperties } from "react";
 import { Box } from "~/features/reading/boxes";
 import type { Progress } from "~/features/reading/progress";
 import { Icon, Toast } from "~/ui/elements";
-import { useQuiz } from "./controller";
+import type { Quiz } from "./controller";
 import { QuizForm } from "./form";
 import { type Reader, Result } from "./result";
 
+export { type Quiz, useQuiz } from "./controller";
 export type { Reader } from "./result";
 
-type Quiz = ReturnType<typeof useQuiz>;
-
 interface Props {
-  id: string;
+  state: Quiz;
   progress: Progress;
   reader: Reader;
 }
 
-export function Assessment({ id, progress, reader }: Props) {
-  const state = useQuiz(id, progress);
+export function Assessment({ state, progress, reader }: Props) {
   const { quiz, score } = state;
   const noun = reader.strategy ? "estratégia" : "aula";
   const result = score && (
@@ -39,9 +37,7 @@ export function Assessment({ id, progress, reader }: Props) {
         </div>
       )}
       {!quiz && progress.missing && (
-        <div className="sheet-body st-quiz-intro">
-          <p>Esta aula ainda não tem uma verificação publicada.</p>
-        </div>
+        <p className="st-remark">Esta aula ainda não tem uma verificação publicada.</p>
       )}
       {!quiz && !progress.missing && (
         <Start state={state} approved={progress.approved} />
@@ -53,20 +49,18 @@ export function Assessment({ id, progress, reader }: Props) {
 
 function Start({ state, approved }: { state: Quiz; approved: boolean }) {
   return (
-    <>
-      <div className="sheet-body st-quiz-intro">
-        <p>
-          {approved
-            ? "Você já passou nesta verificação. Refaça quando quiser revisar as questões."
-            : "Responda a três questões sobre a leitura para conferir o que ficou claro."}
-        </p>
-        <dl className="facts">
-          <Fact term="Questões" value="3" />
-          <Fact term="Mínimo" value="2 acertos" />
-          <Fact term="Ao passar" value="Libera a Aula rápida" />
-        </dl>
-      </div>
-      <footer className="sheet-foot st-box-foot">
+    <div className="st-quiz-start">
+      <p>
+        {approved
+          ? "Você já passou nesta verificação. Refaça quando quiser revisar as questões."
+          : "Responda a três questões sobre a leitura para conferir o que ficou claro."}
+      </p>
+      <dl className="facts">
+        <Fact term="Questões" value="3" />
+        <Fact term="Mínimo" value="2 acertos" />
+        <Fact term="Ao passar" value="Libera a Aula rápida" />
+      </dl>
+      <div className="st-quiz-go">
         <button
           type="button"
           className={approved ? "button" : "button primary"}
@@ -77,8 +71,8 @@ function Start({ state, approved }: { state: Quiz; approved: boolean }) {
           {approved ? "Refazer verificação" : "Iniciar verificação"}
           <Icon name={approved ? "refresh" : "arrow"} size={16} />
         </button>
-      </footer>
-    </>
+      </div>
+    </div>
   );
 }
 

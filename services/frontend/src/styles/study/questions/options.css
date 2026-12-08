@@ -58,6 +58,10 @@
   cursor: default;
 }
 
+.st-option:has(> input:checked):not([data-grade]) {
+  background: var(--choice);
+}
+
 .st-bubble {
   position: relative;
   display: inline-grid;

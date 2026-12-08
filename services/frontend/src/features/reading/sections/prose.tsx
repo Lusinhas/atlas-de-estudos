@@ -33,7 +33,7 @@ export function ProsePage(props: Props) {
 
   const body = (
     <div
-      className="sheet-body st-paper st-prose"
+      className="st-paper st-prose"
       data-introduction={page.kind === "topics" || undefined}
     >
       {page.chapters.map((chapter, index) => (
@@ -52,7 +52,7 @@ export function ProsePage(props: Props) {
 }
 
 function Untitled({ children }: { children: ReactNode }) {
-  return <article className="sheet st-box st-section">{children}</article>;
+  return <article className="st-part st-section">{children}</article>;
 }
 
 function Part({ chapter, page, study, polynomial, margin, first }: PartProps) {

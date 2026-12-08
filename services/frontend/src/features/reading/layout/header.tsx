@@ -1,36 +1,33 @@
-import type { ReactNode } from "react";
 import type { Reading } from "~/features/reading/publication";
+import { Icon } from "~/ui/elements";
 
 interface Props {
   data: Reading;
-  tools: ReactNode;
-  steps: ReactNode;
+  questions: boolean;
 }
 
-type Fact = [term: string, value: string];
-
-export function ReaderHeader({ data, tools, steps }: Props) {
+export function ReaderHeader({ data, questions }: Props) {
   const { lesson } = data;
   const context = contextLabel(data);
-  const items = facts(data);
+  const items = facts(data, questions);
 
   return (
-    <header className="sheet st-headbox">
-      {context && <p className="st-context">{context}</p>}
-      {tools}
+    <header className="st-heading">
+      {context && (
+        <p className="eyebrow signal st-context">
+          <Icon name={context.icon} size={14} />
+          <span>{context.title}</span>
+        </p>
+      )}
       <h1>{lesson.title}</h1>
       {lesson.subtitle && <p className="st-subtitle">{lesson.subtitle}</p>}
       {items.length > 0 && (
-        <dl className="facts st-headbox-facts">
-          {items.map(([term, value]) => (
-            <div key={term}>
-              <dt>{term}</dt>
-              <dd>{value}</dd>
-            </div>
+        <p className="meta st-heading-meta">
+          {items.map((fact) => (
+            <span key={fact}>{fact}</span>
           ))}
-        </dl>
+        </p>
       )}
-      {steps}
     </header>
   );
 }
@@ -38,26 +35,37 @@ export function ReaderHeader({ data, tools, steps }: Props) {
 function contextLabel({ lesson }: Reading) {
   const module = lesson.module?.title?.trim();
   const repeated = [lesson.title, lesson.course?.title].includes(module);
-
-  return module && !repeated ? module : undefined;
-}
-
-function facts({ lesson, stage, study }: Reading) {
-  const items: Fact[] = [];
   const strategy = lesson.course?.slug === "estrategias-de-prova";
 
+  if (!module || repeated) {
+    return undefined;
+  }
+
+  return { title: module, icon: strategy ? "compass" : "book" };
+}
+
+function facts({ lesson, stage, study }: Reading, questions: boolean) {
+  const strategy = lesson.course?.slug === "estrategias-de-prova";
+  const items: string[] = [];
+
   if (stage) {
-    items.push([`Etapa ${stage.position + 1}`, stage.title]);
+    items.push(`Etapa ${stage.position + 1}`, stage.title);
+  } else if (strategy) {
+    items.push("Estratégia de prova");
   }
 
   if (lesson.readingMinutes > 0) {
-    items.push(["Leitura", `${lesson.readingMinutes} min`]);
+    items.push(`${lesson.readingMinutes} min de leitura`);
+  }
+
+  if (questions) {
+    items.push("3 questões");
   }
 
   if (study.coursePosition && study.courseTotal) {
     const kind = strategy ? "Estratégia" : "Aula";
 
-    items.push([kind, `${study.coursePosition} de ${study.courseTotal}`]);
+    items.push(`${kind} ${study.coursePosition} de ${study.courseTotal}`);
   }
 
   return items;

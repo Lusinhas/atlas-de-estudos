@@ -52,14 +52,13 @@ test("os links de estudo deixam o sublinhado pronto antes da passagem", async ({
   await expect(other).not.toHaveCSS("text-decoration-color", "rgba(0, 0, 0, 0)");
 
   await page.goto(routes.estrategia);
-  const outline = page.getByRole("navigation", { name: "Nesta estratégia" });
-  const entry = outline.getByRole("link").first();
+  const sections = page.locator(".st-trail-parts[data-open] a");
 
-  if (await outline.isVisible()) {
-    await expect(entry).toHaveAttribute("data-invert", "");
-    await expect(entry.locator(".st-outline-number")).toHaveCSS(
+  if (await sections.first().isVisible()) {
+    await expect(sections.first()).toHaveAttribute("data-invert", "");
+    await expect(sections.first().locator(".st-trail-dot")).toHaveCSS(
       "transition-property",
-      /color/,
+      /background-color/,
     );
   }
 });

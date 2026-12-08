@@ -20,10 +20,10 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   await expect(
     unlock.getByRole("link", { name: "Fazer a verificação" }),
   ).toHaveAttribute("href", `${routes.exercicios}#verificacao`);
-  const flow = page.getByRole("navigation", { name: "Modos da aula" });
-  const quick = flow.getByRole("link", { name: "Aula rápida" });
+  const trail = page.getByRole("navigation", { name: "Etapas da aula" });
+  const quick = trail.getByRole("link", { name: /^Aula rápida\b/ });
   await expect(quick).toHaveAccessibleDescription(locked);
-  await flow.getByRole("link", { name: "Teoria" }).click();
+  await trail.getByRole("link", { name: /^Teoria\b/ }).click();
   await page.getByRole("button", { name: "Tamanho do texto" }).click();
   await expect(page.getByRole("group", { name: "Tamanho do texto" })).toBeVisible();
   await page.keyboard.press("Escape");
@@ -46,7 +46,7 @@ test("a conclusão da leitura e da verificação libera a aula rápida neste apa
   );
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(face).toHaveCSS("transition-duration", "0s");
-  await flow.getByRole("link", { name: "Exercícios" }).click();
+  await trail.getByRole("link", { name: /^Exercícios\b/ }).click();
   const verification = page.getByRole("region", { name: "Verificação da aula" });
   await verification.getByRole("button", { name: "Iniciar verificação" }).click();
   const submit = page.getByRole("button", { name: "Corrigir respostas" });
@@ -85,9 +85,9 @@ test("a verificação leva o foco à primeira questão e o mantém após uma fal
   const assessment = "**/api/assessments/**";
   await page.route(assessment, (route) => route.fulfill({ status: 503 }));
   await page.goto(`${site.origin}${routes.exercicios}`);
-  await expect(page.getByRole("button", { name: /^Concluir/ })).toBeEnabled();
   const verification = page.getByRole("region", { name: "Verificação da aula" });
   const start = verification.getByRole("button", { name: "Iniciar verificação" });
+  await expect(start).toBeVisible();
 
   await start.focus();
   await page.keyboard.press("Enter");

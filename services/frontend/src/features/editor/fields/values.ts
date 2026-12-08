@@ -1,3 +1,4 @@
+import { checkChange } from "~/features/editor/check";
 import { iconValues } from "~/features/editor/icons";
 import type { Row } from "~/features/editor/session/state";
 
@@ -35,6 +36,10 @@ function change(form: FormData, key: FieldName, original?: Row): Row {
 
   if (key === "icon") {
     return iconValues(form, original);
+  }
+
+  if (key === "check") {
+    return checkChange(form, original?.check);
   }
 
   return raw === display(original?.[key]) ? {} : { [key]: fieldValue(key, raw) };

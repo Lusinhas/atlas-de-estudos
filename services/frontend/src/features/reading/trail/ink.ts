@@ -1,12 +1,12 @@
 import { useLayoutEffect, useRef } from "react";
-import type { Mode } from "./options";
+import type { Mode } from "~/features/reading/modes";
 
 export function useInk(mode: Mode) {
   const list = useRef<HTMLOListElement>(null);
 
   useLayoutEffect(() => {
     const rail = list.current;
-    const step = rail?.querySelector<HTMLElement>(`a[data-mode="${mode}"]`);
+    const step = rail?.querySelector<HTMLElement>(`:scope > [data-mode="${mode}"]`);
 
     if (!rail || !step) {
       return;
@@ -18,8 +18,8 @@ export function useInk(mode: Mode) {
     measure();
     observer.observe(rail);
 
-    for (const link of rail.querySelectorAll("a")) {
-      observer.observe(link);
+    for (const item of rail.children) {
+      observer.observe(item);
     }
 
     return () => observer.disconnect();
@@ -29,13 +29,11 @@ export function useInk(mode: Mode) {
 }
 
 function paint(rail: HTMLElement, step: HTMLElement) {
-  const bounds = rail.getBoundingClientRect();
-  const item = step.getBoundingClientRect();
   const values = {
-    "--ink-x": item.left - bounds.left - rail.clientLeft,
-    "--ink-y": item.top - bounds.top - rail.clientTop,
-    "--ink-w": item.width,
-    "--ink-h": item.height,
+    "--ink-x": step.offsetLeft,
+    "--ink-y": step.offsetTop,
+    "--ink-w": step.offsetWidth,
+    "--ink-h": step.offsetHeight,
   };
 
   for (const [name, value] of Object.entries(values)) {

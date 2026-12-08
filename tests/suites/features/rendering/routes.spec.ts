@@ -104,8 +104,8 @@ for (const [name, path] of Object.entries(routes)) {
 
     if (["leitura", "rapida", "exercicios", "exemplos"].includes(name)) {
       const active = page
-        .getByRole("navigation", { name: "Modos da aula" })
-        .locator('a[aria-current="page"]');
+        .getByRole("navigation", { name: "Etapas da aula" })
+        .locator('a[aria-current="step"]');
 
       await expect(active).toHaveAttribute("href", path);
     }

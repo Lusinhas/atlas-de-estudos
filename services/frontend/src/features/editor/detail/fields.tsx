@@ -1,3 +1,4 @@
+import { CheckField } from "~/features/editor/check";
 import { type FieldName, Input, requiredFields } from "~/features/editor/fields";
 import { IconPicker } from "~/features/editor/icons";
 import { type EditorState, type Row, resources } from "~/features/editor/session";
@@ -23,6 +24,7 @@ const groups: Record<string, readonly Group[]> = {
   lessons: [
     [identity, ["moduleId", "slug", "title", "subtitle"]],
     ["Texto da aula", ["content"]],
+    ["Pergunta rápida", ["check"]],
   ],
   essays: [
     [identity, ["title", "slug", "year", "institutionId"]],
@@ -70,6 +72,10 @@ function Field(props: Omit<FieldsProps, "fields"> & { name: FieldName }) {
 
   if (name === "answer") {
     return null;
+  }
+
+  if (name === "check") {
+    return <CheckField value={draft?.check} problem={message} />;
   }
 
   if (name === "icon") {

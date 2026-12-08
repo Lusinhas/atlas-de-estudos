@@ -66,7 +66,7 @@ export function useTextSize() {
   }, []);
 
   function resize(next: number) {
-    const column = document.querySelector<HTMLElement>(".st-reading");
+    const column = document.querySelector<HTMLElement>(".st-stage-body");
     const apply = () => setSize(next);
 
     if (column && next !== size) {
