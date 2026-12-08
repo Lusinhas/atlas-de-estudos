@@ -24,8 +24,8 @@ export function openStore(
   return read(request);
 }
 
-export async function existing(name: string) {
-  if (studentId()) {
+export async function existing(name: string, anyone = false) {
+  if (studentId() && !anyone) {
     return undefined;
   }
 

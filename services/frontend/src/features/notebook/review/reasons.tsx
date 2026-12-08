@@ -4,7 +4,9 @@ import { saveReason } from "~/features/notebook/local";
 import { reasonKey, reasons, useTask } from "~/features/notebook/shared";
 import { Icon, Toast } from "~/ui/elements";
 
-export function Counts({ items }: { items: Attempt[] }) {
+type Filter = { items: Attempt[]; cause: string; choose: (cause: string) => void };
+
+export function Causes({ items, cause, choose }: Filter) {
   const totals: Record<string, number> = {};
 
   for (const item of items) {
@@ -12,28 +14,47 @@ export function Counts({ items }: { items: Attempt[] }) {
     totals[reason] = (totals[reason] ?? 0) + 1;
   }
 
-  return (
-    <section className="nb-side nb-causes" aria-labelledby="nb-causes-title">
-      <h2 id="nb-causes-title" className="nb-side-title">
-        Causas dos erros
-      </h2>
-      <dl className="nb-stats">
-        {Object.entries(reasons).map(([key, label]) => {
-          const count = totals[key] ?? 0;
-          const share = { "--value": `${(count / items.length) * 100}%` };
+  const options = Object.entries(reasons).filter(([key]) => totals[key]);
 
-          return (
-            <div key={key} data-active={count ? true : undefined}>
-              <dt>{label}</dt>
-              <dd>{count}</dd>
-              <span className="progress" aria-hidden="true">
-                <span style={share as CSSProperties} />
-              </span>
-            </div>
-          );
-        })}
-      </dl>
-    </section>
+  return (
+    <fieldset className="nb-causes">
+      <legend className="visually-hidden">Causas dos erros</legend>
+      <Cause label="Todas" count={items.length} on={!cause} pick={() => choose("")} />
+      {options.map(([key, label]) => (
+        <Cause
+          key={key}
+          label={label}
+          count={totals[key]}
+          share={totals[key] / items.length}
+          on={cause === key}
+          pick={() => choose(cause === key ? "" : key)}
+        />
+      ))}
+    </fieldset>
+  );
+}
+
+type CauseProps = {
+  label: string;
+  count: number;
+  share?: number;
+  on: boolean;
+  pick: () => void;
+};
+
+function Cause({ label, count, share, on, pick }: CauseProps) {
+  const bar = { "--value": `${(share ?? 0) * 100}%` } as CSSProperties;
+
+  return (
+    <button type="button" className="nb-cause" aria-pressed={on} onClick={pick}>
+      <span className="nb-cause-label">{label}</span>
+      <span className="nb-cause-count">{count}</span>
+      {share !== undefined && (
+        <span className="progress" aria-hidden="true">
+          <span style={bar} />
+        </span>
+      )}
+    </button>
   );
 }
 

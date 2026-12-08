@@ -1,42 +1,25 @@
-import { useState } from "react";
+import type { Entry } from "~/features/notebook/database";
 import { Box } from "~/features/notebook/layout";
 import type { Step } from "~/features/notebook/local";
+import { Pending } from "~/features/notebook/shared";
 import { Icon } from "~/ui/elements";
 import { day } from "./stage";
 
-type Props = { due: Step[]; refresh: () => Promise<void> };
+type Props = { due: Step[]; plans: Entry[]; loading: boolean };
 
-export function Session({ due, refresh }: Props) {
-  const [status, setStatus] = useState<"ready" | "pending" | "done">("ready");
-  const pending = status === "pending";
-
-  async function consult() {
-    setStatus("pending");
-    await refresh();
-    setStatus("done");
-  }
+export function Session({ due, plans, loading }: Props) {
+  const count = due.length === 1 ? "1 questão" : `${due.length} questões`;
 
   return (
     <Box
       id="nb-session-title"
-      title="Praticar o que está na hora"
+      title="Para hoje"
       className="nb-session"
-      meta={<p aria-hidden="true">Sessão de hoje</p>}
+      meta={due.length > 0 && <p>{count}</p>}
     >
-      <div className="nb-session-body">
-        <p role="status">{message(status === "done", due.length)}</p>
-        <button
-          type="button"
-          className="button primary"
-          disabled={pending}
-          aria-busy={pending}
-          onClick={consult}
-        >
-          <Icon name="history" size={16} />
-          {pending ? "Consultando revisões…" : "Consultar revisões de hoje"}
-        </button>
-      </div>
-      {status === "done" && due.length > 0 && <Due due={due} />}
+      {loading && <Pending label="Abrindo as revisões de hoje…" />}
+      {!loading && due.length > 0 && <Due due={due} />}
+      {!loading && !due.length && <Calm next={upcoming(plans)} />}
     </Box>
   );
 }
@@ -45,19 +28,21 @@ function Due({ due }: { due: Step[] }) {
   return (
     <ol className="nb-rows nb-due">
       {due.map((step, index) => (
-        <li className="nb-due-row" key={step.id}>
+        <li className="nb-due-row" key={step.id} data-invert="">
           <span className="nb-index" aria-hidden="true">
             {index + 1}
           </span>
           <span className="nb-due-copy">
             <strong>{step.title}</strong>
-            <time className="nb-meta" dateTime={step.due}>
+            <time className="meta" dateTime={step.due}>
               Prevista para {day(step.due)}
             </time>
           </span>
           <a className="nb-open" href={`/questoes/${encodeURIComponent(step.id)}`}>
-            Abrir questão de revisão
-            <Icon name="arrow" size={16} />
+            <span className="visually-hidden">
+              Abrir questão de revisão: {step.title}
+            </span>
+            <Icon name="next" size={20} />
           </a>
         </li>
       ))}
@@ -65,14 +50,23 @@ function Due({ due }: { due: Step[] }) {
   );
 }
 
-function message(queried: boolean, count: number) {
-  if (!queried) {
-    return "Cada sessão traz até três questões diferentes das já apresentadas.";
-  }
+function Calm({ next }: { next?: Step }) {
+  return (
+    <div className="nb-calm" role="status">
+      <Icon name="done" size={20} />
+      <p>
+        Nenhuma revisão vence hoje.
+        {next && ` A próxima retomada é em ${day(next.due)}.`}
+      </p>
+    </div>
+  );
+}
 
-  if (!count) {
-    return "Nenhuma revisão vence hoje.";
-  }
+function upcoming(plans: Entry[]) {
+  const now = Date.now();
 
-  return count === 1 ? "Uma revisão vence hoje." : `${count} revisões vencem hoje.`;
+  return plans
+    .flatMap((plan) => plan.value.steps as Step[])
+    .filter((step) => Date.parse(step.due) > now)
+    .sort((left, right) => left.due.localeCompare(right.due))[0];
 }

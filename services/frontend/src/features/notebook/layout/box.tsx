@@ -12,10 +12,10 @@ type Props = {
 export function Box({ id, title, heading, meta, className, children }: Props) {
   return (
     <section
-      className={className ? `nb-box ${className}` : "nb-box"}
+      className={className ? `sheet nb-box ${className}` : "sheet nb-box"}
       aria-labelledby={id}
     >
-      <header className="section-head">
+      <header className="sheet-head">
         <h2 id={id} ref={heading} tabIndex={heading ? -1 : undefined}>
           {title}
         </h2>

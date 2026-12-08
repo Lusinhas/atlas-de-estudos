@@ -1,0 +1,65 @@
+.nb-record-body > .nb-open {
+  grid-area: open;
+}
+
+.nb-record-tools {
+  display: flex;
+  grid-area: tools;
+  align-items: flex-end;
+  align-self: stretch;
+  margin-left: var(--space-1);
+  padding-left: var(--space-3);
+  border-left: 1px solid var(--line);
+}
+
+.nb-remove {
+  --button-ink: var(--text-faint);
+}
+
+.button.nb-remove:where(:not(:disabled)):hover {
+  --button-surface: var(--danger-surface);
+  --button-ink: var(--danger);
+}
+
+.nb-open-label {
+  display: none;
+}
+
+@container (max-width: 40rem) {
+  .nb-record-body {
+    grid-template-columns: 2rem minmax(0, 1fr) auto;
+    grid-template-areas:
+      "mark copy copy"
+      ". open tools";
+    column-gap: var(--space-3);
+    padding: var(--space-4) var(--pad-box);
+  }
+
+  .nb-record-body > .nb-mark {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .nb-record-body > .nb-open {
+    display: inline-flex;
+    align-items: center;
+    justify-self: start;
+    width: auto;
+    gap: var(--space-1);
+    margin: var(--space-2) 0 0 calc(-1 * var(--space-2));
+    padding: 0 var(--space-2);
+    color: var(--link);
+    font: var(--weight-strong) var(--size-small) / 2rem var(--font-ui);
+  }
+
+  .nb-open-label {
+    display: inline;
+  }
+
+  .nb-record-tools {
+    justify-self: end;
+    margin: var(--space-2) calc(-1 * var(--space-2)) 0 0;
+    padding: 0;
+    border: 0;
+  }
+}

@@ -11,7 +11,6 @@ pub mod practice;
 pub(crate) mod sections;
 pub(crate) mod student;
 pub mod study;
-pub(crate) mod vault;
 pub mod writing;
 
 pub use crate::application::router;

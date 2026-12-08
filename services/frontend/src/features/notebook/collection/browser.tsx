@@ -1,9 +1,10 @@
-import { type ReactNode, type RefObject, useMemo, useRef, useState } from "react";
+import { type ReactNode, type RefObject, useEffect, useMemo, useState } from "react";
 import type { Entry } from "~/features/notebook/database";
-import { update } from "~/features/notebook/local";
-import { Confirm, useTask } from "~/features/notebook/shared";
-import { Count, Filters } from "./filters";
-import { arrange, belongs, fold, identity, type RecordItem } from "./model";
+import { Filters, useFilterUrl } from "~/features/notebook/filters";
+import { fold } from "~/features/notebook/highlight";
+import { Confirm } from "~/features/notebook/shared";
+import { arrange, belongs, collections, identity, type RecordItem } from "./model";
+import { useRemoval } from "./removal";
 import { Row } from "./row";
 
 type Props = {
@@ -15,42 +16,21 @@ type Props = {
 };
 
 export function Collection({ rows, owner, manual, empty, heading }: Props) {
-  const [group, setGroup] = useState(manual ? "review" : "all");
-  const [query, setQuery] = useState("");
-  const [request, setRequest] = useState<RecordItem>();
-  const [leaving, setLeaving] = useState<RecordItem>();
-  const field = useRef<HTMLSelectElement>(null);
-  const task = useTask();
+  const filter = useFilterUrl(manual);
+  const [ready, setReady] = useState(false);
+  const removal = useRemoval(owner);
+  const { request, leaving, task } = removal;
   const records = useMemo(
     () => arrange(rows, [request, leaving]),
     [rows, request, leaving],
   );
-  const term = fold(query);
+  const term = fold(filter.query);
   const shown = records.filter(
-    (item) => belongs(item, group) && item.search.includes(term),
+    (item) => belongs(item, filter.group) && item.search.includes(term),
   );
   const exiting = leaving && identity(leaving);
 
-  async function remove({ entry: { collection, recordId } }: RecordItem) {
-    let removed = false;
-    await task.run(async () => {
-      await update(collection, recordId, () => null, owner);
-      removed = true;
-    });
-
-    return removed;
-  }
-
-  function settle(confirmed: boolean) {
-    setLeaving(confirmed ? request : undefined);
-    setRequest(undefined);
-  }
-
-  function clear() {
-    setGroup("all");
-    setQuery("");
-    field.current?.focus();
-  }
+  useEffect(() => setReady(true), []);
 
   if (!records.length) {
     return empty;
@@ -59,37 +39,37 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
   return (
     <div className="nb-browser">
       <Filters
-        group={group}
-        query={query}
-        setGroup={setGroup}
-        setQuery={setQuery}
-        field={field}
+        filter={filter}
+        options={collections}
+        counts={tally(records)}
+        shown={shown.length}
       />
-      <Count count={shown.length} filtered={!!query || group !== "all"} clear={clear} />
-      {shown.length > 0 && (
-        <div className="nb-rows nb-list">
+      {shown.length > 0 ? (
+        <div className="nb-rows nb-list" data-ready={ready || undefined}>
           {shown.map((item) => (
             <Row
               key={identity(item)}
               item={item}
+              term={filter.query}
               leaving={identity(item) === exiting}
-              left={() => setLeaving(undefined)}
-              remove={() => {
-                task.notice.dismiss();
-                setRequest(item);
-              }}
+              left={removal.left}
+              remove={() => removal.ask(item)}
             />
           ))}
         </div>
+      ) : (
+        <p className="nb-none" role="status">
+          Nenhum registro corresponde à seleção.
+        </p>
       )}
       {request && (
         <Confirm
           key={identity(request)}
           title="Remover registro do caderno?"
-          description={`“${request.title}” será removido de Meu caderno.`}
+          description={`“${request.title}” sairá de Meu caderno em todos os aparelhos da sua conta.`}
           action="Remover registro"
-          dismiss={settle}
-          confirm={() => remove(request)}
+          dismiss={removal.settle}
+          confirm={() => removal.remove(request)}
           fallbackFocus={heading}
           busy={task.busy}
           error={task.notice.message}
@@ -97,4 +77,14 @@ export function Collection({ rows, owner, manual, empty, heading }: Props) {
       )}
     </div>
   );
+}
+
+function tally(records: RecordItem[]) {
+  const counts: Record<string, number> = {};
+
+  for (const key of Object.keys(collections)) {
+    counts[key] = records.filter((item) => belongs(item, key)).length;
+  }
+
+  return counts;
 }

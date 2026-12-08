@@ -46,7 +46,7 @@ export function Confirm(decision: Decision) {
           {error}
         </p>
       )}
-      <div className="actions">
+      <div className="dialog-actions">
         <button
           type="button"
           className="button"

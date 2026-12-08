@@ -16,19 +16,22 @@ type Props = { attempt: Attempt; page: ReturnType<typeof useTask> };
 export function Mistake({ attempt, page }: Props) {
   const [editing, setEditing] = useState(false);
   const panel = useId();
+  const url = href(attempt.url);
 
   return (
     <article className="nb-mistake">
-      <p className="nb-meta">
-        {attempt.subject && <span>{attempt.subject}</span>}
-        <span className="tag warning">
-          {reasons[reasonKey(attempt.reason ?? "")] ?? attempt.reason}
-        </span>
-      </p>
+      <Facts attempt={attempt} />
       <h3>
-        <a href={href(attempt.url)}>{attempt.title || "Abrir questão"}</a>
+        <a href={url}>{attempt.title || "Abrir questão"}</a>
       </h3>
+      <Correction attempt={attempt} />
       <div className="actions">
+        {url && (
+          <a className="button small primary" href={url}>
+            Praticar de novo
+            <Icon name="arrow" size={16} />
+          </a>
+        )}
         <Practice attempt={attempt} />
         <button
           type="button"
@@ -45,5 +48,40 @@ export function Mistake({ attempt, page }: Props) {
         <Classify attempt={attempt} page={page} />
       </Fold>
     </article>
+  );
+}
+
+function Facts({ attempt }: { attempt: Attempt }) {
+  const answered = new Date(String(attempt.answeredAt ?? ""));
+
+  return (
+    <p className="meta">
+      {attempt.subject && <span>{attempt.subject}</span>}
+      {Number.isFinite(answered.getTime()) && (
+        <span>
+          Respondida em{" "}
+          <time dateTime={answered.toISOString()}>
+            {answered.toLocaleDateString("pt-BR")}
+          </time>
+        </span>
+      )}
+    </p>
+  );
+}
+
+function Correction({ attempt }: { attempt: Attempt }) {
+  const reason = reasons[reasonKey(attempt.reason ?? "")] ?? attempt.reason;
+
+  return (
+    <p className="meta">
+      {attempt.choice && attempt.correct === false && (
+        <span>
+          Sua resposta <s className="nb-pen">{attempt.choice.toUpperCase()}</s>
+        </span>
+      )}
+      <span>
+        Motivo <em className="nb-pen">{reason}</em>
+      </span>
+    </p>
   );
 }

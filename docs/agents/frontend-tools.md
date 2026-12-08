@@ -74,7 +74,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## [tests/](../../services/frontend/tests/)
 
-
 ### [tests/assets/](../../services/frontend/tests/assets/)
 
 - [cache.test.ts](../../services/frontend/tests/assets/cache.test.ts) — Garante a separação por origem e a recuperação de variantes corrompidas mesmo sem rede.
@@ -111,23 +110,24 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
-
 #### [tests/notebook/local/](../../services/frontend/tests/notebook/local/)
 
-- [link.test.ts](../../services/frontend/tests/notebook/local/link.test.ts) — Verifica que a desconexão impede restaurar a frase de sincronização legada e conserva os demais dados no IndexedDB.
-- [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica a recuperação do caderno de cada proprietário e bloqueia a gravação por uma aba com o proprietário desatualizado.
+- [erase.test.ts](../../services/frontend/tests/notebook/local/erase.test.ts) — Confere que apagar o caderno limpa a cópia do aparelho e o ponto de sincronização e pede a exclusão à API.
+- [ownership.test.ts](../../services/frontend/tests/notebook/local/ownership.test.ts) — Verifica que cada conta abre o próprio caderno, que sem conta nada é gravado, que a página que ficou com outra conta não lê nem grava no caderno dela e que o progresso e as respostas são lidos pelo índice.
 
 #### [tests/notebook/offline/](../../services/frontend/tests/notebook/offline/)
 
 - [catalog.test.ts](../../services/frontend/tests/notebook/offline/catalog.test.ts) — Confirma que a biblioteca continua a mostrar os materiais do aparelho quando o catálogo remoto falha.
 - [legacy.test.ts](../../services/frontend/tests/notebook/offline/legacy.test.ts) — Verifica a migração de pacotes legados completos e a remoção da mídia armazenada nas duas bases locais.
-- [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
+- [owner.test.ts](../../services/frontend/tests/notebook/offline/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira e que o leitor resolve a própria sessão.
+- [policy.test.ts](../../services/frontend/tests/notebook/offline/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
 
-#### [tests/notebook/vault/](../../services/frontend/tests/notebook/vault/)
+#### [tests/notebook/sync/](../../services/frontend/tests/notebook/sync/)
 
-- [batches.test.ts](../../services/frontend/tests/notebook/vault/batches.test.ts) — Verifica o limite de quantidade e de bytes de cada lote de registros depois da cifragem.
-- [identity.test.ts](../../services/frontend/tests/notebook/vault/identity.test.ts) — Confere a compatibilidade entre formatos da frase do cofre, a decifragem e a rejeição de frases ou identificadores alterados.
-- [transport.test.ts](../../services/frontend/tests/notebook/vault/transport.test.ts) — Inspeciona a requisição de vínculo para confirmar o uso do token derivado, a omissão de cookies e a recusa de redirecionamento.
+- [client.test.ts](../../services/frontend/tests/notebook/sync/client.test.ts) — Confere os ids `coleção:registro`, o id do cliente na consulta, a remoção sem conteúdo, a leitura por cursor e a recusa sem sessão.
+- [imports.test.ts](../../services/frontend/tests/notebook/sync/imports.test.ts) — Oferece as anotações de antes da entrada, adia, adiciona sem apagar a origem, esquece o cofre local e não repete a oferta para outra conta.
+- [merge.test.ts](../../services/frontend/tests/notebook/sync/merge.test.ts) — Guarda como cópia a versão local divergente, ignora a ordem dos campos, limpa os envios confirmados, reabre o que mudou depois e mantém pendente o que o servidor não confirmou.
+- [status.test.ts](../../services/frontend/tests/notebook/sync/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
 
 ### [tests/practice/](../../services/frontend/tests/practice/)
 
@@ -146,7 +146,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [simulation.test.ts](../../services/frontend/tests/practice/tasks/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
 
 ### [tests/scene/](../../services/frontend/tests/scene/)
-
 
 #### [tests/scene/shapes/](../../services/frontend/tests/scene/shapes/)
 
@@ -177,7 +176,6 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [shell.test.ts](../../services/frontend/tests/settings/shell.test.ts) — Renderiza o menu lateral e verifica a conta fixa no pé com o menu, a área editorial da equipe, a saída para a tela certa, a entrada de quem visita e a troca das seções pelo menu de configurações.
 
 ### [tests/study/](../../services/frontend/tests/study/)
-
 
 #### [tests/study/catalog/](../../services/frontend/tests/study/catalog/)
 

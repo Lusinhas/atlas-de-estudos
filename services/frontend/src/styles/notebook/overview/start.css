@@ -1,0 +1,84 @@
+.nb-start {
+  display: grid;
+  gap: var(--gap-box);
+  padding: var(--pad-box);
+}
+
+.nb-start-title {
+  display: flex;
+  align-items: center;
+  min-height: 1.5rem;
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
+}
+
+.nb-start-title > .skeleton {
+  width: 11rem;
+  height: 1rem;
+}
+
+.nb-start > ul {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  list-style: none;
+}
+
+.nb-start li + li {
+  border-top: 1px solid var(--line);
+}
+
+.nb-start .row-link {
+  min-height: 4rem;
+}
+
+.nb-ghost > span {
+  flex: 1;
+}
+
+.nb-start .row-link > .icon:first-child {
+  color: var(--area);
+}
+
+.nb-start .row-link > span {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.nb-start .row-link strong {
+  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
+}
+
+.nb-start .row-link small {
+  color: var(--text-soft);
+  font-size: var(--size-small);
+  line-height: 1.4;
+}
+
+.nb-ghost > .skeleton {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.nb-ghost > span > .skeleton {
+  display: block;
+  width: min(100%, 11rem);
+  height: 0.875rem;
+}
+
+.nb-ghost > span > .skeleton + .skeleton {
+  width: min(100%, 18rem);
+  height: 0.75rem;
+  margin-top: 8px;
+}
+
+@media (max-width: 720px) {
+  .nb-start .row-link {
+    min-height: 5.25rem;
+  }
+}

@@ -48,11 +48,13 @@ export function Support({ blocks, images }: { blocks: Block[]; images: Gallery }
     if (title && value.blocks.length >= 6) {
       return (
         <details className="nb-support disclosure" key={key}>
-          <PanelSummary className="press-feedback">
+          <PanelSummary>
             <span>{heading}</span>
             <span className="nb-toggle">
-              <span className="nb-expand">Ler texto</span>
-              <span className="nb-collapse">Recolher texto</span>
+              <span className="swap">
+                <span className="nb-expand">Ler texto</span>
+                <span className="nb-collapse">Recolher texto</span>
+              </span>
               <Icon name="down" size={16} />
             </span>
           </PanelSummary>
@@ -73,7 +75,7 @@ export function Support({ blocks, images }: { blocks: Block[]; images: Gallery }
 export function Resolution({ item, images }: { item: Question; images: Gallery }) {
   return (
     <details className="nb-support disclosure">
-      <PanelSummary className="press-feedback">
+      <PanelSummary>
         Conferir resolução <Icon name="down" size={16} />
       </PanelSummary>
       <div className="disclosure-content">

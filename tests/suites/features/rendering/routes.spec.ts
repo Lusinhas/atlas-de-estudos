@@ -5,41 +5,44 @@ import { content, routes } from "./routes";
 test.describe.configure({ mode: "parallel" });
 test.use({ screenshot: "only-on-failure", reducedMotion: "reduce" });
 
-test("a falha da ilustração conserva as dimensões do título do caderno", async ({
+test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largura", async ({
   page,
 }, { project }) => {
-  await page.route("**/art/sections/notebook.png", (route) =>
-    route.fulfill({ status: 404, body: "" }),
-  );
+  const art: string[] = [];
+  page.on("request", (request) => {
+    if (new URL(request.url()).pathname.startsWith("/art/sections/notebook")) {
+      art.push(request.url());
+    }
+  });
 
   await page.goto("/caderno");
-  const heading = page.getByRole("heading", { name: "Meu caderno", level: 1 });
+  const heading = page.getByRole("heading", {
+    name: "Entre para usar seu caderno",
+    level: 1,
+  });
 
   await expect(heading).toBeVisible();
-  await expect(page.locator(".notebook .masthead-art")).toHaveCount(0);
+  await expect(page.locator(".notebook :is(.masthead-art, img)")).toHaveCount(0);
   await expect(heading).toHaveCSS(
     "font-size",
     project.name === "celular" ? "28px" : "36px",
   );
+  expect(art).toEqual([]);
 
   await page.setViewportSize({ width: 740, height: 620 });
-  const hero = page.locator(".notebook .masthead");
-  const [heroHeight, copyHeight, padding] = await hero.evaluate((element) => {
-    const style = getComputedStyle(element);
-    return [
-      element.getBoundingClientRect().height,
-      element.querySelector(".masthead-copy")?.getBoundingClientRect().height ?? 0,
-      Number.parseFloat(style.paddingTop) + Number.parseFloat(style.paddingBottom),
-    ];
+  const head = page.locator(".notebook > .masthead");
+  const bounds = await head.evaluate((element) => {
+    const box = element.getBoundingClientRect();
+    const part = (selector: string) =>
+      element.querySelector(selector)?.getBoundingClientRect();
+
+    return {
+      copy: (part(".masthead-copy")?.left ?? 0) - box.left,
+      actions: box.right - (part(".masthead-actions")?.right ?? 0),
+    };
   });
-  expect(heroHeight - copyHeight - padding).toBeLessThanOrEqual(1);
-  const copyWidth = await hero
-    .locator(".masthead-copy")
-    .evaluate((copy) => copy.getBoundingClientRect().width);
-  expect(copyWidth).toBeCloseTo(
-    await hero.evaluate((element) => element.getBoundingClientRect().width),
-    0,
-  );
+
+  expect(bounds).toEqual({ copy: 0, actions: 0 });
 });
 
 test("o catálogo de redação descarta a ilustração ausente", async ({ page }) => {

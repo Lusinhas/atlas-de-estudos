@@ -17,8 +17,8 @@ pub(crate) async fn gate(
 ) -> Result<Response> {
     let path = req.uri().path();
 
-    if matches!(path, "/api/health" | "/api/sections" | "/api/vaults")
-        || ["/api/student/", "/api/admin/", "/api/sync/", "/api/vaults/"]
+    if matches!(path, "/api/health" | "/api/sections" | "/api/notebook")
+        || ["/api/student/", "/api/admin/", "/api/notebook/"]
             .iter()
             .any(|prefix| path.starts_with(prefix))
     {

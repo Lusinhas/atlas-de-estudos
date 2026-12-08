@@ -75,19 +75,26 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.
     - **notebook/**
 
+      - **account/**
+        - [guest.spec.ts](../../tests/suites/features/notebook/account/guest.spec.ts) — Confere a entrada renderizada no servidor para o visitante nas páginas do caderno, o retorno de Entrar, a página antiga de sincronização levando ao caderno com aviso e Estudar sem rede aberto ao visitante com o download primeiro.
+        - [imports.spec.ts](../../tests/suites/features/notebook/account/imports.spec.ts) — Oferece as anotações guardadas antes da entrada, adia com Agora não, adiciona à conta e não repete a oferta.
+        - [session.spec.ts](../../tests/suites/features/notebook/account/session.spec.ts) — Leva o visitante à entrada com retorno quando a conta é exigida e esconde o caderno ao sair da conta, devolvendo-o ao entrar de novo.
+        - [site.ts](../../tests/suites/features/notebook/account/site.ts) — Sobe uma instalação com catálogo, cria estudantes com sessão no D1 local, entrega o cookie ao navegador e grava registros no IndexedDB da conta ou do visitante.
       - **layout/**
-        - [rail.spec.ts](../../tests/suites/features/notebook/layout/rail.spec.ts) — Confere a ferramenta aberta marcada na coluna lateral de cada página do caderno e a abertura do conteúdo por toda a linha do registro, com a remoção acima do link.
+        - [menu.spec.ts](../../tests/suites/features/notebook/layout/menu.spec.ts) — Confere o menu de configurações do caderno em cada área, com Voltar ao Atlas e a página aberta, o estado e a exclusão do caderno em Sincronização e a abertura do conteúdo por toda a linha com Remover separado.
+      - **live/**
+        - [devices.spec.ts](../../tests/suites/features/notebook/live/devices.spec.ts) — Abre dois aparelhos da mesma conta e confere que a anotação criada num e a remoção feita no outro chegam sem recarregar, e que a mudança feita sem conexão sai quando a rede volta.
+        - [peers.ts](../../tests/suites/features/notebook/live/peers.ts) — Cria contas e sessões no D1 local, abre WebSockets com cookie e origem, grava registros e espera os avisos de cada conexão.
+        - [rooms.test.ts](../../tests/suites/features/notebook/live/rooms.test.ts) — Confere que só as outras abas da mesma conta recebem o aviso, o batimento, a recusa sem sessão, de outra origem ou acima de 10 conexões e o fechamento ao sair da conta.
       - **offline/**
+        - [privacy.spec.ts](../../tests/suites/features/notebook/offline/privacy.spec.ts) — Baixa uma aula com a conta A e lê sem rede, confere o leitor guardado sem dados da conta, sai e vê o leitor apagado e a outra aba escondida, abre o leitor de visitante sem mostrar nem gravar nada de A e entra como B sem encontrar as leituras de A.
         - [reader.spec.ts](../../tests/suites/features/notebook/offline/reader.spec.ts) — Verifica se um material preparado permanece acessível em uma nova aba sem conexão, o espaço do aviso no leitor e a janela e a resolução dos exemplos de um conjunto salvo.
+        - [shelf.ts](../../tests/suites/features/notebook/offline/shelf.ts) — Monta os pacotes da aula e do visitante, grava a biblioteca, prepara o leitor pelo Service Worker e lê o leitor guardado, os rastros sem rede e os registros de uma conta.
       - **records/**
-        - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Exercita a persistência, a busca e a remoção confirmada de anotações.
-        - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre no caderno e confere o foco e o painel recolhido.
-        - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção com o foco no título dos registros.
-        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que os estados vazios do caderno, do caderno de erros e da revisão separam título e texto apenas pelo espaço da grade.
-      - **vault/**
-        - [confirm.spec.ts](../../tests/suites/features/notebook/vault/confirm.spec.ts) — Exige confirmação antes de excluir o cofre, conclui uma exclusão interrompida e leva o foco ao título da conexão.
-        - [focus.spec.ts](../../tests/suites/features/notebook/vault/focus.spec.ts) — Leva o foco ao campo da frase recusada, mantém o botão de criação focável e sem repetir o pedido enquanto o cofre é criado e depois foca o título dos aparelhos conectados.
-        - [sync.spec.ts](../../tests/suites/features/notebook/vault/sync.spec.ts) — Sincroniza a edição local de uma anotação ausente no backup restaurado do cofre e confere que a frase só fica na página enquanto visível.
+        - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta, marca o trecho encontrado e remove com confirmação.
+        - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o campo sem pautas e o desdobrar da anotação nova.
+        - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção pela saída animada, com o foco no título dos registros.
+        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente tem a altura do estado vazio e que os estados vazios separam título e texto pelo espaço da grade.
     - **practice/**
 
       - **catalog/**
@@ -249,7 +256,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [admin.test.ts](../../tests/suites/platform/release/admin.test.ts) — Verifica credenciais independentes, arquivo privado e preservação de cadastros existentes ao aplicar o plano inicial.
       - [database.ts](../../tests/suites/platform/release/database.ts) — Aplica em memória as migrações utilizadas para conferir o provisionamento das identidades.
       - [identity.test.ts](../../tests/suites/platform/release/identity.test.ts) — Exercita a criação concorrente da chave local, permissões do arquivo e validação do remetente autorizado.
-      - [workers.test.ts](../../tests/suites/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, as opções de monitoramento e a limpeza da configuração temporária.
+      - [workers.test.ts](../../tests/suites/platform/release/workers.test.ts) — Testa os parâmetros de migração e publicação, a ordem dos Workers, o segredo obrigatório do caderno, a sala em tempo real, as opções de monitoramento e a limpeza da configuração temporária.
     - **tls/**
       - [drain.test.ts](../../tests/suites/platform/tls/drain.test.ts) — Inicia o encerramento com uma leitura em curso e confere a entrega inteira da resposta antes de liberar os Workers.
       - [index.ts](../../tests/suites/platform/tls/index.ts) — Limita a confiança do Chromium à chave pública efêmera do certificado de loopback usado no cenário.

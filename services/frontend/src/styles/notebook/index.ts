@@ -1,10 +1,12 @@
 import "./base";
 import "./layout";
+import "./account";
 import "./overview";
+import "./filters";
 import "./records";
+import "./marks";
 import "./review";
 import "./calendar";
 import "./offline";
-import "./sync";
 import "./reader";
 import "./exercise";

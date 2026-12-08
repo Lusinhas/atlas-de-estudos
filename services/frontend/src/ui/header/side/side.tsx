@@ -36,7 +36,6 @@ export function Side({ path, viewer, settings }: SideProps) {
 function Tools({ path }: { path: string }) {
   return (
     <nav className="side-tools" aria-label="Seu caderno">
-      <p className="menu-label">Seu caderno</p>
       <ul className="sections-rail">
         {notebookTools.map(([href, label, icon]) => (
           <li key={href}>

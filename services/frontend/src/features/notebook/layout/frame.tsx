@@ -1,20 +1,34 @@
 import type { ReactNode } from "react";
-import { Tools } from "./tools";
+import { SyncNotice } from "~/features/notebook/live/status";
+import { PageHeader } from "~/ui/elements";
+import { Crumb } from "~/ui/page";
+import { SettingsPage } from "~/ui/settings";
+import { pages } from "./pages";
 
 type Props = {
   path: string;
-  rail?: ReactNode;
+  actions?: ReactNode;
+  guest?: boolean;
   children: ReactNode;
 };
 
-export function Layout({ path, rail, children }: Props) {
+export function Frame({ path, actions, guest = false, children }: Props) {
+  const { title, description } = pages[path];
+
+  if (guest) {
+    return (
+      <>
+        <Crumb trail={[{ label: title }]} />
+        <PageHeader area="notebook" title={title} actions={actions} />
+        <div className="nb-main">{children}</div>
+      </>
+    );
+  }
+
   return (
-    <div className="nb-layout">
+    <SettingsPage title={title} description={description} actions={actions}>
+      <SyncNotice />
       <div className="nb-main">{children}</div>
-      <aside className="nb-rail" aria-label="Painéis do caderno">
-        {rail}
-        <Tools path={path} />
-      </aside>
-    </div>
+    </SettingsPage>
   );
 }

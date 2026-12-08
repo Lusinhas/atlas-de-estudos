@@ -1,8 +1,7 @@
 import { afterAll, beforeAll, expect, spyOn, test } from "bun:test";
 import "fake-indexeddb/auto";
-import { openStore, read, transaction } from "~/features/notebook/database";
+import { read, transaction } from "~/features/notebook/database";
 import {
-  activeOwner,
   entries,
   getNote,
   listAttempts,
@@ -10,100 +9,85 @@ import {
   saveAttempt,
   saveNote,
 } from "~/features/notebook/local";
-import { changeOwner, database, profile } from "~/features/notebook/profile";
+import { writeOwner } from "~/features/notebook/owner";
+import { database, SessionChanged, SessionRequired } from "~/features/notebook/profile";
 
-const original = Object.getOwnPropertyDescriptor(globalThis, "window");
+const globals = ["window", "document"] as const;
+const saved = globals.map((name) => Object.getOwnPropertyDescriptor(globalThis, name));
+const root = { dataset: {} as Record<string, string | undefined> };
 
-afterAll(() => {
-  if (original) {
-    Object.defineProperty(globalThis, "window", original);
-  } else {
-    Reflect.deleteProperty(globalThis, "window");
-  }
-});
+function sign(student?: string) {
+  root.dataset.student = student;
+  writeOwner(student ?? "");
+}
 
-const localNote = {
-  owner: "local",
-  collection: "note",
-  recordId: "question:77",
-  value: { body: "Anotação local", anchorLabel: "Questão de teste" },
-  updatedAt: "2026-07-01T00:00:00.000Z",
-  version: 1,
-  deviceId: "local",
-  deletedAt: null,
-  pending: false,
-  remoteVersion: 0,
-};
-
-beforeAll(async () => {
+beforeAll(() => {
   Object.defineProperty(globalThis, "window", {
     configurable: true,
     value: new EventTarget(),
   });
-
-  const db = await openStore("atlas-caderno", 1, (target) => {
-    target.createObjectStore("meta");
-    target
-      .createObjectStore("records", {
-        keyPath: ["owner", "collection", "recordId"],
-      })
-      .createIndex("owner", "owner");
+  Object.defineProperty(globalThis, "document", {
+    configurable: true,
+    value: { documentElement: root },
   });
-  await transaction(db, ["records"], true, async (tx) => {
-    const store = tx.objectStore("records");
-
-    store.add(localNote);
-    await read(
-      store.add({
-        ...localNote,
-        owner: "vault-qa",
-        value: { body: "Anotação do cofre" },
-      }),
-    );
-  });
-  db.close();
 });
 
-test("recupera cada proprietário e impede uma gravação em aba desatualizada", async () => {
-  const offline = await profile();
+afterAll(() => {
+  globals.forEach((name, index) => {
+    const original = saved[index];
 
-  expect(offline.owner).toBe("offline");
-  expect(await getNote("question", "77")).toBe("Anotação local");
-  const vault = { vaultId: "vault-qa", phrase: "synthetic", createdAt: "2026-07-01" };
-  await changeOwner("offline", vault, offline.device);
+    if (original) {
+      Object.defineProperty(globalThis, name, original);
+    } else {
+      Reflect.deleteProperty(globalThis, name);
+    }
+  });
+});
 
-  expect(await getNote("question", "77")).toBe("Anotação do cofre");
-  expect(await activeOwner()).toBe("vault-qa");
+test("cada conta abre o próprio caderno e sem conta nada é gravado", async () => {
+  sign("ana");
+  await saveNote("question", "77", "Anotação da Ana");
+  expect(await getNote("question", "77")).toBe("Anotação da Ana");
+
+  sign("bia");
+  expect(await getNote("question", "77")).toBe("");
+  await saveAttempt({ questionId: "q1", choice: "D", correct: true });
+  expect((await entries()).map((row) => row.collection)).toEqual(["answer"]);
+
+  sign();
+  await saveNote("question", "77", "Anotação de visitante");
+  expect(await entries()).toEqual([]);
+  await expect(database()).rejects.toBeInstanceOf(SessionRequired);
+
+  sign("ana");
+  expect(await getNote("question", "77")).toBe("Anotação da Ana");
+  expect((await entries()).some((row) => row.collection === "answer")).toBe(false);
+});
+
+test("a página que ficou com outra conta não lê nem grava no caderno dela", async () => {
+  sign("ana");
+  await saveNote("question", "88", "Anotação antes da saída");
+  writeOwner("");
+
+  await expect(database()).rejects.toBeInstanceOf(SessionChanged);
+  await expect(saveNote("question", "88", "Depois da saída")).rejects.toBeInstanceOf(
+    SessionChanged,
+  );
+
+  writeOwner("bia");
   await expect(
-    saveAttempt({ questionId: "simulada", choice: "D", correct: true }, offline.owner),
-  ).rejects.toThrow("mudou");
-  expect((await entries()).some((entry) => entry.collection === "answer")).toBe(false);
-  await saveNote("question", "77", "Rascunho do cofre");
-  await changeOwner(vault.vaultId);
+    saveAttempt({ questionId: "q2", choice: "A", correct: false }),
+  ).rejects.toBeInstanceOf(SessionChanged);
 
-  expect(await getNote("question", "77")).toBe("Anotação local");
-  expect((await entries()).length).toBe(1);
-  await changeOwner("offline", vault, offline.device);
-
-  expect(await getNote("question", "77")).toBe("Rascunho do cofre");
-  const db = await database();
-  await transaction(db, ["meta"], true, async (tx) => {
-    await read(
-      tx.objectStore("meta").put({ key: "owner", value: "switched-elsewhere" }),
-    );
-  });
-
-  await expect(saveNote("question", "99", "Outra conta")).rejects.toThrow("mudou");
-  await expect(listRecords("progress")).rejects.toThrow("mudou");
-  await expect(listAttempts()).rejects.toThrow("mudou");
-  await transaction(db, ["meta"], true, async (tx) => {
-    await read(tx.objectStore("meta").put({ key: "owner", value: vault.vaultId }));
-  });
-  await changeOwner(vault.vaultId);
+  sign("ana");
+  expect(await getNote("question", "88")).toBe("Anotação antes da saída");
+  expect((await entries()).some((row) => row.recordId === "q2")).toBe(false);
 });
 
-test("consulta o progresso e as respostas pelo índice e conserva motivos importados", async () => {
+test("consulta o progresso e as respostas pelo índice e conserva motivos", async () => {
+  sign("carla");
   const db = await database();
+  const base = { deviceId: "teste", updatedAt: "2026-07-01", version: 1, dirty: false };
   const fixtures = [
     { collection: "progress", recordId: "lida", value: { completed: true } },
     { collection: "progress", recordId: "removida", deletedAt: "2026-01-02" },
@@ -117,7 +101,7 @@ test("consulta o progresso e as respostas pelo índice e conserva motivos import
   ];
   await transaction(db, ["records"], true, async (tx) => {
     for (const row of fixtures) {
-      await read(tx.objectStore("records").add({ ...localNote, ...row }));
+      await read(tx.objectStore("records").add({ deletedAt: null, ...base, ...row }));
     }
   });
 
@@ -141,10 +125,5 @@ test("consulta o progresso e as respostas pelo índice e conserva motivos import
     ]);
   } finally {
     reads.mockRestore();
-    await transaction(db, ["records"], true, async (tx) => {
-      for (const { collection, recordId } of fixtures) {
-        await read(tx.objectStore("records").delete([collection, recordId]));
-      }
-    });
   }
 });

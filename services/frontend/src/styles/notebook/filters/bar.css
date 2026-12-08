@@ -1,0 +1,19 @@
+.nb-browser {
+  container-type: inline-size;
+}
+
+.nb-filters > .filters {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--sunken);
+  box-shadow: none;
+  padding: var(--space-3) var(--pad-box);
+}
+
+.nb-none {
+  padding: var(--space-10) var(--pad-box);
+  color: var(--text-soft);
+  text-align: center;
+  animation: atlas-fade var(--duration-base) var(--ease-out);
+}

@@ -1,20 +1,30 @@
-import { useEffect, useRef } from "react";
-import { Box, Layout } from "~/features/notebook/layout";
+import { useEffect, useRef, useState } from "react";
+import { Box, Frame } from "~/features/notebook/layout";
 import { type Attempt, listAttempts } from "~/features/notebook/local";
-import { Notice, Pending, useLoad, useTask } from "~/features/notebook/shared";
-import { ButtonLink, Icon, Illustration, Toast } from "~/ui/elements";
+import {
+  Notice,
+  Pending,
+  reasonKey,
+  useLoad,
+  useTask,
+} from "~/features/notebook/shared";
+import { ButtonLink, Icon, Toast } from "~/ui/elements";
 import { Mistake } from "./mistake";
-import { Counts } from "./reasons";
+import { Causes } from "./reasons";
 
 export function Errors() {
   const { value, error } = useLoad<Attempt[] | null>(listAttempts, null);
+  const [chosen, setCause] = useState("");
   const marked = value?.filter((row) => row.reason) ?? [];
+  const of = (row: Attempt) => reasonKey(row.reason ?? "");
+  const cause = marked.some((row) => of(row) === chosen) ? chosen : "";
+  const shown = marked.filter((row) => !cause || of(row) === cause);
   const heading = useLostFocus(marked.length);
   const task = useTask();
   const count = marked.length === 1 ? "1 questão" : `${marked.length} questões`;
 
   return (
-    <Layout path="/caderno/erros" rail={marked.length > 0 && <Counts items={marked} />}>
+    <Frame path="/caderno/erros">
       <Box
         id="nb-mistakes-title"
         title="Questões classificadas"
@@ -24,9 +34,10 @@ export function Errors() {
       >
         <Notice text={error} />
         {value === null && !error && <Pending label="Abrindo o caderno de erros…" />}
-        {marked.length > 0 && (
+        {marked.length > 0 && <Causes items={marked} cause={cause} choose={setCause} />}
+        {shown.length > 0 && (
           <div className="nb-rows">
-            {marked.map((item) => (
+            {shown.map((item) => (
               <Mistake key={item.questionId} attempt={item} page={task} />
             ))}
           </div>
@@ -34,7 +45,7 @@ export function Errors() {
         {value !== null && !marked.length && <Clean />}
       </Box>
       <Toast {...task.notice} />
-    </Layout>
+    </Frame>
   );
 }
 
@@ -57,11 +68,9 @@ function useLostFocus(length: number) {
 function Clean() {
   return (
     <section className="nb-empty" aria-labelledby="nb-errors-empty">
-      <Illustration
-        src="/art/sections/notebook-empty.png"
-        as="div"
-        className="nb-art"
-      />
+      <span className="nb-empty-mark" aria-hidden="true">
+        <Icon name="flag" size={24} />
+      </span>
       <h3 id="nb-errors-empty">Nenhuma questão classificada</h3>
       <p>Após errar uma questão, registre o motivo da resposta para retomá-la aqui.</p>
       <ButtonLink primary href="/questoes">

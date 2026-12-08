@@ -45,8 +45,8 @@ fn archive_catalog_only_contains_public_material() {
     for name in [
         "admin_users",
         "admin_sessions",
-        "vaults",
-        "vault_records",
+        "student_notebook",
+        "student_notebook_usage",
         "lessonEdits",
     ] {
         assert!(table(name).is_err());

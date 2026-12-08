@@ -4,6 +4,7 @@ mod access;
 mod contracts;
 mod curriculum;
 mod host;
+mod notebook;
 mod openapi;
 mod profile;
 mod recovery;
@@ -44,5 +45,19 @@ fn email_confirmation_changes_eligibility_once() {
 fn account_names_are_optional_private_and_unique() {
     let (fixture, site) = host::Fixture::restricted(false);
     profile::verify(&site);
+    fixture.finish();
+}
+
+#[test]
+fn notebooks_belong_to_signed_in_accounts_when_reading_needs_login() {
+    let (fixture, site) = host::Fixture::restricted(false);
+    notebook::verify(&site);
+    fixture.finish();
+}
+
+#[test]
+fn notebooks_belong_to_signed_in_accounts_when_reading_is_open() {
+    let (fixture, site) = host::Fixture::access("0");
+    notebook::verify(&site);
     fixture.finish();
 }

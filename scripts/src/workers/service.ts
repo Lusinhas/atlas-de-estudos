@@ -18,6 +18,15 @@ async function modules(path: string, wasm: boolean) {
   return entries;
 }
 
+function rooms(bindings: { name: string; class_name: string }[]) {
+  return Object.fromEntries(
+    bindings.map(({ name, class_name }) => [
+      name,
+      { className: class_name, useSQLite: true },
+    ]),
+  );
+}
+
 export async function worker(name: "backend" | "frontend") {
   const { folder, value } = await configFor(name);
   const file = join(folder, value.main);
@@ -33,6 +42,7 @@ export async function worker(name: "backend" | "frontend") {
     modulesRoot: dirname(file),
     bindings: { ATLAS_MONITORING: monitoring().flag },
     modules: await modules(file, name === "backend"),
+    durableObjects: rooms(value.durable_objects?.bindings ?? []),
   };
 
   return { folder, value, options };
