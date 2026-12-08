@@ -114,3 +114,15 @@ test("leva a ordenação ao fim da barra sem contá-la como filtro", () => {
     "Ordenar: <strong>Mais recentes</strong>",
   );
 });
+
+test("sem campo de busca, a barra traz só os filtros e preserva a busca da página", () => {
+  const html = render("?busca=funcao&area=matematica", {
+    search: false,
+    placeholder: undefined,
+    keep: ["busca"],
+  });
+
+  expect(html).not.toContain("filters-search");
+  expect(html).toContain('type="hidden" name="busca" value="funcao"');
+  expect(html).toContain("Área: <strong>Matemática</strong>");
+});
