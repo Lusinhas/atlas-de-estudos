@@ -1,6 +1,7 @@
 import { useId } from "react";
 import { Problem } from "~/features/editor/controls";
 import { Input } from "~/features/editor/fields";
+import { Mark } from "~/features/editor/marks";
 import {
   publication,
   type Row,
@@ -45,9 +46,7 @@ export function Status({ resource, baseline, fields }: StatusProps) {
       {tags.length > 0 && (
         <p className="editor-side-tags">
           {tags.map((tag) => (
-            <span key={tag.label} className={`tag ${tag.tone ?? ""}`}>
-              {tag.label}
-            </span>
+            <Mark key={tag.label} tag={tag} />
           ))}
         </p>
       )}

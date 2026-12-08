@@ -11,6 +11,7 @@ interface Viewer {
 interface Session {
   token?: string;
   role?: string;
+  username?: string;
 }
 
 const catalog: Section[] = [...collections, "instituicoes", "arquivos"];
@@ -47,7 +48,7 @@ export function editorMenu(viewer?: Viewer, data?: unknown): SettingsMenu | unde
 
   return {
     label: "Área editorial",
-    context: (delegated && viewer.name) || "Equipe editorial",
+    placeholder: "Buscar na área editorial",
     groups: [account, ...staffGroups(session)],
   };
 }

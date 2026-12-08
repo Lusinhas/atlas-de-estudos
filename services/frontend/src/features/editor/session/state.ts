@@ -32,7 +32,7 @@ export interface EditorState {
 
 export interface Tag {
   label: string;
-  tone?: "success" | "warning" | "danger";
+  state: "done" | "pending" | "danger";
 }
 
 export function managesStudents(state: EditorState) {
@@ -41,8 +41,8 @@ export function managesStudents(state: EditorState) {
 
 export function publication(item?: Row): Tag {
   return item?.publishedAt
-    ? { label: "Publicada", tone: "success" }
-    : { label: "Rascunho", tone: "warning" };
+    ? { label: "Publicada", state: "done" }
+    : { label: "Rascunho", state: "pending" };
 }
 
 export function transcription(item?: Row): Tag {
@@ -51,6 +51,6 @@ export function transcription(item?: Row): Tag {
     | undefined;
 
   return metadata?.transcription?.status === "verified"
-    ? { label: "Transcrição verificada", tone: "success" }
-    : { label: "Conferência pendente", tone: "warning" };
+    ? { label: "Transcrição verificada", state: "done" }
+    : { label: "Conferência pendente", state: "pending" };
 }

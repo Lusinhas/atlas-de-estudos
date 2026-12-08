@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Factor } from "~/features/identity/session";
-import { ContentSection } from "~/features/identity/settings";
+import { Availability, ContentSection } from "~/features/identity/settings";
 import { Enrollment, type Selection } from "~/features/identity/setup";
 import { Icon } from "~/ui/elements";
 
@@ -58,12 +58,8 @@ export function AccountFactors({ methods, onChange }: FactorsProps) {
 
 function State({ enabled }: { enabled: boolean }) {
   return (
-    <span
-      key={enabled ? "on" : "off"}
-      className="setting-value arrive"
-      data-tone={enabled ? "success" : undefined}
-    >
-      <Icon name={enabled ? "success" : "dot"} size={16} />
+    <span key={enabled ? "on" : "off"} className="setting-value arrive">
+      <Availability on={enabled} />
       {enabled ? "Ativada" : "Desativada"}
     </span>
   );

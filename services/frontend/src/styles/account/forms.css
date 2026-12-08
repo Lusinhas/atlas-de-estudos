@@ -52,6 +52,10 @@
   padding: var(--space-1) var(--pad-box) var(--space-5);
 }
 
+.settings-rows > .setting-form {
+  padding-top: var(--pad-box);
+}
+
 .setting-form:not(.field-grid) > * {
   max-width: 34rem;
 }

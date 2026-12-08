@@ -1,6 +1,6 @@
 import { expect } from "@playwright/test";
 import { enterTeam } from "~/features/entry/team/session";
-import { question } from "~/platform/fixtures";
+import { exam, question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
@@ -11,6 +11,9 @@ test("a resposta correta é marcada na própria alternativa e grava o mesmo gaba
 }) => {
   await enterTeam(page, site);
   await page.goto(`${site.origin}/admin/questoes/${question}`);
+  const booklet = page.getByRole("combobox", { name: "Prova vinculada" });
+  await expect(booklet).toHaveValue(/^Caderno de aferição/);
+  await expect(page.getByText(`Identificador: ${exam}`)).toBeVisible();
   const choices = page.getByRole("group", { name: "Alternativas" });
   const third = choices.getByRole("textbox", { name: "Alternativa C" });
 

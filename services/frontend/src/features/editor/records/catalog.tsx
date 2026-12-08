@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Count } from "~/features/editor/history/list";
-import { Pages, Search } from "~/features/editor/navigation";
+import { Blank } from "~/features/editor/marks";
+import { Pages, Search, type Section, sections } from "~/features/editor/navigation";
 import type { EditorState } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Records } from "./table";
@@ -46,7 +47,7 @@ export function Catalog({
             label={institution ? "Instituições" : "Registros editoriais"}
           />
         ) : (
-          <Nothing institution={institution} term={term} />
+          <Nothing section={state.section} term={term} />
         )}
         <Pages
           page={state.page ?? 1}
@@ -59,21 +60,18 @@ export function Catalog({
   );
 }
 
-function Nothing({ institution, term }: { institution: boolean; term: string }) {
+function Nothing({ section, term }: { section: string; term: string }) {
+  const icon = sections[section as Section]?.[1] ?? "list";
+  const title =
+    section === "instituicoes" && !term
+      ? "Nenhuma instituição cadastrada"
+      : "Nenhum registro encontrado";
+
   return (
-    <div className="editor-empty">
-      <p>
-        <strong>
-          {institution
-            ? "Nenhuma instituição cadastrada."
-            : "Nenhum registro encontrado."}
-        </strong>
-      </p>
-      <p>
-        {term
-          ? `Nada corresponde a “${term}”. Revise o termo ou limpe a busca.`
-          : "Cadastre o primeiro registro para começar esta coleção."}
-      </p>
-    </div>
+    <Blank icon={icon} title={title}>
+      {term
+        ? `Nada corresponde a “${term}”. Revise o termo ou limpe a busca.`
+        : "Cadastre o primeiro registro para começar esta coleção."}
+    </Blank>
   );
 }

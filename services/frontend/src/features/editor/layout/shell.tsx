@@ -21,7 +21,7 @@ export function Shell({ state, children }: ShellProps) {
   }, [head.title, name]);
 
   return (
-    <SettingsFrame wide={head.wide}>
+    <SettingsFrame wide>
       <SettingsHead
         title={head.title}
         description={head.description}

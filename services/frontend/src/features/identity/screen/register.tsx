@@ -1,9 +1,9 @@
-import { useState } from "react";
+import { type ReactNode, useState } from "react";
 import { Action, Credentials } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { type StudentSession, submit } from "~/features/identity/session";
 import { useSite } from "~/ui/brand";
-import { ButtonLink, Icon } from "~/ui/elements";
+import { ButtonLink } from "~/ui/elements";
 
 interface RegisterProps {
   state: StudentSession;
@@ -56,11 +56,10 @@ export function Register({ state, login, onRegistered }: RegisterProps) {
 function Closed({ login }: { login: string }) {
   return (
     <IdentityPanel title="Cadastro fechado" back={login}>
-      <p className="notice">
-        <Icon name="lock" size={16} />
+      <Outcome login={login}>
         Novas contas não estão sendo aceitas no momento. Quem já tem conta pode entrar
         normalmente.
-      </p>
+      </Outcome>
     </IdentityPanel>
   );
 }
@@ -68,15 +67,24 @@ function Closed({ login }: { login: string }) {
 function Received({ login }: { login: string }) {
   return (
     <IdentityPanel title="Cadastro recebido">
-      <p className="notice success" role="status">
-        <Icon name="success" size={16} />
+      <Outcome login={login} live>
         Solicitação recebida. Entre com seu e-mail e senha.
+      </Outcome>
+    </IdentityPanel>
+  );
+}
+
+function Outcome(props: { login: string; live?: boolean; children: ReactNode }) {
+  return (
+    <div className="identity-status">
+      <p className="identity-lead" role={props.live ? "status" : undefined}>
+        {props.children}
       </p>
       <div className="identity-actions">
-        <ButtonLink href={login} primary press>
+        <ButtonLink href={props.login} primary press>
           Entrar
         </ButtonLink>
       </div>
-    </IdentityPanel>
+    </div>
   );
 }

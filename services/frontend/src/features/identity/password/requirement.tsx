@@ -3,7 +3,7 @@ import { Icon } from "~/ui/elements";
 export const minimum = 15;
 const maximumBytes = 512;
 const encoding = new TextEncoder();
-const messages = {
+export const messages = {
   empty: "Use 15 caracteres ou mais.",
   short: "Use 15 caracteres ou mais.",
   long: "O limite é de 512 bytes.",
@@ -12,6 +12,13 @@ const messages = {
 const marks = { empty: "dot", short: "dot", long: "error", met: "success" };
 
 export type Length = keyof typeof messages;
+
+interface RequirementProps {
+  id: string;
+  state: Length;
+  shown: boolean;
+  spoken: string;
+}
 
 export function validate(field: HTMLInputElement) {
   const length = measure(field.value);
@@ -35,20 +42,23 @@ export function measure(value: string): Length {
   return [...trimmed].length < minimum ? "short" : "met";
 }
 
-export function Requirement({ id, state }: { id: string; state: Length }) {
+export function Requirement({ id, state, shown, spoken }: RequirementProps) {
   return (
-    <p
-      className="hint secret-rule"
-      data-state={state}
-      id={id}
-      aria-live="polite"
-      aria-atomic="true"
-    >
-      <Icon name={marks[state]} size={16} />
-      <span>
-        <strong>{messages[state]}</strong> Evite senhas comuns, sequências, repetições e
-        dados da conta.
+    <>
+      <div className="secret-reveal" data-shown={shown || undefined}>
+        <div>
+          <p className="hint secret-rule" data-state={state} id={id}>
+            <Icon name={marks[state]} size={16} />
+            <span>
+              <strong>{messages[state]}</strong> Evite senhas comuns, sequências,
+              repetições e dados da conta.
+            </span>
+          </p>
+        </div>
+      </div>
+      <span className="visually-hidden" aria-live="polite" aria-atomic="true">
+        {spoken}
       </span>
-    </p>
+    </>
   );
 }

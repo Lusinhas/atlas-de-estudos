@@ -2,6 +2,7 @@ import { useId, useState } from "react";
 import { request, useAction } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon, Toast, usePress } from "~/ui/elements";
+import { SettingRow } from "~/ui/settings";
 
 interface Part {
   url: string;
@@ -10,6 +11,7 @@ interface Part {
 }
 
 const records = (count: number) => `${count} ${count === 1 ? "registro" : "registros"}`;
+const order = "Lista os volumes na ordem em que a outra instalação deve importá-los.";
 
 export function Exports({ token }: { token: string }) {
   const [parts, setParts] = useState<Part[]>([]);
@@ -35,11 +37,12 @@ export function Exports({ token }: { token: string }) {
 
   return (
     <ContentSection
+      rows
       title="Exportar acervo"
       anchor="exportar"
       description="Prepare os volumes numerados e baixe-os na ordem indicada para restaurar o acervo em outra instalação."
     >
-      <div className="row-actions">
+      <SettingRow id="exportar-plano" title="Plano de exportação" description={order}>
         <button
           ref={control}
           type="button"
@@ -56,12 +59,10 @@ export function Exports({ token }: { token: string }) {
             <span data-hidden={action.pending || undefined}>
               {expanded ? "Ocultar volumes" : "Preparar exportação"}
             </span>
-            <span data-hidden={action.pending ? undefined : ""}>
-              Consultando volumes…
-            </span>
+            <span data-hidden={action.pending ? undefined : ""}>Preparando…</span>
           </span>
         </button>
-      </div>
+      </SettingRow>
       <div
         className="editor-transfer-results"
         id={panel}

@@ -1,3 +1,4 @@
+import { Mark } from "~/features/editor/marks";
 import type { Row } from "~/features/editor/session/state";
 import { Icon } from "~/ui/elements";
 import { type Column, columns, type Jump, rowActions, type Value } from "./columns";
@@ -100,15 +101,18 @@ function Cell({ value }: { value: Value }) {
 
   if ("href" in value) {
     return (
-      <a className="editor-jump" href={value.href} aria-label={value.label}>
+      <a
+        className="button small quiet editor-jump"
+        href={value.href}
+        aria-label={value.label}
+      >
         {value.text}
+        <Icon name="arrow" size={16} />
       </a>
     );
   }
 
-  return (
-    <span className={value.tone ? `tag ${value.tone}` : "tag"}>{value.label}</span>
-  );
+  return <Mark tag={value} />;
 }
 
 function Action({ action }: { action: Jump }) {

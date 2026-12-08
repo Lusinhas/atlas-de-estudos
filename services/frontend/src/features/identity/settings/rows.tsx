@@ -72,3 +72,13 @@ export function ExpandSetting({
     </details>
   );
 }
+
+export function Availability({ on }: { on: boolean }) {
+  return on ? (
+    <span className="quiet-check" aria-hidden="true">
+      <Icon name="check" size={16} />
+    </span>
+  ) : (
+    <Icon name="dot" size={16} />
+  );
+}

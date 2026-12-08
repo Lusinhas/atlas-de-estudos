@@ -1,10 +1,14 @@
 import { type FormEvent, useRef, useState } from "react";
 import { Progress } from "~/features/editor/controls";
+import { DropZone } from "~/features/editor/drop";
 import { useAction } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon, Toast, usePress } from "~/ui/elements";
+import { SettingsFooter } from "~/ui/settings";
 import { emptyReceipt, merge, type Receipt, Summary } from "./receipt";
 import { ImportBatch, sendVolume } from "./upload";
+
+const order = "Os volumes são enviados um de cada vez, na ordem escolhida.";
 
 export function Imports({ token }: { token: string }) {
   const [files, setFiles] = useState<File[]>([]);
@@ -52,12 +56,22 @@ export function Imports({ token }: { token: string }) {
 
   return (
     <ContentSection
+      rows
       title="Importar pacote"
       description="Selecione um pacote, um ZIP de volumes ou as partes numeradas, na ordem do plano de exportação."
     >
       <form className="setting-form editor-import" method="post" onSubmit={submit}>
-        <Picker files={files} pending={action.pending} choose={choose} />
-        <div className="row-actions">
+        <DropZone files={files} pending={action.pending} choose={choose} />
+        {began && (
+          <Progress
+            value={completed}
+            total={total}
+            label="Volumes importados"
+            summary={`${completed} de ${total} volumes importados.`}
+          />
+        )}
+        {done && <Summary receipt={receipt} />}
+        <SettingsFooter note={order}>
           <button
             ref={control}
             className="button primary"
@@ -72,52 +86,9 @@ export function Imports({ token }: { token: string }) {
               {began && !done ? "Continuar importação" : "Importar acervo"}
             </span>
           </button>
-        </div>
-        {began && (
-          <Progress
-            value={completed}
-            total={total}
-            label="Volumes importados"
-            summary={`${completed} de ${total} volumes importados.`}
-          />
-        )}
-        {done && <Summary receipt={receipt} />}
+        </SettingsFooter>
         <Toast {...action.notice} />
       </form>
     </ContentSection>
-  );
-}
-
-interface PickerProps {
-  files: File[];
-  pending: boolean;
-  choose: (list: FileList | null) => void;
-}
-
-function Picker({ files, pending, choose }: PickerProps) {
-  const names = files.map((file) => file.name).join(", ");
-
-  return (
-    <label className="editor-drop" data-filled={names ? "" : undefined}>
-      <Icon name="upload" size={24} />
-      <span className="editor-drop-copy">
-        <strong>Arquivo do acervo</strong>
-        <small>
-          {names || "TAR.GZ, TGZ ou ZIP. Arraste até aqui ou escolha no aparelho."}
-        </small>
-      </span>
-      <span className="button small" aria-hidden="true">
-        Escolher arquivos
-      </span>
-      <input
-        type="file"
-        name="file"
-        accept=".gz,.tgz,.zip"
-        multiple
-        required
-        disabled={pending}
-        onChange={(event) => choose(event.target.files)}
-      />
-    </label>
   );
 }

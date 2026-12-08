@@ -101,7 +101,7 @@ test("o acesso da equipe abre na mesma janela e leva à área editorial", async 
   await expect(page).toHaveURL(`${site.origin}/?acesso=equipe`);
   await dialog.getByLabel("Usuário").fill(editor);
   await dialog.getByLabel("Senha", { exact: true }).fill(site.password);
-  await dialog.getByRole("button", { name: "Entrar na administração" }).click();
+  await dialog.getByRole("button", { name: "Entrar na área editorial" }).click();
   await expect(page).toHaveURL(`${site.origin}/admin`);
 });
 

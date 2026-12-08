@@ -36,12 +36,24 @@
   overflow-wrap: anywhere;
 }
 
-.setting-value[data-tone="success"] {
-  color: var(--success);
-}
-
 .setting-value > .icon {
   flex: none;
+  color: var(--text-faint);
+}
+
+.quiet-check {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--choice);
+  color: var(--text-soft);
+}
+
+.quiet-check > .icon {
+  scale: 0.75;
 }
 
 .setting-group {

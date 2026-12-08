@@ -62,9 +62,18 @@ test("o cadastro reenvia a confirmação da própria conta e permite entrar apó
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(`${site.origin}/?conta=verificar`);
     await expect(step).toHaveCSS("animation-name", "none");
-    await expect(
-      page.getByRole("main").getByRole("link", { name: "Voltar para o login" }),
-    ).toHaveAttribute("href", "/?conta=entrar");
+    const card = page.getByRole("main");
+    await expect(card.locator("a.identity-back")).toHaveAttribute(
+      "href",
+      "/?conta=entrar",
+    );
+    const guide = card.getByRole("region", { name: "Como confirmar" });
+    await expect(guide.getByRole("listitem")).toHaveCount(3);
+    const login = card
+      .locator(".identity-actions")
+      .getByRole("link", { name: "Voltar para o login" });
+    await expect(login).toHaveAttribute("href", "/?conta=entrar");
+    await expect(login).toHaveClass(/\bprimary\b/);
     const verify = page.getByRole("button", { name: "Verificar e-mail" });
     await expect(verify).toHaveCount(0);
     await expect(page.getByRole("button", { name: /reenviar/i })).toHaveCount(0);

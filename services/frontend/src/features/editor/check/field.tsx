@@ -18,7 +18,7 @@ export function CheckField({ value, problem }: Props) {
       className="field wide editor-check"
       aria-describedby={problem ? `${id}-hint ${id}-problem` : `${id}-hint`}
     >
-      <legend>Pergunta rápida</legend>
+      <legend className="visually-hidden">Pergunta rápida</legend>
       <p className="hint" id={`${id}-hint`}>
         Opcional. Aparece ao fim da teoria e não conta na verificação. Deixe tudo em
         branco para não usar.

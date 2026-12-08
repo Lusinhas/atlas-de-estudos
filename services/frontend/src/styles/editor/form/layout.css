@@ -8,8 +8,16 @@
 .editor-form-main {
   display: grid;
   align-content: start;
-  gap: var(--space-8);
+  gap: var(--gap-box);
   min-width: 0;
+}
+
+.editor-form-main > .settings-section + .settings-section {
+  margin-top: 0;
+}
+
+.settings-rows > .editor-fields {
+  padding: var(--pad-box);
 }
 
 .editor-form-side {

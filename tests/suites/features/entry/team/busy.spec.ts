@@ -13,7 +13,7 @@ test("o botão em espera troca o rótulo sem mudar de largura e mostra a linha d
   await page.goto(`${site.origin}/admin`);
   await page.getByLabel("Usuário", { exact: true }).fill(editor);
   await page.getByLabel("Senha", { exact: true }).fill(crypto.randomUUID());
-  const submit = page.getByRole("button", { name: "Entrar na administração" });
+  const submit = page.getByRole("button", { name: "Entrar na área editorial" });
   const width = await submit.evaluate((node) => node.getBoundingClientRect().width);
   const attempts = await holdLogin(page);
 

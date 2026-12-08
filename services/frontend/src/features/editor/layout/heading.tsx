@@ -14,21 +14,12 @@ export interface Heading {
   description?: string;
   trail?: CrumbStep[];
   area?: string;
-  wide: boolean;
 }
 
 const home: CrumbStep = { label: "Área editorial", href: "/admin" };
-const narrow = new Set<string>([
-  "politicas",
-  "secoes",
-  "identidade",
-  "conta",
-  "transferir",
-]);
 const overview: Heading = {
   title: "Visão geral",
   description: "Acompanhe o acervo e comece uma tarefa editorial.",
-  wide: true,
 };
 
 export function heading(state: EditorState): Heading {
@@ -42,13 +33,13 @@ export function heading(state: EditorState): Heading {
   const area = areas[key];
 
   if (!state.id) {
-    return { title, description: summary, area, wide: !narrow.has(key) };
+    return { title, description: summary, area };
   }
 
   const record = recordTitle(state, key);
   const collection = { label: title, href: `/admin/${key}` };
 
-  return { title: record, trail: trail(state, collection, record), area, wide: true };
+  return { title: record, trail: trail(state, collection, record), area };
 }
 
 export function creates(state: EditorState) {

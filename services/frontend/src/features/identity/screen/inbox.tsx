@@ -2,10 +2,19 @@ import { Action } from "~/features/identity/controls";
 import { IdentityPanel } from "~/features/identity/layout/status";
 import { submit } from "~/features/identity/session";
 import { useSite } from "~/ui/brand";
-import { Icon } from "~/ui/elements";
+import { ButtonLink, Icon } from "~/ui/elements";
+
+interface InstructionsProps {
+  login: string;
+  required: boolean;
+}
 
 const resent =
   "Se o endereço ainda precisar de confirmação, você receberá outra mensagem.";
+const pending =
+  "Para concluir o cadastro, confirme o endereço pelo link que enviamos ao seu e-mail.";
+const optional =
+  "não pede confirmação de e-mail. Entre com o seu e-mail e a sua senha.";
 
 export function Inbox({ login, recipient }: { login: string; recipient?: string }) {
   const { shortName } = useSite();
@@ -51,4 +60,38 @@ function Resend({ recipient }: { recipient: string }) {
       }}
     />
   );
+}
+
+export function Instructions({ login, required }: InstructionsProps) {
+  const { shortName } = useSite();
+  const lead = required ? pending : `O ${shortName} ${optional}`;
+
+  return (
+    <div className="identity-status">
+      <p className="identity-lead">{lead}</p>
+      {required && (
+        <section className="identity-next" aria-labelledby="verificacao-passos">
+          <h2 id="verificacao-passos">Como confirmar</h2>
+          <ol>
+            {steps(shortName).map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ol>
+        </section>
+      )}
+      <div className="identity-actions">
+        <ButtonLink href={login} primary press>
+          Voltar para o login
+        </ButtonLink>
+      </div>
+    </div>
+  );
+}
+
+function steps(name: string) {
+  return [
+    `Abra a mensagem “${name}: confirme seu e-mail”, enviada no cadastro.`,
+    "Siga o link da mensagem. Ele vale por 30 minutos.",
+    "Não encontrou a mensagem? Confira as pastas de spam e de promoções.",
+  ];
 }

@@ -61,6 +61,7 @@ export function Hints({ state }: { state: EditorState }) {
     >
       <div className="editor-form-main">
         <ContentSection
+          rows
           title="Pistas da questão"
           description={help}
           headingId="hint-heading"

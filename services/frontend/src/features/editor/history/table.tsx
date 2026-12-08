@@ -1,5 +1,5 @@
 import type { Row } from "~/features/editor/session/state";
-import { formatDate, moment, resources, subject, tones, verbs } from "./terms";
+import { formatDate, moment, resources, subject, verbs } from "./terms";
 
 export function Changes({ items, label }: { items: Row[]; label: string }) {
   return (
@@ -33,8 +33,8 @@ function Change({ item }: { item: Row }) {
 
   return (
     <tr data-invert="">
-      <td data-label="Ação">
-        <span className={`tag ${tones[action] ?? ""}`}>{verbs[action] ?? action}</span>
+      <td data-label="Ação" className="editor-verb">
+        {verbs[action] ?? action}
       </td>
       <td data-label="Recurso">{resources[type] ?? type}</td>
       <td data-label="Identificador">

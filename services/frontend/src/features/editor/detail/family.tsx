@@ -1,4 +1,5 @@
 import type { Api } from "~/application/routing";
+import { Blank } from "~/features/editor/marks";
 import { read } from "~/features/editor/session/request";
 import type { Row } from "~/features/editor/session/state";
 import { ContentSection } from "~/features/identity/settings";
@@ -9,7 +10,9 @@ interface Kin {
   field: string;
   key: string;
   anchor: string;
+  icon: string;
   title: string;
+  none: string;
   create: string;
   empty: string;
   path: string;
@@ -23,7 +26,9 @@ const kin: Record<string, Kin> = {
     field: "area",
     key: "slug",
     anchor: "disciplinas",
+    icon: "book",
     title: "Disciplinas desta categoria",
+    none: "Nenhuma disciplina ainda",
     create: "Nova disciplina nesta categoria",
     empty: "Nenhuma disciplina usa esta categoria ainda.",
     path: "/admin/disciplinas",
@@ -35,7 +40,9 @@ const kin: Record<string, Kin> = {
     field: "courseId",
     key: "id",
     anchor: "etapas",
+    icon: "track",
     title: "Etapas desta disciplina",
+    none: "Nenhuma etapa ainda",
     create: "Nova etapa nesta disciplina",
     empty: "Esta disciplina ainda não tem etapas.",
     path: "/admin/etapas",
@@ -95,7 +102,9 @@ export function Family({
           ))}
         </ul>
       ) : (
-        <p className="editor-empty">{relation.empty}</p>
+        <Blank icon={relation.icon} title={relation.none}>
+          {relation.empty}
+        </Blank>
       )}
     </ContentSection>
   );

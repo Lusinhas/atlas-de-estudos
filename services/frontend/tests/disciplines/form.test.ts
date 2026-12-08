@@ -78,7 +78,10 @@ test("a etapa escolhe a disciplina e a aula mostra a disciplina de cada etapa", 
   );
   expect(course).toContain('<option value="d1">Química</option>');
   expect(lesson).toContain(">Etapa vinculada</label>");
-  expect(lesson).toContain('<option value="m1">Misturas · Química</option>');
+  expect(lesson).toContain('value="Misturas · Química"/>');
+  expect(lesson).toContain('<input type="hidden" name="moduleId" value="m1"/>');
+  expect(lesson).toContain('<option value="Misturas · Química" label="m1"></option>');
+  expect(lesson).toContain("Identificador: m1");
 });
 
 test("o identificador da categoria fica somente para leitura depois da criação", () => {
@@ -197,7 +200,11 @@ test("as listagens mostram contagens, categoria e disciplina", () => {
     ["Ícone", "Frasco de laboratório"],
     [
       "Disciplinas",
-      { text: "2", href: "/admin/x#disciplinas", label: "Ver disciplinas de Natureza" },
+      {
+        text: "2 disciplinas",
+        href: "/admin/x#disciplinas",
+        label: "Ver 2 disciplinas de Natureza",
+      },
     ],
     ["Assuntos", ""],
   ]);
@@ -206,7 +213,10 @@ test("as listagens mostram contagens, categoria e disciplina", () => {
   ).toEqual([
     ["Categoria", "Natureza"],
     ["Ícone", "Sem ícone"],
-    ["Etapas", { text: "1", href: "/admin/x#etapas", label: "Ver etapas de Química" }],
+    [
+      "Etapas",
+      { text: "1 etapa", href: "/admin/x#etapas", label: "Ver 1 etapa de Química" },
+    ],
   ]);
   expect(cells("etapas", { courseTitle: "Química", lessonCount: 0 })).toEqual([
     ["Disciplina", "Química"],

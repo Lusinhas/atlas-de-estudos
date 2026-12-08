@@ -5,7 +5,6 @@ import {
   type Tag,
   transcription,
 } from "~/features/editor/session/state";
-import { kinds } from "~/features/study/course";
 import { institution, text } from "./display";
 
 export interface Jump {
@@ -28,7 +27,22 @@ const questionKinds: Record<string, string> = {
   somatorio: "Somatório",
 };
 
+const lessonKinds: Record<string, string> = {
+  base: "Aula",
+  unit: "Guia de unidade",
+  sub: "Aprofundamento da unidade",
+  advanced: "Aprofundamento",
+  extension: "Extensão",
+  exam: "Problemas de prova",
+  strategy: "Estratégia de prova",
+};
+
 const plain = (key: string) => (item: Row) => text(item[key]);
+
+const units = {
+  disciplinas: ["courseCount", "disciplina", "disciplinas"],
+  etapas: ["moduleCount", "etapa", "etapas"],
+} as const;
 
 const titles: Record<string, string> = {
   categorias: "Categoria",
@@ -45,13 +59,13 @@ const titles: Record<string, string> = {
 const sheets: Record<string, Column[]> = {
   categorias: [
     { label: "Ícone", value: (item) => iconSummary(item) },
-    { label: "Disciplinas", numeric: true, value: children("disciplinas") },
+    { label: "Disciplinas", value: children("disciplinas") },
     { label: "Assuntos", numeric: true, value: plain("subjectCount") },
   ],
   disciplinas: [
     { label: "Categoria", value: (item) => text(item.areaName || item.area) },
     { label: "Ícone", value: (item) => iconSummary(item) },
-    { label: "Etapas", numeric: true, value: children("etapas") },
+    { label: "Etapas", value: children("etapas") },
   ],
   etapas: [
     { label: "Disciplina", value: plain("courseTitle") },
@@ -60,12 +74,12 @@ const sheets: Record<string, Column[]> = {
   aulas: [
     { label: "Disciplina", value: plain("courseTitle") },
     { label: "Etapa", value: plain("moduleTitle") },
-    { label: "Formato", value: (item) => kinds[text(item.kind)] },
+    { label: "Formato", value: (item) => label(lessonKinds, item.kind) },
     { label: "Situação", value: (item) => publication(item) },
   ],
   questoes: [
     { label: "Prova", value: source },
-    { label: "Formato", value: (item) => questionKinds[text(item.kind)] },
+    { label: "Formato", value: (item) => label(questionKinds, item.kind) },
     { label: "Conferência", value: (item) => transcription(item) },
   ],
   redacoes: [
@@ -113,17 +127,24 @@ export function rowActions(section: string, item: Row): Jump[] {
   return [];
 }
 
-function children(kind: "disciplinas" | "etapas") {
-  const field = kind === "disciplinas" ? "courseCount" : "moduleCount";
+function children(kind: keyof typeof units) {
+  const [field, single, plural] = units[kind];
 
   return (item: Row, href: string): Value => {
     const total = text(item[field]);
     const name = text(item.name || item.title);
+    const count = `${total} ${total === "1" ? single : plural}`;
 
     return total
-      ? { text: total, href: `${href}#${kind}`, label: `Ver ${kind} de ${name}` }
+      ? { text: count, href: `${href}#${kind}`, label: `Ver ${count} de ${name}` }
       : undefined;
   };
+}
+
+function label(names: Record<string, string>, kind: unknown) {
+  const key = text(kind);
+
+  return Object.hasOwn(names, key) ? names[key] : undefined;
 }
 
 function source(item: Row) {

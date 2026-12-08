@@ -32,7 +32,7 @@ function StaffForm({ done }: { done: () => void }) {
   return (
     <>
       <Action
-        label="Entrar na administração"
+        label="Entrar na área editorial"
         perform={signIn}
         className="identity-form"
       >

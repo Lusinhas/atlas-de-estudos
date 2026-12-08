@@ -64,7 +64,6 @@ html:has(.access-dialog[open]) {
     --dialog-closed: inset(100% 0 0);
     inset: auto 0 0;
     width: 100%;
-    min-height: min(36rem, calc(100dvh - var(--space-8)));
     max-height: calc(100dvh - var(--space-8));
     margin: 0;
     border-width: 1px 0 0;

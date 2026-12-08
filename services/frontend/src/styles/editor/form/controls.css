@@ -34,15 +34,15 @@
   box-shadow: none;
 }
 
-.editor-check {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  min-height: var(--control-height);
-  color: var(--text);
-  font-size: var(--size-ui);
-  cursor: pointer;
+.editor-form input[type="number"] {
+  font-variant-numeric: tabular-nums;
+  appearance: textfield;
+}
+
+.editor-form input[type="number"]::-webkit-inner-spin-button,
+.editor-form input[type="number"]::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
 }
 
 .field-problem {

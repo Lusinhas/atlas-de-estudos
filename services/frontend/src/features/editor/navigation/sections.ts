@@ -71,7 +71,7 @@ export const sections = {
   conta: [
     "Conta editorial",
     "key",
-    "Altere a senha usada para entrar na administração ou encerre a sessão.",
+    "Altere a senha usada para entrar na área editorial ou encerre a sessão.",
   ],
 } as const;
 

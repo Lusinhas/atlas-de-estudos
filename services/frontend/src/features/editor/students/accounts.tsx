@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Role } from "~/features/editor/controls";
+import { Mark } from "~/features/editor/marks";
 import { request } from "~/features/editor/session/request";
 import { Action, Dialog, Email, Secret } from "~/features/identity/controls";
 import { roles } from "~/features/identity/session";
@@ -34,7 +35,6 @@ export function NewAccount({ token }: { token: string }) {
 }
 
 export function AccountRow({ student, token }: { student: Student; token: string }) {
-  const [status, tone] = situation(student);
   const [open, setOpen] = useState(false);
 
   return (
@@ -44,7 +44,7 @@ export function AccountRow({ student, token }: { student: Student; token: string
       </th>
       <td data-label="Cargo">{roles[student.role]}</td>
       <td data-label="Situação">
-        <span className={`tag ${tone}`}>{status}</span>
+        <Mark tag={situation(student)} />
       </td>
       <td className="editor-record-actions">
         <button type="button" className="button small" onClick={() => setOpen(true)}>
