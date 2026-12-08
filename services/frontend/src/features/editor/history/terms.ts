@@ -37,6 +37,7 @@ export const resources: Record<string, string> = {
   student_users: "Conta",
   student_settings: "Configurações",
   site_sections: "Seção do site",
+  site_identity: "Identidade do site",
   archive: "Acervo",
 };
 

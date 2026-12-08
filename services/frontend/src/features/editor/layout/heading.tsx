@@ -18,7 +18,13 @@ export interface Heading {
 }
 
 const home: CrumbStep = { label: "Área editorial", href: "/admin" };
-const narrow = new Set<string>(["politicas", "secoes", "conta", "transferir"]);
+const narrow = new Set<string>([
+  "politicas",
+  "secoes",
+  "identidade",
+  "conta",
+  "transferir",
+]);
 const overview: Heading = {
   title: "Visão geral",
   description: "Acompanhe o acervo e comece uma tarefa editorial.",

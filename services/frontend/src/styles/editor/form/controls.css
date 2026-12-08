@@ -1,5 +1,8 @@
 .editor-form input[type="file"],
-.setting-form input[type="file"] {
+.setting-form input[type="file"],
+.brand-form input[type="file"] {
+  min-width: 0;
+  max-width: 100%;
   min-height: var(--control-height);
   padding: var(--space-1);
   border: 1px solid var(--control-line);
@@ -10,7 +13,8 @@
 }
 
 .editor-form input[type="file"]::file-selector-button,
-.setting-form input[type="file"]::file-selector-button {
+.setting-form input[type="file"]::file-selector-button,
+.brand-form input[type="file"]::file-selector-button {
   min-height: calc(var(--control-height) - 0.625rem);
   margin-right: var(--space-3);
   padding: 0 var(--space-3);
@@ -24,7 +28,8 @@
 }
 
 .editor-form input[type="file"]::file-selector-button:hover,
-.setting-form input[type="file"]::file-selector-button:hover {
+.setting-form input[type="file"]::file-selector-button:hover,
+.brand-form input[type="file"]::file-selector-button:hover {
   background: var(--overlay);
 }
 

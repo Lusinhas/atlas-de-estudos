@@ -1,6 +1,7 @@
 import type { Directory, Settings } from "~/features/editor/students/model";
 import type { SiteSection } from "~/features/editor/visibility/model";
 import type { StudentRole } from "~/features/identity/session/model";
+import type { Site } from "~/ui/brand";
 
 export type Row = Record<string, unknown>;
 
@@ -9,6 +10,7 @@ export interface EditorState {
   students?: Directory;
   settings?: Settings;
   sections?: SiteSection[];
+  identity?: Site;
   counts?: Record<string, number | null>;
   recent?: Row[];
   family?: Row[];
