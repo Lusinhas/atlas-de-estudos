@@ -39,9 +39,9 @@ test("limpar filtros pelo teclado leva o foco ao campo de busca de cada catálog
   }
 });
 
-test("no celular, a busca e o botão Filtros dividem uma linha e abrem a folha", async ({
-  page,
-}) => {
+test("no celular, a busca e o botão Filtros dividem uma linha e abrem a folha", {
+  tag: "@celular",
+}, async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
 
   for (const path of ["/questoes", "/provas", "/redacoes"]) {

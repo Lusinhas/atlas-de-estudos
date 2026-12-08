@@ -65,10 +65,9 @@ async function token(page: Page, name: string) {
   }, name);
 }
 
-test("os alvos do seletor têm 44 px e a grade se ajusta a 320 px", async ({
-  page,
-  site,
-}) => {
+test("os alvos do seletor têm 44 px e a grade se ajusta a 320 px", {
+  tag: "@celular",
+}, async ({ page, site }) => {
   await enter(page, site);
   await page.setViewportSize({ width: 320, height: 720 });
   await open(page, site, "/admin/disciplinas/novo");
