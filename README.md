@@ -2,7 +2,7 @@
   <a href="https://atlas.lucinhas.workers.dev/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/images/dark.webp">
-      <img src="docs/images/light.webp" width="100%" alt="Atlas de Estudos">
+      <img src="docs/images/light.webp" width="100%" alt="Página inicial do Atlas de Estudos">
     </picture>
   </a>
 </p>
@@ -20,7 +20,7 @@ make setup
 make dev
 ```
 
-Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend baixa as fontes e as ilustrações. O catálogo de estudos começa vazio. Em outro terminal, execute `make admin` para criar o primeiro administrador. Entre na página inicial com `admin@atlas.test` e a senha exibida. A mesma sessão abre o painel para cadastrar materiais, importar um acervo e gerenciar contas.
+Abra **[o Atlas local](http://127.0.0.1:8787)**. No primeiro build, o frontend baixa as fontes. O catálogo de estudos começa vazio. Em outro terminal, execute `make admin` para criar o primeiro administrador. Entre na página inicial com `admin@atlas.test` e a senha exibida. A mesma sessão abre o painel para cadastrar materiais, importar um acervo e gerenciar contas.
 
 ## Documentação
 
@@ -50,10 +50,9 @@ Se esta é sua primeira instalação, comece pelo guia local. Quando já consegu
 
 ## Licença
 
-O código é distribuído sob a licença MIT. As fontes e ilustrações têm licenças próprias. A ilustração da capa foi criada por Stickers no Flaticon.
+O código e as ilustrações em traço técnico são distribuídos sob a licença MIT. As fontes e os ícones têm licenças próprias. A capa mostra a página inicial do Atlas.
 
 - [Créditos e condições de redistribuição do Atlas](docs/guides/licenses.md)
 - [Licença do código](LICENSE)
-- [Obra da capa no Flaticon](https://www.flaticon.com/free-sticker/student_4860827)
-- [Créditos das ilustrações](https://atlas.lucinhas.workers.dev/art/credits.txt)
+- [Licenças incorporadas ao site](https://atlas.lucinhas.workers.dev/licenses.txt)
 - [Licença das fontes](https://openfontlicense.org/open-font-license-official-text/)
