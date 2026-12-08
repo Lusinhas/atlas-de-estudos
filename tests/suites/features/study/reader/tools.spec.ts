@@ -41,16 +41,16 @@ test("o leitor mantém a resolução, os atalhos do sumário e as anotações lo
     "aria-current",
     "page",
   );
-  const trigger = page.getByRole("button", { name: "Sumário" });
+  const trigger = page.locator(".st-fold > summary");
   if (hasTouch) {
-    await usePopover(page, trigger);
+    await useFold(page, trigger);
   } else {
     await useOutline(page, trigger);
   }
 
   await page.goto(`${site.origin}${routes.leitura}`);
   await expect(page.getByText("Um centímetro representa dez metros.")).toBeVisible();
-  await expect(trigger).toHaveCount(0);
+  await expect(page.locator(".st-fold")).toHaveCount(0);
   const notes = page.getByRole("region", { name: "Minhas anotações" });
   const draft = notes.getByRole("textbox", { name: "Anotação sobre a aula" });
   await draft.fill("Rever a razão entre centímetros e metros.");
@@ -101,23 +101,15 @@ async function useOutline(page: Page, trigger: Locator) {
   await expect(outline).toBeVisible();
 }
 
-async function usePopover(page: Page, trigger: Locator) {
-  const contents = page.getByRole("navigation", { name: "Sumário da estratégia" });
+async function useFold(page: Page, trigger: Locator) {
+  const contents = page.getByRole("navigation", { name: "Nesta estratégia" });
 
-  await trigger.focus();
-  await page.keyboard.press("Enter");
-  await expect(contents).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(contents).not.toBeVisible();
-  await expect(trigger).toBeFocused();
+  await expect(trigger).toBeVisible();
+  await expect(trigger).toContainText("0 de 2 seções");
   await trigger.tap();
   await expect(contents).toBeVisible();
-  await contents.evaluate(async (menu) => {
-    await Promise.all(menu.getAnimations().map((animation) => animation.finished));
-  });
   const first = contents.getByRole("link").first();
   const anchor = await first.getAttribute("href");
   await first.tap();
   await expect(page).toHaveURL(new RegExp(`${anchor}$`));
-  await expect(contents).not.toBeVisible();
 }

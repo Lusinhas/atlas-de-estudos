@@ -15,8 +15,8 @@ const example: Example = {
 };
 
 const line =
-  '<p>Baseado em <span class="st-origin-exam">BL 2026</span> ' +
-  '<span class="st-origin-dot" aria-hidden="true">·</span> <span>Questão 1</span></p>';
+  '<p class="meta"><span>Baseado em <b class="st-origin-exam">BL 2026</b></span> ' +
+  "<span>Questão 1</span></p>";
 
 test("a questão do banco abre a questão original na mesma aba", () => {
   const html = origin({ questionId: "razao" });

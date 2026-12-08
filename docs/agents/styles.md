@@ -393,10 +393,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/contents/](../../services/frontend/src/styles/study/contents/)
 
-- [index.ts](../../services/frontend/src/styles/study/contents/index.ts) — Carrega o menu do sumário, a lista numerada e a regra que troca o sumário lateral pelo menu.
-- [entries.css](../../services/frontend/src/styles/study/contents/entries.css) — Alinha a lista do sumário em duas colunas com números tabulares na fonte da interface, recua as subseções sem número, realça a seção em leitura com o fundo da navegação e amplia os alvos no celular.
-- [menu.css](../../services/frontend/src/styles/study/contents/menu.css) — Abre o sumário em um popover ancorado ao botão, com entrada curta e posição alternativa quando falta espaço.
-- [outline.css](../../services/frontend/src/styles/study/contents/outline.css) — Esconde a caixa do sumário da coluna lateral abaixo de 961 px, onde o botão **Sumário** do cabeçalho a substitui.
+- [index.ts](../../services/frontend/src/styles/study/contents/index.ts) — Carrega a lista do sumário, o painel recolhível do celular e a regra que troca um pelo outro.
+- [entries.css](../../services/frontend/src/styles/study/contents/entries.css) — Alinha a lista do sumário com a marca de lida ou em leitura, o número tabular, o título e o tempo, recua as subseções, destaca a seção em leitura em cinza suave, separa as partes seguintes e amplia os alvos no celular.
+- [outline.css](../../services/frontend/src/styles/study/contents/outline.css) — Mostra a caixa do sumário na coluna lateral a partir de 961 px e o painel recolhível abaixo disso.
+- [fold.css](../../services/frontend/src/styles/study/contents/fold.css) — Desenha o painel recolhível **Sumário** do celular com o ícone, o progresso das seções e a seta que gira ao abrir.
 
 ### [study/course/](../../services/frontend/src/styles/study/course/)
 

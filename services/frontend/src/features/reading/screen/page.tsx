@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { NumberContext, numbering } from "~/features/reading/boxes";
-import { entries } from "~/features/reading/contents";
+import { entries, sectionMinutes } from "~/features/reading/contents";
 import { useTextSize } from "~/features/reading/layout";
 import { modesFor } from "~/features/reading/modes";
 import { useProgress } from "~/features/reading/progress";
@@ -9,7 +9,9 @@ import { lessonLink, lessonTrail } from "~/features/study/routing";
 import { GroupInlineMath } from "~/ui/content/prose";
 import { Crumb } from "~/ui/page";
 import { useReaderMode } from "./mode";
-import { Head, Pages, Rail } from "./parts";
+import { exampleCount, Head, Pages, Rail } from "./parts";
+
+const none: ReadonlyMap<string, number> = new Map();
 
 export function Reader({ url, data }: { url: URL; data: Reading }) {
   const path = lessonLink(data.lesson);
@@ -18,8 +20,21 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
   const progress = useProgress(data.lesson, path);
   const links = useMemo(() => entries(data, mode), [data, mode]);
   const numbers = useMemo(() => numbering(links), [links]);
+  const examples = useMemo(() => exampleCount(data), [data]);
+  const minutes = useMemo(() => sectionMinutes(data), [data]);
   const strategy = data.lesson.course?.slug === "estrategias-de-prova";
-  const view = { data, path, mode, modes, change, progress, strategy, links };
+  const view = {
+    data,
+    path,
+    mode,
+    modes,
+    change,
+    progress,
+    strategy,
+    links,
+    examples,
+    minutes: mode === "teoria" ? minutes : none,
+  };
   const [size, resize] = useTextSize();
   const trail = [...lessonTrail(data.lesson), { label: data.lesson.title }];
 

@@ -179,7 +179,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [citation.test.ts](../../services/frontend/tests/study/reader/citation.test.ts) — Confere a linha de origem do exemplo com **Ver questão original** na mesma aba, **Ver prova original** em nova aba com aviso no nome, sem link quando não há fonte e ausente sem banca, e o **Ponto de partida** numa caixa antes da resolução.
 - [content.test.ts](../../services/frontend/tests/study/reader/content.test.ts) — Verifica a separação entre teoria, exemplos e prática, a preservação de fórmulas e resumos e as etapas de divisão sintética.
-- [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, a profundidade, a ordem e a numeração das caixas de cada modo, o menu do sumário e a lista numerada com as subseções recuadas.
+- [contents.test.ts](../../services/frontend/tests/study/reader/contents.test.ts) — Confere os destinos, a profundidade, a ordem e a numeração das caixas de cada modo, o sumário com o progresso, as marcas, o tempo e as partes seguintes e o painel recolhível do celular.
 - [sequence.test.ts](../../services/frontend/tests/study/reader/sequence.test.ts) — Confere o retorno neutro à coleção, os destinos vizinhos com a mesma seta, a descrição da próxima aula, a posição no curso e a introdução à unidade.
 
 #### [tests/study/training/](../../services/frontend/tests/study/training/)

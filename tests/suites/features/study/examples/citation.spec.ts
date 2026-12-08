@@ -9,7 +9,14 @@ test("a questão de origem sem fonte aparece no cabeçalho do exemplo sem destin
   const example = page.getByRole("region", { name: "Exemplo adaptado de vestibular" });
   const origin = example.locator(".sheet-head .st-origin");
 
-  await expect(origin).toHaveText("Baseado em BL 2026 · Questão 1");
+  await expect(origin).toHaveText("Baseado em BL 2026 Questão 1");
+  await expect(origin.locator(".meta > span").last()).toHaveText("Questão 1");
+  expect(
+    await origin
+      .locator(".meta > span")
+      .last()
+      .evaluate((node) => getComputedStyle(node, "::before").content),
+  ).toBe('"·"');
   await expect(example.getByRole("link")).toHaveCount(0);
   await expect(origin.locator("[target]")).toHaveCount(0);
 

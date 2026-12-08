@@ -48,17 +48,11 @@ export function Origin({ example }: { example: Example }) {
 
   return (
     <div className="st-origin">
-      <p>
-        Baseado em <span className="st-origin-exam">{exam}</span>
-        {example.number != null && (
-          <>
-            {" "}
-            <span className="st-origin-dot" aria-hidden="true">
-              ·
-            </span>{" "}
-            <span>Questão {example.number}</span>
-          </>
-        )}
+      <p className="meta">
+        <span>
+          Baseado em <b className="st-origin-exam">{exam}</b>
+        </span>{" "}
+        {example.number != null && <span>Questão {example.number}</span>}
       </p>
       {source && <Source href={source} internal={internal} />}
     </div>

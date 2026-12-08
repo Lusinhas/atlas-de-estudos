@@ -7,24 +7,9 @@
   min-width: 0;
 }
 
-.st-origin > p {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 var(--space-2);
-  min-width: 0;
-  color: var(--text-faint);
-  font: var(--size-small) / 1.4 var(--font-ui);
-  font-variant-numeric: tabular-nums;
-}
-
 .st-origin-exam {
-  color: var(--text-soft);
+  color: var(--text);
   font-weight: var(--weight-strong);
-}
-
-.st-origin-dot {
-  color: var(--text-disabled);
 }
 
 .st-origin-link {

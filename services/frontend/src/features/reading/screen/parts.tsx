@@ -1,6 +1,11 @@
-import { useMemo } from "react";
 import { Closing } from "~/features/reading/completion";
-import { type Entry, entries, Outline } from "~/features/reading/contents";
+import {
+  type Entry,
+  entries,
+  type Flow,
+  Fold,
+  Outline,
+} from "~/features/reading/contents";
 import { availableExamples } from "~/features/reading/examples";
 import { ReaderHeader, Tools } from "~/features/reading/layout";
 import { type Mode, Steps } from "~/features/reading/modes";
@@ -19,6 +24,8 @@ export interface View {
   progress: Progress;
   strategy: boolean;
   links: Entry[];
+  examples: number;
+  minutes: ReadonlyMap<string, number>;
 }
 
 interface HeadProps {
@@ -29,13 +36,10 @@ interface HeadProps {
 
 export function Head({ view, size, resize }: HeadProps) {
   const { data, mode, strategy } = view;
-  const count = useMemo(() => examples(data), [data]);
   const tools = (
     <Tools
       lesson={data.lesson.id}
-      links={view.links}
       reading={mode !== "rapida"}
-      strategy={strategy}
       size={size}
       setSize={resize}
     />
@@ -47,7 +51,7 @@ export function Head({ view, size, resize }: HeadProps) {
       change={view.change}
       path={view.path}
       state={view.progress}
-      facts={{ minutes: data.lesson.readingMinutes, examples: count }}
+      facts={{ minutes: data.lesson.readingMinutes, examples: view.examples }}
       label={strategy ? "Modos da estratégia" : "Modos da aula"}
     />
   );
@@ -62,6 +66,14 @@ export function Pages({ view }: { view: View }) {
 
   return (
     <>
+      {mode !== "rapida" && (
+        <Fold
+          links={view.links}
+          minutes={view.minutes}
+          flow={flowOf(view)}
+          strategy={strategy}
+        />
+      )}
       <Lesson mode={mode} data={data} progress={progress} reader={reader} />
       {(mode !== "rapida" || unlocked) && (
         <Closing
@@ -82,16 +94,29 @@ export function Rail({ view }: { view: View }) {
 
   return (
     <aside className="detail-rail st-rail" aria-label="Navegação da aula">
-      {mode !== "rapida" && <Outline links={links} strategy={strategy} />}
+      {mode !== "rapida" && (
+        <Outline
+          links={links}
+          minutes={view.minutes}
+          flow={flowOf(view)}
+          strategy={strategy}
+        />
+      )}
       <Sequence data={data} strategy={strategy} quick={mode !== "teoria"} />
     </aside>
   );
 }
 
-function examples(data: Reading) {
+export function exampleCount(data: Reading) {
   const boxes = entries(data, "exemplos").filter(
     (entry) => entry.id !== "exemplo" && entry.title !== "Fontes da aula",
   );
 
   return availableExamples(data.study).length + boxes.length;
+}
+
+function flowOf({ mode, modes, path, progress, change, examples }: View): Flow {
+  const { complete, approved, missing } = progress;
+
+  return { mode, modes, path, complete, approved, missing, examples, change };
 }

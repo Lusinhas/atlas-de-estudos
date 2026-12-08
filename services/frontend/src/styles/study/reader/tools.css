@@ -66,12 +66,6 @@
   visibility: hidden;
 }
 
-@media (min-width: 961px) {
-  .st-contents-trigger {
-    display: none;
-  }
-}
-
 @media (hover: none) {
   .st-tool > .st-tip {
     display: none;

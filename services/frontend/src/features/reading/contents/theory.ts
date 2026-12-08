@@ -1,5 +1,5 @@
-import type { Chapter } from "~/features/reading/content/chapters";
-import type { Study } from "~/features/reading/publication";
+import { type Chapter, partition } from "~/features/reading/content/chapters";
+import type { Block, Reading, Study } from "~/features/reading/publication";
 import { type ReadingPage, readingPages } from "~/features/reading/sections";
 
 export interface Entry {
@@ -56,4 +56,41 @@ function supplements(study: Study): Entry[] {
   }
 
   return links;
+}
+
+export function sectionMinutes({
+  lesson,
+  study,
+}: Reading): ReadonlyMap<string, number> {
+  const total = lesson.readingMinutes;
+  const chapters = partition(lesson.content ?? [], study.fractionModel?.caption).theory;
+  const { main, additional } = readingPages(chapters, study.concept);
+  const pages = [...main, ...additional];
+  const counts = pages.map(pageWords);
+  const sum = counts.reduce((value, count) => value + count, 0);
+  const titled = pages.filter((page) => page.chapters[0].level !== undefined);
+
+  if (total <= 0 || sum <= 0 || titled.length < 2) {
+    return new Map();
+  }
+
+  return new Map(
+    titled.map((page) => [
+      page.chapters[0].id,
+      Math.max(1, Math.round((total * pageWords(page)) / sum)),
+    ]),
+  );
+}
+
+function pageWords(page: ReadingPage) {
+  return page.chapters
+    .flatMap((chapter) => chapter.blocks)
+    .reduce((count, block) => count + blockWords(block), 0);
+}
+
+function blockWords(block: Block) {
+  const items = Array.isArray(block.items) ? block.items : [];
+  const texts = [block.text, ...items].filter((text) => typeof text === "string");
+
+  return texts.join(" ").split(/\s+/).filter(Boolean).length;
 }

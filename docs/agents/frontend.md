@@ -697,10 +697,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/reading/contents/](../../services/frontend/src/features/reading/contents/)**
 
 - [entries.ts](../../services/frontend/src/features/reading/contents/entries.ts) — Lista as caixas de cada modo com a profundidade usada pela numeração, inclui as fontes ao final e não lista nada na Aula rápida.
-- [index.tsx](../../services/frontend/src/features/reading/contents/index.tsx) — Exibe o menu **Sumário** das telas estreitas e a caixa **Nesta aula**, ou **Nesta estratégia**, com a lista numerada das caixas, as subseções recuadas e a seção em leitura destacada.
-- [position.ts](../../services/frontend/src/features/reading/contents/position.ts) — Acompanha o botão ao abrir, rolar e redimensionar o menu em navegadores sem posicionamento por âncora CSS.
-- [spy.ts](../../services/frontend/src/features/reading/contents/spy.ts) — Acompanha a rolagem e o redimensionamento para indicar a seção em leitura, que passa a ser a última quando a página chega ao fim.
-- [theory.ts](../../services/frontend/src/features/reading/contents/theory.ts) — Separa os títulos de cada página da teoria em caixas e subseções e acrescenta as representações e os complementos da aula.
+- [index.tsx](../../services/frontend/src/features/reading/contents/index.tsx) — Exibe a caixa **Nesta aula**, ou **Nesta estratégia**, na coluna lateral e o painel recolhível **Sumário** do celular, ambos com o progresso das seções lidas e as partes seguintes.
+- [list.tsx](../../services/frontend/src/features/reading/contents/list.tsx) — Lista as caixas do modo com a marca de lida ou em leitura, o número, o título, o tempo estimado e a seção em leitura destacada em cinza suave, e as partes seguintes (exemplos, verificação e Aula rápida, com o estado), que trocam o modo sem recarregar.
+- [spy.ts](../../services/frontend/src/features/reading/contents/spy.ts) — Acompanha a rolagem e o redimensionamento para indicar a seção em leitura e as seções já passadas, que continuam lidas na visita e ficam todas lidas quando a leitura está concluída.
+- [theory.ts](../../services/frontend/src/features/reading/contents/theory.ts) — Separa os títulos de cada página da teoria em caixas e subseções, acrescenta as representações e os complementos da aula e distribui o tempo de leitura informado entre as seções pelo número de palavras.
 
 **[features/reading/diagnostic/](../../services/frontend/src/features/reading/diagnostic/)**
 
@@ -730,7 +730,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/layout/index.ts) — Expõe a abertura do leitor, as ferramentas de leitura e a preferência de tamanho do texto.
 - [sizes.tsx](../../services/frontend/src/features/reading/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
 - [tip.tsx](../../services/frontend/src/features/reading/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
-- [tools.tsx](../../services/frontend/src/features/reading/layout/tools.tsx) — Reúne no cabeçalho os botões separados **Sumário** (telas estreitas), **Tamanho do texto** e **Baixar para ler sem rede**.
+- [tools.tsx](../../services/frontend/src/features/reading/layout/tools.tsx) — Reúne no cabeçalho os botões separados **Tamanho do texto** e **Baixar para ler sem rede**.
 
 **[features/reading/margin/](../../services/frontend/src/features/reading/margin/)**
 
@@ -793,8 +793,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/reading/screen/index.ts) — Expõe o componente da página de leitura de uma aula.
 - [lesson.tsx](../../services/frontend/src/features/reading/screen/lesson.tsx) — Escolhe o conteúdo do modo aberto: teoria com pilotos, exemplos, exercícios ou Aula rápida.
 - [mode.ts](../../services/frontend/src/features/reading/screen/mode.ts) — Mantém o modo de leitura sincronizado com o endereço, troca de modo sem recarregar, leva o foco ao primeiro controle do destino pedido e anima a chegada do conteúdo.
-- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina o caminho, a numeração das caixas, a coluna principal com a abertura e o conteúdo do modo e a coluna lateral fixa.
-- [parts.tsx](../../services/frontend/src/features/reading/screen/parts.tsx) — Monta a abertura com as ferramentas e a sequência de modos, o conteúdo do modo seguido do fim da aula e a coluna lateral com o sumário e a sequência.
+- [page.tsx](../../services/frontend/src/features/reading/screen/page.tsx) — Combina o caminho, a numeração das caixas, a contagem de exemplos, o tempo das seções, a coluna principal com a abertura e o conteúdo do modo e a coluna lateral fixa.
+- [parts.tsx](../../services/frontend/src/features/reading/screen/parts.tsx) — Monta a abertura com as ferramentas e a sequência de modos, o sumário recolhível do celular seguido do conteúdo do modo e do fim da aula e a coluna lateral com o sumário e a sequência.
 
 **[features/reading/sections/](../../services/frontend/src/features/reading/sections/)**
 
