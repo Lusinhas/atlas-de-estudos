@@ -159,12 +159,6 @@
   }
 }
 
-@media (max-width: 480px) {
-  .mast .brand-name small {
-    display: none;
-  }
-}
-
 @media (max-width: 359px) {
   .side-drawer .mast-icon-label {
     position: absolute;
