@@ -56,8 +56,12 @@
   padding-inline-end: var(--dot-space);
 }
 
+.meta > :last-child {
+  padding-inline-end: 0;
+}
+
 .meta > *::before {
-  content: "·";
+  content: "·" / "";
   flex: none;
   width: var(--dot-space);
   margin-inline-end: calc(-1 * var(--space-2));

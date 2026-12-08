@@ -8,7 +8,8 @@ export interface FilterBarProps {
   id: string;
   action: string;
   url: URL;
-  placeholder: string;
+  placeholder?: string;
+  search?: boolean;
   facets: Facet[];
   extras?: Facet[];
   label?: string;
@@ -42,7 +43,9 @@ export function FilterBar(props: FilterBarProps) {
       data-filter-bar={props.id}
     >
       <div className="filters-bar">
-        <Search placeholder={props.placeholder} query={query} />
+        {props.search !== false && (
+          <Search placeholder={props.placeholder ?? ""} query={query} />
+        )}
         <Toolbar {...props} base={base} />
         {sheet && <SheetOpener id={props.id} count={applied.length} />}
         <Clear reset={reset} active={active} />

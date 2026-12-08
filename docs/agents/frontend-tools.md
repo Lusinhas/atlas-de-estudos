@@ -107,7 +107,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/filters/](../../services/frontend/tests/filters/)
 
 - [links.test.ts](../../services/frontend/tests/filters/links.test.ts) — Confere os endereços das opções com a consulta inteira, a alternância dos filtros múltiplos, os filtros aplicados com o link de remoção e a limpeza que preserva os outros parâmetros.
-- [bar.test.ts](../../services/frontend/tests/filters/bar.test.ts) — Renderiza a barra de filtros e verifica os menus de links sem botão de busca, o valor escolhido com o botão de remover, a busca nas listas longas, **Mais filtros** e os parâmetros preservados no envio sem JavaScript.
+- [bar.test.ts](../../services/frontend/tests/filters/bar.test.ts) — Renderiza a barra de filtros e verifica os menus de links sem botão de busca, o valor escolhido com o botão de remover, a busca nas listas longas, **Mais filtros** e os parâmetros preservados no envio sem JavaScript. Cobre também a barra sem campo de busca, que preserva a busca da página.
 
 ### [tests/notebook/](../../services/frontend/tests/notebook/)
 
@@ -164,6 +164,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/settings/](../../services/frontend/tests/settings/)
 
 - [nav.test.ts](../../services/frontend/tests/settings/nav.test.ts) — Confere a escolha do item aberto, o filtro sem acentos e por palavras-chave e o desenho do menu de configurações com a busca escondida até a hidratação.
+- [page.test.ts](../../services/frontend/tests/settings/page.test.ts) — Confere que o rodapé de ações fecha a caixa de configurações, com a nota e os botões, e que a caixa e o rodapé dispensam as partes vazias.
 - [shell.test.ts](../../services/frontend/tests/settings/shell.test.ts) — Renderiza o menu lateral e verifica a conta fixa no pé com o menu, a área editorial da equipe, a saída para a tela certa, a entrada de quem visita e a troca das seções pelo menu de configurações.
 
 ### [tests/study/](../../services/frontend/tests/study/)
