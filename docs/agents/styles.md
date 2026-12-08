@@ -282,8 +282,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/practice/essay/index.ts) — Reúne as folhas de documento, as páginas de proposta e rascunho e o modelo comentado da oficina, carregados depois das folhas da oficina.
 - [draft.css](../../services/frontend/src/styles/practice/essay/draft.css) — Desenha o painel de rascunho fixo à altura da tela, com o cabeçalho `.sheet-head`, estado e contagem na linha `.meta`, campo liso em `--surface`, sem pauta, e rodapé de gravação, que fica preso à base no celular; só a falha de gravação recebe cor.
-- [model.css](../../services/frontend/src/styles/practice/essay/model.css) — Coloca o texto do modelo em painel de leitura e numera em tom neutro os comentários expansíveis da coluna lateral, cujo cabeçalho usa `.sheet-head`.
-- [prompt.css](../../services/frontend/src/styles/practice/essay/prompt.css) — Formata a abertura, o tema numa caixa neutra com borda de 1 px, a fonte original como dado rotulado e a lista de orientações da proposta com letras em `--text-soft`.
+- [model.css](../../services/frontend/src/styles/practice/essay/model.css) — Dá ao corpo do texto do modelo o recuo e a medida das caixas de leitura, sob o cabeçalho **Texto do modelo**, e numera em tom neutro os comentários expansíveis da coluna lateral, cujo cabeçalho usa `.sheet-head`.
+- [prompt.css](../../services/frontend/src/styles/practice/essay/prompt.css) — Formata o tema numa caixa neutra com borda de 1 px, a fonte original como dado rotulado e a lista de orientações da proposta com letras em `--text-soft`.
 - [sheet.css](../../services/frontend/src/styles/practice/essay/sheet.css) — Desenha as folhas da proposta como documentos com cabeçalho `.sheet-head`, corpo de leitura com recuo `--pad-box` e crédito no rodapé.
 
 ### [practice/layout/](../../services/frontend/src/styles/practice/layout/)

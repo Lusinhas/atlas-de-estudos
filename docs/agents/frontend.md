@@ -709,14 +709,14 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/practice/routing/index.ts) — Expõe a identificação das rotas de prática, os parâmetros públicos, o carregador de dados e o contexto de sequência da questão.
 - [context.ts](../../services/frontend/src/features/practice/routing/context.ts) — Calcula no servidor a sequência de uma questão aberta pela lista do banco (`lista`) ou por um caderno (`caderno`): posição, total e as questões anterior e seguinte, consultando a página vizinha quando a questão está na borda.
-- [load.ts](../../services/frontend/src/features/practice/routing/load.ts) — Consulta os recursos do backend para provas, questões, redações e simulados conforme a URL, lê cada listagem uma vez, com as facetas que descrevem os filtros, junta às listagens da oficina as contagens das coleções e anexa à questão o contexto de sequência da lista ou do caderno.
+- [load.ts](../../services/frontend/src/features/practice/routing/load.ts) — Consulta os recursos do backend para provas, questões, redações e simulados conforme a URL, lê cada listagem uma vez, com as facetas que descrevem os filtros, junta às listagens da oficina as contagens das coleções, anexa à questão o contexto de sequência da lista ou do caderno e entrega o modelo, o repertório e a atividade em `{ model }`, `{ reference }` e `{ activity }`, para que o título da aba repita o título da página.
 - [query.ts](../../services/frontend/src/features/practice/routing/query.ts) — Traduz os parâmetros públicos da URL para o contrato da API, inclusive `bancas` dos modelos, e identifica caminhos de prática.
 
 **[features/practice/screen/](../../services/frontend/src/features/practice/screen/)**
 
 - [index.ts](../../services/frontend/src/features/practice/screen/index.ts) — Expõe o componente que apresenta a rota de prática já carregada.
 - [page.tsx](../../services/frontend/src/features/practice/screen/page.tsx) — Identifica a área da seção pelo caminho e a oferece às molduras de prática antes de apresentar a tela.
-- [view.tsx](../../services/frontend/src/features/practice/screen/view.tsx) — Escolhe banco, questão, caderno, simulado ou tela de redação usando o caminho e os dados recebidos.
+- [view.tsx](../../services/frontend/src/features/practice/screen/view.tsx) — Escolhe banco, questão, caderno, simulado ou tela de redação usando o caminho e os dados recebidos, abrindo o modelo e o repertório pelas chaves `model` e `reference`.
 
 **[features/practice/transport/](../../services/frontend/src/features/practice/transport/)**
 
@@ -1284,15 +1284,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/writing/model/index.ts) — Expõe a página do modelo comentado de redação.
 - [notes.tsx](../../services/frontend/src/features/writing/model/notes.tsx) — Compõe a coluna lateral do modelo com banca, ano, gênero, autor e nota, os comentários numerados num cabeçalho `.sheet-head` expansível e as fontes.
-- [page.tsx](../../services/frontend/src/features/writing/model/page.tsx) — Apresenta a redação-modelo em painel de leitura com o caminho pela oficina, as etiquetas rotuladas de banca, ano e tema e **Próximo passo** para outros modelos e propostas.
+- [page.tsx](../../services/frontend/src/features/writing/model/page.tsx) — Apresenta a redação-modelo numa caixa de leitura com o cabeçalho **Texto do modelo**, o caminho pela oficina, as etiquetas rotuladas de banca, ano e tema e **Próximo passo** para outros modelos e propostas.
 
 **[features/writing/reader/](../../services/frontend/src/features/writing/reader/)**
 
-- [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada folha da proposta como documento com cabeçalho `.sheet-head`, o texto de apoio com a citação e **Ver fonte** e o tema da redação.
+- [blocks.tsx](../../services/frontend/src/features/writing/reader/blocks.tsx) — Apresenta cada parte da proposta numa folha com cabeçalho `.sheet-head`, o texto de apoio com a citação e **Ver fonte** e o tema da redação.
 - [essay.tsx](../../services/frontend/src/features/writing/reader/essay.tsx) — Apresenta a proposta com o caminho pela oficina, as etiquetas rotuladas de banca, ano e tema, as folhas de apoio, as orientações e, no rodapé, a fonte original como dado rotulado `.fact` com o link para ela.
 - [index.ts](../../services/frontend/src/features/writing/reader/index.ts) — Expõe o leitor de proposta, suas folhas e os contratos dos materiais de escrita.
 - [material.ts](../../services/frontend/src/features/writing/reader/material.ts) — Define os contratos de propostas, modelos comentados, repertórios e contagens da oficina.
-- [parts.ts](../../services/frontend/src/features/writing/reader/parts.ts) — Separa a proposta em orientação, textos de apoio e tema a partir dos blocos do acervo.
+- [parts.ts](../../services/frontend/src/features/writing/reader/parts.ts) — Separa a proposta em orientação, textos de apoio e tema a partir dos blocos do acervo e dá o título **Orientação de escrita** aos trechos sem cabeçalho, inclusive o enunciado que abre a proposta.
 
 **[features/writing/reference/](../../services/frontend/src/features/writing/reference/)**
 

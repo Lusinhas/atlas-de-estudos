@@ -4,15 +4,11 @@ import { type Block, Citation, Reading } from "~/ui/practice";
 
 interface SheetProps {
   kind: "instruction" | "source" | "theme";
-  title?: string;
+  title: string;
   children: ReactNode;
 }
 
 export function Sheet({ kind, title, children }: SheetProps) {
-  if (!title) {
-    return <div className="wr-lead">{children}</div>;
-  }
-
   return (
     <article className="wr-sheet" data-kind={kind}>
       <header className="sheet-head">

@@ -56,11 +56,11 @@ function writing(url: URL, data: unknown, sub?: string, id?: string) {
   }
 
   if (sub === "modelos" && id) {
-    return <ModelPage model={data as Model} />;
+    return <ModelPage model={(data as { model: Model }).model} />;
   }
 
   if (sub === "repertorios" && id) {
-    return <ReferencePage item={data as Reference} />;
+    return <ReferencePage item={(data as { reference: Reference }).reference} />;
   }
 
   if (sub && sub !== "modelos" && sub !== "repertorios") {

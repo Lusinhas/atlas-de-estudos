@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { pageTitle } from "~/application/routing";
 import { loadPage, matches, parameters } from "~/features/practice/routing";
+import { activityPath, activityTitle } from "~/features/writing";
 
 const origin = "https://atlas.example";
 describe("practice navigation", () => {
@@ -153,6 +154,36 @@ describe("practice navigation", () => {
     expect(pageTitle(new URL("/provas/x/2026", origin), 200, question)).toBe(
       "Caderno azul · Atlas de Estudos",
     );
+  });
+
+  test("titles the model page with the model heading", async () => {
+    const url = new URL("/redacoes/modelos/trajeto", origin);
+    const calls: string[] = [];
+    const page = await loadPage(url, async (path) => {
+      calls.push(path);
+      return Response.json({ slug: "trajeto", title: "Um trajeto a pé" });
+    });
+
+    expect(calls).toEqual(["/api/models/trajeto"]);
+    expect(page).toEqual({ model: { slug: "trajeto", title: "Um trajeto a pé" } });
+    expect(pageTitle(url, 200, page)).toBe("Um trajeto a pé · Atlas de Estudos");
+  });
+
+  test("names the repertoire and the activity in their page data", async () => {
+    const send = async () =>
+      Response.json({ slug: "mapas", name: "Mapas de percurso" });
+    const reference = await loadPage(
+      new URL("/redacoes/repertorios/mapas", origin),
+      send,
+    );
+    const activity = await loadPage(new URL(activityPath, origin), send);
+
+    expect(reference).toEqual({
+      reference: { slug: "mapas", name: "Mapas de percurso" },
+    });
+    expect(activity).toEqual({
+      activity: { slug: "convocacao-comunitaria", title: activityTitle },
+    });
   });
 });
 
