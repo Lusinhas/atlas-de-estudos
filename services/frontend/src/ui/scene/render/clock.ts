@@ -89,7 +89,7 @@ export class Clock {
     }
 
     if (calm) {
-      entry.still = stage.draw(0);
+      entry.still = stage.draw(stage.time);
     } else if (step) {
       stage.time = advance(stage.time, now, this.last);
       stage.draw(stage.time);

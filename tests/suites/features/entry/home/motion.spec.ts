@@ -133,9 +133,9 @@ function measure(nodes: Element[]) {
 }
 
 async function moving(piece: Locator) {
-  await piece.evaluate((node) =>
+  await piece.evaluate(() =>
     Promise.all(
-      node
+      document
         .getAnimations()
         .filter((motion) => motion.effect?.getComputedTiming().endTime !== Infinity)
         .map((motion) => motion.finished),

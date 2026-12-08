@@ -29,6 +29,7 @@
   inline-size: calc(100% - var(--space-2));
   block-size: calc(100% - var(--space-2));
   border-radius: var(--radius-s);
+  filter: grayscale(1) contrast(1.1);
 }
 
 .masthead-copy > .emblem {
