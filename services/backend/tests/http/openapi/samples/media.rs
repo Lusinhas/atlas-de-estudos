@@ -37,10 +37,18 @@ fn revalidate(site: &Site, path: &str) {
     let body = whole.body_mut().read_to_vec().unwrap();
     let etag = headers["etag"].to_str().unwrap();
 
+    let mut stale = site.get(path, &[("if-none-match", "\"antiga\"")]);
+    let checked = stale.headers().clone();
+
     assert_eq!(whole.status(), 200);
-    assert_eq!(headers["content-length"], body.len().to_string().as_str());
-    assert_eq!(headers["accept-ranges"], "bytes");
+    assert_eq!(stale.status(), 200);
+    assert_eq!(stale.body_mut().read_to_vec().unwrap(), body);
     assert!(body.starts_with(b"<svg"));
+
+    for name in ["etag", "last-modified", "content-type", "accept-ranges"] {
+        assert_eq!(headers[name], checked[name], "{name}");
+    }
+
     assert_eq!(site.get(path, &[("if-none-match", etag)]).status(), 304);
 
     let head = site.head(path, &[]);

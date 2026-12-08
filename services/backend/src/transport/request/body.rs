@@ -55,14 +55,3 @@ pub async fn form(req: Request, limit: usize) -> Result<worker::FormData> {
         worker::Request::try_from(Request::from_parts(parts, Body::from(bytes)))?;
     req.form_data().await.map_err(|_| Failure::input())
 }
-
-pub fn page(uri: &Uri, key: &str, default: usize, max: usize) -> Result<usize> {
-    match query(uri, key) {
-        None => Ok(default),
-        Some(s) => s
-            .parse::<usize>()
-            .ok()
-            .filter(|n| (1..=max).contains(n))
-            .ok_or_else(Failure::input),
-    }
-}

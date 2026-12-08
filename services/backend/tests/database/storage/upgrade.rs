@@ -1,6 +1,7 @@
 use rusqlite::{Connection, Result};
 
-use super::fixture::{apply, migrations};
+use super::fixture::apply;
+use super::schema::migrations;
 
 #[test]
 fn upgrade_retires_duplicate_triggers_and_preserves_asset_guards() -> Result<()> {

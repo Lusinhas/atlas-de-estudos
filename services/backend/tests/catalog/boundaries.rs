@@ -1,5 +1,8 @@
 use atlas_api::features::writing::works::Collection;
-use atlas_api::{features::media::range::interval, platform::http::params::Params};
+use atlas_api::{
+    features::media::range::interval,
+    platform::http::params::{Params, page},
+};
 
 #[test]
 fn media_slices_respect_the_object_boundary() {
@@ -43,6 +46,15 @@ fn pagination_rejects_values_outside_its_contract() {
         "pageSize=2.5",
     ] {
         assert!(Params::new(Some(raw)).page().is_err(), "{raw}");
+    }
+
+    let uri = |raw: &str| format!("/api?{raw}").parse::<axum::http::Uri>().unwrap();
+
+    assert_eq!(page(&uri("x=1"), "limit", 100, 100).unwrap(), 100);
+    assert_eq!(page(&uri("limit=7"), "limit", 100, 100).unwrap(), 7);
+
+    for raw in ["limit=0", "limit=101", "limit=a", "limit=5000000000"] {
+        assert!(page(&uri(raw), "limit", 100, 100).is_err(), "{raw}");
     }
 }
 

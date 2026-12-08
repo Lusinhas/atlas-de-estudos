@@ -14,19 +14,7 @@ use super::super::{
 const DAY: i64 = 86_400_000;
 
 fn database() -> Connection {
-    let db = Connection::open_in_memory().unwrap();
-    let mut files: Vec<_> = std::fs::read_dir("migrations")
-        .unwrap()
-        .map(|entry| entry.unwrap().path())
-        .collect();
-
-    files.sort();
-    db.execute_batch("PRAGMA foreign_keys = ON").unwrap();
-
-    for file in files {
-        db.execute_batch(&std::fs::read_to_string(file).unwrap())
-            .unwrap();
-    }
+    let db = crate::schema::database();
 
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash)

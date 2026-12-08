@@ -9,21 +9,7 @@ const SET: &str = "json_set(document, '$.check', json(?3))";
 const REMOVE: &str = "json_remove(document, '$.check')";
 
 fn database() -> Connection {
-    let db = Connection::open_in_memory().unwrap();
-    let mut files: Vec<_> = std::fs::read_dir("migrations")
-        .unwrap()
-        .map(|entry| entry.unwrap().path())
-        .filter(|path| path.extension().is_some_and(|ext| ext == "sql"))
-        .collect();
-
-    files.sort();
-
-    for file in files {
-        db.execute_batch(&std::fs::read_to_string(file).unwrap())
-            .unwrap();
-    }
-
-    db
+    crate::schema::database()
 }
 
 fn run(db: &Connection, sql: &str, args: &[Option<&str>]) {
