@@ -317,7 +317,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/response/](../../services/frontend/src/styles/practice/response/)
 
 - [index.ts](../../services/frontend/src/styles/practice/response/index.ts) — Carrega as ações de resposta, as cores da correção, o aviso de resultado e a somatória.
-- [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Fixa o rodapé de ações da folha à base da tela enquanto a questão está visível, separa **Registrar resposta** de **Revisar depois**, mostra a dica de resposta pendente e revela o resultado com uma expansão curta.
+- [controls.css](../../services/frontend/src/styles/practice/response/controls.css) — Fixa o rodapé de ações da folha à base da tela enquanto a questão está visível, separa **Registrar resposta** de **Revisar depois**, que marcado recebe a seleção em cinza suave (`--choice`) e um visto discreto que entra só depois do clique, mostra a dica de resposta pendente e revela o resultado com uma expansão curta.
 - [feedback.css](../../services/frontend/src/styles/practice/response/feedback.css) — Apresenta dentro da folha o resultado com a marca de caneta, a mensagem e o gabarito em bolha verde.
 - [grade.css](../../services/frontend/src/styles/practice/response/grade.css) — Pinta as alternativas corrigidas, desenha o círculo de caneta vermelha na escolha errada e o visto no gabarito com traço animado uma vez.
 - [sum.css](../../services/frontend/src/styles/practice/response/sum.css) — Mostra a soma da seleção das proposições de somatória numa faixa rebaixada da folha.

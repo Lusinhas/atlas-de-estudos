@@ -37,6 +37,10 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   const review = second.getByRole("checkbox", { name: "Revisar depois" });
   await review.click();
   await expect(review).toBeChecked();
+  await expect(review.locator("..")).toHaveCSS(
+    "background-color",
+    await token(second, "--choice"),
+  );
   await second.close();
 
   const form = page.locator(".pr-answer");
