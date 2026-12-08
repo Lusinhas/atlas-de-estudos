@@ -40,23 +40,6 @@ export class AssetCache {
 
     return bytes;
   }
-
-  async variant(source: string, hash: string, encode: () => Promise<Uint8Array>) {
-    const path = join(this.root, `pixel-v2-${source}-${hash}`);
-    const available = await verified(path, hash);
-
-    if (available) {
-      return available;
-    }
-
-    const bytes = await encode();
-
-    if (digest("sha256", bytes) === hash) {
-      await write(path, bytes);
-    }
-
-    return bytes;
-  }
 }
 
 async function verified(

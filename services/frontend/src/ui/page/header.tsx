@@ -10,7 +10,6 @@ type Heading = {
   meta?: string[];
   actions?: ReactNode;
   icon?: Model;
-  image?: string;
   art?: ReactNode;
   badge?: ReactNode;
   area?: string;

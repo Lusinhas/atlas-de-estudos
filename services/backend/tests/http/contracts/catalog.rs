@@ -48,7 +48,6 @@ pub fn catalog(site: &Site) {
     let missing = site.get("/caminho-que-nao-existe", &[]);
 
     assert_eq!(missing.status(), 404);
-    course_image(site);
     filters(site);
     exam_search(site);
     public_lesson_and_media(site);
@@ -92,19 +91,6 @@ pub fn unpublished_subject(site: &Site, session: &Session) {
     assert_eq!(lesson["moduleTitle"], "Medidas e escalas");
     let second = json_body(site.get("/api/admin/lessons?pageSize=1&page=2", &headers));
     assert_eq!(second["items"][0]["title"], "Interpretar um mapa");
-}
-
-fn course_image(site: &Site) {
-    let mut media = site.get("/art/courses/matematica.webp", &[]);
-
-    assert_eq!(media.status(), 200);
-    let format = media.headers()["content-type"].to_str().unwrap();
-
-    assert_eq!(format.split(';').next(), Some("image/webp"));
-    let bytes = media.body_mut().read_to_vec().unwrap();
-
-    assert_eq!(bytes.get(..4), Some(b"RIFF".as_slice()));
-    assert_eq!(bytes.get(8..12), Some(b"WEBP".as_slice()));
 }
 
 fn filters(site: &Site) {

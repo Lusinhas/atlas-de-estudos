@@ -1,7 +1,6 @@
 import { createElement } from "react";
 import { hydrateRoot } from "react-dom/client";
 import { Finder } from "~/features/search/finder";
-import { hideUnavailableIllustrations } from "~/ui/elements";
 import { emblemScenes } from "~/ui/emblem";
 import { closePopovers, FilterControls } from "~/ui/filters";
 import { type Islands, mountIslands } from "~/ui/islands";
@@ -10,7 +9,6 @@ import { formURL } from "./query";
 import { CatalogSelection } from "./selection";
 
 export function hydrateListing(root: HTMLElement, islands: Islands = {}) {
-  hideUnavailableIllustrations(root);
   void mountIslands(root, islands);
   for (const [box, scene] of emblemScenes(root)) {
     hydrateRoot(box, scene);

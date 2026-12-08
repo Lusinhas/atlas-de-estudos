@@ -94,7 +94,7 @@ test("falhas de arquivos mantêm o status e respeitam HEAD", async () => {
         },
       },
     };
-    const received = await worker.fetch(request(`/art/${marker}`), env);
+    const received = await worker.fetch(request(`/fonts/${marker}.woff2`), env);
 
     if (response === missing) {
       expect(received).toBe(response);
@@ -107,7 +107,10 @@ test("falhas de arquivos mantêm o status e respeitam HEAD", async () => {
     }
   }
 
-  const response = await worker.fetch(request(`/art/${marker}`, "HEAD"), observed);
+  const response = await worker.fetch(
+    request(`/fonts/${marker}.woff2`, "HEAD"),
+    observed,
+  );
 
   expect(response.body).toBeNull();
   expect(response.headers.get("x-content-type-options")).toBe("nosniff");

@@ -14,7 +14,7 @@ export STATE ?= $(CURDIR)/.atlas/state
 export PORT ?= 8787
 export WRANGLER_SEND_METRICS := false
 
-.PHONY: help install install-bun install-worker install-deny setup build build-frontend build-backend art-frontend dev serve admin admin-plan migrate \
+.PHONY: help install install-bun install-worker install-deny setup build build-frontend build-backend dev serve admin admin-plan migrate \
         check check-tree check-space check-docs check-origin check-rust check-deny check-ts check-workflows test test-unit \
         test-http test-browser test-frontend test-operations test-recovery chromium probe \
         audit plan deploy migrate-remote alerts alerts-plan
@@ -59,11 +59,8 @@ build-backend: ## Compilar a API Rust para WebAssembly.
 	$(CARGO_JOBSERVER)cd $(API) && worker-build --release --locked
 	$(BUN) scripts/src/notices/index.ts
 
-build-frontend: ## Compilar o site e preparar fontes e ilustrações.
+build-frontend: ## Compilar o site e preparar as fontes.
 	$(BUN) run --bun --cwd $(WEB) build
-
-art-frontend: ## Preparar as ilustrações de um frontend já compilado.
-	$(BUN) run --bun --cwd $(WEB) build --art-only
 
 check: check-tree check-space check-docs check-rust check-deny check-ts ## Verificar código, tipos e política de dependências.
 

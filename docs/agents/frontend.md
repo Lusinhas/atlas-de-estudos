@@ -90,7 +90,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[application/server/](../../services/frontend/src/application/server/)**
 
-- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as folhas de `/styles/`, ou renderizar um documento.
+- [index.ts](../../services/frontend/src/application/server/index.ts) — Decide entre encaminhar uma chamada à API, servir um ativo, inclusive as fontes, as licenças e as folhas de `/styles/`, ou renderizar um documento.
 - [head.tsx](../../services/frontend/src/application/server/head.tsx) — Monta o cabeçalho do documento com os metadados, as fontes pré-carregadas, a folha do KaTeX, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
 - [load.ts](../../services/frontend/src/application/server/load.ts) — Resolve a rota no servidor, consulta seus dados, entrega ao Início o estado da sessão em qualquer instalação, trata os endereços antigos de estratégias de prova e de `/sincronizar`, que leva ao caderno com o aviso da sincronização pela conta, e só fecha a leitura sem rede para quem não entrou numa instalação protegida.
 - [render.tsx](../../services/frontend/src/application/server/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta.
@@ -295,7 +295,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/home/about/](../../services/frontend/src/features/home/about/)**
 
-- [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e créditos, considerando o estado da conta.
+- [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e autoria, considerando o estado da conta. A autoria credita as ilustrações em traço técnico ao próprio Atlas, liga as licenças das fontes e dos ícones e oferece **Ver todas as licenças**.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
 - [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa, com o cabeçalho Sobre o Atlas e uma apresentação curta, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver créditos das artes** na resposta sobre a autoria.
 - [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** com os três registros mais recentes do caderno que têm destino, lidos no navegador depois da hidratação, com esqueleto durante a leitura e um convite ao caderno para quem ainda não registrou nada. Em modo compacto, só aparece quando existem registros.
@@ -1278,7 +1278,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/catalog/](../../services/frontend/src/ui/catalog/)**
 
 - [index.ts](../../services/frontend/src/ui/catalog/index.ts) — Reúne a inicialização dos catálogos no navegador e as páginas próximas na navegação.
-- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, trata as ilustrações indisponíveis, liga os controles da barra de filtros, monta as ilhas registradas na página e nos resultados atualizados e aplica os filtros dos catálogos de prática.
+- [hydrate.ts](../../services/frontend/src/ui/catalog/hydrate.ts) — Hidrata a busca, as abas e uma ilha para cada ícone 3D das disciplinas, liga os controles da barra de filtros, monta as ilhas registradas na página e nos resultados atualizados e aplica os filtros dos catálogos de prática.
 - [query.ts](../../services/frontend/src/ui/catalog/query.ts) — Constrói endereços do formulário, compara endereços de resultados sem os parâmetros da janela de acesso, identifica os filtros aplicados, lê instituições repetidas ou separadas por vírgulas e reconhece o clique principal num link.
 - [selection.ts](../../services/frontend/src/ui/catalog/selection.ts) — Encaminha os filtros, os links da barra de filtros, a paginação e o histórico às listas de cadernos, questões e redações, aplica as seleções ao mudar fora da folha de filtros, fecha os painéis abertos ao enviar, atualiza a barra com a página recebida e devolve o foco aos resultados. Ao voltar pelo histórico, só recarrega a lista quando o endereço dos resultados mudou, então abrir e fechar a janela de acesso não mexe na lista nem no foco, e entrega a barra de filtros aos resultados para que as duas mudem na mesma View Transition.
 - [pagination.ts](../../services/frontend/src/ui/catalog/pagination.ts) — Seleciona os extremos e a vizinhança da página atual em tempo constante.
@@ -1386,10 +1386,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
-- [art.tsx](../../services/frontend/src/ui/elements/art.tsx) — Mostra ilustrações decorativas e retira as que falham, inclusive em listagens de HTML estático.
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis, estados vazios e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Oferece o componente único `Icon`, que desenha em SVG o ícone do vocabulário compartilhado no tamanho pedido, com `currentColor`, oculto dos leitores de tela ou anunciado como imagem quando recebe `label`. Nomes desconhecidos usam o livro aberto.
-- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, a ilustração, os ícones e o aviso compartilhado.
+- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, os ícones e o aviso compartilhado.
 
 **[ui/emblem/](../../services/frontend/src/ui/emblem/)**
 
@@ -1473,7 +1472,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/media/](../../services/frontend/src/ui/media/)**
 
 - [address.ts](../../services/frontend/src/ui/media/address.ts) — Normaliza endereços locais de mídia e resolve fontes de imagem aceitas pela interface.
-- [credits.ts](../../services/frontend/src/ui/media/credits.ts) — Centraliza a autoria das ilustrações e o endereço das obras e licenças.
 - [dimensions.ts](../../services/frontend/src/ui/media/dimensions.ts) — Associa as dimensões fornecidas pelo catálogo às imagens dos materiais para reservar o espaço da figura antes do carregamento.
 - [index.ts](../../services/frontend/src/ui/media/index.ts) — Expõe as dimensões das figuras do catálogo e a seleção de endereços de imagem aceitos pela interface.
 
@@ -1502,7 +1500,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/practice/layout/](../../services/frontend/src/ui/practice/layout/)**
 
-- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática e da oficina com o caminho a partir do segundo nível, a abertura `PageHeader` com linha de dados e ações e o link externo.
+- [frame.tsx](../../services/frontend/src/ui/practice/layout/frame.tsx) — Compõe a moldura das páginas de prática e da oficina com o caminho a partir do segundo nível, a abertura `PageHeader` com linha de dados e ações, sem ilustração, e o link externo.
 - [index.ts](../../services/frontend/src/ui/practice/layout/index.ts) — Expõe a moldura, o sinal de tela estreita, os formatadores e os convites para entrar.
 - [media.ts](../../services/frontend/src/ui/practice/layout/media.ts) — Informa com `useSyncExternalStore` se a tela está abaixo de 960 px para mover as anotações para o lugar no celular.
 - [text.ts](../../services/frontend/src/ui/practice/layout/text.ts) — Formata rótulos de dificuldade e formato e contagens, nomeia a prova por banca e ano e o caderno pelo rótulo ou pelo título, valida endereços externos e cria os endereços de cadernos, os resumos de enunciados e o trecho de cerca de 120 caracteres que as respostas guardam no caderno.

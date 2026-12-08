@@ -1,5 +1,5 @@
 name: Atlas para testes
-description: Prepara os Workers compilados e recupera as ilustrações nas fontes oficiais.
+description: Prepara os Workers compilados e as dependências de testes ou publicação.
 inputs:
   installation:
     description: Pacotes Bun necessários para testes ou publicação.
@@ -20,5 +20,3 @@ runs:
       run: |
         bun run --bun bun install --cwd services/frontend --frozen-lockfile
         bun run --bun bun install --cwd scripts --frozen-lockfile
-    - shell: bash
-      run: make art-frontend

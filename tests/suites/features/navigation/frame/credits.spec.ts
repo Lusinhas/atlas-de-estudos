@@ -2,6 +2,8 @@ import { expect, test } from "@playwright/test";
 
 test.use({ javaScriptEnabled: false });
 
+const authorship = "Quem criou as ilustrações, as fontes e os ícones do Atlas?";
+
 test("o menu Mais leva aos créditos e à documentação sem JavaScript", async ({
   page,
   hasTouch,
@@ -33,33 +35,25 @@ test("o menu Mais leva aos créditos e à documentação sem JavaScript", async 
   await expect(page).toHaveURL(/\/#sobre-o-atlas$/u);
   const region = page.getByRole("region", { name: "Sobre o Atlas" });
   await expect(region).toBeVisible();
-  await region
-    .locator("summary")
-    .filter({ hasText: "Quem criou as ilustrações, as fontes e os ícones do Atlas?" })
-    .click();
+  await region.locator("summary").filter({ hasText: authorship }).click();
   await expect(
-    region.getByRole("link", { name: "Ver créditos das artes" }),
-  ).toHaveAttribute("href", "/art/credits.txt");
+    region.getByRole("link", { name: "Ver todas as licenças" }),
+  ).toHaveAttribute("href", "/licenses.txt");
 });
 
 test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ page }) => {
   await page.goto("/");
   const about = page.getByRole("region", { name: "Sobre o Atlas" });
-  const question = about.locator("summary").filter({
-    hasText: "Quem criou as ilustrações, as fontes e os ícones do Atlas?",
-  });
-  const author = about.getByRole("link", { name: "Stickers no Flaticon" });
-  const credits = about.getByRole("link", { name: "Ver créditos das artes" });
-  await expect(credits).toBeHidden();
+  const question = about.locator("summary").filter({ hasText: authorship });
+  const licenses = about.getByRole("link", { name: "Ver todas as licenças" });
+  await expect(licenses).toBeHidden();
   await question.focus();
   await page.keyboard.press("Enter");
-  await expect(author).toBeVisible();
-  await expect(author).toHaveAttribute(
-    "href",
-    "https://www.flaticon.com/authors/stickers",
-  );
-
-  await expect(credits).toHaveAttribute("href", "/art/credits.txt");
+  await expect(about).toContainText("desenhadas pelo próprio Atlas");
+  await expect(about).not.toContainText("Flaticon");
+  await expect(
+    about.getByRole("link", { name: "ícones do IBM Carbon" }),
+  ).toHaveAttribute("href", "/icons/LICENSE.txt");
   for (const [name, family] of [
     ["Instrument Sans", "instrument"],
     ["Schibsted Grotesk", "schibsted"],
@@ -69,16 +63,18 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
       `/fonts/${family}/OFL.txt`,
     );
   }
-  await credits.focus();
+
+  await expect(licenses).toHaveAttribute("href", "/licenses.txt");
+  await licenses.focus();
   await page.keyboard.press("Enter");
 
-  await expect(page).toHaveURL(/\/art\/credits\.txt$/);
+  await expect(page).toHaveURL(/\/licenses\.txt$/);
   expect(await page.evaluate(() => document.characterSet)).toBe("UTF-8");
-  await expect(page.locator("body")).toContainText("Ilustrações das páginas de estudo");
-  await expect(page.locator("body")).toContainText(
-    "Ilustrações de Stickers no Flaticon",
-  );
-  await expect(page.locator("body")).toContainText("SIL Open Font License");
+  const body = page.locator("body");
+  await expect(body).toContainText("Ilustrações e objetos 3D");
+  await expect(body).toContainText("Instrument Sans · /fonts/instrument/OFL.txt");
+  await expect(body).toContainText("Ícones IBM Carbon");
+  await expect(body).not.toContainText("Flaticon");
 
   for (const font of ["instrument", "schibsted"]) {
     const license = await page.request.get(`/fonts/${font}/OFL.txt`);
@@ -87,9 +83,9 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
     expect(await license.text()).toContain("SIL OPEN FONT LICENSE");
   }
 
-  await expect(page.locator("body")).toContainText("Apache License 2.0");
   const icons = await page.request.get("/icons/LICENSE.txt");
 
   expect(icons.status()).toBe(200);
   expect(await icons.text()).toContain("Apache License");
+  expect((await page.request.get("/art/credits.txt")).status()).toBe(404);
 });

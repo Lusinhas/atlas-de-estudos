@@ -8,9 +8,9 @@ import { load } from "./load";
 import { documentResponse } from "./render";
 
 const staticPath =
-  /^\/(?:art|math|fonts|modules|styles)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
+  /^\/(?:math|fonts|modules|styles)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
 const licenseFile =
-  /^\/(?:licenses|art\/credits|icons\/LICENSE|(?:fonts\/(?:instrument|schibsted)|math\/fonts)\/OFL)\.txt$/;
+  /^\/(?:licenses|icons\/LICENSE|(?:fonts\/(?:instrument|schibsted)|math\/fonts)\/OFL)\.txt$/;
 const staticRoot = /^\/(?:sw\.js|favicon\.svg)$/;
 
 export default {
@@ -39,8 +39,7 @@ export default {
     if (
       staticRoot.test(url.pathname) ||
       staticPath.test(url.pathname) ||
-      licenseFile.test(url.pathname) ||
-      /^\/art\/[a-z0-9_-]+$/i.test(url.pathname)
+      licenseFile.test(url.pathname)
     ) {
       return runtime.forward("ASSETS", request);
     }

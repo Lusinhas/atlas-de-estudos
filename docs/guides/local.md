@@ -14,22 +14,16 @@ O desenvolvimento usa dois Cloudflare Workers ligados entre si. O endereço do f
 
 Para mudar a porta, use `make dev PORT=8800`. O caderno pertence à origem do site no navegador. Use a mesma combinação de protocolo, domínio e porta para reabri-lo.
 
-## Fontes e ilustrações
+## Fontes
 
-Na primeira compilação, o frontend baixa os arquivos identificados pelo catálogo de arte e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`. O build converte cada ilustração em arte pixelada de 128 px, ou 96 px nas trilhas, com pontilhado de Bayer e a paleta do Atlas, copia as fontes para `services/frontend/dist` e gera a ficha `/art/credits.txt`.
+Na primeira compilação, o frontend baixa as fontes Instrument Sans e Schibsted Grotesk, as licenças OFL e a licença dos ícones do IBM Carbon de endereços públicos fixados por versão e confere cada SHA-256. Os arquivos originais ficam em `services/frontend/.atlas/assets`, e o build os copia sem modificação para `services/frontend/dist`. As ilustrações são desenhadas no navegador pelo próprio Atlas e não passam pelo build.
 
-As ilustrações de Stickers no Flaticon têm licença própria. Preserve o crédito visível ao publicar o site. Para redistribuir as imagens do cache ou do build como arquivos independentes, obtenha autorização do Flaticon.
-
-As fontes Instrument Sans e Schibsted Grotesk são distribuídas sob a SIL Open Font License e vêm de endereços públicos fixados por versão, inclusive em uma instalação nova. O build as copia sem modificação, assim como a licença Apache 2.0 dos ícones do IBM Carbon.
-
-Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. O cache das fontes e ilustrações e o dos avisos de licença são independentes. O cache de recursos também guarda as variantes pixeladas em WebP que correspondem ao hash do catálogo. Compilações seguintes verificam esses arquivos antes de usá-los. Para reaproveitar os caches entre cópias do projeto, configure `ATLAS_ASSET_CACHE` e `ATLAS_NOTICE_CACHE`, respectivamente. Para exigir o uso local apenas dos avisos, execute `ATLAS_NOTICE_OFFLINE=1 make build-frontend`. Se um arquivo faltar, faça uma compilação com acesso à internet para completar o cache.
+Depois da primeira compilação, execute `ATLAS_ASSET_OFFLINE=1 make build-frontend` para usar apenas o cache. O cache das fontes e o dos avisos de licença são independentes. Compilações seguintes verificam esses arquivos antes de usá-los. Para reaproveitar os caches entre cópias do projeto, configure `ATLAS_ASSET_CACHE` e `ATLAS_NOTICE_CACHE`, respectivamente. Para exigir o uso local apenas dos avisos, execute `ATLAS_NOTICE_OFFLINE=1 make build-frontend`. Se um arquivo faltar, faça uma compilação com acesso à internet para completar o cache.
 
 | Referência | O que conferir |
 | --- | --- |
-| [Licença com atribuição](https://media.flaticon.com/license/license.pdf) | Crédito exigido pelo uso das ilustrações. |
-| [Termos de uso do Flaticon](https://www.flaticon.com/terms-of-use) | Condições para usar e redistribuir as imagens. |
-| [Catálogo das ilustrações](../../services/frontend/scripts/assets/catalog/stickers.tsv) | Relação das obras e das páginas de origem. |
-| [Fontes e licenças](../../services/frontend/scripts/assets/catalog/fonts.ts) | Arquivos, hashes e licenças das fontes usadas na compilação. |
+| [Origem das fontes](../../services/frontend/scripts/assets/catalog/fonts.ts) | Endereços, versões e hashes das fontes e das licenças. |
+| [Texto oficial da OFL](https://openfontlicense.org/open-font-license-official-text/) | Condições para incorporar e distribuir as fontes. |
 
 ## Separar uma experiência dos seus estudos
 

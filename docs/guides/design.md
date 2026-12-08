@@ -223,7 +223,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 | Pontos escritos no texto ou espaços entre metadados | `.meta`, com um item por elemento |
 | Rótulo e valor no mesmo peso | `.facts`, ou `<strong>` no valor, que o primitivo destaca |
 | Sobretítulo com barra ou traço colorido | `eyebrow` do `PageHeader`, que vira a etiqueta `.eyebrow.signal` |
-| `image="/art/..."` no `PageHeader` | `icon` com uma chave de cena, ou nada |
+| `image="/art/..."` no `PageHeader` | `icon` com uma chave de cena, ou nada: o build não gera mais ilustrações em `/art/` |
 | Componente interativo numa listagem servida em HTML | `Island` de `~/ui/islands`, registrado em `application/client/view.ts` |
 
 ## Restrições do build
@@ -231,7 +231,7 @@ As folhas de cada área ainda usam recursos da fase retrô. Ao converter uma ár
 - O empacotador converte `:is()` em `:-webkit-any()`, que o Chromium conta como uma classe. Não use `:is()` com seletores de elemento em regras que competem por estado. Escreva a lista de seletores por extenso.
 - `light-dark()` é convertido em variáveis de alternância. Declare os valores dos dois temas no mesmo token e nunca duplique a regra por tema.
 - O analisador de CSS do empacotador rejeita `@container scroll-state(...)` e mantém `@custom-media` sem resolver. Escreva nas folhas a consulta da tabela de pontos de quebra.
-- Fontes, ilustrações, o KaTeX e o favicon ficam em cache por um dia. Ao trocar um desses arquivos, mude o caminho.
+- Fontes, o KaTeX e o favicon ficam em cache por um dia. Ao trocar um desses arquivos, mude o caminho.
 - Cada pasta de `styles/` vira uma folha própria. Uma seção só recebe as folhas listadas em `application/routing/section.ts`.
 
 ## Evite
