@@ -205,7 +205,7 @@ Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura 
 
 ## Caderno, revisões e caderno de erros
 
-O caderno reúne anotações, tentativas, progresso e planejamento de quem entrou na conta. Sem sessão, as páginas do caderno mostram a entrada renderizada no servidor e nada é lido nem gravado. Cada conta tem o próprio banco IndexedDB, as coleções permitem localizar registros e confirmar sua remoção, e as abas sob o cabeçalho levam às ferramentas com contadores. Na primeira entrada, o caderno oferece adicionar as anotações guardadas antes no aparelho.
+O caderno reúne anotações, tentativas, progresso e planejamento de quem entrou na conta. Sem sessão, as páginas do caderno mostram a entrada renderizada no servidor e nada é lido nem gravado. Cada conta tem o próprio banco IndexedDB, as coleções permitem localizar registros e confirmar sua remoção, e as abas sob o cabeçalho levam às ferramentas com contadores. Na primeira entrada, o caderno oferece adicionar as anotações guardadas antes no aparelho. A lista das coleções junta à aula concluída a atividade de treino concluída da mesma aula, e **Continuar estudando**, no Início, usa a mesma lista depois de esperar a primeira troca do caderno com a conta, como o leitor.
 
 - [Moldura e painéis do caderno](../../services/frontend/src/features/notebook/layout/)
 - [Coleções do caderno](../../services/frontend/src/features/notebook/collection/)
@@ -225,6 +225,7 @@ Verificação direcionada. Cubra a separação entre contas, a entrada do visita
 - [Entrada do visitante](../../tests/suites/features/notebook/account/guest.spec.ts)
 - [Oferta de importação](../../tests/suites/features/notebook/account/imports.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
+- [Início à espera do caderno e aula juntada ao treino](../../tests/suites/features/notebook/resume/home.spec.ts)
 - [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)
 - [Menu de configurações, sincronização e linhas com link](../../tests/suites/features/notebook/layout/menu.spec.ts)
 - [Exclusão do caderno](../../services/frontend/tests/notebook/local/erase.test.ts)
