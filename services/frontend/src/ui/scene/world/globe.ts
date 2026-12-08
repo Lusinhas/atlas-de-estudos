@@ -1,5 +1,5 @@
 import type { Mesh, Point } from "~/ui/scene/geometry";
-import { tone } from "~/ui/scene/palette";
+import { finish, tone } from "~/ui/scene/palette";
 import { lathe, type Profile, quarter, ring, sphere, tube } from "~/ui/scene/solids";
 
 const tilt = 0.41;
@@ -32,6 +32,8 @@ const continents = [
   limit: Math.cos(size * degree),
 }));
 
+const base = tone.wash | finish.minor;
+
 export function globe(mesh: Mesh) {
   const axis: Point = [0, 0, tilt];
   const upright: Point = [-quarter, 0, 0];
@@ -46,8 +48,8 @@ export function globe(mesh: Mesh) {
   );
   sphere(mesh.place(tone.paper, [0, 0.15, 0], axis), 3, shore);
   grid(mesh);
-  ring(mesh.place(tone.wash, [0, -1.11, 0], upright), [0, 0.06], 0.2, 16);
-  lathe(mesh.place(tone.wash, [0, -1.27, 0], upright), stand, 40);
+  ring(mesh.place(base, [0, -1.11, 0], upright), [0, 0.06], 0.2, 16);
+  lathe(mesh.place(base, [0, -1.27, 0], upright), stand, 40);
 }
 
 function grid(mesh: Mesh) {

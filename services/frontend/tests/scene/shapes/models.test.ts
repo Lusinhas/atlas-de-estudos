@@ -81,14 +81,15 @@ test("cada objeto cabe no orçamento de triângulos e tem traços de tinta", () 
 
 test("os materiais usam papel, aguada, tinta e no máximo um destaque", () => {
   const slots = new Set<number>(Object.values(tone));
-  const finishes = new Set<number>(Object.values(finish));
 
   for (const { surface } of shapes) {
     const used = new Set(vertices(surface).map((vertex) => vertex[6]));
 
     for (const material of used) {
+      const flags = material - (material % 16);
+
       expect(slots.has(material % 16)).toBe(true);
-      expect(finishes.has(material - (material % 16))).toBe(true);
+      expect(flags & ~(finish.flat | finish.minor)).toBe(0);
     }
   }
 });

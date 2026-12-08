@@ -3,8 +3,8 @@ import { type Contact, plane } from "~/ui/scene/floor";
 import { stride } from "~/ui/scene/geometry";
 import { attributes, fragment, uniforms, vertex } from "~/ui/scene/glsl";
 import type { Orbit } from "~/ui/scene/motion";
+import type { Style } from "~/ui/scene/pen";
 import { Shader } from "./program";
-import type { Style } from "./strokes";
 
 type Inputs = ReturnType<Shader<(typeof uniforms)[number]>["use"]>;
 
@@ -12,13 +12,11 @@ export class Bodies {
   private readonly shader: Shader<(typeof uniforms)[number]>;
   private readonly buffer: WebGLBuffer | null;
   private count = 0;
-  private pen = 1;
+  private glyph = false;
   private contact: Contact | null = null;
 
   constructor(private readonly gl: WebGLRenderingContext) {
-    const derivatives = gl.getExtension("OES_standard_derivatives") !== null;
-
-    this.shader = new Shader(gl, [vertex, fragment(derivatives)], attributes, uniforms);
+    this.shader = new Shader(gl, [vertex, fragment(gl)], attributes, uniforms);
     this.buffer = gl.createBuffer();
   }
 
@@ -45,10 +43,13 @@ export class Bodies {
     gl.uniform3fv(fill.ink, ink);
     gl.uniformMatrix4fv(fill.view, false, lens.view);
     gl.uniform2fv(fill.viewport, [gl.drawingBufferWidth, gl.drawingBufferHeight]);
-    gl.uniform1f(fill.pen, style.pen);
-    gl.uniform1f(fill.density, style.density);
-    gl.uniform1f(fill.crossing, style.crossing);
-    this.pen = style.pen;
+    gl.polygonOffset(style.pen * 2, 8);
+
+    for (const name of ["pen", "density", "crossing", "glyph"] as const) {
+      gl.uniform1f(fill[name], style[name]);
+    }
+
+    this.glyph = style.glyph > 0;
   }
 
   draw(orbit: Orbit) {
@@ -57,18 +58,21 @@ export class Bodies {
 
     this.ground(fill);
     gl.enable(gl.CULL_FACE);
-    gl.polygonOffset(this.pen * 2, 8);
+    gl[this.glyph ? "enable" : "disable"](gl.STENCIL_TEST);
+    gl.stencilOp(gl.KEEP, gl.REPLACE, gl.REPLACE);
 
-    for (const [mode, face] of [
-      [0, gl.BACK],
-      [2, gl.FRONT],
+    for (const [mode, face, test, mark] of [
+      [0, gl.BACK, gl.ALWAYS, 1],
+      [2, gl.FRONT, gl.EQUAL, 0],
     ]) {
       gl.cullFace(face);
+      gl.stencilFunc(test, mark, 0xff);
       gl.uniform1f(fill.mode, mode);
       gl[mode ? "enable" : "disable"](gl.POLYGON_OFFSET_FILL);
       this.copies(fill, orbit);
     }
 
+    gl.disable(gl.STENCIL_TEST);
     gl.disable(gl.POLYGON_OFFSET_FILL);
     gl.disable(gl.CULL_FACE);
   }

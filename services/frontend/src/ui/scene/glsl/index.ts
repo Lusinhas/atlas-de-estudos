@@ -12,8 +12,8 @@ precision mediump float;
 #endif
 `;
 
-export function fragment(derivatives: boolean) {
-  const extension = derivatives
+export function fragment(gl: WebGLRenderingContext) {
+  const extension = gl.getExtension("OES_standard_derivatives")
     ? "#extension GL_OES_standard_derivatives : enable\n#define DERIVATIVES\n"
     : "";
 

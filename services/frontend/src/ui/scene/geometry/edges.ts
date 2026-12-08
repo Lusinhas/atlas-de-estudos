@@ -1,5 +1,6 @@
+import { finish } from "~/ui/scene/palette";
 import { stride } from "./bounds";
-import { facing, type Point } from "./space";
+import { angle, facing, type Point } from "./space";
 
 type Edge = { from: Point; to: Point; faces: Point[]; materials: number[] };
 
@@ -26,9 +27,13 @@ export function features(values: number[], start: number, strokes: number[]) {
 
   for (const edge of edges.values()) {
     if (sharp(edge)) {
-      strokes.push(...edge.from, ...edge.to, 1);
+      strokes.push(...edge.from, ...edge.to, weight(edge));
     }
   }
+}
+
+function weight({ materials }: Edge) {
+  return materials.every((code) => code & finish.minor) ? 0.95 : 1;
 }
 
 function sharp({ faces, materials }: Edge) {
@@ -72,15 +77,6 @@ function gather(
     name,
     sum.map((value, axis) => value + face[axis] * weight),
   );
-}
-
-function angle(at: Point, next: Point, last: Point) {
-  const a = next.map((value, axis) => value - at[axis]);
-  const b = last.map((value, axis) => value - at[axis]);
-  const cos =
-    (a[0] * b[0] + a[1] * b[1] + a[2] * b[2]) / (Math.hypot(...a) * Math.hypot(...b));
-
-  return Math.acos(Math.max(-1, Math.min(1, cos)));
 }
 
 function outline(values: number[], start: number, corners: Map<string, number[]>) {

@@ -2,7 +2,8 @@ import { expect, test } from "bun:test";
 import { contact, plane } from "~/ui/scene/floor";
 import { lowest, stride } from "~/ui/scene/geometry";
 import { build } from "~/ui/scene/models";
-import { fit, style } from "~/ui/scene/render/raster";
+import { style } from "~/ui/scene/pen";
+import { fit } from "~/ui/scene/render/raster";
 import { marks, resolve } from "~/ui/scene/view/settings";
 
 test("as predefinições escolhem órbitas e apoiam a abertura e os ícones no chão", () => {
@@ -10,6 +11,7 @@ test("as predefinições escolhem órbitas e apoiam a abertura e os ícones no c
     model: "book",
     preset: "band",
     still: false,
+    variant: "illustration",
     orbit: true,
     floor: false,
   });
@@ -31,6 +33,7 @@ test("os atributos do HTML registram o modelo, a predefinição e o chão", () =
   expect(marks(resolve("book", {}))).toEqual({
     "data-scene": "book",
     "data-preset": undefined,
+    "data-variant": undefined,
     "data-still": undefined,
     "data-orbit": "",
     "data-floor": undefined,
