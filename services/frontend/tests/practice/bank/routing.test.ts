@@ -185,6 +185,16 @@ describe("practice navigation", () => {
       activity: { slug: "convocacao-comunitaria", title: activityTitle },
     });
   });
+
+  test("reads a proposal whose address repeats an object key", async () => {
+    const calls: string[] = [];
+    await loadPage(new URL("/redacoes/constructor", origin), async (path) => {
+      calls.push(path);
+      return Response.json({ essay: { id: "constructor" } });
+    });
+
+    expect(calls).toEqual(["/api/essays/constructor"]);
+  });
 });
 
 function listing(items: { id: string }[], page: string) {

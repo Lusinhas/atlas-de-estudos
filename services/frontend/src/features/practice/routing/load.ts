@@ -12,10 +12,10 @@ const collections: Record<string, string> = {
   redacoes: "essays",
 };
 
-const details: Record<string, { collection: string; key: string }> = {
-  modelos: { collection: "models", key: "model" },
-  repertorios: { collection: "repertoires", key: "reference" },
-};
+const details = new Map([
+  ["modelos", { collection: "models", key: "model" }],
+  ["repertorios", { collection: "repertoires", key: "reference" }],
+]);
 
 export async function loadPage(url: URL, send: Api): Promise<unknown> {
   const api = new PracticeApi(send);
@@ -41,7 +41,7 @@ export async function loadPage(url: URL, send: Api): Promise<unknown> {
 }
 
 async function writingPage(api: PracticeApi, url: URL, sub: string, id?: string) {
-  const detail = details[sub];
+  const detail = details.get(sub);
 
   if (sub === "atividades") {
     return { activity: { slug: id, title: activityTitle } };
