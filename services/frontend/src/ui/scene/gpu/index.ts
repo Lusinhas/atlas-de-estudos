@@ -1,3 +1,2 @@
-export { floored, lowest } from "./inputs";
-export { type Lens, Pipeline } from "./pipeline";
-export { context } from "./program";
+export { context, Pipeline, type Surface } from "./pipeline";
+export { quads, type Style } from "./strokes";

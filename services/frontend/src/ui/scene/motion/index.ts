@@ -1,4 +1,4 @@
-export { compose, type Pose } from "./matrix";
+export { compose, multiply, type Pose, perspective } from "./matrix";
 export { Orbit } from "./orbit";
 export {
   advance,
@@ -9,4 +9,4 @@ export {
   paused,
   wanted,
 } from "./policy";
-export { camera, type Framing, type Preset, type Rig, rig } from "./rig";
+export { type Framing, type Preset, type Rig, rig } from "./rig";

@@ -21,3 +21,5 @@ import "./scene";
 import "./emblem";
 import "./filters";
 import "./refine";
+import "./account";
+import "./settings";

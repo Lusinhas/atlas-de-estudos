@@ -37,6 +37,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
       state.student = {
         restricted: student.accessRequired,
         id: student.id,
+        name: student.id ? student.username || student.email || undefined : undefined,
         editorial: student.role === "admin" || student.role === "editor",
         registrationOpen: student.registrationOpen,
       };

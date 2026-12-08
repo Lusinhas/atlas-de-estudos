@@ -1,29 +1,29 @@
-import { context, type Lens, Pipeline } from "~/ui/scene/gpu";
-import { camera, type Drawable, Orbit } from "~/ui/scene/motion";
-import { palette } from "~/ui/scene/palette";
-import { fit, reveal, type Shot } from "./raster";
+import { context, Pipeline } from "~/ui/scene/gpu";
+import { type Drawable, Orbit } from "~/ui/scene/motion";
+import { onScheme, sample } from "~/ui/scene/palette";
+import { aim, density, fit, reveal, type Shot } from "./raster";
 
 export class Stage implements Drawable, EventListenerObject {
   time = 0;
   private pipeline: Pipeline | null = null;
   private painted = false;
   private lost = false;
-  private shown = false;
-  private lens: Lens;
+  private frame: ReturnType<typeof aim>;
   private readonly gl: WebGLRenderingContext | null;
-  private readonly colors: Float32Array;
   private readonly orbit: Orbit;
   private readonly sizer = new ResizeObserver(() => this.resize());
+  private readonly release: () => void;
 
   constructor(
     readonly canvas: HTMLCanvasElement,
     private readonly shot: Shot,
     private readonly changed: () => void,
   ) {
+    fit(canvas, density());
     this.gl = context(canvas);
-    this.colors = palette(getComputedStyle(canvas));
-    this.lens = camera(shot.setup, canvas.width / canvas.height);
+    this.frame = aim(shot, canvas);
     this.orbit = new Orbit(shot.setup);
+    this.release = onScheme(() => this.repaint());
 
     canvas.addEventListener("webglcontextlost", this);
     canvas.addEventListener("webglcontextrestored", this);
@@ -43,19 +43,20 @@ export class Stage implements Drawable, EventListenerObject {
     }
 
     if (!this.painted) {
-      pipeline.paint(this.colors, this.lens);
+      pipeline.paint(sample(this.canvas), this.frame.lens, this.frame.style);
       this.painted = true;
     }
 
     this.orbit.update(time);
     pipeline.render(this.orbit);
-    this.show();
+    reveal(this.canvas);
 
     return true;
   }
 
   dispose() {
     this.sizer.disconnect();
+    this.release();
     this.canvas.removeEventListener("webglcontextlost", this);
     this.canvas.removeEventListener("webglcontextrestored", this);
     this.lost = true;
@@ -80,21 +81,18 @@ export class Stage implements Drawable, EventListenerObject {
 
     this.painted = false;
     this.pipeline = gl && !gl.isContextLost() ? new Pipeline(gl) : null;
-    this.pipeline?.load(this.shot.mesh, this.shot.setup.floor);
+    this.pipeline?.load(this.shot.shape, this.shot.shadow);
   }
 
   private resize() {
-    if (fit(this.canvas, this.shot.grain)) {
-      this.lens = camera(this.shot.setup, this.canvas.width / this.canvas.height);
-      this.painted = false;
-      this.changed();
+    if (fit(this.canvas, density())) {
+      this.frame = aim(this.shot, this.canvas);
+      this.repaint();
     }
   }
 
-  private show() {
-    if (!this.shown) {
-      this.shown = true;
-      reveal(this.canvas);
-    }
+  private repaint() {
+    this.painted = false;
+    this.changed();
   }
 }

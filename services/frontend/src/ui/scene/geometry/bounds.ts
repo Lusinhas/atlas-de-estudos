@@ -1,34 +1,62 @@
-export const stride = 7;
+export const stride = 10;
 
-export function fit(data: Float32Array) {
-  const center = middle(data);
-  let radius = 0;
+export const span = 7;
 
-  for (let vertex = 0; vertex < data.length; vertex += stride) {
-    const offset = [0, 1, 2].map((axis) => data[vertex + axis] - center[axis]);
+export type Model = { surface: Float32Array; lines: Float32Array };
 
-    radius = Math.max(radius, Math.hypot(...offset));
-  }
+export function fit(surface: Float32Array, lines: Float32Array): Model {
+  const points = [
+    ...corners(surface, stride, 0),
+    ...corners(lines, span, 0),
+    ...corners(lines, span, 3),
+  ];
+  const center = middle(points);
+  const radius = Math.max(
+    ...points.map((point) => Math.hypot(...point.map((v, a) => v - center[a]))),
+  );
 
-  for (let vertex = 0; vertex < data.length; vertex += stride) {
+  const place = (data: Float32Array, start: number) => {
     for (let axis = 0; axis < 3; axis++) {
-      data[vertex + axis] = (data[vertex + axis] - center[axis]) / radius;
+      data[start + axis] = (data[start + axis] - center[axis]) / radius;
     }
+  };
+
+  for (let vertex = 0; vertex < surface.length; vertex += stride) {
+    place(surface, vertex);
   }
 
-  return data;
+  for (let segment = 0; segment < lines.length; segment += span) {
+    place(lines, segment);
+    place(lines, segment + 3);
+  }
+
+  return { surface, lines };
 }
 
-function middle(data: Float32Array) {
-  const low = [Infinity, Infinity, Infinity];
-  const high = [-Infinity, -Infinity, -Infinity];
+export function lowest(data: Float32Array) {
+  let low = Number.POSITIVE_INFINITY;
 
-  for (let vertex = 0; vertex < data.length; vertex += stride) {
-    for (let axis = 0; axis < 3; axis++) {
-      low[axis] = Math.min(low[axis], data[vertex + axis]);
-      high[axis] = Math.max(high[axis], data[vertex + axis]);
-    }
+  for (let vertex = 1; vertex < data.length; vertex += stride) {
+    low = Math.min(low, data[vertex]);
   }
 
-  return low.map((value, axis) => (value + high[axis]) / 2);
+  return low;
+}
+
+function corners(data: Float32Array, size: number, start: number) {
+  const list: number[][] = [];
+
+  for (let index = start; index < data.length; index += size) {
+    list.push([data[index], data[index + 1], data[index + 2]]);
+  }
+
+  return list;
+}
+
+function middle(points: number[][]) {
+  return [0, 1, 2].map((axis) => {
+    const values = points.map((point) => point[axis]);
+
+    return (Math.min(...values) + Math.max(...values)) / 2;
+  });
 }

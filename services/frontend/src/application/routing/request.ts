@@ -10,6 +10,7 @@ export interface Snapshot {
   student?: {
     restricted: boolean;
     id?: string;
+    name?: string;
     editorial: boolean;
     registrationOpen?: boolean;
   };
