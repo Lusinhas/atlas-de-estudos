@@ -16,10 +16,12 @@ export function ModelPage({ model: m }: { model: Model }) {
       <div className="pr-detail">
         <div className="pr-main">
           <article className="pr-panel wr-text" aria-labelledby="modelo-texto">
-            <h2 id="modelo-texto" className="visually-hidden">
-              Texto do modelo
-            </h2>
-            <Reading blocks={m.content} />
+            <header className="sheet-head">
+              <h2 id="modelo-texto">Texto do modelo</h2>
+            </header>
+            <div className="wr-text-body">
+              <Reading blocks={m.content} />
+            </div>
           </article>
           <NextStep detail="Agora escreva o seu texto.">
             <Move href="/redacoes/modelos" tone="quiet" icon="list">

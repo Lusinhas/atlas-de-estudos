@@ -1,6 +1,6 @@
 import { Block, Facts, Jump, Rail } from "~/features/practice/layout";
+import { Notes } from "~/features/questions/notes";
 import { caption, examLink, webAddress } from "~/ui/practice";
-import { Notes } from "./notes";
 import type { Question } from "./question";
 
 interface Props {

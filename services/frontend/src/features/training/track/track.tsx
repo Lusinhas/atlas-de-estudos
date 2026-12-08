@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import type { Course } from "~/features/study/course";
-import { CourseIcon, Data, Meter, Panel } from "~/features/study/layout";
+import { About, Meter, Panel } from "~/features/study/layout";
 import { places } from "~/features/study/routing";
 import { introductions } from "~/features/training/directory/copy";
 import {
@@ -11,7 +11,7 @@ import {
   useCourseProgress,
 } from "~/features/training/stages";
 import { Icon, Toast } from "~/ui/elements";
-import { Crumb, EmptyState } from "~/ui/page";
+import { Crumb, EmptyState, PageHeader } from "~/ui/page";
 import { Activities } from "./activities";
 import { Overview } from "./overview";
 
@@ -22,6 +22,13 @@ interface HeadProps {
   done: Set<string>;
   path: string;
   member?: boolean;
+  loading: boolean;
+}
+
+interface ProgressProps {
+  done: number;
+  total: number;
+  loading: boolean;
 }
 
 export function Track({ url, data }: { url: URL; data: TrackData }) {
@@ -31,72 +38,96 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
   const sections = useMemo(() => groupedActivities(stage?.items), [stage]);
   const progress = useCourseProgress(stages, url.pathname);
   const path = url.pathname;
-  const { done, member } = progress;
+  const { done, member, loading } = progress;
+  const ready = !!member && !loading;
 
   return (
     <>
       <Crumb trail={[places.training, { label: track.title }]} />
-      <Head {...{ track, stages, stage, done, path, member }} />
-      {stage && stages.length > 1 && (
-        <Overview {...{ path, stage, stages, done, member }} />
-      )}
-      {progress.unavailable && (
-        <p role="status" className="notice warning">
-          O progresso não pôde ser carregado.
-        </p>
-      )}
-      <Toast message={progress.error} tone="error" dismiss={progress.dismissError} />
-      {stage ? (
-        <Activities
-          stage={stage}
-          stages={stages}
-          sections={sections}
-          progress={progress}
-        />
-      ) : (
-        <Vacant />
-      )}
+      <Head {...{ track, stages, stage, done, path, member, loading }} />
+      <div className="detail st-detail">
+        <div className="detail-main">
+          {stage && stages.length > 1 && (
+            <Overview {...{ path, stage, stages, done }} member={ready} />
+          )}
+          {progress.unavailable && (
+            <p role="status" className="notice warning">
+              O progresso não pôde ser carregado.
+            </p>
+          )}
+          <Toast
+            message={progress.error}
+            tone="error"
+            dismiss={progress.dismissError}
+          />
+          {stage ? (
+            <Activities
+              stage={stage}
+              stages={stages}
+              sections={sections}
+              progress={progress}
+            />
+          ) : (
+            <Vacant />
+          )}
+        </div>
+        <aside className="detail-rail" aria-label="Sobre o treino">
+          <About
+            title="Sobre o treino"
+            course={track}
+            description={introduction(track)}
+          />
+        </aside>
+      </div>
     </>
   );
 }
 
-function Head({ track, stages, stage, done, path, member }: HeadProps) {
+function Head({ track, stages, stage, done, path, member, loading }: HeadProps) {
   const total = stages.reduce((sum, entry) => sum + (entry.items?.length ?? 0), 0);
   const step = stage && nextStep(stage, stages, done, path);
-  const facts: [string, string][] = [
-    ["Etapas", String(track.stageCount ?? stages.length)],
-    ["Atividades", String(total)],
+  const facts = [
+    `Etapas: ${track.stageCount ?? stages.length}`,
+    `Atividades: ${total}`,
   ];
 
   return (
-    <header className="st-cover">
-      <span className="st-cover-icon" aria-hidden="true">
-        <CourseIcon course={track} size={64} />
-      </span>
-      <div className="st-cover-copy">
-        <h1>{track.title}</h1>
-        <p>{introduction(track)}</p>
-        <Data items={facts} />
-        {member && (
-          <div className="st-cover-progress arrive">
-            <Meter label="Seu progresso" value={done.size} max={total} />
-            <span>
-              <b>{done.size}</b> de {total} {total === 1 ? "atividade" : "atividades"}
-            </span>
+    <PageHeader
+      title={track.title}
+      meta={facts}
+      actions={
+        step && (
+          <div className="st-action">
+            <a className="button primary st-resume" href={step.href} title={step.label}>
+              <span key={step.label} className="arrive">
+                {step.label}
+              </span>
+              <Icon name="arrow" size={16} />
+            </a>
+            {member && <Progress done={done.size} total={total} loading={loading} />}
           </div>
-        )}
-      </div>
-      {step && (
-        <div className="st-cover-actions">
-          <a className="button primary st-resume" href={step.href} title={step.label}>
-            <span key={step.label} className="arrive">
-              {step.label}
-            </span>
-            <Icon name="arrow" size={16} />
-          </a>
-        </div>
-      )}
-    </header>
+        )
+      }
+    />
+  );
+}
+
+function Progress({ done, total, loading }: ProgressProps) {
+  if (loading) {
+    return (
+      <p className="st-progress" aria-busy="true">
+        Carregando o progresso…
+      </p>
+    );
+  }
+
+  return (
+    <div className="st-progress arrive">
+      <Meter label="Seu progresso" value={done} max={total} />
+      <span>
+        <b>{done}</b> de {total} {total === 1 ? "atividade" : "atividades"}
+      </span>
+    </div>
   );
 }
 

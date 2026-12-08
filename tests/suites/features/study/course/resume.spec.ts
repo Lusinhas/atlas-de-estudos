@@ -15,7 +15,7 @@ test("o curso continua pela próxima aula e marca as aulas concluídas", async (
   await publishFollowingLesson(site);
   await enrol(page, site);
   const course = `${site.origin}/aulas/matematica`;
-  const head = page.locator(".st-cover");
+  const head = page.locator("main .masthead");
   const meter = page.getByRole("progressbar", { name: "Aulas concluídas" });
 
   await page.goto(course);

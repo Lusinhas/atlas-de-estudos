@@ -40,9 +40,9 @@ function card(page: Page, title: string) {
 
 function datum(page: Page, term: string) {
   return page
-    .locator(".st-cover .facts > div")
-    .filter({ has: page.getByRole("term").filter({ hasText: term }) })
-    .getByRole("definition");
+    .locator("main .masthead-meta > span")
+    .filter({ hasText: new RegExp(`^${term}: `) })
+    .locator("strong");
 }
 
 function lines(target: Locator) {

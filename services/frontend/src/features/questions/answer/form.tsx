@@ -11,8 +11,11 @@ type Attempt = ReturnType<typeof useAttempt>;
 
 interface ReviewProps {
   marked: boolean;
+  pending: boolean;
   toggle: (marked: boolean) => void;
 }
+
+const consulting = "Consultando o seu caderno…";
 
 export function Answer({ question: q, path }: { question: Question; path: string }) {
   const attempt = useAttempt(q);
@@ -36,7 +39,11 @@ export function Answer({ question: q, path }: { question: Question; path: string
         </div>
       )}
       <Actions attempt={attempt} hint={pending(q, attempt.numeric)}>
-        <Review marked={attempt.review} toggle={attempt.toggle} />
+        <Review
+          marked={attempt.review}
+          pending={attempt.loading}
+          toggle={attempt.toggle}
+        />
         <SignIn path={path} label="Entrar para salvar" />
       </Actions>
       <Toast message={attempt.error} tone="error" dismiss={attempt.dismissError} />
@@ -83,7 +90,8 @@ function Actions({
   hint: string;
   children: ReactNode;
 }) {
-  const blocked = attempt.numeric ? !attempt.codes.length : !attempt.value;
+  const empty = attempt.numeric ? !attempt.codes.length : !attempt.value;
+  const blocked = empty || attempt.loading;
   const submit = usePress<HTMLButtonElement>(!blocked && !attempt.saving);
   const label = attempt.numeric
     ? "Conferir soma"
@@ -108,7 +116,7 @@ function Actions({
       </button>
       {blocked && (
         <p id="resposta-pendente" className="pr-answer-hint arrive">
-          {hint}
+          <Pending loading={attempt.loading} hint={empty ? hint : ""} />
         </p>
       )}
       {children}
@@ -116,8 +124,21 @@ function Actions({
   );
 }
 
-function Review({ marked, toggle }: ReviewProps) {
-  const control = usePress<HTMLLabelElement>(true);
+function Pending({ loading, hint }: { loading: boolean; hint: string }) {
+  if (!loading) {
+    return hint;
+  }
+
+  return (
+    <>
+      <span className="pr-member">{consulting}</span>
+      {hint && <span className="pr-visitor">{hint}</span>}
+    </>
+  );
+}
+
+function Review({ marked, pending, toggle }: ReviewProps) {
+  const control = usePress<HTMLLabelElement>(!pending);
   const [stamped, stamp] = useState(false);
 
   return (
@@ -125,10 +146,12 @@ function Review({ marked, toggle }: ReviewProps) {
       className="button pr-review pr-member"
       ref={control}
       data-motion={stamped || undefined}
+      aria-disabled={pending || undefined}
     >
       <input
         type="checkbox"
         checked={marked}
+        disabled={pending}
         onChange={(event) => {
           stamp(true);
           toggle(event.target.checked);

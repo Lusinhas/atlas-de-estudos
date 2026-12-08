@@ -1,4 +1,6 @@
 import { type ReactNode, useId } from "react";
+import type { Course } from "~/features/study/course";
+import { CourseIcon } from "./marks";
 
 interface PanelProps {
   title: ReactNode;
@@ -6,6 +8,13 @@ interface PanelProps {
   heading?: string;
   results?: boolean;
   children: ReactNode;
+}
+
+interface AboutProps {
+  title: string;
+  course: Pick<Course, "icon" | "category">;
+  description?: string;
+  children?: ReactNode;
 }
 
 export function Panel({ title, meta = [], heading, results, children }: PanelProps) {
@@ -31,5 +40,19 @@ export function Panel({ title, meta = [], heading, results, children }: PanelPro
       </header>
       {children}
     </section>
+  );
+}
+
+export function About({ title, course, description, children }: AboutProps) {
+  return (
+    <Panel title={title}>
+      <div className="st-about">
+        <span className="st-about-icon" aria-hidden="true">
+          <CourseIcon course={course} size={48} />
+        </span>
+        {description && <p>{description}</p>}
+      </div>
+      {children}
+    </Panel>
   );
 }

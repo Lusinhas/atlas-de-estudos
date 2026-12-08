@@ -2,6 +2,7 @@ import type { Exam } from "~/features/exams";
 import type { Listing } from "~/features/practice/transport";
 import { type Api, PracticeApi } from "~/features/practice/transport";
 import type { Question } from "~/features/questions/reader";
+import { activityTitle } from "~/features/writing/activity";
 import { sequence } from "./context";
 import { parameters } from "./query";
 
@@ -9,9 +10,12 @@ const collections: Record<string, string> = {
   questoes: "questions",
   provas: "exams",
   redacoes: "essays",
-  modelos: "models",
-  repertorios: "repertoires",
 };
+
+const details = new Map([
+  ["modelos", { collection: "models", key: "model" }],
+  ["repertorios", { collection: "repertoires", key: "reference" }],
+]);
 
 export async function loadPage(url: URL, send: Api): Promise<unknown> {
   const api = new PracticeApi(send);
@@ -29,18 +33,31 @@ export async function loadPage(url: URL, send: Api): Promise<unknown> {
     return questionPage(api, url, sub);
   }
 
-  if (section === "redacoes" && sub === "atividades") {
-    return { activity: id };
+  if (section === "redacoes" && sub) {
+    return writingPage(api, url, sub, id);
   }
 
-  const writing = sub === "modelos" || sub === "repertorios";
-  const collection = collections[writing ? sub : section];
+  return listingPage(api, url, collections[section]);
+}
 
-  if (sub && (!writing || id)) {
-    return api.read(`${collection}/${encodeURIComponent(id ?? sub)}`);
+async function writingPage(api: PracticeApi, url: URL, sub: string, id?: string) {
+  const detail = details.get(sub);
+
+  if (sub === "atividades") {
+    return { activity: { slug: id, title: activityTitle } };
   }
 
-  return listingPage(api, url, collection);
+  if (detail && id) {
+    const item = await api.read(`${detail.collection}/${encodeURIComponent(id)}`);
+
+    return { [detail.key]: item };
+  }
+
+  if (detail) {
+    return listingPage(api, url, detail.collection);
+  }
+
+  return api.read(`essays/${encodeURIComponent(sub)}`);
 }
 
 async function listingPage(api: PracticeApi, url: URL, collection: string) {

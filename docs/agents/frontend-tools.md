@@ -155,7 +155,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [booklet.test.ts](../../services/frontend/tests/practice/bank/booklet.test.ts) — Renderiza uma questão do caderno e uma da lista do banco e verifica a variante preservada, os links de questão anterior e seguinte, a volta à lista com a âncora da linha e a posição.
 - [filters.test.ts](../../services/frontend/tests/practice/bank/filters.test.ts) — Confere os filtros do banco na barra, em **Mais filtros** e **Ordenar** no fim, a combinação de bancas, a contagem de **Mais filtros** sem a ordem, a ordem padrão ignorada, o encaminhamento da redação à oficina, os filtros do arquivo vindos das facetas, com contagens, **Ordenar** só com mais de um ano ou com `ordem` no endereço, conservado por **Limpar filtros**, os filtros das propostas e dos modelos com as facetas da coleção e a busca sozinha dos repertórios.
 - [records.test.ts](../../services/frontend/tests/practice/bank/records.test.ts) — Confere o trecho do enunciado que a resposta guarda no caderno, tirado da prévia ou dos blocos de texto, em texto simples e com cerca de 120 caracteres.
-- [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada entre páginas, a questão que saiu da lista e a leitura única de cada listagem, com `sort=oldest` vindo de `ordem=antigas` e sem catálogo, instituições ou amostra.
+- [routing.test.ts](../../services/frontend/tests/practice/bank/routing.test.ts) — Confere a tradução dos filtros, a paginação, a variante do caderno, o contexto de sequência do caderno e da lista filtrada entre páginas, a questão que saiu da lista e a leitura única de cada listagem, com `sort=oldest` vindo de `ordem=antigas` e sem catálogo, instituições ou amostra, e os dados do modelo, do repertório e da atividade nas chaves que dão o título da aba.
 
 #### [tests/practice/reading/](../../services/frontend/tests/practice/reading/)
 
@@ -204,7 +204,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [library.test.ts](../../services/frontend/tests/study/catalog/library.test.ts) — Confere que o rótulo e a arte da abertura da biblioteca vêm do nome e do ícone da categoria escolhida, que sem área a arte da biblioteca continua e que chaves herdadas do parâmetro de área valem como uma área desconhecida, com o estado vazio **Nenhum curso encontrado**.
 - [request.test.ts](../../services/frontend/tests/study/catalog/request.test.ts) — Confere os parâmetros enviados à API, os caminhos antigos e atuais de estratégia, o estado vazio **Nenhuma aula encontrada** e o tratamento de falhas e segmentos excedentes.
-- [time.test.ts](../../services/frontend/tests/study/catalog/time.test.ts) — Confere o tempo em minutos abaixo de uma hora e em horas a partir dela, o relógio no cartão do curso sem o tempo zero e a capa do curso alimentada pelo total da API em vez da soma das aulas.
+- [time.test.ts](../../services/frontend/tests/study/catalog/time.test.ts) — Confere o tempo em minutos abaixo de uma hora e em horas a partir dela, o relógio no cartão do curso sem o tempo zero e a etiqueta **Leitura** do cabeçalho do curso alimentada pelo total da API em vez da soma das aulas.
 
 #### [tests/study/flow/](../../services/frontend/tests/study/flow/)
 

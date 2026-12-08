@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { listRecords } from "~/features/notebook/local";
+import { followRecords, listRecords } from "~/features/notebook/local";
 import { Meter } from "~/features/study/layout";
 import { Icon } from "~/ui/elements";
 import { useMember } from "./access";
@@ -79,29 +79,26 @@ function useCount(path: string, training: boolean, member?: boolean) {
       return;
     }
 
-    let active = true;
-    const matches = (href: string) =>
-      training ? href === path : href.startsWith(path);
-
-    listRecords("progress")
-      .then((rows) => {
-        const records = rows.filter(
-          ({ value }) =>
-            value.completed !== false &&
-            !!value.trainingId === training &&
-            matches(String(value.href)),
-        );
-
-        if (active) {
-          setDone(records.length);
-        }
-      })
-      .catch(() => active && setDone(0));
-
-    return () => {
-      active = false;
-    };
+    return followRecords(() => counted(path, training), setDone);
   }, [path, training, member]);
 
   return done;
+}
+
+async function counted(path: string, training: boolean) {
+  const matches = (href: string) => (training ? href === path : href.startsWith(path));
+
+  try {
+    const rows = await listRecords("progress");
+    const records = rows.filter(
+      ({ value }) =>
+        value.completed !== false &&
+        !!value.trainingId === training &&
+        matches(String(value.href)),
+    );
+
+    return records.length;
+  } catch {
+    return 0;
+  }
 }

@@ -1,4 +1,4 @@
-.wr-text {
+.wr-text-body {
   padding: var(--space-6) var(--space-8);
 }
 
@@ -86,7 +86,7 @@
 }
 
 @media (max-width: 720px) {
-  .wr-text {
-    padding: var(--space-4);
+  .wr-text-body {
+    padding: var(--space-5) var(--pad-box);
   }
 }

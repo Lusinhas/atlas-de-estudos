@@ -1,7 +1,7 @@
 import type { Block } from "~/ui/practice";
 
 export interface Part {
-  title?: string;
+  title: string;
   kind: "source" | "instruction" | "theme";
   blocks: Block[];
 }
@@ -24,7 +24,7 @@ export function parts(blocks: Block[]) {
       (part.blocks.at(-1)?.type === "source" && block.type === "paragraph")
     ) {
       part = {
-        title: part ? "Orientação de escrita" : undefined,
+        title: "Orientação de escrita",
         kind: "instruction",
         blocks: [],
       };

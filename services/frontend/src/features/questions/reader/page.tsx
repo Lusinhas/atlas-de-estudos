@@ -1,8 +1,8 @@
 import { propositions } from "~/features/questions/answer";
+import { Notes } from "~/features/questions/notes";
 import { Paper, questionRoute, Steps } from "~/features/questions/sheet";
 import { Guidance } from "~/features/questions/solution";
 import { caption, Frame, Head, useNarrow } from "~/ui/practice";
-import { Notes } from "./notes";
 import type { Question } from "./question";
 import { Resources } from "./resources";
 

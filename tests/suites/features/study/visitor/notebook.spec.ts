@@ -55,10 +55,11 @@ test("o visitante estuda sem gravar e encontra como entrar em cada página", asy
   await expect(page.getByRole("region", { name: "Medição" })).toContainText(
     "Entre para marcar o que você já fez neste treino.",
   );
-  await expect(page.locator(".st-cover .facts dt")).toHaveText([
-    "Etapas",
-    "Atividades",
+  await expect(page.locator("main .masthead-meta > span")).toHaveText([
+    /^Etapas: \d+$/,
+    /^Atividades: \d+$/,
   ]);
+  await expect(page.getByRole("progressbar", { name: "Seu progresso" })).toHaveCount(0);
 });
 
 signed(

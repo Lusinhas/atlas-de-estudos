@@ -69,11 +69,11 @@ A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend 
 - [Consulta de curso](../../services/backend/src/features/study/reading/courses.rs)
 - [Detalhe de aula](../../services/backend/src/features/study/reading/lessons.rs)
 
-Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. O cartão da biblioteca e a capa do curso mostram esse total sem somar de novo no navegador e o escondem quando vale zero. A função `duration`, em `course/outline.ts`, escreve “45 min” ou “1h20” sem quebra de linha.
+Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`, a soma dos minutos das aulas publicadas. As facetas somam na mesma agregação que conta as aulas, e o detalhe soma as aulas que já carregou para as etapas e os complementos. O cartão da biblioteca e as etiquetas do cabeçalho do curso mostram esse total sem somar de novo no navegador e o escondem quando vale zero. A função `duration`, em `course/outline.ts`, escreve “45 min” ou “1h20” sem quebra de linha.
 
 - [Filtros e minutos da biblioteca](../../services/backend/src/features/study/facets/totals.rs)
 - [Minutos no SQL da biblioteca](../../services/backend/tests/listing/courses.rs)
-- [Tempo no cartão e na capa](../../services/frontend/tests/study/catalog/time.test.ts)
+- [Tempo no cartão e no cabeçalho](../../services/frontend/tests/study/catalog/time.test.ts)
 - [Tempo do curso no navegador](../../tests/suites/features/study/course/time.spec.ts)
 
 O documento de estudo da aula pode trazer a pergunta rápida em `check`, que o leitor recebe em `study.check` e corrige no aparelho, fora da verificação. O editor lê e grava a pergunta pelo detalhe da aula, e a importação confere o mesmo formato.
@@ -105,7 +105,7 @@ Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da le
 
 ## Estratégias, treinos e treino surpresa
 
-As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha com mais de uma etapa, **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. Com uma etapa só, a lista some e a contagem fica no cabeçalho da caixa da etapa. A ação principal da abertura vem de `stages/next.ts`, e a conclusão de cada atividade só aparece para quem entrou na conta. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
+As estratégias têm catálogo e endereços próprios. Reutilizam a leitura de conteúdo publicado, com navegação adequada à sequência das estratégias. Um treino organiza aulas-base e atividades persistidas por etapa. A contagem apresentada para a etapa deve corresponder aos itens disponíveis para estudo. Uma trilha sem material oferece somente os itens que o acervo possui. Na página da trilha com mais de uma etapa, **Etapas do treino** tem um link por etapa e marca a etapa aberta como página atual; a troca de etapa só acontece ao seguir um desses links. Com uma etapa só, a lista some e a contagem fica no cabeçalho da caixa da etapa. O curso, a trilha e os cartões do catálogo esperam a primeira troca do caderno com `followRecords`, como o leitor e a questão, e mostram “Carregando o progresso…” em vez de um avanço zerado. A ação principal do cabeçalho da trilha vem de `stages/next.ts`, a barra **Seu progresso** fica sob ela para quem entrou, a introdução e o ícone ficam na caixa **Sobre o treino** da coluna lateral, e a conclusão de cada atividade só aparece para quem entrou na conta. O caminho das páginas de estudo usa os passos de `features/study/routing/trail.ts`, para que cada nível tenha o título da página de destino.
 
 - [Seleção de estratégias](../../services/backend/src/features/study/reading/cards.rs)
 - [Diretório de treinos](../../services/frontend/src/features/training/directory/)
@@ -124,6 +124,7 @@ O treino surpresa usa itens publicados da disciplina. O sorteio só acontece qua
 Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa com o acervo local de teste.
 
 - [Estado de treino](../../services/frontend/tests/study/training/state.test.ts)
+- [Progresso do curso e do treino num navegador novo](../../tests/suites/features/study/sync/course.spec.ts)
 - [Sorteio na troca de aulas](../../tests/suites/features/study/surprise/draws.spec.ts)
 - [Desafio e pausa do treino surpresa](../../tests/suites/features/study/surprise/challenge.spec.ts)
 - [Agrupamento curricular](../../services/backend/tests/catalog/stages.rs)
@@ -157,9 +158,11 @@ Verificação direcionada. Confira o gabarito e a numeração por caderno, a esc
 
 ## Respostas, pistas e simulados
 
-O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno, e ao reabrir a questão o motivo gravado volta marcado a partir da tentativa do caderno local. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão.
+O leitor de questões permite registrar uma tentativa, abrir a resolução quando disponível e revelar até duas pistas editoriais em sequência. As pistas vêm do material publicado. O registro da tentativa e do motivo de erro pertence ao caderno, e ao reabrir a questão o motivo gravado volta marcado a partir da tentativa do caderno local. Para quem entrou, a resposta, o motivo, a marca de revisão e a anotação esperam a primeira troca do caderno com a conta por `followRecords` (`features/notebook/records/pull.ts`), como o leitor de aulas: até lá, a questão diz “Consultando o seu caderno…”, e o registro, a marcação e a anotação ficam indisponíveis, para que um campo vazio não grave sobre o que ainda não chegou. Gabaritos contestados ou anulados exigem o tratamento previsto pelas regras de correção da questão.
 
 - [Leitor e dados da questão](../../services/frontend/src/features/questions/reader/)
+- [Anotações da questão](../../services/frontend/src/features/questions/notes/)
+- [Tentativa e espera pelo caderno](../../services/frontend/src/features/questions/record/history.ts)
 - [Exibição das pistas editoriais](../../services/frontend/src/features/questions/solution/guidance.tsx)
 - [Correção e registro](../../services/frontend/src/features/questions/answer/)
 - [Projeção pública](../../services/backend/src/features/bank/metadata/projection.rs)
@@ -174,6 +177,7 @@ Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do
 
 - [Pistas e motivo do erro](../../tests/suites/features/practice/question/hints.spec.ts)
 - [Foco durante a gravação](../../tests/suites/features/practice/question/saving.spec.ts)
+- [Questão num navegador novo da conta](../../tests/suites/features/practice/sync/question.spec.ts)
 - [Retomada do simulado](../../tests/suites/features/practice/simulation/resume.spec.ts)
 - [Teste de pontuação](../../services/backend/tests/catalog/scoring.rs)
 - [Revisão de gabarito](../../services/backend/tests/database/storage/grading.rs)

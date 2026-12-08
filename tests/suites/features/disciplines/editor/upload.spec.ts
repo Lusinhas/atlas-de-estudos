@@ -64,5 +64,7 @@ test("uma imagem própria enviada vira o ícone da disciplina no site", async ({
     .toBe(1);
 
   await open(page, site, "/aulas/matematica");
-  await expect(page.locator(".st-cover .emblem img")).toHaveAttribute("src", source);
+  await expect(
+    page.getByRole("complementary", { name: "Sobre o curso" }).locator(".emblem img"),
+  ).toHaveAttribute("src", source);
 });

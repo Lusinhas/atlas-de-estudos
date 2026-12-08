@@ -14,7 +14,7 @@ test("o treino indica como continuar e conta o progresso de cada etapa", async (
   await publishFollowingLesson(site);
   await enrol(page, site);
   await page.goto(`${site.origin}/treinos/matematica`);
-  const head = page.locator(".st-cover");
+  const head = page.locator("main .masthead");
   const facts = page
     .getByRole("region", { name: "Medição" })
     .locator("header .meta > span");
@@ -33,7 +33,7 @@ test("o treino indica como continuar e conta o progresso de cada etapa", async (
   await expect(
     head.getByRole("link", { name: "Continuar treino: Medir um trajeto" }),
   ).toHaveAttribute("href", following);
-  await expect(head.locator(".st-cover-progress")).toContainText("1 de 2 atividades");
+  await expect(head.locator(".st-progress")).toContainText("1 de 2 atividades");
   await expect(facts.last()).toHaveText("1/2 concluídas");
 
   await page.getByRole("checkbox", { name: /^Concluir: .*Medir um trajeto$/ }).check();

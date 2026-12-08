@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { listRecords } from "~/features/notebook/local";
+import { followRecords, listRecords } from "~/features/notebook/local";
 import { signedIn } from "~/ui/session";
+import { useMember } from "./access";
 
 export async function completedLessons() {
   if (!signedIn()) {
@@ -25,26 +26,26 @@ export async function completedLessons() {
 }
 
 export function useCompletedLessons() {
+  const member = useMember();
   const [done, setDone] = useState<Set<string>>();
 
   useEffect(() => {
-    let active = true;
-    const refresh = () => {
-      completedLessons()
-        .then((next) => active && setDone(next))
-        .catch(() => active && setDone(new Set()));
-    };
+    if (member === undefined) {
+      return;
+    }
 
-    refresh();
-    window.addEventListener("atlas-notebook", refresh);
-    window.addEventListener("atlas-session", refresh);
+    if (!member) {
+      setDone(new Set());
+      return;
+    }
 
-    return () => {
-      active = false;
-      window.removeEventListener("atlas-notebook", refresh);
-      window.removeEventListener("atlas-session", refresh);
-    };
-  }, []);
+    setDone(undefined);
+
+    return followRecords(
+      () => completedLessons().catch(() => new Set<string>()),
+      setDone,
+    );
+  }, [member]);
 
   return done;
 }
