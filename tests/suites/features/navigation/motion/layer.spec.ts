@@ -95,10 +95,15 @@ test("pausar as animações congela os laços e recolhe o menu sem animar", asyn
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await signInManager(page, site);
   await page.goto(`${site.origin}/aulas`);
+  const scrolling = () =>
+    page.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior);
+  await page.getByRole("main").focus();
+  expect(await scrolling()).toBe("smooth");
   await openAccount(page);
   await page.getByRole("button", { name: "Pausar animações" }).click();
 
   await expect(page.locator("html")).toHaveAttribute("data-motion", "paused");
+  expect(await scrolling()).toBe("auto");
   const loop = await plain(page, '<div class="skeleton" id="laco"></div>', "#laco");
   const states = await loop.evaluate((node) =>
     node.getAnimations().map((animation) => animation.playState),

@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { type Mode, modeLink } from "~/features/reading/modes";
 import { motionDuration, motionEasing } from "~/ui/interaction";
+import { reducedMotion } from "~/ui/motion";
 
 export type Change = (next: Mode, anchor?: string) => void;
 
@@ -96,11 +97,11 @@ function reveal(id: string) {
 }
 
 function moving() {
-  return matchMedia("(prefers-reduced-motion: no-preference)").matches;
+  return !reducedMotion();
 }
 
 function slide(surface: HTMLElement, modes: readonly Mode[], from: Mode, to: Mode) {
-  if (!moving() || document.documentElement.dataset.motion === "paused") {
+  if (!moving()) {
     return undefined;
   }
 

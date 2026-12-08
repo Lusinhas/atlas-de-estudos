@@ -1,6 +1,7 @@
 import {
   betweenSections,
   enhanceMenu,
+  leaveDrawer,
   sectionOrder,
   watchSide,
   watchSignOut,
@@ -16,6 +17,7 @@ export function entryMotion() {
   slideMarks();
   enhanceMenu();
   watchSide();
+  leaveDrawer();
   watchSignOut();
   snapFocus();
   watchPopovers();

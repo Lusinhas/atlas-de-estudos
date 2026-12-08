@@ -67,3 +67,7 @@
     scroll-behavior: smooth;
   }
 }
+
+:root[data-motion="paused"] {
+  scroll-behavior: auto;
+}

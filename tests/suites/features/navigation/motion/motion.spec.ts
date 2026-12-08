@@ -119,6 +119,7 @@ test("as páginas esmaecem e sobem com a moldura parada e respeitam movimento re
         root.dataset.turn = [
           arrival.animationName,
           arrival.animationDuration,
+          arrival.animationDelay,
           leaving.animationDuration,
           marker ? getComputedStyle(marker).transitionDuration : "",
           shell ? getComputedStyle(shell).viewTransitionName : "",
@@ -130,8 +131,9 @@ test("as páginas esmaecem e sobem com a moldura parada e respeitam movimento re
   await page.goto("/aulas?area=matematica");
 
   await (await section(page, "Treinos")).click();
+  await expect(page).toHaveURL(/\/treinos$/);
 
-  const turn = `atlas-enter|0.22s|0.08s|0.26s, 0.26s|${bar}`;
+  const turn = `atlas-enter|0.22s|0.08s|0.08s|0.26s, 0.26s|${bar}`;
   await expect.poll(() => movement(page)).toBe(turn);
   const curve = "cubic-bezier(0.22, 1, 0.36, 1)";
   await expect
@@ -153,13 +155,45 @@ test("as páginas esmaecem e sobem com a moldura parada e respeitam movimento re
   ).toEqual({ referrer: "", arrival: null });
   await expect(await section(page, "Treinos")).toBeInViewport();
   await (await section(page, "Aulas")).click();
+  await expect(page).toHaveURL(/\/aulas$/);
 
   await expect.poll(() => movement(page)).toBe(turn);
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await (await section(page, "Treinos")).click();
+  await expect(page).toHaveURL(/\/treinos$/);
 
-  await expect.poll(() => movement(page)).toBe("none|0s|-|0s, 0s|-");
+  await expect.poll(() => movement(page)).toBe("none|0s|0s|-|0s, 0s|-");
+});
+
+test("no celular, a gaveta desliza para fora antes de a página trocar", async ({
+  page,
+  hasTouch,
+}) => {
+  test.skip(!hasTouch, "A gaveta existe abaixo de 1024 px.");
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/aulas");
+  await page.evaluate(() => {
+    window.addEventListener(
+      "pageswap",
+      () => {
+        const drawer = document.getElementById("secoes");
+        const state = drawer && {
+          open: drawer.matches(":popover-open"),
+          shown: getComputedStyle(drawer).display !== "none",
+          running: drawer.getAnimations().length,
+        };
+        sessionStorage.setItem("drawer-swap", JSON.stringify(state));
+      },
+      { once: true },
+    );
+  });
+
+  await (await section(page, "Questões")).click();
+  await expect(page).toHaveURL(/\/questoes$/);
+  const swap = await page.evaluate(() => sessionStorage.getItem("drawer-swap"));
+
+  expect(JSON.parse(swap ?? "null")).toEqual({ open: false, shown: false, running: 0 });
 });
 
 async function section(page: Page, name: string) {
@@ -192,6 +226,7 @@ function movement(page: Page) {
       [
         content.animationName,
         content.animationDuration,
+        content.animationDelay,
         "-",
         getComputedStyle(marker).transitionDuration,
         "-",
@@ -293,7 +328,10 @@ test("a transição compõe o conteúdo só durante a troca de documento e o his
   await expect(content).toHaveCSS("view-transition-name", "none");
 
   const transitions = [
-    async () => (await section(page, "Aulas")).click(),
+    async () => {
+      await (await section(page, "Aulas")).click();
+      await expect(page).toHaveURL(/\/aulas$/);
+    },
     () => page.goBack({ waitUntil: "commit" }),
     () => page.goForward({ waitUntil: "commit" }),
   ];
