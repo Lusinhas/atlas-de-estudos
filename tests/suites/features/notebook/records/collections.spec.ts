@@ -81,8 +81,9 @@ async function reset(page: Page) {
   const clear = page.locator('[data-filter-bar="caderno"] .filters-clear');
 
   if (await clear.isVisible()) {
+    await expect(clear).toHaveAccessibleName("Limpar filtros");
     await expect(clear).toHaveCSS("animation-name", "filters-enter");
-    await clear.getByRole("link", { name: "Limpar filtros" }).click();
+    await clear.click();
     return "bar";
   }
 
