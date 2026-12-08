@@ -52,9 +52,9 @@
 }
 
 .chip > .count {
-  color: inherit;
+  color: var(--text);
+  font-weight: var(--weight-strong);
   font-variant-numeric: tabular-nums;
-  opacity: 0.72;
 }
 
 .chip > .icon[data-glyph="close"] {

@@ -1,12 +1,13 @@
 .filters-open {
-  --button-surface: transparent;
-  --button-line: var(--line-strong);
-  --button-ink: var(--text-soft);
+  --button-surface: var(--surface);
+  --button-line: var(--control-line);
+  --button-ink: var(--text);
   max-width: 20rem;
   padding-inline: var(--space-3);
+  font-size: var(--size-label);
   font-weight: var(--weight-medium);
   anchor-name: var(--anchor);
-  box-shadow: none;
+  box-shadow: inset 0 1px 2px var(--well-shadow);
 }
 
 .filters-caption {
@@ -20,9 +21,14 @@
   font-weight: var(--weight-strong);
 }
 
+.filters-facet[data-active] .filters-caption {
+  color: var(--text-soft);
+  font-weight: 400;
+}
+
 .filters-open > .icon[data-glyph="down"] {
   flex: none;
-  color: var(--text-faint);
+  color: var(--text-soft);
   transition: rotate var(--duration-base) var(--ease-snap);
 }
 
@@ -57,7 +63,7 @@
   width: calc(var(--control-height) - 2px);
   border-inline-start: 1px solid var(--line-strong);
   border-radius: 0 calc(var(--radius-m) - 1px) calc(var(--radius-m) - 1px) 0;
-  color: var(--choice-ink);
+  color: var(--text-soft);
   transition:
     background-color var(--tint-time) var(--ease-out),
     color var(--tint-time) var(--ease-out);
@@ -73,4 +79,15 @@
 
 .filters-facet[data-active] > .filters-open:focus-visible {
   outline-offset: -2px;
+}
+
+.filters-facet:not([data-active]) > .filters-open:hover {
+  --button-surface: var(--surface);
+  --button-line: var(--text-faint);
+  box-shadow: inset 0 1px 2px var(--well-shadow);
+}
+
+.filters-facet:not([data-active]):has(> .filters-menu:popover-open) > .filters-open {
+  --button-surface: var(--choice);
+  --button-line: var(--choice-line);
 }
