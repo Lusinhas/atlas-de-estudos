@@ -7,8 +7,6 @@
   </a>
 </p>
 
-<p align="center">Um exemplo de plataforma educacional.</p>
-
 ## Começar
 
 O [Atlas de Estudos](https://atlas.lucinhas.workers.dev/) pode ser aberto diretamente no navegador. Para rodar sua própria cópia, siga os passos abaixo.
