@@ -76,6 +76,7 @@ export function Header(props: HeaderProps) {
 
 interface PublicBarProps {
   registration?: boolean;
+  entry?: boolean;
   sections?: boolean;
 }
 
@@ -92,7 +93,9 @@ const anchors: ReadonlyArray<readonly [string, string]> = [
   ["/#sobre-o-atlas", "Perguntas frequentes"],
 ];
 
-export function PublicBar({ registration = false, sections = false }: PublicBarProps) {
+export function PublicBar(props: PublicBarProps) {
+  const { registration = false, sections = false, entry = false } = props;
+
   return (
     <header className="mast mast-public">
       <div className="wrap mast-bar">
@@ -108,15 +111,17 @@ export function PublicBar({ registration = false, sections = false }: PublicBarP
         </nav>
         <div className="mast-end">
           <Preferences />
-          {registration && (
+          {registration && !entry && (
             <a className="button quiet" href="/?conta=cadastro">
               Criar conta
             </a>
           )}
-          <a className="button primary" href="/?conta=entrar">
-            <Icon name="login" size={16} />
-            Entrar
-          </a>
+          {!entry && (
+            <a className="button primary" href="/?conta=entrar">
+              <Icon name="login" size={16} />
+              Entrar
+            </a>
+          )}
         </div>
       </div>
     </header>

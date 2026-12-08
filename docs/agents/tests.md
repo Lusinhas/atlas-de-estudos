@@ -83,8 +83,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
           - **computador/**
             - [caderno.png](../../tests/suites/features/navigation/controls/snapshots/computador/caderno.png) — Registra o atalho do caderno no computador.
       - **frame/**
-        - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas.
-        - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, capa do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.
+        - [credits.spec.ts](../../tests/suites/features/navigation/frame/credits.spec.ts) — Confere que a página não tem rodapé, que o menu **Mais** abre e fecha sem JavaScript com a documentação da API e leva aos créditos, e o acesso sem JavaScript à autoria e às licenças pelo link da seção Sobre o Atlas, com **Ver créditos das artes** na resposta sobre a autoria.
+        - [header.spec.ts](../../tests/suites/features/navigation/frame/header.spec.ts) — Verifica navegação pelo teclado, ícone do curso do curso, enunciado disponível sem JavaScript e a busca do cabeçalho livre dos atalhos em qualquer largura.
       - **motion/**
         - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere que a seleção das áreas editoriais desliza só na página de origem e muda sem deslizar com movimento reduzido.
         - [motion.spec.ts](../../tests/suites/features/navigation/motion/motion.spec.ts) — Confere a direção das transições entre seções e o comportamento quando o estudante prefere movimento reduzido.

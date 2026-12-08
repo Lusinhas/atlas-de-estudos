@@ -1,5 +1,5 @@
 import { type Mesh, type Point, spot } from "~/ui/scene/geometry";
-import { tone } from "~/ui/scene/palette";
+import { finish, tone } from "~/ui/scene/palette";
 import { box, drum, lathe, leaves, quarter } from "~/ui/scene/solids";
 
 type Book = { at: Point; yaw: number; size: Point; cover: number };
@@ -11,6 +11,7 @@ const inset = 0.06;
 const spine = 1.5;
 const leaf = 0.9;
 const backing: Point = [spine + 0.06, 0.04, leaf + 0.04];
+const minor = tone.paper | finish.minor;
 const block: Point = [spine, 0.12, leaf - 0.04];
 
 const books: Book[] = [
@@ -35,11 +36,11 @@ function closed(mesh: Mesh, slab: Slab, book: Book) {
   slab(cover, [0, (board - height) / 2, 0], [length, board, width]);
   slab(cover, [0, (height - board) / 2, 0], [length, board, width]);
   slab(
-    tone.wash,
+    tone.wash | finish.minor,
     [length * 0.22, -0.02, width / 2 - inset + 0.012],
     [0.1, height * 0.86, 0.014],
   );
-  mesh.place(tone.paper, spot(at, yaw, 0, [0, 0, middle]), [0, yaw, 0]);
+  mesh.place(minor, spot(at, yaw, 0, [0, 0, middle]), [0, yaw, 0]);
   leaves(mesh, length - inset * 2, height - board * 2, width - inset - 0.02);
   mesh.place(
     cover,
@@ -79,7 +80,7 @@ function half(slab: Slab, side: number) {
     ];
     const size: Point = [spine - 0.03 * sheet, 0.012, leaf - 0.06 - 0.04 * sheet];
 
-    slab(tone.paper, offset, size, lean);
+    slab(minor, offset, size, lean);
   }
 }
 

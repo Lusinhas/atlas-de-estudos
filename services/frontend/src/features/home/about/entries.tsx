@@ -27,14 +27,14 @@ export function entries(access?: Access): Question[] {
       : [
           "notebook",
           "Preciso criar uma conta para estudar?",
-          "Você pode ler aulas, resolver exercícios e escrever redações diretamente no navegador. Seu caderno guarda o que você registrar neste aparelho.",
+          "Você pode ler aulas, resolver exercícios e escrever redações diretamente no navegador. Para guardar anotações, respostas e progresso no caderno, entre com sua conta: ele acompanha você em qualquer aparelho.",
           "Conhecer o caderno",
           "/caderno",
         ],
     [
       "devices",
       "Como uso o caderno em outro aparelho?",
-      "Entre com a sua conta no outro aparelho. O caderno acompanha a conta, com as anotações, as respostas e o progresso.",
+      "Entre com a mesma conta no outro aparelho; o caderno sincroniza sozinho, em tempo real, com as anotações, as respostas e o progresso.",
       "Abrir meu caderno",
       "/caderno",
     ],
@@ -48,7 +48,7 @@ export function entries(access?: Access): Question[] {
         <a href="/fonts/schibsted/OFL.txt">Schibsted Grotesk</a> e os{" "}
         <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>.
       </>,
-      "Obras e licenças",
+      "Ver créditos das artes",
       illustrationCredit.worksUrl,
     ],
   ];

@@ -3,10 +3,17 @@ import type { Contact } from "~/ui/scene/floor";
 import type { Model } from "~/ui/scene/geometry";
 import type { Orbit } from "~/ui/scene/motion";
 import { tone } from "~/ui/scene/palette";
+import type { Style } from "~/ui/scene/pen";
 import { Bodies } from "./bodies";
-import { Strokes, type Style } from "./strokes";
+import { Strokes } from "./strokes";
 
 export type Surface = HTMLCanvasElement | OffscreenCanvas;
+
+export type Bench = {
+  canvas: Surface;
+  gl: WebGLRenderingContext;
+  pipeline: Pipeline;
+};
 
 const options: WebGLContextAttributes = {
   alpha: true,
@@ -18,8 +25,20 @@ const options: WebGLContextAttributes = {
   powerPreference: "low-power",
 };
 
-export function context(canvas: Surface) {
-  return canvas.getContext("webgl", options) as WebGLRenderingContext | null;
+export function context(canvas: Surface, stencil = false) {
+  const settings = { ...options, stencil };
+
+  return canvas.getContext("webgl", settings) as WebGLRenderingContext | null;
+}
+
+export function bench(): Bench | null {
+  const canvas =
+    typeof OffscreenCanvas === "function"
+      ? new OffscreenCanvas(1, 1)
+      : document.createElement("canvas");
+  const gl = context(canvas, true);
+
+  return gl ? { canvas, gl, pipeline: new Pipeline(gl) } : null;
 }
 
 export class Pipeline {
@@ -60,7 +79,7 @@ export class Pipeline {
     const gl = this.gl;
 
     gl.viewport(0, 0, gl.drawingBufferWidth, gl.drawingBufferHeight);
-    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
     this.bodies.draw(orbit);
     this.strokes.draw(orbit);
   }
