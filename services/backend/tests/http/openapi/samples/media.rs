@@ -28,4 +28,23 @@ pub(super) fn verify(site: &Site, doc: &Value) {
             .starts_with("bytes 0-3/")
     );
     assert_eq!(response.body_mut().read_to_vec().unwrap(), b"<svg");
+    revalidate(site, path);
+}
+
+fn revalidate(site: &Site, path: &str) {
+    let mut whole = site.get(path, &[]);
+    let headers = whole.headers().clone();
+    let body = whole.body_mut().read_to_vec().unwrap();
+    let etag = headers["etag"].to_str().unwrap();
+
+    assert_eq!(whole.status(), 200);
+    assert_eq!(headers["content-length"], body.len().to_string().as_str());
+    assert_eq!(headers["accept-ranges"], "bytes");
+    assert!(body.starts_with(b"<svg"));
+    assert_eq!(site.get(path, &[("if-none-match", etag)]).status(), 304);
+
+    let head = site.head(path, &[]);
+
+    assert_eq!(head.headers()["etag"], etag);
+    assert_eq!(head.headers()["last-modified"], headers["last-modified"]);
 }

@@ -17,7 +17,7 @@ pub(super) fn append(
     data: &Value,
     previous: Option<&Value>,
 ) -> Result<()> {
-    choices::answer(data, previous)?;
+    answer(data, previous)?;
 
     let choices = choices::changed(data, previous)?;
     let solution = solution::changed(data, previous)?;
