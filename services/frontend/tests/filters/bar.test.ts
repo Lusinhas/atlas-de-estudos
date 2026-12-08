@@ -95,3 +95,22 @@ test("escreve as contagens com o separador de milhar brasileiro", () => {
 
   expect(html).toContain('<span class="filters-count">12.345</span>');
 });
+
+test("leva a ordenação ao fim da barra sem contá-la como filtro", () => {
+  const order = {
+    name: "ordem",
+    label: "Ordenar",
+    all: "Mais recentes",
+    align: "end" as const,
+    options: [{ value: "antigas", label: "Mais antigas" }],
+  };
+  const html = render("?ordem=antigas", { facets: [order] });
+
+  expect(html).toContain('class="filters-end"');
+  expect(html).toContain("Ordenar: <strong>Mais antigas</strong>");
+  expect(html).not.toContain("Remover filtro Ordenar:");
+  expect(html).toContain('data-clear="empty"');
+  expect(render("", { facets: [order] })).toContain(
+    "Ordenar: <strong>Mais recentes</strong>",
+  );
+});

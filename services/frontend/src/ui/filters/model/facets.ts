@@ -11,6 +11,7 @@ export interface Facet {
   all?: string;
   multiple?: boolean;
   more?: boolean;
+  align?: "end";
 }
 
 export interface Applied {

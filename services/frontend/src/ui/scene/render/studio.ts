@@ -1,6 +1,7 @@
+import { type Bench, bench } from "~/ui/scene/gpu";
 import { Orbit } from "~/ui/scene/motion";
 import { onScheme, sample } from "~/ui/scene/palette";
-import { aim, type Bench, bench, density, fit, present, type Shot } from "./raster";
+import { aim, density, fit, present, type Shot } from "./raster";
 
 type Job = Shot & { target: HTMLCanvasElement };
 

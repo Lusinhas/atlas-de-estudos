@@ -527,7 +527,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo e os dados rotulados depois das superfícies.
 - [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` com cabeçalho rebaixado, sem barra colorida, rótulo `.sheet-label`, número `.sheet-number`, corpo, rodapé, divisor interno e as variantes de leitura e discreta, além da pilha `.sheet-stack`.
-- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com rótulo acima e valor em algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
+- [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference` e a linha de ações `.action-row`.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 
@@ -622,7 +622,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/filters/index.ts) — Carrega a barra de filtros, os botões de cada filtro e os menus ancorados.
 - [bar.css](../../services/frontend/src/styles/ui/filters/bar.css) — Põe a barra `.filters` numa caixa com o mesmo intervalo `--gap-bar` entre todos os controles: a busca de lupa interna, os botões dos filtros e, depois de um fio, **Limpar filtros**. No celular deixa só a busca e o botão **Filtros**.
-- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões discretos dos filtros com a seta que gira ao abrir e as reticências, e une o valor escolhido e o botão de remover num só controle no tom suave de seleção, com a mesma altura dos outros e um fio entre as partes.
+- [facet.css](../../services/frontend/src/styles/ui/filters/facet.css) — Desenha os botões dos filtros com o aspecto dos campos (superfície, borda de 1 px que se reforça ao passar o ponteiro, rótulo de 14 px e seta de 16 px em `--text-soft` que gira ao abrir), no tom suave de seleção quando abertos ou escolhidos, e une o valor escolhido, com o rótulo discreto e o valor em negrito, e o botão de remover num só controle com um fio entre as partes.
 - [menu.css](../../services/frontend/src/styles/ui/filters/menu.css) — Ancora o menu `.filters-menu` ao botão pelo posicionamento por âncora, com centralização quando o navegador não o oferece, e organiza a busca, a lista rolável numa coluna que corta os rótulos longos com reticências, a marca da opção escolhida, que entra com uma escala curta, as contagens e o aviso de nenhuma opção.
 
 ### [ui/refine/](../../services/frontend/src/styles/ui/refine/)
@@ -649,9 +649,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/scene/](../../services/frontend/src/styles/ui/scene/)
 
 - [index.ts](../../services/frontend/src/styles/ui/scene/index.ts) — Carrega a moldura das cenas 3D na folha compartilhada, antes dos ícones de categorias e disciplinas.
-- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área e o tom claro do destaque, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
+- [frame.css](../../services/frontend/src/styles/ui/scene/frame.css) — Define os tokens do traço técnico, com tinta escura sobre papel quente no tema claro, giz claro sobre carvão no escuro, aguada, destaque por área o tom claro do destaque e a cor `--scene-glyph` do traço de ícone, que parte de `--text-soft` e aceita `currentColor`, reserva a caixa de `--scene-size` na proporção `--scene-ratio`, encolhe com o contêiner sem transbordar, mesmo em trilhas de grade automáticas, e revela o canvas com `--duration-slow` depois do primeiro quadro.
 
 ### [ui/emblem/](../../services/frontend/src/styles/ui/emblem/)
 
 - [index.ts](../../services/frontend/src/styles/ui/emblem/index.ts) — Carrega a caixa dos ícones de categorias e disciplinas por último na folha compartilhada.
-- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.
+- [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção, desenha o ladrilho compacto do traço de ícone com borda de 1 px, cantos `--radius-m` e fundo `--raised`, com a imagem própria recuada e de cantos arredondados, e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.

@@ -17,14 +17,14 @@ export function Scene(props: SceneProps) {
   const width = props.width ?? props.size ?? 240;
   const height = props.height ?? props.size ?? width;
   const settings = resolve(props.model, props);
-  const { model, preset, still, orbit, floor } = settings;
+  const { model, preset, still, orbit, floor, variant } = settings;
 
   useEffect(() => {
     const element = frame.current;
-    const chosen = { model, preset, still, orbit, floor };
+    const chosen = { model, preset, still, orbit, floor, variant };
 
     return element ? watch(element, chosen) : undefined;
-  }, [model, preset, still, orbit, floor]);
+  }, [model, preset, still, orbit, floor, variant]);
 
   return (
     <div
@@ -34,7 +34,11 @@ export function Scene(props: SceneProps) {
       {...naming(props.label)}
       {...marks(settings)}
     >
-      <canvas key={`${model}:${still}`} width={pixels(width)} height={pixels(height)} />
+      <canvas
+        key={`${model}:${still}:${variant}`}
+        width={pixels(width)}
+        height={pixels(height)}
+      />
     </div>
   );
 }

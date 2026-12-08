@@ -1191,8 +1191,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/filters/bar/](../../services/frontend/src/ui/filters/bar/)**
 
-- [index.ts](../../services/frontend/src/ui/filters/bar/index.ts) — Expõe a barra de filtros e o menu de cada filtro.
+- [index.ts](../../services/frontend/src/ui/filters/bar/index.ts) — Expõe a barra de filtros, seus grupos e o menu de cada filtro.
 - [bar.tsx](../../services/frontend/src/ui/filters/bar/bar.tsx) — Monta o formulário numa caixa com a busca de lupa interna, os botões dos filtros, **Mais filtros**, o botão **Filtros** do celular e a folha (só quando há filtros ou campos extras), **Limpar filtros**, as etiquetas aplicadas, a folha, os parâmetros preservados e o total, guardado fora da vista para a região que o anuncia depois de cada atualização.
+- [groups.tsx](../../services/frontend/src/ui/filters/bar/groups.tsx) — Agrupa à esquerda os botões dos filtros e **Mais filtros** e, no fim da barra, os filtros com `align: "end"`, como a ordenação, que mostram sempre o valor atual e não contam como filtro aplicado.
 - [menu.tsx](../../services/frontend/src/ui/filters/bar/menu.tsx) — Desenha o botão de um filtro com o valor escolhido, o botão de remover acoplado e o menu ancorado da Popover API.
 - [options.tsx](../../services/frontend/src/ui/filters/bar/options.tsx) — Lista as opções do menu como links com a consulta inteira, a marca na escolhida, as contagens e, nas listas longas, a busca e o aviso de nenhuma opção.
 
@@ -1289,8 +1290,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/emblem/index.ts) — Expõe o ícone de categorias e disciplinas, a escolha entre as opções recebidas, a leitura do formato da API e as ilhas das listagens estáticas.
 - [model.ts](../../services/frontend/src/ui/emblem/model.ts) — Valida o ícone recebido da API, escolhe a primeira opção válida com o livro como ícone neutro e monta o endereço codificado da imagem própria.
-- [view.tsx](../../services/frontend/src/ui/emblem/view.tsx) — Desenha o ícone numa caixa quadrada: um objeto 3D parado com o nome em português ou uma imagem própria com o texto alternativo, ambos decorativos quando o texto ao lado já nomeia o item.
-- [listing.ts](../../services/frontend/src/ui/emblem/listing.ts) — Encontra os ícones 3D do HTML de uma listagem sem hidratação e prepara a cena de cada um para ser hidratada no próprio lugar.
+- [view.tsx](../../services/frontend/src/ui/emblem/view.tsx) — Desenha o ícone numa caixa quadrada: um objeto 3D parado com o nome em português ou uma imagem própria com o texto alternativo, ambos decorativos quando o texto ao lado já nomeia o item. Com `variant="glyph"`, a caixa vira um ladrilho compacto e o traço de ícone ocupa 60% dela, como 24 px numa caixa de 40 px.
+- [listing.ts](../../services/frontend/src/ui/emblem/listing.ts) — Encontra os ícones 3D do HTML de uma listagem sem hidratação e prepara a cena de cada um para ser hidratada no próprio lugar, com o traço de ícone quando a caixa traz `data-variant="glyph"`.
 
 **[ui/about/](../../services/frontend/src/ui/about/)**
 
@@ -1339,7 +1340,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
 - [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe a barra superior, os atalhos, a conexão e as preferências.
-- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão e, só para quem não entrou, **Aparência**. A conta fica no pé do menu lateral, que vem logo depois e recebe o menu de configurações da página quando há um. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** quando o cadastro está aberto e **Entrar**.
+- [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão e, só para quem não entrou, **Aparência**. A conta fica no pé do menu lateral, que vem logo depois e recebe o menu de configurações da página quando há um. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência** e, fora das telas de entrada e cadastro, **Criar conta** quando o cadastro está aberto e **Entrar**.
 - [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** e **Entrar** como atalhos com nome acessível, dica e estado atual.
 - [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Mostra o aviso **Sem conexão** na barra, com ícone, rótulo e explicação para leitores de tela, apenas quando a raiz recebe `data-offline`, e abre o painel **Aparência** pelo botão da barra.
 
@@ -1423,13 +1424,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[ui/scene/](../../services/frontend/src/ui/scene/)**
 
-- [index.ts](../../services/frontend/src/ui/scene/index.ts) — Expõe o componente `Scene`, as chaves `models` com os nomes `labels` em português, a validação `isModel` e os tipos `Model` e `Preset`, sem incluir o renderizador no módulo da página.
+- [index.ts](../../services/frontend/src/ui/scene/index.ts) — Expõe o componente `Scene`, as chaves `models` com os nomes `labels` em português, a validação `isModel` e os tipos `Model`, `Preset` e `Variant`, sem incluir o renderizador no módulo da página.
 
 **[ui/scene/view/](../../services/frontend/src/ui/scene/view/)**
 
 - [index.ts](../../services/frontend/src/ui/scene/view/index.ts) — Expõe o componente das cenas.
 - [scene.tsx](../../services/frontend/src/ui/scene/view/scene.tsx) — Renderiza no servidor a caixa de `--scene-size` com a proporção de `width` e `height`, o canvas no tamanho da caixa e os atributos das escolhas. Sem `label`, a caixa fica oculta dos leitores de tela; com `label`, vira uma imagem nomeada.
-- [settings.ts](../../services/frontend/src/ui/scene/view/settings.ts) — Resolve os padrões de cada predefinição, inclusive a sombra hachurada da abertura e dos ícones parados, e grava as escolhas em atributos `data-` usados pelas folhas de estilo e pelos testes.
+- [settings.ts](../../services/frontend/src/ui/scene/view/settings.ts) — Resolve os padrões de cada predefinição, inclusive a sombra hachurada da abertura e dos ícones parados e o traço de ícone, sempre parado e sem sombra, e grava as escolhas em atributos `data-` usados pelas folhas de estilo e pelos testes.
 - [loader.ts](../../services/frontend/src/ui/scene/view/loader.ts) — Espera a cena entrar na tela e o navegador ficar ocioso para importar o renderizador uma única vez, impede ativações duplicadas do mesmo canvas e mantém a caixa vazia quando o módulo, o `IntersectionObserver` ou o `ResizeObserver` faltam.
 
 **[ui/scene/presets/](../../services/frontend/src/ui/scene/presets/)**
@@ -1444,21 +1445,21 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [clock.ts](../../services/frontend/src/ui/scene/render/clock.ts) — Conduz um único laço de quadros para as cenas animadas, pausa as que saem da tela e a aba oculta e desenha um só quadro parado com movimento reduzido ou com `data-motion="paused"` no documento, observado por um único `MutationObserver`.
 - [stage.ts](../../services/frontend/src/ui/scene/render/stage.ts) — Mantém o contexto WebGL de uma cena animada, ajusta a resolução à caixa e à densidade da tela com um `ResizeObserver`, relê as cores quando o tema muda, revela o canvas depois do primeiro quadro e refaz os recursos quando o contexto perdido é restaurado.
 - [studio.ts](../../services/frontend/src/ui/scene/render/studio.ts) — Desenha os ícones parados num único contexto fora da tela com pelo menos o dobro de pixels, transfere cada quadro para o canvas do ícone em lotes de até 8 ms, redesenha os ícones montados quando o tema muda e libera o contexto depois de dois segundos ociosos.
-- [raster.ts](../../services/frontend/src/ui/scene/render/raster.ts) — Calcula a resolução pela caixa e pela densidade da tela, limitada a 1,6 milhão de pixels, escolhe a espessura do traço, a distância entre as hachuras e o nível de detalhe pelo tamanho do ícone e entrega o quadro ao canvas visível.
+- [raster.ts](../../services/frontend/src/ui/scene/render/raster.ts) — Calcula a resolução pela caixa e pela densidade da tela, limitada a 1,6 milhão de pixels, monta a câmera e o estilo de cada quadro e entrega o quadro ao canvas visível.
 
 **[ui/scene/gpu/](../../services/frontend/src/ui/scene/gpu/)**
 
-- [index.ts](../../services/frontend/src/ui/scene/gpu/index.ts) — Expõe o contexto WebGL, o pipeline, a montagem dos traços e o estilo do desenho.
-- [pipeline.ts](../../services/frontend/src/ui/scene/gpu/pipeline.ts) — Abre o contexto com antisserrilhamento e transparência e compõe, a cada quadro, a sombra hachurada, os corpos, o contorno e os traços de tinta.
-- [bodies.ts](../../services/frontend/src/ui/scene/gpu/bodies.ts) — Desenha o preenchimento em papel com hachuras, a sombra de contato e o contorno por casco invertido com largura constante na tela, afastado em profundidade para não atravessar faces finas.
-- [strokes.ts](../../services/frontend/src/ui/scene/gpu/strokes.ts) — Transforma cada aresta e linha de detalhe em quatro cantos com largura constante na tela, esconde os traços cobertos pelo objeto e omite os detalhes finos nos ícones pequenos.
+- [index.ts](../../services/frontend/src/ui/scene/gpu/index.ts) — Expõe o contexto WebGL, o contexto compartilhado dos ícones parados, o pipeline e a montagem dos traços.
+- [pipeline.ts](../../services/frontend/src/ui/scene/gpu/pipeline.ts) — Abre o contexto com antisserrilhamento e transparência, abre o contexto compartilhado dos ícones parados fora da tela e com estêncil e compõe, a cada quadro, a sombra hachurada, os corpos, o contorno e os traços de tinta.
+- [bodies.ts](../../services/frontend/src/ui/scene/gpu/bodies.ts) — Desenha o preenchimento em papel com hachuras, a sombra de contato e o contorno por casco invertido com largura constante na tela, afastado em profundidade para não atravessar faces finas. No traço de ícone, as faces ficam transparentes, menos as do destaque, e o estêncil limita o contorno à silhueta externa e aos vãos.
+- [strokes.ts](../../services/frontend/src/ui/scene/gpu/strokes.ts) — Transforma cada aresta e linha de detalhe em quatro cantos com largura constante na tela, esconde os traços cobertos pelo objeto e omite os traços mais leves que o limite do estilo, como os detalhes finos dos ícones pequenos e as arestas das peças secundárias no traço de ícone.
 - [program.ts](../../services/frontend/src/ui/scene/gpu/program.ts) — Compila e liga um programa, acompanha a compilação paralela quando o navegador a oferece e liga os atributos do buffer de cada passagem.
 
 **[ui/scene/glsl/](../../services/frontend/src/ui/scene/glsl/)**
 
-- [index.ts](../../services/frontend/src/ui/scene/glsl/index.ts) — Monta os shaders GLSL ES 1.0, com derivadas para suavizar as hachuras quando o navegador oferece a extensão.
-- [vertex.ts](../../services/frontend/src/ui/scene/glsl/vertex.ts) — Define os atributos e os uniformes dos corpos e o vertex shader, que também expande o contorno na direção da normal média de cada vértice.
-- [surface.ts](../../services/frontend/src/ui/scene/glsl/surface.ts) — Define a luz vinda de cima e da esquerda, a rampa de três tons, as hachuras simples e cruzadas presas ao objeto, a sombra hachurada do chão e o contorno em tinta.
+- [index.ts](../../services/frontend/src/ui/scene/glsl/index.ts) — Monta os shaders GLSL ES 1.0 e liga as derivadas que suavizam as hachuras quando o navegador oferece a extensão.
+- [vertex.ts](../../services/frontend/src/ui/scene/glsl/vertex.ts) — Define os atributos e os uniformes dos corpos e o vertex shader, que lê o tom e os acabamentos de cada material e expande o contorno na direção da normal média de cada vértice.
+- [surface.ts](../../services/frontend/src/ui/scene/glsl/surface.ts) — Define a luz vinda de cima e da esquerda, a rampa de três tons, as hachuras simples e cruzadas presas ao objeto, a sombra hachurada do chão, o contorno em tinta e, no traço de ícone, as faces transparentes com o destaque chapado.
 - [stroke.ts](../../services/frontend/src/ui/scene/glsl/stroke.ts) — Define os shaders dos traços de tinta, com largura em pixels e um pequeno avanço na direção da câmera para que as arestas visíveis apareçam sobre as faces.
 
 **[ui/scene/camera/](../../services/frontend/src/ui/scene/camera/)**
@@ -1473,7 +1474,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/scene/motion/index.ts) — Expõe a composição de matrizes, a coreografia, as predefinições e as regras de agenda.
 - [policy.ts](../../services/frontend/src/ui/scene/motion/policy.ts) — Define o contrato das cenas agendadas e decide quando um quadro vence no limite de 30 por segundo, quanto o tempo avança depois de uma pausa e quando a pausa global ou o movimento reduzido pedem um quadro parado.
-- [rig.ts](../../services/frontend/src/ui/scene/motion/rig.ts) — Resolve as predefinições `band`, `hero` e de ícone parado em campo de visão, elevação, distância, giro, balanço, órbitas, chão e regra de enquadramento.
+- [rig.ts](../../services/frontend/src/ui/scene/motion/rig.ts) — Resolve as predefinições `band`, `hero`, de ícone parado e de traço de ícone, este mais frontal e com 82% da caixa, em campo de visão, elevação, distância, giro, balanço, órbitas, chão e regra de enquadramento.
 - [orbit.ts](../../services/frontend/src/ui/scene/motion/orbit.ts) — Calcula, sem alocar memória a cada quadro, o giro e o balanço do objeto principal e, na faixa, as órbitas das quatro cópias menores e mais escuras.
 - [matrix.ts](../../services/frontend/src/ui/scene/motion/matrix.ts) — Compõe matrizes de pose, perspectiva com proporção e produtos de matrizes.
 
@@ -1481,8 +1482,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/scene/geometry/index.ts) — Expõe a malha, os formatos de vértice e de traço, o ponto mais baixo e o posicionamento relativo de peças.
 - [mesh.ts](../../services/frontend/src/ui/scene/geometry/mesh.ts) — Acumula as peças com posição, normal e material, registra linhas de detalhe com peso e, ao fechar cada peça, extrai as arestas de tinta e as normais do contorno.
-- [edges.ts](../../services/frontend/src/ui/scene/geometry/edges.ts) — Marca como aresta de tinta as dobras acima de 32°, as bordas abertas e as divisas entre materiais e calcula a normal média ponderada pelo ângulo de cada vértice da peça.
-- [space.ts](../../services/frontend/src/ui/scene/geometry/space.ts) — Compõe o referencial de cada peça, gira normais com a escala inversa, calcula a normal de cada face e posiciona pontos num referencial girado e inclinado.
+- [edges.ts](../../services/frontend/src/ui/scene/geometry/edges.ts) — Marca como aresta de tinta as dobras acima de 32°, as bordas abertas e as divisas entre materiais, dá peso menor às arestas das peças secundárias e calcula a normal média ponderada pelo ângulo de cada vértice da peça.
+- [space.ts](../../services/frontend/src/ui/scene/geometry/space.ts) — Compõe o referencial de cada peça, gira normais com a escala inversa, calcula a normal de cada face e o ângulo de cada canto e posiciona pontos num referencial girado e inclinado.
 - [bounds.ts](../../services/frontend/src/ui/scene/geometry/bounds.ts) — Centraliza a malha e os traços pela caixa envolvente e os inscreve na esfera unitária.
 
 **[ui/scene/solids/](../../services/frontend/src/ui/scene/solids/)**
@@ -1492,6 +1493,11 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [lathe.ts](../../services/frontend/src/ui/scene/solids/lathe.ts) — Gera sólidos de revolução em qualquer eixo, com normais suaves nas curvas e quinas vivas nas dobras do perfil.
 - [ring.ts](../../services/frontend/src/ui/scene/solids/ring.ts) — Gera anéis, tubos em arco e o perfil de lombada usado pelos livros.
 - [sphere.ts](../../services/frontend/src/ui/scene/solids/sphere.ts) — Subdivide o icosaedro com normais suaves, escolhe o material de cada face pela direção do seu centro e expõe as doze direções dos vértices.
+
+**[ui/scene/pen/](../../services/frontend/src/ui/scene/pen/)**
+
+- [index.ts](../../services/frontend/src/ui/scene/pen/index.ts) — Expõe o estilo do desenho.
+- [style.ts](../../services/frontend/src/ui/scene/pen/style.ts) — Escolhe, pelo tamanho da caixa, a espessura do contorno e dos traços internos, a distância entre as hachuras, a hachura cruzada e o peso mínimo dos traços. O traço de ícone usa contorno de 1 a 1,5 px, de 20 a 32 px, traços internos a 70% do contorno e só as arestas de peso 1.
 
 **[ui/scene/floor/](../../services/frontend/src/ui/scene/floor/)**
 
@@ -1529,7 +1535,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/scene/palette/](../../services/frontend/src/ui/scene/palette/)**
 
 - [index.ts](../../services/frontend/src/ui/scene/palette/index.ts) — Expõe os tons, os acabamentos, a leitura dos tokens e a observação do tema.
-- [tone.ts](../../services/frontend/src/ui/scene/palette/tone.ts) — Define os tons papel, aguada, tinta, destaque e tom claro e os acabamentos com e sem hachura.
+- [tone.ts](../../services/frontend/src/ui/scene/palette/tone.ts) — Define os tons papel, aguada, tinta, destaque e tom claro, os acabamentos com e sem hachura e a marca das peças secundárias, que o traço de ícone omite.
 - [color.ts](../../services/frontend/src/ui/scene/palette/color.ts) — Converte `--scene-paper`, `--scene-wash`, `--scene-ink`, `--scene-area` e `--scene-tint` lidos em hexadecimal, `rgb()` ou `color(srgb)` na paleta do shader.
 - [probe.ts](../../services/frontend/src/ui/scene/palette/probe.ts) — Resolve os tokens num elemento temporário dentro da cena, para que `light-dark()` e `color-mix()` cheguem ao shader já calculados no tema e na área da página.
 - [scheme.ts](../../services/frontend/src/ui/scene/palette/scheme.ts) — Avisa as cenas quando `data-theme` ou a preferência de cor do sistema mudam, com um único `MutationObserver`.
