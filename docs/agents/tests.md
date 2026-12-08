@@ -121,6 +121,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente, já com o esqueleto sobreposto estilizado e as fontes carregadas, tem a altura do estado vazio e que os estados vazios padrão do caderno de erros e da revisão separam título e texto pelo espaço da grade.
       - **resume/**
         - [home.spec.ts](../../tests/suites/features/notebook/resume/home.spec.ts) — Num navegador novo da mesma conta, segura a primeira troca do caderno e confere que **Continuar estudando** espera com o esqueleto, sem o estado vazio, e que **Para hoje** mostra a espera dentro da caixa; quando a troca chega, confere as linhas com o ladrilho e os erros para revisar, também com o ladrilho, todos na mesma coluna. Confere também que a aula concluída e a atividade do treino da mesma aula ocupam uma só linha do caderno e que remover a linha apaga as duas.
+        - [expired.spec.ts](../../tests/suites/features/notebook/resume/expired.spec.ts) — Responde uma vez `409 CURSOR_EXPIRED` à leitura com cursor e confere que o caderno lê a conta desde o início, mostra a mensagem do servidor no aviso de sincronização e mantém os registros.
         - [pages.spec.ts](../../tests/suites/features/notebook/resume/pages.spec.ts) — Num navegador novo da mesma conta, segura a primeira troca e confere que **Meu caderno** fica no estado pendente, sem **Comece seu caderno**, e que o caderno de erros fica em **Abrindo o caderno de erros…**, sem **Nenhuma questão classificada**, até a troca trazer os registros.
         - [records.ts](../../tests/suites/features/notebook/resume/records.ts) — Reúne os registros da aula, da atividade do treino e do erro classificado, grava esses registros no aparelho, espera até 15 s que cheguem ao caderno da conta, qualquer que seja o carregamento que os envie, e abre um navegador novo com a mesma sessão e a primeira troca segura.
     - **practice/**
@@ -151,9 +152,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **sync/**
         - [question.spec.ts](../../tests/suites/features/practice/sync/question.spec.ts) — Responde uma questão, salva o motivo, a marca de revisão e a anotação e, num navegador novo da mesma conta com a primeira troca do caderno retida, confere “Consultando o seu caderno…”, **Registrar resposta** e **Revisar depois** indisponíveis e o campo de anotação vazio só para leitura com **Salvar anotação** indisponível; liberada a troca, a questão mostra a resposta incorreta, **Atualizar resposta**, o motivo, a marca e a anotação.
       - **writing/**
+        - [devices.spec.ts](../../tests/suites/features/practice/writing/devices.spec.ts) — Com a primeira troca retida num segundo aparelho, confere o rascunho em **Abrindo rascunho** só para leitura e, liberada a troca, o texto do primeiro aparelho; depois, com os dois aparelhos mudando o rascunho, confere que os dois textos chegam à conta.
         - [library.spec.ts](../../tests/suites/features/practice/writing/library.spec.ts) — Compara as linhas de propostas e modelos com a linha de Provas e mantém a tecla do repertório na linha do título.
         - [tabs.spec.ts](../../tests/suites/features/practice/writing/tabs.spec.ts) — Confere que a aba aberta da oficina usa a marca `--nav-current` e o texto `--text`, pelas cores computadas e pela cor predominante da captura, com e sem movimento.
-        - [workshop.spec.ts](../../tests/suites/features/practice/writing/workshop.spec.ts) — Indica a seção aberta, registra o rascunho da atividade e o salvamento automático com a hora para um estudante conectado, alterna **Proposta | Rascunho** no celular, confere as abas inteiras em 320 px e a moldura do repertório e da atividade inexistente.
+        - [workshop.spec.ts](../../tests/suites/features/practice/writing/workshop.spec.ts) — Indica a seção aberta, registra o rascunho da atividade com **Salvo na sua conta** e o salvamento automático com a hora para um estudante conectado, alterna **Proposta | Rascunho** no celular, confere as abas inteiras em 320 px e a moldura do repertório e da atividade inexistente.
     - **rendering/**
       - [routes.spec.ts](../../tests/suites/features/rendering/routes.spec.ts) — Abre as telas no Worker local e verifica erros de JavaScript, recursos, rolagem e largura da página.
       - [routes.ts](../../tests/suites/features/rendering/routes.ts) — Reúne os endereços exercitados com o acervo temporário.
@@ -259,6 +261,9 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [site.ts](../../tests/suites/platform/mail/site.ts) — Prepara e encerra a instância HTTPS de cada jornada de cadastro ou recuperação antes e depois das ações de navegador.
       - [index.ts](../../tests/suites/platform/mail/index.ts) — Liga o envio de e-mail à caixa de saída de uma instância local e aguarda as requisições HTTPS antes de encerrar os Workers.
       - [inbox.ts](../../tests/suites/platform/mail/inbox.ts) — Lê mensagens novas na caixa local por HTTPS e confere destinatário, rota e origem dos links de cadastro e recuperação.
+    - **notebook/**
+      - [index.ts](../../tests/suites/platform/notebook/index.ts) — Reexporta os auxiliares de segundo aparelho e de leitura do caderno da conta.
+      - [devices.ts](../../tests/suites/platform/notebook/devices.ts) — Abre um segundo aparelho com a mesma sessão e a primeira troca do caderno retida até a liberação e lê os registros ativos da conta pela API.
     - **partition/**
 
       - [index.ts](../../tests/suites/platform/partition/index.ts) — Distribui os arquivos descobertos pelo Playwright entre os executores de CI por área e quantidade de casos. Mantém juntos os cenários do mesmo arquivo.

@@ -1,7 +1,7 @@
 import { expect, type Page } from "@playwright/test";
 import { address, enroll } from "~/features/practice/context/student";
 import { test } from "~/platform/hosting/site";
-import { secondDevice, serverRecords } from "~/platform/notebook/devices";
+import { secondDevice, serverRecords } from "~/platform/notebook";
 
 const activity = "/redacoes/atividades/convocacao-comunitaria";
 const essay = "Texto longo escrito no aparelho A com três parágrafos.";
