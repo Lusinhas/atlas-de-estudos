@@ -23,11 +23,12 @@
   align-items: center;
   min-height: 22px;
   padding: 0 var(--space-2);
-  border: 1px solid var(--area-line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-s);
-  background: var(--area-surface);
-  color: var(--area);
+  background: var(--sunken);
+  color: var(--text-soft);
   font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 .hint-step strong {

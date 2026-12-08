@@ -1,5 +1,6 @@
 import type { Api } from "~/application/routing";
 import { read } from "~/features/editor/session/request";
+import type { Tag } from "~/features/editor/session/state";
 import type { StudentRole, StudentSession } from "~/features/identity/session";
 
 export type EditableSettings = Pick<
@@ -28,14 +29,14 @@ export interface Directory {
   pageSize: number;
 }
 
-export function situation(student: Student) {
+export function situation(student: Student): Tag {
   if (student.disabled) {
-    return ["Acesso desativado", "danger"] as const;
+    return { label: "Acesso desativado", state: "danger" };
   }
 
   return student.emailVerified
-    ? (["E-mail verificado", "success"] as const)
-    : (["Verificação pendente", "warning"] as const);
+    ? { label: "E-mail verificado", state: "done" }
+    : { label: "Verificação pendente", state: "pending" };
 }
 
 export function directory(url: URL, api: Api): Promise<Directory> {

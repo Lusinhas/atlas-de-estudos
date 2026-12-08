@@ -1,4 +1,4 @@
-import { ContentSection } from "~/features/identity/settings";
+import { Availability, ContentSection } from "~/features/identity/settings";
 import { useSite } from "~/ui/brand";
 import { SettingRow } from "~/ui/settings";
 
@@ -21,7 +21,8 @@ export function Recovery({ available, totp }: RecoveryProps) {
         title="Link por e-mail"
         description={explanation(available, totp, shortName)}
       >
-        <span className="setting-value" data-tone={available ? "success" : undefined}>
+        <span className="setting-value">
+          <Availability on={available} />
           {available ? "Disponível" : "Indisponível"}
         </span>
       </SettingRow>

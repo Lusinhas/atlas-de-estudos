@@ -13,16 +13,6 @@ export const verbs: Record<string, string> = {
   restore: "Restauração",
 };
 
-export const tones: Record<string, string> = {
-  create: "success",
-  upload: "success",
-  import: "success",
-  show: "success",
-  delete: "danger",
-  hide: "warning",
-  change_password: "warning",
-};
-
 export const resources: Record<string, string> = {
   session: "Sessão",
   areas: "Categoria",

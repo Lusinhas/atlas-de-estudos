@@ -1,3 +1,4 @@
+import { Mark } from "~/features/editor/marks";
 import type { Row } from "~/features/editor/session/state";
 import { Icon } from "~/ui/elements";
 import { type Column, columns, type Jump, rowActions, type Value } from "./columns";
@@ -106,9 +107,7 @@ function Cell({ value }: { value: Value }) {
     );
   }
 
-  return (
-    <span className={value.tone ? `tag ${value.tone}` : "tag"}>{value.label}</span>
-  );
+  return <Mark tag={value} />;
 }
 
 function Action({ action }: { action: Jump }) {
