@@ -1319,13 +1319,13 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções e o grupo **Seu caderno**, ou o menu de configurações da página) e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
 - [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e oferece o link de seção reutilizado pelo grupo **Seu caderno**.
 - [account.tsx](../../services/frontend/src/ui/header/side/account.tsx) — Mostra a conta no pé do menu, como no Replit: avatar com a inicial, nome com reticências e a engrenagem das configurações. A linha abre para cima o menu da conta com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**. No trilho, resta o avatar.
-- [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece **Entrar** e, com o cadastro aberto, **Criar conta** no pé do menu para quem visita uma instalação aberta.
+- [foot.tsx](../../services/frontend/src/ui/header/side/foot.tsx) — Oferece no pé do menu, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto; reúne ainda o avatar e o link de menu usados pela conta.
 
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 
 - [index.ts](../../services/frontend/src/ui/header/view/index.ts) — Expõe a barra superior, os atalhos, a conexão e as preferências.
 - [header.tsx](../../services/frontend/src/ui/header/view/header.tsx) — Compõe a barra superior fixa do painel: **Menu lateral** no computador ou **Menu** no celular, a marca, a busca interativa centralizada, a lupa que abre a busca no celular, os atalhos pessoais, o aviso de falta de conexão e, só para quem não entrou, **Aparência**. A conta fica no pé do menu lateral, que vem logo depois e recebe o menu de configurações da página quando há um. O mesmo módulo expõe `PublicBar`, a barra das instalações protegidas sem sessão, com a marca por extenso, os atalhos de texto, **Aparência**, **Criar conta** quando o cadastro está aberto e **Entrar**.
-- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** e **Entrar** como atalhos com nome acessível, dica e estado atual. No computador, **Entrar** sai da barra porque o pé do menu lateral já o oferece.
+- [links.tsx](../../services/frontend/src/ui/header/view/links.tsx) — Renderiza **Meu caderno** e **Entrar** como atalhos com nome acessível, dica e estado atual.
 - [status.tsx](../../services/frontend/src/ui/header/view/status.tsx) — Mostra o aviso **Sem conexão** na barra, com ícone, rótulo e explicação para leitores de tela, apenas quando a raiz recebe `data-offline`, e abre o painel **Aparência** pelo botão da barra.
 
 **[ui/session/](../../services/frontend/src/ui/session/)**

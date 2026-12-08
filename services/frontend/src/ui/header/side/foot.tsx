@@ -3,12 +3,17 @@ import { Icon } from "~/ui/elements";
 export function Visitor({ registration }: { registration: boolean }) {
   return (
     <div className="side-account side-visitor">
-      <a className="button primary side-enter" href="/?conta=entrar" data-tip="Entrar">
-        <Icon name="login" size={16} />
-        <span className="side-label">Entrar</span>
+      <a
+        className="side-user"
+        href="/?conta=entrar"
+        aria-label="Entrar no Atlas"
+        data-tip="Entrar"
+      >
+        <Avatar />
+        <span className="side-name">Entrar</span>
       </a>
       {registration && (
-        <a className="button quiet side-join" href="/?conta=cadastro">
+        <a className="side-join" href="/?conta=cadastro">
           Criar conta
         </a>
       )}
