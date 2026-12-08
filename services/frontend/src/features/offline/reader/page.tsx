@@ -67,11 +67,12 @@ function Library() {
     <>
       <PageHeader
         area="notebook"
+        titleId="nb-library-title"
         title="Aulas baixadas"
         description="As aulas guardadas neste aparelho abrem mesmo sem conexão."
       />
       <Box
-        id="nb-library-title"
+        id="nb-device-title"
         title="Neste aparelho"
         meta={!!items?.length && <p>{count}</p>}
       >
