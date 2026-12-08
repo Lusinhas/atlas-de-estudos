@@ -56,8 +56,10 @@ export function Paths({ locked = false }: PathsProps) {
     locked ? `/?conta=entrar&next=${encodeURIComponent(href)}` : href;
 
   return (
-    <section className="paths" id="plataforma" aria-labelledby="caminhos">
-      <h2 id="caminhos">Comece por um caminho</h2>
+    <section className="sheet paths" id="plataforma" aria-labelledby="caminhos">
+      <header className="sheet-head">
+        <h2 id="caminhos">Comece por um caminho</h2>
+      </header>
       <ul className="paths-list">
         {paths.map(([area, model, title, text, href]) => (
           <Band

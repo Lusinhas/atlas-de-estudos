@@ -14,11 +14,11 @@ export function Band({ area, model, title, text, href }: BandProps) {
   const icon = { kind: "preset", name: model };
 
   return (
-    <li className="band path" data-area={area}>
-      <a className="path-card" href={href}>
+    <li data-area={area}>
+      <a className="row-link path-row" href={href} data-invert="">
         <Emblem
           sources={[icon]}
-          size={40}
+          size={36}
           variant="glyph"
           decorative
           className="band-object"

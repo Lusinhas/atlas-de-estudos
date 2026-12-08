@@ -144,12 +144,12 @@ test.describe("instalação de acesso protegido", () => {
   });
 });
 
-test("as ações dos caminhos respondem ao mouse e a cena da abertura permanece estável", async ({
+test("as linhas dos caminhos respondem ao mouse e a cena da abertura permanece estável", async ({
   page,
   hasTouch,
 }) => {
   await page.goto("/");
-  const card = page.locator(".path-card").first();
+  const card = page.locator(".paths .path-row").first();
   const screen = page.locator(".welcome-stage");
 
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
@@ -165,13 +165,58 @@ test("as ações dos caminhos respondem ao mouse e a cena da abertura permanece 
       await card.hover();
       const active = await settled(card);
 
-      expect(active.shadow).not.toBe(rest.shadow);
+      expect(active.background).not.toBe(rest.background);
       await screen.hover();
     }
 
     expect(await settled(screen)).toEqual(still);
     await page.mouse.move(0, 0);
     expect(await settled(card)).toEqual(rest);
+  }
+});
+
+test("os caminhos formam uma só lista na caixa, sem buraco em nenhuma largura", async ({
+  page,
+}) => {
+  const phone = (page.viewportSize()?.width ?? 1440) < 1024;
+  const widths = phone ? [320, 390, 720] : [1024, 1280, 1440];
+  await page.goto("/");
+  const region = page.getByRole("region", { name: "Comece por um caminho" });
+  const rows = region.getByRole("link");
+
+  await expect(region.locator(":scope > .sheet-head > h2")).toHaveText(
+    "Comece por um caminho",
+  );
+  await expect(rows).toHaveCount(5);
+
+  for (const width of widths) {
+    await page.setViewportSize({ width, height: 900 });
+    const edges = await rows.evaluateAll((links) =>
+      links.map((link) => {
+        const box = link.getBoundingClientRect();
+
+        return `${Math.round(box.left)}:${Math.round(box.width)}`;
+      }),
+    );
+    expect(new Set(edges).size, `${width}px`).toBe(1);
+  }
+});
+
+test("os links das perguntas frequentes não quebram no meio do nome", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const credits = page.locator(".faq-item").filter({ hasText: "Quem criou" });
+  await credits.locator("summary").click();
+  const links = credits.locator(".faq-answer p a");
+
+  await expect(links).toHaveCount(3);
+  for (const width of [320, 390, 1024]) {
+    await page.setViewportSize({ width, height: 900 });
+    const lines = await links.evaluateAll((items) =>
+      items.map((link) => link.getClientRects().length),
+    );
+    expect(lines, `${width}px`).toEqual([1, 1, 1]);
   }
 });
 
@@ -184,6 +229,7 @@ function settled(piece: Locator) {
       translate: style.translate,
       transform: style.transform,
       shadow: style.boxShadow,
+      background: style.backgroundColor,
     };
   });
 }
