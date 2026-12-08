@@ -1,5 +1,5 @@
-import { accountGroup } from "~/features/identity/settings";
 import type { SettingsGroup, SettingsMenu } from "~/ui/settings";
+import { accountGroup } from "./links";
 
 interface Viewer {
   name?: string;
