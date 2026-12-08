@@ -118,7 +118,8 @@
   translate: 0 -50%;
   transition:
     background-color var(--tint-time) var(--ease-out),
-    color var(--tint-time) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    opacity var(--duration-quick) var(--ease-out);
 }
 
 .side-more:hover {

@@ -1,7 +1,7 @@
 :root {
   --bar-height: 3.5rem;
   --side-width: 15rem;
-  --rail-width: 4rem;
+  --rail-width: 4.25rem;
   --side: var(--side-width);
   --sticky-top: calc(var(--bar-height) + var(--space-4));
   scroll-padding-top: calc(var(--bar-height) + var(--space-4));

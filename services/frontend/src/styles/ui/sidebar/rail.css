@@ -32,7 +32,7 @@
   }
 }
 
-@container side (width < 120px) {
+@container side (width < 80px) {
   .side-inner,
   .side-scroll {
     overflow: visible;
@@ -59,11 +59,11 @@
 
   .side-tools > .menu-label,
   .settings-group > .menu-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
+    inline-size: 0;
+    block-size: 0;
+    padding: 0;
     overflow: hidden;
-    clip-path: inset(50%);
+    opacity: 0;
   }
 
   .side-link[data-tip]:hover::after,
@@ -127,5 +127,15 @@
 
   .side .side-sublink {
     padding-inline-start: var(--space-3);
+  }
+}
+
+@media (min-width: 1280px) {
+  :root[data-menu="collapsed"] #atlas > .side .side-label,
+  :root[data-menu="collapsed"] #atlas > .side .menu-label,
+  :root[data-menu="collapsed"] #atlas > .side .side-more,
+  :root[data-menu="collapsed"] #atlas > .side .side-name,
+  :root[data-menu="collapsed"] #atlas > .side .side-gear {
+    opacity: 0;
   }
 }

@@ -60,7 +60,7 @@
   }
 }
 
-@container side (width < 120px) {
+@container side (width < 80px) {
   .settings-context,
   .settings-find,
   .settings-none {

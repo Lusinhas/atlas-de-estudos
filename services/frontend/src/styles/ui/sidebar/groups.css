@@ -53,4 +53,8 @@
     calc(var(--space-3) + (var(--side-slot) - 18px) / 2);
   color: var(--text-faint);
   font: var(--weight-medium) var(--size-small) / 1.3 var(--font-ui);
+  transition:
+    block-size var(--duration-base) var(--ease-snap),
+    padding-block var(--duration-base) var(--ease-snap),
+    opacity var(--duration-quick) var(--ease-out);
 }
