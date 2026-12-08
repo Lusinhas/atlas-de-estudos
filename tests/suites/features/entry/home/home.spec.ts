@@ -52,7 +52,7 @@ test.describe("instalação de acesso protegido", () => {
     const login = await entry(page);
     await login.click();
     await expect(page.getByRole("heading", { name: "Entrar no Atlas" })).toBeVisible();
-    await page.getByRole("link", { name: "Voltar ao início" }).click();
+    await page.getByRole("dialog").getByRole("button", { name: "Fechar" }).click();
     await expect(page).toHaveURL(`${site.origin}/`);
     const preview = page
       .getByRole("link", { name: /^Aulas/ })

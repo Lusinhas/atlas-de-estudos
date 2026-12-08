@@ -1,27 +1,25 @@
-import { expect, type Locator, type Page } from "@playwright/test";
-import { enterTeam } from "~/features/entry/team/session";
-import { test } from "~/platform/hosting/site";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
 const painted = { background: true, ink: true, blend: "normal" };
+const sections = { name: "Seções dos treinos" };
+const strategies = { name: "Estratégias de prova" };
 
-test("a seleção das áreas desliza antes da troca de página e não se repete", async ({
+test("a seleção das seções desliza antes da troca de página e não se repete", async ({
   page,
-  site,
 }) => {
-  await enterTeam(page, site);
-  await page.goto(`${site.origin}/admin/aulas`);
-  const areas = page.getByRole("navigation", { name: "Áreas administrativas" });
-  const rail = areas.locator("[data-painted]");
-  const target = areas.getByRole("link", { name: "Questões" });
-  await expect(rail).toHaveCount(1);
+  await page.goto("/treinos");
+  const strip = page.getByRole("navigation", sections);
+  const target = strip.getByRole("link", strategies);
+  await expect(strip).toHaveAttribute("data-painted");
   await target.evaluate(recordDeparture);
 
   await target.click();
   await expect(target).toHaveAttribute("aria-current", "page");
-  await expect(rail).toHaveCount(1);
-  await expect(rail).not.toHaveAttribute("data-moving");
+  await expect(page.locator("[data-painted]")).toHaveCount(1);
+  await expect(strip).toHaveAttribute("data-painted");
+  await expect(strip).not.toHaveAttribute("data-moving");
   await expect(target).toHaveCSS("--tab-clip", /^inset\(0px 0px 0px 0px /);
   expect(await departure(page)).toEqual({
     moving: true,
@@ -30,23 +28,22 @@ test("a seleção das áreas desliza antes da troca de página e não se repete"
   expect(await inversion(target)).toEqual(painted);
 });
 
-test("com movimento reduzido, a seleção das áreas muda sem deslizar", async ({
+test("com movimento reduzido, a seleção das seções muda sem deslizar", async ({
   page,
-  site,
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await enterTeam(page, site);
-  await page.goto(`${site.origin}/admin/aulas`, { waitUntil: "networkidle" });
-  const areas = page.getByRole("navigation", { name: "Áreas administrativas" });
-  const target = areas.getByRole("link", { name: "Questões" });
+  await page.goto("/treinos", { waitUntil: "networkidle" });
+  const strip = page.getByRole("navigation", sections);
+  const target = strip.getByRole("link", strategies);
   await target.evaluate(recordDeparture);
 
   await target.click();
   await expect(target).toHaveAttribute("aria-current", "page");
   await page.waitForLoadState("networkidle");
-  await expect(areas.locator("[data-painted], [data-moving]")).toHaveCount(0);
+  await expect(strip).not.toHaveAttribute("data-painted");
+  await expect(strip).not.toHaveAttribute("data-moving");
   expect(await departure(page)).toEqual({ moving: false, clip: "" });
-  expect(await marks(areas)).toEqual([["Questões", "none"]]);
+  expect(await marks(strip)).toEqual([[strategies.name, "none"]]);
   expect(await inversion(target)).toEqual(painted);
 });
 
