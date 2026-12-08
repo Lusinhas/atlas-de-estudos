@@ -35,7 +35,11 @@ async function unregister() {
 
 async function dropCaches() {
   if ("caches" in globalThis) {
-    await Promise.all([caches.delete(cacheName), caches.delete(legacyCache)]);
+    const stored = (await caches.keys?.()) ?? [];
+    const glyphs = stored.filter((name) => name.startsWith("atlas-glyphs:"));
+    const names = [cacheName, legacyCache, ...glyphs];
+
+    await Promise.all(names.map((name) => caches.delete(name)));
   }
 }
 

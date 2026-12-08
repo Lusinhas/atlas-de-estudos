@@ -1,5 +1,6 @@
 import { sample } from "~/ui/scene/palette";
 import type { Settings } from "~/ui/scene/render";
+import { signedIn } from "~/ui/session";
 import { shelfKey } from "./key";
 
 const prefix = "atlas-glyphs";
@@ -60,7 +61,7 @@ export class Shelf {
   }
 
   private async prepare() {
-    if (typeof caches === "undefined") {
+    if (typeof caches === "undefined" || !signedIn()) {
       return undefined;
     }
 

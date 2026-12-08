@@ -589,7 +589,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [guard.ts](../../services/frontend/src/features/notebook/owner/guard.ts) — Compara a sessão de cada página servida com o dono das leituras do aparelho, apaga as leituras das outras contas e, quando a conta sai ou muda, o leitor e seus caches, e recarrega as abas que ficaram com a conta anterior.
 - [index.ts](../../services/frontend/src/features/notebook/owner/index.ts) — Expõe a guarda, a limpeza, o registro do dono, a sessão do leitor e a consulta da conta da sessão.
-- [purge.ts](../../services/frontend/src/features/notebook/owner/purge.ts) — Retira o Service Worker do leitor e seus caches e apaga as bibliotecas e as marcas de download das outras contas.
+- [purge.ts](../../services/frontend/src/features/notebook/owner/purge.ts) — Retira o Service Worker do leitor, seus caches e o cache de ícones parados `atlas-glyphs:*` e apaga as bibliotecas e as marcas de download das outras contas.
 - [record.ts](../../services/frontend/src/features/notebook/owner/record.ts) — Guarda no aparelho a última sessão confirmada pelo servidor, com cópia em memória quando o armazenamento falha.
 - [resolve.ts](../../services/frontend/src/features/notebook/owner/resolve.ts) — Resolve a sessão do leitor pela API quando há rede e, sem rede, pelo dono registrado, e a aplica à página, e informa a conta atual da sessão, vazia sem sessão e ausente sem resposta.
 
@@ -1616,7 +1616,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/ui/scene/cache/index.ts) — Expõe a chave e a prateleira dos ícones parados já desenhados.
 - [key.ts](../../services/frontend/src/ui/scene/cache/key.ts) — Monta a chave de um ícone parado pelo modelo, a variante, a predefinição, a sombra, o tamanho da caixa, a densidade da tela e as cores do tema.
-- [shelf.ts](../../services/frontend/src/ui/scene/cache/shelf.ts) — Guarda em memória e no Cache Storage, num cache por versão do app que apaga os anteriores, o PNG de cada ícone parado, e pinta o guardado direto no canvas nas navegações seguintes.
+- [shelf.ts](../../services/frontend/src/ui/scene/cache/shelf.ts) — Guarda em memória e, só para quem entrou, no Cache Storage, num cache por versão do app que apaga os anteriores, o PNG de cada ícone parado, e pinta o guardado direto no canvas nas navegações seguintes.
 
 **[ui/scene/view/](../../services/frontend/src/ui/scene/view/)**
 
