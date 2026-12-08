@@ -8,6 +8,7 @@ const student: Viewer = {
   signedIn: true,
   name: "anabeatriz",
   staff: false,
+  editorial: false,
   restricted: true,
   registration: false,
 };
@@ -40,6 +41,17 @@ test("oferece a área editorial à equipe e a saída para a tela de entrada aber
   expect(html).toContain('href="/admin"');
   expect(html).toContain("Equipe editorial");
   expect(html).toContain('data-signout="/entrar"');
+});
+
+test("reúne os créditos, a documentação e o acesso da equipe no menu Mais", () => {
+  const html = side("/", { ...student, editorial: true });
+
+  expect(html).toContain('popoverTarget="menu-mais"');
+  expect(html).toContain('aria-label="Sobre o Atlas"');
+  expect(html).toContain("Créditos das artes");
+  expect(html).toContain('href="/api/docs"');
+  expect(html).toContain("Acesso da equipe");
+  expect(side("/", student)).not.toContain("Acesso da equipe");
 });
 
 test("mostra Entrar e Criar conta para quem visita uma instalação aberta", () => {

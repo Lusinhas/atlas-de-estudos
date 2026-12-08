@@ -6,6 +6,7 @@ export interface Viewer {
   signedIn: boolean;
   name?: string;
   staff: boolean;
+  editorial: boolean;
   restricted: boolean;
   registration: boolean;
 }
