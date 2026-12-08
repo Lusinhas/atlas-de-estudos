@@ -22,10 +22,6 @@
   margin-bottom: 0;
 }
 
-.st-study .masthead-meta > :has(> strong) {
-  display: inline-block;
-}
-
 .st-detail > .detail-rail {
   position: sticky;
   top: var(--sticky-top);
