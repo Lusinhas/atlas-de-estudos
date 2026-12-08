@@ -1,6 +1,7 @@
 import {
   type Facet,
   facetChoices,
+  formatCount,
   longList,
   type Option,
   values,
@@ -43,7 +44,7 @@ function Choices({ facet, chosen }: { facet: Facet; chosen: string[] }) {
           />
           <span className="filters-label">{option.label}</span>
           {option.count !== undefined && (
-            <span className="filters-count">{option.count}</span>
+            <span className="filters-count">{formatCount(option.count)}</span>
           )}
         </label>
       ))}
@@ -58,7 +59,7 @@ function Picker({ facet, chosen }: { facet: Facet; chosen: string[] }) {
         <option key={option.value || "todas"} value={option.value}>
           {option.count === undefined
             ? option.label
-            : `${option.label} (${option.count})`}
+            : `${option.label} (${formatCount(option.count)})`}
         </option>
       ))}
     </select>

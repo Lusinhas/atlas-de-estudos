@@ -15,6 +15,7 @@ export class CatalogSelection {
     private readonly container: HTMLElement,
     private readonly form: HTMLFormElement | null,
     private readonly controls: FilterControls | null,
+    private readonly updated: () => unknown,
   ) {
     this.results = new Results(container);
     this.filters = new FilterForm(form);
@@ -89,6 +90,7 @@ export class CatalogSelection {
 
     if (page) {
       this.controls?.sync(page);
+      this.updated();
     }
   }
 }
