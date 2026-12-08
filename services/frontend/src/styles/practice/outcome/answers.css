@@ -28,30 +28,30 @@
   font-variant-numeric: tabular-nums;
 }
 
-.sim-outcome dd > .pr-bubble {
+.sim-outcome dd > .question-bubble {
   width: 28px;
   height: 28px;
 }
 
-.sim-outcome [data-key="answer"] .pr-bubble {
+.sim-outcome [data-key="answer"] .question-bubble {
   border-color: var(--success);
   background: var(--success);
   color: var(--canvas);
 }
 
-[data-outcome="incorrect"] .sim-outcome [data-key="choice"] .pr-bubble {
+[data-outcome="incorrect"] .sim-outcome [data-key="choice"] .question-bubble {
   border-color: var(--danger);
   background: var(--danger);
   color: var(--canvas);
 }
 
-[data-outcome="correct"] .sim-outcome [data-key="choice"] .pr-bubble {
+[data-outcome="correct"] .sim-outcome [data-key="choice"] .question-bubble {
   border-color: var(--select);
   background: var(--select);
   color: var(--select-ink);
 }
 
-[data-outcome="omitted"] .sim-outcome [data-key="choice"] .pr-bubble {
+[data-outcome="omitted"] .sim-outcome [data-key="choice"] .question-bubble {
   border-style: dashed;
 }
 

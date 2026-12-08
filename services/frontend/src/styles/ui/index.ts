@@ -5,6 +5,7 @@ import "./controls";
 import "./sets";
 import "./surfaces";
 import "./sheet";
+import "./question";
 import "./page";
 import "./heading";
 import "./board";

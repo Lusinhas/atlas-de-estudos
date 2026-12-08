@@ -20,7 +20,7 @@ test("a verificação explica o início e abre uma folha por questão", async ({
   expect(await below(start, facts)).toBe(true);
 
   await start.click();
-  const cards = quiz.locator(".st-qsheet");
+  const cards = quiz.locator(".question-sheet");
   await expect(cards).toHaveCount(3);
   await expect(quiz.getByText("0 de 3 respondidas")).toBeVisible();
   await expect(quiz.getByText("Faltam 3 questões.")).toBeVisible();
@@ -29,7 +29,10 @@ test("a verificação explica o início e abre uma folha por questão", async ({
   await expect(quiz.getByText("1 de 3 respondidas")).toBeVisible();
   await expect(quiz.getByText("Faltam 2 questões.")).toBeVisible();
   await expect(
-    page.getByRole("group", { name: "Questão 1 de 3" }).locator(".st-bubble").first(),
+    page
+      .getByRole("group", { name: "Questão 1 de 3" })
+      .locator(".question-bubble")
+      .first(),
   ).toHaveCSS("border-radius", "50%");
 });
 
@@ -52,8 +55,8 @@ test("a correção mostra o estado no cabeçalho de cada folha e o resumo da not
     routes.leitura,
   );
   const wrong = page.getByRole("group", { name: /^Questão 2 de 3/ });
-  await expect(wrong.locator(".st-qsheet-status")).toHaveText("Incorreta");
-  await expect(wrong.locator('label[data-grade="false"] .pr-pen')).toHaveCount(1);
+  await expect(wrong.locator(".question-sheet-status")).toHaveText("Incorreta");
+  await expect(wrong.locator('label[data-grade="false"] .question-pen')).toHaveCount(1);
   await expect(wrong.getByText("Gabarito")).toHaveCount(0);
   await expect(quiz.getByRole("button", { name: "Refazer verificação" })).toBeVisible();
   await expect(quiz.getByRole("button", { name: "Corrigir respostas" })).toHaveCount(0);

@@ -1,1 +1,0 @@
-import "./facts.css";

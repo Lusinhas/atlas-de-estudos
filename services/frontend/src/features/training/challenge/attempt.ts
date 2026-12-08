@@ -1,8 +1,8 @@
 import { useState } from "react";
-import type { Score } from "~/features/study/questions";
 import { RetryChallenge } from "~/features/training/attempt/grading";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
+import type { Score } from "~/ui/question";
 
 type Choices = Record<string, string>;
 type Report = typeof quiet;

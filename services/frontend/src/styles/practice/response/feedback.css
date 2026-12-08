@@ -14,6 +14,16 @@
   font-size: var(--size-ui);
 }
 
+.pr-response[data-grade="true"] {
+  --grade: var(--success);
+  --grade-surface: var(--success-surface);
+}
+
+.pr-response[data-grade="false"] {
+  --grade: var(--danger);
+  --grade-surface: var(--danger-surface);
+}
+
 .pr-response > i {
   display: grid;
   place-items: center;
@@ -22,7 +32,7 @@
   color: var(--grade);
 }
 
-.pr-response > i > .pr-pen {
+.pr-response > i > .question-pen {
   position: static;
   width: 28px;
   height: 26px;

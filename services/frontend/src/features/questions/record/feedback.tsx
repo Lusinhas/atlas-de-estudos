@@ -1,7 +1,7 @@
 import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
 import { Icon } from "~/ui/elements";
-import { PenMark } from "~/ui/practice";
+import { PenMark } from "~/ui/question";
 
 type Result = { correct: boolean | null; value: string };
 

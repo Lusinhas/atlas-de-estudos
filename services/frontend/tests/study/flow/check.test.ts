@@ -68,12 +68,12 @@ test("o cartão mostra o título legível, a nota discreta e as linhas com bolha
 
   expect(html).toContain('<section id="confira" class="st-recall"');
   expect(html).toContain("Confira o que você leu</h2>");
-  expect(html).toContain('<span class="st-qsheet-title">Pergunta rápida</span>');
+  expect(html).toContain('<span class="question-sheet-title">Pergunta rápida</span>');
   expect(html).toContain(
-    '<span class="st-qsheet-note">Não conta na verificação</span>',
+    '<span class="question-sheet-note">Não conta na verificação</span>',
   );
-  expect(html).toContain('<strong class="st-bubble">A</strong>');
+  expect(html).toContain('<strong class="question-bubble">A</strong>');
   expect(html).toContain('name="pergunta-rapida" value="B"');
-  expect(html).not.toContain("st-response");
+  expect(html).not.toContain("question-response");
   expect(html).not.toContain("Responder de novo");
 });

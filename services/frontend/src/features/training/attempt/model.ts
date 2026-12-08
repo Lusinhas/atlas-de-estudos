@@ -1,6 +1,6 @@
-import type { Quiz } from "~/features/study/questions";
+import type { Quiz } from "~/ui/question";
 
-export type { Quiz } from "~/features/study/questions";
+export type { Quiz } from "~/ui/question";
 export interface Candidate {
   lessonId: string;
   slug: string;

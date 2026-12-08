@@ -1157,14 +1157,6 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [records.ts](../../services/frontend/src/features/study/progress/records.ts) — Reúne as aulas concluídas registradas no caderno da conta; para quem entrou, espera a primeira troca do caderno com `followRecords`, deixando o conjunto indefinido enquanto isso, e acompanha as mudanças do caderno e da sessão.
 - [resume.ts](../../services/frontend/src/features/study/progress/resume.ts) — Escolhe a ação principal do curso: **Começar: <primeira aula>**, **Continuar: <próxima aula>** ou **Rever o curso**.
 
-**[features/study/questions/](../../services/frontend/src/features/study/questions/)**
-
-- [group.tsx](../../services/frontend/src/features/study/questions/group.tsx) — Apresenta a folha da questão no padrão da página de questão: cabeçalho **Questão 01 de 03**, ou um título legível com nota discreta, com o estado depois da correção, enunciado alinhado às alternativas, bolhas de cartão-resposta, o retorno dentro da folha e um espaço para ações depois dele.
-- [index.ts](../../services/frontend/src/features/study/questions/index.ts) — Expõe a folha da questão, o retorno e o modelo das questões.
-- [marks.tsx](../../services/frontend/src/features/study/questions/marks.tsx) — Mostra o retorno da correção com a marca de caneta compartilhada, a escolha, o gabarito e a explicação, e recebe o foco quando o leitor pede.
-- [model.ts](../../services/frontend/src/features/study/questions/model.ts) — Define itens, alternativas, respostas e resultados aceitos nas verificações e calcula a marca de cada alternativa sem revelar o gabarito omitido.
-- [option.tsx](../../services/frontend/src/features/study/questions/option.tsx) — Renderiza a alternativa com a bolha, a marca de caneta compartilhada no erro, o gabarito e a seleção em cinza suave.
-
 **[features/study/routing/](../../services/frontend/src/features/study/routing/)**
 
 - [index.ts](../../services/frontend/src/features/study/routing/index.ts) — Expõe links canônicos das aulas e dos cursos, os passos do caminho e o carregador de rotas de estudo.
@@ -1599,8 +1591,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[ui/practice/sheet/](../../services/frontend/src/ui/practice/sheet/)**
 
 - [head.tsx](../../services/frontend/src/ui/practice/sheet/head.tsx) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque e a prova por banca e ano seguida dos demais dados numa linha `.meta`.
-- [index.ts](../../services/frontend/src/ui/practice/sheet/index.ts) — Expõe o cabeçalho da folha e as marcas de caneta.
-- [marks.tsx](../../services/frontend/src/ui/practice/sheet/marks.tsx) — Desenha as marcas de caneta da correção (círculo, visto e xis) com traço que se desenha uma vez.
+- [index.ts](../../services/frontend/src/ui/practice/sheet/index.ts) — Expõe o cabeçalho de caderno de prova da questão.
+
+**[ui/question/](../../services/frontend/src/ui/question/)**
+
+- [group.tsx](../../services/frontend/src/ui/question/group.tsx) — Apresenta a folha da questão das verificações, dos exercícios, da checagem rápida e do treino: cabeçalho **Questão 01 de 03**, ou um título legível com nota discreta, o estado depois da correção, o enunciado, as alternativas e o retorno dentro da folha.
+- [index.ts](../../services/frontend/src/ui/question/index.ts) — Expõe a folha, a alternativa, o conjunto de alternativas, as marcas de caneta, o retorno e o modelo das questões.
+- [marks.tsx](../../services/frontend/src/ui/question/marks.tsx) — Desenha as marcas de caneta da correção (círculo, visto e xis), com traço que se desenha uma vez, e o retorno com a escolha, o gabarito e a explicação.
+- [model.ts](../../services/frontend/src/ui/question/model.ts) — Define itens, alternativas e resultados das verificações e calcula com `gradeOf` a marca de cada alternativa a partir do gabarito, da escolha e do acerto, sem revelar um gabarito omitido.
+- [option.tsx](../../services/frontend/src/ui/question/option.tsx) — Renderiza a única alternativa do produto, em botão de opção ou caixa de seleção para a somatória, com a bolha de cartão-resposta, o círculo no erro e o rótulo **Gabarito**, usada pela questão, pelo simulado, pelo estudo e pelo leitor sem rede.
 
 **[ui/scene/](../../services/frontend/src/ui/scene/)**
 

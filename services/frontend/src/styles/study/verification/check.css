@@ -18,16 +18,6 @@
   color: var(--text-faint);
 }
 
-.st-qsheet-title {
-  color: var(--text);
-  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
-}
-
-.st-qsheet-note {
-  color: var(--text-soft);
-  font: var(--size-small) / 1.3 var(--font-ui);
-}
-
 .st-recall-again {
   display: flex;
   justify-content: flex-end;
@@ -36,7 +26,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .st-recall .st-response,
+  .st-recall .question-response,
   .st-recall-again {
     animation: atlas-rise var(--duration-base) var(--ease-out) backwards;
   }

@@ -1,4 +1,4 @@
-import type { Score } from "~/features/study/questions";
+import type { Score } from "~/ui/question";
 import type { Challenge, CourseState, Quiz } from "./model";
 
 export class RetryChallenge extends Error {

@@ -1,9 +1,17 @@
 import type { ReactNode, Ref } from "react";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
-import { Response, type Result } from "./marks";
-import { type Item, options, padded } from "./model";
-import { Option } from "./option";
+import { QuestionResponse } from "./marks";
+import {
+  type Answer,
+  gradeOf,
+  type Item,
+  markingOf,
+  options,
+  padded,
+  type Result,
+} from "./model";
+import { Option, OptionSet } from "./option";
 
 interface Props {
   item: Item;
@@ -21,35 +29,50 @@ interface Props {
 
 export function QuestionGroup(props: Props) {
   const { item, answer, result } = props;
+  const marking = markingOf(answer, result);
 
   return (
-    <div className="st-qsheet" data-grade={result ? String(result.correct) : undefined}>
-      <fieldset className="st-qsheet-set" disabled={props.disabled}>
+    <div
+      className="question-sheet"
+      data-grade={result ? String(result.correct) : undefined}
+    >
+      <fieldset className="question-sheet-set" disabled={props.disabled}>
         <Head {...props} />
         {!!item.context && (
-          <div className="st-qsheet-context">
+          <div className="question-sheet-context">
             <RichText value={item.context} />
           </div>
         )}
-        <div className="st-qsheet-body">
+        <div className="question-sheet-body">
           <RichText value={item.prompt ?? item.statement} />
         </div>
-        <div className="st-options option-set">
+        <OptionSet>
           {options(item).map((choice) => (
             <Option
               key={choice.letter}
-              choice={choice}
+              letter={choice.letter}
               name={item.id}
-              answer={answer}
-              result={result}
-              select={props.select}
-            />
+              checked={answer === choice.letter}
+              choose={() => props.select(choice.letter)}
+              grade={gradeOf(choice.letter, marking)}
+            >
+              <Content choice={choice} />
+            </Option>
           ))}
-        </div>
-        {result && <Response result={result} answer={answer} />}
+        </OptionSet>
+        {result && <QuestionResponse result={result} answer={answer} />}
       </fieldset>
       {props.children}
     </div>
+  );
+}
+
+function Content({ choice }: { choice: Answer }) {
+  return (
+    <>
+      <RichText value={choice.content} />
+      {choice.asset && <RichText value={{ type: "image", asset: choice.asset }} />}
+    </>
   );
 }
 
@@ -57,10 +80,14 @@ function Head(props: Props) {
   const { result, legend, title } = props;
 
   return (
-    <legend ref={legend} tabIndex={legend ? -1 : undefined} className="st-qsheet-head">
+    <legend
+      ref={legend}
+      tabIndex={legend ? -1 : undefined}
+      className="question-sheet-head"
+    >
       {title ? <Title {...props} /> : <Place {...props} />}
       {result && (
-        <span className="st-qsheet-status">
+        <span className="question-sheet-status">
           <Icon name={result.correct ? "correct" : "close"} size={16} />
           {result.correct ? "Correta" : "Incorreta"}
         </span>
@@ -72,11 +99,11 @@ function Head(props: Props) {
 function Title({ title, note, result }: Props) {
   return (
     <>
-      <span className="st-qsheet-title">
+      <span className="question-sheet-title">
         {title}
         {result ? <span className="visually-hidden">, </span> : null}
       </span>
-      {!result && note && <span className="st-qsheet-note">{note}</span>}
+      {!result && note && <span className="question-sheet-note">{note}</span>}
     </>
   );
 }
@@ -90,7 +117,7 @@ function Place({ number, total, result }: Props) {
         {place}
         {result ? ", " : ""}
       </span>
-      <span className="st-qsheet-number" aria-hidden="true">
+      <span className="question-sheet-number" aria-hidden="true">
         <span>Questão</span> <b>{padded(number)}</b>
         {total ? <span> de {padded(total)}</span> : null}
       </span>

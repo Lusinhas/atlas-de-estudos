@@ -1,6 +1,6 @@
 import { type ReactNode, useEffect, useRef } from "react";
-import { QuestionGroup } from "~/features/study/questions";
 import { Icon } from "~/ui/elements";
+import { QuestionGroup } from "~/ui/question";
 import type { Quiz } from "./controller";
 
 export function QuizForm({ state, result }: { state: Quiz; result: ReactNode }) {

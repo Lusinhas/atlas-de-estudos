@@ -1,4 +1,4 @@
-import type { Answer, Item, Result } from "~/features/study/questions";
+import type { Answer, Item, Result } from "~/ui/question";
 
 export interface CheckData {
   prompt?: unknown;

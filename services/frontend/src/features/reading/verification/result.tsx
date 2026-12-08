@@ -3,8 +3,8 @@ import { Completion } from "~/features/reading/completion";
 import { follow, type Mode, modeLink } from "~/features/reading/modes";
 import type { Progress } from "~/features/reading/progress";
 import { SignIn, visitorNote } from "~/features/study/progress";
-import type { Score } from "~/features/study/questions";
 import { Icon } from "~/ui/elements";
+import type { Score } from "~/ui/question";
 
 export interface Reader {
   path: string;

@@ -70,11 +70,11 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
     "background-color",
     await token(page, "--success-surface"),
   );
-  await expect(answer.locator("..").locator(".pr-pen")).toHaveAttribute(
+  await expect(answer.locator("..").locator(".question-pen")).toHaveAttribute(
     "data-kind",
     "wrong",
   );
-  await expect(key.locator("..").locator(".pr-pen")).toHaveAttribute(
+  await expect(key.locator("..").locator(".question-pen")).toHaveAttribute(
     "data-kind",
     "right",
   );
