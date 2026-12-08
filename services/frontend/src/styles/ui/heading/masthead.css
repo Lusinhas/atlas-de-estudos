@@ -17,7 +17,6 @@
 }
 
 .masthead h1 {
-  max-width: 28ch;
   color: var(--text);
   overflow-wrap: break-word;
   text-wrap: balance;

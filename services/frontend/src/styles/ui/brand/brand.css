@@ -31,3 +31,9 @@
 .brand:hover {
   color: var(--link);
 }
+
+@media (max-width: 720px), (pointer: coarse) {
+  a.brand {
+    min-height: 44px;
+  }
+}

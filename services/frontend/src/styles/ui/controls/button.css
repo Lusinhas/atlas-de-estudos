@@ -135,6 +135,12 @@
   cursor: not-allowed;
 }
 
+.button.quiet:disabled,
+.button.quiet[aria-disabled="true"] {
+  --button-surface: transparent;
+  --button-line: transparent;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .button:where(:not(:disabled, [aria-disabled="true"])):active,
   .button:where(:not(:disabled, [aria-disabled="true"]))[data-pressed] {

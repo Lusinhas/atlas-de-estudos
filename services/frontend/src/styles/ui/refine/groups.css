@@ -97,9 +97,9 @@
 }
 
 .filters-choice[data-multiple]:has(> input:checked) > .icon {
-  border-color: var(--choice-ink);
-  background: var(--choice-ink);
-  color: var(--choice);
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
 }
 
 @media (forced-colors: active) {

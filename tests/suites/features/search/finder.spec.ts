@@ -1,4 +1,4 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 
 test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape", async ({
   page,
@@ -112,6 +112,37 @@ test("a busca conserva o texto digitado antes de o JavaScript carregar", async (
     assets.resolve();
   }
 });
+
+test("os campos de busca com texto não mostram o x nativo do navegador", async ({
+  page,
+}) => {
+  await page.route("**/api/search?*", (route) => route.fulfill({ json: {} }));
+  await page.goto("/aulas?busca=zzz");
+  const filter = page
+    .locator("form[data-catalog-filter]")
+    .getByRole("searchbox", { name: "Pesquisar" });
+
+  await expect(filter).toHaveValue("zzz");
+  await keepsValue(filter);
+  const search = await finder(page);
+  await search.fill("escala");
+  await keepsValue(search);
+});
+
+async function keepsValue(field: Locator) {
+  const value = await field.inputValue();
+  const spot = await field.evaluate((input) => {
+    const box = input.getBoundingClientRect();
+    const style = getComputedStyle(input);
+    const edge =
+      Number.parseFloat(style.paddingRight) + Number.parseFloat(style.borderRightWidth);
+
+    return { x: box.width - edge - 8, y: box.height / 2 };
+  });
+
+  await field.click({ position: spot });
+  await expect(field).toHaveValue(value);
+}
 
 async function finder(page: Page) {
   const header = page.getByRole("banner");

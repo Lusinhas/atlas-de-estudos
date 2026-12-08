@@ -99,45 +99,31 @@
   white-space: nowrap;
 }
 
+.crumb-up > .icon {
+  display: none;
+}
+
 @media (max-width: 720px) {
-  .crumb {
-    flex-wrap: nowrap;
-    overflow-x: clip;
-    white-space: nowrap;
+  .crumb > :not(.crumb-up) {
+    display: none;
   }
 
-  .crumb > * {
+  .crumb > .crumb-up {
+    gap: var(--space-2);
+    min-width: 0;
+  }
+
+  .crumb-up > .icon {
+    display: block;
     flex: none;
-  }
-
-  .crumb > a {
-    flex: 0 1 auto;
-    min-width: 3ch;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .crumb > [aria-current="page"] {
-    flex: 0 1 auto;
-    min-width: min(9rem, 45%);
   }
 }
 
 @media (max-width: 720px), (pointer: coarse) {
   .crumb a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     margin-block: -12px;
-    padding-block: 12px;
-  }
-}
-
-@media (max-width: 359px) {
-  .crumb:has(> :nth-child(5))::before {
-    content: "…";
-    flex: none;
-    color: var(--text-faint);
-  }
-
-  .crumb:has(> :nth-child(5)) > :nth-last-child(n + 5) {
-    display: none;
   }
 }

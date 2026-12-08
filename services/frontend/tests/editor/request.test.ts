@@ -80,7 +80,9 @@ test("o HTML editorial mantém a coleção, os campos da proposta e a busca de a
   const essay = await site.get("/admin/redacoes?id=novo");
   const essayHtml = await essay.text();
   expect(essay.status).toBe(200);
-  expect(essayHtml).toMatch(/<a href="\/admin\/redacoes">Redações<\/a>/u);
+  expect(essayHtml).toMatch(
+    /<a href="\/admin\/redacoes"[^>]*>(?:<svg.*?<\/svg>)?Redações<\/a>/u,
+  );
   expect(essayHtml).toMatch(/<a href="\/admin\/redacoes"[^>]*aria-current="page"/u);
   expect(essayHtml).toMatch(/<h1[^>]*>Novo registro<\/h1>/u);
   expect(essayHtml).toMatch(/<h2[^>]*>Identificação<\/h2>/u);
