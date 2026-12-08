@@ -43,9 +43,11 @@ export function describe(entry: Entry) {
   const search = fold([title, body, subject, label].join(" "));
   const excerpt =
     group === "answer" && /^[a-z]$/i.test(body) ? `Alternativa ${body}` : body;
+  const twins: Entry[] = [];
 
   return {
     entry,
+    twins,
     label,
     kind,
     icon,
@@ -79,16 +81,52 @@ function flags(group: string, value: Entry["value"]) {
 
 export type RecordItem = ReturnType<typeof describe>;
 
-export function arrange(rows: Entry[], kept: (RecordItem | undefined)[]) {
-  const visible = rows.map(describe);
+export function distinct(rows: Entry[]) {
+  const shown = rows.filter((row) => !row.deletedAt && row.collection !== "setting");
 
-  for (const item of kept) {
-    if (item && !visible.some((other) => same(other.entry, item.entry))) {
-      visible.push(item);
+  return latest(merge(shown.map(describe)));
+}
+
+export function arrange(items: RecordItem[], kept: (RecordItem | undefined)[]) {
+  const missing = kept.filter(
+    (item): item is RecordItem =>
+      !!item && !items.some((other) => same(other.entry, item.entry)),
+  );
+
+  return latest([...items, ...missing]);
+}
+
+function merge(items: RecordItem[]) {
+  const lessons = new Map(
+    items
+      .filter((item) => completion(item) === "lesson")
+      .map((item) => [fold(item.title), item]),
+  );
+
+  return items.filter((item) => {
+    const lesson =
+      completion(item) === "training" ? lessons.get(fold(item.title)) : undefined;
+
+    if (lesson) {
+      lesson.twins.push(item.entry);
     }
+
+    return !lesson;
+  });
+}
+
+function completion({ group, entry }: RecordItem) {
+  const { title, trainingId } = entry.value;
+
+  if (group !== "progress" || typeof title !== "string" || !title.trim()) {
+    return undefined;
   }
 
-  return visible.sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt));
+  return trainingId || entry.recordId.startsWith("training:") ? "training" : "lesson";
+}
+
+function latest(items: RecordItem[]) {
+  return items.toSorted((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt));
 }
 
 export function belongs(item: RecordItem, group: string) {

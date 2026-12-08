@@ -119,7 +119,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o campo sem pautas e o desdobrar da anotação nova.
         - [dialog.spec.ts](../../tests/suites/features/notebook/records/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape em menos de 40 ms, reabre o diálogo e conclui a remoção pela saída animada, com o foco no título dos registros. Um `MutationObserver` instalado antes da confirmação registra o fechamento confirmado da janela e a saída da linha, que são breves, sem depender de quando a verificação acontece.
         - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente tem a altura do estado vazio e que os estados vazios padrão do caderno de erros e da revisão separam título e texto pelo espaço da grade.
-    - **practice/**
+      - **resume/**
+        - [home.spec.ts](../../tests/suites/features/notebook/resume/home.spec.ts) — Num navegador novo da mesma conta, segura a primeira troca do caderno e confere que **Continuar estudando** espera com o esqueleto, sem o estado vazio nem **Para hoje**, e lista os registros e os erros quando a troca chega; confere também que a aula concluída e a atividade do treino da mesma aula ocupam uma só linha no caderno e no início e que remover a linha apaga as duas.    - **practice/**
 
       - **catalog/**
         - [bank.spec.ts](../../tests/suites/features/practice/catalog/bank.spec.ts) — Mantém no formulário do banco a fase recebida por link, marcada em **Mais filtros** ou na folha, depois de uma busca enviada pelo Enter, mostra a faixa de carregamento até a chegada de uma busca demorada e o estado vazio **Nenhuma questão encontrada**.

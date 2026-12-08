@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
 import { Icon } from "~/ui/elements";
+import { useNotebook } from "./resume";
 
 interface Counts {
   due: number;
@@ -24,20 +24,7 @@ const cards = [
 ] as const;
 
 export function Today() {
-  const [counts, setCounts] = useState<Counts | null>(null);
-
-  useEffect(() => {
-    let active = true;
-
-    pending()
-      .then((value) => active && setCounts(value))
-      .catch(() => undefined);
-
-    return () => {
-      active = false;
-    };
-  }, []);
-
+  const counts = useNotebook(pending);
   const shown = cards.filter(([key]) => (counts?.[key] ?? 0) > 0);
 
   if (!shown.length) {
@@ -64,19 +51,11 @@ export function Today() {
 }
 
 async function pending(): Promise<Counts> {
-  const { entries, listAttempts } = await import("~/features/notebook/local");
-  const [rows, attempts] = await Promise.all([entries(), listAttempts()]);
-  const live = rows.filter((row) => !row.deletedAt);
-  const answered = (id: string) =>
-    live.some((row) => row.collection === "answer" && row.recordId === id);
-  const steps = live
-    .filter((row) => row.collection === "setting" && Array.isArray(row.value.steps))
-    .flatMap((row) => row.value.steps as { id: string; due: string }[]);
+  try {
+    const { summary } = await import("~/features/notebook/local");
 
-  return {
-    due: steps.filter(
-      (step) => Date.parse(step.due) <= Date.now() && !answered(step.id),
-    ).length,
-    mistakes: attempts.filter((attempt) => attempt.reason).length,
-  };
+    return await summary();
+  } catch {
+    return { due: 0, mistakes: 0 };
+  }
 }

@@ -8,10 +8,13 @@ export function useRemoval(owner: string) {
   const [leaving, setLeaving] = useState<RecordItem>();
   const task = useTask();
 
-  async function remove({ entry: { collection, recordId } }: RecordItem) {
+  async function remove({ entry, twins }: RecordItem) {
     let removed = false;
     await task.run(async () => {
-      await update(collection, recordId, () => null, owner);
+      for (const { collection, recordId } of [...twins, entry]) {
+        await update(collection, recordId, () => null, owner);
+      }
+
       removed = true;
     });
 

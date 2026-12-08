@@ -11,19 +11,7 @@ interface Item {
 }
 
 export function Resume() {
-  const [items, setItems] = useState<Item[] | null>(null);
-
-  useEffect(() => {
-    let active = true;
-
-    recent()
-      .then((list) => active && setItems(list))
-      .catch(() => active && setItems([]));
-
-    return () => {
-      active = false;
-    };
-  }, []);
+  const items = useNotebook(recent);
 
   return (
     <section
@@ -34,9 +22,35 @@ export function Resume() {
       <header className="sheet-head">
         <h2 id="resume-titulo">Continuar estudando</h2>
       </header>
-      {items === null ? <Waiting /> : items.length ? <Rows items={items} /> : <Blank />}
+      {items ? <Recent items={items} /> : <Waiting />}
     </section>
   );
+}
+
+export function useNotebook<T>(read: () => Promise<T>) {
+  const [value, setValue] = useState<T>();
+
+  useEffect(() => {
+    let active = true;
+    let stop = () => {};
+
+    void import("~/features/notebook/records").then(({ followRecords }) => {
+      if (active) {
+        stop = followRecords(read, setValue);
+      }
+    });
+
+    return () => {
+      active = false;
+      stop();
+    };
+  }, [read]);
+
+  return value;
+}
+
+function Recent({ items }: { items: Item[] }) {
+  return items.length ? <Rows items={items} /> : <Blank />;
 }
 
 function Rows({ items }: { items: Item[] }) {
@@ -85,23 +99,23 @@ function Waiting() {
 }
 
 async function recent(): Promise<Item[]> {
-  const [{ entries }, { describe }] = await Promise.all([
-    import("~/features/notebook/records"),
-    import("~/features/notebook/collection/model"),
-  ]);
-  const rows = await entries();
+  try {
+    const [{ entries }, { distinct }] = await Promise.all([
+      import("~/features/notebook/records"),
+      import("~/features/notebook/collection/model"),
+    ]);
 
-  return rows
-    .filter((row) => !row.deletedAt && row.collection !== "setting")
-    .map(describe)
-    .filter((item) => item.url)
-    .sort((left, right) => right.entry.updatedAt.localeCompare(left.entry.updatedAt))
-    .slice(0, 3)
-    .map((item) => ({
-      key: `${item.entry.collection}/${item.entry.recordId}`,
-      title: item.title,
-      kind: item.kind,
-      icon: item.icon,
-      url: item.url ?? "/caderno",
-    }));
+    return distinct(await entries())
+      .filter((item) => item.url)
+      .slice(0, 3)
+      .map((item) => ({
+        key: `${item.entry.collection}/${item.entry.recordId}`,
+        title: item.title,
+        kind: item.kind,
+        icon: item.icon,
+        url: item.url ?? "/caderno",
+      }));
+  } catch {
+    return [];
+  }
 }
