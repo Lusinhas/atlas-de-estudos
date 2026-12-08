@@ -68,6 +68,9 @@ pub(crate) const SETTLE: &str = "UPDATE student_notebook_usage
     WHERE student_id = ?1
     RETURNING seq";
 
+pub(crate) const MARK: &str = "SELECT coalesce(
+    (SELECT purged FROM student_notebook_usage WHERE student_id = ?1), 0) AS purged";
+
 pub(crate) const PURGE: &str = "DELETE FROM student_notebook
     WHERE rowid IN (
         SELECT rowid FROM student_notebook
@@ -88,10 +91,25 @@ impl<'a> Store<'a> {
         }
     }
 
-    pub(crate) async fn changes(&self, after: u64, limit: usize) -> Result<Vec<Value>> {
+    pub(crate) async fn changes(
+        &self,
+        after: u64,
+        limit: usize,
+    ) -> Result<(Vec<Value>, u64)> {
         let args = [self.student.clone(), json!(after), json!(limit)];
+        let statements = vec![
+            self.db.sql(MARK, std::slice::from_ref(&self.student))?,
+            self.db.sql(&changes(), &args)?,
+        ];
 
-        self.db.rows(&changes(), &args).await
+        let results = self.db.0.batch(statements).await?;
+        let [marks, rows] = <[_; 2]>::try_from(results)
+            .map_err(|_| worker::Error::from("D1 batch result count mismatch"))?;
+        let marks: Vec<Value> = marks.results()?;
+        let rows = rows.results()?;
+        let purged = marks.first().and_then(|row| row["purged"].as_u64());
+
+        Ok((rows, purged.unwrap_or_default()))
     }
 
     pub(crate) async fn save(&self, items: &[Value], now: u64) -> Result<Vec<Value>> {

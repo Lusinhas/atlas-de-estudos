@@ -23,11 +23,25 @@ pub(super) async fn changes(State(env): State<Env>, req: Request) -> Result<Resp
     let after = position(query(req.uri(), "cursor"))?;
     let locker = Locker::open(&env, &student.id)?;
 
-    let rows = Store::new(&db, &student.id)
+    let (rows, purged) = Store::new(&db, &student.id)
         .changes(after, limit + 1)
         .await?;
+    current(after, purged)?;
 
     Ok(private(reply(200, listing(&locker, &rows, limit, after)?)))
+}
+
+pub(crate) fn current(after: u64, purged: u64) -> Result<()> {
+    if after > 0 && after < purged {
+        return Err(Failure(
+            409,
+            "CURSOR_EXPIRED",
+            "Este aparelho ficou muito tempo sem sincronizar. \
+            O caderno será recarregado da conta.",
+        ));
+    }
+
+    Ok(())
 }
 
 pub(crate) fn position(cursor: Option<String>) -> Result<u64> {
