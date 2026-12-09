@@ -4,7 +4,7 @@ use std::path::Path;
 pub(crate) fn declared() -> BTreeSet<(String, String)> {
     let mut found = BTreeSet::new();
 
-    for file in sources(Path::new("src")) {
+    for file in sources(Path::new("../functionality/src")) {
         let text = std::fs::read_to_string(&file).unwrap();
 
         for (start, _) in text.match_indices(".route(") {
@@ -25,8 +25,10 @@ pub(crate) fn declared() -> BTreeSet<(String, String)> {
 }
 
 pub(crate) fn collections() -> BTreeSet<String> {
-    let catalog =
-        std::fs::read_to_string("src/features/editor/fields/catalog.rs").unwrap();
+    let catalog = std::fs::read_to_string(
+        "../functionality/src/models/editor/records/section.rs",
+    )
+    .unwrap();
 
     catalog
         .split("section!(")
