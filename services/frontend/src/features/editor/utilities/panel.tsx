@@ -26,7 +26,7 @@ export function Utilities({ state }: { state: EditorState }) {
   const action = useAction();
   const [saved, setSaved] = useState("");
   const creation = useCreation();
-  const { ref, mounted, closing } = useExit<HTMLElement>(creation.open);
+  const { ref, mounted, closing } = useExit<HTMLDivElement>(creation.open);
 
   if (!mounted || (!upload && state.section !== "instituicoes")) {
     return null;
@@ -54,31 +54,37 @@ export function Utilities({ state }: { state: EditorState }) {
   }
 
   return (
-    <section
-      ref={ref}
-      id="criar"
-      className="sheet editor-creation"
-      aria-labelledby="criar-titulo"
-      data-closing={closing || undefined}
-    >
-      <header className="sheet-head">
-        <h2 id="criar-titulo" tabIndex={-1}>
-          {text.title}
-        </h2>
-        <p>{text.description}</p>
-      </header>
-      <form method="post" className="setting-form field-grid" onSubmit={submit}>
-        {upload ? <Asset /> : <Institution />}
-        <Commands
-          label={text.submit}
-          pending={action.pending}
-          record={saved ? `/admin/${state.section}/${encodeURIComponent(saved)}` : ""}
-          cancel={creation.close}
-        />
-        <Toast {...action.notice} />
-      </form>
-    </section>
+    <div ref={ref} className="editor-fold" data-closing={closing || undefined}>
+      <div>
+        <section
+          id="criar"
+          className="sheet editor-creation"
+          aria-labelledby="criar-titulo"
+        >
+          <header className="sheet-head">
+            <h2 id="criar-titulo" tabIndex={-1}>
+              {text.title}
+            </h2>
+            <p>{text.description}</p>
+          </header>
+          <form method="post" className="setting-form field-grid" onSubmit={submit}>
+            {upload ? <Asset /> : <Institution />}
+            <Commands
+              label={text.submit}
+              pending={action.pending}
+              record={saved ? recordPath(state.section, saved) : ""}
+              cancel={creation.close}
+            />
+            <Toast {...action.notice} />
+          </form>
+        </section>
+      </div>
+    </div>
   );
+}
+
+function recordPath(section: string, id: string) {
+  return `/admin/${section}/${encodeURIComponent(id)}`;
 }
 
 interface CommandsProps {

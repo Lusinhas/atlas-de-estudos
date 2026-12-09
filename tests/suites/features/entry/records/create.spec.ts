@@ -1,4 +1,4 @@
-import { expect } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 import { enterTeam } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
@@ -43,3 +43,55 @@ test("toda coleção cria registros pela ação do cabeçalho e pela visão gera
   await page.goto(`${site.origin}/admin/questoes/novo`);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Nova questão");
 });
+
+test("o cadastro desenrola em altura e a lista abaixo desce e sobe sem salto", async ({
+  page,
+  site,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await enterTeam(page, site);
+  await page.goto(`${site.origin}/admin/instituicoes`);
+  const panel = page.getByRole("region", { name: "Nova instituição" });
+
+  await track(page);
+  await page.getByRole("link", { name: "Criar registro", exact: true }).click();
+  await expect(panel).toBeVisible();
+  expectGlide(await positions(page));
+
+  await track(page);
+  await panel.getByRole("button", { name: "Cancelar" }).click();
+  await expect(panel).toHaveCount(0);
+  expectGlide(await positions(page));
+});
+
+async function track(page: Page) {
+  await page.evaluate(() => {
+    const list = document.querySelector(".editor-main > .settings-section");
+    const seen: number[] = [];
+    const start = performance.now();
+    const tick = () => {
+      seen.push(Math.round(list?.getBoundingClientRect().top ?? 0));
+      if (performance.now() - start < 800) {
+        requestAnimationFrame(tick);
+      }
+    };
+
+    Object.assign(window, { seen });
+    requestAnimationFrame(tick);
+  });
+}
+
+async function positions(page: Page) {
+  await page.waitForTimeout(900);
+
+  return page.evaluate(() => (window as unknown as { seen: number[] }).seen);
+}
+
+function expectGlide(seen: number[]) {
+  const steps = seen.slice(1).map((value, index) => Math.abs(value - seen[index]));
+  const travel = Math.abs((seen.at(-1) ?? 0) - seen[0]);
+
+  expect(travel).toBeGreaterThan(100);
+  expect(Math.max(...steps)).toBeLessThan(travel * 0.6);
+  expect(steps.filter((step) => step > 0).length).toBeGreaterThanOrEqual(4);
+}
