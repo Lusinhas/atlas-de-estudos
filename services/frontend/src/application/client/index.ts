@@ -3,6 +3,7 @@ import { hydrateRoot } from "react-dom/client";
 import type { Snapshot } from "~/application/routing";
 import { isListing } from "~/application/routing/section";
 import { watchAccess } from "~/features/identity/access";
+import { captureProse } from "~/features/lesson/prose";
 import { watchAppearance } from "~/ui/appearance";
 import { adoptSite } from "~/ui/brand";
 import { hydrateListing } from "~/ui/catalog";
@@ -26,6 +27,7 @@ if (payload?.textContent && root) {
   if (isListing(page)) {
     hydrateListing(root, islands);
   } else {
+    captureProse(root);
     const Page = await view(page.url, page.status, page.landing);
     const screen = Page
       ? createElement(Page, { url: page.url, data: page.data })

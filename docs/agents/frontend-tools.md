@@ -8,7 +8,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ## Raiz
 
-- [biome.json](../../services/frontend/biome.json) — Configura a formatação, o lint e a organização de imports. Em `src/`, exige o alias `~/` para alcançar outro ramo da árvore. Em `src/ui/scene/gpu/`, desliga a regra de hooks do React, que confunde `gl.useProgram` do WebGL com um hook.
+- [biome.json](../../services/frontend/biome.json) — Configura a formatação, o lint e a organização de imports. Em `src/`, exige o alias `~/` para alcançar outro ramo da árvore. Em `src/ui/scene/gpu/`, desliga a regra de hooks do React, que confunde `gl.useProgram` do WebGL com um hook. Em `src/features/lesson/prose/scope.tsx`, permite `dangerouslySetInnerHTML`, que só repõe o HTML que o próprio servidor renderizou para a página.
 - [bun.lock](../../services/frontend/bun.lock) — Fixa as versões e as resoluções das dependências que o Bun instala para o serviço.
 - [package.json](../../services/frontend/package.json) — Declara as dependências de execução e desenvolvimento, a versão do Bun e os comandos de build, tipagem e testes do frontend.
 - [styles.d.ts](../../services/frontend/styles.d.ts) — Declara os módulos `*.css` que o TypeScript encontra nos imports de folhas de estilo do serviço.
@@ -243,6 +243,12 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [check.test.ts](../../services/frontend/tests/study/flow/check.test.ts) — Confere a leitura da pergunta rápida com alternativas em letra ou texto, a recusa das perguntas incompletas, a correção no aparelho com a explicação e o cartão com o título legível e a nota discreta.
 - [finish.test.ts](../../services/frontend/tests/study/flow/finish.test.ts) — Confere o destino do rodapé em cada etapa, o atalho da verificação, o rótulo da conclusão, a frase do bloco **Ao terminar a leitura**, sem a lista de dados, e o convite para entrar do visitante.
 - [steps.test.ts](../../services/frontend/tests/study/flow/steps.test.ts) — Confere a trilha de etapas com números, linhas de situação, a Aula rápida bloqueada com o motivo, as seções da etapa aberta com o tempo e a marca de lida e o resumo do avanço.
+
+#### [tests/study/prose/](../../services/frontend/tests/study/prose/)
+
+- [render.test.ts](../../services/frontend/tests/study/prose/render.test.ts) — Confere que o navegador reproduz o HTML da teoria a partir do HTML capturado e do estado sem o texto estático, que perguntas, notas, aberturas, fontes e títulos mantêm o texto e que o sumário e os minutos das seções não mudam.
+- [rules.test.ts](../../services/frontend/tests/study/prose/rules.test.ts) — Confere que os trechos repetidos no assunto em detalhes e a ideia do guia de fórmulas continuam no estado e que uma página sem teoria envia o estado inteiro.
+- [support.ts](../../services/frontend/tests/study/prose/support.ts) — Monta a leitura de teste, renderiza a teoria como o servidor, captura o HTML dos grupos estáticos e renderiza a mesma teoria como o navegador.
 
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)
 

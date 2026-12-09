@@ -4,6 +4,7 @@ import { route, type Snapshot } from "~/application/routing";
 import { isListing, section } from "~/application/routing/section";
 import { documentHeaders } from "~/application/worker";
 import { Identity } from "~/features/identity/layout";
+import { ProseRecord, ProseRecorder } from "~/features/lesson/prose";
 import { readerPath } from "~/features/sync/worker/policy";
 import type { Menu, Theme } from "~/ui/appearance";
 import { sessionOf } from "~/ui/session";
@@ -12,7 +13,15 @@ import { appScript, Head } from "./head";
 interface BodyProps {
   page: Snapshot;
   path: string;
-  listing: boolean;
+  record: ProseRecord;
+  slot: string;
+}
+
+interface DocumentProps {
+  page: Snapshot;
+  preferences: Preferences;
+  record: ProseRecord;
+  slot: string;
 }
 
 interface Preferences {
@@ -30,11 +39,7 @@ export function documentResponse(
 ) {
   const shown =
     preferences.menu === "collapsed" ? { ...page, menu: "collapsed" as const } : page;
-  const markup =
-    method === "HEAD"
-      ? null
-      : renderToString(<Document page={shown} preferences={preferences} />);
-  const body = markup === null ? null : `<!doctype html>${markup}`;
+  const body = method === "HEAD" ? null : documentMarkup(shown, preferences);
 
   const headers = new Headers(documentHeaders);
   headers.set("vary", "Cookie");
@@ -56,7 +61,26 @@ export function documentResponse(
   return new Response(body, { status: page.status, headers });
 }
 
-function Document({ page, preferences }: { page: Snapshot; preferences: Preferences }) {
+function documentMarkup(page: Snapshot, preferences: Preferences) {
+  const record = new ProseRecord();
+  const slot = crypto.randomUUID();
+  const markup = renderToString(
+    <Document page={page} preferences={preferences} record={record} slot={slot} />,
+  );
+
+  return `<!doctype html>${markup.replace(slot, () => pageState(page, record))}`;
+}
+
+function pageState(page: Snapshot, record: ProseRecord) {
+  const snapshot = isListing(page) ? { ...page, data: null } : page;
+  const state = record.empty
+    ? JSON.stringify(snapshot)
+    : JSON.stringify(snapshot, (_, value) => record.swap(value));
+
+  return state.replace(/</g, "\\u003c");
+}
+
+function Document({ page, preferences, record, slot }: DocumentProps) {
   const { theme, menu } = preferences;
   const path = new URL(page.url).pathname;
   const listing = isListing(page);
@@ -70,23 +94,23 @@ function Document({ page, preferences }: { page: Snapshot; preferences: Preferen
       data-menu={menu === "collapsed" ? menu : undefined}
     >
       <Head page={page} view={sheetView(page, path)} listing={listing} theme={theme} />
-      <Body page={page} path={path} listing={listing} />
+      <Body page={page} path={path} record={record} slot={slot} />
     </html>
   );
 }
 
-function Body({ page, path, listing }: BodyProps) {
+function Body({ page, path, record, slot }: BodyProps) {
   const Page = page.landing ? Identity : route(path).Page;
-  const snapshot = listing ? { ...page, data: null } : page;
-  const payload = JSON.stringify(snapshot).replace(/</g, "\\u003c");
 
   return (
     <body>
       <div id="atlas">
-        <Atlas page={page} screen={<Page url={page.url} data={page.data} />} />
+        <ProseRecorder value={record}>
+          <Atlas page={page} screen={<Page url={page.url} data={page.data} />} />
+        </ProseRecorder>
       </div>
       <script id="atlas-state" type="application/json">
-        {payload}
+        {slot}
       </script>
       <script type="module" src={appScript()} />
     </body>

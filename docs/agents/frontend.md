@@ -68,7 +68,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal dentro da identidade do site, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal. Sem sessão de estudante, a conta que o menu de configurações traz, como a da sessão editorial própria, vale como quem entrou: a linha da conta mostra esse nome, e a barra deixa de oferecer **Entrar**, **Aparência** e **Acesso da equipe**. Fora da área editorial, essa conta vem de `team`, no estado da página, e o menu dela traz também **Área editorial**.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
-- [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial, adota a identidade do site para as raízes separadas e hidrata a busca das listagens ou a tela interativa da rota.
+- [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial, adota a identidade do site para as raízes separadas, guarda o HTML dos trechos de leitura estáticos antes da hidratação e hidrata a busca das listagens ou a tela interativa da rota.
 - [motion.ts](../../services/frontend/src/application/client/motion.ts) — Liga os movimentos compartilhados da página (marcas, menu lateral, foco, a saída dos popovers, a contenção do foco nas folhas e menus e a aba atual à vista), marca o conteúdo como ocupado durante a troca de documento, leva o foco ao conteúdo ao trocar de seção, aplica a subida de entrada quando não há View Transition e pula a transição entre páginas quando as animações estão pausadas.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação, e registra as ilhas das listagens servidas só em HTML, cada uma com o nome usado em `data-island` e o carregamento sob demanda do componente.
 
@@ -108,7 +108,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/application/document/index.ts) — Expõe o cabeçalho e a resposta do documento HTML.
 - [head.tsx](../../services/frontend/src/application/document/head.tsx) — Monta o cabeçalho do documento com os metadados, a identidade do site (nome da aplicação, favicon, ícone de toque e manifesto), as fontes pré-carregadas, a folha do KaTeX só quando os dados da página têm fórmulas, a permissão de View Transitions, a espera pelo conteúdo e os links dos módulos e das folhas da seção com os nomes versionados pelo build.
-- [render.tsx](../../services/frontend/src/application/document/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação e define os cabeçalhos de cache da resposta, privados (`private, no-store`) quando a página traz a sessão de estudante ou a conta da equipe.
+- [render.tsx](../../services/frontend/src/application/document/render.tsx) — Renderiza o documento com o cabeçalho, a página e o estado inicial que o cliente usará na hidratação, preenche o estado depois da renderização para trocar o texto dos trechos de leitura estáticos pelos índices dos blocos e define os cabeçalhos de cache da resposta, privados (`private, no-store`) quando a página traz a sessão de estudante ou a conta da equipe.
 
 **[application/site/](../../services/frontend/src/application/site/)**
 
@@ -977,7 +977,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [entries.ts](../../services/frontend/src/features/lesson/contents/entries.ts) — Lista as partes de cada etapa (seções da teoria, exemplos e exercícios) com a profundidade de cada título.
 - [index.ts](../../services/frontend/src/features/lesson/contents/index.ts) — Expõe as partes de cada etapa, o tempo por seção e o acompanhamento da leitura.
 - [spy.ts](../../services/frontend/src/features/lesson/contents/spy.ts) — Acompanha a rolagem e o redimensionamento para indicar a seção em leitura e as seções já passadas, conserva o avanço quando a etapa troca e marca tudo como lido quando a aula está concluída. A seção escolhida pelo endereço, como um link da trilha, continua em leitura até a pessoa rolar pela roda, pelo toque ou pelas teclas, mesmo quando a página curta já chegou ao fim.
-- [theory.ts](../../services/frontend/src/features/lesson/contents/theory.ts) — Separa os títulos de cada página da teoria em caixas e subseções, acrescenta as representações e os complementos da aula e distribui o tempo de leitura informado entre as seções pelo número de palavras.
+- [theory.ts](../../services/frontend/src/features/lesson/contents/theory.ts) — Separa os títulos de cada página da teoria em caixas e subseções, acrescenta as representações e os complementos da aula e distribui o tempo de leitura informado entre as seções pelo número de palavras, que o bloco estático traz pronto em `words`.
 
 **[features/lesson/examples/](../../services/frontend/src/features/lesson/examples/)**
 
@@ -990,9 +990,17 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/lesson/materials/](../../services/frontend/src/features/lesson/materials/)**
 
 - [asides.tsx](../../services/frontend/src/features/lesson/materials/asides.tsx) — Apresenta os lembretes, as retomadas e as tabelas comparativas que ocupam a coluna de leitura.
-- [blocks.tsx](../../services/frontend/src/features/lesson/materials/blocks.tsx) — Escolhe a apresentação de cada bloco de leitura, une parágrafo e tabela com legenda e identifica a repetição do guia de fórmulas.
+- [blocks.tsx](../../services/frontend/src/features/lesson/materials/blocks.tsx) — Escolhe a apresentação de cada bloco de leitura, une parágrafo e tabela com legenda, identifica a repetição do guia de fórmulas e entrega a cópia do HTML do servidor quando o grupo de blocos é estático.
 - [formulas.tsx](../../services/frontend/src/features/lesson/materials/formulas.tsx) — Apresenta **Leia a relação** e **Fórmulas da aula** em caixas, com os termos e os símbolos usando os componentes matemáticos do conteúdo rico.
 - [index.ts](../../services/frontend/src/features/lesson/materials/index.ts) — Expõe os blocos de leitura, o título compartilhado com as tabelas e as fórmulas.
+
+**[features/lesson/prose/](../../services/frontend/src/features/lesson/prose/)**
+
+- [index.ts](../../services/frontend/src/features/lesson/prose/index.ts) — Expõe o registro do servidor, o escopo da teoria, o hook dos grupos estáticos, a captura do HTML e a contagem de palavras dos blocos.
+- [capture.ts](../../services/frontend/src/features/lesson/prose/capture.ts) — Guarda, antes da hidratação, o HTML de cada elemento `[data-prose]` renderizado pelo servidor, para que o leitor o reponha ao voltar à teoria sem receber o texto.
+- [eligible.ts](../../services/frontend/src/features/lesson/prose/eligible.ts) — Decide quais blocos da teoria podem chegar ao navegador sem texto: ficam de fora atividades, títulos, fontes, perguntas, aberturas, notas, os trechos repetidos no assunto em detalhes, a ideia do guia de fórmulas e o trecho que posiciona o laboratório de polinômios.
+- [record.ts](../../services/frontend/src/features/lesson/prose/record.ts) — Registra no servidor os blocos renderizados como HTML estático e, ao serializar o estado, troca cada um por uma cópia sem `text`, `items`, `rows` e `tex`, com o índice `prose` e a contagem `words`.
+- [scope.tsx](../../services/frontend/src/features/lesson/prose/scope.tsx) — Delimita a teoria da aula, decide no servidor se o grupo de blocos de `ReadingText` é estático e, no navegador, devolve o HTML guardado para os grupos marcados e o desenha em `ProseCopy`.
 
 **[features/lesson/publication/](../../services/frontend/src/features/lesson/publication/)**
 

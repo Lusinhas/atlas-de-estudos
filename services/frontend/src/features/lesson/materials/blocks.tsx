@@ -1,3 +1,4 @@
+import { ProseCopy, useProse } from "~/features/lesson/prose";
 import type { Block, Study } from "~/features/lesson/publication";
 import { keyed } from "~/ui/common/keys";
 import { Block as RichBlock } from "~/ui/content";
@@ -10,8 +11,14 @@ export function ReadingText({
   blocks: Block[];
   heading?: Heading;
 }) {
+  const prose = useProse(blocks);
+
+  if (prose?.html !== undefined) {
+    return <ProseCopy prose={prose} />;
+  }
+
   return (
-    <div className="rich">
+    <div className="rich" data-prose={prose?.key}>
       {keyed(blocks).map(({ key }, index) => part(key, blocks, index, heading))}
     </div>
   );

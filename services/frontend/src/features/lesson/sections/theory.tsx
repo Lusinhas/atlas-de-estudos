@@ -1,6 +1,7 @@
 import { Box } from "~/features/lesson/boxes";
 import { partition } from "~/features/lesson/content/chapters";
 import { Formulas, Terms } from "~/features/lesson/materials";
+import { ProseScope, polynomialLesson, polynomialProbe } from "~/features/lesson/prose";
 import type { Reading, Study } from "~/features/lesson/publication";
 import { marginNotes } from "~/features/reader/margin";
 import { RichText } from "~/ui/content";
@@ -25,7 +26,7 @@ export function Theory({ data }: { data: Reading }) {
   );
 
   return (
-    <>
+    <ProseScope content={lesson.content} study={study} slug={lesson.urlSlug}>
       {!chapters.length && <Pending excerpt={lesson.excerpt} />}
       {main.map(render)}
       <Formulas study={study} />
@@ -36,7 +37,7 @@ export function Theory({ data }: { data: Reading }) {
           <Terms pairs={study.unit.terms} />
         </Box>
       )}
-    </>
+    </ProseScope>
   );
 }
 
@@ -82,13 +83,13 @@ function Concept({
 }
 
 function polynomialChapter({ lesson }: Reading, chapters: ReadingPage["chapters"]) {
-  if (lesson.urlSlug !== "polinomios-multiplicidade-e-raizes-complexas") {
+  if (lesson.urlSlug !== polynomialLesson) {
     return undefined;
   }
 
   const division = chapters.find((chapter) =>
     chapter.blocks.some(
-      (block) => typeof block.text === "string" && block.text.includes("quociente"),
+      (block) => typeof block.text === "string" && block.text.includes(polynomialProbe),
     ),
   );
 

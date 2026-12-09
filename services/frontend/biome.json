@@ -64,6 +64,16 @@
       }
     },
     {
+      "includes": ["src/features/lesson/prose/scope.tsx"],
+      "linter": {
+        "rules": {
+          "security": {
+            "noDangerouslySetInnerHtml": "off"
+          }
+        }
+      }
+    },
+    {
       "includes": ["{src,suites}/**/*.ts", "{src,suites}/**/*.tsx"],
       "linter": {
         "rules": {

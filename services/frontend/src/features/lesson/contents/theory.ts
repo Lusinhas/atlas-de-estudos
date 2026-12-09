@@ -1,5 +1,6 @@
 import { type Chapter, partition } from "~/features/lesson/content/chapters";
-import type { Block, Reading, Study } from "~/features/lesson/publication";
+import { blockWords } from "~/features/lesson/prose";
+import type { Reading, Study } from "~/features/lesson/publication";
 import { type ReadingPage, readingPages } from "~/features/lesson/sections";
 
 export interface Entry {
@@ -86,11 +87,4 @@ function pageWords(page: ReadingPage) {
   return page.chapters
     .flatMap((chapter) => chapter.blocks)
     .reduce((count, block) => count + blockWords(block), 0);
-}
-
-function blockWords(block: Block) {
-  const items = Array.isArray(block.items) ? block.items : [];
-  const texts = [block.text, ...items].filter((text) => typeof text === "string");
-
-  return texts.join(" ").split(/\s+/).filter(Boolean).length;
 }
