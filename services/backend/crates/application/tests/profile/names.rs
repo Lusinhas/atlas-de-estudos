@@ -1,7 +1,8 @@
 use serde_json::{Value, json};
 
+use super::claims::{claim, current};
 use crate::access;
-use crate::host::{Response, Site, json_body};
+use crate::host::{Site, json_body};
 
 pub(super) fn verify(site: &Site, first: &str, second: &str) {
     let owner = [("cookie", first)];
@@ -73,31 +74,4 @@ fn rename(site: &Site, winner: &[(&str, &str)], loser: &[(&str, &str)]) {
     assert_eq!(login.status(), 400);
     assert!(login.headers().get("set-cookie").is_none());
     assert_eq!(json_body(login)["error"]["code"], "INVALID_INPUT");
-}
-
-fn claim(site: &Site, headers: &[(&str, &str)], username: &str) -> Response {
-    site.write(
-        "PATCH",
-        super::PROFILE,
-        headers,
-        json!({"username":username}),
-    )
-}
-
-fn current(site: &Site, headers: &[(&str, &str)]) -> Value {
-    let result = site.get("/api/student/session", headers);
-    assert_eq!(result.status(), 200);
-    assert!(
-        result.headers()["cache-control"]
-            .to_str()
-            .unwrap()
-            .split(',')
-            .any(|directive| directive.trim() == "no-store")
-    );
-    let state = json_body(result);
-    assert_eq!(state["authenticated"], true);
-    state
-        .get("username")
-        .expect("private profile field")
-        .clone()
 }

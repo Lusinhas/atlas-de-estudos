@@ -4,7 +4,8 @@ import { Exchange } from "~/features/sync/exchange";
 import { listRecords } from "~/features/sync/local";
 import { database } from "~/features/sync/profile";
 import { Browser } from "../../support/browser";
-import { NotebookServer, notes } from "../../support/server";
+import { notes } from "../../support/pages";
+import { NotebookServer } from "../../support/server";
 
 const browser = new Browser("dora");
 

@@ -1,6 +1,4 @@
-mod access;
-mod erase;
-mod owner;
+mod guard;
 mod records;
 
 use serde_json::{Value, json};
@@ -19,17 +17,17 @@ pub(super) struct Accounts {
 pub(super) fn verify(site: &Site) {
     let accounts = accounts(site);
 
-    access::required(site, &accounts.student);
+    guard::required(site, &accounts.student);
     records::exchange(site, &accounts);
     records::limits(site, &accounts.student);
-    erase::wipe(site, &accounts);
-    owner::claims(site, &accounts);
+    guard::wipe(site, &accounts);
+    guard::claims(site, &accounts);
 }
 
 pub(super) fn open(site: &Site) {
     let accounts = accounts(site);
 
-    access::required(site, &accounts.student);
+    guard::required(site, &accounts.student);
     records::exchange(site, &accounts);
 }
 

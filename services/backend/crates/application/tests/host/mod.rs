@@ -1,6 +1,5 @@
-mod form;
-mod process;
-mod request;
+mod client;
+mod fixture;
 
-pub use process::Fixture;
-pub use request::{Response, Site, json_body};
+pub use client::{Response, Site, json_body};
+pub use fixture::Fixture;

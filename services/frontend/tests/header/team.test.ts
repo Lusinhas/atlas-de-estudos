@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import worker from "~/application/server";
 import { readerPath } from "~/features/sync/worker/policy";
-import { bindings } from "../worker/requests";
+import { bindings } from "../support/requests";
 
 const visitor = {
   authenticated: false,

@@ -1,7 +1,5 @@
-mod areas;
-mod courses;
+mod editorial;
 mod public;
-mod stages;
 
 use base64::{Engine, engine::general_purpose::STANDARD};
 use serde_json::Value;
@@ -22,11 +20,11 @@ pub fn verify(site: &Site, session: &Session) {
         ("cookie", session.cookies.as_str()),
         ("x-csrf-token", session.csrf.as_str()),
     ];
-    let area = areas::verify(site, &auth);
+    let area = editorial::areas(site, &auth);
     let image = upload(site, &auth);
-    let course = courses::verify(site, &auth, &area, &image);
+    let course = editorial::courses(site, &auth, &area, &image);
 
-    stages::verify(site, &auth, &course);
+    editorial::stages(site, &auth, &course);
     public::verify(site, &auth, &image);
 }
 

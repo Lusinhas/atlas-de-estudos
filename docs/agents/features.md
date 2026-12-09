@@ -26,7 +26,7 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 - [Teste de movimento do Início](../../tests/suites/features/entry/scenes/opening.spec.ts)
 - [Teste de movimento no navegador](../../tests/suites/features/navigation/pages/fade.spec.ts)
 - [Teste do movimento dos menus e painéis](../../tests/suites/features/navigation/motion/layer.spec.ts)
-- [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
+- [Teste de privacidade do Worker](../../services/frontend/tests/worker/delivery/privacy.test.ts)
 
 ## Navegação e busca
 
@@ -57,8 +57,8 @@ Verificação direcionada. Confira seleção, foco e atalhos no navegador, os gr
 - [Atalhos do cabeçalho](../../tests/suites/features/navigation/controls/shortcuts.spec.ts)
 - [Busca do cabeçalho no navegador](../../tests/suites/features/search/finder/keyboard.spec.ts)
 - [Página de resultados no navegador](../../tests/suites/features/search/results/groups.spec.ts)
-- [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
-- [Barra de filtros sem campo de busca](../../services/frontend/tests/filters/bar.test.ts)
+- [Resultados da busca](../../services/frontend/tests/search/results.test.ts)
+- [Barra de filtros sem campo de busca](../../services/frontend/tests/filters/layout.test.ts)
 
 ## Biblioteca, cursos e leitor de aula
 
@@ -73,7 +73,7 @@ Os cursos das facetas da biblioteca e o detalhe do curso trazem `readingMinutes`
 
 - [Filtros e minutos da biblioteca](../../services/backend/crates/functionality/src/queries/catalog/facets/lessons.rs)
 - [Minutos no SQL da biblioteca](../../services/backend/crates/functionality/src/queries/catalog/facets/lessons.rs)
-- [Tempo no cartão e no cabeçalho](../../services/frontend/tests/study/catalog/time.test.ts)
+- [Tempo no cartão e no cabeçalho](../../services/frontend/tests/study/catalog/time/time.test.ts)
 - [Tempo do curso no navegador](../../tests/suites/features/study/course/time.spec.ts)
 
 O documento de estudo da aula pode trazer a pergunta rápida em `check`, que o leitor recebe em `study.check` e corrige no aparelho, fora da verificação. O editor lê e grava a pergunta pelo detalhe da aula, e a importação confere o mesmo formato.
@@ -82,7 +82,7 @@ O documento de estudo da aula pode trazer a pergunta rápida em `check`, que o l
 - [Documento de estudo no editor](../../services/backend/crates/functionality/src/services/editor/records/lesson.rs)
 - [Pergunta rápida no OpenAPI](../../services/backend/crates/interface/src/contracts/reading/supplement/check.rs)
 - [Regras, importação e SQL da pergunta rápida](../../services/backend/crates/functionality/src/queries/editor/content/lesson.rs)
-- [Pergunta rápida no editor](../../services/backend/crates/application/tests/roles/lessons.rs)
+- [Pergunta rápida no editor](../../services/backend/crates/application/tests/roles/lessons/review.rs)
 
 O endereço do leitor conserva a etapa por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, abre com o cabeçalho da página e mostra uma etapa por vez num painel (`stage/panel.tsx`), ao lado da trilha **Etapas da aula** (`trail/`), que calcula a situação de cada etapa em `trail/stages.ts` e lista as partes de `contents/entries.ts`. A troca de etapa usa o histórico do navegador, sem recarregar a página, e o rodapé do painel tem um único próximo passo calculado em `completion/next.ts`. A teoria termina com a pergunta rápida (`check/`), as fontes e o bloco **Ao terminar a leitura**; as anotações abrem pelo botão **Anotações** do painel. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
 
@@ -149,7 +149,7 @@ A listagem de provas devolve `facets` com instituições, anos, fases e tipos co
 
 Verificação direcionada. Confira o gabarito e a numeração por caderno, a escolha de fase e o contexto ao seguir os links do inventário.
 
-- [Teste de ocorrências em cadernos de prova](../../services/backend/crates/infrastructure/tests/catalog/members.rs)
+- [Teste de ocorrências em cadernos de prova](../../services/backend/crates/infrastructure/tests/catalog/exams/members.rs)
 - [Facetas e ordem das provas em SQLite](../../services/backend/crates/functionality/src/queries/catalog/facets/exams.rs)
 - [Planos de consulta das listagens](../../services/backend/crates/functionality/src/queries/catalog/facets/questions.rs)
 - [Facetas e ordem contra o OpenAPI](../../services/backend/crates/application/tests/openapi/samples/facets.rs)
@@ -227,7 +227,7 @@ O calendário de revisões e o caderno de erros usam o histórico da conta. Os m
 
 Verificação direcionada. Cubra a separação entre contas, a entrada do visitante, a reabertura de notas e a remoção confirmada.
 
-- [Teste de separação entre contas](../../services/frontend/tests/sync/local/ownership.test.ts)
+- [Teste de separação entre contas](../../services/frontend/tests/sync/owners/accounts.test.ts)
 - [Entrada do visitante](../../tests/suites/features/notebook/account/guest.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Início à espera do caderno e aula juntada ao treino](../../tests/suites/features/notebook/resume/home.spec.ts)
@@ -253,8 +253,8 @@ Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confi
 
 - [Jornada offline](../../tests/suites/features/notebook/offline/reader.spec.ts)
 - [Privacidade entre contas sem rede](../../tests/suites/features/notebook/privacy/others.spec.ts)
-- [Dono e limpeza das leituras](../../services/frontend/tests/sync/worker/owner.test.ts)
-- [Política do Service Worker](../../services/frontend/tests/sync/worker/policy.test.ts)
+- [Dono e limpeza das leituras](../../services/frontend/tests/sync/worker/owner/leave.test.ts)
+- [Política do Service Worker](../../services/frontend/tests/sync/worker/policy/assets.test.ts)
 - [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
 
 ## Caderno na conta e tempo real
@@ -277,7 +277,7 @@ Para fechar a janela de uma troca de conta, a aba envia em `X-Atlas-Student` o `
 - [Conferência da conta esperada](../../services/backend/crates/functionality/src/services/notebook/sync/access.rs)
 - [Abertura da conexão em tempo real](../../services/backend/crates/functionality/src/handlers/notebook/live/socket.rs)
 - [Conta esperada no navegador](../../services/frontend/src/features/sync/live/)
-- [Cabeçalho e endereço no cliente](../../services/frontend/tests/sync/remote/socket.test.ts)
+- [Cabeçalho e endereço no cliente](../../services/frontend/tests/sync/remote/socket/connection.test.ts)
 - [Aba com a conta anterior](../../tests/suites/features/notebook/account/session.spec.ts)
 
 Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamento entre contas, os conflitos, os limites, a exclusão do caderno e o aviso entre duas abas da mesma conta.
@@ -287,7 +287,7 @@ Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamen
 - [Migração dos cofres](../../services/backend/crates/infrastructure/tests/notebook/migration.rs)
 - [Avisos em tempo real](../../tests/suites/features/notebook/live/rooms.test.ts)
 - [Dois aparelhos no navegador](../../tests/suites/features/notebook/live/devices.spec.ts)
-- [Mesclagem e envio](../../services/frontend/tests/sync/exchange/merge.test.ts)
+- [Mesclagem e envio](../../services/frontend/tests/sync/merge/edits.test.ts)
 - [Conta esperada na conexão em tempo real](../../tests/suites/features/notebook/live/owner.test.ts)
 
 ## Conta do estudante
@@ -319,12 +319,12 @@ Verificação direcionada. Na janela de acesso, confira a troca de passo, o fech
 
 - [Janela de acesso na instalação aberta](../../tests/suites/features/access/dialog/window.spec.ts)
 - [Janela de acesso com login obrigatório](../../tests/suites/features/access/dialog/landing.spec.ts)
-- [Passos e destino da janela](../../services/frontend/tests/identity/dialog.test.ts)
+- [Passos e destino da janela](../../services/frontend/tests/identity/forms/dialog.test.ts)
 - [Perfil e formulários da conta](../../tests/suites/features/profile/account/name.spec.ts)
 - [Métodos de verificação em Segurança](../../tests/suites/features/identity/factors/enroll.spec.ts)
 - [Aparência da conta](../../tests/suites/features/profile/appearance/appearance.spec.ts)
 - [Exclusão do caderno](../../tests/suites/features/profile/notebook/erase.spec.ts)
-- [Menus da conta e da área editorial](../../services/frontend/tests/admin/menu.test.ts)
+- [Menus da conta e da área editorial](../../services/frontend/tests/admin/navigation/account.test.ts)
 
 ## Área editorial, transferência e mídia
 
@@ -361,12 +361,12 @@ Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies
 
 - [Sessão na gravação](../../services/backend/crates/functionality/src/services/accounts/access/identity.rs)
 - [Contratos HTTP](../../services/backend/crates/application/tests/contracts/)
-- [Formulários e gravações](../../services/frontend/tests/editor/records.test.ts)
-- [HTML e rotas editoriais](../../services/frontend/tests/editor/request.test.ts)
+- [Formulários e gravações](../../services/frontend/tests/editor/records/values.test.ts)
+- [HTML e rotas editoriais](../../services/frontend/tests/editor/request/pages.test.ts)
 - [Conta da equipe fora da área editorial](../../services/frontend/tests/header/team.test.ts)
-- [Menus da área editorial](../../services/frontend/tests/admin/menu.test.ts)
-- [Teste de importação de volumes](../../services/frontend/tests/editor/import.test.ts)
-- [Recibo da importação](../../services/frontend/tests/admin/receipt.test.ts)
+- [Menus da área editorial](../../services/frontend/tests/admin/navigation/editorial.test.ts)
+- [Teste de importação de volumes](../../services/frontend/tests/editor/transfer/import.test.ts)
+- [Recibo da importação](../../services/frontend/tests/admin/transfer/receipt.test.ts)
 - [Teste de preservação de arquivos binários](../../services/backend/crates/functionality/src/services/editor/archive/package.rs)
 - [Jornadas da equipe no navegador](../../tests/suites/features/entry/team/)
 - [Gabarito na linha da alternativa](../../tests/suites/features/entry/editor/choices.spec.ts)
@@ -433,7 +433,7 @@ Verificação direcionada. Os testes internos cobrem a validação da alteraçã
 - [Testes internos das seções](../../services/backend/crates/functionality/src/models/library/)
 - [Regra de cargo da equipe](../../services/backend/crates/functionality/src/services/accounts/access/delegated.rs)
 - [Contratos HTTP das seções](../../services/backend/crates/application/tests/sections/)
-- [Gravação parcial das seções no frontend](../../services/frontend/tests/admin/sections.test.ts)
+- [Gravação parcial das seções no frontend](../../services/frontend/tests/admin/navigation/sections.test.ts)
 - [Seções do site no navegador](../../tests/suites/features/entry/sections/hide.spec.ts)
 
 ## Identidade do site
@@ -473,8 +473,8 @@ Verificação direcionada. Os testes internos cobrem a validação dos nomes e d
 - [Testes internos da identidade](../../services/backend/crates/functionality/src/services/accounts/site/)
 - [Contratos HTTP da identidade](../../services/backend/crates/application/tests/site/)
 - [Identidade e marca no frontend](../../services/frontend/tests/brand/)
-- [Painel da identidade no frontend](../../services/frontend/tests/admin/identity.test.ts)
-- [Ícone do leitor sem rede](../../services/frontend/tests/sync/worker/policy.test.ts)
+- [Painel da identidade no frontend](../../services/frontend/tests/admin/brand/panel.test.ts)
+- [Ícone do leitor sem rede](../../services/frontend/tests/sync/worker/policy/assets.test.ts)
 - [Identidade do site no navegador](../../tests/suites/features/brand/)
 
 ## Saúde e observabilidade opcional
@@ -488,5 +488,5 @@ A rota de saúde auxilia a inicialização do ambiente local e as verificações
 
 Verificação direcionada. Confira a identificação nas respostas e a forma dos eventos quando a emissão está habilitada.
 
-- [Identidade HTTP](../../services/backend/crates/application/tests/contracts/identity.rs)
+- [Identidade HTTP](../../services/backend/crates/application/tests/contracts/catalog/requests.rs)
 - [Campos de monitoramento](../../services/backend/crates/infrastructure/src/services/monitoring/incident.rs)
