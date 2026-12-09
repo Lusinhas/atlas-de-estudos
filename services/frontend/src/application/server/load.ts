@@ -38,7 +38,7 @@ export async function load(request: Request, runtime: WorkerRuntime) {
     }
 
     state.data =
-      localData(state, url, student, landing) ??
+      localData(state, request, student, landing) ??
       (early ? unwrap(await early) : await handler.loadPage(url, api));
     state.status = statusOf(state.data, handler.Page === UnknownPage);
 

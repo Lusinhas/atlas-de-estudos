@@ -1,10 +1,18 @@
 import { useEffect, useState } from "react";
+import { rememberLayout } from "~/features/home/hint";
 import { type Item, recent } from "~/features/home/recent";
 import { Icon, Settle, WaitingRows } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
 
-export function Resume() {
+export function Resume({ rows = 3 }: { rows?: number }) {
   const items = useNotebook(recent);
+  const count = items?.length;
+
+  useEffect(() => {
+    if (count !== undefined) {
+      rememberLayout({ resume: count });
+    }
+  }, [count]);
 
   return (
     <section
@@ -15,12 +23,8 @@ export function Resume() {
       <header className="sheet-head">
         <h2 id="resume-titulo">Continuar estudando</h2>
       </header>
-      <Settle state={items?.length ?? (items ? 0 : undefined)}>
-        {items ? (
-          <Recent items={items} />
-        ) : (
-          <WaitingRows label="Abrindo seus estudos recentes…" />
-        )}
+      <Settle state={count ?? rows}>
+        {items ? <Recent items={items} /> : <Waiting rows={rows} />}
       </Settle>
     </section>
   );
@@ -46,6 +50,14 @@ export function useNotebook<T>(read: () => Promise<T>) {
   }, [read]);
 
   return value;
+}
+
+function Waiting({ rows }: { rows: number }) {
+  return rows ? (
+    <WaitingRows label="Abrindo seus estudos recentes…" rows={rows} />
+  ) : (
+    <Blank />
+  );
 }
 
 function Recent({ items }: { items: Item[] }) {

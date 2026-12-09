@@ -1,5 +1,6 @@
 import { privateRedirect } from "~/application/access";
 import type { Snapshot } from "~/application/routing";
+import { readLayout } from "~/features/home/hint";
 import { accountScreen, screenTitle } from "~/features/identity/layout/route";
 import { identityPath } from "~/features/identity/session";
 import type { session } from "~/features/identity/session/model";
@@ -44,10 +45,11 @@ export function profile(state: Snapshot, student?: Student, landing?: boolean) {
 
 export function localData(
   state: Snapshot,
-  url: URL,
+  request: Request,
   student?: Student,
   landing?: boolean,
 ) {
+  const url = new URL(request.url);
   const offline = url.pathname === readerPath || url.pathname === "/caderno/sem-rede";
 
   if (offline && student?.accessRequired && !student.authenticated) {
@@ -56,8 +58,9 @@ export function localData(
 
   if (url.pathname === "/" && !landing && student) {
     const { accessRequired, authenticated, registrationOpen } = student;
+    const layout = readLayout(request.headers.get("cookie"), student.id);
 
-    return { accessRequired, authenticated, registrationOpen };
+    return { accessRequired, authenticated, registrationOpen, layout };
   }
 
   if (student && (landing || identityPath(url.pathname))) {

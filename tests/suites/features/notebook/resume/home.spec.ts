@@ -26,12 +26,10 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
 
       await expect(resume).toHaveAttribute("aria-busy", "true");
       await expect(resume.getByText("Nenhum estudo recente")).toHaveCount(0);
-      await expect(today).toHaveAttribute("aria-busy", "true");
-      await expect(today.getByRole("status")).toHaveText("Abrindo as tarefas de hoje…");
       await expect(resume.locator(".waiting-row > .waiting-tile")).toHaveCount(3);
-      await expect(today.locator(".waiting-row > .waiting-tile")).toHaveCount(2);
       await expect(resume.locator(".waiting-tile").first()).toHaveCSS("width", "36px");
-      await expect(today.getByRole("link")).toHaveCount(0);
+      await expect(today).toHaveCount(0);
+      await expect(fresh.locator(".today-slot")).toHaveJSProperty("offsetHeight", 0);
 
       release();
       await expect(resume).toHaveAttribute("aria-busy", "false");
@@ -84,6 +82,42 @@ test("Para hoje desdobra ao chegar sem empurrar as seções num só quadro", asy
   }
 });
 
+test("na volta ao início, Para hoje já ocupa seu espaço e nada abaixo se move", async ({
+  page,
+  context,
+}) => {
+  const site = await notebookSite();
+
+  try {
+    const { token } = await student(site);
+    await admit(context, site, token);
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto(`${site.origin}/caderno`);
+    await seed(page, [lesson, ...mistake, review]);
+
+    await page.goto(site.origin);
+    const resume = page.getByRole("region", { name: "Continuar estudando" });
+    const today = page.getByRole("region", { name: "Para hoje" });
+    await expect(today.getByRole("link")).toHaveCount(2);
+    await expect(resume.getByRole("link")).toHaveCount(2);
+    const hint = (await context.cookies()).find((item) => item.name === "atlas_home");
+    expect(hint?.value).toMatch(/^[\w-]{1,8}\.2\.3$/u);
+
+    await page.addInitScript(watchPaths);
+    await page.reload();
+    await expect(today).toHaveAttribute("aria-busy", "false");
+    await expect(resume).toHaveAttribute("aria-busy", "false");
+    await expect(today.locator(".today-count")).toHaveText(["1", "1"]);
+    await page.waitForTimeout(500);
+
+    const watched = await page.evaluate(() => (window as Watched).tops ?? []);
+    expect(watched.length).toBeGreaterThan(0);
+    expect(new Set(watched).size, watched.join(" ")).toBe(1);
+  } finally {
+    await site.close();
+  }
+});
+
 test("a aula concluída também no treino ocupa uma linha do caderno", async ({
   page,
   context,
@@ -131,7 +165,34 @@ function columns(page: Page, selector = ".home-tile") {
     ]);
 }
 
-type Watched = Window & { shift?: number };
+type Watched = Window & { shift?: number; tops?: number[] };
+
+const review = {
+  collection: "setting",
+  recordId: "review:plano",
+  value: {
+    steps: [{ id: "revisao", due: "2026-01-01T12:00:00.000Z", title: "Revisão" }],
+  },
+};
+
+function watchPaths() {
+  const tops: number[] = [];
+  const start = performance.now();
+  const tick = () => {
+    const paths = document.querySelector("section.paths");
+
+    if (paths) {
+      tops.push(Math.round(paths.getBoundingClientRect().top + scrollY));
+    }
+
+    if (performance.now() - start < 2000) {
+      requestAnimationFrame(tick);
+    }
+  };
+
+  (window as Watched).tops = tops;
+  requestAnimationFrame(tick);
+}
 
 function watchToday() {
   let before = 0;

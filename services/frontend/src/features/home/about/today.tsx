@@ -1,14 +1,11 @@
-import { useEffect, useState } from "react";
-import { Icon, Settle, WaitingRows } from "~/ui/elements";
+import { useEffect } from "react";
+import { rememberLayout, type Task } from "~/features/home/hint";
+import { Icon, Settle } from "~/ui/elements";
 import { useExit } from "~/ui/motion";
 import { useNotebook } from "./resume";
 
-interface Counts {
-  due: number;
-  mistakes: number;
-}
-
-type Task = (typeof tasks)[number];
+type Counts = Record<Task, number>;
+type Row = (typeof tasks)[number];
 
 const tasks = [
   [
@@ -27,12 +24,20 @@ const tasks = [
   ],
 ] as const;
 
-export function Today() {
+export function Today({ expected = [] }: { expected?: Task[] }) {
   const counts = useNotebook(pending);
-  const late = useLate(300);
-  const shown = tasks.filter(([key]) => (counts?.[key] ?? 0) > 0);
-  const open = shown.length > 0 || (!counts && late);
+  const shown = tasks.filter(([key]) =>
+    counts ? counts[key] > 0 : expected.includes(key),
+  );
+  const signature = shown.map(([key]) => key).join(" ");
+  const open = shown.length > 0;
   const { ref, mounted } = useExit<HTMLDivElement>(open);
+
+  useEffect(() => {
+    if (counts) {
+      rememberLayout({ today: due(counts) });
+    }
+  }, [counts]);
 
   return (
     <div ref={ref} className="today-slot" data-open={open || undefined}>
@@ -46,12 +51,8 @@ export function Today() {
             <header className="sheet-head">
               <h2 id="hoje-titulo">Para hoje</h2>
             </header>
-            <Settle state={counts ? shown.length : undefined}>
-              {counts && shown.length ? (
-                <Tasks shown={shown} counts={counts} />
-              ) : (
-                <WaitingRows label="Abrindo as tarefas de hoje…" rows={2} />
-              )}
+            <Settle state={signature}>
+              <Tasks shown={shown} counts={counts} />
             </Settle>
           </section>
         )}
@@ -60,7 +61,7 @@ export function Today() {
   );
 }
 
-function Tasks({ shown, counts }: { shown: Task[]; counts: Counts }) {
+function Tasks({ shown, counts }: { shown: Row[]; counts?: Counts }) {
   return (
     <ul className="today-list arrive">
       {shown.map(([key, icon, title, text, href]) => (
@@ -73,7 +74,11 @@ function Tasks({ shown, counts }: { shown: Task[]; counts: Counts }) {
               <strong>{title}</strong>
               <small>{text}</small>
             </span>
-            <span className="today-count">{counts[key]}</span>
+            {counts ? (
+              <span className="today-count">{counts[key]}</span>
+            ) : (
+              <span className="skeleton today-count" />
+            )}
             <Icon name="arrow" size={16} />
           </a>
         </li>
@@ -82,16 +87,8 @@ function Tasks({ shown, counts }: { shown: Task[]; counts: Counts }) {
   );
 }
 
-function useLate(delay: number) {
-  const [late, setLate] = useState(false);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setLate(true), delay);
-
-    return () => clearTimeout(timer);
-  }, [delay]);
-
-  return late;
+function due(counts: Counts) {
+  return tasks.map(([key]) => key).filter((key) => counts[key] > 0);
 }
 
 async function pending(): Promise<Counts> {

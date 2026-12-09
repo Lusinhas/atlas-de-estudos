@@ -72,3 +72,8 @@
   font-variant-numeric: tabular-nums;
   text-align: center;
 }
+
+.today-count.skeleton {
+  height: 24px;
+  border-color: transparent;
+}
