@@ -28,7 +28,7 @@ test("o estado pendente do caderno tem a altura do estado vazio", async ({
 
     hydration.resolve();
     await expect(
-      page.getByRole("heading", { name: "Comece seu caderno" }),
+      page.getByRole("heading", { name: "Nenhum registro no caderno" }),
     ).toBeVisible();
     const empty = await start.evaluate((box) => box.getBoundingClientRect().height);
 

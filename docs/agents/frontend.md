@@ -350,9 +350,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/home/landing/index.ts) — Expõe o painel de estudo, os caminhos, o cartão de caminho e a apresentação do Atlas.
 
 - [band.tsx](../../services/frontend/src/features/home/landing/band.tsx) — Monta a linha de um caminho: o ícone parado da área no ladrilho compacto do `Emblem`, de 36 px, com o traço em 60% da caixa, o nome, a frase e a seta, com a linha inteira como link.
-- [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início de quem já entrou com **O que você quer estudar hoje?**, **Continuar estudando** e **Para hoje**. A busca fica na barra superior.
-- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Lista Aulas, Questões, Simulados, Redações e Treinos numa só caixa **Comece por um caminho**, com o cabeçalho comum e uma linha por caminho.
-- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas numa caixa de duas partes: o título “Seu mundo de estudos.”, com o marca-texto sob “estudos.”, a descrição, **Explorar aulas** e **Conhecer o Atlas** de um lado e a pilha de livros 3D sobre papel quadriculado do outro. O cadeado e o convite para entrar só aparecem quando a instalação exige conta.
+- [dash.tsx](../../services/frontend/src/features/home/landing/dash.tsx) — Abre o Início de quem já entrou com o título **Início**, **Continuar estudando** e **Para hoje**. A busca fica na barra superior.
+- [paths.tsx](../../services/frontend/src/features/home/landing/paths.tsx) — Lista Aulas, Questões, Simulados, Redações e Treinos numa só caixa **Seções de estudo**, com o cabeçalho comum e uma linha por caminho.
+- [welcome.tsx](../../services/frontend/src/features/home/landing/welcome.tsx) — Apresenta o Atlas numa caixa de duas partes: o título “Preparação para o vestibular”, com o marca-texto sob “vestibular”, a descrição, **Explorar aulas** e **Conhecer o Atlas** de um lado e a pilha de livros 3D sobre papel quadriculado do outro. O cadeado e o convite para entrar só aparecem quando a instalação exige conta.
 
 </details>
 
@@ -563,7 +563,7 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
 - [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título no campo simples que se abre no topo dos registros.
-- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Comece seu caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob um esqueleto, para ocupar a mesma altura.
+- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Nenhum registro no caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob um esqueleto, para ocupar a mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a contagem dos registros, a escrita e a coleção, lida com `useRecords` depois da primeira troca; até lá, mostra o estado pendente na altura do estado vazio.
 

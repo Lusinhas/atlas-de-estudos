@@ -101,7 +101,7 @@ export function Finder({ initial }: { initial: string }) {
         }
         autoComplete="off"
         name="busca"
-        placeholder="Encontre aulas, temas e questões"
+        placeholder="Buscar aulas, temas e questões"
         defaultValue={initial}
         onChange={(e) => change(e.currentTarget.value)}
         maxLength={160}

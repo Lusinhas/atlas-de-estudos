@@ -13,7 +13,7 @@ export const descriptions = dictionary({
   literatura: "Acompanhe narradores, interprete poemas e relacione obras.",
   ingles: "Siga as pistas da frase para interpretar intenção, ironia e dados.",
   redacao: "Formule uma tese, desenvolva os argumentos e revise seu texto.",
-  arte: "Explore cor, composição, ritmo e linguagem do cinema.",
+  arte: "Analise cor, composição, ritmo e linguagem do cinema.",
   "educacao-fisica":
     "Relacione regras, esforço físico e participação nas práticas corporais.",
   espanhol: "Interprete avisos e relatos e reconheça mudanças de ponto de vista.",
@@ -35,7 +35,7 @@ export const introductions = dictionary({
   filosofia:
     "Identifique a pergunta de um filósofo, reconstrua suas razões e teste até onde a conclusão resiste a uma objeção.",
   historia:
-    "Interrogue uma fonte histórica: quem a produziu e em que condições? Use as evidências para comparar disputas por poder e cidadania.",
+    "Identifique quem produziu uma fonte histórica e em que condições. Use as evidências para comparar disputas por poder e cidadania.",
   "lingua-portuguesa":
     "Compare notícia, crônica e campanha. Acompanhe quem assume cada fala e como uma escolha de palavras muda o sentido do texto.",
   literatura:
@@ -43,7 +43,7 @@ export const introductions = dictionary({
   ingles:
     "Reconheça quem faz o quê em uma frase em inglês. Depois, siga os conectores para interpretar ironia, comparações e dados.",
   redacao:
-    "Transforme o tema em uma tese, teste seus argumentos contra uma objeção e revise a ligação entre os parágrafos.",
+    "Formule uma tese a partir do tema, teste os argumentos contra uma objeção e revise a ligação entre os parágrafos.",
   "educacao-fisica":
     "Compare decisões de jogo, reconheça os efeitos do esforço sobre o corpo e investigue o que diferentes grupos expressam por meio da dança.",
   arte: "Observe como a cor dirige o olhar, o ritmo organiza uma dança e a montagem aproxima duas cenas de cinema.",

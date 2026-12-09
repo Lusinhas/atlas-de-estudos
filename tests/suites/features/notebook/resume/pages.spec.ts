@@ -20,7 +20,7 @@ test("Meu caderno espera a primeira troca num navegador novo", async ({
     try {
       await fresh.goto(`${site.origin}/caderno`);
       const start = fresh.locator(".nb-start");
-      const empty = fresh.getByRole("heading", { name: "Comece seu caderno" });
+      const empty = fresh.getByRole("heading", { name: "Nenhum registro no caderno" });
 
       await expect(start).toHaveAttribute("data-pending", "true");
       await expect(start.getByRole("status")).toHaveText("Abrindo seus registros…");

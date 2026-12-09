@@ -152,6 +152,8 @@ test("outra conta no mesmo aparelho não encontra as leituras da anterior", asyn
   await expect(page.locator("html")).toHaveAttribute("data-student", bia.id);
 
   await page.goto(`${site.origin}/caderno`);
-  await expect(page.getByRole("heading", { name: "Comece seu caderno" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Nenhum registro no caderno" }),
+  ).toBeVisible();
   await expect(page.getByText("Nota da Ana")).toHaveCount(0);
 });

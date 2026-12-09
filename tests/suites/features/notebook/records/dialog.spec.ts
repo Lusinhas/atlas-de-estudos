@@ -42,7 +42,7 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
     await confirmation.getByRole("button", { name: "Remover registro" }).click();
 
     await expect(
-      page.getByRole("heading", { name: "Comece seu caderno" }),
+      page.getByRole("heading", { name: "Nenhum registro no caderno" }),
     ).toBeVisible();
     await expect(note).toHaveCount(0);
     expect(await closing.jsonValue()).toContain("confirmed");

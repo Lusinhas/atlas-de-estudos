@@ -58,7 +58,7 @@ export function Paths({ locked = false }: PathsProps) {
   return (
     <section className="sheet paths" id="plataforma" aria-labelledby="caminhos">
       <header className="sheet-head">
-        <h2 id="caminhos">Comece por um caminho</h2>
+        <h2 id="caminhos">Seções de estudo</h2>
       </header>
       <ul className="paths-list">
         {paths.map(([area, model, title, text, href]) => (

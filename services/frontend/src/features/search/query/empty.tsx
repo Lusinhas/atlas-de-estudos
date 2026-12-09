@@ -27,8 +27,8 @@ export function Blank() {
           title="Digite um tema na busca do topo"
           actions={action}
         >
-          A busca reúne aulas, questões, propostas de redação e estratégias de prova em
-          um só lugar. Use a tecla <kbd>/</kbd> para chegar a ela de qualquer página.
+          A busca consulta aulas, questões, propostas de redação e estratégias de prova.
+          Use a tecla <kbd>/</kbd> para chegar a ela de qualquer página.
         </EmptyState>
       </section>
       <Starters />

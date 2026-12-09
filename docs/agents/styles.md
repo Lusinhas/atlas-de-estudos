@@ -139,15 +139,15 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/bands/](../../services/frontend/src/styles/home/bands/)
 
 - [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos.
-- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Comece por um caminho** numa só caixa, com o cabeçalho comum e uma linha por caminho, separadas por fios: o ícone no ladrilho compacto do `Emblem`, o nome numa coluna de 6,5 rem, a frase e a seta. Até 860 px, a frase desce para baixo do nome. A lista tem uma coluna em todas as larguras, sem buracos.
+- [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza **Seções de estudo** numa só caixa, com o cabeçalho comum e uma linha por caminho, separadas por fios: o ícone no ladrilho compacto do `Emblem`, o nome numa coluna de 6,5 rem, a frase e a seta. Até 860 px, a frase desce para baixo do nome. A lista tem uma coluna em todas as larguras, sem buracos.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
 - [index.ts](../../services/frontend/src/styles/home/landing/index.ts) — Carrega o painel de estudo, a apresentação, o papel pautado e as animações de entrada.
 - [dash.css](../../services/frontend/src/styles/home/landing/dash.css) — Empilha o título do painel, **Continuar estudando** e **Para hoje** no ritmo `--gap-page`.
-- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Põe o Início numa só coluna, com `--gap-page` entre as caixas, e desenha a apresentação como caixa de duas partes: o título “Seu mundo de estudos.” com o marca-texto, a descrição e as ações de um lado e a cena do outro, lado a lado até 860 px e com a cena depois das ações abaixo disso.
+- [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Põe o Início numa só coluna, com `--gap-page` entre as caixas, e desenha a apresentação como caixa de duas partes: o título “Preparação para o vestibular” com o marca-texto, a descrição e as ações de um lado e a cena do outro, lado a lado até 860 px e com a cena depois das ações abaixo disso.
 - [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Desenha o papel quadriculado da parte da cena, separado do texto por um fio, sob a pilha de livros da apresentação.
-- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a apresentação subir em sequência dentro de `--duration-page` e passa o marca-texto sob “estudos.” quando o movimento é permitido.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a apresentação subir em sequência dentro de `--duration-page` e passa o marca-texto sob “vestibular” quando o movimento é permitido.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 
@@ -206,7 +206,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega a escrita da anotação e o estado inicial do caderno.
 - [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Estiliza a faixa de escrita no topo dos registros e o giro do ícone de Nova anotação.
-- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Esconde o estado vazio Comece seu caderno enquanto os registros abrem, com o esqueleto do ladrilho, do título e da frase por cima e na mesma altura, e o revela com esmaecimento.
+- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Esconde o estado vazio Nenhum registro no caderno enquanto os registros abrem, com o esqueleto do ladrilho, do título e da frase por cima e na mesma altura, e o revela com esmaecimento.
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 

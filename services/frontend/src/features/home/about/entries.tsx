@@ -26,7 +26,7 @@ export function entries(name: string, access?: Access): Question[] {
       : [
           "notebook",
           "Preciso criar uma conta para estudar?",
-          "Você pode ler aulas, resolver exercícios e escrever redações diretamente no navegador. Para guardar anotações, respostas e progresso no caderno, entre com sua conta: ele acompanha você em qualquer aparelho.",
+          "Você pode ler aulas, resolver exercícios e escrever redações diretamente no navegador. Para guardar anotações, respostas e progresso no caderno, entre com sua conta. O caderno abre em qualquer aparelho em que você entrar.",
           "Conhecer o caderno",
           "/caderno",
         ],

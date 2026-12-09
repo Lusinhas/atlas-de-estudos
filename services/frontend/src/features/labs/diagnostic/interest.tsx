@@ -16,9 +16,7 @@ export function Interest({ id }: { id: string }) {
       <div ref={probe.body} className="st-pilot-body" tabIndex={-1}>
         {step === -1 && (
           <>
-            <p>
-              Descubra, com duas questões, se convém retomar porcentagens ou potências.
-            </p>
+            <p>Duas questões indicam se convém retomar porcentagens ou potências.</p>
             <div className="actions">
               <button type="button" className="button primary" onClick={() => move(0)}>
                 Iniciar sondagem

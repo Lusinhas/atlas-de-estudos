@@ -78,7 +78,7 @@ test("sem conexão a mudança espera na fila e sai quando a rede volta", async (
       .fill("Guardada sem conexão.");
     await first.getByRole("button", { name: "Salvar anotação" }).click();
     await expect(first.locator(".nb-sync")).toHaveText(
-      "Sem conexão — as mudanças serão enviadas depois",
+      "Sem conexão. As mudanças serão enviadas depois",
     );
 
     await contexts[0].setOffline(false);

@@ -33,11 +33,9 @@ test.describe("instalação de acesso protegido", () => {
     expect(response.status()).toBe(200);
     await expect(page).toHaveURL(`${site.origin}/`);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      /Seu mundo\s*de estudos/i,
+      /Preparação para o\s*vestibular/i,
     );
-    await expect(
-      page.getByRole("heading", { name: "Comece por um caminho" }),
-    ).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Seções de estudo" })).toBeVisible();
     await expect(page.getByLabel("Senha", { exact: true })).toHaveCount(0);
 
     const html = await response.text();
@@ -166,11 +164,11 @@ test("os caminhos formam uma só lista na caixa, sem buraco em nenhuma largura",
   const phone = (page.viewportSize()?.width ?? 1440) < 1024;
   const widths = phone ? [320, 390, 720] : [1024, 1280, 1440];
   await page.goto("/");
-  const region = page.getByRole("region", { name: "Comece por um caminho" });
+  const region = page.getByRole("region", { name: "Seções de estudo" });
   const rows = region.getByRole("link");
 
   await expect(region.locator(":scope > .sheet-head > h2")).toHaveText(
-    "Comece por um caminho",
+    "Seções de estudo",
   );
   await expect(rows).toHaveCount(5);
 

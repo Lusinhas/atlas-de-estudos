@@ -37,7 +37,7 @@ export const sections = [
     path: "/redacoes/repertorios",
     title: "Repertórios de redação",
     icon: "compass",
-    description: "Encontre obras e ideias e veja como relacioná-las ao seu argumento.",
+    description: "Obras e ideias com exemplos de uso na argumentação.",
     heading: "Referências para argumentar",
     search: "Autor, obra ou ideia",
     count: "repertoires",
