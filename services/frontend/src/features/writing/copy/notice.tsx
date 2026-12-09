@@ -1,24 +1,26 @@
-import { useNewCopy } from "./track";
+import { type ReactNode, useEffect, useRef } from "react";
+import type { DraftCopy } from "~/features/sync/local";
+import { reducedMotion } from "~/ui/motion";
 import { copyDate, copyLink } from "./words";
 
 interface NoticeProps {
-  id: string;
+  copy?: DraftCopy;
   path: string;
   conflict: boolean;
 }
 
-export function ConflictNotice({ id, path, conflict }: NoticeProps) {
-  const copy = useNewCopy(id);
-
+export function ConflictNotice({ copy, path, conflict }: NoticeProps) {
   if (copy) {
     return (
-      <p className="notice warning" role="status">
+      <Unfold reveal={copy.id}>
         <span>
           Este rascunho mudou em outro aparelho. O texto que não ficou nesta página foi
-          guardado como cópia no seu caderno em {copyDate(copy.at)}.{" "}
-          <a href={copyLink(path, copy.id)}>Abrir a cópia</a>
+          guardado como cópia no seu caderno em {copyDate(copy.at)}.
         </span>
-      </p>
+        <a className="button small" href={copyLink(path, copy.id)}>
+          Abrir a cópia
+        </a>
+      </Unfold>
     );
   }
 
@@ -27,9 +29,30 @@ export function ConflictNotice({ id, path, conflict }: NoticeProps) {
   }
 
   return (
-    <p className="notice warning" role="status">
+    <Unfold>
       Este rascunho mudou em outro aparelho. Ao salvar, o texto desta página fica no
       rascunho e o outro vira uma cópia no seu caderno.
-    </p>
+    </Unfold>
+  );
+}
+
+function Unfold({ reveal, children }: { reveal?: string; children: ReactNode }) {
+  const slot = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (reveal) {
+      const behavior = reducedMotion() ? "auto" : "smooth";
+      slot.current?.scrollIntoView({ block: "nearest", behavior });
+    }
+  }, [reveal]);
+
+  return (
+    <div ref={slot} className="wr-conflict">
+      <div>
+        <p className="notice warning" role="status">
+          {children}
+        </p>
+      </div>
+    </div>
   );
 }

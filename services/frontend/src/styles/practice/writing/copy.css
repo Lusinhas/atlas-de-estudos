@@ -1,7 +1,3 @@
-.wr-draft:has(> .wr-copy) {
-  grid-template-rows: auto auto minmax(0, 1fr) auto;
-}
-
 .wr-copy {
   display: grid;
   align-content: start;
@@ -41,4 +37,38 @@
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-2);
+}
+
+.wr-conflict {
+  display: grid;
+  grid-template-rows: 1fr;
+  scroll-margin-block: calc(var(--sticky-top) + 4rem) var(--space-4);
+  animation: wr-unfold var(--duration-slow) var(--ease-snap);
+}
+
+.wr-conflict > div {
+  min-height: 0;
+  overflow: clip;
+}
+
+.wr-conflict .notice {
+  flex-wrap: wrap;
+  align-items: center;
+  margin: var(--space-3) var(--pad-box);
+}
+
+.wr-conflict .notice > span {
+  flex: 1 1 16rem;
+}
+
+.wr-conflict .notice > .button {
+  flex: none;
+  white-space: nowrap;
+}
+
+@keyframes wr-unfold {
+  from {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
 }
