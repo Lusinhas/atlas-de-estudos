@@ -80,7 +80,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [identity/dialog/](../../services/frontend/src/styles/identity/dialog/)
 
 - [index.ts](../../services/frontend/src/styles/identity/dialog/index.ts) — Carrega a janela de acesso depois do cartão das telas de conta, que ela reaproveita.
-- [access.css](../../services/frontend/src/styles/identity/dialog/access.css) — Trava a rolagem da página enquanto a janela de acesso está aberta e a ancora perto do topo, com até 27,5 rem, altura limitada à tela e rolagem interna, com **Fechar** no canto superior direito, o cartão sem borda nem sombra próprias, o título menor e a altura reservada ao carregamento. Esmaece o fundo ao fechar e, no celular, transforma a janela numa folha presa ao pé da tela, com a altura do conteúdo, sem faixa vazia, e os cantos de cima arredondados, que se revela de baixo para cima. Sob os botões, a folha reserva a linha da mensagem de recusa, para que o aviso não empurre **Entrar** para cima quando aparece.
+- [access.css](../../services/frontend/src/styles/identity/dialog/access.css) — Trava a rolagem da página enquanto a janela de acesso está aberta e a ancora perto do topo, com até 27,5 rem, altura limitada à tela e rolagem interna, com **Fechar** no canto superior direito, o cartão sem borda nem sombra próprias, o título menor e a altura reservada ao carregamento. Esmaece o fundo ao fechar e, no celular, transforma a janela numa folha presa ao pé da tela, com a altura do conteúdo, sem faixa vazia, e os cantos de cima arredondados, que se revela de baixo para cima, com a regra da senha nova já visível sob o campo. Sob os botões, a folha reserva a linha da mensagem de recusa, para que o aviso não empurre **Entrar** para cima quando aparece.
 
 ### [identity/account/](../../services/frontend/src/styles/identity/account/)
 
@@ -105,7 +105,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/editor/tables/index.ts) — Reúne a caixa das tabelas, as células e os estados das listas editoriais.
 - [table.css](../../services/frontend/src/styles/editor/tables/table.css) — Envolve as tabelas editoriais numa caixa com borda, rolagem lateral e sombra de repouso, com o cabeçalho numa linha, fios entre as linhas e o foco do link na linha inteira. No celular, cada linha vira um cartão em grade com o rótulo de cada célula.
 - [cells.css](../../services/frontend/src/styles/editor/tables/cells.css) — Desenha a célula do registro com miniatura ou ícone, título em até duas linhas e link que cobre a linha, os atalhos e as ações acima desse link, o travessão dos valores ausentes, o sinal **Editar**, um botão discreto que ignora o ponteiro e ganha o fundo de passagem quando o ponteiro está sobre a linha, e os identificadores com reticências, e reorganiza as ações no celular.
-- [states.css](../../services/frontend/src/styles/editor/tables/states.css) — Dispõe o conteúdo das páginas editoriais em grade, com `--gap-box` entre as caixas e o mesmo espaço acima e abaixo do fio entre duas seções, e define a situação neutra com ícone discreto, vermelha só na conta desativada, a ação do histórico em texto, a contagem no título das caixas, a paginação centralizada, as abas da questão, o cadastro rápido entre fios e a barra de filtros sem margem. Nos cartões das tabelas no celular, a situação quebra a linha dentro da própria coluna.
+- [states.css](../../services/frontend/src/styles/editor/tables/states.css) — Dispõe o conteúdo das páginas editoriais em grade, com `--gap-box` entre as caixas e o mesmo espaço acima e abaixo do fio entre duas seções, e define a situação neutra com ícone discreto, vermelha só na conta desativada, a ação do histórico em texto, a contagem no título das caixas, a paginação centralizada, as abas da questão, o cadastro de `#criar` num espaço que desdobra a altura ao abrir e a recolhe ao fechar, sem somar o intervalo da grade enquanto está fechado, e a barra de filtros sem margem. Nos cartões das tabelas no celular, a situação quebra a linha dentro da própria coluna.
 
 ### [editor/form/](../../services/frontend/src/styles/editor/form/)
 
@@ -146,8 +146,8 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [home/about/](../../services/frontend/src/styles/home/about/)
 
 - [index.ts](../../services/frontend/src/styles/home/about/index.ts) — Carrega **Continuar estudando**, **Para hoje**, a coluna das dúvidas e o painel das perguntas frequentes.
-- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Ajusta a caixa **Continuar estudando** às linhas navegáveis de 60 px, com o ladrilho neutro `.home-tile` de 36 px, que **Para hoje** também usa, o título em seminegrito cortado em uma linha e, abaixo, o tipo do registro em tom suave, a mesma anatomia de título e subtítulo das outras caixas do Início.
-- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** numa caixa com linhas navegáveis: o ladrilho `.home-tile` de **Continuar estudando** com o ícone, o nome sobre a frase, como nas outras caixas do Início, a contagem numa etiqueta neutra e a seta, e o esmaecimento da saída quando nada fica pendente.
+- [resume.css](../../services/frontend/src/styles/home/about/resume.css) — Ajusta a caixa **Continuar estudando** às linhas navegáveis de 64 px, com as linhas de espera da mesma altura, com o ladrilho neutro `.home-tile` de 36 px, que **Para hoje** também usa, o título em seminegrito cortado em uma linha e, abaixo, o tipo do registro em tom suave, a mesma anatomia de título e subtítulo das outras caixas do Início.
+- [today.css](../../services/frontend/src/styles/home/about/today.css) — Organiza **Para hoje** numa caixa com linhas navegáveis: o ladrilho `.home-tile` de **Continuar estudando** com o ícone, o nome sobre a frase, como nas outras caixas do Início, a contagem numa etiqueta neutra, com a espera do mesmo tamanho, e a seta, e o esmaecimento da saída quando nada fica pendente.
 - [faq.css](../../services/frontend/src/styles/home/about/faq.css) — Recorta a caixa Sobre o Atlas para que as linhas das perguntas respeitem os cantos.
 - [items.css](../../services/frontend/src/styles/home/about/items.css) — Separa as perguntas frequentes por fios, em linhas de 60 px com ícone discreto, que passa a `--text-soft` ao abrir, seta giratória e resposta recuada sob o texto da pergunta, com cada link da resposta numa linha só.
 
@@ -301,7 +301,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/layout/](../../services/frontend/src/styles/practice/layout/)
 
 - [index.ts](../../services/frontend/src/styles/practice/layout/index.ts) — Agrupa os painéis com barra de título, a coluna lateral e as linhas de dados das páginas de prática.
-- [panel.css](../../services/frontend/src/styles/practice/layout/panel.css) — Desenha o painel de lista com borda e sombra de repouso, cujo cabeçalho usa `.sheet-head`, o rodapé com recuo `--pad-box` e o bloco **Próximo passo**.
+- [panel.css](../../services/frontend/src/styles/practice/layout/panel.css) — Desenha o painel de lista com borda e sombra de repouso, cujo cabeçalho usa `.sheet-head`, o rodapé com recuo `--pad-box` e o bloco **Próximo passo**, cuja volta discreta recua o próprio respiro para alinhar o ícone ao título da caixa.
 - [rail.css](../../services/frontend/src/styles/practice/layout/rail.css) — Fixa a coluna lateral durante a rolagem, separa seus blocos por `--gap-box`, desenha os blocos com cabeçalho `.sheet-head` e atalhos com recuo `--pad-box` e passagem em `--overlay` e a coloca abaixo da coluna principal em telas estreitas.
 
 ### [practice/outcome/](../../services/frontend/src/styles/practice/outcome/)
@@ -336,7 +336,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/practice/setup/index.ts) — Reúne os estilos do formulário de simulado, dos ajustes numéricos e do interruptor de tempo.
 - [form.css](../../services/frontend/src/styles/practice/setup/form.css) — Apresenta banca e disciplina lado a lado e os demais ajustes em linhas de um painel com recuo `--pad-box`, com o início numa faixa rebaixada e as regras na coluna lateral.
 - [timer.css](../../services/frontend/src/styles/practice/setup/timer.css) — Alinha o interruptor de tempo livre na linha do painel e mantém o controle nativo em cores forçadas.
-- [quantity.css](../../services/frontend/src/styles/practice/setup/quantity.css) — Desenha os ajustes de questões e minutos como campo com redução e aumento, com botões de 44 px de largura no toque, e os atalhos como controle segmentado da mesma altura do campo, inclusive no toque.
+- [quantity.css](../../services/frontend/src/styles/practice/setup/quantity.css) — Desenha os ajustes de questões e minutos como campo com redução e aumento, com botões de 44 px de largura no toque, e os atalhos como controle segmentado da mesma altura do campo, inclusive no toque, com a dica ou a mensagem do limite logo abaixo.
 
 ### [practice/simulation/](../../services/frontend/src/styles/practice/simulation/)
 
@@ -455,7 +455,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/training/index.ts) — Carrega as abas das seções e as etapas, as linhas de atividade, as ações da linha e o treino surpresa.
 - [actions.css](../../services/frontend/src/styles/study/training/actions.css) — Define o link sublinhado só ao passar o ponteiro e a caixa de seleção circular da atividade, com alvo de 44 px, a marca cinza preenchida em `--choice` ao concluir, a borda neutra na passagem, o foco na caixa inteira e a entrada animada da marca.
-- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Desenha a caixa da etapa e as linhas da lista de verificação, com a caixa de seleção à esquerda, o link que ocupa o resto da linha, o título inteiro e, no computador, o tipo, os minutos e a marca no fim da linha; no celular, esses dados descem sob o título.
+- [activities.css](../../services/frontend/src/styles/study/training/activities.css) — Desenha a caixa da etapa e as linhas da lista de verificação, com a caixa de seleção à esquerda, centrada sob o número da etapa, o link que ocupa o resto da linha, o título inteiro na coluna e no peso do título das aulas do curso e, no computador, o tipo, os minutos e a marca no fim da linha; no celular, esses dados descem sob o título.
 - [challenge.css](../../services/frontend/src/styles/study/training/challenge.css) — Limita a largura do treino surpresa e do bloco da pausa, estica o botão de corrigir no celular e distribui as caixas das estratégias por módulo na largura da página.
 - [overview.css](../../services/frontend/src/styles/study/training/overview.css) — Ajusta a faixa de abas das seções, com rótulos curtos no celular, e desenha os links compactos das etapas sobre um trilho rebaixado, com a etapa aberta em superfície elevada, o número no tom suave de seleção e rolagem no celular.
 
@@ -521,7 +521,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/document/index.ts) — Carrega as fontes, os estilos básicos, os recursos de acessibilidade e as transições de página.
 - [fonts.css](../../services/frontend/src/styles/ui/document/fonts.css) — Registra as fontes locais Instrument Sans e Schibsted Grotesk, ambas variáveis, com troca imediata e intervalos Unicode latinos.
-- [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, a seleção de texto e a largura do conteúdo.
+- [base.css](../../services/frontend/src/styles/ui/document/base.css) — Aplica o tema escuro ao documento, a hierarquia dos títulos, os links, cujo tom de ponteiro não vale para os links em forma de botão, a seleção de texto e a largura do conteúdo.
 - [access.css](../../services/frontend/src/styles/ui/document/access.css) — Exibe o salto para o conteúdo, que só ganha sombra ao receber o foco, para que a sombra não vaze no topo da página, desenha o foco azul (azul de caneta no claro, azul-claro no escuro), oferece o texto apenas para leitores de tela, adapta o modo de cores forçadas e liga a rolagem suave das âncoras, desligada com movimento reduzido e com as animações pausadas.
 - [motion.css](../../services/frontend/src/styles/ui/document/motion.css) — Declara `--tint-time` e `--key-time`, que fazem os estados engajados entrarem rápido e voltarem devagar, desenha a faixa de carregamento e os quadros-chave compartilhados de entrada.
 
