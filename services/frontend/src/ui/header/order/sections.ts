@@ -68,6 +68,14 @@ const sectionHrefs = sections.flatMap(({ href, children = [] }) => [
   ...children.map(([child]) => child),
 ]);
 
-export function currentSection(path: string) {
-  return path === "/" ? "/" : closest(path, sectionHrefs);
+export function currentSection({ pathname, searchParams }: URL) {
+  if (pathname === "/") {
+    return "/";
+  }
+
+  const booklet =
+    pathname.startsWith("/questoes/") &&
+    (searchParams.has("caderno") || searchParams.has("examId"));
+
+  return closest(booklet ? "/provas" : pathname, sectionHrefs);
 }

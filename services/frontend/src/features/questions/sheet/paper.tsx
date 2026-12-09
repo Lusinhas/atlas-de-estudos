@@ -6,10 +6,9 @@ import { bookletName, examTitle, Reading, SheetHead } from "~/ui/practice";
 interface PaperProps {
   q: Question;
   path: string;
-  place?: string;
 }
 
-export function Paper({ q, path, place }: PaperProps) {
+export function Paper({ q, path }: PaperProps) {
   const numeric = propositions(q).length > 0;
   const statement = numeric
     ? q.statement?.filter((block) => block.type !== "subitems")
@@ -24,7 +23,7 @@ export function Paper({ q, path, place }: PaperProps) {
       <SheetHead
         number={q.code ?? q.number}
         identity={examTitle(exam)}
-        facts={[exam.phase, bookletName(exam), place && `${place} na sequência`]}
+        facts={[exam.phase, bookletName(exam)]}
       />
       {q.context && (
         <div className="pr-sheet-context">

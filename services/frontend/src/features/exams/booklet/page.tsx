@@ -22,9 +22,9 @@ export function Book({ url, exam, questions }: BookProps) {
       <Head
         title={title}
         meta={[
-          bookletName(exam),
-          exam.phase,
-          `${formatCount(total)} ${total === 1 ? "questão" : "questões"}`,
+          `Caderno: ${bookletName(exam)}`,
+          exam.phase && `Fase: ${exam.phase}`,
+          `Questões: ${formatCount(total)}`,
         ]}
         actions={
           first && (

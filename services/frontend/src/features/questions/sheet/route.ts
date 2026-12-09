@@ -7,9 +7,7 @@ export interface Route {
   back: { href: string; label: string };
   previous?: string;
   next?: string;
-  nextLabel: string;
   position?: string;
-  place?: string;
 }
 
 const bookletPage = 30;
@@ -69,9 +67,7 @@ function listRoute(q: Question, order: Sequence, title: string): Route {
     back: { href: back, label: filtered ? "Voltar à lista" : "Voltar ao banco" },
     previous: link(order.previous),
     next: link(order.next),
-    nextLabel: "Próxima questão",
     position: place(order, filtered ? "na lista" : "no banco"),
-    place: spot(order),
   };
 }
 
@@ -89,9 +85,7 @@ function bookletRoute(q: Question, order: Sequence, title: string): Route {
     back: { href: back, label: "Voltar ao caderno" },
     previous: link(order.previous?.id),
     next: link(order.next?.id ?? q.nextQuestionId),
-    nextLabel: "Próxima do caderno",
     position: place(order, "no caderno"),
-    place: spot(order),
   };
 }
 
@@ -100,7 +94,6 @@ function plainRoute(q: Question, title: string): Route {
     trail: [{ label: "Banco de questões", href: "/questoes" }, { label: title }],
     back: { href: "/questoes", label: "Voltar ao banco" },
     next: q.nextQuestionId ? `/questoes/${q.nextQuestionId}` : undefined,
-    nextLabel: "Próxima questão",
   };
 }
 
@@ -114,10 +107,6 @@ function bookletLink(q: Question, order: Sequence) {
   }
 
   return `${path}/${q.exam.year}?${query}#${rowAnchor(q.id)}`;
-}
-
-function spot({ position, total }: Sequence) {
-  return position && total ? `${position} de ${total}` : undefined;
 }
 
 function place({ position, total }: Sequence, where: string) {

@@ -70,7 +70,7 @@ export function Header(props: HeaderProps) {
           </div>
         </div>
       </header>
-      <Side path={path} viewer={viewer} settings={props.settings} />
+      <Side url={url} viewer={viewer} settings={props.settings} />
     </>
   );
 }
