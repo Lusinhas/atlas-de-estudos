@@ -404,7 +404,11 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [devices.ts](../../tests/suites/platform/notebook/devices.ts) — Abre um segundo aparelho com a mesma sessão e a primeira troca do caderno retida até a liberação e lê os registros ativos da conta pela API.
       - [index.ts](../../tests/suites/platform/notebook/index.ts) — Reexporta os auxiliares de segundo aparelho e de leitura do caderno da conta.
     - **partition/**
-      - [index.ts](../../tests/suites/platform/partition/index.ts) — Distribui os arquivos descobertos pelo Playwright entre os executores de CI por área e quantidade de casos. Mantém juntos os cenários do mesmo arquivo.
+      - [balance.test.ts](../../tests/suites/platform/partition/balance.test.ts) — Confere a divisão do arquivo mais longo ao mais curto, a mesma divisão em qualquer ordem de entrada, a estimativa dos arquivos sem tempo gravado e que cada arquivo cai numa só parte.
+      - [balance.ts](../../tests/suites/platform/partition/balance.ts) — Estima o tempo de cada arquivo pela média gravada por caso vezes os casos descobertos, com a mediana do projeto para arquivos novos, e reparte os arquivos do mais longo ao mais curto, sempre para a parte mais leve.
+      - [index.ts](../../tests/suites/platform/partition/index.ts) — Lê a lista do Playwright e imprime os arquivos da parte pedida, divididos por tempo estimado e mantendo juntos os cenários do mesmo arquivo; informa no erro padrão quantos arquivos e segundos a parte recebeu.
+      - [record.ts](../../tests/suites/platform/partition/record.ts) — Lê um ou mais relatórios JSON da suíte do navegador e grava em `timings.json` a média de segundos por caso de cada arquivo em cada projeto.
+      - [timings.json](../../tests/suites/platform/partition/timings.json) — Guarda a média de segundos por caso de cada arquivo, por projeto, usada para dividir a suíte entre os executores de CI.
     - **probe/**
       - [index.ts](../../tests/suites/platform/probe/index.ts) — Valida a origem, lê a configuração opcional de autenticação e traduz o resultado da sonda em um código de saída e JSON sem dados da sessão.
       - **availability/**

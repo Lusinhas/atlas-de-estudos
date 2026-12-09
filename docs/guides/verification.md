@@ -65,12 +65,20 @@ O fluxo **Atlas** roda em cada pull request. Num envio para a `master`, o fluxo 
 | Compilação dos testes da API | O Nextest compila e guarda os testes Rust encontrados pelo Cargo. O Cargo também roda os testes da documentação. |
 | Compilação dos Workers | Compila o backend em WebAssembly, no modo de produção, prepara o frontend e guarda os arquivos dos dois Workers. |
 | Contratos da API e testes Bun | Roda os testes Rust já compilados, os testes do frontend e da publicação, e recupera um acervo em outro banco D1 e outro bucket R2 locais. |
-| Navegador no computador e Navegador no celular | Os testes de cada tamanho de tela são divididos em quatro partes equilibradas. Oito máquinas rodam as partes ao mesmo tempo, cada uma com até quatro processos. Todas precisam passar. Um teste Playwright marcado com `.only` faz a verificação falhar. |
+| Navegador no computador e Navegador no celular | Os testes de cada tamanho de tela são divididos em quatro partes com tempo parecido, estimado pela média de cada arquivo em `tests/suites/platform/partition/timings.json`. Oito máquinas rodam as partes ao mesmo tempo, cada uma com um processo por núcleo, até quatro. Todas precisam passar. Um teste Playwright marcado com `.only` faz a verificação falhar. |
 | Pacotes de produção | Só roda se tudo acima passar. Baixa os mesmos Workers numa máquina limpa e simula a publicação dos dois com `wrangler deploy --dry-run`. |
 
 Os testes de navegador percorrem as telas de estudo com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, conferem o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O atalho **Meu caderno**, na barra superior, é comparado com uma imagem de referência para cada largura de tela. Se uma comparação visual falhar, o GitHub guarda as capturas por sete dias.
 
 Por padrão, os testes de navegador rodam com movimento reduzido, para não esperar animações que o cenário não confere. Um cenário que mede uma animação ou uma transição pede `reducedMotion: "no-preference"` com `test.use` ou `page.emulateMedia` antes de abrir a página.
+
+Depois de mudanças grandes na suíte do navegador, atualize os tempos usados na divisão. Um arquivo ainda sem tempo gravado entra com a mediana do projeto.
+
+```sh
+cd tests
+PLAYWRIGHT_JSON_OUTPUT_NAME=/tmp/navegador.json bun run browser --reporter=json
+bun suites/platform/partition/record.ts /tmp/navegador.json
+```
 
 ### Como o GitHub reaproveita trabalho
 
