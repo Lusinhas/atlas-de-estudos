@@ -49,24 +49,8 @@ pub(super) fn verify(site: &Site, doc: &Value) {
     }
 
     assert!(mismatches.is_empty(), "{}", mismatches.join("\n"));
-    pagination(doc);
+    super::pagination(doc);
     catalog_pages(site);
-}
-
-fn pagination(doc: &Value) {
-    let list = doc["paths"]["/api/questions"]["get"]["parameters"]
-        .as_array()
-        .unwrap();
-    let size = list
-        .iter()
-        .find(|p| p["name"] == "pageSize" && p["in"] == "query")
-        .unwrap();
-    let validate = validator(doc, &size["schema"]);
-
-    assert!(validate.is_valid(&json!(1)));
-    assert!(validate.is_valid(&json!(100)));
-    assert!(!validate.is_valid(&json!(0)));
-    assert!(!validate.is_valid(&json!(101)));
 }
 
 fn catalog_pages(site: &Site) {

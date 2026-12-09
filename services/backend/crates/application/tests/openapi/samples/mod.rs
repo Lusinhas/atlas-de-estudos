@@ -19,3 +19,19 @@ pub(super) fn validator(doc: &Value, schema: &Value) -> Validator {
     let scoped = json!({"components":doc["components"], "allOf":[schema]});
     jsonschema::draft202012::new(&scoped).expect("compile schema with local components")
 }
+
+pub(super) fn pagination(doc: &Value) {
+    let list = doc["paths"]["/api/questions"]["get"]["parameters"]
+        .as_array()
+        .unwrap();
+    let size = list
+        .iter()
+        .find(|p| p["name"] == "pageSize" && p["in"] == "query")
+        .unwrap();
+    let validate = validator(doc, &size["schema"]);
+
+    assert!(validate.is_valid(&json!(1)));
+    assert!(validate.is_valid(&json!(100)));
+    assert!(!validate.is_valid(&json!(0)));
+    assert!(!validate.is_valid(&json!(101)));
+}
