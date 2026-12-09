@@ -121,6 +121,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [courses.rs](../../services/backend/crates/application/tests/curriculum/courses.rs) — Cria disciplinas com ícone predefinido, troca para imagem enviada, recusa cada caso inválido sem alterar o registro e lê o nome da categoria na listagem.
       - [public.rs](../../services/backend/crates/application/tests/curriculum/public.rs) — Confere `icon` e `category` no curso, na biblioteca, na aula, na trilha e no catálogo contra o OpenAPI e a proteção da imagem em uso.
       - [stages.rs](../../services/backend/crates/application/tests/curriculum/stages.rs) — Cria etapas, recusa identificador repetido e disciplina inexistente, vincula uma aula e recusa excluir disciplina com etapas e etapa com aulas.
+    - `factors/`
+      - [mod.rs](../../services/backend/crates/application/tests/factors/mod.rs) — Exige sessão completa, origem e senha para começar a inscrição de fatores e lista os fatores da conta.
+      - [passkey.rs](../../services/backend/crates/application/tests/factors/passkey.rs) — Começa a inscrição de passkey, recusa nome ausente, credencial forjada, repetição e confirmação sem desafio e exige fator recente para remover.
+      - [totp.rs](../../services/backend/crates/application/tests/factors/totp.rs) — Inscreve o TOTP com o código atual, consome o desafio após um código inválido, recusa segunda inscrição e remove o fator.
     - `host/`
       - [mod.rs](../../services/backend/crates/application/tests/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [form.rs](../../services/backend/crates/application/tests/host/form.rs) — Monta o envio multipart de uma imagem com texto alternativo para o upload editorial.
@@ -131,7 +135,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [signin.rs](../../services/backend/crates/application/tests/limits/signin.rs) — Confere que as entradas certas nunca contam e que as senhas erradas bloqueiam só a rede que errou, sem bloquear a dona da conta em outra rede.
     - `notebook/`
       - [mod.rs](../../services/backend/crates/application/tests/notebook/mod.rs) — Monta as três contas de teste, roda o percurso completo do caderno com a exigência de login e, com a leitura aberta, só a recusa sem sessão e uma troca, e reúne os auxiliares de leitura, envio e erro.
-      - [access.rs](../../services/backend/crates/application/tests/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem nas gravações, pede WebSocket na rota em tempo real e confere o cache privado.
+      - [access.rs](../../services/backend/crates/application/tests/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem e JSON nas gravações, com `415 UNSUPPORTED_MEDIA_TYPE` para outro tipo, pede WebSocket na rota em tempo real e confere o cache privado.
       - [erase.rs](../../services/backend/crates/application/tests/notebook/erase.rs) — Apaga o caderno de uma conta, recebe as exclusões pelo cursor, recusa a versão antiga e preserva o caderno de outra conta.
       - [owner.rs](../../services/backend/crates/application/tests/notebook/owner.rs) — Recusa com `409 OWNER_MISMATCH` a leitura, o envio e a exclusão quando `X-Atlas-Student` traz outra conta ou vem vazio, sem alterar o caderno, e aceita a conta da sessão.
       - [records.rs](../../services/backend/crates/application/tests/notebook/records.rs) — Grava e lê registros cifrados, isola as contas, devolve conflitos, confirma repetições, pagina e recusa lotes, registros e parâmetros acima dos limites.
@@ -151,6 +155,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [facets.rs](../../services/backend/crates/application/tests/openapi/samples/facets.rs) — Valida contra o OpenAPI as facetas e a ordem `sort` de provas, propostas e modelos, confere as contagens sobre todo o acervo e os minutos de leitura do curso e da biblioteca.
         - [listing.rs](../../services/backend/crates/application/tests/openapi/samples/listing.rs) — Compara a visibilidade das seções, listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
         - [media.rs](../../services/backend/crates/application/tests/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
+    - `practice/`
+      - [mod.rs](../../services/backend/crates/application/tests/practice/mod.rs) — Expõe ao cenário principal os limites das rotas de prática.
+      - [limits.rs](../../services/backend/crates/application/tests/practice/limits.rs) — Confere `413` acima de 4 096 bytes na aferição e de 20 000 bytes no simulado, `INVALID_COUNT` fora de 1 a 60 questões e `INVALID_ATTEMPT` fora de 1 a 60 respostas.
     - `profile/`
       - [mod.rs](../../services/backend/crates/application/tests/profile/mod.rs) — Valida a privacidade dos nomes e as exigências de origem e sessão completa.
       - [names.rs](../../services/backend/crates/application/tests/profile/names.rs) — Exercita a atribuição concorrente, a consulta, a remoção e a liberação de nomes pelo Worker.
@@ -316,7 +323,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [migration.rs](../../services/backend/crates/infrastructure/tests/curriculum/migration.rs) — Atualiza um banco populado e confere as categorias derivadas, os ícones vazios, as restrições, o gatilho do identificador e a revisão de exportação.
       - [views.rs](../../services/backend/crates/infrastructure/tests/curriculum/views.rs) — Confere ícone e categoria no resumo do curso da aula, o nome provisório sem categoria e o ícone herdado pela trilha.
     - `enrollment/`
-      - [mod.rs](../../services/backend/crates/infrastructure/tests/enrollment/mod.rs) — Registra os testes de persistência das contas.
+      - [mod.rs](../../services/backend/crates/infrastructure/tests/enrollment/mod.rs) — Registra os testes de persistência das contas, que montam o esquema completo e só usam migrações parciais nos cenários de atualização.
       - [records.rs](../../services/backend/crates/infrastructure/tests/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
       - [recovery.rs](../../services/backend/crates/infrastructure/tests/enrollment/recovery.rs) — Confere a invalidação seletiva de links e desafios quando a conta adiciona ou remove fatores.
       - [roles.rs](../../services/backend/crates/infrastructure/tests/enrollment/roles.rs) — Confere o cargo padrão, a revogação de sessões e a proteção concorrente do último administrador e elegibilidade por e-mail.
@@ -328,7 +335,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/crates/infrastructure/tests/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados e compartilha a aplicação das migrações.
       - [fixture.rs](../../services/backend/crates/infrastructure/tests/storage/fixture.rs) — Aplica uma migração com o nome do arquivo no erro e prepara, sobre o esquema completo, o caderno de provas usado pelas consultas.
       - [grading.rs](../../services/backend/crates/infrastructure/tests/storage/grading.rs) — Testa mudança da revisão após editar alternativa e exclusão de gabaritos inválidos da correção.
-      - [schema.rs](../../services/backend/crates/infrastructure/tests/storage/schema.rs) — Lê as migrações em ordem e monta em memória o banco com o esquema completo e as chaves estrangeiras ligadas, para todos os cenários da suíte.
+      - [schema.rs](../../services/backend/crates/infrastructure/tests/storage/schema.rs) — Lê as migrações em ordem e monta o banco com o esquema completo e as chaves estrangeiras ligadas, em memória ou numa conexão já aberta, para todos os cenários da suíte.
       - [upgrade.rs](../../services/backend/crates/infrastructure/tests/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
 
 </details>
@@ -453,7 +460,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [mod.rs](../../services/backend/crates/functionality/src/services/accounts/access/mod.rs) — Valida os cookies de sessão e, em mutações, exige origem válida e o token CSRF vinculado à sessão. Expõe também o reconhecimento da equipe usado pelas seções ocultas.
           - `delegated.rs` — Descrito em [Acesso de estudantes](students.md).
           - [identity.rs](../../services/backend/crates/functionality/src/services/accounts/access/identity.rs) — Representa a identidade editorial, monta o resumo de sessão e prepara auditoria condicionada a sessão ainda ativa. Os testes conferem que a troca de senha só é gravada para a sessão ativa de uma conta habilitada.
-          - [origin.rs](../../services/backend/crates/functionality/src/services/accounts/access/origin.rs) — Compara a origem HTTP com `WEB_ORIGIN` ou com a origem do endereço recebido na operação. Os testes conferem esquema, host e porta e o controle pela origem configurada.
+          - [origin.rs](../../services/backend/crates/functionality/src/services/accounts/access/origin.rs) — Compara a origem HTTP com `WEB_ORIGIN` ou com a origem do endereço recebido na operação. Os testes conferem esquema, host e porta, o controle pela origem configurada, a recusa de origens configuradas com caminho e o HTTP só no loopback.
         - `ceremony/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/accounts/ceremony/mod.rs) — Constrói o verificador WebAuthn com a origem esperada e verificação de usuário obrigatória e expõe a geração de opções, o cadastro e a verificação de asserções.
           - [assertion.rs](../../services/backend/crates/functionality/src/services/accounts/ceremony/assertion.rs) — Restaura a credencial salva e verifica a asserção WebAuthn contra o desafio, o aluno e a origem, devolvendo o contador e os indicadores de backup atualizados. Os testes conferem registros antigos e a exigência de conta, origem, desafio e assinatura.
@@ -478,7 +485,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [mod.rs](../../services/backend/crates/functionality/src/services/accounts/passkey/mod.rs) — Seleciona as credenciais de um aluno e expõe as cerimônias de cadastro e login por passkey e a validação da origem.
           - [enrollment.rs](../../services/backend/crates/functionality/src/services/accounts/passkey/enrollment.rs) — Confere a criação da passkey e grava a credencial somente depois de validar uma asserção assinada de posse.
           - [login.rs](../../services/backend/crates/functionality/src/services/accounts/passkey/login.rs) — Verifica um desafio de login e atualiza o contador da credencial com controle de concorrência.
-          - [origin.rs](../../services/backend/crates/functionality/src/services/accounts/passkey/origin.rs) — Valida a origem explícita, delimita a exceção de loopback local e deriva o identificador WebAuthn.
+          - [origin.rs](../../services/backend/crates/functionality/src/services/accounts/passkey/origin.rs) — Valida a origem explícita, delimita a exceção de loopback local e deriva o identificador WebAuthn. Os testes conferem a exceção de loopback e a coincidência com o host pedido.
         - `password/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/accounts/password/mod.rs) — Expõe a verificação de credenciais, o tipo para estabelecer uma nova senha e o tamanho máximo aceito.
           - [hash.rs](../../services/backend/crates/functionality/src/services/accounts/password/hash.rs) — Confere credenciais existentes com Argon2, simula a verificação quando a conta falta e cria hashes com salt aleatório para novas senhas aprovadas. Os testes conferem o salt e a verificação da conta existente.
@@ -512,7 +519,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [answers.rs](../../services/backend/crates/functionality/src/services/catalog/practice/answers.rs) — Confere a versão da atividade, IDs enviados e alternativas válidas para calcular o resultado.
           - [form.rs](../../services/backend/crates/functionality/src/services/catalog/practice/form.rs) — Monta a aferição do estudo publicado com três itens manuais ou vinculados a questões verificadas e calcula sua versão.
           - [grading.rs](../../services/backend/crates/functionality/src/services/catalog/practice/grading.rs) — Corrige a aferição na ordem das respostas e só revela gabarito e explicação quando o estudante acerta pelo menos dois itens. Os testes conferem a ordem, a liberação do retorno e as recusas.
-          - [scoring.rs](../../services/backend/crates/functionality/src/services/catalog/practice/scoring.rs) — Valida as respostas do simulado, indexa os gabaritos por questão e revisão e contabiliza os resultados na ordem das respostas.
+          - [scoring.rs](../../services/backend/crates/functionality/src/services/catalog/practice/scoring.rs) — Valida as respostas do simulado, indexa os gabaritos por questão e revisão e contabiliza os resultados na ordem das respostas. Os testes conferem o limite de 1 a 60 respostas e os campos de cada resposta.
         - `questions/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/catalog/questions/mod.rs) — Expõe o detalhe das questões, a projeção dos metadados e a localização na sequência.
           - [content.rs](../../services/backend/crates/functionality/src/services/catalog/questions/content.rs) — Monta o detalhe publicado de uma ou várias questões com variante, alternativas, resolução, dicas, metadados públicos e mídias, com ou sem gabarito.
@@ -531,7 +538,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [package.rs](../../services/backend/crates/functionality/src/services/editor/archive/package.rs) — Monta o TAR.GZ com manifesto, registros e mídia e calcula o tamanho de cada entrada com cabeçalho e preenchimento. Os testes conferem a ida e volta dos bytes e o tamanho informado.
           - [part.rs](../../services/backend/crates/functionality/src/services/editor/archive/part.rs) — Acumula registros e mídia em volumes limitados por quantidade e tamanho, descreve cada volume para download e recusa pacotes sem volumes acima dos limites. Os testes conferem os limites de cada volume.
           - [plan.rs](../../services/backend/crates/functionality/src/services/editor/archive/plan.rs) — Seleciona as seções exportáveis na ordem do acervo e percorre cada tabela para dividi-la em volumes. Os testes conferem a seleção e a ordem das seções.
-          - [unpack.rs](../../services/backend/crates/functionality/src/services/editor/archive/unpack.rs) — Descompacta pacotes sob limites de tamanho e entradas, valida caminhos e duplicatas e confere o manifesto e o volume. Os testes conferem os limites dos pacotes sem volumes.
+          - [unpack.rs](../../services/backend/crates/functionality/src/services/editor/archive/unpack.rs) — Descompacta pacotes sob limites de tamanho e entradas, valida caminhos e duplicatas e confere o manifesto e o volume. Os testes conferem os limites dos pacotes sem volumes, o manifesto e o volume e a recusa de caminhos inseguros, duplicados ou sem manifesto.
         - `content/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/content/mod.rs) — Reúne as regras de conteúdo editorial: pergunta rápida, alternativas, ícones e resolução.
           - [check.rs](../../services/backend/crates/functionality/src/services/editor/content/check.rs) — Fixa as regras da pergunta rápida: enunciado, de 2 a 5 alternativas com letras de A em diante, resposta entre elas e explicação, sem outros campos. Também confere o `check` de um documento de estudo importado, e os testes cobrem limites, letras e resposta.
@@ -552,13 +559,13 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/intake/mod.rs) — Expõe ao importador a restauração das seções, o registro de imagens e categorias e a normalização das linhas.
           - [adoption.rs](../../services/backend/crates/functionality/src/services/editor/intake/adoption.rs) — Adota instituições e categorias já cadastradas pelo identificador, confere as imagens do acervo e cria as categorias provisórias que faltam.
           - [ledger.rs](../../services/backend/crates/functionality/src/services/editor/intake/ledger.rs) — Anota as imagens e categorias do pacote, valida os ícones e a pergunta rápida dos documentos de estudo com as regras da edição e aponta as áreas que ainda não têm categoria. Os testes conferem essas recusas e as categorias provisórias.
-          - [normalize.rs](../../services/backend/crates/functionality/src/services/editor/intake/normalize.rs) — Converte chaves importadas para o esquema persistido e aplica valores históricos compatíveis e IDs estáveis.
+          - [normalize.rs](../../services/backend/crates/functionality/src/services/editor/intake/normalize.rs) — Converte chaves importadas para o esquema persistido e aplica valores históricos compatíveis e IDs estáveis. Os testes conferem as colunas aceitas, a data, o ID derivado e a recusa de linhas sem identidade.
           - [restoration.rs](../../services/backend/crates/functionality/src/services/editor/intake/restoration.rs) — Percorre as seções do volume, prepara as gravações de cada linha e confirma o lote com a auditoria e as categorias criadas.
         - `media/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/media/mod.rs) — Expõe a validação de mídia, o pacote de objetos da exportação, a publicação de mídia importada e a coleta de envios abandonados.
           - [bundle.rs](../../services/backend/crates/functionality/src/services/editor/media/bundle.rs) — Lê as linhas de um volume dentro do limite de tamanho e reúne os objetos R2 correspondentes, conferindo o tamanho de cada um.
           - [cleanup.rs](../../services/backend/crates/functionality/src/services/editor/media/cleanup.rs) — Percorre os envios vencidos, marca como abandonados os recentes e apaga do R2 os objetos abandonados que nenhum ativo usa.
-          - [source.rs](../../services/backend/crates/functionality/src/services/editor/media/source.rs) — Valida chaves públicas de mídia e identifica formatos de imagem pelos bytes enviados.
+          - [source.rs](../../services/backend/crates/functionality/src/services/editor/media/source.rs) — Valida chaves públicas de mídia e identifica formatos de imagem pelos bytes enviados. Os testes conferem as assinaturas aceitas e as chaves recusadas.
           - [stage.rs](../../services/backend/crates/functionality/src/services/editor/media/stage.rs) — Valida a chave e o tamanho da mídia importada, escreve os bytes no R2 sob reserva e devolve as gravações que a publicam.
         - `records/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/records/mod.rs) — Expõe a preparação do lote de gravação de um registro editorial.
@@ -688,8 +695,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - `relations/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/relations/mod.rs) — Expõe as guardas de vínculo e as exclusões em cascata usadas pelas gravações e exclusões editoriais.
           - [cascade.rs](../../services/backend/crates/functionality/src/queries/editor/relations/cascade.rs) — Monta as exclusões em cascata de cada recurso: retira a mídia e remove alternativas e resoluções, o documento de estudo da aula e a ordem de estudo da disciplina.
-          - [dependents.rs](../../services/backend/crates/functionality/src/queries/editor/relations/dependents.rs) — Lista os dependentes de cada recurso, recusa com mensagem a exclusão de categorias, disciplinas e etapas em uso e protege as demais no lote com testes `EXISTS`.
-          - [parents.rs](../../services/backend/crates/functionality/src/queries/editor/relations/parents.rs) — Exige no lote a existência dos registros citados pelas colunas de vínculo, inclusive disciplina e ícone.
+          - [dependents.rs](../../services/backend/crates/functionality/src/queries/editor/relations/dependents.rs) — Lista os dependentes de cada recurso, recusa com mensagem a exclusão de categorias, disciplinas e etapas em uso e protege as demais no lote com testes `EXISTS`. Os testes rodam cada sonda no esquema completo e conferem categorias, disciplinas e etapas em uso.
+          - [parents.rs](../../services/backend/crates/functionality/src/queries/editor/relations/parents.rs) — Exige no lote a existência dos registros citados pelas colunas de vínculo, inclusive disciplina e ícone. Os testes conferem que cada tabela citada existe no esquema.
       - `fixture/`
         - [mod.rs](../../services/backend/crates/functionality/src/queries/fixture/mod.rs) — Reúne, só nos testes, o banco SQLite com as migrações e os auxiliares de leitura de projeções.
         - [listing.rs](../../services/backend/crates/functionality/src/queries/fixture/listing.rs) — Lê linhas de SQLite no formato das projeções, resume cada faceta como valor e contagem e cadastra instituições de exemplo para os testes.

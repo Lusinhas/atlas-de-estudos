@@ -17,16 +17,16 @@ O cadastro de estudante tem identidade e sessão próprias. O navegador usa uma 
 
 ## services/backend/crates/functionality/src/services/accounts/policy/
 
-- [fields.rs](../../services/backend/crates/functionality/src/services/accounts/policy/fields.rs) — Valida a forma do endereço de e-mail e a normaliza para cadastro e autenticação.
+- [fields.rs](../../services/backend/crates/functionality/src/services/accounts/policy/fields.rs) — Valida a forma do endereço de e-mail e a normaliza para cadastro e autenticação. Os testes conferem a normalização e a recusa de endereços malformados ou longos demais.
 - [mod.rs](../../services/backend/crates/functionality/src/services/accounts/policy/mod.rs) — Expõe a validação do e-mail, os limites por rede e por conta, o nome de usuário e a leitura das políticas de acesso.
 - [network.rs](../../services/backend/crates/functionality/src/services/accounts/policy/network.rs) — Cria os limitadores do estudante por ação e endereço de rede, com contador adicional por conta quando a operação recebe um e-mail.
 - [settings.rs](../../services/backend/crates/functionality/src/services/accounts/policy/settings.rs) — Lê as políticas do D1, guardadas na memória do isolado, combina-as com as substituições de ambiente e limpa a memória após uma gravação administrativa.
-- [username.rs](../../services/backend/crates/functionality/src/services/accounts/policy/username.rs) — Valida o formato do nome e distingue a remoção explícita de um campo ausente.
+- [username.rs](../../services/backend/crates/functionality/src/services/accounts/policy/username.rs) — Valida o formato do nome e distingue a remoção explícita de um campo ausente. Os testes conferem os limites do nome e a recusa de campos extras.
 
 ## services/backend/crates/functionality/src/services/accounts/session/
 
 - [admin.rs](../../services/backend/crates/functionality/src/services/accounts/session/admin.rs) — Emite sessões com expiração e cookies. Na troca de senha, revalida a sessão, registra a ação e revoga as sessões anteriores no mesmo lote.
-- [cookies.rs](../../services/backend/crates/functionality/src/services/accounts/session/cookies.rs) — Lê o identificador opaco da sessão e escreve o cookie com proteção de transporte e de acesso pelo navegador.
+- [cookies.rs](../../services/backend/crates/functionality/src/services/accounts/session/cookies.rs) — Lê o identificador opaco da sessão e escreve o cookie com proteção de transporte e de acesso pelo navegador. Os testes conferem o formato do token e os atributos `SameSite=Lax`, `HttpOnly`, `Secure` e `Max-Age`.
 - [identity.rs](../../services/backend/crates/functionality/src/services/accounts/session/identity.rs) — Consulta a sessão, verifica sua fase e confere de novo a senha para operações sensíveis. A consulta também serve ao reconhecimento da equipe nas seções ocultas.
 - [issue.rs](../../services/backend/crates/functionality/src/services/accounts/session/issue.rs) — Vincula a sessão ao estado atual de senha e fatores e troca sua credencial ao concluir a segunda etapa.
 - [mod.rs](../../services/backend/crates/functionality/src/services/accounts/session/mod.rs) — Expõe os cookies, a identificação, a emissão e a promoção das sessões de estudante e a sessão editorial.

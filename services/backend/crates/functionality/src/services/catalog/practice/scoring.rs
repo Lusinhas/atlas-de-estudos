@@ -87,3 +87,68 @@ pub(crate) fn invalid() -> Failure {
         "Verifique as respostas do simulado.",
     )
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use serde_json::{Value, json};
+
+    use super::validate;
+
+    fn answers(count: usize) -> Vec<Value> {
+        (0..count)
+            .map(|n| {
+                json!({
+                    "id": format!("q{n}"),
+                    "revision": "r1",
+                    "choice": "A"
+                })
+            })
+            .collect()
+    }
+
+    fn refused(answers: &[Value]) -> bool {
+        validate(answers).is_err_and(|error| error.1 == "INVALID_ATTEMPT")
+    }
+
+    #[test]
+    fn attempts_carry_between_one_and_sixty_answers() {
+        assert!(validate(&answers(1)).is_ok());
+        assert!(validate(&answers(60)).is_ok());
+        assert!(refused(&answers(0)));
+        assert!(refused(&answers(61)));
+    }
+
+    #[test]
+    fn each_answer_needs_a_bounded_unique_id_revision_and_choice() {
+        let mut omitted = answers(1);
+        omitted[0]["choice"] = Value::Null;
+
+        assert!(validate(&omitted).is_ok());
+
+        let long = "x".repeat(161);
+        let mut repeated = answers(2);
+        repeated[1]["id"] = json!("q0");
+
+        assert!(refused(&repeated));
+
+        for (field, value) in [
+            ("id", json!("")),
+            ("id", json!(long)),
+            ("revision", json!("")),
+            ("revision", json!(long)),
+            ("choice", json!("a")),
+            ("choice", json!("AB")),
+            ("choice", json!(1)),
+        ] {
+            let mut attempt = answers(1);
+            attempt[0][field] = value;
+
+            assert!(refused(&attempt), "{field}");
+        }
+
+        let mut missing = answers(1);
+        missing[0].as_object_mut().unwrap().remove("choice");
+
+        assert!(refused(&missing));
+    }
+}
