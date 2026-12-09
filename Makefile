@@ -103,7 +103,7 @@ plan deploy: build
 endif
 
 build-backend:
-	$(CARGO) worker-build --release --locked
+	$(CARGO) worker-build --release --out-dir ../../build crates/application --locked
 	$(BUN) scripts/src/notices/index.ts
 
 build-frontend:

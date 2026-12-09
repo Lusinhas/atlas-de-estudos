@@ -18,7 +18,8 @@ interface CargoNode {
 
 interface CargoMetadata {
   packages: CargoPackage[];
-  resolve: { root: string; nodes: CargoNode[] };
+  workspace_members: string[];
+  resolve: { nodes: CargoNode[] };
 }
 
 export async function run(cwd: string, args: string[]) {
@@ -42,8 +43,9 @@ export async function cargo(cwd: string): Promise<Component[]> {
     "--format-version",
     "1",
   ]);
-  const { packages, resolve } = JSON.parse(raw) as CargoMetadata;
-  const selected = normalDependencies(resolve.root, resolve.nodes);
+  const metadata = JSON.parse(raw) as CargoMetadata;
+  const { packages, resolve } = metadata;
+  const selected = normalDependencies(metadata.workspace_members, resolve.nodes);
 
   return packages
     .filter((item) => selected.has(item.id))
@@ -56,9 +58,9 @@ export async function cargo(cwd: string): Promise<Component[]> {
     }));
 }
 
-function normalDependencies(root: string, nodes: CargoNode[]) {
+function normalDependencies(members: string[], nodes: CargoNode[]) {
   const graph = new Map(nodes.map((node) => [node.id, node.deps]));
-  const selected = new Set<string>([root]);
+  const selected = new Set<string>(members);
 
   for (const current of selected) {
     for (const dependency of graph.get(current) ?? []) {
@@ -68,6 +70,9 @@ function normalDependencies(root: string, nodes: CargoNode[]) {
     }
   }
 
-  selected.delete(root);
+  for (const member of members) {
+    selected.delete(member);
+  }
+
   return selected;
 }
