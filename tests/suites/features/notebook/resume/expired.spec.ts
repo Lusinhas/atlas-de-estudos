@@ -19,9 +19,10 @@ test("um cursor vencido recarrega o caderno da conta e avisa uma vez", async ({
     const { token } = await student(site);
     await admit(context, site, token);
     await pushed(page, site);
+    await page.goto("about:blank");
     const pulls = await expire(page);
 
-    await page.reload();
+    await page.goto(`${site.origin}/caderno`);
     await expect(page.getByRole("status").filter({ hasText: message })).toBeVisible();
     await expect
       .poll(() => pulls.some((url) => !url.searchParams.has("cursor")))

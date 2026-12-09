@@ -1,5 +1,6 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes/routes";
+import { hydrated } from "~/platform/browser";
 
 test("a verificação explica o início e abre uma folha por questão", async ({
   page,
@@ -24,6 +25,7 @@ test("a verificação explica o início e abre uma folha por questão", async ({
   );
   expect(await below(start, facts)).toBe(true);
 
+  await hydrated(start);
   await start.click();
   const cards = quiz.locator(".question-sheet");
   await expect(cards).toHaveCount(3);
@@ -46,7 +48,9 @@ test("a correção mostra o estado no cabeçalho de cada folha e o resumo da not
 }) => {
   await page.goto(routes.exercicios);
   const quiz = page.getByRole("region", { name: "Verificação da aula" });
-  await quiz.getByRole("button", { name: "Iniciar verificação" }).click();
+  const start = quiz.getByRole("button", { name: "Iniciar verificação" });
+  await hydrated(start);
+  await start.click();
   await choose(page, 1, 10);
   await choose(page, 2, 200);
   await choose(page, 3, 300);

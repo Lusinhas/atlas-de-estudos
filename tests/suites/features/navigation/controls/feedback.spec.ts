@@ -1,5 +1,5 @@
 import { expect, type Locator, test } from "@playwright/test";
-import { token } from "~/platform/browser";
+import { hydrated, token } from "~/platform/browser";
 
 test("o botão de busca e o menu lateral reagem sem deslocamento ao passar o ponteiro", async ({
   page,
@@ -80,7 +80,9 @@ test("no modo de cores forçadas a alternativa marcada continua distinguível", 
 }) => {
   await page.emulateMedia({ forcedColors: "active" });
   await page.goto("/aulas/matematica/unidades?modo=exercicios");
-  await page.getByRole("button", { name: /Iniciar verificação/ }).click();
+  const start = page.getByRole("button", { name: /Iniciar verificação/ });
+  await hydrated(start);
+  await start.click();
   const option = page
     .getByRole("main")
     .locator('label:has(input[type="radio"])')

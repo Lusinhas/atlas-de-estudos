@@ -1,11 +1,14 @@
 import { expect, type Locator, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes/routes";
+import { hydrated } from "~/platform/browser";
 
 test.use({ reducedMotion: "no-preference" });
 
 test("as respostas da verificação mudam de cor com transição", async ({ page }) => {
   await page.goto(routes.exercicios);
-  await page.getByRole("button", { name: "Iniciar verificação" }).click();
+  const start = page.getByRole("button", { name: "Iniciar verificação" });
+  await hydrated(start);
+  await start.click();
   const option = page
     .getByRole("group", { name: "Questão 1 de 3" })
     .locator("label")
