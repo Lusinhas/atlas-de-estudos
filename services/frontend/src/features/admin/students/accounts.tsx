@@ -33,7 +33,13 @@ export function NewAccount({ token }: { token: string }) {
   );
 }
 
-export function AccountRow({ student, token }: { student: Student; token: string }) {
+interface RowProps {
+  student: Student;
+  token: string;
+  verifying: boolean;
+}
+
+export function AccountRow({ student, token, verifying }: RowProps) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -43,7 +49,7 @@ export function AccountRow({ student, token }: { student: Student; token: string
       </th>
       <td data-label="Cargo">{roles[student.role]}</td>
       <td data-label="Situação">
-        <Mark tag={situation(student)} />
+        <Mark tag={situation(student, verifying)} />
       </td>
       <td className="editor-record-actions">
         <button type="button" className="button small" onClick={() => setOpen(true)}>

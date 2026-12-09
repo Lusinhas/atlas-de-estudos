@@ -9,9 +9,10 @@ interface StudentsProps {
   catalog: Directory;
   token: string;
   term?: string;
+  verifying: boolean;
 }
 
-export function Students({ catalog, token, term }: StudentsProps) {
+export function Students({ catalog, token, term, verifying }: StudentsProps) {
   const pages = Math.ceil(catalog.total / Math.max(catalog.pageSize, 1));
   const listing = (page: number) =>
     `?${new URLSearchParams({ pagina: String(page), busca: term || "" })}`;
@@ -26,10 +27,10 @@ export function Students({ catalog, token, term }: StudentsProps) {
           action="/admin/estudantes"
           term={term}
           label="Buscar por e-mail"
-          placeholder="nome@exemplo.com"
+          placeholder="Buscar por e-mail"
         />
         {catalog.items.length ? (
-          <Accounts catalog={catalog} token={token} />
+          <Accounts catalog={catalog} token={token} verifying={verifying} />
         ) : (
           <div className="settings-rows">
             <EmptyState icon="account" title="Nenhuma conta encontrada">
@@ -51,7 +52,7 @@ export function Students({ catalog, token, term }: StudentsProps) {
   );
 }
 
-function Accounts({ catalog, token }: Omit<StudentsProps, "term">) {
+function Accounts({ catalog, token, verifying }: Omit<StudentsProps, "term">) {
   return (
     <div className="editor-table">
       <table className="table editor-accounts" aria-label="Contas cadastradas">
@@ -67,7 +68,12 @@ function Accounts({ catalog, token }: Omit<StudentsProps, "term">) {
         </thead>
         <tbody>
           {catalog.items.map((student) => (
-            <AccountRow key={student.id} student={student} token={token} />
+            <AccountRow
+              key={student.id}
+              student={student}
+              token={token}
+              verifying={verifying}
+            />
           ))}
         </tbody>
       </table>

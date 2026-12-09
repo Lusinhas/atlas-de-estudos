@@ -25,7 +25,12 @@ const tools: Record<string, View> = {
   auditoria: (state) => <Audit state={state} />,
   estudantes: (state, token) =>
     state.students ? (
-      <Students catalog={state.students} token={token} term={state.term} />
+      <Students
+        catalog={state.students}
+        token={token}
+        term={state.term}
+        verifying={state.settings?.emailVerificationRequired ?? true}
+      />
     ) : null,
   politicas: (state, token) =>
     state.settings ? <Policies settings={state.settings} token={token} /> : null,

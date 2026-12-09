@@ -27,7 +27,14 @@ const parents: Record<string, [string, string]> = {
 
 const tools: Record<string, Loader> = {
   "": async (state, _, api) => overview(api, managesStudents(state)),
-  estudantes: async (_, url, api) => ({ students: await directory(url, api) }),
+  estudantes: async (_, url, api) => {
+    const [students, settings] = await Promise.all([
+      directory(url, api),
+      policies(api),
+    ]);
+
+    return { students, settings };
+  },
   politicas: async (_, __, api) => ({ settings: await policies(api) }),
   secoes: async (_, __, api) => ({ sections: await visibility(api) }),
   identidade: async (_, __, api) => ({ identity: await identityOf(api) }),

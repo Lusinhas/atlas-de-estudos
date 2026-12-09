@@ -36,9 +36,18 @@ test("a prova vinculada é buscada no servidor além das cem primeiras", async (
   );
   await booklet.fill("remoto");
   expect((await searched).ok()).toBe(true);
-  const option = page.locator('datalist option[label="remota"]');
-  await expect(option).toHaveCount(1);
+  const list = page.getByRole("listbox");
+  const option = list.getByRole("option", { name: /Caderno remoto/ });
+  await expect(option).toContainText("BL 1990");
+  await expect(list).not.toContainText("remota");
 
-  await booklet.fill((await option.getAttribute("value")) ?? "");
-  await expect(page.getByText("Identificador: remota")).toBeVisible();
+  await booklet.press("ArrowDown");
+  await booklet.press("Enter");
+  await expect(booklet).toHaveValue("Caderno remoto (BL 1990)");
+  await expect(list).toBeHidden();
+  await expect(page.locator('input[type="hidden"][name="examId"]')).toHaveValue(
+    "remota",
+  );
+  await expect(page.getByText("Identificador")).toHaveCount(0);
+  await expect(page.locator("datalist")).toHaveCount(0);
 });

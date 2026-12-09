@@ -97,6 +97,14 @@ export const collections: Section[] = [
   "provas",
 ];
 
+export const inlineCreates: Section[] = ["instituicoes", "arquivos"];
+
+export const creatable: Section[] = [...collections, ...inlineCreates];
+
+export function createHref(key: Section) {
+  return inlineCreates.includes(key) ? `/admin/${key}#criar` : `/admin/${key}/novo`;
+}
+
 export function section(state: EditorState) {
   return Object.hasOwn(sections, state.section)
     ? (state.section as Section)

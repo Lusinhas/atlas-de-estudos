@@ -1,4 +1,4 @@
-import { collections, sections } from "~/features/editor/navigation/sections";
+import { creatable, createHref, sections } from "~/features/editor/navigation/sections";
 import { Icon } from "~/ui/elements";
 
 export function CreateMenu() {
@@ -12,11 +12,11 @@ export function CreateMenu() {
       <div id="editor-criar" popover="auto" className="menu editor-create-menu">
         <p className="menu-label">Criar em</p>
         <nav aria-label="Criar registro em">
-          {collections.map((key) => {
+          {creatable.map((key) => {
             const [title, icon] = sections[key];
 
             return (
-              <a key={key} className="menu-item" href={`/admin/${key}/novo`}>
+              <a key={key} className="menu-item" href={createHref(key)}>
                 <Icon name={icon} size={16} />
                 {title}
               </a>

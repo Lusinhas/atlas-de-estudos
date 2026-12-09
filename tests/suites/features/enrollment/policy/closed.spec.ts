@@ -27,7 +27,7 @@ test("o ambiente pode exigir login e fechar o cadastro mesmo com preferências a
     await signInManager(page, site);
     await page.goto(`${site.origin}/admin/politicas`);
     const access = page.getByRole("switch", {
-      name: "Exigir login para acessar o acervo",
+      name: "Exigir entrada para acessar o acervo",
     });
     const registration = page.getByRole("switch", {
       name: "Permitir que estudantes criem contas",

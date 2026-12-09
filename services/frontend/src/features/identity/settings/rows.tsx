@@ -17,6 +17,7 @@ interface ExpandProps {
   description?: ReactNode;
   cue: ReactNode;
   icon?: string;
+  id?: string;
   children: ReactNode;
 }
 
@@ -51,10 +52,11 @@ export function ExpandSetting({
   description,
   cue,
   icon,
+  id,
   children,
 }: ExpandProps) {
   return (
-    <details className="disclosure setting-expand">
+    <details id={id} className="disclosure setting-expand">
       <PanelSummary className="setting">
         <span className="setting-text">
           <strong className="setting-title">{title}</strong>

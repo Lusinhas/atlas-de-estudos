@@ -10,7 +10,7 @@ test("o HTML editorial mantém a coleção, os campos da proposta e a busca de a
     /<a href="\/admin\/redacoes"[^>]*>(?:<svg.*?<\/svg>)?Redações<\/a>/u,
   );
   expect(essayHtml).toMatch(/<a href="\/admin\/redacoes"[^>]*aria-current="page"/u);
-  expect(essayHtml).toMatch(/<h1[^>]*>Novo registro<\/h1>/u);
+  expect(essayHtml).toMatch(/<h1[^>]*>Nova proposta<\/h1>/u);
   expect(essayHtml).toMatch(/<h2[^>]*>Identificação<\/h2>/u);
   expect(essayHtml).toMatch(/<button[^>]*type="submit"[^>]*>[\s\S]*?Criar registro/u);
   expect(essayHtml).toMatch(/name="title"[\s\S]*name="slug"[\s\S]*name="year"/u);

@@ -40,7 +40,7 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
     expect(session.ok()).toBe(true);
     await page.goto(`${origin}/admin/politicas`);
     const policy = page.getByRole("switch", {
-      name: "Exigir login para acessar o acervo",
+      name: "Exigir entrada para acessar o acervo",
     });
     await expect(policy).not.toBeChecked();
     await expect(policy).toBeDisabled();

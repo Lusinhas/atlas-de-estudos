@@ -13,7 +13,8 @@ test("a resposta correta é marcada na própria alternativa e grava o mesmo gaba
   await page.goto(`${site.origin}/admin/questoes/${question}`);
   const booklet = page.getByRole("combobox", { name: "Prova vinculada" });
   await expect(booklet).toHaveValue(/^Caderno de aferição/);
-  await expect(page.getByText(`Identificador: ${exam}`)).toBeVisible();
+  await expect(page.locator('input[type="hidden"][name="examId"]')).toHaveValue(exam);
+  await expect(page.getByText("Identificador")).toHaveCount(0);
   const choices = page.getByRole("group", { name: "Alternativas" });
   const third = choices.getByRole("textbox", { name: "Alternativa C" });
 

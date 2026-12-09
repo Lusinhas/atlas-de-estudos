@@ -82,6 +82,11 @@ test("no celular, a situação de cada conta cabe no cartão", async ({ page }, 
         VALUES (?,?,'x',0)`)
       .bind(crypto.randomUUID(), `${crypto.randomUUID()}@example.test`)
       .run();
+    await db
+      .prepare(
+        "UPDATE student_settings SET email_verification_required = 1 WHERE id = 1",
+      )
+      .run();
     await enterTeam(page, site);
     await page.setViewportSize({ width: 320, height: 640 });
     await page.goto(`${site.origin}/admin/estudantes`);
@@ -94,6 +99,30 @@ test("no celular, a situação de cada conta cabe no cartão", async ({ page }, 
     ]);
     const edge = (box: typeof cell) => (box?.x ?? 0) + (box?.width ?? 0);
     expect(edge(mark)).toBeLessThanOrEqual(edge(cell) + 0.5);
+  } finally {
+    await closeBrowser(page, site);
+  }
+});
+
+test("sem verificação de e-mail, as contas não aparecem como pendentes", async ({
+  page,
+}) => {
+  const site = await fixture(0, false, false);
+
+  try {
+    const db = await site.host.getD1Database("DB", "atlas-backend");
+    await db
+      .prepare(`INSERT INTO student_users (id,email,password_hash,email_verified)
+        VALUES (?,?,'x',0)`)
+      .bind(crypto.randomUUID(), `${crypto.randomUUID()}@example.test`)
+      .run();
+    await enterTeam(page, site);
+    await page.goto(`${site.origin}/admin/estudantes`);
+    const state = page.locator('td[data-label="Situação"] .editor-state').first();
+
+    await expect(state).toHaveText("Acesso ativo");
+    await expect(page.getByText("Verificação pendente")).toHaveCount(0);
+    await expect(page.getByPlaceholder("Buscar por e-mail")).toBeVisible();
   } finally {
     await closeBrowser(page, site);
   }
