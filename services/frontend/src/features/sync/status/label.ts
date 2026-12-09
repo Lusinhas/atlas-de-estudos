@@ -6,7 +6,7 @@ export interface Shown {
   attention: boolean;
 }
 
-const offline = "Sem conexão. As mudanças serão enviadas depois";
+const offline = "Sem conexão. As mudanças serão enviadas depois.";
 
 const connecting: Shown = {
   icon: "sync",
@@ -16,9 +16,9 @@ const connecting: Shown = {
 
 const troubles: Partial<Record<Status["phase"], string>> = {
   expired: "Entre de novo para sincronizar",
-  full: "Caderno cheio. Remova registros para sincronizar",
+  full: "Caderno cheio. Remova registros para sincronizar.",
   failed: "Sincronização pendente",
-  large: "Um registro passa de 64 KiB e ficou fora da sincronização. Encurte o texto",
+  large: "Um registro passa de 64 KiB e ficou fora da sincronização. Encurte o texto.",
 };
 
 export function describe(status: Status): Shown {

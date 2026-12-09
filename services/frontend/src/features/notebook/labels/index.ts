@@ -1,2 +1,2 @@
 export { collections, completion, kindOf } from "./kinds";
-export { marksOf, plainTitle } from "./marks";
+export { marksOf, plainTitle, questionTitle } from "./marks";

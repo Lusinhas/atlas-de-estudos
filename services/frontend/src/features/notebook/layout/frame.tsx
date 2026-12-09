@@ -5,6 +5,8 @@ import { Crumb } from "~/ui/page";
 import { SettingsPage } from "~/ui/settings";
 import { pages } from "./pages";
 
+const quiet = "/caderno/sincronizacao";
+
 type Props = {
   path: string;
   actions?: ReactNode;
@@ -27,7 +29,7 @@ export function Frame({ path, actions, guest = false, children }: Props) {
 
   return (
     <SettingsPage title={title} description={description} actions={actions}>
-      <SyncNotice />
+      {path !== quiet && <SyncNotice />}
       <div className="nb-main">{children}</div>
     </SettingsPage>
   );
