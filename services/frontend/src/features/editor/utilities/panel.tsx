@@ -1,22 +1,22 @@
-import { type FormEvent, useEffect, useState } from "react";
+import { type FormEvent, useState } from "react";
 import { type EditorState, request, useAction } from "~/features/editor/session";
-import { ExpandSetting } from "~/features/identity/settings";
 import { Icon, Toast } from "~/ui/elements";
+import { useExit } from "~/ui/motion";
 import { Asset, Institution } from "./fields";
-import { revealOnHash } from "./reveal";
+import { useCreation } from "./reveal";
 
 const copy = {
   arquivos: {
     title: "Novo arquivo",
     description: "Envie uma imagem PNG, JPEG ou WebP com texto alternativo.",
-    cue: "Enviar arquivo",
+    submit: "Enviar arquivo",
     done: "Arquivo enviado.",
   },
   instituicoes: {
     title: "Nova instituição",
     description:
       "Cadastre o nome completo, a sigla e o identificador usado nos endereços.",
-    cue: "Cadastrar instituição",
+    submit: "Salvar instituição",
     done: "Instituição cadastrada.",
   },
 };
@@ -25,10 +25,10 @@ export function Utilities({ state }: { state: EditorState }) {
   const upload = state.section === "arquivos";
   const action = useAction();
   const [saved, setSaved] = useState("");
+  const creation = useCreation();
+  const { ref, mounted, closing } = useExit<HTMLElement>(creation.open);
 
-  useEffect(revealOnHash, []);
-
-  if (!upload && state.section !== "instituicoes") {
+  if (!mounted || (!upload && state.section !== "instituicoes")) {
     return null;
   }
 
@@ -54,29 +54,41 @@ export function Utilities({ state }: { state: EditorState }) {
   }
 
   return (
-    <div className="settings-rows editor-utility">
-      <ExpandSetting
-        title={text.title}
-        description={text.description}
-        cue={text.cue}
-        icon="plus"
-        id="criar"
-      >
-        <form method="post" className="setting-form field-grid" onSubmit={submit}>
-          {upload ? <Asset /> : <Institution />}
-          <Commands
-            label={upload ? text.cue : "Salvar instituição"}
-            pending={action.pending}
-            record={saved ? `/admin/${state.section}/${encodeURIComponent(saved)}` : ""}
-          />
-          <Toast {...action.notice} />
-        </form>
-      </ExpandSetting>
-    </div>
+    <section
+      ref={ref}
+      id="criar"
+      className="sheet editor-creation"
+      aria-labelledby="criar-titulo"
+      data-closing={closing || undefined}
+    >
+      <header className="sheet-head">
+        <h2 id="criar-titulo" tabIndex={-1}>
+          {text.title}
+        </h2>
+        <p>{text.description}</p>
+      </header>
+      <form method="post" className="setting-form field-grid" onSubmit={submit}>
+        {upload ? <Asset /> : <Institution />}
+        <Commands
+          label={text.submit}
+          pending={action.pending}
+          record={saved ? `/admin/${state.section}/${encodeURIComponent(saved)}` : ""}
+          cancel={creation.close}
+        />
+        <Toast {...action.notice} />
+      </form>
+    </section>
   );
 }
 
-function Commands(props: { label: string; pending: boolean; record: string }) {
+interface CommandsProps {
+  label: string;
+  pending: boolean;
+  record: string;
+  cancel: () => void;
+}
+
+function Commands(props: CommandsProps) {
   return (
     <div className="row-actions">
       <button
@@ -93,6 +105,9 @@ function Commands(props: { label: string; pending: boolean; record: string }) {
           Editar registro
         </a>
       )}
+      <button className="button quiet" type="button" onClick={props.cancel}>
+        Cancelar
+      </button>
     </div>
   );
 }

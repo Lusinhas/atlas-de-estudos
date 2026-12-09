@@ -56,8 +56,29 @@
   max-width: 100%;
 }
 
-.editor-utility {
-  border-block: 1px solid var(--line);
+.editor-creation {
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-snap);
+}
+
+.editor-creation > .setting-form {
+  padding-top: var(--pad-box);
+}
+
+.editor-creation[data-closing] {
+  opacity: 0;
+  translate: 0 calc(-1 * var(--space-2));
+  transition:
+    opacity var(--duration-quick) var(--ease-in),
+    translate var(--duration-quick) var(--ease-in);
+}
+
+@starting-style {
+  .editor-creation {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--space-2));
+  }
 }
 
 .editor-main .filters {

@@ -51,3 +51,27 @@ test("a prova vinculada é buscada no servidor além das cem primeiras", async (
   await expect(page.getByText("Identificador")).toHaveCount(0);
   await expect(page.locator("datalist")).toHaveCount(0);
 });
+
+test("a lista da prova vinculada se desenrola como os outros menus", async ({
+  page,
+  site,
+}) => {
+  await enterTeam(page, site);
+  await page.goto(`${site.origin}/admin/questoes/${question}`);
+  const booklet = page.getByRole("combobox", { name: "Prova vinculada" });
+  const panel = page.locator(".editor-relation-list");
+  await expect(booklet).toHaveValue(/^Caderno de aferição/);
+
+  const closed = await panel.evaluate((node) => getComputedStyle(node).clipPath);
+  await booklet.fill("Caderno");
+  await expect(page.getByRole("listbox")).toBeVisible();
+  const properties = await panel.evaluate(
+    (node) => getComputedStyle(node).transitionProperty,
+  );
+
+  expect(closed).toMatch(/^inset\(.*100%/);
+  expect(properties).toContain("clip-path");
+  await expect
+    .poll(() => panel.evaluate((node) => getComputedStyle(node).clipPath))
+    .toMatch(/^inset\(-\d+px\)$/);
+});
