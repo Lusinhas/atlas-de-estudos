@@ -1,0 +1,44 @@
+.wr-draft:has(> .wr-copy) {
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+}
+
+.wr-copy {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  margin: var(--space-3) var(--pad-box);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.wr-copy-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+}
+
+.wr-copy-head > h3 {
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
+  letter-spacing: 0;
+}
+
+.wr-copy-text {
+  max-height: 9rem;
+  overflow: auto;
+  color: var(--text-soft);
+  font-size: var(--size-small);
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.wr-copy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}

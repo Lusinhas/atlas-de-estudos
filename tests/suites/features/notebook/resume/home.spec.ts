@@ -27,7 +27,10 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
       await expect(resume).toHaveAttribute("aria-busy", "true");
       await expect(resume.getByText("Nenhum estudo recente")).toHaveCount(0);
       await expect(today).toHaveAttribute("aria-busy", "true");
-      await expect(today.getByRole("status")).toHaveText("Carregando…");
+      await expect(today.getByRole("status")).toHaveText("Abrindo as tarefas de hoje…");
+      await expect(resume.locator(".waiting-row > .waiting-tile")).toHaveCount(3);
+      await expect(today.locator(".waiting-row > .waiting-tile")).toHaveCount(2);
+      await expect(resume.locator(".waiting-tile").first()).toHaveCSS("width", "36px");
       await expect(today.getByRole("link")).toHaveCount(0);
 
       release();
@@ -43,6 +46,9 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
       await expect(today.getByRole("link")).toContainText("Erros para revisar");
       await expect(today.locator(".today-row > .home-tile")).toHaveCount(1);
       expect(await columns(fresh)).toHaveLength(1);
+      expect(
+        await columns(fresh, ".resume-copy, .today-copy, .path-copy"),
+      ).toHaveLength(1);
     } finally {
       await other.close();
     }
@@ -90,9 +96,9 @@ test("a aula concluída também no treino ocupa uma linha do caderno", async ({
   }
 });
 
-function columns(page: Page) {
+function columns(page: Page, selector = ".home-tile") {
   return page
-    .locator(".home-tile")
+    .locator(selector)
     .evaluateAll((tiles) => [
       ...new Set(tiles.map((tile) => Math.round(tile.getBoundingClientRect().left))),
     ]);

@@ -80,7 +80,7 @@ function Meta({ item }: { item: RecordItem }) {
     <p className="meta">
       <span className="nb-kind">{item.kind}</span>
       {Number.isFinite(date.getTime()) && (
-        <time dateTime={item.entry.updatedAt}>{date.toLocaleDateString("pt-BR")}</time>
+        <time dateTime={item.entry.updatedAt}>{when(date, item.copy)}</time>
       )}
       {item.marks.map(([label, glyph]) => (
         <span key={label} className="nb-flag">
@@ -90,4 +90,16 @@ function Meta({ item }: { item: RecordItem }) {
       ))}
     </p>
   );
+}
+
+function when(date: Date, copy: boolean) {
+  const day = date.toLocaleDateString("pt-BR");
+
+  if (!copy) {
+    return day;
+  }
+
+  const time = date.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+
+  return `${day} às ${time}`;
 }

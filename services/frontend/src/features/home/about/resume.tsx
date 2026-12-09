@@ -1,14 +1,7 @@
 import { useEffect, useState } from "react";
-import { Icon } from "~/ui/elements";
+import { type Item, recent } from "~/features/home/recent";
+import { Icon, Settle, WaitingRows } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
-
-interface Item {
-  key: string;
-  title: string;
-  kind: string;
-  icon: string;
-  url: string;
-}
 
 export function Resume() {
   const items = useNotebook(recent);
@@ -22,7 +15,13 @@ export function Resume() {
       <header className="sheet-head">
         <h2 id="resume-titulo">Continuar estudando</h2>
       </header>
-      {items ? <Recent items={items} /> : <Waiting />}
+      <Settle state={items?.length ?? (items ? 0 : undefined)}>
+        {items ? (
+          <Recent items={items} />
+        ) : (
+          <WaitingRows label="Abrindo seus estudos recentes…" />
+        )}
+      </Settle>
     </section>
   );
 }
@@ -89,35 +88,4 @@ function Blank() {
       </EmptyState>
     </div>
   );
-}
-
-function Waiting() {
-  return (
-    <div className="resume-wait" aria-hidden="true">
-      <span className="skeleton" />
-      <span className="skeleton" />
-    </div>
-  );
-}
-
-async function recent(): Promise<Item[]> {
-  try {
-    const [{ entries }, { distinct }] = await Promise.all([
-      import("~/features/sync/records"),
-      import("~/features/notebook/collection/model"),
-    ]);
-
-    return distinct(await entries())
-      .filter((item) => item.url)
-      .slice(0, 3)
-      .map((item) => ({
-        key: `${item.entry.collection}/${item.entry.recordId}`,
-        title: item.title,
-        kind: item.kind,
-        icon: item.icon,
-        url: item.url ?? "/caderno",
-      }));
-  } catch {
-    return [];
-  }
 }

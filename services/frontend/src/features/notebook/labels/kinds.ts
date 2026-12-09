@@ -32,7 +32,16 @@ const activities: Record<string, Kind> = {
 const fallback: Kind = ["Registro", "note"];
 const generic: Kind = ["Atividade concluída", "track"];
 
-export function kindOf(group: string, entry: Entry): Kind {
+const copies: Record<string, Kind> = {
+  note: ["Cópia de anotação", "annotation"],
+  essay: ["Cópia de rascunho", "essay"],
+};
+
+export function kindOf(group: string, entry: Entry, copy = false): Kind {
+  if (copy) {
+    return pick(copies, group) ?? pick(kinds, group) ?? fallback;
+  }
+
   if (group === "progress" && training(entry)) {
     return pick(activities, String(entry.value.activity)) ?? generic;
   }

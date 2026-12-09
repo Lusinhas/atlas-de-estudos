@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useSyncStatus } from "~/features/sync/status";
+import { ConflictNotice, CopyView } from "~/features/writing/copy";
 import { Icon, Toast } from "~/ui/elements";
 import { SignIn } from "~/ui/practice";
 import { useDraft } from "./saving";
@@ -18,6 +19,11 @@ export function Draft({ id, title, path }: DraftProps) {
   const [notice, show] = useState<Notice>();
   const state = draftState(draft);
   const offline = useSyncStatus().phase === "offline";
+
+  function restore(text: string) {
+    draft.change(text);
+    show({ message: "Texto da cópia restaurado no rascunho." });
+  }
 
   async function save() {
     const done = await draft.save();
@@ -41,6 +47,7 @@ export function Draft({ id, title, path }: DraftProps) {
           <span>{wordCount(draft.text)}</span>
         </p>
       </header>
+      <CopyView id={id} path={path} restore={restore} />
       <label className="wr-draft-field">
         <span className="visually-hidden">Texto da redação</span>
         <textarea
@@ -50,12 +57,7 @@ export function Draft({ id, title, path }: DraftProps) {
           onChange={(event) => draft.change(event.target.value)}
         />
       </label>
-      {draft.conflict && (
-        <p className="notice warning" role="status">
-          Este rascunho mudou em outro aparelho. Ao salvar, o texto desta página fica no
-          rascunho e o outro vira uma cópia no seu caderno.
-        </p>
-      )}
+      <ConflictNotice id={id} path={path} conflict={!!draft.conflict} />
       {draft.problem && (
         <p className="notice danger" role="alert">
           {draft.problem}
