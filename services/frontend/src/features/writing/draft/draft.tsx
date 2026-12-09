@@ -22,12 +22,18 @@ export function Draft({ id, title, path, copy: requested, showCopy }: DraftProps
   const state = draftState(draft);
   const offline = useSyncStatus().phase === "offline";
   const copy = useNewCopy(id);
+  const [opened, setOpened] = useState<string>();
 
   useEffect(() => {
     if (copy) {
       show({ message: "Este rascunho mudou em outro aparelho.", tone: "info" });
     }
   }, [copy]);
+
+  function open(copyId: string) {
+    setOpened(copyId);
+    showCopy(copyId);
+  }
 
   function restore(text: string) {
     draft.change(text);
@@ -58,20 +64,19 @@ export function Draft({ id, title, path, copy: requested, showCopy }: DraftProps
           <span>{wordCount(draft.text)}</span>
         </p>
       </header>
-      {requested && (
-        <CopyView
-          id={id}
-          requested={requested}
-          path={path}
-          restore={restore}
-          close={() => showCopy(null)}
-        />
-      )}
+      <CopyView
+        id={id}
+        requested={requested}
+        path={path}
+        restore={restore}
+        close={() => showCopy(null)}
+      />
       <ConflictNotice
         copy={copy}
+        opened={opened}
         path={path}
         conflict={!!draft.conflict}
-        open={showCopy}
+        open={open}
       />
       <label className="wr-draft-field">
         <span className="visually-hidden">Texto da redação</span>

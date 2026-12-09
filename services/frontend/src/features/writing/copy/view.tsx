@@ -1,22 +1,28 @@
-import { useEffect, useRef, useState } from "react";
+import { type RefObject, useEffect, useRef, useState } from "react";
 import { type DraftCopy, draftCopy, followRecords } from "~/features/sync/local";
-import { Icon } from "~/ui/elements";
+import { Fold, Icon } from "~/ui/elements";
 import { reducedMotion } from "~/ui/motion";
 import { signedIn } from "~/ui/session";
 import { copyDate, inPlace } from "./words";
 
 interface CopyProps {
   id: string;
-  requested: string;
+  requested: string | null;
   path: string;
   restore: (text: string) => void;
   close: () => void;
 }
 
 export function CopyView({ id, requested, path, restore, close }: CopyProps) {
-  const copy = useRequestedCopy(id, requested);
+  const loaded = useRequestedCopy(id, requested);
+  const [held, hold] = useState(loaded);
+  const open = !!requested && (loaded ?? held) !== undefined;
   const view = useRef<HTMLElement>(null);
-  const shown = copy?.id;
+  const shown = open ? held?.id : undefined;
+
+  if (requested && loaded !== undefined && loaded !== held) {
+    hold(loaded);
+  }
 
   useEffect(() => {
     if (shown) {
@@ -25,18 +31,26 @@ export function CopyView({ id, requested, path, restore, close }: CopyProps) {
     }
   }, [shown]);
 
-  if (copy === undefined) {
-    return null;
-  }
+  return (
+    <Fold open={open}>
+      {held === null && (
+        <p className="notice warning wr-copy-missing" role="status">
+          A cópia pedida não está mais no seu caderno.
+        </p>
+      )}
+      {held && (
+        <CopyBox copy={held} view={view} path={path} restore={restore} close={close} />
+      )}
+    </Fold>
+  );
+}
 
-  if (copy === null) {
-    return (
-      <p className="notice warning" role="status">
-        A cópia pedida não está mais no seu caderno.
-      </p>
-    );
-  }
+interface BoxProps extends Omit<CopyProps, "id" | "requested"> {
+  copy: DraftCopy;
+  view: RefObject<HTMLElement | null>;
+}
 
+function CopyBox({ copy, view, path, restore, close }: BoxProps) {
   return (
     <section ref={view} className="wr-copy" aria-labelledby="copia-titulo">
       <header className="wr-copy-head">
@@ -67,13 +81,13 @@ export function CopyView({ id, requested, path, restore, close }: CopyProps) {
   );
 }
 
-function useRequestedCopy(id: string, requested: string) {
+function useRequestedCopy(id: string, requested: string | null) {
   const [copy, setCopy] = useState<DraftCopy | null>();
 
   useEffect(() => {
     setCopy(undefined);
 
-    if (!signedIn()) {
+    if (!requested || !signedIn()) {
       return;
     }
 
