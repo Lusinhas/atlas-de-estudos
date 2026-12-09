@@ -41,7 +41,7 @@ Os comandos `make install`, `make build`, `make check`, `make test` e `make prob
 | --- | --- |
 | Conferir se cada arquivo do projeto aparece no mapa para agentes | `make check PART=docs` |
 | Conferir a organização dos módulos e o espaçamento do código | `make check PART="tree space"` |
-| Conferir a formatação e rodar o Clippy no código nativo e no WebAssembly | `make check PART=rust` |
+| Conferir a formatação e rodar o Clippy no código nativo, na suíte HTTP e no WebAssembly | `make check PART=rust` |
 | Conferir avisos, licenças, versões e origens das bibliotecas Rust | `make check PART=deny` |
 | Conferir o Biome e os tipos do TypeScript | `make check PART=ts` |
 | Rodar os testes Rust de domínio e migrações e os testes Bun do frontend | `make test PART="rust frontend"` |

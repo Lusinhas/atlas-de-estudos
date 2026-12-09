@@ -136,6 +136,7 @@ check_workflows = actionlint
 define check_rust
 $(CARGO) cargo fmt --check
 $(CARGO) cargo clippy --locked --all-targets -- -D warnings
+$(CARGO) cargo clippy --locked -p atlas-application --test http -- -D warnings
 $(CARGO) cargo clippy --locked --target $(TARGET) --all-targets -- -D warnings
 endef
 
