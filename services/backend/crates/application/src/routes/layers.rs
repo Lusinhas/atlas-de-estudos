@@ -1,4 +1,4 @@
-use atlas_functionality::{handlers::accounts::policy::gate, library::sections};
+use atlas_functionality::handlers::{accounts::policy::gate, library::sections};
 use atlas_interface::handlers::{finish, missing};
 use axum::{
     Router,

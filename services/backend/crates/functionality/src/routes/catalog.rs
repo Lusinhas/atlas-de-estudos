@@ -1,11 +1,14 @@
 use axum::{Router, extract::DefaultBodyLimit, routing::get};
 use worker::Env;
 
-use crate::handlers::catalog::{
-    practice::{assessments, simulations},
-    questions::{exams, items, sequence},
-    study::{courses, lessons, tracks},
-    writing::works,
+use crate::handlers::{
+    catalog::{
+        practice::{assessments, simulations},
+        questions::{exams, items, sequence},
+        study::{courses, lessons, tracks},
+        writing::works,
+    },
+    library::{discovery, home, media, sections},
 };
 
 pub fn bank() -> Router<Env> {
@@ -67,4 +70,26 @@ pub fn writing() -> Router<Env> {
     }
 
     router.route("/api/essay-library", get(works::library))
+}
+
+pub fn library() -> Router<Env> {
+    Router::new()
+        .route("/api/health", get(home::health))
+        .route("/api/catalog", get(home::read))
+        .route("/api/institutions", get(home::institutions))
+        .route("/api/dashboard", get(discovery::dashboard))
+        .route("/api/search", get(discovery::search))
+}
+
+pub fn media() -> Router<Env> {
+    Router::new().route("/api/assets/{*key}", get(media::read))
+}
+
+pub fn sections() -> Router<Env> {
+    Router::new()
+        .route("/api/sections", get(sections::public))
+        .route(
+            "/api/admin/sections",
+            get(sections::read).patch(sections::change),
+        )
 }

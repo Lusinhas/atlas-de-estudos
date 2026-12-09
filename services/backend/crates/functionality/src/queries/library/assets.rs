@@ -1,5 +1,6 @@
-use serde_json::Value;
 use std::collections::BTreeSet;
+
+use serde_json::Value;
 
 use atlas_infrastructure::queries::Store;
 use atlas_interface::models::Failure;
@@ -9,7 +10,15 @@ const ASSETS: &str =
         FROM atlas_asset WHERE key IN (SELECT value FROM json_each(?1))
         OR id IN (SELECT value FROM json_each(?1)) ORDER BY id";
 
-pub async fn collect(db: &Store, doc: &Value) -> Result<Vec<Value>, Failure> {
+pub(crate) async fn location(db: &Store, key: &str) -> Result<Value, Failure> {
+    db.one(
+        "SELECT coalesce(object_key,key) location,mime FROM assets WHERE key=?",
+        &[key],
+    )
+    .await
+}
+
+pub(crate) async fn collect(db: &Store, doc: &Value) -> Result<Vec<Value>, Failure> {
     let mut ids = BTreeSet::new();
     inspect(doc, &mut ids);
 
@@ -21,7 +30,10 @@ pub async fn collect(db: &Store, doc: &Value) -> Result<Vec<Value>, Failure> {
     db.rows(ASSETS, &[&values]).await
 }
 
-pub async fn gather(db: &Store, docs: &[Value]) -> Result<Vec<Vec<Value>>, Failure> {
+pub(crate) async fn gather(
+    db: &Store,
+    docs: &[Value],
+) -> Result<Vec<Vec<Value>>, Failure> {
     let sets: Vec<BTreeSet<&str>> = docs.iter().map(references).collect();
     let all: BTreeSet<&str> = sets.iter().flatten().copied().collect();
 

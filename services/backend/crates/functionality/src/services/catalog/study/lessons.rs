@@ -5,12 +5,12 @@ use atlas_interface::models::Failure;
 
 use super::courses;
 use crate::{
-    library::media,
     models::catalog::Navigation,
     queries::catalog::study::{
         cards::{STRATEGY_COURSE, strategy_sequence},
         lessons::lesson,
     },
+    queries::library::assets,
 };
 
 const STUDY: [&str; 12] = [
@@ -39,7 +39,7 @@ pub(crate) async fn detail(
     let mut lesson = lesson(db, &bindings).await?;
     let study = supplement(&mut lesson);
     let navigation = sequence(db, &lesson).await?;
-    let assets = media::collect(db, &lesson).await?;
+    let assets = assets::collect(db, &lesson).await?;
 
     Ok(json!({
         "lesson": lesson,

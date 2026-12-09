@@ -1,7 +1,3 @@
-use serde_json::Value;
-
-use atlas_interface::models::{Failure, Result};
-
 use Section::{Exams, Lessons, Questions, Simulations, Training, Writing};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -67,29 +63,4 @@ pub(crate) fn owners(path: &str) -> &'static [Section] {
 
 pub(crate) fn summarizes(path: &str) -> bool {
     SUMMARIES.contains(&path)
-}
-
-pub(super) fn changes(body: &Value) -> Result<Vec<(Section, bool)>> {
-    let entries = body
-        .as_object()
-        .filter(|fields| fields.len() == 1)
-        .and_then(|fields| fields.get("sections"))
-        .and_then(Value::as_object)
-        .filter(|entries| !entries.is_empty())
-        .ok_or_else(invalid)?;
-
-    entries
-        .iter()
-        .map(|(key, value)| {
-            Section::parse(key).zip(value.as_bool()).ok_or_else(invalid)
-        })
-        .collect()
-}
-
-fn invalid() -> Failure {
-    Failure(
-        400,
-        "INVALID_INPUT",
-        "Informe seções conhecidas com valores verdadeiro ou falso.",
-    )
 }

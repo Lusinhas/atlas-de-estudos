@@ -9,9 +9,9 @@ use atlas_infrastructure::queries::{Store, field};
 use atlas_interface::models::{Failure, Reply, params::Params};
 
 use crate::{
-    library::media,
     models::catalog::Collection,
     queries::catalog::writing::works::{library as recent, work},
+    queries::library::assets,
 };
 
 #[send]
@@ -47,7 +47,7 @@ pub async fn read(
             return Err(Failure::pending());
         }
 
-        let assets = media::collect(&db, &value).await?;
+        let assets = assets::collect(&db, &value).await?;
         value = json!({ "essay": value, "assets": assets });
     }
 

@@ -1,5 +1,5 @@
 use atlas_functionality::{
-    library::media::range::interval, models::catalog::Collection,
+    models::{catalog::Collection, library::conditions::interval},
     queries::catalog::questions::cards,
 };
 use atlas_interface::models::params::{Params, page};

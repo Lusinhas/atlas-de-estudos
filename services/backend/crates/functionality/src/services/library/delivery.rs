@@ -1,49 +1,16 @@
 use axum::{
     body::Body,
-    extract::{Path, State},
     http::{HeaderMap, Method, StatusCode, response::Builder},
     response::Response,
 };
 use serde_json::Value;
-use worker::{Bucket, Object};
+use worker::{Bucket, GetOptionsBuilder, Object};
 
-use super::{condition::Conditions, range};
+use crate::models::library::{Conditions, conditions::interval};
 use atlas_infrastructure::queries::text;
 use atlas_interface::models::Failure;
 
-const CONDITIONS: [&str; 5] = [
-    "if-match",
-    "if-none-match",
-    "if-modified-since",
-    "if-unmodified-since",
-    "range",
-];
-
-#[worker::send]
-pub async fn read(
-    State(env): State<worker::Env>,
-    Path(key): Path<String>,
-    headers: HeaderMap,
-    method: Method,
-) -> Result<Response, Failure> {
-    let db = atlas_infrastructure::queries::Store::open(&env)?;
-    let row = db
-        .one(
-            "SELECT coalesce(object_key,key) location,mime FROM assets WHERE key=?",
-            &[&key],
-        )
-        .await?;
-    let bucket = env.bucket("MEDIA")?;
-    let plain = !CONDITIONS.iter().any(|name| headers.contains_key(*name));
-
-    if method == Method::GET && plain {
-        return whole(&bucket, &row).await;
-    }
-
-    conditional(&bucket, &row, &headers, method).await
-}
-
-async fn whole(bucket: &Bucket, row: &Value) -> Result<Response, Failure> {
+pub(crate) async fn whole(bucket: &Bucket, row: &Value) -> Result<Response, Failure> {
     let object = bucket
         .get(text(row, "location"))
         .execute()
@@ -56,7 +23,7 @@ async fn whole(bucket: &Bucket, row: &Value) -> Result<Response, Failure> {
     Ok(response.body(stream(&object)?).unwrap())
 }
 
-async fn conditional(
+pub(crate) async fn conditional(
     bucket: &Bucket,
     row: &Value,
     headers: &HeaderMap,
@@ -67,39 +34,50 @@ async fn conditional(
     let size = meta.size();
     let etag = meta.http_etag();
     let conditions = Conditions::new(headers, &etag, meta.uploaded());
-    let mut response = base(row, &etag, conditions.modified());
+    let response = base(row, &etag, conditions.modified());
 
     if let Some(status) = conditions.status() {
         return Ok(response.status(status).body(Body::empty()).unwrap());
     }
 
-    let mut get = bucket.get(key);
-
-    if let Some(header) = conditions.range() {
-        let Some((start, end)) = range::interval(header, size) else {
-            return Ok(unsatisfiable(response, size));
-        };
-        let length = end - start + 1;
-
-        response = response
-            .status(StatusCode::PARTIAL_CONTENT)
-            .header("content-length", length)
-            .header("content-range", format!("bytes {start}-{end}/{size}"));
-        get = get.range(worker::Range::OffsetWithLength {
-            offset: start,
-            length,
-        });
-    } else {
-        response = response.header("content-length", size);
-    }
+    let request = bucket.get(key);
+    let (response, request) = match window(response, request, &conditions, size) {
+        Ok(parts) => parts,
+        Err(refused) => return Ok(refused),
+    };
 
     if method == Method::HEAD {
         return Ok(response.body(Body::empty()).unwrap());
     }
 
-    let object = get.execute().await?.ok_or_else(Failure::missing)?;
+    let object = request.execute().await?.ok_or_else(Failure::missing)?;
 
     Ok(response.body(stream(&object)?).unwrap())
+}
+
+fn window<'a>(
+    response: Builder,
+    request: GetOptionsBuilder<'a>,
+    conditions: &Conditions,
+    size: u64,
+) -> Result<(Builder, GetOptionsBuilder<'a>), Response> {
+    let Some(header) = conditions.range() else {
+        return Ok((response.header("content-length", size), request));
+    };
+    let Some((start, end)) = interval(header, size) else {
+        return Err(unsatisfiable(response, size));
+    };
+    let length = end - start + 1;
+    let response = response
+        .status(StatusCode::PARTIAL_CONTENT)
+        .header("content-length", length)
+        .header("content-range", format!("bytes {start}-{end}/{size}"));
+    let request = request.range(worker::Range::OffsetWithLength {
+        offset: start,
+        length,
+    });
+
+    Ok((response, request))
 }
 
 fn base(row: &Value, etag: &str, modified: String) -> Builder {

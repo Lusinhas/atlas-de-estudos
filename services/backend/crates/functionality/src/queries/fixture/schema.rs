@@ -13,7 +13,7 @@ pub(crate) fn database() -> Connection {
     db
 }
 
-pub(crate) fn migrations() -> Vec<std::path::PathBuf> {
+fn migrations() -> Vec<std::path::PathBuf> {
     let mut files: Vec<_> =
         std::fs::read_dir(concat!(env!("CARGO_MANIFEST_DIR"), "/../../migrations"))
             .unwrap()

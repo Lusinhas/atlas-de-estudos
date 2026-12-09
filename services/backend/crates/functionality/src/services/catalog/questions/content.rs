@@ -4,7 +4,7 @@ use atlas_infrastructure::queries::{Store, field};
 use atlas_interface::models::Failure;
 
 use super::metadata::{apply_variant, question};
-use crate::{library::media, queries::catalog::questions::content};
+use crate::queries::{catalog::questions::content, library::assets};
 
 pub(crate) async fn read(
     db: &Store,
@@ -30,7 +30,7 @@ pub(crate) async fn read_all(db: &Store, ids: &[&str]) -> Result<Vec<Value>, Fai
         .chunks(3)
         .map(|page| assemble(page[0].clone(), page[1].clone(), page[2].clone()))
         .collect::<Result<Vec<_>, _>>()?;
-    let assets = media::gather(db, &questions).await?;
+    let assets = assets::gather(db, &questions).await?;
 
     Ok(questions.into_iter().zip(assets).map(attach).collect())
 }
@@ -43,7 +43,7 @@ async fn load(
 ) -> Result<Value, Failure> {
     let [rows, choices, solutions] = content::single(db, id, exam, query).await?;
     let q = assemble(rows, choices, solutions)?;
-    let assets = media::collect(db, &q).await?;
+    let assets = assets::collect(db, &q).await?;
 
     Ok(attach((q, assets)))
 }

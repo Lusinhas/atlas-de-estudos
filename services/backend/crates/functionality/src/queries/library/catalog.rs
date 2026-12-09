@@ -1,18 +1,7 @@
-use axum::{Extension, Json, extract::State};
-use serde_json::{Value, json};
-use worker::{Env, send};
+use serde_json::Value;
 
-use crate::library::sections::{Section, Visibility};
 use atlas_infrastructure::queries::Store;
-use atlas_interface::models::{Failure, Reply};
-
-const COUNTERS: [(&str, Section); 5] = [
-    ("questions", Section::Questions),
-    ("exams", Section::Exams),
-    ("lessons", Section::Lessons),
-    ("essays", Section::Writing),
-    ("trainingTracks", Section::Training),
-];
+use atlas_interface::models::Failure;
 
 const TOTALS: &str = "
     SELECT
@@ -128,7 +117,7 @@ const YEARS: &str = "
     ORDER BY e.year DESC
 ";
 
-pub async fn summary(db: &Store) -> Result<(Value, Vec<Value>), Failure> {
+pub(crate) async fn summary(db: &Store) -> Result<(Value, Vec<Value>), Failure> {
     let [totals, areas] = db.batch([(TOTALS, &[]), (AREAS, &[])]).await?;
 
     Ok((
@@ -137,53 +126,25 @@ pub async fn summary(db: &Store) -> Result<(Value, Vec<Value>), Failure> {
     ))
 }
 
-#[send]
-pub async fn read(
-    State(env): State<Env>,
-    Extension(view): Extension<Visibility>,
-) -> Reply {
-    let db = Store::open(&env)?;
-    let [institutions, subjects, years, areas, totals] = db
-        .batch([
-            (INSTITUTIONS, &[]),
-            (SUBJECTS, &[]),
-            (YEARS, &[]),
-            (AREAS, &[]),
-            (TOTALS, &[]),
-        ])
-        .await?;
-    let mut totals = totals.into_iter().next().ok_or_else(Failure::missing)?;
-    redact(&mut totals, view);
-
-    Ok(Json(json!({
-        "institutions": institutions,
-        "subjects": subjects,
-        "years": years,
-        "areas": areas,
-        "totals": totals
-    })))
+pub(crate) async fn overview(db: &Store) -> Result<[Vec<Value>; 5], Failure> {
+    db.batch([
+        (INSTITUTIONS, &[]),
+        (SUBJECTS, &[]),
+        (YEARS, &[]),
+        (AREAS, &[]),
+        (TOTALS, &[]),
+    ])
+    .await
 }
 
-pub(super) fn redact(totals: &mut Value, view: Visibility) {
-    for (key, section) in COUNTERS {
-        if !view.shows(section) {
-            totals[key] = json!(0);
-        }
-    }
-}
-
-#[send]
-pub async fn institutions(State(env): State<Env>) -> Reply {
-    let items = Store::open(&env)?
-        .rows(
-            "
-                SELECT slug, short_name shortName
-                FROM institutions
-                ORDER BY short_name COLLATE NOCASE
-            ",
-            &[],
-        )
-        .await?;
-
-    Ok(Json(json!({ "items": items })))
+pub(crate) async fn institutions(db: &Store) -> Result<Vec<Value>, Failure> {
+    db.rows(
+        "
+            SELECT slug, short_name shortName
+            FROM institutions
+            ORDER BY short_name COLLATE NOCASE
+        ",
+        &[],
+    )
+    .await
 }
