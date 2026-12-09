@@ -4,14 +4,8 @@ import { activity, drafts, write } from "~/features/practice/drafts/editor";
 import { enrol } from "~/platform/accounts";
 import { finished } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
-import {
-  expectGlide,
-  expectOneWay,
-  fieldFrames,
-  offline,
-  seedCopy,
-  watchField,
-} from "./frames";
+import { expectOneWay, fieldFrames, offline, seedCopy, watchField } from "./frames";
+import { expectGlide, foldSteps, holdFold } from "./glide";
 
 type Site = Parameters<typeof enrol>[1];
 
@@ -57,16 +51,16 @@ test("a cópia abre e fecha desenrolando a altura no painel do rascunho", async 
   await saved(page, site);
 
   const copyId = await seedCopy(page);
-  await page.addInitScript(watchField);
+  await page.addInitScript(holdFold);
   await page.goto(`${address(site, activity)}?copia=${copyId}`);
   const copy = page.getByRole("region", { name: "Cópia de rascunho" });
   await expect(copy).toContainText(offline);
-  expectGlide(await fieldFrames(page));
+  expectGlide(await page.evaluate(foldSteps));
 
-  await page.evaluate(watchField);
   await copy.getByRole("link", { name: "Fechar cópia" }).click();
+  await expect(page.locator(".wr-draft .fold[data-closing]")).toHaveCount(1);
+  expectGlide(await page.evaluate(foldSteps));
   await expect(copy).toHaveCount(0);
-  expectGlide(await fieldFrames(page));
 });
 
 async function saved(page: Page, site: Site) {

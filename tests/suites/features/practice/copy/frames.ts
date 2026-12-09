@@ -54,17 +54,6 @@ export function fieldFrames(page: Page) {
   return page.evaluate(() => (window as unknown as { seen: Promise<Frame[]> }).seen);
 }
 
-export function expectGlide(frames: Frame[]) {
-  const seen = frames.map((frame) => frame.offset);
-  const moving = seen.filter((value, index) => value !== seen[index - 1]);
-  const steps = seen.slice(1).map((value, index) => Math.abs(value - seen[index]));
-  const travel = Math.abs((seen.at(-1) ?? 0) - seen[0]);
-
-  expect(travel, seen.join(" ")).toBeGreaterThan(100);
-  expect(Math.max(...steps), seen.join(" ")).toBeLessThan(travel * 0.75);
-  expect(moving.length, seen.join(" ")).toBeGreaterThanOrEqual(5);
-}
-
 export function expectOneWay(frames: Frame[]) {
   const seen = frames.map((frame) => frame.offset);
   const steps = seen.slice(1).map((value, index) => value - seen[index]);
