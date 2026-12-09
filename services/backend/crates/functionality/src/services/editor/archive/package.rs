@@ -51,3 +51,57 @@ fn member<W: std::io::Write>(
     tar.append_data(&mut header, name, bytes)
         .map_err(|_| Failure::input())
 }
+
+#[cfg(test)]
+mod tests {
+    use flate2::read::GzDecoder;
+    use std::io::Read;
+
+    use super::Package;
+    use crate::models::editor::archive::{Manifest, table};
+    use crate::services::editor::archive::{part::Part, unpack::unpack};
+
+    #[test]
+    fn roundtrip_preserves_binary_and_reports_tar_length() {
+        for key in ["a", &"x".repeat(140), &format!("{}/a.png", "z".repeat(110))] {
+            check_media_volume(key);
+        }
+    }
+
+    fn check_media_volume(key: &str) {
+        let section = table("assets").unwrap();
+        let path = format!("media/{key}");
+        let rows = br#"[{"id":"a"}]"#.to_vec();
+        let media = vec![0, 0, 127, 255];
+        let package = Package {
+            manifest: Manifest::new(section, "revision", 1),
+            rows: rows.clone(),
+            media: [(path.clone(), media.clone())].into(),
+        };
+        let archive = package.encode().unwrap();
+        let mut inflated = Vec::new();
+        GzDecoder::new(archive.as_slice())
+            .read_to_end(&mut inflated)
+            .unwrap();
+
+        let mut part = Part::new(0);
+
+        part.add(rows.len() - 2, Some((key, media.len())));
+
+        let description = part.describe(section, "revision", 1);
+
+        assert_eq!(description["uncompressedBytes"], inflated.len());
+        let (_, decoded) = unpack(&archive).unwrap();
+
+        assert_eq!(decoded["content/assets.json"], rows);
+        assert_eq!(decoded[&path], media);
+    }
+
+    #[test]
+    fn figure_measurements_keep_their_binary_precision() {
+        let input = "0.9516682624816895";
+        let value: serde_json::Value = serde_json::from_str(input).unwrap();
+
+        assert_eq!(value.to_string(), input);
+    }
+}

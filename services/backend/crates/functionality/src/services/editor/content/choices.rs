@@ -56,3 +56,34 @@ fn listed(choices: &Value, answer: &Value) -> bool {
         .as_array()
         .is_some_and(|items| items.iter().any(|item| &item["letter"] == answer))
 }
+
+#[cfg(test)]
+mod tests {
+    use serde_json::json;
+
+    use super::answer;
+
+    #[test]
+    fn objective_answers_name_one_of_the_choices() {
+        let choices = json!([{"letter": "A"}, {"letter": "B"}]);
+        let stored = json!({"kind": "objetiva", "answer": "A", "choices": choices});
+        let imported = json!({"kind": "objetiva", "answer": "E", "choices": choices});
+
+        assert!(answer(&json!({"answer": "B"}), Some(&stored)).is_ok());
+        assert!(answer(&json!({"answer": null}), Some(&stored)).is_ok());
+        assert!(answer(&json!({"title": "Nova"}), Some(&imported)).is_ok());
+        assert!(answer(&json!({"kind": "discursiva", "answer": "Z"}), None).is_ok());
+
+        for change in [
+            json!({"answer": "C"}),
+            json!({"answer": 1}),
+            json!({"choices": [{"letter": "B"}]}),
+        ] {
+            let refused = answer(&change, Some(&stored)).unwrap_err();
+
+            assert_eq!((refused.0, refused.1), (400, "INVALID_INPUT"), "{change}");
+        }
+
+        assert!(answer(&json!({"answer": "A", "choices": []}), None).is_err());
+    }
+}

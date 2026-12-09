@@ -86,3 +86,37 @@ pub(crate) fn unpack(bytes: &[u8]) -> Result<(Manifest, BTreeMap<String, Vec<u8>
 
     Ok((manifest, files))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::unpack;
+    use crate::models::editor::archive::{Manifest, table};
+    use crate::services::editor::archive::package::Package;
+
+    #[test]
+    fn packages_without_volumes_keep_the_volume_limits() {
+        let legacy = |count: usize| {
+            let mut manifest = Manifest::new(table("subjects").unwrap(), "revision", 1);
+            let rows: Vec<_> =
+                (0..count).map(|n| serde_json::json!({"id": n})).collect();
+
+            manifest.volume = None;
+
+            let package = Package {
+                manifest,
+                rows: serde_json::to_vec(&rows).unwrap(),
+                media: Default::default(),
+            };
+
+            unpack(&package.encode().unwrap())
+        };
+
+        assert!(legacy(64).is_ok());
+
+        let Err(refused) = legacy(65) else {
+            panic!("a 65-row legacy section must be refused");
+        };
+
+        assert_eq!((refused.0, refused.1), (413, "PACKAGE_TOO_LARGE"));
+    }
+}

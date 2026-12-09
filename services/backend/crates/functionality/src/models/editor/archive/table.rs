@@ -129,3 +129,27 @@ pub const TABLES: &[Table] = &[
         "id"
     ),
 ];
+
+#[cfg(test)]
+mod tests {
+    use super::table;
+    use crate::services::editor::archive::unpack::unpack;
+
+    #[test]
+    fn archive_catalog_only_contains_public_material() {
+        for name in [
+            "admin_users",
+            "admin_sessions",
+            "student_notebook",
+            "student_notebook_usage",
+            "site_identity",
+            "site_icons",
+            "lessonEdits",
+        ] {
+            assert!(table(name).is_err());
+        }
+
+        assert!(!table("assets").unwrap().projection().contains("object_key"));
+        assert!(unpack(b"arbitrary file").is_err());
+    }
+}

@@ -32,3 +32,41 @@ impl Change<'_> {
         }
     }
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use serde_json::{Value, json};
+    use std::collections::BTreeMap;
+
+    use crate::models::editor::records::{Change, section};
+
+    #[test]
+    fn changes_read_omitted_columns_from_the_stored_record() {
+        let values = BTreeMap::from([("icon_preset".to_owned(), json!("flask"))]);
+        let previous = json!({"slug": "quimica", "iconAssetId": "imagem"});
+        let edit = change("courses", &values, Some(&previous));
+        let draft = change("areas", &values, None);
+
+        assert!(!edit.creating());
+        assert_eq!(edit.merged("icon_preset"), "flask");
+        assert_eq!(edit.merged("icon_asset_id"), "imagem");
+        assert!(edit.changes("icon_preset"));
+        assert!(!edit.changes("slug"));
+        assert!(draft.creating());
+        assert!(draft.changes("slug"));
+        assert_eq!(draft.merged("icon_asset_id"), Value::Null);
+    }
+
+    fn change<'a>(
+        name: &str,
+        values: &'a BTreeMap<String, Value>,
+        previous: Option<&'a Value>,
+    ) -> Change<'a> {
+        Change {
+            section: section(name).unwrap(),
+            id: "registro",
+            values,
+            previous,
+        }
+    }
+}

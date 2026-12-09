@@ -69,3 +69,94 @@ fn stored(column: &str, value: &Value) -> Value {
         value.clone()
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use serde_json::{Value, json};
+
+    use super::values;
+    use crate::models::editor::records::section;
+    use crate::services::editor::fields::decode;
+
+    #[test]
+    fn new_records_require_their_fields_and_fill_stored_defaults() {
+        let courses = section("courses").unwrap();
+        let body = json!({
+            "slug": "quimica",
+            "title": "Química",
+            "area": "exatas",
+            "description": null,
+            "level": null,
+            "position": null
+        });
+        let created = values(courses, &body, None).unwrap();
+        let orphan = json!({"slug": "reacoes", "title": "Reações"});
+
+        assert_eq!(created["description"], "");
+        assert_eq!(created["level"], "livre");
+        assert_eq!(created["position"], 0);
+        assert!(
+            values(courses, &json!({"slug": "quimica", "area": "x"}), None).is_err()
+        );
+        assert!(values(section("modules").unwrap(), &orphan, None).is_err());
+        assert!(
+            values(section("areas").unwrap(), &json!({"slug": "x"}), None).is_err()
+        );
+    }
+
+    #[test]
+    fn icon_slug_and_reference_fields_explain_each_rejection() {
+        let areas = section("areas").unwrap();
+        let stored = json!({});
+        let refusal = |data: Value| values(areas, &data, Some(&stored)).unwrap_err();
+        let slug =
+            "Use no identificador letras sem acento, números, hífens ou sublinhados.";
+        let cleared = json!({"iconPreset": null, "iconAssetId": null});
+        let courses = section("courses").unwrap();
+        let modules = section("modules").unwrap();
+
+        assert_eq!(
+            refusal(json!({"iconPreset": "dragao"})).2,
+            "Escolha um dos ícones predefinidos."
+        );
+        assert_eq!(refusal(json!({"slug": "Ciências"})).2, slug);
+        assert_eq!(refusal(json!({"iconAssetId": 7})).1, "INVALID_INPUT");
+        assert_eq!(refusal(json!({"name": " "})).0, 400);
+        assert!(values(areas, &cleared, Some(&stored)).is_ok());
+        assert!(values(courses, &json!({"area": ""}), Some(&stored)).is_err());
+        assert!(values(modules, &json!({"courseId": ""}), Some(&stored)).is_err());
+    }
+
+    #[test]
+    fn persisted_documents_are_editable_without_losing_their_structure() {
+        let source = json!({
+            "statement": "[{\"type\":\"paragraph\",\"text\":\"Leia.\"}]",
+            "source_key": "question-key",
+            "object_key": "private/location"
+        });
+        let decoded = decode(&source);
+
+        assert_eq!(decoded["statement"][0]["text"], "Leia.");
+        assert_eq!(decoded["sourceKey"], "question-key");
+        assert!(decoded.get("objectKey").is_none());
+        let set = values(
+            section("questions").unwrap(),
+            &json!({ "statement": decoded["statement"] }),
+            Some(&decoded),
+        )
+        .unwrap();
+
+        assert_eq!(set["statement_text"], "Leia.");
+    }
+
+    #[test]
+    fn record_boundaries_require_parent_and_validate_types() {
+        let exams = section("exams").unwrap();
+
+        assert!(
+            values(exams, &json!({"year":2026, "title":"Questões"}), None).is_err()
+        );
+        assert!(values(exams, &json!({"year":"texto"}), Some(&json!({}))).is_err());
+        assert!(section("admin_sessions").is_err());
+    }
+}

@@ -69,3 +69,24 @@ pub(crate) async fn partition(db: &Db, table: Table) -> Result<Vec<Part>> {
 
     Ok(parts)
 }
+
+#[cfg(test)]
+mod tests {
+    use super::sections;
+
+    #[test]
+    fn selected_sections_follow_archive_order_and_resolve_table_names() {
+        let chosen = sections(Some("essay_prompts,assets,essays")).unwrap();
+        assert_eq!(
+            chosen
+                .iter()
+                .map(|table| table.section())
+                .collect::<Vec<_>>(),
+            ["assets", "essays"]
+        );
+        assert_eq!(sections(None).unwrap()[0].name, "institutions");
+        for rejected in ["", "assets,", "question_solutions", "unknown"] {
+            assert!(sections(Some(rejected)).is_err());
+        }
+    }
+}

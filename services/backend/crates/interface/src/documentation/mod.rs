@@ -1,3 +1,3 @@
-pub use route::routes;
-
 mod route;
+
+pub use route::{DOCUMENT, routes};

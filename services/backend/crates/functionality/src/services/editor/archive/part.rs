@@ -113,3 +113,24 @@ fn oversized() -> Failure {
         Exporte o acervo de novo para receber os volumes.",
     )
 }
+
+#[cfg(test)]
+mod tests {
+    use super::Part;
+
+    #[test]
+    fn volume_limits_allow_the_boundary_and_keep_large_single_rows_together() {
+        let mut part = Part::new(0);
+        assert!(!part.split_before(9 * 1024 * 1024));
+        part.add(10, None);
+        assert!(!part.split_before(8 * 1024 * 1024 - 12));
+        assert!(part.split_before(8 * 1024 * 1024 - 11));
+
+        for _ in 1..63 {
+            part.add(10, None);
+        }
+        assert!(!part.split_before(10));
+        part.add(10, None);
+        assert!(part.split_before(10));
+    }
+}
