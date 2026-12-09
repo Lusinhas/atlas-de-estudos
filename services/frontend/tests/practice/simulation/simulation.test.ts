@@ -1,7 +1,9 @@
 import { expect, test } from "bun:test";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { begin, clock, type Item, move } from "~/features/simulations/session/state";
-
 import { persist, restore } from "~/features/simulations/session/storage";
+import { Setup } from "~/features/simulations/setup";
 
 const items: Item[] = ["um", "dois"].map((id, i) => ({
   id,
@@ -60,4 +62,18 @@ test("each notebook restores only its own simulation in the same tab", () => {
   persist("primeiro", null, storage);
 
   expect(restore("primeiro", storage)).toBeNull();
+});
+
+test("the question count stops at the questions available for the filters", () => {
+  const html = renderToStaticMarkup(
+    createElement(Setup, {
+      catalog: { institutions: [], subjects: [], totals: { questions: 3 } },
+      start: () => undefined,
+    }),
+  );
+  const field = /<input[^>]*name="count"[^>]*>/.exec(html)?.[0] ?? "";
+
+  expect(field).toContain('max="3"');
+  expect(field).toContain('value="3"');
+  expect(html).toMatch(/aria-label="Aumentar o número de questões" disabled=""/);
 });

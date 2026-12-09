@@ -62,7 +62,7 @@ export function Settings({ plan }: { plan: Plan }) {
         name="count"
         label="Número de questões"
         subject="o número de questões"
-        maximum={maximum.questions}
+        maximum={fit(maximum.questions, plan.total)}
         value={plan.count}
         change={plan.setCount}
         presets={{ values: [5, 10, 20, 45], unit: "questões", limit: plan.total }}
