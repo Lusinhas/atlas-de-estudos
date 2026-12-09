@@ -4,14 +4,15 @@ use worker::{Env, send};
 
 use super::catalog;
 use crate::{
-    catalog::{
-        bank::{cards, exams},
-        study::{cards as lessons, tracks},
-        writing::works::Collection,
-    },
     library::sections::{
         Section::{Exams, Lessons, Questions, Training, Writing},
         Visibility,
+    },
+    models::catalog::Collection,
+    queries::catalog::{
+        exams,
+        questions::cards,
+        study::{cards as lessons, tracks},
     },
 };
 use atlas_infrastructure::data::{batch::Shelf, store::Store};

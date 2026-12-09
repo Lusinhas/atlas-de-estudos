@@ -1,4 +1,4 @@
-use atlas_functionality::catalog::bank::cards;
+use atlas_functionality::queries::catalog::questions::cards;
 use atlas_interface::params::Params;
 use rusqlite::{Connection, Result};
 

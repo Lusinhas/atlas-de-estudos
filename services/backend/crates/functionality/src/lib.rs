@@ -1,5 +1,4 @@
 pub mod accounts;
-pub mod catalog;
 pub mod library;
 
 pub mod handlers;

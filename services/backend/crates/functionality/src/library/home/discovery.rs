@@ -8,11 +8,12 @@ use serde_json::{Value, json};
 use worker::{Env, send};
 
 use crate::{
-    catalog::{bank::cards, study::cards as lessons, writing::works::Collection},
     library::sections::{
         Section::{Lessons, Questions, Training, Writing},
         Visibility,
     },
+    models::catalog::Collection,
+    queries::catalog::{questions::cards, study::cards as lessons},
 };
 use atlas_infrastructure::data::batch::Shelf;
 use atlas_infrastructure::data::store::Store;

@@ -5,8 +5,8 @@ use axum::{
 use serde_json::{Value, json};
 use worker::{Env, send};
 
-use crate::catalog::{bank::questions, study::lessons};
 use crate::queries::notebook::offline::packages;
+use crate::services::catalog::{questions, study::lessons};
 use atlas_infrastructure::data::store::{Store, text};
 use atlas_interface::Reply;
 
