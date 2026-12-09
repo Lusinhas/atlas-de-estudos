@@ -3,7 +3,7 @@ import { Icon } from "~/ui/elements";
 
 import { minimum, Requirement } from "./requirement";
 import { useRule } from "./rule";
-import { useSteadySheet } from "./sheet";
+import { useRuleRoom } from "./sheet";
 
 interface SecretProps {
   label: string;
@@ -17,7 +17,7 @@ export function Secret({ label, name = "password", creating = false }: SecretPro
   const rule = useRule();
   const id = useId();
   const hint = `${id}-length`;
-  useSteadySheet(field, creating);
+  useRuleRoom(field, creating);
 
   return (
     <div className="field">

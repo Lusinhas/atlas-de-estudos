@@ -75,6 +75,10 @@ html:has(.access-dialog[open]) {
     padding: var(--space-6) var(--space-4) var(--space-8);
   }
 
+  .access-panel .secret-reveal {
+    min-height: var(--rule-room, 0px);
+  }
+
   .access-panel .row-actions:not(:has(+ .action-error)) {
     margin-bottom: calc(var(--space-4) + var(--size-small) * 1.4);
   }
