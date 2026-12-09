@@ -66,10 +66,10 @@ test("sem conexão a sincronização avisa uma vez e só oferece a troca com red
   await expect(page.locator(".nb-sync")).toHaveCount(0);
   await expect(button).toBeDisabled();
 
+  const release = await holdPull(page);
   await context.setOffline(false);
   await page.evaluate(() => window.dispatchEvent(new Event("online")));
   await expect(button).toBeEnabled();
-  const release = await holdPull(page);
   await button.click();
   await expect(button).toHaveAttribute("aria-busy", "true");
 

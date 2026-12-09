@@ -1,6 +1,7 @@
 import { expect, type Page } from "@playwright/test";
 import { address } from "~/features/practice/context/address";
 import { enrol } from "~/platform/accounts";
+import { hydrated } from "~/platform/browser";
 import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
@@ -12,7 +13,9 @@ test("os botões de gravação mantêm o foco e ignoram a repetição enquanto s
   await page.goto(address(site, `/questoes/${question}`));
   await expect.poll(() => notebookCreated(page)).toBe(true);
   const writes = await countWrites(page);
-  await page.getByRole("radio", { name: /A Um/ }).check();
+  const choice = page.getByRole("radio", { name: /A Um/ });
+  await hydrated(choice);
+  await choice.check();
 
   const submit = page.locator(".pr-answer-actions > button");
   let release = await holdNotebook(page);
