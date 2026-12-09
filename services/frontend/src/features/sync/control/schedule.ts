@@ -52,7 +52,7 @@ class Scheduler {
   private async settle() {
     const { changed, notice, blocked } = await synchronize();
     const lastSyncAt = new Date().toISOString();
-    const phase = blocked ? "large" : "synced";
+    const phase = !navigator.onLine ? "offline" : blocked ? "large" : "synced";
 
     setStatus(notice ? { phase, lastSyncAt, notice } : { phase, lastSyncAt });
 

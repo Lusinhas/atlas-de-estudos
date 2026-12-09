@@ -32,31 +32,31 @@ export function Today() {
   const late = useLate(300);
   const shown = tasks.filter(([key]) => (counts?.[key] ?? 0) > 0);
   const open = shown.length > 0 || (!counts && late);
-  const { ref, mounted, closing } = useExit<HTMLElement>(open);
-
-  if (!mounted) {
-    return null;
-  }
+  const { ref, mounted } = useExit<HTMLDivElement>(open);
 
   return (
-    <section
-      ref={ref}
-      className="sheet today arrive"
-      aria-labelledby="hoje-titulo"
-      aria-busy={!counts}
-      data-closing={closing || undefined}
-    >
-      <header className="sheet-head">
-        <h2 id="hoje-titulo">Para hoje</h2>
-      </header>
-      <Settle state={counts ? shown.length : undefined}>
-        {counts && shown.length ? (
-          <Tasks shown={shown} counts={counts} />
-        ) : (
-          <WaitingRows label="Abrindo as tarefas de hoje…" rows={2} />
+    <div ref={ref} className="today-slot" data-open={open || undefined}>
+      <div className="today-fold">
+        {mounted && (
+          <section
+            className="sheet today"
+            aria-labelledby="hoje-titulo"
+            aria-busy={!counts}
+          >
+            <header className="sheet-head">
+              <h2 id="hoje-titulo">Para hoje</h2>
+            </header>
+            <Settle state={counts ? shown.length : undefined}>
+              {counts && shown.length ? (
+                <Tasks shown={shown} counts={counts} />
+              ) : (
+                <WaitingRows label="Abrindo as tarefas de hoje…" rows={2} />
+              )}
+            </Settle>
+          </section>
         )}
-      </Settle>
-    </section>
+      </div>
+    </div>
   );
 }
 

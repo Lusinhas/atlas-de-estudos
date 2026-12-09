@@ -1,6 +1,6 @@
 import type { Lesson } from "~/features/lesson/publication";
 import { lessonLabel } from "~/features/study/course";
-import { Done, Line, Minutes } from "~/features/study/layout";
+import { Line, Minutes } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
 import { Icon, usePress } from "~/ui/elements";
 
@@ -78,7 +78,7 @@ function Entries(props: Props) {
                 meta={
                   lesson.readingMinutes > 0 && <Minutes value={lesson.readingMinutes} />
                 }
-                status={completed?.has(lesson.slug) && <Done />}
+                done={completed?.has(lesson.slug)}
               />
             </li>
           ))}

@@ -17,3 +17,13 @@ export function marksOf(group: string, value: Entry["value"]) {
 export function plainTitle(title: string) {
   return title.replace(/\s*·\s*/gu, ", ");
 }
+
+export function questionTitle(title: string, exam: unknown) {
+  const source = typeof exam === "string" ? exam.trim() : "";
+
+  if (!source || title.includes(source) || !/^Questão\b/u.test(title)) {
+    return title;
+  }
+
+  return `${source}, ${title}`;
+}

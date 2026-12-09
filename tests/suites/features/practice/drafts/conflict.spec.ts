@@ -1,4 +1,4 @@
-import { expect } from "@playwright/test";
+import { expect, type Locator } from "@playwright/test";
 import { address } from "~/features/practice/context/address";
 import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
@@ -47,19 +47,37 @@ test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", asy
 
     await other.context.setOffline(false);
     const notice = other.page.getByRole("status").filter({
-      hasText: "Este rascunho mudou em outro aparelho",
+      hasText: "guardado como cópia no seu caderno em",
     });
-    await expect(notice).toContainText("guardado como cópia no seu caderno em", {
+    await expect(notice).toContainText("Este rascunho mudou em outro aparelho", {
       timeout: 20_000,
     });
     await expect(field).toHaveValue(essay);
+    await expect(notice).toBeInViewport();
+    expect((await box(notice)).bottom).toBeLessThanOrEqual((await box(field)).top);
+    await expect(other.page.locator(".toast-card")).toContainText(
+      "Este rascunho mudou em outro aparelho.",
+    );
+    await expect(other.page.locator(".toast-card")).not.toContainText(
+      "Rascunho salvo.",
+    );
 
-    await notice.getByRole("link", { name: "Abrir a cópia" }).click();
+    const open = notice.getByRole("link", { name: "Abrir a cópia" });
+    await expect(open).toHaveCSS("white-space", "nowrap");
+    if ((other.page.viewportSize()?.width ?? 0) <= 720) {
+      expect((await box(open)).height).toBeGreaterThanOrEqual(44);
+    }
+
+    await open.click();
     await expect(other.page).toHaveURL(/[?&]copia=/u);
     await show(other.page);
     const copy = other.page.getByRole("region", { name: "Cópia de rascunho" });
     await expect(copy).toContainText(offline);
     await expect(copy).toContainText(/Salva em \d{2}\/\d{2}\/\d{4} às \d{2}:\d{2}/u);
+    const panel = other.page.locator(".wr-draft");
+    const foot = panel.locator(".wr-draft-foot.pr-member");
+    await panel.evaluate((node) => node.scrollIntoView({ block: "end" }));
+    expect((await box(panel)).bottom - (await box(foot)).bottom).toBeLessThan(2);
 
     await copy.getByRole("button", { name: "Restaurar este texto" }).click();
     await expect(field).toHaveValue(offline);
@@ -79,3 +97,9 @@ test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", asy
     await other.context.close();
   }
 });
+
+async function box(target: Locator) {
+  const rect = await target.evaluate((node) => node.getBoundingClientRect().toJSON());
+
+  return rect as DOMRect;
+}

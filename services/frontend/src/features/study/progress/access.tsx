@@ -46,7 +46,7 @@ export function SignIn({ label, quiet }: SignInProps) {
 
 export function PendingAction() {
   return (
-    <span className="button st-resume" data-pending="" aria-busy="true">
+    <span className="button st-resume" data-pending="">
       <span className="skeleton" aria-hidden="true" />
       <span className="visually-hidden">Carregando o progresso…</span>
     </span>

@@ -31,11 +31,11 @@ test("o estado só pede atenção sem conexão, com o caderno cheio ou na troca 
     attention: false,
   });
   expect(describe({ phase: "offline", live: true })).toMatchObject({
-    label: "Sem conexão. As mudanças serão enviadas depois",
+    label: "Sem conexão. As mudanças serão enviadas depois.",
     attention: true,
   });
   expect(describe({ phase: "full", live: true })).toMatchObject({
-    label: "Caderno cheio. Remova registros para sincronizar",
+    label: "Caderno cheio. Remova registros para sincronizar.",
     attention: true,
   });
   expect(describe({ phase: "waiting", live: false })).toMatchObject({
@@ -73,7 +73,7 @@ test("o menu da conta recebe o mesmo texto do estado de cada mudança", () => {
   setStatus({ phase: "synced", live: true });
 
   expect(notes).toEqual([
-    { tone: "attention", label: "Sem conexão. As mudanças serão enviadas depois" },
+    { tone: "attention", label: "Sem conexão. As mudanças serão enviadas depois." },
     { tone: "calm", label: "Sincronizado em tempo real" },
   ]);
   expect(notes.at(-1)?.label).toBe(describe(readStatus()).label);

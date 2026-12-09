@@ -38,16 +38,6 @@
   font: var(--weight-medium) var(--size-small) / 1.3 var(--font-ui);
 }
 
-.st-done {
-  display: inline-flex;
-  flex: none;
-  align-items: center;
-  gap: 6px;
-  color: var(--text-soft);
-  font: var(--size-small) / 1.3 var(--font-ui);
-  white-space: nowrap;
-}
-
 .st-done-mark {
   display: inline-grid;
   flex: none;

@@ -2,10 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import { Frame } from "~/features/notebook/layout";
 import { Confirm, useTask } from "~/features/notebook/shared";
 import { eraseNotebook } from "~/features/sync/control";
-import { scheduleSync, startSync } from "~/features/sync/live";
+import { startSync } from "~/features/sync/live";
 import { SyncSummary } from "~/features/sync/status";
 import { Icon, Toast } from "~/ui/elements";
 import { SettingRow, SettingsSection } from "~/ui/settings";
+import { SyncNow } from "./sync";
 
 export function Device() {
   useEffect(() => startSync(), []);
@@ -18,10 +19,7 @@ export function Device() {
         description="O caderno fica na sua conta e numa cópia neste navegador."
       >
         <SettingRow id="estado" title="Este navegador" description={<SyncSummary />}>
-          <button type="button" className="button" onClick={() => scheduleSync(0)}>
-            <Icon name="sync" size={16} />
-            Sincronizar agora
-          </button>
+          <SyncNow describedBy="estado-descricao" />
         </SettingRow>
       </SettingsSection>
       <Erase />

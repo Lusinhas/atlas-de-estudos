@@ -53,3 +53,44 @@ test("o registro abre pela linha inteira e a remoção fica separada", async ({
   await row.click({ position: { x: 120, y: 24 } });
   await expect(page).toHaveURL(new RegExp(`/questoes/${question}$`));
 });
+
+test("a anotação e a resposta da mesma questão usam o mesmo título", async ({
+  page,
+  context,
+}) => {
+  const { token } = await student(site);
+  await admit(context, site, token);
+  await page.goto(`${site.origin}/caderno`);
+  await expect(
+    page.getByRole("heading", { name: "Nenhum registro no caderno" }),
+  ).toBeVisible();
+  await seed(page, [
+    {
+      collection: "note",
+      recordId: "question:titulo",
+      value: {
+        body: "Rever a proporção.",
+        href: `/questoes/${question}`,
+        anchorLabel: "BL 2026 · Questão 1",
+      },
+    },
+    {
+      collection: "answer",
+      recordId: question,
+      value: {
+        questionId: question,
+        choice: "b",
+        correct: true,
+        title: "Questão 1",
+        questionTitle: "Questão 1",
+        exam: "BL 2026",
+        href: `/questoes/${question}`,
+      },
+    },
+  ]);
+  await page.reload();
+
+  const rows = page.getByRole("article");
+  await expect(rows).toHaveCount(2);
+  await expect(rows.filter({ hasText: "BL 2026, Questão 1" })).toHaveCount(2);
+});

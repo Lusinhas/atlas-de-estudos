@@ -1,12 +1,12 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSyncStatus } from "~/features/sync/status";
-import { ConflictNotice, CopyView } from "~/features/writing/copy";
+import { ConflictNotice, CopyView, useNewCopy } from "~/features/writing/copy";
 import { Icon, Toast } from "~/ui/elements";
 import { SignIn } from "~/ui/practice";
 import { useDraft } from "./saving";
 import { draftState, stateLabel, stateTones, wordCount } from "./status";
 
-type Notice = { message: string; tone?: "error" };
+type Notice = { message: string; tone?: "error" | "info" };
 
 interface DraftProps {
   id: string;
@@ -19,6 +19,13 @@ export function Draft({ id, title, path }: DraftProps) {
   const [notice, show] = useState<Notice>();
   const state = draftState(draft);
   const offline = useSyncStatus().phase === "offline";
+  const copy = useNewCopy(id);
+
+  useEffect(() => {
+    if (copy) {
+      show({ message: "Este rascunho mudou em outro aparelho.", tone: "info" });
+    }
+  }, [copy]);
 
   function restore(text: string) {
     draft.change(text);
@@ -48,6 +55,7 @@ export function Draft({ id, title, path }: DraftProps) {
         </p>
       </header>
       <CopyView id={id} path={path} restore={restore} />
+      <ConflictNotice copy={copy} path={path} conflict={!!draft.conflict} />
       <label className="wr-draft-field">
         <span className="visually-hidden">Texto da redação</span>
         <textarea
@@ -57,7 +65,6 @@ export function Draft({ id, title, path }: DraftProps) {
           onChange={(event) => draft.change(event.target.value)}
         />
       </label>
-      <ConflictNotice id={id} path={path} conflict={!!draft.conflict} />
       {draft.problem && (
         <p className="notice danger" role="alert">
           {draft.problem}

@@ -76,7 +76,7 @@ test("a aba com a conta anterior recarrega sem levar registros à conta que entr
     await context.setOffline(true);
     await write(stale, "Escrita na conta da Ana.");
     await expect(stale.locator(".nb-sync")).toHaveText(
-      "Sem conexão. As mudanças serão enviadas depois",
+      "Sem conexão. As mudanças serão enviadas depois.",
     );
     await admit(context, site, bia.token);
     await context.setOffline(false);

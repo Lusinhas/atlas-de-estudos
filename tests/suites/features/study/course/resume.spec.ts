@@ -33,9 +33,15 @@ test("o curso continua pela próxima aula e marca as aulas concluídas", async (
   const resume = head.getByRole("link", { name: "Continuar: Medir um trajeto" });
   await expect(resume).toHaveAttribute("href", following);
   await expect(meter).toHaveAttribute("value", "1");
-  await expect(mark(page, "Unidades do desenho")).toHaveText("Concluída");
+  await expect(mark(page, "Unidades do desenho")).toBeVisible();
   await expect(mark(page, "Medir um trajeto")).toHaveCount(0);
-  await expect(row(page, "Unidades do desenho").locator(".st-index")).toHaveText("1.1");
+  await expect(row(page, "Medir um trajeto").locator(".st-index")).toHaveText("1.2");
+  await expect(
+    row(page, "Unidades do desenho").getByRole("link", { name: /Concluída/u }),
+  ).toBeVisible();
+  await expect(row(page, "Unidades do desenho").locator(".meta")).not.toContainText(
+    "Concluída",
+  );
 
   await page.goto(`${site.origin}/aulas`);
   const library = page.getByRole("region", { name: "Cursos por disciplina" });
@@ -66,5 +72,5 @@ function row(page: Page, title: string) {
 }
 
 function mark(page: Page, title: string) {
-  return row(page, title).locator(".st-done");
+  return row(page, title).locator(".st-index > .st-done-mark");
 }

@@ -26,13 +26,10 @@ export function CourseIcon({ course, size = 40, variant }: CourseIconProps) {
   );
 }
 
-export function Done({ label = "Concluída" }: { label?: string }) {
+export function Done() {
   return (
-    <span className="st-done">
-      <span className="st-done-mark" aria-hidden="true">
-        <Icon name="correct" size={16} />
-      </span>
-      <span className="st-done-label">{label}</span>
+    <span className="st-done-mark">
+      <Icon name="correct" size={16} />
     </span>
   );
 }

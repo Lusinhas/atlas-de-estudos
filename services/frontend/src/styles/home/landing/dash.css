@@ -1,6 +1,10 @@
 .dash {
-  display: grid;
-  gap: var(--gap-page);
+  display: flex;
+  flex-direction: column;
+}
+
+.dash > * + :not(.today-slot) {
+  margin-block-start: var(--gap-page);
 }
 
 .dash h1 {

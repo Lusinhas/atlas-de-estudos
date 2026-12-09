@@ -5,6 +5,7 @@ import {
   kindOf,
   marksOf,
   plainTitle,
+  questionTitle,
 } from "~/features/notebook/labels";
 import { href } from "~/features/notebook/shared";
 import type { Entry } from "~/features/sync/database";
@@ -16,7 +17,7 @@ export function describe(entry: Entry) {
   const label = collections[group] ?? "Registro";
   const copy = isCopy(entry.recordId);
   const [kind, icon] = kindOf(group, entry, copy);
-  const title = plainTitle(
+  const named = plainTitle(
     String(
       value.anchorLabel ||
         value.title ||
@@ -25,6 +26,7 @@ export function describe(entry: Entry) {
         label,
     ).replace(/ \(outro aparelho\)$/u, ""),
   );
+  const title = group === "answer" ? questionTitle(named, value.exam) : named;
   const body = String(value.body ?? value.text ?? value.writing ?? value.choice ?? "");
   const subject = String(value.subject ?? value.topic ?? "");
   const search = fold([title, body, subject, label].join(" "));
