@@ -8,7 +8,12 @@ import { Sheet, SourceReading, Subject } from "./blocks";
 import type { Essay } from "./material";
 import { type Part, parts } from "./parts";
 
-export function EssayPage({ essay }: { essay: Essay }) {
+interface EssayProps {
+  essay: Essay;
+  copy: string | null;
+}
+
+export function EssayPage({ essay, copy }: EssayProps) {
   const address = sourceAddress(essay.sourceUrl);
 
   return (
@@ -27,6 +32,7 @@ export function EssayPage({ essay }: { essay: Essay }) {
         id={essay.slug ?? essay.id}
         title={essay.title}
         path={`/redacoes/${encodeURIComponent(essay.id)}`}
+        copy={copy}
       >
         {keyed(parts(essay.context ?? [])).map(({ key, value }) => (
           <Material key={key} part={value} theme={essay.theme} />

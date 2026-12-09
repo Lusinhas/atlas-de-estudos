@@ -6,7 +6,7 @@ import content from "./content.json";
 export const activityPath = "/redacoes/atividades/convocacao-comunitaria";
 export const activityTitle = content.title;
 
-export function Activity() {
+export function Activity({ copy }: { copy: string | null }) {
   return (
     <Frame
       kind="writing"
@@ -16,7 +16,12 @@ export function Activity() {
       ]}
     >
       <Head title={content.title} description={content.description} />
-      <Desk id="convocacao-comunitaria" title={content.title} path={activityPath}>
+      <Desk
+        id="convocacao-comunitaria"
+        title={content.title}
+        path={activityPath}
+        copy={copy}
+      >
         {content.sections.map((section) => (
           <Material key={section.heading} section={section} />
         ))}

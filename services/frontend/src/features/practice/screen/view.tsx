@@ -51,8 +51,10 @@ export function Screen({ url, data }: { url: URL; data: unknown }): ReactElement
 }
 
 function writing(url: URL, data: unknown, sub?: string, id?: string) {
+  const copy = url.searchParams.get("copia");
+
   if (url.pathname === activityPath) {
-    return <Activity />;
+    return <Activity copy={copy} />;
   }
 
   if (sub === "modelos" && id) {
@@ -68,7 +70,7 @@ function writing(url: URL, data: unknown, sub?: string, id?: string) {
 
     return (
       <ImageDimensions value={imageDimensions(assets)}>
-        <EssayPage essay={essay} />
+        <EssayPage essay={essay} copy={copy} />
       </ImageDimensions>
     );
   }

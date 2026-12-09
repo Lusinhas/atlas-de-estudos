@@ -1,15 +1,16 @@
 import { type ReactNode, useEffect, useRef } from "react";
 import type { DraftCopy } from "~/features/sync/local";
 import { reducedMotion } from "~/ui/motion";
-import { copyDate, copyLink } from "./words";
+import { copyDate, copyLink, inPlace } from "./words";
 
 interface NoticeProps {
   copy?: DraftCopy;
   path: string;
   conflict: boolean;
+  open: (id: string) => void;
 }
 
-export function ConflictNotice({ copy, path, conflict }: NoticeProps) {
+export function ConflictNotice({ copy, path, conflict, open }: NoticeProps) {
   if (copy) {
     return (
       <Unfold reveal={copy.id}>
@@ -17,7 +18,11 @@ export function ConflictNotice({ copy, path, conflict }: NoticeProps) {
           Este rascunho mudou em outro aparelho. O texto que não ficou nesta página foi
           guardado como cópia no seu caderno em {copyDate(copy.at)}.
         </span>
-        <a className="button small" href={copyLink(path, copy.id)}>
+        <a
+          className="button small"
+          href={copyLink(path, copy.id)}
+          onClick={(event) => inPlace(event, () => open(copy.id))}
+        >
           Abrir a cópia
         </a>
       </Unfold>

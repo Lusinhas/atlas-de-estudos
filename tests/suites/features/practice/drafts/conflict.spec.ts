@@ -1,4 +1,4 @@
-import { expect, type Locator } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
 import { address } from "~/features/practice/context/address";
 import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
@@ -70,7 +70,7 @@ test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", asy
 
     await open.click();
     await expect(other.page).toHaveURL(/[?&]copia=/u);
-    await show(other.page);
+    await drafting(other.page);
     const copy = other.page.getByRole("region", { name: "Cópia de rascunho" });
     await expect(copy).toContainText(offline);
     await expect(copy).toContainText(/Salva em \d{2}\/\d{2}\/\d{4} às \d{2}:\d{2}/u);
@@ -81,6 +81,20 @@ test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", asy
 
     await copy.getByRole("button", { name: "Restaurar este texto" }).click();
     await expect(field).toHaveValue(offline);
+
+    const opened = other.page.url();
+    await other.page.reload();
+    await drafting(other.page);
+    await expect(copy).toContainText(offline);
+    await expect(copy).toBeInViewport();
+
+    await copy.getByRole("link", { name: "Fechar cópia" }).click();
+    await expect(copy).toHaveCount(0);
+    await expect(other.page).toHaveURL(opened.replace(/\?.*$/u, ""));
+    await drafting(other.page);
+    await expect(
+      other.page.getByRole("heading", { name: "Seu rascunho" }),
+    ).toBeFocused();
 
     await other.page.goto(`${site.origin}/caderno`);
     const records = other.page.getByRole("region", { name: "Seus registros" });
@@ -97,6 +111,19 @@ test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", asy
     await other.context.close();
   }
 });
+
+async function drafting(page: Page) {
+  const toggle = page.getByRole("group", { name: "Mostrar" });
+
+  if (await toggle.isVisible()) {
+    await expect(toggle.getByRole("button", { name: "Rascunho" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
+  }
+
+  await expect(page.getByRole("textbox", { name: "Texto da redação" })).toBeVisible();
+}
 
 async function box(target: Locator) {
   const rect = await target.evaluate((node) => node.getBoundingClientRect().toJSON());

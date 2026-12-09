@@ -1,17 +1,29 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { type DraftCopy, draftCopy, followRecords } from "~/features/sync/local";
 import { Icon } from "~/ui/elements";
+import { reducedMotion } from "~/ui/motion";
 import { signedIn } from "~/ui/session";
-import { copyDate } from "./words";
+import { copyDate, inPlace } from "./words";
 
 interface CopyProps {
   id: string;
+  requested: string;
   path: string;
   restore: (text: string) => void;
+  close: () => void;
 }
 
-export function CopyView({ id, path, restore }: CopyProps) {
-  const copy = useRequestedCopy(id);
+export function CopyView({ id, requested, path, restore, close }: CopyProps) {
+  const copy = useRequestedCopy(id, requested);
+  const view = useRef<HTMLElement>(null);
+  const shown = copy?.id;
+
+  useEffect(() => {
+    if (shown) {
+      const behavior = reducedMotion() ? "auto" : "smooth";
+      view.current?.scrollIntoView({ block: "nearest", behavior });
+    }
+  }, [shown]);
 
   if (copy === undefined) {
     return null;
@@ -26,7 +38,7 @@ export function CopyView({ id, path, restore }: CopyProps) {
   }
 
   return (
-    <section className="wr-copy" aria-labelledby="copia-titulo">
+    <section ref={view} className="wr-copy" aria-labelledby="copia-titulo">
       <header className="wr-copy-head">
         <h3 id="copia-titulo">Cópia de rascunho</h3>
         <p className="meta">
@@ -43,7 +55,11 @@ export function CopyView({ id, path, restore }: CopyProps) {
           <Icon name="refresh" size={16} />
           Restaurar este texto
         </button>
-        <a className="button small quiet" href={path}>
+        <a
+          className="button small quiet"
+          href={path}
+          onClick={(event) => inPlace(event, close)}
+        >
           Fechar cópia
         </a>
       </div>
@@ -51,13 +67,13 @@ export function CopyView({ id, path, restore }: CopyProps) {
   );
 }
 
-function useRequestedCopy(id: string) {
+function useRequestedCopy(id: string, requested: string) {
   const [copy, setCopy] = useState<DraftCopy | null>();
 
   useEffect(() => {
-    const requested = new URLSearchParams(location.search).get("copia");
+    setCopy(undefined);
 
-    if (!requested || !signedIn()) {
+    if (!signedIn()) {
       return;
     }
 
@@ -65,7 +81,7 @@ function useRequestedCopy(id: string) {
       () => draftCopy(id, requested, location.pathname).catch(() => null),
       setCopy,
     );
-  }, [id]);
+  }, [id, requested]);
 
   return copy;
 }

@@ -1,3 +1,5 @@
+import type { MouseEvent } from "react";
+
 export function copyDate(at: string) {
   const date = new Date(at);
 
@@ -16,4 +18,15 @@ export function copyDate(at: string) {
 
 export function copyLink(path: string, copyId: string) {
   return `${path}?${new URLSearchParams({ copia: copyId })}`;
+}
+
+export function inPlace(event: MouseEvent<HTMLAnchorElement>, act: () => void) {
+  const modified = event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
+
+  if (event.button !== 0 || modified) {
+    return;
+  }
+
+  event.preventDefault();
+  act();
 }

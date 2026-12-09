@@ -12,9 +12,11 @@ interface DraftProps {
   id: string;
   title: string;
   path: string;
+  copy: string | null;
+  showCopy: (id: string | null) => void;
 }
 
-export function Draft({ id, title, path }: DraftProps) {
+export function Draft({ id, title, path, copy: requested, showCopy }: DraftProps) {
   const draft = useDraft(id, title);
   const [notice, show] = useState<Notice>();
   const state = draftState(draft);
@@ -48,14 +50,29 @@ export function Draft({ id, title, path }: DraftProps) {
       aria-labelledby="rascunho-titulo"
     >
       <header className="sheet-head">
-        <h2 id="rascunho-titulo">Seu rascunho</h2>
+        <h2 id="rascunho-titulo" tabIndex={-1}>
+          Seu rascunho
+        </h2>
         <p className="meta wr-draft-state" data-tone={stateTones[state]}>
           <span key={state}>{stateLabel(state, draft.at, offline)}</span>
           <span>{wordCount(draft.text)}</span>
         </p>
       </header>
-      <CopyView id={id} path={path} restore={restore} />
-      <ConflictNotice copy={copy} path={path} conflict={!!draft.conflict} />
+      {requested && (
+        <CopyView
+          id={id}
+          requested={requested}
+          path={path}
+          restore={restore}
+          close={() => showCopy(null)}
+        />
+      )}
+      <ConflictNotice
+        copy={copy}
+        path={path}
+        conflict={!!draft.conflict}
+        open={showCopy}
+      />
       <label className="wr-draft-field">
         <span className="visually-hidden">Texto da redação</span>
         <textarea

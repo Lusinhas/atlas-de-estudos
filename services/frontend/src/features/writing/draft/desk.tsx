@@ -1,4 +1,5 @@
 import { type ReactNode, useRef, useState } from "react";
+import { copyLink } from "~/features/writing/copy";
 import { swapView } from "~/ui/motion";
 import { Draft } from "./draft";
 
@@ -8,6 +9,7 @@ interface DeskProps {
   id: string;
   title: string;
   path: string;
+  copy?: string | null;
   children: ReactNode;
 }
 
@@ -16,8 +18,9 @@ const views: [View, string][] = [
   ["rascunho", "Rascunho"],
 ];
 
-export function Desk({ id, title, path, children }: DeskProps) {
-  const [view, setView] = useState<View>("proposta");
+export function Desk({ id, title, path, copy = null, children }: DeskProps) {
+  const [view, setView] = useState<View>(copy ? "rascunho" : "proposta");
+  const [shown, setShown] = useState(copy);
   const desk = useRef<HTMLDivElement>(null);
   const show = (next: View) => {
     if (desk.current && next !== view) {
@@ -53,7 +56,24 @@ export function Desk({ id, title, path, children }: DeskProps) {
         </h2>
         {children}
       </section>
-      <Draft id={id} title={title} path={path} />
+      <Draft
+        id={id}
+        title={title}
+        path={path}
+        copy={shown}
+        showCopy={(next) => showCopy(next, setShown)}
+      />
     </div>
   );
+}
+
+function showCopy(next: string | null, setShown: (id: string | null) => void) {
+  const address = next ? copyLink(location.pathname, next) : location.pathname;
+
+  history.replaceState(history.state, "", address);
+  setShown(next);
+
+  if (!next) {
+    document.getElementById("rascunho-titulo")?.focus({ preventScroll: true });
+  }
 }
