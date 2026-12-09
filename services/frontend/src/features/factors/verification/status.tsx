@@ -65,7 +65,7 @@ export function RecoveryUnavailable({ login }: { login: string }) {
       </section>
       <div className="identity-actions">
         <a className="button primary" href={login}>
-          Voltar para o login
+          Voltar para a entrada
         </a>
       </div>
     </div>

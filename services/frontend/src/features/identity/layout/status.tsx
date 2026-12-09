@@ -17,7 +17,7 @@ export function IdentityBack({ href }: { href: string }) {
     <nav className="identity-trail" aria-label="Retorno">
       <a className="identity-back" href={href}>
         <Icon name="back" size={16} />
-        {href === "/" ? "Voltar ao início" : "Voltar para o login"}
+        {href === "/" ? "Voltar ao início" : "Voltar para a entrada"}
       </a>
     </nav>
   );

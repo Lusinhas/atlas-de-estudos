@@ -82,7 +82,7 @@ export function Instructions({ login, required }: InstructionsProps) {
       )}
       <div className="identity-actions">
         <ButtonLink href={login} primary press>
-          Voltar para o login
+          Voltar para a entrada
         </ButtonLink>
       </div>
     </div>

@@ -7,7 +7,7 @@ export async function openRegistration(page: Page, origin: string) {
   await expect(page.getByRole("link", { name: /reenviar/i })).toHaveCount(0);
   const dialog = page.getByRole("dialog");
   await dialog.getByRole("link", { name: "Criar conta", exact: true }).click();
-  const back = dialog.getByRole("link", { name: "Voltar para o login" });
+  const back = dialog.getByRole("link", { name: "Voltar para a entrada" });
   await expect(back).toHaveClass(/\bidentity-back\b/);
   await back.click();
   await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
@@ -37,7 +37,7 @@ export async function expectGuide(page: Page) {
   await expect(guide.getByRole("listitem")).toHaveCount(3);
   const login = card
     .locator(".identity-actions")
-    .getByRole("link", { name: "Voltar para o login" });
+    .getByRole("link", { name: "Voltar para a entrada" });
   await expect(login).toHaveAttribute("href", "/?conta=entrar");
   await expect(login).toHaveClass(/\bprimary\b/);
   const verify = page.getByRole("button", { name: "Verificar e-mail" });

@@ -56,7 +56,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **enrollment/**
       - [index.ts](../../tests/suites/features/enrollment/index.ts) — Abre o cadastro pelo link **Criar conta** da janela de acesso, entra e confere a marca de sessão `data-session="student"` e os métodos vazios em **Segurança**, o bloqueio de contas pendentes e a privacidade do endereço no navegador.
       - **confirmation/**
-        - [resend.spec.ts](../../tests/suites/features/enrollment/confirmation/resend.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o retorno ao login, os passos de **Como confirmar** e **Voltar para o login** como único retorno na verificação aberta sem o link, o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
+        - [resend.spec.ts](../../tests/suites/features/enrollment/confirmation/resend.spec.ts) — Cadastra e confirma uma conta pela caixa local, testa o retorno à entrada, os passos de **Como confirmar** e **Voltar para a entrada** como único retorno na verificação aberta sem o link, o reenvio contextual e abre o link na mesma aba sem expor e-mail ou código.
         - [steps.ts](../../tests/suites/features/enrollment/confirmation/steps.ts) — Abre o cadastro e volta ao login, reenvia a confirmação e lê o novo link na caixa local, confere o guia **Como confirmar** e marca a entrada animada da etapa.
       - **open/**
         - [admin.spec.ts](../../tests/suites/features/enrollment/open/admin.spec.ts) — Confere que o cadastro aberto pela administração permite entrar sem confirmar o e-mail.
@@ -252,7 +252,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [erasure.ts](../../tests/suites/features/profile/notebook/erasure.ts) — Identifica o pedido de exclusão do caderno da conta.
         - [owner.spec.ts](../../tests/suites/features/profile/notebook/owner.spec.ts) — Confere que outra conta na sessão recarrega a página em vez de apagar o caderno.
     - **recovery/**
-      - [availability.spec.ts](../../tests/suites/features/recovery/availability.spec.ts) — Verifica que, sem remetente, o login omite a recuperação, links diretos mostram indisponibilidade com **Voltar para o login** como único retorno, e o Worker não cria tokens.
+      - [availability.spec.ts](../../tests/suites/features/recovery/availability.spec.ts) — Verifica que, sem remetente, o login omite a recuperação, links diretos mostram indisponibilidade com **Voltar para a entrada** como único retorno, e o Worker não cria tokens.
       - [email.spec.ts](../../tests/suites/features/recovery/email.spec.ts) — Retorna ao login após solicitar recuperação, redefine a senha por e-mail e confere em **Segurança** a verificação em duas etapas **Desativada** e o cookie persistente por HTTPS.
       - [factors.spec.ts](../../tests/suites/features/recovery/factors.spec.ts) — Redefine a senha com TOTP e passkey reais e confere a preservação da senha, da sessão e do link quando falta a comprovação.
       - [index.ts](../../tests/suites/features/recovery/index.ts) — Abre o link entregue por e-mail, lê os métodos exigidos e verifica no D1 o estado da conta após cada tentativa. Também fecha o aviso pelo teclado e confere a página **Segurança** sem fatores depois da troca de senha.

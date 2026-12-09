@@ -64,7 +64,7 @@ async function expectUnavailable(card: Locator) {
   await expect(card.locator("a.identity-back")).toHaveCount(0);
   const login = card
     .locator(".identity-actions")
-    .getByRole("link", { name: "Voltar para o login" });
+    .getByRole("link", { name: "Voltar para a entrada" });
   await expect(login).toHaveClass(/\bprimary\b/);
 
   return login;

@@ -21,7 +21,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
     const back = page
       .getByRole("dialog", { name: "Recuperar senha" })
-      .getByRole("link", { name: "Voltar para o login" });
+      .getByRole("link", { name: "Voltar para a entrada" });
     await expect(back).toHaveClass(/\bidentity-back\b/);
     await expect(back).toHaveAttribute("href", "/?acesso=entrar");
     const link = await requestLink(page, site, email);

@@ -33,7 +33,7 @@ test("a entrada abre numa janela sobre a página e troca de etapa sem sair dela"
   const enrollment = accessDialog(page, "Criar conta de estudante");
   await expect(enrollment).toBeVisible();
   await expect(page).toHaveURL(`${site.origin}/aulas?acesso=cadastro`);
-  await enrollment.getByRole("link", { name: "Voltar para o login" }).click();
+  await enrollment.getByRole("link", { name: "Voltar para a entrada" }).click();
   await expect(dialog).toBeVisible();
 
   await page.keyboard.press("Escape");

@@ -27,7 +27,7 @@ test("o ambiente libera o acervo aos visitantes e preserva o controle de acesso 
     await page.goto(`${origin}/?conta=recuperar`);
     const back = page
       .getByRole("dialog", { name: "Recuperar senha" })
-      .getByRole("link", { name: "Voltar para o login" });
+      .getByRole("link", { name: "Voltar para a entrada" });
     await expect(back).toHaveCount(1);
     await back.click();
     await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
