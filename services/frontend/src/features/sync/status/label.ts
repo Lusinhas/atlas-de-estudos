@@ -37,7 +37,7 @@ export function describe(status: Status): Shown {
   }
 
   if (status.live) {
-    return { icon: "success", label: "Sincronizado em tempo real", attention: false };
+    return { icon: "success", label: "Sincronizado em tempo real.", attention: false };
   }
 
   if (status.slow) {
@@ -52,7 +52,7 @@ function settled({ phase, lastSyncAt }: Status): Shown {
     return connecting;
   }
 
-  const label = `Sincronizado com sua conta${time(lastSyncAt)}`;
+  const label = `Sincronizado com sua conta${time(lastSyncAt)}.`;
 
   return { icon: "success", label, attention: false };
 }

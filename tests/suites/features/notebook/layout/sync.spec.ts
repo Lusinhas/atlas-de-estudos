@@ -33,7 +33,7 @@ test("a sincronização mostra o estado e apaga o caderno depois da confirmaçã
 
   await page.goto(`${site.origin}/caderno/sincronizacao`);
   const state = page.locator("#estado");
-  await expect(state).toContainText("Sincronizado em tempo real");
+  await expect(state).toContainText("Sincronizado em tempo real.");
 
   await page.getByRole("button", { name: "Apagar meu caderno" }).click();
   const dialog = page.getByRole("alertdialog", { name: "Apagar todo o caderno?" });
@@ -56,7 +56,7 @@ test("sem conexão a sincronização avisa uma vez e só oferece a troca com red
   await page.goto(`${site.origin}/caderno/sincronizacao`);
   const state = page.locator("#estado");
   const button = state.getByRole("button", { name: "Sincronizar agora" });
-  await expect(state).toContainText("Sincronizado em tempo real");
+  await expect(state).toContainText("Sincronizado em tempo real.");
 
   await context.setOffline(true);
   await page.evaluate(() => window.dispatchEvent(new Event("offline")));

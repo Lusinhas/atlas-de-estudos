@@ -70,7 +70,7 @@ test("a aba com a conta anterior recarrega sem levar registros à conta que entr
     await admit(context, site, ana.token);
     await stale.goto(`${site.origin}/caderno`);
     await expect(stale.locator("[data-sync-status]")).toHaveText(
-      "Sincronizado em tempo real",
+      "Sincronizado em tempo real.",
     );
 
     await context.setOffline(true);
@@ -83,7 +83,7 @@ test("a aba com a conta anterior recarrega sem levar registros à conta que entr
 
     await expect(stale.locator("html")).toHaveAttribute("data-student", bia.id);
     await expect(stale.locator("[data-sync-status]")).toHaveText(
-      "Sincronizado em tempo real",
+      "Sincronizado em tempo real.",
     );
     await expect(stale.getByText("Escrita na conta da Ana.")).toHaveCount(0);
     expect(sockets[0]).toContain(`student=${ana.id}`);

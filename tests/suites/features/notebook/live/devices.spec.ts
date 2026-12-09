@@ -10,7 +10,7 @@ async function device(context: BrowserContext, site: Site, token: string) {
   const page = await context.newPage();
   await page.goto(`${site.origin}/caderno`);
   await expect(page.locator("[data-sync-status]")).toHaveText(
-    "Sincronizado em tempo real",
+    "Sincronizado em tempo real.",
   );
 
   return page;

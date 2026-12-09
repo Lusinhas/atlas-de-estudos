@@ -27,7 +27,7 @@ afterEach(() => {
 test("o estado só pede atenção sem conexão, com o caderno cheio ou na troca demorada", () => {
   expect(describe({ phase: "synced", live: true })).toEqual({
     icon: "success",
-    label: "Sincronizado em tempo real",
+    label: "Sincronizado em tempo real.",
     attention: false,
   });
   expect(describe({ phase: "offline", live: true })).toMatchObject({
@@ -52,7 +52,7 @@ test("o estado só pede atenção sem conexão, com o caderno cheio ou na troca 
   expect(
     describe({ phase: "synced", live: false, lastSyncAt: "2026-07-01T13:05:00Z" })
       .label,
-  ).toMatch(/^Sincronizado com sua conta às \d\d:\d\d$/);
+  ).toMatch(/^Sincronizado com sua conta às \d\d:\d\d\.$/);
 });
 
 test("o aviso do servidor sobre o cursor vencido aparece no estado", () => {
@@ -74,7 +74,7 @@ test("o menu da conta recebe o mesmo texto do estado de cada mudança", () => {
 
   expect(notes).toEqual([
     { tone: "attention", label: "Sem conexão. As mudanças serão enviadas depois." },
-    { tone: "calm", label: "Sincronizado em tempo real" },
+    { tone: "calm", label: "Sincronizado em tempo real." },
   ]);
   expect(notes.at(-1)?.label).toBe(describe(readStatus()).label);
 });
