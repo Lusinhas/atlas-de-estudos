@@ -1,6 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
 import { notebookSite, seed } from "~/features/notebook/account/site";
-import { activity, lesson, title } from "~/features/notebook/seeds/records";
+import { activity, lesson, mistake, title } from "~/features/notebook/seeds/records";
 import { freshPage, pushed } from "~/features/notebook/seeds/sync";
 import { admit, student } from "~/platform/accounts";
 
@@ -57,6 +57,33 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
   }
 });
 
+test("Para hoje desdobra ao chegar sem empurrar as seções num só quadro", async ({
+  page,
+  context,
+}) => {
+  const site = await notebookSite();
+
+  try {
+    const { token } = await student(site);
+    await admit(context, site, token);
+    await page.goto(`${site.origin}/caderno`);
+    await seed(page, mistake);
+    await page.addInitScript(watchToday);
+
+    await page.goto(site.origin);
+    const today = page.getByRole("region", { name: "Para hoje" });
+    await expect(today.getByRole("link")).toContainText("Erros para revisar");
+
+    const box = await today.evaluate((node) => node.getBoundingClientRect().height);
+    const shift = await page.evaluate(() => (window as Watched).shift);
+
+    expect(shift).toBeDefined();
+    expect(shift).toBeLessThan(box / 4);
+  } finally {
+    await site.close();
+  }
+});
+
 test("a aula concluída também no treino ocupa uma linha do caderno", async ({
   page,
   context,
@@ -102,4 +129,27 @@ function columns(page: Page, selector = ".home-tile") {
     .evaluateAll((tiles) => [
       ...new Set(tiles.map((tile) => Math.round(tile.getBoundingClientRect().left))),
     ]);
+}
+
+type Watched = Window & { shift?: number };
+
+function watchToday() {
+  let before = 0;
+
+  const top = () => {
+    const paths = document.querySelector("section.paths");
+
+    return paths ? paths.getBoundingClientRect().top + scrollY : 0;
+  };
+
+  const observer = new MutationObserver(() => {
+    if (document.querySelector("section.today")) {
+      (window as Watched).shift = top() - before;
+      observer.disconnect();
+    } else {
+      before = top();
+    }
+  });
+
+  observer.observe(document, { childList: true, subtree: true });
 }
