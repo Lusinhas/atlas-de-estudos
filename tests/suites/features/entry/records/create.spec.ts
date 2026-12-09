@@ -64,9 +64,31 @@ test("o cadastro desenrola em altura e a lista abaixo desce e sobe sem salto", a
   expectGlide(await positions(page));
 });
 
+test("o cadastro recolhido não soma espaço acima da lista", async ({ page, site }) => {
+  await enterTeam(page, site);
+  await page.goto(`${site.origin}/admin/instituicoes`);
+  const list = page.locator(".editor-catalog > .settings-section");
+  const closed = await listTop(list);
+
+  await page.getByRole("link", { name: "Criar registro", exact: true }).click();
+  await expect(page.getByRole("region", { name: "Nova instituição" })).toBeVisible();
+  await page.locator(".editor-fold").evaluate((fold: HTMLElement) => {
+    fold.style.transition = "none";
+    fold.dataset.closing = "";
+  });
+
+  expect(await listTop(list)).toBe(closed);
+});
+
+function listTop(list: ReturnType<Page["locator"]>) {
+  return list.evaluate((node) =>
+    Math.round(node.getBoundingClientRect().top + scrollY),
+  );
+}
+
 async function track(page: Page) {
   await page.evaluate(() => {
-    const list = document.querySelector(".editor-main > .settings-section");
+    const list = document.querySelector(".editor-catalog > .settings-section");
     const seen: number[] = [];
     const start = performance.now();
     const tick = () => {

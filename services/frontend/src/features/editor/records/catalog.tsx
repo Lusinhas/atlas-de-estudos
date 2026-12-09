@@ -26,7 +26,7 @@ export function Catalog({
     `${path}?${new URLSearchParams({ busca: term, pagina: String(page) })}`;
 
   return (
-    <>
+    <div className="editor-catalog">
       {children}
       <ContentSection
         title={plural[state.section] ?? "Registros do acervo"}
@@ -56,7 +56,7 @@ export function Catalog({
           link={link}
         />
       </ContentSection>
-    </>
+    </div>
   );
 }
 

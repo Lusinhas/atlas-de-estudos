@@ -56,10 +56,14 @@
   max-width: 100%;
 }
 
+.editor-catalog {
+  display: grid;
+  min-width: 0;
+}
+
 .editor-fold {
   display: grid;
   grid-template-rows: 1fr;
-  margin-block-end: calc(-1 * var(--gap-box));
   transition:
     grid-template-rows var(--duration-slow) var(--ease-snap),
     opacity var(--duration-base) var(--ease-out);
