@@ -36,7 +36,7 @@ export function Hints({ items }: { items: string[] }) {
         <footer className="pr-foot">
           <button
             type="button"
-            className="button small"
+            className="button"
             onClick={() => reveal((count) => Math.min(count + 1, items.length))}
           >
             <Icon name="plus" size={16} />

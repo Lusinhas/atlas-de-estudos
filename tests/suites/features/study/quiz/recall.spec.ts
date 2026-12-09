@@ -19,7 +19,7 @@ test("a pergunta rápida corrige no aparelho e explica sem tocar na verificaçã
   await expect(feedback).toBeFocused();
   await expect(feedback).toContainText("Resposta incorreta");
   await expect(feedback).toContainText("Você marcou B.");
-  await expect(feedback).toContainText("Gabarito A");
+  await expect(feedback).not.toContainText("Gabarito");
   await expect(feedback).toContainText("3 cm representam 1.500 cm");
   await expect(question).toContainText("Incorreta");
   await expect(question.locator('label[data-grade="true"]')).toContainText("15 m");

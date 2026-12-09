@@ -54,6 +54,8 @@ test("a correção marca a escolha errada, o gabarito e a explicação na própr
   );
   expect(html).toContain("Você marcou B.");
   expect(html).toContain("Multiplique.");
+  expect(html.match(/Gabarito/g)).toHaveLength(1);
+  expect(html).toContain('<legend class="question-legend">Escolha uma alternativa');
 });
 
 test("uma tentativa sem sucesso não revela o gabarito das outras alternativas", () => {

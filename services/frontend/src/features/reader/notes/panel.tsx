@@ -104,7 +104,7 @@ function Visitor() {
         </p>
       </div>
       <footer className="st-notes-foot">
-        <SignIn label="Entre para anotar" />
+        <SignIn label="Entrar para anotar" />
       </footer>
     </>
   );

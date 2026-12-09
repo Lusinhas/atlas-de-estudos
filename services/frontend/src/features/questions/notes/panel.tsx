@@ -82,7 +82,7 @@ function Invite({ href }: { href: string }) {
   return (
     <div className="pr-block-body pr-visitor">
       <p className="pr-invite">Guarde suas anotações desta questão no seu caderno.</p>
-      <SignIn path={href} label="Entre para anotar" />
+      <SignIn path={href} label="Entrar para anotar" />
     </div>
   );
 }

@@ -18,7 +18,7 @@ test("o visitante estuda sem gravar e encontra como entrar em cada página", asy
   await expect(finish.getByRole("button", { name: /^Conclu/ })).toHaveCount(0);
   await page.getByRole("button", { name: /^Anotações/ }).click();
   const notes = page.getByRole("dialog", { name: "Minhas anotações" });
-  await expect(notes.getByRole("link", { name: "Entre para anotar" })).toHaveAttribute(
+  await expect(notes.getByRole("link", { name: "Entrar para anotar" })).toHaveAttribute(
     "href",
     back(routes.leitura),
   );

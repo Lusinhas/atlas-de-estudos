@@ -62,11 +62,6 @@ export function QuestionResponse({
           {answer ? `Você marcou ${answer.toUpperCase()}.` : "Questão sem resposta."}
         </p>
       </div>
-      {result.answer && (
-        <span className="question-response-key">
-          Gabarito <b>{result.answer.toUpperCase()}</b>
-        </span>
-      )}
       {steps && (
         <div className="question-response-why">
           <RichText value={steps} />

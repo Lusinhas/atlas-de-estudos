@@ -57,6 +57,12 @@
   border-top: 0;
 }
 
+@media (max-width: 720px) {
+  .pr-hints > .pr-foot > .button {
+    width: 100%;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .pr-hints li {
     animation: atlas-rise var(--duration-base) var(--ease-out) both;

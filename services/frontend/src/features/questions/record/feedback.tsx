@@ -30,7 +30,7 @@ export function Feedback({ question: q, numeric, result, unavailable }: Feedback
       {result && (
         <div className="pr-answer-reveal">
           <div>
-            <Verdict q={q} result={result} keyed={numeric || !!q.choices?.length} />
+            <Verdict q={q} result={result} numeric={numeric} />
           </div>
         </div>
       )}
@@ -41,14 +41,16 @@ export function Feedback({ question: q, numeric, result, unavailable }: Feedback
 function Verdict({
   q,
   result,
-  keyed,
+  numeric,
 }: {
   q: Question;
   result: Result;
-  keyed: boolean;
+  numeric: boolean;
 }) {
   const grade = String(result.correct) as keyof typeof tones;
-  const key = answerKey(q);
+  const marked = !numeric && !!q.choices?.length;
+  const keyed = numeric || marked;
+  const key = marked ? undefined : answerKey(q);
 
   return (
     <div className={`pr-response ${tones[grade]}`} data-grade={grade}>

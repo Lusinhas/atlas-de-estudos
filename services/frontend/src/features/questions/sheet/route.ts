@@ -38,7 +38,13 @@ export function listLink(id: string, scope: string, page = 1) {
     list.delete("pagina");
   }
 
-  return `/questoes/${id}?${new URLSearchParams({ lista: list.toString() })}`;
+  const query = list.toString();
+
+  if (!query) {
+    return `/questoes/${id}`;
+  }
+
+  return `/questoes/${id}?${new URLSearchParams({ lista: query })}`;
 }
 
 function implied(url: URL): Sequence | undefined {
@@ -56,14 +62,15 @@ function listRoute(q: Question, order: Sequence, title: string): Route {
   const query = order.scope ? `?${order.scope}` : "";
   const back = `/questoes${query}#${rowAnchor(q.id)}`;
   const link = (item?: Neighbor) => item && listLink(item.id, order.scope, item.page);
+  const filtered = !!order.scope;
 
   return {
     trail: [{ label: "Banco de questões", href: back }, { label: title }],
-    back: { href: back, label: "Voltar à lista" },
+    back: { href: back, label: filtered ? "Voltar à lista" : "Voltar ao banco" },
     previous: link(order.previous),
     next: link(order.next),
     nextLabel: "Próxima questão",
-    position: place(order, "na lista"),
+    position: place(order, filtered ? "na lista" : "no banco"),
     place: spot(order),
   };
 }

@@ -12,6 +12,8 @@
 }
 
 .pr-answer-hint {
+  flex: 1 1 0;
+  min-width: 6rem;
   color: var(--text-faint);
   font: var(--size-small) / 1.4 var(--font-ui);
 }
@@ -30,7 +32,7 @@
   cursor: pointer;
 }
 
-.pr-answer-actions > .pr-review {
+.pr-answer-actions > :is(.pr-review, .pr-visitor) {
   margin-inline-start: auto;
 }
 

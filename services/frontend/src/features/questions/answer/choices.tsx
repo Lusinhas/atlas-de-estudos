@@ -22,7 +22,7 @@ export function Alternatives(props: AlternativesProps) {
   const marking = { keys, chosen: incorrect, correct: incorrect ? false : undefined };
 
   return (
-    <OptionSet legend="Escolha uma alternativa">
+    <OptionSet>
       {choices.map((choice) => (
         <Option
           key={choice.letter}
@@ -62,7 +62,7 @@ export function SumChoices({ question, selected, change }: SumProps) {
 
   return (
     <div className="pr-sum">
-      <OptionSet legend="Selecione as proposições corretas">
+      <OptionSet legend="Escolha as proposições corretas">
         {propositions(question).map((item) => (
           <Option
             key={item.label}
