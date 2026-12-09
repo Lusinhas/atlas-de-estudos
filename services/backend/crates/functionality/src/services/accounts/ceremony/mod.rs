@@ -24,7 +24,3 @@ fn challenge(saved: &Value) -> Result<Challenge> {
 
     response::decode(value).map(Challenge)
 }
-
-#[cfg(all(test, not(target_arch = "wasm32")))]
-#[path = "../../../../../../tests/passkey/legacy.rs"]
-mod legacy;

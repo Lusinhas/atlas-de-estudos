@@ -97,3 +97,38 @@ fn rejected() -> Failure {
         "Use pelo menos 15 caracteres e evite senhas comuns, sequências, repetições e o identificador da conta.",
     )
 }
+
+#[cfg(test)]
+mod tests {
+    use crate::services::accounts::password::Replacement;
+
+    #[test]
+    fn new_password_policy_rejects_predictable_values_and_accepts_unicode() {
+        let check = |password| {
+            Replacement::validate(password, "pessoa-do-estudo@example.invalid")
+        };
+        for weak in [
+            "curta demais",
+            "     senha curta      ",
+            "PESSOA-DO-ESTUDO@EXAMPLE.INVALID",
+            "pessoa-do-estudo",
+            "Minha Senha123456!!",
+            "ｐａｓｓｗｏｒｄ123456789!",
+            "1234567890123456!",
+            "qwertyuiopasdfghjkl",
+            "13924azB13924azB",
+            "🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒🔒",
+        ] {
+            assert!(
+                matches!(check(weak), Err(failure) if failure.1 == "PASSWORD_POLICY")
+            );
+        }
+
+        assert!(check("uma avó lê histórias ao pôr do sol").is_ok());
+        assert!(check("marfim pão sal").is_err());
+        let longest = format!("{} janela azul", "é".repeat(250));
+        assert_eq!(longest.len(), 512);
+        assert!(check(&longest).is_ok());
+        assert!(check(&format!("{longest}!")).is_err());
+    }
+}

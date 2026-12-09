@@ -45,3 +45,61 @@ pub(crate) async fn current_window(db: &Db) -> Result<i64> {
 pub(crate) fn limited() -> Failure {
     Failure(429, "RATE_LIMIT", "Aguarde antes de tentar novamente.")
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use super::{BUMP, COUNTS, PAIR, PURGE, WINDOW, actor_key, blocked};
+
+    #[test]
+    fn login_window_retains_the_active_budget_and_purges_only_expired_counters() {
+        let db = crate::queries::fixture::database();
+        db.execute_batch("CREATE TABLE fixture_note(value TEXT); INSERT INTO fixture_note VALUES ('preserve');
+            INSERT INTO admin_users(id,username,created_at) VALUES ('editor','synthetic','2026-01-01');")
+            .unwrap();
+
+        let window: i64 = db.query_row(WINDOW, [], |row| row.get(0)).unwrap();
+        let key = actor_key(window, "ip", "192.0.2.1");
+        assert_ne!(key, actor_key(window + 1, "ip", "192.0.2.1"));
+        assert_ne!(key, actor_key(window, "user", "192.0.2.1"));
+
+        db.execute(
+            "INSERT INTO admin_login_limits VALUES ('other',?1,10),('expired',?2,7)",
+            [window, window - 1],
+        )
+        .unwrap();
+
+        for count in 1..=PAIR {
+            db.execute(BUMP, rusqlite::params![key, window]).unwrap();
+
+            let keys = serde_json::json!([key, "expired"]).to_string();
+            let actual: i64 = db
+                .query_row(COUNTS, rusqlite::params![keys, window], |row| row.get(1))
+                .unwrap();
+
+            assert_eq!(actual as u64, count);
+            assert_eq!(blocked(actual as u64, PAIR), count == PAIR);
+        }
+
+        assert_eq!(db.execute(PURGE, []).unwrap(), 1);
+        let rows: u32 = db
+            .query_row(
+                "SELECT count(*) FROM admin_login_limits WHERE window_start=?",
+                [window],
+                |row| row.get(0),
+            )
+            .unwrap();
+        assert_eq!(rows, 2);
+        assert_eq!(
+            db.query_row("SELECT value FROM fixture_note", [], |row| row
+                .get::<_, String>(0))
+                .unwrap(),
+            "preserve"
+        );
+        assert_eq!(
+            db.query_row("SELECT username FROM admin_users", [], |row| row
+                .get::<_, String>(0))
+                .unwrap(),
+            "synthetic",
+        );
+    }
+}

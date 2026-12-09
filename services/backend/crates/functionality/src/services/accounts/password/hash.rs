@@ -47,3 +47,21 @@ pub fn verify(password: &str, hash: &str) -> bool {
             .is_ok()
     })
 }
+
+#[cfg(test)]
+mod tests {
+    use super::{Replacement, verify};
+
+    #[test]
+    fn passwords_use_salted_argon_and_verify_the_existing_account() {
+        let replacement =
+            || Replacement::validate("a secure test password", "editor").unwrap();
+        let first = replacement().encode().unwrap();
+        let second = replacement().encode().unwrap();
+
+        assert_ne!(first, second);
+        assert!(first.starts_with("$argon2id$"));
+        assert!(verify("a secure test password", &first));
+        assert!(!verify("an incorrect password", &first));
+    }
+}
