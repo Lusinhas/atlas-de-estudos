@@ -66,9 +66,8 @@ mod tests {
 
     use super::changes;
     use crate::models::notebook::QUOTA_BYTES;
-    use crate::queries::notebook::records::harness::{
-        database, note, read, save, usage,
-    };
+    use crate::queries::fixture::read;
+    use crate::queries::notebook::records::harness::{database, note, save, usage};
 
     #[test]
     fn saving_assigns_versions_and_a_growing_cursor() {

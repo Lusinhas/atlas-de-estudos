@@ -7,7 +7,8 @@ use worker::{Env, send};
 
 use crate::{
     models::library::Visibility,
-    queries::library::{catalog, shelves},
+    queries::catalog::summary as catalog,
+    queries::library::shelves,
     services::library::{
         discovery::{Highlights, labelled, named, now},
         sections::redact,

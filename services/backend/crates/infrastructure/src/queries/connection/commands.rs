@@ -30,7 +30,7 @@ impl Db {
         let count = self.sql(&format!("SELECT count(*) AS total {source}"), filters)?;
         let items = self.sql(select, &[filters, paging].concat())?;
         let [counts, items] =
-            super::database::read_batch(&self.0, vec![count, items]).await?;
+            super::store::read_batch(&self.0, vec![count, items]).await?;
         let total = counts
             .first()
             .and_then(|row| row["total"].as_u64())

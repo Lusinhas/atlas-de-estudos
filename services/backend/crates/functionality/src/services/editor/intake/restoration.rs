@@ -2,10 +2,8 @@ use serde_json::{Value, json};
 use std::collections::BTreeMap;
 use worker::{D1PreparedStatement, Env};
 
-use super::{Ledger, normalize};
+use super::{Ledger, normalize::clock};
 use crate::models::editor::archive::Table;
-use crate::queries::editor::archive::{children::children, restore::upsert};
-use crate::services::editor::media::stage;
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::{Failure, Result};
 
@@ -25,11 +23,7 @@ impl<'a> Restoration<'a> {
         db: &'a Db,
         files: BTreeMap<String, Vec<u8>>,
     ) -> Result<Self> {
-        let clock = "SELECT strftime('%Y-%m-%dT%H:%M:%fZ','now') AS time";
-        let now = db.one(clock, &[]).await?.unwrap()["time"]
-            .as_str()
-            .unwrap()
-            .to_owned();
+        let now = clock(db).await?;
 
         Ok(Self {
             env,
@@ -73,31 +67,7 @@ impl<'a> Restoration<'a> {
         Ok((self.counts, created))
     }
 
-    async fn row(&mut self, t: Table, source: &Value) -> Result<()> {
-        let mut row = normalize(t, source, &self.now)?;
-
-        self.adopt(t, source, &mut row).await?;
-        self.ledger.observe(t, &row)?;
-
-        if t.name == "assets" {
-            let bytes =
-                self.take(source["path"].as_str().ok_or_else(Failure::input)?)?;
-            let staged = stage(self.env, self.db, t, &row, bytes).await?;
-
-            self.writes.extend(staged);
-        } else {
-            self.writes.extend(upsert(self.db, t, &row, None)?);
-        }
-
-        if t.name == "questions" {
-            let children = children(self.db, &row, source, &self.now)?;
-            self.writes.extend(children);
-        }
-
-        Ok(())
-    }
-
-    fn take(&mut self, path: &str) -> Result<Vec<u8>> {
+    pub(super) fn take(&mut self, path: &str) -> Result<Vec<u8>> {
         self.files
             .remove(path.trim_start_matches("./"))
             .ok_or_else(Failure::input)

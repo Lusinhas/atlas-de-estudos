@@ -45,8 +45,9 @@ mod tests {
     use rusqlite::params;
 
     use super::{PURGE, SETTLE, WIPE};
+    use crate::queries::fixture::read;
     use crate::queries::notebook::records::{
-        harness::{DAY, database, note, purged, read, save, usage},
+        harness::{DAY, database, note, purged, save, usage},
         statements::{ENSURE, changes},
     };
     use crate::services::notebook::sync::pull::current;

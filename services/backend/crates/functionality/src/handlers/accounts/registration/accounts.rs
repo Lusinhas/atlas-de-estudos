@@ -6,6 +6,9 @@ use axum::response::Response;
 use serde_json::json;
 use worker::{Context, Env};
 
+use crate::queries::accounts::enrollment::register::{
+    Registration, register as register_account,
+};
 use crate::services::accounts::policy::{
     effective_settings, email, email_verification_override, limit,
     registration_override,
@@ -54,23 +57,15 @@ pub(crate) async fn register(
     let password =
         password::Replacement::read(&data, "password", &address)?.encode()?;
     let id = random(16);
-    let created = db
-        .one(
-            "INSERT INTO student_users(id,email,password_hash,role)
-        SELECT ?1,?2,?3,'student' FROM student_settings
-         WHERE id=1 AND coalesce(?5,registration_open)=1
-           AND (coalesce(?6,email_verification_required)=0 OR ?4=1)
-         ON CONFLICT(email) DO NOTHING RETURNING id",
-            &[
-                json!(id),
-                json!(address),
-                json!(password),
-                json!(ready),
-                json!(registration),
-                json!(verification),
-            ],
-        )
-        .await?;
+    let entry = Registration {
+        id: &id,
+        address: &address,
+        password: &password,
+        ready,
+        registration,
+        verification,
+    };
+    let created = register_account(&db, &entry).await?;
 
     if created.is_none() && !ready {
         delivery::readiness(&env, &effective_settings(&db, &env).await?)?;

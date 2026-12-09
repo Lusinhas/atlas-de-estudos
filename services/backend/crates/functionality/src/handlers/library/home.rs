@@ -9,7 +9,7 @@ use worker::{Env, send};
 
 use crate::{
     models::library::Visibility,
-    queries::library::catalog,
+    queries::catalog::summary as catalog,
     services::library::{health as probes, sections::redact},
 };
 use atlas_infrastructure::queries::Store;

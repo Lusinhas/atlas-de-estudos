@@ -6,7 +6,7 @@ use axum::{
 use serde_json::json;
 use worker::Env;
 
-use crate::queries::accounts::student::credentials::account;
+use crate::queries::accounts::student::credentials::{account, end};
 use crate::{
     queries::accounts::factors,
     services::accounts::{access::origin, password, policy, session},
@@ -61,12 +61,7 @@ pub(crate) async fn login(State(env): State<Env>, req: Request) -> Result<Respon
 pub(crate) async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
     origin::require(&req, &env)?;
     if let Some(token) = session::token(&req) {
-        let ended = Db::open(&env)?
-            .one(
-                "DELETE FROM student_sessions WHERE token_hash=? RETURNING student_id",
-                &[json!(token)],
-            )
-            .await?;
+        let ended = end(&Db::open(&env)?, &token).await?;
 
         if let Some(student) = ended.as_ref().and_then(|row| row["student_id"].as_str())
         {

@@ -2,8 +2,8 @@ use axum::{
     extract::{Request, State},
     response::Response,
 };
-use serde_json::json;
 
+use crate::queries::accounts::student::profile::rename;
 use crate::services::accounts::{access::origin, session};
 use atlas_infrastructure::queries::Db;
 use atlas_interface::{
@@ -23,27 +23,7 @@ pub(crate) async fn update(
     let data = json_body(Request::new(body), 1024).await?;
     let name = crate::services::accounts::policy::username::read(&data)?;
 
-    let query = format!(
-        "UPDATE student_users SET username=?3
-         WHERE id=(SELECT u.id {} AND s.level='full')
-           AND NOT EXISTS (
-               SELECT 1 FROM student_users other
-               WHERE other.username=?3 AND other.id<>student_users.id
-           )
-         RETURNING username",
-        session::ACTIVE
-    );
-    if let Some(row) = db
-        .one(
-            &query,
-            &[
-                json!(owner.token_hash),
-                json!(owner.email_override),
-                json!(name),
-            ],
-        )
-        .await?
-    {
+    if let Some(row) = rename(&db, &owner, name).await? {
         return Ok(reply(200, row));
     }
 

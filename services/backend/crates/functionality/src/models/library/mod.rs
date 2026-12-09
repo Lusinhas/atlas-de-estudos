@@ -1,4 +1,5 @@
 pub mod conditions;
+pub(crate) mod range;
 mod section;
 mod visibility;
 

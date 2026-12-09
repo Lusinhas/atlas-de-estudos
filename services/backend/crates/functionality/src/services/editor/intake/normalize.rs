@@ -1,6 +1,6 @@
 use crate::models::editor::archive::Table;
 use crate::services::editor::fields::camel;
-use atlas_infrastructure::services::crypto::hash;
+use atlas_infrastructure::{queries::Db, services::crypto::hash};
 use atlas_interface::models::{Failure, Result};
 use serde_json::{Value, json};
 
@@ -41,6 +41,14 @@ pub(crate) fn normalize(t: Table, value: &Value, date: &str) -> Result<Value> {
     }
 
     Ok(row)
+}
+
+pub(super) async fn clock(db: &Db) -> Result<String> {
+    let row = db
+        .one("SELECT strftime('%Y-%m-%dT%H:%M:%fZ','now') AS time", &[])
+        .await?;
+
+    Ok(row.unwrap()["time"].as_str().unwrap().to_owned())
 }
 
 #[cfg(all(test, not(target_arch = "wasm32")))]

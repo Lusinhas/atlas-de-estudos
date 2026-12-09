@@ -2,7 +2,7 @@ use axum::extract::{Request, State};
 use axum::response::Response;
 use worker::Env;
 
-use crate::queries::accounts::account::credentials::account;
+use crate::queries::accounts::account::{credentials::account, session::owner};
 use crate::services::accounts::limits::Limiter;
 use crate::services::accounts::policy;
 use crate::services::accounts::session::admin;
@@ -56,13 +56,7 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
 
     let (parts, body) = req.into_parts();
     let data = json_body(Request::new(body), 4096).await?;
-    let user = db
-        .one(
-            "SELECT id,username,password_hash FROM admin_users WHERE id=?",
-            std::slice::from_ref(&identity.id),
-        )
-        .await?
-        .ok_or_else(Failure::denied)?;
+    let user = owner(&db, &identity.id).await?;
     let current = field(&data, "currentPassword", credentials::MAX_BYTES)?;
 
     if !credentials::verify(current, user["password_hash"].as_str().unwrap_or("")) {

@@ -1,10 +1,10 @@
-use rusqlite::{Connection, Result, Row, params};
+use rusqlite::{Connection, Result, params};
 use serde_json::{Value, json};
 
 use super::cleanup::MARK;
 use super::statements::{ADVANCE, ENSURE, ROOM, SAVE, written};
 use crate::models::notebook::{Change, QUOTA_BYTES, QUOTA_RECORDS, QUOTA_ROWS};
-use crate::queries::fixture;
+use crate::queries::fixture::{self, read};
 use crate::services::notebook::records::locker::tests::locker;
 use crate::services::notebook::sync::push::sealed;
 
@@ -54,37 +54,6 @@ pub(crate) fn save(
     tx.commit()?;
 
     Ok(rows)
-}
-
-pub(crate) fn read(
-    db: &Connection,
-    sql: &str,
-    args: impl rusqlite::Params,
-) -> Result<Vec<Value>> {
-    let mut statement = db.prepare(sql)?;
-    let names: Vec<String> = statement.column_names().map(str::to_owned).collect();
-
-    statement
-        .query_map(args, |row| object(row, &names))?
-        .collect()
-}
-
-pub(crate) fn object(row: &Row, names: &[String]) -> Result<Value> {
-    let mut value = serde_json::Map::new();
-
-    for (index, name) in names.iter().enumerate() {
-        let cell = match row.get_ref(index)? {
-            rusqlite::types::ValueRef::Integer(number) => json!(number),
-            rusqlite::types::ValueRef::Text(text) => {
-                json!(String::from_utf8_lossy(text))
-            }
-            _ => Value::Null,
-        };
-
-        value.insert(name.clone(), cell);
-    }
-
-    Ok(Value::Object(value))
 }
 
 pub(crate) fn usage(db: &Connection, student: &str) -> [i64; 4] {

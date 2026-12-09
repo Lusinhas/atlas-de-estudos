@@ -1,12 +1,12 @@
 use axum::{
     body::Body,
-    http::{HeaderMap, Method, StatusCode, response::Builder},
+    http::{HeaderMap, Method, response::Builder},
     response::Response,
 };
 use serde_json::Value;
-use worker::{Bucket, GetOptionsBuilder, Object};
+use worker::{Bucket, Object};
 
-use crate::models::library::{Conditions, conditions::interval};
+use crate::models::library::{Conditions, range::window};
 use atlas_infrastructure::queries::text;
 use atlas_interface::models::Failure;
 
@@ -55,31 +55,6 @@ pub(crate) async fn conditional(
     Ok(response.body(stream(&object)?).unwrap())
 }
 
-fn window<'a>(
-    response: Builder,
-    request: GetOptionsBuilder<'a>,
-    conditions: &Conditions,
-    size: u64,
-) -> Result<(Builder, GetOptionsBuilder<'a>), Response> {
-    let Some(header) = conditions.range() else {
-        return Ok((response.header("content-length", size), request));
-    };
-    let Some((start, end)) = interval(header, size) else {
-        return Err(unsatisfiable(response, size));
-    };
-    let length = end - start + 1;
-    let response = response
-        .status(StatusCode::PARTIAL_CONTENT)
-        .header("content-length", length)
-        .header("content-range", format!("bytes {start}-{end}/{size}"));
-    let request = request.range(worker::Range::OffsetWithLength {
-        offset: start,
-        length,
-    });
-
-    Ok((response, request))
-}
-
 fn base(row: &Value, etag: &str, modified: String) -> Builder {
     Response::builder()
         .header("etag", etag)
@@ -97,12 +72,4 @@ fn stream(object: &Object) -> Result<Body, Failure> {
         worker::ResponseBody::Stream(stream) => Body::new(worker::Body::new(stream)),
         _ => Body::empty(),
     })
-}
-
-fn unsatisfiable(response: Builder, size: u64) -> Response {
-    response
-        .status(StatusCode::RANGE_NOT_SATISFIABLE)
-        .header("content-range", format!("bytes */{size}"))
-        .body(Body::empty())
-        .unwrap()
 }

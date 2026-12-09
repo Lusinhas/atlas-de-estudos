@@ -195,7 +195,7 @@ A biblioteca de redações reúne propostas, modelos e repertórios. Propostas v
 
 As listagens de propostas e modelos devolvem `facets`: instituições e anos das propostas verificadas e bancas escritas, instituições e anos dos modelos, sempre sobre toda a coleção. As duas aceitam `sort=oldest`, e os repertórios mantêm a ordem pelo nome. A barra da oficina usa essas facetas nas propostas e nos modelos e acrescenta **Ordenar** pela mesma regra do arquivo de provas.
 
-- [Facetas da oficina](../../services/backend/crates/functionality/src/queries/catalog/facets/writing.rs)
+- [Facetas da oficina](../../services/backend/crates/functionality/src/queries/catalog/writing/facets.rs)
 - [Ordem e facetas por coleção](../../services/backend/crates/functionality/src/queries/catalog/writing/collection.rs)
 - [Filtros da oficina no site](../../services/frontend/src/features/writing/library/filters.tsx)
 - [Ordem da oficina no navegador](../../tests/suites/features/practice/order/writing.spec.ts)
@@ -203,7 +203,7 @@ As listagens de propostas e modelos devolvem `facets`: instituições e anos das
 Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura de propostas e redações com o acervo local e o rascunho salvo na atividade da oficina.
 
 - [Filtros de redação](../../services/backend/crates/functionality/tests/boundaries.rs)
-- [Facetas e ordem da oficina em SQLite](../../services/backend/crates/functionality/src/queries/catalog/facets/writing.rs)
+- [Facetas e ordem da oficina em SQLite](../../services/backend/crates/functionality/src/queries/catalog/writing/facets.rs)
 - [Oficina no navegador](../../tests/suites/features/practice/writing/workshop.spec.ts)
 - [Linhas da oficina](../../tests/suites/features/practice/writing/library.spec.ts)
 - [Seleção das abas da oficina](../../tests/suites/features/practice/writing/tabs.spec.ts)

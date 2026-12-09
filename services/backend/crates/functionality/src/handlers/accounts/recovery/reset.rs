@@ -5,6 +5,7 @@ use axum::{
 use serde_json::{Value, json};
 use worker::{D1PreparedStatement, Env};
 
+use crate::queries::accounts::recovery::reset;
 use crate::services::accounts::{password, policy::network_limit, recovery};
 use crate::services::notebook::live;
 use atlas_infrastructure::queries::Db;
@@ -45,10 +46,7 @@ async fn finish(
     );
 
     let encoded = replacement.encode()?;
-    writes.push(db.sql(
-        "UPDATE student_users SET password_hash=? WHERE id=?",
-        &[json!(encoded), json!(reset.student)],
-    )?);
+    writes.push(reset::password(db, &encoded, &reset.student)?);
     db.commit(writes).await.map_err(neutral)?;
     live::revoke(env, &reset.student, None).await;
 

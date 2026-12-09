@@ -1,3 +1,4 @@
+use crate::queries::accounts::account::issue;
 use atlas_infrastructure::queries::Db;
 use atlas_infrastructure::services::crypto::{hash, random};
 use atlas_interface::models::{Failure, Result, reply};
@@ -17,66 +18,25 @@ pub async fn issue(
     let session = random(32);
     let csrf = random(32);
     let id = &user["id"];
-    let mut writes = vec![db.guard(
-        "SELECT id FROM admin_users
-        WHERE id=? AND password_hash=? AND disabled=0
-          AND EXISTS(SELECT 1 FROM student_settings WHERE id=1 AND coalesce(?3,access_required)=0)",
-        &[
-            id.clone(),
-            user["password_hash"].clone(),
-            json!(access_override),
-        ],
-    )?];
+    let mut writes = vec![issue::eligible(db, user, access_override)?];
 
     let login = rotation.is_none();
     if let Some((identity, password_hash)) = rotation {
         let account = id.as_str().ok_or_else(Failure::denied)?;
         writes.push(identity.audit(db, "change_password", "admin_users", account)?);
-        writes.push(db.sql(
-            "UPDATE admin_users SET password_hash=? WHERE id=?",
-            &[json!(password_hash), id.clone()],
-        )?);
-        writes.push(db.sql(
-            "UPDATE admin_sessions SET revoked_at=strftime('%Y-%m-%dT%H:%M:%fZ','now')
-            WHERE admin_id=? AND revoked_at IS NULL",
-            std::slice::from_ref(id),
-        )?);
+        writes.extend(issue::rotate(db, id, &password_hash)?);
     }
 
-    let expiry = db
-        .one(
-            "SELECT strftime('%Y-%m-%dT%H:%M:%fZ','now','+8 hours') AS expires",
-            &[],
-        )
-        .await?
-        .unwrap()["expires"]
-        .clone();
-
-    writes.push(db.sql(
-        "INSERT INTO admin_sessions
-        (id,admin_id,token_hash,csrf_hash,created_at,last_used_at,expires_at)
-        VALUES (?,?,?,?,strftime('%Y-%m-%dT%H:%M:%fZ','now'),strftime('%Y-%m-%dT%H:%M:%fZ','now'),?)",
-        &[
-            json!(random(16)),
-            id.clone(),
-            json!(hash(session.as_bytes())),
-            json!(hash(csrf.as_bytes())),
-            expiry.clone(),
-        ],
-    )?);
-    writes.push(db.sql(
-        "UPDATE admin_users SET last_login_at=strftime('%Y-%m-%dT%H:%M:%fZ','now')
-        WHERE id=?",
-        std::slice::from_ref(id),
-    )?);
+    let expiry = issue::expiry(db).await?;
+    let opening = issue::Opening {
+        id,
+        session: hash(session.as_bytes()),
+        csrf: hash(csrf.as_bytes()),
+        expiry: &expiry,
+    };
+    writes.extend(issue::open(db, opening)?);
     if login {
-        writes.push(db.sql(
-            "INSERT INTO admin_audit_log
-                (id,admin_id,action,resource_type,metadata,created_at)
-             VALUES (lower(hex(randomblob(16))),?1,'login','session','{}',
-                     strftime('%Y-%m-%dT%H:%M:%fZ','now'))",
-            std::slice::from_ref(id),
-        )?);
+        writes.push(issue::login(db, id)?);
     }
 
     db.commit(writes).await?;
