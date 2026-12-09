@@ -25,6 +25,7 @@ use atlas_interface::{
 };
 
 use crate::services::accounts::delivery;
+use crate::services::accounts::enrollment::recovery::require_delivery;
 
 #[worker::send]
 pub(crate) async fn send(
@@ -32,7 +33,7 @@ pub(crate) async fn send(
     context: Option<Extension<Arc<Context>>>,
     req: Request,
 ) -> Result<Response> {
-    crate::services::accounts::enrollment::recovery::require_delivery(&env)?;
+    require_delivery(&env)?;
     origin::require(&req, &env)?;
 
     let db = Db::open(&env)?;

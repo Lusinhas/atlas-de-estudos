@@ -1,6 +1,8 @@
-use axum::extract::{Path, Request, State};
-use axum::http::header::{CONTENT_DISPOSITION, CONTENT_TYPE};
-use axum::response::{IntoResponse, Response};
+use axum::{
+    extract::{Path, Request, State},
+    http::header::{CONTENT_DISPOSITION, CONTENT_TYPE},
+    response::{IntoResponse, Response},
+};
 
 use crate::models::editor::archive::{Manifest, table};
 use crate::queries::editor::archive::export::verify;
@@ -10,10 +12,11 @@ use crate::services::editor::media::bundle;
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::{Failure, Result};
 use atlas_interface::{models::page, services::query};
+use worker::Env;
 
 #[worker::send]
 pub(crate) async fn download(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     Path(name): Path<String>,
     req: Request,
 ) -> Result<Response> {

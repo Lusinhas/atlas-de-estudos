@@ -1,8 +1,9 @@
 use axum::{Router, http::header, routing::get};
+use worker::Env;
 
 pub const DOCUMENT: &str = include_str!(concat!(env!("OUT_DIR"), "/openapi.json"));
 
-pub fn routes() -> Router<worker::Env> {
+pub fn routes() -> Router<Env> {
     Router::new().route("/api/openapi.json", get(serve))
 }
 

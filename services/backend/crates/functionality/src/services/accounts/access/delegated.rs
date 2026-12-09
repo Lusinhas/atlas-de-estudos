@@ -2,6 +2,7 @@ use axum::extract::Request;
 use serde_json::json;
 use worker::Env;
 
+use crate::services::accounts::access::legacy;
 use crate::services::accounts::access::{Identity, origin};
 use crate::services::accounts::{policy, session};
 use atlas_infrastructure::{
@@ -36,13 +37,7 @@ pub(crate) async fn authorize(
 ) -> Result<Identity> {
     let access_override = policy::access_required_override(env);
     if !policy::access_required(db, access_override).await? {
-        return crate::services::accounts::access::legacy(
-            db,
-            req,
-            env,
-            access_override,
-        )
-        .await;
+        return legacy(db, req, env, access_override).await;
     }
 
     let student = session::identify(db, req, "full", env).await?;

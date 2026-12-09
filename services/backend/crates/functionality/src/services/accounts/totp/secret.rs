@@ -3,10 +3,11 @@ use aes_gcm::{Aes256Gcm, Nonce};
 
 use atlas_infrastructure::services::crypto::random;
 use atlas_interface::models::{Failure, Result};
+use worker::Env;
 
 type Iv = [u8; 12];
 
-pub(crate) fn seal(env: &worker::Env, student: &str, value: &[u8]) -> Result<String> {
+pub(crate) fn seal(env: &Env, student: &str, value: &[u8]) -> Result<String> {
     let iv: Iv = bytes(12).try_into().map_err(|_| unavailable())?;
     let aad = format!("atlas:student:totp:v1:{student}");
     let encrypted = cipher(env)?
@@ -22,7 +23,7 @@ pub(crate) fn seal(env: &worker::Env, student: &str, value: &[u8]) -> Result<Str
     Ok(format!("{}{}", hex::encode(iv), hex::encode(encrypted)))
 }
 
-pub(crate) fn open(env: &worker::Env, student: &str, stored: &str) -> Result<Vec<u8>> {
+pub(crate) fn open(env: &Env, student: &str, stored: &str) -> Result<Vec<u8>> {
     let (iv, encrypted) = stored.split_at_checked(24).ok_or_else(unavailable)?;
     let iv: Iv = hex::decode(iv)
         .map_err(|_| unavailable())?
@@ -46,7 +47,7 @@ pub(crate) fn bytes(length: usize) -> Vec<u8> {
     hex::decode(random(length)).expect("hexadecimal entropy")
 }
 
-fn cipher(env: &worker::Env) -> Result<Aes256Gcm> {
+fn cipher(env: &Env) -> Result<Aes256Gcm> {
     let secret = env
         .secret("ATLAS_STUDENT_MFA_KEY")
         .map_err(|_| unavailable())?;

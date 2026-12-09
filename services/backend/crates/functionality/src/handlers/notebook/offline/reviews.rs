@@ -1,16 +1,19 @@
-use axum::extract::{RawQuery, State};
+use axum::{
+    Json,
+    extract::{RawQuery, State},
+};
 use serde_json::json;
 
 use crate::queries::notebook::offline::reviews;
 use atlas_infrastructure::queries::{Store, object};
+use atlas_interface::models::Reply;
+use atlas_interface::models::params::Params;
+use worker::Env;
 
 #[worker::send]
-pub(crate) async fn list(
-    State(env): State<worker::Env>,
-    RawQuery(raw): RawQuery,
-) -> atlas_interface::models::Reply {
+pub(crate) async fn list(State(env): State<Env>, RawQuery(raw): RawQuery) -> Reply {
     let db = Store::open(&env)?;
-    let p = atlas_interface::models::params::Params::new(raw.as_deref());
+    let p = Params::new(raw.as_deref());
     let id = p.one("questionId").unwrap_or("");
     let candidates = reviews::candidates(&db, id).await?;
     let mut items = Vec::new();
@@ -34,5 +37,5 @@ pub(crate) async fn list(
         }
     }
 
-    Ok(axum::Json(json!({ "items": items })))
+    Ok(Json(json!({ "items": items })))
 }

@@ -8,6 +8,7 @@ use crate::{
     queries::catalog::practice::assessments::{answer_key, assessment},
     services::catalog::questions::graded,
 };
+use axum::http::StatusCode;
 
 pub(crate) fn unavailable() -> Failure {
     Failure(
@@ -64,7 +65,7 @@ async fn from_question(db: &Store, key: &str) -> Result<Value, Failure> {
         .next()
         .ok_or_else(changed)?;
     let q = graded(db, text(&row, "id")).await.map_err(|err| {
-        if err.0 == axum::http::StatusCode::NOT_FOUND {
+        if err.0 == StatusCode::NOT_FOUND {
             changed()
         } else {
             err

@@ -49,10 +49,11 @@ pub(crate) fn limited() -> Failure {
 #[cfg(all(test, not(target_arch = "wasm32")))]
 mod tests {
     use super::{BUMP, COUNTS, PAIR, PURGE, WINDOW, actor_key, blocked};
+    use crate::queries::fixture::database;
 
     #[test]
     fn login_window_retains_the_active_budget_and_purges_only_expired_counters() {
-        let db = crate::queries::fixture::database();
+        let db = database();
         db.execute_batch("CREATE TABLE fixture_note(value TEXT); INSERT INTO fixture_note VALUES ('preserve');
             INSERT INTO admin_users(id,username,created_at) VALUES ('editor','synthetic','2026-01-01');")
             .unwrap();

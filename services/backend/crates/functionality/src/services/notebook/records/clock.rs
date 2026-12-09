@@ -1,3 +1,5 @@
+use worker::Date;
+
 pub(crate) fn now() -> u64 {
-    worker::Date::now().as_millis()
+    Date::now().as_millis()
 }

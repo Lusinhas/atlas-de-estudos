@@ -1,4 +1,5 @@
 use rusqlite::Connection;
+use std::path::PathBuf;
 
 pub(crate) fn database() -> Connection {
     let db = Connection::open_in_memory().unwrap();
@@ -13,7 +14,7 @@ pub(crate) fn database() -> Connection {
     db
 }
 
-fn migrations() -> Vec<std::path::PathBuf> {
+fn migrations() -> Vec<PathBuf> {
     let mut files: Vec<_> =
         std::fs::read_dir(concat!(env!("CARGO_MANIFEST_DIR"), "/../../migrations"))
             .unwrap()

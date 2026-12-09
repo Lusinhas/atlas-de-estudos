@@ -55,6 +55,7 @@ mod tests {
 
     use super::super::attempts::COUNT_ATTEMPT;
     use super::CLAIM_CHALLENGE;
+    use crate::queries::fixture::database;
     use crate::services::accounts::totp::CLAIM_TICK;
 
     #[test]
@@ -138,7 +139,7 @@ mod tests {
     }
 
     fn storage() -> Connection {
-        let db = crate::queries::fixture::database();
+        let db = database();
         db.execute_batch(
             "INSERT INTO student_users(id,email,password_hash) VALUES
                  ('student','student@example.test','test-only'),

@@ -2,6 +2,7 @@ use axum::extract::Request;
 use serde_json::json;
 use worker::Env;
 
+use crate::services::accounts::session::token;
 use crate::services::accounts::{password, policy::email_verification_override};
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::{Failure, Result};
@@ -28,7 +29,7 @@ pub(crate) async fn lookup(
     req: &Request,
     env: &Env,
 ) -> Result<Option<Identity>> {
-    let Some(token_hash) = crate::services::accounts::session::token(req) else {
+    let Some(token_hash) = token(req) else {
         return Ok(None);
     };
     let email_override = email_verification_override(env);

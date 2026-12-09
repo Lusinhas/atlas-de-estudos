@@ -1,5 +1,5 @@
 use serde_json::Value;
-use worker::{D1PreparedStatement, wasm_bindgen::JsValue};
+use worker::{D1PreparedStatement, Env, wasm_bindgen::JsValue};
 
 use crate::services::replica::Link;
 use atlas_interface::models::{Failure, Result};
@@ -7,7 +7,7 @@ use atlas_interface::models::{Failure, Result};
 pub struct Db(pub Link);
 
 impl Db {
-    pub fn open(env: &worker::Env) -> Result<Self> {
+    pub fn open(env: &Env) -> Result<Self> {
         Ok(Self(Link::open(env)?))
     }
 

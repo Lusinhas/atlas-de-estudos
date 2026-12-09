@@ -1,5 +1,7 @@
-use axum::extract::{Request, State};
-use axum::response::Response;
+use axum::{
+    extract::{Request, State},
+    response::Response,
+};
 
 use crate::services::accounts::session::Identity;
 use atlas_infrastructure::queries::Db;
@@ -13,10 +15,11 @@ use crate::{
     queries::accounts::factors,
     services::accounts::{passkey, totp},
 };
+use worker::Env;
 
 #[worker::send]
 pub(crate) async fn start_totp(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     req: Request,
 ) -> Result<Response> {
     let (db, student, origin, _, body) = request(&env, req, "full", 4096).await?;
@@ -31,7 +34,7 @@ pub(crate) async fn start_totp(
 
 #[worker::send]
 pub(crate) async fn finish_totp(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     req: Request,
 ) -> Result<Response> {
     let (db, student, origin, _, body) = request(&env, req, "full", 4096).await?;
@@ -43,7 +46,7 @@ pub(crate) async fn finish_totp(
 
 #[worker::send]
 pub(crate) async fn start_passkey(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     req: Request,
 ) -> Result<Response> {
     let (db, student, origin, _, body) = request(&env, req, "full", 4096).await?;
@@ -59,7 +62,7 @@ pub(crate) async fn start_passkey(
 
 #[worker::send]
 pub(crate) async fn finish_passkey(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     req: Request,
 ) -> Result<Response> {
     let (db, student, origin, _, body) = request(&env, req, "full", 32_768).await?;
@@ -71,7 +74,7 @@ pub(crate) async fn finish_passkey(
 
 #[worker::send]
 pub(crate) async fn confirm_passkey(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     req: Request,
 ) -> Result<Response> {
     let (db, student, origin, _, body) = request(&env, req, "full", 32_768).await?;

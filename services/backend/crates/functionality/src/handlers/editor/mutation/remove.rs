@@ -1,4 +1,7 @@
-use axum::extract::{Path, Request, State};
+use axum::{
+    extract::{Path, Request, State},
+    response::Response,
+};
 use serde_json::json;
 
 use crate::handlers::editor::records::read;
@@ -6,15 +9,17 @@ use crate::queries::editor::records::{detail::detail, revision::guard, statement
 use crate::queries::editor::relations;
 use crate::services::accounts::access::authorize;
 use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::cache;
 use atlas_interface::models::{Failure, Result, reply};
 use atlas_interface::services::query;
+use worker::Env;
 
 #[worker::send]
 pub(crate) async fn remove(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     Path(id): Path<String>,
     req: Request,
-) -> Result<axum::response::Response> {
+) -> Result<Response> {
     let db = Db::open(&env)?;
     let admin = authorize(&db, &req, &env).await?;
     let section = read::resource(&req)?;
@@ -35,7 +40,7 @@ pub(crate) async fn remove(
     writes.extend(statements::erase(&db, section, &id)?);
     writes.push(admin.audit(&db, "delete", section.name, &id)?);
     db.commit(writes).await?;
-    atlas_infrastructure::services::cache::changed();
+    cache::changed();
 
     Ok(reply(200, json!({ "ok": true, "id": id })))
 }

@@ -1,15 +1,18 @@
+use std::collections::BTreeMap;
+
 use axum::http::Uri;
+use url::form_urlencoded;
 
 use crate::models::Failure;
 
 #[derive(Default)]
-pub struct Params(std::collections::BTreeMap<String, Vec<String>>);
+pub struct Params(BTreeMap<String, Vec<String>>);
 
 impl Params {
     pub fn new(raw: Option<&str>) -> Self {
         let mut result = Self::default();
 
-        for (key, value) in url::form_urlencoded::parse(raw.unwrap_or("").as_bytes()) {
+        for (key, value) in form_urlencoded::parse(raw.unwrap_or("").as_bytes()) {
             result
                 .0
                 .entry(key.into_owned())

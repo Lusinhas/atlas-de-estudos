@@ -6,6 +6,7 @@ use worker::{
 use super::control::{moment, now};
 use super::message::{self, end};
 use crate::models::notebook::{Answer, PING, PONG, Peer};
+use worker::worker_sys::WebSocketRequestResponsePair;
 
 #[durable_object]
 pub struct NotebookRoom {
@@ -14,7 +15,7 @@ pub struct NotebookRoom {
 
 impl DurableObject for NotebookRoom {
     fn new(state: State, _env: Env) -> Self {
-        let pair = worker::worker_sys::WebSocketRequestResponsePair::new(PING, PONG);
+        let pair = WebSocketRequestResponsePair::new(PING, PONG);
 
         if let Ok(pair) = pair {
             state.set_websocket_auto_response(&pair);

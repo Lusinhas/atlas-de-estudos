@@ -4,16 +4,18 @@ use axum::{
 };
 
 use crate::queries::accounts::student::profile::rename;
+use crate::services::accounts::policy::username;
 use crate::services::accounts::{access::origin, session};
 use atlas_infrastructure::queries::Db;
 use atlas_interface::{
     models::{Failure, Result, reply},
     services::json_body,
 };
+use worker::Env;
 
 #[worker::send]
 pub(crate) async fn update(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     mut req: Request,
 ) -> Result<Response> {
     origin::require(&req, &env)?;
@@ -21,7 +23,7 @@ pub(crate) async fn update(
     let owner = session::identify(&db, &req, "full", &env).await?;
     let body = std::mem::take(req.body_mut());
     let data = json_body(Request::new(body), 1024).await?;
-    let name = crate::services::accounts::policy::username::read(&data)?;
+    let name = username::read(&data)?;
 
     if let Some(row) = rename(&db, &owner, name).await? {
         return Ok(reply(200, row));

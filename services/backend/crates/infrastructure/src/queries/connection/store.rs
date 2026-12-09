@@ -3,11 +3,12 @@ use serde_json::Value;
 use crate::queries::decode;
 use crate::services::replica::Link;
 use atlas_interface::models::Failure;
+use worker::{D1PreparedStatement, Env, wasm_bindgen::JsValue};
 
 pub struct Store(Link);
 
 impl Store {
-    pub fn open(env: &worker::Env) -> Result<Self, Failure> {
+    pub fn open(env: &Env) -> Result<Self, Failure> {
         Ok(Self(Link::open(env)?))
     }
 
@@ -15,11 +16,8 @@ impl Store {
         &self,
         sql: &str,
         args: &[&str],
-    ) -> Result<worker::D1PreparedStatement, Failure> {
-        let bindings: Vec<_> = args
-            .iter()
-            .map(|s| worker::wasm_bindgen::JsValue::from_str(s))
-            .collect();
+    ) -> Result<D1PreparedStatement, Failure> {
+        let bindings: Vec<_> = args.iter().map(|s| JsValue::from_str(s)).collect();
 
         Ok(self.0.prepare(sql).bind(&bindings)?)
     }
@@ -72,7 +70,7 @@ impl Store {
 
 pub(super) async fn read_batch<const N: usize>(
     db: &Link,
-    statements: Vec<worker::D1PreparedStatement>,
+    statements: Vec<D1PreparedStatement>,
 ) -> worker::Result<[Vec<Value>; N]> {
     let results = db.batch(statements).await?;
     let pages = results

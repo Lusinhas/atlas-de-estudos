@@ -1,5 +1,5 @@
 use serde_json::{Value, json};
-use worker::{Bucket, D1Database, Env, Result};
+use worker::{Bucket, D1Database, Env, Result, wasm_bindgen::JsValue};
 
 use crate::queries::editor::media::cleanup::{ABANDON, CLAIMED, DUE, FORGET};
 
@@ -25,7 +25,7 @@ async fn settle(
     location: &str,
     fresh: bool,
 ) -> Result<()> {
-    let args = [worker::wasm_bindgen::JsValue::from_str(location)];
+    let args = [JsValue::from_str(location)];
 
     if fresh {
         db.prepare(ABANDON).bind(&args)?.run().await?;

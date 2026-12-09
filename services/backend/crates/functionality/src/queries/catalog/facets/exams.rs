@@ -1,5 +1,6 @@
 use atlas_infrastructure::queries::Store;
 use atlas_interface::models::Failure;
+use serde_json::Value;
 
 pub(crate) const EXAMS: &str = r#"
     WITH listed AS MATERIALIZED (
@@ -54,7 +55,7 @@ pub(crate) const EXAMS: &str = r#"
         ) AS "@kinds"
 "#;
 
-pub(crate) async fn exams(db: &Store) -> Result<serde_json::Value, Failure> {
+pub(crate) async fn exams(db: &Store) -> Result<Value, Failure> {
     db.one(EXAMS, &[]).await
 }
 

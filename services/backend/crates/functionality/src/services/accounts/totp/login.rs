@@ -5,13 +5,14 @@ use atlas_infrastructure::queries::Db;
 use atlas_interface::models::{Failure, Result};
 
 use crate::services::accounts::totp::{attempt, verify};
+use worker::Env;
 
 pub(crate) const CLAIM_TICK: &str =
     "UPDATE student_totp SET last_tick=?1 WHERE student_id=?2 AND encrypted_secret=?3
          AND last_tick<?1 AND abs(unixepoch()/30-?1)<=1 RETURNING student_id";
 
 pub(crate) async fn login(
-    env: &worker::Env,
+    env: &Env,
     db: &Db,
     student: &Identity,
     code: &str,

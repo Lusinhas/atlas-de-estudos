@@ -1,6 +1,8 @@
-use axum::body::Body;
-use axum::extract::{Request, State};
-use axum::response::Response;
+use axum::{
+    body::Body,
+    extract::{Request, State},
+    response::Response,
+};
 use serde_json::{Value, json};
 
 use crate::services::accounts::password::MAX_BYTES;
@@ -14,12 +16,10 @@ use crate::queries::accounts::factors::{
     attempt, descriptors, methods, recent, remove,
 };
 use crate::services::accounts::passkey::origin::Origin;
+use worker::Env;
 
 #[worker::send]
-pub(crate) async fn list(
-    State(env): State<worker::Env>,
-    req: Request,
-) -> Result<Response> {
+pub(crate) async fn list(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     let student = identify(&db, &req, "full", &env).await?;
     let passkeys = descriptors(&db, &student.id).await?;
@@ -29,10 +29,7 @@ pub(crate) async fn list(
 }
 
 #[worker::send]
-pub(crate) async fn revoke(
-    State(env): State<worker::Env>,
-    req: Request,
-) -> Result<Response> {
+pub(crate) async fn revoke(State(env): State<Env>, req: Request) -> Result<Response> {
     let (db, student, _, _, body) = request(&env, req, "full", 4096).await?;
     recent(&db, &student).await?;
     reauthenticate(&db, &student, &body).await?;
@@ -48,12 +45,12 @@ pub(crate) async fn revoke(
     Ok(done())
 }
 
-pub(crate) async fn others(env: &worker::Env, student: &Identity) {
+pub(crate) async fn others(env: &Env, student: &Identity) {
     live::revoke(env, &student.id, Some(&student.token_hash)).await;
 }
 
 pub(crate) async fn request(
-    env: &worker::Env,
+    env: &Env,
     req: Request,
     level: &str,
     max: usize,

@@ -1,8 +1,10 @@
 use std::sync::Arc;
 
-use axum::Extension;
-use axum::extract::{Path, Request, State};
-use axum::response::Response;
+use axum::{
+    Extension,
+    extract::{Path, Request, State},
+    response::Response,
+};
 use serde_json::json;
 use worker::{Context, Env};
 
@@ -18,6 +20,7 @@ use atlas_interface::services::{identifier, json_body};
 use crate::queries::accounts::management::{accounts, read::get};
 use crate::services::accounts::delivery;
 use crate::services::accounts::enrollment::roles;
+use crate::services::notebook::live;
 
 #[worker::send]
 pub(crate) async fn create(
@@ -91,7 +94,7 @@ pub(crate) async fn toggle(
     db.commit(writes).await?;
 
     if args[1] == true || !args[2].is_null() {
-        crate::services::notebook::live::revoke(&env, &id, None).await;
+        live::revoke(&env, &id, None).await;
     }
 
     Ok(reply(200, get(&db, &id).await?))

@@ -5,6 +5,8 @@ use crate::models::editor::archive::Manifest;
 use atlas_interface::models::{Failure, Result};
 use flate2::{Compression, write::GzEncoder};
 use std::collections::BTreeMap;
+use std::io::Write;
+use tar::{Builder, Header};
 
 pub struct Package {
     pub manifest: Manifest,
@@ -19,7 +21,7 @@ pub fn member_size(length: usize) -> usize {
 impl Package {
     pub fn encode(self) -> Result<Vec<u8>> {
         let gz = GzEncoder::new(Vec::new(), Compression::fast());
-        let mut tar = tar::Builder::new(gz);
+        let mut tar = Builder::new(gz);
         let receipt =
             serde_json::to_vec(&self.manifest).map_err(|_| Failure::input())?;
         member(&mut tar, "manifest.json", &receipt)?;
@@ -42,12 +44,8 @@ impl Package {
     }
 }
 
-fn member<W: std::io::Write>(
-    tar: &mut tar::Builder<W>,
-    name: &str,
-    bytes: &[u8],
-) -> Result<()> {
-    let mut header = tar::Header::new_ustar();
+fn member<W: Write>(tar: &mut Builder<W>, name: &str, bytes: &[u8]) -> Result<()> {
+    let mut header = Header::new_ustar();
     header.set_size(bytes.len() as u64);
     header.set_mode(0o600);
     header.set_cksum();

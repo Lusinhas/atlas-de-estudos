@@ -1,7 +1,11 @@
-use axum::extract::{Request, State};
-use axum::response::Response;
+use axum::{
+    body::Body,
+    extract::{Request, State},
+    response::Response,
+};
 use worker::Env;
 
+use crate::handlers::accounts::student::password::rotate;
 use crate::queries::accounts::account::{credentials::account, session::owner};
 use crate::services::accounts::limits::Limiter;
 use crate::services::accounts::policy;
@@ -36,7 +40,7 @@ pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {
         .settle(account(&db, username, password).await)
         .await?;
 
-    let request = Request::from_parts(parts, axum::body::Body::empty());
+    let request = Request::from_parts(parts, Body::empty());
     admin::issue(&db, &request, &user, None, access_override).await
 }
 
@@ -45,13 +49,7 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
     let db = Db::open(&env)?;
     let identity = authorize(&db, &req, &env).await?;
     if identity.student {
-        return crate::handlers::accounts::student::password::rotate(
-            &db,
-            req,
-            Some(identity),
-            &env,
-        )
-        .await;
+        return rotate(&db, req, Some(identity), &env).await;
     }
 
     let (parts, body) = req.into_parts();
@@ -66,7 +64,7 @@ pub async fn password(State(env): State<Env>, req: Request) -> Result<Response> 
     let username = user["username"].as_str().ok_or_else(Failure::denied)?;
     let replacement =
         credentials::Replacement::read(&data, "newPassword", username)?.encode()?;
-    let request = Request::from_parts(parts, axum::body::Body::empty());
+    let request = Request::from_parts(parts, Body::empty());
     admin::issue(
         &db,
         &request,

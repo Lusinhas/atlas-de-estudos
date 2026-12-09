@@ -1,7 +1,8 @@
-use serde_json::json;
+use serde_json::{Value, json};
 
 use super::package::member_size;
 use crate::models::editor::archive::{Manifest, Table};
+use tar::Header;
 
 pub(crate) const ROWS: usize = 64;
 pub(crate) const BYTES: usize = 8 * 1024 * 1024;
@@ -35,7 +36,7 @@ impl Part {
             let path = format!("media/{key}");
             self.media_bytes += member_size(bytes);
 
-            if tar::Header::new_ustar().set_path(&path).is_err() {
+            if Header::new_ustar().set_path(&path).is_err() {
                 self.media_bytes += member_size(path.len() + 1);
             }
         }
@@ -43,12 +44,7 @@ impl Part {
         self.count += 1;
     }
 
-    pub fn describe(
-        &self,
-        t: Table,
-        revision: &str,
-        number: usize,
-    ) -> serde_json::Value {
+    pub fn describe(&self, t: Table, revision: &str, number: usize) -> Value {
         let manifest = serde_json::to_vec(&Manifest::new(t, revision, number)).unwrap();
         let raw = 1024
             + member_size(manifest.len())

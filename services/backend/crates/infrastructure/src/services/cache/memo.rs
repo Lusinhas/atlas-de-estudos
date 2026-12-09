@@ -1,6 +1,7 @@
 use std::sync::Mutex;
 
 use serde_json::Value;
+use worker::Date;
 
 pub struct Memo {
     lifetime: u64,
@@ -36,7 +37,7 @@ impl Memo {
 }
 
 pub fn now() -> u64 {
-    worker::Date::now().as_millis()
+    Date::now().as_millis()
 }
 
 #[cfg(all(test, not(target_arch = "wasm32")))]

@@ -2,6 +2,7 @@ use serde_json::{Value, json};
 
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::{Failure, Result};
+use worker::D1PreparedStatement;
 
 pub(crate) fn create(value: &Value) -> Result<&str> {
     Ok(role(value.get("role"))?.unwrap_or("student"))
@@ -28,7 +29,7 @@ pub(crate) fn keep_verified_admin(
     args: &[Value],
     access: Option<bool>,
     verification: Option<bool>,
-) -> Result<worker::D1PreparedStatement> {
+) -> Result<D1PreparedStatement> {
     let mut params = args.to_vec();
     params.extend([json!(access), json!(verification)]);
 

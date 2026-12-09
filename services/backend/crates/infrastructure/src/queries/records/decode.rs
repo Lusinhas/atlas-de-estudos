@@ -1,8 +1,8 @@
-use serde_json::Value;
+use serde_json::{Map, Value};
 
 pub fn decode(row: Value) -> Value {
     let Value::Object(map) = row else { return row };
-    let mut result = serde_json::Map::new();
+    let mut result = Map::new();
 
     for (name, value) in map {
         if let Some(key) = name.strip_prefix('@') {

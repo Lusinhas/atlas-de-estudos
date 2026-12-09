@@ -10,6 +10,7 @@ use crate::handlers::{
     },
     library::{discovery, home, media, sections},
 };
+use crate::routes::notebook::public_routes;
 
 pub fn bank() -> Router<Env> {
     Router::new()
@@ -35,7 +36,7 @@ pub fn practice() -> Router<Env> {
                 .layer(DefaultBodyLimit::max(20_000)),
         )
         .route("/api/simulations/{id}", get(simulations::read))
-        .merge(crate::routes::notebook::public_routes())
+        .merge(public_routes())
 }
 
 pub fn study() -> Router<Env> {

@@ -3,6 +3,7 @@ use passkey_auth::{
 };
 use serde_json::{Value, json};
 
+use crate::services::accounts::ceremony;
 use crate::services::accounts::ceremony::response::{decode, unpack};
 use crate::services::accounts::passkey::origin::Origin;
 use atlas_interface::models::{Failure, Result};
@@ -17,12 +18,12 @@ pub(crate) fn verify(
     let key = restore(stored)?;
     let response = unpack(credential)?;
     let state = AuthenticationState {
-        challenge: crate::services::accounts::ceremony::challenge(challenge)?,
+        challenge: ceremony::challenge(challenge)?,
         user_handle: Some(student.as_bytes().to_vec()),
         allow_credentials: vec![key.id.clone()],
         created_at: 0,
     };
-    let verified = crate::services::accounts::ceremony::verifier(origin)
+    let verified = ceremony::verifier(origin)
         .finish_authentication(&state, &response, &key)
         .map_err(|_| Failure::denied())?;
 
@@ -110,6 +111,7 @@ mod tests {
     mod credential {
         use ciborium::Value as Cbor;
         use ed25519_dalek::{Signer, SigningKey};
+        use passkey_auth::Challenge;
         use serde_json::{Value, json};
         use sha2::{Digest, Sha256};
 
@@ -119,8 +121,8 @@ mod tests {
             let mut seed = [0; 32];
             getrandom::fill(&mut seed).expect("test entropy");
             let key = SigningKey::from_bytes(&seed);
-            let challenge = passkey_auth::Challenge::random().to_b64url();
-            let id = passkey_auth::Challenge::random().to_b64url();
+            let challenge = Challenge::random().to_b64url();
+            let id = Challenge::random().to_b64url();
             let origin = "https://atlas.example";
             let student = "test-student";
             let client = json!({
