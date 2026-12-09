@@ -17,6 +17,11 @@ test("a verificação explica o início e abre uma folha por questão", async ({
     "2 acertos",
     "Libera a Aula rápida",
   ]);
+  await expect(facts).toHaveClass(/\bpr-facts\b/u);
+  await expect(facts.locator("> div").first()).toHaveCSS(
+    "background-color",
+    "rgba(0, 0, 0, 0)",
+  );
   expect(await below(start, facts)).toBe(true);
 
   await start.click();

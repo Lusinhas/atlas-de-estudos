@@ -11,6 +11,11 @@
   line-height: 1.55;
 }
 
+.st-quiz-start > .pr-facts {
+  justify-self: stretch;
+  padding-inline: 0;
+}
+
 .st-quiz-go {
   display: flex;
   justify-content: flex-end;
