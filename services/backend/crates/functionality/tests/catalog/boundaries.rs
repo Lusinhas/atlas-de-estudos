@@ -1,8 +1,8 @@
-use atlas_api::features::writing::works::Collection;
-use atlas_api::{
-    features::media::range::interval,
-    platform::http::params::{Params, page},
+use atlas_functionality::{
+    library::media::range::interval, models::catalog::Collection,
+    queries::catalog::questions::cards,
 };
+use atlas_interface::params::{Params, page};
 
 #[test]
 fn media_slices_respect_the_object_boundary() {
@@ -75,7 +75,7 @@ fn writing_lists_bind_each_selected_year_and_institution() {
 #[test]
 fn both_question_subject_parameters_select_from_one_set() {
     let query = Params::new(Some("subjects=filosofia&subject=matematica"));
-    let selection = atlas_api::features::bank::cards::selection(&query);
+    let selection = cards::selection(&query);
 
     let set = r#"["filosofia","matematica"]"#;
 

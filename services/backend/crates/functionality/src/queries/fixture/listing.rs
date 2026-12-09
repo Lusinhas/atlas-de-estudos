@@ -1,18 +1,9 @@
-mod courses;
-mod exams;
-mod plans;
-mod writing;
-
 use rusqlite::{Connection, Params, types::ValueRef};
 use serde_json::{Map, Value, json};
 
-use crate::platform::store::decode;
+use atlas_infrastructure::data::store::decode;
 
-fn database() -> Connection {
-    crate::schema::database()
-}
-
-fn rows(db: &Connection, sql: &str, args: impl Params) -> Vec<Value> {
+pub(crate) fn rows(db: &Connection, sql: &str, args: impl Params) -> Vec<Value> {
     let mut statement = db.prepare(sql).unwrap();
     let names: Vec<String> = statement.column_names().map(str::to_owned).collect();
 
@@ -40,7 +31,7 @@ fn cell(value: ValueRef) -> Value {
     }
 }
 
-fn tally(facet: &Value, key: &str) -> Vec<String> {
+pub(crate) fn tally(facet: &Value, key: &str) -> Vec<String> {
     facet
         .as_array()
         .unwrap()
@@ -56,7 +47,7 @@ fn tally(facet: &Value, key: &str) -> Vec<String> {
         .collect()
 }
 
-fn institutions(db: &Connection) {
+pub(crate) fn institutions(db: &Connection) {
     db.execute_batch(
         "INSERT INTO institutions VALUES
              ('fuvest','fuvest','Fundação Universitária','Fuvest','2026'),

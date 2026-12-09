@@ -1,4 +1,5 @@
-use atlas_api::{features::practice::simulations::score, platform::store::decode};
+use atlas_functionality::services::catalog::practice::scoring::score;
+use atlas_infrastructure::data::store::decode;
 use serde_json::json;
 
 #[test]

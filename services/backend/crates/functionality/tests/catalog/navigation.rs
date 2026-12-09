@@ -1,4 +1,4 @@
-use atlas_api::features::study::courses::navigation;
+use atlas_functionality::services::catalog::study::courses::navigation;
 use serde_json::json;
 
 #[test]

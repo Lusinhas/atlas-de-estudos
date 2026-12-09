@@ -4,6 +4,10 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 
+[[test]]
+name = "catalog"
+path = "tests/catalog/mod.rs"
+
 [dependencies]
 aes-gcm.workspace = true
 argon2.workspace = true

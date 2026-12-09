@@ -1,4 +1,4 @@
-use atlas_api::features::study::reading::stages::arrange;
+use atlas_functionality::services::catalog::study::stages::arrange;
 use serde_json::{Value, json};
 
 #[test]
