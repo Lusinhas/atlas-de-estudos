@@ -2,6 +2,7 @@ use serde_json::Value;
 use unicode_normalization::UnicodeNormalization;
 
 use atlas_infrastructure::queries::{field, text};
+use unicode_normalization::char::is_combining_mark;
 
 pub fn arrange(stages: &mut [Value], mut rows: Vec<Value>) -> Vec<Value> {
     let selected = rows.partition_point(|row| !row["sequence"].is_null());
@@ -53,7 +54,7 @@ fn terminal(rows: &[Value], stage: &Value) -> usize {
 fn slug(title: &str) -> String {
     title
         .nfd()
-        .filter(|&c| !unicode_normalization::char::is_combining_mark(c))
+        .filter(|&c| !is_combining_mark(c))
         .collect::<String>()
         .split(|c: char| !c.is_alphanumeric())
         .filter(|word| !word.is_empty())

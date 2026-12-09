@@ -4,6 +4,7 @@ use atlas_interface::models::{Failure, Result};
 use flate2::read::GzDecoder;
 use std::collections::BTreeMap;
 use std::io::Read;
+use tar::Archive;
 
 const MAX: usize = 32 * 1024 * 1024;
 
@@ -18,7 +19,7 @@ pub(crate) fn unpack(bytes: &[u8]) -> Result<(Manifest, BTreeMap<String, Vec<u8>
         return Err(Failure::large());
     }
 
-    let mut tar = tar::Archive::new(&raw[..]);
+    let mut tar = Archive::new(&raw[..]);
     let mut files = BTreeMap::new();
 
     for entry in tar.entries().map_err(|_| Failure::input())? {
@@ -94,6 +95,7 @@ mod tests {
     use super::unpack;
     use crate::models::editor::archive::{Manifest, table};
     use crate::services::editor::archive::package::Package;
+    use tar::{Builder, Header};
 
     #[test]
     fn packages_without_volumes_keep_the_volume_limits() {
@@ -138,10 +140,10 @@ mod tests {
 
     fn archive(entries: &[(&str, &[u8])]) -> Vec<u8> {
         let gz = GzEncoder::new(Vec::new(), Compression::fast());
-        let mut tar = tar::Builder::new(gz);
+        let mut tar = Builder::new(gz);
 
         for (name, data) in entries {
-            let mut header = tar::Header::new_old();
+            let mut header = Header::new_old();
             header.as_old_mut().name[..name.len()].copy_from_slice(name.as_bytes());
             header.set_size(data.len() as u64);
             header.set_mode(0o600);

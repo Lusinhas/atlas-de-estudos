@@ -1,6 +1,7 @@
 use super::columns::QUESTIONS;
 use atlas_infrastructure::queries::Store;
 use atlas_interface::models::Failure;
+use serde_json::Value;
 
 const GROUPS: &str = r#"
         WITH counts AS MATERIALIZED (
@@ -77,7 +78,7 @@ const GROUPS: &str = r#"
         )
 "#;
 
-pub(crate) async fn questions(db: &Store) -> Result<serde_json::Value, Failure> {
+pub(crate) async fn questions(db: &Store) -> Result<Value, Failure> {
     let sql = format!("{GROUPS}{QUESTIONS}");
 
     db.one(&sql, &[]).await

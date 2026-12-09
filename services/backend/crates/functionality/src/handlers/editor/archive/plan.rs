@@ -1,5 +1,7 @@
-use axum::extract::{Request, State};
-use axum::response::Response;
+use axum::{
+    extract::{Request, State},
+    response::Response,
+};
 use serde_json::json;
 use std::collections::BTreeMap;
 
@@ -9,12 +11,10 @@ use crate::services::editor::archive::plan::{partition, sections};
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::{Result, reply};
 use atlas_interface::services::query;
+use worker::Env;
 
 #[worker::send]
-pub(crate) async fn plan(
-    State(env): State<worker::Env>,
-    req: Request,
-) -> Result<Response> {
+pub(crate) async fn plan(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     authorize(&db, &req, &env).await?;
 

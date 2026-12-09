@@ -1,7 +1,9 @@
-use axum::extract::{Request, State};
-use axum::response::Response;
+use axum::{
+    extract::{Request, State},
+    response::Response,
+};
 use serde_json::json;
-use worker::Env;
+use worker::{Env, FormEntry};
 
 use crate::models::editor::archive::TABLES;
 use crate::services::accounts::access::authorize;
@@ -16,7 +18,7 @@ pub(crate) async fn import(State(env): State<Env>, req: Request) -> Result<Respo
     let db = Db::open(&env)?;
     let admin = authorize(&db, &req, &env).await?;
     let form = form(req, 24 * 1024 * 1024).await?;
-    let Some(worker::FormEntry::File(file)) = form.get("file") else {
+    let Some(FormEntry::File(file)) = form.get("file") else {
         return Err(Failure::input());
     };
     let (manifest, files) = unpack(&file.bytes().await?)?;

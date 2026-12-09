@@ -3,6 +3,7 @@ use url::Url;
 
 use atlas_interface::models::{Failure, Result};
 use atlas_interface::services::header;
+use worker::Env;
 
 pub(crate) struct Origin {
     pub value: String,
@@ -10,7 +11,7 @@ pub(crate) struct Origin {
 }
 
 impl Origin {
-    pub(crate) fn require(req: &Request, env: &worker::Env) -> Result<Self> {
+    pub(crate) fn require(req: &Request, env: &Env) -> Result<Self> {
         let claim = header(req.headers(), "origin");
         let actual = Url::parse(claim).map_err(|_| denied())?;
         let local = env
@@ -63,8 +64,7 @@ fn denied() -> Failure {
 
 #[cfg(all(test, not(target_arch = "wasm32")))]
 mod tests {
-    use axum::body::Body;
-    use axum::extract::Request;
+    use axum::{body::Body, extract::Request};
     use url::Url;
 
     use super::{local_loopback, same_local_host};

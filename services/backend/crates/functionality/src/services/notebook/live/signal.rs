@@ -2,7 +2,9 @@ use std::sync::Arc;
 
 use axum::{Extension, http::Uri};
 use serde_json::json;
-use worker::{Context, Env, Headers, Method, RequestInit, Stub, wasm_bindgen::JsValue};
+use worker::{
+    Context, Env, Headers, Method, Request, RequestInit, Stub, wasm_bindgen::JsValue,
+};
 
 use super::message;
 use crate::models::notebook::{Notice, PEER, Peer};
@@ -71,7 +73,7 @@ pub(crate) fn internal(
     path: &str,
     body: Option<String>,
     peer: Option<&Peer>,
-) -> worker::Result<worker::Request> {
+) -> worker::Result<Request> {
     let headers = Headers::new();
     let mut init = RequestInit::new();
 
@@ -88,5 +90,5 @@ pub(crate) fn internal(
     init.with_method(method).with_headers(headers);
     init.with_body(body.map(|text| JsValue::from_str(&text)));
 
-    worker::Request::new_with_init(&format!("https://notebook.room/{path}"), &init)
+    Request::new_with_init(&format!("https://notebook.room/{path}"), &init)
 }

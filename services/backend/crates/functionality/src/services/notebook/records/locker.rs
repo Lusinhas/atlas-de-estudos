@@ -3,6 +3,7 @@ use serde_json::{Value, json};
 use crate::models::notebook::Change;
 use atlas_infrastructure::services::crypto::Cipher;
 use atlas_interface::models::{Failure, Result};
+use worker::Env;
 
 const SECRET: &str = "ATLAS_NOTEBOOK_KEY";
 
@@ -12,7 +13,7 @@ pub(crate) struct Locker {
 }
 
 impl Locker {
-    pub(crate) fn open(env: &worker::Env, student: &str) -> Result<Self> {
+    pub(crate) fn open(env: &Env, student: &str) -> Result<Self> {
         let secret = env.secret(SECRET).map_err(|_| unavailable())?;
 
         Self::with_key(&secret.to_string(), student)

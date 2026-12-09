@@ -1,4 +1,4 @@
-use serde_json::json;
+use serde_json::{Value, json};
 use worker::D1PreparedStatement;
 
 use crate::services::accounts::{access::Identity as Editor, password, session};
@@ -9,7 +9,7 @@ pub(crate) async fn confirm(
     db: &Db,
     user: &session::Identity,
     current: &str,
-) -> Result<serde_json::Value> {
+) -> Result<Value> {
     let row = db
         .one(
             "SELECT u.password_hash,s.mfa_verified_at,s.remember_me,
@@ -67,7 +67,7 @@ pub(crate) fn session(
     db: &Db,
     token_hash: &str,
     user: &session::Identity,
-    row: &serde_json::Value,
+    row: &Value,
 ) -> Result<D1PreparedStatement> {
     db.sql(
         "INSERT INTO student_sessions

@@ -2,6 +2,7 @@ use serde_json::{Value, json};
 use worker::{D1PreparedStatement, Env};
 
 use crate::queries::accounts::site::record::{Brand, State};
+use crate::queries::accounts::site::store;
 use crate::services::accounts::{access::Identity, site::plan::Plan};
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::Result;
@@ -35,8 +36,8 @@ pub(crate) async fn statements(
     let mut statements = vec![current.guard(db)?];
 
     if let Some(image) = plan.image {
-        statements.push(crate::queries::accounts::site::store::register(db, &image)?);
-        crate::queries::accounts::site::store::put(env, image).await?;
+        statements.push(store::register(db, &image)?);
+        store::put(env, image).await?;
     }
 
     for (field, action) in plan.edits {
@@ -79,6 +80,7 @@ mod tests {
 
     use super::{CURRENT, SAVE};
     use crate::queries::accounts::site::store::ORPHANS;
+    use crate::queries::fixture;
 
     const MIGRATION: &str =
         include_str!("../../../../../../migrations/0128_identity.sql");
@@ -90,7 +92,7 @@ mod tests {
         "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210";
 
     fn database() -> Connection {
-        crate::queries::fixture::database()
+        fixture::database()
     }
 
     fn icon(

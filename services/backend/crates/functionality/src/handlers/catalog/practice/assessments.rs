@@ -11,9 +11,10 @@ use crate::services::catalog::practice::{
     form::{load, unavailable},
     grading::report,
 };
+use worker::Env;
 
 #[worker::send]
-pub async fn read(State(env): State<worker::Env>, Path(id): Path<String>) -> Reply {
+pub async fn read(State(env): State<Env>, Path(id): Path<String>) -> Reply {
     let mut form = load(&Store::open(&env)?, &id).await.map_err(|err| {
         if err.1 == "ASSESSMENT_CHANGED" {
             unavailable()
@@ -32,7 +33,7 @@ pub async fn read(State(env): State<worker::Env>, Path(id): Path<String>) -> Rep
 
 #[worker::send]
 pub async fn grade(
-    State(env): State<worker::Env>,
+    State(env): State<Env>,
     Path(id): Path<String>,
     Json(submission): Json<Value>,
 ) -> Reply {

@@ -8,6 +8,7 @@ use crate::{
 };
 use atlas_infrastructure::{queries::Store, services::batch::Shelf};
 use atlas_interface::models::Failure;
+use worker::js_sys::Date;
 
 pub(crate) struct Highlights {
     pub(crate) exams: Value,
@@ -76,5 +77,5 @@ pub(crate) fn labelled(
 }
 
 pub(crate) fn now() -> String {
-    worker::js_sys::Date::new_0().to_iso_string().into()
+    Date::new_0().to_iso_string().into()
 }

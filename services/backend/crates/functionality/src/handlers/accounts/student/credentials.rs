@@ -6,7 +6,9 @@ use axum::{
 use serde_json::json;
 use worker::Env;
 
+use crate::handlers::accounts::student::status;
 use crate::queries::accounts::student::credentials::{account, end};
+use crate::services::notebook::live;
 use crate::{
     queries::accounts::factors,
     services::accounts::{access::origin, password, policy, session},
@@ -33,8 +35,7 @@ pub(crate) async fn login(State(env): State<Env>, req: Request) -> Result<Respon
     let limiter = policy::limit(&db, &parts.headers, "login", &address).await?;
     let user = limiter.settle(account(&db, &address, guess).await).await?;
 
-    let policy =
-        crate::handlers::accounts::student::status::settings(&db, &env).await?;
+    let policy = status::settings(&db, &env).await?;
     if policy["emailVerificationRequired"] == true && user["email_verified"] != 1 {
         return Err(Failure(
             403,
@@ -65,7 +66,7 @@ pub(crate) async fn logout(State(env): State<Env>, req: Request) -> Result<Respo
 
         if let Some(student) = ended.as_ref().and_then(|row| row["student_id"].as_str())
         {
-            crate::services::notebook::live::close(&env, student, &token).await;
+            live::close(&env, student, &token).await;
         }
     }
 

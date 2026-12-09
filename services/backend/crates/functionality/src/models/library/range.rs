@@ -3,7 +3,7 @@ use axum::{
     http::{StatusCode, response::Builder},
     response::Response,
 };
-use worker::GetOptionsBuilder;
+use worker::{GetOptionsBuilder, Range};
 
 use super::{Conditions, conditions::interval};
 
@@ -24,7 +24,7 @@ pub(crate) fn window<'a>(
         .status(StatusCode::PARTIAL_CONTENT)
         .header("content-length", length)
         .header("content-range", format!("bytes {start}-{end}/{size}"));
-    let request = request.range(worker::Range::OffsetWithLength {
+    let request = request.range(Range::OffsetWithLength {
         offset: start,
         length,
     });

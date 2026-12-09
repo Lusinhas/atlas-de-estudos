@@ -1,3 +1,5 @@
+use crate::services::accounts::policy::access_required;
+use crate::services::accounts::policy::access_required_override;
 use crate::services::accounts::session;
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::Result;
@@ -31,11 +33,7 @@ pub async fn gate(
     }
 
     let db = Db::open(&env)?;
-    let restricted = crate::services::accounts::policy::access_required(
-        &db,
-        crate::services::accounts::policy::access_required_override(&env),
-    )
-    .await?;
+    let restricted = access_required(&db, access_required_override(&env)).await?;
 
     if restricted {
         session::identify(&db, &req, "full", &env).await?;

@@ -10,22 +10,21 @@ use atlas_interface::models::{Failure, Result};
 
 use crate::queries::accounts::factors::{activate, attempt, consume, save};
 
+use crate::queries::accounts::factors::methods;
 pub(crate) use code::valid_input;
 pub(crate) use login::CLAIM_TICK;
 pub(crate) use login::login;
+use worker::Env;
 
 const ENROLL: &str = "totp-enroll";
 
 pub(crate) async fn start(
-    env: &worker::Env,
+    env: &Env,
     db: &Db,
     student: &Identity,
     origin: &str,
 ) -> Result<Value> {
-    if crate::queries::accounts::factors::methods(db, &student.id)
-        .await?
-        .contains(&"totp")
-    {
+    if methods(db, &student.id).await?.contains(&"totp") {
         return Err(Failure::conflict());
     }
 
@@ -38,7 +37,7 @@ pub(crate) async fn start(
 }
 
 pub(crate) async fn finish(
-    env: &worker::Env,
+    env: &Env,
     db: &Db,
     student: &Identity,
     origin: &str,
@@ -59,7 +58,7 @@ pub(crate) async fn finish(
 }
 
 pub(crate) async fn verify(
-    env: &worker::Env,
+    env: &Env,
     db: &Db,
     student: &str,
     encrypted: &str,

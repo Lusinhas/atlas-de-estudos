@@ -1,10 +1,13 @@
-use axum::http::StatusCode;
-use axum::response::{IntoResponse, Response};
+use axum::{
+    Json,
+    http::StatusCode,
+    response::{IntoResponse, Response},
+};
 use serde_json::{Value, json};
 
 pub type Result<T> = std::result::Result<T, Failure>;
 
-pub type Reply = Result<axum::Json<Value>>;
+pub type Reply = Result<Json<Value>>;
 
 #[derive(Debug)]
 pub struct Failure(pub u16, pub &'static str, pub &'static str);
@@ -69,5 +72,5 @@ impl IntoResponse for Failure {
 }
 
 pub fn reply(status: u16, value: Value) -> Response {
-    (StatusCode::from_u16(status).unwrap(), axum::Json(value)).into_response()
+    (StatusCode::from_u16(status).unwrap(), Json(value)).into_response()
 }

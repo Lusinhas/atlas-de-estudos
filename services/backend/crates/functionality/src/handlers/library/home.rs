@@ -5,7 +5,7 @@ use axum::{
     response::{IntoResponse, Response},
 };
 use serde_json::json;
-use worker::{Env, send};
+use worker::{Env, js_sys::Date, send};
 
 use crate::{
     models::library::Visibility,
@@ -54,7 +54,7 @@ pub(crate) async fn health(State(env): State<Env>) -> Response {
     let result = Json(json!({
         "status": status,
         "version": "1",
-        "time": String::from(worker::js_sys::Date::new_0().to_iso_string()),
+        "time": String::from(Date::new_0().to_iso_string()),
         "services": {
             "database": if database { "up" } else { "down" },
             "storage": storage.name(),

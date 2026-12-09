@@ -1,6 +1,7 @@
 use passkey_auth::Challenge;
 use serde_json::{Value, json};
 
+use crate::services::accounts::ceremony;
 use crate::services::accounts::ceremony::response::encode;
 use crate::services::accounts::passkey::origin::Origin;
 use crate::services::accounts::session::Identity;
@@ -10,7 +11,7 @@ pub(crate) fn registration(
     student: &Identity,
     ids: Vec<Value>,
 ) -> Value {
-    let algorithms: Vec<_> = crate::services::accounts::ceremony::verifier(origin)
+    let algorithms: Vec<_> = ceremony::verifier(origin)
         .allowed_algs()
         .iter()
         .map(|alg| json!({"type": "public-key", "alg": alg}))

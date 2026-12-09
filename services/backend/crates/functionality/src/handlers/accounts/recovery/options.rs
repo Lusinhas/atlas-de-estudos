@@ -12,11 +12,12 @@ use atlas_interface::{
     services::json_body,
 };
 
+use crate::services::accounts::enrollment::recovery::require_delivery;
 use crate::services::accounts::enrollment::state::{Method, Reset, neutral};
 
 #[worker::send]
 pub(crate) async fn show(State(env): State<Env>, req: Request) -> Result<Response> {
-    crate::services::accounts::enrollment::recovery::require_delivery(&env)?;
+    require_delivery(&env)?;
     let origin = recovery::Origin::require(&req, &env)?;
     let db = Db::open(&env)?;
     let limiter = network_limit(&db, req.headers(), "reset-options").await?;

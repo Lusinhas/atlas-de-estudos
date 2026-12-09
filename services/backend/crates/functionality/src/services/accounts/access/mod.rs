@@ -9,27 +9,28 @@ use atlas_interface::services::{cookie as stored, header};
 use axum::extract::Request;
 pub(crate) use identity::Identity;
 use serde_json::json;
+use worker::Env;
 
-pub async fn authorize(db: &Db, req: &Request, env: &worker::Env) -> Result<Identity> {
+pub async fn authorize(db: &Db, req: &Request, env: &Env) -> Result<Identity> {
     delegated::authorize(db, req, env, false).await
 }
 
 pub(crate) async fn authorize_admin(
     db: &Db,
     req: &Request,
-    env: &worker::Env,
+    env: &Env,
 ) -> Result<Identity> {
     delegated::authorize(db, req, env, true).await
 }
 
-pub(crate) async fn staff(db: &Db, req: &Request, env: &worker::Env) -> Result<bool> {
+pub(crate) async fn staff(db: &Db, req: &Request, env: &Env) -> Result<bool> {
     delegated::staff(db, req, env).await
 }
 
 async fn legacy(
     db: &Db,
     req: &Request,
-    env: &worker::Env,
+    env: &Env,
     access_override: Option<bool>,
 ) -> Result<Identity> {
     let token = cookie(req, "atlas_admin_session");

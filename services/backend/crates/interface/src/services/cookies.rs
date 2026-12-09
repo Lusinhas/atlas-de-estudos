@@ -1,5 +1,8 @@
-use axum::http::{HeaderMap, HeaderValue, header::SET_COOKIE};
-use axum::response::Response;
+use axum::{
+    http::{HeaderMap, HeaderValue, header::SET_COOKIE},
+    response::Response,
+};
+use url::Url;
 
 use super::header;
 use crate::models::{Failure, Result};
@@ -21,7 +24,7 @@ pub fn cookie<'a>(headers: &'a HeaderMap, name: &str) -> Option<&'a str> {
 }
 
 fn secure(headers: &HeaderMap) -> bool {
-    let origin = url::Url::parse(header(headers, "origin")).ok();
+    let origin = Url::parse(header(headers, "origin")).ok();
     let local = origin.is_some_and(|url| {
         url.scheme() == "http"
             && matches!(url.host_str(), Some("127.0.0.1" | "localhost" | "[::1]"))
@@ -55,15 +58,15 @@ pub fn attach(
 
 #[cfg(test)]
 mod tests {
-    use axum::body::Body;
+    use axum::{body::Body, http::HeaderMap, response::Response};
 
     use super::{Cookie, attach, cookie};
 
     #[test]
     fn every_session_cookie_is_secure_unless_the_origin_is_local_http() {
         let issued = |origin: Option<&str>| {
-            let mut headers = axum::http::HeaderMap::new();
-            let mut response = axum::response::Response::new(Body::empty());
+            let mut headers = HeaderMap::new();
+            let mut response = Response::new(Body::empty());
             let session = Cookie {
                 name: "atlas_admin_session",
                 value: "token",
@@ -92,7 +95,7 @@ mod tests {
         }
 
         let local = issued(Some("http://localhost:8787"));
-        let mut headers = axum::http::HeaderMap::new();
+        let mut headers = HeaderMap::new();
 
         headers.insert("cookie", "a=1; atlas_admin_session=abc".parse().unwrap());
 

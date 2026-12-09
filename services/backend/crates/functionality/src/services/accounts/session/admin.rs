@@ -3,16 +3,16 @@ use atlas_infrastructure::queries::Db;
 use atlas_infrastructure::services::crypto::{hash, random};
 use atlas_interface::models::{Failure, Result, reply};
 use atlas_interface::services::{Cookie, attach};
-use axum::extract::Request;
+use axum::{extract::Request, response::Response};
 
-use axum::response::Response;
+use crate::services::accounts::access::Identity as Editor;
 use serde_json::{Value, json};
 
 pub async fn issue(
     db: &Db,
     req: &Request,
     user: &Value,
-    rotation: Option<(crate::services::accounts::access::Identity, String)>,
+    rotation: Option<(Editor, String)>,
     access_override: Option<bool>,
 ) -> Result<Response> {
     let session = random(32);

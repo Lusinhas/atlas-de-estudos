@@ -1,9 +1,10 @@
 use worker::Env;
 
+use crate::services::accounts::delivery;
 use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn available(env: &Env) -> bool {
-    crate::services::accounts::delivery::configured(env).is_ok()
+    delivery::configured(env).is_ok()
 }
 
 pub(crate) fn require_delivery(env: &Env) -> Result<()> {

@@ -99,13 +99,14 @@ mod tests {
     use serde_json::{Value, json};
 
     use super::{CREATE, FORGET, RENAME, found, keys, update};
+    use crate::queries::fixture;
 
     const SET: &str = "json_set(document, '$.check', json(?3))";
 
     const REMOVE: &str = "json_remove(document, '$.check')";
 
     fn database() -> Connection {
-        crate::queries::fixture::database()
+        fixture::database()
     }
 
     fn run(db: &Connection, sql: &str, args: &[Option<&str>]) {

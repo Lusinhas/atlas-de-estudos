@@ -1,12 +1,12 @@
-use worker::wasm_bindgen::JsCast;
+use serde::Serialize;
+use worker::{js_sys, wasm_bindgen::JsCast, web_sys::WorkerGlobalScope};
 
-#[derive(Clone, serde::Serialize)]
+#[derive(Clone, Serialize)]
 pub struct RequestId(String);
 
 impl RequestId {
     pub fn generate() -> Self {
-        let scope = worker::js_sys::global()
-            .unchecked_into::<worker::web_sys::WorkerGlobalScope>();
+        let scope = js_sys::global().unchecked_into::<WorkerGlobalScope>();
 
         Self(scope.crypto().expect("Worker crypto").random_uuid())
     }

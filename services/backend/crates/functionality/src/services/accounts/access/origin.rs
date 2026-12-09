@@ -1,10 +1,12 @@
 use atlas_interface::models::{Failure, Result};
 use atlas_interface::services::header;
 use axum::extract::Request;
+use url::Url;
+use worker::{Env, js_sys::Reflect, wasm_bindgen::JsValue};
 
-pub fn require(req: &Request, env: &worker::Env) -> Result<()> {
-    let key = worker::wasm_bindgen::JsValue::from_str("WEB_ORIGIN");
-    let binding = worker::js_sys::Reflect::get(env, &key).map_err(|_| denied())?;
+pub fn require(req: &Request, env: &Env) -> Result<()> {
+    let key = JsValue::from_str("WEB_ORIGIN");
+    let binding = Reflect::get(env, &key).map_err(|_| denied())?;
 
     if binding.is_undefined() {
         return check(req, None);
@@ -17,7 +19,7 @@ pub fn require(req: &Request, env: &worker::Env) -> Result<()> {
 pub(crate) fn check(req: &Request, configured: Option<&str>) -> Result<()> {
     let expected = match configured {
         Some(raw) => {
-            let parsed = url::Url::parse(raw).map_err(|_| denied())?;
+            let parsed = Url::parse(raw).map_err(|_| denied())?;
             let origin = parsed.origin().ascii_serialization();
 
             if !matches!(parsed.scheme(), "http" | "https")
@@ -63,8 +65,7 @@ fn denied() -> Failure {
 
 #[cfg(test)]
 mod tests {
-    use axum::body::Body;
-    use axum::extract::Request;
+    use axum::{body::Body, extract::Request};
 
     use super::check;
 

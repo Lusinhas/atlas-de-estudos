@@ -1,5 +1,7 @@
-use axum::extract::{Path, Request, State};
-use axum::response::Response;
+use axum::{
+    extract::{Path, Request, State},
+    response::Response,
+};
 use serde_json::Value;
 use worker::Env;
 
@@ -9,6 +11,7 @@ use crate::queries::editor::records::detail::detail;
 use crate::services::accounts::access::authorize;
 use crate::services::editor::records::prepare;
 use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::cache;
 use atlas_infrastructure::services::crypto::random;
 use atlas_interface::models::Result;
 use atlas_interface::services::{identifier, json_body};
@@ -43,7 +46,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
 
     batch.push(admin.audit(&db, action, section.name, &id)?);
     db.commit(batch).await?;
-    atlas_infrastructure::services::cache::changed();
+    cache::changed();
 
     read::respond(&db, section, &id, status).await
 }

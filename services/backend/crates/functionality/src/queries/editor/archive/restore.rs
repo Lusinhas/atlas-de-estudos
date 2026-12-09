@@ -105,13 +105,14 @@ pub(crate) mod tests {
 
     use super::{Command, commands};
     use crate::models::editor::archive::table;
+    use crate::queries::fixture;
     use crate::services::editor::intake::normalize;
 
     const ASSET: &str = "INSERT INTO assets(id,key,bucket,mime,alt,created_at)
         VALUES ('icone','media/icone.png','MEDIA','image/png','Frasco','2026')";
 
     pub(crate) fn database() -> Connection {
-        let db = crate::queries::fixture::database();
+        let db = fixture::database();
 
         db.execute_batch(ASSET).unwrap();
         db

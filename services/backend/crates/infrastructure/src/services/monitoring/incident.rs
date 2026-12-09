@@ -1,6 +1,7 @@
 use serde::Serialize;
 
 use atlas_interface::models::RequestId;
+use worker::{Env, web_sys::console};
 
 #[derive(Serialize)]
 #[serde(rename_all = "camelCase")]
@@ -57,7 +58,7 @@ impl<'a> Incident<'a> {
         }
     }
 
-    pub fn emit(&self, env: &worker::Env) {
+    pub fn emit(&self, env: &Env) {
         let flag = env
             .var("ATLAS_MONITORING")
             .ok()
@@ -68,7 +69,7 @@ impl<'a> Incident<'a> {
         }
 
         if let Ok(object) = serde_wasm_bindgen::to_value(self) {
-            worker::web_sys::console::error_1(&object);
+            console::error_1(&object);
         }
     }
 }

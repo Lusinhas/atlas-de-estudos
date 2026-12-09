@@ -4,7 +4,7 @@ use axum::{
     response::Response,
 };
 use serde_json::Value;
-use worker::{Bucket, Object};
+use worker::{Bucket, Object, ResponseBody, js_sys::Date};
 
 use crate::models::library::{Conditions, range::window};
 use atlas_infrastructure::queries::text;
@@ -16,7 +16,7 @@ pub(crate) async fn whole(bucket: &Bucket, row: &Value) -> Result<Response, Fail
         .execute()
         .await?
         .ok_or_else(Failure::missing)?;
-    let modified: worker::js_sys::Date = object.uploaded().into();
+    let modified: Date = object.uploaded().into();
     let response = base(row, &object.http_etag(), modified.to_utc_string().into())
         .header("content-length", object.size());
 
@@ -69,7 +69,7 @@ fn stream(object: &Object) -> Result<Body, Failure> {
     let data = object.body().ok_or_else(Failure::missing)?;
 
     Ok(match data.response_body()? {
-        worker::ResponseBody::Stream(stream) => Body::new(worker::Body::new(stream)),
+        ResponseBody::Stream(stream) => Body::new(worker::Body::new(stream)),
         _ => Body::empty(),
     })
 }

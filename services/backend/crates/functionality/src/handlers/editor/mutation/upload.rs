@@ -1,5 +1,7 @@
-use axum::extract::{Request, State};
-use axum::response::Response;
+use axum::{
+    extract::{Request, State},
+    response::Response,
+};
 use serde_json::json;
 use sha2::{Digest, Sha256};
 
@@ -10,16 +12,14 @@ use atlas_infrastructure::queries::Db;
 use atlas_infrastructure::services::crypto::random;
 use atlas_interface::models::{Failure, Result, reply};
 use atlas_interface::services::form;
+use worker::{Env, FormEntry};
 
 #[worker::send]
-pub(crate) async fn upload(
-    State(env): State<worker::Env>,
-    req: Request,
-) -> Result<Response> {
+pub(crate) async fn upload(State(env): State<Env>, req: Request) -> Result<Response> {
     let db = Db::open(&env)?;
     let admin = authorize(&db, &req, &env).await?;
     let form = form(req, 8 * 1024 * 1024).await?;
-    let Some(worker::FormEntry::File(file)) = form.get("file") else {
+    let Some(FormEntry::File(file)) = form.get("file") else {
         return Err(Failure::input());
     };
     let bytes = file.bytes().await?;

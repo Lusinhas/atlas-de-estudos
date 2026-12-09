@@ -1,6 +1,8 @@
+use crate::services::accounts::access::delegated;
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::Result;
 use serde_json::{Value, json};
+use worker::D1PreparedStatement;
 
 const AUDIT: &str = "INSERT INTO admin_audit_log
     (id,admin_id,action,resource_type,resource_id,metadata,created_at)
@@ -27,7 +29,7 @@ pub struct Identity {
 
 impl Identity {
     pub(crate) fn replace_student_session(&mut self, token_hash: String) {
-        self.csrf = crate::services::accounts::access::delegated::csrf(&token_hash);
+        self.csrf = delegated::csrf(&token_hash);
         self.session = token_hash;
     }
 
@@ -50,7 +52,7 @@ impl Identity {
         action: &str,
         resource: &str,
         id: &str,
-    ) -> Result<worker::D1PreparedStatement> {
+    ) -> Result<D1PreparedStatement> {
         let mut params = vec![
             self.id.clone(),
             json!(action),
@@ -62,7 +64,7 @@ impl Identity {
             params.push(json!(self.management));
             params.push(json!(self.access_override));
             params.push(json!(self.email_override));
-            crate::services::accounts::access::delegated::AUDIT
+            delegated::AUDIT
         } else {
             params.push(json!(self.access_override));
             AUDIT
@@ -74,10 +76,11 @@ impl Identity {
 
 #[cfg(all(test, not(target_arch = "wasm32")))]
 mod tests {
-    use rusqlite::{Connection, Result};
+    use crate::queries::fixture::database;
+    use rusqlite::{Connection, ErrorCode, Result};
 
     fn account() -> Connection {
-        let db = crate::queries::fixture::database();
+        let db = database();
         db.execute("UPDATE student_settings SET access_required=0", [])
             .unwrap();
         db.execute_batch(
@@ -145,7 +148,7 @@ mod tests {
             let error = rotate(&mut db).unwrap_err();
             assert_eq!(
                 error.sqlite_error_code(),
-                Some(rusqlite::ErrorCode::ConstraintViolation)
+                Some(ErrorCode::ConstraintViolation)
             );
             assert_eq!(outcome(&db), (false, 0));
         }

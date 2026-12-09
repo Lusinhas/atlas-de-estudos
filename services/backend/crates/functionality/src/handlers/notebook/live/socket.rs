@@ -15,6 +15,7 @@ use atlas_interface::{
     models::{Failure, Result},
     services::{header, queries},
 };
+use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
 #[worker::send]
 pub(crate) async fn connect(State(env): State<Env>, req: Request) -> Result<Response> {
@@ -51,9 +52,9 @@ fn admit(req: &Request, env: &Env, student: &Identity) -> Result<()> {
 }
 
 fn expiry(expires_at: &str) -> Result<u64> {
-    let format = time::format_description::well_known::Rfc3339;
-    let moment = time::OffsetDateTime::parse(expires_at, &format)
-        .map_err(|_| Failure::input())?;
+    let format = Rfc3339;
+    let moment =
+        OffsetDateTime::parse(expires_at, &format).map_err(|_| Failure::input())?;
 
     u64::try_from(moment.unix_timestamp_nanos() / 1_000_000)
         .map_err(|_| Failure::input())

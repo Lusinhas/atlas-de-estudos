@@ -1,19 +1,19 @@
 use axum::{
+    body::{Body, to_bytes},
+    extract::Request,
     http::{HeaderValue, StatusCode},
+    middleware::Next,
     response::{IntoResponse, Response},
 };
-use serde_json::json;
+use serde_json::{Value, json};
 
-use crate::models::RequestId;
+use crate::models::{Failure, RequestId};
 
 pub async fn missing() -> Response {
-    crate::models::Failure::missing().into_response()
+    Failure::missing().into_response()
 }
 
-pub async fn finish(
-    mut req: axum::extract::Request,
-    next: axum::middleware::Next,
-) -> Response {
+pub async fn finish(mut req: Request, next: Next) -> Response {
     let id = req
         .extensions_mut()
         .remove::<RequestId>()
@@ -25,10 +25,8 @@ pub async fn finish(
         && response.headers().get("content-range").is_none()
     {
         let (parts, body) = response.into_parts();
-        let bytes = axum::body::to_bytes(body, 2_000_000)
-            .await
-            .unwrap_or_default();
-        let parsed = serde_json::from_slice::<serde_json::Value>(&bytes);
+        let bytes = to_bytes(body, 2_000_000).await.unwrap_or_default();
+        let parsed = serde_json::from_slice::<Value>(&bytes);
         let mut value = parsed.unwrap_or_else(|_| {
             let code = match status {
                 StatusCode::METHOD_NOT_ALLOWED => "METHOD_NOT_ALLOWED",
@@ -43,8 +41,7 @@ pub async fn finish(
             error["requestId"] = json!(id.as_str());
         }
 
-        response =
-            Response::from_parts(parts, axum::body::Body::from(value.to_string()));
+        response = Response::from_parts(parts, Body::from(value.to_string()));
         response
             .headers_mut()
             .insert("content-type", HeaderValue::from_static("application/json"));

@@ -5,6 +5,7 @@ use worker::{D1PreparedStatement, Env};
 use super::{Ledger, normalize::clock};
 use crate::models::editor::archive::Table;
 use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::cache;
 use atlas_interface::models::{Failure, Result};
 
 pub struct Restoration<'a> {
@@ -62,7 +63,7 @@ impl<'a> Restoration<'a> {
 
         self.writes.push(audit);
         self.db.commit(self.writes).await?;
-        atlas_infrastructure::services::cache::changed();
+        cache::changed();
 
         Ok((self.counts, created))
     }

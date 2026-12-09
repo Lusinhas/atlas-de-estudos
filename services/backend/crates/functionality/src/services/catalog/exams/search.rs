@@ -4,6 +4,8 @@ use atlas_infrastructure::queries::{Filter, Store, text};
 use atlas_interface::models::{Failure, params::Params};
 
 use crate::queries::catalog::exams::{institutions, roster};
+use serde_json::Value;
+use unicode_normalization::char::is_combining_mark;
 
 pub(crate) async fn exams(
     db: &Store,
@@ -36,7 +38,7 @@ pub(crate) async fn exams(
     Ok(())
 }
 
-fn names<'a>(roster: &'a [serde_json::Value], words: &mut Vec<String>) -> Vec<&'a str> {
+fn names<'a>(roster: &'a [Value], words: &mut Vec<String>) -> Vec<&'a str> {
     let mut boards = Vec::new();
 
     for row in roster {
@@ -78,7 +80,7 @@ fn remove(words: &mut Vec<String>, name: &str) -> bool {
 fn normalized(value: &str) -> Vec<String> {
     value
         .nfkd()
-        .filter(|&c| !unicode_normalization::char::is_combining_mark(c))
+        .filter(|&c| !is_combining_mark(c))
         .collect::<String>()
         .split(|c: char| !c.is_alphanumeric())
         .filter(|part| !part.is_empty())
