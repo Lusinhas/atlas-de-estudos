@@ -28,7 +28,7 @@ test("a verificação leva o foco à primeira questão e o mantém após uma fal
   await page.unroute(assessment);
   await page.keyboard.press("Enter");
   const first = page.getByRole("group", { name: "Questão 1 de 3" });
-  await expect(first.locator("legend")).toBeFocused();
+  await expect(first.locator(":scope > legend")).toBeFocused();
   await page.keyboard.press("Tab");
   await expect(first.getByRole("radio").first()).toBeFocused();
 });
