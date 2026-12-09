@@ -75,12 +75,12 @@ test("a aula concluída também no treino ocupa uma linha do caderno", async ({
     const confirmation = page.getByRole("alertdialog");
     await confirmation.getByRole("button", { name: "Remover registro" }).click();
     await expect(
-      page.getByRole("heading", { name: "Comece seu caderno" }),
+      page.getByRole("heading", { name: "Nenhum registro no caderno" }),
     ).toBeVisible();
 
     await page.reload();
     await expect(
-      page.getByRole("heading", { name: "Comece seu caderno" }),
+      page.getByRole("heading", { name: "Nenhum registro no caderno" }),
     ).toBeVisible();
     await expect(records.getByRole("article")).toHaveCount(0);
   } finally {

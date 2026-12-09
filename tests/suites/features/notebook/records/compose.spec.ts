@@ -81,5 +81,7 @@ test("cancelar a anotação recolhe o painel sem gravar nada", async ({ page }) 
 
   await expect(toggle).toBeFocused();
   await expect(page.locator("#nb-compose")).toHaveAttribute("inert", "");
-  await expect(page.getByRole("heading", { name: "Comece seu caderno" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Nenhum registro no caderno" }),
+  ).toBeVisible();
 });

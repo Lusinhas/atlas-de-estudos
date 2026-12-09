@@ -69,7 +69,9 @@ test("a sincronização mostra o estado e apaga o caderno depois da confirmaçã
   const { token } = await student(site);
   await enter(context, site, token);
   await page.goto(`${site.origin}/caderno`);
-  await expect(page.getByRole("heading", { name: "Comece seu caderno" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Nenhum registro no caderno" }),
+  ).toBeVisible();
   await seed(page, [
     {
       collection: "note",
@@ -88,7 +90,9 @@ test("a sincronização mostra o estado e apaga o caderno depois da confirmaçã
   await expect(page.getByText("Caderno apagado.").first()).toBeVisible();
 
   await page.goto(`${site.origin}/caderno`);
-  await expect(page.getByRole("heading", { name: "Comece seu caderno" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Nenhum registro no caderno" }),
+  ).toBeVisible();
   await expect(page.getByText("Nota para apagar")).toHaveCount(0);
 });
 
@@ -99,7 +103,9 @@ test("o registro abre pela linha inteira e a remoção fica separada", async ({
   const { token } = await student(site);
   await enter(context, site, token);
   await page.goto(`${site.origin}/caderno`);
-  await expect(page.getByRole("heading", { name: "Comece seu caderno" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Nenhum registro no caderno" }),
+  ).toBeVisible();
   await seed(page, [
     {
       collection: "note",

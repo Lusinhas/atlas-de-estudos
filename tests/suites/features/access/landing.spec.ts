@@ -17,7 +17,7 @@ test("no início público, Entrar e Criar conta abrem a janela sobre a apresenta
   await expect(dialog).toBeVisible();
   await expect(page).toHaveURL(`${site.origin}/?acesso=entrar`);
   await expect(
-    page.getByRole("region", { name: "Seu mundo de estudos." }),
+    page.getByRole("region", { name: "Preparação para o vestibular" }),
   ).toBeAttached();
   await page.keyboard.press("Escape");
   await expectClosed(page, dialog);
@@ -43,7 +43,7 @@ test("o cartão de um caminho leva o destino para a janela", async ({ page, site
   const user = await learner(site);
   await page.goto(`${site.origin}/`);
   await page
-    .getByRole("region", { name: "Comece por um caminho" })
+    .getByRole("region", { name: "Seções de estudo" })
     .locator('a[href^="/?conta=entrar&next="]')
     .first()
     .click();

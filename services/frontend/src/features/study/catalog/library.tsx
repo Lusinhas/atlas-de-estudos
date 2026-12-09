@@ -5,7 +5,7 @@ import { PageHeader } from "~/ui/page";
 import { Courses } from "./courses";
 import { Filter } from "./filter";
 
-const description = "Explore as áreas de conhecimento e escolha sua próxima leitura.";
+const description = "Aulas organizadas por área de conhecimento e disciplina.";
 
 export function Library({ url, data }: { url: URL; data: Collection }) {
   const filters = libraryFilters(url);

@@ -18,7 +18,7 @@ export function EmptyBook({ pending = false }: { pending?: boolean }) {
       <EmptyState
         id="nb-empty-title"
         icon="notebook"
-        title="Comece seu caderno"
+        title="Nenhum registro no caderno"
         actions={<Starts />}
       >
         As anotações, as respostas, as aulas concluídas e os rascunhos aparecem aqui

@@ -8,15 +8,13 @@ export function Welcome({ guest = false }: { guest?: boolean }) {
     "Aulas, questões comentadas e provas originais dos vestibulares brasileiros.";
   const invitation = guest
     ? "Entre com sua conta de estudante para acessar o acervo."
-    : "Um só lugar para entender, praticar e revisar.";
+    : "Para guardar anotações e progresso, entre com sua conta.";
 
   return (
     <section className="welcome" data-area="study" aria-labelledby="atlas-titulo">
       <div className="welcome-copy">
         <h1 id="atlas-titulo">
-          Seu mundo
-          <br />
-          de <em>estudos.</em>
+          Preparação para o <em>vestibular</em>
         </h1>
         <p className="welcome-lead">{`${introduction} ${invitation}`}</p>
         <div className="actions">

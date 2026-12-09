@@ -57,7 +57,7 @@ test("somente o Início anônimo renderiza HTML no modo obrigatório", async () 
   const site = host(guest);
   const home = await site.get("/");
   const html = await home.text();
-  expect(html).toContain("Seu mundo");
+  expect(html).toContain("Preparação para o");
   expect(html).toContain("Conhecer o Atlas");
   expect(html).toContain("O cadastro está fechado");
   expect(html).not.toContain("O cadastro está aberto");
@@ -161,7 +161,7 @@ test("a capa pública continua disponível quando a sessão não responde", asyn
 
   expect(home.status).toBe(200);
   const html = await home.text();
-  expect(html).toContain("Seu mundo");
+  expect(html).toContain("Preparação para o");
   expect(html).not.toContain('type="password"');
 
   expect((await visit("/?conta=entrar")).status).toBe(503);
