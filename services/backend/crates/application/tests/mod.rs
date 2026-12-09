@@ -4,10 +4,12 @@ mod access;
 mod authorization;
 mod contracts;
 mod curriculum;
+mod factors;
 mod host;
 mod limits;
 mod notebook;
 mod openapi;
+mod practice;
 mod profile;
 mod recovery;
 mod roles;
@@ -18,6 +20,7 @@ mod site;
 fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
     let (fixture, site) = host::Fixture::start();
     openapi::verify(&site);
+    practice::verify(&site);
     contracts::catalog(&site);
     contracts::request_ids(&site);
 

@@ -121,6 +121,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [courses.rs](../../services/backend/crates/application/tests/curriculum/courses.rs) — Cria disciplinas com ícone predefinido, troca para imagem enviada, recusa cada caso inválido sem alterar o registro e lê o nome da categoria na listagem.
       - [public.rs](../../services/backend/crates/application/tests/curriculum/public.rs) — Confere `icon` e `category` no curso, na biblioteca, na aula, na trilha e no catálogo contra o OpenAPI e a proteção da imagem em uso.
       - [stages.rs](../../services/backend/crates/application/tests/curriculum/stages.rs) — Cria etapas, recusa identificador repetido e disciplina inexistente, vincula uma aula e recusa excluir disciplina com etapas e etapa com aulas.
+    - `factors/`
+      - [mod.rs](../../services/backend/crates/application/tests/factors/mod.rs) — Exige sessão completa, origem e senha para começar a inscrição de fatores e lista os fatores da conta.
+      - [passkey.rs](../../services/backend/crates/application/tests/factors/passkey.rs) — Começa a inscrição de passkey, recusa nome ausente, credencial forjada, repetição e confirmação sem desafio e exige fator recente para remover.
+      - [totp.rs](../../services/backend/crates/application/tests/factors/totp.rs) — Inscreve o TOTP com o código atual, consome o desafio após um código inválido, recusa segunda inscrição e remove o fator.
     - `host/`
       - [mod.rs](../../services/backend/crates/application/tests/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
       - [form.rs](../../services/backend/crates/application/tests/host/form.rs) — Monta o envio multipart de uma imagem com texto alternativo para o upload editorial.
@@ -131,7 +135,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [signin.rs](../../services/backend/crates/application/tests/limits/signin.rs) — Confere que as entradas certas nunca contam e que as senhas erradas bloqueiam só a rede que errou, sem bloquear a dona da conta em outra rede.
     - `notebook/`
       - [mod.rs](../../services/backend/crates/application/tests/notebook/mod.rs) — Monta as três contas de teste, roda o percurso completo do caderno com a exigência de login e, com a leitura aberta, só a recusa sem sessão e uma troca, e reúne os auxiliares de leitura, envio e erro.
-      - [access.rs](../../services/backend/crates/application/tests/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem nas gravações, pede WebSocket na rota em tempo real e confere o cache privado.
+      - [access.rs](../../services/backend/crates/application/tests/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem e JSON nas gravações, com `415 UNSUPPORTED_MEDIA_TYPE` para outro tipo, pede WebSocket na rota em tempo real e confere o cache privado.
       - [erase.rs](../../services/backend/crates/application/tests/notebook/erase.rs) — Apaga o caderno de uma conta, recebe as exclusões pelo cursor, recusa a versão antiga e preserva o caderno de outra conta.
       - [owner.rs](../../services/backend/crates/application/tests/notebook/owner.rs) — Recusa com `409 OWNER_MISMATCH` a leitura, o envio e a exclusão quando `X-Atlas-Student` traz outra conta ou vem vazio, sem alterar o caderno, e aceita a conta da sessão.
       - [records.rs](../../services/backend/crates/application/tests/notebook/records.rs) — Grava e lê registros cifrados, isola as contas, devolve conflitos, confirma repetições, pagina e recusa lotes, registros e parâmetros acima dos limites.
@@ -151,6 +155,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [facets.rs](../../services/backend/crates/application/tests/openapi/samples/facets.rs) — Valida contra o OpenAPI as facetas e a ordem `sort` de provas, propostas e modelos, confere as contagens sobre todo o acervo e os minutos de leitura do curso e da biblioteca.
         - [listing.rs](../../services/backend/crates/application/tests/openapi/samples/listing.rs) — Compara a visibilidade das seções, listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
         - [media.rs](../../services/backend/crates/application/tests/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
+    - `practice/`
+      - [mod.rs](../../services/backend/crates/application/tests/practice/mod.rs) — Expõe ao cenário principal os limites das rotas de prática.
+      - [limits.rs](../../services/backend/crates/application/tests/practice/limits.rs) — Confere `413` acima de 4 096 bytes na aferição e de 20 000 bytes no simulado, `INVALID_COUNT` fora de 1 a 60 questões e `INVALID_ATTEMPT` fora de 1 a 60 respostas.
     - `profile/`
       - [mod.rs](../../services/backend/crates/application/tests/profile/mod.rs) — Valida a privacidade dos nomes e as exigências de origem e sessão completa.
       - [names.rs](../../services/backend/crates/application/tests/profile/names.rs) — Exercita a atribuição concorrente, a consulta, a remoção e a liberação de nomes pelo Worker.
