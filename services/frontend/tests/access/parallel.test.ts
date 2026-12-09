@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 import worker from "~/application/server";
-import { bindings } from "../worker/requests";
+import { bindings } from "../support/requests";
 
 const student = {
   authenticated: true,

@@ -1,45 +1,17 @@
 import { afterAll, beforeAll, expect, spyOn, test } from "bun:test";
-import { IDBFactory } from "fake-indexeddb";
 import { eraseNotebook } from "~/features/sync/control";
 import { read, transaction } from "~/features/sync/database";
 import { Exchange } from "~/features/sync/exchange";
 import { entries, listRecords, saveNote } from "~/features/sync/local";
-import { writeOwner } from "~/features/sync/owner";
 import { database } from "~/features/sync/profile";
-import { NotebookServer, notes } from "../../support/server";
+import { Browser } from "../../support/browser";
+import { notes } from "../../support/pages";
+import { NotebookServer } from "../../support/server";
 
-const globals = ["window", "document", "indexedDB"] as const;
-const saved = globals.map((name) => Object.getOwnPropertyDescriptor(globalThis, name));
-const root = { dataset: { student: "ana" } as Record<string, string | undefined> };
+const browser = new Browser("ana");
 
-beforeAll(() => {
-  const values = {
-    window: new EventTarget(),
-    document: { documentElement: root },
-    indexedDB: new IDBFactory(),
-  };
-
-  for (const [name, value] of Object.entries(values)) {
-    Object.defineProperty(globalThis, name, { configurable: true, value });
-  }
-
-  writeOwner("ana");
-});
-
-afterAll(async () => {
-  writeOwner("");
-  await database().catch(() => undefined);
-
-  globals.forEach((name, index) => {
-    const original = saved[index];
-
-    if (original) {
-      Object.defineProperty(globalThis, name, original);
-    } else {
-      Reflect.deleteProperty(globalThis, name);
-    }
-  });
-});
+beforeAll(() => browser.install());
+afterAll(() => browser.restore());
 
 test("apagar o caderno limpa a cópia do aparelho e pede a exclusão da conta", async () => {
   await saveNote("question", "77", "Anotação para apagar");

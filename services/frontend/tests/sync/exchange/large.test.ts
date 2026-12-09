@@ -5,7 +5,8 @@ import { Exchange } from "~/features/sync/exchange";
 import { saveDraft } from "~/features/sync/local";
 import { database } from "~/features/sync/profile";
 import { Browser } from "../../support/browser";
-import { NotebookServer, notes } from "../../support/server";
+import { notes } from "../../support/pages";
+import { NotebookServer } from "../../support/server";
 
 const browser = new Browser("flora");
 const huge = "ação ".repeat(14_000);
