@@ -34,3 +34,21 @@ pub(crate) fn check_links(
 
     Ok(guards)
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use super::PARENTS;
+    use crate::queries::fixture::database;
+
+    #[test]
+    fn every_parent_guard_reads_an_existing_table() {
+        let db = database();
+
+        for (field, table) in PARENTS {
+            let query = format!("SELECT 1 FROM {table} WHERE id=?");
+            let found = db.prepare(&query).unwrap().exists(["ausente"]).unwrap();
+
+            assert!(!found, "{field}");
+        }
+    }
+}

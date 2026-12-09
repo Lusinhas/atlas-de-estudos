@@ -105,4 +105,48 @@ mod tests {
         assert!(check(&prepare("https://elsewhere.example"), Some(allowed)).is_err());
         assert!(check(&prepare(allowed), Some("")).is_err());
     }
+
+    #[test]
+    fn configured_origins_must_be_bare_http_addresses() {
+        let request = Request::builder()
+            .uri("/api/admin/login")
+            .header("Origin", "https://estudo.example")
+            .body(Body::empty())
+            .unwrap();
+
+        for configured in [
+            "https://estudo.example/painel",
+            "https://estudo.example/?x=1",
+            "ftp://estudo.example",
+            "estudo.example",
+        ] {
+            assert!(check(&request, Some(configured)).is_err(), "{configured}");
+        }
+    }
+
+    #[test]
+    fn hosts_without_a_scheme_assume_http_only_on_loopback() {
+        let prepare = |host: &str, origin: &str| {
+            Request::builder()
+                .uri("/api/admin/login")
+                .header("Host", host)
+                .header("Origin", origin)
+                .body(Body::empty())
+                .unwrap()
+        };
+
+        assert!(
+            check(&prepare("127.0.0.1:8787", "http://127.0.0.1:8787"), None).is_ok()
+        );
+        assert!(
+            check(&prepare("localhost:8787", "http://localhost:8787"), None).is_ok()
+        );
+        assert!(
+            check(&prepare("estudo.example", "https://estudo.example"), None).is_ok()
+        );
+        assert!(
+            check(&prepare("estudo.example", "http://estudo.example"), None).is_err()
+        );
+        assert!(check(&prepare("", ""), None).is_err());
+    }
 }

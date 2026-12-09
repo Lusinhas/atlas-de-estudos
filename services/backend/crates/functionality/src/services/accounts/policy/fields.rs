@@ -33,3 +33,52 @@ pub(crate) fn email(data: &Value) -> Result<String> {
 
     Ok(address.to_ascii_lowercase())
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use serde_json::json;
+
+    use super::email;
+
+    #[test]
+    fn addresses_are_trimmed_and_lowercased() {
+        let data = json!({"email": "  Ana.Lu+Atlas@Escola.Example.BR "});
+
+        assert_eq!(email(&data).unwrap(), "ana.lu+atlas@escola.example.br");
+    }
+
+    #[test]
+    fn malformed_or_oversized_addresses_are_refused() {
+        let local = format!("{}@example.test", "a".repeat(65));
+        let label = format!("ana@{}.test", "a".repeat(64));
+        let total = format!("ana@{}test", "abcdefgh.".repeat(28));
+
+        for address in [
+            "",
+            "   ",
+            "ana",
+            "@example.test",
+            "ana@",
+            "ana@localhost",
+            ".ana@example.test",
+            "ana.@example.test",
+            "a..na@example.test",
+            "ana lu@example.test",
+            "ana@-example.test",
+            "ana@example-.test",
+            "ana@example..test",
+            "ana@exa_mple.test",
+            "anã@example.test",
+            local.as_str(),
+            label.as_str(),
+            total.as_str(),
+        ] {
+            let error = email(&json!({"email": address})).unwrap_err();
+
+            assert_eq!(error.1, "INVALID_INPUT", "{address}");
+        }
+
+        assert!(email(&json!({"email": 7})).is_err());
+        assert!(email(&json!({})).is_err());
+    }
+}
