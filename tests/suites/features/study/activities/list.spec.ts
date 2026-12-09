@@ -3,7 +3,7 @@ import { enrol } from "~/platform/accounts";
 import { resolved } from "~/platform/browser";
 import { lesson } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
-import { expectAligned, expectApart, settle } from "./alignment";
+import { expectAligned, expectApart, expectColumn, settle } from "./alignment";
 
 test("a atividade do treino é uma linha de lista com a conclusão em caixa circular", async ({
   page,
@@ -37,6 +37,7 @@ test("a atividade do treino é uma linha de lista com a conclusão em caixa circ
       await expect(row.getByText("Ler aula", { exact: true })).toHaveCount(0);
       await settle(page);
       await expectAligned(page, row, name);
+      await expectColumn(page, row.getByText(title, { exact: true }));
 
       if (title === example) {
         await expect(check).not.toBeChecked();

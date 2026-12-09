@@ -18,6 +18,20 @@ export async function expectAligned(page: Page, row: Locator, name: Locator) {
     .toBe(page.viewportSize()?.width);
 }
 
+export async function expectColumn(page: Page, title: Locator) {
+  const stage = await page.locator("#training-stage").evaluate((heading) => {
+    const text = [...heading.childNodes].find((node) => node.nodeType === 3);
+    const range = document.createRange();
+
+    range.selectNodeContents(text ?? heading);
+    return range.getBoundingClientRect().left;
+  });
+  const box = await title.boundingBox();
+
+  expect(Math.abs((box?.x ?? 0) - stage)).toBeLessThanOrEqual(1);
+  await expect(title).toHaveCSS("font-weight", "500");
+}
+
 export async function expectApart(check: Locator, link: Locator) {
   const [box, row] = await Promise.all([check.boundingBox(), link.boundingBox()]);
 
