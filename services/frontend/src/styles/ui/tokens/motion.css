@@ -19,6 +19,7 @@
   --cadence-toast: 6s;
   --cadence-marquee: 192s;
   --hover-leave: 160ms;
+  --delay-busy: 240ms;
 }
 
 :root[data-motion="paused"] {

@@ -43,7 +43,11 @@
 
 .search-menu[aria-busy="true"] [role="listbox"] {
   opacity: 0.55;
-  transition-delay: var(--duration-quick);
+  transition-delay: var(--delay-busy);
+}
+
+.search-menu [aria-disabled="true"] {
+  cursor: default;
 }
 
 @media (forced-colors: active) {

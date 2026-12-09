@@ -64,7 +64,7 @@ Números em tabelas, horários e contagens usam algarismos tabulares. Não use c
 | `--duration-slow` | 260 ms | Janelas, gaveta do celular, expansão de painéis, deslizamento da seleção. |
 | `--duration-page` | 220 ms | Chegada de página: esmaecer e subir 8 px. |
 
-As curvas são `--ease-out` para entradas e cores, `--ease-in` para saídas, `--ease-snap` (`cubic-bezier(0.16, 1, 0.3, 1)`) para tudo que se desenrola, redimensiona ou desliza, `--ease-sheet` para a gaveta e `--ease-in-out` para trajetos contínuos. `--stagger` (24 ms) escalona no máximo seis itens. As cadências em laço são `--cadence-blink`, `--cadence-loading`, `--cadence-shimmer` e `--cadence-toast`.
+As curvas são `--ease-out` para entradas e cores, `--ease-in` para saídas, `--ease-snap` (`cubic-bezier(0.16, 1, 0.3, 1)`) para tudo que se desenrola, redimensiona ou desliza, `--ease-sheet` para a gaveta e `--ease-in-out` para trajetos contínuos. `--stagger` (24 ms) escalona no máximo seis itens. As cadências em laço são `--cadence-blink`, `--cadence-loading`, `--cadence-shimmer` e `--cadence-toast`. `--delay-busy` (240 ms) adia o esmaecimento de uma lista que espera a próxima resposta, para que respostas rápidas não pisquem; ele não zera com movimento reduzido, que só torna o esmaecimento imediato.
 
 A linguagem deriva da pesquisa sobre kyun.sh, adaptada à direção profissional:
 

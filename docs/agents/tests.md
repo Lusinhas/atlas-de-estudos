@@ -274,11 +274,15 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
       - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens, com a busca enviada pelo Enter. Em `/aulas`, confere que uma nova busca mantém a lista de aulas preenchida, sem recarregar a página.
     - **search/**
+      - **busy/**
+        - [held.ts](../../tests/suites/features/search/busy/held.ts) — Segura a resposta das sugestões para um termo e espera o pedido de outro.
+        - [keyboard.spec.ts](../../tests/suites/features/search/busy/keyboard.spec.ts) — Com a resposta segura, confere que as setas não escolhem uma sugestão antiga, que Enter envia o termo a `/busca` e que o clique numa sugestão para começar ocupada não abre nada.
+        - [motion.spec.ts](../../tests/suites/features/search/busy/motion.spec.ts) — Confere, quadro a quadro, que da primeira letra à primeira consulta o painel cresce sem tranco com “Buscando…” e o link para todos os resultados; que com movimento reduzido a lista ocupada esmaece depois de `--delay-busy`, sem transição.
+        - [stale.spec.ts](../../tests/suites/features/search/busy/stale.spec.ts) — Confere que uma resposta antiga não repõe as sugestões depois de mudar a consulta e que, enquanto a próxima consulta chega, as sugestões anteriores ficam na tela com `aria-busy` e esmaecidas, sem “Buscando…”.
       - **finder/**
         - [early.spec.ts](../../tests/suites/features/search/finder/early.spec.ts) — Confere que a busca conserva o texto digitado antes de o JavaScript carregar; que os campos de busca com texto não mostram o x nativo do navegador.
         - [field.ts](../../tests/suites/features/search/finder/field.ts) — Abre a busca do cabeçalho e confere que um campo conserva o texto digitado.
         - [keyboard.spec.ts](../../tests/suites/features/search/finder/keyboard.spec.ts) — Confere que a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape e que o tipo e o contexto de cada sugestão ficam separados por pontos.
-        - [stale.spec.ts](../../tests/suites/features/search/finder/stale.spec.ts) — Confere que uma resposta antiga não repõe as sugestões depois de mudar a consulta e que, enquanto a próxima consulta chega, as sugestões anteriores ficam na tela com `aria-busy` e esmaecidas, sem “Buscando…”.
       - **results/**
         - [empty.spec.ts](../../tests/suites/features/search/results/empty.spec.ts) — Confere que a busca sem resultados oferece atalhos para as seções do acervo; que sem termo, a página leva à busca do topo e mostra os atalhos.
         - [groups.spec.ts](../../tests/suites/features/search/results/groups.spec.ts) — Confere que a página de busca agrupa os resultados sem repetir o tipo da caixa e segue a ordem do teclado; que o filtro de tipo separa os resultados e conserva o termo.

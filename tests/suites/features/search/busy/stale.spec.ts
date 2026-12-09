@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { finder } from "./field";
+import { finder } from "~/features/search/finder/field";
 
 test("uma resposta antiga não repõe as sugestões depois de mudar a consulta", async ({
   page,

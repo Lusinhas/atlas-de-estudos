@@ -57,7 +57,7 @@ export function useMatches(text: string, visible: boolean) {
     return { ...ready, busy: false };
   }
 
-  return last.items.length
-    ? { ...last, busy: true }
-    : { items: [], label: "Buscando…", busy: true };
+  const label = last === starting || !last.items.length ? "Buscando…" : last.label;
+
+  return { items: last.items, label, busy: true };
 }

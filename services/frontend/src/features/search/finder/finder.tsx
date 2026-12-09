@@ -13,6 +13,7 @@ export function Finder({ initial }: { initial: string }) {
   const input = useRef<HTMLInputElement>(null);
   const cleared = useRef(false);
   const { items, label, busy } = useMatches(term, open === true);
+  const chosen = open && !busy ? items[active] : undefined;
   useSearchShortcut(input);
 
   useEffect(() => {
@@ -69,10 +70,11 @@ export function Finder({ initial }: { initial: string }) {
       setOpen(true);
 
       const forward = event.key === "ArrowDown";
-      setActive((current) => nextIndex(current, items.length, forward));
-    } else if (event.key === "Enter" && open && items[active]) {
+      const size = busy ? 0 : items.length;
+      setActive((current) => nextIndex(current, size, forward));
+    } else if (event.key === "Enter" && chosen) {
       event.preventDefault();
-      location.assign(items[active].href);
+      location.assign(chosen.href);
     }
   }
 
@@ -96,9 +98,7 @@ export function Finder({ initial }: { initial: string }) {
         aria-expanded={open === true}
         aria-controls="search-list"
         aria-autocomplete="list"
-        aria-activedescendant={
-          open && items[active] ? `search-result-${active}` : undefined
-        }
+        aria-activedescendant={chosen ? `search-result-${active}` : undefined}
         autoComplete="off"
         name="busca"
         placeholder="Buscar aulas, temas e questões"

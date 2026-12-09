@@ -16,7 +16,10 @@ interface Options {
 export function Options(props: Options) {
   const { open, items, active, setActive, label, busy, term } = props;
   const shown = items.map(({ href }) => href).join(" ");
-  const menu = useAnimatedSize<HTMLDivElement>(open ? `${shown}|${label}` : undefined);
+  const everything = term.trim().length >= 2;
+  const menu = useAnimatedSize<HTMLDivElement>(
+    open ? `${shown}|${label}|${everything}` : undefined,
+  );
 
   return (
     <div className="search-menu" inert={!open} aria-busy={busy || undefined} ref={menu}>
@@ -28,10 +31,12 @@ export function Options(props: Options) {
             tabIndex={-1}
             key={item.href}
             href={item.href}
-            aria-selected={i === active}
+            aria-selected={!busy && i === active}
+            aria-disabled={busy || undefined}
             id={`search-result-${i}`}
             data-invert=""
-            onMouseEnter={() => setActive(i)}
+            onMouseEnter={() => setActive(busy ? -1 : i)}
+            onClick={(event) => busy && event.preventDefault()}
           >
             <span className="cue">
               <Icon name={item.icon} size={16} />
@@ -55,7 +60,7 @@ export function Options(props: Options) {
           </a>
         ))}
       </div>
-      {term.trim().length >= 2 && (
+      {everything && (
         <a className="all-results" href={`/busca?busca=${encodeURIComponent(term)}`}>
           <Icon name="search" size={16} />
           Ver todos os resultados
