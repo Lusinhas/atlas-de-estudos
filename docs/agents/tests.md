@@ -83,7 +83,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [shortcuts.spec.ts](../../tests/suites/features/entry/links/shortcuts.spec.ts) — Confere que os atalhos do Início acompanham o botão Conhecer o Atlas com e sem movimento reduzido.
       - **protected/**
         - [login.spec.ts](../../tests/suites/features/entry/protected/login.spec.ts) — Confere que o login anuncia cada recusa no topo sem deslocar o botão Entrar.
-        - [visit.spec.ts](../../tests/suites/features/entry/protected/visit.spec.ts) — Confere que o visitante conhece o Atlas e escolhe quando entrar; que o aviso fecha sozinho depois que o botão perde o foco.
+        - [visit.spec.ts](../../tests/suites/features/entry/protected/visit.spec.ts) — Confere que o visitante conhece o Atlas e escolhe quando entrar; que o menu **Aparência** da barra pública abre sob o botão, dentro da tela, e acompanha a barra com a página rolada; que o aviso fecha sozinho depois que o botão perde o foco.
       - **proposal/**
         - [texts.spec.ts](../../tests/suites/features/entry/proposal/texts.spec.ts) — Edita os textos de apoio da proposta em campos de título e conteúdo, acrescenta um texto e confere na API os blocos gravados, com a figura preservada.
       - **records/**
