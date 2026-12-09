@@ -26,6 +26,10 @@ export function Setup({ catalog, start }: SetupProps) {
     setEmpty(false);
     warn(problem);
     if (problem) {
+      focusInvalid(
+        event.currentTarget,
+        invalidPlan(count, null) ? "count" : "duration",
+      );
       return;
     }
 
@@ -74,6 +78,14 @@ export function Setup({ catalog, start }: SetupProps) {
       <Guide plan={plan} />
     </section>
   );
+}
+
+function focusInvalid(form: HTMLFormElement, field: string) {
+  const control = form.elements.namedItem(field);
+
+  if (control instanceof HTMLInputElement) {
+    control.focus();
+  }
 }
 
 function query(plan: Plan, count: number) {

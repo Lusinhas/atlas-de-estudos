@@ -6,19 +6,27 @@ test("o simulado retoma a resposta e a corrige no servidor", async ({ page }) =>
   const count = page.getByRole("spinbutton", { name: "Número de questões" });
   const duration = page.getByRole("spinbutton", { name: "Duração (minutos)" });
   const fewer = page.getByRole("button", { name: "Reduzir o número de questões" });
+  const shorter = page.getByRole("button", { name: "Reduzir a duração" });
   const longer = page.getByRole("button", { name: "Aumentar a duração" });
 
   await count.fill("2");
-  await fewer.press("Enter");
   await expect(count).toHaveValue("1");
   await expect(fewer).toBeDisabled();
+  await duration.fill("2");
+  await shorter.press("Enter");
+  await expect(duration).toHaveValue("1");
+  await expect(shorter).toBeDisabled();
   await duration.fill("299");
   await longer.click();
   await expect(duration).toHaveValue("300");
   await expect(longer).toBeDisabled();
   await duration.fill("301");
+  await expect(duration).toHaveValue("300");
+  await expect(duration).toHaveAccessibleDescription("O limite é de 300 minutos.");
+  await duration.fill("0");
   await page.getByRole("button", { name: "Iniciar simulado" }).click();
   await expect(duration).toBeFocused();
+  await expect(page.getByRole("button", { name: "Iniciar simulado" })).toBeVisible();
   await duration.fill("30");
   await page.getByRole("button", { name: "Iniciar simulado" }).click();
 

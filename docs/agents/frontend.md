@@ -1193,7 +1193,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
 - [filters.tsx](../../services/frontend/src/features/simulations/setup/filters.tsx) — Preenche banca e disciplina lado a lado e calcula quantas questões o acervo oferece para a combinação escolhida.
-- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Apresenta os ajustes como linhas de um painel, sem os balões de validação do navegador, valida o plano, sorteia as questões com os filtros e inicia a sessão ou explica por que não foi possível.
+- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Apresenta os ajustes como linhas de um painel, sem os balões de validação do navegador, valida o plano e leva o foco ao campo inválido, sorteia as questões com os filtros e inicia a sessão ou explica por que não foi possível.
 - [plan.tsx](../../services/frontend/src/features/simulations/setup/plan.tsx) — Mantém o plano do simulado, limita o número padrão e o máximo do campo ao que o acervo oferece, mostra “N questões disponíveis”, os atalhos de duração e o interruptor de tempo livre, escreve a mensagem de cada limite e coloca as regras na coluna lateral, com o limite real de questões em **Como funciona**.
 - [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico controlado com redução, aumento, atalhos alcançáveis num controle segmentado e a dica descrita pelo campo, que dá lugar à mensagem do limite quando um número digitado passa dele e vira o limite; no toque, os botões de reduzir e aumentar têm 44 px de largura.
 
