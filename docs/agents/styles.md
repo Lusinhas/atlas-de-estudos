@@ -118,7 +118,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [editor/relation/](../../services/frontend/src/styles/editor/relation/)
 
 - [index.ts](../../services/frontend/src/styles/editor/relation/index.ts) — Carrega a lista de opções do campo de vínculo.
-- [list.css](../../services/frontend/src/styles/editor/relation/list.css) — Dá ao campo de vínculo a seta das listas de escolha e desenha a lista suspensa elevada, com entrada animada, a opção ativa sobre a sobreposição, a escolhida no cinza de seleção e o contexto em texto suave.
+- [list.css](../../services/frontend/src/styles/editor/relation/list.css) — Dá ao campo de vínculo a seta das listas de escolha e desenha a lista suspensa elevada, que se desenrola na entrada e se recolhe na saída como os outros menus, a opção ativa sobre a sobreposição, a escolhida no cinza de seleção e o contexto em texto suave.
 
 ### [editor/texts/](../../services/frontend/src/styles/editor/texts/)
 

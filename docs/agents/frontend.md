@@ -311,8 +311,8 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/utilities/](../../services/frontend/src/features/editor/utilities/)**
 
 - [index.ts](../../services/frontend/src/features/editor/utilities/index.ts) — Expõe o cadastro rápido de instituições e o envio de arquivos.
-- [panel.tsx](../../services/frontend/src/features/editor/utilities/panel.tsx) — Abre o formulário numa linha expansível acima da coleção, envia o cadastro da instituição ou o arquivo e oferece a edição do registro criado.
-- [reveal.ts](../../services/frontend/src/features/editor/utilities/reveal.ts) — Abre a linha expansível `#criar` e leva o foco a ela quando o endereço ou a ação **Criar registro** do cabeçalho e da **Visão geral** apontam para ela.
+- [panel.tsx](../../services/frontend/src/features/editor/utilities/panel.tsx) — Mostra, só quando **Criar registro** abre `#criar`, a caixa **Nova instituição** ou **Novo arquivo** acima da coleção, com cabeçalho, o formulário, **Cancelar** e, depois do envio, a edição do registro criado; a caixa entra e sai com movimento.
+- [reveal.ts](../../services/frontend/src/features/editor/utilities/reveal.ts) — Acompanha `#criar` no endereço e os cliques em **Criar registro**, abre a caixa de criação com o foco no título e, ao cancelar, tira `#criar` do endereço e devolve o foco à ação do cabeçalho.
 - [fields.tsx](../../services/frontend/src/features/editor/utilities/fields.tsx) — Declara os campos do envio de arquivos e do cadastro de instituições com suas dicas.
 
 **[features/exams/](../../services/frontend/src/features/exams/)**
@@ -330,7 +330,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/exams/booklet/index.ts) — Expõe a página do caderno e o contrato `Exam`.
 - [exam.ts](../../services/frontend/src/features/exams/booklet/exam.ts) — Define `Exam`, o contrato de edição com instituição, fase, tipo, ano, links e metadados do caderno.
-- [page.tsx](../../services/frontend/src/features/exams/booklet/page.tsx) — Apresenta a edição de prova com o título de banca e ano, o caminho pelo arquivo, a linha com caderno, fase e questões e a ação principal **Resolver em sequência**, que abre a primeira questão no contexto do caderno.
+- [page.tsx](../../services/frontend/src/features/exams/booklet/page.tsx) — Apresenta a edição de prova com o título de banca e ano, o caminho pelo arquivo, as etiquetas rotuladas **Caderno**, **Fase** e **Questões** e a ação principal **Resolver em sequência**, que abre a primeira questão no contexto do caderno.
 - [questions.tsx](../../services/frontend/src/features/exams/booklet/questions.tsx) — Lista as questões do caderno em um painel paginado com cabeçalho `.sheet-head`, com o número na margem, o trecho do enunciado como título, a âncora `q-<id>`, o contexto do caderno no link e o estado vazio do caderno ainda não separado em questões.
 - [rail.tsx](../../services/frontend/src/features/exams/booklet/rail.tsx) — Compõe a coluna lateral do caderno com instituição, ano, fase, caderno e questões e os acessos à prova original, ao gabarito e a **Montar simulado**.
 
@@ -447,7 +447,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Rotula o campo de senha e permite revelar e ocultar o valor com um botão associado ao campo. Numa senha nova, liga a digitação e o envio inválido à regra, descreve o campo pela regra desde o início e mantém parada a folha do celular com `useSteadySheet`.
 - [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mede o comprimento da senha nova, inclusive o tamanho máximo aceito, e desenha a regra numa abertura que só se desenrola quando há o que mostrar, com uma região discreta que anuncia o novo estado do comprimento.
 - [rule.ts](../../services/frontend/src/features/identity/password/rule.ts) — Guarda o estado da regra de uma senha nova: mostra a regra depois do primeiro caractere ou de um envio inválido, a recolhe quando o campo fica vazio e só anuncia o comprimento quando ele muda de faixa (curto, adequado ou longo demais).
-- [sheet.ts](../../services/frontend/src/features/identity/password/sheet.ts) — Prende a altura da janela de acesso no celular quando a senha nova recebe o foco ou é digitada, já com a altura da regra quando ela cabe, para que a regra se desenrole para baixo, dentro da folha, sem mover o campo nem esconder **Criar conta**, e solta a altura quando o envio é recusado, quando a janela fecha ou quando a tela deixa o tamanho de celular.
+- [sheet.ts](../../services/frontend/src/features/identity/password/sheet.ts) — Mede a altura da regra da senha nova e a guarda em `--rule-room`, que reserva esse espaço sob o campo na folha de acesso do celular desde a abertura, para que nem o foco nem a regra que se desenrola movam a folha, o campo ou **Criar conta**.
 
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 
@@ -786,7 +786,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [index.ts](../../services/frontend/src/features/practice/layout/index.ts) — Expõe o cabeçalho e o estado vazio das caixas, a coluna lateral, a linha de coleção e o bloco **Próximo passo** das telas de questões, provas, simulados e redação.
 - [rail.tsx](../../services/frontend/src/features/practice/layout/rail.tsx) — Oferece a coluna lateral das páginas de detalhe, os blocos com cabeçalho `.sheet-head`, que podem formar uma região nomeada, os dados rotulados em `.facts`, o dado único em `.fact` e as linhas de atalho, internas ou externas.
 - [row.tsx](../../services/frontend/src/features/practice/layout/row.tsx) — Desenha a linha clicável das coleções com `data-invert`, marcador opcional, âncora `q-<id>` para a volta à lista, título, linha de dados em `.meta` e ação, exporta a linha `.meta` e calcula o intervalo exibido de uma página.
-- [step.tsx](../../services/frontend/src/features/practice/layout/step.tsx) — Compõe o bloco **Próximo passo** que encerra as páginas de detalhe, com o resumo à esquerda e até três ações, a principal por último.
+- [step.tsx](../../services/frontend/src/features/practice/layout/step.tsx) — Compõe a caixa **Próximo passo** que encerra as páginas de detalhe, com o cabeçalho padrão, o resumo no cabeçalho e as ações numa linha, a principal por último.
 
 **[features/practice/routing/](../../services/frontend/src/features/practice/routing/)**
 
@@ -852,7 +852,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/questions/reader/](../../services/frontend/src/features/questions/reader/)**
 
 - [index.ts](../../services/frontend/src/features/questions/reader/index.ts) — Expõe a tela de resolução e os contratos de questão e alternativa.
-- [page.tsx](../../services/frontend/src/features/questions/reader/page.tsx) — Monta a página da questão com o caminho da lista ou do caderno, a abertura com disciplina, tipo e dificuldade, a folha da questão, pistas, resolução, anotações no lugar no celular e **Próximo passo**.
+- [page.tsx](../../services/frontend/src/features/questions/reader/page.tsx) — Monta a página da questão com o caminho da lista ou do caderno, a abertura com as etiquetas rotuladas **Disciplina**, **Tipo** e **Dificuldade**, a folha da questão, pistas, resolução, anotações no lugar no celular e **Próximo passo**.
 - [question.ts](../../services/frontend/src/features/questions/reader/question.ts) — Define o formato consumido pelo leitor para enunciado, alternativas, comentários, dados da prova e a sequência da lista ou do caderno.
 - [resources.tsx](../../services/frontend/src/features/questions/reader/resources.tsx) — Compõe a coluna lateral fixa com a região **Caderno da prova**, os acessos ao caderno e ao PDF e, no computador, as anotações.
 
@@ -867,9 +867,9 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/questions/sheet/](../../services/frontend/src/features/questions/sheet/)**
 
 - [index.ts](../../services/frontend/src/features/questions/sheet/index.ts) — Expõe a folha da questão, o roteiro de navegação e o bloco **Próximo passo** da questão.
-- [paper.tsx](../../services/frontend/src/features/questions/sheet/paper.tsx) — Monta a questão numa única caixa de caderno de prova: cabeçalho com número, banca e ano, fase, caderno e posição, material de apoio, enunciado, alternativas e rodapé de ações.
-- [route.ts](../../services/frontend/src/features/questions/sheet/route.ts) — Deriva da lista do banco, do caderno ou da falta de contexto o caminho da página, **Voltar à lista**, **Voltar ao banco** ou **Voltar ao caderno** com a âncora da linha, a questão anterior, a próxima e a posição.
-- [steps.tsx](../../services/frontend/src/features/questions/sheet/steps.tsx) — Apresenta **Questão anterior**, a volta à lista ou ao caderno e **Próxima questão** no bloco **Próximo passo**.
+- [paper.tsx](../../services/frontend/src/features/questions/sheet/paper.tsx) — Monta a questão numa única caixa de caderno de prova: cabeçalho com número, banca e ano, fase e caderno, material de apoio, enunciado, alternativas e rodapé de ações.
+- [route.ts](../../services/frontend/src/features/questions/sheet/route.ts) — Deriva da lista do banco, do caderno ou da falta de contexto o caminho da página, **Voltar à lista**, **Voltar ao banco** ou **Voltar ao caderno** com a âncora da linha, a questão anterior, a próxima e a posição, que só aparece em **Próximo passo**.
+- [steps.tsx](../../services/frontend/src/features/questions/sheet/steps.tsx) — Apresenta no bloco **Próximo passo** a volta à lista, ao banco ou ao caderno como ação discreta e o par **Questão anterior** | **Próxima questão** com setas, que mostra **Anterior** e **Próxima** quando falta largura e deixa indisponível a direção que não existe.
 
 **[features/questions/solution/](../../services/frontend/src/features/questions/solution/)**
 
@@ -1189,7 +1189,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
 - [filters.tsx](../../services/frontend/src/features/simulations/setup/filters.tsx) — Preenche banca e disciplina lado a lado e calcula quantas questões o acervo oferece para a combinação escolhida.
 - [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Apresenta os ajustes como linhas de um painel, valida o plano, sorteia as questões com os filtros e inicia a sessão ou explica por que não foi possível.
-- [plan.tsx](../../services/frontend/src/features/simulations/setup/plan.tsx) — Mantém o plano do simulado, limita o número padrão ao que o acervo oferece, mostra “N questões disponíveis”, os atalhos de duração e o interruptor de tempo livre, e coloca as regras na coluna lateral.
+- [plan.tsx](../../services/frontend/src/features/simulations/setup/plan.tsx) — Mantém o plano do simulado, limita o número padrão e o máximo do campo ao que o acervo oferece, mostra “N questões disponíveis”, os atalhos de duração e o interruptor de tempo livre, e coloca as regras na coluna lateral.
 - [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico controlado com redução, aumento, atalhos alcançáveis num controle segmentado e a dica descrita pelo campo; no toque, os botões de reduzir e aumentar têm 44 px de largura.
 
 </details>
@@ -1592,7 +1592,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
 - [index.ts](../../services/frontend/src/ui/header/order/index.ts) — Expõe o mapa de destinos da navegação e a ordem das páginas.
-- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), os atalhos pessoais da barra superior, com **Meu caderno**, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço. Também encontra a seção aberta a partir do endereço.
+- [sections.ts](../../services/frontend/src/ui/header/order/sections.ts) — Define as seções do menu lateral e suas subpáginas (Provas e Treinos), os atalhos pessoais da barra superior, com **Meu caderno**, o nome canônico de cada página de seção, usado no caminho das páginas de erro e no título do documento, e a escolha do destino mais específico para um endereço. Também encontra a seção aberta a partir do endereço; a questão aberta num caderno (`caderno` ou `examId`) marca **Arquivo de provas**.
 - [travel.ts](../../services/frontend/src/ui/header/order/travel.ts) — Ordena as seções e os atalhos, diz se uma navegação trocou de seção, para o foco ir ao conteúdo, e devolve a seção de um endereço para o caminho das páginas de erro.
 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
