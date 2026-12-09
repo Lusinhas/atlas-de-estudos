@@ -1,14 +1,19 @@
-use ureq::Agent;
-use ureq::http::Request;
+use std::time::Duration;
 
-pub type Response = ureq::http::Response<ureq::Body>;
+use serde::{Deserialize, Serialize};
+use serde_json::Value;
+use ureq::http::{Request, request::Builder};
+use ureq::{Agent, AsSendBody, Body};
+use url::Url;
+
+pub type Response = ureq::http::Response<Body>;
 
 pub struct Site {
     pub settings: Settings,
     agent: Agent,
 }
 
-#[derive(serde::Deserialize)]
+#[derive(Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct Settings {
     pub web_origin: Option<String>,
@@ -20,7 +25,7 @@ pub struct Settings {
     pub reset: Option<Reset>,
 }
 
-#[derive(serde::Deserialize)]
+#[derive(Deserialize)]
 pub struct Student {
     pub email: String,
     pub admin: String,
@@ -30,7 +35,7 @@ pub struct Student {
     pub verification: String,
 }
 
-#[derive(serde::Deserialize)]
+#[derive(Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct Reset {
     pub active: String,
@@ -43,7 +48,7 @@ impl Site {
     pub(super) fn from_frame(frame: &str) -> Self {
         let settings: Settings =
             serde_json::from_str(frame).expect("receive the fixture configuration");
-        let origin = url::Url::parse(&settings.origin).expect("valid fixture origin");
+        let origin = Url::parse(&settings.origin).expect("valid fixture origin");
 
         assert_eq!(origin.scheme(), "http");
         assert_eq!(origin.host_str(), Some("127.0.0.1"));
@@ -51,7 +56,7 @@ impl Site {
             .proxy(None)
             .max_redirects(0)
             .http_status_as_error(false)
-            .timeout_global(Some(std::time::Duration::from_secs(20)))
+            .timeout_global(Some(Duration::from_secs(20)))
             .build()
             .into();
 
@@ -81,7 +86,7 @@ impl Site {
         method: &str,
         path: &str,
         headers: &[(&str, &str)],
-        value: impl serde::Serialize,
+        value: impl Serialize,
     ) -> Response {
         let body = serde_json::to_vec(&value).expect("serialize request body");
         let typed = [&[("content-type", "application/json")][..], headers].concat();
@@ -129,9 +134,9 @@ impl Site {
 
     pub(super) fn send(
         &self,
-        mut request: ureq::http::request::Builder,
+        mut request: Builder,
         headers: &[(&str, &str)],
-        body: impl ureq::AsSendBody,
+        body: impl AsSendBody,
     ) -> Response {
         for &(name, value) in headers {
             request = request.header(name, value);
@@ -142,7 +147,7 @@ impl Site {
     }
 }
 
-pub fn json_body(mut response: Response) -> serde_json::Value {
+pub fn json_body(mut response: Response) -> Value {
     let body = response.body_mut().read_to_vec().expect("read HTTP body");
     serde_json::from_slice(&body).expect("valid JSON response")
 }

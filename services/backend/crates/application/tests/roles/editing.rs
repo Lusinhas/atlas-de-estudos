@@ -1,13 +1,13 @@
 use serde_json::json;
 
 use crate::{
-    contracts::Session,
+    contracts::{self, Session},
     host::{Site, json_body},
 };
 
 pub(super) fn verify(site: &Site, editor: &Session, path: &str) {
     let auth = super::headers(editor);
-    crate::contracts::edit(site, editor, &[("cookie", &editor.cookies)]);
+    contracts::edit(site, editor, &[("cookie", &editor.cookies)]);
     assert_eq!(site.get("/api/admin/student-settings", &auth).status(), 403);
     assert_eq!(site.get("/api/admin/students", &auth).status(), 403);
     super::patch(site, path, &auth, "admin", 403);

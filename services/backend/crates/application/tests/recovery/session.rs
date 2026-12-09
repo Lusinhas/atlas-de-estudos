@@ -1,12 +1,8 @@
 use serde_json::{Value, json};
 
-use crate::host::{Site, json_body};
+use crate::host::{Response, Site, json_body};
 
-pub(super) fn password_login(
-    site: &Site,
-    email: &str,
-    password: &str,
-) -> ureq::http::Response<ureq::Body> {
+pub(super) fn password_login(site: &Site, email: &str, password: &str) -> Response {
     site.write(
         "POST",
         "/api/student/login",
@@ -15,7 +11,7 @@ pub(super) fn password_login(
     )
 }
 
-pub(super) fn pending(response: ureq::http::Response<ureq::Body>) -> String {
+pub(super) fn pending(response: Response) -> String {
     assert_eq!(response.status(), 200);
     let cookie = response.headers()["set-cookie"]
         .to_str()

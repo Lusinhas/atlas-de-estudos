@@ -1,6 +1,6 @@
 use rusqlite::Connection;
 
-use crate::storage::{apply, migrations};
+use crate::storage::{apply, catalog, migrations};
 
 const VAULT: &str = "
     INSERT INTO vaults(id,auth_hash,created_at,last_seen_at)
@@ -59,7 +59,7 @@ fn upgraded() -> Connection {
 
 #[test]
 fn a_new_database_has_account_notebooks_and_no_vaults() {
-    let db = crate::storage::catalog().unwrap();
+    let db = catalog().unwrap();
 
     assert_eq!(
         tables(&db),

@@ -10,6 +10,7 @@ use sha2::{Digest, Sha256};
 use crate::{
     contracts::Session,
     host::{Fixture, Response, Site, json_body},
+    roles,
 };
 
 const ADMIN: &str = "/api/admin/site";
@@ -51,8 +52,8 @@ impl Viewers {
 
         Self {
             student: format!("atlas_student_session={}", accounts.session),
-            editor: crate::roles::panel(site, &accounts.publisher, "editor"),
-            admin: crate::roles::panel(site, &accounts.admin, "admin"),
+            editor: roles::panel(site, &accounts.publisher, "editor"),
+            admin: roles::panel(site, &accounts.admin, "admin"),
         }
     }
 }

@@ -1,6 +1,6 @@
-use rusqlite::Result;
+use rusqlite::{ErrorCode, Result};
 
-use super::super::storage::catalog;
+use crate::storage::catalog;
 
 #[test]
 fn exam_memberships_retain_their_own_number_and_answer() -> Result<()> {
@@ -31,7 +31,7 @@ fn exam_memberships_retain_their_own_number_and_answer() -> Result<()> {
 
     assert_eq!(
         error.sqlite_error_code(),
-        Some(rusqlite::ErrorCode::ConstraintViolation)
+        Some(ErrorCode::ConstraintViolation)
     );
 
     Ok(())

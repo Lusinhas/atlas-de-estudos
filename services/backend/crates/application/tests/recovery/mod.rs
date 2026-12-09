@@ -7,7 +7,7 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use serde_json::{Value, json};
 use totp_rs::{Builder, Secret};
 
-use crate::host::{Fixture, Site, json_body};
+use crate::host::{Fixture, Response, Site, json_body};
 
 const OPTIONS: &str = "/api/student/password/reset/options";
 const COMPLETE: &str = "/api/student/password/reset/complete";
@@ -85,7 +85,7 @@ fn reject(site: &Site, token: &str) {
     assert_invalid(response);
 }
 
-fn assert_invalid(response: ureq::http::Response<ureq::Body>) {
+fn assert_invalid(response: Response) {
     assert_eq!(response.status(), 400);
     assert_eq!(json_body(response)["error"]["code"], "RESET_INVALID");
 }

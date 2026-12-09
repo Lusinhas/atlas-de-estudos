@@ -1,6 +1,6 @@
 use atlas_infrastructure::services::monitoring::Incident;
 use atlas_interface::models::RequestId;
-use worker::{Env, event, web_sys};
+use worker::{Context, Env, ResponseBuilder, event, web_sys};
 
 use crate::services::dispatch;
 
@@ -8,7 +8,7 @@ use crate::services::dispatch;
 async fn fetch(
     request: web_sys::Request,
     env: Env,
-    context: worker::Context,
+    context: Context,
 ) -> worker::Result<web_sys::Response> {
     let id = RequestId::generate();
     let (response, dependency) = dispatch(request, env.clone(), id.clone(), context)
@@ -28,7 +28,7 @@ async fn fetch(
 }
 
 fn unavailable(id: &RequestId) -> web_sys::Response {
-    let response: web_sys::Response = worker::ResponseBuilder::new()
+    let response: web_sys::Response = ResponseBuilder::new()
         .with_status(500)
         .fixed(b"INTERNAL SERVER ERROR".to_vec())
         .into();

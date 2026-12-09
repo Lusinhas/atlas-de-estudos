@@ -1,11 +1,12 @@
 use std::collections::BTreeSet;
-use std::path::Path;
+use std::fs;
+use std::path::{Path, PathBuf};
 
 pub(crate) fn declared() -> BTreeSet<(String, String)> {
     let mut found = BTreeSet::new();
 
     for file in sources(Path::new("../functionality/src")) {
-        let text = std::fs::read_to_string(&file).unwrap();
+        let text = fs::read_to_string(&file).unwrap();
 
         for (start, _) in text.match_indices(".route(") {
             let call = call(&text[start + ".route(".len()..]);
@@ -25,10 +26,9 @@ pub(crate) fn declared() -> BTreeSet<(String, String)> {
 }
 
 pub(crate) fn collections() -> BTreeSet<String> {
-    let catalog = std::fs::read_to_string(
-        "../functionality/src/models/editor/records/section.rs",
-    )
-    .unwrap();
+    let catalog =
+        fs::read_to_string("../functionality/src/models/editor/records/section.rs")
+            .unwrap();
 
     catalog
         .split("section!(")
@@ -38,10 +38,10 @@ pub(crate) fn collections() -> BTreeSet<String> {
         .collect()
 }
 
-fn sources(dir: &Path) -> Vec<std::path::PathBuf> {
+fn sources(dir: &Path) -> Vec<PathBuf> {
     let mut files = Vec::new();
 
-    for entry in std::fs::read_dir(dir).unwrap() {
+    for entry in fs::read_dir(dir).unwrap() {
         let path = entry.unwrap().path();
 
         if path.is_dir() {

@@ -2,6 +2,7 @@ use serde_json::json;
 
 use super::{Viewers, change, headers, lesson, refused};
 use crate::host::{Site, json_body};
+use crate::{access, contracts};
 
 const STRATEGY: &str = "/api/strategies/estrategias-de-prova/mapa";
 
@@ -44,10 +45,10 @@ pub(super) fn shared(site: &Site, viewers: &Viewers) {
 }
 
 pub(super) fn open(site: &Site) {
-    let legacy = crate::contracts::login(site);
+    let legacy = contracts::login(site);
     let auth = headers(&legacy);
     let accounts = site.settings.student.as_ref().unwrap();
-    let staff = crate::access::login(site, &accounts.admin, false);
+    let staff = access::login(site, &accounts.admin, false);
     let student = format!("atlas_student_session={}", accounts.session);
     let learner = [("cookie", student.as_str())];
 

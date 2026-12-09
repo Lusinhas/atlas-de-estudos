@@ -2,7 +2,7 @@ use serde_json::{Value, json};
 
 use super::{ADMIN, PUBLIC, change, headers, identity, png, upload};
 use crate::{
-    contracts::Session,
+    contracts::{self, Session},
     host::{Site, json_body},
 };
 
@@ -32,7 +32,7 @@ pub(super) fn defaults(site: &Site, admin: &Session) {
 }
 
 pub(super) fn open(site: &Site) {
-    let session = crate::contracts::login(site);
+    let session = contracts::login(site);
     let public = site.get(PUBLIC, &[]);
 
     assert_eq!(public.headers()["cache-control"], SHARED);

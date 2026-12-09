@@ -1,12 +1,13 @@
 use serde_json::json;
 
 use super::{CHANGES, code};
+use crate::access;
 use crate::host::Site;
 
 pub(super) fn required(site: &Site, student: &str) {
     let settings = site.settings.student.as_ref().unwrap();
     let expired = format!("atlas_student_session={}", settings.expired);
-    let pending = crate::access::login(site, &settings.email, true);
+    let pending = access::login(site, &settings.email, true);
     let record = json!({"records": [{"id": "a", "collection": "note", "payload": 1}]});
 
     for cookie in ["", expired.as_str(), pending.as_str()] {

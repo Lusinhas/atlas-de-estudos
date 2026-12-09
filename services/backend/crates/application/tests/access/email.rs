@@ -1,6 +1,9 @@
 use serde_json::json;
 
+use super::policy::verification_locked;
 use crate::host::{Fixture, Site, json_body};
+use crate::limits::NETWORK;
+use crate::roles;
 
 pub(crate) fn verify(site: &Site) {
     let student = site.settings.student.as_ref().unwrap();
@@ -38,7 +41,7 @@ fn rate_limit(site: &Site, path: &str) {
     let fresh = [("cf-connecting-ip", "192.0.2.42")];
     let body = json!({"token": "z".repeat(64)});
 
-    for _ in 0..crate::limits::NETWORK {
+    for _ in 0..NETWORK {
         let response = site.write("POST", path, &blocked, &body);
 
         assert_eq!(response.status(), 400);
@@ -92,7 +95,7 @@ fn rotate_password(site: &Site, email: &str, full: &str) {
 }
 
 fn unavailable_sender(site: &Site, admin_email: &str) {
-    let administrator = crate::roles::panel(site, admin_email, "admin");
+    let administrator = roles::panel(site, admin_email, "admin");
     let headers = [
         ("cookie", administrator.cookies.as_str()),
         ("x-csrf-token", administrator.csrf.as_str()),
@@ -126,12 +129,12 @@ fn runtime_opening_preserves_required_email_verification() {
 fn runtime_verification_requires_email_with_a_persisted_disabled_policy() {
     let (fixture, site) = Fixture::email("invalid", false);
     let student = site.settings.student.as_ref().unwrap();
-    let administrator = crate::roles::panel(&site, &student.admin, "admin");
+    let administrator = roles::panel(&site, &student.admin, "admin");
     let headers = [
         ("cookie", administrator.cookies.as_str()),
         ("x-csrf-token", administrator.csrf.as_str()),
     ];
-    super::policy::verification_locked(&site, &headers, false);
+    verification_locked(&site, &headers, false);
 
     let blocked = site.write(
         "POST",
@@ -153,12 +156,12 @@ fn runtime_verification_requires_email_with_a_persisted_disabled_policy() {
 fn runtime_verification_allows_unconfirmed_students_when_disabled() {
     let (fixture, site) = Fixture::email("0", true);
     let student = site.settings.student.as_ref().unwrap();
-    let administrator = crate::roles::panel(&site, &student.admin, "admin");
+    let administrator = roles::panel(&site, &student.admin, "admin");
     let headers = [
         ("cookie", administrator.cookies.as_str()),
         ("x-csrf-token", administrator.csrf.as_str()),
     ];
-    super::policy::verification_locked(&site, &headers, true);
+    verification_locked(&site, &headers, true);
 
     let address = "cadastro-sem-verificacao@example.invalid";
     let created = site.write(

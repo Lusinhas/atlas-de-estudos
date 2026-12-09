@@ -6,11 +6,12 @@ mod session;
 use serde_json::{Value, json};
 
 use crate::host::{Fixture, Site, json_body};
+use crate::roles;
 pub(super) use email::verify as email;
 
 pub(super) fn restricted(site: &Site) {
     session::restricted(site);
-    let administrator = crate::roles::verify(site);
+    let administrator = roles::verify(site);
     let headers = [
         ("cookie", administrator.cookies.as_str()),
         ("x-csrf-token", administrator.csrf.as_str()),
@@ -43,7 +44,7 @@ pub(crate) fn login(site: &Site, email: &str, pending: bool) -> String {
 fn runtime_opening_preserves_stored_settings_and_allows_student_registration() {
     let (fixture, site) = Fixture::registration(false, "1");
     let student = site.settings.student.as_ref().unwrap();
-    let administrator = crate::roles::panel(&site, &student.admin, "admin");
+    let administrator = roles::panel(&site, &student.admin, "admin");
     let headers = [
         ("cookie", administrator.cookies.as_str()),
         ("x-csrf-token", administrator.csrf.as_str()),

@@ -3,7 +3,7 @@ mod courses;
 mod public;
 mod stages;
 
-use base64::Engine;
+use base64::{Engine, engine::general_purpose::STANDARD};
 use serde_json::Value;
 
 use crate::contracts::Session;
@@ -31,7 +31,7 @@ pub fn verify(site: &Site, session: &Session) {
 }
 
 fn upload(site: &Site, auth: &[(&str, &str)]) -> String {
-    let engine = base64::engine::general_purpose::STANDARD;
+    let engine = STANDARD;
     let bytes = engine.decode(PNG).unwrap();
     let response = site.upload("/api/admin/assets", auth, "Frasco", &bytes);
 

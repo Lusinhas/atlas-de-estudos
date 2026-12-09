@@ -1,5 +1,6 @@
 use serde_json::json;
 
+use crate::contracts;
 use crate::host::{Fixture, Response, Site, json_body};
 
 const PATH: &str = "/api/admin/student-settings";
@@ -53,7 +54,7 @@ pub(super) fn configure(site: &Site, editor: &[(&str, &str)]) {
     assert_eq!(site.get("/api/openapi.json", &[]).status(), 200);
     assert_eq!(site.get(path, editor).status(), 401);
 
-    let legacy = crate::contracts::login(site);
+    let legacy = contracts::login(site);
     let legacy_headers = [
         ("cookie", legacy.cookies.as_str()),
         ("x-csrf-token", legacy.csrf.as_str()),
@@ -103,7 +104,7 @@ pub(super) fn verification_locked(site: &Site, headers: &[(&str, &str)], stored:
 #[test]
 fn runtime_access_opening_preserves_stored_policy_and_legacy_admin_guards() {
     let (fixture, site) = Fixture::access("0");
-    let administrator = crate::contracts::login(&site);
+    let administrator = contracts::login(&site);
     let headers = [
         ("cookie", administrator.cookies.as_str()),
         ("x-csrf-token", administrator.csrf.as_str()),
@@ -128,6 +129,6 @@ fn runtime_access_opening_preserves_stored_policy_and_legacy_admin_guards() {
     }
 
     assert_eq!(site.get("/api/catalog", &[]).status(), 200);
-    crate::contracts::rotate(&site, &administrator);
+    contracts::rotate(&site, &administrator);
     fixture.finish();
 }

@@ -1,15 +1,22 @@
+use serde::Serialize;
+use serde_json::json;
+use ureq::http::HeaderMap;
+
+use crate::host::{Fixture, Site, json_body};
+use crate::{access, roles};
+
 pub struct Session {
     pub cookies: String,
     pub csrf: String,
 }
 
-#[derive(serde::Serialize)]
+#[derive(Serialize)]
 struct Credentials<'a> {
     username: &'a str,
     password: &'a str,
 }
 
-pub fn login(site: &crate::host::Site) -> Session {
+pub fn login(site: &Site) -> Session {
     assert_eq!(site.get("/api/admin/me", &[]).status(), 401);
     let valid = Credentials {
         username: &site.settings.editor,
@@ -30,7 +37,7 @@ pub fn login(site: &crate::host::Site) -> Session {
 
     assert_eq!(response.status(), 200);
     let cookies = cookie_header(response.headers());
-    let data = crate::host::json_body(response);
+    let data = json_body(response);
     let csrf = data["csrfToken"].as_str().expect("CSRF token").to_owned();
 
     assert!(!csrf.is_empty());
@@ -38,24 +45,21 @@ pub fn login(site: &crate::host::Site) -> Session {
     Session { cookies, csrf }
 }
 
-pub fn rotate(site: &crate::host::Site, session: &Session) {
+pub fn rotate(site: &Site, session: &Session) {
     let headers = [
         ("cookie", session.cookies.as_str()),
         ("x-csrf-token", session.csrf.as_str()),
     ];
     let path = "/api/admin/password";
-    let weak = serde_json::json!({
+    let weak = json!({
         "currentPassword": site.settings.password,
         "newPassword": "qwertyuiopasdfghjkl"
     });
     let refused = site.write("POST", path, &headers, weak);
     assert_eq!(refused.status(), 400);
-    assert_eq!(
-        crate::host::json_body(refused)["error"]["code"],
-        "PASSWORD_POLICY"
-    );
+    assert_eq!(json_body(refused)["error"]["code"], "PASSWORD_POLICY");
 
-    let body = serde_json::json!({
+    let body = json!({
         "currentPassword": site.settings.password,
         "newPassword": "Mapa e bússola na biblioteca"
     });
@@ -69,7 +73,7 @@ pub fn rotate(site: &crate::host::Site, session: &Session) {
     assert_eq!(site.get(me, &[("cookie", &fresh)]).status(), 200);
 }
 
-fn cookie_header(headers: &ureq::http::HeaderMap) -> String {
+fn cookie_header(headers: &HeaderMap) -> String {
     let fields: Vec<_> = headers
         .get_all("set-cookie")
         .iter()
@@ -100,11 +104,11 @@ fn cookie_header(headers: &ureq::http::HeaderMap) -> String {
 
 #[test]
 fn delegated_password_change_replaces_old_sessions_and_csrf() {
-    let (fixture, site) = crate::host::Fixture::restricted(false);
+    let (fixture, site) = Fixture::restricted(false);
     let publisher = &site.settings.student.as_ref().unwrap().publisher;
-    let editor = crate::roles::panel(&site, publisher, "editor");
-    let second = crate::access::login(&site, publisher, false);
-    let request = serde_json::json!({
+    let editor = roles::panel(&site, publisher, "editor");
+    let second = access::login(&site, publisher, false);
+    let request = json!({
         "currentPassword":site.settings.password,
         "newPassword":"Aquarelas na oficina de sábado"
     });
@@ -119,7 +123,7 @@ fn delegated_password_change_replaces_old_sessions_and_csrf() {
     assert!(cookie.starts_with("atlas_student_session="));
     assert!(!cookie.contains("Max-Age="));
     let cookies = cookie.split(';').next().unwrap().to_owned();
-    let session = crate::host::json_body(response);
+    let session = json_body(response);
     let csrf = session["csrfToken"].as_str().unwrap().to_owned();
     assert_ne!(editor.csrf, csrf);
     for old in [&editor.cookies, &second] {
@@ -128,13 +132,13 @@ fn delegated_password_change_replaces_old_sessions_and_csrf() {
 
     let me = site.get("/api/admin/me", &[("cookie", &cookies)]);
     assert_eq!(me.status(), 200);
-    assert_eq!(crate::host::json_body(me), session);
+    assert_eq!(json_body(me), session);
     let headers = [
         ("cookie", cookies.as_str()),
         ("x-csrf-token", csrf.as_str()),
     ];
     assert_eq!(
-        site.write("POST", "/api/admin/logout", &headers, serde_json::json!({}))
+        site.write("POST", "/api/admin/logout", &headers, json!({}))
             .status(),
         200
     );

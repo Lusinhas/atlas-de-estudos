@@ -2,7 +2,8 @@ use std::collections::BTreeSet;
 
 use serde_json::Value;
 
-use super::coverage::is_method;
+use super::coverage::{is_method, security};
+use super::privacy::components;
 
 pub(super) fn validate(doc: &Value) {
     let official: Value = serde_json::from_str(include_str!("schema.json")).unwrap();
@@ -19,7 +20,7 @@ pub(super) fn validate(doc: &Value) {
         jsonschema::draft202012::meta::validate(schema)
             .unwrap_or_else(|error| panic!("invalid component {name}: {error}"));
     }
-    super::privacy::components(doc);
+    components(doc);
     references(doc, doc);
 
     let mut ids = BTreeSet::new();
@@ -38,7 +39,7 @@ pub(super) fn validate(doc: &Value) {
                 assert!(ids.insert(id), "duplicate operationId {id}");
             }
             parameters(item, op, path);
-            super::coverage::security(doc, op, path);
+            security(doc, op, path);
         }
     }
 }

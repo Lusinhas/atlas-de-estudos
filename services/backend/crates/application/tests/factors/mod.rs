@@ -3,6 +3,7 @@ mod totp;
 
 use serde_json::{Value, json};
 
+use crate::access;
 use crate::host::{Fixture, Response, Site, json_body};
 
 const FACTORS: &str = "/api/student/mfa";
@@ -11,8 +12,8 @@ const FACTORS: &str = "/api/student/mfa";
 fn enrolling_and_removing_factors_requires_a_full_session_and_the_password() {
     let (fixture, site) = Fixture::restricted(false);
     let student = site.settings.student.as_ref().unwrap();
-    let publisher = crate::access::login(&site, &student.publisher, false);
-    let admin = crate::access::login(&site, &student.admin, false);
+    let publisher = access::login(&site, &student.publisher, false);
+    let admin = access::login(&site, &student.admin, false);
 
     gate(&site, &admin);
     totp::lifecycle(&site, &publisher);
@@ -22,7 +23,7 @@ fn enrolling_and_removing_factors_requires_a_full_session_and_the_password() {
 
 fn gate(site: &Site, cookie: &str) {
     let student = site.settings.student.as_ref().unwrap();
-    let pending = crate::access::login(site, &student.email, true);
+    let pending = access::login(site, &student.email, true);
     let body = json!({"password": site.settings.password, "label": "Chave"});
     let foreign = [("cookie", cookie), ("origin", "https://elsewhere.example")];
 

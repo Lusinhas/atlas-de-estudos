@@ -4,14 +4,14 @@ use atlas_functionality::{
 };
 use atlas_infrastructure::queries::Db;
 use atlas_interface::models::Result;
-use worker::Env;
+use worker::{Date, Env};
 
 pub async fn expire(env: &Env) -> Result<()> {
     let db = Db::open(env)?;
 
     let counters = limits::cleanup(&db).await;
     let enrollment = cleanup::cleanup(&db).await;
-    let now = worker::Date::now().as_millis();
+    let now = Date::now().as_millis();
     let notebook = records::purge(&db, now).await;
 
     counters.and(enrollment).and(notebook)
