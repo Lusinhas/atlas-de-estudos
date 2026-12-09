@@ -45,9 +45,12 @@ test("o modo cronometrado rejeita duração zero e corrige ao vencer o prazo", a
     form.noValidate = true;
   });
   await start.click();
-  await expect(page.getByRole("alert")).toHaveText(
+  await expect(duration).toBeFocused();
+  await expect(duration).toHaveAttribute("aria-invalid", "true");
+  await expect(duration).toHaveAccessibleDescription(
     "Informe uma duração de 1 a 300 minutos.",
   );
+  await expect(page.locator(".toast-card")).toHaveCount(0);
   await duration.fill("1");
   await start.click();
   await expect(page.getByText("Tempo restante")).toBeVisible();

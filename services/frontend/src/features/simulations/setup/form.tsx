@@ -1,7 +1,7 @@
 import { type FormEvent, useState } from "react";
 import { BoxHead } from "~/features/practice/layout";
 import type { Catalog } from "~/features/practice/transport";
-import { begin, draw, invalidPlan, type Session } from "~/features/simulations/session";
+import { begin, draw, type Session } from "~/features/simulations/session";
 import { Icon, Toast } from "~/ui/elements";
 import { Filters } from "./filters";
 import { Guide, type Plan, Settings, usePlan } from "./plan";
@@ -21,15 +21,13 @@ export function Setup({ catalog, start }: SetupProps) {
     event.preventDefault();
     const count = Number(plan.count);
     const duration = plan.unlimited ? null : Number(plan.duration);
-    const problem = invalidPlan(count, duration);
+    const problems = plan.check();
 
     setEmpty(false);
-    warn(problem);
-    if (problem) {
-      focusInvalid(
-        event.currentTarget,
-        invalidPlan(count, null) ? "count" : "duration",
-      );
+    warn("");
+
+    if (problems.count || problems.duration) {
+      focusInvalid(event.currentTarget, problems.count ? "count" : "duration");
       return;
     }
 

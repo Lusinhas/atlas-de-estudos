@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Block, Rail } from "~/features/practice/layout";
 import type { Catalog } from "~/features/practice/transport";
-import { maximum } from "~/features/simulations/session";
+import { maximum, type Problems, planProblems } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
 import { available } from "./filters";
 import { Quantity } from "./quantity";
@@ -27,7 +27,10 @@ export function usePlan(catalog: Catalog) {
   const total = available(catalog, choice.institution, choice.subject);
   const [count, setCount] = useState(() => String(fit(10, total)));
   const [duration, setDuration] = useState("30");
-  const [unlimited, toggle] = useState(false);
+  const [unlimited, setUnlimited] = useState(false);
+  const [problems, setProblems] = useState<Problems>({});
+  const clear = (field: keyof Problems) =>
+    setProblems((current) => ({ ...current, [field]: undefined }));
 
   function pick(field: "institution" | "subject", value: string) {
     const next = { ...choice, [field]: value };
@@ -35,17 +38,44 @@ export function usePlan(catalog: Catalog) {
 
     setChoice(next);
     setCount((current) => String(fit(Number(current) || 10, limit)));
+    clear("count");
+  }
+
+  function changeCount(text: string) {
+    clear("count");
+    setCount(text);
+  }
+
+  function changeDuration(text: string) {
+    clear("duration");
+    setDuration(text);
+  }
+
+  function toggle(on: boolean) {
+    clear("duration");
+    setUnlimited(on);
+  }
+
+  function check() {
+    const time = unlimited ? null : Number(duration);
+    const found = planProblems(Number(count), time, total || maximum.questions);
+
+    setProblems(found);
+
+    return found;
   }
 
   return {
     ...choice,
     total,
     count,
-    setCount,
+    setCount: changeCount,
     duration,
-    setDuration,
+    setDuration: changeDuration,
     unlimited,
     toggle,
+    problems,
+    check,
     pick,
   };
 }
@@ -67,6 +97,7 @@ export function Settings({ plan }: { plan: Plan }) {
         presets={{ values: [5, 10, 20, 45], unit: "questões", limit: plan.total }}
         hint={supply(plan.total)}
         limit={ceiling(plan.total)}
+        error={plan.problems.count}
       />
       <Quantity
         name="duration"
@@ -78,6 +109,7 @@ export function Settings({ plan }: { plan: Plan }) {
         disabled={plan.unlimited}
         presets={{ values: [30, 60, 90], unit: "minutos" }}
         limit={`O limite é de ${maximum.minutes} minutos.`}
+        error={plan.problems.duration}
       />
       <label className="sim-unlimited">
         <span>Sem limite de tempo</span>

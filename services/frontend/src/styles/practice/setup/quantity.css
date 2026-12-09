@@ -1,14 +1,13 @@
 .sim-quantity {
   display: grid;
-  gap: var(--space-2);
 }
 
 .sim-quantity > .label {
   margin: 0;
 }
 
-.sim-quantity > :is(.hint, .field-error) {
-  margin: 0;
+.sim-quantity-note > :is(.hint, .field-error) {
+  margin: var(--space-2) 0 0;
 }
 
 .sim-quantity-controls {
@@ -16,6 +15,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-3);
+  margin-top: var(--space-2);
 }
 
 .sim-stepper {
@@ -32,6 +32,10 @@
 
 .sim-stepper:has(:focus-visible) {
   border-color: var(--accent);
+}
+
+.sim-stepper:has(input[aria-invalid="true"]) {
+  border-color: var(--danger);
 }
 
 .sim-stepper button,

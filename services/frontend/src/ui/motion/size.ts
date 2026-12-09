@@ -21,6 +21,24 @@ export function useAnimatedSize<T extends HTMLElement>(key: unknown) {
       return;
     }
 
+    const observer = new ResizeObserver(() => {
+      if (!sizing(element)) {
+        last.current = element.getBoundingClientRect().height;
+      }
+    });
+
+    observer.observe(element);
+
+    return () => observer.disconnect();
+  }, []);
+
+  useLayoutEffect(() => {
+    const element = ref.current;
+
+    if (!element) {
+      return;
+    }
+
     if (last.current !== undefined && key !== undefined) {
       resize(element, last.current);
     }
@@ -39,7 +57,7 @@ export function reducedMotion() {
 }
 
 function resize(element: HTMLElement, from: number) {
-  const running = element.getAnimations().find((animation) => animation.id === id);
+  const running = sizing(element);
   const start = running ? element.getBoundingClientRect().height : from;
 
   running?.cancel();
@@ -64,11 +82,15 @@ function resize(element: HTMLElement, from: number) {
 }
 
 function natural(element: HTMLElement) {
-  const running = element.getAnimations().find((animation) => animation.id === id);
+  const running = sizing(element);
   const effect = running?.effect;
   const end = effect instanceof KeyframeEffect ? effect.getKeyframes().at(-1) : null;
 
   return typeof end?.height === "string"
     ? Number.parseFloat(end.height)
     : element.getBoundingClientRect().height;
+}
+
+function sizing(element: HTMLElement) {
+  return element.getAnimations().find((animation) => animation.id === id);
 }

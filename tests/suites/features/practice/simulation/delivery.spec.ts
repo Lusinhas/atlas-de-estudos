@@ -41,6 +41,75 @@ test("o preparo limita o tamanho ao que o acervo oferece", async ({ page }) => {
   );
 });
 
+test("a quantidade abaixo de 1 mostra o erro no campo, sem aviso flutuante", async ({
+  page,
+}) => {
+  await page.goto("/simulados");
+  const count = page.getByRole("spinbutton", { name: "Número de questões" });
+  const start = page.getByRole("button", { name: "Iniciar simulado" });
+  const error = "Escolha 1 questão, a única disponível para esses filtros.";
+
+  await count.fill("9");
+  await expect(count).toHaveValue("1");
+
+  for (const typed of ["0", "", "-2", "0.5"]) {
+    await count.fill(typed);
+    await start.click();
+    await expect(count).toBeFocused();
+    await expect(count).toHaveAttribute("aria-invalid", "true");
+    await expect(count).toHaveAccessibleDescription(error);
+    await expect(page.locator(".sim-quantity .field-error")).toHaveCSS(
+      "color",
+      await token(page, "--danger"),
+    );
+    await expect(page.locator(".toast-card")).toHaveCount(0);
+    await expect(page.getByText("1 a 60")).toHaveCount(0);
+  }
+
+  await count.fill("1");
+  await expect(count).not.toHaveAttribute("aria-invalid", "true");
+  await expect(count).toHaveAccessibleDescription("1 questão disponível");
+});
+
+test("a mensagem de limite na tela estreita abre espaço sem saltar a duração", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/simulados");
+  const count = page.getByRole("spinbutton", { name: "Número de questões" });
+  const label = page.getByText("Duração (minutos)", { exact: true });
+  await expect(count).toHaveValue("1");
+
+  await label.evaluate((node) => {
+    const seen: number[] = [];
+    const start = performance.now();
+    const tick = () => {
+      seen.push(Math.round(node.getBoundingClientRect().top + scrollY));
+      if (performance.now() - start < 700) {
+        requestAnimationFrame(tick);
+      }
+    };
+
+    Object.assign(window, { seen });
+    requestAnimationFrame(tick);
+  });
+  await count.fill("9");
+  await expect(count).toHaveAccessibleDescription(
+    "Há 1 questão disponível para esses filtros.",
+  );
+  await page.waitForTimeout(800);
+
+  const seen = await page.evaluate(
+    () => (window as unknown as { seen: number[] }).seen,
+  );
+  const steps = seen.slice(1).map((value, index) => Math.abs(value - seen[index]));
+  const travel = Math.abs((seen.at(-1) ?? 0) - seen[0]);
+
+  expect(travel, seen.join(" ")).toBeGreaterThan(0);
+  expect(Math.max(...steps), seen.join(" ")).toBeLessThan(travel * 0.6);
+});
+
 test("a entrega pede confirmação e o resultado leva aos erros e à resolução", async ({
   page,
 }) => {

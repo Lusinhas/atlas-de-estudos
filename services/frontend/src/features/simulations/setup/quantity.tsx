@@ -1,5 +1,6 @@
 import { type ChangeEvent, type ReactNode, useId, useState } from "react";
 import { Icon } from "~/ui/elements";
+import { useAnimatedSize } from "~/ui/motion";
 
 interface Props {
   name: string;
@@ -12,6 +13,7 @@ interface Props {
   presets?: { values: number[]; unit: string; limit?: number };
   hint?: ReactNode;
   limit: string;
+  error?: string;
 }
 
 export function Quantity(props: Props) {
@@ -19,7 +21,10 @@ export function Quantity(props: Props) {
   const input = useId();
   const [capped, cap] = useState(false);
   const amount = value ? Number(value) : Number.NaN;
-  const note = capped ? props.limit : props.hint;
+  const flagged = !!props.error || capped;
+  const note = props.error || (capped ? props.limit : props.hint);
+  const tone = props.error ? "error" : capped ? "limit" : "hint";
+  const room = useAnimatedSize<HTMLDivElement>(`${tone}:${note ?? ""}`);
   const change = (text: string) => {
     cap(false);
     props.change(text);
@@ -65,6 +70,7 @@ export function Quantity(props: Props) {
             required
             disabled={disabled}
             value={value}
+            aria-invalid={!!props.error || undefined}
             aria-describedby={note ? `${input}-dica` : undefined}
             onChange={type}
           />
@@ -81,17 +87,19 @@ export function Quantity(props: Props) {
           <Presets {...props} change={change} presets={props.presets} />
         )}
       </div>
-      {note && (
-        <p
-          key={capped ? "limit" : "hint"}
-          id={`${input}-dica`}
-          className={capped ? "field-error" : "hint"}
-          role={capped ? "status" : undefined}
-        >
-          {capped && <Icon name="alert" size={16} />}
-          {note}
-        </p>
-      )}
+      <div ref={room} className="sim-quantity-note">
+        {note && (
+          <p
+            key={tone}
+            id={`${input}-dica`}
+            className={flagged ? "field-error" : "hint"}
+            role={flagged ? "status" : undefined}
+          >
+            {flagged && <Icon name="alert" size={16} />}
+            {note}
+          </p>
+        )}
+      </div>
     </div>
   );
 }

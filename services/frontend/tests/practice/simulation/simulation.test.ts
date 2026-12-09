@@ -1,6 +1,7 @@
 import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { planProblems } from "~/features/simulations/session/plan";
 import { begin, clock, type Item, move } from "~/features/simulations/session/state";
 import { persist, restore } from "~/features/simulations/session/storage";
 import { Setup } from "~/features/simulations/setup";
@@ -29,6 +30,21 @@ test("expiry caps the timer even if the browser resumes late", () => {
   expect(ended.elapsed.um).toBe(60_000);
   expect(clock(59_200)).toBe("01:00");
   expect(clock(-1)).toBe("00:00");
+});
+
+test("a quantidade fora do intervalo indica o limite real dos filtros", () => {
+  for (const count of [0, -2, 2.5, Number.NaN, 4]) {
+    expect(planProblems(count, 30, 3)).toEqual({ count: "Escolha de 1 a 3 questões." });
+  }
+
+  expect(planProblems(1, null, 1)).toEqual({});
+  expect(planProblems(0, null, 1).count).toBe(
+    "Escolha 1 questão, a única disponível para esses filtros.",
+  );
+  expect(planProblems(61, 0, 200)).toEqual({
+    count: "Escolha de 1 a 60 questões.",
+    duration: "Informe uma duração de 1 a 300 minutos.",
+  });
 });
 
 test("uma prova sem prazo conserva o tempo de leitura e a duração zero é inválida", () => {
