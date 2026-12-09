@@ -43,3 +43,55 @@ fn invalid() -> Failure {
         "Informe seções conhecidas com valores verdadeiro ou falso.",
     )
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use serde_json::{Value, json};
+
+    use super::changes;
+    use crate::models::library::Section::{self, Questions, Writing};
+
+    #[test]
+    fn partial_changes_name_known_sections_with_booleans() {
+        let body = json!({
+            "sections": {
+                "questions": false,
+                "writing": true
+            }
+        });
+
+        assert_eq!(
+            changes(&body).unwrap(),
+            [(Questions, false), (Writing, true)]
+        );
+    }
+
+    #[test]
+    fn every_stable_key_is_accepted() {
+        for section in Section::ALL {
+            let body = json!({ "sections": { (section.key()): false } });
+
+            assert_eq!(changes(&body).unwrap(), [(section, false)]);
+        }
+    }
+
+    #[test]
+    fn unknown_keys_and_malformed_bodies_are_refused() {
+        for body in [
+            json!({ "sections": { "questions": false, "home": false } }),
+            json!({ "sections": { "questions": "false" } }),
+            json!({ "sections": { "questions": null } }),
+            json!({ "sections": { "Questions": false } }),
+            json!({ "sections": {} }),
+            json!({ "sections": ["questions"] }),
+            json!({ "sections": { "questions": false }, "extra": true }),
+            json!({ "questions": false }),
+            json!([]),
+            Value::Null,
+        ] {
+            let failure = changes(&body).unwrap_err();
+
+            assert_eq!((failure.0, failure.1), (400, "INVALID_INPUT"), "{body}");
+        }
+    }
+}

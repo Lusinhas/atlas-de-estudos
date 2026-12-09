@@ -69,3 +69,125 @@ impl Visibility {
         json!({ "sections": sections })
     }
 }
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use serde_json::{Value, json};
+
+    use super::{
+        Section::{self, Lessons, Questions, Training, Writing},
+        Visibility,
+    };
+    use crate::models::library::owners;
+
+    fn rows(hidden: &[Section]) -> Vec<Value> {
+        Section::ALL
+            .iter()
+            .map(|section| {
+                json!({
+                    "section": section.key(),
+                    "visible": i64::from(!hidden.contains(section))
+                })
+            })
+            .collect()
+    }
+
+    fn hiding(hidden: &[Section]) -> Visibility {
+        Visibility::from_rows(&rows(hidden))
+    }
+
+    #[test]
+    fn administrative_listing_follows_the_published_order() {
+        let listing = hiding(&[Questions]).listing();
+        let keys: Vec<_> = listing["sections"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|entry| entry["key"].as_str().unwrap())
+            .collect();
+        let mut positions = Section::ALL.iter().enumerate();
+
+        assert!(positions.all(|(index, section)| *section as usize == index));
+        assert_eq!(keys, Section::ALL.map(Section::key));
+        assert_eq!(listing["sections"][1]["visible"], false);
+    }
+
+    #[test]
+    fn public_view_reports_every_section() {
+        let expected = json!({
+            "visible": {
+                "lessons": true,
+                "questions": false,
+                "exams": true,
+                "simulations": true,
+                "writing": true,
+                "training": true
+            }
+        });
+
+        assert_eq!(hiding(&[Questions]).public(), expected);
+    }
+
+    #[test]
+    fn hidden_sections_close_their_reads_to_students() {
+        let stored = hiding(&[Questions]);
+
+        assert!(stored.restricts(owners("/api/questions")));
+        assert_eq!(stored.resolve(owners("/api/questions"), false), None);
+        assert!(!stored.restricts(owners("/api/exams")));
+        assert_eq!(stored.resolve(owners("/api/exams"), false), Some(stored));
+    }
+
+    #[test]
+    fn staff_bypass_opens_every_hidden_section() {
+        let stored = hiding(&Section::ALL);
+
+        for section in Section::ALL {
+            let staff = stored.resolve(&[section], true);
+
+            assert_eq!(stored.resolve(&[section], false), None, "{section:?}");
+            assert_eq!(staff, Some(Visibility::open()), "{section:?}");
+        }
+    }
+
+    #[test]
+    fn shared_content_stays_open_while_one_owner_is_visible() {
+        let assessments = owners("/api/assessments/aula");
+        let both = hiding(&[Lessons, Training]);
+
+        for hidden in [[Lessons], [Training]] {
+            let stored = hiding(&hidden);
+
+            assert!(!stored.restricts(assessments), "{hidden:?}");
+            assert_eq!(stored.resolve(assessments, false), Some(stored));
+        }
+
+        assert!(both.restricts(assessments));
+        assert_eq!(both.resolve(assessments, false), None);
+    }
+
+    #[test]
+    fn summaries_receive_the_viewer_visibility() {
+        let open = hiding(&[]);
+        let partial = hiding(&[Writing]);
+        let student = partial.resolve(&[], false).unwrap();
+
+        assert!(!open.restricts(&[]));
+        assert!(partial.restricts(&[]));
+        assert!(!student.shows(Writing) && student.shows(Questions));
+        assert!(partial.resolve(&[], true).unwrap().shows(Writing));
+    }
+
+    #[test]
+    fn missing_or_unknown_rows_leave_sections_visible() {
+        let rows = [
+            json!({"section": "questions", "visible": 0}),
+            json!({"section": "home", "visible": 0}),
+        ];
+        let view = Visibility::from_rows(&rows);
+
+        assert!(!view.shows(Section::Questions));
+        assert!(Section::ALL[2..].iter().all(|section| view.shows(*section)));
+        assert!(view.shows(Section::Lessons));
+    }
+}
