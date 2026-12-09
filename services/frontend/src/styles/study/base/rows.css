@@ -84,16 +84,16 @@
   flex: none;
 }
 
-.st-row[data-done] .st-text > strong {
-  color: var(--text-soft);
-}
-
 .st-row[data-action] strong {
   color: var(--link);
 }
 
 .st-row[data-action]:hover strong {
   color: var(--link-hover);
+}
+
+.st-row[data-done] .st-text > strong {
+  color: var(--text-soft);
 }
 
 .st-time {

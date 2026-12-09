@@ -21,12 +21,12 @@
   overflow-clip-margin: 4px;
 }
 
-.today-fold > .today {
-  margin-block-start: var(--gap-page);
-}
-
 .today {
   overflow: clip;
+}
+
+.today-fold > .today {
+  margin-block-start: var(--gap-page);
 }
 
 .today-list {
