@@ -4,6 +4,8 @@ import { enrol } from "~/platform/accounts";
 import { resolved } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 
+test.use({ reducedMotion: "no-preference" });
+
 const locked = "Disponível depois de concluir a leitura e passar na verificação.";
 
 test.beforeEach(async ({ page, site }) => {

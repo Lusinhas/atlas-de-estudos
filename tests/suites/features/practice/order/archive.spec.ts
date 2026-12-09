@@ -3,7 +3,7 @@ import { addBoard, onPhone } from "~/features/exams/boards/layout";
 import { test } from "~/platform/hosting/site";
 import { chooseOrder, filterBar, option } from "./sort";
 
-test.use({ catalog: false, reducedMotion: "reduce" });
+test.use({ catalog: false });
 
 test("o arquivo conta todas as provas e ordena do ano mais antigo pelo fim da barra", async ({
   page,

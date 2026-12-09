@@ -9,8 +9,6 @@ import { secondDevice, serverRecords } from "~/platform/notebook";
 const reminder = "Dividir antes de comparar.";
 const consulting = "Consultando o seu caderno…";
 
-test.use({ reducedMotion: "reduce" });
-
 test("um navegador novo espera o caderno da conta antes de mostrar a resposta", async ({
   page,
   site,

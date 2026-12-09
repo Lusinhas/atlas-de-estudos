@@ -2,8 +2,6 @@ import { expect } from "@playwright/test";
 import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
-test.use({ reducedMotion: "reduce" });
-
 test("a folha da questão nomeia as alternativas e mostra o gabarito uma vez", async ({
   page,
   site,

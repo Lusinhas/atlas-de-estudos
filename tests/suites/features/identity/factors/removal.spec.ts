@@ -4,7 +4,12 @@ import { moving } from "~/features/identity/dialogs/cycle";
 import { signIn, studentSite } from "~/platform/accounts";
 import { closeBrowser } from "~/platform/hosting";
 
-test.use({ trace: "off", screenshot: "off", video: "off" });
+test.use({
+  trace: "off",
+  screenshot: "off",
+  video: "off",
+  reducedMotion: "no-preference",
+});
 
 test("o estudante confirma a remoção do último fator com a senha", async ({ page }) => {
   test.setTimeout(90_000);

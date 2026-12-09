@@ -1,6 +1,11 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
 
-test.use({ trace: "off", video: "off", screenshot: "off" });
+test.use({
+  trace: "off",
+  video: "off",
+  screenshot: "off",
+  reducedMotion: "no-preference",
+});
 
 const painted = { background: true, ink: true, blend: "normal" };
 const sections = { name: "Seções dos treinos" };

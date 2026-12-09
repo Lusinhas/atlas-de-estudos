@@ -4,7 +4,7 @@ import { content, routes } from "./routes";
 
 test.describe.configure({ mode: "parallel" });
 
-test.use({ screenshot: "only-on-failure", reducedMotion: "reduce" });
+test.use({ screenshot: "only-on-failure" });
 
 for (const [name, path] of Object.entries(routes)) {
   test(`a tela ${name} carrega e mantém o layout durante a rolagem`, async ({

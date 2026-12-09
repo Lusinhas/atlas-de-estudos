@@ -6,8 +6,6 @@ import { test } from "~/platform/hosting/site";
 
 type Site = Awaited<ReturnType<typeof fixture>>;
 
-test.use({ reducedMotion: "reduce" });
-
 test("a questão aberta do banco percorre a lista filtrada e volta a ela", async ({
   page,
   site,

@@ -3,8 +3,6 @@ import { token } from "~/platform/browser";
 import { question } from "~/platform/fixtures";
 import { deliver } from "./exam";
 
-test.use({ reducedMotion: "reduce" });
-
 test("o preparo limita o tamanho ao que o acervo oferece", async ({ page }) => {
   await page.goto("/simulados");
   const count = page.getByRole("spinbutton", { name: "Número de questões" });

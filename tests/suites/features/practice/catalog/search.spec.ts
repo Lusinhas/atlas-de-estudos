@@ -1,7 +1,5 @@
 import { expect, test } from "@playwright/test";
 
-test.use({ reducedMotion: "reduce" });
-
 test("o catálogo preserva a busca global e normaliza os filtros nativos", async ({
   page,
   hasTouch,

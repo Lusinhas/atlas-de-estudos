@@ -7,7 +7,7 @@ const removable: Record<string, [query: string, facet: string]> = {
 };
 
 test.describe("filtros com formulário nativo", () => {
-  test.use({ javaScriptEnabled: false, reducedMotion: "reduce" });
+  test.use({ javaScriptEnabled: false });
 
   test("sem scripts é possível limpar filtros aplicados ou um rascunho com movimento reduzido", async ({
     page,

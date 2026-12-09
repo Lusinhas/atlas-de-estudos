@@ -4,8 +4,6 @@ import { enrol } from "~/platform/accounts";
 import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
-test.use({ reducedMotion: "reduce" });
-
 test("os botões de gravação mantêm o foco e ignoram a repetição enquanto salvam", async ({
   page,
   site,

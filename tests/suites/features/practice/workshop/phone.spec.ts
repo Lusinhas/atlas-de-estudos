@@ -4,8 +4,6 @@ import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 import { showDraft } from "./draft";
 
-test.use({ reducedMotion: "reduce" });
-
 test("no celular, a proposta e o rascunho alternam no mesmo lugar", {
   tag: "@celular",
 }, async ({ page, site }) => {

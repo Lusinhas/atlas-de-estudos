@@ -37,6 +37,7 @@ export default defineConfig({
     locale: "pt-BR",
     timezoneId: "America/Sao_Paulo",
     trace: "retain-on-failure",
+    reducedMotion: "reduce",
     screenshot: "only-on-failure",
     launchOptions: chromiumOptions,
   },

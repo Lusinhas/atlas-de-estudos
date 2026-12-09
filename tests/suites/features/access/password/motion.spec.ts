@@ -2,7 +2,12 @@ import { expect, type Locator } from "@playwright/test";
 import { test } from "~/platform/hosting/site";
 import { enrollment } from "./fields";
 
-test.use({ trace: "off", video: "off", screenshot: "off" });
+test.use({
+  trace: "off",
+  video: "off",
+  screenshot: "off",
+  reducedMotion: "no-preference",
+});
 
 test("no celular, a folha do cadastro fica parada quando a regra aparece", async ({
   page,

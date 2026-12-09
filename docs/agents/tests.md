@@ -7,7 +7,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
 - [biome.json](../../tests/biome.json) — Define as regras de formatação, análise estática e organização dos imports aplicadas à suíte.
 - [bun.lock](../../tests/bun.lock) — Fixa as versões e a integridade das dependências que o Bun instala para os testes.
 - [package.json](../../tests/package.json) — Declara Playwright, TypeScript e as dependências dos testes. Expõe os comandos de instalação do Chromium e execução dos testes de navegador.
-- [playwright.config.ts](../../tests/playwright.config.ts) — Configura os projetos de celular e computador, o servidor local, os rastros de falha e as imagens de referência.
+- [playwright.config.ts](../../tests/playwright.config.ts) — Configura os projetos de celular e computador, o servidor local, os rastros de falha, as imagens de referência e o movimento reduzido como padrão, que os cenários de movimento trocam por `no-preference`.
 - [tsconfig.json](../../tests/tsconfig.json) — Habilita a checagem estrita da suíte e resolve os atalhos de importação para os testes e os scripts do projeto.
 - **suites/**
 

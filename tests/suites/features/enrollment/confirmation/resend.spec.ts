@@ -3,7 +3,12 @@ import { checkPending, enter, privateAddress, register } from "~/features/enroll
 import { test } from "~/platform/mail/site";
 import { expectGuide, markEntrance, openRegistration, resend } from "./steps";
 
-test.use({ trace: "off", video: "off", screenshot: "off" });
+test.use({
+  trace: "off",
+  video: "off",
+  screenshot: "off",
+  reducedMotion: "no-preference",
+});
 
 test("o cadastro reenvia a confirmação da própria conta e permite entrar após verificar", async ({
   page,

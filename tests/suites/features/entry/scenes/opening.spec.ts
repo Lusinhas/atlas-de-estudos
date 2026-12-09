@@ -1,6 +1,8 @@
 import { expect, type Page, test } from "@playwright/test";
 import { hero } from "./frames";
 
+test.use({ reducedMotion: "no-preference" });
+
 test("a abertura entra numa duração de página sem deslocar o conteúdo", async ({
   page,
 }) => {

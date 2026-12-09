@@ -4,8 +4,6 @@ import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 import { address } from "./address";
 
-test.use({ reducedMotion: "reduce" });
-
 const entry = (path: string) =>
   `/?${new URLSearchParams({ acesso: "entrar", next: path })}`;
 

@@ -3,6 +3,7 @@ import { routes } from "~/features/rendering/routes/routes";
 import { aligned, widthAtStageTransition } from "./trail";
 
 test("a seleção acompanha a etapa escolhida em qualquer largura", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto(routes.exemplos);
   const trail = page.getByRole("navigation", { name: "Etapas da aula" });
 

@@ -5,8 +5,6 @@ import { test } from "~/platform/hosting/site";
 import { secondDevice } from "~/platform/notebook";
 import { activity, drafts, essay, show, write } from "./editor";
 
-test.use({ reducedMotion: "reduce" });
-
 test("o rascunho de outro aparelho abre inteiro e não é sobrescrito", async ({
   page,
   site,

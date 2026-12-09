@@ -6,7 +6,6 @@ import { test } from "~/platform/hosting/site";
 import { secondDevice } from "~/platform/notebook";
 import { activity, drafts, essay, show, write } from "./editor";
 
-test.use({ reducedMotion: "reduce" });
 test.describe.configure({ timeout: 90_000 });
 
 test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", async ({

@@ -68,6 +68,7 @@ test("Para hoje desdobra ao chegar sem empurrar as seções num só quadro", asy
   try {
     const { token } = await student(site);
     await admit(context, site, token);
+    await page.emulateMedia({ reducedMotion: "no-preference" });
     await page.goto(`${site.origin}/caderno`);
     await seed(page, mistake);
     await page.addInitScript(watchToday);

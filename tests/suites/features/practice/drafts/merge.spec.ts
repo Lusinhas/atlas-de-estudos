@@ -5,8 +5,6 @@ import { test } from "~/platform/hosting/site";
 import { secondDevice } from "~/platform/notebook";
 import { activity, drafts, essay, show, write } from "./editor";
 
-test.use({ reducedMotion: "reduce" });
-
 test("quando os dois aparelhos mudam o rascunho, nenhum dos textos se perde", async ({
   page,
   site,

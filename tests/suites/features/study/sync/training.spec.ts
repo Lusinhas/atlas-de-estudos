@@ -3,8 +3,6 @@ import { routes } from "~/features/rendering/routes/routes";
 import { test } from "~/platform/hosting/site";
 import { finish, loading, open } from "./remote";
 
-test.use({ reducedMotion: "reduce" });
-
 test("um navegador novo espera o caderno da conta antes do progresso do treino", async ({
   page,
   site,

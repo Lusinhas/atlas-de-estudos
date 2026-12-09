@@ -1,6 +1,8 @@
 import { expect, type Page, test } from "@playwright/test";
 import { hero } from "./frames";
 
+test.use({ reducedMotion: "no-preference" });
+
 test("sem WebGL, as caixas das cenas mantêm o tamanho e ficam vazias", async ({
   page,
 }) => {

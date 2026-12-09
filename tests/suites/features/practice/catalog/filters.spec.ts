@@ -8,8 +8,6 @@ const catalogs = [
   "/redacoes/repertorios",
 ];
 
-test.use({ reducedMotion: "reduce" });
-
 test("limpar filtros pelo teclado leva o foco ao campo de busca de cada catálogo", async ({
   page,
 }) => {

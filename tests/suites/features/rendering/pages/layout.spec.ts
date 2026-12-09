@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test.describe.configure({ mode: "parallel" });
 
-test.use({ screenshot: "only-on-failure", reducedMotion: "reduce" });
+test.use({ screenshot: "only-on-failure" });
 
 test("a entrada do caderno do visitante dispensa a ilustração e ocupa a largura", async ({
   page,

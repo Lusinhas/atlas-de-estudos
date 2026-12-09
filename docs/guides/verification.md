@@ -70,6 +70,8 @@ O fluxo **Atlas** roda em cada pull request. Num envio para a `master`, o fluxo 
 
 Os testes de navegador percorrem as telas de estudo com um acervo temporário, incluindo as quatro abas da aula. Durante a rolagem, conferem o título, os erros de JavaScript, as requisições, as imagens e a largura da página. O atalho **Meu caderno**, na barra superior, é comparado com uma imagem de referência para cada largura de tela. Se uma comparação visual falhar, o GitHub guarda as capturas por sete dias.
 
+Por padrão, os testes de navegador rodam com movimento reduzido, para não esperar animações que o cenário não confere. Um cenário que mede uma animação ou uma transição pede `reducedMotion: "no-preference"` com `test.use` ou `page.emulateMedia` antes de abrir a página.
+
 ### Como o GitHub reaproveita trabalho
 
 - O job de compilação dos Workers prepara um cache de pacotes do Bun para as outras máquinas. O cache é identificado pelo sistema, pela arquitetura, pela versão do Bun e pelos três lockfiles. Depois de uma mudança nas dependências, a instalação reaproveita o cache anterior e baixa o que falta. Toda instalação usa `--frozen-lockfile`, que recusa versões diferentes das registradas.

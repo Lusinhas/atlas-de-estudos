@@ -4,8 +4,6 @@ import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 import { showDraft } from "./draft";
 
-test.use({ reducedMotion: "reduce" });
-
 const activity = "/redacoes/atividades/convocacao-comunitaria";
 
 test("o rascunho salva sozinho depois de uma pausa na digitação", async ({

@@ -4,8 +4,6 @@ import { onPhone } from "~/features/exams/boards/layout";
 import { test } from "~/platform/hosting/site";
 import { chooseOrder, filterBar, openSheet, option } from "./sort";
 
-test.use({ reducedMotion: "reduce" });
-
 test("Ordenar só aparece nas propostas quando a oficina tem mais de um ano", async ({
   page,
   site,

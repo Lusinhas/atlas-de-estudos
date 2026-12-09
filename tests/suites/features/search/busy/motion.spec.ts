@@ -2,6 +2,8 @@ import { expect, type Locator, test } from "@playwright/test";
 import { finder } from "~/features/search/finder/field";
 import { holdSearch, searched } from "./held";
 
+test.use({ reducedMotion: "no-preference" });
+
 interface Frame {
   height: number;
   footer: boolean;

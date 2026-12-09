@@ -18,6 +18,7 @@ test("a entrada abre numa janela sobre a página e troca de etapa sem sair dela"
 }) => {
   const db = await site.host.getD1Database("DB", "atlas-backend");
   await db.prepare("UPDATE student_settings SET registration_open=1 WHERE id=1").run();
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto(`${site.origin}/aulas`);
   const opener = await openFromSidebar(page, hasTouch, "Entrar");
   const dialog = accessDialog(page, "Entrar no Atlas");

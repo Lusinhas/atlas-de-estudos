@@ -4,8 +4,6 @@ import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 import { showDraft } from "./draft";
 
-test.use({ reducedMotion: "reduce" });
-
 test("a oficina indica a seção aberta e registra o rascunho da atividade", async ({
   page,
   site,
