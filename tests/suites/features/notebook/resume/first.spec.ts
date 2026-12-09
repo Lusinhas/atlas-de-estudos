@@ -2,11 +2,12 @@ import { type BrowserContext, expect, type Page, test } from "@playwright/test";
 import { notebookSite, type Site } from "~/features/notebook/account/site";
 import { freshPage, holdPull, pushed } from "~/features/notebook/seeds/sync";
 import { admit, student } from "~/platform/accounts";
+import { hydrated } from "~/platform/browser";
 
 test.describe.configure({ timeout: 90_000 });
 
 type Frame = { top: number; shown: boolean };
-type Watched = Window & { samples?: Frame[] };
+type Watched = Window & { samples?: Frame[]; held?: Animation };
 
 test("na primeira visita, as seções deslizam junto com o painel, sem salto", async ({
   page,
@@ -24,14 +25,13 @@ test("na primeira visita, as seções deslizam junto com o painel, sem salto", a
       await fresh.goto(site.origin);
       const resume = fresh.getByRole("region", { name: "Continuar estudando" });
       await expect(resume).toHaveAttribute("aria-busy", "true");
-      await fresh.waitForTimeout(400);
+      await hydrated(resume);
+      await fresh.evaluate(holdSize);
 
-      await fresh.evaluate(watchFrames);
       release();
       await expect(resume).toHaveAttribute("aria-busy", "false");
-      await fresh.waitForTimeout(700);
 
-      const tops = (await frames(fresh)).map((frame) => frame.top);
+      const tops = await fresh.evaluate(glide);
       const steps = tops.slice(1).map((top, index) => top - tops[index]);
       const travel = (tops.at(-1) ?? 0) - tops[0];
 
@@ -137,6 +137,42 @@ function top(page: Page) {
 
 async function frames(page: Page) {
   return page.evaluate(() => (window as Watched).samples ?? []);
+}
+
+function holdSize() {
+  const animate = Element.prototype.animate;
+
+  Element.prototype.animate = function (
+    this: Element,
+    keyframes: Keyframe[] | PropertyIndexedKeyframes | null,
+    options?: number | KeyframeAnimationOptions,
+  ) {
+    const motion = animate.call(this, keyframes, options);
+
+    if (motion.id === "atlas-size" && this.matches(".dash-study")) {
+      motion.pause();
+      (window as Watched).held = motion;
+    }
+
+    return motion;
+  };
+}
+
+function glide() {
+  const motion = (window as Watched).held;
+  const paths = document.querySelector("section.paths");
+  const end = Number(motion?.effect?.getComputedTiming().endTime ?? 0);
+  const tops = Array.from({ length: 21 }, (_, step) => {
+    if (motion) {
+      motion.currentTime = (end * step) / 20;
+    }
+
+    return Math.round((paths?.getBoundingClientRect().top ?? 0) + scrollY);
+  });
+
+  motion?.finish();
+
+  return tops;
 }
 
 function watchFrames() {

@@ -90,23 +90,24 @@ async function track(page: Page) {
   await page.evaluate(() => {
     const list = document.querySelector(".editor-catalog > .settings-section");
     const seen: number[] = [];
+    const recorded = Promise.withResolvers<number[]>();
     const start = performance.now();
     const tick = () => {
       seen.push(Math.round(list?.getBoundingClientRect().top ?? 0));
       if (performance.now() - start < 800) {
         requestAnimationFrame(tick);
+      } else {
+        recorded.resolve(seen);
       }
     };
 
-    Object.assign(window, { seen });
+    Object.assign(window, { seen: recorded.promise });
     requestAnimationFrame(tick);
   });
 }
 
-async function positions(page: Page) {
-  await page.waitForTimeout(900);
-
-  return page.evaluate(() => (window as unknown as { seen: number[] }).seen);
+function positions(page: Page) {
+  return page.evaluate(() => (window as unknown as { seen: Promise<number[]> }).seen);
 }
 
 function expectGlide(seen: number[]) {

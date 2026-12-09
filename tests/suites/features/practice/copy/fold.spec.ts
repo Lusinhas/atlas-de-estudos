@@ -2,6 +2,7 @@ import { expect, type Page } from "@playwright/test";
 import { address } from "~/features/practice/context/address";
 import { activity, drafts, write } from "~/features/practice/drafts/editor";
 import { enrol } from "~/platform/accounts";
+import { finished } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 import {
   expectGlide,
@@ -85,7 +86,7 @@ async function announce(page: Page, site: Site) {
 
   const open = page.getByRole("link", { name: "Abrir a cópia" });
   await expect(open).toBeVisible({ timeout: 15_000 });
-  await page.waitForTimeout(600);
+  await finished(page);
 
   return open;
 }

@@ -97,25 +97,27 @@ test("a mensagem de limite na tela estreita abre espaço sem saltar a duração"
 
   await label.evaluate((node) => {
     const seen: number[] = [];
+    const recorded = Promise.withResolvers<number[]>();
     const start = performance.now();
     const tick = () => {
       seen.push(Math.round(node.getBoundingClientRect().top + scrollY));
       if (performance.now() - start < 700) {
         requestAnimationFrame(tick);
+      } else {
+        recorded.resolve(seen);
       }
     };
 
-    Object.assign(window, { seen });
+    Object.assign(window, { seen: recorded.promise });
     requestAnimationFrame(tick);
   });
   await count.fill("9");
   await expect(count).toHaveAccessibleDescription(
     "Há 1 questão disponível para esses filtros.",
   );
-  await page.waitForTimeout(800);
 
   const seen = await page.evaluate(
-    () => (window as unknown as { seen: number[] }).seen,
+    () => (window as unknown as { seen: Promise<number[]> }).seen,
   );
   const steps = seen.slice(1).map((value, index) => Math.abs(value - seen[index]));
   const travel = Math.abs((seen.at(-1) ?? 0) - seen[0]);

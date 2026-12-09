@@ -26,6 +26,7 @@ export async function seedCopy(page: Page) {
 
 export function watchField() {
   const seen: Frame[] = [];
+  const recorded = Promise.withResolvers<Frame[]>();
   const start = performance.now();
   const tick = () => {
     const panel = document.querySelector(".wr-draft");
@@ -40,17 +41,17 @@ export function watchField() {
 
     if (performance.now() - start < 1500) {
       requestAnimationFrame(tick);
+    } else {
+      recorded.resolve(seen);
     }
   };
 
-  Object.assign(window, { seen });
+  Object.assign(window, { seen: recorded.promise });
   requestAnimationFrame(tick);
 }
 
-export async function fieldFrames(page: Page) {
-  await page.waitForTimeout(1600);
-
-  return page.evaluate(() => (window as unknown as { seen: Frame[] }).seen);
+export function fieldFrames(page: Page) {
+  return page.evaluate(() => (window as unknown as { seen: Promise<Frame[]> }).seen);
 }
 
 export function expectGlide(frames: Frame[]) {
