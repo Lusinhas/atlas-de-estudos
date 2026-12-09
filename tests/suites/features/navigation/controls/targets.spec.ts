@@ -1,5 +1,5 @@
 import { expect, type Locator } from "@playwright/test";
-import { enterTeam } from "~/features/entry/team/session";
+import { enterTeam } from "~/platform/accounts";
 import { token } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 

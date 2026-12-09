@@ -1,5 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
-import { enter, notebookSite, seed, student } from "~/features/notebook/account/site";
+import { notebookSite, seed } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 import { activity, freshPage, lesson, pushed, title } from "./records";
 
 test.describe.configure({ timeout: 90_000 });
@@ -13,7 +14,7 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
     await pushed(page, site);
     const { other, fresh, release } = await freshPage(browser, page, context);
 
@@ -57,7 +58,7 @@ test("a aula concluída também no treino ocupa uma linha do caderno", async ({
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
     await page.goto(`${site.origin}/caderno`);
     await seed(page, [lesson, activity]);
     await page.reload();

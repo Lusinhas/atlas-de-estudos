@@ -1,5 +1,5 @@
 import { expect } from "@playwright/test";
-import { enterTeam } from "~/features/entry/team/session";
+import { enterTeam } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });

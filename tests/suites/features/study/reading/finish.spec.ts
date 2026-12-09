@@ -1,6 +1,6 @@
 import { expect, type Page } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
-import { enrol } from "~/features/study/support/student";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test.beforeEach(async ({ page, site }) => {

@@ -1,5 +1,5 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
-import { enrol } from "~/features/study/support/student";
+import { enrol } from "~/platform/accounts";
 import { resolved } from "~/platform/browser";
 import { lesson } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";

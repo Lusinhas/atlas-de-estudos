@@ -1,7 +1,7 @@
 import { expect, type Locator } from "@playwright/test";
+import { holdLogin } from "~/platform/accounts";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
-import { holdLogin } from "./session";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 

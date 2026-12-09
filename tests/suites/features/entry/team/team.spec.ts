@@ -1,7 +1,7 @@
 import { expect, type Page } from "@playwright/test";
+import { enterTeam, holdLogin } from "~/platform/accounts";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
-import { enterTeam, holdLogin } from "./session";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 

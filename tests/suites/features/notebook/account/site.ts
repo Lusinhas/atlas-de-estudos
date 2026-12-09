@@ -1,6 +1,4 @@
-import { createHash, randomBytes } from "node:crypto";
-
-import type { BrowserContext, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
 import { fixture } from "~/platform/hosting";
 import { onLocalhost } from "~/platform/hosting/local";
 
@@ -17,32 +15,6 @@ export async function notebookSite(accessRequired = false) {
   const site = await fixture(0, true, accessRequired);
 
   return { origin: onLocalhost(site.origin), host: site.host, close: site.close };
-}
-
-export async function student(site: Site) {
-  const db = await site.host.getD1Database("DB", "atlas-backend");
-  const id = crypto.randomUUID();
-  const token = randomBytes(32).toString("hex");
-  const digest = createHash("sha256").update(token).digest("hex");
-
-  await db.batch([
-    db
-      .prepare(`INSERT INTO student_users(id,email,password_hash,email_verified)
-        VALUES(?,?,?,1)`)
-      .bind(id, `${id}@example.invalid`, "x"),
-    db
-      .prepare(`INSERT INTO student_sessions(token_hash,student_id,level,expires_at)
-        VALUES(?,?,'full',unixepoch()+3600)`)
-      .bind(digest, id),
-  ]);
-
-  return { id, token };
-}
-
-export async function enter(context: BrowserContext, site: Site, token: string) {
-  await context.addCookies([
-    { name: "atlas_student_session", value: token, url: site.origin },
-  ]);
 }
 
 export async function seed(page: Page, records: Record[], name?: string) {

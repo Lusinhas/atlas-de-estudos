@@ -4,7 +4,7 @@ import {
   publishFollowingLesson,
   reading,
 } from "~/features/study/support/lessons";
-import { enrol } from "~/features/study/support/student";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test("o treino indica como continuar e conta o progresso de cada etapa", async ({

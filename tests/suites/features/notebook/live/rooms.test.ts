@@ -1,7 +1,7 @@
 import { afterAll, beforeAll, expect, test } from "bun:test";
-
+import { student } from "~/platform/accounts";
 import { fixture } from "~/platform/hosting";
-import { account, connect, type Peer, save, settle } from "./peers";
+import { connect, type Peer, save, settle } from "./peers";
 
 let site: Awaited<ReturnType<typeof fixture>>;
 let ana = "";
@@ -11,10 +11,10 @@ let dani = "";
 
 beforeAll(async () => {
   site = await fixture(0, false, false);
-  ana = await account(site.host, "ana");
-  bia = await account(site.host, "bia");
-  caio = await account(site.host, "caio");
-  dani = await account(site.host, "dani");
+  ana = (await student(site, "ana")).cookie;
+  bia = (await student(site, "bia")).cookie;
+  caio = (await student(site, "caio")).cookie;
+  dani = (await student(site, "dani")).cookie;
 }, 120_000);
 
 afterAll(() => site?.close());

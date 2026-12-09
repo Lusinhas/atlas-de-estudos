@@ -1,6 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
-import { learner, signIn, signOut } from "~/features/identity/fixture";
-import { enter, notebookSite, type Site, student } from "./site";
+import { admit, learner, signIn, signOut, student } from "~/platform/accounts";
+import { notebookSite, type Site } from "./site";
 
 test.describe.configure({ timeout: 90_000 });
 
@@ -66,7 +66,7 @@ test("a aba com a conta anterior recarrega sem levar registros à conta que entr
     const stale = await context.newPage();
     const sockets: string[] = [];
     stale.on("websocket", (socket) => sockets.push(socket.url()));
-    await enter(context, site, ana.token);
+    await admit(context, site, ana.token);
     await stale.goto(`${site.origin}/caderno`);
     await expect(stale.locator("[data-sync-status]")).toHaveText(
       "Sincronizado em tempo real",
@@ -77,7 +77,7 @@ test("a aba com a conta anterior recarrega sem levar registros à conta que entr
     await expect(stale.locator(".nb-sync")).toHaveText(
       "Sem conexão. As mudanças serão enviadas depois",
     );
-    await enter(context, site, bia.token);
+    await admit(context, site, bia.token);
     await context.setOffline(false);
 
     await expect(stale.locator("html")).toHaveAttribute("data-student", bia.id);

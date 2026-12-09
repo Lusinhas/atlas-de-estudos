@@ -1,5 +1,5 @@
 import { expect } from "@playwright/test";
-import { learner, sessionCookie } from "~/features/identity/fixture";
+import { learner, sessionCookie } from "~/platform/accounts";
 import { test } from "~/platform/mail/site";
 import { openLink, requestLink } from "./index";
 

@@ -1,12 +1,10 @@
 import { expect, test } from "@playwright/test";
 import { localOptions } from "@scripts/local/host";
 import { convertV4MiniflareOptions, Miniflare } from "miniflare";
-import { sessionCookie } from "~/features/identity/fixture";
+import { sessionCookie, signInManager } from "~/platform/accounts";
 import { editor, exam, question } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
-
 import { enter, register } from "./index";
-import { signInManager } from "./manager";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 

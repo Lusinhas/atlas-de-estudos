@@ -1,5 +1,5 @@
 import { expect } from "@playwright/test";
-import { enterTeam } from "~/features/entry/team/session";
+import { enterTeam } from "~/platform/accounts";
 import { exam, question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 

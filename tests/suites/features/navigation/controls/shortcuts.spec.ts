@@ -1,5 +1,5 @@
 import { expect, type Locator, type Page } from "@playwright/test";
-import { signInManager } from "~/features/enrollment/manager";
+import { signInManager } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 const current = ["rgb(231, 231, 227)", "rgb(24, 25, 27)"];

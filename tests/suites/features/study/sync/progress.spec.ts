@@ -1,6 +1,6 @@
 import { expect, type Page, type Response } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
-import { enrol } from "~/features/study/support/student";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test("um navegador novo espera o caderno da conta antes de mostrar o progresso", async ({

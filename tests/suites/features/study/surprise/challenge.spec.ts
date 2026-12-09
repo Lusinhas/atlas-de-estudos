@@ -1,7 +1,7 @@
 import { expect } from "@playwright/test";
 import { publishFollowingLesson, reading } from "~/features/study/support/lessons";
-import { enrol } from "~/features/study/support/student";
 import { advance, answer } from "~/features/study/support/surprise";
+import { enrol } from "~/platform/accounts";
 import { resolved } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 

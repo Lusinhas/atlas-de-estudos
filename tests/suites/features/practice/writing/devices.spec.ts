@@ -1,5 +1,6 @@
 import { expect, type Page } from "@playwright/test";
-import { address, enroll } from "~/features/practice/context/student";
+import { address } from "~/features/practice/context/address";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 import { secondDevice, serverRecords } from "~/platform/notebook";
 
@@ -13,7 +14,7 @@ test("o rascunho de outro aparelho abre inteiro e não é sobrescrito", async ({
   site,
   browser,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.goto(address(site, activity));
   await write(page, essay);
   await page.getByRole("button", { name: "Salvar rascunho" }).click();
@@ -49,7 +50,7 @@ test("quando os dois aparelhos mudam o rascunho, nenhum dos textos se perde", as
   site,
   browser,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.goto(address(site, activity));
   await write(page, "Primeira versão");
   await page.getByRole("button", { name: "Salvar rascunho" }).click();

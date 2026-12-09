@@ -1,7 +1,6 @@
 import { afterAll, beforeAll, expect, test } from "bun:test";
-
+import { student } from "~/platform/accounts";
 import { fixture } from "~/platform/hosting";
-import { account } from "./peers";
 
 interface Claim {
   header?: string;
@@ -13,7 +12,7 @@ let dora = "";
 
 beforeAll(async () => {
   site = await fixture(0, false, false);
-  dora = await account(site.host, "dora");
+  dora = (await student(site, "dora")).cookie;
 }, 120_000);
 
 afterAll(() => site?.close());

@@ -1,5 +1,6 @@
 import { expect, type Page } from "@playwright/test";
-import { address, enroll } from "~/features/practice/context/student";
+import { address } from "~/features/practice/context/address";
+import { enrol } from "~/platform/accounts";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
 
@@ -9,7 +10,7 @@ test("os botões de gravação mantêm o foco e ignoram a repetição enquanto s
   page,
   site,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.goto(address(site, `/questoes/${question}`));
   await expect.poll(() => notebookCreated(page)).toBe(true);
   const writes = await countWrites(page);

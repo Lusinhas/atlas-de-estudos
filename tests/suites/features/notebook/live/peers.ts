@@ -1,30 +1,7 @@
-import { createHash, randomBytes } from "node:crypto";
-
-import type { Miniflare } from "miniflare";
-
 export interface Peer {
   socket: WebSocket;
   messages: Record<string, unknown>[];
   closes: number[];
-}
-
-export async function account(host: Miniflare, name: string) {
-  const db = await host.getD1Database("DB", "atlas-backend");
-  const token = randomBytes(32).toString("hex");
-  const digest = createHash("sha256").update(token).digest("hex");
-
-  await db.batch([
-    db
-      .prepare(`INSERT INTO student_users(id,email,password_hash,email_verified)
-        VALUES(?,?,?,1)`)
-      .bind(name, `${name}@example.invalid`, "x"),
-    db
-      .prepare(`INSERT INTO student_sessions(token_hash,student_id,level,expires_at)
-        VALUES(?,?,'full',unixepoch()+600)`)
-      .bind(digest, name),
-  ]);
-
-  return `atlas_student_session=${token}`;
 }
 
 type Opening = new (url: URL, options: Bun.WebSocketOptions) => WebSocket;

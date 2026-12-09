@@ -1,5 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
-import { enter, notebookSite, student } from "~/features/notebook/account/site";
+import { notebookSite } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 import { question } from "~/platform/fixtures";
 
 test.describe.configure({ timeout: 90_000 });
@@ -12,7 +13,7 @@ test("o caderno conserva uma anotação e permite encontrá-la", async ({
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
     await page.goto(`${site.origin}/questoes/${question}`);
     await page
       .getByRole("textbox", { name: "Anotação sobre a questão" })

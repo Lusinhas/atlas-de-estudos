@@ -1,5 +1,5 @@
 import { expect, type Locator } from "@playwright/test";
-import { learner } from "~/features/identity/fixture";
+import { learner } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test.use({

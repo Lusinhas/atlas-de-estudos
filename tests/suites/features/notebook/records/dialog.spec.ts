@@ -1,5 +1,6 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
-import { enter, notebookSite, student } from "~/features/notebook/account/site";
+import { notebookSite } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 
 test.describe.configure({ timeout: 90_000 });
 
@@ -11,7 +12,7 @@ test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção"
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
     await page.emulateMedia({ reducedMotion: "no-preference" });
     await page.goto(`${site.origin}/caderno`);
     await page.getByRole("button", { name: "Nova anotação" }).click();

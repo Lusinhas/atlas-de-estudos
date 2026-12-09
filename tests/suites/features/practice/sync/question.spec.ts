@@ -1,6 +1,7 @@
 import { expect, type Page } from "@playwright/test";
+import { address } from "~/features/practice/context/address";
 import { answerWrong } from "~/features/practice/context/mistake";
-import { address, enroll } from "~/features/practice/context/student";
+import { enrol } from "~/platform/accounts";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
 import { secondDevice, serverRecords } from "~/platform/notebook";
@@ -15,7 +16,7 @@ test("um navegador novo espera o caderno da conta antes de mostrar a resposta", 
   site,
   browser,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   const path = address(site, `/questoes/${question}`);
   await page.goto(path);
   await answer(page);

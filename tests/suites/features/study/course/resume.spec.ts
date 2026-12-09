@@ -4,8 +4,8 @@ import {
   publishFollowingLesson,
   reading,
 } from "~/features/study/support/lessons";
-import { enrol } from "~/features/study/support/student";
 import { complete } from "~/features/study/support/surprise";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test("o curso continua pela próxima aula e marca as aulas concluídas", async ({

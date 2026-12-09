@@ -1,6 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
+import { signIn, signOut, studentSite } from "~/platform/accounts";
 import { closeBrowser } from "~/platform/hosting";
-import { signIn, signOut, studentSite } from "./fixture";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });
 

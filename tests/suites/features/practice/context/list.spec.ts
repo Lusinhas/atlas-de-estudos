@@ -1,7 +1,7 @@
 import { expect } from "@playwright/test";
+import { enrol } from "~/platform/accounts";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
-import { enroll } from "./student";
 
 test.use({ reducedMotion: "reduce" });
 
@@ -62,7 +62,7 @@ test("a resposta registrada a partir da lista guarda a prova e o trecho sem o co
   page,
   site,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.goto(new URL(`/questoes/${question}?lista=anos%3D2026`, site.origin).href);
   await page.getByRole("radio", { name: /B Dois/ }).check();
   await page.getByRole("button", { name: "Registrar resposta" }).click();

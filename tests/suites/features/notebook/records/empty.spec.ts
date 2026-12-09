@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
-import { enter, notebookSite, student } from "~/features/notebook/account/site";
+import { notebookSite } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 
 test.describe.configure({ timeout: 90_000 });
 
@@ -11,7 +12,7 @@ test("o estado pendente do caderno tem a altura do estado vazio", async ({
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
 
     const hydration = Promise.withResolvers<void>();
     await page.route("**/modules/app-*.js", async (route) => {
@@ -46,7 +47,7 @@ test("os estados vazios do caderno separam título e texto pelo mesmo espaço", 
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
 
     for (const path of ["/caderno/erros", "/caderno/revisao"]) {
       await page.goto(`${site.origin}${path}`);

@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { enrol } from "~/features/study/support/student";
+import { enrol } from "~/platform/accounts";
 import { exam, question } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
 

@@ -1,7 +1,8 @@
 import { expect } from "@playwright/test";
+import { enrol } from "~/platform/accounts";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
-import { address, enroll } from "./student";
+import { address } from "./address";
 
 test.use({ reducedMotion: "reduce" });
 
@@ -60,7 +61,7 @@ test("o estudante conectado vê as ações do caderno no lugar dos convites", as
   page,
   site,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.goto(address(site, `/questoes/${question}`));
 
   await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toBeVisible();

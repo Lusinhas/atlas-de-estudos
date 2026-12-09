@@ -6,8 +6,10 @@ interface Site {
   password: string;
 }
 
+const login = "/api/admin/login";
+
 export async function enterTeam(page: Page, site: Site) {
-  const session = await page.request.post(`${site.origin}/api/admin/login`, {
+  const session = await page.request.post(`${site.origin}${login}`, {
     headers: { Origin: site.origin },
     data: { username: editor, password: site.password },
   });
@@ -16,7 +18,6 @@ export async function enterTeam(page: Page, site: Site) {
 }
 
 export async function holdLogin(page: Page) {
-  const path = "/api/admin/login";
   let count = 0;
   let open = () => {};
   const held = new Promise<void>((resolve) => {
@@ -24,10 +25,10 @@ export async function holdLogin(page: Page) {
   });
 
   page.on("request", (request) => {
-    count += Number(new URL(request.url()).pathname === path);
+    count += Number(new URL(request.url()).pathname === login);
   });
   await page.route(
-    `**${path}`,
+    `**${login}`,
     async (route) => {
       await held;
       await route.continue();
@@ -39,7 +40,7 @@ export async function holdLogin(page: Page) {
     count: () => count,
     release() {
       const response = page.waitForResponse(
-        (res) => new URL(res.url()).pathname === path,
+        (res) => new URL(res.url()).pathname === login,
       );
       open();
 
