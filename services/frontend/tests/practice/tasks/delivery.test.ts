@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import type { Catalog } from "~/features/practice/transport";
 import { message } from "~/features/simulations/delivery/confirm";
-import { available } from "~/features/simulations/setup/filters";
+import { available } from "~/features/simulations/plan";
 
 test("the delivery question counts the blank answers in plain Portuguese", () => {
   expect(message(3, 10)).toBe(

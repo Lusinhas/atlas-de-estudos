@@ -71,6 +71,22 @@ test("a quantidade abaixo de 1 mostra o erro no campo, sem aviso flutuante", asy
   await expect(count).toHaveAccessibleDescription("1 questão disponível");
 });
 
+test("no celular, o campo recusado aparece com o próprio rótulo", async ({ page }) => {
+  const label = page.locator(".sim-quantity").first().locator(".label");
+  const count = page.getByRole("spinbutton", { name: "Número de questões" });
+
+  for (const width of [320, 360]) {
+    await page.setViewportSize({ width, height: 640 });
+    await page.goto("/simulados");
+    await count.fill("");
+    await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+    await page.getByRole("button", { name: "Iniciar simulado" }).click();
+    await expect(count).toBeFocused();
+    await expect(label).toHaveText("Número de questões");
+    await expect(label).toBeInViewport({ ratio: 1 });
+  }
+});
+
 test("a mensagem de limite na tela estreita abre espaço sem saltar a duração", async ({
   page,
 }) => {

@@ -1,10 +1,12 @@
 import { type FormEvent, useState } from "react";
 import { BoxHead } from "~/features/practice/layout";
 import type { Catalog } from "~/features/practice/transport";
+import { Filters, Settings } from "~/features/simulations/fields";
+import { planQuery, usePlan } from "~/features/simulations/plan";
 import { begin, draw, type Session } from "~/features/simulations/session";
 import { Icon, Toast } from "~/ui/elements";
-import { Filters } from "./filters";
-import { Guide, type Plan, Settings, usePlan } from "./plan";
+import { reducedMotion } from "~/ui/motion";
+import { Guide } from "./guide";
 
 interface SetupProps {
   catalog: Catalog;
@@ -33,7 +35,7 @@ export function Setup({ catalog, start }: SetupProps) {
 
     busy(true);
     try {
-      const { items } = await draw(query(plan, count));
+      const { items } = await draw(planQuery(plan, count));
       setEmpty(!items.length);
       if (items.length) {
         start(begin(items, count, duration, Date.now()));
@@ -81,19 +83,13 @@ export function Setup({ catalog, start }: SetupProps) {
 function focusInvalid(form: HTMLFormElement, field: string) {
   const control = form.elements.namedItem(field);
 
-  if (control instanceof HTMLInputElement) {
-    control.focus();
-  }
-}
-
-function query(plan: Plan, count: number) {
-  const search = new URLSearchParams({ count: String(count) });
-
-  for (const key of ["institution", "subject"] as const) {
-    if (plan[key]) {
-      search.set(key, plan[key]);
-    }
+  if (!(control instanceof HTMLInputElement)) {
+    return;
   }
 
-  return search;
+  const group = control.closest(".sim-quantity") ?? control;
+  const behavior = reducedMotion() ? "auto" : "smooth";
+
+  group.scrollIntoView({ block: "nearest", behavior });
+  control.focus({ preventScroll: true });
 }

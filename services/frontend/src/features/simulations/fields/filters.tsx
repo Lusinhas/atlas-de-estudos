@@ -58,14 +58,3 @@ function Choice({ name, label, empty, value, options, pick }: ChoiceProps) {
     </label>
   );
 }
-
-export function available(catalog: Catalog, institution: string, subject: string) {
-  const counts = [
-    institution && catalog.institutions.find((item) => item.slug === institution),
-    subject && catalog.subjects.find((item) => item.slug === subject),
-  ]
-    .map((item) => (item ? item.questionCount : undefined))
-    .filter((count): count is number => typeof count === "number");
-
-  return counts.length ? Math.min(...counts) : catalog.totals?.questions;
-}
