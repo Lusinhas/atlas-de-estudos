@@ -1,6 +1,6 @@
 use std::collections::BTreeSet;
 
-use serde_json::Value;
+use serde_json::{Value, json};
 
 pub(super) fn components(doc: &Value) {
     let components = &doc["components"];
@@ -20,7 +20,7 @@ pub(super) fn components(doc: &Value) {
     let mut used = BTreeSet::new();
     inspect(
         doc,
-        &serde_json::json!({"paths":doc["paths"],"security":doc["security"]}),
+        &json!({"paths":doc["paths"],"security":doc["security"]}),
         &mut used,
     );
     assert_eq!(declared, used, "components unrelated to the published API");

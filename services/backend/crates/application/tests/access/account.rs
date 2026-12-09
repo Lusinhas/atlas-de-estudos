@@ -1,5 +1,6 @@
 use serde_json::json;
 
+use super::session;
 use crate::host::{Site, json_body};
 
 pub(super) fn lifecycle(site: &Site, headers: &[(&str, &str)]) {
@@ -25,12 +26,12 @@ pub(super) fn lifecycle(site: &Site, headers: &[(&str, &str)]) {
 
     let cookie = super::login(site, email, false);
     let student = [("cookie", cookie.as_str())];
-    super::session::check(site, &student, true);
+    session::check(site, &student, true);
     let path = format!("{users}/{}", person["id"].as_str().unwrap());
     let disabled = site.write("PATCH", &path, headers, json!({"disabled":true}));
     assert_eq!(disabled.status(), 200);
     assert_eq!(json_body(disabled)["disabled"], true);
-    super::session::check(site, &student, false);
+    session::check(site, &student, false);
 
     let enabled = site.write("PATCH", &path, headers, json!({"disabled":false}));
     assert_eq!(enabled.status(), 200);

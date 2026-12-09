@@ -1,17 +1,14 @@
 use std::collections::BTreeSet;
 
-use serde_json::Value;
+use serde_json::{Value, json};
 
+use super::paths::published;
 use crate::host::Site;
 
 pub(super) fn compare(site: &Site, document: &Value) {
     let paths = document["paths"].as_object().expect("OpenAPI paths");
     let documented: BTreeSet<_> = paths.keys().cloned().collect();
-    assert_eq!(
-        documented,
-        super::paths::published(),
-        "published API path inventory"
-    );
+    assert_eq!(documented, published(), "published API path inventory");
 
     for (path, operations) in paths {
         let url = concrete(path);
@@ -84,17 +81,14 @@ pub(super) fn security(doc: &Value, op: &Value, path: &str) {
     ];
 
     if open.contains(&path) {
-        assert!(
-            policy.is_null() || policy == &serde_json::json!([]),
-            "{path}"
-        );
+        assert!(policy.is_null() || policy == &json!([]), "{path}");
         return;
     }
 
     let alternatives = policy.as_array().expect("access policy");
     assert_eq!(alternatives.len(), 2, "{path}");
-    assert!(alternatives.contains(&serde_json::json!({"studentSession":[]})));
-    assert!(alternatives.contains(&serde_json::json!({})));
+    assert!(alternatives.contains(&json!({"studentSession":[]})));
+    assert!(alternatives.contains(&json!({})));
     let cookie = &doc["components"]["securitySchemes"]["studentSession"];
 
     assert_eq!(cookie["type"], "apiKey");

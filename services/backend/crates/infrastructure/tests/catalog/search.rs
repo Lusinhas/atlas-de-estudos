@@ -1,6 +1,7 @@
 use rusqlite::Result;
+use serde_json::json;
 
-use super::super::storage::catalog;
+use crate::storage::catalog;
 
 #[test]
 fn search_tracks_edits_and_deletions_and_ignores_accents() -> Result<()> {
@@ -53,7 +54,7 @@ fn question_previews_use_four_readable_fragments_or_the_question_number() -> Res
 
     assert_eq!(preview()?, "Questão 2");
 
-    let blocks = serde_json::json!([
+    let blocks = json!([
         {"type": "heading", "text": "Gráfico"},
         {
             "type": "figure",

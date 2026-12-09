@@ -1,14 +1,18 @@
 use std::fs;
+use std::path::Path;
 
 use rusqlite::{Connection, Result};
+use serde_json::json;
 
-pub fn apply(db: &Connection, file: &std::path::Path) {
+use super::schema::database;
+
+pub fn apply(db: &Connection, file: &Path) {
     db.execute_batch(&fs::read_to_string(file).unwrap())
         .unwrap_or_else(|error| panic!("{}: {error}", file.display()));
 }
 
 pub fn catalog() -> Result<Connection> {
-    let db = super::schema::database();
+    let db = database();
 
     db.execute_batch(
         "INSERT INTO institutions VALUES ('board','atlas','Atlas','Atlas','2026');
@@ -20,7 +24,7 @@ pub fn catalog() -> Result<Connection> {
                  'Caderno B','{}','2026');",
     )?;
 
-    let metadata = serde_json::json!({
+    let metadata = json!({
         "transcription": {"status": "verified"},
         "occurrences": [
             {

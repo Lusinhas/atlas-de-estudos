@@ -3,6 +3,7 @@ use atlas_functionality::{
     queries::catalog::questions::cards,
 };
 use atlas_interface::models::params::{Params, page};
+use axum::http::Uri;
 
 #[test]
 fn media_slices_respect_the_object_boundary() {
@@ -48,7 +49,7 @@ fn pagination_rejects_values_outside_its_contract() {
         assert!(Params::new(Some(raw)).page().is_err(), "{raw}");
     }
 
-    let uri = |raw: &str| format!("/api?{raw}").parse::<axum::http::Uri>().unwrap();
+    let uri = |raw: &str| format!("/api?{raw}").parse::<Uri>().unwrap();
 
     assert_eq!(page(&uri("x=1"), "limit", 100, 100).unwrap(), 100);
     assert_eq!(page(&uri("limit=7"), "limit", 100, 100).unwrap(), 7);

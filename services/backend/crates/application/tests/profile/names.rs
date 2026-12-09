@@ -1,6 +1,7 @@
 use serde_json::{Value, json};
 
-use crate::host::{Site, json_body};
+use crate::access;
+use crate::host::{Response, Site, json_body};
 
 pub(super) fn verify(site: &Site, first: &str, second: &str) {
     let owner = [("cookie", first)];
@@ -23,7 +24,7 @@ pub(super) fn verify(site: &Site, first: &str, second: &str) {
     };
     rename(site, &winner, &loser);
     let fixture = site.settings.student.as_ref().unwrap();
-    let publisher = crate::access::login(site, &fixture.publisher, false);
+    let publisher = access::login(site, &fixture.publisher, false);
     assert_eq!(
         current(site, &[("cookie", &publisher)]),
         current(site, &other)
@@ -74,11 +75,7 @@ fn rename(site: &Site, winner: &[(&str, &str)], loser: &[(&str, &str)]) {
     assert_eq!(json_body(login)["error"]["code"], "INVALID_INPUT");
 }
 
-fn claim(
-    site: &Site,
-    headers: &[(&str, &str)],
-    username: &str,
-) -> crate::host::Response {
+fn claim(site: &Site, headers: &[(&str, &str)], username: &str) -> Response {
     site.write(
         "PATCH",
         super::PROFILE,

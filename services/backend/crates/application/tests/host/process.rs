@@ -1,7 +1,9 @@
-use std::io::{BufRead, Write};
+use std::env;
+use std::io::{BufRead, BufReader, Write};
 use std::process::{self, Stdio};
+use std::sync::mpsc;
 use std::thread;
-use std::time::Duration;
+use std::time::{Duration, Instant};
 
 use super::Site;
 
@@ -49,7 +51,7 @@ impl Fixture {
         verification: &str,
         stored_open: bool,
     ) -> (Self, Site) {
-        let bun = std::env::var_os("BUN").unwrap_or_else(|| "bun".into());
+        let bun = env::var_os("BUN").unwrap_or_else(|| "bun".into());
         let child = process::Command::new(bun)
             .arg("tests/suites/platform/hosting/http.ts")
             .env("ATLAS_TEST_RESTRICTED", if restricted { "1" } else { "0" })
@@ -85,10 +87,10 @@ impl Fixture {
         input.write_all(b"start\n").expect("start the fixture");
 
         let output = self.0.stdout.take().unwrap();
-        let (send, receive) = std::sync::mpsc::channel();
+        let (send, receive) = mpsc::channel();
         thread::spawn(move || {
             let mut frame = String::new();
-            let read = std::io::BufReader::new(output).read_line(&mut frame);
+            let read = BufReader::new(output).read_line(&mut frame);
             let _ = send.send(read.map(|_| frame));
         });
 
@@ -101,7 +103,7 @@ impl Fixture {
     fn stop(&mut self) -> bool {
         drop(self.0.stdin.take());
 
-        let started = std::time::Instant::now();
+        let started = Instant::now();
 
         while started.elapsed() < Duration::from_secs(15) {
             if let Ok(Some(status)) = self.0.try_wait() {

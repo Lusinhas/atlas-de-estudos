@@ -1,5 +1,6 @@
 use atlas_functionality::services::catalog::practice::scoring::score;
 use atlas_infrastructure::queries::decode;
+use serde_json::Value;
 use serde_json::json;
 
 #[test]
@@ -51,7 +52,7 @@ fn grading_preserves_order_and_excludes_changed_material() {
     let report = score(&answers, &records);
 
     assert_eq!(report["items"][0]["id"], "third");
-    assert_eq!(report["items"][1]["answer"], serde_json::Value::Null);
+    assert_eq!(report["items"][1]["answer"], Value::Null);
 
     for key in ["correct", "incorrect", "omitted", "changed"] {
         assert_eq!(report[key], 1);

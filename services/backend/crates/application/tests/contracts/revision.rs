@@ -1,4 +1,6 @@
-use serde_json::json;
+use std::sync::Barrier;
+
+use serde_json::{Value, json};
 
 use super::session::Session;
 use crate::host::{Site, json_body};
@@ -94,7 +96,7 @@ fn edit_solution_aliases(
     site: &Site,
     resource: &str,
     headers: &[(&str, &str)],
-) -> serde_json::Value {
+) -> Value {
     let mut current = json_body(site.get(resource, headers));
     for (path, title) in [
         ("/solution/title", "Pela escala"),
@@ -128,7 +130,7 @@ fn competing_updates(
     revision: &str,
     hints: [&str; 2],
 ) -> [u16; 2] {
-    let barrier = std::sync::Barrier::new(2);
+    let barrier = Barrier::new(2);
     let update = |hint: &str| {
         let headers = [
             ("cookie", session.cookies.as_str()),

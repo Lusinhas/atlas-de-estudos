@@ -5,6 +5,7 @@ mod records;
 
 use serde_json::{Value, json};
 
+use crate::access::login;
 use crate::host::{Response, Site, json_body};
 
 const CHANGES: &str = "/api/notebook/changes";
@@ -37,8 +38,8 @@ fn accounts(site: &Site) -> Accounts {
 
     Accounts {
         student: format!("atlas_student_session={}", student.session),
-        admin: crate::access::login(site, &student.admin, false),
-        editor: crate::access::login(site, &student.publisher, false),
+        admin: login(site, &student.admin, false),
+        editor: login(site, &student.publisher, false),
     }
 }
 
