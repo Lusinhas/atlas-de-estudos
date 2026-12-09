@@ -50,7 +50,8 @@
   display: grid;
   justify-items: start;
   gap: var(--space-3);
-  padding: 0 var(--pad-box) var(--pad-box) calc(var(--pad-box) + 30px);
+  padding: var(--space-4) var(--pad-box) var(--pad-box)
+    calc(var(--pad-box) + 18px + var(--space-3));
   color: var(--text-soft);
 }
 
