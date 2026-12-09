@@ -27,7 +27,7 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
           <ul className="search-results">
             {items.map((item) => (
               <li key={item.href}>
-                <Entry item={item} />
+                <Entry item={item} grouped />
               </li>
             ))}
           </ul>
@@ -38,8 +38,14 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
   );
 }
 
-export function Entry({ item }: { item: Result }) {
+interface EntryProps {
+  item: Result;
+  grouped?: boolean;
+}
+
+export function Entry({ item, grouped }: EntryProps) {
   const question = item.category === "Questões";
+  const kind = grouped ? undefined : item.kind;
 
   return (
     <a className="search-result" data-invert="" href={item.href}>
@@ -51,7 +57,7 @@ export function Entry({ item }: { item: Result }) {
           {question ? <Prose compact="result" text={item.title} /> : item.title}
         </h3>
         <span className="meta search-context">
-          {item.kind && <span>{item.kind}</span>}
+          {kind && <span>{kind}</span>}
           {item.context.map((fact) => (
             <span key={fact}>{fact}</span>
           ))}

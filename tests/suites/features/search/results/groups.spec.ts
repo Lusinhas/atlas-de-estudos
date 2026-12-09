@@ -19,6 +19,10 @@ test("a página de busca agrupa os resultados e segue a ordem do teclado", async
   await expect(result).toContainText("BL 2026");
   await expect(result).toContainText("Questão 1");
   await expect(result).not.toContainText("·");
+  await expect(result.locator(".search-context > span")).toHaveText([
+    "BL 2026",
+    "Questão 1",
+  ]);
 
   await main.focus();
   await page.keyboard.press("Tab");
@@ -36,6 +40,10 @@ test("o filtro de tipo separa os resultados e conserva o termo", async ({ page }
   );
   await expect(main.getByRole("heading", { name: "Aulas", level: 2 })).toBeVisible();
   await expect(main.getByRole("heading", { name: "Questões", level: 2 })).toBeVisible();
+  const lesson = main.locator("section").filter({
+    has: page.getByRole("heading", { name: "Aulas", level: 2 }),
+  });
+  await expect(lesson.locator(".search-context").first()).not.toContainText(/^Aula/u);
 
   const kinds = await filters
     .locator(".filters-menu")
