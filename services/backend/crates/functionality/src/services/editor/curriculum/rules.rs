@@ -4,8 +4,8 @@ use super::{parent, slug};
 use crate::models::editor::records::Change;
 use crate::queries::editor::content::curriculum::rename;
 use crate::services::editor::content::icon;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub(crate) async fn rules(
     db: &Db,

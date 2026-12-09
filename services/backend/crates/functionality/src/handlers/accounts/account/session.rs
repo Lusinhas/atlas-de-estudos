@@ -6,8 +6,8 @@ use worker::Env;
 use crate::handlers::accounts::student::credentials;
 use crate::services::accounts::access::authorize;
 use crate::services::accounts::session::admin;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
 
 #[worker::send]
 pub(crate) async fn me(State(env): State<Env>, req: Request) -> Result<Response> {

@@ -7,8 +7,8 @@ use worker::Env;
 
 use super::{section, visibility::Visibility};
 use crate::services::accounts::access;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 #[worker::send]
 pub async fn guard(

@@ -4,8 +4,8 @@ use worker::Env;
 
 use crate::models::editor::archive::Table;
 use crate::queries::editor::archive::export;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) struct Bundle {
     pub(crate) rows: Vec<u8>,

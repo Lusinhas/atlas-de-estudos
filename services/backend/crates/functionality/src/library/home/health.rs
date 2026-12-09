@@ -7,7 +7,7 @@ use axum::{
 use serde_json::json;
 use worker::{Env, send};
 
-use atlas_infrastructure::{data::store::Store, monitoring::Dependency};
+use atlas_infrastructure::{queries::Store, services::monitoring::Dependency};
 
 #[derive(Clone, Copy)]
 enum Storage {

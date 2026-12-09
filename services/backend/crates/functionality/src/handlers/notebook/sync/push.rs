@@ -19,10 +19,10 @@ use crate::services::notebook::{
         push::{receipt, sealed},
     },
 };
-use atlas_infrastructure::data::store::Db;
+use atlas_infrastructure::queries::Db;
 use atlas_interface::{
-    request::{header, json_body},
-    response::{Failure, Result, reply},
+    models::{Failure, Result, reply},
+    services::{header, json_body},
 };
 
 #[worker::send]

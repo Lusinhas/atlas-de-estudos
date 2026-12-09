@@ -5,9 +5,9 @@ use crate::handlers::editor::records::read;
 use crate::queries::editor::records::{detail::detail, revision::guard, statements};
 use crate::queries::editor::relations;
 use crate::services::accounts::access::authorize;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::query;
-use atlas_interface::response::{Failure, Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result, reply};
+use atlas_interface::services::query;
 
 #[worker::send]
 pub(crate) async fn remove(
@@ -35,7 +35,7 @@ pub(crate) async fn remove(
     writes.extend(statements::erase(&db, section, &id)?);
     writes.push(admin.audit(&db, "delete", section.name, &id)?);
     db.commit(writes).await?;
-    atlas_infrastructure::data::cache::changed();
+    atlas_infrastructure::services::cache::changed();
 
     Ok(reply(200, json!({ "ok": true, "id": id })))
 }

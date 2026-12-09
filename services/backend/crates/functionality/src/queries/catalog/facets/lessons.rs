@@ -1,8 +1,8 @@
 use serde_json::{Value, json};
 
 use crate::queries::catalog::study::cards::{STRATEGY_COURSE, scope};
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
 
 const AREAS: &str = r#"
     SELECT

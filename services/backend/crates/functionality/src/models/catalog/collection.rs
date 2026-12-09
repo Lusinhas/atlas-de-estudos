@@ -1,4 +1,4 @@
-use atlas_interface::params::Params;
+use atlas_interface::models::params::Params;
 
 use crate::queries::catalog::facets::{ESSAYS, MODELS};
 

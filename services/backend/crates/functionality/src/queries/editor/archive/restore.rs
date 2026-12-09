@@ -2,9 +2,9 @@ use serde_json::{Value, json};
 use worker::D1PreparedStatement;
 
 use crate::models::editor::archive::Table;
-use atlas_infrastructure::crypto::hash;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::crypto::hash;
+use atlas_interface::models::Result;
 
 pub type Command = (String, Vec<Value>);
 

@@ -1,6 +1,6 @@
 use serde_json::{Value, json};
 
-use atlas_infrastructure::data::store::text;
+use atlas_infrastructure::queries::text;
 
 pub(crate) fn arrange(stage: &Value, course: &Value, items: &[Value]) -> Vec<Value> {
     let found = course["stages"]
@@ -45,7 +45,7 @@ pub(crate) fn arrange(stage: &Value, course: &Value, items: &[Value]) -> Vec<Val
 
 fn supplemental(stage: &Value, lesson: &Value) -> Value {
     let id = format!("{}:{}", text(stage, "id"), text(lesson, "id"));
-    let card = atlas_infrastructure::data::store::object(
+    let card = atlas_infrastructure::queries::object(
         lesson,
         &[
             "id",

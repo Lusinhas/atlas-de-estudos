@@ -1,5 +1,5 @@
-use atlas_infrastructure::data::store::Filter;
-use atlas_interface::params::Params;
+use atlas_infrastructure::queries::Filter;
+use atlas_interface::models::params::Params;
 
 use super::search::institutions;
 

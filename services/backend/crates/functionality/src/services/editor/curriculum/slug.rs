@@ -2,8 +2,8 @@ use serde_json::json;
 
 use crate::models::editor::records::Change;
 use crate::queries::editor::content::curriculum::taken;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub async fn unique(db: &Db, change: &Change<'_>) -> Result<()> {
     let scoped = change.section.name == "modules";

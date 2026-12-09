@@ -1,8 +1,8 @@
 use serde_json::Value;
 use std::collections::HashSet;
 
-use atlas_interface::request::field;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
+use atlas_interface::services::field;
 
 pub(crate) fn changed<'a>(
     data: &'a Value,

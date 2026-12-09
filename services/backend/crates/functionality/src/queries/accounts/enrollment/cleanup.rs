@@ -1,5 +1,5 @@
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub async fn cleanup(db: &Db) -> Result<()> {
     db.commit(vec![

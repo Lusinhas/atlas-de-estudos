@@ -2,9 +2,9 @@ use axum::extract::{Request, State};
 use axum::response::Response;
 
 use crate::services::accounts::session::{identify, promote};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::field;
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
+use atlas_interface::services::field;
 
 use crate::services::accounts::{passkey, totp};
 use crate::{

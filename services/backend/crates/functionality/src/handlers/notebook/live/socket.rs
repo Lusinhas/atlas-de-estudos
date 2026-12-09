@@ -10,10 +10,10 @@ use crate::services::notebook::{
     live::{client, internal, room, tag},
     sync::{account, claim, confirm},
 };
-use atlas_infrastructure::data::store::Db;
+use atlas_infrastructure::queries::Db;
 use atlas_interface::{
-    request::{header, queries},
-    response::{Failure, Result},
+    models::{Failure, Result},
+    services::{header, queries},
 };
 
 #[worker::send]

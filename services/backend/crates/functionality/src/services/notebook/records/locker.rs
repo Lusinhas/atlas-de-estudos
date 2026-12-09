@@ -1,8 +1,8 @@
 use serde_json::{Value, json};
 
 use crate::models::notebook::Change;
-use atlas_infrastructure::crypto::Cipher;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::services::crypto::Cipher;
+use atlas_interface::models::{Failure, Result};
 
 const SECRET: &str = "ATLAS_NOTEBOOK_KEY";
 

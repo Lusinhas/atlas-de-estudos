@@ -15,9 +15,9 @@ use crate::{
     models::catalog::Collection,
     queries::catalog::{questions::cards, study::cards as lessons},
 };
-use atlas_infrastructure::data::batch::Shelf;
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::{Reply, params::Params, response::Failure};
+use atlas_infrastructure::queries::Store;
+use atlas_infrastructure::services::batch::Shelf;
+use atlas_interface::models::{Failure, Reply, params::Params};
 
 const AREAS: &str = "SELECT slug, name FROM areas";
 

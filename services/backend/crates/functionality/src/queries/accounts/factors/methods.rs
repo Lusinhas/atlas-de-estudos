@@ -1,8 +1,8 @@
 use serde_json::{Value, json};
 
 use crate::services::accounts::session::Identity;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 const METHOD_QUERY: &str =
     "SELECT EXISTS(SELECT 1 FROM student_totp WHERE student_id=?1) AS totp,

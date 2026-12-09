@@ -1,6 +1,6 @@
 use super::part::bounded;
 use crate::models::editor::archive::{Manifest, table};
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 use flate2::read::GzDecoder;
 use std::collections::BTreeMap;
 use std::io::Read;

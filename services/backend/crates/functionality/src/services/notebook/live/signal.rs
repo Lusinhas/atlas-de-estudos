@@ -6,8 +6,8 @@ use worker::{Context, Env, Headers, Method, RequestInit, Stub, wasm_bindgen::JsV
 
 use super::message;
 use crate::models::notebook::{Notice, PEER, Peer};
-use atlas_infrastructure::crypto::hash;
-use atlas_interface::{request::query, response::Result};
+use atlas_infrastructure::services::crypto::hash;
+use atlas_interface::{models::Result, services::query};
 
 const BINDING: &str = "NOTEBOOK_ROOMS";
 

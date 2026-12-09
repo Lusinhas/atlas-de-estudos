@@ -7,9 +7,9 @@ use crate::queries::editor::archive::export::verify;
 use crate::services::accounts::access::authorize;
 use crate::services::editor::archive::package::Package;
 use crate::services::editor::media::bundle;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{page, query};
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
+use atlas_interface::{models::page, services::query};
 
 #[worker::send]
 pub(crate) async fn download(

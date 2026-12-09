@@ -7,8 +7,8 @@ use worker::{Env, send};
 
 use crate::queries::notebook::offline::packages;
 use crate::services::catalog::{questions, study::lessons};
-use atlas_infrastructure::data::store::{Store, text};
-use atlas_interface::Reply;
+use atlas_infrastructure::queries::{Store, text};
+use atlas_interface::models::Reply;
 
 #[send]
 pub(crate) async fn browse(State(env): State<Env>) -> Reply {

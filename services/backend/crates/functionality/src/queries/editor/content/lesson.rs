@@ -2,8 +2,8 @@ use serde_json::Value;
 use std::collections::BTreeMap;
 use worker::D1PreparedStatement;
 
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 const MATCH: &str = "
     SELECT source_key

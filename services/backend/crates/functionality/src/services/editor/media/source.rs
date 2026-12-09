@@ -1,4 +1,4 @@
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub fn public_key(key: &str) -> Result<&str> {
     if key.len() > 512

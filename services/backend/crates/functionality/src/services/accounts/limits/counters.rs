@@ -1,5 +1,5 @@
-use atlas_infrastructure::{crypto::hash, data::store::Db};
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::{queries::Db, services::crypto::hash};
+use atlas_interface::models::{Failure, Result};
 
 pub const CLEANUP_CRON: &str = "*/10 * * * *";
 pub(crate) const NETWORK: u64 = 200;

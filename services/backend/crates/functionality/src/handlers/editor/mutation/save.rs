@@ -8,10 +8,10 @@ use crate::models::editor::records::Section;
 use crate::queries::editor::records::detail::detail;
 use crate::services::accounts::access::authorize;
 use crate::services::editor::records::prepare;
-use atlas_infrastructure::crypto::random;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{identifier, json_body};
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::crypto::random;
+use atlas_interface::models::Result;
+use atlas_interface::services::{identifier, json_body};
 
 #[worker::send]
 pub(crate) async fn create(State(env): State<Env>, req: Request) -> Result<Response> {
@@ -43,7 +43,7 @@ async fn save(env: Env, req: Request, target: Option<String>) -> Result<Response
 
     batch.push(admin.audit(&db, action, section.name, &id)?);
     db.commit(batch).await?;
-    atlas_infrastructure::data::cache::changed();
+    atlas_infrastructure::services::cache::changed();
 
     read::respond(&db, section, &id, status).await
 }

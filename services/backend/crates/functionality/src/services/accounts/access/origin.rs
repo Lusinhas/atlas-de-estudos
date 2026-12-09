@@ -1,5 +1,5 @@
-use atlas_interface::request::header;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
+use atlas_interface::services::header;
 use axum::extract::Request;
 
 pub fn require(req: &Request, env: &worker::Env) -> Result<()> {

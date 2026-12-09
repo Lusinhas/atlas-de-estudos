@@ -16,12 +16,12 @@ use crate::{
     },
 };
 use atlas_infrastructure::{
-    crypto::{hash, random},
-    data::store::Db,
+    queries::Db,
+    services::crypto::{hash, random},
 };
 use atlas_interface::{
-    request::json_body,
-    response::{Result, reply},
+    models::{Result, reply},
+    services::json_body,
 };
 
 use crate::services::accounts::delivery;

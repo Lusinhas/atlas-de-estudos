@@ -1,7 +1,7 @@
 use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
 use serde_json::Value;
 
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn decode(data: &str) -> Result<Vec<u8>> {
     URL_SAFE_NO_PAD.decode(data).map_err(|_| Failure::denied())

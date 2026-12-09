@@ -1,7 +1,7 @@
 use serde_json::{Value, json};
 
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const FIELDS: &str =
     "id,email,email_verified AS emailVerified,disabled,role,

@@ -1,8 +1,8 @@
 use serde_json::Value;
 use std::collections::BTreeSet;
 
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
 
 const ASSETS: &str =
     "SELECT id,key,mime,width,height,bytes,alt,caption,credit,blurhash,url

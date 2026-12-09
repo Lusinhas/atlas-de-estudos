@@ -1,4 +1,4 @@
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 #[derive(Clone, Copy)]
 pub struct Table {

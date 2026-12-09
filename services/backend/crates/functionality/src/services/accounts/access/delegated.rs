@@ -5,12 +5,12 @@ use worker::Env;
 use crate::services::accounts::access::{Identity, origin};
 use crate::services::accounts::{policy, session};
 use atlas_infrastructure::{
-    crypto::{equal, hash},
-    data::store::Db,
+    queries::Db,
+    services::crypto::{equal, hash},
 };
 use atlas_interface::{
-    request::header,
-    response::{Failure, Result},
+    models::{Failure, Result},
+    services::header,
 };
 
 pub(crate) const AUDIT: &str = "INSERT INTO admin_audit_log

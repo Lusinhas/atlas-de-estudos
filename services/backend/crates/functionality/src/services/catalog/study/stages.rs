@@ -1,7 +1,7 @@
 use serde_json::Value;
 use unicode_normalization::UnicodeNormalization;
 
-use atlas_infrastructure::data::store::{field, text};
+use atlas_infrastructure::queries::{field, text};
 
 pub fn arrange(stages: &mut [Value], mut rows: Vec<Value>) -> Vec<Value> {
     let selected = rows.partition_point(|row| !row["sequence"].is_null());

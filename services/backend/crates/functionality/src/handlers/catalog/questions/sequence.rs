@@ -4,8 +4,8 @@ use axum::{
 };
 use worker::{Env, send};
 
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::{Reply, params::Params};
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::{Reply, params::Params};
 
 use crate::{
     queries::catalog::questions::sequence::{booklet, listed},

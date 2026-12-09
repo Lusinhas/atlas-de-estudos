@@ -1,7 +1,7 @@
 use serde_json::json;
 
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const COUNT_ATTEMPT: &str =
     "INSERT INTO student_mfa_attempts(student_id,window,attempts)

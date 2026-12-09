@@ -3,7 +3,7 @@ use std::collections::BTreeMap;
 
 use super::{camel, columns, flatten};
 use crate::models::editor::records::Section;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub fn values(
     s: Section,

@@ -12,8 +12,8 @@ use super::cache::private;
 use crate::queries::notebook::records::Store;
 use crate::services::accounts::access::origin;
 use crate::services::notebook::{live, records::now, sync::owner};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
 
 #[worker::send]
 pub(crate) async fn handle(

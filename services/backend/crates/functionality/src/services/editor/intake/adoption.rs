@@ -4,7 +4,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use super::Restoration;
 use crate::models::editor::archive::Table;
 use crate::queries::editor::archive::restore::{AREAS, IMAGES, provision};
-use atlas_interface::response::Result;
+use atlas_interface::models::Result;
 
 impl Restoration<'_> {
     pub(super) async fn adopt(

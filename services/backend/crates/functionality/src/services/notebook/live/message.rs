@@ -1,7 +1,7 @@
 use serde_json::json;
 
 use crate::models::notebook::{Answer, Delivery, Notice, PING, Peer};
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn client(raw: Option<&str>) -> Result<Option<String>> {
     let Some(value) = raw else {

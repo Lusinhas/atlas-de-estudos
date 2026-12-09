@@ -1,3 +1,2 @@
-pub mod crypto;
-pub mod data;
-pub mod monitoring;
+pub mod queries;
+pub mod services;

@@ -4,8 +4,8 @@ use std::collections::BTreeSet;
 use super::part::Part;
 use crate::models::editor::archive::{TABLES, Table, table};
 use crate::queries::editor::archive::export;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 const QUERY_LIMIT: usize = 4096;
 

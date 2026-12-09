@@ -1,6 +1,6 @@
 use crate::services::accounts::session;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 use axum::{
     extract::{Request, State},
     http::HeaderValue,

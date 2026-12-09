@@ -3,8 +3,8 @@ use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
 use crate::models::editor::records::Section;
 use crate::services::editor::content::icon;
-use atlas_interface::request::identifier;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
+use atlas_interface::services::identifier;
 
 const SLUG: &str =
     "Use no identificador letras sem acento, números, hífens ou sublinhados.";

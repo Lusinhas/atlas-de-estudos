@@ -1,5 +1,5 @@
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
 
 pub(crate) async fn questions(db: &Store) -> Result<serde_json::Value, Failure> {
     let sql = r#"
@@ -144,7 +144,7 @@ pub(crate) async fn questions(db: &Store) -> Result<serde_json::Value, Failure> 
 mod tests {
     use rusqlite::Connection;
 
-    use atlas_interface::params::Params;
+    use atlas_interface::models::params::Params;
 
     use super::super::{exams::EXAMS, lessons::COURSES};
     use crate::{

@@ -3,8 +3,8 @@ use serde_json::json;
 use worker::Env;
 
 use crate::services::accounts::{password, policy::email_verification_override};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const ACTIVE: &str = "FROM student_sessions s
      JOIN student_users u ON u.id=s.student_id JOIN student_settings p ON p.id=1

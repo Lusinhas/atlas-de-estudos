@@ -1,7 +1,7 @@
 use serde_json::{Value, json};
 
-use atlas_infrastructure::data::store::{Store, field, text};
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::{Store, field, text};
+use atlas_interface::models::Failure;
 
 use super::courses;
 use crate::{

@@ -1,6 +1,6 @@
 use serde_json::{Map, Value};
 
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const LETTERS: [&str; 5] = ["A", "B", "C", "D", "E"];
 

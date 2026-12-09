@@ -4,8 +4,8 @@ use worker::D1PreparedStatement;
 
 use crate::queries::editor::content::lesson::{CREATE, RENAME, keys, update};
 use crate::services::editor::content::check;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub(crate) fn append(
     db: &Db,

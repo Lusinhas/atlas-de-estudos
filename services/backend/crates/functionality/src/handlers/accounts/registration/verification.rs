@@ -10,9 +10,9 @@ use crate::services::accounts::access::origin;
 use crate::services::accounts::policy::{
     effective_settings, email, limit, network_limit,
 };
-use atlas_infrastructure::{crypto::hash, data::store::Db};
-use atlas_interface::request::{field, json_body};
-use atlas_interface::response::{Failure, Result, reply};
+use atlas_infrastructure::{queries::Db, services::crypto::hash};
+use atlas_interface::models::{Failure, Result, reply};
+use atlas_interface::services::{field, json_body};
 
 use crate::queries::accounts::enrollment::token;
 use crate::services::accounts::delivery;

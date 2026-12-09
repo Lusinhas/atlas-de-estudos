@@ -1,5 +1,5 @@
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
 
 pub(crate) const EXAMS: &str = r#"
     WITH listed AS MATERIALIZED (
@@ -63,7 +63,7 @@ mod tests {
     use rusqlite::{Connection, params};
     use serde_json::json;
 
-    use atlas_interface::params::Params;
+    use atlas_interface::models::params::Params;
 
     use super::EXAMS;
     use crate::queries::{

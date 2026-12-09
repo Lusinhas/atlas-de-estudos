@@ -1,7 +1,7 @@
 use crate::models::editor::archive::Table;
 use crate::services::editor::fields::camel;
-use atlas_infrastructure::crypto::hash;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::services::crypto::hash;
+use atlas_interface::models::{Failure, Result};
 use serde_json::{Value, json};
 
 pub(crate) fn normalize(t: Table, value: &Value, date: &str) -> Result<Value> {

@@ -1,7 +1,7 @@
 use serde_json::Value;
 
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
 
 pub(crate) async fn assessment(db: &Store, id: &str) -> Result<Vec<Value>, Failure> {
     db.rows(

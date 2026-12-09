@@ -3,10 +3,10 @@ use serde_json::{Value, json};
 
 use crate::models::accounts::session::view;
 use atlas_infrastructure::{
-    crypto::{hash, random},
-    data::store::Db,
+    queries::Db,
+    services::crypto::{hash, random},
 };
-use atlas_interface::response::{Result, reply};
+use atlas_interface::models::{Result, reply};
 
 const FULL: u32 = 28_800;
 const PENDING: u32 = 300;

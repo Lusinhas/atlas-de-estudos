@@ -6,9 +6,9 @@ use serde_json::{Value, json};
 use crate::services::accounts::password::MAX_BYTES;
 use crate::services::accounts::session::{Identity, check_password, identify};
 use crate::services::notebook::live;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{field, json_body};
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
+use atlas_interface::services::{field, json_body};
 
 use crate::queries::accounts::factors::{
     attempt, descriptors, methods, recent, remove,

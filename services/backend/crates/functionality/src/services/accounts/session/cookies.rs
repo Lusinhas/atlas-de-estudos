@@ -1,9 +1,9 @@
 use axum::{extract::Request, response::Response};
 
-use atlas_infrastructure::crypto::hash;
+use atlas_infrastructure::services::crypto::hash;
 use atlas_interface::{
-    request::{Cookie, attach as set, cookie},
-    response::Result,
+    models::Result,
+    services::{Cookie, attach as set, cookie},
 };
 
 const COOKIE: &str = "atlas_student_session";

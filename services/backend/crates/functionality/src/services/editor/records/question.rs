@@ -3,8 +3,8 @@ use worker::D1PreparedStatement;
 
 use crate::queries::editor::content::question;
 use crate::services::editor::content::{choices, solution};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub(crate) fn append(
     db: &Db,

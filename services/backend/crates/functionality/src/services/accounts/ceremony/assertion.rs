@@ -5,7 +5,7 @@ use serde_json::{Value, json};
 
 use crate::services::accounts::ceremony::response::{decode, unpack};
 use crate::services::accounts::passkey::origin::Origin;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn verify(
     student: &str,
@@ -54,7 +54,7 @@ mod tests {
 
     use super::verify;
     use crate::services::accounts::passkey::origin::Origin;
-    use atlas_interface::response::Result;
+    use atlas_interface::models::Result;
 
     fn login(data: &Value) -> Result<Value> {
         let origin = Origin {

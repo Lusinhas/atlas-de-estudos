@@ -1,6 +1,6 @@
 use unicode_normalization::UnicodeNormalization;
 
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const MAX_BYTES: usize = 512;
 

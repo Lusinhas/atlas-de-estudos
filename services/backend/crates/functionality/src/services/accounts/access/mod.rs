@@ -2,10 +2,10 @@ mod delegated;
 mod identity;
 pub(crate) mod origin;
 
-use atlas_infrastructure::crypto::{equal, hash};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{self, header};
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::crypto::{equal, hash};
+use atlas_interface::models::{Failure, Result};
+use atlas_interface::services::{cookie as stored, header};
 use axum::extract::Request;
 pub(crate) use identity::Identity;
 use serde_json::json;
@@ -86,5 +86,5 @@ async fn legacy(
 }
 
 fn cookie<'a>(req: &'a Request, name: &str) -> &'a str {
-    request::cookie(req.headers(), name).unwrap_or("")
+    stored(req.headers(), name).unwrap_or("")
 }

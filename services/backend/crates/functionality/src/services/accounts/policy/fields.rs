@@ -1,8 +1,8 @@
 use serde_json::Value;
 
 use atlas_interface::{
-    request::field,
-    response::{Failure, Result},
+    models::{Failure, Result},
+    services::field,
 };
 
 pub(crate) fn email(data: &Value) -> Result<String> {

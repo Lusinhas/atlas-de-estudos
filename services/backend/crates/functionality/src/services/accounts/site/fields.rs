@@ -1,7 +1,7 @@
 use serde_json::{Map, Value};
 
 use crate::services::accounts::site::image::{Image, decode};
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 const FIELDS: [&str; 3] = ["name", "shortName", "icon"];
 

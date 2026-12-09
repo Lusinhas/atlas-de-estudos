@@ -3,8 +3,8 @@ use std::collections::{BTreeSet, HashMap};
 use serde::Serialize;
 use serde_json::{Value, json};
 
-use atlas_infrastructure::data::store::text;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::text;
+use atlas_interface::models::Failure;
 
 #[derive(Default, Serialize)]
 struct Report {

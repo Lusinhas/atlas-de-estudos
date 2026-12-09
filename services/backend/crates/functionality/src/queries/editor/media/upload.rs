@@ -1,8 +1,8 @@
 use serde_json::{Value, json};
 use worker::D1PreparedStatement;
 
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub(crate) fn register(
     db: &Db,

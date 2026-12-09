@@ -1,6 +1,6 @@
 use serde_json::Value;
 
-use atlas_infrastructure::data::store::object;
+use atlas_infrastructure::queries::object;
 
 #[derive(Default)]
 pub struct Navigation {

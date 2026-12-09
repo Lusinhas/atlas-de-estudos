@@ -5,7 +5,7 @@ use sha2::{Digest, Sha256};
 
 use crate::services::accounts::site::size;
 use crate::services::editor::media::source::image as sniff;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const LIMIT: usize = 512 * 1024;
 

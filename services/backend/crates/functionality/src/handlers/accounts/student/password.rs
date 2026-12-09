@@ -12,12 +12,12 @@ use crate::services::accounts::{
     password, policy, session,
 };
 use atlas_infrastructure::{
-    crypto::{hash, random},
-    data::store::Db,
+    queries::Db,
+    services::crypto::{hash, random},
 };
 use atlas_interface::{
-    request::{field, json_body},
-    response::{Failure, Result, reply},
+    models::{Failure, Result, reply},
+    services::{field, json_body},
 };
 
 #[worker::send]

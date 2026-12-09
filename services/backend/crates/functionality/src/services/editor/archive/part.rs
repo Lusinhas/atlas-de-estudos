@@ -4,7 +4,7 @@ use std::collections::BTreeMap;
 
 use super::package::member_size;
 use crate::models::editor::archive::{Manifest, Table};
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const ROWS: usize = 64;
 pub(crate) const BYTES: usize = 8 * 1024 * 1024;

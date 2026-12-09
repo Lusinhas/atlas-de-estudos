@@ -7,10 +7,10 @@ use worker::{D1PreparedStatement, Env};
 
 use crate::services::accounts::{password, policy::network_limit, recovery};
 use crate::services::notebook::live;
-use atlas_infrastructure::data::store::Db;
+use atlas_infrastructure::queries::Db;
 use atlas_interface::{
-    request::{field, json_body},
-    response::{Result, reply},
+    models::{Result, reply},
+    services::{field, json_body},
 };
 
 use crate::services::accounts::enrollment::state::{Method, Reset, neutral};

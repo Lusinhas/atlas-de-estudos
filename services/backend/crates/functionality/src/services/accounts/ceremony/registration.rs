@@ -3,7 +3,7 @@ use serde_json::{Value, json};
 
 use crate::services::accounts::ceremony::response::{encode, unpack};
 use crate::services::accounts::passkey::origin::Origin;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn register(
     origin: &Origin,

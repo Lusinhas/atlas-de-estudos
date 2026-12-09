@@ -1,8 +1,8 @@
 use serde_json::Value;
 
 use crate::queries::editor::content::icon::mime;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub const PRESETS: [&str; 26] = [
     "book",
@@ -76,7 +76,7 @@ mod tests {
     use serde_json::{Value, json};
 
     use super::{PRESETS, accepts, exclusive, preset};
-    use atlas_interface::documentation::DOCUMENT;
+    use atlas_interface::routes::documentation::DOCUMENT;
 
     #[test]
     fn preset_keys_stay_pinned_to_the_three_dimensional_catalog() {

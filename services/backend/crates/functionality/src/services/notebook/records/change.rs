@@ -3,7 +3,7 @@ use std::collections::HashSet;
 use serde_json::{Map, Value};
 
 use crate::models::notebook::{Change, PAYLOAD, RECORDS};
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 const VERSION: u64 = 9_007_199_254_740_990;
 

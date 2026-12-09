@@ -4,8 +4,8 @@ use axum::{
 };
 use serde_json::Value;
 
-use atlas_infrastructure::data::store::{Store, field};
-use atlas_interface::Reply;
+use atlas_infrastructure::queries::{Store, field};
+use atlas_interface::models::Reply;
 
 use crate::services::catalog::practice::{
     form::{load, unavailable},

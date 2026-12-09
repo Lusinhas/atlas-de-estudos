@@ -1,5 +1,5 @@
-use atlas_infrastructure::data::store::{Filter, Store};
-use atlas_interface::{params::Params, response::Failure};
+use atlas_infrastructure::queries::{Filter, Store};
+use atlas_interface::models::{Failure, params::Params};
 use serde_json::Value;
 
 use super::cards::{order, selection};

@@ -1,5 +1,5 @@
 use atlas_functionality::services::catalog::practice::scoring::score;
-use atlas_infrastructure::data::store::decode;
+use atlas_infrastructure::queries::decode;
 use serde_json::json;
 
 #[test]

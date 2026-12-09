@@ -1,11 +1,11 @@
 use serde_json::{Value, json};
 use worker::Env;
 
-use atlas_infrastructure::data::{
-    cache::{self, Memo},
-    store::Db,
+use atlas_infrastructure::{
+    queries::Db,
+    services::cache::{self, Memo},
 };
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 static SETTINGS: Memo = Memo::new(cache::LIFETIME);
 

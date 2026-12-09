@@ -1,8 +1,8 @@
 use serde_json::{Value, json};
 
 use crate::services::accounts::password;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) async fn account(db: &Db, address: &str, guess: &str) -> Result<Value> {
     let user = db

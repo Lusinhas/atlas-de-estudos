@@ -4,7 +4,7 @@ use serde_json::{Value, json};
 
 use crate::models::notebook::Change;
 use crate::services::notebook::records::Locker;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn sealed(locker: &Locker, changes: &[Change]) -> Result<Vec<Value>> {
     changes

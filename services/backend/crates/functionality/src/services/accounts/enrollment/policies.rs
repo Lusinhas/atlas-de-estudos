@@ -1,6 +1,6 @@
 use serde_json::Value;
 
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn patch(value: &Value) -> Result<[Value; 3]> {
     let keys = [

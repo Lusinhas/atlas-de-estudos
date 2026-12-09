@@ -1,7 +1,7 @@
 use serde_json::Value;
 
-use atlas_infrastructure::data::store::{Filter, Store};
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::{Filter, Store};
+use atlas_interface::models::Failure;
 
 pub(crate) async fn roster(db: &Store) -> Result<Vec<Value>, Failure> {
     db.rows("SELECT slug,name,short_name FROM institutions", &[])

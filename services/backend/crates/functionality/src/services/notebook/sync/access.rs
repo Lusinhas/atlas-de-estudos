@@ -2,8 +2,8 @@ use axum::{extract::Request, http::HeaderValue};
 use worker::Env;
 
 use crate::services::accounts::session::{self, Identity};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 const CLAIM: &str = "x-atlas-student";
 

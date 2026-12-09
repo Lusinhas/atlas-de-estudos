@@ -5,9 +5,9 @@ use worker::Env;
 
 use crate::queries::editor::records::listing::audit;
 use crate::services::accounts::access::authorize_admin;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{page, query};
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
+use atlas_interface::{models::page, services::query};
 
 #[worker::send]
 pub(crate) async fn list(State(env): State<Env>, req: Request) -> Result<Response> {

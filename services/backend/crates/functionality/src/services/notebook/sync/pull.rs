@@ -2,7 +2,7 @@ use serde_json::{Value, json};
 
 use crate::models::notebook::PAGE_BYTES;
 use crate::services::notebook::records::Locker;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn current(after: u64, purged: u64) -> Result<()> {
     if after > 0 && after < purged {

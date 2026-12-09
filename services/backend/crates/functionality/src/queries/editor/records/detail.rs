@@ -3,8 +3,8 @@ use serde_json::{Value, json};
 use crate::models::editor::records::Section;
 use crate::queries::editor::content::lesson;
 use crate::services::editor::fields::decode;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
     let sql = format!(
@@ -19,7 +19,7 @@ pub(crate) async fn detail(db: &Db, s: Section, id: &str) -> Result<Value> {
     );
 
     if row["revision"].is_null() {
-        row["revision"] = json!(atlas_infrastructure::crypto::hash(
+        row["revision"] = json!(atlas_infrastructure::services::crypto::hash(
             row.to_string().as_bytes()
         ));
     }

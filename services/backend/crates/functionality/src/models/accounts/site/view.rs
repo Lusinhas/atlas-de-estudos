@@ -1,7 +1,7 @@
 use serde_json::{Value, json};
 
 use crate::queries::accounts::site::record::{Brand, NAME, SHORT_NAME};
-use atlas_infrastructure::crypto::hash;
+use atlas_infrastructure::services::crypto::hash;
 
 impl Brand {
     pub(crate) fn public(&self) -> Value {

@@ -1,7 +1,7 @@
 use argon2::{Argon2, PasswordHash, PasswordHasher, PasswordVerifier};
 use serde_json::Value;
 
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 use crate::services::accounts::password::policy;
 
@@ -21,7 +21,7 @@ impl<'a> Replacement<'a> {
     }
 
     pub fn encode(self) -> Result<String> {
-        let raw = atlas_infrastructure::crypto::random(16);
+        let raw = atlas_infrastructure::services::crypto::random(16);
         let salt = argon2::password_hash::SaltString::encode_b64(raw.as_bytes())
             .map_err(|_| Failure::input())?;
 

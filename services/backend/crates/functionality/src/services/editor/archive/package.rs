@@ -1,5 +1,5 @@
 use crate::models::editor::archive::Manifest;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 use flate2::{Compression, write::GzEncoder};
 use std::collections::BTreeMap;
 

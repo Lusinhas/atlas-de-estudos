@@ -7,9 +7,9 @@ use super::read::resource;
 use crate::queries::editor::records::listing::statements;
 use crate::services::accounts::access::authorize;
 use crate::services::editor::fields::decode;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{page, query};
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
+use atlas_interface::{models::page, services::query};
 
 #[worker::send]
 pub(crate) async fn list(State(env): State<Env>, req: Request) -> Result<Response> {

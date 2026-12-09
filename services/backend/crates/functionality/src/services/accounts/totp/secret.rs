@@ -1,8 +1,8 @@
 use aes_gcm::aead::{Aead, KeyInit, Payload};
 use aes_gcm::{Aes256Gcm, Nonce};
 
-use atlas_infrastructure::crypto::random;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::services::crypto::random;
+use atlas_interface::models::{Failure, Result};
 
 type Iv = [u8; 12];
 

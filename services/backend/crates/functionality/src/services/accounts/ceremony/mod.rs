@@ -7,7 +7,7 @@ use passkey_auth::{Challenge, Webauthn};
 use serde_json::Value;
 
 use crate::services::accounts::passkey::origin::Origin;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) use assertion::verify;
 pub(crate) use options::{authentication, registration};

@@ -2,7 +2,7 @@ use atlas_functionality::{
     library::media::range::interval, models::catalog::Collection,
     queries::catalog::questions::cards,
 };
-use atlas_interface::params::{Params, page};
+use atlas_interface::models::params::{Params, page};
 
 #[test]
 fn media_slices_respect_the_object_boundary() {

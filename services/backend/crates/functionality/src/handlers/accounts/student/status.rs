@@ -10,8 +10,8 @@ use crate::{
     queries::accounts::factors,
     services::accounts::{enrollment::recovery::available, policy, session},
 };
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
 
 #[worker::send]
 pub(crate) async fn status(State(env): State<Env>, req: Request) -> Result<Response> {

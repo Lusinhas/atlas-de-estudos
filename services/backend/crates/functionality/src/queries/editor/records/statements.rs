@@ -3,8 +3,8 @@ use std::collections::BTreeMap;
 use worker::D1PreparedStatement;
 
 use crate::models::editor::records::Section;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub(crate) fn update(
     db: &Db,

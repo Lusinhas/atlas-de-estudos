@@ -1,8 +1,8 @@
 use serde_json::{Value, json};
 use sha2::Digest;
 
-use atlas_infrastructure::data::store::{Store, object, text};
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::{Store, object, text};
+use atlas_interface::models::Failure;
 
 use crate::{
     queries::catalog::practice::assessments::{answer_key, assessment},

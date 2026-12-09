@@ -1,7 +1,7 @@
 use rusqlite::{Connection, Params, types::ValueRef};
 use serde_json::{Map, Value, json};
 
-use atlas_infrastructure::data::store::decode;
+use atlas_infrastructure::queries::decode;
 
 pub(crate) fn rows(db: &Connection, sql: &str, args: impl Params) -> Vec<Value> {
     let mut statement = db.prepare(sql).unwrap();

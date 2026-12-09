@@ -2,8 +2,8 @@ use worker::D1PreparedStatement;
 
 use crate::models::editor::records::Change;
 use crate::queries::editor::content::curriculum::{AREA, AREA_GUARD, COURSE};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub async fn area(db: &Db, change: &Change<'_>) -> Result<Vec<D1PreparedStatement>> {
     if !change.changes("area") {

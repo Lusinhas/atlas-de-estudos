@@ -1,8 +1,8 @@
 use serde_json::json;
 use worker::D1PreparedStatement;
 
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn removable(db: &Db, name: &str, id: &str) -> Result<D1PreparedStatement> {
     db.guard(

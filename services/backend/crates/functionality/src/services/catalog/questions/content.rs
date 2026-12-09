@@ -1,7 +1,7 @@
 use serde_json::Value;
 
-use atlas_infrastructure::data::store::{Store, field};
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::{Store, field};
+use atlas_interface::models::Failure;
 
 use super::metadata::{apply_variant, question};
 use crate::{library::media, queries::catalog::questions::content};

@@ -14,10 +14,10 @@ use crate::services::notebook::{
         pull::{current, listing, position},
     },
 };
-use atlas_infrastructure::data::store::Db;
+use atlas_infrastructure::queries::Db;
 use atlas_interface::{
-    request::{page, query},
-    response::{Result, reply},
+    models::{Result, page, reply},
+    services::query,
 };
 
 #[worker::send]

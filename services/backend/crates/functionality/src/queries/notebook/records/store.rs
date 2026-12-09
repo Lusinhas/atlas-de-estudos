@@ -3,8 +3,8 @@ use serde_json::{Value, json};
 use super::cleanup::{MARK, SETTLE, WIPE};
 use super::statements::{ADVANCE, ENSURE, ROOM, SAVE, changes, written};
 use crate::models::notebook::{QUOTA_BYTES, QUOTA_RECORDS, QUOTA_ROWS};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) struct Store<'a> {
     db: &'a Db,

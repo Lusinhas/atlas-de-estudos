@@ -1,7 +1,7 @@
 use serde_json::json;
 
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 const RETENTION: u64 = 90 * 86_400_000;
 

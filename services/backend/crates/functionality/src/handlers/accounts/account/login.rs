@@ -7,9 +7,9 @@ use crate::services::accounts::limits::Limiter;
 use crate::services::accounts::policy;
 use crate::services::accounts::session::admin;
 use crate::services::accounts::{access, access::authorize, password as credentials};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{field, header, json_body};
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
+use atlas_interface::services::{field, header, json_body};
 
 #[worker::send]
 pub async fn login(State(env): State<Env>, req: Request) -> Result<Response> {

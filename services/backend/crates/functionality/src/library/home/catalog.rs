@@ -3,8 +3,8 @@ use serde_json::{Value, json};
 use worker::{Env, send};
 
 use crate::library::sections::{Section, Visibility};
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::{Reply, response::Failure};
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::{Failure, Reply};
 
 const COUNTERS: [(&str, Section); 5] = [
     ("questions", Section::Questions),

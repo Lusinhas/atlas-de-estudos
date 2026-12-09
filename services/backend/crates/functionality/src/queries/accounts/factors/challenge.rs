@@ -1,8 +1,8 @@
 use serde_json::{Value, json};
 
 use crate::services::accounts::session::Identity;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) const CLAIM_CHALLENGE: &str = "DELETE FROM student_mfa_challenges
          WHERE token_hash=? AND student_id=? AND purpose=? AND origin=?

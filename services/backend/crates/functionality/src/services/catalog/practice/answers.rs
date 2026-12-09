@@ -1,6 +1,6 @@
 use serde_json::{Value, json};
 
-use atlas_interface::response::Failure;
+use atlas_interface::models::Failure;
 
 pub(super) struct Answer<'a> {
     item: &'a Value,

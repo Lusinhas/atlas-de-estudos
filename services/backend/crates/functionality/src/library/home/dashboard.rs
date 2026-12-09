@@ -15,8 +15,8 @@ use crate::{
         study::{cards as lessons, tracks},
     },
 };
-use atlas_infrastructure::data::{batch::Shelf, store::Store};
-use atlas_interface::{Reply, params::Params, response::Failure};
+use atlas_infrastructure::{queries::Store, services::batch::Shelf};
+use atlas_interface::models::{Failure, Reply, params::Params};
 
 struct Highlights {
     exams: Value,

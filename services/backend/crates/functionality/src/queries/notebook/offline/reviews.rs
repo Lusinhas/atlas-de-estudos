@@ -1,7 +1,7 @@
 use serde_json::Value;
 
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
 
 const CANDIDATES: &str = "SELECT q.id,q.title,s.slug skill,s.name skillTitle
         FROM atlas_question q JOIN subjects s ON s.slug=q._topic OR s.slug=q._subject

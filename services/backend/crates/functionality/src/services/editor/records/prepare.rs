@@ -7,8 +7,8 @@ use crate::queries::editor::records::revision::{bump, guard};
 use crate::queries::editor::records::statements::{insert, update};
 use crate::queries::editor::relations;
 use crate::services::editor::{curriculum, fields};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub(crate) async fn prepare(
     db: &Db,

@@ -5,8 +5,8 @@ mod secret;
 use serde_json::{Value, json};
 
 use crate::services::accounts::session::Identity;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 use crate::queries::accounts::factors::{activate, attempt, consume, save};
 

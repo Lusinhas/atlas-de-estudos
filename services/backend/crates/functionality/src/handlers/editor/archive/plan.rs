@@ -6,9 +6,9 @@ use std::collections::BTreeMap;
 use crate::queries::editor::archive::export::{revision, verify};
 use crate::services::accounts::access::authorize;
 use crate::services::editor::archive::plan::{partition, sections};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::query;
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
+use atlas_interface::services::query;
 
 #[worker::send]
 pub(crate) async fn plan(

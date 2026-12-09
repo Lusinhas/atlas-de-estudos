@@ -4,8 +4,8 @@ pub(crate) mod origin;
 
 use serde_json::{Value, json};
 
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 pub(crate) use enrollment::{confirm, finish, start};
 pub(crate) use login::{finish as verify_login, start as start_login};

@@ -2,11 +2,11 @@ use serde_json::{Map, Value, json};
 use worker::D1PreparedStatement;
 
 use super::section::Section;
-use atlas_infrastructure::data::{
-    cache::{self, Memo},
-    store::Db,
+use atlas_infrastructure::{
+    queries::Db,
+    services::cache::{self, Memo},
 };
-use atlas_interface::response::Result;
+use atlas_interface::models::Result;
 
 static MEMO: Memo = Memo::new(cache::LIFETIME);
 

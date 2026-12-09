@@ -1,8 +1,8 @@
 use serde_json::json;
 
 use crate::services::accounts::session::Identity;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 use crate::services::accounts::totp::{attempt, verify};
 

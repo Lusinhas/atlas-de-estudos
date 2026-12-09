@@ -1,6 +1,6 @@
 use serde_json::{Value, json};
 
-use atlas_interface::response::Failure;
+use atlas_interface::models::Failure;
 
 pub(crate) fn located(rows: &[Value], id: &str, size: u32) -> Result<Value, Failure> {
     let index = rows

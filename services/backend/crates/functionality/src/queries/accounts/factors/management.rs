@@ -2,8 +2,8 @@ use serde_json::json;
 use worker::D1PreparedStatement;
 
 use crate::services::accounts::session::Identity;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) async fn activate(
     db: &Db,

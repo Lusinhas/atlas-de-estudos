@@ -1,8 +1,8 @@
 use totp_rs::{Builder, Secret};
 use url::Url;
 
-use atlas_infrastructure::crypto::equal;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::services::crypto::equal;
+use atlas_interface::models::{Failure, Result};
 
 const STEP: u64 = 30;
 

@@ -1,8 +1,8 @@
 use axum::extract::Request;
 use url::Url;
 
-use atlas_interface::request::header;
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
+use atlas_interface::services::header;
 
 pub(crate) struct Origin {
     pub value: String,

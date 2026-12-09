@@ -8,8 +8,8 @@ use serde_json::Value;
 use worker::{Bucket, Object};
 
 use super::{condition::Conditions, range};
-use atlas_infrastructure::data::store::text;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::text;
+use atlas_interface::models::Failure;
 
 const CONDITIONS: [&str; 5] = [
     "if-match",
@@ -26,7 +26,7 @@ pub async fn read(
     headers: HeaderMap,
     method: Method,
 ) -> Result<Response, Failure> {
-    let db = atlas_infrastructure::data::store::Store::open(&env)?;
+    let db = atlas_infrastructure::queries::Store::open(&env)?;
     let row = db
         .one(
             "SELECT coalesce(object_key,key) location,mime FROM assets WHERE key=?",

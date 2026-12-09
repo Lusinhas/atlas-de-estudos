@@ -11,9 +11,9 @@ use crate::services::accounts::{access::authorize_admin, password};
 use crate::services::accounts::policy::{
     access_required_override, effective_settings, email, email_verification_override,
 };
-use atlas_infrastructure::{crypto::random, data::store::Db};
-use atlas_interface::request::{identifier, json_body};
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::{queries::Db, services::crypto::random};
+use atlas_interface::models::{Result, reply};
+use atlas_interface::services::{identifier, json_body};
 
 use crate::services::accounts::delivery;
 use crate::{

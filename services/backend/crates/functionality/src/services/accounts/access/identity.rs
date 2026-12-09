@@ -1,5 +1,5 @@
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 use serde_json::{Value, json};
 
 const AUDIT: &str = "INSERT INTO admin_audit_log

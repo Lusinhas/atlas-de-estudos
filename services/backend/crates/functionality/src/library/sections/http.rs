@@ -10,10 +10,10 @@ use super::{
     visibility::{self, Visibility},
 };
 use crate::services::accounts::access::authorize_admin;
-use atlas_infrastructure::data::store::Db;
+use atlas_infrastructure::queries::Db;
 use atlas_interface::{
-    request::json_body,
-    response::{Result, reply},
+    models::{Result, reply},
+    services::json_body,
 };
 
 #[worker::send]

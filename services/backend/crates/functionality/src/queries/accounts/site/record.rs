@@ -1,7 +1,7 @@
 use serde_json::Value;
 
-use atlas_infrastructure::data::store::{Db, text};
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::{Db, text};
+use atlas_interface::models::Result;
 
 pub(crate) const NAME: &str = "Atlas de Estudos";
 

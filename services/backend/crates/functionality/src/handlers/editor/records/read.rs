@@ -5,8 +5,8 @@ use worker::Env;
 use crate::models::editor::records::{Section, section};
 use crate::queries::editor::records::detail::detail;
 use crate::services::accounts::access::authorize;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
 
 pub(crate) fn resource(req: &Request) -> Result<Section> {
     section(req.uri().path().split('/').nth(3).unwrap_or(""))

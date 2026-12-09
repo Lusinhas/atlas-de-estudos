@@ -4,8 +4,8 @@ use axum::{
 };
 use worker::{Env, send};
 
-use atlas_infrastructure::data::{cache::Catalog, store::Store};
-use atlas_interface::{Reply, params::Params, response::Failure};
+use atlas_infrastructure::{queries::Store, services::cache::Catalog};
+use atlas_interface::models::{Failure, Reply, params::Params};
 
 use crate::{
     queries::catalog::{exams::detail, facets},

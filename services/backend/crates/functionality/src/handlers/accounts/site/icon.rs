@@ -8,10 +8,10 @@ use serde_json::json;
 use worker::Env;
 
 use crate::queries::accounts::site::store::location;
-use atlas_infrastructure::data::store::{Db, text};
+use atlas_infrastructure::queries::{Db, text};
 use atlas_interface::{
-    request::fresh,
-    response::{Failure, Result},
+    models::{Failure, Result},
+    services::fresh,
 };
 
 const READ: &str = "SELECT mime, bytes FROM site_icons WHERE key = ?1";

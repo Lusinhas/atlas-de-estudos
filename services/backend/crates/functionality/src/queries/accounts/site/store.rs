@@ -2,8 +2,8 @@ use serde_json::json;
 use worker::{D1PreparedStatement, Env};
 
 use crate::services::accounts::site::image::Image;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::Result;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::Result;
 
 const REGISTER: &str = "
     INSERT INTO site_icons (key, mime, bytes, width, height)

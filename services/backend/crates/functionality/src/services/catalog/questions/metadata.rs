@@ -1,6 +1,6 @@
 use serde_json::{Map, Value};
 
-use atlas_infrastructure::data::store::field;
+use atlas_infrastructure::queries::field;
 
 pub(crate) fn question(raw: &Value) -> Value {
     let mut fields = select(raw, &["annulled", "keyDisputed"], flag);

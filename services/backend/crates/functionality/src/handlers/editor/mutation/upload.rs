@@ -6,10 +6,10 @@ use sha2::{Digest, Sha256};
 use crate::queries::editor::media::{journal::reserve, upload::register};
 use crate::services::accounts::access::authorize;
 use crate::services::editor::media::source;
-use atlas_infrastructure::crypto::random;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::form;
-use atlas_interface::response::{Failure, Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::crypto::random;
+use atlas_interface::models::{Failure, Result, reply};
+use atlas_interface::services::form;
 
 #[worker::send]
 pub(crate) async fn upload(

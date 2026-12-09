@@ -1,7 +1,7 @@
-use atlas_infrastructure::crypto::{hash, random};
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::{Cookie, attach};
-use atlas_interface::response::{Failure, Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_infrastructure::services::crypto::{hash, random};
+use atlas_interface::models::{Failure, Result, reply};
+use atlas_interface::services::{Cookie, attach};
 use axum::extract::Request;
 
 use axum::response::Response;

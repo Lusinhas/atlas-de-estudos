@@ -11,9 +11,9 @@ use crate::{
     queries::accounts::site::record::short_name,
     services::accounts::policy::email_verification_override,
 };
-use atlas_interface::response::Result;
+use atlas_interface::models::Result;
 
-use atlas_infrastructure::data::store::Db;
+use atlas_infrastructure::queries::Db;
 
 pub(crate) use email::{configured, sender};
 

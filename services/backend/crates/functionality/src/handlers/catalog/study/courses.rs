@@ -1,7 +1,7 @@
 use axum::extract::{Path, State};
 
-use atlas_infrastructure::data::store::Store;
-use atlas_interface::response::Failure;
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
 
 use crate::{
     queries::catalog::study::cards::STRATEGY_COURSE,
@@ -12,7 +12,7 @@ use crate::{
 pub async fn read(
     State(env): State<worker::Env>,
     Path(slug): Path<String>,
-) -> atlas_interface::Reply {
+) -> atlas_interface::models::Reply {
     if slug == STRATEGY_COURSE {
         return Err(Failure::missing());
     }

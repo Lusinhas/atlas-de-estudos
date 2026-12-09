@@ -1,10 +1,10 @@
 use serde_json::json;
 
 use atlas_infrastructure::{
-    crypto::{hash, random},
-    data::store::Db,
+    queries::Db,
+    services::crypto::{hash, random},
 };
-use atlas_interface::response::Result;
+use atlas_interface::models::Result;
 
 pub(crate) fn valid_token(token: &str) -> bool {
     token.len() == 64

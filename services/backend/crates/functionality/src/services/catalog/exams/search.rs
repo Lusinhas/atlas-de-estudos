@@ -1,7 +1,7 @@
 use unicode_normalization::UnicodeNormalization;
 
-use atlas_infrastructure::data::store::{Filter, Store, text};
-use atlas_interface::{params::Params, response::Failure};
+use atlas_infrastructure::queries::{Filter, Store, text};
+use atlas_interface::models::{Failure, params::Params};
 
 use crate::queries::catalog::exams::{institutions, roster};
 

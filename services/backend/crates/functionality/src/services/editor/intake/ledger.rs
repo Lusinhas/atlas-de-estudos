@@ -3,7 +3,7 @@ use std::collections::{BTreeMap, BTreeSet};
 
 use crate::models::editor::archive::Table;
 use crate::services::editor::content::{check, icon};
-use atlas_interface::response::Result;
+use atlas_interface::models::Result;
 
 #[derive(Default)]
 pub struct Ledger {

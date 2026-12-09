@@ -2,8 +2,8 @@ use serde_json::{Value, json};
 use worker::D1PreparedStatement;
 
 use crate::models::editor::records::section;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn guard(
     db: &Db,

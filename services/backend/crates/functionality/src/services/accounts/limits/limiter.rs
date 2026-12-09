@@ -3,8 +3,8 @@ use serde_json::{Value, json};
 use crate::services::accounts::limits::counters::{
     ACCOUNT, BUMP, COUNTS, NETWORK, PAIR, actor_key, blocked, current_window, limited,
 };
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 struct Actor {
     key: String,

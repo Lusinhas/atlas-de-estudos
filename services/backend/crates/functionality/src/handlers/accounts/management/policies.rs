@@ -9,9 +9,9 @@ use crate::services::accounts::policy::{
     access_required_override, email_verification_override, forget_settings,
     registration_override, settings,
 };
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::request::json_body;
-use atlas_interface::response::{Failure, Result, reply};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result, reply};
+use atlas_interface::services::json_body;
 
 use crate::services::accounts::delivery;
 

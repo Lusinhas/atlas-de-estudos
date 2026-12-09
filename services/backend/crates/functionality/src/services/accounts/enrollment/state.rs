@@ -1,10 +1,10 @@
 use serde_json::{Value, json};
 use worker::D1PreparedStatement;
 
-use atlas_infrastructure::{crypto::hash, data::store::Db};
+use atlas_infrastructure::{queries::Db, services::crypto::hash};
 use atlas_interface::{
-    request::field,
-    response::{Failure, Result},
+    models::{Failure, Result},
+    services::field,
 };
 
 use crate::queries::accounts::enrollment::token::valid_token;

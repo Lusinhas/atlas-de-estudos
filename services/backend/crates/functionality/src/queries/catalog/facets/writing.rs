@@ -74,7 +74,7 @@ pub(crate) const MODELS: &str = r#"
 mod tests {
     use rusqlite::Connection;
 
-    use atlas_interface::params::Params;
+    use atlas_interface::models::params::Params;
 
     use super::{ESSAYS, MODELS};
     use crate::{

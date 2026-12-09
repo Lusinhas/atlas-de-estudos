@@ -1,8 +1,8 @@
 use axum::http::HeaderMap;
 
 use crate::services::accounts::limits::Limiter;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::{request::header, response::Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::{models::Result, services::header};
 
 pub(crate) async fn limit<'a>(
     db: &'a Db,

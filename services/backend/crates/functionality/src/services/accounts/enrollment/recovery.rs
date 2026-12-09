@@ -1,6 +1,6 @@
 use worker::Env;
 
-use atlas_interface::response::{Failure, Result};
+use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn available(env: &Env) -> bool {
     crate::services::accounts::delivery::configured(env).is_ok()

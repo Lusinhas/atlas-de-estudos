@@ -6,8 +6,8 @@ use super::{Ledger, normalize};
 use crate::models::editor::archive::Table;
 use crate::queries::editor::archive::{children::children, restore::upsert};
 use crate::services::editor::media::stage;
-use atlas_infrastructure::data::store::Db;
-use atlas_interface::response::{Failure, Result};
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Failure, Result};
 
 pub struct Restoration<'a> {
     pub(super) env: &'a Env,
@@ -68,7 +68,7 @@ impl<'a> Restoration<'a> {
 
         self.writes.push(audit);
         self.db.commit(self.writes).await?;
-        atlas_infrastructure::data::cache::changed();
+        atlas_infrastructure::services::cache::changed();
 
         Ok((self.counts, created))
     }

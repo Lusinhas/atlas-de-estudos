@@ -1,6 +1,5 @@
-mod dispatch;
-mod events;
-mod maintenance;
-mod routing;
+mod handlers;
+mod routes;
+mod services;
 
-pub use routing::router;
+pub use routes::router;

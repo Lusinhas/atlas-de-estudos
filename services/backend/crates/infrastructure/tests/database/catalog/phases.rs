@@ -1,5 +1,5 @@
 use atlas_functionality::queries::catalog::questions::cards;
-use atlas_interface::params::Params;
+use atlas_interface::models::params::Params;
 use rusqlite::{Connection, Result};
 
 use super::super::storage::catalog;

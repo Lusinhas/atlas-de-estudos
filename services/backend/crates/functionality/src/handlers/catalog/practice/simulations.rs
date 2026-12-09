@@ -5,8 +5,8 @@ use axum::{
 use serde_json::{Value, json};
 use worker::{Env, send};
 
-use atlas_infrastructure::data::store::{Store, object, text};
-use atlas_interface::{Reply, params::Params, response::Failure};
+use atlas_infrastructure::queries::{Store, object, text};
+use atlas_interface::models::{Failure, Reply, params::Params};
 
 use crate::{
     queries::catalog::practice::simulations::{draw as sample, keys, revision},
