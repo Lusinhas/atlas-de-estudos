@@ -2,9 +2,9 @@ use axum::extract::{Path, Request, State};
 use axum::http::header::{CONTENT_DISPOSITION, CONTENT_TYPE};
 use axum::response::{IntoResponse, Response};
 
-use crate::accounts::account::authorize;
 use crate::models::editor::archive::{Manifest, table};
 use crate::queries::editor::archive::export::verify;
+use crate::services::accounts::access::authorize;
 use crate::services::editor::archive::package::Package;
 use crate::services::editor::media::bundle;
 use atlas_infrastructure::data::store::Db;

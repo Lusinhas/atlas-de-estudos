@@ -3,8 +3,8 @@ use axum::response::Response;
 use serde_json::json;
 use worker::Env;
 
-use crate::accounts::account::authorize;
 use crate::models::editor::archive::TABLES;
+use crate::services::accounts::access::authorize;
 use crate::services::editor::archive::unpack::unpack;
 use crate::services::editor::intake::Restoration;
 use atlas_infrastructure::data::store::Db;

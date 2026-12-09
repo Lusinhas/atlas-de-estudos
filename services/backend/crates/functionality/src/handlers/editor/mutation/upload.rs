@@ -3,8 +3,8 @@ use axum::response::Response;
 use serde_json::json;
 use sha2::{Digest, Sha256};
 
-use crate::accounts::account::authorize;
 use crate::queries::editor::media::{journal::reserve, upload::register};
+use crate::services::accounts::access::authorize;
 use crate::services::editor::media::source;
 use atlas_infrastructure::crypto::random;
 use atlas_infrastructure::data::store::Db;

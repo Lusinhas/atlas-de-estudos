@@ -9,8 +9,8 @@ use serde_json::json;
 use worker::{Context, Env};
 
 use super::cache::private;
-use crate::accounts::account::access::origin;
 use crate::queries::notebook::records::Store;
+use crate::services::accounts::access::origin;
 use crate::services::notebook::{live, records::now, sync::owner};
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::response::{Result, reply};

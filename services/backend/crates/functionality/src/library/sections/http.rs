@@ -9,7 +9,7 @@ use super::{
     section::changes,
     visibility::{self, Visibility},
 };
-use crate::accounts::account::authorize_admin;
+use crate::services::accounts::access::authorize_admin;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::{
     request::json_body,

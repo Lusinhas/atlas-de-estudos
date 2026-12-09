@@ -3,10 +3,10 @@ use axum::response::Response;
 use serde_json::{Value, json};
 
 use super::read;
-use crate::accounts::account::authorize;
 use crate::queries::editor::records::detail::detail;
 use crate::queries::editor::records::revision::{bump, guard};
 use crate::queries::editor::records::statements;
+use crate::services::accounts::access::authorize;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::request::json_body;
 use atlas_interface::response::{Failure, Result};

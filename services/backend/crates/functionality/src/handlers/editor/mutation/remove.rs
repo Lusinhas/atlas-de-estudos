@@ -1,10 +1,10 @@
 use axum::extract::{Path, Request, State};
 use serde_json::json;
 
-use crate::accounts::account::authorize;
 use crate::handlers::editor::records::read;
 use crate::queries::editor::records::{detail::detail, revision::guard, statements};
 use crate::queries::editor::relations;
+use crate::services::accounts::access::authorize;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::request::query;
 use atlas_interface::response::{Failure, Result, reply};

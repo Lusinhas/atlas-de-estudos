@@ -4,8 +4,8 @@ use serde_json::json;
 use worker::Env;
 
 use super::read::resource;
-use crate::accounts::account::authorize;
 use crate::queries::editor::records::listing::statements;
+use crate::services::accounts::access::authorize;
 use crate::services::editor::fields::decode;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::request::{page, query};

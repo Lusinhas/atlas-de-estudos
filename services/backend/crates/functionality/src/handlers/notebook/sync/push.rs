@@ -8,9 +8,9 @@ use axum::{
 use worker::{Context, Env};
 
 use super::cache::private;
-use crate::accounts::account::access::origin;
 use crate::models::notebook::BODY;
 use crate::queries::notebook::records::Store;
+use crate::services::accounts::access::origin;
 use crate::services::notebook::{
     live,
     records::{Locker, changes, now},

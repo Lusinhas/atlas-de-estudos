@@ -3,8 +3,8 @@ use axum::response::Response;
 use serde_json::json;
 use std::collections::BTreeMap;
 
-use crate::accounts::account::authorize;
 use crate::queries::editor::archive::export::{revision, verify};
+use crate::services::accounts::access::authorize;
 use crate::services::editor::archive::plan::{partition, sections};
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::request::query;

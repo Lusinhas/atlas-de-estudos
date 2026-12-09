@@ -3,8 +3,8 @@ use axum::response::Response;
 use serde_json::json;
 use worker::Env;
 
-use crate::accounts::account::authorize_admin;
 use crate::queries::editor::records::listing::audit;
+use crate::services::accounts::access::authorize_admin;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::request::{page, query};
 use atlas_interface::response::{Result, reply};

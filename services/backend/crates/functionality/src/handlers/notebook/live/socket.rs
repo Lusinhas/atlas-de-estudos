@@ -4,8 +4,8 @@ use axum::{
 };
 use worker::Env;
 
-use crate::accounts::{account::access::origin, student::session::Identity};
 use crate::models::notebook::Peer;
+use crate::services::accounts::{access::origin, session::Identity};
 use crate::services::notebook::{
     live::{client, internal, room, tag},
     sync::{account, claim, confirm},

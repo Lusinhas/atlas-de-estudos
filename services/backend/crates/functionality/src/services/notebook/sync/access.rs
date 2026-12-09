@@ -1,7 +1,7 @@
 use axum::{extract::Request, http::HeaderValue};
 use worker::Env;
 
-use crate::accounts::student::session::{self, Identity};
+use crate::services::accounts::session::{self, Identity};
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::response::{Failure, Result};
 

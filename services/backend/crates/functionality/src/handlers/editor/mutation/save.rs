@@ -3,10 +3,10 @@ use axum::response::Response;
 use serde_json::Value;
 use worker::Env;
 
-use crate::accounts::account::authorize;
 use crate::handlers::editor::records::read;
 use crate::models::editor::records::Section;
 use crate::queries::editor::records::detail::detail;
+use crate::services::accounts::access::authorize;
 use crate::services::editor::records::prepare;
 use atlas_infrastructure::crypto::random;
 use atlas_infrastructure::data::store::Db;

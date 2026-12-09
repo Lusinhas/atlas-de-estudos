@@ -2,9 +2,9 @@ use axum::extract::{Path, Request, State};
 use axum::response::Response;
 use worker::Env;
 
-use crate::accounts::account::authorize;
 use crate::models::editor::records::{Section, section};
 use crate::queries::editor::records::detail::detail;
+use crate::services::accounts::access::authorize;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::response::{Result, reply};
 

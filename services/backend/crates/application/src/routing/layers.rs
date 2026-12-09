@@ -1,4 +1,4 @@
-use atlas_functionality::{accounts::student::policy, library::sections};
+use atlas_functionality::{handlers::accounts::policy::gate, library::sections};
 use atlas_interface::response::{finish, missing};
 use axum::{
     Router,
@@ -12,7 +12,7 @@ pub fn service(env: Env) -> Router {
     router()
         .fallback(missing)
         .layer(from_fn_with_state(env.clone(), sections::guard))
-        .layer(from_fn_with_state(env.clone(), policy::gate))
+        .layer(from_fn_with_state(env.clone(), gate::gate))
         .layer(from_fn(finish))
         .with_state(env)
 }

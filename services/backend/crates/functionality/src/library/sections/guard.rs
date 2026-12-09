@@ -6,7 +6,7 @@ use axum::{
 use worker::Env;
 
 use super::{section, visibility::Visibility};
-use crate::accounts::account;
+use crate::services::accounts::access;
 use atlas_infrastructure::data::store::Db;
 use atlas_interface::response::{Failure, Result};
 
@@ -25,7 +25,7 @@ pub async fn guard(
 
     let db = Db::open(&env)?;
     let stored = Visibility::current(&db).await?;
-    let staff = stored.restricts(owners) && account::staff(&db, &req, &env).await?;
+    let staff = stored.restricts(owners) && access::staff(&db, &req, &env).await?;
     let view = stored.resolve(owners, staff).ok_or_else(hidden)?;
 
     req.extensions_mut().insert(view);

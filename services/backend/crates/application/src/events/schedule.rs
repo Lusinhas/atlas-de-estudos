@@ -1,4 +1,4 @@
-use atlas_functionality::accounts::account::limits::CLEANUP_CRON;
+use atlas_functionality::services::accounts::limits::CLEANUP_CRON;
 use atlas_infrastructure::monitoring::Incident;
 use worker::{Env, event};
 
