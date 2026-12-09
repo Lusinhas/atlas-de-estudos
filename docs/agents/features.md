@@ -11,7 +11,7 @@ A página inicial apresenta a abertura com a pilha de livros em 3D, os caminhos 
 - [Resolução da página](../../services/frontend/src/application/routing/request.ts)
 - [Carregamento no servidor](../../services/frontend/src/application/server/load.ts)
 
-A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. O botão **Pausar animações** da linha de estado marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. A faixa corrida e as demais animações em laço param onde estão, e as cenas 3D mostram um quadro parado, como no movimento reduzido. A tela do leitor offline tem composição própria.
+A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. O botão **Pausar animações**, no menu da conta para quem entrou e no painel **Aparência** da barra para quem visita, marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. As animações em laço e de carregamento param onde estão, e as cenas 3D mostram um quadro parado, como no movimento reduzido. A tela do leitor offline tem composição própria.
 
 - [Renderização de HTML no servidor](../../services/frontend/src/application/document/render.tsx)
 - [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
@@ -20,7 +20,7 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 - [Tema claro, escuro ou do sistema](../../services/frontend/src/ui/appearance/theme.ts)
 - [Cenas 3D](../../services/frontend/src/ui/scene/)
 
-Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as caixas vazias sem WebGL, a largura da faixa corrida e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
+Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as caixas vazias sem WebGL e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
 
 - [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header/access.spec.ts)
 - [Teste de movimento do Início](../../tests/suites/features/entry/scenes/opening.spec.ts)
@@ -30,14 +30,14 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 
 ## Navegação e busca
 
-O cabeçalho reúne marca, busca e atalhos pessoais na faixa superior, acima das seções de estudo. Até 860 px, as seções e os atalhos ficam no painel do botão **Menu**. A marca de seleção desliza até a aba de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. A faixa de abas da oficina de redação usa o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação; a área editorial troca as seções pelo menu de configurações e não tem faixa de abas própria. Entre 861 e 1279 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
+A barra superior fixa reúne a marca, a busca e **Meu caderno** para quem entrou, ou **Aparência** e **Entrar** para quem visita. O menu lateral, da altura da tela sob a barra, reúne as seções de estudo com suas subseções e, no pé, a linha da conta. **Recolher menu** troca o menu por um trilho de ícones, e abaixo de 1024 px ele vira uma gaveta. A marca de seleção desliza até a seção de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. A faixa de abas da oficina de redação usa o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação; a área editorial troca as seções pelo menu de configurações e não tem faixa de abas própria. Abaixo de 1600 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
 
 - [Cabeçalho](../../services/frontend/src/ui/header/view/header.tsx)
 - [Abas e atalhos](../../services/frontend/src/ui/header/view/links.tsx)
 - [Destinos das seções](../../services/frontend/src/ui/header/order/sections.ts)
 - [Deslizamento da seleção](../../services/frontend/src/ui/marks/slide.ts)
 - [Recorte das faixas de abas](../../services/frontend/src/ui/marks/clip.ts)
-- [Menu das telas estreitas](../../services/frontend/src/ui/header/motion/menu.ts)
+- [Gaveta e busca das telas estreitas](../../services/frontend/src/ui/header/motion/menu.ts)
 - [Saída da gaveta antes da navegação](../../services/frontend/src/ui/header/motion/drawer.ts)
 - [Estilo da marca](../../services/frontend/src/styles/ui/marks/mark.css)
 - [Transições da marca](../../services/frontend/src/styles/ui/marks/slide.css)

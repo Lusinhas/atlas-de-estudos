@@ -1,10 +1,6 @@
 # Trabalhar no código do Atlas
 
-Leia as três referências da raiz antes de editar. O primeiro arquivo estabelece as regras de trabalho. O segundo define o comportamento que as pessoas podem esperar. O terceiro mostra como os dois Workers, o banco, o armazenamento de arquivos e o navegador se relacionam.
-
-- [Instruções para agentes](../../AGENTS.md)
-- [Especificação do produto](../../SPEC.md)
-- [Arquitetura](../../ARCHITECTURE.md)
+Leia as três referências da raiz antes de editar. As [instruções para agentes](../../AGENTS.md) estabelecem as regras de trabalho, estrutura, testes e entrega. A [especificação do produto](../../SPEC.md) define o comportamento, os contratos e os limites que as pessoas podem esperar. A [arquitetura](../../ARCHITECTURE.md) mostra como os dois Workers, o banco, o armazenamento de arquivos e o navegador se relacionam.
 
 ## Encontrar o ponto da mudança
 
@@ -19,7 +15,15 @@ Leia as três referências da raiz antes de editar. O primeiro arquivo estabelec
 | Jornadas de navegador, comparações visuais e serviços usados pelos testes | [Suíte de sistema](tests.md) |
 | Comandos da raiz, GitHub Actions, alertas e publicação dos Workers | [Ferramentas do repositório](repository.md) |
 
-Ao adicionar, mover ou remover um arquivo, atualize a folha correspondente na árvore. Registre o que o arquivo entrega aos consumidores. Se ele importa estilos, descreva sua posição na cascata. Se é um teste, indique o comportamento que ele protege. Execute `make check PART=docs` para detectar caminhos ausentes, duplicados ou desatualizados.
+## Manter a árvore anotada
+
+Cada arquivo versionado em `.github/`, `scripts/`, `services/` e `tests/` tem exatamente uma folha numa das páginas da tabela acima.
+
+- Ao adicionar, mover ou remover um arquivo, crie, mova ou apague a folha correspondente na mesma mudança.
+- Escreva a folha como um item de lista numa só linha: um link cujo texto é o nome do arquivo e cujo destino é o caminho relativo a `docs/agents/`, seguido de um travessão (—) e da descrição. Copie o formato das folhas vizinhas.
+- Na descrição, registre o que o arquivo entrega aos consumidores. Numa folha de estilo, descreva também sua posição na cascata. Num teste, indique o comportamento que ele protege.
+- Quando o caminho de uma ação mudar, revise também seu percurso em [Recursos da plataforma](features.md).
+- Rode `make check PART=docs`. Ele aponta arquivos sem folha, folhas duplicadas ou com caminho desatualizado e links relativos quebrados nestas páginas.
 
 - [Índice da documentação](../README.md)
 - [Como verificar uma alteração](../guides/verification.md)
