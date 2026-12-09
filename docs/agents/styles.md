@@ -356,11 +356,22 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [search/](../../services/frontend/src/styles/search/)
 
-- [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o menu de sugestões do cabeçalho, a página de busca, as linhas de resultado e as caixas de grupo.
-- [page.css](../../services/frontend/src/styles/search/page.css) — Separa a barra de filtros dos resultados e apresenta a situação da consulta como texto simples, sem marcador de cor.
-- [results.css](../../services/frontend/src/styles/search/results.css) — Desenha as linhas de resultado com o ícone num ladrilho neutro, o título em até duas linhas, o contexto em letra pequena sobre a linha `.meta` compartilhada, que separa as partes por pontos, com o tipo no mesmo tom discreto, e a seta que avança sob o ponteiro, além do link para todas as questões, separado por um fio, e esconde a seta no celular.
-- [groups.css](../../services/frontend/src/styles/search/groups.css) — Espaça as caixas de resultados e atalhos, recorta os cantos de cada caixa e mantém numa linha a contagem do cabeçalho.
-- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões numa janela flutuante revelada de cima para baixo, destaca a opção ativa com as cores de seleção, mostra o ícone num ladrilho neutro, separa o tipo e o contexto pelos pontos da linha `.meta`, esmaece a lista enquanto a próxima consulta chega e dá acesso a todos os resultados.
+- [index.ts](../../services/frontend/src/styles/search/index.ts) — Carrega o menu de sugestões do cabeçalho e, depois dele, a página de busca.
+
+### [search/menu/](../../services/frontend/src/styles/search/menu/)
+
+- [index.ts](../../services/frontend/src/styles/search/menu/index.ts) — Agrupa a janela das sugestões, as linhas das opções, o texto de cada opção e o acesso a todos os resultados.
+- [panel.css](../../services/frontend/src/styles/search/menu/panel.css) — Abre as sugestões numa janela flutuante revelada de cima para baixo, com o rótulo de situação, e esmaece a lista enquanto a próxima consulta chega.
+- [rows.css](../../services/frontend/src/styles/search/menu/rows.css) — Alinha as opções e o link de todos os resultados e destaca a opção ativa e sua seta com as cores de seleção.
+- [match.css](../../services/frontend/src/styles/search/menu/match.css) — Mostra o ícone num ladrilho neutro, o título em até duas linhas e o tipo e o contexto separados pelos pontos da linha `.meta`.
+- [footer.css](../../services/frontend/src/styles/search/menu/footer.css) — Separa por um fio o link **Ver todos os resultados** e faz as opções e esse link entrarem com esmaecimento e uma leve queda.
+
+### [search/page/](../../services/frontend/src/styles/search/page/)
+
+- [index.ts](../../services/frontend/src/styles/search/page/index.ts) — Agrupa a página de busca, as linhas de resultado e as caixas de grupo.
+- [page.css](../../services/frontend/src/styles/search/page/page.css) — Separa a barra de filtros dos resultados e apresenta a situação da consulta como texto simples, sem marcador de cor.
+- [results.css](../../services/frontend/src/styles/search/page/results.css) — Desenha as linhas de resultado com o ícone num ladrilho neutro, o título em até duas linhas, o contexto em letra pequena sobre a linha `.meta` compartilhada, que separa as partes por pontos, com o tipo no mesmo tom discreto, e a seta que avança sob o ponteiro, além do link para todas as questões, separado por um fio, e esconde a seta no celular.
+- [groups.css](../../services/frontend/src/styles/search/page/groups.css) — Espaça as caixas de resultados e atalhos, recorta os cantos de cada caixa e mantém numa linha a contagem do cabeçalho.
 
 ## [exercises/](../../services/frontend/src/styles/exercises/)
 

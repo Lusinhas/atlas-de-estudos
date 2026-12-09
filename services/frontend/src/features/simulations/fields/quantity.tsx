@@ -1,6 +1,7 @@
 import { type ChangeEvent, type ReactNode, useId, useState } from "react";
 import { Icon } from "~/ui/elements";
 import { useAnimatedSize } from "~/ui/motion";
+import { Presets, type Shortcuts, Stepper } from "./controls";
 
 interface Props {
   name: string;
@@ -10,14 +11,14 @@ interface Props {
   value: string;
   change: (text: string) => void;
   disabled?: boolean;
-  presets?: { values: number[]; unit: string; limit?: number };
+  presets?: Shortcuts;
   hint?: ReactNode;
   limit: string;
   error?: string;
 }
 
 export function Quantity(props: Props) {
-  const { name, label, subject, maximum, value, disabled } = props;
+  const { label, maximum, value } = props;
   const input = useId();
   const [capped, cap] = useState(false);
   const amount = value ? Number(value) : Number.NaN;
@@ -51,38 +52,15 @@ export function Quantity(props: Props) {
         {label}
       </label>
       <div className="sim-quantity-controls">
-        <div className="sim-stepper">
-          <button
-            type="button"
-            aria-label={`Reduzir ${subject}`}
-            disabled={disabled || amount <= 1}
-            onClick={() => adjust(-1)}
-          >
-            <Icon name="minus" size={16} />
-          </button>
-          <input
-            id={input}
-            name={name}
-            type="number"
-            inputMode="numeric"
-            min={1}
-            max={maximum}
-            required
-            disabled={disabled}
-            value={value}
-            aria-invalid={!!props.error || undefined}
-            aria-describedby={note ? `${input}-dica` : undefined}
-            onChange={type}
-          />
-          <button
-            type="button"
-            aria-label={`Aumentar ${subject}`}
-            disabled={disabled || amount >= maximum}
-            onClick={() => adjust(1)}
-          >
-            <Icon name="plus" size={16} />
-          </button>
-        </div>
+        <Stepper
+          {...props}
+          id={input}
+          amount={amount}
+          invalid={!!props.error}
+          described={note ? `${input}-dica` : undefined}
+          adjust={adjust}
+          type={type}
+        />
         {props.presets && (
           <Presets {...props} change={change} presets={props.presets} />
         )}
@@ -101,39 +79,5 @@ export function Quantity(props: Props) {
         )}
       </div>
     </div>
-  );
-}
-
-function Presets({
-  presets,
-  value,
-  change,
-  disabled,
-  subject,
-}: Props & {
-  presets: NonNullable<Props["presets"]>;
-}) {
-  const { unit, limit } = presets;
-  const values = presets.values.filter((option) => !limit || option <= limit);
-
-  if (!values.length) {
-    return null;
-  }
-
-  return (
-    <fieldset className="segmented sim-presets" aria-label={`Atalhos para ${subject}`}>
-      {values.map((option) => (
-        <button
-          key={option}
-          type="button"
-          aria-pressed={value === String(option)}
-          aria-label={`${option} ${unit}`}
-          disabled={disabled}
-          onClick={() => change(String(option))}
-        >
-          {option}
-        </button>
-      ))}
-    </fieldset>
   );
 }

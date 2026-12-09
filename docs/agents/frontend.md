@@ -1163,8 +1163,9 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/simulations/fields/](../../services/frontend/src/features/simulations/fields/)**
 
 - [index.ts](../../services/frontend/src/features/simulations/fields/index.ts) — Expõe os campos de preparação do simulado.
+- [controls.tsx](../../services/frontend/src/features/simulations/fields/controls.tsx) — Desenha o campo numérico entre os botões de reduzir e aumentar, que se desligam nos limites, e os atalhos alcançáveis num controle segmentado, com `aria-pressed` no valor escolhido.
 - [filters.tsx](../../services/frontend/src/features/simulations/fields/filters.tsx) — Preenche banca e disciplina lado a lado.
-- [quantity.tsx](../../services/frontend/src/features/simulations/fields/quantity.tsx) — Mantém o campo numérico controlado com redução, aumento, atalhos alcançáveis num controle segmentado e a dica descrita pelo campo, que dá lugar à mensagem do limite quando um número digitado passa dele e vira o limite, ou ao erro vermelho do campo, com `aria-invalid`, quando o plano é recusado; a área da mensagem anima a altura quando muda de linhas. No toque, os botões de reduzir e aumentar têm 44 px de largura.
+- [quantity.tsx](../../services/frontend/src/features/simulations/fields/quantity.tsx) — Mantém o campo numérico controlado, monta os botões de redução e aumento e os atalhos de `controls.tsx` e a dica descrita pelo campo, que dá lugar à mensagem do limite quando um número digitado passa dele e vira o limite, ou ao erro vermelho do campo, com `aria-invalid`, quando o plano é recusado; a área da mensagem anima a altura quando muda de linhas. No toque, os botões de reduzir e aumentar têm 44 px de largura.
 - [settings.tsx](../../services/frontend/src/features/simulations/fields/settings.tsx) — Monta o número de questões, limitado ao que o acervo oferece e com “N questões disponíveis”, a duração com seus atalhos e o interruptor de tempo livre.
 
 **[features/simulations/outcome/](../../services/frontend/src/features/simulations/outcome/)**
