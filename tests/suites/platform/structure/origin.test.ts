@@ -7,7 +7,7 @@ test("aceita apenas origens locais para as suítes que alteram dados", () => {
   }
 
   for (const address of [
-    "https://atlas.lucinhas.workers.dev",
+    "https://atlas.lusinhas.rocks",
     "https://127.example.org",
     "https://localhost.example.org",
     "https://localhost/pratica",

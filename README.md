@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://atlas.lucinhas.workers.dev/">
+  <a href="https://atlas.lusinhas.rocks/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo/dark.webp">
       <img src="docs/images/logo/light.webp" width="100%" alt="Atlas de Estudos">
@@ -9,7 +9,7 @@
 
 ## Começar
 
-O [Atlas de Estudos](https://atlas.lucinhas.workers.dev/) pode ser aberto diretamente no navegador. Para rodar sua própria cópia, siga os passos abaixo.
+O [Atlas de Estudos](https://atlas.lusinhas.rocks/) pode ser aberto diretamente no navegador. Para rodar sua própria cópia, siga os passos abaixo.
 
 Instale o [Bun 1.4.5](https://bun.sh/docs/installation), o [Rust com rustup](https://www.rust-lang.org/tools/install), o GNU Make e um compilador C. No Windows, use o WSL. No primeiro uso, execute estes comandos na raiz do projeto.
 
@@ -101,5 +101,5 @@ O código e as ilustrações em traço técnico são distribuídos sob a licenç
 
 - [Créditos e condições de redistribuição do Atlas](docs/guides/licenses.md)
 - [Licença do código](LICENSE)
-- [Licenças incorporadas ao site](https://atlas.lucinhas.workers.dev/licenses.txt)
+- [Licenças incorporadas ao site](https://atlas.lusinhas.rocks/licenses.txt)
 - [Licença das fontes](https://openfontlicense.org/open-font-license-official-text/)
