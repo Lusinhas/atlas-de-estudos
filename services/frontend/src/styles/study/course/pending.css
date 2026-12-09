@@ -1,0 +1,26 @@
+.st-resume[data-pending] {
+  min-inline-size: 14rem;
+  border-color: var(--line);
+  background: var(--sunken);
+  pointer-events: none;
+}
+
+.st-resume[data-pending] > .skeleton {
+  flex: 1;
+  height: 12px;
+}
+
+.st-progress[data-pending] > .skeleton {
+  flex: 1;
+  height: 8px;
+}
+
+.st-progress[data-pending] > .skeleton + .skeleton {
+  flex: none;
+  width: 6rem;
+  height: 12px;
+}
+
+.st-checklist .meta > [data-pending] {
+  visibility: hidden;
+}

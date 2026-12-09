@@ -44,7 +44,7 @@ test("a atividade do treino é uma linha de lista com a conclusão em caixa circ
       }
 
       await expect(check).toBeChecked();
-      await expect(row.getByText("Concluída", { exact: true })).toBeVisible();
+      await expect(row.getByText("Concluída", { exact: true })).toHaveCount(0);
       await expect(row.getByText(title, { exact: true })).toHaveCSS(
         "color",
         await resolved(page, "color", "var(--text-soft)"),

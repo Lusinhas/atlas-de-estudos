@@ -41,7 +41,7 @@ test("o título da página ocupa a coluna antes de quebrar a linha", async ({ pa
 
   for (const [path, selector] of [
     ["/aulas", ".masthead h1"],
-    [routes.leitura, ".st-heading > h1"],
+    [routes.leitura, "main .masthead h1"],
   ]) {
     await page.goto(path);
     const lines = await page

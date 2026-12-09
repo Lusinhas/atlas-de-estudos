@@ -7,6 +7,7 @@ import {
   expandCourse,
 } from "~/features/study/course";
 import {
+  PendingAction,
   type Resume,
   resume,
   useCompletedLessons,
@@ -23,6 +24,7 @@ interface ActionsProps {
   course: string;
   next: Resume;
   track?: string;
+  pending: boolean;
 }
 
 export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
@@ -34,7 +36,7 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
   const track = stages.find((stage) => stage.trackSlug)?.trackSlug;
   const unit = { course: course.slug, completed: member ? completed : undefined };
   const actions = (next.lesson || track) && (
-    <Actions course={course.slug} next={next} track={track} />
+    <Actions course={course.slug} next={next} track={track} pending={!completed} />
   );
 
   return (
@@ -62,10 +64,11 @@ export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
   );
 }
 
-function Actions({ course, next, track }: ActionsProps) {
+function Actions({ course, next, track, pending }: ActionsProps) {
   return (
     <>
-      {next.lesson && <Continue next={next} course={course} />}
+      {next.lesson && pending && <PendingAction />}
+      {next.lesson && !pending && <Continue next={next} course={course} />}
       {track && (
         <a className="button" href={`/treinos/${track}`}>
           <Icon name="track" size={16} />

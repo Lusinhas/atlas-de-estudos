@@ -1,55 +1,9 @@
-.st-heading {
-  display: grid;
-  justify-items: start;
-  gap: var(--gap-stack);
-  min-width: 0;
-}
-
-.st-context {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  max-width: 100%;
-  min-height: 24px;
-  padding: 2px var(--space-2);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-s);
-  background: var(--surface);
-  font-size: var(--size-small);
-}
-
-.st-context > .icon {
-  flex: none;
-  color: var(--text-faint);
-}
-
-.st-heading > h1 {
-  color: var(--text);
-  overflow-wrap: break-word;
-  text-wrap: balance;
-}
-
-.st-subtitle {
-  max-width: 64ch;
-  color: var(--text-soft);
-  font-size: var(--size-lead);
-  line-height: 1.5;
-}
-
-.st-heading > h1 ~ .masthead-meta {
-  margin-top: calc(var(--gap-head) - var(--gap-stack));
-}
-
-.st-heading > .st-subtitle ~ .masthead-meta {
-  margin-top: calc(var(--gap-head) - var(--gap-stack) - var(--space-1));
-}
-
 @container reader (width < 34rem) {
-  .st-heading > h1 {
+  .st-reader > .masthead h1 {
     font-size: var(--display-m);
   }
 
-  .st-subtitle {
+  .st-reader > .masthead .masthead-copy > p:not(.masthead-meta) {
     font-size: var(--size-body);
   }
 }

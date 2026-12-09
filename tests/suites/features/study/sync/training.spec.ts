@@ -22,10 +22,12 @@ test("um navegador novo espera o caderno da conta antes do progresso do treino",
       .getByRole("region", { name: "Medição" })
       .locator("header .meta");
 
-    await expect(head.locator(".st-progress")).toHaveText(loading);
+    await expect(head.locator(".st-progress[data-pending]")).toBeAttached();
+    await expect(head.locator(".st-resume[data-pending]")).toHaveText(loading);
+    await expect(head.getByRole("link")).toHaveCount(0);
     await expect(meter).toHaveCount(0);
     await expect(checks).toHaveCount(0);
-    await expect(facts).not.toContainText("concluídas");
+    await expect(facts.getByText(/concluídas/u)).toBeHidden();
 
     fresh.release();
     await expect(meter).toHaveAttribute("value", "1");

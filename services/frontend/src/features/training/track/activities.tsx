@@ -33,6 +33,11 @@ export function Activities({ stage, stages, sections, progress }: Props) {
           <span>{`Etapa ${stages.indexOf(stage) + 1} de ${stages.length}`}</span>
           <span>{amount(total, "atividade", "atividades")}</span>
           {ready && <span>{`${count}/${total} concluídas`}</span>}
+          {!ready && progress.member !== false && (
+            <span className="pr-member" data-pending="" aria-hidden="true">
+              {`0/${total} concluídas`}
+            </span>
+          )}
         </p>
       </header>
       {progress.member === false && (
