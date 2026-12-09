@@ -29,7 +29,8 @@
     color var(--tint-time) var(--ease-out);
 }
 
-.faq-item > summary:hover {
+.faq-item > summary:hover,
+.faq-item[open] > summary {
   background: var(--overlay);
 }
 
