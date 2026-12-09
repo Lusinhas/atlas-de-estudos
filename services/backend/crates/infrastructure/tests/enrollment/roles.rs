@@ -2,13 +2,23 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 use rusqlite::Connection;
 
-const ACCOUNTS: &str = include_str!("../../../../migrations/0115_students.sql");
-const ROLES: &str = include_str!("../../../../migrations/0117_roles.sql");
+use crate::storage::{apply, database, install, migrations};
 
 #[test]
 fn migration_defaults_old_accounts_and_role_changes_revoke_sessions() {
     let db = Connection::open_in_memory().unwrap();
-    db.execute_batch(ACCOUNTS).unwrap();
+    let files = migrations();
+    let split = files
+        .iter()
+        .position(|path| path.ends_with("0117_roles.sql"))
+        .unwrap();
+
+    db.execute_batch("PRAGMA foreign_keys = ON").unwrap();
+
+    for file in &files[..split] {
+        apply(&db, file);
+    }
+
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash)
              VALUES('student','student@example.test','test-only');
@@ -16,7 +26,10 @@ fn migration_defaults_old_accounts_and_role_changes_revoke_sessions() {
              VALUES('session','student','full',unixepoch()+600);",
     )
     .unwrap();
-    db.execute_batch(ROLES).unwrap();
+
+    for file in &files[split..] {
+        apply(&db, file);
+    }
 
     let role: String = db
         .query_row(
@@ -45,8 +58,8 @@ fn concurrent_demotion_and_disabling_preserve_one_active_admin() {
     let path = std::env::temp_dir()
         .join(format!("atlas-roles-{}-{id}.sqlite", std::process::id()));
     let db = Connection::open(&path).unwrap();
-    db.execute_batch(ACCOUNTS).unwrap();
-    db.execute_batch(ROLES).unwrap();
+
+    install(&db);
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash,role) VALUES
         ('first','first@example.test','test-only','admin'),
@@ -86,9 +99,8 @@ fn concurrent_demotion_and_disabling_preserve_one_active_admin() {
 
 #[test]
 fn unverified_admin_cannot_replace_the_last_verified_admin_when_required() {
-    let db = Connection::open_in_memory().unwrap();
-    db.execute_batch(ACCOUNTS).unwrap();
-    db.execute_batch(ROLES).unwrap();
+    let db = database();
+
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash,role,email_verified) VALUES
         ('first','first@example.test','test-only','admin',1),

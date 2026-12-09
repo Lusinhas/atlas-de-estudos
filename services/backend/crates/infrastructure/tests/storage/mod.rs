@@ -1,5 +1,5 @@
 pub(super) use fixture::{apply, catalog};
-pub(super) use schema::migrations;
+pub(super) use schema::{database, install, migrations};
 
 mod fixture;
 mod grading;

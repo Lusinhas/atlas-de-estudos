@@ -1,6 +1,6 @@
 use rusqlite::Connection;
 
-const MIGRATION: &str = include_str!("../../../../migrations/0115_students.sql");
+use crate::storage::database;
 
 #[test]
 fn confirming_an_address_consumes_all_its_verification_tokens() {
@@ -39,16 +39,15 @@ fn disabling_and_reenabling_does_not_restore_revoked_sessions_or_tokens() {
 }
 
 pub(super) fn storage() -> Connection {
-    let db = Connection::open_in_memory().unwrap();
-    db.execute_batch("PRAGMA foreign_keys=ON;").unwrap();
-    db.execute_batch(MIGRATION).unwrap();
-    db.execute_batch(MIGRATION).unwrap();
+    let db = database();
+
     db.execute_batch(
         "INSERT INTO student_users(id,email,password_hash) VALUES
          ('student','student@example.test','test-only'),
          ('other','other@example.test','test-only');",
     )
     .unwrap();
+
     db
 }
 

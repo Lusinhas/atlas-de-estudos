@@ -316,7 +316,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [migration.rs](../../services/backend/crates/infrastructure/tests/curriculum/migration.rs) — Atualiza um banco populado e confere as categorias derivadas, os ícones vazios, as restrições, o gatilho do identificador e a revisão de exportação.
       - [views.rs](../../services/backend/crates/infrastructure/tests/curriculum/views.rs) — Confere ícone e categoria no resumo do curso da aula, o nome provisório sem categoria e o ícone herdado pela trilha.
     - `enrollment/`
-      - [mod.rs](../../services/backend/crates/infrastructure/tests/enrollment/mod.rs) — Registra os testes de persistência das contas.
+      - [mod.rs](../../services/backend/crates/infrastructure/tests/enrollment/mod.rs) — Registra os testes de persistência das contas, que montam o esquema completo e só usam migrações parciais nos cenários de atualização.
       - [records.rs](../../services/backend/crates/infrastructure/tests/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
       - [recovery.rs](../../services/backend/crates/infrastructure/tests/enrollment/recovery.rs) — Confere a invalidação seletiva de links e desafios quando a conta adiciona ou remove fatores.
       - [roles.rs](../../services/backend/crates/infrastructure/tests/enrollment/roles.rs) — Confere o cargo padrão, a revogação de sessões e a proteção concorrente do último administrador e elegibilidade por e-mail.
@@ -328,7 +328,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/crates/infrastructure/tests/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados e compartilha a aplicação das migrações.
       - [fixture.rs](../../services/backend/crates/infrastructure/tests/storage/fixture.rs) — Aplica uma migração com o nome do arquivo no erro e prepara, sobre o esquema completo, o caderno de provas usado pelas consultas.
       - [grading.rs](../../services/backend/crates/infrastructure/tests/storage/grading.rs) — Testa mudança da revisão após editar alternativa e exclusão de gabaritos inválidos da correção.
-      - [schema.rs](../../services/backend/crates/infrastructure/tests/storage/schema.rs) — Lê as migrações em ordem e monta em memória o banco com o esquema completo e as chaves estrangeiras ligadas, para todos os cenários da suíte.
+      - [schema.rs](../../services/backend/crates/infrastructure/tests/storage/schema.rs) — Lê as migrações em ordem e monta o banco com o esquema completo e as chaves estrangeiras ligadas, em memória ou numa conexão já aberta, para todos os cenários da suíte.
       - [upgrade.rs](../../services/backend/crates/infrastructure/tests/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
 
 </details>
