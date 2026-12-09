@@ -2,7 +2,7 @@ import { expect } from "@playwright/test";
 import { address } from "~/features/practice/context/address";
 import { answerWrong } from "~/features/practice/context/mistake";
 import { enrol } from "~/platform/accounts";
-import { question } from "~/platform/fixtures/catalog";
+import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
 test("as pistas e o motivo do erro acompanham a questão até o caderno", async ({

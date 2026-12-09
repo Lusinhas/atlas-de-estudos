@@ -1,6 +1,7 @@
-import { expect, type Locator, type Page } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { signInManager } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
+import { hide, openAccount, settled, unfold } from "./account";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
@@ -63,51 +64,3 @@ test("pausar as animações faz o menu da conta fechar sem animar", async ({
   await expect(again).toBeVisible();
   expect(await hide(again)).toEqual({ shown: false, animated: false });
 });
-
-async function openAccount(page: Page) {
-  const menu = page.locator("#menu-conta");
-
-  if (await menu.evaluate((node) => node.matches(":popover-open"))) {
-    return menu;
-  }
-
-  if ((page.viewportSize()?.width ?? 1440) < 1024) {
-    await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
-  }
-
-  await page.locator(".side-user").click();
-
-  return menu;
-}
-
-function hide(menu: Locator) {
-  return menu.evaluate((node: HTMLElement) => {
-    node.hidePopover();
-
-    return {
-      shown: getComputedStyle(node).display !== "none",
-      animated: node.getAnimations().some((item) => item.playState === "running"),
-    };
-  });
-}
-
-function unfold(panel: Locator) {
-  return panel.evaluate((node: HTMLDetailsElement) => {
-    node.open = true;
-
-    return {
-      open: node.open,
-      animated: node
-        .getAnimations({ subtree: true })
-        .some((item) => item.playState === "running"),
-    };
-  });
-}
-
-function settled(target: Locator) {
-  return target.evaluate((node) =>
-    Promise.all(
-      node.getAnimations({ subtree: true }).map((item) => item.finished),
-    ).catch(() => undefined),
-  );
-}

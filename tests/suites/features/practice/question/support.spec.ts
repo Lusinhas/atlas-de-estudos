@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { question } from "~/platform/fixtures/catalog";
+import { question } from "~/platform/fixtures";
 import { closeBrowser, fixture } from "~/platform/hosting";
 
 test("o material de apoio recolhe e reabre pelo teclado", async ({ page }) => {

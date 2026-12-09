@@ -1,6 +1,6 @@
 import { expect, type Page } from "@playwright/test";
 import type { Miniflare } from "miniflare";
-import { onPhone } from "~/features/exams/layout";
+import { onPhone } from "~/features/exams/boards/layout";
 import { test } from "~/platform/hosting/site";
 import { chooseOrder, filterBar, openSheet, option } from "./sort";
 

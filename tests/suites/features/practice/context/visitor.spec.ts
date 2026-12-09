@@ -1,6 +1,6 @@
 import { expect } from "@playwright/test";
 import { enrol } from "~/platform/accounts";
-import { question } from "~/platform/fixtures/catalog";
+import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 import { address } from "./address";
 

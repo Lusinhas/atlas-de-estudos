@@ -1,5 +1,5 @@
 import { expect, type Locator, test } from "@playwright/test";
-import { routes } from "~/features/rendering/routes";
+import { routes } from "~/features/rendering/routes/routes";
 
 const sections = [routes.biblioteca, routes.treinos, routes.estrategias];
 const pages = [routes.curso, routes.leitura, routes.matematica, routes.estrategia];

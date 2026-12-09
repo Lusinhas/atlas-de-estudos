@@ -1,5 +1,5 @@
 import { expect, type Locator, test } from "@playwright/test";
-import { routes } from "~/features/rendering/routes";
+import { routes } from "~/features/rendering/routes/routes";
 
 test.use({ reducedMotion: "no-preference" });
 

@@ -1,7 +1,7 @@
 import { expect } from "@playwright/test";
 import { learner, sessionCookie } from "~/platform/accounts";
 import { test } from "~/platform/mail/site";
-import { openLink, requestLink } from "./index";
+import { dismissToast, expectFreshSecurity, openLink, requestLink } from "./index";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
@@ -50,13 +50,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await expect(toast).toHaveCSS("position", "fixed");
     await expect(toast).toHaveCSS("animation-name", "none");
 
-    const close = page.getByRole("button", { name: "Fechar aviso" });
-    const emailField = page.getByLabel("E-mail", { exact: true });
-    await emailField.focus();
-    await close.focus();
-    await close.press("Escape");
-    await expect(emailField).toBeFocused();
-    await expect(toast).toHaveCount(0);
+    await dismissToast(page, toast);
 
     await page.reload();
     await expect(
@@ -71,18 +65,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
 
     await page.getByRole("button", { name: "Entrar", exact: true }).click();
     await expect(page.locator("html")).toHaveAttribute("data-session", "student");
-    const factors = page.waitForResponse(
-      (res) => new URL(res.url()).pathname === "/api/student/mfa",
-    );
-    await page.goto(`${origin}/conta/seguranca`);
-    const response = await factors;
-    expect(response.status()).toBe(200);
-    expect(await response.json()).toEqual({ totp: false, passkeys: [] });
-    await expect(
-      page
-        .getByRole("region", { name: "Verificação em duas etapas" })
-        .getByText("Desativada", { exact: true }),
-    ).toBeVisible();
+    await expectFreshSecurity(page, origin);
 
     const cookie = await sessionCookie(page);
     expect(cookie).toMatchObject({

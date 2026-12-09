@@ -1,4 +1,4 @@
-import { expect, type Page } from "@playwright/test";
+import { expect, type Locator, type Page } from "@playwright/test";
 import type { mailSite } from "~/platform/mail";
 
 type Site = Awaited<ReturnType<typeof mailSite>>;
@@ -63,4 +63,29 @@ export async function rejectLinkAlone(page: Page, link: URL, password: string) {
     { token: link.hash.slice(1), password },
   );
   expect(refused).toEqual({ status: 400, code: "RESET_INVALID" });
+}
+
+export async function dismissToast(page: Page, toast: Locator) {
+  const close = page.getByRole("button", { name: "Fechar aviso" });
+  const emailField = page.getByLabel("E-mail", { exact: true });
+  await emailField.focus();
+  await close.focus();
+  await close.press("Escape");
+  await expect(emailField).toBeFocused();
+  await expect(toast).toHaveCount(0);
+}
+
+export async function expectFreshSecurity(page: Page, origin: string) {
+  const factors = page.waitForResponse(
+    (res) => new URL(res.url()).pathname === "/api/student/mfa",
+  );
+  await page.goto(`${origin}/conta/seguranca`);
+  const response = await factors;
+  expect(response.status()).toBe(200);
+  expect(await response.json()).toEqual({ totp: false, passkeys: [] });
+  await expect(
+    page
+      .getByRole("region", { name: "Verificação em duas etapas" })
+      .getByText("Desativada", { exact: true }),
+  ).toBeVisible();
 }

@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { token } from "~/platform/browser";
-import { question } from "~/platform/fixtures/catalog";
+import { question } from "~/platform/fixtures";
 import { deliver } from "./exam";
 
 test.use({ reducedMotion: "reduce" });

@@ -1,0 +1,65 @@
+import { expect, type Locator } from "@playwright/test";
+import { test } from "~/platform/hosting/site";
+import { enrollment } from "./fields";
+
+test.use({ trace: "off", video: "off", screenshot: "off" });
+
+test("no celular, a folha do cadastro fica parada quando a regra aparece", async ({
+  page,
+  site,
+}, { project }) => {
+  test.skip(project.name !== "celular", "A folha presa ao pé existe só no celular.");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const dialog = await enrollment(page, site);
+  const password = dialog.getByLabel("Senha", { exact: true });
+  const create = dialog.getByRole("button", { name: "Criar conta" });
+  const email = `${crypto.randomUUID()}@example.test`;
+
+  await dialog.getByRole("textbox", { name: "E-mail", exact: true }).fill(email);
+  await password.tap();
+  const before = await place(dialog, password);
+  await password.pressSequentially("a");
+  await expect(dialog.locator(".secret-rule")).toBeVisible();
+
+  expect(await place(dialog, password)).toEqual(before);
+  await expect(create).toBeInViewport({ ratio: 1 });
+
+  await password.fill("aaaaaaaaaaaaaaaa");
+  await create.click();
+  await expect(dialog.locator(".action-error")).toBeInViewport({ ratio: 1 });
+});
+
+test("a regra aparece sem transição com movimento reduzido ou pausado", async ({
+  page,
+  site,
+}) => {
+  const dialog = await enrollment(page, site);
+  const reveal = dialog.locator(".secret-reveal");
+
+  expect(await motion(reveal)).toBe(true);
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  expect(await motion(reveal)).toBe(false);
+  await dialog.getByLabel("Senha", { exact: true }).pressSequentially("a");
+  await expect(dialog.locator(".secret-rule")).toBeVisible();
+
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.evaluate(() => {
+    document.documentElement.dataset.motion = "paused";
+  });
+  expect(await motion(reveal)).toBe(false);
+});
+
+async function place(dialog: Locator, field: Locator) {
+  const [sheet, input] = await Promise.all([dialog.boundingBox(), field.boundingBox()]);
+
+  return [Math.round(sheet?.y ?? 0), Math.round(input?.y ?? 0)];
+}
+
+async function motion(reveal: Locator) {
+  const durations = await reveal.evaluate(
+    (node) => getComputedStyle(node).transitionDuration,
+  );
+
+  return durations.split(",").some((value) => parseFloat(value) > 0);
+}

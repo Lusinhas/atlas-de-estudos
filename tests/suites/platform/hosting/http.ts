@@ -3,8 +3,7 @@ import { startLocal } from "@scripts/local/host";
 import { localKey } from "@scripts/local/key";
 
 import { editor, question } from "~/platform/fixtures";
-import { recovery } from "~/platform/fixtures/recovery";
-import { students } from "~/platform/fixtures/students";
+import { recovery, students } from "~/platform/fixtures/accounts";
 import { startMailHost } from "~/platform/mail";
 import { fixture } from "./index";
 

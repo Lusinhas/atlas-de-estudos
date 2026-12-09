@@ -1,0 +1,48 @@
+import { expect, test } from "@playwright/test";
+import { finder } from "./field";
+
+test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape", async ({
+  page,
+}) => {
+  await page.route("**/api/search?*", (route) => route.fulfill({ json: {} }));
+  await page.goto("/");
+  const header = page.getByRole("banner");
+  const search = await finder(page);
+
+  await search.press("ArrowUp");
+  await expect(
+    header.getByRole("option", { name: /Oficina de redação/ }),
+  ).toHaveAttribute("aria-selected", "true");
+  await search.press("ArrowDown");
+  await expect(
+    header.getByRole("option", { name: /Biblioteca de aulas/ }),
+  ).toHaveAttribute("aria-selected", "true");
+
+  const narrow = (page.viewportSize()?.width ?? 0) < 1024;
+  await search.press("Escape");
+  await expect(search).toHaveAttribute("aria-expanded", "false");
+  if (narrow) {
+    await expect(search).toBeHidden();
+    await finder(page);
+  }
+
+  await search.click();
+  await expect(search).toHaveAttribute("aria-expanded", "true");
+  await search.fill("sem correspondência");
+  await expect(header.getByRole("status")).toHaveText("Nenhuma sugestão encontrada");
+  await search.press("ArrowUp");
+  await expect(search).not.toHaveAttribute("aria-activedescendant", /./);
+
+  await search.press("Tab");
+  await expect(header.getByRole("button", { name: "Buscar no acervo" })).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(search).toBeFocused();
+  await expect(search).toHaveAttribute("aria-expanded", "false");
+  if (narrow) {
+    await page.keyboard.press("Escape");
+    await expect(search).toBeHidden();
+    await expect(page.locator("#busca-global input[name=busca]")).toHaveValue(
+      "sem correspondência",
+    );
+  }
+});

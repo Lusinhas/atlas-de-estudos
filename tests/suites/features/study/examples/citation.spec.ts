@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { routes } from "~/features/rendering/routes";
+import { routes } from "~/features/rendering/routes/routes";
 
 test("a questão de origem sem fonte aparece no cabeçalho do exemplo sem destino", async ({
   page,

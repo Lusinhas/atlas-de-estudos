@@ -1,7 +1,8 @@
 import { expect, test } from "@playwright/test";
 import { notebookSite } from "~/features/notebook/account/site";
+import { title } from "~/features/notebook/seeds/records";
+import { freshPage, pushed } from "~/features/notebook/seeds/sync";
 import { admit, student } from "~/platform/accounts";
-import { freshPage, pushed, title } from "./records";
 
 test.describe.configure({ timeout: 90_000 });
 

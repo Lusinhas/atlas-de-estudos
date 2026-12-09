@@ -1,5 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
-import { routes } from "~/features/rendering/routes";
+import { routes } from "~/features/rendering/routes/routes";
 
 interface Swap {
   types: string[];

@@ -1,5 +1,5 @@
 import { expect, type Page } from "@playwright/test";
-import { onPhone } from "~/features/exams/layout";
+import { onPhone } from "~/features/exams/boards/layout";
 
 export async function chooseOrder(page: Page, label: string) {
   if (onPhone(page)) {

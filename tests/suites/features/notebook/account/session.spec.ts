@@ -1,6 +1,7 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { admit, learner, signIn, signOut, student } from "~/platform/accounts";
-import { notebookSite, type Site } from "./site";
+import { records, write } from "./records";
+import { notebookSite } from "./site";
 
 test.describe.configure({ timeout: 90_000 });
 
@@ -94,21 +95,3 @@ test("a aba com a conta anterior recarrega sem levar registros à conta que entr
     await site.close();
   }
 });
-
-async function write(page: Page, text: string) {
-  await page.getByRole("button", { name: "Nova anotação" }).click();
-  await page.getByRole("textbox", { name: "Título", exact: true }).fill("Aba antiga");
-  await page.getByRole("textbox", { name: "Anotação", exact: true }).fill(text);
-  await page.getByRole("button", { name: "Salvar anotação" }).click();
-  await expect(page.getByRole("article").filter({ hasText: text })).toBeVisible();
-}
-
-async function records(site: Site, owner: string) {
-  const db = await site.host.getD1Database("DB", "atlas-backend");
-  const row = await db
-    .prepare("SELECT COUNT(*) AS total FROM student_notebook WHERE student_id = ?")
-    .bind(owner)
-    .first<{ total: number }>();
-
-  return row?.total ?? 0;
-}
