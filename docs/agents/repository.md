@@ -58,6 +58,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
       - [options.ts](../../scripts/src/release/options.ts) — Valida os identificadores do banco e do bucket, os dois nomes de Worker e a origem HTTPS.
       - [sender.ts](../../scripts/src/release/sender.ts) — Valida o remetente configurado e restringe o binding de envio a esse endereço.
     - **verify/**
+      - [crates.ts](../../scripts/src/verify/crates.ts) — Lista as crates do workspace do backend para a verificação de estrutura e recusa as pastas `src/` e `tests/` na raiz do serviço, que devem ficar dentro da crate responsável.
       - [index.ts](../../scripts/src/verify/index.ts) — Aplica os verificadores às árvores dos serviços, scripts, testes e documentação.
       - [layout.ts](../../scripts/src/verify/layout.ts) — Confere profundidade, índices, nomes e diretórios de agrupamento. Detecta pastas versionáveis ao lado de suites/ na raiz dos testes.
       - [manual.ts](../../scripts/src/verify/manual.ts) — Compara os caminhos versionáveis da suíte, dos serviços e das ferramentas com as folhas descritas nos mapas para agentes e confere que todo link relativo desses mapas aponta para um arquivo existente.
