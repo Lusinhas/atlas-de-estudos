@@ -37,26 +37,13 @@
 
 .resume-copy strong {
   overflow: hidden;
-  font: var(--weight-medium) var(--size-ui) / 1.4 var(--font-ui);
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-ui);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .resume-copy small {
-  color: var(--text-faint);
+  color: var(--text-soft);
   font-size: var(--size-small);
-}
-
-.resume-wait {
-  display: grid;
-  gap: var(--space-3);
-  padding: var(--pad-box);
-}
-
-.resume-wait > .skeleton {
-  height: 20px;
-}
-
-.resume-wait > :last-child {
-  width: 60%;
+  line-height: 1.45;
 }

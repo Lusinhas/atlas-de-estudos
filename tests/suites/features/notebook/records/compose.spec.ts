@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 import { notebookSite, type Site } from "~/features/notebook/account/site";
 import { admit, student } from "~/platform/accounts";
 
@@ -37,6 +37,7 @@ test("a anotação livre abre no caderno, salva e devolve o foco ao botão", asy
   await page.getByRole("button", { name: "Salvar anotação" }).click();
 
   await expect(page.locator(".toast-card")).toContainText("Anotação salva.");
+  expect(await toastTones(page)).toEqual({ mark: "neutral", bar: "neutral" });
   await expect(toggle).toBeFocused();
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
   await expect(title).toHaveCount(0);
@@ -81,3 +82,26 @@ test("cancelar a anotação recolhe o painel sem gravar nada", async ({ page }) 
     page.getByRole("heading", { name: "Nenhum registro no caderno" }),
   ).toBeVisible();
 });
+
+function toastTones(page: Page) {
+  return page.locator(".toast-card").evaluate((card) => {
+    const probe = document.createElement("span");
+    const resolve = (token: string) => {
+      probe.style.color = `var(${token})`;
+      return getComputedStyle(probe).color;
+    };
+
+    card.append(probe);
+    const soft = resolve("--text-soft");
+    const line = resolve("--line-strong");
+    probe.remove();
+
+    const mark = getComputedStyle(card.querySelector(".toast-mark") as Element).color;
+    const bar = getComputedStyle(card, "::after").backgroundColor;
+
+    return {
+      mark: mark === soft ? "neutral" : mark,
+      bar: bar === line ? "neutral" : bar,
+    };
+  });
+}

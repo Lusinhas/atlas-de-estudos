@@ -26,6 +26,7 @@ test("Meu caderno espera a primeira troca num navegador novo", async ({
 
       await expect(start).toHaveAttribute("data-pending", "true");
       await expect(start.getByRole("status")).toHaveText("Abrindo seus registros…");
+      await expect(start.locator(".waiting-row > .waiting-tile")).toHaveCount(3);
       await expect(empty).toHaveCount(0);
 
       release();
@@ -62,6 +63,7 @@ test("o caderno de erros espera a primeira troca num navegador novo", async ({
       await expect(mistakes.getByRole("status")).toHaveText(
         "Abrindo o caderno de erros…",
       );
+      await expect(mistakes.locator(".waiting-row > .waiting-tile")).toHaveCount(3);
       await expect(
         fresh.getByRole("heading", { name: "Nenhuma questão classificada" }),
       ).toHaveCount(0);

@@ -97,9 +97,6 @@
 }
 
 .match small {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-3);
   margin-top: 2px;
   color: var(--text-faint);
   font: var(--size-small) / 1.4 var(--font-ui);

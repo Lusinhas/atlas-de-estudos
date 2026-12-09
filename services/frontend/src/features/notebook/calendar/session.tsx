@@ -1,8 +1,7 @@
 import { Box } from "~/features/notebook/layout";
-import { Pending } from "~/features/notebook/shared";
 import type { Entry } from "~/features/sync/database";
 import type { Step } from "~/features/sync/local";
-import { Icon } from "~/ui/elements";
+import { Icon, Settle, WaitingRows } from "~/ui/elements";
 import { day } from "./stage";
 
 type Props = { due: Step[]; plans: Entry[]; loading: boolean };
@@ -17,9 +16,11 @@ export function Session({ due, plans, loading }: Props) {
       className="nb-session"
       meta={due.length > 0 && <p>{count}</p>}
     >
-      {loading && <Pending label="Abrindo as revisões de hoje…" />}
-      {!loading && due.length > 0 && <Due due={due} />}
-      {!loading && !due.length && <Calm next={upcoming(plans)} />}
+      <Settle state={loading ? undefined : due.length}>
+        {loading && <WaitingRows label="Abrindo as revisões de hoje…" rows={1} />}
+        {!loading && due.length > 0 && <Due due={due} />}
+        {!loading && !due.length && <Calm next={upcoming(plans)} />}
+      </Settle>
     </Box>
   );
 }

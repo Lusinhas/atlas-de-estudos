@@ -46,7 +46,7 @@ test("a estratégia numera os passos da leitura dentro do painel da etapa", asyn
   expect(
     await marker.evaluate((node) => getComputedStyle(node, "::before").content),
   ).toContain("counter");
-  await expect(page.locator(".st-heading h1")).toHaveText("Interpretar um mapa");
+  await expect(page.locator("main .masthead h1")).toHaveText("Interpretar um mapa");
   await expect(page.locator(".st-stage .sheet")).toHaveCount(0);
 });
 

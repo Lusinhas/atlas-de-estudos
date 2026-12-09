@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { Box } from "~/features/lesson/boxes";
+import { type Fact, Facts } from "~/features/practice/layout";
 import type { Progress } from "~/features/reader/progress";
-import { labelled } from "~/ui/common";
 import { Icon, Toast } from "~/ui/elements";
 import type { Quiz } from "./controller";
 import { QuizForm } from "./form";
@@ -15,6 +15,12 @@ interface Props {
   progress: Progress;
   reader: Reader;
 }
+
+const rules: Fact[] = [
+  ["Questões", "3"],
+  ["Mínimo", "2 acertos"],
+  ["Ao passar", "Libera a Aula rápida"],
+];
 
 export function Assessment({ state, progress, reader }: Props) {
   const { quiz, score } = state;
@@ -56,11 +62,7 @@ function Start({ state, approved }: { state: Quiz; approved: boolean }) {
           ? "Você já passou nesta verificação. Refaça quando quiser revisar as questões."
           : "Responda a três questões sobre a leitura para conferir o que ficou claro."}
       </p>
-      <dl className="facts">
-        <Fact term="Questões" value="3" />
-        <Fact term="Mínimo" value="2 acertos" />
-        <Fact term="Ao passar" value="Libera a Aula rápida" />
-      </dl>
+      <Facts items={rules} />
       <div className="st-quiz-go">
         <button
           type="button"
@@ -73,15 +75,6 @@ function Start({ state, approved }: { state: Quiz; approved: boolean }) {
           <Icon name={approved ? "refresh" : "arrow"} size={16} />
         </button>
       </div>
-    </div>
-  );
-}
-
-function Fact({ term, value }: { term: string; value: string }) {
-  return (
-    <div>
-      <dt>{labelled(term)}</dt>
-      <dd>{value}</dd>
     </div>
   );
 }

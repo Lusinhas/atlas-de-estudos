@@ -1,5 +1,12 @@
-import { findEntry, update } from "~/features/sync/records";
-import { conflict, copyTitle, draftText } from "./conflict";
+import type { Entry } from "~/features/sync/database";
+import { findEntry, listCollections, update } from "~/features/sync/records";
+import { conflict, copyPrefix, copyTitle, draftText } from "./conflict";
+
+export interface DraftCopy {
+  id: string;
+  text: string;
+  at: string;
+}
 
 async function draft(id: string, url?: string) {
   const canonical = await findEntry(
@@ -47,4 +54,34 @@ export async function saveDraft(
     }),
     { keep },
   );
+}
+
+export async function draftCopies(id: string, url?: string): Promise<DraftCopy[]> {
+  const row = await draft(id, url);
+
+  if (!row) {
+    return [];
+  }
+
+  const prefix = copyPrefix(row.recordId);
+  const [rows] = await listCollections(row.collection);
+
+  return rows
+    .filter((entry) => entry.recordId.startsWith(prefix))
+    .map(describeCopy)
+    .toSorted((a, b) => b.at.localeCompare(a.at));
+}
+
+export async function draftCopy(id: string, copyId: string, url?: string) {
+  const copies = await draftCopies(id, url);
+
+  return copies.find((copy) => copy.id === copyId) ?? null;
+}
+
+function describeCopy(entry: Entry): DraftCopy {
+  return {
+    id: entry.recordId,
+    text: draftText(entry.value),
+    at: entry.updatedAt,
+  };
 }

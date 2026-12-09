@@ -28,3 +28,11 @@ export function draftText(value: Fields) {
 export function copyTitle(title: unknown) {
   return `${String(title || "Rascunho")} (outro aparelho)`;
 }
+
+export function isCopy(recordId: string) {
+  return /-copia-[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/u.test(recordId);
+}
+
+export function copyPrefix(recordId: string) {
+  return `${recordId.slice(0, 100)}-copia-`;
+}

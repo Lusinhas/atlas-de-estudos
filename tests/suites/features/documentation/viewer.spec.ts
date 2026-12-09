@@ -69,3 +69,21 @@ test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
     expect(select).toEqual(["none", "auto"]);
   }
 });
+
+test("os parâmetros mostram o tipo em tinta suave e a pontuação junto ao texto", async ({
+  page,
+}) => {
+  await page.goto("/api/docs");
+  await page.locator(".opblock-tag", { hasText: "Questões" }).first().click();
+  const operation = page.locator(".opblock", { hasText: "/api/questions" }).first();
+  await operation.locator(".opblock-summary").first().click();
+
+  const type = operation.locator(".parameter__type").first();
+  const text = operation.locator(".parameters .renderedMarkdown p").first();
+  const tab = operation.locator(".tab-item.active .opblock-title span").first();
+
+  await expect(type).toHaveCSS("color", await token(page, "--text-soft"));
+  await expect(text).toHaveText("Aceita repetições e valores separados por vírgula.");
+  await expect(text).toHaveCSS("font-variant-numeric", "normal");
+  await expect(tab).toHaveCSS("min-height", "30px");
+});

@@ -8,12 +8,14 @@ import {
 } from "~/features/notebook/labels";
 import { href } from "~/features/notebook/shared";
 import type { Entry } from "~/features/sync/database";
+import { isCopy } from "~/features/sync/local/conflict";
 
 export function describe(entry: Entry) {
   const value = entry.value;
   const group = entry.collection === "draft" ? "essay" : entry.collection;
   const label = collections[group] ?? "Registro";
-  const [kind, icon] = kindOf(group, entry);
+  const copy = isCopy(entry.recordId);
+  const [kind, icon] = kindOf(group, entry, copy);
   const title = plainTitle(
     String(
       value.anchorLabel ||
@@ -21,7 +23,7 @@ export function describe(entry: Entry) {
         value.questionTitle ||
         value.essayTitle ||
         label,
-    ),
+    ).replace(/ \(outro aparelho\)$/u, ""),
   );
   const body = String(value.body ?? value.text ?? value.writing ?? value.choice ?? "");
   const subject = String(value.subject ?? value.topic ?? "");
@@ -41,12 +43,21 @@ export function describe(entry: Entry) {
     body,
     excerpt,
     search,
+    copy,
     marks: marksOf(group, value),
-    url: href(value.href),
+    url: copyUrl(href(value.href), entry, copy && group === "essay"),
   };
 }
 
 export type RecordItem = ReturnType<typeof describe>;
+
+function copyUrl(url: string | undefined, entry: Entry, draft: boolean) {
+  if (!url || !draft) {
+    return url;
+  }
+
+  return `${url}?${new URLSearchParams({ copia: entry.recordId })}`;
+}
 
 export function distinct(rows: Entry[]) {
   const shown = rows.filter((row) => !row.deletedAt && row.collection !== "setting");

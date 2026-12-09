@@ -52,7 +52,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **documentation/**
       - [drawer.spec.ts](../../tests/suites/features/documentation/drawer.spec.ts) — Confere que no celular, o menu da documentação fecha com Escape, toque fora e histórico.
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo, o título do contrato em `h2` sob o único `h1` da página, os rótulos do Swagger em português e os métodos HTTP aceitos pela página.
-      - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas.
+      - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas e que os parâmetros mostram o tipo em `--text-soft`, a pontuação junto ao texto, com algarismos proporcionais, e a aba **Parâmetros** com 30 px.
     - **enrollment/**
       - [index.ts](../../tests/suites/features/enrollment/index.ts) — Abre o cadastro pelo link **Criar conta** da janela de acesso, entra e confere a marca de sessão `data-session="student"` e os métodos vazios em **Segurança**, o bloqueio de contas pendentes e a privacidade do endereço no navegador.
       - **confirmation/**
@@ -178,16 +178,16 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [others.spec.ts](../../tests/suites/features/notebook/privacy/others.spec.ts) — Confere que o leitor de quem visita não mostra nem grava nada da conta; que outra conta no mesmo aparelho não encontra as leituras da anterior.
       - **records/**
         - [collections.spec.ts](../../tests/suites/features/notebook/records/collections.spec.ts) — Leva uma anotação da questão ao caderno, filtra pela coleção no menu ou na folha Filtros, abre o filtro pelo endereço, limpa com o foco de volta e marca o trecho encontrado; a remoção com confirmação fica em `dialog.spec.ts`.
-        - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o campo sem pautas e o desdobrar da anotação nova.
-        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente, já com o esqueleto sobreposto estilizado e as fontes carregadas, tem a altura do estado vazio e que os estados vazios padrão do caderno de erros e da revisão separam título e texto pelo espaço da grade.
+        - [compose.spec.ts](../../tests/suites/features/notebook/records/compose.spec.ts) — Escreve e cancela uma anotação livre, confere o foco, o aviso de sucesso com o visto e o fio do tempo neutros, o campo sem pautas e o desdobrar da anotação nova.
+        - [empty.spec.ts](../../tests/suites/features/notebook/records/empty.spec.ts) — Confere que o estado pendente, já com as linhas de espera sobrepostas e as fontes carregadas, tem a altura do estado vazio e que os estados vazios padrão do caderno de erros e da revisão separam título e texto pelo espaço da grade.
       - **removal/**
         - [dialog.spec.ts](../../tests/suites/features/notebook/removal/dialog.spec.ts) — Fecha a confirmação de remoção com duas teclas Escape, a segunda ainda com a janela na página, reabre o diálogo e conclui a remoção pela saída animada, com o foco no título dos registros. Um `MutationObserver` instalado antes da confirmação registra o fechamento confirmado da janela e a saída da linha, que são breves, sem depender de quando a verificação acontece.
         - [keys.ts](../../tests/suites/features/notebook/removal/keys.ts) — Pressiona uma tecla duas vezes seguidas e segura a saída da janela de confirmação.
         - [watch.ts](../../tests/suites/features/notebook/removal/watch.ts) — Espera o fim das animações de uma janela e acompanha a mudança de um atributo.
       - **resume/**
         - [expired.spec.ts](../../tests/suites/features/notebook/resume/expired.spec.ts) — Responde uma vez `409 CURSOR_EXPIRED` à leitura com cursor e confere que o caderno lê a conta desde o início, mostra a mensagem do servidor no aviso de sincronização e mantém os registros.
-        - [home.spec.ts](../../tests/suites/features/notebook/resume/home.spec.ts) — Num navegador novo da mesma conta, segura a primeira troca do caderno e confere que **Continuar estudando** espera com o esqueleto, sem o estado vazio, e que **Para hoje** mostra a espera dentro da caixa; quando a troca chega, confere as linhas com o ladrilho e os erros para revisar, também com o ladrilho, todos na mesma coluna. Confere também que a aula concluída e a atividade do treino da mesma aula ocupam uma só linha do caderno e que remover a linha apaga as duas.
-        - [pages.spec.ts](../../tests/suites/features/notebook/resume/pages.spec.ts) — Num navegador novo da mesma conta, segura a primeira troca e confere que **Meu caderno** fica no estado pendente, sem **Nenhum registro no caderno**, e que o caderno de erros fica em **Abrindo o caderno de erros…**, sem **Nenhuma questão classificada**, até a troca trazer os registros.
+        - [home.spec.ts](../../tests/suites/features/notebook/resume/home.spec.ts) — Num navegador novo da mesma conta, segura a primeira troca do caderno e confere que **Continuar estudando** espera com três linhas de espera com o ladrilho de 36 px, sem o estado vazio, e que **Para hoje** mostra duas linhas de espera e **Abrindo as tarefas de hoje…** dentro da caixa; quando a troca chega, confere as linhas com o ladrilho e os erros para revisar, também com o ladrilho, com os ladrilhos e os textos das três caixas do Início na mesma coluna. Confere também que a aula concluída e a atividade do treino da mesma aula ocupam uma só linha do caderno e que remover a linha apaga as duas.
+        - [pages.spec.ts](../../tests/suites/features/notebook/resume/pages.spec.ts) — Num navegador novo da mesma conta, segura a primeira troca e confere que **Meu caderno** fica no estado pendente com três linhas de espera, sem **Nenhum registro no caderno**, e que o caderno de erros fica em **Abrindo o caderno de erros…** com as mesmas linhas, sem **Nenhuma questão classificada**, até a troca trazer os registros.
       - **seeds/**
         - [records.ts](../../tests/suites/features/notebook/seeds/records.ts) — Reúne a aula, a atividade e os erros semeados no caderno pelas jornadas de retomada.
         - [sync.ts](../../tests/suites/features/notebook/seeds/sync.ts) — Semeia o caderno da conta, espera a primeira troca e abre um navegador novo com a entrega segurada.
@@ -206,6 +206,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [mistake.ts](../../tests/suites/features/practice/context/mistake.ts) — Responde a questão com a alternativa errada, escolhe o motivo **Cálculo** e espera o aviso **Motivo salvo.**, para os cenários de pistas e de sincronização.
         - [visitor.spec.ts](../../tests/suites/features/practice/context/visitor.spec.ts) — Mostra ao visitante **Entrar para salvar**, **Entre para anotar**, o aviso de guardar o progresso e o rascunho sem gravação, e ao estudante conectado as ações do caderno.
       - **drafts/**
+        - [conflict.spec.ts](../../tests/suites/features/practice/drafts/conflict.spec.ts) — Com o segundo aparelho sem conexão, muda o rascunho nos dois, confere no aparelho que perdeu o aviso com a data e **Abrir a cópia**, abre a cópia, restaura o texto e confere a linha **Cópia de rascunho** no caderno e uma só linha de rascunho em **Continuar estudando**.
         - [editor.ts](../../tests/suites/features/practice/drafts/editor.ts) — Escreve no rascunho da redação, mostra o editor e lê os rascunhos guardados no servidor.
         - [merge.spec.ts](../../tests/suites/features/practice/drafts/merge.spec.ts) — Confere que quando os dois aparelhos mudam o rascunho, nenhum dos textos se perde.
         - [remote.spec.ts](../../tests/suites/features/practice/drafts/remote.spec.ts) — Confere que o rascunho de outro aparelho abre inteiro e não é sobrescrito.
@@ -267,7 +268,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **finder/**
         - [early.spec.ts](../../tests/suites/features/search/finder/early.spec.ts) — Confere que a busca conserva o texto digitado antes de o JavaScript carregar; que os campos de busca com texto não mostram o x nativo do navegador.
         - [field.ts](../../tests/suites/features/search/finder/field.ts) — Abre a busca do cabeçalho e confere que um campo conserva o texto digitado.
-        - [keyboard.spec.ts](../../tests/suites/features/search/finder/keyboard.spec.ts) — Confere que a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape.
+        - [keyboard.spec.ts](../../tests/suites/features/search/finder/keyboard.spec.ts) — Confere que a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape e que o tipo e o contexto de cada sugestão ficam separados por pontos.
         - [stale.spec.ts](../../tests/suites/features/search/finder/stale.spec.ts) — Confere que uma resposta antiga não repõe as sugestões depois de mudar a consulta.
       - **results/**
         - [empty.spec.ts](../../tests/suites/features/search/results/empty.spec.ts) — Confere que a busca sem resultados oferece atalhos para as seções do acervo; que sem termo, a página leva à busca do topo e mostra os atalhos.
@@ -275,8 +276,9 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **study/**
       - **activities/**
         - [alignment.ts](../../tests/suites/features/study/activities/alignment.ts) — Confere o alinhamento da atividade na linha, a distância entre a conclusão e o link e espera a página assentar.
-        - [list.spec.ts](../../tests/suites/features/study/activities/list.spec.ts) — Confere que a atividade do treino é uma linha de lista com a conclusão em caixa circular.
+        - [list.spec.ts](../../tests/suites/features/study/activities/list.spec.ts) — Confere que a atividade do treino é uma linha de lista com a conclusão em caixa circular, única marca da atividade concluída, sem **Concluída** em texto.
       - **course/**
+        - [pending.spec.ts](../../tests/suites/features/study/course/pending.spec.ts) — Com a troca do caderno segura, confere que o curso e o treino mostram a ação neutra em espera, sem **Começar**, e que a aula traz no HTML as etiquetas rotuladas, inclusive **Questões: 3**, sem sobretítulo e com a linha do cabeçalho de página.
         - [resume.spec.ts](../../tests/suites/features/study/course/resume.spec.ts) — Com um estudante conectado, troca **Começar: <aula>** por **Continuar: <aula>** e por **Rever o curso** no cabeçalho, confere o medidor da coluna lateral, a numeração 1.1 e a marca **Concluída** só nas aulas feitas.
         - [time.spec.ts](../../tests/suites/features/study/course/time.spec.ts) — Mostra “1h20” numa só linha no cartão da biblioteca e na etiqueta **Leitura** do cabeçalho do curso, com a duração ISO no `<time>`, e esconde a leitura do curso sem tempo.
       - **examples/**
@@ -297,7 +299,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [notebook.spec.ts](../../tests/suites/features/study/questions/notebook.spec.ts) — Confere que a questão concluída no treino aparece como Questão respondida no caderno.
         - [title.spec.ts](../../tests/suites/features/study/questions/title.spec.ts) — Confere que a questão do treino mantém o título legível e a conclusão reversível.
       - **quiz/**
-        - [cards.spec.ts](../../tests/suites/features/study/quiz/cards.spec.ts) — Confere a explicação inicial da verificação com dados e **Iniciar verificação** abaixo dela, uma folha por questão, o contador de respostas, o estado no cabeçalho de cada folha, a marca da escolha errada e o resumo da nota.
+        - [cards.spec.ts](../../tests/suites/features/study/quiz/cards.spec.ts) — Confere a explicação inicial da verificação com os dados nas linhas rotuladas `.pr-facts`, sem fichas, e **Iniciar verificação** abaixo dela, uma folha por questão, o contador de respostas, o estado no cabeçalho de cada folha, a marca da escolha errada e o resumo da nota.
         - [recall.spec.ts](../../tests/suites/features/study/quiz/recall.spec.ts) — Confere que a pergunta rápida corrige no aparelho, mostra o retorno com o gabarito e a explicação, leva o foco ao retorno, permite responder de novo e não altera a verificação da aula.
       - **reader/**
         - [opening.spec.ts](../../tests/suites/features/study/reader/opening.spec.ts) — Segue a abertura da unidade pela sequência de estudo até a primeira aula e confere o texto sem rolagem interna.
@@ -315,7 +317,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [course.spec.ts](../../tests/suites/features/study/sync/course.spec.ts) — Confere que um navegador novo espera o caderno da conta antes do progresso do curso.
         - [progress.spec.ts](../../tests/suites/features/study/sync/progress.spec.ts) — Conclui a leitura num navegador e confere que um navegador novo da mesma conta mostra “Carregando o progresso…” e “Consultando o seu caderno…” enquanto a primeira troca do caderno espera, e depois “2 de 4 etapas”, “50%” e **Concluída**, já que a leitura concluída também conclui os exemplos; confere também que o leitor aberto recebe a conclusão feita em outro aparelho.
         - [remote.ts](../../tests/suites/features/study/sync/remote.ts) — Conclui a aula, espera a sincronização e abre um navegador novo com a troca do caderno segurada.
-        - [training.spec.ts](../../tests/suites/features/study/sync/training.spec.ts) — Confere que um navegador novo espera o caderno da conta antes do progresso do treino.
+        - [training.spec.ts](../../tests/suites/features/study/sync/training.spec.ts) — Confere que um navegador novo espera o caderno da conta antes do progresso do treino, com a ação principal neutra em espera, sem link, o esqueleto da barra e o placar das concluídas oculto.
       - **tools/**
         - [header.spec.ts](../../tests/suites/features/study/tools/header.spec.ts) — Confere que as ferramentas de leitura ficam no cabeçalho da etapa, separadas e com dica.
         - [resolution.spec.ts](../../tests/suites/features/study/tools/resolution.spec.ts) — Confere que o leitor mantém a resolução, as seções da trilha e as anotações da conta.

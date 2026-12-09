@@ -1,3 +1,4 @@
+import { Settle } from "~/ui/elements";
 import { FilterBar } from "~/ui/filters";
 import { type FilterState, useWiring } from "./state";
 
@@ -20,18 +21,22 @@ export function Filters({ filter, options, counts, shown }: Props) {
     options: choices,
   };
 
+  const active = !!filter.query || filter.group !== "all";
+
   return (
     <div ref={holder} className="nb-filters">
-      <FilterBar
-        key={filter.version}
-        id="caderno"
-        action="/caderno"
-        url={filter.url}
-        label="Filtrar registros"
-        placeholder="Título ou assunto"
-        facets={[facet]}
-        total={shown === 1 ? "1 registro" : `${shown} registros`}
-      />
+      <Settle state={active}>
+        <FilterBar
+          key={filter.version}
+          id="caderno"
+          action="/caderno"
+          url={filter.url}
+          label="Filtrar registros"
+          placeholder="Título ou assunto"
+          facets={[facet]}
+          total={shown === 1 ? "1 registro" : `${shown} registros`}
+        />
+      </Settle>
     </div>
   );
 }

@@ -142,12 +142,12 @@
 }
 
 @media (max-width: 359px) {
-  .filters-sheet-label {
+  .filters:has(> .filters-bar > .filters-search) .filters-sheet-label {
     display: none;
   }
 
-  .filters-sheet-count::before,
-  .filters-sheet-count::after {
+  .filters:has(> .filters-bar > .filters-search) .filters-sheet-count::before,
+  .filters:has(> .filters-bar > .filters-search) .filters-sheet-count::after {
     content: none;
   }
 }

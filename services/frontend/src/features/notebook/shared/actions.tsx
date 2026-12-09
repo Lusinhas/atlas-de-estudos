@@ -67,22 +67,6 @@ export function Notice({ text, tone = "danger" }: { text: string; tone?: Tone })
   ) : null;
 }
 
-export function Pending({ label }: { label: string }) {
-  return (
-    <div className="nb-rows nb-pending" aria-busy="true">
-      <p className="visually-hidden" role="status">
-        {label}
-      </p>
-      {[0, 1, 2].map((row) => (
-        <div className="nb-pending-row" key={row}>
-          <span className="skeleton" />
-          <span className="skeleton" />
-        </div>
-      ))}
-    </div>
-  );
-}
-
 export function href(value: unknown) {
   return typeof value === "string" &&
     /^\/(?![\\/])/.test(value) &&

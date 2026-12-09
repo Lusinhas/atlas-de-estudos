@@ -23,7 +23,7 @@ test("o estado pendente do caderno tem a altura do estado vazio", async ({
 
     const start = page.locator(".nb-start");
     await expect(start).toHaveAttribute("data-pending", "true");
-    await expect(start.locator(".nb-start-wait")).toHaveCSS("position", "absolute");
+    await expect(start.locator(".waiting-rows")).toHaveCSS("position", "absolute");
     await page.evaluate(() => document.fonts.ready);
     const pending = await start.evaluate((box) => box.getBoundingClientRect().height);
 

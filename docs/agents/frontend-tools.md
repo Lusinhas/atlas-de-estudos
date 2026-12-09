@@ -465,4 +465,5 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/writing/draft/](../../services/frontend/tests/writing/draft/)
 
 - [conflict.test.ts](../../services/frontend/tests/writing/draft/conflict.test.ts) — Confere que o rascunho adota o texto da conta quando não há edição local, marca conflito sem apagar o que a pessoa escreve e, ao salvar sobre um texto que mudou em outro aparelho, guarda a outra versão numa cópia com “(outro aparelho)” no título.
+- [copies.test.ts](../../services/frontend/tests/writing/draft/copies.test.ts) — Confere que a cópia de um conflito fica ligada ao rascunho e abre pelo identificador, que o caderno a nomeia **Cópia de rascunho** com o endereço `?copia=`, que o Início não a lista e que a anotação e a resposta da mesma questão viram uma só linha com o título mais completo.
 - [status.test.ts](../../services/frontend/tests/writing/draft/status.test.ts) — Verifica os estados do rascunho, inclusive o de visitante e a falha, **Salvo na sua conta** com a hora, o rótulo sem conexão e a contagem de palavras.

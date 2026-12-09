@@ -92,4 +92,5 @@ export interface Reading {
   study: Study;
   previous?: Lesson;
   next?: Lesson;
+  assessment?: boolean;
 }

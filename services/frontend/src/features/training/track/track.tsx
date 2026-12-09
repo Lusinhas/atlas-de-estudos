@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import type { Course } from "~/features/study/course";
 import { About, Meter, Panel } from "~/features/study/layout";
+import { PendingAction } from "~/features/study/progress";
 import { places } from "~/features/study/routing";
 import { introductions } from "~/features/training/directory/copy";
 import {
@@ -86,6 +87,7 @@ export function Track({ url, data }: { url: URL; data: TrackData }) {
 function Head({ track, stages, stage, done, path, member, loading }: HeadProps) {
   const total = stages.reduce((sum, entry) => sum + (entry.items?.length ?? 0), 0);
   const step = stage && nextStep(stage, stages, done, path);
+  const pending = member === undefined || loading;
   const facts = [
     `Etapas: ${track.stageCount ?? stages.length}`,
     `Atividades: ${total}`,
@@ -98,13 +100,10 @@ function Head({ track, stages, stage, done, path, member, loading }: HeadProps) 
       actions={
         step && (
           <div className="st-action">
-            <a className="button primary st-resume" href={step.href} title={step.label}>
-              <span key={step.label} className="arrive">
-                {step.label}
-              </span>
-              <Icon name="arrow" size={16} />
-            </a>
-            {member && <Progress done={done.size} total={total} loading={loading} />}
+            {pending ? <PendingAction /> : <Step href={step.href} label={step.label} />}
+            {member !== false && (
+              <Progress done={done.size} total={total} loading={pending} />
+            )}
           </div>
         )
       }
@@ -112,12 +111,24 @@ function Head({ track, stages, stage, done, path, member, loading }: HeadProps) 
   );
 }
 
+function Step({ href, label }: { href: string; label: string }) {
+  return (
+    <a className="button primary st-resume" href={href} title={label}>
+      <span key={label} className="arrive">
+        {label}
+      </span>
+      <Icon name="arrow" size={16} />
+    </a>
+  );
+}
+
 function Progress({ done, total, loading }: ProgressProps) {
   if (loading) {
     return (
-      <p className="st-progress" aria-busy="true">
-        Carregando o progresso…
-      </p>
+      <div className="st-progress pr-member" data-pending="" aria-hidden="true">
+        <span className="skeleton" />
+        <span className="skeleton" />
+      </div>
     );
   }
 

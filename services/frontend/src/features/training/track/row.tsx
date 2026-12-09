@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { Done, Minutes } from "~/features/study/layout";
+import { Minutes } from "~/features/study/layout";
 import { ActivityCompletion } from "~/features/training/completion";
 import type { Entry } from "~/features/training/stages";
 import { Icon } from "~/ui/elements";
@@ -50,7 +50,6 @@ export function Row({ entry, complete, member, toggle }: Props) {
                 <span key={part}>{part}</span>
               ))}
               {!!minutes && <Minutes value={minutes} />}
-              {complete && <Done />}
             </span>
             {destination.note && <p>{destination.note}</p>}
           </span>

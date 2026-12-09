@@ -19,27 +19,6 @@
   border-top: 1px solid var(--line);
 }
 
-.nb-pending {
-  pointer-events: none;
-}
-
-.nb-pending-row {
-  display: grid;
-  gap: var(--space-3);
-  padding: var(--space-4) var(--pad-box);
-}
-
-.nb-pending .skeleton {
-  display: block;
-  width: min(100%, 22rem);
-  height: 12px;
-}
-
-.nb-pending .skeleton + .skeleton {
-  width: min(100%, 36rem);
-  height: 18px;
-}
-
 .nb-note {
   padding: var(--pad-box);
   color: var(--text-soft);

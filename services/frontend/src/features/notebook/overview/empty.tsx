@@ -1,4 +1,4 @@
-import { Icon } from "~/ui/elements";
+import { Icon, WaitingRows } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
 
 const starts = [
@@ -24,7 +24,7 @@ export function EmptyBook({ pending = false }: { pending?: boolean }) {
         As anotações, as respostas, as aulas concluídas e os rascunhos aparecem aqui
         enquanto você estuda.
       </EmptyState>
-      {pending && <Waiting />}
+      {pending && <WaitingRows label="Abrindo seus registros…" />}
     </section>
   );
 }
@@ -36,17 +36,4 @@ function Starts() {
       {label}
     </a>
   ));
-}
-
-function Waiting() {
-  return (
-    <div className="nb-start-wait">
-      <p className="visually-hidden" role="status">
-        Abrindo seus registros…
-      </p>
-      <span className="skeleton" aria-hidden="true" />
-      <span className="skeleton" aria-hidden="true" />
-      <span className="skeleton" aria-hidden="true" />
-    </div>
-  );
 }

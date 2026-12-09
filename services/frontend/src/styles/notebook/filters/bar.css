@@ -2,7 +2,7 @@
   container-type: inline-size;
 }
 
-.nb-filters > .filters {
+.nb-filters .filters {
   border: 0;
   border-bottom: 1px solid var(--line);
   border-radius: 0;

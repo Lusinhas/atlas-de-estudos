@@ -42,7 +42,7 @@ export function Options({ open, items, active, setActive, label, term }: Options
                   item.title
                 )}
               </strong>
-              <small>
+              <small className="meta">
                 {item.kind && <span>{item.kind}</span>}
                 {item.context.map((fact) => (
                   <span key={fact}>{fact}</span>
