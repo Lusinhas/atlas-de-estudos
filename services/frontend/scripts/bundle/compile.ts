@@ -1,6 +1,6 @@
 import { rm } from "node:fs/promises";
 import { basename } from "node:path";
-import { sheetsFor, styleSheets } from "~/application/routing/section";
+import { sheetFolder, sheetsFor, styleSheets } from "~/application/routing/section";
 
 const deferred = Bun.fileURLToPath(
   new URL("../../src/ui/text/deferred.ts", import.meta.url),
@@ -54,7 +54,7 @@ export async function stylesheets() {
 
   for (const sheet of styleSheets) {
     const { outputs } = await compile(
-      `src/styles/${sheet}/index.ts`,
+      `src/styles/${sheetFolder(sheet)}/index.ts`,
       "dist/styles",
       `${sheet}-[hash].[ext]`,
     );

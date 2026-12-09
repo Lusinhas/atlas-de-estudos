@@ -52,7 +52,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [index.ts](../../services/frontend/scripts/bundle/index.ts) — Expõe a compilação completa do site.
 - [build.ts](../../services/frontend/scripts/bundle/build.ts) — Compila as folhas por seção, o cliente, o Service Worker e o Worker de renderização, injeta os nomes versionados e define o cache imutável de `/modules/` e `/styles/`.
-- [compile.ts](../../services/frontend/scripts/bundle/compile.ts) — Chama `Bun.build` com formato ESM, minificação, nomes de módulos com hash e recursos externos, propaga os diagnósticos e gera uma folha com hash para cada pasta de estilos. Também aplica no build do cliente o plugin que redireciona a formatação de conteúdo para a implementação de carregamento adiado.
+- [compile.ts](../../services/frontend/scripts/bundle/compile.ts) — Chama `Bun.build` com formato ESM, minificação, nomes de módulos com hash e recursos externos, propaga os diagnósticos e gera uma folha com hash para cada folha de `section.ts`, compilada a partir da pasta que `sheetFolder` indica. Também aplica no build do cliente o plugin que redireciona a formatação de conteúdo para a implementação de carregamento adiado.
 - [graph.ts](../../services/frontend/scripts/bundle/graph.ts) — Percorre o grafo produzido pelo Bun para descobrir módulos a pré-carregar por seção e os necessários ao leitor offline.
 - [outputs.ts](../../services/frontend/scripts/bundle/outputs.ts) — Mantém o inventário dos módulos JavaScript gerados e remove arquivos antigos após a conclusão do build.
 

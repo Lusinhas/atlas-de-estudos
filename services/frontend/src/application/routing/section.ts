@@ -36,23 +36,31 @@ const sheets = [
   "search",
   "identity",
   "account",
-  "verification",
+  "factors",
   "editor",
   "documentation",
 ] as const;
-const shell: readonly string[] = ["ui", "search", "identity", "verification"];
+const shell: readonly string[] = ["ui", "search", "identity", "factors"];
 const sheetGroups: Record<string, readonly string[]> = {
   home: ["home"],
   study: ["study"],
   practice: ["practice"],
   notebook: ["notebook"],
   reader: ["study", "practice", "notebook"],
-  identity: ["identity", "account", "verification"],
-  editor: ["identity", "account", "verification", "editor"],
+  identity: ["identity", "account", "factors"],
+  editor: ["identity", "account", "factors", "editor"],
   documentation: ["documentation"],
 };
 
+const folders: Partial<Record<(typeof sheets)[number], string>> = {
+  account: "identity/account",
+};
+
 export const styleSheets = sheets;
+
+export function sheetFolder(sheet: (typeof sheets)[number]) {
+  return folders[sheet] ?? sheet;
+}
 
 export function sheetsFor(view: string | null | undefined) {
   const wanted = new Set([...shell, ...(sheetGroups[view ?? ""] ?? [])]);
