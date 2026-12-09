@@ -1,5 +1,6 @@
 use serde_json::json;
 
+use super::super::common::{get, list, option, options, sort};
 use super::super::types::{fields, object, page, reference};
 use crate::openapi::Contract;
 
@@ -37,6 +38,35 @@ pub(super) fn register(doc: &mut Contract) {
                 "exam": reference("Exam"),
                 "questions": page("Question", json!(null))
             }),
+        ),
+    );
+}
+
+pub(super) fn routes(doc: &mut Contract) {
+    let mut exams = options(&["institutions", "years", "kinds", "phases"]);
+    exams.extend([option("search"), sort()]);
+
+    doc.operation(
+        "get",
+        "/api/exams",
+        get(
+            "Provas",
+            "Encontrar provas e cadernos",
+            "ExamPage",
+            list(exams),
+            &["400"],
+        ),
+    );
+
+    doc.operation(
+        "get",
+        "/api/exams/{id}",
+        get(
+            "Provas",
+            "Ler prova e suas questões",
+            "ExamDetail",
+            list(vec![]),
+            &["400", "404"],
         ),
     );
 }

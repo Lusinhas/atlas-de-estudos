@@ -192,9 +192,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `bank/`
         - [mod.rs](../../services/backend/crates/interface/src/contracts/bank/mod.rs) — Agrega operações e modelos do banco de questões e de provas.
         - [components.rs](../../services/backend/crates/interface/src/contracts/bank/components.rs) — Descreve filtros, inclusive nome, ícone e categoria das áreas e dos assuntos, alternativas e partes da resolução.
-        - [exams.rs](../../services/backend/crates/interface/src/contracts/bank/exams.rs) — Especifica a listagem de provas com as facetas `ExamFacets` e a leitura de um caderno com suas questões.
+        - [exams.rs](../../services/backend/crates/interface/src/contracts/bank/exams.rs) — Especifica a listagem de provas com as facetas `ExamFacets`, a leitura de um caderno com suas questões e as rotas `/api/exams` e `/api/exams/{id}` com filtros e a ordem `sort`.
         - [questions.rs](../../services/backend/crates/interface/src/contracts/bank/questions.rs) — Define o cartão e o detalhe público de uma questão.
-        - [routes.rs](../../services/backend/crates/interface/src/contracts/bank/routes.rs) — Documenta os filtros, a paginação, a ordem `sort` das provas e a leitura de questões por ocorrência em caderno.
+        - [routes.rs](../../services/backend/crates/interface/src/contracts/bank/routes.rs) — Documenta os filtros e a paginação das questões, a localização dos vizinhos e a leitura de questões por ocorrência em caderno, e registra as rotas de provas.
       - `catalog/`
         - [mod.rs](../../services/backend/crates/interface/src/contracts/catalog/mod.rs) — Registra os modelos e operações de descoberta do acervo.
         - [models.rs](../../services/backend/crates/interface/src/contracts/catalog/models.rs) — Define saúde, instituições, assuntos com a categoria, anos e totais por área com nome e ícone.
@@ -207,14 +207,16 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [mod.rs](../../services/backend/crates/interface/src/contracts/common/document/mod.rs) — Expõe a montagem do documento e os esquemas de campos reutilizáveis.
           - [contract.rs](../../services/backend/crates/interface/src/contracts/common/document/contract.rs) — Constrói info, componentes, segurança por cookie e itens da especificação usando os modelos do Utoipa.
           - [fields.rs](../../services/backend/crates/interface/src/contracts/common/document/fields.rs) — Cria referências locais, arrays tipados e objetos com campos obrigatórios.
-          - [operation.rs](../../services/backend/crates/interface/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e respostas HTTP comuns à operação publicada, dispensa a sessão em saúde, seções e identidade do site e documenta `SECTION_HIDDEN` no 404 das leituras de seções ocultáveis.
+          - [operation.rs](../../services/backend/crates/interface/src/contracts/common/document/operation.rs) — Acrescenta parâmetros de caminho, segurança e as respostas comuns à operação publicada, dispensa a sessão em saúde, seções e identidade do site e gera o identificador e o método de cada operação.
+          - [responses.rs](../../services/backend/crates/interface/src/contracts/common/document/responses.rs) — Documenta as respostas 401, 405 e 500, o `SECTION_HIDDEN` no 404 das leituras de seções ocultáveis e o cabeçalho `X-Request-Id` de cada resposta.
         - `operations/`
           - [mod.rs](../../services/backend/crates/interface/src/contracts/common/operations/mod.rs) — Expõe os formatos compartilhados de requisição e parâmetros.
           - [parameters.rs](../../services/backend/crates/interface/src/contracts/common/operations/parameters.rs) — Define consulta, filtros, paginação e a ordem `sort` por ano das coleções.
           - [requests.rs](../../services/backend/crates/interface/src/contracts/common/operations/requests.rs) — Compõe as operações de leitura e envio de JSON e suas respostas.
       - `generator/`
         - [mod.rs](../../services/backend/crates/interface/src/contracts/generator/mod.rs) — Executa o Utoipa durante o build do Cargo e grava o JSON incorporado ao Worker.
-        - [verify.rs](../../services/backend/crates/interface/src/contracts/generator/verify.rs) — Confere as operações permitidas e exige que os esquemas sejam públicos e alcançáveis a partir das rotas.
+        - [schemas.rs](../../services/backend/crates/interface/src/contracts/generator/schemas.rs) — Exige que os esquemas sejam públicos e alcançáveis a partir das rotas.
+        - [verify.rs](../../services/backend/crates/interface/src/contracts/generator/verify.rs) — Confere que cada operação publicada pertence ao catálogo público e usa um método permitido.
       - `media/`
         - [mod.rs](../../services/backend/crates/interface/src/contracts/media/mod.rs) — Conecta a documentação da mídia e da própria referência OpenAPI ao documento público.
         - [routes.rs](../../services/backend/crates/interface/src/contracts/media/routes.rs) — Descreve a chave com barras, os intervalos, as requisições condicionais e a variante HEAD sem corpo.
@@ -226,10 +228,13 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [simulation.rs](../../services/backend/crates/interface/src/contracts/practice/simulation.rs) — Define itens sorteados, respostas com revisão e resultados de tentativa do simulado.
       - `reading/`
         - [mod.rs](../../services/backend/crates/interface/src/contracts/reading/mod.rs) — Reúne a especificação de cursos, aulas, suplementos e trilhas públicas.
+        - `courses/`
+          - [mod.rs](../../services/backend/crates/interface/src/contracts/reading/courses/mod.rs) — Registra os esquemas de cursos e etapas.
+          - [models.rs](../../services/backend/crates/interface/src/contracts/reading/courses/models.rs) — Define curso com ícone, categoria e minutos de leitura, etapa, etapa do curso com suas aulas e o detalhe do curso com complementos.
         - `publication/`
           - [mod.rs](../../services/backend/crates/interface/src/contracts/reading/publication/mod.rs) — Agrega as rotas e os esquemas de leitura e treinamento.
           - [documents.rs](../../services/backend/crates/interface/src/contracts/reading/publication/documents.rs) — Define os blocos de conteúdo e as referências de mídia.
-          - [models.rs](../../services/backend/crates/interface/src/contracts/reading/publication/models.rs) — Define aula, curso com ícone, categoria e minutos de leitura, etapa, facetas da biblioteca e vizinhos da leitura.
+          - [models.rs](../../services/backend/crates/interface/src/contracts/reading/publication/models.rs) — Define aula, conteúdo da aula, página com as facetas da biblioteca e o detalhe da leitura com suplemento, mídia, vizinhos e etapa.
           - [routes.rs](../../services/backend/crates/interface/src/contracts/reading/publication/routes.rs) — Documenta catálogos de aulas e estratégias, endereços de leitura, cursos, trilhas e treino surpresa.
           - [training.rs](../../services/backend/crates/interface/src/contracts/reading/publication/training.rs) — Descreve os totais, o ícone e a categoria de uma trilha, suas etapas e as referências a aulas, questões e redações.
         - `supplement/`
@@ -248,8 +253,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [facets.rs](../../services/backend/crates/interface/src/contracts/types/facets.rs) — Define os itens de faceta por instituição, ano, valor e tipo e os grupos `ExamFacets`, `EssayFacets` e `ModelFacets` das listagens.
         - [records.rs](../../services/backend/crates/interface/src/contracts/types/records.rs) — Reúne esquemas reutilizáveis de campos, paginação e referências opcionais.
       - `writing/`
-        - [mod.rs](../../services/backend/crates/interface/src/contracts/writing/mod.rs) — Liga rotas e modelos públicos do catálogo de redação.
-        - [models.rs](../../services/backend/crates/interface/src/contracts/writing/models.rs) — Define propostas, modelos, repertórios, textos de apoio, totais da biblioteca e as páginas de propostas e modelos com facetas.
+        - [mod.rs](../../services/backend/crates/interface/src/contracts/writing/mod.rs) — Liga rotas, modelos e biblioteca públicos do catálogo de redação.
+        - [library.rs](../../services/backend/crates/interface/src/contracts/writing/library.rs) — Define repertórios, a página de repertórios e os totais e itens recentes da biblioteca de redação.
+        - [models.rs](../../services/backend/crates/interface/src/contracts/writing/models.rs) — Define propostas, modelos, textos de apoio e as páginas de propostas e modelos com facetas.
         - [routes.rs](../../services/backend/crates/interface/src/contracts/writing/routes.rs) — Documenta filtros de redação, a ordem `sort` de propostas e modelos, a leitura de cada coleção e a consulta da biblioteca.
     - `handlers/`
       - [mod.rs](../../services/backend/crates/interface/src/handlers/mod.rs) — Expõe o middleware do envelope comum e a resposta de rota ausente.
@@ -279,10 +285,18 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
     - [lib.rs](../../services/backend/crates/infrastructure/src/lib.rs) — Expõe as consultas D1 e os serviços de lote, cache, cifra, monitoramento e réplica.
     - `queries/`
       - [mod.rs](../../services/backend/crates/infrastructure/src/queries/mod.rs) — Apresenta as abstrações D1 de consulta, comandos, filtros e projeção ao código de domínio.
-      - [commands.rs](../../services/backend/crates/infrastructure/src/queries/commands.rs) — Executa comandos e lotes parametrizados com guardas transacionais, usados em gravações e autenticação.
-      - [database.rs](../../services/backend/crates/infrastructure/src/queries/database.rs) — Executa leituras, lotes de leitura e paginação por meio do binding D1.
-      - [filters.rs](../../services/backend/crates/infrastructure/src/queries/filters.rs) — Acumula predicados e valores vinculados para montar filtros de buscas e listagens.
-      - [records.rs](../../services/backend/crates/infrastructure/src/queries/records.rs) — Decodifica projeções SQL, restaura valores JSON e omite colunas marcadas como internas.
+      - `connection/`
+        - [mod.rs](../../services/backend/crates/infrastructure/src/queries/connection/mod.rs) — Expõe os comandos `Db` e as leituras `Store` sobre a sessão D1 do pedido.
+        - [commands.rs](../../services/backend/crates/infrastructure/src/queries/connection/commands.rs) — Executa comandos e lotes parametrizados com guardas transacionais, usados em gravações e autenticação.
+        - [pages.rs](../../services/backend/crates/infrastructure/src/queries/connection/pages.rs) — Lista uma tabela por filtro e ordem e lê a contagem e a página no mesmo lote.
+        - [store.rs](../../services/backend/crates/infrastructure/src/queries/connection/store.rs) — Executa leituras e lotes de leitura por meio do binding D1 e confere o número de resultados de cada lote.
+      - `filter/`
+        - [mod.rs](../../services/backend/crates/infrastructure/src/queries/filter/mod.rs) — Expõe o filtro de buscas e listagens.
+        - [params.rs](../../services/backend/crates/infrastructure/src/queries/filter/params.rs) — Traduz listas de opções, busca por texto e termos de texto completo em predicados do filtro.
+        - [predicates.rs](../../services/backend/crates/infrastructure/src/queries/filter/predicates.rs) — Acumula predicados e valores vinculados e monta a condição e os parâmetros do filtro.
+      - `records/`
+        - [mod.rs](../../services/backend/crates/infrastructure/src/queries/records/mod.rs) — Expõe a decodificação das projeções SQL.
+        - [decode.rs](../../services/backend/crates/infrastructure/src/queries/records/decode.rs) — Decodifica projeções SQL, restaura valores JSON e omite colunas marcadas como internas.
     - `services/`
       - [mod.rs](../../services/backend/crates/infrastructure/src/services/mod.rs) — Registra os serviços de lote, cache, cifra, monitoramento e réplica.
       - `batch/`
@@ -528,8 +542,8 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [mod.rs](../../services/backend/crates/functionality/src/services/editor/mod.rs) — Agrupa os serviços editoriais de acervo, conteúdo, currículo, campos, importação, mídia e registros.
         - `archive/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/archive/mod.rs) — Reúne os serviços do acervo transferível: pacote, volumes, plano de exportação e descompactação.
-          - [package.rs](../../services/backend/crates/functionality/src/services/editor/archive/package.rs) — Monta o TAR.GZ com manifesto, registros e mídia e calcula o tamanho de cada entrada com cabeçalho e preenchimento. Os testes conferem a ida e volta dos bytes e o tamanho informado.
-          - [part.rs](../../services/backend/crates/functionality/src/services/editor/archive/part.rs) — Acumula registros e mídia em volumes limitados por quantidade e tamanho, descreve cada volume para download e recusa pacotes sem volumes acima dos limites. Os testes conferem os limites de cada volume.
+          - [package.rs](../../services/backend/crates/functionality/src/services/editor/archive/package.rs) — Monta o TAR.GZ com manifesto, registros e mídia, calcula o tamanho de cada entrada com cabeçalho e preenchimento e recusa pacotes sem volumes acima dos limites. Os testes conferem a soma dos tamanhos.
+          - [part.rs](../../services/backend/crates/functionality/src/services/editor/archive/part.rs) — Acumula registros e mídia em volumes limitados por quantidade e tamanho e descreve cada volume para download. Os testes conferem os limites de cada volume.
           - [plan.rs](../../services/backend/crates/functionality/src/services/editor/archive/plan.rs) — Seleciona as seções exportáveis na ordem do acervo e percorre cada tabela para dividi-la em volumes. Os testes conferem a seleção e a ordem das seções.
           - [unpack.rs](../../services/backend/crates/functionality/src/services/editor/archive/unpack.rs) — Descompacta pacotes sob limites de tamanho e entradas, valida caminhos e duplicatas e confere o manifesto e o volume. Os testes conferem os limites dos pacotes sem volumes.
         - `content/`
@@ -550,10 +564,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [values.rs](../../services/backend/crates/functionality/src/services/editor/fields/values.rs) — Monta as colunas validadas da gravação, exige os campos essenciais na criação, aplica os padrões de descrição, posição e nível e deriva o texto pesquisável. Os testes conferem campos obrigatórios, mensagens de recusa e documentos persistidos.
         - `intake/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/intake/mod.rs) — Expõe ao importador a restauração das seções, o registro de imagens e categorias e a normalização das linhas.
-          - [adoption.rs](../../services/backend/crates/functionality/src/services/editor/intake/adoption.rs) — Adota instituições e categorias já cadastradas pelo identificador, confere as imagens do acervo e cria as categorias provisórias que faltam.
+          - [adoption.rs](../../services/backend/crates/functionality/src/services/editor/intake/adoption.rs) — Prepara as gravações de cada linha, adota instituições e categorias já cadastradas pelo identificador, confere as imagens do acervo e cria as categorias provisórias que faltam.
           - [ledger.rs](../../services/backend/crates/functionality/src/services/editor/intake/ledger.rs) — Anota as imagens e categorias do pacote, valida os ícones e a pergunta rápida dos documentos de estudo com as regras da edição e aponta as áreas que ainda não têm categoria. Os testes conferem essas recusas e as categorias provisórias.
-          - [normalize.rs](../../services/backend/crates/functionality/src/services/editor/intake/normalize.rs) — Converte chaves importadas para o esquema persistido e aplica valores históricos compatíveis e IDs estáveis.
-          - [restoration.rs](../../services/backend/crates/functionality/src/services/editor/intake/restoration.rs) — Percorre as seções do volume, prepara as gravações de cada linha e confirma o lote com a auditoria e as categorias criadas.
+          - [normalize.rs](../../services/backend/crates/functionality/src/services/editor/intake/normalize.rs) — Converte chaves importadas para o esquema persistido, aplica valores históricos compatíveis e IDs estáveis e lê o horário da restauração.
+          - [restoration.rs](../../services/backend/crates/functionality/src/services/editor/intake/restoration.rs) — Abre a restauração, percorre as seções do volume e confirma o lote com a auditoria e as categorias criadas.
         - `media/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/media/mod.rs) — Expõe a validação de mídia, o pacote de objetos da exportação, a publicação de mídia importada e a coleta de envios abandonados.
           - [bundle.rs](../../services/backend/crates/functionality/src/services/editor/media/bundle.rs) — Lê as linhas de um volume dentro do limite de tamanho e reúne os objetos R2 correspondentes, conferindo o tamanho de cada um.
@@ -568,16 +582,17 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [transcription.rs](../../services/backend/crates/functionality/src/services/editor/records/transcription.rs) — Marca a transcrição de questões e redações como pendente quando o conteúdo muda e como verificada quando a equipe confirma sem alterações.
       - `library/`
         - [mod.rs](../../services/backend/crates/functionality/src/services/library/mod.rs) — Agrupa as regras do acervo: entrega de mídias, descoberta, saúde e seções do site.
-        - [delivery.rs](../../services/backend/crates/functionality/src/services/library/delivery.rs) — Serve o objeto R2 em fluxo com cabeçalhos de cache e segurança e responde a HEAD, validadores condicionais e intervalos.
+        - [delivery.rs](../../services/backend/crates/functionality/src/services/library/delivery.rs) — Serve o objeto R2 em fluxo com cabeçalhos de cache e segurança e responde a HEAD e aos validadores condicionais.
         - [discovery.rs](../../services/backend/crates/functionality/src/services/library/discovery.rs) — Carrega os destaques e as trilhas das seções visíveis, monta o plano do dia e rotula resultados com o nome da área.
         - [health.rs](../../services/backend/crates/functionality/src/services/library/health.rs) — Verifica a leitura do D1 e consulta metadados do R2. Marca a dependência indisponível para os logs opcionais.
         - [sections.rs](../../services/backend/crates/functionality/src/services/library/sections.rs) — Valida a alteração parcial de seções enviada pelo administrador e zera os totais das seções ocultas. Os testes conferem as chaves aceitas e os corpos recusados.
       - `notebook/`
         - [mod.rs](../../services/backend/crates/functionality/src/services/notebook/mod.rs) — Agrupa as regras do caderno em tempo real, dos registros e da sincronização.
         - `live/`
-          - [mod.rs](../../services/backend/crates/functionality/src/services/notebook/live/mod.rs) — Expõe os avisos à sala da conta e inclui a sala e as regras de mensagem do caderno em tempo real.
-          - [message.rs](../../services/backend/crates/functionality/src/services/notebook/live/message.rs) — Valida o identificador da aba, monta o aviso `changed` e decide envio, silêncio, resposta ao batimento ou encerramento de cada conexão. Os testes conferem o aviso, o silêncio na aba de origem, o batimento, a revogação e o formato do identificador.
-          - [room.rs](../../services/backend/crates/functionality/src/services/notebook/live/room.rs) — Implementa o Durable Object `NotebookRoom` com WebSockets hibernáveis, resposta automática ao batimento, repasse do cursor e alarme de vencimento da sessão.
+          - [mod.rs](../../services/backend/crates/functionality/src/services/notebook/live/mod.rs) — Expõe os avisos à sala da conta e inclui a sala, o controle das conexões e as regras de mensagem do caderno em tempo real.
+          - [control.rs](../../services/backend/crates/functionality/src/services/notebook/live/control.rs) — Admite conexões até o limite, repassa o cursor, fecha as conexões de uma sessão ou revogadas e agenda o alarme de vencimento.
+          - [message.rs](../../services/backend/crates/functionality/src/services/notebook/live/message.rs) — Valida o identificador da aba, monta o aviso `changed`, decide envio, silêncio, resposta ao batimento ou encerramento de cada conexão e monta o encerramento e a recusa `LIVE_LIMIT`. Os testes conferem o aviso, o silêncio na aba de origem, o batimento, a revogação e o formato do identificador.
+          - [room.rs](../../services/backend/crates/functionality/src/services/notebook/live/room.rs) — Implementa o Durable Object `NotebookRoom` com WebSockets hibernáveis, resposta automática ao batimento, encaminhamento dos pedidos internos e alarme de vencimento da sessão.
           - [signal.rs](../../services/backend/crates/functionality/src/services/notebook/live/signal.rs) — Localiza a sala da conta, valida o identificador da aba e avisa mudanças ou fecha conexões da sala em segundo plano.
         - `records/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/notebook/records/mod.rs) — Expõe a validação das mudanças, o relógio e a cifra dos registros do caderno.
@@ -604,6 +619,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - `account/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/account/mod.rs) — Expõe as consultas de credenciais e de sessão da conta editorial.
           - [credentials.rs](../../services/backend/crates/functionality/src/queries/accounts/account/credentials.rs) — Busca a conta editorial ativa pelo nome sem diferenciar maiúsculas e confere o hash da senha, com verificação simulada quando a conta não existe.
+          - [issue.rs](../../services/backend/crates/functionality/src/queries/accounts/account/issue.rs) — Prepara o lote que abre a sessão editorial: confere a conta e a política, troca a senha e revoga as sessões na rotação, grava a sessão, o último acesso e a auditoria do login.
           - [session.rs](../../services/backend/crates/functionality/src/queries/accounts/account/session.rs) — Lê a conta editorial da sessão para a troca de senha e prepara o encerramento da sessão editorial.
         - `enrollment/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/enrollment/mod.rs) — Agrupa a limpeza dos registros vencidos, o cadastro, a confirmação do e-mail e a emissão dos códigos de confirmação e recuperação.
@@ -634,19 +650,20 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [credentials.rs](../../services/backend/crates/functionality/src/queries/accounts/student/credentials.rs) — Busca o estudante pelo e-mail e confere o hash da senha e a disponibilidade da conta, com verificação simulada quando a conta não existe, e apaga a sessão na saída.
           - [password.rs](../../services/backend/crates/functionality/src/queries/accounts/student/password.rs) — Confere a senha atual na sessão ativa, prepara o lote que revalida a sessão, troca o hash, audita a troca pela equipe e revoga todas as sessões do estudante, e grava a nova sessão quando a troca vem da equipe.
           - [profile.rs](../../services/backend/crates/functionality/src/queries/accounts/student/profile.rs) — Troca o nome de usuário da sessão completa quando nenhuma outra conta o usa.
+          - [session.rs](../../services/backend/crates/functionality/src/queries/accounts/student/session.rs) — Prepara a guarda da conta e dos fatores, a troca da sessão anterior, a nova sessão do estudante e a promoção da sessão pendente depois do segundo fator.
       - `catalog/`
-        - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/mod.rs) — Agrupa as consultas D1 do catálogo: provas, facetas, treinos e simulados, questões, aulas e redação.
+        - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/mod.rs) — Agrupa as consultas D1 do catálogo: provas, facetas, treinos e simulados, questões, aulas, totais do acervo e redação.
         - `exams/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/exams/mod.rs) — Expõe o detalhe, o filtro e a ordem da lista de provas, o cadastro de instituições e o filtro por banca.
           - [detail.rs](../../services/backend/crates/functionality/src/queries/catalog/exams/detail.rs) — Lê a prova do inventário e a página de questões visíveis do caderno, com número, código e página da variante, em um lote.
           - [listing.rs](../../services/backend/crates/functionality/src/queries/catalog/exams/listing.rs) — Monta o filtro de provas por ano, tipo, fase e banca, sem suplementos ocultos, e a ordem por ano conforme `sort`.
           - [search.rs](../../services/backend/crates/functionality/src/queries/catalog/exams/search.rs) — Lê o cadastro de instituições usado na busca e vincula o filtro de bancas ao inventário de edições.
         - `facets/`
-          - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/facets/mod.rs) — Expõe as facetas de provas, aulas, questões e coleções de redação.
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/facets/mod.rs) — Expõe as facetas de provas, aulas e questões e reexporta as de redação.
+          - [columns.rs](../../services/backend/crates/functionality/src/queries/catalog/facets/columns.rs) — Monta as colunas JSON das facetas de questões: áreas, dificuldades, bancas, tipos, fases, assuntos com categoria e anos.
           - [exams.rs](../../services/backend/crates/functionality/src/queries/catalog/facets/exams.rs) — Conta as provas listadas por banca, ano, fase e tipo para montar os filtros de provas. Os testes conferem as contagens sem suplementos ocultos e a ordem pedida.
           - [lessons.rs](../../services/backend/crates/functionality/src/queries/catalog/facets/lessons.rs) — Conta aulas publicadas por categoria, formato e curso no escopo de aulas ou de estratégias, com nome e ícone da categoria, ícone de cada curso e a soma dos minutos de leitura. Os testes conferem os minutos de cada escopo e do curso.
           - [questions.rs](../../services/backend/crates/functionality/src/queries/catalog/facets/questions.rs) — Agrupa as questões verificadas antes de consultar bancas, assuntos e fases para montar os filtros do banco, com nome e ícone das categorias nas áreas e nos assuntos. Os testes conferem que facetas e listas ordenadas percorrem índices.
-          - [writing.rs](../../services/backend/crates/functionality/src/queries/catalog/facets/writing.rs) — Conta as propostas verificadas por instituição e ano e os modelos por banca escrita, instituição e ano. Os testes conferem as contagens e a ordem `sort=oldest`.
         - `practice/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/practice/mod.rs) — Agrupa as consultas das aferições e dos simulados.
           - [assessments.rs](../../services/backend/crates/functionality/src/queries/catalog/practice/assessments.rs) — Lê a aferição do documento de estudo da aula e confirma a chave de gabarito de cada questão vinculada.
@@ -663,9 +680,14 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [courses.rs](../../services/backend/crates/functionality/src/queries/catalog/study/courses.rs) — Consulta em um lote o curso com capa, ícone e categoria, as etapas da trilha homônima e as aulas dos módulos, dos vínculos editoriais e da ordem de estudo, com as etapas de cada aula.
           - [lessons.rs](../../services/backend/crates/functionality/src/queries/catalog/study/lessons.rs) — Localiza a aula por ID ou endereço, opcionalmente no curso indicado e no escopo de aulas ou de estratégias, com o conteúdo e o documento de estudo.
           - [tracks.rs](../../services/backend/crates/functionality/src/queries/catalog/study/tracks.rs) — Lê as trilhas, as etapas e as atividades com aula, questão ou proposta visíveis e sorteia aulas cuja aferição tem os três itens com gabarito para o treino surpresa.
+        - `summary/`
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/summary/mod.rs) — Expõe os totais do acervo e o panorama do catálogo.
+          - [overview.rs](../../services/backend/crates/functionality/src/queries/catalog/summary/overview.rs) — Lê em um lote as instituições com provas, anos e questões, os assuntos com categoria, os anos, as áreas e os totais, além da lista de instituições.
+          - [totals.rs](../../services/backend/crates/functionality/src/queries/catalog/summary/totals.rs) — Consulta os totais do acervo, as questões verificadas por ano e por área, com áreas ordenadas pela posição e pelo nome da categoria.
         - `writing/`
-          - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/writing/mod.rs) — Agrupa as consultas das coleções e das obras da oficina de redação.
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/writing/mod.rs) — Agrupa as consultas das coleções, das facetas e das obras da oficina de redação.
           - [collection.rs](../../services/backend/crates/functionality/src/queries/catalog/writing/collection.rs) — Filtra e pagina cada coleção de redação por ano, instituição, banca e texto, com propostas restritas às verificadas.
+          - [facets.rs](../../services/backend/crates/functionality/src/queries/catalog/writing/facets.rs) — Conta as propostas verificadas por instituição e ano e os modelos por banca escrita, instituição e ano. Os testes conferem as contagens e a ordem `sort=oldest`.
           - [works.rs](../../services/backend/crates/functionality/src/queries/catalog/writing/works.rs) — Lê o repertório, o modelo ou a proposta por ID ou endereço e reúne em um lote os totais e os itens recentes da oficina.
       - `editor/`
         - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/mod.rs) — Agrupa as consultas editoriais de acervo, conteúdo, mídia, registros e vínculos.
@@ -701,11 +723,11 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `fixture/`
         - [mod.rs](../../services/backend/crates/functionality/src/queries/fixture/mod.rs) — Reúne, só nos testes, o banco SQLite com as migrações e os auxiliares de leitura de projeções.
         - [listing.rs](../../services/backend/crates/functionality/src/queries/fixture/listing.rs) — Lê linhas de SQLite no formato das projeções, resume cada faceta como valor e contagem e cadastra instituições de exemplo para os testes.
+        - [reader.rs](../../services/backend/crates/functionality/src/queries/fixture/reader.rs) — Lê linhas de SQLite como objetos JSON e devolve o erro da consulta, para os testes que reproduzem transações.
         - [schema.rs](../../services/backend/crates/functionality/src/queries/fixture/schema.rs) — Abre um banco SQLite em memória com chaves estrangeiras e aplica as migrações em ordem para os testes de consultas.
       - `library/`
         - [mod.rs](../../services/backend/crates/functionality/src/queries/library/mod.rs) — Agrupa as consultas do acervo: mídias, resumo do catálogo, seções do site e prateleiras.
         - [assets.rs](../../services/backend/crates/functionality/src/queries/library/assets.rs) — Localiza o objeto de uma mídia e agrupa as mídias citadas por um ou vários documentos numa projeção pública sem caminhos físicos ou de importação.
-        - [catalog.rs](../../services/backend/crates/functionality/src/queries/library/catalog.rs) — Consulta os totais do acervo e agrupa as questões verificadas por banca, ano, área ou assunto, com áreas ordenadas pela posição e pelo nome da categoria, além da lista de instituições.
         - [sections.rs](../../services/backend/crates/functionality/src/queries/library/sections.rs) — Lê `site_sections` com memória curta, descarta a memória após uma mudança e prepara a gravação de uma seção com a guarda de estado. Os testes conferem a migração e as restrições da tabela.
         - [shelves.rs](../../services/backend/crates/functionality/src/queries/library/shelves.rs) — Monta as prateleiras de destaques do painel e de resultados da busca, desligando as das seções ocultas para quem pede.
       - `notebook/`
@@ -717,7 +739,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - `records/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/notebook/records/mod.rs) — Expõe o armazenamento dos registros do caderno e a limpeza das exclusões antigas.
           - [cleanup.rs](../../services/backend/crates/functionality/src/queries/notebook/records/cleanup.rs) — Define as instruções que apagam o caderno com exclusões, acertam o cursor e leem a marca de limpeza, e remove as exclusões com mais de 90 dias. Os testes conferem exclusões após o último cursor, o vencimento das exclusões e a recusa de cursores anteriores à limpeza.
-          - [harness.rs](../../services/backend/crates/functionality/src/queries/notebook/records/harness.rs) — Prepara, só nos testes, um banco SQLite com duas contas e reproduz a gravação de lotes com cota e a leitura de linhas em JSON.
+          - [harness.rs](../../services/backend/crates/functionality/src/queries/notebook/records/harness.rs) — Prepara, só nos testes, um banco SQLite com duas contas, reproduz a gravação de lotes com cota e lê o uso e a marca de exclusão de cada conta.
           - [statements.rs](../../services/backend/crates/functionality/src/queries/notebook/records/statements.rs) — Define as instruções SQL que gravam o lote com controle de versão e posição, conferem a cota, avançam o cursor e leem mudanças e registros gravados. Os testes conferem versões, conflitos, isolamento entre contas e reversão do lote acima da cota.
           - [store.rs](../../services/backend/crates/functionality/src/queries/notebook/records/store.rs) — Grava o lote e confere a cota no mesmo lote D1, lê as mudanças pelo cursor com a marca de limpeza e apaga o caderno com exclusões. Traduz o estouro da cota em `NOTEBOOK_FULL`.
 
@@ -745,16 +767,19 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `editor/`
         - [mod.rs](../../services/backend/crates/functionality/src/models/editor/mod.rs) — Agrupa os modelos editoriais do acervo transferível e dos registros.
         - `archive/`
-          - [mod.rs](../../services/backend/crates/functionality/src/models/editor/archive/mod.rs) — Expõe o manifesto do pacote e o catálogo de tabelas transferíveis.
+          - [mod.rs](../../services/backend/crates/functionality/src/models/editor/archive/mod.rs) — Expõe o manifesto do pacote, a descrição de uma tabela transferível e a lista das tabelas.
           - [manifest.rs](../../services/backend/crates/functionality/src/models/editor/archive/manifest.rs) — Define o manifesto, a versão, os arquivos de conteúdo e a identificação do volume no pacote.
-          - [table.rs](../../services/backend/crates/functionality/src/models/editor/archive/table.rs) — Enumera nominalmente tabelas, chaves e colunas aceitas nos arquivos de transferência, com as categorias depois da mídia e antes dos assuntos e os ícones de disciplinas.
+          - [registry.rs](../../services/backend/crates/functionality/src/models/editor/archive/registry.rs) — Enumera nominalmente tabelas, chaves e colunas aceitas nos arquivos de transferência, com as categorias depois da mídia e antes dos assuntos e os ícones de disciplinas.
+          - [table.rs](../../services/backend/crates/functionality/src/models/editor/archive/table.rs) — Descreve a tabela transferível, sua seção e dependência e a localiza pelo nome ou pela seção. Os testes conferem que o catálogo só contém material público.
         - `records/`
-          - [mod.rs](../../services/backend/crates/functionality/src/models/editor/records/mod.rs) — Expõe a descrição das seções editoriais e o modelo de alteração usado pelas regras de gravação.
+          - [mod.rs](../../services/backend/crates/functionality/src/models/editor/records/mod.rs) — Expõe a descrição das seções editoriais, sua consulta pelo nome e o modelo de alteração usado pelas regras de gravação.
           - [change.rs](../../services/backend/crates/functionality/src/models/editor/records/change.rs) — Descreve uma gravação editorial e lê o valor final de cada coluna combinando a gravação com o registro anterior, indicando o que muda. Os testes conferem a leitura das colunas omitidas na edição e na criação.
+          - [lookup.rs](../../services/backend/crates/functionality/src/models/editor/records/lookup.rs) — Localiza uma seção editorial pelo nome e lista os nomes aceitos.
           - [section.rs](../../services/backend/crates/functionality/src/models/editor/records/section.rs) — Define recursos editoriais aceitos, inclusive categorias, disciplinas e etapas, campos de escrita obrigatórios e coluna pesquisável de cada seção.
       - `library/`
-        - [mod.rs](../../services/backend/crates/functionality/src/models/library/mod.rs) — Expõe as seções do site, a associação de rotas às seções donas, a visibilidade e os validadores condicionais das mídias.
+        - [mod.rs](../../services/backend/crates/functionality/src/models/library/mod.rs) — Expõe as seções do site, a associação de rotas às seções donas, a visibilidade, os validadores condicionais e os intervalos das mídias.
         - [conditions.rs](../../services/backend/crates/functionality/src/models/library/conditions.rs) — Interpreta validadores de cache e decide quando uma requisição deve devolver o objeto ou uma resposta condicional.
+        - [range.rs](../../services/backend/crates/functionality/src/models/library/range.rs) — Aplica o intervalo pedido à resposta e à leitura do R2 e responde 416 quando ele não cabe no objeto.
         - [section.rs](../../services/backend/crates/functionality/src/models/library/section.rs) — Fixa as seis chaves e sua ordem, associa cada recurso público às seções donas e reconhece busca, catálogo e painel como resumos. Os testes conferem a documentação de `SECTION_HIDDEN` e a cobertura das rotas.
         - [visibility.rs](../../services/backend/crates/functionality/src/models/library/visibility.rs) — Converte as linhas de `site_sections` em visibilidade, decide quais leituras ficam abertas, abre todas as seções para a equipe e monta as respostas pública e administrativa. Os testes conferem a ordem, as seções compartilhadas e a abertura para a equipe.
       - `notebook/`

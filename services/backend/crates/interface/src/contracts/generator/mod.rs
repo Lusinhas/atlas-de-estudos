@@ -2,6 +2,7 @@ use std::{env, fs, path::PathBuf};
 
 #[path = "../mod.rs"]
 mod openapi;
+mod schemas;
 mod verify;
 
 fn main() {
@@ -10,7 +11,7 @@ fn main() {
     let document = openapi::document().to_json().expect("serialize OpenAPI");
     let spec = serde_json::from_str(&document).expect("read compiled OpenAPI");
     verify::operations(&spec);
-    verify::schemas(&spec);
+    schemas::reachable(&spec);
 
     fs::write(output.join("openapi.json"), document).expect("write OpenAPI");
 }

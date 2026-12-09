@@ -1,6 +1,7 @@
 use serde_json::json;
+use worker::{Response, WebSocket};
 
-use crate::models::notebook::{Answer, Delivery, Notice, PING, Peer};
+use crate::models::notebook::{Answer, Delivery, ENDED, Notice, PING, Peer};
 use atlas_interface::models::{Failure, Result};
 
 pub(crate) fn client(raw: Option<&str>) -> Result<Option<String>> {
@@ -54,6 +55,23 @@ pub(crate) fn answer(peer: Option<&Peer>, text: Option<&str>, now: u64) -> Answe
 
 pub(crate) fn revoked(peer: Option<&Peer>, keep: Option<&str>) -> bool {
     peer.is_none_or(|peer| keep != Some(peer.session.as_str()))
+}
+
+pub(crate) fn end(ws: &WebSocket) -> worker::Result<()> {
+    let _ = ws.close(Some(ENDED), Some("session"));
+
+    Ok(())
+}
+
+pub(crate) fn busy() -> worker::Result<Response> {
+    let body = json!({
+        "error": {
+            "code": "LIVE_LIMIT",
+            "message": "Feche outras abas para receber atualizações em tempo real."
+        }
+    });
+
+    Ok(Response::from_json(&body)?.with_status(429))
 }
 
 #[cfg(all(test, not(target_arch = "wasm32")))]

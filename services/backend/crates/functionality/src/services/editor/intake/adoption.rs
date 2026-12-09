@@ -1,12 +1,38 @@
 use serde_json::{Value, json};
 use std::collections::{BTreeMap, BTreeSet};
 
-use super::Restoration;
+use super::{Restoration, normalize};
 use crate::models::editor::archive::Table;
-use crate::queries::editor::archive::restore::{AREAS, IMAGES, provision};
-use atlas_interface::models::Result;
+use crate::queries::editor::archive::children::children;
+use crate::queries::editor::archive::restore::{AREAS, IMAGES, provision, upsert};
+use crate::services::editor::media::stage;
+use atlas_interface::models::{Failure, Result};
 
 impl Restoration<'_> {
+    pub(super) async fn row(&mut self, t: Table, source: &Value) -> Result<()> {
+        let mut row = normalize(t, source, &self.now)?;
+
+        self.adopt(t, source, &mut row).await?;
+        self.ledger.observe(t, &row)?;
+
+        if t.name == "assets" {
+            let bytes =
+                self.take(source["path"].as_str().ok_or_else(Failure::input)?)?;
+            let staged = stage(self.env, self.db, t, &row, bytes).await?;
+
+            self.writes.extend(staged);
+        } else {
+            self.writes.extend(upsert(self.db, t, &row, None)?);
+        }
+
+        if t.name == "questions" {
+            let children = children(self.db, &row, source, &self.now)?;
+            self.writes.extend(children);
+        }
+
+        Ok(())
+    }
+
     pub(super) async fn adopt(
         &self,
         t: Table,

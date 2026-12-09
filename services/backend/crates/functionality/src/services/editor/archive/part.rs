@@ -1,10 +1,7 @@
-use serde::de::IgnoredAny;
 use serde_json::json;
-use std::collections::BTreeMap;
 
 use super::package::member_size;
 use crate::models::editor::archive::{Manifest, Table};
-use atlas_interface::models::{Failure, Result};
 
 pub(crate) const ROWS: usize = 64;
 pub(crate) const BYTES: usize = 8 * 1024 * 1024;
@@ -77,41 +74,6 @@ impl Part {
             "count": count
         })
     }
-}
-
-pub(crate) fn bounded(
-    manifest: &Manifest,
-    files: &BTreeMap<String, Vec<u8>>,
-) -> Result<()> {
-    let bytes: usize = files.values().map(Vec::len).sum();
-
-    if bytes > BYTES {
-        return Err(oversized());
-    }
-
-    for path in manifest.files.values() {
-        let rows: Vec<IgnoredAny> = files
-            .get(path)
-            .map(|raw| serde_json::from_slice(raw))
-            .transpose()
-            .map_err(|_| Failure::input())?
-            .unwrap_or_default();
-
-        if rows.len() > ROWS {
-            return Err(oversized());
-        }
-    }
-
-    Ok(())
-}
-
-fn oversized() -> Failure {
-    Failure(
-        413,
-        "PACKAGE_TOO_LARGE",
-        "Pacotes sem volumes aceitam até 64 registros por seção e 8 MiB. \
-        Exporte o acervo de novo para receber os volumes.",
-    )
 }
 
 #[cfg(test)]

@@ -1,10 +1,7 @@
-mod commands;
-mod database;
-mod filters;
+mod connection;
+mod filter;
 mod records;
 
-pub use database::Store;
-pub use filters::Filter;
+pub use connection::{Db, Store};
+pub use filter::Filter;
 pub use records::{decode, field, object, text};
-
-pub use commands::Db;
