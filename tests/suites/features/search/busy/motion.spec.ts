@@ -21,14 +21,14 @@ test("da primeira letra à primeira consulta, o painel cresce sem tranco e diz q
     await expect(menu.getByRole("status")).toHaveText("Sugestões para começar");
     await settle(menu);
 
-    const frames = record(menu);
+    const stop = await record(menu);
     const request = searched(page, "es");
     await search.press("s");
     await request;
     await expect(menu.getByRole("status")).toHaveText("Buscando…");
     await settle(menu);
 
-    const sampled = await frames;
+    const sampled = await stop();
     const first = sampled.findIndex((frame) => frame.footer);
     const settled = sampled.at(-1)?.height ?? 0;
     expect(first).toBeGreaterThanOrEqual(0);
@@ -71,27 +71,35 @@ function settle(menu: Locator) {
   );
 }
 
-function record(menu: Locator) {
-  return menu.evaluate(
-    (element) =>
-      new Promise<Frame[]>((done) => {
-        const frames: Frame[] = [];
-        const started = performance.now();
-        const sample = () => {
-          frames.push({
-            height: element.getBoundingClientRect().height,
-            footer: !!element.querySelector(".all-results"),
-            label: element.querySelector("[role=status]")?.textContent ?? "",
-          });
+async function record(menu: Locator) {
+  const recorder = await menu.evaluateHandle(async (element) => {
+    const frames: Frame[] = [];
+    let recording = true;
+    const sample = () => {
+      frames.push({
+        height: element.getBoundingClientRect().height,
+        footer: !!element.querySelector(".all-results"),
+        label: element.querySelector("[role=status]")?.textContent ?? "",
+      });
+    };
+    const loop = () => {
+      if (recording) {
+        sample();
+        requestAnimationFrame(loop);
+      }
+    };
 
-          if (performance.now() - started < 700) {
-            requestAnimationFrame(sample);
-          } else {
-            done(frames);
-          }
-        };
+    await new Promise((started) => requestAnimationFrame(started));
+    loop();
 
-        requestAnimationFrame(sample);
-      }),
-  );
+    return {
+      stop: () => {
+        recording = false;
+        sample();
+        return frames;
+      },
+    };
+  });
+
+  return () => recorder.evaluate(({ stop }) => stop());
 }

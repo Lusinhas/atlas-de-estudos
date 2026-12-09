@@ -1,9 +1,14 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes/routes";
 
 interface Swap {
   types: string[];
   main: string;
+}
+
+interface Swaps {
+  atlasSwaps: Swap[];
+  atlasSwapped?: Promise<void>;
 }
 
 test("o tamanho do texto troca com uma transição cruzada fora do menu", async ({
@@ -17,6 +22,7 @@ test("o tamanho do texto troca com uma transição cruzada fora do menu", async 
 
   await page.getByRole("button", { name: "Tamanho do texto" }).click();
   const sizes = page.getByRole("group", { name: "Tamanho do texto" });
+  await settle(page.locator(".st-size-menu"));
   await sizes.getByRole("button", { name: "Texto amplo" }).click();
 
   await expect.poll(() => swaps(page)).toHaveLength(1);
@@ -28,6 +34,7 @@ test("o tamanho do texto troca com uma transição cruzada fora do menu", async 
     "true",
   );
   await expect(prose).not.toHaveCSS("font-size", before);
+  await swapped(page);
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await sizes.getByRole("button", { name: "Texto compacto" }).click();
@@ -48,6 +55,7 @@ function recordSwaps(page: Page) {
     Object.assign(window, { atlasSwaps: records });
     document.startViewTransition = ((options: StartViewTransitionOptions) => {
       const transition = start(options);
+      Object.assign(window, { atlasSwapped: transition.finished });
       void transition.ready.then(() => {
         const main = document.querySelector("main") as HTMLElement;
         const types = [...(options.types ?? [])];
@@ -61,5 +69,15 @@ function recordSwaps(page: Page) {
 }
 
 function swaps(page: Page) {
-  return page.evaluate(() => (window as unknown as { atlasSwaps: Swap[] }).atlasSwaps);
+  return page.evaluate(() => (window as unknown as Swaps).atlasSwaps);
+}
+
+function swapped(page: Page) {
+  return page.evaluate(() => (window as unknown as Swaps).atlasSwapped);
+}
+
+function settle(menu: Locator) {
+  return menu.evaluate((element) =>
+    Promise.allSettled(element.getAnimations().map((motion) => motion.finished)),
+  );
 }

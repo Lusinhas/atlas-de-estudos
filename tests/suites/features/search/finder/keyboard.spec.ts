@@ -19,8 +19,9 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
   ).toHaveAttribute("aria-selected", "true");
 
   const narrow = (page.viewportSize()?.width ?? 0) < 1024;
+  const field = page.locator("#busca-global input[name=busca]");
   await search.press("Escape");
-  await expect(search).toHaveAttribute("aria-expanded", "false");
+  await expect(field).toHaveAttribute("aria-expanded", "false");
   if (narrow) {
     await expect(search).toBeHidden();
     await finder(page);
@@ -41,9 +42,7 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
   if (narrow) {
     await page.keyboard.press("Escape");
     await expect(search).toBeHidden();
-    await expect(page.locator("#busca-global input[name=busca]")).toHaveValue(
-      "sem correspondência",
-    );
+    await expect(field).toHaveValue("sem correspondência");
   }
 });
 
