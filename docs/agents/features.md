@@ -231,6 +231,7 @@ Verificação direcionada. Cubra a separação entre contas, a entrada do visita
 - [Entrada do visitante](../../tests/suites/features/notebook/account/guest.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Início à espera do caderno e aula juntada ao treino](../../tests/suites/features/notebook/resume/home.spec.ts)
+- [Primeira visita ao Início medida quadro a quadro](../../tests/suites/features/notebook/resume/first.spec.ts)
 - [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/removal/dialog.spec.ts)
 - [Menu de configurações, sincronização e linhas com link](../../tests/suites/features/notebook/layout/menu.spec.ts)
 - [Exclusão do caderno](../../services/frontend/tests/sync/local/erase.test.ts)

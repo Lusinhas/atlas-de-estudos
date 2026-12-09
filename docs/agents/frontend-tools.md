@@ -251,7 +251,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/practice/simulation/](../../services/frontend/tests/practice/simulation/)
 
-- [simulation.test.ts](../../services/frontend/tests/practice/simulation/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo e a recuperação da sessão por caderno na mesma aba.
+- [simulation.test.ts](../../services/frontend/tests/practice/simulation/simulation.test.ts) — Verifica a soma do tempo de visitas a uma questão, o encerramento por prazo, a mensagem do intervalo real para quantidades fora do limite e a recuperação da sessão por caderno na mesma aba.
 
 #### [tests/practice/tasks/](../../services/frontend/tests/practice/tasks/)
 
