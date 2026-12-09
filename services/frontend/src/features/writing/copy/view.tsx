@@ -1,60 +1,78 @@
-import { type RefObject, useEffect, useRef, useState } from "react";
-import { type DraftCopy, draftCopy, followRecords } from "~/features/sync/local";
+import { type ReactNode, type RefObject, useEffect, useRef } from "react";
+import type { DraftCopy } from "~/features/sync/local";
 import { Fold, Icon } from "~/ui/elements";
-import { reducedMotion } from "~/ui/motion";
-import { signedIn } from "~/ui/session";
+import { reducedMotion, useAnimatedSize } from "~/ui/motion";
+import { type Slot, useCopySlot } from "./track";
 import { copyDate, inPlace } from "./words";
 
 interface CopyProps {
   id: string;
   requested: string | null;
   path: string;
+  notice: ReactNode;
+  warned: boolean;
   restore: (text: string) => void;
   close: () => void;
 }
 
-export function CopyView({ id, requested, path, restore, close }: CopyProps) {
-  const loaded = useRequestedCopy(id, requested);
-  const [held, hold] = useState(loaded);
-  const open = !!requested && (loaded ?? held) !== undefined;
-  const view = useRef<HTMLElement>(null);
-  const shown = open ? held?.id : undefined;
+export function CopyView({ id, requested, warned, notice, ...actions }: CopyProps) {
+  const { shown, content, held, swaps } = useCopySlot(id, requested, warned);
+  const region = useAnimatedSize<HTMLDivElement>(swaps || undefined);
 
-  if (requested && loaded !== undefined && loaded !== held) {
-    hold(loaded);
-  }
-
-  useEffect(() => {
-    if (shown) {
-      const behavior = reducedMotion() ? "auto" : "smooth";
-      view.current?.scrollIntoView({ block: "nearest", behavior });
-    }
-  }, [shown]);
+  useArrival(region, shown, held?.id);
 
   return (
-    <Fold open={open}>
-      {held === null && (
-        <p className="notice warning wr-copy-missing" role="status">
-          A cópia pedida não está mais no seu caderno.
-        </p>
-      )}
-      {held && (
-        <CopyBox copy={held} view={view} path={path} restore={restore} close={close} />
-      )}
-    </Fold>
+    <div ref={region}>
+      <Fold open={!!shown}>
+        {content === "notice" && notice}
+        {content === "copy" && held === null && (
+          <p className="notice warning wr-copy-missing" role="status" tabIndex={-1}>
+            A cópia pedida não está mais no seu caderno.
+          </p>
+        )}
+        {content === "copy" && held && <CopyBox copy={held} {...actions} />}
+      </Fold>
+    </div>
   );
 }
 
-interface BoxProps extends Omit<CopyProps, "id" | "requested"> {
-  copy: DraftCopy;
-  view: RefObject<HTMLElement | null>;
+function useArrival(
+  region: RefObject<HTMLDivElement | null>,
+  shown: Slot | undefined,
+  copyId?: string,
+) {
+  const previous = useRef(shown);
+
+  useEffect(() => {
+    const from = previous.current;
+    const box = region.current?.querySelector<HTMLElement>("[tabindex='-1']");
+    const behavior = reducedMotion() ? "auto" : "smooth";
+
+    previous.current = shown;
+
+    if (shown !== "copy" || !box) {
+      return;
+    }
+
+    if (copyId) {
+      box.scrollIntoView({ block: "nearest", behavior });
+    }
+
+    if (from === "notice") {
+      box.focus({ preventScroll: true });
+    }
+  }, [region, shown, copyId]);
 }
 
-function CopyBox({ copy, view, path, restore, close }: BoxProps) {
+type BoxProps = Pick<CopyProps, "path" | "restore" | "close"> & { copy: DraftCopy };
+
+function CopyBox({ copy, path, restore, close }: BoxProps) {
   return (
-    <section ref={view} className="wr-copy" aria-labelledby="copia-titulo">
+    <section className="wr-copy" aria-labelledby="copia-titulo">
       <header className="wr-copy-head">
-        <h3 id="copia-titulo">Cópia de rascunho</h3>
+        <h3 id="copia-titulo" tabIndex={-1}>
+          Cópia de rascunho
+        </h3>
         <p className="meta">
           <span>Salva em {copyDate(copy.at)}</span>
         </p>
@@ -79,23 +97,4 @@ function CopyBox({ copy, view, path, restore, close }: BoxProps) {
       </div>
     </section>
   );
-}
-
-function useRequestedCopy(id: string, requested: string | null) {
-  const [copy, setCopy] = useState<DraftCopy | null>();
-
-  useEffect(() => {
-    setCopy(undefined);
-
-    if (!requested || !signedIn()) {
-      return;
-    }
-
-    return followRecords(
-      () => draftCopy(id, requested, location.pathname).catch(() => null),
-      setCopy,
-    );
-  }, [id, requested]);
-
-  return copy;
 }

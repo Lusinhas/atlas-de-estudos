@@ -1,6 +1,11 @@
 import { useEffect, useState } from "react";
 import { useSyncStatus } from "~/features/sync/status";
-import { ConflictNotice, CopyView, useNewCopy } from "~/features/writing/copy";
+import {
+  ConflictNotice,
+  CopyView,
+  noticeShown,
+  useNewCopy,
+} from "~/features/writing/copy";
 import { Icon, Toast } from "~/ui/elements";
 import { SignIn } from "~/ui/practice";
 import { useDraft } from "./saving";
@@ -68,15 +73,10 @@ export function Draft({ id, title, path, copy: requested, showCopy }: DraftProps
         id={id}
         requested={requested}
         path={path}
+        notice={<ConflictNotice copy={copy} path={path} open={open} />}
+        warned={noticeShown(copy, opened, !!draft.conflict)}
         restore={restore}
         close={() => showCopy(null)}
-      />
-      <ConflictNotice
-        copy={copy}
-        opened={opened}
-        path={path}
-        conflict={!!draft.conflict}
-        open={open}
       />
       <label className="wr-draft-field">
         <span className="visually-hidden">Texto da redação</span>

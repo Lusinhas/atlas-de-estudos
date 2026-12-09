@@ -43,18 +43,32 @@
   margin: var(--space-3) var(--pad-box);
 }
 
-.wr-conflict .notice {
+.wr-copy,
+.wr-copy-missing,
+.wr-conflict {
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+@starting-style {
+  .wr-copy,
+  .wr-copy-missing,
+  .wr-conflict {
+    opacity: 0;
+  }
+}
+
+.notice.wr-conflict {
   flex-wrap: wrap;
   scroll-margin-block: calc(var(--sticky-top) + 4rem) var(--space-4);
   align-items: center;
   margin: var(--space-3) var(--pad-box);
 }
 
-.wr-conflict .notice > span {
+.wr-conflict > span {
   flex: 1 1 16rem;
 }
 
-.wr-conflict .notice > .button {
+.wr-conflict > .button {
   flex: none;
   white-space: nowrap;
 }

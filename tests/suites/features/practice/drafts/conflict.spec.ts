@@ -1,12 +1,10 @@
 import { expect, type Locator, type Page } from "@playwright/test";
-import { seed } from "~/features/notebook/account/site";
 import { address } from "~/features/practice/context/address";
+import { offline } from "~/features/practice/copy/frames";
 import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 import { secondDevice } from "~/platform/notebook";
 import { activity, drafts, essay, show, write } from "./editor";
-
-const offline = "Texto do aparelho B escrito sem conexão.";
 
 test.use({ reducedMotion: "reduce" });
 test.describe.configure({ timeout: 90_000 });
@@ -74,6 +72,9 @@ test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", asy
     await drafting(other.page);
     const copy = other.page.getByRole("region", { name: "Cópia de rascunho" });
     await expect(copy).toContainText(offline);
+    await expect(
+      copy.getByRole("heading", { name: "Cópia de rascunho" }),
+    ).toBeFocused();
     await expect(notice).toHaveCount(0);
     await expect(other.page.getByRole("link", { name: "Abrir a cópia" })).toHaveCount(
       0,
@@ -117,85 +118,6 @@ test("o aparelho que perde o conflito avisa e abre a cópia para restaurar", asy
     await other.context.close();
   }
 });
-
-test("a cópia abre e fecha desenrolando a altura no painel do rascunho", async ({
-  page,
-  site,
-}) => {
-  await page.emulateMedia({ reducedMotion: "no-preference" });
-  await enrol(page, site);
-  await page.goto(address(site, activity));
-  await write(page, "Primeira versão");
-  await page.getByRole("button", { name: "Salvar rascunho" }).click();
-  await expect
-    .poll(() => drafts(page, site.origin), { timeout: 15_000 })
-    .toEqual(["Primeira versão"]);
-
-  const copyId = await seedCopy(page);
-  await page.addInitScript(watchField);
-  await page.goto(`${address(site, activity)}?copia=${copyId}`);
-  const copy = page.getByRole("region", { name: "Cópia de rascunho" });
-  await expect(copy).toContainText(offline);
-  expectGlide(await fieldFrames(page));
-
-  await page.evaluate(watchField);
-  await copy.getByRole("link", { name: "Fechar cópia" }).click();
-  await expect(copy).toHaveCount(0);
-  expectGlide(await fieldFrames(page));
-});
-
-async function seedCopy(page: Page) {
-  const essayId = activity.split("/").at(-1);
-  const copyId = `${essayId}-copia-0f0e0d0c-0b0a-4908-8706-050403020100`;
-
-  await seed(page, [
-    {
-      collection: "essay",
-      recordId: copyId,
-      value: { text: offline, title: "Rascunho (outro aparelho)" },
-    },
-  ]);
-
-  return copyId;
-}
-
-function watchField() {
-  const seen: number[] = [];
-  const start = performance.now();
-  const tick = () => {
-    const panel = document.querySelector(".wr-draft");
-    const field = document.querySelector<HTMLElement>("#rascunho");
-
-    if (panel && field?.offsetHeight) {
-      const offset =
-        field.getBoundingClientRect().top - panel.getBoundingClientRect().top;
-      seen.push(Math.round(offset));
-    }
-
-    if (performance.now() - start < 1500) {
-      requestAnimationFrame(tick);
-    }
-  };
-
-  Object.assign(window, { seen });
-  requestAnimationFrame(tick);
-}
-
-async function fieldFrames(page: Page) {
-  await page.waitForTimeout(1600);
-
-  return page.evaluate(() => (window as unknown as { seen: number[] }).seen);
-}
-
-function expectGlide(seen: number[]) {
-  const moving = seen.filter((value, index) => value !== seen[index - 1]);
-  const steps = seen.slice(1).map((value, index) => Math.abs(value - seen[index]));
-  const travel = Math.abs((seen.at(-1) ?? 0) - seen[0]);
-
-  expect(travel, seen.join(" ")).toBeGreaterThan(100);
-  expect(Math.max(...steps), seen.join(" ")).toBeLessThan(travel * 0.75);
-  expect(moving.length, seen.join(" ")).toBeGreaterThanOrEqual(5);
-}
 
 async function drafting(page: Page) {
   const toggle = page.getByRole("group", { name: "Mostrar" });
