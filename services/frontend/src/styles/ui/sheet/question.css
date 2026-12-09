@@ -37,23 +37,14 @@
 }
 
 .question-sheet-number {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-2);
-  color: var(--text-faint);
-  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
-}
-
-.question-sheet-number > span:first-child {
   color: var(--text-soft);
-  font-size: var(--size-small);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
 
 .question-sheet-number > b {
   color: var(--text);
-  font: var(--weight-strong) var(--size-title) / 1 var(--font-ui);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.01em;
+  font-weight: var(--weight-strong);
 }
 
 .question-sheet-context {

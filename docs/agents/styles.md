@@ -300,7 +300,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [practice/question/](../../services/frontend/src/styles/practice/question/)
 
 - [index.ts](../../services/frontend/src/styles/practice/question/index.ts) — Agrupa a dificuldade, a folha da questão, os blocos da coluna lateral e as alternativas.
-- [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com “Questão” em caixa normal e o número em destaque, a prova por banca e ano e os demais dados na linha `.meta`, separados por pontos médios.
+- [identity.css](../../services/frontend/src/styles/practice/question/identity.css) — Desenha o cabeçalho de caderno de prova da questão, com o rótulo compartilhado `.question-sheet-number`, a prova por banca e ano e os demais dados na linha `.meta`, separados por pontos médios.
 - [reader.css](../../services/frontend/src/styles/practice/question/reader.css) — Desenha a folha da questão como uma única caixa com recuo `--pad-box`, com o enunciado no mesmo recuo do cabeçalho, filetes entre cabeçalho, apoio, enunciado, alternativas e rodapé, e alinha a resposta discursiva.
 - [sidebar.css](../../services/frontend/src/styles/practice/question/sidebar.css) — Dimensiona as anotações e os avisos da coluna lateral e desenha as anotações dobradas no lugar no celular, com o cabeçalho `.sheet-head` como controle.
 
@@ -526,7 +526,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/sheet/index.ts) — Carrega a caixa de conteúdo, os dados rotulados e as caixas de alternativa depois das superfícies.
 - [sheet.css](../../services/frontend/src/styles/ui/sheet/sheet.css) — Desenha a caixa `.sheet` e o cabeçalho canônico das caixas, comum a `.sheet-head` e `.board-head`: faixa rebaixada de pelo menos 48 px, sem barra colorida, com o título na fonte de interface a 15/600, que quebra a linha em vez de ser cortado, e a nota `.meta` à direita; rótulo `.sheet-label`, corpo, rodapé, divisor interno e as variantes de leitura e discreta.
 - [facts.css](../../services/frontend/src/styles/ui/sheet/facts.css) — Organiza os dados em `.facts` e `.fact`, com o rótulo em `--text-soft` de peso normal acima do valor em negrito e algarismos tabulares, a referência de prova `.reference`.
-- [question.css](../../services/frontend/src/styles/ui/sheet/question.css) — Desenha a folha `.question-sheet` das verificações e do treino, com o cabeçalho rebaixado **Questão 01 de 03**, o título legível com nota discreta, o contexto e o enunciado no recuo padrão das caixas.
+- [question.css](../../services/frontend/src/styles/ui/sheet/question.css) — Desenha a folha `.question-sheet` das verificações e do treino, com o cabeçalho rebaixado **Questão 1 de 3**, rótulo e número no mesmo tamanho, “Questão” em tom suave e o número em seminegrito com algarismos tabulares, o título legível com nota discreta, o contexto e o enunciado no recuo padrão das caixas.
 
 ### [ui/surfaces/](../../services/frontend/src/styles/ui/surfaces/)
 

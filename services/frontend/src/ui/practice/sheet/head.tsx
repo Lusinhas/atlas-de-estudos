@@ -1,5 +1,3 @@
-import { padded } from "~/ui/question";
-
 type Value = string | number | null | undefined | false;
 
 interface HeadProps {
@@ -14,9 +12,9 @@ export function SheetHead({ number, total, identity, facts }: HeadProps) {
 
   return (
     <header className="pr-sheet-head">
-      <p className="pr-sheet-number">
-        <span>Questão</span> <b>{padded(number)}</b>
-        {total !== undefined && <span> de {padded(total)}</span>}
+      <p className="question-sheet-number">
+        <span>Questão</span> <b>{number}</b>
+        {total !== undefined && <span> de {total}</span>}
       </p>
       <p className="meta pr-sheet-source">
         <strong>{identity}</strong>

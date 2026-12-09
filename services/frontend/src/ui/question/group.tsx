@@ -8,7 +8,6 @@ import {
   type Item,
   markingOf,
   options,
-  padded,
   type Result,
 } from "./model";
 import { Option, OptionSet } from "./option";
@@ -118,8 +117,8 @@ function Place({ number, total, result }: Props) {
         {result ? ", " : ""}
       </span>
       <span className="question-sheet-number" aria-hidden="true">
-        <span>Questão</span> <b>{padded(number)}</b>
-        {total ? <span> de {padded(total)}</span> : null}
+        <span>Questão</span> <b>{number}</b>
+        {total ? <span> de {total}</span> : null}
       </span>
     </>
   );
