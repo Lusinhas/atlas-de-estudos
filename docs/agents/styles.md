@@ -416,7 +416,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/reader/index.ts) — Carrega a moldura do leitor, o cabeçalho da página, as ferramentas de leitura e o menu de tamanho do texto.
 - [frame.css](../../services/frontend/src/styles/study/reader/frame.css) — Organiza o leitor em contêiner, a grade com o painel da etapa à esquerda e a trilha à direita, que vira uma coluna única abaixo de 46rem, o espaço de cabeçalho entre o título e o corpo e o cabeçalho das caixas fora do painel, com ícones monocromáticos.
-- [head.css](../../services/frontend/src/styles/study/reader/head.css) — Dispõe o cabeçalho da página da aula com a etiqueta neutra da unidade, o título, o subtítulo e a linha de dados, com o ritmo de cabeçalho das demais páginas. O título ocupa a coluna, sem limite de medida, e equilibra as linhas quando quebra.
+- [head.css](../../services/frontend/src/styles/study/reader/head.css) — Dispõe o cabeçalho da página da aula com a etiqueta neutra da unidade, o título, o subtítulo e a linha de etiquetas `.masthead-meta`, com o ritmo de cabeçalho das demais páginas. O título ocupa a coluna, sem limite de medida, e equilibra as linhas quando quebra.
 - [tools.css](../../services/frontend/src/styles/study/reader/tools.css) — Agrupa os botões de ícone das ferramentas de leitura no cabeçalho do painel e mostra a dica de cada um ao passar o ponteiro ou ao receber o foco.
 - [sizes.css](../../services/frontend/src/styles/study/reader/sizes.css) — Ancora o menu **Tamanho do texto** ao botão **Aa**, com a marca da escolha no início da linha, a amostra de cada tamanho no fim e a escolha atual em cinza suave.
 

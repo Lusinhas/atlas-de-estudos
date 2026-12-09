@@ -1,5 +1,5 @@
 import type { Reading } from "~/features/lesson/publication";
-import { Icon } from "~/ui/elements";
+import { Icon, PageMeta } from "~/ui/elements";
 
 interface Props {
   data: Reading;
@@ -21,13 +21,7 @@ export function ReaderHeader({ data, questions }: Props) {
       )}
       <h1>{lesson.title}</h1>
       {lesson.subtitle && <p className="st-subtitle">{lesson.subtitle}</p>}
-      {items.length > 0 && (
-        <p className="meta st-heading-meta">
-          {items.map((fact) => (
-            <span key={fact}>{fact}</span>
-          ))}
-        </p>
-      )}
+      <PageMeta items={items} />
     </header>
   );
 }
