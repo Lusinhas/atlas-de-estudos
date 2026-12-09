@@ -38,6 +38,12 @@
 
 .search-menu [role="listbox"] {
   padding: 0 var(--space-1) var(--space-1);
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+.search-menu[aria-busy="true"] [role="listbox"] {
+  opacity: 0.55;
+  transition-delay: var(--duration-quick);
 }
 
 .search-menu [role="option"],

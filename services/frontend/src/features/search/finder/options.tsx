@@ -9,15 +9,17 @@ interface Options {
   active: number;
   setActive: (i: number) => void;
   label: string;
+  busy: boolean;
   term: string;
 }
 
-export function Options({ open, items, active, setActive, label, term }: Options) {
+export function Options(props: Options) {
+  const { open, items, active, setActive, label, busy, term } = props;
   const shown = items.map(({ href }) => href).join(" ");
   const menu = useAnimatedSize<HTMLDivElement>(open ? `${shown}|${label}` : undefined);
 
   return (
-    <div className="search-menu" inert={!open} ref={menu}>
+    <div className="search-menu" inert={!open} aria-busy={busy || undefined} ref={menu}>
       <p role="status">{label}</p>
       <div role="listbox" id="search-list" aria-label="Sugestões de busca">
         {items.map((item, i) => (

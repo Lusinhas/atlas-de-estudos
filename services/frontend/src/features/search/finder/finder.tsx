@@ -12,7 +12,7 @@ export function Finder({ initial }: { initial: string }) {
   const [active, setActive] = useState(-1);
   const input = useRef<HTMLInputElement>(null);
   const cleared = useRef(false);
-  const { items, label } = useMatches(term, open === true);
+  const { items, label, busy } = useMatches(term, open === true);
   useSearchShortcut(input);
 
   useEffect(() => {
@@ -117,6 +117,7 @@ export function Finder({ initial }: { initial: string }) {
         open={open === true}
         items={open === undefined ? [] : items}
         label={label}
+        busy={busy}
         active={active}
         setActive={setActive}
         term={term}
