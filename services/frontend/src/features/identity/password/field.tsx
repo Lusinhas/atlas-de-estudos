@@ -1,9 +1,8 @@
-import { useId, useRef, useState } from "react";
+import { useId, useState } from "react";
 import { Icon } from "~/ui/elements";
 
 import { minimum, Requirement } from "./requirement";
 import { useRule } from "./rule";
-import { useRuleRoom } from "./sheet";
 
 interface SecretProps {
   label: string;
@@ -13,18 +12,15 @@ interface SecretProps {
 
 export function Secret({ label, name = "password", creating = false }: SecretProps) {
   const [visible, reveal] = useState(false);
-  const field = useRef<HTMLInputElement>(null);
   const rule = useRule();
   const id = useId();
   const hint = `${id}-length`;
-  useRuleRoom(field, creating);
 
   return (
     <div className="field">
       <label htmlFor={id}>{label}</label>
       <div className="secret-input">
         <input
-          ref={field}
           id={id}
           name={name}
           type={visible ? "text" : "password"}

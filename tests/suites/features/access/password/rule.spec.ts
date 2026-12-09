@@ -8,13 +8,21 @@ test.use({ trace: "off", video: "off", screenshot: "off" });
 test("a regra da nova senha aparece ao digitar e se recolhe ao apagar", async ({
   page,
   site,
-}) => {
+}, { project }) => {
   const dialog = await enrollment(page, site);
   const password = dialog.getByLabel("Senha", { exact: true });
   const hint = dialog.locator(".secret-rule");
   const live = dialog.locator(".secret-input ~ [aria-live='polite']");
+  const rest = async () => {
+    if (project.name === "celular") {
+      await expect(hint).toBeVisible();
+      await expect(hint).toHaveAttribute("data-state", "empty");
+    } else {
+      await expect(hint).toBeHidden();
+    }
+  };
 
-  await expect(hint).toBeHidden();
+  await rest();
   await expect(password).toHaveAccessibleDescription(rule);
   await expect(live).toHaveText("");
 
@@ -28,7 +36,7 @@ test("a regra da nova senha aparece ao digitar e se recolhe ao apagar", async ({
   await expect(live).toHaveText("Comprimento adequado.");
 
   await password.fill("");
-  await expect(hint).toBeHidden();
+  await rest();
   await expect(password).toHaveAccessibleDescription(rule);
 });
 

@@ -29,7 +29,7 @@ test("no celular, a folha do cadastro fica parada quando a regra aparece", async
   await expect(dialog.locator(".action-error")).toBeInViewport({ ratio: 1 });
 });
 
-test("num celular de 320 por 640, a folha do cadastro guarda espaço para a regra", async ({
+test("num celular de 320 por 640, a folha do cadastro já mostra a regra sob a senha", async ({
   page,
   site,
 }, { project }) => {
@@ -40,10 +40,14 @@ test("num celular de 320 por 640, a folha do cadastro guarda espaço para a regr
   const password = dialog.getByLabel("Senha", { exact: true });
   const create = dialog.getByRole("button", { name: "Criar conta" });
 
+  const rule = dialog.locator(".secret-rule");
+  await expect(rule).toBeVisible();
+  expect((await top(create)) - (await bottom(rule))).toBeLessThanOrEqual(32);
+
   await password.tap();
   const before = await place(dialog, password);
   await password.pressSequentially("a");
-  await expect(dialog.locator(".secret-rule")).toBeVisible();
+  await expect(rule).toBeVisible();
 
   expect(await place(dialog, password)).toEqual(before);
   const box = await create.boundingBox();
@@ -103,6 +107,12 @@ async function place(dialog: Locator, field: Locator) {
 
 async function top(element: Locator) {
   return Math.round((await element.boundingBox())?.y ?? 0);
+}
+
+async function bottom(element: Locator) {
+  const box = await element.boundingBox();
+
+  return Math.round((box?.y ?? 0) + (box?.height ?? 0));
 }
 
 async function motion(reveal: Locator) {
