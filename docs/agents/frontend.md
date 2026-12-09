@@ -1127,11 +1127,11 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/search/finder/](../../services/frontend/src/features/search/finder/)**
 
-- [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Vincula as sugestões ao termo consultado e descarta respostas antigas.
+- [control.ts](../../services/frontend/src/features/search/finder/control.ts) — Vincula as sugestões ao termo consultado e descarta respostas antigas. Enquanto a próxima consulta chega, mantém as sugestões anteriores marcadas como ocupadas e só mostra “Buscando…” quando não há sugestões anteriores.
 - [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões. Escape fecha primeiro a lista; na folha do celular, a segunda vez, ou a primeira com o campo vazio, fecha a folha sem apagar o termo, e limpar o campo com Escape no computador não reabre a lista.
 - [index.ts](../../services/frontend/src/features/search/finder/index.ts) — Expõe o componente de busca rápida `Finder`.
 - [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo pelos atalhos de teclado e pelos botões marcados com `data-search-focus`, abrindo antes a folha da busca no celular, calcula o próximo item da lista ao usar as setas e encontra a folha da busca aberta.
-- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis, com o ícone num ladrilho neutro, a opção ativa invertida por inteiro e o tipo, quando existe, e o contexto separados por pontos na linha `.meta`, e o link para todos os resultados. O painel anima a altura quando as sugestões mudam, e cada sugestão entra com esmaecimento.
+- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis, com o ícone num ladrilho neutro, a opção ativa invertida por inteiro e o tipo, quando existe, e o contexto separados por pontos na linha `.meta`, e o link para todos os resultados. O painel anima a altura quando as sugestões mudam, e cada sugestão entra com esmaecimento. Durante a busca, o painel fica com `aria-busy` e a lista esmaece.
 
 **[features/search/query/](../../services/frontend/src/features/search/query/)**
 
@@ -1160,12 +1160,25 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [confirm.tsx](../../services/frontend/src/features/simulations/delivery/confirm.tsx) — Pede confirmação antes de entregar numa janela modal com o total respondido e as questões em branco, com o foco inicial em **Continuar respondendo** e saída animada.
 - [index.ts](../../services/frontend/src/features/simulations/delivery/index.ts) — Expõe a barra do modo de prova e a confirmação de entrega.
 
+**[features/simulations/fields/](../../services/frontend/src/features/simulations/fields/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/fields/index.ts) — Expõe os campos de preparação do simulado.
+- [filters.tsx](../../services/frontend/src/features/simulations/fields/filters.tsx) — Preenche banca e disciplina lado a lado.
+- [quantity.tsx](../../services/frontend/src/features/simulations/fields/quantity.tsx) — Mantém o campo numérico controlado com redução, aumento, atalhos alcançáveis num controle segmentado e a dica descrita pelo campo, que dá lugar à mensagem do limite quando um número digitado passa dele e vira o limite, ou ao erro vermelho do campo, com `aria-invalid`, quando o plano é recusado; a área da mensagem anima a altura quando muda de linhas. No toque, os botões de reduzir e aumentar têm 44 px de largura.
+- [settings.tsx](../../services/frontend/src/features/simulations/fields/settings.tsx) — Monta o número de questões, limitado ao que o acervo oferece e com “N questões disponíveis”, a duração com seus atalhos e o interruptor de tempo livre.
+
 **[features/simulations/outcome/](../../services/frontend/src/features/simulations/outcome/)**
 
 - [index.ts](../../services/frontend/src/features/simulations/outcome/index.ts) — Expõe a apresentação do resultado do simulado.
 - [correction.tsx](../../services/frontend/src/features/simulations/outcome/correction.tsx) — Lista a correção por questão com cabeçalho `.sheet-head`, bolhas da resposta e do gabarito, o círculo de caneta nas erradas e o visto nas certas, o filtro **Só as erradas**, o estado vazio quando não há erradas, o link para a resolução de cada questão e o motivo do erro para o estudante conectado.
 - [labels.ts](../../services/frontend/src/features/simulations/outcome/labels.ts) — Define os nomes no singular e no plural e o ícone de cada desfecho e traduz o estado de uma questão corrigida.
 - [result.tsx](../../services/frontend/src/features/simulations/outcome/result.tsx) — Apresenta o resultado com a taxa de acerto, o tempo total rotulado e os quatro desfechos, a correção por questão e **Próximo passo** com **Abrir caderno de erros** e **Iniciar outro simulado**; aos visitantes, convida a entrar para guardar o progresso.
+
+**[features/simulations/plan/](../../services/frontend/src/features/simulations/plan/)**
+
+- [index.ts](../../services/frontend/src/features/simulations/plan/index.ts) — Expõe o estado do plano do simulado, seus limites e a consulta do sorteio.
+- [limits.ts](../../services/frontend/src/features/simulations/plan/limits.ts) — Calcula quantas questões o acervo oferece para a banca e a disciplina escolhidas, ajusta um número a esse limite e escreve a dica, a mensagem de cada limite e a linha de tamanho de **Como funciona**.
+- [state.ts](../../services/frontend/src/features/simulations/plan/state.ts) — Mantém o plano do simulado e as falhas de cada campo, que somem quando o campo muda, limita o número padrão ao que o acervo oferece e monta a consulta do sorteio com os filtros.
 
 **[features/simulations/reading/](../../services/frontend/src/features/simulations/reading/)**
 
@@ -1194,10 +1207,8 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/simulations/setup/](../../services/frontend/src/features/simulations/setup/)**
 
 - [index.ts](../../services/frontend/src/features/simulations/setup/index.ts) — Expõe o formulário de preparação do simulado.
-- [filters.tsx](../../services/frontend/src/features/simulations/setup/filters.tsx) — Preenche banca e disciplina lado a lado e calcula quantas questões o acervo oferece para a combinação escolhida.
-- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Apresenta os ajustes como linhas de um painel, sem os balões de validação do navegador, valida o plano, mostra a falha no próprio campo e leva o foco a ele, sem aviso flutuante, sorteia as questões com os filtros e inicia a sessão ou explica por que não foi possível.
-- [plan.tsx](../../services/frontend/src/features/simulations/setup/plan.tsx) — Mantém o plano do simulado e as falhas de cada campo, que somem quando o campo muda, limita o número padrão e o máximo do campo ao que o acervo oferece, mostra “N questões disponíveis”, os atalhos de duração e o interruptor de tempo livre, escreve a mensagem de cada limite e coloca as regras na coluna lateral, com o limite real de questões em **Como funciona**.
-- [quantity.tsx](../../services/frontend/src/features/simulations/setup/quantity.tsx) — Mantém o campo numérico controlado com redução, aumento, atalhos alcançáveis num controle segmentado e a dica descrita pelo campo, que dá lugar à mensagem do limite quando um número digitado passa dele e vira o limite, ou ao erro vermelho do campo, com `aria-invalid`, quando o plano é recusado; a área da mensagem anima a altura quando muda de linhas. No toque, os botões de reduzir e aumentar têm 44 px de largura.
+- [form.tsx](../../services/frontend/src/features/simulations/setup/form.tsx) — Apresenta os ajustes como linhas de um painel, sem os balões de validação do navegador, valida o plano, mostra a falha no próprio campo e leva o foco a ele, sem aviso flutuante, rolando antes até o grupo do campo para que o rótulo fique na tela também no celular, sorteia as questões com os filtros e inicia a sessão ou explica por que não foi possível.
+- [guide.tsx](../../services/frontend/src/features/simulations/setup/guide.tsx) — Coloca as regras do simulado na coluna lateral, com o limite real de questões em **Como funciona**.
 
 </details>
 
@@ -1363,10 +1374,10 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/writing/copy/](../../services/frontend/src/features/writing/copy/)**
 
-- [index.ts](../../services/frontend/src/features/writing/copy/index.ts) — Expõe o aviso de conflito, a leitura das cópias do rascunho e o formato da data e do endereço da cópia.
-- [notice.tsx](../../services/frontend/src/features/writing/copy/notice.tsx) — Mostra no rascunho o aviso de conflito: antes de salvar, que o texto mudou em outro aparelho; quando uma cópia nova aparece, que o texto que não ficou na página foi guardado como cópia no caderno, com a data e o botão **Abrir a cópia**, que abre a cópia na própria página. O aviso desdobra ao entrar com `Fold`, o da cópia rola a página até ele e se recolhe quando essa cópia é aberta, voltando só para uma cópia mais nova.
-- [track.ts](../../services/frontend/src/features/writing/copy/track.ts) — Acompanha as cópias do rascunho no caderno da conta e devolve a primeira cópia criada depois da abertura da página, inclusive a que chega na troca com a conta.
-- [view.tsx](../../services/frontend/src/features/writing/copy/view.tsx) — Abre a cópia pedida acima do campo, só para leitura, com **Cópia de rascunho**, a data, o texto, **Restaurar este texto** e **Fechar cópia**, que a fecha sem recarregar; a caixa desdobra a altura com `Fold` quando a cópia chega e se recolhe ao fechar, rola até ela quando chega, ou avisa quando a cópia não existe mais.
+- [index.ts](../../services/frontend/src/features/writing/copy/index.ts) — Expõe a vaga da cópia e do aviso de conflito, a leitura das cópias do rascunho e o formato da data e do endereço da cópia.
+- [notice.tsx](../../services/frontend/src/features/writing/copy/notice.tsx) — Escreve o aviso de conflito: antes de salvar, que o texto mudou em outro aparelho; quando uma cópia nova aparece, que o texto que não ficou na página foi guardado como cópia no caderno, com a data e o botão **Abrir a cópia**, que abre a cópia na própria página. O aviso da cópia rola a página até ele, some quando essa cópia é aberta e volta só para uma cópia mais nova.
+- [track.ts](../../services/frontend/src/features/writing/copy/track.ts) — Acompanha as cópias do rascunho no caderno da conta, devolve a primeira cópia criada depois da abertura da página, inclusive a que chega na troca com a conta, lê a cópia pedida em `?copia=` e decide o que a vaga mostra: o aviso fica até a cópia pedida chegar, para nunca deixar a vaga vazia no meio da troca.
+- [view.tsx](../../services/frontend/src/features/writing/copy/view.tsx) — Mostra numa só vaga acima do campo o aviso de conflito ou a cópia pedida, só para leitura, com **Cópia de rascunho**, a data, o texto, **Restaurar este texto** e **Fechar cópia**, que a fecha sem recarregar. A vaga desdobra com `Fold` ao aparecer e se recolhe ao esvaziar; na troca do aviso pela cópia, só a altura da vaga anima, num movimento único. Ao chegar, rola até a cópia e, quando ela veio do aviso, leva o foco ao título **Cópia de rascunho**; também avisa quando a cópia não existe mais.
 - [words.ts](../../services/frontend/src/features/writing/copy/words.ts) — Escreve a data da cópia como “09/12/2026 às 00:27”, monta o endereço do rascunho com `?copia=` e troca o clique simples nesses links por uma ação na própria página, deixando os cliques com teclas modificadoras para o navegador.
 
 **[features/writing/draft/](../../services/frontend/src/features/writing/draft/)**

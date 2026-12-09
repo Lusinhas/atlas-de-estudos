@@ -351,7 +351,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/practice/writing/index.ts) — Reúne a página da oficina, as abas das coleções e a mesa de escrita, carregadas depois da entrada de prática.
 - [desk.css](../../services/frontend/src/styles/practice/writing/desk.css) — Divide a mesa de escrita em duas colunas iguais no computador e, no celular, mostra o seletor **Proposta | Rascunho** fixo e só a vista escolhida.
 - [page.css](../../services/frontend/src/styles/practice/writing/page.css) — Define a cor e a leitura dos textos da oficina.
-- [copy.css](../../services/frontend/src/styles/practice/writing/copy.css) — Desenha a cópia de rascunho aberta acima do campo numa caixa rebaixada, com o título, a data, o texto rolável em tom suave e as ações **Restaurar este texto** e **Fechar cópia**, o aviso de cópia ausente e o aviso de conflito, ambos dentro da dobra compartilhada.
+- [copy.css](../../services/frontend/src/styles/practice/writing/copy.css) — Desenha a cópia de rascunho aberta acima do campo numa caixa rebaixada, com o título, a data, o texto rolável em tom suave e as ações **Restaurar este texto** e **Fechar cópia**, o aviso de cópia ausente e o aviso de conflito, que dividem a mesma vaga dentro da dobra compartilhada e entram com esmaecimento ao trocar de lugar.
 - [tabs.css](../../services/frontend/src/styles/practice/writing/tabs.css) — Ajusta a faixa `.tabs` da oficina com `--tab-radius`, divide a largura no celular e, até 480 px, esconde ícone e contagem e deixa o rótulo quebrar para nunca cortar.
 
 ## [search/](../../services/frontend/src/styles/search/)
@@ -360,7 +360,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [page.css](../../services/frontend/src/styles/search/page.css) — Separa a barra de filtros dos resultados e apresenta a situação da consulta como texto simples, sem marcador de cor.
 - [results.css](../../services/frontend/src/styles/search/results.css) — Desenha as linhas de resultado com o ícone num ladrilho neutro, o título em até duas linhas, o contexto em letra pequena sobre a linha `.meta` compartilhada, que separa as partes por pontos, com o tipo no mesmo tom discreto, e a seta que avança sob o ponteiro, além do link para todas as questões, separado por um fio, e esconde a seta no celular.
 - [groups.css](../../services/frontend/src/styles/search/groups.css) — Espaça as caixas de resultados e atalhos, recorta os cantos de cada caixa e mantém numa linha a contagem do cabeçalho.
-- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões numa janela flutuante revelada de cima para baixo, destaca a opção ativa com as cores de seleção, mostra o ícone num ladrilho neutro, separa o tipo e o contexto pelos pontos da linha `.meta` e dá acesso a todos os resultados.
+- [suggestions.css](../../services/frontend/src/styles/search/suggestions.css) — Abre as sugestões numa janela flutuante revelada de cima para baixo, destaca a opção ativa com as cores de seleção, mostra o ícone num ladrilho neutro, separa o tipo e o contexto pelos pontos da linha `.meta`, esmaece a lista enquanto a próxima consulta chega e dá acesso a todos os resultados.
 
 ## [exercises/](../../services/frontend/src/styles/exercises/)
 
