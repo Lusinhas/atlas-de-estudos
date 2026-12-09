@@ -47,9 +47,26 @@ class SteadySheet {
 
   private lock = () => {
     if (this.media.matches && !this.dialog.style.height) {
-      this.dialog.style.height = `${this.dialog.offsetHeight}px`;
+      const room = parseFloat(getComputedStyle(this.dialog).maxHeight) || innerHeight;
+      const height = Math.min(this.dialog.offsetHeight + this.pending(), room);
+
+      this.dialog.style.height = `${Math.ceil(height)}px`;
     }
   };
+
+  private pending() {
+    const reveal = this.input.closest(".field")?.querySelector(".secret-reveal");
+    const rule = reveal?.querySelector(".secret-rule");
+
+    if (!rule || reveal?.hasAttribute("data-shown")) {
+      return 0;
+    }
+
+    const { marginTop, marginBottom } = getComputedStyle(rule);
+    const margins = parseFloat(marginTop) + parseFloat(marginBottom);
+
+    return rule.getBoundingClientRect().height + margins;
+  }
 
   private release = () => {
     this.dialog.style.removeProperty("height");
