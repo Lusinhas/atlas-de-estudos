@@ -22,7 +22,7 @@ pub(super) fn register(doc: &mut Contract) {
 
     doc.schema("Stage", object(&["id", "slug", "title"], stage.clone()));
     let mut course_stage = stage.clone();
-    course_stage["lessons"] = array("Lesson");
+    course_stage["lessons"] = array("CourseLesson");
     course_stage["trackSlug"] = json!({"type": "string"});
 
     doc.schema(
@@ -31,13 +31,22 @@ pub(super) fn register(doc: &mut Contract) {
     );
 
     doc.schema(
+        "Module",
+        object(
+            &["id", "slug", "title"],
+            fields(&["id", "slug", "title"], &[], &[]),
+        ),
+    );
+
+    doc.schema(
         "CourseDetail",
         object(
-            &["course", "stages", "complements"],
+            &["course", "modules", "stages", "complements"],
             json!({
                 "course": reference("Course"),
+                "modules": array("Module"),
                 "stages": array("CourseStage"),
-                "complements": array("Lesson")
+                "complements": array("CourseLesson")
             }),
         ),
     );

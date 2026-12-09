@@ -768,8 +768,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [mod.rs](../../services/backend/crates/functionality/src/models/accounts/site/mod.rs) — Expõe as respostas pública e administrativa da identidade do site.
           - [view.rs](../../services/backend/crates/functionality/src/models/accounts/site/view.rs) — Monta as respostas pública e administrativa, com o endereço do ícone, os valores padrão e a versão derivada do conteúdo e do horário.
       - `catalog/`
-        - [mod.rs](../../services/backend/crates/functionality/src/models/catalog/mod.rs) — Expõe a coleção de redação e o contrato de vizinhos da leitura.
+        - [mod.rs](../../services/backend/crates/functionality/src/models/catalog/mod.rs) — Expõe a coleção de redação, a grade compacta do curso e o contrato de vizinhos da leitura.
         - [collection.rs](../../services/backend/crates/functionality/src/models/catalog/collection.rs) — Identifica a coleção de redação pela rota e fornece sua projeção, a ordem padrão ou `sort=oldest` e as facetas de propostas e modelos.
+        - [curriculum.rs](../../services/backend/crates/functionality/src/models/catalog/curriculum.rs) — Compacta a resposta de `/api/courses/{slug}`: tira de cada aula o resumo do próprio curso, troca a unidade por `moduleId` e lista cada unidade uma vez em `modules`.
         - [navigation.rs](../../services/backend/crates/functionality/src/models/catalog/navigation.rs) — Define o contrato de vizinhos da leitura e localiza a aula numa sequência, devolvendo a anterior, a seguinte e a etapa correspondente.
       - `editor/`
         - [mod.rs](../../services/backend/crates/functionality/src/models/editor/mod.rs) — Agrupa os modelos editoriais do acervo transferível e dos registros.
@@ -797,7 +798,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
   - `tests/`
     - [mod.rs](../../services/backend/crates/functionality/tests/mod.rs) — É o alvo Cargo que reúne testes de fronteiras, navegação, etapas e pontuação.
     - [boundaries.rs](../../services/backend/crates/functionality/tests/boundaries.rs) — Verifica limites da paginação, filtros combinados de questões e redações e intervalos de mídia.
-    - [navigation.rs](../../services/backend/crates/functionality/tests/navigation.rs) — Confere vizinhos de leitura entre etapas e a sequência separada de aulas complementares.
+    - [navigation.rs](../../services/backend/crates/functionality/tests/navigation.rs) — Confere vizinhos de leitura entre etapas, a sequência separada de aulas complementares e a grade compacta, com cada unidade uma vez e o curso só nas aulas de outro curso.
     - [scoring.rs](../../services/backend/crates/functionality/tests/scoring.rs) — Testa respostas em ordem, revisões desatualizadas e decodificação das projeções públicas.
     - [stages.rs](../../services/backend/crates/functionality/tests/stages.rs) — Verifica que o agrupamento curricular conserva ordem editorial e aulas sem etapa atribuída.
 

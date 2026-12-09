@@ -244,6 +244,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [finish.test.ts](../../services/frontend/tests/study/flow/finish.test.ts) — Confere o destino do rodapé em cada etapa, o atalho da verificação, o rótulo da conclusão, a frase do bloco **Ao terminar a leitura**, sem a lista de dados, e o convite para entrar do visitante.
 - [steps.test.ts](../../services/frontend/tests/study/flow/steps.test.ts) — Confere a trilha de etapas com números, linhas de situação, a Aula rápida bloqueada com o motivo, as seções da etapa aberta com o tempo e a marca de lida e o resumo do avanço.
 
+#### [tests/study/course/](../../services/frontend/tests/study/course/)
+
+- [detail.test.ts](../../services/frontend/tests/study/course/detail.test.ts) — Confere que cada aula da grade recebe de volta o resumo do curso da página, conserva o curso próprio quando é de outro curso e recebe a unidade listada uma vez.
+
 #### [tests/study/prose/](../../services/frontend/tests/study/prose/)
 
 - [render.test.ts](../../services/frontend/tests/study/prose/render.test.ts) — Confere que o navegador reproduz o HTML da teoria a partir do HTML capturado e do estado sem o texto estático, que perguntas, notas, aberturas, fontes e títulos mantêm o texto e que o sumário e os minutos das seções não mudam.

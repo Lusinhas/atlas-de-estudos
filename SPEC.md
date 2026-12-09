@@ -168,6 +168,8 @@ Todo resumo público de curso traz `icon` e `category`: o detalhe de `/api/cours
 
 O detalhe de `/api/courses/{slug}` e os cursos das facetas de `/api/lessons` e `/api/strategies` trazem `readingMinutes`, a soma dos minutos de leitura das aulas publicadas do curso. O valor é `0` quando nenhuma aula informa tempo. Nas facetas, a soma usa as mesmas aulas contadas em `count`. No detalhe, usa as aulas listadas nas etapas e nos complementos. O resumo do curso dentro de cada aula não traz o campo.
 
+O detalhe de `/api/courses/{slug}` não repete o curso e a unidade em cada aula. `modules` lista uma vez cada unidade das aulas, com `id`, `slug` e `title`, e cada aula das etapas e dos complementos traz `moduleId` no lugar de `module`. O resumo `course` só aparece nas aulas de outro curso; nas demais, vale o curso do próprio detalhe. As outras respostas com aulas, como a biblioteca, a leitura e as trilhas, continuam com `course` e `module` em cada aula.
+
 As listagens de `/api/exams`, `/api/essays` e `/api/models` trazem `facets`, com contagens sobre todo o conjunto visível, sem depender dos filtros, da busca ou da página pedidos. As provas seguem a mesma regra da listagem e deixam de fora os cadernos complementares ocultos. As propostas contam só as verificadas.
 
 | Listagem | Grupos de `facets` |

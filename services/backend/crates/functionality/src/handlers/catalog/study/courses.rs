@@ -7,7 +7,7 @@ use atlas_infrastructure::queries::Store;
 use atlas_interface::models::Failure;
 
 use crate::{
-    queries::catalog::study::cards::STRATEGY_COURSE,
+    models::catalog::Curriculum, queries::catalog::study::cards::STRATEGY_COURSE,
     services::catalog::study::courses::detail,
 };
 use atlas_interface::models::Reply;
@@ -19,5 +19,7 @@ pub async fn read(State(env): State<Env>, Path(slug): Path<String>) -> Reply {
         return Err(Failure::missing());
     }
 
-    Ok(Json(detail(&Store::open(&env)?, &slug).await?))
+    let course = detail(&Store::open(&env)?, &slug).await?;
+
+    Ok(Json(Curriculum::compact(course)))
 }

@@ -1,5 +1,11 @@
+import { useMemo } from "react";
 import type { Lesson } from "~/features/lesson/publication";
-import { type Course, duration } from "~/features/study/course";
+import {
+  type Course,
+  type CourseData,
+  duration,
+  expandCourse,
+} from "~/features/study/course";
 import {
   type Resume,
   resume,
@@ -13,12 +19,6 @@ import { Crumb, PageHeader } from "~/ui/page";
 import { Complements, Stages } from "./sections";
 import { Summary } from "./summary";
 
-export interface CourseData {
-  course: Course;
-  stages: Stage[];
-  complements: Lesson[];
-}
-
 interface ActionsProps {
   course: string;
   next: Resume;
@@ -26,7 +26,7 @@ interface ActionsProps {
 }
 
 export function Curriculum({ url, data }: { url: URL; data: CourseData }) {
-  const { course, stages, complements } = data;
+  const { course, stages, complements } = useMemo(() => expandCourse(data), [data]);
   const lessons = [...stages.flatMap((stage) => stage.lessons ?? []), ...complements];
   const member = useMember();
   const completed = useCompletedLessons();

@@ -29,6 +29,17 @@ pub(super) fn register(doc: &mut Contract) {
     );
 
     doc.schema("Lesson", object(&["id", "slug", "title"], lesson.clone()));
+    let mut listed = lesson.clone();
+
+    if let Some(fields) = listed.as_object_mut() {
+        fields.remove("module");
+        fields.insert("moduleId".to_owned(), json!({"type": "string"}));
+    }
+
+    doc.schema(
+        "CourseLesson",
+        object(&["id", "slug", "title", "moduleId"], listed),
+    );
     lesson["content"] = array("Block");
 
     doc.schema(
