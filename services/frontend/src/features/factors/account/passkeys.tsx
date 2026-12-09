@@ -17,7 +17,7 @@ export function Passkeys({ records, last, select }: PasskeysProps) {
     <>
       <SettingRow
         id="factors-passkeys"
-        title="Passkeys"
+        title="Chaves de acesso"
         description="Use biometria, o PIN do aparelho ou uma chave de segurança."
       >
         <button
@@ -26,11 +26,11 @@ export function Passkeys({ records, last, select }: PasskeysProps) {
           onClick={() => select({ method: "passkey" })}
         >
           <Icon name="plus" size={16} />
-          Cadastrar passkey
+          Cadastrar chave de acesso
         </button>
       </SettingRow>
       {records.length > 0 && (
-        <ul className="account-passkeys" aria-label="Passkeys cadastradas">
+        <ul className="account-passkeys" aria-label="Chaves de acesso cadastradas">
           {records.map((key) => (
             <li key={key.id}>
               <Icon name="key" size={16} />

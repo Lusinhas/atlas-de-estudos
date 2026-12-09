@@ -11,12 +11,12 @@ export async function openSecurity(page: Page) {
 
 export async function enrollPasskey(page: Page, password: string) {
   await openSecurity(page);
-  await page.getByRole("button", { name: "Cadastrar passkey" }).click();
-  const dialog = page.getByRole("dialog", { name: "Configurar passkey" });
-  await dialog.getByLabel("Nome da passkey").fill("Chave local");
+  await page.getByRole("button", { name: "Cadastrar chave de acesso" }).click();
+  const dialog = page.getByRole("dialog", { name: "Configurar chave de acesso" });
+  await dialog.getByLabel("Nome da chave de acesso").fill("Chave local");
   await dialog.getByLabel("Senha atual").fill(password);
   await dialog.getByRole("button", { name: "Continuar" }).click();
-  await expect(dialog.getByText(/mesma passkey/)).toBeVisible();
+  await expect(dialog.getByText(/mesma chave de acesso/)).toBeVisible();
   const registry = await methods(page);
   expect(registry.passkeys).toEqual([]);
   await expect(page.getByRole("button", { name: "Remover Chave local" })).toHaveCount(

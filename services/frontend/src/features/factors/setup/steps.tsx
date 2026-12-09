@@ -14,7 +14,7 @@ export function SetupSteps({ method, removing, stage }: SetupProps) {
     return (
       <p className="notice" role="status">
         <Icon name="key" size={16} />
-        Confirme o acesso com a mesma passkey para ativá-la na sua conta.
+        Confirme o acesso com a mesma chave de acesso para ativá-la na sua conta.
       </p>
     );
   }
@@ -34,7 +34,7 @@ export function SetupSteps({ method, removing, stage }: SetupProps) {
       )}
       {!removing && method === "passkey" && (
         <Field
-          label="Nome da passkey"
+          label="Nome da chave de acesso"
           name="label"
           autoComplete="off"
           maxLength={100}

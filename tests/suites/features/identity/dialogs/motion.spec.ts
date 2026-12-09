@@ -18,7 +18,7 @@ test("as janelas de configuração animam a entrada e a saída e devolvem o foco
     await watchDialogs(page);
 
     const methods = [
-      ["Cadastrar passkey", "Configurar passkey"],
+      ["Cadastrar chave de acesso", "Configurar chave de acesso"],
       ["Configurar aplicativo autenticador", "Configurar aplicativo autenticador"],
     ] as const;
 

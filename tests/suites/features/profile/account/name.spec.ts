@@ -55,8 +55,10 @@ test("um aviso da página continua visível sobre a janela de configuração", a
     const notice = page.locator(".toast-card[data-tone='error']");
     await expect(notice).toBeVisible();
 
-    await page.getByRole("button", { name: "Cadastrar passkey" }).press("Enter");
-    const dialog = page.getByRole("dialog", { name: "Configurar passkey" });
+    await page
+      .getByRole("button", { name: "Cadastrar chave de acesso" })
+      .press("Enter");
+    const dialog = page.getByRole("dialog", { name: "Configurar chave de acesso" });
     await expect(dialog.locator(".toast-card")).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(dialog).toHaveCount(0);

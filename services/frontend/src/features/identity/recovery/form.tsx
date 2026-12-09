@@ -83,7 +83,9 @@ export function ResetForm({
   };
 
   const label =
-    challenge.method === "passkey" ? "Redefinir com passkey" : "Redefinir senha";
+    challenge.method === "passkey"
+      ? "Redefinir com chave de acesso"
+      : "Redefinir senha";
 
   return (
     <>

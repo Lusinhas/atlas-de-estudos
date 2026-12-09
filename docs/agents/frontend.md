@@ -493,7 +493,7 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 
 - [index.ts](../../services/frontend/src/features/factors/account/index.ts) — Expõe a gestão dos métodos de verificação da conta.
 - [account.tsx](../../services/frontend/src/features/factors/account/account.tsx) — Reúne na seção **Verificação em duas etapas** a situação **Ativada** ou **Desativada** com a marca neutra de disponibilidade, os métodos cadastrados, o carregamento e a falha com **Tentar novamente**, e abre a janela para configurar ou remover um método, levando o foco ao título ao concluir.
-- [passkeys.tsx](../../services/frontend/src/features/factors/account/passkeys.tsx) — Apresenta a linha **Passkeys** com **Cadastrar passkey** e a lista das passkeys cadastradas, cada uma com o nome, a data e a remoção.
+- [passkeys.tsx](../../services/frontend/src/features/factors/account/passkeys.tsx) — Apresenta a linha **Chaves de acesso** com **Cadastrar chave de acesso** e a lista das chaves cadastradas, cada uma com o nome, a data e a remoção.
 - [registry.tsx](../../services/frontend/src/features/factors/account/registry.tsx) — Carrega o inventário autenticado de métodos, descartando respostas antigas, e apresenta a linha do aplicativo autenticador, com a configuração ou a remoção, as passkeys e o estado de carregamento.
 
 **[features/factors/methods/](../../services/frontend/src/features/factors/methods/)**

@@ -11,9 +11,9 @@ interface OptionsProps {
 
 export const methodLabels = {
   passkey: {
-    name: "Passkey",
+    name: "Chave de acesso",
     text: "Confirme com a chave de acesso do seu dispositivo.",
-    action: "Usar passkey",
+    action: "Usar chave de acesso",
     icon: "key",
   },
   totp: {

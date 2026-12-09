@@ -13,7 +13,8 @@ export const accountGroup: SettingsGroup = {
       href: "/conta/seguranca",
       label: "Segurança",
       icon: "lock",
-      keywords: "senha verificação duas etapas passkey autenticador recuperação",
+      keywords:
+        "senha verificação duas etapas chave de acesso passkey autenticador recuperação",
     },
     {
       href: "/conta/aparencia",

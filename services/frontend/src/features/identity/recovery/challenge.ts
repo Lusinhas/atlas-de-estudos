@@ -63,7 +63,7 @@ export class RecoveryChallenge {
       throw new Error(
         this.method === "totp"
           ? "Confira o código atual no aplicativo e tente novamente."
-          : "Tente novamente com a passkey cadastrada.",
+          : "Tente novamente com a chave de acesso cadastrada.",
       );
     }
   }
