@@ -14,7 +14,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 | Ocultar ou reabrir uma seção do site | A chave e o caminho de cada leitura pública ficam em `models/library/section.rs`, a camada que responde `SECTION_HIDDEN` em `handlers/library/sections.rs`, a leitura e a gravação de `site_sections` em `queries/library/sections.rs` e a tabela em `migrations/0124_sections.sql`. A busca, o inventário e o painel leem a visibilidade em `services/library/`. |
 | Trocar o nome ou o ícone do site | A linha única e a versão ficam em `queries/accounts/site/`, a validação do pedido, o plano de mudanças e a leitura do arquivo enviado em `services/accounts/site/`, as rotas da identidade e do ícone em `handlers/accounts/site/` e as tabelas em `migrations/0128_identity.sql`. O contrato público está em `interface/src/contracts/site/`, e a camada de acesso ao acervo libera as duas leituras públicas em `handlers/accounts/policy/gate.rs`. |
 | Alterar mídia ou transferência do acervo | Use `services/library/delivery.rs` para a entrega pública, `services/editor/media/` e `queries/editor/media/` para o ciclo de vida dos objetos e `services/editor/archive/` para o manifesto, o planejamento de volumes e a restauração. A execução de uma importação, com categorias provisórias e ícones, fica em `services/editor/intake/`. |
-| Conferir uma mudança | Use os `mod tests` dos módulos para regras puras e SQL em SQLite, `functionality/tests/catalog/` para a API pública da crate, `infrastructure/tests/database/` para migrações e projeções SQL e `application/tests/http/` para percorrer Worker, interface, armazenamento e autorização juntos. |
+| Conferir uma mudança | Use os `mod tests` dos módulos para regras puras e SQL em SQLite, `functionality/tests/` (alvo `catalog`) para a API pública da crate, `infrastructure/tests/` (alvo `database`) para migrações e projeções SQL e `application/tests/` (alvo `http`) para percorrer Worker, interface, armazenamento e autorização juntos. |
 
 ## Árvore de arquivos
 
@@ -97,87 +97,86 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
 
 - `crates/application/`
   - `tests/`
-    - `http/`
-      - [mod.rs](../../services/backend/crates/application/tests/http/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão, edição concorrente, cadastro curricular, seções ocultas, identidade do site e o caderno da conta nos dois modos de acesso.
-      - `access/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/access/mod.rs) — Coordena a integração entre conta administrativa, autenticação estudantil e leitura privada.
-        - [account.rs](../../services/backend/crates/application/tests/http/access/account.rs) — Verifica criação administrativa, consulta, desativação, reativação e encerramento de sessão.
-        - [email.rs](../../services/backend/crates/application/tests/http/access/email.rs) — Confere a exigência de endereço confirmado, a liberação do acesso e o consumo único da confirmação.
-        - [policy.rs](../../services/backend/crates/application/tests/http/access/policy.rs) — Alterna acesso e cadastro, conferindo também a recusa da verificação por e-mail sem transporte configurado.
-        - [session.rs](../../services/backend/crates/application/tests/http/access/session.rs) — Exercita os estados anônimo, expirado e pendente de MFA nos caminhos de leitura, mídia, documentação e prática.
-      - `authorization/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/authorization/mod.rs) — Confere que a tabela cobre todas as rotas `/api/admin` do roteador e percorre cada rota e método nos dois modos de instalação, com visitante, estudante, editor, administrador, CSRF ausente e origem estranha.
-        - [checks.rs](../../services/backend/crates/application/tests/http/authorization/checks.rs) — Envia cada pedido com a sessão do papel e confere a recusa, a passagem pela autorização e as recusas `CSRF_INVALID` e `ORIGIN_INVALID`.
-        - [routes.rs](../../services/backend/crates/application/tests/http/authorization/routes.rs) — Lista as rotas administrativas com o método e o papel exigido, inclusive as cinco rotas de cada coleção editorial.
-        - [scan.rs](../../services/backend/crates/application/tests/http/authorization/scan.rs) — Lê em `src/` as rotas `/api/admin` declaradas com `.route(` e os métodos de cada uma, e as coleções de `fields/catalog.rs`.
-      - `contracts/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/contracts/mod.rs) — Apresenta ao cenário principal os contratos HTTP de catálogo, identidade, sessão e revisão.
-        - [catalog.rs](../../services/backend/crates/application/tests/http/contracts/catalog.rs) — Confere busca, publicação de conteúdo e nomes de categoria nos filtros do banco e que notas editoriais e caminhos de mídia não aparecem na API pública.
-        - [identity.rs](../../services/backend/crates/application/tests/http/contracts/identity.rs) — Verifica a identidade atribuída pelo servidor às respostas HTTP mesmo com identificador recebido do cliente.
-        - [revision.rs](../../services/backend/crates/application/tests/http/contracts/revision.rs) — Exercita gravação editorial com revisão e rejeição de duas alterações concorrentes da mesma versão.
-        - [session.rs](../../services/backend/crates/application/tests/http/contracts/session.rs) — Confere login, cookies e token CSRF, além da substituição da sessão após a troca de senha.
-      - `curriculum/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/curriculum/mod.rs) — Encadeia os cenários curriculares, envia a imagem de teste e compara erros e mensagens.
-        - [areas.rs](../../services/backend/crates/application/tests/http/curriculum/areas.rs) — Cria e edita categorias, recusa identificador repetido, inválido ou alterado e ícones inválidos e impede excluir uma categoria em uso.
-        - [courses.rs](../../services/backend/crates/application/tests/http/curriculum/courses.rs) — Cria disciplinas com ícone predefinido, troca para imagem enviada, recusa cada caso inválido sem alterar o registro e lê o nome da categoria na listagem.
-        - [public.rs](../../services/backend/crates/application/tests/http/curriculum/public.rs) — Confere `icon` e `category` no curso, na biblioteca, na aula, na trilha e no catálogo contra o OpenAPI e a proteção da imagem em uso.
-        - [stages.rs](../../services/backend/crates/application/tests/http/curriculum/stages.rs) — Cria etapas, recusa identificador repetido e disciplina inexistente, vincula uma aula e recusa excluir disciplina com etapas e etapa com aulas.
-      - `host/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
-        - [form.rs](../../services/backend/crates/application/tests/http/host/form.rs) — Monta o envio multipart de uma imagem com texto alternativo para o upload editorial.
-        - [process.rs](../../services/backend/crates/application/tests/http/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
-        - [request.rs](../../services/backend/crates/application/tests/http/host/request.rs) — Define o cliente de testes e auxiliares de HEAD, leitura de JSON e escrita nas rotas HTTP, em JSON ou com corpo e tipo livres.
-      - `limits/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/limits/mod.rs) — Declara os tetos esperados por rede e por par de usuário e rede.
-        - [signin.rs](../../services/backend/crates/application/tests/http/limits/signin.rs) — Confere que as entradas certas nunca contam e que as senhas erradas bloqueiam só a rede que errou, sem bloquear a dona da conta em outra rede.
-      - `notebook/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/notebook/mod.rs) — Monta as três contas de teste, roda o percurso completo do caderno com a exigência de login e, com a leitura aberta, só a recusa sem sessão e uma troca, e reúne os auxiliares de leitura, envio e erro.
-        - [access.rs](../../services/backend/crates/application/tests/http/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem nas gravações, pede WebSocket na rota em tempo real e confere o cache privado.
-        - [erase.rs](../../services/backend/crates/application/tests/http/notebook/erase.rs) — Apaga o caderno de uma conta, recebe as exclusões pelo cursor, recusa a versão antiga e preserva o caderno de outra conta.
-        - [owner.rs](../../services/backend/crates/application/tests/http/notebook/owner.rs) — Recusa com `409 OWNER_MISMATCH` a leitura, o envio e a exclusão quando `X-Atlas-Student` traz outra conta ou vem vazio, sem alterar o caderno, e aceita a conta da sessão.
-        - [records.rs](../../services/backend/crates/application/tests/http/notebook/records.rs) — Grava e lê registros cifrados, isola as contas, devolve conflitos, confirma repetições, pagina e recusa lotes, registros e parâmetros acima dos limites.
-      - `openapi/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/openapi/mod.rs) — Lê a referência anônima pelo mesmo transporte usado pelos visitantes.
-        - `contract/`
-          - [mod.rs](../../services/backend/crates/application/tests/http/openapi/contract/mod.rs) — Reúne a validação estrutural e a conferência das operações publicadas.
-          - [LICENSE](../../services/backend/crates/application/tests/http/openapi/contract/LICENSE) — Preserva a licença Apache do metaesquema fornecido pela OpenAPI Initiative.
-          - [coverage.rs](../../services/backend/crates/application/tests/http/openapi/contract/coverage.rs) — Compara a lista permitida de caminhos e métodos públicos com o cabeçalho Allow das rotas Axum e dispensa a sessão somente em saúde, seções e identidade do site.
-          - [paths.rs](../../services/backend/crates/application/tests/http/openapi/contract/paths.rs) — Enumera as rotas de leitura, prática, visibilidade das seções e identidade do site autorizadas para publicação.
-          - [privacy.rs](../../services/backend/crates/application/tests/http/openapi/contract/privacy.rs) — Percorre dependências do documento e rejeita componentes órfãos, credenciais e referências privadas, como as rotas do caderno da conta.
-          - [schema.json](../../services/backend/crates/application/tests/http/openapi/contract/schema.json) — Fornece o metaesquema oficial OpenAPI 3.1 de 23 de novembro de 2025 para verificação local.
-          - [structure.rs](../../services/backend/crates/application/tests/http/openapi/contract/structure.rs) — Valida o documento OpenAPI 3.1, os parâmetros de caminho e a política de autenticação.
-        - `samples/`
-          - [mod.rs](../../services/backend/crates/application/tests/http/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
-          - [assessment.rs](../../services/backend/crates/application/tests/http/openapi/samples/assessment.rs) — Confere a submissão válida e inválida de respostas e a correção devolvida ao estudante.
-          - [facets.rs](../../services/backend/crates/application/tests/http/openapi/samples/facets.rs) — Valida contra o OpenAPI as facetas e a ordem `sort` de provas, propostas e modelos, confere as contagens sobre todo o acervo e os minutos de leitura do curso e da biblioteca.
-          - [listing.rs](../../services/backend/crates/application/tests/http/openapi/samples/listing.rs) — Compara a visibilidade das seções, listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
-          - [media.rs](../../services/backend/crates/application/tests/http/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
-      - `profile/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/profile/mod.rs) — Valida a privacidade dos nomes e as exigências de origem e sessão completa.
-        - [names.rs](../../services/backend/crates/application/tests/http/profile/names.rs) — Exercita a atribuição concorrente, a consulta, a remoção e a liberação de nomes pelo Worker.
-      - `recovery/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/recovery/mod.rs) — Confere TOTP prioritário, rejeição de links e provas inválidos, consumo do código e revogação das sessões no Worker.
-        - [budget.rs](../../services/backend/crates/application/tests/http/recovery/budget.rs) — Confere o limite das provas de recuperação e a recusa uniforme de pedidos, consultas e trocas quando falta remetente.
-        - [race.rs](../../services/backend/crates/application/tests/http/recovery/race.rs) — Exercita a concorrência entre dois links e o mesmo passo TOTP e verifica que só uma senha pode vencer.
-        - [session.rs](../../services/backend/crates/application/tests/http/recovery/session.rs) — Confere as sessões antigas e os métodos MFA que a conta preserva após redefinir a senha.
-      - `roles/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
-        - [demotion.rs](../../services/backend/crates/application/tests/http/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.
-        - [editing.rs](../../services/backend/crates/application/tests/http/roles/editing.rs) — Exercita a revisão de uma questão e o cadastro de uma categoria pelo editor e a exigência de cargo administrativo para a gestão de contas.
-        - [history.rs](../../services/backend/crates/application/tests/http/roles/history.rs) — Confere o acesso administrativo ao histórico, os eventos de entrada e saída e a ocultação de identificadores de sessão na lista e na busca.
-        - [lessons.rs](../../services/backend/crates/application/tests/http/roles/lessons.rs) — Lê e grava a pergunta rápida como editor, recusa a inválida sem mudar a revisão, remove a pergunta, cria o documento de uma aula nova, conta as entradas do histórico e recusa visitante e estudante.
-      - `sections/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/sections/mod.rs) — Executa os cenários das seções ocultas no modo restrito e no modo aberto e reúne a gravação, a aula de referência e a conferência dos erros.
-        - [admin.rs](../../services/backend/crates/application/tests/http/sections/admin.rs) — Recusa visitante, estudante e editor, exige CSRF, recusa alterações inválidas, confere a lista inicial e a consulta pública e conta as entradas `hide` e `show` do histórico, sem entrada para um pedido sem mudança.
-        - [boundaries.rs](../../services/backend/crates/application/tests/http/sections/boundaries.rs) — Mantém a aferição com aulas ou treinos visíveis e o simulado com questões ocultas, recusa com `404 NOT_FOUND` os endereços cruzados entre aulas e estratégias e o curso das estratégias e, no modo aberto, grava com a sessão editorial própria e mantém a seção aberta à conta de estudante com cargo de administrador.
-        - [reads.rs](../../services/backend/crates/application/tests/http/sections/reads.rs) — Oculta questões e depois todas as seções e recebe `404 SECTION_HIDDEN` como estudante e 200 como editor e administrador nas listagens, nos detalhes, nos conjuntos offline, na aferição e na correção, mantendo abertas as rotas compartilhadas.
-        - [summary.rs](../../services/backend/crates/application/tests/http/sections/summary.rs) — Confere que a busca, os totais do inventário e o painel omitem as seções ocultas para o estudante e continuam completos para a equipe.
-      - `site/`
-        - [mod.rs](../../services/backend/crates/application/tests/http/site/mod.rs) — Percorre a identidade do site no modo restrito e no modo aberto e reúne a sessão, os pedidos e as imagens PNG e WebP montadas pelo teste.
-        - [admin.rs](../../services/backend/crates/application/tests/http/site/admin.rs) — Recusa visitante, estudante e editor, a gravação sem CSRF, de outra origem ou sem JSON e cada nome, campo ou ícone inválido, inclusive SVG e arquivos acima de 512 KB, sem mudar a identidade.
-        - [changes.rs](../../services/backend/crates/application/tests/http/site/changes.rs) — Renomeia o site, confere as respostas administrativa e pública, a versão e a ETag, restaura os valores padrão e conta as entradas `update` e `restore` do histórico, sem entrada para pedidos repetidos.
-        - [icon.rs](../../services/backend/crates/application/tests/http/site/icon.rs) — Envia um PNG por data URL e um WebP em base64, serve os dois sem sessão com cache imutável, ETag, `304` e HEAD, mantém o ícone substituído e recusa chaves desconhecidas.
-        - [public.rs](../../services/backend/crates/application/tests/http/site/public.rs) — Lê a identidade padrão sem sessão, com cache compartilhado, ETag e `304`, valida a resposta contra o OpenAPI e confere no modo aberto que os caches públicos não são reescritos.
+    - [mod.rs](../../services/backend/crates/application/tests/mod.rs) — Executa a integração HTTP dos Workers com catálogo sintético, sessão, edição concorrente, cadastro curricular, seções ocultas, identidade do site e o caderno da conta nos dois modos de acesso.
+    - `access/`
+      - [mod.rs](../../services/backend/crates/application/tests/access/mod.rs) — Coordena a integração entre conta administrativa, autenticação estudantil e leitura privada.
+      - [account.rs](../../services/backend/crates/application/tests/access/account.rs) — Verifica criação administrativa, consulta, desativação, reativação e encerramento de sessão.
+      - [email.rs](../../services/backend/crates/application/tests/access/email.rs) — Confere a exigência de endereço confirmado, a liberação do acesso e o consumo único da confirmação.
+      - [policy.rs](../../services/backend/crates/application/tests/access/policy.rs) — Alterna acesso e cadastro, conferindo também a recusa da verificação por e-mail sem transporte configurado.
+      - [session.rs](../../services/backend/crates/application/tests/access/session.rs) — Exercita os estados anônimo, expirado e pendente de MFA nos caminhos de leitura, mídia, documentação e prática.
+    - `authorization/`
+      - [mod.rs](../../services/backend/crates/application/tests/authorization/mod.rs) — Confere que a tabela cobre todas as rotas `/api/admin` do roteador e percorre cada rota e método nos dois modos de instalação, com visitante, estudante, editor, administrador, CSRF ausente e origem estranha.
+      - [checks.rs](../../services/backend/crates/application/tests/authorization/checks.rs) — Envia cada pedido com a sessão do papel e confere a recusa, a passagem pela autorização e as recusas `CSRF_INVALID` e `ORIGIN_INVALID`.
+      - [routes.rs](../../services/backend/crates/application/tests/authorization/routes.rs) — Lista as rotas administrativas com o método e o papel exigido, inclusive as cinco rotas de cada coleção editorial.
+      - [scan.rs](../../services/backend/crates/application/tests/authorization/scan.rs) — Lê em `src/` as rotas `/api/admin` declaradas com `.route(` e os métodos de cada uma, e as coleções de `fields/catalog.rs`.
+    - `contracts/`
+      - [mod.rs](../../services/backend/crates/application/tests/contracts/mod.rs) — Apresenta ao cenário principal os contratos HTTP de catálogo, identidade, sessão e revisão.
+      - [catalog.rs](../../services/backend/crates/application/tests/contracts/catalog.rs) — Confere busca, publicação de conteúdo e nomes de categoria nos filtros do banco e que notas editoriais e caminhos de mídia não aparecem na API pública.
+      - [identity.rs](../../services/backend/crates/application/tests/contracts/identity.rs) — Verifica a identidade atribuída pelo servidor às respostas HTTP mesmo com identificador recebido do cliente.
+      - [revision.rs](../../services/backend/crates/application/tests/contracts/revision.rs) — Exercita gravação editorial com revisão e rejeição de duas alterações concorrentes da mesma versão.
+      - [session.rs](../../services/backend/crates/application/tests/contracts/session.rs) — Confere login, cookies e token CSRF, além da substituição da sessão após a troca de senha.
+    - `curriculum/`
+      - [mod.rs](../../services/backend/crates/application/tests/curriculum/mod.rs) — Encadeia os cenários curriculares, envia a imagem de teste e compara erros e mensagens.
+      - [areas.rs](../../services/backend/crates/application/tests/curriculum/areas.rs) — Cria e edita categorias, recusa identificador repetido, inválido ou alterado e ícones inválidos e impede excluir uma categoria em uso.
+      - [courses.rs](../../services/backend/crates/application/tests/curriculum/courses.rs) — Cria disciplinas com ícone predefinido, troca para imagem enviada, recusa cada caso inválido sem alterar o registro e lê o nome da categoria na listagem.
+      - [public.rs](../../services/backend/crates/application/tests/curriculum/public.rs) — Confere `icon` e `category` no curso, na biblioteca, na aula, na trilha e no catálogo contra o OpenAPI e a proteção da imagem em uso.
+      - [stages.rs](../../services/backend/crates/application/tests/curriculum/stages.rs) — Cria etapas, recusa identificador repetido e disciplina inexistente, vincula uma aula e recusa excluir disciplina com etapas e etapa com aulas.
+    - `host/`
+      - [mod.rs](../../services/backend/crates/application/tests/host/mod.rs) — Agrupa o processo local de testes e a interface HTTP usada pelos cenários Rust.
+      - [form.rs](../../services/backend/crates/application/tests/host/form.rs) — Monta o envio multipart de uma imagem com texto alternativo para o upload editorial.
+      - [process.rs](../../services/backend/crates/application/tests/host/process.rs) — Inicia a hospedagem de fixtures em Bun, recebe os parâmetros por canal privado e encerra o processo.
+      - [request.rs](../../services/backend/crates/application/tests/host/request.rs) — Define o cliente de testes e auxiliares de HEAD, leitura de JSON e escrita nas rotas HTTP, em JSON ou com corpo e tipo livres.
+    - `limits/`
+      - [mod.rs](../../services/backend/crates/application/tests/limits/mod.rs) — Declara os tetos esperados por rede e por par de usuário e rede.
+      - [signin.rs](../../services/backend/crates/application/tests/limits/signin.rs) — Confere que as entradas certas nunca contam e que as senhas erradas bloqueiam só a rede que errou, sem bloquear a dona da conta em outra rede.
+    - `notebook/`
+      - [mod.rs](../../services/backend/crates/application/tests/notebook/mod.rs) — Monta as três contas de teste, roda o percurso completo do caderno com a exigência de login e, com a leitura aberta, só a recusa sem sessão e uma troca, e reúne os auxiliares de leitura, envio e erro.
+      - [access.rs](../../services/backend/crates/application/tests/notebook/access.rs) — Recusa visitante, sessão vencida e segunda etapa pendente com `SESSION_REQUIRED`, exige origem nas gravações, pede WebSocket na rota em tempo real e confere o cache privado.
+      - [erase.rs](../../services/backend/crates/application/tests/notebook/erase.rs) — Apaga o caderno de uma conta, recebe as exclusões pelo cursor, recusa a versão antiga e preserva o caderno de outra conta.
+      - [owner.rs](../../services/backend/crates/application/tests/notebook/owner.rs) — Recusa com `409 OWNER_MISMATCH` a leitura, o envio e a exclusão quando `X-Atlas-Student` traz outra conta ou vem vazio, sem alterar o caderno, e aceita a conta da sessão.
+      - [records.rs](../../services/backend/crates/application/tests/notebook/records.rs) — Grava e lê registros cifrados, isola as contas, devolve conflitos, confirma repetições, pagina e recusa lotes, registros e parâmetros acima dos limites.
+    - `openapi/`
+      - [mod.rs](../../services/backend/crates/application/tests/openapi/mod.rs) — Lê a referência anônima pelo mesmo transporte usado pelos visitantes.
+      - `contract/`
+        - [mod.rs](../../services/backend/crates/application/tests/openapi/contract/mod.rs) — Reúne a validação estrutural e a conferência das operações publicadas.
+        - [LICENSE](../../services/backend/crates/application/tests/openapi/contract/LICENSE) — Preserva a licença Apache do metaesquema fornecido pela OpenAPI Initiative.
+        - [coverage.rs](../../services/backend/crates/application/tests/openapi/contract/coverage.rs) — Compara a lista permitida de caminhos e métodos públicos com o cabeçalho Allow das rotas Axum e dispensa a sessão somente em saúde, seções e identidade do site.
+        - [paths.rs](../../services/backend/crates/application/tests/openapi/contract/paths.rs) — Enumera as rotas de leitura, prática, visibilidade das seções e identidade do site autorizadas para publicação.
+        - [privacy.rs](../../services/backend/crates/application/tests/openapi/contract/privacy.rs) — Percorre dependências do documento e rejeita componentes órfãos, credenciais e referências privadas, como as rotas do caderno da conta.
+        - [schema.json](../../services/backend/crates/application/tests/openapi/contract/schema.json) — Fornece o metaesquema oficial OpenAPI 3.1 de 23 de novembro de 2025 para verificação local.
+        - [structure.rs](../../services/backend/crates/application/tests/openapi/contract/structure.rs) — Valida o documento OpenAPI 3.1, os parâmetros de caminho e a política de autenticação.
+      - `samples/`
+        - [mod.rs](../../services/backend/crates/application/tests/openapi/samples/mod.rs) — Compila os validadores das amostras com os componentes do próprio contrato.
+        - [assessment.rs](../../services/backend/crates/application/tests/openapi/samples/assessment.rs) — Confere a submissão válida e inválida de respostas e a correção devolvida ao estudante.
+        - [facets.rs](../../services/backend/crates/application/tests/openapi/samples/facets.rs) — Valida contra o OpenAPI as facetas e a ordem `sort` de provas, propostas e modelos, confere as contagens sobre todo o acervo e os minutos de leitura do curso e da biblioteca.
+        - [listing.rs](../../services/backend/crates/application/tests/openapi/samples/listing.rs) — Compara a visibilidade das seções, listas, páginas de conteúdo, o detalhe de curso e erros HTTP reais com os esquemas publicados.
+        - [media.rs](../../services/backend/crates/application/tests/openapi/samples/media.rs) — Confere MIME, intervalo de bytes, cabeçalho e corpo da resposta parcial de uma imagem.
+    - `profile/`
+      - [mod.rs](../../services/backend/crates/application/tests/profile/mod.rs) — Valida a privacidade dos nomes e as exigências de origem e sessão completa.
+      - [names.rs](../../services/backend/crates/application/tests/profile/names.rs) — Exercita a atribuição concorrente, a consulta, a remoção e a liberação de nomes pelo Worker.
+    - `recovery/`
+      - [mod.rs](../../services/backend/crates/application/tests/recovery/mod.rs) — Confere TOTP prioritário, rejeição de links e provas inválidos, consumo do código e revogação das sessões no Worker.
+      - [budget.rs](../../services/backend/crates/application/tests/recovery/budget.rs) — Confere o limite das provas de recuperação e a recusa uniforme de pedidos, consultas e trocas quando falta remetente.
+      - [race.rs](../../services/backend/crates/application/tests/recovery/race.rs) — Exercita a concorrência entre dois links e o mesmo passo TOTP e verifica que só uma senha pode vencer.
+      - [session.rs](../../services/backend/crates/application/tests/recovery/session.rs) — Confere as sessões antigas e os métodos MFA que a conta preserva após redefinir a senha.
+    - `roles/`
+      - [mod.rs](../../services/backend/crates/application/tests/roles/mod.rs) — Abre o painel com a sessão estudantil, confere o cargo e identifica a conta sob administração.
+      - [demotion.rs](../../services/backend/crates/application/tests/roles/demotion.rs) — Confere preservação do último administrador e revogação das autorizações após mudança de cargo ou saída.
+      - [editing.rs](../../services/backend/crates/application/tests/roles/editing.rs) — Exercita a revisão de uma questão e o cadastro de uma categoria pelo editor e a exigência de cargo administrativo para a gestão de contas.
+      - [history.rs](../../services/backend/crates/application/tests/roles/history.rs) — Confere o acesso administrativo ao histórico, os eventos de entrada e saída e a ocultação de identificadores de sessão na lista e na busca.
+      - [lessons.rs](../../services/backend/crates/application/tests/roles/lessons.rs) — Lê e grava a pergunta rápida como editor, recusa a inválida sem mudar a revisão, remove a pergunta, cria o documento de uma aula nova, conta as entradas do histórico e recusa visitante e estudante.
+    - `sections/`
+      - [mod.rs](../../services/backend/crates/application/tests/sections/mod.rs) — Executa os cenários das seções ocultas no modo restrito e no modo aberto e reúne a gravação, a aula de referência e a conferência dos erros.
+      - [admin.rs](../../services/backend/crates/application/tests/sections/admin.rs) — Recusa visitante, estudante e editor, exige CSRF, recusa alterações inválidas, confere a lista inicial e a consulta pública e conta as entradas `hide` e `show` do histórico, sem entrada para um pedido sem mudança.
+      - [boundaries.rs](../../services/backend/crates/application/tests/sections/boundaries.rs) — Mantém a aferição com aulas ou treinos visíveis e o simulado com questões ocultas, recusa com `404 NOT_FOUND` os endereços cruzados entre aulas e estratégias e o curso das estratégias e, no modo aberto, grava com a sessão editorial própria e mantém a seção aberta à conta de estudante com cargo de administrador.
+      - [reads.rs](../../services/backend/crates/application/tests/sections/reads.rs) — Oculta questões e depois todas as seções e recebe `404 SECTION_HIDDEN` como estudante e 200 como editor e administrador nas listagens, nos detalhes, nos conjuntos offline, na aferição e na correção, mantendo abertas as rotas compartilhadas.
+      - [summary.rs](../../services/backend/crates/application/tests/sections/summary.rs) — Confere que a busca, os totais do inventário e o painel omitem as seções ocultas para o estudante e continuam completos para a equipe.
+    - `site/`
+      - [mod.rs](../../services/backend/crates/application/tests/site/mod.rs) — Percorre a identidade do site no modo restrito e no modo aberto e reúne a sessão, os pedidos e as imagens PNG e WebP montadas pelo teste.
+      - [admin.rs](../../services/backend/crates/application/tests/site/admin.rs) — Recusa visitante, estudante e editor, a gravação sem CSRF, de outra origem ou sem JSON e cada nome, campo ou ícone inválido, inclusive SVG e arquivos acima de 512 KB, sem mudar a identidade.
+      - [changes.rs](../../services/backend/crates/application/tests/site/changes.rs) — Renomeia o site, confere as respostas administrativa e pública, a versão e a ETag, restaura os valores padrão e conta as entradas `update` e `restore` do histórico, sem entrada para pedidos repetidos.
+      - [icon.rs](../../services/backend/crates/application/tests/site/icon.rs) — Envia um PNG por data URL e um WebP em base64, serve os dois sem sessão com cache imutável, ETag, `304` e HEAD, mantém o ícone substituído e recusa chaves desconhecidas.
+      - [public.rs](../../services/backend/crates/application/tests/site/public.rs) — Lê a identidade padrão sem sessão, com cache compartilhado, ETag e `304`, valida a resposta contra o OpenAPI e confere no modo aberto que os caches públicos não são reescritos.
 
 </details>
 
@@ -305,33 +304,32 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [bookmark.rs](../../services/backend/crates/infrastructure/src/services/replica/bookmark.rs) — Abre a sessão D1 do pedido pela marca do cookie `atlas_bookmark`, pelo primário nas gravações ou por qualquer réplica nas leituras, e devolve a nova marca após gravações com sessão. Os testes conferem a escolha da sessão e a recusa de marcas inválidas.
         - [link.rs](../../services/backend/crates/infrastructure/src/services/replica/link.rs) — Esconde o banco ou a sessão D1 do pedido atrás de `prepare` e `batch`, usados por `Db` e `Store`.
   - `tests/`
-    - `database/`
-      - [mod.rs](../../services/backend/crates/infrastructure/tests/database/mod.rs) — É o alvo de integração SQLite em memória para contratos do catálogo, revisões, atualizações, categorias e caderno.
-      - `catalog/`
-        - [mod.rs](../../services/backend/crates/infrastructure/tests/database/catalog/mod.rs) — Agrupa os cenários de edições, ocorrências, fases e busca do catálogo persistido.
-        - [editions.rs](../../services/backend/crates/infrastructure/tests/database/catalog/editions.rs) — Testa filtros por banca compartilhada e o vínculo entre prova-base e caderno complementar.
-        - [members.rs](../../services/backend/crates/infrastructure/tests/database/catalog/members.rs) — Confere que cada ocorrência de questão conserva número e gabarito específicos de seu caderno.
-        - [phases.rs](../../services/backend/crates/infrastructure/tests/database/catalog/phases.rs) — Exercita as fases de filtro e a leitura de links diretos com variantes de fase.
-        - [search.rs](../../services/backend/crates/infrastructure/tests/database/catalog/search.rs) — Verifica prévias a partir de blocos publicados e a atualização FTS após edição ou remoção.
-      - `curriculum/`
-        - [mod.rs](../../services/backend/crates/infrastructure/tests/database/curriculum/mod.rs) — Aplica as migrações anteriores, popula disciplinas, assuntos, aulas e trilhas e aplica a migração das categorias.
-        - [migration.rs](../../services/backend/crates/infrastructure/tests/database/curriculum/migration.rs) — Atualiza um banco populado e confere as categorias derivadas, os ícones vazios, as restrições, o gatilho do identificador e a revisão de exportação.
-        - [views.rs](../../services/backend/crates/infrastructure/tests/database/curriculum/views.rs) — Confere ícone e categoria no resumo do curso da aula, o nome provisório sem categoria e o ícone herdado pela trilha.
-      - `enrollment/`
-        - [mod.rs](../../services/backend/crates/infrastructure/tests/database/enrollment/mod.rs) — Registra os testes de persistência das contas.
-        - [records.rs](../../services/backend/crates/infrastructure/tests/database/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
-        - [recovery.rs](../../services/backend/crates/infrastructure/tests/database/enrollment/recovery.rs) — Confere a invalidação seletiva de links e desafios quando a conta adiciona ou remove fatores.
-        - [roles.rs](../../services/backend/crates/infrastructure/tests/database/enrollment/roles.rs) — Confere o cargo padrão, a revogação de sessões e a proteção concorrente do último administrador e elegibilidade por e-mail.
-        - [usernames.rs](../../services/backend/crates/infrastructure/tests/database/enrollment/usernames.rs) — Confere a migração de contas anteriores e a unicidade dos nomes durante as trocas.
-      - `notebook/`
-        - [mod.rs](../../services/backend/crates/infrastructure/tests/database/notebook/mod.rs) — Registra os testes de migração do caderno da conta.
-        - [migration.rs](../../services/backend/crates/infrastructure/tests/database/notebook/migration.rs) — Confere o esquema novo sem cofres, a atualização de um banco com cofres populados que apaga essas tabelas e conserva as contas e as restrições entre conteúdo e exclusão.
-      - `storage/`
-        - [mod.rs](../../services/backend/crates/infrastructure/tests/database/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados e compartilha a aplicação das migrações.
-        - [fixture.rs](../../services/backend/crates/infrastructure/tests/database/storage/fixture.rs) — Aplica uma migração com o nome do arquivo no erro e prepara, sobre o esquema completo, o caderno de provas usado pelas consultas.
-        - [grading.rs](../../services/backend/crates/infrastructure/tests/database/storage/grading.rs) — Testa mudança da revisão após editar alternativa e exclusão de gabaritos inválidos da correção.
-        - [schema.rs](../../services/backend/crates/infrastructure/tests/database/storage/schema.rs) — Lê as migrações em ordem e monta em memória o banco com o esquema completo e as chaves estrangeiras ligadas, para todos os cenários da suíte.
-        - [upgrade.rs](../../services/backend/crates/infrastructure/tests/database/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
+    - [mod.rs](../../services/backend/crates/infrastructure/tests/mod.rs) — É o alvo de integração SQLite em memória para contratos do catálogo, revisões, atualizações, categorias e caderno.
+    - `catalog/`
+      - [mod.rs](../../services/backend/crates/infrastructure/tests/catalog/mod.rs) — Agrupa os cenários de edições, ocorrências, fases e busca do catálogo persistido.
+      - [editions.rs](../../services/backend/crates/infrastructure/tests/catalog/editions.rs) — Testa filtros por banca compartilhada e o vínculo entre prova-base e caderno complementar.
+      - [members.rs](../../services/backend/crates/infrastructure/tests/catalog/members.rs) — Confere que cada ocorrência de questão conserva número e gabarito específicos de seu caderno.
+      - [phases.rs](../../services/backend/crates/infrastructure/tests/catalog/phases.rs) — Exercita as fases de filtro e a leitura de links diretos com variantes de fase.
+      - [search.rs](../../services/backend/crates/infrastructure/tests/catalog/search.rs) — Verifica prévias a partir de blocos publicados e a atualização FTS após edição ou remoção.
+    - `curriculum/`
+      - [mod.rs](../../services/backend/crates/infrastructure/tests/curriculum/mod.rs) — Aplica as migrações anteriores, popula disciplinas, assuntos, aulas e trilhas e aplica a migração das categorias.
+      - [migration.rs](../../services/backend/crates/infrastructure/tests/curriculum/migration.rs) — Atualiza um banco populado e confere as categorias derivadas, os ícones vazios, as restrições, o gatilho do identificador e a revisão de exportação.
+      - [views.rs](../../services/backend/crates/infrastructure/tests/curriculum/views.rs) — Confere ícone e categoria no resumo do curso da aula, o nome provisório sem categoria e o ícone herdado pela trilha.
+    - `enrollment/`
+      - [mod.rs](../../services/backend/crates/infrastructure/tests/enrollment/mod.rs) — Registra os testes de persistência das contas.
+      - [records.rs](../../services/backend/crates/infrastructure/tests/enrollment/records.rs) — Confere o consumo de códigos e a revogação de sessões ao desabilitar uma conta.
+      - [recovery.rs](../../services/backend/crates/infrastructure/tests/enrollment/recovery.rs) — Confere a invalidação seletiva de links e desafios quando a conta adiciona ou remove fatores.
+      - [roles.rs](../../services/backend/crates/infrastructure/tests/enrollment/roles.rs) — Confere o cargo padrão, a revogação de sessões e a proteção concorrente do último administrador e elegibilidade por e-mail.
+      - [usernames.rs](../../services/backend/crates/infrastructure/tests/enrollment/usernames.rs) — Confere a migração de contas anteriores e a unicidade dos nomes durante as trocas.
+    - `notebook/`
+      - [mod.rs](../../services/backend/crates/infrastructure/tests/notebook/mod.rs) — Registra os testes de migração do caderno da conta.
+      - [migration.rs](../../services/backend/crates/infrastructure/tests/notebook/migration.rs) — Confere o esquema novo sem cofres, a atualização de um banco com cofres populados que apaga essas tabelas e conserva as contas e as restrições entre conteúdo e exclusão.
+    - `storage/`
+      - [mod.rs](../../services/backend/crates/infrastructure/tests/storage/mod.rs) — Reúne fixtures SQLite, correção de gabaritos e atualização de esquemas legados e compartilha a aplicação das migrações.
+      - [fixture.rs](../../services/backend/crates/infrastructure/tests/storage/fixture.rs) — Aplica uma migração com o nome do arquivo no erro e prepara, sobre o esquema completo, o caderno de provas usado pelas consultas.
+      - [grading.rs](../../services/backend/crates/infrastructure/tests/storage/grading.rs) — Testa mudança da revisão após editar alternativa e exclusão de gabaritos inválidos da correção.
+      - [schema.rs](../../services/backend/crates/infrastructure/tests/storage/schema.rs) — Lê as migrações em ordem e monta em memória o banco com o esquema completo e as chaves estrangeiras ligadas, para todos os cenários da suíte.
+      - [upgrade.rs](../../services/backend/crates/infrastructure/tests/storage/upgrade.rs) — Simula um banco anterior e confere remoção de gatilhos duplicados e preservação das guardas de mídia.
 
 </details>
 
@@ -757,11 +755,10 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [limits.rs](../../services/backend/crates/functionality/src/models/notebook/limits.rs) — Fixa os limites de corpo, lote, registro, página e cota do caderno.
         - [message.rs](../../services/backend/crates/functionality/src/models/notebook/message.rs) — Define o participante guardado na conexão, o aviso de mudança, o batimento, o limite de 10 conexões e as decisões de envio, silêncio ou encerramento. Os testes conferem que o participante sobrevive à hibernação.
   - `tests/`
-    - `catalog/`
-      - [mod.rs](../../services/backend/crates/functionality/tests/catalog/mod.rs) — É o alvo Cargo que reúne testes de fronteiras, navegação, etapas e pontuação.
-      - [boundaries.rs](../../services/backend/crates/functionality/tests/catalog/boundaries.rs) — Verifica limites da paginação, filtros combinados de questões e redações e intervalos de mídia.
-      - [navigation.rs](../../services/backend/crates/functionality/tests/catalog/navigation.rs) — Confere vizinhos de leitura entre etapas e a sequência separada de aulas complementares.
-      - [scoring.rs](../../services/backend/crates/functionality/tests/catalog/scoring.rs) — Testa respostas em ordem, revisões desatualizadas e decodificação das projeções públicas.
-      - [stages.rs](../../services/backend/crates/functionality/tests/catalog/stages.rs) — Verifica que o agrupamento curricular conserva ordem editorial e aulas sem etapa atribuída.
+    - [mod.rs](../../services/backend/crates/functionality/tests/mod.rs) — É o alvo Cargo que reúne testes de fronteiras, navegação, etapas e pontuação.
+    - [boundaries.rs](../../services/backend/crates/functionality/tests/boundaries.rs) — Verifica limites da paginação, filtros combinados de questões e redações e intervalos de mídia.
+    - [navigation.rs](../../services/backend/crates/functionality/tests/navigation.rs) — Confere vizinhos de leitura entre etapas e a sequência separada de aulas complementares.
+    - [scoring.rs](../../services/backend/crates/functionality/tests/scoring.rs) — Testa respostas em ordem, revisões desatualizadas e decodificação das projeções públicas.
+    - [stages.rs](../../services/backend/crates/functionality/tests/stages.rs) — Verifica que o agrupamento curricular conserva ordem editorial e aulas sem etapa atribuída.
 
 </details>

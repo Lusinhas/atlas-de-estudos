@@ -4,10 +4,11 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 publish.workspace = true
+autotests = false
 
 [[test]]
 name = "catalog"
-path = "tests/catalog/mod.rs"
+path = "tests/mod.rs"
 
 [dependencies]
 aes-gcm.workspace = true

@@ -49,4 +49,4 @@ O Atlas gera o documento OpenAPI durante a compilação, a partir das próprias 
 | [Especificação do produto](../../SPEC.md) | Comportamento esperado e contratos de integração do Atlas. |
 | [Utoipa 6.0.0](https://docs.rs/utoipa/6.0.0/utoipa/) | Versão do gerador usado na compilação. |
 | [Metaesquema original](https://spec.openapis.org/oas/3.1/schema/2025-11-23) | Revisão do esquema usada para validar o documento nos testes. |
-| [Licença da cópia](../../services/backend/crates/application/tests/http/openapi/contract/LICENSE) | Autoria e condições de redistribuição do metaesquema de teste. |
+| [Licença da cópia](../../services/backend/crates/application/tests/openapi/contract/LICENSE) | Autoria e condições de redistribuição do metaesquema de teste. |

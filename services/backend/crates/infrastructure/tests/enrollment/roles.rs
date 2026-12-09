@@ -2,8 +2,8 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 use rusqlite::Connection;
 
-const ACCOUNTS: &str = include_str!("../../../../../migrations/0115_students.sql");
-const ROLES: &str = include_str!("../../../../../migrations/0117_roles.sql");
+const ACCOUNTS: &str = include_str!("../../../../migrations/0115_students.sql");
+const ROLES: &str = include_str!("../../../../migrations/0117_roles.sql");
 
 #[test]
 fn migration_defaults_old_accounts_and_role_changes_revoke_sessions() {

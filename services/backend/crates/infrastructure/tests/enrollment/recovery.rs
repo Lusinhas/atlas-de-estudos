@@ -6,10 +6,10 @@ use super::records::storage;
 fn changing_factors_invalidates_only_the_affected_accounts_reset_challenges() {
     let db = storage();
     for migration in [
-        include_str!("../../../../../migrations/0116_mfa.sql"),
-        include_str!("../../../../../migrations/0117_roles.sql"),
-        include_str!("../../../../../migrations/0118_password_reset.sql"),
-        include_str!("../../../../../migrations/0120_recovery_factors.sql"),
+        include_str!("../../../../migrations/0116_mfa.sql"),
+        include_str!("../../../../migrations/0117_roles.sql"),
+        include_str!("../../../../migrations/0118_password_reset.sql"),
+        include_str!("../../../../migrations/0120_recovery_factors.sql"),
     ] {
         db.execute_batch(migration).unwrap();
     }

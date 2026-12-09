@@ -1,6 +1,6 @@
 use rusqlite::Connection;
 
-const MIGRATION: &str = include_str!("../../../../../migrations/0115_students.sql");
+const MIGRATION: &str = include_str!("../../../../migrations/0115_students.sql");
 
 #[test]
 fn confirming_an_address_consumes_all_its_verification_tokens() {

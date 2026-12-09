@@ -82,7 +82,7 @@ O documento de estudo da aula pode trazer a pergunta rápida em `check`, que o l
 - [Documento de estudo no editor](../../services/backend/crates/functionality/src/services/editor/records/lesson.rs)
 - [Pergunta rápida no OpenAPI](../../services/backend/crates/interface/src/contracts/reading/supplement/check.rs)
 - [Regras, importação e SQL da pergunta rápida](../../services/backend/crates/functionality/src/queries/editor/content/lesson.rs)
-- [Pergunta rápida no editor](../../services/backend/crates/application/tests/http/roles/lessons.rs)
+- [Pergunta rápida no editor](../../services/backend/crates/application/tests/roles/lessons.rs)
 
 O endereço do leitor conserva a etapa por meio do parâmetro público `modo`. A tela compartilha os dados da aula publicada, abre com o cabeçalho da página e mostra uma etapa por vez num painel (`stage/panel.tsx`), ao lado da trilha **Etapas da aula** (`trail/`), que calcula a situação de cada etapa em `trail/stages.ts` e lista as partes de `contents/entries.ts`. A troca de etapa usa o histórico do navegador, sem recarregar a página, e o rodapé do painel tem um único próximo passo calculado em `completion/next.ts`. A teoria termina com a pergunta rápida (`check/`), as fontes e o bloco **Ao terminar a leitura**; as anotações abrem pelo botão **Anotações** do painel. O progresso, as anotações e a aprovação só são lidos e gravados no caderno quando `~/ui/session` indica uma sessão; para o visitante, o leitor mostra as ações de entrar com retorno à página.
 
@@ -95,7 +95,7 @@ O endereço do leitor conserva a etapa por meio do parâmetro público `modo`. A
 
 Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida.
 
-- [Navegação Rust](../../services/backend/crates/functionality/tests/catalog/navigation.rs)
+- [Navegação Rust](../../services/backend/crates/functionality/tests/navigation.rs)
 - [Jornadas do leitor](../../tests/suites/features/study/reader/)
 - [Fim da aula, notas de margem e tamanho do texto](../../tests/suites/features/study/reading/)
 - [Trilha que acompanha a leitura](../../tests/suites/features/study/outline/)
@@ -127,7 +127,7 @@ Verificação direcionada. Confira a retomada, a pausa e o agrupamento por etapa
 - [Progresso do curso e do treino num navegador novo](../../tests/suites/features/study/sync/course.spec.ts)
 - [Sorteio na troca de aulas](../../tests/suites/features/study/surprise/draws.spec.ts)
 - [Desafio e pausa do treino surpresa](../../tests/suites/features/study/surprise/challenge.spec.ts)
-- [Agrupamento curricular](../../services/backend/crates/functionality/tests/catalog/stages.rs)
+- [Agrupamento curricular](../../services/backend/crates/functionality/tests/stages.rs)
 
 ## Provas, cadernos e banco de questões
 
@@ -148,10 +148,10 @@ A listagem de provas devolve `facets` com instituições, anos, fases e tipos co
 
 Verificação direcionada. Confira o gabarito e a numeração por caderno, a escolha de fase e o contexto ao seguir os links do inventário.
 
-- [Teste de ocorrências em cadernos de prova](../../services/backend/crates/infrastructure/tests/database/catalog/members.rs)
+- [Teste de ocorrências em cadernos de prova](../../services/backend/crates/infrastructure/tests/catalog/members.rs)
 - [Facetas e ordem das provas em SQLite](../../services/backend/crates/functionality/src/queries/catalog/facets/exams.rs)
 - [Planos de consulta das listagens](../../services/backend/crates/functionality/src/queries/catalog/facets/questions.rs)
-- [Facetas e ordem contra o OpenAPI](../../services/backend/crates/application/tests/http/openapi/samples/facets.rs)
+- [Facetas e ordem contra o OpenAPI](../../services/backend/crates/application/tests/openapi/samples/facets.rs)
 - [Navegação por caderno](../../services/frontend/tests/practice/bank/booklet.test.ts)
 - [Filtro no navegador](../../tests/suites/features/practice/catalog/bank.spec.ts)
 - [Limpeza e largura dos filtros](../../tests/suites/features/practice/catalog/filters.spec.ts)
@@ -179,8 +179,8 @@ Verificação direcionada. O navegador cobre a sequência de pistas, o motivo do
 - [Foco durante a gravação](../../tests/suites/features/practice/question/saving.spec.ts)
 - [Questão num navegador novo da conta](../../tests/suites/features/practice/sync/question.spec.ts)
 - [Retomada do simulado](../../tests/suites/features/practice/simulation/resume.spec.ts)
-- [Teste de pontuação](../../services/backend/crates/functionality/tests/catalog/scoring.rs)
-- [Revisão de gabarito](../../services/backend/crates/infrastructure/tests/database/storage/grading.rs)
+- [Teste de pontuação](../../services/backend/crates/functionality/tests/scoring.rs)
+- [Revisão de gabarito](../../services/backend/crates/infrastructure/tests/storage/grading.rs)
 
 ## Redação, modelos, repertórios e oficina
 
@@ -202,7 +202,7 @@ As listagens de propostas e modelos devolvem `facets`: instituições e anos das
 
 Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura de propostas e redações com o acervo local e o rascunho salvo na atividade da oficina.
 
-- [Filtros de redação](../../services/backend/crates/functionality/tests/catalog/boundaries.rs)
+- [Filtros de redação](../../services/backend/crates/functionality/tests/boundaries.rs)
 - [Facetas e ordem da oficina em SQLite](../../services/backend/crates/functionality/src/queries/catalog/facets/writing.rs)
 - [Oficina no navegador](../../tests/suites/features/practice/writing/workshop.spec.ts)
 - [Linhas da oficina](../../tests/suites/features/practice/writing/library.spec.ts)
@@ -281,9 +281,9 @@ Para fechar a janela de uma troca de conta, a aba envia em `X-Atlas-Student` o `
 
 Verificação direcionada. Cubra a recusa sem sessão nos dois modos, o isolamento entre contas, os conflitos, os limites, a exclusão do caderno e o aviso entre duas abas da mesma conta.
 
-- [Contratos HTTP do caderno](../../services/backend/crates/application/tests/http/notebook/)
+- [Contratos HTTP do caderno](../../services/backend/crates/application/tests/notebook/)
 - [Regras internas, cifra e SQL](../../services/backend/crates/functionality/src/services/notebook/records/)
-- [Migração dos cofres](../../services/backend/crates/infrastructure/tests/database/notebook/migration.rs)
+- [Migração dos cofres](../../services/backend/crates/infrastructure/tests/notebook/migration.rs)
 - [Avisos em tempo real](../../tests/suites/features/notebook/live/rooms.test.ts)
 - [Dois aparelhos no navegador](../../tests/suites/features/notebook/live/devices.spec.ts)
 - [Mesclagem e envio](../../services/frontend/tests/sync/exchange/merge.test.ts)
@@ -359,7 +359,7 @@ O formulário organiza os campos rotulados em seções e reúne a situação e a
 Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies, edição concorrente e separação entre resposta editorial e pública. Os testes de arquivos cobrem preparação da importação, o recibo e a preservação dos bytes. No navegador, as jornadas da equipe percorrem o acesso, a **Visão geral**, as tabelas, a auditoria, a exclusão confirmada e o botão em espera, e outra jornada marca e grava o gabarito pela linha da alternativa no editor de questões.
 
 - [Sessão na gravação](../../services/backend/crates/functionality/src/services/accounts/access/identity.rs)
-- [Contratos HTTP](../../services/backend/crates/application/tests/http/contracts/)
+- [Contratos HTTP](../../services/backend/crates/application/tests/contracts/)
 - [Formulários e gravações](../../services/frontend/tests/editor/records.test.ts)
 - [HTML e rotas editoriais](../../services/frontend/tests/editor/request.test.ts)
 - [Conta da equipe fora da área editorial](../../services/frontend/tests/header/team.test.ts)
@@ -401,8 +401,8 @@ Na área editorial, as coleções **Categorias**, **Disciplinas** e **Etapas** u
 Verificação direcionada. Os testes de unidade cobrem as regras de campo, a lista de chaves, a ida e volta do arquivo e os pacotes anteriores. Os testes de banco cobrem a migração em um banco populado e as visões públicas. A suíte HTTP percorre a gravação, as recusas, a imagem enviada e os campos públicos validados contra o OpenAPI. No frontend, os testes de unidade cobrem o estado e a conversão do seletor, a ordem dos ícones e as colunas e ações das tabelas. As jornadas de navegador criam categoria, disciplina e etapa, enviam uma imagem própria, escolhem ícones pelo teclado, conferem os erros junto ao campo no computador e no celular e seguem a família da categoria até a disciplina e a etapa criadas com o vínculo preenchido.
 
 - [Regras e chaves](../../services/backend/crates/functionality/src/services/editor/content/)
-- [Migração e visões](../../services/backend/crates/infrastructure/tests/database/curriculum/)
-- [Contratos HTTP](../../services/backend/crates/application/tests/http/curriculum/)
+- [Migração e visões](../../services/backend/crates/infrastructure/tests/curriculum/)
+- [Contratos HTTP](../../services/backend/crates/application/tests/curriculum/)
 - [Seletor, ícone e formulário no frontend](../../services/frontend/tests/disciplines/)
 - [Jornadas editoriais no navegador](../../tests/suites/features/disciplines/editor/)
 - [Família e vínculo pré-preenchido no navegador](../../tests/suites/features/disciplines/curriculum/family.spec.ts)
@@ -431,7 +431,7 @@ Verificação direcionada. Os testes internos cobrem a validação da alteraçã
 
 - [Testes internos das seções](../../services/backend/crates/functionality/src/models/library/)
 - [Regra de cargo da equipe](../../services/backend/crates/functionality/src/services/accounts/access/delegated.rs)
-- [Contratos HTTP das seções](../../services/backend/crates/application/tests/http/sections/)
+- [Contratos HTTP das seções](../../services/backend/crates/application/tests/sections/)
 - [Gravação parcial das seções no frontend](../../services/frontend/tests/admin/sections.test.ts)
 - [Seções do site no navegador](../../tests/suites/features/entry/team/sections.spec.ts)
 
@@ -470,7 +470,7 @@ O SSR lê a identidade pública em `GET /api/site` pelo cache do Worker do front
 Verificação direcionada. Os testes internos cobrem a validação dos nomes e do corpo, o plano de mudanças, os formatos e limites do ícone, a migração, a proteção do ícone em uso e a guarda de concorrência. A suíte HTTP percorre as recusas por cargo, CSRF, origem e tipo do corpo, a renomeação, o envio e a troca do ícone, o cache e o `304` das duas leituras públicas, a validação contra o OpenAPI, a restauração do padrão e o histórico, nos modos restrito e aberto. No frontend, os testes de unidade validam a identidade recebida, o cache da memória e da borda, a troca depois de uma gravação, o manifesto, o HTML sem JavaScript de várias páginas com uma identidade personalizada e o painel, e as jornadas de navegador trocam o nome e o ícone, conferem cada lugar onde a marca aparece, restauram o padrão e recusam o painel a quem não é administrador, no computador e no celular.
 
 - [Testes internos da identidade](../../services/backend/crates/functionality/src/services/accounts/site/)
-- [Contratos HTTP da identidade](../../services/backend/crates/application/tests/http/site/)
+- [Contratos HTTP da identidade](../../services/backend/crates/application/tests/site/)
 - [Identidade e marca no frontend](../../services/frontend/tests/brand/)
 - [Painel da identidade no frontend](../../services/frontend/tests/admin/identity.test.ts)
 - [Ícone do leitor sem rede](../../services/frontend/tests/sync/worker/policy.test.ts)
@@ -487,5 +487,5 @@ A rota de saúde auxilia a inicialização do ambiente local e as verificações
 
 Verificação direcionada. Confira a identificação nas respostas e a forma dos eventos quando a emissão está habilitada.
 
-- [Identidade HTTP](../../services/backend/crates/application/tests/http/contracts/identity.rs)
+- [Identidade HTTP](../../services/backend/crates/application/tests/contracts/identity.rs)
 - [Campos de monitoramento](../../services/backend/crates/infrastructure/src/services/monitoring/incident.rs)
