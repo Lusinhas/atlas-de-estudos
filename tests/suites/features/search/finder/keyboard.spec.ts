@@ -46,3 +46,18 @@ test("a busca do cabeçalho percorre as sugestões e fecha ao pressionar Escape"
     );
   }
 });
+
+test("os dados de cada sugestão ficam separados por pontos", async ({ page }) => {
+  await page.goto("/");
+  const search = await finder(page);
+
+  await search.fill("unidades");
+  const option = page.getByRole("option", { name: /Unidades do desenho/ });
+  const facts = option.locator("small.meta > span");
+
+  await expect(option).toBeVisible();
+  expect(await facts.count()).toBeGreaterThan(1);
+  expect(
+    await facts.nth(1).evaluate((fact) => getComputedStyle(fact, "::before").content),
+  ).toContain("·");
+});
