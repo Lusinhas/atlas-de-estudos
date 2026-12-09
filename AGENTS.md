@@ -301,7 +301,20 @@ Rode todos os comandos na raiz. `make check`, `make test`, `make build`, `make i
 - Antes de encerrar qualquer entrega, rode `make check PART="tree space docs"`.
 - Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Confira estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija o que encontrar e repita as verificações afetadas.
 
-### 9.3 Documentação
+### 9.3 Trabalhar com eficiência
+
+- Durante o trabalho, rode só os testes que cobrem o que mudou: um arquivo de cenários (`cd tests && bun run browser suites/<caminho>.spec.ts`), um filtro `-g "<nome>"`, `make test PART=frontend` ou um filtro do Cargo (`cargo test <nome>`).
+- Rode a suíte completa do navegador e `make test` uma vez, no fim. Não repita uma suíte completa que já passou se o código não mudou desde então.
+- Quando um teste falhar, rode de novo só esse teste. Para conferir se ele é instável, use `--repeat-each=<n>` nele, não a suíte inteira.
+- Não recompile um serviço que não mudou. Reaproveite o build existente com `PREBUILT=1`, o `node_modules` e o diretório `target` do Cargo. Não reinstale dependências.
+- Rode primeiro as verificações baratas e pare na primeira falha: `make check PART="tree space docs ts"` antes de `make check PART=rust` e da suíte do navegador.
+- Procure antes de abrir e leia só os trechos necessários dos arquivos. Não releia um arquivo que acabou de escrever.
+- Não abra arquivos gerados grandes, logs inteiros nem capturas de tela em tamanho original. Use o fim do log, um filtro ou uma cópia reduzida da imagem.
+- Faça o que foi pedido, sem extras. Se um item se mostrar grande e de pouco valor, relate-o em vez de gastar tempo nele.
+- Use limites de tempo em comandos longos. Encerre os servidores e navegadores que abriu ao terminar.
+- Escreva relatos curtos, com os números reais de testes e verificações. Não repita o pedido inteiro.
+
+### 9.4 Documentação
 
 - Atualize o [SPEC.md](SPEC.md) quando mudar um comportamento, um contrato ou um limite.
 - Atualize o [ARCHITECTURE.md](ARCHITECTURE.md) quando mudar o fluxo entre serviços, as responsabilidades, a persistência ou os controles de acesso.
