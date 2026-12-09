@@ -1,5 +1,5 @@
 import { expect, type Locator, type Page } from "@playwright/test";
-import { enterTeam } from "~/features/entry/team/session";
+import { enterTeam } from "~/platform/accounts";
 import type { fixture } from "~/platform/hosting";
 import { test } from "~/platform/hosting/site";
 import { accessDialog } from "./support";

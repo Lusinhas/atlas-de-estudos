@@ -1,10 +1,6 @@
 import { expect, test } from "@playwright/test";
-import {
-  enter,
-  notebookSite,
-  type Site,
-  student,
-} from "~/features/notebook/account/site";
+import { notebookSite, type Site } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 
 test.describe.configure({ timeout: 90_000 });
 
@@ -18,7 +14,7 @@ test.afterAll(() => site?.close());
 
 test.beforeEach(async ({ context }) => {
   const { token } = await student(site);
-  await enter(context, site, token);
+  await admit(context, site, token);
 });
 
 test("a anotação livre abre no caderno, salva e devolve o foco ao botão", async ({

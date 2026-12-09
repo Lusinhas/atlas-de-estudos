@@ -1,6 +1,7 @@
 import { expect } from "@playwright/test";
+import { address } from "~/features/practice/context/address";
 import { answerWrong } from "~/features/practice/context/mistake";
-import { address, enroll } from "~/features/practice/context/student";
+import { enrol } from "~/platform/accounts";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
 
@@ -8,7 +9,7 @@ test("as pistas e o motivo do erro acompanham a questão até o caderno", async 
   page,
   site,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto(address(site, `/questoes/${question}`));
 

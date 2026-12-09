@@ -1,5 +1,5 @@
 import { type Browser, expect, type Page } from "@playwright/test";
-import { enterTeam } from "~/features/entry/team/session";
+import { enterTeam } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 import {
   brand,

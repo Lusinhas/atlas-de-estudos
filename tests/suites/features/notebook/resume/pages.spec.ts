@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
-import { enter, notebookSite, student } from "~/features/notebook/account/site";
+import { notebookSite } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 import { freshPage, pushed, title } from "./records";
 
 test.describe.configure({ timeout: 90_000 });
@@ -13,7 +14,7 @@ test("Meu caderno espera a primeira troca num navegador novo", async ({
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
     await pushed(page, site);
     const { other, fresh, release } = await freshPage(browser, page, context);
 
@@ -49,7 +50,7 @@ test("o caderno de erros espera a primeira troca num navegador novo", async ({
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
     await pushed(page, site);
     const { other, fresh, release } = await freshPage(browser, page, context);
 

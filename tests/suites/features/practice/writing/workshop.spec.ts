@@ -1,5 +1,6 @@
 import { expect, type Page } from "@playwright/test";
-import { address, enroll } from "~/features/practice/context/student";
+import { address } from "~/features/practice/context/address";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test.use({ reducedMotion: "reduce" });
@@ -8,7 +9,7 @@ test("a oficina indica a seção aberta e registra o rascunho da atividade", asy
   page,
   site,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.goto(address(site, "/redacoes"));
   const areas = page.getByRole("navigation", { name: "Áreas da oficina de redação" });
   await expect(areas.getByRole("link", { name: /Propostas/ })).toHaveAttribute(
@@ -88,7 +89,7 @@ test("o rascunho salva sozinho depois de uma pausa na digitação", async ({
   page,
   site,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.goto(address(site, activity));
   await showDraft(page);
   const draft = page.getByRole("textbox", { name: "Texto da redação" });
@@ -111,7 +112,7 @@ test("o rascunho salva sozinho depois de uma pausa na digitação", async ({
 test("no celular, a proposta e o rascunho alternam no mesmo lugar", {
   tag: "@celular",
 }, async ({ page, site }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(address(site, "/redacoes/espaco"));
   const views = page.getByRole("group", { name: "Mostrar" });

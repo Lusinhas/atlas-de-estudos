@@ -1,5 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
-import { enter, notebookSite, student } from "~/features/notebook/account/site";
+import { notebookSite } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 import { pushed, title } from "./records";
 
 const message =
@@ -15,7 +16,7 @@ test("um cursor vencido recarrega o caderno da conta e avisa uma vez", async ({
 
   try {
     const { token } = await student(site);
-    await enter(context, site, token);
+    await admit(context, site, token);
     await pushed(page, site);
     const pulls = await expire(page);
 

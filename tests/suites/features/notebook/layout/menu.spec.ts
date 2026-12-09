@@ -1,11 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
-import {
-  enter,
-  notebookSite,
-  type Site,
-  seed,
-  student,
-} from "~/features/notebook/account/site";
+import { notebookSite, type Site, seed } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 import { question } from "~/platform/fixtures";
 
 test.describe.configure({ timeout: 90_000 });
@@ -42,7 +37,7 @@ test("o caderno troca o menu lateral pelo menu das próprias áreas", async ({
   context,
 }) => {
   const { token } = await student(site);
-  await enter(context, site, token);
+  await admit(context, site, token);
 
   for (const [path, title] of areas) {
     await page.goto(`${site.origin}${path}`);
@@ -67,7 +62,7 @@ test("a sincronização mostra o estado e apaga o caderno depois da confirmaçã
   context,
 }) => {
   const { token } = await student(site);
-  await enter(context, site, token);
+  await admit(context, site, token);
   await page.goto(`${site.origin}/caderno`);
   await expect(
     page.getByRole("heading", { name: "Nenhum registro no caderno" }),
@@ -101,7 +96,7 @@ test("o registro abre pela linha inteira e a remoção fica separada", async ({
   context,
 }) => {
   const { token } = await student(site);
-  await enter(context, site, token);
+  await admit(context, site, token);
   await page.goto(`${site.origin}/caderno`);
   await expect(
     page.getByRole("heading", { name: "Nenhum registro no caderno" }),

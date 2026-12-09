@@ -1,15 +1,11 @@
 import { type BrowserContext, expect, test } from "@playwright/test";
-import {
-  enter,
-  notebookSite,
-  type Site,
-  student,
-} from "~/features/notebook/account/site";
+import { notebookSite, type Site } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 
 test.describe.configure({ timeout: 120_000 });
 
 async function device(context: BrowserContext, site: Site, token: string) {
-  await enter(context, site, token);
+  await admit(context, site, token);
 
   const page = await context.newPage();
   await page.goto(`${site.origin}/caderno`);

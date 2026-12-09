@@ -1,7 +1,7 @@
 import { type Browser, expect, type Page } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
-import { enrol } from "~/features/study/support/student";
 import { complete } from "~/features/study/support/surprise";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 interface Remote {

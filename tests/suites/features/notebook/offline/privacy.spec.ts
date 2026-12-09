@@ -1,11 +1,6 @@
 import { type BrowserContext, expect, type Page, test } from "@playwright/test";
-import {
-  enter,
-  notebookSite,
-  type Site,
-  seed,
-  student,
-} from "~/features/notebook/account/site";
+import { notebookSite, type Site, seed } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
 import { lesson } from "~/platform/fixtures";
 import {
   accountStores,
@@ -46,7 +41,7 @@ test.afterEach(async () => {
 });
 
 async function download() {
-  await enter(context, site, ana.token);
+  await admit(context, site, ana.token);
   await page.goto(`${site.origin}/caderno/sem-rede`);
   await expect(page.getByRole("heading", { name: empty })).toBeVisible();
   await seed(page, [
@@ -140,7 +135,7 @@ test("o leitor de quem visita não mostra nem grava nada da conta", async () => 
 test("outra conta no mesmo aparelho não encontra as leituras da anterior", async () => {
   await signOut();
   const bia = await student(site);
-  await enter(context, site, bia.token);
+  await admit(context, site, bia.token);
   await page.goto(`${site.origin}/caderno/sem-rede`);
   await expect(page.getByRole("heading", { name: empty })).toBeVisible();
   expect((await traces(page)).stores).not.toContain(`${accountStores}${ana.id}`);

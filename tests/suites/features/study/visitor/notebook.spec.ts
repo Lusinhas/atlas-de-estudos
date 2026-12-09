@@ -1,6 +1,6 @@
 import { expect, type Page, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes";
-import { enrol } from "~/features/study/support/student";
+import { enrol } from "~/platform/accounts";
 import { test as signed } from "~/platform/hosting/site";
 
 const note = "Entre para guardar seu progresso no caderno.";

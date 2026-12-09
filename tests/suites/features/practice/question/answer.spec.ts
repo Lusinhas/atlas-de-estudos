@@ -1,5 +1,6 @@
 import { expect } from "@playwright/test";
-import { address, enroll } from "~/features/practice/context/student";
+import { address } from "~/features/practice/context/address";
+import { enrol } from "~/platform/accounts";
 import { token } from "~/platform/browser";
 import { question } from "~/platform/fixtures/catalog";
 import { test } from "~/platform/hosting/site";
@@ -9,7 +10,7 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
   context,
   site,
 }) => {
-  await enroll(page, site);
+  await enrol(page, site);
   await page.emulateMedia({ reducedMotion: "no-preference" });
   const path = address(site, `/questoes/${question}`);
   await page.goto(path);

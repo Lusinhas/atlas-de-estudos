@@ -1,5 +1,5 @@
 import { expect, type Page, test } from "@playwright/test";
-import { enter, signIn, studentSite } from "~/features/identity/fixture";
+import { enter, signIn, studentSite } from "~/platform/accounts";
 import { closeBrowser } from "~/platform/hosting";
 
 test("a conta identifica pelo nome, conserva o e-mail de acesso e permite remover o nome", async ({

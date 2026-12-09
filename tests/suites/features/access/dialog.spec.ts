@@ -1,5 +1,5 @@
 import { expect } from "@playwright/test";
-import { learner } from "~/features/identity/fixture";
+import { learner } from "~/platform/accounts";
 import { editor } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 import {

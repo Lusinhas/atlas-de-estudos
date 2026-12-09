@@ -1,7 +1,7 @@
 import { expect, type Page, test } from "@playwright/test";
+import { sessionCookie, signIn, signOut, studentSite } from "~/platform/accounts";
 import { closeBrowser } from "~/platform/hosting";
 import { code, passkeys } from "./authenticator";
-import { sessionCookie, signIn, signOut, studentSite } from "./fixture";
 import { enrollPasskey, enrollTotp, openSecurity } from "./index";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });

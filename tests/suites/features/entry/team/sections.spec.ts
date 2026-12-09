@@ -1,6 +1,6 @@
 import { expect, type Page } from "@playwright/test";
+import { enterTeam } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
-import { enterTeam } from "./session";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 

@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { enter, studentSite } from "~/features/identity/fixture";
+import { enter, studentSite } from "~/platform/accounts";
 import { closeBrowser } from "~/platform/hosting";
 
 test.use({ trace: "off", screenshot: "off", video: "off" });

@@ -1,7 +1,6 @@
 import { expect, test } from "@playwright/test";
-import { enterTeam } from "~/features/entry/team/session";
+import { enterTeam, signInManager } from "~/platform/accounts";
 import { closeBrowser, fixture } from "~/platform/hosting";
-import { signInManager } from "./manager";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 

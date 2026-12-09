@@ -6,7 +6,6 @@ import {
   publishOtherCourse,
   reading,
 } from "~/features/study/support/lessons";
-import { enrol } from "~/features/study/support/student";
 import {
   advance,
   complete,
@@ -14,6 +13,7 @@ import {
   surprise,
   surpriseDraws,
 } from "~/features/study/support/surprise";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test.beforeEach(async ({ page, site }) => {
