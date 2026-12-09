@@ -66,8 +66,8 @@ export function useProse(blocks: Block[]): Prose | undefined {
 }
 
 function recorded(scope: Scope, blocks: Block[]): Prose | undefined {
-  const indexes = blocks.map((block) => scope.positions.get(block));
-  const known = indexes.every((index) => index !== undefined);
+  const indexes = blocks.flatMap((block) => scope.positions.get(block) ?? []);
+  const known = indexes.length === blocks.length;
 
   if (!known || !blocks.every((block) => staticBlock(block, scope.rules))) {
     return undefined;
