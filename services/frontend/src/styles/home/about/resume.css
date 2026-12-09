@@ -25,6 +25,29 @@
   min-height: 65px;
 }
 
+.resume-waiting {
+  pointer-events: none;
+}
+
+.resume-waiting .skeleton {
+  border-color: transparent;
+  color: transparent;
+  box-decoration-break: clone;
+}
+
+.resume-waiting .button {
+  --button-surface: var(--overlay);
+  --button-line: transparent;
+  --button-ink: transparent;
+  box-shadow: none;
+}
+
+.resume-waiting .empty-tile {
+  border-color: transparent;
+  background: var(--overlay);
+  color: transparent;
+}
+
 .home-tile {
   display: grid;
   flex: none;

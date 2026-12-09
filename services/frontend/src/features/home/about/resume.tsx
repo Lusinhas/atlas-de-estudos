@@ -1,19 +1,18 @@
-import { useEffect, useState } from "react";
-import { rememberLayout } from "~/features/home/hint";
-import { type Item, recent } from "~/features/home/recent";
-import { Icon, Settle, WaitingRows } from "~/ui/elements";
+import type { Item } from "~/features/home/recent";
+import { Icon, WaitingRows } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
 
-export function Resume({ rows = 3 }: { rows?: number }) {
-  const items = useNotebook(recent);
-  const count = items?.length;
+const waiting = "Abrindo seus estudos recentes…";
 
-  useEffect(() => {
-    if (count !== undefined) {
-      rememberLayout({ resume: count });
-    }
-  }, [count]);
+const blank = {
+  title: "Nenhum estudo recente",
+  text:
+    "As aulas que você ler, as questões que responder e as suas anotações " +
+    "aparecem aqui para você continuar de onde parou.",
+  action: "Conhecer o caderno",
+};
 
+export function Resume({ items, rows }: { items?: Item[]; rows?: number }) {
   return (
     <section
       className="sheet resume"
@@ -23,41 +22,17 @@ export function Resume({ rows = 3 }: { rows?: number }) {
       <header className="sheet-head">
         <h2 id="resume-titulo">Continuar estudando</h2>
       </header>
-      <Settle state={count ?? rows}>
-        {items ? <Recent items={items} /> : <Waiting rows={rows} />}
-      </Settle>
+      {items ? <Recent items={items} /> : <Waiting rows={rows} />}
     </section>
   );
 }
 
-export function useNotebook<T>(read: () => Promise<T>) {
-  const [value, setValue] = useState<T>();
+function Waiting({ rows }: { rows?: number }) {
+  if (rows) {
+    return <WaitingRows label={waiting} rows={rows} />;
+  }
 
-  useEffect(() => {
-    let active = true;
-    let stop = () => {};
-
-    void import("~/features/sync/records").then(({ followRecords }) => {
-      if (active) {
-        stop = followRecords(read, setValue);
-      }
-    });
-
-    return () => {
-      active = false;
-      stop();
-    };
-  }, [read]);
-
-  return value;
-}
-
-function Waiting({ rows }: { rows: number }) {
-  return rows ? (
-    <WaitingRows label="Abrindo seus estudos recentes…" rows={rows} />
-  ) : (
-    <Blank />
-  );
+  return rows === 0 ? <Blank /> : <Shape />;
 }
 
 function Recent({ items }: { items: Item[] }) {
@@ -86,18 +61,38 @@ function Rows({ items }: { items: Item[] }) {
 }
 
 function Blank() {
-  const action = (
-    <a className="button small" href="/caderno">
-      Conhecer o caderno
-    </a>
-  );
-
   return (
     <div className="arrive">
-      <EmptyState icon="notebook" title="Nenhum estudo recente" actions={action}>
-        As aulas que você ler, as questões que responder e as suas anotações aparecem
-        aqui para você continuar de onde parou.
+      <EmptyState
+        icon="notebook"
+        title={blank.title}
+        actions={
+          <a className="button small" href="/caderno">
+            {blank.action}
+          </a>
+        }
+      >
+        {blank.text}
       </EmptyState>
+    </div>
+  );
+}
+
+function Shape() {
+  return (
+    <div className="resume-waiting" aria-busy="true">
+      <p className="visually-hidden" role="status">
+        {waiting}
+      </p>
+      <div aria-hidden="true">
+        <EmptyState
+          icon="notebook"
+          title={<span className="skeleton">{blank.title}</span>}
+          actions={<span className="skeleton button small">{blank.action}</span>}
+        >
+          <span className="skeleton">{blank.text}</span>
+        </EmptyState>
+      </div>
     </div>
   );
 }

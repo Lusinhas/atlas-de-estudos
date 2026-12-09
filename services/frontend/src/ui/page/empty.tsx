@@ -3,7 +3,7 @@ import { Icon } from "~/ui/elements/icons";
 
 interface EmptyStateProps {
   icon: string;
-  title: string;
+  title: ReactNode;
   heading?: "h2" | "h3";
   status?: boolean;
   children: ReactNode;

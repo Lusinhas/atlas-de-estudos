@@ -1,10 +1,7 @@
-import { useEffect } from "react";
-import { rememberLayout, type Task } from "~/features/home/hint";
-import { Icon, Settle } from "~/ui/elements";
-import { useExit } from "~/ui/motion";
-import { useNotebook } from "./resume";
+import type { Task } from "~/features/home/hint";
+import type { Counts } from "~/features/home/recent";
+import { Icon } from "~/ui/elements";
 
-type Counts = Record<Task, number>;
 type Row = (typeof tasks)[number];
 
 const tasks = [
@@ -24,41 +21,33 @@ const tasks = [
   ],
 ] as const;
 
-export function Today({ expected = [] }: { expected?: Task[] }) {
-  const counts = useNotebook(pending);
+export function Today({
+  counts,
+  expected = [],
+}: {
+  counts?: Counts;
+  expected?: Task[];
+}) {
   const shown = tasks.filter(([key]) =>
     counts ? counts[key] > 0 : expected.includes(key),
   );
-  const signature = shown.map(([key]) => key).join(" ");
-  const open = shown.length > 0;
-  const { ref, mounted } = useExit<HTMLDivElement>(open);
 
-  useEffect(() => {
-    if (counts) {
-      rememberLayout({ today: due(counts) });
-    }
-  }, [counts]);
+  if (!shown.length) {
+    return null;
+  }
 
   return (
-    <div ref={ref} className="today-slot" data-open={open || undefined}>
-      <div className="today-fold">
-        {mounted && (
-          <section
-            className="sheet today"
-            aria-labelledby="hoje-titulo"
-            aria-busy={!counts}
-          >
-            <header className="sheet-head">
-              <h2 id="hoje-titulo">Para hoje</h2>
-            </header>
-            <Settle state={signature}>
-              <Tasks shown={shown} counts={counts} />
-            </Settle>
-          </section>
-        )}
-      </div>
-    </div>
+    <section className="sheet today" aria-labelledby="hoje-titulo" aria-busy={!counts}>
+      <header className="sheet-head">
+        <h2 id="hoje-titulo">Para hoje</h2>
+      </header>
+      <Tasks shown={shown} counts={counts} />
+    </section>
   );
+}
+
+export function due(counts: Counts) {
+  return tasks.map(([key]) => key).filter((key) => counts[key] > 0);
 }
 
 function Tasks({ shown, counts }: { shown: Row[]; counts?: Counts }) {
@@ -85,18 +74,4 @@ function Tasks({ shown, counts }: { shown: Row[]; counts?: Counts }) {
       ))}
     </ul>
   );
-}
-
-function due(counts: Counts) {
-  return tasks.map(([key]) => key).filter((key) => counts[key] > 0);
-}
-
-async function pending(): Promise<Counts> {
-  try {
-    const { summary } = await import("~/features/sync/local");
-
-    return await summary();
-  } catch {
-    return { due: 0, mistakes: 0 };
-  }
 }

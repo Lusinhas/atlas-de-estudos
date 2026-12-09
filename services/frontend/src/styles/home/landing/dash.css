@@ -3,8 +3,23 @@
   flex-direction: column;
 }
 
-.dash > * + :not(.today-slot) {
+.dash > * + * {
   margin-block-start: var(--gap-page);
+}
+
+.dash-study {
+  display: grid;
+  gap: var(--gap-page);
+}
+
+:root[data-motion="paused"] .home:has(.dash-study[data-holding]) > :not(.dash) {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home:has(.dash-study[data-holding]) > :not(.dash) {
+    visibility: hidden;
+  }
 }
 
 .dash h1 {

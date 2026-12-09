@@ -25,11 +25,15 @@ test("um navegador novo espera o caderno da conta antes de listar os estudos", a
       const today = fresh.getByRole("region", { name: "Para hoje" });
 
       await expect(resume).toHaveAttribute("aria-busy", "true");
-      await expect(resume.getByText("Nenhum estudo recente")).toHaveCount(0);
-      await expect(resume.locator(".waiting-row > .waiting-tile")).toHaveCount(3);
-      await expect(resume.locator(".waiting-tile").first()).toHaveCSS("width", "36px");
+      await expect(
+        resume.getByRole("heading", { name: "Nenhum estudo recente" }),
+      ).toHaveCount(0);
+      await expect(resume.getByRole("link")).toHaveCount(0);
+      await expect(resume.locator(".resume-waiting .empty-tile")).toHaveCSS(
+        "width",
+        "40px",
+      );
       await expect(today).toHaveCount(0);
-      await expect(fresh.locator(".today-slot")).toHaveJSProperty("offsetHeight", 0);
 
       release();
       await expect(resume).toHaveAttribute("aria-busy", "false");
