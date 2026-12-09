@@ -663,10 +663,10 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/sync/owner/](../../services/frontend/src/features/sync/owner/)**
 
-- [guard.ts](../../services/frontend/src/features/sync/owner/guard.ts) — Compara a sessão de cada página servida com o dono das leituras do aparelho, apaga as leituras das outras contas e, quando a conta sai ou muda, o leitor e seus caches, e recarrega as abas que ficaram com a conta anterior.
+- [guard.ts](../../services/frontend/src/features/sync/owner/guard.ts) — Compara a sessão de cada página servida com o dono das leituras do aparelho, apaga as leituras das outras contas e, quando a conta sai ou muda, o leitor e seus caches, refaz essa retirada enquanto a marca de limpeza pendente existir e recarrega as abas que ficaram com a conta anterior.
 - [index.ts](../../services/frontend/src/features/sync/owner/index.ts) — Expõe a guarda, a limpeza, o registro do dono, a sessão do leitor e a consulta da conta da sessão.
 - [purge.ts](../../services/frontend/src/features/sync/owner/purge.ts) — Retira o Service Worker do leitor, seus caches e o cache de ícones parados `atlas-glyphs:*` e apaga as bibliotecas e as marcas de download das outras contas.
-- [record.ts](../../services/frontend/src/features/sync/owner/record.ts) — Guarda no aparelho a última sessão confirmada pelo servidor, com cópia em memória quando o armazenamento falha.
+- [record.ts](../../services/frontend/src/features/sync/owner/record.ts) — Guarda no aparelho a última sessão confirmada pelo servidor e a marca da retirada do leitor ainda pendente, com cópia em memória quando o armazenamento falha.
 - [resolve.ts](../../services/frontend/src/features/sync/owner/resolve.ts) — Resolve a sessão do leitor pela API quando há rede e, sem rede, pelo dono registrado, e a aplica à página, e informa a conta atual da sessão, vazia sem sessão e ausente sem resposta.
 
 **[features/sync/profile/](../../services/frontend/src/features/sync/profile/)**

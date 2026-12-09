@@ -1,7 +1,7 @@
 import { studentId } from "~/features/identity/session/scope";
 import { readerPath } from "~/features/sync/worker/policy";
 import { dropLibraries, dropReader } from "./purge";
-import { ownerKey, readOwner, writeOwner } from "./record";
+import { markPurge, ownerKey, purgePending, readOwner, writeOwner } from "./record";
 
 let pending: Promise<void> = Promise.resolve();
 
@@ -19,9 +19,15 @@ export function guardOffline(restricted: boolean) {
 
 export function settle(current: string, restricted: boolean) {
   const previous = readOwner();
-  const leaving = (!!previous && previous !== current) || (restricted && !current);
+  const changed = !!previous && previous !== current;
+  const leaving = changed || (restricted && !current) || purgePending();
 
   writeOwner(current);
+
+  if (leaving) {
+    markPurge(true);
+  }
+
   pending = pending.then(() => clean(current, previous, leaving));
 
   return pending;
@@ -46,7 +52,7 @@ async function clean(current: string, previous: string | undefined, leaving: boo
   try {
     await Promise.all([
       dropLibraries(current, previous),
-      leaving ? dropReader() : undefined,
+      leaving ? dropReader().then(() => markPurge(false)) : undefined,
     ]);
   } catch {
     return;

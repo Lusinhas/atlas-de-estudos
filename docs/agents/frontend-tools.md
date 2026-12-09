@@ -168,7 +168,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/sync/worker/](../../services/frontend/tests/sync/worker/)
 
-- [owner.test.ts](../../services/frontend/tests/sync/worker/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira e que o leitor resolve a própria sessão.
+- [owner.test.ts](../../services/frontend/tests/sync/worker/owner.test.ts) — Confere que a saída ou a troca de conta retira o leitor, os caches, as bibliotecas e as marcas de download da conta anterior, que entrar depois de visitar conserva o leitor público, que a instalação protegida sempre o retira, que a limpeza interrompida por uma navegação fica marcada e é refeita na página seguinte e que o leitor resolve a própria sessão.
 - [policy.test.ts](../../services/frontend/tests/sync/worker/policy.test.ts) — Confere as rotas por aula, a lista de recursos públicos permitidos, o ícone personalizado guardado junto com o leitor, o leitor buscado sem cookies e recusado com dados de conta e o download das imagens das alternativas sem duplicação nem credenciais editoriais.
 - [prepare.test.ts](../../services/frontend/tests/sync/worker/prepare.test.ts) — Confere que uma falha passageira do servidor tira do cache só a aula pedida e que um leitor com dados de conta apaga todo o cache do leitor.
 - [request.test.ts](../../services/frontend/tests/sync/worker/request.test.ts) — Confere que o pedido ao service worker termina com a resposta, falha quando o worker é substituído e desiste depois da espera.

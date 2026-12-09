@@ -1,5 +1,5 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
-import { token } from "~/platform/browser";
+import { settled, token } from "~/platform/browser";
 
 test("as setas e os seletores do Swagger usam os desenhos do Atlas", async ({
   page,
@@ -105,6 +105,7 @@ test("no celular, o menu da documentação fecha com Escape, toque fora e histó
 });
 
 async function tapBeside(page: Page, drawer: Locator) {
+  await settled(drawer);
   const edge = await drawer.boundingBox();
   const size = page.viewportSize();
 

@@ -232,7 +232,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - [plan.test.ts](../../tests/suites/platform/alerts/plan.test.ts) — Confere o escopo das consultas agregadas por host e Worker e a rejeição de valores inválidos antes de formar o SQL.
     - **browser/**
 
-      - [index.ts](../../tests/suites/platform/browser/index.ts) — Expõe a leitura de tokens de CSS compartilhada pelas jornadas.
+      - [index.ts](../../tests/suites/platform/browser/index.ts) — Expõe a leitura de tokens de CSS e a espera pelo fim das animações, compartilhadas pelas jornadas.
+      - [motion.ts](../../tests/suites/platform/browser/motion.ts) — Espera, com `settled`, que as animações de um elemento terminem antes de medir sua posição, como a gaveta do menu ao entrar.
       - [tokens.ts](../../tests/suites/platform/browser/tokens.ts) — Resolve tokens de CSS em valores calculados, com `resolved` para qualquer propriedade e `token` para a cor de um token, usados no lugar das cópias locais de cada cenário.
     - **database/**
 
