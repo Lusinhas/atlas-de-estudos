@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
+import { Done } from "./marks";
 
 interface LineProps {
   href: string;
@@ -11,6 +12,7 @@ interface LineProps {
   status?: ReactNode;
   action?: boolean;
   current?: boolean;
+  done?: boolean;
 }
 
 type Datum = [term: string, value: ReactNode, icon?: string];
@@ -18,7 +20,7 @@ type Datum = [term: string, value: ReactNode, icon?: string];
 export type Count = [value: number, singular: string, plural: string];
 
 export function Line(props: LineProps) {
-  const { href, title, marker, detail, meta, status, current } = props;
+  const { href, title, marker, detail, meta, status, current, done } = props;
 
   return (
     <a
@@ -26,14 +28,16 @@ export function Line(props: LineProps) {
       href={href}
       data-invert=""
       data-action={props.action || undefined}
+      data-done={done || undefined}
       aria-current={current ? "page" : undefined}
     >
       <span className="st-index" aria-hidden="true">
-        {marker}
+        {done ? <Done /> : marker}
       </span>
       <span className="st-line">
         <span className="st-text">
           <strong>{title}</strong>
+          {done && <span className="visually-hidden">Concluída</span>}
           {detail && <small>{detail}</small>}
         </span>
         {(meta || status) && (

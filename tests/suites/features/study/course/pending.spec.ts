@@ -1,4 +1,4 @@
-import { expect } from "@playwright/test";
+import { expect, type Locator } from "@playwright/test";
 import { reading } from "~/features/study/support/lessons";
 import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
@@ -15,6 +15,8 @@ test("enquanto o caderno não responde, o curso e o treino não oferecem Começa
 
   await page.goto(`${site.origin}/aulas/matematica`);
   await expect(placeholder).toBeVisible();
+  await expect(placeholder).not.toHaveAttribute("aria-busy", /./u);
+  expect(await sweep(placeholder)).toBe("none");
   await expect(head.getByRole("link", { name: /^Começar/u })).toHaveCount(0);
   await expect(
     page.getByRole("complementary", { name: "Sobre o curso" }),
@@ -53,3 +55,7 @@ test("o cabeçalho da aula traz etiquetas rotuladas e as questões desde o HTML"
   release();
   await expect(chips.filter({ hasText: "Questões: 3" })).toHaveCount(1);
 });
+
+function sweep(target: Locator) {
+  return target.evaluate((node) => getComputedStyle(node, "::after").content);
+}

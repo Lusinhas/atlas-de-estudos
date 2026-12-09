@@ -84,6 +84,10 @@
   flex: none;
 }
 
+.st-row[data-done] .st-text > strong {
+  color: var(--text-soft);
+}
+
 .st-row[data-action] strong {
   color: var(--link);
 }
@@ -132,14 +136,12 @@
   translate: 3px 0;
 }
 
-@media (max-width: 720px) {
-  .st-row .st-done-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+@media (max-width: 479px) {
+  .st-row .st-text > strong {
+    display: -webkit-box;
+    white-space: normal;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
   }
 }
 
