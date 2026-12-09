@@ -22,7 +22,7 @@
 }
 
 .pr-next-actions > .quiet:first-child:has(~ .pr-turns) {
-  margin-inline-end: auto;
+  margin-inline: calc(-1 * var(--space-3)) auto;
 }
 
 .pr-turns > .button:not([aria-disabled="true"]):hover > .icon:first-child {
@@ -50,6 +50,6 @@
   }
 
   .pr-next-actions > .quiet:first-child:has(~ .pr-turns) {
-    margin-inline-end: 0;
+    margin-inline: 0;
   }
 }

@@ -120,6 +120,11 @@ test("o próximo passo da questão junta anterior e próxima numa linha a partir
       Math.abs(back.y + back.height / 2 - (next.y + next.height / 2)),
     ).toBeLessThanOrEqual(1);
     expect(back.x + back.width).toBeLessThan(previous.x);
+    const [icon, heading] = await Promise.all([
+      step.getByRole("link", { name: "Voltar à lista" }).locator("svg").boundingBox(),
+      step.getByRole("heading", { name: "Próximo passo" }).boundingBox(),
+    ]);
+    expect(Math.abs((icon?.x ?? 0) - (heading?.x ?? 0))).toBeLessThanOrEqual(2);
   }
 
   const overflow = await step.evaluate((node) => node.scrollWidth - node.clientWidth);
