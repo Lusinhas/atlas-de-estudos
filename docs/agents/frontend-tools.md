@@ -142,14 +142,14 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/disciplines/form/](../../services/frontend/tests/disciplines/form/)
 
-- [collections.test.ts](../../services/frontend/tests/disciplines/form/collections.test.ts) — Confere que as coleções de estrutura vêm antes das aulas, que a categoria da disciplina é uma lista obrigatória e que a etapa escolhe a disciplina.
+- [collections.test.ts](../../services/frontend/tests/disciplines/form/collections.test.ts) — Confere que as coleções de estrutura vêm antes das aulas, que a categoria da disciplina é uma lista obrigatória e que a etapa escolhe a disciplina e que o vínculo da aula é uma caixa de combinação com nome e contexto, sem lista nativa nem identificador.
 - [fields.test.ts](../../services/frontend/tests/disciplines/form/fields.test.ts) — Confere o identificador somente leitura depois da criação, o aviso sem categorias, o erro ao lado do campo, os tipos de descrição e posição e as mensagens da API por campo.
 - [fixture.ts](../../services/frontend/tests/disciplines/form/fixture.ts) — Reúne as categorias cadastradas e a renderização de um campo do editor.
 - [records.test.ts](../../services/frontend/tests/disciplines/form/records.test.ts) — Confere as contagens, a categoria e a disciplina nas listagens e as linhas que criam o filho com o vínculo preenchido.
 
 #### [tests/disciplines/grid/](../../services/frontend/tests/disciplines/grid/)
 
-- [layout.test.ts](../../services/frontend/tests/disciplines/grid/layout.test.ts) — Garante que cada linha da grade de campos de todos os recursos termina na mesma borda e que nenhum campo fica de fora, e que o vínculo mostra o nome do registro, aceita o identificador colado ou fora das sugestões e separa nomes repetidos pelo identificador.
+- [layout.test.ts](../../services/frontend/tests/disciplines/grid/layout.test.ts) — Garante que cada linha da grade de campos de todos os recursos termina na mesma borda e que nenhum campo fica de fora, e que o vínculo mostra o nome e o contexto do registro sem o identificador, aceita o identificador colado e filtra as opções sem diferenciar acentos.
 
 #### [tests/disciplines/picker/](../../services/frontend/tests/disciplines/picker/)
 
@@ -163,6 +163,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [quick.test.ts](../../services/frontend/tests/editor/records/quick.test.ts) — Confere a pergunta rápida do editor: alternativas com letra, remoção ao apagar tudo, aviso do que falta e a correta marcada no formulário.
 - [revisions.test.ts](../../services/frontend/tests/editor/records/revisions.test.ts) — Confere que a revisão do texto mantém a ordem publicada e os vínculos das alternativas e que os tipos renderizados preservam o contrato dos valores.
+- [texts.test.ts](../../services/frontend/tests/editor/records/texts.test.ts) — Confere que os textos de apoio voltam aos mesmos blocos sem mudança, que a edição grava título e parágrafos, que o editor mostra campos em vez de JSON e que a coluna **Tipo** dos arquivos usa nomes legíveis.
 - [values.test.ts](../../services/frontend/tests/editor/records/values.test.ts) — Confere que blocos ricos e metadados de alternativas sobrevivem a edições alheias, que limpar a data envia `null` e que o gabarito importado continua selecionado.
 
 #### [tests/editor/request/](../../services/frontend/tests/editor/request/)
@@ -246,7 +247,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [booklets.test.ts](../../services/frontend/tests/practice/routing/booklets.test.ts) — Confere a tradução das seleções, a variante e a página pedidas e o contexto do caderno da prova na questão aberta.
 - [fixture.ts](../../services/frontend/tests/practice/routing/fixture.ts) — Reúne a origem e a posição na lista filtrada usadas pelos cenários da navegação da prática.
 - [listings.test.ts](../../services/frontend/tests/practice/routing/listings.test.ts) — Confere a leitura única de cada listagem, os títulos das páginas de questão, modelo e repertório e a proposta cujo endereço repete uma chave de objeto.
-- [neighbors.test.ts](../../services/frontend/tests/practice/routing/neighbors.test.ts) — Confere a consulta única às questões vizinhas, o link da lista quando a questão saiu dos resultados e o primeiro caderno de uma banca e ano.
+- [neighbors.test.ts](../../services/frontend/tests/practice/routing/neighbors.test.ts) — Confere a consulta única às questões vizinhas, o link da lista quando a questão saiu dos resultados, os links sem `lista` vazio, a questão sem contexto que percorre o banco inteiro com **Voltar ao banco** e o primeiro caderno de uma banca e ano.
 
 #### [tests/practice/simulation/](../../services/frontend/tests/practice/simulation/)
 
@@ -262,9 +263,9 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ### [tests/question/](../../services/frontend/tests/question/)
 
 - [attempt.test.ts](../../services/frontend/tests/question/attempt.test.ts) — Confere que a resposta e o motivo do erro de uma questão são lidos pela chave, sem percorrer todas as respostas do caderno.
-- [group.test.ts](../../services/frontend/tests/question/group.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
+- [group.test.ts](../../services/frontend/tests/question/group.test.ts) — Confere a folha da questão com cabeçalho, bolhas e nome acessível, as marcas, a legenda **Escolha uma alternativa**, o gabarito mostrado uma só vez e o retorno depois da correção e que uma tentativa sem sucesso não revela o gabarito.
 - [note.test.ts](../../services/frontend/tests/question/note.test.ts) — Confere que salvar a anotação da questão sobre um texto mudado em outro aparelho guarda uma cópia e que salvar sobre o texto aberto não cria cópia.
-- [option.test.ts](../../services/frontend/tests/question/option.test.ts) — Confere a regra única de correção das alternativas e a mesma marcação para botão de opção, somatória e gabarito.
+- [option.test.ts](../../services/frontend/tests/question/option.test.ts) — Confere a regra única de correção das alternativas e a mesma marcação para botão de opção, somatória e gabarito, dentro de um grupo com legenda visível.
 
 ### [tests/scene/](../../services/frontend/tests/scene/)
 

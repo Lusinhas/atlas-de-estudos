@@ -158,7 +158,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/admin/students/](../../services/frontend/src/features/admin/students/)**
 
 - [index.ts](../../services/frontend/src/features/admin/students/index.ts) — Expõe as contas, as políticas de acesso e suas consultas.
-- [model.ts](../../services/frontend/src/features/admin/students/model.ts) — Consulta a página de contas com a busca por e-mail e as políticas de acesso e descreve a situação de cada conta.
+- [model.ts](../../services/frontend/src/features/admin/students/model.ts) — Consulta a página de contas com a busca por e-mail e as políticas de acesso e descreve a situação de cada conta, sem a verificação pendente quando a política não exige verificação de e-mail.
 - [panel.tsx](../../services/frontend/src/features/admin/students/panel.tsx) — Apresenta **Contas cadastradas** com a contagem, a busca por e-mail, a tabela de e-mail, cargo e situação ou o estado vazio conforme a busca e a paginação, seguidas do cadastro de conta.
 - [settings.tsx](../../services/frontend/src/features/admin/students/settings.tsx) — Apresenta em **Políticas de acesso** a caixa **Acesso à plataforma**, com as chaves de acesso obrigatório, cadastro público e confirmação de e-mail, trava as que o ambiente define, com o aviso correspondente, e grava só as editáveis por **Salvar configurações**, no rodapé da caixa.
 - [accounts.tsx](../../services/frontend/src/features/admin/students/accounts.tsx) — Apresenta a caixa **Criar conta**, para estudantes, editores e administradores, com **E-mail**, **Cargo** e **Senha** na grade de campos e o envio no rodapé da caixa, e desenha cada conta como linha da tabela, com a situação em marca neutra e **Editar acesso**, que abre uma janela para mudar o cargo ou desativar a conta numa chave.
@@ -221,7 +221,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/fields/](../../services/frontend/src/features/editor/fields/)**
 
 - [index.ts](../../services/frontend/src/features/editor/fields/index.ts) — Reúne o campo editorial, o esquema dos tipos de material e os conversores de valores do formulário.
-- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de cada campo, com a largura recebida da grade, preenche o valor inicial e a dica recebida, marca o erro, entrega os vínculos de prova, etapa e instituição ao campo de `relation` e abre o teclado numérico nos campos de número.
+- [input.tsx](../../services/frontend/src/features/editor/fields/input.tsx) — Escolhe o controle de cada campo, com a largura recebida da grade, preenche o valor inicial e a dica recebida, marca o erro, entrega os vínculos de prova, etapa e instituição ao campo de `relation`, os textos de apoio da proposta ao editor de textos e abre o teclado numérico nos campos de número.
 - [schema.ts](../../services/frontend/src/features/editor/fields/schema.ts) — Declara rótulos, rótulos próprios de cada recurso, campos por recurso, inclusive a pergunta rápida das aulas, e os obrigatórios das categorias, disciplinas e etapas, e tipos de entrada, inclusive a descrição em texto simples.
 - [blocks.ts](../../services/frontend/src/features/editor/fields/blocks.ts) — Converte blocos de parágrafo em texto e reúne as alternativas de A a E.
 - [values.ts](../../services/frontend/src/features/editor/fields/values.ts) — Compara o formulário com a versão-base e envia apenas os campos, alternativas, publicações, ícones e a pergunta rápida alterados.
@@ -252,19 +252,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/layout/index.ts) — Expõe o componente que decide entre o acesso da equipe e as páginas da área editorial.
 - [editor.tsx](../../services/frontend/src/features/editor/layout/editor.tsx) — Escolhe, a partir da sessão, da seção e da operação, entre o acesso da equipe, a **Visão geral**, as ferramentas, a edição das pistas, o formulário de um registro e a listagem da coleção, sempre dentro da moldura editorial.
 - [shell.tsx](../../services/frontend/src/features/editor/layout/shell.tsx) — Compõe cada página editorial na moldura de configurações, sempre na coluna larga, para que o título não mude de lugar entre os itens do menu, com o título também na aba do navegador, terminado pelo nome do site, o caminho dos registros, **Criar registro** no cabeçalho e as abas **Registro** e **Pistas** da questão. As abas Registro e Pistas pintam a seleção com `paintTabs`, que desliza entre as páginas, e a moldura liga a saída da sessão editorial pelo menu da conta.
-- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define o título, a descrição e a área de cada página editorial, a começar pela **Visão geral**, e o caminho dos registros, que termina no título do registro ou em **Pistas**. Também indica quando o cabeçalho oferece **Criar registro** e quando a questão mostra suas abas.
+- [heading.tsx](../../services/frontend/src/features/editor/layout/heading.tsx) — Define o título, a descrição e a área de cada página editorial, a começar pela **Visão geral**, e o caminho dos registros, que termina no título do registro ou em **Pistas**. Dá à página de registro novo o nome da coleção, como **Nova questão**. Também indica quando o cabeçalho oferece **Criar registro**, inclusive em Instituições e Arquivos, e quando a questão mostra suas abas.
 
 **[features/editor/navigation/](../../services/frontend/src/features/editor/navigation/)**
 
 - [index.ts](../../services/frontend/src/features/editor/navigation/index.ts) — Expõe as seções editoriais, os grupos da equipe, o menu da área editorial e a busca e a paginação das listas.
-- [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara o título, o ícone e a descrição de cada coleção, ferramenta e página de acesso, a cor de área das coleções e a ordem das coleções que aceitam cadastro, com categorias, disciplinas e etapas antes das aulas.
+- [sections.ts](../../services/frontend/src/features/editor/navigation/sections.ts) — Declara o título, o ícone e a descrição de cada coleção, ferramenta e página de acesso, a cor de área das coleções e a ordem das coleções que aceitam cadastro, com categorias, disciplinas e etapas antes das aulas, as coleções que criam na própria página (Instituições e Arquivos) e o endereço de criação de cada uma.
 - [groups.ts](../../services/frontend/src/features/editor/navigation/groups.ts) — Monta os grupos da equipe, **Administração**, **Coleções** e **Ferramentas**, e reserva **Auditoria** e o grupo **Acesso**, que termina em **Seções do site** e **Identidade do site**, aos administradores ou ao cargo ainda desconhecido. Compõe o menu **Área editorial**, ausente sem sessão editorial, com a busca **Buscar na área editorial** e o grupo **Conta**, que leva às páginas de **Minha conta** na sessão de estudante da equipe ou à **Conta editorial** na sessão editorial própria. Na sessão editorial própria, o menu entrega também a conta do pé do menu lateral, montada por `staffAccount` de `~/ui/settings`: o usuário, o papel **Área editorial**, **Conta editorial** e **Sair da área editorial**.
 - [toolbar.tsx](../../services/frontend/src/features/editor/navigation/toolbar.tsx) — Oferece a busca das listas editoriais pela barra de filtros compartilhada, sem facetas, e a paginação com **Anterior**, **Próxima** e a página atual.
 
 **[features/editor/overview/](../../services/frontend/src/features/editor/overview/)**
 
 - [index.ts](../../services/frontend/src/features/editor/overview/index.ts) — Expõe o menu **Criar registro**, o carregador e a página **Visão geral**.
-- [create.tsx](../../services/frontend/src/features/editor/overview/create.tsx) — Abre no cabeçalho da **Visão geral** o menu **Criar registro**, com um link de cadastro para cada coleção do acervo.
+- [create.tsx](../../services/frontend/src/features/editor/overview/create.tsx) — Abre no cabeçalho da **Visão geral** o menu **Criar registro**, com um link de cadastro para cada coleção, inclusive Instituições e Arquivos.
 - [model.ts](../../services/frontend/src/features/editor/overview/model.ts) — Consulta o total de cada coleção, que fica vazio quando a contagem falha, e, para administradores, as seis alterações mais recentes do histórico.
 - [page.tsx](../../services/frontend/src/features/editor/overview/page.tsx) — Apresenta a **Visão geral** com a tabela de registros por coleção, com **Criar** nas coleções do acervo, os atalhos para importar e exportar e, para administradores, as alterações recentes com o link para o histórico completo ou o estado vazio.
 
@@ -273,14 +273,15 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/records/index.ts) — Expõe a listagem, a tabela, as colunas e as ações de cada linha e a preparação dos dados de cada registro.
 - [catalog.tsx](../../services/frontend/src/features/editor/records/catalog.tsx) — Põe o cadastro rápido acima da seção da coleção, que reúne a busca da barra de filtros, exceto nas instituições, a contagem no título da caixa, a tabela, o estado vazio conforme a busca e a paginação.
 - [table.tsx](../../services/frontend/src/features/editor/records/table.tsx) — Desenha a tabela densa da coleção: o registro na primeira coluna, com miniatura, link e detalhe; as colunas próprias da coleção, com a situação em marca neutra, atalhos em botões discretos com seta, que chegam a 44 px no toque, e travessão nos valores ausentes; e as ações da linha, que terminam no sinal **Editar**, um botão pequeno e discreto com o ícone de edição, oculto aos leitores de tela porque o link da linha já leva ao registro.
-- [columns.ts](../../services/frontend/src/features/editor/records/columns.ts) — Declara o título da primeira coluna e as colunas de cada coleção, como ícone, contagens, categoria, disciplina, formato, com os nomes editoriais dos formatos de aula e de questão, como **Aula**, situação, prova e instituição, com as contagens de disciplinas e etapas por extenso, como **1 disciplina**, que levam à família no registro, e as ações **Nova disciplina** e **Nova etapa**, que abrem o novo registro com o vínculo preenchido.
+- [columns.ts](../../services/frontend/src/features/editor/records/columns.ts) — Declara o título da primeira coluna e as colunas de cada coleção, como ícone, contagens, categoria, disciplina, formato, com os nomes editoriais dos formatos de aula e de questão, como **Aula**, o tipo de arquivo por extenso, como **Imagem SVG**, situação, prova e instituição, com as contagens de disciplinas e etapas por extenso, como **1 disciplina**, que levam à família no registro, e as ações **Nova disciplina** e **Nova etapa**, que abrem o novo registro com o vínculo preenchido.
 - [display.ts](../../services/frontend/src/features/editor/records/display.ts) — Prepara o título, o detalhe e a miniatura de cada registro, com o trecho do enunciado nas questões e o identificador nas coleções de estrutura, além do título do registro aberto, da sigla da instituição e da conversão de valores em texto.
 
 **[features/editor/relation/](../../services/frontend/src/features/editor/relation/)**
 
 - [index.ts](../../services/frontend/src/features/editor/relation/index.ts) — Expõe o campo de vínculo e as sugestões nomeadas.
-- [field.tsx](../../services/frontend/src/features/editor/relation/field.tsx) — Mostra no campo de vínculo o nome do registro, sugere os registros pelo nome com o identificador como texto secundário, grava o identificador num campo oculto e põe o identificador do registro escolhido na dica.
-- [options.ts](../../services/frontend/src/features/editor/relation/options.ts) — Nomeia cada sugestão, com a disciplina nas etapas e a instituição e o ano nas provas, acrescenta o identificador aos nomes repetidos e traduz o texto digitado no identificador, aceitando também um identificador colado ou fora das sugestões.
+- [field.tsx](../../services/frontend/src/features/editor/relation/field.tsx) — Mostra no campo de vínculo o nome do registro, guarda o registro escolhido num campo oculto e, sem vínculo, orienta a escolher na lista ou buscar pelo nome, sem expor o identificador.
+- [list.tsx](../../services/frontend/src/features/editor/relation/list.tsx) — Desenha o campo de vínculo como caixa de combinação com seta, abre a lista própria de opções com o nome e o contexto em duas linhas, percorre as opções pelas setas, escolhe com Enter ou clique e fecha com Escape ou ao sair do campo.
+- [options.ts](../../services/frontend/src/features/editor/relation/options.ts) — Nomeia cada sugestão, com a disciplina nas etapas e a instituição e o ano nas provas, separa o nome do contexto para a lista, filtra as opções pelo texto digitado sem diferenciar acentos, percorre a lista em ciclo e traduz o texto digitado no identificador, aceitando também um identificador colado.
 - [search.ts](../../services/frontend/src/features/editor/relation/search.ts) — Busca no servidor, depois de uma pausa curta, as provas, unidades ou bancas que combinam com o texto digitado, guarda as opções já vistas e lê pelo identificador o registro vinculado que não veio na primeira página.
 
 **[features/editor/revision/](../../services/frontend/src/features/editor/revision/)**
@@ -299,10 +300,19 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [request.ts](../../services/frontend/src/features/editor/session/request.ts) — Lê os dados da API durante a renderização, executa as gravações do editor com o token CSRF pelo `json` compartilhado e fornece às telas o estado de envio e o aviso de resultado.
 - [route.ts](../../services/frontend/src/features/editor/session/route.ts) — Reconhece as coleções, inclusive `categorias`, `disciplinas` e `etapas`, o identificador no caminho ou no parâmetro histórico `id`, as ferramentas, como `politicas`, `secoes` e `identidade`, os endereços antigos da transferência e da senha e a edição de pistas de questões.
 
+**[features/editor/texts/](../../services/frontend/src/features/editor/texts/)**
+
+- [index.ts](../../services/frontend/src/features/editor/texts/index.ts) — Expõe o editor dos textos de apoio da proposta e a conversão entre blocos e textos.
+- [editor.tsx](../../services/frontend/src/features/editor/texts/editor.tsx) — Mostra **Textos de apoio** como lista de textos com **Adicionar texto**, grava os blocos num campo oculto só depois de uma mudança e mantém o valor original quando nada muda.
+- [item.tsx](../../services/frontend/src/features/editor/texts/item.tsx) — Apresenta cada texto com o título, o conteúdo em parágrafos, os blocos de imagem e fonte preservados com **Remover**, **Adicionar parágrafos** e **Remover texto**.
+- [labels.ts](../../services/frontend/src/features/editor/texts/labels.ts) — Descreve em português os blocos que não são parágrafos, como “Imagem: Escala” e “Fonte: Jornal”.
+- [model.ts](../../services/frontend/src/features/editor/texts/model.ts) — Separa os blocos em textos a cada título, junta os parágrafos seguidos num campo e devolve os mesmos blocos, com os parágrafos originais quando o texto não mudou.
+
 **[features/editor/utilities/](../../services/frontend/src/features/editor/utilities/)**
 
 - [index.ts](../../services/frontend/src/features/editor/utilities/index.ts) — Expõe o cadastro rápido de instituições e o envio de arquivos.
 - [panel.tsx](../../services/frontend/src/features/editor/utilities/panel.tsx) — Abre o formulário numa linha expansível acima da coleção, envia o cadastro da instituição ou o arquivo e oferece a edição do registro criado.
+- [reveal.ts](../../services/frontend/src/features/editor/utilities/reveal.ts) — Abre a linha expansível `#criar` e leva o foco a ela quando o endereço ou a ação **Criar registro** do cabeçalho e da **Visão geral** apontam para ela.
 - [fields.tsx](../../services/frontend/src/features/editor/utilities/fields.tsx) — Declara os campos do envio de arquivos e do cadastro de instituições com suas dicas.
 
 **[features/exams/](../../services/frontend/src/features/exams/)**
@@ -432,7 +442,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [field.tsx](../../services/frontend/src/features/identity/password/field.tsx) — Rotula o campo de senha e permite revelar e ocultar o valor com um botão associado ao campo. Numa senha nova, liga a digitação e o envio inválido à regra, descreve o campo pela regra desde o início e mantém parada a folha do celular com `useSteadySheet`.
 - [requirement.tsx](../../services/frontend/src/features/identity/password/requirement.tsx) — Mede o comprimento da senha nova, inclusive o tamanho máximo aceito, e desenha a regra numa abertura que só se desenrola quando há o que mostrar, com uma região discreta que anuncia o novo estado do comprimento.
 - [rule.ts](../../services/frontend/src/features/identity/password/rule.ts) — Guarda o estado da regra de uma senha nova: mostra a regra depois do primeiro caractere ou de um envio inválido, a recolhe quando o campo fica vazio e só anuncia o comprimento quando ele muda de faixa (curto, adequado ou longo demais).
-- [sheet.ts](../../services/frontend/src/features/identity/password/sheet.ts) — Prende a altura da janela de acesso no celular quando a senha nova recebe o foco ou é digitada, para que a regra se desenrole para baixo, dentro da folha, sem mover o campo, e solta a altura quando o envio é recusado, quando a janela fecha ou quando a tela deixa o tamanho de celular.
+- [sheet.ts](../../services/frontend/src/features/identity/password/sheet.ts) — Prende a altura da janela de acesso no celular quando a senha nova recebe o foco ou é digitada, já com a altura da regra quando ela cabe, para que a regra se desenrole para baixo, dentro da folha, sem mover o campo nem esconder **Criar conta**, e solta a altura quando o envio é recusado, quando a janela fecha ou quando a tela deixa o tamanho de celular.
 
 **[features/identity/screen/](../../services/frontend/src/features/identity/screen/)**
 
@@ -776,7 +786,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/practice/routing/](../../services/frontend/src/features/practice/routing/)**
 
 - [index.ts](../../services/frontend/src/features/practice/routing/index.ts) — Expõe a identificação das rotas de prática, os parâmetros públicos, o carregador de dados e o contexto de sequência da questão.
-- [context.ts](../../services/frontend/src/features/practice/routing/context.ts) — Calcula no servidor a sequência de uma questão aberta pela lista do banco (`lista`) ou por um caderno (`caderno`): posição, total e as questões anterior e seguinte, numa única chamada a `GET /api/questions/{id}/sequence` com os filtros da lista ou com `examId` do caderno; um 404 deixa só o link de volta.
+- [context.ts](../../services/frontend/src/features/practice/routing/context.ts) — Calcula no servidor a sequência de uma questão aberta pela lista do banco (`lista`) ou por um caderno (`caderno`): posição, total e as questões anterior e seguinte, numa única chamada a `GET /api/questions/{id}/sequence` com os filtros da lista ou com `examId` do caderno; um 404 deixa só o link de volta. Sem `lista` nem caderno, procura a questão no banco inteiro e, se não a encontra, deixa a página sem sequência.
 - [load.ts](../../services/frontend/src/features/practice/routing/load.ts) — Consulta os recursos do backend para provas, questões, redações e simulados conforme a URL, lê cada listagem uma vez, com as facetas que descrevem os filtros, junta às listagens da oficina as contagens das coleções, anexa à questão o contexto de sequência da lista ou do caderno e entrega o modelo, o repertório e a atividade em `{ model }`, `{ reference }` e `{ activity }`, para que o título da aba repita o título da página.
 - [query.ts](../../services/frontend/src/features/practice/routing/query.ts) — Traduz os parâmetros públicos da URL para o contrato da API, inclusive `bancas` dos modelos, e identifica caminhos de prática.
 
@@ -832,7 +842,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [index.ts](../../services/frontend/src/features/questions/notes/index.ts) — Expõe o painel **Minhas anotações** da questão.
 - [note.ts](../../services/frontend/src/features/questions/notes/note.ts) — Lê a anotação da questão depois da primeira troca do caderno da conta com `followRecords`, acompanha as mudanças seguintes sem apagar o texto em edição e grava a anotação com o título da prova e da questão em `storeNote`, que passa o texto aberto como base para guardar uma cópia quando outro aparelho mudou a anotação.
-- [panel.tsx](../../services/frontend/src/features/questions/notes/panel.tsx) — Mostra o campo e **Salvar anotação** na coluna lateral ou dobrados no lugar no celular, com o cabeçalho `.sheet-head`; enquanto o caderno não chega, o campo fica só para leitura com “Consultando o seu caderno…” e o botão indisponível, e o visitante vê **Entre para anotar**.
+- [panel.tsx](../../services/frontend/src/features/questions/notes/panel.tsx) — Mostra o campo e **Salvar anotação** na coluna lateral ou dobrados no lugar no celular, com o cabeçalho `.sheet-head`; enquanto o caderno não chega, o campo fica só para leitura com “Consultando o seu caderno…” e o botão indisponível, e o visitante vê **Entrar para anotar**.
 
 **[features/questions/reader/](../../services/frontend/src/features/questions/reader/)**
 
@@ -844,7 +854,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/questions/record/](../../services/frontend/src/features/questions/record/)**
 
 - [attempt.ts](../../services/frontend/src/features/questions/record/attempt.ts) — Mantém o estado da tentativa, restaura o registro salvo sem desfazer uma resposta que a pessoa já começou a mudar, executa a correção e grava no caderno o resultado, com o trecho do enunciado, a prova e o número da questão, e a marcação de revisão, só com sessão de estudante.
-- [feedback.tsx](../../services/frontend/src/features/questions/record/feedback.tsx) — Apresenta dentro da folha o resultado da correção com a marca de caneta, a escolha e o gabarito.
+- [feedback.tsx](../../services/frontend/src/features/questions/record/feedback.tsx) — Apresenta dentro da folha o resultado da correção com a marca de caneta e a escolha; o gabarito só aparece nas questões de soma e nas discursivas, porque as alternativas já o marcam.
 - [history.ts](../../services/frontend/src/features/questions/record/history.ts) — Espera a primeira troca do caderno da conta com `followRecords`, lê a tentativa já registrada e a relê a cada mudança, informa a espera e a indisponibilidade e converte a resposta salva em proposições e autoavaliação.
 - [index.ts](../../services/frontend/src/features/questions/record/index.ts) — Expõe o estado da tentativa, o retorno da correção e o formulário de autoavaliação.
 - [written.tsx](../../services/frontend/src/features/questions/record/written.tsx) — Coleta a resposta discursiva e a avaliação do próprio estudante.
@@ -853,14 +863,14 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [index.ts](../../services/frontend/src/features/questions/sheet/index.ts) — Expõe a folha da questão, o roteiro de navegação e o bloco **Próximo passo** da questão.
 - [paper.tsx](../../services/frontend/src/features/questions/sheet/paper.tsx) — Monta a questão numa única caixa de caderno de prova: cabeçalho com número, banca e ano, fase, caderno e posição, material de apoio, enunciado, alternativas e rodapé de ações.
-- [route.ts](../../services/frontend/src/features/questions/sheet/route.ts) — Deriva da lista do banco, do caderno ou da falta de contexto o caminho da página, **Voltar à lista** ou **Voltar ao caderno** com a âncora da linha, a questão anterior, a próxima e a posição.
+- [route.ts](../../services/frontend/src/features/questions/sheet/route.ts) — Deriva da lista do banco, do caderno ou da falta de contexto o caminho da página, **Voltar à lista**, **Voltar ao banco** ou **Voltar ao caderno** com a âncora da linha, a questão anterior, a próxima e a posição.
 - [steps.tsx](../../services/frontend/src/features/questions/sheet/steps.tsx) — Apresenta **Questão anterior**, a volta à lista ou ao caderno e **Próxima questão** no bloco **Próximo passo**.
 
 **[features/questions/solution/](../../services/frontend/src/features/questions/solution/)**
 
 - [explanation.tsx](../../services/frontend/src/features/questions/solution/explanation.tsx) — Apresenta a resolução comentada e sua atribuição, com a página separada da fonte por vírgula, dentro da área de correção.
 - [guidance.tsx](../../services/frontend/src/features/questions/solution/guidance.tsx) — Organiza pistas e resolução depois da folha da questão; o cabeçalho `.sheet-head` da resolução abre o painel, que abre sozinho quando o endereço termina em `#resolucao`, e o rótulo do botão troca com `.swap`.
-- [hints.tsx](../../services/frontend/src/features/questions/solution/hints.tsx) — Revela uma pista por vez em um painel com cabeçalho `.sheet-head` e fichas numeradas neutras, que desdobra cada item, informa quantas já apareceram e leva o foco à última pista ao concluir.
+- [hints.tsx](../../services/frontend/src/features/questions/solution/hints.tsx) — Revela uma pista por vez em um painel com cabeçalho `.sheet-head` e fichas numeradas neutras, que desdobra cada item, informa quantas já apareceram e leva o foco à última pista ao concluir; no celular, o botão ocupa a largura do painel.
 - [index.ts](../../services/frontend/src/features/questions/solution/index.ts) — Expõe a seção de orientação que reúne pistas e resolução.
 
 </details>
@@ -910,7 +920,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [field.tsx](../../services/frontend/src/features/reader/notes/field.tsx) — Apresenta o campo da anotação ou da resposta com o aviso de falha e o botão de salvar, que troca o rótulo por **Salvando…** no mesmo lugar, sem mudar de largura.
 - [focus.ts](../../services/frontend/src/features/reader/notes/focus.ts) — Leva o foco ao campo quando o painel abre, devolve o foco ao botão quando ele fecha e mantém Tab e Shift+Tab dentro do painel aberto.
 - [index.ts](../../services/frontend/src/features/reader/notes/index.ts) — Expõe o painel **Minhas anotações**, o campo, o botão de salvar e o rascunho usados pelos exercícios.
-- [panel.tsx](../../services/frontend/src/features/reader/notes/panel.tsx) — Abre **Minhas anotações** pelo botão **Anotações** do painel da etapa, junto ao botão ou como folha no celular, com o campo, a dica e **Salvar anotação**; marca 1 quando há anotação salva e mostra **Entre para anotar** ao visitante. Em leitores estreitos, o botão mostra só o ícone, com o nome acessível e a dica.
+- [panel.tsx](../../services/frontend/src/features/reader/notes/panel.tsx) — Abre **Minhas anotações** pelo botão **Anotações** do painel da etapa, junto ao botão ou como folha no celular, com o campo, a dica e **Salvar anotação**; marca 1 quando há anotação salva e mostra **Entrar para anotar** ao visitante. Em leitores estreitos, o botão mostra só o ícone, com o nome acessível e a dica.
 
 **[features/reader/progress/](../../services/frontend/src/features/reader/progress/)**
 
@@ -1342,7 +1352,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/writing/draft/](../../services/frontend/src/features/writing/draft/)**
 
 - [desk.tsx](../../services/frontend/src/features/writing/draft/desk.tsx) — Divide a página entre a proposta e o rascunho fixo no computador e, no celular, alterna as duas vistas pelo seletor **Proposta | Rascunho** com uma troca animada.
-- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Apresenta o rascunho num campo liso, sem pauta, com cabeçalho `.sheet-head`, o estado e a contagem de palavras numa linha `.meta`, **Salvar rascunho** para o estudante conectado e **Entre para salvar seu rascunho** para o visitante.
+- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Apresenta o rascunho num campo liso, sem pauta, com cabeçalho `.sheet-head`, o estado e a contagem de palavras numa linha `.meta`, **Salvar rascunho** para o estudante conectado e **Entrar para salvar o rascunho** para o visitante.
 - [index.ts](../../services/frontend/src/features/writing/draft/index.ts) — Expõe a mesa de escrita e o editor de rascunho da oficina.
 - [saving.ts](../../services/frontend/src/features/writing/draft/saving.ts) — Carrega o rascunho do caderno do estudante conectado e o salva sozinho 1,5 s depois da última digitação e ao esconder a página, além do salvamento explícito; para visitantes, não lê nem grava.
 - [status.ts](../../services/frontend/src/features/writing/draft/status.ts) — Deriva o estado do rascunho, inclusive o de visitante e a falha, que é o único com cor, o rótulo com a hora do último salvamento e a contagem de palavras.
@@ -1363,7 +1373,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/writing/model/](../../services/frontend/src/features/writing/model/)**
 
 - [index.ts](../../services/frontend/src/features/writing/model/index.ts) — Expõe a página do modelo comentado de redação.
-- [notes.tsx](../../services/frontend/src/features/writing/model/notes.tsx) — Compõe a coluna lateral do modelo com banca, ano, gênero, autor e nota, os comentários numerados num cabeçalho `.sheet-head` expansível e as fontes.
+- [notes.tsx](../../services/frontend/src/features/writing/model/notes.tsx) — Compõe a coluna lateral do modelo com gênero, autor e nota, sem repetir a banca e o ano do cabeçalho, os comentários numerados num cabeçalho `.sheet-head` expansível e as fontes.
 - [page.tsx](../../services/frontend/src/features/writing/model/page.tsx) — Apresenta a redação-modelo numa caixa de leitura com o cabeçalho **Texto do modelo**, o caminho pela oficina, as etiquetas rotuladas de banca, ano e tema e **Próximo passo** para outros modelos e propostas.
 
 **[features/writing/reader/](../../services/frontend/src/features/writing/reader/)**
@@ -1669,9 +1679,9 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [group.tsx](../../services/frontend/src/ui/question/group.tsx) — Apresenta a folha da questão das verificações, dos exercícios, da checagem rápida e do treino: cabeçalho **Questão 1 de 3**, ou um título legível com nota discreta, o estado depois da correção, o enunciado, as alternativas e o retorno dentro da folha.
 - [index.ts](../../services/frontend/src/ui/question/index.ts) — Expõe a folha, a alternativa, o conjunto de alternativas, as marcas de caneta, o retorno e o modelo das questões.
-- [marks.tsx](../../services/frontend/src/ui/question/marks.tsx) — Desenha as marcas de caneta da correção (círculo, visto e xis), com traço que se desenha uma vez, e o retorno com a escolha, o gabarito e a explicação.
+- [marks.tsx](../../services/frontend/src/ui/question/marks.tsx) — Desenha as marcas de caneta da correção (círculo, visto e xis), com traço que se desenha uma vez, e o retorno com a escolha e a explicação, sem repetir o gabarito marcado na alternativa.
 - [model.ts](../../services/frontend/src/ui/question/model.ts) — Define itens, alternativas e resultados das verificações e calcula com `gradeOf` a marca de cada alternativa a partir do gabarito, da escolha e do acerto, sem revelar um gabarito omitido.
-- [option.tsx](../../services/frontend/src/ui/question/option.tsx) — Renderiza a única alternativa do produto, em botão de opção ou caixa de seleção para a somatória, com a bolha de cartão-resposta, o círculo no erro e o rótulo **Gabarito**, usada pela questão, pelo simulado, pelo estudo e pelo leitor sem rede.
+- [option.tsx](../../services/frontend/src/ui/question/option.tsx) — Renderiza a única alternativa do produto, em botão de opção ou caixa de seleção para a somatória, com a bolha de cartão-resposta, o círculo no erro e o rótulo **Gabarito**, dentro de um grupo com a legenda visível **Escolha uma alternativa** ou a recebida, usada pela questão, pelo simulado, pelo estudo e pelo leitor sem rede.
 
 **[ui/scene/](../../services/frontend/src/ui/scene/)**
 

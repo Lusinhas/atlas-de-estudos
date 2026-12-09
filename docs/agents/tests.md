@@ -20,7 +20,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [window.spec.ts](../../tests/suites/features/access/dialog/window.spec.ts) — Confere que a entrada abre numa janela sobre a página e troca de etapa sem sair dela; que o botão Fechar, o fundo e o Voltar do navegador fecham a janela; que quem entra pela janela continua na mesma página, já com a sessão.
       - **password/**
         - [fields.ts](../../tests/suites/features/access/password/fields.ts) — Abre o cadastro com a inscrição liberada no D1 local e reúne a regra da senha nova e o tipo da instalação usados pelos cenários da senha.
-        - [motion.spec.ts](../../tests/suites/features/access/password/motion.spec.ts) — Confere que no celular, a folha do cadastro fica parada quando a regra aparece; que a regra aparece sem transição com movimento reduzido ou pausado.
+        - [motion.spec.ts](../../tests/suites/features/access/password/motion.spec.ts) — Confere que no celular, a folha do cadastro fica parada quando a regra aparece; que a 320 por 640 a folha guarda espaço para a regra, sem rolar por dentro e com **Criar conta** longe da borda; que a regra aparece sem transição com movimento reduzido ou pausado.
         - [rule.spec.ts](../../tests/suites/features/access/password/rule.spec.ts) — Confere que a regra da nova senha aparece ao digitar e se recolhe ao apagar; que um envio inválido mostra a regra junto do erro; que a criação de conta e a troca de senha da equipe usam a mesma regra.
     - **brand/**
       - **access/**
@@ -39,7 +39,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [identity.ts](../../tests/suites/features/brand/support/identity.ts) — Reúne a identidade de exemplo, localiza a marca da barra, desenha no navegador um PNG retangular para o envio, grava a identidade pela API com o token CSRF, espera o `PATCH` da página e entra com uma conta de cargo escolhido.
     - **disciplines/**
       - **catalog/**
-        - [create.spec.ts](../../tests/suites/features/disciplines/catalog/create.spec.ts) — Confere que a equipe cria uma categoria e uma disciplina com ícones e o site mostra os dois.
+        - [create.spec.ts](../../tests/suites/features/disciplines/catalog/create.spec.ts) — Confere que a equipe cria uma categoria e uma disciplina com ícones, escolhe a etapa da aula na caixa de combinação e o site mostra os dois.
         - [rename.spec.ts](../../tests/suites/features/disciplines/catalog/rename.spec.ts) — Confere que o nome de uma categoria editada chega à biblioteca e ao banco de questões.
       - **curriculum/**
         - [family.spec.ts](../../tests/suites/features/disciplines/curriculum/family.spec.ts) — Segue da tabela de categorias, pelo botão **1 disciplina**, para **Disciplinas desta categoria**, cria pelo registro uma disciplina com a categoria preenchida por `?categoria=` e, na disciplina ainda sem etapas, abre **Nova etapa nesta disciplina** com a disciplina preenchida.
@@ -67,12 +67,12 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [registration.spec.ts](../../tests/suites/features/enrollment/policy/registration.spec.ts) — Confere que o ambiente abre o cadastro e preserva a preferência salva pelo administrador.
         - [site.ts](../../tests/suites/features/enrollment/policy/site.ts) — Inicia uma instalação local com as políticas de cadastro, acesso e confirmação definidas pelas variáveis do ambiente.
       - **roles/**
-        - [roles.spec.ts](../../tests/suites/features/enrollment/roles/roles.spec.ts) — Cria um editor pela tabela de contas, entra com a mesma sessão de estudante na área editorial e confere a **Visão geral**, o bloqueio das contas, da auditoria e das seções do site, a documentação da API sem as rotas administrativas e o menu **Área editorial** sem os links de contas, seções do site e auditoria. No celular, a 320 px, confere que a situação **Verificação pendente** cabe na coluna do cartão da conta.
+        - [roles.spec.ts](../../tests/suites/features/enrollment/roles/roles.spec.ts) — Cria um editor pela tabela de contas, entra com a mesma sessão de estudante na área editorial e confere a **Visão geral**, o bloqueio das contas, da auditoria e das seções do site, a documentação da API sem as rotas administrativas e o menu **Área editorial** sem os links de contas, seções do site e auditoria. No celular, a 320 px e com a verificação exigida, confere que a situação **Verificação pendente** cabe na coluna do cartão da conta; sem a exigência, as contas aparecem como **Acesso ativo** e a busca diz **Buscar por e-mail**.
     - **entry/**
       - **editor/**
         - [check.spec.ts](../../tests/suites/features/entry/editor/check.spec.ts) — Abre a aula na área editorial, confere a pergunta rápida salva, recusa a alternativa com letra pulada, marca outra correta, confirma o gabarito gravado na API e vê as três alternativas no leitor.
-        - [choices.spec.ts](../../tests/suites/features/entry/editor/choices.spec.ts) — Abre uma questão na área editorial, confere que **Prova vinculada** mostra o nome do caderno com o identificador na dica e confere as alternativas com o campo **Opcional**, sem a lista **Gabarito** e com B marcada como correta, marca C pelo **Correta** da própria linha e verifica que **Salvar registro** grava `C` no gabarito lido pela API.
-        - [relation.spec.ts](../../tests/suites/features/entry/editor/relation.spec.ts) — Confere que, com mais de cem provas, o campo **Prova vinculada** busca no servidor uma prova fora da primeira página e grava o identificador dela.
+        - [choices.spec.ts](../../tests/suites/features/entry/editor/choices.spec.ts) — Abre uma questão na área editorial, confere que **Prova vinculada** mostra o nome do caderno, guarda o identificador só no campo oculto e confere as alternativas com o campo **Opcional**, sem a lista **Gabarito** e com B marcada como correta, marca C pelo **Correta** da própria linha e verifica que **Salvar registro** grava `C` no gabarito lido pela API.
+        - [relation.spec.ts](../../tests/suites/features/entry/editor/relation.spec.ts) — Confere que, com mais de cem provas, o campo **Prova vinculada** busca no servidor uma prova fora da primeira página, mostra a opção com o nome e o contexto sem o identificador, escolhe pelo teclado e grava o identificador no campo oculto.
         - [transfer.spec.ts](../../tests/suites/features/entry/editor/transfer.spec.ts) — Confere a área de importação vazia com os formatos e **Escolher arquivo**, o destaque e **Solte para enviar** enquanto um arquivo passa por cima, o nome, o tamanho e **Trocar arquivo** depois da escolha, com **Importar acervo** liberado, e o mesmo recuo dos dois lados em **Preparar exportação**.
       - **home/**
         - [questions.spec.ts](../../tests/suites/features/entry/home/questions.spec.ts) — Confere que os links das perguntas frequentes não quebram no meio do nome.
@@ -84,7 +84,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **protected/**
         - [login.spec.ts](../../tests/suites/features/entry/protected/login.spec.ts) — Confere que o login anuncia cada recusa no topo sem deslocar o botão Entrar.
         - [visit.spec.ts](../../tests/suites/features/entry/protected/visit.spec.ts) — Confere que o visitante conhece o Atlas e escolhe quando entrar; que o aviso fecha sozinho depois que o botão perde o foco.
+      - **proposal/**
+        - [texts.spec.ts](../../tests/suites/features/entry/proposal/texts.spec.ts) — Edita os textos de apoio da proposta em campos de título e conteúdo, acrescenta um texto e confere na API os blocos gravados, com a figura preservada.
       - **records/**
+        - [create.spec.ts](../../tests/suites/features/entry/records/create.spec.ts) — Confere **Criar registro em** para todas as coleções na **Visão geral**, a abertura do cadastro de instituição pela âncora e pela ação do cabeçalho e o título **Nova questão**.
         - [removal.spec.ts](../../tests/suites/features/entry/records/removal.spec.ts) — Confere que a exclusão de um registro pede confirmação e pode ser cancelada.
         - [search.spec.ts](../../tests/suites/features/entry/records/search.spec.ts) — Confere que a equipe busca uma aula, registra uma instituição e confere a auditoria.
       - **scenes/**
@@ -204,7 +207,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [address.ts](../../tests/suites/features/practice/context/address.ts) — Monta o endereço absoluto de uma página no site de teste da prática.
         - [list.spec.ts](../../tests/suites/features/practice/context/list.spec.ts) — Percorre a lista filtrada do banco a partir de uma questão, com posição, **Questão anterior**, **Próxima questão** e **Voltar à lista** com os filtros e a âncora, e grava a resposta sem o contexto no endereço, com a prova, o número e o trecho do enunciado.
         - [mistake.ts](../../tests/suites/features/practice/context/mistake.ts) — Responde a questão com a alternativa errada, escolhe o motivo **Cálculo** e espera o aviso **Motivo salvo.**, para os cenários de pistas e de sincronização.
-        - [visitor.spec.ts](../../tests/suites/features/practice/context/visitor.spec.ts) — Mostra ao visitante **Entrar para salvar**, **Entre para anotar**, o aviso de guardar o progresso e o rascunho sem gravação, e ao estudante conectado as ações do caderno.
+        - [visitor.spec.ts](../../tests/suites/features/practice/context/visitor.spec.ts) — Mostra ao visitante **Entrar para salvar**, **Entrar para anotar**, o aviso de guardar o progresso e o rascunho sem gravação, e ao estudante conectado as ações do caderno.
       - **drafts/**
         - [editor.ts](../../tests/suites/features/practice/drafts/editor.ts) — Escreve no rascunho da redação, mostra o editor e lê os rascunhos guardados no servidor.
         - [merge.spec.ts](../../tests/suites/features/practice/drafts/merge.spec.ts) — Confere que quando os dois aparelhos mudam o rascunho, nenhum dos textos se perde.
@@ -216,6 +219,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
       - **question/**
         - [hints.spec.ts](../../tests/suites/features/practice/question/hints.spec.ts) — Com um estudante conectado, desdobra as pistas em sequência, salva o motivo do erro, confere que ele volta marcado ao recarregar a questão e acompanha a classificação até o caderno de erros.
         - [saving.spec.ts](../../tests/suites/features/practice/question/saving.spec.ts) — Com um estudante conectado, segura a gravação no IndexedDB do caderno da conta e confere que **Registrar resposta** e **Salvar motivo** mantêm o foco, ficam indisponíveis por `aria-disabled` e gravam uma única vez.
+        - [sheet.spec.ts](../../tests/suites/features/practice/question/sheet.spec.ts) — Confere a legenda visível **Escolha uma alternativa** no lugar do fio, o gabarito mostrado uma só vez depois da resposta, as ações numa linha a 1024 px e, no celular, as ações dos painéis na mesma largura.
         - [support.spec.ts](../../tests/suites/features/practice/question/support.spec.ts) — Recolhe e reabre o material de apoio pelo teclado, com transição e com movimento reduzido.
       - **review/**
         - [answer.spec.ts](../../tests/suites/features/practice/review/answer.spec.ts) — Com um estudante conectado, registra a resposta sem perder a marca de revisão feita em outra aba, que fica na seleção em cinza suave, confere as cores e as marcas de caneta da correção e mantém o foco do motivo do erro dentro da folha.
@@ -298,7 +302,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [title.spec.ts](../../tests/suites/features/study/questions/title.spec.ts) — Confere que a questão do treino mantém o título legível e a conclusão reversível.
       - **quiz/**
         - [cards.spec.ts](../../tests/suites/features/study/quiz/cards.spec.ts) — Confere a explicação inicial da verificação com dados e **Iniciar verificação** abaixo dela, uma folha por questão, o contador de respostas, o estado no cabeçalho de cada folha, a marca da escolha errada e o resumo da nota.
-        - [recall.spec.ts](../../tests/suites/features/study/quiz/recall.spec.ts) — Confere que a pergunta rápida corrige no aparelho, mostra o retorno com o gabarito e a explicação, leva o foco ao retorno, permite responder de novo e não altera a verificação da aula.
+        - [recall.spec.ts](../../tests/suites/features/study/quiz/recall.spec.ts) — Confere que a pergunta rápida corrige no aparelho, mostra o retorno com a explicação, com o gabarito só na alternativa, leva o foco ao retorno, permite responder de novo e não altera a verificação da aula.
       - **reader/**
         - [opening.spec.ts](../../tests/suites/features/study/reader/opening.spec.ts) — Segue a abertura da unidade pela sequência de estudo até a primeira aula e confere o texto sem rolagem interna.
       - **reading/**
