@@ -61,7 +61,7 @@
 - Dentro de cada crate, organize o `src/` por papel técnico: `routes/` monta os roteadores, `handlers/` extrai o pedido HTTP e monta a resposta, `services/` guarda as regras, `queries/` reúne o SQL e as instruções do D1 e `models/` define os tipos e a serialização. Em `functionality`, cada papel tem uma pasta por domínio (`accounts`, `catalog`, `editor`, `library` e `notebook`). Use só os papéis que a crate precisa.
 - No frontend, separe a composição da aplicação em `application/`, as funcionalidades em `features/` os componentes compartilhados em `ui/` e as folhas de estilo em `styles/`.
 - No frontend, use `~/` para importar ou reexportar módulos de outra parte de `src/`. Use `./` para arquivos do mesmo diretório e seus descendentes.
-- No Rust, deixe referências qualificadas únicas no local e importe símbolos repetidos no início do módulo. Conte referências em todo o arquivo, inclusive em assinaturas, atributos, derives e macros. Mantenha imports agrupados e glob no início do módulo.
+- No Rust, importe com `use` no início do módulo os caminhos que pesariam na leitura se escritos no local, como `rusqlite::types::ValueRef::Integer(number)` dentro de um `match`, mesmo quando aparecem uma só vez. Mantenha o caminho qualificado no local só quando ele acrescenta clareza: para desfazer uma ambiguidade entre nomes iguais ou numa chamada avulsa e conhecida, como `std::mem::take`. Mantenha imports agrupados e glob no início do módulo.
 
 ## Verificar e entregar
 
