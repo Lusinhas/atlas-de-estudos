@@ -9,7 +9,7 @@ test("a página inicial mantém o cabeçalho operável pelo teclado", async ({ p
   await page.goto("/");
 
   await expect(page.getByRole("main").getByRole("heading", { level: 1 })).toContainText(
-    /estudos/i,
+    /vestibular/i,
   );
   await page.keyboard.press("Tab");
 
