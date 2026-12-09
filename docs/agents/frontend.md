@@ -337,13 +337,18 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/home/index.ts) — Compõe o Início numa só coluna de caixas: o painel de estudo para quem já entrou ou a apresentação do Atlas, os caminhos e as perguntas frequentes. A apresentação e os caminhos só pedem conta quando a instalação exige login, e a pergunta sobre a conta muda para quem entrou.
 
+**[features/home/recent/](../../services/frontend/src/features/home/recent/)**
+
+- [index.ts](../../services/frontend/src/features/home/recent/index.ts) — Expõe a leitura dos estudos recentes do Início.
+- [items.ts](../../services/frontend/src/features/home/recent/items.ts) — Lê os registros do caderno pela lista de `distinct`, deixa de fora as cópias de conflito e os registros sem destino, junta numa só linha os registros da mesma página, como a anotação e a resposta de uma questão, com o tipo da atividade mais recente e o título mais completo, e devolve os três primeiros.
+
 **[features/home/about/](../../services/frontend/src/features/home/about/)**
 
 - [entries.tsx](../../services/frontend/src/features/home/about/entries.tsx) — Reúne as respostas sobre questões, acesso, caderno e autoria, considerando o estado da conta. A autoria credita as ilustrações em traço técnico ao próprio Atlas, liga as licenças das fontes e dos ícones e oferece **Ver todas as licenças**.
 - [index.ts](../../services/frontend/src/features/home/about/index.ts) — Expõe as seções de apresentação do caderno e de perguntas frequentes da página inicial.
 - [questions.tsx](../../services/frontend/src/features/home/about/questions.tsx) — Reúne numa só caixa `.sheet`, com o cabeçalho Sobre o Atlas e a nota Dúvidas frequentes, as perguntas frequentes em painéis expansíveis, cada uma com a resposta e um botão discreto, como **Ver todas as licenças** na resposta sobre a autoria.
-- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** numa caixa `.sheet` com os três registros mais recentes do caderno que têm destino, já sem os motivos de erro salvos e com uma linha por aula, pela mesma lista de `distinct` do caderno, em linhas com o ladrilho neutro de 36 px, o título, o tipo e a seta, como **Para hoje** e a lista de caminhos. Com `useNotebook`, que também atende **Para hoje**, espera a primeira troca do caderno da conta com `followRecords`, mostra o esqueleto enquanto isso e lê de novo a cada mudança do caderno; para quem ainda não registrou nada, mostra o estado vazio `EmptyState`, com **Conhecer o caderno**.
-- [today.tsx](../../services/frontend/src/features/home/about/today.tsx) — Mostra **Para hoje** com as revisões vencidas e os erros classificados, contados por `summary` no caderno da conta depois da primeira troca e de novo a cada mudança, numa caixa com uma linha por tarefa. Se a troca passa de 300 ms, a caixa aparece com o esqueleto e **Carregando…** para leitores de tela; sem nenhuma tarefa, a caixa não aparece ou sai com esmaecimento.
+- [resume.tsx](../../services/frontend/src/features/home/about/resume.tsx) — Mostra **Continuar estudando** numa caixa `.sheet` com os três estudos recentes de `recent`, uma linha por página, em linhas com o ladrilho neutro de 36 px, o título sobre o tipo e a seta, como **Para hoje** e a lista de caminhos. Com `useNotebook`, que também atende **Para hoje**, espera a primeira troca do caderno da conta com `followRecords`, mostra as linhas de espera `WaitingRows` enquanto isso, anima a altura com `Settle` quando a lista chega e lê de novo a cada mudança do caderno; para quem ainda não registrou nada, mostra o estado vazio `EmptyState`, com **Conhecer o caderno**.
+- [today.tsx](../../services/frontend/src/features/home/about/today.tsx) — Mostra **Para hoje** com as revisões vencidas e os erros classificados, contados por `summary` no caderno da conta depois da primeira troca e de novo a cada mudança, numa caixa com uma linha por tarefa. Se a troca passa de 300 ms, a caixa aparece com duas linhas de espera e **Abrindo as tarefas de hoje…** para leitores de tela e anima a altura quando as tarefas chegam; sem nenhuma tarefa, a caixa não aparece ou sai com esmaecimento.
 
 **[features/home/landing/](../../services/frontend/src/features/home/landing/)**
 
@@ -523,20 +528,20 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 - [index.ts](../../services/frontend/src/features/notebook/calendar/index.ts) — Expõe a tela de revisão espaçada pelo componente `Calendar`.
 - [page.tsx](../../services/frontend/src/features/notebook/calendar/page.tsx) — Lê os planos de revisão da conta depois da primeira troca do caderno, com `useRecords`, separa as etapas vencidas e põe Começar revisão de hoje no cabeçalho, seguida de Para hoje e do calendário.
 - [plans.tsx](../../services/frontend/src/features/notebook/calendar/plans.tsx) — Monta o calendário com um grupo numerado por habilidade e as etapas em linha do tempo, com a fila manual e o caderno de erros no rodapé da caixa; sem revisões, mostra o estado vazio padrão com o ícone do calendário.
-- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou mostra o estado vazio padrão **Nenhuma revisão vence hoje** com a marca cinza e a próxima retomada.
+- [session.tsx](../../services/frontend/src/features/notebook/calendar/session.tsx) — Lista em Para hoje as questões que já venceram, cada linha levando à questão, ou mostra o estado vazio padrão **Nenhuma revisão vence hoje** com a marca cinza e a próxima retomada; enquanto as revisões abrem, mostra uma linha de espera e anima a altura quando o conteúdo chega.
 - [stage.tsx](../../services/frontend/src/features/notebook/calendar/stage.tsx) — Apresenta uma etapa com marcador de situação, que vira uma marca cinza quando concluída, e a linha de metadados com data e etiqueta neutra, e torna a linha inteira o acesso à questão disponível.
 
 **[features/notebook/collection/](../../services/frontend/src/features/notebook/collection/)**
 
 - [browser.tsx](../../services/frontend/src/features/notebook/collection/browser.tsx) — Ordena os registros, aplica a coleção e a busca do endereço, mostra a barra de filtros, marca a lista pronta para a entrada animada dos novos registros e conduz a remoção confirmada. A área dos registros anima a altura ao filtrar, os registros que saem esperam a saída com `useLeaving`, e o aviso de lista vazia esmaece.
 - [index.ts](../../services/frontend/src/features/notebook/collection/index.ts) — Expõe a tela `Collection` para navegar pelos registros e a lista `distinct` com o tipo `RecordItem`.
-- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Monta cada linha com o tipo, o ícone e as marcas de `labels`, o título sem ponto médio, o resumo e o texto pesquisável, e usa “Registro” para coleções sem nome. `distinct` deixa de fora os registros apagados e os ajustes, junta à aula concluída a atividade de treino concluída com o mesmo título, guardada em `twins`, e ordena do mais recente ao mais antigo; o caderno e **Continuar estudando** usam essa mesma lista.
+- [model.ts](../../services/frontend/src/features/notebook/collection/model.ts) — Monta cada linha com o tipo, o ícone e as marcas de `labels`, o título sem ponto médio, o resumo e o texto pesquisável, e usa “Registro” para coleções sem nome. Reconhece as cópias de conflito pelo identificador, marca `copy`, tira “(outro aparelho)” do título e leva a cópia de rascunho ao endereço do rascunho com `?copia=`. `distinct` deixa de fora os registros apagados e os ajustes, junta à aula concluída a atividade de treino concluída com o mesmo título, guardada em `twins`, e ordena do mais recente ao mais antigo; o caderno e **Continuar estudando** usam essa mesma lista.
 - [removal.ts](../../services/frontend/src/features/notebook/collection/removal.ts) — Guarda o pedido de remoção e a linha que sai e grava no caderno da conta a remoção do registro e das atividades de treino juntadas a ele, estas primeiro.
-- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com o ícone num quadro neutro, tipo, data e estados com ícone cinza na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio, centralizado na linha, e a linha alterada em outro aparelho pisca ao chegar.
+- [row.tsx](../../services/frontend/src/features/notebook/collection/row.tsx) — Apresenta um registro em linha com o ícone num quadro neutro, tipo, data (com a hora nas cópias de conflito) e estados com ícone cinza na linha de metadados e o texto marcado pela busca. A linha inteira abre o conteúdo, Remover fica separado por um fio, centralizado na linha, e a linha alterada em outro aparelho pisca ao chegar.
 
 **[features/notebook/filters/](../../services/frontend/src/features/notebook/filters/)**
 
-- [bar.tsx](../../services/frontend/src/features/notebook/filters/bar.tsx) — Monta o `FilterBar` compartilhado com a coleção em menu, com as contagens de cada coleção, e anuncia o total filtrado.
+- [bar.tsx](../../services/frontend/src/features/notebook/filters/bar.tsx) — Monta o `FilterBar` compartilhado com a coleção em menu, com as contagens de cada coleção, anuncia o total filtrado e anima a altura da barra com `Settle` quando **Limpar filtros** aparece ou some, para que a lista não salte no celular.
 - [index.ts](../../services/frontend/src/features/notebook/filters/index.ts) — Expõe a barra e o estado dos filtros do caderno.
 - [state.ts](../../services/frontend/src/features/notebook/filters/state.ts) — Lê e grava `colecao` e `busca` no endereço sem recarregar, trata os links e o envio da barra no navegador, filtra enquanto se digita e devolve o foco ao controle de origem.
 
@@ -549,7 +554,7 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 **[features/notebook/labels/](../../services/frontend/src/features/notebook/labels/)**
 
 - [index.ts](../../services/frontend/src/features/notebook/labels/index.ts) — Expõe os nomes das coleções, o tipo de cada registro, a classificação das conclusões e as marcas da resposta.
-- [kinds.ts](../../services/frontend/src/features/notebook/labels/kinds.ts) — Dá nome às coleções do filtro, com **Aulas e atividades** para as conclusões, e o tipo e o ícone de cada registro: a aula concluída no leitor diz **Aula concluída**, e a atividade do treino diz o que foi feito pelo campo `activity` (**Aula concluída**, **Exercício concluído**, **Questão respondida** ou **Redação concluída**), ou **Atividade concluída** quando o registro não traz o tipo. `completion` separa a aula concluída das atividades do treino que podem se juntar a ela; questões e redações do treino nunca se juntam.
+- [kinds.ts](../../services/frontend/src/features/notebook/labels/kinds.ts) — Dá nome às coleções do filtro, com **Aulas e atividades** para as conclusões, e o tipo e o ícone de cada registro: a aula concluída no leitor diz **Aula concluída**, e a atividade do treino diz o que foi feito pelo campo `activity` (**Aula concluída**, **Exercício concluído**, **Questão respondida** ou **Redação concluída**), ou **Atividade concluída** quando o registro não traz o tipo; as cópias de conflito dizem **Cópia de rascunho** ou **Cópia de anotação**. `completion` separa a aula concluída das atividades do treino que podem se juntar a ela; questões e redações do treino nunca se juntam.
 - [marks.ts](../../services/frontend/src/features/notebook/labels/marks.ts) — Escreve o resultado da resposta e a fila de revisão como marcas neutras com ícone e troca por vírgula o ponto médio digitado nos títulos.
 
 **[features/notebook/layout/](../../services/frontend/src/features/notebook/layout/)**
@@ -563,7 +568,7 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
 - [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título no campo simples que se abre no topo dos registros.
-- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Nenhum registro no caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob um esqueleto, para ocupar a mesma altura.
+- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Nenhum registro no caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob as linhas de espera `WaitingRows`, para ocupar a mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a contagem dos registros, a escrita e a coleção, lida com `useRecords` depois da primeira troca; até lá, mostra o estado pendente na altura do estado vazio.
 
@@ -590,7 +595,7 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 
 **[features/notebook/shared/](../../services/frontend/src/features/notebook/shared/)**
 
-- [actions.tsx](../../services/frontend/src/features/notebook/shared/actions.tsx) — Fornece o carregamento e a execução de tarefas, os avisos, as linhas de espera e os destinos de registros.
+- [actions.tsx](../../services/frontend/src/features/notebook/shared/actions.tsx) — Fornece o carregamento e a execução de tarefas, os avisos e os destinos de registros.
 - [confirm.tsx](../../services/frontend/src/features/notebook/shared/confirm.tsx) — Exibe a confirmação de uma ação destrutiva e informa se ela foi confirmada ou cancelada.
 - [index.ts](../../services/frontend/src/features/notebook/shared/index.ts) — Expõe os auxiliares assíncronos, avisos, confirmações, transições e causas das telas do caderno.
 - [motion.tsx](../../services/frontend/src/features/notebook/shared/motion.tsx) — Abre e recolhe painéis com transição e fecha o diálogo modal depois da saída compartilhada da própria janela.
@@ -650,8 +655,8 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/sync/local/](../../services/frontend/src/features/sync/local/)**
 
-- [conflict.ts](../../services/frontend/src/features/sync/local/conflict.ts) — Lê o texto das anotações e dos rascunhos e decide quando guardar como cópia, com “(outro aparelho)” no título, a versão que mudou nos dois lados.
-- [drafts.ts](../../services/frontend/src/features/sync/local/drafts.ts) — Consulta e grava os rascunhos de redação só em `text`, com a cópia de conflito quando o texto aberto pela página mudou em outro aparelho.
+- [conflict.ts](../../services/frontend/src/features/sync/local/conflict.ts) — Lê o texto das anotações e dos rascunhos, decide quando guardar como cópia, com “(outro aparelho)” no título, a versão que mudou nos dois lados, e reconhece pelo sufixo `-copia-<uuid>` as cópias desse caminho e as da troca com a conta.
+- [drafts.ts](../../services/frontend/src/features/sync/local/drafts.ts) — Consulta e grava os rascunhos de redação só em `text`, com a cópia de conflito quando o texto aberto pela página mudou em outro aparelho, e lista as cópias do rascunho, da mais recente à mais antiga, com o texto e a data.
 - [index.ts](../../services/frontend/src/features/sync/local/index.ts) — Expõe registros, respostas, planos, notas, rascunhos, resumo e o dono ativo para os fluxos de estudo.
 - [notes.ts](../../services/frontend/src/features/sync/local/notes.ts) — Consulta e grava anotações e a conclusão de aulas. `setComplete` aceita campos extras para a conclusão, como o tipo da atividade do treino em `activity`.
 
@@ -886,7 +891,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/reader/layout/](../../services/frontend/src/features/reader/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reader/layout/header.tsx) — Monta o cabeçalho da página da aula com a etiqueta neutra da unidade quando ela acrescenta informação, o título, o subtítulo e a linha de dados em etiquetas pelo `PageMeta` compartilhado.
+- [header.tsx](../../services/frontend/src/features/reader/layout/header.tsx) — Monta o cabeçalho da página da aula com o `PageHeader` comum, com a linha que fecha o cabeçalho, o título, o subtítulo e as etiquetas rotuladas **Etapa**, **Unidade** quando acrescenta informação, **Leitura**, **Questões: 3** quando há verificação, informada pelo HTML servido, e a posição no curso, como **Aula: 1 de 3**.
 - [index.ts](../../services/frontend/src/features/reader/layout/index.ts) — Expõe o cabeçalho do leitor, as ferramentas de leitura e a preferência de tamanho do texto.
 - [sizes.tsx](../../services/frontend/src/features/reader/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, com a marca da escolhida no início da linha e a amostra do tamanho no fim, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
 - [tip.tsx](../../services/frontend/src/features/reader/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
@@ -1007,7 +1012,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [index.ts](../../services/frontend/src/features/lesson/publication/index.ts) — Expõe os contratos de publicação da aula e do conteúdo de estudo complementar.
 - [activities.ts](../../services/frontend/src/features/lesson/publication/activities.ts) — Relaciona os títulos editoriais e as âncoras das atividades ao capítulo de origem, às remissões e à ordem de prática.
 - [lesson.ts](../../services/frontend/src/features/lesson/publication/lesson.ts) — Descreve a aula e os blocos estruturados que chegam ao leitor.
-- [supplement.ts](../../services/frontend/src/features/lesson/publication/supplement.ts) — Define exemplos, pares, material de estudo e o conjunto de dados de leitura.
+- [supplement.ts](../../services/frontend/src/features/lesson/publication/supplement.ts) — Define exemplos, pares, material de estudo e o conjunto de dados de leitura, com `assessment`, que diz se a aula tem verificação publicada.
 - [titles.ts](../../services/frontend/src/features/lesson/publication/titles.ts) — Reúne os rótulos editoriais da prática de frações e os títulos próprios das atividades de outras aulas.
 
 **[features/lesson/sections/](../../services/frontend/src/features/lesson/sections/)**
@@ -1078,7 +1083,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/exercises/verification/](../../services/frontend/src/features/exercises/verification/)**
 
-- [assessment.tsx](../../services/frontend/src/features/exercises/verification/assessment.tsx) — Compõe a verificação com o estado que o leitor mantém: a explicação com os dados e **Iniciar verificação**, o aviso de verificação ausente, o cabeçalho com as respostas e as folhas.
+- [assessment.tsx](../../services/frontend/src/features/exercises/verification/assessment.tsx) — Compõe a verificação com o estado que o leitor mantém: a explicação, os dados **Questões**, **Mínimo** e **Ao passar** nas linhas rotuladas de `Facts`, como nas colunas laterais, e **Iniciar verificação**, o aviso de verificação ausente, o cabeçalho com as respostas e as folhas.
 - [controller.ts](../../services/frontend/src/features/exercises/verification/controller.ts) — Carrega a verificação, guarda as respostas enquanto o leitor está aberto, envia a correção e registra a aprovação.
 - [form.tsx](../../services/frontend/src/features/exercises/verification/form.tsx) — Renderiza uma folha por questão, leva o foco à primeira ao abrir e mantém a barra de ações com o que falta responder, **Corrigir respostas** e **Refazer verificação**.
 - [index.ts](../../services/frontend/src/features/exercises/verification/index.ts) — Expõe a verificação e o estado que o leitor conserva entre as etapas.
@@ -1110,7 +1115,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [finder.tsx](../../services/frontend/src/features/search/finder/finder.tsx) — Abre a busca rápida do cabeçalho e conecta teclado, campo e lista de sugestões. Escape fecha primeiro a lista; na folha do celular, a segunda vez, ou a primeira com o campo vazio, fecha a folha sem apagar o termo, e limpar o campo com Escape no computador não reabre a lista.
 - [index.ts](../../services/frontend/src/features/search/finder/index.ts) — Expõe o componente de busca rápida `Finder`.
 - [keys.ts](../../services/frontend/src/features/search/finder/keys.ts) — Focaliza o campo pelos atalhos de teclado e pelos botões marcados com `data-search-focus`, abrindo antes a folha da busca no celular, calcula o próximo item da lista ao usar as setas e encontra a folha da busca aberta.
-- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis, com o ícone num ladrilho neutro, a opção ativa invertida por inteiro e o tipo, quando existe, e o contexto em partes separadas, e o link para todos os resultados. O painel anima a altura quando as sugestões mudam, e cada sugestão entra com esmaecimento.
+- [options.tsx](../../services/frontend/src/features/search/finder/options.tsx) — Apresenta as sugestões navegáveis, com o ícone num ladrilho neutro, a opção ativa invertida por inteiro e o tipo, quando existe, e o contexto separados por pontos na linha `.meta`, e o link para todos os resultados. O painel anima a altura quando as sugestões mudam, e cada sugestão entra com esmaecimento.
 
 **[features/search/query/](../../services/frontend/src/features/search/query/)**
 
@@ -1208,7 +1213,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[features/study/curriculum/](../../services/frontend/src/features/study/curriculum/)**
 
 - [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
-- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Expande a grade compacta do curso e compõe a página com o caminho, o cabeçalho de página `PageHeader` (título, etiquetas de área quando difere do título, etapas, aulas e leitura, esta vinda de `readingMinutes` e omitida quando vale zero, e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral.
+- [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Expande a grade compacta do curso e compõe a página com o caminho, o cabeçalho de página `PageHeader` (título, etiquetas de área quando difere do título, etapas, aulas e leitura, esta vinda de `readingMinutes` e omitida quando vale zero, e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral. Enquanto as aulas concluídas não chegam, a ação principal é o marcador neutro `PendingAction`.
 - [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o estado vazio do curso sem aulas publicadas, repassando as aulas concluídas.
 - [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título e, abaixo dele, a linha de metadados com aulas, minutos e, para quem entrou, as concluídas; as linhas de aula têm numeração 1.1, minutos e a marca **Concluída**, e a etapa termina com a linha neutra **Praticar esta etapa**.
 - [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com **Sobre o curso** (ícone da disciplina, descrição e a linha **Outros cursos** da área) e **Seu progresso** (porcentagem, barra, aulas e a primeira ou a próxima aula numa linha de link com seta, “Carregando o progresso…” enquanto o caderno da conta não chega ou o convite **Entrar** para o visitante).
@@ -1223,7 +1228,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/study/progress/](../../services/frontend/src/features/study/progress/)**
 
-- [access.tsx](../../services/frontend/src/features/study/progress/access.tsx) — Lê o sinal de sessão depois da montagem e oferece a ação de entrar com retorno à página e a nota que convida o visitante a guardar o progresso.
+- [access.tsx](../../services/frontend/src/features/study/progress/access.tsx) — Lê o sinal de sessão depois da montagem e oferece a ação de entrar com retorno à página, a nota que convida o visitante a guardar o progresso e `PendingAction`, o botão neutro com esqueleto que ocupa o lugar da ação principal enquanto o progresso carrega.
 - [course.tsx](../../services/frontend/src/features/study/progress/course.tsx) — Conta, no caderno da conta, as aulas concluídas de um curso e as atividades feitas de uma trilha depois da primeira troca do caderno, com `followRecords`, recontando a cada mudança, e mostra o placar com a unidade, a barra e a indicação **Começar**, **Continuar** ou **Rever** dos cartões e das linhas do catálogo.
 - [index.ts](../../services/frontend/src/features/study/progress/index.ts) — Expõe o acesso do estudante, o progresso por curso, as aulas concluídas e a próxima aula do curso.
 - [records.ts](../../services/frontend/src/features/study/progress/records.ts) — Reúne as aulas concluídas registradas no caderno da conta; para quem entrou, espera a primeira troca do caderno com `followRecords`, deixando o conjunto indefinido enquanto isso, e acompanha as mudanças do caderno e da sessão.
@@ -1233,7 +1238,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [index.ts](../../services/frontend/src/features/study/routing/index.ts) — Expõe links canônicos das aulas e dos cursos, os passos do caminho e o carregador de rotas de estudo.
 - [links.ts](../../services/frontend/src/features/study/routing/links.ts) — Constrói o endereço de uma aula e de um curso e formata sua informação de atualização.
-- [request.ts](../../services/frontend/src/features/study/routing/request.ts) — Identifica rotas de estudo, traduz seus parâmetros e carrega o recurso correspondente.
+- [request.ts](../../services/frontend/src/features/study/routing/request.ts) — Identifica rotas de estudo, traduz seus parâmetros e carrega o recurso correspondente; nas aulas e estratégias, consulta também `/api/assessments/{id}` para servir no HTML se há verificação publicada.
 - [trail.ts](../../services/frontend/src/features/study/routing/trail.ts) — Define o nome e o endereço da biblioteca de aulas, dos treinos guiados e das estratégias de prova, iguais aos títulos dessas páginas, e os passos que antecedem uma aula ou estratégia no caminho.
 
 **[features/study/results/](../../services/frontend/src/features/study/results/)**
@@ -1308,11 +1313,11 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/training/track/](../../services/frontend/src/features/training/track/)**
 
-- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa aberta numa caixa com o número, a posição, as atividades e as concluídas, o convite para entrar do visitante e as linhas da lista, agrupadas por tipo só quando a etapa mistura tipos; enquanto o caderno da conta não chega, as linhas mostram o número e o placar das concluídas fica de fora.
+- [activities.tsx](../../services/frontend/src/features/training/track/activities.tsx) — Apresenta a etapa aberta numa caixa com o número, a posição, as atividades e as concluídas, o convite para entrar do visitante e as linhas da lista, agrupadas por tipo só quando a etapa mistura tipos; enquanto o caderno da conta não chega, as linhas mostram o número e o placar das concluídas fica reservado e oculto, para a linha não mudar de altura.
 - [index.ts](../../services/frontend/src/features/training/track/index.ts) — Expõe a página da trilha.
 - [overview.tsx](../../services/frontend/src/features/training/track/overview.tsx) — Mostra **Etapas do treino** como links compactos com número, nome e as atividades feitas, a etapa aberta marcada como página atual e as concluídas com o número verde.
-- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha da lista de verificação com a caixa de seleção circular (ou o número para o visitante) e o link que ocupa o resto da linha, com título, tipo, minutos, a marca **Concluída** e a seta. A caixa conclui a atividade com o título e o tipo do destino.
-- [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, o cabeçalho de página `PageHeader` (título, etiquetas de etapas e atividades, a ação principal e, para quem entrou, a barra **Seu progresso** sob ela), as etapas quando há mais de uma, avisos, a etapa aberta ou o estado vazio de etapas não publicadas e a coluna lateral **Sobre o treino** com o ícone e a introdução; enquanto o caderno da conta não chega, o lugar da barra diz “Carregando o progresso…”.
+- [row.tsx](../../services/frontend/src/features/training/track/row.tsx) — Renderiza a linha da lista de verificação com a caixa de seleção circular (ou o número para o visitante) e o link que ocupa o resto da linha, com título, tipo, minutos e a seta; a caixa marcada é a única marca da atividade concluída. A caixa conclui a atividade com o título e o tipo do destino.
+- [track.tsx](../../services/frontend/src/features/training/track/track.tsx) — Compõe a página da trilha com caminho, o cabeçalho de página `PageHeader` (título, etiquetas de etapas e atividades, a ação principal e, para quem entrou, a barra **Seu progresso** sob ela), as etapas quando há mais de uma, avisos, a etapa aberta ou o estado vazio de etapas não publicadas e a coluna lateral **Sobre o treino** com o ícone e a introdução; enquanto a sessão e o caderno da conta não chegam, a ação principal é o marcador neutro `PendingAction` e a barra vira um esqueleto do mesmo tamanho.
 
 **[features/training/tray/](../../services/frontend/src/features/training/tray/)**
 
@@ -1339,10 +1344,18 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [page.tsx](../../services/frontend/src/features/writing/activity/page.tsx) — Apresenta a atividade guiada na mesa de escrita com o caminho pela oficina, as citações dos textos de apoio com **Ver fonte** e o rascunho ligado ao caderno.
 - [search.ts](../../services/frontend/src/features/writing/activity/search.ts) — Reconhece quando a busca de propostas corresponde à atividade da oficina.
 
+**[features/writing/copy/](../../services/frontend/src/features/writing/copy/)**
+
+- [index.ts](../../services/frontend/src/features/writing/copy/index.ts) — Expõe o aviso de conflito, a leitura das cópias do rascunho e o formato da data e do endereço da cópia.
+- [notice.tsx](../../services/frontend/src/features/writing/copy/notice.tsx) — Mostra no rascunho o aviso de conflito: antes de salvar, que o texto mudou em outro aparelho; quando uma cópia nova aparece, que o texto que não ficou na página foi guardado como cópia no caderno, com a data e **Abrir a cópia**.
+- [track.ts](../../services/frontend/src/features/writing/copy/track.ts) — Acompanha as cópias do rascunho no caderno da conta e devolve a primeira cópia criada depois da abertura da página, inclusive a que chega na troca com a conta.
+- [view.tsx](../../services/frontend/src/features/writing/copy/view.tsx) — Abre a cópia pedida em `?copia=` acima do campo, só para leitura, com **Cópia de rascunho**, a data, o texto, **Restaurar este texto** e **Fechar cópia**, ou avisa quando a cópia não existe mais.
+- [words.ts](../../services/frontend/src/features/writing/copy/words.ts) — Escreve a data da cópia como “09/12/2026 às 00:27” e monta o endereço do rascunho com `?copia=`.
+
 **[features/writing/draft/](../../services/frontend/src/features/writing/draft/)**
 
 - [desk.tsx](../../services/frontend/src/features/writing/draft/desk.tsx) — Divide a página entre a proposta e o rascunho fixo no computador e, no celular, alterna as duas vistas pelo seletor **Proposta | Rascunho** com uma troca animada.
-- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Apresenta o rascunho num campo liso, sem pauta, com cabeçalho `.sheet-head`, o estado e a contagem de palavras numa linha `.meta`, **Salvar rascunho** para o estudante conectado e **Entre para salvar seu rascunho** para o visitante.
+- [draft.tsx](../../services/frontend/src/features/writing/draft/draft.tsx) — Apresenta o rascunho num campo liso, sem pauta, com cabeçalho `.sheet-head`, o estado e a contagem de palavras numa linha `.meta`, a cópia pedida em `?copia=` e o aviso de conflito de `writing/copy`, **Salvar rascunho** para o estudante conectado e **Entre para salvar seu rascunho** para o visitante.
 - [index.ts](../../services/frontend/src/features/writing/draft/index.ts) — Expõe a mesa de escrita e o editor de rascunho da oficina.
 - [saving.ts](../../services/frontend/src/features/writing/draft/saving.ts) — Carrega o rascunho do caderno do estudante conectado e o salva sozinho 1,5 s depois da última digitação e ao esconder a página, além do salvamento explícito; para visitantes, não lê nem grava.
 - [status.ts](../../services/frontend/src/features/writing/draft/status.ts) — Deriva o estado do rascunho, inclusive o de visitante e a falha, que é o único com cor, o rótulo com a hora do último salvamento e a contagem de palavras.
@@ -1524,7 +1537,8 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [blocks.tsx](../../services/frontend/src/ui/elements/blocks.tsx) — Fornece painéis e botões com retorno de pressão. O resumo de painel mantém o retorno visual após a ativação por teclado, mouse ou toque.
 - [icons.tsx](../../services/frontend/src/ui/elements/icons.tsx) — Oferece o componente único `Icon`, que desenha em SVG o ícone do vocabulário compartilhado no tamanho pedido, com `currentColor`, oculto dos leitores de tela ou anunciado como imagem quando recebe `label`. Nomes desconhecidos usam o livro aberto.
-- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, os ícones e o aviso compartilhado.
+- [index.ts](../../services/frontend/src/ui/elements/index.ts) — Expõe os componentes de página, os ícones, o aviso compartilhado e os estados de espera.
+- [waiting.tsx](../../services/frontend/src/ui/elements/waiting.tsx) — Oferece `WaitingRows`, o esqueleto único das listas em espera, com linhas de 60 px que repetem o ladrilho de 36 px, a barra do título e a do subtítulo, e o rótulo para leitores de tela, e `Settle`, que anima a altura do conteúdo quando a espera dá lugar à lista ou ao estado vazio.
 
 **[ui/emblem/](../../services/frontend/src/ui/emblem/)**
 
