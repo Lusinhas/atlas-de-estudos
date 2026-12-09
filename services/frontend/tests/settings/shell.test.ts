@@ -18,7 +18,9 @@ const settings: SettingsMenu = {
 };
 
 function side(path: string, viewer: Viewer, menu?: SettingsMenu) {
-  return renderToStaticMarkup(createElement(Side, { path, viewer, settings: menu }));
+  const url = new URL(path, "https://atlas.example");
+
+  return renderToStaticMarkup(createElement(Side, { url, viewer, settings: menu }));
 }
 
 test("fixa a conta no pé do menu com o nome, a engrenagem e o menu da conta", () => {

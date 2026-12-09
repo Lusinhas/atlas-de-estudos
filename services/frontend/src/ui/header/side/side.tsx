@@ -5,12 +5,14 @@ import { type SettingsMenu, SettingsNav } from "~/ui/settings";
 import { Sections } from "./sections";
 
 interface SideProps {
-  path: string;
+  url: URL;
   viewer: Viewer;
   settings?: SettingsMenu;
 }
 
-export function Side({ path, viewer, settings }: SideProps) {
+export function Side({ url, viewer, settings }: SideProps) {
+  const path = url.pathname;
+
   return (
     <div id="secoes" className="side" popover="auto" data-mode={settings && "settings"}>
       <div className="side-inner">
@@ -18,7 +20,7 @@ export function Side({ path, viewer, settings }: SideProps) {
           {settings ? (
             <SettingsNav menu={settings} path={path} />
           ) : (
-            <Sections current={currentSection(path)} />
+            <Sections current={currentSection(url)} />
           )}
         </div>
         <div className="side-foot">

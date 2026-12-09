@@ -13,6 +13,10 @@
 }
 
 .editor-relation-list {
+  --relation-closed: inset(
+    calc(-1 * var(--clip-bleed)) calc(-1 * var(--clip-bleed)) 100%
+      calc(-1 * var(--clip-bleed))
+  );
   position: absolute;
   z-index: 20;
   top: calc(100% + var(--space-1));
@@ -27,22 +31,38 @@
   border-radius: var(--radius-l);
   background: var(--raised);
   box-shadow: var(--depth-float);
+  clip-path: inset(calc(-1 * var(--clip-bleed)));
   transition:
+    clip-path var(--duration-base) var(--ease-snap),
+    opacity 0s,
+    translate var(--duration-base) var(--ease-snap),
+    display var(--duration-base) allow-discrete;
+}
+
+.editor-relation-list[hidden] {
+  display: none;
+  clip-path: var(--relation-closed);
+  opacity: 0;
+  translate: 0 calc(-1 * var(--space-1));
+  transition:
+    clip-path var(--duration-quick) var(--ease-in),
     opacity var(--duration-quick) var(--ease-in),
     translate var(--duration-quick) var(--ease-in),
     display var(--duration-quick) allow-discrete;
 }
 
-.editor-relation-list[hidden] {
-  display: none;
-  opacity: 0;
-  translate: 0 calc(-1 * var(--space-1));
-}
-
 @starting-style {
   .editor-relation-list:not([hidden]) {
+    clip-path: var(--relation-closed);
     opacity: 0;
     translate: 0 calc(-1 * var(--space-1));
+  }
+}
+
+@media (forced-colors: active) {
+  .editor-relation-list,
+  .editor-relation-list[hidden] {
+    clip-path: none;
   }
 }
 

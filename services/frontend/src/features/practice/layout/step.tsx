@@ -15,12 +15,12 @@ interface MoveProps {
 
 export function NextStep({ detail, children }: StepProps) {
   return (
-    <nav className="next-step pr-next" aria-labelledby="proximo-passo">
-      <div className="pr-next-copy">
+    <nav className="pr-panel pr-next" aria-labelledby="proximo-passo">
+      <header className="sheet-head">
         <h2 id="proximo-passo">Próximo passo</h2>
         {detail && <p>{detail}</p>}
-      </div>
-      <div className="actions">{children}</div>
+      </header>
+      <div className="pr-next-actions">{children}</div>
     </nav>
   );
 }

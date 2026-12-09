@@ -22,7 +22,7 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
       <Head title={`Questão ${q.code ?? q.number}`} meta={facts(q)} />
       <div className="pr-detail pr-question">
         <div className="pr-main">
-          <Paper q={q} path={href} place={route.place} />
+          <Paper q={q} path={href} />
           <Guidance q={q} />
           {narrow && <Notes q={q} href={href} compact />}
           <Steps route={route} />
@@ -35,10 +35,13 @@ export function QuestionPage({ q, url }: { q: Question; url: URL }) {
 
 function facts(q: Question) {
   const kind = propositions(q).length > 0 ? "Somatória" : caption(q.kind);
-  const level =
-    levels[q.difficulty] && `Dificuldade ${levels[q.difficulty].toLowerCase()}`;
+  const level = levels[q.difficulty];
 
-  return [q.subject?.name, kind, level];
+  return [
+    q.subject?.name && `Disciplina: ${q.subject.name}`,
+    kind && `Tipo: ${kind}`,
+    level && `Dificuldade: ${level}`,
+  ];
 }
 
 function notebookAddress(url: URL) {

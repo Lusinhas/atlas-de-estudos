@@ -5,6 +5,10 @@
   gap: var(--gap-page) var(--space-8);
 }
 
+.pr-detail:not(:has(> .pr-rail)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .pr-detail .rich {
   max-width: var(--measure);
 }

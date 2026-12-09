@@ -50,7 +50,7 @@ export async function verifyPasskey(signal: AbortSignal) {
 function requireSupport() {
   if (!window.isSecureContext || !browserSupportsWebAuthn()) {
     throw new Error(
-      "Abra o site em um navegador com suporte a passkeys e conexão segura.",
+      "Abra o site em um navegador com suporte a chaves de acesso e conexão segura.",
     );
   }
 }
@@ -66,11 +66,11 @@ async function ceremony<T>(signal: AbortSignal, perform: () => Promise<T>) {
     return credential;
   } catch (cause) {
     if (cause instanceof Error && cause.name === "InvalidStateError") {
-      throw new Error("Este autenticador já tem uma passkey para a conta.");
+      throw new Error("Este autenticador já tem uma chave de acesso para a conta.");
     }
 
     throw new Error(
-      "A passkey não foi confirmada. Tente novamente no seu autenticador.",
+      "A chave de acesso não foi confirmada. Tente novamente no seu autenticador.",
     );
   } finally {
     signal.removeEventListener("abort", stop);

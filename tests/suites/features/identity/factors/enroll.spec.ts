@@ -30,8 +30,8 @@ test("o estudante cadastra os dois fatores e escolhe um a cada acesso", async ({
     await expect(factors).toBeVisible();
     expect((await sessionCookie(page))?.expires).toBe(-1);
     expect((await page.request.get(`${site.origin}/api/catalog`)).status()).toBe(401);
-    await factors.getByRole("radio", { name: "Passkey" }).check();
-    await factors.getByRole("button", { name: "Usar passkey" }).click();
+    await factors.getByRole("radio", { name: "Chave de acesso" }).check();
+    await factors.getByRole("button", { name: "Usar chave de acesso" }).click();
     await expect(page.getByRole("button", { name: "Sair da conta" })).toBeVisible();
 
     expect((await sessionCookie(page))?.expires).toBeGreaterThan(Date.now() / 1000);

@@ -15,7 +15,7 @@ export function Enrollment({ selection, close, complete }: EnrollmentProps) {
   const [pending, setPending] = useState<Pending | null>(null);
   const [closing, setClosing] = useState<"cancel" | "complete" | null>(null);
   const { method, remove } = selection;
-  const name = method === "totp" ? "aplicativo autenticador" : "passkey";
+  const name = method === "totp" ? "aplicativo autenticador" : "chave de acesso";
   const finish =
     closing === "cancel" ? close : closing === "complete" ? complete : undefined;
   const stage = !pending

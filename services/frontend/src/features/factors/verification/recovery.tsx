@@ -22,7 +22,7 @@ export function RecoveryFields({ method }: { method: "none" | "passkey" | "totp"
       {method === "passkey" && (
         <p className="notice">
           <Icon name="key" size={16} />
-          Use a passkey cadastrada para confirmar a troca.
+          Use a chave de acesso cadastrada para confirmar a troca.
         </p>
       )}
     </>

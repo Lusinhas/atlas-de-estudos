@@ -1,29 +1,42 @@
-export function revealOnHash() {
-  const reveal = () => {
-    const panel = document.getElementById("criar");
+import { useEffect, useState } from "react";
 
-    if (location.hash !== "#criar" || !(panel instanceof HTMLDetailsElement)) {
-      return;
-    }
+const hash = "#criar";
+const opener = `a[href$="${hash}"]`;
 
-    panel.open = true;
-    panel.querySelector("summary")?.focus();
+export function useCreation() {
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    const sync = () => {
+      const wanted = location.hash === hash;
+
+      setOpen(wanted);
+      if (wanted) {
+        requestAnimationFrame(() => document.getElementById("criar-titulo")?.focus());
+      }
+    };
+
+    const follow = (event: MouseEvent) => {
+      if ((event.target as Element).closest?.(opener)) {
+        queueMicrotask(sync);
+      }
+    };
+
+    sync();
+    addEventListener("hashchange", sync);
+    document.addEventListener("click", follow);
+
+    return () => {
+      removeEventListener("hashchange", sync);
+      document.removeEventListener("click", follow);
+    };
+  }, []);
+
+  const close = () => {
+    history.replaceState(history.state, "", location.pathname + location.search);
+    setOpen(false);
+    document.querySelector<HTMLElement>(opener)?.focus();
   };
 
-  const follow = (event: MouseEvent) => {
-    const link = (event.target as Element).closest?.('a[href$="#criar"]');
-
-    if (link) {
-      queueMicrotask(reveal);
-    }
-  };
-
-  reveal();
-  addEventListener("hashchange", reveal);
-  document.addEventListener("click", follow);
-
-  return () => {
-    removeEventListener("hashchange", reveal);
-    document.removeEventListener("click", follow);
-  };
+  return { open, close };
 }

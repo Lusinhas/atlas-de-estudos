@@ -54,6 +54,26 @@ test("num celular de 320 por 640, a folha do cadastro guarda espaço para a regr
   expect(overflow).toBeLessThanOrEqual(1);
 });
 
+test("no celular, a folha do cadastro não se move quando a senha recebe o foco", async ({
+  page,
+  site,
+}, { project }) => {
+  test.skip(project.name !== "celular", "A folha presa ao pé existe só no celular.");
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const dialog = await enrollment(page, site);
+  const password = dialog.getByLabel("Senha", { exact: true });
+  const create = dialog.getByRole("button", { name: "Criar conta" });
+  const before = [...(await place(dialog, password)), await top(create)];
+
+  await password.tap();
+  expect([...(await place(dialog, password)), await top(create)]).toEqual(before);
+
+  await password.pressSequentially("a");
+  await expect(dialog.locator(".secret-rule")).toBeVisible();
+  expect([...(await place(dialog, password)), await top(create)]).toEqual(before);
+});
+
 test("a regra aparece sem transição com movimento reduzido ou pausado", async ({
   page,
   site,
@@ -79,6 +99,10 @@ async function place(dialog: Locator, field: Locator) {
   const [sheet, input] = await Promise.all([dialog.boundingBox(), field.boundingBox()]);
 
   return [Math.round(sheet?.y ?? 0), Math.round(input?.y ?? 0)];
+}
+
+async function top(element: Locator) {
+  return Math.round((await element.boundingBox())?.y ?? 0);
 }
 
 async function motion(reveal: Locator) {

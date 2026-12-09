@@ -1,7 +1,10 @@
 import { expect } from "@playwright/test";
 import { enrol } from "~/platform/accounts";
 import { question } from "~/platform/fixtures";
+import type { fixture } from "~/platform/hosting";
 import { test } from "~/platform/hosting/site";
+
+type Site = Awaited<ReturnType<typeof fixture>>;
 
 test.use({ reducedMotion: "reduce" });
 
@@ -9,17 +12,7 @@ test("a questão aberta do banco percorre a lista filtrada e volta a ela", async
   page,
   site,
 }) => {
-  const db = await site.host.getD1Database("DB", "atlas-backend");
-  const copy = db.prepare(`INSERT INTO questions (
-      id, exam_id, number, subject_id, statement, statement_text, answer, metadata,
-      created_at
-    ) SELECT ?1, exam_id, ?2, subject_id, statement, statement_text, answer, metadata,
-      created_at FROM questions WHERE id = ?3`);
-  await db.batch([
-    copy.bind("segunda", 2, question),
-    copy.bind("terceira", 3, question),
-  ]);
-
+  await addQuestions(site);
   await page.goto(new URL("/questoes?anos=2026", site.origin).href);
   const rows = page.locator("[data-catalog-results] [data-result-key]");
   await expect(rows).toHaveCount(3);
@@ -93,3 +86,55 @@ test("a resposta registrada a partir da lista guarda a prova e o trecho sem o co
     excerpt: "Qual é a razão entre vinte e dez?",
   });
 });
+
+test("o próximo passo da questão junta anterior e próxima numa linha a partir de 1024 px", async ({
+  page,
+  site,
+}, { project }) => {
+  await addQuestions(site);
+  const phone = project.name === "celular";
+  await page.setViewportSize(
+    phone ? { width: 320, height: 640 } : { width: 1024, height: 800 },
+  );
+  await page.goto(new URL("/questoes/segunda?lista=anos%3D2026", site.origin).href);
+
+  const step = page.getByRole("navigation", { name: "Próximo passo" });
+  await expect(step.getByRole("heading", { name: "Próximo passo" })).toBeVisible();
+  const [back, previous, next] = await Promise.all(
+    ["Voltar à lista", "Questão anterior", "Próxima questão"].map((name) =>
+      step.getByRole("link", { name }).boundingBox(),
+    ),
+  );
+  if (!back || !previous || !next) {
+    throw new Error("O próximo passo deve mostrar as três ações.");
+  }
+
+  expect(Math.abs(previous.y - next.y)).toBeLessThanOrEqual(1);
+  expect(Math.abs(previous.height - next.height)).toBeLessThanOrEqual(1);
+  expect(previous.x + previous.width).toBeLessThanOrEqual(next.x + 1);
+  if (phone) {
+    expect(back.y).toBeGreaterThanOrEqual(next.y + next.height);
+    expect(Math.abs(previous.width - next.width)).toBeLessThanOrEqual(1);
+  } else {
+    expect(
+      Math.abs(back.y + back.height / 2 - (next.y + next.height / 2)),
+    ).toBeLessThanOrEqual(1);
+    expect(back.x + back.width).toBeLessThan(previous.x);
+  }
+
+  const overflow = await step.evaluate((node) => node.scrollWidth - node.clientWidth);
+  expect(overflow).toBeLessThanOrEqual(0);
+});
+
+async function addQuestions(site: Site) {
+  const db = await site.host.getD1Database("DB", "atlas-backend");
+  const copy = db.prepare(`INSERT INTO questions (
+      id, exam_id, number, subject_id, statement, statement_text, answer, metadata,
+      created_at
+    ) SELECT ?1, exam_id, ?2, subject_id, statement, statement_text, answer, metadata,
+      created_at FROM questions WHERE id = ?3`);
+  await db.batch([
+    copy.bind("segunda", 2, question),
+    copy.bind("terceira", 3, question),
+  ]);
+}

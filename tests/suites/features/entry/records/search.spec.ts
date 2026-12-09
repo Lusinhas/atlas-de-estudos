@@ -42,11 +42,8 @@ test("a equipe busca uma aula, registra uma instituição e confere a auditoria"
 });
 
 async function registerInstitution(page: Page) {
-  const disclosure = page
-    .locator("summary")
-    .filter({ hasText: "Cadastrar instituição" });
   await expect(page.getByLabel("Nome completo")).toBeHidden();
-  await disclosure.click();
+  await page.getByRole("link", { name: "Criar registro", exact: true }).click();
   await expect(page.getByLabel("Nome completo")).toBeVisible();
   await page.getByLabel("Nome completo").fill("Instituto de revisão");
   await page.getByLabel("Sigla", { exact: true }).fill("IR");
