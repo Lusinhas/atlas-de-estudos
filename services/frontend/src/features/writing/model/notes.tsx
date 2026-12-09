@@ -1,4 +1,4 @@
-import { Block, Facts, Jump, Rail } from "~/features/practice/layout";
+import { Block, type Fact, Facts, Jump, Rail } from "~/features/practice/layout";
 import type { Model } from "~/features/writing/reader";
 import { keyed } from "~/ui/common/keys";
 import { Icon } from "~/ui/elements";
@@ -6,24 +6,34 @@ import { webAddress } from "~/ui/practice";
 
 export function Notes({ model: m }: { model: Model }) {
   const comments = m.comments ?? [];
+  const facts = details(m);
+  const sources = !!(webAddress(m.sourceUrl) || webAddress(m.criteriaUrl));
+
+  if (!facts.length && !comments.length && !sources) {
+    return null;
+  }
 
   return (
     <Rail label="Sobre o modelo">
-      <Block title="Sobre o modelo">
-        <Facts
-          items={[
-            ["Banca", m.board],
-            ["Ano", m.year],
-            ["Gênero", m.genre],
-            ["Autor", m.author],
-            ["Nota", score(m)],
-          ]}
-        />
-      </Block>
+      {facts.length > 0 && (
+        <Block title="Sobre o modelo">
+          <Facts items={facts} />
+        </Block>
+      )}
       {comments.length > 0 && <Comments comments={comments} />}
       <Sources model={m} />
     </Rail>
   );
+}
+
+function details(m: Model): Fact[] {
+  const items: Fact[] = [
+    ["Gênero", m.genre],
+    ["Autor", m.author],
+    ["Nota", score(m)],
+  ];
+
+  return items.filter(([, value]) => value || value === 0);
 }
 
 function score({ score, maxScore }: Model) {
