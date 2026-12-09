@@ -62,3 +62,23 @@ pub(crate) fn replacement(
     writes.extend([change, revoke]);
     Ok(writes)
 }
+
+pub(crate) fn session(
+    db: &Db,
+    token_hash: &str,
+    user: &session::Identity,
+    row: &serde_json::Value,
+) -> Result<D1PreparedStatement> {
+    db.sql(
+        "INSERT INTO student_sessions
+                (token_hash,student_id,level,expires_at,remember_me,mfa_verified_at)
+             VALUES(?1,?2,'full',unixepoch(?3),?4,?5)",
+        &[
+            json!(token_hash),
+            json!(user.id),
+            json!(user.expires_at),
+            row["remember_me"].clone(),
+            row["mfa_verified_at"].clone(),
+        ],
+    )
+}

@@ -14,7 +14,7 @@ use atlas_infrastructure::{queries::Db, services::crypto::hash};
 use atlas_interface::models::{Failure, Result, reply};
 use atlas_interface::services::{field, json_body};
 
-use crate::queries::accounts::enrollment::token;
+use crate::queries::accounts::enrollment::{register, token};
 use crate::services::accounts::delivery;
 
 #[worker::send]
@@ -64,18 +64,8 @@ async fn confirm(db: &Db, token: &str) -> Result<()> {
     }
 
     let digest = hash(token.as_bytes());
-    let args = [json!(digest)];
 
-    db.one(
-        "UPDATE student_users SET email_verified=1
-        WHERE disabled=0 AND email_verified=0 AND id=(
-            SELECT student_id FROM student_verifications
-            WHERE token_hash=? AND expires_at>unixepoch()
-        ) RETURNING id",
-        &args,
-    )
-    .await?
-    .ok_or_else(invalid)?;
+    register::verify(db, &digest).await?.ok_or_else(invalid)?;
 
     Ok(())
 }

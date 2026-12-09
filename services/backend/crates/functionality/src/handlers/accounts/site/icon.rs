@@ -4,17 +4,14 @@ use axum::{
     http::{HeaderMap, Method, StatusCode, header},
     response::{IntoResponse, Response},
 };
-use serde_json::json;
 use worker::Env;
 
-use crate::queries::accounts::site::store::location;
+use crate::queries::accounts::site::store::{icon, location};
 use atlas_infrastructure::queries::{Db, text};
 use atlas_interface::{
     models::{Failure, Result},
     services::fresh,
 };
-
-const READ: &str = "SELECT mime, bytes FROM site_icons WHERE key = ?1";
 
 const IMMUTABLE: &str = "public, max-age=31536000, immutable";
 
@@ -51,8 +48,7 @@ pub(crate) async fn serve(
 impl Stored {
     async fn find(env: &Env, key: &str) -> Result<Self> {
         let digest = digest(key).ok_or_else(Failure::missing)?;
-        let row = Db::open(env)?
-            .one(READ, &[json!(key)])
+        let row = icon(&Db::open(env)?, key)
             .await?
             .ok_or_else(Failure::missing)?;
         let length = row["bytes"].as_u64().ok_or_else(Failure::missing)?;

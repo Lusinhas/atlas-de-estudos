@@ -9,7 +9,7 @@ use serde_json::json;
 use worker::{Context, Env};
 
 use crate::{
-    queries::accounts::site::record::short_name,
+    queries::accounts::{recovery::reset, site::record::short_name},
     services::accounts::{
         access::origin,
         policy::{email, limit},
@@ -57,14 +57,7 @@ async fn deliver(env: &Env, address: &str) -> Result<()> {
     let db = Db::open(env)?;
     let token = random(32);
     let digest = hash(token.as_bytes());
-    let saved = db
-        .one(
-            "INSERT INTO student_password_resets(token_hash,student_id,expires_at)
-             SELECT ?1,id,unixepoch()+900 FROM student_users
-             WHERE email=?2 AND disabled=0 RETURNING student_id",
-            &[json!(digest), json!(address)],
-        )
-        .await?;
+    let saved = reset::issue(&db, &digest, address).await?;
 
     if saved.is_none() {
         return Ok(());
@@ -73,11 +66,7 @@ async fn deliver(env: &Env, address: &str) -> Result<()> {
     let site = short_name(&db).await;
 
     if sender.reset(address, &token, &site).await.is_err() {
-        db.run(
-            "DELETE FROM student_password_resets WHERE token_hash=?",
-            &[json!(digest)],
-        )
-        .await?;
+        reset::discard(&db, &digest).await?;
     }
 
     Ok(())

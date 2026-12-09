@@ -602,11 +602,13 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - `accounts/`
         - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/mod.rs) — Agrupa as consultas D1 de contas, cadastro, fatores, gestão, identidade do site e estudante.
         - `account/`
-          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/account/mod.rs) — Expõe a consulta de credenciais da conta editorial.
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/account/mod.rs) — Expõe as consultas de credenciais e de sessão da conta editorial.
           - [credentials.rs](../../services/backend/crates/functionality/src/queries/accounts/account/credentials.rs) — Busca a conta editorial ativa pelo nome sem diferenciar maiúsculas e confere o hash da senha, com verificação simulada quando a conta não existe.
+          - [session.rs](../../services/backend/crates/functionality/src/queries/accounts/account/session.rs) — Lê a conta editorial da sessão para a troca de senha e prepara o encerramento da sessão editorial.
         - `enrollment/`
-          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/enrollment/mod.rs) — Agrupa a limpeza dos registros vencidos e a emissão dos códigos de confirmação e recuperação.
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/enrollment/mod.rs) — Agrupa a limpeza dos registros vencidos, o cadastro, a confirmação do e-mail e a emissão dos códigos de confirmação e recuperação.
           - [cleanup.rs](../../services/backend/crates/functionality/src/queries/accounts/enrollment/cleanup.rs) — Remove em lotes limitados os links de recuperação, as confirmações de e-mail e as sessões de estudante vencidos.
+          - [register.rs](../../services/backend/crates/functionality/src/queries/accounts/enrollment/register.rs) — Cria a conta de estudante só quando a política permite o cadastro e a confirmação, sem repetir e-mail, e confirma o e-mail pelo hash de um código válido.
           - [token.rs](../../services/backend/crates/functionality/src/queries/accounts/enrollment/token.rs) — Emite códigos aleatórios, conserva apenas o hash e confere permissões antes de preparar o envio.
         - `factors/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/factors/mod.rs) — Expõe as consultas de tentativas, desafios, métodos e gestão dos fatores de autenticação.
@@ -615,17 +617,23 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [management.rs](../../services/backend/crates/functionality/src/queries/accounts/factors/management.rs) — Lista os fatores e revisa inscrições e remoções no mesmo lote que revoga outras sessões.
           - [methods.rs](../../services/backend/crates/functionality/src/queries/accounts/factors/methods.rs) — Lista os métodos e as chaves de acesso do aluno e exige a confirmação recente de um fator antes das mudanças sensíveis.
         - `management/`
-          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/management/mod.rs) — Expõe as leituras administrativas de contas de estudantes.
-          - [read.rs](../../services/backend/crates/functionality/src/queries/accounts/management/read.rs) — Define os campos administrativos da conta de estudante, busca uma conta pelo identificador e converte os indicadores numéricos em booleanos.
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/management/mod.rs) — Expõe as leituras e as gravações administrativas de contas de estudantes e da política de acesso.
+          - [accounts.rs](../../services/backend/crates/functionality/src/queries/accounts/management/accounts.rs) — Prepara a guarda da política na criação, a inclusão da conta e a troca do bloqueio ou do cargo.
+          - [policies.rs](../../services/backend/crates/functionality/src/queries/accounts/management/policies.rs) — Prepara a guarda que exige um administrador ativo e confirmado quando a política pede e a gravação parcial de `student_settings`.
+          - [read.rs](../../services/backend/crates/functionality/src/queries/accounts/management/read.rs) — Define os campos administrativos da conta de estudante, busca uma conta pelo identificador, pagina a busca por e-mail e converte os indicadores numéricos em booleanos.
+        - `recovery/`
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/recovery/mod.rs) — Expõe as consultas dos links de recuperação de senha.
+          - [reset.rs](../../services/backend/crates/functionality/src/queries/accounts/recovery/reset.rs) — Registra o link de recuperação de uma conta ativa por 15 minutos, descarta o link quando o envio falha e prepara a troca do hash da senha.
         - `site/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/site/mod.rs) — Agrupa a leitura, a gravação e o armazenamento de ícones da identidade do site.
           - [record.rs](../../services/backend/crates/functionality/src/queries/accounts/site/record.rs) — Lê a linha única com o lado do ícone, usa os valores padrão quando ela falta e entrega o nome curto aos e-mails, com o padrão quando a leitura falha.
-          - [store.rs](../../services/backend/crates/functionality/src/queries/accounts/site/store.rs) — Grava o arquivo em `@atlas/site/icon/<chave>`, prefixo reservado que nenhuma chave de mídia alcança, com a soma SHA-256, e prepara o registro idempotente em `site_icons`.
+          - [store.rs](../../services/backend/crates/functionality/src/queries/accounts/site/store.rs) — Grava o arquivo em `@atlas/site/icon/<chave>`, prefixo reservado que nenhuma chave de mídia alcança, com a soma SHA-256, prepara o registro idempotente em `site_icons` e lê o tipo e o tamanho de um ícone registrado.
           - [write.rs](../../services/backend/crates/functionality/src/queries/accounts/site/write.rs) — Prepara o lote que confere a versão atual da identidade, registra e envia o novo ícone, audita cada campo alterado e grava a nova identidade. Os testes conferem a migração, as restrições das tabelas, a proteção do ícone em uso, a guarda de concorrência e a limpeza de ícones antigos.
         - `student/`
-          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/student/mod.rs) — Agrupa as consultas de credenciais e de troca de senha do estudante.
-          - [credentials.rs](../../services/backend/crates/functionality/src/queries/accounts/student/credentials.rs) — Busca o estudante pelo e-mail e confere o hash da senha e a disponibilidade da conta, com verificação simulada quando a conta não existe.
-          - [password.rs](../../services/backend/crates/functionality/src/queries/accounts/student/password.rs) — Confere a senha atual na sessão ativa e prepara o lote que revalida a sessão, troca o hash, audita a troca pela equipe e revoga todas as sessões do estudante.
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/accounts/student/mod.rs) — Agrupa as consultas de credenciais, de troca de senha e de nome de usuário do estudante.
+          - [credentials.rs](../../services/backend/crates/functionality/src/queries/accounts/student/credentials.rs) — Busca o estudante pelo e-mail e confere o hash da senha e a disponibilidade da conta, com verificação simulada quando a conta não existe, e apaga a sessão na saída.
+          - [password.rs](../../services/backend/crates/functionality/src/queries/accounts/student/password.rs) — Confere a senha atual na sessão ativa, prepara o lote que revalida a sessão, troca o hash, audita a troca pela equipe e revoga todas as sessões do estudante, e grava a nova sessão quando a troca vem da equipe.
+          - [profile.rs](../../services/backend/crates/functionality/src/queries/accounts/student/profile.rs) — Troca o nome de usuário da sessão completa quando nenhuma outra conta o usa.
       - `catalog/`
         - [mod.rs](../../services/backend/crates/functionality/src/queries/catalog/mod.rs) — Agrupa as consultas D1 do catálogo: provas, facetas, treinos e simulados, questões, aulas e redação.
         - `exams/`

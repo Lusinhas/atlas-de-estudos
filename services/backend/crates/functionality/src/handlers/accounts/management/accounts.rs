@@ -15,10 +15,9 @@ use atlas_infrastructure::{queries::Db, services::crypto::random};
 use atlas_interface::models::{Result, reply};
 use atlas_interface::services::{identifier, json_body};
 
+use crate::queries::accounts::management::{accounts, read::get};
 use crate::services::accounts::delivery;
-use crate::{
-    queries::accounts::management::read::get, services::accounts::enrollment::roles,
-};
+use crate::services::accounts::enrollment::roles;
 
 #[worker::send]
 pub(crate) async fn create(
@@ -39,17 +38,10 @@ pub(crate) async fn create(
 
     let result = db
         .commit(vec![
-        db.guard(
-            "SELECT 1 FROM student_settings WHERE id=1
-             AND (coalesce(?2,email_verification_required)=0 OR ?1=1)",
-            &[json!(ready), json!(verification)],
-        )?,
-        admin.audit(&db, "create", "student_users", &id)?,
-        db.sql(
-            "INSERT INTO student_users(id,email,password_hash,role) VALUES(?,?,?,?)",
-            &[json!(id), json!(address), json!(password), json!(role)],
-        )?,
-    ])
+            accounts::creatable(&db, ready, verification)?,
+            admin.audit(&db, "create", "student_users", &id)?,
+            accounts::insert(&db, &id, &address, &password, role)?,
+        ])
         .await;
 
     if result.as_ref().is_err_and(|failure| failure.0 == 409) && !ready {
@@ -95,11 +87,7 @@ pub(crate) async fn toggle(
         )?);
     }
 
-    writes.push(db.sql(
-        "UPDATE student_users
-         SET disabled=coalesce(?2,disabled),role=coalesce(?3,role) WHERE id=?1",
-        &args,
-    )?);
+    writes.push(accounts::update(&db, &args)?);
     db.commit(writes).await?;
 
     if args[1] == true || !args[2].is_null() {

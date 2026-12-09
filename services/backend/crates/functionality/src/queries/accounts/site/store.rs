@@ -1,4 +1,4 @@
-use serde_json::json;
+use serde_json::{Value, json};
 use worker::{D1PreparedStatement, Env};
 
 use crate::services::accounts::site::image::Image;
@@ -10,6 +10,8 @@ const REGISTER: &str = "
     VALUES (?1, ?2, ?3, ?4, ?4)
     ON CONFLICT(key) DO NOTHING
 ";
+
+const ICON: &str = "SELECT mime, bytes FROM site_icons WHERE key = ?1";
 
 pub(crate) const ORPHANS: &str = "
     DELETE FROM site_icons
@@ -37,6 +39,10 @@ pub async fn sweep(env: &Env) -> Result<()> {
     }
 
     Ok(())
+}
+
+pub(crate) async fn icon(db: &Db, key: &str) -> Result<Option<Value>> {
+    db.one(ICON, &[json!(key)]).await
 }
 
 pub(crate) fn location(key: &str) -> String {

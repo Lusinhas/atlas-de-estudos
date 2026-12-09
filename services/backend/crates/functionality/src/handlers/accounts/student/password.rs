@@ -6,7 +6,9 @@ use axum::{
 use serde_json::json;
 use worker::Env;
 
-use crate::queries::accounts::student::password::{confirm, replacement};
+use crate::queries::accounts::student::password::{
+    confirm, replacement, session as session_row,
+};
 use crate::services::accounts::{
     access::{Identity as Editor, origin},
     password, policy, session,
@@ -49,18 +51,7 @@ pub(crate) async fn rotate(
     let (body, secret, age) = if let Some(mut editor) = editor {
         let secret = random(32);
         let token_hash = hash(secret.as_bytes());
-        writes.push(db.sql(
-            "INSERT INTO student_sessions
-                (token_hash,student_id,level,expires_at,remember_me,mfa_verified_at)
-             VALUES(?1,?2,'full',unixepoch(?3),?4,?5)",
-            &[
-                json!(token_hash),
-                json!(user.id),
-                json!(user.expires_at),
-                row["remember_me"].clone(),
-                row["mfa_verified_at"].clone(),
-            ],
-        )?);
+        writes.push(session_row(db, &token_hash, &user, &row)?);
         editor.replace_student_session(token_hash);
         let age = serde_json::from_value(row["cookie_age"].clone())
             .map_err(|_| Failure::denied())?;
