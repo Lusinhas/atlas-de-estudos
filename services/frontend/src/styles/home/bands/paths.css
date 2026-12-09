@@ -19,9 +19,7 @@
 
 .path-copy {
   display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr);
-  align-items: baseline;
-  gap: var(--space-1) var(--space-4);
+  flex: 1;
   min-width: 0;
 }
 
@@ -33,10 +31,4 @@
   color: var(--text-soft);
   font-size: var(--size-small);
   line-height: 1.45;
-}
-
-@media (max-width: 860px) {
-  .path-copy {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }

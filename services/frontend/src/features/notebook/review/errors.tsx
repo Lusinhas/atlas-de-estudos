@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Box, Frame } from "~/features/notebook/layout";
-import { Notice, Pending, reasonKey, useTask } from "~/features/notebook/shared";
+import { Notice, reasonKey, useTask } from "~/features/notebook/shared";
 import { type Attempt, listAttempts, useRecords } from "~/features/sync/local";
-import { ButtonLink, Icon, Toast } from "~/ui/elements";
+import { ButtonLink, Icon, Toast, WaitingRows } from "~/ui/elements";
 import { useLeaving } from "~/ui/interaction";
 import { Mistake } from "./mistake";
 import { Causes } from "./reasons";
@@ -29,7 +29,9 @@ export function Errors() {
         className="nb-mistakes"
       >
         <Notice text={error} />
-        {value === null && !error && <Pending label="Abrindo o caderno de erros…" />}
+        {value === null && !error && (
+          <WaitingRows label="Abrindo o caderno de erros…" />
+        )}
         {marked.length > 0 && <Causes items={marked} cause={cause} choose={setCause} />}
         {rows.entries.length > 0 && (
           <div className="nb-rows" ref={rows.list}>

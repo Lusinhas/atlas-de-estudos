@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Icon } from "~/ui/elements";
+import { Icon, Settle, WaitingRows } from "~/ui/elements";
 import { useExit } from "~/ui/motion";
 import { useNotebook } from "./resume";
 
@@ -49,7 +49,13 @@ export function Today() {
       <header className="sheet-head">
         <h2 id="hoje-titulo">Para hoje</h2>
       </header>
-      {counts && shown.length ? <Tasks shown={shown} counts={counts} /> : <Waiting />}
+      <Settle state={counts ? shown.length : undefined}>
+        {counts && shown.length ? (
+          <Tasks shown={shown} counts={counts} />
+        ) : (
+          <WaitingRows label="Abrindo as tarefas de hoje…" rows={2} />
+        )}
+      </Settle>
     </section>
   );
 }
@@ -73,18 +79,6 @@ function Tasks({ shown, counts }: { shown: Task[]; counts: Counts }) {
         </li>
       ))}
     </ul>
-  );
-}
-
-function Waiting() {
-  return (
-    <div className="today-wait">
-      <p className="visually-hidden" role="status">
-        Carregando…
-      </p>
-      <span className="skeleton" aria-hidden="true" />
-      <span className="skeleton" aria-hidden="true" />
-    </div>
   );
 }
 

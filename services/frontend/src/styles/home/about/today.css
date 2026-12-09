@@ -25,9 +25,6 @@
 .today-copy {
   display: grid;
   flex: 1;
-  grid-template-columns: 9.5rem minmax(0, 1fr);
-  align-items: baseline;
-  gap: var(--space-1) var(--space-4);
   min-width: 0;
 }
 
@@ -52,24 +49,4 @@
   font: var(--weight-strong) var(--size-label) / 22px var(--font-ui);
   font-variant-numeric: tabular-nums;
   text-align: center;
-}
-
-.today-wait {
-  display: grid;
-  gap: var(--space-3);
-  padding: var(--pad-box);
-}
-
-.today-wait > .skeleton {
-  height: 20px;
-}
-
-.today-wait > :last-child {
-  width: 60%;
-}
-
-@media (max-width: 860px) {
-  .today-copy {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
