@@ -36,11 +36,11 @@
   line-height: 1.5;
 }
 
-.st-heading > h1 ~ .st-heading-meta {
+.st-heading > h1 ~ .masthead-meta {
   margin-top: calc(var(--gap-head) - var(--gap-stack));
 }
 
-.st-heading > .st-subtitle ~ .st-heading-meta {
+.st-heading > .st-subtitle ~ .masthead-meta {
   margin-top: calc(var(--gap-head) - var(--gap-stack) - var(--space-1));
 }
 

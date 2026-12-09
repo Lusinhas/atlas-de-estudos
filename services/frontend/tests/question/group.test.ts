@@ -32,7 +32,7 @@ test("cada questão é uma folha com cabeçalho, enunciado e bolhas de resposta"
   expect(html).toContain(
     '<legend class="question-sheet-head"><span class="visually-hidden">Questão 2 de 3</span>',
   );
-  expect(html).toContain("<span>Questão</span> <b>02</b><span> de 03</span>");
+  expect(html).toContain("<span>Questão</span> <b>2</b><span> de 3</span>");
   expect(html).toContain('<strong class="question-bubble">A</strong>');
   expect(html).toContain('name="2" checked="" value="A"');
   expect(html).not.toContain("question-response");

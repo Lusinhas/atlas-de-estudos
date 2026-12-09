@@ -34,7 +34,7 @@ export function PageHeader(props: Heading) {
           {title}
         </h1>
         {description && <p>{description}</p>}
-        {meta && meta.length > 0 && <Meta items={meta} />}
+        {meta && <PageMeta items={meta} />}
         {props.children}
       </div>
       {props.actions && <div className="masthead-actions">{props.actions}</div>}
@@ -43,7 +43,11 @@ export function PageHeader(props: Heading) {
   );
 }
 
-function Meta({ items }: { items: string[] }) {
+export function PageMeta({ items }: { items: string[] }) {
+  if (items.length === 0) {
+    return null;
+  }
+
   return (
     <p className="masthead-meta">
       {keyed(items).map(({ key, value }) => (

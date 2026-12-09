@@ -886,7 +886,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/reader/layout/](../../services/frontend/src/features/reader/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reader/layout/header.tsx) — Monta o cabeçalho da página da aula com a etiqueta neutra da unidade quando ela acrescenta informação, o título, o subtítulo e a linha de dados separados por pontos médios.
+- [header.tsx](../../services/frontend/src/features/reader/layout/header.tsx) — Monta o cabeçalho da página da aula com a etiqueta neutra da unidade quando ela acrescenta informação, o título, o subtítulo e a linha de dados em etiquetas pelo `PageMeta` compartilhado.
 - [index.ts](../../services/frontend/src/features/reader/layout/index.ts) — Expõe o cabeçalho do leitor, as ferramentas de leitura e a preferência de tamanho do texto.
 - [sizes.tsx](../../services/frontend/src/features/reader/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, com a marca da escolhida no início da linha e a amostra do tamanho no fim, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
 - [tip.tsx](../../services/frontend/src/features/reader/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
@@ -1619,10 +1619,10 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[ui/page/](../../services/frontend/src/ui/page/)**
 
-- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas, o estado vazio `EmptyState` e a lista de caminhos das páginas de erro.
+- [index.ts](../../services/frontend/src/ui/page/index.ts) — Expõe a trilha, a faixa de título compartilhada das páginas e sua linha de metadados, o estado vazio `EmptyState` e a lista de caminhos das páginas de erro.
 - [empty.tsx](../../services/frontend/src/ui/page/empty.tsx) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro de 40 px com o ícone, o título em `h3`, ou `h2` quando fica sozinho, uma frase, que anuncia a mudança com `role="status"` quando `status` é pedido, e as ações opcionais, um só botão como filho direto (`action`) ou o grupo em `.empty-actions` (`actions`).
 - [crumb.tsx](../../services/frontend/src/ui/page/crumb.tsx) — Monta a trilha "Caminho da página" a partir de Início com os passos recebidos. Cada passo com endereço vira link, e o último sem endereço recebe `aria-current="page"`. O último passo com endereço (`.crumb-up`) traz a seta de voltar, que só aparece no celular, onde a trilha vira esse único link.
-- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático. Na linha de metadados, destaca o valor depois de “rótulo: ” e o número que abre o dado, sem partir um horário como “00:01”.
+- [header.tsx](../../services/frontend/src/ui/page/header.tsx) — Compõe a faixa de título com sinal de área, rótulo, título, descrição, ações e arte, que permanece visível no celular quando é capa. Aceita `art` para usar um componente no lugar da ilustração, `badge` para um ícone acima do rótulo e `titleId` e `focusable` para que o título já venha do servidor com identificador e foco programático. Exporta `PageMeta`, a linha de metadados em etiquetas reaproveitada pelo leitor, que destaca o valor depois de “rótulo: ” e o número que abre o dado, sem partir um horário como “00:01”.
 - [ways.tsx](../../services/frontend/src/ui/page/ways.tsx) — Lista os caminhos para continuar das páginas de erro como linhas do painel `.board`, sob o cabeçalho `.board-head`, com ícone neutro alinhado à primeira linha, título, descrição e seta.
 
 **[ui/practice/](../../services/frontend/src/ui/practice/)**
@@ -1653,12 +1653,12 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[ui/practice/sheet/](../../services/frontend/src/ui/practice/sheet/)**
 
-- [head.tsx](../../services/frontend/src/ui/practice/sheet/head.tsx) — Desenha o cabeçalho de caderno de prova da questão, com o número em destaque e a prova por banca e ano seguida dos demais dados numa linha `.meta`.
+- [head.tsx](../../services/frontend/src/ui/practice/sheet/head.tsx) — Desenha o cabeçalho de caderno de prova da questão, com o rótulo **Questão 1** compartilhado com a folha `.question-sheet` e a prova por banca e ano seguida dos demais dados numa linha `.meta`.
 - [index.ts](../../services/frontend/src/ui/practice/sheet/index.ts) — Expõe o cabeçalho de caderno de prova da questão.
 
 **[ui/question/](../../services/frontend/src/ui/question/)**
 
-- [group.tsx](../../services/frontend/src/ui/question/group.tsx) — Apresenta a folha da questão das verificações, dos exercícios, da checagem rápida e do treino: cabeçalho **Questão 01 de 03**, ou um título legível com nota discreta, o estado depois da correção, o enunciado, as alternativas e o retorno dentro da folha.
+- [group.tsx](../../services/frontend/src/ui/question/group.tsx) — Apresenta a folha da questão das verificações, dos exercícios, da checagem rápida e do treino: cabeçalho **Questão 1 de 3**, ou um título legível com nota discreta, o estado depois da correção, o enunciado, as alternativas e o retorno dentro da folha.
 - [index.ts](../../services/frontend/src/ui/question/index.ts) — Expõe a folha, a alternativa, o conjunto de alternativas, as marcas de caneta, o retorno e o modelo das questões.
 - [marks.tsx](../../services/frontend/src/ui/question/marks.tsx) — Desenha as marcas de caneta da correção (círculo, visto e xis), com traço que se desenha uma vez, e o retorno com a escolha, o gabarito e a explicação.
 - [model.ts](../../services/frontend/src/ui/question/model.ts) — Define itens, alternativas e resultados das verificações e calcula com `gradeOf` a marca de cada alternativa a partir do gabarito, da escolha e do acerto, sem revelar um gabarito omitido.
