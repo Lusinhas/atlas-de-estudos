@@ -76,7 +76,7 @@ a {
     text-decoration-color var(--tint-time) var(--ease-out);
 }
 
-a:hover {
+a:where(:not(.button)):hover {
   color: var(--link-hover);
 }
 

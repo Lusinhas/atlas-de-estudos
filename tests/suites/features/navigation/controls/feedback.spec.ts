@@ -1,4 +1,5 @@
 import { expect, type Locator, test } from "@playwright/test";
+import { token } from "~/platform/browser";
 
 test("o botão de busca e o menu lateral reagem sem deslocamento ao passar o ponteiro", async ({
   page,
@@ -48,6 +49,29 @@ test("o botão de busca e o menu lateral reagem sem deslocamento ao passar o pon
     }
 
     await expect(lessons).toHaveAttribute("aria-current", "page");
+  }
+});
+
+test("os botões feitos de link mantêm a própria tinta no ponteiro e no foco", async ({
+  page,
+  hasTouch,
+}) => {
+  test.skip(hasTouch, "O ponteiro sobre o botão existe só no computador.");
+  await page.goto("/redacoes/modelos/trajeto");
+  const step = page.getByRole("navigation", { name: "Próximo passo" });
+  const links = [
+    ["Escolher uma proposta", "--accent-ink"],
+    ["Ver outros modelos", "--text"],
+  ];
+
+  for (const [name, ink] of links) {
+    const link = step.getByRole("link", { name });
+
+    await link.hover();
+    await expect(link).toHaveCSS("color", await token(page, ink));
+    await link.focus();
+    await expect(link).toHaveCSS("color", await token(page, ink));
+    await page.mouse.move(0, 0);
   }
 });
 
