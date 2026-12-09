@@ -24,7 +24,7 @@ export function Book({ url, exam, questions }: BookProps) {
         meta={[
           `Caderno: ${bookletName(exam)}`,
           exam.phase && `Fase: ${exam.phase}`,
-          `Questões: ${formatCount(total)}`,
+          `Questões: ${available(exam, total)}`,
         ]}
         actions={
           first && (
@@ -40,8 +40,15 @@ export function Book({ url, exam, questions }: BookProps) {
       />
       <div className="pr-detail">
         <Questions url={url} exam={exam} questions={questions} />
-        <Summary exam={exam} questions={questions} />
+        <Summary exam={exam} />
       </div>
     </Frame>
   );
+}
+
+function available(exam: Exam, total: number) {
+  const original = Number(exam.metadata?.totalOriginal ?? total);
+  const count = formatCount(total);
+
+  return original > total ? `${count} de ${formatCount(original)}` : count;
 }

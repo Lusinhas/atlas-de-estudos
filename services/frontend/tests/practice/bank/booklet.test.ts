@@ -174,7 +174,7 @@ test("a question at the end of the list keeps both turns, with the missing one o
   );
 });
 
-test("the booklet head labels the booklet, the phase and the question count", () => {
+test("the booklet head labels the booklet, the phase and the question count once", () => {
   const html = renderToStaticMarkup(
     createElement(Book, {
       url: new URL("https://atlas.example/provas/exemplo/2030"),
@@ -186,6 +186,10 @@ test("the booklet head labels the booklet, the phase and the question count", ()
   expect(text(html)).toContain("Caderno: Verde");
   expect(text(html)).toContain("Fase: Fase 1");
   expect(text(html)).toContain("Questões: 3");
+  expect(text(html).match(/Questões:/g)).toHaveLength(1);
+  expect(text(html)).toContain("Questões do caderno");
+  expect(text(html)).not.toContain("neste caderno");
+  expect(text(html)).not.toContain("Ano:");
 });
 
 function text(html: string) {

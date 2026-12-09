@@ -1,15 +1,8 @@
 import { Block, Facts, Jump, Rail } from "~/features/practice/layout";
-import type { Listing } from "~/features/practice/transport";
-import type { Question } from "~/features/questions/reader";
-import { caption, formatCount, webAddress } from "~/ui/practice";
+import { caption, webAddress } from "~/ui/practice";
 import type { Exam } from "./exam";
 
-interface Props {
-  exam: Exam;
-  questions: Listing<Question>;
-}
-
-export function Summary({ exam, questions }: Props) {
+export function Summary({ exam }: { exam: Exam }) {
   const source = webAddress(exam.sourceUrl);
   const answers = webAddress(exam.answerUrl);
 
@@ -19,10 +12,8 @@ export function Summary({ exam, questions }: Props) {
         <Facts
           items={[
             ["Instituição", exam.institution.name ?? exam.institution.shortName],
-            ["Ano", exam.year],
             ["Fase", exam.phase],
             ["Caderno", caption(exam.booklet)],
-            ["Questões", available(exam, questions.total)],
           ]}
         />
         {source && (
@@ -39,11 +30,4 @@ export function Summary({ exam, questions }: Props) {
       </Block>
     </Rail>
   );
-}
-
-function available(exam: Exam, total: number) {
-  const original = Number(exam.metadata?.totalOriginal ?? total);
-  const count = formatCount(total);
-
-  return original > total ? `${count} de ${formatCount(original)}` : count;
 }

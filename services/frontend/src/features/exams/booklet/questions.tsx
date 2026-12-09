@@ -16,22 +16,11 @@ interface Props {
 
 export function Questions({ url, exam, questions }: Props) {
   const total = questions.total;
-  const original = Number(exam.metadata?.totalOriginal ?? total);
-  const partial = original > total;
   const context = new URLSearchParams({ caderno: exam.id });
 
   return (
     <div className="pr-panel pr-booklet" data-catalog-results tabIndex={-1}>
-      <BoxHead
-        title={
-          partial
-            ? "Questões deste caderno"
-            : `${total} ${total === 1 ? "questão" : "questões"} neste caderno`
-        }
-        meta={[
-          partial ? `${total} de ${original} questões disponíveis` : range(questions),
-        ]}
-      />
+      <BoxHead title="Questões do caderno" meta={[range(questions)]} />
       {!total && (
         <EmptyState status icon="question" title="Questões ainda não separadas">
           As questões deste caderno ainda não foram individualizadas.
