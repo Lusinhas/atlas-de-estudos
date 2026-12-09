@@ -44,8 +44,9 @@ test("no celular, as ações dos painéis da questão ocupam a largura toda", as
 }, { project }) => {
   test.skip(project.name !== "celular", "A largura total vale para o celular.");
   await page.goto(`${site.origin}/questoes/${question}`);
-  const hint = page.getByRole("button", { name: "Revelar primeira pista" });
-  const note = page.getByRole("link", { name: "Entrar para anotar" });
+  const main = page.locator(".pr-main");
+  const hint = main.getByRole("button", { name: "Revelar primeira pista" });
+  const note = main.getByRole("link", { name: "Entrar para anotar" });
 
   await note.scrollIntoViewIfNeeded();
   const [hintBox, noteBox] = await Promise.all([
