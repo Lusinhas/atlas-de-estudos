@@ -50,8 +50,13 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   });
 
   await open(page, site, "/admin/aulas/novo");
-  const options = page.locator(`datalist option[label="${stage}"]`);
-  await expect(options).toHaveAttribute("value", "Misturas · Química");
+  const stages = page.getByRole("combobox", { name: "Etapa vinculada" });
+  await stages.click();
+  await page.getByRole("option", { name: /Misturas\s*Química/ }).click();
+  await expect(stages).toHaveValue("Misturas · Química");
+  await expect(page.locator('input[type="hidden"][name="moduleId"]')).toHaveValue(
+    stage,
+  );
 
   await open(page, site, "/aulas");
   const courses = page.getByRole("region", { name: "Cursos por disciplina" });

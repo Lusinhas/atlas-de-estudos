@@ -1,5 +1,5 @@
 .wr-text-body {
-  padding: var(--space-6) var(--space-8);
+  padding: var(--space-6) var(--pad-box);
 }
 
 .wr-text .pr-reading {

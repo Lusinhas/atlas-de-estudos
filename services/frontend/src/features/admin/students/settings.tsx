@@ -18,7 +18,7 @@ interface Policy {
 
 const policies: Record<Setting, Policy> = {
   accessRequired: {
-    label: "Exigir login para acessar o acervo",
+    label: "Exigir entrada para acessar o acervo",
     help: "O início continua aberto aos visitantes.",
     override: "accessRequiredOverride",
     on: "O ambiente exige login para acessar o acervo.",

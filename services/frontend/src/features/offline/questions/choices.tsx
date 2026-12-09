@@ -40,7 +40,7 @@ export function Answer({ item, images, title }: Props) {
           });
         }}
       >
-        <OptionSet legend="Escolha uma alternativa" shown>
+        <OptionSet>
           {item.choices.map((option) => (
             <Option
               key={option.letter}

@@ -78,7 +78,7 @@ function pending(q: Question, numeric: boolean) {
     return "Marque as proposições corretas.";
   }
 
-  return q.choices?.length ? "Escolha uma alternativa." : "Escreva sua resposta.";
+  return q.choices?.length ? "Marque uma alternativa." : "Escreva sua resposta.";
 }
 
 function Actions({

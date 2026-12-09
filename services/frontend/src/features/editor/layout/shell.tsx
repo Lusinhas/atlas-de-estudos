@@ -1,4 +1,5 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef } from "react";
+import { createHref, type Section } from "~/features/editor/navigation";
 import { CreateMenu } from "~/features/editor/overview/create";
 import type { EditorState } from "~/features/editor/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
@@ -46,7 +47,7 @@ function Actions({ state }: { state: EditorState }) {
   }
 
   return creates(state) ? (
-    <a className="button primary" href={`/admin/${state.section}/novo`}>
+    <a className="button primary" href={createHref(state.section as Section)}>
       <Icon name="plus" size={16} />
       Criar registro
     </a>

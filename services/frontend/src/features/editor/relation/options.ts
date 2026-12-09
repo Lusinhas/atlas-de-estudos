@@ -4,20 +4,16 @@ import type { Row } from "~/features/editor/session/state";
 export interface Choice {
   id: string;
   label: string;
+  title: string;
+  detail: string;
 }
 
 export function choices(options: Row[] = []): Choice[] {
-  const named = options.map((item) => ({ id: String(item.id), label: name(item) }));
-  const counts = new Map<string, number>();
+  return options.map((item) => {
+    const title = String(item.title ?? item.name ?? item.id);
+    const detail = context(item);
 
-  for (const { label } of named) {
-    counts.set(label, (counts.get(label) ?? 0) + 1);
-  }
-
-  return named.map((choice) => {
-    const repeated = (counts.get(choice.label) ?? 0) > 1;
-
-    return repeated ? { ...choice, label: `${choice.label} · ${choice.id}` } : choice;
+    return { id: String(item.id), label: named(item, title, detail), title, detail };
   });
 }
 
@@ -32,13 +28,47 @@ export function resolve(list: Choice[], typed: string) {
   return match?.id ?? value;
 }
 
-function name(item: Row) {
-  const title = String(item.title ?? item.name ?? item.id);
-  const source = [institution(item), text(item.year)].filter(Boolean).join(" ");
+export function filter(list: Choice[], typed: string, chosen: string) {
+  const term = fold(typed.trim());
+  const picked = list.find((choice) => choice.id === chosen);
 
-  if (item.courseTitle) {
-    return `${title} · ${String(item.courseTitle)}`;
+  if (!term || picked?.label === typed) {
+    return list;
   }
 
-  return source ? `${title} (${source})` : title;
+  return list.filter((choice) =>
+    fold(`${choice.title} ${choice.detail}`).includes(term),
+  );
+}
+
+export function cycle(index: number, step: number, total: number) {
+  if (!total) {
+    return -1;
+  }
+
+  if (index < 0) {
+    return step > 0 ? 0 : total - 1;
+  }
+
+  return (index + step + total) % total;
+}
+
+function context(item: Row) {
+  if (item.courseTitle) {
+    return String(item.courseTitle);
+  }
+
+  return [institution(item), text(item.year)].filter(Boolean).join(" ");
+}
+
+function named(item: Row, title: string, detail: string) {
+  if (!detail) {
+    return title;
+  }
+
+  return item.courseTitle ? `${title} · ${detail}` : `${title} (${detail})`;
+}
+
+function fold(value: string) {
+  return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 }

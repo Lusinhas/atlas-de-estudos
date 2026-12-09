@@ -21,6 +21,16 @@ export interface Column {
   value: (item: Row, href: string) => Value;
 }
 
+const fileKinds: Record<string, string> = {
+  "image/svg+xml": "Imagem SVG",
+  "image/png": "Imagem PNG",
+  "image/jpeg": "Imagem JPEG",
+  "image/webp": "Imagem WebP",
+  "image/gif": "Imagem GIF",
+  "image/avif": "Imagem AVIF",
+  "application/pdf": "Documento PDF",
+};
+
 const questionKinds: Record<string, string> = {
   objetiva: "Objetiva",
   discursiva: "Discursiva",
@@ -98,7 +108,7 @@ const sheets: Record<string, Column[]> = {
     { label: "Identificador", value: plain("slug") },
   ],
   arquivos: [
-    { label: "Tipo", value: (item) => text(item.mime || item.contentType) },
+    { label: "Tipo", value: fileKind },
     { label: "Crédito", value: plain("credit") },
   ],
 };
@@ -151,4 +161,10 @@ function source(item: Row) {
   return [institution(item), text(item.year ?? item.examYear)]
     .filter(Boolean)
     .join(" ");
+}
+
+function fileKind(item: Row) {
+  const mime = text(item.mime || item.contentType);
+
+  return label(fileKinds, mime) ?? mime;
 }

@@ -29,6 +29,31 @@ test("no celular, a folha do cadastro fica parada quando a regra aparece", async
   await expect(dialog.locator(".action-error")).toBeInViewport({ ratio: 1 });
 });
 
+test("num celular de 320 por 640, a folha do cadastro guarda espaço para a regra", async ({
+  page,
+  site,
+}, { project }) => {
+  test.skip(project.name !== "celular", "A folha presa ao pé existe só no celular.");
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const dialog = await enrollment(page, site);
+  const password = dialog.getByLabel("Senha", { exact: true });
+  const create = dialog.getByRole("button", { name: "Criar conta" });
+
+  await password.tap();
+  const before = await place(dialog, password);
+  await password.pressSequentially("a");
+  await expect(dialog.locator(".secret-rule")).toBeVisible();
+
+  expect(await place(dialog, password)).toEqual(before);
+  const box = await create.boundingBox();
+  expect((box?.y ?? 0) + (box?.height ?? 0)).toBeLessThanOrEqual(640 - 16);
+  const overflow = await dialog.evaluate(
+    (node) => node.scrollHeight - node.clientHeight,
+  );
+  expect(overflow).toBeLessThanOrEqual(1);
+});
+
 test("a regra aparece sem transição com movimento reduzido ou pausado", async ({
   page,
   site,

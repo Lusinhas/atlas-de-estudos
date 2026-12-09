@@ -4,9 +4,10 @@ import type { Grade } from "./model";
 
 interface SetProps {
   legend?: string;
-  shown?: boolean;
   children?: ReactNode;
 }
+
+const single = "Escolha uma alternativa";
 
 interface OptionProps {
   letter: string;
@@ -19,16 +20,10 @@ interface OptionProps {
   children?: ReactNode;
 }
 
-export function OptionSet({ legend, shown, children }: SetProps) {
-  if (!legend) {
-    return <div className="question-options">{children}</div>;
-  }
-
+export function OptionSet({ legend = single, children }: SetProps) {
   return (
     <fieldset className="question-options">
-      <legend className={shown ? "question-legend" : "visually-hidden"}>
-        {legend}
-      </legend>
+      <legend className="question-legend">{legend}</legend>
       {children}
     </fieldset>
   );

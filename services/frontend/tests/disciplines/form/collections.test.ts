@@ -67,6 +67,9 @@ test("a etapa escolhe a disciplina e a aula mostra a disciplina de cada etapa", 
   expect(lesson).toContain(">Etapa vinculada</label>");
   expect(lesson).toContain('value="Misturas · Química"/>');
   expect(lesson).toContain('<input type="hidden" name="moduleId" value="m1"/>');
-  expect(lesson).toContain('<option value="Misturas · Química" label="m1"></option>');
-  expect(lesson).toContain("Identificador: m1");
+  expect(lesson).toContain('role="combobox"');
+  expect(lesson).toContain('<span class="editor-relation-title">Misturas</span>');
+  expect(lesson).toContain('<span class="editor-relation-detail">Química</span>');
+  expect(lesson).not.toContain("datalist");
+  expect(lesson).not.toContain("Identificador");
 });

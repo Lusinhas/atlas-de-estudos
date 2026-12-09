@@ -19,7 +19,7 @@ test("o visitante responde a questão sem gravar e vê como entrar", async ({
   const save = page.getByRole("link", { name: "Entrar para salvar" });
   await expect(save).toHaveAttribute("href", entry(path));
   await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toHaveCount(0);
-  await expect(page.getByRole("link", { name: "Entre para anotar" })).toHaveAttribute(
+  await expect(page.getByRole("link", { name: "Entrar para anotar" })).toHaveAttribute(
     "href",
     entry(path),
   );
@@ -52,7 +52,7 @@ test("o visitante escreve o rascunho e é convidado a entrar para salvar", async
   await draft.fill("Convocamos os moradores");
   await expect(page.locator(".wr-draft-state")).toContainText("Rascunho não salvo");
   await expect(
-    page.getByRole("link", { name: "Entre para salvar seu rascunho" }),
+    page.getByRole("link", { name: "Entrar para salvar o rascunho" }),
   ).toHaveAttribute("href", entry(path));
   await expect(page.getByRole("button", { name: "Salvar rascunho" })).toHaveCount(0);
 });

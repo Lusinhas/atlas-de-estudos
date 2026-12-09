@@ -1,6 +1,6 @@
 import {
   areas,
-  collections,
+  creatable,
   type Section,
   section,
   sections,
@@ -17,6 +17,18 @@ export interface Heading {
 }
 
 const home: CrumbStep = { label: "Área editorial", href: "/admin" };
+const fresh: Partial<Record<Section, string>> = {
+  categorias: "Nova categoria",
+  disciplinas: "Nova disciplina",
+  etapas: "Nova etapa",
+  aulas: "Nova aula",
+  questoes: "Nova questão",
+  redacoes: "Nova proposta",
+  provas: "Nova prova",
+  instituicoes: "Nova instituição",
+  arquivos: "Novo arquivo",
+};
+
 const overview: Heading = {
   title: "Visão geral",
   description: "Acompanhe o acervo e comece uma tarefa editorial.",
@@ -43,7 +55,7 @@ export function heading(state: EditorState): Heading {
 }
 
 export function creates(state: EditorState) {
-  return collections.includes(state.section as Section) && !state.id;
+  return creatable.includes(state.section as Section) && !state.id;
 }
 
 export function questionRecord(state: EditorState) {
@@ -63,5 +75,9 @@ function trail(state: EditorState, collection: CrumbStep, record: string) {
 function recordTitle(state: EditorState, key: Section) {
   const record = state.item && recordHeading(key, state.item);
 
-  return record || (state.item ? "Editar registro" : "Novo registro");
+  if (record) {
+    return record;
+  }
+
+  return state.item ? "Editar registro" : (fresh[key] ?? "Novo registro");
 }

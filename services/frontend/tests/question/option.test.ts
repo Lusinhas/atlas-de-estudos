@@ -7,7 +7,7 @@ function option(props: Partial<Parameters<typeof Option>[0]> = {}) {
   return renderToStaticMarkup(
     createElement(
       OptionSet,
-      { legend: "Escolha uma alternativa" },
+      {},
       createElement(
         Option,
         { letter: "B", name: "q", checked: false, choose: () => {}, ...props },
@@ -42,7 +42,10 @@ test("one option markup serves radios and the proposition sum", () => {
   const radio = option({ grade: "false" });
   const sum = option({ letter: "04", kind: "checkbox", checked: true });
 
-  expect(radio).toContain('<legend class="visually-hidden">Escolha uma alternativa');
+  expect(radio).toContain(
+    '<fieldset class="question-options"><legend class="question-legend">' +
+      "Escolha uma alternativa</legend>",
+  );
   expect(radio).toContain('type="radio" name="q"');
   expect(radio).toContain('class="question-pen" data-kind="wrong"');
   expect(radio).not.toContain("Gabarito");
@@ -55,4 +58,15 @@ test("the graded key shows the Gabarito label", () => {
 
   expect(html).toContain('<label class="question-option" data-grade="true">');
   expect(html).toContain("<span>Gabarito</span>");
+});
+
+test("the option set names multiple answers with its own visible legend", () => {
+  const html = renderToStaticMarkup(
+    createElement(OptionSet, { legend: "Escolha as proposições corretas" }),
+  );
+
+  expect(html).toBe(
+    '<fieldset class="question-options"><legend class="question-legend">' +
+      "Escolha as proposições corretas</legend></fieldset>",
+  );
 });

@@ -115,6 +115,16 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [layout.css](../../services/frontend/src/styles/editor/form/layout.css) — Dispõe o formulário com a coluna principal, cujas seções têm o mesmo espaço acima e abaixo do fio e a grade de campos recuada dentro da caixa, e a coluna lateral fixa durante a rolagem, ajusta as áreas de texto e a janela de exclusão, cujo fundo esmaece ao fechar, e abaixo de 960 px empilha as colunas e fixa o botão principal ao pé da tela.
 - [side.css](../../services/frontend/src/styles/editor/form/side.css) — Desenha os blocos da coluna lateral com título, as etiquetas de situação, os botões de largura total, a zona de exclusão depois de um fio e o aviso de conflito com a versão remota, que abre com a seta girada.
 
+### [editor/relation/](../../services/frontend/src/styles/editor/relation/)
+
+- [index.ts](../../services/frontend/src/styles/editor/relation/index.ts) — Carrega a lista de opções do campo de vínculo.
+- [list.css](../../services/frontend/src/styles/editor/relation/list.css) — Dá ao campo de vínculo a seta das listas de escolha e desenha a lista suspensa elevada, com entrada animada, a opção ativa sobre a sobreposição, a escolhida no cinza de seleção e o contexto em texto suave.
+
+### [editor/texts/](../../services/frontend/src/styles/editor/texts/)
+
+- [index.ts](../../services/frontend/src/styles/editor/texts/index.ts) — Carrega o editor dos textos de apoio.
+- [list.css](../../services/frontend/src/styles/editor/texts/list.css) — Organiza os textos de apoio em caixas rebaixadas com o título, o conteúdo, os blocos preservados numa linha com **Remover** e as ações de adicionar alinhadas ao início.
+
 ### [editor/icons/](../../services/frontend/src/styles/editor/icons/)
 
 - [index.ts](../../services/frontend/src/styles/editor/icons/index.ts) — Carrega a grade de opções do seletor de ícone, o painel da imagem própria e a página **Identidade do site** depois dos formulários.

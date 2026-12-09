@@ -104,7 +104,7 @@ Quem se cadastra pelo site sempre recebe o cargo **Estudante**. Com o cadastro f
 ### Quero deixar o acervo aberto para visitantes
 
 1. Abra **Acesso → Políticas de acesso**.
-2. Desligue **Exigir login para acessar o acervo** e use **Salvar configurações**.
+2. Desligue **Exigir entrada para acessar o acervo** e use **Salvar configurações**.
 
 No modo aberto, qualquer pessoa lê o acervo. A área editorial passa a usar uma credencial editorial própria, criada junto com o primeiro administrador. A equipe entra por **Mais → Acesso da equipe**.
 

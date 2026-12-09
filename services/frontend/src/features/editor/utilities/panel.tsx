@@ -1,8 +1,9 @@
-import { type FormEvent, useState } from "react";
+import { type FormEvent, useEffect, useState } from "react";
 import { type EditorState, request, useAction } from "~/features/editor/session";
 import { ExpandSetting } from "~/features/identity/settings";
 import { Icon, Toast } from "~/ui/elements";
 import { Asset, Institution } from "./fields";
+import { revealOnHash } from "./reveal";
 
 const copy = {
   arquivos: {
@@ -24,6 +25,8 @@ export function Utilities({ state }: { state: EditorState }) {
   const upload = state.section === "arquivos";
   const action = useAction();
   const [saved, setSaved] = useState("");
+
+  useEffect(revealOnHash, []);
 
   if (!upload && state.section !== "instituicoes") {
     return null;
@@ -57,6 +60,7 @@ export function Utilities({ state }: { state: EditorState }) {
         description={text.description}
         cue={text.cue}
         icon="plus"
+        id="criar"
       >
         <form method="post" className="setting-form field-grid" onSubmit={submit}>
           {upload ? <Asset /> : <Institution />}

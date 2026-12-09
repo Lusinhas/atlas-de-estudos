@@ -35,7 +35,7 @@ function Invite() {
   return (
     <div className="st-notes st-visitor">
       <p>Entre para guardar seu raciocínio no caderno.</p>
-      <SignIn label="Entre para anotar" quiet />
+      <SignIn label="Entrar para anotar" quiet />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { fieldSets } from "~/features/editor/fields";
 import { layoutOf, spanOf } from "~/features/editor/grid";
-import { choices, labelOf, resolve } from "~/features/editor/relation";
+import { choices, filter, labelOf, resolve } from "~/features/editor/relation";
 
 const columns: Record<string, number> = { wide: 6, "span-2": 2, "span-4": 4 };
 
@@ -22,7 +22,7 @@ test("cada linha da grade de campos termina na mesma borda e usa todos os campos
   }
 });
 
-test("o vínculo mostra o nome, aceita o identificador colado e separa nomes repetidos", () => {
+test("o vínculo mostra o nome e o contexto, sem expor o identificador", () => {
   const list = choices([
     { id: "p1", title: "Caderno de aferição", institution: { shortName: "BL" } },
     { id: "m1", title: "Misturas", courseTitle: "Química" },
@@ -31,8 +31,13 @@ test("o vínculo mostra o nome, aceita o identificador colado e separa nomes rep
 
   expect(list.map((choice) => choice.label)).toEqual([
     "Caderno de aferição (BL)",
-    "Misturas · Química · m1",
-    "Misturas · Química · m2",
+    "Misturas · Química",
+    "Misturas · Química",
+  ]);
+  expect(list.map((choice) => [choice.title, choice.detail])).toEqual([
+    ["Caderno de aferição", "BL"],
+    ["Misturas", "Química"],
+    ["Misturas", "Química"],
   ]);
   expect(labelOf(list, "p1")).toBe("Caderno de aferição (BL)");
   expect(labelOf(list, "fora-da-lista")).toBe("fora-da-lista");
@@ -40,4 +45,16 @@ test("o vínculo mostra o nome, aceita o identificador colado e separa nomes rep
   expect(resolve(list, "m2")).toBe("m2");
   expect(resolve(list, "colado-de-outro-lugar")).toBe("colado-de-outro-lugar");
   expect(resolve(list, "")).toBe("");
+});
+
+test("a busca do vínculo ignora acentos e mostra tudo quando o nome está completo", () => {
+  const list = choices([
+    { id: "p1", title: "Caderno de aferição", institution: { shortName: "BL" } },
+    { id: "m1", title: "Misturas", courseTitle: "Química" },
+  ]);
+
+  expect(filter(list, "quimica", "").map((choice) => choice.id)).toEqual(["m1"]);
+  expect(filter(list, "AFERICAO", "").map((choice) => choice.id)).toEqual(["p1"]);
+  expect(filter(list, "Caderno de aferição (BL)", "p1")).toHaveLength(2);
+  expect(filter(list, "", "")).toHaveLength(2);
 });

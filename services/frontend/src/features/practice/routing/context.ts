@@ -29,6 +29,17 @@ export async function sequence(api: PracticeApi, url: URL, id: string) {
 
     return { kind: "caderno", scope: booklet, ...found } satisfies Sequence;
   }
+
+  return bank(api, url, id);
+}
+
+async function bank(api: PracticeApi, url: URL, id: string) {
+  const query = parameters(new URL("/questoes", url), bankSize);
+  const found = await locate(api, id, query);
+
+  return found.position
+    ? ({ kind: "lista", scope: "", ...found } satisfies Sequence)
+    : undefined;
 }
 
 async function locate(api: PracticeApi, id: string, query: URLSearchParams) {

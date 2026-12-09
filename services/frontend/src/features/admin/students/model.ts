@@ -29,9 +29,13 @@ export interface Directory {
   pageSize: number;
 }
 
-export function situation(student: Student): Tag {
+export function situation(student: Student, verifying: boolean): Tag {
   if (student.disabled) {
     return { label: "Acesso desativado", state: "danger" };
+  }
+
+  if (!verifying) {
+    return { label: "Acesso ativo", state: "done" };
   }
 
   return student.emailVerified

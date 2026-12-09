@@ -1,5 +1,10 @@
 import { Changes } from "~/features/admin/history/table";
-import { collections, type Section, sections } from "~/features/editor/navigation";
+import {
+  creatable,
+  createHref,
+  type Section,
+  sections,
+} from "~/features/editor/navigation";
 import { type EditorState, type Row, resources } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon } from "~/ui/elements";
@@ -98,10 +103,10 @@ function Total({ section, count }: { section: Section; count?: number | null }) 
         {typeof count === "number" ? count : "—"}
       </td>
       <td className="editor-record-actions">
-        {collections.includes(section) && (
+        {creatable.includes(section) && (
           <a
             className="button small editor-row-action"
-            href={`/admin/${section}/novo`}
+            href={createHref(section)}
             aria-label={`Criar registro em ${title}`}
           >
             <Icon name="plus" size={16} />

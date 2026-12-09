@@ -70,7 +70,7 @@ export function Draft({ id, title, path }: DraftProps) {
       )}
       <footer className="wr-draft-foot pr-visitor">
         <p className="hint">O texto fica só nesta página até você entrar.</p>
-        <SignIn path={path} label="Entre para salvar seu rascunho" />
+        <SignIn path={path} label="Entrar para salvar o rascunho" />
       </footer>
       <footer className="wr-draft-foot pr-member">
         <p className="hint">Salvo automaticamente no seu caderno.</p>
