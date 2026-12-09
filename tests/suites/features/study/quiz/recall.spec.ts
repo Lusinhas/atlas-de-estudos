@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { routes } from "~/features/rendering/routes";
+import { routes } from "~/features/rendering/routes/routes";
 
 test("a pergunta rápida corrige no aparelho e explica sem tocar na verificação", async ({
   page,

@@ -1,6 +1,7 @@
-import { expect, type Locator } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { enterTeam } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
+import { clipped, heading, line, pills, search } from "./measure";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
@@ -37,67 +38,3 @@ test("a busca fica recuada no menu e o texto começa na coluna dos rótulos", as
   expect(await pills(nav)).toHaveLength(1);
   expect(await clipped(nav)).toEqual([]);
 });
-
-function search(nav: Locator) {
-  return nav.locator(".settings-find").evaluate((label) => {
-    const input = label.querySelector("input") as HTMLInputElement;
-    const box = input.getBoundingClientRect();
-    const style = getComputedStyle(input);
-    const inset =
-      Number.parseFloat(style.borderLeftWidth) + Number.parseFloat(style.paddingLeft);
-
-    return {
-      left: box.left,
-      right: box.right,
-      height: box.height,
-      text: box.left + inset,
-      border: style.borderTopColor,
-    };
-  });
-}
-
-function heading(nav: Locator) {
-  return nav
-    .locator(".settings-group > .menu-label")
-    .first()
-    .evaluate((label) => {
-      const style = getComputedStyle(label);
-
-      return label.getBoundingClientRect().left + Number.parseFloat(style.paddingLeft);
-    });
-}
-
-function line(row: Locator) {
-  return row.evaluate((link) => {
-    const box = link.getBoundingClientRect();
-    const label = link.querySelector(".side-label")?.getBoundingClientRect();
-
-    return {
-      left: box.left,
-      right: box.right,
-      label: label?.left ?? 0,
-    };
-  });
-}
-
-function pills(nav: Locator) {
-  return nav.locator(".settings-groups .side-link").evaluateAll((links) => {
-    const boxes = links.map((link) => {
-      const box = (link.querySelector(".tab-mark") ?? link).getBoundingClientRect();
-
-      return `${box.left} ${box.right} ${box.height}`;
-    });
-
-    return [...new Set(boxes)];
-  });
-}
-
-function clipped(nav: Locator) {
-  return nav
-    .locator(".settings-groups .side-label")
-    .evaluateAll((labels) =>
-      labels
-        .filter((label) => label.scrollWidth > label.clientWidth)
-        .map((label) => label.textContent),
-    );
-}

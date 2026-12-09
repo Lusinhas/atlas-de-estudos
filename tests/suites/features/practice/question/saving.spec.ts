@@ -1,7 +1,7 @@
 import { expect, type Page } from "@playwright/test";
 import { address } from "~/features/practice/context/address";
 import { enrol } from "~/platform/accounts";
-import { question } from "~/platform/fixtures/catalog";
+import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 
 test.use({ reducedMotion: "reduce" });

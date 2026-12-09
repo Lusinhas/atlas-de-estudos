@@ -10,16 +10,17 @@ const port = Bun.env.ATLAS_TEST_PORT || "8791";
 const baseURL = localOrigin(Bun.env.ATLAS_TEST_URL || `http://127.0.0.1:${port}`);
 const once = [
   "**/platform/health/readiness.spec.ts",
-  "**/features/enrollment/access.spec.ts",
+  "**/features/enrollment/{open,policy}/*.spec.ts",
   "**/features/recovery/availability.spec.ts",
   "**/features/recovery/presentation.spec.ts",
-  "**/features/brand/access.spec.ts",
-  "**/features/entry/team/sections.spec.ts",
-  "**/features/disciplines/editor/{catalog,errors,upload}.spec.ts",
+  "**/features/brand/access/*.spec.ts",
+  "**/features/entry/sections/*.spec.ts",
+  "**/features/disciplines/editor/{errors,upload}.spec.ts",
+  "**/features/disciplines/catalog/*.spec.ts",
   "**/features/entry/editor/*.spec.ts",
   "**/features/practice/order/*.spec.ts",
   "**/features/notebook/live/devices.spec.ts",
-  "**/features/notebook/offline/privacy.spec.ts",
+  "**/features/notebook/privacy/*.spec.ts",
 ];
 
 export default defineConfig({

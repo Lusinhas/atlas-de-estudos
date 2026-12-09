@@ -1,7 +1,8 @@
 import { expect, type Page, test } from "@playwright/test";
 import { notebookSite } from "~/features/notebook/account/site";
+import { title } from "~/features/notebook/seeds/records";
+import { pushed } from "~/features/notebook/seeds/sync";
 import { admit, student } from "~/platform/accounts";
-import { pushed, title } from "./records";
 
 const message =
   "Este aparelho ficou muito tempo sem sincronizar. O caderno será recarregado da conta.";

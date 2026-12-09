@@ -1,6 +1,5 @@
 import { expect, type Page } from "@playwright/test";
-import { enrollPasskey, enrollTotp } from "~/features/identity";
-import { code, passkeys } from "~/features/identity/authenticator";
+import { code, enrollPasskey, enrollTotp, passkeys } from "~/features/identity";
 import { learner, sessionCookie, signIn } from "~/platform/accounts";
 import { test } from "~/platform/mail/site";
 import { accountState, openLink, rejectLinkAlone, requestLink } from "./index";

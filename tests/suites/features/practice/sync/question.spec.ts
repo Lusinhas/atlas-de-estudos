@@ -2,7 +2,7 @@ import { expect, type Page } from "@playwright/test";
 import { address } from "~/features/practice/context/address";
 import { answerWrong } from "~/features/practice/context/mistake";
 import { enrol } from "~/platform/accounts";
-import { question } from "~/platform/fixtures/catalog";
+import { question } from "~/platform/fixtures";
 import { test } from "~/platform/hosting/site";
 import { secondDevice, serverRecords } from "~/platform/notebook";
 

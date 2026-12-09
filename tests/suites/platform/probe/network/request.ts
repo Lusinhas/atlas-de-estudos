@@ -1,3 +1,5 @@
+const cookie = /^atlas_student_session=([a-f0-9]{64});/;
+
 export function request(
   address: string,
   path: "session" | "login" | "logout",
@@ -22,4 +24,27 @@ export function request(
     redirect: "manual",
     signal,
   });
+}
+
+export function sessionCookie(response: Response) {
+  const tokens = response.headers.getSetCookie().flatMap((value) => {
+    const match = cookie.exec(value);
+    return match ? [match[1]] : [];
+  });
+
+  return tokens.length === 1 ? `atlas_student_session=${tokens[0]}` : undefined;
+}
+
+export function readyStudent(user: Record<string, unknown>) {
+  return (
+    user.authenticated === true &&
+    user.pendingMfa === false &&
+    user.role === "student" &&
+    Array.isArray(user.methods) &&
+    !user.methods.length
+  );
+}
+
+export function accessFailure(status: number) {
+  return status === 408 || status === 429 || status >= 500 ? "failed" : "configuration";
 }

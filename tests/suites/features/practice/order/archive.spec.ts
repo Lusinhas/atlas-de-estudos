@@ -1,5 +1,5 @@
 import { expect } from "@playwright/test";
-import { addBoard, onPhone } from "~/features/exams/layout";
+import { addBoard, onPhone } from "~/features/exams/boards/layout";
 import { test } from "~/platform/hosting/site";
 import { chooseOrder, filterBar, option } from "./sort";
 

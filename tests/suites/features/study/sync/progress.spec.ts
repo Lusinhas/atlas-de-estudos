@@ -1,5 +1,5 @@
 import { expect, type Page, type Response } from "@playwright/test";
-import { routes } from "~/features/rendering/routes";
+import { routes } from "~/features/rendering/routes/routes";
 import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 

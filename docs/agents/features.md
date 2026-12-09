@@ -22,9 +22,9 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 
 Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as caixas vazias sem WebGL, a largura da faixa corrida e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
 
-- [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/frame/header.spec.ts)
-- [Teste de movimento do Início](../../tests/suites/features/entry/home/motion.spec.ts)
-- [Teste de movimento no navegador](../../tests/suites/features/navigation/motion/motion.spec.ts)
+- [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header/access.spec.ts)
+- [Teste de movimento do Início](../../tests/suites/features/entry/scenes/opening.spec.ts)
+- [Teste de movimento no navegador](../../tests/suites/features/navigation/pages/fade.spec.ts)
 - [Teste do movimento dos menus e painéis](../../tests/suites/features/navigation/motion/layer.spec.ts)
 - [Teste de privacidade do Worker](../../services/frontend/tests/worker/privacy.test.ts)
 
@@ -55,8 +55,8 @@ A página **Busca no acervo** (`/busca`) recebe o termo pela busca do cabeçalho
 Verificação direcionada. Confira seleção, foco e atalhos no navegador, os grupos, os filtros e os estados da página de busca, a barra de filtros sem campo de busca, que preserva o termo, e trechos, fórmulas e links no teste da busca.
 
 - [Atalhos do cabeçalho](../../tests/suites/features/navigation/controls/shortcuts.spec.ts)
-- [Busca do cabeçalho no navegador](../../tests/suites/features/search/finder.spec.ts)
-- [Página de resultados no navegador](../../tests/suites/features/search/results.spec.ts)
+- [Busca do cabeçalho no navegador](../../tests/suites/features/search/finder/keyboard.spec.ts)
+- [Página de resultados no navegador](../../tests/suites/features/search/results/groups.spec.ts)
 - [Resultados da busca](../../services/frontend/tests/search/query.test.ts)
 - [Barra de filtros sem campo de busca](../../services/frontend/tests/filters/bar.test.ts)
 
@@ -101,7 +101,8 @@ Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da le
 - [Trilha que acompanha a leitura](../../tests/suites/features/study/outline/)
 - [Folhas da verificação e pergunta rápida](../../tests/suites/features/study/quiz/)
 - [Pergunta rápida no editor](../../tests/suites/features/entry/editor/check.spec.ts)
-- [Visitante e estudante conectado](../../tests/suites/features/study/visitor/notebook.spec.ts)
+- [Visitante no leitor](../../tests/suites/features/study/visitor/pages.spec.ts)
+- [Estudante conectado no leitor](../../tests/suites/features/study/visitor/signed.spec.ts)
 
 ## Estratégias, treinos e treino surpresa
 
@@ -204,7 +205,7 @@ Verificação direcionada. Confira os filtros de eixos, temas e anos, a leitura 
 
 - [Filtros de redação](../../services/backend/crates/functionality/tests/boundaries.rs)
 - [Facetas e ordem da oficina em SQLite](../../services/backend/crates/functionality/src/queries/catalog/writing/facets.rs)
-- [Oficina no navegador](../../tests/suites/features/practice/writing/workshop.spec.ts)
+- [Oficina no navegador](../../tests/suites/features/practice/workshop/frame.spec.ts)
 - [Linhas da oficina](../../tests/suites/features/practice/writing/library.spec.ts)
 - [Seleção das abas da oficina](../../tests/suites/features/practice/writing/tabs.spec.ts)
 
@@ -230,7 +231,7 @@ Verificação direcionada. Cubra a separação entre contas, a entrada do visita
 - [Entrada do visitante](../../tests/suites/features/notebook/account/guest.spec.ts)
 - [Coleções no navegador](../../tests/suites/features/notebook/records/collections.spec.ts)
 - [Início à espera do caderno e aula juntada ao treino](../../tests/suites/features/notebook/resume/home.spec.ts)
-- [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/records/dialog.spec.ts)
+- [Confirmação após duas teclas Escape](../../tests/suites/features/notebook/removal/dialog.spec.ts)
 - [Menu de configurações, sincronização e linhas com link](../../tests/suites/features/notebook/layout/menu.spec.ts)
 - [Exclusão do caderno](../../services/frontend/tests/sync/local/erase.test.ts)
 - [Tentativa e motivo](../../tests/suites/features/practice/question/hints.spec.ts)
@@ -251,7 +252,7 @@ A biblioteca offline lista conjuntos que o acervo pode fornecer. O usuário prep
 Verificação direcionada. Abra o leitor em uma nova aba já sem rede para confirmar que a leitura e seus módulos foram preparados. Abra também os exemplos de um conjunto salvo e confira a janela e a resolução. Os testes menores cobrem política de origem e pacotes anteriores.
 
 - [Jornada offline](../../tests/suites/features/notebook/offline/reader.spec.ts)
-- [Privacidade entre contas sem rede](../../tests/suites/features/notebook/offline/privacy.spec.ts)
+- [Privacidade entre contas sem rede](../../tests/suites/features/notebook/privacy/others.spec.ts)
 - [Dono e limpeza das leituras](../../services/frontend/tests/sync/worker/owner.test.ts)
 - [Política do Service Worker](../../services/frontend/tests/sync/worker/policy.test.ts)
 - [Compatibilidade dos pacotes](../../services/frontend/tests/notebook/offline/legacy.test.ts)
@@ -316,13 +317,13 @@ A troca de senha encerra as sessões e leva à entrada com o aviso de senha alte
 
 Verificação direcionada. Na janela de acesso, confira a troca de passo, o fechamento com a devolução do foco, a chegada na mesma página ou em `next`, a recusa de um destino de outra origem e os endereços antigos, no computador e no celular. Confira também a persistência do nome de usuário, a expansão das linhas pelo teclado, os métodos de verificação em **Segurança**, o tema e a pausa das animações, a confirmação e a recusa de **Apagar meu caderno** e os menus de cada cargo.
 
-- [Janela de acesso na instalação aberta](../../tests/suites/features/access/dialog.spec.ts)
-- [Janela de acesso com login obrigatório](../../tests/suites/features/access/landing.spec.ts)
+- [Janela de acesso na instalação aberta](../../tests/suites/features/access/dialog/window.spec.ts)
+- [Janela de acesso com login obrigatório](../../tests/suites/features/access/dialog/landing.spec.ts)
 - [Passos e destino da janela](../../services/frontend/tests/identity/dialog.test.ts)
-- [Perfil e formulários da conta](../../tests/suites/features/profile/username.spec.ts)
-- [Métodos de verificação em Segurança](../../tests/suites/features/identity/mfa.spec.ts)
-- [Aparência da conta](../../tests/suites/features/profile/appearance.spec.ts)
-- [Exclusão do caderno](../../tests/suites/features/profile/notebook.spec.ts)
+- [Perfil e formulários da conta](../../tests/suites/features/profile/account/name.spec.ts)
+- [Métodos de verificação em Segurança](../../tests/suites/features/identity/factors/enroll.spec.ts)
+- [Aparência da conta](../../tests/suites/features/profile/appearance/appearance.spec.ts)
+- [Exclusão do caderno](../../tests/suites/features/profile/notebook/erase.spec.ts)
 - [Menus da conta e da área editorial](../../services/frontend/tests/admin/menu.test.ts)
 
 ## Área editorial, transferência e mídia
@@ -433,7 +434,7 @@ Verificação direcionada. Os testes internos cobrem a validação da alteraçã
 - [Regra de cargo da equipe](../../services/backend/crates/functionality/src/services/accounts/access/delegated.rs)
 - [Contratos HTTP das seções](../../services/backend/crates/application/tests/sections/)
 - [Gravação parcial das seções no frontend](../../services/frontend/tests/admin/sections.test.ts)
-- [Seções do site no navegador](../../tests/suites/features/entry/team/sections.spec.ts)
+- [Seções do site no navegador](../../tests/suites/features/entry/sections/hide.spec.ts)
 
 ## Identidade do site
 

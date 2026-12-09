@@ -1,6 +1,7 @@
-import { expect, type Locator, type Page } from "@playwright/test";
+import { expect } from "@playwright/test";
 import { signInManager } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
+import { mark, shortcut } from "./marks";
 
 const current = ["rgb(231, 231, 227)", "rgb(24, 25, 27)"];
 
@@ -78,31 +79,3 @@ test("com sessão, o atalho do caderno conserva o nome e mostra o rótulo quando
   await expect(reached).toHaveAttribute("aria-current", "page");
   expect(await mark(reached)).toEqual(current);
 });
-
-async function shortcut(page: Page, name: string) {
-  const bar = page
-    .getByRole("banner")
-    .getByRole("navigation", { name: "Atalhos pessoais" })
-    .getByRole("link", { name });
-
-  if (await bar.count()) {
-    return bar;
-  }
-
-  const drawer = page.locator("#secoes");
-  if (!(await drawer.evaluate((node) => node.matches(":popover-open")))) {
-    await page.getByRole("button", { name: "Abrir menu", exact: true }).click();
-  }
-
-  return page
-    .getByRole("navigation", { name: "Seu caderno" })
-    .getByRole("link", { name });
-}
-
-function mark(link: Locator) {
-  return link.evaluate((node) => {
-    const surface = node.querySelector(".tab-mark") ?? node;
-
-    return [getComputedStyle(surface).backgroundColor, getComputedStyle(node).color];
-  });
-}

@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { routes } from "~/features/rendering/routes";
+import { routes } from "~/features/rendering/routes/routes";
 
 const locked = "Disponível depois de concluir a leitura e passar na verificação.";
 
