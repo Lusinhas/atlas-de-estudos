@@ -9,7 +9,6 @@ import { Quantity } from "./quantity";
 export type Plan = ReturnType<typeof usePlan>;
 
 const rules = [
-  ["exam", `De 1 a ${maximum.questions} questões, com banca e disciplina opcionais.`],
   [
     "clock",
     `De 1 a ${maximum.minutes} minutos. Ao fim do prazo, a correção é automática.`,
@@ -67,6 +66,7 @@ export function Settings({ plan }: { plan: Plan }) {
         change={plan.setCount}
         presets={{ values: [5, 10, 20, 45], unit: "questões", limit: plan.total }}
         hint={supply(plan.total)}
+        limit={ceiling(plan.total)}
       />
       <Quantity
         name="duration"
@@ -77,6 +77,7 @@ export function Settings({ plan }: { plan: Plan }) {
         change={plan.setDuration}
         disabled={plan.unlimited}
         presets={{ values: [30, 60, 90], unit: "minutos" }}
+        limit={`O limite é de ${maximum.minutes} minutos.`}
       />
       <label className="sim-unlimited">
         <span>Sem limite de tempo</span>
@@ -100,12 +101,33 @@ function supply(total?: number) {
   return total === 1 ? "1 questão disponível" : `${total} questões disponíveis`;
 }
 
-export function Guide() {
+function ceiling(total?: number) {
+  const limit = fit(maximum.questions, total);
+
+  if (!total || total >= maximum.questions) {
+    return `O limite é de ${limit} questões por simulado.`;
+  }
+
+  return limit === 1
+    ? "Há 1 questão disponível para esses filtros."
+    : `Há ${limit} questões disponíveis para esses filtros.`;
+}
+
+function size(total?: number) {
+  const limit = fit(maximum.questions, total);
+  const range = limit === 1 ? "1 questão disponível" : `De 1 a ${limit} questões`;
+
+  return `${range}, com banca e disciplina opcionais.`;
+}
+
+export function Guide({ plan }: { plan: Plan }) {
+  const items = [["exam", size(plan.total)], ...rules];
+
   return (
     <Rail label="Regras do simulado">
       <Block title="Como funciona" label="Como funciona">
         <ul className="sim-guide">
-          {rules.map(([icon, text]) => (
+          {items.map(([icon, text]) => (
             <li key={icon}>
               <Icon name={icon} size={16} />
               {text}

@@ -14,6 +14,21 @@ test("o preparo limita o tamanho ao que o acervo oferece", async ({ page }) => {
   await expect(
     page.getByRole("group", { name: "Atalhos para o número de questões" }),
   ).toHaveCount(0);
+  const rules = page.getByRole("complementary", { name: "Regras do simulado" });
+  await expect(rules.getByRole("listitem").first()).toHaveText(
+    "1 questão disponível, com banca e disciplina opcionais.",
+  );
+
+  await count.fill("9");
+  await expect(count).toHaveValue("1");
+  await expect(count).toHaveAccessibleDescription(
+    "Há 1 questão disponível para esses filtros.",
+  );
+  await count.fill("2");
+  await expect(count).toHaveValue("1");
+  expect(
+    await count.evaluate((node) => (node as HTMLInputElement).validity.valid),
+  ).toBe(true);
 
   const presets = page.getByRole("group", { name: "Atalhos para a duração" });
   await presets.getByRole("button", { name: "90 minutos" }).click();

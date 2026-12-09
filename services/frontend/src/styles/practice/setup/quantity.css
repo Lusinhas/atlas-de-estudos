@@ -7,7 +7,7 @@
   margin: 0;
 }
 
-.sim-quantity > .hint {
+.sim-quantity > :is(.hint, .field-error) {
   margin: 0;
 }
 

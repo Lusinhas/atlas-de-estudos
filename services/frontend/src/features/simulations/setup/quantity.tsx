@@ -1,4 +1,4 @@
-import { type ReactNode, useId } from "react";
+import { type ChangeEvent, type ReactNode, useId, useState } from "react";
 import { Icon } from "~/ui/elements";
 
 interface Props {
@@ -11,15 +11,33 @@ interface Props {
   disabled?: boolean;
   presets?: { values: number[]; unit: string; limit?: number };
   hint?: ReactNode;
+  limit: string;
 }
 
 export function Quantity(props: Props) {
-  const { name, label, subject, maximum, value, change, disabled, hint } = props;
+  const { name, label, subject, maximum, value, disabled } = props;
   const input = useId();
+  const [capped, cap] = useState(false);
   const amount = value ? Number(value) : Number.NaN;
+  const note = capped ? props.limit : props.hint;
+  const change = (text: string) => {
+    cap(false);
+    props.change(text);
+  };
   const adjust = (step: number) => {
     const current = Number.isFinite(amount) ? Math.round(amount) : 1;
     change(String(Math.min(maximum, Math.max(1, current + step))));
+  };
+  const type = (event: ChangeEvent<HTMLInputElement>) => {
+    const typed = event.target.value;
+
+    if (Number(typed) > maximum) {
+      props.change(String(maximum));
+      cap(true);
+      return;
+    }
+
+    change(typed);
   };
 
   return (
@@ -47,8 +65,8 @@ export function Quantity(props: Props) {
             required
             disabled={disabled}
             value={value}
-            aria-describedby={hint ? `${input}-dica` : undefined}
-            onChange={(event) => change(event.target.value)}
+            aria-describedby={note ? `${input}-dica` : undefined}
+            onChange={type}
           />
           <button
             type="button"
@@ -59,11 +77,19 @@ export function Quantity(props: Props) {
             <Icon name="plus" size={16} />
           </button>
         </div>
-        {props.presets && <Presets {...props} presets={props.presets} />}
+        {props.presets && (
+          <Presets {...props} change={change} presets={props.presets} />
+        )}
       </div>
-      {hint && (
-        <p id={`${input}-dica`} className="hint">
-          {hint}
+      {note && (
+        <p
+          key={capped ? "limit" : "hint"}
+          id={`${input}-dica`}
+          className={capped ? "field-error" : "hint"}
+          role={capped ? "status" : undefined}
+        >
+          {capped && <Icon name="alert" size={16} />}
+          {note}
         </p>
       )}
     </div>

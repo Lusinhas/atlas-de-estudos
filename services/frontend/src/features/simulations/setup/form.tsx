@@ -45,7 +45,12 @@ export function Setup({ catalog, start }: SetupProps) {
 
   return (
     <section className="pr-detail sim-configure">
-      <form className="pr-panel sim-setup" onSubmit={submit} aria-busy={pending}>
+      <form
+        className="pr-panel sim-setup"
+        onSubmit={submit}
+        aria-busy={pending}
+        noValidate
+      >
         <BoxHead title="Monte seu simulado" />
         <div className="sim-settings">
           <Filters catalog={catalog} {...plan} />
@@ -66,7 +71,7 @@ export function Setup({ catalog, start }: SetupProps) {
         </footer>
         <Toast message={error} tone="error" dismiss={() => warn("")} />
       </form>
-      <Guide />
+      <Guide plan={plan} />
     </section>
   );
 }
