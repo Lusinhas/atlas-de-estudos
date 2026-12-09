@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
-import { sectionMinutes, theoryEntries } from "~/features/lesson/contents/theory";
 import { partition } from "~/features/lesson/content/chapters";
+import { sectionMinutes, theoryEntries } from "~/features/lesson/contents/theory";
 import type { Block } from "~/features/lesson/publication";
 import { hydrate, reading, serve } from "./support";
 
@@ -10,7 +10,11 @@ const heading = (level: number, text: string, id?: string) => ({
   text,
   id,
 });
-const text = (value: string, role?: string) => ({ type: "paragraph", text: value, role });
+const text = (value: string, role?: string) => ({
+  type: "paragraph",
+  text: value,
+  role,
+});
 
 const content: Block[] = [
   text("A razão compara duas grandezas."),
