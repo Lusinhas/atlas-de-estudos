@@ -4,6 +4,7 @@ use worker::{D1PreparedStatement, Env};
 
 use super::{Ledger, normalize::clock};
 use crate::models::editor::archive::Table;
+use crate::services::editor::integrity::Census;
 use atlas_infrastructure::queries::Db;
 use atlas_infrastructure::services::cache;
 use atlas_interface::models::{Failure, Result};
@@ -16,6 +17,7 @@ pub struct Restoration<'a> {
     pub(super) writes: Vec<D1PreparedStatement>,
     pub(super) counts: Value,
     pub(super) ledger: Ledger,
+    pub(super) census: Census,
 }
 
 impl<'a> Restoration<'a> {
@@ -34,6 +36,7 @@ impl<'a> Restoration<'a> {
             writes: vec![],
             counts: json!({}),
             ledger: Ledger::default(),
+            census: Census::default(),
         })
     }
 
@@ -49,6 +52,10 @@ impl<'a> Restoration<'a> {
         }
 
         Ok(())
+    }
+
+    pub async fn gap(&self) -> Result<Option<String>> {
+        self.census.gap(self.db).await
     }
 
     pub async fn finish(

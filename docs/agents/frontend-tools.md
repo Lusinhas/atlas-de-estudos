@@ -175,7 +175,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/editor/transfer/](../../services/frontend/tests/editor/transfer/)
 
 - [archive.test.ts](../../services/frontend/tests/editor/transfer/archive.test.ts) — Verifica a importação de acervos legados com os nomes publicados e a rejeição de seções incompatíveis e de nomes que escapam do pacote antes de iniciar o envio.
-- [import.test.ts](../../services/frontend/tests/editor/transfer/import.test.ts) — Interrompe a importação de um ZIP numerado e confere que a retomada reenvia apenas o volume pendente e os seguintes.
+- [import.test.ts](../../services/frontend/tests/editor/transfer/import.test.ts) — Interrompe a importação de um ZIP numerado e confere que a recusa nomeia o volume e que a retomada reenvia apenas o volume pendente e os seguintes.
 
 ### [tests/filters/](../../services/frontend/tests/filters/)
 

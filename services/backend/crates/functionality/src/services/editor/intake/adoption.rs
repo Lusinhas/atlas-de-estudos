@@ -14,6 +14,7 @@ impl Restoration<'_> {
 
         self.adopt(t, source, &mut row).await?;
         self.ledger.observe(t, &row)?;
+        self.census.observe(t, &row);
 
         if t.name == "assets" {
             let bytes =

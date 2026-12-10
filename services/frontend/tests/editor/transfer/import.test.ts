@@ -24,7 +24,7 @@ test("resumes a numbered ZIP at the interrupted volume", async () => {
       },
       () => {},
     ),
-  ).rejects.toThrow("interrupted");
+  ).rejects.toThrow("atlas-002-questions.tar.gz: interrupted");
   expect(batch.completed).toBe(1);
 
   await batch.resume(

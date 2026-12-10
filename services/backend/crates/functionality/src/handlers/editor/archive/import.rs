@@ -30,6 +30,12 @@ pub(crate) async fn import(State(env): State<Env>, req: Request) -> Result<Respo
         }
     }
 
+    if let Some(message) = run.gap().await? {
+        let error = json!({"code": "PACKAGE_CONFLICT", "message": message});
+
+        return Ok(reply(409, json!({ "error": error })));
+    }
+
     let revision = manifest
         .volume
         .as_ref()

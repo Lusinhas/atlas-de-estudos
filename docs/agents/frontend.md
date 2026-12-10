@@ -182,7 +182,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/admin/package/index.ts) — Expõe a leitura e a conversão do pacote e o envio dos volumes da importação.
 - [archive.ts](../../services/frontend/src/features/admin/package/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
-- [upload.ts](../../services/frontend/src/features/admin/package/upload.ts) — Prepara os volumes do lote, com o limite de 24 MiB e a conversão dos ZIPs, envia cada volume e retoma o envio no primeiro volume ainda pendente.
+- [upload.ts](../../services/frontend/src/features/admin/package/upload.ts) — Prepara os volumes do lote, com o limite de 24 MiB e a conversão dos ZIPs, envia cada volume, põe o nome do volume na frente da recusa e retoma o envio no primeiro volume ainda pendente.
 
 **[features/admin/transfer/](../../services/frontend/src/features/admin/transfer/)**
 

@@ -354,11 +354,12 @@ O formulário organiza os campos rotulados em seções e reúne a situação e a
 - [Gravações editoriais no backend](../../services/backend/crates/functionality/src/handlers/editor/mutation/)
 - [Controle de revisões editoriais](../../services/backend/crates/functionality/src/services/editor/records/transcription.rs)
 
-**Importar e exportar** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com o link para dar nome a cada categoria provisória. O backend valida o arquivo e aplica os registros permitidos. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
+**Importar e exportar** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com o link para dar nome a cada categoria provisória. O backend valida o arquivo, confere o volume com o acervo e aplica os registros permitidos. Um volume que atualiza registros ausentes, aponta para registros que não existem ou repete o endereço de outro registro recebe `409 PACKAGE_CONFLICT` com uma mensagem que nomeia o caso, e a página mostra o nome do volume antes dela. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
 
 - [Importação e recibo no frontend](../../services/frontend/src/features/admin/transfer/)
 - [Exportação no frontend](../../services/frontend/src/features/admin/exports/)
 - [Importar e exportar](../../services/backend/crates/functionality/src/services/editor/archive/)
+- [Conferência da importação](../../services/backend/crates/functionality/src/services/editor/integrity/)
 - [Estágio e publicação](../../services/backend/crates/functionality/src/services/editor/media/)
 - [Entrega de mídia](../../services/backend/crates/functionality/src/services/library/delivery.rs)
 

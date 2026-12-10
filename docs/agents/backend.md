@@ -487,7 +487,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - `archive/`
           - [mod.rs](../../services/backend/crates/functionality/src/handlers/editor/archive/mod.rs) — Reúne os handlers do acervo transferível: plano de exportação, download de volumes e importação de pacotes.
           - [download.rs](../../services/backend/crates/functionality/src/handlers/editor/archive/download.rs) — Autoriza a equipe, valida seção, volume e revisão da exportação e entrega o volume em TAR.GZ com registros e mídia. Confere a revisão de novo antes de responder.
-          - [import.rs](../../services/backend/crates/functionality/src/handlers/editor/archive/import.rs) — Valida sessão e arquivo enviado, restaura as seções do manifesto e devolve o recibo com `createdAreas`.
+          - [import.rs](../../services/backend/crates/functionality/src/handlers/editor/archive/import.rs) — Valida sessão e arquivo enviado, restaura as seções do manifesto, responde `409 PACKAGE_CONFLICT` quando o volume não cabe no acervo e devolve o recibo com `createdAreas`.
           - [plan.rs](../../services/backend/crates/functionality/src/handlers/editor/archive/plan.rs) — Autoriza a equipe e devolve o plano de exportação com a revisão do acervo, os volumes de cada seção escolhida e os totais de registros.
         - `mutation/`
           - [mod.rs](../../services/backend/crates/functionality/src/handlers/editor/mutation/mod.rs) — Reúne os handlers que criam, editam e excluem registros editoriais e enviam mídia.
@@ -609,7 +609,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [schedule.rs](../../services/backend/crates/functionality/src/services/catalog/study/schedule.rs) — Combina aulas-base da etapa com atividades persistidas e fornece a ordem de apresentação.
           - [stages.rs](../../services/backend/crates/functionality/src/services/catalog/study/stages.rs) — Distribui cartões pelas etapas conforme a ordem curricular, preservando a ordem e as aulas complementares.
       - `editor/`
-        - [mod.rs](../../services/backend/crates/functionality/src/services/editor/mod.rs) — Agrupa os serviços editoriais de acervo, conteúdo, currículo, campos, importação, mídia e registros.
+        - [mod.rs](../../services/backend/crates/functionality/src/services/editor/mod.rs) — Agrupa os serviços editoriais de acervo, conteúdo, currículo, campos, importação, conferência da importação, mídia e registros.
         - `archive/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/archive/mod.rs) — Reúne os serviços do acervo transferível: pacote, volumes, plano de exportação e descompactação.
           - [package.rs](../../services/backend/crates/functionality/src/services/editor/archive/package.rs) — Monta o TAR.GZ com manifesto, registros e mídia, calcula o tamanho de cada entrada com cabeçalho e preenchimento e recusa pacotes sem volumes acima dos limites. Os testes conferem a soma dos tamanhos.
@@ -637,7 +637,13 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [adoption.rs](../../services/backend/crates/functionality/src/services/editor/intake/adoption.rs) — Prepara as gravações de cada linha, adota instituições e categorias já cadastradas pelo identificador, confere as imagens do acervo e cria as categorias provisórias que faltam.
           - [ledger.rs](../../services/backend/crates/functionality/src/services/editor/intake/ledger.rs) — Anota as imagens e categorias do pacote, valida os ícones e a pergunta rápida dos documentos de estudo com as regras da edição e aponta as áreas que ainda não têm categoria. Os testes conferem essas recusas e as categorias provisórias.
           - [normalize.rs](../../services/backend/crates/functionality/src/services/editor/intake/normalize.rs) — Converte chaves importadas para o esquema persistido, aplica valores históricos compatíveis e IDs estáveis e lê o horário da restauração. Os testes conferem as colunas aceitas, a data, o ID derivado e a recusa de linhas sem identidade.
-          - [restoration.rs](../../services/backend/crates/functionality/src/services/editor/intake/restoration.rs) — Abre a restauração, percorre as seções do volume e confirma o lote com a auditoria e as categorias criadas.
+          - [restoration.rs](../../services/backend/crates/functionality/src/services/editor/intake/restoration.rs) — Abre a restauração, percorre as seções do volume, confere o volume com o acervo antes do lote e confirma o lote com a auditoria e as categorias criadas.
+        - `integrity/`
+          - [mod.rs](../../services/backend/crates/functionality/src/services/editor/integrity/mod.rs) — Expõe à restauração o censo que confere um volume com o acervo antes da gravação.
+          - [census.rs](../../services/backend/crates/functionality/src/services/editor/integrity/census.rs) — Anota de cada linha a chave, os campos únicos, os vínculos e o nome legível e monta as consultas de registros que precisam existir, de endereços únicos e de vínculos que o volume não resolve.
+          - [notice.rs](../../services/backend/crates/functionality/src/services/editor/integrity/notice.rs) — Redige as mensagens de recusa da importação com o tipo de registro, um exemplo e o que importar antes.
+          - [probe.rs](../../services/backend/crates/functionality/src/services/editor/integrity/probe.rs) — Descreve cada consulta de conferência, monta seu SQL e lê no D1 os valores encontrados e o dono de cada um.
+          - [verdict.rs](../../services/backend/crates/functionality/src/services/editor/integrity/verdict.rs) — Compara as consultas com o volume e devolve a primeira recusa: atualização de registro ausente, endereço de outro registro ou vínculo sem destino, aceitando renomeações. Os testes conferem cada recusa e um volume que cabe no site.
         - `media/`
           - [mod.rs](../../services/backend/crates/functionality/src/services/editor/media/mod.rs) — Expõe a validação de mídia, o pacote de objetos da exportação, a publicação de mídia importada e a coleta de envios abandonados.
           - [bundle.rs](../../services/backend/crates/functionality/src/services/editor/media/bundle.rs) — Lê as linhas de um volume dentro do limite de tamanho e reúne os objetos R2 correspondentes, conferindo o tamanho de cada um.
@@ -760,7 +766,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [facets.rs](../../services/backend/crates/functionality/src/queries/catalog/writing/facets.rs) — Conta as propostas verificadas por instituição e ano e os modelos por banca escrita, instituição e ano. Os testes conferem as contagens e a ordem `sort=oldest`.
           - [works.rs](../../services/backend/crates/functionality/src/queries/catalog/writing/works.rs) — Lê o repertório, o modelo ou a proposta por ID ou endereço e reúne em um lote os totais e os itens recentes da oficina.
       - `editor/`
-        - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/mod.rs) — Agrupa as consultas editoriais de acervo, conteúdo, mídia, registros e vínculos.
+        - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/mod.rs) — Agrupa as consultas editoriais de acervo, conteúdo, conferência da importação, mídia, registros e vínculos.
         - `archive/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/archive/mod.rs) — Reúne as consultas do acervo transferível: exportação, projeção, restauração e filhos das questões.
           - [children.rs](../../services/backend/crates/functionality/src/queries/editor/archive/children.rs) — Restaura alternativas e resolução pertencentes a uma questão importada.
@@ -773,6 +779,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [icon.rs](../../services/backend/crates/functionality/src/queries/editor/content/icon.rs) — Consulta o tipo de mídia da imagem usada como ícone.
           - [lesson.rs](../../services/backend/crates/functionality/src/queries/editor/content/lesson.rs) — Fornece as consultas que leem, gravam, criam, renomeiam e removem a pergunta rápida no documento de estudo da aula. Os testes conferem a escolha do documento, a criação única, a renomeação e a exclusão.
           - [question.rs](../../services/backend/crates/functionality/src/queries/editor/content/question.rs) — Monta as substituições de alternativas e resolução com os vínculos de mídia e o indicador de resolução.
+        - `integrity/`
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/integrity/mod.rs) — Expõe a consulta de presença usada na conferência da importação.
+          - [presence.rs](../../services/backend/crates/functionality/src/queries/editor/integrity/presence.rs) — Monta a consulta que devolve, de uma lista JSON de valores, os que já existem numa coluna e o registro dono de cada um.
         - `media/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/media/mod.rs) — Reúne as consultas de mídia editorial: journal de envios, coleta, publicação de importações e registro de envios.
           - [cleanup.rs](../../services/backend/crates/functionality/src/queries/editor/media/cleanup.rs) — Fornece as consultas que selecionam envios vencidos, marcam envios abandonados, confirmam que o objeto não está em uso e apagam o registro do envio.
@@ -836,12 +845,16 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
         - [curriculum.rs](../../services/backend/crates/functionality/src/models/catalog/curriculum.rs) — Compacta a resposta de `/api/courses/{slug}`: tira de cada aula o resumo do próprio curso, troca a unidade por `moduleId` e lista cada unidade uma vez em `modules`.
         - [navigation.rs](../../services/backend/crates/functionality/src/models/catalog/navigation.rs) — Define o contrato de vizinhos da leitura e localiza a aula numa sequência, devolvendo a anterior, a seguinte e a etapa correspondente.
       - `editor/`
-        - [mod.rs](../../services/backend/crates/functionality/src/models/editor/mod.rs) — Agrupa os modelos editoriais do acervo transferível e dos registros.
+        - [mod.rs](../../services/backend/crates/functionality/src/models/editor/mod.rs) — Agrupa os modelos editoriais do acervo transferível, das regras de conferência da importação e dos registros.
         - `archive/`
           - [mod.rs](../../services/backend/crates/functionality/src/models/editor/archive/mod.rs) — Expõe o manifesto do pacote, a descrição de uma tabela transferível e a lista das tabelas.
           - [manifest.rs](../../services/backend/crates/functionality/src/models/editor/archive/manifest.rs) — Define o manifesto, a versão, os arquivos de conteúdo e a identificação do volume no pacote.
           - [registry.rs](../../services/backend/crates/functionality/src/models/editor/archive/registry.rs) — Enumera nominalmente tabelas, chaves e colunas aceitas nos arquivos de transferência, com as categorias depois da mídia e antes dos assuntos e os ícones de disciplinas.
           - [table.rs](../../services/backend/crates/functionality/src/models/editor/archive/table.rs) — Descreve a tabela transferível, sua seção e dependência e a localiza pelo nome ou pela seção. Os testes conferem que o catálogo só contém material público.
+        - `integrity/`
+          - [mod.rs](../../services/backend/crates/functionality/src/models/editor/integrity/mod.rs) — Expõe os nomes em português das tabelas e as regras de campos obrigatórios, vínculos e campos únicos.
+          - [labels.rs](../../services/backend/crates/functionality/src/models/editor/integrity/labels.rs) — Dá a cada tabela transferível o nome em português usado nas mensagens da importação.
+          - [rules.rs](../../services/backend/crates/functionality/src/models/editor/integrity/rules.rs) — Lista por tabela os campos obrigatórios, os vínculos com a tabela de destino e os campos únicos. Os testes conferem as listas com o esquema migrado.
         - `records/`
           - [mod.rs](../../services/backend/crates/functionality/src/models/editor/records/mod.rs) — Expõe a descrição das seções editoriais, sua consulta pelo nome e o modelo de alteração usado pelas regras de gravação.
           - [change.rs](../../services/backend/crates/functionality/src/models/editor/records/change.rs) — Descreve uma gravação editorial e lê o valor final de cada coluna combinando a gravação com o registro anterior, indicando o que muda. Os testes conferem a leitura das colunas omitidas na edição e na criação.

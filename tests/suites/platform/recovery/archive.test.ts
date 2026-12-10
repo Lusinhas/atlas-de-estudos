@@ -69,7 +69,29 @@ async function rejectInvalidVolumes(
 
   const broken = new Blob([(await first.file.arrayBuffer()).slice(0, 8)]);
   expect((await destination.upload(first.filename, broken)).status).toBe(400);
+  await rejectEarlyLessons(destination, archive);
   expect((await exportArchive(destination)).plan.totals).toEqual({});
+}
+
+async function rejectEarlyLessons(
+  destination: Session,
+  archive: Awaited<ReturnType<typeof exportArchive>>,
+) {
+  const lessons = archive.volumes.find((volume) => volume.section === "lessons");
+
+  if (!lessons) {
+    throw new Error("A exportação local não contém o volume de aulas.");
+  }
+
+  const response = await destination.upload(lessons.filename, lessons.file);
+
+  expect(response.status).toBe(409);
+  expect(await response.json()).toMatchObject({
+    error: {
+      code: "PACKAGE_CONFLICT",
+      message: expect.stringContaining("aulas que dependem de etapas"),
+    },
+  });
 }
 
 async function corruptMedia(target: Awaited<ReturnType<typeof fixture>>) {

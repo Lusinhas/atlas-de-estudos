@@ -60,12 +60,21 @@ export class ImportBatch {
 
   async resume<T>(write: (file: File) => Promise<T>, progress: (result: T) => void) {
     while (this.cursor < this.total) {
-      const result = await write(this.volumes[this.cursor]);
+      const volume = this.volumes[this.cursor];
+      const result = await write(volume).catch((error: unknown) => {
+        throw refused(volume, error);
+      });
 
       this.cursor++;
       progress(result);
     }
   }
+}
+
+function refused(volume: File, error: unknown) {
+  const reason = error instanceof Error ? error.message : String(error);
+
+  return new Error(`${volume.name}: ${reason}`, { cause: error });
 }
 
 export async function sendVolume(file: File, token: string): Promise<Volume> {
