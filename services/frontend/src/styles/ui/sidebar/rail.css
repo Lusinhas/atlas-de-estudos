@@ -8,6 +8,7 @@
   }
 
   .side-link[data-tip]::after,
+  .side-more[data-tip]::after,
   .side-user[data-tip]::after {
     content: attr(data-tip);
     position: absolute;
@@ -67,6 +68,8 @@
 
   .side-link[data-tip]:hover::after,
   .side-link[data-tip]:focus-visible::after,
+  .side-more[data-tip]:hover::after,
+  .side-more[data-tip]:focus-visible::after,
   .side-user[data-tip]:hover::after,
   .side-user[data-tip]:focus-visible::after {
     opacity: 1;
@@ -76,9 +79,39 @@
     transition-delay: 0s;
   }
 
-  .side-group .side-sub-wrap,
-  .side-group[data-current] .side-sub-wrap,
-  .side-group[data-open] .side-sub-wrap {
+  .side[data-flyouts] .side-row > .side-more {
+    display: block;
+    inset: 0;
+    width: auto;
+    height: auto;
+    border-radius: var(--radius-m);
+    background: none;
+    translate: none;
+  }
+
+  .side[data-flyouts] .side-row > .side-more:focus-visible {
+    outline-offset: -2px;
+  }
+
+  .side[data-flyouts] .side-row > .side-more > .icon {
+    visibility: hidden;
+  }
+
+  .side[data-flyouts] .side-row:has(> .side-more:hover) > .side-link,
+  .side[data-flyouts] .side-group[data-flyout] > .side-row > .side-link {
+    background: var(--overlay);
+    color: var(--text);
+  }
+
+  .side[data-flyouts] .side-group[data-flyout] .side-more[data-tip]::after {
+    opacity: 0;
+    visibility: hidden;
+    transition: none;
+  }
+
+  .side .side-group .side-sub-wrap,
+  .side .side-group[data-current] .side-sub-wrap,
+  .side .side-group[data-open] .side-sub-wrap {
     --flyout-closed: inset(
       calc(-1 * var(--clip-bleed)) calc(-1 * var(--clip-bleed)) 100%
         calc(-1 * var(--clip-bleed))
@@ -97,17 +130,23 @@
     opacity: 0;
     visibility: hidden;
     transition:
-      clip-path var(--duration-quick) var(--ease-in) var(--hover-leave),
-      opacity var(--duration-quick) var(--ease-in) var(--hover-leave),
-      visibility 0s calc(var(--duration-quick) + var(--hover-leave));
+      clip-path var(--duration-quick) var(--ease-in),
+      opacity var(--duration-quick) var(--ease-in),
+      visibility 0s var(--duration-quick);
+  }
+
+  .side:not([data-flyouts]) .side-group .side-sub-wrap {
+    transition-delay:
+      var(--hover-leave), var(--hover-leave),
+      calc(var(--duration-quick) + var(--hover-leave));
   }
 
   .side-group .side-sub-inner {
     opacity: 1;
   }
 
-  .side-group:hover .side-sub-wrap,
-  .side-group:focus-within .side-sub-wrap {
+  .side:not([data-flyouts]) .side-group:is(:hover, :focus-within) .side-sub-wrap,
+  .side[data-flyouts] .side-group[data-flyout] .side-sub-wrap {
     clip-path: inset(calc(-1 * var(--clip-bleed)));
     opacity: 1;
     visibility: visible;
@@ -125,7 +164,16 @@
   }
 
   .side .side-sublink {
-    padding-inline-start: var(--space-3);
+    justify-content: flex-start;
+    padding-inline: var(--space-3);
+  }
+
+  .side .side-sub .side-label {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    opacity: 1;
   }
 }
 
@@ -136,5 +184,11 @@
   :root[data-menu="collapsed"] #atlas > .side .side-name,
   :root[data-menu="collapsed"] #atlas > .side .side-gear {
     opacity: 0;
+  }
+}
+
+@container side (width < 80px) {
+  :root[data-menu="collapsed"] #atlas > .side .side-sub .side-label {
+    opacity: 1;
   }
 }

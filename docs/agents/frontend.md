@@ -69,7 +69,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [app.tsx](../../services/frontend/src/application/client/app.tsx) — Monta a página com cabeçalho e conteúdo principal dentro da identidade do site, passa ao cabeçalho quem está vendo e o menu de configurações da página, ou abre o leitor independente com seu próprio conteúdo principal. Sem sessão de estudante, a conta que o menu de configurações traz, como a da sessão editorial própria, vale como quem entrou: a linha da conta mostra esse nome, e a barra deixa de oferecer **Entrar**, **Aparência** e **Acesso da equipe**. Fora da área editorial, essa conta vem de `team`, no estado da página, e o menu dela traz também **Área editorial**.
 - [arrival.ts](../../services/frontend/src/application/client/arrival.ts) — Guarda com a marca de saída de `~/ui/navigation` os índices das seções de saída e chegada da mesma aba e informa à página nova de qual seção o visitante veio.
 - [index.ts](../../services/frontend/src/application/client/index.ts) — Lê o estado inicial, adota a identidade do site para as raízes separadas, guarda o HTML dos trechos de leitura estáticos antes da hidratação e hidrata a busca das listagens ou a tela interativa da rota.
-- [motion.ts](../../services/frontend/src/application/client/motion.ts) — Liga os movimentos compartilhados da página (marcas, a retomada das faixas de abas antes da primeira pintura, menu lateral, foco, a saída dos popovers, o recolhimento dos menus abertos antes da navegação, a dobra dos grupos do menu lateral na chegada, a contenção do foco nas folhas e menus, a aba atual à vista e o deslizamento até as caixas da mesma página), marca o conteúdo como ocupado durante a troca de documento, leva o foco ao conteúdo ao trocar de seção, aplica a subida de entrada quando não há View Transition e pula a transição entre páginas quando as animações estão pausadas.
+- [motion.ts](../../services/frontend/src/application/client/motion.ts) — Liga os movimentos compartilhados da página (marcas, a retomada das faixas de abas antes da primeira pintura, menu lateral, foco, a saída dos popovers, o recolhimento dos menus abertos antes da navegação, a dobra dos grupos do menu lateral na chegada, o painel das subseções no trilho, a contenção do foco nas folhas e menus, a aba atual à vista e o deslizamento até as caixas da mesma página), marca o conteúdo como ocupado durante a troca de documento, leva o foco ao conteúdo ao trocar de seção, aplica a subida de entrada quando não há View Transition e pula a transição entre páginas quando as animações estão pausadas.
 - [view.ts](../../services/frontend/src/application/client/view.ts) — Seleciona o módulo de tela por seção e o carrega sob demanda durante a hidratação, e registra as ilhas das listagens servidas só em HTML, cada uma com o nome usado em `data-island` e o carregamento sob demanda do componente.
 
 **[application/documentation/](../../services/frontend/src/application/documentation/)**
@@ -1613,7 +1613,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[ui/header/](../../services/frontend/src/ui/header/)**
 
-- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe a barra superior, o menu lateral, os atalhos, a ordem e os nomes das seções, o comportamento do menu e da gaveta e a observação da conexão.
+- [index.ts](../../services/frontend/src/ui/header/index.ts) — Expõe a barra superior, o menu lateral, os atalhos, a ordem e os nomes das seções, o comportamento do menu, do painel das subseções no trilho e da gaveta e a observação da conexão.
 
 **[ui/header/account/](../../services/frontend/src/ui/header/account/)**
 
@@ -1623,13 +1623,18 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [visitor.tsx](../../services/frontend/src/ui/header/account/visitor.tsx) — Oferece, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto.
 - [avatar.tsx](../../services/frontend/src/ui/header/account/avatar.tsx) — Desenha o avatar da conta com a inicial do nome ou, sem nome, o ícone genérico.
 
+**[ui/header/flyout/](../../services/frontend/src/ui/header/flyout/)**
+
+- [index.ts](../../services/frontend/src/ui/header/flyout/index.ts) — Expõe o painel das subseções no trilho: a escolha entre painel e grupo, a abertura pelo clique e a observação do menu lateral.
+- [flyout.ts](../../services/frontend/src/ui/header/flyout/flyout.ts) — Quando o menu lateral tem menos de 80 px, abre e fecha pelo botão de subseções o painel de Provas ou Treinos, marca o menu com `data-flyouts` para o clique substituir o ponteiro, fecha o painel com um clique fora, com Escape, que devolve o foco ao botão, quando o foco sai do grupo, ao escolher uma subseção e quando o menu muda de largura, e mantém `aria-expanded` de acordo com o painel no trilho e com o grupo no menu aberto.
+
 **[ui/header/motion/](../../services/frontend/src/ui/header/motion/)**
 
 - [index.ts](../../services/frontend/src/ui/header/motion/index.ts) — Expõe o comportamento da gaveta, da busca do celular, do menu lateral, da dobra dos grupos na chegada e do recolhimento dos menus antes da navegação executado no navegador.
 - [fold.ts](../../services/frontend/src/ui/header/motion/fold.ts) — Guarda, ao sair por uma navegação entre documentos, os grupos do menu lateral que estavam abertos e, na chegada antes da primeira pintura, mostra esse estado sem transição e anima até o da página nova, para Provas e Treinos se dobrarem e desdobrarem em vez de trocar num quadro. Com movimento reduzido ou pausado, com o menu oculto ou com a página já pintada, não faz nada.
 - [leave.ts](../../services/frontend/src/ui/header/motion/leave.ts) — Quando uma navegação entre documentos começa com popovers automáticos abertos, como o menu da conta, **Mais**, **Aparência** e a gaveta, cancela o pedido, fecha os menus do mais recente ao mais antigo com a animação de saída e só então navega, para nada sumir num quadro. Com movimento reduzido ou pausado, num envio de formulário ou numa travessia do histórico, a navegação segue de imediato. Um novo pedido durante a saída cancela o anterior.
 - [menu.ts](../../services/frontend/src/ui/header/motion/menu.ts) — Leva o foco à página aberta da gaveta de seções, sem abrir o teclado, e ao campo da busca do celular quando abrem e as fecha ao voltar pelo histórico e ao alargar a tela. Escape, o toque fora e a devolução do foco vêm da Popover API.
-- [side.ts](../../services/frontend/src/ui/header/motion/side.ts) — Recolhe e expande o menu lateral pelo botão **Recolher menu**, mantém `aria-expanded`, grava a escolha no cookie `atlas_menu` lido pelo Worker e num espelho local e acompanha outras abas.
+- [side.ts](../../services/frontend/src/ui/header/motion/side.ts) — Recolhe e expande o menu lateral pelo botão **Recolher menu**, abre os grupos pelo botão de subseções, ou o painel quando o menu é o trilho, mantém `aria-expanded`, grava a escolha no cookie `atlas_menu` lido pelo Worker e num espelho local e acompanha outras abas.
 
 **[ui/header/order/](../../services/frontend/src/ui/header/order/)**
 
@@ -1647,7 +1652,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [index.ts](../../services/frontend/src/ui/header/side/index.ts) — Expõe o menu lateral.
 - [side.tsx](../../services/frontend/src/ui/header/side/side.tsx) — Desenha o menu lateral `#secoes`, uma coluna da altura da tela sob a barra com a área rolável no alto (as seções, ou o menu de configurações da página, como o do caderno), sem repetir **Meu caderno**, que fica na barra superior, e o pé fixo com a conta. No celular, o mesmo elemento vira a gaveta da Popover API.
-- [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções e a marca na página aberta, e o link de cada seção e subpágina.
+- [sections.tsx](../../services/frontend/src/ui/header/side/sections.tsx) — Lista as seções com as subpáginas de Provas e Treinos, o botão de subseções, com a dica do nome da seção no trilho, e a marca na página aberta, e o link de cada seção e subpágina.
 
 **[ui/header/view/](../../services/frontend/src/ui/header/view/)**
 

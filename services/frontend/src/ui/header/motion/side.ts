@@ -1,4 +1,5 @@
 import { type Menu, menuCookieValue } from "~/ui/appearance";
+import { flies, toggleFlyout } from "~/ui/header/flyout";
 
 const key = "atlas-menu";
 
@@ -11,7 +12,9 @@ export function watchSide() {
     const target = event.target instanceof Element ? event.target : null;
     const more = target?.closest<HTMLElement>("[data-side-more]");
 
-    if (more) {
+    if (more && flies(more)) {
+      toggleFlyout(more);
+    } else if (more) {
       reveal(more);
     } else if (target?.closest("[data-side-toggle]")) {
       const next = root.dataset.menu === "collapsed" ? "expanded" : "collapsed";

@@ -45,6 +45,7 @@ function Group({ section, current }: { section: Section; current?: string }) {
           aria-controls={id}
           aria-label={`Subseções de ${section.label}`}
           data-side-more=""
+          data-tip={section.label}
         >
           <Icon name="down" size={16} />
         </button>

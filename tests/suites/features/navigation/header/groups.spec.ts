@@ -1,4 +1,4 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 
 test.use({
   trace: "off",
@@ -31,6 +31,43 @@ test("as subseções abrem pela seta ou pela seção, não ao passar o mouse", a
   expect(await opening(page)).toEqual({ rows: 2, fade: 1 });
 });
 
+test("no trilho, as subseções abrem pelo clique, não ao passar o mouse", async ({
+  page,
+}) => {
+  test.skip(
+    (page.viewportSize()?.width ?? 0) < 1024,
+    "O trilho aparece a partir de 1024 px.",
+  );
+  await page.setViewportSize({ width: 1100, height: 800 });
+  await page.goto("/aulas");
+  const sections = rail(page);
+  const sublink = sections.getByRole("link", strategies);
+  const more = sections.getByRole("button", { name: "Subseções de Treinos" });
+
+  await more.hover();
+  await expect(sublink).toBeHidden();
+  await expect(more).toHaveAttribute("aria-expanded", "false");
+
+  await more.click();
+  await expect(more).toHaveAttribute("aria-expanded", "true");
+  await expect(sublink).toBeVisible();
+  await expect.poll(() => shown(sublink)).toBeGreaterThan(40);
+
+  await page.keyboard.press("Escape");
+  await expect(sublink).toBeHidden();
+  await expect(more).toBeFocused();
+  await expect(more).toHaveAttribute("aria-expanded", "false");
+
+  await more.click();
+  await expect(sublink).toBeVisible();
+  await page.mouse.click(700, 400);
+  await expect(sublink).toBeHidden();
+
+  await more.click();
+  await sublink.click();
+  await expect(page).toHaveURL(/\/treinos\/estrategias$/);
+});
+
 test("ao trocar de seção, os grupos se dobram na página nova", async ({ page }) => {
   test.skip(
     (page.viewportSize()?.width ?? 0) < 1280,
@@ -53,6 +90,14 @@ test("ao trocar de seção, os grupos se dobram na página nova", async ({ page 
 
 function rail(page: Page) {
   return page.getByRole("navigation", { name: "Seções de estudo" });
+}
+
+function shown(link: Locator) {
+  return link.locator(".side-label").evaluate((label) => {
+    const opacity = Number(getComputedStyle(label).opacity);
+
+    return opacity * label.getBoundingClientRect().width;
+  });
 }
 
 function opening(page: Page) {

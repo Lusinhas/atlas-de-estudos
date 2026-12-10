@@ -5,6 +5,7 @@ import {
   foldSide,
   leaveMenus,
   sectionOrder,
+  watchFlyouts,
   watchSide,
 } from "~/ui/header";
 import { snapFocus } from "~/ui/interaction";
@@ -22,6 +23,7 @@ export function entryMotion() {
   watchSide();
   leaveMenus();
   foldSide();
+  watchFlyouts();
   watchSignOut();
   snapFocus();
   watchPopovers();
