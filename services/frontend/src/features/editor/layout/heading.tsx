@@ -64,7 +64,7 @@ export function questionRecord(state: EditorState) {
 
 function trail(state: EditorState, collection: CrumbStep, record: string) {
   if (state.mode !== "pistas") {
-    return [home, collection, { label: record }];
+    return [home, collection];
   }
 
   const href = `/admin/questoes/${encodeURIComponent(state.id)}`;
