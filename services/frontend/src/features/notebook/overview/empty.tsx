@@ -24,7 +24,7 @@ export function EmptyBook({ pending = false }: { pending?: boolean }) {
         As anotações, as respostas, as aulas concluídas e os rascunhos aparecem aqui
         enquanto você estuda.
       </EmptyState>
-      {pending && <WaitingRows label="Abrindo seus registros…" />}
+      {pending && <WaitingRows label="Abrindo seus registros…" rows={2} />}
     </section>
   );
 }

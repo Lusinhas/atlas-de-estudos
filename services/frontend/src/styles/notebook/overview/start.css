@@ -1,8 +1,5 @@
 .nb-start {
   position: relative;
-  display: grid;
-  align-content: center;
-  min-height: calc(3 * 60px + 2px);
 }
 
 .nb-start > .empty {
@@ -23,4 +20,7 @@
 .nb-start > .waiting-rows {
   position: absolute;
   inset: 0;
+  display: grid;
+  grid-auto-rows: minmax(0, 1fr);
+  overflow: hidden;
 }

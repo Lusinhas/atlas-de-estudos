@@ -583,7 +583,7 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**
 
 - [compose.tsx](../../services/frontend/src/features/notebook/overview/compose.tsx) — Escreve uma anotação com título no campo simples que se abre no topo dos registros.
-- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Nenhum registro no caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob as linhas de espera `WaitingRows`, para ocupar a mesma altura.
+- [empty.tsx](../../services/frontend/src/features/notebook/overview/empty.tsx) — Mostra Nenhum registro no caderno no estado vazio padrão `EmptyState`, com **Explorar aulas**, **Responder questões** e **Escrever uma redação**; antes da leitura, guarda o mesmo estado invisível sob duas linhas de espera `WaitingRows`, para ocupar a mesma altura.
 - [index.ts](../../services/frontend/src/features/notebook/overview/index.ts) — Expõe a visão geral `Book` do caderno.
 - [page.tsx](../../services/frontend/src/features/notebook/overview/page.tsx) — Monta Meu caderno com Nova anotação no cabeçalho, a contagem dos registros, a escrita e a coleção, lida com `useRecords` depois da primeira troca; até lá, mostra o estado pendente na altura do estado vazio.
 

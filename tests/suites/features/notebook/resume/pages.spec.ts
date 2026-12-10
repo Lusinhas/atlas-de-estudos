@@ -26,7 +26,7 @@ test("Meu caderno espera a primeira troca num navegador novo", async ({
 
       await expect(start).toHaveAttribute("data-pending", "true");
       await expect(start.getByRole("status")).toHaveText("Abrindo seus registros…");
-      await expect(start.locator(".waiting-row > .waiting-tile")).toHaveCount(3);
+      await expect(start.locator(".waiting-row > .waiting-tile")).toHaveCount(2);
       await expect(empty).toHaveCount(0);
 
       release();

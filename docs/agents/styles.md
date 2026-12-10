@@ -221,7 +221,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega a escrita da anotação e o estado inicial do caderno.
 - [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Estiliza a faixa de escrita no topo dos registros e o giro do ícone de Nova anotação.
-- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Reserva para o estado vazio Nenhum registro no caderno a altura de três linhas, esconde-o enquanto os registros abrem, com as linhas de espera compartilhadas por cima, e o revela com esmaecimento.
+- [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Deixa o estado vazio Nenhum registro no caderno com a altura do próprio conteúdo, esconde-o enquanto os registros abrem, com as linhas de espera compartilhadas por cima, divididas por igual na mesma altura, e o revela com esmaecimento.
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
 
