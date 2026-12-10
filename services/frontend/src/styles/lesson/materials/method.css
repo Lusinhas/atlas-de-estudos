@@ -1,14 +1,14 @@
-.st-method > .sheet-body {
+.st-method > .st-paper {
   counter-reset: method;
 }
 
-.st-method > .sheet-body > section {
+.st-method > .st-paper > section {
   position: relative;
   padding-inline-start: calc(var(--space-6) + var(--space-3));
   counter-increment: method;
 }
 
-.st-method > .sheet-body > section::before {
+.st-method > .st-paper > section::before {
   content: counter(method) / "";
   position: absolute;
   inset: 0.1em auto auto 0;
@@ -25,12 +25,12 @@
 }
 
 .st-method h3 {
-  margin-bottom: var(--space-1);
+  margin-bottom: 0.4em;
   color: var(--text);
   font: var(--weight-strong) 1.06em / var(--leading-tight) var(--font-ui);
 }
 
-.st-method > .sheet-body > section > div + div {
+.st-method > .st-paper > section > div + div {
   margin-top: var(--space-3);
 }
 

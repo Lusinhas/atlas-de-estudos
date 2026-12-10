@@ -1,3 +1,4 @@
+import type { ToggleEvent } from "react";
 import type { Lesson } from "~/features/lesson/publication";
 import { lessonLabel } from "~/features/study/course";
 import { Line, Minutes } from "~/features/study/layout";
@@ -36,6 +37,7 @@ export function Directory(props: Props) {
       open={props.open}
       id={`etapa-${slug}`}
       data-unit={number === undefined || undefined}
+      onToggle={keepInView}
     >
       <summary ref={summary} aria-label={name}>
         <span className="st-marker" aria-hidden="true">
@@ -58,6 +60,21 @@ export function Directory(props: Props) {
       </div>
     </details>
   );
+}
+
+function keepInView({ currentTarget: unit }: ToggleEvent<HTMLDetailsElement>) {
+  const summary = unit.firstElementChild;
+
+  if (unit.open || !summary) {
+    return;
+  }
+
+  const stuck = Number.parseFloat(getComputedStyle(summary).top) || 0;
+  const offset = unit.getBoundingClientRect().top - stuck;
+
+  if (offset < 0) {
+    window.scrollBy({ top: offset, behavior: "instant" });
+  }
 }
 
 function Entries(props: Props) {

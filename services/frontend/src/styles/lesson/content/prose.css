@@ -1,5 +1,10 @@
-.sheet-body.st-prose {
+.st-paper.st-prose {
+  display: grid;
   gap: 1.75em;
+}
+
+.st-paper.st-prose > * {
+  min-width: 0;
 }
 
 .st-section > .sheet-head > .st-box-title {
@@ -94,7 +99,7 @@
 @container stage (width >= 52rem) {
   .st-prose > section:has(> .st-margin) {
     display: grid;
-    grid-template-columns: minmax(0, var(--measure)) minmax(10rem, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(10rem, 16rem);
     align-items: start;
     column-gap: var(--space-8);
   }

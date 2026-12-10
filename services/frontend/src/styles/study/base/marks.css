@@ -62,3 +62,36 @@
     scale: 0.4;
   }
 }
+
+.st-marker {
+  display: grid;
+  place-items: center;
+  justify-self: start;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+[open] > summary .st-marker {
+  background: var(--surface);
+}
+
+[data-unit] > summary .st-marker {
+  color: var(--text-faint);
+}
+
+.st-caret {
+  display: grid;
+  color: var(--text-faint);
+  transition: rotate var(--duration-slow) var(--ease-out);
+}
+
+[open] > summary .st-caret {
+  rotate: 180deg;
+}

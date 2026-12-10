@@ -1,5 +1,6 @@
 .st-reader {
   --reader-font: var(--size-read);
+  --measure: none;
 }
 
 .st-reader[data-size="0"] {

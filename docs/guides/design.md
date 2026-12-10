@@ -103,7 +103,7 @@ Todo bloco de conteúdo mora numa caixa. O fundo da página só aparece entre as
   </div>
   ```
 
-- `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
+- `.sheet.reading` dá ao texto longo a medida de leitura e um recuo generoso. No leitor de aulas, `.st-reader` libera a medida, e o texto ocupa toda a largura da caixa. `.sheet.quiet` serve às caixas secundárias da coluna lateral e dos textos de apoio.
 - Dentro de uma caixa, separe grupos com fios ou espaço, nunca com outra caixa: só um nível de aninhamento.
 - A hierarquia é: caixa principal do conteúdo, caixas secundárias da coluna lateral e do material relacionado, e grupos divididos por fios dentro de uma caixa.
 
