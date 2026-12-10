@@ -162,7 +162,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [dash.css](../../services/frontend/src/styles/home/landing/dash.css) — Empilha o título do painel e a região de **Continuar estudando** e **Para hoje** no ritmo `--gap-page` e, com movimento reduzido ou animações pausadas, deixa invisíveis no lugar as seções abaixo enquanto a região espera o caderno na primeira visita.
 - [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Põe o Início numa só coluna, com `--gap-page` entre as caixas, e desenha a apresentação como caixa de duas partes: o título “Preparação para o vestibular” com o marca-texto, a descrição e as ações de um lado e a cena do outro, lado a lado até 860 px e com a cena depois das ações abaixo disso.
 - [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Desenha o papel quadriculado da parte da cena, separado do texto por um fio, sob a pilha de livros da apresentação.
-- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a apresentação subir em sequência dentro de `--duration-page` e passa o marca-texto sob “vestibular” quando o movimento é permitido.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Faz a apresentação subir em sequência dentro de `--duration-page` e passa o marca-texto sob “vestibular” quando o movimento é permitido. Na chegada de um atalho da página, a caixa `[data-glide][data-arrived]` reforça a borda, sobe para `--depth-float` e tinge o cabeçalho com `--choice` no primeiro sexto e volta ao repouso em três vezes `--duration-release`.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 

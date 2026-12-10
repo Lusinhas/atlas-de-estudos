@@ -21,6 +21,16 @@
   .welcome h1 em {
     animation: home-mark var(--duration-slow) var(--ease-out) var(--duration-quick) both;
   }
+
+  [data-glide][data-arrived] {
+    animation: home-arrive calc(var(--duration-release) * 3) var(--ease-out);
+  }
+
+  [data-glide][data-arrived] > .sheet-head {
+    animation-name: home-arrive-head;
+    animation-duration: calc(var(--duration-release) * 3);
+    animation-timing-function: var(--ease-out);
+  }
 }
 
 @keyframes home-rise {
@@ -39,5 +49,18 @@
 @keyframes home-mark {
   from {
     background-size: 0 0.34em;
+  }
+}
+
+@keyframes home-arrive {
+  16% {
+    border-color: var(--line-strong);
+    box-shadow: var(--depth-float);
+  }
+}
+
+@keyframes home-arrive-head {
+  16% {
+    background-color: var(--choice);
   }
 }

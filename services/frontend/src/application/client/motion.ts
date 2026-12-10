@@ -10,6 +10,7 @@ import { snapFocus } from "~/ui/interaction";
 import { slideMarks } from "~/ui/marks";
 import { reducedMotion, watchPopovers } from "~/ui/motion";
 import { crossDocument, holdFocus, revealTabs } from "~/ui/navigation";
+import { glideAnchors } from "~/ui/scroll";
 
 import { departedSection, watchDeparture } from "./arrival";
 
@@ -23,6 +24,7 @@ export function entryMotion() {
   watchPopovers();
   holdFocus();
   revealTabs();
+  glideAnchors();
   skipPausedTransitions();
 
   watchDeparture();

@@ -11,11 +11,12 @@ A página inicial apresenta a abertura com a pilha de livros em 3D, os caminhos 
 - [Resolução da página](../../services/frontend/src/application/routing/request.ts)
 - [Carregamento no servidor](../../services/frontend/src/application/server/load.ts)
 
-A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. O botão **Pausar animações**, no menu da conta para quem entrou e no painel **Aparência** da barra para quem visita, marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. As animações em laço e de carregamento param onde estão, e as cenas 3D mostram um quadro parado, como no movimento reduzido. A tela do leitor offline tem composição própria.
+A renderização no servidor torna o texto e os links disponíveis sem JavaScript. A hidratação conecta os controles de estudo e os estados interativos. O cliente usa transições nas trocas de seção e respeita a preferência por movimento reduzido. O botão **Pausar animações**, no menu da conta para quem entrou e no painel **Aparência** da barra para quem visita, marca a raiz com `data-motion="paused"` e guarda a escolha no aparelho. As animações em laço e de carregamento param onde estão, e as cenas 3D mostram um quadro parado, como no movimento reduzido. No Início público, **Como funciona**, **Perguntas frequentes** e **Conhecer o Atlas** deslizam até a caixa de destino e a destacam na chegada, ou saltam direto com o movimento reduzido ou pausado. A tela do leitor offline tem composição própria.
 
 - [Renderização de HTML no servidor](../../services/frontend/src/application/document/render.tsx)
 - [Aplicação no navegador](../../services/frontend/src/application/client/app.tsx)
 - [Transições entre páginas](../../services/frontend/src/application/client/motion.ts)
+- [Deslizamento até as caixas da página](../../services/frontend/src/ui/scroll/glide.ts)
 - [Pausa das animações](../../services/frontend/src/ui/appearance/motion.ts)
 - [Tema claro, escuro ou do sistema](../../services/frontend/src/ui/appearance/theme.ts)
 - [Cenas 3D](../../services/frontend/src/ui/scene/)
@@ -24,6 +25,7 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 
 - [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header/access.spec.ts)
 - [Teste de movimento do Início](../../tests/suites/features/entry/scenes/opening.spec.ts)
+- [Teste do deslizamento dos atalhos do Início](../../tests/suites/features/entry/home/glide.spec.ts)
 - [Teste de movimento no navegador](../../tests/suites/features/navigation/pages/fade.spec.ts)
 - [Teste do movimento dos menus e painéis](../../tests/suites/features/navigation/motion/layer.spec.ts)
 - [Teste de privacidade do Worker](../../services/frontend/tests/worker/delivery/privacy.test.ts)

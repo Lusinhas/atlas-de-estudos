@@ -7,7 +7,12 @@ export function Questions({ access }: { access?: Access }) {
   const items = entries(shortName, access);
 
   return (
-    <section className="sheet about" data-area="study" aria-labelledby="sobre-o-atlas">
+    <section
+      className="sheet about"
+      data-area="study"
+      aria-labelledby="sobre-o-atlas"
+      data-glide=""
+    >
       <header className="sheet-head">
         <h2 id="sobre-o-atlas">{`Sobre o ${shortName}`}</h2>
         <p className="meta">
