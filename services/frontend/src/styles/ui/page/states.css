@@ -30,6 +30,7 @@
 
 .empty:has(> .empty-tile) {
   grid-template-columns: 40px minmax(0, 1fr);
+  row-gap: 0;
 }
 
 .empty > * {
@@ -49,10 +50,6 @@
   text-wrap: balance;
 }
 
-.empty > .empty-tile + :where(h2, h3) {
-  margin-top: calc((40px - 1lh) / 2);
-}
-
 .empty > p {
   max-width: 60ch;
   color: var(--text-soft);
@@ -64,6 +61,14 @@
 .empty > .empty-actions,
 .empty > .button {
   margin-top: var(--space-2);
+}
+
+.empty:has(> .empty-tile) > :where(h2, h3, p) {
+  line-height: 20px;
+}
+
+.empty:has(> .empty-tile) > :where(.empty-actions, .button) {
+  margin-top: var(--space-3);
 }
 
 .missing-ways {
