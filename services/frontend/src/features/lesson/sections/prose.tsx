@@ -4,7 +4,6 @@ import { Box } from "~/features/lesson/boxes";
 import type { Chapter } from "~/features/lesson/content/chapters";
 import { ReadingText, readingBlocks } from "~/features/lesson/materials";
 import type { Study } from "~/features/lesson/publication";
-import { type Margin, MarginNotes } from "~/features/reader/margin";
 import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
 import { Method } from "./method";
@@ -14,7 +13,6 @@ interface Props {
   page: ReadingPage;
   study: Study;
   polynomial?: string;
-  margin?: Margin;
 }
 
 interface PartProps extends Omit<Props, "page"> {
@@ -55,7 +53,7 @@ function Untitled({ children }: { children: ReactNode }) {
   return <article className="st-part st-section">{children}</article>;
 }
 
-function Part({ chapter, page, study, polynomial, margin, first }: PartProps) {
+function Part({ chapter, page, study, polynomial, first }: PartProps) {
   const Heading = chapter.level === 4 ? "h4" : "h3";
   const blocks = readingBlocks(chapter.blocks, study.formulaGuide);
   const lead = page.kind === "preface" ? blocks[0] : undefined;
@@ -73,7 +71,6 @@ function Part({ chapter, page, study, polynomial, margin, first }: PartProps) {
       {page.kind === "topics" && first && study.fractionModel && (
         <Fractions model={study.fractionModel} />
       )}
-      <MarginNotes notes={margin?.get(chapter.id)} />
     </section>
   );
 }

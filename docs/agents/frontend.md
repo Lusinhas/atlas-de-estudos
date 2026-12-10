@@ -910,9 +910,8 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [button.tsx](../../services/frontend/src/features/reader/completion/button.tsx) — Alterna a conclusão da aula ou estratégia entre o rótulo do momento (**Concluir aula**, **Concluir estratégia** ou **Concluir sem verificar**) e **Concluída**, que fica verde com o texto e o visto em branco, anima a largura e a troca dos rótulos e avisa quando a gravação falha.
 - [ending.tsx](../../services/frontend/src/features/reader/completion/ending.tsx) — Monta o bloco **Ao terminar a leitura** no fim da teoria, com uma frase que resume a leitura e a verificação, a conclusão ou o convite para entrar e o atalho secundário para a verificação. Enquanto o progresso da conta não chegou, a frase diz que o caderno está sendo consultado; depois da conclusão, diz que a leitura foi registrada e, se a verificação espera, que ela libera a Aula rápida.
-- [index.ts](../../services/frontend/src/features/reader/completion/index.ts) — Expõe o botão de conclusão, o bloco **Ao terminar a leitura**, os destinos do rodapé, as fontes e a âncora das fontes.
+- [index.ts](../../services/frontend/src/features/reader/completion/index.ts) — Expõe o botão de conclusão, o bloco **Ao terminar a leitura**, e os destinos do rodapé.
 - [next.ts](../../services/frontend/src/features/reader/completion/next.ts) — Escolhe o destino do rodapé da etapa (a próxima etapa liberada, a próxima aula ou estratégia, o treino da etapa ou o curso), o atalho da verificação e o rótulo da conclusão.
-- [sources.tsx](../../services/frontend/src/features/reader/completion/sources.tsx) — Organiza as citações com o leitor de fontes compartilhado e apresenta a bibliografia publicada com a aula na caixa **Fontes da aula**.
 
 **[features/reader/layout/](../../services/frontend/src/features/reader/layout/)**
 
@@ -921,12 +920,6 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [sizes.tsx](../../services/frontend/src/features/reader/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, com a marca da escolhida no início da linha e a amostra do tamanho no fim, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
 - [tip.tsx](../../services/frontend/src/features/reader/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
 - [tools.tsx](../../services/frontend/src/features/reader/layout/tools.tsx) — Reúne no cabeçalho do painel da etapa os botões separados **Tamanho do texto** e **Baixar para ler sem rede**, cada um com dica.
-
-**[features/reader/margin/](../../services/frontend/src/features/reader/margin/)**
-
-- [cite.ts](../../services/frontend/src/features/reader/margin/cite.ts) — Separa autor, título e nota de uma fonte da aula e só aceita endereços externos com HTTP ou HTTPS.
-- [index.ts](../../services/frontend/src/features/reader/margin/index.ts) — Expõe o leitor de fontes e as notas de margem do leitor.
-- [notes.tsx](../../services/frontend/src/features/reader/margin/notes.tsx) — Agrupa as fontes pelo título da seção em que aparecem e as apresenta como notas de margem, ao lado do texto em colunas largas e logo abaixo dele nas estreitas.
 
 **[features/reader/modes/](../../services/frontend/src/features/reader/modes/)**
 
@@ -969,6 +962,13 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [panel.tsx](../../services/frontend/src/features/reader/sequence/panel.tsx) — Monta a caixa **Na sequência** com o curso ou a posição no cabeçalho, a abertura ou a introdução da unidade, a aula anterior, a próxima aula com descrição opcional e a linha neutra **Todas as aulas do curso**.
 - [steps.tsx](../../services/frontend/src/features/reader/sequence/steps.tsx) — Renderiza a linha da sequência com a mesma coluna de ícone, o rótulo, o título, a descrição de uma linha, com as fórmulas renderizadas, e a mesma seta em todas as linhas.
 - [unit.tsx](../../services/frontend/src/features/reader/sequence/unit.tsx) — Mostra a introdução expansível da unidade na mesma grade de ícone das linhas, com o texto de abertura e os links das aulas, e resolve os endereços das aulas da unidade.
+
+**[features/reader/sources/](../../services/frontend/src/features/reader/sources/)**
+
+- [cite.ts](../../services/frontend/src/features/reader/sources/cite.ts) — Separa autor, título e nota de uma fonte da aula e só aceita endereços externos com HTTP ou HTTPS.
+- [index.ts](../../services/frontend/src/features/reader/sources/index.ts) — Expõe a seção **Fontes da aula**, a bibliografia, a âncora das fontes e o leitor de fontes.
+- [list.tsx](../../services/frontend/src/features/reader/sources/list.tsx) — Apresenta a seção **Fontes da aula** abaixo do painel da teoria, numa caixa retrátil que abre fechada, com a contagem de obras e a seta no cabeçalho, e uma linha por obra: o título como link que abre em nova aba, a autoria, a descrição e, numa linha discreta, as seções em que a obra é citada.
+- [works.ts](../../services/frontend/src/features/reader/sources/works.ts) — Reúne as fontes do texto e do estudo guiado numa obra por endereço, com as descrições e as seções em que aparece, e calcula a âncora `aula-fontes-<n>` ou `fontes-da-aula` da seção.
 
 **[features/reader/stage/](../../services/frontend/src/features/reader/stage/)**
 
@@ -1045,8 +1045,8 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [index.ts](../../services/frontend/src/features/lesson/sections/index.ts) — Expõe a teoria da aula, a divisão das páginas e o tipo de cada página e a apresentação das páginas.
 - [method.tsx](../../services/frontend/src/features/lesson/sections/method.tsx) — Renderiza o método com a introdução e os passos numerados dentro do painel da etapa.
 - [pages.ts](../../services/frontend/src/features/lesson/sections/pages.ts) — Agrupa os capítulos em teoria, método e leitura complementar, na ordem usada pelo sumário.
-- [prose.tsx](../../services/frontend/src/features/lesson/sections/prose.tsx) — Apresenta cada página da teoria como parte do painel, com o título de leitura, as subseções e as notas de margem.
-- [theory.tsx](../../services/frontend/src/features/lesson/sections/theory.tsx) — Apresenta as páginas da teoria, as fórmulas, **O assunto em detalhes** e **Conceitos da unidade** em caixas e reúne as fontes por seção para as notas de margem; sem leitura publicada, mostra o resumo e o estado vazio padrão.
+- [prose.tsx](../../services/frontend/src/features/lesson/sections/prose.tsx) — Apresenta cada página da teoria como parte do painel, com o título de leitura e as subseções.
+- [theory.tsx](../../services/frontend/src/features/lesson/sections/theory.tsx) — Apresenta as páginas da teoria, as fórmulas, **O assunto em detalhes** e **Conceitos da unidade** em caixas; sem leitura publicada, mostra o resumo e o estado vazio padrão.
 
 **[features/lesson/solution/](../../services/frontend/src/features/lesson/solution/)**
 

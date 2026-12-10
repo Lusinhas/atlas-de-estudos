@@ -3,7 +3,6 @@ import { partition } from "~/features/lesson/content/chapters";
 import { Formulas, Terms } from "~/features/lesson/materials";
 import { ProseScope, polynomialLesson, polynomialProbe } from "~/features/lesson/prose";
 import type { Reading, Study } from "~/features/lesson/publication";
-import { marginNotes } from "~/features/reader/margin";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
 import { type ReadingPage, readingPages } from "./pages";
@@ -14,14 +13,12 @@ export function Theory({ data }: { data: Reading }) {
   const chapters = partition(lesson.content ?? [], study.fractionModel?.caption).theory;
   const { main, additional, rows } = readingPages(chapters, study.concept);
   const polynomial = polynomialChapter(data, chapters);
-  const margin = marginNotes(lesson);
   const render = (page: ReadingPage) => (
     <ProsePage
       key={page.chapters[0].id}
       page={page}
       study={study}
       polynomial={polynomial}
-      margin={margin}
     />
   );
 

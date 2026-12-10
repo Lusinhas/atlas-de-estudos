@@ -411,7 +411,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [comparison.css](../../services/frontend/src/styles/lesson/content/comparison.css) — Estiliza as tabelas comparativas que ocupam toda a coluna de leitura, com legenda, cabeçalhos sobre um fio e células.
 - [material.css](../../services/frontend/src/styles/lesson/content/material.css) — Estiliza lembretes e retomadas da aula como caixas rebaixadas de borda fina, com título e ícone monocromático e sem faixa colorida.
 - [paper.css](../../services/frontend/src/styles/lesson/content/paper.css) — Define os três tamanhos de texto, libera a medida de leitura para o texto ocupar toda a caixa, o ritmo entre parágrafos, os links do conteúdo e as fórmulas, com o grupo que prende parênteses, aspas e pontuação à fórmula numa linha só.
-- [prose.css](../../services/frontend/src/styles/lesson/content/prose.css) — Ritma as seções dentro da caixa de leitura numa grade com espaço acima de cada subtítulo, amplia o título numerado da seção, formata os subtítulos, o parágrafo de abertura e o prefácio e põe as notas de margem numa caixa rebaixada ao lado do texto quando a coluna comporta e abaixo dele nas demais.
+- [prose.css](../../services/frontend/src/styles/lesson/content/prose.css) — Ritma as seções dentro da caixa de leitura numa grade com espaço acima de cada subtítulo, amplia o título numerado da seção, e formata os subtítulos, o parágrafo de abertura e o prefácio.
 
 ### [lesson/materials/](../../services/frontend/src/styles/lesson/materials/)
 
@@ -472,12 +472,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [reader/](../../services/frontend/src/styles/reader/)
 
-- [index.ts](../../services/frontend/src/styles/reader/index.ts) — Reúne as folhas do leitor de aulas na ordem da cascata: a moldura e o cabeçalho, a trilha de etapas, o painel da etapa com as anotações, a sequência e o encerramento. A folha `study` as carrega depois dos treinos.
+- [index.ts](../../services/frontend/src/styles/reader/index.ts) — Reúne as folhas do leitor de aulas na ordem da cascata: a moldura e o cabeçalho, a trilha de etapas, o painel da etapa com as anotações, a sequência, o encerramento e as fontes da aula. A folha `study` as carrega depois dos treinos.
 
 ### [reader/screen/](../../services/frontend/src/styles/reader/screen/)
 
 - [index.ts](../../services/frontend/src/styles/reader/screen/index.ts) — Carrega a moldura do leitor, o cabeçalho da página, as ferramentas de leitura e o menu de tamanho do texto.
-- [frame.css](../../services/frontend/src/styles/reader/screen/frame.css) — Organiza o leitor em contêiner, a grade com o painel da etapa à esquerda e a trilha à direita, que vira uma coluna única abaixo de 46rem, o espaço de cabeçalho entre o título e o corpo e o cabeçalho das caixas fora do painel, com ícones monocromáticos.
+- [frame.css](../../services/frontend/src/styles/reader/screen/frame.css) — Organiza o leitor em contêiner, a grade com o painel da etapa à esquerda, as fontes da aula logo abaixo dele, quando a teoria está aberta, e a trilha à direita, que vira uma coluna única abaixo de 46rem, com o painel, as fontes e a sequência nessa ordem, o espaço de cabeçalho entre o título e o corpo e o cabeçalho das caixas fora do painel, com ícones monocromáticos.
 - [head.css](../../services/frontend/src/styles/reader/screen/head.css) — Reduz o título e o subtítulo do cabeçalho de página da aula quando o leitor fica estreito; o resto vem do `.masthead` comum.
 - [tools.css](../../services/frontend/src/styles/reader/screen/tools.css) — Agrupa os botões de ícone das ferramentas de leitura no cabeçalho do painel e mostra a dica de cada um ao passar o ponteiro ou ao receber o foco.
 - [sizes.css](../../services/frontend/src/styles/reader/screen/sizes.css) — Ancora o menu **Tamanho do texto** ao botão **Aa**, com a marca da escolha no início da linha, a amostra de cada tamanho no fim e a escolha atual em cinza suave.
@@ -506,10 +506,15 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [reader/completion/](../../services/frontend/src/styles/reader/completion/)
 
-- [index.ts](../../services/frontend/src/styles/reader/completion/index.ts) — Carrega o estado do botão de conclusão, o bloco **Ao terminar a leitura** e a bibliografia.
+- [index.ts](../../services/frontend/src/styles/reader/completion/index.ts) — Carrega o estado do botão de conclusão, e o bloco **Ao terminar a leitura**.
 - [closing.css](../../services/frontend/src/styles/reader/completion/closing.css) — Desenha o bloco **Ao terminar a leitura** como chamada rebaixada no fim da teoria, com o título, a frase que resume a leitura e a verificação e a linha de ações, que empilha no celular.
-- [sources.css](../../services/frontend/src/styles/reader/completion/sources.css) — Organiza a bibliografia com títulos, links, autoria em caixa normal e descrições das obras.
 - [state.css](../../services/frontend/src/styles/reader/completion/state.css) — Troca os rótulos **Concluir aula** e **Concluída** do botão de conclusão sem saltos e pinta o botão concluído de verde (`--success-fill`), com o texto e o visto em branco e um verde um pouco mais escuro na passagem, numa transição de cor de `--duration-base` que fica imediata com movimento reduzido ou com as animações pausadas; antes, é o botão secundário comum, com o ícone que escurece na passagem. É a única marca de conclusão verde: as listas, a trilha e o caderno ficam no cinza discreto.
+
+### [reader/sources/](../../services/frontend/src/styles/reader/sources/)
+
+- [fold.css](../../services/frontend/src/styles/reader/sources/fold.css) — Faz do cabeçalho da caixa **Fontes da aula** o controle de abertura, sem o marcador nativo, com o fundo de destaque ao passar o ponteiro, o fio inferior só com a caixa aberta, os cantos recortados pela caixa e a seta que gira ao abrir.
+- [index.ts](../../services/frontend/src/styles/reader/sources/index.ts) — Carrega a abertura e a lista das fontes da aula.
+- [list.css](../../services/frontend/src/styles/reader/sources/list.css) — Lista as obras da caixa **Fontes da aula** em linhas compactas separadas por fios de 1 px, com o título em link sublinhado e o ícone de link externo, a autoria, a descrição e a linha discreta “Citada em”, e passa a duas colunas quando o corpo da caixa tem pelo menos 45rem.
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 

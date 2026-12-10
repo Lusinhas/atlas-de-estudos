@@ -9,4 +9,3 @@ export {
   verificationTarget,
   verifying,
 } from "./next";
-export { Sources, sourceAnchor } from "./sources";

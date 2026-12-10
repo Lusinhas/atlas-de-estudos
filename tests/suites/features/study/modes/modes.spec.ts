@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes/routes";
+import { hydrated } from "~/platform/browser";
 import { aligned, widthAtStageTransition } from "./trail";
 
 test("a seleção acompanha a etapa escolhida em qualquer largura", async ({ page }) => {
@@ -47,6 +48,7 @@ test("o rodapé da etapa avança e leva o foco ao começo da etapa seguinte", as
   const next = stage.getByRole("link", { name: "Próxima etapa: Exemplos" });
 
   await expect(stage.getByRole("button", { name: "Anterior" })).toBeDisabled();
+  await hydrated(next);
   await next.click();
   await expect(page).toHaveURL(/\?modo=exemplos$/);
 

@@ -3,12 +3,7 @@ import { QuickCheck, readCheck } from "~/features/exercises/check";
 import { Circuit, Interest } from "~/features/labs/pilots";
 import { Examples } from "~/features/lesson/content";
 import { Theory } from "~/features/lesson/sections";
-import {
-  Ending,
-  Sources,
-  verificationTarget,
-  verifying,
-} from "~/features/reader/completion";
+import { Ending, verificationTarget, verifying } from "~/features/reader/completion";
 import { Quick } from "~/features/reader/quick";
 import type { View } from "./view";
 
@@ -46,7 +41,6 @@ function TheoryStage({ view }: { view: View }) {
       )}
       <Theory data={data} />
       {check && <QuickCheck check={check} />}
-      <Sources data={data} />
       <Ending
         progress={progress}
         strategy={strategy}

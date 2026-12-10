@@ -4,6 +4,7 @@ import { ReaderHeader, Tools, useTextSize } from "~/features/reader/layout";
 import { NotesPanel } from "~/features/reader/notes";
 import { waiting } from "~/features/reader/progress";
 import { Sequence } from "~/features/reader/sequence";
+import { Sources } from "~/features/reader/sources";
 import { Stage, StageNav } from "~/features/reader/stage";
 import { Trail } from "~/features/reader/trail";
 import { lessonTrail } from "~/features/study/routing";
@@ -45,6 +46,7 @@ export function Reader({ url, data }: { url: URL; data: Reading }) {
             change={view.change}
           />
           <Panel view={view} size={size} resize={resize} />
+          {view.mode === "teoria" && <Sources data={data} />}
           <Sequence
             data={data}
             strategy={view.strategy}

@@ -16,8 +16,19 @@
   margin-top: var(--gap-head);
 }
 
+.st-layout:has(> .st-sources) {
+  grid-template-areas:
+    "panel trail"
+    "sources trail"
+    "next trail";
+}
+
 .st-layout > .st-stage {
   grid-area: panel;
+}
+
+.st-layout > .st-sources {
+  grid-area: sources;
 }
 
 .st-layout > .st-trail {
@@ -87,5 +98,13 @@
       "panel"
       "next";
     gap: var(--gap-box);
+  }
+
+  .st-layout:has(> .st-sources) {
+    grid-template-areas:
+      "trail"
+      "panel"
+      "sources"
+      "next";
   }
 }
