@@ -57,6 +57,7 @@ function Part({ chapter, page, study, polynomial, first }: PartProps) {
   const Heading = chapter.level === 4 ? "h4" : "h3";
   const blocks = readingBlocks(chapter.blocks, study.formulaGuide);
   const lead = page.kind === "preface" ? blocks[0] : undefined;
+  const reading = lead ? blocks.slice(1) : blocks;
   const titled = chapter.level !== undefined;
 
   return (
@@ -66,7 +67,7 @@ function Part({ chapter, page, study, polynomial, first }: PartProps) {
     >
       {!first && titled && <Heading>{chapter.title}</Heading>}
       {lead && <Preface text={lead.text} />}
-      <ReadingText blocks={lead ? blocks.slice(1) : blocks} />
+      {reading.length > 0 && <ReadingText blocks={reading} />}
       {polynomial === chapter.id && <Polynomial />}
       {page.kind === "topics" && first && study.fractionModel && (
         <Fractions model={study.fractionModel} />

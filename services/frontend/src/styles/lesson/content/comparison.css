@@ -4,7 +4,12 @@
   margin-top: 1.2em;
 }
 
-.st-comparison h4 {
+.rich > .st-comparison:first-child {
+  margin-top: 0;
+}
+
+.rich .st-comparison > h4 {
+  margin: 0;
   color: var(--text);
   font: var(--weight-strong) 1em / 1.4 var(--font-text);
 }

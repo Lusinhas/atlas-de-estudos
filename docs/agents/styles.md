@@ -408,10 +408,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [lesson/content/](../../services/frontend/src/styles/lesson/content/)
 
 - [index.ts](../../services/frontend/src/styles/lesson/content/index.ts) — Carrega a tipografia de leitura, os títulos das seções, os lembretes e as tabelas comparativas.
-- [comparison.css](../../services/frontend/src/styles/lesson/content/comparison.css) — Estiliza as tabelas comparativas que ocupam toda a coluna de leitura, com legenda, cabeçalhos sobre um fio e células.
+- [comparison.css](../../services/frontend/src/styles/lesson/content/comparison.css) — Estiliza as tabelas comparativas que ocupam toda a coluna de leitura, com legenda, cabeçalhos sobre um fio e células. A legenda não leva margem própria e a tabela que abre uma seção fica colada ao título dela, no espaço da grade interna.
 - [material.css](../../services/frontend/src/styles/lesson/content/material.css) — Estiliza lembretes e retomadas da aula como caixas rebaixadas de borda fina, com título e ícone monocromático e sem faixa colorida. O recuo interno fica na caixa, para que as listas mantenham o próprio recuo e os marcadores dentro da borda, e os blocos do texto seguem um espaçamento único.
 - [paper.css](../../services/frontend/src/styles/lesson/content/paper.css) — Define os três tamanhos de texto, libera a medida de leitura para o texto ocupar toda a caixa, o ritmo entre parágrafos, os links do conteúdo e as fórmulas, com o grupo que prende parênteses, aspas e pontuação à fórmula numa linha só.
-- [prose.css](../../services/frontend/src/styles/lesson/content/prose.css) — Ritma as seções dentro da caixa de leitura numa grade com espaço acima de cada subtítulo, amplia o título numerado da seção, e formata os subtítulos, o parágrafo de abertura e o prefácio.
+- [prose.css](../../services/frontend/src/styles/lesson/content/prose.css) — Ritma as seções dentro da caixa de leitura com um espaço acima de cada uma, cola ao título a seção que só traz um subtítulo ou ficou vazia, amplia o título numerado da seção, e formata os subtítulos, o parágrafo de abertura e o prefácio.
 
 ### [lesson/materials/](../../services/frontend/src/styles/lesson/materials/)
 
