@@ -107,6 +107,10 @@
   --cue: 2px;
 }
 
+.button:where(:not(:disabled, [aria-disabled="true"])) > .icon[data-glyph="back"] {
+  --cue: -2px;
+}
+
 .button:where(:not(:disabled, [aria-disabled="true"])):active,
 .button:where(:not(:disabled, [aria-disabled="true"]))[data-pressed] {
   box-shadow: var(--depth-key-pressed);

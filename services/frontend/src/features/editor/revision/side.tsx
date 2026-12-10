@@ -76,7 +76,7 @@ export function Commands(props: CommandsProps) {
           <Icon name="save" size={16} />
           {editing ? "Salvar registro" : "Criar registro"}
         </button>
-        <a className="button quiet" href={back}>
+        <a className="button" href={back}>
           <Icon name="back" size={16} />
           Voltar à coleção
         </a>
