@@ -40,7 +40,7 @@ O [Makefile](../../Makefile) é a interface pública de desenvolvimento. Execute
       - [plan.ts](../../scripts/src/bootstrap/plan.ts) — Grava o SQL condicionado em arquivo privado novo para aplicação manual no D1 de destino.
     - **local/**
       - [index.ts](../../scripts/src/local/index.ts) — Inicia os serviços ou despacha o provisionamento editorial e as migrações conforme o comando local solicitado.
-      - [account.ts](../../scripts/src/local/account.ts) — Provisiona as contas iniciais na instalação D1 local.
+      - [account.ts](../../scripts/src/local/account.ts) — Provisiona as contas iniciais na instalação D1 local. Abre pelo Miniflare só o banco `DB`, no mesmo estado de `make serve`, sem carregar os Durable Objects do backend.
       - [config.ts](../../scripts/src/local/config.ts) — Obtém a porta e o diretório de estado da instalação local.
       - [host.ts](../../scripts/src/local/host.ts) — Conecta os dois Workers, o binding de serviço, os assets, D1, R2 e a sala do caderno dentro do Miniflare e encaminha ao backend as políticas locais de conta e as chaves locais.
       - [key.ts](../../scripts/src/local/key.ts) — Cria atomicamente uma chave aleatória com o nome pedido no diretório de estado local, como a do segundo fator e a do caderno, e a reutiliza nas próximas execuções.
