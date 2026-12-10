@@ -65,6 +65,7 @@ export class Launch {
       return;
     }
 
+    await settled();
     await this.render();
   }
 
@@ -93,6 +94,10 @@ function idle(task: () => void) {
   } else {
     setTimeout(task, patience);
   }
+}
+
+function settled() {
+  return document.activeViewTransition?.finished.catch(() => undefined);
 }
 
 function load() {

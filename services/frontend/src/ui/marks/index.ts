@@ -1,2 +1,2 @@
-export { paintTabs } from "./clip";
-export { slideMarks } from "./slide";
+export { slideMarks } from "./header";
+export { paintTabs, resumeTabs } from "./tabs";

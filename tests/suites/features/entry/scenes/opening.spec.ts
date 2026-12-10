@@ -34,6 +34,23 @@ test("o renderizador só é baixado quando uma cena entra na tela", async ({ pag
   expect(await Promise.all(modules)).toContain(true);
 });
 
+test("as cenas da página nova só desenham depois da troca de página", async ({
+  page,
+}) => {
+  await page.goto("/treinos/estrategias");
+  await page.addInitScript(recordScenes);
+
+  const sections = page.getByRole("navigation", { name: "Seções dos treinos" });
+
+  await sections.getByRole("link", { name: "Treinos por disciplina" }).click();
+  await expect(page.locator(".scene canvas[data-ready]").first()).toBeAttached();
+  const stored = await page.evaluate(() => sessionStorage.getItem("test:scenes"));
+  const scenes = JSON.parse(stored ?? "null");
+
+  expect(scenes.finished).toBeGreaterThan(0);
+  expect(scenes.ready).toBeGreaterThanOrEqual(scenes.finished);
+});
+
 test("com movimento reduzido, a abertura e as cenas ficam paradas", async ({
   page,
 }) => {
@@ -44,6 +61,29 @@ test("com movimento reduzido, a abertura e as cenas ficam paradas", async ({
   await expect(page.locator(hero)).toHaveAttribute("data-ready", "");
   await expect(page.locator(hero)).not.toHaveAttribute("data-moving");
 });
+
+function recordScenes() {
+  const scenes = { finished: 0, ready: 0 };
+  const keep = () => sessionStorage.setItem("test:scenes", JSON.stringify(scenes));
+
+  window.addEventListener("pagereveal", ({ viewTransition }) => {
+    void viewTransition?.finished.then(() => {
+      scenes.finished = performance.now();
+      keep();
+    });
+  });
+  new MutationObserver((_, observer) => {
+    if (document.querySelector(".scene canvas[data-ready]")) {
+      observer.disconnect();
+      scenes.ready = performance.now();
+      keep();
+    }
+  }).observe(document, {
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-ready"],
+  });
+}
 
 function entrance(page: Page) {
   return page.locator(".welcome-stage, .welcome-copy > *").evaluateAll((nodes) =>

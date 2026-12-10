@@ -1,5 +1,5 @@
 import { within } from "~/ui/header/order";
-import { Follow, type Painter } from "./follow";
+import { Follow, type Painter } from "~/ui/marks/follow";
 
 const offsets = ["--mark-x", "--mark-y", "--mark-scale"];
 

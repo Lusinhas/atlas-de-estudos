@@ -3,6 +3,7 @@ import { crossDocument, plainClick } from "~/ui/navigation";
 export interface Painter {
   target(url: string): HTMLAnchorElement | undefined;
   move(target: HTMLAnchorElement): void;
+  swap?(target: HTMLAnchorElement): void;
   restore(target?: HTMLAnchorElement): void;
 }
 
@@ -19,11 +20,13 @@ export class Follow {
     if (!navigation && this.clicks) {
       this.rail.addEventListener("click", this.click);
     }
+    window.addEventListener("pageswap", this.swapped);
     window.addEventListener("pageshow", this.shown);
 
     return () => {
       navigation?.removeEventListener("navigate", this.navigate);
       this.rail.removeEventListener("click", this.click);
+      window.removeEventListener("pageswap", this.swapped);
       window.removeEventListener("pageshow", this.shown);
     };
   }
@@ -49,6 +52,15 @@ export class Follow {
 
     if (target) {
       this.painter.move(target);
+    }
+  };
+
+  private readonly swapped = ({ activation }: PageSwapEvent) => {
+    const url = activation?.entry.url;
+    const target = url ? this.painter.target(url) : undefined;
+
+    if (target) {
+      this.painter.swap?.(target);
     }
   };
 

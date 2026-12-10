@@ -18,7 +18,8 @@
   ::view-transition-group(atlas-bar),
   ::view-transition-new(atlas-bar),
   ::view-transition-group(atlas-side),
-  ::view-transition-new(atlas-side) {
+  ::view-transition-new(atlas-side),
+  ::view-transition-new(atlas-tabs) {
     animation: none;
   }
 

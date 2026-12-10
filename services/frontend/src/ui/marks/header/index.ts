@@ -1,0 +1,1 @@
+export { slideMarks } from "./slide";

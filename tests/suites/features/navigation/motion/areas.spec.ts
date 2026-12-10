@@ -52,6 +52,10 @@ test("a seleção interrompida pela troca de página continua de onde parou", as
   expect(arrival.delay < 0).toBe(!arrival.painted);
   expect(arrival.delay).toBeGreaterThan(-260);
   expect(arrival.delay).toBeLessThanOrEqual(arrival.painted ? 0 : -elapsed);
+  expect(arrival.layer).toBe(arrival.painted ? "" : "atlas-tabs");
+  await expect
+    .poll(() => strip.evaluate((node) => node.style.viewTransitionName))
+    .toBe("");
   await expect(strip).not.toHaveAttribute("data-moving");
   await expect(target).toHaveCSS("--tab-clip", /^inset\(0px 0px 0px 0px /);
 });
@@ -92,8 +96,8 @@ function recordArrival(age: number) {
   const stored = sessionStorage.getItem(key);
 
   if (stored) {
-    const [from, to] = JSON.parse(stored);
-    sessionStorage.setItem(key, JSON.stringify([from, to, Date.now() - age]));
+    const [[from], to, at] = JSON.parse(stored);
+    sessionStorage.setItem(key, JSON.stringify([[from, age], to, at]));
   }
 
   new MutationObserver((_, observer) => {
@@ -105,7 +109,8 @@ function recordArrival(age: number) {
       observer.disconnect();
       const lag = getComputedStyle(selected, "::before").transitionDelay;
       const painted = performance.getEntriesByType("paint").length > 0;
-      const arrival = { delay: Number.parseFloat(lag) * 1000, painted };
+      const layer = selected.parentElement?.style.viewTransitionName;
+      const arrival = { delay: Number.parseFloat(lag) * 1000, painted, layer };
       sessionStorage.setItem("test:arrival", JSON.stringify(arrival));
     }
   }).observe(document, {

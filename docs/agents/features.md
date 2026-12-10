@@ -21,7 +21,7 @@ A renderização no servidor torna o texto e os links disponíveis sem JavaScrip
 - [Tema claro, escuro ou do sistema](../../services/frontend/src/ui/appearance/theme.ts)
 - [Cenas 3D](../../services/frontend/src/ui/scene/)
 
-Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as caixas vazias sem WebGL e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
+Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, navegação por teclado e movimento reduzido. No Início, conferem a entrada da abertura sem deslocamento, o download do renderizador só quando uma cena aparece, as cenas que só desenham depois da troca de página, as caixas vazias sem WebGL e o botão de pausa depois de recarregar. O teste de privacidade do Worker verifica a fronteira das requisições da aplicação.
 
 - [Teste de cabeçalho e renderização](../../tests/suites/features/navigation/header/access.spec.ts)
 - [Teste de movimento do Início](../../tests/suites/features/entry/scenes/opening.spec.ts)
@@ -32,13 +32,14 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 
 ## Navegação e busca
 
-A barra superior fixa reúne a marca, a busca e **Meu caderno** para quem entrou, ou **Aparência** e **Entrar** para quem visita. O menu lateral, da altura da tela sob a barra, reúne as seções de estudo com suas subseções e, no pé, a linha da conta. **Recolher menu** troca o menu por um trilho de ícones, e abaixo de 1024 px ele vira uma gaveta. A marca de seleção desliza até a seção de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. A faixa de abas da oficina de redação usa o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação, e a página nova retoma de onde parou o deslizamento que a troca interrompeu. As subseções de Provas e Treinos abrem pela seta ou pela seção, nunca ao passar o ponteiro, e na chegada os grupos partem do estado da página anterior para se dobrar ou desdobrar. Um menu aberto, como o da conta, **Mais**, **Aparência** ou a gaveta, se recolhe com a animação antes de a página trocar; a área editorial troca as seções pelo menu de configurações e não tem faixa de abas própria. Abaixo de 1600 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
+A barra superior fixa reúne a marca, a busca e **Meu caderno** para quem entrou, ou **Aparência** e **Entrar** para quem visita. O menu lateral, da altura da tela sob a barra, reúne as seções de estudo com suas subseções e, no pé, a linha da conta. **Recolher menu** troca o menu por um trilho de ícones, e abaixo de 1024 px ele vira uma gaveta. A marca de seleção desliza até a seção de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. A faixa de abas da oficina de redação usa o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação, e a página nova retoma de onde parou o deslizamento que a troca interrompeu: a faixa já sai pintada no ponto medido na saída, antes da primeira pintura, e é pintada ao vivo durante a View Transition, enquanto as cenas 3D da página nova esperam a troca terminar para desenhar. As subseções de Provas e Treinos abrem pela seta ou pela seção, nunca ao passar o ponteiro, e na chegada os grupos partem do estado da página anterior para se dobrar ou desdobrar. Um menu aberto, como o da conta, **Mais**, **Aparência** ou a gaveta, se recolhe com a animação antes de a página trocar; a área editorial troca as seções pelo menu de configurações e não tem faixa de abas própria. Abaixo de 1600 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
 
 - [Cabeçalho](../../services/frontend/src/ui/header/view/header.tsx)
 - [Abas e atalhos](../../services/frontend/src/ui/header/view/links.tsx)
 - [Destinos das seções](../../services/frontend/src/ui/header/order/sections.ts)
-- [Deslizamento da seleção](../../services/frontend/src/ui/marks/slide.ts)
-- [Recorte das faixas de abas](../../services/frontend/src/ui/marks/clip.ts)
+- [Deslizamento da seleção](../../services/frontend/src/ui/marks/header/slide.ts)
+- [Recorte das faixas de abas](../../services/frontend/src/ui/marks/tabs/clip.ts)
+- [Continuação do deslizamento das abas na página nova](../../services/frontend/src/ui/marks/tabs/carry.ts)
 - [Gaveta e busca das telas estreitas](../../services/frontend/src/ui/header/motion/menu.ts)
 - [Recolhimento dos menus antes da navegação](../../services/frontend/src/ui/header/motion/leave.ts)
 - [Dobra dos grupos do menu lateral na chegada](../../services/frontend/src/ui/header/motion/fold.ts)

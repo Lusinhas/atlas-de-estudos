@@ -8,7 +8,7 @@ import {
   watchSide,
 } from "~/ui/header";
 import { snapFocus } from "~/ui/interaction";
-import { slideMarks } from "~/ui/marks";
+import { resumeTabs, slideMarks } from "~/ui/marks";
 import { reducedMotion, watchPopovers } from "~/ui/motion";
 import { crossDocument, holdFocus, painted, revealTabs } from "~/ui/navigation";
 import { glideAnchors } from "~/ui/scroll";
@@ -17,6 +17,7 @@ import { departedSection, watchDeparture } from "./arrival";
 
 export function entryMotion() {
   slideMarks();
+  resumeTabs();
   enhanceMenu();
   watchSide();
   leaveMenus();

@@ -1,21 +1,16 @@
-import { reducedMotion } from "~/ui/motion";
-import { Follow, type Painter } from "./follow";
-import { forgetTab, linkFor, previousTab, rememberTab } from "./history";
+import { Follow, type Painter } from "~/ui/marks/follow";
+import { keepSlide, liftStrip } from "./carry";
+import {
+  carriedTab,
+  forgetTab,
+  linkFor,
+  type Previous,
+  previousTab,
+  rememberTab,
+} from "./history";
+import { insets } from "./inset";
 
-const corner = "round var(--tab-radius, 0px)";
-
-export function paintTabs(rail: HTMLElement) {
-  const links = [...rail.querySelectorAll<HTMLAnchorElement>("a[href]")];
-  const selected = links.find((link) => link.ariaCurrent === "page");
-
-  if (!selected || reducedMotion()) {
-    return;
-  }
-
-  return new Clip(rail, links, selected).watch();
-}
-
-class Clip implements Painter {
+export class Clip implements Painter {
   private active: HTMLAnchorElement;
 
   constructor(
@@ -27,7 +22,10 @@ class Clip implements Painter {
   }
 
   watch() {
-    this.arrive();
+    if (!this.rail.hasAttribute("data-painted")) {
+      this.arrive(previousTab(this.links, this.selected));
+    }
+
     const stopNavigation = new Follow(this.rail, this, true).watch();
     const observer = new ResizeObserver(() => this.paint(this.active));
     for (const element of [this.rail, ...this.links]) {
@@ -42,6 +40,14 @@ class Clip implements Painter {
     };
   }
 
+  resume() {
+    const carried = carriedTab(this.links, this.selected);
+
+    if (carried !== undefined) {
+      this.arrive(carried ?? undefined);
+    }
+  }
+
   target(url: string) {
     const next = linkFor(this.links, url);
 
@@ -53,6 +59,10 @@ class Clip implements Painter {
     this.paint(target, true);
   }
 
+  swap(target: HTMLAnchorElement) {
+    keepSlide(this.rail, this.selected, target);
+  }
+
   restore(target?: HTMLAnchorElement) {
     if (target) {
       forgetTab(target);
@@ -61,21 +71,19 @@ class Clip implements Painter {
     this.paint(this.selected);
   }
 
-  private arrive() {
-    const previous = previousTab(this.links, this.selected);
-
+  private arrive(previous?: Previous) {
     this.paint(previous?.link ?? this.selected);
     this.rail.setAttribute("data-painted", "");
     if (previous && previous.link !== this.selected) {
       getComputedStyle(this.selected, "::before").clipPath;
-      this.paint(this.selected, false, previous.age);
+      this.paint(this.selected, false, previous.lag);
+      liftStrip(this.rail, document.activeViewTransition);
     }
   }
 
   private paint(active: HTMLAnchorElement, moving = false, lag = 0) {
     this.active = active;
-    const bounds = active.getBoundingClientRect();
-    const clips = this.links.map((link) => inset(link, bounds));
+    const clips = insets(this.links, active);
     const painted = this.links.map((link) => link.style.getPropertyValue("--tab-clip"));
     if (painted.every((clip, index) => clip === clips[index])) {
       return;
@@ -87,14 +95,4 @@ class Clip implements Painter {
       link.style.setProperty("--tab-clip", clips[index]);
     });
   }
-}
-
-function inset(link: HTMLElement, active: DOMRect) {
-  const box = link.getBoundingClientRect();
-  const top = active.top - box.top;
-  const right = box.right - active.right;
-  const bottom = box.bottom - active.bottom;
-  const left = active.left - box.left;
-
-  return `inset(${top}px ${right}px ${bottom}px ${left}px ${corner})`;
 }

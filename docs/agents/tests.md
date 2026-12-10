@@ -94,7 +94,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [search.spec.ts](../../tests/suites/features/entry/records/search.spec.ts) — Confere que a equipe busca uma aula, registra uma instituição e confere a auditoria.
       - **scenes/**
         - [frames.ts](../../tests/suites/features/entry/scenes/frames.ts) — Localiza o desenho da cena de abertura do Início.
-        - [opening.spec.ts](../../tests/suites/features/entry/scenes/opening.spec.ts) — Confere que a abertura entra numa duração de página sem deslocar o conteúdo; que o renderizador só é baixado quando uma cena entra na tela; que com movimento reduzido, a abertura e as cenas ficam paradas.
+        - [opening.spec.ts](../../tests/suites/features/entry/scenes/opening.spec.ts) — Confere que a abertura entra numa duração de página sem deslocar o conteúdo; que o renderizador só é baixado quando uma cena entra na tela; que as cenas da página nova só desenham depois da troca de página; que com movimento reduzido, a abertura e as cenas ficam paradas.
         - [pause.spec.ts](../../tests/suites/features/entry/scenes/pause.spec.ts) — Confere que sem WebGL, as caixas das cenas mantêm o tamanho e ficam vazias; que o botão pausa as cenas e lembra a escolha.
       - **sections/**
         - [conflict.spec.ts](../../tests/suites/features/entry/sections/conflict.spec.ts) — Confere que um conflito ao salvar recarrega as seções e explica o que mudou.
@@ -152,7 +152,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [section.spec.ts](../../tests/suites/features/navigation/loading/section.spec.ts) — Confere que o carregamento da seção sinaliza a espera e respeita movimento reduzido.
       - **motion/**
         - [account.ts](../../tests/suites/features/navigation/motion/account.ts) — Abre o menu da conta e acompanha a saída do menu, o desdobrar de um painel e o fim das animações.
-        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza na página de origem, não se repete na chegada, continua de onde parou quando a troca a interrompe e muda sem deslizar com movimento reduzido.
+        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza na página de origem, não se repete na chegada, continua de onde parou quando a troca a interrompe, com a faixa nomeada só durante a troca, e muda sem deslizar com movimento reduzido.
         - [layer.spec.ts](../../tests/suites/features/navigation/motion/layer.spec.ts) — Confere a movimentação nos componentes reais: o menu da conta anima a entrada e continua visível enquanto sai, um painel expansível de **Minha conta** anima a abertura, tudo muda de imediato com movimento reduzido e, depois de **Pausar animações**, o menu fecha sem animar.
         - [rows.spec.ts](../../tests/suites/features/navigation/motion/rows.spec.ts) — Confere que um registro do caderno tirado pela busca tem uma animação em curso ao começar a sair e só depois deixa a lista, e que com movimento reduzido sai sem animação.
       - **pages/**
