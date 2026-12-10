@@ -1,4 +1,4 @@
-import { Scheme, StyleSheets } from "~/application/document";
+import { Scheme, StyleSheets, Transitions } from "~/application/document";
 import type { Theme } from "~/ui/appearance";
 import { BrandHead, type Site, SiteProvider } from "~/ui/brand";
 import { Icon, PageHeader } from "~/ui/elements";
@@ -25,6 +25,7 @@ export function Layout({ restricted, theme, site }: LayoutProps) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Scheme theme={theme} />
+        <Transitions />
         <title>{`Documentação da API · ${site.name}`}</title>
         <BrandHead site={site} />
         <link rel="stylesheet" href="/api/docs/swagger-ui.css" />

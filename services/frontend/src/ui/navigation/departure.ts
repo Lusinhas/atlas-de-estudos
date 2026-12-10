@@ -1,10 +1,18 @@
+export interface Departure {
+  from: unknown;
+  age: number;
+}
+
 export function rememberDeparture(key: string, from: unknown, to: unknown) {
   try {
-    sessionStorage.setItem(key, JSON.stringify([from, to]));
+    sessionStorage.setItem(key, JSON.stringify([from, to, Date.now()]));
   } catch {}
 }
 
-export function takeDeparture(key: string, destination: unknown): unknown {
+export function takeDeparture(
+  key: string,
+  destination: unknown,
+): Departure | undefined {
   try {
     const stored = sessionStorage.getItem(key);
 
@@ -13,10 +21,15 @@ export function takeDeparture(key: string, destination: unknown): unknown {
     }
 
     sessionStorage.removeItem(key);
-    const [from, to] = JSON.parse(stored);
+    const [from, to, at] = JSON.parse(stored);
+    const age = Number.isFinite(at) ? Date.now() - at : Number.POSITIVE_INFINITY;
 
-    return to === destination ? from : undefined;
+    return to === destination ? { from, age } : undefined;
   } catch {
     return undefined;
   }
+}
+
+export function painted() {
+  return performance.getEntriesByType("paint").length > 0;
 }

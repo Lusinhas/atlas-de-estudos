@@ -27,7 +27,7 @@ export function watchDeparture() {
 }
 
 export function departedSection() {
-  const from = takeDeparture(key, sectionOrder(location.pathname));
+  const from = takeDeparture(key, sectionOrder(location.pathname))?.from;
 
   if (Number.isInteger(from)) {
     return from as number;

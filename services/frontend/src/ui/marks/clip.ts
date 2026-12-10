@@ -64,15 +64,15 @@ class Clip implements Painter {
   private arrive() {
     const previous = previousTab(this.links, this.selected);
 
-    this.paint(previous ?? this.selected);
+    this.paint(previous?.link ?? this.selected);
     this.rail.setAttribute("data-painted", "");
-    if (previous && previous !== this.selected) {
+    if (previous && previous.link !== this.selected) {
       getComputedStyle(this.selected, "::before").clipPath;
-      this.paint(this.selected, true);
+      this.paint(this.selected, false, previous.age);
     }
   }
 
-  private paint(active: HTMLAnchorElement, moving = false) {
+  private paint(active: HTMLAnchorElement, moving = false, lag = 0) {
     this.active = active;
     const bounds = active.getBoundingClientRect();
     const clips = this.links.map((link) => inset(link, bounds));
@@ -82,6 +82,7 @@ class Clip implements Painter {
     }
 
     this.rail.toggleAttribute("data-moving", moving);
+    this.rail.style.setProperty("--tab-lag", `${-lag}ms`);
     this.links.forEach((link, index) => {
       link.style.setProperty("--tab-clip", clips[index]);
     });

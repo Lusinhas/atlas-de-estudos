@@ -1,43 +1,21 @@
 .side-group[data-open] .side-sub-wrap,
-.side-group[data-current]:not([data-closed]) .side-sub-wrap,
-.side-group:not([data-closed]):focus-within .side-sub-wrap {
+.side-group[data-current]:not([data-closed]) .side-sub-wrap {
   grid-template-rows: 1fr;
   visibility: visible;
   transition:
-    grid-template-rows var(--duration-base) var(--ease-snap),
+    grid-template-rows calc(var(--duration-slow) * 2) var(--ease-snap),
     visibility 0s;
 }
 
 .side-group[data-open] .side-sub-inner,
-.side-group[data-current]:not([data-closed]) .side-sub-inner,
-.side-group:not([data-closed]):focus-within .side-sub-inner {
+.side-group[data-current]:not([data-closed]) .side-sub-inner {
   opacity: 1;
-  transition: opacity var(--duration-base) var(--ease-out);
+  transition: opacity var(--duration-slow) var(--ease-out);
 }
 
 .side .side-group[data-open] .side-more > .icon,
-.side .side-group[data-current]:not([data-closed]) .side-more > .icon,
-.side .side-group:not([data-closed]):focus-within .side-more > .icon {
+.side .side-group[data-current]:not([data-closed]) .side-more > .icon {
   rotate: 180deg;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .side-group:not([data-closed]):hover .side-sub-wrap {
-    grid-template-rows: 1fr;
-    visibility: visible;
-    transition:
-      grid-template-rows var(--duration-base) var(--ease-snap),
-      visibility 0s;
-  }
-
-  .side-group:not([data-closed]):hover .side-sub-inner {
-    opacity: 1;
-    transition: opacity var(--duration-base) var(--ease-out);
-  }
-
-  .side .side-group:not([data-closed]):hover .side-more > .icon {
-    rotate: 180deg;
-  }
 }
 
 .settings-group > .menu-label {

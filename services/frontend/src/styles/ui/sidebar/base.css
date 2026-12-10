@@ -137,15 +137,15 @@
   grid-template-rows: 0fr;
   visibility: hidden;
   transition:
-    grid-template-rows var(--duration-release) var(--ease-snap) var(--hover-leave),
-    visibility 0s calc(var(--duration-release) + var(--hover-leave));
+    grid-template-rows var(--duration-release) var(--ease-snap),
+    visibility 0s var(--duration-release);
 }
 
 .side-sub-inner {
   min-height: 0;
   overflow: hidden;
   opacity: 0;
-  transition: opacity var(--duration-quick) var(--ease-in) var(--hover-leave);
+  transition: opacity var(--duration-quick) var(--ease-in);
 }
 
 .side-sub-title {

@@ -10,7 +10,7 @@
 }
 
 [data-tab-strip][data-painted] > a::before {
-  transition: clip-path var(--duration-slow) var(--ease-out);
+  transition: clip-path var(--duration-slow) var(--ease-out) var(--tab-lag, 0s);
 }
 
 [data-tab-strip][data-moving] > a {

@@ -1,2 +1,2 @@
-export { appScript, Head, Scheme, StyleSheets } from "./head";
+export { appScript, Head, Scheme, StyleSheets, Transitions } from "./head";
 export { documentResponse } from "./render";

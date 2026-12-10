@@ -2,14 +2,15 @@ import { watchSignOut } from "~/features/identity/access";
 import {
   betweenSections,
   enhanceMenu,
-  leaveDrawer,
+  foldSide,
+  leaveMenus,
   sectionOrder,
   watchSide,
 } from "~/ui/header";
 import { snapFocus } from "~/ui/interaction";
 import { slideMarks } from "~/ui/marks";
 import { reducedMotion, watchPopovers } from "~/ui/motion";
-import { crossDocument, holdFocus, revealTabs } from "~/ui/navigation";
+import { crossDocument, holdFocus, painted, revealTabs } from "~/ui/navigation";
 import { glideAnchors } from "~/ui/scroll";
 
 import { departedSection, watchDeparture } from "./arrival";
@@ -18,7 +19,8 @@ export function entryMotion() {
   slideMarks();
   enhanceMenu();
   watchSide();
-  leaveDrawer();
+  leaveMenus();
+  foldSide();
   watchSignOut();
   snapFocus();
   watchPopovers();
@@ -73,10 +75,6 @@ export function entryMotion() {
 
   reveal(document.activeViewTransition);
   window.addEventListener("pagereveal", ({ viewTransition }) => reveal(viewTransition));
-}
-
-function painted() {
-  return performance.getEntriesByType("paint").length > 0;
 }
 
 function skipPausedTransitions() {

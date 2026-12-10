@@ -4,7 +4,7 @@
         :active-view-transition-type(atlas-swap, atlas-theme)
       )
     )
-    main {
+    #conteudo {
     view-transition-name: atlas-page;
   }
 
@@ -47,7 +47,7 @@
       both;
   }
 
-  .arriving main {
+  .arriving #conteudo {
     animation: atlas-enter var(--duration-page) var(--ease-out) backwards;
   }
 }

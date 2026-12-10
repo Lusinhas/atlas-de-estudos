@@ -52,6 +52,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
     - **documentation/**
       - [drawer.spec.ts](../../tests/suites/features/documentation/drawer.spec.ts) — Confere que no celular, o menu da documentação fecha com Escape, toque fora e histórico.
       - [swagger.spec.ts](../../tests/suites/features/documentation/swagger.spec.ts) — Abre a documentação OpenAPI real, confere a leitura sem cookies ou tráfego externo, o título do contrato em `h2` sob o único `h1` da página, os rótulos do Swagger em português e os métodos HTTP aceitos pela página.
+      - [transition.spec.ts](../../tests/suites/features/documentation/transition.spec.ts) — Confere que a documentação da API entra e sai com a View Transition das outras páginas, sem nome de transição repetido.
       - [viewer.spec.ts](../../tests/suites/features/documentation/viewer.spec.ts) — Confere que as setas e os seletores do Swagger usam os desenhos do Atlas e que os parâmetros mostram o tipo em `--text-soft`, a pontuação junto ao texto, com algarismos proporcionais, e a aba **Parâmetros** com 30 px.
     - **enrollment/**
       - [index.ts](../../tests/suites/features/enrollment/index.ts) — Abre o cadastro pelo link **Criar conta** da janela de acesso, entra e confere a marca de sessão `data-session="student"` e os métodos vazios em **Segurança**, o bloqueio de contas pendentes e a privacidade do endereço no navegador.
@@ -142,14 +143,16 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [settings.spec.ts](../../tests/suites/features/navigation/frame/settings.spec.ts) — Com a sessão editorial, confere que a busca do menu de configurações tem 32 px no computador e 44 px com toque, fica recuada metade do recuo dos rótulos com a mesma distância nos dois lados, com a lupa na coluna dos ícones, não tem borda em repouso e põe o texto na coluna dos nomes, e que todas as linhas têm a mesma marca de seleção, sem nome cortado, inclusive **Importar e exportar**.
       - **header/**
         - [access.spec.ts](../../tests/suites/features/navigation/header/access.spec.ts) — Confere que a página inicial mantém o cabeçalho operável pelo teclado; que a página de questão mostra o enunciado com JavaScript desativado; que no celular, a marca da barra tem alvo de 44 px.
+        - [groups.spec.ts](../../tests/suites/features/navigation/header/groups.spec.ts) — Confere que as subseções do menu lateral não abrem ao passar o ponteiro, abrem pela seta em duas vezes `--duration-slow` e, ao trocar de seção, se dobram e desdobram na página nova.
         - [layout.spec.ts](../../tests/suites/features/navigation/header/layout.spec.ts) — Confere que a busca fica centralizada e livre dos atalhos em qualquer largura; que o título da página ocupa a coluna antes de quebrar a linha.
+        - [menus.spec.ts](../../tests/suites/features/navigation/header/menus.spec.ts) — Confere que o menu da conta se recolhe com a animação ainda na página de origem e está fechado e parado quando a página troca.
       - **loading/**
         - [pace.ts](../../tests/suites/features/navigation/loading/pace.ts) — Localiza o link de uma seção no menu lateral, abrindo a gaveta no celular.
         - [probes.ts](../../tests/suites/features/navigation/loading/probes.ts) — Registra a barra de carregamento da página e o deslocamento da marca da seção durante a troca de documento.
         - [section.spec.ts](../../tests/suites/features/navigation/loading/section.spec.ts) — Confere que o carregamento da seção sinaliza a espera e respeita movimento reduzido.
       - **motion/**
         - [account.ts](../../tests/suites/features/navigation/motion/account.ts) — Abre o menu da conta e acompanha a saída do menu, o desdobrar de um painel e o fim das animações.
-        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza só na página de origem, não se repete na chegada e muda sem deslizar com movimento reduzido.
+        - [areas.spec.ts](../../tests/suites/features/navigation/motion/areas.spec.ts) — Confere, na faixa de seções dos treinos, que a seleção desliza na página de origem, não se repete na chegada, continua de onde parou quando a troca a interrompe e muda sem deslizar com movimento reduzido.
         - [layer.spec.ts](../../tests/suites/features/navigation/motion/layer.spec.ts) — Confere a movimentação nos componentes reais: o menu da conta anima a entrada e continua visível enquanto sai, um painel expansível de **Minha conta** anima a abertura, tudo muda de imediato com movimento reduzido e, depois de **Pausar animações**, o menu fecha sem animar.
         - [rows.spec.ts](../../tests/suites/features/navigation/motion/rows.spec.ts) — Confere que um registro do caderno tirado pela busca tem uma animação em curso ao começar a sair e só depois deixa a lista, e que com movimento reduzido sai sem animação.
       - **pages/**

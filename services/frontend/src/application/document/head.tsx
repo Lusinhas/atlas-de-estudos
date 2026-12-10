@@ -35,7 +35,7 @@ export function Head({ page, view, listing, theme = "system" }: HeadProps) {
       <title>{page.title}</title>
       <meta name="description" content={summary} />
       <Scheme theme={theme} />
-      <style>{transitions}</style>
+      <Transitions />
       <noscript>
         <style>{scriptless}</style>
       </noscript>
@@ -43,7 +43,6 @@ export function Head({ page, view, listing, theme = "system" }: HeadProps) {
       <Fonts />
       {mathPage(page) && <link rel="stylesheet" href={mathSheet} data-math="" />}
       <StyleSheets view={view} />
-      <link rel="expect" href="#conteudo" blocking="render" media={arrival} />
       <Preload page={page} listing={listing} />
     </head>
   );
@@ -67,6 +66,15 @@ export function Scheme({ theme }: { theme: Theme }) {
         media="(prefers-color-scheme: dark)"
         content={color("dark")}
       />
+    </>
+  );
+}
+
+export function Transitions() {
+  return (
+    <>
+      <style>{transitions}</style>
+      <link rel="expect" href="#conteudo" blocking="render" media={arrival} />
     </>
   );
 }

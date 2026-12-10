@@ -10,6 +10,7 @@ test.use({
 const painted = { background: true, ink: true, blend: "normal" };
 const sections = { name: "Seções dos treinos" };
 const strategies = { name: "Estratégias de prova" };
+const elapsed = 60;
 
 test("a seleção das seções desliza antes da troca de página e não se repete", async ({
   page,
@@ -31,6 +32,28 @@ test("a seleção das seções desliza antes da troca de página e não se repet
     clip: expect.stringMatching(/^inset\(0px 0px 0px 0px /),
   });
   expect(await inversion(target)).toEqual(painted);
+});
+
+test("a seleção interrompida pela troca de página continua de onde parou", async ({
+  page,
+}) => {
+  await page.goto("/treinos");
+  const strip = page.getByRole("navigation", sections);
+  const target = strip.getByRole("link", strategies);
+  await expect(strip).toHaveAttribute("data-painted");
+  await page.addInitScript(recordArrival, elapsed);
+
+  await target.click();
+  await expect(target).toHaveAttribute("aria-current", "page");
+  await expect(strip).toHaveAttribute("data-painted");
+  const stored = await page.evaluate(() => sessionStorage.getItem("test:arrival"));
+  const arrival = JSON.parse(stored ?? "null");
+
+  expect(arrival.delay < 0).toBe(!arrival.painted);
+  expect(arrival.delay).toBeGreaterThan(-260);
+  expect(arrival.delay).toBeLessThanOrEqual(arrival.painted ? 0 : -elapsed);
+  await expect(strip).not.toHaveAttribute("data-moving");
+  await expect(target).toHaveCSS("--tab-clip", /^inset\(0px 0px 0px 0px /);
 });
 
 test("com movimento reduzido, a seleção das seções muda sem deslizar", async ({
@@ -62,6 +85,34 @@ function recordDeparture(link: HTMLElement) {
     },
     { once: true },
   );
+}
+
+function recordArrival(age: number) {
+  const key = "atlas:tab-origin";
+  const stored = sessionStorage.getItem(key);
+
+  if (stored) {
+    const [from, to] = JSON.parse(stored);
+    sessionStorage.setItem(key, JSON.stringify([from, to, Date.now() - age]));
+  }
+
+  new MutationObserver((_, observer) => {
+    const selected = document.querySelector(
+      "[data-tab-strip][data-painted] > [aria-current='page']",
+    );
+
+    if (selected) {
+      observer.disconnect();
+      const lag = getComputedStyle(selected, "::before").transitionDelay;
+      const painted = performance.getEntriesByType("paint").length > 0;
+      const arrival = { delay: Number.parseFloat(lag) * 1000, painted };
+      sessionStorage.setItem("test:arrival", JSON.stringify(arrival));
+    }
+  }).observe(document, {
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-painted"],
+  });
 }
 
 async function departure(page: Page) {
