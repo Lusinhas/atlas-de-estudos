@@ -208,6 +208,11 @@ mod tests {
         let listed: String = db.query_row(areas, [], |row| row.get(0)).unwrap();
 
         assert_eq!(listed, "humanas:Ciências Humanas:4 biologicas:biologicas:5");
+
+        let id = "SELECT id FROM areas WHERE slug = 'biologicas'";
+        let created: String = db.query_row(id, [], |row| row.get(0)).unwrap();
+
+        assert_eq!(created, "biologicas");
     }
 
     #[test]

@@ -440,9 +440,10 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [request.ts](../../tests/suites/platform/probe/network/request.ts) — Executa as requisições dedicadas para detectar a política, iniciar ou encerrar a sessão, mantendo qualquer redirecionamento fora do fluxo. Lê o cookie de sessão da resposta, reconhece o estudante pronto e classifica as falhas de acesso.
         - [resources.ts](../../tests/suites/platform/probe/network/resources.ts) — Identifica os recursos permitidos durante a leitura monitorada no navegador.
     - **recovery/**
-      - [archive.test.ts](../../tests/suites/platform/recovery/archive.test.ts) — Exporta o acervo sintético pelos endpoints autenticados, restaura os volumes em D1 e R2 novos e confere as leituras públicas. Exercita rejeições de acesso, arquivo inválido, volume de aulas sem as etapas (`409 PACKAGE_CONFLICT`), restauração incompleta e mídia adulterada.
-      - [archive.ts](../../tests/suites/platform/recovery/archive.ts) — Baixa os volumes na ordem do plano e confere o manifesto, o tamanho, o conteúdo e as contagens declaradas de cada volume e o recibo sem categorias provisórias.
+      - [archive.test.ts](../../tests/suites/platform/recovery/archive.test.ts) — Exporta o acervo sintético pelos endpoints autenticados, restaura os volumes em D1 e R2 novos e confere as leituras públicas. Exercita rejeições de acesso, arquivo inválido, volume de etapas sem as disciplinas (`409 PACKAGE_CONFLICT`), restauração incompleta e mídia adulterada.
+      - [archive.ts](../../tests/suites/platform/recovery/archive.ts) — Baixa os volumes na ordem do plano e confere o manifesto, o tamanho, o conteúdo e as contagens declaradas de cada volume e o recibo sem categorias, disciplinas, etapas ou rascunhos criados.
       - [index.ts](../../tests/suites/platform/recovery/index.ts) — Calcula os hashes SHA-256 dos registros, vínculos, categorias e mídias e identifica divergências entre os inventários.
+      - [placement.test.ts](../../tests/suites/platform/recovery/placement.test.ts) — Importa volumes feitos à mão, com uma ordem de estudo e aulas sem etapa ou com etapa ausente, e confere a disciplina e a etapa de cada aula, os rascunhos, o recibo, o acesso editorial aos registros criados e o reaproveitamento num volume seguinte.
       - [session.ts](../../tests/suites/platform/recovery/session.ts) — Abre sessões editoriais locais, envia volumes por formulário e restringe o transporte à origem de loopback.
     - **release/**
       - **admin/**

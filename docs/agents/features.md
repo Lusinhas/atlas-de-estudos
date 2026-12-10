@@ -354,12 +354,13 @@ O formulário organiza os campos rotulados em seções e reúne a situação e a
 - [Gravações editoriais no backend](../../services/backend/crates/functionality/src/handlers/editor/mutation/)
 - [Controle de revisões editoriais](../../services/backend/crates/functionality/src/services/editor/records/transcription.rs)
 
-**Importar e exportar** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com o link para dar nome a cada categoria provisória. O backend valida o arquivo, confere o volume com o acervo e aplica os registros permitidos. Um volume que atualiza registros ausentes, aponta para registros que não existem ou repete o endereço de outro registro recebe `409 PACKAGE_CONFLICT` com uma mensagem que nomeia o caso, e a página mostra o nome do volume antes dela. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
+**Importar e exportar** (`/admin/transferir`) reúne as duas operações numa página. A exportação autenticada planeja volumes de uma mesma revisão e os apresenta na ordem de restauração. A importação envia os volumes em ordem, retoma o envio no primeiro volume pendente e soma os recibos, com links para dar nome a cada categoria provisória e revisar as disciplinas, as etapas e as aulas criadas. O backend valida o arquivo, confere o volume com o acervo e aplica os registros permitidos. Uma aula nova que chega sem etapa entra como rascunho na etapa **Aulas importadas** da disciplina da sua ordem de estudo, e uma etapa citada que falta no site recebe um registro provisório com o mesmo ID. Um volume que atualiza registros ausentes, aponta para registros que não existem ou repete o endereço de outro registro recebe `409 PACKAGE_CONFLICT` com uma mensagem que nomeia o caso, e a página mostra o nome do volume antes dela. A mídia passa por estágio no R2 e é publicada pela vinculação do catálogo no D1. Uma chave registrada já pode ser aberta pela rota de mídia, inclusive se o arquivo estiver associado a um rascunho. O caminho interno de origem fica restrito à transferência editorial.
 
 - [Importação e recibo no frontend](../../services/frontend/src/features/admin/transfer/)
 - [Exportação no frontend](../../services/frontend/src/features/admin/exports/)
 - [Importar e exportar](../../services/backend/crates/functionality/src/services/editor/archive/)
 - [Conferência da importação](../../services/backend/crates/functionality/src/services/editor/integrity/)
+- [Colocação das aulas importadas](../../services/backend/crates/functionality/src/services/editor/placement/)
 - [Estágio e publicação](../../services/backend/crates/functionality/src/services/editor/media/)
 - [Entrega de mídia](../../services/backend/crates/functionality/src/services/library/delivery.rs)
 
@@ -373,6 +374,7 @@ Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies
 - [Menus da área editorial](../../services/frontend/tests/admin/navigation/editorial.test.ts)
 - [Teste de importação de volumes](../../services/frontend/tests/editor/transfer/import.test.ts)
 - [Recibo da importação](../../services/frontend/tests/admin/transfer/receipt.test.ts)
+- [Aulas criadas pela importação](../../tests/suites/platform/recovery/placement.test.ts)
 - [Teste de preservação de arquivos binários](../../services/backend/crates/functionality/src/services/editor/archive/package.rs)
 - [Jornadas da equipe no navegador](../../tests/suites/features/entry/team/)
 - [Gabarito na linha da alternativa](../../tests/suites/features/entry/editor/choices.spec.ts)

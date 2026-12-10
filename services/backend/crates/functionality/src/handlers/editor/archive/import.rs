@@ -41,15 +41,9 @@ pub(crate) async fn import(State(env): State<Env>, req: Request) -> Result<Respo
         .as_ref()
         .map_or("legacy", |v| v.revision.as_str());
     let audit = admin.audit(&db, "import", "archive", revision)?;
-    let (counts, created) = run.finish(audit).await?;
+    let mut receipt = run.finish(audit).await?;
 
-    Ok(reply(
-        200,
-        json!({
-            "ok": true,
-            "imported": counts,
-            "revision": revision,
-            "createdAreas": created
-        }),
-    ))
+    receipt["ok"] = json!(true);
+    receipt["revision"] = json!(revision);
+    Ok(reply(200, receipt))
 }

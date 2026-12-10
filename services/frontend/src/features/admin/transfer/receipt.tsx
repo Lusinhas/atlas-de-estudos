@@ -1,11 +1,6 @@
-import type { Volume } from "~/features/admin/package";
+import { notices, type Receipt } from "~/features/admin/package";
 import { labelled } from "~/ui/common";
 import { Icon } from "~/ui/elements";
-
-export interface Receipt {
-  imported: Record<string, number>;
-  createdAreas: string[];
-}
 
 const names: Record<string, string> = {
   institutions: "Instituições",
@@ -28,22 +23,8 @@ const names: Record<string, string> = {
   training_items: "Atividades de treino",
 };
 
-export const emptyReceipt: Receipt = { imported: {}, createdAreas: [] };
-
-export function merge(receipt: Receipt, volume: Volume): Receipt {
-  const imported = { ...receipt.imported };
-
-  for (const [key, count] of Object.entries(volume.imported ?? {})) {
-    imported[key] = (imported[key] ?? 0) + (Number(count) || 0);
-  }
-
-  const areas = new Set([...receipt.createdAreas, ...(volume.createdAreas ?? [])]);
-
-  return { imported, createdAreas: [...areas] };
-}
-
 export function Summary({ receipt }: { receipt: Receipt }) {
-  const counts = Object.entries(receipt.imported).filter(([, count]) => count > 0);
+  const counts = Object.entries(receipt.imported).filter(([, total]) => total > 0);
 
   return (
     <section className="editor-receipt arrive" aria-labelledby="editor-receipt">
@@ -53,40 +34,31 @@ export function Summary({ receipt }: { receipt: Receipt }) {
       </h3>
       {counts.length ? (
         <dl className="facts">
-          {counts.map(([key, count]) => (
+          {counts.map(([key, total]) => (
             <div key={key}>
               <dt>{labelled(names[key] ?? key)}</dt>
-              <dd>{count}</dd>
+              <dd>{total}</dd>
             </div>
           ))}
         </dl>
       ) : (
         <p>O pacote não trouxe registros novos.</p>
       )}
-      {receipt.createdAreas.length > 0 && <Areas slugs={receipt.createdAreas} />}
+      {notices(receipt).map(({ message, links }) => (
+        <div key={message} className="notice warning editor-created">
+          <Icon name="alert" size={16} />
+          <div>
+            <p>{message}</p>
+            <ul>
+              {links.map(([href, label]) => (
+                <li key={href}>
+                  <a href={href}>{label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      ))}
     </section>
-  );
-}
-
-function Areas({ slugs }: { slugs: string[] }) {
-  return (
-    <div className="notice warning editor-areas">
-      <Icon name="alert" size={16} />
-      <div>
-        <p>
-          A importação criou categorias com o identificador como nome provisório. Dê um
-          nome a cada uma.
-        </p>
-        <ul>
-          {slugs.map((slug) => (
-            <li key={slug}>
-              <a href={`/admin/categorias/${encodeURIComponent(slug)}`}>
-                Dar nome à categoria {slug}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
   );
 }

@@ -89,7 +89,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/admin/transfer/](../../services/frontend/tests/admin/transfer/)
 
-- [receipt.test.ts](../../services/frontend/tests/admin/transfer/receipt.test.ts) — Soma os volumes no recibo da importação, lista uma vez cada categoria provisória, nomeia as coleções em português, omite as contagens zeradas e leva à categoria criada.
+- [receipt.test.ts](../../services/frontend/tests/admin/transfer/receipt.test.ts) — Soma os volumes no recibo da importação, lista uma vez cada categoria, disciplina e etapa criada, nomeia as coleções em português, omite as contagens zeradas e leva às categorias, às disciplinas, às etapas e às aulas criadas.
 
 ### [tests/brand/](../../services/frontend/tests/brand/)
 

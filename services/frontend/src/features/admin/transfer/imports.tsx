@@ -1,11 +1,17 @@
 import { type FormEvent, useRef, useState } from "react";
-import { ImportBatch, sendVolume } from "~/features/admin/package";
+import {
+  emptyReceipt,
+  ImportBatch,
+  merge,
+  type Receipt,
+  sendVolume,
+} from "~/features/admin/package";
 import { useAction } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
 import { Icon, Toast, usePress } from "~/ui/elements";
 import { SettingsFooter } from "~/ui/settings";
 import { Progress } from "./progress";
-import { emptyReceipt, merge, type Receipt, Summary } from "./receipt";
+import { Summary } from "./receipt";
 import { DropZone } from "./zone";
 
 const order = "Os volumes são enviados um de cada vez, na ordem escolhida.";

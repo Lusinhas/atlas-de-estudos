@@ -1,10 +1,11 @@
-use serde_json::{Value, json};
-use std::collections::{BTreeMap, BTreeSet};
+use serde_json::Value;
+use std::collections::BTreeSet;
 
 use super::{Restoration, normalize};
 use crate::models::editor::archive::Table;
 use crate::queries::editor::archive::children::children;
 use crate::queries::editor::archive::restore::{AREAS, IMAGES, provision, upsert};
+use crate::queries::editor::lookup::pairs;
 use crate::services::editor::media::stage;
 use atlas_interface::models::{Failure, Result};
 
@@ -15,6 +16,7 @@ impl Restoration<'_> {
         self.adopt(t, source, &mut row).await?;
         self.ledger.observe(t, &row)?;
         self.census.observe(t, &row);
+        self.placement.observe(t, &row);
 
         if t.name == "assets" {
             let bytes =
@@ -64,11 +66,11 @@ impl Restoration<'_> {
     }
 
     pub(super) async fn settle(&mut self) -> Result<Vec<String>> {
-        let images = self.lookup(IMAGES, self.ledger.pending()).await?;
+        let images = pairs(self.db, IMAGES, self.ledger.pending()).await?;
 
         self.ledger.verify(&images)?;
 
-        let existing = self.lookup(AREAS, self.ledger.candidates()).await?;
+        let existing = pairs(self.db, AREAS, self.ledger.candidates()).await?;
         let known = existing.into_keys().collect::<BTreeSet<_>>();
         let created = self.ledger.provisional(&known);
 
@@ -78,20 +80,5 @@ impl Restoration<'_> {
         }
 
         Ok(created)
-    }
-
-    async fn lookup(&self, sql: &str, list: Value) -> Result<BTreeMap<String, Value>> {
-        if list.as_array().is_none_or(Vec::is_empty) {
-            return Ok(BTreeMap::new());
-        }
-
-        let rows = self.db.rows(sql, &[json!(list.to_string())]).await?;
-
-        Ok(rows
-            .into_iter()
-            .filter_map(|row| {
-                Some((row["key"].as_str()?.to_owned(), row["value"].clone()))
-            })
-            .collect())
     }
 }

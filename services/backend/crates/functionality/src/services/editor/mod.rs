@@ -5,4 +5,5 @@ pub(crate) mod fields;
 pub(crate) mod intake;
 pub(crate) mod integrity;
 pub mod media;
+pub(crate) mod placement;
 pub(crate) mod records;

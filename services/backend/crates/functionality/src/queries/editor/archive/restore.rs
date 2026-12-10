@@ -3,7 +3,6 @@ use worker::D1PreparedStatement;
 
 use crate::models::editor::archive::Table;
 use atlas_infrastructure::queries::Db;
-use atlas_infrastructure::services::crypto::hash;
 use atlas_interface::models::Result;
 
 pub type Command = (String, Vec<Value>);
@@ -15,16 +14,11 @@ pub const AREAS: &str = "SELECT slug AS key,slug AS value FROM areas
     WHERE slug IN (SELECT value FROM json_each(?))";
 
 const PROVISIONAL: &str = "INSERT INTO areas (id, slug, name, position, created_at)
-    SELECT ?1, ?2, ?2, (SELECT coalesce(max(position), 0) + 1 FROM areas), ?3
-    WHERE NOT EXISTS (SELECT 1 FROM areas WHERE slug = ?2)";
+    SELECT ?1, ?1, ?1, (SELECT coalesce(max(position), 0) + 1 FROM areas), ?2
+    WHERE NOT EXISTS (SELECT 1 FROM areas WHERE slug = ?1)";
 
 pub fn provision(slug: &str, date: &str) -> Command {
-    let id = hash(format!("areas:{slug}").as_bytes());
-
-    (
-        PROVISIONAL.to_owned(),
-        vec![json!(id), json!(slug), json!(date)],
-    )
+    (PROVISIONAL.to_owned(), vec![json!(slug), json!(date)])
 }
 
 pub fn upsert(

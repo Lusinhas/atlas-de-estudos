@@ -1,10 +1,6 @@
 import { request } from "~/features/editor/session";
 import { convert, unpack } from "./archive";
-
-export interface Volume {
-  imported?: Record<string, number>;
-  createdAreas?: string[];
-}
+import type { Volume } from "./receipt";
 
 export class ImportBatch {
   private volumes: File[] = [];

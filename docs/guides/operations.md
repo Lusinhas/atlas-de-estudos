@@ -180,6 +180,13 @@ O ensaio falha se faltar qualquer parte do acervo ou se o conteúdo de um arquiv
 
 Pacotes exportados antes das categorias de disciplina continuam aceitos. Se uma disciplina ou um assunto do pacote citar uma área sem categoria, a importação cria a categoria com o identificador como nome provisório e lista esses identificadores em `createdAreas`, no recibo. Depois, revise o nome, a posição e o ícone dessas categorias na área editorial.
 
+Um pacote também pode trazer aulas que este site não tem e que chegam sem etapa, como as de um volume de aulas exportado sem as etapas. A importação cria essas aulas como rascunho na etapa **Aulas importadas** da disciplina que cita a aula na ordem de estudo, ou na disciplina compartilhada **Aulas importadas**. Ela cria as disciplinas e etapas que faltarem, na categoria provisória `importadas`, e uma etapa provisória para cada etapa citada que não está no site. Para recuperar um pacote assim:
+
+1. Importe todos os volumes de uma vez, na ordem do plano de exportação. Os volumes que já entraram podem ser enviados de novo sem duplicar registros nem trocar as etapas das aulas criadas.
+2. No recibo, siga os links para revisar as disciplinas, as etapas e as aulas criadas.
+3. Dê nome à categoria `importadas` ou mova as disciplinas para as categorias certas.
+4. Mova as aulas para as etapas definitivas e publique cada rascunho.
+
 ## Quero manter arquivos extras do site entre publicações
 
 O Wrangler publica o conteúdo de `services/frontend/dist/`. A compilação gera ali as artes, as fontes, o JavaScript, o CSS e o leitor sem internet. Ela não traz arquivos extras de uma antiga pasta `public/`.

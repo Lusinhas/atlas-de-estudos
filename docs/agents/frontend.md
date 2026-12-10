@@ -180,8 +180,10 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/admin/package/](../../services/frontend/src/features/admin/package/)**
 
-- [index.ts](../../services/frontend/src/features/admin/package/index.ts) — Expõe a leitura e a conversão do pacote e o envio dos volumes da importação.
+- [index.ts](../../services/frontend/src/features/admin/package/index.ts) — Expõe a leitura e a conversão do pacote, o envio dos volumes da importação, o recibo somado e os seus avisos.
 - [archive.ts](../../services/frontend/src/features/admin/package/archive.ts) — Lê arquivos ZIP com limite de tamanho e prepara volumes de importação em formato tar comprimido.
+- [notices.ts](../../services/frontend/src/features/admin/package/notices.ts) — Monta os avisos do recibo com seus links: as categorias provisórias para receber um nome, as disciplinas provisórias, as etapas criadas e as aulas que entraram como rascunho.
+- [receipt.ts](../../services/frontend/src/features/admin/package/receipt.ts) — Define o recibo da importação e soma os recibos dos volumes, sem repetir as categorias, as disciplinas e as etapas criadas.
 - [upload.ts](../../services/frontend/src/features/admin/package/upload.ts) — Prepara os volumes do lote, com o limite de 24 MiB e a conversão dos ZIPs, envia cada volume, põe o nome do volume na frente da recusa e retoma o envio no primeiro volume ainda pendente.
 
 **[features/admin/transfer/](../../services/frontend/src/features/admin/transfer/)**
@@ -189,7 +191,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [imports.tsx](../../services/frontend/src/features/admin/transfer/imports.tsx) — Apresenta **Importar pacote** numa caixa com a área de soltar de `drop` e **Importar acervo** no rodapé, envia os volumes do lote em ordem, retoma o envio em **Continuar importação** e mostra o progresso e, ao concluir, o recibo.
 - [index.ts](../../services/frontend/src/features/admin/transfer/index.ts) — Expõe a importação usada pela página **Importar e exportar**.
 - [progress.tsx](../../services/frontend/src/features/admin/transfer/progress.tsx) — Anuncia o andamento de um lote com texto e barra de progresso compartilhada.
-- [receipt.tsx](../../services/frontend/src/features/admin/transfer/receipt.tsx) — Soma os registros importados de cada volume e apresenta o recibo com as coleções em português e as categorias provisórias criadas, cada uma com o link para receber um nome.
+- [receipt.tsx](../../services/frontend/src/features/admin/transfer/receipt.tsx) — Apresenta o recibo com as contagens das coleções em português e os avisos das categorias, disciplinas e etapas criadas e das aulas em rascunho, cada um com os seus links.
 - [zone.tsx](../../services/frontend/src/features/admin/transfer/zone.tsx) — Desenha a área tracejada que recebe o pacote por arrastar e soltar ou por **Escolher arquivo**, com o ícone num ladrilho neutro e os formatos aceitos; enquanto um arquivo passa por cima, diz **Solte para enviar**, e, depois da escolha, mostra o ícone de documento, o nome, o tamanho e **Trocar arquivo**.
 
 **[features/editor/](../../services/frontend/src/features/editor/)**
