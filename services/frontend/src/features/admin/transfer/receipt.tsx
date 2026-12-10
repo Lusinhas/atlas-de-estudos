@@ -1,6 +1,17 @@
+import type { ReactNode } from "react";
 import { notices, type Receipt } from "~/features/admin/package";
 import { labelled } from "~/ui/common";
-import { Icon } from "~/ui/elements";
+import { Fold, Icon } from "~/ui/elements";
+import { Progress } from "./progress";
+
+interface ReportProps {
+  began: boolean;
+  done: boolean;
+  completed: number;
+  total: number;
+  receipt: Receipt;
+  children: ReactNode;
+}
 
 const names: Record<string, string> = {
   institutions: "Instituições",
@@ -22,6 +33,27 @@ const names: Record<string, string> = {
   training_stages: "Etapas de treino",
   training_items: "Atividades de treino",
 };
+
+export function Report({ children, receipt, ...batch }: ReportProps) {
+  const { began, done, completed, total } = batch;
+
+  return (
+    <div className="editor-import-body">
+      {children}
+      <Fold open={began}>
+        <Progress
+          value={completed}
+          total={total}
+          label="Volumes importados"
+          summary={`${completed} de ${total} volumes importados.`}
+        />
+      </Fold>
+      <Fold open={done}>
+        <Summary receipt={receipt} />
+      </Fold>
+    </div>
+  );
+}
 
 export function Summary({ receipt }: { receipt: Receipt }) {
   const counts = Object.entries(receipt.imported).filter(([, total]) => total > 0);

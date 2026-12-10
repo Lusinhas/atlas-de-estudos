@@ -8,10 +8,9 @@ import {
 } from "~/features/admin/package";
 import { useAction } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
-import { Fold, Icon, Toast, usePress } from "~/ui/elements";
+import { Icon, Toast, usePress } from "~/ui/elements";
 import { SettingsFooter } from "~/ui/settings";
-import { Progress } from "./progress";
-import { Summary } from "./receipt";
+import { Report } from "./receipt";
 import { DropZone } from "./zone";
 
 const order = "Os volumes são enviados um de cada vez, na ordem escolhida.";
@@ -69,20 +68,15 @@ export function Imports({ token }: { token: string }) {
       description="Selecione um pacote, um ZIP de volumes ou as partes numeradas, na ordem do plano de exportação."
     >
       <form className="setting-form editor-import" method="post" onSubmit={submit}>
-        <div className="editor-import-body">
+        <Report
+          began={began}
+          done={done}
+          completed={completed}
+          total={total}
+          receipt={receipt}
+        >
           <DropZone files={files} pending={action.pending} choose={choose} />
-          <Fold open={began}>
-            <Progress
-              value={completed}
-              total={total}
-              label="Volumes importados"
-              summary={`${completed} de ${total} volumes importados.`}
-            />
-          </Fold>
-          <Fold open={done}>
-            <Summary receipt={receipt} />
-          </Fold>
-        </div>
+        </Report>
         <SettingsFooter note={order}>
           <button
             ref={control}
