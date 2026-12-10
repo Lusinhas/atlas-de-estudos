@@ -12,6 +12,7 @@ async function device(context: BrowserContext, site: Site, token: string) {
   await expect(page.locator("[data-sync-status]")).toHaveText(
     "Sincronizado em tempo real.",
   );
+  await expect(page.locator("[data-sync-status]")).toBeHidden();
 
   return page;
 }

@@ -20,7 +20,7 @@ export function watchSync() {
     for (const target of document.querySelectorAll<HTMLElement>("[data-sync-status]")) {
       target.textContent = note.label;
       target.dataset.tone = note.tone ?? "";
-      target.hidden = !note.label;
+      target.hidden = !note.label || note.tone !== "attention";
     }
   });
 }

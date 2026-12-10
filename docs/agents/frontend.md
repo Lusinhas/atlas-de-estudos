@@ -1618,7 +1618,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[ui/header/account/](../../services/frontend/src/ui/header/account/)**
 
 - [index.ts](../../services/frontend/src/ui/header/account/index.ts) — Expõe a linha da conta do pé do menu lateral e o tipo de quem está vendo a página.
-- [row.tsx](../../services/frontend/src/ui/header/account/row.tsx) — Escolhe a linha do pé: a da sessão editorial própria, com o usuário, **Conta editorial**, **Aparência**, **Pausar animações** e **Sair da área editorial**; a de quem entrou, com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização e **Sair**; ou a de quem visita.
+- [row.tsx](../../services/frontend/src/ui/header/account/row.tsx) — Escolhe a linha do pé: a da sessão editorial própria, com o usuário, **Conta editorial**, **Aparência**, **Pausar animações** e **Sair da área editorial**; a de quem entrou, com **Minha conta**, **Área editorial** para a equipe, **Aparência**, **Pausar animações**, o estado da sincronização quando pede atenção e **Sair**; ou a de quem visita.
 - [user.tsx](../../services/frontend/src/ui/header/account/user.tsx) — Desenha a linha de quem entrou, como no Replit: avatar com a inicial, nome com reticências e a engrenagem que leva às configurações; a linha abre para cima o menu da conta, com o cabeçalho do nome e do papel, os links, o tema, **Pausar animações** e os grupos de cada sessão. No trilho, resta o avatar.
 - [visitor.tsx](../../services/frontend/src/ui/header/account/visitor.tsx) — Oferece, para quem visita uma instalação aberta, uma linha discreta com o avatar genérico e **Entrar**, nas proporções da linha da conta, e o link **Criar conta** com o cadastro aberto.
 - [avatar.tsx](../../services/frontend/src/ui/header/account/avatar.tsx) — Desenha o avatar da conta com a inicial do nome ou, sem nome, o ícone genérico.
@@ -1640,7 +1640,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 **[ui/header/status/](../../services/frontend/src/ui/header/status/)**
 
 - [index.ts](../../services/frontend/src/ui/header/status/index.ts) — Expõe a observação da conexão do aparelho e o aviso do estado da sincronização.
-- [sync.ts](../../services/frontend/src/ui/header/status/sync.ts) — Define o evento `atlas-sync`, que o caderno dispara com o tom e o texto do estado da sincronização por `announceSync`, e mostra esse texto na nota do menu da conta.
+- [sync.ts](../../services/frontend/src/ui/header/status/sync.ts) — Define o evento `atlas-sync`, que o caderno dispara com o tom e o texto do estado da sincronização por `announceSync`, e mostra esse texto na nota do menu da conta só quando o estado pede atenção.
 - [watch.ts](../../services/frontend/src/ui/header/status/watch.ts) — Marca a raiz do documento com `data-offline` quando o navegador perde a conexão e remove a marca ao reconectar.
 
 **[ui/header/side/](../../services/frontend/src/ui/header/side/)**

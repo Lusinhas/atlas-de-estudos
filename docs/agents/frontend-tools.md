@@ -427,7 +427,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/sync/status/](../../services/frontend/tests/sync/status/)
 
-- [status.test.ts](../../services/frontend/tests/sync/status/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto e a troca demorada, que só vira Sincronizando… depois de 800 ms.
+- [status.test.ts](../../services/frontend/tests/sync/status/status.test.ts) — Confere o texto e a atenção de cada estado, a nota do menu da conta com o mesmo texto, visível só nos estados que pedem atenção, e a troca demorada, que só vira Sincronizando… depois de 800 ms.
 
 #### [tests/sync/worker/](../../services/frontend/tests/sync/worker/)
 

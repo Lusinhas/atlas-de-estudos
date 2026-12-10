@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, expect, jest, test } from "bun:test";
 import { describe, readStatus, setStatus } from "~/features/sync/status";
-import { type SyncNote, syncEvent } from "~/ui/header";
+import { type SyncNote, syncEvent, watchSync } from "~/ui/header";
 
 const notes: SyncNote[] = [];
 
@@ -20,6 +20,7 @@ afterEach(() => {
     notice: undefined,
   });
   Reflect.deleteProperty(globalThis, "window");
+  Reflect.deleteProperty(globalThis, "document");
   notes.length = 0;
   jest.useRealTimers();
 });
@@ -77,6 +78,23 @@ test("o menu da conta recebe o mesmo texto do estado de cada mudança", () => {
     { tone: "calm", label: "Sincronizado em tempo real." },
   ]);
   expect(notes.at(-1)?.label).toBe(describe(readStatus()).label);
+});
+
+test("a nota do menu da conta só aparece nos estados que pedem atenção", () => {
+  const note = { textContent: "", dataset: {} as DOMStringMap, hidden: true };
+  Object.assign(globalThis, { document: { querySelectorAll: () => [note] } });
+  watchSync();
+
+  setStatus({ phase: "offline" });
+
+  expect(note).toMatchObject({
+    hidden: false,
+    textContent: "Sem conexão. As mudanças serão enviadas depois.",
+  });
+
+  setStatus({ phase: "synced", live: true });
+
+  expect(note.hidden).toBe(true);
 });
 
 test("a troca demorada vira Sincronizando… só depois da espera", () => {

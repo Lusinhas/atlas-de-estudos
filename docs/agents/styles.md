@@ -676,7 +676,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/account/index.ts) — Carrega a linha da conta e seu menu.
 - [row.css](../../services/frontend/src/styles/ui/account/row.css) — Desenha a linha da conta no pé do menu lateral com avatar redondo, nome com reticências e engrenagem, a entrada discreta de quem visita, com **Criar conta** à direita, e o trilho só com o avatar e sua dica.
-- [menu.css](../../services/frontend/src/styles/ui/account/menu.css) — Ancora o menu da conta acima da linha, desenrolando de baixo para cima, com o cabeçalho de nome e papel numa faixa rebaixada e os grupos de conta, preferências, equipe e sessão separados por fios de ponta a ponta, além da nota discreta do estado da sincronização. Todas as linhas têm 36 px, a altura do controle de tema (a do controle com toque ou até 720 px), e cada grupo tem 4 px nas pontas. A nota de sincronização esmaece ao aparecer e ao sumir.
+- [menu.css](../../services/frontend/src/styles/ui/account/menu.css) — Ancora o menu da conta acima da linha, desenrolando de baixo para cima, com o cabeçalho de nome e papel numa faixa rebaixada e os grupos de conta, preferências, equipe e sessão separados por fios de ponta a ponta, além da nota discreta que avisa os problemas da sincronização. Todas as linhas têm 36 px, a altura do controle de tema (a do controle com toque ou até 720 px), e cada grupo tem 4 px nas pontas. A nota de sincronização esmaece ao aparecer e ao sumir.
 
 ### [ui/settings/](../../services/frontend/src/styles/ui/settings/)
 
