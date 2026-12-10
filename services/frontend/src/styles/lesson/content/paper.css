@@ -58,7 +58,7 @@
   text-decoration-color: currentColor;
 }
 
-.st-reader .formula-suffix {
+.st-reader .formula-glue {
   display: inline-block;
   max-width: 100%;
   white-space: nowrap;

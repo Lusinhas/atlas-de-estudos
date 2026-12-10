@@ -772,7 +772,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [figures.tsx](../../services/frontend/src/features/offline/reader/figures.tsx) — Exibe figuras e galerias de materiais salvos, recuperando os arquivos disponíveis no aparelho.
 - [index.ts](../../services/frontend/src/features/offline/reader/index.ts) — Expõe o componente `Reader` que pode abrir independentemente da navegação principal.
 - [packet.ts](../../services/frontend/src/features/offline/reader/packet.ts) — Resolve a sessão do leitor, carrega o pacote pelo identificador e prepara endereços locais para as imagens.
-- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, com a marca configurada sem link e **Aulas baixadas** só quando uma aula está aberta, o cabeçalho da aula com a disciplina e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade. Sem aula no endereço, abre com o cabeçalho de página **Aulas baixadas**, alinhado à marca da barra, e a caixa **Neste aparelho** com as aulas baixadas e **Gerenciar downloads quando estiver online** no rodapé, ou com o estado vazio padrão **Nenhuma aula baixada neste aparelho** e o caminho para baixar.
+- [page.tsx](../../services/frontend/src/features/offline/reader/page.tsx) — Seleciona o pacote da URL e apresenta a barra do leitor, com a marca configurada sem link e **Aulas baixadas** só quando uma aula está aberta, o cabeçalho da aula com a disciplina, o subtítulo com as fórmulas renderizadas e o tempo de leitura, os capítulos, as questões ou o estado de indisponibilidade. Sem aula no endereço, abre com o cabeçalho de página **Aulas baixadas**, alinhado à marca da barra, e a caixa **Neste aparelho** com as aulas baixadas e **Gerenciar downloads quando estiver online** no rodapé, ou com o estado vazio padrão **Nenhuma aula baixada neste aparelho** e o caminho para baixar.
 
 **[features/offline/storage/](../../services/frontend/src/features/offline/storage/)**
 
@@ -916,7 +916,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/reader/layout/](../../services/frontend/src/features/reader/layout/)**
 
-- [header.tsx](../../services/frontend/src/features/reader/layout/header.tsx) — Monta o cabeçalho da página da aula com o `PageHeader` comum, com a linha que fecha o cabeçalho, o título, o subtítulo e as etiquetas rotuladas **Etapa**, **Unidade** quando acrescenta informação, **Leitura**, **Questões: 3** quando há verificação, informada pelo HTML servido, e a posição no curso, como **Aula: 1 de 3**.
+- [header.tsx](../../services/frontend/src/features/reader/layout/header.tsx) — Monta o cabeçalho da página da aula com o `PageHeader` comum, com a linha que fecha o cabeçalho, o título, o subtítulo com as fórmulas renderizadas e as etiquetas rotuladas **Etapa**, **Unidade** quando acrescenta informação, **Leitura**, **Questões: 3** quando há verificação, informada pelo HTML servido, e a posição no curso, como **Aula: 1 de 3**.
 - [index.ts](../../services/frontend/src/features/reader/layout/index.ts) — Expõe o cabeçalho do leitor, as ferramentas de leitura e a preferência de tamanho do texto.
 - [sizes.tsx](../../services/frontend/src/features/reader/layout/sizes.tsx) — Oferece o botão **Tamanho do texto** com dica e o menu com as opções compacto, padrão e amplo, com a marca da escolhida no início da linha e a amostra do tamanho no fim, troca o tamanho dentro de uma transição cruzada da coluna de leitura e guarda a escolha no aparelho.
 - [tip.tsx](../../services/frontend/src/features/reader/layout/tip.tsx) — Desenha a dica dos botões de ícone, que aparece ao passar o ponteiro ou ao receber o foco.
@@ -967,7 +967,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [index.ts](../../services/frontend/src/features/reader/sequence/index.ts) — Expõe o painel da sequência de estudo usado na coluna lateral do leitor.
 - [panel.tsx](../../services/frontend/src/features/reader/sequence/panel.tsx) — Monta a caixa **Na sequência** com o curso ou a posição no cabeçalho, a abertura ou a introdução da unidade, a aula anterior, a próxima aula com descrição opcional e a linha neutra **Todas as aulas do curso**.
-- [steps.tsx](../../services/frontend/src/features/reader/sequence/steps.tsx) — Renderiza a linha da sequência com a mesma coluna de ícone, o rótulo, o título, a descrição de uma linha e a mesma seta em todas as linhas.
+- [steps.tsx](../../services/frontend/src/features/reader/sequence/steps.tsx) — Renderiza a linha da sequência com a mesma coluna de ícone, o rótulo, o título, a descrição de uma linha, com as fórmulas renderizadas, e a mesma seta em todas as linhas.
 - [unit.tsx](../../services/frontend/src/features/reader/sequence/unit.tsx) — Mostra a introdução expansível da unidade na mesma grade de ícone das linhas, com o texto de abertura e os links das aulas, e resolve os endereços das aulas da unidade.
 
 **[features/reader/stage/](../../services/frontend/src/features/reader/stage/)**
@@ -1253,7 +1253,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
 - [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Expande a grade compacta do curso e compõe a página com o caminho, o cabeçalho de página `PageHeader` (título, etiquetas de área quando difere do título, etapas, aulas e leitura, esta vinda de `readingMinutes` e omitida quando vale zero, e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral. Enquanto as aulas concluídas não chegam, a ação principal é o marcador neutro `PendingAction`.
 - [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o estado vazio do curso sem aulas publicadas, repassando as aulas concluídas.
-- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título e, abaixo dele, a linha de metadados com aulas, minutos e, para quem entrou, as concluídas; as linhas de aula têm numeração 1.1, minutos e a marca **Concluída**, e a etapa termina com a linha neutra **Praticar esta etapa**; ao recolher uma etapa cujo resumo está preso no topo, a página rola até o resumo para não perder o lugar.
+- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título e, abaixo dele, a linha de metadados com aulas, minutos e, para quem entrou, as concluídas; as linhas de aula têm numeração 1.1, o subtítulo com as fórmulas renderizadas, minutos e a marca **Concluída**, e a etapa termina com a linha neutra **Praticar esta etapa**; ao recolher uma etapa cujo resumo está preso no topo, a página rola até o resumo para não perder o lugar.
 - [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com **Sobre o curso** (ícone da disciplina, descrição e a linha **Outros cursos** da área) e **Seu progresso** (porcentagem, barra, aulas e a primeira ou a próxima aula numa linha de link com seta, “Carregando o progresso…” enquanto o caderno da conta não chega ou o convite **Entrar** para o visitante).
 
 **[features/study/layout/](../../services/frontend/src/features/study/layout/)**
@@ -1283,7 +1283,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [heading.ts](../../services/frontend/src/features/study/results/heading.ts) — Escolhe o título da caixa de resultados: **Resultados para “termo”**, o formato com o curso ou a área escolhidos ou **Aulas**.
 - [index.ts](../../services/frontend/src/features/study/results/index.ts) — Expõe a lista de resultados da biblioteca e a linha de aula.
-- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada como linha numerada com subtítulo, o curso em etiqueta com ícone quando a lista mistura cursos, o tempo com relógio e a seta.
+- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada como linha numerada com o subtítulo e suas fórmulas, o curso em etiqueta com ícone, embrulhada como item da linha de metadados, quando a lista mistura cursos, o tempo com relógio e a seta.
 - [pages.tsx](../../services/frontend/src/features/study/results/pages.tsx) — Monta a faixa de paginação com todas as páginas até sete ou com a primeira, a última e as vizinhas, preservando os filtros.
 - [results.tsx](../../services/frontend/src/features/study/results/results.tsx) — Apresenta numa caixa atualizada no lugar o título da seleção, a quantidade e a posição da página, as aulas encontradas com a paginação na última linha ou o estado vazio **Nenhuma aula encontrada**, sem repetir **Limpar filtros**, que fica na barra.
 
@@ -1447,7 +1447,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[ui/results/](../../services/frontend/src/ui/results/)**
 
-- [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo, cancela pedidos substituídos e aplica na mesma troca os resultados e a atualização pedida pela barra de filtros, que também entra na View Transition.
+- [index.ts](../../services/frontend/src/ui/results/index.ts) — Busca a próxima página do catálogo, cancela pedidos substituídos e aplica na mesma troca os resultados e a atualização pedida pela barra de filtros, que também entra na View Transition; quando a página recebida pede a folha do KaTeX, começa a carregá-la antes de mostrar os resultados.
 - [rows.ts](../../services/frontend/src/ui/results/rows.ts) — Troca os resultados dentro de uma View Transition `atlas-swap` quando há suporte e movimento; sem isso, anima a saída dos itens removidos, posiciona a lista e anima os novos.
 - [place.ts](../../services/frontend/src/ui/results/place.ts) — Posiciona a nova lista mantendo os itens comuns e o estado aberto dos detalhes, e substitui o cabeçalho, o estado vazio e a paginação ao redor, dentro do elemento que contém a lista, mesmo quando a região de resultados a envolve em outra caixa.
 - [motion.ts](../../services/frontend/src/ui/results/motion.ts) — Anima os itens que entram e saem com as durações e curvas dos tokens de movimento e fica imediato com movimento reduzido ou com as animações pausadas.
@@ -1892,7 +1892,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [deferred.ts](../../services/frontend/src/ui/text/deferred.ts) — Carrega os renderizadores de Markdown e notação matemática sob demanda no cliente.
 - [excerpt.ts](../../services/frontend/src/ui/text/excerpt.ts) — Recorta o texto para criar uma prévia, respeitando os limites de tamanho e de sentença.
-- [formats.tsx](../../services/frontend/src/ui/text/formats.tsx) — Configura a leitura de notação matemática em Markdown e sua renderização com KaTeX.
+- [formats.tsx](../../services/frontend/src/ui/text/formats.tsx) — Configura a leitura de notação matemática em Markdown e sua renderização com KaTeX e, na leitura, prende à fórmula em linha o parêntese, as aspas e a pontuação vizinhos, para a linha não quebrar entre eles.
 - [index.ts](../../services/frontend/src/ui/text/index.ts) — Expõe `excerpt` para gerar resumos dos materiais sem carregar os renderizadores ricos.
 - [markdown.tsx](../../services/frontend/src/ui/text/markdown.tsx) — Configura o Markdown com extensões de tabelas e marcações editoriais e adapta a saída ao contexto compacto.
 

@@ -5,6 +5,7 @@ import { size } from "~/features/offline/library/state";
 import { Exercise } from "~/features/offline/questions";
 import { resolveReader } from "~/features/sync/owner";
 import { Brand } from "~/ui/brand";
+import { Prose } from "~/ui/content/prose";
 import { Icon, PageHeader } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
 import { Chapters } from "./chapters";
@@ -43,7 +44,9 @@ function Lesson({ id }: { id: string }) {
         area="notebook"
         eyebrow={lesson.course?.title}
         title={lesson.title}
-        description={lesson.subtitle}
+        description={
+          lesson.subtitle && <Prose compact="label" text={lesson.subtitle} />
+        }
         meta={minutes ? [`${minutes} min de leitura`] : []}
       />
       <article className="nb-lesson">

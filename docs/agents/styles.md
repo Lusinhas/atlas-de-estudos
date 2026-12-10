@@ -410,7 +410,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/lesson/content/index.ts) — Carrega a tipografia de leitura, os títulos das seções, os lembretes e as tabelas comparativas.
 - [comparison.css](../../services/frontend/src/styles/lesson/content/comparison.css) — Estiliza as tabelas comparativas que ocupam toda a coluna de leitura, com legenda, cabeçalhos sobre um fio e células.
 - [material.css](../../services/frontend/src/styles/lesson/content/material.css) — Estiliza lembretes e retomadas da aula como caixas rebaixadas de borda fina, com título e ícone monocromático e sem faixa colorida.
-- [paper.css](../../services/frontend/src/styles/lesson/content/paper.css) — Define os três tamanhos de texto, libera a medida de leitura para o texto ocupar toda a caixa, o ritmo entre parágrafos, os links do conteúdo e as fórmulas.
+- [paper.css](../../services/frontend/src/styles/lesson/content/paper.css) — Define os três tamanhos de texto, libera a medida de leitura para o texto ocupar toda a caixa, o ritmo entre parágrafos, os links do conteúdo e as fórmulas, com o grupo que prende parênteses, aspas e pontuação à fórmula numa linha só.
 - [prose.css](../../services/frontend/src/styles/lesson/content/prose.css) — Ritma as seções dentro da caixa de leitura numa grade com espaço acima de cada subtítulo, amplia o título numerado da seção, formata os subtítulos, o parágrafo de abertura e o prefácio e põe as notas de margem numa caixa rebaixada ao lado do texto quando a coluna comporta e abaixo dele nas demais.
 
 ### [lesson/materials/](../../services/frontend/src/styles/lesson/materials/)

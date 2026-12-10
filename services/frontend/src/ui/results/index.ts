@@ -1,3 +1,4 @@
+import { loadMath } from "~/ui/math";
 import { showResults } from "./rows";
 
 export class Results {
@@ -33,6 +34,11 @@ export class Results {
       }
 
       signal.throwIfAborted();
+
+      if (html.querySelector("link[data-math]")) {
+        loadMath();
+      }
+
       await showResults(this.container, next, signal, {
         companions: this.companions,
         apply: () => apply?.(html),

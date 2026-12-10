@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Prose } from "~/ui/content/prose";
 import { Icon } from "~/ui/elements";
 
 export interface StepProps {
@@ -31,7 +32,11 @@ export function Content({
       <span className="st-text">
         {label && <small>{label}</small>}
         <strong>{title}</strong>
-        {detail && <span className="st-step-detail">{detail}</span>}
+        {detail && (
+          <span className="st-step-detail">
+            <Prose compact="label" text={detail} />
+          </span>
+        )}
       </span>
       <span className="st-cue" aria-hidden="true">
         {end}

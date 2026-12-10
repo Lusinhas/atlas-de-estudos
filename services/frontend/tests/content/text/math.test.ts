@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Head } from "~/application/document";
+import { GroupInlineMath, Prose } from "~/ui/content/prose";
 import { containsMath, hasMath } from "~/ui/math";
 
 function head(data: unknown, status = 200) {
@@ -32,4 +33,36 @@ test("the head asks for the math sheet only when the page has math", () => {
     '<link rel="stylesheet" href="/math/katex.min.css" data-math=""/>',
   );
   expect(head({ statement: "$x$" }, 404)).not.toContain("katex");
+});
+
+test("a subtitle renders its formulas inline and keeps plain text as text", () => {
+  const formula = renderToStaticMarkup(
+    createElement(Prose, {
+      compact: "label",
+      text: "Fica a \\(0\\,{}^{\\circ}\\mathrm C\\)?",
+    }),
+  );
+  const plain = renderToStaticMarkup(
+    createElement(Prose, { compact: "label", text: "Custa R$ 5 por unidade?" }),
+  );
+
+  expect(formula).toContain('class="katex"');
+  expect(formula).not.toContain("\\(");
+  expect(formula).not.toContain("<p>");
+  expect(plain).toBe("Custa R$ 5 por unidade?");
+});
+
+test("the reader keeps brackets and punctuation on the line of their formula", () => {
+  const text = "Vinte centímetros (\\(\\mathrm{cm}\\)) cabem; e \\(x\\), não.";
+  const markup = renderToStaticMarkup(
+    createElement(GroupInlineMath, { value: true }, createElement(Prose, { text })),
+  );
+
+  expect(markup).toContain(
+    'centímetros <span class="formula-glue">(<span class="inline',
+  );
+  expect(markup).toMatch(
+    /<\/span><\/span>\)<\/span> cabem; e <span class="formula-glue">/,
+  );
+  expect(markup).toMatch(/<\/span><\/span>,<\/span> não\./);
 });

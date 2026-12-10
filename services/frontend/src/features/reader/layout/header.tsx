@@ -1,4 +1,5 @@
 import type { Reading } from "~/features/lesson/publication";
+import { Prose } from "~/ui/content/prose";
 import { PageHeader } from "~/ui/page";
 
 interface Props {
@@ -7,10 +8,12 @@ interface Props {
 }
 
 export function ReaderHeader({ data, questions }: Props) {
+  const { subtitle } = data.lesson;
+
   return (
     <PageHeader
       title={data.lesson.title}
-      description={data.lesson.subtitle || undefined}
+      description={subtitle ? <Prose compact="label" text={subtitle} /> : undefined}
       meta={facts(data, data.assessment ?? questions)}
     />
   );

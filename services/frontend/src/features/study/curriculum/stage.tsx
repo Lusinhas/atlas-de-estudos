@@ -3,6 +3,7 @@ import type { Lesson } from "~/features/lesson/publication";
 import { lessonLabel } from "~/features/study/course";
 import { Line, Minutes } from "~/features/study/layout";
 import { lessonLink } from "~/features/study/routing";
+import { Prose } from "~/ui/content/prose";
 import { Icon, usePress } from "~/ui/elements";
 
 interface OverviewProps {
@@ -91,7 +92,9 @@ function Entries(props: Props) {
                 href={lessonLink(lesson, course)}
                 marker={number ? `${number}.${index + 1}` : String(index + 1)}
                 title={lesson.title}
-                detail={lesson.subtitle}
+                detail={
+                  lesson.subtitle && <Prose compact="label" text={lesson.subtitle} />
+                }
                 meta={
                   lesson.readingMinutes > 0 && <Minutes value={lesson.readingMinutes} />
                 }

@@ -129,7 +129,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/content/text/](../../services/frontend/tests/content/text/)
 
 - [content.test.ts](../../services/frontend/tests/content/text/content.test.ts) — Verifica tabelas, fórmulas, valores monetários e escape de marcação, além da hierarquia dos títulos e dos parágrafos, listas e links do texto simples.
-- [math.test.ts](../../services/frontend/tests/content/text/math.test.ts) — Confere que preços em reais não contam como fórmula, a busca de fórmulas nos dados aninhados e que o cabeçalho só pede a folha do KaTeX quando a página tem fórmulas.
+- [math.test.ts](../../services/frontend/tests/content/text/math.test.ts) — Confere que preços em reais não contam como fórmula, a busca de fórmulas nos dados aninhados, que o cabeçalho só pede a folha do KaTeX quando a página tem fórmulas, que um subtítulo mostra as fórmulas em linha e mantém o texto simples como texto, e que a leitura prende parênteses e pontuação à fórmula vizinha.
 - [media.test.ts](../../services/frontend/tests/content/text/media.test.ts) — Verifica as dimensões das figuras renderizadas, a leitura de mídia do acervo e a preservação das imagens editoriais HTTPS.
 
 ### [tests/disciplines/](../../services/frontend/tests/disciplines/)
