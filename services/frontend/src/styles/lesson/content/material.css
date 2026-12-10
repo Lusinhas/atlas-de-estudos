@@ -1,7 +1,7 @@
 .st-reader .rich .st-material-note,
 .st-reader .rich .st-material-recap {
   overflow: hidden;
-  padding: 0;
+  padding: var(--space-3) var(--space-4);
   border: 1px solid var(--line);
   border-radius: var(--radius-m);
   background: var(--sunken);
@@ -13,7 +13,6 @@
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  padding: var(--space-3) var(--space-4) 0;
   color: var(--text);
   font: var(--weight-strong) 0.94em / 1.4 var(--font-text);
 }
@@ -22,10 +21,19 @@
   color: var(--text-faint);
 }
 
-.st-reader .rich .st-material-note > :not(:first-child),
-.st-reader .rich .st-material-recap > :not(:first-child) {
+.st-reader .rich .st-material-note > *,
+.st-reader .rich .st-material-recap > * {
   margin: 0;
-  padding: var(--space-2) var(--space-4) var(--space-3);
+}
+
+.st-reader .rich .st-material-note > * + *,
+.st-reader .rich .st-material-recap > * + * {
+  margin-top: 0.75em;
+}
+
+.st-reader .rich .st-material-note > :first-child + *,
+.st-reader .rich .st-material-recap > :first-child + * {
+  margin-top: var(--space-2);
 }
 
 .st-material-recap > header {
