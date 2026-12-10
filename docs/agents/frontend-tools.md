@@ -159,6 +159,10 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 ### [tests/editor/](../../services/frontend/tests/editor/)
 
+#### [tests/editor/purge/](../../services/frontend/tests/editor/purge/)
+
+- [copy.test.ts](../../services/frontend/tests/editor/purge/copy.test.ts) — Confere que cada coleção do editor explica a exclusão em massa, que a confirmação aceita o nome da coleção sem acento nem maiúsculas e recusa o singular e que o resumo conta os registros no singular e no plural, com separador de milhar.
+
 #### [tests/editor/records/](../../services/frontend/tests/editor/records/)
 
 - [quick.test.ts](../../services/frontend/tests/editor/records/quick.test.ts) — Confere a pergunta rápida do editor: alternativas com letra, remoção ao apagar tudo, aviso do que falta e a correta marcada no formulário.

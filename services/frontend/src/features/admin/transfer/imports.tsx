@@ -8,7 +8,7 @@ import {
 } from "~/features/admin/package";
 import { useAction } from "~/features/editor/session";
 import { ContentSection } from "~/features/identity/settings";
-import { Icon, Toast, usePress } from "~/ui/elements";
+import { Fold, Icon, Toast, usePress } from "~/ui/elements";
 import { SettingsFooter } from "~/ui/settings";
 import { Progress } from "./progress";
 import { Summary } from "./receipt";
@@ -36,7 +36,12 @@ export function Imports({ token }: { token: string }) {
 
     action.run(async () => {
       if (!began) {
-        await batch.current.prepare(files);
+        const next = new ImportBatch();
+
+        await next.prepare(files);
+        batch.current = next;
+        setCompleted(0);
+        setReceipt(emptyReceipt);
         setBegan(true);
       }
 
@@ -54,10 +59,7 @@ export function Imports({ token }: { token: string }) {
 
   function choose(list: FileList | null) {
     setFiles(Array.from(list ?? []));
-    setCompleted(0);
     setBegan(false);
-    setReceipt(emptyReceipt);
-    batch.current = new ImportBatch();
   }
 
   return (
@@ -67,16 +69,20 @@ export function Imports({ token }: { token: string }) {
       description="Selecione um pacote, um ZIP de volumes ou as partes numeradas, na ordem do plano de exportação."
     >
       <form className="setting-form editor-import" method="post" onSubmit={submit}>
-        <DropZone files={files} pending={action.pending} choose={choose} />
-        {began && (
-          <Progress
-            value={completed}
-            total={total}
-            label="Volumes importados"
-            summary={`${completed} de ${total} volumes importados.`}
-          />
-        )}
-        {done && <Summary receipt={receipt} />}
+        <div className="editor-import-body">
+          <DropZone files={files} pending={action.pending} choose={choose} />
+          <Fold open={began}>
+            <Progress
+              value={completed}
+              total={total}
+              label="Volumes importados"
+              summary={`${completed} de ${total} volumes importados.`}
+            />
+          </Fold>
+          <Fold open={done}>
+            <Summary receipt={receipt} />
+          </Fold>
+        </div>
         <SettingsFooter note={order}>
           <button
             ref={control}

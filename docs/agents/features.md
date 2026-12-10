@@ -346,11 +346,14 @@ A área editorial (`/admin`) exige autenticação editorial e usa o modo de conf
 - [Consulta da equipe no SSR](../../services/frontend/src/application/access/session.ts)
 - [Conta da equipe no menu](../../services/frontend/src/ui/settings/nav/menu.ts)
 
-O formulário organiza os campos rotulados em seções e reúne a situação e as ações numa coluna lateral; no celular, **Salvar registro** fica fixo ao pé da tela. Ele mantém a revisão do registro durante a edição. Nas questões, cada alternativa traz o rádio **Correta**, que marca o gabarito na própria linha, com **Sem gabarito** abaixo da lista e, para um gabarito importado fora das letras, **Manter o gabarito importado**; o campo `answer` gravado não muda. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou, e a página mostra a versão atual para que a pessoa a adote como base. A exclusão pede confirmação numa janela que começa em **Cancelar**. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
+O formulário organiza os campos rotulados em seções e reúne a situação e as ações numa coluna lateral; no celular, **Salvar registro** fica fixo ao pé da tela. Ele mantém a revisão do registro durante a edição. Nas questões, cada alternativa traz o rádio **Correta**, que marca o gabarito na própria linha, com **Sem gabarito** abaixo da lista e, para um gabarito importado fora das letras, **Manter o gabarito importado**; o campo `answer` gravado não muda. O backend valida campos e vínculos e rejeita concorrência quando a revisão mudou, e a página mostra a versão atual para que a pessoa a adote como base. A exclusão pede confirmação numa janela que começa em **Cancelar**. Na lista de cada coleção do acervo, sem busca e com registros, **Excluir todas as aulas**, ou o nome da coleção, abre uma janela que conta os registros, diz o que sai junto e só libera a exclusão com o nome da coleção digitado; o backend confere `?confirm=` com a coleção do caminho e apaga a coleção e o que depende dela num só lote, com uma entrada `purge` no histórico. Transcrição, publicação e campos avançados ficam na fronteira editorial. Projeções públicas mostram os dados necessários à leitura e filtram metadados editoriais.
 
 - [Formulário de registro no frontend](../../services/frontend/src/features/editor/detail/)
 - [Alternativas e gabarito na mesma linha](../../services/frontend/src/features/editor/controls/choices.tsx)
 - [Revisão no frontend](../../services/frontend/src/features/editor/revision/)
+- [Exclusão em massa no frontend](../../services/frontend/src/features/editor/purge/)
+- [Exclusão em massa no backend](../../services/backend/crates/functionality/src/handlers/editor/mutation/purge.rs)
+- [Cascata da exclusão em massa](../../services/backend/crates/functionality/src/queries/editor/purge/)
 - [Gravações editoriais no backend](../../services/backend/crates/functionality/src/handlers/editor/mutation/)
 - [Controle de revisões editoriais](../../services/backend/crates/functionality/src/services/editor/records/transcription.rs)
 
@@ -378,6 +381,8 @@ Verificação direcionada. Confira bloqueio sem sessão, troca de senha, cookies
 - [Teste de preservação de arquivos binários](../../services/backend/crates/functionality/src/services/editor/archive/package.rs)
 - [Jornadas da equipe no navegador](../../tests/suites/features/entry/team/)
 - [Gabarito na linha da alternativa](../../tests/suites/features/entry/editor/choices.spec.ts)
+- [Exclusão em massa no navegador](../../tests/suites/features/entry/records/purge.spec.ts)
+- [Exclusão em massa por HTTP](../../services/backend/crates/application/tests/purge/section.rs)
 
 ## Categorias, disciplinas, etapas e ícones
 

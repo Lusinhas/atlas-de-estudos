@@ -49,6 +49,20 @@
   line-height: var(--leading-ui);
 }
 
+.editor-purge-form {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.editor-purge-form input {
+  width: 100%;
+}
+
+.editor-purge-form > .dialog-actions {
+  margin-top: var(--space-2);
+}
+
 @media (max-width: 960px) {
   .editor-form {
     grid-template-columns: minmax(0, 1fr);

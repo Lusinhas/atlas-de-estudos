@@ -27,7 +27,7 @@ export function Summary({ receipt }: { receipt: Receipt }) {
   const counts = Object.entries(receipt.imported).filter(([, total]) => total > 0);
 
   return (
-    <section className="editor-receipt arrive" aria-labelledby="editor-receipt">
+    <section className="editor-receipt" aria-labelledby="editor-receipt">
       <h3 id="editor-receipt">
         <Icon name="success" size={16} />
         Pacote importado

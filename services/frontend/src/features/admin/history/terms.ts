@@ -4,6 +4,7 @@ export const verbs: Record<string, string> = {
   create: "Criação",
   update: "Atualização",
   delete: "Exclusão",
+  purge: "Exclusão em massa",
   hints: "Edição de pistas",
   upload: "Envio de arquivo",
   import: "Importação",

@@ -90,6 +90,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [texts.spec.ts](../../tests/suites/features/entry/proposal/texts.spec.ts) — Edita os textos de apoio da proposta em campos de título e conteúdo, acrescenta um texto e confere na API os blocos gravados, com a figura preservada.
       - **records/**
         - [create.spec.ts](../../tests/suites/features/entry/records/create.spec.ts) — Confere **Criar registro em** para todas as coleções na **Visão geral**, a abertura do cadastro de instituição pela âncora e pela ação do cabeçalho e o título **Nova questão**, que a lista abaixo do cadastro desce e sobe em vários quadros, sem salto, ao abrir e ao cancelar, e que o cadastro recolhido não soma espaço acima da lista.
+        - [purge.spec.ts](../../tests/suites/features/entry/records/purge.spec.ts) — Confere que **Excluir todas as aulas** pede o nome da coleção, com o foco no campo, que Enter com outro nome não exclui, que Escape fecha e devolve o foco ao botão, que a exclusão confirmada envia `?confirm=lessons`, esvazia a lista e mantém as etapas e que a busca esconde a ação.
         - [removal.spec.ts](../../tests/suites/features/entry/records/removal.spec.ts) — Confere que a exclusão de um registro pede confirmação e pode ser cancelada.
         - [search.spec.ts](../../tests/suites/features/entry/records/search.spec.ts) — Confere que a equipe busca uma aula, registra uma instituição e confere a auditoria.
       - **scenes/**

@@ -75,6 +75,10 @@
   max-width: none;
 }
 
+.editor-import-body > .fold > .fold-body > * {
+  margin-top: var(--space-4);
+}
+
 .editor-import .editor-progress {
   display: grid;
   gap: var(--space-2);

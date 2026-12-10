@@ -3,7 +3,7 @@ use axum::routing::{get, patch, post};
 use worker::Env;
 
 use crate::handlers::editor::archive::{download, import, plan};
-use crate::handlers::editor::mutation::{remove, save, upload};
+use crate::handlers::editor::mutation::{purge, remove, save, upload};
 use crate::handlers::editor::records::{history, listing, read, review};
 use crate::models::editor::records::names;
 
@@ -20,7 +20,8 @@ fn records() -> Router<Env> {
             get(listing::list).post(upload::upload)
         } else {
             get(listing::list).post(save::create)
-        };
+        }
+        .delete(purge::purge);
         let item = get(read::item).put(save::edit).delete(remove::remove);
 
         router = router

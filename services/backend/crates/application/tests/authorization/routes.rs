@@ -61,6 +61,7 @@ pub(crate) fn table() -> Vec<Route> {
             ("GET", "/inexistente"),
             ("PUT", "/inexistente"),
             ("DELETE", "/inexistente?revision=antiga"),
+            ("DELETE", ""),
         ] {
             routes.push(Route {
                 method,

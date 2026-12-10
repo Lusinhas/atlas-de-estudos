@@ -1,13 +1,14 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef } from "react";
 import { createHref, type Section } from "~/features/editor/navigation";
 import { CreateMenu } from "~/features/editor/overview/create";
+import { Purge } from "~/features/editor/purge";
 import type { EditorState } from "~/features/editor/session";
 import { SettingsFrame, SettingsHead } from "~/features/identity/settings";
 import { watchTeamSignOut } from "~/features/identity/staff";
 import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { paintTabs } from "~/ui/marks";
-import { creates, heading, questionRecord } from "./heading";
+import { creates, heading, purgeable, questionRecord } from "./heading";
 
 interface ShellProps {
   state: EditorState;
@@ -46,12 +47,25 @@ function Actions({ state }: { state: EditorState }) {
     return <CreateMenu />;
   }
 
-  return creates(state) ? (
-    <a className="button primary" href={createHref(state.section as Section)}>
-      <Icon name="plus" size={16} />
-      Criar registro
-    </a>
-  ) : null;
+  if (!creates(state)) {
+    return null;
+  }
+
+  return (
+    <>
+      {purgeable(state) && (
+        <Purge
+          section={state.section}
+          total={state.total ?? 0}
+          token={state.token ?? ""}
+        />
+      )}
+      <a className="button primary" href={createHref(state.section as Section)}>
+        <Icon name="plus" size={16} />
+        Criar registro
+      </a>
+    </>
+  );
 }
 
 function QuestionTabs({ state }: { state: EditorState }) {

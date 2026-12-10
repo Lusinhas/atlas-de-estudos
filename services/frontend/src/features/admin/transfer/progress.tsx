@@ -12,7 +12,7 @@ export function Progress({ value, total, label, summary }: ProgressProps) {
   const fill = { "--value": `${share}%` } as CSSProperties;
 
   return (
-    <div className="editor-progress arrive" role="status">
+    <div className="editor-progress" role="status">
       <span key={value}>{summary}</span>
       <div
         className="progress"

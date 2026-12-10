@@ -201,6 +201,9 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
       - [mod.rs](../../services/backend/crates/application/tests/profile/mod.rs) — Valida a privacidade dos nomes e as exigências de origem e sessão completa.
       - [claims.rs](../../services/backend/crates/application/tests/profile/claims.rs) — Envia o nome escolhido e lê o nome da sessão sem cache.
       - [names.rs](../../services/backend/crates/application/tests/profile/names.rs) — Exercita a atribuição concorrente, a recusa de nomes inválidos, a troca, a remoção e a liberação de nomes pelo Worker.
+    - `purge/`
+      - [mod.rs](../../services/backend/crates/application/tests/purge/mod.rs) — Expõe o cenário de exclusão de uma coleção inteira.
+      - [section.rs](../../services/backend/crates/application/tests/purge/section.rs) — Recusa a exclusão das aulas sem a confirmação certa ou sem sessão, exclui todas com a contagem devolvida, mantém as etapas e confere a repetição vazia e a auditoria.
     - `recovery/`
       - [mod.rs](../../services/backend/crates/application/tests/recovery/mod.rs) — Confere TOTP prioritário, rejeição de links e provas inválidos, consumo do código e revogação das sessões no Worker.
       - [budget.rs](../../services/backend/crates/application/tests/recovery/budget.rs) — Confere o limite das provas de recuperação e a recusa uniforme de pedidos, consultas e trocas quando falta remetente.
@@ -491,6 +494,7 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [plan.rs](../../services/backend/crates/functionality/src/handlers/editor/archive/plan.rs) — Autoriza a equipe e devolve o plano de exportação com a revisão do acervo, os volumes de cada seção escolhida e os totais de registros.
         - `mutation/`
           - [mod.rs](../../services/backend/crates/functionality/src/handlers/editor/mutation/mod.rs) — Reúne os handlers que criam, editam e excluem registros editoriais e enviam mídia.
+          - [purge.rs](../../services/backend/crates/functionality/src/handlers/editor/mutation/purge.rs) — Exclui todos os registros de uma coleção editorial quando `confirm` repete o nome da coleção: conta as linhas, grava a cascata e a auditoria `purge` num só lote e devolve a contagem.
           - [remove.rs](../../services/backend/crates/functionality/src/handlers/editor/mutation/remove.rs) — Exclui um registro editorial após conferir revisão e dependentes, removendo no mesmo lote seus filhos, vínculos derivados e a revisão editorial, com auditoria.
           - [save.rs](../../services/backend/crates/functionality/src/handlers/editor/mutation/save.rs) — Cria ou atualiza um registro editorial: localiza o identificador e o registro anterior, prepara o lote protegido, grava a auditoria e devolve o registro salvo.
           - [upload.rs](../../services/backend/crates/functionality/src/handlers/editor/mutation/upload.rs) — Recebe uma imagem da equipe, valida formato, chave e texto alternativo, escreve os bytes no R2 sob reserva e registra o ativo no D1 com auditoria.
@@ -798,6 +802,12 @@ Use a árvore para localizar a fronteira que governa a mudança. As rotas públi
           - [journal.rs](../../services/backend/crates/functionality/src/queries/editor/media/journal.rs) — Reserva chaves físicas provisórias e marca ativos retirados para a coleta posterior, com a busca de referências dividida dentro do limite de termos do D1.
           - [staging.rs](../../services/backend/crates/functionality/src/queries/editor/media/staging.rs) — Publica a mídia importada a partir do local provisório, condicionando-a ao journal e à revisão do objeto anterior, que fica marcado para coleta.
           - [upload.rs](../../services/backend/crates/functionality/src/queries/editor/media/upload.rs) — Monta o lote que confirma a reserva do envio, registra o ativo no D1 e libera a reserva.
+        - `purge/`
+          - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/purge/mod.rs) — Expõe a contagem e as instruções da exclusão de uma coleção editorial inteira.
+          - [bank.rs](../../services/backend/crates/functionality/src/queries/editor/purge/bank.rs) — Define as etapas de questões, provas, instituições e propostas de redação, com as atividades de treino e os vínculos opcionais anulados.
+          - [curriculum.rs](../../services/backend/crates/functionality/src/queries/editor/purge/curriculum.rs) — Define as etapas de aulas, etapas curriculares, disciplinas e categorias, com vínculos, documentos de estudo, ordens e assuntos.
+          - [media.rs](../../services/backend/crates/functionality/src/queries/editor/purge/media.rs) — Define a etapa dos arquivos: anula capas, ícones e imagens de alternativas e marca todos os objetos para a coleta do R2.
+          - [plan.rs](../../services/backend/crates/functionality/src/queries/editor/purge/plan.rs) — Compõe a cascata de cada coleção, dos filhos aos pais, e apaga as revisões editoriais esvaziadas. Os testes rodam cada coleção no esquema completo e conferem o que sai e o que fica.
         - `records/`
           - [mod.rs](../../services/backend/crates/functionality/src/queries/editor/records/mod.rs) — Reúne as consultas de registros editoriais: detalhe, listagem, revisão e instruções de gravação.
           - [detail.rs](../../services/backend/crates/functionality/src/queries/editor/records/detail.rs) — Consulta os detalhes de edição com revisão, alternativas, resoluções e dicas das questões, a pergunta rápida da aula e a prévia da imagem usada como ícone.

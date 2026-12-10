@@ -11,6 +11,7 @@ mod notebook;
 mod openapi;
 mod practice;
 mod profile;
+mod purge;
 mod recovery;
 mod roles;
 mod sections;
@@ -30,6 +31,15 @@ fn local_workers_serve_the_public_catalog_and_protect_editorial_updates() {
     curriculum::verify(&site, &session);
     roles::verify_sessions(&site);
     contracts::rotate(&site, &session);
+    fixture.finish();
+}
+
+#[test]
+fn editors_purge_a_whole_section_only_after_confirming_it() {
+    let (fixture, site) = host::Fixture::start();
+    let session = contracts::login(&site);
+
+    purge::verify(&site, &session);
     fixture.finish();
 }
 

@@ -58,6 +58,10 @@ export function creates(state: EditorState) {
   return creatable.includes(state.section as Section) && !state.id;
 }
 
+export function purgeable(state: EditorState) {
+  return creates(state) && !state.term && (state.total ?? 0) > 0;
+}
+
 export function questionRecord(state: EditorState) {
   return state.section === "questoes" && !!state.item;
 }
