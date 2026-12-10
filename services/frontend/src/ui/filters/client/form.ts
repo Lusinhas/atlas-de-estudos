@@ -19,9 +19,9 @@ export class FilterForm {
   }
 
   reflect(url: URL) {
-    const names = this.controls.map(({ name }) => name);
+    const state = this.form ? clearState(this.form, url) : "empty";
 
-    this.clear?.setAttribute("data-clear", clearState(url.searchParams, names));
+    this.clear?.setAttribute("data-clear", state);
     this.all?.setAttribute("href", clearInstitutions(url).href);
 
     if (selectedInstitutions(url).size) {

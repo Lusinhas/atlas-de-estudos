@@ -186,7 +186,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 - [fixture.ts](../../services/frontend/tests/filters/fixture.ts) — Reúne as disciplinas, as facetas e a renderização da barra de filtros.
 - [layout.test.ts](../../services/frontend/tests/filters/layout.test.ts) — Confere as contagens com separador de milhar, a ordenação no fim da barra, a barra sem campo de busca e as etiquetas com dois-pontos.
 - [links.test.ts](../../services/frontend/tests/filters/links.test.ts) — Confere os endereços das opções com a consulta inteira, a alternância dos filtros múltiplos, os filtros aplicados com o link de remoção e a limpeza que preserva os outros parâmetros e os pedidos em `keep`.
-- [menus.test.ts](../../services/frontend/tests/filters/menus.test.ts) — Confere os menus de links da barra de filtros, o valor escolhido com remoção, a busca nas listas longas, o total anunciado e os parâmetros preservados no envio sem script.
+- [menus.test.ts](../../services/frontend/tests/filters/menus.test.ts) — Confere os menus de links da barra de filtros, o valor escolhido com remoção, a busca nas listas longas, o total anunciado, os parâmetros preservados no envio sem script e **Limpar filtros** marcado como repetido com um só filtro da barra.
 
 ### [tests/header/](../../services/frontend/tests/header/)
 
@@ -237,7 +237,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/practice/filters/](../../services/frontend/tests/practice/filters/)
 
-- [archive.test.ts](../../services/frontend/tests/practice/filters/archive.test.ts) — Confere a barra das provas com as facetas da API, **Ordenar** no fim e **Limpar filtros** conservando a ordem.
+- [archive.test.ts](../../services/frontend/tests/practice/filters/archive.test.ts) — Confere a barra das provas com as facetas da API, **Ordenar** no fim e a limpeza conservando a ordem, pelo × com um só filtro e por **Limpar filtros** com dois.
 - [bank.test.ts](../../services/frontend/tests/practice/filters/bank.test.ts) — Confere a barra do banco de questões, com bancas combinadas, **Mais filtros** e a ordem padrão ignorada na seleção.
 - [fixture.ts](../../services/frontend/tests/practice/filters/fixture.ts) — Reúne as facetas do banco, das provas e das propostas usadas pelos cenários das barras de filtros da prática.
 - [writing.test.ts](../../services/frontend/tests/practice/filters/writing.test.ts) — Confere que propostas e modelos usam as facetas da coleção inteira e que os repertórios oferecem só a busca.

@@ -47,19 +47,30 @@ test("um ano só dispensa Ordenar, salvo com a ordem no endereço, e um tipo ún
   expect(archiveFacets({}, new URL("/provas", origin))).toEqual([]);
 });
 
-test("a ordem das provas fica no fim da barra e Limpar filtros a conserva", () => {
-  const url = new URL("/provas?anos=2026&ordem=antigas&pagina=2", origin);
-  const markup = renderToStaticMarkup(
-    createElement(Archive, { url, facets: archive, total: "2 provas" }),
-  );
+test("a ordem das provas fica no fim da barra e a limpeza a conserva", () => {
+  const markup = render("/provas?anos=2026&ordem=antigas&pagina=2");
+  const both = render("/provas?instituicoes=fuvest&anos=2026&ordem=antigas");
 
   expect(markup).toContain('<div class="filters-end">');
   expect(markup).toContain("Ordenar: <strong>Mais antigas</strong>");
   expect(markup).toContain('href="/provas?anos=2026"');
-  expect(markup).toContain(
-    'class="button quiet filters-clear" href="/provas?ordem=antigas"',
+  expect(markup).toMatch(
+    /href="\/provas\?ordem=antigas" aria-label="Remover filtro Ano"/,
   );
+  expect(markup).toContain('data-clear="repeated"');
   expect(markup).toContain("Filtros (1)");
   expect(markup).toContain('aria-label="Remover filtro Ano: 2026"');
   expect(markup).not.toContain("Remover filtro Ordenar:");
+  expect(both).toContain(
+    'class="button quiet filters-clear" href="/provas?ordem=antigas"',
+  );
+  expect(both).toContain("Filtros (2)");
 });
+
+function render(path: string) {
+  const url = new URL(path, origin);
+
+  return renderToStaticMarkup(
+    createElement(Archive, { url, facets: archive, total: "2 provas" }),
+  );
+}

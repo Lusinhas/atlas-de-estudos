@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { appliedFilters, cleared, type Facet } from "~/ui/filters/model";
-import { Chips, Clear, Kept, Search } from "~/ui/filters/parts";
+import { type Applied, appliedFilters, cleared, type Facet } from "~/ui/filters/model";
+import { Chips, Clear, type ClearState, Kept, Search } from "~/ui/filters/parts";
 import { FilterSheet, SheetOpener } from "~/ui/filters/sheet";
 import { End, Toolbar } from "./groups";
 
@@ -33,7 +33,6 @@ export function FilterBar(props: FilterBarProps) {
     described.map(({ name }) => name),
     props.keep,
   );
-  const active = !!applied.length || !!query;
   const sheet = !!props.facets.length || !!props.more;
   const narrow = (props.placeholder ?? "").length > hintRoom;
 
@@ -53,10 +52,10 @@ export function FilterBar(props: FilterBarProps) {
         )}
         <Toolbar {...props} base={base} />
         {sheet && <SheetOpener id={props.id} count={applied.length} />}
-        <Clear reset={reset} active={active} />
+        <Clear reset={reset} state={clearing(applied, query, props.facets)} />
         <End {...props} base={base} />
       </div>
-      <Chips items={applied} reset={active ? reset : undefined} />
+      <Chips items={applied} reset={query || applied.length > 1 ? reset : undefined} />
       {sheet && <FilterSheet {...props} base={base} reset={reset} />}
       <Kept url={base} names={props.keep ?? []} />
       <span hidden data-filter-total>
@@ -65,4 +64,18 @@ export function FilterBar(props: FilterBarProps) {
       <p className="visually-hidden" aria-live="polite" data-filter-status />
     </form>
   );
+}
+
+function clearing(applied: Applied[], query: string, facets: Facet[]): ClearState {
+  const names = new Set(applied.map(({ name }) => name));
+  const [name] = names;
+  const menu = facets.some(
+    (facet) => facet.name === name && !facet.more && !facet.align,
+  );
+
+  if (!query && names.size === 1 && menu) {
+    return "repeated";
+  }
+
+  return query || names.size ? "active" : "empty";
 }

@@ -67,8 +67,11 @@ test("o filtro de tipo separa os resultados e conserva o termo", async ({ page }
   await expect(main.getByRole("heading", { name: "Aulas", level: 2 })).toHaveCount(0);
   const remove = main.locator('a[aria-label^="Remover filtro Tipo"]').first();
   await expect(remove).toHaveAttribute("href", "/busca?busca=de");
-  await expect(clear).toHaveCount(1);
-  await expect(clear).toHaveAttribute("href", "/busca?busca=de");
+  await expect(clear).toHaveCount(0);
+  await expect(filters.locator(".filters-clear")).toHaveAttribute(
+    "data-clear",
+    "repeated",
+  );
   await expect(main.locator('[data-filter-key="open:tipo"]')).toContainText("Questões");
   await expect(page.locator("#busca-global input[name=busca]")).toHaveValue("de");
 });

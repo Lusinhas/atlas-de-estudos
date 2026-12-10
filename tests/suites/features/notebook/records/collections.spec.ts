@@ -8,8 +8,9 @@ test.describe.configure({ timeout: 90_000 });
 test("o caderno conserva uma anotação e permite encontrá-la", async ({
   page,
   context,
-}) => {
+}, { project }) => {
   const site = await notebookSite();
+  const phone = project.name === "celular";
 
   try {
     const { token } = await student(site);
@@ -36,14 +37,16 @@ test("o caderno conserva uma anotação e permite encontrá-la", async ({
     await expect(
       page.getByText("Nenhum registro corresponde à seleção."),
     ).toBeVisible();
+    await expect(clear).toHaveAttribute("data-clear", "repeated");
 
     const search = page.getByRole("searchbox", { name: "Pesquisar" });
     await page.goto(`${site.origin}/caderno?colecao=review`);
-    await expect(clear).toHaveAttribute("data-clear", "active");
-    const origin = await reset(page);
+    await expect(clear).toHaveAttribute("data-clear", "repeated");
+    await expect(clear).toBeHidden();
+    await page.getByRole("link", { name: /^Remover filtro Coleção/u }).click();
     await expect(clear).toHaveAttribute("data-clear", "empty");
     await expect(page).toHaveURL(/\/caderno$/u);
-    await expect(origin === "bar" ? search : sheet(page)).toBeFocused();
+    await expect(phone ? sheet(page) : collection(page)).toBeFocused();
 
     await search.fill("ESCALA");
     await expect(note.locator("mark")).toHaveText(["escala"]);
@@ -53,7 +56,7 @@ test("o caderno conserva uma anotação e permite encontrá-la", async ({
 });
 
 async function review(page: Page) {
-  const menu = page.getByRole("button", { name: "Coleção" });
+  const menu = collection(page);
 
   if (await menu.isVisible()) {
     await menu.click();
@@ -66,18 +69,8 @@ async function review(page: Page) {
   await page.getByRole("button", { name: "Aplicar" }).click();
 }
 
-async function reset(page: Page) {
-  const clear = page.locator('[data-filter-bar="caderno"] .filters-clear');
-
-  if (await clear.isVisible()) {
-    await expect(clear).toHaveAccessibleName("Limpar filtros");
-    await expect(clear).toHaveCSS("animation-name", "filters-enter");
-    await clear.click();
-    return "bar";
-  }
-
-  await page.getByRole("link", { name: /^Remover filtro Coleção/u }).click();
-  return "chip";
+function collection(page: Page) {
+  return page.getByRole("button", { name: "Coleção" });
 }
 
 function sheet(page: Page) {

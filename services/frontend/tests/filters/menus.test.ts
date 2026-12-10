@@ -34,7 +34,7 @@ test("oferece busca nas listas longas e reúne os filtros extras", () => {
 });
 
 test("guarda o total só para o anúncio e separa a ação de limpar", () => {
-  const html = render("?area=matematica", { total: "12 aulas" });
+  const html = render("?area=matematica&curso=disciplina-1", { total: "12 aulas" });
 
   expect(html).toContain('<span hidden="" data-filter-total="true">12 aulas</span>');
   expect(html).toMatch(/class="button quiet filters-clear"[^>]*data-clear="active"/);
@@ -55,4 +55,21 @@ test("dispensa a folha numa barra só de busca e mantém a limpeza da busca", ()
   expect(html).not.toContain("filters-sheet");
   expect(html).not.toContain("Filtros (");
   expect(html).toMatch(/class="chip filters-reset"[^>]*href="\/aulas"/);
+});
+
+test("com um só filtro escolhido, o × do filtro basta e Limpar filtros some", () => {
+  const single = render("?area=matematica");
+  const values = render("?curso=disciplina-1&curso=disciplina-2");
+  const extra = render("?ordem=antigas");
+  const typed = render("?busca=funcao&area=matematica");
+
+  expect(single).toContain('aria-label="Remover filtro Área"');
+  expect(single).toMatch(/filters-clear" href="\/aulas" data-clear="repeated"/);
+  expect(single).not.toContain("filters-reset");
+  expect(values).toContain('data-clear="repeated"');
+  expect(values).toMatch(/class="chip filters-reset"[^>]*href="\/aulas"/);
+  expect(extra).toMatch(/class="button quiet filters-clear"[^>]*data-clear="active"/);
+  expect(extra).not.toContain("filters-reset");
+  expect(typed).toMatch(/filters-clear" href="\/aulas" data-clear="active"/);
+  expect(typed).toMatch(/class="chip filters-reset"[^>]*href="\/aulas"/);
 });

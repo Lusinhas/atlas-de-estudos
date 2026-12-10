@@ -27,9 +27,11 @@ test("a seleção acompanha a etapa escolhida em qualquer largura", async ({ pag
 test("a troca de etapa não recarrega e volta pelo histórico", async ({ page }) => {
   await page.goto(routes.leitura);
   const trail = page.getByRole("navigation", { name: "Etapas da aula" });
+  const exercises = trail.getByRole("link", { name: /^Exercícios\b/ });
+  await hydrated(exercises);
   await page.evaluate(() => Object.assign(window, { atlasSamePage: true }));
 
-  await trail.getByRole("link", { name: /^Exercícios\b/ }).click();
+  await exercises.click();
   await expect(page).toHaveURL(/\?modo=exercicios$/);
   await expect(page.getByRole("region", { name: "Verificação da aula" })).toBeVisible();
   await page.goBack();

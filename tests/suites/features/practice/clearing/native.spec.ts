@@ -52,7 +52,7 @@ async function removeFilter(page: Page, form: Locator, clear: Locator, path: str
 
   const [query, facet] = filter;
   await page.goto(`${path}${query}`);
-  await expect(clear).toBeVisible();
+  await expect(clear).toHaveCount(0);
   await form
     .locator(`a[aria-label^="Remover filtro ${facet}"]:visible`)
     .first()

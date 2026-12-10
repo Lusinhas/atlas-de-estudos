@@ -11,6 +11,10 @@
   --side: var(--rail-width);
 }
 
+:root:has(.mast:focus-within) {
+  scroll-padding-top: 0;
+}
+
 #atlas:has(> .mast:not(.mast-public)) {
   display: grid;
   grid-template:

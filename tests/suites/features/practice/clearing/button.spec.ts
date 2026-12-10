@@ -2,9 +2,9 @@ import { expect, test } from "@playwright/test";
 import { catalogs, holder, sharedBar, visibleClear } from "./controls";
 
 const applied: Record<string, string> = {
-  "/questoes": "?anos=2026",
-  "/provas": "?anos=2026",
-  "/redacoes": "?anos=2026",
+  "/questoes": "?anos=2026&busca=Atlas",
+  "/provas": "?anos=2026&busca=Atlas",
+  "/redacoes": "?anos=2026&busca=Atlas",
   "/redacoes/modelos": "?busca=Atlas",
   "/redacoes/repertorios": "?busca=Atlas",
 };

@@ -32,7 +32,7 @@ test("leva a ordenação ao fim da barra sem contá-la como filtro", () => {
 });
 
 test("sem campo de busca, a barra traz só os filtros e preserva a busca da página", () => {
-  const html = render("?busca=funcao&area=matematica", {
+  const html = render("?busca=funcao&area=matematica&curso=disciplina-1", {
     search: false,
     placeholder: undefined,
     keep: ["busca"],

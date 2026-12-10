@@ -23,11 +23,11 @@
 }
 
 .masthead-copy > p:not(.masthead-meta) {
-  max-width: 64ch;
+  max-width: 80ch;
   color: var(--text-soft);
   font-size: var(--size-lead);
   line-height: 1.55;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 
 .masthead-meta {
