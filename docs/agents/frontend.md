@@ -577,7 +577,7 @@ A verificação em duas etapas, as passkeys, o aplicativo autenticador, a recupe
 - [box.tsx](../../services/frontend/src/features/notebook/layout/box.tsx) — Monta a caixa `.sheet` do caderno com o título focável e a área de metadados.
 - [frame.tsx](../../services/frontend/src/features/notebook/layout/frame.tsx) — Monta cada página do caderno com conta em `SettingsPage`, com o título, a descrição, a ação principal e o aviso da sincronização que pede atenção, exceto na página **Sincronização**, que já mostra o estado na linha **Este navegador**, e a de quem visita com o cabeçalho de página.
 - [index.ts](../../services/frontend/src/features/notebook/layout/index.ts) — Expõe a caixa, a moldura, o menu e as aberturas das rotas.
-- [menu.ts](../../services/frontend/src/features/notebook/layout/menu.ts) — Define o menu de configurações do caderno, com a busca **Buscar no caderno** e os grupos de **Meu caderno**, **Revisão espaçada**, **Caderno de erros**, **Estudar sem rede**, **Sincronização** e **Apagar meu caderno**, só para quem entrou.
+- [menu.ts](../../services/frontend/src/features/notebook/layout/menu.ts) — Define o menu de configurações do caderno, com a busca **Buscar no caderno** e os grupos de **Meu caderno**, **Revisão espaçada**, **Caderno de erros**, **Estudar sem rede** e **Sincronização**, que a busca também encontra por apagar ou excluir, só para quem entrou.
 - [pages.ts](../../services/frontend/src/features/notebook/layout/pages.ts) — Define o título e a descrição de cada rota do caderno.
 
 **[features/notebook/overview/](../../services/frontend/src/features/notebook/overview/)**

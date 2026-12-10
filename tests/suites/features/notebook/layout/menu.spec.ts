@@ -49,7 +49,7 @@ test("o caderno troca o menu lateral pelo menu das próprias áreas", async ({
       "placeholder",
       "Buscar no caderno",
     );
-    await expect(nav.getByRole("link", { name: "Apagar meu caderno" })).toBeVisible();
+    await expect(nav.getByRole("link", { name: "Apagar meu caderno" })).toHaveCount(0);
     await expect(nav.locator('[aria-current="page"]')).toHaveAttribute("href", path);
     await expect(nav.locator('[aria-current="page"]')).toHaveAccessibleName(title);
     await page.keyboard.press("Escape");
