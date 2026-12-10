@@ -11,8 +11,9 @@
 }
 
 .settings-find {
-  --find-inset: calc(var(--space-3) + (var(--side-slot) - 18px) / 2);
+  --find-inset: calc((var(--space-3) + (var(--side-slot) - 18px) / 2) / 2);
   --find-glass: 16px;
+  --find-start: calc(var(--space-3) - var(--find-inset));
   position: relative;
   display: flex;
   margin: var(--space-1) var(--find-inset);
@@ -28,7 +29,7 @@
 
 .settings-find > .icon {
   position: absolute;
-  inset: 0 auto 0 var(--space-2);
+  inset: 0 auto 0 calc(var(--find-start) + (var(--side-slot) - var(--find-glass)) / 2);
   margin-block: auto;
   color: var(--text-faint);
   pointer-events: none;
@@ -38,8 +39,9 @@
   flex: 1;
   width: 100%;
   min-height: 0;
-  height: 40px;
-  padding-inline: calc(var(--space-2) * 2 + var(--find-glass)) var(--space-2);
+  height: var(--control-compact);
+  padding-inline: calc(var(--find-start) + var(--side-slot) + var(--side-gap) - 1px)
+    var(--space-2);
   border-color: transparent;
   background: var(--overlay);
   box-shadow: none;
@@ -83,12 +85,6 @@
   padding: var(--space-3);
   color: var(--text-faint);
   font-size: var(--size-label);
-}
-
-@media (max-width: 1023px) and (pointer: coarse) {
-  .settings-find > input {
-    height: 44px;
-  }
 }
 
 @container side (width < 80px) {

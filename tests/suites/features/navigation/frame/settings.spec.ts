@@ -1,13 +1,13 @@
 import { expect } from "@playwright/test";
 import { enterTeam } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
-import { clipped, heading, line, pills, search } from "./measure";
+import { clipped, line, pills, search } from "./measure";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
-const recess = 17;
+const recess = 8.5;
 
-test("a busca fica recuada no menu e o texto começa na coluna dos rótulos", async ({
+test("a busca compacta fica recuada no menu e alinhada às colunas das linhas", async ({
   page,
   site,
   hasTouch,
@@ -29,10 +29,10 @@ test("a busca fica recuada no menu e o texto começa na coluna dos rótulos", as
   const field = await search(nav);
   const row = await line(current);
 
-  expect(field.height).toBe(hasTouch ? 44 : 40);
+  expect(field.height).toBe(hasTouch ? 44 : 32);
   expect(field.left).toBeCloseTo(row.left + recess, 0);
   expect(field.right).toBeCloseTo(row.right - recess, 0);
-  expect(field.left).toBeCloseTo(await heading(nav), 0);
+  expect(field.glass).toBeCloseTo(row.icon, 0);
   expect(field.text).toBeCloseTo(row.label, 0);
   expect(field.border).toBe("rgba(0, 0, 0, 0)");
   expect(await pills(nav)).toHaveLength(1);

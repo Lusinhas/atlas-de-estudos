@@ -4,6 +4,7 @@ export function search(nav: Locator) {
   return nav.locator(".settings-find").evaluate((label) => {
     const input = label.querySelector("input") as HTMLInputElement;
     const box = input.getBoundingClientRect();
+    const glass = label.querySelector(".icon")?.getBoundingClientRect();
     const style = getComputedStyle(input);
     const inset =
       Number.parseFloat(style.borderLeftWidth) + Number.parseFloat(style.paddingLeft);
@@ -13,31 +14,23 @@ export function search(nav: Locator) {
       right: box.right,
       height: box.height,
       text: box.left + inset,
+      glass: glass ? glass.left + glass.width / 2 : 0,
       border: style.borderTopColor,
     };
   });
-}
-
-export function heading(nav: Locator) {
-  return nav
-    .locator(".settings-group > .menu-label")
-    .first()
-    .evaluate((label) => {
-      const style = getComputedStyle(label);
-
-      return label.getBoundingClientRect().left + Number.parseFloat(style.paddingLeft);
-    });
 }
 
 export function line(row: Locator) {
   return row.evaluate((link) => {
     const box = link.getBoundingClientRect();
     const label = link.querySelector(".side-label")?.getBoundingClientRect();
+    const icon = link.querySelector(".icon")?.getBoundingClientRect();
 
     return {
       left: box.left,
       right: box.right,
       label: label?.left ?? 0,
+      icon: icon ? icon.left + icon.width / 2 : 0,
     };
   });
 }
