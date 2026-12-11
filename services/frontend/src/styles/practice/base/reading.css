@@ -46,7 +46,7 @@
   font-size: var(--size-small);
 }
 
-.practice .pr-reading figcaption {
+.practice .pr-reading figure:not(.visual) figcaption {
   background: var(--sunken);
 }
 
@@ -66,7 +66,7 @@
   color: var(--text-faint);
 }
 
-.pr-reading .rich figure {
+.pr-reading .rich figure:not(.visual) {
   background: light-dark(var(--paper), var(--sunken));
   color: light-dark(var(--paper-ink), var(--text));
 }

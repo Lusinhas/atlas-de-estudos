@@ -314,7 +314,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/texts/index.ts) — Expõe o editor dos textos de apoio da proposta e a conversão entre blocos e textos.
 - [editor.tsx](../../services/frontend/src/features/editor/texts/editor.tsx) — Mostra **Textos de apoio** como lista de textos com **Adicionar texto**, grava os blocos num campo oculto só depois de uma mudança e mantém o valor original quando nada muda.
 - [item.tsx](../../services/frontend/src/features/editor/texts/item.tsx) — Apresenta cada texto com o título, o conteúdo em parágrafos, os blocos de imagem e fonte preservados com **Remover**, **Adicionar parágrafos** e **Remover texto**.
-- [labels.ts](../../services/frontend/src/features/editor/texts/labels.ts) — Descreve em português os blocos que não são parágrafos, como “Imagem: Escala” e “Fonte: Jornal”.
+- [labels.ts](../../services/frontend/src/features/editor/texts/labels.ts) — Descreve em português os blocos que não são parágrafos, como “Imagem: Escala”, “Fonte: Jornal”, “Gráfico”, “Modelo 3D”, “Mapa mental” e “Diagrama”, usando `title` e `caption` quando presentes.
 - [model.ts](../../services/frontend/src/features/editor/texts/model.ts) — Separa os blocos em textos a cada título, junta os parágrafos seguidos num campo e devolve os mesmos blocos, com os parágrafos originais quando o texto não mudou.
 
 **[features/editor/utilities/](../../services/frontend/src/features/editor/utilities/)**
@@ -1028,7 +1028,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [index.ts](../../services/frontend/src/features/lesson/prose/index.ts) — Expõe o registro do servidor, o escopo da teoria, o hook dos grupos estáticos, a captura do HTML e a contagem de palavras dos blocos.
 - [capture.ts](../../services/frontend/src/features/lesson/prose/capture.ts) — Guarda, antes da hidratação, o HTML de cada elemento `[data-prose]` renderizado pelo servidor, para que o leitor o reponha ao voltar à teoria sem receber o texto.
-- [eligible.ts](../../services/frontend/src/features/lesson/prose/eligible.ts) — Decide quais blocos da teoria podem chegar ao navegador sem texto: ficam de fora atividades, títulos, fontes, perguntas, aberturas, notas, os trechos repetidos no assunto em detalhes, a ideia do guia de fórmulas e o trecho que posiciona o laboratório de polinômios.
+- [eligible.ts](../../services/frontend/src/features/lesson/prose/eligible.ts) — Decide quais blocos da teoria podem chegar ao navegador sem texto: ficam de fora atividades, títulos, fontes, perguntas, aberturas, notas, blocos visuais interativos (`isVisual`), os trechos repetidos no assunto em detalhes, a ideia do guia de fórmulas e o trecho que posiciona o laboratório de polinômios.
 - [record.ts](../../services/frontend/src/features/lesson/prose/record.ts) — Registra no servidor os blocos renderizados como HTML estático e, ao serializar o estado, troca cada um por uma cópia sem `text`, `items`, `rows` e `tex`, com o índice `prose` e a contagem `words`.
 - [scope.tsx](../../services/frontend/src/features/lesson/prose/scope.tsx) — Delimita a teoria da aula, decide no servidor se o grupo de blocos de `ReadingText` é estático e, no navegador, devolve o HTML guardado para os grupos marcados e o desenha em `ProseCopy`.
 
@@ -1590,7 +1590,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [inline.ts](../../services/frontend/src/ui/content/inline.ts) — Converte marcações editoriais de negrito, itálico, sublinhado e índices em elementos de texto.
 - [objects.tsx](../../services/frontend/src/ui/content/objects.tsx) — Renderiza tabelas e mídias dos blocos de conteúdo, com legenda e endereço apropriados.
 - [prose.tsx](../../services/frontend/src/ui/content/prose.tsx) — Omite os delimitadores de anotação interlinear e escolhe texto simples, Markdown ou fórmulas conforme a notação recebida.
-- [rich.tsx](../../services/frontend/src/ui/content/rich.tsx) — Transforma blocos de conteúdo em títulos, listas, destaques, tabelas e imagens.
+- [rich.tsx](../../services/frontend/src/ui/content/rich.tsx) — Transforma blocos de conteúdo em títulos, listas, destaques, tabelas, imagens e blocos visuais interativos (`chart`, `model`, `scene`, `mindmap` e `diagram`) via `Visual`.
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
@@ -1895,5 +1895,52 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [formats.tsx](../../services/frontend/src/ui/text/formats.tsx) — Configura a leitura de notação matemática em Markdown e sua renderização com KaTeX e, na leitura, prende à fórmula em linha o parêntese, as aspas e a pontuação vizinhos, para a linha não quebrar entre eles.
 - [index.ts](../../services/frontend/src/ui/text/index.ts) — Expõe `excerpt` para gerar resumos dos materiais sem carregar os renderizadores ricos.
 - [markdown.tsx](../../services/frontend/src/ui/text/markdown.tsx) — Configura o Markdown com extensões de tabelas e marcações editoriais e adapta a saída ao contexto compacto.
+
+**[ui/visuals/](../../services/frontend/src/ui/visuals/)**
+
+- [index.ts](../../services/frontend/src/ui/visuals/index.ts) — Reexporta `isVisual`, `Visual`, os componentes `Chart`, `Space`, `Mindmap` e `Diagram` e os utilitários de `shared/`.
+
+**[ui/visuals/block/](../../services/frontend/src/ui/visuals/block/)**
+
+- [index.ts](../../services/frontend/src/ui/visuals/block/index.ts) — Expõe `isVisual` e `Visual`.
+- [visual.tsx](../../services/frontend/src/ui/visuals/block/visual.tsx) — Reconhece os cinco tipos visuais (`chart`, `model`, `scene`, `mindmap` e `diagram`) e despacha cada bloco para o componente correspondente.
+
+**[ui/visuals/chart/](../../services/frontend/src/ui/visuals/chart/)**
+
+- [chart.tsx](../../services/frontend/src/ui/visuals/chart/chart.tsx) — Renderiza gráficos interativos de função, linha e barra em SVG com eixos, guias, marcadores, legenda selecionável e leitura ao passar o ponteiro.
+- [controls.tsx](../../services/frontend/src/ui/visuals/chart/controls.tsx) — Fornece controles deslizantes de parâmetros, botão de restaurar e etiquetas selecionáveis da legenda do gráfico.
+- [formula.ts](../../services/frontend/src/ui/visuals/chart/formula.ts) — Compila expressões matemáticas em texto com analisador recursivo seguro, constantes e funções elementares sem `eval`.
+- [index.ts](../../services/frontend/src/ui/visuals/chart/index.ts) — Expõe `Chart` e o compilador `compile`.
+- [layout.ts](../../services/frontend/src/ui/visuals/chart/layout.ts) — Interpreta especificações JSON de gráficos, amostra curvas com quebra em assíntotas verticais e calcula domínios, marcas e coordenadas.
+
+**[ui/visuals/diagram/](../../services/frontend/src/ui/visuals/diagram/)**
+
+- [diagram.tsx](../../services/frontend/src/ui/visuals/diagram/diagram.tsx) — Interpreta fluxos, ciclos, grades, vetores e escalas e coordena seleção, resultante e nota explicativa.
+- [flow.tsx](../../services/frontend/src/ui/visuals/diagram/flow.tsx) — Desenha fluxogramas lineares, grafos acíclicos dirigidos em colunas topológicas e ciclos em SVG com conectores selecionáveis.
+- [grid.tsx](../../services/frontend/src/ui/visuals/diagram/grid.tsx) — Monta grades e quadros comparativos com cabeçalhos de linha, coluna e células interativas.
+- [index.ts](../../services/frontend/src/ui/visuals/diagram/index.ts) — Expõe `Diagram` e `resultantVector`.
+- [vectors.tsx](../../services/frontend/src/ui/visuals/diagram/vectors.tsx) — Calcula o vetor resultante e desenha diagramas cartesianos de vetores e escalas graduadas em camadas sem sobreposição.
+
+**[ui/visuals/mindmap/](../../services/frontend/src/ui/visuals/mindmap/)**
+
+- [index.ts](../../services/frontend/src/ui/visuals/mindmap/index.ts) — Expõe `Mindmap`, o cálculo de leiaute em árvore e os tipos do mapa mental.
+- [mindmap.tsx](../../services/frontend/src/ui/visuals/mindmap/mindmap.tsx) — Gerencia a seleção de nós, a expansão e o recolhimento de ramos e aceita legendas em texto ou `ReactNode`.
+- [nodes.tsx](../../services/frontend/src/ui/visuals/mindmap/nodes.tsx) — Renderiza o grafo posicionado com curvas cúbicas e o sumário em lista acessível no celular e pelo teclado.
+- [tree.ts](../../services/frontend/src/ui/visuals/mindmap/tree.ts) — Normaliza nós com proteção contra ciclos e limite de profundidade, mede quebras de linha e calcula o leiaute direcional ou bilateral sem sobreposição.
+
+**[ui/visuals/shared/](../../services/frontend/src/ui/visuals/shared/)**
+
+- [frame.tsx](../../services/frontend/src/ui/visuals/shared/frame.tsx) — Monta a moldura `<Frame>` com cabeçalho, ferramentas, palco, nota e legenda para figuras visuais.
+- [index.ts](../../services/frontend/src/ui/visuals/shared/index.ts) — Expõe o envoltório `<Frame>`, os leitores defensivos de JSON e os tons semânticos.
+- [parse.ts](../../services/frontend/src/ui/visuals/shared/parse.ts) — Reúne leitores puros e seguros para objetos, textos, números finitos, sinalizadores, pontos 2D/3D e listas vindos de JSON desconhecido.
+- [tones.ts](../../services/frontend/src/ui/visuals/shared/tones.ts) — Define os tons semânticos `--visual-*`, resolve tons com fallback e formata números em pt-BR sem `-0`.
+
+**[ui/visuals/space/](../../services/frontend/src/ui/visuals/space/)**
+
+- [builder.ts](../../services/frontend/src/ui/visuals/space/builder.ts) — Constrói malhas e traços normalizados a partir de primitivas 3D, predefinições e eixos coordenados e projeta rótulos em perspectiva.
+- [engine.ts](../../services/frontend/src/ui/visuals/space/engine.ts) — Monta e anima o palco WebGL interativo com câmera orbital, controle de rotação, redimensionamento, observação de tema e pausa de animações.
+- [fallback.tsx](../../services/frontend/src/ui/visuals/space/fallback.tsx) — Desenha em SVG a projeção 2D ordenada por profundidade antes da carga do WebGL ou quando o contexto falha.
+- [index.ts](../../services/frontend/src/ui/visuals/space/index.ts) — Expõe `Space` e os construtores geométricos do palco 3D.
+- [space.tsx](../../services/frontend/src/ui/visuals/space/space.tsx) — Gerencia arraste por ponteiro, atalhos de teclado, botões de girar e restaurar vista e o carregamento sob demanda do motor WebGL.
 
 </details>

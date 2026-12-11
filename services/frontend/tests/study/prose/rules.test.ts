@@ -40,3 +40,47 @@ test("uma página sem leitura estática envia o estado inteiro", () => {
   expect(served.html).not.toContain("data-prose");
   expect(served.state).toBe(JSON.stringify(data));
 });
+
+test("blocos visuais interativos sem text continuam no estado e preservam o HTML", () => {
+  const content: Block[] = [
+    paragraph("Texto estático inicial."),
+    { type: "heading", level: 2, text: "Visualizações", id: "visualizacoes" },
+    {
+      type: "chart",
+      title: "Função quadrática",
+      xRange: [-2, 2],
+      series: [{ label: "f(x)", expression: "x^2" }],
+    },
+    {
+      type: "model",
+      title: "Cubo interativo",
+      parts: [{ type: "box", size: [1, 1, 1] }],
+    },
+    {
+      type: "mindmap",
+      title: "Mapa de funções",
+      root: {
+        label: "Funções",
+        children: [{ label: "Afim" }, { label: "Quadrática" }],
+      },
+    },
+    {
+      type: "diagram",
+      layout: "flow",
+      title: "Etapas do cálculo",
+      steps: [{ label: "Entrada" }, { label: "Saída" }],
+    },
+  ];
+  const served = serve(reading(content));
+
+  expect(served.state).not.toContain("Texto estático inicial.");
+  expect(served.state).toContain("Função quadrática");
+  expect(served.state).toContain("Cubo interativo");
+  expect(served.state).toContain("Mapa de funções");
+  expect(served.state).toContain("Etapas do cálculo");
+  expect(served.html).toContain("visual-chart");
+  expect(served.html).toContain("visual-model");
+  expect(served.html).toContain("visual-mindmap");
+  expect(served.html).toContain("visual-diagram");
+  expect(hydrate(served.html, served.stripped)).toBe(served.html);
+});

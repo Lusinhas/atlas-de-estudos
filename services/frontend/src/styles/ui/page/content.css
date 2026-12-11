@@ -66,6 +66,39 @@
   color: var(--paper-ink-soft);
 }
 
+.rich figure.visual {
+  padding: 0;
+  border-color: var(--line-strong);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.rich figure.visual figcaption {
+  padding: var(--space-3) var(--space-4);
+  color: var(--text-soft);
+  font-size: var(--size-small);
+}
+
+.rich figure:has(> img[src$=".svg"]) {
+  border-color: var(--line-strong);
+  background: light-dark(var(--paper), var(--sunken));
+  color: light-dark(var(--paper-ink), var(--text));
+}
+
+.rich figure:has(> img[src$=".svg"]) figcaption {
+  color: light-dark(var(--paper-ink-soft), var(--text-soft));
+}
+
+:root[data-theme="dark"] .rich figure > img[src$=".svg"] {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .rich figure > img[src$=".svg"] {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}
+
 .source-link {
   white-space: nowrap;
 }

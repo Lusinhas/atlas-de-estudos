@@ -83,6 +83,42 @@
   border-radius: var(--radius-s);
 }
 
+.nb-reading figure.visual {
+  padding: 0;
+  border-color: var(--line-strong);
+  background: var(--surface);
+  color: var(--text);
+  text-align: start;
+}
+
+.nb-reading figure.visual figcaption {
+  color: var(--text-soft);
+}
+
+.nb-reading figure:has(img[src$=".svg"]),
+.nb-reading figure:has(img[data-svg="true"]) {
+  border-color: var(--line-strong);
+  background: light-dark(var(--paper), var(--sunken));
+  color: light-dark(var(--paper-ink), var(--text));
+}
+
+.nb-reading figure:has(img[src$=".svg"]) figcaption,
+.nb-reading figure:has(img[data-svg="true"]) figcaption {
+  color: light-dark(var(--paper-ink-soft), var(--text-soft));
+}
+
+:root[data-theme="dark"] .nb-reading figure img[src$=".svg"],
+:root[data-theme="dark"] .nb-reading figure img[data-svg="true"] {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .nb-reading figure img[src$=".svg"],
+  :root:not([data-theme="light"]) .nb-reading figure img[data-svg="true"] {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}
+
 .nb-reading :is(img, table, pre) {
   max-width: 100%;
 }

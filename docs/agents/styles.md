@@ -227,7 +227,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/notebook/reader/index.ts) — Carrega a barra, a coluna de leitura, o conteúdo e os exemplos resolvidos do leitor independente.
 - [bar.css](../../services/frontend/src/styles/notebook/reader/bar.css) — Fixa a barra do leitor sem rede com marca, indicador do modo e retorno às aulas baixadas.
-- [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Emoldura os capítulos com a barra de título e formata passagens, conceitos da unidade e figuras sobre papel no leitor sem rede.
+- [content.css](../../services/frontend/src/styles/notebook/reader/content.css) — Emoldura os capítulos com a barra de título e formata passagens, conceitos da unidade, figuras `.visual` e figuras SVG adaptadas ao tema escuro no leitor sem rede.
 - [examples.css](../../services/frontend/src/styles/notebook/reader/examples.css) — Aplica às janelas de exemplos do leitor sem rede o tamanho de leitura e a barra expansível da resolução que o leitor online reserva à sua página.
 - [page.css](../../services/frontend/src/styles/notebook/reader/page.css) — Centraliza a coluna de leitura na mesma medida da barra, com o conteúdo alinhado à marca, espaça capítulos e questões, define o aviso de indisponibilidade sem recuo próprio e, nas aulas baixadas, as linhas navegáveis com o título e o tamanho dentro da caixa **Neste aparelho**, e deixa a ação do estado vazio quebrar a linha em vez de passar da caixa no celular.
 
@@ -518,7 +518,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D, os ícones de categorias e disciplinas e a barra de filtros com sua folha, antes das folhas de cada área.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D, os recursos visuais interativos (`visuals/`), os ícones de categorias e disciplinas e a barra de filtros com sua folha, antes das folhas de cada área.
 
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
@@ -586,7 +586,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [index.ts](../../services/frontend/src/styles/ui/page/index.ts) — Carrega o layout, a abertura das páginas, o conteúdo rico e os estados vazios e de erro.
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo) e colunas fixas sob `--sticky-top`.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, que zera enquanto o foco está na barra do topo para que focar ou digitar na busca não role a página, o respiro da página e o caminho, que até 720 px vira um só link de volta ao nível anterior, com a seta e o nome inteiro, que quebra a linha em vez de cortar, e esconde os demais níveis e a página aberta. Em telas estreitas ou com toque, os links do caminho têm alvo de 44 px. O trilho tem 4,25 rem, a largura em que os ícones centralizados ficam na mesma coluna do menu aberto.
-- [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX e figuras sobre papel claro, e mantém numa linha só o link curto **Ver fonte** das citações (`.source-link`).
+- [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX, figuras `.visual` e figuras SVG adaptadas ao tema escuro, e mantém numa linha só o link curto **Ver fonte** das citações (`.source-link`).
 - [states.css](../../services/frontend/src/styles/ui/page/states.css) — Desenha o estado vazio canônico `.empty`: o ladrilho neutro `.empty-tile` de 40 px à esquerda, com o título no topo dele e a primeira linha da frase na base, em linhas de 20 px, e a frase e `.empty-actions` na coluna da direita, sem recuo próprio dentro de `.sheet-body`. Também organiza as linhas de caminhos das páginas de erro, sobre o painel `.board`, com o ícone neutro alinhado à primeira linha.
 
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
@@ -700,3 +700,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/emblem/index.ts) — Carrega a caixa dos ícones de categorias e disciplinas por último na folha compartilhada.
 - [emblem.css](../../services/frontend/src/styles/ui/emblem/emblem.css) — Reserva a caixa quadrada de `--emblem-size`, faz o objeto 3D ou a imagem própria ocupar a caixa sem distorção, desenha o ladrilho compacto do traço de ícone com borda de 1 px, cantos `--radius-m` e fundo `--raised`, com a imagem própria recuada, de cantos arredondados e em tons de cinza com um leve reforço de contraste, e emoldura o ícone acima do rótulo da faixa de título com borda de 1 px, fundo rebaixado e sombra rígida.
+
+### [ui/visuals/](../../services/frontend/src/styles/ui/visuals/)
+
+- [index.ts](../../services/frontend/src/styles/ui/visuals/index.ts) — Reúne na ordem da cascata a moldura compartilhada e as folhas de gráficos, mapas mentais e diagramas.
+- [chart.css](../../services/frontend/src/styles/ui/visuals/chart.css) — Estiliza os controles deslizantes, os eixos, as guias, os marcadores, a linha de leitura, as barras, a legenda e o estado vazio dos gráficos.
+- [diagram.css](../../services/frontend/src/styles/ui/visuals/diagram.css) — Estiliza fluxos lineares, grafos dirigidos, ciclos, grades comparativas, vetores cartesianos e escalas graduadas, com adaptação ao celular e ao movimento reduzido.
+- [frame.css](../../services/frontend/src/styles/ui/visuals/frame.css) — Define os tokens `--visual-*`, a caixa `.visual` com cabeçalho, ferramentas, palco, nota e legenda, os controles `.visual-btn`, `.visual-chip` e `.visual-slider`, o palco 3D `.visual-stage > .visual-space` com etiquetas sobrepostas e a adaptação ao celular e ao movimento reduzido.
+- [mindmap.css](../../services/frontend/src/styles/ui/visuals/mindmap.css) — Estiliza o quadro e as curvas do mapa mental no computador e a lista hierárquica acessível em telas estreitas, com tons por ramo, seleção e movimento reduzido.
+

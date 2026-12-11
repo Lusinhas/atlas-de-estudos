@@ -18,6 +18,7 @@ import "./status";
 import "./transitions";
 import "./interaction";
 import "./scene";
+import "./visuals";
 import "./emblem";
 import "./filters";
 import "./refine";

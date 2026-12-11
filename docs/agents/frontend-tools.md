@@ -356,7 +356,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [tests/study/prose/](../../services/frontend/tests/study/prose/)
 
 - [render.test.ts](../../services/frontend/tests/study/prose/render.test.ts) — Confere que o navegador reproduz o HTML da teoria a partir do HTML capturado e do estado sem o texto estático, que perguntas, notas, aberturas, fontes e títulos mantêm o texto e que o sumário e os minutos das seções não mudam.
-- [rules.test.ts](../../services/frontend/tests/study/prose/rules.test.ts) — Confere que os trechos repetidos no assunto em detalhes e a ideia do guia de fórmulas continuam no estado e que uma página sem teoria envia o estado inteiro.
+- [rules.test.ts](../../services/frontend/tests/study/prose/rules.test.ts) — Confere que os trechos repetidos no assunto em detalhes, a ideia do guia de fórmulas e os blocos visuais interativos (`chart`, `model`, `mindmap` e `diagram`, mesmo sem `text`) continuam no estado preservando o HTML na hidratação, e que uma página sem teoria envia o estado inteiro.
 - [support.ts](../../services/frontend/tests/study/prose/support.ts) — Monta a leitura de teste, renderiza a teoria como o servidor, captura o HTML dos grupos estáticos e renderiza a mesma teoria como o navegador.
 
 #### [tests/study/reader/](../../services/frontend/tests/study/reader/)
@@ -450,6 +450,13 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 - [prepare.test.ts](../../services/frontend/tests/sync/worker/reader/prepare.test.ts) — Confere que uma falha passageira do servidor tira do cache só a aula pedida e que um leitor com dados de conta apaga todo o cache do leitor.
 - [request.test.ts](../../services/frontend/tests/sync/worker/reader/request.test.ts) — Confere que o pedido ao service worker termina com a resposta, falha quando o worker é substituído e desiste depois da espera.
+
+### [tests/visuals/](../../services/frontend/tests/visuals/)
+
+- [chart.test.ts](../../services/frontend/tests/visuals/chart.test.ts) — Confere a compilação segura de fórmulas, a quebra de assíntotas verticais e a renderização em SSR de gráficos de função, barras, séries discretas e estado vazio.
+- [diagram.test.ts](../../services/frontend/tests/visuals/diagram.test.ts) — Confere a soma vetorial resultante e a renderização em SSR de fluxos lineares, grafos dirigidos, ciclos, grades de Punnett, vetores, escalas e estados vazios.
+- [mindmap.test.ts](../../services/frontend/tests/visuals/mindmap.test.ts) — Confere a atribuição determinística de identificadores, a proteção contra ciclos, a quebra de linhas dos nós, os leiautes direcional e bilateral sem sobreposição e a renderização em SSR.
+- [space.test.ts](../../services/frontend/tests/visuals/space.test.ts) — Confere a normalização unitária de sólidos e moléculas, a projeção de rótulos, os eixos coordenados, as predefinições e a renderização em SSR do palco 3D com alternativa em SVG.
 
 ### [tests/worker/](../../services/frontend/tests/worker/)
 

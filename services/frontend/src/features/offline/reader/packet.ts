@@ -50,6 +50,9 @@ export function usePacket(id: string) {
           const image = {
             url: URL.createObjectURL(blob),
             expandable: bitmap.has(blob.type),
+            svg:
+              blob.type === "image/svg+xml" ||
+              /\.svg(?:$|[?#])/i.test(asset.key ?? asset.url),
           };
 
           urls.set(asset.id, image);

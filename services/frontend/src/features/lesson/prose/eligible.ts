@@ -1,4 +1,5 @@
 import type { Block, Study } from "~/features/lesson/publication";
+import { isVisual } from "~/ui/visuals";
 
 export interface Rules {
   compared: string[];
@@ -21,7 +22,12 @@ export function proseRules(study: Study, slug: string): Rules {
 }
 
 export function staticBlock(block: Block, rules: Rules) {
-  if (block.activity || structural.has(block.type) || roles.has(`${block.role}`)) {
+  if (
+    block.activity ||
+    structural.has(block.type) ||
+    roles.has(`${block.role}`) ||
+    isVisual(block.type)
+  ) {
     return false;
   }
 

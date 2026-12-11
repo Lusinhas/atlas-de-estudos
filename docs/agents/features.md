@@ -97,7 +97,9 @@ O endereço do leitor conserva a etapa por meio do parâmetro público `modo`. A
 | Exercícios | Apresenta práticas e, quando presente, a aferição, com uma folha por questão no padrão da página de questão e o resumo da nota. A correção no servidor confere a versão, os IDs e as escolhas e devolve o resultado da atividade. | [Exercícios](../../services/frontend/src/features/exercises/actions/exercises.tsx)<br>[Verificação](../../services/frontend/src/features/exercises/verification/assessment.tsx)<br>[Folha da questão](../../services/frontend/src/ui/question/group.tsx)<br>[Aferição no backend](../../services/backend/crates/functionality/src/services/catalog/practice/) |
 | Aula rápida | Abre uma leitura resumida depois que a leitura foi concluída e a aferição foi aprovada; passar na aferição registra a leitura pendente. O progresso fica no caderno da conta e aparece na trilha de etapas; o visitante libera a aula rápida só durante a visita. | [Aula rápida](../../services/frontend/src/features/reader/quick/lesson.tsx)<br>[Estado de progresso](../../services/frontend/src/features/reader/progress/state.ts)<br>[Trilha com o estado](../../services/frontend/src/features/reader/trail/stages.ts)<br>[Bloco Ao terminar a leitura](../../services/frontend/src/features/reader/completion/ending.tsx) |
 
-Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da leitura rápida.
+Os blocos visuais interativos (`chart`, `model`, `scene`, `mindmap` e `diagram`) são despachados por `RichText` pelo componente `Visual`, tanto no leitor de aulas quanto nas questões, na oficina de redação e no leitor sem rede, com legenda formatada como prosa. Na teoria, `staticBlock` exclui esses tipos da otimização de prosa estática para que o servidor não apague o payload JSON de `ProseScope` e o navegador os hidrate com controles interativos. Figuras SVG estáticas (`img[src$=".svg"]`) recebem fundo adaptado por `light-dark()` e inversão de luminosidade no tema escuro no conteúdo rico e no leitor sem rede, enquanto o editor de textos de apoio nomeia os blocos visuais em português pelo título ou pela legenda.
+
+Verificação direcionada. Confira ordem de etapas, vizinhos, desbloqueio da leitura rápida, preservação dos blocos visuais na hidratação e renderização dos componentes visuais.
 
 - [Navegação Rust](../../services/backend/crates/functionality/tests/navigation.rs)
 - [Jornadas do leitor](../../tests/suites/features/study/reader/)
@@ -107,6 +109,9 @@ Verificação direcionada. Confira ordem de etapas, vizinhos e desbloqueio da le
 - [Pergunta rápida no editor](../../tests/suites/features/entry/editor/check.spec.ts)
 - [Visitante no leitor](../../tests/suites/features/study/visitor/pages.spec.ts)
 - [Estudante conectado no leitor](../../tests/suites/features/study/visitor/signed.spec.ts)
+- [Componentes visuais e blocos ricos](../../services/frontend/src/ui/visuals/)
+- [Preservação de prosa e blocos visuais](../../services/frontend/tests/study/prose/rules.test.ts)
+- [Testes unitários dos recursos visuais](../../services/frontend/tests/visuals/)
 
 ## Estratégias, treinos e treino surpresa
 

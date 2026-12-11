@@ -1,4 +1,5 @@
 import { keyed } from "~/ui/common/keys";
+import { isVisual, Visual } from "~/ui/visuals";
 import { Media, Table } from "./objects";
 import { Prose } from "./prose";
 
@@ -33,6 +34,15 @@ export function Block({ value, inlineListItems }: Content) {
   }
 
   const item = value as Data;
+
+  if (isVisual(item.type)) {
+    const caption =
+      typeof item.caption === "string" && item.caption.trim() ? (
+        <Prose compact text={item.caption} />
+      ) : undefined;
+
+    return <Visual item={item} caption={caption} />;
+  }
 
   switch (item.type) {
     case "formula":

@@ -5,6 +5,7 @@ import { RichText } from "~/ui/content";
 export interface CachedFigure {
   url: string;
   expandable: boolean;
+  svg?: boolean;
 }
 
 export type Gallery = Map<string, CachedFigure>;
@@ -63,7 +64,10 @@ function Picture({ image, alt = "" }: { image?: CachedFigure; alt?: string }) {
     return alt ? <span>{alt}</span> : null;
   }
 
-  const thumbnail = <img src={image.url} alt={alt} />;
+  const svg = Boolean(image.svg) || /\.svg(?:$|[?#])/i.test(image.url);
+  const thumbnail = (
+    <img src={image.url} alt={alt} data-svg={svg ? "true" : undefined} />
+  );
 
   return (
     <figure>

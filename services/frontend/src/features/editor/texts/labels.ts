@@ -8,11 +8,20 @@ const kinds: Record<string, string> = {
   list: "Lista",
   formula: "Fórmula",
   callout: "Destaque",
+  chart: "Gráfico",
+  model: "Modelo 3D",
+  scene: "Modelo 3D",
+  mindmap: "Mapa mental",
+  diagram: "Diagrama",
 };
 
 export function describe(block: Block) {
   const kind = kinds[block.type ?? ""] ?? "Conteúdo formatado";
-  const detail = block.asset?.alt || block.text || block.asset?.key || "";
+  const record = block as Record<string, unknown>;
+  const title = typeof record.title === "string" ? record.title : "";
+  const caption = typeof record.caption === "string" ? record.caption : "";
+  const detail =
+    block.asset?.alt || block.text || title || caption || block.asset?.key || "";
 
   return detail ? `${kind}: ${detail}` : kind;
 }
