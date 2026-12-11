@@ -2,6 +2,8 @@
 
 Estas regras valem para todo o repositório. As seções seguem a ordem em que você precisa delas: antes de mudar, ao planejar, ao escrever código, ao testar e ao entregar.
 
+Responda sempre ao usuário em português.
+
 ## 1. Antes de qualquer mudança
 
 - Leia [SPEC.md](SPEC.md) e [ARCHITECTURE.md](ARCHITECTURE.md) antes de alterar código, testes, configuração ou documentação.
