@@ -92,6 +92,7 @@
 .visual-btn[aria-pressed="true"],
 .visual-btn[aria-selected="true"],
 .visual-btn[data-active="true"] {
+  --tint-time: var(--duration-instant);
   border-color: var(--choice-line);
   background: var(--choice);
   color: var(--choice-ink);
@@ -129,7 +130,9 @@
   transition:
     background-color var(--tint-time) var(--ease-out),
     border-color var(--tint-time) var(--ease-out),
-    color var(--tint-time) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out),
+    translate var(--key-time) var(--ease-out);
 }
 
 .visual-chip > input {
@@ -146,9 +149,16 @@
   color: var(--text);
 }
 
+.visual-chip:where(:has(> input:enabled)):active {
+  --tint-time: var(--duration-instant);
+  --key-time: var(--duration-press);
+  translate: 0 1px;
+}
+
 .visual-chip[aria-pressed="true"],
 .visual-chip[aria-selected="true"],
 .visual-chip[data-active="true"] {
+  --tint-time: var(--duration-instant);
   border-color: var(--choice-line);
   background: var(--choice);
   color: var(--choice-ink);
@@ -167,7 +177,15 @@ a.visual-chip:hover {
   color: var(--text);
 }
 
+button.visual-chip:where(:not(:disabled)):active,
+a.visual-chip:active {
+  --tint-time: var(--duration-instant);
+  --key-time: var(--duration-press);
+  translate: 0 1px;
+}
+
 .visual-chip:has(> input:checked) {
+  --tint-time: var(--duration-instant);
   border-color: var(--choice-line);
   background: var(--choice);
   color: var(--choice-ink);
@@ -314,6 +332,19 @@ canvas.visual-canvas[data-dragging="true"],
   color: var(--text-read);
   font-size: var(--size-small);
   line-height: var(--leading-ui);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+  animation: visual-note-in var(--duration-base) var(--ease-out);
+}
+
+.visual-note:has(> .visual-note-body) {
+  animation: none;
+}
+
+.visual-note-body {
+  animation: visual-note-in var(--duration-base) var(--ease-out);
 }
 
 .visual-caption {
@@ -324,21 +355,49 @@ canvas.visual-canvas[data-dragging="true"],
   line-height: var(--leading-ui);
 }
 
-:root[data-motion="paused"] .visual-btn:active:not(:disabled, [aria-disabled="true"]) {
+@keyframes visual-note-in {
+  from {
+    opacity: 0;
+    translate: 0 3px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+:root[data-motion="paused"] .visual-btn,
+:root[data-motion="paused"] .visual-chip,
+:root[data-motion="paused"] .visual-note,
+:root[data-motion="paused"] .visual-note-body,
+:root[data-motion="paused"] canvas.visual-canvas {
+  transition: none;
+  animation: none;
+}
+
+:root[data-motion="paused"] .visual-btn:active:not(:disabled, [aria-disabled="true"]),
+:root[data-motion="paused"] .visual-chip:where(:has(> input:enabled)):active,
+:root[data-motion="paused"] button.visual-chip:where(:not(:disabled)):active,
+:root[data-motion="paused"] a.visual-chip:active {
   translate: none;
 }
 
-:root[data-motion="paused"] canvas.visual-canvas {
-  transition: none;
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .visual-btn:active:not(:disabled, [aria-disabled="true"]) {
-    translate: none;
-  }
-
+  .visual-btn,
+  .visual-chip,
+  .visual-note,
+  .visual-note-body,
   canvas.visual-canvas {
     transition: none;
+    animation: none;
+  }
+
+  .visual-btn:active:not(:disabled, [aria-disabled="true"]),
+  .visual-chip:where(:has(> input:enabled)):active,
+  button.visual-chip:where(:not(:disabled)):active,
+  a.visual-chip:active {
+    translate: none;
   }
 }
 

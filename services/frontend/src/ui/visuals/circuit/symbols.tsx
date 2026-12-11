@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { toneColor, toneSoft } from "~/ui/visuals/shared";
 import {
   type CircuitComponent,
@@ -180,7 +181,6 @@ export function CircuitSymbol({
             color={color}
             soft={toneSoft(component.tone)}
             angleDeg={geometry.angleDeg}
-            closed={closed}
             conducting={conducting}
           />
         </g>
@@ -266,6 +266,10 @@ export function CurrentArrow({
   const labelX = round((ax1 + ax2) / 2 + sideX * 13);
   const labelY = round((ay1 + ay2) / 2 + sideY * 13);
   const anchor = labelAnchor(sideX);
+  const chargeStyle = {
+    "--charge-dx": `${round(ax2 - ax1)}px`,
+    "--charge-dy": `${round(ay2 - ay1)}px`,
+  } as CSSProperties;
 
   return (
     <g className="circuit-current" data-current={current.id}>
@@ -280,6 +284,19 @@ export function CurrentArrow({
         strokeDasharray={interrupted ? "4 3" : undefined}
         markerEnd={`url(#${markerId}-${current.tone})`}
       />
+      <g
+        className="circuit-charge-track"
+        data-interrupted={interrupted ? "true" : undefined}
+      >
+        <circle
+          className="circuit-charge"
+          cx={ax1}
+          cy={ay1}
+          r={2.8}
+          fill={color}
+          style={chargeStyle}
+        />
+      </g>
       {current.label && (
         <text
           className="circuit-current-label"
@@ -405,14 +422,12 @@ function ComponentGlyph({
   color,
   soft,
   angleDeg,
-  closed,
   conducting,
 }: {
   type: CircuitComponentType;
   color: string;
   soft: string;
   angleDeg: number;
-  closed: boolean;
   conducting: boolean;
 }) {
   switch (type) {
@@ -457,27 +472,15 @@ function ComponentGlyph({
     case "switch":
       return (
         <>
-          {closed ? (
-            <line className="circuit-switch-lever" x1={-15} y1={0} x2={15} y2={0} />
-          ) : (
-            <>
-              <line
-                className="circuit-switch-gap"
-                x1={-14}
-                y1={0}
-                x2={14}
-                y2={0}
-                strokeDasharray="3 3"
-              />
-              <line
-                className="circuit-switch-lever"
-                x1={-15.4}
-                y1={-1.5}
-                x2={11.5}
-                y2={-17}
-              />
-            </>
-          )}
+          <line
+            className="circuit-switch-gap"
+            x1={-14}
+            y1={0}
+            x2={14}
+            y2={0}
+            strokeDasharray="3 3"
+          />
+          <line className="circuit-switch-lever" x1={-15} y1={0} x2={15} y2={0} />
           <circle className="circuit-terminal" cx={-18} cy={0} r={3} />
           <circle className="circuit-terminal" cx={18} cy={0} r={3} />
         </>

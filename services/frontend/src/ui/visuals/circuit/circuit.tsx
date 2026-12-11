@@ -132,6 +132,16 @@ export function Circuit({ item, caption }: CircuitProps) {
     ) : undefined;
 
   const note = resolveNote(parsed, selectedId, switches, isClosed, allSwitchesClosed);
+  const selectedComponent = parsed.components.find((entry) => entry.id === selectedId);
+  const noteKey = selectedComponent
+    ? selectedComponent.type === "switch"
+      ? `${selectedComponent.id}-${isClosed(selectedComponent)}`
+      : selectedComponent.id
+    : selectedId
+      ? `node-${selectedId}`
+      : switches.length > 0
+        ? `all-${allSwitchesClosed}`
+        : "default";
   const { width, height } = parsed.layout;
   const maxWidth = Math.min(Math.round(width * 1.05), 620);
   const stageStyle = {
@@ -154,6 +164,7 @@ export function Circuit({ item, caption }: CircuitProps) {
       caption={resolvedCaption}
       tools={tools}
       note={note}
+      noteKey={noteKey}
     >
       <section
         className="circuit-stage"

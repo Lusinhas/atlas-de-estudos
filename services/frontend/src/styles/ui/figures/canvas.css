@@ -32,9 +32,9 @@
   overflow: visible;
 }
 
-.canvas-grid line {
-  stroke: var(--visual-grid);
-  stroke-width: 1;
+.canvas-grid circle {
+  fill: var(--line-strong);
+  opacity: 0.55;
 }
 
 .canvas-panel-box {
@@ -45,20 +45,36 @@
   font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
 }
 
+.canvas-layered {
+  animation: canvas-layer-in var(--duration-slow) var(--ease-snap)
+    calc(var(--canvas-order, 0) * var(--stagger)) backwards;
+}
+
 .canvas-shape {
   stroke-width: 1.4;
   stroke-linejoin: round;
   transition:
-    fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    filter var(--duration-base) var(--ease-snap);
 }
 
 .canvas-stroke {
   stroke-linejoin: round;
   transition:
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-layered .canvas-stroke[data-draw="solid"] {
+  animation: canvas-stroke-draw var(--duration-slow) var(--ease-snap)
+    calc(var(--canvas-order, 0) * var(--stagger)) backwards;
+}
+
+.canvas-layered .canvas-stroke[data-draw="dashed"] {
+  animation: canvas-stroke-dash-in var(--duration-slow) var(--ease-snap)
+    calc(var(--canvas-order, 0) * var(--stagger)) backwards;
 }
 
 .canvas-wave {
@@ -66,8 +82,8 @@
   stroke-linecap: round;
   stroke-linejoin: round;
   transition:
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
 .canvas-arc-fill,
@@ -80,44 +96,57 @@
   stroke-linecap: round;
   stroke-linejoin: round;
   transition:
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
 .canvas-point {
   stroke-width: 1.75;
+  transform-box: fill-box;
+  transform-origin: center;
   transition:
-    fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
 }
 
 .canvas-eye-lid {
-  stroke-width: 1.5;
+  stroke-width: 1.4;
   stroke-linejoin: round;
   transition:
-    fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
 .canvas-eye-iris {
   stroke-width: 1.15;
+  transform-box: fill-box;
+  transform-origin: center;
   transition:
-    fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
+}
+
+.canvas-ruler-group {
+  filter: drop-shadow(0 2px 4px color-mix(in srgb, var(--text) 10%, transparent));
+  transition:
+    filter var(--duration-base) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
 }
 
 .canvas-ruler-body {
-  fill: var(--sunken);
+  fill: var(--raised);
   stroke: var(--line-strong);
   stroke-width: 1.15;
   stroke-linejoin: round;
   transition:
-    fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
 .canvas-ruler-band {
@@ -128,7 +157,7 @@
   stroke: var(--control-line);
   stroke-width: 1.35;
   stroke-linecap: round;
-  transition: stroke var(--tint-time) var(--ease-out);
+  transition: stroke var(--tint-time) var(--ease-snap);
 }
 
 .canvas-ruler-tick-major {
@@ -159,7 +188,7 @@
 }
 
 .canvas-ruler-label {
-  fill: var(--text-soft);
+  fill: var(--text-faint);
   font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-ui);
   paint-order: stroke;
   stroke: var(--surface);
@@ -184,6 +213,33 @@
   stroke-linejoin: round;
 }
 
+.canvas-pill {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform var(--duration-base) var(--ease-snap);
+  animation: canvas-pill-in var(--duration-base) var(--ease-snap) backwards;
+}
+
+.canvas-layered .canvas-pill {
+  animation-delay: calc((var(--canvas-order, 0) + 1) * var(--stagger));
+}
+
+.canvas-tag-bg {
+  fill: color-mix(in srgb, var(--surface) 92%, transparent);
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-tag-text {
+  font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition: fill var(--tint-time) var(--ease-snap);
+}
+
 .canvas-text {
   font-family: var(--font-ui);
   font-size: var(--size-small);
@@ -204,11 +260,13 @@
 }
 
 .canvas-text-badge {
-  stroke-width: 1.15;
+  fill: color-mix(in srgb, var(--surface) 92%, transparent);
+  stroke: var(--line-strong);
+  stroke-width: 1;
   transition:
-    fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
 .canvas-hit {
@@ -233,10 +291,24 @@
 
 .canvas-interactive[data-hovered="true"] .canvas-shape {
   stroke-width: 1.9;
+  filter: drop-shadow(0 1px 3px color-mix(in srgb, var(--text) 10%, transparent));
 }
 
 .canvas-interactive[data-hovered="true"] .canvas-text-badge {
-  stroke-width: 1.65;
+  stroke: var(--control-line);
+  stroke-width: 1.5;
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-pill {
+  transform: translateY(-1px);
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-tag-bg {
+  stroke: var(--control-line);
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-ruler-group {
+  filter: drop-shadow(0 3px 6px color-mix(in srgb, var(--text) 14%, transparent));
 }
 
 .canvas-interactive[data-hovered="true"] .canvas-ruler-body {
@@ -257,6 +329,7 @@
 .canvas-interactive[data-hovered="true"] .canvas-point {
   stroke: var(--control-line);
   stroke-width: 2.3;
+  transform: scale(1.15);
 }
 
 .canvas-interactive[data-hovered="true"] .canvas-eye-lid {
@@ -266,6 +339,7 @@
 
 .canvas-interactive[data-hovered="true"] .canvas-eye-iris {
   stroke-width: 1.4;
+  transform: scale(1.12);
 }
 
 .canvas-interactive[data-selected="true"] .canvas-shape,
@@ -274,6 +348,27 @@
   fill: var(--choice);
   stroke: var(--choice-line);
   stroke-width: 2.1;
+}
+
+.canvas-interactive[data-selected="true"] .canvas-shape {
+  filter: drop-shadow(
+    0 2px 5px color-mix(in srgb, var(--choice-line) 20%, transparent)
+  );
+}
+
+.canvas-interactive[data-selected="true"] .canvas-pill {
+  transform: translateY(-1px) scale(1.03);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-tag-bg {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-ruler-group {
+  filter: drop-shadow(
+    0 3px 8px color-mix(in srgb, var(--choice-line) 24%, transparent)
+  );
 }
 
 .canvas-interactive[data-selected="true"] .canvas-ruler-edge {
@@ -293,6 +388,7 @@
 .canvas-interactive[data-selected="true"] .canvas-point {
   stroke: var(--choice-line);
   stroke-width: 2.6;
+  transform: scale(1.22);
 }
 
 .canvas-interactive[data-selected="true"] .canvas-eye-lid {
@@ -303,6 +399,59 @@
 
 .canvas-interactive[data-selected="true"] .canvas-eye-iris {
   stroke-width: 1.5;
+  transform: scale(1.12);
+}
+
+@keyframes canvas-layer-in {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: var(--canvas-el-opacity, 1);
+    transform: translateY(0);
+  }
+}
+
+@keyframes canvas-stroke-draw {
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes canvas-stroke-dash-in {
+  from {
+    stroke-dashoffset: 20;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes canvas-pill-in {
+  from {
+    opacity: 0;
+    transform: translateY(-2px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+:root[data-motion="paused"] .canvas-layered,
+:root[data-motion="paused"] .canvas-layered .canvas-stroke[data-draw],
+:root[data-motion="paused"] .canvas-pill {
+  animation: none;
 }
 
 :root[data-motion="paused"] .canvas-shape,
@@ -312,13 +461,23 @@
 :root[data-motion="paused"] .canvas-point,
 :root[data-motion="paused"] .canvas-eye-lid,
 :root[data-motion="paused"] .canvas-eye-iris,
+:root[data-motion="paused"] .canvas-ruler-group,
 :root[data-motion="paused"] .canvas-ruler-body,
 :root[data-motion="paused"] .canvas-ruler-edge,
+:root[data-motion="paused"] .canvas-pill,
+:root[data-motion="paused"] .canvas-tag-bg,
+:root[data-motion="paused"] .canvas-tag-text,
 :root[data-motion="paused"] .canvas-text-badge {
   transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .canvas-layered,
+  .canvas-layered .canvas-stroke[data-draw],
+  .canvas-pill {
+    animation: none;
+  }
+
   .canvas-shape,
   .canvas-stroke,
   .canvas-wave,
@@ -326,16 +485,26 @@
   .canvas-point,
   .canvas-eye-lid,
   .canvas-eye-iris,
+  .canvas-ruler-group,
   .canvas-ruler-body,
   .canvas-ruler-edge,
+  .canvas-pill,
+  .canvas-tag-bg,
+  .canvas-tag-text,
   .canvas-text-badge {
     transition: none;
   }
 }
 
 @media (forced-colors: active) {
+  .canvas-shape,
+  .canvas-ruler-group {
+    filter: none;
+  }
+
   .canvas-panel-box,
   .canvas-ruler-body,
+  .canvas-tag-bg,
   .canvas-text-badge,
   .canvas-eye-lid {
     stroke: CanvasText;
@@ -345,6 +514,7 @@
   .canvas-interactive[data-selected="true"] .canvas-stroke,
   .canvas-interactive[data-selected="true"] .canvas-wave,
   .canvas-interactive[data-selected="true"] .canvas-ruler-body,
+  .canvas-interactive[data-selected="true"] .canvas-tag-bg,
   .canvas-interactive[data-selected="true"] .canvas-eye-lid,
   .canvas-interactive[data-selected="true"] .canvas-point {
     stroke: Highlight;

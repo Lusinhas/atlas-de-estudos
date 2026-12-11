@@ -5,6 +5,7 @@
 :root[data-motion="paused"] .loading-dots::after,
 :root[data-motion="paused"] .button[data-busy]::after,
 :root[data-motion="paused"] .button[aria-busy="true"]::after,
+:root[data-motion="paused"] .circuit-charge,
 :root[data-motion="paused"]
   main:where(
     [aria-busy="true"],

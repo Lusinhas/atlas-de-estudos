@@ -40,6 +40,13 @@
   transition: stroke-width var(--tint-time) var(--ease-out);
 }
 
+.circuit-component[data-hovered="true"],
+.circuit-component[data-selected="true"],
+.circuit-node[data-hovered="true"],
+.circuit-node[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
 .circuit-component[data-hovered="true"] .circuit-glyph {
   stroke-width: 2.6;
 }
@@ -55,6 +62,15 @@
 
 .circuit-body.circuit-bulb-lit {
   fill: var(--visual-warning-soft);
+  transition:
+    fill var(--duration-slow) var(--ease-out),
+    opacity var(--duration-slow) var(--ease-out);
+}
+
+.circuit-component[data-type="bulb"] .circuit-body {
+  transition:
+    fill var(--duration-slow) var(--ease-out),
+    opacity var(--duration-slow) var(--ease-out);
 }
 
 .circuit-component[data-hovered="true"] .circuit-body {
@@ -74,7 +90,9 @@
 }
 
 .circuit-bulb-filament {
-  transition: opacity var(--tint-time) var(--ease-out);
+  transition:
+    fill var(--duration-slow) var(--ease-out),
+    opacity var(--duration-slow) var(--ease-out);
 }
 
 .circuit-component[data-conducting="false"] .circuit-bulb-filament {
@@ -85,9 +103,12 @@
   fill: color-mix(in srgb, var(--choice) 65%, transparent);
   stroke: var(--choice-line);
   stroke-width: 1.25;
+  transform-box: fill-box;
+  transform-origin: center;
   transition:
     fill var(--tint-time) var(--ease-out),
     stroke var(--tint-time) var(--ease-out);
+  animation: circuit-select-in var(--duration-base) var(--ease-snap);
 }
 
 .circuit-terminal {
@@ -103,10 +124,28 @@
 .circuit-switch-gap {
   stroke: var(--text-faint);
   stroke-width: 1.4;
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+.circuit-component[data-closed="false"] .circuit-switch-gap {
+  opacity: 1;
 }
 
 .circuit-switch-lever {
-  transition: stroke var(--tint-time) var(--ease-out);
+  transform-origin: -15px 0px;
+  transform: rotate(0deg);
+  transition:
+    transform var(--duration-slow) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-out);
+}
+
+.circuit-component[data-closed="true"] .circuit-switch-lever {
+  transform: rotate(0deg);
+}
+
+.circuit-component[data-closed="false"] .circuit-switch-lever {
+  transform: rotate(-32deg);
 }
 
 .circuit-junction {
@@ -119,7 +158,8 @@
   transition:
     fill var(--tint-time) var(--ease-out),
     stroke var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    stroke-width var(--tint-time) var(--ease-out),
+    r var(--duration-base) var(--ease-snap);
 }
 
 .circuit-node[data-hovered="true"] .circuit-node-dot {
@@ -165,11 +205,32 @@
 }
 
 .circuit-currents {
-  transition: opacity var(--tint-time) var(--ease-out);
+  transition: opacity var(--duration-slow) var(--ease-out);
 }
 
 .circuit-currents[data-interrupted="true"] {
   opacity: 0.42;
+}
+
+.circuit-charge-track {
+  opacity: 1;
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+.circuit-charge {
+  stroke: var(--surface);
+  stroke-width: 1.2;
+  paint-order: stroke;
+  pointer-events: none;
+  animation: circuit-charge-flow var(--cadence-loading) var(--ease-in-out) infinite;
+}
+
+.circuit-charge-track[data-interrupted="true"] {
+  opacity: 0;
+}
+
+.circuit-charge-track[data-interrupted="true"] .circuit-charge {
+  animation-play-state: paused;
 }
 
 .circuit-hit {
@@ -202,28 +263,81 @@
   transform: translate(-50%, -50%);
 }
 
+@keyframes circuit-select-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes circuit-charge-flow {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+
+  16% {
+    opacity: 1;
+  }
+
+  82% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(var(--charge-dx, 0px), var(--charge-dy, 0px));
+  }
+}
+
+:root[data-motion="paused"] .circuit-selection {
+  animation: none;
+}
+
 :root[data-motion="paused"] .circuit-glyph,
 :root[data-motion="paused"] .circuit-battery-thick,
 :root[data-motion="paused"] .circuit-body,
+:root[data-motion="paused"] .circuit-body.circuit-bulb-lit,
+:root[data-motion="paused"] .circuit-component[data-type="bulb"] .circuit-body,
 :root[data-motion="paused"] .circuit-bulb-filament,
 :root[data-motion="paused"] .circuit-selection,
 :root[data-motion="paused"] .circuit-terminal,
+:root[data-motion="paused"] .circuit-switch-gap,
 :root[data-motion="paused"] .circuit-switch-lever,
 :root[data-motion="paused"] .circuit-node-dot,
-:root[data-motion="paused"] .circuit-currents {
+:root[data-motion="paused"] .circuit-currents,
+:root[data-motion="paused"] .circuit-charge-track {
   transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .circuit-selection {
+    animation: none;
+  }
+
+  .circuit-charge {
+    animation: none;
+    opacity: 0;
+  }
+
   .circuit-glyph,
   .circuit-battery-thick,
   .circuit-body,
+  .circuit-body.circuit-bulb-lit,
+  .circuit-component[data-type="bulb"] .circuit-body,
   .circuit-bulb-filament,
   .circuit-selection,
   .circuit-terminal,
+  .circuit-switch-gap,
   .circuit-switch-lever,
   .circuit-node-dot,
-  .circuit-currents {
+  .circuit-currents,
+  .circuit-charge-track {
     transition: none;
   }
 }

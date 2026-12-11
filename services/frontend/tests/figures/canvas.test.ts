@@ -181,10 +181,10 @@ test("rulerTicks and rulerFrame calibrate tick lengths, generous padding and uni
   expect(halves[0].tip[1]).toBeCloseTo(209.58, 2);
   expect(minors[0].tip[1]).toBeCloseTo(206.16, 2);
   expect(majors[0].labelAt).toEqual([40, 225]);
-  expect(frame.pad).toBe(24);
-  expect(frame.bodyPoints.startsWith("16,200 464,200")).toBe(true);
-  expect(frame.unitAt[0]).toBe(462);
-  expect(frame.labelAt[0]).toBe(240);
+  expect(frame.pad).toBe(28);
+  expect(frame.bodyPoints.startsWith("12,200 468,200")).toBe(true);
+  expect(frame.unitAt).toEqual([456, 225]);
+  expect(frame.labelAt).toEqual([240, 251]);
   expect(rulerTicks([0, 0], [100, 0], 5, 2, 1)).toEqual([]);
 });
 
@@ -519,11 +519,12 @@ test("renders schematic eye observer, rounded ruler finish and editorial width c
 
   expect(html).toContain("--canvas-max-w:660px");
   expect(html).toContain('markerWidth="8.5"');
-  expect(html).toContain('<rect width="7" height="7" fill="var(--sunken)"');
-  expect(html).toContain('stroke-width="0.9"');
-  expect(html).toContain('stroke-opacity="0.24"');
+  expect(html).toContain('<rect width="8" height="8" fill="var(--sunken)"');
+  expect(html).toContain('stroke-width="0.75"');
+  expect(html).toContain('stroke-opacity="0.28"');
+  expect(html).toContain("canvas-ruler-group");
   expect(html).toContain('<rect class="canvas-ruler-body"');
-  expect(html).toContain('rx="4"');
+  expect(html).toContain('rx="5"');
   expect(html).toContain("canvas-ruler-band");
   expect(html).toContain("canvas-ruler-edge");
   expect(html).toContain("canvas-ruler-label");
@@ -531,6 +532,9 @@ test("renders schematic eye observer, rounded ruler finish and editorial width c
   expect(html).toContain("canvas-eye-lid");
   expect(html).toContain("canvas-eye-iris");
   expect(html).toContain("canvas-eye-pupil");
+  expect(html).toContain("canvas-eye-glint");
+  expect(html).toContain("canvas-tag-bg");
+  expect(html).toContain("canvas-tag-text");
   expect(html).toContain('cy="2.08"');
   expect(html).toContain('cy="2.6"');
   expect(html).toContain("Olhar frontal");
@@ -542,6 +546,115 @@ test("renders schematic eye observer, rounded ruler finish and editorial width c
   });
 
   expect(wide).toContain("--canvas-max-w:760px");
+});
+
+test("supports stroke:false, opaque soft fills, dot grid, calm ink strokes and tag pills", () => {
+  const input = {
+    width: 600,
+    height: 280,
+    grid: 40,
+    elements: [
+      {
+        id: "solo",
+        type: "rect",
+        x: 20,
+        y: 220,
+        width: 560,
+        height: 24,
+        fill: "hatch",
+        tone: "ink",
+        stroke: false,
+      },
+      {
+        id: "rampa",
+        type: "polygon",
+        points: [
+          [80, 220],
+          [380, 220],
+          [80, 100],
+        ],
+        fill: "soft",
+        tone: "ink",
+      },
+      {
+        id: "bloco",
+        type: "rect",
+        x: 170,
+        y: 112,
+        width: 52,
+        height: 36,
+        rx: 4,
+        fill: "soft",
+        tone: "accent",
+        label: "m",
+      },
+      {
+        id: "ferrule",
+        type: "circle",
+        cx: 460,
+        cy: 120,
+        r: 18,
+        fill: "soft",
+        tone: "warning",
+        stroke: false,
+      },
+      {
+        id: "ponta",
+        type: "ellipse",
+        cx: 510,
+        cy: 120,
+        rx: 20,
+        ry: 10,
+        fill: "soft",
+        tone: "danger",
+        stroke: false,
+      },
+      {
+        id: "peso",
+        type: "arrow",
+        from: [196, 130],
+        to: [196, 206],
+        tone: "danger",
+        label: "P = m·g",
+      },
+      {
+        id: "olho",
+        type: "eye",
+        at: [440, 56],
+        lookAt: [440, 180],
+        tone: "accent",
+        label: "Visada",
+        align: "left",
+      },
+    ],
+  };
+  const spec = parseCanvas(input);
+  const html = renderCanvas(input);
+
+  expect(spec.elements[0].type === "rect" && spec.elements[0].stroke).toBe(false);
+  expect(spec.elements[1].type === "polygon" && spec.elements[1].stroke).toBe(true);
+  expect(spec.elements[3].type === "circle" && spec.elements[3].stroke).toBe(false);
+  expect(spec.elements[4].type === "ellipse" && spec.elements[4].stroke).toBe(false);
+
+  expect(html).toContain('<g class="canvas-grid"><circle');
+  expect(html).toContain('r="1.05"');
+  expect(html).not.toContain('<g class="canvas-grid"><line');
+  expect(html).toContain('stroke="none"');
+  expect(html).toContain('fill="var(--raised)" stroke="var(--control-line)"');
+  expect(html).toContain(
+    'fill="color-mix(in srgb, var(--visual-accent) 18%, var(--raised))"',
+  );
+  expect(html).toContain(
+    'stroke="color-mix(in srgb, var(--visual-accent) 82%, var(--line-strong))"',
+  );
+  expect(html).toContain('class="canvas-pill"');
+  expect(html).toContain('class="canvas-tag-bg"');
+  expect(html).toContain('class="canvas-tag-text"');
+  expect(html).toContain("P = m·g");
+  expect(html).toContain('text-anchor="middle"');
+  expect(html).toContain(
+    'fill="color-mix(in srgb, var(--visual-accent) 24%, var(--raised))"',
+  );
 });
 
 test("renders empty fallback for missing or invalid canvas inputs", () => {

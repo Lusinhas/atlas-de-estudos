@@ -57,7 +57,7 @@ export type PointLabelPlacement = {
   baseline: "auto" | "central" | "hanging";
 };
 
-const rulerPad = 24;
+const rulerPad = 28;
 
 export function polarPoint(
   cx: number,
@@ -271,10 +271,10 @@ export function rulerTicks(
   const subdivisions = majorCount * rawSub > 400 ? 1 : rawSub;
   const safeStep = majorCount > 100 ? span / 100 : step;
   const subStep = safeStep / subdivisions;
-  const majorLen = Math.min(height * 0.38, 14);
+  const majorLen = rulerMajorLength(height);
   const halfLen = majorLen * 0.7;
   const minorLen = majorLen * 0.45;
-  const numDist = Math.max(majorLen + 7, height - 11);
+  const numDist = rulerNumberDist(height);
   const ticks: RulerTick[] = [];
 
   for (let index = 0; index <= 400; index += 1) {
@@ -356,8 +356,8 @@ export function rulerFrame(
   const rawAngle = (Math.atan2(dy, dx) * 180) / Math.PI;
   const angleDeg =
     rawAngle > 90 ? rawAngle - 180 : rawAngle < -90 ? rawAngle + 180 : rawAngle;
-  const unitOffset = pad - 2;
-  const captionDist = height + 13;
+  const numDist = rulerNumberDist(height);
+  const captionDist = height + 15;
 
   return {
     bodyPoints: [topLeft, topRight, bottomRight, bottomLeft]
@@ -367,8 +367,8 @@ export function rulerFrame(
     rawAngleDeg: round(rawAngle),
     pad,
     unitAt: [
-      round(to[0] + ux * unitOffset + nx * captionDist),
-      round(to[1] + uy * unitOffset + ny * captionDist),
+      round(to[0] + ux * 16 + nx * numDist),
+      round(to[1] + uy * 16 + ny * numDist),
     ],
     labelAt: [round(midX + nx * captionDist), round(midY + ny * captionDist)],
     length,
@@ -828,6 +828,14 @@ function unitDeg(deg: number): [number, number] {
   const rad = (deg * Math.PI) / 180;
 
   return [Math.cos(rad), Math.sin(rad)];
+}
+
+function rulerMajorLength(height: number): number {
+  return Math.min(height * 0.38, 14);
+}
+
+function rulerNumberDist(height: number): number {
+  return Math.max(rulerMajorLength(height) + 7, height - 11);
 }
 
 function cleanZero(value: number): number {

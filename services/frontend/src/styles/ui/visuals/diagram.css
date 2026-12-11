@@ -45,13 +45,14 @@
     border-color var(--tint-time) var(--ease-out),
     color var(--tint-time) var(--ease-out),
     box-shadow var(--key-time) var(--ease-out),
-    translate var(--key-time) var(--ease-out);
+    translate var(--key-time) var(--ease-snap);
 }
 
 .diagram-step:hover {
   border-color: var(--control-line);
   background: var(--overlay);
   box-shadow: var(--depth-key-hover);
+  translate: 0 -1px;
 }
 
 .diagram-step:active {
@@ -183,15 +184,24 @@
     var(--line-strong)
   );
   stroke-width: 1.5;
+  transform-box: fill-box;
+  transform-origin: center;
   transition:
     fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out);
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
+}
+
+.diagram-cycle-node[data-selected="true"] {
+  --tint-time: var(--duration-instant);
 }
 
 .diagram-cycle-node[data-selected="true"] .diagram-cycle-box {
   fill: var(--choice);
   stroke: var(--choice-line);
   stroke-width: 2.2;
+  transform: scale(1.02);
 }
 
 .diagram-cycle-label {
@@ -295,13 +305,14 @@
     border-color var(--tint-time) var(--ease-out),
     color var(--tint-time) var(--ease-out),
     box-shadow var(--key-time) var(--ease-out),
-    translate var(--key-time) var(--ease-out);
+    translate var(--key-time) var(--ease-snap);
 }
 
 .diagram-cell:hover {
   border-color: var(--control-line);
   background: var(--overlay);
   box-shadow: var(--depth-key-hover);
+  translate: 0 -1px;
 }
 
 .diagram-cell:active {
@@ -388,12 +399,69 @@
   font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
 }
 
+.diagram-vector {
+  transition: opacity var(--tint-time) var(--ease-out);
+}
+
+.diagram-vector[data-dim="true"] {
+  opacity: 0.64;
+}
+
+.diagram-vector[data-hovered="true"],
+.diagram-vector[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+  opacity: 1;
+}
+
+.diagram-vector[data-resultant="true"] {
+  transform-origin: var(--diagram-origin, center);
+  animation: diagram-vector-in var(--duration-slow) var(--ease-snap);
+}
+
+.diagram-vector line {
+  transition:
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out);
+}
+
+.diagram-vector circle {
+  transition:
+    r var(--duration-instant) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out),
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out);
+}
+
+.diagram-vector-pill {
+  fill: color-mix(in srgb, var(--surface) 92%, transparent);
+  stroke: var(--line);
+  stroke-width: 1;
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.diagram-vector[data-hovered="true"] .diagram-vector-pill {
+  fill: var(--overlay);
+  stroke: var(--control-line);
+  stroke-width: 1.4;
+}
+
+.diagram-vector[data-selected="true"] .diagram-vector-pill {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 1.5;
+}
+
 .diagram-vector-label {
   font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
-  paint-order: stroke;
-  stroke: var(--surface);
-  stroke-width: 4px;
-  stroke-linejoin: round;
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    opacity var(--tint-time) var(--ease-out);
 }
 
 .diagram-legend {
@@ -458,10 +526,28 @@
   font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
 }
 
+.diagram-scale-branch[data-hovered="true"],
+.diagram-scale-branch[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
 .diagram-scale-stem {
   fill: none;
   stroke: var(--diagram-tone, var(--visual-accent));
   stroke-width: 1.5;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.diagram-scale-branch[data-hovered="true"] .diagram-scale-stem {
+  stroke-width: 2.2;
+}
+
+.diagram-scale-branch[data-selected="true"] .diagram-scale-stem {
+  stroke: var(--choice-line);
+  stroke-width: 2.4;
 }
 
 .diagram-scale-dot,
@@ -469,6 +555,24 @@
   fill: var(--diagram-tone, var(--visual-accent));
   stroke: var(--surface);
   stroke-width: 2;
+  transition:
+    r var(--duration-instant) var(--ease-snap),
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.diagram-scale-stop {
+  transition: transform var(--key-time) var(--ease-snap);
+}
+
+.diagram-scale-stop[data-hovered="true"],
+.diagram-scale-stop[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.diagram-scale-stop[data-hovered="true"] {
+  transform: translateY(-1.5px);
 }
 
 .diagram-scale-pill {
@@ -481,12 +585,14 @@
   stroke-width: 1.5;
   transition:
     fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out);
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
 .diagram-scale-stop[data-hovered="true"] .diagram-scale-pill {
   fill: var(--overlay);
   stroke: var(--control-line);
+  stroke-width: 1.9;
 }
 
 .diagram-scale-stop[data-selected="true"] .diagram-scale-pill {
@@ -598,7 +704,8 @@
   cursor: pointer;
   transition:
     background-color var(--tint-time) var(--ease-out),
-    color var(--tint-time) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--tint-time) var(--ease-out);
 }
 
 .diagram-compare-item:hover {
@@ -619,6 +726,7 @@
 .diagram-compare-label {
   color: var(--text-soft);
   font: 400 var(--size-small) / 1.4 var(--font-ui);
+  transition: color var(--tint-time) var(--ease-out);
 }
 
 .diagram-compare-value {
@@ -626,6 +734,7 @@
   font: var(--weight-strong) var(--size-small) / 1.4 var(--font-text);
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
+  transition: color var(--tint-time) var(--ease-out);
 }
 
 .diagram-compare-item[aria-pressed="true"] .diagram-compare-label,
@@ -658,10 +767,31 @@
   stroke-linecap: round;
 }
 
+.diagram-intervals-segment[data-hovered="true"],
+.diagram-intervals-segment[data-selected="true"],
+.diagram-intervals-point[data-hovered="true"],
+.diagram-intervals-point[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
 .diagram-intervals-pill {
   transition:
-    fill var(--tint-time) var(--ease-out),
-    stroke var(--tint-time) var(--ease-out);
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-snap);
+}
+
+.diagram-intervals-segment line {
+  transition:
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.diagram-intervals-dot {
+  transition:
+    r var(--duration-instant) var(--ease-snap),
+    stroke-width var(--duration-instant) var(--ease-snap);
 }
 
 .diagram-intervals-row-label {
@@ -691,6 +821,13 @@
   fill: none;
   stroke: var(--choice-line);
   stroke-width: 2;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: diagram-ring-in var(--duration-base) var(--ease-snap);
+  transition:
+    r var(--duration-instant) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--duration-instant) var(--ease-snap);
 }
 
 .diagram-intervals-ring-hover {
@@ -729,33 +866,111 @@
   outline-offset: 2px;
 }
 
+@keyframes diagram-vector-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes diagram-ring-in {
+  from {
+    opacity: 0;
+    transform: scale(0.65);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+:root[data-motion="paused"] .diagram-vector[data-resultant="true"],
+:root[data-motion="paused"] .diagram-intervals-ring {
+  animation: none;
+}
+
 :root[data-motion="paused"] .diagram-step,
 :root[data-motion="paused"] .diagram-cell,
 :root[data-motion="paused"] .diagram-cycle-box,
+:root[data-motion="paused"] .diagram-vector,
+:root[data-motion="paused"] .diagram-vector line,
+:root[data-motion="paused"] .diagram-vector circle,
+:root[data-motion="paused"] .diagram-vector-pill,
+:root[data-motion="paused"] .diagram-vector-label,
+:root[data-motion="paused"] .diagram-scale-stem,
+:root[data-motion="paused"] .diagram-scale-dot,
+:root[data-motion="paused"] .diagram-scale-stop,
+:root[data-motion="paused"] .diagram-scale-stop circle,
 :root[data-motion="paused"] .diagram-scale-pill,
 :root[data-motion="paused"] .diagram-compare-item,
-:root[data-motion="paused"] .diagram-intervals-pill {
+:root[data-motion="paused"] .diagram-compare-label,
+:root[data-motion="paused"] .diagram-compare-value,
+:root[data-motion="paused"] .diagram-intervals-pill,
+:root[data-motion="paused"] .diagram-intervals-segment line,
+:root[data-motion="paused"] .diagram-intervals-dot,
+:root[data-motion="paused"] .diagram-intervals-ring {
   transition: none;
 }
 
+:root[data-motion="paused"] .diagram-step:hover,
 :root[data-motion="paused"] .diagram-step:active,
+:root[data-motion="paused"] .diagram-cell:hover,
 :root[data-motion="paused"] .diagram-cell:active {
   translate: none;
 }
 
+:root[data-motion="paused"]
+  .diagram-cycle-node[data-selected="true"]
+  .diagram-cycle-box,
+:root[data-motion="paused"] .diagram-scale-stop[data-hovered="true"] {
+  transform: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .diagram-vector[data-resultant="true"],
+  .diagram-intervals-ring {
+    animation: none;
+  }
+
   .diagram-step,
   .diagram-cell,
   .diagram-cycle-box,
+  .diagram-vector,
+  .diagram-vector line,
+  .diagram-vector circle,
+  .diagram-vector-pill,
+  .diagram-vector-label,
+  .diagram-scale-stem,
+  .diagram-scale-dot,
+  .diagram-scale-stop,
+  .diagram-scale-stop circle,
   .diagram-scale-pill,
   .diagram-compare-item,
-  .diagram-intervals-pill {
+  .diagram-compare-label,
+  .diagram-compare-value,
+  .diagram-intervals-pill,
+  .diagram-intervals-segment line,
+  .diagram-intervals-dot,
+  .diagram-intervals-ring {
     transition: none;
   }
 
+  .diagram-step:hover,
   .diagram-step:active,
+  .diagram-cell:hover,
   .diagram-cell:active {
     translate: none;
+  }
+
+  .diagram-cycle-node[data-selected="true"] .diagram-cycle-box,
+  .diagram-scale-stop[data-hovered="true"] {
+    transform: none;
   }
 }
 

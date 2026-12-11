@@ -5,6 +5,7 @@ export type FrameProps = {
   title?: string;
   tools?: ReactNode;
   note?: ReactNode;
+  noteKey?: string | number;
   caption?: ReactNode;
   alt?: string;
   children: ReactNode;
@@ -16,6 +17,7 @@ export function Frame({
   title,
   tools,
   note,
+  noteKey,
   caption,
   alt,
   children,
@@ -42,7 +44,17 @@ export function Frame({
         </div>
       )}
       <div className="visual-stage">{children}</div>
-      {hasNote && <div className="visual-note">{note}</div>}
+      {hasNote && (
+        <div className="visual-note">
+          {noteKey !== undefined ? (
+            <div key={noteKey} className="visual-note-body">
+              {note}
+            </div>
+          ) : (
+            note
+          )}
+        </div>
+      )}
       {hasCaption && <figcaption className="visual-caption">{caption}</figcaption>}
     </figure>
   );

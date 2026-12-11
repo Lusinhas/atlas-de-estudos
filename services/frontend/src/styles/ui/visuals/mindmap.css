@@ -19,17 +19,22 @@
   pointer-events: none;
 }
 
-.mindmap-edge {
+.mindmap-edge,
+.mindmap-link {
   fill: none;
   stroke-width: 1.75;
   stroke-linecap: round;
   opacity: 0.68;
+  animation: mindmap-edge-in var(--duration-base) var(--ease-snap);
   transition:
     opacity var(--tint-time) var(--ease-out),
-    stroke-width var(--tint-time) var(--ease-out);
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
-.mindmap-edge[data-active="true"] {
+.mindmap-edge[data-active="true"],
+.mindmap-link[data-active="true"] {
+  --tint-time: var(--duration-instant);
   stroke-width: 2.25;
   opacity: 1;
 }
@@ -85,25 +90,46 @@
   background: color-mix(in srgb, var(--node-soft) 36%, var(--surface));
   color: var(--text);
   box-shadow: var(--depth-key);
+  transform-origin: center;
+  animation: mindmap-branch-in var(--duration-base) var(--ease-snap);
   transition:
     background-color var(--tint-time) var(--ease-out),
     border-color var(--tint-time) var(--ease-out),
-    box-shadow var(--key-time) var(--ease-out);
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out),
+    translate var(--key-time) var(--ease-snap);
+}
+
+.mindmap-node[data-dir="1"] {
+  transform-origin: left center;
+}
+
+.mindmap-node[data-dir="-1"] {
+  transform-origin: right center;
 }
 
 .mindmap-node[data-root="true"] {
   border-color: color-mix(in srgb, var(--node-tone) 64%, var(--line-strong));
   background: var(--sunken);
   box-shadow: var(--depth-rest);
+  animation: none;
 }
 
 .mindmap-node:hover {
+  --tint-time: var(--duration-instant);
   border-color: var(--node-tone);
   background: color-mix(in srgb, var(--node-soft) 62%, var(--surface));
   box-shadow: var(--depth-key-hover);
+  translate: 0 -1px;
+}
+
+.mindmap-node:active {
+  box-shadow: var(--depth-key-pressed);
+  translate: 0 1px;
 }
 
 .mindmap-node[data-selected="true"] {
+  --tint-time: var(--duration-instant);
   border-color: var(--node-tone);
   background: var(--choice);
   color: var(--choice-ink);
@@ -170,7 +196,9 @@
   font-variant-numeric: tabular-nums;
   transition:
     background-color var(--tint-time) var(--ease-out),
-    color var(--tint-time) var(--ease-out);
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    transform var(--key-time) var(--ease-snap);
 }
 
 .mindmap-toggle:hover {
@@ -178,11 +206,23 @@
   color: var(--text);
 }
 
+.mindmap-toggle:active {
+  transform: scale(0.92);
+}
+
 .mindmap-toggle:focus-visible {
   position: relative;
   z-index: 2;
   outline: 2px solid var(--focus);
   outline-offset: 2px;
+}
+
+.mindmap-toggle svg {
+  transition: transform var(--duration-base) var(--ease-snap);
+}
+
+.mindmap-toggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
 }
 
 .mindmap-toggle[data-side="left"] {
@@ -215,6 +255,8 @@
   padding: var(--space-1) 0 var(--space-1) var(--space-3);
   border-inline-start: 1px solid var(--line-strong);
   list-style: none;
+  transform-origin: top center;
+  animation: mindmap-branch-in var(--duration-base) var(--ease-snap);
 }
 
 .mindmap-row {
@@ -247,12 +289,22 @@
   box-shadow: var(--depth-key);
   transition:
     background-color var(--tint-time) var(--ease-out),
-    border-color var(--tint-time) var(--ease-out);
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out),
+    translate var(--key-time) var(--ease-snap);
 }
 
 .mindmap-item-btn:hover {
   border-color: var(--node-tone);
   background: color-mix(in srgb, var(--node-soft) 62%, var(--surface));
+  box-shadow: var(--depth-key-hover);
+  translate: 0 -1px;
+}
+
+.mindmap-item-btn:active {
+  box-shadow: var(--depth-key-pressed);
+  translate: 0 1px;
 }
 
 .mindmap-item-btn:focus-visible {
@@ -279,6 +331,24 @@
     var(--depth-key);
 }
 
+@keyframes mindmap-branch-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes mindmap-edge-in {
+  from {
+    opacity: 0;
+  }
+}
+
 @media (forced-colors: active) {
   .mindmap-node,
   .mindmap-item-btn,
@@ -294,18 +364,58 @@
 }
 
 :root[data-motion="paused"] .mindmap-edge,
+:root[data-motion="paused"] .mindmap-link,
+:root[data-motion="paused"] .mindmap-node,
+:root[data-motion="paused"] .mindmap-branch {
+  animation: none;
+}
+
+:root[data-motion="paused"] .mindmap-edge,
+:root[data-motion="paused"] .mindmap-link,
 :root[data-motion="paused"] .mindmap-node,
 :root[data-motion="paused"] .mindmap-toggle,
+:root[data-motion="paused"] .mindmap-toggle svg,
 :root[data-motion="paused"] .mindmap-item-btn {
   transition: none;
 }
 
+:root[data-motion="paused"] .mindmap-node:hover,
+:root[data-motion="paused"] .mindmap-node:active,
+:root[data-motion="paused"] .mindmap-item-btn:hover,
+:root[data-motion="paused"] .mindmap-item-btn:active {
+  translate: none;
+}
+
+:root[data-motion="paused"] .mindmap-toggle:active {
+  transform: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .mindmap-edge,
+  .mindmap-link,
+  .mindmap-node,
+  .mindmap-branch {
+    animation: none;
+  }
+
+  .mindmap-edge,
+  .mindmap-link,
   .mindmap-node,
   .mindmap-toggle,
+  .mindmap-toggle svg,
   .mindmap-item-btn {
     transition: none;
+  }
+
+  .mindmap-node:hover,
+  .mindmap-node:active,
+  .mindmap-item-btn:hover,
+  .mindmap-item-btn:active {
+    translate: none;
+  }
+
+  .mindmap-toggle:active {
+    transform: none;
   }
 }
 

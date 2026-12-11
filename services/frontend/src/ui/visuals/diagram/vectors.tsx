@@ -79,7 +79,52 @@ export type IntervalsData = {
   rows: IntervalRow[];
 };
 
+export type VectorArrowGeometry = {
+  id: string;
+  from: [number, number];
+  to: [number, number];
+  label: string;
+  dashed?: boolean;
+};
+
+export type VectorPlotBox = {
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+};
+
+export type VectorLabelPlacement = {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+};
+
+type LabelBox = {
+  x: number;
+  y: number;
+  hw: number;
+  hh: number;
+};
+
+type LabelCandidate = {
+  box: LabelBox;
+  side: 1 | -1;
+  ratio: number;
+};
+
+type LabelBounds = {
+  minX: number;
+  maxX: number;
+  minY: number;
+  maxY: number;
+};
+
 const tones: Tone[] = ["accent", "success", "warning", "danger", "area", "ink"];
+const vectorLabelHeight = 20;
+const vectorLabelRatios = [0.55, 0.45, 0.68] as const;
+const vectorLabelSides = [1, -1] as const;
 
 export function resultantVector(
   vectors: ReadonlyArray<{ from?: [number, number]; to: [number, number] }>,
@@ -106,6 +151,27 @@ export function resultantVector(
   };
 }
 
+export function placeVectorLabels(
+  arrows: ReadonlyArray<VectorArrowGeometry>,
+  plot: VectorPlotBox,
+  axes?: { x: number; y: number },
+): VectorLabelPlacement[] {
+  const placed: LabelBox[] = [];
+
+  return arrows.map((arrow, index) => {
+    const chosen = pickArrowLabel(arrow, index, arrows, placed, plot, axes);
+
+    placed.push(chosen);
+
+    return {
+      x: chosen.x,
+      y: chosen.y,
+      width: chosen.hw * 2,
+      height: chosen.hh * 2,
+    };
+  });
+}
+
 export function VectorsDiagram({
   data,
   showResultant,
@@ -118,6 +184,7 @@ export function VectorsDiagram({
   onSelect: (id: string) => void;
 }) {
   const markerId = useId().replaceAll(":", "-");
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
   const width = 560;
   const height = 320;
   const res = resultantVector(data.vectors);
@@ -149,7 +216,6 @@ export function VectorsDiagram({
     label: vector.label,
     tone: vector.tone,
     dashed: false,
-    labelOffsetRatio: 0.5,
   }));
 
   if (showResultant && data.vectors.length >= 2) {
@@ -160,9 +226,13 @@ export function VectorsDiagram({
       label: "Resultante",
       tone: "ink",
       dashed: true,
-      labelOffsetRatio: 0.62,
     });
   }
+
+  const labelPlacements = placeVectorLabels(arrows, plot, {
+    x: axisX,
+    y: axisY,
+  });
 
   return (
     <div className="diagram-vectors">
@@ -282,7 +352,7 @@ export function VectorsDiagram({
               {data.yLabel}
             </text>
           )}
-          {arrows.map((arrow) => (
+          {arrows.map((arrow, index) => (
             <VectorArrow
               key={arrow.id}
               from={arrow.from}
@@ -291,8 +361,13 @@ export function VectorsDiagram({
               tone={arrow.tone}
               markerId={`${markerId}-${arrow.tone}`}
               selected={selectedId === arrow.id}
+              hovered={hoveredId === arrow.id}
+              resultant={arrow.id === "resultant"}
+              dimmed={
+                selectedId !== null && selectedId !== arrow.id && hoveredId !== arrow.id
+              }
               dashed={arrow.dashed}
-              labelOffsetRatio={arrow.labelOffsetRatio}
+              labelPlacement={labelPlacements[index]}
             />
           ))}
         </svg>
@@ -328,6 +403,10 @@ export function VectorsDiagram({
               aria-pressed={selectedId === arrow.id}
               aria-label={`Selecionar vetor ${arrow.label}`}
               style={hitStyle}
+              onPointerEnter={() => setHoveredId(arrow.id)}
+              onPointerLeave={() =>
+                setHoveredId((prev) => (prev === arrow.id ? null : prev))
+              }
               onClick={() => onSelect(arrow.id)}
               onFocus={() => onSelect(arrow.id)}
             />
@@ -341,6 +420,10 @@ export function VectorsDiagram({
             type="button"
             className="visual-chip diagram-legend-chip"
             aria-pressed={selectedId === vector.id}
+            onPointerEnter={() => setHoveredId(vector.id)}
+            onPointerLeave={() =>
+              setHoveredId((prev) => (prev === vector.id ? null : prev))
+            }
             onClick={() => onSelect(vector.id)}
             onFocus={() => onSelect(vector.id)}
           >
@@ -357,6 +440,10 @@ export function VectorsDiagram({
             type="button"
             className="visual-chip diagram-legend-chip"
             aria-pressed={selectedId === "resultant"}
+            onPointerEnter={() => setHoveredId("resultant")}
+            onPointerLeave={() =>
+              setHoveredId((prev) => (prev === "resultant" ? null : prev))
+            }
             onClick={() => onSelect("resultant")}
             onFocus={() => onSelect("resultant")}
           >
@@ -380,8 +467,11 @@ function VectorArrow({
   tone,
   markerId,
   selected,
+  hovered,
+  resultant,
+  dimmed,
   dashed,
-  labelOffsetRatio,
+  labelPlacement,
 }: {
   from: [number, number];
   to: [number, number];
@@ -389,33 +479,41 @@ function VectorArrow({
   tone: Tone;
   markerId: string;
   selected: boolean;
+  hovered: boolean;
+  resultant: boolean;
+  dimmed: boolean;
   dashed: boolean;
-  labelOffsetRatio: number;
+  labelPlacement: VectorLabelPlacement;
 }) {
   const dx = to[0] - from[0];
   const dy = to[1] - from[1];
   const length = Math.hypot(dx, dy);
   const color = toneColor(tone);
+  const originStyle = resultant
+    ? ({
+        "--diagram-origin": `${from[0]}px ${from[1]}px`,
+      } as CSSProperties)
+    : undefined;
 
   if (length < 2) {
     return (
-      <g className="diagram-vector" data-selected={selected ? "true" : undefined}>
+      <g
+        className="diagram-vector"
+        data-selected={selected ? "true" : undefined}
+        data-hovered={hovered ? "true" : undefined}
+        data-resultant={resultant ? "true" : undefined}
+        data-dim={dimmed ? "true" : undefined}
+        style={originStyle}
+      >
         <circle
           cx={from[0]}
           cy={from[1]}
-          r={selected ? "7" : "5.5"}
+          r={selected ? "7" : hovered ? "6.2" : "5.5"}
           fill={toneSoft(tone)}
           stroke={color}
-          strokeWidth={selected ? "2.5" : "2"}
+          strokeWidth={selected ? "2.5" : hovered ? "2.2" : "2"}
         />
-        <text
-          className="diagram-vector-label"
-          x={clamp(from[0] + 12, 24, 536)}
-          y={clamp(from[1] - 10, 18, 304)}
-          fill={color}
-        >
-          {label}
-        </text>
+        <VectorLabelPill label={label} color={color} placement={labelPlacement} />
       </g>
     );
   }
@@ -424,35 +522,26 @@ function VectorArrow({
   const uy = dy / length;
   const endX = to[0] - ux * 5.4;
   const endY = to[1] - uy * 5.4;
-  let nx = -uy;
-  let ny = ux;
-
-  if (ny > 0.15 || (Math.abs(ny) <= 0.15 && nx < 0)) {
-    nx = -nx;
-    ny = -ny;
-  }
-
-  if (dashed) {
-    nx = -nx;
-    ny = -ny;
-  }
-
-  const anchorX = from[0] + dx * labelOffsetRatio + nx * 15;
-  const anchorY = from[1] + dy * labelOffsetRatio + ny * 15;
-  const labelX = clamp(anchorX, 28, 532);
-  const labelY = clamp(anchorY, 16, 306);
 
   return (
-    <g className="diagram-vector" data-selected={selected ? "true" : undefined}>
-      {selected && (
+    <g
+      className="diagram-vector"
+      data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
+      data-resultant={resultant ? "true" : undefined}
+      data-dim={dimmed ? "true" : undefined}
+      style={originStyle}
+    >
+      {(selected || hovered) && (
         <line
           x1={from[0]}
           y1={from[1]}
           x2={endX}
           y2={endY}
           stroke={toneSoft(tone)}
-          strokeWidth="8"
+          strokeWidth={selected ? "8" : "6.5"}
           strokeLinecap="round"
+          data-halo="true"
         />
       )}
       <line
@@ -461,21 +550,46 @@ function VectorArrow({
         x2={endX}
         y2={endY}
         stroke={color}
-        strokeWidth={selected ? "3.2" : dashed ? "2.6" : "2.4"}
+        strokeWidth={selected ? "3.2" : hovered ? "3" : dashed ? "2.6" : "2.4"}
         strokeDasharray={dashed ? "6 4" : undefined}
         strokeLinecap="round"
         markerEnd={`url(#${markerId})`}
       />
+      <VectorLabelPill label={label} color={color} placement={labelPlacement} />
+    </g>
+  );
+}
+
+function VectorLabelPill({
+  label,
+  color,
+  placement,
+}: {
+  label: string;
+  color: string;
+  placement: VectorLabelPlacement;
+}) {
+  return (
+    <>
+      <rect
+        className="diagram-vector-pill"
+        x={placement.x - placement.width / 2}
+        y={placement.y - placement.height / 2}
+        width={placement.width}
+        height={placement.height}
+        rx={4}
+      />
       <text
         className="diagram-vector-label"
-        x={labelX}
-        y={labelY}
+        x={placement.x}
+        y={placement.y}
         textAnchor="middle"
+        dominantBaseline="central"
         fill={color}
       >
         {label}
       </text>
-    </g>
+    </>
   );
 }
 
@@ -541,6 +655,7 @@ export function ScaleDiagram({
         <g className="diagram-scale-stems">
           {placed.map(({ stop, anchorX, pillX, pillY }) => {
             const selected = selectedId === stop.id;
+            const hovered = hoveredId === stop.id;
             const color = toneColor(stop.tone);
             const pillBottom = pillY + 13;
             const curve =
@@ -554,13 +669,16 @@ export function ScaleDiagram({
             return (
               <g
                 key={`${stop.id}-stem`}
+                className="diagram-scale-branch"
+                data-selected={selected ? "true" : undefined}
+                data-hovered={hovered ? "true" : undefined}
                 style={{ "--diagram-tone": color } as CSSProperties}
               >
                 <path d={stemPath} className="diagram-scale-stem" />
                 <circle
                   cx={anchorX}
                   cy={trackY}
-                  r={selected ? "6" : "4.5"}
+                  r={selected ? "6" : hovered ? "5.3" : "4.5"}
                   className="diagram-scale-dot"
                 />
               </g>
@@ -1044,6 +1162,7 @@ function IntervalPointShape({
         />
       )}
       <circle
+        className="diagram-intervals-dot"
         cx={px}
         cy={rowY}
         r={selected ? 6.5 : hovered ? 6 : 5.5}
@@ -1182,6 +1301,393 @@ function placeScaleStops(
       pillWidth,
     };
   });
+}
+
+function pickArrowLabel(
+  arrow: VectorArrowGeometry,
+  index: number,
+  arrows: ReadonlyArray<VectorArrowGeometry>,
+  placed: ReadonlyArray<LabelBox>,
+  plot: VectorPlotBox,
+  axes?: { x: number; y: number },
+): LabelBox {
+  const hw = labelPillWidth(arrow.label) / 2;
+  const hh = vectorLabelHeight / 2;
+  const bounds = labelBounds(plot, hw);
+  const candidates = buildArrowCandidates(arrow, hw, hh, bounds);
+  let best = candidates[0];
+  let bestScore = -Infinity;
+
+  for (const candidate of candidates) {
+    const score = scoreLabelCandidate(candidate, index, arrows, placed, plot, axes);
+
+    if (score > bestScore) {
+      bestScore = score;
+      best = candidate;
+    }
+  }
+
+  return best.box;
+}
+
+function labelBounds(plot: VectorPlotBox, hw: number): LabelBounds {
+  const rawMinX = Math.max(plot.left + 16, plot.left - 24 + hw);
+  const rawMaxX = Math.min(
+    plot.left + plot.width - 16,
+    plot.left + plot.width + 20 - hw,
+  );
+  const midX = plot.left + plot.width / 2;
+  const rawMinY = plot.top + 12;
+  const rawMaxY = plot.top + plot.height - 12;
+  const midY = plot.top + plot.height / 2;
+
+  return {
+    minX: rawMinX <= rawMaxX ? rawMinX : midX,
+    maxX: rawMinX <= rawMaxX ? rawMaxX : midX,
+    minY: rawMinY <= rawMaxY ? rawMinY : midY,
+    maxY: rawMinY <= rawMaxY ? rawMaxY : midY,
+  };
+}
+
+function buildArrowCandidates(
+  arrow: VectorArrowGeometry,
+  hw: number,
+  hh: number,
+  bounds: LabelBounds,
+): LabelCandidate[] {
+  const dx = arrow.to[0] - arrow.from[0];
+  const dy = arrow.to[1] - arrow.from[1];
+  const length = Math.hypot(dx, dy);
+
+  if (length < 2) {
+    return buildPointCandidates(arrow.from, hw, hh, bounds);
+  }
+
+  const [nx, ny] = naturalNormal(dx / length, dy / length);
+  const projectedHalf = Math.abs(nx) * hw + Math.abs(ny) * hh;
+  const primaryOffset = Math.max(17, Math.ceil(projectedHalf + 4));
+  const offsets = primaryOffset > 17 ? [primaryOffset, 17] : [17];
+
+  for (const offset of offsets) {
+    const valid = collectShaftCandidates(
+      arrow.from,
+      dx,
+      dy,
+      nx,
+      ny,
+      offset,
+      hw,
+      hh,
+      bounds,
+    );
+
+    if (valid.length > 0) {
+      return valid;
+    }
+  }
+
+  const fallbackX = clamp(
+    arrow.from[0] + dx * 0.55 + nx * 17,
+    bounds.minX,
+    bounds.maxX,
+  );
+  const fallbackY = clamp(
+    arrow.from[1] + dy * 0.55 + ny * 17,
+    bounds.minY,
+    bounds.maxY,
+  );
+
+  return [{ box: { x: fallbackX, y: fallbackY, hw, hh }, side: 1, ratio: 0.55 }];
+}
+
+function collectShaftCandidates(
+  from: [number, number],
+  dx: number,
+  dy: number,
+  nx: number,
+  ny: number,
+  offset: number,
+  hw: number,
+  hh: number,
+  bounds: LabelBounds,
+): LabelCandidate[] {
+  const valid: LabelCandidate[] = [];
+
+  for (const ratio of vectorLabelRatios) {
+    for (const side of vectorLabelSides) {
+      const x = from[0] + dx * ratio + nx * side * offset;
+      const y = from[1] + dy * ratio + ny * side * offset;
+
+      if (inBounds(x, y, bounds)) {
+        valid.push({ box: { x, y, hw, hh }, side, ratio });
+      }
+    }
+  }
+
+  return valid;
+}
+
+function buildPointCandidates(
+  origin: [number, number],
+  hw: number,
+  hh: number,
+  bounds: LabelBounds,
+): LabelCandidate[] {
+  const dx = hw + 10;
+  const dy = hh + 8;
+  const offsets: Array<[number, number, 1 | -1]> = [
+    [dx, -dy, 1],
+    [-dx, -dy, 1],
+    [dx, dy, -1],
+    [-dx, dy, -1],
+  ];
+  const valid: LabelCandidate[] = [];
+
+  for (const [ox, oy, side] of offsets) {
+    const x = origin[0] + ox;
+    const y = origin[1] + oy;
+
+    if (inBounds(x, y, bounds)) {
+      valid.push({ box: { x, y, hw, hh }, side, ratio: 0.55 });
+    }
+  }
+
+  if (valid.length > 0) {
+    return valid;
+  }
+
+  return [
+    {
+      box: {
+        x: clamp(origin[0] + dx, bounds.minX, bounds.maxX),
+        y: clamp(origin[1] - dy, bounds.minY, bounds.maxY),
+        hw,
+        hh,
+      },
+      side: 1,
+      ratio: 0.55,
+    },
+  ];
+}
+
+function scoreLabelCandidate(
+  candidate: LabelCandidate,
+  index: number,
+  arrows: ReadonlyArray<VectorArrowGeometry>,
+  placed: ReadonlyArray<LabelBox>,
+  plot: VectorPlotBox,
+  axes?: { x: number; y: number },
+): number {
+  let primaryClearance = Infinity;
+
+  for (let otherIndex = 0; otherIndex < arrows.length; otherIndex += 1) {
+    if (otherIndex === index) {
+      continue;
+    }
+
+    const other = arrows[otherIndex];
+    const dist = boxToSegmentClearance(
+      candidate.box,
+      other.from[0],
+      other.from[1],
+      other.to[0],
+      other.to[1],
+    );
+
+    if (dist < primaryClearance) {
+      primaryClearance = dist;
+    }
+  }
+
+  for (const placedBox of placed) {
+    const dist = boxToBoxClearance(candidate.box, placedBox);
+
+    if (dist < primaryClearance) {
+      primaryClearance = dist;
+    }
+  }
+
+  let axisClearance = 14;
+
+  if (axes) {
+    const xAxisDist = boxToSegmentClearance(
+      candidate.box,
+      plot.left,
+      axes.y,
+      plot.left + plot.width,
+      axes.y,
+    );
+    const yAxisDist = boxToSegmentClearance(
+      candidate.box,
+      axes.x,
+      plot.top,
+      axes.x,
+      plot.top + plot.height,
+    );
+
+    axisClearance = Math.min(xAxisDist, yAxisDist);
+  }
+
+  const cappedPrimary = Math.min(primaryClearance, 26);
+  const cappedAxis = Math.min(axisClearance, 14);
+  const sideBonus = candidate.side === 1 ? 1.5 : 0;
+  const ratioBonus =
+    candidate.ratio === 0.55 ? 0.9 : candidate.ratio === 0.45 ? 0.3 : 0;
+
+  return cappedPrimary * 4 + cappedAxis * 0.6 + sideBonus + ratioBonus;
+}
+
+function naturalNormal(ux: number, uy: number): [number, number] {
+  let nx = -uy;
+  let ny = ux;
+
+  if (ny > 0.15 || (Math.abs(ny) <= 0.15 && nx < 0)) {
+    nx = -nx;
+    ny = -ny;
+  }
+
+  return [nx, ny];
+}
+
+function labelPillWidth(label: string): number {
+  return Math.max(26, Math.ceil(label.length * 7.2 + 12));
+}
+
+function inBounds(x: number, y: number, bounds: LabelBounds): boolean {
+  return x >= bounds.minX && x <= bounds.maxX && y >= bounds.minY && y <= bounds.maxY;
+}
+
+function boxToSegmentClearance(
+  box: LabelBox,
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+): number {
+  if (segmentIntersectsBox(ax, ay, bx, by, box)) {
+    const dx = bx - ax;
+    const dy = by - ay;
+    const len = Math.hypot(dx, dy);
+
+    if (len < 1e-9) {
+      return Math.max(Math.abs(ax - box.x) - box.hw, Math.abs(ay - box.y) - box.hh);
+    }
+
+    const nx = -dy / len;
+    const ny = dx / len;
+    const halfExtent = Math.abs(nx) * box.hw + Math.abs(ny) * box.hh;
+    const perp = Math.abs((box.x - ax) * nx + (box.y - ay) * ny);
+
+    return Math.min(0, perp - halfExtent);
+  }
+
+  const minX = box.x - box.hw;
+  const maxX = box.x + box.hw;
+  const minY = box.y - box.hh;
+  const maxY = box.y + box.hh;
+
+  return Math.min(
+    pointToBoxDistance(ax, ay, box),
+    pointToBoxDistance(bx, by, box),
+    pointToSegmentDistance(minX, minY, ax, ay, bx, by),
+    pointToSegmentDistance(maxX, minY, ax, ay, bx, by),
+    pointToSegmentDistance(minX, maxY, ax, ay, bx, by),
+    pointToSegmentDistance(maxX, maxY, ax, ay, bx, by),
+  );
+}
+
+function segmentIntersectsBox(
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+  box: LabelBox,
+): boolean {
+  const minX = box.x - box.hw;
+  const maxX = box.x + box.hw;
+  const minY = box.y - box.hh;
+  const maxY = box.y + box.hh;
+  const dx = bx - ax;
+  const dy = by - ay;
+  let t0 = 0;
+  let t1 = 1;
+  const checks: Array<[number, number]> = [
+    [-dx, ax - minX],
+    [dx, maxX - ax],
+    [-dy, ay - minY],
+    [dy, maxY - ay],
+  ];
+
+  for (const [p, q] of checks) {
+    if (Math.abs(p) < 1e-9) {
+      if (q < 0) {
+        return false;
+      }
+
+      continue;
+    }
+
+    const r = q / p;
+
+    if (p < 0) {
+      if (r > t1) {
+        return false;
+      }
+
+      if (r > t0) {
+        t0 = r;
+      }
+    } else {
+      if (r < t0) {
+        return false;
+      }
+
+      if (r < t1) {
+        t1 = r;
+      }
+    }
+  }
+
+  return t0 <= t1;
+}
+
+function pointToBoxDistance(px: number, py: number, box: LabelBox): number {
+  const dx = Math.max(Math.abs(px - box.x) - box.hw, 0);
+  const dy = Math.max(Math.abs(py - box.y) - box.hh, 0);
+
+  return Math.hypot(dx, dy);
+}
+
+function pointToSegmentDistance(
+  px: number,
+  py: number,
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+): number {
+  const abx = bx - ax;
+  const aby = by - ay;
+  const lenSq = abx * abx + aby * aby;
+
+  if (lenSq < 1e-9) {
+    return Math.hypot(px - ax, py - ay);
+  }
+
+  const t = clamp(((px - ax) * abx + (py - ay) * aby) / lenSq, 0, 1);
+
+  return Math.hypot(px - (ax + abx * t), py - (ay + aby * t));
+}
+
+function boxToBoxClearance(a: LabelBox, b: LabelBox): number {
+  const dx = Math.abs(a.x - b.x) - (a.hw + b.hw);
+  const dy = Math.abs(a.y - b.y) - (a.hh + b.hh);
+
+  if (dx > 0 || dy > 0) {
+    return Math.hypot(Math.max(dx, 0), Math.max(dy, 0));
+  }
+
+  return Math.max(dx, dy);
 }
 
 function resultantStart(vectors: VectorItem[]): [number, number] {

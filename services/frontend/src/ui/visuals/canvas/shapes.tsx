@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { type Tone, toneColor, toneSoft } from "~/ui/visuals/shared";
 import {
   angleGeometry,
@@ -57,20 +57,20 @@ export function CanvasDefs({ prefix }: { prefix: string }) {
         <pattern
           key={`hatch-${tone}`}
           id={`${prefix}-hatch-${tone}`}
-          width="7"
-          height="7"
+          width="8"
+          height="8"
           patternUnits="userSpaceOnUse"
           patternTransform="rotate(45)"
         >
-          <rect width="7" height="7" fill="var(--sunken)" />
+          <rect width="8" height="8" fill="var(--sunken)" />
           <line
-            x1="3.5"
+            x1="4"
             y1="0"
-            x2="3.5"
-            y2="7"
-            stroke={toneColor(tone)}
-            strokeWidth="0.9"
-            strokeOpacity="0.24"
+            x2="4"
+            y2="8"
+            stroke={tone === "ink" ? "var(--control-line)" : toneColor(tone)}
+            strokeWidth="0.75"
+            strokeOpacity="0.28"
           />
         </pattern>
       ))}
@@ -87,24 +87,18 @@ export function CanvasGrid({
   height: number;
   spacing: number;
 }) {
-  const vertical: number[] = [];
-  const horizontal: number[] = [];
-
-  for (let x = spacing; x < width; x += spacing) {
-    vertical.push(x);
-  }
+  const dots: [number, number][] = [];
 
   for (let y = spacing; y < height; y += spacing) {
-    horizontal.push(y);
+    for (let x = spacing; x < width; x += spacing) {
+      dots.push([x, y]);
+    }
   }
 
   return (
     <g className="canvas-grid">
-      {vertical.map((x) => (
-        <line key={`vx-${x}`} x1={x} y1={0} x2={x} y2={height} />
-      ))}
-      {horizontal.map((y) => (
-        <line key={`hy-${y}`} x1={0} y1={y} x2={width} y2={y} />
+      {dots.map(([x, y]) => (
+        <circle key={`dot-${x}-${y}`} cx={x} cy={y} r={1.05} />
       ))}
     </g>
   );
@@ -146,22 +140,34 @@ export function CanvasShape({
   prefix,
   selected,
   hovered = false,
+  layerOrder,
 }: {
   element: CanvasElement;
   prefix: string;
   selected: boolean;
   hovered?: boolean;
+  layerOrder?: number;
 }) {
   const interactive = Boolean(element.note);
+  const layered = Boolean(element.layer);
+  const classes = [
+    "canvas-el",
+    interactive ? "canvas-interactive" : "",
+    layered ? "canvas-layered" : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <g
-      className={interactive ? "canvas-el canvas-interactive" : "canvas-el"}
+      className={classes}
       data-type={element.type}
       data-tone={element.tone}
+      data-layer={element.layer}
       data-selected={selected ? "true" : undefined}
       data-hovered={hovered ? "true" : undefined}
       opacity={element.opacity}
+      style={layerStyle(element.opacity, layerOrder)}
     >
       {renderElement(element, prefix)}
     </g>
@@ -202,7 +208,7 @@ function renderElement(element: CanvasElement, prefix: string): ReactNode {
 }
 
 function renderRect(el: RectElement, prefix: string): ReactNode {
-  const stroke = toneColor(el.tone);
+  const stroke = el.stroke === false ? "none" : shapeStroke(el.tone);
   const fill = resolveFill(el.fill, el.tone, prefix);
 
   return (
@@ -234,7 +240,7 @@ function renderRect(el: RectElement, prefix: string): ReactNode {
 }
 
 function renderCircle(el: CircleElement, prefix: string): ReactNode {
-  const stroke = toneColor(el.tone);
+  const stroke = el.stroke === false ? "none" : shapeStroke(el.tone);
   const fill = resolveFill(el.fill, el.tone, prefix);
 
   return (
@@ -264,7 +270,7 @@ function renderCircle(el: CircleElement, prefix: string): ReactNode {
 }
 
 function renderEllipse(el: EllipseElement, prefix: string): ReactNode {
-  const stroke = toneColor(el.tone);
+  const stroke = el.stroke === false ? "none" : shapeStroke(el.tone);
   const fill = resolveFill(el.fill, el.tone, prefix);
 
   return (
@@ -295,7 +301,7 @@ function renderEllipse(el: EllipseElement, prefix: string): ReactNode {
 }
 
 function renderPolygon(el: PolygonElement, prefix: string): ReactNode {
-  const stroke = toneColor(el.tone);
+  const stroke = el.stroke === false ? "none" : shapeStroke(el.tone);
   const fill = resolveFill(el.fill, el.tone, prefix);
   const pointsAttr = el.points.map(([x, y]) => `${x},${y}`).join(" ");
   const center = el.label ? polygonCentroid(el.points) : null;
@@ -325,7 +331,9 @@ function renderPolygon(el: PolygonElement, prefix: string): ReactNode {
 }
 
 function renderSegment(el: SegmentElement, prefix: string): ReactNode {
-  const stroke = toneColor(el.tone);
+  const isLine = el.type === "line";
+  const stroke = isLine ? shapeStroke(el.tone) : toneColor(el.tone);
+  const labelColor = toneColor(el.tone);
   const hasStart = el.type === "doubleArrow";
   const hasEnd = el.type === "arrow" || el.type === "doubleArrow";
   const [p1, p2] = shortenSegment(el.from, el.to, hasStart ? 2.2 : 0, hasEnd ? 2.2 : 0);
@@ -346,19 +354,30 @@ function renderSegment(el: SegmentElement, prefix: string): ReactNode {
         strokeLinecap={hasStart || hasEnd ? "butt" : "round"}
         markerStart={hasStart ? marker : undefined}
         markerEnd={hasEnd ? marker : undefined}
+        pathLength={el.layer && !el.dashed ? 1 : undefined}
+        data-draw={strokeDraw(el.layer, el.dashed)}
       />
-      {el.label && labelPos && (
-        <text
-          className="canvas-halo-label"
-          x={labelPos[0]}
-          y={labelPos[1]}
-          textAnchor="middle"
-          dominantBaseline="central"
-          fill={stroke}
-        >
-          {el.label}
-        </text>
-      )}
+      {el.label &&
+        labelPos &&
+        (isLine ? (
+          <text
+            className="canvas-halo-label"
+            x={labelPos[0]}
+            y={labelPos[1]}
+            textAnchor="middle"
+            dominantBaseline="central"
+            fill={labelColor}
+          >
+            {el.label}
+          </text>
+        ) : (
+          <CanvasTag
+            x={labelPos[0]}
+            y={labelPos[1]}
+            label={el.label}
+            color={labelColor}
+          />
+        ))}
     </>
   );
 }
@@ -387,25 +406,19 @@ function renderArc(el: ArcElement): ReactNode {
         stroke={stroke}
         strokeWidth={1.65}
         strokeDasharray={dash(el.dashed)}
+        pathLength={el.layer && !el.dashed ? 1 : undefined}
+        data-draw={strokeDraw(el.layer, el.dashed)}
       />
       {el.label && labelPos && (
-        <text
-          className="canvas-halo-label"
-          x={labelPos[0]}
-          y={labelPos[1]}
-          textAnchor="middle"
-          dominantBaseline="central"
-          fill={stroke}
-        >
-          {el.label}
-        </text>
+        <CanvasTag x={labelPos[0]} y={labelPos[1]} label={el.label} color={stroke} />
       )}
     </>
   );
 }
 
 function renderAngle(el: AngleElement): ReactNode {
-  const stroke = toneColor(el.tone);
+  const stroke = shapeStroke(el.tone);
+  const labelColor = toneColor(el.tone);
   const geom = angleGeometry(el.at, el.fromDeg, el.toDeg, el.r, el.right);
 
   if (!geom.strokePath) {
@@ -429,7 +442,7 @@ function renderAngle(el: AngleElement): ReactNode {
           y={geom.labelAt[1]}
           textAnchor="middle"
           dominantBaseline="central"
-          fill={stroke}
+          fill={labelColor}
         >
           {el.label}
         </text>
@@ -454,18 +467,16 @@ function renderCurve(el: CurveElement, prefix: string): ReactNode {
         strokeDasharray={dash(el.dashed)}
         strokeLinecap={el.arrow ? "butt" : "round"}
         markerEnd={marker}
+        pathLength={el.layer && !el.dashed ? 1 : undefined}
+        data-draw={strokeDraw(el.layer, el.dashed)}
       />
       {el.label && (
-        <text
-          className="canvas-halo-label"
+        <CanvasTag
           x={geom.labelAt[0]}
           y={geom.labelAt[1]}
-          textAnchor="middle"
-          dominantBaseline="central"
-          fill={stroke}
-        >
-          {el.label}
-        </text>
+          label={el.label}
+          color={stroke}
+        />
       )}
     </>
   );
@@ -493,16 +504,7 @@ function renderWave(el: WaveElement): ReactNode {
         strokeDasharray={dash(el.dashed)}
       />
       {el.label && labelPos && (
-        <text
-          className="canvas-halo-label"
-          x={labelPos[0]}
-          y={labelPos[1]}
-          textAnchor="middle"
-          dominantBaseline="central"
-          fill={stroke}
-        >
-          {el.label}
-        </text>
+        <CanvasTag x={labelPos[0]} y={labelPos[1]} label={el.label} color={stroke} />
       )}
     </>
   );
@@ -538,57 +540,59 @@ function renderRuler(el: RulerElement): ReactNode {
 
   return (
     <>
-      <g transform={bodyTransform}>
-        <rect
-          className="canvas-ruler-body"
-          x={x0}
-          y={0}
-          width={bodyWidth}
-          height={el.height}
-          rx={4}
-        />
-        <path
-          className="canvas-ruler-band"
-          d={rulerBandPath(x0, x1)}
-          fill={toneSoft(el.tone)}
-        />
-        <line className="canvas-ruler-edge" x1={x0 + 4} y1={0} x2={x1 - 4} y2={0} />
-      </g>
-      {ticks.map((tick) => (
-        <g key={`tick-${tick.value}`}>
-          <line
-            className={`canvas-ruler-tick canvas-ruler-tick-${tick.kind}`}
-            x1={tick.at[0]}
-            y1={tick.at[1]}
-            x2={tick.tip[0]}
-            y2={tick.tip[1]}
+      <g className="canvas-ruler-group">
+        <g transform={bodyTransform}>
+          <rect
+            className="canvas-ruler-body"
+            x={x0}
+            y={0}
+            width={bodyWidth}
+            height={el.height}
+            rx={5}
           />
-          {tick.label && tick.labelAt && (
-            <text
-              className="canvas-ruler-num"
-              x={tick.labelAt[0]}
-              y={tick.labelAt[1]}
-              textAnchor="middle"
-              dominantBaseline="central"
-              transform={rotate?.(tick.labelAt[0], tick.labelAt[1])}
-            >
-              {tick.label}
-            </text>
-          )}
+          <path
+            className="canvas-ruler-band"
+            d={rulerBandPath(x0, x1)}
+            fill={toneSoft(el.tone)}
+          />
+          <line className="canvas-ruler-edge" x1={x0 + 5} y1={0} x2={x1 - 5} y2={0} />
         </g>
-      ))}
-      {el.unit && (
-        <text
-          className="canvas-ruler-unit"
-          x={frame.unitAt[0]}
-          y={frame.unitAt[1]}
-          textAnchor="end"
-          dominantBaseline="central"
-          transform={rotate?.(frame.unitAt[0], frame.unitAt[1])}
-        >
-          {el.unit}
-        </text>
-      )}
+        {ticks.map((tick) => (
+          <g key={`tick-${tick.value}`}>
+            <line
+              className={`canvas-ruler-tick canvas-ruler-tick-${tick.kind}`}
+              x1={tick.at[0]}
+              y1={tick.at[1]}
+              x2={tick.tip[0]}
+              y2={tick.tip[1]}
+            />
+            {tick.label && tick.labelAt && (
+              <text
+                className="canvas-ruler-num"
+                x={tick.labelAt[0]}
+                y={tick.labelAt[1]}
+                textAnchor="middle"
+                dominantBaseline="central"
+                transform={rotate?.(tick.labelAt[0], tick.labelAt[1])}
+              >
+                {tick.label}
+              </text>
+            )}
+          </g>
+        ))}
+        {el.unit && (
+          <text
+            className="canvas-ruler-unit"
+            x={frame.unitAt[0]}
+            y={frame.unitAt[1]}
+            textAnchor="middle"
+            dominantBaseline="central"
+            transform={rotate?.(frame.unitAt[0], frame.unitAt[1])}
+          >
+            {el.unit}
+          </text>
+        )}
+      </g>
       {el.label && (
         <text
           className="canvas-ruler-label"
@@ -609,15 +613,15 @@ function rulerBandPath(x0: number, x1: number): string {
   const left = x0 + 0.5;
   const right = x1 - 0.5;
   const top = 0.5;
-  const bottom = 4.5;
-  const radius = 3.5;
+  const bottom = 3.5;
+  const radius = 4.5;
+  const inset = 0.26;
 
   return (
-    `M ${left} ${bottom} L ${left} ${top + radius} ` +
+    `M ${left + inset} ${bottom} ` +
     `A ${radius} ${radius} 0 0 1 ${left + radius} ${top} ` +
     `L ${right - radius} ${top} ` +
-    `A ${radius} ${radius} 0 0 1 ${right} ${top + radius} ` +
-    `L ${right} ${bottom} Z`
+    `A ${radius} ${radius} 0 0 1 ${right - inset} ${bottom} Z`
   );
 }
 
@@ -653,12 +657,15 @@ function renderPoint(el: PointElement): ReactNode {
 
 function renderEye(el: EyeElement): ReactNode {
   const stroke = toneColor(el.tone);
+  const irisFill = `color-mix(in srgb, ${stroke} 24%, var(--raised))`;
   const geom = eyeGeometry(el.at, el.size, el.lookAt);
   const transform =
     Math.abs(geom.tiltDeg) > 0.05
       ? `translate(${el.at[0]} ${el.at[1]}) rotate(${geom.tiltDeg})`
       : `translate(${el.at[0]} ${el.at[1]})`;
   const place = el.label ? pointLabelPlacement(el.at, el.size + 2, el.align) : null;
+  const glintX = Number((geom.pupilAt[0] - 1.1).toFixed(2));
+  const glintY = Number((geom.pupilAt[1] - 1.1).toFixed(2));
 
   return (
     <>
@@ -666,16 +673,16 @@ function renderEye(el: EyeElement): ReactNode {
         <path
           className="canvas-eye-lid"
           d={geom.lidPath}
-          fill="var(--surface)"
+          fill="var(--raised)"
           stroke={stroke}
-          strokeWidth={1.5}
+          strokeWidth={1.4}
         />
         <circle
           className="canvas-eye-iris"
           cx={geom.irisAt[0]}
           cy={geom.irisAt[1]}
           r={geom.irisR}
-          fill={toneSoft(el.tone)}
+          fill={irisFill}
           stroke={stroke}
         />
         <circle
@@ -685,18 +692,23 @@ function renderEye(el: EyeElement): ReactNode {
           r={geom.pupilR}
           fill={stroke}
         />
+        <circle
+          className="canvas-eye-glint"
+          cx={glintX}
+          cy={glintY}
+          r={0.95}
+          fill="var(--surface)"
+        />
       </g>
       {el.label && place && (
-        <text
-          className="canvas-halo-label"
+        <CanvasTag
           x={place.x}
           y={place.y}
-          textAnchor={place.anchor}
-          dominantBaseline={place.baseline}
-          fill={stroke}
-        >
-          {el.label}
-        </text>
+          label={el.label}
+          color={stroke}
+          anchor={place.anchor}
+          baseline={place.baseline}
+        />
       )}
     </>
   );
@@ -725,8 +737,6 @@ function renderText(el: TextElement): ReactNode {
           width={boxW}
           height={boxH}
           rx={4}
-          fill={toneSoft(el.tone)}
-          stroke={stroke}
         />
       )}
       <text
@@ -745,10 +755,77 @@ function renderText(el: TextElement): ReactNode {
   );
 }
 
+function CanvasTag({
+  x,
+  y,
+  label,
+  color,
+  anchor = "middle",
+  baseline = "central",
+}: {
+  x: number;
+  y: number;
+  label: string;
+  color: string;
+  anchor?: "start" | "middle" | "end";
+  baseline?: "auto" | "central" | "hanging";
+}) {
+  const padX = 8;
+  const height = 20;
+  const width = Math.max(24, Number((estimateTagWidth(label) + padX * 2).toFixed(1)));
+  const boxX = anchor === "start" ? x : anchor === "end" ? x - width : x - width / 2;
+  const centerX = boxX + width / 2;
+  const centerY =
+    baseline === "auto" ? y - height / 2 : baseline === "hanging" ? y + height / 2 : y;
+
+  return (
+    <g className="canvas-pill">
+      <rect
+        className="canvas-tag-bg"
+        x={Number(boxX.toFixed(1))}
+        y={Number((centerY - height / 2).toFixed(1))}
+        width={width}
+        height={height}
+        rx={4}
+      />
+      <text
+        className="canvas-tag-text"
+        x={Number(centerX.toFixed(1))}
+        y={Number(centerY.toFixed(1))}
+        textAnchor="middle"
+        dominantBaseline="central"
+        fill={color}
+      >
+        {label}
+      </text>
+    </g>
+  );
+}
+
+function estimateTagWidth(label: string): number {
+  let total = 0;
+
+  for (const ch of label) {
+    if (ch === " ") {
+      total += 3.2;
+    } else if ("ilI1.,:;!|()tfrj·".includes(ch)) {
+      total += 3.8;
+    } else if ("MWmwOQGDA".includes(ch)) {
+      total += 7.8;
+    } else {
+      total += 6.1;
+    }
+  }
+
+  return total;
+}
+
 function resolveFill(fill: ShapeFill, tone: Tone, prefix: string): string {
   switch (fill) {
     case "soft":
-      return toneSoft(tone);
+      return tone === "ink"
+        ? "var(--raised)"
+        : `color-mix(in srgb, ${toneColor(tone)} 18%, var(--raised))`;
     case "solid":
       return toneColor(tone);
     case "sunken":
@@ -760,12 +837,51 @@ function resolveFill(fill: ShapeFill, tone: Tone, prefix: string): string {
   }
 }
 
+function shapeStroke(tone: Tone): string {
+  if (tone === "ink") {
+    return "var(--control-line)";
+  }
+
+  return `color-mix(in srgb, ${toneColor(tone)} 82%, var(--line-strong))`;
+}
+
 function shapeLabelClass(fill: ShapeFill): string {
-  return fill === "solid"
-    ? "canvas-shape-label canvas-label-solid"
-    : "canvas-shape-label canvas-halo-label";
+  if (fill === "solid") {
+    return "canvas-shape-label canvas-label-solid";
+  }
+
+  if (fill === "soft" || fill === "sunken") {
+    return "canvas-shape-label";
+  }
+
+  return "canvas-shape-label canvas-halo-label";
 }
 
 function dash(dashed: boolean): string | undefined {
   return dashed ? "6 4" : undefined;
+}
+
+function strokeDraw(
+  layer: string | undefined,
+  dashed: boolean,
+): "solid" | "dashed" | undefined {
+  if (!layer) {
+    return undefined;
+  }
+
+  return dashed ? "dashed" : "solid";
+}
+
+function layerStyle(
+  opacity: number | undefined,
+  layerOrder: number | undefined,
+): CSSProperties | undefined {
+  if (opacity === undefined && layerOrder === undefined) {
+    return undefined;
+  }
+
+  return {
+    ...(opacity !== undefined ? { "--canvas-el-opacity": opacity } : {}),
+    ...(layerOrder !== undefined ? { "--canvas-order": layerOrder } : {}),
+  } as CSSProperties;
 }

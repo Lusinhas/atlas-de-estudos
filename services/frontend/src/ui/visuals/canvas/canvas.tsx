@@ -101,6 +101,28 @@ export function Canvas({ item, caption }: CanvasProps) {
   ) : undefined;
 
   const noteContent = resolveNote(selectedElement, activeStep, interactiveElements);
+  const noteKey = selectedElement
+    ? `el-${selectedElement.id}`
+    : activeStep
+      ? `step-${activeStep.id}`
+      : interactiveElements.length > 0
+        ? "hint"
+        : undefined;
+  let layerCursor = 0;
+  const shapes = visibleElements.map((element) => {
+    const layerOrder = element.layer ? Math.min(layerCursor++, 5) : undefined;
+
+    return (
+      <CanvasShape
+        key={element.id}
+        element={element}
+        prefix={svgPrefix}
+        selected={selectedElement?.id === element.id}
+        hovered={hoveredId === element.id}
+        layerOrder={layerOrder}
+      />
+    );
+  });
 
   return (
     <Frame
@@ -109,6 +131,7 @@ export function Canvas({ item, caption }: CanvasProps) {
       alt={spec.alt}
       tools={stepTools}
       note={noteContent}
+      noteKey={noteKey}
       caption={resolvedCaption}
     >
       <div className="canvas-stage" style={stageStyle}>
@@ -124,15 +147,7 @@ export function Canvas({ item, caption }: CanvasProps) {
             <CanvasGrid width={spec.width} height={spec.height} spacing={spec.grid} />
           )}
           {spec.panels.length > 0 && <CanvasPanels panels={spec.panels} />}
-          {visibleElements.map((element) => (
-            <CanvasShape
-              key={element.id}
-              element={element}
-              prefix={svgPrefix}
-              selected={selectedElement?.id === element.id}
-              hovered={hoveredId === element.id}
-            />
-          ))}
+          {shapes}
         </svg>
         {interactiveElements.map((element) => {
           const box = elementBounds(element, spec.width, spec.height);

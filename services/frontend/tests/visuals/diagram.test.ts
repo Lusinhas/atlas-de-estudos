@@ -2,9 +2,77 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Diagram, resultantVector } from "~/ui/visuals/diagram";
+import { placeVectorLabels } from "~/ui/visuals/diagram/vectors";
+
+type RenderedVector = {
+  label: string;
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  labelX: number;
+  labelY: number;
+  pillX: number;
+  pillY: number;
+  pillWidth: number;
+  pillHeight: number;
+};
 
 function renderDiagram(item: unknown, caption?: string) {
   return renderToStaticMarkup(createElement(Diagram, { item, caption }));
+}
+
+function parseVectorGroups(html: string): RenderedVector[] {
+  const groups = [...html.matchAll(/<g class="diagram-vector"[^>]*>(.*?)<\/g>/g)];
+
+  return groups.map(([, inner]) => {
+    const line = inner.match(
+      /<line x1="([^"]+)" y1="([^"]+)" x2="([^"]+)" y2="([^"]+)"/,
+    );
+    const pill = inner.match(
+      new RegExp(
+        '<rect class="diagram-vector-pill" x="([^"]+)" y="([^"]+)" ' +
+          'width="([^"]+)" height="([^"]+)" rx="4"',
+      ),
+    );
+    const label = inner.match(
+      /<text class="diagram-vector-label" x="([^"]+)" y="([^"]+)"[^>]*>([^<]+)<\/text>/,
+    );
+
+    if (!line || !pill || !label) {
+      throw new Error(`Missing vector geometry in group: ${inner}`);
+    }
+
+    return {
+      label: label[3],
+      x1: Number(line[1]),
+      y1: Number(line[2]),
+      x2: Number(line[3]),
+      y2: Number(line[4]),
+      labelX: Number(label[1]),
+      labelY: Number(label[2]),
+      pillX: Number(pill[1]),
+      pillY: Number(pill[2]),
+      pillWidth: Number(pill[3]),
+      pillHeight: Number(pill[4]),
+    };
+  });
+}
+
+function pointToSegmentDist(
+  px: number,
+  py: number,
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+): number {
+  const abx = bx - ax;
+  const aby = by - ay;
+  const lenSq = abx * abx + aby * aby;
+  const t = Math.max(0, Math.min(1, ((px - ax) * abx + (py - ay) * aby) / lenSq));
+
+  return Math.hypot(px - (ax + abx * t), py - (ay + aby * t));
 }
 
 test("resultantVector sums components from origin and head-to-tail vectors", () => {
@@ -211,6 +279,103 @@ test("renders vectors diagram with resultant toggle and legend", () => {
 
   expect(hiddenResultant).toContain("Mostrar resultante");
   expect(hiddenResultant).toContain('aria-pressed="false"');
+});
+
+test("places vector labels away from colliding shafts and renders label pills", () => {
+  const html = renderDiagram({
+    layout: "vectors",
+    title: "Soma de forças no plano cartesiano",
+    resultant: true,
+    vectors: [
+      { to: [3, 1], label: "F₁", tone: "accent" },
+      { to: [1, 2], label: "F₂", tone: "success" },
+    ],
+  });
+  const vectors = parseVectorGroups(html);
+  const f1 = vectors.find((vector) => vector.label === "F₁");
+  const f2 = vectors.find((vector) => vector.label === "F₂");
+  const res = vectors.find((vector) => vector.label === "Resultante");
+
+  expect(vectors).toHaveLength(3);
+  expect(f1).toBeDefined();
+  expect(f2).toBeDefined();
+  expect(res).toBeDefined();
+
+  if (!f1 || !f2 || !res) {
+    return;
+  }
+
+  const f1ShaftYAtLabelX =
+    f1.y1 + ((f1.labelX - f1.x1) / (f1.x2 - f1.x1)) * (f1.y2 - f1.y1);
+  const f2ShaftXAtLabelY =
+    f2.x1 + ((f2.labelY - f2.y1) / (f2.y2 - f2.y1)) * (f2.x2 - f2.x1);
+  const resShaftYAtLabelX =
+    res.y1 + ((res.labelX - res.x1) / (res.x2 - res.x1)) * (res.y2 - res.y1);
+  const f1DistToResultant = pointToSegmentDist(
+    f1.labelX,
+    f1.labelY,
+    res.x1,
+    res.y1,
+    res.x2,
+    res.y2,
+  );
+  const mirroredF1Y = f1ShaftYAtLabelX - (f1.labelY - f1ShaftYAtLabelX);
+  const mirroredDistToResultant = pointToSegmentDist(
+    f1.labelX,
+    mirroredF1Y,
+    res.x1,
+    res.y1,
+    res.x2,
+    res.y2,
+  );
+
+  expect(f1.labelY).toBeGreaterThan(f1ShaftYAtLabelX + 10);
+  expect(f1DistToResultant).toBeGreaterThan(30);
+  expect(f1DistToResultant).toBeGreaterThan(mirroredDistToResultant * 2);
+  expect(f2.labelX).toBeLessThan(f2ShaftXAtLabelY - 10);
+  expect(res.labelY).toBeLessThan(resShaftYAtLabelX - 15);
+
+  for (let i = 0; i < vectors.length; i += 1) {
+    for (let j = i + 1; j < vectors.length; j += 1) {
+      const a = vectors[i];
+      const b = vectors[j];
+      const overlapX =
+        Math.min(a.pillX + a.pillWidth, b.pillX + b.pillWidth) -
+        Math.max(a.pillX, b.pillX);
+      const overlapY =
+        Math.min(a.pillY + a.pillHeight, b.pillY + b.pillHeight) -
+        Math.max(a.pillY, b.pillY);
+
+      expect(overlapX > 0 && overlapY > 0).toBe(false);
+    }
+  }
+});
+
+test("placeVectorLabels separates identical vectors inside plot bounds", () => {
+  const plot = { left: 80, top: 30, width: 400, height: 240 };
+  const placed = placeVectorLabels(
+    [
+      { id: "a", from: [120, 220], to: [320, 120], label: "F₁" },
+      { id: "b", from: [120, 220], to: [320, 120], label: "F₂" },
+      { id: "zero", from: [120, 220], to: [120, 220], label: "Resultante" },
+    ],
+    plot,
+    { x: 120, y: 220 },
+  );
+
+  expect(placed).toHaveLength(3);
+
+  for (const box of placed) {
+    expect(box.x).toBeGreaterThanOrEqual(plot.left + 16);
+    expect(box.x).toBeLessThanOrEqual(plot.left + plot.width - 16);
+    expect(box.y).toBeGreaterThanOrEqual(plot.top + 12);
+    expect(box.y).toBeLessThanOrEqual(plot.top + plot.height - 12);
+  }
+
+  const dx = Math.abs(placed[0].x - placed[1].x);
+  const dy = Math.abs(placed[0].y - placed[1].y);
+
+  expect(Math.hypot(dx, dy)).toBeGreaterThan(24);
 });
 
 test("renders scale diagram with staggered close stops and unit", () => {

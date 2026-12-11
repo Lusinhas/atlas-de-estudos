@@ -79,9 +79,30 @@
   opacity: 0.25;
 }
 
+.chart-series path,
+.chart-shaded path {
+  transition:
+    stroke-width var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-out),
+    fill var(--tint-time) var(--ease-out),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.chart-series circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    r var(--duration-instant) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
 .chart-shaded-edge {
   stroke-width: 1.25;
   opacity: 0.85;
+  transition:
+    opacity var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
 .chart-shaded-label {
@@ -98,17 +119,80 @@
 .chart-bar {
   cursor: pointer;
   opacity: 0.88;
-  transition: opacity var(--tint-time) var(--ease-out);
+  stroke: transparent;
+  stroke-width: 0;
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  transition:
+    opacity var(--tint-time) var(--ease-out),
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
 }
 
 .chart-marker {
   cursor: pointer;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform var(--duration-base) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.chart-marker circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    r var(--duration-instant) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.chart-crosshair-layer {
+  animation: chart-crosshair-in var(--duration-instant) var(--ease-out);
+}
+
+.chart-crosshair,
+.chart-cursor {
+  stroke: var(--control-line);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+  pointer-events: none;
+  transition:
+    opacity var(--duration-instant) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out);
+}
+
+.chart-crosshair-layer circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: chart-dot-in var(--duration-instant) var(--ease-snap);
+  transition:
+    r var(--duration-instant) var(--ease-snap),
+    opacity var(--duration-instant) var(--ease-out);
 }
 
 .chart-bar:hover,
 .chart-bar:focus-visible,
 .chart-bar[data-active="true"] {
+  --tint-time: var(--duration-instant);
   opacity: 1;
+  stroke: var(--choice-line);
+  stroke-width: 1.25;
+  transform: scaleX(1.04);
+}
+
+.chart-marker:hover,
+.chart-marker:focus-visible,
+.chart-marker[data-active="true"] {
+  --tint-time: var(--duration-instant);
+  transform: scale(1.04);
+}
+
+.chart-marker:hover circle,
+.chart-marker:focus-visible circle,
+.chart-marker[data-active="true"] circle {
+  r: 6;
 }
 
 .chart-bar:focus-visible,
@@ -121,25 +205,34 @@
   fill: var(--surface);
   stroke: var(--line-strong);
   stroke-width: 1;
-  transition: stroke var(--tint-time) var(--ease-out);
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
 }
 
-.chart-marker[data-active="true"] .chart-marker-box,
-.chart-marker:hover .chart-marker-box {
+.chart-marker:hover .chart-marker-box,
+.chart-marker:focus-visible .chart-marker-box {
+  fill: var(--overlay);
   stroke: var(--control-line);
+  stroke-width: 1.25;
+}
+
+.chart-marker[data-active="true"] .chart-marker-box {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 1.5;
 }
 
 .chart-marker-label {
   fill: var(--text);
   font: var(--weight-medium) 11px / 1.2 var(--font-ui);
   font-variant-numeric: tabular-nums;
+  transition: fill var(--tint-time) var(--ease-out);
 }
 
-.chart-crosshair {
-  stroke: var(--control-line);
-  stroke-width: 1;
-  stroke-dasharray: 3 3;
-  pointer-events: none;
+.chart-marker[data-active="true"] .chart-marker-label {
+  fill: var(--choice-ink);
 }
 
 .chart-legend {
@@ -190,6 +283,92 @@
   color: var(--text-soft);
   font: 400 var(--size-small) / var(--leading-ui) var(--font-ui);
   text-align: center;
+}
+
+@keyframes chart-crosshair-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes chart-dot-in {
+  from {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+:root[data-motion="paused"] .chart-crosshair-layer,
+:root[data-motion="paused"] .chart-crosshair-layer circle {
+  animation: none;
+}
+
+:root[data-motion="paused"] .chart-series,
+:root[data-motion="paused"] .chart-shaded,
+:root[data-motion="paused"] .chart-series path,
+:root[data-motion="paused"] .chart-shaded path,
+:root[data-motion="paused"] .chart-series circle,
+:root[data-motion="paused"] .chart-shaded-edge,
+:root[data-motion="paused"] .chart-bar,
+:root[data-motion="paused"] .chart-marker,
+:root[data-motion="paused"] .chart-marker circle,
+:root[data-motion="paused"] .chart-marker-box,
+:root[data-motion="paused"] .chart-marker-label,
+:root[data-motion="paused"] .chart-crosshair,
+:root[data-motion="paused"] .chart-cursor,
+:root[data-motion="paused"] .chart-crosshair-layer circle {
+  transition: none;
+}
+
+:root[data-motion="paused"] .chart-bar:hover,
+:root[data-motion="paused"] .chart-bar:focus-visible,
+:root[data-motion="paused"] .chart-bar[data-active="true"],
+:root[data-motion="paused"] .chart-marker:hover,
+:root[data-motion="paused"] .chart-marker:focus-visible,
+:root[data-motion="paused"] .chart-marker[data-active="true"] {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chart-crosshair-layer,
+  .chart-crosshair-layer circle {
+    animation: none;
+  }
+
+  .chart-series,
+  .chart-shaded,
+  .chart-series path,
+  .chart-shaded path,
+  .chart-series circle,
+  .chart-shaded-edge,
+  .chart-bar,
+  .chart-marker,
+  .chart-marker circle,
+  .chart-marker-box,
+  .chart-marker-label,
+  .chart-crosshair,
+  .chart-cursor,
+  .chart-crosshair-layer circle {
+    transition: none;
+  }
+
+  .chart-bar:hover,
+  .chart-bar:focus-visible,
+  .chart-bar[data-active="true"],
+  .chart-marker:hover,
+  .chart-marker:focus-visible,
+  .chart-marker[data-active="true"] {
+    transform: none;
+  }
 }
 
 @media (max-width: 720px) {

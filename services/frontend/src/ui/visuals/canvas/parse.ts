@@ -59,6 +59,7 @@ export type RectElement = BaseElement & {
   height: number;
   rx: number;
   fill: ShapeFill;
+  stroke?: boolean;
 };
 
 export type CircleElement = BaseElement & {
@@ -67,6 +68,7 @@ export type CircleElement = BaseElement & {
   cy: number;
   r: number;
   fill: ShapeFill;
+  stroke?: boolean;
 };
 
 export type EllipseElement = BaseElement & {
@@ -76,12 +78,14 @@ export type EllipseElement = BaseElement & {
   rx: number;
   ry: number;
   fill: ShapeFill;
+  stroke?: boolean;
 };
 
 export type PolygonElement = BaseElement & {
   type: "polygon";
   points: [number, number][];
   fill: ShapeFill;
+  stroke?: boolean;
 };
 
 export type SegmentElement = BaseElement & {
@@ -420,6 +424,7 @@ function parseRect(
     height,
     rx,
     fill: parseShapeFill(entry.fill),
+    stroke: flag(entry.stroke) ?? true,
   };
 }
 
@@ -442,6 +447,7 @@ function parseCircle(
     cy,
     r,
     fill: parseShapeFill(entry.fill),
+    stroke: flag(entry.stroke) ?? true,
   };
 }
 
@@ -473,6 +479,7 @@ function parseEllipse(
     rx,
     ry,
     fill: parseShapeFill(entry.fill),
+    stroke: flag(entry.stroke) ?? true,
   };
 }
 
@@ -491,6 +498,7 @@ function parsePolygon(
     type: "polygon",
     points,
     fill: parseShapeFill(entry.fill),
+    stroke: flag(entry.stroke) ?? true,
   };
 }
 
