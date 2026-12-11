@@ -28,6 +28,9 @@ test("parseCircuit infers cols and rows and computes horizontal, vertical, and d
 
   expect(parsed.cols).toBe(2);
   expect(parsed.rows).toBe(2);
+  expect(parsed.layout.cell).toBe(128);
+  expect(parsed.layout.cellX).toBe(128);
+  expect(parsed.layout.cellY).toBe(88);
   expect(parsed.components).toHaveLength(4);
   expect(parsed.components[3].closed).toBe(true);
 
@@ -49,8 +52,9 @@ test("parseCircuit infers cols and rows and computes horizontal, vertical, and d
 
   expect(horizontal.angleDeg).toBe(0);
   expect(vertical.angleDeg).toBe(90);
-  expect(diagonal.angleDeg).toBe(45);
+  expect(diagonal.angleDeg).toBe(34.51);
   expect(diagonal.length).toBeGreaterThan(horizontal.length);
+  expect(horizontal.length).toBeGreaterThan(vertical.length);
 
   const explicit = parseCircuit({
     cols: 5,
@@ -137,6 +141,10 @@ test("renders series and parallel circuit with battery, resistors, bulb, ammeter
   expect(closedHtml).toContain('data-type="ammeter"');
   expect(closedHtml).toContain('data-type="switch"');
   expect(closedHtml).toContain('data-closed="true"');
+  expect(closedHtml).toContain('data-conducting="true"');
+  expect(closedHtml).toContain("circuit-bulb-lit");
+  expect(closedHtml).toContain('class="circuit-conductor"');
+  expect(closedHtml).toContain("--circuit-max-w:620px");
   expect(closedHtml).toContain("12 V");
   expect(closedHtml).toContain("R₁");
   expect(closedHtml).toContain("R₂");
@@ -153,6 +161,8 @@ test("renders series and parallel circuit with battery, resistors, bulb, ammeter
   expect(openHtml).toContain("Fechar chave");
   expect(openHtml).toContain("Chave aberta — ramo interrompido.");
   expect(openHtml).toContain('data-closed="false"');
+  expect(openHtml).toContain('data-conducting="false"');
+  expect(openHtml).not.toContain("circuit-bulb-lit");
   expect(openHtml).toContain("circuit-switch-gap");
   expect(openHtml).toContain('stroke-dasharray="3 3"');
   expect(openHtml).toContain('data-interrupted="true"');
@@ -189,8 +199,8 @@ test("renders diagonal Wheatstone bridge with 5 resistors, named nodes A-D, and 
   });
 
   expect(html).toContain("Ponte de Wheatstone");
-  expect(html).toContain("rotate(-26.57)");
-  expect(html).toContain("rotate(26.57)");
+  expect(html).toContain("rotate(-18.97)");
+  expect(html).toContain("rotate(18.97)");
   expect(html).toContain("rotate(90)");
   expect(html).toContain("Rg");
   expect(html).toContain("50 Ω");
@@ -235,6 +245,7 @@ test("renders RLC circuit with resistor, inductor, capacitor, vertical voltmeter
   expect(html).toContain('data-type="voltmeter"');
   expect(html).toContain('data-type="diode"');
   expect(html).toContain('data-type="ground"');
+  expect(html).toContain('class="circuit-conductor"');
   expect(html).toContain("rotate(-90)");
   expect(html).toContain(">V</text>");
   expect(html).toContain("<polygon");
@@ -260,4 +271,78 @@ test("renders empty fallback when circuit data is missing or invalid", () => {
   expect(
     parseCircuit({ components: [{ type: "resistor", from: [0, 0], to: [0, 0] }] }),
   ).toBeNull();
+});
+
+test("keeps neutral conductor lines separate from semantic glyphs and lights bulb only when conducting", () => {
+  const circuit = {
+    title: "Lâmpada com condutor neutro",
+    components: [
+      {
+        id: "w1",
+        type: "wire",
+        from: [0, 0],
+        to: [2, 0],
+        tone: "accent",
+      },
+      {
+        id: "b1",
+        type: "bulb",
+        from: [2, 0],
+        to: [2, 2],
+        label: "L",
+        tone: "warning",
+      },
+      {
+        id: "r1",
+        type: "resistor",
+        from: [2, 2],
+        to: [0, 2],
+        label: "R",
+        tone: "success",
+      },
+      {
+        id: "s1",
+        type: "switch",
+        from: [0, 2],
+        to: [0, 0],
+        label: "S",
+        closed: true,
+      },
+      {
+        id: "g1",
+        type: "ground",
+        from: [2, 2],
+        to: [2, 3],
+        tone: "danger",
+      },
+    ],
+  };
+
+  const litHtml = renderCircuit(circuit);
+  const conductorTags = litHtml.match(/<line class="circuit-conductor"[^>]*>/g) ?? [];
+
+  expect(conductorTags.length).toBeGreaterThanOrEqual(8);
+
+  for (const tag of conductorTags) {
+    expect(tag).not.toContain("stroke=");
+  }
+
+  expect(litHtml).toContain('class="circuit-glyph"');
+  expect(litHtml).toContain('stroke="var(--visual-warning)"');
+  expect(litHtml).toContain('stroke="var(--visual-success)"');
+  expect(litHtml).toContain('stroke="var(--visual-danger)"');
+  expect(litHtml).toContain('class="circuit-body circuit-bulb-lit"');
+  expect(litHtml).toContain('fill="var(--visual-warning-soft)"');
+  expect(litHtml).toContain("--circuit-max-w:428px");
+
+  const darkHtml = renderCircuit({
+    ...circuit,
+    components: circuit.components.map((component) =>
+      component.id === "s1" ? { ...component, closed: false } : component,
+    ),
+  });
+
+  expect(darkHtml).not.toContain("circuit-bulb-lit");
+  expect(darkHtml).not.toContain('fill="var(--visual-warning-soft)"');
+  expect(darkHtml).toContain('data-conducting="false"');
 });

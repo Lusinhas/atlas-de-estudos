@@ -23,16 +23,16 @@
   font-size: var(--display-s);
 }
 
-.rich ul,
-.rich ol {
+.rich ul:not(.visual *),
+.rich ol:not(.visual *) {
   padding-left: 1.4em;
 }
 
-.rich li + li {
+.rich li + li:not(.visual *) {
   margin-top: 0.35em;
 }
 
-.rich li::marker {
+.rich li:not(.visual *)::marker {
   color: var(--area);
 }
 
@@ -130,26 +130,26 @@
   background: var(--overlay);
 }
 
-.rich table {
+.rich table:not(.visual *) {
   width: 100%;
   border-collapse: collapse;
   font-size: 0.95em;
 }
 
-.rich th,
-.rich td {
+.rich th:not(.visual *),
+.rich td:not(.visual *) {
   padding: 0.55em 0.8em;
   border: 1px solid var(--line-strong);
   text-align: left;
 }
 
-.rich th {
+.rich th:not(.visual *) {
   background: var(--sunken);
   color: var(--text);
 }
 
-.rich th p,
-.rich td p,
-.rich li p:only-child {
+.rich th:not(.visual *) p,
+.rich td:not(.visual *) p,
+.rich li:not(.visual *) p:only-child {
   margin: 0;
 }

@@ -5,6 +5,7 @@ import {
   arcMidpoint,
   arcPath,
   curveGeometry,
+  eyeGeometry,
   pointLabelPlacement,
   polygonCentroid,
   rulerFrame,
@@ -21,6 +22,7 @@ import type {
   CircleElement,
   CurveElement,
   EllipseElement,
+  EyeElement,
   PointElement,
   PolygonElement,
   RectElement,
@@ -41,33 +43,34 @@ export function CanvasDefs({ prefix }: { prefix: string }) {
           key={`arrow-${tone}`}
           id={`${prefix}-arrow-${tone}`}
           viewBox="0 0 10 10"
-          refX="7.5"
+          refX="6.8"
           refY="5"
-          markerWidth="10"
-          markerHeight="10"
+          markerWidth="8.5"
+          markerHeight="8.5"
           markerUnits="userSpaceOnUse"
           orient="auto-start-reverse"
         >
-          <path d="M 1 1.5 L 9.5 5 L 1 8.5 L 2.8 5 Z" fill={toneColor(tone)} />
+          <path d="M 1 1.8 L 9.4 5 L 1 8.2 L 3 5 Z" fill={toneColor(tone)} />
         </marker>
       ))}
       {tones.map((tone) => (
         <pattern
           key={`hatch-${tone}`}
           id={`${prefix}-hatch-${tone}`}
-          width="8"
-          height="8"
+          width="7"
+          height="7"
           patternUnits="userSpaceOnUse"
           patternTransform="rotate(45)"
         >
+          <rect width="7" height="7" fill="var(--sunken)" />
           <line
-            x1="0"
+            x1="3.5"
             y1="0"
-            x2="0"
-            y2="8"
+            x2="3.5"
+            y2="7"
             stroke={toneColor(tone)}
-            strokeWidth="1.25"
-            strokeOpacity="0.42"
+            strokeWidth="0.9"
+            strokeOpacity="0.24"
           />
         </pattern>
       ))}
@@ -142,10 +145,12 @@ export function CanvasShape({
   element,
   prefix,
   selected,
+  hovered = false,
 }: {
   element: CanvasElement;
   prefix: string;
   selected: boolean;
+  hovered?: boolean;
 }) {
   const interactive = Boolean(element.note);
 
@@ -155,6 +160,7 @@ export function CanvasShape({
       data-type={element.type}
       data-tone={element.tone}
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
       opacity={element.opacity}
     >
       {renderElement(element, prefix)}
@@ -188,6 +194,8 @@ function renderElement(element: CanvasElement, prefix: string): ReactNode {
       return renderRuler(element);
     case "point":
       return renderPoint(element);
+    case "eye":
+      return renderEye(element);
     case "text":
       return renderText(element);
   }
@@ -320,7 +328,7 @@ function renderSegment(el: SegmentElement, prefix: string): ReactNode {
   const stroke = toneColor(el.tone);
   const hasStart = el.type === "doubleArrow";
   const hasEnd = el.type === "arrow" || el.type === "doubleArrow";
-  const [p1, p2] = shortenSegment(el.from, el.to, hasStart ? 2 : 0, hasEnd ? 2 : 0);
+  const [p1, p2] = shortenSegment(el.from, el.to, hasStart ? 2.2 : 0, hasEnd ? 2.2 : 0);
   const marker = `url(#${prefix}-arrow-${el.tone})`;
   const labelPos = el.label ? segmentLabelPoint(el.from, el.to, el.labelOffset) : null;
 
@@ -377,7 +385,7 @@ function renderArc(el: ArcElement): ReactNode {
         d={d}
         fill="none"
         stroke={stroke}
-        strokeWidth={2}
+        strokeWidth={1.65}
         strokeDasharray={dash(el.dashed)}
       />
       {el.label && labelPos && (
@@ -442,7 +450,7 @@ function renderCurve(el: CurveElement, prefix: string): ReactNode {
         d={geom.path}
         fill="none"
         stroke={stroke}
-        strokeWidth={2}
+        strokeWidth={1.65}
         strokeDasharray={dash(el.dashed)}
         strokeLinecap={el.arrow ? "butt" : "round"}
         markerEnd={marker}
@@ -501,7 +509,6 @@ function renderWave(el: WaveElement): ReactNode {
 }
 
 function renderRuler(el: RulerElement): ReactNode {
-  const stroke = toneColor(el.tone);
   const frame = rulerFrame(el.from, el.to, el.height);
 
   if (frame.length <= 0) {
@@ -517,26 +524,36 @@ function renderRuler(el: RulerElement): ReactNode {
     el.minor,
     el.height,
   );
+  const bodyTransform =
+    Math.abs(frame.rawAngleDeg) > 0.05
+      ? `translate(${el.from[0]} ${el.from[1]}) rotate(${frame.rawAngleDeg})`
+      : `translate(${el.from[0]} ${el.from[1]})`;
   const rotate =
     Math.abs(frame.angleDeg) > 0.5
       ? (x: number, y: number) => `rotate(${frame.angleDeg} ${x} ${y})`
       : undefined;
+  const x0 = -frame.pad;
+  const x1 = frame.length + frame.pad;
+  const bodyWidth = frame.length + frame.pad * 2;
 
   return (
     <>
-      <polygon
-        className="canvas-ruler-body"
-        points={frame.bodyPoints}
-        stroke={stroke}
-      />
-      <line
-        className="canvas-ruler-edge"
-        x1={el.from[0]}
-        y1={el.from[1]}
-        x2={el.to[0]}
-        y2={el.to[1]}
-        stroke={stroke}
-      />
+      <g transform={bodyTransform}>
+        <rect
+          className="canvas-ruler-body"
+          x={x0}
+          y={0}
+          width={bodyWidth}
+          height={el.height}
+          rx={4}
+        />
+        <path
+          className="canvas-ruler-band"
+          d={rulerBandPath(x0, x1)}
+          fill={toneSoft(el.tone)}
+        />
+        <line className="canvas-ruler-edge" x1={x0 + 4} y1={0} x2={x1 - 4} y2={0} />
+      </g>
       {ticks.map((tick) => (
         <g key={`tick-${tick.value}`}>
           <line
@@ -545,7 +562,6 @@ function renderRuler(el: RulerElement): ReactNode {
             y1={tick.at[1]}
             x2={tick.tip[0]}
             y2={tick.tip[1]}
-            stroke={stroke}
           />
           {tick.label && tick.labelAt && (
             <text
@@ -575,18 +591,33 @@ function renderRuler(el: RulerElement): ReactNode {
       )}
       {el.label && (
         <text
-          className="canvas-halo-label"
+          className="canvas-ruler-label"
           x={frame.labelAt[0]}
           y={frame.labelAt[1]}
           textAnchor="middle"
           dominantBaseline="central"
-          fill={stroke}
           transform={rotate?.(frame.labelAt[0], frame.labelAt[1])}
         >
           {el.label}
         </text>
       )}
     </>
+  );
+}
+
+function rulerBandPath(x0: number, x1: number): string {
+  const left = x0 + 0.5;
+  const right = x1 - 0.5;
+  const top = 0.5;
+  const bottom = 4.5;
+  const radius = 3.5;
+
+  return (
+    `M ${left} ${bottom} L ${left} ${top + radius} ` +
+    `A ${radius} ${radius} 0 0 1 ${left + radius} ${top} ` +
+    `L ${right - radius} ${top} ` +
+    `A ${radius} ${radius} 0 0 1 ${right} ${top + radius} ` +
+    `L ${right} ${bottom} Z`
   );
 }
 
@@ -604,6 +635,57 @@ function renderPoint(el: PointElement): ReactNode {
         fill={el.hollow ? "var(--surface)" : stroke}
         stroke={el.hollow ? stroke : "var(--surface)"}
       />
+      {el.label && place && (
+        <text
+          className="canvas-halo-label"
+          x={place.x}
+          y={place.y}
+          textAnchor={place.anchor}
+          dominantBaseline={place.baseline}
+          fill={stroke}
+        >
+          {el.label}
+        </text>
+      )}
+    </>
+  );
+}
+
+function renderEye(el: EyeElement): ReactNode {
+  const stroke = toneColor(el.tone);
+  const geom = eyeGeometry(el.at, el.size, el.lookAt);
+  const transform =
+    Math.abs(geom.tiltDeg) > 0.05
+      ? `translate(${el.at[0]} ${el.at[1]}) rotate(${geom.tiltDeg})`
+      : `translate(${el.at[0]} ${el.at[1]})`;
+  const place = el.label ? pointLabelPlacement(el.at, el.size + 2, el.align) : null;
+
+  return (
+    <>
+      <g transform={transform}>
+        <path
+          className="canvas-eye-lid"
+          d={geom.lidPath}
+          fill="var(--surface)"
+          stroke={stroke}
+          strokeWidth={1.5}
+        />
+        <circle
+          className="canvas-eye-iris"
+          cx={geom.irisAt[0]}
+          cy={geom.irisAt[1]}
+          r={geom.irisR}
+          fill={toneSoft(el.tone)}
+          stroke={stroke}
+        />
+        <circle
+          className="canvas-eye-pupil"
+          cx={geom.pupilAt[0]}
+          cy={geom.pupilAt[1]}
+          r={geom.pupilR}
+          fill={stroke}
+        />
+      </g>
       {el.label && place && (
         <text
           className="canvas-halo-label"

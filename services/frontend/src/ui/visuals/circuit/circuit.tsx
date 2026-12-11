@@ -36,12 +36,14 @@ export function Circuit({ item, caption }: CircuitProps) {
   const [selection, setSelection] = useState<{ item: unknown; id: string } | null>(
     null,
   );
+  const [hovered, setHovered] = useState<{ item: unknown; id: string } | null>(null);
   const [switchState, setSwitchState] = useState<{
     item: unknown;
     values: Record<string, boolean>;
   } | null>(null);
   const selectedId =
     selection !== null && selection.item === item ? selection.id : null;
+  const hoveredId = hovered !== null && hovered.item === item ? hovered.id : null;
   const overrides =
     switchState !== null && switchState.item === item ? switchState.values : {};
 
@@ -60,6 +62,7 @@ export function Circuit({ item, caption }: CircuitProps) {
     switches.find((component) => component.id === selectedId) ?? switches[0];
   const allSwitchesClosed = switches.every((component) => isClosed(component));
   const hasOpenSwitch = switches.length > 0 && !allSwitchesClosed;
+  const conducting = !hasOpenSwitch;
   const toolTargetClosed =
     activeSwitch && selectedId === activeSwitch.id
       ? isClosed(activeSwitch)
@@ -106,6 +109,16 @@ export function Circuit({ item, caption }: CircuitProps) {
     setSelection({ item, id: component.id });
   };
 
+  const enterHit = (id: string, pointerType: string) => {
+    if (pointerType !== "touch") {
+      setHovered({ item, id });
+    }
+  };
+
+  const leaveHit = (id: string) => {
+    setHovered((current) => (current?.id === id ? null : current));
+  };
+
   const tools =
     switches.length > 0 ? (
       <button
@@ -120,6 +133,11 @@ export function Circuit({ item, caption }: CircuitProps) {
 
   const note = resolveNote(parsed, selectedId, switches, isClosed, allSwitchesClosed);
   const { width, height } = parsed.layout;
+  const maxWidth = Math.min(Math.round(width * 1.05), 620);
+  const stageStyle = {
+    aspectRatio: `${width} / ${height}`,
+    "--circuit-max-w": `${maxWidth}px`,
+  } as CSSProperties;
   const geometries = parsed.components.map((component) => ({
     component,
     geometry: segmentGeometry(component.from, component.to, parsed.layout),
@@ -142,7 +160,8 @@ export function Circuit({ item, caption }: CircuitProps) {
         aria-label={
           title ? `Circuito elétrico: ${title}` : (alt ?? "Circuito elétrico")
         }
-        style={{ aspectRatio: `${width} / ${height}` }}
+        style={stageStyle}
+        onPointerLeave={() => setHovered(null)}
       >
         <svg
           className="circuit-svg"
@@ -173,7 +192,9 @@ export function Circuit({ item, caption }: CircuitProps) {
                 component={component}
                 geometry={geometry}
                 selected={false}
+                hovered={false}
                 closed={true}
+                conducting={conducting}
               />
             ))}
           </g>
@@ -184,7 +205,9 @@ export function Circuit({ item, caption }: CircuitProps) {
                 component={component}
                 geometry={geometry}
                 selected={selectedId === component.id}
+                hovered={hoveredId === component.id}
                 closed={component.type === "switch" ? isClosed(component) : true}
+                conducting={conducting}
               />
             ))}
           </g>
@@ -214,6 +237,7 @@ export function Circuit({ item, caption }: CircuitProps) {
                   position={projectPoint(node.at, parsed.layout)}
                   offset={nodeLabelOffset(node, parsed.components, parsed.layout)}
                   selected={selectedId === node.id}
+                  hovered={hoveredId === node.id}
                 />
               ))}
             </g>
@@ -238,16 +262,21 @@ export function Circuit({ item, caption }: CircuitProps) {
         </svg>
         {devices.map(({ component, geometry }) => {
           const closed = component.type === "switch" ? isClosed(component) : true;
+          const hitClass = isCircularComponent(component)
+            ? "circuit-hit circuit-hit-round"
+            : "circuit-hit";
 
           return (
             <button
               key={component.id}
               type="button"
-              className="circuit-hit"
+              className={hitClass}
               aria-pressed={selectedId === component.id}
               aria-label={componentAriaLabel(component, closed)}
               style={componentHitStyle(component, geometry, width, height)}
               onClick={() => handleComponentActivate(component)}
+              onPointerEnter={(event) => enterHit(component.id, event.pointerType)}
+              onPointerLeave={() => leaveHit(component.id)}
             />
           );
         })}
@@ -268,6 +297,8 @@ export function Circuit({ item, caption }: CircuitProps) {
                 top: `${round((ny / height) * 100)}%`,
               }}
               onClick={() => setSelection({ item, id: node.id })}
+              onPointerEnter={(event) => enterHit(node.id, event.pointerType)}
+              onPointerLeave={() => leaveHit(node.id)}
             />
           );
         })}
@@ -385,15 +416,35 @@ function componentHitStyle(
     };
   }
 
+  if (isCircularComponent(component)) {
+    const diameter = `${round((44 / width) * 100)}cqw`;
+
+    return {
+      left: `${round((geometry.midX / width) * 100)}%`,
+      top: `${round((geometry.midY / height) * 100)}%`,
+      width: diameter,
+      height: diameter,
+      transform: "translate(-50%, -50%)",
+    };
+  }
+
   const span = Math.max(symbolHalfSpan(component.type) * 2 + 16, 44);
 
   return {
     left: `${round((geometry.midX / width) * 100)}%`,
     top: `${round((geometry.midY / height) * 100)}%`,
     width: `${round((span / width) * 100)}cqw`,
-    height: `${round((38 / width) * 100)}cqw`,
+    height: `${round((34 / width) * 100)}cqw`,
     transform: `translate(-50%, -50%) rotate(${round(geometry.angleRad)}rad)`,
   };
+}
+
+function isCircularComponent(component: CircuitComponent): boolean {
+  return (
+    component.type === "bulb" ||
+    component.type === "ammeter" ||
+    component.type === "voltmeter"
+  );
 }
 
 function hasNode(node: ReactNode): boolean {

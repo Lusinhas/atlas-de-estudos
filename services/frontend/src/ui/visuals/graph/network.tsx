@@ -1,4 +1,4 @@
-import { useId } from "react";
+import { useId, useState } from "react";
 import {
   flag,
   list,
@@ -148,6 +148,7 @@ export function NetworkGraph({
   onClear: () => void;
 }) {
   const uid = useId().replaceAll(":", "-");
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
   const placed = layoutNodes(data.nodes);
   const nodeById = new Map(placed.map((node) => [node.id, node]));
   const degrees = computeDegrees(data.nodes, data.edges);
@@ -155,7 +156,10 @@ export function NetworkGraph({
   const neighbors = collectNeighbors(selectedId, data.edges);
 
   return (
-    <div className="graph-stage" style={{ aspectRatio: `${WIDTH} / ${HEIGHT}` }}>
+    <div
+      className="graph-stage graph-network-stage"
+      style={{ aspectRatio: `${WIDTH} / ${HEIGHT}` }}
+    >
       <svg
         className="graph-svg graph-network-svg"
         viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
@@ -248,6 +252,7 @@ export function NetworkGraph({
         <g className="graph-network-nodes">
           {placed.map((node) => {
             const selected = selectedId === node.id;
+            const hovered = hoveredId === node.id;
             const neighbor = neighbors.has(node.id);
             const dim = selectedId !== null && !selected && !neighbor;
             const degree = degrees[node.id]?.total ?? 0;
@@ -258,6 +263,7 @@ export function NetworkGraph({
                 className="graph-node"
                 transform={`translate(${node.x}, ${node.y})`}
                 data-selected={selected ? "true" : undefined}
+                data-hovered={hovered ? "true" : undefined}
                 data-neighbor={neighbor ? "true" : undefined}
                 data-dim={dim ? "true" : undefined}
               >
@@ -353,6 +359,10 @@ export function NetworkGraph({
               width: `${((node.rx * 2 + 12) / WIDTH) * 100}%`,
               height: `${((node.ry * 2 + 12) / HEIGHT) * 100}%`,
             }}
+            onPointerEnter={() => setHoveredId(node.id)}
+            onPointerLeave={() =>
+              setHoveredId((prev) => (prev === node.id ? null : prev))
+            }
             onClick={() => onSelect(node.id)}
             onFocus={() => onSelect(node.id)}
             onKeyDown={(event) => {

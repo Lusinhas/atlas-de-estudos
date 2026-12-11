@@ -192,6 +192,12 @@ test("renders vectors diagram with resultant toggle and legend", () => {
   expect(withResultant).toContain('stroke-dasharray="6 4"');
   expect(withResultant).toContain("Fx (N)");
   expect(withResultant).toContain("Fy (N)");
+  expect(withResultant).toMatch(
+    /<text class="diagram-axis-name"[^>]*y="312"[^>]*text-anchor="middle">Fx \(N\)<\/text>/,
+  );
+  expect(withResultant).toMatch(
+    /<text class="diagram-axis-name"[^>]*y="18"[^>]*text-anchor="middle">Fy \(N\)<\/text>/,
+  );
   expect(withResultant).toContain("Clique em um vetor para ver módulo e componentes.");
 
   const hiddenResultant = renderDiagram({
@@ -276,6 +282,8 @@ test("renders intervals sign chart with inferred bounds, infinities, open/closed
   });
 
   expect(html).toContain("diagram-intervals");
+  expect(html).toContain("diagram-intervals-pill");
+  expect(html).toContain('rx="6"');
   expect(html).toContain("diagram-intervals-guide");
   expect(html).toContain('stroke-dasharray="4 3"');
   expect(html).toContain('data-dir="left"');
@@ -290,6 +298,12 @@ test("renders intervals sign chart with inferred bounds, infinities, open/closed
   expect(html).toContain("+");
   expect(html).toContain("Unidade: x");
   expect(html).toContain("Clique em um trecho ou ponto para ver os detalhes.");
+
+  const segHitHeight = /class="diagram-intervals-hit"[^>]*height:([0-9.]+)%/.exec(
+    html,
+  )?.[1];
+
+  expect(Number(segHitHeight)).toBeCloseTo((22 / 224) * 100, 2);
 
   const singleRow = renderDiagram({
     layout: "intervals",

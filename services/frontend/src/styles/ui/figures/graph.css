@@ -13,6 +13,18 @@
   margin-inline: auto;
 }
 
+.graph-network-stage {
+  max-width: 36rem;
+}
+
+.graph-pedigree-stage {
+  max-width: 38rem;
+}
+
+.graph-clado-stage {
+  max-width: 46rem;
+}
+
 .graph-svg {
   display: block;
   width: 100%;
@@ -30,10 +42,6 @@
   background: transparent;
   transform: translate(-50%, -50%);
   cursor: pointer;
-}
-
-.graph-hit:hover {
-  box-shadow: inset 0 0 0 1.5px var(--control-line);
 }
 
 .graph-hit:focus-visible {
@@ -127,12 +135,22 @@
   opacity: 0.36;
 }
 
+.graph-node[data-hovered="true"] {
+  opacity: 1;
+}
+
 .graph-node-ring,
 .graph-clado-ring,
 .graph-pedigree-ring {
   fill: var(--choice);
   stroke: var(--choice-line);
   stroke-width: 1.5;
+}
+
+.graph-pedigree-ring-hover {
+  fill: var(--overlay);
+  stroke: var(--control-line);
+  stroke-width: 1.2;
 }
 
 .graph-node-shape {
@@ -143,7 +161,14 @@
     stroke-width var(--tint-time) var(--ease-out);
 }
 
+.graph-node[data-hovered="true"] .graph-node-shape {
+  fill: var(--overlay);
+  stroke-width: 2.4;
+}
+
 .graph-node[data-selected="true"] .graph-node-shape {
+  fill: var(--choice);
+  stroke: var(--choice-line);
   stroke-width: 2.4;
 }
 
@@ -210,6 +235,10 @@
   opacity: 0.34;
 }
 
+.graph-clado-node[data-hovered="true"] {
+  opacity: 1;
+}
+
 .graph-clado-dot {
   fill: var(--surface);
   stroke: var(--control-line);
@@ -220,8 +249,12 @@
     stroke-width var(--tint-time) var(--ease-out);
 }
 
+.graph-clado-node[data-hovered="true"] .graph-clado-dot {
+  stroke-width: 2.5;
+}
+
 .graph-clado-node[data-selected="true"] .graph-clado-dot {
-  stroke-width: 2.4;
+  stroke-width: 2.6;
 }
 
 .graph-clado-taxon-bg {
@@ -233,6 +266,10 @@
 .graph-clado-taxon-label {
   fill: var(--text);
   font: var(--weight-medium) var(--size-small) / 1.25 var(--font-ui);
+}
+
+.graph-clado-node[data-hovered="true"] .graph-clado-taxon-label {
+  font-weight: var(--weight-strong);
 }
 
 .graph-clado-node[data-clade="true"] .graph-clado-taxon-label {
@@ -247,6 +284,10 @@
   stroke: var(--surface);
   stroke-width: 4px;
   stroke-linejoin: round;
+}
+
+.graph-clado-node[data-hovered="true"] .graph-clado-ancestor {
+  fill: var(--text);
 }
 
 .graph-pedigree-wrap {
@@ -279,6 +320,10 @@
     stroke-width var(--tint-time) var(--ease-out);
 }
 
+.graph-pedigree-member[data-hovered="true"] .graph-pedigree-outline {
+  stroke-width: 2.6;
+}
+
 .graph-pedigree-outline-selected {
   stroke: var(--choice-line);
   stroke-width: 2.6;
@@ -302,6 +347,7 @@
   font-variant-numeric: tabular-nums;
 }
 
+.graph-pedigree-member[data-hovered="true"] .graph-pedigree-label,
 .graph-pedigree-member[data-selected="true"] .graph-pedigree-label {
   fill: var(--text);
   font-weight: var(--weight-strong);

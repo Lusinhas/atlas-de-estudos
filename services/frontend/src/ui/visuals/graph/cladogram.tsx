@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { parseTone, record, type Tone, text, toneColor } from "~/ui/visuals/shared";
 
 export type CladoNode = {
@@ -127,6 +128,7 @@ export function CladogramGraph({
   onSelect: (id: string) => void;
   onClear: () => void;
 }) {
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
   const layout = buildCladoLayout(data.root);
   const clade = selectedId ? collectClade(data.root, selectedId) : null;
   const cladeIds = new Set(clade?.nodeIds ?? []);
@@ -203,6 +205,7 @@ export function CladogramGraph({
           {layout.nodes.map((placed) => {
             const { node, x, y, isLeaf, labelLines } = placed;
             const selected = selectedId === node.id;
+            const hovered = hoveredId === node.id;
             const inClade = cladeIds.has(node.id);
             const dim = hasSelection && !inClade;
 
@@ -212,6 +215,7 @@ export function CladogramGraph({
                 className="graph-clado-node"
                 data-leaf={isLeaf ? "true" : undefined}
                 data-selected={selected ? "true" : undefined}
+                data-hovered={hovered ? "true" : undefined}
                 data-clade={inClade ? "true" : undefined}
                 data-dim={dim ? "true" : undefined}
               >
@@ -233,14 +237,18 @@ export function CladogramGraph({
                       ? "var(--choice)"
                       : inClade
                         ? toneColor(node.tone)
-                        : undefined
+                        : hovered
+                          ? "var(--overlay)"
+                          : undefined
                   }
                   stroke={
                     selected
                       ? "var(--choice-line)"
                       : inClade
                         ? toneColor(node.tone)
-                        : undefined
+                        : hovered
+                          ? "var(--text)"
+                          : undefined
                   }
                 />
                 {isLeaf && node.label && (
@@ -318,6 +326,10 @@ export function CladogramGraph({
               width: `${(hitWidth / layout.width) * 100}%`,
               height: `${(30 / layout.height) * 100}%`,
             }}
+            onPointerEnter={() => setHoveredId(node.id)}
+            onPointerLeave={() =>
+              setHoveredId((prev) => (prev === node.id ? null : prev))
+            }
             onClick={() => onSelect(node.id)}
             onFocus={() => onSelect(node.id)}
             onKeyDown={(event) => {

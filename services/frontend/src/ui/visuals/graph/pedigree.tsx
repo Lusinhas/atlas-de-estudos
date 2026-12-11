@@ -1,4 +1,4 @@
-import { useId } from "react";
+import { useId, useState } from "react";
 import {
   flag,
   parseTone,
@@ -161,6 +161,7 @@ export function PedigreeGraph({
   onClear: () => void;
 }) {
   const uid = useId().replaceAll(":", "-");
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
   const layout = buildPedigreeLayout(data);
   const allMembers = layout.members;
   const hasUnknown = allMembers.some((member) => member.sex === "unknown");
@@ -222,6 +223,7 @@ export function PedigreeGraph({
           <g className="graph-pedigree-members">
             {allMembers.map((member, index) => {
               const selected = selectedId === member.id;
+              const hovered = hoveredId === member.id;
               const clipId = `${uid}-half-${index}`;
               const fillTone = toneColor(member.tone);
 
@@ -230,9 +232,16 @@ export function PedigreeGraph({
                   key={member.id}
                   className="graph-pedigree-member"
                   data-selected={selected ? "true" : undefined}
+                  data-hovered={hovered ? "true" : undefined}
                   data-sex={member.sex}
                 >
                   {selected && renderSelectionHalo(member)}
+                  {!selected &&
+                    hovered &&
+                    renderSelectionHalo(
+                      member,
+                      "graph-pedigree-ring graph-pedigree-ring-hover",
+                    )}
                   {renderBaseShape(member, "var(--surface)")}
                   {member.affected && renderFillShape(member, fillTone)}
                   {!member.affected &&
@@ -287,6 +296,10 @@ export function PedigreeGraph({
                 width: `${(44 / layout.width) * 100}%`,
                 height: `${(44 / layout.height) * 100}%`,
               }}
+              onPointerEnter={() => setHoveredId(member.id)}
+              onPointerLeave={() =>
+                setHoveredId((prev) => (prev === member.id ? null : prev))
+              }
               onClick={() => onSelect(member.id)}
               onFocus={() => onSelect(member.id)}
               onKeyDown={(event) => {
@@ -775,11 +788,11 @@ function symbolHalf(sex: PedigreeSex): number {
   return sex === "unknown" ? DIAMOND_HALF : HALF;
 }
 
-function renderSelectionHalo(member: PlacedMember) {
+function renderSelectionHalo(member: PlacedMember, className = "graph-pedigree-ring") {
   if (member.sex === "male") {
     return (
       <rect
-        className="graph-pedigree-ring"
+        className={className}
         x={member.x - HALF - 5}
         y={member.y - HALF - 5}
         width={(HALF + 5) * 2}
@@ -790,19 +803,12 @@ function renderSelectionHalo(member: PlacedMember) {
   }
 
   if (member.sex === "female") {
-    return (
-      <circle
-        className="graph-pedigree-ring"
-        cx={member.x}
-        cy={member.y}
-        r={HALF + 5}
-      />
-    );
+    return <circle className={className} cx={member.x} cy={member.y} r={HALF + 5} />;
   }
 
   return (
     <polygon
-      className="graph-pedigree-ring"
+      className={className}
       points={diamondPoints(member.x, member.y, DIAMOND_HALF + 5)}
     />
   );

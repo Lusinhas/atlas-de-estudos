@@ -151,6 +151,8 @@
 .diagram-cycle-wrap {
   position: relative;
   width: 100%;
+  max-width: 40rem;
+  margin-inline: auto;
   aspect-ratio: 640 / 360;
 }
 
@@ -214,10 +216,6 @@
   cursor: pointer;
 }
 
-.diagram-cycle-hit:hover {
-  box-shadow: inset 0 0 0 1.5px var(--control-line);
-}
-
 .diagram-cycle-hit:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
@@ -231,8 +229,10 @@
 
 .diagram-grid {
   width: 100%;
+  max-width: 36rem;
+  margin-inline: auto;
   border-collapse: separate;
-  border-spacing: var(--space-1);
+  border-spacing: var(--space-2);
   font-variant-numeric: tabular-nums;
 }
 
@@ -248,12 +248,21 @@
   text-align: center;
 }
 
+.diagram-grid-corner,
+.diagram-grid-row {
+  width: 1%;
+  min-width: 3.75rem;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
 .diagram-grid-corner {
   color: var(--text-faint);
 }
 
 .diagram-grid-td {
   padding: 0;
+  border: 0;
   vertical-align: stretch;
 }
 
@@ -330,6 +339,8 @@
 .diagram-vectors-stage {
   position: relative;
   width: 100%;
+  max-width: 38rem;
+  margin-inline: auto;
   aspect-ratio: 560 / 320;
   container-type: inline-size;
 }
@@ -413,6 +424,8 @@
 .diagram-scale-wrap {
   position: relative;
   width: 100%;
+  max-width: 42rem;
+  margin-inline: auto;
   aspect-ratio: 560 / 224;
 }
 
@@ -471,6 +484,11 @@
     stroke var(--tint-time) var(--ease-out);
 }
 
+.diagram-scale-stop[data-hovered="true"] .diagram-scale-pill {
+  fill: var(--overlay);
+  stroke: var(--control-line);
+}
+
 .diagram-scale-stop[data-selected="true"] .diagram-scale-pill {
   fill: var(--choice);
   stroke: var(--choice-line);
@@ -496,10 +514,6 @@
   content: "";
   position: absolute;
   inset: -6px;
-}
-
-.diagram-scale-hit:hover {
-  box-shadow: inset 0 0 0 1.5px var(--control-line);
 }
 
 .diagram-scale-hit:focus-visible {
@@ -558,20 +572,25 @@
   list-style: none;
 }
 
+.diagram-compare-row {
+  margin: 0;
+}
+
 .diagram-compare-row + .diagram-compare-row {
+  margin: 0;
   border-top: 1px solid var(--line);
 }
 
 .diagram-compare-item {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: var(--space-2);
+  display: grid;
+  grid-template-columns: minmax(7rem, auto) minmax(0, 1fr);
+  column-gap: var(--space-3);
   row-gap: 2px;
+  align-items: baseline;
   width: 100%;
   min-height: var(--control-height);
   margin: 0;
-  padding: var(--space-2) var(--space-4);
+  padding: var(--space-3) var(--space-4);
   border: 0;
   background: transparent;
   color: var(--text);
@@ -617,6 +636,8 @@
 .diagram-intervals-wrap {
   position: relative;
   width: 100%;
+  max-width: 42rem;
+  margin-inline: auto;
 }
 
 .diagram-intervals {
@@ -635,6 +656,12 @@
   stroke: var(--control-line);
   stroke-width: 1.5;
   stroke-linecap: round;
+}
+
+.diagram-intervals-pill {
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out);
 }
 
 .diagram-intervals-row-label {
@@ -666,6 +693,11 @@
   stroke-width: 2;
 }
 
+.diagram-intervals-ring-hover {
+  stroke: var(--control-line);
+  stroke-width: 1.5;
+}
+
 .diagram-intervals-tick {
   fill: var(--text-soft);
   font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
@@ -677,23 +709,19 @@
   margin: 0;
   padding: 0;
   border: 0;
-  border-radius: var(--radius-s);
+  border-radius: 999px;
   background: transparent;
   cursor: pointer;
 }
 
 .diagram-intervals-point-hit {
-  border-radius: var(--radius-m);
+  border-radius: 999px;
 }
 
 .diagram-intervals-point-hit::after {
   content: "";
   position: absolute;
   inset: -6px;
-}
-
-.diagram-intervals-hit:hover {
-  box-shadow: inset 0 0 0 1.5px var(--control-line);
 }
 
 .diagram-intervals-hit:focus-visible {
@@ -705,7 +733,8 @@
 :root[data-motion="paused"] .diagram-cell,
 :root[data-motion="paused"] .diagram-cycle-box,
 :root[data-motion="paused"] .diagram-scale-pill,
-:root[data-motion="paused"] .diagram-compare-item {
+:root[data-motion="paused"] .diagram-compare-item,
+:root[data-motion="paused"] .diagram-intervals-pill {
   transition: none;
 }
 
@@ -719,7 +748,8 @@
   .diagram-cell,
   .diagram-cycle-box,
   .diagram-scale-pill,
-  .diagram-compare-item {
+  .diagram-compare-item,
+  .diagram-intervals-pill {
     transition: none;
   }
 
@@ -777,6 +807,10 @@
 
   .diagram-compare,
   .diagram-compare[data-cols="3"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .diagram-compare-item {
     grid-template-columns: minmax(0, 1fr);
   }
 }

@@ -56,6 +56,8 @@ export type CircuitLayout = {
   width: number;
   height: number;
   cell: number;
+  cellX: number;
+  cellY: number;
   padX: number;
   padY: number;
   originCol: number;
@@ -111,9 +113,10 @@ const componentTypes = new Set<CircuitComponentType>([
   "ground",
 ]);
 
-const cellSize = 112;
-const padHorizontal = 88;
-const padVertical = 66;
+const cellX = 128;
+const cellY = 88;
+const padHorizontal = 76;
+const padVertical = 54;
 
 export function parseCircuit(item: unknown): CircuitData | null {
   const source = record(item);
@@ -165,8 +168,8 @@ export function projectPoint(
   point: CircuitPoint,
   layout: CircuitLayout,
 ): [number, number] {
-  const x = layout.padX + layout.offsetX + (point[0] - layout.originCol) * layout.cell;
-  const y = layout.padY + layout.offsetY + (point[1] - layout.originRow) * layout.cell;
+  const x = layout.padX + layout.offsetX + (point[0] - layout.originCol) * layout.cellX;
+  const y = layout.padY + layout.offsetY + (point[1] - layout.originRow) * layout.cellY;
 
   return [round(x), round(y)];
 }
@@ -446,17 +449,19 @@ function buildLayout(
 ): CircuitLayout {
   const usedCols = bounds.maxCol - originCol;
   const usedRows = bounds.maxRow - originRow;
-  const width = cols * cellSize + padHorizontal * 2;
-  const height = rows * cellSize + padVertical * 2;
-  const offsetX = usedCols === 0 ? (cols * cellSize) / 2 : 0;
-  const offsetY = usedRows === 0 ? (rows * cellSize) / 2 : 0;
-  const centerX = round(padHorizontal + offsetX + (usedCols * cellSize) / 2);
-  const centerY = round(padVertical + offsetY + (usedRows * cellSize) / 2);
+  const width = cols * cellX + padHorizontal * 2;
+  const height = rows * cellY + padVertical * 2;
+  const offsetX = usedCols === 0 ? (cols * cellX) / 2 : 0;
+  const offsetY = usedRows === 0 ? (rows * cellY) / 2 : 0;
+  const centerX = round(padHorizontal + offsetX + (usedCols * cellX) / 2);
+  const centerY = round(padVertical + offsetY + (usedRows * cellY) / 2);
 
   return {
     width,
     height,
-    cell: cellSize,
+    cell: cellX,
+    cellX,
+    cellY,
     padX: padHorizontal,
     padY: padVertical,
     originCol,

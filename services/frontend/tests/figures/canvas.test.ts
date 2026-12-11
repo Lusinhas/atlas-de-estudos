@@ -8,6 +8,7 @@ import {
   curveGeometry,
   elementBounds,
   parseCanvas,
+  rulerFrame,
   rulerTicks,
   wavePath,
 } from "~/ui/visuals/canvas";
@@ -71,6 +72,7 @@ test("parseCanvas normalizes dimensions, grid, panels, steps and all element typ
         unit: "cm",
       },
       { type: "point", at: [30, 30], hollow: true, align: "right" },
+      { type: "eye", at: [70, 20], lookAt: [70, 90], label: "Observador" },
       {
         type: "text",
         at: [40, 40],
@@ -91,9 +93,19 @@ test("parseCanvas normalizes dimensions, grid, panels, steps and all element typ
   expect(spec.steps).toHaveLength(2);
   expect(spec.steps[0].layers).toEqual([]);
   expect(spec.steps[1].layers).toEqual(["optica"]);
-  expect(spec.elements).toHaveLength(14);
+  expect(spec.elements).toHaveLength(15);
   expect(spec.elements[0].id).toBe("dup");
   expect(spec.elements[1].id).toBe("dup-2");
+
+  const eye = spec.elements[13];
+
+  expect(eye.type).toBe("eye");
+  if (eye.type === "eye") {
+    expect(eye.size).toBe(13);
+    expect(eye.align).toBe("left");
+    expect(eye.tone).toBe("ink");
+    expect(eye.lookAt).toEqual([70, 90]);
+  }
 });
 
 test("wavePath generates smooth sine wave and rounded spring coils", () => {
@@ -105,8 +117,8 @@ test("wavePath generates smooth sine wave and rounded spring coils", () => {
 
   const spring = wavePath([20, 80], [220, 80], 14, 5, "spring");
 
-  expect(spring.startsWith("M 20 80 ")).toBe(true);
-  expect(spring.endsWith("L 220 80")).toBe(true);
+  expect(spring.startsWith("M 20 80 L 36 80 ")).toBe(true);
+  expect(spring.endsWith("L 204 80 L 220 80")).toBe(true);
   expect(spring).toContain(" Q ");
 
   const diagonal = wavePath([0, 0], [100, 100], 10, 3, "spring");
@@ -153,17 +165,26 @@ test("angleGeometry computes right-angle square and acute arc with bisector labe
   expect(acute.labelAt[1]).toBeLessThan(200);
 });
 
-test("rulerTicks produces major, half and minor ticks with pt-BR number formatting", () => {
+test("rulerTicks and rulerFrame calibrate tick lengths, generous padding and unit alignment", () => {
   const ticks = rulerTicks([40, 200], [440, 200], 0, 2, 0.5, 4, 36);
   const majors = ticks.filter((tick) => tick.kind === "major");
   const halves = ticks.filter((tick) => tick.kind === "half");
   const minors = ticks.filter((tick) => tick.kind === "minor");
+  const frame = rulerFrame([40, 200], [440, 200], 36);
 
   expect(majors.map((tick) => tick.label)).toEqual(["0", "0,5", "1", "1,5", "2"]);
   expect(halves).toHaveLength(4);
   expect(minors).toHaveLength(8);
   expect(majors[0].at).toEqual([40, 200]);
   expect(majors[4].at).toEqual([440, 200]);
+  expect(majors[0].tip[1]).toBeCloseTo(213.68, 2);
+  expect(halves[0].tip[1]).toBeCloseTo(209.58, 2);
+  expect(minors[0].tip[1]).toBeCloseTo(206.16, 2);
+  expect(majors[0].labelAt).toEqual([40, 225]);
+  expect(frame.pad).toBe(24);
+  expect(frame.bodyPoints.startsWith("16,200 464,200")).toBe(true);
+  expect(frame.unitAt[0]).toBe(462);
+  expect(frame.labelAt[0]).toBe(240);
   expect(rulerTicks([0, 0], [100, 0], 5, 2, 1)).toEqual([]);
 });
 
@@ -187,11 +208,13 @@ test("elementBounds enforces minimum hit dimensions and clamps within canvas", (
       { id: "p", type: "point", at: [4, 4], r: 4 },
       { id: "r", type: "rect", x: 100, y: 60, width: 120, height: 80 },
       { id: "l", type: "line", from: [50, 120], to: [250, 120] },
+      { id: "e", type: "eye", at: [180, 50], size: 13 },
     ],
   });
   const pointBox = elementBounds(spec.elements[0], spec.width, spec.height);
   const rectBox = elementBounds(spec.elements[1], spec.width, spec.height);
   const lineBox = elementBounds(spec.elements[2], spec.width, spec.height);
+  const eyeBox = elementBounds(spec.elements[3], spec.width, spec.height);
 
   expect(pointBox.x).toBe(0);
   expect(pointBox.y).toBe(0);
@@ -199,6 +222,7 @@ test("elementBounds enforces minimum hit dimensions and clamps within canvas", (
   expect(pointBox.height).toBeGreaterThanOrEqual(24);
   expect(rectBox).toEqual({ x: 100, y: 60, width: 120, height: 80 });
   expect(lineBox.height).toBeGreaterThanOrEqual(24);
+  expect(eyeBox).toEqual({ x: 163, y: 33, width: 34, height: 34 });
 });
 
 test("renders graduated ruler with parallax steps, layers and interactive notes", () => {
@@ -449,6 +473,75 @@ test("renders physics scene with spring, sine wave, doubleArrow and panels", () 
   expect(html).toContain("Δx");
   expect(html).toContain("λ");
   expect(html).not.toContain("visual-note");
+});
+
+test("renders schematic eye observer, rounded ruler finish and editorial width cap", () => {
+  const html = renderCanvas({
+    title: "Observador e escala técnica",
+    width: 600,
+    height: 260,
+    elements: [
+      {
+        id: "regua",
+        type: "ruler",
+        from: [80, 180],
+        to: [520, 180],
+        min: 3,
+        max: 9,
+        step: 1,
+        minor: 10,
+        unit: "cm",
+        label: "Escala milimetrada",
+        tone: "warning",
+      },
+      {
+        id: "obs",
+        type: "eye",
+        at: [300, 56],
+        lookAt: [300, 180],
+        tone: "accent",
+        label: "Olhar frontal",
+        align: "right",
+        note: "Posição perpendicular à marcação.",
+      },
+      {
+        id: "parede",
+        type: "rect",
+        x: 32,
+        y: 60,
+        width: 18,
+        height: 120,
+        fill: "hatch",
+        tone: "ink",
+      },
+    ],
+  });
+
+  expect(html).toContain("--canvas-max-w:660px");
+  expect(html).toContain('markerWidth="8.5"');
+  expect(html).toContain('<rect width="7" height="7" fill="var(--sunken)"');
+  expect(html).toContain('stroke-width="0.9"');
+  expect(html).toContain('stroke-opacity="0.24"');
+  expect(html).toContain('<rect class="canvas-ruler-body"');
+  expect(html).toContain('rx="4"');
+  expect(html).toContain("canvas-ruler-band");
+  expect(html).toContain("canvas-ruler-edge");
+  expect(html).toContain("canvas-ruler-label");
+  expect(html).toContain("Escala milimetrada");
+  expect(html).toContain("canvas-eye-lid");
+  expect(html).toContain("canvas-eye-iris");
+  expect(html).toContain("canvas-eye-pupil");
+  expect(html).toContain('cy="2.08"');
+  expect(html).toContain('cy="2.6"');
+  expect(html).toContain("Olhar frontal");
+
+  const wide = renderCanvas({
+    width: 900,
+    height: 300,
+    elements: [{ type: "point", at: [100, 100] }],
+  });
+
+  expect(wide).toContain("--canvas-max-w:760px");
 });
 
 test("renders empty fallback for missing or invalid canvas inputs", () => {

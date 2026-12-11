@@ -107,6 +107,7 @@ function SpeciesView({
   selectedId: string | null;
   onSelect: (id: string) => void;
 }) {
+  const [hoveredKey, setHoveredKey] = useState<string | null>(null);
   const { spec, width, height, atoms, bonds, rings } = layout;
   const speciesKey = `species:${spec.id}`;
   const speciesSelected = selectedId === speciesKey;
@@ -161,6 +162,7 @@ function SpeciesView({
                   key={bond.spec.id}
                   bond={bond}
                   selected={selectedId === bondKey}
+                  hovered={hoveredKey === bondKey}
                 />
               );
             })}
@@ -174,6 +176,7 @@ function SpeciesView({
                   key={atom.spec.id}
                   atom={atom}
                   selected={selectedId === atomKey}
+                  hovered={hoveredKey === atomKey}
                 />
               );
             })}
@@ -199,6 +202,10 @@ function SpeciesView({
                   width: `${(hitWidth / width) * 100}%`,
                   transform: `translate(-50%, -50%) rotate(${bond.angle}rad)`,
                 }}
+                onPointerEnter={() => setHoveredKey(bondKey)}
+                onPointerLeave={() =>
+                  setHoveredKey((prev) => (prev === bondKey ? null : prev))
+                }
                 onClick={() => onSelect(bondKey)}
               />
             );
@@ -224,6 +231,10 @@ function SpeciesView({
                   width: `${(hitW / width) * 100}%`,
                   height: `${(hitH / height) * 100}%`,
                 }}
+                onPointerEnter={() => setHoveredKey(atomKey)}
+                onPointerLeave={() =>
+                  setHoveredKey((prev) => (prev === atomKey ? null : prev))
+                }
                 onClick={() => onSelect(atomKey)}
               />
             );
@@ -259,7 +270,15 @@ function SpeciesView({
   );
 }
 
-function BondGlyph({ bond, selected }: { bond: PositionedBond; selected: boolean }) {
+function BondGlyph({
+  bond,
+  selected,
+  hovered,
+}: {
+  bond: PositionedBond;
+  selected: boolean;
+  hovered: boolean;
+}) {
   const { spec, clipped, segments, wedge, labelPos } = bond;
   const color = spec.tone ? toneColor(spec.tone) : undefined;
   const isDashedBond = spec.order === "dashed";
@@ -269,10 +288,15 @@ function BondGlyph({ bond, selected }: { bond: PositionedBond; selected: boolean
       className="molecule-bond"
       data-order={String(spec.order)}
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
     >
-      {selected && (
+      {(selected || hovered) && (
         <line
-          className="molecule-bond-select"
+          className={
+            selected
+              ? "molecule-bond-select"
+              : "molecule-bond-select molecule-bond-hover"
+          }
           x1={clipped.x1}
           y1={clipped.y1}
           x2={clipped.x2}
@@ -318,7 +342,15 @@ function BondGlyph({ bond, selected }: { bond: PositionedBond; selected: boolean
   );
 }
 
-function AtomGlyph({ atom, selected }: { atom: PositionedAtom; selected: boolean }) {
+function AtomGlyph({
+  atom,
+  selected,
+  hovered,
+}: {
+  atom: PositionedAtom;
+  selected: boolean;
+  hovered: boolean;
+}) {
   const { spec, x, y, box, parts, lonePairs, chargePos, partialPos } = atom;
   const accentTone = spec.tone ?? "accent";
   const symbolColor = spec.tone
@@ -335,6 +367,7 @@ function AtomGlyph({ atom, selected }: { atom: PositionedAtom; selected: boolean
       className="molecule-atom"
       data-highlight={spec.highlight ? "true" : undefined}
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
     >
       {spec.highlight &&
         (wideHalo ? (
@@ -357,6 +390,20 @@ function AtomGlyph({ atom, selected }: { atom: PositionedAtom; selected: boolean
             fill={toneSoft(accentTone)}
             stroke={toneColor(accentTone)}
           />
+        ))}
+      {!selected &&
+        hovered &&
+        (wideHalo ? (
+          <rect
+            className="molecule-atom-hovered"
+            x={x - (haloW + 3) / 2}
+            y={y - (haloH + 3) / 2}
+            width={haloW + 3}
+            height={haloH + 3}
+            rx={10}
+          />
+        ) : (
+          <circle className="molecule-atom-hovered" cx={x} cy={y} r={15.5} />
         ))}
       {selected &&
         (wideHalo ? (

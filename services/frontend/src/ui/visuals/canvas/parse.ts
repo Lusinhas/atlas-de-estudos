@@ -149,6 +149,14 @@ export type PointElement = BaseElement & {
   align: PointAlign;
 };
 
+export type EyeElement = BaseElement & {
+  type: "eye";
+  at: [number, number];
+  lookAt?: [number, number];
+  size: number;
+  align: PointAlign;
+};
+
 export type TextElement = BaseElement & {
   type: "text";
   at: [number, number];
@@ -171,6 +179,7 @@ export type CanvasElement =
   | WaveElement
   | RulerElement
   | PointElement
+  | EyeElement
   | TextElement;
 
 export type CanvasSpec = {
@@ -371,6 +380,8 @@ function parseElement(
       return parseRuler(entry, base);
     case "point":
       return parsePoint(entry, base);
+    case "eye":
+      return parseEye(entry, base);
     case "text":
       return parseText(entry, base);
     default:
@@ -495,7 +506,7 @@ function parseSegment(
     return null;
   }
 
-  const strokeWidth = clamp(number(entry.strokeWidth) ?? 2, 0.5, 12);
+  const strokeWidth = clamp(number(entry.strokeWidth) ?? 1.65, 0.5, 12);
 
   return {
     ...base,
@@ -671,6 +682,26 @@ function parsePoint(
     r: clamp(number(entry.r) ?? 4.5, 1.5, 24),
     hollow: flag(entry.hollow) ?? false,
     align,
+  };
+}
+
+function parseEye(
+  entry: Record<string, unknown>,
+  base: BaseElement,
+): EyeElement | null {
+  const at = point2(entry.at);
+
+  if (!at) {
+    return null;
+  }
+
+  return {
+    ...base,
+    type: "eye",
+    at,
+    lookAt: point2(entry.lookAt),
+    size: clamp(number(entry.size) ?? 13, 8, 36),
+    align: parseOption(entry.align, pointAligns, "left"),
   };
 }
 

@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { useId } from "react";
+import { useId, useState } from "react";
 import { formatNumber, type Tone, toneColor, toneSoft } from "~/ui/visuals/shared";
 
 export type VectorItem = {
@@ -265,9 +265,9 @@ export function VectorsDiagram({
           {data.xLabel && (
             <text
               className="diagram-axis-name"
-              x={plot.left + plot.width}
-              y={axisY - 8}
-              textAnchor="end"
+              x={plot.left + plot.width / 2}
+              y={height - 8}
+              textAnchor="middle"
             >
               {data.xLabel}
             </text>
@@ -275,9 +275,9 @@ export function VectorsDiagram({
           {data.yLabel && (
             <text
               className="diagram-axis-name"
-              x={axisX + 8}
-              y={plot.top + 10}
-              textAnchor="start"
+              x={clamp(axisX, 36, width - 36)}
+              y={plot.top - 12}
+              textAnchor="middle"
             >
               {data.yLabel}
             </text>
@@ -488,6 +488,7 @@ export function ScaleDiagram({
   selectedId: string | null;
   onSelect: (id: string) => void;
 }) {
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
   const width = 560;
   const height = 224;
   const trackLeft = 40;
@@ -568,6 +569,7 @@ export function ScaleDiagram({
         </g>
         {placed.map(({ stop, pillX, pillY, pillWidth }) => {
           const selected = selectedId === stop.id;
+          const hovered = hoveredId === stop.id;
           const tone = stop.tone;
           const color = toneColor(tone);
 
@@ -576,6 +578,7 @@ export function ScaleDiagram({
               key={stop.id}
               className="diagram-scale-stop"
               data-selected={selected ? "true" : undefined}
+              data-hovered={hovered ? "true" : undefined}
               data-tier-y={pillY}
               style={
                 {
@@ -617,6 +620,10 @@ export function ScaleDiagram({
               width: `${(pillWidth / width) * 100}%`,
               height: `${(26 / height) * 100}%`,
             }}
+            onPointerEnter={() => setHoveredId(stop.id)}
+            onPointerLeave={() =>
+              setHoveredId((prev) => (prev === stop.id ? null : prev))
+            }
             onClick={() => onSelect(stop.id)}
             onFocus={() => onSelect(stop.id)}
           />
@@ -653,6 +660,7 @@ export function IntervalsDiagram({
   selectedId: string | null;
   onSelect: (id: string) => void;
 }) {
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
   const width = 640;
   const maxLabel = Math.max(0, ...data.rows.map((row) => row.label.length));
   const labelCol = maxLabel > 0 ? clamp(maxLabel * 7.4 + 22, 86, 176) : 20;
@@ -789,6 +797,7 @@ export function IntervalsDiagram({
                   trackRight={trackRight}
                   mapX={mapX}
                   selected={selectedId === seg.id}
+                  hovered={hoveredId === seg.id}
                 />
               ))}
               {row.points
@@ -800,6 +809,7 @@ export function IntervalsDiagram({
                     px={mapX(pt.at)}
                     rowY={rowY}
                     selected={selectedId === pt.id}
+                    hovered={hoveredId === pt.id}
                   />
                 ))}
             </g>
@@ -838,10 +848,12 @@ export function IntervalsDiagram({
           aria-label={hit.label}
           style={{
             left: `${(hit.x1 / width) * 100}%`,
-            top: `${((hit.rowY - 22) / height) * 100}%`,
+            top: `${((hit.rowY - 11) / height) * 100}%`,
             width: `${((hit.x2 - hit.x1) / width) * 100}%`,
-            height: `${(36 / height) * 100}%`,
+            height: `${(22 / height) * 100}%`,
           }}
+          onPointerEnter={() => setHoveredId(hit.id)}
+          onPointerLeave={() => setHoveredId((prev) => (prev === hit.id ? null : prev))}
           onClick={() => onSelect(hit.id)}
           onFocus={() => onSelect(hit.id)}
         />
@@ -859,6 +871,8 @@ export function IntervalsDiagram({
             width: `${(24 / width) * 100}%`,
             height: `${(24 / height) * 100}%`,
           }}
+          onPointerEnter={() => setHoveredId(hit.id)}
+          onPointerLeave={() => setHoveredId((prev) => (prev === hit.id ? null : prev))}
           onClick={() => onSelect(hit.id)}
           onFocus={() => onSelect(hit.id)}
         />
@@ -877,6 +891,7 @@ function IntervalSegmentShape({
   trackRight,
   mapX,
   selected,
+  hovered,
 }: {
   seg: IntervalSegment;
   rowPoints: IntervalPoint[];
@@ -887,6 +902,7 @@ function IntervalSegmentShape({
   trackRight: number;
   mapX: (value: number) => number;
   selected: boolean;
+  hovered: boolean;
 }) {
   const bounds = segmentPixelBounds(seg, mapX, trackLeft, trackRight);
 
@@ -897,6 +913,9 @@ function IntervalSegmentShape({
   const { x1, x2, isNegInf, isPosInf } = bounds;
   const color = toneColor(seg.tone);
   const soft = toneSoft(seg.tone);
+  const active = selected || hovered;
+  const pillHeight = active ? 14 : 12;
+  const pillY = rowY - (active ? 7 : 6);
   const lineStart = isNegInf ? x1 + 6 : x1;
   const lineEnd = isPosInf ? x2 - 6 : x2;
   const signX = ((isNegInf ? x1 + 10 : x1) + (isPosInf ? x2 - 10 : x2)) / 2;
@@ -913,17 +932,21 @@ function IntervalSegmentShape({
     <g
       className="diagram-intervals-segment"
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
       data-sign={seg.sign}
     >
       <rect
+        className="diagram-intervals-pill"
         x={x1}
-        y={rowY - 6}
+        y={pillY}
         width={x2 - x1}
-        height={12}
-        rx={3}
-        fill={selected ? "var(--choice)" : soft}
-        stroke={selected ? "var(--choice-line)" : undefined}
-        strokeWidth={selected ? 1.5 : undefined}
+        height={pillHeight}
+        rx={6}
+        fill={selected ? "var(--choice)" : hovered ? "var(--overlay)" : soft}
+        stroke={
+          selected ? "var(--choice-line)" : hovered ? "var(--control-line)" : undefined
+        }
+        strokeWidth={selected ? 1.5 : hovered ? 1.2 : undefined}
       />
       <line
         x1={lineStart}
@@ -931,7 +954,7 @@ function IntervalSegmentShape({
         x2={lineEnd}
         y2={rowY}
         stroke={color}
-        strokeWidth={selected ? 4.5 : 3.5}
+        strokeWidth={selected ? 4.5 : hovered ? 4 : 3.5}
       />
       {isNegInf && (
         <path
@@ -991,11 +1014,13 @@ function IntervalPointShape({
   px,
   rowY,
   selected,
+  hovered,
 }: {
   point: IntervalPoint;
   px: number;
   rowY: number;
   selected: boolean;
+  hovered: boolean;
 }) {
   const color = toneColor(point.tone);
 
@@ -1004,14 +1029,24 @@ function IntervalPointShape({
       className="diagram-intervals-point"
       data-open={point.open ? "true" : "false"}
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
     >
-      {selected && (
-        <circle cx={px} cy={rowY} r={9.5} className="diagram-intervals-ring" />
+      {(selected || hovered) && (
+        <circle
+          cx={px}
+          cy={rowY}
+          r={selected ? 9.5 : 8.5}
+          className={
+            selected
+              ? "diagram-intervals-ring"
+              : "diagram-intervals-ring diagram-intervals-ring-hover"
+          }
+        />
       )}
       <circle
         cx={px}
         cy={rowY}
-        r={selected ? 6.5 : 5.5}
+        r={selected ? 6.5 : hovered ? 6 : 5.5}
         fill={point.open ? "var(--surface)" : color}
         stroke={point.open ? color : "var(--surface)"}
         strokeWidth={point.open ? 2.5 : 2}
@@ -1217,10 +1252,12 @@ function fitPlot(
   width: number,
   height: number,
 ) {
-  const maxLeft = 48;
-  const maxTop = 22;
-  const maxW = width - maxLeft - 26;
-  const maxH = height - maxTop - 34;
+  const maxLeft = 52;
+  const maxTop = 30;
+  const right = 24;
+  const bottom = 44;
+  const maxW = width - maxLeft - right;
+  const maxH = height - maxTop - bottom;
   const spanX = bounds.xMax - bounds.xMin;
   const spanY = bounds.yMax - bounds.yMin;
   const pxPerX = maxW / spanX;

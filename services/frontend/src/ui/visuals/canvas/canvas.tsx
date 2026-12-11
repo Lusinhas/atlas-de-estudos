@@ -1,4 +1,4 @@
-import { type ReactNode, useId, useMemo, useState } from "react";
+import { type CSSProperties, type ReactNode, useId, useMemo, useState } from "react";
 import { Frame } from "~/ui/visuals/shared";
 import { elementBounds } from "./geometry";
 import { type CanvasElement, type CanvasStep, parseCanvas } from "./parse";
@@ -16,6 +16,10 @@ export function Canvas({ item, caption }: CanvasProps) {
     null,
   );
   const [selectedState, setSelectedState] = useState<{
+    item: unknown;
+    id: string;
+  } | null>(null);
+  const [hoveredState, setHoveredState] = useState<{
     item: unknown;
     id: string;
   } | null>(null);
@@ -46,10 +50,16 @@ export function Canvas({ item, caption }: CanvasProps) {
   );
   const selectedId =
     selectedState !== null && selectedState.item === item ? selectedState.id : null;
+  const hoveredId =
+    hoveredState !== null && hoveredState.item === item ? hoveredState.id : null;
   const selectedElement = interactiveElements.find(
     (element) => element.id === selectedId,
   );
   const svgLabel = spec.alt ?? spec.title ?? "Desenho técnico";
+  const stageStyle = {
+    aspectRatio: `${spec.width} / ${spec.height}`,
+    "--canvas-max-w": `${Math.min(Math.round(spec.width * 1.1), 760)}px`,
+  } as CSSProperties;
 
   function handleSelect(id: string) {
     setSelectedState((prev) =>
@@ -59,6 +69,7 @@ export function Canvas({ item, caption }: CanvasProps) {
 
   function handleStep(index: number) {
     setStepState({ item, index });
+    setHoveredState(null);
     setSelectedState((prev) => {
       if (prev === null || prev.item !== item) {
         return null;
@@ -100,10 +111,7 @@ export function Canvas({ item, caption }: CanvasProps) {
       note={noteContent}
       caption={resolvedCaption}
     >
-      <div
-        className="canvas-stage"
-        style={{ aspectRatio: `${spec.width} / ${spec.height}` }}
-      >
+      <div className="canvas-stage" style={stageStyle}>
         <svg
           className="canvas-svg"
           viewBox={`0 0 ${spec.width} ${spec.height}`}
@@ -122,6 +130,7 @@ export function Canvas({ item, caption }: CanvasProps) {
               element={element}
               prefix={svgPrefix}
               selected={selectedElement?.id === element.id}
+              hovered={hoveredId === element.id}
             />
           ))}
         </svg>
@@ -147,6 +156,14 @@ export function Canvas({ item, caption }: CanvasProps) {
                 height: percent(box.height, spec.height),
               }}
               onClick={() => handleSelect(element.id)}
+              onPointerEnter={() => setHoveredState({ item, id: element.id })}
+              onPointerLeave={() =>
+                setHoveredState((prev) =>
+                  prev !== null && prev.item === item && prev.id === element.id
+                    ? null
+                    : prev,
+                )
+              }
             />
           );
         })}

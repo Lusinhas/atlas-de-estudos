@@ -34,9 +34,20 @@ export type RulerTick = {
 export type RulerFrame = {
   bodyPoints: string;
   angleDeg: number;
+  rawAngleDeg: number;
+  pad: number;
   unitAt: [number, number];
   labelAt: [number, number];
   length: number;
+};
+
+export type EyeGeometry = {
+  lidPath: string;
+  irisAt: [number, number];
+  irisR: number;
+  pupilAt: [number, number];
+  pupilR: number;
+  tiltDeg: number;
 };
 
 export type PointLabelPlacement = {
@@ -45,6 +56,8 @@ export type PointLabelPlacement = {
   anchor: "start" | "middle" | "end";
   baseline: "auto" | "central" | "hanging";
 };
+
+const rulerPad = 24;
 
 export function polarPoint(
   cx: number,
@@ -258,10 +271,10 @@ export function rulerTicks(
   const subdivisions = majorCount * rawSub > 400 ? 1 : rawSub;
   const safeStep = majorCount > 100 ? span / 100 : step;
   const subStep = safeStep / subdivisions;
-  const majorLen = Math.min(height * 0.42, 15);
-  const halfLen = majorLen * 0.72;
-  const minorLen = majorLen * 0.48;
-  const numDist = Math.max(majorLen + 11, height - 8);
+  const majorLen = Math.min(height * 0.38, 14);
+  const halfLen = majorLen * 0.7;
+  const minorLen = majorLen * 0.45;
+  const numDist = Math.max(majorLen + 7, height - 11);
   const ticks: RulerTick[] = [];
 
   for (let index = 0; index <= 400; index += 1) {
@@ -312,6 +325,8 @@ export function rulerFrame(
     return {
       bodyPoints: "",
       angleDeg: 0,
+      rawAngleDeg: 0,
+      pad: rulerPad,
       unitAt: from,
       labelAt: from,
       length: 0,
@@ -322,7 +337,7 @@ export function rulerFrame(
   const uy = dy / length;
   const nx = -uy;
   const ny = ux;
-  const pad = 8;
+  const pad = rulerPad;
   const topLeft: [number, number] = [
     round(from[0] - ux * pad),
     round(from[1] - uy * pad),
@@ -341,15 +356,78 @@ export function rulerFrame(
   const rawAngle = (Math.atan2(dy, dx) * 180) / Math.PI;
   const angleDeg =
     rawAngle > 90 ? rawAngle - 180 : rawAngle < -90 ? rawAngle + 180 : rawAngle;
+  const unitOffset = pad - 2;
+  const captionDist = height + 13;
 
   return {
     bodyPoints: [topLeft, topRight, bottomRight, bottomLeft]
       .map((pt) => `${pt[0]},${pt[1]}`)
       .join(" "),
     angleDeg: round(angleDeg),
-    unitAt: [round(to[0] + nx * (height + 14)), round(to[1] + ny * (height + 14))],
-    labelAt: [round(midX + nx * (height + 14)), round(midY + ny * (height + 14))],
+    rawAngleDeg: round(rawAngle),
+    pad,
+    unitAt: [
+      round(to[0] + ux * unitOffset + nx * captionDist),
+      round(to[1] + uy * unitOffset + ny * captionDist),
+    ],
+    labelAt: [round(midX + nx * captionDist), round(midY + ny * captionDist)],
     length,
+  };
+}
+
+export function eyeGeometry(
+  at: [number, number],
+  size: number,
+  lookAt?: [number, number],
+): EyeGeometry {
+  const r = round(size);
+  const h = round(size * 1.15);
+  const lidPath = `M ${-r} 0 Q 0 ${-h} ${r} 0 Q 0 ${h} ${-r} 0 Z`;
+  const irisR = round(size * 0.35);
+  const pupilR = round(size * 0.16);
+
+  if (!lookAt) {
+    return {
+      lidPath,
+      irisAt: [0, 0],
+      irisR,
+      pupilAt: [0, 0],
+      pupilR,
+      tiltDeg: 0,
+    };
+  }
+
+  const dx = lookAt[0] - at[0];
+  const dy = lookAt[1] - at[1];
+  const dist = Math.hypot(dx, dy);
+
+  if (dist < 1e-3) {
+    return {
+      lidPath,
+      irisAt: [0, 0],
+      irisR,
+      pupilAt: [0, 0],
+      pupilR,
+      tiltDeg: 0,
+    };
+  }
+
+  const ux = dx / dist;
+  const uy = dy / dist;
+  const tiltDeg = round(clamp(ux * uy * 22, -14, 14));
+  const tiltRad = (-tiltDeg * Math.PI) / 180;
+  const cos = Math.cos(tiltRad);
+  const sin = Math.sin(tiltRad);
+  const lx = ux * cos - uy * sin;
+  const ly = ux * sin + uy * cos;
+
+  return {
+    lidPath,
+    irisAt: [round(lx * size * 0.24), round(ly * size * 0.16)],
+    irisR,
+    pupilAt: [round(lx * size * 0.3), round(ly * size * 0.2)],
+    pupilR,
+    tiltDeg,
   };
 }
 
@@ -551,17 +629,27 @@ function rawBounds(el: CanvasElement): ElementBounds {
       const dx = el.to[0] - el.from[0];
       const dy = el.to[1] - el.from[1];
       const len = Math.hypot(dx, dy) || 1;
-      const nx = -dy / len;
-      const ny = dx / len;
+      const ux = dx / len;
+      const uy = dy / len;
+      const nx = -uy;
+      const ny = ux;
+      const topLeft: [number, number] = [
+        el.from[0] - ux * rulerPad,
+        el.from[1] - uy * rulerPad,
+      ];
+      const topRight: [number, number] = [
+        el.to[0] + ux * rulerPad,
+        el.to[1] + uy * rulerPad,
+      ];
 
       return pointsBounds(
         [
-          el.from,
-          el.to,
-          [el.to[0] + nx * el.height, el.to[1] + ny * el.height],
-          [el.from[0] + nx * el.height, el.from[1] + ny * el.height],
+          topLeft,
+          topRight,
+          [topRight[0] + nx * el.height, topRight[1] + ny * el.height],
+          [topLeft[0] + nx * el.height, topLeft[1] + ny * el.height],
         ],
-        8,
+        4,
       );
     }
     case "point": {
@@ -572,6 +660,16 @@ function rawBounds(el: CanvasElement): ElementBounds {
         y: el.at[1] - size / 2,
         width: size,
         height: size,
+      };
+    }
+    case "eye": {
+      const span = Math.max(28, el.size * 2 + 8);
+
+      return {
+        x: el.at[0] - span / 2,
+        y: el.at[1] - span / 2,
+        width: span,
+        height: span,
       };
     }
     case "text": {
@@ -657,7 +755,11 @@ function springPath(
   const lead = Math.min(length * 0.12, 16);
   const body = length - lead * 2;
   const halfSteps = coils * 2;
-  const vertices: [number, number][] = [map(0, 0), map(lead, 0)];
+  const start = map(0, 0);
+  const leadStart = map(lead, 0);
+  const leadEnd = map(length - lead, 0);
+  const end = map(length, 0);
+  const vertices: [number, number][] = [leadStart];
 
   for (let step = 0; step < halfSteps; step += 1) {
     const s = lead + ((step + 0.5) / halfSteps) * body;
@@ -666,26 +768,29 @@ function springPath(
     vertices.push(map(s, side));
   }
 
-  vertices.push(map(length - lead, 0), map(length, 0));
+  vertices.push(leadEnd);
 
-  const commands: string[] = [`M ${vertices[0][0]} ${vertices[0][1]}`];
-  const bend = 0.26;
+  const commands: string[] = [
+    `M ${start[0]} ${start[1]}`,
+    `L ${leadStart[0]} ${leadStart[1]}`,
+  ];
+  const bend = 0.2;
 
   for (let index = 1; index < vertices.length - 1; index += 1) {
     const prev = vertices[index - 1];
     const curr = vertices[index];
     const next = vertices[index + 1];
-    const before = lerpPoint(curr, prev, bend);
-    const after = lerpPoint(curr, next, bend);
+    const prevBend = index === 1 ? bend * 2 : bend;
+    const nextBend = index === vertices.length - 2 ? bend * 2 : bend;
+    const before = lerpPoint(curr, prev, prevBend);
+    const after = lerpPoint(curr, next, nextBend);
 
     commands.push(
       `L ${before[0]} ${before[1]} Q ${curr[0]} ${curr[1]} ${after[0]} ${after[1]}`,
     );
   }
 
-  const last = vertices[vertices.length - 1];
-
-  commands.push(`L ${last[0]} ${last[1]}`);
+  commands.push(`L ${leadEnd[0]} ${leadEnd[1]}`, `L ${end[0]} ${end[1]}`);
 
   return commands.join(" ");
 }

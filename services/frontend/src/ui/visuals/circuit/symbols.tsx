@@ -62,12 +62,16 @@ export function CircuitSymbol({
   component,
   geometry,
   selected,
+  hovered = false,
   closed,
+  conducting = true,
 }: {
   component: CircuitComponent;
   geometry: SegmentGeometry;
   selected: boolean;
+  hovered?: boolean;
   closed: boolean;
+  conducting?: boolean;
 }) {
   const color = toneColor(component.tone);
 
@@ -75,13 +79,13 @@ export function CircuitSymbol({
     return (
       <g className="circuit-wire" data-component={component.id} data-type="wire">
         <line
+          className="circuit-conductor"
           x1={geometry.x1}
           y1={geometry.y1}
           x2={geometry.x2}
           y2={geometry.y2}
-          stroke={color}
-          strokeWidth={2}
           strokeLinecap="round"
+          strokeLinejoin="round"
         />
         <ComponentLabel component={component} geometry={geometry} color={color} />
       </g>
@@ -95,6 +99,7 @@ export function CircuitSymbol({
         geometry={geometry}
         color={color}
         selected={selected}
+        hovered={hovered}
       />
     );
   }
@@ -119,42 +124,64 @@ export function CircuitSymbol({
       data-component={component.id}
       data-type={component.type}
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
       data-closed={component.type === "switch" ? String(closed) : undefined}
+      data-conducting={component.type === "bulb" ? String(conducting) : undefined}
     >
       <g
         transform={`translate(${geometry.midX} ${geometry.midY}) rotate(${geometry.angleDeg})`}
-        stroke={color}
-        strokeWidth={2}
-        strokeLinecap="round"
-        strokeLinejoin="round"
         fill="none"
       >
         {selected &&
           (circular ? (
-            <circle className="circuit-selection" cx={0} cy={0} r={23} />
+            <circle className="circuit-selection" cx={0} cy={0} r={21} />
           ) : (
             <rect
               className="circuit-selection"
               x={-boxHalf}
-              y={-17}
+              y={-13}
               width={boxHalf * 2}
-              height={34}
+              height={26}
               rx={6}
             />
           ))}
         {hasLeads && (
           <>
-            <line x1={-halfLen} y1={0} x2={-effectiveSpan} y2={0} />
-            <line x1={effectiveSpan} y1={0} x2={halfLen} y2={0} />
+            <line
+              className="circuit-conductor"
+              x1={-halfLen}
+              y1={0}
+              x2={-effectiveSpan}
+              y2={0}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <line
+              className="circuit-conductor"
+              x1={effectiveSpan}
+              y1={0}
+              x2={halfLen}
+              y2={0}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </>
         )}
-        <g transform={scale < 1 ? `scale(${round(scale)})` : undefined}>
+        <g
+          className="circuit-glyph"
+          transform={scale < 1 ? `scale(${round(scale)})` : undefined}
+          stroke={color}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          fill="none"
+        >
           <ComponentGlyph
             type={component.type}
             color={color}
             soft={toneSoft(component.tone)}
             angleDeg={geometry.angleDeg}
             closed={closed}
+            conducting={conducting}
           />
         </g>
       </g>
@@ -171,11 +198,13 @@ export function NodeMarker({
   position,
   offset,
   selected,
+  hovered = false,
 }: {
   node: CircuitNode;
   position: [number, number];
   offset: [number, number];
   selected: boolean;
+  hovered?: boolean;
 }) {
   const [x, y] = position;
   const [ox, oy] = offset;
@@ -186,13 +215,14 @@ export function NodeMarker({
       className="circuit-node"
       data-node={node.id}
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
     >
       {selected && <circle className="circuit-selection" cx={x} cy={y} r={10} />}
       <circle
         className="circuit-node-dot"
         cx={x}
         cy={y}
-        r={selected ? 5.5 : 4.5}
+        r={selected ? 5.5 : hovered ? 5.2 : 4.5}
         fill={color}
       />
       {node.label && (
@@ -227,7 +257,7 @@ export function CurrentArrow({
   const color = toneColor(current.tone);
   const sideX = onComponentBranch ? -geometry.nx : geometry.nx;
   const sideY = onComponentBranch ? -geometry.ny : geometry.ny;
-  const offset = onComponentBranch ? 20 : 12;
+  const offset = onComponentBranch ? 28 : 12;
   const trim = Math.min(20, geometry.length * 0.22);
   const ax1 = round(geometry.x1 + geometry.ux * trim + sideX * offset);
   const ay1 = round(geometry.y1 + geometry.uy * trim + sideY * offset);
@@ -271,11 +301,13 @@ function GroundSymbol({
   geometry,
   color,
   selected,
+  hovered,
 }: {
   component: CircuitComponent;
   geometry: SegmentGeometry;
   color: string;
   selected: boolean;
+  hovered: boolean;
 }) {
   const hasStem = geometry.length > 0.5;
   const hasText = Boolean(component.label || component.value);
@@ -288,27 +320,36 @@ function GroundSymbol({
       data-component={component.id}
       data-type="ground"
       data-selected={selected ? "true" : undefined}
+      data-hovered={hovered ? "true" : undefined}
     >
       {selected && (
         <rect
           className="circuit-selection"
-          x={geometry.x2 - 20}
-          y={geometry.y2 - 7}
-          width={40}
-          height={27}
+          x={geometry.x2 - 19}
+          y={geometry.y2 - 5}
+          width={38}
+          height={23}
           rx={6}
         />
       )}
+      {hasStem && (
+        <line
+          className="circuit-conductor"
+          x1={geometry.x1}
+          y1={geometry.y1}
+          x2={geometry.x2}
+          y2={geometry.y2}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      )}
       <g
+        className="circuit-glyph"
         stroke={color}
-        strokeWidth={2}
         strokeLinecap="round"
         strokeLinejoin="round"
         fill="none"
       >
-        {hasStem && (
-          <line x1={geometry.x1} y1={geometry.y1} x2={geometry.x2} y2={geometry.y2} />
-        )}
         <line
           x1={geometry.x2 - 14}
           y1={geometry.y2}
@@ -365,12 +406,14 @@ function ComponentGlyph({
   soft,
   angleDeg,
   closed,
+  conducting,
 }: {
   type: CircuitComponentType;
   color: string;
   soft: string;
   angleDeg: number;
   closed: boolean;
+  conducting: boolean;
 }) {
   switch (type) {
     case "resistor":
@@ -380,8 +423,8 @@ function ComponentGlyph({
     case "battery":
       return (
         <>
-          <line x1={-5} y1={-7} x2={-5} y2={7} strokeWidth={3.2} />
-          <line x1={5} y1={-15} x2={5} y2={15} strokeWidth={2} />
+          <line className="circuit-battery-thick" x1={-5} y1={-7} x2={-5} y2={7} />
+          <line x1={5} y1={-15} x2={5} y2={15} />
         </>
       );
     case "capacitor":
@@ -398,9 +441,17 @@ function ComponentGlyph({
     case "bulb":
       return (
         <>
-          <circle className="circuit-body" cx={0} cy={0} r={16} />
-          <line x1={-11.3} y1={-11.3} x2={11.3} y2={11.3} />
-          <line x1={-11.3} y1={11.3} x2={11.3} y2={-11.3} />
+          <circle
+            className={conducting ? "circuit-body circuit-bulb-lit" : "circuit-body"}
+            cx={0}
+            cy={0}
+            r={16}
+            fill={conducting ? toneSoft("warning") : undefined}
+          />
+          <g className="circuit-bulb-filament">
+            <line x1={-11.3} y1={-11.3} x2={11.3} y2={11.3} />
+            <line x1={-11.3} y1={11.3} x2={11.3} y2={-11.3} />
+          </g>
         </>
       );
     case "switch":
