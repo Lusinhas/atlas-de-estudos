@@ -13,6 +13,10 @@ const kinds: Record<string, string> = {
   scene: "Modelo 3D",
   mindmap: "Mapa mental",
   diagram: "Diagrama",
+  canvas: "Desenho técnico",
+  circuit: "Circuito",
+  molecule: "Estrutura química",
+  graph: "Grafo",
 };
 
 export function describe(block: Block) {

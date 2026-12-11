@@ -21,8 +21,24 @@ import {
   type FlowEdge,
   type FlowStep,
 } from "./flow";
-import { type GridCell, type GridData, GridDiagram } from "./grid";
 import {
+  type CompareColumn,
+  type CompareData,
+  CompareDiagram,
+  type CompareItem,
+  type GridCell,
+  type GridData,
+  GridDiagram,
+} from "./grid";
+import {
+  formatIntervalRange,
+  formatIntervalSign,
+  type IntervalPoint,
+  type IntervalRow,
+  type IntervalSegment,
+  type IntervalSign,
+  type IntervalsData,
+  IntervalsDiagram,
   resultantVector,
   type ScaleData,
   ScaleDiagram,
@@ -41,8 +57,10 @@ type ParsedDiagram =
   | { layout: "flow"; data: FlowData }
   | { layout: "cycle"; data: CycleData }
   | { layout: "grid"; data: GridData }
+  | { layout: "compare"; data: CompareData }
   | { layout: "vectors"; data: VectorsData }
-  | { layout: "scale"; data: ScaleData };
+  | { layout: "scale"; data: ScaleData }
+  | { layout: "intervals"; data: IntervalsData };
 
 const defaultTones: Tone[] = ["accent", "area", "success", "warning", "danger"];
 
@@ -108,6 +126,9 @@ export function Diagram({ item, caption }: DiagramProps) {
       {parsed.layout === "grid" && (
         <GridDiagram data={parsed.data} selectedId={selectedId} onSelect={select} />
       )}
+      {parsed.layout === "compare" && (
+        <CompareDiagram data={parsed.data} selectedId={selectedId} onSelect={select} />
+      )}
       {parsed.layout === "vectors" && (
         <VectorsDiagram
           data={parsed.data}
@@ -118,6 +139,13 @@ export function Diagram({ item, caption }: DiagramProps) {
       )}
       {parsed.layout === "scale" && (
         <ScaleDiagram data={parsed.data} selectedId={selectedId} onSelect={select} />
+      )}
+      {parsed.layout === "intervals" && (
+        <IntervalsDiagram
+          data={parsed.data}
+          selectedId={selectedId}
+          onSelect={select}
+        />
       )}
     </Frame>
   );
@@ -144,6 +172,12 @@ function parseDiagram(source: Record<string, unknown>): ParsedDiagram | null {
     return data ? { layout, data } : null;
   }
 
+  if (layout === "compare") {
+    const data = parseCompare(source);
+
+    return data ? { layout, data } : null;
+  }
+
   if (layout === "vectors") {
     const data = parseVectors(source);
 
@@ -152,6 +186,12 @@ function parseDiagram(source: Record<string, unknown>): ParsedDiagram | null {
 
   if (layout === "scale") {
     const data = parseScale(source);
+
+    return data ? { layout, data } : null;
+  }
+
+  if (layout === "intervals") {
+    const data = parseIntervals(source);
 
     return data ? { layout, data } : null;
   }
@@ -376,6 +416,252 @@ function parseScale(source: Record<string, unknown>): ScaleData | null {
   };
 }
 
+function parseCompare(source: Record<string, unknown>): CompareData | null {
+  const columns: CompareColumn[] = [];
+
+  for (const entry of records(source.columns)) {
+    const title = text(entry.title);
+
+    if (!title) {
+      continue;
+    }
+
+    const colIndex = columns.length;
+    const items: CompareItem[] = [];
+
+    for (const rawItem of records(entry.items)) {
+      const label = text(rawItem.label);
+      const numericVal = number(rawItem.value);
+      const value =
+        text(rawItem.value) ??
+        (numericVal !== undefined ? formatNumber(numericVal) : undefined);
+
+      if (!label || !value) {
+        continue;
+      }
+
+      items.push({
+        id: `cmp-${colIndex}-${items.length}`,
+        label,
+        value,
+        note: text(rawItem.note),
+      });
+    }
+
+    if (items.length === 0) {
+      continue;
+    }
+
+    const rawTone = entry.tone ?? entry.color;
+
+    columns.push({
+      id: `col-${colIndex}`,
+      title,
+      subtitle: text(entry.subtitle),
+      tone: rawTone !== undefined ? parseTone(rawTone) : undefined,
+      items,
+    });
+  }
+
+  return columns.length > 0 ? { columns } : null;
+}
+
+function parseIntervals(source: Record<string, unknown>): IntervalsData | null {
+  const rows: IntervalRow[] = [];
+  const finiteValues: number[] = [];
+
+  for (const entry of records(source.rows)) {
+    const rowIndex = rows.length;
+    const label = text(entry.label) ?? "";
+    const segments = parseIntervalSegments(entry.segments, rowIndex, finiteValues);
+    const points = parseIntervalPoints(entry.points, rowIndex, finiteValues);
+
+    if (!label && segments.length === 0 && points.length === 0) {
+      continue;
+    }
+
+    rows.push({
+      id: `irow-${rowIndex}`,
+      label,
+      segments,
+      points,
+    });
+  }
+
+  const hasGeometry = rows.some(
+    (row) => row.segments.length > 0 || row.points.length > 0,
+  );
+
+  if (rows.length === 0 || !hasGeometry) {
+    return null;
+  }
+
+  const bounds = resolveIntervalBounds(source.min, source.max, finiteValues);
+
+  if (!bounds) {
+    return null;
+  }
+
+  return {
+    min: bounds[0],
+    max: bounds[1],
+    unit: text(source.unit),
+    rows,
+  };
+}
+
+function parseIntervalSegments(
+  raw: unknown,
+  rowIndex: number,
+  finiteValues: number[],
+): IntervalSegment[] {
+  const segments: IntervalSegment[] = [];
+
+  for (const entry of records(raw)) {
+    const from = parseIntervalBound(entry.from, "from");
+    const to = parseIntervalBound(entry.to, "to");
+
+    if (from === undefined || to === undefined) {
+      continue;
+    }
+
+    if (typeof from === "number" && typeof to === "number" && from >= to) {
+      continue;
+    }
+
+    if (typeof from === "number") {
+      finiteValues.push(from);
+    }
+
+    if (typeof to === "number") {
+      finiteValues.push(to);
+    }
+
+    const sign = parseIntervalSign(entry.sign);
+    const fallbackTone: Tone =
+      sign === "+"
+        ? "success"
+        : sign === "-"
+          ? "danger"
+          : sign === "0"
+            ? "ink"
+            : "accent";
+
+    segments.push({
+      id: `iseg-${rowIndex}-${segments.length}`,
+      from,
+      to,
+      fromOpen: flag(entry.fromOpen) ?? false,
+      toOpen: flag(entry.toOpen) ?? false,
+      sign,
+      tone: parseTone(entry.tone ?? entry.color, fallbackTone),
+      note: text(entry.note),
+    });
+  }
+
+  return segments;
+}
+
+function parseIntervalPoints(
+  raw: unknown,
+  rowIndex: number,
+  finiteValues: number[],
+): IntervalPoint[] {
+  const points: IntervalPoint[] = [];
+
+  for (const entry of records(raw)) {
+    const at = number(entry.at);
+
+    if (at === undefined) {
+      continue;
+    }
+
+    finiteValues.push(at);
+    points.push({
+      id: `ipt-${rowIndex}-${points.length}`,
+      at,
+      open: flag(entry.open) ?? false,
+      label: text(entry.label),
+      tone: parseTone(entry.tone ?? entry.color, "accent"),
+      note: text(entry.note),
+    });
+  }
+
+  return points;
+}
+
+function parseIntervalBound(value: unknown, side: "from"): number | "-inf" | undefined;
+function parseIntervalBound(value: unknown, side: "to"): number | "+inf" | undefined;
+function parseIntervalBound(
+  value: unknown,
+  side: "from" | "to",
+): number | "-inf" | "+inf" | undefined {
+  const num = number(value);
+
+  if (num !== undefined) {
+    return num;
+  }
+
+  const raw = text(value);
+
+  if (side === "from" && (raw === "-inf" || raw === "-∞" || raw === "−∞")) {
+    return "-inf";
+  }
+
+  if (
+    side === "to" &&
+    (raw === "+inf" || raw === "inf" || raw === "+∞" || raw === "∞")
+  ) {
+    return "+inf";
+  }
+
+  return undefined;
+}
+
+function parseIntervalSign(value: unknown): IntervalSign | undefined {
+  const raw = text(value);
+
+  if (raw === "+" || raw === "0") {
+    return raw;
+  }
+
+  if (raw === "-" || raw === "−") {
+    return "-";
+  }
+
+  return undefined;
+}
+
+function resolveIntervalBounds(
+  rawMin: unknown,
+  rawMax: unknown,
+  finiteValues: number[],
+): [number, number] | null {
+  const explicitMin = number(rawMin);
+  const explicitMax = number(rawMax);
+
+  if (explicitMin !== undefined && explicitMax !== undefined) {
+    return explicitMax > explicitMin ? [explicitMin, explicitMax] : null;
+  }
+
+  if (finiteValues.length === 0) {
+    const min = explicitMin ?? -5;
+    const max = explicitMax ?? 5;
+
+    return max > min ? [min, max] : null;
+  }
+
+  const lo = Math.min(...finiteValues);
+  const hi = Math.max(...finiteValues);
+  const span = hi - lo;
+  const pad =
+    span > 0 ? Math.max(1, span * 0.35) : Math.max(2, Math.abs(lo) * 0.5 || 2);
+  const min = explicitMin ?? lo - pad;
+  const max = explicitMax ?? hi + pad;
+
+  return max > min ? [min, max] : null;
+}
+
 function resolveNote(
   parsed: ParsedDiagram,
   selectedId: string | null,
@@ -435,6 +721,38 @@ function resolveNote(
     return hasNotes ? "Clique em uma célula para ver os detalhes." : undefined;
   }
 
+  if (parsed.layout === "compare") {
+    if (selectedId) {
+      for (const column of parsed.data.columns) {
+        const active = column.items.find((entry) => entry.id === selectedId);
+
+        if (active) {
+          return active.note ? (
+            <>
+              <strong>
+                {column.title} · {active.label}
+              </strong>
+              : {active.value} — {active.note}
+            </>
+          ) : (
+            <>
+              <strong>
+                {column.title} · {active.label}
+              </strong>
+              : {active.value}
+            </>
+          );
+        }
+      }
+    }
+
+    const hasNotes = parsed.data.columns.some((column) =>
+      column.items.some((entry) => Boolean(entry.note)),
+    );
+
+    return hasNotes ? "Clique em um item para ver os detalhes." : undefined;
+  }
+
   if (parsed.layout === "vectors") {
     if (
       selectedId === "resultant" &&
@@ -468,6 +786,50 @@ function resolveNote(
     }
 
     return "Clique em um vetor para ver módulo e componentes.";
+  }
+
+  if (parsed.layout === "intervals") {
+    if (selectedId) {
+      for (const row of parsed.data.rows) {
+        const seg = row.segments.find((entry) => entry.id === selectedId);
+
+        if (seg) {
+          const rangeText = formatIntervalRange(seg, parsed.data.unit);
+          const heading = row.label ? `${row.label} · ${rangeText}` : rangeText;
+          const signText = seg.sign
+            ? `sinal ${formatIntervalSign(seg.sign)}`
+            : undefined;
+          const detail = [signText, seg.note].filter(Boolean).join(" — ");
+
+          return detail ? (
+            <>
+              <strong>{heading}</strong>: {detail}
+            </>
+          ) : (
+            <strong>{heading}</strong>
+          );
+        }
+
+        const pt = row.points.find((entry) => entry.id === selectedId);
+
+        if (pt) {
+          const unit = parsed.data.unit ? ` ${parsed.data.unit}` : "";
+          const valueText = `${formatNumber(pt.at)}${unit}`;
+          const name = pt.label ? `${pt.label} (${valueText})` : valueText;
+          const heading = row.label ? `${row.label} · ${name}` : name;
+          const state = pt.open ? "ponto aberto" : "ponto fechado";
+
+          return (
+            <>
+              <strong>{heading}</strong>: {state}
+              {pt.note ? ` — ${pt.note}` : ""}
+            </>
+          );
+        }
+      }
+    }
+
+    return "Clique em um trecho ou ponto para ver os detalhes.";
   }
 
   const stop = parsed.data.stops.find((entry) => entry.id === selectedId);

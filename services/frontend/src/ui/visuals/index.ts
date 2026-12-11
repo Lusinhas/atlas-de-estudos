@@ -1,6 +1,10 @@
 export { isVisual, Visual } from "./block";
+export { Canvas, type CanvasProps } from "./canvas";
 export { Chart } from "./chart";
+export { Circuit, type CircuitProps } from "./circuit";
 export { Diagram, type DiagramProps } from "./diagram";
+export { Graph, type GraphLayout, type GraphProps } from "./graph";
 export { Mindmap, type MindmapProps } from "./mindmap";
+export { Molecule, type MoleculeProps } from "./molecule";
 export * from "./shared";
 export { Space, type SpaceProps } from "./space";

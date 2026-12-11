@@ -314,7 +314,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/texts/index.ts) — Expõe o editor dos textos de apoio da proposta e a conversão entre blocos e textos.
 - [editor.tsx](../../services/frontend/src/features/editor/texts/editor.tsx) — Mostra **Textos de apoio** como lista de textos com **Adicionar texto**, grava os blocos num campo oculto só depois de uma mudança e mantém o valor original quando nada muda.
 - [item.tsx](../../services/frontend/src/features/editor/texts/item.tsx) — Apresenta cada texto com o título, o conteúdo em parágrafos, os blocos de imagem e fonte preservados com **Remover**, **Adicionar parágrafos** e **Remover texto**.
-- [labels.ts](../../services/frontend/src/features/editor/texts/labels.ts) — Descreve em português os blocos que não são parágrafos, como “Imagem: Escala”, “Fonte: Jornal”, “Gráfico”, “Modelo 3D”, “Mapa mental” e “Diagrama”, usando `title` e `caption` quando presentes.
+- [labels.ts](../../services/frontend/src/features/editor/texts/labels.ts) — Descreve em português os blocos que não são parágrafos, como “Imagem: Escala”, “Fonte: Jornal”, “Gráfico”, “Modelo 3D”, “Mapa mental”, “Diagrama”, “Desenho técnico”, “Circuito”, “Estrutura química” e “Grafo”, usando `title` e `caption` quando presentes.
 - [model.ts](../../services/frontend/src/features/editor/texts/model.ts) — Separa os blocos em textos a cada título, junta os parágrafos seguidos num campo e devolve os mesmos blocos, com os parágrafos originais quando o texto não mudou.
 
 **[features/editor/utilities/](../../services/frontend/src/features/editor/utilities/)**
@@ -1590,7 +1590,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [inline.ts](../../services/frontend/src/ui/content/inline.ts) — Converte marcações editoriais de negrito, itálico, sublinhado e índices em elementos de texto.
 - [objects.tsx](../../services/frontend/src/ui/content/objects.tsx) — Renderiza tabelas e mídias dos blocos de conteúdo, com legenda e endereço apropriados.
 - [prose.tsx](../../services/frontend/src/ui/content/prose.tsx) — Omite os delimitadores de anotação interlinear e escolhe texto simples, Markdown ou fórmulas conforme a notação recebida.
-- [rich.tsx](../../services/frontend/src/ui/content/rich.tsx) — Transforma blocos de conteúdo em títulos, listas, destaques, tabelas, imagens e blocos visuais interativos (`chart`, `model`, `scene`, `mindmap` e `diagram`) via `Visual`.
+- [rich.tsx](../../services/frontend/src/ui/content/rich.tsx) — Transforma blocos de conteúdo em títulos, listas, destaques, tabelas, imagens e blocos visuais interativos (`chart`, `model`, `scene`, `mindmap`, `diagram`, `canvas`, `circuit`, `molecule` e `graph`) via `Visual`.
 
 **[ui/elements/](../../services/frontend/src/ui/elements/)**
 
@@ -1898,28 +1898,51 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[ui/visuals/](../../services/frontend/src/ui/visuals/)**
 
-- [index.ts](../../services/frontend/src/ui/visuals/index.ts) — Reexporta `isVisual`, `Visual`, os componentes `Chart`, `Space`, `Mindmap` e `Diagram` e os utilitários de `shared/`.
+- [index.ts](../../services/frontend/src/ui/visuals/index.ts) — Reexporta `isVisual`, `Visual`, os componentes `Canvas`, `Chart`, `Circuit`, `Diagram`, `Graph`, `Mindmap`, `Molecule` e `Space` e os utilitários de `shared/`.
 
 **[ui/visuals/block/](../../services/frontend/src/ui/visuals/block/)**
 
 - [index.ts](../../services/frontend/src/ui/visuals/block/index.ts) — Expõe `isVisual` e `Visual`.
-- [visual.tsx](../../services/frontend/src/ui/visuals/block/visual.tsx) — Reconhece os cinco tipos visuais (`chart`, `model`, `scene`, `mindmap` e `diagram`) e despacha cada bloco para o componente correspondente.
+- [visual.tsx](../../services/frontend/src/ui/visuals/block/visual.tsx) — Reconhece os nove tipos visuais (`chart`, `model`, `scene`, `mindmap`, `diagram`, `canvas`, `circuit`, `molecule` e `graph`) e despacha cada bloco para o componente correspondente.
+
+**[ui/visuals/canvas/](../../services/frontend/src/ui/visuals/canvas/)**
+
+- [canvas.tsx](../../services/frontend/src/ui/visuals/canvas/canvas.tsx) — Renderiza desenhos técnicos em SVG com grade, painéis, camadas controladas por etapas, seleção de elementos com nota explicativa e estado vazio.
+- [geometry.ts](../../services/frontend/src/ui/visuals/canvas/geometry.ts) — Calcula geometria vetorial para arcos, ângulos, curvas Bézier, ondas senoidais, molas, réguas graduadas, posições de rótulos e caixas clicáveis.
+- [index.ts](../../services/frontend/src/ui/visuals/canvas/index.ts) — Expõe `Canvas`, `parseCanvas`, os utilitários geométricos e os tipos do desenho técnico.
+- [parse.ts](../../services/frontend/src/ui/visuals/canvas/parse.ts) — Interpreta e normaliza dimensões, grade, painéis, etapas e todas as primitivas do desenho técnico (`rect`, `circle`, `ellipse`, `polygon`, `line`, `arrow`, `doubleArrow`, `arc`, `angle`, `curve`, `wave`, `ruler`, `point` e `text`).
+- [shapes.tsx](../../services/frontend/src/ui/visuals/canvas/shapes.tsx) — Desenha definições SVG de setas e hachuras, grade, painéis e cada primitiva geométrica do desenho técnico.
 
 **[ui/visuals/chart/](../../services/frontend/src/ui/visuals/chart/)**
 
-- [chart.tsx](../../services/frontend/src/ui/visuals/chart/chart.tsx) — Renderiza gráficos interativos de função, linha e barra em SVG com eixos, guias, marcadores, legenda selecionável e leitura ao passar o ponteiro.
+- [chart.tsx](../../services/frontend/src/ui/visuals/chart/chart.tsx) — Renderiza gráficos interativos de função, linha, dispersão (`scatter`) e barra em SVG com regiões sombreadas (`shaded`), eixos, guias, marcadores cheios ou abertos (`hollow`), legenda selecionável e leitura ao passar o ponteiro.
 - [controls.tsx](../../services/frontend/src/ui/visuals/chart/controls.tsx) — Fornece controles deslizantes de parâmetros, botão de restaurar e etiquetas selecionáveis da legenda do gráfico.
 - [formula.ts](../../services/frontend/src/ui/visuals/chart/formula.ts) — Compila expressões matemáticas em texto com analisador recursivo seguro, constantes e funções elementares sem `eval`.
 - [index.ts](../../services/frontend/src/ui/visuals/chart/index.ts) — Expõe `Chart` e o compilador `compile`.
-- [layout.ts](../../services/frontend/src/ui/visuals/chart/layout.ts) — Interpreta especificações JSON de gráficos, amostra curvas com quebra em assíntotas verticais e calcula domínios, marcas e coordenadas.
+- [layout.ts](../../services/frontend/src/ui/visuals/chart/layout.ts) — Interpreta especificações JSON de gráficos (incluindo séries de dispersão `scatter`, marcadores abertos `hollow` e regiões sombreadas `shaded`), amostra curvas com quebra em assíntotas verticais e calcula domínios, marcas e coordenadas.
+
+**[ui/visuals/circuit/](../../services/frontend/src/ui/visuals/circuit/)**
+
+- [circuit.tsx](../../services/frontend/src/ui/visuals/circuit/circuit.tsx) — Renderiza circuitos elétricos interativos em SVG com alternância de chaves, interrupção de correntes, seleção de componentes e nós e estado vazio.
+- [index.ts](../../services/frontend/src/ui/visuals/circuit/index.ts) — Expõe `Circuit`, `parseCircuit`, `segmentGeometry` e os tipos de circuito.
+- [parse.ts](../../services/frontend/src/ui/visuals/circuit/parse.ts) — Interpreta componentes, nós, correntes e junções, infere dimensões da malha e calcula a geometria horizontal, vertical ou diagonal de cada ramo.
+- [symbols.tsx](../../services/frontend/src/ui/visuals/circuit/symbols.tsx) — Desenha os símbolos elétricos em SVG (condutor, resistor, bateria, capacitor, indutor, lâmpada, chave, amperímetro, voltímetro, diodo e terra), marcadores de nó e setas de corrente.
 
 **[ui/visuals/diagram/](../../services/frontend/src/ui/visuals/diagram/)**
 
-- [diagram.tsx](../../services/frontend/src/ui/visuals/diagram/diagram.tsx) — Interpreta fluxos, ciclos, grades, vetores e escalas e coordena seleção, resultante e nota explicativa.
+- [diagram.tsx](../../services/frontend/src/ui/visuals/diagram/diagram.tsx) — Interpreta fluxos, ciclos, grades, quadros comparativos (`compare`), vetores, escalas e quadros de sinais (`intervals`) e coordena seleção, resultante e nota explicativa.
 - [flow.tsx](../../services/frontend/src/ui/visuals/diagram/flow.tsx) — Desenha fluxogramas lineares, grafos acíclicos dirigidos em colunas topológicas e ciclos em SVG com conectores selecionáveis.
-- [grid.tsx](../../services/frontend/src/ui/visuals/diagram/grid.tsx) — Monta grades e quadros comparativos com cabeçalhos de linha, coluna e células interativas.
+- [grid.tsx](../../services/frontend/src/ui/visuals/diagram/grid.tsx) — Monta grades matriciais com cabeçalhos de linha e coluna e quadros comparativos lado a lado (`CompareDiagram`) com colunas estruturadas e pares selecionáveis.
 - [index.ts](../../services/frontend/src/ui/visuals/diagram/index.ts) — Expõe `Diagram` e `resultantVector`.
-- [vectors.tsx](../../services/frontend/src/ui/visuals/diagram/vectors.tsx) — Calcula o vetor resultante e desenha diagramas cartesianos de vetores e escalas graduadas em camadas sem sobreposição.
+- [vectors.tsx](../../services/frontend/src/ui/visuals/diagram/vectors.tsx) — Calcula o vetor resultante e desenha diagramas cartesianos de vetores, escalas graduadas em camadas sem sobreposição e quadros de sinais em retas reais (`IntervalsDiagram`) com extremos abertos ou fechados e guias verticais.
+
+**[ui/visuals/graph/](../../services/frontend/src/ui/visuals/graph/)**
+
+- [cladogram.tsx](../../services/frontend/src/ui/visuals/graph/cladogram.tsx) — Interpreta árvores filogenéticas, calcula clados monofiléticos e desenha cladogramas com traços de apomorfia e seleção de ancestrais e táxons.
+- [graph.tsx](../../services/frontend/src/ui/visuals/graph/graph.tsx) — Coordena os leiautes `network`, `cladogram` e `pedigree`, a limpeza e exibição da seleção e a nota explicativa.
+- [index.ts](../../services/frontend/src/ui/visuals/graph/index.ts) — Expõe `Graph`, os analisadores e utilitários (`computeDegrees`, `collectClade`, `memberStatus` e `toRoman`) e os tipos dos grafos.
+- [network.tsx](../../services/frontend/src/ui/visuals/graph/network.tsx) — Calcula graus de entrada, saída e total, posiciona vértices automaticamente quando sem coordenadas e desenha grafos orientados ou não orientados com arestas retas, curvas, paralelas, ponderadas e laços.
+- [pedigree.tsx](../../services/frontend/src/ui/visuals/graph/pedigree.tsx) — Interpreta gerações em algarismos romanos, resolve estados genéticos (afetado, portador e não afetado) e desenha heredogramas com símbolos de sexo, óbito, uniões e prole.
 
 **[ui/visuals/mindmap/](../../services/frontend/src/ui/visuals/mindmap/)**
 
@@ -1927,6 +1950,13 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [mindmap.tsx](../../services/frontend/src/ui/visuals/mindmap/mindmap.tsx) — Gerencia a seleção de nós, a expansão e o recolhimento de ramos e aceita legendas em texto ou `ReactNode`.
 - [nodes.tsx](../../services/frontend/src/ui/visuals/mindmap/nodes.tsx) — Renderiza o grafo posicionado com curvas cúbicas e o sumário em lista acessível no celular e pelo teclado.
 - [tree.ts](../../services/frontend/src/ui/visuals/mindmap/tree.ts) — Normaliza nós com proteção contra ciclos e limite de profundidade, mede quebras de linha e calcula o leiaute direcional ou bilateral sem sobreposição.
+
+**[ui/visuals/molecule/](../../services/frontend/src/ui/visuals/molecule/)**
+
+- [index.ts](../../services/frontend/src/ui/visuals/molecule/index.ts) — Expõe `Molecule`, `parseMolecule`, o leiaute químico e os utilitários de fórmulas, recorte de ligações e pares livres.
+- [layout.ts](../../services/frontend/src/ui/visuals/molecule/layout.ts) — Escala coordenadas químicas, recorta ligações nas caixas dos símbolos atômicos, distribui pares livres, formata subscritos de fórmulas e monta sequências de equações químicas.
+- [molecule.tsx](../../services/frontend/src/ui/visuals/molecule/molecule.tsx) — Renderiza estruturas químicas isoladas, comparações e equações com reagentes, produtos, setas de reação, equilíbrio ou ressonância, ligações simples, múltiplas, aromáticas, tracejadas, cunha e tracejado em perspectiva e seleção interativa.
+- [parse.ts](../../services/frontend/src/ui/visuals/molecule/parse.ts) — Interpreta átomos, cargas, cargas parciais, pares livres, ligações, anéis aromáticos, espécies e setas de reação a partir de JSON desconhecido.
 
 **[ui/visuals/shared/](../../services/frontend/src/ui/visuals/shared/)**
 

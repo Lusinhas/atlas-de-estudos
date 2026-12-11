@@ -1,0 +1,464 @@
+import { expect, test } from "bun:test";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import {
+  angleGeometry,
+  arcPath,
+  Canvas,
+  curveGeometry,
+  elementBounds,
+  parseCanvas,
+  rulerTicks,
+  wavePath,
+} from "~/ui/visuals/canvas";
+
+function renderCanvas(item: unknown, caption?: string) {
+  return renderToStaticMarkup(createElement(Canvas, { item, caption }));
+}
+
+test("parseCanvas normalizes dimensions, grid, panels, steps and all element types", () => {
+  const spec = parseCanvas({
+    title: "Esquema geral",
+    alt: "Descrição acessível",
+    caption: "Legenda padrão",
+    width: 2400,
+    height: 80,
+    grid: true,
+    panels: [
+      { title: "Região A", x: 10, y: 10, width: 200, height: 120, tone: "accent" },
+      { title: "Inválido", x: 0, y: 0, width: -10, height: 50 },
+    ],
+    steps: [
+      { label: "Base", note: "Montagem inicial." },
+      { label: "Raios", layers: ["optica", ""] },
+      { label: "   " },
+    ],
+    elements: [
+      { id: "dup", type: "rect", x: 10, y: 20, width: 80, height: 40, fill: "hatch" },
+      { id: "dup", type: "circle", cx: 100, cy: 100, r: 25, fill: "soft" },
+      { type: "ellipse", cx: 160, cy: 100, rx: 30, ry: 15, fill: "sunken" },
+      {
+        type: "polygon",
+        points: [
+          [0, 0],
+          [40, 0],
+          [20, 30],
+        ],
+        fill: "solid",
+      },
+      {
+        type: "polygon",
+        points: [
+          [0, 0],
+          [10, 10],
+        ],
+      },
+      { type: "line", from: [0, 0], to: [50, 50], strokeWidth: 3 },
+      { type: "arrow", from: [10, 10], to: [90, 10], labelOffset: [0, -10] },
+      { type: "doubleArrow", from: [20, 40], to: [120, 40] },
+      { type: "arc", cx: 80, cy: 80, r: 30, startDeg: 0, endDeg: 90, fill: "soft" },
+      { type: "angle", at: [50, 50], fromDeg: -90, toDeg: 0, right: true },
+      { type: "curve", from: [0, 0], control: [20, 40], to: [60, 0], arrow: true },
+      { type: "wave", from: [0, 10], to: [100, 10], kind: "spring", cycles: 5 },
+      {
+        type: "ruler",
+        from: [20, 100],
+        to: [220, 100],
+        min: 0,
+        max: 10,
+        step: 1,
+        minor: 10,
+        unit: "cm",
+      },
+      { type: "point", at: [30, 30], hollow: true, align: "right" },
+      {
+        type: "text",
+        at: [40, 40],
+        text: "A",
+        size: "lg",
+        weight: "bold",
+        badge: true,
+      },
+      { type: "unknown", x: 0 },
+      { type: "ruler", from: [0, 0], to: [100, 0], min: 10, max: 5, step: 1 },
+    ],
+  });
+
+  expect(spec.width).toBe(1200);
+  expect(spec.height).toBe(140);
+  expect(spec.grid).toBe(40);
+  expect(spec.panels).toHaveLength(1);
+  expect(spec.steps).toHaveLength(2);
+  expect(spec.steps[0].layers).toEqual([]);
+  expect(spec.steps[1].layers).toEqual(["optica"]);
+  expect(spec.elements).toHaveLength(14);
+  expect(spec.elements[0].id).toBe("dup");
+  expect(spec.elements[1].id).toBe("dup-2");
+});
+
+test("wavePath generates smooth sine wave and rounded spring coils", () => {
+  const sine = wavePath([0, 100], [200, 100], 15, 2, "sine");
+
+  expect(sine.startsWith("M 0 100 ")).toBe(true);
+  expect(sine).toContain("L 200 100");
+  expect(sine.split(" L ").length).toBeGreaterThan(40);
+
+  const spring = wavePath([20, 80], [220, 80], 14, 5, "spring");
+
+  expect(spring.startsWith("M 20 80 ")).toBe(true);
+  expect(spring.endsWith("L 220 80")).toBe(true);
+  expect(spring).toContain(" Q ");
+
+  const diagonal = wavePath([0, 0], [100, 100], 10, 3, "spring");
+
+  expect(diagonal.startsWith("M 0 0 ")).toBe(true);
+  expect(diagonal.endsWith("L 100 100")).toBe(true);
+  expect(wavePath([10, 10], [10, 10])).toBe("");
+});
+
+test("arcPath builds open arcs, closed sectors, reflex arcs and full circles", () => {
+  const open = arcPath(100, 100, 40, 0, 90, false);
+
+  expect(open).toBe("M 140 100 A 40 40 0 0 1 100 140");
+
+  const sector = arcPath(100, 100, 40, 0, 90, true);
+
+  expect(sector).toBe("M 100 100 L 140 100 A 40 40 0 0 1 100 140 Z");
+
+  const reflex = arcPath(0, 0, 50, 0, 270, false);
+
+  expect(reflex).toContain("A 50 50 0 1 1");
+
+  const full = arcPath(50, 50, 20, 0, 360, false);
+
+  expect(full).toContain("Z");
+  expect(arcPath(0, 0, 0, 0, 90)).toBe("");
+});
+
+test("angleGeometry computes right-angle square and acute arc with bisector labels", () => {
+  const rightAngle = angleGeometry([100, 200], -90, 0, 18, true);
+
+  expect(rightAngle.right).toBe(true);
+  expect(rightAngle.strokePath).toBe("M 100 182 L 118 182 L 118 200");
+  expect(rightAngle.fillPath).toBe("M 100 200 L 100 182 L 118 182 L 118 200 Z");
+  expect(rightAngle.labelAt[0]).toBeGreaterThan(118);
+  expect(rightAngle.labelAt[1]).toBeLessThan(182);
+
+  const acute = angleGeometry([100, 200], -60, 0, 30, false);
+
+  expect(acute.right).toBe(false);
+  expect(acute.strokePath).toContain("A 30 30 0 0 1 130 200");
+  expect(acute.fillPath).toContain("M 100 200 L ");
+  expect(acute.labelAt[0]).toBeGreaterThan(130);
+  expect(acute.labelAt[1]).toBeLessThan(200);
+});
+
+test("rulerTicks produces major, half and minor ticks with pt-BR number formatting", () => {
+  const ticks = rulerTicks([40, 200], [440, 200], 0, 2, 0.5, 4, 36);
+  const majors = ticks.filter((tick) => tick.kind === "major");
+  const halves = ticks.filter((tick) => tick.kind === "half");
+  const minors = ticks.filter((tick) => tick.kind === "minor");
+
+  expect(majors.map((tick) => tick.label)).toEqual(["0", "0,5", "1", "1,5", "2"]);
+  expect(halves).toHaveLength(4);
+  expect(minors).toHaveLength(8);
+  expect(majors[0].at).toEqual([40, 200]);
+  expect(majors[4].at).toEqual([440, 200]);
+  expect(rulerTicks([0, 0], [100, 0], 5, 2, 1)).toEqual([]);
+});
+
+test("curveGeometry supports quadratic and cubic Bezier curves", () => {
+  const quad = curveGeometry([0, 100], [50, 0], [100, 100]);
+
+  expect(quad.path).toBe("M 0 100 Q 50 0, 100 100");
+  expect(quad.midpoint).toEqual([50, 50]);
+
+  const cubic = curveGeometry([0, 100], [20, 0], [100, 100], [80, 0]);
+
+  expect(cubic.path).toBe("M 0 100 C 20 0, 80 0, 100 100");
+  expect(cubic.midpoint).toEqual([50, 25]);
+});
+
+test("elementBounds enforces minimum hit dimensions and clamps within canvas", () => {
+  const spec = parseCanvas({
+    width: 400,
+    height: 240,
+    elements: [
+      { id: "p", type: "point", at: [4, 4], r: 4 },
+      { id: "r", type: "rect", x: 100, y: 60, width: 120, height: 80 },
+      { id: "l", type: "line", from: [50, 120], to: [250, 120] },
+    ],
+  });
+  const pointBox = elementBounds(spec.elements[0], spec.width, spec.height);
+  const rectBox = elementBounds(spec.elements[1], spec.width, spec.height);
+  const lineBox = elementBounds(spec.elements[2], spec.width, spec.height);
+
+  expect(pointBox.x).toBe(0);
+  expect(pointBox.y).toBe(0);
+  expect(pointBox.width).toBeGreaterThanOrEqual(24);
+  expect(pointBox.height).toBeGreaterThanOrEqual(24);
+  expect(rectBox).toEqual({ x: 100, y: 60, width: 120, height: 80 });
+  expect(lineBox.height).toBeGreaterThanOrEqual(24);
+});
+
+test("renders graduated ruler with parallax steps, layers and interactive notes", () => {
+  const html = renderCanvas(
+    {
+      title: "Erro de paralaxe na régua",
+      width: 640,
+      height: 300,
+      steps: [
+        {
+          label: "Leitura frontal",
+          note: "Olhar perpendicular marca exatamente 3,5 cm.",
+          layers: ["frontal"],
+        },
+        {
+          label: "Olhar inclinado",
+          note: "O desvio angular desloca a leitura aparente.",
+          layers: ["frontal", "paralaxe"],
+        },
+      ],
+      elements: [
+        {
+          id: "regua",
+          type: "ruler",
+          from: [60, 210],
+          to: [560, 210],
+          min: 0,
+          max: 5,
+          step: 1,
+          minor: 10,
+          unit: "cm",
+        },
+        {
+          id: "bloco",
+          type: "rect",
+          x: 60,
+          y: 165,
+          width: 350,
+          height: 45,
+          fill: "soft",
+          tone: "accent",
+          label: "Objeto",
+          note: "Comprimento real de 3,5 cm.",
+        },
+        {
+          id: "olho-reto",
+          type: "arrow",
+          from: [410, 60],
+          to: [410, 162],
+          tone: "success",
+          label: "90°",
+          layer: "frontal",
+          note: "Linha de visada perpendicular à escala.",
+        },
+        {
+          id: "marca-real",
+          type: "point",
+          at: [410, 210],
+          tone: "success",
+          label: "3,5 cm",
+          align: "top",
+          layer: "frontal",
+        },
+        {
+          id: "olho-obliquo",
+          type: "arrow",
+          from: [500, 60],
+          to: [390, 206],
+          tone: "danger",
+          dashed: true,
+          label: "Desvio",
+          layer: "paralaxe",
+        },
+      ],
+    },
+    "Comparação de visadas",
+  );
+
+  expect(html).toContain("visual-canvas");
+  expect(html).toContain('viewBox="0 0 640 300"');
+  expect(html).toContain("Leitura frontal");
+  expect(html).toContain("Olhar inclinado");
+  expect(html).toContain('aria-pressed="true"');
+  expect(html).toContain("canvas-ruler-body");
+  expect(html).toContain("canvas-ruler-tick-half");
+  expect(html).toContain("cm");
+  expect(html).toContain("Objeto");
+  expect(html).toContain("3,5 cm");
+  expect(html).toContain('class="canvas-hit"');
+  expect(html).toContain('aria-label="Objeto: Comprimento real de 3,5 cm."');
+  expect(html).toContain("Olhar perpendicular marca exatamente 3,5 cm.");
+  expect(html).not.toContain("Desvio");
+  expect(html).toContain("Comparação de visadas");
+});
+
+test("renders planar geometry with polygon, circle, right angle, arc, curve and grid", () => {
+  const html = renderCanvas({
+    title: "Triângulo retângulo inscrito",
+    grid: 40,
+    elements: [
+      {
+        type: "circle",
+        cx: 260,
+        cy: 170,
+        r: 110,
+        tone: "ink",
+        dashed: true,
+        fill: "none",
+      },
+      {
+        type: "polygon",
+        points: [
+          [150, 170],
+          [370, 170],
+          [260, 60],
+        ],
+        tone: "accent",
+        fill: "hatch",
+        label: "ΔABC",
+        note: "Triângulo retângulo com hipotenusa no diâmetro.",
+      },
+      {
+        type: "angle",
+        at: [260, 60],
+        fromDeg: 45,
+        toDeg: 135,
+        r: 16,
+        right: true,
+        tone: "success",
+        label: "90°",
+      },
+      {
+        type: "arc",
+        cx: 260,
+        cy: 170,
+        r: 110,
+        startDeg: -180,
+        endDeg: 0,
+        fill: "soft",
+        tone: "area",
+        label: "Semicírculo",
+      },
+      {
+        type: "curve",
+        from: [420, 220],
+        control: [470, 110],
+        control2: [530, 110],
+        to: [580, 220],
+        tone: "warning",
+        arrow: true,
+        label: "Trajetória",
+      },
+      {
+        type: "text",
+        at: [500, 70],
+        text: "Teorema de Tales",
+        size: "lg",
+        weight: "bold",
+        badge: true,
+        tone: "accent",
+      },
+    ],
+  });
+
+  expect(html).toContain("canvas-grid");
+  expect(html).toContain("<pattern");
+  expect(html).toContain("-hatch-accent");
+  expect(html).toContain("ΔABC");
+  expect(html).toContain("90°");
+  expect(html).toContain("Semicírculo");
+  expect(html).toContain("Trajetória");
+  expect(html).toContain("canvas-text-badge");
+  expect(html).toContain("Teorema de Tales");
+  expect(html).toContain("Selecione um elemento interativo para ler a explicação.");
+});
+
+test("renders physics scene with spring, sine wave, doubleArrow and panels", () => {
+  const html = renderCanvas({
+    title: "Oscilador massa-mola e onda",
+    panels: [
+      { title: "Mola helicoidal", x: 16, y: 16, width: 290, height: 300 },
+      {
+        title: "Onda estacionária",
+        x: 324,
+        y: 16,
+        width: 300,
+        height: 300,
+        tone: "area",
+      },
+    ],
+    elements: [
+      {
+        type: "rect",
+        x: 32,
+        y: 90,
+        width: 14,
+        height: 110,
+        fill: "hatch",
+        tone: "ink",
+      },
+      {
+        type: "wave",
+        from: [46, 145],
+        to: [210, 145],
+        amplitude: 16,
+        cycles: 6,
+        kind: "spring",
+        tone: "accent",
+        label: "k",
+      },
+      {
+        type: "rect",
+        x: 210,
+        y: 115,
+        width: 64,
+        height: 60,
+        rx: 4,
+        fill: "soft",
+        tone: "accent",
+        label: "m",
+      },
+      {
+        type: "doubleArrow",
+        from: [46, 220],
+        to: [210, 220],
+        tone: "ink",
+        label: "Δx",
+      },
+      {
+        type: "wave",
+        from: [348, 165],
+        to: [600, 165],
+        amplitude: 34,
+        cycles: 2,
+        kind: "sine",
+        tone: "area",
+        label: "λ",
+      },
+    ],
+  });
+
+  expect(html).toContain("canvas-panels");
+  expect(html).toContain("Mola helicoidal");
+  expect(html).toContain("Onda estacionária");
+  expect(html).toContain("canvas-wave");
+  expect(html).toContain("marker-start");
+  expect(html).toContain("marker-end");
+  expect(html).toContain("Δx");
+  expect(html).toContain("λ");
+  expect(html).not.toContain("visual-note");
+});
+
+test("renders empty fallback for missing or invalid canvas inputs", () => {
+  const inputs = [null, undefined, {}, { title: "Vazio", elements: [] }];
+
+  for (const input of inputs) {
+    const html = renderCanvas(input);
+
+    expect(html).toContain("visual-canvas");
+    expect(html).toContain("canvas-empty");
+    expect(html).toContain("Nenhum elemento disponível para o desenho técnico.");
+  }
+});

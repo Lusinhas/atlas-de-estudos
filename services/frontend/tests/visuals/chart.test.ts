@@ -227,6 +227,118 @@ test("renders bar chart with positive and negative values and discrete line char
   expect(lineMarkup).toContain("<circle");
 });
 
+test("renders hollow markers, scatter series without paths, and shaded regions", () => {
+  const hollowMarkup = renderToStaticMarkup(
+    createElement(Chart, {
+      item: {
+        title: "Buraco de domínio",
+        xRange: [0, 6],
+        yRange: [0, 10],
+        series: [{ label: "f(x)", expression: "(x^2 - 9)/(x - 3)", color: "accent" }],
+        markers: [
+          { x: 3, y: 6, label: "Descontinuidade", color: "danger", hollow: true },
+          { x: 1, y: 4, label: "Ponto regular", color: "success" },
+        ],
+      },
+    }),
+  );
+
+  expect(hollowMarkup).toContain("Descontinuidade");
+  expect(hollowMarkup).toContain('data-hollow="true"');
+  expect(hollowMarkup).toContain(
+    'fill="var(--surface)" stroke="var(--visual-danger)" stroke-width="2.5"',
+  );
+  expect(hollowMarkup).toContain(
+    'fill="var(--visual-success)" stroke="var(--surface)" stroke-width="2.5"',
+  );
+
+  const manyPoints: Array<[number, number]> = Array.from({ length: 30 }, (_, index) => [
+    index,
+    (index * 7) % 11,
+  ]);
+  const scatterSpec = parseChart({
+    title: "Dispersão experimental",
+    series: [
+      {
+        label: "Amostras",
+        color: "area",
+        scatter: true,
+        points: manyPoints,
+      },
+    ],
+  });
+  const scatterLayout = computeChart(scatterSpec, {});
+
+  expect(scatterLayout.series[0]?.scatter).toBe(true);
+  expect(scatterLayout.series[0]?.linePath).toBe("");
+  expect(scatterLayout.series[0]?.samples.length).toBe(30);
+
+  const scatterMarkup = renderToStaticMarkup(
+    createElement(Chart, {
+      item: {
+        title: "Dispersão experimental",
+        series: [
+          {
+            label: "Amostras",
+            color: "area",
+            scatter: true,
+            points: [
+              [1, 2],
+              [2, 5],
+              [3, 4],
+              [4, 8],
+            ],
+          },
+        ],
+      },
+    }),
+  );
+
+  expect(scatterMarkup).toContain('class="chart-scatter-point"');
+  expect(scatterMarkup).not.toContain("<path");
+
+  const shadedMarkup = renderToStaticMarkup(
+    createElement(Chart, {
+      item: {
+        title: "Deslocamento sob v × t",
+        xLabel: "t (s)",
+        yLabel: "v (m/s)",
+        xRange: [0, 8],
+        yRange: [0, 12],
+        series: [
+          {
+            label: "v(t)",
+            color: "accent",
+            points: [
+              [0, 0],
+              [2, 10],
+              [6, 10],
+              [8, 0],
+            ],
+          },
+          {
+            label: "Referência",
+            expression: "x/2 + 2",
+            color: "warning",
+          },
+        ],
+        shaded: [
+          { from: 1, to: 5, series: 0, label: "Δs = 37,5 m", color: "success" },
+          { from: 2, to: 6, series: 1, label: "Integral" },
+        ],
+      },
+    }),
+  );
+
+  expect(shadedMarkup).toContain('class="chart-shaded"');
+  expect(shadedMarkup).toContain('fill="var(--visual-success-soft)"');
+  expect(shadedMarkup).toContain('fill="var(--visual-warning-soft)"');
+  expect(shadedMarkup).toContain('class="chart-shaded-edge"');
+  expect(shadedMarkup).toContain('stroke-dasharray="4 3"');
+  expect(shadedMarkup).toContain("Δs = 37,5 m");
+  expect(shadedMarkup).toContain("Integral");
+});
+
 test("renders friendly empty state when chart has no valid series or bars", () => {
   const markup = renderToStaticMarkup(
     createElement(Chart, {

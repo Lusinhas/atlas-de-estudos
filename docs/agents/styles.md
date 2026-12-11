@@ -518,7 +518,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [ui/](../../services/frontend/src/styles/ui/)
 
-- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D, os recursos visuais interativos (`visuals/`), os ícones de categorias e disciplinas e a barra de filtros com sua folha, antes das folhas de cada área.
+- [index.ts](../../services/frontend/src/styles/ui/index.ts) — Abre a cascata com os tokens, a base do documento, os controles, as superfícies, a página, o cabeçalho, a marca de seleção, o rodapé, as interações, as cenas 3D, os recursos visuais interativos (`visuals/` e `figures/`), os ícones de categorias e disciplinas e a barra de filtros com sua folha, antes das folhas de cada área.
 
 ### [ui/tokens/](../../services/frontend/src/styles/ui/tokens/)
 
@@ -704,8 +704,16 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [ui/visuals/](../../services/frontend/src/styles/ui/visuals/)
 
 - [index.ts](../../services/frontend/src/styles/ui/visuals/index.ts) — Reúne na ordem da cascata a moldura compartilhada e as folhas de gráficos, mapas mentais e diagramas.
-- [chart.css](../../services/frontend/src/styles/ui/visuals/chart.css) — Estiliza os controles deslizantes, os eixos, as guias, os marcadores, a linha de leitura, as barras, a legenda e o estado vazio dos gráficos.
-- [diagram.css](../../services/frontend/src/styles/ui/visuals/diagram.css) — Estiliza fluxos lineares, grafos dirigidos, ciclos, grades comparativas, vetores cartesianos e escalas graduadas, com adaptação ao celular e ao movimento reduzido.
+- [chart.css](../../services/frontend/src/styles/ui/visuals/chart.css) — Estiliza os controles deslizantes, os eixos, as guias, os marcadores cheios e abertos (`hollow`), os pontos de dispersão (`scatter`), as regiões sombreadas (`shaded`), a linha de leitura, as barras, a legenda e o estado vazio dos gráficos.
+- [diagram.css](../../services/frontend/src/styles/ui/visuals/diagram.css) — Estiliza fluxos lineares, grafos dirigidos, ciclos, grades comparativas, quadros lado a lado (`compare`), vetores cartesianos, escalas graduadas e quadros de sinais em retas reais (`intervals`), com adaptação ao celular, ao movimento reduzido e às cores forçadas.
 - [frame.css](../../services/frontend/src/styles/ui/visuals/frame.css) — Define os tokens `--visual-*`, a caixa `.visual` com cabeçalho, ferramentas, palco, nota e legenda, os controles `.visual-btn`, `.visual-chip` e `.visual-slider`, o palco 3D `.visual-stage > .visual-space` com etiquetas sobrepostas e a adaptação ao celular e ao movimento reduzido.
 - [mindmap.css](../../services/frontend/src/styles/ui/visuals/mindmap.css) — Estiliza o quadro e as curvas do mapa mental no computador e a lista hierárquica acessível em telas estreitas, com tons por ramo, seleção e movimento reduzido.
+
+### [ui/figures/](../../services/frontend/src/styles/ui/figures/)
+
+- [index.ts](../../services/frontend/src/styles/ui/figures/index.ts) — Carrega na ordem da cascata as folhas de desenhos técnicos, circuitos, estruturas químicas e grafos.
+- [canvas.css](../../services/frontend/src/styles/ui/figures/canvas.css) — Estiliza etapas, grade, painéis, primitivas geométricas, réguas graduadas, rótulos e áreas clicáveis de desenhos técnicos, com adaptação ao movimento reduzido e às cores forçadas.
+- [circuit.css](../../services/frontend/src/styles/ui/figures/circuit.css) — Estiliza símbolos elétricos, chaves, junções, rótulos, correntes interrompidas e áreas clicáveis de circuitos, com adaptação ao movimento reduzido e às cores forçadas.
+- [graph.css](../../services/frontend/src/styles/ui/figures/graph.css) — Estiliza grafos de rede, cladogramas e heredogramas, incluindo arestas incidentes, etiquetas de grau, destaque de clados, símbolos genéticos e áreas clicáveis.
+- [molecule.css](../../services/frontend/src/styles/ui/figures/molecule.css) — Estiliza estruturas químicas isoladas, comparações e equações de reação com ligações, anéis, pares livres, cargas, setas e estados selecionados.
 

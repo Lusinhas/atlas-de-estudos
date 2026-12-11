@@ -19,6 +19,7 @@ import "./transitions";
 import "./interaction";
 import "./scene";
 import "./visuals";
+import "./figures";
 import "./emblem";
 import "./filters";
 import "./refine";

@@ -238,6 +238,137 @@ test("renders scale diagram with staggered close stops and unit", () => {
   expect(html).toContain("Clique em um marcador para ver os detalhes.");
 });
 
+test("renders intervals sign chart with inferred bounds, infinities, open/closed points, and guides", () => {
+  const html = renderDiagram({
+    layout: "intervals",
+    title: "Quadro de sinais de (x − 1) / (x + 2)",
+    unit: "x",
+    rows: [
+      {
+        label: "x − 1",
+        segments: [
+          { from: "-inf", to: 1, sign: "-", note: "Negativo antes de x = 1." },
+          { from: 1, to: "+inf", sign: "+", note: "Positivo após x = 1." },
+        ],
+        points: [{ at: 1, open: false, label: "raiz", note: "Anula o numerador." }],
+      },
+      {
+        label: "x + 2",
+        segments: [
+          { from: "-inf", to: -2, sign: "-" },
+          { from: -2, to: "+inf", sign: "+" },
+        ],
+        points: [{ at: -2, open: true, note: "Anula o denominador." }],
+      },
+      {
+        label: "Quociente",
+        segments: [
+          { from: "-inf", to: -2, sign: "+", note: "Quociente positivo." },
+          { from: -2, to: 1, sign: "-", note: "Quociente negativo." },
+          { from: 1, to: "+inf", sign: "+", note: "Quociente positivo." },
+        ],
+        points: [
+          { at: -2, open: true, tone: "danger", note: "Fora do domínio." },
+          { at: 1, open: false, tone: "success", note: "Pertence à solução." },
+        ],
+      },
+    ],
+  });
+
+  expect(html).toContain("diagram-intervals");
+  expect(html).toContain("diagram-intervals-guide");
+  expect(html).toContain('stroke-dasharray="4 3"');
+  expect(html).toContain('data-dir="left"');
+  expect(html).toContain('data-dir="right"');
+  expect(html).toContain('data-open="true"');
+  expect(html).toContain('data-open="false"');
+  expect(html).toContain('fill="var(--surface)"');
+  expect(html).toContain("x − 1");
+  expect(html).toContain("x + 2");
+  expect(html).toContain("Quociente");
+  expect(html).toContain("−");
+  expect(html).toContain("+");
+  expect(html).toContain("Unidade: x");
+  expect(html).toContain("Clique em um trecho ou ponto para ver os detalhes.");
+
+  const singleRow = renderDiagram({
+    layout: "intervals",
+    rows: [
+      {
+        label: "Solução",
+        segments: [{ from: -2, to: 3, fromOpen: true, toOpen: false }],
+      },
+    ],
+  });
+
+  expect(singleRow).toContain('data-open="true"');
+  expect(singleRow).toContain('data-open="false"');
+
+  const multiHeight = Number(/viewBox="0 0 640 (\d+)"/.exec(html)?.[1] ?? 0);
+  const singleHeight = Number(/viewBox="0 0 640 (\d+)"/.exec(singleRow)?.[1] ?? 0);
+
+  expect(multiHeight).toBeGreaterThan(singleHeight);
+});
+
+test("renders compare diagram with structured side-by-side columns and clickable pairs", () => {
+  const html = renderDiagram({
+    layout: "compare",
+    title: "Mitose × Meiose",
+    columns: [
+      {
+        title: "Mitose",
+        subtitle: "Divisão equacional",
+        tone: "accent",
+        items: [
+          {
+            label: "Divisões",
+            value: "1",
+            note: "Mantém o número cromossômico da célula-mãe.",
+          },
+          { label: "Células-filhas", value: "2 idênticas (2n)" },
+        ],
+      },
+      {
+        title: "Meiose",
+        subtitle: "Divisão reducional",
+        tone: "area",
+        items: [
+          {
+            label: "Divisões",
+            value: "2",
+            note: "Meiose I reduz a ploidia; Meiose II separa cromátides.",
+          },
+          { label: "Células-filhas", value: "4 haploides (n)" },
+        ],
+      },
+    ],
+  });
+
+  expect(html).toContain("diagram-compare");
+  expect(html).toContain('data-cols="2"');
+  expect(html).toContain("diagram-compare-col");
+  expect(html).toContain("diagram-compare-head");
+  expect(html).toContain("Mitose");
+  expect(html).toContain("Divisão equacional");
+  expect(html).toContain("Meiose");
+  expect(html).toContain("Divisões:");
+  expect(html).toContain("2 idênticas (2n)");
+  expect(html).toContain("4 haploides (n)");
+  expect(html).toContain("Clique em um item para ver os detalhes.");
+
+  const threeColsNoNotes = renderDiagram({
+    layout: "compare",
+    columns: [
+      { title: "Sólido", items: [{ label: "Forma", value: "Definida" }] },
+      { title: "Líquido", items: [{ label: "Forma", value: "Variável" }] },
+      { title: "Gasoso", items: [{ label: "Forma", value: "Ocupa o recipiente" }] },
+    ],
+  });
+
+  expect(threeColsNoNotes).toContain('data-cols="3"');
+  expect(threeColsNoNotes).not.toContain("visual-note");
+});
+
 test("renders empty fallback cleanly for invalid or empty diagram items", () => {
   const emptyObj = renderDiagram({});
   const emptyFlow = renderDiagram({ layout: "flow", steps: [] });
@@ -247,10 +378,30 @@ test("renders empty fallback cleanly for invalid or empty diagram items", () => 
     max: 5,
     stops: [{ at: 7, label: "X" }],
   });
+  const emptyIntervals = renderDiagram({ layout: "intervals", rows: [] });
+  const badIntervals = renderDiagram({
+    layout: "intervals",
+    min: 5,
+    max: 2,
+    rows: [{ label: "x", points: [{ at: 3 }] }],
+  });
+  const emptyCompare = renderDiagram({
+    layout: "compare",
+    columns: [{ title: "Vazia", items: [] }],
+  });
   const nullItem = renderDiagram(null);
   const undefItem = renderDiagram(undefined);
 
-  for (const html of [emptyObj, emptyFlow, badScale, nullItem, undefItem]) {
+  for (const html of [
+    emptyObj,
+    emptyFlow,
+    badScale,
+    emptyIntervals,
+    badIntervals,
+    emptyCompare,
+    nullItem,
+    undefItem,
+  ]) {
     expect(html).toContain("visual-diagram");
     expect(html).toContain("diagram-empty");
     expect(html).toContain("Sem dados para exibir o diagrama.");

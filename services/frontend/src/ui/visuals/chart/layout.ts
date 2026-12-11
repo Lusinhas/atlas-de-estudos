@@ -28,6 +28,7 @@ type SeriesSpec = {
   color: Tone;
   dashed: boolean;
   area: boolean;
+  scatter: boolean;
   points: Array<[number, number]>;
   evaluate: Evaluator | null;
 };
@@ -46,6 +47,7 @@ type MarkerSpec = {
   y: number;
   label: string;
   color: Tone;
+  hollow: boolean;
 };
 
 type GuideSpec = {
@@ -54,6 +56,15 @@ type GuideSpec = {
   value: number;
   label?: string;
   dashed: boolean;
+};
+
+type ShadedSpec = {
+  id: string;
+  from: number;
+  to: number;
+  series: number;
+  label?: string;
+  color?: Tone;
 };
 
 export type ChartSpec = {
@@ -70,6 +81,7 @@ export type ChartSpec = {
   bars: BarSpec[];
   markers: MarkerSpec[];
   guides: GuideSpec[];
+  shaded: ShadedSpec[];
 };
 
 export type PlotBox = {
@@ -91,6 +103,7 @@ export type PlottedSeries = {
   color: Tone;
   dashed: boolean;
   area: boolean;
+  scatter: boolean;
   linePath: string;
   areaPath: string;
   samples: SamplePoint[];
@@ -110,6 +123,26 @@ export type PlottedMarker = MarkerSpec & { sx: number; sy: number };
 
 export type PlottedGuide = GuideSpec & { pos: number };
 
+export type PlottedShadedEdge = {
+  side: "from" | "to";
+  x: number;
+  y1: number;
+  y2: number;
+};
+
+export type PlottedShaded = {
+  id: string;
+  from: number;
+  to: number;
+  series: number;
+  label?: string;
+  color: Tone;
+  path: string;
+  edges: PlottedShadedEdge[];
+  labelX: number;
+  labelY: number;
+};
+
 export type ChartLayout = {
   kind: ChartKind;
   empty: boolean;
@@ -122,6 +155,7 @@ export type ChartLayout = {
   bars: PlottedBar[];
   markers: PlottedMarker[];
   guides: PlottedGuide[];
+  shaded: PlottedShaded[];
   mapX: (x: number) => number;
   mapY: (y: number) => number;
   invertX: (sx: number) => number;
@@ -138,6 +172,7 @@ export function parseChart(item: Record<string, unknown>): ChartSpec {
   const bars = parseBars(item.bars);
   const markers = parseMarkers(item.markers);
   const guides = parseGuides(item.guides);
+  const shaded = parseShaded(item.shaded);
   const kind = resolveKind(item.kind, series, bars);
 
   return {
@@ -154,6 +189,7 @@ export function parseChart(item: Record<string, unknown>): ChartSpec {
     bars,
     markers,
     guides,
+    shaded,
   };
 }
 
@@ -250,6 +286,7 @@ function parseSeries(raw: unknown): SeriesSpec[] {
       color: parseTone(entry.color ?? entry.tone, palette[index % palette.length]),
       dashed: flag(entry.dashed) ?? false,
       area: flag(entry.area) ?? false,
+      scatter: flag(entry.scatter) ?? false,
       points,
       evaluate,
     });
@@ -299,6 +336,7 @@ function parseMarkers(raw: unknown): MarkerSpec[] {
       y,
       label,
       color: parseTone(entry.color ?? entry.tone, "accent"),
+      hollow: flag(entry.hollow) ?? false,
     });
   }
 
@@ -322,6 +360,35 @@ function parseGuides(raw: unknown): GuideSpec[] {
       value,
       label: text(entry.label),
       dashed: flag(entry.dashed) ?? true,
+    });
+  }
+
+  return result;
+}
+
+function parseShaded(raw: unknown): ShadedSpec[] {
+  const result: ShadedSpec[] = [];
+
+  for (const [index, entry] of records(raw).entries()) {
+    const from = number(entry.from);
+    const to = number(entry.to);
+
+    if (from === undefined || to === undefined || from === to) {
+      continue;
+    }
+
+    const rawSeries = number(entry.series);
+    const series =
+      rawSeries !== undefined && rawSeries >= 0 ? Math.trunc(rawSeries) : 0;
+    const rawColor = entry.color ?? entry.tone;
+
+    result.push({
+      id: `shaded-${index}`,
+      from: Math.min(from, to),
+      to: Math.max(from, to),
+      series,
+      label: text(entry.label),
+      color: rawColor !== undefined ? parseTone(rawColor) : undefined,
     });
   }
 
@@ -393,6 +460,7 @@ function layoutBars(spec: ChartSpec, box: PlotBox): ChartLayout {
     bars,
     markers: [],
     guides,
+    shaded: [],
     mapX,
     mapY,
     invertX: (sx) => ((sx - box.left) / box.plotWidth) * spec.bars.length,
@@ -429,6 +497,11 @@ function layoutCurves(
       ...guide,
       pos: guide.axis === "x" ? mapX(guide.value) : mapY(guide.value),
     }));
+  const shaded = spec.shaded
+    .map((entry) =>
+      buildPlottedShaded(entry, spec.series, vars, xDomain, yDomain, box, mapX, mapY),
+    )
+    .filter((entry): entry is PlottedShaded => entry !== null);
 
   return {
     kind: spec.kind,
@@ -442,6 +515,7 @@ function layoutCurves(
     bars: [],
     markers,
     guides,
+    shaded,
     mapX,
     mapY,
     invertX,
@@ -461,6 +535,7 @@ function emptyLayout(kind: ChartKind, box: PlotBox): ChartLayout {
     bars: [],
     markers: [],
     guides: [],
+    shaded: [],
     mapX: () => box.left,
     mapY: () => box.bottom,
     invertX: () => 0,
@@ -493,7 +568,14 @@ function deriveXDomain(spec: ChartSpec): [number, number] {
   ];
 
   if (xs.length === 0) {
-    return [-5, 5];
+    if (spec.shaded.length === 0) {
+      return [-5, 5];
+    }
+
+    const lo = Math.min(-5, ...spec.shaded.map((entry) => entry.from));
+    const hi = Math.max(5, ...spec.shaded.map((entry) => entry.to));
+
+    return [lo, hi];
   }
 
   const minX = Math.min(...xs);
@@ -610,6 +692,7 @@ function buildPlottedSeries(
   mapX: (x: number) => number,
   mapY: (y: number) => number,
 ): PlottedSeries {
+  const isScatter = entry.spec.scatter && !entry.spec.evaluate;
   const segments: SamplePoint[][] = [];
   const samples: SamplePoint[] = [];
   const ySpan = yDomain[1] - yDomain[0] || 1;
@@ -651,24 +734,26 @@ function buildPlottedSeries(
   const lineParts: string[] = [];
   const areaParts: string[] = [];
 
-  for (const seg of segments) {
-    const moves = seg.map(
-      (pt, idx) => `${idx === 0 ? "M" : "L"}${pt.sx.toFixed(2)} ${pt.sy.toFixed(2)}`,
-    );
-
-    lineParts.push(moves.join(" "));
-
-    if (entry.spec.area) {
-      const first = seg[0];
-      const last = seg[seg.length - 1];
-      const tail = seg
-        .map((pt) => `L${pt.sx.toFixed(2)} ${pt.sy.toFixed(2)}`)
-        .join(" ");
-      const base = baselineY.toFixed(2);
-
-      areaParts.push(
-        `M${first.sx.toFixed(2)} ${base} ${tail} L${last.sx.toFixed(2)} ${base} Z`,
+  if (!isScatter) {
+    for (const seg of segments) {
+      const moves = seg.map(
+        (pt, idx) => `${idx === 0 ? "M" : "L"}${pt.sx.toFixed(2)} ${pt.sy.toFixed(2)}`,
       );
+
+      lineParts.push(moves.join(" "));
+
+      if (entry.spec.area) {
+        const first = seg[0];
+        const last = seg[seg.length - 1];
+        const tail = seg
+          .map((pt) => `L${pt.sx.toFixed(2)} ${pt.sy.toFixed(2)}`)
+          .join(" ");
+        const base = baselineY.toFixed(2);
+
+        areaParts.push(
+          `M${first.sx.toFixed(2)} ${base} ${tail} L${last.sx.toFixed(2)} ${base} Z`,
+        );
+      }
     }
   }
 
@@ -677,13 +762,345 @@ function buildPlottedSeries(
     label: entry.spec.label,
     color: entry.spec.color,
     dashed: entry.spec.dashed,
-    area: entry.spec.area,
+    area: isScatter ? false : entry.spec.area,
+    scatter: isScatter,
     linePath: lineParts.join(" "),
     areaPath: areaParts.join(" "),
     samples,
-    discrete: !entry.spec.evaluate && entry.spec.points.length <= 24,
+    discrete: !entry.spec.evaluate && (isScatter || entry.spec.points.length <= 24),
     evaluate: entry.spec.evaluate,
   };
+}
+
+function buildPlottedShaded(
+  spec: ShadedSpec,
+  seriesList: SeriesSpec[],
+  vars: Record<string, number>,
+  xDomain: [number, number],
+  yDomain: [number, number],
+  box: PlotBox,
+  mapX: (x: number) => number,
+  mapY: (y: number) => number,
+): PlottedShaded | null {
+  const target = seriesList[spec.series];
+
+  if (!target) {
+    return null;
+  }
+
+  const startX = Math.max(spec.from, xDomain[0]);
+  const endX = Math.min(spec.to, xDomain[1]);
+
+  if (startX >= endX) {
+    return null;
+  }
+
+  const rawPoints = sampleShadedPoints(target, vars, startX, endX, xDomain);
+  const segments = splitShadedSegments(
+    rawPoints,
+    target,
+    vars,
+    yDomain,
+    box,
+    mapX,
+    mapY,
+  );
+
+  if (segments.length === 0) {
+    return null;
+  }
+
+  const baselineY = clamp(mapY(0), box.top, box.bottom);
+  const base = baselineY.toFixed(2);
+  const parts: string[] = [];
+
+  for (const seg of segments) {
+    const first = seg[0];
+    const last = seg[seg.length - 1];
+    const tail = seg.map((pt) => `L${pt.sx.toFixed(2)} ${pt.sy.toFixed(2)}`).join(" ");
+
+    parts.push(
+      `M${first.sx.toFixed(2)} ${base} ${tail} L${last.sx.toFixed(2)} ${base} Z`,
+    );
+  }
+
+  const edges = buildShadedEdges(
+    spec,
+    target,
+    vars,
+    xDomain,
+    box,
+    baselineY,
+    mapX,
+    mapY,
+  );
+  const midX = (startX + endX) / 2;
+  const labelX = clamp(mapX(midX), box.left + 20, box.right - 20);
+  const labelY = computeShadedLabelY(
+    segments,
+    target,
+    vars,
+    midX,
+    baselineY,
+    box,
+    mapY,
+  );
+
+  return {
+    id: spec.id,
+    from: spec.from,
+    to: spec.to,
+    series: spec.series,
+    label: spec.label,
+    color: spec.color ?? target.color,
+    path: parts.join(" "),
+    edges,
+    labelX,
+    labelY,
+  };
+}
+
+function sampleShadedPoints(
+  series: SeriesSpec,
+  vars: Record<string, number>,
+  startX: number,
+  endX: number,
+  xDomain: [number, number],
+): Array<{ x: number; y: number }> {
+  if (!series.evaluate) {
+    return clipPolyline(series.points, startX, endX);
+  }
+
+  const domainSpan = xDomain[1] - xDomain[0] || 1;
+  const steps = clamp(
+    Math.round(((endX - startX) / domainSpan) * sampleCount),
+    24,
+    120,
+  );
+  const raw: Array<{ x: number; y: number }> = [];
+
+  for (let index = 0; index <= steps; index += 1) {
+    const x = startX + (index / steps) * (endX - startX);
+
+    raw.push({ x, y: series.evaluate({ ...vars, x }) });
+  }
+
+  return raw;
+}
+
+function splitShadedSegments(
+  raw: Array<{ x: number; y: number }>,
+  series: SeriesSpec,
+  vars: Record<string, number>,
+  yDomain: [number, number],
+  box: PlotBox,
+  mapX: (x: number) => number,
+  mapY: (y: number) => number,
+): SamplePoint[][] {
+  const segments: SamplePoint[][] = [];
+  const ySpan = yDomain[1] - yDomain[0] || 1;
+  const minBound = box.top - box.plotHeight * 2;
+  const maxBound = box.bottom + box.plotHeight * 2;
+  let current: SamplePoint[] = [];
+  let prevRaw: { x: number; y: number } | null = null;
+
+  for (const [index, point] of raw.entries()) {
+    if (!Number.isFinite(point.y)) {
+      pushSegment(segments, current);
+      current = [];
+      prevRaw = null;
+      continue;
+    }
+
+    const sx = mapX(point.x);
+    const sy = clamp(mapY(point.y), minBound, maxBound);
+    const plotted = { id: `${series.id}-sh-${index}`, x: point.x, y: point.y, sx, sy };
+
+    if (
+      prevRaw &&
+      series.evaluate &&
+      hasDiscontinuity(prevRaw, point, yDomain, ySpan, series.evaluate, vars)
+    ) {
+      pushSegment(segments, current);
+      current = [];
+    }
+
+    current.push(plotted);
+    prevRaw = point;
+  }
+
+  pushSegment(segments, current);
+
+  return segments;
+}
+
+function clipPolyline(
+  points: Array<[number, number]>,
+  startX: number,
+  endX: number,
+): Array<{ x: number; y: number }> {
+  const sorted = points
+    .filter(([x, y]) => Number.isFinite(x) && Number.isFinite(y))
+    .map(([x, y]) => ({ x, y }))
+    .sort((a, b) => a.x - b.x);
+  const clipped: Array<{ x: number; y: number }> = [];
+
+  for (let index = 0; index < sorted.length - 1; index += 1) {
+    const a = sorted[index];
+    const b = sorted[index + 1];
+
+    if (b.x < startX || a.x > endX) {
+      continue;
+    }
+
+    if (a.x === b.x) {
+      pushDistinctPoint(clipped, a);
+      pushDistinctPoint(clipped, b);
+      continue;
+    }
+
+    const t0 = clamp((startX - a.x) / (b.x - a.x), 0, 1);
+    const t1 = clamp((endX - a.x) / (b.x - a.x), 0, 1);
+
+    pushDistinctPoint(clipped, {
+      x: a.x + (b.x - a.x) * t0,
+      y: a.y + (b.y - a.y) * t0,
+    });
+    pushDistinctPoint(clipped, {
+      x: a.x + (b.x - a.x) * t1,
+      y: a.y + (b.y - a.y) * t1,
+    });
+  }
+
+  return clipped;
+}
+
+function pushDistinctPoint(
+  target: Array<{ x: number; y: number }>,
+  point: { x: number; y: number },
+) {
+  const last = target[target.length - 1];
+
+  if (last && Math.abs(last.x - point.x) < 1e-9 && Math.abs(last.y - point.y) < 1e-9) {
+    return;
+  }
+
+  target.push(point);
+}
+
+function buildShadedEdges(
+  spec: ShadedSpec,
+  series: SeriesSpec,
+  vars: Record<string, number>,
+  xDomain: [number, number],
+  box: PlotBox,
+  baselineY: number,
+  mapX: (x: number) => number,
+  mapY: (y: number) => number,
+): PlottedShadedEdge[] {
+  const edges: PlottedShadedEdge[] = [];
+  const bounds: Array<{ side: "from" | "to"; x: number }> = [
+    { side: "from", x: spec.from },
+    { side: "to", x: spec.to },
+  ];
+
+  for (const boundary of bounds) {
+    if (!inside(boundary.x, xDomain)) {
+      continue;
+    }
+
+    const y = evaluateSeriesAt(series, vars, boundary.x);
+
+    if (y === null) {
+      continue;
+    }
+
+    edges.push({
+      side: boundary.side,
+      x: mapX(boundary.x),
+      y1: baselineY,
+      y2: clamp(mapY(y), box.top, box.bottom),
+    });
+  }
+
+  return edges;
+}
+
+function evaluateSeriesAt(
+  series: SeriesSpec,
+  vars: Record<string, number>,
+  x: number,
+): number | null {
+  if (series.evaluate) {
+    const y = series.evaluate({ ...vars, x });
+
+    return Number.isFinite(y) ? y : null;
+  }
+
+  const sorted = series.points
+    .filter(([px, py]) => Number.isFinite(px) && Number.isFinite(py))
+    .sort((a, b) => a[0] - b[0]);
+
+  for (const [px, py] of sorted) {
+    if (Math.abs(px - x) < 1e-9) {
+      return py;
+    }
+  }
+
+  for (let index = 0; index < sorted.length - 1; index += 1) {
+    const [x0, y0] = sorted[index];
+    const [x1, y1] = sorted[index + 1];
+
+    if (x >= x0 && x <= x1 && x1 > x0) {
+      return y0 + ((x - x0) / (x1 - x0)) * (y1 - y0);
+    }
+  }
+
+  return null;
+}
+
+function computeShadedLabelY(
+  segments: SamplePoint[][],
+  series: SeriesSpec,
+  vars: Record<string, number>,
+  midX: number,
+  baselineY: number,
+  box: PlotBox,
+  mapY: (y: number) => number,
+): number {
+  const midY = evaluateSeriesAt(series, vars, midX);
+
+  if (midY !== null) {
+    const refSy = clamp(mapY(midY), box.top, box.bottom);
+
+    if (Math.abs(refSy - baselineY) >= 18) {
+      return clamp((baselineY + refSy) / 2, box.top + 14, box.bottom - 10);
+    }
+  }
+
+  const points = segments.flat();
+  let sumSy = 0;
+  let peakSy = baselineY;
+
+  for (const pt of points) {
+    const clampedSy = clamp(pt.sy, box.top, box.bottom);
+
+    sumSy += clampedSy;
+
+    if (Math.abs(clampedSy - baselineY) > Math.abs(peakSy - baselineY)) {
+      peakSy = clampedSy;
+    }
+  }
+
+  const avgSy = points.length > 0 ? sumSy / points.length : baselineY;
+  const chosenSy =
+    Math.abs(avgSy - baselineY) >= 18
+      ? (baselineY + avgSy) / 2
+      : Math.abs(peakSy - baselineY) >= 12
+        ? (baselineY + peakSy) / 2
+        : baselineY - 14;
+
+  return clamp(chosenSy, box.top + 14, box.bottom - 10);
 }
 
 function hasDiscontinuity(

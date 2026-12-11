@@ -353,15 +353,47 @@ function PlotCurves({
 }) {
   return (
     <g clipPath={`url(#${clipId})`}>
+      {layout.shaded.map((region) => {
+        const dimmed = activeSeries !== null && activeSeries !== region.series;
+
+        return (
+          <g key={region.id} className="chart-shaded" data-dimmed={dimmed || undefined}>
+            <path d={region.path} fill={toneSoft(region.color)} />
+            {region.edges.map((edge) => (
+              <line
+                key={`${region.id}-${edge.side}`}
+                x1={edge.x}
+                y1={edge.y1}
+                x2={edge.x}
+                y2={edge.y2}
+                stroke={toneColor(region.color)}
+                strokeDasharray="4 3"
+                className="chart-shaded-edge"
+              />
+            ))}
+            {region.label && (
+              <text
+                x={region.labelX}
+                y={region.labelY}
+                textAnchor="middle"
+                dominantBaseline="central"
+                className="chart-shaded-label"
+              >
+                {region.label}
+              </text>
+            )}
+          </g>
+        );
+      })}
       {layout.series.map((entry, index) => {
         const dimmed = activeSeries !== null && activeSeries !== index;
 
         return (
           <g key={entry.id} className="chart-series" data-dimmed={dimmed || undefined}>
-            {entry.area && entry.areaPath && (
+            {!entry.scatter && entry.area && entry.areaPath && (
               <path d={entry.areaPath} fill={toneSoft(entry.color)} />
             )}
-            {entry.linePath && (
+            {!entry.scatter && entry.linePath && (
               <path
                 d={entry.linePath}
                 fill="none"
@@ -372,16 +404,17 @@ function PlotCurves({
                 strokeLinejoin="round"
               />
             )}
-            {entry.discrete &&
+            {(entry.scatter || entry.discrete) &&
               entry.samples.map((sample) => (
                 <circle
                   key={sample.id}
                   cx={sample.sx}
                   cy={sample.sy}
-                  r={3.5}
+                  r={entry.scatter ? (activeSeries === index ? 4.5 : 4) : 3.5}
                   fill={toneColor(entry.color)}
                   stroke="var(--surface)"
                   strokeWidth={1.5}
+                  className={entry.scatter ? "chart-scatter-point" : undefined}
                 />
               ))}
           </g>
@@ -483,9 +516,10 @@ function PlotMarkers({
               cx={marker.sx}
               cy={marker.sy}
               r={5}
-              fill={toneColor(marker.color)}
-              stroke="var(--surface)"
+              fill={marker.hollow ? "var(--surface)" : toneColor(marker.color)}
+              stroke={marker.hollow ? toneColor(marker.color) : "var(--surface)"}
               strokeWidth={2.5}
+              data-hollow={marker.hollow || undefined}
             />
             <rect
               x={boxX}

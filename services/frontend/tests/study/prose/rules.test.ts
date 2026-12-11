@@ -70,6 +70,45 @@ test("blocos visuais interativos sem text continuam no estado e preservam o HTML
       title: "Etapas do cálculo",
       steps: [{ label: "Entrada" }, { label: "Saída" }],
     },
+    {
+      type: "canvas",
+      title: "Leitura na régua",
+      width: 320,
+      height: 120,
+      elements: [{ type: "ruler", from: [20, 60], to: [300, 60], max: 10 }],
+    },
+    {
+      type: "circuit",
+      title: "Malha resistiva",
+      components: [
+        { type: "battery", from: [0, 1], to: [0, 0], label: "E" },
+        { type: "resistor", from: [0, 0], to: [2, 0], label: "R1" },
+      ],
+    },
+    {
+      type: "molecule",
+      title: "Molécula de água",
+      formula: "H2O",
+      atoms: [
+        { id: "o", symbol: "O", at: [0, 0], lonePairs: 2 },
+        { id: "h1", symbol: "H", at: [-0.8, 0.6] },
+        { id: "h2", symbol: "H", at: [0.8, 0.6] },
+      ],
+      bonds: [
+        { from: "o", to: "h1", order: 1 },
+        { from: "o", to: "h2", order: 1 },
+      ],
+    },
+    {
+      type: "graph",
+      layout: "network",
+      title: "Rede de vértices",
+      nodes: [
+        { id: "A", label: "A", at: [0, 0] },
+        { id: "B", label: "B", at: [4, 0] },
+      ],
+      edges: [{ from: "A", to: "B", weight: "2" }],
+    },
   ];
   const served = serve(reading(content));
 
@@ -78,9 +117,17 @@ test("blocos visuais interativos sem text continuam no estado e preservam o HTML
   expect(served.state).toContain("Cubo interativo");
   expect(served.state).toContain("Mapa de funções");
   expect(served.state).toContain("Etapas do cálculo");
+  expect(served.state).toContain("Leitura na régua");
+  expect(served.state).toContain("Malha resistiva");
+  expect(served.state).toContain("Molécula de água");
+  expect(served.state).toContain("Rede de vértices");
   expect(served.html).toContain("visual-chart");
   expect(served.html).toContain("visual-model");
   expect(served.html).toContain("visual-mindmap");
   expect(served.html).toContain("visual-diagram");
+  expect(served.html).toContain("visual-canvas");
+  expect(served.html).toContain("visual-circuit");
+  expect(served.html).toContain("visual-molecule");
+  expect(served.html).toContain("visual-graph");
   expect(hydrate(served.html, served.stripped)).toBe(served.html);
 });

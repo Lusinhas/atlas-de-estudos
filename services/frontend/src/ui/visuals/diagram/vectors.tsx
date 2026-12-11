@@ -43,6 +43,42 @@ export type ScaleData = {
   stops: ScaleStop[];
 };
 
+export type IntervalSign = "+" | "-" | "0";
+
+export type IntervalSegment = {
+  id: string;
+  from: number | "-inf";
+  to: number | "+inf";
+  fromOpen: boolean;
+  toOpen: boolean;
+  sign?: IntervalSign;
+  tone: Tone;
+  note?: string;
+};
+
+export type IntervalPoint = {
+  id: string;
+  at: number;
+  open: boolean;
+  label?: string;
+  tone: Tone;
+  note?: string;
+};
+
+export type IntervalRow = {
+  id: string;
+  label: string;
+  segments: IntervalSegment[];
+  points: IntervalPoint[];
+};
+
+export type IntervalsData = {
+  min: number;
+  max: number;
+  unit?: string;
+  rows: IntervalRow[];
+};
+
 const tones: Tone[] = ["accent", "success", "warning", "danger", "area", "ink"];
 
 export function resultantVector(
@@ -588,6 +624,494 @@ export function ScaleDiagram({
       })}
     </section>
   );
+}
+
+export function formatIntervalRange(seg: IntervalSegment, unit?: string): string {
+  const suffix = unit ? ` ${unit}` : "";
+  const left = seg.from === "-inf" || seg.fromOpen ? "(" : "[";
+  const right = seg.to === "+inf" || seg.toOpen ? ")" : "]";
+  const start = seg.from === "-inf" ? "−∞" : `${formatNumber(seg.from)}${suffix}`;
+  const end = seg.to === "+inf" ? "+∞" : `${formatNumber(seg.to)}${suffix}`;
+
+  return `${left}${start}, ${end}${right}`;
+}
+
+export function formatIntervalSign(sign: IntervalSign): string {
+  if (sign === "-") {
+    return "−";
+  }
+
+  return sign;
+}
+
+export function IntervalsDiagram({
+  data,
+  selectedId,
+  onSelect,
+}: {
+  data: IntervalsData;
+  selectedId: string | null;
+  onSelect: (id: string) => void;
+}) {
+  const width = 640;
+  const maxLabel = Math.max(0, ...data.rows.map((row) => row.label.length));
+  const labelCol = maxLabel > 0 ? clamp(maxLabel * 7.4 + 22, 86, 176) : 20;
+  const trackLeft = labelCol + 20;
+  const trackRight = width - 26;
+  const trackWidth = trackRight - trackLeft;
+  const topPad = 32;
+  const rowStep = 60;
+  const lastRowY = topPad + (data.rows.length - 1) * rowStep;
+  const axisY = lastRowY + 38;
+  const height = axisY + (data.unit ? 34 : 18);
+  const span = data.max - data.min || 1;
+  const mapX = (value: number) => trackLeft + ((value - data.min) / span) * trackWidth;
+  const criticals = collectCriticals(data);
+  const tickValues = criticals.length > 0 ? criticals : scaleTicks(data.min, data.max);
+  const visibleTicks = spreadTicks(tickValues, mapX, 24);
+  const segmentHits: Array<{
+    id: string;
+    label: string;
+    x1: number;
+    x2: number;
+    rowY: number;
+  }> = [];
+  const pointHits: Array<{ id: string; label: string; px: number; rowY: number }> = [];
+
+  for (const [rowIndex, row] of data.rows.entries()) {
+    const rowY = topPad + rowIndex * rowStep;
+
+    for (const seg of row.segments) {
+      const bounds = segmentPixelBounds(seg, mapX, trackLeft, trackRight);
+
+      if (!bounds) {
+        continue;
+      }
+
+      const rangeText = formatIntervalRange(seg, data.unit);
+      const signSuffix = seg.sign ? `, sinal ${formatIntervalSign(seg.sign)}` : "";
+      const prefix = row.label ? `${row.label}, ` : "";
+
+      segmentHits.push({
+        id: seg.id,
+        label: `${prefix}intervalo ${rangeText}${signSuffix}`,
+        x1: bounds.x1,
+        x2: bounds.x2,
+        rowY,
+      });
+    }
+
+    for (const pt of row.points) {
+      if (!inRange(pt.at, data.min, data.max)) {
+        continue;
+      }
+
+      const unit = data.unit ? ` ${data.unit}` : "";
+      const prefix = row.label ? `${row.label}, ` : "";
+      const state = pt.open ? "ponto aberto" : "ponto fechado";
+      const name = pt.label
+        ? `${pt.label} (${formatNumber(pt.at)}${unit})`
+        : `${formatNumber(pt.at)}${unit}`;
+
+      pointHits.push({
+        id: pt.id,
+        label: `${prefix}${name}, ${state}`,
+        px: mapX(pt.at),
+        rowY,
+      });
+    }
+  }
+
+  return (
+    <section
+      className="diagram-intervals-wrap"
+      style={{ aspectRatio: `${width} / ${height}` }}
+      aria-label={
+        data.unit
+          ? `Quadro de intervalos em ${data.unit}`
+          : "Reta real e quadro de sinais"
+      }
+    >
+      <svg
+        className="diagram-intervals"
+        viewBox={`0 0 ${width} ${height}`}
+        aria-hidden="true"
+      >
+        <g className="diagram-intervals-guides">
+          {criticals.map((value) => {
+            const x = mapX(value);
+
+            return (
+              <line
+                key={`cg-${value}`}
+                x1={x}
+                y1={topPad - 18}
+                x2={x}
+                y2={axisY - 12}
+                strokeDasharray="4 3"
+                className="diagram-intervals-guide"
+              />
+            );
+          })}
+        </g>
+        {data.rows.map((row, rowIndex) => {
+          const rowY = topPad + rowIndex * rowStep;
+
+          return (
+            <g key={row.id} className="diagram-intervals-row">
+              {row.label && (
+                <text
+                  x={labelCol}
+                  y={rowY}
+                  textAnchor="end"
+                  dominantBaseline="central"
+                  className="diagram-intervals-row-label"
+                >
+                  {row.label}
+                </text>
+              )}
+              <line
+                x1={trackLeft}
+                y1={rowY}
+                x2={trackRight}
+                y2={rowY}
+                className="diagram-intervals-track"
+              />
+              {row.segments.map((seg) => (
+                <IntervalSegmentShape
+                  key={seg.id}
+                  seg={seg}
+                  rowPoints={row.points}
+                  rowY={rowY}
+                  min={data.min}
+                  max={data.max}
+                  trackLeft={trackLeft}
+                  trackRight={trackRight}
+                  mapX={mapX}
+                  selected={selectedId === seg.id}
+                />
+              ))}
+              {row.points
+                .filter((pt) => inRange(pt.at, data.min, data.max))
+                .map((pt) => (
+                  <IntervalPointShape
+                    key={pt.id}
+                    point={pt}
+                    px={mapX(pt.at)}
+                    rowY={rowY}
+                    selected={selectedId === pt.id}
+                  />
+                ))}
+            </g>
+          );
+        })}
+        <g className="diagram-intervals-ticks">
+          {visibleTicks.map((tick) => (
+            <text
+              key={`it-${tick.value}`}
+              x={tick.x}
+              y={axisY}
+              textAnchor="middle"
+              className="diagram-intervals-tick"
+            >
+              {formatNumber(tick.value, 2)}
+            </text>
+          ))}
+        </g>
+        {data.unit && (
+          <text
+            className="diagram-scale-unit"
+            x={trackRight}
+            y={axisY + 22}
+            textAnchor="end"
+          >
+            Unidade: {data.unit}
+          </text>
+        )}
+      </svg>
+      {segmentHits.map((hit) => (
+        <button
+          key={hit.id}
+          type="button"
+          className="diagram-intervals-hit"
+          aria-pressed={selectedId === hit.id}
+          aria-label={hit.label}
+          style={{
+            left: `${(hit.x1 / width) * 100}%`,
+            top: `${((hit.rowY - 22) / height) * 100}%`,
+            width: `${((hit.x2 - hit.x1) / width) * 100}%`,
+            height: `${(36 / height) * 100}%`,
+          }}
+          onClick={() => onSelect(hit.id)}
+          onFocus={() => onSelect(hit.id)}
+        />
+      ))}
+      {pointHits.map((hit) => (
+        <button
+          key={hit.id}
+          type="button"
+          className="diagram-intervals-hit diagram-intervals-point-hit"
+          aria-pressed={selectedId === hit.id}
+          aria-label={hit.label}
+          style={{
+            left: `${((hit.px - 12) / width) * 100}%`,
+            top: `${((hit.rowY - 12) / height) * 100}%`,
+            width: `${(24 / width) * 100}%`,
+            height: `${(24 / height) * 100}%`,
+          }}
+          onClick={() => onSelect(hit.id)}
+          onFocus={() => onSelect(hit.id)}
+        />
+      ))}
+    </section>
+  );
+}
+
+function IntervalSegmentShape({
+  seg,
+  rowPoints,
+  rowY,
+  min,
+  max,
+  trackLeft,
+  trackRight,
+  mapX,
+  selected,
+}: {
+  seg: IntervalSegment;
+  rowPoints: IntervalPoint[];
+  rowY: number;
+  min: number;
+  max: number;
+  trackLeft: number;
+  trackRight: number;
+  mapX: (value: number) => number;
+  selected: boolean;
+}) {
+  const bounds = segmentPixelBounds(seg, mapX, trackLeft, trackRight);
+
+  if (!bounds) {
+    return null;
+  }
+
+  const { x1, x2, isNegInf, isPosInf } = bounds;
+  const color = toneColor(seg.tone);
+  const soft = toneSoft(seg.tone);
+  const lineStart = isNegInf ? x1 + 6 : x1;
+  const lineEnd = isPosInf ? x2 - 6 : x2;
+  const signX = ((isNegInf ? x1 + 10 : x1) + (isPosInf ? x2 - 10 : x2)) / 2;
+  const showFromCap =
+    typeof seg.from === "number" &&
+    inRange(seg.from, min, max) &&
+    !hasPointAt(rowPoints, seg.from);
+  const showToCap =
+    typeof seg.to === "number" &&
+    inRange(seg.to, min, max) &&
+    !hasPointAt(rowPoints, seg.to);
+
+  return (
+    <g
+      className="diagram-intervals-segment"
+      data-selected={selected ? "true" : undefined}
+      data-sign={seg.sign}
+    >
+      <rect
+        x={x1}
+        y={rowY - 6}
+        width={x2 - x1}
+        height={12}
+        rx={3}
+        fill={selected ? "var(--choice)" : soft}
+        stroke={selected ? "var(--choice-line)" : undefined}
+        strokeWidth={selected ? 1.5 : undefined}
+      />
+      <line
+        x1={lineStart}
+        y1={rowY}
+        x2={lineEnd}
+        y2={rowY}
+        stroke={color}
+        strokeWidth={selected ? 4.5 : 3.5}
+      />
+      {isNegInf && (
+        <path
+          className="diagram-intervals-arrow"
+          data-dir="left"
+          d={`M ${x1 + 9} ${rowY - 5} L ${x1 - 1} ${rowY} L ${x1 + 9} ${rowY + 5} Z`}
+          fill={color}
+        />
+      )}
+      {isPosInf && (
+        <path
+          className="diagram-intervals-arrow"
+          data-dir="right"
+          d={`M ${x2 - 9} ${rowY - 5} L ${x2 + 1} ${rowY} L ${x2 - 9} ${rowY + 5} Z`}
+          fill={color}
+        />
+      )}
+      {seg.sign && (
+        <text
+          x={signX}
+          y={rowY - 14}
+          textAnchor="middle"
+          fill={color}
+          className="diagram-intervals-sign"
+        >
+          {formatIntervalSign(seg.sign)}
+        </text>
+      )}
+      {showFromCap && typeof seg.from === "number" && (
+        <circle
+          cx={mapX(seg.from)}
+          cy={rowY}
+          r={5}
+          fill={seg.fromOpen ? "var(--surface)" : color}
+          stroke={seg.fromOpen ? color : "var(--surface)"}
+          strokeWidth={seg.fromOpen ? 2.5 : 2}
+          data-open={seg.fromOpen ? "true" : "false"}
+        />
+      )}
+      {showToCap && typeof seg.to === "number" && (
+        <circle
+          cx={mapX(seg.to)}
+          cy={rowY}
+          r={5}
+          fill={seg.toOpen ? "var(--surface)" : color}
+          stroke={seg.toOpen ? color : "var(--surface)"}
+          strokeWidth={seg.toOpen ? 2.5 : 2}
+          data-open={seg.toOpen ? "true" : "false"}
+        />
+      )}
+    </g>
+  );
+}
+
+function IntervalPointShape({
+  point,
+  px,
+  rowY,
+  selected,
+}: {
+  point: IntervalPoint;
+  px: number;
+  rowY: number;
+  selected: boolean;
+}) {
+  const color = toneColor(point.tone);
+
+  return (
+    <g
+      className="diagram-intervals-point"
+      data-open={point.open ? "true" : "false"}
+      data-selected={selected ? "true" : undefined}
+    >
+      {selected && (
+        <circle cx={px} cy={rowY} r={9.5} className="diagram-intervals-ring" />
+      )}
+      <circle
+        cx={px}
+        cy={rowY}
+        r={selected ? 6.5 : 5.5}
+        fill={point.open ? "var(--surface)" : color}
+        stroke={point.open ? color : "var(--surface)"}
+        strokeWidth={point.open ? 2.5 : 2}
+        data-open={point.open ? "true" : "false"}
+      />
+      {point.label && (
+        <text
+          x={px}
+          y={rowY + 19}
+          textAnchor="middle"
+          className="diagram-intervals-pt-label"
+        >
+          {point.label}
+        </text>
+      )}
+    </g>
+  );
+}
+
+function segmentPixelBounds(
+  seg: IntervalSegment,
+  mapX: (value: number) => number,
+  trackLeft: number,
+  trackRight: number,
+) {
+  const isNegInf = seg.from === "-inf";
+  const isPosInf = seg.to === "+inf";
+  const rawX1 = seg.from === "-inf" ? trackLeft : mapX(seg.from);
+  const rawX2 = seg.to === "+inf" ? trackRight : mapX(seg.to);
+  const x1 = clamp(rawX1, trackLeft, trackRight);
+  const x2 = clamp(rawX2, trackLeft, trackRight);
+
+  if (x2 - x1 < 0.5) {
+    return null;
+  }
+
+  return { x1, x2, isNegInf, isPosInf };
+}
+
+function collectCriticals(data: IntervalsData): number[] {
+  const raw: number[] = [];
+
+  for (const row of data.rows) {
+    for (const seg of row.segments) {
+      if (typeof seg.from === "number" && inRange(seg.from, data.min, data.max)) {
+        raw.push(seg.from);
+      }
+
+      if (typeof seg.to === "number" && inRange(seg.to, data.min, data.max)) {
+        raw.push(seg.to);
+      }
+    }
+
+    for (const pt of row.points) {
+      if (inRange(pt.at, data.min, data.max)) {
+        raw.push(pt.at);
+      }
+    }
+  }
+
+  raw.sort((a, b) => a - b);
+
+  const unique: number[] = [];
+
+  for (const value of raw) {
+    const prev = unique[unique.length - 1];
+
+    if (prev === undefined || Math.abs(value - prev) > 1e-9) {
+      unique.push(cleanZero(value));
+    }
+  }
+
+  return unique;
+}
+
+function spreadTicks(
+  values: number[],
+  mapX: (value: number) => number,
+  minGap: number,
+): Array<{ value: number; x: number }> {
+  const placed: Array<{ value: number; x: number }> = [];
+
+  for (const value of values) {
+    const x = mapX(value);
+    const prev = placed[placed.length - 1];
+
+    if (!prev || x - prev.x >= minGap) {
+      placed.push({ value, x });
+    }
+  }
+
+  return placed;
+}
+
+function hasPointAt(points: IntervalPoint[], value: number): boolean {
+  return points.some((pt) => Math.abs(pt.at - value) < 1e-9);
+}
+
+function inRange(value: number, min: number, max: number): boolean {
+  return value >= min - 1e-9 && value <= max + 1e-9;
 }
 
 function placeScaleStops(

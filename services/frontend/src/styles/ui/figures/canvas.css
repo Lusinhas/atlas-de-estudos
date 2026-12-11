@@ -1,0 +1,242 @@
+.canvas-empty {
+  margin: 0;
+  padding: var(--space-6) var(--space-4);
+  color: var(--text-soft);
+  font: 400 var(--size-small) / var(--leading-ui) var(--font-ui);
+  text-align: center;
+}
+
+.canvas-steps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+
+.canvas-stage {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.canvas-svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.canvas-grid line {
+  stroke: var(--visual-grid);
+  stroke-width: 1;
+}
+
+.canvas-panel-box {
+  stroke-width: 1;
+}
+
+.canvas-panel-title {
+  font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
+}
+
+.canvas-shape {
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-out);
+}
+
+.canvas-stroke {
+  stroke-linejoin: round;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-out);
+}
+
+.canvas-wave {
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.canvas-arc-fill,
+.canvas-angle-fill {
+  stroke: none;
+}
+
+.canvas-angle-stroke {
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.canvas-point {
+  stroke-width: 2;
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-out);
+}
+
+.canvas-ruler-body {
+  fill: var(--sunken);
+  stroke-width: 1.25;
+  stroke-linejoin: round;
+}
+
+.canvas-ruler-edge {
+  stroke-width: 1.75;
+}
+
+.canvas-ruler-tick-major {
+  stroke-width: 1.5;
+}
+
+.canvas-ruler-tick-half {
+  stroke-width: 1.2;
+}
+
+.canvas-ruler-tick-minor {
+  stroke-width: 1;
+  stroke-opacity: 0.72;
+}
+
+.canvas-ruler-num {
+  fill: var(--text);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.canvas-ruler-unit {
+  fill: var(--text-soft);
+  font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
+}
+
+.canvas-shape-label {
+  fill: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1.2 var(--font-ui);
+}
+
+.canvas-label-solid {
+  fill: var(--surface);
+}
+
+.canvas-halo-label {
+  font: var(--weight-strong) var(--size-small) / 1.2 var(--font-ui);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.canvas-text {
+  font-family: var(--font-ui);
+  font-size: var(--size-small);
+  font-weight: var(--weight-medium);
+  font-variant-numeric: tabular-nums;
+}
+
+.canvas-text[data-size="sm"] {
+  font-size: var(--size-micro);
+}
+
+.canvas-text[data-size="lg"] {
+  font-size: var(--size-label);
+}
+
+.canvas-text[data-weight="bold"] {
+  font-weight: var(--weight-strong);
+}
+
+.canvas-text-badge {
+  stroke-width: 1.25;
+}
+
+.canvas-hit {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: transparent;
+  cursor: pointer;
+  transition: box-shadow var(--tint-time) var(--ease-out);
+}
+
+.canvas-hit:hover {
+  box-shadow: inset 0 0 0 1.5px var(--control-line);
+}
+
+.canvas-hit[data-selected="true"] {
+  box-shadow: inset 0 0 0 1.5px var(--choice-line);
+}
+
+.canvas-hit:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.canvas-interactive[data-selected="true"] .canvas-shape,
+.canvas-interactive[data-selected="true"] .canvas-text-badge,
+.canvas-interactive[data-selected="true"] .canvas-ruler-body {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 2.5;
+}
+
+.canvas-interactive[data-selected="true"] .canvas-label-solid {
+  fill: var(--choice-ink);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-stroke,
+.canvas-interactive[data-selected="true"] .canvas-wave,
+.canvas-interactive[data-selected="true"] .canvas-angle-stroke {
+  stroke-width: 3;
+}
+
+.canvas-interactive[data-selected="true"] .canvas-point {
+  stroke: var(--choice-line);
+  stroke-width: 3;
+}
+
+:root[data-motion="paused"] .canvas-shape,
+:root[data-motion="paused"] .canvas-stroke,
+:root[data-motion="paused"] .canvas-point,
+:root[data-motion="paused"] .canvas-hit {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas-shape,
+  .canvas-stroke,
+  .canvas-point,
+  .canvas-hit {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .canvas-panel-box,
+  .canvas-ruler-body,
+  .canvas-text-badge {
+    stroke: CanvasText;
+  }
+
+  .canvas-hit[data-selected="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}
+
+@media (max-width: 720px) {
+  .canvas-steps {
+    width: 100%;
+  }
+}
