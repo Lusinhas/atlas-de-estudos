@@ -75,6 +75,7 @@ export function Molecule(props: MoleculeProps) {
       alt={alt}
       caption={resolvedCaption}
       note={note}
+      noteKey={selectedId ?? "default"}
     >
       <div className="molecule-equation" data-mode={mode}>
         {entries.map((entry) => (

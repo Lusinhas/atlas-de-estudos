@@ -26,8 +26,8 @@ const typeNames: Record<CircuitComponentType, string> = {
 const halfSpans: Record<CircuitComponentType, number> = {
   wire: 0,
   resistor: 27,
-  battery: 5,
-  capacitor: 5,
+  battery: 6.5,
+  capacitor: 6.5,
   inductor: 28,
   bulb: 16,
   switch: 18,
@@ -40,7 +40,7 @@ const halfSpans: Record<CircuitComponentType, number> = {
 const clearances: Record<CircuitComponentType, number> = {
   wire: 14,
   resistor: 20,
-  battery: 23,
+  battery: 28,
   capacitor: 22,
   inductor: 20,
   bulb: 25,
@@ -112,8 +112,16 @@ export function CircuitSymbol({
       ? Math.max(0.45, (geometry.length - 10) / (baseSpan * 2))
       : 1;
   const effectiveSpan = round(baseSpan * scale);
-  const hasLeads = halfLen > effectiveSpan + 0.5;
+  const leftTrim =
+    component.type === "battery" ? 1.4 : component.type === "capacitor" ? 0.9 : 0;
+  const rightTrim =
+    component.type === "battery" || component.type === "capacitor" ? 0.9 : 0;
+  const leftEnd = round(-(effectiveSpan + leftTrim));
+  const rightStart = round(effectiveSpan + rightTrim);
+  const hasLeads = halfLen > effectiveSpan + Math.max(leftTrim, rightTrim) + 0.5;
   const boxHalf = Math.max(effectiveSpan + 7, 20);
+  const boxHalfY =
+    component.type === "battery" || component.type === "capacitor" ? 19 : 13;
   const circular =
     component.type === "bulb" ||
     component.type === "ammeter" ||
@@ -140,9 +148,9 @@ export function CircuitSymbol({
             <rect
               className="circuit-selection"
               x={-boxHalf}
-              y={-13}
+              y={-boxHalfY}
               width={boxHalf * 2}
-              height={26}
+              height={boxHalfY * 2}
               rx={6}
             />
           ))}
@@ -152,14 +160,14 @@ export function CircuitSymbol({
               className="circuit-conductor"
               x1={-halfLen}
               y1={0}
-              x2={-effectiveSpan}
+              x2={leftEnd}
               y2={0}
               strokeLinecap="round"
               strokeLinejoin="round"
             />
             <line
               className="circuit-conductor"
-              x1={effectiveSpan}
+              x1={rightStart}
               y1={0}
               x2={halfLen}
               y2={0}
@@ -438,15 +446,21 @@ function ComponentGlyph({
     case "battery":
       return (
         <>
-          <line className="circuit-battery-thick" x1={-5} y1={-7} x2={-5} y2={7} />
-          <line x1={5} y1={-15} x2={5} y2={15} />
+          <line
+            className="circuit-battery-thick"
+            x1={-6.5}
+            y1={-7.5}
+            x2={-6.5}
+            y2={7.5}
+          />
+          <line x1={6.5} y1={-15.5} x2={6.5} y2={15.5} />
         </>
       );
     case "capacitor":
       return (
         <>
-          <line x1={-5} y1={-14} x2={-5} y2={14} />
-          <line x1={5} y1={-14} x2={5} y2={14} />
+          <line x1={-6.5} y1={-14} x2={-6.5} y2={14} />
+          <line x1={6.5} y1={-14} x2={6.5} y2={14} />
         </>
       );
     case "inductor":
@@ -525,10 +539,10 @@ function BatteryPolarity({
 }) {
   const sideX = -geometry.nx;
   const sideY = -geometry.ny;
-  const plusX = round(geometry.midX + geometry.ux * 13 + sideX * 14);
-  const plusY = round(geometry.midY + geometry.uy * 13 + sideY * 14);
-  const minusX = round(geometry.midX - geometry.ux * 13 + sideX * 14);
-  const minusY = round(geometry.midY - geometry.uy * 13 + sideY * 14);
+  const plusX = round(geometry.midX + geometry.ux * 15 + sideX * 12);
+  const plusY = round(geometry.midY + geometry.uy * 15 + sideY * 12);
+  const minusX = round(geometry.midX - geometry.ux * 15 + sideX * 12);
+  const minusY = round(geometry.midY - geometry.uy * 15 + sideY * 12);
 
   return (
     <g className="circuit-polarity-group" fill={color}>

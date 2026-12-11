@@ -1,4 +1,13 @@
-import { type CSSProperties, type ReactNode, useId, useMemo, useState } from "react";
+import {
+  type CSSProperties,
+  type ReactNode,
+  useId,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
+import { reducedMotion } from "~/ui/motion";
 import { Frame } from "~/ui/visuals/shared";
 import { elementBounds } from "./geometry";
 import { type CanvasElement, type CanvasStep, parseCanvas } from "./parse";
@@ -7,6 +16,14 @@ import { CanvasDefs, CanvasGrid, CanvasPanels, CanvasShape } from "./shapes";
 export type CanvasProps = {
   item: unknown;
   caption?: ReactNode;
+};
+
+type ThumbRect = {
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+  instant: boolean;
 };
 
 export function Canvas({ item, caption }: CanvasProps) {
@@ -84,20 +101,14 @@ export function Canvas({ item, caption }: CanvasProps) {
     });
   }
 
+  const stepKey = spec.steps.map((step) => `${step.id}:${step.label}`).join("|");
   const stepTools = hasSteps ? (
-    <fieldset className="canvas-steps" aria-label="Etapas do desenho">
-      {spec.steps.map((step, index) => (
-        <button
-          key={step.id}
-          type="button"
-          className="visual-btn"
-          aria-pressed={index === stepIndex}
-          onClick={() => handleStep(index)}
-        >
-          {step.label}
-        </button>
-      ))}
-    </fieldset>
+    <CanvasSteps
+      key={stepKey}
+      steps={spec.steps}
+      stepIndex={stepIndex}
+      onStep={handleStep}
+    />
   ) : undefined;
 
   const noteContent = resolveNote(selectedElement, activeStep, interactiveElements);
@@ -185,6 +196,163 @@ export function Canvas({ item, caption }: CanvasProps) {
       </div>
     </Frame>
   );
+}
+
+function CanvasSteps({
+  steps,
+  stepIndex,
+  onStep,
+}: {
+  steps: CanvasStep[];
+  stepIndex: number;
+  onStep: (index: number) => void;
+}) {
+  const railRef = useRef<HTMLFieldSetElement>(null);
+  const [thumb, setThumb] = useState<ThumbRect | null>(null);
+  const [animated, setAnimated] = useState(false);
+
+  useLayoutEffect(() => {
+    const rail = railRef.current;
+
+    if (!rail) {
+      return;
+    }
+
+    const measure = () => {
+      const buttons = rail.querySelectorAll<HTMLButtonElement>(
+        ":scope > .canvas-step-btn",
+      );
+      const button = buttons[stepIndex];
+
+      if (!button) {
+        return;
+      }
+
+      const next = measureStepThumb(rail, button);
+
+      if (!next) {
+        return;
+      }
+
+      const instant = isMotionReduced();
+
+      setThumb((prev) =>
+        prev &&
+        prev.left === next.left &&
+        prev.top === next.top &&
+        prev.width === next.width &&
+        prev.height === next.height &&
+        prev.instant === instant
+          ? prev
+          : { ...next, instant },
+      );
+    };
+
+    measure();
+
+    if (typeof ResizeObserver === "undefined") {
+      return;
+    }
+
+    const observer = new ResizeObserver(measure);
+
+    observer.observe(rail);
+
+    for (const button of rail.querySelectorAll<HTMLButtonElement>(
+      ":scope > .canvas-step-btn",
+    )) {
+      observer.observe(button);
+    }
+
+    return () => observer.disconnect();
+  }, [stepIndex]);
+
+  useLayoutEffect(() => {
+    if (!thumb || animated) {
+      return;
+    }
+
+    if (typeof requestAnimationFrame !== "function") {
+      setAnimated(true);
+
+      return;
+    }
+
+    const frame = requestAnimationFrame(() => setAnimated(true));
+
+    return () => cancelAnimationFrame(frame);
+  }, [thumb, animated]);
+
+  const thumbStyle: CSSProperties | undefined = thumb
+    ? {
+        translate: `${thumb.left}px ${thumb.top}px`,
+        width: `${thumb.width}px`,
+        height: `${thumb.height}px`,
+        transition: thumb.instant ? "none" : undefined,
+      }
+    : undefined;
+
+  return (
+    <fieldset
+      ref={railRef}
+      className="canvas-steps"
+      aria-label="Etapas do desenho"
+      data-ready={thumb ? "true" : undefined}
+      data-animated={animated ? "true" : undefined}
+    >
+      <span className="canvas-steps-thumb" aria-hidden="true" style={thumbStyle} />
+      {steps.map((step, index) => (
+        <button
+          key={step.id}
+          type="button"
+          className="canvas-step-btn"
+          aria-pressed={index === stepIndex}
+          onClick={() => onStep(index)}
+        >
+          {step.label}
+        </button>
+      ))}
+    </fieldset>
+  );
+}
+
+function measureStepThumb(
+  rail: HTMLElement,
+  button: HTMLElement,
+): Omit<ThumbRect, "instant"> | null {
+  const width = button.offsetWidth;
+  const height = button.offsetHeight;
+
+  if (width <= 0 || height <= 0) {
+    return null;
+  }
+
+  if (button.offsetParent === rail) {
+    return {
+      left: button.offsetLeft,
+      top: button.offsetTop,
+      width,
+      height,
+    };
+  }
+
+  const railBox = rail.getBoundingClientRect();
+  const buttonBox = button.getBoundingClientRect();
+
+  return {
+    left: buttonBox.left - railBox.left - rail.clientLeft,
+    top: buttonBox.top - railBox.top - rail.clientTop,
+    width: buttonBox.width,
+    height: buttonBox.height,
+  };
+}
+
+function isMotionReduced(): boolean {
+  if (typeof matchMedia !== "function" || typeof document === "undefined") {
+    return false;
+  }
+
+  return reducedMotion();
 }
 
 function resolveNote(

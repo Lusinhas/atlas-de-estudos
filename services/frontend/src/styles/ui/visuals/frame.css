@@ -114,6 +114,10 @@
   cursor: not-allowed;
 }
 
+.visual-btn > .swap {
+  justify-items: center;
+}
+
 .visual-chip {
   position: relative;
   display: inline-flex;
@@ -368,6 +372,7 @@ canvas.visual-canvas[data-dragging="true"],
 }
 
 :root[data-motion="paused"] .visual-btn,
+:root[data-motion="paused"] .visual-btn > .swap > *,
 :root[data-motion="paused"] .visual-chip,
 :root[data-motion="paused"] .visual-note,
 :root[data-motion="paused"] .visual-note-body,
@@ -385,6 +390,7 @@ canvas.visual-canvas[data-dragging="true"],
 
 @media (prefers-reduced-motion: reduce) {
   .visual-btn,
+  .visual-btn > .swap > *,
   .visual-chip,
   .visual-note,
   .visual-note-body,

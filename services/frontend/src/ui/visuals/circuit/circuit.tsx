@@ -127,7 +127,20 @@ export function Circuit({ item, caption }: CircuitProps) {
         aria-pressed={!toolTargetClosed}
         onClick={handleToggleTool}
       >
-        {toolTargetClosed ? "Abrir chave" : "Fechar chave"}
+        <span className="swap">
+          <span
+            data-hidden={toolTargetClosed ? undefined : ""}
+            aria-hidden={!toolTargetClosed || undefined}
+          >
+            Abrir chave
+          </span>
+          <span
+            data-hidden={toolTargetClosed ? "" : undefined}
+            aria-hidden={toolTargetClosed || undefined}
+          >
+            Fechar chave
+          </span>
+        </span>
       </button>
     ) : undefined;
 
@@ -440,12 +453,14 @@ function componentHitStyle(
   }
 
   const span = Math.max(symbolHalfSpan(component.type) * 2 + 16, 44);
+  const heightSpan =
+    component.type === "battery" || component.type === "capacitor" ? 38 : 34;
 
   return {
     left: `${round((geometry.midX / width) * 100)}%`,
     top: `${round((geometry.midY / height) * 100)}%`,
     width: `${round((span / width) * 100)}cqw`,
-    height: `${round((34 / width) * 100)}cqw`,
+    height: `${round((heightSpan / width) * 100)}cqw`,
     transform: `translate(-50%, -50%) rotate(${round(geometry.angleRad)}rad)`,
   };
 }

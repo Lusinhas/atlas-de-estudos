@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Circuit, parseCircuit, segmentGeometry } from "~/ui/visuals/circuit";
+import { CircuitSymbol } from "~/ui/visuals/circuit/symbols";
 
 function renderCircuit(item: unknown, caption?: string) {
   return renderToStaticMarkup(createElement(Circuit, { item, caption }));
@@ -133,9 +134,20 @@ test("renders series and parallel circuit with battery, resistors, bulb, ammeter
 
   expect(closedHtml).toContain("visual-circuit");
   expect(closedHtml).toContain("Associação mista com chave");
-  expect(closedHtml).toContain("Abrir chave");
+  expect(closedHtml).toContain(
+    '<span class="swap"><span>Abrir chave</span><span data-hidden="" aria-hidden="true">Fechar chave</span></span>',
+  );
   expect(closedHtml).toContain("Chave fechada — circuito conduzindo.");
   expect(closedHtml).toContain('data-type="battery"');
+  expect(closedHtml).toContain(
+    '<line class="circuit-battery-thick" x1="-6.5" y1="-7.5" x2="-6.5" y2="7.5"></line>',
+  );
+  expect(closedHtml).toContain('<line x1="6.5" y1="-15.5" x2="6.5" y2="15.5"></line>');
+  expect(closedHtml).toContain('x2="-7.9"');
+  expect(closedHtml).toContain('x1="7.4"');
+  expect(closedHtml).toContain('x="88" y="127"');
+  expect(closedHtml).toContain('x="88" y="157"');
+  expect(closedHtml).toContain('x="48"');
   expect(closedHtml).toContain('data-type="resistor"');
   expect(closedHtml).toContain('data-type="bulb"');
   expect(closedHtml).toContain('data-type="ammeter"');
@@ -158,7 +170,9 @@ test("renders series and parallel circuit with battery, resistors, bulb, ammeter
     ),
   });
 
-  expect(openHtml).toContain("Fechar chave");
+  expect(openHtml).toContain(
+    '<span class="swap"><span data-hidden="" aria-hidden="true">Abrir chave</span><span>Fechar chave</span></span>',
+  );
   expect(openHtml).toContain("Chave aberta — ramo interrompido.");
   expect(openHtml).toContain('data-closed="false"');
   expect(openHtml).toContain('data-conducting="false"');
@@ -345,4 +359,55 @@ test("keeps neutral conductor lines separate from semantic glyphs and lights bul
   expect(darkHtml).not.toContain("circuit-bulb-lit");
   expect(darkHtml).not.toContain('fill="var(--visual-warning-soft)"');
   expect(darkHtml).toContain('data-conducting="false"');
+});
+
+test("trims capacitor leads cleanly and sizes selection box to fit tall plates", () => {
+  const parsed = parseCircuit({
+    components: [
+      { id: "bat", type: "battery", from: [0, 2], to: [0, 0], label: "E" },
+      { id: "cap", type: "capacitor", from: [0, 0], to: [2, 0], label: "C" },
+      { id: "res", type: "resistor", from: [2, 0], to: [2, 2], label: "R" },
+    ],
+  });
+
+  expect(parsed).not.toBeNull();
+
+  if (!parsed) {
+    return;
+  }
+
+  const renderSymbol = (index: number) => {
+    const component = parsed.components[index];
+    const geometry = segmentGeometry(component.from, component.to, parsed.layout);
+
+    return renderToStaticMarkup(
+      createElement(
+        "svg",
+        null,
+        createElement(CircuitSymbol, {
+          component,
+          geometry,
+          selected: true,
+          closed: true,
+        }),
+      ),
+    );
+  };
+
+  const batteryHtml = renderSymbol(0);
+  const capacitorHtml = renderSymbol(1);
+  const resistorHtml = renderSymbol(2);
+
+  expect(batteryHtml).toContain(
+    '<rect class="circuit-selection" x="-20" y="-19" width="40" height="38" rx="6"></rect>',
+  );
+  expect(capacitorHtml).toContain(
+    '<rect class="circuit-selection" x="-20" y="-19" width="40" height="38" rx="6"></rect>',
+  );
+  expect(capacitorHtml).toContain('<line x1="-6.5" y1="-14" x2="-6.5" y2="14"></line>');
+  expect(capacitorHtml).toContain('<line x1="6.5" y1="-14" x2="6.5" y2="14"></line>');
+  expect(capacitorHtml).toContain('x2="-7.4"');
+  expect(capacitorHtml).toContain('x1="7.4"');
+  expect(resistorHtml).toContain('y="-13"');
+  expect(resistorHtml).toContain('height="26"');
 });

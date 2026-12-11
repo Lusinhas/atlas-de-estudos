@@ -113,6 +113,8 @@ function MindmapStage({ title, caption, alt, layoutMode, root }: StageProps) {
       </>
     ) : undefined;
 
+  const stageKey = useMemo(() => [...collapsed].sort().join(","), [collapsed]);
+
   return (
     <Frame
       kind="mindmap"
@@ -120,7 +122,9 @@ function MindmapStage({ title, caption, alt, layoutMode, root }: StageProps) {
       caption={caption}
       alt={alt ?? root.label}
       tools={tools}
+      stageKey={stageKey}
       note={formatNote(selected, totalTopics)}
+      noteKey={activeId}
     >
       <MindmapGraph
         layout={layout}

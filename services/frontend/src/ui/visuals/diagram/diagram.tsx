@@ -102,10 +102,27 @@ export function Diagram({ item, caption }: DiagramProps) {
         aria-pressed={showResultant}
         onClick={() => setResultantState({ item, value: !showResultant })}
       >
-        {showResultant ? "Ocultar resultante" : "Mostrar resultante"}
+        <span className="swap">
+          <span
+            data-hidden={showResultant ? undefined : ""}
+            aria-hidden={!showResultant || undefined}
+          >
+            Ocultar resultante
+          </span>
+          <span
+            data-hidden={showResultant ? "" : undefined}
+            aria-hidden={showResultant || undefined}
+          >
+            Mostrar resultante
+          </span>
+        </span>
       </button>
     ) : undefined;
 
+  const activeNoteId =
+    parsed.layout === "vectors" && selectedId === "resultant" && !showResultant
+      ? null
+      : selectedId;
   const note = resolveNote(parsed, selectedId, showResultant);
 
   return (
@@ -116,6 +133,7 @@ export function Diagram({ item, caption }: DiagramProps) {
       caption={resolvedCaption}
       tools={tools}
       note={note}
+      noteKey={activeNoteId ?? "default"}
     >
       {parsed.layout === "flow" && (
         <FlowDiagram data={parsed.data} selectedId={selectedId} onSelect={select} />

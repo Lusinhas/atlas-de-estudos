@@ -1,3 +1,15 @@
+.visual-circuit .visual-btn > .swap {
+  justify-items: center;
+}
+
+.visual-circuit .visual-btn > .swap > :first-child {
+  font-weight: var(--weight-medium);
+}
+
+.visual-circuit .visual-btn > .swap > :last-child {
+  font-weight: var(--weight-strong);
+}
+
 .circuit-empty {
   margin: 0;
   padding: var(--space-6) var(--space-4);
@@ -36,7 +48,7 @@
 }
 
 .circuit-battery-thick {
-  stroke-width: 3.2;
+  stroke-width: 3.4;
   transition: stroke-width var(--tint-time) var(--ease-out);
 }
 
@@ -52,7 +64,7 @@
 }
 
 .circuit-component[data-hovered="true"] .circuit-battery-thick {
-  stroke-width: 3.8;
+  stroke-width: 4;
 }
 
 .circuit-body {
@@ -201,7 +213,7 @@
 }
 
 .circuit-polarity {
-  font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
 }
 
 .circuit-currents {

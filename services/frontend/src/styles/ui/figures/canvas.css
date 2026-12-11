@@ -7,14 +7,80 @@
 }
 
 .canvas-steps {
+  position: relative;
+  isolation: isolate;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-1);
-  margin: 0;
-  padding: 0;
-  border: 0;
+  gap: 2px;
   min-inline-size: 0;
+  margin: 0;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.canvas-steps-thumb {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  border-radius: calc(var(--radius-m) - 2px);
+  background: var(--choice);
+  box-shadow: var(--depth-key);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.canvas-steps[data-ready="true"] > .canvas-steps-thumb {
+  opacity: 1;
+}
+
+.canvas-steps[data-animated="true"] > .canvas-steps-thumb {
+  transition:
+    translate var(--duration-slow) var(--ease-snap),
+    width var(--duration-slow) var(--ease-snap),
+    height var(--duration-slow) var(--ease-snap),
+    opacity var(--duration-quick) var(--ease-out);
+}
+
+.canvas-step-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-width: 0;
+  min-height: 30px;
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: calc(var(--radius-m) - 2px);
+  background: none;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-ui);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.canvas-step-btn:hover {
+  color: var(--text);
+}
+
+.canvas-step-btn[aria-pressed="true"] {
+  --tint-time: var(--duration-instant);
+  color: var(--choice-ink);
+}
+
+.canvas-steps:not([data-ready="true"]) > .canvas-step-btn[aria-pressed="true"] {
+  background: var(--choice);
+  box-shadow: var(--depth-key);
+}
+
+.canvas-step-btn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 0;
 }
 
 .canvas-stage {
@@ -454,6 +520,9 @@
   animation: none;
 }
 
+:root[data-motion="paused"] .canvas-steps-thumb,
+:root[data-motion="paused"] .canvas-steps[data-animated="true"] > .canvas-steps-thumb,
+:root[data-motion="paused"] .canvas-step-btn,
 :root[data-motion="paused"] .canvas-shape,
 :root[data-motion="paused"] .canvas-stroke,
 :root[data-motion="paused"] .canvas-wave,
@@ -478,6 +547,9 @@
     animation: none;
   }
 
+  .canvas-steps-thumb,
+  .canvas-steps[data-animated="true"] > .canvas-steps-thumb,
+  .canvas-step-btn,
   .canvas-shape,
   .canvas-stroke,
   .canvas-wave,
@@ -497,6 +569,19 @@
 }
 
 @media (forced-colors: active) {
+  .canvas-steps {
+    border-color: CanvasText;
+  }
+
+  .canvas-steps-thumb {
+    display: none;
+  }
+
+  .canvas-step-btn[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+
   .canvas-shape,
   .canvas-ruler-group {
     filter: none;
@@ -518,6 +603,12 @@
   .canvas-interactive[data-selected="true"] .canvas-eye-lid,
   .canvas-interactive[data-selected="true"] .canvas-point {
     stroke: Highlight;
+  }
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .canvas-step-btn {
+    min-height: 44px;
   }
 }
 

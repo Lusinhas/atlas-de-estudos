@@ -83,6 +83,7 @@ export function Graph(props: GraphProps) {
       caption={resolvedCaption}
       tools={tools}
       note={note}
+      noteKey={selectedId ?? "default"}
       className={`visual-graph-${parsed.layout}`}
     >
       {parsed.layout === "network" && (
