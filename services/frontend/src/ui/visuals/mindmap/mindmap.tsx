@@ -21,21 +21,27 @@ export type MindmapProps = {
   root?: unknown;
 };
 
-export function Mindmap(props: MindmapProps) {
-  const source = props.item !== undefined ? props.item : props;
-  const parsed = useMemo(() => parseMindmap(source), [source]);
+export function Mindmap({ item, title, caption, alt, layout, root }: MindmapProps) {
+  const rawCaption =
+    item === undefined && typeof caption === "string" ? caption : undefined;
+  const parsed = useMemo(
+    () =>
+      parseMindmap(
+        item !== undefined ? item : { title, caption: rawCaption, alt, layout, root },
+      ),
+    [item, title, rawCaption, alt, layout, root],
+  );
 
   if (!parsed) {
     return null;
   }
 
-  const caption = hasNode(props.caption) ? props.caption : parsed.caption;
+  const resolvedCaption = hasNode(caption) ? caption : parsed.caption;
 
   return (
     <MindmapStage
-      key={parsed.root.id}
       title={parsed.title}
-      caption={caption}
+      caption={resolvedCaption}
       alt={parsed.alt}
       layoutMode={parsed.layout}
       root={parsed.root}
@@ -52,21 +58,33 @@ type StageProps = {
 };
 
 function MindmapStage({ title, caption, alt, layoutMode, root }: StageProps) {
+  const [prevRoot, setPrevRoot] = useState(root);
   const [collapsed, setCollapsed] = useState<Set<string>>(() => collectCollapsed(root));
   const [selectedId, setSelectedId] = useState<string>(() => root.id);
+  let activeCollapsed = collapsed;
+  let pendingSelected = selectedId;
+
+  if (prevRoot !== root) {
+    activeCollapsed = collectCollapsed(root);
+    pendingSelected = root.id;
+    setPrevRoot(root);
+    setCollapsed(activeCollapsed);
+    setSelectedId(pendingSelected);
+  }
+
   const layout = useMemo(
-    () => buildLayout(root, collapsed, layoutMode),
-    [root, collapsed, layoutMode],
+    () => buildLayout(root, activeCollapsed, layoutMode),
+    [root, activeCollapsed, layoutMode],
   );
   const visibleIds = useMemo(
     () => new Set(layout.nodes.map((node) => node.id)),
     [layout.nodes],
   );
-  const activeId = visibleIds.has(selectedId) ? selectedId : root.id;
+  const activeId = visibleIds.has(pendingSelected) ? pendingSelected : root.id;
   const selected = findNode(root, activeId) ?? root;
   const branchIds = useMemo(() => collectBranches(root), [root]);
   const allBranchesCollapsed =
-    branchIds.length > 0 && branchIds.every((id) => collapsed.has(id));
+    branchIds.length > 0 && branchIds.every((id) => activeCollapsed.has(id));
   const totalTopics = useMemo(() => countDescendants(root), [root]);
 
   function toggleNode(id: string) {
@@ -97,7 +115,7 @@ function MindmapStage({ title, caption, alt, layoutMode, root }: StageProps) {
         <button
           type="button"
           className="visual-btn"
-          disabled={collapsed.size === 0}
+          disabled={activeCollapsed.size === 0}
           onClick={expandAll}
         >
           Expandir tudo
@@ -113,7 +131,10 @@ function MindmapStage({ title, caption, alt, layoutMode, root }: StageProps) {
       </>
     ) : undefined;
 
-  const stageKey = useMemo(() => [...collapsed].sort().join(","), [collapsed]);
+  const stageKey = useMemo(
+    () => [...activeCollapsed].sort().join(","),
+    [activeCollapsed],
+  );
 
   return (
     <Frame
@@ -136,7 +157,7 @@ function MindmapStage({ title, caption, alt, layoutMode, root }: StageProps) {
       />
       <MindmapList
         root={root}
-        collapsedIds={collapsed}
+        collapsedIds={activeCollapsed}
         selectedId={activeId}
         title={title}
         onSelect={setSelectedId}

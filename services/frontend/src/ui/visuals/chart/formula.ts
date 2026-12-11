@@ -9,6 +9,7 @@ type Token =
 
 const constants: Record<string, number> = { pi: Math.PI, e: Math.E };
 const blocked = new Set(["constructor", "__proto__", "prototype"]);
+const maxDepth = 64;
 const tokenPattern =
   /\s+|([a-zA-Z_][a-zA-Z0-9_]*)|(\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|\.\d+(?:[eE][+-]?\d+)?)|([+\-*/^()])/gy;
 
@@ -103,9 +104,16 @@ class Parser {
       return base;
     }
 
+    if (this.depth >= maxDepth) {
+      return null;
+    }
+
     this.pos += 1;
+    this.depth += 1;
 
     const exponent = this.unary();
+
+    this.depth -= 1;
 
     if (!exponent) {
       return null;
@@ -119,7 +127,7 @@ class Parser {
   }
 
   private atom(): Evaluator | null {
-    if (this.depth > 64) {
+    if (this.depth > maxDepth) {
       return null;
     }
 

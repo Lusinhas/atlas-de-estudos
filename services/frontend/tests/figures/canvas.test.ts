@@ -636,8 +636,9 @@ test("supports stroke:false, opaque soft fills, dot grid, calm ink strokes and t
   expect(spec.elements[3].type === "circle" && spec.elements[3].stroke).toBe(false);
   expect(spec.elements[4].type === "ellipse" && spec.elements[4].stroke).toBe(false);
 
-  expect(html).toContain('<g class="canvas-grid"><circle');
-  expect(html).toContain('r="1.05"');
+  expect(html).toMatch(
+    /<g class="canvas-grid"><defs><pattern id="canvas-grid-[^"]+" x="20" y="20" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1\.05"><\/circle><\/pattern><\/defs><rect x="20" y="20" width="560" height="240" fill="url\(#canvas-grid-[^"]+\)"><\/rect><\/g>/,
+  );
   expect(html).not.toContain('<g class="canvas-grid"><line');
   expect(html).toContain('stroke="none"');
   expect(html).toContain('fill="var(--raised)" stroke="var(--control-line)"');
@@ -655,6 +656,21 @@ test("supports stroke:false, opaque soft fills, dot grid, calm ink strokes and t
   expect(html).toContain(
     'fill="color-mix(in srgb, var(--visual-accent) 24%, var(--raised))"',
   );
+
+  const pairHtml = renderToStaticMarkup(
+    createElement(
+      "div",
+      null,
+      createElement(Canvas, { item: input }),
+      createElement(Canvas, { item: input }),
+    ),
+  );
+  const patternIds = [...pairHtml.matchAll(/<pattern id="(canvas-grid-[^"]+)"/g)].map(
+    (match) => match[1],
+  );
+
+  expect(patternIds).toHaveLength(2);
+  expect(patternIds[0]).not.toBe(patternIds[1]);
 });
 
 test("renders empty fallback for missing or invalid canvas inputs", () => {

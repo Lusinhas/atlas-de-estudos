@@ -411,3 +411,42 @@ test("trims capacitor leads cleanly and sizes selection box to fit tall plates",
   expect(resistorHtml).toContain('y="-13"');
   expect(resistorHtml).toContain('height="26"');
 });
+
+test("treats switch with id toString or __proto__ and closed false as open", () => {
+  const html = renderCircuit({
+    title: "Chaves com identificadores reservados",
+    components: [
+      { id: "bat", type: "battery", from: [0, 2], to: [0, 0], label: "E" },
+      {
+        id: "toString",
+        type: "switch",
+        from: [0, 0],
+        to: [2, 0],
+        label: "S1",
+        closed: false,
+      },
+      {
+        id: "__proto__",
+        type: "switch",
+        from: [2, 0],
+        to: [2, 2],
+        label: "S2",
+        closed: false,
+      },
+      { id: "lamp", type: "bulb", from: [2, 2], to: [0, 2], label: "L1" },
+    ],
+  });
+
+  expect(html).toContain(
+    'data-component="toString" data-type="switch" data-closed="false"',
+  );
+  expect(html).toContain(
+    'data-component="__proto__" data-type="switch" data-closed="false"',
+  );
+  expect(html).not.toContain('data-closed="true"');
+  expect(html).toContain('data-conducting="false"');
+  expect(html).toContain("Chave S1 (aberta)");
+  expect(html).toContain("Chave S2 (aberta)");
+  expect(html).toContain("Chave aberta — ramo interrompido.");
+  expect(html).toContain("Fechar chave");
+});

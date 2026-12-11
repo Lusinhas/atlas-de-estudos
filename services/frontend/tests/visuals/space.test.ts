@@ -2,7 +2,9 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { span, stride } from "~/ui/scene/geometry";
+import type { Model as ModelKey } from "~/ui/scene/presets";
 import { assemble, Space } from "~/ui/visuals/space";
+import { mountSpace } from "~/ui/visuals/space/engine";
 import { projectFallback } from "~/ui/visuals/space/fallback";
 
 function collectPoints(surface: Float32Array, lines: Float32Array) {
@@ -221,4 +223,147 @@ test("renderiza Space em SSR com controles, fallback SVG, etiquetas e legenda", 
   );
   expect(idleMarkup).toContain("Girar");
   expect(idleMarkup).toContain('aria-pressed="false"');
+});
+
+test("interrompe requestAnimationFrame quando a predefinição falha ao carregar", async () => {
+  const names = [
+    "document",
+    "matchMedia",
+    "ResizeObserver",
+    "IntersectionObserver",
+    "MutationObserver",
+    "requestAnimationFrame",
+    "cancelAnimationFrame",
+  ] as const;
+  const saved = names.map((name) => Object.getOwnPropertyDescriptor(globalThis, name));
+  const queued = new Map<number, FrameRequestCallback>();
+  const cancelled: number[] = [];
+  let nextHandle = 0;
+  let scheduledCount = 0;
+
+  class StubObserver {
+    observe() {}
+    disconnect() {}
+  }
+
+  const fakeGl = {
+    DEPTH_TEST: 0x0b71,
+    ONE: 1,
+    ONE_MINUS_SRC_ALPHA: 0x0303,
+    VERTEX_SHADER: 0x8b31,
+    FRAGMENT_SHADER: 0x8b30,
+    LINK_STATUS: 0x8b82,
+    isContextLost: () => false,
+    getExtension: () => null,
+    createProgram: () => ({}),
+    createShader: () => ({}),
+    shaderSource: () => {},
+    compileShader: () => {},
+    attachShader: () => {},
+    bindAttribLocation: () => {},
+    linkProgram: () => {},
+    getProgramParameter: () => true,
+    getUniformLocation: () => ({}),
+    createBuffer: () => ({}),
+    enable: () => {},
+    blendFunc: () => {},
+    clearColor: () => {},
+  };
+
+  const fakeCanvas = {
+    width: 320,
+    height: 200,
+    clientWidth: 320,
+    clientHeight: 200,
+    getContext: () => fakeGl,
+    addEventListener: () => {},
+    removeEventListener: () => {},
+    setAttribute: () => {},
+  } as unknown as HTMLCanvasElement;
+
+  const overrides: Record<string, unknown> = {
+    document: { documentElement: { dataset: {} } },
+    matchMedia: () => ({
+      matches: false,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    }),
+    ResizeObserver: StubObserver,
+    IntersectionObserver: StubObserver,
+    MutationObserver: StubObserver,
+    requestAnimationFrame: (callback: FrameRequestCallback) => {
+      scheduledCount += 1;
+      nextHandle += 1;
+      queued.set(nextHandle, callback);
+
+      return nextHandle;
+    },
+    cancelAnimationFrame: (handle: number) => {
+      cancelled.push(handle);
+      queued.delete(handle);
+    },
+  };
+
+  for (const [name, value] of Object.entries(overrides)) {
+    Object.defineProperty(globalThis, name, { configurable: true, value });
+  }
+
+  let failCount = 0;
+  let controller: ReturnType<typeof mountSpace> | null = null;
+
+  try {
+    controller = mountSpace(
+      fakeCanvas,
+      {
+        shape: { surface: new Float32Array(0), lines: new Float32Array(0) },
+        preset: "inexistente" as unknown as ModelKey,
+        floor: false,
+        view: { yaw: 0, pitch: 0.3, zoom: 1 },
+        spinning: true,
+        labels: [],
+      },
+      {
+        onFail: () => {
+          failCount += 1;
+        },
+      },
+    );
+
+    controller.setView({ yaw: 0.5, pitch: 0.3, zoom: 1 });
+    expect(scheduledCount).toBe(1);
+
+    const firstTick = queued.get(1);
+
+    queued.delete(1);
+    firstTick?.(16);
+    expect(scheduledCount).toBe(1);
+
+    controller.setView({ yaw: 0.8, pitch: 0.3, zoom: 1 });
+    expect(scheduledCount).toBe(2);
+
+    await new Promise((resolve) => setTimeout(resolve, 0));
+
+    expect(failCount).toBe(1);
+    expect(cancelled).toContain(2);
+    expect(queued.size).toBe(0);
+
+    controller.setView({ yaw: 1.2, pitch: 0.3, zoom: 1 });
+    controller.setSpinning(false);
+    controller.setSpinning(true);
+
+    expect(scheduledCount).toBe(2);
+    expect(queued.size).toBe(0);
+  } finally {
+    controller?.dispose();
+
+    names.forEach((name, index) => {
+      const descriptor = saved[index];
+
+      if (descriptor) {
+        Object.defineProperty(globalThis, name, descriptor);
+      } else {
+        Reflect.deleteProperty(globalThis, name);
+      }
+    });
+  }
 });

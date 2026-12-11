@@ -229,6 +229,8 @@
 }
 
 .molecule-species-btn {
+  justify-content: center;
+  min-height: var(--control-compact);
   border: 1px solid var(--line-strong);
   background: var(--surface);
   color: var(--text);
@@ -386,6 +388,22 @@
   .molecule-hit[aria-pressed="true"] {
     outline: 2px solid Highlight;
     outline-offset: -2px;
+  }
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .molecule-species-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .molecule-atom-hit {
+    min-width: 1.75rem;
+    min-height: 1.75rem;
+  }
+
+  .molecule-bond-hit {
+    min-height: 1.75rem;
   }
 }
 

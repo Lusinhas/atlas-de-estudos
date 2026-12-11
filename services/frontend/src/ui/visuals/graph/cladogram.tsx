@@ -94,7 +94,11 @@ export function parseCladogram(source: Record<string, unknown>): CladogramData |
 }
 
 export function collectClade(root: CladoNode, targetId: string): CladeSummary | null {
-  const located = locateNode(root, targetId, "c");
+  if (!root || typeof root !== "object") {
+    return null;
+  }
+
+  const located = locateNode(root, targetId, "c", new WeakSet());
 
   if (!located) {
     return null;
@@ -105,7 +109,15 @@ export function collectClade(root: CladoNode, targetId: string): CladeSummary | 
   const traits: string[] = [];
   const seenTraits = new Set<string>();
 
-  walkSubtree(located.node, located.id, nodeIds, taxa, traits, seenTraits);
+  walkSubtree(
+    located.node,
+    located.id,
+    nodeIds,
+    taxa,
+    traits,
+    seenTraits,
+    new WeakSet(),
+  );
 
   return {
     ancestorId: located.id,
@@ -470,7 +482,14 @@ function locateNode(
   node: CladoNode,
   targetId: string,
   fallbackId: string,
+  visited: WeakSet<object>,
 ): { node: CladoNode; id: string } | null {
+  if (visited.has(node)) {
+    return null;
+  }
+
+  visited.add(node);
+
   const id = node.id?.trim() ? node.id.trim() : fallbackId;
 
   if (id === targetId) {
@@ -480,7 +499,11 @@ function locateNode(
   const children = node.children ?? [];
 
   for (const [index, child] of children.entries()) {
-    const found = locateNode(child, targetId, `${id}-${index}`);
+    if (!child || typeof child !== "object") {
+      continue;
+    }
+
+    const found = locateNode(child, targetId, `${id}-${index}`, visited);
 
     if (found) {
       return found;
@@ -497,7 +520,13 @@ function walkSubtree(
   taxa: string[],
   traits: string[],
   seenTraits: Set<string>,
+  visited: WeakSet<object>,
 ) {
+  if (visited.has(node)) {
+    return;
+  }
+
+  visited.add(node);
   nodeIds.push(id);
 
   if (node.trait && !seenTraits.has(node.trait)) {
@@ -506,29 +535,42 @@ function walkSubtree(
   }
 
   const children = node.children ?? [];
-
-  if (children.length === 0) {
-    taxa.push(node.label?.trim() ? node.label.trim() : id);
-    return;
-  }
+  let visitedChild = false;
 
   for (const [index, child] of children.entries()) {
+    if (!child || typeof child !== "object" || visited.has(child)) {
+      continue;
+    }
+
+    visitedChild = true;
+
     const childId = child.id?.trim() ? child.id.trim() : `${id}-${index}`;
 
-    walkSubtree(child, childId, nodeIds, taxa, traits, seenTraits);
+    walkSubtree(child, childId, nodeIds, taxa, traits, seenTraits, visited);
+  }
+
+  if (!visitedChild) {
+    taxa.push(node.label?.trim() ? node.label.trim() : id);
   }
 }
 
 function findParsedNode(
   node: ParsedCladoNode,
   targetId: string,
+  visited: WeakSet<object> = new WeakSet(),
 ): ParsedCladoNode | null {
+  if (visited.has(node)) {
+    return null;
+  }
+
+  visited.add(node);
+
   if (node.id === targetId) {
     return node;
   }
 
   for (const child of node.children) {
-    const found = findParsedNode(child, targetId);
+    const found = findParsedNode(child, targetId, visited);
 
     if (found) {
       return found;

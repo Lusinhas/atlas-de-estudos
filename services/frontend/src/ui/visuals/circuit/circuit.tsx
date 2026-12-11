@@ -39,13 +39,13 @@ export function Circuit({ item, caption }: CircuitProps) {
   const [hovered, setHovered] = useState<{ item: unknown; id: string } | null>(null);
   const [switchState, setSwitchState] = useState<{
     item: unknown;
-    values: Record<string, boolean>;
+    values: Map<string, boolean>;
   } | null>(null);
   const selectedId =
     selection !== null && selection.item === item ? selection.id : null;
   const hoveredId = hovered !== null && hovered.item === item ? hovered.id : null;
   const overrides =
-    switchState !== null && switchState.item === item ? switchState.values : {};
+    switchState !== null && switchState.item === item ? switchState.values : null;
 
   if (!parsed) {
     return (
@@ -57,7 +57,7 @@ export function Circuit({ item, caption }: CircuitProps) {
 
   const switches = parsed.components.filter((component) => component.type === "switch");
   const isClosed = (component: CircuitComponent) =>
-    overrides[component.id] ?? component.closed ?? true;
+    overrides?.get(component.id) ?? component.closed ?? true;
   const activeSwitch =
     switches.find((component) => component.id === selectedId) ?? switches[0];
   const allSwitchesClosed = switches.every((component) => isClosed(component));
@@ -70,11 +70,10 @@ export function Circuit({ item, caption }: CircuitProps) {
 
   const toggleSingleSwitch = (component: CircuitComponent) => {
     const nextValue = !isClosed(component);
+    const nextValues = new Map(overrides ?? undefined);
 
-    setSwitchState({
-      item,
-      values: { ...overrides, [component.id]: nextValue },
-    });
+    nextValues.set(component.id, nextValue);
+    setSwitchState({ item, values: nextValues });
     setSelection({ item, id: component.id });
   };
 
@@ -86,10 +85,10 @@ export function Circuit({ item, caption }: CircuitProps) {
     }
 
     const nextValue = !allSwitchesClosed;
-    const nextValues: Record<string, boolean> = { ...overrides };
+    const nextValues = new Map(overrides ?? undefined);
 
     for (const component of switches) {
-      nextValues[component.id] = nextValue;
+      nextValues.set(component.id, nextValue);
     }
 
     setSwitchState({ item, values: nextValues });

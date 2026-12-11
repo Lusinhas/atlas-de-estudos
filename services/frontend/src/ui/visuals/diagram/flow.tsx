@@ -166,7 +166,7 @@ function DagDiagram({
         return;
       }
 
-      const boxes: Record<string, Box> = {};
+      const boxes: Record<string, Box> = Object.create(null);
       const buttons = element.querySelectorAll<HTMLElement>("[data-step-id]");
 
       for (const button of buttons) {
@@ -204,12 +204,11 @@ function DagDiagram({
 
   const width = measured?.width ?? fallbackWidth;
   const height = measured?.height ?? fallbackHeight;
+  const edgeEntries = keyedEdges(data.edges);
 
   const boxOf = (id: string): Box => {
-    const actual = measured?.boxes[id];
-
-    if (actual) {
-      return actual;
+    if (measured && Object.hasOwn(measured.boxes, id)) {
+      return measured.boxes[id];
     }
 
     const pos = positions.get(id) ?? { col: 0, row: 0, count: 1 };
@@ -248,7 +247,7 @@ function DagDiagram({
               <path d="M 1 1.5 L 9.2 5 L 1 8.5 L 2.8 5 z" fill="var(--control-line)" />
             </marker>
           </defs>
-          {data.edges.map((edge) => {
+          {edgeEntries.map(({ key, edge }) => {
             const fromPos = positions.get(edge.from);
             const toPos = positions.get(edge.to);
             const fromBox = boxOf(edge.from);
@@ -256,7 +255,7 @@ function DagDiagram({
             const curve = dagCurve(fromBox, toBox, fromPos?.col ?? 0, toPos?.col ?? 1);
 
             return (
-              <g key={`${edge.from}->${edge.to}`}>
+              <g key={key}>
                 <path
                   d={curve.path}
                   fill="none"
@@ -651,6 +650,19 @@ function mapPositions(layers: FlowStep[][]) {
   });
 
   return map;
+}
+
+function keyedEdges(edges: FlowEdge[]) {
+  const counts = new Map<string, number>();
+
+  return edges.map((edge) => {
+    const base = `${edge.from}->${edge.to}`;
+    const occurrence = counts.get(base) ?? 0;
+
+    counts.set(base, occurrence + 1);
+
+    return { key: `${base}-${occurrence}`, edge };
+  });
 }
 
 function dagCurve(from: Box, to: Box, fromCol: number, toCol: number) {

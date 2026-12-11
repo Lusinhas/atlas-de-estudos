@@ -1,6 +1,6 @@
 import { Icon } from "~/ui/elements";
 import { formatNumber, toneColor } from "~/ui/visuals/shared";
-import type { ChartControl, PlottedSeries } from "./layout";
+import { type ChartControl, type PlottedSeries, readVar } from "./layout";
 
 type ControlsProps = {
   controls: ChartControl[];
@@ -31,7 +31,7 @@ export function Controls({ controls, values, onChange }: ControlsProps) {
   return (
     <div className="chart-controls">
       {controls.map((control) => {
-        const current = values[control.name] ?? control.value;
+        const current = readVar(values, control.name, control.value);
         const unit = control.unit ? ` ${control.unit}` : "";
 
         return (

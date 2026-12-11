@@ -2,7 +2,14 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Chart, compile } from "~/ui/visuals/chart";
-import { computeChart, parseChart } from "~/ui/visuals/chart/layout";
+import { Controls } from "~/ui/visuals/chart/controls";
+import {
+  computeChart,
+  initialVars,
+  parseChart,
+  readVar,
+  withVar,
+} from "~/ui/visuals/chart/layout";
 
 test("compiles arithmetic, precedence, powers, and dynamic parameters", () => {
   const quadratic = compile("2*x^2 - 3*x + 1");
@@ -352,4 +359,123 @@ test("renders friendly empty state when chart has no valid series or bars", () =
   expect(markup).toContain("Gráfico vazio");
   expect(markup).toContain("Nenhum dado disponível para exibir o gráfico.");
   expect(markup).not.toContain("<svg");
+});
+
+test("rejects deeply nested power chains beyond the recursion depth limit", () => {
+  const deepPowers = `${"2^".repeat(999)}2`;
+  const overLimit = `${"2^".repeat(65)}2`;
+  const mixedNesting = `${"(".repeat(40)}${"2^".repeat(30)}2${")".repeat(40)}`;
+
+  for (const source of [deepPowers, overLimit, mixedNesting]) {
+    expect(() => compile(source)).not.toThrow();
+    expect(compile(source)).toBeNull();
+  }
+
+  expect(compile("2^3^2")?.({})).toBe(512);
+});
+
+test("guards vars and controls against Object.prototype keys", () => {
+  expect(Number.isNaN(compile("toString")?.({}))).toBe(true);
+  expect(compile("toString + 1")?.({ toString: 4 })).toBe(5);
+  expect(readVar({}, "toString", 3)).toBe(3);
+
+  const spec = parseChart({
+    series: [{ label: "Reta", expression: "toString*x" }],
+    controls: [
+      { name: "__proto__", label: "Proto", min: 0, max: 10, value: 2 },
+      { name: "constructor", label: "Ctor", min: 0, max: 10, value: 2 },
+      { name: "prototype", label: "Type", min: 0, max: 10, value: 2 },
+      { name: "toString", label: "Escala", min: 0, max: 10, step: 1, value: 3 },
+    ],
+  });
+
+  expect(spec.controls.map((control) => control.name)).toEqual(["toString"]);
+
+  const vars = initialVars(spec.controls);
+  const updated = withVar(vars, "__proto__", 9);
+
+  expect(Object.getPrototypeOf(vars)).toBeNull();
+  expect(Object.getPrototypeOf(updated)).toBeNull();
+  expect(Object.hasOwn(updated, "__proto__")).toBe(false);
+  expect(Object.getOwnPropertyDescriptor(updated, "toString")?.value).toBe(3);
+  expect(readVar(updated, "toString", 0)).toBe(3);
+
+  const controlsMarkup = renderToStaticMarkup(
+    createElement(Controls, {
+      controls: spec.controls,
+      values: {},
+      onChange: () => {},
+    }),
+  );
+
+  expect(controlsMarkup).toContain('value="3"');
+  expect(controlsMarkup).toContain("<output>3</output>");
+  expect(controlsMarkup).not.toContain("function");
+
+  const chartMarkup = renderToStaticMarkup(
+    createElement(Chart, {
+      item: {
+        title: "Variável protegida",
+        controls: [{ name: "toString", label: "Fator", min: 0, max: 5, value: 2 }],
+        series: [{ label: "f(x)", expression: "toString * x" }],
+      },
+    }),
+  );
+
+  expect(chartMarkup).toContain("Variável protegida");
+  expect(chartMarkup).toContain("<output>2</output>");
+  expect(chartMarkup).not.toContain("Restaurar");
+});
+
+test("deduplicates repeated control names while keeping the first valid control", () => {
+  const spec = parseChart({
+    series: [{ label: "f(x)", expression: "a*x + b" }],
+    controls: [
+      { name: "a", label: "Primeiro A", min: 0, max: 10, value: 2 },
+      { name: "a", label: "Duplicado A", min: 0, max: 20, value: 8 },
+      { name: "b", label: "Inválido B", min: 10, max: 5, value: 6 },
+      { name: "b", label: "Válido B", min: -5, max: 5, value: 1 },
+      { name: "b", label: "Duplicado B", min: -2, max: 2, value: 0 },
+    ],
+  });
+
+  expect(spec.controls).toHaveLength(2);
+  expect(spec.controls[0]?.name).toBe("a");
+  expect(spec.controls[0]?.label).toBe("Primeiro A");
+  expect(spec.controls[0]?.value).toBe(2);
+  expect(spec.controls[1]?.name).toBe("b");
+  expect(spec.controls[1]?.label).toBe("Válido B");
+  expect(spec.controls[1]?.value).toBe(1);
+});
+
+test("clips out-of-range bars inside the plot clipPath without clipping bar labels", () => {
+  const markup = renderToStaticMarkup(
+    createElement(Chart, {
+      item: {
+        title: "Barras recortadas",
+        yRange: [0, 100],
+        bars: [
+          { label: "Alto", value: 250, color: "accent" },
+          { label: "Negativo", value: -50, color: "danger" },
+        ],
+      },
+    }),
+  );
+  const clipMatch = /<clipPath id="([^"]+)">/.exec(markup);
+
+  expect(clipMatch).not.toBeNull();
+
+  const clipId = clipMatch?.[1] ?? "";
+  const clippedMatch = new RegExp(
+    `<g clip-path="url\\(#${clipId}\\)">(.*?)<\\/g>`,
+  ).exec(markup);
+
+  expect(clippedMatch).not.toBeNull();
+  expect(clippedMatch?.[1]).toMatch(
+    /^(?:<rect[^>]*class="chart-bar"[^>]*><\/rect>){2}$/,
+  );
+  expect(clippedMatch?.[1]).not.toContain("Alto");
+  expect(clippedMatch?.[1]).not.toContain("Negativo");
+  expect(markup).toContain(">Alto</text>");
+  expect(markup).toContain(">Negativo</text>");
 });

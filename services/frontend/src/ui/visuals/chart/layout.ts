@@ -194,13 +194,45 @@ export function parseChart(item: Record<string, unknown>): ChartSpec {
 }
 
 export function initialVars(controls: ChartControl[]): Record<string, number> {
-  const vars: Record<string, number> = {};
+  const vars: Record<string, number> = Object.create(null);
 
   for (const control of controls) {
-    vars[control.name] = control.value;
+    if (!blockedNames.has(control.name)) {
+      vars[control.name] = control.value;
+    }
   }
 
   return vars;
+}
+
+export function readVar(
+  vars: Record<string, number>,
+  name: string,
+  fallback: number,
+): number {
+  return Object.hasOwn(vars, name) && Number.isFinite(vars[name])
+    ? vars[name]
+    : fallback;
+}
+
+export function withVar(
+  vars: Record<string, number>,
+  name: string,
+  value: number,
+): Record<string, number> {
+  const next: Record<string, number> = Object.create(null);
+
+  for (const key of Object.keys(vars)) {
+    if (!blockedNames.has(key)) {
+      next[key] = vars[key];
+    }
+  }
+
+  if (!blockedNames.has(name)) {
+    next[name] = value;
+  }
+
+  return next;
 }
 
 export function computeChart(
@@ -232,6 +264,7 @@ function parseRange(value: unknown): [number, number] | undefined {
 
 function parseControls(raw: unknown): ChartControl[] {
   const controls: ChartControl[] = [];
+  const seen = new Set<string>();
 
   for (const entry of records(raw)) {
     const name = text(entry.name);
@@ -242,12 +275,15 @@ function parseControls(raw: unknown): ChartControl[] {
       !name ||
       !validId.test(name) ||
       blockedNames.has(name) ||
+      seen.has(name) ||
       min === undefined ||
       max === undefined ||
       min >= max
     ) {
       continue;
     }
+
+    seen.add(name);
 
     const rawStep = number(entry.step);
     const step =
@@ -599,11 +635,13 @@ function sampleSeries(
 
   const raw: Array<{ x: number; y: number }> = [];
   const span = xDomain[1] - xDomain[0];
+  const scope = withVar(vars, "x", xDomain[0]);
 
   for (let index = 0; index < sampleCount; index += 1) {
     const x = xDomain[0] + (index / (sampleCount - 1)) * span;
 
-    raw.push({ x, y: evaluate({ ...vars, x }) });
+    scope.x = x;
+    raw.push({ x, y: evaluate(scope) });
   }
 
   return { spec, raw };
@@ -878,11 +916,13 @@ function sampleShadedPoints(
     120,
   );
   const raw: Array<{ x: number; y: number }> = [];
+  const scope = withVar(vars, "x", startX);
 
   for (let index = 0; index <= steps; index += 1) {
     const x = startX + (index / steps) * (endX - startX);
 
-    raw.push({ x, y: series.evaluate({ ...vars, x }) });
+    scope.x = x;
+    raw.push({ x, y: series.evaluate(scope) });
   }
 
   return raw;
@@ -1032,7 +1072,7 @@ function evaluateSeriesAt(
   x: number,
 ): number | null {
   if (series.evaluate) {
-    const y = series.evaluate({ ...vars, x });
+    const y = series.evaluate(withVar(vars, "x", x));
 
     return Number.isFinite(y) ? y : null;
   }
@@ -1128,7 +1168,7 @@ function hasDiscontinuity(
     return false;
   }
 
-  const midY = evaluate({ ...vars, x: (prev.x + curr.x) / 2 });
+  const midY = evaluate(withVar(vars, "x", (prev.x + curr.x) / 2));
 
   if (!Number.isFinite(midY)) {
     return true;

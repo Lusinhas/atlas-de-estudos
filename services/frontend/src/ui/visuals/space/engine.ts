@@ -217,7 +217,11 @@ class SpaceStage implements EventListenerObject {
       return;
     }
 
-    if (!this.hasGeometry() || !pipeline.ready()) {
+    if (!this.hasGeometry()) {
+      return;
+    }
+
+    if (!pipeline.ready()) {
       this.wake();
 
       return;
@@ -329,6 +333,13 @@ class SpaceStage implements EventListenerObject {
       this.dirtyDraw = true;
       this.wake();
     } catch {
+      this.lost = true;
+
+      if (this.raf) {
+        cancelAnimationFrame(this.raf);
+        this.raf = 0;
+      }
+
       if (!this.disposed) {
         this.callbacks.onFail?.();
       }

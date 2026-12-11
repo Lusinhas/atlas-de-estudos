@@ -371,6 +371,76 @@
   }
 }
 
+@media (forced-colors: active) {
+  .chart-frame,
+  .chart-axis,
+  .chart-guide,
+  .chart-crosshair,
+  .chart-cursor {
+    stroke: CanvasText;
+  }
+
+  .chart-tick,
+  .chart-axis-text,
+  .chart-guide-label,
+  .chart-shaded-label,
+  .chart-marker-label {
+    fill: CanvasText;
+  }
+
+  .chart-bar {
+    fill: CanvasText;
+    stroke: CanvasText;
+    stroke-width: 1;
+  }
+
+  .chart-bar[data-active="true"] {
+    fill: Highlight;
+    stroke: Highlight;
+    stroke-width: 1.5;
+  }
+
+  .chart-marker circle {
+    fill: CanvasText;
+    stroke: Canvas;
+  }
+
+  .chart-marker circle[data-hollow="true"] {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+
+  .chart-marker[data-active="true"] circle {
+    fill: Highlight;
+    stroke: Canvas;
+  }
+
+  .chart-marker[data-active="true"] circle[data-hollow="true"] {
+    fill: Canvas;
+    stroke: Highlight;
+  }
+
+  .chart-marker-box {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+
+  .chart-marker[data-active="true"] .chart-marker-box {
+    fill: Canvas;
+    stroke: Highlight;
+    stroke-width: 1.5;
+  }
+
+  .chart-marker[data-active="true"] .chart-marker-label {
+    fill: CanvasText;
+  }
+
+  .chart-hit[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}
+
 @media (max-width: 720px) {
   .chart-controls {
     grid-template-columns: 1fr;

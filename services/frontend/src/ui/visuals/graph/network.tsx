@@ -99,15 +99,15 @@ export function computeDegrees(
   nodes: ReadonlyArray<Pick<NetworkNode, "id">>,
   edges: ReadonlyArray<Pick<NetworkEdge, "from" | "to" | "directed">>,
 ): Record<string, NodeDegree> {
-  const degrees: Record<string, NodeDegree> = {};
+  const degrees: Record<string, NodeDegree> = Object.create(null);
 
   for (const node of nodes) {
     degrees[node.id] = { total: 0, in: 0, out: 0 };
   }
 
   for (const edge of edges) {
-    const fromDeg = degrees[edge.from];
-    const toDeg = degrees[edge.to];
+    const fromDeg = Object.hasOwn(degrees, edge.from) ? degrees[edge.from] : undefined;
+    const toDeg = Object.hasOwn(degrees, edge.to) ? degrees[edge.to] : undefined;
 
     if (!fromDeg || !toDeg) {
       continue;
@@ -255,7 +255,7 @@ export function NetworkGraph({
             const hovered = hoveredId === node.id;
             const neighbor = neighbors.has(node.id);
             const dim = selectedId !== null && !selected && !neighbor;
-            const degree = degrees[node.id]?.total ?? 0;
+            const degree = degreeOf(degrees, node.id).total;
 
             return (
               <g
@@ -344,7 +344,7 @@ export function NetworkGraph({
         </g>
       </svg>
       {placed.map((node) => {
-        const degree = degrees[node.id]?.total ?? 0;
+        const degree = degreeOf(degrees, node.id).total;
 
         return (
           <button
@@ -382,7 +382,7 @@ export function networkNote(data: NetworkData, selectedId: string | null) {
 
   if (!selectedId) {
     const oddCount = data.nodes.filter(
-      (node) => (degrees[node.id]?.total ?? 0) % 2 === 1,
+      (node) => degreeOf(degrees, node.id).total % 2 === 1,
     ).length;
     const nodeWord = data.nodes.length === 1 ? "vértice" : "vértices";
     const edgeWord = data.edges.length === 1 ? "aresta" : "arestas";
@@ -397,7 +397,7 @@ export function networkNote(data: NetworkData, selectedId: string | null) {
     return null;
   }
 
-  const deg = degrees[node.id] ?? { total: 0, in: 0, out: 0 };
+  const deg = degreeOf(degrees, node.id);
   const hasDirected = data.edges.some(
     (edge) => edge.directed && (edge.from === node.id || edge.to === node.id),
   );
@@ -563,10 +563,18 @@ function placeNormalized(nodes: NetworkNode[], coords: Map<string, [number, numb
     return;
   }
 
-  const spanX = maxX - minX;
-  const spanY = maxY - minY;
+  const rawSpanX = maxX - minX;
+  const rawSpanY = maxY - minY;
+  const scaleDown = !Number.isFinite(rawSpanX) || !Number.isFinite(rawSpanY) ? 0.5 : 1;
+  const spanX = maxX * scaleDown - minX * scaleDown;
+  const spanY = maxY * scaleDown - minY * scaleDown;
   const availW = WIDTH - PAD_X * 2;
   const availH = HEIGHT - PAD_Y * 2;
+
+  if (!Number.isFinite(spanX) || !Number.isFinite(spanY)) {
+    placeCircle(nodes, coords);
+    return;
+  }
 
   if (spanX === 0 && spanY === 0) {
     for (const node of nodes) {
@@ -584,13 +592,28 @@ function placeNormalized(nodes: NetworkNode[], coords: Map<string, [number, numb
         : Math.min(availW / spanX, availH / spanY);
   const usedW = spanX * scale;
   const usedH = spanY * scale;
+
+  if (
+    !Number.isFinite(scale) ||
+    scale <= 0 ||
+    !Number.isFinite(usedW) ||
+    !Number.isFinite(usedH)
+  ) {
+    placeCircle(nodes, coords);
+    return;
+  }
+
   const originX = (WIDTH - usedW) / 2;
   const originY = (HEIGHT - usedH) / 2;
 
   for (const node of nodes) {
     const [rawX, rawY] = node.at as [number, number];
-    const x = spanX === 0 ? WIDTH / 2 : originX + (rawX - minX) * scale;
-    const y = spanY === 0 ? HEIGHT / 2 : originY + (rawY - minY) * scale;
+    const x =
+      spanX === 0 ? WIDTH / 2 : originX + (rawX * scaleDown - minX * scaleDown) * scale;
+    const y =
+      spanY === 0
+        ? HEIGHT / 2
+        : originY + (rawY * scaleDown - minY * scaleDown) * scale;
 
     coords.set(node.id, [Math.round(x * 10) / 10, Math.round(y * 10) / 10]);
   }
@@ -883,6 +906,14 @@ function weightWidth(label: string): number {
 
 function badgeWidth(label: string): number {
   return Math.max(28, Math.ceil(label.length * 6.4 + 12));
+}
+
+function degreeOf(degrees: Record<string, NodeDegree>, id: string): NodeDegree {
+  if (Object.hasOwn(degrees, id)) {
+    return degrees[id];
+  }
+
+  return { total: 0, in: 0, out: 0 };
 }
 
 function round(value: number): number {

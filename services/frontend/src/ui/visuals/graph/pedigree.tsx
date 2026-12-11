@@ -59,7 +59,7 @@ type SibshipLine = {
 type PedigreeLayout = {
   width: number;
   height: number;
-  rows: Array<{ label: string; y: number }>;
+  rows: Array<{ key: string; label: string; y: number }>;
   members: PlacedMember[];
   unions: UnionLine[];
   sibships: SibshipLine[];
@@ -124,29 +124,23 @@ export function memberStatus(
 }
 
 export function toRoman(value: number): string {
-  const num = Math.max(1, Math.trunc(value));
-  const table: ReadonlyArray<[number, string]> = [
-    [100, "C"],
-    [90, "XC"],
-    [50, "L"],
-    [40, "XL"],
-    [10, "X"],
-    [9, "IX"],
-    [5, "V"],
-    [4, "IV"],
-    [1, "I"],
-  ];
-  let remainder = num;
-  let result = "";
+  const num = Math.trunc(value);
 
-  for (const [amount, numeral] of table) {
-    while (remainder >= amount) {
-      result += numeral;
-      remainder -= amount;
-    }
+  if (!Number.isFinite(value) || num <= 0 || num > 3999) {
+    return String(value);
   }
 
-  return result;
+  const thousands = ["", "M", "MM", "MMM"];
+  const hundreds = ["", "C", "CC", "CCC", "CD", "D", "DC", "DCC", "DCCC", "CM"];
+  const tens = ["", "X", "XX", "XXX", "XL", "L", "LX", "LXX", "LXXX", "XC"];
+  const ones = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
+
+  return (
+    thousands[Math.floor(num / 1000)] +
+    hundreds[Math.floor((num % 1000) / 100)] +
+    tens[Math.floor((num % 100) / 10)] +
+    ones[num % 10]
+  );
 }
 
 export function PedigreeGraph({
@@ -198,7 +192,7 @@ export function PedigreeGraph({
           <g className="graph-pedigree-rows">
             {layout.rows.map((row) => (
               <text
-                key={row.label}
+                key={row.key}
                 className="graph-pedigree-roman"
                 x={24}
                 y={row.y + 5}
@@ -437,7 +431,9 @@ function parseMember(
   const displayLabel = label ?? String(memberIndex + 1);
   const noteLabel = label ?? `${genLabel}-${memberIndex + 1}`;
   const sex = parseSex(raw.sex);
-  const parents = parseParents(raw.parents);
+  const rawPartner = text(raw.partner);
+  const partner = rawPartner && rawPartner !== id ? rawPartner : undefined;
+  const parents = parseParents(raw.parents, id);
 
   return {
     id,
@@ -449,7 +445,7 @@ function parseMember(
     affected: flag(raw.affected) ?? false,
     carrier: flag(raw.carrier) ?? false,
     deceased: flag(raw.deceased) ?? false,
-    partner: text(raw.partner),
+    partner,
     parents,
     tone: parseTone(raw.tone, "accent"),
     note: text(raw.note),
@@ -464,7 +460,7 @@ function parseSex(value: unknown): PedigreeSex {
   return "unknown";
 }
 
-function parseParents(value: unknown): [string, string] | undefined {
+function parseParents(value: unknown, memberId?: string): [string, string] | undefined {
   if (!Array.isArray(value) || value.length !== 2) {
     return undefined;
   }
@@ -472,7 +468,15 @@ function parseParents(value: unknown): [string, string] | undefined {
   const first = text(value[0]);
   const second = text(value[1]);
 
-  return first && second ? [first, second] : undefined;
+  if (!first || !second || first === second) {
+    return undefined;
+  }
+
+  if (memberId && (first === memberId || second === memberId)) {
+    return undefined;
+  }
+
+  return [first, second];
 }
 
 function formatSex(sex: PedigreeSex): string {
@@ -495,13 +499,13 @@ function buildPedigreeLayout(data: PedigreeData): PedigreeLayout {
   );
   let width = Math.max(540, LEFT_PAD + RIGHT_PAD + maxMembers * 88);
   const placedById = new Map<string, PlacedMember>();
-  const rows: Array<{ label: string; y: number }> = [];
+  const rows: Array<{ key: string; label: string; y: number }> = [];
   const allPlaced: PlacedMember[] = [];
 
   for (const [genIndex, gen] of data.generations.entries()) {
     const y = TOP_PAD + genIndex * GEN_GAP;
 
-    rows.push({ label: gen.label, y });
+    rows.push({ key: `${gen.label}-${genIndex}`, label: gen.label, y });
 
     const rowMembers = placeGenerationRow(
       gen.members,
@@ -554,6 +558,7 @@ function collectPartnerPairs(generations: PedigreeGeneration[]): Set<string> {
     for (const member of gen.members) {
       if (
         member.partner &&
+        member.partner !== member.id &&
         genByMember.get(member.partner) === genByMember.get(member.id)
       ) {
         pairs.add(pairKey(member.id, member.partner));
@@ -561,6 +566,11 @@ function collectPartnerPairs(generations: PedigreeGeneration[]): Set<string> {
 
       if (member.parents) {
         const [p1, p2] = member.parents;
+
+        if (p1 === p2) {
+          continue;
+        }
+
         const g1 = genByMember.get(p1);
         const g2 = genByMember.get(p2);
 
@@ -636,7 +646,7 @@ function parentAnchorX(
   member: PedigreeMember,
   placedById: Map<string, PlacedMember>,
 ): number | null {
-  if (!member.parents) {
+  if (!member.parents || member.parents[0] === member.parents[1]) {
     return null;
   }
 
@@ -659,7 +669,7 @@ function buildUnions(members: PlacedMember[], partnerPairs: Set<string>): UnionL
     const mA = byId.get(idA);
     const mB = byId.get(idB);
 
-    if (!mA || !mB || mA.genIndex !== mB.genIndex) {
+    if (!mA || !mB || mA.id === mB.id || mA.genIndex !== mB.genIndex) {
       continue;
     }
 
@@ -707,11 +717,11 @@ function buildSibships(
 ): SibshipLine[] {
   const lines: SibshipLine[] = [];
 
-  for (const gen of generations) {
+  for (const [genIndex, gen] of generations.entries()) {
     const groups = new Map<string, PlacedMember[]>();
 
     for (const member of gen.members) {
-      if (!member.parents) {
+      if (!member.parents || member.parents[0] === member.parents[1]) {
         continue;
       }
 
@@ -777,7 +787,7 @@ function buildSibships(
         }
       }
 
-      lines.push({ key: `${gen.label}-${key}`, paths });
+      lines.push({ key: `${genIndex}-${gen.label}-${key}`, paths });
     }
   }
 

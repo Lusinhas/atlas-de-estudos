@@ -16,6 +16,8 @@ import {
   type PlottedBar,
   type PlottedMarker,
   parseChart,
+  readVar,
+  withVar,
 } from "./layout";
 
 type ChartProps = {
@@ -47,8 +49,10 @@ export function Chart({ item, caption }: ChartProps) {
   const [selectedMarker, setSelectedMarker] = useState<number | null>(null);
   const svgRef = useRef<SVGSVGElement | null>(null);
   const clipId = useId();
+  let activeVars = vars;
 
   if (prevSpec !== spec) {
+    activeVars = defaults;
     setPrevSpec(spec);
     setVars(defaults);
     setActiveSeries(null);
@@ -61,8 +65,10 @@ export function Chart({ item, caption }: ChartProps) {
 
   const activeBar = hoveredBar ?? selectedBar;
   const activeMarker = hoveredMarker ?? selectedMarker;
-  const layout = useMemo(() => computeChart(spec, vars), [spec, vars]);
-  const dirty = spec.controls.some((c) => (vars[c.name] ?? c.value) !== c.value);
+  const layout = useMemo(() => computeChart(spec, activeVars), [spec, activeVars]);
+  const dirty = spec.controls.some(
+    (c) => readVar(activeVars, c.name, c.value) !== c.value,
+  );
   const resolvedCaption = hasNode(caption) ? caption : text(item.caption);
 
   if (layout.empty) {
@@ -73,7 +79,7 @@ export function Chart({ item, caption }: ChartProps) {
     );
   }
 
-  const crosshair = resolveCrosshair(layout, vars, hoverX);
+  const crosshair = resolveCrosshair(layout, activeVars, hoverX);
   const label = spec.alt || spec.title || "Gráfico";
   const resetTool = dirty ? (
     <ResetButton onReset={() => setVars(defaults)} />
@@ -122,8 +128,8 @@ export function Chart({ item, caption }: ChartProps) {
     >
       <Controls
         controls={spec.controls}
-        values={vars}
-        onChange={(name, value) => setVars((prev) => ({ ...prev, [name]: value }))}
+        values={activeVars}
+        onChange={(name, value) => setVars((prev) => withVar(prev, name, value))}
       />
       <div className="chart-stage">
         <svg
@@ -150,7 +156,7 @@ export function Chart({ item, caption }: ChartProps) {
           <PlotAxes spec={spec} layout={layout} />
           <PlotGuides layout={layout} clipId={clipId} />
           {layout.kind === "bar" ? (
-            <PlotBars layout={layout} activeBar={activeBar} />
+            <PlotBars layout={layout} clipId={clipId} activeBar={activeBar} />
           ) : (
             <PlotCurves
               layout={layout}
@@ -450,16 +456,19 @@ function PlotCurves({
 
 function PlotBars({
   layout,
+  clipId,
   activeBar,
 }: {
   layout: ChartLayout;
+  clipId: string;
   activeBar: number | null;
 }) {
   return (
     <g>
-      {layout.bars.map((bar, index) => (
-        <g key={bar.id}>
+      <g clipPath={`url(#${clipId})`}>
+        {layout.bars.map((bar, index) => (
           <rect
+            key={bar.id}
             x={bar.x}
             y={bar.y}
             width={bar.width}
@@ -469,7 +478,12 @@ function PlotBars({
             className="chart-bar"
             data-active={activeBar === index || undefined}
           />
+        ))}
+      </g>
+      <g>
+        {layout.bars.map((bar) => (
           <text
+            key={`label-${bar.id}`}
             x={bar.labelX}
             y={layout.box.bottom + 16}
             textAnchor="middle"
@@ -477,8 +491,8 @@ function PlotBars({
           >
             {bar.label}
           </text>
-        </g>
-      ))}
+        ))}
+      </g>
     </g>
   );
 }
@@ -568,8 +582,19 @@ function HitTargets({
     <>
       {layout.bars.map((bar, index) => {
         const selected = selectedBar === index;
-        const hitHeight = Math.max(24, bar.height);
-        const hitTop = Math.max(0, Math.min(bar.y, layout.box.bottom - hitHeight));
+        const top = Math.max(layout.box.top, Math.min(layout.box.bottom, bar.y));
+        const bottom = Math.max(
+          layout.box.top,
+          Math.min(layout.box.bottom, bar.y + bar.height),
+        );
+        const hitHeight = Math.min(
+          layout.box.plotHeight,
+          Math.max(24, Math.max(0, bottom - top)),
+        );
+        const hitTop = Math.max(
+          layout.box.top,
+          Math.min(top, layout.box.bottom - hitHeight),
+        );
 
         return (
           <button
@@ -723,7 +748,7 @@ function resolveCrosshair(
 
   for (const entry of layout.series) {
     if (entry.evaluate) {
-      const y = entry.evaluate({ ...vars, x: hoverX });
+      const y = entry.evaluate(withVar(vars, "x", hoverX));
       const visible =
         Number.isFinite(y) && y >= layout.yDomain[0] && y <= layout.yDomain[1];
 

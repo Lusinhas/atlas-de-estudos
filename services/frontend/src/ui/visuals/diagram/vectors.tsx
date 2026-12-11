@@ -125,6 +125,7 @@ const tones: Tone[] = ["accent", "success", "warning", "danger", "area", "ink"];
 const vectorLabelHeight = 20;
 const vectorLabelRatios = [0.55, 0.45, 0.68] as const;
 const vectorLabelSides = [1, -1] as const;
+const maxTickSteps = 64;
 
 export function resultantVector(
   vectors: ReadonlyArray<{ from?: [number, number]; to: [number, number] }>,
@@ -198,11 +199,9 @@ export function VectorsDiagram({
   const xTicks = buildTicks(bounds.xMin, bounds.xMax, 7);
   const yTicks = buildTicks(bounds.yMin, bounds.yMax, 6);
   const mapX = (x: number) =>
-    plot.left + ((x - bounds.xMin) / (bounds.xMax - bounds.xMin)) * plot.width;
+    plot.left + unitRatio(x, bounds.xMin, bounds.xMax) * plot.width;
   const mapY = (y: number) =>
-    plot.top +
-    plot.height -
-    ((y - bounds.yMin) / (bounds.yMax - bounds.yMin)) * plot.height;
+    plot.top + plot.height - unitRatio(y, bounds.yMin, bounds.yMax) * plot.height;
   const axisX = clamp(mapX(0), plot.left, plot.left + plot.width);
   const axisY = clamp(mapY(0), plot.top, plot.top + plot.height);
   const crossAtZero =
@@ -609,9 +608,8 @@ export function ScaleDiagram({
   const trackRight = 520;
   const trackWidth = trackRight - trackLeft;
   const trackY = 148;
-  const span = data.max - data.min;
   const ticks = scaleTicks(data.min, data.max);
-  const placed = placeScaleStops(data.stops, data.min, span, trackLeft, trackWidth);
+  const placed = placeScaleStops(data.stops, data.min, data.max, trackLeft, trackWidth);
 
   return (
     <section
@@ -631,7 +629,7 @@ export function ScaleDiagram({
           y2={trackY}
         />
         {ticks.map((tick) => {
-          const x = trackLeft + ((tick - data.min) / span) * trackWidth;
+          const x = trackLeft + unitRatio(tick, data.min, data.max) * trackWidth;
 
           return (
             <g key={`tick-${tick}`} className="diagram-scale-tick">
@@ -790,8 +788,8 @@ export function IntervalsDiagram({
   const lastRowY = topPad + (data.rows.length - 1) * rowStep;
   const axisY = lastRowY + 38;
   const height = axisY + (data.unit ? 34 : 18);
-  const span = data.max - data.min || 1;
-  const mapX = (value: number) => trackLeft + ((value - data.min) / span) * trackWidth;
+  const mapX = (value: number) =>
+    trackLeft + unitRatio(value, data.min, data.max) * trackWidth;
   const criticals = collectCriticals(data);
   const tickValues = criticals.length > 0 ? criticals : scaleTicks(data.min, data.max);
   const visibleTicks = spreadTicks(tickValues, mapX, 24);
@@ -1271,7 +1269,7 @@ function inRange(value: number, min: number, max: number): boolean {
 function placeScaleStops(
   stops: ScaleStop[],
   min: number,
-  span: number,
+  max: number,
   trackLeft: number,
   trackWidth: number,
 ) {
@@ -1280,7 +1278,7 @@ function placeScaleStops(
   const sorted = [...stops].sort((a, b) => a.at - b.at);
 
   return sorted.map((stop, index) => {
-    const ratio = clamp((stop.at - min) / span, 0, 1);
+    const ratio = clamp(unitRatio(stop.at, min, max), 0, 1);
     const anchorX = trackLeft + ratio * trackWidth;
     const pillWidth = Math.max(52, stop.label.length * 6.8 + 18);
     const pillX = clamp(anchorX, 10 + pillWidth / 2, 550 - pillWidth / 2);
@@ -1745,6 +1743,11 @@ function autoRange(values: number[]): [number, number] {
   const min = Math.min(...values);
   const max = Math.max(...values);
   const span = max - min;
+
+  if (!Number.isFinite(span)) {
+    return [cleanZero(min), cleanZero(max)];
+  }
+
   const pad = span > 0 ? Math.max(0.5, span * 0.18) : 2;
   const step = niceStep((span + pad * 2) / 5);
   const lo = Math.floor((min - pad) / step) * step;
@@ -1766,11 +1769,16 @@ function fitPlot(
   const maxH = height - maxTop - bottom;
   const spanX = bounds.xMax - bounds.xMin;
   const spanY = bounds.yMax - bounds.yMin;
+
+  if (!Number.isFinite(spanX) || !Number.isFinite(spanY) || spanX <= 0 || spanY <= 0) {
+    return { left: maxLeft, top: maxTop, width: maxW, height: maxH };
+  }
+
   const pxPerX = maxW / spanX;
   const pxPerY = maxH / spanY;
   const ratio = Math.max(pxPerX / pxPerY, pxPerY / pxPerX);
 
-  if (ratio > 4) {
+  if (!Number.isFinite(ratio) || ratio > 4) {
     return { left: maxLeft, top: maxTop, width: maxW, height: maxH };
   }
 
@@ -1786,23 +1794,43 @@ function fitPlot(
   };
 }
 
-function buildTicks(min: number, max: number, targetCount: number): number[] {
+export function buildTicks(min: number, max: number, targetCount: number): number[] {
   const span = max - min;
 
-  if (span <= 0) {
-    return [min];
+  if (!Number.isFinite(span) || span <= 0) {
+    return Number.isFinite(min) ? [cleanZero(min)] : [];
   }
 
   const step = niceStep(span / Math.max(2, targetCount - 1));
-  const start = Math.ceil(min / step - 1e-9) * step;
-  const ticks: number[] = [];
 
-  for (let value = start; value <= max + step * 1e-6; value += step) {
+  if (!Number.isFinite(step) || step <= 0) {
+    return [cleanZero(min)];
+  }
+
+  const start = Math.ceil(min / step - 1e-9) * step;
+
+  if (!Number.isFinite(start)) {
+    return [cleanZero(min)];
+  }
+
+  const limit = max + step * 1e-6;
+  const ticks: number[] = [];
+  let value = start;
+
+  for (let count = 0; count < maxTickSteps && value <= limit; count += 1) {
     const clean = cleanZero(Number(value.toFixed(6)));
 
     if (clean >= min - 1e-9 && clean <= max + 1e-9) {
       ticks.push(clean);
     }
+
+    const next = value + step;
+
+    if (!Number.isFinite(next) || next <= value) {
+      break;
+    }
+
+    value = next;
   }
 
   return ticks;
@@ -1811,6 +1839,14 @@ function buildTicks(min: number, max: number, targetCount: number): number[] {
 function scaleTicks(min: number, max: number): number[] {
   const ticks = buildTicks(min, max, 7);
   const span = max - min;
+
+  if (!Number.isFinite(span) || span <= 0) {
+    if (Number.isFinite(min) && Number.isFinite(max) && max > min) {
+      return [cleanZero(min), cleanZero(max)];
+    }
+
+    return ticks;
+  }
 
   if (!ticks.some((tick) => Math.abs(tick - min) < span * 0.04)) {
     ticks.unshift(cleanZero(min));
@@ -1824,6 +1860,10 @@ function scaleTicks(min: number, max: number): number[] {
 }
 
 function niceStep(rawStep: number): number {
+  if (!Number.isFinite(rawStep) || rawStep <= 0) {
+    return 1;
+  }
+
   const safe = Math.max(rawStep, 1e-6);
   const exponent = Math.floor(Math.log10(safe));
   const base = 10 ** exponent;
@@ -1842,6 +1882,22 @@ function niceStep(rawStep: number): number {
   }
 
   return 10 * base;
+}
+
+function unitRatio(value: number, min: number, max: number): number {
+  const span = max - min;
+
+  if (Number.isFinite(span) && span > 0) {
+    return (value - min) / span;
+  }
+
+  const halfSpan = max / 2 - min / 2;
+
+  if (Number.isFinite(halfSpan) && halfSpan > 0) {
+    return (value / 2 - min / 2) / halfSpan;
+  }
+
+  return 0.5;
 }
 
 function cleanZero(value: number): number {

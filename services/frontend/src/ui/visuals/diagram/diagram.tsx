@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
   Frame,
   flag,
@@ -69,7 +69,7 @@ export function Diagram({ item, caption }: DiagramProps) {
   const title = text(source?.title);
   const alt = text(source?.alt);
   const resolvedCaption = hasNode(caption) ? caption : text(source?.caption);
-  const parsed = source ? parseDiagram(source) : null;
+  const parsed = useMemo(() => (source ? parseDiagram(source) : null), [source]);
   const [selection, setSelection] = useState<{ item: unknown; id: string } | null>(
     null,
   );
@@ -672,6 +672,14 @@ function resolveIntervalBounds(
   const lo = Math.min(...finiteValues);
   const hi = Math.max(...finiteValues);
   const span = hi - lo;
+
+  if (!Number.isFinite(span)) {
+    const min = explicitMin ?? lo;
+    const max = explicitMax ?? hi;
+
+    return max > min ? [min, max] : null;
+  }
+
   const pad =
     span > 0 ? Math.max(1, span * 0.35) : Math.max(2, Math.abs(lo) * 0.5 || 2);
   const min = explicitMin ?? lo - pad;

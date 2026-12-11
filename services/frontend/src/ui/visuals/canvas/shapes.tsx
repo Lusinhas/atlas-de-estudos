@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from "react";
+import { type CSSProperties, type ReactNode, useId } from "react";
 import { type Tone, toneColor, toneSoft } from "~/ui/visuals/shared";
 import {
   angleGeometry,
@@ -87,19 +87,37 @@ export function CanvasGrid({
   height: number;
   spacing: number;
 }) {
-  const dots: [number, number][] = [];
+  const patternId = `canvas-grid-${useId().replaceAll(":", "-")}`;
+  const cols = spacing > 0 ? Math.max(0, Math.ceil(width / spacing) - 1) : 0;
+  const rows = spacing > 0 ? Math.max(0, Math.ceil(height / spacing) - 1) : 0;
 
-  for (let y = spacing; y < height; y += spacing) {
-    for (let x = spacing; x < width; x += spacing) {
-      dots.push([x, y]);
-    }
+  if (cols === 0 || rows === 0) {
+    return null;
   }
+
+  const offset = spacing / 2;
 
   return (
     <g className="canvas-grid">
-      {dots.map(([x, y]) => (
-        <circle key={`dot-${x}-${y}`} cx={x} cy={y} r={1.05} />
-      ))}
+      <defs>
+        <pattern
+          id={patternId}
+          x={offset}
+          y={offset}
+          width={spacing}
+          height={spacing}
+          patternUnits="userSpaceOnUse"
+        >
+          <circle cx={offset} cy={offset} r={1.05} />
+        </pattern>
+      </defs>
+      <rect
+        x={offset}
+        y={offset}
+        width={cols * spacing}
+        height={rows * spacing}
+        fill={`url(#${patternId})`}
+      />
     </g>
   );
 }

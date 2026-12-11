@@ -46,7 +46,7 @@
   font-size: var(--size-small);
 }
 
-.practice .pr-reading figure:not(.visual) figcaption {
+.practice .pr-reading figure:not(.visual) > figcaption {
   background: var(--sunken);
 }
 

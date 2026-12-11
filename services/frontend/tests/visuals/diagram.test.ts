@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Diagram, resultantVector } from "~/ui/visuals/diagram";
-import { placeVectorLabels } from "~/ui/visuals/diagram/vectors";
+import { buildTicks, placeVectorLabels } from "~/ui/visuals/diagram/vectors";
 
 type RenderedVector = {
   label: string;
@@ -603,4 +603,71 @@ test("handles cyclic flow edges safely and omits visual-note without notes", () 
   expect(html).toContain("diagram-dag");
   expect(html).toContain("retorno");
   expect(html).not.toContain("visual-note");
+});
+
+test("buildTicks and scale/vector diagrams terminate safely on ULP-stalled or non-finite ranges", () => {
+  const ulpTicks = buildTicks(1e16, 1e16 + 2, 7);
+
+  expect(ulpTicks.length).toBeGreaterThan(0);
+  expect(ulpTicks.length).toBeLessThanOrEqual(64);
+  expect(ulpTicks).toContain(1e16);
+
+  expect(buildTicks(-1e308, 1e308, 7)).toEqual([-1e308]);
+  expect(buildTicks(Number.NaN, 10, 7)).toEqual([]);
+  expect(buildTicks(5, 5, 7)).toEqual([5]);
+
+  const scaleHtml = renderDiagram({
+    layout: "scale",
+    min: 1e16,
+    max: 1e16 + 2,
+    stops: [{ at: 1e16 + 1, label: "Marco" }],
+  });
+  const vectorsHtml = renderDiagram({
+    layout: "vectors",
+    xRange: [1e16, 1e16 + 2],
+    yRange: [0, 2],
+    vectors: [{ from: [1e16, 0], to: [1e16 + 2, 1], label: "v" }],
+  });
+
+  expect(scaleHtml).toContain("Marco");
+  expect(scaleHtml).not.toContain("NaN");
+  expect(vectorsHtml).toContain("diagram-vectors");
+  expect(vectorsHtml).not.toContain("NaN");
+});
+
+test("renders flow DAG safely with prototype-named step IDs and duplicate edges", () => {
+  const errors: string[] = [];
+  const originalError = console.error;
+
+  console.error = (...args: unknown[]) => {
+    errors.push(args.map(String).join(" "));
+  };
+
+  let html = "";
+
+  try {
+    html = renderDiagram({
+      layout: "flow",
+      steps: [
+        { id: "toString", label: "Origem" },
+        { id: "__proto__", label: "Destino" },
+        { id: "extra", label: "Saída" },
+      ],
+      edges: [
+        { from: "toString", to: "__proto__", label: "via A" },
+        { from: "toString", to: "__proto__", label: "via B", dashed: true },
+        { from: "__proto__", to: "extra" },
+      ],
+    });
+  } finally {
+    console.error = originalError;
+  }
+
+  expect(html).toContain("diagram-dag");
+  expect(html).toContain("Origem");
+  expect(html).toContain("Destino");
+  expect(html).toContain("via A");
+  expect(html).toContain("via B");
+  expect(html).not.toContain("NaN");
+  expect(errors.filter((msg) => msg.includes("same key"))).toHaveLength(0);
 });

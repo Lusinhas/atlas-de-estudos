@@ -7,6 +7,7 @@ import {
   computeDegrees,
   Graph,
   memberStatus,
+  parsePedigree,
   toRoman,
 } from "~/ui/visuals/graph";
 
@@ -321,4 +322,143 @@ test("network dispõe vértices sem coordenadas automaticamente e curva arestas 
   expect(html).toContain("energia");
   expect(html).toContain("nutrientes");
   expect(html).toContain("Q ");
+});
+
+test("computeDegrees e network tratam IDs reservados e coordenadas extremas sem NaN", () => {
+  const originalToString = Object.prototype.toString;
+  const ignored = computeDegrees(
+    [{ id: "A" }],
+    [{ from: "A", to: "toString", directed: false }],
+  );
+
+  expect(ignored.A).toEqual({ total: 0, in: 0, out: 0 });
+  expect(Object.hasOwn(ignored, "toString")).toBe(false);
+  expect(Object.prototype.toString).toBe(originalToString);
+
+  const reserved = computeDegrees(
+    [{ id: "toString" }, { id: "__proto__" }],
+    [{ from: "toString", to: "__proto__", directed: true }],
+  );
+
+  expect(Object.getPrototypeOf(reserved)).toBeNull();
+  expect(Object.getOwnPropertyDescriptor(reserved, "toString")?.value).toEqual({
+    total: 1,
+    in: 0,
+    out: 1,
+  });
+  expect(Object.getOwnPropertyDescriptor(reserved, "__proto__")?.value).toEqual({
+    total: 1,
+    in: 1,
+    out: 0,
+  });
+
+  const html = renderGraph({
+    layout: "network",
+    showDegrees: true,
+    nodes: [
+      { id: "toString", label: "Min", at: [-1e308, -1e308] },
+      { id: "__proto__", label: "Max", at: [1e308, 1e308] },
+    ],
+    edges: [{ from: "toString", to: "__proto__", directed: true }],
+  });
+
+  expect(html).toContain("Min");
+  expect(html).toContain("Max");
+  expect(html).toContain("g=1");
+  expect(html).not.toContain("NaN");
+  expect(html).not.toContain("Infinity");
+});
+
+test("toRoman trata valores fora do intervalo e converte até 3999 com segurança", () => {
+  expect(toRoman(3999)).toBe("MMMCMXCIX");
+  expect(toRoman(0)).toBe("0");
+  expect(toRoman(-5)).toBe("-5");
+  expect(toRoman(0.5)).toBe("0.5");
+  expect(toRoman(4000)).toBe("4000");
+  expect(toRoman(Number.POSITIVE_INFINITY)).toBe("Infinity");
+  expect(toRoman(Number.NaN)).toBe("NaN");
+});
+
+test("pedigree ignora autoparceiro, pais duplicados e deduplica chaves de geração", () => {
+  const parsed = parsePedigree({
+    generations: [
+      {
+        label: "I",
+        members: [{ id: "1", label: "I-1", sex: "male", partner: "1" }],
+      },
+      {
+        label: "I",
+        members: [{ id: "2", label: "II-1", sex: "female", parents: ["1", "1"] }],
+      },
+    ],
+  });
+
+  expect(parsed).not.toBeNull();
+  expect(parsed?.generations[0].members[0].partner).toBeUndefined();
+  expect(parsed?.generations[1].members[0].parents).toBeUndefined();
+
+  const errors: string[] = [];
+  const originalError = console.error;
+
+  console.error = (...args: unknown[]) => {
+    errors.push(args.map(String).join(" "));
+  };
+
+  let html = "";
+
+  try {
+    html = renderGraph({
+      layout: "pedigree",
+      generations: [
+        {
+          label: "I",
+          members: [{ id: "1", label: "I-1", sex: "male", partner: "1" }],
+        },
+        {
+          label: "I",
+          members: [{ id: "2", label: "II-1", sex: "female", parents: ["1", "1"] }],
+        },
+      ],
+    });
+  } finally {
+    console.error = originalError;
+  }
+
+  expect(html).toContain("graph-pedigree-svg");
+  expect(html).not.toContain("graph-pedigree-line");
+  expect(errors.filter((msg) => msg.includes("same key"))).toHaveLength(0);
+});
+
+test("collectClade encerra sem recursão infinita em árvores cíclicas", () => {
+  const root: CladoNode = {
+    id: "a",
+    label: "Ancestral A",
+    trait: "Caráter A",
+    children: [],
+  };
+  const child: CladoNode = {
+    id: "b",
+    label: "Táxon B",
+    trait: "Caráter B",
+    children: [root],
+  };
+
+  root.children = [child];
+
+  const clade = collectClade(root, "a");
+
+  expect(clade).not.toBeNull();
+  expect(clade?.nodeIds).toEqual(["a", "b"]);
+  expect(clade?.taxa).toEqual(["Táxon B"]);
+  expect(clade?.traits).toEqual(["Caráter A", "Caráter B"]);
+  expect(collectClade(root, "ausente")).toBeNull();
+
+  const selfLoop: CladoNode = { id: "solo", label: "Solo" };
+
+  selfLoop.children = [selfLoop];
+
+  const selfClade = collectClade(selfLoop, "solo");
+
+  expect(selfClade?.nodeIds).toEqual(["solo"]);
+  expect(selfClade?.taxa).toEqual(["Solo"]);
 });
