@@ -116,7 +116,39 @@ const componentTypes = new Set<CircuitComponentType>([
 const cellX = 128;
 const cellY = 88;
 const padHorizontal = 76;
+const maxPadHorizontal = 260;
 const padVertical = 54;
+const horizontalGutter = 12;
+
+const labelClearances: Record<CircuitComponentType, number> = {
+  wire: 14,
+  resistor: 20,
+  battery: 28,
+  capacitor: 22,
+  inductor: 20,
+  bulb: 25,
+  switch: 26,
+  ammeter: 26,
+  voltmeter: 26,
+  diode: 19,
+  ground: 18,
+};
+
+export function componentLabelClearance(type: CircuitComponentType): number {
+  return labelClearances[type];
+}
+
+export function labelAnchor(nx: number): "start" | "middle" | "end" {
+  if (nx > 0.45) {
+    return "start";
+  }
+
+  if (nx < -0.45) {
+    return "end";
+  }
+
+  return "middle";
+}
 
 export function parseCircuit(item: unknown): CircuitData | null {
   const source = record(item);
@@ -147,7 +179,16 @@ export function parseCircuit(item: unknown): CircuitData | null {
     explicitCols !== undefined ? Math.max(Math.ceil(explicitCols), spanCols) : spanCols;
   const rows =
     explicitRows !== undefined ? Math.max(Math.ceil(explicitRows), spanRows) : spanRows;
-  const layout = buildLayout(bounds, originCol, originRow, cols, rows);
+  const layout = buildLayout(
+    bounds,
+    originCol,
+    originRow,
+    cols,
+    rows,
+    components,
+    nodes,
+    currents,
+  );
   const junctions = collectJunctions(components, nodes);
 
   return {
@@ -446,18 +487,19 @@ function buildLayout(
   originRow: number,
   cols: number,
   rows: number,
+  components: CircuitComponent[],
+  nodes: CircuitNode[],
+  currents: CircuitCurrent[],
 ): CircuitLayout {
   const usedCols = bounds.maxCol - originCol;
   const usedRows = bounds.maxRow - originRow;
-  const width = cols * cellX + padHorizontal * 2;
   const height = rows * cellY + padVertical * 2;
   const offsetX = usedCols === 0 ? (cols * cellX) / 2 : 0;
   const offsetY = usedRows === 0 ? (rows * cellY) / 2 : 0;
-  const centerX = round(padHorizontal + offsetX + (usedCols * cellX) / 2);
+  const baseWidth = cols * cellX + padHorizontal * 2;
   const centerY = round(padVertical + offsetY + (usedRows * cellY) / 2);
-
-  return {
-    width,
+  const baseLayout: CircuitLayout = {
+    width: baseWidth,
     height,
     cell: cellX,
     cellX,
@@ -468,9 +510,134 @@ function buildLayout(
     originRow,
     offsetX,
     offsetY,
-    centerX,
+    centerX: round(padHorizontal + offsetX + (usedCols * cellX) / 2),
     centerY,
   };
+  const { minX, maxX } = horizontalLabelExtent(baseLayout, components, nodes, currents);
+  const extraLeft = minX < horizontalGutter ? Math.ceil(horizontalGutter - minX) : 0;
+  const extraRight =
+    maxX > baseWidth - horizontalGutter
+      ? Math.ceil(maxX - (baseWidth - horizontalGutter))
+      : 0;
+  const padLeft = Math.min(maxPadHorizontal, padHorizontal + extraLeft);
+  const padRight = Math.min(maxPadHorizontal, padHorizontal + extraRight);
+
+  return {
+    ...baseLayout,
+    width: cols * cellX + padLeft + padRight,
+    padX: padLeft,
+    centerX: round(padLeft + offsetX + (usedCols * cellX) / 2),
+  };
+}
+
+function horizontalLabelExtent(
+  layout: CircuitLayout,
+  components: CircuitComponent[],
+  nodes: CircuitNode[],
+  currents: CircuitCurrent[],
+): { minX: number; maxX: number } {
+  let minX = horizontalGutter;
+  let maxX = layout.width - horizontalGutter;
+
+  const includeSpan = (left: number, right: number) => {
+    if (left < minX) {
+      minX = left;
+    }
+
+    if (right > maxX) {
+      maxX = right;
+    }
+  };
+
+  const includeAnchored = (
+    x: number,
+    width: number,
+    anchor: "start" | "middle" | "end",
+  ) => {
+    if (anchor === "start") {
+      includeSpan(x, x + width);
+    } else if (anchor === "end") {
+      includeSpan(x - width, x);
+    } else {
+      includeSpan(x - width / 2, x + width / 2);
+    }
+  };
+
+  for (const component of components) {
+    if (!component.label && !component.value) {
+      continue;
+    }
+
+    const geometry = segmentGeometry(component.from, component.to, layout);
+    const width = Math.max(
+      estimateCircuitTextWidth(component.label, 13),
+      estimateCircuitTextWidth(component.value, 12),
+    );
+
+    if (component.type === "ground") {
+      includeAnchored(round(geometry.x2 + 22), width, "start");
+      continue;
+    }
+
+    const clearance = componentLabelClearance(component.type);
+    const baseX = round(geometry.midX + geometry.nx * clearance);
+
+    includeAnchored(baseX, width, labelAnchor(geometry.nx));
+  }
+
+  for (const node of nodes) {
+    if (!node.label) {
+      continue;
+    }
+
+    const [px] = projectPoint(node.at, layout);
+    const [ox] = nodeLabelOffset(node, components, layout);
+
+    includeAnchored(round(px + ox), estimateCircuitTextWidth(node.label, 13), "middle");
+  }
+
+  for (const current of currents) {
+    if (!current.label) {
+      continue;
+    }
+
+    const geometry = segmentGeometry(current.from, current.to, layout);
+    const onBranch = sharesBranch(current, components);
+    const sideX = onBranch ? -geometry.nx : geometry.nx;
+    const offset = onBranch ? 28 : 12;
+    const labelX = round(geometry.midX + sideX * (offset + 13));
+
+    includeAnchored(
+      labelX,
+      estimateCircuitTextWidth(current.label, 12),
+      labelAnchor(sideX),
+    );
+  }
+
+  return { minX, maxX };
+}
+
+function estimateCircuitTextWidth(value: string | undefined, fontSize: number): number {
+  if (!value) {
+    return 0;
+  }
+
+  const scale = fontSize / 12;
+  let total = 0;
+
+  for (const ch of value) {
+    if (ch === " ") {
+      total += 3.6;
+    } else if ("ilI1.,:;!|()tfrj·/".includes(ch)) {
+      total += 4.6;
+    } else if ("MWmwOQGDAΩμ→←↔εΔ–—".includes(ch)) {
+      total += 9.4;
+    } else {
+      total += 7.5;
+    }
+  }
+
+  return Math.ceil(Math.max(total, value.length * 7.2) * scale + 6);
 }
 
 function collectJunctions(

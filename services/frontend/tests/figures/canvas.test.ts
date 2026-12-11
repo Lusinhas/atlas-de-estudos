@@ -684,3 +684,55 @@ test("renders empty fallback for missing or invalid canvas inputs", () => {
     expect(html).toContain("Nenhum elemento disponível para o desenho técnico.");
   }
 });
+
+test("offsets ruler unit label cleanly past wide final major ticks like 100 cm", () => {
+  const frame = rulerFrame([60, 210], [560, 210], 34, {
+    lastTickLabel: "100",
+    lastTickRatio: 1,
+    unit: "cm",
+  });
+
+  expect(frame.unitAt[0]).toBeGreaterThanOrEqual(588);
+  expect(frame.rightPad).toBeGreaterThan(28);
+  expect(560 + frame.rightPad).toBeGreaterThan(frame.unitAt[0] + 10);
+
+  const html = renderCanvas({
+    title: "Régua de 100 cm",
+    width: 640,
+    height: 280,
+    elements: [
+      {
+        id: "regua-100",
+        type: "ruler",
+        from: [60, 180],
+        to: [560, 180],
+        min: 0,
+        max: 100,
+        step: 10,
+        minor: 5,
+        unit: "cm",
+      },
+    ],
+  });
+  const tickMatch =
+    /<text class="canvas-ruler-num" x="([0-9.]+)"[^>]*>100<\/text>/.exec(html);
+  const unitMatch =
+    /<text class="canvas-ruler-unit" x="([0-9.]+)"[^>]*>cm<\/text>/.exec(html);
+  const bodyMatch =
+    /<rect class="canvas-ruler-body" x="(-?[0-9.]+)" y="0" width="([0-9.]+)"/.exec(
+      html,
+    );
+
+  expect(tickMatch).not.toBeNull();
+  expect(unitMatch).not.toBeNull();
+  expect(bodyMatch).not.toBeNull();
+
+  const tickX = Number(tickMatch?.[1] ?? 0);
+  const unitX = Number(unitMatch?.[1] ?? 0);
+  const bodyX = Number(bodyMatch?.[1] ?? 0);
+  const bodyW = Number(bodyMatch?.[2] ?? 0);
+
+  expect(tickX).toBe(560);
+  expect(unitX - tickX).toBeGreaterThanOrEqual(28);
+  expect(60 + bodyX + bodyW).toBeGreaterThan(unitX + 10);
+});

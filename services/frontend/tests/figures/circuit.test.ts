@@ -450,3 +450,102 @@ test("treats switch with id toString or __proto__ and closed false as open", () 
   expect(html).toContain("Chave aberta — ramo interrompido.");
   expect(html).toContain("Fechar chave");
 });
+
+test("expands horizontal SVG padding so long side-edge component labels stay inside viewBox", () => {
+  const item = {
+    title: "Célula galvânica e capacitor",
+    components: [
+      {
+        id: "pilha",
+        type: "battery",
+        from: [0, 2],
+        to: [0, 0],
+        label: "Pilha Zn/Cu",
+        value: "1,10 V",
+      },
+      {
+        id: "cap",
+        type: "capacitor",
+        from: [0, 0],
+        to: [2, 0],
+        label: "C₁ (cheio)",
+        value: "6 μF · 9 V → 6 V",
+      },
+      {
+        id: "barra",
+        type: "resistor",
+        from: [2, 0],
+        to: [2, 2],
+        label: "Barra (ε = BLv)",
+        value: "R = 4 Ω",
+      },
+      { type: "wire", from: [2, 2], to: [0, 2] },
+    ],
+  };
+  const parsed = parseCircuit(item);
+
+  expect(parsed).not.toBeNull();
+
+  if (!parsed) {
+    return;
+  }
+
+  expect(parsed.layout.padX).toBeGreaterThan(76);
+  expect(parsed.layout.width).toBeGreaterThan(parsed.cols * parsed.layout.cellX + 152);
+
+  const html = renderCircuit(item);
+  const viewBox = /viewBox="0 0 ([0-9.]+) ([0-9.]+)"/.exec(html);
+
+  expect(viewBox).not.toBeNull();
+
+  const viewWidth = Number(viewBox?.[1] ?? 0);
+  const pilhaMatch =
+    /<text class="circuit-label" x="([0-9.]+)"[^>]*>Pilha Zn\/Cu<\/text>/.exec(html);
+  const barraMatch =
+    /<text class="circuit-label" x="([0-9.]+)"[^>]*>Barra \(ε = BLv\)<\/text>/.exec(
+      html,
+    );
+
+  expect(pilhaMatch).not.toBeNull();
+  expect(barraMatch).not.toBeNull();
+  expect(Number(pilhaMatch?.[1] ?? 0)).toBeGreaterThanOrEqual(90);
+  expect(Number(barraMatch?.[1] ?? 0) + 120).toBeLessThanOrEqual(viewWidth);
+
+  const leftLongCap = parseCircuit({
+    components: [
+      {
+        id: "c1",
+        type: "capacitor",
+        from: [0, 2],
+        to: [0, 0],
+        label: "C₁ (cheio)",
+        value: "6 μF · 9 V → 6 V",
+      },
+      { type: "wire", from: [0, 0], to: [2, 0] },
+      { type: "wire", from: [2, 0], to: [2, 2] },
+      { type: "wire", from: [2, 2], to: [0, 2] },
+    ],
+  });
+
+  expect(leftLongCap).not.toBeNull();
+  expect(leftLongCap?.layout.padX).toBeGreaterThanOrEqual(150);
+
+  const rightOnly = parseCircuit({
+    components: [
+      { type: "wire", from: [0, 2], to: [0, 0] },
+      { type: "wire", from: [0, 0], to: [2, 0] },
+      {
+        id: "barra",
+        type: "resistor",
+        from: [2, 0],
+        to: [2, 2],
+        label: "Barra (ε = BLv)",
+      },
+      { type: "wire", from: [2, 2], to: [0, 2] },
+    ],
+  });
+
+  expect(rightOnly).not.toBeNull();
+  expect(rightOnly?.layout.padX).toBe(76);
+  expect(rightOnly?.layout.width).toBeGreaterThan(2 * 128 + 152);
+});

@@ -36,9 +36,16 @@ export type RulerFrame = {
   angleDeg: number;
   rawAngleDeg: number;
   pad: number;
+  rightPad: number;
   unitAt: [number, number];
   labelAt: [number, number];
   length: number;
+};
+
+export type RulerFrameOptions = {
+  lastTickLabel?: string;
+  lastTickRatio?: number;
+  unit?: string;
 };
 
 export type EyeGeometry = {
@@ -316,6 +323,7 @@ export function rulerFrame(
   from: [number, number],
   to: [number, number],
   height = 34,
+  options?: RulerFrameOptions,
 ): RulerFrame {
   const dx = to[0] - from[0];
   const dy = to[1] - from[1];
@@ -327,6 +335,7 @@ export function rulerFrame(
       angleDeg: 0,
       rawAngleDeg: 0,
       pad: rulerPad,
+      rightPad: rulerPad,
       unitAt: from,
       labelAt: from,
       length: 0,
@@ -338,11 +347,15 @@ export function rulerFrame(
   const nx = -uy;
   const ny = ux;
   const pad = rulerPad;
+  const { unitOffset, rightPad } = resolveRulerUnitSpan(length, pad, options);
   const topLeft: [number, number] = [
     round(from[0] - ux * pad),
     round(from[1] - uy * pad),
   ];
-  const topRight: [number, number] = [round(to[0] + ux * pad), round(to[1] + uy * pad)];
+  const topRight: [number, number] = [
+    round(to[0] + ux * rightPad),
+    round(to[1] + uy * rightPad),
+  ];
   const bottomRight: [number, number] = [
     round(topRight[0] + nx * height),
     round(topRight[1] + ny * height),
@@ -366,13 +379,58 @@ export function rulerFrame(
     angleDeg: round(angleDeg),
     rawAngleDeg: round(rawAngle),
     pad,
+    rightPad,
     unitAt: [
-      round(to[0] + ux * 16 + nx * numDist),
-      round(to[1] + uy * 16 + ny * numDist),
+      round(to[0] + ux * unitOffset + nx * numDist),
+      round(to[1] + uy * unitOffset + ny * numDist),
     ],
     labelAt: [round(midX + nx * captionDist), round(midY + ny * captionDist)],
     length,
   };
+}
+
+function resolveRulerUnitSpan(
+  length: number,
+  pad: number,
+  options?: RulerFrameOptions,
+): { unitOffset: number; rightPad: number } {
+  if (!options?.unit && !options?.lastTickLabel) {
+    return { unitOffset: 16, rightPad: pad };
+  }
+
+  const lastTickHalfW = options.lastTickLabel
+    ? estimateRulerTextWidth(options.lastTickLabel) / 2
+    : 0;
+  const unitHalfW = options.unit ? estimateRulerTextWidth(options.unit) / 2 : 0;
+  const lastTickAlong = (options.lastTickRatio ?? 1) * length;
+  const minUnitAlong = Math.max(
+    length + 16,
+    lastTickAlong + lastTickHalfW + 10 + unitHalfW,
+  );
+  const unitOffset = round(minUnitAlong - length);
+  const rightPad = options.unit
+    ? Math.max(pad, Math.ceil(unitOffset + unitHalfW + 6))
+    : Math.max(pad, Math.ceil(lastTickHalfW + 8));
+
+  return { unitOffset, rightPad };
+}
+
+function estimateRulerTextWidth(label: string): number {
+  let total = 0;
+
+  for (const ch of label) {
+    if (ch === " ") {
+      total += 3.4;
+    } else if ("ilI.,:;!|()·".includes(ch)) {
+      total += 4.2;
+    } else if ("MWmwOQGDAΩμ".includes(ch)) {
+      total += 10.2;
+    } else {
+      total += 7.6;
+    }
+  }
+
+  return Math.max(total, label.length * 7.2);
 }
 
 export function eyeGeometry(

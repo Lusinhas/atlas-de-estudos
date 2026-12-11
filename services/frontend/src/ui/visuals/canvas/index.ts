@@ -15,6 +15,7 @@ export {
   polarPoint,
   polygonCentroid,
   type RulerFrame,
+  type RulerFrameOptions,
   type RulerTick,
   rulerFrame,
   rulerTicks,

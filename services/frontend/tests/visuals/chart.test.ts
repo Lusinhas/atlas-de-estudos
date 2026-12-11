@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Chart, compile } from "~/ui/visuals/chart";
+import { placeChartMarkers } from "~/ui/visuals/chart/chart";
 import { Controls } from "~/ui/visuals/chart/controls";
 import {
   computeChart,
@@ -478,4 +479,119 @@ test("clips out-of-range bars inside the plot clipPath without clipping bar labe
   expect(clippedMatch?.[1]).not.toContain("Negativo");
   expect(markup).toContain(">Alto</text>");
   expect(markup).toContain(">Negativo</text>");
+});
+
+test("clamps marker pills inside plot bounds and avoids guide and sibling collisions", () => {
+  const item = {
+    title: "Curva com marcadores extremos",
+    xLabel: "Tempo (s)",
+    yLabel: "Concentração (mol/L)",
+    xRange: [0, 10],
+    yRange: [0, 10],
+    series: [{ label: "c(t)", expression: "x", color: "accent" }],
+    guides: [
+      { axis: "y", value: 9, label: "Limite superior", dashed: true },
+      { axis: "x", value: 0.2, label: "Início", dashed: true },
+    ],
+    markers: [
+      { x: 0, y: 5, label: "Valor inicial (0, 5)", color: "accent" },
+      { x: 0, y: 10, label: "Topo esquerdo", color: "danger" },
+      { x: 9.5, y: 9, label: "Saturação", color: "warning" },
+      { x: 5, y: 5, label: "Ponto A", color: "success" },
+      { x: 5.1, y: 5.1, label: "Ponto B", color: "area" },
+    ],
+  };
+  const layout = computeChart(parseChart(item), {});
+  const placements = placeChartMarkers(layout);
+
+  expect(placements).toHaveLength(5);
+
+  for (const pill of placements) {
+    expect(pill.x).toBeGreaterThanOrEqual(layout.box.left + 6);
+    expect(pill.x + pill.width).toBeLessThanOrEqual(layout.box.right - 6);
+    expect(pill.y).toBeGreaterThanOrEqual(layout.box.top + 4);
+    expect(pill.y + pill.height).toBeLessThanOrEqual(layout.box.bottom - 4);
+  }
+
+  for (let i = 0; i < placements.length; i += 1) {
+    for (let j = i + 1; j < placements.length; j += 1) {
+      const a = placements[i];
+      const b = placements[j];
+      const overlapX = Math.min(a.x + a.width, b.x + b.width) - Math.max(a.x, b.x);
+      const overlapY = Math.min(a.y + a.height, b.y + b.height) - Math.max(a.y, b.y);
+
+      expect(overlapX > 0 && overlapY > 0).toBe(false);
+    }
+  }
+
+  const markup = renderToStaticMarkup(createElement(Chart, { item }));
+  const markerGroups = [...markup.matchAll(/<g class="chart-marker"[^>]*>(.*?)<\/g>/g)];
+
+  expect(markerGroups).toHaveLength(5);
+
+  for (const [, inner] of markerGroups) {
+    const rectMatch =
+      /<rect x="([0-9.]+)" y="([0-9.]+)" width="([0-9.]+)" height="([0-9.]+)"[^>]*class="chart-marker-box"/.exec(
+        inner,
+      );
+    const textMatch =
+      /<text x="([0-9.]+)" y="([0-9.]+)"[^>]*class="chart-marker-label"/.exec(inner);
+
+    expect(rectMatch).not.toBeNull();
+    expect(textMatch).not.toBeNull();
+
+    const rx = Number(rectMatch?.[1] ?? 0);
+    const ry = Number(rectMatch?.[2] ?? 0);
+    const rw = Number(rectMatch?.[3] ?? 0);
+    const rh = Number(rectMatch?.[4] ?? 0);
+    const tx = Number(textMatch?.[1] ?? 0);
+    const ty = Number(textMatch?.[2] ?? 0);
+
+    expect(rx).toBeGreaterThanOrEqual(layout.box.left + 6);
+    expect(tx).toBeCloseTo(rx + rw / 2, 2);
+    expect(ty).toBeCloseTo(ry + rh / 2, 2);
+  }
+
+  const guideMatch =
+    /<text x="([0-9.]+)" y="([0-9.]+)" text-anchor="end" class="chart-guide-label">Limite superior<\/text>/.exec(
+      markup,
+    );
+
+  expect(guideMatch).not.toBeNull();
+
+  const guideRight = Number(guideMatch?.[1] ?? 0);
+  const guideY = Number(guideMatch?.[2] ?? 0);
+  const guideBox = { x: guideRight - 105, y: guideY - 11, width: 105, height: 14 };
+  const saturationPill = placements[2];
+  const guideOverlapX =
+    Math.min(saturationPill.x + saturationPill.width, guideBox.x + guideBox.width) -
+    Math.max(saturationPill.x, guideBox.x);
+  const guideOverlapY =
+    Math.min(saturationPill.y + saturationPill.height, guideBox.y + guideBox.height) -
+    Math.max(saturationPill.y, guideBox.y);
+
+  expect(guideOverlapX > 0 && guideOverlapY > 0).toBe(false);
+});
+
+test("wraps wide bar labels across two lines when bars are densely packed", () => {
+  const markup = renderToStaticMarkup(
+    createElement(Chart, {
+      item: {
+        kind: "bar",
+        bars: [
+          { label: "Descida libera (ρgΔz)", value: 18, tone: "accent" },
+          { label: "Acelerar gasta (½ρΔv²)", value: 13.5, tone: "warning" },
+          { label: "Sobra ideal (+Δp)", value: 4.5, tone: "success" },
+          { label: "Ganho real medido", value: 1.5, tone: "ink" },
+          { label: "Perda por atrito (Δe)", value: 3, tone: "danger" },
+        ],
+      },
+    }),
+  );
+
+  expect(markup).toContain("<tspan");
+  expect(markup).toContain("Descida libera");
+  expect(markup).toContain("(ρgΔz)");
+  expect(markup).toContain("Acelerar gasta");
+  expect(markup).toContain("(½ρΔv²)");
 });

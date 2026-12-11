@@ -43,6 +43,22 @@ export type ScaleData = {
   stops: ScaleStop[];
 };
 
+export type PlacedScaleStop = {
+  stop: ScaleStop;
+  anchorX: number;
+  pillX: number;
+  pillY: number;
+  pillWidth: number;
+  tier: number;
+};
+
+export type ScaleLayout = {
+  height: number;
+  trackY: number;
+  tierCount: number;
+  stops: PlacedScaleStop[];
+};
+
 export type IntervalSign = "+" | "-" | "0";
 
 export type IntervalSegment = {
@@ -603,17 +619,20 @@ export function ScaleDiagram({
 }) {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const width = 560;
-  const height = 224;
   const trackLeft = 40;
   const trackRight = 520;
   const trackWidth = trackRight - trackLeft;
-  const trackY = 148;
   const ticks = scaleTicks(data.min, data.max);
-  const placed = placeScaleStops(data.stops, data.min, data.max, trackLeft, trackWidth);
+  const {
+    height,
+    trackY,
+    stops: placed,
+  } = placeScaleStops(data.stops, data.min, data.max, trackLeft, trackWidth, width);
 
   return (
     <section
       className="diagram-scale-wrap"
+      style={{ aspectRatio: `${width} / ${height}` }}
       aria-label={data.unit ? `Escala em ${data.unit}` : "Escala graduada"}
     >
       <svg
@@ -1266,39 +1285,82 @@ function inRange(value: number, min: number, max: number): boolean {
   return value >= min - 1e-9 && value <= max + 1e-9;
 }
 
-function placeScaleStops(
+export function placeScaleStops(
   stops: ScaleStop[],
   min: number,
   max: number,
   trackLeft: number,
   trackWidth: number,
-) {
-  const tierY = [104, 66, 28];
-  const tierRight = [-Infinity, -Infinity, -Infinity];
+  width = 560,
+): ScaleLayout {
+  const tierStep = 38;
+  const minTiers = 3;
+  const pillGap = 10;
+  const tiers: Array<Array<[number, number]>> = [];
   const sorted = [...stops].sort((a, b) => a.at - b.at);
-
-  return sorted.map((stop, index) => {
+  const assigned = sorted.map((stop) => {
     const ratio = clamp(unitRatio(stop.at, min, max), 0, 1);
     const anchorX = trackLeft + ratio * trackWidth;
-    const pillWidth = Math.max(52, stop.label.length * 6.8 + 18);
-    const pillX = clamp(anchorX, 10 + pillWidth / 2, 550 - pillWidth / 2);
+    const pillWidth = Math.min(
+      width - 20,
+      Math.max(52, Math.ceil(estimateScaleTextWidth(stop.label) + 22)),
+    );
+    const pillX = clamp(anchorX, 10 + pillWidth / 2, width - 10 - pillWidth / 2);
     const leftEdge = pillX - pillWidth / 2;
-    let tier = tierRight.findIndex((right) => leftEdge >= right + 8);
+    const rightEdge = pillX + pillWidth / 2;
+    let tier = tiers.findIndex((intervals) =>
+      intervals.every(
+        ([left, right]) => rightEdge + pillGap <= left || leftEdge >= right + pillGap,
+      ),
+    );
 
     if (tier === -1) {
-      tier = index % tierY.length;
+      tier = tiers.length;
+      tiers.push([]);
     }
 
-    tierRight[tier] = Math.max(tierRight[tier], pillX + pillWidth / 2);
+    tiers[tier].push([leftEdge, rightEdge]);
 
     return {
       stop,
       anchorX,
       pillX,
-      pillY: tierY[tier],
       pillWidth,
+      tier,
     };
   });
+  const tierCount = Math.max(minTiers, tiers.length);
+  const extraTiers = tierCount - minTiers;
+  const trackY = 148 + extraTiers * tierStep;
+  const height = 224 + extraTiers * tierStep;
+
+  return {
+    height,
+    trackY,
+    tierCount,
+    stops: assigned.map((entry) => ({
+      ...entry,
+      pillY: trackY - 44 - entry.tier * tierStep,
+    })),
+  };
+}
+
+function estimateScaleTextWidth(label: string): number {
+  let total = 0;
+
+  for (const ch of label) {
+    if (ch === " ") {
+      total += 3.6;
+    } else if ("ilI1.,:;!|()tfrj·".includes(ch)) {
+      total += 4.6;
+    } else if ("MWmwOQGDA–—".includes(ch)) {
+      total += 9.2;
+    } else {
+      total += 7.4;
+    }
+  }
+
+  return Math.max(total, label.length * 7.2);
 }
 
 function pickArrowLabel(

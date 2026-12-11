@@ -5,6 +5,8 @@ import {
   type CircuitComponentType,
   type CircuitCurrent,
   type CircuitNode,
+  componentLabelClearance,
+  labelAnchor,
   round,
   type SegmentGeometry,
 } from "./parse";
@@ -35,20 +37,6 @@ const halfSpans: Record<CircuitComponentType, number> = {
   voltmeter: 17,
   diode: 10,
   ground: 0,
-};
-
-const clearances: Record<CircuitComponentType, number> = {
-  wire: 14,
-  resistor: 20,
-  battery: 28,
-  capacitor: 22,
-  inductor: 20,
-  bulb: 25,
-  switch: 26,
-  ammeter: 26,
-  voltmeter: 26,
-  diode: 19,
-  ground: 18,
 };
 
 export function componentTypeName(type: CircuitComponentType): string {
@@ -581,7 +569,7 @@ function ComponentLabel({
     return null;
   }
 
-  const clearance = clearances[component.type];
+  const clearance = componentLabelClearance(component.type);
   const baseX = round(geometry.midX + geometry.nx * clearance);
   const baseY = round(geometry.midY + geometry.ny * clearance);
   const anchor = labelAnchor(geometry.nx);
@@ -631,24 +619,12 @@ function stackPositions(baseY: number, ny: number, both: boolean): [number, numb
   }
 
   if (ny < -0.45) {
-    return [round(baseY - 14), round(baseY)];
+    return [round(baseY - 17), round(baseY)];
   }
 
   if (ny > 0.45) {
-    return [round(baseY + 2), round(baseY + 16)];
+    return [round(baseY + 2), round(baseY + 19)];
   }
 
-  return [round(baseY - 7), round(baseY + 7)];
-}
-
-function labelAnchor(nx: number): "start" | "middle" | "end" {
-  if (nx > 0.45) {
-    return "start";
-  }
-
-  if (nx < -0.45) {
-    return "end";
-  }
-
-  return "middle";
+  return [round(baseY - 8.5), round(baseY + 8.5)];
 }

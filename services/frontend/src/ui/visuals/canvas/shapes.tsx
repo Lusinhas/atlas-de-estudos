@@ -8,6 +8,7 @@ import {
   eyeGeometry,
   pointLabelPlacement,
   polygonCentroid,
+  type RulerTick,
   rulerFrame,
   rulerTicks,
   segmentLabelPoint,
@@ -529,12 +530,6 @@ function renderWave(el: WaveElement): ReactNode {
 }
 
 function renderRuler(el: RulerElement): ReactNode {
-  const frame = rulerFrame(el.from, el.to, el.height);
-
-  if (frame.length <= 0) {
-    return null;
-  }
-
   const ticks = rulerTicks(
     el.from,
     el.to,
@@ -544,6 +539,17 @@ function renderRuler(el: RulerElement): ReactNode {
     el.minor,
     el.height,
   );
+  const lastMajor = findLastMajorTick(ticks);
+  const frame = rulerFrame(el.from, el.to, el.height, {
+    lastTickLabel: lastMajor?.label,
+    lastTickRatio: lastMajor?.ratio,
+    unit: el.unit,
+  });
+
+  if (frame.length <= 0) {
+    return null;
+  }
+
   const bodyTransform =
     Math.abs(frame.rawAngleDeg) > 0.05
       ? `translate(${el.from[0]} ${el.from[1]}) rotate(${frame.rawAngleDeg})`
@@ -553,8 +559,8 @@ function renderRuler(el: RulerElement): ReactNode {
       ? (x: number, y: number) => `rotate(${frame.angleDeg} ${x} ${y})`
       : undefined;
   const x0 = -frame.pad;
-  const x1 = frame.length + frame.pad;
-  const bodyWidth = frame.length + frame.pad * 2;
+  const x1 = frame.length + frame.rightPad;
+  const bodyWidth = frame.pad + frame.length + frame.rightPad;
 
   return (
     <>
@@ -625,6 +631,16 @@ function renderRuler(el: RulerElement): ReactNode {
       )}
     </>
   );
+}
+
+function findLastMajorTick(ticks: ReadonlyArray<RulerTick>): RulerTick | undefined {
+  for (let index = ticks.length - 1; index >= 0; index -= 1) {
+    if (ticks[index]?.label) {
+      return ticks[index];
+    }
+  }
+
+  return undefined;
 }
 
 function rulerBandPath(x0: number, x1: number): string {

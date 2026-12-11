@@ -2,7 +2,12 @@ import { expect, test } from "bun:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Diagram, resultantVector } from "~/ui/visuals/diagram";
-import { buildTicks, placeVectorLabels } from "~/ui/visuals/diagram/vectors";
+import { computeDagGeometry } from "~/ui/visuals/diagram/flow";
+import {
+  buildTicks,
+  placeScaleStops,
+  placeVectorLabels,
+} from "~/ui/visuals/diagram/vectors";
 
 type RenderedVector = {
   label: string;
@@ -670,4 +675,142 @@ test("renders flow DAG safely with prototype-named step IDs and duplicate edges"
   expect(html).toContain("via B");
   expect(html).not.toContain("NaN");
   expect(errors.filter((msg) => msg.includes("same key"))).toHaveLength(0);
+});
+
+test("staggers crowded long-label scale stops into dynamic tiers without pill overlap", () => {
+  const stops = [
+    { id: "s1", at: 2.9, label: "Início (2,9)", tone: "danger" as const },
+    {
+      id: "s2",
+      at: 3.75,
+      label: "Alaranjado de metila (3,1–4,4)",
+      tone: "warning" as const,
+    },
+    { id: "s3", at: 4.75, label: "pH = pKa (4,75)", tone: "accent" as const },
+    {
+      id: "s4",
+      at: 6.8,
+      label: "Azul de bromotimol (6,0–7,6)",
+      tone: "success" as const,
+    },
+    { id: "s5", at: 8.75, label: "Equivalência (8,75)", tone: "area" as const },
+  ];
+  const layout = placeScaleStops(stops, 0, 14, 40, 480, 560);
+
+  expect(layout.tierCount).toBeGreaterThanOrEqual(4);
+  expect(layout.height).toBeGreaterThan(224);
+  expect(layout.trackY).toBeGreaterThan(148);
+
+  for (let i = 0; i < layout.stops.length; i += 1) {
+    for (let j = i + 1; j < layout.stops.length; j += 1) {
+      const a = layout.stops[i];
+      const b = layout.stops[j];
+      const aLeft = a.pillX - a.pillWidth / 2;
+      const aRight = a.pillX + a.pillWidth / 2;
+      const bLeft = b.pillX - b.pillWidth / 2;
+      const bRight = b.pillX + b.pillWidth / 2;
+      const overlapX = Math.min(aRight, bRight) - Math.max(aLeft, bLeft);
+      const overlapY =
+        Math.min(a.pillY + 13, b.pillY + 13) - Math.max(a.pillY - 13, b.pillY - 13);
+
+      expect(overlapX > 0 && overlapY > 0).toBe(false);
+    }
+  }
+
+  const html = renderDiagram({
+    layout: "scale",
+    title: "Titulação ácido fraco × base forte",
+    min: 0,
+    max: 14,
+    unit: "pH",
+    stops,
+  });
+
+  expect(html).toContain(`viewBox="0 0 560 ${layout.height}"`);
+  expect(html).toContain(`aspect-ratio:560 / ${layout.height}`);
+  expect(html).toContain("Alaranjado de metila (3,1–4,4)");
+  expect(html).toContain("Equivalência (8,75)");
+});
+
+test("expands DAG overlay height and bottom padding to clear back-edge pills", () => {
+  const positions = new Map([
+    ["hipotalamo", { col: 0, row: 0, count: 1 }],
+    ["hipofise", { col: 1, row: 0, count: 1 }],
+    ["tireoide", { col: 2, row: 0, count: 1 }],
+  ]);
+  const boxes = {
+    hipotalamo: { x: 104, y: 33, width: 180, height: 66 },
+    hipofise: { x: 343, y: 33, width: 180, height: 66 },
+    tireoide: { x: 582, y: 33, width: 180, height: 66 },
+  };
+  const geometry = computeDagGeometry(
+    [
+      {
+        key: "hipotalamo->hipofise-0",
+        edge: { from: "hipotalamo", to: "hipofise", label: "TRH" },
+      },
+      {
+        key: "hipofise->tireoide-0",
+        edge: { from: "hipofise", to: "tireoide", label: "TSH" },
+      },
+      {
+        key: "tireoide->hipotalamo-0",
+        edge: {
+          from: "tireoide",
+          to: "hipotalamo",
+          label: "T3/T4 altos: freiam TRH/TSH",
+          dashed: true,
+        },
+      },
+    ],
+    positions,
+    (id) => boxes[id as keyof typeof boxes],
+    686,
+    66,
+  );
+  const feedback = geometry.edges[2];
+
+  expect(geometry.extraBottom).toBeGreaterThan(30);
+  expect(geometry.height).toBeGreaterThan(100);
+  expect(feedback.pillY + 10).toBeLessThanOrEqual(geometry.height - 10);
+
+  const html = renderDiagram({
+    layout: "flow",
+    title: "Eixo hipotálamo-hipófise-tireoide",
+    steps: [
+      { id: "hipotalamo", label: "Hipotálamo", sublabel: "TRH" },
+      { id: "hipofise", label: "Hipófise", sublabel: "TSH" },
+      { id: "tireoide", label: "Tireoide", sublabel: "T3 e T4" },
+    ],
+    edges: [
+      { from: "hipotalamo", to: "hipofise", label: "estimula" },
+      { from: "hipofise", to: "tireoide", label: "estimula" },
+      {
+        from: "tireoide",
+        to: "hipotalamo",
+        label: "T3/T4 altos: freiam TRH/TSH",
+        dashed: true,
+      },
+    ],
+  });
+  const viewBox = /class="diagram-dag-svg" viewBox="0 0 ([0-9.]+) ([0-9.]+)"/.exec(
+    html,
+  );
+  const pillRects = [
+    ...html.matchAll(
+      /<g class="diagram-svg-pill"><rect x="([0-9.]+)" y="([0-9.]+)" width="([0-9.]+)" height="([0-9.]+)"/g,
+    ),
+  ];
+
+  expect(viewBox).not.toBeNull();
+  expect(html).toContain("padding-bottom:");
+  expect(pillRects.length).toBeGreaterThanOrEqual(3);
+
+  const svgHeight = Number(viewBox?.[2] ?? 0);
+
+  for (const match of pillRects) {
+    const pillBottom = Number(match[2]) + Number(match[4]);
+
+    expect(pillBottom).toBeLessThanOrEqual(svgHeight - 8);
+  }
 });

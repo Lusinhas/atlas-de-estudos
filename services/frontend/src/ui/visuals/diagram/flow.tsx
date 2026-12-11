@@ -46,9 +46,17 @@ type Box = {
 };
 
 type LayoutMap = {
-  width: number;
-  height: number;
+  gridWidth: number;
+  gridHeight: number;
   boxes: Record<string, Box>;
+};
+
+type DagCurve = {
+  path: string;
+  labelX: number;
+  labelY: number;
+  maxX: number;
+  maxY: number;
 };
 
 export function FlowDiagram({
@@ -142,7 +150,7 @@ function DagDiagram({
   onSelect: (id: string) => void;
 }) {
   const markerId = useId().replaceAll(":", "-");
-  const rootRef = useRef<HTMLDivElement>(null);
+  const gridRef = useRef<HTMLDivElement>(null);
   const [measured, setMeasured] = useState<LayoutMap | null>(null);
   const layers = buildLayers(data.steps, data.edges);
   const positions = mapPositions(layers);
@@ -152,22 +160,22 @@ function DagDiagram({
   const fallbackHeight = maxRows * 108;
 
   useEffect(() => {
-    const element = rootRef.current;
+    const gridElement = gridRef.current;
 
-    if (!element) {
+    if (!gridElement) {
       return;
     }
 
     const validIds = new Set(data.steps.map((step) => step.id));
     const measure = () => {
-      const rect = element.getBoundingClientRect();
+      const rect = gridElement.getBoundingClientRect();
 
       if (rect.width <= 0 || rect.height <= 0) {
         return;
       }
 
       const boxes: Record<string, Box> = Object.create(null);
-      const buttons = element.querySelectorAll<HTMLElement>("[data-step-id]");
+      const buttons = gridElement.querySelectorAll<HTMLElement>("[data-step-id]");
 
       for (const button of buttons) {
         const id = button.dataset.stepId;
@@ -186,7 +194,9 @@ function DagDiagram({
         };
       }
 
-      setMeasured({ width: rect.width, height: rect.height, boxes });
+      const next = { gridWidth: rect.width, gridHeight: rect.height, boxes };
+
+      setMeasured((prev) => (sameDagLayout(prev, next) ? prev : next));
     };
 
     measure();
@@ -197,13 +207,13 @@ function DagDiagram({
 
     const observer = new ResizeObserver(measure);
 
-    observer.observe(element);
+    observer.observe(gridElement);
 
     return () => observer.disconnect();
   }, [data]);
 
-  const width = measured?.width ?? fallbackWidth;
-  const height = measured?.height ?? fallbackHeight;
+  const gridWidth = measured?.gridWidth ?? fallbackWidth;
+  const gridHeight = measured?.gridHeight ?? fallbackHeight;
   const edgeEntries = keyedEdges(data.edges);
 
   const boxOf = (id: string): Box => {
@@ -214,23 +224,32 @@ function DagDiagram({
     const pos = positions.get(id) ?? { col: 0, row: 0, count: 1 };
 
     return {
-      x: ((pos.col + 0.5) / cols) * width,
-      y: ((pos.row + 0.5) / pos.count) * height,
+      x: ((pos.col + 0.5) / cols) * gridWidth,
+      y: ((pos.row + 0.5) / pos.count) * gridHeight,
       width: 144,
       height: 56,
     };
   };
 
+  const geometry = computeDagGeometry(
+    edgeEntries,
+    positions,
+    boxOf,
+    gridWidth,
+    gridHeight,
+  );
+  const dagStyle = {
+    "--diagram-cols": cols,
+    ...(geometry.extraBottom > 0 ? { paddingBottom: `${geometry.extraBottom}px` } : {}),
+    ...(geometry.extraRight > 0 ? { paddingRight: `${geometry.extraRight}px` } : {}),
+  } as CSSProperties;
+
   return (
     <div className="diagram-dag-scroll">
-      <div
-        ref={rootRef}
-        className="diagram-dag"
-        style={{ "--diagram-cols": cols } as CSSProperties}
-      >
+      <div className="diagram-dag" style={dagStyle}>
         <svg
           className="diagram-dag-svg"
-          viewBox={`0 0 ${width} ${height}`}
+          viewBox={`0 0 ${geometry.width} ${geometry.height}`}
           aria-hidden="true"
         >
           <defs>
@@ -247,31 +266,21 @@ function DagDiagram({
               <path d="M 1 1.5 L 9.2 5 L 1 8.5 L 2.8 5 z" fill="var(--control-line)" />
             </marker>
           </defs>
-          {edgeEntries.map(({ key, edge }) => {
-            const fromPos = positions.get(edge.from);
-            const toPos = positions.get(edge.to);
-            const fromBox = boxOf(edge.from);
-            const toBox = boxOf(edge.to);
-            const curve = dagCurve(fromBox, toBox, fromPos?.col ?? 0, toPos?.col ?? 1);
-
-            return (
-              <g key={key}>
-                <path
-                  d={curve.path}
-                  fill="none"
-                  stroke="var(--control-line)"
-                  strokeWidth="1.75"
-                  strokeDasharray={edge.dashed ? "5 4" : undefined}
-                  markerEnd={`url(#${markerId}-arrow)`}
-                />
-                {edge.label && (
-                  <EdgePill x={curve.labelX} y={curve.labelY} label={edge.label} />
-                )}
-              </g>
-            );
-          })}
+          {geometry.edges.map(({ key, edge, path, pillX, pillY }) => (
+            <g key={key}>
+              <path
+                d={path}
+                fill="none"
+                stroke="var(--control-line)"
+                strokeWidth="1.75"
+                strokeDasharray={edge.dashed ? "5 4" : undefined}
+                markerEnd={`url(#${markerId}-arrow)`}
+              />
+              {edge.label && <EdgePill x={pillX} y={pillY} label={edge.label} />}
+            </g>
+          ))}
         </svg>
-        <div className="diagram-dag-grid">
+        <div ref={gridRef} className="diagram-dag-grid">
           {layers.map((layer) => (
             <div
               key={layer.map((step) => step.id).join("|")}
@@ -488,17 +497,23 @@ export function CycleDiagram({
 }
 
 function EdgePill({ x, y, label }: { x: number; y: number; label: string }) {
-  const compact = label.length > 18 ? `${label.slice(0, 17)}…` : label;
-  const pillWidth = Math.max(28, compact.length * 6.5 + 14);
+  const { compact, width } = edgePillMetrics(label);
 
   return (
     <g className="diagram-svg-pill">
-      <rect x={x - pillWidth / 2} y={y - 10} width={pillWidth} height="20" rx="4" />
+      <rect x={x - width / 2} y={y - 10} width={width} height="20" rx="4" />
       <text x={x} y={y + 4} textAnchor="middle">
         {compact}
       </text>
     </g>
   );
+}
+
+function edgePillMetrics(label: string): { compact: string; width: number } {
+  const compact = label.length > 18 ? `${label.slice(0, 17)}…` : label;
+  const width = Math.max(28, Math.ceil(compact.length * 6.8 + 14));
+
+  return { compact, width };
 }
 
 function isLinear(steps: FlowStep[], edges: FlowEdge[]): boolean {
@@ -665,14 +680,157 @@ function keyedEdges(edges: FlowEdge[]) {
   });
 }
 
-function dagCurve(from: Box, to: Box, fromCol: number, toCol: number) {
+export function computeDagGeometry(
+  edgeEntries: ReadonlyArray<{ key: string; edge: FlowEdge }>,
+  positions: ReadonlyMap<string, { col: number; row: number; count: number }>,
+  boxOf: (id: string) => Box,
+  gridWidth: number,
+  gridHeight: number,
+) {
+  const backLanes = assignBackEdgeLanes(edgeEntries, positions, boxOf);
+  let maxRight = gridWidth;
+  let maxBottom = gridHeight;
+  const rawEdges = edgeEntries.map(({ key, edge }) => {
+    const fromCol = positions.get(edge.from)?.col ?? 0;
+    const toCol = positions.get(edge.to)?.col ?? 1;
+    const fromBox = boxOf(edge.from);
+    const toBox = boxOf(edge.to);
+    const backLane = backLanes.get(key) ?? 0;
+    const curve = dagCurve(fromBox, toBox, fromCol, toCol, backLane);
+    const pillWidth = edge.label ? edgePillMetrics(edge.label).width : 0;
+    const edgeBottom = edge.label
+      ? Math.max(curve.maxY, curve.labelY + 10) + 12
+      : curve.maxY + 10;
+    const edgeRight = edge.label
+      ? Math.max(curve.maxX, curve.labelX + pillWidth / 2) + 8
+      : curve.maxX + 8;
+
+    if (edgeBottom > maxBottom) {
+      maxBottom = edgeBottom;
+    }
+
+    if (edgeRight > maxRight) {
+      maxRight = edgeRight;
+    }
+
+    return { key, edge, curve, pillWidth };
+  });
+  const extraBottom = Math.max(0, Math.ceil(maxBottom - gridHeight));
+  const extraRight = Math.max(0, Math.ceil(maxRight - gridWidth));
+  const width = Number((gridWidth + extraRight).toFixed(2));
+  const height = Number((gridHeight + extraBottom).toFixed(2));
+  const edges = rawEdges.map(({ key, edge, curve, pillWidth }) => {
+    const minPillX = pillWidth / 2 + 4;
+    const maxPillX = Math.max(minPillX, width - pillWidth / 2 - 4);
+    const pillX =
+      edge.label && width >= pillWidth + 8
+        ? clamp(curve.labelX, minPillX, maxPillX)
+        : curve.labelX;
+
+    return {
+      key,
+      edge,
+      path: curve.path,
+      pillX,
+      pillY: curve.labelY,
+    };
+  });
+
+  return { width, height, extraBottom, extraRight, edges };
+}
+
+function assignBackEdgeLanes(
+  edgeEntries: ReadonlyArray<{ key: string; edge: FlowEdge }>,
+  positions: ReadonlyMap<string, { col: number; row: number; count: number }>,
+  boxOf: (id: string) => Box,
+): Map<string, number> {
+  const backEdges = edgeEntries
+    .map(({ key, edge }) => {
+      const fromCol = positions.get(edge.from)?.col ?? 0;
+      const toCol = positions.get(edge.to)?.col ?? 1;
+
+      return { key, edge, fromCol, toCol };
+    })
+    .filter((entry) => entry.toCol < entry.fromCol)
+    .sort((a, b) => a.fromCol - a.toCol - (b.fromCol - b.toCol));
+  const lanes: Array<Array<[number, number]>> = [];
+  const assigned = new Map<string, number>();
+
+  for (const entry of backEdges) {
+    const fromBox = boxOf(entry.edge.from);
+    const toBox = boxOf(entry.edge.to);
+    const centerX = (fromBox.x + toBox.x) / 2;
+    const halfSpan = entry.edge.label
+      ? edgePillMetrics(entry.edge.label).width / 2 + 6
+      : Math.max(12, Math.abs(fromBox.x - toBox.x) / 4);
+    const left = centerX - halfSpan;
+    const right = centerX + halfSpan;
+    let lane = lanes.findIndex((spans) =>
+      spans.every(([spanL, spanR]) => right <= spanL || left >= spanR),
+    );
+
+    if (lane === -1) {
+      lane = lanes.length;
+      lanes.push([]);
+    }
+
+    lanes[lane].push([left, right]);
+    assigned.set(entry.key, lane);
+  }
+
+  return assigned;
+}
+
+function sameDagLayout(prev: LayoutMap | null, next: LayoutMap): boolean {
+  if (!prev) {
+    return false;
+  }
+
+  if (
+    Math.abs(prev.gridWidth - next.gridWidth) > 0.5 ||
+    Math.abs(prev.gridHeight - next.gridHeight) > 0.5
+  ) {
+    return false;
+  }
+
+  const prevKeys = Object.keys(prev.boxes);
+  const nextKeys = Object.keys(next.boxes);
+
+  if (prevKeys.length !== nextKeys.length) {
+    return false;
+  }
+
+  for (const key of nextKeys) {
+    const a = prev.boxes[key];
+    const b = next.boxes[key];
+
+    if (
+      !a ||
+      Math.abs(a.x - b.x) > 0.5 ||
+      Math.abs(a.y - b.y) > 0.5 ||
+      Math.abs(a.width - b.width) > 0.5 ||
+      Math.abs(a.height - b.height) > 0.5
+    ) {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+function dagCurve(
+  from: Box,
+  to: Box,
+  fromCol: number,
+  toCol: number,
+  backLane = 0,
+): DagCurve {
   if (toCol > fromCol) {
     const startX = from.x + from.width / 2 + 4;
     const startY = from.y;
     const endX = to.x - to.width / 2 - 9;
     const endY = to.y;
     const midX = (startX + endX) / 2;
-
     const path =
       `M ${startX} ${startY} ` +
       `C ${midX} ${startY}, ${midX} ${endY}, ${endX} ${endY}`;
@@ -681,6 +839,8 @@ function dagCurve(from: Box, to: Box, fromCol: number, toCol: number) {
       path,
       labelX: midX,
       labelY: (startY + endY) / 2,
+      maxX: Math.max(startX, endX),
+      maxY: Math.max(startY, endY),
     };
   }
 
@@ -690,11 +850,14 @@ function dagCurve(from: Box, to: Box, fromCol: number, toCol: number) {
     const endX = to.x + to.width / 2 + 9;
     const endY = to.y;
     const ctrlX = Math.max(startX, endX) + 32;
+    const labelX = 0.25 * startX + 0.5 * ctrlX + 0.25 * endX;
 
     return {
       path: `M ${startX} ${startY} Q ${ctrlX} ${(startY + endY) / 2}, ${endX} ${endY}`,
-      labelX: 0.25 * startX + 0.5 * ctrlX + 0.25 * endX,
+      labelX,
       labelY: (startY + endY) / 2,
+      maxX: Math.max(startX, endX, labelX) + 4,
+      maxY: Math.max(startY, endY),
     };
   }
 
@@ -702,12 +865,15 @@ function dagCurve(from: Box, to: Box, fromCol: number, toCol: number) {
   const startY = from.y + from.height / 2 + 4;
   const endX = to.x;
   const endY = to.y + to.height / 2 + 9;
-  const ctrlY = Math.max(startY, endY) + 34;
+  const ctrlY = Math.max(startY, endY) + 34 + backLane * 48;
+  const labelY = 0.25 * startY + 0.5 * ctrlY + 0.25 * endY;
 
   return {
     path: `M ${startX} ${startY} Q ${(startX + endX) / 2} ${ctrlY}, ${endX} ${endY}`,
     labelX: (startX + endX) / 2,
-    labelY: 0.25 * startY + 0.5 * ctrlY + 0.25 * endY,
+    labelY,
+    maxX: Math.max(startX, endX),
+    maxY: Math.max(startY, endY, labelY) + 4,
   };
 }
 
