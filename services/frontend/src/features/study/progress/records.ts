@@ -49,3 +49,37 @@ export function useCompletedLessons() {
 
   return done;
 }
+
+export function LessonProgress() {
+  const completed = useCompletedLessons();
+
+  useEffect(() => {
+    const list = document.querySelector(".st-results .st-rows");
+
+    if (!list) {
+      return;
+    }
+
+    const mark = () => {
+      for (const row of list.querySelectorAll<HTMLElement>("[data-lesson-slug]")) {
+        const slug = row.dataset.lessonSlug ?? "";
+
+        row.toggleAttribute("data-done", !!completed?.has(slug));
+      }
+    };
+
+    mark();
+
+    if (!completed?.size) {
+      return;
+    }
+
+    const changes = new MutationObserver(mark);
+
+    changes.observe(list, { childList: true, subtree: true });
+
+    return () => changes.disconnect();
+  }, [completed]);
+
+  return null;
+}

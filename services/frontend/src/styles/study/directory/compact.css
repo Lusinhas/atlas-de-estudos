@@ -1,5 +1,5 @@
 @media (max-width: 680px) {
-  .st-directory {
+  .st-lessons {
     --index: 2rem;
   }
 
@@ -21,32 +21,32 @@
     min-width: 0;
   }
 
-  .st-directory .st-row {
+  .st-lessons .st-row {
     align-items: start;
   }
 
-  .st-directory .st-row > .st-line {
+  .st-lessons .st-row > .st-line {
     flex-direction: column;
     align-items: stretch;
     gap: var(--space-2);
   }
 
-  .st-directory .st-chevron {
+  .st-lessons .st-chevron {
     margin-top: var(--space-1);
   }
 
-  .st-directory .st-row .st-time > .icon {
+  .st-lessons .st-row .st-time > .icon {
     display: block;
   }
 }
 
 @media (max-width: 479px) {
   .st-directory > summary,
-  .st-directory .st-row {
+  .st-lessons .st-row {
     column-gap: var(--space-2);
   }
 
-  .st-directory .st-text > small {
+  .st-lessons .st-text > small {
     font-size: var(--size-small);
   }
 }

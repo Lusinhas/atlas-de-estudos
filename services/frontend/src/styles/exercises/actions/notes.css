@@ -6,11 +6,8 @@
 
 .st-entry {
   display: grid;
-  gap: var(--space-2);
-}
-
-.st-entry > .label {
-  margin: 0;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
 }
 
 .st-entry > textarea {
@@ -25,18 +22,60 @@
   margin: 0;
 }
 
-.st-answer-note {
+.st-response {
   display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  row-gap: var(--space-2);
+}
+
+.st-response > * {
+  grid-column: 1 / -1;
+}
+
+.st-response .st-entry > textarea {
+  field-sizing: content;
+  min-height: calc(2lh + var(--space-5));
+  max-height: 18rem;
+  background: var(--sunken);
+  font-size: max(1rem, var(--reader-font));
+  line-height: 1.5;
+  outline-offset: -1px;
+}
+
+.st-response > .button {
+  width: 100%;
+  align-self: start;
+}
+
+@container stage (width >= 28rem) {
+  .st-response > .button {
+    grid-area: 2 / 2;
+    z-index: 1;
+  }
+
+  .st-response > .st-summary {
+    grid-row: 2;
+  }
+}
+
+.st-response > .st-summary {
+  --reveal-ink: var(--link);
+  --reveal-hover: var(--area-surface);
+  min-width: 0;
+  border: 0;
+}
+
+.st-response > .st-summary > summary {
+  width: fit-content;
+  min-height: var(--control-height);
   gap: var(--space-2);
+  padding: var(--space-2);
+  margin-inline-start: calc(-1 * var(--space-2));
+  border-radius: var(--radius-m);
 }
 
-.st-answer-note .st-entry > textarea {
-  min-height: 5.5rem;
-}
-
-.st-answer-actions {
-  display: flex;
-  justify-content: flex-end;
+.st-response .disclosure-content {
+  min-width: 0;
 }
 
 .st-notes.st-visitor {

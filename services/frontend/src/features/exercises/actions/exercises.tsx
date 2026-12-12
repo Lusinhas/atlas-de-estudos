@@ -1,7 +1,6 @@
 import { Assessment, type Quiz, type Reader } from "~/features/exercises/verification";
 import { Box } from "~/features/lesson/boxes";
-import type { Reading } from "~/features/lesson/publication";
-import { Reveal } from "~/features/lesson/solution";
+import type { Lesson, Reading } from "~/features/lesson/publication";
 import type { Progress } from "~/features/reader/progress";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
@@ -20,39 +19,28 @@ interface Props {
   quiz: Quiz;
 }
 
-interface ExerciseProps {
-  task: Task;
-  data: Reading;
-  path: string;
-}
-
 export function Exercises({ data, progress, reader, quiz }: Props) {
   const { lesson, study } = data;
 
   return (
     <>
       <Assessment state={quiz} progress={progress} reader={reader} />
-      {prompts(lesson).map((task) => (
-        <Exercise key={task.id} task={task} data={data} path={reader.path} />
-      ))}
+      {prompts(lesson).map((task) => exercise(task, lesson, reader.path))}
       {study.application && <Application question={study.application} />}
     </>
   );
 }
 
-function Exercise({ task, data, path }: ExerciseProps) {
-  const { lesson } = data;
-  const label = task.category !== task.title && (
-    <span className="sheet-label">{task.category}</span>
-  );
+function exercise(task: Task, lesson: Lesson, path: string) {
+  const extra = task.category === "Aprofundamento" && task.category !== task.title;
 
   return (
     <Box
+      key={task.id}
       id={task.anchor}
-      title={task.title}
-      icon="edit"
+      title={heading(task.heading)}
+      aside={extra && <span className="sheet-label">{task.category}</span>}
       className="st-exercise"
-      aside={label}
       bare
     >
       {task.id !== task.anchor && <span id={task.id} className="st-anchor" />}
@@ -68,18 +56,27 @@ function Exercise({ task, data, path }: ExerciseProps) {
           id={`${lesson.id}/${task.id}`}
           title={`${lesson.title} · ${task.title}`}
           url={`${path}?modo=exercicios#${task.anchor}`}
+          label={task.answer}
+          blocks={task.solution}
         />
       </div>
-      {task.solution.length > 0 && (
-        <Reveal
-          open={task.answer ?? "Conferir o raciocínio"}
-          close="Recolher resposta"
-          icon="lesson"
-        >
-          <RichText value={task.solution} inlineListItems />
-        </Reveal>
-      )}
     </Box>
+  );
+}
+
+function heading({ number, prefix, name }: Task["heading"]) {
+  return (
+    <>
+      {number && (
+        <span className="st-marker" aria-hidden="true">
+          {number}
+        </span>
+      )}
+      <span>
+        {prefix && <span className="visually-hidden">{prefix}</span>}
+        {name}
+      </span>
+    </>
   );
 }
 
@@ -88,10 +85,7 @@ function Intro({ task }: { task: Task }) {
     <div className="st-task-intro">
       {keyed(task.intro).map(({ key, value }) =>
         value.role === "lead" || value.role === "question" ? (
-          <p
-            key={key}
-            className={value.role === "lead" ? "st-task-lead" : "st-task-question"}
-          >
+          <p key={key} className={`st-task-${value.role}`}>
             <Prose compact text={value.text} />
           </p>
         ) : (

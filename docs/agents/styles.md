@@ -232,7 +232,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [notebook/overview/](../../services/frontend/src/styles/notebook/overview/)
 
 - [index.ts](../../services/frontend/src/styles/notebook/overview/index.ts) — Carrega a escrita da anotação e o estado inicial do caderno.
-- [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Estiliza a faixa de escrita no topo dos registros e o giro do ícone de Nova anotação.
+- [compose.css](../../services/frontend/src/styles/notebook/overview/compose.css) — Centraliza **Nova anotação** no cabeçalho e estiliza o giro do ícone e a faixa de escrita no topo dos registros.
 - [start.css](../../services/frontend/src/styles/notebook/overview/start.css) — Deixa o estado vazio Nenhum registro no caderno com a altura do próprio conteúdo, esconde-o enquanto os registros abrem, com as linhas de espera compartilhadas por cima, divididas por igual na mesma altura, e o revela com esmaecimento.
 
 ### [notebook/reader/](../../services/frontend/src/styles/notebook/reader/)
@@ -404,10 +404,10 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [exercises/actions/](../../services/frontend/src/styles/exercises/actions/)
 
 - [index.ts](../../services/frontend/src/styles/exercises/actions/index.ts) — Carrega a janela de exercício, as anotações, o retorno da resolução e a questão de aplicação.
-- [feedback.css](../../services/frontend/src/styles/exercises/actions/feedback.css) — Numera os passos das resoluções e organiza em colunas as afirmações de respostas que usam algarismos romanos.
-- [notes.css](../../services/frontend/src/styles/exercises/actions/notes.css) — Organiza o campo das anotações e das respostas, o botão de salvar alinhado à direita e o convite do visitante numa caixa rebaixada.
+- [feedback.css](../../services/frontend/src/styles/exercises/actions/feedback.css) — Numera os passos das resoluções de exemplos e práticas, preserva as listas internas, destaca o bloco de resposta e organiza as afirmações em algarismos romanos.
+- [notes.css](../../services/frontend/src/styles/exercises/actions/notes.css) — Mantém a pauta das anotações e deixa o campo de resposta crescer com o texto. O controle da resolução e o botão de salvar dividem a linha quando há espaço.
 - [application.css](../../services/frontend/src/styles/exercises/actions/application.css) — Ajusta o enunciado da questão de prova vinculada dentro da caixa **Aplique na prova**.
-- [task.css](../../services/frontend/src/styles/exercises/actions/task.css) — Formata o enunciado, a abertura em caixa rebaixada, a pergunta e o atalho de revisão de cada exercício do leitor.
+- [task.css](../../services/frontend/src/styles/exercises/actions/task.css) — Alinha o número ao título da prática e organiza o enunciado, a pergunta, a revisão e a explicação em destaque abaixo das ações.
 
 ## [labs/](../../services/frontend/src/styles/labs/)
 
@@ -468,7 +468,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/study/directory/index.ts) — Agrupa o resumo expansível das unidades e a lista de aulas.
 - [summary.css](../../services/frontend/src/styles/study/directory/summary.css) — Fixa o resumo enquanto a unidade está aberta e organiza o ícone, o título, as quantidades, a barra de progresso e a seta.
-- [rows.css](../../services/frontend/src/styles/study/directory/rows.css) — Alinha os números, a indicação de conclusão e os tempos das aulas, com espaço para as descrições completas.
+- [rows.css](../../services/frontend/src/styles/study/directory/rows.css) — Alinha números, conclusão e duração nas unidades e nos resultados da biblioteca, com espaço para as descrições completas.
 - [compact.css](../../services/frontend/src/styles/study/directory/compact.css) — Em telas estreitas, põe o progresso abaixo do título da unidade e a duração da aula abaixo da descrição.
 
 ### [study/library/](../../services/frontend/src/styles/study/library/)

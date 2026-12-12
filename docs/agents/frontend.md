@@ -1108,11 +1108,11 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 **[features/exercises/actions/](../../services/frontend/src/features/exercises/actions/)**
 
-- [answer.tsx](../../services/frontend/src/features/exercises/actions/answer.tsx) — Apresenta o campo da resposta de cada exercício, gravado no caderno, ou, para o visitante, o convite para entrar.
+- [answer.tsx](../../services/frontend/src/features/exercises/actions/answer.tsx) — Apresenta o campo da resposta de cada exercício ou o convite de acesso para o visitante. O painel expansível mantém o título editorial ou identifica a resolução quando ela começa pela explicação.
 - [application.tsx](../../services/frontend/src/features/exercises/actions/application.tsx) — Apresenta a questão de prova vinculada ao fim dos exercícios numa caixa com o enunciado resumido, banca, ano, fase e número como dados rotulados e **Resolver questão** no rodapé.
-- [exercises.tsx](../../services/frontend/src/features/exercises/actions/exercises.tsx) — Apresenta a verificação e cada atividade de prática numa caixa com o enunciado, o campo de resposta e o raciocínio num painel expansível no fim da caixa.
+- [exercises.tsx](../../services/frontend/src/features/exercises/actions/exercises.tsx) — Apresenta a verificação e as práticas com número, título acessível completo, enunciado, pergunta e área de resposta.
 - [index.ts](../../services/frontend/src/features/exercises/actions/index.ts) — Expõe os exercícios do leitor.
-- [prompts.ts](../../services/frontend/src/features/exercises/actions/prompts.ts) — Organiza enunciados e resoluções das atividades de cada aula e preserva a relação entre as perguntas e seus exemplos.
+- [prompts.ts](../../services/frontend/src/features/exercises/actions/prompts.ts) — Separa o número do título da prática e mantém os vínculos com os exemplos. Distingue o enunciado da resolução pelos papéis dos blocos ou, quando eles faltam, pelo início do complemento anexado ou pela caixa de resposta.
 
 **[features/exercises/check/](../../services/frontend/src/features/exercises/check/)**
 
@@ -1289,7 +1289,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [access.tsx](../../services/frontend/src/features/study/progress/access.tsx) — Lê o sinal de sessão depois da montagem e oferece a ação de entrar com retorno à página, a nota que convida o visitante a guardar o progresso e `PendingAction`, o botão neutro com esqueleto que ocupa o lugar da ação principal enquanto o progresso carrega.
 - [course.tsx](../../services/frontend/src/features/study/progress/course.tsx) — Conta as aulas ou atividades feitas com `followRecords` e atualiza a barra, o placar por extenso e a indicação **Começar**, **Continuar** ou **Rever** nos cursos e treinos.
 - [index.ts](../../services/frontend/src/features/study/progress/index.ts) — Expõe o acesso do estudante, o progresso por curso, as aulas concluídas e a próxima aula do curso.
-- [records.ts](../../services/frontend/src/features/study/progress/records.ts) — Reúne as aulas concluídas registradas no caderno da conta; para quem entrou, espera a primeira troca do caderno com `followRecords`, deixando o conjunto indefinido enquanto isso, e acompanha as mudanças do caderno e da sessão.
+- [records.ts](../../services/frontend/src/features/study/progress/records.ts) — Reúne as aulas concluídas registradas no caderno da conta; para quem entrou, espera a primeira troca do caderno com `followRecords`, deixando o conjunto indefinido enquanto isso, e acompanha as mudanças do caderno e da sessão. A ilha `LessonProgress` aplica o conjunto às linhas da biblioteca, inclusive depois da troca de resultados.
 - [resume.ts](../../services/frontend/src/features/study/progress/resume.ts) — Escolhe a ação principal do curso: **Começar: <primeira aula>**, **Continuar: <próxima aula>** ou **Rever o curso**.
 
 **[features/study/routing/](../../services/frontend/src/features/study/routing/)**
@@ -1303,7 +1303,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 
 - [heading.ts](../../services/frontend/src/features/study/results/heading.ts) — Escolhe o título da caixa de resultados: **Resultados para “termo”**, o formato com o curso ou a área escolhidos ou **Aulas**.
 - [index.ts](../../services/frontend/src/features/study/results/index.ts) — Expõe a lista de resultados da biblioteca e a linha de aula.
-- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Renderiza uma aula encontrada como linha numerada com o subtítulo e suas fórmulas, o curso em etiqueta com ícone, embrulhada como item da linha de metadados, quando a lista mistura cursos, o tempo com relógio e a seta.
+- [listing.tsx](../../services/frontend/src/features/study/results/listing.tsx) — Usa a linha das unidades para a aula encontrada, com identificador para a conclusão, número, título, subtítulo com fórmulas, tempo e seta. Uma etiqueta com ícone identifica o curso quando há mais de um na lista.
 - [pages.tsx](../../services/frontend/src/features/study/results/pages.tsx) — Monta a faixa de paginação com todas as páginas até sete ou com a primeira, a última e as vizinhas, preservando os filtros.
 - [results.tsx](../../services/frontend/src/features/study/results/results.tsx) — Apresenta numa caixa atualizada no lugar o título da seleção, a quantidade e a posição da página, as aulas encontradas com a paginação na última linha ou o estado vazio **Nenhuma aula encontrada**, sem repetir **Limpar filtros**, que fica na barra.
 

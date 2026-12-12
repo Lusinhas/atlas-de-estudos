@@ -30,6 +30,7 @@ export function Listing({ lesson, number, course }: Props) {
     <Line
       href={lessonLink(lesson)}
       marker={number}
+      lessonSlug={lesson.slug}
       title={lesson.title}
       detail={lesson.subtitle && <Prose compact="label" text={lesson.subtitle} />}
       meta={(course || minutes > 0) && meta}

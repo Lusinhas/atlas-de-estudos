@@ -1,5 +1,4 @@
 .st-directory {
-  --index: 2.25rem;
   --unit-top: var(--bar-height);
   scroll-margin-top: var(--sticky-top);
 }

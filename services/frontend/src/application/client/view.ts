@@ -18,6 +18,8 @@ export function view(url: string, status: number, landing = false) {
 }
 
 export const islands: Islands = {
+  "lesson-progress": async () =>
+    (await import("~/features/study/progress")).LessonProgress,
   "course-progress": async () =>
     (await import("~/features/study/progress")).CourseProgress,
 };

@@ -284,6 +284,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [viewport.ts](../../tests/suites/features/rendering/routes/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
       - [book.spec.ts](../../tests/suites/features/results/book.spec.ts) — Percorre as duas páginas de um caderno, confere o foco e conserva seu contexto ao abrir questões.
+      - [lessons.spec.ts](../../tests/suites/features/results/lessons.spec.ts) — Conclui uma aula e confere a indicação visual e acessível da conclusão e a numeração das outras aulas ao refazer a busca.
       - [lists.spec.ts](../../tests/suites/features/results/lists.spec.ts) — Verifica que, em Provas, Questões e Redações, os resultados e a barra de filtros trocam numa View Transition `atlas-swap` ao buscar e ao limpar, com resultados vazios no meio, e que com movimento reduzido a troca é imediata, sem View Transition nem animação dos itens, com a busca enviada pelo Enter. Em `/aulas`, confere que uma nova busca mantém a lista de aulas preenchida, sem recarregar a página.
     - **search/**
       - **busy/**
@@ -331,6 +332,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [resize.spec.ts](../../tests/suites/features/study/quiz/resize.spec.ts) — Mede a altura da pergunta rápida durante a abertura e a inversão do movimento. Confere a correção imediata com as animações pausadas.
       - **reader/**
         - [callout.spec.ts](../../tests/suites/features/study/reader/callout.spec.ts) — Publica um lembrete e uma retomada com parágrafos e lista e confere, no computador e no celular, que o texto tem recuo da borda, que os itens ficam recuados em relação aos parágrafos, com o marcador dentro da caixa, e que o espaço antes e depois da lista é o mesmo.
+        - [exercise.spec.ts](../../tests/suites/features/study/reader/exercise.spec.ts) — Confere o título acessível da prática, o crescimento da resposta, a ordem do teclado, a abertura da resolução e a resposta salva após recarregar. Também confere a prática com passos anexados, visíveis para o visitante apenas ao expandir a resolução.
         - [headings.spec.ts](../../tests/suites/features/study/reader/headings.spec.ts) — Publica aulas com títulos, subtítulos e tabelas comparativas e confere, no computador e no celular, que a legenda de uma tabela no início da seção e um subtítulo logo abaixo de um título ficam no espaço do texto, mais perto do título do que de uma tabela ou de um subtítulo no meio do conteúdo, e que a abertura da leitura mantém o mesmo espaço.
         - [opening.spec.ts](../../tests/suites/features/study/reader/opening.spec.ts) — Segue a abertura da unidade pela sequência de estudo até a primeira aula e confere o texto sem rolagem interna.
       - **reading/**

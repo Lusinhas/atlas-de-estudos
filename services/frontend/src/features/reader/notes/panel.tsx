@@ -89,7 +89,7 @@ function Editor({ note, strategy }: { note: Note; strategy: boolean }) {
       </div>
       <footer className="st-notes-foot">
         <p className="hint">A anotação fica guardada em Meu caderno.</p>
-        <Save note={note} label="Salvar anotação" small />
+        <Save note={note} label="Salvar anotação" variant="small" />
       </footer>
     </>
   );

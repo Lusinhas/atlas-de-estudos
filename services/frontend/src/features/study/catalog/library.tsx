@@ -1,6 +1,8 @@
 import { amount, type Collection } from "~/features/study/course";
+import { LessonProgress } from "~/features/study/progress";
 import { Results } from "~/features/study/results";
 import { libraryFilters, places } from "~/features/study/routing";
+import { Island } from "~/ui/islands";
 import { PageHeader } from "~/ui/page";
 import { Courses } from "./courses";
 import { Filter } from "./filter";
@@ -27,7 +29,12 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         meta={totals(data.facets)}
       />
       <Filter url={url} facets={data.facets} total={total} />
-      <div className="st-results">
+      {filtered && (
+        <div hidden>
+          <Island name="lesson-progress" component={LessonProgress} props={{}} />
+        </div>
+      )}
+      <div className={filtered ? "st-results st-lessons" : "st-results"}>
         {filtered ? (
           <Results url={url} data={data} />
         ) : (

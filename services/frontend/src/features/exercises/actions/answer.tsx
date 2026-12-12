@@ -1,33 +1,56 @@
+import type { Block } from "~/features/lesson/publication";
+import { Reveal } from "~/features/lesson/solution";
 import { Field, Save, useDraft } from "~/features/reader/notes";
 import { SignIn, useMember } from "~/features/study/progress";
+import { RichText } from "~/ui/content";
 
-interface Props {
+interface Target {
   id: string;
   title: string;
   url: string;
 }
 
-export function Answer(props: Props) {
-  const member = useMember();
-
-  return member === false ? <Invite /> : <Draft {...props} />;
+interface Props extends Target {
+  label?: string;
+  blocks: Block[];
 }
 
-function Draft(props: Props) {
+export function Answer({ label, blocks, ...target }: Props) {
+  const member = useMember();
+
+  return (
+    <div className="st-response">
+      {member === false ? <Invite /> : <Draft {...target} />}
+      {blocks.length > 0 && (
+        <Reveal
+          open={label ?? "Conferir o raciocínio"}
+          close={label ? "Ocultar resposta" : "Ocultar o raciocínio"}
+        >
+          <div className="st-solution">
+            {blocks[0].type !== "heading" && blocks[0].type !== "callout" && (
+              <h3>Resolução</h3>
+            )}
+            <RichText value={blocks} inlineListItems />
+          </div>
+        </Reveal>
+      )}
+    </div>
+  );
+}
+
+function Draft(props: Target) {
   const note = useDraft({ ...props, exercise: true });
 
   return (
-    <div className="st-answer-note">
+    <>
       <Field
         note={note}
         label="Sua resposta"
-        placeholder="Escreva seu raciocínio."
+        placeholder="Escreva sua resposta…"
         compact
       />
-      <div className="st-answer-actions">
-        <Save note={note} label="Salvar resposta" small />
-      </div>
-    </div>
+      <Save note={note} label="Salvar resposta" variant="primary" />
+    </>
   );
 }
 

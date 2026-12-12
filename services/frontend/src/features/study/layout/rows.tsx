@@ -9,10 +9,8 @@ interface LineProps {
   marker?: ReactNode;
   detail?: ReactNode;
   meta?: ReactNode;
-  status?: ReactNode;
-  action?: boolean;
-  current?: boolean;
   done?: boolean;
+  lessonSlug?: string;
 }
 
 type Datum = [term: string, value: ReactNode, icon?: string];
@@ -20,35 +18,31 @@ type Datum = [term: string, value: ReactNode, icon?: string];
 export type Count = [value: number, singular: string, plural: string];
 
 export function Line(props: LineProps) {
-  const { href, title, marker, detail, meta, status, current, done } = props;
+  const { href, title, marker, detail, meta, done, lessonSlug } = props;
+  const tracked = done || !!lessonSlug;
 
   return (
     <a
       className="st-row"
       href={href}
       data-invert=""
-      data-action={props.action || undefined}
       data-done={done || undefined}
-      aria-current={current ? "page" : undefined}
+      data-lesson-slug={lessonSlug}
     >
       <span className="st-index" aria-hidden="true">
-        {done ? <Done /> : marker}
+        {!done && <span>{marker}</span>}
+        {tracked && <Done />}
       </span>
       <span className="st-line">
         <span className="st-text">
           <strong>{title}</strong>
-          {done && <span className="visually-hidden">Concluída</span>}
+          {tracked && <span className="visually-hidden st-completed">Concluída</span>}
           {detail && <small>{detail}</small>}
         </span>
-        {(meta || status) && (
-          <span className="meta">
-            {meta}
-            {status}
-          </span>
-        )}
+        {meta && <span className="meta">{meta}</span>}
       </span>
       <span className="st-chevron" aria-hidden="true">
-        {!current && <Icon name="next" size={16} />}
+        <Icon name="next" size={16} />
       </span>
     </a>
   );

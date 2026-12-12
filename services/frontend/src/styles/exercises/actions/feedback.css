@@ -1,21 +1,28 @@
 .st-steps {
+  margin: 0;
+}
+
+.st-steps,
+.st-solution .rich > ol:not(.visual *) {
   display: grid;
   gap: var(--space-3);
   max-width: var(--measure);
-  margin: 0;
   padding: 0;
   list-style: none;
   counter-reset: step;
 }
 
-.st-steps li {
+.st-steps > li,
+.st-solution .rich > ol > li {
   position: relative;
+  min-width: 0;
   min-height: var(--space-6);
   padding-inline-start: calc(var(--space-6) + var(--space-3));
   counter-increment: step;
 }
 
-.st-steps li::before {
+.st-steps > li::before,
+.st-solution .rich > ol > li::before {
   content: counter(step) / "";
   position: absolute;
   inset: 0.15em auto auto 0;
@@ -31,7 +38,8 @@
   font-variant-numeric: tabular-nums;
 }
 
-.st-steps li > .katex-display:only-child {
+.st-steps > li > .katex-display:only-child,
+.st-solution .rich > ol > li > .katex-display:only-child {
   margin-block: 0;
   text-align: left;
 }
@@ -58,25 +66,34 @@
   margin: 0;
 }
 
-.st-exercise .st-summary .disclosure-content > .rich {
-  padding: var(--space-4) var(--pad-box) var(--pad-box);
-  border-top: 1px solid var(--line);
+.st-solution .rich > ol > li + li {
+  margin-block-start: 0;
 }
 
-.st-exercise .st-summary .rich > ol {
-  margin: 0;
-  padding-inline-start: 1.6em;
+.st-solution .rich > ol > li::before {
+  border-color: var(--area-line);
+  color: var(--area-solid);
 }
 
-.st-exercise .st-summary .rich > ol > li + li {
-  margin-top: 0.6em;
+.st-solution .rich > :first-child {
+  margin-block-start: 0;
 }
 
-.st-exercise .st-summary .rich > ol > li::marker {
-  color: var(--text-faint);
-  font: var(--weight-strong) 0.9em var(--font-ui);
+.st-solution .rich > aside {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
 }
 
-.st-exercise .st-summary .rich li > p {
-  margin: 0;
+.st-solution .rich > * + aside {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line-strong);
+}
+
+.st-solution .rich > aside > strong {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--area-solid);
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-ui);
 }

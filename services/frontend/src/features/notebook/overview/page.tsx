@@ -75,7 +75,7 @@ function Write({ control, open, change }: WriteProps) {
       aria-controls="nb-compose"
       onClick={() => change(!open)}
     >
-      <Icon name={open ? "close" : "plus"} size={16} />
+      <Icon name={open ? "close" : "plus"} size={20} />
       Nova anotação
     </button>
   );

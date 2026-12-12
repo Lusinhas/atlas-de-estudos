@@ -72,6 +72,8 @@ Verificação direcionada. Confira seleção, foco e atalhos no navegador, os gr
 A biblioteca permite localizar aulas publicadas e entrar em um curso. O backend monta o curso com aulas dos módulos, vínculos editoriais e ordem de estudo. A grade distingue etapas e complementos. O leitor usa essa organização para os vizinhos da sequência. Evite derivar uma segunda sequência no navegador ao alterar os cartões ou os vínculos. O catálogo sem aulas publicadas pode mostrar os filtros e os estados vazios, e um endereço sem material retorna conteúdo ausente.
 
 - [Catálogo de aulas](../../services/frontend/src/features/study/catalog/)
+- [Progresso dos resultados e das unidades](../../services/frontend/src/features/study/progress/records.ts)
+- [Conclusões ao filtrar aulas](../../tests/suites/features/results/lessons.spec.ts)
 - [Grade e etapas](../../services/frontend/src/features/study/curriculum/)
 - [Consulta de curso](../../services/backend/crates/functionality/src/queries/catalog/study/courses.rs)
 - [Detalhe de aula](../../services/backend/crates/functionality/src/services/catalog/study/lessons.rs)

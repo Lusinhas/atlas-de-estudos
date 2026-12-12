@@ -10,21 +10,51 @@ export function prompts(lesson: Lesson) {
       ...activityLabel(lesson.slug, chapter, index),
     }))
     .toSorted((a, b) => a.position - b.position)
-    .map(({ chapter, label }) => {
-      const intro = chapter.blocks.filter(
-        (block) => block.role === "question" || block.role === "lead",
-      );
-      const solution = chapter.blocks.filter(
-        (block) => !intro.includes(block) && block.role !== "question",
-      );
+    .map(({ chapter, label }, index) => {
+      const intro = statement(chapter.blocks);
+      const solution = chapter.blocks.filter((block) => !intro.includes(block));
 
       return {
         ...label,
+        heading: heading(label.title, index + 1),
         id: chapter.id,
-        intro: intro.length ? intro : chapter.blocks,
+        intro,
         solution: reasoning(solution),
       };
     });
+}
+
+function statement(blocks: Block[]) {
+  const explicit = blocks.filter(
+    (block) => block.role === "question" || block.role === "lead",
+  );
+
+  if (explicit.length) {
+    return explicit;
+  }
+
+  const start = blocks.findIndex(
+    (block, index) =>
+      index > 0 &&
+      (block.activity?.appendTo ||
+        (block.type === "callout" && block.title === "Resposta")),
+  );
+
+  return start < 0 ? blocks : blocks.slice(0, start);
+}
+
+function heading(title: string, number: number) {
+  const parts = /^Prática\s+(\d+)\s*[:–—-]\s*(.+)$/iu.exec(title);
+
+  if (parts) {
+    return {
+      number: parts[1],
+      name: parts[2],
+      prefix: title.slice(0, -parts[2].length),
+    };
+  }
+
+  return { name: title, number: /^Prática\s+\d+$/iu.test(title) ? null : number };
 }
 
 function reasoning(blocks: Block[]) {

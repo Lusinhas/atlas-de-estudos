@@ -21,7 +21,7 @@ export function Directory(props: DirectoryProps) {
 
   return (
     <details
-      className="st-directory disclosure"
+      className="st-directory st-lessons disclosure"
       open={props.open}
       id={`etapa-${slug}`}
       data-unit={number === undefined || undefined}

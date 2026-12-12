@@ -13,17 +13,17 @@ interface FieldProps {
 interface SaveProps {
   note: Note;
   label: string;
-  small?: boolean;
+  variant: "primary" | "small";
 }
 
 export function Field({ note, label, placeholder, compact }: FieldProps) {
   return (
     <div className="st-notes" aria-busy={note.busy}>
       <label className="st-entry">
-        <span className={compact ? "label" : "visually-hidden"}>{label}</span>
+        <span className="visually-hidden">{label}</span>
         <textarea
-          className="ruled-paper"
-          rows={compact ? 3 : 5}
+          className={compact ? undefined : "ruled-paper"}
+          rows={compact ? 2 : 5}
           value={note.draft ?? ""}
           readOnly={note.draft === null || note.busy}
           onChange={(event) => note.write(event.target.value)}
@@ -50,11 +50,11 @@ export function Field({ note, label, placeholder, compact }: FieldProps) {
   );
 }
 
-export function Save({ note, label, small }: SaveProps) {
+export function Save({ note, label, variant }: SaveProps) {
   return (
     <button
       type="button"
-      className={small ? "button small" : "button"}
+      className={`button ${variant}`}
       disabled={!note.draft?.trim() || note.busy}
       aria-busy={note.busy || undefined}
       onClick={note.save}
