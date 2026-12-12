@@ -165,7 +165,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 
 #### [tests/editor/records/](../../services/frontend/tests/editor/records/)
 
-- [quick.test.ts](../../services/frontend/tests/editor/records/quick.test.ts) — Confere a pergunta rápida do editor: alternativas com letra, remoção ao apagar tudo, aviso do que falta e a correta marcada no formulário.
+- [quick.test.ts](../../services/frontend/tests/editor/records/quick.test.ts) — Confere as letras, a remoção ao apagar tudo, a validação e a resposta correta da pergunta rápida. Verifica as instruções do cabeçalho para incluir ou remover a pergunta, as alternativas salvas e a ação de adicionar outra.
 - [revisions.test.ts](../../services/frontend/tests/editor/records/revisions.test.ts) — Confere que a revisão do texto mantém a ordem publicada e os vínculos das alternativas e que os tipos renderizados preservam o contrato dos valores.
 - [texts.test.ts](../../services/frontend/tests/editor/records/texts.test.ts) — Confere que os textos de apoio voltam aos mesmos blocos sem mudança, que a edição grava título e parágrafos, que o editor mostra campos em vez de JSON e que a coluna **Tipo** dos arquivos usa nomes legíveis.
 - [values.test.ts](../../services/frontend/tests/editor/records/values.test.ts) — Confere que blocos ricos e metadados de alternativas sobrevivem a edições alheias, que limpar a data envia `null` e que o gabarito importado continua selecionado.

@@ -26,17 +26,27 @@ export function Fields({ state, fields, draft, problem }: FieldsProps) {
   const visible = fields.filter((key) => key !== "publication");
   const shared = { state, draft, problem };
 
-  return layoutOf(resource, visible).map(([title, lines]) => (
-    <ContentSection key={title} rows title={title}>
-      <div className="field-grid editor-fields">
-        {lines.flatMap((line) =>
-          line.map((key) => (
-            <Field key={key} name={key} span={spanOf(line, key)} {...shared} />
-          )),
-        )}
-      </div>
-    </ContentSection>
-  ));
+  return layoutOf(resource, visible).map(([title, lines]) => {
+    if (lines.length === 1 && lines[0].length === 1 && lines[0][0] === "check") {
+      const message = problem?.field === "check" ? problem.message : undefined;
+
+      return (
+        <CheckField key={title} title={title} value={draft?.check} problem={message} />
+      );
+    }
+
+    return (
+      <ContentSection key={title} rows title={title}>
+        <div className="field-grid editor-fields">
+          {lines.flatMap((line) =>
+            line.map((key) => (
+              <Field key={key} name={key} span={spanOf(line, key)} {...shared} />
+            )),
+          )}
+        </div>
+      </ContentSection>
+    );
+  });
 }
 
 function Field(props: FieldProps) {
@@ -44,10 +54,6 @@ function Field(props: FieldProps) {
   const resource = resources[state.section]?.[0] ?? "";
   const locked = resource === "areas" && !!state.item;
   const message = problem?.field === name ? problem.message : undefined;
-
-  if (name === "check") {
-    return <CheckField value={draft?.check} problem={message} />;
-  }
 
   if (name === "icon") {
     const token = state.token ?? "";

@@ -12,7 +12,7 @@ interface PanelProps {
 
 interface AboutProps {
   title: string;
-  course: Pick<Course, "icon" | "category">;
+  course?: Pick<Course, "icon" | "category">;
   description?: string;
   children?: ReactNode;
 }
@@ -48,11 +48,13 @@ export function About({ title, course, description, children }: AboutProps) {
     return null;
   }
 
-  const heading = (
+  const heading = course ? (
     <span className="st-about-title">
       <CourseIcon course={course} size={28} variant="glyph" />
       {title}
     </span>
+  ) : (
+    title
   );
 
   return (

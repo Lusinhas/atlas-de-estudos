@@ -64,7 +64,12 @@ test("uma imagem própria enviada vira o ícone da disciplina no site", async ({
     .toBe(1);
 
   await open(page, site, "/aulas/matematica");
+  const rail = page.getByRole("complementary", { name: "Sobre o curso" });
+  await expect(rail.getByRole("heading", { name: "Sobre o curso" })).toBeVisible();
+  await expect(rail.locator(".emblem")).toHaveCount(0);
+
+  await open(page, site, "/treinos/matematica");
   await expect(
-    page.getByRole("complementary", { name: "Sobre o curso" }).locator(".emblem img"),
+    page.getByRole("complementary", { name: "Sobre o treino" }).locator(".emblem img"),
   ).toHaveAttribute("src", source);
 });

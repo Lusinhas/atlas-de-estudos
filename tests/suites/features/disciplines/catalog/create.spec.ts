@@ -83,8 +83,7 @@ test("a equipe cria uma categoria e uma disciplina com ícones e o site mostra o
   await expect(heading.locator(".masthead-meta > span").first()).toHaveText(
     "Área: Ciências da Natureza",
   );
-  await expectStill(
-    page.getByRole("complementary", { name: "Sobre o curso" }),
-    "magnet",
-  );
+  const rail = page.getByRole("complementary", { name: "Sobre o curso" });
+  await expect(rail.getByRole("heading", { name: "Sobre o curso" })).toBeVisible();
+  await expect(rail.locator(".emblem")).toHaveCount(0);
 });

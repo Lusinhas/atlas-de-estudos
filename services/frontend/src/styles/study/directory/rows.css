@@ -1,0 +1,69 @@
+.st-directory .disclosure-content > * {
+  border-top: 1px solid var(--line);
+}
+
+.st-directory .st-row {
+  min-height: 64px;
+  padding-block: var(--space-4);
+}
+
+.st-directory .st-row > .st-index {
+  place-items: center;
+  justify-self: center;
+  min-width: 1.875rem;
+  min-height: 1.875rem;
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+  transition:
+    color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
+}
+
+.st-directory .st-row:not([data-done]) .st-index {
+  background: var(--sunken);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.st-directory .st-row:not([data-done]):is(:hover, :focus-visible) .st-index {
+  color: var(--area-solid);
+  background: var(--area-surface);
+}
+
+.st-directory .st-done-mark {
+  width: 1.875rem;
+  height: 1.875rem;
+  color: var(--choice-ink);
+}
+
+.st-directory .st-done-mark > .icon {
+  scale: 1;
+}
+
+.st-directory .st-text > strong {
+  display: block;
+  white-space: normal;
+  overflow: visible;
+  font: var(--weight-strong) var(--size-body) / 1.35 var(--font-ui);
+}
+
+.st-directory .st-text > small {
+  font-size: var(--size-label);
+  line-height: 1.5;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+
+.st-directory .st-row > .st-line > .meta {
+  font-size: var(--size-small);
+}
+
+.st-directory .st-row .st-time > .icon {
+  display: none;
+}
+
+.st-directory .st-note {
+  padding: var(--space-3) var(--pad-box);
+  color: var(--text-soft);
+  font-size: var(--size-small);
+}

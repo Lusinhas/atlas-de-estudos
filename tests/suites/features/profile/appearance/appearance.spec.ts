@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, test } from "@playwright/test";
 import { enter, studentSite } from "~/platform/accounts";
 import { closeBrowser } from "~/platform/hosting";
 
@@ -26,6 +26,7 @@ test("a aparência da conta troca o tema e pausa as animações neste aparelho",
 
     const toggle = page.getByRole("button", { name: "Pausar animações" });
     const width = await toggle.evaluate((node) => node.getBoundingClientRect().width);
+    await centered(toggle);
     await toggle.click();
     await expect(root).toHaveAttribute("data-motion", "paused");
     const resume = page.getByRole("button", { name: "Retomar animações" });
@@ -33,6 +34,7 @@ test("a aparência da conta troca o tema e pausa as animações neste aparelho",
     expect(await resume.evaluate((node) => node.getBoundingClientRect().width)).toBe(
       width,
     );
+    await centered(resume);
     await resume.click();
     await expect(root).toHaveAttribute("data-motion", "running");
   } finally {
@@ -75,3 +77,19 @@ test("a troca de tema inclui a seleção do menu e respeita a pausa", async ({
   ).toBe(false);
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 });
+
+async function centered(button: Locator) {
+  const box = await button.boundingBox();
+  const icon = await button.locator(".motion-glyph").boundingBox();
+  const label = await button.locator(".swap > :visible").boundingBox();
+
+  if (!box || !icon || !label) {
+    throw new Error("Falta o botão de animações, o ícone ou o rótulo.");
+  }
+
+  const left = icon.x - box.x;
+  const right = box.x + box.width - label.x - label.width;
+
+  expect(Math.abs(left - right)).toBeLessThan(1);
+  expect(left).toBeLessThan(24);
+}

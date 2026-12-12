@@ -50,7 +50,7 @@ function summary(facets: NonNullable<Listing<Question>["facets"]>) {
   const years = (facets.years ?? []).map((item) => Number(item.year)).sort();
   const span = years.length > 1 ? `${years[0]}–${years.at(-1)}` : years[0];
 
-  return [boards && `Bancas: ${formatCount(boards)}`, span && `Anos: ${span}`];
+  return [boards > 0 && `Bancas: ${formatCount(boards)}`, !!span && `Anos: ${span}`];
 }
 
 function heading(total: number) {

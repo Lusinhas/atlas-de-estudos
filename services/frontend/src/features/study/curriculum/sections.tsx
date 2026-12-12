@@ -1,9 +1,9 @@
 import type { Lesson } from "~/features/lesson/publication";
 import { amount, groups } from "~/features/study/course";
+import { Directory } from "~/features/study/directory";
 import { Panel } from "~/features/study/layout";
 import type { Stage } from "~/features/training/stages";
 import { EmptyState } from "~/ui/page";
-import { Directory } from "./stage";
 
 interface StagesProps {
   course: string;

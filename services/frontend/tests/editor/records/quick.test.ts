@@ -61,13 +61,27 @@ test("a pergunta rápida incompleta explica o que falta antes de salvar", () => 
 });
 
 test("o formulário mostra a pergunta salva com a letra e a correta marcada", () => {
-  const html = renderToStaticMarkup(createElement(CheckField, { value: check }));
+  const html = renderToStaticMarkup(
+    createElement(CheckField, { title: "Pergunta rápida", value: check }),
+  );
 
+  expect(html).toContain("Para remover a pergunta, deixe os campos em branco.");
   expect(html).toContain('<fieldset name="check" tabindex="-1"');
   expect(html).toContain('<legend class="visually-hidden">Pergunta rápida</legend>');
   expect(html).toContain(
-    'name="check-A" rows="1" maxLength="200" placeholder="Opcional">15 m',
+    'name="check-A" rows="1" maxLength="200" placeholder="Texto da alternativa">15 m',
   );
   expect(html).toMatch(/<input(?=[^>]*value="A")(?=[^>]*checked="")[^>]*>/);
   expect(html).toContain('name="check-explanation"');
+  expect(html).not.toContain('name="check-C"');
+  expect(html).toContain("Adicionar alternativa");
+});
+
+test("a aula sem pergunta explica a escolha antes do enunciado", () => {
+  const html = renderToStaticMarkup(
+    createElement(CheckField, { title: "Pergunta rápida", value: null }),
+  );
+
+  expect(html).toMatch(/<header[^>]*>.*Se quiser, inclua uma pergunta.*<\/header>/);
+  expect(html).not.toContain("Para remover a pergunta");
 });

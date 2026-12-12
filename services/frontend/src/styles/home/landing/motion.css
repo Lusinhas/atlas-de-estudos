@@ -22,10 +22,8 @@
     animation: home-arrive calc(var(--duration-release) * 3) var(--ease-out);
   }
 
-  [data-glide][data-arrived] > .sheet-head {
-    animation-name: home-arrive-head;
-    animation-duration: calc(var(--duration-release) * 3);
-    animation-timing-function: var(--ease-out);
+  [data-glide][data-arrived] > .sheet-head > h2 {
+    animation: home-arrive-title calc(var(--duration-release) * 3) var(--ease-out);
   }
 }
 
@@ -48,14 +46,13 @@
 }
 
 @keyframes home-arrive {
-  16% {
-    border-color: var(--line-strong);
-    box-shadow: var(--depth-float);
+  24% {
+    border-color: var(--area-line);
   }
 }
 
-@keyframes home-arrive-head {
-  16% {
-    background-color: var(--choice);
+@keyframes home-arrive-title {
+  24% {
+    color: var(--area-solid);
   }
 }

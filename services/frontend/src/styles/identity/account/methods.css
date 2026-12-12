@@ -55,13 +55,15 @@
   height: 48px;
 }
 
-.setting-motion {
-  min-width: 13.5rem;
+.setting-control > .setting-motion {
+  width: auto;
+  min-width: 11.5rem;
+  padding-inline: var(--space-3);
 }
 
-.setting-motion > .motion-glyph {
-  inline-size: 10px;
-  block-size: 10px;
+:root:not([data-motion="paused"]) .setting-motion .motion-resume,
+:root[data-motion="paused"] .setting-motion .motion-pause {
+  display: none;
 }
 
 .account-erase {
@@ -85,10 +87,5 @@
 
   .account-passkeys > li > .button {
     grid-column: 1 / -1;
-  }
-
-  .setting-motion {
-    width: 100%;
-    min-width: 0;
   }
 }

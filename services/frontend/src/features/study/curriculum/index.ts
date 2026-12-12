@@ -1,2 +1,2 @@
+export { Directory } from "~/features/study/directory";
 export * from "./page";
-export { Directory } from "./stage";

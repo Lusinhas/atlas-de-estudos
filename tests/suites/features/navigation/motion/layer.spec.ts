@@ -16,6 +16,20 @@ test("o menu da conta anima a entrada e continua visível enquanto sai", async (
 
   await expect(menu).toBeVisible();
   await settled(menu);
+  const logout = menu.getByRole("link", { name: "Sair", exact: true });
+  const gaps = await logout.evaluate((node) => {
+    const panel = node.closest("[popover]")?.getBoundingClientRect();
+    const item = node.getBoundingClientRect();
+
+    return (
+      panel && [
+        item.left - panel.left,
+        panel.right - item.right,
+        panel.bottom - item.bottom,
+      ]
+    );
+  });
+  expect(gaps).toEqual([1, 1, 1]);
   expect(await hide(menu)).toEqual({ shown: true, animated: true });
   await expect(menu).toBeHidden();
 });

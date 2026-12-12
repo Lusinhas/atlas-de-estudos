@@ -1,0 +1,76 @@
+.settings-head-actions:has(> .editor-create) {
+  align-self: center;
+}
+
+.editor-create > .button {
+  anchor-name: --editor-criar;
+  min-height: 44px;
+  gap: var(--space-2);
+  padding-inline: var(--space-4) var(--space-3);
+}
+
+.editor-create > .button > .icon:last-child {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.editor-create > .button:where(:has(+ :popover-open)) > .icon:last-child {
+  rotate: 180deg;
+}
+
+.editor-create-menu {
+  --menu-width: 17rem;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  max-height: calc(100dvh - 2 * var(--space-4));
+}
+
+.editor-create-menu > .menu-label {
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  margin-bottom: var(--space-1);
+  border-bottom: 1px solid var(--line);
+}
+
+.editor-create-menu > nav {
+  display: grid;
+  gap: 1px;
+}
+
+.editor-create-menu .menu-item {
+  min-height: 44px;
+}
+
+.editor-create-menu .menu-item:is(:hover, :focus-visible) {
+  background: var(--area-surface);
+  color: var(--area-solid);
+}
+
+.editor-create-menu .menu-item:is(:hover, :focus-visible) > .icon {
+  color: inherit;
+}
+
+@supports (position-area: bottom span-left) {
+  .editor-create-menu {
+    inset: auto;
+    position-anchor: --editor-criar;
+    position-area: bottom span-left;
+    justify-self: end;
+    margin: var(--space-2) 0;
+    max-height: calc(100% - var(--space-4));
+    position-try: most-height flip-block;
+  }
+}
+
+@media (max-width: 720px) {
+  .editor-create > .button {
+    width: 100%;
+  }
+
+  @supports (position-area: bottom span-all) {
+    .editor-create-menu {
+      position-area: bottom span-all;
+      width: anchor-size(width);
+      justify-self: anchor-center;
+    }
+  }
+}

@@ -24,7 +24,7 @@ export function Summary({ course, lessons, next, member, loading }: Props) {
 
   return (
     <aside className="detail-rail" aria-label="Sobre o curso">
-      <About title="Sobre o curso" course={course} description={course.description}>
+      <About title="Sobre o curso" description={course.description}>
         {area && (
           <a
             className="row-link st-rail-link"

@@ -2,6 +2,7 @@ import "./base";
 import "./library";
 import "./shelves";
 import "./course";
+import "./directory";
 import "./training";
 import "~/styles/reader";
 import "~/styles/lesson/content";

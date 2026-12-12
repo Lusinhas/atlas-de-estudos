@@ -200,7 +200,9 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 **[features/editor/check/](../../services/frontend/src/features/editor/check/)**
 
-- [field.tsx](../../services/frontend/src/features/editor/check/field.tsx) — Apresenta a seção **Pergunta rápida** da aula, com a legenda só para leitores de tela, porque o título da seção já a nomeia, o enunciado, as alternativas em linhas com a letra e **Correta**, a explicação e o problema da gravação.
+- [choices.tsx](../../services/frontend/src/features/editor/check/choices.tsx) — Exibe as alternativas da pergunta rápida com a letra, o campo, o controle da resposta correta e as ações para acrescentar ou remover uma linha.
+- [options.ts](../../services/frontend/src/features/editor/check/options.ts) — Mantém a identidade de cada alternativa na renumeração, anima a altura da lista e leva o foco ao campo adicionado ou ao vizinho da linha removida.
+- [field.tsx](../../services/frontend/src/features/editor/check/field.tsx) — Apresenta a pergunta rápida em uma seção própria. Sob o título, explica como incluir a pergunta ou remover uma já salva. A caixa começa pelo enunciado e reúne alternativas, explicação e mensagens de validação.
 - [index.ts](../../services/frontend/src/features/editor/check/index.ts) — Expõe a seção, a leitura e a validação da pergunta rápida do editor.
 - [values.ts](../../services/frontend/src/features/editor/check/values.ts) — Converte o formulário na pergunta rápida com alternativas `{letter, content}`, remove a pergunta vazia, recusa letras puladas, correta vazia e textos acima dos limites e resume a versão atual nos conflitos.
 
@@ -266,7 +268,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 **[features/editor/overview/](../../services/frontend/src/features/editor/overview/)**
 
 - [index.ts](../../services/frontend/src/features/editor/overview/index.ts) — Expõe o menu **Criar registro**, o carregador e a página **Visão geral**.
-- [create.tsx](../../services/frontend/src/features/editor/overview/create.tsx) — Abre no cabeçalho da **Visão geral** o menu **Criar registro**, com um link de cadastro para cada coleção, inclusive Instituições e Arquivos.
+- [create.tsx](../../services/frontend/src/features/editor/overview/create.tsx) — Abre **Escolha a coleção** pelo botão **Criar registro** da visão geral, com um link de cadastro para cada coleção.
 - [model.ts](../../services/frontend/src/features/editor/overview/model.ts) — Consulta o total de cada coleção, que fica vazio quando a contagem falha, e, para administradores, as seis alterações mais recentes do histórico.
 - [page.tsx](../../services/frontend/src/features/editor/overview/page.tsx) — Apresenta a **Visão geral** com a tabela de registros por coleção, com **Criar** nas coleções do acervo, os atalhos para importar e exportar e, para administradores, as alterações recentes com o link para o histórico completo ou o estado vazio.
 
@@ -333,7 +335,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/exams/archive/index.ts) — Expõe o arquivo de provas.
 - [facets.ts](../../services/frontend/src/features/exams/archive/facets.ts) — Descreve os filtros do arquivo com as facetas da listagem de provas: **Instituição** e **Ano** múltiplos, os anos do mais recente ao mais antigo, **Fase** e, com mais de um tipo, **Tipo**, todos com as contagens do acervo inteiro e escondidos quando não têm opções, e termina em **Ordenar** quando o arquivo tem mais de um ano ou o endereço já traz `ordem`.
 - [filters.tsx](../../services/frontend/src/features/exams/archive/filters.tsx) — Monta a barra de filtros compartilhada do arquivo com a busca, os filtros descritos a partir das facetas da listagem e **Ordenar** no fim.
-- [list.tsx](../../services/frontend/src/features/exams/archive/list.tsx) — Exibe a abertura com **Montar simulado** como ação principal e o número de bancas com provas, contado pelas facetas da listagem, a barra de filtros e o painel paginado de provas, com a contagem no singular ou no plural no título, o estado vazio da busca ou do arquivo sem provas e a linha de cada caderno.
+- [list.tsx](../../services/frontend/src/features/exams/archive/list.tsx) — Exibe a abertura com **Montar simulado** como ação principal e o número de bancas com provas, contado pelas facetas da listagem, a barra de filtros e o painel paginado de provas, com a contagem no singular ou no plural no título, o estado vazio da busca ou do arquivo sem provas e a linha de cada caderno. Omite a contagem de bancas quando não há nenhuma.
 
 **[features/exams/booklet/](../../services/frontend/src/features/exams/booklet/)**
 
@@ -853,7 +855,7 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [facets.ts](../../services/frontend/src/features/questions/bank/facets.ts) — Descreve os filtros do banco para a barra compartilhada: banca e ano múltiplos e área na barra, assunto, tipo, fase, dificuldade e resolução em **Mais filtros** e **Ordenar** no fim da barra, a ordem comum com **Mais fáceis primeiro**, com as contagens da API e sem os filtros vazios que o endereço não usa.
 - [filters.tsx](../../services/frontend/src/features/questions/bank/filters.tsx) — Monta a barra de filtros compartilhada do banco, com a busca, os filtros descritos e o rótulo **Mais filtros** com a contagem dos filtros aplicados lá.
 - [index.ts](../../services/frontend/src/features/questions/bank/index.ts) — Expõe o componente `Bank`, entrada da lista de questões.
-- [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe a abertura com **Montar simulado**, a barra de filtros e o painel paginado de questões, com a contagem no título, cujas linhas levam a questão com o contexto `lista` da página, o estado vazio da busca ou do banco sem questões e o encaminhamento à oficina.
+- [list.tsx](../../services/frontend/src/features/questions/bank/list.tsx) — Exibe a abertura com **Montar simulado**, a barra de filtros e o painel paginado de questões, com a contagem no título, cujas linhas levam a questão com o contexto `lista` da página, o estado vazio da busca ou do banco sem questões e o encaminhamento à oficina. Omite bancas e anos ausentes no cabeçalho.
 - [selection.ts](../../services/frontend/src/features/questions/bank/selection.ts) — Ignora a ordenação padrão explícita, separa os tipos de questão da redação e conserva os filtros compatíveis no link para a oficina.
 
 **[features/questions/document/](../../services/frontend/src/features/questions/document/)**
@@ -1266,15 +1268,20 @@ O motor do caderno da conta: o IndexedDB por conta, a troca com a API, o socket 
 - [index.ts](../../services/frontend/src/features/study/curriculum/index.ts) — Expõe a página do curso, seu contrato de dados e o diretório expansível de aulas.
 - [page.tsx](../../services/frontend/src/features/study/curriculum/page.tsx) — Expande a grade compacta do curso e compõe a página com o caminho, o cabeçalho de página `PageHeader` (título, etiquetas de área quando difere do título, etapas, aulas e leitura, esta vinda de `readingMinutes` e omitida quando vale zero, e as ações **Começar: <aula>**, **Continuar: <aula>** ou **Rever o curso** e **Treino guiado**), as etapas e a coluna lateral. Enquanto as aulas concluídas não chegam, a ação principal é o marcador neutro `PendingAction`.
 - [sections.tsx](../../services/frontend/src/features/study/curriculum/sections.tsx) — Apresenta as etapas do curso, com a etapa pedida aberta, as aulas complementares agrupadas por unidade e o estado vazio do curso sem aulas publicadas, repassando as aulas concluídas.
-- [stage.tsx](../../services/frontend/src/features/study/curriculum/stage.tsx) — Renderiza uma etapa, unidade ou módulo expansível com número, título e, abaixo dele, a linha de metadados com aulas, minutos e, para quem entrou, as concluídas; as linhas de aula têm numeração 1.1, o subtítulo com as fórmulas renderizadas, minutos e a marca **Concluída**, e a etapa termina com a linha neutra **Praticar esta etapa**; ao recolher uma etapa cujo resumo está preso no topo, a página rola até o resumo para não perder o lugar.
-- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com **Sobre o curso** (ícone da disciplina, descrição e a linha **Outros cursos** da área) e **Seu progresso** (porcentagem, barra, aulas e a primeira ou a próxima aula numa linha de link com seta, “Carregando o progresso…” enquanto o caderno da conta não chega ou o convite **Entrar** para o visitante).
+- [summary.tsx](../../services/frontend/src/features/study/curriculum/summary.tsx) — Monta a coluna lateral do curso com **Sobre o curso** (descrição e a linha **Outros cursos** da área) e **Seu progresso** (porcentagem, barra, aulas e a primeira ou a próxima aula numa linha de link com seta, “Carregando o progresso…” enquanto o caderno da conta não chega ou o convite **Entrar** para o visitante).
+
+**[features/study/directory/](../../services/frontend/src/features/study/directory/)**
+
+- [index.ts](../../services/frontend/src/features/study/directory/index.ts) — Expõe o diretório de aulas para cursos e estratégias.
+- [stage.tsx](../../services/frontend/src/features/study/directory/stage.tsx) — Organiza o resumo expansível, o tempo total e a contagem de concluídas com a barra de progresso. Ao fechar o resumo fixo, mantém o início da unidade em vista.
+- [entries.tsx](../../services/frontend/src/features/study/directory/entries.tsx) — Lista as aulas e estratégias com numeração, título, descrição com fórmulas, tempo de leitura e indicação de conclusão. Exibe **Praticar esta etapa** quando há treino.
 
 **[features/study/layout/](../../services/frontend/src/features/study/layout/)**
 
 - [card.tsx](../../services/frontend/src/features/study/layout/card.tsx) — Monta a linha da disciplina com um link no título que cobre a linha toda, descrição, contagens de etapas e atividades e estado da trilha.
 - [index.ts](../../services/frontend/src/features/study/layout/index.ts) — Expõe a ficha de catálogo, as marcas, o painel e as linhas comuns ao catálogo e às telas de estudo.
 - [marks.tsx](../../services/frontend/src/features/study/layout/marks.tsx) — Mostra o ícone decorativo de um curso ou trilha, a marca discreta de concluída, um círculo cinza com o visto que entra com escala, o tempo de leitura com relógio num `<time>` com a duração ISO e o medidor de progresso.
-- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Fornece a caixa rotulada com cabeçalho e a linha de metadados das quantidades à direita, que pode servir de região de resultados atualizada no lugar, e `About`, a caixa da coluna lateral com o ícone da disciplina junto ao título e a descrição abaixo. Sem descrição nem links, a caixa é omitida. Os estados vazios do estudo usam o `EmptyState` de `~/ui/page` com a frase de status.
+- [panel.tsx](../../services/frontend/src/features/study/layout/panel.tsx) — Renderiza a caixa com título, contagens e região de resultados. A caixa lateral `About` aceita um ícone opcional para o treino e só aparece quando há descrição ou links.
 - [rows.tsx](../../services/frontend/src/features/study/layout/rows.tsx) — Renderiza a linha de lista em que o item inteiro é o link, com marcador, que vira a marca de concluída com **Concluída** só para leitores de tela, título, detalhe e, logo abaixo, a linha de metadados com o estado e a seta, os contadores com número em negrito, que aceitam itens extras como o tempo de leitura, e a lista de termos, valores e ícones.
 
 **[features/study/progress/](../../services/frontend/src/features/study/progress/)**

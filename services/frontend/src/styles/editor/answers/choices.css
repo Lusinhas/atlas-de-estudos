@@ -1,0 +1,91 @@
+.editor-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface);
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.editor-option + .editor-option {
+  border-top: 1px solid var(--line);
+}
+
+.editor-option > label:first-child {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.875rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
+  cursor: text;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.editor-option > textarea {
+  flex: 1;
+  min-height: 44px;
+  line-height: 1.5;
+  field-sizing: content;
+}
+
+.editor-key {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 5.25rem;
+  min-height: 44px;
+  gap: var(--space-2);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  cursor: pointer;
+}
+
+.editor-key:hover {
+  color: var(--text);
+}
+
+.editor-option:has(:checked) {
+  background: color-mix(in srgb, var(--success) 6%, var(--surface));
+}
+
+.editor-option:has(:checked) > label:first-child {
+  background: var(--success-fill);
+  color: var(--success-ink);
+  border-color: var(--success-fill);
+}
+
+.editor-key:has(:checked) {
+  color: var(--success);
+  font-weight: var(--weight-strong);
+}
+
+.editor-option > .button {
+  flex: none;
+  margin-inline: calc(-1 * var(--space-2));
+  min-height: 44px;
+}
+
+@media (max-width: 600px) {
+  .editor-option {
+    padding: var(--space-2);
+    gap: var(--space-2);
+  }
+
+  .editor-key {
+    min-width: 44px;
+  }
+
+  .editor-key > span {
+    display: none;
+  }
+
+  .editor-option > .button {
+    margin-inline: calc(-1 * var(--space-1));
+  }
+}

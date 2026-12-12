@@ -1,5 +1,5 @@
 .st-directory {
-  --index: 1.75rem;
+  --index: 2.25rem;
   --unit-top: var(--bar-height);
   scroll-margin-top: var(--sticky-top);
 }
@@ -16,8 +16,8 @@
   grid-template-columns: var(--index) minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space-3);
-  min-height: 64px;
-  padding: var(--space-3) var(--pad-box);
+  min-height: 76px;
+  padding: var(--space-4) var(--pad-box);
   background: var(--surface);
   list-style: none;
   transition:
@@ -30,7 +30,7 @@
 }
 
 .st-directory[open] > summary {
-  background: var(--area-head);
+  background: var(--area-surface);
   box-shadow: 0 1px 0 var(--line);
 }
 
@@ -48,34 +48,9 @@
 }
 
 .st-directory > summary strong {
+  overflow-wrap: anywhere;
   color: var(--text);
   font: var(--weight-strong) var(--size-lead) / var(--leading-tight) var(--font-ui);
-}
-
-.st-directory .disclosure-content > * {
-  border-top: 1px solid var(--line);
-}
-
-.st-directory .st-rows .st-index {
-  justify-self: center;
-  color: var(--text-faint);
-  font-size: var(--size-small);
-}
-
-.st-directory .st-text > small {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.st-directory .st-row > .st-line > .meta {
-  min-width: 4.5rem;
-}
-
-.st-directory .st-note {
-  padding: var(--space-3) var(--pad-box);
-  color: var(--text-soft);
-  font-size: var(--size-small);
 }
 
 @media (max-width: 1023px) {
@@ -84,14 +59,41 @@
   }
 }
 
-@media (max-width: 479px) {
-  .st-directory .st-row > .st-line {
-    flex-direction: column;
-    align-items: stretch;
-    gap: var(--space-1);
-  }
+.st-directory > summary:has(.st-unit-progress) {
+  grid-template-columns: var(--index) minmax(0, 1fr) auto auto;
+}
 
-  .st-directory .st-row > .st-line > .meta {
-    min-width: 0;
-  }
+.st-directory > summary .st-marker {
+  width: var(--index);
+  height: var(--index);
+  color: var(--area-solid);
+}
+
+.st-directory > summary .st-caret {
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text-soft);
+}
+
+.st-unit-progress {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 8rem;
+  margin-inline-end: var(--space-3);
+  color: var(--text-soft);
+  font: var(--size-small) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.st-unit-progress b {
+  color: var(--text);
+}
+
+.st-unit-progress .st-meter {
+  background: var(--line-strong);
+  height: 5px;
 }

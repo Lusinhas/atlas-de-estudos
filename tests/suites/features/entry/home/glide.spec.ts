@@ -83,6 +83,10 @@ test("Perguntas frequentes desliza até Sobre o Atlas e destaca a caixa", async 
   await page.goto(`${site.origin}/`);
   await press(paths.getByRole("link", { name: "Perguntas frequentes" }), hasTouch);
   await expect(about).toHaveAttribute("data-arrived", "");
+  await expect(about.locator(".sheet-head")).toHaveCSS(
+    "background-color",
+    "rgba(0, 0, 0, 0)",
+  );
   await expect(page).toHaveURL(`${site.origin}/#sobre-o-atlas`);
   await expect(page.locator("#sobre-o-atlas:target")).toBeAttached();
   await expect(about).not.toHaveAttribute("data-arrived");

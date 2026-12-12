@@ -1,4 +1,6 @@
 import { expect, type Locator } from "@playwright/test";
+import { publishOtherCourse } from "~/features/study/support/lessons";
+import { enrol } from "~/platform/accounts";
 import { test } from "~/platform/hosting/site";
 
 test("no celular estreito, o título da aula fica inteiro e os minutos descem", async ({
@@ -66,3 +68,28 @@ async function below(target: Locator, reference: Locator) {
 function top(target: Locator) {
   return target.evaluate((node) => node.getBoundingClientRect().top);
 }
+
+test("a unidade mostra o progresso e permite ler toda a descrição da aula", async ({
+  page,
+  site,
+}) => {
+  const db = await site.host.getD1Database("DB", "atlas-backend");
+  const text = "Compare as posições do trem e do observador. ".repeat(4).trim();
+  await publishOtherCourse(site);
+  await db
+    .prepare("UPDATE lessons SET subtitle = ? WHERE id = 'cinematica'")
+    .bind(text)
+    .run();
+  await enrol(page, site);
+  await page.goto(`${site.origin}/aulas/fisica`);
+
+  const units = page.getByRole("region", { name: "Unidades do curso" });
+  const summary = units.locator("summary");
+  const description = units.getByText(text, { exact: true });
+
+  await expect(summary).toHaveAccessibleDescription("0/1 concluídas");
+  await expect(summary.locator("progress")).toHaveAttribute("value", "0");
+  await expect(description).toBeVisible();
+  expect(await clipped(description)).toBe(false);
+  expect(await lines(description)).toBeGreaterThan(1);
+});

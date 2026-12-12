@@ -1,6 +1,6 @@
 .home > .sheet[data-public] {
   gap: var(--space-4);
-  border: 0;
+  border: 0 solid var(--line);
   background: none;
   box-shadow: none;
 }
@@ -30,7 +30,8 @@
 
 .home > .sheet[data-public] > :is(.paths-list, .faq-list) {
   background: var(--surface);
-  border: 1px solid var(--line);
+  border: 1px solid;
+  border-color: inherit;
   border-radius: var(--radius-l);
   overflow: clip;
 }

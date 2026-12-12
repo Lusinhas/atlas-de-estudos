@@ -92,7 +92,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [settings.css](../../services/frontend/src/styles/identity/account/settings.css) — Acrescenta à moldura compartilhada de configurações a largura ampla de 76 rem, o caminho e as abas em linha própria no cabeçalho, o título focável sem contorno e, no celular, o título menor e as ações de largura total.
 - [rows.css](../../services/frontend/src/styles/identity/account/rows.css) — Completa as seções e as linhas compartilhadas com o cabeçalho de seção que tem conteúdo lateral, os blocos, os valores à direita com o ícone discreto, a marca `.quiet-check` (confirmação cinza num círculo no tom de seleção, usada também na área editorial), os fios entre grupos e linhas expansíveis, o botão de abertura com sombra, pressão e seta que gira, a nota de opção travada e os avisos dentro das linhas, com o controle de largura total no celular.
 - [forms.css](../../services/frontend/src/styles/identity/account/forms.css) — Define a grade de seis colunas dos campos, com larguras de duas, três ou quatro colunas, em que o rodapé de ações, a recusa e a **Senha** de **Criar conta** ocupam a linha inteira. Organiza os formulários abertos nas linhas, com medida de leitura fora da grade, sem recuo dentro de um bloco, com o recuo da caixa no alto quando o formulário ocupa a caixa sozinho e com o rodapé estendido até as bordas da caixa, e o formulário de configurações em grade, tudo em coluna única no celular.
-- [methods.css](../../services/frontend/src/styles/identity/account/methods.css) — Apresenta a lista das passkeys cadastradas, o carregamento do inventário, as larguras do controle de tema e do botão de animações e a janela **Apagar meu caderno** com o aviso de recusa, ajustados à largura do celular.
+- [methods.css](../../services/frontend/src/styles/identity/account/methods.css) — Organiza a lista de passkeys, o estado de carregamento e a janela de exclusão do caderno. Centraliza o símbolo e o rótulo visível de pausar ou retomar em um botão compacto de largura estável.
 
 ### [identity/enrollment/](../../services/frontend/src/styles/identity/enrollment/)
 
@@ -102,7 +102,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [editor/](../../services/frontend/src/styles/editor/)
 
-- [index.ts](../../services/frontend/src/styles/editor/index.ts) — Carrega as tabelas, os formulários, o seletor de ícone e as ferramentas da área editorial. A seção editorial liga esta folha depois das folhas de identidade, conta e verificação, que trazem os formulários de conta e as linhas de configurações.
+- [index.ts](../../services/frontend/src/styles/editor/index.ts) — Agrupa tabelas, campos, pergunta rápida, relações, textos, ícones e ferramentas do editor.
 
 ### [editor/tables/](../../services/frontend/src/styles/editor/tables/)
 
@@ -118,6 +118,12 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [choices.css](../../services/frontend/src/styles/editor/form/choices.css) — Apresenta as alternativas em lista, cada uma com a letra numa tecla rebaixada, que recebe as cores de seleção com o foco no campo ou com a alternativa marcada, o campo que cresce com o texto e fica tracejado enquanto vazio e o botão **Correta**, com contorno de foco e as cores de seleção quando marcado. Alinha **Sem gabarito** e o gabarito importado abaixo da lista e, no celular, põe **Correta** sob o campo.
 - [layout.css](../../services/frontend/src/styles/editor/form/layout.css) — Dispõe o formulário com a coluna principal, cujas seções têm o mesmo espaço acima e abaixo do fio e a grade de campos recuada dentro da caixa, e a coluna lateral fixa durante a rolagem, ajusta as áreas de texto e a janela de exclusão, cujo fundo esmaece ao fechar, espaça o campo de confirmação, na largura da janela, e as ações da exclusão em massa e abaixo de 960 px empilha as colunas e fixa o botão principal ao pé da tela.
 - [side.css](../../services/frontend/src/styles/editor/form/side.css) — Desenha os blocos da coluna lateral com título, as etiquetas de situação, os botões de largura total, a zona de exclusão depois de um fio e o aviso de conflito com a versão remota, que abre com a seta girada.
+
+### [editor/answers/](../../services/frontend/src/styles/editor/answers/)
+
+- [index.ts](../../services/frontend/src/styles/editor/answers/index.ts) — Reúne os estilos da pergunta rápida no editor de aulas.
+- [check.css](../../services/frontend/src/styles/editor/answers/check.css) — Alinha a orientação ao título da pergunta rápida, fora da caixa. Organiza enunciado, alternativas e explicação e dimensiona os campos pelo conteúdo.
+- [choices.css](../../services/frontend/src/styles/editor/answers/choices.css) — Alinha cada letra, texto, seletor e ação de remover, destaca a resposta correta e compacta os controles nas telas estreitas.
 
 ### [editor/relation/](../../services/frontend/src/styles/editor/relation/)
 
@@ -138,8 +144,9 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [editor/tools/](../../services/frontend/src/styles/editor/tools/)
 
-- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne a **Visão geral**, a importação e exportação e as pistas.
-- [overview.css](../../services/frontend/src/styles/editor/tools/overview.css) — Ancora o menu **Criar registro** ao botão do cabeçalho, destaca a contagem de registros por coleção e desenha a lista da família do registro com a contagem de cada item. No celular, compacta as linhas da **Visão geral** com a ação alinhada à direita e abre o menu a partir da esquerda.
+- [index.ts](../../services/frontend/src/styles/editor/tools/index.ts) — Reúne a visão geral, o menu de criação, a transferência e as pistas.
+- [create.css](../../services/frontend/src/styles/editor/tools/create.css) — Centraliza **Criar registro** na abertura e gira a seta ao abrir. A lista de coleções aproveita a altura disponível e acompanha a largura do botão no celular.
+- [overview.css](../../services/frontend/src/styles/editor/tools/overview.css) — Destaca as contagens do acervo e organiza os links da família do registro. No celular, compacta cada linha da tabela com a ação à direita.
 - [transfer.css](../../services/frontend/src/styles/editor/tools/transfer.css) — Desenha a área de soltar o pacote, tracejada sobre o fundo rebaixado, com o ladrilho do ícone, o texto, os formatos e o botão empilhados e centralizados, que realça a borda sob o ponteiro e no foco, ganha borda contínua em tinta suave e o fundo de sobreposição, sem azul, com transição enquanto um arquivo passa por cima e fica com borda contínua depois da escolha, o formulário de importação na largura da caixa, com o espaço do progresso e do recibo dentro da dobra, para que se desenrolem sem salto, o progresso, o recibo neutro sobre fundo rebaixado com os avisos dos registros criados e a lista numerada dos volumes de exportação, que abre com transição sob um fio dentro da caixa.
 - [hints.css](../../services/frontend/src/styles/editor/tools/hints.css) — Apresenta as pistas numeradas, recuadas dentro da caixa, com a etiqueta neutra do número, o enunciado de referência com rolagem própria no computador e o aviso animado da versão atual.
 
@@ -159,7 +166,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/home/bands/index.ts) — Carrega os cartões dos caminhos.
 - [paths.css](../../services/frontend/src/styles/home/bands/paths.css) — Organiza os caminhos de estudo em uma lista com ícones no tom de cada área. Alinha os nomes e as descrições em duas colunas separadas por espaço no computador e coloca a descrição sob o nome no celular. Anima a entrada do ponteiro e do foco.
-- [catalog.css](../../services/frontend/src/styles/home/bands/catalog.css) — Alinha os títulos públicos de **Seções de estudo** e **Sobre o Atlas** acima das respectivas listas de largura inteira.
+- [catalog.css](../../services/frontend/src/styles/home/bands/catalog.css) — Alinha os títulos públicos de **Seções de estudo** e **Sobre o Atlas** acima das respectivas listas de largura inteira. As listas herdam a cor da borda da seção para o destaque de chegada.
 
 ### [home/landing/](../../services/frontend/src/styles/home/landing/)
 
@@ -167,7 +174,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [dash.css](../../services/frontend/src/styles/home/landing/dash.css) — Empilha o título do painel e a região de **Continuar estudando** e **Para hoje** no ritmo `--gap-page` e, com movimento reduzido ou animações pausadas, deixa invisíveis no lugar as seções abaixo enquanto a região espera o caderno na primeira visita.
 - [welcome.css](../../services/frontend/src/styles/home/landing/welcome.css) — Organiza a abertura em uma caixa da largura das demais seções. O recuo do texto acompanha a largura da caixa e, até 860 px, as ações e o título ficam centralizados.
 - [stage.css](../../services/frontend/src/styles/home/landing/stage.css) — Separa a ilustração com fundo azul-acinzentado e um fio vertical que passa a horizontal em telas estreitas. Reserva o mesmo espaço para os livros em 3D e o desenho estático mostrado sem WebGL.
-- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Anima a chegada dos textos e dos livros em sequência dentro de `--duration-page`. Na chegada de um atalho da página, a caixa `[data-glide][data-arrived]` reforça a borda, sobe para `--depth-float` e tinge o cabeçalho com `--choice` no primeiro sexto e volta ao repouso em três vezes `--duration-release`.
+- [motion.css](../../services/frontend/src/styles/home/landing/motion.css) — Anima a chegada dos textos e dos livros em sequência dentro de `--duration-page`. Ao seguir um atalho, realça brevemente a cor do título e da borda da lista, mantendo o fundo do cabeçalho intacto.
 
 ## [notebook/](../../services/frontend/src/styles/notebook/)
 
@@ -440,7 +447,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ## [study/](../../services/frontend/src/styles/study/)
 
-- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, a biblioteca com as linhas de catálogo, as prateleiras de cursos, o curso e os treinos e, de outras pastas, o leitor (`reader/`), os textos e os complementos da aula (`lesson/`), a verificação (`exercises/`), os laboratórios (`labs/`), os exemplos (`lesson/`) e os exercícios (`exercises/`), compilados juntos numa só folha.
+- [index.ts](../../services/frontend/src/styles/study/index.ts) — Carrega, nesta ordem, a base das páginas de estudo, a biblioteca com as linhas de catálogo, as prateleiras de cursos, o curso, as unidades e os treinos e, de outras pastas, o leitor (`reader/`), os textos e os complementos da aula (`lesson/`), a verificação (`exercises/`), os laboratórios (`labs/`), os exemplos (`lesson/`) e os exercícios (`exercises/`), compilados juntos numa só folha.
 
 ### [study/base/](../../services/frontend/src/styles/study/base/)
 
@@ -452,11 +459,17 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 ### [study/course/](../../services/frontend/src/styles/study/course/)
 
-- [index.ts](../../services/frontend/src/styles/study/course/index.ts) — Carrega a caixa **Sobre o curso**, as etapas expansíveis e a coluna lateral com o progresso.
-- [about.css](../../services/frontend/src/styles/study/course/about.css) — Desenha a caixa **Sobre o curso** ou **Sobre o treino** da coluna lateral, com o ícone da disciplina ao lado do título e a descrição em toda a largura da caixa, as linhas de link da coluna (**Outros cursos** e a primeira ou a próxima aula, com rótulo e título) e a barra **Seu progresso**, ou “Carregando o progresso…”, que o treino põe sob a ação principal do cabeçalho, numa coluna da largura do botão.
-- [directory.css](../../services/frontend/src/styles/study/course/directory.css) — Estiliza as etapas e unidades expansíveis: o resumo sem marcador nativo, com título maior, que vira uma faixa rebaixada presa sob a barra enquanto a unidade aberta rola, a numeração de sumário das aulas centrada sob a ficha, a descrição numa linha, os minutos alinhados e, no celular, os minutos abaixo do texto.
+- [index.ts](../../services/frontend/src/styles/study/course/index.ts) — Reúne os estilos da coluna lateral do curso, dos indicadores de progresso e da espera pelo caderno.
+- [about.css](../../services/frontend/src/styles/study/course/about.css) — Desenha a caixa **Sobre o curso** ou **Sobre o treino** da coluna lateral, com o ícone junto ao título só no treino e a descrição em toda a largura da caixa, as linhas de link da coluna (**Outros cursos** e a primeira ou a próxima aula, com rótulo e título) e a barra **Seu progresso**, ou “Carregando o progresso…”, que o treino põe sob a ação principal do cabeçalho, numa coluna da largura do botão.
 - [pending.css](../../services/frontend/src/styles/study/course/pending.css) — Desenha a ação principal do curso e do treino enquanto o progresso carrega como um botão neutro com esqueleto e largura reservada, o esqueleto do medidor do treino e a contagem de concluídas oculta que reserva o lugar na etapa.
 - [sheet.css](../../services/frontend/src/styles/study/course/sheet.css) — Organiza o progresso da coluna lateral com a porcentagem e o medidor nativo na cor da área, o texto de apoio e o rótulo de **Continuar**, truncado no computador e quebrado em duas linhas no celular.
+
+### [study/directory/](../../services/frontend/src/styles/study/directory/)
+
+- [index.ts](../../services/frontend/src/styles/study/directory/index.ts) — Agrupa o resumo expansível das unidades e a lista de aulas.
+- [summary.css](../../services/frontend/src/styles/study/directory/summary.css) — Fixa o resumo enquanto a unidade está aberta e organiza o ícone, o título, as quantidades, a barra de progresso e a seta.
+- [rows.css](../../services/frontend/src/styles/study/directory/rows.css) — Alinha os números, a indicação de conclusão e os tempos das aulas, com espaço para as descrições completas.
+- [compact.css](../../services/frontend/src/styles/study/directory/compact.css) — Em telas estreitas, põe o progresso abaixo do título da unidade e a duração da aula abaixo da descrição.
 
 ### [study/library/](../../services/frontend/src/styles/study/library/)
 
@@ -469,7 +482,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 ### [study/shelves/](../../services/frontend/src/styles/study/shelves/)
 
 - [index.ts](../../services/frontend/src/styles/study/shelves/index.ts) — Carrega as prateleiras da biblioteca e os cartões de curso.
-- [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Monta as prateleiras numa grade de três colunas a partir de 1280 px, duas até 360 px e uma abaixo disso, em que cada prateleira ocupa as colunas dos seus cartões e herda as colunas e as linhas por subgrade, para as pequenas ficarem lado a lado com os títulos e os cartões alinhados; no celular, cada prateleira ocupa a linha inteira para o título caber numa linha, e o cartão sozinho na prateleira ocupa as duas colunas; mostra uma linha de cartões, com **Ver todos** quando a linha esconde cursos, e alinha o ícone, o nome e a etiqueta da quantidade no título.
+- [shelves.css](../../services/frontend/src/styles/study/shelves/shelves.css) — Monta as prateleiras numa grade de três colunas a partir de 1280 px, duas até 360 px e uma abaixo disso, em que cada prateleira ocupa as colunas dos seus cartões e herda as colunas e as linhas por subgrade, para as pequenas ficarem lado a lado com os títulos e os cartões alinhados; no celular, cada prateleira ocupa a linha inteira para o título caber numa linha, e o cartão sozinho na prateleira ocupa as duas colunas; mostra uma linha de cartões, com **Ver todos** quando a linha esconde cursos, e alinha o ícone, o nome e a etiqueta da quantidade no título. Mantém o mesmo intervalo entre fileiras e entre colunas dos cartões.
 - [card.css](../../services/frontend/src/styles/study/shelves/card.css) — Desenha o cartão de curso com a ilustração à direita do título e da descrição, o título que cobre o cartão, a descrição em duas linhas, os dados e a faixa de rodapé com o placar e a indicação, com elevação na passagem, que não desloca o cartão com movimento reduzido nem com as animações pausadas, e foco no cartão inteiro; no celular, compacta o ícone, o título e o rodapé e estica a indicação.
 
 ### [study/training/](../../services/frontend/src/styles/study/training/)
@@ -599,7 +612,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 - [layout.css](../../services/frontend/src/styles/ui/page/layout.css) — Oferece pilhas, grades, o layout de detalhe `.detail` (coluna principal `.detail-main` e coluna lateral `.detail-rail`, com `.split` como sinônimo) e colunas fixas sob `--sticky-top`.
 - [frame.css](../../services/frontend/src/styles/ui/page/frame.css) — Monta a moldura da aplicação numa grade com a barra no topo, o menu lateral de `--side` à esquerda e o conteúdo à direita, sem rodapé, anima a largura do menu ao recolher, define `--bar-height`, `--sticky-top` e o recuo de rolagem, que zera enquanto o foco está na barra do topo para que focar ou digitar na busca não role a página, o respiro da página e o caminho, que até 720 px vira um só link de volta ao nível anterior, com a seta e o nome inteiro, que quebra a linha em vez de cortar, e esconde os demais níveis e a página aberta. Em telas estreitas ou com toque, os links do caminho têm alvo de 44 px. O trilho tem 4,25 rem, a largura em que os ícones centralizados ficam na mesma coluna do menu aberto.
 - [content.css](../../services/frontend/src/styles/ui/page/content.css) — Apresenta o conteúdo rico com listas, citações, código, tabelas, fórmulas KaTeX, figuras `.visual` e figuras SVG adaptadas ao tema escuro, e mantém numa linha só o link curto **Ver fonte** das citações (`.source-link`).
-- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Alinha o ícone de 40 px no tom da área com o título do estado vazio e separa a descrição das ações. Também organiza os caminhos sugeridos nas páginas de erro.
+- [states.css](../../services/frontend/src/styles/ui/page/states.css) — Centraliza o ícone do estado vazio junto ao bloco de título e descrição. Separa as ações abaixo dele e organiza os caminhos sugeridos nas páginas de erro.
 
 ### [ui/heading/](../../services/frontend/src/styles/ui/heading/)
 
@@ -704,7 +717,7 @@ Para ajustar um componente, comece pela área em que ele aparece. Os índices mo
 
 - [index.ts](../../services/frontend/src/styles/ui/account/index.ts) — Carrega a linha da conta e seu menu.
 - [row.css](../../services/frontend/src/styles/ui/account/row.css) — Desenha a linha da conta no pé do menu lateral com avatar redondo, nome com reticências e engrenagem, a entrada discreta de quem visita, com **Criar conta** à direita, e o trilho só com o avatar e sua dica.
-- [menu.css](../../services/frontend/src/styles/ui/account/menu.css) — Ancora o menu da conta acima da linha, desenrolando de baixo para cima, com o cabeçalho de nome e papel numa faixa rebaixada e os grupos de conta, preferências, equipe e sessão separados por fios de ponta a ponta, além da nota discreta que avisa os problemas da sincronização. Todas as linhas têm 36 px, a altura do controle de tema (a do controle com toque ou até 720 px), e cada grupo tem 4 px nas pontas. A nota de sincronização esmaece ao aparecer e ao sumir.
+- [menu.css](../../services/frontend/src/styles/ui/account/menu.css) — Ancora o menu acima da conta. As linhas têm pelo menos 44 px e a seleção ocupa toda a largura entre as bordas. A nota de sincronização esmaece ao aparecer e ao sumir.
 
 ### [ui/settings/](../../services/frontend/src/styles/ui/settings/)
 

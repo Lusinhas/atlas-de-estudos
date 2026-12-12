@@ -40,6 +40,7 @@
 
 .empty > .empty-tile {
   grid-row: span 2;
+  align-self: center;
   grid-column: 1;
 }
 

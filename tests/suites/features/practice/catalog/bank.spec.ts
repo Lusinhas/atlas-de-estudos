@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { closeBrowser, fixture } from "~/platform/hosting";
 
 test("o formulário mantém a fase de um link mesmo sem ela no catálogo", async ({
   page,
@@ -72,4 +73,23 @@ test("a busca demorada mostra a faixa até a chegada dos resultados", async ({
   expect(
     await main.evaluate((node) => getComputedStyle(node, "::before").content),
   ).toBe("none");
+});
+
+test("sem acervo, os cabeçalhos de questões e provas omitem as bancas", async ({
+  page,
+}) => {
+  const site = await fixture(0, false);
+
+  try {
+    for (const path of ["/questoes", "/provas"]) {
+      await page.goto(site.origin + path);
+      const header = page.locator("main .masthead");
+
+      await expect(header.getByRole("heading", { level: 1 })).toBeVisible();
+      await expect(header.locator(".masthead-meta")).toHaveCount(0);
+      await expect(page.locator("[data-catalog-results] h2")).toHaveText(/^0 /);
+    }
+  } finally {
+    await closeBrowser(page, site);
+  }
 });

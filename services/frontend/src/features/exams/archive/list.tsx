@@ -26,7 +26,7 @@ export function Exams({ url, listing }: { url: URL; listing: Listing<Exam> }) {
         cover="exam"
         title="Arquivo de provas"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
-        meta={[count && `Bancas: ${formatCount(count)}`]}
+        meta={[count > 0 && `Bancas: ${formatCount(count)}`]}
         actions={
           <a className="button primary" href="/simulados">
             <Icon name="clock" size={16} />
