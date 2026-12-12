@@ -21,8 +21,18 @@ for (const [name, path] of Object.entries(routes)) {
       await expect(page.getByRole("main")).toContainText(expected);
     }
 
+    if (name === "biblioteca") {
+      const courses = page.getByRole("region", { name: "Cursos por disciplina" });
+      const card = courses.getByRole("article").filter({ hasText: "Matemática" });
+
+      await expect(card.locator(".emblem")).toBeVisible();
+    }
+
     if (name === "curso") {
-      await expect(page.getByRole("main").locator(".emblem").first()).toBeVisible();
+      const heading = page.getByRole("heading", { name: "Sobre o curso", exact: true });
+
+      await expect(heading).toBeVisible();
+      await expect(heading.locator(".emblem")).toHaveCount(0);
     }
 
     if (name === "proposta") {

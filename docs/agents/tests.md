@@ -279,7 +279,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [layout.spec.ts](../../tests/suites/features/rendering/pages/layout.spec.ts) — Mede a separação entre o ícone de capa e o título em telas estreitas. Confere que a entrada do caderno do visitante dispensa a ilustração e ocupa a largura; que o catálogo de redação abre sem ilustração no cabeçalho; que uma aula ausente mantém o caminho para a biblioteca e a busca.
       - **routes/**
         - [page.ts](../../tests/suites/features/rendering/routes/page.ts) — Acompanha o carregamento da página e dos recursos durante a navegação e espera sumirem os textos de carregamento, inclusive o do progresso do leitor.
-        - [routes.spec.ts](../../tests/suites/features/rendering/routes/routes.spec.ts) — Para cada rota principal, confere o HTML entregue, a hidratação sem erros e o conteúdo esperado.
+        - [routes.spec.ts](../../tests/suites/features/rendering/routes/routes.spec.ts) — Para cada rota principal, confere o HTML entregue, a hidratação sem erros e o conteúdo esperado. Verifica que o ícone da disciplina aparece no cartão da biblioteca e que o título **Sobre o curso** exibe apenas texto.
         - [routes.ts](../../tests/suites/features/rendering/routes/routes.ts) — Reúne os endereços exercitados com o acervo temporário.
         - [viewport.ts](../../tests/suites/features/rendering/routes/viewport.ts) — Mede as dimensões da página e percorre o conteúdo na janela do navegador.
     - **results/**
