@@ -1,0 +1,39 @@
+.pr-waiting,
+.sim-loading {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.sim-loading {
+  padding: var(--space-5) var(--sheet-pad, var(--space-5));
+}
+
+.pr-waiting .skeleton {
+  height: 56px;
+  border-radius: var(--radius-l);
+}
+
+.sim-loading .skeleton {
+  height: 18px;
+}
+
+.pr-waiting .skeleton:last-child {
+  height: 220px;
+}
+
+.sim-loading .skeleton:nth-child(2) {
+  width: 72%;
+}
+
+.sim-loading .skeleton:last-child {
+  height: 128px;
+  margin-top: var(--space-3);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pr-waiting,
+  .sim-loading {
+    animation: atlas-fade var(--duration-base) var(--ease-out) var(--duration-quick)
+      backwards;
+  }
+}

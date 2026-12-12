@@ -1,0 +1,40 @@
+.stack {
+  display: grid;
+  align-items: start;
+  gap: var(--gap-page);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: var(--gap-box);
+}
+
+.split,
+.detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 320px);
+  align-items: start;
+  gap: var(--gap-page) var(--space-10);
+}
+
+.detail-main {
+  display: grid;
+  align-content: start;
+  gap: var(--gap-page);
+  min-width: 0;
+}
+
+.detail-rail {
+  display: grid;
+  align-content: start;
+  gap: var(--gap-box);
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .split,
+  .detail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

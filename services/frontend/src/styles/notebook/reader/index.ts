@@ -1,4 +1,4 @@
+import "./bar.css";
 import "./page.css";
 import "./content.css";
-import "./exercise.css";
-import "./support.css";
+import "./examples.css";

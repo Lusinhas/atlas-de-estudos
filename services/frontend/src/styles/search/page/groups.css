@@ -1,0 +1,13 @@
+.search-groups {
+  display: grid;
+  align-content: start;
+  gap: var(--gap-page);
+}
+
+.search-groups > .sheet {
+  overflow: clip;
+}
+
+.search-group > .sheet-head > p {
+  white-space: nowrap;
+}

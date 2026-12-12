@@ -1,5 +1,5 @@
 import { expect } from "@playwright/test";
-import { learner } from "~/features/identity/fixture";
+import { learner } from "~/platform/accounts";
 import { test } from "~/platform/mail/site";
 import { requestLink } from "./index";
 

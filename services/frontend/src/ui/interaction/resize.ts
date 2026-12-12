@@ -1,4 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
+import { reducedMotion } from "~/ui/motion/size";
+import { motionDuration, motionEasing } from "./tokens";
 
 const animationId = "toggle-width";
 
@@ -10,12 +12,7 @@ export function useToggleWidth(active: boolean) {
     const button = control.current;
     const change = pending.current;
     pending.current = undefined;
-    if (
-      !button ||
-      !change ||
-      change.active !== active ||
-      matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
+    if (!button || !change || change.active !== active || reducedMotion()) {
       return;
     }
 
@@ -24,8 +21,8 @@ export function useToggleWidth(active: boolean) {
     if (from !== to) {
       button.animate([{ width: `${from}px` }, { width: `${to}px` }], {
         id: animationId,
-        duration: 320,
-        easing: "ease-in-out",
+        duration: motionDuration("--duration-slow", 260),
+        easing: motionEasing("--ease-in-out", "ease-in-out"),
         fill: "backwards",
       });
     }

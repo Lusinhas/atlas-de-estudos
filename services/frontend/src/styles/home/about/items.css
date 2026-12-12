@@ -1,0 +1,91 @@
+.faq-item + .faq-item {
+  border-top: 1px solid var(--line);
+}
+
+.faq-item > summary {
+  display: grid;
+  grid-template-columns: var(--faq-slot) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 64px;
+  padding: var(--space-3) var(--pad-box);
+  font: var(--weight-medium) var(--size-body) / 1.4 var(--font-ui);
+  list-style: none;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item > summary > .icon {
+  color: var(--text-faint);
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.faq-item > summary > .icon:first-child {
+  justify-self: center;
+  color: var(--area);
+}
+
+.faq-item > summary > .icon:last-child {
+  box-sizing: content-box;
+  justify-self: end;
+  padding: var(--space-1);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  transition:
+    rotate var(--duration-slow) var(--ease-snap),
+    color var(--tint-time) var(--ease-out);
+}
+
+.faq-item > summary:hover,
+.faq-item[open] > summary {
+  background: var(--overlay);
+}
+
+.faq-item > summary:hover > .icon,
+.faq-item[open] > summary > .icon {
+  color: var(--text-soft);
+}
+
+.faq-item[open] > summary {
+  background: var(--area-surface);
+  color: var(--area-solid);
+  font-weight: var(--weight-strong);
+}
+
+.faq-item[open] > summary > .icon:last-child {
+  rotate: 180deg;
+}
+
+.faq-answer {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--pad-box) var(--pad-box)
+    calc(var(--pad-box) + var(--faq-slot) + var(--space-4));
+  color: var(--text-soft);
+}
+
+.faq-answer p {
+  max-width: 68ch;
+  text-wrap: pretty;
+}
+
+.faq-answer p a {
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-answer {
+    translate: 0 calc(-1 * var(--space-2));
+    transition: translate var(--duration-base) var(--ease-in);
+  }
+
+  .faq-item[open] .faq-answer {
+    translate: none;
+    transition: translate var(--duration-slow) var(--ease-snap) var(--stagger);
+  }
+}

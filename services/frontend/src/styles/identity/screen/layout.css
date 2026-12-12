@@ -1,0 +1,91 @@
+.identity {
+  display: grid;
+  justify-items: center;
+  padding-block: var(--space-12) var(--space-16);
+}
+
+.identity-card {
+  --access-inset: var(--space-6);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  width: min(100%, 27.5rem);
+  padding: 0 var(--access-inset) var(--space-6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-raise);
+}
+
+.identity-trail {
+  padding-block: var(--space-3);
+  margin-bottom: calc(-1 * var(--space-6));
+}
+
+.identity-content {
+  min-width: 0;
+}
+
+.identity-content > .identity-step {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.identity-switch {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line);
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.identity-switch a {
+  font-weight: var(--weight-strong);
+  white-space: nowrap;
+}
+
+.identity-actions {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.identity-actions > .button {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .identity-step {
+    animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
+  }
+
+  .identity-back svg {
+    transition: translate var(--duration-quick) var(--ease-out);
+  }
+
+  .identity-back:hover svg {
+    translate: calc(-1 * var(--space-1)) 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .identity {
+    padding-block: var(--space-4) var(--space-8);
+  }
+
+  .identity-card {
+    --access-inset: var(--space-4);
+    gap: var(--space-5);
+  }
+
+  .identity-trail {
+    margin-bottom: calc(-1 * var(--space-5));
+    padding-block: var(--space-1);
+  }
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .identity-back {
+    min-height: 44px;
+  }
+}

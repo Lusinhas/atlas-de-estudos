@@ -1,7 +1,6 @@
 import { expect, type Page } from "@playwright/test";
-import { enrollPasskey, enrollTotp } from "~/features/identity";
-import { code, passkeys } from "~/features/identity/authenticator";
-import { learner, sessionCookie, signIn } from "~/features/identity/fixture";
+import { code, enrollPasskey, enrollTotp, passkeys } from "~/features/identity";
+import { learner, sessionCookie, signIn } from "~/platform/accounts";
 import { test } from "~/platform/mail/site";
 import { accountState, openLink, rejectLinkAlone, requestLink } from "./index";
 
@@ -31,7 +30,9 @@ for (const scenario of scenarios) {
       await page.getByLabel("Nova senha", { exact: true }).fill(replacement);
 
       if (totp) {
-        await expect(page.getByRole("button", { name: /passkey/i })).toHaveCount(0);
+        await expect(
+          page.getByRole("button", { name: /chave de acesso/i }),
+        ).toHaveCount(0);
         await page.getByLabel("Código de seis dígitos").fill(totp.used);
         const refused = await complete(page, "Redefinir senha");
         expect(refused.status()).toBe(400);
@@ -53,7 +54,7 @@ for (const scenario of scenarios) {
         await page.getByLabel("Código de seis dígitos").fill(await code(totp.uri));
       }
 
-      const action = totp ? "Redefinir senha" : "Redefinir com passkey";
+      const action = totp ? "Redefinir senha" : "Redefinir com chave de acesso";
       expect((await complete(page, action)).status()).toBe(200);
       await expect(page.getByRole("status")).toContainText("Senha alterada");
       expect(await sessionCookie(page)).toBeUndefined();

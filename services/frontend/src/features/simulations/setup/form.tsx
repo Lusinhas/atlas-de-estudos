@@ -1,61 +1,44 @@
 import { type FormEvent, useState } from "react";
+import { BoxHead } from "~/features/practice/layout";
 import type { Catalog } from "~/features/practice/transport";
-import {
-  begin,
-  draw,
-  invalidPlan,
-  maximum,
-  type Session,
-} from "~/features/simulations/session";
-import { Toast } from "~/ui/elements";
-import { SectionTitle } from "~/ui/practice";
-import { Filters } from "./filters";
-import { Quantity } from "./quantity";
+import { Filters, Settings } from "~/features/simulations/fields";
+import { planQuery, usePlan } from "~/features/simulations/plan";
+import { begin, draw, type Session } from "~/features/simulations/session";
+import { Icon, Toast } from "~/ui/elements";
+import { reducedMotion } from "~/ui/motion";
+import { Guide } from "./guide";
+import { Pace } from "./pace";
 
-export function Setup({
-  catalog,
-  start,
-}: {
+interface SetupProps {
   catalog: Catalog;
   start: (s: Session) => void;
-}) {
+}
+
+export function Setup({ catalog, start }: SetupProps) {
+  const plan = usePlan(catalog);
   const [pending, busy] = useState(false);
-  const [unlimited, toggle] = useState(false);
   const [error, warn] = useState("");
   const [empty, setEmpty] = useState(false);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const count = Number(plan.count);
+    const duration = plan.unlimited ? null : Number(plan.duration);
+    const problems = plan.check();
 
-    const fields = new FormData(event.currentTarget);
-    const count = Number(fields.get("count"));
-    const duration = unlimited ? null : Number(fields.get("duration"));
-    const problem = invalidPlan(count, duration);
     setEmpty(false);
-    if (problem) {
-      warn(problem);
+    warn("");
+
+    if (problems.count || problems.duration) {
+      focusInvalid(event.currentTarget, problems.count ? "count" : "duration");
       return;
     }
 
-    warn("");
-    const query = new URLSearchParams({ count: String(count) });
-
-    for (const key of ["institution", "subject"]) {
-      const value = String(fields.get(key) ?? "");
-
-      if (value) {
-        query.set(key, value);
-      }
-    }
-
     busy(true);
-
     try {
-      const { items } = await draw(query);
-
-      if (!items.length) {
-        setEmpty(true);
-      } else {
+      const { items } = await draw(planQuery(plan, count));
+      setEmpty(!items.length);
+      if (items.length) {
         start(begin(items, count, duration, Date.now()));
       }
     } catch {
@@ -66,48 +49,49 @@ export function Setup({
   }
 
   return (
-    <section className="sim-configure">
-      <SectionTitle>Monte seu simulado</SectionTitle>
-      <form className="pr-form sim-setup" onSubmit={submit}>
-        <Filters catalog={catalog} />
-        <div className="sim-plan">
-          <div className="sim-quantities">
-            <Quantity
-              name="count"
-              label="Número de questões"
-              maximum={maximum.questions}
-              initial={10}
-              subject="o número de questões"
-            />
-            <Quantity
-              name="duration"
-              label="Duração (minutos)"
-              maximum={maximum.minutes}
-              disabled={unlimited}
-              initial={30}
-              subject="a duração"
-            />
-            <label className="sim-unlimited">
-              <input
-                type="checkbox"
-                role="switch"
-                aria-checked={unlimited}
-                checked={unlimited}
-                onChange={(event) => {
-                  toggle(event.target.checked);
-                  warn("");
-                }}
-              />
-              Sem limite de tempo
-            </label>
-          </div>
-          <button type="submit" className="pr-button primary" disabled={pending}>
-            {pending ? "Preparando simulado…" : "Iniciar simulado"}
-          </button>
+    <section className="pr-detail sim-configure">
+      <form
+        className="pr-panel sim-setup"
+        onSubmit={submit}
+        aria-busy={pending}
+        noValidate
+      >
+        <BoxHead title="Monte seu simulado" />
+        <div className="sim-settings">
+          <Filters catalog={catalog} {...plan} />
+          <Settings plan={plan} />
         </div>
-        {empty && <p role="status">Nenhuma questão disponível para esses filtros.</p>}
+        {empty && (
+          <p className="notice warning" role="status">
+            Nenhuma questão disponível para esses filtros.
+          </p>
+        )}
+        <footer className="pr-foot sim-start">
+          <Pace plan={plan} />
+          <button type="submit" className="button primary" disabled={pending}>
+            <span key={pending ? "pending" : "idle"} className="arrive">
+              {pending ? "Preparando simulado…" : "Iniciar simulado"}
+            </span>
+            {!pending && <Icon name="arrow" size={16} />}
+          </button>
+        </footer>
         <Toast message={error} tone="error" dismiss={() => warn("")} />
       </form>
+      <Guide plan={plan} />
     </section>
   );
+}
+
+function focusInvalid(form: HTMLFormElement, field: string) {
+  const control = form.elements.namedItem(field);
+
+  if (!(control instanceof HTMLInputElement)) {
+    return;
+  }
+
+  const group = control.closest(".sim-quantity") ?? control;
+  const behavior = reducedMotion() ? "auto" : "smooth";
+
+  group.scrollIntoView({ block: "nearest", behavior });
+  control.focus({ preventScroll: true });
 }

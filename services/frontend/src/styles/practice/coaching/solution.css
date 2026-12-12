@@ -1,0 +1,91 @@
+.pr-solution {
+  scroll-margin-top: var(--sticky-top);
+}
+
+.pr-solution summary {
+  list-style: none;
+  cursor: pointer;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.pr-solution summary::-webkit-details-marker {
+  display: none;
+}
+
+.pr-solution summary:hover {
+  background: var(--overlay);
+}
+
+.pr-solution summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.pr-solution :not([open]) > summary {
+  border-bottom-color: transparent;
+}
+
+.pr-solution-toggle > svg {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.pr-solution [open] .pr-solution-toggle > svg {
+  rotate: 180deg;
+}
+
+.pr-solution:not(:has([open])) .swap > [data-state="open"],
+.pr-solution [open] .swap > [data-state="closed"] {
+  opacity: 0;
+  translate: 0 var(--space-1);
+  visibility: hidden;
+  transition:
+    opacity var(--duration-quick) var(--ease-in),
+    translate var(--duration-quick) var(--ease-in),
+    visibility 0s var(--duration-quick);
+}
+
+.pr-solution summary:hover .pr-solution-toggle {
+  --button-surface: var(--surface);
+  --button-line: var(--text-faint);
+}
+
+@media (max-width: 720px) {
+  .pr-solution summary {
+    padding-left: var(--space-4);
+  }
+}
+
+.pr-hints .sheet-head h2,
+.pr-hint-count {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.pr-hints h2 .icon {
+  color: var(--warning);
+}
+.pr-hint-count {
+  color: var(--text-soft);
+  font-variant-numeric: tabular-nums;
+}
+.pr-hint-count .progress {
+  width: clamp(3rem, 9vw, 6rem);
+  background: var(--surface);
+}
+
+.pr-hints > div:empty {
+  display: none;
+}
+
+.pr-hints > div:not(:empty) {
+  border-bottom: 1px solid var(--line);
+}
+
+.pr-hints > .pr-foot {
+  border-top: 0;
+}
+
+@media (max-width: 720px) {
+  .pr-hints > .pr-foot > .button {
+    width: 100%;
+  }
+}

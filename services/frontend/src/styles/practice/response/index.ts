@@ -1,4 +1,4 @@
 import "./controls.css";
-import "./grade.css";
-import "./solution.css";
-import "./explanation.css";
+import "./actions.css";
+import "./feedback.css";
+import "./sum.css";

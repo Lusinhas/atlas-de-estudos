@@ -1,1 +1,1 @@
-export { editor, exam, lesson, question, seed } from "./catalog";
+export { editor, exam, lesson, question, seed, seedEditor } from "./catalog";

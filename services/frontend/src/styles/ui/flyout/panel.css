@@ -1,0 +1,53 @@
+@container side (width < 80px) {
+  .side .side-group .side-sub-wrap,
+  .side .side-group[data-current] .side-sub-wrap,
+  .side .side-group[data-open] .side-sub-wrap {
+    --flyout-closed: inset(
+      calc(-1 * var(--clip-bleed)) 100% calc(-1 * var(--clip-bleed))
+        calc(-1 * var(--clip-bleed))
+    );
+    position: absolute;
+    z-index: 40;
+    inset: var(--flyout-top, -4px) auto var(--flyout-bottom, auto)
+      var(--flyout-left, calc(100% + var(--space-4)));
+    width: 16rem;
+    grid-template-rows: 1fr;
+    overflow: clip;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-l);
+    background: var(--raised);
+    box-shadow: var(--depth-float);
+    clip-path: var(--flyout-closed);
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      clip-path var(--duration-quick) var(--ease-in),
+      opacity var(--duration-quick) var(--ease-in),
+      visibility 0s var(--duration-quick);
+  }
+
+  .side:not([data-flyouts]) .side-group .side-sub-wrap {
+    transition-delay:
+      var(--hover-leave), var(--hover-leave),
+      calc(var(--duration-quick) + var(--hover-leave));
+  }
+
+  .side[data-flyouts] .side-group:not([data-flyout]) .side-sub-wrap {
+    pointer-events: none;
+  }
+
+  .side-group .side-sub-inner {
+    opacity: 1;
+  }
+
+  .side:not([data-flyouts]) .side-group:is(:hover, :focus-within) .side-sub-wrap,
+  .side[data-flyouts] .side-group[data-flyout] .side-sub-wrap {
+    clip-path: inset(calc(-1 * var(--clip-bleed)));
+    opacity: 1;
+    visibility: visible;
+    transition:
+      clip-path var(--duration-base) var(--ease-snap),
+      opacity 0s,
+      visibility 0s;
+  }
+}

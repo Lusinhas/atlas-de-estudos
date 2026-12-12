@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import type { StudentSession } from "~/features/identity/session";
-import { illustrationCredit } from "~/ui/media";
 
 export type Access = Partial<
   Pick<StudentSession, "authenticated" | "registrationOpen">
@@ -13,7 +12,7 @@ type Question = [
   href: string,
 ];
 
-export function entries(access?: Access): Question[] {
+export function entries(name: string, access?: Access): Question[] {
   return [
     [
       "exam",
@@ -27,29 +26,30 @@ export function entries(access?: Access): Question[] {
       : [
           "notebook",
           "Preciso criar uma conta para estudar?",
-          "Você pode ler aulas, resolver exercícios e escrever redações diretamente no navegador. Seu caderno guarda o que você registrar neste aparelho.",
+          "Você pode ler aulas, resolver exercícios e escrever redações diretamente no navegador. Para guardar anotações, respostas e progresso no caderno, entre com sua conta. O caderno abre em qualquer aparelho em que você entrar.",
           "Conhecer o caderno",
           "/caderno",
         ],
     [
       "devices",
       "Como uso o caderno em outro aparelho?",
-      "Abra “Sincronizar aparelhos” e crie seu cofre. Guarde a frase gerada e use-a no outro aparelho para recuperar o seu caderno.",
-      "Sincronizar aparelhos",
-      "/sincronizar",
+      "Entre com a mesma conta no outro aparelho; o caderno sincroniza sozinho, em tempo real, com as anotações, as respostas e o progresso.",
+      "Abrir meu caderno",
+      "/caderno",
     ],
     [
       "essay",
-      "Quem criou as ilustrações e as fontes do Atlas?",
+      `Quem criou as ilustrações, as fontes e os ícones do ${name}?`,
       <>
-        As ilustrações são de{" "}
-        <a href={illustrationCredit.artistUrl}>{illustrationCredit.artist}</a>. O Atlas
-        usa as fontes <a href="/fonts/inter/OFL.txt">Inter</a> e{" "}
-        <a href="/fonts/incisa/OFL.txt">Atlas Incisa</a>, adaptada de Bricolage
-        Grotesque.
+        {`As ilustrações em traço técnico são desenhadas pelo próprio ${name}.`} As
+        fontes <a href="/fonts/jakarta/OFL.txt">Plus Jakarta Sans</a>,{" "}
+        <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
+        <a href="/fonts/schibsted/OFL.txt">Schibsted Grotesk</a> seguem a SIL Open Font
+        License, e os <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>, a licença
+        Apache 2.0.
       </>,
-      "Obras e licenças",
-      illustrationCredit.worksUrl,
+      "Ver todas as licenças",
+      "/licenses.txt",
     ],
   ];
 }

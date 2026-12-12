@@ -1,0 +1,64 @@
+.rich > .st-comparison {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: 1.2em;
+}
+
+.rich > .st-comparison:first-child {
+  margin-top: 0;
+}
+
+.rich .st-comparison > h4 {
+  margin: 0;
+  color: var(--text);
+  font: var(--weight-strong) 1em / 1.4 var(--font-text);
+}
+
+.st-reader .st-comparison > p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.st-comparison .rich-table {
+  min-width: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+
+.st-reader .st-comparison table {
+  border-collapse: collapse;
+  font-size: 0.94em;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.st-reader .st-comparison th,
+.st-reader .st-comparison td {
+  min-width: 8ch;
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-top: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.st-reader .st-comparison thead th {
+  border-top: 0;
+  border-bottom: 1px solid var(--line-strong);
+  background: none;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.st-reader .st-comparison tbody th {
+  background: none;
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.st-reader .st-comparison th p,
+.st-reader .st-comparison td p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}

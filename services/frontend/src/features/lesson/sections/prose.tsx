@@ -1,0 +1,88 @@
+import type { ReactNode } from "react";
+import { Fractions, Polynomial } from "~/features/labs/pilots";
+import { Box } from "~/features/lesson/boxes";
+import type { Chapter } from "~/features/lesson/content/chapters";
+import { ReadingText, readingBlocks } from "~/features/lesson/materials";
+import type { Study } from "~/features/lesson/publication";
+import { Prose } from "~/ui/content/prose";
+import { Icon } from "~/ui/elements";
+import { Method } from "./method";
+import type { ReadingPage } from "./pages";
+
+interface Props {
+  page: ReadingPage;
+  study: Study;
+  polynomial?: string;
+}
+
+interface PartProps extends Omit<Props, "page"> {
+  chapter: Chapter;
+  page: ReadingPage;
+  first: boolean;
+}
+
+export function ProsePage(props: Props) {
+  const { page } = props;
+  const [first] = page.chapters;
+
+  if (page.kind === "method") {
+    return <Method chapters={page.chapters} />;
+  }
+
+  const body = (
+    <div
+      className="st-paper st-prose"
+      data-introduction={page.kind === "topics" || undefined}
+    >
+      {page.chapters.map((chapter, index) => (
+        <Part key={chapter.id} {...props} chapter={chapter} first={index === 0} />
+      ))}
+    </div>
+  );
+
+  return first.level === undefined ? (
+    <Untitled>{body}</Untitled>
+  ) : (
+    <Box tag="article" id={first.id} title={first.title} className="st-section" bare>
+      {body}
+    </Box>
+  );
+}
+
+function Untitled({ children }: { children: ReactNode }) {
+  return <article className="st-part st-section">{children}</article>;
+}
+
+function Part({ chapter, page, study, polynomial, first }: PartProps) {
+  const Heading = chapter.level === 4 ? "h4" : "h3";
+  const blocks = readingBlocks(chapter.blocks, study.formulaGuide);
+  const lead = page.kind === "preface" ? blocks[0] : undefined;
+  const reading = lead ? blocks.slice(1) : blocks;
+  const titled = chapter.level !== undefined;
+
+  return (
+    <section
+      id={first && titled ? undefined : chapter.id}
+      data-lead={first || undefined}
+    >
+      {!first && titled && <Heading>{chapter.title}</Heading>}
+      {lead && <Preface text={lead.text} />}
+      {reading.length > 0 && <ReadingText blocks={reading} />}
+      {polynomial === chapter.id && <Polynomial />}
+      {page.kind === "topics" && first && study.fractionModel && (
+        <Fractions model={study.fractionModel} />
+      )}
+    </section>
+  );
+}
+
+function Preface({ text }: { text?: string }) {
+  return (
+    <p className="st-preface">
+      <Icon name="lesson" size={16} />
+      <span>
+        <Prose compact text={text} />
+      </span>
+    </p>
+  );
+}

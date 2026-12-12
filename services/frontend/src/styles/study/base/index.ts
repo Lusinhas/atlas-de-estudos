@@ -1,2 +1,4 @@
 import "./shell.css";
-import "./controls.css";
+import "./panel.css";
+import "./rows.css";
+import "./marks.css";

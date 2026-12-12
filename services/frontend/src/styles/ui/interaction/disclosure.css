@@ -7,14 +7,14 @@
 @media (prefers-reduced-motion: no-preference) {
   .disclosure > summary > svg:last-child,
   .disclosure > summary > :last-child > svg {
-    transition: transform 190ms cubic-bezier(0.2, 0.75, 0.2, 1);
+    transition: transform var(--duration-base) var(--ease-out);
   }
 
   @supports selector(details::details-content) and
     (transition-behavior: allow-discrete) {
     .disclosure {
-      --expand: var(--disclosure-duration, 330ms)
-        var(--disclosure-easing, cubic-bezier(0.22, 0.68, 0.22, 1));
+      --expand: var(--disclosure-duration, var(--duration-slow))
+        var(--disclosure-easing, var(--ease-out));
       --panel-opacity: 0;
       transition: --panel-opacity var(--expand);
     }
@@ -27,7 +27,8 @@
       overflow: clip;
       transition:
         grid-template-rows var(--expand),
-        content-visibility var(--disclosure-duration, 330ms) allow-discrete;
+        content-visibility var(--disclosure-duration, var(--duration-slow))
+        allow-discrete;
     }
     .disclosure[open]::details-content {
       grid-template-rows: 1fr;
@@ -44,8 +45,8 @@
       --panel-colors: closed;
       transition:
         --panel-opacity var(--expand),
-        --panel-colors 0s 330ms allow-discrete,
-        border-color 180ms ease 330ms;
+        --panel-colors 0s var(--duration-base) allow-discrete,
+        border-color var(--duration-instant) var(--ease-out) var(--duration-base);
     }
     .disclosure[data-panel-colors][open] {
       --panel-colors: open;
@@ -53,9 +54,7 @@
     }
     @container panel style(--panel-colors: open) {
       .disclosure[data-panel-colors]:not([open]) > summary {
-        --panel-hover-surface: var(--panel-open-surface);
-        border-bottom: 1px solid #9db1d1;
-        background: var(--panel-open-surface);
+        border-bottom: 1px solid var(--line);
       }
     }
   }

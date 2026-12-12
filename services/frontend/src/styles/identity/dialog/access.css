@@ -1,0 +1,81 @@
+html:has(.access-dialog[open]) {
+  overflow: hidden;
+}
+
+.access-dialog {
+  --access-top: max(
+    env(safe-area-inset-top),
+    clamp(var(--space-4), 100dvh - 34rem, var(--bar-height) + 6rem)
+  );
+  inset: 0 0 auto;
+  width: min(27.5rem, 100vw - 2 * var(--space-4));
+  max-width: none;
+  max-height: calc(100dvh - var(--access-top) - var(--space-4));
+  margin: var(--access-top) auto 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.access-dialog[data-closing]::backdrop {
+  opacity: 0;
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-in);
+}
+
+.access-close {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  z-index: 1;
+}
+
+.access-panel {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.access-panel .identity-head h2 {
+  font-size: clamp(var(--size-title), 5.5vw, 1.5rem);
+}
+
+.access-panel .identity-head:first-child h2 {
+  padding-inline-end: var(--space-8);
+}
+
+.access-panel .identity-trail {
+  padding-inline-end: var(--space-8);
+}
+
+.access-panel[aria-busy] {
+  padding-top: var(--space-6);
+  min-height: 14rem;
+  align-content: start;
+}
+
+.access-panel[aria-busy] > .skeleton {
+  height: 2.75rem;
+}
+
+.identity-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border-radius: var(--radius-s);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.24em;
+  transition:
+    color var(--tint-time) var(--ease-out),
+    text-decoration-color var(--tint-time) var(--ease-out);
+}
+
+.identity-back:hover {
+  color: var(--text);
+  text-decoration-color: currentColor;
+}

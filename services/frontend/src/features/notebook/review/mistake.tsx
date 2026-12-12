@@ -1,83 +1,90 @@
-import { useState } from "react";
-import type { Attempt } from "~/features/notebook/local";
-import { scheduleReview } from "~/features/notebook/local";
-import { href, reasonKey, reasons, useTask } from "~/features/notebook/shared";
-import { ButtonLink, Icon, Toast } from "~/ui/elements";
-
+import { useId, useState } from "react";
+import {
+  Fold,
+  href,
+  reasonKey,
+  reasons,
+  type useTask,
+} from "~/features/notebook/shared";
+import type { Attempt } from "~/features/sync/local";
+import { Icon } from "~/ui/elements";
+import { Practice } from "./practice";
 import { Classify } from "./reasons";
 
-export function Mistake({ attempt }: { attempt: Attempt }) {
-  const [next, setNext] = useState("");
-  const task = useTask();
-  const search = async () => {
-    const q = new URLSearchParams({
-      subjects: attempt.subjectSlug ?? "",
-      pageSize: "24",
-    });
-    const response = await fetch(`/api/questions?${q}`);
+type Props = { attempt: Attempt; page: ReturnType<typeof useTask> };
 
-    if (!response.ok) {
-      throw new Error("Não foi possível consultar o banco de questões.");
-    }
-
-    const item = (await response.json()).items?.find(
-      (item: { id: string }) => item.id !== attempt.questionId,
-    );
-
-    if (!item) {
-      return { info: "Nenhuma outra questão disponível para este assunto." };
-    }
-
-    setNext(`/questoes/${encodeURIComponent(item.id)}`);
-  };
+export function Mistake({ attempt, page }: Props) {
+  const [editing, setEditing] = useState(false);
+  const panel = useId();
+  const url = href(attempt.url);
 
   return (
-    <article className="panel nb-mistake">
-      <header>
-        <div>
-          {attempt.subject && <p>{attempt.subject}</p>}
-          <h3>
-            <a href={href(attempt.url)}>{attempt.title || "Abrir questão"}</a>
-          </h3>
-        </div>
-        <span>{reasons[reasonKey(attempt.reason ?? "")] ?? attempt.reason}</span>
-      </header>
+    <article className="nb-mistake arrive">
+      <Facts attempt={attempt} />
+      <h3>
+        <a href={url}>{attempt.excerpt || attempt.title || "Abrir questão"}</a>
+      </h3>
+      <Correction attempt={attempt} />
       <div className="actions">
-        {attempt.subjectSlug && !next && (
-          <button
-            type="button"
-            className="button"
-            disabled={task.busy}
-            onClick={() => task.run(search)}
-          >
-            <Icon name="search" size={16} />
-            Buscar outra questão do assunto
-          </button>
+        {url && (
+          <a className="button small primary" href={url}>
+            Praticar de novo
+            <Icon name="arrow" size={16} />
+          </a>
         )}
-        {next && <ButtonLink href={next}>Resolver questão do mesmo assunto</ButtonLink>}
+        <Practice attempt={attempt} />
         <button
           type="button"
-          className="button"
-          disabled={task.busy}
-          onClick={() =>
-            task.run(async () => {
-              if (!(await scheduleReview(attempt.questionId))) {
-                return {
-                  info: "Não há práticas inéditas disponíveis para esta habilidade.",
-                };
-              }
-            }, "Revisão agendada.")
-          }
+          className="button small quiet nb-edit"
+          aria-expanded={editing}
+          aria-controls={panel}
+          onClick={() => setEditing(!editing)}
         >
-          <Icon name="history" size={16} />
-          Agendar revisão espaçada
+          Editar classificação
+          <Icon name="down" size={16} />
         </button>
       </div>
-      <Toast {...task.notice} />
-      <details>
-        <summary>Editar classificação</summary>
-        <Classify attempt={attempt} />
-      </details>
+      <Fold open={editing} id={panel} className="nb-classify">
+        <Classify attempt={attempt} page={page} />
+      </Fold>
     </article>
+  );
+}
+
+function Facts({ attempt }: { attempt: Attempt }) {
+  const answered = new Date(String(attempt.answeredAt ?? ""));
+
+  return (
+    <p className="meta">
+      {attempt.exam && <span>{attempt.exam}</span>}
+      {attempt.number && <span>Questão {attempt.number}</span>}
+      {attempt.subject && <span>{attempt.subject}</span>}
+      {Number.isFinite(answered.getTime()) && (
+        <span>
+          Respondida em{" "}
+          <time dateTime={answered.toISOString()}>
+            {answered.toLocaleDateString("pt-BR")}
+          </time>
+        </span>
+      )}
+    </p>
+  );
+}
+
+function Correction({ attempt }: { attempt: Attempt }) {
+  const reason = reasons[reasonKey(attempt.reason ?? "")] ?? attempt.reason;
+
+  return (
+    <p className="meta nb-outcome">
+      {attempt.choice && attempt.correct === false && (
+        <span>
+          <Icon name="close" size={14} />
+          Sua resposta: <strong>{attempt.choice.toUpperCase()}</strong>
+        </span>
+      )}
+      <span>
+        Motivo: <strong>{reason}</strong>
+      </span>
+    </p>
   );
 }

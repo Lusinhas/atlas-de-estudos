@@ -1,0 +1,110 @@
+.st-reader {
+  container: reader / inline-size;
+  gap: 0;
+  color: var(--text);
+  font-family: var(--font-text);
+}
+
+.st-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 17.5rem);
+  grid-template-areas:
+    "panel trail"
+    "next trail";
+  align-items: start;
+  gap: var(--gap-page) var(--space-8);
+  margin-top: var(--gap-head);
+}
+
+.st-layout:has(> .st-sources) {
+  grid-template-areas:
+    "panel trail"
+    "sources trail"
+    "next trail";
+}
+
+.st-layout > .st-stage {
+  grid-area: panel;
+}
+
+.st-layout > .st-sources {
+  grid-area: sources;
+}
+
+.st-layout > .st-trail {
+  grid-area: trail;
+}
+
+.st-layout > .st-sequence {
+  grid-area: next;
+}
+
+.st-anchor {
+  display: block;
+  height: 0;
+}
+
+.st-box > .sheet-head > .st-box-title {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.st-box-title > .icon {
+  flex: none;
+  color: var(--text-faint);
+}
+
+.st-box-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.st-box > .sheet-head > .sheet-label {
+  flex: none;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-box-sub {
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+.st-box-foot {
+  justify-content: flex-end;
+}
+
+.st-box-foot > :first-child:not(:only-child) {
+  margin-inline-end: auto;
+}
+
+.st-remark {
+  max-width: 60ch;
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  line-height: 1.55;
+}
+
+@container reader (width < 46rem) {
+  .st-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "trail"
+      "panel"
+      "next";
+    gap: var(--gap-box);
+  }
+
+  .st-layout:has(> .st-sources) {
+    grid-template-areas:
+      "trail"
+      "panel"
+      "sources"
+      "next";
+  }
+}

@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
-import type { CachedFigure } from "~/features/notebook/shared/figures";
 import type { Packet } from "~/features/offline";
 import { loadPacket, media } from "~/features/offline";
 import { restriction } from "~/features/offline/download/restriction";
+import { resolveReader } from "~/features/sync/owner";
+import type { CachedFigure } from "./figures";
 
 const bitmap = new Set([
   "image/avif",
@@ -20,7 +21,8 @@ export function usePacket(id: string) {
   useEffect(() => {
     let valid = true;
     const urls = new Map<string, CachedFigure>();
-    loadPacket(id)
+    resolveReader()
+      .then(() => loadPacket(id))
       .then(async (saved) => {
         const blocked = await restriction(saved.packet?.lesson.lesson.courseSlug);
 
@@ -48,6 +50,9 @@ export function usePacket(id: string) {
           const image = {
             url: URL.createObjectURL(blob),
             expandable: bitmap.has(blob.type),
+            svg:
+              blob.type === "image/svg+xml" ||
+              /\.svg(?:$|[?#])/i.test(asset.key ?? asset.url),
           };
 
           urls.set(asset.id, image);

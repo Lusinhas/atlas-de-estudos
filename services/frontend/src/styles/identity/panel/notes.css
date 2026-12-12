@@ -1,0 +1,70 @@
+.identity-glyph {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-soft);
+}
+
+.identity-status {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.recovery-status:not(.notice) {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.recovery-status > div {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.recovery-status h2 {
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
+}
+
+.recovery-status p {
+  color: var(--text-soft);
+}
+
+.identity-progress {
+  color: var(--text-soft);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.identity-challenge {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.identity-challenge-head {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.identity-challenge-head h2 {
+  font: var(--weight-strong) var(--size-lead) / 1.3 var(--font-ui);
+}
+
+.identity-challenge-head h2:focus {
+  outline: none;
+}
+
+.identity-challenge-head p {
+  color: var(--text-soft);
+  font-size: var(--size-label);
+  line-height: 1.5;
+}
+
+.recovery-status > .identity-glyph + div > h2 {
+  margin-top: calc((2.25rem - 1lh) / 2);
+}

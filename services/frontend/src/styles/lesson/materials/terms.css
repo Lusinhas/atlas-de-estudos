@@ -1,0 +1,58 @@
+.st-terms dd .rich {
+  color: var(--text-soft);
+}
+
+.st-terms {
+  display: grid;
+  margin: 0;
+}
+
+.st-terms > div {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) minmax(0, 3fr);
+  align-items: baseline;
+  gap: var(--space-2) var(--space-5);
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+
+.st-terms dt,
+.st-terms dd {
+  margin: 0;
+  padding: 0;
+}
+
+.st-terms dt {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.st-terms .rich > p {
+  margin: 0;
+}
+
+.st-concept > .sheet-body > section {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
+.st-concept h3 {
+  margin-bottom: 0.3em;
+  color: var(--text);
+  font: var(--weight-strong) 1.06em / var(--leading-tight) var(--font-ui);
+}
+
+.st-concept > .sheet-body > .rich:first-of-type {
+  color: var(--text);
+}
+
+.st-terms > div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+@media (max-width: 720px) {
+  .st-terms > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

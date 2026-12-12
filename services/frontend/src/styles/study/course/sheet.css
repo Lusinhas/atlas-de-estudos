@@ -1,0 +1,88 @@
+.st-tally {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--pad-box);
+}
+
+.st-tally > p {
+  color: var(--text-soft);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.st-tally-share {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.st-tally-share > b {
+  color: var(--text);
+  font: var(--weight-display) var(--display-s) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.st-tally + * {
+  border-top: 1px solid var(--line);
+}
+
+.st-meter {
+  display: block;
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+  box-shadow: inset 0 0 0 1px var(--line);
+  appearance: none;
+}
+
+.st-meter::-webkit-progress-bar {
+  background: transparent;
+}
+
+.st-meter::-webkit-progress-value {
+  border-radius: var(--radius-s);
+  background: var(--accent);
+  transition: inline-size var(--duration-slow) var(--ease-snap);
+}
+
+.st-meter::-moz-progress-bar {
+  border-radius: var(--radius-s);
+  background: var(--accent);
+}
+
+.st-resume > span {
+  max-inline-size: 30ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-note {
+  padding: var(--space-4) var(--pad-box);
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  line-height: 1.55;
+}
+
+@media (max-width: 720px) {
+  .st-resume {
+    padding-block: var(--space-2);
+    white-space: normal;
+  }
+
+  .st-resume > span {
+    max-inline-size: none;
+    overflow: visible;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+@media (forced-colors: active) {
+  .st-meter {
+    appearance: auto;
+  }
+}

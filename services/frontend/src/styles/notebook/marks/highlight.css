@@ -1,0 +1,24 @@
+.nb-highlight {
+  padding: 0 0.08em;
+  border-radius: 2px;
+  background: var(--highlight);
+  color: var(--highlight-ink);
+  box-decoration-break: clone;
+}
+
+.nb-record[data-fresh] > .nb-record-body {
+  animation: nb-fresh calc(var(--duration-page) * 3) var(--ease-out);
+}
+
+@keyframes nb-fresh {
+  from {
+    background-color: color-mix(in srgb, var(--highlight) 60%, transparent);
+  }
+}
+
+@media (forced-colors: active) {
+  .nb-highlight {
+    background: Mark;
+    color: MarkText;
+  }
+}

@@ -1,116 +1,89 @@
+import { Fact } from "~/features/practice/layout";
+import { Desk } from "~/features/writing/draft";
+import { External, reference, sourceAddress } from "~/features/writing/layout";
+import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
-import { AtlasIcon } from "~/ui/elements";
-import { Banner, Frame, Outside } from "~/ui/practice";
-import type { Block } from "~/ui/practice/layout";
-import { Reading, SourceCaption } from "~/ui/practice/layout/blocks";
-import { Draft, WritingTitle } from "./draft";
+import { type Block, Frame, Head, Reading } from "~/ui/practice";
+import { Sheet, SourceReading, Subject } from "./blocks";
 import type { Essay } from "./material";
+import { type Part, parts } from "./parts";
 
-export function EssayPage({ essay }: { essay: Essay }) {
+interface EssayProps {
+  essay: Essay;
+  copy: string | null;
+}
+
+export function EssayPage({ essay, copy }: EssayProps) {
+  const address = sourceAddress(essay.sourceUrl);
+
   return (
-    <Frame label="Oficina de redação" back="/redacoes">
-      <Banner
+    <Frame
+      kind="writing"
+      trail={[
+        { label: "Oficina de redação", href: "/redacoes" },
+        { label: essay.title },
+      ]}
+    >
+      <Head
         title={essay.title}
-        compact
-        art="proposal.png"
-        description={[essay.institution?.shortName, essay.year]
-          .filter(Boolean)
-          .join(" · ")}
+        meta={reference(essay.institution?.shortName, essay.year, essay.theme)}
       />
-      <section className="pr-writing-prompt" aria-label="Proposta de escrita">
-        <WritingTitle />
-        {sections(essay.context ?? []).map((s) => (
-          <article
-            className={`pr-card ${s.kind === "source" ? "pr-source" : `pr-activity pr-${s.kind}`}`}
-            key={s.title ?? "introdução"}
-          >
-            {s.title && <h3>{s.title}</h3>}
-            <EssayReading section={s} theme={essay.theme} />
-          </article>
+      <Desk
+        id={essay.slug ?? essay.id}
+        title={essay.title}
+        path={`/redacoes/${encodeURIComponent(essay.id)}`}
+        copy={copy}
+      >
+        {keyed(parts(essay.context ?? [])).map(({ key, value }) => (
+          <Material key={key} part={value} theme={essay.theme} />
         ))}
-        <Outside href={essay.sourceUrl}>
-          <AtlasIcon name="exam" size={17} /> Abrir proposta original
-        </Outside>
-      </section>
-      <Draft id={essay.slug ?? essay.id} title={essay.title} />
+        {address && (
+          <footer className="wr-origin">
+            <Fact label="Proposta original">{address}</Fact>
+            <External
+              href={essay.sourceUrl}
+              label="Abrir proposta original (abre em nova aba)"
+              className="button small"
+            >
+              Abrir proposta original
+            </External>
+          </footer>
+        )}
+      </Desk>
     </Frame>
   );
 }
 
-interface EssaySection {
-  title?: string;
-  kind: "source" | "instruction" | "theme";
-  blocks: Block[];
-}
-
-function EssayReading({ section, theme }: { section: EssaySection; theme: string }) {
-  const { blocks, kind } = section;
+function Material({ part, theme }: { part: Part; theme: string }) {
+  const { blocks, kind, title } = part;
   const last = blocks.at(-1);
-  const body = blocks.slice(0, -1);
 
-  if (
-    kind === "source" &&
-    last?.type === "source" &&
-    body.every((b) => b.type === "paragraph")
-  ) {
+  if (kind === "source") {
     return (
-      <div className="pr-reading">
-        <figure>
-          <RichText value={body} />
-          <figcaption>
-            <SourceCaption source={last} />
-          </figcaption>
-        </figure>
-      </div>
+      <Sheet kind={kind} title={title}>
+        <SourceReading blocks={blocks} />
+      </Sheet>
     );
   }
 
-  if (
-    kind === "theme" &&
-    theme &&
-    last?.type === "paragraph" &&
-    last.text?.trim() === theme.trim()
-  ) {
+  if (kind === "theme" && last?.type === "paragraph" && isTheme(last, theme)) {
     return (
-      <>
-        <Reading blocks={body} />
-        <div className="pr-theme-subject">
+      <Sheet kind={kind} title={title}>
+        <Reading blocks={blocks.slice(0, -1)} />
+        <Subject>
           <RichText value={last} />
-        </div>
-      </>
+        </Subject>
+      </Sheet>
     );
   }
 
-  return <Reading blocks={blocks} />;
+  return (
+    <Sheet kind={kind} title={title}>
+      <Reading blocks={blocks} />
+    </Sheet>
+  );
 }
 
-function sections(blocks: Block[]) {
-  const result: EssaySection[] = [];
-
-  for (const block of blocks) {
-    if (block.type === "heading") {
-      const title = block.text?.trim() ?? "";
-      const kind = /^(?:proposta de )?redação$/iu.test(title) ? "theme" : "source";
-      result.push({ title, kind, blocks: [] });
-      continue;
-    }
-
-    let section = result.at(-1);
-
-    if (
-      !section ||
-      (section.blocks.at(-1)?.type === "source" && block.type === "paragraph")
-    ) {
-      section = {
-        title: section ? "Orientação de escrita" : undefined,
-        kind: "instruction",
-        blocks: [],
-      };
-      result.push(section);
-    }
-
-    section.blocks.push(block);
-  }
-
-  return result;
+function isTheme(block: Block, theme: string) {
+  return !!theme && block.text?.trim() === theme.trim();
 }

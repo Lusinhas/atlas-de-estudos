@@ -1,0 +1,36 @@
+.all-results {
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--line);
+  color: var(--link);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.all-results:hover {
+  background: var(--overlay);
+  color: var(--link-hover);
+}
+
+.all-results svg:last-child {
+  margin-left: auto;
+}
+
+.search-menu [role="option"],
+.search-menu .all-results {
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-snap);
+}
+
+@starting-style {
+  .search-menu [role="option"],
+  .search-menu .all-results {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--space-1));
+  }
+}

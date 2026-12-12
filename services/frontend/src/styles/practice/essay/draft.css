@@ -1,0 +1,99 @@
+.wr-draft {
+  position: sticky;
+  top: var(--sticky-top);
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - var(--sticky-top) - var(--space-6));
+  min-height: 26rem;
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-rest);
+}
+
+.wr-draft-state[data-tone="danger"] > span:first-child {
+  color: var(--danger);
+}
+
+.wr-draft > * {
+  flex: none;
+}
+
+.wr-draft > .wr-draft-field {
+  display: grid;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.wr-draft textarea {
+  --paper-offset: var(--space-4);
+  width: 100%;
+  height: 100%;
+  min-height: 16rem;
+  padding-inline-end: var(--pad-box);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: var(--size-read);
+  resize: none;
+}
+
+.wr-draft textarea:focus-visible {
+  outline-offset: -2px;
+}
+
+.wr-draft-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-3) var(--pad-box);
+  padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.wr-draft-foot > .hint {
+  margin: 0;
+}
+
+.wr-draft > .notice {
+  margin: var(--space-3) var(--pad-box);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @starting-style {
+    .wr-draft-state > span:first-child {
+      opacity: 0;
+      translate: 0 var(--space-1);
+    }
+  }
+
+  .wr-draft-state > span:first-child {
+    transition:
+      color var(--tint-time) var(--ease-out),
+      opacity var(--duration-base) var(--ease-out),
+      translate var(--duration-base) var(--ease-snap);
+  }
+}
+
+@media (max-width: 960px) {
+  .wr-draft {
+    position: relative;
+    top: auto;
+    height: auto;
+    overflow: visible;
+  }
+
+  .wr-draft textarea {
+    min-height: 55dvh;
+  }
+
+  .wr-draft-foot {
+    position: sticky;
+    bottom: 0;
+    border-radius: 0 0 var(--radius-l) var(--radius-l);
+  }
+}

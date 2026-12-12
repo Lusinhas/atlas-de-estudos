@@ -1,46 +1,42 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { MfaChallenge } from "~/features/factors/verification";
 import { navigate } from "~/features/identity/access";
-import { Action, PasswordChanged } from "~/features/identity/controls";
-import { MfaChallenge } from "~/features/identity/factors";
+import { Action, Credentials, Toast } from "~/features/identity/controls";
 import { destination, type StudentSession, submit } from "~/features/identity/session";
-import { Credentials } from "./register";
 
-export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
+interface LoginProps {
+  initial: StudentSession;
+  url: URL;
+  target?: string;
+}
+
+export function Login({ initial, url, target }: LoginProps) {
   const [state, update] = useState(initial);
-  const complete = () => navigate(destination(url));
+  const complete = () => navigate(target ?? destination(url));
 
   if (state.pendingMfa) {
     return <MfaChallenge methods={state.methods} onComplete={complete} />;
   }
 
+  async function enter(form: FormData) {
+    const next = await submit<StudentSession>("login", {
+      email: form.get("email"),
+      password: form.get("password"),
+      rememberMe: form.has("rememberMe"),
+    });
+
+    if (next.authenticated) {
+      complete();
+    } else {
+      update(next);
+    }
+  }
+
   return (
-    <section className="panel">
-      <PasswordChanged />
-      <Action
-        label="Entrar"
-        perform={async (form) => {
-          const next = await submit<StudentSession>("login", {
-            email: form.get("email"),
-            password: form.get("password"),
-            rememberMe: form.has("rememberMe"),
-          });
-          if (next.authenticated) {
-            complete();
-          } else {
-            update(next);
-          }
-        }}
-      >
+    <>
+      <Action label="Entrar" perform={enter} className="identity-form">
         <Credentials />
-        <div className="login-options">
-          <label>
-            <input name="rememberMe" type="checkbox" />
-            Lembrar de mim
-          </label>
-          {state.passwordRecoveryAvailable && (
-            <a href="/?conta=recuperar">Esqueci minha senha</a>
-          )}
-        </div>
+        <Options recovery={state.passwordRecoveryAvailable} />
       </Action>
       {state.registrationOpen && (
         <p className="identity-switch">
@@ -50,6 +46,35 @@ export function Login({ initial, url }: { initial: StudentSession; url: URL }) {
           </a>
         </p>
       )}
-    </section>
+      <PasswordChanged />
+    </>
   );
+}
+
+function Options({ recovery }: { recovery: boolean }) {
+  return (
+    <div className="identity-options">
+      <label className="identity-check">
+        <input name="rememberMe" type="checkbox" />
+        Lembrar de mim
+      </label>
+      {recovery && <a href="/?conta=recuperar">Esqueci minha senha</a>}
+    </div>
+  );
+}
+
+function PasswordChanged() {
+  const [message, notify] = useState("");
+
+  useEffect(() => {
+    const url = new URL(location.href);
+
+    if (url.searchParams.get("senha") === "alterada") {
+      url.searchParams.delete("senha");
+      history.replaceState(history.state, "", url);
+      notify("Senha alterada. Entre novamente com a nova senha.");
+    }
+  }, []);
+
+  return <Toast message={message} dismiss={() => notify("")} />;
 }

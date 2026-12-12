@@ -1,6 +1,7 @@
 import { relative } from "node:path";
 
 import { currentSources, projectFiles } from "../origin/repository";
+import { backendRoots, crates, present } from "./crates";
 import { layout, scriptDirectories, suiteDirectories } from "./layout";
 import { inventory } from "./manual";
 import { separation } from "./spacing";
@@ -30,12 +31,18 @@ export async function verify(part?: string) {
   const files = projectFiles();
 
   if (part !== "space") {
-    for (const service of ["backend", "frontend"]) {
-      layout(`services/${service}/src`, errors);
-      layout(`services/${service}/tests`, errors, () => false);
+    for (const crate of crates()) {
+      layout(`${crate}/src`, errors);
+
+      if (present(`${crate}/tests`)) {
+        layout(`${crate}/tests`, errors, () => false);
+      }
     }
 
+    layout("services/frontend/src", errors);
+    layout("services/frontend/tests", errors, () => false);
     layout("services/frontend/scripts", errors);
+    errors.push(...backendRoots());
     errors.push(...suiteDirectories(files));
     layout("tests/suites", errors, testIndex);
 

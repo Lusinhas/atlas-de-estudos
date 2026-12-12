@@ -1,0 +1,619 @@
+.canvas-empty {
+  margin: 0;
+  padding: var(--space-6) var(--space-4);
+  color: var(--text-soft);
+  font: 400 var(--size-small) / var(--leading-ui) var(--font-ui);
+  text-align: center;
+}
+
+.canvas-steps {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.canvas-steps-thumb {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  border-radius: calc(var(--radius-m) - 2px);
+  background: var(--choice);
+  box-shadow: var(--depth-key);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.canvas-steps[data-ready="true"] > .canvas-steps-thumb {
+  opacity: 1;
+}
+
+.canvas-steps[data-animated="true"] > .canvas-steps-thumb {
+  transition:
+    translate var(--duration-slow) var(--ease-snap),
+    width var(--duration-slow) var(--ease-snap),
+    height var(--duration-slow) var(--ease-snap),
+    opacity var(--duration-quick) var(--ease-out);
+}
+
+.canvas-step-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-width: 0;
+  min-height: 30px;
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: calc(var(--radius-m) - 2px);
+  background: none;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-ui);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.canvas-step-btn:hover {
+  color: var(--text);
+}
+
+.canvas-step-btn[aria-pressed="true"] {
+  --tint-time: var(--duration-instant);
+  color: var(--choice-ink);
+}
+
+.canvas-steps:not([data-ready="true"]) > .canvas-step-btn[aria-pressed="true"] {
+  background: var(--choice);
+  box-shadow: var(--depth-key);
+}
+
+.canvas-step-btn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 0;
+}
+
+.canvas-stage {
+  position: relative;
+  width: 100%;
+  max-width: min(100%, var(--canvas-max-w, 46rem));
+  margin-inline: auto;
+}
+
+.canvas-svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.canvas-grid circle {
+  fill: var(--line-strong);
+  opacity: 0.55;
+}
+
+.canvas-panel-box {
+  stroke-width: 1;
+}
+
+.canvas-panel-title {
+  font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
+}
+
+.canvas-layered {
+  animation: canvas-layer-in var(--duration-slow) var(--ease-snap)
+    calc(var(--canvas-order, 0) * var(--stagger)) backwards;
+}
+
+.canvas-shape {
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    filter var(--duration-base) var(--ease-snap);
+}
+
+.canvas-stroke {
+  stroke-linejoin: round;
+  transition:
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-layered .canvas-stroke[data-draw="solid"] {
+  animation: canvas-stroke-draw var(--duration-slow) var(--ease-snap)
+    calc(var(--canvas-order, 0) * var(--stagger)) backwards;
+}
+
+.canvas-layered .canvas-stroke[data-draw="dashed"] {
+  animation: canvas-stroke-dash-in var(--duration-slow) var(--ease-snap)
+    calc(var(--canvas-order, 0) * var(--stagger)) backwards;
+}
+
+.canvas-wave {
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition:
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-arc-fill,
+.canvas-angle-fill {
+  stroke: none;
+}
+
+.canvas-angle-stroke {
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition:
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-point {
+  stroke-width: 1.75;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
+}
+
+.canvas-eye-lid {
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-eye-iris {
+  stroke-width: 1.15;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
+}
+
+.canvas-ruler-group {
+  filter: drop-shadow(0 2px 4px color-mix(in srgb, var(--text) 10%, transparent));
+  transition:
+    filter var(--duration-base) var(--ease-snap),
+    transform var(--duration-base) var(--ease-snap);
+}
+
+.canvas-ruler-body {
+  fill: var(--raised);
+  stroke: var(--line-strong);
+  stroke-width: 1.15;
+  stroke-linejoin: round;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-ruler-band {
+  stroke: none;
+}
+
+.canvas-ruler-edge {
+  stroke: var(--control-line);
+  stroke-width: 1.35;
+  stroke-linecap: round;
+  transition: stroke var(--tint-time) var(--ease-snap);
+}
+
+.canvas-ruler-tick-major {
+  stroke: var(--text);
+  stroke-width: 1.35;
+}
+
+.canvas-ruler-tick-half {
+  stroke: var(--text-soft);
+  stroke-width: 1.05;
+}
+
+.canvas-ruler-tick-minor {
+  stroke: var(--text-soft);
+  stroke-width: 0.85;
+  stroke-opacity: 0.65;
+}
+
+.canvas-ruler-num {
+  fill: var(--text);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.canvas-ruler-unit {
+  fill: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
+}
+
+.canvas-ruler-label {
+  fill: var(--text-faint);
+  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-ui);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 2.8px;
+  stroke-linejoin: round;
+}
+
+.canvas-shape-label {
+  fill: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1.2 var(--font-ui);
+}
+
+.canvas-label-solid {
+  fill: var(--surface);
+}
+
+.canvas-halo-label {
+  font: var(--weight-strong) var(--size-small) / 1.2 var(--font-ui);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 2.8px;
+  stroke-linejoin: round;
+}
+
+.canvas-pill {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform var(--duration-base) var(--ease-snap);
+  animation: canvas-pill-in var(--duration-base) var(--ease-snap) backwards;
+}
+
+.canvas-layered .canvas-pill {
+  animation-delay: calc((var(--canvas-order, 0) + 1) * var(--stagger));
+}
+
+.canvas-tag-bg {
+  fill: color-mix(in srgb, var(--surface) 92%, transparent);
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-tag-text {
+  font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition: fill var(--tint-time) var(--ease-snap);
+}
+
+.canvas-text {
+  font-family: var(--font-ui);
+  font-size: var(--size-small);
+  font-weight: var(--weight-medium);
+  font-variant-numeric: tabular-nums;
+}
+
+.canvas-text[data-size="sm"] {
+  font-size: var(--size-micro);
+}
+
+.canvas-text[data-size="lg"] {
+  font-size: var(--size-label);
+}
+
+.canvas-text[data-weight="bold"] {
+  font-weight: var(--weight-strong);
+}
+
+.canvas-text-badge {
+  fill: color-mix(in srgb, var(--surface) 92%, transparent);
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  transition:
+    fill var(--tint-time) var(--ease-snap),
+    stroke var(--tint-time) var(--ease-snap),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.canvas-hit {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: transparent;
+  cursor: pointer;
+}
+
+.canvas-hit:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.canvas-interactive[data-hovered="true"],
+.canvas-interactive[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-shape {
+  stroke-width: 1.9;
+  filter: drop-shadow(0 1px 3px color-mix(in srgb, var(--text) 10%, transparent));
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-text-badge {
+  stroke: var(--control-line);
+  stroke-width: 1.5;
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-pill {
+  transform: translateY(-1px);
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-tag-bg {
+  stroke: var(--control-line);
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-ruler-group {
+  filter: drop-shadow(0 3px 6px color-mix(in srgb, var(--text) 14%, transparent));
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-ruler-body {
+  stroke: var(--control-line);
+  stroke-width: 1.5;
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-ruler-edge {
+  stroke: var(--text);
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-stroke,
+.canvas-interactive[data-hovered="true"] .canvas-wave,
+.canvas-interactive[data-hovered="true"] .canvas-angle-stroke {
+  stroke-width: 2.25;
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-point {
+  stroke: var(--control-line);
+  stroke-width: 2.3;
+  transform: scale(1.15);
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-eye-lid {
+  fill: var(--overlay);
+  stroke-width: 1.85;
+}
+
+.canvas-interactive[data-hovered="true"] .canvas-eye-iris {
+  stroke-width: 1.4;
+  transform: scale(1.12);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-shape,
+.canvas-interactive[data-selected="true"] .canvas-text-badge,
+.canvas-interactive[data-selected="true"] .canvas-ruler-body {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 2.1;
+}
+
+.canvas-interactive[data-selected="true"] .canvas-shape {
+  filter: drop-shadow(
+    0 2px 5px color-mix(in srgb, var(--choice-line) 20%, transparent)
+  );
+}
+
+.canvas-interactive[data-selected="true"] .canvas-pill {
+  transform: translateY(-1px) scale(1.03);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-tag-bg {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-ruler-group {
+  filter: drop-shadow(
+    0 3px 8px color-mix(in srgb, var(--choice-line) 24%, transparent)
+  );
+}
+
+.canvas-interactive[data-selected="true"] .canvas-ruler-edge {
+  stroke: var(--choice-line);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-label-solid {
+  fill: var(--choice-ink);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-stroke,
+.canvas-interactive[data-selected="true"] .canvas-wave,
+.canvas-interactive[data-selected="true"] .canvas-angle-stroke {
+  stroke-width: 2.65;
+}
+
+.canvas-interactive[data-selected="true"] .canvas-point {
+  stroke: var(--choice-line);
+  stroke-width: 2.6;
+  transform: scale(1.22);
+}
+
+.canvas-interactive[data-selected="true"] .canvas-eye-lid {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 2.1;
+}
+
+.canvas-interactive[data-selected="true"] .canvas-eye-iris {
+  stroke-width: 1.5;
+  transform: scale(1.12);
+}
+
+@keyframes canvas-layer-in {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: var(--canvas-el-opacity, 1);
+    transform: translateY(0);
+  }
+}
+
+@keyframes canvas-stroke-draw {
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes canvas-stroke-dash-in {
+  from {
+    stroke-dashoffset: 20;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes canvas-pill-in {
+  from {
+    opacity: 0;
+    transform: translateY(-2px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+:root[data-motion="paused"] .canvas-layered,
+:root[data-motion="paused"] .canvas-layered .canvas-stroke[data-draw],
+:root[data-motion="paused"] .canvas-pill {
+  animation: none;
+}
+
+:root[data-motion="paused"] .canvas-steps-thumb,
+:root[data-motion="paused"] .canvas-steps[data-animated="true"] > .canvas-steps-thumb,
+:root[data-motion="paused"] .canvas-step-btn,
+:root[data-motion="paused"] .canvas-shape,
+:root[data-motion="paused"] .canvas-stroke,
+:root[data-motion="paused"] .canvas-wave,
+:root[data-motion="paused"] .canvas-angle-stroke,
+:root[data-motion="paused"] .canvas-point,
+:root[data-motion="paused"] .canvas-eye-lid,
+:root[data-motion="paused"] .canvas-eye-iris,
+:root[data-motion="paused"] .canvas-ruler-group,
+:root[data-motion="paused"] .canvas-ruler-body,
+:root[data-motion="paused"] .canvas-ruler-edge,
+:root[data-motion="paused"] .canvas-pill,
+:root[data-motion="paused"] .canvas-tag-bg,
+:root[data-motion="paused"] .canvas-tag-text,
+:root[data-motion="paused"] .canvas-text-badge {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas-layered,
+  .canvas-layered .canvas-stroke[data-draw],
+  .canvas-pill {
+    animation: none;
+  }
+
+  .canvas-steps-thumb,
+  .canvas-steps[data-animated="true"] > .canvas-steps-thumb,
+  .canvas-step-btn,
+  .canvas-shape,
+  .canvas-stroke,
+  .canvas-wave,
+  .canvas-angle-stroke,
+  .canvas-point,
+  .canvas-eye-lid,
+  .canvas-eye-iris,
+  .canvas-ruler-group,
+  .canvas-ruler-body,
+  .canvas-ruler-edge,
+  .canvas-pill,
+  .canvas-tag-bg,
+  .canvas-tag-text,
+  .canvas-text-badge {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .canvas-steps {
+    border-color: CanvasText;
+  }
+
+  .canvas-steps-thumb {
+    display: none;
+  }
+
+  .canvas-step-btn[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+
+  .canvas-shape,
+  .canvas-ruler-group {
+    filter: none;
+  }
+
+  .canvas-panel-box,
+  .canvas-ruler-body,
+  .canvas-tag-bg,
+  .canvas-text-badge,
+  .canvas-eye-lid {
+    stroke: CanvasText;
+  }
+
+  .canvas-interactive[data-selected="true"] .canvas-shape,
+  .canvas-interactive[data-selected="true"] .canvas-stroke,
+  .canvas-interactive[data-selected="true"] .canvas-wave,
+  .canvas-interactive[data-selected="true"] .canvas-ruler-body,
+  .canvas-interactive[data-selected="true"] .canvas-tag-bg,
+  .canvas-interactive[data-selected="true"] .canvas-eye-lid,
+  .canvas-interactive[data-selected="true"] .canvas-point {
+    stroke: Highlight;
+  }
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .canvas-step-btn {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 720px) {
+  .canvas-steps {
+    width: 100%;
+  }
+}

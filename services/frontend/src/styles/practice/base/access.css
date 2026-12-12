@@ -1,0 +1,23 @@
+@media (forced-colors: active) {
+  .pr-review:has(> input:checked),
+  .sim-card li > button[aria-current] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+
+  .pr-review:has(> input:focus-visible) {
+    outline: 3px solid CanvasText;
+    outline-offset: -3px;
+  }
+
+  .pr-row:hover,
+  .pr-jump:hover {
+    outline: 1px solid Highlight;
+    outline-offset: -1px;
+  }
+
+  .sim-card:popover-open {
+    border: 1px solid CanvasText;
+    clip-path: none;
+  }
+}

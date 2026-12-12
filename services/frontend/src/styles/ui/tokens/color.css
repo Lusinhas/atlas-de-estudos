@@ -1,0 +1,94 @@
+:root {
+  color-scheme: light dark;
+  --canvas: light-dark(#f6f4ee, #171a1e);
+  --sunken: light-dark(#f4f1e9, #1b1f25);
+  --surface: light-dark(#fff, #1e1f22);
+  --raised: light-dark(#fff, #26272b);
+  --overlay: light-dark(#f0eee6, #2c3037);
+  --line: light-dark(#e1ded4, #33383f);
+  --line-strong: light-dark(#d1cdc0, #424953);
+  --control-line: light-dark(#8a8a85, #6b6e75);
+  --shade: light-dark(rgb(24 25 27 / 0.14), rgb(0 0 0 / 0.55));
+  --text: light-dark(#172943, #f2f0e8);
+  --text-read: light-dark(#283645, #dedede);
+  --text-soft: light-dark(#475568, #bcc5ce);
+  --text-faint: light-dark(#5c6672, #a2aab2);
+  --text-disabled: light-dark(#a3a3a0, #5c5e64);
+  --blue-100: light-dark(#0b1d57, #dfe7ff);
+  --blue-200: light-dark(#12307f, #bccdff);
+  --blue-300: light-dark(#1a3fa6, #8db0ff);
+  --blue-400: light-dark(#2a55d6, #6b90f5);
+  --blue-500: light-dark(#1f4caa, #2b59c7);
+  --blue-600: light-dark(#1b46c4, #2852c9);
+  --blue-700: light-dark(#173ba6, #2146ad);
+  --blue-800: light-dark(#c3d2fa, #1d2a55);
+  --blue-900: light-dark(#e9effd, #172038);
+  --accent: var(--blue-500);
+  --accent-hover: light-dark(#193f93, #315fcf);
+  --accent-press: light-dark(#133277, #2448a8);
+  --accent-ink: #fff;
+  --accent-surface: light-dark(#e9effd, #1a2442);
+  --accent-line: light-dark(#b7c8f6, #2f4a99);
+  --link: light-dark(#1d4ccf, #8db0ff);
+  --link-hover: light-dark(#153a9e, #b4ccff);
+  --focus: light-dark(#1f4fd8, #7aa2ff);
+  --select: light-dark(#172943, #f2f0e8);
+  --select-ink: light-dark(#fff, #18191b);
+  --select-ink-soft: light-dark(#c9c9c6, #4c4e54);
+  --nav-current: light-dark(#e9e8e1, #32383e);
+  --choice: light-dark(#e5e5e1, #32333a);
+  --choice-ink: var(--text);
+  --choice-line: light-dark(#7e7e79, #777a82);
+  --check-mark: light-dark(
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 10'%3E%3Cpath fill='none' stroke='%2318191b' stroke-width='2' d='m1 5 3.4 3.4L11 1.5'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 10'%3E%3Cpath fill='none' stroke='%23ececee' stroke-width='2' d='m1 5 3.4 3.4L11 1.5'/%3E%3C/svg%3E")
+  );
+  --highlight: light-dark(#fff0a0, #6b5a12);
+  --highlight-ink: light-dark(#18191b, #fff6d0);
+  --success: light-dark(#12733d, #4fd08a);
+  --success-surface: light-dark(#e7f5ec, #13281c);
+  --success-line: light-dark(#9fd4b3, #275e3d);
+  --success-fill: light-dark(#12733d, #1b7d45);
+  --success-fill-hover: light-dark(#0f6234, #187142);
+  --success-ink: #fff;
+  --warning: light-dark(#8a5300, #f2bb4a);
+  --warning-surface: light-dark(#fdf3df, #2b2412);
+  --warning-line: light-dark(#e6c27a, #6e5519);
+  --danger: light-dark(#b42318, #ff8a80);
+  --danger-surface: light-dark(#fdecea, #2e1718);
+  --danger-line: light-dark(#f0b4ae, #74302f);
+  --danger-hover: light-dark(#fbdcd8, #3a1b1c);
+  --info: var(--link);
+  --info-surface: light-dark(#e9effd, #172038);
+  --info-line: light-dark(#b7c8f6, #2d4585);
+  --paper: #f7f7f5;
+  --paper-raised: #fff;
+  --paper-sunken: #efefec;
+  --paper-line: #d0d0cb;
+  --paper-line-soft: #e2e2dd;
+  --paper-shade: #c7c7c1;
+  --paper-ink: #1d1e21;
+  --paper-ink-soft: #505157;
+  --well-shadow: light-dark(rgb(24 25 27 / 0.04), rgb(0 0 0 / 0.25));
+  --backdrop: light-dark(rgb(24 25 27 / 0.32), rgb(0 0 0 / 0.5));
+  --scrim-blur: blur(8px);
+  --backdrop-dots: transparent;
+  --shimmer: light-dark(rgb(24 25 27 / 0.06), rgb(255 255 255 / 0.06));
+  --glow-title: 0 0 0 transparent;
+  --glow-led: 0 0 0 transparent;
+  --echo-title: 0 0 0 transparent;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  :root {
+    --scrim-blur: none;
+  }
+}

@@ -1,5 +1,16 @@
-import type { Lesson } from "~/features/reading/publication";
+import type { Lesson } from "~/features/lesson/publication";
+import type { EmblemIcon } from "~/ui/emblem";
 import type { Course } from "./outline";
+
+interface Facet {
+  count?: number;
+}
+
+export interface AreaFacet extends Facet {
+  area: string;
+  name?: string;
+  icon?: EmblemIcon | null;
+}
 
 export interface Collection {
   items: Lesson[];
@@ -8,24 +19,27 @@ export interface Collection {
   pageSize: number;
   facets: {
     courses: Course[];
-    kinds: { kind: string }[];
-    areas: { area: string }[];
+    kinds: (Facet & { kind: string })[];
+    areas: AreaFacet[];
   };
 }
 
-export const areas: Record<string, string> = {
-  humanas: "Ciências Humanas",
-  linguagens: "Linguagens",
-  matematica: "Matemática",
-  natureza: "Ciências da Natureza",
-};
-
-export const kinds: Record<string, string> = {
-  advanced: "Aprofundamento",
-  base: "Aula base",
+export const formats = dictionary({
+  base: "Aulas",
+  unit: "Aberturas de unidade",
+  sub: "Aprofundamentos da unidade",
+  advanced: "Aprofundamentos",
+  extension: "Materiais complementares",
   exam: "Problemas de prova",
-  extension: "Extensão",
-  sub: "Aprofundamento da unidade",
-  unit: "Guia de unidade",
-  strategy: "Estratégia de prova",
-};
+  strategy: "Estratégias de prova",
+});
+
+export function dictionary(entries: Record<string, string>): Record<string, string> {
+  return Object.assign(Object.create(null), entries);
+}
+
+export function lessonLabel(lessons: Lesson[], strategy?: boolean) {
+  const [single, plural] = strategy ? ["estratégia", "estratégias"] : ["aula", "aulas"];
+
+  return lessons.length === 1 ? single : plural;
+}

@@ -1,0 +1,68 @@
+.nb-download {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 3.75rem;
+  padding: var(--space-3) var(--pad-box);
+  color: var(--text);
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    translate var(--duration-base) var(--ease-snap);
+}
+
+@starting-style {
+  .nb-download {
+    opacity: 0;
+    translate: 0 6px;
+  }
+}
+
+.nb-download > .nb-mark {
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.nb-download-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.nb-download h3 {
+  color: inherit;
+  font: var(--weight-strong) var(--size-ui) / var(--leading-tight) var(--font-ui);
+  overflow-wrap: anywhere;
+}
+
+.nb-download-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.nb-download-actions > .nb-remove {
+  margin-left: var(--space-1);
+  padding-left: var(--space-3);
+  border-left-color: var(--line);
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+}
+
+@container (max-width: 40rem) {
+  .nb-download {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .nb-download-actions {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+  }
+
+  .nb-download-actions > .nb-remove {
+    border-left-color: transparent;
+  }
+}

@@ -1,41 +1,65 @@
 import { useState } from "react";
-import type { Attempt } from "~/features/notebook/local";
-import { saveReason } from "~/features/notebook/local";
 import { reasonKey, reasons, useTask } from "~/features/notebook/shared";
-import { Toast } from "~/ui/elements";
+import type { Attempt } from "~/features/sync/local";
+import { saveReason } from "~/features/sync/local";
+import { Icon, Toast } from "~/ui/elements";
 
-export function Counts({ items }: { items: Attempt[] }) {
+type Filter = { items: Attempt[]; cause: string; choose: (cause: string) => void };
+
+export function Causes({ items, cause, choose }: Filter) {
   const totals: Record<string, number> = {};
+
   for (const item of items) {
     const reason = reasonKey(item.reason ?? "");
     totals[reason] = (totals[reason] ?? 0) + 1;
   }
 
+  const options = Object.entries(reasons).filter(([key]) => totals[key]);
+
   return (
-    <>
-      <div className="nb-section">
-        <h2>Causas dos erros</h2>
-      </div>
-      <dl className="nb-reason-counts">
-        {Object.entries(reasons).map(([key, label]) => (
-          <div key={key} data-active={totals[key] ? true : undefined}>
-            <dt>{label}</dt>
-            <dd>{totals[key] ?? 0}</dd>
-          </div>
-        ))}
-      </dl>
-    </>
+    <fieldset className="chips nb-causes">
+      <legend className="visually-hidden">Causas dos erros</legend>
+      <Cause label="Todas" count={items.length} on={!cause} pick={() => choose("")} />
+      {options.map(([key, label]) => (
+        <Cause
+          key={key}
+          label={label}
+          count={totals[key]}
+          on={cause === key}
+          pick={() => choose(cause === key ? "" : key)}
+        />
+      ))}
+    </fieldset>
   );
 }
 
-export function Classify({ attempt }: { attempt: Attempt }) {
+type CauseProps = {
+  label: string;
+  count: number;
+  on: boolean;
+  pick: () => void;
+};
+
+function Cause({ label, count, on, pick }: CauseProps) {
+  return (
+    <button type="button" className="chip" aria-pressed={on} onClick={pick}>
+      {label}
+      <span className="count">{count}</span>
+    </button>
+  );
+}
+
+type Props = { attempt: Attempt; page: ReturnType<typeof useTask> };
+
+export function Classify({ attempt, page }: Props) {
   const [value, setValue] = useState(reasonKey(attempt.reason ?? ""));
   const task = useTask();
+  const busy = task.busy || page.busy;
 
   return (
-    <div>
-      <label>
-        Por que você errou?
+    <div className="nb-classify-body">
+      <label className="nb-field">
+        <span className="label">Por que você errou?</span>
         <select value={value} onChange={(e) => setValue(e.target.value)}>
           <option value="">Escolha um motivo</option>
           {Object.entries(reasons).map(([key, label]) => (
@@ -45,31 +69,27 @@ export function Classify({ attempt }: { attempt: Attempt }) {
           ))}
         </select>
       </label>
-      <div className="actions">
-        <button
-          type="button"
-          className="button"
-          disabled={!value || task.busy}
-          onClick={() =>
-            task.run(() => saveReason(attempt.questionId, value), "Motivo salvo.")
-          }
-        >
-          Salvar motivo
-        </button>
-        <button
-          type="button"
-          className="button"
-          disabled={task.busy}
-          onClick={() =>
-            task.run(
-              () => saveReason(attempt.questionId, ""),
-              "Classificação removida.",
-            )
-          }
-        >
-          Remover classificação
-        </button>
-      </div>
+      <button
+        type="button"
+        className="button small primary"
+        disabled={!value || busy}
+        onClick={() =>
+          task.run(() => saveReason(attempt.questionId, value), "Motivo salvo.")
+        }
+      >
+        <Icon name="save" size={16} />
+        Salvar motivo
+      </button>
+      <button
+        type="button"
+        className="button small quiet"
+        disabled={busy}
+        onClick={() =>
+          page.run(() => saveReason(attempt.questionId, ""), "Classificação removida.")
+        }
+      >
+        Remover classificação
+      </button>
       <Toast {...task.notice} />
     </div>
   );

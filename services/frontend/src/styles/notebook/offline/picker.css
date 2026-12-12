@@ -1,0 +1,59 @@
+.nb-picker-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    "steps steps"
+    "field receipt"
+    "actions receipt";
+  align-items: start;
+  gap: var(--gap-box) var(--space-6);
+  padding: var(--pad-box);
+}
+
+.nb-receipt {
+  align-self: start;
+}
+
+.nb-picker-form > .nb-stepper {
+  grid-area: steps;
+}
+
+.nb-picker-form > .nb-field {
+  grid-area: field;
+}
+
+.nb-picker-form > .nb-receipt,
+.nb-picker-form > .notice {
+  grid-area: receipt;
+}
+
+.nb-picker-form > .actions {
+  grid-area: actions;
+}
+
+.nb-picker-state {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  padding: var(--pad-box);
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.nb-receipt dd > .skeleton {
+  display: block;
+  width: 4rem;
+  height: 0.9em;
+  margin-top: 0.2em;
+}
+
+@container (max-width: 40rem) {
+  .nb-picker-form {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "steps" "field" "receipt" "actions";
+  }
+
+  .nb-picker-form > .actions > .button {
+    width: 100%;
+  }
+}

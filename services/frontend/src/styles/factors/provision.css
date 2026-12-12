@@ -1,0 +1,86 @@
+.totp-provision {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-4) var(--space-5);
+}
+
+.totp-key {
+  padding: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--paper);
+}
+
+.totp-key img {
+  display: block;
+  width: 9rem;
+  height: 9rem;
+}
+
+.totp-instructions {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.totp-instructions > p {
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.totp-instructions > a,
+.totp-manual > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-compact);
+  font-weight: var(--weight-medium);
+}
+
+.totp-manual {
+  justify-self: stretch;
+}
+
+.totp-manual > summary {
+  color: var(--link);
+  list-style: none;
+  cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.totp-manual > summary::-webkit-details-marker {
+  display: none;
+}
+
+.totp-manual > summary:hover {
+  color: var(--link-hover);
+}
+
+.totp-manual code {
+  display: block;
+  margin-top: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text);
+  letter-spacing: 0.08em;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.totp-confirm {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 720px) {
+  .totp-provision {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .totp-key {
+    justify-self: center;
+  }
+}

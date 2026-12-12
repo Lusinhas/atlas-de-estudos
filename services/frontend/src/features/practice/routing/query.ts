@@ -1,6 +1,7 @@
 const names: Record<string, string> = {
   busca: "search",
   instituicoes: "institutions",
+  bancas: "boards",
   anos: "years",
   fases: "phases",
   dificuldades: "difficulties",
@@ -47,7 +48,9 @@ export function matches(pathname: string) {
     /^\/questoes(?:\/[^/]+)?$/.test(pathname) ||
     /^\/provas(?:\/[^/]+\/\d{4})?$/.test(pathname) ||
     pathname === "/simulados" ||
-    /^\/redacoes(?:\/[^/]+|\/(?:modelos|repertorios)\/[^/]+)?$/.test(pathname) ||
+    /^\/redacoes(?:\/(?!atividades$)[^/]+|\/(?:modelos|repertorios)\/[^/]+)?$/.test(
+      pathname,
+    ) ||
     pathname === "/redacoes/atividades/convocacao-comunitaria"
   );
 }

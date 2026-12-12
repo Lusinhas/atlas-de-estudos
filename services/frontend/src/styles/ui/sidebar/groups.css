@@ -1,0 +1,80 @@
+.side-group[data-open] .side-sub-wrap,
+.side-group[data-current]:not([data-closed]) .side-sub-wrap {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows calc(var(--duration-slow) * 2) var(--ease-snap),
+    visibility 0s;
+}
+
+.side-group[data-open] .side-sub-inner,
+.side-group[data-current]:not([data-closed]) .side-sub-inner {
+  opacity: 1;
+  transition: opacity var(--duration-slow) var(--ease-out);
+}
+
+.side .side-group[data-open] .side-more > .icon,
+.side .side-group[data-current]:not([data-closed]) .side-more > .icon {
+  rotate: 180deg;
+}
+
+.settings-group > .menu-label {
+  padding: var(--space-3) var(--space-2) var(--space-1)
+    calc(var(--space-3) + (var(--side-slot) - 18px) / 2);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--size-small) / 1.3 var(--font-ui);
+  transition:
+    block-size var(--duration-base) var(--ease-snap),
+    padding-block var(--duration-base) var(--ease-snap),
+    opacity var(--duration-quick) var(--ease-out);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .side-sub .side-label {
+    translate: calc(-1 * var(--space-2)) 0;
+    transition-duration: var(--duration-quick);
+  }
+
+  .side-sub li + li .side-label {
+    --item-delay: calc(2 * var(--stagger));
+  }
+
+  .side-group:is([data-open], [data-current]:not([data-closed])) .side-sub .side-label {
+    translate: none;
+    transition-duration: var(--duration-slow);
+    transition-delay: var(--item-delay, var(--stagger));
+  }
+}
+
+@media (max-width: 1023px) and (prefers-reduced-motion: no-preference) {
+  .side:popover-open .sections-rail > li {
+    transition: translate var(--duration-release) var(--ease-sheet)
+      calc(var(--step, 5) * var(--stagger));
+  }
+
+  .sections-rail > :first-child {
+    --step: 0;
+  }
+
+  .sections-rail > :nth-child(2) {
+    --step: 1;
+  }
+
+  .sections-rail > :nth-child(3) {
+    --step: 2;
+  }
+
+  .sections-rail > :nth-child(4) {
+    --step: 3;
+  }
+
+  .sections-rail > :nth-child(5) {
+    --step: 4;
+  }
+
+  @starting-style {
+    .side:popover-open .sections-rail > li {
+      translate: calc(-1 * var(--space-5)) 0;
+    }
+  }
+}

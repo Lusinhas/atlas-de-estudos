@@ -1,25 +1,31 @@
-import { Draft, WritingTitle } from "~/features/writing/reader/draft";
-import { Banner, Frame } from "~/ui/practice";
+import { Desk } from "~/features/writing/draft";
+import { Sheet } from "~/features/writing/reader";
+import { Citation, Frame, Head } from "~/ui/practice";
 import content from "./content.json";
 
 export const activityPath = "/redacoes/atividades/convocacao-comunitaria";
 export const activityTitle = content.title;
-export function Activity() {
+
+export function Activity({ copy }: { copy: string | null }) {
   return (
-    <Frame label="Oficina de redação" back="/redacoes">
-      <Banner
-        compact
+    <Frame
+      kind="writing"
+      trail={[
+        { label: "Oficina de redação", href: "/redacoes" },
+        { label: content.title },
+      ]}
+    >
+      <Head title={content.title} description={content.description} />
+      <Desk
+        id="convocacao-comunitaria"
         title={content.title}
-        description={content.description}
-        art="proposal.png"
-      />
-      <section aria-label="Proposta de escrita">
-        <WritingTitle />
+        path={activityPath}
+        copy={copy}
+      >
         {content.sections.map((section) => (
           <Material key={section.heading} section={section} />
         ))}
-      </section>
-      <Draft id="convocacao-comunitaria" title={content.title} />
+      </Desk>
     </Frame>
   );
 }
@@ -29,33 +35,37 @@ function Material({ section }: { section: (typeof content.sections)[number] }) {
 
   if (section.source) {
     return (
-      <article className="pr-card pr-source">
-        <h3>{section.heading}</h3>
+      <Sheet kind="source" title={section.heading}>
         <div className="pr-reading">
           <figure>
-            <div className="pr-support">{paragraphs}</div>
+            <div className="rich">{paragraphs}</div>
             <figcaption>
-              <a href={section.source.url} target="_blank" rel="noreferrer">
-                {section.source.text}
-              </a>
+              <Citation text={section.source.text} href={section.source.url} />
             </figcaption>
           </figure>
         </div>
-      </article>
+      </Sheet>
     );
   }
 
   return (
-    <article className="pr-card pr-activity">
-      <h3>{section.heading}</h3>
-      {paragraphs}
-      <ol type="a">
+    <Sheet kind="instruction" title={section.heading}>
+      <div className="wr-assignment">
+        <section>
+          <h4>Situação</h4>
+          <div className="rich">{paragraphs}</div>
+        </section>
+        <section className="wr-task">
+          <h4>Sua tarefa</h4>
+          <p>{section.task}</p>
+        </section>
+        <h4>O que incluir no texto</h4>
+      </div>
+      <ol className="wr-prompts" type="a">
         {section.prompts.map((text) => (
-          <li key={text}>
-            <p>{text}</p>
-          </li>
+          <li key={text}>{text}</li>
         ))}
       </ol>
-    </article>
+    </Sheet>
   );
 }

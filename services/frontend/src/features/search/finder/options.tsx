@@ -1,6 +1,7 @@
-import type { Result } from "~/features/search/query/model";
+import type { Result } from "~/features/search/data/model";
 import { Prose } from "~/ui/content/prose";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
+import { useAnimatedSize } from "~/ui/motion";
 
 interface Options {
   open: boolean;
@@ -8,12 +9,20 @@ interface Options {
   active: number;
   setActive: (i: number) => void;
   label: string;
+  busy: boolean;
   term: string;
 }
 
-export function Options({ open, items, active, setActive, label, term }: Options) {
+export function Options(props: Options) {
+  const { open, items, active, setActive, label, busy, term } = props;
+  const shown = items.map(({ href }) => href).join(" ");
+  const everything = term.trim().length >= 2;
+  const menu = useAnimatedSize<HTMLDivElement>(
+    open ? `${shown}|${label}|${everything}` : undefined,
+  );
+
   return (
-    <div className="search-menu" inert={!open}>
+    <div className="search-menu" inert={!open} aria-busy={busy || undefined} ref={menu}>
       <p role="status">{label}</p>
       <div role="listbox" id="search-list" aria-label="Sugestões de busca">
         {items.map((item, i) => (
@@ -22,12 +31,15 @@ export function Options({ open, items, active, setActive, label, term }: Options
             tabIndex={-1}
             key={item.href}
             href={item.href}
-            aria-selected={i === active}
+            aria-selected={!busy && i === active}
+            aria-disabled={busy || undefined}
             id={`search-result-${i}`}
-            onMouseEnter={() => setActive(i)}
+            data-invert=""
+            onMouseEnter={() => setActive(busy ? -1 : i)}
+            onClick={(event) => busy && event.preventDefault()}
           >
-            <span className={`cue ${item.icon}`}>
-              <AtlasIcon name={item.icon} size={19} />
+            <span className="cue">
+              <Icon name={item.icon} size={16} />
             </span>
             <span className="match">
               <strong>
@@ -37,30 +49,24 @@ export function Options({ open, items, active, setActive, label, term }: Options
                   item.title
                 )}
               </strong>
-              <Metadata text={item.meta} />
+              <small className="meta">
+                {item.kind && <span>{item.kind}</span>}
+                {item.context.map((fact) => (
+                  <span key={fact}>{fact}</span>
+                ))}
+              </small>
             </span>
-            <AtlasIcon name="arrow" size={15} />
+            <Icon name="arrow" size={16} />
           </a>
         ))}
       </div>
-      {term.trim().length >= 2 && (
+      {everything && (
         <a className="all-results" href={`/busca?busca=${encodeURIComponent(term)}`}>
-          <AtlasIcon name="search" size={16} />
+          <Icon name="search" size={16} />
           Ver todos os resultados
-          <AtlasIcon name="arrow" size={16} />
+          <Icon name="arrow" size={16} />
         </a>
       )}
     </div>
-  );
-}
-
-function Metadata({ text }: { text: string }) {
-  const [label, ...details] = text.split(" · ");
-
-  return (
-    <small>
-      <span>{label}</span>
-      {details.length > 0 && ` · ${details.join(" · ")}`}
-    </small>
   );
 }

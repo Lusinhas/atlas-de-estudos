@@ -1,0 +1,60 @@
+.nb-support > :is(.disclosure-content, .nb-supportbody, .nb-attribution) {
+  border-top: 1px solid var(--line);
+}
+
+.nb-supportbody {
+  padding: var(--space-4);
+}
+
+.nb-supportbody > * + * {
+  margin-top: var(--space-3);
+}
+
+.nb-supportbody .nb-support {
+  background: var(--sunken);
+}
+
+.nb-supportbody blockquote {
+  margin: 0;
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--line-strong);
+  color: var(--text-read);
+}
+
+.nb-attribution {
+  padding: var(--space-3) var(--space-4);
+  color: var(--text-faint);
+  font-size: var(--size-small);
+}
+
+.nb-attribution .rich p {
+  margin: 0;
+}
+
+.nb-direction {
+  color: var(--text-soft);
+}
+
+.nb-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  white-space: nowrap;
+}
+
+.nb-toggle > .swap {
+  justify-items: end;
+}
+
+.nb-support:not([open]) > summary .swap > .nb-collapse,
+.nb-support[open] > summary .swap > .nb-expand {
+  opacity: 0;
+  translate: 0 var(--space-1);
+  visibility: hidden;
+  transition:
+    opacity var(--duration-quick) var(--ease-in),
+    translate var(--duration-quick) var(--ease-in),
+    visibility 0s var(--duration-quick);
+}

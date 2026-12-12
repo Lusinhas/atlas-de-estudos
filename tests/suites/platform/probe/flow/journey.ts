@@ -33,11 +33,11 @@ export async function openLesson(page: Page, access: PublicAccess) {
 
 export async function notebook(page: Page, access: PublicAccess, path: string) {
   const marker = "Conferência automática de persistência.";
-  const summary = page.locator("summary").filter({ hasText: "Minhas anotações" });
+  const notes = page.getByRole("button", { name: /^Anotações/ });
   const input = page.getByRole("textbox", { name: "Anotação sobre a aula" });
 
   if (!(await input.isVisible())) {
-    await summary.click();
+    await notes.click();
   }
 
   await input.fill(marker);

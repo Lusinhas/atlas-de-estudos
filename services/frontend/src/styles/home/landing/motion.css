@@ -1,37 +1,58 @@
 @media (prefers-reduced-motion: no-preference) {
-  .welcome-copy {
-    animation: welcome 360ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+  .welcome-copy > *,
+  .welcome-stage {
+    animation: home-rise var(--duration-page) var(--ease-snap) both;
   }
-  .poster img {
-    animation: settle 450ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+
+  .welcome-copy > :nth-child(2) {
+    animation-duration: calc(var(--duration-page) - var(--stagger) * 2);
+    animation-delay: calc(var(--stagger) * 2);
   }
-  @keyframes welcome {
-    from {
-      opacity: 0;
-      transform: translateY(9px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+
+  .welcome-copy > :nth-child(3) {
+    animation-duration: calc(var(--duration-page) - var(--stagger) * 4);
+    animation-delay: calc(var(--stagger) * 4);
   }
-  @keyframes settle {
-    from {
-      opacity: 0;
-      transform: translateY(9px) rotate(-2deg);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0) rotate(0);
-    }
+
+  .welcome-stage {
+    animation-name: home-fade;
+  }
+
+  [data-glide][data-arrived] {
+    animation: home-arrive calc(var(--duration-release) * 3) var(--ease-out);
+  }
+
+  [data-glide][data-arrived] > .sheet-head > h2 {
+    animation: home-arrive-title calc(var(--duration-release) * 3) var(--ease-out);
   }
 }
 
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .poster {
-    transition: transform 180ms cubic-bezier(0.2, 0.75, 0.2, 1);
+@keyframes home-rise {
+  from {
+    opacity: 0;
+    translate: 0 var(--space-2);
   }
-  .poster-mount:hover .poster {
-    transform: rotate(0.7deg) translateY(-3px);
+}
+
+@keyframes home-fade {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 0 22%);
+  }
+
+  to {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes home-arrive {
+  24% {
+    border-color: var(--area-line);
+  }
+}
+
+@keyframes home-arrive-title {
+  24% {
+    color: var(--area-solid);
   }
 }

@@ -1,77 +1,52 @@
-import { Fragment } from "react";
-import { Answer, propositions } from "~/features/questions/answer";
-import { Context } from "~/features/questions/document";
+import { propositions } from "~/features/questions/answer";
+import { Notes } from "~/features/questions/notes";
+import { Paper, questionRoute, Steps } from "~/features/questions/sheet";
 import { Guidance } from "~/features/questions/solution";
-import { AtlasIcon } from "~/ui/elements";
-import { Badge, caption, Frame, Meta } from "~/ui/practice";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { caption, Frame, Head, useNarrow } from "~/ui/practice";
 import type { Question } from "./question";
 import { Resources } from "./resources";
 
+const levels: Record<string, string> = {
+  facil: "Fácil",
+  medio: "Média",
+  dificil: "Difícil",
+};
+
 export function QuestionPage({ q, url }: { q: Question; url: URL }) {
-  const numeric = propositions(q).length > 0;
-  const booklet = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
-  const context = booklet ? `?${new URLSearchParams({ caderno: booklet })}` : "";
-  const board = q.exam.institution.shortName;
-  const statement = numeric
-    ? q.statement?.filter((b) => b.type !== "subitems")
-    : q.statement;
+  const route = questionRoute(q, url);
+  const narrow = useNarrow();
+  const href = notebookAddress(url);
 
   return (
-    <Frame label="Banco de questões" back="/questoes">
-      <header className="pr-question-head">
-        <h1>
-          <span>Questão</span> <strong>{q.code ?? q.number}</strong>
-        </h1>
-        <div>
-          <p>
-            {board} <span>·</span> {q.exam.year}
-          </p>
-          <small>{q.exam.phase}</small>
-          <Meta
-            items={[
-              <Fragment key="subject">
-                <AtlasIcon name="lesson" size={15} /> {q.subject?.name}
-              </Fragment>,
-              <Fragment key="kind">
-                <AtlasIcon name="question" size={15} />{" "}
-                {numeric ? "Somatória" : caption(q.kind)}
-              </Fragment>,
-              <Badge key="difficulty" value={q.difficulty} />,
-            ]}
-          />
-        </div>
-      </header>
-      <div className="pr-question-grid">
-        <div>
-          <article className="pr-card pr-solving">
-            <header className="pr-problem-heading">
-              <AtlasIcon name="edit" size={35} />
-              <h2>Resolva a questão</h2>
-            </header>
-            {q.context && <Context blocks={q.context} />}
-            <Reading blocks={statement} />
-            <Answer question={q} />
-          </article>
+    <Frame trail={route.trail}>
+      <Head title={`Questão ${q.code ?? q.number}`} meta={facts(q)} />
+      <div className="pr-detail pr-question">
+        <div className="pr-main">
+          <Paper q={q} path={href} />
           <Guidance q={q} />
-          <nav className="pr-between" aria-label="Navegação entre questões">
-            <a className="pr-button" href="/questoes">
-              <AtlasIcon name="arrow" size={16} />
-              Voltar ao banco
-            </a>
-            {q.nextQuestionId && (
-              <a
-                className="pr-button primary"
-                href={`/questoes/${q.nextQuestionId}${context}`}
-              >
-                Próxima questão
-                <AtlasIcon name="arrow" size={16} />
-              </a>
-            )}
-          </nav>
+          {narrow && <Notes q={q} href={href} compact />}
+          <Steps route={route} />
         </div>
-        <Resources q={q} href={url.pathname + context} />
+        <Resources q={q} href={href} notes={!narrow} />
       </div>
     </Frame>
   );
+}
+
+function facts(q: Question) {
+  const kind = propositions(q).length > 0 ? "Somatória" : caption(q.kind);
+  const level = levels[q.difficulty];
+
+  return [
+    q.subject?.name && `Disciplina: ${q.subject.name}`,
+    kind && `Tipo: ${kind}`,
+    level && `Dificuldade: ${level}`,
+  ];
+}
+
+function notebookAddress(url: URL) {
+  const booklet = url.searchParams.get("caderno") ?? url.searchParams.get("examId");
+  const query = booklet ? `?${new URLSearchParams({ caderno: booklet })}` : "";
+
+  return url.pathname + query;
 }

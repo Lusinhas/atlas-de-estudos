@@ -1,0 +1,8 @@
+.search-page > .filters {
+  margin-bottom: var(--gap-page);
+}
+
+.search-status {
+  color: var(--text-soft);
+  font: var(--size-ui) / 1.5 var(--font-ui);
+}

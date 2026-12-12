@@ -1,0 +1,13 @@
+.writing {
+  color: var(--text);
+}
+
+.writing .pr-reading {
+  color: var(--text);
+  font-size: var(--size-read);
+  line-height: var(--leading-read);
+}
+
+.writing .pr-reading .rich p + p {
+  margin-top: 0.85em;
+}

@@ -67,5 +67,30 @@ export async function loadPage(url: URL, api: Api): Promise<unknown> {
     return { status: response.status };
   }
 
-  return response.json();
+  const data = await response.json();
+
+  return reading(path) ? withAssessment(data, api) : data;
+}
+
+function reading(path: string) {
+  return /^\/api\/(?:lessons|strategies\/estrategias-de-prova)\/[^/?]+/.test(path);
+}
+
+async function withAssessment(data: { lesson?: { id?: string } }, api: Api) {
+  const id = data.lesson?.id;
+
+  if (!id) {
+    return data;
+  }
+
+  try {
+    const response = await api(`/api/assessments/${encodeURIComponent(id)}`);
+    const known = response.ok || response.status === 404;
+
+    void response.body?.cancel();
+
+    return known ? { ...data, assessment: response.ok } : data;
+  } catch {
+    return data;
+  }
 }

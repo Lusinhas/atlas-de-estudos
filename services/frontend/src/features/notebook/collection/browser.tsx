@@ -1,90 +1,87 @@
-import { type ReactNode, type RefObject, useMemo, useState } from "react";
-import type { Entry } from "~/features/notebook/database";
-import { update } from "~/features/notebook/local";
-import { useTask } from "~/features/notebook/shared";
-import { Confirm } from "~/features/notebook/shared/confirm";
-import { Card } from "./card";
-import { Filters } from "./filters";
-import { belongs, describe, fold, type RecordItem } from "./model";
+import { type ReactNode, type RefObject, useEffect, useMemo, useState } from "react";
+import { Filters, useFilterUrl } from "~/features/notebook/filters";
+import { fold } from "~/features/notebook/highlight";
+import { collections } from "~/features/notebook/labels";
+import { Confirm } from "~/features/notebook/shared";
+import { useLeaving } from "~/ui/interaction";
+import { useAnimatedSize } from "~/ui/motion";
+import { arrange, belongs, identity, type RecordItem } from "./model";
+import { useRemoval } from "./removal";
+import { Row } from "./row";
 
 type Props = {
-  rows: Entry[];
+  items: RecordItem[];
   owner: string;
   manual: boolean;
-  compose: ReactNode;
   empty: ReactNode;
   heading: RefObject<HTMLHeadingElement | null>;
 };
 
-export function Collection({ rows, owner, manual, compose, empty, heading }: Props) {
-  const [group, setGroup] = useState(manual ? "review" : "all");
-  const [query, setQuery] = useState("");
-  const [request, setRequest] = useState<RecordItem>();
-  const task = useTask();
-  const records = useMemo(() => {
-    const visible = rows.map(describe);
-
-    if (request && !rows.some((entry) => sameRecord(entry, request.entry))) {
-      visible.push(request);
-    }
-
-    return visible.sort((a, b) => b.entry.updatedAt.localeCompare(a.entry.updatedAt));
-  }, [rows, request]);
-  const term = fold(query);
-  const filtered = records.filter(
-    (item) => belongs(item, group) && item.search.includes(term),
+export function Collection({ items, owner, manual, empty, heading }: Props) {
+  const filter = useFilterUrl(manual);
+  const [ready, setReady] = useState(false);
+  const removal = useRemoval(owner);
+  const { request, leaving, task } = removal;
+  const records = useMemo(
+    () => arrange(items, [request, leaving]),
+    [items, request, leaving],
   );
-  const count = filtered.length;
+  const term = fold(filter.query);
+  const shown = records.filter(
+    (item) => belongs(item, filter.group) && item.search.includes(term),
+  );
+  const exiting = leaving && identity(leaving);
+  const key = shown.map((item) => identity(item)).join(" ");
+  const list = useAnimatedSize<HTMLDivElement>(key);
+  const visible = useLeaving<RecordItem, HTMLDivElement>(shown, (item) =>
+    identity(item),
+  );
 
-  async function remove({ entry: { collection, recordId } }: RecordItem) {
-    let removed = false;
-    await task.run(async () => {
-      await update(collection, recordId, () => null, owner);
-      removed = true;
-    });
-
-    return removed;
-  }
+  useEffect(() => setReady(true), []);
 
   if (!records.length) {
     return empty;
   }
 
   return (
-    <div className="nb-records">
-      <Filters group={group} query={query} setGroup={setGroup} setQuery={setQuery} />
-      {group === "compose" ? (
-        compose
-      ) : (
-        <>
-          <p role="status">
-            {count
-              ? `${count} ${count === 1 ? "registro" : "registros"}`
-              : "Nenhum registro corresponde à seleção."}
-          </p>
-          {filtered.map((item) => (
-            <Card
-              key={JSON.stringify([
-                item.group,
-                item.entry.recordId,
-                item.entry.collection,
-              ])}
+    <div className="nb-browser" ref={list}>
+      <Filters
+        filter={filter}
+        options={collections}
+        counts={tally(records)}
+        shown={shown.length}
+      />
+      {visible.entries.length > 0 && (
+        <div
+          className="nb-rows nb-list"
+          ref={visible.list}
+          data-ready={ready || undefined}
+        >
+          {visible.entries.map(({ key, item }) => (
+            <Row
+              key={key}
               item={item}
-              remove={() => {
-                task.notice.dismiss();
-                setRequest(item);
-              }}
+              term={filter.query}
+              leaving={key === exiting}
+              left={removal.left}
+              remove={() => removal.ask(item)}
             />
           ))}
-        </>
+        </div>
+      )}
+      {shown.length === 0 && (
+        <p className="nb-none arrive" role="status">
+          Nenhum registro corresponde à seleção.
+        </p>
       )}
       {request && (
         <Confirm
+          key={identity(request)}
           title="Remover registro do caderno?"
-          description={`“${request.title}” será removido de Meu caderno.`}
+          description={`“${request.title}” sairá de Meu caderno em todos os aparelhos da sua conta.`}
           action="Remover registro"
-          dismiss={() => setRequest(undefined)}
-          confirm={() => remove(request)}
+          dismiss={removal.settle}
+          confirm={() => removal.remove(request)}
           fallbackFocus={heading}
           busy={task.busy}
           error={task.notice.message}
@@ -94,6 +91,12 @@ export function Collection({ rows, owner, manual, compose, empty, heading }: Pro
   );
 }
 
-function sameRecord(a: Entry, b: Entry) {
-  return a.collection === b.collection && a.recordId === b.recordId;
+function tally(records: RecordItem[]) {
+  const counts: Record<string, number> = {};
+
+  for (const key of Object.keys(collections)) {
+    counts[key] = records.filter((item) => belongs(item, key)).length;
+  }
+
+  return counts;
 }

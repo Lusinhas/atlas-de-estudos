@@ -1,4 +1,5 @@
-import { readRecord, saveRecord } from "~/features/notebook/local";
+import { readRecord, saveRecord } from "~/features/sync/local";
+import { signedIn } from "~/ui/session";
 import { enterCourse } from "./draw";
 import { finishChallenge } from "./grading";
 import { type CourseState, fromRecord } from "./model";
@@ -6,7 +7,7 @@ import { type CourseState, fromRecord } from "./model";
 type Change = (state: CourseState) => CourseState | Promise<CourseState>;
 
 export class TrainingSession {
-  constructor(private readonly course: string) {}
+  constructor(readonly course: string) {}
 
   async read() {
     return fromRecord(await readRecord("setting", `surprise:${this.course}`));
@@ -37,6 +38,10 @@ export class TrainingSession {
   }
 
   private change(apply: Change) {
+    if (!signedIn()) {
+      return Promise.resolve(fromRecord());
+    }
+
     const update = async () => {
       const previous = await this.read();
       const next = await apply(previous);

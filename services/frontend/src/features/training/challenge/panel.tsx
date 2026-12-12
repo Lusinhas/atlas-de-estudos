@@ -1,87 +1,116 @@
-import { useState } from "react";
-import { QuestionGroup } from "~/features/study/questions";
-import { RetryChallenge } from "~/features/training/attempt/grading";
+import { Data } from "~/features/study/layout";
 import type { Challenge, CourseState } from "~/features/training/attempt/model";
 import type { TrainingSession } from "~/features/training/attempt/session";
-import { Toast } from "~/ui/elements";
+import { Meter, Outcome } from "~/features/training/tray";
+import { Icon, Toast } from "~/ui/elements";
+import { Crumb, type CrumbStep, PageHeader } from "~/ui/page";
+import { QuestionGroup } from "~/ui/question";
+import { useAttempt } from "./attempt";
 
-export function ChallengePanel({
-  challenge,
-  session,
-  update,
-}: {
+interface Props {
   challenge: Challenge;
   session: TrainingSession;
   update: (next: CourseState) => void;
-}) {
-  const [message, setMessage] = useState("");
-  const [feedback, setFeedback] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [pending, setPending] = useState<{ id: string; letter: string } | null>(null);
+  trail: CrumbStep[];
+}
 
-  async function choose(id: string, letter: string) {
-    setPending({ id, letter });
-    setMessage("");
-    setFeedback("");
-
-    try {
-      update(await session.answer(challenge.id, id, letter));
-    } catch {
-      setMessage("Não foi possível salvar a escolha.");
-    } finally {
-      setPending(null);
-    }
-  }
-
-  async function correct() {
-    setBusy(true);
-    setMessage("");
-    setFeedback("");
-
-    try {
-      update(await session.finish(challenge.id));
-    } catch (error) {
-      if (error instanceof RetryChallenge) {
-        setFeedback(error.message);
-      } else {
-        setMessage("Não foi possível corrigir. Tente novamente.");
-      }
-    } finally {
-      setBusy(false);
-    }
-  }
+export function ChallengePanel({ challenge, session, update, trail }: Props) {
+  const attempt = useAttempt({ challenge, session, update });
+  const { answers, quiz } = challenge;
+  const total = quiz.items.length;
+  const answered = quiz.items.filter((item) => answers[item.id]).length;
 
   return (
-    <section className="st-paper st-assessment">
-      <h1>Treino surpresa</h1>
-      <h2>{challenge.title}</h2>
-      <p>Responda às três questões. Dois acertos liberam a disciplina.</p>
-      {challenge.quiz.items.map((item, i) => (
-        <QuestionGroup
-          key={item.id}
-          item={item}
-          number={i + 1}
-          disabled={busy || !!pending}
-          answer={pending?.id === item.id ? pending.letter : challenge.answers[item.id]}
-          select={(letter) => {
-            void choose(item.id, letter);
-          }}
-        />
-      ))}
+    <div className="st-swap">
+      <Crumb trail={[...trail, { label: "Treino surpresa" }]} />
+      <PageHeader
+        area="training"
+        title="Treino surpresa"
+        description="Responda às três questões. Dois acertos liberam a disciplina."
+      >
+        <Data items={[["Revisão", challenge.title]]} />
+      </PageHeader>
+      <section
+        className="sheet st-box st-quiz st-challenge"
+        data-area="training"
+        aria-labelledby="challenge-title"
+      >
+        <header className="sheet-head">
+          <h2 id="challenge-title" className="st-box-title">
+            <Icon name="exam" size={16} />
+            {challenge.title}
+          </h2>
+          <Meter answered={answered} total={total} />
+        </header>
+        <Form challenge={challenge} attempt={attempt} missing={total - answered} />
+      </section>
+      <Toast message={attempt.message} dismiss={attempt.dismiss} tone="error" />
+    </div>
+  );
+}
+
+interface FormProps {
+  challenge: Challenge;
+  attempt: ReturnType<typeof useAttempt>;
+  missing: number;
+}
+
+function Form({ challenge, attempt, missing }: FormProps) {
+  const { answers, quiz } = challenge;
+
+  return (
+    <form
+      className="st-quiz-form"
+      onSubmit={(event) => {
+        event.preventDefault();
+        void attempt.correct();
+      }}
+    >
+      <div className="sheet-body st-quiz-cards">
+        {quiz.items.map((item, index) => (
+          <QuestionGroup
+            key={item.id}
+            item={item}
+            number={index + 1}
+            total={quiz.items.length}
+            disabled={attempt.busy}
+            answer={attempt.pending[item.id] ?? answers[item.id]}
+            result={attempt.results.find((result) => result.id === item.id)}
+            select={(letter) => void attempt.choose(item.id, letter)}
+          />
+        ))}
+        {attempt.feedback && (
+          <Outcome results={attempt.results} total={quiz.items.length}>
+            {attempt.feedback}
+          </Outcome>
+        )}
+      </div>
+      <Actions attempt={attempt} missing={missing} />
+    </form>
+  );
+}
+
+function Actions({ attempt, missing }: Omit<FormProps, "challenge">) {
+  return (
+    <footer className="sheet-foot st-quiz-actions">
+      <p className="st-quiz-hint">{hint(missing)}</p>
       <button
-        type="button"
-        className="st-btn st-primary"
-        disabled={
-          busy ||
-          !!pending ||
-          challenge.quiz.items.some((i) => !challenge.answers[i.id])
-        }
-        onClick={correct}
+        type="submit"
+        className="button primary"
+        disabled={missing > 0}
+        aria-disabled={attempt.busy || attempt.saving}
+        aria-busy={attempt.busy || undefined}
       >
         Corrigir respostas
       </button>
-      <p role="status">{feedback}</p>
-      <Toast message={message} dismiss={() => setMessage("")} tone="error" />
-    </section>
+    </footer>
   );
+}
+
+function hint(missing: number) {
+  if (!missing) {
+    return "Tudo respondido. Corrija para ver o resultado.";
+  }
+
+  return missing === 1 ? "Falta 1 questão." : `Faltam ${missing} questões.`;
 }

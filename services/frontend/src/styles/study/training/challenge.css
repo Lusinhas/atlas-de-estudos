@@ -1,0 +1,26 @@
+.st-challenge {
+  max-width: 52rem;
+}
+
+.st-pause {
+  max-width: 52rem;
+}
+
+.st-pause > p {
+  flex: 1 1 16rem;
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+}
+
+@media (max-width: 720px) {
+  .st-challenge .st-quiz-actions > .button {
+    flex: 1 1 100%;
+  }
+}
+
+.st-modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+  align-items: start;
+  gap: var(--gap-box);
+}

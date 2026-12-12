@@ -1,10 +1,16 @@
 type Outputs = Bun.BuildMetafile["outputs"];
 
-const app = "./app.js";
-
-export function browserModules(meta?: Bun.BuildMetafile) {
+export function browserModules(meta: Bun.BuildMetafile | undefined, entry: string) {
   if (!meta) {
     throw new Error("O build do navegador não retornou o grafo de módulos.");
+  }
+
+  const app = Object.keys(meta.outputs).find(
+    (file) => meta.outputs[file].entryPoint === entry,
+  );
+
+  if (!app) {
+    throw new Error("O build do navegador não encontrou a entrada da aplicação.");
   }
 
   const pages: Record<string, string[]> = { shell: dependencies(meta.outputs, [app]) };
@@ -37,6 +43,7 @@ export function browserModules(meta?: Bun.BuildMetafile) {
 
 function dependencies(outputs: Outputs, roots: string[], optional = false) {
   const found = new Set<string>();
+  const [app] = roots;
 
   function visit(file: string) {
     if (found.has(file)) {

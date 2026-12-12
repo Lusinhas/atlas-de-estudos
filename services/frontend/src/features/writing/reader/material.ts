@@ -1,5 +1,5 @@
 import type { Label } from "~/features/practice/transport";
-import type { Block } from "~/ui/practice/layout";
+import type { Block } from "~/ui/practice";
 
 export interface Essay {
   id: string;
@@ -32,6 +32,7 @@ export interface Model {
 
 export interface Reference {
   id: string;
+  slug?: string;
   name: string;
   author: string;
   idea: string;

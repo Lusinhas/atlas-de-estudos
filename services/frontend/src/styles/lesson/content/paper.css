@@ -1,0 +1,65 @@
+.st-reader {
+  --reader-font: var(--size-read);
+  --measure: none;
+}
+
+.st-reader[data-size="0"] {
+  --reader-font: var(--size-ui);
+}
+
+.st-reader[data-size="2"] {
+  --reader-font: calc(var(--size-read) * 1.15);
+}
+
+.st-paper {
+  min-width: 0;
+  color: var(--text-read);
+  font-size: var(--reader-font);
+  line-height: var(--leading-read);
+}
+
+.st-paper .rich {
+  min-width: 0;
+  color: inherit;
+  line-height: inherit;
+  overflow-wrap: break-word;
+}
+
+.st-reader .katex-display {
+  margin-block: 1.1em;
+  padding-block: 0.3em;
+  overflow: auto hidden;
+}
+
+.st-reader .rich > p,
+.st-reader .rich > ul,
+.st-reader .rich > ol,
+.st-reader .rich > .katex-display {
+  max-width: var(--measure);
+}
+
+.st-paper .rich > * + * {
+  margin-top: 1em;
+}
+
+.st-paper .rich > p + p {
+  margin-top: 0.85em;
+}
+
+.st-paper .rich a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 0.2em;
+}
+
+.st-paper .rich a:hover {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+}
+
+.st-reader .formula-glue {
+  display: inline-block;
+  max-width: 100%;
+  white-space: nowrap;
+}

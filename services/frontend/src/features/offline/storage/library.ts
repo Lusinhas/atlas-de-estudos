@@ -1,43 +1,9 @@
 import { scoped, studentId } from "~/features/identity/session/scope";
-import { openStore, read, transaction } from "~/features/notebook/database";
-import { names, store } from "./commit";
-import { importOld, removeOld } from "./legacy";
+import { read, transaction } from "~/features/sync/database";
+import { library, names, store } from "./database";
+import { removeOld } from "./legacy";
 import type { Item, Packet } from "./types";
 import { media } from "./types";
-
-let pending: Promise<IDBDatabase> | undefined;
-
-export function library() {
-  pending ??= initialize().catch((error) => {
-    pending = undefined;
-    throw error;
-  });
-
-  return pending;
-}
-
-async function initialize() {
-  const db = await openStore(scoped("atlas-leituras-offline"), 1, (target) => {
-    target.createObjectStore("items", { keyPath: "id" });
-    target.createObjectStore("packets");
-    target.createObjectStore("figures");
-  });
-  db.onversionchange = () => {
-    db.close();
-    pending = undefined;
-  };
-
-  if (studentId()) {
-    return db;
-  }
-
-  const ids = await read(db.transaction("items").objectStore("items").getAllKeys());
-  await importOld(new Set(ids), (packet, images, date) =>
-    store(db, packet, images, date, true),
-  );
-
-  return db;
-}
 
 export async function downloads(): Promise<Item[]> {
   const db = await library();

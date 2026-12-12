@@ -1,108 +1,109 @@
-import { type FormEvent, type ReactNode, useEffect, useRef, useState } from "react";
-import { Toast, usePress } from "~/ui/elements";
+import { type ReactNode, useId, useRef } from "react";
+import { Icon, Toast, usePress } from "~/ui/elements";
 
-export function Action({
-  label,
-  perform,
-  onBusy,
-  cancel,
-  submitDisabled = false,
-  variant = "primary",
-  children,
-}: {
+import { useFieldError } from "./field";
+import { type Perform, useSubmission } from "./submission";
+
+type Variant = "primary" | "secondary" | "danger";
+
+interface ActionProps {
   label: ReactNode;
-  perform: (data: FormData, signal: AbortSignal) => Promise<void> | Promise<string>;
+  perform: Perform;
   cancel?: () => void;
   submitDisabled?: boolean;
-  variant?: "primary" | "secondary" | "danger";
+  variant?: Variant;
+  className?: string;
   onBusy?: (busy: boolean) => void;
+  footer?: (actions: ReactNode) => ReactNode;
   children?: ReactNode;
-}) {
-  const press = variant === "primary";
-  const control = usePress<HTMLButtonElement>(press);
-  const active = useRef<AbortController | null>(null);
-  const [ready, setReady] = useState(false);
-  const [busy, setBusy] = useState(false);
-  const [notice, setNotice] = useState<{
-    message: string;
-    tone: "error" | "success";
-  }>();
-  useEffect(() => {
-    setReady(true);
-    return () => active.current?.abort();
-  }, []);
+}
 
-  async function commit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    if (submitDisabled || active.current) {
-      return;
-    }
+interface SubmitProps {
+  label: ReactNode;
+  variant: Variant;
+  busy: boolean;
+  disabled: boolean;
+}
 
-    const data = new FormData(event.currentTarget);
-    const controller = new AbortController();
-    active.current = controller;
-    setBusy(true);
-    onBusy?.(true);
-    setNotice(undefined);
+const buttons: Record<Variant, string> = {
+  primary: "button primary",
+  secondary: "button",
+  danger: "button danger",
+};
 
-    try {
-      const message = await perform(data, controller.signal);
-      if (message && !controller.signal.aborted) {
-        setNotice({ message, tone: "success" });
-      }
-    } catch (cause) {
-      if (!controller.signal.aborted) {
-        const message =
-          cause instanceof Error
-            ? cause.message
-            : "Não foi possível confirmar esta ação.";
-        setNotice({ message, tone: "error" });
-      }
-    } finally {
-      active.current = null;
-      onBusy?.(false);
-      if (!controller.signal.aborted) {
-        setBusy(false);
-      }
-    }
-  }
-
-  const send = (
-    <button
-      ref={control}
-      type="submit"
-      data-press={press || undefined}
-      className={`button ${variant === "danger" ? "account-danger" : variant}`}
-      disabled={submitDisabled || !ready || busy}
-    >
-      {busy ? "Aguarde…" : label}
-    </button>
+export function Action(props: ActionProps) {
+  const { label, perform, onBusy, cancel, children, variant = "primary" } = props;
+  const blocked = props.submitDisabled ?? false;
+  const form = useRef<HTMLFormElement>(null);
+  const problem = useId();
+  const submission = useSubmission(perform, blocked, onBusy);
+  const { ready, busy, notice, error, commit, clear } = submission;
+  useFieldError(form, problem, error);
+  const buttons = (
+    <>
+      {cancel && (
+        <button className="button" type="button" disabled={busy} onClick={cancel}>
+          Cancelar
+        </button>
+      )}
+      <Submit
+        label={label}
+        variant={variant}
+        busy={busy}
+        disabled={blocked || !ready}
+      />
+    </>
   );
 
   return (
     <form
+      ref={form}
       method="post"
       onSubmit={commit}
-      onChange={notice?.tone === "success" ? () => setNotice(undefined) : undefined}
-      className="editor-form"
+      onChange={notice?.tone === "success" ? clear : undefined}
+      className={props.className ?? "field-rows"}
       aria-busy={busy}
     >
       {children}
-      {cancel ? (
-        <div className="account-dialog-actions">
-          <button className="button" type="button" disabled={busy} onClick={cancel}>
-            Cancelar
-          </button>
-          {send}
-        </div>
-      ) : (
-        send
-      )}
-      <Toast
-        message={notice?.message ?? ""}
-        tone={notice?.tone}
-        dismiss={() => setNotice(undefined)}
-      />
+      {props.footer && error && <Problem id={problem} message={error.message} />}
+      {props.footer?.(buttons) ?? <div className="row-actions">{buttons}</div>}
+      {!props.footer && error && <Problem id={problem} message={error.message} />}
+      <Toast message={notice?.message ?? ""} tone={notice?.tone} dismiss={clear} />
     </form>
+  );
+}
+
+function Submit({ label, variant, busy, disabled }: SubmitProps) {
+  const press = variant === "primary";
+  const control = usePress<HTMLButtonElement>(press);
+
+  return (
+    <button
+      ref={control}
+      type="submit"
+      data-press={press || undefined}
+      data-busy={busy || undefined}
+      className={buttons[variant]}
+      disabled={disabled}
+      aria-disabled={busy || undefined}
+    >
+      <span className="swap action-swap">
+        <span className="action-label" data-hidden={busy || undefined}>
+          {label}
+        </span>
+        <span className="action-busy" data-hidden={busy ? undefined : ""}>
+          Aguarde…
+        </span>
+      </span>
+    </button>
+  );
+}
+
+function Problem({ id, message }: { id: string; message: string }) {
+  return (
+    <p className="field-error action-error" id={id} aria-hidden="true">
+      <Icon name="alert" size={16} />
+      {message}
+    </p>
   );
 }

@@ -1,0 +1,42 @@
+.welcome-stage {
+  display: grid;
+  place-items: center;
+  position: relative;
+  padding-block: clamp(var(--space-4), 2.5cqi, var(--space-8));
+  --divider: 1px solid color-mix(in srgb, var(--area) 20%, var(--line-strong));
+  border-inline-start: var(--divider);
+  background: light-dark(#e7eef7, #202c3b);
+}
+
+.welcome-stage > .scene {
+  inline-size: min(92%, 28rem);
+}
+
+.welcome-books {
+  position: absolute;
+  width: min(92%, 28rem);
+  color: var(--text);
+  pointer-events: none;
+}
+
+.welcome-stage:has(canvas[data-ready]) .welcome-books {
+  display: none;
+}
+
+@media (scripting: enabled) {
+  .welcome-stage:not(:has(canvas[data-failed])) .welcome-books {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .welcome-stage {
+    border-inline-start: 0;
+    border-block-start: var(--divider);
+  }
+
+  .welcome-stage > .scene,
+  .welcome-books {
+    inline-size: min(74%, 20rem);
+  }
+}

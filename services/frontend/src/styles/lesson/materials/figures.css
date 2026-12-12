@@ -1,0 +1,99 @@
+.st-fractions,
+.st-polynomial {
+  display: grid;
+  gap: var(--space-3);
+  margin: 1.4em 0 0.4em;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+
+.st-fractions figcaption,
+.st-polynomial h3 {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.st-strips {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.st-fraction {
+  display: grid;
+  grid-template-columns: 3ch minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.st-fraction > dt {
+  color: var(--text);
+  text-align: center;
+}
+
+.st-fraction > dd {
+  display: flex;
+  height: var(--control-compact);
+  margin: 0;
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+}
+
+.st-fraction i {
+  flex: 1;
+}
+
+.st-fraction i + i {
+  border-inline-start: 1px solid var(--line-strong);
+}
+
+.st-fraction i[data-filled="true"] {
+  background: var(--accent);
+}
+
+.st-fractions .st-caption {
+  margin: 0;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+  color: var(--text-soft);
+  font-size: 0.94em;
+}
+
+.st-polynomial > p {
+  margin: 0;
+}
+
+.st-polynomial-terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.st-polynomial-result strong {
+  display: block;
+  margin-block: 0.3em;
+  color: var(--text);
+  font: var(--weight-medium) 1.1em / 1.4 var(--font-ui);
+}
+
+.st-polynomial small {
+  color: var(--text-faint);
+  font: var(--size-label) / 1.2 var(--font-ui);
+}
+
+.st-print {
+  display: none;
+}
+
+@media print {
+  .st-print {
+    display: block;
+  }
+
+  .st-polynomial button {
+    display: none;
+  }
+}

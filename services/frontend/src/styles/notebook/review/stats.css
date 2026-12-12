@@ -1,0 +1,11 @@
+.nb-causes {
+  margin: 0;
+  padding: var(--space-3) var(--pad-box);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--sunken);
+}
+
+.nb-causes > .chip {
+  min-height: var(--control-height);
+}

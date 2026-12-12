@@ -1,4 +1,4 @@
-import { request } from "./request";
+import { accessFailure, readyStudent, request, sessionCookie } from "./request";
 
 export interface Credentials {
   email?: string;
@@ -6,8 +6,6 @@ export interface Credentials {
 }
 
 type State = "ready" | "restricted" | "configuration" | "failed";
-
-const cookie = /^atlas_student_session=([a-f0-9]{64});/;
 
 export class ProbeIdentity {
   private session?: string;
@@ -19,6 +17,10 @@ export class ProbeIdentity {
 
   get header() {
     return this.session;
+  }
+
+  get signedIn() {
+    return Boolean(this.session);
   }
 
   async start(credentials: Credentials): Promise<State> {
@@ -35,7 +37,7 @@ export class ProbeIdentity {
 
     const policy = await response.json();
     if (policy.accessRequired === false) {
-      return "ready";
+      return email && password ? this.authenticate(email, password) : "ready";
     }
 
     if (policy.accessRequired !== true) {
@@ -61,12 +63,7 @@ export class ProbeIdentity {
 
   private async authenticate(email: string, password: string): Promise<State> {
     const response = await this.send("login", { email, password });
-    const tokens = response.headers.getSetCookie().flatMap((value) => {
-      const match = cookie.exec(value);
-      return match ? [match[1]] : [];
-    });
-    this.session =
-      tokens.length === 1 ? `atlas_student_session=${tokens[0]}` : undefined;
+    this.session = sessionCookie(response);
 
     await response.body?.cancel();
     if (!response.ok || !this.session) {
@@ -79,14 +76,7 @@ export class ProbeIdentity {
       return accessFailure(status.status);
     }
 
-    const user = await status.json();
-    return user.authenticated === true &&
-      user.pendingMfa === false &&
-      user.role === "student" &&
-      Array.isArray(user.methods) &&
-      !user.methods.length
-      ? "ready"
-      : "configuration";
+    return readyStudent(await status.json()) ? "ready" : "configuration";
   }
 
   private send(
@@ -96,8 +86,4 @@ export class ProbeIdentity {
   ) {
     return request(this.address, path, signal, this.session, body);
   }
-}
-
-function accessFailure(status: number) {
-  return status === 408 || status === 429 || status >= 500 ? "failed" : "configuration";
 }

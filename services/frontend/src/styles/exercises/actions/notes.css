@@ -1,0 +1,90 @@
+.st-notes {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.st-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+
+.st-entry > textarea {
+  display: block;
+  width: 100%;
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.st-notes > .hint,
+.st-notes > [role="status"] {
+  margin: 0;
+}
+
+.st-response {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  row-gap: var(--space-2);
+}
+
+.st-response > * {
+  grid-column: 1 / -1;
+}
+
+.st-response .st-entry > textarea {
+  field-sizing: content;
+  min-height: calc(2lh + var(--space-5));
+  max-height: 18rem;
+  background: var(--sunken);
+  font-size: max(1rem, var(--reader-font));
+  line-height: 1.5;
+  outline-offset: -1px;
+}
+
+.st-response > .button {
+  width: 100%;
+  align-self: start;
+}
+
+@container stage (width >= 28rem) {
+  .st-response > .button {
+    grid-area: 2 / 2;
+    z-index: 1;
+  }
+
+  .st-response > .st-summary {
+    grid-row: 2;
+  }
+}
+
+.st-response > .st-summary {
+  --reveal-ink: var(--link);
+  --reveal-hover: var(--area-surface);
+  min-width: 0;
+  border: 0;
+}
+
+.st-response > .st-summary > summary {
+  width: fit-content;
+  min-height: var(--control-height);
+  gap: var(--space-2);
+  padding: var(--space-2);
+  margin-inline-start: calc(-1 * var(--space-2));
+  border-radius: var(--radius-m);
+}
+
+.st-response .disclosure-content {
+  min-width: 0;
+}
+
+.st-notes.st-visitor {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+.st-reader .st-notes[aria-busy="true"] textarea {
+  color: var(--text-soft);
+}

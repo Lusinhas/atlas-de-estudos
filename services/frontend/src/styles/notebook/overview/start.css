@@ -1,0 +1,26 @@
+.nb-start {
+  position: relative;
+}
+
+.nb-start > .empty {
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+@starting-style {
+  .nb-start > .empty {
+    opacity: 0;
+  }
+}
+
+.nb-start[data-pending] > .empty {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.nb-start > .waiting-rows {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-auto-rows: minmax(0, 1fr);
+  overflow: hidden;
+}

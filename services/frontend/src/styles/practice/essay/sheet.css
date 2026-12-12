@@ -1,0 +1,49 @@
+.wr-sheet {
+  overflow: clip;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-rest);
+}
+
+.wr-sheet .sheet-head h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.wr-sheet .sheet-head svg {
+  flex: none;
+  color: var(--area);
+}
+
+.wr-sheet-body {
+  padding: var(--pad-box);
+  color: var(--text-read);
+  font-size: var(--size-read);
+  line-height: var(--leading-read);
+}
+
+.wr-sheet-body figure:not(.visual) > figcaption {
+  margin: var(--pad-box) calc(-1 * var(--pad-box)) calc(-1 * var(--pad-box));
+  padding: var(--space-3) var(--pad-box);
+  border-top: 1px solid var(--line);
+  background: var(--sunken);
+  color: var(--text-faint);
+  font: var(--size-small) / 1.5 var(--font-text);
+}
+
+@media (max-width: 720px) {
+  .wr-sheet .sheet-head h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  .wr-sheet .sheet-head svg {
+    flex: none;
+    color: var(--area);
+  }
+
+  .wr-sheet-body {
+    font-size: var(--size-body);
+  }
+}

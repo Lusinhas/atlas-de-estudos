@@ -1,0 +1,57 @@
+import { expect, test } from "@playwright/test";
+import { notebookSite } from "~/features/notebook/account/site";
+import { admit, student } from "~/platform/accounts";
+import { pressTwice } from "./keys";
+import { settled, watch } from "./watch";
+
+test.describe.configure({ timeout: 90_000 });
+
+test("duas teclas Escape seguidas fecham a confirmação sem travar a remoção", async ({
+  page,
+  context,
+}) => {
+  const site = await notebookSite();
+
+  try {
+    const { token } = await student(site);
+    await admit(context, site, token);
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+    await page.goto(`${site.origin}/caderno`);
+    await page.getByRole("button", { name: "Nova anotação" }).click();
+    await page.getByRole("textbox", { name: "Título", exact: true }).fill("Escalas");
+    await page
+      .getByRole("textbox", { name: "Anotação", exact: true })
+      .fill("Conferir a escala do mapa.");
+    await page.getByRole("button", { name: "Salvar anotação" }).click();
+
+    const note = page.getByRole("article").filter({ hasText: "Conferir a escala" });
+    const remove = note.getByRole("button", { name: "Remover registro" });
+    const confirmation = page.getByRole("alertdialog", {
+      name: "Remover registro do caderno?",
+    });
+
+    await remove.click();
+    await expect(confirmation.getByRole("button", { name: "Cancelar" })).toBeFocused();
+    await settled(confirmation);
+    expect(await pressTwice(page, "Escape")).toEqual([true, true]);
+
+    await expect(page.locator("dialog")).toHaveCount(0);
+    await expect(remove).toBeFocused();
+
+    await remove.click();
+    await expect(confirmation).toBeVisible();
+    const closing = await watch(confirmation, "data-closing");
+    const leaving = await watch(note, "data-leaving");
+    await confirmation.getByRole("button", { name: "Remover registro" }).click();
+
+    await expect(
+      page.getByRole("heading", { name: "Nenhum registro no caderno" }),
+    ).toBeVisible();
+    await expect(note).toHaveCount(0);
+    expect(await closing.jsonValue()).toContain("confirmed");
+    expect(await leaving.jsonValue()).not.toHaveLength(0);
+    await expect(page.getByRole("heading", { name: "Seus registros" })).toBeFocused();
+  } finally {
+    await site.close();
+  }
+});

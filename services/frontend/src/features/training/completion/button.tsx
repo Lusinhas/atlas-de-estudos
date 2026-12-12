@@ -1,18 +1,22 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "~/ui/elements";
-import { useToggleWidth } from "~/ui/interaction";
 
 interface Props {
   complete: boolean;
-  primary: boolean;
   description: string;
   toggle: () => Promise<boolean>;
 }
 
-export function ActivityCompletion({ complete, primary, description, toggle }: Props) {
-  const { control, prepare, reset } = useToggleWidth(complete);
+export function ActivityCompletion({ complete, description, toggle }: Props) {
   const writing = useRef(false);
-  const [saving, setSaving] = useState(false);
+  const [wanted, setWanted] = useState<boolean>();
+  const [interacted, setInteracted] = useState(false);
+
+  useEffect(() => {
+    if (wanted === complete) {
+      setWanted(undefined);
+    }
+  }, [wanted, complete]);
 
   async function activate() {
     if (writing.current) {
@@ -20,33 +24,30 @@ export function ActivityCompletion({ complete, primary, description, toggle }: P
     }
 
     writing.current = true;
-    prepare();
-    setSaving(true);
+    setWanted(!complete);
+    setInteracted(true);
+
     try {
       if (!(await toggle())) {
-        reset();
+        setWanted(undefined);
       }
     } finally {
       writing.current = false;
-      setSaving(false);
     }
   }
 
   return (
-    <button
-      ref={control}
-      type="button"
-      className={
-        primary ? "st-btn st-primary st-training-toggle" : "st-btn st-training-toggle"
-      }
-      aria-pressed={complete}
-      aria-busy={saving}
-      aria-disabled={saving}
-      aria-label={`${complete ? "Reabrir" : "Concluir"}: ${description}`}
-      onClick={activate}
-    >
-      <Icon name="check" size={15} />
-      {complete ? "Concluída" : "Concluir"}
-    </button>
+    <label className="st-check" data-motion={interacted || undefined}>
+      <input
+        type="checkbox"
+        checked={wanted ?? complete}
+        aria-label={`Concluir: ${description}`}
+        aria-busy={wanted !== undefined || undefined}
+        onChange={() => void activate()}
+      />
+      <span className="st-check-mark" aria-hidden="true">
+        <Icon name="correct" size={16} />
+      </span>
+    </label>
   );
 }

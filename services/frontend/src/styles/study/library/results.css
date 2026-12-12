@@ -1,0 +1,69 @@
+.st-results {
+  display: grid;
+  gap: var(--gap-box);
+  min-width: 0;
+}
+
+.st-results:focus,
+.st-box:focus {
+  outline: none;
+}
+
+.st-results .st-course-tag {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.st-paging {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  justify-self: start;
+}
+
+.st-paging > a {
+  display: inline-grid;
+  place-items: center;
+  min-width: var(--control-compact);
+  min-height: var(--control-compact);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  transition:
+    color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
+}
+
+.st-paging > a:hover {
+  border-color: var(--control-line);
+  color: var(--text);
+}
+
+.st-paging > a[aria-current],
+.st-paging > a[aria-current]:hover {
+  border-color: var(--select);
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+.st-paging > span {
+  padding: 0 var(--space-1);
+  color: var(--text-faint);
+  font-family: var(--font-ui);
+}
+
+@media (forced-colors: active) {
+  .st-paging > a[aria-current] {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
+  }
+}

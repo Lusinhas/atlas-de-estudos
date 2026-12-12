@@ -1,0 +1,43 @@
+.nb-exercise-title {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: var(--space-2) var(--space-5);
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--sunken);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
+}
+
+.nb-exercise-body {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5);
+  color: var(--text-read);
+}
+
+.nb-answer {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+
+.nb-exercise-body > .nb-notice {
+  animation: atlas-rise var(--duration-base) var(--ease-out);
+}
+
+@media (max-width: 720px) {
+  .nb-exercise-title,
+  .nb-exercise-body {
+    padding-inline: var(--space-4);
+  }
+
+  .nb-answer > .button {
+    width: 100%;
+  }
+}
+
+.nb-guest-note {
+  color: var(--text-faint);
+  font-size: var(--size-small);
+}

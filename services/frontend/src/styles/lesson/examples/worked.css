@@ -1,0 +1,55 @@
+.st-worked > .sheet-body {
+  color: var(--text-read);
+  font-size: var(--reader-font);
+  line-height: var(--leading-read);
+}
+
+.st-worked > .sheet-body > p:not(.st-scene) {
+  max-width: var(--measure);
+  margin: 0;
+}
+
+.st-worked-definition {
+  display: grid;
+  grid-template-columns: minmax(8rem, max-content) minmax(0, 1fr);
+  gap: var(--space-2) var(--space-5);
+  padding-block: var(--space-3);
+  border-block: 1px solid var(--line);
+}
+
+.st-worked-definition dt,
+.st-worked-definition dd {
+  margin: 0;
+}
+
+.st-worked-definition dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.st-worked-definition dt > svg {
+  color: var(--text-faint);
+}
+
+.st-scene {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text);
+}
+
+.st-task-prompt {
+  max-width: var(--measure);
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+@container stage (width < 34rem) {
+  .st-worked-definition {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

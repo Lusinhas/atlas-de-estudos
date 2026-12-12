@@ -11,7 +11,7 @@ const accepts: Record<Kind, string> = {
 
 const files: [Kind, RegExp][] = [
   ["script", /^\/(?:app\.js|(?:modules|assets)\/[\w.-]+\.js)$/],
-  ["style", /^\/(?:app\.css|math\/katex\.min\.css|assets\/[\w.-]+\.css)$/],
+  ["style", /^\/(?:styles\/[\w.-]+\.css|math\/katex\.min\.css|assets\/[\w.-]+\.css)$/],
   ["font", /^\/(?:fonts|assets|math\/fonts)\/(?:[\w-]+\/)*[\w.-]+\.woff2?$/],
   [
     "image",

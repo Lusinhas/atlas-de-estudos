@@ -1,0 +1,36 @@
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.action-swap {
+  justify-items: center;
+}
+
+.action-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.button[data-busy] {
+  cursor: progress;
+}
+
+.action-error {
+  align-items: flex-start;
+  margin: 0;
+}
+
+.action-error > .icon {
+  flex: none;
+  margin-top: 0.15em;
+}
+
+@media (max-width: 720px) {
+  .row-actions > .button {
+    flex: 1 1 auto;
+  }
+}

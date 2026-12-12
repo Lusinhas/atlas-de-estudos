@@ -1,0 +1,63 @@
+.sim-outcome dl {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-6);
+}
+
+.sim-outcome dl > div {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.sim-outcome dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--text-faint);
+  font: var(--size-small) / 1.3 var(--font-ui);
+}
+
+.sim-outcome dd {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--text);
+  font: var(--weight-medium) var(--size-ui) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.sim-outcome dd > .question-bubble {
+  width: 28px;
+  height: 28px;
+}
+
+.sim-outcome [data-key="answer"] .question-bubble {
+  border-color: var(--success);
+  background: var(--success);
+  color: var(--canvas);
+}
+
+[data-outcome="incorrect"] .sim-outcome [data-key="choice"] .question-bubble {
+  border-color: var(--danger);
+  background: var(--danger);
+  color: var(--canvas);
+}
+
+[data-outcome="correct"] .sim-outcome [data-key="choice"] .question-bubble {
+  border-color: var(--select);
+  background: var(--select);
+  color: var(--select-ink);
+}
+
+[data-outcome="omitted"] .sim-outcome [data-key="choice"] .question-bubble {
+  border-style: dashed;
+}
+
+@media (max-width: 720px) {
+  .sim-outcome dl {
+    grid-column: 2 / -1;
+    gap: var(--space-2) var(--space-4);
+  }
+}

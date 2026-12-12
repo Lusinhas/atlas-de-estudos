@@ -1,9 +1,12 @@
 import { useEffect, useState } from "react";
 import type { Item } from "~/features/offline/storage";
+import { offlineSettled } from "~/features/sync/owner";
 import { prepareReader, readerUrl } from "./prepare";
 
 async function ready(id: string) {
   const url = readerUrl(id);
+
+  await offlineSettled();
 
   if (
     "serviceWorker" in navigator &&

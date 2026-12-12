@@ -1,0 +1,418 @@
+.molecule-empty {
+  margin: 0;
+  padding: var(--space-6) var(--space-4);
+  color: var(--text-soft);
+  font: 400 var(--size-small) / var(--leading-ui) var(--font-ui);
+  text-align: center;
+}
+
+.molecule-equation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.molecule-species {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: 100%;
+  padding: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out);
+}
+
+.molecule-equation[data-mode="compare"] .molecule-species {
+  padding: var(--space-3);
+  border-color: var(--line);
+  background: var(--sunken);
+}
+
+.molecule-species[data-selected="true"] {
+  border-color: var(--choice-line);
+  background: color-mix(in srgb, var(--choice) 38%, var(--surface));
+}
+
+.molecule-canvas {
+  position: relative;
+  max-width: 100%;
+  height: auto;
+}
+
+.molecule-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.molecule-ring {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1.6;
+}
+
+.molecule-bond[data-hovered="true"],
+.molecule-bond[data-selected="true"],
+.molecule-atom[data-hovered="true"],
+.molecule-atom[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.molecule-bond-line {
+  stroke: var(--text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.molecule-bond[data-hovered="true"] .molecule-bond-line {
+  stroke-width: 2.35;
+}
+
+.molecule-bond[data-selected="true"] .molecule-bond-line {
+  stroke-width: 2.5;
+}
+
+.molecule-bond-thin {
+  stroke: var(--text);
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.molecule-bond-dashed {
+  stroke: var(--text-soft);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.molecule-bond-select {
+  stroke: var(--choice);
+  stroke-width: 10;
+  stroke-linecap: round;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: molecule-select-in var(--duration-base) var(--ease-snap);
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.molecule-bond-hover {
+  stroke: var(--overlay);
+  stroke-width: 9;
+}
+
+.molecule-wedge {
+  fill: var(--text);
+  stroke: none;
+}
+
+.molecule-bond-label {
+  fill: var(--text-soft);
+  font: var(--weight-medium) 11px / 1 var(--font-ui);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.molecule-atom-highlight {
+  stroke-width: 1.4;
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.molecule-atom[data-hovered="true"] .molecule-atom-highlight {
+  stroke-width: 1.8;
+}
+
+.molecule-atom-hovered {
+  fill: var(--overlay);
+  stroke: var(--control-line);
+  stroke-width: 1.4;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: molecule-select-in var(--duration-instant) var(--ease-snap);
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap),
+    opacity var(--tint-time) var(--ease-out);
+}
+
+.molecule-atom-selected {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 1.8;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: molecule-select-in var(--duration-base) var(--ease-snap);
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.molecule-symbol {
+  fill: var(--text);
+  font: var(--weight-strong) 15px / 1 var(--font-ui);
+}
+
+.molecule-lone-pairs {
+  fill: var(--text);
+}
+
+.molecule-charge {
+  fill: var(--text);
+  font: var(--weight-strong) 11px / 1 var(--font-ui);
+}
+
+.molecule-partial {
+  fill: var(--text-soft);
+  font: var(--weight-medium) 11px / 1 var(--font-ui);
+}
+
+.molecule-hit {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.molecule-atom-hit {
+  border-radius: 999px;
+  transform: translate(-50%, -50%);
+}
+
+.molecule-bond-hit {
+  height: 1.25rem;
+  border-radius: 999px;
+}
+
+.molecule-hit:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.molecule-species-btn,
+.molecule-species-meta {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  max-width: 100%;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-m);
+  text-align: center;
+}
+
+.molecule-species-btn {
+  justify-content: center;
+  min-height: var(--control-compact);
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--depth-key);
+  cursor: pointer;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out),
+    translate var(--key-time) var(--ease-snap);
+}
+
+.molecule-species-btn:hover {
+  border-color: var(--control-line);
+  background: var(--overlay);
+  box-shadow: var(--depth-key-hover);
+  translate: 0 -1px;
+}
+
+.molecule-species-btn:active {
+  box-shadow: var(--depth-key-pressed);
+  translate: 0 1px;
+}
+
+.molecule-species-btn[aria-pressed="true"] {
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+  box-shadow: inset 0 0 0 1px var(--choice-line);
+}
+
+.molecule-species-btn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.molecule-species-name {
+  color: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1.3 var(--font-ui);
+  overflow-wrap: break-word;
+}
+
+.molecule-species-formula {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1.25 var(--font-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.molecule-plus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: var(--space-1);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-title) / 1 var(--font-ui);
+}
+
+.molecule-arrow {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 4.5rem;
+  padding-inline: var(--space-1);
+  color: var(--text);
+}
+
+.molecule-arrow-svg {
+  display: block;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.molecule-arrow-above,
+.molecule-arrow-below {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-ui);
+  text-align: center;
+  white-space: nowrap;
+}
+
+@keyframes molecule-select-in {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+:root[data-motion="paused"] .molecule-bond-select,
+:root[data-motion="paused"] .molecule-atom-hovered,
+:root[data-motion="paused"] .molecule-atom-selected {
+  animation: none;
+}
+
+:root[data-motion="paused"] .molecule-species,
+:root[data-motion="paused"] .molecule-species-btn,
+:root[data-motion="paused"] .molecule-bond-line,
+:root[data-motion="paused"] .molecule-bond-thin,
+:root[data-motion="paused"] .molecule-bond-dashed,
+:root[data-motion="paused"] .molecule-bond-select,
+:root[data-motion="paused"] .molecule-atom-highlight,
+:root[data-motion="paused"] .molecule-atom-hovered,
+:root[data-motion="paused"] .molecule-atom-selected {
+  transition: none;
+}
+
+:root[data-motion="paused"] .molecule-species-btn:hover,
+:root[data-motion="paused"] .molecule-species-btn:active {
+  translate: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .molecule-bond-select,
+  .molecule-atom-hovered,
+  .molecule-atom-selected {
+    animation: none;
+  }
+
+  .molecule-species,
+  .molecule-species-btn,
+  .molecule-bond-line,
+  .molecule-bond-thin,
+  .molecule-bond-dashed,
+  .molecule-bond-select,
+  .molecule-atom-highlight,
+  .molecule-atom-hovered,
+  .molecule-atom-selected {
+    transition: none;
+  }
+
+  .molecule-species-btn:hover,
+  .molecule-species-btn:active {
+    translate: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .molecule-species,
+  .molecule-species-btn {
+    border-color: CanvasText;
+  }
+
+  .molecule-species-btn[aria-pressed="true"],
+  .molecule-hit[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .molecule-species-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .molecule-atom-hit {
+    min-width: 1.75rem;
+    min-height: 1.75rem;
+  }
+
+  .molecule-bond-hit {
+    min-height: 1.75rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .molecule-equation {
+    gap: var(--space-2);
+  }
+
+  .molecule-arrow {
+    min-width: 3.5rem;
+  }
+}

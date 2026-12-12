@@ -1,2 +1,2 @@
-export * from "./brand";
+export * from "./label";
 export * from "./message";

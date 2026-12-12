@@ -1,27 +1,35 @@
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { useSite } from "~/ui/brand";
+import { ButtonLink, Icon } from "~/ui/elements";
 import { type Access, entries } from "./entries";
 
 export function Questions({ access }: { access?: Access }) {
-  const items = entries(access);
+  const { shortName } = useSite();
+  const items = entries(shortName, access);
+  const guest = access && !access.authenticated;
 
   return (
-    <section className="wrap faqs" aria-labelledby="sobre-o-atlas">
-      <div className="faq-art">
-        <h2 id="sobre-o-atlas">Sobre o Atlas</h2>
-        <img loading="lazy" decoding="async" src="/art/sections/home-faq.png" alt="" />
-      </div>
-      <div className="faq-items">
-        <h3>Dúvidas frequentes</h3>
+    <section
+      className="sheet about"
+      data-public={guest || undefined}
+      data-area="study"
+      aria-labelledby="sobre-o-atlas"
+      data-glide=""
+    >
+      <header className="sheet-head">
+        <h2 id="sobre-o-atlas">{`Sobre o ${shortName}`}</h2>
+        {!guest && (
+          <p className="meta">
+            <span>Dúvidas frequentes</span>
+          </p>
+        )}
+      </header>
+      <div className="faq-list">
         {items.map(([icon, title, text, link, href]) => (
-          <details key={icon} className="disclosure" data-panel-colors>
+          <details key={icon} className="disclosure faq-item">
             <summary>
-              <span className="faq-label">
-                <span className="faq-icon">
-                  <AtlasIcon name={icon} size={19} />
-                </span>
-                {title}
-              </span>
-              <AtlasIcon name="down" size={16} />
+              <Icon name={icon} size={18} />
+              <span className="faq-label">{title}</span>
+              <Icon name="down" size={16} />
             </summary>
             <div className="disclosure-content">
               <div className="faq-answer">

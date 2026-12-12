@@ -1,65 +1,69 @@
-import { AlarmClockOff, Check, Clock3 } from "lucide-react";
-import { clock, type Session } from "~/features/simulations/session";
+import type { Session } from "~/features/simulations/session";
+import { Icon } from "~/ui/elements";
+import { padded } from "~/ui/question";
 
 interface Props {
   session: Session;
   navigate: (index: number) => void;
 }
 
-export function Navigation({ session, navigate }: Props) {
+interface KeyProps {
+  index: number;
+  current: boolean;
+  choice?: string;
+  select: () => void;
+}
+
+export function AnswerCard({ session, navigate }: Props) {
   return (
-    <nav className="sim-nav" aria-label="Questões do simulado">
-      {session.items.map(({ id }, i) => (
+    <nav
+      id="sim-cartao"
+      popover="auto"
+      className="sim-card"
+      aria-labelledby="sim-cartao-titulo"
+    >
+      <header className="sheet-head">
+        <h2 id="sim-cartao-titulo">Cartão-resposta</h2>
         <button
           type="button"
-          key={id}
-          aria-current={i === session.index ? "step" : undefined}
-          aria-label={`Questão ${i + 1}, ${session.choices[id] ? "respondida" : "em branco"}`}
-          onClick={() => navigate(i)}
+          className="button quiet square"
+          popoverTarget="sim-cartao"
+          popoverTargetAction="hide"
+          aria-label="Fechar cartão-resposta"
         >
-          {i + 1}
-          {session.choices[id] && (
-            <Check size={12} strokeWidth={3} aria-hidden="true" />
-          )}
+          <Icon name="close" size={16} />
         </button>
-      ))}
+      </header>
+      <ol>
+        {session.items.map(({ id }, index) => (
+          <Key
+            key={id}
+            index={index}
+            current={index === session.index}
+            choice={session.choices[id]}
+            select={() => navigate(index)}
+          />
+        ))}
+      </ol>
     </nav>
   );
 }
 
-export function Progress({ session, now }: { session: Session; now: number }) {
-  const answered = session.items.filter(({ id }) => session.choices[id]).length;
-  const remaining =
-    session.deadline === null
-      ? null
-      : clock(session.deadline - Math.max(now, session.entered));
+function Key({ index, current, choice, select }: KeyProps) {
+  const state = choice ? `respondida (${choice})` : "em branco";
 
   return (
-    <div className="pr-card sim-tracker">
-      <label>
-        <span>
-          Questões respondidas{" "}
-          <b>
-            {answered} de {session.items.length}
-          </b>
-        </span>
-        <progress max={session.items.length} value={answered} />
-      </label>
-      <div className="sim-time">
-        {remaining === null ? (
-          <>
-            <AlarmClockOff aria-hidden="true" size={20} />
-            <span>Sem limite de tempo</span>
-          </>
-        ) : (
-          <>
-            <Clock3 aria-hidden="true" size={20} />
-            <span>
-              Tempo restante <b>{remaining}</b>
-            </span>
-          </>
-        )}
-      </div>
-    </div>
+    <li>
+      <button
+        type="button"
+        aria-current={current ? "step" : undefined}
+        aria-label={`Questão ${index + 1}, ${state}`}
+        data-answered={choice ? "" : undefined}
+        onClick={select}
+      >
+        <span>{padded(index + 1)}</span>
+        <b className="question-bubble">{choice}</b>
+      </button>
+    </li>
   );
 }

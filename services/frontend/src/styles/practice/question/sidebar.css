@@ -1,109 +1,47 @@
-.pr-sidebar {
-  display: grid;
-  gap: 20px;
-}
-.pr-sidebar .pr-card + .pr-card {
-  margin: 0;
-}
-.pr-model-grid .pr-sidebar .pr-card {
-  overflow: hidden;
-}
-.pr-question-grid .pr-sidebar .pr-card:not(.pr-exam-note) {
-  overflow: clip;
+.pr-notes textarea {
+  width: 100%;
+  min-height: 132px;
+  font-size: var(--size-small);
 }
 
-.practice .pr-sidebar h2 {
+.pr-notes textarea[readonly] {
+  color: var(--text-faint);
+}
+
+.pr-block-body > .notice {
   margin: 0;
-  padding: 14.4px 16.8px;
-  gap: 9.6px;
-  letter-spacing: -0.012em;
-  color: var(--ink);
-  font:
-    670 17.6px / 1.4 Inter,
-    sans-serif;
-  background: #edf3ff;
-  border-bottom: 1px solid #ccdaef;
 }
-.pr-sidebar h2 > svg {
-  width: 1.92em;
-  height: 1.92em;
-  padding: 6.4px;
-  border: 1px solid #bdceec;
-  border-radius: 8px;
-  background: white;
-  color: #355ba7;
+
+.pr-block-body > .button {
+  width: 100%;
 }
-.pr-sidebar .pr-pad {
-  display: grid;
-  gap: 12.8px;
-  padding: 14.4px 16.8px 16.8px;
+
+.pr-fold > summary {
+  list-style: none;
+  cursor: pointer;
+  transition: background-color var(--tint-time) var(--ease-out);
 }
-.pr-sidebar .pr-pad textarea {
-  padding: 10.88px 12.8px;
-  font-size: 14.56px;
-  line-height: 1.6;
-  border-color: #bacce6;
-  background: #fafcff;
-  box-shadow: none;
-}
-.pr-sidebar .pr-pad textarea::placeholder {
-  color: #536989;
-}
-.pr-sidebar [role="status"]:empty {
+
+.pr-fold > summary::-webkit-details-marker {
   display: none;
 }
-.pr-exam-note {
-  padding: 17.6px;
-  display: grid;
-  gap: 10.4px;
-  background: #f9fbff;
+
+.pr-fold > summary:hover {
+  background: var(--overlay);
 }
-.pr-exam-heading {
-  display: flex;
-  align-items: center;
-  gap: 12.48px;
-  margin-bottom: 4px;
+
+.pr-fold > summary:focus-visible {
+  outline-offset: -2px;
 }
-.pr-exam-heading i {
-  display: grid;
-  place-items: center;
-  flex: 0 0 42.4px;
-  height: 49.6px;
-  border: 1px solid #b1c5ed;
-  border-left: 4px solid #496ab3;
-  border-radius: 6px 10px 10px 6px;
-  background: #e0ebff;
-  color: #375a9a;
+
+.pr-fold:not([open]) > summary {
+  border-bottom-color: transparent;
 }
-.pr-exam-heading strong {
-  display: block;
-  font:
-    730 17.28px / 1.3 Inter,
-    sans-serif;
+
+.pr-fold > summary > svg {
+  color: var(--text-faint);
+  transition: rotate var(--duration-base) var(--ease-snap);
 }
-.pr-exam-heading p {
-  margin: 3.52px 0 0;
-  font:
-    440 14.4px / 1.45 Inter,
-    sans-serif;
-  color: #47577a;
-}
-.practice .pr-sidebar .pr-button {
-  min-height: 42px;
-}
-.pr-sidebar .pr-button:disabled {
-  color: #54627a;
-  background: #eef3fb;
-  border-color: #b9cbe6;
-  box-shadow: 0 2px 0 #c7d5ea;
-}
-.practice .pr-sidebar .pr-pad > button {
-  min-height: 46px;
-  border-radius: 8px;
-  font:
-    760 13.28px / 1.2 Inter,
-    sans-serif;
-}
-.practice .pr-sidebar .pr-exam-note a.pr-button {
-  min-height: 42px;
+.pr-fold[open] > summary > svg {
+  rotate: 180deg;
 }

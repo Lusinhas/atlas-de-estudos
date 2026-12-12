@@ -1,56 +1,88 @@
-import type { LucideIcon } from "lucide-react";
-import { type ReactNode, useEffect, useRef } from "react";
+import { createContext, type ReactNode, useContext, useEffect, useRef } from "react";
+import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 
-export function IdentityBack({ login }: { login?: string }) {
+interface PanelProps {
+  title: string;
+  icon?: string;
+  confirmed?: boolean;
+  back?: string;
+  step?: string;
+  description?: ReactNode;
+  children: ReactNode;
+}
+
+export const IdentityFrame = createContext<"page" | "dialog">("page");
+
+export function IdentityBack({ href }: { href: string }) {
   return (
-    <a className="identity-back" href={login ?? "/"}>
-      <Icon name="back" size={16} />
-      {login ? "Voltar para o login" : "Voltar ao início"}
-    </a>
+    <nav className="identity-trail" aria-label="Retorno">
+      <a className="identity-back" href={href}>
+        <Icon name="back" size={16} />
+        {href === "/" ? "Voltar ao início" : "Voltar para a entrada"}
+      </a>
+    </nav>
   );
 }
 
-export function IdentityPanel({
-  title,
-  icon: Emblem,
-  backToLogin,
-  step,
-  children,
-}: {
-  title: string;
-  icon: LucideIcon;
-  backToLogin?: string;
-  step?: string;
-  children: ReactNode;
-}) {
-  const heading = useRef<HTMLHeadingElement>(null);
+export function IdentityPanel(props: PanelProps) {
+  const { title, back, step, description, children } = props;
+  const dialog = useContext(IdentityFrame) === "dialog";
+  const frame = useTitle(title, !dialog);
+  const Heading = dialog ? "h2" : "h1";
+  const head = (
+    <>
+      {back && !(dialog && back === "/") && <IdentityBack href={back} />}
+      <header
+        className="identity-head graph-paper"
+        data-confirmed={props.confirmed || undefined}
+      >
+        <span className="identity-mark" aria-hidden="true">
+          <Icon name={props.icon ?? "lesson"} size={24} />
+        </span>
+        <Heading id={dialog ? "access-title" : "identity-title"} tabIndex={-1}>
+          {title}
+        </Heading>
+        {description && <p>{description}</p>}
+      </header>
+      <div className="identity-content">
+        <div className="identity-step" key={step ?? title}>
+          {children}
+        </div>
+      </div>
+    </>
+  );
+
+  return dialog ? (
+    <div className="identity-card access-panel">{head}</div>
+  ) : (
+    <div ref={frame} className="wrap page identity">
+      <div className="identity-card">{head}</div>
+    </div>
+  );
+}
+
+function useTitle(title: string, page: boolean) {
+  const { name } = useSite();
+  const frame = useRef<HTMLDivElement>(null);
   const previous = useRef(title);
 
   useEffect(() => {
-    document.title = `${title} · Atlas de Estudos`;
-    if (title !== previous.current) {
-      heading.current?.focus({ preventScroll: true });
-      previous.current = title;
+    if (!page) {
+      return;
     }
-  }, [title]);
 
-  return (
-    <div className="wrap identity identity-flow">
-      {backToLogin && <IdentityBack login={backToLogin} />}
-      <section className="panel identity-panel" aria-labelledby="identity-title">
-        <header className="identity-heading">
-          <span aria-hidden="true">
-            <Emblem size={26} strokeWidth={1.8} />
-          </span>
-          <h1 id="identity-title" ref={heading} tabIndex={-1}>
-            {title}
-          </h1>
-        </header>
-        <div className="identity-panel-content identity-step" key={step ?? title}>
-          {children}
-        </div>
-      </section>
-    </div>
-  );
+    document.title = `${title} · ${name}`;
+
+    if (title === previous.current) {
+      return;
+    }
+
+    frame.current?.querySelector<HTMLElement>("#identity-title")?.focus({
+      preventScroll: true,
+    });
+    previous.current = title;
+  }, [title, page, name]);
+
+  return frame;
 }

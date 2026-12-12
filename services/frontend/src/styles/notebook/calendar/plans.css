@@ -1,0 +1,13 @@
+.nb-plan + .nb-plan {
+  border-top: 1px solid var(--line-strong);
+}
+
+.nb-plans > .nb-notice + .nb-plan {
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 720px) {
+  .nb-plans > .sheet-foot > .button {
+    flex: 1 1 100%;
+  }
+}

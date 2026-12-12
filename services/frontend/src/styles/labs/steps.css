@@ -1,0 +1,48 @@
+:is(.st-lab-step, .st-polynomial-step)[data-changed] {
+  animation: atlas-fade var(--duration-base) var(--ease-out);
+}
+
+.st-lab-step {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+.st-lab-step dl {
+  margin: 0;
+}
+
+.st-lab-step dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--space-1) var(--space-4);
+  padding-block: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
+.st-lab-step dt,
+.st-lab-step dd {
+  margin: 0;
+}
+
+.st-lab-step dt {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.st-lab-interpretation {
+  display: grid;
+  gap: var(--space-1);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+
+.st-lab-interpretation p {
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .st-lab-step dl > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

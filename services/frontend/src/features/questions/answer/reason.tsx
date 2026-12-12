@@ -1,31 +1,40 @@
-import { BookmarkPlus } from "lucide-react";
-import { useState } from "react";
-import { saveReason } from "~/features/notebook/local";
+import { type Dispatch, type SetStateAction, useEffect, useRef, useState } from "react";
 import { reasons } from "~/features/notebook/shared";
-import { Toast } from "~/ui/elements";
+import { followRecords, readAttempt, saveReason } from "~/features/sync/local";
+import { Icon, Toast } from "~/ui/elements";
+import { signedIn } from "~/ui/session";
 
 export function Reason({ id }: { id: string }) {
   const [reason, set] = useState("");
+  const [saved, keep] = useSavedReason(id, set);
   const [notice, show] = useState<{ message: string; tone?: "error" }>();
   const [pending, busy] = useState(false);
+  const writing = useRef(false);
 
   async function save() {
+    if (writing.current || reason === saved) {
+      return;
+    }
+
+    writing.current = true;
     busy(true);
     show(undefined);
 
     try {
       await saveReason(id, reason);
+      keep(reason);
       show({ message: "Motivo salvo." });
     } catch {
       show({ message: "Não foi possível salvar o motivo.", tone: "error" });
     } finally {
+      writing.current = false;
       busy(false);
     }
   }
 
   return (
     <div className="pr-classification">
-      <fieldset className="pr-reason" disabled={pending}>
+      <fieldset className="pr-reason" aria-busy={pending}>
         <legend>Por que você errou?</legend>
         <div className="pr-reason-choices">
           {Object.entries(reasons).map(([value, label]) => (
@@ -35,6 +44,7 @@ export function Reason({ id }: { id: string }) {
                 name={`reason-${id}`}
                 value={value}
                 checked={reason === value}
+                disabled={pending}
                 onChange={() => {
                   set(value);
                   show(undefined);
@@ -46,13 +56,16 @@ export function Reason({ id }: { id: string }) {
         </div>
         <div className="pr-reason-save">
           <button
-            className="pr-button"
+            className="button small"
             type="button"
-            disabled={!reason || pending}
+            disabled={!reason}
+            aria-disabled={pending || reason === saved}
             onClick={save}
           >
-            <BookmarkPlus size={16} aria-hidden="true" />
-            {pending ? "Salvando…" : "Salvar motivo"}
+            <Icon name="later" size={16} />
+            <span key={pending ? "pending" : "idle"} className="arrive">
+              {pending ? "Salvando…" : "Salvar motivo"}
+            </span>
           </button>
           <Toast
             message={notice?.message ?? ""}
@@ -63,4 +76,34 @@ export function Reason({ id }: { id: string }) {
       </fieldset>
     </div>
   );
+}
+
+function useSavedReason(id: string, choose: Dispatch<SetStateAction<string>>) {
+  const [saved, keep] = useState("");
+
+  useEffect(() => {
+    if (!signedIn()) {
+      return;
+    }
+
+    return followRecords(
+      () => storedReason(id),
+      (value) => {
+        if (value) {
+          keep(value);
+          choose((current) => current || value);
+        }
+      },
+    );
+  }, [id, choose]);
+
+  return [saved, keep] as const;
+}
+
+async function storedReason(id: string) {
+  try {
+    return (await readAttempt(id))?.reason ?? "";
+  } catch {
+    return "";
+  }
 }

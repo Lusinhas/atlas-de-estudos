@@ -1,98 +1,86 @@
+import type { ReactElement } from "react";
 import type { PageProps } from "~/application/routing";
-import { Audit } from "~/features/editor/history";
-import { EditorTabs, sections } from "~/features/editor/navigation";
-import { Catalog, Hints, RecordForm } from "~/features/editor/records";
-import { Account, type EditorState, Login, resources } from "~/features/editor/session";
-import { Students } from "~/features/editor/students";
-import { Transfer } from "~/features/editor/transfer";
-import { PageHeader } from "~/ui/elements";
-import { Dashboard, EditorAccount } from "./dashboard";
-import { Utilities } from "./utilities";
+import {
+  Audit,
+  Exports,
+  Imports,
+  Policies,
+  SiteIdentity,
+  SiteSections,
+  Students,
+} from "~/features/admin";
+import { RecordForm } from "~/features/editor/detail";
+import { Hints } from "~/features/editor/hints";
+import { Overview } from "~/features/editor/overview";
+import { Catalog } from "~/features/editor/records";
+import { type EditorState, resources } from "~/features/editor/session";
+import { Utilities } from "~/features/editor/utilities";
+import { Account, Login } from "~/features/identity/staff";
+import { Shell } from "./shell";
+
+type View = (state: EditorState, token: string) => ReactElement | null;
+
+const tools: Record<string, View> = {
+  "": (state) => <Overview state={state} />,
+  auditoria: (state) => <Audit state={state} />,
+  estudantes: (state, token) =>
+    state.students ? (
+      <Students
+        catalog={state.students}
+        token={token}
+        term={state.term}
+        verifying={state.settings?.emailVerificationRequired ?? true}
+      />
+    ) : null,
+  politicas: (state, token) =>
+    state.settings ? <Policies settings={state.settings} token={token} /> : null,
+  secoes: (state, token) =>
+    state.sections ? <SiteSections sections={state.sections} token={token} /> : null,
+  identidade: (state, token) =>
+    state.identity ? <SiteIdentity identity={state.identity} token={token} /> : null,
+  transferir: (_, token) => (
+    <>
+      <Imports token={token} />
+      <Exports token={token} />
+    </>
+  ),
+  conta: (state) => <Account state={state} />,
+};
 
 export function Editor({ data }: PageProps) {
   const state = data as EditorState;
-  const { section, token, mode, id } = state;
-  if (!token) {
+
+  if (!state.token) {
     return <Login />;
   }
 
-  const home = !section;
-  const description = home
-    ? "Administre os conteúdos e as publicações do Atlas."
-    : sections[section as keyof typeof sections]?.[2];
-
-  return (
-    <div className="wrap page editor editor-shell">
-      <nav className="crumb" aria-label="Caminho da página">
-        <a href="/">Início</a>
-        <span aria-hidden="true">/</span>
-        {home ? (
-          <span>Administração</span>
-        ) : (
-          <a href={id ? `/admin/${section}` : "/admin"}>
-            {id ? resources[section]?.[1] : "Área editorial"}
-          </a>
-        )}
-      </nav>
-      {!home && <EditorAccount state={state} compact />}
-      {mode !== "pistas" && (
-        <PageHeader
-          title={heading(state)}
-          image={home ? "/art/sections/questions.webp" : undefined}
-          description={description}
-        >
-          {section === "estudantes" && (
-            <a className="button" href="#estudantes">
-              Ver contas de estudantes
-            </a>
-          )}
-        </PageHeader>
-      )}
-      {!home && <EditorTabs state={state} />}
-      {home ? (
-        <Dashboard state={state} />
-      ) : section === "auditoria" ? (
-        <Audit state={state} />
-      ) : section === "estudantes" && state.students ? (
-        <Students catalog={state.students} token={token} term={state.term} />
-      ) : section === "transferir" ? (
-        <Transfer token={token} />
-      ) : section === "conta" ? (
-        <Account token={token} />
-      ) : mode === "pistas" ? (
-        <Hints state={state} />
-      ) : id && resources[section] ? (
-        <RecordForm state={state} />
-      ) : resources[section] ? (
-        <Catalog state={state}>
-          <Utilities state={state} />
-        </Catalog>
-      ) : (
-        <a href="/admin">Voltar à área editorial</a>
-      )}
-    </div>
-  );
+  return <Shell state={state}>{content(state, state.token)}</Shell>;
 }
 
-function heading(state: EditorState) {
+function content(state: EditorState, token: string) {
+  const view = tools[state.section];
+
+  if (view) {
+    return view(state, token);
+  }
+
   if (state.mode === "pistas") {
-    return `Questão ${String(state.item?.number ?? "")}`;
+    return <Hints state={state} />;
   }
 
-  if (state.section === "auditoria") {
-    return "Auditoria";
+  if (!resources[state.section]) {
+    return (
+      <a className="button" href="/admin">
+        Voltar à área editorial
+      </a>
+    );
   }
 
-  if (state.section === "estudantes") {
-    return "Contas e acesso";
-  }
-
-  if (state.section === "transferir") {
-    return "Importação e exportação";
-  }
-
-  return (
-    resources[state.section]?.[1] ??
-    (state.section ? "Conta editorial" : "Administração do Atlas")
+  return state.id ? (
+    <RecordForm state={state} />
+  ) : (
+    <Catalog state={state}>
+      <Utilities state={state} />
+    </Catalog>
   );
 }

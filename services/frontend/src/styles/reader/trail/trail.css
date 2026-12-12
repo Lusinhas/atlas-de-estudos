@@ -1,0 +1,64 @@
+.st-trail {
+  position: sticky;
+  top: var(--sticky-top);
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  min-width: 0;
+  max-height: calc(100dvh - var(--sticky-top) - var(--space-4));
+  margin: calc(-1 * var(--space-1));
+  padding: var(--space-1);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.st-trail-bar {
+  height: 4px;
+  background: var(--line);
+  box-shadow: none;
+}
+
+.st-trail-stages {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.st-trail-stages[data-ink]::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: var(--ink-w);
+  height: var(--ink-h);
+  border-radius: var(--radius-l);
+  background: var(--choice);
+  translate: var(--ink-x) var(--ink-y);
+}
+
+.st-trail-stages[data-ink="ready"]::before {
+  transition:
+    translate var(--duration-slow) var(--ease-snap),
+    width var(--duration-slow) var(--ease-snap),
+    height var(--duration-slow) var(--ease-snap);
+}
+
+.st-trail-stages:not([data-ink]) > li[data-current] {
+  background: var(--choice);
+}
+
+:root[data-motion="paused"] .st-trail-stages::before {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .st-trail-stages::before {
+    transition: none;
+  }
+}

@@ -1,4 +1,4 @@
-import type { Element, ElementContent, Root } from "hast";
+import type { Element, ElementContent, Root, RootContent } from "hast";
 import rehypeKatex from "rehype-katex";
 import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
@@ -11,6 +11,8 @@ const syntax = [remarkGfm, remarkMath];
 const notation = [inline, rehypeKatex];
 const previews = [...notation, groupMath];
 const reading = [...notation, () => groupMath(true)];
+const opening = /[([{“‘"«]+$/u;
+const closing = /^[,.;:!?…)\]}”’"»]+/u;
 
 export function Formula({ groupInline, ...props }: Props & { groupInline?: boolean }) {
   return (
@@ -41,22 +43,38 @@ function groupMath(inlineOnly = false) {
         return;
       }
 
-      const math = span("inline-formula", [child]);
-      const next = parent.children[index + 1];
-      const suffix = next?.type === "text" && next.value.match(/^[,.;:!?…)\]]+/u)?.[0];
-      parent.children[index] = math;
-
-      if (suffix && next.type === "text") {
-        parent.children[index] = span("formula-suffix", [
-          math,
-          { type: "text", value: suffix },
-        ]);
-        next.value = next.value.slice(suffix.length);
-      }
+      parent.children[index] = glue(parent.children, index, child);
     });
   }
 
   return group;
+}
+
+function glue(siblings: readonly RootContent[], index: number, formula: Element) {
+  const math = span("inline-formula", [formula]);
+  const before = siblings[index - 1];
+  const after = siblings[index + 1];
+  const parts: ElementContent[] = [math];
+
+  if (before?.type === "text") {
+    const prefix = before.value.match(opening)?.[0] ?? "";
+    before.value = before.value.slice(0, before.value.length - prefix.length);
+    parts.unshift({ type: "text", value: prefix });
+  }
+
+  if (after?.type === "text") {
+    const suffix = after.value.match(closing)?.[0] ?? "";
+    after.value = after.value.slice(suffix.length);
+    parts.push({ type: "text", value: suffix });
+  }
+
+  const glued = parts.some((part) => part.type === "text" && part.value);
+
+  return glued ? span("formula-glue", parts.filter(filled)) : math;
+}
+
+function filled(part: ElementContent) {
+  return part.type !== "text" || part.value !== "";
 }
 
 function span(className: string, children: ElementContent[]): Element {

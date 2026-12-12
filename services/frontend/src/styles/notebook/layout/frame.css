@@ -1,0 +1,25 @@
+.nb-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--gap-box);
+  min-width: 0;
+}
+
+.nb-main:has(> .settings-section) {
+  gap: 0;
+}
+
+.notebook .settings-page > .nb-sync {
+  margin-bottom: var(--gap-box);
+}
+
+@media (max-width: 720px) {
+  .notebook .settings-head-actions {
+    flex: 1 1 100%;
+  }
+
+  .notebook .settings-head-actions > .button {
+    flex: 1 1 auto;
+  }
+}

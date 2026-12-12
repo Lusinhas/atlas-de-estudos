@@ -1,7 +1,7 @@
 import { expect } from "@playwright/test";
-import { learner, sessionCookie } from "~/features/identity/fixture";
+import { learner, sessionCookie } from "~/platform/accounts";
 import { test } from "~/platform/mail/site";
-import { openLink, requestLink } from "./index";
+import { dismissToast, expectFreshSecurity, openLink, requestLink } from "./index";
 
 test.use({ trace: "off", video: "off", screenshot: "off" });
 
@@ -20,13 +20,13 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.getByRole("link", { name: "Entrar", exact: true }).click();
     await page.getByRole("link", { name: "Esqueci minha senha" }).click();
     const back = page
-      .getByRole("main")
-      .getByRole("link", { name: "Voltar para o login" });
-    await expect(back).toHaveClass("identity-back");
-    await expect(back).toHaveAttribute("href", "/?conta=entrar");
+      .getByRole("dialog", { name: "Recuperar senha" })
+      .getByRole("link", { name: "Voltar para a entrada" });
+    await expect(back).toHaveClass(/\bidentity-back\b/);
+    await expect(back).toHaveAttribute("href", "/?acesso=entrar");
     const link = await requestLink(page, site, email);
     await back.click();
-    await expect(page).toHaveURL(`${origin}/?conta=entrar`);
+    await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
 
     const token = link.hash.slice(1);
     let disclosed = false;
@@ -45,18 +45,12 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await page.getByRole("button", { name: "Redefinir senha" }).click();
     expect((await completed).status()).toBe(200);
     await expect(page.getByRole("status")).toContainText("Senha alterada");
-    await expect(page).toHaveURL(`${origin}/?conta=entrar`);
+    await expect(page).toHaveURL(`${origin}/?acesso=entrar`);
     const toast = page.locator(".toast");
     await expect(toast).toHaveCSS("position", "fixed");
     await expect(toast).toHaveCSS("animation-name", "none");
 
-    const close = page.getByRole("button", { name: "Fechar aviso" });
-    const emailField = page.getByLabel("E-mail", { exact: true });
-    await emailField.focus();
-    await close.focus();
-    await close.press("Escape");
-    await expect(emailField).toBeFocused();
-    await expect(toast).toHaveCount(0);
+    await dismissToast(page, toast);
 
     await page.reload();
     await expect(
@@ -69,14 +63,9 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
     await expect(remember).not.toBeChecked();
     await remember.check();
 
-    const factors = page.waitForResponse(
-      (res) => new URL(res.url()).pathname === "/api/student/mfa",
-    );
     await page.getByRole("button", { name: "Entrar", exact: true }).click();
-    const response = await factors;
-    expect(response.status()).toBe(200);
-    expect(await response.json()).toEqual({ totp: false, passkeys: [] });
-    await expect(page.getByText(/ainda não cadastrou um segundo método/)).toBeVisible();
+    await expect(page.locator("html")).toHaveAttribute("data-session", "student");
+    await expectFreshSecurity(page, origin);
 
     const cookie = await sessionCookie(page);
     expect(cookie).toMatchObject({
@@ -86,6 +75,7 @@ test("o estudante recupera a senha pelo endereço enviado e retorna à conta", a
       sameSite: "Lax",
     });
     expect(cookie?.expires).toBeGreaterThan(Date.now() / 1000);
+    await page.goto(`${origin}/conta`);
     await page.getByRole("button", { name: "Sair da conta" }).click();
     await expect(
       page.getByRole("button", { name: "Entrar", exact: true }),

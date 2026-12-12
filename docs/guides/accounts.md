@@ -1,86 +1,176 @@
-# Contas e acesso ao Atlas
+# Contas e acesso
 
-Uma instalação nova exige login para ler o acervo. O cadastro público e a confirmação de e-mail começam desativados. A página **Início** mostra a apresentação completa do Atlas a qualquer visitante. Selecione **Entrar** no cabeçalho para acessar sua conta. Ao abrir uma aula ou questão protegida, você volta ao material escolhido depois de entrar. Links diretos para aulas, questões e mídias também exigem sessão. O Swagger descreve as operações de integração do acervo e segue a mesma política de acesso.
+Este guia explica como funcionam as contas do Atlas. A primeira parte serve para quem estuda: entrar, escolher a senha, recuperar o acesso e proteger a conta. A segunda parte serve para quem administra uma instalação: decidir quem pode ler, quem pode criar conta e quem pode editar o acervo.
 
-## Identificar minha conta
+## Como o acesso funciona
 
-Em **Minha conta → Nome de usuário**, escolha um identificador de 3 a 32 caracteres. Use letras de A a Z, números, pontos, hífens e sublinhados. A grafia escolhida aparece no perfil. O Atlas considera `Ana.42` e `ana.42` o mesmo nome. Ao trocar ou remover um nome, ele fica disponível para outra conta. Para remover o identificador, apague o campo e salve. O acesso à plataforma continua usando e-mail e senha.
+Uma instalação nova é **restrita**: só quem tem conta lê o acervo. A página **Início** continua aberta a qualquer visitante e apresenta o Atlas.
 
-## Administrar o acesso
+- Para entrar, use **Entrar** na barra superior e informe seu e-mail e sua senha.
+- Se você tentou abrir uma aula ou questão antes de entrar, o Atlas leva você de volta a ela depois da entrada.
+- Links diretos para aulas, questões, imagens e a documentação da API também pedem a entrada.
+- O cadastro público e a confirmação de e-mail começam desligados. Quem administra pode ligá-los.
 
-No modo restrito, entre pelo **Início** com o e-mail e a senha da sua conta. A mesma sessão libera o painel `/admin` para os cargos autorizados.
+Cada conta tem um cargo:
 
-| Cargo | Permissões |
+| Cargo | O que pode fazer |
 | --- | --- |
-| Estudante | Acessar o acervo e usar os recursos de estudo. |
-| Editor | Acessar o acervo e editar conteúdo no painel. |
-| Administrador | Editar conteúdo, gerir contas e cargos e mudar a política de acesso. |
+| Estudante | Ler o acervo e usar os recursos de estudo. |
+| Editor | Ler o acervo e editar o conteúdo na **Área editorial**. |
+| Administrador | Editar o conteúdo, criar contas, mudar cargos e mudar as regras de acesso. |
 
-No painel administrativo, abra o menu da conta e selecione **Contas e acesso**. Em **Acesso à plataforma**, marque **Permitir que estudantes criem contas** para abrir o cadastro no site. Todo cadastro feito pelo visitante recebe o cargo **Estudante**. Com o cadastro fechado, use **Criar conta de estudante** no painel para cadastrar uma pessoa. A troca de cargo ou a desativação encerra as sessões daquela conta.
+## Para quem estuda
 
-Para abrir o cadastro pela configuração do ambiente, use `ATLAS_STUDENT_REGISTRATION_OPEN=1` no Worker do backend. Em desenvolvimento, inicie com `ATLAS_STUDENT_REGISTRATION_OPEN=1 make dev`. Para publicar pelo GitHub Actions, adicione a variável ao ambiente `production` e execute o fluxo de publicação. Use `0` para fechar o cadastro. Qualquer valor preenchido bloqueia a opção no painel. Para voltar à preferência salva, deixe a variável vazia ou remova-a da configuração. O Atlas conserva a preferência salva e continua aplicando a política de confirmação de e-mail.
+### Quero escolher um nome de usuário
 
-Quando o cadastro exige confirmação, o site abre **Confira seu e-mail**. Quem acabou de se cadastrar pode solicitar outro envio nessa tela. O endereço fica apenas na memória da aba até sair desse fluxo ou recarregar a página.
+1. Abra **Minha conta** e vá para **Perfil**.
+2. Em **Nome de usuário**, escreva de 3 a 32 caracteres. Use letras de A a Z, números, pontos, hífens e sublinhados.
+3. Salve. O nome aparece no seu perfil do jeito que você escreveu.
 
-Desmarque **Exigir login para acessar o acervo** para permitir leitura anônima. Nesse modo, o painel usa as credenciais editoriais próprias, definidas no provisionamento. Para voltar ao modo restrito, mantenha pelo menos um administrador ativo, com o e-mail confirmado se essa política estiver ligada. Antes de salvar, confirme que consegue entrar com essa conta.
+O Atlas não diferencia maiúsculas de minúsculas: `Ana.42` e `ana.42` são o mesmo nome. Para remover o nome, apague o campo e salve. Um nome trocado ou removido fica livre para outra pessoa. Você continua entrando com e-mail e senha.
 
-Para usar o modo aberto pela configuração do ambiente, defina `ATLAS_STUDENT_ACCESS_REQUIRED=0` no Worker do backend. Em desenvolvimento, inicie com `ATLAS_STUDENT_ACCESS_REQUIRED=0 make dev`. No GitHub Actions, adicione a variável ao ambiente `production` e execute o fluxo de publicação. Use `1` para exigir login. Qualquer valor preenchido bloqueia a opção no painel. Para voltar à preferência salva, deixe a variável vazia ou remova-a da configuração. O modo aberto libera a leitura do acervo e continua exigindo credenciais editoriais no painel.
+### Quero criar uma senha que o Atlas aceite
 
-## Escolher uma nova senha
+- Use pelo menos 15 caracteres. Espaços no começo e no fim não contam.
+- O limite é de 512 bytes, o que cabe uma frase bem longa.
+- Pode colar a senha, usar um gerenciador de senhas, letras acentuadas e espaços.
+- Evite senhas comuns, números no fim de uma palavra, sequências do teclado, repetições e qualquer parte do seu e-mail.
 
-Use uma frase única ou uma senha gerada pelo seu gerenciador. O Atlas pede pelo menos 15 caracteres, sem contar espaços nas extremidades, e aceita até 512 bytes em UTF-8. Você pode colar o texto e usar letras acentuadas, espaços e outros caracteres Unicode.
+Uma frase longa que só você conhece, ou uma senha criada pelo gerenciador, costuma funcionar bem. A regra vale para o cadastro, para a troca de senha, para a recuperação e para as contas criadas pela equipe. Uma senha antiga continua valendo até você trocá-la.
 
-O cadastro, a criação pelo painel, a troca e a recuperação usam a mesma verificação local. Evite senhas comuns com números no fim, sequências de teclado, repetições e o identificador da sua conta, incluindo o e-mail ou a parte antes do `@`. Sua senha atual continua funcionando até você trocá-la.
+### Quero continuar conectado
 
-## Lembrar o login
+Na tela de entrada, marque **Lembrar de mim**. Assim a sessão continua mesmo se você fechar e abrir o navegador.
 
-Na entrada, marque **Lembrar de mim** para manter a sessão ao fechar e reabrir o navegador, até completar oito horas após concluir o login. A opção começa desmarcada. Nesse caso, o navegador recebe um cookie de sessão e pode preservá-lo se tiver restauração de abas ativa. O limite de oito horas vale nos dois casos. Enquanto a segunda etapa estiver pendente, o login tem cinco minutos para ser concluído e o cookie continua sendo de sessão.
+- A sessão dura no máximo oito horas depois da entrada, com ou sem essa opção.
+- Sem a opção, a sessão termina quando o navegador fecha. Alguns navegadores que restauram as abas podem mantê-la aberta.
+- Se a conta tem segunda etapa, você tem cinco minutos para concluí-la depois de digitar a senha.
 
-## Confirmar endereços de e-mail
+### Quero confirmar meu e-mail
 
-No Worker do backend, use `ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED=1` para exigir confirmação ou `0` para dispensá-la. Um valor preenchido bloqueia essa opção no painel. Deixe a variável vazia ou ausente para voltar à preferência salva. No GitHub Actions, configure-a no ambiente `production`.
+Algumas instalações pedem que você confirme o endereço depois do cadastro. Nesse caso:
 
-1. No painel da Cloudflare, configure o **Email Sending** e verifique o domínio do remetente. No plano gratuito, o serviço só envia para destinatários verificados na Cloudflare. Para cadastrar estudantes com endereços arbitrários, use o plano pago.
-2. Configure `STUDENT_EMAIL_FROM` com o endereço autorizado e `WEB_DOMAIN` com a origem HTTPS do frontend. No GitHub Actions, use as variáveis do ambiente `production`. A publicação configura o binding `STUDENT_EMAIL` e fornece a origem ao Worker do backend.
-3. No painel do Atlas, marque **Exigir verificação de e-mail** e use **Salvar configurações**. Em modo restrito, mantenha um administrador já confirmado. Confira o fluxo com um destinatário aceito pelo plano.
+1. Depois do cadastro, o Atlas mostra a tela **Confira seu e-mail**.
+2. Abra a mensagem que chegou e siga o link em até 30 minutos. Se não encontrar, confira a caixa de spam.
+3. Se a mensagem não chegou, use **Reenviar e-mail** na mesma tela. O Atlas só lembra o endereço enquanto essa tela estiver aberta. Se você recarregar a página ou sair dela, peça ajuda à equipe da instalação.
 
-O link abre o **Início** e leva o código no fragmento, depois de `#`. O navegador não envia esse fragmento ao pedir a página ao servidor. O código vence em 30 minutos e a confirmação invalida os demais links emitidos para aquela conta. Para pedir outro link, use **Reenviar e-mail de verificação** na entrada.
+Enquanto o e-mail não for confirmado, a entrada mostra “Confirme o seu e-mail para entrar.”. Cada link funciona uma vez. Ao confirmar, os outros links enviados para a mesma conta deixam de valer.
 
-Se a confirmação estiver ativa e faltar o binding, o remetente ou a origem, o cadastro público e a criação pelo painel ficam bloqueados antes de gravar a conta. Se o envio falhar depois de a conta ser criada, ela permanece pendente. Restabeleça a entrega e peça o reenvio.
+### Esqueci minha senha
+
+O botão **Esqueci minha senha** só aparece se a instalação estiver configurada para enviar e-mails. Se ele não aparecer, peça à equipe da instalação para redefinir sua senha e troque-a depois em **Minha conta**.
+
+1. Na tela de entrada, selecione **Esqueci minha senha** e informe o e-mail da conta.
+2. A tela confirma o pedido sempre do mesmo jeito, mesmo que o endereço não exista. Se a mensagem não chegar, espere alguns minutos antes de pedir outra.
+3. Abra a mensagem com o assunto “Atlas: redefina sua senha” e siga o link em até 15 minutos. O começo do assunto é o nome da instalação, que pode ser outro.
+4. Escolha a nova senha.
+5. Se você usa um aplicativo autenticador, digite o código de seis dígitos do Atlas. Isso vale mesmo se também tiver uma passkey. Se usa só uma passkey, confirme com ela quando o navegador pedir. Se não usa segunda etapa, o link basta.
+6. Salve e entre de novo com a nova senha.
+
+Depois da troca, o Atlas encerra suas sessões em outros aparelhos e cancela os outros links de recuperação. A segunda etapa continua cadastrada. Se o aplicativo ainda mostrar o código que você acabou de usar, espere o próximo para entrar.
+
+Se o link vencer, peça outro em **Esqueci minha senha**. Cadastrar ou remover uma passkey ou um autenticador também cancela os links enviados antes. Se a instalação parar de enviar e-mails, os links já enviados ficam suspensos e voltam a funcionar se o envio voltar dentro do prazo de cada um.
+
+### Quero proteger a conta com uma segunda etapa
+
+A segunda etapa pede uma prova extra depois da senha. Assim, quem descobrir sua senha ainda não consegue entrar.
+
+1. Abra **Minha conta** e vá para **Segurança**.
+2. Em verificação em duas etapas, cadastre uma **passkey**, que usa a digital, o rosto ou o PIN do aparelho, ou um **aplicativo autenticador**, que mostra códigos de seis dígitos que mudam a cada instante. Você pode cadastrar os dois.
+3. Nas próximas entradas, digite a senha e depois confirme com um dos métodos cadastrados.
+
+## Para quem administra
+
+As regras de acesso ficam na **Área editorial**, que você abre pelo menu da conta, no pé do menu lateral. Na área editorial, o grupo **Acesso** tem duas páginas:
+
+- **Contas**: criar contas, mudar o cargo e desativar uma conta.
+- **Políticas de acesso**: a caixa **Acesso à plataforma**, com as chaves de cadastro, de login e de confirmação de e-mail, e o botão **Salvar configurações**.
+
+### Quero criar a conta de uma pessoa
+
+1. Na área editorial, abra **Acesso → Contas**.
+2. Em **Criar conta**, informe o e-mail, o cargo e uma senha inicial. Funciona mesmo com o cadastro público fechado.
+3. Passe a senha à pessoa por um canal seguro e peça que ela a troque em **Minha conta**.
+
+Mudar o cargo ou desativar uma conta encerra todas as sessões daquela conta.
+
+### Quero deixar os estudantes criarem a própria conta
+
+1. Abra **Acesso → Políticas de acesso**.
+2. Ligue **Permitir que estudantes criem contas** e use **Salvar configurações**.
+
+Quem se cadastra pelo site sempre recebe o cargo **Estudante**. Com o cadastro fechado, só a equipe cria contas.
+
+### Quero deixar o acervo aberto para visitantes
+
+1. Abra **Acesso → Políticas de acesso**.
+2. Desligue **Exigir entrada para acessar o acervo** e use **Salvar configurações**.
+
+No modo aberto, qualquer pessoa lê o acervo. A área editorial passa a usar uma credencial editorial própria, criada junto com o primeiro administrador. A equipe entra por **Mais → Acesso da equipe**.
+
+Para voltar ao modo restrito, mantenha pelo menos um administrador ativo, com o e-mail confirmado se a confirmação estiver ligada. Antes de salvar, confira se você consegue entrar com essa conta.
+
+### Quero exigir a confirmação de e-mail
+
+A confirmação depende do envio de e-mails pela Cloudflare. Configure o envio antes de ligar a opção.
+
+1. No painel da Cloudflare, configure o **Email Sending** e verifique o domínio do remetente. No plano gratuito, o serviço só envia para destinatários verificados na própria Cloudflare. Para aceitar qualquer endereço de estudante, use o plano pago.
+2. Na configuração da publicação, preencha `STUDENT_EMAIL_FROM` com o endereço autorizado e `WEB_DOMAIN` com o endereço HTTPS do site. Pelo GitHub Actions, cadastre as duas no ambiente `production`. A publicação liga o serviço de envio ao Worker do backend, o programa que atende a API.
+3. Publique de novo, como explica o [guia de publicação](deployment.md).
+4. Faça um cadastro de teste com um destinatário que o seu plano aceita e confira se a mensagem chega.
+5. No Atlas, abra **Acesso → Políticas de acesso**, ligue **Exigir verificação de e-mail** e use **Salvar configurações**. No modo restrito, tenha um administrador que já confirmou o e-mail.
+
+O link de confirmação leva o código depois do sinal `#`. O navegador não envia essa parte ao servidor quando abre a página.
+
+Se a confirmação estiver ligada e faltar o remetente, o endereço do site ou o serviço de envio, o Atlas recusa novos cadastros e contas criadas pela equipe antes de gravá-los. Se o envio falhar depois de criar a conta, ela fica pendente. Corrija o envio e peça um novo envio.
 
 | Documentação da Cloudflare | Quando consultar |
 | --- | --- |
-| [Ajustar o envio de e-mails na Cloudflare](https://developers.cloudflare.com/email-service/) | Configurar o serviço para o domínio do remetente. |
-| [Planos e limites de envio](https://developers.cloudflare.com/email-service/platform/pricing/) | Conferir os destinatários aceitos e os limites do plano. |
+| [Configurar o envio de e-mails](https://developers.cloudflare.com/email-service/) | Preparar o serviço para o domínio do remetente. |
+| [Planos e limites de envio](https://developers.cloudflare.com/email-service/platform/pricing/) | Conferir quem pode receber e quantas mensagens o plano permite. |
 
-## Recuperar a senha
+### Quero travar as regras pela configuração da publicação
 
-Com o envio de e-mail configurado, use **Esqueci minha senha** na entrada e informe o endereço da conta. A tela confirma o pedido da mesma forma para qualquer endereço, inclusive se houver falha temporária no envio. Se a mensagem não chegar, aguarde alguns minutos antes de pedir um novo link.
+Cada chave de **Políticas de acesso** também pode ser definida por uma variável de ambiente do Worker do backend. Uma variável preenchida trava a chave no painel, que mostra **Definido pelo ambiente.**.
 
-Sem a configuração de envio, a opção some da tela de entrada, e os links já emitidos ficam suspensos. A recuperação volta a funcionar se o envio for restaurado, dentro do prazo original de cada link. Isso vale mesmo com a confirmação de e-mail desligada.
+| Variável | `1` | `0` |
+| --- | --- | --- |
+| `ATLAS_STUDENT_REGISTRATION_OPEN` | Abre o cadastro público. | Fecha o cadastro público. |
+| `ATLAS_STUDENT_ACCESS_REQUIRED` | Exige login para ler o acervo. | Deixa o acervo aberto a visitantes. |
+| `ATLAS_STUDENT_EMAIL_VERIFICATION_REQUIRED` | Exige a confirmação de e-mail. | Dispensa a confirmação. |
 
-1. Abra a mensagem **Redefina sua senha no Atlas** e siga o link em até 15 minutos.
-2. Escolha a nova senha. Se você cadastrou um aplicativo autenticador, abra-o e informe o código de seis dígitos do Atlas. Isso também vale para quem tem uma passkey além do aplicativo. Se cadastrou apenas uma passkey, confirme com ela quando o navegador pedir. Quem usa somente e-mail e senha pode prosseguir direto.
-3. Salve a alteração e entre novamente. O Atlas encerra as sessões em outros aparelhos e invalida os demais links de recuperação. Seus fatores continuam cadastrados. Se o aplicativo ainda mostrar um código que você acabou de usar, espere o próximo código para entrar.
+- **No seu computador**, passe a variável antes do comando, na pasta do projeto:
 
-Se o link vencer, volte a **Esqueci minha senha** para solicitar outro. Cadastrar ou remover um fator também invalida os links enviados anteriormente. O novo link usa a configuração de segurança atual da sua conta.
+  ```sh
+  ATLAS_STUDENT_ACCESS_REQUIRED=0 make dev
+  ```
 
-## Habilitar a segunda etapa
+- **Pelo GitHub Actions**, cadastre a variável no ambiente `production` e publique de novo.
+- **Pelo terminal**, escreva a variável no arquivo `.env` e publique de novo.
+- **Para voltar à escolha do painel**, deixe a variável vazia ou remova-a e publique de novo.
 
-Em **Minha conta**, cadastre uma passkey ou um autenticador que gere códigos TOTP. Uma conta aceita os dois métodos ao mesmo tempo. Nos próximos logins, digite primeiro a senha e depois conclua a entrada com um dos métodos ativos.
+Um valor diferente de `0` e `1` também trava a chave e adota a opção mais restritiva.
 
-Em produção, salve `ATLAS_STUDENT_MFA_KEY` como segredo do **Worker do backend**, em **Settings → Variables and Secrets**. Use 32 bytes aleatórios em hexadecimal, totalizando 64 caracteres. Guarde uma cópia em um gerenciador de segredos com acesso restrito. A chave protege os segredos dos autenticadores TOTP. Ao restaurar o D1, recupere a mesma chave para manter esses autenticadores utilizáveis.
+### Quero ativar a segunda etapa na instalação publicada
 
-## Preparar e recuperar uma instalação
+Os aplicativos autenticadores dependem de uma chave secreta guardada no Worker do backend, chamada `ATLAS_STUDENT_MFA_KEY`. O [guia de operação](operations.md) mostra como criá-la e guardá-la. Ao recuperar uma cópia do banco, use a mesma chave, ou os autenticadores cadastrados deixam de funcionar.
 
-- No computador, rode `make setup`, `make admin` e `make dev`. O provisionamento mostra a senha do primeiro administrador e, quando provisionado, a do editor do modo aberto. Use a conta administrativa no **Início**. Para testar em separado, escolha outro `STATE`. Mantenha nesse diretório o D1 e a chave de segunda etapa local.
-- Para o primeiro administrador de produção, use `make admin-plan` com `ATLAS_ADMIN_EMAIL` e `ATLAS_ADMIN_SQL`. O comando gera o SQL privado e as credenciais iniciais. Confira o D1 de destino antes de aplicar o arquivo. Guarde as senhas em um gerenciador e proteja o SQL, que contém hashes de senha.
-- Antes de mudar o controle de acesso em produção, guarde um marcador do D1 e confira se é possível recuperar a chave de segunda etapa do backend. Depois da mudança, confira o **Início** em janela privada e entre novamente com a conta administrativa.
+### Quero criar o primeiro administrador
 
-| Procedimento | Guia |
+- **No seu computador**, rode `make setup`, `make admin` e `make dev`, como explica a [instalação local](local.md).
+- **Na instalação publicada**, use `make admin-plan`, como explica o [guia de publicação](deployment.md#8-criar-o-primeiro-administrador).
+
+### Antes de mudar as regras de acesso em produção
+
+1. Registre um marcador do banco D1, como explica o [guia de publicação](deployment.md#4-guardar-um-ponto-de-recuperação).
+2. Confira se você tem uma cópia da chave `ATLAS_STUDENT_MFA_KEY`.
+3. Faça a mudança.
+4. Abra o **Início** numa janela privada e entre de novo com a conta de administrador.
+
+| Próximo passo | Guia |
 | --- | --- |
-| Preparar um estado isolado | [Instalação local](local.md) |
-| Provisionar e conferir produção | [Publicação passo a passo](deployment.md) |
-| Guardar uma cópia e recuperar uma instalação | [Operação](operations.md) |
-| Consultar o Swagger e os contratos publicados | [API e Swagger](api.md) |
-| Encontrar outros procedimentos do Atlas | [Índice dos guias](README.md) |
+| Testar as regras num computador, sem afetar o site publicado | [Instalação local](local.md) |
+| Publicar e criar o primeiro administrador em produção | [Publicação passo a passo](deployment.md) |
+| Guardar as chaves e recuperar uma instalação | [Operação e recuperação](operations.md) |
+| Consultar o Swagger e os contratos da API | [API e Swagger](api.md) |
+| Ver todos os guias | [Índice dos guias](README.md) |

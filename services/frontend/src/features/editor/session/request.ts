@@ -1,4 +1,16 @@
 import { useCallback, useRef, useState } from "react";
+import type { Api } from "~/application/routing";
+import { json } from "~/ui/session";
+
+export async function read(api: Api, path: string) {
+  const response = await api(path);
+
+  if (!response.ok) {
+    throw Object.assign(new Error(), { status: response.status });
+  }
+
+  return response.json();
+}
 
 export async function request(
   path: string,
@@ -13,33 +25,7 @@ export async function request(
     headers.set("Content-Type", "application/json");
   }
 
-  const res = await fetch(`/api/admin/${path}`, {
-    method,
-    credentials: "same-origin",
-    mode: "same-origin",
-    redirect: "error",
-    referrerPolicy: "no-referrer",
-    cache: "no-store",
-    headers,
-    body: data,
-  });
-  const result = await res.json().catch(() => undefined);
-
-  if (!res.ok || result === undefined) {
-    const message = result?.error?.message;
-    throw Object.assign(
-      new Error(
-        typeof message === "string" && message.trim()
-          ? message
-          : "Não foi possível concluir a ação.",
-      ),
-      {
-        status: res.status,
-      },
-    );
-  }
-
-  return result;
+  return json(`/api/admin/${path}`, { method, headers, body: data });
 }
 
 export function useAction(successTone: "success" | "info" = "success") {

@@ -35,8 +35,44 @@
           "correctness": {
             "noUnknownProperty": {
               "level": "error",
-              "options": { "ignore": ["interactivity"] }
+              "options": {
+                "ignore": ["interactivity"]
+              }
             }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/ui/scene/gpu/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "useHookAtTopLevel": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "src/ui/appearance/theme.ts",
+        "src/ui/header/motion/side.ts",
+        "src/features/home/hint/cookie.ts"
+      ],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noDocumentCookie": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/features/lesson/prose/scope.tsx"],
+      "linter": {
+        "rules": {
+          "security": {
+            "noDangerouslySetInnerHtml": "off"
           }
         }
       }

@@ -1,0 +1,37 @@
+.identity-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+}
+
+.identity-check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--control-compact);
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.identity-check:hover {
+  color: var(--text);
+}
+
+.identity-options a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-compact);
+  font-size: var(--size-ui);
+  font-weight: var(--weight-medium);
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .identity-check,
+  .identity-options a {
+    min-height: 44px;
+  }
+}

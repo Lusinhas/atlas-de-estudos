@@ -1,55 +1,82 @@
-import { useRef } from "react";
-import { Collection } from "~/features/notebook/collection";
-import { snapshot } from "~/features/notebook/local";
-import { Notice, useLoad } from "~/features/notebook/shared";
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { type RefObject, useMemo, useRef, useState } from "react";
+import { Collection, distinct } from "~/features/notebook/collection";
+import { Box, Frame } from "~/features/notebook/layout";
+import { Fold, Notice, useTask } from "~/features/notebook/shared";
+import { snapshot, useRecords } from "~/features/sync/local";
+import { Icon, Toast } from "~/ui/elements";
 import { Compose } from "./compose";
 import { EmptyBook } from "./empty";
 
+type Snapshot = Awaited<ReturnType<typeof snapshot>>;
+
 export function Book({ manual }: { manual: boolean }) {
   const heading = useRef<HTMLHeadingElement>(null);
-  const { value, error } = useLoad(snapshot, { owner: "", rows: [] });
-  const active = value.rows.filter((entry) => !entry.deletedAt);
-  const records = active.filter((entry) => entry.collection !== "setting");
-  const errors = active.some(
-    (entry) =>
-      (entry.collection === "setting" &&
-        entry.recordId.startsWith("question-error:")) ||
-      (entry.collection === "answer" && !!entry.value.reason),
-  );
+  const toggle = useRef<HTMLButtonElement>(null);
+  const [composing, setComposing] = useState(false);
+  const task = useTask();
+  const { value, error } = useRecords<Snapshot | null>(snapshot, null);
+  const records = useMemo(() => distinct(value?.rows ?? []), [value]);
+
+  function finish() {
+    setComposing(false);
+    toggle.current?.focus();
+  }
+
+  const write = <Write control={toggle} open={composing} change={setComposing} />;
 
   return (
-    <>
-      <nav className="actions nb-tools" aria-label="Ferramentas do caderno">
-        <ButtonLink href="/caderno/revisao">
-          <AtlasIcon name="history" size={17} /> Revisão espaçada
-        </ButtonLink>
-        <ButtonLink href="/caderno/sem-rede">
-          <AtlasIcon name="download" size={17} /> Estudar sem rede
-        </ButtonLink>
-        {errors && <ButtonLink href="/caderno/erros">Caderno de erros</ButtonLink>}
-      </nav>
-      <section>
-        <div className="nb-section">
-          <h2 ref={heading} tabIndex={-1}>
-            Seus registros
-          </h2>
-          <ButtonLink href="/sincronizar">
-            <AtlasIcon name="devices" size={19} />
-            Sincronizar aparelhos
-          </ButtonLink>
-        </div>
+    <Frame path="/caderno" actions={write}>
+      <Box
+        id="nb-records-title"
+        title="Seus registros"
+        heading={heading}
+        meta={records.length > 0 && <p>{amount(records.length)}</p>}
+        className="nb-records"
+      >
+        <Fold open={composing} id="nb-compose">
+          <Compose task={task} close={finish} />
+        </Fold>
         <Notice text={error} />
-        <Collection
-          key={value.owner}
-          compose={<Compose />}
-          empty={<EmptyBook />}
-          heading={heading}
-          rows={records}
-          owner={value.owner}
-          manual={manual}
-        />
-      </section>
-    </>
+        {value === null && !error ? (
+          <EmptyBook pending />
+        ) : (
+          <Collection
+            key={value?.owner}
+            empty={<EmptyBook />}
+            heading={heading}
+            items={records}
+            owner={value?.owner ?? ""}
+            manual={manual}
+          />
+        )}
+      </Box>
+      <Toast {...task.notice} />
+    </Frame>
+  );
+}
+
+function amount(count: number) {
+  return count === 1 ? "1 registro" : `${count} registros`;
+}
+
+type WriteProps = {
+  control: RefObject<HTMLButtonElement | null>;
+  open: boolean;
+  change: (open: boolean) => void;
+};
+
+function Write({ control, open, change }: WriteProps) {
+  return (
+    <button
+      ref={control}
+      type="button"
+      className="button primary nb-write"
+      aria-expanded={open}
+      aria-controls="nb-compose"
+      onClick={() => change(!open)}
+    >
+      <Icon name={open ? "close" : "plus"} size={20} />
+      Nova anotação
+    </button>
   );
 }

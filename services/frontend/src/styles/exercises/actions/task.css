@@ -1,0 +1,81 @@
+.st-exercise.st-part > :is(.st-anchor, .st-exercise-body) {
+  grid-area: 2 / 1;
+  min-width: 0;
+}
+
+.st-exercise .st-box-name {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.st-exercise .st-marker {
+  flex: none;
+  width: var(--space-8);
+  height: var(--space-8);
+  font-size: var(--size-ui);
+}
+
+.st-exercise-body,
+.st-task-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+.st-exercise-body {
+  color: var(--text-read);
+  font-size: var(--reader-font);
+  line-height: var(--leading-read);
+  overflow-wrap: anywhere;
+}
+
+@container stage (width >= 38rem) {
+  .st-exercise:has(.st-marker) .st-exercise-body {
+    margin-inline-start: calc(var(--space-8) + var(--space-3));
+  }
+}
+
+.st-task-intro {
+  gap: var(--space-3);
+  max-width: var(--measure);
+  text-wrap: pretty;
+}
+
+.st-task-intro p {
+  margin: 0;
+}
+
+.st-task-intro .rich {
+  color: inherit;
+}
+
+.st-task-question {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+  line-height: 1.5;
+}
+
+.st-review {
+  justify-self: start;
+  white-space: normal;
+}
+
+.st-solution {
+  margin-top: var(--space-3);
+  padding: var(--space-4) var(--pad-box);
+  border-inline-start: 3px solid var(--area);
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+  background: var(--area-surface);
+}
+
+.st-solution > h3 {
+  margin-bottom: var(--space-2);
+  color: var(--area-solid);
+  font: var(--weight-strong) var(--size-body) / 1.35 var(--font-ui);
+}
+
+.st-solution > .rich > p {
+  max-width: var(--measure);
+  text-wrap: pretty;
+}

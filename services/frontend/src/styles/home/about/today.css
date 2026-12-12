@@ -1,0 +1,52 @@
+.today {
+  overflow: clip;
+}
+
+.today-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.today-list > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.today-row {
+  min-height: 60px;
+  padding-inline: var(--pad-box);
+}
+
+.today-copy {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.today-copy strong {
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-ui);
+}
+
+.today-copy small {
+  color: var(--text-soft);
+  font-size: var(--size-small);
+  line-height: 1.45;
+}
+
+.today-count {
+  flex: none;
+  min-width: 24px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-s);
+  background: var(--sunken);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-label) / 22px var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.today-count.skeleton {
+  height: 24px;
+  border-color: transparent;
+}

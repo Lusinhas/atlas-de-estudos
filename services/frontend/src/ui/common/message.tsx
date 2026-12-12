@@ -1,19 +1,9 @@
-import { ButtonLink } from "~/ui/elements";
+import { useSite } from "~/ui/brand";
+import { PageHeader } from "~/ui/elements";
+import { Crumb, type CrumbStep, type Way, Ways } from "~/ui/page";
 
-interface CrumbTarget {
-  label: string;
-  href?: string;
-}
-
-export function Crumb({ label, href }: CrumbTarget) {
-  return (
-    <nav className="crumb" aria-label="Caminho da página">
-      <a href="/">Início</a>
-      <span aria-hidden="true">/</span>
-      {href ? <a href={href}>{label}</a> : <span>{label}</span>}
-    </nav>
-  );
-}
+const searching =
+  "Procure aulas, questões, propostas de redação e estratégias de prova.";
 
 export function problemTitle(status: number, contextual: boolean) {
   if (status === 404) {
@@ -30,43 +20,44 @@ export function Missing({
 }: {
   status?: number;
   url?: URL;
-  section?: CrumbTarget;
+  section?: CrumbStep;
 }) {
-  const retry = status >= 500 ? url : undefined;
+  const { shortName } = useSite();
   const unknown = status === 404 && !section;
   const title = problemTitle(status, !!section);
   const message = unknown
-    ? "Este endereço não corresponde a uma página do Atlas."
+    ? `Este endereço não corresponde a uma página do ${shortName}.`
     : status === 404
       ? "Confira o endereço ou encontre o conteúdo pela busca."
       : "Houve uma falha ao carregar a página. Você pode tentar novamente.";
-  const search = (
-    <ButtonLink href="/busca" primary={status === 404 && !unknown}>
-      {unknown ? "Buscar no acervo" : "Buscar no Atlas"}
-    </ButtonLink>
-  );
 
   return (
-    <div className="wrap page">
-      <Crumb {...(section ?? { label: title })} />
-      <header className="hero missing">
-        <div className="hero-copy">
-          <h1>{title}</h1>
-          <p>{message}</p>
-          <div className="actions">
-            {retry && (
-              <ButtonLink href={retry.href} primary>
-                Tentar novamente
-              </ButtonLink>
-            )}
-            {!unknown && search}
-            <ButtonLink href="/" primary={unknown}>
-              Voltar ao início
-            </ButtonLink>
-            {unknown && search}
-          </div>
-        </div>
-      </header>
+    <div className="wrap page missing" data-status={status}>
+      <Crumb trail={section ? [section, { label: title }] : [{ label: title }]} />
+      <PageHeader
+        eyebrow={`Erro ${status}`}
+        title={title}
+        description={message}
+        icon={status >= 500 ? "signpost" : "magnifier"}
+      />
+      <Ways ways={ways(shortName, status >= 500 ? url : undefined, unknown)} />
     </div>
   );
+}
+
+function ways(name: string, retry: URL | undefined, unknown: boolean): Way[] {
+  const home: Way = [
+    "/",
+    "home",
+    "Voltar ao início",
+    `Abra a página inicial do ${name}.`,
+  ];
+  const search: Way = ["/busca", "search", `Buscar no ${name}`, searching];
+  const again: Way[] = retry
+    ? [[retry.href, "refresh", "Tentar novamente", "Recarregue com os filtros em uso."]]
+    : [];
+
+  return unknown
+    ? [home, ["/busca", "search", "Buscar no acervo", searching]]
+    : [...again, search, home];
 }

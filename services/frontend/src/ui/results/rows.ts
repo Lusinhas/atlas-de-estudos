@@ -1,71 +1,47 @@
+import { swapView, viewSwaps } from "~/ui/motion";
 import { animateRows } from "./motion";
+import { placeResults, resultItems } from "./place";
 
-function items(list: Element) {
-  return new Map(
-    Array.from(list.querySelectorAll<HTMLElement>(":scope > [data-result-key]")).map(
-      (item) => [item.dataset.resultKey as string, item] as const,
-    ),
-  );
+interface ResultSwap {
+  companions?: HTMLElement[];
+  apply?: () => void;
 }
 
 export async function showResults(
   current: HTMLElement,
   next: Element,
   signal: AbortSignal,
+  swap: ResultSwap = {},
 ) {
   const list = current.querySelector("ul.pr-list");
   const incoming = next.querySelector("ul.pr-list");
+  const apply = swap.apply ?? (() => undefined);
+
   if (!list || !incoming) {
     throw new Error("Lista de resultados indisponível.");
   }
 
-  const before = items(list);
-  const after = items(incoming);
-  const leaving = [...before].filter(([id]) => !after.has(id)).map(([, row]) => row);
-  await animateRows(leaving, false, signal);
+  if (viewSwaps()) {
+    await swapView([current, ...(swap.companions ?? [])], () => {
+      if (signal.aborted) {
+        return;
+      }
+
+      placeResults(current, list, next);
+      apply();
+    });
+    return;
+  }
+
+  await animateRows(departing(list, incoming), false, signal);
   signal.throwIfAborted();
-  for (const row of leaving) {
-    row.remove();
-  }
-
-  const added: HTMLElement[] = [];
-  let position = list.firstElementChild;
-  for (const [id, fresh] of after) {
-    const saved = before.get(id);
-    const row = saved ? preserveRow(saved, fresh) : fresh;
-    if (!saved) {
-      added.push(row);
-    }
-
-    if (row !== position) {
-      list.insertBefore(row, position);
-    }
-
-    position = row.nextElementSibling;
-  }
-
-  for (const node of [...current.children]) {
-    if (node !== list) {
-      node.remove();
-    }
-  }
-
-  const siblings = [...next.children];
-  const boundary = siblings.indexOf(incoming);
-  list.before(...siblings.slice(0, boundary));
-  list.after(...siblings.slice(boundary + 1));
+  const added = placeResults(current, list, next);
+  apply();
   void animateRows(added, true, signal);
 }
 
-function preserveRow(saved: HTMLElement, fresh: HTMLElement) {
-  const details = fresh.querySelector("details");
-  if (details && saved.querySelector("details")?.open) {
-    details.open = true;
-  }
+function departing(list: Element, incoming: Element) {
+  const after = resultItems(incoming);
 
-  if (!saved.isEqualNode(fresh)) {
-    saved.replaceChildren(...fresh.childNodes);
-  }
-
-  return saved;
+  return [...resultItems(list)].filter(([id]) => !after.has(id)).map(([, row]) => row);
 }

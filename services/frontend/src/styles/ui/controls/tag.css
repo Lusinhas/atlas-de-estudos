@@ -1,0 +1,108 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 22px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-small) / 1 var(--font-ui);
+  white-space: nowrap;
+}
+
+.tag.area {
+  border-color: var(--area-line);
+  background: var(--area-surface);
+  color: var(--area);
+}
+
+.tag.success {
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--success);
+}
+
+.tag.warning {
+  border-color: var(--warning-line);
+  background: var(--warning-surface);
+  color: var(--warning);
+}
+
+.tag.danger {
+  border-color: var(--danger-line);
+  background: var(--danger-surface);
+  color: var(--danger);
+}
+
+.led {
+  display: inline-block;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-s);
+  color: var(--area);
+  background: currentColor;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 1px 5px;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1.4 var(--font-ui);
+  text-align: center;
+}
+
+.actions,
+.chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.chips {
+  gap: var(--space-2);
+}
+
+.eyebrow {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.eyebrow.signal {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  min-height: 24px;
+  padding: 2px var(--space-2);
+  border: 1px solid var(--area-line);
+  border-radius: var(--radius-s);
+  background: var(--area-surface);
+  color: var(--area);
+  font: var(--weight-medium) var(--size-small) / 1.3 var(--font-ui);
+}
+
+.eyebrow.signal > .icon {
+  flex: none;
+}
+
+.eyebrow.signal a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.eyebrow.signal:has(a) {
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.eyebrow.signal:has(a):hover {
+  background: color-mix(in srgb, var(--area) 14%, var(--surface));
+}

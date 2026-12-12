@@ -1,0 +1,96 @@
+.st-checklist-group {
+  padding: var(--space-3) var(--pad-box) var(--space-1);
+  color: var(--text-faint);
+  font: var(--weight-strong) var(--size-small) / 1.3 var(--font-ui);
+}
+
+.st-checklist-group + .st-rows {
+  border-top: 0;
+}
+
+.st-activity {
+  display: flex;
+  align-items: center;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.st-activity > .st-check {
+  flex: none;
+  margin-inline-start: calc(var(--pad-box) - var(--space-2));
+}
+
+.st-activity-link {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 64px;
+  padding: var(--space-3) var(--pad-box) var(--space-3) var(--space-1);
+  color: var(--text);
+  text-decoration: none;
+  outline-offset: -3px;
+}
+
+.st-activity-link:only-child {
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  padding-inline-start: var(--pad-box);
+}
+
+.st-activity-link > .st-index {
+  place-items: center;
+  justify-self: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-soft);
+}
+
+.st-activity:has(.st-activity-link:is(:hover, :focus-visible)) {
+  background: var(--area-surface);
+}
+
+.st-activity-link > .icon {
+  color: var(--text-faint);
+  transition:
+    translate var(--duration-quick) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.st-activity-link:is(:hover, :focus-visible),
+.st-activity-link:is(:hover, :focus-visible) > .icon {
+  color: var(--area-solid);
+}
+
+.st-activity-link:is(:hover, :focus-visible) > .icon {
+  translate: 3px 0;
+}
+
+[data-done] .st-activity .st-text > strong {
+  color: var(--text-soft);
+}
+
+.st-activity .st-text > p {
+  color: var(--text-soft);
+  font-size: var(--size-small);
+  line-height: 1.5;
+}
+
+@media (min-width: 721px) {
+  .st-activity .st-text {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--space-5);
+  }
+
+  .st-activity .st-text > .meta {
+    justify-content: flex-end;
+  }
+
+  .st-activity .st-text > p {
+    grid-column: 1 / -1;
+  }
+}

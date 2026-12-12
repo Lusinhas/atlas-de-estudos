@@ -1,61 +1,69 @@
-import type { Course } from "~/features/study/course";
-import { Banner, Link, Section, Trail } from "~/features/study/layout";
-import { DrawIcon } from "~/ui/elements/symbols";
+import { amount, type Course } from "~/features/study/course";
+import { CatalogItem, CourseIcon } from "~/features/study/layout";
+import { TrackProgress } from "~/features/study/progress";
+import { places } from "~/features/study/routing";
+import { Icon } from "~/ui/elements";
+import { EmptyState, PageHeader } from "~/ui/page";
 import { descriptions } from "./copy";
+import { Sections } from "./tabs";
 
-const arrow = "M4 12h15 m-6-6 6 6-6 6";
+const summary = "Pratique por disciplina com aulas, questões e redações em sequência.";
 
 export function Training({ items }: { items: Course[] }) {
   return (
     <>
-      <Trail items={[["Início", "/"], ["Treinos"]]} />
-      <Banner
-        large
-        title="Treinos guiados"
-        image="/art/sections/tracks.png"
-        description="Pratique por disciplina com aulas, questões e redações em sequência."
+      <PageHeader
+        cover="track"
+        area="training"
+        title={places.training.label}
+        description={summary}
       />
-      <aside className="st-strategylink st-box">
-        <DrawIcon
-          stroke="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z M15.5 8.5 13 14l-4.5 2 2-5Z"
-          size={26}
-          weight={1.65}
-        />
-        <div>
-          <h2>Estratégias de prova</h2>
-          <p>Pratique a leitura dos enunciados e a escolha de métodos de resolução.</p>
-        </div>
-        <Link href="/treinos/estrategias">
-          Explorar estratégias
-          <DrawIcon stroke={arrow} size={15} weight={1.65} />
-        </Link>
-      </aside>
-      <Section title="Escolha seu treino">
-        <ul className="st-tracks">
-          {items.map((track) => (
-            <li key={track.id}>
-              <a className="st-box" href={`/treinos/${track.slug}`} data-relief="">
-                <span className="st-track-head">
-                  <img src={`/art/tracks/${track.slug}.webp`} alt="" />
-                  <strong>{track.title}</strong>
-                  <DrawIcon stroke={arrow} size={17} weight={1.65} />
-                </span>
-                <p>{descriptions[track.slug] ?? track.description}</p>
-                <small>
-                  {countLabel(track.stageCount, "etapa", "etapas")} ·{" "}
-                  {countLabel(track.itemCount, "atividade", "atividades")}
-                </small>
-              </a>
-            </li>
-          ))}
-        </ul>
-        {!items.length && <p>Nenhum treino publicado ainda.</p>}
-      </Section>
+      <Sections current="/treinos" />
+      <section className="sheet st-catalog" aria-labelledby="treinos-disciplinas">
+        <header className="sheet-head">
+          <h2 id="treinos-disciplinas">Disciplinas</h2>
+          <p className="meta">
+            <span>{amount(items.length, "trilha", "trilhas")}</span>
+          </p>
+        </header>
+        {items.length ? (
+          <Tracks items={items} />
+        ) : (
+          <EmptyState status icon="track" title="Nenhum treino publicado">
+            Os treinos por disciplina aparecem aqui assim que forem publicados.
+          </EmptyState>
+        )}
+      </section>
     </>
   );
 }
 
-function countLabel(value: number | undefined, singular: string, plural: string) {
-  const count = value ?? 0;
-  return `${count.toLocaleString("pt-BR")} ${count === 1 ? singular : plural}`;
+function Tracks({ items }: { items: Course[] }) {
+  return (
+    <ul className="st-items">
+      {items.map((track) => (
+        <li key={track.id}>
+          <CatalogItem
+            href={`/treinos/${track.slug}`}
+            title={track.title}
+            description={descriptions[track.slug] ?? track.description?.trim()}
+            icon={<DisciplineIcon course={track} />}
+            counts={[
+              [track.stageCount ?? 0, "etapa", "etapas"],
+              [track.itemCount ?? 0, "atividade", "atividades"],
+            ]}
+            status={<TrackProgress slug={track.slug} total={track.itemCount ?? 0} />}
+          />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function DisciplineIcon({ course }: { course: Course }) {
+  if (course.icon || course.category?.icon) {
+    return <CourseIcon course={course} size={56} />;
+  }
+
+  return <Icon name={course.slug === "matematica" ? "calculator" : "book"} size={32} />;
 }

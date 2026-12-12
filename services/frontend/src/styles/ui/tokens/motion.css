@@ -1,0 +1,49 @@
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-step: steps(6, end);
+  --duration-press: 60ms;
+  --duration-instant: 80ms;
+  --duration-quick: 120ms;
+  --duration-base: 180ms;
+  --duration-release: 280ms;
+  --duration-slow: 260ms;
+  --duration-page: 220ms;
+  --stagger: 24ms;
+  --cadence-blink: 1s;
+  --cadence-loading: 1.2s;
+  --cadence-shimmer: 1.4s;
+  --cadence-toast: 6s;
+  --cadence-marquee: 192s;
+  --hover-leave: 160ms;
+  --delay-busy: 240ms;
+}
+
+:root[data-motion="paused"] {
+  --duration-press: 0s;
+  --duration-instant: 0s;
+  --duration-quick: 0s;
+  --duration-base: 0s;
+  --duration-release: 0s;
+  --duration-slow: 0s;
+  --duration-page: 0s;
+  --stagger: 0s;
+  --hover-leave: 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-press: 0s;
+    --duration-instant: 0s;
+    --duration-quick: 0s;
+    --duration-base: 0s;
+    --duration-release: 0s;
+    --duration-slow: 0s;
+    --duration-page: 0s;
+    --stagger: 0s;
+    --hover-leave: 0s;
+  }
+}

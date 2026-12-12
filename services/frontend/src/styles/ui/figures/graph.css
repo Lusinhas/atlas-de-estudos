@@ -1,0 +1,557 @@
+.graph-empty {
+  margin: 0;
+  padding: var(--space-6) var(--space-4);
+  color: var(--text-soft);
+  font: 400 var(--size-small) / var(--leading-ui) var(--font-ui);
+  text-align: center;
+}
+
+.graph-stage {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+.graph-network-stage {
+  max-width: 36rem;
+}
+
+.graph-pedigree-stage {
+  max-width: 38rem;
+}
+
+.graph-clado-stage {
+  max-width: 46rem;
+}
+
+.graph-svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  user-select: none;
+}
+
+.graph-hit {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-m);
+  background: transparent;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.graph-hit:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.graph-arrow-neutral {
+  fill: var(--control-line);
+}
+
+.graph-edge {
+  transition: opacity var(--tint-time) var(--ease-out);
+}
+
+.graph-edge[data-dim="true"] {
+  opacity: 0.24;
+}
+
+.graph-edge[data-incident="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.graph-edge-line {
+  fill: none;
+  stroke: var(--control-line);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.graph-edge[data-incident="true"] .graph-edge-line {
+  stroke-width: 2.8;
+}
+
+.graph-edge-weight rect {
+  fill: var(--surface);
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out);
+}
+
+.graph-degree-tag rect {
+  fill: var(--sunken);
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out);
+}
+
+.graph-badge-tag rect {
+  fill: var(--surface);
+  stroke: var(--line-strong);
+  stroke-width: 1;
+}
+
+.graph-edge-weight text {
+  fill: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition: fill var(--tint-time) var(--ease-out);
+}
+
+.graph-degree-tag text {
+  fill: var(--text-soft);
+  font: var(--weight-medium) 0.6875rem / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition: fill var(--tint-time) var(--ease-out);
+}
+
+.graph-badge-tag text {
+  fill: var(--text-soft);
+  font: var(--weight-medium) 0.6875rem / 1 var(--font-ui);
+}
+
+.graph-edge[data-incident="true"] .graph-edge-weight rect {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+}
+
+.graph-edge[data-incident="true"] .graph-edge-weight text {
+  fill: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+.graph-node {
+  transition: opacity var(--tint-time) var(--ease-out);
+}
+
+.graph-node[data-dim="true"] {
+  opacity: 0.36;
+}
+
+.graph-node[data-hovered="true"] {
+  --tint-time: var(--duration-instant);
+  opacity: 1;
+}
+
+.graph-node[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.graph-node-ring,
+.graph-clado-ring,
+.graph-pedigree-ring {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 1.5;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: graph-ring-in var(--duration-base) var(--ease-snap);
+  transition:
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.graph-pedigree-ring-hover {
+  fill: var(--overlay);
+  stroke: var(--control-line);
+  stroke-width: 1.2;
+}
+
+.graph-node-shape {
+  stroke-width: 1.8;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform var(--duration-base) var(--ease-snap),
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.graph-node[data-hovered="true"] .graph-node-shape {
+  fill: var(--overlay);
+  stroke-width: 2.4;
+  transform: scale(1.06);
+}
+
+.graph-node[data-selected="true"] .graph-node-shape {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 2.4;
+  transform: scale(1.06);
+}
+
+.graph-node-label {
+  fill: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1.2 var(--font-ui);
+  transition: fill var(--tint-time) var(--ease-out);
+}
+
+.graph-node[data-selected="true"] .graph-node-label {
+  fill: var(--choice-ink);
+}
+
+.graph-node[data-selected="true"] .graph-degree-tag rect {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+}
+
+.graph-node[data-selected="true"] .graph-degree-tag text {
+  fill: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+.graph-clado-branch {
+  transition: opacity var(--tint-time) var(--ease-out);
+}
+
+.graph-clado-branch[data-dim="true"] {
+  opacity: 0.24;
+}
+
+.graph-clado-branch[data-clade="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.graph-clado-line {
+  fill: none;
+  stroke: var(--control-line);
+  stroke-width: 2;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.graph-clado-branch[data-clade="true"] .graph-clado-line {
+  stroke-width: 3;
+}
+
+.graph-clado-tick {
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.graph-clado-trait {
+  font: var(--weight-strong) 0.72rem / 1.15 var(--font-ui);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 4.5px;
+  stroke-linejoin: round;
+}
+
+.graph-clado-node {
+  transition: opacity var(--tint-time) var(--ease-out);
+}
+
+.graph-clado-node[data-dim="true"] {
+  opacity: 0.34;
+}
+
+.graph-clado-node[data-hovered="true"] {
+  --tint-time: var(--duration-instant);
+  opacity: 1;
+}
+
+.graph-clado-node[data-selected="true"],
+.graph-clado-node[data-clade="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.graph-clado-dot {
+  fill: var(--surface);
+  stroke: var(--control-line);
+  stroke-width: 2;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform var(--duration-base) var(--ease-snap),
+    fill var(--tint-time) var(--ease-out),
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.graph-clado-node[data-hovered="true"] .graph-clado-dot {
+  stroke-width: 2.5;
+  transform: scale(1.06);
+}
+
+.graph-clado-node[data-selected="true"] .graph-clado-dot {
+  stroke-width: 2.6;
+  transform: scale(1.06);
+}
+
+.graph-clado-taxon-bg {
+  fill: var(--choice);
+  stroke: var(--choice-line);
+  stroke-width: 1;
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: graph-clade-in var(--duration-base) var(--ease-snap);
+}
+
+.graph-clado-taxon-label {
+  fill: var(--text);
+  font: var(--weight-medium) var(--size-small) / 1.25 var(--font-ui);
+  transition: fill var(--tint-time) var(--ease-out);
+}
+
+.graph-clado-node[data-hovered="true"] .graph-clado-taxon-label {
+  font-weight: var(--weight-strong);
+}
+
+.graph-clado-node[data-clade="true"] .graph-clado-taxon-label {
+  fill: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+.graph-clado-ancestor {
+  fill: var(--text-soft);
+  font: var(--weight-medium) 0.72rem / 1.15 var(--font-ui);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  transition: fill var(--tint-time) var(--ease-out);
+}
+
+.graph-clado-node[data-hovered="true"] .graph-clado-ancestor {
+  fill: var(--text);
+}
+
+.graph-pedigree-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.graph-pedigree-roman {
+  fill: var(--text-soft);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+  letter-spacing: var(--tracking-label);
+}
+
+.graph-pedigree-line {
+  fill: none;
+  stroke: var(--control-line);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.graph-pedigree-member[data-hovered="true"],
+.graph-pedigree-member[data-selected="true"] {
+  --tint-time: var(--duration-instant);
+}
+
+.graph-pedigree-outline {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition:
+    stroke var(--tint-time) var(--ease-out),
+    stroke-width var(--tint-time) var(--ease-snap);
+}
+
+.graph-pedigree-outline-selected {
+  stroke: var(--choice-line);
+  stroke-width: 2.6;
+}
+
+.graph-pedigree-member[data-hovered="true"] .graph-pedigree-outline {
+  stroke-width: 2.6;
+}
+
+.graph-pedigree-member[data-selected="true"] .graph-pedigree-outline {
+  stroke: var(--choice-line);
+  stroke-width: 2.8;
+}
+
+.graph-pedigree-deceased-halo {
+  stroke: var(--surface);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+}
+
+.graph-pedigree-deceased-mark {
+  stroke: var(--text);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.graph-pedigree-label {
+  fill: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition: fill var(--tint-time) var(--ease-out);
+}
+
+.graph-pedigree-member[data-hovered="true"] .graph-pedigree-label,
+.graph-pedigree-member[data-selected="true"] .graph-pedigree-label {
+  fill: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.graph-pedigree-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--line);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-micro) / 1.2 var(--font-ui);
+}
+
+.graph-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.graph-legend-icon {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  fill: var(--surface);
+  stroke: var(--text);
+  stroke-width: 1.6;
+}
+
+@keyframes graph-ring-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes graph-clade-in {
+  from {
+    opacity: 0;
+    transform: scaleX(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+:root[data-motion="paused"] .graph-node-ring,
+:root[data-motion="paused"] .graph-clado-ring,
+:root[data-motion="paused"] .graph-pedigree-ring,
+:root[data-motion="paused"] .graph-clado-taxon-bg {
+  animation: none;
+}
+
+:root[data-motion="paused"] .graph-edge,
+:root[data-motion="paused"] .graph-edge-line,
+:root[data-motion="paused"] .graph-edge-weight rect,
+:root[data-motion="paused"] .graph-edge-weight text,
+:root[data-motion="paused"] .graph-node,
+:root[data-motion="paused"] .graph-node-ring,
+:root[data-motion="paused"] .graph-node-shape,
+:root[data-motion="paused"] .graph-node-label,
+:root[data-motion="paused"] .graph-degree-tag rect,
+:root[data-motion="paused"] .graph-degree-tag text,
+:root[data-motion="paused"] .graph-clado-branch,
+:root[data-motion="paused"] .graph-clado-line,
+:root[data-motion="paused"] .graph-clado-node,
+:root[data-motion="paused"] .graph-clado-ring,
+:root[data-motion="paused"] .graph-clado-dot,
+:root[data-motion="paused"] .graph-clado-taxon-label,
+:root[data-motion="paused"] .graph-clado-ancestor,
+:root[data-motion="paused"] .graph-pedigree-ring,
+:root[data-motion="paused"] .graph-pedigree-outline,
+:root[data-motion="paused"] .graph-pedigree-label {
+  transition: none;
+}
+
+:root[data-motion="paused"] .graph-node[data-hovered="true"] .graph-node-shape,
+:root[data-motion="paused"] .graph-node[data-selected="true"] .graph-node-shape,
+:root[data-motion="paused"] .graph-clado-node[data-hovered="true"] .graph-clado-dot,
+:root[data-motion="paused"] .graph-clado-node[data-selected="true"] .graph-clado-dot {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .graph-node-ring,
+  .graph-clado-ring,
+  .graph-pedigree-ring,
+  .graph-clado-taxon-bg {
+    animation: none;
+  }
+
+  .graph-edge,
+  .graph-edge-line,
+  .graph-edge-weight rect,
+  .graph-edge-weight text,
+  .graph-node,
+  .graph-node-ring,
+  .graph-node-shape,
+  .graph-node-label,
+  .graph-degree-tag rect,
+  .graph-degree-tag text,
+  .graph-clado-branch,
+  .graph-clado-line,
+  .graph-clado-node,
+  .graph-clado-ring,
+  .graph-clado-dot,
+  .graph-clado-taxon-label,
+  .graph-clado-ancestor,
+  .graph-pedigree-ring,
+  .graph-pedigree-outline,
+  .graph-pedigree-label {
+    transition: none;
+  }
+
+  .graph-node[data-hovered="true"] .graph-node-shape,
+  .graph-node[data-selected="true"] .graph-node-shape,
+  .graph-clado-node[data-hovered="true"] .graph-clado-dot,
+  .graph-clado-node[data-selected="true"] .graph-clado-dot {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .graph-hit[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  .graph-edge-line,
+  .graph-clado-line,
+  .graph-pedigree-line,
+  .graph-pedigree-outline {
+    stroke: CanvasText;
+  }
+}
+
+@media (max-width: 720px) {
+  .graph-pedigree-legend {
+    justify-content: flex-start;
+    gap: var(--space-2) var(--space-3);
+  }
+}

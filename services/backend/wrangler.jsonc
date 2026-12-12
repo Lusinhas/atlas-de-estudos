@@ -25,6 +25,9 @@
     ]
   },
   "preview_urls": false,
+  "placement": {
+    "mode": "smart"
+  },
   "d1_databases": [
     {
       "binding": "DB",
@@ -37,6 +40,22 @@
     {
       "binding": "MEDIA",
       "bucket_name": "atlas"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "NOTEBOOK_ROOMS",
+        "class_name": "NotebookRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "notebook-rooms",
+      "new_sqlite_classes": [
+        "NotebookRoom"
+      ]
     }
   ]
 }

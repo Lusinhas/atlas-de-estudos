@@ -1,4 +1,6 @@
-export const descriptions: Record<string, string> = {
+import { dictionary } from "~/features/study/course";
+
+export const descriptions = dictionary({
   matematica: "Represente frações, compare proporções e calcule probabilidades.",
   fisica: "Interprete gráficos de movimento, calor e campos magnéticos.",
   biologia: "Relacione células, reprodução das plantas e equilíbrio das populações.",
@@ -11,13 +13,13 @@ export const descriptions: Record<string, string> = {
   literatura: "Acompanhe narradores, interprete poemas e relacione obras.",
   ingles: "Siga as pistas da frase para interpretar intenção, ironia e dados.",
   redacao: "Formule uma tese, desenvolva os argumentos e revise seu texto.",
-  arte: "Explore cor, composição, ritmo e linguagem do cinema.",
+  arte: "Analise cor, composição, ritmo e linguagem do cinema.",
   "educacao-fisica":
     "Relacione regras, esforço físico e participação nas práticas corporais.",
   espanhol: "Interprete avisos e relatos e reconheça mudanças de ponto de vista.",
-};
+});
 
-export const introductions: Record<string, string> = {
+export const introductions = dictionary({
   matematica:
     "Comece por frações e proporções. Use essas relações para modelar o crescimento de uma quantidade e calcular probabilidades.",
   fisica:
@@ -33,7 +35,7 @@ export const introductions: Record<string, string> = {
   filosofia:
     "Identifique a pergunta de um filósofo, reconstrua suas razões e teste até onde a conclusão resiste a uma objeção.",
   historia:
-    "Interrogue uma fonte histórica: quem a produziu e em que condições? Use as evidências para comparar disputas por poder e cidadania.",
+    "Identifique quem produziu uma fonte histórica e em que condições. Use as evidências para comparar disputas por poder e cidadania.",
   "lingua-portuguesa":
     "Compare notícia, crônica e campanha. Acompanhe quem assume cada fala e como uma escolha de palavras muda o sentido do texto.",
   literatura:
@@ -41,10 +43,10 @@ export const introductions: Record<string, string> = {
   ingles:
     "Reconheça quem faz o quê em uma frase em inglês. Depois, siga os conectores para interpretar ironia, comparações e dados.",
   redacao:
-    "Transforme o tema em uma tese, teste seus argumentos contra uma objeção e revise a ligação entre os parágrafos.",
+    "Formule uma tese a partir do tema, teste os argumentos contra uma objeção e revise a ligação entre os parágrafos.",
   "educacao-fisica":
     "Compare decisões de jogo, reconheça os efeitos do esforço sobre o corpo e investigue o que diferentes grupos expressam por meio da dança.",
   arte: "Observe como a cor dirige o olhar, o ritmo organiza uma dança e a montagem aproxima duas cenas de cinema.",
   espanhol:
     "Leia avisos e pequenos relatos em espanhol. Use as pistas do texto para identificar quem fala, o que mudou e qual ponto de vista está em jogo.",
-};
+});

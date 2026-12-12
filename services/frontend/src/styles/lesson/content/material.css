@@ -1,0 +1,46 @@
+.st-reader .rich .st-material-note,
+.st-reader .rich .st-material-recap {
+  overflow: hidden;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-read);
+}
+
+.st-material-note > strong,
+.st-material-recap > header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  font: var(--weight-strong) 0.94em / 1.4 var(--font-text);
+}
+
+.st-material-note > strong > svg {
+  color: var(--text-faint);
+}
+
+.st-reader .rich .st-material-note > *,
+.st-reader .rich .st-material-recap > * {
+  margin: 0;
+}
+
+.st-reader .rich .st-material-note > * + *,
+.st-reader .rich .st-material-recap > * + * {
+  margin-top: 0.75em;
+}
+
+.st-reader .rich .st-material-note > :first-child + *,
+.st-reader .rich .st-material-recap > :first-child + * {
+  margin-top: var(--space-2);
+}
+
+.st-material-recap > header {
+  gap: var(--space-3);
+}
+
+.st-material-recap header > div {
+  display: grid;
+  gap: 2px;
+}

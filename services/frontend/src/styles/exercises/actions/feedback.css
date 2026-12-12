@@ -1,0 +1,99 @@
+.st-steps {
+  margin: 0;
+}
+
+.st-steps,
+.st-solution .rich > ol:not(.visual *) {
+  display: grid;
+  gap: var(--space-3);
+  max-width: var(--measure);
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.st-steps > li,
+.st-solution .rich > ol > li {
+  position: relative;
+  min-width: 0;
+  min-height: var(--space-6);
+  padding-inline-start: calc(var(--space-6) + var(--space-3));
+  counter-increment: step;
+}
+
+.st-steps > li::before,
+.st-solution .rich > ol > li::before {
+  content: counter(step) / "";
+  position: absolute;
+  inset: 0.15em auto auto 0;
+  display: grid;
+  place-items: center;
+  width: var(--space-6);
+  height: var(--space-6);
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.st-steps > li > .katex-display:only-child,
+.st-solution .rich > ol > li > .katex-display:only-child {
+  margin-block: 0;
+  text-align: left;
+}
+
+.st-worked-answer dl {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.st-worked-answer dl > div {
+  display: grid;
+  grid-template-columns: 2.5em minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.st-worked-answer dt {
+  color: var(--text-soft);
+  font: var(--weight-medium) 0.9em / inherit var(--font-ui);
+}
+
+.st-worked-answer dd,
+.st-worked-answer p {
+  margin: 0;
+}
+
+.st-solution .rich > ol > li + li {
+  margin-block-start: 0;
+}
+
+.st-solution .rich > ol > li::before {
+  border-color: var(--area-line);
+  color: var(--area-solid);
+}
+
+.st-solution .rich > :first-child {
+  margin-block-start: 0;
+}
+
+.st-solution .rich > aside {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.st-solution .rich > * + aside {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line-strong);
+}
+
+.st-solution .rich > aside > strong {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--area-solid);
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-ui);
+}

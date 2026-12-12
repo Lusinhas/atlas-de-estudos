@@ -57,9 +57,11 @@ export function useLoad<T>(reader: () => Promise<T>, initial: T) {
   return { value, refresh, error };
 }
 
-export function Notice({ text }: { text: string }) {
+type Tone = "danger" | "success" | "info";
+
+export function Notice({ text, tone = "danger" }: { text: string; tone?: Tone }) {
   return text ? (
-    <p role="status" className="nb-notice">
+    <p role="status" className={`notice nb-notice ${tone}`}>
       {text}
     </p>
   ) : null;

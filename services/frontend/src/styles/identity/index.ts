@@ -1,4 +1,5 @@
-import "./layout.css";
-import "./form.css";
-import "./controls.css";
-import "~/styles/enrollment";
+import "./panel";
+import "./form";
+import "./screen";
+import "./dialog";
+import "./enrollment";

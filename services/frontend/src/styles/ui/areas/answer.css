@@ -1,0 +1,79 @@
+.answer-key {
+  --paper-tone: var(--success);
+  --inset: var(--space-4);
+  --ribbon: 2.125rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-1);
+  padding: var(--inset);
+  padding-inline-start: calc(var(--ribbon) + 2 * var(--inset));
+  border: 1px solid var(--success-line);
+  border-radius: var(--radius-l);
+  background: color-mix(in srgb, var(--success-surface) 64%, var(--surface));
+  box-shadow: var(--depth-rest);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.answer-key > h3 {
+  color: var(--success);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
+}
+
+.answer-key > h3 > .icon {
+  position: absolute;
+  inset: -1px auto auto var(--inset);
+  width: var(--ribbon);
+  height: calc(var(--ribbon) * 1.35);
+  padding: 0.35rem 0.3rem 0.7rem;
+  background: var(--success-fill);
+  color: var(--success-ink);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 81%, 0 100%);
+}
+
+.answer-key > .rich,
+.answer-key > p {
+  color: var(--text);
+  font:
+    var(--weight-medium) var(--reader-font, var(--size-read)) / 1.55 var(--font-text);
+}
+
+.answer-key[data-short] > p:only-of-type,
+.answer-key[data-short] > .rich > p:only-child {
+  font:
+    var(--weight-strong) calc(1.28 * var(--reader-font, var(--size-read))) / 1.35
+    var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+@container answer (width < 25rem) {
+  .answer-key {
+    --inset: var(--space-3);
+    --ribbon: 1.875rem;
+  }
+}
+
+@container answer (width < 18rem) {
+  .answer-key {
+    gap: var(--space-3);
+    padding-inline-start: var(--inset);
+  }
+
+  .answer-key > h3 {
+    min-height: calc(var(--ribbon) - var(--space-1));
+    padding-inline-start: calc(var(--ribbon) + var(--inset));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="paused"]) details[open] .answer-key > h3 > .icon {
+    animation: atlas-bookmark var(--duration-release) var(--ease-snap)
+      var(--duration-quick) backwards;
+  }
+}
+
+@keyframes atlas-bookmark {
+  from {
+    clip-path: polygon(0 0, 100% 0, 100% 0, 50% 0, 0 0);
+  }
+}

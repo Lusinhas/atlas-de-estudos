@@ -1,15 +1,20 @@
 import { useEffect, useState } from "react";
-import { type Result, search, starters } from "~/features/search/query/model";
+import { type Result, search, starters } from "~/features/search/data/model";
 
 interface Matches {
-  query: string;
+  query?: string;
   items: Result[];
   label: string;
 }
 
+const starting: Matches = { items: starters, label: "Sugestões para começar" };
+
 export function useMatches(text: string, visible: boolean) {
   const [matches, setMatches] = useState<Matches>();
   const query = text.trim();
+  const ready =
+    query.length < 2 ? starting : matches?.query === query ? matches : undefined;
+  const [last, setLast] = useState(starting);
 
   useEffect(() => {
     if (query.length < 2 || !visible) {
@@ -27,7 +32,7 @@ export function useMatches(text: string, visible: boolean) {
             query,
             items,
             label: items.length
-              ? `${items.length} sugestões`
+              ? `${items.length} ${items.length === 1 ? "sugestão" : "sugestões"}`
               : "Nenhuma sugestão encontrada",
           });
         }
@@ -44,9 +49,15 @@ export function useMatches(text: string, visible: boolean) {
     };
   }, [query, visible]);
 
-  if (query.length < 2) {
-    return { items: starters, label: "Sugestões para começar" };
+  if (ready && ready !== last) {
+    setLast(ready);
   }
 
-  return matches?.query === query ? matches : { items: [], label: "Buscando…" };
+  if (ready) {
+    return { ...ready, busy: false };
+  }
+
+  const label = last === starting || !last.items.length ? "Buscando…" : last.label;
+
+  return { items: last.items, label, busy: true };
 }

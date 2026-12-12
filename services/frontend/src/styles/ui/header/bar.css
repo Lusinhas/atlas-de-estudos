@@ -1,0 +1,140 @@
+.mast {
+  position: sticky;
+  z-index: 30;
+  top: 0;
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--surface);
+}
+
+.mast-bar {
+  --bar-side: 13.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-4);
+  height: var(--bar-height);
+  padding-inline: var(--space-3);
+}
+
+.mast-start {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.mast-end {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: var(--space-1);
+}
+
+.mast-tools {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.mast-icon,
+.mast .tab {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+  background: none;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out);
+}
+
+.mast .tab {
+  padding-inline: var(--space-3);
+}
+
+.mast-icon:hover,
+.mast .tab:hover,
+.appearance-trigger:has(+ :popover-open) {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.mast-icon:active,
+.mast .tab:active {
+  box-shadow: var(--depth-key-pressed);
+}
+
+.mast-bar .side-collapse > .icon {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.side-drawer,
+.search-open {
+  display: none;
+}
+
+@media (min-width: 1600px) {
+  .mast-bar {
+    --bar-side: 32rem;
+  }
+}
+
+@media (max-width: 1599px) {
+  .mast .tab-label {
+    display: none;
+  }
+
+  .mast .tab {
+    padding-inline: var(--space-2);
+  }
+}
+
+@media (max-width: 1279px) {
+  .side-collapse {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .mast {
+    position: relative;
+  }
+
+  .mast-bar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--space-1);
+    padding-inline: var(--space-2);
+  }
+
+  .side-drawer,
+  .search-open {
+    display: inline-flex;
+  }
+
+  .mast-tools > :not(.notebook, .login) {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px), (pointer: coarse) {
+  .mast-icon,
+  .mast .tab {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

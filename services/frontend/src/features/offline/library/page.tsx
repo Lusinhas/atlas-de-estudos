@@ -1,25 +1,18 @@
-import { useState } from "react";
-import { Notice } from "~/features/notebook/shared";
-import { Toast } from "~/ui/elements";
-import { type Choice, readCatalog } from "./catalog";
+import { useEffect, useState } from "react";
+import { Box, Frame } from "~/features/notebook/layout";
+import { type Choice, readCatalog } from "~/features/offline";
+import { useSite } from "~/ui/brand";
+import { ButtonLink, Icon, Toast } from "~/ui/elements";
+import { Picker } from "./picker";
 import { Saved } from "./saved";
-import { size, useDownloads } from "./state";
+import { type Downloads, useDownloads } from "./state";
 
-export function Offline({ initial }: { initial: Choice[] | null }) {
+type Props = { initial: Choice[] | null; lesson?: string | null; guest: boolean };
+
+export function Offline({ initial, lesson, guest }: Props) {
   const [choices, setChoices] = useState(initial);
   const [retrying, setRetrying] = useState(false);
-  const {
-    cached,
-    id,
-    setId,
-    preview,
-    setPreview,
-    saved,
-    task,
-    download,
-    pending,
-    assets,
-  } = useDownloads(choices ?? []);
+  const downloads = useDownloads(choices ?? [], lesson);
 
   async function retry() {
     setRetrying(true);
@@ -27,75 +20,90 @@ export function Offline({ initial }: { initial: Choice[] | null }) {
     const { items } = await readCatalog(() => fetch("/api/offline"));
 
     setChoices(items);
-    setId(items?.[0]?.id ?? "");
+    downloads.setId(items?.[0]?.id ?? "");
     setRetrying(false);
   }
 
   return (
-    <>
-      <div className="nb-columns nb-downloads">
-        <Saved cached={cached} saved={saved} task={task} />
-        <section className="panel">
-          <header className="nb-section">
-            <h2>Baixar um conjunto</h2>
-          </header>
-          {choices === null ? (
-            <>
-              <p role="status">Não foi possível consultar o catálogo de conjuntos.</p>
-              <button
-                type="button"
-                className="button"
-                disabled={retrying}
-                onClick={retry}
-              >
-                {retrying ? "Consultando…" : "Tentar novamente"}
-              </button>
-            </>
-          ) : choices.length === 0 ? (
-            <p role="status">Nenhum conjunto está disponível para baixar.</p>
-          ) : (
-            <>
-              <label>
-                Aula disponível
-                <select
-                  value={id}
-                  disabled={task.busy}
-                  onChange={(e) => {
-                    setId(e.target.value);
-                    setPreview(undefined);
-                  }}
-                >
-                  {choices.map((item) => (
-                    <option key={item.id} value={item.id}>
-                      {item.title} · {item.readingMinutes} min
-                    </option>
-                  ))}
-                </select>
-              </label>
-              {preview && (
-                <p>
-                  {preview.lesson.lesson.title} · 5 questões · {assets.length} figuras ·{" "}
-                  {size(
-                    assets.reduce((total, item) => total + (item.bytes || 0), 0) +
-                      new Blob([JSON.stringify(preview)]).size,
-                  )}
-                </p>
-              )}
-              <button
-                type="button"
-                className="button primary"
-                disabled={!id || task.busy}
-                aria-busy={!!pending}
-                onClick={download}
-              >
-                {pending || (preview ? "Confirmar download" : "Consultar tamanho")}
-              </button>
-            </>
-          )}
-        </section>
+    <Frame path="/caderno/sem-rede" guest={guest}>
+      <Support />
+      <Box id="nb-picker-title" title="Baixar um conjunto" className="nb-picker">
+        <Catalog
+          choices={choices}
+          retrying={retrying}
+          retry={retry}
+          downloads={downloads}
+        />
+      </Box>
+      <Saved downloads={downloads} />
+      <Toast {...downloads.task.notice} />
+    </Frame>
+  );
+}
+
+type CatalogProps = {
+  choices: Choice[] | null;
+  retrying: boolean;
+  retry: () => void;
+  downloads: Downloads;
+};
+
+function Catalog({ choices, retrying, retry, downloads }: CatalogProps) {
+  if (choices === null) {
+    return (
+      <div className="nb-picker-state">
+        <p role="status" className="notice warning">
+          Não foi possível consultar o catálogo de conjuntos.
+        </p>
+        <button type="button" className="button" disabled={retrying} onClick={retry}>
+          <Icon name="refresh" size={16} />
+          <span key={retrying ? "retrying" : "idle"} className="arrive">
+            {retrying ? "Consultando…" : "Tentar novamente"}
+          </span>
+        </button>
       </div>
-      <Notice text={saved.error} />
-      <Toast {...task.notice} />
-    </>
+    );
+  }
+
+  if (!choices.length) {
+    return <Unavailable />;
+  }
+
+  return <Picker choices={choices} downloads={downloads} />;
+}
+
+function Support() {
+  const { shortName } = useSite();
+  const [supported, setSupported] = useState(true);
+
+  useEffect(() => {
+    setSupported("serviceWorker" in navigator && "caches" in window);
+  }, []);
+
+  return supported ? null : (
+    <p role="status" className="notice warning">
+      {`Este navegador não guarda aulas para estudar sem rede. Abra o ${shortName} ` +
+        "em um navegador atualizado para baixar um conjunto."}
+    </p>
+  );
+}
+
+function Unavailable() {
+  return (
+    <div className="empty" role="status">
+      <span className="empty-tile" aria-hidden="true">
+        <Icon name="download" size={20} />
+      </span>
+      <h3>Nenhuma aula está pronta para baixar</h3>
+      <p>
+        Uma aula entra nesta lista quando tem cinco questões revisadas com resolução.
+      </p>
+      <div className="empty-actions">
+        <ButtonLink primary href="/aulas">
+          <Icon name="lesson" size={16} />
+          Explorar aulas
+        </ButtonLink>
+      </div>
+    </div>
   );
 }

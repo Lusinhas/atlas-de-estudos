@@ -1,0 +1,30 @@
+.nb-box {
+  container-type: inline-size;
+  overflow: clip;
+  overflow-clip-margin: 1px;
+}
+
+.nb-box > .sheet-head > h2:focus-visible {
+  outline-offset: 4px;
+}
+
+.nb-rows {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nb-rows > * + * {
+  border-top: 1px solid var(--line);
+}
+
+.nb-note {
+  padding: var(--pad-box);
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.nb-box > .nb-notice {
+  margin: var(--space-4) var(--pad-box);
+}

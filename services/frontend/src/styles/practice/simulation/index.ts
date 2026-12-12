@@ -1,3 +1,4 @@
 import "./session.css";
-import "./result.css";
+import "./bar.css";
 import "./navigation.css";
+import "./loading.css";

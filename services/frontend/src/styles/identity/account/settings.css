@@ -1,0 +1,41 @@
+.settings-page[data-width="wide"] {
+  --settings-width: 76rem;
+}
+
+.settings-head[data-trail] {
+  align-items: start;
+}
+
+.settings-head > .crumb {
+  flex: 1 1 100%;
+  margin-bottom: 0;
+}
+
+.settings-head h1:focus {
+  outline: none;
+}
+
+.settings-head-actions:empty {
+  display: none;
+}
+
+.settings-head > .tabs {
+  flex: 1 1 100%;
+  max-width: max-content;
+}
+
+@media (max-width: 720px) {
+  .settings-head h1 {
+    font-size: var(--display-s);
+  }
+
+  .settings-head-actions,
+  .settings-head-actions > .button,
+  .settings-head-actions > * {
+    width: 100%;
+  }
+
+  .settings-head > .tabs {
+    max-width: none;
+  }
+}

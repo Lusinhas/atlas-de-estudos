@@ -1,0 +1,133 @@
+:root {
+  --bar-height: 3.5rem;
+  --side-width: 15rem;
+  --rail-width: 4.25rem;
+  --side: var(--side-width);
+  --sticky-top: calc(var(--bar-height) + var(--space-4));
+  scroll-padding-top: calc(var(--bar-height) + var(--space-4));
+}
+
+:root[data-menu="collapsed"] {
+  --side: var(--rail-width);
+}
+
+:root:has(.mast:not(.mast-public):focus-within) {
+  scroll-padding-top: 0;
+}
+
+#atlas:has(> .mast:not(.mast-public)) {
+  display: grid;
+  grid-template:
+    "bar bar" auto
+    "side main" 1fr / var(--side) minmax(0, 1fr);
+  transition: grid-template-columns var(--duration-slow) var(--ease-snap);
+}
+
+#atlas > .mast {
+  grid-area: bar;
+}
+
+#atlas > .side {
+  grid-area: side;
+}
+
+#atlas > main {
+  grid-area: main;
+  overflow-x: clip;
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  :root {
+    --side: var(--rail-width);
+  }
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --sticky-top: var(--space-3);
+    scroll-padding-top: var(--space-3);
+  }
+
+  #atlas:has(> .mast:not(.mast-public)) {
+    grid-template:
+      "bar" auto
+      "main" 1fr / minmax(0, 1fr);
+  }
+}
+
+.page {
+  padding-block: var(--gap-page) var(--space-8);
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding-bottom: var(--space-6);
+  }
+}
+
+#atlas > main > :last-child {
+  margin-bottom: 0;
+}
+
+.crumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  margin-bottom: var(--space-3);
+  color: var(--text-faint);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.crumb a {
+  border-radius: var(--radius-s);
+  color: var(--text-soft);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.24em;
+}
+
+.crumb a:hover {
+  color: var(--text);
+  text-decoration-color: currentColor;
+}
+
+.crumb > [aria-hidden="true"] {
+  color: var(--text-disabled);
+}
+
+.crumb > [aria-current="page"] {
+  overflow: hidden;
+  color: var(--text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.crumb-up > .icon {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .crumb > :not(.crumb-up) {
+    display: none;
+  }
+
+  .crumb > .crumb-up {
+    gap: var(--space-2);
+    min-width: 0;
+  }
+
+  .crumb-up > .icon {
+    display: block;
+    flex: none;
+  }
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .crumb a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: -12px;
+  }
+}

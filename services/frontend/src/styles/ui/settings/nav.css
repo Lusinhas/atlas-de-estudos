@@ -1,0 +1,95 @@
+.settings-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.settings-back {
+  margin-bottom: var(--space-1);
+}
+
+.settings-find {
+  --find-inset: calc((var(--space-3) + (var(--side-slot) - 18px) / 2) / 2);
+  --find-glass: 16px;
+  --find-start: calc(var(--space-3) - var(--find-inset));
+  position: relative;
+  display: flex;
+  margin: var(--space-1) var(--find-inset);
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    visibility 0s;
+}
+
+.settings-find[hidden] {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.settings-find > .icon {
+  position: absolute;
+  inset: 0 auto 0 calc(var(--find-start) + (var(--side-slot) - var(--find-glass)) / 2);
+  margin-block: auto;
+  color: var(--text-faint);
+  pointer-events: none;
+}
+
+.settings-find > input {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  height: var(--control-compact);
+  padding-inline: calc(var(--find-start) + var(--side-slot) + var(--side-gap) - 1px)
+    var(--space-2);
+  border-color: transparent;
+  background: var(--overlay);
+  box-shadow: none;
+  font-size: var(--size-small);
+}
+
+.settings-find > input:hover {
+  border-color: var(--control-line);
+}
+
+.settings-find > input:focus {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.settings-groups {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.settings-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-1);
+}
+
+.settings-group,
+.settings-group li {
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+@starting-style {
+  .settings-group,
+  .settings-group li {
+    opacity: 0;
+  }
+}
+
+.settings-none {
+  padding: var(--space-3);
+  color: var(--text-faint);
+  font-size: var(--size-label);
+}
+
+@container side (width < 80px) {
+  .settings-find,
+  .settings-none {
+    display: none;
+  }
+}

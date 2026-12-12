@@ -1,25 +1,39 @@
-import { AtlasIcon, ButtonLink, Illustration } from "~/ui/elements";
+import { Icon, WaitingRows } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
 
-export function EmptyBook() {
+const starts = [
+  ["/aulas", "lesson", "Explorar aulas"],
+  ["/questoes", "question", "Responder questões"],
+  ["/redacoes", "essay", "Escrever uma redação"],
+] as const;
+
+export function EmptyBook({ pending = false }: { pending?: boolean }) {
   return (
-    <div className="nb-empty">
-      <div className="nb-illustration">
-        <Illustration src="/art/sections/notebook-empty.png" />
-      </div>
-      <div>
-        <h3>Comece seu caderno</h3>
-        <p>
-          Abra uma aula e salve sua primeira anotação. Suas respostas e rascunhos de
-          redação também ficam reunidos aqui.
-        </p>
-        <div className="actions">
-          <ButtonLink primary href="/aulas">
-            <AtlasIcon name="lesson" size={19} />
-            Explorar aulas
-          </ButtonLink>
-          <ButtonLink href="/questoes">Praticar questões</ButtonLink>
-        </div>
-      </div>
-    </div>
+    <section
+      className="nb-start"
+      aria-labelledby={pending ? undefined : "nb-empty-title"}
+      aria-busy={pending || undefined}
+      data-pending={pending || undefined}
+    >
+      <EmptyState
+        id="nb-empty-title"
+        icon="notebook"
+        title="Nenhum registro no caderno"
+        actions={<Starts />}
+      >
+        As anotações, as respostas, as aulas concluídas e os rascunhos aparecem aqui
+        enquanto você estuda.
+      </EmptyState>
+      {pending && <WaitingRows label="Abrindo seus registros…" rows={2} />}
+    </section>
   );
+}
+
+function Starts() {
+  return starts.map(([href, icon, label]) => (
+    <a key={href} className="button small" href={href}>
+      <Icon name={icon} size={16} />
+      {label}
+    </a>
+  ));
 }

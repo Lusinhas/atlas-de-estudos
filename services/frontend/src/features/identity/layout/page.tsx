@@ -3,13 +3,14 @@ import { Account } from "~/features/identity/account";
 import { Recover, Reset } from "~/features/identity/recovery";
 import { Inbox, Login, Register, Verify } from "~/features/identity/screen";
 import type { StudentSession } from "~/features/identity/session";
-import { Illustration } from "~/ui/elements";
+import { useSite } from "~/ui/brand";
 
 import { useSignupNavigation } from "./navigation";
-import { titles } from "./route";
-import { IdentityBack } from "./status";
+import { entryLead, screenTitle, settingsScreen } from "./route";
+import { IdentityPanel } from "./status";
 
 export function Identity({ url: address, data }: PageProps) {
+  const site = useSite();
   const state = data as StudentSession;
   const { url, screen, recipient, registered } = useSignupNavigation(
     address,
@@ -17,8 +18,8 @@ export function Identity({ url: address, data }: PageProps) {
   );
   const login = state.accessRequired ? "/?conta=entrar" : "/entrar";
 
-  if (screen === "conta") {
-    return <Account initial={state} />;
+  if (settingsScreen(screen)) {
+    return <Account initial={state} screen={screen} />;
   }
 
   if (screen === "cadastro") {
@@ -30,32 +31,26 @@ export function Identity({ url: address, data }: PageProps) {
   }
 
   if (screen === "verificar") {
-    return <Verify login={login} />;
+    return <Verify login={login} required={state.emailVerificationRequired} />;
   }
 
-  return (
-    <div className="wrap identity">
-      <IdentityBack login={screen === "entrar" ? undefined : login} />
-      <div className="identity-card" data-screen={screen}>
-        <Illustration
-          as="div"
-          className="identity-visual"
-          src="/art/sections/home-write.png"
-          priority
-        />
-        <section className="identity-content" aria-labelledby="identity-title">
-          <h1 id="identity-title" tabIndex={-1}>
-            {titles[screen]}
-          </h1>
-          {screen === "recuperar" && (
-            <Recover available={state.passwordRecoveryAvailable} />
-          )}
-          {screen === "redefinir" && (
-            <Reset available={state.passwordRecoveryAvailable} />
-          )}
-          {screen === "entrar" && <Login initial={state} url={url} />}
-        </section>
-      </div>
-    </div>
+  if (screen === "entrar") {
+    return (
+      <IdentityPanel
+        title={screenTitle(screen, site)}
+        back="/"
+        description={entryLead(site)}
+      >
+        <Login initial={state} url={url} />
+      </IdentityPanel>
+    );
+  }
+
+  const available = state.passwordRecoveryAvailable;
+
+  return screen === "recuperar" ? (
+    <Recover available={available} login={login} />
+  ) : (
+    <Reset available={available} login={login} />
   );
 }

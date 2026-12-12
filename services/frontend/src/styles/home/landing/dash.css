@@ -1,0 +1,45 @@
+.dash {
+  display: flex;
+  flex-direction: column;
+}
+
+.dash > * + * {
+  margin-block-start: var(--gap-page);
+}
+
+.dash-study {
+  display: grid;
+  gap: var(--gap-page);
+}
+
+:root[data-motion="paused"] .home:has(.dash-study[data-holding]) > :not(.dash) {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home:has(.dash-study[data-holding]) > :not(.dash) {
+    visibility: hidden;
+  }
+}
+
+.dash h1 {
+  font-size: var(--display-m);
+  text-wrap: balance;
+}
+
+@media (max-width: 720px) {
+  .dash h1 {
+    font-size: var(--display-s);
+  }
+}
+
+.home {
+  display: grid;
+  align-content: start;
+  gap: var(--gap-page);
+}
+
+.home .sheet-head > h2 {
+  font-size: var(--size-title);
+  letter-spacing: var(--tracking-display);
+}

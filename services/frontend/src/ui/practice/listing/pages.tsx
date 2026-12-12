@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { pageWindow } from "~/ui/catalog/pagination";
-import { AtlasIcon } from "~/ui/elements";
+import { Icon } from "~/ui/elements";
 import { formatCount } from "~/ui/practice/layout";
 
 interface Props {
@@ -29,8 +29,13 @@ export function Pages({ url, total, page, pageSize }: Props) {
 
   return (
     <nav className="pr-pager" aria-label="Paginação">
-      <p>
-        <strong>{formatCount(total)}</strong> resultados
+      <p className="meta">
+        <span>
+          <strong>{formatCount(total)}</strong> resultados
+        </span>
+        <span>
+          Página {page} de {last}
+        </span>
       </p>
       <div>
         <Direction previous href={page > 1 ? href(page - 1) : undefined} />
@@ -40,6 +45,7 @@ export function Pages({ url, total, page, pageSize }: Props) {
               <span aria-hidden="true">…</span>
             )}
             <a
+              className="button small"
               href={href(number)}
               aria-current={page === number ? "page" : undefined}
               aria-label={`Página ${number} de ${last}`}
@@ -56,14 +62,25 @@ export function Pages({ url, total, page, pageSize }: Props) {
 
 function Direction({ previous, href }: { previous?: boolean; href?: string }) {
   const label = previous ? "Página anterior" : "Próxima página";
-  const icon = <AtlasIcon name="arrow" size={15} />;
+  const icon = <Icon name="arrow" size={16} />;
 
   return href ? (
-    <a aria-label={label} href={href} rel={previous ? "prev" : "next"}>
+    <a
+      className="button small"
+      aria-label={label}
+      href={href}
+      rel={previous ? "prev" : "next"}
+    >
       {icon}
     </a>
   ) : (
-    <button type="button" disabled aria-label={label} data-previous={previous}>
+    <button
+      className="button small"
+      type="button"
+      disabled
+      aria-label={label}
+      data-previous={previous}
+    >
       {icon}
     </button>
   );

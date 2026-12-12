@@ -1,0 +1,83 @@
+.api-docs .masthead h1 {
+  overflow-wrap: anywhere;
+}
+
+.api-docs noscript .panel {
+  color: var(--text-soft);
+}
+
+.api-docs #swagger-ui {
+  min-height: 24rem;
+}
+
+#swagger-ui .swagger-ui {
+  background: transparent;
+  color: var(--text);
+}
+
+#swagger-ui .swagger-ui > div:last-child {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+#swagger-ui .swagger-ui > div:last-child > .information-container,
+#swagger-ui .swagger-ui > div:last-child > main {
+  grid-column: 1 / -1;
+}
+
+#swagger-ui .swagger-ui .wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+#swagger-ui .swagger-ui :where(*) {
+  font-family: var(--font-text);
+}
+
+#swagger-ui :is(code, pre, pre *, .microlight, .microlight *) {
+  font-family: var(--font-code);
+}
+
+#swagger-ui
+  :is(
+    .opblock-summary-path,
+    .opblock-summary-path *,
+    .parameter__type,
+    .parameter__in,
+    .prop-type,
+    .model,
+    .model *,
+    .response-col_status
+  ) {
+  font-family: var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+#swagger-ui a {
+  color: var(--link);
+}
+
+#swagger-ui a:focus-visible,
+#swagger-ui button:focus-visible,
+#swagger-ui input:focus-visible,
+#swagger-ui select:focus-visible,
+#swagger-ui textarea:focus-visible,
+#swagger-ui summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+#swagger-ui .loading-container .loading::before {
+  border-color: var(--blue-300) var(--line-strong) var(--line-strong);
+}
+
+#swagger-ui .loading-container .loading::after {
+  color: var(--text-soft);
+  font-family: var(--font-ui);
+}
+
+@media (max-width: 720px) {
+  #swagger-ui .swagger-ui > div:last-child {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

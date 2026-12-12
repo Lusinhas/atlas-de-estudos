@@ -1,0 +1,70 @@
+.nb-mistake {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--pad-box);
+}
+
+.nb-mistake > h3 {
+  font: var(--weight-strong) var(--size-read) / var(--leading-tight) var(--font-ui);
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+.nb-mistake > h3 > a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.2em;
+  transition:
+    color var(--tint-time) var(--ease-out),
+    text-decoration-color var(--tint-time) var(--ease-out);
+}
+
+.nb-mistake > h3 > a:hover {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+}
+
+.nb-mistake > .actions {
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.nb-outcome strong {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.nb-outcome .icon {
+  flex: none;
+  color: var(--text-faint);
+}
+
+.nb-edit > .icon {
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.nb-edit[aria-expanded="true"] {
+  --button-surface: var(--overlay);
+  --button-ink: var(--text);
+}
+
+.nb-edit[aria-expanded="true"] > .icon {
+  rotate: 180deg;
+}
+
+@media (max-width: 720px) {
+  .nb-mistake > .actions > :first-child {
+    flex: 1 1 100%;
+  }
+
+  .nb-mistake > .actions > .quiet {
+    margin-left: calc(-1 * var(--space-3));
+  }
+
+  .nb-mistake > h3 > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

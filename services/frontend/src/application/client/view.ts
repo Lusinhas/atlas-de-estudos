@@ -1,4 +1,5 @@
 import { section } from "~/application/routing/section";
+import type { Islands } from "~/ui/islands";
 
 const views = {
   identity: async () => (await import("~/features/identity/layout")).Identity,
@@ -15,3 +16,10 @@ export function view(url: string, status: number, landing = false) {
 
   return status < 400 && domain ? views[domain]() : undefined;
 }
+
+export const islands: Islands = {
+  "lesson-progress": async () =>
+    (await import("~/features/study/progress")).LessonProgress,
+  "course-progress": async () =>
+    (await import("~/features/study/progress")).CourseProgress,
+};

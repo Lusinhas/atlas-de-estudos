@@ -1,93 +1,78 @@
 .nb-reading {
   min-height: 100svh;
-  color: #203653;
-  font:
-    1rem / 1.55 system-ui,
-    sans-serif;
+  background: var(--canvas);
+  color: var(--text);
 }
-.nb-readerbar {
-  color: #fff;
-  background: #233b7d;
-}
-.nb-readerbar > div,
-.nb-reader {
-  width: min(48rem, calc(100% - 2rem));
-  margin-inline: auto;
-}
-.nb-readerbar > div {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-block: 1rem;
-}
-.nb-readerbar a {
-  color: inherit;
-  text-underline-offset: auto;
-}
+
 .nb-reader {
   display: grid;
-  gap: 1rem;
-  padding-block: 1.25rem 4rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
+  padding-block: var(--space-8) var(--space-16);
+  padding-inline: max(var(--page-gutter), (100% - 52rem) / 2);
 }
-.nb-paper {
-  padding: clamp(1rem, 3vw, 1.6rem);
-  margin: 0 0 1rem;
-  border: 1px solid #bdcce1;
-  border-radius: 12px;
-  box-shadow: 0 2px #c5d4e9;
-  background: white;
+
+.nb-reader > .masthead {
+  margin-bottom: 0;
+}
+
+.nb-lesson,
+.nb-practice {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.nb-practice > h2 {
+  font-size: var(--display-m);
+}
+
+.nb-reader-status {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.nb-reader-status > h1 {
+  font-size: var(--display-m);
+}
+
+.nb-reader-status > p {
+  color: var(--text-soft);
+}
+
+.nb-library .row-link {
+  padding-inline: var(--pad-box);
+}
+
+.nb-library .row-link > span {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.nb-library strong {
   overflow-wrap: anywhere;
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
 }
-.nb-reader :is(h1, h2, h3, h4) {
-  font-family: inherit;
-  font-weight: 700;
-  line-height: 1.23;
-  color: #203b62;
-  letter-spacing: normal;
+
+.nb-library small {
+  color: var(--text-soft);
+  font: var(--size-small) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
 }
-.nb-reader h1 {
-  margin: 0.67em 0;
-  font-size: clamp(1.65rem, 4vw, 2.3rem);
+
+.nb-reader .empty-actions > .button {
+  white-space: normal;
 }
-.nb-reader h2 {
-  margin: 0.83em 0;
-  font-size: 1.5rem;
-}
-.nb-reader h3 {
-  margin: 1em 0;
-  font-size: 1.17rem;
-}
-.nb-reader p,
-.nb-reader .rich p,
-.nb-reader .rich p + p {
-  margin: 1em 0;
-  line-height: inherit;
-}
-.nb-reader > .nb-paper {
-  margin-block: 0;
-}
-.nb-paper > :first-child,
-.nb-reader .rich > :first-child {
-  margin-block-start: 0;
-}
-.nb-paper > :last-child,
-.nb-reader .rich > :last-child {
-  margin-block-end: 0;
-}
-.nb-reader-status > h1:first-child {
-  margin-block-start: 0.67em;
-}
-.nb-reader .nb-reader-status > p:last-child {
-  margin-block-end: 1rem;
-}
-.nb-reader-status > a {
-  color: #294e93;
-  text-underline-offset: auto;
-}
-.nb-reader summary {
-  padding: 0.6rem 0;
-  cursor: pointer;
-  color: #2d4c83;
-  font-weight: 690;
+
+@media (max-width: 720px) {
+  .nb-practice > h2 {
+    font-size: var(--display-s);
+  }
+
+  .nb-reader {
+    gap: var(--space-6);
+    padding-block: var(--space-6) var(--space-12);
+  }
 }

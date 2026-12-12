@@ -1,0 +1,116 @@
+.side-account {
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  padding-inline-end: var(--space-1);
+  border-radius: var(--radius-m);
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.side-user {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: var(--side-gap);
+  min-width: 0;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-m);
+  background: none;
+  color: var(--text);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-align: start;
+  text-decoration: none;
+  anchor-name: --account;
+}
+
+.side-avatar {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: var(--side-slot);
+  height: var(--side-slot);
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--sunken);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+}
+
+.side-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: opacity var(--duration-quick) var(--ease-out);
+}
+
+.side-gear {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  align-self: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out),
+    opacity var(--duration-quick) var(--ease-out);
+}
+
+.side-join {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  align-self: center;
+  min-height: 32px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-small) / 1.2 var(--font-ui);
+  text-decoration: none;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.side-account:hover,
+.side-account:has(> .account-menu:popover-open) {
+  background: var(--overlay);
+}
+
+.side-gear:hover,
+.side-gear[aria-current],
+.side-join:hover {
+  background: var(--nav-current);
+  color: var(--text);
+}
+
+.side-user:focus-visible,
+.side-gear:focus-visible,
+.side-join:focus-visible {
+  outline-offset: -2px;
+}
+
+@container side (width < 80px) {
+  .side-account {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .side-user {
+    flex: none;
+    justify-content: center;
+    padding: var(--space-2);
+  }
+
+  .side-name,
+  .side-gear,
+  .side-join {
+    display: none;
+  }
+}

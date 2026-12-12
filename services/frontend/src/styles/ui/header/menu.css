@@ -1,0 +1,28 @@
+.mast-preferences {
+  position: relative;
+}
+
+.menu.appearance-menu {
+  --menu-top: calc(var(--bar-height) - var(--space-1));
+  --menu-right: var(--space-3);
+  position: fixed;
+}
+
+@position-try --appearance-edge {
+  top: calc(anchor(bottom) + var(--space-2));
+  right: var(--space-3);
+}
+
+@supports (anchor-name: --appearance) {
+  .appearance-trigger {
+    anchor-name: --appearance;
+  }
+
+  .menu.appearance-menu {
+    position-anchor: --appearance;
+    inset: auto;
+    top: calc(anchor(bottom) + var(--space-2));
+    right: anchor(right);
+    position-try-fallbacks: --appearance-edge;
+  }
+}

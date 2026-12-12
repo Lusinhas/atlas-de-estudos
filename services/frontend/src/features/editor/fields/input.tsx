@@ -1,114 +1,103 @@
 import { useId } from "react";
-import type { Row } from "~/features/editor/session";
-import { type FieldName, inputType, labels } from "./schema";
-import { alternatives, display } from "./values";
+import {
+  Choices,
+  Control,
+  described,
+  Select,
+  selectOptions,
+} from "~/features/editor/controls";
+import { Relation } from "~/features/editor/relation";
+import type { Row } from "~/features/editor/session/state";
+import { Texts } from "~/features/editor/texts";
+import { display } from "./blocks";
+import { type FieldName, fieldLabel, fieldRows, inputType } from "./schema";
 
-interface Field {
+interface Source {
   name: FieldName;
   value: unknown;
   options?: Row[];
-  choices?: unknown;
-  section?: string;
+  answer?: unknown;
+  resource?: string;
+  hint?: string;
+  problem?: string;
+  required?: boolean;
+  locked?: boolean;
+  span?: string;
 }
 
-export function Input({ name, value, options, section, choices }: Field) {
-  const id = useId();
-  const label =
-    name === "context" && section === "redacoes" ? "Textos de apoio" : labels[name];
+type TextProps = Source & { id: string; label: string };
 
-  const type = inputType(name);
+const relations = new Set<FieldName>(["examId", "moduleId", "institutionId"]);
+const codes = new Set<FieldName>(["slug", "code"]);
+
+export function Input(props: Source) {
+  const { name, value, options, resource, hint, problem, required, span } = props;
+  const id = useId();
+  const label = fieldLabel(name, resource);
+  const entries = selectOptions(name, value, options);
 
   if (name === "choices") {
-    return (
-      <fieldset>
-        <legend>Alternativas</legend>
-        {[...alternatives(value)].map(([letter, choice]) => (
-          <label key={letter}>
-            Alternativa {letter}
-            <textarea
-              name={`choice-${letter}`}
-              rows={3}
-              defaultValue={display(choice?.content)}
-            />
-          </label>
-        ))}
-      </fieldset>
-    );
+    return <Choices id={id} value={value} answer={props.answer} />;
   }
 
-  if (type === "textarea") {
-    return (
-      <label>
-        {label}
-        <textarea name={name} rows={6} defaultValue={display(value)} />
-      </label>
-    );
-  }
-
-  const entries = selectOptions(name, value, choices);
   if (entries) {
-    const selected = name === "publication" ? "" : display(value);
-    if (selected && !entries.some(([key]) => key === selected)) {
-      entries.push([selected, selected]);
-    }
+    const select = { id, label, name, entries, value, required, hint, problem, span };
 
+    return <Select {...select} />;
+  }
+
+  if (name === "context" && resource === "essays") {
     return (
-      <label>
-        {label}
-        <select name={name} defaultValue={selected}>
-          {entries.map(([key, text]) => (
-            <option value={key} key={key}>
-              {text}
-            </option>
-          ))}
-        </select>
-      </label>
+      <Texts
+        id={id}
+        label={label}
+        name={name}
+        value={value}
+        span={span}
+        problem={problem}
+      />
     );
   }
 
-  const relation = ["examId", "moduleId", "institutionId"].includes(name);
+  if (relations.has(name)) {
+    return <Relation {...props} id={id} label={label} />;
+  }
 
-  return (
-    <>
-      <label>
-        {label}
-        <input
+  if (inputType(name) === "textarea" || inputType(name) === "memo") {
+    return (
+      <Control id={id} label={label} span={span} problem={problem}>
+        <textarea
+          id={id}
           name={name}
-          type={type}
-          list={relation ? id : undefined}
+          rows={fieldRows(name)}
+          required={required}
           defaultValue={display(value)}
+          {...described(id, undefined, problem)}
         />
-      </label>
-      {relation && (
-        <datalist id={id}>
-          {options?.map((item) => (
-            <option key={String(item.id)} value={String(item.id)}>
-              {String(item.title ?? item.name ?? item.id)}
-            </option>
-          ))}
-        </datalist>
-      )}
-    </>
-  );
+      </Control>
+    );
+  }
+
+  return <Text {...props} id={id} label={label} />;
 }
 
-function selectOptions(name: FieldName, value: unknown, choices: unknown) {
-  switch (name) {
-    case "publication":
-      return [
-        ["", value ? "Manter publicada" : "Manter em rascunho"],
-        value ? ["draft", "Retirar de publicação"] : ["publish", "Publicar aula"],
-      ];
-    case "kind":
-      return [
-        ["", "Manter formato padrão"],
-        ["objetiva", "objetiva"],
-        ["discursiva", "discursiva"],
-      ];
-    case "answer":
-      return [
-        ["", "Sem gabarito"],
-        ...Array.from(alternatives(choices).keys(), (key) => [key, key]),
-      ];
-  }
+function Text(props: TextProps) {
+  const { id, label, name, value, hint, problem, required, locked, span } = props;
+  const number = inputType(name) === "number";
+
+  return (
+    <Control id={id} label={label} span={span} hint={hint} problem={problem}>
+      <input
+        id={id}
+        name={name}
+        type={inputType(name)}
+        inputMode={number ? "numeric" : undefined}
+        className={codes.has(name) ? "editor-code" : undefined}
+        required={required}
+        readOnly={locked}
+        defaultValue={display(value)}
+        {...described(id, hint, problem)}
+      />
+    </Control>
+  );
 }

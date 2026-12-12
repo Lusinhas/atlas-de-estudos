@@ -1,0 +1,127 @@
+.st-sections {
+  width: fit-content;
+}
+
+.st-stages > ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--sunken);
+  list-style: none;
+}
+
+.st-stages a {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-content: center;
+  column-gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-1) var(--space-4) var(--space-1) var(--space-2);
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.25 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    box-shadow var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.st-stages a:hover {
+  background: var(--overlay);
+  color: var(--text);
+}
+
+.st-stages a[aria-current] {
+  background: var(--surface);
+  box-shadow: var(--depth-key);
+  color: var(--text);
+}
+
+.st-stages a:focus-visible {
+  outline-offset: -2px;
+}
+
+.st-stages-number {
+  display: grid;
+  grid-row: span 2;
+  place-items: center;
+  align-self: center;
+  min-width: 28px;
+  height: 28px;
+  border-radius: var(--radius-s);
+  background: var(--overlay);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+[aria-current] > .st-stages-number {
+  background: var(--choice);
+  color: var(--choice-ink);
+}
+
+[data-done] > .st-stages-number {
+  background: var(--choice);
+  color: var(--text-soft);
+}
+
+.st-stages-title,
+.st-stages-count {
+  grid-column: 2;
+}
+
+.st-stages-count {
+  color: var(--text-faint);
+  font: var(--size-small) / 1.25 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 720px) {
+  .tabs.st-sections {
+    width: auto;
+    max-width: none;
+  }
+
+  .tabs.st-sections > a {
+    flex: 1 0 auto;
+    justify-content: center;
+    padding-inline: var(--space-3);
+  }
+
+  .st-section-full {
+    display: none;
+  }
+
+  .tabs.st-sections > a::after {
+    content: attr(data-short);
+  }
+
+  .st-stages > ol {
+    flex-wrap: nowrap;
+    width: auto;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: inline proximity;
+    scrollbar-width: none;
+  }
+
+  .st-stages li {
+    flex: none;
+    scroll-snap-align: start;
+  }
+}
+
+@media (forced-colors: active) {
+  .st-stages a[aria-current] {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
+  }
+}

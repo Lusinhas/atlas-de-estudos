@@ -7,7 +7,7 @@ import type { Page } from "@playwright/test";
 import { startLocal } from "@scripts/local/host";
 import { copySchema } from "~/platform/database/copy";
 import { migrate } from "~/platform/database/schema";
-import { seed, seedEditor } from "~/platform/fixtures/catalog";
+import { seed, seedEditor } from "~/platform/fixtures";
 
 export async function fixture(
   port = 0,

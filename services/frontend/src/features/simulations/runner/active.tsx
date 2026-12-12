@@ -1,7 +1,7 @@
-import { ArrowLeft, ArrowRight, CheckCheck } from "lucide-react";
-import { ItemReader, Navigation, Progress } from "~/features/simulations/reading";
+import { useState } from "react";
+import { Confirm, ExamBar } from "~/features/simulations/delivery";
+import { AnswerCard, Paper } from "~/features/simulations/reading";
 import { move, type Session } from "~/features/simulations/session";
-import { SectionTitle } from "~/ui/practice";
 
 interface Props {
   session: Session;
@@ -12,82 +12,56 @@ interface Props {
 }
 
 export function Active({ session: s, now, update, finish, grading }: Props) {
+  const [asking, ask] = useState(false);
   const item = s.items[s.index];
-  const navigate = (i: number) => update(move(s, i, Date.now()));
-  const choose = (v: string) =>
-    update({ ...s, choices: { ...s.choices, [item.id]: v } });
+  const navigate = (index: number) => update(move(s, index, Date.now()));
+  const choose = (value: string) =>
+    update({ ...s, choices: { ...s.choices, [item.id]: value } });
+  const answered = s.items.filter(({ id }) => s.choices[id]).length;
+  const deliver = () => (s.locked ? finish() : ask(true));
 
   return (
     <section className="sim-active">
-      <SectionTitle>Caderno do simulado</SectionTitle>
-      <Progress session={s} now={now} />
-      {s.items.length < s.requested && (
-        <p>
-          <b>Caderno incompleto</b> · {s.items.length} questões disponíveis.
-        </p>
-      )}
-      <fieldset disabled={s.locked} className="sim-session">
-        <Navigation session={s} navigate={navigate} />
-        <article className="pr-card sim-paper" aria-label="Questão atual">
-          <header>
-            <h3>
-              Questão {s.index + 1} de {s.items.length}
-            </h3>
-            <span>
-              {item.board} · {item.year} · {item.subject}
-            </span>
-          </header>
-          <ItemReader
-            key={item.id}
-            id={item.id}
+      <ExamBar session={s} now={now} grading={grading} deliver={deliver} />
+      {s.items.length < s.requested && <Shortfall available={s.items.length} />}
+      <div className="pr-detail">
+        <fieldset disabled={s.locked} className="sim-session">
+          <Paper
+            item={item}
+            index={s.index}
+            total={s.items.length}
             selection={s.choices[item.id] ?? ""}
             choose={choose}
+            navigate={navigate}
           />
-          <button
-            className="sim-clear"
-            type="button"
-            disabled={!s.choices[item.id]}
-            onClick={() => choose("")}
-          >
-            Limpar resposta
-          </button>
-        </article>
-        <div className="pr-actions sim-paging">
-          <button
-            className="pr-button"
-            type="button"
-            disabled={!s.index}
-            onClick={() => navigate(s.index - 1)}
-          >
-            <ArrowLeft size={16} aria-hidden="true" />
-            Questão anterior
-          </button>
-          <button
-            className="pr-button"
-            type="button"
-            disabled={s.index === s.items.length - 1}
-            onClick={() => navigate(s.index + 1)}
-          >
-            Próxima questão
-            <ArrowRight size={16} aria-hidden="true" />
-          </button>
-        </div>
-      </fieldset>
-      <div className="sim-submit">
-        <button
-          className="pr-button primary"
-          type="button"
-          disabled={grading}
-          onClick={finish}
-        >
-          <CheckCheck size={18} aria-hidden="true" />
-          {grading
-            ? "Corrigindo…"
-            : s.locked
-              ? "Tentar corrigir novamente"
-              : "Corrigir simulado"}
-        </button>
+        </fieldset>
+        <aside className="pr-rail sim-rail" aria-label="Andamento do simulado">
+          <fieldset disabled={s.locked} className="sim-session">
+            <AnswerCard session={s} navigate={navigate} />
+          </fieldset>
+        </aside>
       </div>
+      <Confirm
+        open={asking}
+        answered={answered}
+        total={s.items.length}
+        cancel={() => ask(false)}
+        confirm={() => {
+          ask(false);
+          finish();
+        }}
+      />
     </section>
+  );
+}
+
+function Shortfall({ available }: { available: number }) {
+  const count =
+    available === 1 ? "1 questão disponível" : `${available} questões disponíveis`;
+
+  return (
+    <p className="notice warning">
+      <b>Caderno incompleto:</b> {count} para esses filtros.
+    </p>
   );
 }

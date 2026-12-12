@@ -10,12 +10,16 @@ export const labels = {
   answer: "Gabarito",
   choices: "Alternativas",
   moduleId: "Etapa vinculada",
+  courseId: "Disciplina",
+  area: "Categoria",
   slug: "Identificador na URL",
   title: "Título",
   subtitle: "Subtítulo",
+  description: "Descrição",
   content: "Conteúdo",
   publication: "Publicação da aula",
   year: "Ano",
+  position: "Posição na lista",
   institutionId: "Instituição",
   theme: "Tema",
   phase: "Fase",
@@ -24,6 +28,8 @@ export const labels = {
   caption: "Legenda",
   credit: "Crédito",
   sourceUrl: "Endereço da fonte",
+  icon: "Ícone",
+  check: "Pergunta rápida",
 };
 
 export type FieldName = keyof typeof labels;
@@ -39,17 +45,45 @@ export const fieldSets: Record<string, readonly FieldName[]> = {
     "answer",
     "choices",
   ],
-  lessons: ["moduleId", "slug", "title", "subtitle", "content", "publication"],
+  lessons: ["moduleId", "slug", "title", "subtitle", "content", "check", "publication"],
   essays: ["title", "slug", "year", "institutionId", "theme", "context", "sourceUrl"],
   exams: ["institutionId", "year", "title", "phase", "booklet"],
   institutions: ["name", "shortName", "slug"],
   assets: ["alt", "caption", "credit"],
+  areas: ["name", "slug", "description", "position", "icon"],
+  courses: ["title", "slug", "area", "description", "position", "icon"],
+  modules: ["courseId", "title", "slug", "description", "position"],
 };
+
+export const requiredFields: Record<string, readonly FieldName[]> = {
+  areas: ["name", "slug"],
+  courses: ["title", "slug", "area"],
+  modules: ["courseId", "title", "slug"],
+};
+
+const renamed: Record<string, Partial<Record<FieldName, string>>> = {
+  essays: { context: "Textos de apoio" },
+  areas: { name: "Nome da categoria" },
+  courses: { title: "Nome da disciplina" },
+  modules: { title: "Nome da etapa" },
+};
+
+const rows: Partial<Record<FieldName, number>> = {
+  statement: 6,
+  context: 5,
+  content: 14,
+  description: 3,
+};
+
+export function fieldLabel(name: FieldName, resource = "") {
+  return renamed[resource]?.[name] ?? labels[name];
+}
 
 export function inputType(name: FieldName) {
   switch (name) {
     case "number":
     case "year":
+    case "position":
       return "number";
     case "sourceUrl":
       return "url";
@@ -57,7 +91,13 @@ export function inputType(name: FieldName) {
     case "context":
     case "content":
       return "textarea";
+    case "description":
+      return "memo";
     default:
       return "text";
   }
+}
+
+export function fieldRows(name: FieldName) {
+  return rows[name] ?? 6;
 }

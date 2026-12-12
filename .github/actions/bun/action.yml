@@ -27,7 +27,7 @@ runs:
           atlas-bun-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.bun-version }}-
     - if: inputs.populate-cache == 'true'
       shell: bash
-      run: make install-bun
+      run: make install PART=bun
     - name: Guardar os pacotes dos três lockfiles
       if: inputs.populate-cache == 'true' && steps.packages.outputs.cache-hit != 'true'
       uses: actions/cache/save@v6.1.0

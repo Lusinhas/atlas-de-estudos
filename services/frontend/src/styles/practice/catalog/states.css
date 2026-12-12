@@ -1,0 +1,22 @@
+[data-catalog-results] .pr-list {
+  transition: opacity var(--duration-base) var(--ease-out);
+}
+
+[data-catalog-results][aria-busy="true"] .pr-list {
+  opacity: 0.5;
+  transition-delay: var(--duration-quick);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-catalog-results]:not([data-updated]) [data-result-key] {
+    animation: atlas-rise var(--duration-base) var(--ease-out) backwards;
+  }
+
+  [data-catalog-results]:not([data-updated]) [data-result-key]:nth-child(2) {
+    animation-delay: var(--stagger);
+  }
+
+  [data-catalog-results]:not([data-updated]) [data-result-key]:nth-child(n + 3) {
+    animation-delay: calc(var(--stagger) * 2);
+  }
+}

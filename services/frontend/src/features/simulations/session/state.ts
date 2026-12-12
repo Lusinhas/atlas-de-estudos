@@ -1,3 +1,5 @@
+import { invalidPlan } from "./plan";
+
 export interface Item {
   id: string;
   revision: string;
@@ -26,23 +28,6 @@ export interface Session {
   elapsed: Record<string, number>;
   locked: boolean;
   score?: Score;
-}
-
-export const maximum = { questions: 60, minutes: 300 } as const;
-
-export function invalidPlan(count: number, duration: number | null) {
-  if (!Number.isInteger(count) || count < 1 || count > maximum.questions) {
-    return `Escolha de 1 a ${maximum.questions} questões.`;
-  }
-
-  if (
-    duration !== null &&
-    (!Number.isInteger(duration) || duration < 1 || duration > maximum.minutes)
-  ) {
-    return `Informe uma duração de 1 a ${maximum.minutes} minutos.`;
-  }
-
-  return "";
 }
 
 export function begin(

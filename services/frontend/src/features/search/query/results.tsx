@@ -1,53 +1,66 @@
 import type { Api, PageProps } from "~/application/routing";
-import { Crumb } from "~/ui/common";
+import { narrowed, pageLimit, type Result, search } from "~/features/search/data";
 import { PageHeader } from "~/ui/elements";
+import { Blank, Filtered, Missing } from "./empty";
+import { Filters } from "./filters";
 import { Groups } from "./groups";
-import { pageLimit, type Result, search } from "./model";
 
-export function loadSearch(url: URL, api: Api) {
+const summary = "Procure aulas, questões, propostas de redação e estratégias de prova.";
+
+export async function loadSearch(url: URL, api: Api) {
   return search(url.searchParams.get("busca") ?? "", api, pageLimit);
 }
 
 export function SearchPage({ url, data }: PageProps) {
-  const term = new URL(url).searchParams.get("busca") ?? "";
+  const address = new URL(url);
+  const term = (address.searchParams.get("busca") ?? "").trim();
   const results = data as Result[];
-  const count = results.length;
-  const unit = count === 1 ? "resultado" : "resultados";
+  const shown = narrowed(results, address);
+  const filtered = results.length > 0 && !shown.length;
 
   return (
     <div className="wrap page search-page">
-      <Crumb label="Busca" />
       <PageHeader
+        cover="search"
         title="Busca no acervo"
-        description="Procure aulas, questões, propostas de redação e estratégias de prova."
-        image="/art/sections/search.png"
-      />
-      <div className="search-body">
-        <form className="search-tools" action="/busca">
-          <label>
-            Tema ou palavra
-            <input
-              name="busca"
-              type="search"
-              defaultValue={term}
-              maxLength={160}
-              required
-              minLength={2}
-            />
-          </label>
-          <button type="submit" className="button primary">
-            Buscar no Atlas
-          </button>
-        </form>
-        {term && (
-          <p role="status">
-            {count
-              ? `Mostrando ${count} ${unit} para “${term}”.`
-              : `Nenhum resultado para “${term}”. Experimente outro termo.`}
-          </p>
-        )}
-        <Groups results={results} term={term} />
-      </div>
+        description={term ? undefined : summary}
+      >
+        {term && <Status term={term} count={shown.length} filtered={filtered} />}
+      </PageHeader>
+      {results.length > 0 && (
+        <Filters url={address} results={results} total={shown.length} />
+      )}
+      {filtered ? (
+        <Filtered term={term} total={results.length} />
+      ) : shown.length ? (
+        <Groups results={shown} term={term} />
+      ) : term ? (
+        <Missing />
+      ) : (
+        <Blank />
+      )}
     </div>
+  );
+}
+
+function Status({
+  term,
+  count,
+  filtered,
+}: {
+  term: string;
+  count: number;
+  filtered: boolean;
+}) {
+  const unit = count === 1 ? "resultado" : "resultados";
+
+  return (
+    <p className="search-status" role="status">
+      {count
+        ? `Mostrando ${count} ${unit} para “${term}”.`
+        : filtered
+          ? `Nenhum resultado para “${term}” com os filtros atuais.`
+          : `Nenhum resultado para “${term}”. Experimente outro termo.`}
+    </p>
   );
 }

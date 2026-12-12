@@ -1,11 +1,11 @@
-import "./notebook";
-import "./practice";
-import "./study";
 import "./ui";
 import "./home";
+import "./study";
+import "./practice";
+import "./notebook";
 import "./search";
-import "./editor";
 import "./identity";
-import "./account";
-import "./verification";
+import "./identity/account";
+import "./factors";
+import "./editor";
 import "./documentation";

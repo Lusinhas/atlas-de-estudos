@@ -1,0 +1,115 @@
+.question-options {
+  --bubble: 30px;
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-4) var(--sheet-pad, var(--space-5));
+  border: 0;
+}
+
+.question-legend {
+  float: inline-start;
+  width: 100%;
+  margin: 0 0 var(--space-1);
+  padding: 0;
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
+}
+
+:is(.pr-sheet-body, .question-sheet-body) + :is(.question-options, .pr-answer) {
+  border-top: 0;
+}
+
+:is(.pr-sheet-body, .question-sheet-body) + .question-options,
+.pr-sheet-body + .pr-answer > .question-options:first-child {
+  padding-top: var(--space-1);
+}
+
+.question-option {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--bubble) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.question-option:has(> .question-key) {
+  grid-template-columns: var(--bubble) minmax(0, 1fr) auto;
+}
+
+.question-option > input[type] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: inherit;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.question-option > input[type]:disabled {
+  opacity: 0;
+  cursor: default;
+}
+
+.question-text {
+  align-self: start;
+  min-width: 0;
+  padding-top: max(0px, calc((var(--bubble) - 1lh) / 2));
+  font-size: var(--size-body);
+  line-height: 1.6;
+}
+
+.question-text p {
+  margin: 0;
+}
+
+.question-text .pr-reading {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+:where(.question-option:not(:disabled *)):hover {
+  border-color: var(--control-line);
+}
+
+.question-option:has(> input:focus-visible) {
+  border-color: var(--control-line);
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.question-option:has(> input:checked):not([data-grade]) {
+  border-color: var(--choice-line);
+  background: var(--choice);
+}
+
+:disabled .question-option:not([data-grade], :has(> input:checked)) {
+  color: var(--text-soft);
+}
+
+@media (forced-colors: active) {
+  .question-option:has(> input:checked) {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+
+  .question-option:has(> input:focus-visible) {
+    outline: 3px solid CanvasText;
+    outline-offset: -3px;
+  }
+}

@@ -1,0 +1,35 @@
+use axum::extract::{Request, State};
+use axum::response::Response;
+use serde_json::json;
+use worker::Env;
+
+use crate::handlers::accounts::student::credentials;
+use crate::queries::accounts::account::session::close;
+use crate::services::accounts::access::authorize;
+use crate::services::accounts::session::admin;
+use atlas_infrastructure::queries::Db;
+use atlas_interface::models::{Result, reply};
+
+#[worker::send]
+pub(crate) async fn me(State(env): State<Env>, req: Request) -> Result<Response> {
+    let user = authorize(&Db::open(&env)?, &req, &env).await?;
+    Ok(reply(200, user.public()))
+}
+
+#[worker::send]
+pub(crate) async fn logout(State(env): State<Env>, req: Request) -> Result<Response> {
+    let db = Db::open(&env)?;
+    let user = authorize(&db, &req, &env).await?;
+    if user.student {
+        return credentials::logout(State(env), req).await;
+    }
+
+    let audit = user.audit(&db, "logout", "session", "")?;
+    let close = close(&db, &user.session)?;
+    db.commit(vec![audit, close]).await?;
+
+    let mut response = reply(200, json!({ "ok": true }));
+    admin::cookies(&mut response, &req, "", "", 0)?;
+
+    Ok(response)
+}

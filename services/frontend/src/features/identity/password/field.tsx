@@ -1,52 +1,48 @@
-import { Eye, EyeOff } from "lucide-react";
 import { useId, useState } from "react";
-import { type Length, minimum, Requirement, validate } from "./requirement";
+import { Icon } from "~/ui/elements";
 
-export function Secret({
-  label,
-  name = "password",
-  creating = false,
-}: {
+import { minimum, Requirement } from "./requirement";
+import { useRule } from "./rule";
+
+interface SecretProps {
   label: string;
   name?: string;
   creating?: boolean;
-}) {
+}
+
+export function Secret({ label, name = "password", creating = false }: SecretProps) {
   const [visible, reveal] = useState(false);
-  const [length, setLength] = useState<Length>("empty");
+  const rule = useRule();
   const id = useId();
   const hint = `${id}-length`;
-  const Glyph = visible ? EyeOff : Eye;
 
   return (
-    <div className="secret-field">
+    <div className="field">
       <label htmlFor={id}>{label}</label>
-      <div>
-        <div className="secret-input">
-          <input
-            id={id}
-            name={name}
-            type={visible ? "text" : "password"}
-            aria-describedby={creating ? hint : undefined}
-            autoComplete={creating ? "new-password" : "current-password"}
-            minLength={creating ? minimum : undefined}
-            onInput={
-              creating
-                ? ({ currentTarget }) => setLength(validate(currentTarget))
-                : undefined
-            }
-            required
-          />
-          <button
-            type="button"
-            aria-label={visible ? "Ocultar senha" : "Mostrar senha"}
-            aria-controls={id}
-            onClick={() => reveal(!visible)}
-          >
-            <Glyph size={19} aria-hidden="true" />
-          </button>
-        </div>
-        {creating && <Requirement id={hint} state={length} />}
+      <div className="secret-input">
+        <input
+          id={id}
+          name={name}
+          type={visible ? "text" : "password"}
+          aria-describedby={creating ? hint : undefined}
+          autoComplete={creating ? "new-password" : "current-password"}
+          minLength={creating ? minimum : undefined}
+          onInput={creating ? rule.input : undefined}
+          onInvalid={creating ? rule.invalid : undefined}
+          required
+        />
+        <button
+          type="button"
+          aria-label={visible ? "Ocultar senha" : "Mostrar senha"}
+          aria-controls={id}
+          onClick={() => reveal(!visible)}
+        >
+          <span key={visible ? "hide" : "show"} className="arrive">
+            <Icon name={visible ? "hide" : "show"} size={16} />
+          </span>
+        </button>
       </div>
+      {creating && <Requirement id={hint} {...rule.view} />}
     </div>
   );
 }

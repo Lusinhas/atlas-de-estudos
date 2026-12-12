@@ -28,7 +28,7 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
   const contract = await response;
   expect(contract.ok()).toBe(true);
   await expect(
-    page.getByRole("link", { name: "Atlas de Estudos, início" }),
+    page.getByRole("banner").getByRole("link", { name: "Atlas de Estudos, início" }),
   ).toBeVisible();
   await expect(page.getByRole("link", { name: "OpenAPI em JSON" })).toHaveAttribute(
     "href",
@@ -38,14 +38,19 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
 
   const spec = await contract.json();
   await expect(
-    page.getByRole("heading", { name: new RegExp(spec.info.title) }),
+    page.getByRole("heading", { level: 2, name: new RegExp(spec.info.title) }),
   ).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText([
+    "Documentação da API",
+  ]);
   expect(spec.paths["/api/health"].get).toBeTruthy();
   expect(
     Object.keys(spec.paths).filter((path) => /\/(admin|sync|student)(\/|$)/.test(path)),
   ).toEqual([]);
   const simulation = spec.paths["/api/simulations"].post;
-  const filter = page.getByPlaceholder("Filter by tag or path");
+  await expect(page.locator(".servers-title")).toHaveText("Servidores");
+  await expect(page.locator("section.models h4")).toContainText("Esquemas");
+  const filter = page.getByPlaceholder("Filtrar por tag ou caminho");
   await filter.fill(simulation.tags[0]);
   await expect(page.locator(".opblock-tag")).toHaveCount(1);
   await page.locator(".opblock-tag button").press("Enter");
@@ -55,7 +60,11 @@ test("o Swagger apresenta o contrato real em modo de leitura usando apenas o Atl
   });
   await operation.locator(".opblock-summary-control").press("Enter");
   await expect(operation.locator(".opblock-summary-method")).toHaveText("POST");
-  await expect(operation.getByRole("heading", { name: "Responses" })).toBeVisible();
+  await expect(operation.getByRole("heading", { name: "Respostas" })).toBeVisible();
+  await expect(page.locator(".opblock-tag .expand-operation")).toHaveAttribute(
+    "title",
+    "Fechar grupo",
+  );
   await expect(
     page.getByRole("button", { name: /try it out|execute|authorize/i }),
   ).toHaveCount(0);

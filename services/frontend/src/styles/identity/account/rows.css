@@ -1,0 +1,155 @@
+.settings-section {
+  scroll-margin-top: var(--sticky-top);
+}
+
+.settings-section-head[data-aside] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+}
+
+.settings-section-head[data-aside] > div {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.settings-section-head h2:focus {
+  outline: none;
+}
+
+.settings-blocks {
+  display: grid;
+  gap: var(--gap-box);
+  min-width: 0;
+}
+
+.setting-value {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  font: var(--weight-medium) var(--size-label) / 1.4 var(--font-ui);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.setting-value > .icon {
+  flex: none;
+  color: var(--text-faint);
+}
+
+.quiet-check {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--choice);
+  color: var(--text-soft);
+}
+
+.quiet-check > .icon {
+  scale: 0.75;
+}
+
+.setting-group {
+  display: grid;
+}
+
+.settings-rows > .setting-expand + *,
+.settings-rows > * + .setting-expand,
+.settings-rows > .setting-group + *,
+.settings-rows > * + .setting-group {
+  border-top: 1px solid var(--line);
+}
+
+.setting-expand > summary {
+  border-radius: 0;
+  list-style: none;
+  cursor: pointer;
+}
+
+.setting-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+.setting-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-height);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.2 var(--font-ui);
+  white-space: nowrap;
+  box-shadow: var(--depth-key);
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    border-color var(--tint-time) var(--ease-out),
+    box-shadow var(--key-time) var(--ease-out);
+}
+
+.setting-expand > summary:hover .setting-cue {
+  border-color: var(--text-faint);
+  background: var(--overlay);
+  box-shadow: var(--depth-key-hover);
+}
+
+.setting-expand > summary:active .setting-cue {
+  box-shadow: var(--depth-key-pressed);
+}
+
+.setting-cue > .icon:last-child {
+  color: var(--text-faint);
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.setting-expand[open] .setting-cue > .icon:last-child {
+  rotate: 180deg;
+}
+
+.setting-expand > summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.setting-note {
+  color: var(--warning);
+  font-weight: var(--weight-medium);
+}
+
+.settings-rows > .notice {
+  margin: var(--space-4) var(--pad-box) 0;
+}
+
+.settings-rows > .notice + .setting-expand,
+.settings-rows > .notice + .setting-group {
+  border-top: 0;
+}
+
+@media (max-width: 720px) {
+  .setting-value {
+    text-align: left;
+  }
+
+  .setting-control > .button,
+  .setting-control > form,
+  .setting-control > form .button {
+    width: 100%;
+  }
+
+  .setting-expand > summary.setting {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .setting-expand .setting-cue {
+    flex: 1;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,100 @@
+#swagger-ui .opblock .opblock-section-header {
+  min-height: 2.5rem;
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-block: 1px solid var(--line);
+  background: var(--overlay);
+  box-shadow: none;
+}
+
+#swagger-ui .opblock .opblock-section-header h4,
+#swagger-ui .opblock .opblock-section-header label,
+#swagger-ui .opblock .opblock-section-header .opblock-title {
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+#swagger-ui .opblock .opblock-description-wrapper p,
+#swagger-ui .opblock .renderedMarkdown p {
+  color: var(--text-soft);
+  font-size: var(--size-small);
+  line-height: 1.55;
+}
+
+#swagger-ui .opblock .opblock-body > .opblock-description-wrapper {
+  border-top: 0;
+}
+
+#swagger-ui table {
+  font-variant-numeric: normal;
+}
+
+#swagger-ui table thead tr td,
+#swagger-ui table thead tr th {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--line-strong);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+#swagger-ui table tbody tr td {
+  padding: var(--space-3);
+  border-color: var(--line);
+  color: var(--text-soft);
+}
+
+#swagger-ui .parameter__name {
+  color: var(--text);
+  font: var(--weight-strong) var(--size-label) / 1.4 var(--font-ui);
+}
+
+#swagger-ui .parameter__name.required span,
+#swagger-ui .parameter__name.required::after {
+  color: var(--text-soft);
+}
+
+#swagger-ui .parameter__name.required::after {
+  content: "obrigatório";
+  font: var(--weight-medium) var(--size-micro) / 1 var(--font-ui);
+}
+
+#swagger-ui .parameter__type,
+#swagger-ui .parameter__in,
+#swagger-ui .parameter__deprecated {
+  color: var(--text-faint);
+  font-size: var(--size-micro);
+}
+
+#swagger-ui .parameter__type {
+  color: var(--text-soft);
+}
+
+#swagger-ui .opblock .tab-header {
+  display: inline-flex;
+  flex: none;
+  width: auto;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+}
+
+#swagger-ui .opblock .tab-header .tab-item {
+  padding: 0;
+}
+
+#swagger-ui .opblock .tab-header .tab-item.active .opblock-title span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--choice-line);
+  border-radius: calc(var(--radius-m) - 2px);
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+#swagger-ui .opblock .tab-header .tab-item .opblock-title span::after {
+  display: none;
+}

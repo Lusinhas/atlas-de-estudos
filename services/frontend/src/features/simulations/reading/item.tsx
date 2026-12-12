@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Alternatives } from "~/features/questions";
 import { Context } from "~/features/questions/document";
 import { type Detail, detail } from "~/features/simulations/session";
-import { Reading } from "~/ui/practice/layout/blocks";
+import { Reading } from "~/ui/practice";
 
 export function ItemReader({
   id,
@@ -39,18 +39,38 @@ export function ItemReader({
 
   return (
     <>
-      {question && (
-        <div className="sim-question-content">
-          {question.context && <Context blocks={question.context} />}
-          <Reading blocks={question.statement} />
+      {question ? (
+        <div className="sim-question-content arrive">
+          {question.context && (
+            <div className="pr-sheet-context">
+              <Context blocks={question.context} />
+            </div>
+          )}
+          <div className="pr-sheet-body">
+            <Reading blocks={question.statement} />
+          </div>
           <Alternatives
             choices={question.choices}
             selected={selection}
             onChange={choose}
           />
         </div>
+      ) : (
+        !error && <Loading />
       )}
-      <p role="status">{error}</p>
+      <p className={error ? "notice danger" : "sim-status"} role="status">
+        {error}
+      </p>
     </>
+  );
+}
+
+function Loading() {
+  return (
+    <div className="sim-loading" aria-hidden="true">
+      <span className="skeleton" />
+      <span className="skeleton" />
+      <span className="skeleton" />
+    </div>
   );
 }

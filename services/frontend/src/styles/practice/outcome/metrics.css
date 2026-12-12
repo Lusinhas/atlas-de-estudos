@@ -1,0 +1,97 @@
+.sim-score {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.sim-rate {
+  background: var(--area-surface);
+  display: grid;
+  align-content: center;
+  gap: var(--space-1);
+  min-width: 10rem;
+  padding: var(--space-5) var(--space-6);
+  border-right: 1px solid var(--line);
+}
+
+.sim-rate > b {
+  color: var(--area);
+  font: var(--weight-display) var(--display-l) / 1 var(--font-display);
+  letter-spacing: var(--tracking-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.sim-rate > span {
+  color: var(--text-faint);
+  font: var(--size-small) / 1.3 var(--font-ui);
+}
+
+.sim-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.sim-metrics > div {
+  display: grid;
+  align-content: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+}
+
+.sim-metrics > div + div {
+  border-left: 1px solid var(--line);
+}
+
+.sim-metrics dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.sim-metrics [data-outcome="correct"] {
+  --metric: var(--success);
+}
+
+.sim-metrics [data-outcome="incorrect"] {
+  --metric: var(--danger);
+}
+
+.sim-metrics dt svg {
+  color: var(--metric, var(--text-faint));
+}
+
+.sim-metrics dd {
+  color: var(--metric, var(--text));
+  font: var(--weight-strong) var(--display-s) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 720px) {
+  .sim-score {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sim-rate {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: var(--space-4);
+  }
+
+  .sim-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sim-metrics > div {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .sim-metrics > div:nth-child(3) {
+    border-left: 0;
+  }
+
+  .sim-metrics > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+}

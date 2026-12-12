@@ -1,0 +1,60 @@
+.home > .sheet[data-public] {
+  gap: var(--space-4);
+  border: 0 solid var(--line);
+  background: none;
+  box-shadow: none;
+}
+
+.home > .sheet[data-public] > .sheet-head {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.home > .sheet[data-public] > .sheet-head h2 {
+  font-size: 1.5rem;
+}
+
+.paths[data-public] .paths-guide {
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  text-underline-offset: 0.25em;
+  text-decoration-color: var(--line-strong);
+}
+
+.paths[data-public] .paths-guide:hover {
+  color: var(--link);
+  text-decoration-color: currentColor;
+}
+
+.home > .sheet[data-public] > :is(.paths-list, .faq-list) {
+  background: var(--surface);
+  border: 1px solid;
+  border-color: inherit;
+  border-radius: var(--radius-l);
+  overflow: clip;
+}
+
+.paths[data-public] .path-row {
+  min-height: 74px;
+}
+
+.paths[data-public] .path-row > .icon:last-child {
+  color: var(--text-faint);
+}
+
+.paths[data-public] .path-row:is(:hover, :focus-visible) > .icon:last-child {
+  color: var(--area);
+}
+
+@media (max-width: 580px) {
+  .home > .sheet[data-public] > .sheet-head {
+    align-items: start;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+  .paths[data-public] .path-row {
+    padding-block: var(--space-4);
+  }
+}

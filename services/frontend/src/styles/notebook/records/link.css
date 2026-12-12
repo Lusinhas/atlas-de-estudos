@@ -1,0 +1,68 @@
+.nb-open {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-m);
+  color: var(--text-faint);
+  text-decoration: none;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.nb-open::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.nb-open:focus-visible {
+  outline: none;
+}
+
+.nb-open > .icon {
+  transition: translate var(--duration-quick) var(--ease-out);
+}
+
+.nb-rows > :has(.nb-open) {
+  position: relative;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.nb-rows > :has(.nb-open) .button {
+  position: relative;
+  z-index: 1;
+}
+
+.nb-rows > :has(.nb-open:hover) {
+  --tint-time: var(--duration-instant);
+  background: var(--overlay);
+}
+
+.nb-rows > :has(.nb-open:active) {
+  background: var(--line);
+}
+
+.nb-rows > :has(.nb-open:hover) .nb-open,
+.nb-rows > :has(.nb-open:focus-visible) .nb-open {
+  color: var(--link);
+}
+
+.nb-rows > :has(.nb-open:hover) .nb-open > .icon {
+  translate: 3px 0;
+}
+
+.nb-rows > :has(.nb-open:hover) :where(h3, strong, .nb-step-title) {
+  color: var(--link);
+}
+
+.nb-rows > :has(.nb-open:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+
+@media (forced-colors: active) {
+  .nb-rows > :has(.nb-open:hover) {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}

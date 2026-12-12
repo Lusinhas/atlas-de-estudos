@@ -1,7 +1,15 @@
+import type { EmblemIcon } from "~/ui/emblem";
+
 export interface Topic {
   id: string;
   slug: string;
   title: string;
+}
+
+interface Category {
+  slug: string;
+  name: string;
+  icon?: EmblemIcon | null;
 }
 
 export interface Course extends Topic {
@@ -10,6 +18,9 @@ export interface Course extends Topic {
   count?: number;
   stageCount?: number;
   itemCount?: number;
+  readingMinutes?: number;
+  icon?: EmblemIcon | null;
+  category?: Category | null;
 }
 
 export function groups<T>(items: T[], group: (item: T) => string) {
@@ -24,4 +35,17 @@ export function groups<T>(items: T[], group: (item: T) => string) {
   }
 
   return Array.from(result);
+}
+
+export { count as amount } from "~/ui/count";
+
+export function duration(minutes: number) {
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+
+  if (!hours) {
+    return `${minutes} min`;
+  }
+
+  return rest ? `${hours}h${String(rest).padStart(2, "0")}` : `${hours}h`;
 }

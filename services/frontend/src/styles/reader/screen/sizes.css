@@ -1,0 +1,100 @@
+.st-tool.st-size-trigger {
+  gap: var(--space-1);
+  anchor-name: --st-size;
+}
+
+.st-size-glyph {
+  font: var(--weight-strong) var(--size-ui) / 1 var(--font-text);
+  letter-spacing: -0.02em;
+}
+
+.st-size-trigger > .icon {
+  color: var(--text-faint);
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.st-size-trigger:has(+ :popover-open) > .icon {
+  rotate: 180deg;
+}
+
+@container stage-head (width < 18rem) {
+  .st-size-trigger > .icon {
+    display: none;
+  }
+}
+
+.st-size-menu {
+  --menu-width: 15rem;
+  position: fixed;
+}
+
+@supports (top: anchor(bottom)) {
+  .st-size-menu {
+    position-anchor: --st-size;
+    inset: auto;
+    top: calc(anchor(bottom) + var(--space-2));
+    left: clamp(
+      var(--space-4),
+      anchor(left),
+      100vw -
+      var(--menu-width) -
+      var(--space-4)
+    );
+    position-try-fallbacks: flip-block;
+  }
+}
+
+.st-sizes {
+  display: grid;
+  gap: 2px;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.st-sizes > .menu-item {
+  cursor: pointer;
+}
+
+.st-sizes > .menu-item > .icon {
+  flex: none;
+  opacity: 0;
+  scale: 0.6;
+  transition:
+    opacity var(--tint-time) var(--ease-out),
+    scale var(--duration-base) var(--ease-snap);
+}
+
+.st-sizes > .menu-item[aria-pressed="true"] {
+  background: var(--choice);
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+.st-sizes > .menu-item[aria-pressed="true"] > .icon {
+  color: var(--text);
+  opacity: 1;
+  scale: 1;
+}
+
+.st-size-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.st-size-sample {
+  display: inline-grid;
+  place-items: center;
+  width: 1.5rem;
+  color: var(--text-faint);
+  font: var(--weight-strong) var(--size-body) / 1 var(--font-text);
+}
+
+[data-size="0"] > .st-size-sample {
+  font-size: var(--size-small);
+}
+
+[data-size="2"] > .st-size-sample {
+  font-size: var(--size-title);
+}

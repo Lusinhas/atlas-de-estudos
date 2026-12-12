@@ -1,0 +1,108 @@
+.search-results {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.search-results > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.search-result {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 60px;
+  padding: var(--space-3) var(--pad-box);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.search-result:hover {
+  background: var(--overlay);
+}
+
+.search-result:focus-visible {
+  outline-offset: -2px;
+}
+
+.search-mark {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--area-line);
+  border-radius: var(--radius-m);
+  background: var(--area-surface);
+  color: var(--area);
+  box-shadow: var(--depth-key);
+}
+
+.search-copy {
+  display: grid;
+  gap: calc(var(--space-1) * 1.5);
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.search-title {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-ui);
+  letter-spacing: 0;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.search-result:hover .search-title {
+  color: var(--link);
+}
+
+.search-context {
+  font-size: var(--size-small);
+}
+
+.search-result > .icon:last-child {
+  flex: none;
+  color: var(--text-faint);
+  transition:
+    translate var(--duration-quick) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.search-result:hover > .icon:last-child {
+  color: var(--link);
+  translate: 3px 0;
+}
+
+.search-more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 48px;
+  padding: 0 var(--pad-box);
+  border-top: 1px solid var(--line);
+  color: var(--link);
+  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  text-decoration: none;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.search-more:hover {
+  background: var(--overlay);
+}
+
+@media (max-width: 720px) {
+  .search-result {
+    gap: var(--space-3);
+    align-items: flex-start;
+  }
+
+  .search-result > .icon:last-child {
+    display: none;
+  }
+}

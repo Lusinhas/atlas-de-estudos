@@ -1,6 +1,7 @@
+import { Row } from "~/features/practice/layout";
 import type { Essay, Model, Reference } from "~/features/writing/reader";
-import { Row } from "~/ui/practice";
-import { ReferenceCard } from "./reference";
+import { ReferenceCard } from "~/features/writing/reference";
+import { Icon } from "~/ui/elements";
 
 export function writingRow(item: Essay | Model | Reference) {
   if ("uses" in item) {
@@ -16,12 +17,15 @@ export function writingRow(item: Essay | Model | Reference) {
       <Row
         key={item.id}
         href={`/redacoes/modelos/${item.urlSlug ?? item.slug}`}
-        items={[item.board, item.year, item.genre, item.author && `Por ${item.author}`]}
         title={item.title}
         action="Ler modelo"
-      >
-        {item.theme}
-      </Row>
+        facts={[
+          edition(item.board, item.year),
+          item.genre,
+          item.author && `Por ${item.author}`,
+          item.theme,
+        ]}
+      />
     );
   }
 
@@ -29,9 +33,17 @@ export function writingRow(item: Essay | Model | Reference) {
     <Row
       key={item.id}
       href={`/redacoes/${item.id}`}
+      marker={<Icon name="edit" size={16} />}
       title={item.title}
-      items={[item.institution.shortName, item.year]}
       action="Abrir proposta"
+      facts={[
+        edition(item.institution.shortName, item.year),
+        item.theme !== item.title && item.theme,
+      ]}
     />
   );
+}
+
+function edition(board?: string, year?: number | string) {
+  return [board, year].filter(Boolean).join(" ");
 }

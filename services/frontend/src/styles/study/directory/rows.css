@@ -1,0 +1,79 @@
+.st-lessons {
+  --index: 2.25rem;
+}
+
+.st-directory .disclosure-content > * {
+  border-top: 1px solid var(--line);
+}
+
+.st-lessons .st-row {
+  min-height: 64px;
+  padding-block: var(--space-4);
+}
+
+.st-lessons .st-row > .st-index {
+  place-items: center;
+  justify-self: center;
+  min-width: 1.875rem;
+  min-height: 1.875rem;
+  border-radius: var(--radius-m);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-small) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  transition:
+    color var(--tint-time) var(--ease-out),
+    background-color var(--tint-time) var(--ease-out);
+}
+
+.st-lessons .st-row:not([data-done]) .st-index {
+  background: var(--sunken);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.st-lessons .st-row:not([data-done]):is(:hover, :focus-visible) .st-index {
+  color: var(--area-solid);
+  background: var(--area-surface);
+}
+
+.st-row:not([data-done]) :is(.st-done-mark, .st-completed),
+.st-row[data-done] .st-index > :not(.st-done-mark) {
+  display: none;
+}
+
+.st-lessons .st-done-mark {
+  width: 1.875rem;
+  height: 1.875rem;
+  color: var(--choice-ink);
+}
+
+.st-lessons .st-done-mark > .icon {
+  scale: 1;
+}
+
+.st-lessons .st-text > strong {
+  display: block;
+  white-space: normal;
+  overflow: visible;
+  font: var(--weight-strong) var(--size-body) / 1.35 var(--font-ui);
+}
+
+.st-lessons .st-text > small {
+  font-size: var(--size-label);
+  line-height: 1.5;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+
+.st-lessons .st-row > .st-line > .meta {
+  font-size: var(--size-small);
+}
+
+.st-lessons .st-row .st-time > .icon {
+  display: none;
+}
+
+.st-directory .st-note {
+  padding: var(--space-3) var(--pad-box);
+  color: var(--text-soft);
+  font-size: var(--size-small);
+}

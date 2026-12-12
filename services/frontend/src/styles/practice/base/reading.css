@@ -1,0 +1,82 @@
+.pr-reading {
+  color: var(--text-read);
+  font-size: var(--size-body);
+  line-height: var(--leading-read);
+}
+
+.pr-reading > * + * {
+  margin-top: var(--space-4);
+}
+
+.pr-reading .rich p {
+  margin: 0;
+  font: inherit;
+}
+
+.pr-reading blockquote,
+.pr-reading figcaption {
+  padding: var(--space-3) var(--space-4);
+}
+
+.pr-reading blockquote {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-read);
+}
+
+.pr-reading blockquote .rich p {
+  white-space: pre-line;
+}
+
+.pr-reading blockquote + blockquote {
+  padding-top: 0;
+}
+
+.practice .pr-reading > figure {
+  overflow: clip;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+}
+
+.pr-reading figcaption {
+  border-top: 1px solid var(--line);
+  color: var(--text-faint);
+  font-size: var(--size-small);
+}
+
+.practice .pr-reading figure:not(.visual) > figcaption {
+  background: var(--sunken);
+}
+
+.pr-reading dl > div {
+  display: flex;
+  gap: var(--space-3);
+  padding-block: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
+.pr-reading dt {
+  color: var(--text-soft);
+  font-family: var(--font-ui);
+}
+
+.pr-reading .pr-attribution {
+  color: var(--text-faint);
+}
+
+.pr-reading .rich figure:not(.visual) {
+  background: light-dark(var(--paper), var(--sunken));
+  color: light-dark(var(--paper-ink), var(--text));
+}
+
+:root[data-theme="dark"] .pr-reading .rich figure img[src$=".svg"] {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .pr-reading .rich figure img[src$=".svg"] {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}

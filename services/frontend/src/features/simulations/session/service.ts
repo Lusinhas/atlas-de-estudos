@@ -1,7 +1,7 @@
-import { saveAttempt } from "~/features/notebook/local";
 import { PracticeApi } from "~/features/practice/transport";
 import type { Choice } from "~/features/questions/reader";
-import type { Block } from "~/ui/practice/layout";
+import { saveAttempt } from "~/features/sync/local";
+import { type Block, statementExcerpt } from "~/ui/practice";
 import type { Item, Score, Session } from "./state";
 
 export interface Detail {
@@ -11,13 +11,20 @@ export interface Detail {
 }
 
 const api = new PracticeApi((path, init) => fetch(path, init));
+const details = new Map<string, Promise<Detail>>();
 
 export function draw(query: URLSearchParams) {
   return api.read<{ items: Item[] }>(`simulations?${query}`);
 }
 
 export function detail(id: string) {
-  return api.read<Detail>(`simulations/${encodeURIComponent(id)}`);
+  const path = `simulations/${encodeURIComponent(id)}`;
+  const known = details.get(id) ?? api.read<Detail>(path);
+
+  details.set(id, known);
+  known.catch(() => details.delete(id));
+
+  return known;
 }
 
 export function gradeSession(s: Session) {
@@ -50,8 +57,19 @@ export async function recordScore(s: Session, score: Score, owner: string) {
         subject: item?.subject,
         subjectSlug: item?.subjectSlug,
         url: `/questoes/${result.id}`,
+        ...(await context(result.id, item)),
       },
       owner,
     );
   }
+}
+
+async function context(id: string, item?: Item) {
+  const found = await detail(id).catch(() => null);
+
+  return {
+    excerpt: statementExcerpt(undefined, found?.statement),
+    exam: item && `${item.board} ${item.year}`,
+    number: item?.number,
+  };
 }

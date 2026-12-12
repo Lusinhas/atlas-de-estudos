@@ -1,0 +1,85 @@
+use serde_json::Value;
+
+use super::totals::{AREAS, TOTALS, YEARS};
+use atlas_infrastructure::queries::Store;
+use atlas_interface::models::Failure;
+
+const INSTITUTIONS: &str = r#"
+    WITH by_exam AS MATERIALIZED (
+        SELECT exam_id, count(*) n
+        FROM atlas_verified_question
+        GROUP BY exam_id
+    ), question_counts AS (
+        SELECT b.board, sum(q.n) total
+        FROM by_exam q
+        JOIN atlas_exam_board b ON b.examId = q.exam_id
+        GROUP BY b.board
+    ), editions AS MATERIALIZED (
+        SELECT b.board, e.year
+        FROM atlas_listed_exam e
+        JOIN atlas_exam_board b ON b.examId = e.id
+    )
+    SELECT
+        i.slug,
+        i.name,
+        i.short_name shortName,
+        (SELECT count(*) FROM editions WHERE board = i.slug) examCount,
+        coalesce(q.total, 0) questionCount,
+        (
+            SELECT json_group_array(year)
+            FROM (
+                SELECT DISTINCT year
+                FROM editions
+                WHERE board = i.slug
+                ORDER BY year DESC
+            )
+        ) AS "@years"
+    FROM institutions i
+    LEFT JOIN question_counts q ON q.board = i.slug
+    ORDER BY i.short_name COLLATE NOCASE
+"#;
+
+const SUBJECTS: &str = r#"
+    WITH counts AS MATERIALIZED (
+        SELECT subject_id, count(*) n
+        FROM atlas_verified_question
+        WHERE subject_id IS NOT NULL
+        GROUP BY subject_id
+    )
+    SELECT
+        s.id, s.slug, s.name, s.area,
+        s.parent_id parentId,
+        coalesce(q.n, 0) AS questionCount,
+        CASE WHEN s.area <> '' THEN json_object(
+            'slug', s.area,
+            'name', coalesce(a.name, s.area),
+            'icon', json(a.icon)
+        ) END AS "@category"
+    FROM subjects s
+    LEFT JOIN counts q ON q.subject_id = s.id
+    LEFT JOIN atlas_area a ON a.slug = s.area
+    ORDER BY s.position, s.name
+"#;
+
+pub(crate) async fn overview(db: &Store) -> Result<[Vec<Value>; 5], Failure> {
+    db.batch([
+        (INSTITUTIONS, &[]),
+        (SUBJECTS, &[]),
+        (YEARS, &[]),
+        (AREAS, &[]),
+        (TOTALS, &[]),
+    ])
+    .await
+}
+
+pub(crate) async fn institutions(db: &Store) -> Result<Vec<Value>, Failure> {
+    db.rows(
+        "
+            SELECT slug, short_name shortName
+            FROM institutions
+            ORDER BY short_name COLLATE NOCASE
+        ",
+        &[],
+    )
+    .await
+}

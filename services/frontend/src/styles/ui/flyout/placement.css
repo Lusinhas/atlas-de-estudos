@@ -1,0 +1,39 @@
+@media (max-height: 27rem) {
+  @container side (width < 80px) {
+    .side-scroll {
+      overflow: hidden auto;
+    }
+
+    .side-group {
+      position: static;
+      anchor-scope: --section;
+      --flyout-top: auto;
+      --flyout-bottom: var(--space-3);
+      --flyout-left: calc(100% + var(--space-2));
+    }
+
+    .side-row {
+      anchor-name: --section;
+    }
+
+    @supports (anchor-scope: --section) {
+      .side-sub-wrap {
+        position-anchor: --section;
+        --flyout-bottom: min(calc(anchor(bottom) - 4px), 100% - 9.25rem);
+        --flyout-left: calc(anchor(right) + var(--space-4));
+      }
+
+      .side-scroll [data-tip] {
+        anchor-scope: --hint;
+        anchor-name: --hint;
+      }
+
+      .side-scroll [data-tip]::after {
+        position: fixed;
+        position-anchor: --hint;
+        top: anchor(center);
+        left: calc(anchor(right) + var(--space-3));
+      }
+    }
+  }
+}

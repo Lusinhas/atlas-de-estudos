@@ -1,55 +1,88 @@
-import { AtlasIcon, ButtonLink } from "~/ui/elements";
+import { legacyAddress } from "~/features/identity/links";
+import type { Model } from "~/ui/scene";
+import { Band } from "./band";
 
-const cards = [
+type Path = readonly [
+  area: string,
+  model: Model,
+  title: string,
+  text: string,
+  href: string,
+];
+
+const paths: readonly Path[] = [
   [
-    "Entenda o assunto",
-    "Leia a teoria por disciplina, acompanhe os exemplos e anote as suas dúvidas.",
-    "Visitar a biblioteca",
+    "study",
+    "book",
+    "Aulas",
+    "Aprenda um conceito e acompanhe um exemplo resolvido.",
     "/aulas",
-    "home-learn.webp",
   ],
   [
-    "Pratique com provas",
-    "Compare edições e resolva as questões no contexto em que a banca perguntou.",
-    "Explorar provas",
-    "/provas",
-    "home-practice.webp",
+    "questions",
+    "clipboard",
+    "Questões",
+    "Escolha um assunto e compare sua resposta com a resolução.",
+    "/questoes",
   ],
   [
-    "Trabalhe sua escrita",
-    "Conheça as propostas, consulte repertórios e desenvolva seus próprios textos.",
-    "Conhecer a oficina",
+    "exams",
+    "stopwatch",
+    "Simulados",
+    "Monte uma prova e pratique com tempo marcado.",
+    "/simulados",
+  ],
+  [
+    "writing",
+    "pencil",
+    "Redações",
+    "Leia uma proposta e veja como construir a argumentação.",
     "/redacoes",
-    "home-write.png",
+  ],
+  [
+    "training",
+    "target",
+    "Treinos",
+    "Alterne aulas e exercícios da mesma disciplina.",
+    "/treinos",
   ],
 ];
 
-export function Paths() {
+interface PathsProps {
+  locked?: boolean;
+}
+
+export function Paths({ locked = false }: PathsProps) {
+  const target = (href: string) => (locked ? legacyAddress("entrar", href) : href);
+
   return (
-    <section className="wrap paths" id="plataforma">
-      <h2>Como você quer estudar hoje?</h2>
-      <div>
-        {cards.map(([title, text, action, href, image]) => (
-          <article key={href}>
-            <div className="card-art">
-              <img
-                loading="lazy"
-                decoding="async"
-                src={`/art/sections/${image}`}
-                alt=""
-              />
-            </div>
-            <div className="card-copy">
-              <h3>{title}</h3>
-              <p>{text}</p>
-              <ButtonLink href={href} press>
-                {action}
-                <AtlasIcon name="arrow" size={16} />
-              </ButtonLink>
-            </div>
-          </article>
+    <section
+      className="sheet paths"
+      data-public={locked || undefined}
+      id="plataforma"
+      aria-labelledby="caminhos"
+      data-glide=""
+    >
+      <header className="sheet-head">
+        <h2 id="caminhos">Seções de estudo</h2>
+        {locked && (
+          <a className="paths-guide" href="#sobre-o-atlas">
+            Perguntas frequentes
+          </a>
+        )}
+      </header>
+      <ul className="paths-list">
+        {paths.map(([area, model, title, text, href]) => (
+          <Band
+            key={href}
+            area={area}
+            model={model}
+            title={title}
+            text={text}
+            href={target(href)}
+          />
         ))}
-      </div>
+      </ul>
     </section>
   );
 }

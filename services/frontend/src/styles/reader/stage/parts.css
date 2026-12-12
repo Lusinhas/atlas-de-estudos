@@ -1,0 +1,91 @@
+.st-part {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.st-part-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  min-width: 0;
+}
+
+.st-part-head > .st-box-title {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  color: var(--text);
+  font:
+    var(--weight-strong) calc(var(--reader-font) * 1.3) / var(--leading-tight)
+    var(--font-ui);
+  letter-spacing: -0.01em;
+}
+
+.st-part-head > .st-box-title > .icon {
+  flex: none;
+  color: var(--text-faint);
+}
+
+.st-part-head > .sheet-label {
+  flex: none;
+}
+
+.st-part-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
+
+.st-part-foot > :first-child:not(:only-child) {
+  margin-inline-end: auto;
+}
+
+.st-stage-body > .st-part + .st-part:not(.st-section) {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--line);
+}
+
+.st-reader[data-area="training"] .st-stage-body {
+  counter-reset: st-step;
+}
+
+.st-reader[data-area="training"] .st-stage-body > .st-section:has(> .st-part-head) {
+  counter-increment: st-step;
+}
+
+.st-reader[data-area="training"]
+  .st-stage-body
+  > .st-section
+  > .st-part-head
+  > .st-box-title::before {
+  content: counter(st-step);
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  min-width: 30px;
+  height: 30px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text-soft);
+  font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+@container reader (width < 34rem) {
+  .st-part-head > .st-box-title {
+    font-size: calc(var(--reader-font) * 1.2);
+  }
+
+  .st-stage-body > .st-part + .st-part:not(.st-section) {
+    padding-top: var(--space-6);
+  }
+}

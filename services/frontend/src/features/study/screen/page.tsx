@@ -1,69 +1,28 @@
-import { Reader } from "~/features/reading";
-import type { Reading } from "~/features/reading/publication";
-import { Library, Strategies } from "~/features/study/catalog";
-import {
-  type Collection,
-  type Course,
-  type CourseData,
-  Curriculum,
-} from "~/features/study/course";
-import { Guard, Track, type TrackData, Training } from "~/features/training";
+import { Missing } from "~/ui/common";
+import { origin, view } from "./views";
 
 export function Page({ url, data }: { url: string; data: unknown }) {
   const current = new URL(url, "https://atlas.invalid");
+  const status = failure(data);
+
+  if (status || !data || typeof data !== "object") {
+    return <Missing status={status} url={current} section={origin(current)} />;
+  }
+
+  const { name, content } = view(current, data);
+  const area = current.pathname.startsWith("/treinos") ? "training" : "study";
+
   return (
-    <div className="wrap page st-study">
-      <Content url={current} data={data} />
+    <div className="wrap page st-study" data-view={name} data-area={area}>
+      {content}
     </div>
   );
 }
 
-function Content({ url, data }: { url: URL; data: unknown }) {
-  if (!data || typeof data !== "object" || "status" in data || "error" in data) {
-    return (
-      <section className="st-paper">
-        <h1>Conteúdo indisponível</h1>
-        <a href="/aulas">Voltar à biblioteca</a>
-      </section>
-    );
+function failure(data: unknown) {
+  if (!data || typeof data !== "object" || "error" in data) {
+    return 503;
   }
 
-  if ("lesson" in data) {
-    const response = data as Reading;
-    const reading = { ...response, study: response.study ?? {} };
-
-    return (
-      <Guard course={reading.lesson.course?.slug ?? ""} lesson={reading.lesson.slug}>
-        <Reader url={url} data={reading} />
-      </Guard>
-    );
-  }
-
-  if ("course" in data) {
-    const course = data as CourseData;
-    return (
-      <Guard course={course.course.slug}>
-        <Curriculum url={url} data={course} />
-      </Guard>
-    );
-  }
-
-  if ("track" in data) {
-    const track = data as TrackData;
-    return (
-      <Guard course={track.track.slug}>
-        <Track url={url} data={track} />
-      </Guard>
-    );
-  }
-
-  if (/\/estrategias(?:-de-prova)?\/?$/.test(url.pathname)) {
-    return <Strategies data={data as Collection} />;
-  }
-
-  if (url.pathname.startsWith("/treinos")) {
-    return <Training items={(data as { items: Course[] }).items} />;
-  }
-
-  return <Library url={url} data={data as Collection} />;
+  return "status" in data ? Number(data.status) || 503 : 0;
 }

@@ -1,0 +1,64 @@
+import { returnPath } from "~/features/identity/session/navigation";
+import type { Step } from "./steps";
+
+const legacy: Record<Step, string> = {
+  entrar: "/?conta=entrar",
+  cadastro: "/?conta=cadastro",
+  confirmacao: "/?conta=confira-email",
+  recuperar: "/?conta=recuperar",
+  equipe: "/admin",
+};
+
+export function legacyAddress(step: Step, next?: string) {
+  const address = new URL(legacy[step], "http://atlas.invalid");
+
+  if (next && step !== "equipe") {
+    address.searchParams.set("next", next);
+  }
+
+  return address.pathname + address.search;
+}
+
+export function safeNext(value: string | null, origin: string, scope?: "staff") {
+  return returnPath(value, origin, scope);
+}
+
+export function withStep(url: URL, step?: Step, next?: string) {
+  const target = new URL(url);
+
+  for (const name of [
+    "acesso",
+    "next",
+    ...(target.pathname === "/" ? ["conta"] : []),
+  ]) {
+    target.searchParams.delete(name);
+  }
+
+  if (step) {
+    target.searchParams.set("acesso", step);
+  }
+
+  if (step && next) {
+    target.searchParams.set("next", next);
+  }
+
+  target.hash = "";
+
+  return target;
+}
+
+export function arrival(url: URL, restricted: boolean) {
+  const next = safeNext(url.searchParams.get("next"), url.origin);
+
+  if (next) {
+    return next;
+  }
+
+  if (restricted) {
+    return "/";
+  }
+
+  const back = withStep(url);
+
+  return back.pathname + back.search;
+}

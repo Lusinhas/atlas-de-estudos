@@ -1,0 +1,106 @@
+.sheet {
+  position: relative;
+  display: grid;
+  align-content: start;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-rest);
+}
+
+.sheet > * {
+  min-width: 0;
+}
+
+.sheet-head,
+.board-head {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-stack) var(--space-5);
+  min-height: 48px;
+  padding: var(--space-3) var(--pad-box);
+  background: var(--area-head);
+}
+
+.sheet-head {
+  border-bottom: 1px solid var(--line);
+  border-radius: var(--radius-l) var(--radius-l) 0 0;
+}
+
+.sheet-head > :where(h2, h3, h4),
+.board-head > :where(h2, h3, h4),
+h2.board-head {
+  min-width: 0;
+  color: var(--text);
+  font: var(--weight-strong) var(--size-read) / 1.3 var(--font-ui);
+  letter-spacing: 0;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.sheet-head > .meta,
+.sheet-head > p,
+.board-head > .meta,
+.board-head > p {
+  color: var(--text-soft);
+  font: var(--size-label) / 1.4 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.sheet-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-faint);
+  font: var(--weight-strong) var(--size-micro) / 1.2 var(--font-ui);
+}
+
+.sheet-body {
+  display: grid;
+  align-content: start;
+  gap: var(--gap-box);
+  padding: var(--pad-box);
+}
+
+.sheet-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--pad-box);
+  border-top: 1px solid var(--line);
+  border-radius: 0 0 var(--radius-l) var(--radius-l);
+  background: var(--sunken);
+}
+
+.sheet.reading > .sheet-body {
+  gap: var(--space-5);
+  padding: var(--space-6) var(--space-8);
+}
+
+.sheet.reading :where(p, ul, ol, .rich) {
+  max-width: var(--measure);
+}
+
+.sheet.quiet {
+  background: var(--sunken);
+  box-shadow: none;
+}
+
+.sheet.quiet > .sheet-head {
+  background: none;
+}
+
+@media (max-width: 720px) {
+  .sheet.reading > .sheet-body {
+    padding: var(--space-5) var(--pad-box);
+  }
+
+  .sheet-foot > .button {
+    flex: 1 1 100%;
+  }
+}

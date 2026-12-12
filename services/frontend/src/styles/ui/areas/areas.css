@@ -1,0 +1,41 @@
+:root {
+  --area-study: light-dark(#2348c9, #8eaaff);
+  --area-questions: light-dark(#8f5600, #f0b54a);
+  --area-writing: light-dark(#a3245f, #f48fc0);
+  --area-exams: light-dark(#16733f, #5ccf8e);
+  --area-training: light-dark(#6440bf, #b7a0ff);
+  --area-notebook: light-dark(#4a5a75, #a9b8d0);
+  --area: var(--blue-300);
+}
+
+:root,
+[data-area] {
+  --area-surface: color-mix(in srgb, var(--area) 7%, var(--surface));
+  --area-line: color-mix(in srgb, var(--area) 38%, var(--line-strong));
+  --area-head: color-mix(in srgb, var(--area-surface) 52%, var(--canvas));
+  --area-solid: color-mix(in srgb, var(--area) 86%, var(--text));
+}
+
+[data-area="study"] {
+  --area: var(--area-study);
+}
+
+[data-area="questions"] {
+  --area: var(--area-questions);
+}
+
+[data-area="writing"] {
+  --area: var(--area-writing);
+}
+
+[data-area="exams"] {
+  --area: var(--area-exams);
+}
+
+[data-area="training"] {
+  --area: var(--area-training);
+}
+
+[data-area="notebook"] {
+  --area: var(--area-notebook);
+}

@@ -1,0 +1,71 @@
+.nb-fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--duration-base) var(--ease-in),
+    opacity var(--duration-quick) var(--ease-in);
+}
+
+.nb-fold[data-open] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition:
+    grid-template-rows var(--duration-slow) var(--ease-snap),
+    opacity var(--duration-base) var(--ease-out);
+}
+
+.nb-fold-body {
+  min-height: 0;
+  overflow: clip;
+  overflow-clip-margin: 4px;
+}
+
+.nb-panel > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3.25rem;
+  padding: var(--space-3) var(--pad-box);
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / 1.35 var(--font-ui);
+  list-style: none;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.nb-panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.nb-panel > summary:hover {
+  background: var(--overlay);
+}
+
+.nb-panel > summary:active,
+.nb-panel > summary[data-pressed] {
+  background: var(--line);
+}
+
+.nb-panel > summary:focus-visible {
+  outline-offset: -3px;
+}
+
+.nb-panel > summary > .icon:last-child {
+  margin-left: auto;
+  color: var(--text-faint);
+  transition: rotate var(--duration-base) var(--ease-snap);
+}
+
+.nb-panel[open] > summary > .icon:last-child {
+  rotate: 180deg;
+}
+
+.nb-panel > .disclosure-content {
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 720px) {
+  .nb-panel > summary {
+    padding-inline: var(--space-4);
+  }
+}

@@ -1,0 +1,153 @@
+.st-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.st-row,
+.st-foot {
+  display: grid;
+  grid-template-columns: var(--index, 1.25rem) minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--space-3);
+  padding: var(--space-2) var(--pad-box);
+}
+
+.st-foot {
+  min-height: 52px;
+  border-top: 1px solid var(--line);
+}
+
+.st-foot > * {
+  grid-column: 2 / -1;
+}
+
+.st-rows + *,
+.st-rows > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.st-rows:empty + * {
+  border-top: 0;
+}
+
+.st-set + .st-set,
+.st-set + .st-foot {
+  border-top: 1px solid var(--line-strong);
+}
+
+.st-row {
+  min-height: 56px;
+  color: var(--text);
+  text-decoration: none;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.st-row:hover {
+  background: var(--overlay);
+}
+
+.st-row:active {
+  background: var(--line);
+}
+
+.st-row[aria-current] {
+  background: var(--nav-current);
+}
+
+.st-row:focus-visible {
+  outline-offset: -3px;
+}
+
+.st-row > .st-index {
+  justify-self: end;
+}
+
+.st-row > .st-line {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+}
+
+.st-row .st-text {
+  flex: 1 1 auto;
+}
+
+.st-row .st-text > strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.st-row > .st-line > .meta {
+  flex: none;
+}
+
+.st-row[data-action] strong {
+  color: var(--link);
+}
+
+.st-row[data-action]:hover strong {
+  color: var(--link-hover);
+}
+
+.st-row[data-done] .st-text > strong {
+  color: var(--text-soft);
+}
+
+.st-time {
+  color: var(--text-soft);
+  white-space: nowrap;
+}
+
+.st-time > .icon {
+  color: var(--text-faint);
+}
+
+.st-course-tag {
+  max-width: 16rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.st-course-tag > .emblem {
+  flex: none;
+  margin-inline-start: calc(-1 * var(--space-1));
+  border: 0;
+  background: none;
+}
+
+.st-chevron {
+  display: grid;
+  place-items: center;
+  width: 16px;
+  color: var(--text-faint);
+}
+
+.st-chevron > .icon {
+  transition:
+    translate var(--duration-quick) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.st-row:hover .st-chevron > .icon {
+  color: var(--text);
+  translate: 3px 0;
+}
+
+@media (max-width: 479px) {
+  .st-row .st-text > strong {
+    display: -webkit-box;
+    white-space: normal;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+}
+
+@media (forced-colors: active) {
+  .st-row:hover {
+    outline: 1px solid LinkText;
+    outline-offset: -3px;
+  }
+}

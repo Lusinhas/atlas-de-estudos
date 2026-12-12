@@ -1,30 +1,45 @@
+import { watchSignOut } from "~/features/identity/access";
 import {
-  alignSelection,
-  carryHeaderPointer,
-  carryRailPosition,
-  paintSections,
+  betweenSections,
+  enhanceMenu,
+  foldSide,
+  leaveMenus,
   sectionOrder,
-  sectionSlide,
+  watchFlyouts,
+  watchSide,
 } from "~/ui/header";
+import { snapFocus } from "~/ui/interaction";
+import { resumeTabs, slideMarks } from "~/ui/marks";
+import { reducedMotion, watchPopovers } from "~/ui/motion";
+import { crossDocument, holdFocus, painted, revealTabs } from "~/ui/navigation";
+import { glideAnchors } from "~/ui/scroll";
 
-import { rememberDeparture, takeDeparture } from "./arrival";
+import { departedSection, watchDeparture } from "./arrival";
 
 export function entryMotion() {
-  carryHeaderPointer();
-  carryRailPosition();
+  slideMarks();
+  resumeTabs();
+  enhanceMenu();
+  watchSide();
+  leaveMenus();
+  foldSide();
+  watchFlyouts();
+  watchSignOut();
+  snapFocus();
+  watchPopovers();
+  holdFocus();
+  revealTabs();
+  glideAnchors();
+  skipPausedTransitions();
 
-  rememberDeparture();
+  watchDeparture();
   const root = document.documentElement;
   const after = sectionOrder(location.pathname);
   const main = document.getElementById("conteudo");
   const ready = () => main?.removeAttribute("aria-busy");
 
   window.navigation?.addEventListener("navigate", (event) => {
-    if (
-      !event.canIntercept ||
-      event.destination.sameDocument ||
-      event.downloadRequest
-    ) {
+    if (!crossDocument(event)) {
       return;
     }
 
@@ -33,40 +48,45 @@ export function entryMotion() {
   });
   window.addEventListener("pageshow", ready);
 
-  const before = takeDeparture();
-  paintSections(before);
+  const before = departedSection();
 
   function arrive(source = before) {
-    const distance = window.matchMedia("(max-width: 720px)").matches ? 16 : 36;
-    const slide = source === null ? undefined : sectionSlide(source, after, distance);
-    root.classList.toggle("section-arrival", slide !== undefined);
     if (source === null) {
       return;
     }
 
-    let offset = slide ?? (after >= 0 && after < source ? -36 : 36);
-    const activation = window.navigation?.activation;
-    if (slide && activation?.navigationType === "traverse" && activation.from) {
-      offset = activation.entry.index < activation.from.index ? -distance : distance;
-    }
+    const moved = betweenSections(source, after);
 
-    root.style.setProperty("--arrival-offset", `${offset}px`);
-    if (slide && !location.hash && document.activeElement === document.body) {
+    if (moved && !location.hash && document.activeElement === document.body) {
       main?.focus({ preventScroll: true });
     }
 
-    alignSelection(source);
-    root.classList.add("arriving");
+    if (!painted()) {
+      root.classList.add("arriving");
+    }
   }
 
   function reveal(viewTransition: ViewTransition | null) {
-    arrive(takeDeparture() ?? before);
+    arrive(departedSection() ?? before);
     if (viewTransition) {
       root.classList.remove("arriving");
-      void viewTransition.ready.catch(() => root.classList.add("arriving"));
+      void viewTransition.ready.catch(() => {
+        root.classList.toggle("arriving", !painted());
+      });
     }
   }
 
   reveal(document.activeViewTransition);
   window.addEventListener("pagereveal", ({ viewTransition }) => reveal(viewTransition));
+}
+
+function skipPausedTransitions() {
+  const skip = ({ viewTransition }: { viewTransition: ViewTransition | null }) => {
+    if (reducedMotion()) {
+      viewTransition?.skipTransition();
+    }
+  };
+
+  window.addEventListener("pageswap", skip);
+  window.addEventListener("pagereveal", skip);
 }

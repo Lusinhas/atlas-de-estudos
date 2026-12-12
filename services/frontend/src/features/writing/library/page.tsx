@@ -1,119 +1,107 @@
-import type { Label, Listing } from "~/features/practice/transport";
-import { activityPath, activityTitle } from "~/features/writing/activity";
+import { BoxHead, Row } from "~/features/practice/layout";
+import type { Listing } from "~/features/practice/transport";
+import {
+  activityPath,
+  activityTitle,
+  suggestsActivity,
+} from "~/features/writing/activity";
 import type { Counts, Essay, Model, Reference } from "~/features/writing/reader";
-import { clearState } from "~/ui/catalog/query";
-import { AtlasIcon } from "~/ui/elements";
-import { Banner, Field, Frame, Pages, Row, SectionTitle, Select } from "~/ui/practice";
+import { Icon } from "~/ui/elements";
+import { EmptyState } from "~/ui/page";
+import { Frame, Head, Pages } from "~/ui/practice";
+import { Filters } from "./filters";
 import { writingRow } from "./rows";
-import { sections, Tabs } from "./sections";
+import { amount, type Section, sections, Tabs } from "./sections";
 
 type Item = Essay | Model | Reference;
 interface Props {
   url: URL;
   listing: Listing<Item>;
-  boards?: { items: Label[] };
   library: { counts: Counts };
 }
 
-export function Workshop({ url, listing, boards, library }: Props) {
+interface ResultsProps {
+  url: URL;
+  tab: Section;
+  listing: Listing<Item>;
+  published: number;
+  activity: boolean;
+}
+
+export function Workshop({ url, listing, library }: Props) {
   const tab = sections.find((s) => s.path === url.pathname) ?? sections[0];
   const first = tab === sections[0];
   const published = library.counts[tab.count];
-  const term = url.searchParams.get("busca")?.trim() ?? "";
-  const hasActivity =
-    first &&
-    !!term &&
-    listing.page === 1 &&
-    !url.searchParams.get("instituicoes") &&
-    !url.searchParams.get("anos") &&
-    normalized(`${activityTitle} Unicamp 2023`).includes(normalized(term));
+  const activity = first && listing.page === 1 && guided(url);
+  const found = amount(listing.total, tab.unit);
 
   return (
-    <Frame
-      back={first ? undefined : "/redacoes"}
-      label={first ? "Redações" : "Oficina de redação"}
-    >
-      <Banner {...tab} />
+    <Frame kind="writing">
+      <Head cover="edit" title={tab.title} description={tab.description} />
       <Tabs tab={tab} counts={library.counts} />
-      <SectionTitle>{tab.heading}</SectionTitle>
       {(published > 0 || first) && (
-        <form
-          className="pr-form pr-fields"
-          action={tab.path}
-          data-catalog-filter
-          data-filters
-        >
-          <Field
-            name="busca"
-            label="Pesquisar"
-            initial={term}
-            placeholder={tab.search}
-          />
-          {first && (
-            <>
-              <Select
-                name="instituicoes"
-                label="Instituição"
-                initial={url.searchParams.get("instituicoes")}
-                options={(boards?.items ?? []).map((b) => ({
-                  label: b.shortName ?? "",
-                  value: b.slug ?? "",
-                }))}
-              />
-              <Field
-                name="anos"
-                label="Ano"
-                initial={url.searchParams.get("anos")}
-                placeholder="Todos os anos"
-              />
-            </>
-          )}
-          <div className="pr-actions">
-            <button type="submit" className="pr-button primary">
-              {tab.action}
-            </button>
-            <a
-              href={tab.path}
-              className="pr-button"
-              data-clear={clearState(
-                url.searchParams,
-                first ? ["busca", "instituicoes", "anos"] : ["busca"],
-              )}
-            >
-              Limpar filtros
-            </a>
-          </div>
-        </form>
+        <Filters url={url} tab={tab} facets={listing.facets ?? {}} total={found} />
       )}
-      <div data-catalog-results tabIndex={-1}>
-        <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
-          {hasActivity && (
-            <Row
-              href={activityPath}
-              items={["Atividade adaptada pelo Atlas"]}
-              title={activityTitle}
-              action="Abrir atividade"
-            />
-          )}
-          {listing.items.map(writingRow)}
-        </ul>
-        {!listing.items.length && !hasActivity && (
-          <p className="pr-shelf-notice" role="status">
-            <AtlasIcon name={published ? "search" : "lesson"} size={19} />
-            {published
-              ? "Nenhum resultado nesta seleção. Ajuste a busca ou limpe os filtros."
-              : tab.empty}
-          </p>
-        )}
-        <Pages url={url} {...listing} />
-      </div>
+      <Results
+        url={url}
+        tab={tab}
+        listing={listing}
+        published={published}
+        activity={activity}
+      />
     </Frame>
   );
 }
 
-function normalized(text: string) {
-  return text
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
+function Results({ url, tab, listing, published, activity }: ResultsProps) {
+  const first = tab === sections[0];
+  const meta = [amount(listing.total, tab.unit), activity && "1 atividade guiada"];
+
+  return (
+    <div className="pr-panel" data-catalog-results tabIndex={-1}>
+      <BoxHead title={tab.heading} meta={meta} />
+      {!listing.items.length && !activity && (
+        <Missing tab={tab} published={published} />
+      )}
+      <ul className="pr-list" aria-label={first ? "Propostas de redação" : tab.title}>
+        {activity && (
+          <Row
+            href={activityPath}
+            marker={<Icon name="track" size={16} />}
+            facts={["Atividade guiada", "Adaptada pelo Atlas"]}
+            title={activityTitle}
+            action="Abrir atividade"
+          />
+        )}
+        {listing.items.map(writingRow)}
+      </ul>
+      <Pages url={url} {...listing} />
+    </div>
+  );
+}
+
+function guided(url: URL) {
+  const filtered = ["busca", "instituicoes", "anos"].some((name) =>
+    url.searchParams.get(name)?.trim(),
+  );
+
+  return !filtered || suggestsActivity(url);
+}
+
+function Missing({ tab, published }: { tab: Section; published: number }) {
+  if (!published) {
+    return (
+      <EmptyState status icon={tab.icon} title={tab.blank}>
+        {tab.empty}
+      </EmptyState>
+    );
+  }
+
+  return (
+    <EmptyState status icon={tab.icon} title={tab.missing}>
+      {tab.count === "repertoires"
+        ? "Tente outro termo de busca."
+        : "Tente outro termo ou remova um filtro."}
+    </EmptyState>
+  );
 }

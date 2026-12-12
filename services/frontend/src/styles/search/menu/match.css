@@ -1,0 +1,40 @@
+.cue {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--raised);
+  color: var(--text-soft);
+}
+
+.match {
+  flex: 1;
+  min-width: 0;
+}
+
+.match strong {
+  display: -webkit-box;
+  overflow: hidden;
+  font: var(--weight-strong) var(--size-label) / 1.35 var(--font-ui);
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.match small {
+  margin-top: 2px;
+  color: var(--text-faint);
+  font: var(--size-small) / 1.4 var(--font-ui);
+}
+
+.match small > :first-child {
+  color: var(--text-soft);
+  font-weight: var(--weight-medium);
+}
+
+[aria-selected="true"] .match small,
+[aria-selected="true"] .match small > :first-child {
+  color: var(--choice-ink);
+}

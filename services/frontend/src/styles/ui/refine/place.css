@@ -1,0 +1,92 @@
+@media (min-width: 721px) {
+  .filters-sheet-open,
+  .filters-chips,
+  .filters-group:not([data-more]),
+  .filters-phone {
+    display: none;
+  }
+
+  .filters-sheet::backdrop {
+    background: none;
+  }
+}
+
+@media (min-width: 721px) and (min-height: 615px) {
+  @supports (position-area: bottom span-all) {
+    .filters-sheet {
+      position: fixed;
+      position-anchor: var(--anchor);
+      inset: auto;
+      position-area: bottom span-all;
+      justify-self: anchor-center;
+      margin: var(--space-2) var(--space-3);
+      max-height: min(36rem, 100% - var(--space-4));
+      position-try: most-height flip-block;
+    }
+  }
+}
+
+@media (max-width: 720px) {
+  .filters-desk {
+    display: none;
+  }
+
+  .filters-sheet {
+    --sheet-closed: inset(0);
+    position: fixed;
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: 85dvh;
+    margin: 0;
+    border-width: 1px 0 0;
+    border-radius: var(--radius-l) var(--radius-l) 0 0;
+    box-shadow: var(--depth-modal);
+    translate: 0 100%;
+  }
+
+  .filters-sheet:popover-open {
+    translate: 0;
+  }
+
+  @starting-style {
+    .filters-sheet:popover-open {
+      translate: 0 100%;
+    }
+  }
+
+  .filters-sheet::backdrop {
+    background: var(--backdrop);
+    backdrop-filter: var(--scrim-blur);
+    opacity: 0;
+    transition:
+      opacity var(--duration-base) var(--ease-in),
+      overlay var(--duration-base) allow-discrete,
+      display var(--duration-base) allow-discrete;
+  }
+
+  .filters-sheet:popover-open::backdrop {
+    opacity: 1;
+  }
+
+  @starting-style {
+    .filters-sheet:popover-open::backdrop {
+      opacity: 0;
+    }
+  }
+
+  .filters-sheet-foot {
+    padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  }
+
+  .filters-sheet-foot > * {
+    flex: 1 1 0;
+  }
+}
+
+@media (forced-colors: active) {
+  .filters-choice:has(> input:checked) {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}

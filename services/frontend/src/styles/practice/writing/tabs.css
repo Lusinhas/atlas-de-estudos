@@ -1,0 +1,43 @@
+.wr-tabs {
+  --tab-radius: calc(var(--radius-m) - 1px);
+  width: max-content;
+  max-width: 100%;
+  box-shadow: var(--depth-rest);
+}
+
+.wr-tabs > a {
+  justify-content: center;
+}
+
+.wr-tabs > a > .icon {
+  color: inherit;
+  opacity: 0.8;
+}
+
+@media (max-width: 720px) {
+  .wr-tabs {
+    width: auto;
+    max-width: none;
+  }
+
+  .wr-tabs > a {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-inline: var(--space-2);
+  }
+}
+
+@media (max-width: 480px) {
+  .wr-tabs > a {
+    gap: var(--space-1);
+    padding-inline: var(--space-1);
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  .wr-tabs > a > .icon,
+  .wr-tabs > a > .count {
+    display: none;
+  }
+}

@@ -1,0 +1,59 @@
+.st-paper.st-prose {
+  display: grid;
+}
+
+.st-paper.st-prose > * {
+  min-width: 0;
+}
+
+.st-paper.st-prose > * + * {
+  margin-top: 1.75em;
+}
+
+.st-paper.st-prose > :is(:empty, :has(> :is(h3, h4):only-child)) + * {
+  margin-top: 0;
+}
+
+.st-section > .sheet-head > .st-box-title {
+  font-size: var(--size-lead);
+}
+
+.st-prose h3,
+.st-prose h4 {
+  max-width: var(--measure);
+  color: var(--text);
+}
+
+.st-prose h3 {
+  margin-bottom: 0.5em;
+  font: var(--weight-strong) 1.2em / var(--leading-tight) var(--font-ui);
+}
+
+.st-prose h4 {
+  margin-bottom: 0.4em;
+  font: var(--weight-strong) 1.06em / var(--leading-tight) var(--font-ui);
+}
+
+.st-prose[data-introduction] > section:first-child > .rich > p:first-child {
+  color: var(--text);
+  font-size: 1.08em;
+  line-height: 1.6;
+}
+
+.st-prose .st-preface {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3);
+  margin: 0 0 1em;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.st-prose .st-preface svg {
+  margin-top: 0.2em;
+  color: var(--text-faint);
+}

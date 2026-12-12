@@ -1,0 +1,9 @@
+.st-application > .sheet-body {
+  gap: var(--space-3);
+}
+
+.st-application-title {
+  max-width: var(--measure);
+  color: var(--text);
+  font: var(--weight-medium) var(--size-body) / 1.5 var(--font-text);
+}

@@ -1,0 +1,61 @@
+.st-about-title {
+  --scene-glyph: var(--area);
+}
+
+.st-about {
+  padding: var(--space-4) var(--pad-box) var(--pad-box);
+  color: var(--text-read);
+  font-size: var(--size-ui);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.st-rail-link {
+  min-height: 48px;
+  padding: var(--space-3) var(--pad-box);
+  border-top: 1px solid var(--line);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+}
+
+.st-rail-next {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.st-rail-next > small {
+  color: var(--text-soft);
+  font: var(--size-small) / 1.3 var(--font-ui);
+}
+
+.st-rail-next > strong {
+  color: var(--text);
+  font: var(--weight-strong) var(--size-ui) / var(--leading-tight) var(--font-ui);
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.st-action {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.st-progress {
+  display: flex;
+  align-items: center;
+  contain: inline-size;
+  gap: var(--space-3);
+  color: var(--text-soft);
+  font: var(--size-small) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.st-progress > .st-meter {
+  flex: 1 1 0;
+  width: auto;
+  min-width: var(--space-12);
+}
+
+.st-progress b {
+  color: var(--text);
+}

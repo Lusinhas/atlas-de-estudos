@@ -1,0 +1,99 @@
+.st-part.st-quiz:has(> .st-quiz-start) {
+  gap: var(--space-2);
+}
+
+.st-quiz-start {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.st-quiz-start > p {
+  color: var(--text-soft);
+  font-size: var(--size-ui);
+  line-height: 1.55;
+}
+
+@container stage (width >= 29rem) {
+  .st-quiz-start > .button {
+    justify-self: start;
+  }
+}
+
+.st-quiz-meter {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-faint);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.st-quiz-meter > .progress {
+  width: 6rem;
+}
+
+.st-quiz-form {
+  display: grid;
+  gap: var(--gap-box);
+  min-block-size: 0;
+}
+
+.st-quiz-cards {
+  display: grid;
+  gap: var(--gap-box);
+}
+
+.st-quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--raised);
+  box-shadow: var(--depth-rest);
+}
+
+.st-quiz-form:not([data-scored]) > .st-quiz-actions {
+  position: sticky;
+  z-index: 2;
+  bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  box-shadow: var(--depth-float);
+}
+
+.st-quiz-hint {
+  flex: 1 1 14rem;
+  margin-inline-end: auto;
+  color: var(--text-faint);
+  font: var(--size-small) / 1.4 var(--font-ui);
+}
+
+:root:has(.st-quiz-form:not([data-scored])) {
+  scroll-padding-bottom: calc(var(--control-height) + var(--space-10));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .st-quiz-cards > .question-sheet {
+    animation: atlas-rise var(--duration-slow) var(--ease-out) backwards;
+  }
+
+  .st-quiz-cards > .question-sheet:nth-child(2) {
+    animation-delay: var(--stagger);
+  }
+
+  .st-quiz-cards > .question-sheet:nth-child(3) {
+    animation-delay: calc(var(--stagger) * 2);
+  }
+}
+
+@container reader (width < 34rem) {
+  .st-quiz-meter > .progress {
+    width: 4rem;
+  }
+
+  .st-quiz-actions > .button {
+    flex: 1 1 100%;
+  }
+}

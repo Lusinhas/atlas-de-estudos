@@ -1,27 +1,19 @@
 import { join } from "node:path";
 
-import type { Miniflare } from "miniflare";
+import { convertV4MiniflareOptions, Miniflare } from "miniflare";
 
 import { accounts } from "../bootstrap";
 import { configFor } from "../workers";
 import { location } from "./config";
 
-type Database = Awaited<ReturnType<Miniflare["getD1Database"]>>;
-
 export async function provision() {
   const users = await accounts(true);
-  const { getPlatformProxy } = await import("wrangler");
-  const { path } = await configFor("backend");
-  const host = await getPlatformProxy<{ DB: Database }>({
-    configPath: path,
-    envFiles: [],
-    remoteBindings: false,
-    persist: { path: join(location().state, "v3") },
-  });
+  const host = await localDatabase();
 
   try {
-    const results = await host.env.DB.batch(
-      users.map(({ sql, fields }) => host.env.DB.prepare(sql).bind(...fields)),
+    const database = await host.getD1Database("DB");
+    const results = await database.batch(
+      users.map(({ sql, fields }) => database.prepare(sql).bind(...fields)),
     );
     const [first, legacy] = results;
     const [admin, editor] = users;
@@ -44,4 +36,24 @@ export async function provision() {
   } finally {
     await host.dispose();
   }
+}
+
+async function localDatabase() {
+  const { value } = await configFor("backend");
+  const database = value.d1_databases?.[0];
+
+  if (!database) {
+    throw new Error("Confira o binding DB do backend em wrangler.jsonc.");
+  }
+
+  return new Miniflare(
+    convertV4MiniflareOptions({
+      resourcePersistencePath: join(location().state, "v3"),
+      name: value.name,
+      compatibilityDate: value.compatibility_date,
+      modules: true,
+      script: "export default {};",
+      d1Databases: { DB: database.database_id || database.database_name },
+    }),
+  );
 }

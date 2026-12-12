@@ -1,0 +1,83 @@
+.nb-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 3.5rem;
+  padding: var(--space-2) var(--pad-box);
+  color: var(--text);
+}
+
+.nb-steps > .nb-step + .nb-step {
+  border-top: 0;
+}
+
+.nb-step + .nb-step::before {
+  content: "";
+  position: absolute;
+  top: calc(-1 * var(--space-3));
+  left: calc(var(--space-5) + 1.25rem - 1px);
+  width: 2px;
+  height: calc(var(--space-3) * 2);
+  border-radius: 1px;
+  background: var(--line-strong);
+}
+
+.nb-step > .nb-index {
+  position: relative;
+  z-index: 1;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  transition:
+    background-color var(--duration-base) var(--ease-out),
+    border-color var(--duration-base) var(--ease-out),
+    color var(--duration-base) var(--ease-out);
+}
+
+.nb-step[data-state="done"] > .nb-index {
+  border-color: var(--choice);
+  background: var(--choice);
+  color: var(--text-soft);
+}
+
+.nb-step[data-state="open"] > .nb-index {
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+}
+
+.nb-step-copy {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.nb-step-title {
+  color: inherit;
+  font: var(--weight-medium) var(--size-ui) / var(--leading-tight) var(--font-ui);
+  overflow-wrap: anywhere;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.nb-step[data-state="later"] .nb-step-title {
+  color: var(--text-soft);
+}
+
+@container (max-width: 40rem) {
+  .nb-step {
+    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+    gap: var(--space-1) var(--space-3);
+    padding-block: var(--space-3);
+  }
+
+  .nb-step > .nb-index {
+    align-self: start;
+    min-width: 28px;
+  }
+
+  .nb-step + .nb-step::before {
+    left: calc(var(--pad-box) + 14px - 1px);
+  }
+}

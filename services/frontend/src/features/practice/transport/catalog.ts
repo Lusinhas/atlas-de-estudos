@@ -1,8 +1,3 @@
-export interface Institution {
-  slug: string;
-  shortName: string;
-}
-
 export interface Label {
   slug?: string;
   name?: string;
@@ -13,6 +8,10 @@ export interface Label {
   kind?: string;
   value?: string;
   parentId?: string;
+  questionCount?: number;
+  examCount?: number;
+  years?: number[];
+  count?: number;
 }
 
 export interface Listing<T> {
@@ -26,4 +25,5 @@ export interface Listing<T> {
 export interface Catalog {
   institutions: Label[];
   subjects: Label[];
+  totals?: { questions?: number };
 }

@@ -1,106 +1,104 @@
+import {
+  closePopovers,
+  type FilterControls,
+  FilterForm,
+  linkTarget,
+} from "~/ui/filters";
 import { Results } from "~/ui/results";
-import { clearInstitutions, clearState, formURL, selectedInstitutions } from "./query";
+import { formURL, primaryLink, resultsAddress } from "./query";
 
-export function catalogResults(form: HTMLFormElement | null, container: HTMLElement) {
-  const results = new Results(container);
-  const all = form?.querySelector<HTMLAnchorElement>("[data-all-institutions]");
-  const clear = form?.querySelector<HTMLElement>("[data-clear]");
-  const controls = Array.from(form?.querySelectorAll("input, select") ?? []) as (
-    | HTMLInputElement
-    | HTMLSelectElement
-  )[];
+export class CatalogSelection {
+  private readonly results: Results;
+  private readonly filters: FilterForm;
+  private shown = resultsAddress(location.href);
 
-  function refresh(url: URL, push = true) {
-    if (clear) {
-      clear.dataset.clear = clearState(
-        url.searchParams,
-        controls.map(({ name }) => name),
-      );
-    }
-
-    if (all) {
-      all.href = clearInstitutions(url).href;
-      if (selectedInstitutions(url).size) {
-        all.removeAttribute("aria-current");
-      } else {
-        all.setAttribute("aria-current", "true");
-      }
-    }
-
-    return results.load(url, push);
+  constructor(
+    private readonly container: HTMLElement,
+    private readonly form: HTMLFormElement | null,
+    private readonly controls: FilterControls | null,
+    private readonly updated: () => unknown,
+  ) {
+    this.results = new Results(container, form ? [form] : []);
+    this.filters = new FilterForm(form);
   }
 
-  function restore(url: URL) {
-    const selected = selectedInstitutions(url);
-    for (const control of controls) {
-      if (control instanceof HTMLInputElement && control.type === "checkbox") {
-        control.checked = selected.has(control.value);
-      } else {
-        control.value = url.searchParams.get(control.name) ?? "";
-      }
+  change({ target, currentTarget }: Event) {
+    const batched = target instanceof Element && target.closest("[data-filter-batch]");
+    const select = target instanceof HTMLSelectElement;
+    const boards = target instanceof HTMLInputElement && target.name === "instituicoes";
+
+    if (!batched && (select || boards)) {
+      void this.refresh(formURL(currentTarget as HTMLFormElement, location.href));
     }
   }
 
-  form?.addEventListener("change", (event) => {
-    if (
-      event.target instanceof HTMLInputElement &&
-      event.target.name === "instituicoes"
-    ) {
-      void refresh(formURL(form, location.href));
-    }
-  });
+  submit(event: SubmitEvent) {
+    const form = event.currentTarget as HTMLFormElement;
 
-  form?.addEventListener("submit", (event) => {
     event.preventDefault();
-    void refresh(formURL(form));
-  });
+    closePopovers(form);
+    void this.refresh(formURL(form));
+  }
 
-  form?.addEventListener("click", (event) => {
+  follow(event: MouseEvent) {
     const link = primaryLink(event);
-    if (!link || (link !== all && link !== clear)) {
+    const url = link && this.target(link);
+
+    if (!link || !url) {
       return;
     }
 
     event.preventDefault();
-    const url =
-      link === all
-        ? clearInstitutions(formURL(form, location.href))
-        : new URL(link.href);
-    restore(url);
-    void refresh(url);
-  });
+    closePopovers(this.form);
+    this.filters.fill(url);
+    this.filters.keepFocus(link);
+    void this.refresh(url);
+  }
 
-  container.addEventListener("click", async (event) => {
+  async page(event: MouseEvent) {
     const link = primaryLink(event);
+
     if (!link?.closest(".pr-pager")) {
       return;
     }
 
     event.preventDefault();
-    await refresh(new URL(link.href));
-    if (!container.hasAttribute("aria-busy") && !link.isConnected) {
-      container.focus({ preventScroll: true });
-      container.scrollIntoView({ block: "start", behavior: "instant" });
+    await this.refresh(new URL(link.href));
+
+    if (!this.container.hasAttribute("aria-busy") && !link.isConnected) {
+      this.container.focus({ preventScroll: true });
+      this.container.scrollIntoView({ block: "start", behavior: "instant" });
     }
-  });
-
-  window.addEventListener("popstate", () => {
-    const url = new URL(location.href);
-    restore(url);
-    void refresh(url, false);
-  });
-}
-
-function primaryLink(event: MouseEvent) {
-  if (
-    event.button ||
-    event.metaKey ||
-    event.ctrlKey ||
-    event.shiftKey ||
-    event.altKey
-  ) {
-    return null;
   }
 
-  return event.target instanceof Element ? event.target.closest("a") : null;
+  revisit() {
+    const url = new URL(location.href);
+
+    if (resultsAddress(url) === this.shown) {
+      return;
+    }
+
+    this.filters.fill(url);
+    void this.refresh(url, false);
+  }
+
+  private target(link: HTMLAnchorElement) {
+    if (link.hasAttribute("data-filter-link")) {
+      return linkTarget(link, this.controls?.query());
+    }
+
+    return this.filters.resetTarget(link);
+  }
+
+  private async refresh(url: URL, push = true) {
+    this.filters.reflect(url);
+    const page = await this.results.load(url, push, (fresh) =>
+      this.controls?.sync(fresh),
+    );
+
+    if (page) {
+      this.shown = resultsAddress(url);
+      this.updated();
+    }
+  }
 }

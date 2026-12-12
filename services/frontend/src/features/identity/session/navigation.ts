@@ -3,10 +3,15 @@ const screens: Record<string, string> = {
   "/cadastro": "cadastro",
   "/verificar-email": "verificar",
   "/conta": "conta",
+  "/conta/seguranca": "conta",
+  "/conta/aparencia": "conta",
+  "/conta/caderno": "conta",
 };
 const study =
-  /^\/(?:aulas|treinos|questoes|provas|redacoes|simulados|busca|caderno|sincronizar)(?:\/|$)/;
+  /^\/(?:aulas|treinos|questoes|provas|redacoes|simulados|busca|caderno|sincronizar|conta)(?:\/|$)/;
+const staff = /^\/admin(?:\/|$)/;
 const visible = new Set([
+  "modo",
   "examId",
   "page",
   "pagina",
@@ -21,11 +26,14 @@ export function identityPath(path: string) {
   return Object.hasOwn(screens, path);
 }
 
+const dialogs = new Set(["entrar", "cadastro"]);
+
 export function homeEntry(url: URL) {
   const screen = screens[url.pathname];
-  const params = new URLSearchParams({
-    conta: screen && screen !== "conta" ? screen : "entrar",
-  });
+  const entry = screen && screen !== "conta" ? screen : "entrar";
+  const params = new URLSearchParams(
+    dialogs.has(entry) ? { acesso: entry } : { conta: entry },
+  );
   const target = studyReturn(url);
 
   if (target) {
@@ -36,15 +44,29 @@ export function homeEntry(url: URL) {
 }
 
 export function destination(url: URL) {
-  const path = url.searchParams.get("next") ?? "";
+  return returnPath(url.searchParams.get("next"), url.origin) ?? "/conta";
+}
 
-  if (!path.startsWith("/") || /^\/\/|\\|%2f|%5c/i.test(path)) {
-    return "/conta";
+export function returnPath(value: string | null, origin: string, scope?: "staff") {
+  if (!value || value.length > 300 || !/^\/[^/\\]/.test(value)) {
+    return undefined;
   }
 
-  const target = new URL(path, url);
+  if (/%2f|%5c|\\|\s/i.test(value) || [...value].some((char) => char < " ")) {
+    return undefined;
+  }
 
-  return target.origin === url.origin ? (studyReturn(target) ?? "/conta") : "/conta";
+  const target = new URL(value, origin);
+
+  if (target.origin !== origin) {
+    return undefined;
+  }
+
+  return (
+    (scope === "staff" && staff.test(target.pathname) && target.pathname) ||
+    studyReturn(target) ||
+    undefined
+  );
 }
 
 function studyReturn(url: URL) {

@@ -1,59 +1,22 @@
 .sim-unlimited {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 9px;
-  min-height: 46px;
-  width: fit-content;
-  color: #304b73;
-  font:
-    650 0.92rem / 1.35 Inter,
-    sans-serif;
+  justify-content: space-between;
+  gap: var(--space-4);
   cursor: pointer;
 }
-.sim-unlimited input {
-  appearance: none;
-  display: grid;
-  align-items: center;
-  flex: none;
-  width: 36px;
-  height: 22px;
-  min-height: 0;
-  margin: 0;
-  border: 1px solid #8298b8;
-  border-radius: 20px;
-  padding: 2px;
-  background: #e0e8f3;
-  cursor: pointer;
+
+.sim-unlimited > span {
+  color: var(--text);
+  font: var(--weight-medium) var(--size-ui) / 1.3 var(--font-ui);
 }
-.sim-unlimited input::before {
-  content: "";
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: #4a648a;
+
+.sim-unlimited:hover input:not(:checked) {
+  border-color: var(--text-faint);
 }
-.sim-unlimited input:checked {
-  border-color: #2846aa;
-  background: #304fc1;
-}
-.sim-unlimited input:checked::before {
-  transform: translateX(14px);
-  background: white;
-}
-.sim-unlimited input:focus-visible {
-  outline: 3px solid #456ae4;
-  outline-offset: 3px;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .sim-unlimited input::before {
-    transition: transform 140ms ease;
-  }
-}
+
 @media (forced-colors: active) {
   .sim-unlimited input {
     appearance: auto;
-  }
-  .sim-unlimited input::before {
-    content: none;
   }
 }

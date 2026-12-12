@@ -1,0 +1,62 @@
+.mast-public-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(var(--space-1), 1.2vw, var(--space-5));
+}
+
+.mast-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-m);
+  background: none;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-body) / 1.3 var(--font-ui);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.mast-explore {
+  display: none;
+}
+
+.mast-link:hover,
+.mast-link:focus-visible,
+.mast-explore:has(+ :popover-open) {
+  color: var(--link);
+}
+
+@media (max-width: 1190px) {
+  .mast-public-links {
+    gap: var(--space-1);
+  }
+  .mast-link {
+    font-size: var(--size-ui);
+  }
+}
+
+@media (max-width: 980px) {
+  .mast-public-links > a {
+    display: none;
+  }
+  .mast-explore {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 580px) {
+  .mast-explore {
+    padding: 0;
+    gap: var(--space-1);
+    font-size: var(--size-label);
+  }
+  .mast-explore > .icon {
+    width: 14px;
+  }
+}

@@ -1,0 +1,91 @@
+.account-passkeys {
+  display: grid;
+  margin: 0 var(--pad-box) var(--space-4);
+  padding: 0;
+  overflow: clip;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--sunken);
+  list-style: none;
+}
+
+.account-passkeys > li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 56px;
+  padding: var(--space-2) var(--space-4);
+}
+
+.account-passkeys > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.account-passkeys > li > .icon {
+  color: var(--text-faint);
+}
+
+.account-passkey {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.account-passkey strong {
+  overflow: hidden;
+  color: var(--text);
+  font: var(--weight-strong) var(--size-label) / 1.3 var(--font-ui);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account-passkey small {
+  color: var(--text-faint);
+  font-size: var(--size-small);
+}
+
+.account-pending {
+  display: grid;
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+}
+
+.account-pending > .skeleton {
+  height: 48px;
+}
+
+.setting-control > .setting-motion {
+  width: auto;
+  min-width: 11.5rem;
+  padding-inline: var(--space-3);
+}
+
+:root:not([data-motion="paused"]) .setting-motion .motion-resume,
+:root[data-motion="paused"] .setting-motion .motion-pause {
+  display: none;
+}
+
+.account-erase {
+  max-width: min(30rem, calc(100vw - 2 * var(--space-4)));
+}
+
+.account-erase > p {
+  margin-top: var(--space-3);
+  color: var(--text-soft);
+  line-height: var(--leading-ui);
+}
+
+.account-erase > .notice {
+  margin-top: var(--space-4);
+}
+
+@media (max-width: 720px) {
+  .account-passkeys > li {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .account-passkeys > li > .button {
+    grid-column: 1 / -1;
+  }
+}

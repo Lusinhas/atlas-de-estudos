@@ -1,0 +1,74 @@
+.wr-ref > summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  min-height: 64px;
+  padding: var(--space-3) var(--pad-box);
+  list-style: none;
+  cursor: pointer;
+  transition: background-color var(--tint-time) var(--ease-out);
+}
+
+.wr-ref > summary::-webkit-details-marker {
+  display: none;
+}
+
+.wr-ref > summary:hover {
+  background: var(--overlay);
+}
+
+.wr-ref > summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.wr-ref[open] > summary {
+  background: var(--area-surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.wr-ref-title {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.wr-ref-title strong {
+  color: var(--text);
+  font: var(--weight-medium) var(--size-body) / var(--leading-tight) var(--font-text);
+}
+
+.wr-ref > summary:hover .wr-ref-title strong {
+  color: var(--link);
+}
+
+.wr-fold {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text-faint);
+  transition:
+    rotate var(--duration-slow) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.wr-ref[open] .wr-fold {
+  rotate: 180deg;
+  color: var(--area);
+  border-color: var(--area-line);
+}
+
+.wr-ref > summary:hover .wr-fold {
+  color: var(--text-soft);
+}
+
+@media (max-width: 720px) {
+  .wr-ref > summary {
+    gap: var(--space-2) var(--space-3);
+    padding-inline: var(--space-4);
+  }
+}

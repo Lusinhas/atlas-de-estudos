@@ -1,0 +1,57 @@
+.pr-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--pad-box);
+  border-top: 1px solid var(--line);
+}
+
+.pr-pager > p {
+  color: var(--text-faint);
+  font: var(--size-label) / 1.4 var(--font-ui);
+}
+
+.pr-pager > p strong {
+  color: var(--text);
+  font-weight: var(--weight-medium);
+}
+
+.pr-pager > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.pr-pager > div > span {
+  padding-inline: var(--space-1);
+  color: var(--text-faint);
+  font-family: var(--font-ui);
+}
+
+.pr-pager .button {
+  min-width: var(--control-compact);
+  padding-inline: var(--space-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.pr-pager .button[aria-current] {
+  --button-surface: var(--choice);
+  --button-line: var(--choice-line);
+  --button-ink: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+.pr-pager [rel="prev"] svg,
+.pr-pager [data-previous="true"] svg {
+  scale: -1 1;
+}
+
+@media (max-width: 720px) {
+  .pr-pager {
+    justify-content: center;
+    text-align: center;
+  }
+}

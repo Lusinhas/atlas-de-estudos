@@ -1,30 +1,6 @@
 import { type ReactNode, useEffect, useRef } from "react";
-import { Illustration } from "./art";
 
 type Content = { children?: ReactNode };
-type Heading = Content & {
-  title: string;
-  description?: ReactNode;
-  eyebrow?: ReactNode;
-  image?: string;
-};
-
-export function PageHeader({ title, description, eyebrow, image, children }: Heading) {
-  return (
-    <header className="hero" data-illustrated={image ? true : undefined}>
-      <div className="hero-copy">
-        {eyebrow && <span className="eyebrow">{eyebrow}</span>}
-        <h1>{title}</h1>
-        {description && <p>{description}</p>}
-        {children}
-      </div>
-      {image && (
-        <Illustration key={image} src={image} as="div" className="hero-image" />
-      )}
-    </header>
-  );
-}
-
 export function Panel({ children, title }: Content & { title?: string }) {
   return (
     <section className="panel">
@@ -73,15 +49,6 @@ function trackPress(control: HTMLElement) {
     control.removeEventListener("click", press);
     control.removeAttribute("data-pressed");
   };
-}
-
-export function Empty({ title, children }: Content & { title: string }) {
-  return (
-    <section className="panel empty">
-      <h2>{title}</h2>
-      {children}
-    </section>
-  );
 }
 
 export function ButtonLink({

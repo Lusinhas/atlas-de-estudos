@@ -1,0 +1,18 @@
+.board {
+  container: board / inline-size;
+  overflow: clip;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-rest);
+}
+
+.board > * + * {
+  border-top: 1px solid var(--line);
+}
+
+@container board (width < 34rem) {
+  .board-head {
+    padding-inline: var(--space-4);
+  }
+}

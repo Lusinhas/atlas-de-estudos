@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
-import { navigate } from "~/features/identity/access";
-import { Action } from "~/features/identity/controls";
 import {
   RecoveryFields,
   RecoveryPending,
   RecoveryProblem,
-} from "~/features/identity/verification";
+} from "~/features/factors/verification";
+import { navigate } from "~/features/identity/access";
+import { Action } from "~/features/identity/controls";
 import { invalidLink, RecoveryChallenge } from "./challenge";
 import { recoveryLink, recoveryUnavailable } from "./request";
 
@@ -64,7 +64,7 @@ export function ResetForm({
 
       if (!signal.aborted) {
         clear();
-        navigate("/?conta=entrar&senha=alterada");
+        navigate("/?acesso=entrar&senha=alterada");
       }
     } catch (error) {
       if (recoveryUnavailable(error) && !signal.aborted) {
@@ -82,19 +82,19 @@ export function ResetForm({
     }
   };
 
+  const label =
+    challenge.method === "passkey"
+      ? "Redefinir com chave de acesso"
+      : "Redefinir senha";
+
   return (
     <>
-      <Action
-        label={
-          challenge.method === "passkey" ? "Redefinir com passkey" : "Redefinir senha"
-        }
-        perform={complete}
-      >
+      <Action label={label} perform={complete} className="identity-form">
         <RecoveryFields method={challenge.method} />
       </Action>
-      <a className="recovery-other" href={recoveryLink}>
-        Solicitar outro link
-      </a>
+      <p className="identity-switch">
+        <a href={recoveryLink}>Solicitar outro link</a>
+      </p>
     </>
   );
 }

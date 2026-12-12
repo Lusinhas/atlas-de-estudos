@@ -69,7 +69,29 @@ async function rejectInvalidVolumes(
 
   const broken = new Blob([(await first.file.arrayBuffer()).slice(0, 8)]);
   expect((await destination.upload(first.filename, broken)).status).toBe(400);
+  await rejectEarlyStages(destination, archive);
   expect((await exportArchive(destination)).plan.totals).toEqual({});
+}
+
+async function rejectEarlyStages(
+  destination: Session,
+  archive: Awaited<ReturnType<typeof exportArchive>>,
+) {
+  const modules = archive.volumes.find((volume) => volume.section === "modules");
+
+  if (!modules) {
+    throw new Error("A exportação local não contém o volume de etapas.");
+  }
+
+  const response = await destination.upload(modules.filename, modules.file);
+
+  expect(response.status).toBe(409);
+  expect(await response.json()).toMatchObject({
+    error: {
+      code: "PACKAGE_CONFLICT",
+      message: expect.stringContaining("etapas que dependem de disciplinas"),
+    },
+  });
 }
 
 async function corruptMedia(target: Awaited<ReturnType<typeof fixture>>) {

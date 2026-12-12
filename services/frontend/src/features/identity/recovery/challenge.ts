@@ -1,5 +1,5 @@
+import type { Assertion } from "~/features/factors/methods";
 import { IdentityError, submit } from "~/features/identity/session";
-import type { Assertion } from "~/features/identity/webauthn";
 
 type Options =
   | { method: "none" | "totp" }
@@ -63,13 +63,13 @@ export class RecoveryChallenge {
       throw new Error(
         this.method === "totp"
           ? "Confira o código atual no aplicativo e tente novamente."
-          : "Tente novamente com a passkey cadastrada.",
+          : "Tente novamente com a chave de acesso cadastrada.",
       );
     }
   }
 
   private async assert(signal: AbortSignal) {
-    const { assertPasskey } = await import("~/features/identity/webauthn");
+    const { assertPasskey } = await import("~/features/factors/methods");
     let challenge = this.first;
     this.first = undefined;
 

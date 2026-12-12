@@ -1,21 +1,23 @@
 import { useState } from "react";
-import { Action } from "~/features/identity/controls";
-import { Email } from "~/features/identity/screen/register";
+import { RecoveryStatus, RecoveryUnavailable } from "~/features/factors/verification";
+import { Action, Email } from "~/features/identity/controls";
+import { titles } from "~/features/identity/layout/route";
+import { IdentityPanel } from "~/features/identity/layout/status";
 import { IdentityError, submit } from "~/features/identity/session";
-import { RecoveryStatus, RecoveryUnavailable } from "~/features/identity/verification";
+import { useSite } from "~/ui/brand";
 
 export const recoveryLink = "/?conta=recuperar";
 
-export function Recover({ available }: { available: boolean }) {
-  const [result, setResult] = useState<"sent" | "unavailable">();
+interface RecoverProps {
+  available: boolean;
+  login: string;
+}
 
-  if (!available || result === "unavailable") {
-    return (
-      <section className="panel verification-panel recovery-reset">
-        <RecoveryUnavailable />
-      </section>
-    );
-  }
+type Result = "sent" | "unavailable";
+
+export function Recover({ available, login }: RecoverProps) {
+  const [result, setResult] = useState<Result>();
+  const unavailable = !available || result === "unavailable";
 
   async function send(form: FormData, signal: AbortSignal) {
     try {
@@ -35,19 +37,41 @@ export function Recover({ available }: { available: boolean }) {
   }
 
   return (
-    <section className="panel verification-panel recovery-reset">
-      {result === "sent" ? (
-        <RecoveryStatus heading="Confira sua caixa de entrada" sent>
-          Se houver uma conta com esse e-mail, você receberá um link para criar uma nova
-          senha.
-        </RecoveryStatus>
+    <IdentityPanel
+      icon={result === "sent" ? "mailed" : "key"}
+      title={titles.recuperar}
+      back={unavailable ? undefined : login}
+    >
+      {unavailable ? (
+        <RecoveryUnavailable login={login} />
       ) : (
-        <Action label="Enviar link de recuperação" perform={send}>
-          <p>Informe o e-mail usado para entrar no Atlas.</p>
-          <Email />
-        </Action>
+        <Request sent={result === "sent"} send={send} />
       )}
-    </section>
+    </IdentityPanel>
+  );
+}
+
+interface RequestProps {
+  sent: boolean;
+  send: (form: FormData, signal: AbortSignal) => Promise<void>;
+}
+
+function Request({ sent, send }: RequestProps) {
+  const { shortName } = useSite();
+
+  return sent ? (
+    <RecoveryStatus heading="Confira sua caixa de entrada" tone="success">
+      Se houver uma conta com esse e-mail, você receberá um link para criar uma nova
+      senha.
+    </RecoveryStatus>
+  ) : (
+    <Action label="Enviar link de recuperação" perform={send} className="identity-form">
+      <p className="identity-lead">
+        {`Informe o e-mail usado para entrar no ${shortName}. ` +
+          "O link vale por 15 minutos."}
+      </p>
+      <Email />
+    </Action>
   );
 }
 

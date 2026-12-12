@@ -1,4 +1,4 @@
-import type { Block } from "~/features/reading/publication";
+import type { Block } from "~/features/lesson/publication";
 
 interface Passage {
   title?: string;

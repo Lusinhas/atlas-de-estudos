@@ -1,68 +1,85 @@
-import type { ReactNode } from "react";
-import { Illustration } from "~/ui/elements";
+import { createContext, type ReactNode, useContext } from "react";
+import { PageHeader } from "~/ui/elements";
+import { Crumb, type CrumbStep } from "~/ui/page";
+import { webAddress } from "./text";
+
+export const PracticeArea = createContext<string | undefined>(undefined);
+
+type Fact = string | number | false | null | undefined;
 
 interface FrameProps {
-  label: string;
-  back?: string;
+  trail?: CrumbStep[];
+  kind?: "practice" | "writing";
+  mode?: string;
   children: ReactNode;
 }
 
-export function Frame({ label, back, children }: FrameProps) {
+interface HeadProps {
+  cover?: string;
+  title: string;
+  description?: ReactNode;
+  meta?: Fact[];
+  actions?: ReactNode;
+  children?: ReactNode;
+}
+
+interface OutsideProps {
+  href?: string;
+  children: ReactNode;
+  primary?: boolean;
+  label?: string;
+}
+
+export function Frame({ trail = [], kind = "practice", mode, children }: FrameProps) {
+  const area = useContext(PracticeArea);
+
   return (
-    <div className="wrap page practice">
-      <nav className="crumb" aria-label="Caminho da página">
-        <a href="/">Início</a>
-        <span>/</span>
-        {back ? <a href={back}>{label}</a> : label}
-      </nav>
+    <div className={`wrap page ${kind}`} data-area={area} data-mode={mode}>
+      {trail.length > 0 && <Crumb trail={trail} />}
       {children}
     </div>
   );
 }
 
-interface BannerProps {
-  title: string;
-  description: string;
-  art?: string;
-  compact?: boolean;
-  children?: ReactNode;
-}
+export function Head({
+  cover,
+  title,
+  description,
+  meta,
+  actions,
+  children,
+}: HeadProps) {
+  const facts = (meta ?? []).filter((fact) => fact || fact === 0).map(String);
 
-export function Banner({ title, description, art, compact, children }: BannerProps) {
   return (
-    <header className={`pr-banner${compact ? " compact" : ""}`}>
-      <div>
-        <h1>{title}</h1>
-        <p>{description}</p>
+    <div className="pr-banner">
+      <PageHeader
+        cover={cover}
+        title={title}
+        description={description}
+        meta={facts}
+        actions={actions}
+      >
         {children}
-      </div>
-      {art && <Illustration key={art} src={`/art/sections/${art}`} />}
-    </header>
+      </PageHeader>
+    </div>
   );
 }
 
-export function Outside({
-  href,
-  children,
-  primary,
-  label,
-}: {
-  href?: string;
-  children: ReactNode;
-  primary?: boolean;
-  label?: string;
-}) {
-  if (!href || !/^https?:\/\//i.test(href)) {
+export function Outside({ href, children, primary, label }: OutsideProps) {
+  const address = webAddress(href);
+
+  if (!address) {
     return null;
   }
 
   return (
     <a
-      href={href}
+      href={address}
       aria-label={label}
       target="_blank"
       rel="noreferrer"
-      className={`pr-button${primary ? " primary" : ""}`}
+      className={primary ? "button primary" : "button"}
     >
       {children}
     </a>
