@@ -1,0 +1,40 @@
+@container side (width < 80px) {
+  .side[data-flyouts] .side-row > .side-more {
+    display: block;
+    inset: 0;
+    width: auto;
+    height: auto;
+    border-radius: var(--radius-m);
+    background: none;
+    translate: none;
+  }
+
+  .side[data-flyouts] .side-row > .side-more:focus-visible {
+    outline-offset: -2px;
+    outline-color: var(--area);
+  }
+
+  .side[data-flyouts] .side-row > .side-more > .icon {
+    visibility: hidden;
+  }
+
+  .side .side-row:has(> .side-more:hover) > .side-link {
+    background: var(--overlay);
+    color: var(--text);
+  }
+
+  .side .side-group[data-current] .side-row > .side-link {
+    background: var(--nav-current);
+  }
+
+  .side[data-flyouts] .side-group[data-flyout] .side-row > .side-link {
+    background: var(--area-surface);
+    color: var(--area);
+  }
+
+  .side[data-flyouts]:has(.side-group[data-flyout]) .side-scroll [data-tip]::after {
+    opacity: 0;
+    visibility: hidden;
+    transition: none;
+  }
+}

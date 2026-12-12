@@ -53,7 +53,7 @@ function Metrics({ score }: { score: Score }) {
 
   return (
     <div className="pr-panel sim-score">
-      <p className="sim-rate">
+      <p className="sim-rate graph-paper">
         <b>{rate}%</b>
         <span>de acerto</span>
       </p>

@@ -5,8 +5,9 @@ const open = ".side-group[data-flyout]";
 
 export function flies(element: Element) {
   const side = element.closest<HTMLElement>(".side");
+  const collapsed = document.documentElement.dataset.menu === "collapsed";
 
-  return !!side && side.clientWidth < narrow && matchMedia(wide).matches;
+  return !!side && matchMedia(wide).matches && (collapsed || side.clientWidth < narrow);
 }
 
 export function toggleFlyout(button: HTMLElement) {
@@ -26,7 +27,13 @@ export function watchFlyouts() {
   }
 
   side.toggleAttribute("data-flyouts", true);
-  new ResizeObserver(() => closeFlyouts()).observe(side);
+  new ResizeObserver(() => {
+    if (flies(side)) {
+      syncGroups();
+    } else {
+      closeFlyouts();
+    }
+  }).observe(side);
   document.addEventListener("click", outside);
   document.addEventListener("keydown", dismiss);
   side.addEventListener("focusout", away);

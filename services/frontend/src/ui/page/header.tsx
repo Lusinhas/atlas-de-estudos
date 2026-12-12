@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import { keyed } from "~/ui/common/keys";
-import { type Model, Scene } from "~/ui/scene";
+import { Icon } from "~/ui/elements/icons";
+import { Emblem } from "~/ui/emblem";
+import type { Model } from "~/ui/scene";
 
 type Heading = {
   children?: ReactNode;
@@ -13,7 +15,7 @@ type Heading = {
   art?: ReactNode;
   badge?: ReactNode;
   area?: string;
-  cover?: boolean;
+  cover?: string;
   titleId?: string;
   focusable?: boolean;
 };
@@ -24,6 +26,7 @@ export function PageHeader(props: Heading) {
   return (
     <header
       className="masthead"
+      data-cover={props.cover}
       data-area={area}
       data-illustrated={icon || art ? true : undefined}
     >
@@ -31,6 +34,11 @@ export function PageHeader(props: Heading) {
         {props.badge}
         {eyebrow && <span className="eyebrow signal">{eyebrow}</span>}
         <h1 id={props.titleId} tabIndex={props.focusable ? -1 : undefined}>
+          {props.cover && (
+            <span className="cover-mark" aria-hidden="true">
+              <Icon name={props.cover} size={28} />
+            </span>
+          )}
           {title}
         </h1>
         {description && <p>{description}</p>}
@@ -75,7 +83,10 @@ function Art({ art, icon }: { art?: ReactNode; icon?: Model }) {
 
   return (
     <div className="masthead-art" aria-hidden="true">
-      {art ?? (icon && <Scene model={icon} still size={64} />)}
+      {art ??
+        (icon && (
+          <Emblem sources={[{ kind: "preset", name: icon }]} size={72} decorative />
+        ))}
     </div>
   );
 }

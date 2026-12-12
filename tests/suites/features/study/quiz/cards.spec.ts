@@ -1,6 +1,6 @@
 import { expect, type Locator, type Page, test } from "@playwright/test";
 import { routes } from "~/features/rendering/routes/routes";
-import { hydrated } from "~/platform/browser";
+import { finished, hydrated } from "~/platform/browser";
 
 test("a verificação explica o início e abre uma folha por questão", async ({
   page,
@@ -10,19 +10,28 @@ test("a verificação explica o início e abre uma folha por questão", async ({
   const intro = quiz.locator(".st-quiz-start");
   const facts = intro.locator("dl");
   const start = quiz.getByRole("button", { name: "Iniciar verificação" });
+  const requirements = ["3 questões", "2 acertos", "Acesso à Aula rápida"];
 
-  await expect(intro).toContainText("Responda a três questões sobre a leitura");
-  await expect(facts.locator("dt")).toHaveText(["Questões:", "Mínimo:", "Ao passar:"]);
-  await expect(facts.locator("dd")).toHaveText([
-    "3",
-    "2 acertos",
-    "Libera a Aula rápida",
-  ]);
+  await expect(intro).toContainText("Escolha uma alternativa por questão");
+  await expect(facts.locator("dt")).toHaveText(["Total:", "Mínimo:", "Ao passar:"]);
+  await expect(facts.locator("dd")).toHaveText(requirements);
   await expect(facts).toHaveClass(/\bpr-facts\b/u);
   await expect(facts.locator("> div").first()).toHaveCSS(
     "background-color",
     "rgba(0, 0, 0, 0)",
   );
+
+  const compact = await facts.evaluate((element) => {
+    const rem = Number.parseFloat(getComputedStyle(document.documentElement).fontSize);
+
+    return element.clientWidth < 29 * rem;
+  });
+  const [total, minimum, access] = await facts
+    .locator("> div")
+    .evaluateAll((cells) => cells.map((cell) => cell.getBoundingClientRect().top));
+
+  expect(minimum).toBe(total);
+  expect(access > total).toBe(compact);
   expect(await below(start, facts)).toBe(true);
 
   await hydrated(start);
@@ -54,10 +63,13 @@ test("a correção mostra o estado no cabeçalho de cada folha e o resumo da not
   await choose(page, 1, 10);
   await choose(page, 2, 200);
   await choose(page, 3, 300);
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   await quiz.getByRole("button", { name: "Corrigir respostas" }).click();
 
   const result = page.getByRole("region", { name: "Resultado da verificação" });
   await expect(result).toBeFocused();
+  await finished(page);
+  await expect(result).toBeInViewport({ ratio: 0.99 });
   await expect(result).toContainText("1 de 3 acertos");
   await expect(result.getByRole("link", { name: "Rever a teoria" })).toHaveAttribute(
     "href",

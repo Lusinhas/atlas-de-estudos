@@ -1,4 +1,4 @@
-import { within } from "~/ui/header/order";
+import { currentSection, within } from "~/ui/header/order";
 import { Follow, type Painter } from "~/ui/marks/follow";
 
 const offsets = ["--mark-x", "--mark-y", "--mark-scale"];
@@ -28,9 +28,14 @@ class Slide implements Painter {
   constructor(private readonly rail: HTMLElement) {}
 
   target(url: string) {
-    const path = new URL(url).pathname;
+    const destination = new URL(url);
     const links = [...this.rail.querySelectorAll<HTMLAnchorElement>("a")];
-    const target = links.find((link) => within(path, link.pathname));
+    const section =
+      this.rail.dataset.marks === "sections" && currentSection(destination);
+    const path = section || destination.pathname;
+    const target =
+      links.findLast((link) => link.pathname === path && visible(link)) ??
+      links.find((link) => within(path, link.pathname) && visible(link));
     const current = this.current();
 
     return current && target !== current.link ? target : undefined;
@@ -44,6 +49,10 @@ class Slide implements Painter {
 
     const from = current.link.getBoundingClientRect();
     const to = target.getBoundingClientRect();
+
+    if (!from.width || !to.width) {
+      return;
+    }
 
     current.mark.style.setProperty("--mark-x", `${to.left - from.left}px`);
     current.mark.style.setProperty("--mark-y", `${to.top - from.top}px`);
@@ -71,4 +80,10 @@ class Slide implements Painter {
 
     return link && mark ? { link, mark } : undefined;
   }
+}
+
+function visible(link: HTMLAnchorElement) {
+  return (
+    link.getClientRects().length > 0 && getComputedStyle(link).visibility === "visible"
+  );
 }

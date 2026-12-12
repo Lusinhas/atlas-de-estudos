@@ -13,16 +13,19 @@ export function Tools({ lesson, reading, size, setSize }: Props) {
   const offline = `/caderno/sem-rede?aula=${encodeURIComponent(lesson)}`;
 
   return (
-    <div className="st-tools">
+    <>
       {reading && <Sizes size={size} setSize={setSize} />}
-      <a
-        className="button small square st-tool"
-        href={offline}
-        aria-label="Baixar para ler sem rede"
-      >
-        <Icon name="download" size={16} />
-        <Tip text="Baixar para ler sem rede" />
-      </a>
-    </div>
+      <span className="st-download">
+        <a
+          className="button small quiet st-tool"
+          href={offline}
+          aria-label="Baixar para ler sem rede"
+        >
+          <Icon name="download" size={18} />
+          <span className="st-download-label">Baixar</span>
+          <Tip text="Baixar para ler sem rede" />
+        </a>
+      </span>
+    </>
   );
 }

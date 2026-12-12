@@ -1,65 +1,74 @@
-.mast-public {
-  position: sticky;
-  z-index: 30;
-  top: 0;
-  border-bottom: 1px solid var(--line);
-  background: var(--surface);
+:root:has(.mast-public) {
+  --bar-height: 4.5rem;
+  scroll-padding-top: calc(var(--bar-height) + var(--space-4));
 }
 
 .mast-public .mast-bar {
   display: flex;
-  align-items: center;
   gap: var(--space-5);
+  justify-content: space-between;
   padding-inline: 0;
 }
 
-.mast-public .mast-start {
-  flex: none;
-}
-
-.mast-public-links {
-  display: flex;
-  align-items: center;
-  gap: var(--space-1);
-  min-width: 0;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.mast-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  padding: 0 var(--space-3);
-  border-radius: var(--radius-m);
-  color: var(--text-soft);
-  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
-  text-decoration: none;
-  white-space: nowrap;
-  transition:
-    background-color var(--tint-time) var(--ease-out),
-    color var(--tint-time) var(--ease-out);
-}
-
-.mast-link:hover {
-  background: var(--overlay);
-  color: var(--text);
-}
-
 .mast-public .mast-end {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin-inline-start: auto;
+  flex: none;
+  gap: var(--space-3);
+}
+
+.mast-public .mast-preferences:has(+ a) {
+  border-inline-end: 1px solid var(--line-strong);
+  padding-inline-end: var(--space-3);
+}
+
+.mast-public .mast-end .button {
+  padding-inline: var(--space-5);
+  min-height: 44px;
+}
+
+.mast-public .mast-register {
+  color: var(--text);
+  font-weight: var(--weight-strong);
+}
+
+.mast-public .mast-register:hover {
+  color: var(--link);
+}
+
+@media (max-width: 1100px) {
+  :root:has(.mast-public) {
+    --bar-height: 4.25rem;
+  }
+  .mast-public .mast-bar {
+    gap: var(--space-3);
+  }
+  .mast-public .mast-end .button {
+    padding-inline: var(--space-3);
+  }
 }
 
 @media (max-width: 720px) {
-  .mast-public .mast-bar {
+  .mast-public .mast-bar,
+  .mast-public .mast-end {
+    gap: var(--space-1);
+  }
+  .mast-public .mast-end .mast-register {
+    display: none;
+  }
+  .mast-public .mast-preferences:has(+ a) {
+    border: 0;
+    padding: 0;
+  }
+  .mast-public .mast-start {
+    margin-inline-end: auto;
+  }
+  .mast-public .brand {
     gap: var(--space-2);
   }
-
-  .mast-public-links,
-  .mast-public .mast-end .button.quiet {
-    display: none;
+  .mast-public .brand-name {
+    font-size: var(--size-lead);
+  }
+  .mast-public .brand img {
+    width: 30px;
+    height: 30px;
   }
 }

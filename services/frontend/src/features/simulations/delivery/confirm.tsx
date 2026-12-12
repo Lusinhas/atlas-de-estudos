@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { Icon } from "~/ui/elements";
 import { afterMotion } from "~/ui/motion";
 
 interface ConfirmProps {
@@ -37,6 +38,16 @@ export function Confirm({ open, answered, total, cancel, confirm }: ConfirmProps
       }}
     >
       <h2 id="entrega-titulo">Entregar o simulado?</h2>
+      <div className="sim-tally" aria-hidden="true">
+        <span>
+          <Icon name="done" size={18} />
+          Respondidas<strong>{answered}</strong>
+        </span>
+        <span>
+          <Icon name="untimed" size={18} />
+          Em branco<strong>{total - answered}</strong>
+        </span>
+      </div>
       <p id="entrega-texto">{message(answered, total)}</p>
       <div className="dialog-actions">
         <button type="button" className="button" onClick={cancel}>

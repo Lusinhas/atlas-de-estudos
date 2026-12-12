@@ -28,7 +28,7 @@ export function SettingsHead(props: HeadProps) {
   const { title, description, actions, trail, titleId } = props;
 
   return (
-    <header className="settings-head" data-trail={trail ? "" : undefined}>
+    <header className="settings-head graph-paper" data-trail={trail ? "" : undefined}>
       {trail && <Crumb trail={trail} />}
       <div className="settings-head-copy">
         <h1 id={titleId} tabIndex={titleId ? -1 : undefined}>

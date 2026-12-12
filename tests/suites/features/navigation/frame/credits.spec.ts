@@ -55,6 +55,7 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
     about.getByRole("link", { name: "ícones do IBM Carbon" }),
   ).toHaveAttribute("href", "/icons/LICENSE.txt");
   for (const [name, family] of [
+    ["Plus Jakarta Sans", "jakarta"],
     ["Instrument Sans", "instrument"],
     ["Schibsted Grotesk", "schibsted"],
   ]) {
@@ -76,7 +77,8 @@ test("a seção Sobre o Atlas dá acesso à autoria e às licenças", async ({ p
   await expect(body).toContainText("Ícones IBM Carbon");
   await expect(body).not.toContainText("Flaticon");
 
-  for (const font of ["instrument", "schibsted"]) {
+  await expect(body).toContainText("Plus Jakarta Sans · /fonts/jakarta/OFL.txt");
+  for (const font of ["instrument", "schibsted", "jakarta"]) {
     const license = await page.request.get(`/fonts/${font}/OFL.txt`);
 
     expect(license.status()).toBe(200);

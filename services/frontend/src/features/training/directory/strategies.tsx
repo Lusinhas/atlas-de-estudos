@@ -16,6 +16,7 @@ export function Strategies({ data }: { data: Collection }) {
   return (
     <>
       <PageHeader
+        cover="compass"
         area="training"
         title={places.strategies.label}
         description={description}

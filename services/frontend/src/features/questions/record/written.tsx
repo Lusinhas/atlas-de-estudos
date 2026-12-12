@@ -17,6 +17,7 @@ export function Written({ choice, choose, self, assess }: Props) {
       <label className="pr-field">
         <span className="label">Escreva sua resposta</span>
         <textarea
+          className="ruled-paper"
           rows={6}
           value={choice}
           onChange={(event) => choose(event.target.value)}

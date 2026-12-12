@@ -1,43 +1,26 @@
-.home {
-  display: grid;
-  align-content: start;
-  gap: var(--gap-page);
-}
-
 .welcome {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 33rem);
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  container-type: inline-size;
   overflow: clip;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  background: var(--surface);
-  box-shadow: var(--depth-rest);
 }
 
 .welcome-copy {
   display: grid;
   align-content: center;
-  justify-items: start;
   gap: var(--space-5);
-  min-width: 0;
-  padding: var(--space-10);
+  padding: clamp(var(--space-6), 5cqi, var(--space-16));
 }
 
 .welcome h1 {
-  font-size: var(--display-xl);
-  line-height: 1.04;
-  letter-spacing: -0.02em;
-}
-
-.welcome h1 em {
-  padding-inline: 0.04em;
-  background:
-    linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 86% / 100% 0.34em;
-  font-style: normal;
+  max-width: 15ch;
+  font-size: clamp(2.625rem, 4.6cqi, 3.875rem);
+  line-height: 1.07;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
 }
 
 .welcome-lead {
-  max-width: 46ch;
+  max-width: 47ch;
   color: var(--text-soft);
   font-size: var(--size-lead);
   line-height: 1.6;
@@ -45,37 +28,65 @@
 }
 
 .welcome .actions {
-  margin-top: var(--space-1);
+  gap: var(--space-4);
+  padding-top: var(--space-3);
 }
 
-@media (max-width: 1100px) {
-  .welcome {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
-  }
+.welcome .button {
+  min-height: 46px;
+  gap: var(--space-3);
+  padding-inline: var(--space-5);
+  font-size: var(--size-body);
+}
 
-  .welcome-copy {
-    padding: var(--space-8);
-  }
+.welcome .button:not(.primary, :hover, :active, [data-pressed]) {
+  --button-surface: transparent;
+  --button-line: transparent;
+  box-shadow: none;
+}
+
+.welcome .button:not(.primary):hover > .icon {
+  translate: 0 2px;
 }
 
 @media (max-width: 860px) {
   .welcome {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .welcome-copy {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .welcome h1 {
+    font-size: clamp(2.125rem, 10.5cqi, 3rem);
+  }
 }
 
 @media (max-width: 720px) {
   .welcome-copy {
     gap: var(--space-4);
-    padding: var(--pad-box);
+    padding: var(--space-6) var(--space-4);
   }
 
-  .welcome h1 {
-    font-size: 2.5rem;
+  .welcome-lead {
+    font-size: var(--size-body);
+    text-wrap: balance;
   }
 
-  .welcome .actions,
-  .welcome .actions > .button {
-    width: 100%;
+  .welcome .actions {
+    gap: var(--space-2);
+    justify-content: center;
+    padding-top: var(--space-1);
+  }
+}
+
+@container (max-width: 56rem) {
+  .welcome .button {
+    min-height: 44px;
+    padding-inline: var(--space-2);
+    gap: var(--space-2);
+    font-size: var(--size-ui);
   }
 }

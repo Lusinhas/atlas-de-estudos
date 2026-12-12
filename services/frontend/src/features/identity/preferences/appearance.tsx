@@ -13,6 +13,7 @@ export function Appearance() {
     <>
       <ContentSection rows title="Tema">
         <SettingRow
+          layout="stack"
           id="preferences-tema-da-interface"
           title="Tema da interface"
           description="Claro, escuro ou o mesmo tema do sistema. A escolha vale neste aparelho e nas outras abas abertas."
@@ -30,6 +31,9 @@ export function Appearance() {
                   value={value}
                   data-theme-choice=""
                 />
+                <span className="theme-sample" data-sample={value} aria-hidden="true">
+                  <span>Aa</span>
+                </span>
                 <Icon name={icon} size={16} />
                 <span>{label}</span>
               </label>

@@ -29,7 +29,7 @@
   box-sizing: border-box;
   width: 100%;
   padding: var(--space-3) var(--sheet-pad);
-  background: var(--sunken);
+  background: var(--area-head);
 }
 
 .question-sheet-head:focus-visible {
@@ -37,14 +37,14 @@
 }
 
 .question-sheet-number {
-  color: var(--text-soft);
-  font: var(--weight-medium) var(--size-label) / 1.2 var(--font-ui);
+  color: var(--area-solid);
+  font: var(--weight-strong) var(--size-ui) / 1.2 var(--font-ui);
   font-variant-numeric: tabular-nums;
 }
 
 .question-sheet-number > b {
-  color: var(--text);
-  font-weight: var(--weight-strong);
+  color: var(--area);
+  font-size: var(--size-body);
 }
 
 .question-sheet-context {

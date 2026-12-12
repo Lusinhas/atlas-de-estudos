@@ -19,7 +19,7 @@ test("o resumo tira a contagem e a porcentagem das etapas concluídas", () => {
 test("a trilha mostra o número de etapas e a porcentagem da mesma medida", () => {
   const html = trail({ complete: true });
 
-  expect(html).toContain('<span class="arrive">2 de 4 etapas</span>');
+  expect(html).toContain('<span class="arrive">2 de 4 etapas concluídas</span>');
   expect(html).toContain('<span class="arrive">50%</span>');
 });
 

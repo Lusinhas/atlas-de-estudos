@@ -2,6 +2,7 @@ import type { Example } from "~/features/lesson/publication";
 import { keyed } from "~/ui/common/keys";
 import { RichText } from "~/ui/content";
 import { Prose } from "~/ui/content/prose";
+import { AnswerKey } from "~/ui/question/marks";
 import { Reveal } from "./reveal";
 
 const equation = /^\\[A-Za-z]+|^[\w +*/().^-]+=/u;
@@ -30,8 +31,9 @@ export function Resolution({
           <Prose key={note} text={note} />
         ))}
         <div className="st-answer">
-          <h3 className="st-label">Resposta</h3>
-          <RichText value={example.answer} />
+          <AnswerKey title="Resposta" length={example.answer.length}>
+            <RichText value={example.answer} />
+          </AnswerKey>
         </div>
       </div>
     </Reveal>

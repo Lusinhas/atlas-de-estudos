@@ -15,7 +15,7 @@ export function watchTheme(root: HTMLElement) {
 
   document.addEventListener("change", ({ target }) => {
     if (target instanceof HTMLInputElement && target.matches(choice)) {
-      choose(root, parseTheme(target.value));
+      choose(root, target);
     }
   });
 
@@ -26,7 +26,8 @@ export function watchTheme(root: HTMLElement) {
   });
 }
 
-function choose(root: HTMLElement, theme: Theme) {
+function choose(root: HTMLElement, input: HTMLInputElement) {
+  const theme = parseTheme(input.value);
   const update = () => apply(root, theme);
   const reduced = reducedMotion();
 
@@ -37,7 +38,21 @@ function choose(root: HTMLElement, theme: Theme) {
     return;
   }
 
-  document.startViewTransition({ update, types: ["atlas-theme"] });
+  const box = (input.closest("label") ?? input).getBoundingClientRect();
+  const x = box.left + box.width / 2;
+  const y = box.top + box.height / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+
+  root.style.setProperty("--theme-origin", `${x}px ${y}px`);
+  root.style.setProperty("--theme-radius", `${Math.ceil(radius)}px`);
+  const turn = document.startViewTransition({ update, types: ["atlas-theme"] });
+
+  void turn.finished.then(() => {
+    if (!document.activeViewTransition) {
+      root.style.removeProperty("--theme-origin");
+      root.style.removeProperty("--theme-radius");
+    }
+  });
 }
 
 function apply(root: HTMLElement, theme: Theme) {

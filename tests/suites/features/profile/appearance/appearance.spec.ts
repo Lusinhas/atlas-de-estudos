@@ -39,3 +39,39 @@ test("a aparência da conta troca o tema e pausa as animações neste aparelho",
     await closeBrowser(page, site);
   }
 });
+
+test("a troca de tema inclui a seleção do menu e respeita a pausa", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/aulas");
+  const appearance = page.getByRole("button", { name: "Aparência", exact: true });
+  await appearance.click();
+  const choices = page.locator("#aparencia-menu");
+  const dark = choices.getByRole("radio", { name: "Escuro" });
+  const motion = await dark.evaluate(async (input: HTMLInputElement) => {
+    input.click();
+    const transition = document.activeViewTransition;
+    await transition?.ready;
+    const root = document.documentElement;
+    const name = getComputedStyle(root, "::view-transition-new(root)").animationName;
+    const mark = document.querySelector(".sections-rail [aria-current] > svg");
+    const icon = mark && getComputedStyle(mark).viewTransitionName;
+    await transition?.finished;
+    return { name, icon };
+  });
+  expect(motion).toEqual({ name: "ink-spread", icon: "none" });
+  await choices.getByRole("button", { name: "Pausar animações" }).click();
+  if (!(await choices.evaluate((node) => node.matches(":popover-open")))) {
+    await appearance.click();
+  }
+
+  const light = choices.getByRole("radio", { name: "Claro" });
+  expect(
+    await light.evaluate((input: HTMLInputElement) => {
+      input.click();
+      return !!document.activeViewTransition;
+    }),
+  ).toBe(false);
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+});

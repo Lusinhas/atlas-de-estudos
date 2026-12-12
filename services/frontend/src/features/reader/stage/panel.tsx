@@ -28,16 +28,22 @@ export function Stage({
   return (
     <section className="sheet reading st-stage" aria-labelledby={labelId}>
       <header className="sheet-head st-stage-head">
-        <p ref={label} id={labelId} className="meta st-stage-label" tabIndex={-1}>
-          <span>{place}</span>
-          <strong>
-            <span className="st-stage-name">{name}</span>
+        <p ref={label} id={labelId} className="st-stage-label" tabIndex={-1}>
+          <span key={place} className="st-stage-place arrive">
+            {place}
+          </span>
+          <strong key={mode} className="st-stage-name arrive">
+            {name}
           </strong>
         </p>
-        <div className="st-stage-tools">{tools}</div>
+        <fieldset className="st-stage-tools" aria-label="Ferramentas de leitura">
+          {tools}
+        </fieldset>
       </header>
-      <div ref={body} key={mode} className="sheet-body st-stage-body" data-stage={mode}>
-        <FlatContext value={true}>{children}</FlatContext>
+      <div ref={body} className="sheet-body st-stage-body" data-stage={mode}>
+        <FlatContext key={mode} value={true}>
+          {children}
+        </FlatContext>
       </div>
       <footer className="sheet-foot st-stage-foot">{foot}</footer>
     </section>

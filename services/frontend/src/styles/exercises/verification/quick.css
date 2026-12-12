@@ -22,7 +22,9 @@
   width: 1.5rem;
   height: 1.5rem;
   border-radius: 50%;
-  color: var(--text-faint);
+  border: 1px solid var(--area-line);
+  background: var(--area-surface);
+  color: var(--area-solid);
   font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
   transition:
     background-color var(--tint-time) var(--ease-out),
@@ -48,8 +50,9 @@
 }
 
 .st-milestone[data-done] > .st-index {
-  background: var(--choice);
-  color: var(--text-soft);
+  border-color: var(--success-line);
+  background: var(--success-surface);
+  color: var(--success);
 }
 
 .st-quick {

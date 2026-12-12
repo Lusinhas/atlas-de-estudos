@@ -17,7 +17,7 @@
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space-2) var(--space-6);
-  min-height: 64px;
+  min-height: 72px;
   padding: var(--space-3) var(--pad-box);
   color: var(--text);
   text-decoration: none;
@@ -29,7 +29,7 @@
 }
 
 .pr-row:hover {
-  background: var(--overlay);
+  background: color-mix(in srgb, var(--area-surface) 60%, var(--surface));
 }
 
 .pr-row:active {
@@ -42,7 +42,7 @@
 
 .pr-row-body {
   display: grid;
-  gap: 2px;
+  gap: calc(1.5 * var(--space-1));
   min-width: 0;
 }
 
@@ -50,7 +50,7 @@
   display: -webkit-box;
   overflow: hidden;
   color: inherit;
-  font: var(--weight-medium) var(--size-body) / var(--leading-tight) var(--font-text);
+  font: var(--weight-strong) var(--size-body) / var(--leading-tight) var(--font-text);
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
 }

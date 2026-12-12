@@ -1,0 +1,43 @@
+:is(.graph-paper, .masthead[data-cover]) {
+  position: relative;
+  isolation: isolate;
+}
+
+:is(.graph-paper, .masthead[data-cover])::before {
+  --rule: color-mix(in srgb, var(--paper-tone, var(--area)) 12%, transparent);
+  --cell: var(--paper-cell, var(--space-4));
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background:
+    repeating-linear-gradient(90deg, var(--rule) 0 1px, transparent 1px var(--cell)),
+    repeating-linear-gradient(var(--rule) 0 1px, transparent 1px var(--cell));
+  mask-image: linear-gradient(90deg, transparent 52%, currentColor);
+  pointer-events: none;
+}
+
+textarea.ruled-paper {
+  --ruling: color-mix(in srgb, var(--area-study) 14%, transparent);
+  --margin-ink: color-mix(in srgb, var(--area-writing) 32%, transparent);
+  --offset: var(--paper-offset, var(--space-2));
+  padding-block: var(--offset);
+  padding-inline-start: var(--space-6);
+  background:
+    linear-gradient(var(--margin-ink), var(--margin-ink)) no-repeat var(--space-3) 0 /
+    1px 100%,
+    repeating-linear-gradient(
+      transparent 0 calc(1lh - 1px),
+      var(--ruling) calc(1lh - 1px) 1lh
+    )
+    0 var(--offset),
+    var(--surface);
+  background-attachment: local;
+}
+
+@media (forced-colors: active) {
+  :is(.graph-paper, .masthead[data-cover])::before {
+    display: none;
+  }
+}

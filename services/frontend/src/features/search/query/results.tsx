@@ -1,7 +1,7 @@
 import type { Api, PageProps } from "~/application/routing";
 import { narrowed, pageLimit, type Result, search } from "~/features/search/data";
 import { PageHeader } from "~/ui/elements";
-import { Blank, Missing } from "./empty";
+import { Blank, Filtered, Missing } from "./empty";
 import { Filters } from "./filters";
 import { Groups } from "./groups";
 
@@ -16,16 +16,23 @@ export function SearchPage({ url, data }: PageProps) {
   const term = (address.searchParams.get("busca") ?? "").trim();
   const results = data as Result[];
   const shown = narrowed(results, address);
+  const filtered = results.length > 0 && !shown.length;
 
   return (
     <div className="wrap page search-page">
-      <PageHeader title="Busca no acervo" description={term ? undefined : summary}>
-        {term && <Status term={term} count={shown.length} />}
+      <PageHeader
+        cover="search"
+        title="Busca no acervo"
+        description={term ? undefined : summary}
+      >
+        {term && <Status term={term} count={shown.length} filtered={filtered} />}
       </PageHeader>
       {results.length > 0 && (
         <Filters url={address} results={results} total={shown.length} />
       )}
-      {results.length > 0 ? (
+      {filtered ? (
+        <Filtered term={term} total={results.length} />
+      ) : shown.length ? (
         <Groups results={shown} term={term} />
       ) : term ? (
         <Missing />
@@ -36,14 +43,24 @@ export function SearchPage({ url, data }: PageProps) {
   );
 }
 
-function Status({ term, count }: { term: string; count: number }) {
+function Status({
+  term,
+  count,
+  filtered,
+}: {
+  term: string;
+  count: number;
+  filtered: boolean;
+}) {
   const unit = count === 1 ? "resultado" : "resultados";
 
   return (
     <p className="search-status" role="status">
       {count
         ? `Mostrando ${count} ${unit} para “${term}”.`
-        : `Nenhum resultado para “${term}”. Experimente outro termo.`}
+        : filtered
+          ? `Nenhum resultado para “${term}” com os filtros atuais.`
+          : `Nenhum resultado para “${term}”. Experimente outro termo.`}
     </p>
   );
 }

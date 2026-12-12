@@ -23,6 +23,10 @@ export async function showResults(
 
   if (viewSwaps()) {
     await swapView([current, ...(swap.companions ?? [])], () => {
+      if (signal.aborted) {
+        return;
+      }
+
       placeResults(current, list, next);
       apply();
     });

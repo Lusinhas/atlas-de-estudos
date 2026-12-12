@@ -18,6 +18,7 @@ As ilustrações em traço técnico, como a pilha de livros do Início e os íco
 
 | Item | Licença | Onde fica o aviso no site |
 | --- | --- | --- |
+| Plus Jakarta Sans, usada no nome da marca | SIL Open Font License 1.1 | `/fonts/jakarta/OFL.txt` |
 | Schibsted Grotesk, usada no texto e nos campos | SIL Open Font License 1.1 | `/fonts/schibsted/OFL.txt` |
 | Instrument Sans, usada nos títulos, na navegação e nos rótulos | SIL Open Font License 1.1 | `/fonts/instrument/OFL.txt` |
 | Ícones do IBM Carbon Design System, do pacote `@carbon/icons` | Apache License 2.0 | `/icons/LICENSE.txt` |
@@ -33,6 +34,7 @@ Para montar os avisos, a compilação lê os pacotes instalados. Quando falta um
 | --- | --- |
 | [Origem das fontes](../../services/frontend/scripts/assets/catalog/fonts.ts) | Endereços e versões usados na compilação do Atlas. |
 | [Texto oficial da OFL](https://openfontlicense.org/open-font-license-official-text/) | Condições para incorporar, modificar e distribuir fontes. |
+| [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans) | Projeto da fonte da marca. |
 | [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) | Projeto da fonte do texto corrido e dos campos. |
 | [Instrument Sans](https://github.com/Instrument/instrument-sans) | Projeto da fonte dos títulos, da navegação e dos rótulos. |
 | [IBM Carbon Icons](https://github.com/carbon-design-system/carbon/tree/main/packages/icons) | Origem dos ícones da interface. |

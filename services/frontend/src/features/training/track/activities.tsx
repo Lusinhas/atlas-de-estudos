@@ -40,12 +40,6 @@ export function Activities({ stage, stages, sections, progress }: Props) {
           )}
         </p>
       </header>
-      {progress.member === false && (
-        <p className="st-visitor st-checklist-note">
-          Entre para marcar o que você já fez neste treino.
-          <SignIn label="Entrar" quiet />
-        </p>
-      )}
       {sections.map(([title, entries]) => (
         <div className="st-set" key={title}>
           {mixed && <h3 className="st-checklist-group">{title}</h3>}
@@ -62,6 +56,12 @@ export function Activities({ stage, stages, sections, progress }: Props) {
           </ol>
         </div>
       ))}
+      {progress.member === false && (
+        <p className="st-visitor st-checklist-note">
+          <span>Entre para marcar o que você já fez neste treino.</span>
+          <SignIn label="Entrar" quiet />
+        </p>
+      )}
     </section>
   );
 }

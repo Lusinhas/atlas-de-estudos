@@ -23,8 +23,8 @@ export function ModelPage({ model: m }: { model: Model }) {
               <Reading blocks={m.content} />
             </div>
           </article>
-          <NextStep detail="Agora escreva o seu texto.">
-            <Move href="/redacoes/modelos" tone="quiet" icon="list">
+          <NextStep icon="edit" detail="Agora escreva o seu texto.">
+            <Move href="/redacoes/modelos" icon="list">
               Ver outros modelos
             </Move>
             <Move href="/redacoes" tone="primary">

@@ -11,8 +11,8 @@
   --space-16: 4rem;
   --space-20: 5rem;
   --radius-s: 4px;
-  --radius-m: 6px;
-  --radius-l: 8px;
+  --radius-m: 5px;
+  --radius-l: 6px;
   --page-width: 1320px;
   --page-gutter: clamp(16px, 4vw, 40px);
   --measure: 68ch;
@@ -27,7 +27,7 @@
   --edge: inset 0 1px 0 light-dark(transparent, rgb(255 255 255 / 0.04));
   --depth-rest:
     var(--edge), 0 1px 2px light-dark(rgb(24 25 27 / 0.06), rgb(0 0 0 / 0.3)),
-    0 4px 12px -6px light-dark(rgb(24 25 27 / 0.12), rgb(0 0 0 / 0.5));
+    0 3px 0 -1px light-dark(rgb(68 54 24 / 0.06), rgb(0 0 0 / 0.5));
   --depth-key:
     var(--edge), 0 1px 2px light-dark(rgb(24 25 27 / 0.08), rgb(0 0 0 / 0.35));
   --depth-key-hover:

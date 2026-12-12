@@ -31,7 +31,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 #### [scripts/assets/catalog/](../../services/frontend/scripts/assets/catalog/)
 
 - [index.ts](../../services/frontend/scripts/assets/catalog/index.ts) — Reúne as entradas de fontes e de ícones com o caminho, o endereço de download e o SHA-256 de cada arquivo.
-- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos variáveis de Instrument Sans e Schibsted Grotesk e das respectivas licenças OFL.
+- [fonts.ts](../../services/frontend/scripts/assets/catalog/fonts.ts) — Fixa as origens e os hashes dos arquivos variáveis de Plus Jakarta Sans, Instrument Sans e Schibsted Grotesk e das respectivas licenças OFL.
 - [icons.ts](../../services/frontend/scripts/assets/catalog/icons.ts) — Fixa a versão do pacote de ícones do IBM Carbon de onde vieram os desenhos de `ui/glyphs` e baixa sua licença Apache 2.0 para `/icons/LICENSE.txt`.
 
 #### [scripts/assets/output/](../../services/frontend/scripts/assets/output/)
@@ -353,7 +353,7 @@ Para trabalhar no build, siga a preparação dos recursos em `scripts/assets/` e
 ##### [tests/study/flow/steps/](../../services/frontend/tests/study/flow/steps/)
 
 - [fixture.ts](../../services/frontend/tests/study/flow/steps/fixture.ts) — Reúne as etapas, as seções e a renderização da trilha da aula.
-- [summary.test.ts](../../services/frontend/tests/study/flow/steps/summary.test.ts) — Confere o resumo da trilha, a porcentagem das etapas, as questões já respondidas e os exercícios como prática sem verificação.
+- [summary.test.ts](../../services/frontend/tests/study/flow/steps/summary.test.ts) — Confere a contagem de etapas concluídas na trilha, a porcentagem, as questões já respondidas e os exercícios como prática sem verificação.
 - [trail.test.ts](../../services/frontend/tests/study/flow/steps/trail.test.ts) — Confere cada etapa da trilha com número, nome, estado e progresso, a **Aula rápida** bloqueada e as seções da teoria.
 
 #### [tests/study/course/](../../services/frontend/tests/study/course/)

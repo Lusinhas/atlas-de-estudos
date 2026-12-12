@@ -28,18 +28,19 @@ export function Row({ entry, complete, member, toggle }: Props) {
   return (
     <li value={number} data-kind={item.kind} data-done={complete || undefined}>
       <div className="st-activity">
-        {member ? (
+        {member && (
           <ActivityCompletion
             complete={complete}
             description={activity.filter(Boolean).join(", ")}
             toggle={() => toggle(item.id, destination.title, destination.activity)}
           />
-        ) : (
-          <span className="st-index" aria-hidden="true">
-            {number}
-          </span>
         )}
         <a className="st-activity-link" href={destination.href} aria-labelledby={title}>
+          {!member && (
+            <span className="st-index" aria-hidden="true">
+              {number}
+            </span>
+          )}
           <span className="st-text">
             <strong id={title} title={destination.title}>
               {destination.title}

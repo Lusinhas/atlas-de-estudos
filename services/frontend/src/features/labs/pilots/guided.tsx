@@ -3,11 +3,13 @@ import { Box } from "~/features/lesson/boxes";
 import type { Study } from "~/features/lesson/publication";
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
+import { useAnimatedSize } from "~/ui/motion";
 
 export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
   const [selection, select] = useState<number | null>(null);
   const index = selection ?? 0;
   const step = model.steps[index];
+  const body = useAnimatedSize<HTMLDivElement>(index);
 
   return (
     <Box id="estudo-guiado" title={model.title} icon="lesson" className="st-worked">
@@ -28,7 +30,7 @@ export function Guided({ model }: { model: NonNullable<Study["guided"]> }) {
             </button>
           ))}
         </fieldset>
-        <div aria-live="polite">
+        <div ref={body} aria-live="polite">
           {step && <LabStep key={index} step={step} changed={selection !== null} />}
         </div>
       </div>

@@ -4,44 +4,62 @@
 }
 
 .st-stage-head {
+  container: stage-head / inline-size;
   flex-wrap: nowrap;
   gap: var(--space-3);
+  padding-block: var(--space-3);
+  background: color-mix(in srgb, var(--sunken) 52%, var(--surface));
 }
 
 .st-stage-label {
-  flex: 1 1 auto;
+  container: stage-label / inline-size;
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 2px;
   min-width: 0;
-  border-radius: var(--radius-s);
-  color: var(--text-soft);
-  font: var(--size-label) / 1.4 var(--font-ui);
 }
 
-.st-stage-label > span {
+.st-stage-place {
+  max-width: 100%;
+  font: var(--size-small) / 1.3 var(--font-ui);
+  font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
-.st-stage-label > strong {
-  color: var(--text);
-  font-weight: var(--weight-strong);
-}
-
 .st-stage-name {
-  min-width: 0;
+  grid-row: 1;
+  max-width: 100%;
   overflow: hidden;
+  color: var(--text);
+  font: var(--weight-strong) var(--size-lead) / var(--leading-tight) var(--font-ui);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.st-stage-label:focus-visible {
-  outline: 2px solid var(--focus);
-  outline-offset: 2px;
+@media (forced-colors: none) {
+  .st-stage-label:focus-visible {
+    outline: none;
+  }
+
+  .st-stage-label:focus-visible .st-stage-name {
+    box-shadow: inset 0 -2px var(--focus);
+  }
 }
 
 .st-stage-tools {
   display: flex;
   flex: none;
   align-items: center;
-  gap: var(--space-2);
+  margin: 0;
+  min-inline-size: 0;
+  gap: var(--space-1);
+  padding: 3px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--depth-key);
 }
 
 .st-stage.reading > .sheet-body.st-stage-body {
@@ -53,12 +71,14 @@
   scroll-margin-top: var(--space-4);
 }
 
-@container reader (width < 34rem) {
-  .st-stage-head {
-    padding-block: var(--space-2);
+@container stage-head (width < 23rem) {
+  .st-stage-name {
+    font-size: var(--size-body);
   }
+}
 
-  .st-stage-label > span {
+@container stage-label (width < 5rem) {
+  .st-stage-place {
     position: absolute;
     width: 1px;
     height: 1px;

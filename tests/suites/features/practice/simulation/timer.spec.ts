@@ -9,9 +9,13 @@ test("a prova sem limite retoma a aba e aguarda a correção manual", async ({
   const choice = page.getByRole("switch", { name: "Sem limite de tempo" });
   const duration = page.getByRole("spinbutton", { name: "Duração (minutos)" });
 
+  const pace = page.locator(".sim-pace");
+  await expect(pace).toContainText("30 min");
   await expect(choice).toHaveCSS("appearance", "none");
   await duration.fill("1");
+  await expect(pace).toContainText("1 min");
   await choice.press("Space");
+  await expect(pace).toContainText("No seu ritmo");
   await expect(duration).toBeDisabled();
   await expect(page.getByRole("button", { name: "Aumentar a duração" })).toBeDisabled();
   await choice.uncheck();
@@ -41,6 +45,7 @@ test("o modo cronometrado rejeita duração zero e corrige ao vencer o prazo", a
   const start = page.getByRole("button", { name: "Iniciar simulado" });
 
   await duration.fill("0");
+  await expect(page.locator(".sim-pace")).toContainText("Confira os valores");
   await page.locator("form.sim-setup").evaluate((form: HTMLFormElement) => {
     form.noValidate = true;
   });

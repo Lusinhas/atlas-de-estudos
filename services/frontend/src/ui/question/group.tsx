@@ -1,6 +1,7 @@
 import type { ReactNode, Ref } from "react";
 import { RichText } from "~/ui/content";
 import { Icon } from "~/ui/elements";
+import { useAnimatedSize } from "~/ui/motion";
 import { QuestionResponse } from "./marks";
 import {
   type Answer,
@@ -29,9 +30,11 @@ interface Props {
 export function QuestionGroup(props: Props) {
   const { item, answer, result } = props;
   const marking = markingOf(answer, result);
+  const sheet = useAnimatedSize<HTMLDivElement>(!!result);
 
   return (
     <div
+      ref={sheet}
       className="question-sheet"
       data-grade={result ? String(result.correct) : undefined}
     >

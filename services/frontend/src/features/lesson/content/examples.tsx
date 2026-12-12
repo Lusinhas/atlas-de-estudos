@@ -1,10 +1,11 @@
 import { useState } from "react";
 import { Guided } from "~/features/labs/pilots/guided";
-import { Box } from "~/features/lesson/boxes";
+import { Box, useFlat } from "~/features/lesson/boxes";
 import {
   availableExamples,
   ExampleCard,
   examplePages,
+  Formula,
   Opening,
   Origin,
   WorkedChapter,
@@ -12,6 +13,7 @@ import {
 } from "~/features/lesson/examples";
 import type { Example, Reading } from "~/features/lesson/publication";
 import { Icon } from "~/ui/elements";
+import { useAnimatedSize } from "~/ui/motion";
 import { partition } from "./chapters";
 
 interface Props {
@@ -20,8 +22,6 @@ interface Props {
     lesson: Pick<Reading["lesson"], "content">;
   };
 }
-
-type Page = ReturnType<typeof workedPages>[number];
 
 export function Examples({ data }: Props) {
   const { study, lesson } = data;
@@ -44,8 +44,10 @@ export function Examples({ data }: Props) {
 }
 
 function Featured({ choices }: { choices: Example[] }) {
+  const flat = useFlat();
   const [order, setOrder] = useState<number[]>([]);
   const index = order.at(-1) ?? 0;
+  const box = useAnimatedSize<HTMLElement>(index);
   const example = choices[index];
   const draw = () => setOrder(drawn(order, index, choices.length));
   const shuffle = choices.length > 1 && (
@@ -61,32 +63,20 @@ function Featured({ choices }: { choices: Example[] }) {
 
   return (
     <Box
+      ref={box}
       id="exemplo"
-      title="Exemplo adaptado de vestibular"
-      icon="lesson"
+      icon={flat ? undefined : "lesson"}
+      title={
+        <>
+          <span className="st-example-mark">Exemplo</span> adaptado de vestibular
+        </>
+      }
       className="st-example"
       aside={shuffle}
       sub={<Origin example={example} />}
       bare
     >
       <ExampleCard key={index} example={example} changed={order.length > 0} />
-    </Box>
-  );
-}
-
-function Formula({ page, example }: { page: Page; example: Example }) {
-  return (
-    <Box
-      id={page.id}
-      title={page.title}
-      icon="lesson"
-      className="st-example"
-      sub={<Origin example={example} />}
-      bare
-    >
-      <span id="exemplo-formula" className="st-anchor" />
-      {page.sourceAnchor && <span id={page.sourceAnchor} className="st-anchor" />}
-      <ExampleCard example={example} formula />
     </Box>
   );
 }

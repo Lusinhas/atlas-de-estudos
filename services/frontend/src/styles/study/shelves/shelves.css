@@ -56,10 +56,8 @@
 }
 
 .st-shelf-count {
-  padding: 1px var(--space-2);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-m);
-  background: var(--sunken);
+  padding-inline-start: var(--space-3);
+  border-inline-start: 1px solid var(--line-strong);
   color: var(--text-soft);
   font: var(--weight-medium) var(--size-small) / 1.4 var(--font-ui);
   font-variant-numeric: tabular-nums;

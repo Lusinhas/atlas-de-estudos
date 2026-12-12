@@ -23,7 +23,8 @@
     border-color var(--tint-time) var(--ease-out),
     color var(--tint-time) var(--ease-out),
     box-shadow var(--key-time) var(--ease-out),
-    translate var(--key-time) var(--ease-out);
+    translate var(--key-time) var(--ease-out),
+    scale var(--duration-release) var(--ease-snap);
 }
 
 .button > .icon {
@@ -149,5 +150,13 @@
   .button:where(:not(:disabled, [aria-disabled="true"])):active,
   .button:where(:not(:disabled, [aria-disabled="true"]))[data-pressed] {
     translate: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="paused"])
+    .button:where(:not(:disabled, [aria-disabled="true"])):is(:active, [data-pressed]) {
+    scale: 0.978;
+    transition-duration: var(--duration-press);
   }
 }

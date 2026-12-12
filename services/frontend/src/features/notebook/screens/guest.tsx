@@ -15,7 +15,7 @@ export function Guest({ path, registration }: Props) {
   return (
     <>
       <Crumb trail={[...trail, { label: title }]} />
-      <PageHeader area="notebook" title={title} />
+      <PageHeader cover="notebook" area="notebook" title={title} />
       <section className="sheet nb-invite" aria-labelledby="nb-invite-title">
         <div className="empty">
           <span className="empty-tile" aria-hidden="true">

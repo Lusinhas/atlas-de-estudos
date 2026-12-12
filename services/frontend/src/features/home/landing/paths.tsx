@@ -1,3 +1,4 @@
+import { legacyAddress } from "~/features/identity/links";
 import type { Model } from "~/ui/scene";
 import { Band } from "./band";
 
@@ -14,35 +15,35 @@ const paths: readonly Path[] = [
     "study",
     "book",
     "Aulas",
-    "Leia a teoria por disciplina, com exemplos e atividades.",
+    "Aprenda um conceito e acompanhe um exemplo resolvido.",
     "/aulas",
   ],
   [
     "questions",
     "clipboard",
     "Questões",
-    "Resolva questões de vestibular com pistas e resoluções.",
+    "Escolha um assunto e compare sua resposta com a resolução.",
     "/questoes",
   ],
   [
     "exams",
     "stopwatch",
     "Simulados",
-    "Monte um simulado cronometrado com questões das provas.",
+    "Monte uma prova e pratique com tempo marcado.",
     "/simulados",
   ],
   [
     "writing",
     "pencil",
     "Redações",
-    "Pratique com propostas, modelos comentados e repertórios.",
+    "Leia uma proposta e veja como construir a argumentação.",
     "/redacoes",
   ],
   [
     "training",
     "target",
     "Treinos",
-    "Siga uma trilha por disciplina com aulas e questões em sequência.",
+    "Alterne aulas e exercícios da mesma disciplina.",
     "/treinos",
   ],
 ];
@@ -52,18 +53,23 @@ interface PathsProps {
 }
 
 export function Paths({ locked = false }: PathsProps) {
-  const target = (href: string) =>
-    locked ? `/?conta=entrar&next=${encodeURIComponent(href)}` : href;
+  const target = (href: string) => (locked ? legacyAddress("entrar", href) : href);
 
   return (
     <section
       className="sheet paths"
+      data-public={locked || undefined}
       id="plataforma"
       aria-labelledby="caminhos"
       data-glide=""
     >
       <header className="sheet-head">
         <h2 id="caminhos">Seções de estudo</h2>
+        {locked && (
+          <a className="paths-guide" href="#sobre-o-atlas">
+            Perguntas frequentes
+          </a>
+        )}
       </header>
       <ul className="paths-list">
         {paths.map(([area, model, title, text, href]) => (

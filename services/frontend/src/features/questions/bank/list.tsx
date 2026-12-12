@@ -17,6 +17,7 @@ export function Bank({ url, listing }: { url: URL; listing: Listing<Question> })
   return (
     <Frame>
       <Head
+        cover="question"
         title="Banco de questões"
         description="Questões de vestibular por banca, ano, área e assunto."
         meta={summary(facets)}

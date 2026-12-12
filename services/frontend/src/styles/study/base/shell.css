@@ -27,6 +27,14 @@
   top: var(--sticky-top);
 }
 
+.st-detail:has(> .detail-rail:empty) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.st-detail > .detail-rail:empty {
+  display: none;
+}
+
 .st-visitor {
   display: flex;
   flex-wrap: wrap;

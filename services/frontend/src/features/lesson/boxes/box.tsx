@@ -1,10 +1,11 @@
-import { type ReactNode, useId } from "react";
+import { type ReactNode, type Ref, useId } from "react";
 import { Icon } from "~/ui/elements";
 import { useFlat } from "./flat";
 
 type Tag = "section" | "article" | "nav";
 
 export interface BoxProps {
+  ref?: Ref<HTMLElement>;
   title: ReactNode;
   children?: ReactNode;
   id?: string;
@@ -32,7 +33,7 @@ function Sheet(props: BoxProps) {
   const classes = ["sheet st-box", props.className].filter(Boolean).join(" ");
 
   return (
-    <Tag id={id} className={classes} {...naming.attributes}>
+    <Tag ref={props.ref} id={id} className={classes} {...naming.attributes}>
       <header className="sheet-head">
         <Title {...props} titleId={naming.titleId} />
         {props.aside}
@@ -50,7 +51,7 @@ function Part(props: BoxProps) {
   const classes = ["st-part", props.className].filter(Boolean).join(" ");
 
   return (
-    <Tag id={id} className={classes} {...naming.attributes}>
+    <Tag ref={props.ref} id={id} className={classes} {...naming.attributes}>
       <header className="st-part-head">
         <Title {...props} titleId={naming.titleId} />
         {props.aside}

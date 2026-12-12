@@ -1,4 +1,5 @@
 import { type CSSProperties, useEffect, useRef } from "react";
+import { Icon } from "~/ui/elements/icons";
 import type { Model } from "~/ui/scene/presets";
 import { watch } from "./loader";
 import { type Choice, marks, resolve } from "./settings";
@@ -10,6 +11,18 @@ type SceneProps = Choice & {
   height?: number;
   label?: string;
   className?: string;
+};
+
+const symbols: Partial<Record<Model, string>> = {
+  clipboard: "exam",
+  pencil: "edit",
+  papers: "note",
+  stopwatch: "clock",
+  target: "track",
+  magnifier: "search",
+  gear: "settings",
+  notebook: "notebook",
+  padlock: "lock",
 };
 
 export function Scene(props: SceneProps) {
@@ -39,6 +52,7 @@ export function Scene(props: SceneProps) {
         width={pixels(width)}
         height={pixels(height)}
       />
+      {preset !== "hero" && <Icon name={symbols[props.model] ?? "book"} />}
     </div>
   );
 }

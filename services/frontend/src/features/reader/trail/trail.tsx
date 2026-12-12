@@ -1,5 +1,6 @@
-import { type CSSProperties, useId } from "react";
+import { useId } from "react";
 import { follow, type Mode, modeLink } from "~/features/reader/modes";
+import { StageBar, StageProgress } from "~/features/reader/stage";
 import { Icon } from "~/ui/elements";
 import { useInk } from "./ink";
 import { type Part, Parts } from "./parts";
@@ -38,7 +39,7 @@ export function Trail(props: TrailProps) {
     <nav className="st-trail" aria-labelledby={id}>
       <header className="st-trail-head">
         <h2 id={id}>{label}</h2>
-        <Summary stages={stages} pending={!!props.pending} />
+        <StageProgress {...summary(stages)} pending={props.pending} />
       </header>
       <ol ref={list} className="st-trail-stages">
         {stages.map((stage, index) => (
@@ -54,36 +55,6 @@ export function Trail(props: TrailProps) {
         ))}
       </ol>
     </nav>
-  );
-}
-
-function Summary({ stages, pending }: { stages: readonly Stage[]; pending: boolean }) {
-  const { done, total, value } = summary(stages);
-
-  return (
-    <div className="st-trail-summary" aria-busy={pending || undefined}>
-      <Bar value={pending ? 0 : value} />
-      <p className="meta">
-        {pending ? (
-          <Fresh text="Carregando o progresso…" />
-        ) : (
-          <>
-            <Fresh text={`${done} de ${total} etapas`} />
-            <Fresh text={`${Math.round(value * 100)}%`} />
-          </>
-        )}
-      </p>
-    </div>
-  );
-}
-
-function Fresh({ text }: { text: string }) {
-  return (
-    <span>
-      <span key={text} className="arrive">
-        {text}
-      </span>
-    </span>
   );
 }
 
@@ -122,18 +93,8 @@ function Item({ stage, index, current, parts, path, change }: ItemProps) {
           {note}
         </span>
       )}
-      {stage.value !== undefined && <Bar value={stage.value} />}
+      {stage.value !== undefined && <StageBar value={stage.value} />}
       <Parts parts={parts} open={current} />
     </li>
-  );
-}
-
-function Bar({ value }: { value: number }) {
-  const fill = { "--value": `${Math.round(value * 100)}%` } as CSSProperties;
-
-  return (
-    <span className="progress st-trail-bar" aria-hidden="true">
-      <span style={fill} />
-    </span>
   );
 }

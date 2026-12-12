@@ -1,4 +1,6 @@
+import type { ReactNode } from "react";
 import { RichText } from "~/ui/content";
+import { Icon } from "~/ui/elements/icons";
 import type { Result } from "./model";
 
 const strokes = {
@@ -53,20 +55,42 @@ export function QuestionResponse({
       role="status"
       tabIndex={-1}
     >
-      <i aria-hidden="true">
-        <PenMark kind={correct ? "right" : "cross"} />
-      </i>
-      <div>
-        <strong>{correct ? "Resposta correta" : "Resposta incorreta"}</strong>
-        <p>
-          {answer ? `Você marcou ${answer.toUpperCase()}.` : "Questão sem resposta."}
-        </p>
+      <div className="question-response-summary graph-paper">
+        <i aria-hidden="true">
+          <PenMark kind={correct ? "right" : "cross"} />
+        </i>
+        <div>
+          <strong>{correct ? "Resposta correta" : "Resposta incorreta"}</strong>
+          <p>
+            {answer ? `Você marcou ${answer.toUpperCase()}.` : "Questão sem resposta."}
+          </p>
+        </div>
       </div>
       {steps && (
         <div className="question-response-why">
           <RichText value={steps} />
         </div>
       )}
+    </div>
+  );
+}
+
+export function AnswerKey({
+  title,
+  length,
+  children,
+}: {
+  title: string;
+  length: number;
+  children: ReactNode;
+}) {
+  return (
+    <div className="answer-key graph-paper" data-short={length <= 64 || undefined}>
+      <h3>
+        <Icon name="check" size={24} />
+        {title}
+      </h3>
+      {children}
     </div>
   );
 }

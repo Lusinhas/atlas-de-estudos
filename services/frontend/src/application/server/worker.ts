@@ -11,7 +11,7 @@ import { load } from "./load";
 const staticPath =
   /^\/(?:brand|math|fonts|modules|styles)\/.+\.(?:js|css|woff2?|png|jpe?g|webp|gif|svg|avif)$/i;
 const licenseFile =
-  /^\/(?:licenses|icons\/LICENSE|(?:fonts\/(?:instrument|schibsted)|math\/fonts)\/OFL)\.txt$/;
+  /^\/(?:licenses|icons\/LICENSE|(?:fonts\/(?:instrument|schibsted|jakarta)|math\/fonts)\/OFL)\.txt$/;
 const staticRoot = /^\/(?:sw\.js|favicon\.svg)$/;
 
 export default {

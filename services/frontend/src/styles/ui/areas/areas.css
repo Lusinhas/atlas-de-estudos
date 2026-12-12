@@ -12,6 +12,7 @@
 [data-area] {
   --area-surface: color-mix(in srgb, var(--area) 7%, var(--surface));
   --area-line: color-mix(in srgb, var(--area) 38%, var(--line-strong));
+  --area-head: color-mix(in srgb, var(--area-surface) 52%, var(--canvas));
   --area-solid: color-mix(in srgb, var(--area) 86%, var(--text));
 }
 

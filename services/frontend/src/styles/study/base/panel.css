@@ -1,4 +1,5 @@
-.st-box > :last-child:not(.sheet-head) {
+.st-box > :last-child:not(.sheet-head),
+.st-checklist > :last-child:not(.sheet-head) {
   overflow: clip;
   border-radius: 0 0 var(--radius-l) var(--radius-l);
 }
@@ -13,4 +14,23 @@
   border-radius: var(--radius-m);
   background: var(--sunken);
   color: var(--text-soft);
+}
+
+.st-checklist > .sheet-head > h2,
+.st-about-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.st-checklist > .sheet-head > .meta {
+  color: var(--text-faint);
+}
+
+.st-visitor.st-checklist-note {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  padding: var(--space-2) var(--pad-box);
+  border-top: 1px solid var(--line);
+  background: color-mix(in srgb, var(--area-surface) 40%, var(--surface));
 }

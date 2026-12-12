@@ -32,9 +32,12 @@ Verificação direcionada. Os testes de navegador cobrem texto sem JavaScript, n
 
 ## Navegação e busca
 
+Se os filtros escondem todos os resultados, a [página de busca](../../services/frontend/src/features/search/query/results.tsx) mantém o termo e oferece um atalho para remover os filtros. O [teste dos estados vazios](../../tests/suites/features/search/results/empty.spec.ts) verifica a volta aos resultados.
+
 A barra superior fixa reúne a marca, a busca e **Meu caderno** para quem entrou, ou **Aparência** e **Entrar** para quem visita. O menu lateral, da altura da tela sob a barra, reúne as seções de estudo com suas subseções e, no pé, a linha da conta. **Recolher menu** troca o menu por um trilho de ícones, e abaixo de 1024 px ele vira uma gaveta. A marca de seleção desliza até a seção de destino assim que a navegação começa, continua o movimento na página nova pela View Transition e volta se o pedido for cancelado. A faixa de abas da oficina de redação usa o mesmo estilo de marca, recortado aba por aba, e o mesmo acompanhamento da navegação, e a página nova retoma de onde parou o deslizamento que a troca interrompeu: a faixa já sai pintada no ponto medido na saída, antes da primeira pintura, e é pintada ao vivo durante a View Transition, enquanto as cenas 3D da página nova esperam a troca terminar para desenhar. As subseções de Provas e Treinos abrem pela seta ou pela seção, nunca ao passar o ponteiro, e na chegada os grupos partem do estado da página anterior para se dobrar ou desdobrar. Um menu aberto, como o da conta, **Mais**, **Aparência** ou a gaveta, se recolhe com a animação antes de a página trocar; a área editorial troca as seções pelo menu de configurações e não tem faixa de abas própria. Abaixo de 1600 px, os atalhos aparecem só com o ícone e continuam acessíveis pelo teclado, com nome acessível e dica.
 
 - [Cabeçalho](../../services/frontend/src/ui/header/view/header.tsx)
+- [Navegação pública e menu Estudar](../../services/frontend/src/ui/header/view/public.tsx)
 - [Abas e atalhos](../../services/frontend/src/ui/header/view/links.tsx)
 - [Destinos das seções](../../services/frontend/src/ui/header/order/sections.ts)
 - [Deslizamento da seleção](../../services/frontend/src/ui/marks/header/slide.ts)
@@ -166,6 +169,7 @@ Verificação direcionada. Confira o gabarito e a numeração por caderno, a esc
 - [Navegação por caderno](../../services/frontend/tests/practice/bank/booklet.test.ts)
 - [Filtro no navegador](../../tests/suites/features/practice/catalog/bank.spec.ts)
 - [Limpeza e largura dos filtros](../../tests/suites/features/practice/catalog/filters.spec.ts)
+- [Posição do painel e seleção pelo teclado](../../tests/suites/features/practice/catalog/panel.spec.ts)
 
 ## Respostas, pistas e simulados
 
@@ -175,10 +179,11 @@ O leitor de questões permite registrar uma tentativa, abrir a resolução quand
 - [Anotações da questão](../../services/frontend/src/features/questions/notes/)
 - [Tentativa e espera pelo caderno](../../services/frontend/src/features/questions/record/history.ts)
 - [Exibição das pistas editoriais](../../services/frontend/src/features/questions/solution/guidance.tsx)
-- [Correção e registro](../../services/frontend/src/features/questions/answer/)
+- [Formulário e correção](../../services/frontend/src/features/questions/answer/)
+- [Dica da escolha, registro e marca de revisão](../../services/frontend/src/features/questions/footer/)
 - [Projeção pública](../../services/backend/crates/functionality/src/services/catalog/questions/metadata.rs)
 
-O simulado sorteia questões elegíveis e associa cada item à revisão do gabarito. O navegador preserva as escolhas durante a sessão. Na correção, o backend mantém a ordem enviada e identifica itens alterados desde o sorteio. O sorteio só usa o conjunto existente no acervo, então pode retornar menos questões do que o solicitado.
+Na preparação, o [tempo por questão](../../services/frontend/src/features/simulations/setup/pace.tsx) usa a mesma validação do formulário. O simulado sorteia questões elegíveis e associa cada item à revisão do gabarito. O navegador preserva as escolhas durante a sessão. Na correção, o backend mantém a ordem enviada e identifica itens alterados desde o sorteio. O sorteio só usa o conjunto existente no acervo, então pode retornar menos questões do que o solicitado.
 
 - [Sessão do simulado](../../services/frontend/src/features/simulations/session/)
 - [Interface do simulado](../../services/frontend/src/features/simulations/runner/)

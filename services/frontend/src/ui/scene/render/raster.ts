@@ -44,8 +44,15 @@ export function aim({ shape, setup, shadow, glyph }: Shot, canvas: Box) {
 
 export function reveal(canvas: HTMLCanvasElement) {
   if (!canvas.hasAttribute("data-ready")) {
+    canvas.removeAttribute("data-failed");
     canvas.setAttribute("data-ready", "");
   }
+}
+
+export function unavailable(canvas: HTMLCanvasElement) {
+  canvas.removeAttribute("data-ready");
+  canvas.removeAttribute("data-moving");
+  canvas.setAttribute("data-failed", "");
 }
 
 export function present(target: HTMLCanvasElement, source: Surface) {

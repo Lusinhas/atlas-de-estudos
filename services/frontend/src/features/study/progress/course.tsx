@@ -10,20 +10,17 @@ interface Props {
 }
 
 interface StatusProps {
-  member?: boolean;
-  done?: number;
+  done: number;
   total: number;
   label: string;
   unit: [singular: string, plural: string];
 }
 
 export function CourseProgress({ slug, total }: Props) {
-  const member = useMember();
-  const done = useCount(`/aulas/${encodeURIComponent(slug)}/`, false, member);
+  const done = useCount(`/aulas/${encodeURIComponent(slug)}/`, false);
 
   return (
     <Status
-      member={member}
       done={done}
       total={total}
       label="Aulas concluídas"
@@ -33,12 +30,10 @@ export function CourseProgress({ slug, total }: Props) {
 }
 
 export function TrackProgress({ slug, total }: Props) {
-  const member = useMember();
-  const done = useCount(`/treinos/${encodeURIComponent(slug)}`, true, member);
+  const done = useCount(`/treinos/${encodeURIComponent(slug)}`, true);
 
   return (
     <Status
-      member={member}
       done={done}
       total={total}
       label="Atividades concluídas"
@@ -47,16 +42,15 @@ export function TrackProgress({ slug, total }: Props) {
   );
 }
 
-function Status({ member, done, total, label, unit }: StatusProps) {
-  const count = member ? (done ?? 0) : 0;
-  const cue = !count ? "Começar" : count < total ? "Continuar" : "Rever";
+function Status({ done, total, label, unit }: StatusProps) {
+  const cue = !done ? "Começar" : done < total ? "Continuar" : "Rever";
 
   return (
     <>
-      {member && !!done && total > 0 && (
+      {done > 0 && total > 0 && (
         <span className="st-item-progress arrive">
           <span>
-            <b>{done}</b>/{total} {total === 1 ? unit[0] : unit[1]}
+            <b>{`${done} de ${total}`}</b> {total === 1 ? unit[0] : unit[1]}
           </span>
           <Meter label={label} value={done} max={total} />
         </span>
@@ -71,7 +65,8 @@ function Status({ member, done, total, label, unit }: StatusProps) {
   );
 }
 
-function useCount(path: string, training: boolean, member?: boolean) {
+function useCount(path: string, training: boolean) {
+  const member = useMember();
   const [done, setDone] = useState<number>();
 
   useEffect(() => {
@@ -82,7 +77,7 @@ function useCount(path: string, training: boolean, member?: boolean) {
     return followRecords(() => counted(path, training), setDone);
   }, [path, training, member]);
 
-  return done;
+  return member ? (done ?? 0) : 0;
 }
 
 async function counted(path: string, training: boolean) {

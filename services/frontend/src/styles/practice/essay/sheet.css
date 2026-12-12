@@ -6,6 +6,16 @@
   box-shadow: var(--depth-rest);
 }
 
+.wr-sheet .sheet-head h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.wr-sheet .sheet-head svg {
+  flex: none;
+  color: var(--area);
+}
+
 .wr-sheet-body {
   padding: var(--pad-box);
   color: var(--text-read);
@@ -23,6 +33,16 @@
 }
 
 @media (max-width: 720px) {
+  .wr-sheet .sheet-head h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  .wr-sheet .sheet-head svg {
+    flex: none;
+    color: var(--area);
+  }
+
   .wr-sheet-body {
     font-size: var(--size-body);
   }

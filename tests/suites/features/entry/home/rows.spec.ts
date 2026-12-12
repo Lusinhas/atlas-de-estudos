@@ -55,6 +55,13 @@ test("os caminhos formam uma só lista na caixa, sem buraco em nenhuma largura",
       }),
     );
     expect(new Set(edges).size, `${width}px`).toBe(1);
+
+    const descriptions = region.locator(".path-copy small");
+    const starts = await descriptions.evaluateAll((nodes) =>
+      nodes.map((node) => Math.round(node.getBoundingClientRect().left)),
+    );
+    expect(new Set(starts).size).toBe(1);
+    await expect(descriptions.first()).toHaveCSS("border-left-width", "0px");
   }
 });
 

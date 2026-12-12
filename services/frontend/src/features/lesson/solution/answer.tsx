@@ -1,5 +1,6 @@
 import { keyed } from "~/ui/common/keys";
 import { Prose } from "~/ui/content/prose";
+import { AnswerKey } from "~/ui/question/marks";
 
 export function WorkedAnswer({ text, title }: { text?: string; title?: string }) {
   const units = text?.match(/[^.!?]+[.!?]+(?:[”’])?|[^.!?]+$/gu) ?? [];
@@ -15,24 +16,25 @@ export function WorkedAnswer({ text, title }: { text?: string; title?: string })
 
   return (
     <aside className="st-worked-answer">
-      <strong className="st-label">{title}</strong>
-      {classes.length > 1 ? (
-        <>
-          <dl>
-            {keyed(classes).map(({ key, value: result }) => (
-              <div key={key}>
-                <dt>{result.number}</dt>
-                <dd>
-                  <Prose compact text={result.statement} />
-                </dd>
-              </div>
-            ))}
-          </dl>
-          <Prose text={units.slice(classes.length).join("").trim()} />
-        </>
-      ) : (
-        <Prose text={text} />
-      )}
+      <AnswerKey title={title ?? "Resposta"} length={text?.length ?? 0}>
+        {classes.length > 1 ? (
+          <>
+            <dl>
+              {keyed(classes).map(({ key, value: result }) => (
+                <div key={key}>
+                  <dt>{result.number}</dt>
+                  <dd>
+                    <Prose compact text={result.statement} />
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <Prose text={units.slice(classes.length).join("").trim()} />
+          </>
+        ) : (
+          <Prose text={text} />
+        )}
+      </AnswerKey>
     </aside>
   );
 }

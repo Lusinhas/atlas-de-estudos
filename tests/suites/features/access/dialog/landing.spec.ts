@@ -24,6 +24,41 @@ test("no início público, Entrar e Criar conta abrem a janela sobre a apresenta
   await expect(opener).toBeFocused();
 });
 
+test("Avançar durante a saída mantém a janela aberta e o foco no e-mail", async ({
+  page,
+  site,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto(`${site.origin}/`);
+  const opener = page.getByRole("banner").getByRole("link", { name: "Entrar" });
+  await opener.click();
+  const dialog = accessDialog(page, "Entrar no Atlas");
+  const email = dialog.getByRole("textbox", { name: "E-mail", exact: true });
+  await expect(email).toBeFocused();
+  await dialog.evaluate(async (node) => {
+    await Promise.allSettled(node.getAnimations().map((item) => item.finished));
+    new MutationObserver((_, observer) => {
+      observer.disconnect();
+      for (const motion of node.getAnimations()) {
+        motion.pause();
+      }
+    }).observe(node, { attributeFilter: ["data-closing"] });
+  });
+
+  await page.goBack();
+  await expect(dialog).toHaveAttribute("data-closing", "");
+  await page.goForward();
+  await expect(dialog).not.toHaveAttribute("data-closing");
+  await dialog.evaluate(async (node) => {
+    await Promise.allSettled(node.getAnimations().map((item) => item.finished));
+  });
+  await expect(page).toHaveURL(`${site.origin}/?acesso=entrar`);
+  await expect(email).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expectClosed(page, dialog);
+  await expect(opener).toBeFocused();
+});
+
 test("um caminho protegido abre a janela e volta ao destino depois de entrar", async ({
   page,
   site,

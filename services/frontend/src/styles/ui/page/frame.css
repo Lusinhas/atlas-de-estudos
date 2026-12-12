@@ -11,7 +11,7 @@
   --side: var(--rail-width);
 }
 
-:root:has(.mast:focus-within) {
+:root:has(.mast:not(.mast-public):focus-within) {
   scroll-padding-top: 0;
 }
 

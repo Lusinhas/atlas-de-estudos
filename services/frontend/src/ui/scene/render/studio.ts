@@ -49,6 +49,10 @@ export class Studio {
     this.frame = 0;
 
     if (!bench || bench.pipeline.failed) {
+      for (const job of this.queue) {
+        job.target.dataset.failed = "";
+      }
+
       this.queue = [];
     } else if (bench.pipeline.ready()) {
       this.drain(bench, now);

@@ -1,6 +1,18 @@
 const wide = "(min-width: 1024px)";
 
 export function enhanceMenu() {
+  const catalog = document.getElementById("estudar");
+  if (catalog) {
+    const dismiss = () => catalog.hidePopover();
+    catalog.addEventListener("click", (event) => {
+      if (event.target instanceof Element && event.target.closest("a[href]")) {
+        dismiss();
+      }
+    });
+    window.addEventListener("pageshow", dismiss);
+    matchMedia("(max-width: 980px)").addEventListener("change", dismiss);
+  }
+
   const sheets = ["secoes", "busca-global"]
     .map((id) => document.getElementById(id))
     .filter((sheet): sheet is HTMLElement => !!sheet);

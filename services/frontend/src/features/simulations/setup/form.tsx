@@ -7,6 +7,7 @@ import { begin, draw, type Session } from "~/features/simulations/session";
 import { Icon, Toast } from "~/ui/elements";
 import { reducedMotion } from "~/ui/motion";
 import { Guide } from "./guide";
+import { Pace } from "./pace";
 
 interface SetupProps {
   catalog: Catalog;
@@ -66,6 +67,7 @@ export function Setup({ catalog, start }: SetupProps) {
           </p>
         )}
         <footer className="pr-foot sim-start">
+          <Pace plan={plan} />
           <button type="submit" className="button primary" disabled={pending}>
             <span key={pending ? "pending" : "idle"} className="arrive">
               {pending ? "Preparando simulado…" : "Iniciar simulado"}

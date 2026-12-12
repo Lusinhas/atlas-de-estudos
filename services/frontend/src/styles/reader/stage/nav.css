@@ -3,10 +3,16 @@
   grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
   gap: var(--space-3);
+  padding-block: var(--space-4);
+  background: var(--surface);
 }
 
 .st-stage-back {
   justify-self: start;
+}
+
+.st-stage-back:hover > .icon {
+  translate: var(--cue) 0;
 }
 
 .st-stage-next {
@@ -14,6 +20,7 @@
   max-width: 100%;
   min-width: 0;
   padding-block: var(--space-2);
+  gap: var(--space-3);
 }
 
 .st-stage-next-label {
@@ -25,6 +32,8 @@
 @container reader (width < 28rem) {
   .st-stage-foot {
     grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-1);
+    padding-block: var(--space-2) var(--space-4);
   }
 
   .st-stage-back,

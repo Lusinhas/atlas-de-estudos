@@ -41,7 +41,11 @@ export function watchReveal(form: Locator) {
         event.propertyName === "grid-template-rows" &&
         event.target instanceof HTMLElement
       ) {
-        event.target.dataset.expanding = "true";
+        if (event.target.hasAttribute("data-closing")) {
+          node.setAttribute("data-collapsing", "true");
+        } else {
+          event.target.dataset.expanding = "true";
+        }
       }
     });
   });

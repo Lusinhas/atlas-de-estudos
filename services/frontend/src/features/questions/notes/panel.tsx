@@ -47,6 +47,7 @@ function Editor({ note }: { note: Note }) {
   return (
     <div className="pr-block-body pr-notes pr-member">
       <textarea
+        className="ruled-paper"
         aria-label="Anotação sobre a questão"
         aria-busy={loading || undefined}
         value={text}

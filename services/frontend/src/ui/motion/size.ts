@@ -2,12 +2,17 @@ import { useLayoutEffect, useRef } from "react";
 import { motionDuration, motionEasing } from "~/ui/interaction/tokens";
 
 const id = "atlas-size";
+const content = Symbol("content");
 
 export function animateSize(element: HTMLElement, change: () => void) {
-  const from = element.getBoundingClientRect().height;
+  const from = element.offsetHeight;
 
   change();
   resize(element, from);
+}
+
+export function useContentSize<T extends HTMLElement>() {
+  return useAnimatedSize<T>(content);
 }
 
 export function useAnimatedSize<T extends HTMLElement>(key: unknown) {
@@ -18,32 +23,33 @@ export function useAnimatedSize<T extends HTMLElement>(key: unknown) {
     const element = ref.current;
 
     if (!element) {
+      last.current = undefined;
       return;
     }
+
+    const update = () => {
+      last.current =
+        last.current === undefined || key === undefined
+          ? element.offsetHeight
+          : resize(element, last.current);
+    };
+
+    update();
 
     const observer = new ResizeObserver(() => {
       if (!sizing(element)) {
-        last.current = element.getBoundingClientRect().height;
+        last.current = element.offsetHeight;
       }
     });
+    observer.observe(element, { box: "border-box" });
 
-    observer.observe(element);
+    const changes = key === content ? new MutationObserver(update) : null;
+    changes?.observe(element, { childList: true, characterData: true, subtree: true });
 
-    return () => observer.disconnect();
-  }, []);
-
-  useLayoutEffect(() => {
-    const element = ref.current;
-
-    if (!element) {
-      return;
-    }
-
-    if (last.current !== undefined && key !== undefined) {
-      resize(element, last.current);
-    }
-
-    last.current = natural(element);
+    return () => {
+      changes?.disconnect();
+      observer.disconnect();
+    };
   }, [key]);
 
   return ref;
@@ -58,16 +64,17 @@ export function reducedMotion() {
 
 function resize(element: HTMLElement, from: number) {
   const running = sizing(element);
-  const start = running ? element.getBoundingClientRect().height : from;
+  const start = running ? element.offsetHeight : from;
 
   running?.cancel();
 
-  const end = element.getBoundingClientRect().height;
+  const end = element.offsetHeight;
 
-  if (reducedMotion() || Math.abs(end - start) < 1) {
-    return;
+  if (reducedMotion() || end === start) {
+    return end;
   }
 
+  const large = Math.abs(end - start) >= 64;
   element.animate(
     [
       { height: `${start}px`, overflow: "clip" },
@@ -75,20 +82,14 @@ function resize(element: HTMLElement, from: number) {
     ],
     {
       id,
-      duration: motionDuration("--duration-base", 180),
+      duration: large
+        ? motionDuration("--duration-slow", 260)
+        : motionDuration("--duration-base", 180),
       easing: motionEasing("--ease-snap", "ease-out"),
     },
   );
-}
 
-function natural(element: HTMLElement) {
-  const running = sizing(element);
-  const effect = running?.effect;
-  const end = effect instanceof KeyframeEffect ? effect.getKeyframes().at(-1) : null;
-
-  return typeof end?.height === "string"
-    ? Number.parseFloat(end.height)
-    : element.getBoundingClientRect().height;
+  return end;
 }
 
 function sizing(element: HTMLElement) {

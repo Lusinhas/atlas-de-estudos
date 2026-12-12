@@ -37,7 +37,7 @@ export function Workshop({ url, listing, library }: Props) {
 
   return (
     <Frame kind="writing">
-      <Head title={tab.title} description={tab.description} />
+      <Head cover="edit" title={tab.title} description={tab.description} />
       <Tabs tab={tab} counts={library.counts} />
       {(published > 0 || first) && (
         <Filters url={url} tab={tab} facets={listing.facets ?? {}} total={found} />

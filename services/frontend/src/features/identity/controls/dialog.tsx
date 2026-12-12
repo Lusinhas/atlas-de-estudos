@@ -1,6 +1,6 @@
 import { type ReactNode, type RefObject, useEffect, useId, useRef } from "react";
 import { Icon } from "~/ui/elements";
-import { afterMotion } from "~/ui/motion";
+import { afterMotion, useContentSize } from "~/ui/motion";
 
 interface DialogProps {
   title: string;
@@ -26,6 +26,7 @@ export function Dialog({
   const ref = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const label = useId();
+  const body = useContentSize<HTMLDivElement>();
   useModal(ref);
   useSettled(ref, finish);
 
@@ -57,11 +58,13 @@ export function Dialog({
           {title}
         </h2>
       </header>
-      <div
-        key={focusStep ? "confirmation" : "password"}
-        className={focusStep ? "identity-step" : undefined}
-      >
-        {children}
+      <div ref={body}>
+        <div
+          key={focusStep ? "confirmation" : "password"}
+          className={focusStep ? "identity-step" : undefined}
+        >
+          {children}
+        </div>
       </div>
     </dialog>
   );
@@ -98,9 +101,14 @@ export function closeModal(dialog: HTMLDialogElement | null, done?: () => void) 
   }
 
   dialog.setAttribute("data-closing", "");
-  afterMotion(dialog, () => {
+  const cancel = afterMotion(dialog, () => {
     dialog.close();
     dialog.removeAttribute("data-closing");
     done?.();
   });
+
+  return () => {
+    cancel();
+    dialog.removeAttribute("data-closing");
+  };
 }

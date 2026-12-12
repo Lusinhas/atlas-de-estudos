@@ -37,7 +37,11 @@ export function Recover({ available, login }: RecoverProps) {
   }
 
   return (
-    <IdentityPanel title={titles.recuperar} back={unavailable ? undefined : login}>
+    <IdentityPanel
+      icon={result === "sent" ? "mailed" : "key"}
+      title={titles.recuperar}
+      back={unavailable ? undefined : login}
+    >
       {unavailable ? (
         <RecoveryUnavailable login={login} />
       ) : (

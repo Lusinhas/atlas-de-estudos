@@ -23,12 +23,13 @@ export function ExampleCard({ example, changed = false, formula = false }: Props
         {example.support && <Support text={example.support} />}
         {example.situation && <RichText value={example.situation} />}
         <div className="st-prompt">
+          <h3>Enunciado</h3>
           <RichText value={example.prompt} />
         </div>
         {example.method && (
           <aside className="st-hint">
             <h3>
-              <Icon name="compass" size={16} />
+              <Icon name="note" size={20} />
               {example.board ? "Ponto de partida" : "Por onde começar"}
             </h3>
             <RichText value={example.method} />

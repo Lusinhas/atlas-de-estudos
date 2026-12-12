@@ -22,6 +22,7 @@ export function Field({ note, label, placeholder, compact }: FieldProps) {
       <label className="st-entry">
         <span className={compact ? "label" : "visually-hidden"}>{label}</span>
         <textarea
+          className="ruled-paper"
           rows={compact ? 3 : 5}
           value={note.draft ?? ""}
           readOnly={note.draft === null || note.busy}

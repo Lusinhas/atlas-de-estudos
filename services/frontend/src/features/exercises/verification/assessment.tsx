@@ -3,6 +3,7 @@ import { Box } from "~/features/lesson/boxes";
 import { type Fact, Facts } from "~/features/practice/layout";
 import type { Progress } from "~/features/reader/progress";
 import { Icon, Toast } from "~/ui/elements";
+import { useAnimatedSize } from "~/ui/motion";
 import type { Quiz } from "./controller";
 import { QuizForm } from "./form";
 import { type Reader, Result } from "./result";
@@ -17,13 +18,14 @@ interface Props {
 }
 
 const rules: Fact[] = [
-  ["Questões", "3"],
+  ["Total", "3 questões"],
   ["Mínimo", "2 acertos"],
-  ["Ao passar", "Libera a Aula rápida"],
+  ["Ao passar", "Acesso à Aula rápida"],
 ];
 
 export function Assessment({ state, progress, reader }: Props) {
   const { quiz, score } = state;
+  const box = useAnimatedSize<HTMLElement>(!!quiz);
   const noun = reader.strategy ? "estratégia" : "aula";
   const result = score && (
     <Result score={score} marked={state.marked} progress={progress} reader={reader} />
@@ -31,6 +33,7 @@ export function Assessment({ state, progress, reader }: Props) {
 
   return (
     <Box
+      ref={box}
       id="verificacao"
       title={`Verificação da ${noun}`}
       icon="exam"
@@ -38,11 +41,7 @@ export function Assessment({ state, progress, reader }: Props) {
       className="st-quiz"
       bare
     >
-      {quiz && (
-        <div className="st-quiz-reveal">
-          <QuizForm state={state} result={result} />
-        </div>
-      )}
+      {quiz && <QuizForm state={state} result={result} />}
       {!quiz && progress.missing && (
         <p className="st-remark">Esta aula ainda não tem uma verificação publicada.</p>
       )}
@@ -60,21 +59,19 @@ function Start({ state, approved }: { state: Quiz; approved: boolean }) {
       <p>
         {approved
           ? "Você já passou nesta verificação. Refaça quando quiser revisar as questões."
-          : "Responda a três questões sobre a leitura para conferir o que ficou claro."}
+          : "Escolha uma alternativa por questão e confira a correção no final."}
       </p>
       <Facts items={rules} />
-      <div className="st-quiz-go">
-        <button
-          type="button"
-          className={approved ? "button" : "button primary"}
-          onClick={state.start}
-          aria-disabled={state.busy}
-          aria-busy={state.busy || undefined}
-        >
-          {approved ? "Refazer verificação" : "Iniciar verificação"}
-          <Icon name={approved ? "refresh" : "arrow"} size={16} />
-        </button>
-      </div>
+      <button
+        type="button"
+        className={approved ? "button" : "button primary"}
+        onClick={state.start}
+        aria-disabled={state.busy}
+        aria-busy={state.busy || undefined}
+      >
+        {approved ? "Refazer verificação" : "Iniciar verificação"}
+        <Icon name={approved ? "refresh" : "arrow"} size={16} />
+      </button>
     </div>
   );
 }

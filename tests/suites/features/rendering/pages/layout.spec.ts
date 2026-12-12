@@ -64,3 +64,28 @@ test("uma aula ausente mantém o caminho para a biblioteca e a busca", async ({
     "/busca",
   );
 });
+
+test("a capa mantém o ícone separado do título nas telas estreitas", async ({
+  page,
+}) => {
+  await page.goto("/questoes");
+  await page.evaluate(() => document.fonts.ready);
+
+  for (const width of [320, 360, 720, 740]) {
+    await page.setViewportSize({ width, height: 800 });
+    const gap = await page.locator("main h1").evaluate((title) => {
+      const icon = title.querySelector(".cover-mark");
+      const range = document.createRange();
+
+      if (!icon || !title.lastChild) {
+        throw new Error("Capa incompleta");
+      }
+
+      range.selectNodeContents(title.lastChild);
+
+      return range.getBoundingClientRect().left - icon.getBoundingClientRect().right;
+    });
+
+    expect(gap).toBeGreaterThanOrEqual(8);
+  }
+});

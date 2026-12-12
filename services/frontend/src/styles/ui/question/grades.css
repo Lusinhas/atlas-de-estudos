@@ -1,11 +1,13 @@
 [data-grade="true"]:is(.question-option, .question-response, .question-sheet) {
   --grade: var(--success);
   --grade-surface: var(--success-surface);
+  --grade-line: var(--success-line);
 }
 
 [data-grade="false"]:is(.question-option, .question-response, .question-sheet) {
   --grade: var(--danger);
   --grade-surface: var(--danger-surface);
+  --grade-line: var(--danger-line);
 }
 
 .question-option[data-grade] {

@@ -1,3 +1,52 @@
+.st-example.st-part {
+  gap: var(--space-6);
+}
+
+.st-example.st-part > :is(.st-anchor, .st-examplecard) {
+  grid-area: 2 / 1;
+  min-width: 0;
+}
+
+@container stage (width < 25rem) {
+  .st-example.st-part {
+    gap: var(--space-5);
+  }
+}
+
+.st-example-mark {
+  background:
+    linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 88% / 100% 0.32em;
+}
+
+.st-example .st-box-sub:empty {
+  display: none;
+}
+
+.st-part .st-examplebody > .rich:first-child {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.st-examplebody > blockquote {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--sunken);
+  font-size: 0.96em;
+}
+
+.st-examplebody > blockquote > ol {
+  display: grid;
+  gap: 0.5em;
+  padding-inline-start: 2em;
+  list-style-type: upper-roman;
+}
+
+.st-examplebody > blockquote li::marker {
+  color: var(--text-faint);
+  font-family: var(--font-ui);
+}
+
 .st-origin {
   display: flex;
   flex-wrap: wrap;
@@ -5,6 +54,10 @@
   justify-content: space-between;
   gap: var(--space-1) var(--space-4);
   min-width: 0;
+}
+
+.st-origin .meta {
+  color: var(--text-faint);
 }
 
 .st-origin-exam {

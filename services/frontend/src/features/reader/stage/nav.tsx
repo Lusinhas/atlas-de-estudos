@@ -28,7 +28,7 @@ export function StageNav({ stages, mode, path, next, primary, change }: Props) {
     <>
       {before ? (
         <a
-          className="button st-stage-back"
+          className="button quiet st-stage-back"
           href={modeLink(path, before.key)}
           onClick={(event) => follow(event, () => change(before.key))}
         >
@@ -36,7 +36,7 @@ export function StageNav({ stages, mode, path, next, primary, change }: Props) {
           <span>Anterior</span>
         </a>
       ) : (
-        <button type="button" className="button st-stage-back" disabled>
+        <button type="button" className="button quiet st-stage-back" disabled>
           <Icon name="back" size={16} />
           <span>Anterior</span>
         </button>

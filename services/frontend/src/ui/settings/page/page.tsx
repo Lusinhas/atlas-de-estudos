@@ -23,7 +23,7 @@ interface FooterProps {
 export function SettingsPage({ title, description, actions, children }: PageProps) {
   return (
     <div className="wrap page settings-page">
-      <header className="settings-head">
+      <header className="settings-head graph-paper">
         <div className="settings-head-copy">
           <h1>{title}</h1>
           {description && <p>{description}</p>}

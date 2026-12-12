@@ -19,7 +19,7 @@ export function Sizes({ size, setSize }: Props) {
     <>
       <button
         type="button"
-        className="button small st-tool st-size-trigger"
+        className="button small quiet st-tool st-size-trigger"
         popoverTarget={id}
         aria-label="Tamanho do texto"
       >

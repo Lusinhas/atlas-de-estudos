@@ -23,6 +23,7 @@ export function Exams({ url, listing }: { url: URL; listing: Listing<Exam> }) {
   return (
     <Frame>
       <Head
+        cover="exam"
         title="Arquivo de provas"
         description="Consulte cadernos e gabaritos de cada edição do vestibular."
         meta={[count && `Bancas: ${formatCount(count)}`]}

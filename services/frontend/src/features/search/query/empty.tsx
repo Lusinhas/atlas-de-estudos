@@ -1,4 +1,4 @@
-import { starters } from "~/features/search/data";
+import { kinds, starters } from "~/features/search/data";
 import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { EmptyState } from "~/ui/page";
@@ -54,6 +54,31 @@ export function Missing() {
   );
 }
 
+export function Filtered({ term, total }: { term: string; total: number }) {
+  const label = total === 1 ? "Ver o resultado" : `Ver os ${total} resultados`;
+  const clear = `/busca?${new URLSearchParams({ busca: term })}`;
+
+  return (
+    <section className="sheet" aria-labelledby="busca-ampliar">
+      <EmptyState
+        id="busca-ampliar"
+        icon="filter"
+        heading="h2"
+        title="Amplie a busca"
+        actions={
+          <a className="button primary" href={clear}>
+            {label}
+            <Icon name="arrow" size={16} />
+          </a>
+        }
+      >
+        Encontramos conteúdo para esse termo. Remova os filtros para ver o que ficou de
+        fora.
+      </EmptyState>
+    </section>
+  );
+}
+
 function Starters() {
   return (
     <section className="sheet" aria-labelledby="search-starters">
@@ -62,7 +87,10 @@ function Starters() {
       </header>
       <ul className="search-results">
         {starters.map((item) => (
-          <li key={item.href}>
+          <li
+            key={item.href}
+            data-area={kinds.find((kind) => kind.category === item.category)?.section}
+          >
             <Entry item={item} />
           </li>
         ))}

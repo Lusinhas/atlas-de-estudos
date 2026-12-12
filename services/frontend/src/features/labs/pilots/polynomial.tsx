@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useAnimatedSize } from "~/ui/motion";
 
 const coefficients = [2, -3, -8, 12];
 const terms = ["2x³", "−3x²", "−8x", "+12"];
@@ -18,6 +19,7 @@ export function syntheticDivision(values: number[], root: number) {
 export function Polynomial() {
   const [selection, choose] = useState<number | null>(null);
   const step = selection ?? 0;
+  const body = useAnimatedSize<HTMLDivElement>(step);
 
   return (
     <figure className="st-polynomial">
@@ -36,7 +38,7 @@ export function Polynomial() {
           </button>
         ))}
       </div>
-      <div className="st-polynomial-result" aria-live="polite">
+      <div ref={body} className="st-polynomial-result" aria-live="polite">
         <Step key={step} step={step} changed={selection !== null} />
       </div>
       <div className="actions">

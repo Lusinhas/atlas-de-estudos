@@ -1,7 +1,7 @@
 import { context, Pipeline } from "~/ui/scene/gpu";
 import { type Drawable, Orbit } from "~/ui/scene/motion";
 import { onScheme, sample } from "~/ui/scene/palette";
-import { aim, density, fit, reveal, type Shot } from "./raster";
+import { aim, density, fit, reveal, type Shot, unavailable } from "./raster";
 
 export class Stage implements Drawable, EventListenerObject {
   time = 0;
@@ -24,7 +24,6 @@ export class Stage implements Drawable, EventListenerObject {
     this.frame = aim(shot, canvas);
     this.orbit = new Orbit(shot.setup);
     this.release = onScheme(() => this.repaint());
-
     canvas.addEventListener("webglcontextlost", this);
     canvas.addEventListener("webglcontextrestored", this);
     this.sizer.observe(canvas);
@@ -37,8 +36,11 @@ export class Stage implements Drawable, EventListenerObject {
 
   draw(time: number) {
     const pipeline = this.pipeline;
-
     if (!this.live || !pipeline?.ready()) {
+      if (pipeline?.failed) {
+        unavailable(this.canvas);
+      }
+
       return false;
     }
 
@@ -67,7 +69,8 @@ export class Stage implements Drawable, EventListenerObject {
     if (event.type === "webglcontextlost") {
       event.preventDefault();
       this.lost = true;
-
+      unavailable(this.canvas);
+      this.changed();
       return;
     }
 
@@ -78,7 +81,6 @@ export class Stage implements Drawable, EventListenerObject {
 
   private start() {
     const gl = this.gl;
-
     this.painted = false;
     this.pipeline = gl && !gl.isContextLost() ? new Pipeline(gl) : null;
     this.pipeline?.load(this.shot.shape, this.shot.shadow);

@@ -60,12 +60,12 @@ function Trigger({ control, popover, saved }: TriggerProps) {
     <button
       ref={control}
       type="button"
-      className="button small st-tool st-notes-trigger"
+      className="button small quiet st-tool st-notes-trigger"
       popoverTarget={popover}
       aria-haspopup="dialog"
       aria-label={saved ? "Anotações, 1 anotação salva" : "Anotações"}
     >
-      <Icon name="annotation" size={16} />
+      <Icon name="annotation" size={18} />
       <span className="st-notes-label">Anotações</span>
       {saved && (
         <span className="st-count" aria-hidden="true">

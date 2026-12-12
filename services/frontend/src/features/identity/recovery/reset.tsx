@@ -23,7 +23,11 @@ export function Reset({ available, login }: { available: boolean; login: string 
   const disable = useCallback(() => setBlocked(true), []);
 
   return (
-    <IdentityPanel title={titles.redefinir} back={enabled ? login : undefined}>
+    <IdentityPanel
+      icon="key"
+      title={titles.redefinir}
+      back={enabled ? login : undefined}
+    >
       {enabled ? (
         <Stage token={token} clear={clear} disable={disable} />
       ) : (

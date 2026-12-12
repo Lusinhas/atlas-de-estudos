@@ -11,6 +11,7 @@ export const vocabulary = [
   "save",
   "exam",
   "track",
+  "calculator",
   "notebook",
   "devices",
   "sync",

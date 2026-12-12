@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { RichText } from "~/ui/content";
+import { Icon } from "~/ui/elements";
 import { type Block, Citation, Reading } from "~/ui/practice";
 
 interface SheetProps {
@@ -8,11 +9,16 @@ interface SheetProps {
   children: ReactNode;
 }
 
+const marks = { instruction: "edit", source: "lesson", theme: "note" };
+
 export function Sheet({ kind, title, children }: SheetProps) {
   return (
     <article className="wr-sheet" data-kind={kind}>
       <header className="sheet-head">
-        <h3>{title}</h3>
+        <h3>
+          <Icon name={marks[kind]} size={20} />
+          {title}
+        </h3>
       </header>
       <div className="wr-sheet-body">{children}</div>
     </article>

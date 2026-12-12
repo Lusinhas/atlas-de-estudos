@@ -68,6 +68,27 @@ test("no trilho, as subseções abrem pelo clique, não ao passar o mouse", asyn
   await expect(page).toHaveURL(/\/treinos\/estrategias$/);
 });
 
+test("recolher o menu mantém o controle das subseções visível e acessível", async ({
+  page,
+  hasTouch,
+}) => {
+  test.skip(hasTouch, "O botão de recolher existe no computador.");
+  await page.goto("/aulas");
+  await page.getByRole("button", { name: "Recolher menu" }).click();
+  const sections = rail(page);
+  const more = sections.getByRole("button", { name: "Subseções de Treinos" });
+  await expect(more).toHaveCSS("opacity", "1");
+  await more.focus();
+  await page.keyboard.press("Enter");
+  await expect
+    .poll(() => shown(sections.getByRole("link", strategies)))
+    .toBeGreaterThan(40);
+  await expect(more).toHaveAttribute("aria-expanded", "true");
+  await expect(sections.getByRole("link", strategies)).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(more).toBeFocused();
+});
+
 test("ao trocar de seção, os grupos se dobram na página nova", async ({ page }) => {
   test.skip(
     (page.viewportSize()?.width ?? 0) < 1280,

@@ -1,10 +1,9 @@
 import { Icon } from "~/ui/elements";
-import { type Section, sections } from "~/ui/header/order";
+import { type Destination, type Section, sections } from "~/ui/header/order";
 
 interface LinkProps {
-  href: string;
-  label: string;
-  icon?: string;
+  to: Destination;
+  sub?: boolean;
   current: boolean;
   within?: boolean;
   tip?: boolean;
@@ -19,7 +18,7 @@ export function Sections({ current }: { current?: string }) {
             <Group key={section.href} section={section} current={current} />
           ) : (
             <li key={section.href}>
-              <SideLink {...target(section)} current={section.href === current} tip />
+              <SideLink to={target(section)} current={section.href === current} tip />
             </li>
           ),
         )}
@@ -30,14 +29,17 @@ export function Sections({ current }: { current?: string }) {
 
 function Group({ section, current }: { section: Section; current?: string }) {
   const child = section.children?.find(([href]) => href === current);
-  const active = !child && section.href === current;
   const id = `secoes${section.href.replaceAll("/", "-")}`;
-  const inside = !!child || active;
+  const inside = !!child || section.href === current;
 
   return (
-    <li className="side-group" data-current={inside || undefined}>
+    <li
+      className="side-group"
+      data-area={section.area}
+      data-current={inside || undefined}
+    >
       <div className="side-row">
-        <SideLink {...target(section)} current={active} within={!!child} />
+        <SideLink to={target(section)} current={inside && !child} within={!!child} />
         <button
           type="button"
           className="side-more"
@@ -63,9 +65,9 @@ function Children(props: { id: string; section: Section; current?: string }) {
           {props.section.label}
         </p>
         <ul className="side-sub">
-          {props.section.children?.map(([href, label]) => (
-            <li key={href}>
-              <SideLink href={href} label={label} current={props.current === href} />
+          {props.section.children?.map((item) => (
+            <li key={item[0]}>
+              <SideLink to={item} current={props.current === item[0]} sub />
             </li>
           ))}
         </ul>
@@ -74,22 +76,25 @@ function Children(props: { id: string; section: Section; current?: string }) {
   );
 }
 
-function target({ href, label, icon }: Section) {
-  return { href, label, icon };
+function target({ href, label, icon }: Section): Destination {
+  return [href, label, icon];
 }
 
-function SideLink({ href, label, icon, current, within, tip }: LinkProps) {
+function SideLink({ to, current, within, tip, sub }: LinkProps) {
+  const [href, label, icon] = to;
+
   return (
     <a
       href={href}
-      className={icon ? "tab side-link" : "tab side-sublink"}
+      className={sub ? "tab side-sublink" : "tab side-link"}
       aria-current={current ? "page" : undefined}
       data-tip={tip ? label : undefined}
       data-open={within || undefined}
     >
       {current && <i className="tab-mark" aria-hidden="true" />}
-      {icon && <Icon name={icon} size={20} />}
+      <Icon name={icon} size={20} />
       <span className="side-label">{label}</span>
+      {sub && <Icon name={current ? "check" : "arrow"} size={16} />}
     </a>
   );
 }

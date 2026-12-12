@@ -101,7 +101,7 @@ O comando pede a primeira página de questões. Na configuração inicial, a res
 
 ## Quero compilar sem internet
 
-Na primeira compilação, o Atlas baixa as fontes Instrument Sans e Schibsted Grotesk, as licenças delas e a licença dos ícones do IBM Carbon. Cada arquivo vem de um endereço fixo e tem a sua impressão digital (SHA-256) conferida. Os originais ficam em `services/frontend/.atlas/assets` e são copiados sem mudança para `services/frontend/dist`. As ilustrações são desenhadas pelo próprio Atlas no navegador e não passam por esse processo.
+Na primeira compilação, o Atlas baixa as fontes Plus Jakarta Sans, Instrument Sans e Schibsted Grotesk, as licenças delas e a licença dos ícones do IBM Carbon. Cada arquivo vem de um endereço fixo e tem a sua impressão digital (SHA-256) conferida. Os originais ficam em `services/frontend/.atlas/assets` e são copiados sem mudança para `services/frontend/dist`. As ilustrações são desenhadas pelo próprio Atlas no navegador e não passam por esse processo.
 
 Depois da primeira compilação, você pode compilar sem internet:
 

@@ -18,22 +18,6 @@
   transition: color var(--duration-instant) var(--ease-out) var(--duration-base);
 }
 
-:root:active-view-transition:not(:active-view-transition-type(atlas-swap, atlas-theme))
-  .mast-tools
-  .tab-mark {
-  view-transition-name: atlas-mark-tools;
-}
-
-:root[data-leaving]:active-view-transition .mast-tools .tab[data-arriving] > svg,
-:root:not([data-leaving]):active-view-transition .mast-tools .tab[aria-current] > svg {
-  view-transition-name: atlas-glyph-tools;
-}
-
-:root[data-leaving]:active-view-transition .mast-tools .tab[data-arriving] > span,
-:root:not([data-leaving]):active-view-transition .mast-tools .tab[aria-current] > span {
-  view-transition-name: atlas-label-tools;
-}
-
 ::view-transition-group(atlas-mark-sections),
 ::view-transition-group(atlas-mark-tools),
 ::view-transition-group(atlas-glyph-sections),
@@ -51,28 +35,36 @@
   animation: atlas-fade var(--duration-quick) var(--ease-out) var(--duration-quick) both;
 }
 
-@media (min-width: 1024px) {
-  :root:active-view-transition:not(
-      :active-view-transition-type(atlas-swap, atlas-theme)
-    )
-    .sections-rail
-    .tab-mark {
-    view-transition-name: atlas-mark-sections;
+:root:active-view-transition:not(
+  :active-view-transition-type(atlas-swap, atlas-theme)
+) {
+  .mast-tools .tab-mark {
+    view-transition-name: atlas-mark-tools;
   }
 
-  :root[data-leaving]:active-view-transition .sections-rail .tab[data-arriving] > svg,
-  :root:not([data-leaving]):active-view-transition
-    .sections-rail
-    .tab[aria-current]
-    > svg {
-    view-transition-name: atlas-glyph-sections;
+  &[data-leaving] .mast-tools .tab[data-arriving] > svg,
+  &:not([data-leaving]) .mast-tools .tab[aria-current] > svg {
+    view-transition-name: atlas-glyph-tools;
   }
 
-  :root[data-leaving]:active-view-transition .sections-rail .tab[data-arriving] > span,
-  :root:not([data-leaving]):active-view-transition
-    .sections-rail
-    .tab[aria-current]
-    > span {
-    view-transition-name: atlas-label-sections;
+  &[data-leaving] .mast-tools .tab[data-arriving] > span,
+  &:not([data-leaving]) .mast-tools .tab[aria-current] > span {
+    view-transition-name: atlas-label-tools;
+  }
+
+  @media (min-width: 1024px) {
+    .sections-rail .tab-mark {
+      view-transition-name: atlas-mark-sections;
+    }
+
+    &[data-leaving] .sections-rail .tab[data-arriving] > svg,
+    &:not([data-leaving]) .sections-rail .tab[aria-current] > svg {
+      view-transition-name: atlas-glyph-sections;
+    }
+
+    &[data-leaving] .sections-rail .tab[data-arriving] > span,
+    &:not([data-leaving]) .sections-rail .tab[aria-current] > span {
+      view-transition-name: atlas-label-sections;
+    }
   }
 }

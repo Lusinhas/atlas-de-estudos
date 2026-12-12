@@ -13,6 +13,7 @@ import "./strip";
 import "./brand";
 import "./header";
 import "./sidebar";
+import "./flyout";
 import "./marks";
 import "./status";
 import "./transitions";

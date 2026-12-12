@@ -1,0 +1,63 @@
+.pr-next[data-compact] {
+  container: next / inline-size;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--pad-box);
+}
+
+.pr-next[data-compact] .sheet-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px var(--space-3);
+  min-height: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+
+.pr-next[data-compact] .sheet-head > .icon {
+  grid-row: 1 / -1;
+  box-sizing: content-box;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--area-head);
+  color: var(--area);
+}
+
+.pr-next[data-compact] .sheet-head:has(p) {
+  grid-template-rows: auto auto;
+}
+
+.pr-next[data-compact] .pr-next-actions {
+  flex: 0 1 auto;
+  margin-inline-start: auto;
+  flex-direction: row;
+  container-type: normal;
+  padding: 0;
+}
+
+@container next (max-width: 46rem) {
+  .pr-next-actions:has(> .button + .button) {
+    flex-basis: 100%;
+  }
+
+  .pr-next-actions > .button:not(:only-child) {
+    flex: 1;
+  }
+}
+
+@container next (max-width: 29rem) {
+  .pr-next[data-compact] .pr-next-actions {
+    flex-basis: 100%;
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .pr-next-actions > .button {
+    padding-inline: var(--space-2);
+    white-space: normal;
+  }
+}

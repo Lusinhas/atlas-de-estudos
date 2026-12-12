@@ -41,3 +41,18 @@ test("sem termo, a página leva à busca do topo e mostra os atalhos", async ({
   await expect(search).toBeFocused();
   await expect(search).toBeVisible();
 });
+
+test("ao remover os filtros que ocultam tudo, a busca preserva o termo", async ({
+  page,
+}) => {
+  await page.goto("/busca?busca=de&tipo=redacoes");
+  const main = page.getByRole("main");
+  await expect(main.getByRole("status")).toHaveText(
+    "Nenhum resultado para “de” com os filtros atuais.",
+  );
+  await main.getByRole("link", { name: "Ver os 2 resultados" }).click();
+  await expect(page).toHaveURL(/\/busca\?busca=de$/);
+  await expect(main.getByRole("status")).toHaveText(
+    "Mostrando 2 resultados para “de”.",
+  );
+});

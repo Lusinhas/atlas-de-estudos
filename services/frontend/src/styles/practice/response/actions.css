@@ -1,0 +1,96 @@
+:root:has(.pr-sheet-foot) {
+  scroll-padding-bottom: calc(var(--control-height) + var(--space-8));
+}
+
+.pr-answer-actions {
+  background: color-mix(in srgb, var(--area-head) 55%, var(--surface));
+  column-gap: var(--space-4);
+}
+
+.pr-answer-hint {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: 1 1 0;
+  min-width: 6rem;
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.4 var(--font-ui);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.pr-answer-actions > .pr-keep {
+  flex: 1 1 0;
+  min-width: 9rem;
+  padding: 0;
+  font-size: var(--size-label);
+  text-wrap: pretty;
+}
+
+.pr-answer-hint > .icon,
+.pr-answer-actions > .pr-keep > .icon {
+  color: var(--area);
+  flex-shrink: 0;
+}
+
+.pr-answer-actions > button:disabled {
+  --button-surface: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  --button-line: color-mix(in srgb, var(--accent) 24%, var(--surface));
+  --button-ink: var(--text-faint);
+}
+
+.pr-answer-actions > a.pr-visitor {
+  --button-line: transparent;
+  --button-surface: transparent;
+  --button-ink: var(--blue-300);
+  padding-inline: 0;
+  font-size: var(--size-label);
+  box-shadow: none;
+}
+
+.pr-answer-actions > a.pr-visitor:hover {
+  --button-ink: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .pr-answer-hint,
+  .pr-answer-actions > .pr-keep {
+    flex-basis: 100%;
+  }
+
+  .pr-answer-actions > button {
+    flex: 1 1 auto;
+    padding-inline: var(--space-2);
+  }
+}
+
+@media (max-width: 420px) {
+  .pr-answer-actions {
+    column-gap: var(--space-3);
+  }
+
+  .pr-answer-actions > button {
+    font-size: var(--size-label);
+  }
+
+  .pr-answer-actions > a.pr-visitor {
+    font-size: var(--size-small);
+  }
+}
+
+@media (max-width: 370px) {
+  .pr-answer-actions {
+    column-gap: var(--space-2);
+  }
+
+  .pr-answer-actions > button {
+    padding-inline: var(--space-1);
+    font-size: var(--size-small);
+  }
+
+  .pr-answer-actions > a.pr-visitor > .icon {
+    display: none;
+  }
+}

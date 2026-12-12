@@ -1,3 +1,12 @@
+.sim-result {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.sim-result .masthead {
+  margin-bottom: 0;
+}
+
 .sim-correction {
   margin: 0;
   padding: 0;

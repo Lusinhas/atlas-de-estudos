@@ -62,7 +62,19 @@ test("o repertório e a atividade ausente usam a moldura da oficina", async ({
   await page.goto(address(site, "/redacoes/modelos/trajeto"));
   const expected = await gutter();
 
-  await page.goto(address(site, "/redacoes/repertorios/mapas"));
+  const step = page.getByRole("navigation", { name: "Próximo passo" });
+  const choose = step.getByRole("link", { name: "Escolher uma proposta" });
+  await expect(choose).toHaveAttribute("href", "/redacoes");
+  await step.getByRole("link", { name: "Ver outros modelos" }).click();
+  await expect(page).toHaveURL(/\/redacoes\/modelos$/);
+
+  await page.goto(address(site, "/redacoes/repertorios"));
+  const card = page.locator(".wr-ref").first();
+  await card.locator("summary").click();
+  await expect(card.getByText("Ideia central")).toBeVisible();
+  const open = card.getByRole("link", { name: "Abrir repertório" });
+  await expect(open).toHaveAttribute("href", "/redacoes/repertorios/mapas");
+  await open.click();
   await expect(page.getByRole("heading", { name: "Mapas de percurso" })).toBeVisible();
   await expect(
     trail.getByRole("link", { name: "Repertórios de redação" }),

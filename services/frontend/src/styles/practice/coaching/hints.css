@@ -7,7 +7,10 @@
 .pr-hints li {
   display: grid;
   grid-template-rows: 1fr;
+  padding: var(--space-3) var(--pad-box);
   transition:
+    background-color var(--tint-time) var(--ease-out),
+    padding-block var(--duration-slow) var(--ease-snap),
     grid-template-rows var(--duration-slow) var(--ease-snap),
     opacity var(--duration-base) var(--ease-out);
 }
@@ -19,7 +22,6 @@
   gap: var(--space-3);
   min-block-size: 0;
   overflow: clip;
-  padding: var(--space-3) var(--pad-box);
   color: var(--text-read);
   line-height: 1.55;
 }
@@ -38,32 +40,38 @@
   width: 1.5rem;
   height: 1.5rem;
   border: 1px solid var(--line);
-  border-radius: var(--radius-s);
+  border-radius: 50%;
   background: var(--sunken);
   color: var(--text-soft);
   font: var(--weight-strong) var(--size-micro) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
 }
 
-.pr-hints > div:empty {
-  display: none;
+.pr-hints li:last-child {
+  background: color-mix(in srgb, var(--warning-surface) 55%, var(--surface));
 }
 
-.pr-hints > div:not(:empty) {
-  border-bottom: 1px solid var(--line);
-}
-
-.pr-hints > .pr-foot {
-  border-top: 0;
-}
-
-@media (max-width: 720px) {
-  .pr-hints > .pr-foot > .button {
-    width: 100%;
-  }
+.pr-hints li:last-child .pr-hint-mark {
+  border-color: var(--warning-line);
+  background: var(--warning-surface);
+  color: var(--warning);
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .pr-hints > .pr-foot {
+    overflow: clip;
+    transition:
+      block-size var(--duration-slow) var(--ease-snap),
+      padding-block var(--duration-slow) var(--ease-snap),
+      opacity var(--duration-quick) var(--ease-in);
+  }
+
+  .pr-hints > .pr-foot[data-closing] {
+    block-size: 0;
+    padding-block: 0;
+    opacity: 0;
+  }
+
   .pr-hints li {
     animation: atlas-rise var(--duration-base) var(--ease-out) both;
   }
@@ -71,6 +79,7 @@
   @starting-style {
     .pr-hints li {
       grid-template-rows: 0fr;
+      padding-block: 0;
       opacity: 0;
     }
   }

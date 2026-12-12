@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { type Mode, modeLink } from "~/features/reader/modes";
 import { motionDuration, motionEasing } from "~/ui/interaction";
-import { reducedMotion } from "~/ui/motion";
+import { reducedMotion, useAnimatedSize } from "~/ui/motion";
 
 export type Change = (next: Mode, anchor?: string) => void;
 
@@ -13,7 +13,7 @@ interface Arrival {
 export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]) {
   const [requested, update] = useState(() => selected(initial, modes));
   const mode = modes.includes(requested) ? requested : "teoria";
-  const body = useRef<HTMLDivElement>(null);
+  const body = useAnimatedSize<HTMLDivElement>(mode);
   const label = useRef<HTMLParagraphElement>(null);
   const previous = useRef(mode);
   const arrival = useRef<Arrival>(undefined);
@@ -34,7 +34,7 @@ export function useReaderMode(initial: URL, path: string, modes: readonly Mode[]
     const motion = body.current && slide(body.current, modes, from, mode);
 
     return () => motion?.cancel();
-  }, [mode, modes]);
+  }, [body, mode, modes]);
 
   useEffect(() => {
     const restore = () => update(selected(new URL(location.href), modes));
@@ -114,6 +114,7 @@ function slide(surface: HTMLElement, modes: readonly Mode[], from: Mode, to: Mod
       { transform: "translateX(0)", opacity: 1 },
     ],
     {
+      id: "atlas-reader",
       duration: motionDuration("--duration-page", 220),
       easing: motionEasing("--ease-out", "ease-out"),
     },

@@ -22,6 +22,7 @@ export function Library({ url, data }: { url: URL; data: Collection }) {
         area="study"
         title={places.library.label}
         description={description}
+        cover="lesson"
         icon="stack"
         meta={totals(data.facets)}
       />

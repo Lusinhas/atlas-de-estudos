@@ -4,6 +4,8 @@ import { Icon } from "~/ui/elements";
 
 interface PanelProps {
   title: string;
+  icon?: string;
+  confirmed?: boolean;
   back?: string;
   step?: string;
   description?: ReactNode;
@@ -31,7 +33,13 @@ export function IdentityPanel(props: PanelProps) {
   const head = (
     <>
       {back && !(dialog && back === "/") && <IdentityBack href={back} />}
-      <header className="identity-head">
+      <header
+        className="identity-head graph-paper"
+        data-confirmed={props.confirmed || undefined}
+      >
+        <span className="identity-mark" aria-hidden="true">
+          <Icon name={props.icon ?? "lesson"} size={24} />
+        </span>
         <Heading id={dialog ? "access-title" : "identity-title"} tabIndex={-1}>
           {title}
         </Heading>

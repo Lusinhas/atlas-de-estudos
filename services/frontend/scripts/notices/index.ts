@@ -9,6 +9,7 @@ export async function writeNotices(builds: Bun.BuildOutput[]) {
   const sections = [
     "Atlas de Estudos",
     await Bun.file("../../LICENSE").text(),
+    "Plus Jakarta Sans · /fonts/jakarta/OFL.txt",
     "Instrument Sans · /fonts/instrument/OFL.txt",
     "Schibsted Grotesk · /fonts/schibsted/OFL.txt",
     "Ícones IBM Carbon · Copyright IBM Corp. 2016, 2023 · /icons/LICENSE.txt",

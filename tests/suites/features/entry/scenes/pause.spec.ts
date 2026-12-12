@@ -1,9 +1,9 @@
 import { expect, type Page, test } from "@playwright/test";
-import { hero } from "./frames";
+import { hero, interrupt } from "./frames";
 
 test.use({ reducedMotion: "no-preference" });
 
-test("sem WebGL, as caixas das cenas mantêm o tamanho e ficam vazias", async ({
+test("sem WebGL, os livros e os ícones ocupam o mesmo espaço das cenas", async ({
   page,
 }) => {
   const errors: string[] = [];
@@ -37,7 +37,26 @@ test("sem WebGL, as caixas das cenas mantêm o tamanho e ficam vazias", async ({
   expect(await scenes.evaluateAll(measure)).toEqual(sizes);
   await expect(page.locator(".scene canvas[data-ready]")).toHaveCount(0);
   await expect(page.locator(hero)).toHaveCSS("opacity", "0");
+  const fallback = page.locator(".welcome-stage .welcome-books");
+  await expect(fallback).toBeVisible();
+  await expect(fallback.locator("path").first()).toBeVisible();
+  const book = page.locator(".band-object .scene").first();
+  await book.scrollIntoViewIfNeeded();
+  await expect(book.locator('.icon[data-glyph="book"]')).toBeVisible();
   expect(errors).toEqual([]);
+});
+
+test("a abertura recupera os livros depois de perder o contexto 3D", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const canvas = page.locator(hero);
+  await expect(canvas).toHaveAttribute("data-moving", "");
+  await expect(canvas).toHaveAttribute("data-ready", "");
+  await interrupt(canvas, page.locator(".welcome-books"));
+  await expect(canvas).toHaveAttribute("data-ready", "");
+  await expect(canvas).toHaveAttribute("data-moving", "");
+  await expect(page.locator(".welcome-books")).toBeHidden();
 });
 
 test("o botão pausa as cenas e lembra a escolha", async ({ page, hasTouch }) => {

@@ -43,6 +43,8 @@ export class Results {
         companions: this.companions,
         apply: () => apply?.(html),
       });
+      signal.throwIfAborted();
+
       if (push && target.href !== location.href) {
         history.pushState(null, "", target);
       }

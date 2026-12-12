@@ -12,23 +12,78 @@
   border-top: 1px solid var(--line);
 }
 
+.paths-guide {
+  text-wrap: pretty;
+}
+
 .path-row {
-  min-height: 60px;
+  min-height: 76px;
   padding-inline: var(--pad-box);
+}
+
+.path-row .emblem[data-variant="glyph"] {
+  --scene-glyph: var(--area);
+  background: var(--area-surface);
+  border-color: var(--area-line);
+  box-shadow: var(--depth-key);
 }
 
 .path-copy {
   display: grid;
   flex: 1;
   min-width: 0;
+  gap: var(--space-1);
 }
 
 .path-copy strong {
-  font: var(--weight-strong) var(--size-ui) / 1.4 var(--font-ui);
+  font: var(--weight-strong) var(--size-lead) / 1.3 var(--font-ui);
+}
+
+.path-row > .icon:last-child {
+  color: var(--area);
 }
 
 .path-copy small {
   color: var(--text-soft);
-  font-size: var(--size-small);
-  line-height: 1.45;
+  font-size: var(--size-label);
+  line-height: var(--leading-ui);
+}
+
+@media (min-width: 1024px) {
+  .path-copy {
+    grid-template-columns: clamp(8rem, 15%, 10rem) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-6);
+  }
+
+  .path-copy small {
+    font-size: var(--size-ui);
+  }
+}
+
+.path-row:is(:hover, :focus-visible) {
+  background: var(--area-surface);
+}
+
+.path-row:is(:hover, :focus-visible) strong,
+.path-row:is(:hover, :focus-visible) > .icon:last-child {
+  color: var(--area);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .path-row .band-object {
+    transition: rotate var(--duration-release) var(--ease-snap);
+  }
+
+  :root:not([data-motion="paused"]) .path-row:is(:hover, :focus-visible) .band-object {
+    rotate: -6deg;
+  }
+
+  .path-copy {
+    transition: translate var(--duration-release) var(--ease-snap);
+  }
+
+  :root:not([data-motion="paused"]) .path-row:is(:hover, :focus-visible) .path-copy {
+    translate: var(--space-1) 0;
+  }
 }

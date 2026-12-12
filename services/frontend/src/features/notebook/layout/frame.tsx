@@ -21,7 +21,7 @@ export function Frame({ path, actions, guest = false, children }: Props) {
     return (
       <>
         <Crumb trail={[{ label: title }]} />
-        <PageHeader area="notebook" title={title} actions={actions} />
+        <PageHeader cover="notebook" area="notebook" title={title} actions={actions} />
         <div className="nb-main">{children}</div>
       </>
     );

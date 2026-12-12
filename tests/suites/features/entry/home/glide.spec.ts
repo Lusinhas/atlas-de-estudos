@@ -5,14 +5,12 @@ type Held = Window & { glide?: Animation };
 
 test.use({ accessRequired: true });
 
-test("Como funciona desliza até as seções de estudo e as destaca", async ({
+test("Conhecer o Atlas desliza até as seções de estudo e as destaca", async ({
   page,
   site,
   hasTouch,
 }) => {
-  const opener = hasTouch
-    ? page.getByRole("main").getByRole("link", { name: "Conhecer o Atlas" })
-    : page.getByRole("banner").getByRole("link", { name: "Como funciona" });
+  const opener = page.getByRole("main").getByRole("link", { name: "Conhecer o Atlas" });
   const paths = page.getByRole("region", { name: "Seções de estudo" });
 
   await page.emulateMedia({ reducedMotion: "reduce" });
@@ -53,20 +51,37 @@ test("Como funciona desliza até as seções de estudo e as destaca", async ({
   await expect.poll(() => top(page)).toBe(0);
 });
 
+test("reduzir movimento no meio da rolagem conclui o percurso", async ({
+  page,
+  site,
+  hasTouch,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto(`${site.origin}/`);
+  await hold(page);
+  await press(page.getByRole("link", { name: "Conhecer o Atlas" }), hasTouch);
+  expect(await held(page)).toBe(true);
+  const middle = await seek(page, 0.5);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+
+  await expect(page.locator("#plataforma:target")).toBeAttached();
+  await expect.poll(() => top(page)).toBeGreaterThan(middle);
+  await expect
+    .poll(() => page.evaluate(() => (window as Held).glide?.playState))
+    .toBe("finished");
+});
+
 test("Perguntas frequentes desliza até Sobre o Atlas e destaca a caixa", async ({
   page,
   site,
   hasTouch,
 }) => {
-  test.skip(hasTouch, "No celular, a barra pública esconde os atalhos.");
+  const paths = page.getByRole("region", { name: "Seções de estudo" });
   const about = page.getByRole("region", { name: "Sobre o Atlas" });
 
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto(`${site.origin}/`);
-  await page
-    .getByRole("banner")
-    .getByRole("link", { name: "Perguntas frequentes" })
-    .click();
+  await press(paths.getByRole("link", { name: "Perguntas frequentes" }), hasTouch);
   await expect(about).toHaveAttribute("data-arrived", "");
   await expect(page).toHaveURL(`${site.origin}/#sobre-o-atlas`);
   await expect(page.locator("#sobre-o-atlas:target")).toBeAttached();

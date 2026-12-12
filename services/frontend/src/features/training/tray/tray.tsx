@@ -1,4 +1,5 @@
-import { type CSSProperties, type ReactNode, useEffect, useRef } from "react";
+import type { CSSProperties, ReactNode } from "react";
+import { useFocusAfterResize } from "~/ui/interaction";
 import type { Score } from "~/ui/question";
 
 interface MeterProps {
@@ -28,17 +29,13 @@ export function Meter({ answered, total }: MeterProps) {
 }
 
 export function Outcome({ results, total, children }: OutcomeProps) {
-  const summary = useRef<HTMLElement>(null);
+  const summary = useFocusAfterResize();
   const correct = results.filter((result) => result.correct).length;
-
-  useEffect(() => {
-    summary.current?.focus();
-  }, []);
 
   return (
     <section
       ref={summary}
-      className="st-quiz-result"
+      className="st-quiz-result graph-paper"
       tabIndex={-1}
       aria-label="Resultado do treino"
     >

@@ -117,3 +117,21 @@
     clip-path: none;
   }
 }
+
+.menu:popover-open > :is(.appearance, .menu-group, nav) {
+  transition: translate var(--duration-slow) var(--ease-snap) var(--stagger);
+}
+
+.menu:popover-open > .menu-group:first-of-type {
+  transition-delay: calc(2 * var(--stagger));
+}
+
+@starting-style {
+  .menu:popover-open > .appearance {
+    translate: 0 calc(-1 * var(--space-3));
+  }
+
+  .menu:popover-open > :is(.menu-group, nav) {
+    translate: 0 var(--space-3);
+  }
+}

@@ -32,9 +32,10 @@ export function Group({ url, facet }: GroupProps) {
 function Choices({ facet, chosen }: { facet: Facet; chosen: string[] }) {
   const options = withUnknown(facet, chosen);
   const type = facet.multiple ? "checkbox" : "radio";
+  const single = options.length === 2 && !facet.align ? "filters-pair" : "filters-list";
 
   return (
-    <div className="filters-choices">
+    <div className={facet.multiple ? "filters-choices" : single}>
       {options.map((option) => (
         <label
           key={option.value || "todas"}
@@ -47,7 +48,7 @@ function Choices({ facet, chosen }: { facet: Facet; chosen: string[] }) {
             value={option.value}
             defaultChecked={isChosen(chosen, option.value)}
           />
-          {facet.multiple && <Icon name="check" size={16} />}
+          <Icon name="check" size={16} />
           <span className="filters-label">{option.label}</span>
           {option.count !== undefined && (
             <span className="filters-count">{formatCount(option.count)}</span>

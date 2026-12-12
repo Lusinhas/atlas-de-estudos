@@ -12,10 +12,6 @@
   box-shadow: var(--depth-rest);
 }
 
-.wr-draft-state > span:first-child {
-  transition: color var(--tint-time) var(--ease-out);
-}
-
 .wr-draft-state[data-tone="danger"] > span:first-child {
   color: var(--danger);
 }
@@ -31,16 +27,15 @@
 }
 
 .wr-draft textarea {
+  --paper-offset: var(--space-4);
   width: 100%;
   height: 100%;
   min-height: 16rem;
-  padding: var(--space-4) var(--pad-box);
+  padding-inline-end: var(--pad-box);
   border: 0;
   border-radius: 0;
-  background: var(--surface);
   box-shadow: none;
   font-size: var(--size-read);
-  line-height: 1.7;
   resize: none;
 }
 

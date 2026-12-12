@@ -73,3 +73,26 @@ test("as seções dos treinos trocam pela faixa de abas", async ({ page, site })
     }),
   ).toHaveAttribute("aria-current", "page");
 });
+
+test("em 320 px a descrição começa alinhada ao ícone da disciplina", async ({
+  page,
+  site,
+}) => {
+  await page.setViewportSize({ width: 320, height: 720 });
+  await page.goto(`${site.origin}/treinos`);
+  const item = page
+    .getByRole("region", { name: "Disciplinas" })
+    .getByRole("article")
+    .first();
+  const tile = item.locator(".st-item-icon");
+  await expect(tile.locator('[data-glyph="calculator"]')).toBeVisible();
+  await expect
+    .poll(() => tile.evaluate((node) => node.scrollWidth - node.clientWidth))
+    .toBe(0);
+  const details = await item.locator(".st-item-copy > p").boundingBox();
+  const icon = await tile.boundingBox();
+  expect(details?.x).toBe(icon?.x);
+  expect(details?.y).toBeGreaterThan((icon?.y ?? 0) + (icon?.height ?? 0));
+  await expect(item.locator(".st-item-counts")).toContainText("1 etapa");
+  await expect(item.locator(".st-item-cue")).toBeInViewport({ ratio: 1 });
+});

@@ -15,6 +15,7 @@ interface FrameProps {
 }
 
 interface HeadProps {
+  cover?: string;
   title: string;
   description?: ReactNode;
   meta?: Fact[];
@@ -40,12 +41,20 @@ export function Frame({ trail = [], kind = "practice", mode, children }: FramePr
   );
 }
 
-export function Head({ title, description, meta, actions, children }: HeadProps) {
+export function Head({
+  cover,
+  title,
+  description,
+  meta,
+  actions,
+  children,
+}: HeadProps) {
   const facts = (meta ?? []).filter((fact) => fact || fact === 0).map(String);
 
   return (
     <div className="pr-banner">
       <PageHeader
+        cover={cover}
         title={title}
         description={description}
         meta={facts}

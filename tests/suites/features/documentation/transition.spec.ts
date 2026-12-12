@@ -16,16 +16,21 @@ test("a documentação da API entra e sai com a transição das outras páginas"
       duplicates.push(message.text());
     }
   });
-  await page.addInitScript(recordReveal);
-  await page.goto("/aulas");
-
-  await page.locator('#secoes a[href="/api/docs"]').evaluate(follow);
-  await expect(page).toHaveURL(/\/api\/docs$/);
-  await page.locator('#secoes a[href="/aulas"]').evaluate(follow);
-  await expect(page).toHaveURL(/\/aulas$/);
   const reveals = () =>
     page.evaluate(() => JSON.parse(sessionStorage.getItem("test:reveals") ?? "[]"));
 
+  await page.addInitScript(recordReveal);
+  await page.goto("/aulas");
+  await expect.poll(reveals).toEqual([["/aulas", false]]);
+
+  await page.locator('#secoes a[href="/api/docs"]').evaluate(follow);
+  await expect(page).toHaveURL(/\/api\/docs$/);
+  await expect.poll(reveals).toEqual([
+    ["/aulas", false],
+    ["/api/docs", true],
+  ]);
+  await page.locator('#secoes a[href="/aulas"]').evaluate(follow);
+  await expect(page).toHaveURL(/\/aulas$/);
   await expect.poll(reveals).toEqual([
     ["/aulas", false],
     ["/api/docs", true],

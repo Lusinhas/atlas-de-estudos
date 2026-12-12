@@ -44,14 +44,20 @@ export function Panel({ title, meta = [], heading, results, children }: PanelPro
 }
 
 export function About({ title, course, description, children }: AboutProps) {
+  if (!description && !children) {
+    return null;
+  }
+
+  const heading = (
+    <span className="st-about-title">
+      <CourseIcon course={course} size={28} variant="glyph" />
+      {title}
+    </span>
+  );
+
   return (
-    <Panel title={title}>
-      <div className="st-about">
-        <span className="st-about-icon" aria-hidden="true">
-          <CourseIcon course={course} size={48} />
-        </span>
-        {description && <p>{description}</p>}
-      </div>
+    <Panel title={heading}>
+      {description && <p className="st-about">{description}</p>}
       {children}
     </Panel>
   );

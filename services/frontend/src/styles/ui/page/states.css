@@ -12,10 +12,11 @@
   place-items: center;
   width: 40px;
   aspect-ratio: 1;
-  border: 1px solid var(--line);
+  border: 1px solid var(--area-line);
   border-radius: var(--radius-m);
-  background: var(--sunken);
-  color: var(--text-soft);
+  background: var(--area-surface);
+  color: var(--area);
+  box-shadow: var(--depth-rest);
 }
 
 .empty-actions {
@@ -30,7 +31,6 @@
 
 .empty:has(> .empty-tile) {
   grid-template-columns: 40px minmax(0, 1fr);
-  row-gap: 0;
 }
 
 .empty > * {
@@ -64,7 +64,7 @@
 }
 
 .empty:has(> .empty-tile) > :where(h2, h3, p) {
-  line-height: 20px;
+  line-height: 1.45;
 }
 
 .empty:has(> .empty-tile) > :where(.empty-actions, .button) {

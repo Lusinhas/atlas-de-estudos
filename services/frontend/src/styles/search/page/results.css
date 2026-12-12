@@ -33,15 +33,16 @@
   place-items: center;
   width: 2.25rem;
   height: 2.25rem;
-  border: 1px solid var(--line);
+  border: 1px solid var(--area-line);
   border-radius: var(--radius-m);
-  background: var(--raised);
-  color: var(--text-soft);
+  background: var(--area-surface);
+  color: var(--area);
+  box-shadow: var(--depth-key);
 }
 
 .search-copy {
   display: grid;
-  gap: var(--space-1);
+  gap: calc(var(--space-1) * 1.5);
   flex: 1 1 auto;
   min-width: 0;
 }

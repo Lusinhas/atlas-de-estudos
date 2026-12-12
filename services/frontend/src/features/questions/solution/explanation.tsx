@@ -2,6 +2,7 @@ import { answerKey } from "~/features/questions/answer/grading";
 import type { Question } from "~/features/questions/reader";
 import { Icon } from "~/ui/elements";
 import { Outside, Reading } from "~/ui/practice";
+import { AnswerKey } from "~/ui/question/marks";
 
 export function Solution({ q }: { q: Question }) {
   const key = answerKey(q);
@@ -15,14 +16,12 @@ export function Solution({ q }: { q: Question }) {
     <article aria-label="Resolução" className="pr-explanation">
       {key && (
         <div className="pr-key">
-          <span>
-            <Icon name="check" size={16} />
-            Gabarito
-          </span>
-          <span>
-            {key.terms && <span>{`${key.terms} = `}</span>}
-            <b>{key.total === undefined ? `Alternativa ${key.label}` : key.label}</b>
-          </span>
+          <AnswerKey title="Gabarito" length={key.label.length}>
+            <p>
+              {key.terms && <span>{`${key.terms} = `}</span>}
+              <b>{key.total === undefined ? `Alternativa ${key.label}` : key.label}</b>
+            </p>
+          </AnswerKey>
         </div>
       )}
       <h3>{q.solution?.title ?? "Como resolver"}</h3>

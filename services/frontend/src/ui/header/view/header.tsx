@@ -75,61 +75,6 @@ export function Header(props: HeaderProps) {
   );
 }
 
-interface PublicBarProps {
-  registration?: boolean;
-  entry?: boolean;
-  sections?: boolean;
-}
-
-const links: ReadonlyArray<readonly [string, string]> = [
-  ["/aulas", "Aulas"],
-  ["/questoes", "Questões"],
-  ["/provas", "Provas"],
-  ["/redacoes", "Redações"],
-  ["/treinos", "Treinos"],
-];
-
-const anchors: ReadonlyArray<readonly [string, string]> = [
-  ["/#plataforma", "Como funciona"],
-  ["/#sobre-o-atlas", "Perguntas frequentes"],
-];
-
-export function PublicBar(props: PublicBarProps) {
-  const { registration = false, sections = false, entry = false } = props;
-  const { shortName } = useSite();
-
-  return (
-    <header className="mast mast-public">
-      <div className="wrap mast-bar">
-        <div className="mast-start">
-          <Brand />
-        </div>
-        <nav className="mast-public-links" aria-label={`Seções do ${shortName}`}>
-          {(sections ? links : anchors).map(([href, label]) => (
-            <a className="mast-link" href={href} key={href}>
-              {label}
-            </a>
-          ))}
-        </nav>
-        <div className="mast-end">
-          <Preferences />
-          {registration && !entry && (
-            <a className="button quiet" href="/?conta=cadastro">
-              Criar conta
-            </a>
-          )}
-          {!entry && (
-            <a className="button primary" href="/?conta=entrar">
-              <Icon name="login" size={16} />
-              Entrar
-            </a>
-          )}
-        </div>
-      </div>
-    </header>
-  );
-}
-
 function initial(url: URL) {
   return url.pathname === "/busca" ? (url.searchParams.get("busca") ?? "") : "";
 }

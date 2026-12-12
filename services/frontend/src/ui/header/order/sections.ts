@@ -4,33 +4,45 @@ export interface Section {
   href: string;
   label: string;
   icon: string;
+  area?: string;
   children?: readonly Destination[];
 }
 
+const simulation = {
+  href: "/simulados",
+  label: "Simulados",
+  icon: "clock",
+  area: "exams",
+};
+
 export const sections: readonly Section[] = [
   { href: "/", label: "Início", icon: "home" },
-  { href: "/aulas", label: "Aulas", icon: "lesson" },
-  { href: "/questoes", label: "Questões", icon: "question" },
-  { href: "/redacoes", label: "Redações", icon: "edit" },
+  { href: "/aulas", label: "Aulas", icon: "lesson", area: "study" },
+  { href: "/questoes", label: "Questões", icon: "question", area: "questions" },
+  { href: "/redacoes", label: "Redações", icon: "edit", area: "writing" },
   {
     href: "/provas",
     label: "Provas",
     icon: "exam",
+    area: "exams",
     children: [
       ["/provas", "Arquivo de provas", "list"],
-      ["/simulados", "Simulados", "clock"],
+      [simulation.href, simulation.label, simulation.icon],
     ],
   },
   {
     href: "/treinos",
     label: "Treinos",
     icon: "track",
+    area: "training",
     children: [
       ["/treinos", "Treinos por disciplina", "list"],
       ["/treinos/estrategias", "Estratégias de prova", "flag"],
     ],
   },
 ];
+
+export const studyAreas = [...sections.filter(({ area }) => area), simulation];
 
 export const personal: readonly Destination[] = [
   ["/caderno", "Meu caderno", "notebook"],

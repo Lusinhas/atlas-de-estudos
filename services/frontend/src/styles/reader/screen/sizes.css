@@ -1,6 +1,5 @@
-.st-size-trigger {
+.st-tool.st-size-trigger {
   gap: var(--space-1);
-  padding-inline: var(--space-2);
   anchor-name: --st-size;
 }
 
@@ -18,6 +17,12 @@
   rotate: 180deg;
 }
 
+@container stage-head (width < 18rem) {
+  .st-size-trigger > .icon {
+    display: none;
+  }
+}
+
 .st-size-menu {
   --menu-width: 15rem;
   position: fixed;
@@ -28,8 +33,14 @@
     position-anchor: --st-size;
     inset: auto;
     top: calc(anchor(bottom) + var(--space-2));
-    right: anchor(right);
-    position-try-fallbacks: flip-block, flip-inline;
+    left: clamp(
+      var(--space-4),
+      anchor(left),
+      100vw -
+      var(--menu-width) -
+      var(--space-4)
+    );
+    position-try-fallbacks: flip-block;
   }
 }
 

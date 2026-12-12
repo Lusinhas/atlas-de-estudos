@@ -1,11 +1,17 @@
-import { type SyntheticEvent, useEffect, useRef, useState } from "react";
+import {
+  type SyntheticEvent,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { createRoot } from "react-dom/client";
 import { closeModal } from "~/features/identity/controls";
 import { IdentityFrame } from "~/features/identity/layout/status";
 import { type Step, withStep } from "~/features/identity/links";
 import { read, type StudentSession, session } from "~/features/identity/session";
 import { Icon } from "~/ui/elements";
-import { useAnimatedSize } from "~/ui/motion";
+import { useContentSize } from "~/ui/motion";
 import { Steps, Waiting } from "./steps";
 
 interface AccessProps {
@@ -68,12 +74,16 @@ function Access({ step, dismiss, closed }: AccessProps) {
   const [last, setLast] = useState(step);
   const shown = step ?? last;
   const state = useSession();
-  const body = useAnimatedSize<HTMLDivElement>(`${shown}|${state ? "ready" : "wait"}`);
+  const body = useContentSize<HTMLDivElement>();
   useModal(dialog, step, setLast);
   useBackdrop(dialog, dismiss);
-  useFirstField(dialog, shown, state);
+  useFirstField(dialog, step, state);
 
   function ended() {
+    if (dialog.current?.open) {
+      return;
+    }
+
     if (step) {
       dismiss();
     }
@@ -142,7 +152,7 @@ function useModal(
   step: Step | undefined,
   show: (step: Step) => void,
 ) {
-  useEffect(() => {
+  useLayoutEffect(() => {
     const node = dialog.current;
 
     if (step) {
@@ -152,7 +162,7 @@ function useModal(
     if (node && step && !node.open) {
       node.showModal();
     } else if (node && !step && node.open) {
-      closeModal(node);
+      return closeModal(node);
     }
   }, [dialog, step, show]);
 }

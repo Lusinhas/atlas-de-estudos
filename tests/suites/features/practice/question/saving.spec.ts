@@ -18,6 +18,7 @@ test("os botões de gravação mantêm o foco e ignoram a repetição enquanto s
   await choice.check();
 
   const submit = page.locator(".pr-answer-actions > button");
+  await expect(submit).toBeEnabled();
   let release = await holdNotebook(page);
   await submit.focus();
   await page.keyboard.press("Enter");

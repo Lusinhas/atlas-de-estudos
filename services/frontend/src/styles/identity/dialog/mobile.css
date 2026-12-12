@@ -1,0 +1,50 @@
+@media (max-width: 720px) {
+  .access-dialog {
+    --dialog-closed: inset(100% 0 0);
+    inset: auto 0 0;
+    width: 100%;
+    max-height: calc(100dvh - var(--space-8));
+    margin: 0;
+    border-width: 1px 0 0;
+    border-radius: var(--radius-l) var(--radius-l) 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .access-dialog > div:has(> .access-panel) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: end;
+  }
+
+  .access-panel .identity-form > .row-actions {
+    order: 1;
+  }
+
+  .access-panel .secret-reveal {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+@media (max-width: 720px) and (prefers-reduced-motion: no-preference) {
+  dialog.access-dialog[open] {
+    scale: none;
+    clip-path: none;
+    translate: none;
+    transition: translate var(--duration-release) var(--ease-sheet);
+  }
+
+  dialog.access-dialog[open][data-closing] {
+    translate: 0 100%;
+    opacity: 1;
+    transition: translate var(--duration-base) var(--ease-in);
+  }
+
+  @starting-style {
+    dialog.access-dialog[open] {
+      translate: 0 100%;
+      opacity: 1;
+    }
+  }
+}

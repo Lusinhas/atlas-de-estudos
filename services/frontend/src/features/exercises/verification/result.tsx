@@ -1,9 +1,9 @@
-import { useEffect, useRef } from "react";
 import { Completion } from "~/features/reader/completion";
 import { follow, type Mode, modeLink } from "~/features/reader/modes";
 import type { Progress } from "~/features/reader/progress";
 import { SignIn, visitorNote } from "~/features/study/progress";
 import { Icon } from "~/ui/elements";
+import { useFocusAfterResize } from "~/ui/interaction";
 import type { Score } from "~/ui/question";
 
 export interface Reader {
@@ -27,20 +27,16 @@ interface Outcome {
 }
 
 export function Result({ score, marked, progress, reader }: Props) {
-  const summary = useRef<HTMLElement>(null);
+  const summary = useFocusAfterResize();
   const visitor = progress.member === false;
   const pending = score.passed && !progress.complete && !visitor;
   const outcome = { passed: score.passed, pending, visitor, marked };
   const label = reader.strategy ? "Concluir estratégia" : "Concluir aula";
 
-  useEffect(() => {
-    summary.current?.focus();
-  }, []);
-
   return (
     <section
       ref={summary}
-      className="st-quiz-result"
+      className="st-quiz-result graph-paper"
       tabIndex={-1}
       aria-label="Resultado da verificação"
       data-passed={score.passed || undefined}

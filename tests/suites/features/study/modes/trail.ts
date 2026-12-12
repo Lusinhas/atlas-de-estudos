@@ -30,10 +30,14 @@ export async function widthAtStageTransition(link: Locator) {
     await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()));
 
     const surface = document.querySelector(".st-stage-body");
-    const arrival = surface?.getAnimations().find((animation) => animation.id === "");
+    const arrival = surface
+      ?.getAnimations()
+      .find((animation) => animation.id === "atlas-reader");
 
-    if (!arrival) {
-      throw new Error("A apresentação precisa animar a troca de etapa.");
+    const sizing = surface?.getAnimations().some((item) => item.id === "atlas-size");
+
+    if (!sizing || !arrival) {
+      throw new Error("A etapa deve deslizar e ajustar a altura na mesma troca.");
     }
 
     arrival.pause();

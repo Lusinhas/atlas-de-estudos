@@ -11,13 +11,18 @@ interface TurnProps {
 
 export function Steps({ route }: { route: Route }) {
   const { back, previous, next } = route;
+  const single = !previous && !next;
 
   return (
-    <NextStep detail={route.position}>
-      <Move href={back.href} tone="quiet" icon="list">
+    <NextStep detail={route.position} icon={single ? "compass" : undefined}>
+      <Move
+        href={back.href}
+        tone={single ? undefined : "quiet"}
+        icon={single ? "back" : "list"}
+      >
         {back.label}
       </Move>
-      {(previous || next) && (
+      {!single && (
         <div className="group pr-turns">
           <Turn href={previous} label="Questão anterior" short="Anterior" />
           <Turn href={next} label="Próxima questão" short="Próxima" forward />

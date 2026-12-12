@@ -60,3 +60,25 @@
 .scene > canvas[data-ready] {
   opacity: 1;
 }
+
+.scene:has(> .icon) {
+  position: relative;
+}
+
+.scene > .icon {
+  display: none;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 78%;
+  height: 78%;
+  color: var(--scene-ink);
+}
+
+.scene > canvas[data-failed]:not([data-ready]) + .icon,
+.home:has(.welcome-stage canvas[data-failed])
+  .scene
+  > canvas:not([data-ready])
+  + .icon {
+  display: block;
+}

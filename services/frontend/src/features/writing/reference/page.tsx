@@ -18,8 +18,8 @@ export function ReferencePage({ item }: { item: Reference }) {
       <div className="pr-detail">
         <div className="pr-main">
           <Content item={item} standalone />
-          <NextStep detail="Use o repertório numa proposta.">
-            <Move href="/redacoes/repertorios" tone="quiet" icon="list">
+          <NextStep icon="edit" detail="Use o repertório numa proposta.">
+            <Move href="/redacoes/repertorios" icon="list">
               Ver outros repertórios
             </Move>
             <Move href="/redacoes" tone="primary">

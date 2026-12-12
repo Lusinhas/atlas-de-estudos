@@ -34,12 +34,6 @@
   margin: 0 var(--pad-box) var(--space-4);
 }
 
-.sim-start {
-  display: flex;
-  justify-content: flex-end;
-  background: var(--sunken);
-}
-
 .sim-guide {
   display: grid;
   margin: 0;
@@ -61,17 +55,19 @@
   border-top: 1px solid var(--line);
 }
 
+.sim-guide li:first-child {
+  background: var(--area-surface);
+  color: var(--area-solid);
+  font-weight: var(--weight-medium);
+}
+
 .sim-guide li svg {
   margin-top: 2px;
-  color: var(--text-faint);
+  color: var(--area);
 }
 
 @media (max-width: 720px) {
   .sim-filters {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .sim-start > .button {
-    flex: 1;
   }
 }

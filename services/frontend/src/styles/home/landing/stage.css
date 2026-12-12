@@ -1,36 +1,42 @@
 .welcome-stage {
-  --paper-sheet: light-dark(#fbfaf7, #1c1d1f);
-  --paper-grid: light-dark(rgb(24 25 27 / 0.05), rgb(236 236 238 / 0.05));
-  position: relative;
   display: grid;
   place-items: center;
-  min-width: 0;
-  padding: var(--space-6);
-  border-inline-start: 1px solid var(--line);
-  background:
-    repeating-linear-gradient(90deg, var(--paper-grid) 0 1px, transparent 1px 32px),
-    repeating-linear-gradient(var(--paper-grid) 0 1px, transparent 1px 32px),
-    var(--paper-sheet);
+  position: relative;
+  padding-block: clamp(var(--space-4), 2.5cqi, var(--space-8));
+  --divider: 1px solid color-mix(in srgb, var(--area) 20%, var(--line-strong));
+  border-inline-start: var(--divider);
+  background: light-dark(#e7eef7, #202c3b);
 }
 
 .welcome-stage > .scene {
-  position: relative;
-  inline-size: min(100%, 30rem);
+  inline-size: min(92%, 28rem);
+}
+
+.welcome-books {
+  position: absolute;
+  width: min(92%, 28rem);
+  color: var(--text);
+  pointer-events: none;
+}
+
+.welcome-stage:has(canvas[data-ready]) .welcome-books {
+  display: none;
+}
+
+@media (scripting: enabled) {
+  .welcome-stage:not(:has(canvas[data-failed])) .welcome-books {
+    display: none;
+  }
 }
 
 @media (max-width: 860px) {
   .welcome-stage {
     border-inline-start: 0;
-    border-block-start: 1px solid var(--line);
+    border-block-start: var(--divider);
   }
 
-  .welcome-stage > .scene {
-    inline-size: min(100%, 26rem);
-  }
-}
-
-@media (max-width: 720px) {
-  .welcome-stage {
-    padding: var(--space-4);
+  .welcome-stage > .scene,
+  .welcome-books {
+    inline-size: min(74%, 20rem);
   }
 }

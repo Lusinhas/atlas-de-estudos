@@ -1,25 +1,13 @@
+.st-about-title {
+  --scene-glyph: var(--area);
+}
+
 .st-about {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: start;
-  gap: var(--space-4);
-  padding: var(--pad-box);
-}
-
-.st-about-icon {
-  display: grid;
-  place-items: center;
-  width: 64px;
-  aspect-ratio: 1;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-m);
-  background: var(--raised);
-}
-
-.st-about > p {
-  color: var(--text-soft);
+  padding: var(--space-4) var(--pad-box) var(--pad-box);
+  color: var(--text-read);
   font-size: var(--size-ui);
-  line-height: 1.5;
+  line-height: 1.6;
+  text-wrap: pretty;
 }
 
 .st-rail-link {
@@ -70,10 +58,4 @@
 
 .st-progress b {
   color: var(--text);
-}
-
-@media (max-width: 720px) {
-  .st-about-icon {
-    width: 56px;
-  }
 }

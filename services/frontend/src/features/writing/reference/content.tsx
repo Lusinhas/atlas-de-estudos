@@ -19,7 +19,13 @@ export function Content({
       className="wr-ref-body"
       data-standalone={standalone || undefined}
     >
-      {item.idea && !standalone && <p className="wr-idea">{item.idea}</p>}
+      {item.idea && !standalone && (
+        <section className="wr-idea">
+          <Icon name="note" size={22} />
+          <h3 className="wr-ref-label">Ideia central</h3>
+          <p>{item.idea}</p>
+        </section>
+      )}
       {uses.length > 0 ? (
         <Uses uses={uses} standalone={standalone} />
       ) : (
@@ -77,14 +83,10 @@ function Source({ item }: { item: Reference }) {
   return (
     <footer className="wr-origin">
       {source && <Fact label="Fonte">{source}</Fact>}
-      <External
-        href={item.sourceUrl}
-        label="Consultar fonte (abre em nova aba)"
-        className="button small"
-      >
+      <External href={item.sourceUrl} label="Consultar fonte (abre em nova aba)">
         Consultar fonte
       </External>
-      <a className="button small quiet" href={page}>
+      <a className="button wr-open" href={page}>
         Abrir repertório
         <Icon name="arrow" size={16} />
       </a>

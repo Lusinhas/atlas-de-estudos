@@ -57,4 +57,10 @@ test("responder preserva a marca de revisão feita em outra aba", async ({
 
   await page.reload();
   await expect(page.getByRole("checkbox", { name: "Revisar depois" })).toBeChecked();
+
+  await watchReveal(form);
+  await key.check();
+  await page.getByRole("button", { name: "Atualizar resposta" }).click();
+  await expect(form).toHaveAttribute("data-collapsing", "true");
+  await expect(form.locator(".pr-classification")).toHaveCount(0);
 });

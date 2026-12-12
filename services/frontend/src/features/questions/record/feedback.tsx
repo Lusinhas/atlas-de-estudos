@@ -53,7 +53,10 @@ function Verdict({
   const key = marked ? undefined : answerKey(q);
 
   return (
-    <div className={`pr-response ${tones[grade]}`} data-grade={grade}>
+    <div
+      className={`pr-response question-response-summary graph-paper ${tones[grade]}`}
+      data-grade={grade}
+    >
       <i aria-hidden="true">
         {grade === "null" ? (
           <Icon name="check" size={16} />

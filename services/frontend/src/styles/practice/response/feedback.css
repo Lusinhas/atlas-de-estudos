@@ -5,11 +5,9 @@
 .pr-response {
   --grade: var(--text-soft);
   --grade-surface: var(--sunken);
-  display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: var(--space-3) var(--space-4);
-  padding: var(--space-3) var(--sheet-pad);
+  column-gap: var(--space-4);
+  padding-inline: var(--sheet-pad);
   background: var(--grade-surface);
   font-size: var(--size-ui);
 }
@@ -22,31 +20,6 @@
 .pr-response[data-grade="false"] {
   --grade: var(--danger);
   --grade-surface: var(--danger-surface);
-}
-
-.pr-response > i {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  color: var(--grade);
-}
-
-.pr-response > i > .question-pen {
-  position: static;
-  width: 28px;
-  height: 26px;
-}
-
-.pr-response strong {
-  color: var(--grade);
-  font: var(--weight-strong) var(--size-ui) / 1.3 var(--font-ui);
-}
-
-.pr-response p {
-  color: var(--text-soft);
-  font-size: var(--size-small);
-  line-height: 1.4;
 }
 
 .pr-response-key {

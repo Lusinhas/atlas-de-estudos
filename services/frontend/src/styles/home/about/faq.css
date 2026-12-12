@@ -1,3 +1,10 @@
 .about {
+  --faq-slot: 18px;
   overflow: clip;
+}
+
+@media (min-width: 721px) {
+  .about[data-public] {
+    --faq-slot: 36px;
+  }
 }

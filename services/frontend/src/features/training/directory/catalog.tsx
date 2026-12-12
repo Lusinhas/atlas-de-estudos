@@ -2,6 +2,7 @@ import { amount, type Course } from "~/features/study/course";
 import { CatalogItem, CourseIcon } from "~/features/study/layout";
 import { TrackProgress } from "~/features/study/progress";
 import { places } from "~/features/study/routing";
+import { Icon } from "~/ui/elements";
 import { EmptyState, PageHeader } from "~/ui/page";
 import { descriptions } from "./copy";
 import { Sections } from "./tabs";
@@ -11,7 +12,12 @@ const summary = "Pratique por disciplina com aulas, questões e redações em se
 export function Training({ items }: { items: Course[] }) {
   return (
     <>
-      <PageHeader area="training" title={places.training.label} description={summary} />
+      <PageHeader
+        cover="track"
+        area="training"
+        title={places.training.label}
+        description={summary}
+      />
       <Sections current="/treinos" />
       <section className="sheet st-catalog" aria-labelledby="treinos-disciplinas">
         <header className="sheet-head">
@@ -41,7 +47,7 @@ function Tracks({ items }: { items: Course[] }) {
             href={`/treinos/${track.slug}`}
             title={track.title}
             description={descriptions[track.slug] ?? track.description?.trim()}
-            icon={<CourseIcon course={track} size={40} variant="glyph" />}
+            icon={<DisciplineIcon course={track} />}
             counts={[
               [track.stageCount ?? 0, "etapa", "etapas"],
               [track.itemCount ?? 0, "atividade", "atividades"],
@@ -52,4 +58,12 @@ function Tracks({ items }: { items: Course[] }) {
       ))}
     </ul>
   );
+}
+
+function DisciplineIcon({ course }: { course: Course }) {
+  if (course.icon || course.category?.icon) {
+    return <CourseIcon course={course} size={56} />;
+  }
+
+  return <Icon name={course.slug === "matematica" ? "calculator" : "book"} size={32} />;
 }

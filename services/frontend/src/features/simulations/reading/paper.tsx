@@ -1,5 +1,6 @@
 import type { Item } from "~/features/simulations/session";
 import { Icon } from "~/ui/elements";
+import { useContentSize } from "~/ui/motion";
 import { SheetHead } from "~/ui/practice";
 import { ItemReader } from "./item";
 import { Label } from "./label";
@@ -14,6 +15,8 @@ interface Props {
 }
 
 export function Paper({ item, index, total, selection, choose, navigate }: Props) {
+  const body = useContentSize<HTMLDivElement>();
+
   return (
     <article className="pr-sheet sim-paper" aria-label="Questão atual">
       <SheetHead
@@ -22,7 +25,9 @@ export function Paper({ item, index, total, selection, choose, navigate }: Props
         identity={`${item.board} ${item.year}`}
         facts={[item.subject]}
       />
-      <ItemReader key={item.id} id={item.id} selection={selection} choose={choose} />
+      <div ref={body}>
+        <ItemReader key={item.id} id={item.id} selection={selection} choose={choose} />
+      </div>
       <footer className="pr-sheet-foot sim-paging">
         <button
           className="button"

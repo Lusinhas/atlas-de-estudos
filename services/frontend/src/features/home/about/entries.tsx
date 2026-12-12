@@ -42,7 +42,8 @@ export function entries(name: string, access?: Access): Question[] {
       `Quem criou as ilustrações, as fontes e os ícones do ${name}?`,
       <>
         {`As ilustrações em traço técnico são desenhadas pelo próprio ${name}.`} As
-        fontes <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
+        fontes <a href="/fonts/jakarta/OFL.txt">Plus Jakarta Sans</a>,{" "}
+        <a href="/fonts/instrument/OFL.txt">Instrument Sans</a> e{" "}
         <a href="/fonts/schibsted/OFL.txt">Schibsted Grotesk</a> seguem a SIL Open Font
         License, e os <a href="/icons/LICENSE.txt">ícones do IBM Carbon</a>, a licença
         Apache 2.0.

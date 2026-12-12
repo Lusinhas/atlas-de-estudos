@@ -11,16 +11,17 @@
   }
 }
 
-@media (min-width: 721px) {
-  @supports (anchor-name: --filters) {
+@media (min-width: 721px) and (min-height: 615px) {
+  @supports (position-area: bottom span-all) {
     .filters-sheet {
       position: fixed;
       position-anchor: var(--anchor);
       inset: auto;
-      top: anchor(bottom);
-      left: anchor(left);
-      margin: var(--space-1) 0 0;
-      position-try-fallbacks: flip-inline, flip-block;
+      position-area: bottom span-all;
+      justify-self: anchor-center;
+      margin: var(--space-2) var(--space-3);
+      max-height: min(36rem, 100% - var(--space-4));
+      position-try: most-height flip-block;
     }
   }
 }
@@ -74,7 +75,18 @@
     }
   }
 
+  .filters-sheet-foot {
+    padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  }
+
   .filters-sheet-foot > * {
     flex: 1 1 0;
+  }
+}
+
+@media (forced-colors: active) {
+  .filters-choice:has(> input:checked) {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
   }
 }

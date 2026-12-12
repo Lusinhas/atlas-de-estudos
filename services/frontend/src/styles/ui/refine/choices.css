@@ -1,0 +1,97 @@
+.filters-choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: var(--control-height);
+  padding: var(--space-1) var(--space-3);
+  background: var(--surface);
+  color: var(--text-soft);
+  font: var(--weight-medium) var(--size-label) / 1.3 var(--font-ui);
+  cursor: pointer;
+  transition:
+    background-color var(--tint-time) var(--ease-out),
+    color var(--tint-time) var(--ease-out);
+}
+
+.filters-choice[data-multiple] {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+}
+
+.filters-choice:hover {
+  color: var(--text);
+  background: var(--overlay);
+}
+
+.filters-choice:has(> input:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+
+.filters-choice:has(> input:checked) {
+  color: var(--choice-ink);
+  font-weight: var(--weight-strong);
+}
+
+:is(.filters-choices, .filters-list) > .filters-choice:has(:checked) {
+  background: var(--choice);
+}
+
+.filters-choice > input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+.filters-choice .filters-label {
+  flex: 0 1 auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.filters-choice > .icon {
+  flex: none;
+  opacity: 0;
+  transition:
+    width var(--duration-base) var(--ease-out),
+    margin var(--duration-base) var(--ease-out),
+    opacity var(--duration-quick) var(--ease-out);
+}
+
+.filters-list .icon {
+  order: 1;
+  margin-left: auto;
+}
+
+.filters-pair .icon {
+  width: 0;
+}
+
+.filters-choice :checked + .icon {
+  width: 16px;
+  opacity: 1;
+}
+
+.filters-pair :checked + .icon {
+  margin-inline-end: 6px;
+}
+
+.filters-choice[data-multiple] > .icon {
+  margin-inline-end: var(--space-2);
+  padding: 1px;
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  color: transparent;
+  opacity: 1;
+  transition: color var(--tint-time) var(--ease-out);
+}
+
+.filters-choice[data-multiple] :checked + .icon {
+  border-color: var(--choice-line);
+  background: var(--choice);
+  color: var(--choice-ink);
+}

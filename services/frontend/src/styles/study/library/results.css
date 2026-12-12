@@ -1,3 +1,14 @@
+.st-results {
+  display: grid;
+  gap: var(--gap-box);
+  min-width: 0;
+}
+
+.st-results:focus,
+.st-box:focus {
+  outline: none;
+}
+
 .st-paging {
   display: flex;
   flex-wrap: wrap;

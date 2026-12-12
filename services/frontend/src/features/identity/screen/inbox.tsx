@@ -10,6 +10,7 @@ interface InstructionsProps {
   required: boolean;
 }
 
+const missing = "Não encontrou a mensagem? Confira as pastas de spam e de promoções.";
 const resent =
   "Se o endereço ainda precisar de confirmação, você receberá outra mensagem.";
 const pending =
@@ -22,9 +23,13 @@ export function Inbox({ login, recipient }: { login: string; recipient?: string 
 
   return (
     <IdentityPanel
+      icon="mailed"
       title="Confira seu e-mail"
       back={login}
-      description={guidance(shortName)}
+      description={
+        `Abra a mensagem do ${shortName} e siga o link para confirmar seu endereço. ` +
+        "O link é válido por 30 minutos."
+      }
     >
       {recipient && (
         <dl className="fact identity-recipient">
@@ -32,15 +37,12 @@ export function Inbox({ login, recipient }: { login: string; recipient?: string 
           <dd>{recipient}</dd>
         </dl>
       )}
-      {recipient && <Resend recipient={recipient} />}
+      {recipient ? (
+        <Resend recipient={recipient} />
+      ) : (
+        <p className="identity-lead">{missing}</p>
+      )}
     </IdentityPanel>
-  );
-}
-
-function guidance(name: string) {
-  return (
-    `Abra a mensagem do ${name} e siga o link para confirmar seu endereço. ` +
-    "O link é válido por 30 minutos."
   );
 }
 
@@ -93,6 +95,6 @@ function steps(name: string) {
   return [
     `Abra a mensagem “${name}: confirme seu e-mail”, enviada no cadastro.`,
     "Siga o link da mensagem. Ele vale por 30 minutos.",
-    "Não encontrou a mensagem? Confira as pastas de spam e de promoções.",
+    missing,
   ];
 }

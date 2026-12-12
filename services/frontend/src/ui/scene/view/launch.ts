@@ -77,6 +77,7 @@ export class Launch {
     const stop = await play?.(this.canvas, this.settings, keep).catch(() => undefined);
 
     if (this.active) {
+      this.canvas.toggleAttribute("data-failed", !stop);
       this.stop = stop;
     } else {
       stop?.();

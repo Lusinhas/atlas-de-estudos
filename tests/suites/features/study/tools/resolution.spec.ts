@@ -44,4 +44,13 @@ test("o leitor mantém a resolução, as seções da trilha e as anotações da 
   );
   await (hasTouch ? useCompact(trail) : useSections(page, trail));
   await useNotes(page);
+  await page.keyboard.press("Escape");
+  await page.setViewportSize({ width: 320, height: 800 });
+  await trail.getByRole("link", { name: /^Exercícios/ }).click();
+  const title = page.locator(".st-stage-name");
+  await expect(title).toHaveText("Exercícios");
+  await expect(page.locator(".st-count")).toHaveText("1");
+  await expect
+    .poll(() => title.evaluate((node) => node.scrollWidth - node.clientWidth))
+    .toBe(0);
 });

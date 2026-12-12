@@ -18,7 +18,7 @@
 
 .st-text {
   display: grid;
-  gap: 2px;
+  gap: var(--space-1);
   min-width: 0;
 }
 
@@ -69,10 +69,10 @@
   justify-self: start;
   width: 28px;
   height: 28px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--area-line);
   border-radius: var(--radius-m);
-  background: var(--sunken);
-  color: var(--text-soft);
+  background: var(--area-surface);
+  color: var(--area-solid);
   font: var(--weight-strong) var(--size-label) / 1 var(--font-ui);
   font-variant-numeric: tabular-nums;
   transition: background-color var(--tint-time) var(--ease-out);
@@ -80,6 +80,7 @@
 
 [open] > summary .st-marker {
   background: var(--surface);
+  box-shadow: var(--depth-key);
 }
 
 [data-unit] > summary .st-marker {

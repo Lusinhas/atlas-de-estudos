@@ -33,10 +33,19 @@
     z-index: 1;
   }
 
+  :root:active-view-transition-type(atlas-theme) * {
+    --tint-time: 0s;
+  }
+
   :root:active-view-transition-type(atlas-theme)::view-transition-old(root),
   :root:active-view-transition-type(atlas-theme)::view-transition-new(root) {
-    animation-duration: var(--duration-slow);
-    animation-timing-function: var(--ease-in-out);
+    animation: none;
+    mix-blend-mode: normal;
+  }
+
+  :root:active-view-transition-type(atlas-theme)::view-transition-new(root) {
+    animation: ink-spread calc(var(--duration-page) + var(--duration-base))
+      var(--ease-in-out) both;
   }
 
   ::view-transition-old(atlas-page) {
@@ -106,5 +115,15 @@
   from {
     opacity: 0;
     translate: 0 var(--space-2);
+  }
+}
+
+@keyframes ink-spread {
+  from {
+    clip-path: circle(0 at var(--theme-origin, center));
+  }
+
+  to {
+    clip-path: circle(var(--theme-radius, 150vmax) at var(--theme-origin, center));
   }
 }

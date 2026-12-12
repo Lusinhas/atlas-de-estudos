@@ -27,6 +27,9 @@ export function FilterSheet(props: SheetProps) {
     >
       <header className="filters-sheet-head">
         <h2 id={`${sheet}-titulo`}>
+          <span className="filters-mark">
+            <Icon name="adjust" size={20} />
+          </span>
           <span className="filters-phone">Filtros</span>
           <span className="filters-desk">{props.moreTitle ?? "Mais filtros"}</span>
         </h2>
@@ -37,7 +40,7 @@ export function FilterSheet(props: SheetProps) {
           popoverTargetAction="hide"
           aria-label="Fechar filtros"
         >
-          <Icon name="close" size={16} />
+          <Icon name="close" size={20} />
         </button>
       </header>
       <div className="filters-sheet-body">
@@ -54,10 +57,12 @@ export function FilterSheet(props: SheetProps) {
           data-filter-reset
           data-filter-key="sheet-reset"
         >
+          <Icon name="refresh" size={16} />
           Limpar
         </a>
         <button type="submit" className="button primary">
-          Aplicar
+          <Icon name="check" size={18} />
+          Aplicar filtros
         </button>
       </footer>
     </div>

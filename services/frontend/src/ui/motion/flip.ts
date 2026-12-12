@@ -8,6 +8,13 @@ export function flip(elements: Iterable<HTMLElement>, change: () => void) {
     [...elements].map((element) => [element, element.getBoundingClientRect()]),
   );
 
+  for (const element of before.keys()) {
+    element
+      .getAnimations()
+      .find((animation) => animation.id === id)
+      ?.cancel();
+  }
+
   change();
 
   if (reducedMotion()) {
@@ -32,10 +39,6 @@ function slide(element: HTMLElement, rect: DOMRect) {
     return;
   }
 
-  element
-    .getAnimations()
-    .find((animation) => animation.id === id)
-    ?.cancel();
   element.animate([{ translate: `${x}px ${y}px` }, { translate: "0 0" }], {
     id,
     duration: motionDuration("--duration-base", 180),

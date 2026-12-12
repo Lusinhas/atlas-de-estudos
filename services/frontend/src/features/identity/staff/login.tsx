@@ -10,6 +10,7 @@ export function Login() {
 export function StaffPanel({ done }: { done: () => void }) {
   return (
     <IdentityPanel
+      icon="shield"
       title="Acesso da equipe"
       description="Entre para revisar e publicar o material da plataforma."
     >

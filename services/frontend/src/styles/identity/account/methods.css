@@ -55,11 +55,6 @@
   height: 48px;
 }
 
-.setting-themes {
-  min-width: 18rem;
-  margin: 0;
-}
-
 .setting-motion {
   min-width: 13.5rem;
 }
@@ -92,7 +87,6 @@
     grid-column: 1 / -1;
   }
 
-  .setting-themes,
   .setting-motion {
     width: 100%;
     min-width: 0;

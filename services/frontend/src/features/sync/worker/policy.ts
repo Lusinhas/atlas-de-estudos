@@ -40,6 +40,7 @@ export const resources = [
   "/math/katex.min.css",
   "/fonts/instrument/normal.woff2",
   "/fonts/schibsted/normal.woff2",
+  "/fonts/jakarta/normal.woff2",
 ];
 
 const iconLink = /<link rel="(?:icon|apple-touch-icon)" href="([^"]+)"/g;

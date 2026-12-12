@@ -21,19 +21,56 @@ test("a folha da questão nomeia as alternativas e mostra o gabarito uma vez", a
   await expect(options.getByRole("radio", { name: /B Dois Gabarito/ })).toBeVisible();
 });
 
-test("as ações da questão ficam numa linha a 1024 px", async ({ page, site }, {
+test("a dica acompanha a escolha sem deslocar as ações", async ({ page, site }, {
   project,
 }) => {
-  test.skip(project.name === "celular", "A linha única vale para o computador.");
-  await page.setViewportSize({ width: 1024, height: 800 });
+  const width = project.name === "celular" ? 320 : 1024;
+  await page.setViewportSize({ width, height: 800 });
   await page.goto(`${site.origin}/questoes/${question}`);
+  await page.evaluate(() => document.fonts.ready);
   const actions = page.locator(".pr-answer-actions");
-  const submit = actions.getByRole("button", { name: "Registrar resposta" });
-  const enter = actions.getByRole("link", { name: "Entrar para salvar" });
+  const submit = actions.getByRole("button");
+  await expect(submit).toHaveAccessibleName("Registrar resposta");
+  const entry = actions.getByRole("link", { name: "Entrar para salvar" });
 
-  await expect(enter).toBeVisible();
-  const [first, last] = await Promise.all([submit.boundingBox(), enter.boundingBox()]);
+  await expect(submit).toBeDisabled();
+  await expect(submit).toHaveAccessibleDescription("Marque uma alternativa.");
+  const before = await actions.evaluate((bar) => bar.clientHeight);
+  await expect(entry).toBeVisible();
+  const [first, last] = await Promise.all([submit.boundingBox(), entry.boundingBox()]);
   expect(Math.abs((first?.y ?? 0) - (last?.y ?? 0))).toBeLessThanOrEqual(1);
+
+  await page.getByRole("radio", { name: /B Dois/ }).check();
+  await expect(submit).toBeEnabled();
+  await expect(submit).toHaveAccessibleDescription("Alternativa B marcada");
+  const after = await actions.evaluate(async (bar) => {
+    await Promise.all(bar.getAnimations().map((motion) => motion.finished));
+    return bar.clientHeight;
+  });
+  expect(after).toEqual(before);
+
+  await submit.click();
+  await expect(actions.getByRole("link", { name: "Entre", exact: true })).toBeVisible();
+  await expect(entry).toHaveCount(0);
+  await page.getByRole("radio", { name: /A Um/ }).check();
+  await expect(submit).toHaveAccessibleDescription("Alternativa A marcada");
+  await expect(entry).toBeVisible();
+});
+
+test("a questão única reúne a posição e a volta ao banco", async ({ page, site }) => {
+  await page.goto(`${site.origin}/questoes/${question}`);
+  const step = page.getByRole("navigation", { name: "Próximo passo" });
+  const back = step.getByRole("link", { name: "Voltar ao banco" });
+  await expect(back).toHaveAttribute("href", `/questoes#q-${question}`);
+  await expect(step.getByText("Questão 1 de 1 no banco")).toBeVisible();
+
+  const header = await step.locator("header").boundingBox();
+  const link = await back.boundingBox();
+  if ((page.viewportSize()?.width ?? 0) > 720) {
+    expect(Math.abs((header?.y ?? 0) - (link?.y ?? 0))).toBeLessThan(6);
+  } else {
+    expect(link?.width).toBeGreaterThan(((await step.boundingBox())?.width ?? 0) * 0.8);
+  }
 });
 
 test("no celular, as ações dos painéis da questão ocupam a largura toda", async ({

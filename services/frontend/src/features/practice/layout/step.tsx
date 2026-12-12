@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Icon } from "~/ui/elements";
 
 interface StepProps {
+  icon?: string;
   detail?: ReactNode;
   children: ReactNode;
 }
@@ -13,10 +14,15 @@ interface MoveProps {
   icon?: string;
 }
 
-export function NextStep({ detail, children }: StepProps) {
+export function NextStep({ detail, icon, children }: StepProps) {
   return (
-    <nav className="pr-panel pr-next" aria-labelledby="proximo-passo">
+    <nav
+      className="pr-panel pr-next"
+      aria-labelledby="proximo-passo"
+      data-compact={!!icon || undefined}
+    >
       <header className="sheet-head">
+        {icon && <Icon name={icon} size={22} />}
         <h2 id="proximo-passo">Próximo passo</h2>
         {detail && <p>{detail}</p>}
       </header>

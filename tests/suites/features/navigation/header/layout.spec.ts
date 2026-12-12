@@ -57,3 +57,32 @@ test("o título da página ocupa a coluna antes de quebrar a linha", async ({ pa
     expect(lines, path).toBe(1);
   }
 });
+
+test("o painel do trilho distingue a página e cabe em janelas baixas", async ({
+  page,
+  hasTouch,
+}) => {
+  test.skip(hasTouch, "A gaveta do celular mantém os links na coluna.");
+  await page.setViewportSize({ width: 1100, height: 354 });
+  await page.goto("/provas");
+  const nav = page.getByRole("navigation", { name: "Seções de estudo" });
+  const exams = nav.getByRole("button", { name: "Subseções de Provas" });
+  const training = nav.getByRole("button", { name: "Subseções de Treinos" });
+
+  await exams.click();
+  const archive = nav.getByRole("link", { name: "Arquivo de provas" });
+  await expect(archive).toHaveAttribute("aria-current", "page");
+  await expect(archive.locator('[data-glyph="check"]')).toBeVisible();
+  await expect(nav.locator(".side-sub-title", { hasText: "Provas" })).toBeVisible();
+
+  await training.click();
+  await expect(archive).toBeHidden();
+  const panel = nav.locator(".side-group[data-flyout] .side-sub-wrap");
+  await expect(panel).toBeInViewport({ ratio: 1 });
+  await expect(panel.getByRole("link")).toHaveCount(2);
+  const last = panel.getByRole("link", { name: "Estratégias de prova" });
+  await last.hover();
+  await expect(last.locator('[data-glyph="arrow"]')).toHaveCSS("opacity", "1");
+  await page.keyboard.press("Escape");
+  await expect(training).toBeFocused();
+});

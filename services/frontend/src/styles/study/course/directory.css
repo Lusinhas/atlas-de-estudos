@@ -30,7 +30,7 @@
 }
 
 .st-directory[open] > summary {
-  background: var(--sunken);
+  background: var(--area-head);
   box-shadow: 0 1px 0 var(--line);
 }
 

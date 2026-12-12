@@ -40,6 +40,7 @@ export function Runner({ catalog, owner }: { catalog: Catalog; owner: string }) 
 export function SetupHead() {
   return (
     <Head
+      cover="clock"
       title="Simulados"
       description="Monte uma prova com questões do acervo, responda no tempo escolhido e confira a correção."
     />

@@ -2,6 +2,7 @@
 @import "~/styles/practice/base/kit.css";
 @import "~/styles/practice/base/reading.css";
 @import "~/styles/practice/layout/panel.css";
+@import "~/styles/practice/layout/compact.css";
 @import "~/styles/practice/layout/rail.css";
 @import "~/styles/practice/controls/filters.css";
 @import "~/styles/practice/catalog/lists.css";
@@ -14,6 +15,7 @@
 @import "~/styles/practice/document/context.css";
 @import "~/styles/practice/document/source.css";
 @import "~/styles/practice/response/controls.css";
+@import "~/styles/practice/response/actions.css";
 @import "~/styles/practice/response/feedback.css";
 @import "~/styles/practice/response/sum.css";
 @import "~/styles/practice/coaching/hints.css";
@@ -21,6 +23,7 @@
 @import "~/styles/practice/coaching/solution.css";
 @import "~/styles/practice/coaching/explanation.css";
 @import "~/styles/practice/setup/form.css";
+@import "~/styles/practice/setup/pace.css";
 @import "~/styles/practice/setup/quantity.css";
 @import "~/styles/practice/setup/timer.css";
 @import "~/styles/practice/simulation/session.css";

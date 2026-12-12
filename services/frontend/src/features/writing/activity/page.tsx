@@ -50,7 +50,17 @@ function Material({ section }: { section: (typeof content.sections)[number] }) {
 
   return (
     <Sheet kind="instruction" title={section.heading}>
-      <div className="rich">{paragraphs}</div>
+      <div className="wr-assignment">
+        <section>
+          <h4>Situação</h4>
+          <div className="rich">{paragraphs}</div>
+        </section>
+        <section className="wr-task">
+          <h4>Sua tarefa</h4>
+          <p>{section.task}</p>
+        </section>
+        <h4>O que incluir no texto</h4>
+      </div>
       <ol className="wr-prompts" type="a">
         {section.prompts.map((text) => (
           <li key={text}>{text}</li>

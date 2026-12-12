@@ -81,6 +81,7 @@ export function Draft({ id, title, path, copy: requested, showCopy }: DraftProps
       <label className="wr-draft-field">
         <span className="visually-hidden">Texto da redação</span>
         <textarea
+          className="ruled-paper"
           id="rascunho"
           value={draft.text}
           readOnly={draft.saved === null && !draft.visitor}

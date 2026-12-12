@@ -1,9 +1,8 @@
 import { expect } from "@playwright/test";
 import { signInManager } from "~/platform/accounts";
+import { token } from "~/platform/browser";
 import { test } from "~/platform/hosting/site";
 import { mark, shortcut } from "./marks";
-
-const current = ["rgb(231, 231, 227)", "rgb(24, 25, 27)"];
 
 test("sem sessão, a barra ou o pé do menu oferecem a entrada e escondem o caderno pessoal", async ({
   page,
@@ -77,5 +76,8 @@ test("com sessão, o atalho do caderno conserva o nome e mostra o rótulo quando
   await expect(page).toHaveURL(/\/caderno$/);
   const reached = await shortcut(page, name);
   await expect(reached).toHaveAttribute("aria-current", "page");
-  expect(await mark(reached)).toEqual(current);
+  expect(await mark(reached)).toEqual([
+    await token(page, "--nav-current"),
+    await token(page, "--text"),
+  ]);
 });

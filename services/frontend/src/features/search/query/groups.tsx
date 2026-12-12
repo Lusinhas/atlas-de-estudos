@@ -16,6 +16,7 @@ export function Groups({ results, term }: { results: Result[]; term: string }) {
         <section
           key={kind.key}
           className="sheet search-group"
+          data-area={kind.section}
           aria-labelledby={`busca-${kind.key}`}
         >
           <header className="sheet-head">

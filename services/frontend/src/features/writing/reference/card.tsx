@@ -6,6 +6,9 @@ export function ReferenceCard({ item }: { item: Reference }) {
   return (
     <details className="disclosure wr-ref" data-panel-colors>
       <summary>
+        <span className="pr-row-mark">
+          <Icon name="bookmark" size={20} />
+        </span>
         <span className="wr-ref-title">
           <strong>{item.name}</strong>
           {item.author && (

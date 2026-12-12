@@ -15,7 +15,11 @@ interface HeadProps {
 }
 
 const summary = "Aulas, questões comentadas e provas dos vestibulares brasileiros.";
-const fonts = ["/fonts/instrument/normal.woff2", "/fonts/schibsted/normal.woff2"];
+const fonts = [
+  "/fonts/instrument/normal.woff2",
+  "/fonts/schibsted/normal.woff2",
+  "/fonts/jakarta/normal.woff2",
+];
 const transitions =
   "@media (prefers-reduced-motion: no-preference) {" +
   " @view-transition { navigation: auto; types: atlas-navigation; } }";

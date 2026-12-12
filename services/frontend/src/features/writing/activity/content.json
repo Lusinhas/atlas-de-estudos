@@ -5,9 +5,9 @@
     {
       "heading": "Orientação de escrita",
       "paragraphs": [
-        "Imagine que você integra a associação de moradores de um bairro. Foi anunciada a abertura de um clube de tiro perto da escola. Na saída das aulas, famílias começaram a perguntar quem avaliará os efeitos dessa mudança e como poderão ser ouvidas. A associação reservou o salão comunitário para discutir o assunto.",
-        "Redija, em nome da associação, uma convocação que será divulgada no mural do bairro e no grupo de mensagens dos moradores. O texto deve dar às pessoas uma razão para comparecer e deixar claro o que poderão decidir na reunião."
+        "Imagine que você integra a associação de moradores de um bairro. Foi anunciada a abertura de um clube de tiro perto da escola. Na saída das aulas, famílias começaram a perguntar quem avaliará os efeitos dessa mudança e como poderão ser ouvidas. A associação reservou o salão comunitário para discutir o assunto."
       ],
+      "task": "Redija, em nome da associação, uma convocação que será divulgada no mural do bairro e no grupo de mensagens dos moradores. O texto deve dar às pessoas uma razão para comparecer e deixar claro o que poderão decidir na reunião.",
       "prompts": [
         "Apresente o motivo da reunião e explique por que a situação também interessa a quem não tem filhos na escola.",
         "Defenda, com um argumento apoiado na coletânea, uma maneira de proteger a comunidade que vá além de ampliar a presença de armas.",

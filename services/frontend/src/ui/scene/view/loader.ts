@@ -6,7 +6,12 @@ const claimed = new WeakSet<HTMLCanvasElement>();
 export function watch(frame: HTMLElement, settings: Settings): Stop {
   const canvas = frame.querySelector("canvas");
 
-  if (!canvas || claimed.has(canvas) || !supported()) {
+  if (!canvas || claimed.has(canvas)) {
+    return () => {};
+  }
+
+  if (!supported()) {
+    canvas.dataset.failed = "";
     return () => {};
   }
 

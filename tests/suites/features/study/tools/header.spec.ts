@@ -27,5 +27,31 @@ test("as ferramentas de leitura ficam no cabeçalho da etapa, separadas e com di
     await offline.hover();
     await expect(offline.locator(".st-tip")).toBeVisible();
     await expect(offline.locator(".st-tip")).toHaveText("Baixar para ler sem rede");
+
+    await page.setViewportSize({ width: 320, height: 800 });
+    const notes = head.locator(".st-notes-trigger");
+    await notes.hover();
+    await expect(notes.locator(".st-tip")).toBeInViewport({ ratio: 1 });
   }
+});
+
+test("a barra de leitura adapta os rótulos e mantém o menu dentro da tela", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1360, height: 900 });
+  await page.goto(routes.exercicios);
+  const tools = page.getByRole("group", { name: "Ferramentas de leitura" });
+  const offline = tools.getByRole("link", { name: "Baixar para ler sem rede" });
+  const label = offline.getByText("Baixar", { exact: true });
+  await expect(label).toBeVisible();
+
+  await page.setViewportSize({ width: 320, height: 800 });
+  await expect(label).toBeHidden();
+  await tools.getByRole("button", { name: "Tamanho do texto" }).click();
+  await expect(tools.getByRole("group", { name: "Tamanho do texto" })).toBeInViewport({
+    ratio: 1,
+  });
+  await page.keyboard.press("Escape");
+  await offline.click();
+  await expect(page).toHaveURL(/\/caderno\/sem-rede\?aula=/);
 });

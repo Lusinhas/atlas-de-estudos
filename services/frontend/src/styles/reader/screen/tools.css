@@ -1,26 +1,57 @@
-.st-tools {
+.st-download {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-1);
 }
 
-.st-tool {
-  position: relative;
+.st-download:not(:first-child)::before,
+.st-download::after {
+  content: "";
+  height: var(--space-5);
+  border-inline-end: 1px solid var(--line);
 }
 
-.st-tool.square {
-  width: var(--control-compact);
+.st-tool.quiet {
+  --button-ink: var(--text);
+  min-width: var(--control-compact);
+  gap: 6px;
+  padding-inline: var(--space-2);
+  font-size: var(--size-label);
 }
 
-.st-tool > .icon {
-  color: var(--text-soft);
+.st-tool.quiet:has(+ :popover-open) {
+  --button-ink: var(--area-solid);
+  --button-surface: var(--area-surface);
+  --button-line: var(--area-line);
+}
+
+@container stage-head (width < 28rem) {
+  .st-download-label {
+    display: none;
+  }
+}
+
+.st-notes-trigger {
+  anchor-name: --st-notes;
+}
+
+@container stage-head (width < 23rem) {
+  .st-notes-label {
+    display: none;
+  }
+}
+
+@container stage-head (width >= 23rem) {
+  .st-notes-trigger > .st-tip {
+    display: none;
+  }
 }
 
 .st-tip {
   position: absolute;
   z-index: 3;
   top: calc(100% + var(--space-2));
-  left: 0;
+  right: 0;
   width: max-content;
   max-width: 16rem;
   padding: var(--space-2) var(--space-3);
@@ -42,11 +73,6 @@
     visibility 0s var(--duration-quick);
 }
 
-.st-tools .st-tip {
-  right: 0;
-  left: auto;
-}
-
 .st-tool:hover > .st-tip,
 .st-tool:focus-visible > .st-tip {
   opacity: 1;
@@ -58,7 +84,7 @@
     visibility 0s;
 }
 
-.st-size-trigger:has(+ :popover-open) > .st-tip {
+.st-tool:has(+ :popover-open) > .st-tip {
   opacity: 0;
   visibility: hidden;
 }

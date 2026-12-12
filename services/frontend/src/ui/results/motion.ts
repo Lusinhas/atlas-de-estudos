@@ -10,8 +10,14 @@ export function animateRows(rows: Element[], entering: boolean, signal: AbortSig
 
   const hidden = { opacity: 0, transform: `translateY(${entering ? 6 : -3}px)` };
   const timing = motion(entering);
-  const animations = rows.map((row) =>
-    row.animate(entering ? [hidden, visible] : [visible, hidden], timing),
+  const stagger = entering ? motionDuration("--stagger", 24) : 0;
+  const animations = rows.map((row, index) =>
+    row.animate(entering ? [hidden, visible] : [visible, hidden], {
+      ...timing,
+      id: "atlas-row",
+      fill: "backwards",
+      delay: Math.min(index, 5) * stagger,
+    }),
   );
   const cancel = () => {
     for (const animation of animations) {

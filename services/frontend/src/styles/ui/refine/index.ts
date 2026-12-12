@@ -1,4 +1,4 @@
 import "./sheet.css";
 import "./groups.css";
-import "./chips.css";
+import "./choices.css";
 import "./place.css";

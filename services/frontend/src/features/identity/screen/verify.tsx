@@ -29,6 +29,8 @@ export function Verify({ login, required }: VerifyProps) {
 
   return (
     <IdentityPanel
+      icon={done ? "check" : "mail"}
+      confirmed={done}
       title={done ? "E-mail confirmado" : "Verificar e-mail"}
       back={token ? login : undefined}
       step={step}
