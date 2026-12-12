@@ -96,8 +96,8 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [removal.spec.ts](../../tests/suites/features/entry/records/removal.spec.ts) — Confere que a exclusão de um registro pede confirmação e pode ser cancelada.
         - [search.spec.ts](../../tests/suites/features/entry/records/search.spec.ts) — Confere que a equipe busca uma aula, registra uma instituição e confere a auditoria.
       - **scenes/**
-        - [frames.ts](../../tests/suites/features/entry/scenes/frames.ts) — Localiza a cena de abertura do Início e simula a perda e a recuperação do contexto WebGL.
-        - [opening.spec.ts](../../tests/suites/features/entry/scenes/opening.spec.ts) — Confere que a abertura entra numa duração de página sem deslocar o conteúdo; que o renderizador só é baixado quando uma cena entra na tela; que as cenas da página nova só desenham depois da troca de página; que com movimento reduzido, a abertura e as cenas ficam paradas.
+        - [frames.ts](../../tests/suites/features/entry/scenes/frames.ts) — Localiza a abertura, simula a perda e a recuperação do contexto WebGL e registra o fim da transição e o primeiro desenho da cena observada.
+        - [opening.spec.ts](../../tests/suites/features/entry/scenes/opening.spec.ts) — Confere o movimento e a estabilidade da abertura, o carregamento sob demanda e o movimento reduzido. Usa uma trilha com uma calculadora 3D cadastrada para verificar que a cena só aparece após a transição de página.
         - [pause.spec.ts](../../tests/suites/features/entry/scenes/pause.spec.ts) — Confere que a pilha de livros estática e os ícones aparecem sem WebGL no espaço das cenas, que os livros voltam depois da recuperação do contexto 3D e que o botão pausa as cenas e lembra a escolha.
       - **sections/**
         - [conflict.spec.ts](../../tests/suites/features/entry/sections/conflict.spec.ts) — Confere que um conflito ao salvar recarrega as seções e explica o que mudou.

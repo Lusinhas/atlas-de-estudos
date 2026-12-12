@@ -13,3 +13,26 @@ export async function interrupt(canvas: Locator, fallback: Locator) {
   await context.evaluate((extension) => extension?.restoreContext());
   await context.dispose();
 }
+
+export function recordScenes(selector: string) {
+  const scenes = { finished: 0, ready: 0 };
+  const keep = () => sessionStorage.setItem("test:scenes", JSON.stringify(scenes));
+
+  window.addEventListener("pagereveal", ({ viewTransition }) => {
+    void viewTransition?.finished.then(() => {
+      scenes.finished = performance.now();
+      keep();
+    });
+  });
+  new MutationObserver((_, observer) => {
+    if (document.querySelector(selector)) {
+      observer.disconnect();
+      scenes.ready = performance.now();
+      keep();
+    }
+  }).observe(document, {
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-ready"],
+  });
+}

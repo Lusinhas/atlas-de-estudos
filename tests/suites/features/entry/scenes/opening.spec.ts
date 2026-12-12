@@ -1,5 +1,6 @@
-import { expect, type Page, test } from "@playwright/test";
-import { hero } from "./frames";
+import { expect, type Page } from "@playwright/test";
+import { test } from "~/platform/hosting/site";
+import { hero, recordScenes } from "./frames";
 
 test.use({ reducedMotion: "no-preference" });
 
@@ -36,14 +37,21 @@ test("o renderizador só é baixado quando uma cena entra na tela", async ({ pag
 
 test("as cenas da página nova só desenham depois da troca de página", async ({
   page,
+  site,
 }) => {
-  await page.goto("/treinos/estrategias");
-  await page.addInitScript(recordScenes);
+  const db = await site.host.getD1Database("DB", "atlas-backend");
+  await db
+    .prepare("UPDATE courses SET icon_preset = 'calculator' WHERE slug = 'matematica'")
+    .run();
+
+  const ready = '[data-emblem="calculator"] .scene canvas[data-ready]';
+  await page.goto(`${site.origin}/treinos/estrategias`);
+  await page.addInitScript(recordScenes, ready);
 
   const sections = page.getByRole("navigation", { name: "Seções dos treinos" });
 
   await sections.getByRole("link", { name: "Treinos por disciplina" }).click();
-  await expect(page.locator(".scene canvas[data-ready]").first()).toBeAttached();
+  await expect(page.locator(ready)).toBeAttached();
   const stored = await page.evaluate(() => sessionStorage.getItem("test:scenes"));
   const scenes = JSON.parse(stored ?? "null");
 
@@ -61,29 +69,6 @@ test("com movimento reduzido, a abertura e as cenas ficam paradas", async ({
   await expect(page.locator(hero)).toHaveAttribute("data-ready", "");
   await expect(page.locator(hero)).not.toHaveAttribute("data-moving");
 });
-
-function recordScenes() {
-  const scenes = { finished: 0, ready: 0 };
-  const keep = () => sessionStorage.setItem("test:scenes", JSON.stringify(scenes));
-
-  window.addEventListener("pagereveal", ({ viewTransition }) => {
-    void viewTransition?.finished.then(() => {
-      scenes.finished = performance.now();
-      keep();
-    });
-  });
-  new MutationObserver((_, observer) => {
-    if (document.querySelector(".scene canvas[data-ready]")) {
-      observer.disconnect();
-      scenes.ready = performance.now();
-      keep();
-    }
-  }).observe(document, {
-    subtree: true,
-    attributes: true,
-    attributeFilter: ["data-ready"],
-  });
-}
 
 function entrance(page: Page) {
   return page.locator(".welcome-stage, .welcome-copy > *").evaluateAll((nodes) =>
