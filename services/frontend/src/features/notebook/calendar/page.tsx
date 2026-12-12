@@ -20,7 +20,7 @@ export function Calendar() {
     rows.find((row) => row.collection === "answer" && row.recordId === id);
   const start = due[0] && (
     <a className="button primary" href={`/questoes/${encodeURIComponent(due[0].id)}`}>
-      <Icon name="play" size={16} />
+      <Icon name="play" size={20} />
       Começar revisão de hoje ({due.length})
     </a>
   );

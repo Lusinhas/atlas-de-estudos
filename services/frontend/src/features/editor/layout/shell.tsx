@@ -61,7 +61,7 @@ function Actions({ state }: { state: EditorState }) {
         />
       )}
       <a className="button primary" href={createHref(state.section as Section)}>
-        <Icon name="plus" size={16} />
+        <Icon name="plus" size={20} />
         Criar registro
       </a>
     </>

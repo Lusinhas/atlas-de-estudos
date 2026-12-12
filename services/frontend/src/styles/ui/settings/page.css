@@ -6,9 +6,9 @@
 .settings-head {
   display: flex;
   flex-wrap: wrap;
-  align-items: end;
+  align-items: center;
   justify-content: space-between;
-  gap: var(--gap-stack) var(--space-6);
+  gap: var(--space-4) var(--space-6);
   margin-bottom: var(--gap-page);
   padding: var(--pad-box);
   border: 1px solid var(--line-strong);
@@ -19,6 +19,7 @@
 
 .settings-head-copy {
   display: grid;
+  flex: 1 1 18rem;
   gap: var(--space-2);
   min-width: 0;
 }
@@ -36,7 +37,16 @@
 .settings-head-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: 100%;
+}
+
+.settings-head-actions > .button {
+  min-height: 44px;
   gap: var(--space-2);
+  padding: var(--space-2) min(2.5vw, var(--space-4));
+  white-space: normal;
 }
 
 .settings-section {

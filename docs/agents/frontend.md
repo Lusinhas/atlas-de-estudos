@@ -210,7 +210,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 
 - [index.ts](../../services/frontend/src/features/editor/controls/index.ts) — Reúne os controles de formulário e a marca de situação compartilhados pelas telas editoriais.
 - [mark.tsx](../../services/frontend/src/features/editor/controls/mark.tsx) — Mostra a situação de um registro ou de uma conta em texto neutro: a concluída com a marca cinza de confirmação sobre o tom de seleção, a pendente com um círculo vazio e só a conta desativada em vermelho, com o ícone de alerta.
-- [field.tsx](../../services/frontend/src/features/editor/controls/field.tsx) — Associa rótulo, controle, dica e erro em um campo `.field` com identificadores estáveis. O erro aparece logo abaixo do controle, que fica marcado como inválido e descrito pela dica e pela mensagem.
+- [field.tsx](../../services/frontend/src/features/editor/controls/field.tsx) — Associa rótulo, controle, dica e erro em um campo `.field` com identificadores estáveis. Aceita uma referência ao campo para devolver o foco e vincula a mensagem de erro ao controle inválido.
 - [select.tsx](../../services/frontend/src/features/editor/controls/select.tsx) — Monta as listas de formato, publicação, categoria e disciplina e o seletor de cargo, preservando valores importados fora das opções.
 - [choices.tsx](../../services/frontend/src/features/editor/controls/choices.tsx) — Edita as alternativas numa lista em que cada linha tem a tecla da letra, o campo marcado como **Opcional** e o rádio **Correta**, que marca o gabarito na própria linha e grava a escolha no campo `answer`. Abaixo da lista, oferece **Sem gabarito** e, quando o gabarito importado não corresponde a nenhuma letra, **Manter o gabarito importado**.
 
@@ -248,7 +248,7 @@ As folhas de estilo, os scripts de compilação e os testes de unidade têm inve
 - [index.ts](../../services/frontend/src/features/editor/icons/index.ts) — Expõe o seletor de ícone, o estado inicial, a conversão em campos da API, o resumo em português e o envio da imagem própria.
 - [choice.ts](../../services/frontend/src/features/editor/icons/choice.ts) — Lê a escolha gravada, converte o formulário em `iconPreset` e `iconAssetId`, enviando o novo campo e anulando o outro na troca, exige uma imagem enviada antes de salvar a imagem própria e conserva a prévia ao adotar a versão remota.
 - [image.ts](../../services/frontend/src/features/editor/icons/image.ts) — Confere a descrição, o formato e o tamanho da imagem antes do envio, a envia por `POST /api/admin/assets` com o arquivo e o texto alternativo e acompanha o envio em andamento e o erro de cada campo.
-- [picker.tsx](../../services/frontend/src/features/editor/icons/picker.tsx) — Agrupa num `fieldset` os botões de opção nativos dos 26 objetos 3D parados, da imagem própria e de sem ícone, guarda a escolha e a imagem enviada mesmo depois de uma gravação recusada e mostra o erro do ícone.
+- [picker.tsx](../../services/frontend/src/features/editor/icons/picker.tsx) — Reúne os 26 objetos 3D parados e as opções de imagem própria e sem ícone em um único grupo de botões de opção nativos. Marca a escolha com um visto e preserva a imagem e a seleção se a gravação falhar.
 - [upload.tsx](../../services/frontend/src/features/editor/icons/upload.tsx) — Pede o texto alternativo e o arquivo da imagem própria, mostra a prévia e indica se ela já é o ícone gravado ou ainda precisa ser salva.
 
 **[features/editor/layout/](../../services/frontend/src/features/editor/layout/)**

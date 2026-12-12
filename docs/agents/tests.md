@@ -46,7 +46,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [family.spec.ts](../../tests/suites/features/disciplines/curriculum/family.spec.ts) — Segue da tabela de categorias, pelo botão **1 disciplina**, para **Disciplinas desta categoria**, cria pelo registro uma disciplina com a categoria preenchida por `?categoria=` e, na disciplina ainda sem etapas, abre **Nova etapa nesta disciplina** com a disciplina preenchida.
       - **editor/**
         - [errors.spec.ts](../../tests/suites/features/disciplines/editor/errors.spec.ts) — Mostra o identificador inválido junto ao campo, com foco e descrição acessível, sem perder o ícone escolhido, e a exclusão recusada de uma categoria com disciplinas junto da ação, com a categoria mantida na tabela da coleção.
-        - [keyboard.spec.ts](../../tests/suites/features/disciplines/editor/keyboard.spec.ts) — Percorre o seletor de ícone com as setas, confere o contorno de foco com o token `--focus` e a escolhida com o fundo `--choice`, grava a escolha pelo teclado e mede alvos de 44 px e a grade de duas colunas sem rolagem lateral a 320 px.
+        - [keyboard.spec.ts](../../tests/suites/features/disciplines/editor/keyboard.spec.ts) — Percorre o seletor de ícone com as setas, confere o foco, o único visto e o fundo de seleção, grava a escolha pelo teclado e mede alvos de 44 px e a grade de duas colunas sem rolagem lateral a 320 px.
         - [upload.spec.ts](../../tests/suites/features/disciplines/editor/upload.spec.ts) — Valida o envio de um PNG próprio, confere o ícone na biblioteca e no treino e verifica que **Sobre o curso** exibe só o título no cabeçalho.
       - **support/**
         - [editor.ts](../../tests/suites/features/disciplines/support/editor.ts) — Entra na área editorial pela API, abre páginas hidratadas, cria registros com CSRF, localiza as opções do seletor de ícone e a exclusão, espera o endereço do registro salvo para ler o identificador e espera o desenho dos ícones 3D.
@@ -109,7 +109,7 @@ A suíte exercita as jornadas de estudo e verifica a infraestrutura dos Workers.
         - [outside.spec.ts](../../tests/suites/features/entry/staff/outside.spec.ts) — Confere que fora da área editorial, a equipe mantém a conta e o caminho de volta.
       - **team/**
         - [busy.spec.ts](../../tests/suites/features/entry/team/busy.spec.ts) — Confere que **Entrar na área editorial** troca o rótulo por **Aguarde…** sem mudar de largura e mostra a linha de espera, que para com as animações pausadas, e que o botão volta ao normal depois da recusa.
-        - [menu.spec.ts](../../tests/suites/features/entry/team/menu.spec.ts) — Abre **Criar registro** pelo teclado em uma tela baixa, alcança a última coleção, fecha pelo Escape e abre o cadastro pelo menu.
+        - [menu.spec.ts](../../tests/suites/features/entry/team/menu.spec.ts) — Abre **Criar registro** pelo teclado em uma tela baixa, alcança a última coleção, fecha pelo Escape e abre o cadastro pelo menu. Mede o alinhamento dos botões de **Categorias** no computador e no celular e acessa o novo registro.
         - [credentials.spec.ts](../../tests/suites/features/entry/team/credentials.spec.ts) — Confere que a equipe entra na instalação aberta após corrigir suas credenciais.
     - **exams/**
       - **boards/**

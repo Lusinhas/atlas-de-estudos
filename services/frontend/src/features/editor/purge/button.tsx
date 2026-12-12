@@ -36,7 +36,7 @@ export function Purge({ section, total, token }: PurgeProps) {
         aria-haspopup="dialog"
         onClick={open}
       >
-        <Icon name="trash" size={16} />
+        <Icon name="trash" size={20} />
         {label}
       </button>
       <dialog

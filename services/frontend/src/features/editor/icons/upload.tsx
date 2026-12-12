@@ -1,5 +1,5 @@
-import { useId, useRef, useState } from "react";
-import { Control, described } from "~/features/editor/controls";
+import { useRef, useState } from "react";
+import { Field } from "~/features/editor/controls";
 import { Icon } from "~/ui/elements";
 import type { Preview } from "./choice";
 import { type ImageProblem, useUpload } from "./image";
@@ -17,7 +17,6 @@ const hints = {
 };
 
 export function Upload({ token, preview, saved, accept }: UploadProps) {
-  const id = useId();
   const altInput = useRef<HTMLInputElement>(null);
   const fileInput = useRef<HTMLInputElement>(null);
   const [alt, setAlt] = useState(preview?.alt ?? "");
@@ -43,41 +42,29 @@ export function Upload({ token, preview, saved, accept }: UploadProps) {
   return (
     <div className="icon-upload">
       <Shown preview={preview} saved={saved} />
-      <Control
-        id={`${id}-alt`}
+      <Field
+        ref={altInput}
         label="Texto alternativo"
         hint={hints.alt}
         problem={message("alt")}
-      >
-        <input
-          ref={altInput}
-          id={`${id}-alt`}
-          value={alt}
-          onChange={(event) => setAlt(event.currentTarget.value)}
-          {...described(`${id}-alt`, hints.alt, message("alt"))}
-        />
-      </Control>
-      <Control
-        id={`${id}-file`}
+        value={alt}
+        onChange={(event) => setAlt(event.currentTarget.value)}
+      />
+      <Field
+        ref={fileInput}
         label="Arquivo da imagem"
         hint={hints.file}
         problem={message("file")}
-      >
-        <input
-          ref={fileInput}
-          id={`${id}-file`}
-          type="file"
-          accept="image/png,image/jpeg,image/webp"
-          {...described(`${id}-file`, hints.file, message("file"))}
-        />
-      </Control>
+        type="file"
+        accept="image/png,image/jpeg,image/webp"
+      />
       <button
         type="button"
         className="button"
         aria-disabled={upload.busy || undefined}
         onClick={submit}
       >
-        <Icon name="externalFile" size={16} />
+        <Icon name="upload" size={20} />
         <span key={upload.busy ? "busy" : "idle"} className="arrive">
           {upload.busy ? "Enviando imagem…" : "Enviar imagem"}
         </span>
@@ -97,7 +84,7 @@ function Shown({ preview, saved }: { preview?: Preview; saved: boolean }) {
         {preview ? (
           <img src={preview.url} alt={preview.alt} />
         ) : (
-          <Icon name="externalFile" size={32} />
+          <Icon name="upload" size={28} />
         )}
       </span>
       <figcaption role="status">

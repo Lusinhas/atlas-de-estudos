@@ -55,9 +55,12 @@
 
 .icon-upload > .button {
   justify-self: start;
+  min-height: 44px;
+  gap: var(--space-2);
 }
 
-.icon-upload input:not([type="file"]) {
+.icon-upload input {
+  min-width: 0;
   width: 100%;
 }
 
@@ -75,6 +78,10 @@
 
   .icon-preview > figcaption {
     text-align: left;
+  }
+
+  .icon-upload > .button {
+    justify-self: stretch;
   }
 
   .icon-upload > .field,

@@ -41,6 +41,8 @@ test("as setas escolhem o ícone, o foco aparece e a escolha é gravada", async 
   const chosen = tile(page, "Globo");
   await expect(globe).toBeFocused();
   await expect(globe).toBeChecked();
+  await expect(chosen.locator(".icon-tick")).toBeVisible();
+  await expect(page.locator(".icon-picker .icon-tick")).toHaveCount(1);
   await expect(chosen).toHaveCSS("outline-style", "solid");
   await expect(chosen).toHaveCSS("outline-color", await token(page, "--focus"));
   await expect(tile(page, "Livro")).toHaveCSS("outline-style", "none");

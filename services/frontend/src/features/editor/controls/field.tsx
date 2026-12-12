@@ -1,4 +1,4 @@
-import { type InputHTMLAttributes, type ReactNode, useId } from "react";
+import { type ComponentProps, type ReactNode, useId } from "react";
 import { Icon } from "~/ui/elements";
 
 export interface Wrapper {
@@ -9,7 +9,7 @@ export interface Wrapper {
   problem?: string;
 }
 
-type FieldProps = InputHTMLAttributes<HTMLInputElement> & Omit<Wrapper, "id">;
+type FieldProps = ComponentProps<"input"> & Omit<Wrapper, "id">;
 
 export function Control({
   id,

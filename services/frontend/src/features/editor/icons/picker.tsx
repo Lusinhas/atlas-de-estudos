@@ -4,12 +4,7 @@ import type { Row } from "~/features/editor/session/state";
 import { useSite } from "~/ui/brand";
 import { Icon } from "~/ui/elements";
 import { labels, models, Scene } from "~/ui/scene";
-import {
-  initialPreview,
-  initialSelection,
-  type Preview,
-  type Selection,
-} from "./choice";
+import { initialPreview, initialSelection, type Selection } from "./choice";
 import { Upload } from "./upload";
 
 interface PickerProps {
@@ -19,13 +14,9 @@ interface PickerProps {
   problem?: string;
 }
 
-interface GridProps {
+interface OptionProps {
   current: Selection;
-  preview?: Preview;
   choose: (value: Selection) => void;
-}
-
-interface OptionProps extends Omit<GridProps, "preview"> {
   value: Selection;
   label: string;
   children: ReactNode;
@@ -43,15 +34,34 @@ export function IconPicker({ record, resource, token, problem }: PickerProps) {
   const [preview, setPreview] = useState(() => initialPreview(record));
   const notes = [`${id}-hint`, problem && `${id}-problem`].filter(Boolean);
   const saved = !!preview && preview.id === record?.iconAssetId;
+  const option = { current, choose: setCurrent };
 
   return (
     <fieldset className="icon-picker" aria-describedby={notes.join(" ")}>
       <legend className="visually-hidden">Ícone</legend>
       <div className="icon-body">
-        <p className="hint" id={`${id}-hint`}>
-          {hint(fallbacks[resource]?.(shortName))}
+        <div className="icon-grid">
+          {models.map((model) => (
+            <Option key={model} value={model} label={labels[model]} {...option}>
+              <Scene model={model} still size={48} />
+            </Option>
+          ))}
+          <div className="icon-alternatives">
+            <Option value="image" label="Imagem própria" {...option}>
+              {preview ? (
+                <img src={preview.url} alt="" />
+              ) : (
+                <Icon name="upload" size={20} />
+              )}
+            </Option>
+            <Option value="none" label="Sem ícone" {...option}>
+              <Icon name="close" size={20} />
+            </Option>
+          </div>
+        </div>
+        <p className="hint" id={`${id}-hint`} hidden={current === "image"}>
+          {fallbacks[resource]?.(shortName)}
         </p>
-        <Grid current={current} preview={preview} choose={setCurrent} />
         {current === "image" && (
           <Upload token={token} preview={preview} saved={saved} accept={setPreview} />
         )}
@@ -61,36 +71,6 @@ export function IconPicker({ record, resource, token, problem }: PickerProps) {
         {problem && <Problem id={`${id}-problem`} message={problem} />}
       </div>
     </fieldset>
-  );
-}
-
-function hint(fallback?: string) {
-  const intro = "Escolha um objeto 3D ou envie uma imagem própria.";
-
-  return fallback ? `${intro} ${fallback}` : intro;
-}
-
-function Grid({ current, preview, choose }: GridProps) {
-  const option = { current, choose };
-
-  return (
-    <div className="icon-grid">
-      {models.map((model) => (
-        <Option key={model} value={model} label={labels[model]} {...option}>
-          <Scene model={model} still size={56} />
-        </Option>
-      ))}
-      <Option value="image" label="Imagem própria" {...option}>
-        {preview ? (
-          <img src={preview.url} alt="" />
-        ) : (
-          <Icon name="externalFile" size={32} />
-        )}
-      </Option>
-      <Option value="none" label="Sem ícone" {...option}>
-        <Icon name="close" size={24} />
-      </Option>
-    </div>
   );
 }
 
@@ -108,6 +88,11 @@ function Option({ value, label, current, choose, children }: OptionProps) {
         {children}
       </span>
       <span className="icon-name">{label}</span>
+      {current === value && (
+        <span className="icon-tick" aria-hidden="true">
+          <Icon name="correct" size={16} />
+        </span>
+      )}
     </label>
   );
 }

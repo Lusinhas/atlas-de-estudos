@@ -15,20 +15,6 @@
   gap: var(--space-2);
 }
 
-.settings-head:has(.nb-write) > .settings-head-copy {
-  flex: 1 1 22rem;
-}
-
-.settings-head-actions:has(> .nb-write) {
-  align-self: center;
-}
-
-.nb-write {
-  min-height: 44px;
-  gap: var(--space-2);
-  padding-inline: var(--space-4);
-}
-
 .nb-write > .icon {
   transition: rotate var(--duration-base) var(--ease-snap);
 }

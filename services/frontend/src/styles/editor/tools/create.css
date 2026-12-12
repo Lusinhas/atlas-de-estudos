@@ -1,7 +1,3 @@
-.settings-head-actions:has(> .editor-create) {
-  align-self: center;
-}
-
 .editor-create > .button {
   anchor-name: --editor-criar;
   min-height: 44px;
